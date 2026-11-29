@@ -1,0 +1,1338 @@
+diff --git a/normalized_data/insects.csv b/normalized_data/insects.csv
+--- a/normalized_data/insects.csv
++++ b/normalized_data/insects.csv
+@@ -249,12 +249,12 @@
+ species-0220,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,japoniella,,Puplesis and Diškus,2003,ヒサカキムモンハモグリ,,,,"Coptotriche japoniella Puplesis and Diškus, 2003",,,
+ species-0221,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,szoecsi,,(Kasy),1961,ワレモコウツヤムモンハモグリ,,ワレモコウツヤハモグリガ,,"Coptotriche szoecsi (Kasy, 1961)",,,
+ species-0222,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,minuta,,Diškus & Stonis,2014,クマシデムモンハモグリ,,,,"Coptotriche minuta Diškus & Stonis, 2014",,新記録・再分類等,
+-species-0223,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,dentata,,Gaedike,2000,ホソヒメヒロズコガ,,,,"Eudarcia dentata Gaedike, 2000",,,
++species-0223,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,dentata,,Gaedike,2000,ホソヒメヒロズコガ,,,,"Eudarcia dentata Gaedike, 2000",,,
+-species-0224,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,orbiculidomus,,(Sakai & Saigusa),1999,ヒメヒロズコガ,,コケヒロズコガ,,"Eudarcia orbiculidomus (Sakai & Saigusa, 1999)",,,
++species-0224,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,orbiculidomus,,(Sakai & Saigusa),1999,ヒメヒロズコガ,,コケヒロズコガ,,"Eudarcia orbiculidomus (Sakai & Saigusa, 1999)",,,
+-species-0225,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,ornata,,Gaedike,2000,ギンスジヒメヒロズコガ,,,,"Eudarcia ornata Gaedike, 2000",,,
++species-0225,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,ornata,,Gaedike,2000,ギンスジヒメヒロズコガ,,,,"Eudarcia ornata Gaedike, 2000",,,
+-species-0226,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,sinjovi,,Gaedike,2000,ハイイロヒメヒロズコガ,,,,"Eudarcia sinjovi Gaedike, 2000",,,
++species-0226,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,sinjovi,,Gaedike,2000,ハイイロヒメヒロズコガ,,,,"Eudarcia sinjovi Gaedike, 2000",,,
+-species-0227,Dryadaulidae,和名未定（スジモンヒロズコガ類）,,,,,Dryadaula,,epischista,,(Meyrick),1936,ヒメツマオレガ,,,,"Dryadaula epischista (Meyrick, 1936)",,名前変更,
++species-0227,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,epischista,,(Meyrick),1936,ヒメツマオレガ,,,,"Dryadaula epischista (Meyrick, 1936)",,名前変更,
+-species-0228,Dryadaulidae,和名未定（スジモンヒロズコガ類）,,,,,Dryadaula,,trapezoides,,(Meyrick),1935,マメヒロズコガ,,,,"Dryadaula trapezoides (Meyrick, 1935) comb. nov.",,名前変更,
++species-0228,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,trapezoides,,(Meyrick),1935,マメヒロズコガ,,,,"Dryadaula trapezoides (Meyrick, 1935) comb. nov.",,名前変更,
+ species-0229,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Scardia,,amurensis,,Zagulajev,1965,オオヒロズコガ,,,,"Scardia amurensis Zagulajev, 1965",,,
+ species-0230,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Scardia,,fusca,,"Osada, Sakai & Hirowatari",2016,ミナミオオヒロズコガ,,,,"Scardia fusca Osada, Sakai & Hirowatari, 2016",,新記録・再分類等,
+ species-0231,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Amorophaga,,japonica,,Robinson,1986,スジモンオオヒロズコガ,,,,"Amorophaga japonica Robinson, 1986",,,
+@@ -761,7 +761,7 @@
+ species-0732,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,artemisiella,,Moriuti,1972,ヨモギハモグリコガ,,,,"Digitivalva artemisiella Moriuti, 1972",,,
+ species-0733,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,hemiglypha,,Diakonoff & Arita,1976,チビカザリコガ,,,,"Digitivalva hemiglypha Diakonoff & Arita, 1976",,,
+ species-0734,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,sibirica,,Toll,1958,ダンダラコガ,,,,"Digitivalva sibirica Toll, 1958",,,
+-species-0735,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,sp.,,,,ヒイロギンスジコガ,,,,Digitivalva sp.,,未同定種の追加,"文献での暫定表記は「Digitivalva sp. of Suzuki et al., 2018」。"
++species-0735,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,bella,,"Zhang, Yagi & Hirowatari",2024,ヒイロギンスジコガ,,,,"Digitivalva bella Zhang, Yagi & Hirowatari, 2024",,学名決定,
+ species-0736,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalvopsis,,paradoxa,,(Moriuti),1982,アトシロモンコガ,,,,"Digitivalvopsis paradoxa (Moriuti, 1982)",,,
+ species-0737,Acrolepiidae,アトヒゲコガ科,,,,,Acrolepiopsis,,clavivalvatella,,Moriuti,1972,キマダラコガ,,,,"Acrolepiopsis clavivalvatella Moriuti, 1972",,,
+ species-0738,Acrolepiidae,アトヒゲコガ科,,,,,Acrolepiopsis,,orchidophaga,,Moriuti,1982,ウチョウランハモグリコガ,,,,"Acrolepiopsis orchidophaga Moriuti, 1982",,,
+@@ -1329,7 +1329,7 @@
+ species-1137,Momphidae,アカバナキバガ科,,,,,Mompha,Psacaphora,ludwigiae,,(Bradley),1973,クロガネアカバナキバガ,,,,"Mompha ludwigiae (Bradley, 1973)",,,
+ species-1138,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,spiniharpella,,Kuznetzov & Sinev,1985,ウスイロネマルハキバガ,,,,"Neoblastobasis spiniharpella Kuznetzov & Sinev, 1985",,,
+ species-1139,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,brevicornis,,Moriuti,1987,リュウキュウネマルハキバガ,,ミナミネマルハキバガ,,"Neoblastobasis brevicornis Moriuti, 1987",,,
+-species-1140,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,decolor,,(Meyrick),1907,ウスオビネマルハキバガ,,,,"Neoblastobasis decolor (Meyrick, 1907)",,,
++species-1140,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Lateantenna,,decolor,,(Meyrick),1907,ウスオビネマルハキバガ,,,,"Lateantenna decolor (Meyrick, 1907)","Neoblastobasis decolor (Meyrick, 1907)",属の変更,
+ species-1141,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,biceratala,,(Park),1984,オオネマルハキバガ,,,,"Neoblastobasis biceratala (Park, 1984)",,,
+ species-1142,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Blastobasis,,sprotundalis,,Park,1984,コネマルハキバガ,,,,"Blastobasis sprotundalis Park, 1984",,,
+ species-1143,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Blastobasis,,inouei,,Moriuti,1987,イノウエネマルハキバガ,,,,"Blastobasis inouei Moriuti, 1987",,,
+@@ -1419,11 +1419,11 @@
+ species-1227,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Cosmopterix,,phyllostachysea,,Kuroko,1975,マダケカザリバ,,,,"Cosmopterix phyllostachysea Kuroko, 1975",,,
+ species-1228,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Cosmopterix,,sp. 1,,,,オオホソカザリバ,,,,Cosmopterix sp. 1,,,"文献での暫定表記は「Cosmopterix sp. 1 of Oku, 2003」。"
+ species-1229,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,quercea,,Moriuti,1973,キオビキバガ,,,,"Macrobathra quercea Moriuti, 1973",,,
+-species-1230,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,sp. 1,,,,ヨツモンホソマルハキバガ,,,,Macrobathra sp. 1,,,"文献での暫定表記は「Macrobathra sp. 1 of Oku, 2003」。"
++species-1230,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,nomaea,,Meyrick,1914,ヨツモンホソマルハキバガ,,,,"Macrobathra nomaea Meyrick, 1914",,学名決定,
+ species-1231,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,sp. 2,,,,ミツモンホソマルハキバガ,,,,Macrobathra sp. 2,,,"文献での暫定表記は「Macrobathra sp. 2 of Oku, 2003」。"
+ species-1232,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,melanobasis,,Sohn & Park,2018,ズグロコブカザリバ,,,,"Gisilia melanobasis Sohn & Park, 2018",,学名決定,
+ species-1233,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,tamrae,,Sohn & Park,2018,ホソバネコブカザリバ,,,,"Gisilia tamrae Sohn & Park, 2018",,新記録・再分類等,
+-species-1234,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,sp.,,,,ミナミコブカザリバ,,,,Gisilia sp.,,未同定種の追加,"文献での暫定表記は「Gisilia sp. of Nasu et al., 2020」。"
++species-1234,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,ryukyuensis,,"Goto, Tagawa & Yagi",2026,ミナミコブカザリバ,,,,"Gisilia ryukyuensis Goto, Tagawa & Yagi, 2026",,学名決定,
+ species-1235,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Apatetris,,elaeagnella,,Sakamaki,2000,グミハモグリキバガ,,,,"Apatetris elaeagnella Sakamaki, 2000",,,
+ species-1236,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Apatetris,,elymicola,,Sakamaki,2000,ハマニンニクキバガ,,,,"Apatetris elymicola Sakamaki, 2000",,,
+ species-1237,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Chrysoesthia,,drurella,,(Fabricius),1775,ヘルマンアカザキバガ,,,,"Chrysoesthia drurella (Fabricius, 1775)",,,
+@@ -2504,7 +2504,7 @@
+ species-20443,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Stigmella,,fumida,,Kemperman & Wilkinson,1985,クヌギギンモグリチビガ，クリモグリチビガ,,,,"Stigmella fumida Kemperman & Wilkinson, 1985",,,
+ species-20444,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Etainia,,trifasciata,,,,"トラフモグリチビガ, ミスジチビガ",,,,Etainia trifasciata,,,
+ species-20445,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,ortiva,,,,新記録・再分類等,,,,Ectoedemia ortiva,,,
+-species-20446,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,picturata,,,,掲載漏れ,,,,Ectoedemia picturata,,,
++species-20446,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,picturata,,Puplesis,1985,ハマナスモグリチビガ,,,,"Ectoedemia picturata Puplesis, 1985",,,
+ species-20447,Incurvariidae,マガリガ科,,,,,Vespina,,nielseni,,Kozlov,1987,ヒメホソバネマガリガ,,,,"Vespina nielseni Kozlov, 1987",,,
+ species-20448,Tischeriidae,ムモンハモグリガ科,,,,,Tischeria,,decidua,,Wocke,1876,ニセクヌギキハモグリガ，チャイロハモグリガ,,,,"Tischeria decidua Wocke, 1876",,,
+ species-20449,Tischeriidae,ムモンハモグリガ科,,,,,Manitischeria,,kumatai,,,,学名決定,,,,Manitischeria kumatai,,,
+@@ -9941,3 +9941,50 @@
+ species-23157,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,moriutii,,Nasu,2006,モリウチマダラハマキ,,,,"Lopharcha moriutii Nasu, 2006",,新記録・再分類等,
+ species-23158,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,tominagai,,Nasu,2021,ウスアサギマダラハマキ,,,,"Lopharcha tominagai Nasu, 2021",,新記録・再分類等,
+ species-23159,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,bicolor,,Nasu,2021,モトキマダラハマキ,,,,"Lopharcha bicolor Nasu, 2021",,新記録・再分類等,
++species-23160,Depressariidae,ヒラタマルハキバガ科,,,,,Agonopterix,,alstromeriana,,(Clerck),1759,ドクニンジンヒラタマルハキバガ,,,,"Agonopterix alstromeriana (Clerck, 1759)",,追加種,
++species-23161,Adelidae,ヒゲナガガ科,Adelinae,ヒゲナガガ亜科,,,Nemophora,,takaosana,,Hirowatari & Yagi,2024,タカオコヒゲナガ,,,,"Nemophora takaosana Hirowatari & Yagi, 2024",,追加種,
++species-23162,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,,,Pammenopsis,,barbata,,Komai & Horak,2006,オスアトフサゲヒメハマキ,,,,"Pammenopsis barbata Komai & Horak, 2006",,追加種,
++species-23163,Coleophoridae,ツツミノガ科,,,,,Coleophora,,deviella,,Zeller,1847,ウスコウツツミノガ,,,,"Coleophora deviella Zeller, 1847",,追加種,
++species-23164,Coleophoridae,ツツミノガ科,,,,,Coleophora,,limoniella,,Stainton,1884,マキエツツミノガ,,,,"Coleophora limoniella Stainton, 1884",,追加種,
++species-23165,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,Niphonymphini,,Thecobathra,,heppneri,,Sohn,2018,ニシギンバネスガ,,,,"Thecobathra heppneri Sohn, 2018",,追加種,
++species-23166,Erebidae,トモエガ科,,,,,Plecoptera,,luteiceps,,(Walker),1865,カバイロハスオビクチバ,,,,"Plecoptera luteiceps (Walker, 1865)",,追加種,
++species-23167,Tineidae,ヒロズコガ科,,,,,Moerarchis,,rectitrigonia,,Yang & Li,2014,モクメヒロズコガ,,,,"Moerarchis rectitrigonia Yang & Li, 2014",,追加種,
++species-23168,Tineidae,ヒロズコガ科,,,,,Crypsithyris,,efflexa,,(Xiao & Li),2006,ハイマダラヒロズコガ,,,,"Crypsithyris efflexa (Xiao & Li, 2006)",,追加種,
++species-23169,Noctuidae,ヤガ科,Stictopterinae,ホソヤガ亜科,,,Sigmuncus,,tessellatus,,Eda,2026,ハイマダラホソヤガ,,,,"Sigmuncus tessellatus Eda, 2026",,追加種,
++species-23170,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,,Epinotia,,kazuyafukuzumii,,Nasu,2025,ミヤマフクズミヒメハマキ,,,,"Epinotia kazuyafukuzumii Nasu, 2025",,追加種,
++species-23171,Immidae,ニセハマキガ科,,,,,Birthana,,taiwana,,Heppner,1990,タイワンキオビニセハマキ,,,,"Birthana taiwana Heppner, 1990",,追加種,
++species-23172,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,,,Ancylophyes,,iriomotensis,,Nasu & Mano,2026,,,,,"Ancylophyes iriomotensis Nasu & Mano, 2026",,追加種,
++species-23173,Gelechiidae,キバガ科,Gelechiinae,キバガ亜科,,,Chionodes,,kobayashii,,,2024,タカネミヤマキバガ,,,,Chionodes kobayashii,,追加種,
++species-23174,Chrysopeleiidae,コブカザリバガ科,,,,,Ithome,,lassula,,Hodges,1962,ギンネムコブカザリバ,,,,"Ithome lassula Hodges, 1962",,追加種,
++species-23175,Tineidae,ヒロズコガ科,Tineinae,ヒロズコガ亜科,,,Wyoma,,yaeyamana,,"Park, Mano & Oku",2026,カザリヒロズコガ,,,,"Wyoma yaeyamana Park, Mano & Oku, 2026",,追加種,
++species-23176,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Gibberifera,,xylosmae,,"Kawashima, Matsui & Yagi",2025,クスドイゲウスキシロヒメハマキ,,,,"Gibberifera xylosmae Kawashima, Matsui & Yagi, 2025",,追加種,
++species-23177,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,yanbaruana,,Suzuki & Jinbo,2025,ヤンバルホソハマキ,,,,"Eupoecilia yanbaruana Suzuki & Jinbo, 2025",,追加種,
++species-23178,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,saitoi,,"Arashima, Oku & Yagi",2025,トガリゴマフシロハビロキバガ,,,,"Odites saitoi Arashima, Oku & Yagi, 2025",,追加種,
++species-23179,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,kumatai,,"Arashima, Oku & Yagi",2025,ホソバゴマフシロハビロキバガ,,,,"Odites kumatai Arashima, Oku & Yagi, 2025",,追加種,
++species-23180,Bucculatricidae,チビガ科,,,,,Bucculatrix,,flavimaculata,,Yagi & Hirowatari,2024,ムニンキマダラチビガ,,,,"Bucculatrix flavimaculata Yagi & Hirowatari, 2024",,追加種,
++species-23181,Douglasiidae,ダグラスモグリガ科,,,,,Tinagma,,nigripunctum,,Yagi,2026,クロホシヒメモグリガ,,,,"Tinagma nigripunctum Yagi, 2026",,追加種,
++species-23182,Crambidae,ツトガ科,Crambinae,ツトガ亜科,,,Glaucocharis,,triocellaris,,"Matsui, Yagi & Hirowatari",2024,ニシキエグリツトガ,,,,"Glaucocharis triocellaris Matsui, Yagi & Hirowatari, 2024",,追加種,
++species-23183,Crambidae,ツトガ科,Crambinae,ツトガ亜科,,,Glaucocharis,,plumbofascialis,,"Matsui, Yagi & Hirowatari",2024,ムニンエグリツトガ,,,,"Glaucocharis plumbofascialis Matsui, Yagi & Hirowatari, 2024",,追加種,
++species-23184,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,koreana,,Byun & Jung,2020,シノノメホソハマキ,,,,"Eupoecilia koreana Byun & Jung, 2020",,追加種,
++species-23185,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,sungsookimi,,(Sohn & Wu),2023,ツマキシロハビロキバガ,,,,"Odites sungsookimi (Sohn & Wu, 2023)",,追加種,
++species-23186,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,angustivalva,,"Lee, Hoare & Yang",2023,ニセマメヒロズコガ,,,,"Dryadaula angustivalva Lee, Hoare & Yang, 2023",,追加種,
++species-23187,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,caucasica,,(Zagulajev),1970,コーカサスマメヒロズコガ,,,,"Dryadaula caucasica (Zagulajev, 1970)",,追加種,
++species-23188,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,multifurcata,,Gaedike,2000,ウンモンマメヒロズコガ,,,,"Dryadaula multifurcata Gaedike, 2000",,追加種,
++species-23189,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,mirabilis,,"Park, Yagi & Hirowatari",2025,チチジマツマオレガ,,,,"Erechthias mirabilis Park, Yagi & Hirowatari, 2025",,追加種,
++species-23190,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,nidumicola,,"Park, Yagi & Hirowatari",2025,トリノスツマオレガ,,,,"Erechthias nidumicola Park, Yagi & Hirowatari, 2025",,追加種,
++species-23191,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,oculus,,"Park, Yagi & Hirowatari",2025,メダマモンツマオレガ,,,,"Erechthias oculus Park, Yagi & Hirowatari, 2025",,追加種,
++species-23192,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,flavimacula,,"Park, Yagi & Hirowatari",2025,キモンツマオレガ,,,,"Erechthias flavimacula Park, Yagi & Hirowatari, 2025",,追加種,
++species-23193,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,serena,,Sawada & Ohshima,2025,トチニセキンホソガ,,,,"Cameraria serena Sawada & Ohshima, 2025",,追加種,
++species-23194,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,riparia,,Sawada & Ohshima,2024,,,,,"Cameraria riparia Sawada & Ohshima, 2024",,追加種,
++species-23195,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,corni,,Sawada & Ohshima,2024,ヤマボウシニセキンホソガ,,,,"Cameraria corni Sawada & Ohshima, 2024",,追加種,
++species-23196,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,orientalis,,Park & Yagi,2024,,,,,"Dryadaula orientalis Park & Yagi, 2024",,追加種,
++species-23197,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,rhynchosiae,,"Yagi, Goto & Sohn",2024,,,,,"Caloptilia rhynchosiae Yagi, Goto & Sohn, 2024",,追加種,
++species-23198,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,badia,,Kitajima & Sakamaki,2021,オキナワコマルハキバガ,,,,"Meleonoma badia Kitajima & Sakamaki, 2021",,追加種,
++species-23199,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,obscurior,,Kitajima & Sakamaki,2021,ニセオキナワコマルハキバガ,,,,"Meleonoma obscurior Kitajima & Sakamaki, 2021",,追加種,
++species-23200,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,ochrocephala,,Kitajima & Sakamaki,2021,キガシラオキナワコマルハキバガ,,,,"Meleonoma ochrocephala Kitajima & Sakamaki, 2021",,追加種,
++species-23201,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,robustispina,,Wang,2020,ミツモンコマルハキバガ,,,,"Meleonoma robustispina Wang, 2020",,追加種,
++species-23202,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,tsushimaensis,,Kitajima & Sakamaki,2026,,,,,"Meleonoma tsushimaensis Kitajima & Sakamaki, 2026",,追加種,
++species-23203,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,yaeyamaensis,,Kitajima & Sakamaki,2026,,,,,"Meleonoma yaeyamaensis Kitajima & Sakamaki, 2026",,追加種,
++species-23204,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,cornea,,Roh & Byun,2019,ウスズミヒメヒロズコガ,,,,"Eudarcia cornea Roh & Byun, 2019",,追加種,
++species-23205,Meessiidae,ヒメヒロズコガ科,,,,,Agnathosia,,mendicella,,(Denis & Schiffermüller),1775,キタヒメヒロズコガ,,,,"Agnathosia mendicella (Denis & Schiffermüller, 1775)",,追加種,
++species-23206,Praydidae,ニセスガ科,,,,,Prays,,nephelomima,,Meyrick,1907,レモンニセスガ,,,,"Prays nephelomima Meyrick, 1907",,追加種,
+diff --git a/public/insects.csv b/public/insects.csv
+--- a/public/insects.csv
++++ b/public/insects.csv
+@@ -249,12 +249,12 @@
+ species-0220,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,japoniella,,Puplesis and Diškus,2003,ヒサカキムモンハモグリ,,,,"Coptotriche japoniella Puplesis and Diškus, 2003",,,
+ species-0221,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,szoecsi,,(Kasy),1961,ワレモコウツヤムモンハモグリ,,ワレモコウツヤハモグリガ,,"Coptotriche szoecsi (Kasy, 1961)",,,
+ species-0222,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,minuta,,Diškus & Stonis,2014,クマシデムモンハモグリ,,,,"Coptotriche minuta Diškus & Stonis, 2014",,新記録・再分類等,
+-species-0223,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,dentata,,Gaedike,2000,ホソヒメヒロズコガ,,,,"Eudarcia dentata Gaedike, 2000",,,
++species-0223,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,dentata,,Gaedike,2000,ホソヒメヒロズコガ,,,,"Eudarcia dentata Gaedike, 2000",,,
+-species-0224,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,orbiculidomus,,(Sakai & Saigusa),1999,ヒメヒロズコガ,,コケヒロズコガ,,"Eudarcia orbiculidomus (Sakai & Saigusa, 1999)",,,
++species-0224,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,orbiculidomus,,(Sakai & Saigusa),1999,ヒメヒロズコガ,,コケヒロズコガ,,"Eudarcia orbiculidomus (Sakai & Saigusa, 1999)",,,
+-species-0225,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,ornata,,Gaedike,2000,ギンスジヒメヒロズコガ,,,,"Eudarcia ornata Gaedike, 2000",,,
++species-0225,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,ornata,,Gaedike,2000,ギンスジヒメヒロズコガ,,,,"Eudarcia ornata Gaedike, 2000",,,
+-species-0226,Meessiidae,和名未定（ヒメヒロズコガ類）,,,,,Eudarcia,,sinjovi,,Gaedike,2000,ハイイロヒメヒロズコガ,,,,"Eudarcia sinjovi Gaedike, 2000",,,
++species-0226,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,sinjovi,,Gaedike,2000,ハイイロヒメヒロズコガ,,,,"Eudarcia sinjovi Gaedike, 2000",,,
+-species-0227,Dryadaulidae,和名未定（スジモンヒロズコガ類）,,,,,Dryadaula,,epischista,,(Meyrick),1936,ヒメツマオレガ,,,,"Dryadaula epischista (Meyrick, 1936)",,名前変更,
++species-0227,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,epischista,,(Meyrick),1936,ヒメツマオレガ,,,,"Dryadaula epischista (Meyrick, 1936)",,名前変更,
+-species-0228,Dryadaulidae,和名未定（スジモンヒロズコガ類）,,,,,Dryadaula,,trapezoides,,(Meyrick),1935,マメヒロズコガ,,,,"Dryadaula trapezoides (Meyrick, 1935) comb. nov.",,名前変更,
++species-0228,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,trapezoides,,(Meyrick),1935,マメヒロズコガ,,,,"Dryadaula trapezoides (Meyrick, 1935) comb. nov.",,名前変更,
+ species-0229,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Scardia,,amurensis,,Zagulajev,1965,オオヒロズコガ,,,,"Scardia amurensis Zagulajev, 1965",,,
+ species-0230,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Scardia,,fusca,,"Osada, Sakai & Hirowatari",2016,ミナミオオヒロズコガ,,,,"Scardia fusca Osada, Sakai & Hirowatari, 2016",,新記録・再分類等,
+ species-0231,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Amorophaga,,japonica,,Robinson,1986,スジモンオオヒロズコガ,,,,"Amorophaga japonica Robinson, 1986",,,
+@@ -761,7 +761,7 @@
+ species-0732,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,artemisiella,,Moriuti,1972,ヨモギハモグリコガ,,,,"Digitivalva artemisiella Moriuti, 1972",,,
+ species-0733,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,hemiglypha,,Diakonoff & Arita,1976,チビカザリコガ,,,,"Digitivalva hemiglypha Diakonoff & Arita, 1976",,,
+ species-0734,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,sibirica,,Toll,1958,ダンダラコガ,,,,"Digitivalva sibirica Toll, 1958",,,
+-species-0735,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,sp.,,,,ヒイロギンスジコガ,,,,Digitivalva sp.,,未同定種の追加,"文献での暫定表記は「Digitivalva sp. of Suzuki et al., 2018」。"
++species-0735,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,bella,,"Zhang, Yagi & Hirowatari",2024,ヒイロギンスジコガ,,,,"Digitivalva bella Zhang, Yagi & Hirowatari, 2024",,学名決定,
+ species-0736,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalvopsis,,paradoxa,,(Moriuti),1982,アトシロモンコガ,,,,"Digitivalvopsis paradoxa (Moriuti, 1982)",,,
+ species-0737,Acrolepiidae,アトヒゲコガ科,,,,,Acrolepiopsis,,clavivalvatella,,Moriuti,1972,キマダラコガ,,,,"Acrolepiopsis clavivalvatella Moriuti, 1972",,,
+ species-0738,Acrolepiidae,アトヒゲコガ科,,,,,Acrolepiopsis,,orchidophaga,,Moriuti,1982,ウチョウランハモグリコガ,,,,"Acrolepiopsis orchidophaga Moriuti, 1982",,,
+@@ -1329,7 +1329,7 @@
+ species-1137,Momphidae,アカバナキバガ科,,,,,Mompha,Psacaphora,ludwigiae,,(Bradley),1973,クロガネアカバナキバガ,,,,"Mompha ludwigiae (Bradley, 1973)",,,
+ species-1138,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,spiniharpella,,Kuznetzov & Sinev,1985,ウスイロネマルハキバガ,,,,"Neoblastobasis spiniharpella Kuznetzov & Sinev, 1985",,,
+ species-1139,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,brevicornis,,Moriuti,1987,リュウキュウネマルハキバガ,,ミナミネマルハキバガ,,"Neoblastobasis brevicornis Moriuti, 1987",,,
+-species-1140,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,decolor,,(Meyrick),1907,ウスオビネマルハキバガ,,,,"Neoblastobasis decolor (Meyrick, 1907)",,,
++species-1140,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Lateantenna,,decolor,,(Meyrick),1907,ウスオビネマルハキバガ,,,,"Lateantenna decolor (Meyrick, 1907)","Neoblastobasis decolor (Meyrick, 1907)",属の変更,
+ species-1141,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,biceratala,,(Park),1984,オオネマルハキバガ,,,,"Neoblastobasis biceratala (Park, 1984)",,,
+ species-1142,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Blastobasis,,sprotundalis,,Park,1984,コネマルハキバガ,,,,"Blastobasis sprotundalis Park, 1984",,,
+ species-1143,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Blastobasis,,inouei,,Moriuti,1987,イノウエネマルハキバガ,,,,"Blastobasis inouei Moriuti, 1987",,,
+@@ -1419,11 +1419,11 @@
+ species-1227,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Cosmopterix,,phyllostachysea,,Kuroko,1975,マダケカザリバ,,,,"Cosmopterix phyllostachysea Kuroko, 1975",,,
+ species-1228,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Cosmopterix,,sp. 1,,,,オオホソカザリバ,,,,Cosmopterix sp. 1,,,"文献での暫定表記は「Cosmopterix sp. 1 of Oku, 2003」。"
+ species-1229,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,quercea,,Moriuti,1973,キオビキバガ,,,,"Macrobathra quercea Moriuti, 1973",,,
+-species-1230,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,sp. 1,,,,ヨツモンホソマルハキバガ,,,,Macrobathra sp. 1,,,"文献での暫定表記は「Macrobathra sp. 1 of Oku, 2003」。"
++species-1230,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,nomaea,,Meyrick,1914,ヨツモンホソマルハキバガ,,,,"Macrobathra nomaea Meyrick, 1914",,学名決定,
+ species-1231,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,sp. 2,,,,ミツモンホソマルハキバガ,,,,Macrobathra sp. 2,,,"文献での暫定表記は「Macrobathra sp. 2 of Oku, 2003」。"
+ species-1232,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,melanobasis,,Sohn & Park,2018,ズグロコブカザリバ,,,,"Gisilia melanobasis Sohn & Park, 2018",,学名決定,
+ species-1233,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,tamrae,,Sohn & Park,2018,ホソバネコブカザリバ,,,,"Gisilia tamrae Sohn & Park, 2018",,新記録・再分類等,
+-species-1234,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,sp.,,,,ミナミコブカザリバ,,,,Gisilia sp.,,未同定種の追加,"文献での暫定表記は「Gisilia sp. of Nasu et al., 2020」。"
++species-1234,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,ryukyuensis,,"Goto, Tagawa & Yagi",2026,ミナミコブカザリバ,,,,"Gisilia ryukyuensis Goto, Tagawa & Yagi, 2026",,学名決定,
+ species-1235,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Apatetris,,elaeagnella,,Sakamaki,2000,グミハモグリキバガ,,,,"Apatetris elaeagnella Sakamaki, 2000",,,
+ species-1236,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Apatetris,,elymicola,,Sakamaki,2000,ハマニンニクキバガ,,,,"Apatetris elymicola Sakamaki, 2000",,,
+ species-1237,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Chrysoesthia,,drurella,,(Fabricius),1775,ヘルマンアカザキバガ,,,,"Chrysoesthia drurella (Fabricius, 1775)",,,
+@@ -2504,7 +2504,7 @@
+ species-20443,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Stigmella,,fumida,,Kemperman & Wilkinson,1985,クヌギギンモグリチビガ，クリモグリチビガ,,,,"Stigmella fumida Kemperman & Wilkinson, 1985",,,
+ species-20444,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Etainia,,trifasciata,,,,"トラフモグリチビガ, ミスジチビガ",,,,Etainia trifasciata,,,
+ species-20445,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,ortiva,,,,新記録・再分類等,,,,Ectoedemia ortiva,,,
+-species-20446,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,picturata,,,,掲載漏れ,,,,Ectoedemia picturata,,,
++species-20446,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,picturata,,Puplesis,1985,ハマナスモグリチビガ,,,,"Ectoedemia picturata Puplesis, 1985",,,
+ species-20447,Incurvariidae,マガリガ科,,,,,Vespina,,nielseni,,Kozlov,1987,ヒメホソバネマガリガ,,,,"Vespina nielseni Kozlov, 1987",,,
+ species-20448,Tischeriidae,ムモンハモグリガ科,,,,,Tischeria,,decidua,,Wocke,1876,ニセクヌギキハモグリガ，チャイロハモグリガ,,,,"Tischeria decidua Wocke, 1876",,,
+ species-20449,Tischeriidae,ムモンハモグリガ科,,,,,Manitischeria,,kumatai,,,,学名決定,,,,Manitischeria kumatai,,,
+@@ -9941,3 +9941,50 @@
+ species-23157,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,moriutii,,Nasu,2006,モリウチマダラハマキ,,,,"Lopharcha moriutii Nasu, 2006",,新記録・再分類等,
+ species-23158,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,tominagai,,Nasu,2021,ウスアサギマダラハマキ,,,,"Lopharcha tominagai Nasu, 2021",,新記録・再分類等,
+ species-23159,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,bicolor,,Nasu,2021,モトキマダラハマキ,,,,"Lopharcha bicolor Nasu, 2021",,新記録・再分類等,
++species-23160,Depressariidae,ヒラタマルハキバガ科,,,,,Agonopterix,,alstromeriana,,(Clerck),1759,ドクニンジンヒラタマルハキバガ,,,,"Agonopterix alstromeriana (Clerck, 1759)",,追加種,
++species-23161,Adelidae,ヒゲナガガ科,Adelinae,ヒゲナガガ亜科,,,Nemophora,,takaosana,,Hirowatari & Yagi,2024,タカオコヒゲナガ,,,,"Nemophora takaosana Hirowatari & Yagi, 2024",,追加種,
++species-23162,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,,,Pammenopsis,,barbata,,Komai & Horak,2006,オスアトフサゲヒメハマキ,,,,"Pammenopsis barbata Komai & Horak, 2006",,追加種,
++species-23163,Coleophoridae,ツツミノガ科,,,,,Coleophora,,deviella,,Zeller,1847,ウスコウツツミノガ,,,,"Coleophora deviella Zeller, 1847",,追加種,
++species-23164,Coleophoridae,ツツミノガ科,,,,,Coleophora,,limoniella,,Stainton,1884,マキエツツミノガ,,,,"Coleophora limoniella Stainton, 1884",,追加種,
++species-23165,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,Niphonymphini,,Thecobathra,,heppneri,,Sohn,2018,ニシギンバネスガ,,,,"Thecobathra heppneri Sohn, 2018",,追加種,
++species-23166,Erebidae,トモエガ科,,,,,Plecoptera,,luteiceps,,(Walker),1865,カバイロハスオビクチバ,,,,"Plecoptera luteiceps (Walker, 1865)",,追加種,
++species-23167,Tineidae,ヒロズコガ科,,,,,Moerarchis,,rectitrigonia,,Yang & Li,2014,モクメヒロズコガ,,,,"Moerarchis rectitrigonia Yang & Li, 2014",,追加種,
++species-23168,Tineidae,ヒロズコガ科,,,,,Crypsithyris,,efflexa,,(Xiao & Li),2006,ハイマダラヒロズコガ,,,,"Crypsithyris efflexa (Xiao & Li, 2006)",,追加種,
++species-23169,Noctuidae,ヤガ科,Stictopterinae,ホソヤガ亜科,,,Sigmuncus,,tessellatus,,Eda,2026,ハイマダラホソヤガ,,,,"Sigmuncus tessellatus Eda, 2026",,追加種,
++species-23170,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,,Epinotia,,kazuyafukuzumii,,Nasu,2025,ミヤマフクズミヒメハマキ,,,,"Epinotia kazuyafukuzumii Nasu, 2025",,追加種,
++species-23171,Immidae,ニセハマキガ科,,,,,Birthana,,taiwana,,Heppner,1990,タイワンキオビニセハマキ,,,,"Birthana taiwana Heppner, 1990",,追加種,
++species-23172,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,,,Ancylophyes,,iriomotensis,,Nasu & Mano,2026,,,,,"Ancylophyes iriomotensis Nasu & Mano, 2026",,追加種,
++species-23173,Gelechiidae,キバガ科,Gelechiinae,キバガ亜科,,,Chionodes,,kobayashii,,,2024,タカネミヤマキバガ,,,,Chionodes kobayashii,,追加種,
++species-23174,Chrysopeleiidae,コブカザリバガ科,,,,,Ithome,,lassula,,Hodges,1962,ギンネムコブカザリバ,,,,"Ithome lassula Hodges, 1962",,追加種,
++species-23175,Tineidae,ヒロズコガ科,Tineinae,ヒロズコガ亜科,,,Wyoma,,yaeyamana,,"Park, Mano & Oku",2026,カザリヒロズコガ,,,,"Wyoma yaeyamana Park, Mano & Oku, 2026",,追加種,
++species-23176,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Gibberifera,,xylosmae,,"Kawashima, Matsui & Yagi",2025,クスドイゲウスキシロヒメハマキ,,,,"Gibberifera xylosmae Kawashima, Matsui & Yagi, 2025",,追加種,
++species-23177,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,yanbaruana,,Suzuki & Jinbo,2025,ヤンバルホソハマキ,,,,"Eupoecilia yanbaruana Suzuki & Jinbo, 2025",,追加種,
++species-23178,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,saitoi,,"Arashima, Oku & Yagi",2025,トガリゴマフシロハビロキバガ,,,,"Odites saitoi Arashima, Oku & Yagi, 2025",,追加種,
++species-23179,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,kumatai,,"Arashima, Oku & Yagi",2025,ホソバゴマフシロハビロキバガ,,,,"Odites kumatai Arashima, Oku & Yagi, 2025",,追加種,
++species-23180,Bucculatricidae,チビガ科,,,,,Bucculatrix,,flavimaculata,,Yagi & Hirowatari,2024,ムニンキマダラチビガ,,,,"Bucculatrix flavimaculata Yagi & Hirowatari, 2024",,追加種,
++species-23181,Douglasiidae,ダグラスモグリガ科,,,,,Tinagma,,nigripunctum,,Yagi,2026,クロホシヒメモグリガ,,,,"Tinagma nigripunctum Yagi, 2026",,追加種,
++species-23182,Crambidae,ツトガ科,Crambinae,ツトガ亜科,,,Glaucocharis,,triocellaris,,"Matsui, Yagi & Hirowatari",2024,ニシキエグリツトガ,,,,"Glaucocharis triocellaris Matsui, Yagi & Hirowatari, 2024",,追加種,
++species-23183,Crambidae,ツトガ科,Crambinae,ツトガ亜科,,,Glaucocharis,,plumbofascialis,,"Matsui, Yagi & Hirowatari",2024,ムニンエグリツトガ,,,,"Glaucocharis plumbofascialis Matsui, Yagi & Hirowatari, 2024",,追加種,
++species-23184,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,koreana,,Byun & Jung,2020,シノノメホソハマキ,,,,"Eupoecilia koreana Byun & Jung, 2020",,追加種,
++species-23185,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,sungsookimi,,(Sohn & Wu),2023,ツマキシロハビロキバガ,,,,"Odites sungsookimi (Sohn & Wu, 2023)",,追加種,
++species-23186,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,angustivalva,,"Lee, Hoare & Yang",2023,ニセマメヒロズコガ,,,,"Dryadaula angustivalva Lee, Hoare & Yang, 2023",,追加種,
++species-23187,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,caucasica,,(Zagulajev),1970,コーカサスマメヒロズコガ,,,,"Dryadaula caucasica (Zagulajev, 1970)",,追加種,
++species-23188,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,multifurcata,,Gaedike,2000,ウンモンマメヒロズコガ,,,,"Dryadaula multifurcata Gaedike, 2000",,追加種,
++species-23189,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,mirabilis,,"Park, Yagi & Hirowatari",2025,チチジマツマオレガ,,,,"Erechthias mirabilis Park, Yagi & Hirowatari, 2025",,追加種,
++species-23190,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,nidumicola,,"Park, Yagi & Hirowatari",2025,トリノスツマオレガ,,,,"Erechthias nidumicola Park, Yagi & Hirowatari, 2025",,追加種,
++species-23191,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,oculus,,"Park, Yagi & Hirowatari",2025,メダマモンツマオレガ,,,,"Erechthias oculus Park, Yagi & Hirowatari, 2025",,追加種,
++species-23192,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,flavimacula,,"Park, Yagi & Hirowatari",2025,キモンツマオレガ,,,,"Erechthias flavimacula Park, Yagi & Hirowatari, 2025",,追加種,
++species-23193,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,serena,,Sawada & Ohshima,2025,トチニセキンホソガ,,,,"Cameraria serena Sawada & Ohshima, 2025",,追加種,
++species-23194,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,riparia,,Sawada & Ohshima,2024,,,,,"Cameraria riparia Sawada & Ohshima, 2024",,追加種,
++species-23195,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,corni,,Sawada & Ohshima,2024,ヤマボウシニセキンホソガ,,,,"Cameraria corni Sawada & Ohshima, 2024",,追加種,
++species-23196,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,orientalis,,Park & Yagi,2024,,,,,"Dryadaula orientalis Park & Yagi, 2024",,追加種,
++species-23197,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,rhynchosiae,,"Yagi, Goto & Sohn",2024,,,,,"Caloptilia rhynchosiae Yagi, Goto & Sohn, 2024",,追加種,
++species-23198,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,badia,,Kitajima & Sakamaki,2021,オキナワコマルハキバガ,,,,"Meleonoma badia Kitajima & Sakamaki, 2021",,追加種,
++species-23199,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,obscurior,,Kitajima & Sakamaki,2021,ニセオキナワコマルハキバガ,,,,"Meleonoma obscurior Kitajima & Sakamaki, 2021",,追加種,
++species-23200,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,ochrocephala,,Kitajima & Sakamaki,2021,キガシラオキナワコマルハキバガ,,,,"Meleonoma ochrocephala Kitajima & Sakamaki, 2021",,追加種,
++species-23201,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,robustispina,,Wang,2020,ミツモンコマルハキバガ,,,,"Meleonoma robustispina Wang, 2020",,追加種,
++species-23202,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,tsushimaensis,,Kitajima & Sakamaki,2026,,,,,"Meleonoma tsushimaensis Kitajima & Sakamaki, 2026",,追加種,
++species-23203,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,yaeyamaensis,,Kitajima & Sakamaki,2026,,,,,"Meleonoma yaeyamaensis Kitajima & Sakamaki, 2026",,追加種,
++species-23204,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,cornea,,Roh & Byun,2019,ウスズミヒメヒロズコガ,,,,"Eudarcia cornea Roh & Byun, 2019",,追加種,
++species-23205,Meessiidae,ヒメヒロズコガ科,,,,,Agnathosia,,mendicella,,(Denis & Schiffermüller),1775,キタヒメヒロズコガ,,,,"Agnathosia mendicella (Denis & Schiffermüller, 1775)",,追加種,
++species-23206,Praydidae,ニセスガ科,,,,,Prays,,nephelomima,,Meyrick,1907,レモンニセスガ,,,,"Prays nephelomima Meyrick, 1907",,追加種,
+diff --git a/normalized_data/hostplants.csv b/normalized_data/hostplants.csv
+--- a/normalized_data/hostplants.csv
++++ b/normalized_data/hostplants.csv
+@@ -422,7 +422,6 @@
+ hostplant-000120,species-0116,イロハモミジ,ムクロジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000121,species-0118,キンミズヒキ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000122,species-0119,シラカンバ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+-hostplant-000123,species-0119,ナンキンナナカマド,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000124,species-0126,シラカンバ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000125,species-0133,クリ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000126,species-0135,ヤマモモ,ヤマモモ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+@@ -21425,3 +21424,106 @@
+ host-recheck-3760-maguwa,species-3760,マグワ,クワ科,飼育,,幼虫,船越・宮野 (2010) p. 100,岐阜県各務原市の河川敷でマグワの葉や枝から幼虫を確認 / 同じマグワを与えて飼育
+ host-recheck-6018-sakura,species-6018,サクラ類,バラ科,飼育,,幼虫,西原かよ子 (1995) p. 120,山本（1981）の飼育記録 / サクラの種・品種は不明
+ host-recheck-6018-kashi,species-6018,カシ類,ブナ科,文献,,幼虫,高島 昭 (2001) p. 36,種と観察条件は不明
++host-moth-literature-20261129-001,species-6161,サネカズラ,マツブサ科,野外（国内）,葉芽,幼虫,蝶と蛾 77(4): 185-188 (2026),福岡県で葉芽に穿入している幼虫1個体を確認した
++host-moth-literature-20261129-002,species-0095,カシワ,ブナ科,野外（国内）,枝,幼虫,蝶と蛾 77(3): 117-120 (2026),北海道で採集した小枝から成虫が羽化した
++host-moth-literature-20261129-003,species-1741,ネズミモチ,モクセイ科,野外（国内）,花蕾,幼虫,蝶と蛾 76(4): 179-187 (2025),花蕾の内部で幼虫が見つかった
++host-moth-literature-20261129-004,species-1741,トウネズミモチ,モクセイ科,野外（国内）,花蕾,幼虫,蝶と蛾 76(4): 179-187 (2025),花蕾の内部で幼虫が見つかった
++host-moth-literature-20261129-005,species-1741,シャシャンボ,ツツジ科,野外（国内）,花蕾,幼虫,蝶と蛾 76(4): 179-187 (2025),花蕾の内部で幼虫が見つかった
++host-moth-literature-20261129-006,species-1739,ヤマノイモ,ヤマノイモ科,野外（国内）,果実,幼虫,蝶と蛾 76(3): 147-150 (2025),茨城県と福岡県で果実内の幼虫が採集された
++host-moth-literature-20261129-007,species-1773,ミヤマイボタ,モクセイ科,野外（国内）,果実,幼虫,蝶と蛾 76(2): 63-65 (2025),山梨県で果実内の幼虫が採集された
++host-moth-literature-20261129-008,species-3179,ハンゲショウ,ドクダミ科,野外（国内）,茎,幼虫,蝶と蛾 76(4): 189-203 (2025),京都市で幼虫が茎の内部に穿入して摂食することを確認した
++host-moth-literature-20261129-009,species-2485,トベラ,トベラ科,飼育（国内）,葉,幼虫,蝶と蛾 76(1): 25-30 (2025),本州・平戸島の幼虫をトベラの葉で飼育して羽化させ、初めて寄主として報告した
++host-moth-literature-20261129-010,species-1064,ホソバハマアカザ,ヒユ科,野外（国内）,茎,幼虫,蝶と蛾 75(3-4): 121-124 (2024),有明海沿岸の干潟で幼虫による茎の虫えい形成を確認した
++host-moth-literature-20261129-011,species-0849,キノクニシオギク,キク科,野外（国内）,葉,幼虫,蝶と蛾 75(3-4): 129-133 (2024),三重県志摩市で幼虫を採集し、飼育して羽化を確認した / 幼虫は新葉をつづるか、1枚の葉を巻いて巣を作る
++host-moth-literature-20261129-012,species-1859,サワフタギ,ハイノキ科,野外（国内）,果実,幼虫,蝶と蛾 75(2): 61-63 (2024),兵庫県で被害果を採集し、飼育したところ本種の雄が羽化した
++host-moth-literature-20261129-013,species-2340,カンコノキ,コミカンソウ科,野外（国内）,果実,幼虫,蝶と蛾 75(1): 11-13 (2024),和歌山県友ヶ島で果実に穿入して摂食する幼虫を確認した
++host-moth-literature-20261129-014,species-23160,ドクニンジン,セリ科,野外（国内）,葉・花・果実・茎,幼虫,蝶と蛾 77(2): 103-116 (2026),北海道では幼虫が葉を巻いて巣をつくり、周囲の葉・花・果実を摂食した / 多発株では茎の表皮も摂食した
++host-moth-literature-20261129-015,species-0091,アベマキ,ブナ科,野外（国内）,,幼虫,昆蟲（ニューシリーズ） 27(3): 117-121 (2024),アベマキから採集した個体に基づく寄主記録
++host-moth-literature-20261129-016,species-1234,ソウシジュ,マメ科,野外（国内）,花,幼虫,Zootaxa 5890(1): 52-70 (2026),野外で採集した花から幼虫を得て飼育し、花組織の摂食を確認
++host-moth-literature-20261129-017,species-23174,ギンネム,マメ科,野外（国内）,花,幼虫,Zootaxa 5890(1): 52-70 (2026),野外で採集した花から幼虫を得て飼育し、花組織の摂食を確認
++host-moth-literature-20261129-018,species-23176,クスドイゲ,ヤナギ科,野外（国内）,若葉・果実,幼虫,Zootaxa 5660(4): 547-559 (2025),野外で採集した幼虫を飼育 / 福岡県では春世代が若葉をつづり、秋に出る世代は主に果実を食べる
++host-moth-literature-20261129-019,species-23180,テリハハマボウ,アオイ科,野外（国内）,葉,幼虫,Nota Lepidopterologica 47: 29-42 (2024),野外の寄主から幼虫を採集して飼育 / 若齢幼虫は潜葉し、成長すると葉の外に出て、葉脈を残して摂食する
++host-moth-literature-20261129-020,species-23185,シラカシ,ブナ科,野外（国内）,樹皮,幼虫,Zootaxa 5716(3): 349-364 (2025),シラカシの樹皮上で幼虫と巣を確認した / 幼虫は樹皮を食べる
++host-moth-literature-20261129-021,species-0735,ガンクビソウ,キク科,野外（国内）,葉,幼虫,Nota Lepidopterologica 47: 187-199 (2024),静岡県下田市の自生株で幼虫を採集し飼育 / 開花期の再調査で植物を同定し直し、2018年のホタルブクロの報告を訂正した
++host-moth-literature-20261129-022,species-0293,イソフジ,マメ科,野外（国内）,成熟した果実,幼虫,ZooKeys 1250: 13-48 (2025),小笠原諸島父島の大村海岸で採集したイソフジの成熟果から雄5頭が羽化した
++host-moth-literature-20261129-023,species-23193,トチノキ,ムクロジ科,野外（国内）,葉,幼虫,Biological Journal of the Linnean Society 146(4): blaf082 (2025),北海道八雲町で採集したトチノキから成虫が羽化した / 幼虫は葉の上面側に潜り、初期の線状の食痕が斑状に広がる
++host-moth-literature-20261129-024,species-23194,エゾノキヌヤナギ,ヤナギ科,野外（国内）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),北海道の札幌市・八雲町で採集されたエゾノキヌヤナギから成虫が羽化し、副基準標本となった
++host-moth-literature-20261129-025,species-23194,シダレヤナギ,ヤナギ科,野外（国内）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),札幌市で採集したシダレヤナギから成虫が羽化し、副基準標本となった
++host-moth-literature-20261129-026,species-23195,ヤマボウシ,ミズキ科,野外（国内）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),国内で幼虫がヤマボウシの葉に潜り、線状から斑状に広がる潜孔を作る
++host-moth-literature-20261129-027,species-23197,タンキリマメ属,マメ科,野外（国内）,葉,幼虫,Zootaxa 5446(3): 420-432 (2024),福岡市と熊本県宇城市で採集した幼虫を飼育し、羽化した成虫を副基準標本とした / 原報の寄主名は Rhynchosia tomentosa / 国内植物との種単位の対応は未確認
++host-moth-literature-20261129-028,species-1140,ウンシュウミカン,ミカン科,野外（国内）,果実,幼虫,蝶と蛾 69(1): 1-9 (2018),鹿児島県の栽培温室で早期に落果した果実から幼虫を飼育し、羽化した5頭のうち1頭を本種と同定した
++host-moth-literature-20261129-029,species-1140,カキノキ,カキノキ科,野外（国内）,形成層,幼虫,蝶と蛾 69(1): 1-9 (2018),広島県でカキノキの樹皮下から採集した幼虫を飼育し、形成層の摂食を確認した
++host-moth-literature-20261129-030,species-1145,ウンシュウミカン,ミカン科,野外（国内）,果実,幼虫,蝶と蛾 69(1): 1-9 (2018),鹿児島県の栽培温室で早期に落果した果実から幼虫を飼育し、羽化した5頭のうち4頭を本種と同定した
++host-moth-literature-20261129-031,species-3896,フカノキ,ウコギ科,野外（国内）,花序,幼虫,Pulex 103: 1056-1057 (2024),奄美大島でフカノキの花序を摂食していた幼虫を採集し、雌成虫1頭が羽化した
++host-moth-literature-20261129-032,species-2850,シラヤマギク,キク科,野外（国内）,花蕾,幼虫,Pulex 103: 1057-1059 (2024),長崎県平戸市の川内峠でシラヤマギクの花蕾から幼虫を採集し、雌成虫2頭が羽化した
++host-moth-literature-20261129-033,species-3254,ゴンズイ,ミツバウツギ科,野外（国内）,葉,幼虫,Pulex 103: 1057-1059 (2024),長崎県平戸市でゴンズイの葉から幼虫を採集し、雌成虫1頭が羽化した
++host-moth-literature-20261129-034,species-3118,オミナエシ,スイカズラ科,野外（国内）,花,幼虫,Pulex 103: 1057-1059 (2024),長崎県平戸市の川内峠でオミナエシの花から幼虫2頭を採集した / 羽化には至らず、ミトコンドリアCOI配列で種を同定した（LC852877）
++host-moth-literature-20261129-035,species-4943,ウバメガシ,ブナ科,野外（国内）,新芽,幼虫,Pulex 103: 1061-1062 (2024),対馬の2地点で新芽を糸で綴って摂食する幼虫を採集し、雄1頭と雌3頭が羽化した
++host-moth-literature-20261129-036,species-1032,ナチシダ,イノモトソウ科,野外（国内）,胞子,幼虫,Pulex 103: 1062-1063 (2024),福岡県嘉麻市でナチシダの胞子を摂食する幼虫を採集し、雄38頭と雌38頭が羽化した
++host-moth-literature-20261129-037,species-1786,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したトウネズミモチ由来の飼育標本 / 2010年7月28日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-038,species-1786,アケビ,アケビ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアケビ由来の飼育標本 / 2010年4月12日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-039,species-1786,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイロハモミジ由来の飼育標本 / 2010年5月9日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-040,species-1786,ヤマモモ,ヤマモモ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤマモモ由来の飼育標本 / 2011年4月1日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-041,species-1786,カツラ,カツラ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したカツラ由来の飼育標本 / 2012年5月14日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-042,species-1786,タブノキ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の上道灌濠で採集したタブノキ由来の飼育標本 / 2009年7月5日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-043,species-1795,アオキ,アオキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアオキ由来の飼育標本 / 2010年1月31日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-044,species-1795,イボタノキ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイボタノキ由来の飼育標本 / 2010年4月16日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-045,species-1804,イヌビワ,クワ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイヌビワ由来の飼育標本 / 2010年6月2日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-046,species-1811,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイロハモミジ由来の飼育標本 / 2010年5月7日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-047,species-1811,ウメ,バラ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したウメ由来の飼育標本 / 2011年5月12日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-048,species-1817,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイロハモミジ由来の飼育標本 / 2011年4月3日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-049,species-1812,チャノキ,ツバキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したチャノキ由来の飼育標本 / 2009年7月14日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-050,species-1812,ムベ,アケビ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したムベ由来の飼育標本 / 2009年7月17日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-051,species-1812,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したトウネズミモチ由来の飼育標本 / 2010年2月5日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-052,species-1812,アセビ,ツツジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアセビ由来の飼育標本 / 2010年3月22日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-053,species-1812,キヅタ,ウコギ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したキヅタ由来の飼育標本 / 2010年3月24日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-054,species-1812,サカキ,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサカキ由来の飼育標本 / 2010年4月14日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-055,species-1812,オリーブ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したオリーブ由来の飼育標本 / 2011年2月12日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-056,species-1812,シロダモ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したシロダモ由来の飼育標本 / 2011年6月25日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-057,species-1812,クヌギ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したクヌギ由来の飼育標本 / 2011年8月5日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-058,species-1812,サンショウ,ミカン科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサンショウ由来の飼育標本 / 2011年8月8日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-059,species-1812,ヤブニッケイ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤブニッケイ由来の飼育標本 / 2011年8月20日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-060,species-1853,カキノキ,カキノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したカキノキ由来の飼育標本 / 2009年9月9日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-061,species-1853,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したトウネズミモチ由来の飼育標本 / 2010年4月3日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-062,species-1853,ツルグミ,グミ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したツルグミ由来の飼育標本 / 2010年4月16日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-063,species-1853,キヅタ,ウコギ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したキヅタ由来の飼育標本 / 2010年4月21日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-064,species-1853,サカキ,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサカキ由来の飼育標本 / 2010年4月23日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-065,species-1853,タブノキ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したタブノキ由来の飼育標本 / 2010年4月25日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-066,species-1853,クスノキ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したクスノキ由来の飼育標本 / 2010年4月26日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-067,species-1853,サザンカ,ツバキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサザンカ由来の飼育標本 / 2010年4月27日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-068,species-1853,チャノキ,ツバキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したチャノキ由来の飼育標本 / 2010年5月5日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-069,species-1853,ヒサカキ,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヒサカキ由来の飼育標本 / 2010年5月5日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-070,species-1853,アセビ,ツツジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアセビ由来の飼育標本 / 2010年5月9日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-071,species-1853,ヤブニッケイ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤブニッケイ由来の飼育標本 / 2011年3月30日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-072,species-1853,ヤマモモ,ヤマモモ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤマモモ由来の飼育標本 / 2011年4月6日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-073,species-1853,スダジイ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したスダジイ由来の飼育標本 / 2011年4月22日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-074,species-1853,モッコク,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したモッコク由来の飼育標本 / 2011年5月13日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-075,species-1853,サンゴジュ,ガマズミ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサンゴジュ由来の飼育標本 / 2011年5月23日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-076,species-1853,ナツミカン,ミカン科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したナツミカン由来の飼育標本 / 2011年6月10日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-077,species-0467,マテバシイ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑で得たマテバシイ由来の飼育標本 / 2012年11月26日と27日に雌成虫が各1頭羽化した / （原報146頁）
++host-moth-literature-20261129-078,species-0461,ケヤキ,ニレ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でケヤキから得た雄成虫2頭が2012年8月13日に羽化した / 著者らはフジ由来の標本と比較し、本種と同定した / （原報146頁）
++host-moth-literature-20261129-079,species-0594,ナツミカン,ミカン科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のナツミカン由来の飼育個体が2011年6月17～22日に羽化した / （原報147頁）
++host-moth-literature-20261129-080,species-1695,クヌギ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のクヌギ由来の雌成虫が2012年6月19日、9月10日、10月6日に各1頭羽化した / （原報159頁）
++host-moth-literature-20261129-081,species-2443,イヌビワ,クワ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のイヌビワ由来の個体が2011年6月25日、27日および10月4日に羽化した / （原報168頁）
++host-moth-literature-20261129-082,species-2565,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でトウネズミモチから得た雄成虫1頭が2009年9月16日に羽化した / （原報169頁）
++host-moth-literature-20261129-083,species-2862,サンゴジュ,ガマズミ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居大道庭園のサンゴジュ由来の飼育個体が2012年8月29日から9月14日にかけて羽化した / （原報172頁）
++host-moth-literature-20261129-084,species-3333,カラスウリ,ウリ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のカラスウリ由来の飼育個体が2010年10月22日から11月7日にかけて羽化した / （原報179頁）
++host-moth-literature-20261129-085,species-3327,オリーブ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のオリーブ由来の個体から2010年7月7日に雌1頭、12月3日に雄1頭が羽化した / （原報179頁）
++host-moth-literature-20261129-086,species-3671,ゴヨウマツ,マツ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の生物学研究所で2011年10月4日にゴヨウマツ上の中齢幼虫2頭を記録した / 著者らは本種で初めてのゴヨウマツの寄主記録として報告した / （原報184頁）
++host-moth-literature-20261129-087,species-3769,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑で2010年6月22日にイロハモミジから中齢幼虫1頭を採集した / 翌年4月10日に羽化した / （原報186頁）
++host-moth-literature-20261129-088,species-4442,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の中道灌濠で2009年11月にイロハモミジから若齢幼虫1頭を得た / 越冬後、3月に摂食を再開し4月下旬に羽化した / （原報194頁）
++host-moth-literature-20261129-089,species-4483,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でトウネズミモチから得た雄成虫1頭が2011年9月20日に羽化した / （原報194頁）
++host-moth-literature-20261129-090,species-5690,ビワ,バラ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上南通りで得たビワ由来の個体が2010年5月と6月に羽化した / （原報211頁）
++host-moth-literature-20261129-091,species-5690,イヌビワ,クワ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の生物学研究所で2010年5月20日にイヌビワ上の若齢から中齢の幼虫を多数確認した / 原報が新たな寄主植物として報告した / （原報211頁）
++host-moth-literature-20261129-092,species-5741,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でトウネズミモチから得た雄成虫1頭が2010年6月12日に羽化した / （原報211頁）
++host-moth-literature-20261129-093,species-0117,カシワ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),北海道のカシワ由来標本で確認
++host-moth-literature-20261129-094,species-0117,ミズナラ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),長野県と大分県で採集した幼虫を飼育し、成虫を確認
++host-moth-literature-20261129-095,species-0117,コナラ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),対馬でコナラの葉から幼虫を採集
++host-moth-literature-20261129-096,species-0117,クヌギ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),大分県でクヌギから幼虫を採集して飼育し、成虫を確認
++host-moth-literature-20261129-097,species-20446,ハマナス,バラ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),北海道各地で幼虫を採集して飼育し、成虫を確認
++host-moth-literature-20261129-098,species-20446,ノイバラ,バラ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),本州と九州で葉から採集した幼虫を飼育し、成虫を確認
++host-moth-literature-20261129-099,species-20446,サンショウバラ,バラ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),山梨県と静岡県で採集した幼虫を飼育し、成虫を確認
++host-moth-literature-20261129-100,species-20446,カラフトイバラ,バラ科,文献（国内・明記）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),原著の生態の項に日本産の寄主として記載
++host-moth-literature-20261129-101,species-0119,ダケカンバ,カバノキ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),北海道倶知安町でダケカンバの葉から幼虫を採集し、飼育した成虫を同定した
++host-moth-literature-20261129-102,species-23206,キクチレモン,ミカン科,野外（国内）,花蕾・幼果・葉,幼虫,Applied Entomology and Zoology 61(4): 575-588 (2026),小笠原諸島父島で栽培されている菊池レモンで、幼虫が花蕾と若い果実に食入し、葉も摂食することを野外で確認
++host-moth-literature-20261129-103,species-23194,オオタチヤナギ,ヤナギ科,文献（国内・明記）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),国内の寄主として原報186頁に記載
+diff --git a/public/hostplants.csv b/public/hostplants.csv
+--- a/public/hostplants.csv
++++ b/public/hostplants.csv
+@@ -422,7 +422,6 @@
+ hostplant-000120,species-0116,イロハモミジ,ムクロジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000121,species-0118,キンミズヒキ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000122,species-0119,シラカンバ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+-hostplant-000123,species-0119,ナンキンナナカマド,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000124,species-0126,シラカンバ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000125,species-0133,クリ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+ hostplant-000126,species-0135,ヤマモモ,ヤマモモ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+@@ -21425,3 +21424,106 @@
+ host-recheck-3760-maguwa,species-3760,マグワ,クワ科,飼育,,幼虫,船越・宮野 (2010) p. 100,岐阜県各務原市の河川敷でマグワの葉や枝から幼虫を確認 / 同じマグワを与えて飼育
+ host-recheck-6018-sakura,species-6018,サクラ類,バラ科,飼育,,幼虫,西原かよ子 (1995) p. 120,山本（1981）の飼育記録 / サクラの種・品種は不明
+ host-recheck-6018-kashi,species-6018,カシ類,ブナ科,文献,,幼虫,高島 昭 (2001) p. 36,種と観察条件は不明
++host-moth-literature-20261129-001,species-6161,サネカズラ,マツブサ科,野外（国内）,葉芽,幼虫,蝶と蛾 77(4): 185-188 (2026),福岡県で葉芽に穿入している幼虫1個体を確認した
++host-moth-literature-20261129-002,species-0095,カシワ,ブナ科,野外（国内）,枝,幼虫,蝶と蛾 77(3): 117-120 (2026),北海道で採集した小枝から成虫が羽化した
++host-moth-literature-20261129-003,species-1741,ネズミモチ,モクセイ科,野外（国内）,花蕾,幼虫,蝶と蛾 76(4): 179-187 (2025),花蕾の内部で幼虫が見つかった
++host-moth-literature-20261129-004,species-1741,トウネズミモチ,モクセイ科,野外（国内）,花蕾,幼虫,蝶と蛾 76(4): 179-187 (2025),花蕾の内部で幼虫が見つかった
++host-moth-literature-20261129-005,species-1741,シャシャンボ,ツツジ科,野外（国内）,花蕾,幼虫,蝶と蛾 76(4): 179-187 (2025),花蕾の内部で幼虫が見つかった
++host-moth-literature-20261129-006,species-1739,ヤマノイモ,ヤマノイモ科,野外（国内）,果実,幼虫,蝶と蛾 76(3): 147-150 (2025),茨城県と福岡県で果実内の幼虫が採集された
++host-moth-literature-20261129-007,species-1773,ミヤマイボタ,モクセイ科,野外（国内）,果実,幼虫,蝶と蛾 76(2): 63-65 (2025),山梨県で果実内の幼虫が採集された
++host-moth-literature-20261129-008,species-3179,ハンゲショウ,ドクダミ科,野外（国内）,茎,幼虫,蝶と蛾 76(4): 189-203 (2025),京都市で幼虫が茎の内部に穿入して摂食することを確認した
++host-moth-literature-20261129-009,species-2485,トベラ,トベラ科,飼育（国内）,葉,幼虫,蝶と蛾 76(1): 25-30 (2025),本州・平戸島の幼虫をトベラの葉で飼育して羽化させ、初めて寄主として報告した
++host-moth-literature-20261129-010,species-1064,ホソバハマアカザ,ヒユ科,野外（国内）,茎,幼虫,蝶と蛾 75(3-4): 121-124 (2024),有明海沿岸の干潟で幼虫による茎の虫えい形成を確認した
++host-moth-literature-20261129-011,species-0849,キノクニシオギク,キク科,野外（国内）,葉,幼虫,蝶と蛾 75(3-4): 129-133 (2024),三重県志摩市で幼虫を採集し、飼育して羽化を確認した / 幼虫は新葉をつづるか、1枚の葉を巻いて巣を作る
++host-moth-literature-20261129-012,species-1859,サワフタギ,ハイノキ科,野外（国内）,果実,幼虫,蝶と蛾 75(2): 61-63 (2024),兵庫県で被害果を採集し、飼育したところ本種の雄が羽化した
++host-moth-literature-20261129-013,species-2340,カンコノキ,コミカンソウ科,野外（国内）,果実,幼虫,蝶と蛾 75(1): 11-13 (2024),和歌山県友ヶ島で果実に穿入して摂食する幼虫を確認した
++host-moth-literature-20261129-014,species-23160,ドクニンジン,セリ科,野外（国内）,葉・花・果実・茎,幼虫,蝶と蛾 77(2): 103-116 (2026),北海道では幼虫が葉を巻いて巣をつくり、周囲の葉・花・果実を摂食した / 多発株では茎の表皮も摂食した
++host-moth-literature-20261129-015,species-0091,アベマキ,ブナ科,野外（国内）,,幼虫,昆蟲（ニューシリーズ） 27(3): 117-121 (2024),アベマキから採集した個体に基づく寄主記録
++host-moth-literature-20261129-016,species-1234,ソウシジュ,マメ科,野外（国内）,花,幼虫,Zootaxa 5890(1): 52-70 (2026),野外で採集した花から幼虫を得て飼育し、花組織の摂食を確認
++host-moth-literature-20261129-017,species-23174,ギンネム,マメ科,野外（国内）,花,幼虫,Zootaxa 5890(1): 52-70 (2026),野外で採集した花から幼虫を得て飼育し、花組織の摂食を確認
++host-moth-literature-20261129-018,species-23176,クスドイゲ,ヤナギ科,野外（国内）,若葉・果実,幼虫,Zootaxa 5660(4): 547-559 (2025),野外で採集した幼虫を飼育 / 福岡県では春世代が若葉をつづり、秋に出る世代は主に果実を食べる
++host-moth-literature-20261129-019,species-23180,テリハハマボウ,アオイ科,野外（国内）,葉,幼虫,Nota Lepidopterologica 47: 29-42 (2024),野外の寄主から幼虫を採集して飼育 / 若齢幼虫は潜葉し、成長すると葉の外に出て、葉脈を残して摂食する
++host-moth-literature-20261129-020,species-23185,シラカシ,ブナ科,野外（国内）,樹皮,幼虫,Zootaxa 5716(3): 349-364 (2025),シラカシの樹皮上で幼虫と巣を確認した / 幼虫は樹皮を食べる
++host-moth-literature-20261129-021,species-0735,ガンクビソウ,キク科,野外（国内）,葉,幼虫,Nota Lepidopterologica 47: 187-199 (2024),静岡県下田市の自生株で幼虫を採集し飼育 / 開花期の再調査で植物を同定し直し、2018年のホタルブクロの報告を訂正した
++host-moth-literature-20261129-022,species-0293,イソフジ,マメ科,野外（国内）,成熟した果実,幼虫,ZooKeys 1250: 13-48 (2025),小笠原諸島父島の大村海岸で採集したイソフジの成熟果から雄5頭が羽化した
++host-moth-literature-20261129-023,species-23193,トチノキ,ムクロジ科,野外（国内）,葉,幼虫,Biological Journal of the Linnean Society 146(4): blaf082 (2025),北海道八雲町で採集したトチノキから成虫が羽化した / 幼虫は葉の上面側に潜り、初期の線状の食痕が斑状に広がる
++host-moth-literature-20261129-024,species-23194,エゾノキヌヤナギ,ヤナギ科,野外（国内）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),北海道の札幌市・八雲町で採集されたエゾノキヌヤナギから成虫が羽化し、副基準標本となった
++host-moth-literature-20261129-025,species-23194,シダレヤナギ,ヤナギ科,野外（国内）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),札幌市で採集したシダレヤナギから成虫が羽化し、副基準標本となった
++host-moth-literature-20261129-026,species-23195,ヤマボウシ,ミズキ科,野外（国内）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),国内で幼虫がヤマボウシの葉に潜り、線状から斑状に広がる潜孔を作る
++host-moth-literature-20261129-027,species-23197,タンキリマメ属,マメ科,野外（国内）,葉,幼虫,Zootaxa 5446(3): 420-432 (2024),福岡市と熊本県宇城市で採集した幼虫を飼育し、羽化した成虫を副基準標本とした / 原報の寄主名は Rhynchosia tomentosa / 国内植物との種単位の対応は未確認
++host-moth-literature-20261129-028,species-1140,ウンシュウミカン,ミカン科,野外（国内）,果実,幼虫,蝶と蛾 69(1): 1-9 (2018),鹿児島県の栽培温室で早期に落果した果実から幼虫を飼育し、羽化した5頭のうち1頭を本種と同定した
++host-moth-literature-20261129-029,species-1140,カキノキ,カキノキ科,野外（国内）,形成層,幼虫,蝶と蛾 69(1): 1-9 (2018),広島県でカキノキの樹皮下から採集した幼虫を飼育し、形成層の摂食を確認した
++host-moth-literature-20261129-030,species-1145,ウンシュウミカン,ミカン科,野外（国内）,果実,幼虫,蝶と蛾 69(1): 1-9 (2018),鹿児島県の栽培温室で早期に落果した果実から幼虫を飼育し、羽化した5頭のうち4頭を本種と同定した
++host-moth-literature-20261129-031,species-3896,フカノキ,ウコギ科,野外（国内）,花序,幼虫,Pulex 103: 1056-1057 (2024),奄美大島でフカノキの花序を摂食していた幼虫を採集し、雌成虫1頭が羽化した
++host-moth-literature-20261129-032,species-2850,シラヤマギク,キク科,野外（国内）,花蕾,幼虫,Pulex 103: 1057-1059 (2024),長崎県平戸市の川内峠でシラヤマギクの花蕾から幼虫を採集し、雌成虫2頭が羽化した
++host-moth-literature-20261129-033,species-3254,ゴンズイ,ミツバウツギ科,野外（国内）,葉,幼虫,Pulex 103: 1057-1059 (2024),長崎県平戸市でゴンズイの葉から幼虫を採集し、雌成虫1頭が羽化した
++host-moth-literature-20261129-034,species-3118,オミナエシ,スイカズラ科,野外（国内）,花,幼虫,Pulex 103: 1057-1059 (2024),長崎県平戸市の川内峠でオミナエシの花から幼虫2頭を採集した / 羽化には至らず、ミトコンドリアCOI配列で種を同定した（LC852877）
++host-moth-literature-20261129-035,species-4943,ウバメガシ,ブナ科,野外（国内）,新芽,幼虫,Pulex 103: 1061-1062 (2024),対馬の2地点で新芽を糸で綴って摂食する幼虫を採集し、雄1頭と雌3頭が羽化した
++host-moth-literature-20261129-036,species-1032,ナチシダ,イノモトソウ科,野外（国内）,胞子,幼虫,Pulex 103: 1062-1063 (2024),福岡県嘉麻市でナチシダの胞子を摂食する幼虫を採集し、雄38頭と雌38頭が羽化した
++host-moth-literature-20261129-037,species-1786,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したトウネズミモチ由来の飼育標本 / 2010年7月28日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-038,species-1786,アケビ,アケビ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアケビ由来の飼育標本 / 2010年4月12日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-039,species-1786,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイロハモミジ由来の飼育標本 / 2010年5月9日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-040,species-1786,ヤマモモ,ヤマモモ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤマモモ由来の飼育標本 / 2011年4月1日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-041,species-1786,カツラ,カツラ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したカツラ由来の飼育標本 / 2012年5月14日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-042,species-1786,タブノキ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の上道灌濠で採集したタブノキ由来の飼育標本 / 2009年7月5日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-043,species-1795,アオキ,アオキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアオキ由来の飼育標本 / 2010年1月31日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-044,species-1795,イボタノキ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイボタノキ由来の飼育標本 / 2010年4月16日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-045,species-1804,イヌビワ,クワ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイヌビワ由来の飼育標本 / 2010年6月2日羽化の記録がある（原報160頁）
++host-moth-literature-20261129-046,species-1811,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイロハモミジ由来の飼育標本 / 2010年5月7日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-047,species-1811,ウメ,バラ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したウメ由来の飼育標本 / 2011年5月12日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-048,species-1817,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したイロハモミジ由来の飼育標本 / 2011年4月3日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-049,species-1812,チャノキ,ツバキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したチャノキ由来の飼育標本 / 2009年7月14日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-050,species-1812,ムベ,アケビ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したムベ由来の飼育標本 / 2009年7月17日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-051,species-1812,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したトウネズミモチ由来の飼育標本 / 2010年2月5日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-052,species-1812,アセビ,ツツジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアセビ由来の飼育標本 / 2010年3月22日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-053,species-1812,キヅタ,ウコギ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したキヅタ由来の飼育標本 / 2010年3月24日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-054,species-1812,サカキ,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサカキ由来の飼育標本 / 2010年4月14日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-055,species-1812,オリーブ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したオリーブ由来の飼育標本 / 2011年2月12日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-056,species-1812,シロダモ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したシロダモ由来の飼育標本 / 2011年6月25日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-057,species-1812,クヌギ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したクヌギ由来の飼育標本 / 2011年8月5日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-058,species-1812,サンショウ,ミカン科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサンショウ由来の飼育標本 / 2011年8月8日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-059,species-1812,ヤブニッケイ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤブニッケイ由来の飼育標本 / 2011年8月20日羽化の記録がある（原報161頁）
++host-moth-literature-20261129-060,species-1853,カキノキ,カキノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したカキノキ由来の飼育標本 / 2009年9月9日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-061,species-1853,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したトウネズミモチ由来の飼育標本 / 2010年4月3日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-062,species-1853,ツルグミ,グミ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したツルグミ由来の飼育標本 / 2010年4月16日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-063,species-1853,キヅタ,ウコギ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したキヅタ由来の飼育標本 / 2010年4月21日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-064,species-1853,サカキ,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサカキ由来の飼育標本 / 2010年4月23日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-065,species-1853,タブノキ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したタブノキ由来の飼育標本 / 2010年4月25日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-066,species-1853,クスノキ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したクスノキ由来の飼育標本 / 2010年4月26日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-067,species-1853,サザンカ,ツバキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサザンカ由来の飼育標本 / 2010年4月27日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-068,species-1853,チャノキ,ツバキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したチャノキ由来の飼育標本 / 2010年5月5日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-069,species-1853,ヒサカキ,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヒサカキ由来の飼育標本 / 2010年5月5日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-070,species-1853,アセビ,ツツジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したアセビ由来の飼育標本 / 2010年5月9日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-071,species-1853,ヤブニッケイ,クスノキ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤブニッケイ由来の飼育標本 / 2011年3月30日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-072,species-1853,ヤマモモ,ヤマモモ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したヤマモモ由来の飼育標本 / 2011年4月6日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-073,species-1853,スダジイ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したスダジイ由来の飼育標本 / 2011年4月22日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-074,species-1853,モッコク,モッコク科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したモッコク由来の飼育標本 / 2011年5月13日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-075,species-1853,サンゴジュ,ガマズミ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したサンゴジュ由来の飼育標本 / 2011年5月23日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-076,species-1853,ナツミカン,ミカン科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上御苑で採集したナツミカン由来の飼育標本 / 2011年6月10日羽化の記録がある（原報162頁）
++host-moth-literature-20261129-077,species-0467,マテバシイ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑で得たマテバシイ由来の飼育標本 / 2012年11月26日と27日に雌成虫が各1頭羽化した / （原報146頁）
++host-moth-literature-20261129-078,species-0461,ケヤキ,ニレ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でケヤキから得た雄成虫2頭が2012年8月13日に羽化した / 著者らはフジ由来の標本と比較し、本種と同定した / （原報146頁）
++host-moth-literature-20261129-079,species-0594,ナツミカン,ミカン科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のナツミカン由来の飼育個体が2011年6月17～22日に羽化した / （原報147頁）
++host-moth-literature-20261129-080,species-1695,クヌギ,ブナ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のクヌギ由来の雌成虫が2012年6月19日、9月10日、10月6日に各1頭羽化した / （原報159頁）
++host-moth-literature-20261129-081,species-2443,イヌビワ,クワ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のイヌビワ由来の個体が2011年6月25日、27日および10月4日に羽化した / （原報168頁）
++host-moth-literature-20261129-082,species-2565,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でトウネズミモチから得た雄成虫1頭が2009年9月16日に羽化した / （原報169頁）
++host-moth-literature-20261129-083,species-2862,サンゴジュ,ガマズミ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居大道庭園のサンゴジュ由来の飼育個体が2012年8月29日から9月14日にかけて羽化した / （原報172頁）
++host-moth-literature-20261129-084,species-3333,カラスウリ,ウリ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のカラスウリ由来の飼育個体が2010年10月22日から11月7日にかけて羽化した / （原報179頁）
++host-moth-literature-20261129-085,species-3327,オリーブ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑のオリーブ由来の個体から2010年7月7日に雌1頭、12月3日に雄1頭が羽化した / （原報179頁）
++host-moth-literature-20261129-086,species-3671,ゴヨウマツ,マツ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の生物学研究所で2011年10月4日にゴヨウマツ上の中齢幼虫2頭を記録した / 著者らは本種で初めてのゴヨウマツの寄主記録として報告した / （原報184頁）
++host-moth-literature-20261129-087,species-3769,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑で2010年6月22日にイロハモミジから中齢幼虫1頭を採集した / 翌年4月10日に羽化した / （原報186頁）
++host-moth-literature-20261129-088,species-4442,イロハモミジ,ムクロジ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の中道灌濠で2009年11月にイロハモミジから若齢幼虫1頭を得た / 越冬後、3月に摂食を再開し4月下旬に羽化した / （原報194頁）
++host-moth-literature-20261129-089,species-4483,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でトウネズミモチから得た雄成虫1頭が2011年9月20日に羽化した / （原報194頁）
++host-moth-literature-20261129-090,species-5690,ビワ,バラ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の吹上南通りで得たビワ由来の個体が2010年5月と6月に羽化した / （原報211頁）
++host-moth-literature-20261129-091,species-5690,イヌビワ,クワ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居の生物学研究所で2010年5月20日にイヌビワ上の若齢から中齢の幼虫を多数確認した / 原報が新たな寄主植物として報告した / （原報211頁）
++host-moth-literature-20261129-092,species-5741,トウネズミモチ,モクセイ科,野外（国内）,,幼虫,国立科学博物館専報 50: 129-237 (2014),皇居吹上御苑でトウネズミモチから得た雄成虫1頭が2010年6月12日に羽化した / （原報211頁）
++host-moth-literature-20261129-093,species-0117,カシワ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),北海道のカシワ由来標本で確認
++host-moth-literature-20261129-094,species-0117,ミズナラ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),長野県と大分県で採集した幼虫を飼育し、成虫を確認
++host-moth-literature-20261129-095,species-0117,コナラ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),対馬でコナラの葉から幼虫を採集
++host-moth-literature-20261129-096,species-0117,クヌギ,ブナ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),大分県でクヌギから幼虫を採集して飼育し、成虫を確認
++host-moth-literature-20261129-097,species-20446,ハマナス,バラ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),北海道各地で幼虫を採集して飼育し、成虫を確認
++host-moth-literature-20261129-098,species-20446,ノイバラ,バラ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),本州と九州で葉から採集した幼虫を飼育し、成虫を確認
++host-moth-literature-20261129-099,species-20446,サンショウバラ,バラ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),山梨県と静岡県で採集した幼虫を飼育し、成虫を確認
++host-moth-literature-20261129-100,species-20446,カラフトイバラ,バラ科,文献（国内・明記）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),原著の生態の項に日本産の寄主として記載
++host-moth-literature-20261129-101,species-0119,ダケカンバ,カバノキ科,野外（国内）,葉,幼虫,Zootaxa 4706(2): 201-230 (2019),北海道倶知安町でダケカンバの葉から幼虫を採集し、飼育した成虫を同定した
++host-moth-literature-20261129-102,species-23206,キクチレモン,ミカン科,野外（国内）,花蕾・幼果・葉,幼虫,Applied Entomology and Zoology 61(4): 575-588 (2026),小笠原諸島父島で栽培されている菊池レモンで、幼虫が花蕾と若い果実に食入し、葉も摂食することを野外で確認
++host-moth-literature-20261129-103,species-23194,オオタチヤナギ,ヤナギ科,文献（国内・明記）,葉,幼虫,Zootaxa 5410(2): 177-198 (2024),国内の寄主として原報186頁に記載
+diff --git a/normalized_data/general_notes.csv b/normalized_data/general_notes.csv
+--- a/normalized_data/general_notes.csv
++++ b/normalized_data/general_notes.csv
+@@ -8286,3 +8286,61 @@
+ note-nov27-season-4751,species-4751,出現時期,成虫は6〜8月に得られている。年2化と考えられるが、詳しい化性は不明。,日本産蛾類標準図鑑2,151,
+ note-nov27-season-4752,species-4752,出現時期,沖縄島で成虫が7月と9月に得られている。,日本産蛾類標準図鑑2,151,
+ note-nov27-season-4753,species-4753,出現時期,成虫は7〜8月に出現する。,日本産蛾類標準図鑑2,151,
++note-moth-literature-20261129-001,species-23160,分類・分布,北海道から日本初記録。,蝶と蛾 77(2): 103-116 (2026),103-116,2026
++note-moth-literature-20261129-002,species-1230,分類・分布,Oku（2003）の Macrobathra sp. 1は本種と同定された。,蝶と蛾 76(2): 57-62 (2025),57-62,2025
++note-moth-literature-20261129-003,species-23161,分類・分布,東京都高尾山麓で得られた標本から新種記載された。,蝶と蛾 75(3-4): 109-119 (2024),109-119,2024
++note-moth-literature-20261129-004,species-23162,分類・分布,長崎県から日本初記録。,蝶と蛾 77(4): 163-166 (2026),163-166,2026
++note-moth-literature-20261129-005,species-23163,分類・分布,成虫標本と交尾器に基づく日本初記録。,蝶と蛾 77(3): 153-154 (2026),153-154,2026
++note-moth-literature-20261129-006,species-23164,分類・分布,雌成虫の標本に基づく日本初記録。,蝶と蛾 76(4): 173-174 (2025),173-174,2025
++note-moth-literature-20261129-007,species-23165,分類・分布,九州北部から日本初記録。原報では幼生期は不明。,蝶と蛾 76(4): 163-167 (2025),163-167,2025
++note-moth-literature-20261129-008,species-23166,分類・分布,日本初記録。原報は雄の形態と交尾器を記載した。,蝶と蛾 76(3): 87-91 (2025),87-91,2025
++note-moth-literature-20261129-009,species-23167,分類・分布,日本初記録。,蝶と蛾 76(2): 75-80 (2025),75-80,2025
++note-moth-literature-20261129-010,species-23168,分類・分布,北海道・本州・四国から日本初記録。,蝶と蛾 76(1): 1-3 (2025),1-3,2025
++note-moth-literature-20261129-011,species-23169,分類・分布,四国から新種記載された。徳島市と三好市剣山の標本が副基準標本に指定されている。,Tinea 28(1): 53-55 (2026),53-55,2026
++note-moth-literature-20261129-012,species-23170,分類・分布,中央アルプスの高山帯から新種記載された。,Tinea 27(5): 428-430 (2025),428-430,2025
++note-moth-literature-20261129-013,species-23171,分類・分布,奄美大島で採集され、日本から初めて記録された。,昆蟲（ニューシリーズ） 29(1): 21-23 (2026),21-23,2026
++note-moth-literature-20261129-014,species-23172,分類・分布,沖縄県西表島の標本に基づいて記載された。Ancylophyes 属の日本初記録。,蝶と蛾 77(1): 9-11 (2026),9-11,2026
++note-moth-literature-20261129-015,species-23173,分類・分布,"山梨県の鋸岳（標高2,560 m）の標本に基づいて記載された。",蝶と蛾 75(3-4): 125-127 (2024),125-127,2024
++note-moth-literature-20261129-016,species-1234,分類・分布,Nasu et al. (2020) が Gisilia sp. として報告した種に学名が付された。原報ではカザリバガ科のコブカザリバガ亜科に置かれている。,Zootaxa 5890(1): 52-70 (2026),56-64,2026
++note-moth-literature-20261129-017,species-23174,分類・分布,小笠原諸島と琉球列島からの日本初記録。原報ではカザリバガ科のコブカザリバガ亜科に置かれている。,Zootaxa 5890(1): 52-70 (2026),64-66,2026
++note-moth-literature-20261129-018,species-23175,分類・分布,石垣島と西表島の標本に基づく新種。幼生期は不明。,Zootaxa 5853(2): 229-244 (2026),232-234,2026
++note-moth-literature-20261129-019,species-23176,分類・分布,岡山・山口・高知・福岡の標本に基づく新種。,Zootaxa 5660(4): 547-559 (2025),549-553,2025
++note-moth-literature-20261129-020,species-23177,分類・分布,沖縄本島北部の標本に基づく新種。タイプ産地は東村高江。,Zootaxa 5637(1): 155-166 (2025),159-165,2025
++note-moth-literature-20261129-021,species-23178,分類・分布,本州・四国・対馬・九州から記録。Miyano (2022) の Scythropiodes sp. 1に該当する。,Zootaxa 5716(3): 349-364 (2025),352-356,2025
++note-moth-literature-20261129-022,species-23179,分類・分布,北海道・本州・四国・九州から記録。Miyano (2022) の Scythropiodes sp. 2に該当する。Sakamaki (2013) の未同定種との関係は、標本の再検討が必要とされている。,Zootaxa 5716(3): 349-364 (2025),356-359,2025
++note-moth-literature-20261129-023,species-23180,分類・分布,父島と母島で成虫を確認。兄島と向島の記録は食痕による推定。,Nota Lepidopterologica 47: 29-42 (2024),29-42,2024
++note-moth-literature-20261129-024,species-23181,分類・分布,沖縄本島南城市糸数の成虫に基づく新種。Douglasiidae の日本初記録。,Nota Lepidopterologica 49: 97-108 (2026),97-108,2026
++note-moth-literature-20261129-025,species-23182,分類・分布,小笠原諸島の標本に基づく新種。母島で採集した蘚類から成虫が羽化した。幼虫の摂食は直接観察されていない。,Zootaxa 5543(1): 83-96 (2024),85-88,2024
++note-moth-literature-20261129-026,species-23183,分類・分布,小笠原諸島の標本に基づく新種。母島で採集した蘚類から成虫が羽化した。コセンダングサ類への訪花は成虫の記録。,Zootaxa 5543(1): 83-96 (2024),88-92,2024
++note-moth-literature-20261129-027,species-23184,分類・分布,本州の標本に基づく日本初記録。原報では幼虫の寄主植物は未確認。,Zootaxa 5637(1): 155-166 (2025),157-158,2025
++note-moth-literature-20261129-028,species-23185,分類・分布,原記載時の属は Scythropiodes。日本で Miyano (2022) が Scythropiodes sp. 3と報告した種に対応する。,Zootaxa 5716(3): 349-364 (2025),359-362,2025
++note-moth-literature-20261129-029,species-0735,分類・分布,Suzuki et al. (2018) の未同定種に学名が付された。原記載はアトヒゲコガ類をホソハマキモドキガ科アトヒゲコガ亜科に置く。,Nota Lepidopterologica 47: 187-199 (2024),187-199,2024
++note-moth-literature-20261129-030,species-23186,分類・分布,本州・四国・九州から日本で初めて記録された。,Zootaxa 5878(3): 345-365 (2026),356-357,2026
++note-moth-literature-20261129-031,species-23187,分類・分布,北海道から日本で初めて記録された。,Zootaxa 5878(3): 345-365 (2026),357-359,2026
++note-moth-literature-20261129-032,species-23188,分類・分布,対馬・奄美大島・沖縄島から日本で初めて記録された。,Zootaxa 5878(3): 345-365 (2026),359-363,2026
++note-moth-literature-20261129-033,species-0228,生態情報,幼虫は枯れ木の樹皮上に生じた Xylobolus 属菌の子実体を食べる。北九州市では、この菌から成虫が羽化した。,Zootaxa 5878(3): 345-365 (2026),353,2026
++note-moth-literature-20261129-034,species-23189,分類・分布,小笠原諸島の父島をタイプ産地とする。原記載では幼虫の餌は不明。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-035,species-23190,分類・分布,正基準標本の産地は小笠原諸島の父島。菌類 Ganoderma orbiforme から成虫1頭が羽化し、オナガミズナギドリの巣からも成虫が得られた。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-036,species-23191,分類・分布,正基準標本の産地は小笠原諸島の母島。林床の落葉層から雌1頭が羽化したが、原記載では幼虫の餌は不明。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-037,species-23192,分類・分布,小笠原諸島の父島で採集した枯れ木から正基準標本が羽化した。小笠原諸島のほか八丈島にも標本記録がある。クロガヤの穂・菌類・樹皮などから羽化した記録がある。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-038,species-23193,分類・分布,北海道八雲町のトチノキから羽化した雄が正基準標本。,Biological Journal of the Linnean Society 146(4): blaf082 (2025),blaf082,2025
++note-moth-literature-20261129-039,species-23194,分類・分布,北海道と本州から記載された。幼虫はヤナギ属の葉に斑状の潜孔を作る。,Zootaxa 5410(2): 177-198 (2024),177-198,2024
++note-moth-literature-20261129-040,species-23195,分類・分布,本州と九州から記録された。幼虫はヤマボウシの葉に線状から斑状に広がる潜孔を作る。,Zootaxa 5410(2): 177-198 (2024),177-198,2024
++note-moth-literature-20261129-041,species-23196,分類・分布,東京都板橋区赤塚公園をタイプ産地とする。飼育中の雌はササ属の枯れ葉に産卵した。,ZooKeys 1217: 327-342 (2024),327-342,2024
++note-moth-literature-20261129-042,species-23197,分類・分布,日本と韓国の標本に基づく新種。福岡市と熊本県宇城市で採集した幼虫から成虫が羽化した。寄主は原報で Rhynchosia tomentosa とされる。,Zootaxa 5446(3): 420-432 (2024),420-432,2024
++note-moth-literature-20261129-043,species-23198,分類・分布,沖縄本島の標本に基づき、新種として記載された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-044,species-23199,分類・分布,沖縄本島の標本に基づき、新種として記載された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-045,species-23200,分類・分布,沖縄本島の標本に基づき、新種として記載された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-046,species-23201,分類・分布,沖縄本島・石垣島・西表島の雌が Meleonoma sp. 4として報告された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-047,species-23201,分類・分布,2021年に Meleonoma sp. 4とされた日本の標本が本種と同定された。,蝶と蛾 77(1): 57-72 (2026),57-72,2026
++note-moth-literature-20261129-048,species-23202,分類・分布,日本産コマルハキバガ属の再検討で新種として記載された。,蝶と蛾 77(1): 57-72 (2026),57-72,2026
++note-moth-literature-20261129-049,species-23203,分類・分布,日本産コマルハキバガ属の再検討で新種として記載された。,蝶と蛾 77(1): 57-72 (2026),57-72,2026
++note-moth-literature-20261129-050,species-1140,分類・分布,鹿児島県のウンシュウミカンと広島県のカキノキから得られた成虫が、形態とDNAの比較で本種と同定された。,蝶と蛾 69(1): 1-9 (2018),1-9,2018
++note-moth-literature-20261129-051,species-0117,分類・分布,北海道、本州、対馬、九州から日本新記録として報告。幼虫は葉に潜る。,Zootaxa 4706(2): 201-230 (2019),206-207,2019
++note-moth-literature-20261129-052,species-20446,分類・分布,北海道・本州・九州の記録があり、幼虫はバラ属の葉に潜る。,Zootaxa 4706(2): 201-230 (2019),221-223,2019
++note-moth-literature-20261129-053,species-0120,生態情報,日本産個体群ではホザキシモツケ、アイヅシモツケ、シモツケ、ヤマブキショウマが報告された。日本産標本とタイプ標本の外見に違いがあり、原著は蛾の種同定を暫定としている。,Zootaxa 4706(2): 201-230 (2019),225-226,2019
++note-moth-literature-20261129-054,species-0119,生態情報,『日本産蛾類標準図鑑3』にはナンキンナナカマドの記録がある。2019年の再検討では、ナナカマド属を利用する近似種と本種が区別されたため、その旧記録の帰属は保留する。国内で成虫まで同定された寄主はシラカンバとダケカンバ。,Zootaxa 4706(2): 201-230 (2019),223-224,2019
++note-moth-literature-20261129-055,species-23204,分類・分布,日本初記録。成虫・交尾器を図示し、DNAバーコードで同定を確認。,Journal of Asia-Pacific Biodiversity 19(2): 417-421 (2026),417-421,2026
++note-moth-literature-20261129-056,species-23205,分類・分布,日本初記録。成虫・交尾器を図示し、DNAバーコードで同定を確認。,Journal of Asia-Pacific Biodiversity 19(2): 417-421 (2026),417-421,2026
++note-moth-literature-20261129-057,species-23206,分類・分布,父島、対馬、沖縄島、西表島から日本初記録。Prays semilunata Li は本種の異名。,Applied Entomology and Zoology 61(4): 575-588 (2026),575-588,2026
++note-moth-literature-20261129-058,species-23195,分類・分布,目録の訂正で、記載者の澤田昌恭氏が提供した和名「ヤマボウシニセキンホソガ」が公表された。,みちのく会掲示板 2463 (2026),,2026
+diff --git a/public/general_notes.csv b/public/general_notes.csv
+--- a/public/general_notes.csv
++++ b/public/general_notes.csv
+@@ -8286,3 +8286,61 @@
+ note-nov27-season-4751,species-4751,出現時期,成虫は6〜8月に得られている。年2化と考えられるが、詳しい化性は不明。,日本産蛾類標準図鑑2,151,
+ note-nov27-season-4752,species-4752,出現時期,沖縄島で成虫が7月と9月に得られている。,日本産蛾類標準図鑑2,151,
+ note-nov27-season-4753,species-4753,出現時期,成虫は7〜8月に出現する。,日本産蛾類標準図鑑2,151,
++note-moth-literature-20261129-001,species-23160,分類・分布,北海道から日本初記録。,蝶と蛾 77(2): 103-116 (2026),103-116,2026
++note-moth-literature-20261129-002,species-1230,分類・分布,Oku（2003）の Macrobathra sp. 1は本種と同定された。,蝶と蛾 76(2): 57-62 (2025),57-62,2025
++note-moth-literature-20261129-003,species-23161,分類・分布,東京都高尾山麓で得られた標本から新種記載された。,蝶と蛾 75(3-4): 109-119 (2024),109-119,2024
++note-moth-literature-20261129-004,species-23162,分類・分布,長崎県から日本初記録。,蝶と蛾 77(4): 163-166 (2026),163-166,2026
++note-moth-literature-20261129-005,species-23163,分類・分布,成虫標本と交尾器に基づく日本初記録。,蝶と蛾 77(3): 153-154 (2026),153-154,2026
++note-moth-literature-20261129-006,species-23164,分類・分布,雌成虫の標本に基づく日本初記録。,蝶と蛾 76(4): 173-174 (2025),173-174,2025
++note-moth-literature-20261129-007,species-23165,分類・分布,九州北部から日本初記録。原報では幼生期は不明。,蝶と蛾 76(4): 163-167 (2025),163-167,2025
++note-moth-literature-20261129-008,species-23166,分類・分布,日本初記録。原報は雄の形態と交尾器を記載した。,蝶と蛾 76(3): 87-91 (2025),87-91,2025
++note-moth-literature-20261129-009,species-23167,分類・分布,日本初記録。,蝶と蛾 76(2): 75-80 (2025),75-80,2025
++note-moth-literature-20261129-010,species-23168,分類・分布,北海道・本州・四国から日本初記録。,蝶と蛾 76(1): 1-3 (2025),1-3,2025
++note-moth-literature-20261129-011,species-23169,分類・分布,四国から新種記載された。徳島市と三好市剣山の標本が副基準標本に指定されている。,Tinea 28(1): 53-55 (2026),53-55,2026
++note-moth-literature-20261129-012,species-23170,分類・分布,中央アルプスの高山帯から新種記載された。,Tinea 27(5): 428-430 (2025),428-430,2025
++note-moth-literature-20261129-013,species-23171,分類・分布,奄美大島で採集され、日本から初めて記録された。,昆蟲（ニューシリーズ） 29(1): 21-23 (2026),21-23,2026
++note-moth-literature-20261129-014,species-23172,分類・分布,沖縄県西表島の標本に基づいて記載された。Ancylophyes 属の日本初記録。,蝶と蛾 77(1): 9-11 (2026),9-11,2026
++note-moth-literature-20261129-015,species-23173,分類・分布,"山梨県の鋸岳（標高2,560 m）の標本に基づいて記載された。",蝶と蛾 75(3-4): 125-127 (2024),125-127,2024
++note-moth-literature-20261129-016,species-1234,分類・分布,Nasu et al. (2020) が Gisilia sp. として報告した種に学名が付された。原報ではカザリバガ科のコブカザリバガ亜科に置かれている。,Zootaxa 5890(1): 52-70 (2026),56-64,2026
++note-moth-literature-20261129-017,species-23174,分類・分布,小笠原諸島と琉球列島からの日本初記録。原報ではカザリバガ科のコブカザリバガ亜科に置かれている。,Zootaxa 5890(1): 52-70 (2026),64-66,2026
++note-moth-literature-20261129-018,species-23175,分類・分布,石垣島と西表島の標本に基づく新種。幼生期は不明。,Zootaxa 5853(2): 229-244 (2026),232-234,2026
++note-moth-literature-20261129-019,species-23176,分類・分布,岡山・山口・高知・福岡の標本に基づく新種。,Zootaxa 5660(4): 547-559 (2025),549-553,2025
++note-moth-literature-20261129-020,species-23177,分類・分布,沖縄本島北部の標本に基づく新種。タイプ産地は東村高江。,Zootaxa 5637(1): 155-166 (2025),159-165,2025
++note-moth-literature-20261129-021,species-23178,分類・分布,本州・四国・対馬・九州から記録。Miyano (2022) の Scythropiodes sp. 1に該当する。,Zootaxa 5716(3): 349-364 (2025),352-356,2025
++note-moth-literature-20261129-022,species-23179,分類・分布,北海道・本州・四国・九州から記録。Miyano (2022) の Scythropiodes sp. 2に該当する。Sakamaki (2013) の未同定種との関係は、標本の再検討が必要とされている。,Zootaxa 5716(3): 349-364 (2025),356-359,2025
++note-moth-literature-20261129-023,species-23180,分類・分布,父島と母島で成虫を確認。兄島と向島の記録は食痕による推定。,Nota Lepidopterologica 47: 29-42 (2024),29-42,2024
++note-moth-literature-20261129-024,species-23181,分類・分布,沖縄本島南城市糸数の成虫に基づく新種。Douglasiidae の日本初記録。,Nota Lepidopterologica 49: 97-108 (2026),97-108,2026
++note-moth-literature-20261129-025,species-23182,分類・分布,小笠原諸島の標本に基づく新種。母島で採集した蘚類から成虫が羽化した。幼虫の摂食は直接観察されていない。,Zootaxa 5543(1): 83-96 (2024),85-88,2024
++note-moth-literature-20261129-026,species-23183,分類・分布,小笠原諸島の標本に基づく新種。母島で採集した蘚類から成虫が羽化した。コセンダングサ類への訪花は成虫の記録。,Zootaxa 5543(1): 83-96 (2024),88-92,2024
++note-moth-literature-20261129-027,species-23184,分類・分布,本州の標本に基づく日本初記録。原報では幼虫の寄主植物は未確認。,Zootaxa 5637(1): 155-166 (2025),157-158,2025
++note-moth-literature-20261129-028,species-23185,分類・分布,原記載時の属は Scythropiodes。日本で Miyano (2022) が Scythropiodes sp. 3と報告した種に対応する。,Zootaxa 5716(3): 349-364 (2025),359-362,2025
++note-moth-literature-20261129-029,species-0735,分類・分布,Suzuki et al. (2018) の未同定種に学名が付された。原記載はアトヒゲコガ類をホソハマキモドキガ科アトヒゲコガ亜科に置く。,Nota Lepidopterologica 47: 187-199 (2024),187-199,2024
++note-moth-literature-20261129-030,species-23186,分類・分布,本州・四国・九州から日本で初めて記録された。,Zootaxa 5878(3): 345-365 (2026),356-357,2026
++note-moth-literature-20261129-031,species-23187,分類・分布,北海道から日本で初めて記録された。,Zootaxa 5878(3): 345-365 (2026),357-359,2026
++note-moth-literature-20261129-032,species-23188,分類・分布,対馬・奄美大島・沖縄島から日本で初めて記録された。,Zootaxa 5878(3): 345-365 (2026),359-363,2026
++note-moth-literature-20261129-033,species-0228,生態情報,幼虫は枯れ木の樹皮上に生じた Xylobolus 属菌の子実体を食べる。北九州市では、この菌から成虫が羽化した。,Zootaxa 5878(3): 345-365 (2026),353,2026
++note-moth-literature-20261129-034,species-23189,分類・分布,小笠原諸島の父島をタイプ産地とする。原記載では幼虫の餌は不明。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-035,species-23190,分類・分布,正基準標本の産地は小笠原諸島の父島。菌類 Ganoderma orbiforme から成虫1頭が羽化し、オナガミズナギドリの巣からも成虫が得られた。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-036,species-23191,分類・分布,正基準標本の産地は小笠原諸島の母島。林床の落葉層から雌1頭が羽化したが、原記載では幼虫の餌は不明。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-037,species-23192,分類・分布,小笠原諸島の父島で採集した枯れ木から正基準標本が羽化した。小笠原諸島のほか八丈島にも標本記録がある。クロガヤの穂・菌類・樹皮などから羽化した記録がある。,ZooKeys 1250: 13-48 (2025),13-48,2025
++note-moth-literature-20261129-038,species-23193,分類・分布,北海道八雲町のトチノキから羽化した雄が正基準標本。,Biological Journal of the Linnean Society 146(4): blaf082 (2025),blaf082,2025
++note-moth-literature-20261129-039,species-23194,分類・分布,北海道と本州から記載された。幼虫はヤナギ属の葉に斑状の潜孔を作る。,Zootaxa 5410(2): 177-198 (2024),177-198,2024
++note-moth-literature-20261129-040,species-23195,分類・分布,本州と九州から記録された。幼虫はヤマボウシの葉に線状から斑状に広がる潜孔を作る。,Zootaxa 5410(2): 177-198 (2024),177-198,2024
++note-moth-literature-20261129-041,species-23196,分類・分布,東京都板橋区赤塚公園をタイプ産地とする。飼育中の雌はササ属の枯れ葉に産卵した。,ZooKeys 1217: 327-342 (2024),327-342,2024
++note-moth-literature-20261129-042,species-23197,分類・分布,日本と韓国の標本に基づく新種。福岡市と熊本県宇城市で採集した幼虫から成虫が羽化した。寄主は原報で Rhynchosia tomentosa とされる。,Zootaxa 5446(3): 420-432 (2024),420-432,2024
++note-moth-literature-20261129-043,species-23198,分類・分布,沖縄本島の標本に基づき、新種として記載された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-044,species-23199,分類・分布,沖縄本島の標本に基づき、新種として記載された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-045,species-23200,分類・分布,沖縄本島の標本に基づき、新種として記載された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-046,species-23201,分類・分布,沖縄本島・石垣島・西表島の雌が Meleonoma sp. 4として報告された。,蝶と蛾 72(2): 29-42 (2021),29-42,2021
++note-moth-literature-20261129-047,species-23201,分類・分布,2021年に Meleonoma sp. 4とされた日本の標本が本種と同定された。,蝶と蛾 77(1): 57-72 (2026),57-72,2026
++note-moth-literature-20261129-048,species-23202,分類・分布,日本産コマルハキバガ属の再検討で新種として記載された。,蝶と蛾 77(1): 57-72 (2026),57-72,2026
++note-moth-literature-20261129-049,species-23203,分類・分布,日本産コマルハキバガ属の再検討で新種として記載された。,蝶と蛾 77(1): 57-72 (2026),57-72,2026
++note-moth-literature-20261129-050,species-1140,分類・分布,鹿児島県のウンシュウミカンと広島県のカキノキから得られた成虫が、形態とDNAの比較で本種と同定された。,蝶と蛾 69(1): 1-9 (2018),1-9,2018
++note-moth-literature-20261129-051,species-0117,分類・分布,北海道、本州、対馬、九州から日本新記録として報告。幼虫は葉に潜る。,Zootaxa 4706(2): 201-230 (2019),206-207,2019
++note-moth-literature-20261129-052,species-20446,分類・分布,北海道・本州・九州の記録があり、幼虫はバラ属の葉に潜る。,Zootaxa 4706(2): 201-230 (2019),221-223,2019
++note-moth-literature-20261129-053,species-0120,生態情報,日本産個体群ではホザキシモツケ、アイヅシモツケ、シモツケ、ヤマブキショウマが報告された。日本産標本とタイプ標本の外見に違いがあり、原著は蛾の種同定を暫定としている。,Zootaxa 4706(2): 201-230 (2019),225-226,2019
++note-moth-literature-20261129-054,species-0119,生態情報,『日本産蛾類標準図鑑3』にはナンキンナナカマドの記録がある。2019年の再検討では、ナナカマド属を利用する近似種と本種が区別されたため、その旧記録の帰属は保留する。国内で成虫まで同定された寄主はシラカンバとダケカンバ。,Zootaxa 4706(2): 201-230 (2019),223-224,2019
++note-moth-literature-20261129-055,species-23204,分類・分布,日本初記録。成虫・交尾器を図示し、DNAバーコードで同定を確認。,Journal of Asia-Pacific Biodiversity 19(2): 417-421 (2026),417-421,2026
++note-moth-literature-20261129-056,species-23205,分類・分布,日本初記録。成虫・交尾器を図示し、DNAバーコードで同定を確認。,Journal of Asia-Pacific Biodiversity 19(2): 417-421 (2026),417-421,2026
++note-moth-literature-20261129-057,species-23206,分類・分布,父島、対馬、沖縄島、西表島から日本初記録。Prays semilunata Li は本種の異名。,Applied Entomology and Zoology 61(4): 575-588 (2026),575-588,2026
++note-moth-literature-20261129-058,species-23195,分類・分布,目録の訂正で、記載者の澤田昌恭氏が提供した和名「ヤマボウシニセキンホソガ」が公表された。,みちのく会掲示板 2463 (2026),,2026
+diff --git a/src/utils/bibliographySupplement.js b/src/utils/bibliographySupplement.js
+--- a/src/utils/bibliographySupplement.js
++++ b/src/utils/bibliographySupplement.js
+@@ -1661,4 +1661,740 @@
+     url: "https://www.hro.or.jp/agricultural/center/publication/syuhou/60/16_5.html",
+     references: ["奥 俊夫 (1967)"],
+   },
++  {
++    key: "doi-10-18984-lepid-77-4-185",
++    type: "article",
++    title: "クチヒゲアオヒメハマキ Semnostola shimizui Nasu, 2022 （ハマキガ科：ヒメハマキガ亜科）の幼虫生態および九州からの初記録",
++    authors: ["岡太陽"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "4",
++    pages: "185-188",
++    doi: "10.18984/lepid.77.4_185",
++    url: "https://doi.org/10.18984/lepid.77.4_185",
++    references: ["蝶と蛾 77(4): 185-188 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-77-3-117",
++    type: "article",
++    title: "ヒメキンツヤモグリチビガ（モグリチビガ科）の寄主植物と九州からの記録",
++    authors: ["屋宜禎央"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "3",
++    pages: "117-120",
++    doi: "10.18984/lepid.77.3_117",
++    url: "https://doi.org/10.18984/lepid.77.3_117",
++    references: ["蝶と蛾 77(3): 117-120 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-4-179",
++    type: "article",
++    title: "八重山諸島におけるアカオビホソハマキ（チョウ目：ハマキガ科：ハマキガ亜科）の地理的変異及び日本における生態記録と新分布記録",
++    authors: ["鈴木信也", "神保宇嗣", "屋宜禎央", "広渡俊哉"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "4",
++    pages: "179-187",
++    doi: "10.18984/lepid.76.4_179",
++    url: "https://doi.org/10.18984/lepid.76.4_179",
++    references: ["蝶と蛾 76(4): 179-187 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-3-147",
++    type: "article",
++    title: "ブドウホソハマキ（ハマキガ科：ハマキガ亜科）の寄主新記録",
++    authors: ["鈴木信也", "安田耕司", "後藤聖士郎"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "3",
++    pages: "147-150",
++    doi: "10.18984/lepid.76.3_147",
++    url: "https://doi.org/10.18984/lepid.76.3_147",
++    references: ["蝶と蛾 76(3): 147-150 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-2-63",
++    type: "article",
++    title: "マダラギンスジハマキ（ハマキガ科：ハマキガ亜科）の寄主新記録",
++    authors: ["鈴木信也", "屋宜禎央"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "2",
++    pages: "63-65",
++    doi: "10.18984/lepid.76.2_63",
++    url: "https://doi.org/10.18984/lepid.76.2_63",
++    references: ["蝶と蛾 76(2): 63-65 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-4-189",
++    type: "article",
++    title: "京都でハンゲショウ（ドクダミ科）を寄主としていたアカノメイガOstrinia sanguinealisの発見及びアワノメイガ属における本種の系統的位置（鱗翅目， ツトガ科）",
++    authors: ["吉安裕", "河合嗣生", "大島一正"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "4",
++    pages: "189-203",
++    doi: "10.18984/lepid.76.4_189",
++    url: "https://doi.org/10.18984/lepid.76.4_189",
++    references: ["蝶と蛾 76(4): 189-203 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-1-25",
++    type: "article",
++    title: "ニセトベラササベリガ（ササベリガ科）のメスの記載および寄主植物",
++    authors: ["屋宜禎央", "川島育海"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "1",
++    pages: "25-30",
++    doi: "10.18984/lepid.76.1_25",
++    url: "https://doi.org/10.18984/lepid.76.1_25",
++    references: ["蝶と蛾 76(1): 25-30 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-75-3-4-121",
++    type: "article",
++    title: "アカザフシガ（鱗翅目：ツツミノガ科）とマダラヒメゾウムシ（甲虫目：ゾウムシ科）の新寄主記録およびホソバハマアカザへの虫えい形成",
++    authors: ["吉田慧", "徳田誠"],
++    year: "2024",
++    journal: "蝶と蛾",
++    volume: "75",
++    issue: "3-4",
++    pages: "121-124",
++    doi: "10.18984/lepid.75.3-4_121",
++    url: "https://doi.org/10.18984/lepid.75.3-4_121",
++    references: ["蝶と蛾 75(3-4): 121-124 (2024)"],
++  },
++  {
++    key: "doi-10-18984-lepid-75-3-4-129",
++    type: "article",
++    title: "チャグロマダラヒラタマルハキバガ Depressaria spectrocentra Meyrick, 1935（チョウ目：ヒラタマルハキバガ科）の正確なタイプ産地の情報および新寄主記録について",
++    authors: ["荒島彈", "屋宜禎央", "広渡俊哉"],
++    year: "2024",
++    journal: "蝶と蛾",
++    volume: "75",
++    issue: "3-4",
++    pages: "129-133",
++    doi: "10.18984/lepid.75.3-4_129",
++    url: "https://doi.org/10.18984/lepid.75.3-4_129",
++    references: ["蝶と蛾 75(3-4): 129-133 (2024)"],
++  },
++  {
++    key: "doi-10-18984-lepid-75-2-61",
++    type: "article",
++    title: "サワフタギの実から羽化したマエジロマダラハマキMetrernis sp.（ハマキガ科，マダラハマキガ亜科）",
++    authors: ["阪上洸多", "那須義次"],
++    year: "2024",
++    journal: "蝶と蛾",
++    volume: "75",
++    issue: "2",
++    pages: "61-63",
++    doi: "10.18984/lepid.75.2_61",
++    url: "https://doi.org/10.18984/lepid.75.2_61",
++    references: ["蝶と蛾 75(2): 61-63 (2024)"],
++  },
++  {
++    key: "doi-10-18984-lepid-75-1-11",
++    type: "article",
++    title: "コアシブトヒメハマキの本州（和歌山県）からの初記録",
++    authors: ["天満和久", "竹本卓哉", "那須義次"],
++    year: "2024",
++    journal: "蝶と蛾",
++    volume: "75",
++    issue: "1",
++    pages: "11-13",
++    doi: "10.18984/lepid.75.1_11",
++    url: "https://doi.org/10.18984/lepid.75.1_11",
++    references: ["蝶と蛾 75(1): 11-13 (2024)"],
++  },
++  {
++    key: "doi-10-18984-lepid-77-2-103",
++    type: "article",
++    title: "ドクニンジンヒラタマルハキバガ（新称）Agonopterix alstromeriana (Clerck, 1759)（ヒラタマルハキバガ科）の日本初記録，北海道における季節消長とドクニンジン群落の定量的調査",
++    authors: ["荒島彈", "櫻井正俊", "岡太陽"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "2",
++    pages: "103-116",
++    doi: "10.18984/lepid.77.2_103",
++    url: "https://doi.org/10.18984/lepid.77.2_103",
++    references: ["蝶と蛾 77(2): 103-116 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-2-57",
++    type: "article",
++    title: "ヨツモンホソマルハキバガの韓国と日本からの記録（チョウ目，カザリバガ科）",
++    authors: ["孫在天", "後藤聖士郎", "屋宜禎央"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "2",
++    pages: "57-62",
++    doi: "10.18984/lepid.76.2_57",
++    url: "https://doi.org/10.18984/lepid.76.2_57",
++    references: ["蝶と蛾 76(2): 57-62 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-75-3-4-109",
++    type: "article",
++    title: "東京都高尾山麓で発見されたウスベニヒゲナガ属の1新種（鱗翅目，ヒゲナガガ科）",
++    authors: ["広渡俊哉", "伊藤健一", "朴鎮亨", "屋宜禎央"],
++    year: "2024",
++    journal: "蝶と蛾",
++    volume: "75",
++    issue: "3-4",
++    pages: "109-119",
++    doi: "10.18984/lepid.75.3-4_109",
++    url: "https://doi.org/10.18984/lepid.75.3-4_109",
++    references: ["蝶と蛾 75(3-4): 109-119 (2024)"],
++  },
++  {
++    key: "doi-10-18984-lepid-77-4-163",
++    type: "article",
++    title: "オスアトフサゲヒメハマキ（新称）Pammenopsis barbata Komai & Horak, 2006（ハマキガ科，ヒメハマキガ亜科）の日本からの発見",
++    authors: ["那須義次", "間野隆裕"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "4",
++    pages: "163-166",
++    doi: "10.18984/lepid.77.4_163",
++    url: "https://doi.org/10.18984/lepid.77.4_163",
++    references: ["蝶と蛾 77(4): 163-166 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-77-3-153",
++    type: "article",
++    title: "ウスコウツツミノガ（新称）（チョウ目，ツツミノガ科）の日本からの発見",
++    authors: ["寺田剛", "小橋理絵子"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "3",
++    pages: "153-154",
++    doi: "10.18984/lepid.77.3_153",
++    url: "https://doi.org/10.18984/lepid.77.3_153",
++    references: ["蝶と蛾 77(3): 153-154 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-4-173",
++    type: "article",
++    title: "マキエツツミノガ（新称）（チョウ目，ツツミノガ科）の日本からの発見",
++    authors: ["寺田剛"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "4",
++    pages: "173-174",
++    doi: "10.18984/lepid.76.4_173",
++    url: "https://doi.org/10.18984/lepid.76.4_173",
++    references: ["蝶と蛾 76(4): 173-174 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-4-163",
++    type: "article",
++    title: "Thecobathra heppneri Sohn, 2018（チョウ目：スガ科）の日本からの初記録",
++    authors: ["岡太陽", "屋宜禎央"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "4",
++    pages: "163-167",
++    doi: "10.18984/lepid.76.4_163",
++    url: "https://doi.org/10.18984/lepid.76.4_163",
++    references: ["蝶と蛾 76(4): 163-167 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-3-87",
++    type: "article",
++    title: "カバイロハスオビクチバ（新称）の日本からの初記録と雄の再記載",
++    authors: ["綿引大祐"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "3",
++    pages: "87-91",
++    doi: "10.18984/lepid.76.3_87",
++    url: "https://doi.org/10.18984/lepid.76.3_87",
++    references: ["蝶と蛾 76(3): 87-91 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-2-75",
++    type: "article",
++    title: "モクメヒロズコガ（和名新称）の日本からの発見（チョウ目，ヒロズコガ科）",
++    authors: ["朴鎮亨", "外村俊輔", "屋宜禎央", "広渡俊哉"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "2",
++    pages: "75-80",
++    doi: "10.18984/lepid.76.2_75",
++    url: "https://doi.org/10.18984/lepid.76.2_75",
++    references: ["蝶と蛾 76(2): 75-80 (2025)"],
++  },
++  {
++    key: "doi-10-18984-lepid-76-1-1",
++    type: "article",
++    title: "ハイマダラヒロズコガ（新称）（チョウ目，ヒロズコガ科）の日本からの発見",
++    authors: ["朴鎮亨", "屋宜禎央", "広渡俊哉"],
++    year: "2025",
++    journal: "蝶と蛾",
++    volume: "76",
++    issue: "1",
++    pages: "1-3",
++    doi: "10.18984/lepid.76.1_1",
++    url: "https://doi.org/10.18984/lepid.76.1_1",
++    references: ["蝶と蛾 76(1): 1-3 (2025)"],
++  },
++  {
++    key: "tinea-2026-28-1-53-55",
++    type: "article",
++    title: "日本産ホソヤガ亜科Sigmuncus属の1新種",
++    authors: ["枝恵太郎"],
++    year: "2026",
++    journal: "Tinea",
++    volume: "28",
++    issue: "1",
++    pages: "53-55",
++    url: "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202602259363363316",
++    references: ["Tinea 28(1): 53-55 (2026)"],
++  },
++  {
++    key: "tinea-2025-27-5-428-430",
++    type: "article",
++    title: "A new species of the subfamily Olethreutinae (Lepidoptera, Tortricidae) from Japan",
++    authors: ["那須義次"],
++    year: "2025",
++    journal: "Tinea",
++    volume: "27",
++    issue: "5",
++    pages: "428-430",
++    url: "https://cir.nii.ac.jp/crid/1520305721372725888",
++    references: ["Tinea 27(5): 428-430 (2025)"],
++  },
++  {
++    key: "doi-10-20848-kontyu-29-1-21",
++    type: "article",
++    title: "日本未記録種タイワンキオビニセハマキ（和名新称）Birthana taiwana Heppner, 1990（鱗翅目，ニセハマキガ科）の奄美大島での採集記録",
++    authors: ["菊地波輝", "屋宜禎央", "顏聖紘"],
++    year: "2026",
++    journal: "昆蟲（ニューシリーズ）",
++    volume: "29",
++    issue: "1",
++    pages: "21-23",
++    doi: "10.20848/kontyu.29.1_21",
++    url: "https://doi.org/10.20848/kontyu.29.1_21",
++    references: ["昆蟲（ニューシリーズ） 29(1): 21-23 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-77-1-9",
++    type: "article",
++    title: "日本からのAncylophyes属（鱗翅目，ハマキガ科，ヒメハマキガ亜科）の初記録と1新種の記載",
++    authors: ["那須義次", "間野隆裕"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "1",
++    pages: "9-11",
++    doi: "10.18984/lepid.77.1_9",
++    url: "https://doi.org/10.18984/lepid.77.1_9",
++    references: ["蝶と蛾 77(1): 9-11 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-75-3-4-125",
++    type: "article",
++    title: "Chionodes 属の日本からの1新種記載（鱗翅目，キバガ科）",
++    authors: ["上田達也", "那須義次"],
++    year: "2024",
++    journal: "蝶と蛾",
++    volume: "75",
++    issue: "3-4",
++    pages: "125-127",
++    doi: "10.18984/lepid.75.3-4_125",
++    url: "https://doi.org/10.18984/lepid.75.3-4_125",
++    references: ["蝶と蛾 75(3-4): 125-127 (2024)"],
++  },
++  {
++    key: "doi-10-20848-kontyu-27-3-117",
++    type: "article",
++    title: "ズグロモグリチビガの頭毛の色彩変異と寄主記録とオスアトフサモグリチビガの九州からの記録（チョウ目：モグリチビガ科）",
++    authors: ["朴鎮亨", "屋宜禎央"],
++    year: "2024",
++    journal: "昆蟲（ニューシリーズ）",
++    volume: "27",
++    issue: "3",
++    pages: "117-121",
++    doi: "10.20848/kontyu.27.3_117",
++    url: "https://doi.org/10.20848/kontyu.27.3_117",
++    references: ["昆蟲（ニューシリーズ） 27(3): 117-121 (2024)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5890-1-3",
++    type: "article",
++    title: "Taxonomic study of flower-feeding moths that emerge from birds’ nests, with the description of a new species of Gisilia Kasy, 1968 and first report of Ithome Chambers, 1875 (Lepidoptera, Cosmopterigidae) in Japan",
++    authors: ["Goto, K.", "Tagawa, Y.", "Oku, J.", "Yagi, S.", "Nasu, Y.", "Hirowatari, T."],
++    year: "2026",
++    journal: "Zootaxa",
++    volume: "5890",
++    issue: "1",
++    pages: "52-70",
++    doi: "10.11646/zootaxa.5890.1.3",
++    url: "https://doi.org/10.11646/zootaxa.5890.1.3",
++    references: ["Zootaxa 5890(1): 52-70 (2026)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5853-2-4",
++    type: "article",
++    title: "Taxonomic notes on the genus Wyoma Clarke (Lepidoptera: Tineidae), with a new species from Japan",
++    authors: ["Park, J.", "Mano, T.", "Oku, J."],
++    year: "2026",
++    journal: "Zootaxa",
++    volume: "5853",
++    issue: "2",
++    pages: "229-244",
++    doi: "10.11646/zootaxa.5853.2.4",
++    url: "https://doi.org/10.11646/zootaxa.5853.2.4",
++    references: ["Zootaxa 5853(2): 229-244 (2026)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5660-4-5",
++    type: "article",
++    title: "Taxonomic study of Japanese species of the genus Gibberifera Obraztsov (Lepidoptera: Tortricidae: Olethreutinae), with a description of a new species",
++    authors: ["Kawashima, I.", "Matsui, Y.", "Yagi, S."],
++    year: "2025",
++    journal: "Zootaxa",
++    volume: "5660",
++    issue: "4",
++    pages: "547-559",
++    doi: "10.11646/zootaxa.5660.4.5",
++    url: "https://doi.org/10.11646/zootaxa.5660.4.5",
++    references: ["Zootaxa 5660(4): 547-559 (2025)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5637-1-7",
++    type: "article",
++    title: "A new species and a new record of the genus Eupoecilia Stephens, 1829 (Lepidoptera, Tortricidae, Tortricinae) in Japan",
++    authors: ["Suzuki, S.", "Jinbo, U.", "Yagi, S.", "Hirowatari, T."],
++    year: "2025",
++    journal: "Zootaxa",
++    volume: "5637",
++    issue: "1",
++    pages: "155-166",
++    doi: "10.11646/zootaxa.5637.1.7",
++    url: "https://doi.org/10.11646/zootaxa.5637.1.7",
++    references: ["Zootaxa 5637(1): 155-166 (2025)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5716-3-3",
++    type: "article",
++    title: "Two new species of the genus Odites Walsingham, 1891 (Lepidoptera: Peleopodidae) from Japan with taxonomy and larval biology of Odites sungsookimi (Sohn & Wu, 2023) comb. nov.",
++    authors: ["Arashima, H.", "Oku, J.", "Sohn, J.-C.", "Yagi, S.", "Tomura, S.", "Oka, T.", "Hirowatari, T."],
++    year: "2025",
++    journal: "Zootaxa",
++    volume: "5716",
++    issue: "3",
++    pages: "349-364",
++    doi: "10.11646/zootaxa.5716.3.3",
++    url: "https://doi.org/10.11646/zootaxa.5716.3.3",
++    references: ["Zootaxa 5716(3): 349-364 (2025)"],
++  },
++  {
++    key: "doi-10-3897-nl-47-107485",
++    type: "article",
++    title: "A new Hibiscus-feeding species of Bucculatrix (Bucculatricidae) from the Ogasawara Islands, Japan",
++    authors: ["Yagi, S.", "Oku, J.", "Hirowatari, T."],
++    year: "2024",
++    journal: "Nota Lepidopterologica",
++    volume: "47",
++    pages: "29-42",
++    doi: "10.3897/nl.47.107485",
++    url: "https://doi.org/10.3897/nl.47.107485",
++    references: ["Nota Lepidopterologica 47: 29-42 (2024)"],
++  },
++  {
++    key: "doi-10-3897-nl-49-186673",
++    type: "article",
++    title: "Discovery of a new species of Douglasiidae Heinemann & Wocke, 1876 (Lepidoptera) in Japan",
++    authors: ["Yagi, S."],
++    year: "2026",
++    journal: "Nota Lepidopterologica",
++    volume: "49",
++    pages: "97-108",
++    doi: "10.3897/nl.49.186673",
++    url: "https://doi.org/10.3897/nl.49.186673",
++    references: ["Nota Lepidopterologica 49: 97-108 (2026)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5543-1-4",
++    type: "article",
++    title: "Two remarkable new species of Glaucocharis (Lepidoptera, Crambidae, Crambinae) from the Ogasawara Islands, Japan",
++    authors: ["Matsui, Y.", "Hamaguchi, J.", "Yagi, S.", "Hirowatari, T."],
++    year: "2024",
++    journal: "Zootaxa",
++    volume: "5543",
++    issue: "1",
++    pages: "83-96",
++    doi: "10.11646/zootaxa.5543.1.4",
++    url: "https://doi.org/10.11646/zootaxa.5543.1.4",
++    references: ["Zootaxa 5543(1): 83-96 (2024)"],
++  },
++  {
++    key: "doi-10-3897-nl-47-130063",
++    type: "article",
++    title: "A remarkable new species of the genus Digitivalva Gaedike, 1970 (Lepidoptera, Glyphipterigidae, Acrolepiinae) from Japan",
++    authors: ["Zhang, X.", "Yagi, S.", "Hirowatari, T."],
++    year: "2024",
++    journal: "Nota Lepidopterologica",
++    volume: "47",
++    pages: "187-199",
++    doi: "10.3897/nl.47.130063",
++    url: "https://doi.org/10.3897/nl.47.130063",
++    references: ["Nota Lepidopterologica 47: 187-199 (2024)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5878-3-2",
++    type: "article",
++    title: "An integrative taxonomic reassessment of Dryadaula Meyrick (Lepidoptera: Dryadaulidae) from Japan, with three new records and a redescription of Dryadaula trapezoides (Meyrick)",
++    authors: ["Jinhyeong Park", "Taiyo Oka", "Sadahisa Yagi", "Toshiya Hirowatari"],
++    year: "2026",
++    journal: "Zootaxa",
++    volume: "5878",
++    issue: "3",
++    pages: "345-365",
++    doi: "10.11646/zootaxa.5878.3.2",
++    url: "https://doi.org/10.11646/zootaxa.5878.3.2",
++    references: ["Zootaxa 5878(3): 345-365 (2026)"],
++  },
++  {
++    key: "doi-10-3897-zookeys-1250-154226",
++    type: "article",
++    title: "Taxonomic study of the genus Erechthias (Lepidoptera, Tineidae) from the Ogasawara Islands, with two new records and four new species",
++    authors: ["Jinhyeong Park", "Sadahisa Yagi", "Toshiya Hirowatari"],
++    year: "2025",
++    journal: "ZooKeys",
++    volume: "1250",
++    pages: "13-48",
++    doi: "10.3897/zookeys.1250.154226",
++    url: "https://doi.org/10.3897/zookeys.1250.154226",
++    references: ["ZooKeys 1250: 13-48 (2025)"],
++  },
++  {
++    key: "doi-10-1093-biolinnean-blaf082",
++    type: "article",
++    title: "Host-shifting pattern common in relatives: phylogenetic study of Sapindaceae-associated Cameraria (Lepidoptera: Gracillariidae), with a description and population genetics of Cameraria serena sp. nov.",
++    authors: ["Masayasu Sawada", "Kazunori Yoshizawa", "Charles S. Eiseman", "Neung-Ho Ahn", "Wanggyu Kim", "Issei Ohshima"],
++    year: "2025",
++    journal: "Biological Journal of the Linnean Society",
++    volume: "146",
++    issue: "4",
++    pages: "blaf082",
++    doi: "10.1093/biolinnean/blaf082",
++    url: "https://doi.org/10.1093/biolinnean/blaf082",
++    references: ["Biological Journal of the Linnean Society 146(4): blaf082 (2025)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5410-2-2",
++    type: "article",
++    title: "Two new species of Cameraria Chapman (Lepidoptera: Gracillariidae) associated with Salix or Cornus in Japan",
++    authors: ["Masayasu Sawada", "Kazunori Yoshizawa", "Issei Ohshima"],
++    year: "2024",
++    journal: "Zootaxa",
++    volume: "5410",
++    issue: "2",
++    pages: "177-198",
++    doi: "10.11646/zootaxa.5410.2.2",
++    url: "https://doi.org/10.11646/zootaxa.5410.2.2",
++    references: ["Zootaxa 5410(2): 177-198 (2024)"],
++  },
++  {
++    key: "doi-10-3897-zookeys-1217-122695",
++    type: "article",
++    title: "A new species of the genus Dryadaula Meyrick (Lepidoptera, Dryadaulidae) from Japan, with a redescription of D. epischista (Meyrick, 1936)",
++    authors: ["Jinhyeong Park", "Sadahisa Yagi", "Shigeki Kobayashi", "Toshiya Hirowatari"],
++    year: "2024",
++    journal: "ZooKeys",
++    volume: "1217",
++    pages: "327-342",
++    doi: "10.3897/zookeys.1217.122695",
++    url: "https://doi.org/10.3897/zookeys.1217.122695",
++    references: ["ZooKeys 1217: 327-342 (2024)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-5446-3-6",
++    type: "article",
++    title: "A new species of Caloptilia (Lepidoptera: Gracillariidae) from Japan and Korea",
++    authors: ["Sadahisa Yagi", "Kiyoshiro Goto", "Jae-Cheon Sohn"],
++    year: "2024",
++    journal: "Zootaxa",
++    volume: "5446",
++    issue: "3",
++    pages: "420-432",
++    doi: "10.11646/zootaxa.5446.3.6",
++    url: "https://doi.org/10.11646/zootaxa.5446.3.6",
++    references: ["Zootaxa 5446(3): 420-432 (2024)"],
++  },
++  {
++    key: "doi-10-18984-lepid-72-2-29",
++    type: "article",
++    title: "日本産Meleonoma属の分類学的再検討（II）（鱗翅目，マルハキバガ科）",
++    authors: ["北島裕紀", "坂巻祥孝"],
++    year: "2021",
++    journal: "蝶と蛾",
++    volume: "72",
++    issue: "2",
++    pages: "29-42",
++    doi: "10.18984/lepid.72.2_29",
++    url: "https://doi.org/10.18984/lepid.72.2_29",
++    references: ["蝶と蛾 72(2): 29-42 (2021)"],
++  },
++  {
++    key: "doi-10-18984-lepid-77-1-57",
++    type: "article",
++    title: "日本産Meleonoma属の分類学的研究（III）（鱗翅目，マルハキバガ科）",
++    authors: ["北島裕紀", "坂巻祥孝"],
++    year: "2026",
++    journal: "蝶と蛾",
++    volume: "77",
++    issue: "1",
++    pages: "57-72",
++    doi: "10.18984/lepid.77.1_57",
++    url: "https://doi.org/10.18984/lepid.77.1_57",
++    references: ["蝶と蛾 77(1): 57-72 (2026)"],
++  },
++  {
++    key: "doi-10-18984-lepid-69-1-1",
++    type: "article",
++    title: "DNA barcoding and adult morphology reveal an unrecorded species on Citrus and other new host associations of Blastobasidae (Lepidoptera: Gelechioidea) in Japan, with taxonomic notes on the genus Lateantenna",
++    authors: ["Issei Ohshima", "Yositaka Sakamaki", "Hiromitsu Inoue", "Tomonori Arai", "David Adamski"],
++    year: "2018",
++    journal: "蝶と蛾",
++    volume: "69",
++    issue: "1",
++    pages: "1-9",
++    doi: "10.18984/lepid.69.1_1",
++    url: "https://doi.org/10.18984/lepid.69.1_1",
++    references: ["蝶と蛾 69(1): 1-9 (2018)"],
++  },
++  {
++    key: "pulex-2024-103-1056-1057",
++    type: "article",
++    title: "タイワンアヤシャク幼虫をフカノキの花序から採集",
++    authors: ["松井悠樹"],
++    year: "2024",
++    journal: "Pulex",
++    issue: "103",
++    pages: "1056-1057",
++    url: "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=46",
++    references: ["Pulex 103: 1056-1057 (2024)"],
++  },
++  {
++    key: "pulex-2024-103-1057-1059",
++    type: "article",
++    title: "メイガ上科3種の新寄主記録",
++    authors: ["松井悠樹", "屋宜禎央"],
++    year: "2024",
++    journal: "Pulex",
++    issue: "103",
++    pages: "1057-1059",
++    url: "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
++    references: ["Pulex 103: 1057-1059 (2024)"],
++  },
++  {
++    key: "pulex-2024-103-1061-1062",
++    type: "article",
++    title: "マエシロモンキノカワガをウバメガシから採集",
++    authors: ["松井悠樹", "岡太陽"],
++    year: "2024",
++    journal: "Pulex",
++    issue: "103",
++    pages: "1061-1062",
++    url: "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=51",
++    references: ["Pulex 103: 1061-1062 (2024)"],
++  },
++  {
++    key: "pulex-2024-103-1062-1063",
++    type: "article",
++    title: "クロガネシダマイコガの九州初記録と寄主の追加記録",
++    authors: ["浜口純平", "屋宜禎央"],
++    year: "2024",
++    journal: "Pulex",
++    issue: "103",
++    pages: "1062-1063",
++    url: "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=52",
++    references: ["Pulex 103: 1062-1063 (2024)"],
++  },
++  {
++    key: "kahaku-2014-50-129-237",
++    type: "article",
++    title: "皇居の蛾類調査（2009–2013）",
++    authors: ["神保宇嗣", "有田豊", "中島秀雄", "岸田泰則", "矢後勝也", "大和田守"],
++    year: "2014",
++    journal: "国立科学博物館専報",
++    issue: "50",
++    pages: "129-237",
++    url: "https://www.kahaku.go.jp/albums/abm.php?d=2949&f=abm00003769.pdf&n=5012.pdf",
++    references: ["国立科学博物館専報 50: 129-237 (2014)"],
++  },
++  {
++    key: "doi-10-11646-zootaxa-4706-2-1",
++    type: "article",
++    title: "Taxonomic notes on the Ectoedemia suberis and angulifasciella species groups in Japan (Lepidoptera: Nepticulidae)",
++    authors: ["Yagi, S.", "Hirano, N.", "Hirowatari, T."],
++    year: "2019",
++    journal: "Zootaxa",
++    volume: "4706",
++    issue: "2",
++    pages: "201-230",
++    doi: "10.11646/zootaxa.4706.2.1",
++    url: "https://doi.org/10.11646/zootaxa.4706.2.1",
++    references: ["Zootaxa 4706(2): 201-230 (2019)"],
++  },
++  {
++    key: "doi-10-1016-j-japb-2025-12-003",
++    type: "article",
++    title: "Two new records of the family Meessiidae (Lepidoptera: Tineoidea) from Japan",
++    authors: ["Jinhyeong Park", "Toshitami Komatsu"],
++    year: "2026",
++    journal: "Journal of Asia-Pacific Biodiversity",
++    volume: "19",
++    issue: "2",
++    pages: "417-421",
++    doi: "10.1016/j.japb.2025.12.003",
++    url: "https://doi.org/10.1016/j.japb.2025.12.003",
++    references: ["Journal of Asia-Pacific Biodiversity 19(2): 417-421 (2026)"],
++  },
++  {
++    key: "doi-10-1007-s13355-026-00986-4",
++    type: "article",
++    title: "Invasive citrus flower moth, Prays nephelomima (Lepidoptera: Praydidae) in Japan: illustrated morphology, invasion pathways, and feeding damage on lemons",
++    authors: ["Taiyo Oka", "Sadahisa Yagi"],
++    year: "2026",
++    journal: "Applied Entomology and Zoology",
++    volume: "61",
++    issue: "4",
++    pages: "575-588",
++    doi: "10.1007/s13355-026-00986-4",
++    url: "https://doi.org/10.1007/s13355-026-00986-4",
++    references: ["Applied Entomology and Zoology 61(4): 575-588 (2026)"],
++  },
++  {
++    key: "michinoku-2026-2463",
++    type: "web",
++    title: "新潟県蛾類目録2026年1月31日版 の訂正",
++    authors: ["内藤恒夫"],
++    year: "2026",
++    journal: "みちのく会掲示板",
++    issue: "2463",
++    url: "https://rara.jp/michinokukai/page2463",
++    references: ["みちのく会掲示板 2463 (2026)"],
++  },
+ ];
