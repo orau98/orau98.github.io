@@ -1,5 +1,9 @@
 import { isPlantHostRecord } from './hostResource.js';
 
+// Adults eating flower tissue are feeding on the host. Match affirmative
+// reports so nectar visits and notes about unconfirmed damage keep their meaning.
+const flowerTissueFeeding = /花(?:弁|びら)?(?:の食害を(?:確認|観察|記録)した|を(?:摂食|食害)(?:した|(?=$|[。／/]))|を食べた)/;
+
 export const isFlowerVisitRecord = (record) => {
   if (!record) return false;
   if (typeof record.isFlowerVisit === 'boolean') return record.isFlowerVisit;
@@ -7,7 +11,9 @@ export const isFlowerVisitRecord = (record) => {
   const plantPart = (record?.plantPart || '').trim();
   const partCompact = plantPart.replace(/\s+/g, '');
   // An unspecified stage (or flower-stalk feeding) does not establish an adult visit.
-  return lifeStage === '成虫' && partCompact.replace(/花[梗茎]/g, '').includes('花');
+  return lifeStage === '成虫'
+    && partCompact.replace(/花[梗茎]/g, '').includes('花')
+    && !flowerTissueFeeding.test(record.notes || '');
 };
 
 const normalizeFlowerVisitPlant = (value) => {

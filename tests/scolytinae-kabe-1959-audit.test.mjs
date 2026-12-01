@@ -132,7 +132,7 @@ function assertApprovedData(root) {
   const targetIds = new Set(audit.accounts.map((account) => account.insect_id));
   for (const collection of ['normalized_data', 'public']) {
     const hostRows = parseCsv(path.join(root, collection, 'hostplants.csv'));
-    const targetHosts = hostRows.filter((row) => targetIds.has(row.insect_id));
+    const targetHosts = hostRows.filter((row) => targetIds.has(row.insect_id) && row.reference === SOURCE_REFERENCE);
     assert.equal(targetHosts.length, 52);
     const hostsById = new Map(targetHosts.map((row) => [row.record_id, row]));
     for (const account of audit.accounts) {

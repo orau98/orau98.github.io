@@ -109,13 +109,19 @@ test('meta generators and the postbuild guard use permanent taxonomy-merge redir
 
 test('literature corrections preserve former paths without attributing generic labels to one insect', () => {
   const publishedSlugs = {
+    'species-0268': 'niditinea-tugurialis-meyrick-1932',
     'species-0506': 'epicephala-vitisidaea-li-wang-hu-2012',
+    'species-0942': 'promalactis-sp-of-komatsu-2017',
+    'species-1034': 'cuprina-flaviscapella-sinev-1988',
     'species-1140': 'neoblastobasis-decolor',
     'species-1234': 'gisilia-sp-of-nasu-et-al-2020',
     'species-1726': 'gynnidomorpha-sp-of-jinbo-2013',
     'species-3269': 'dolicharthria-bilineatella',
     'species-3270': 'duponchelia-naitoi-sasaki-2008',
     'species-4943': 'nycteola-costalis',
+    'species-21002': 'dinipponaphis-unebiensis-sorin-2006',
+    'species-21542': 'pyrolachnus-imbricatus-buckton-1899',
+    'species-21776': 'agrilus-obscurecinctus-obenberger-1935',
     'species-H554': 'parascela-cribrata',
   };
   const pins = JSON.parse(fs.readFileSync('scripts/lib/previousInsectMetaSlugs.json', 'utf8'));
@@ -126,11 +132,15 @@ test('literature corrections preserve former paths without attributing generic l
   }
   assert.equal(pins['species-20446'], 'ectoedemia-picturata');
   assert.equal(getLegacyInsectRoute('species-2840'), insectsById.get('species-2840').japanese_name.normalize('NFD'));
+  assert.deepEqual(getPreviousInsectRouteNames('species-0915'), ['リュウキュウコハルハキバガ']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-3302'), ['オオキバラノメイガ']);
   assert.deepEqual(getPreviousInsectRouteNames('species-H554'), ['ヒメムクゲサルハムシ']);
   assert.deepEqual(getPreviousInsectRouteNames('species-H864'), ['コミタマノリハムシ']);
   assert.deepEqual(getPreviousInsectRouteNames('species-21180'), ['Periphyllus hokkaidensis Sorin', 'Periphyllus hokkaidensis']);
   assert.deepEqual(getPreviousInsectRouteNames('species-21182'), ['クワナタイケアブラムシ']);
   assert.deepEqual(getPreviousInsectRouteNames('species-21183'), ['Periphyllus loricatus Pashchenko', 'Periphyllus loricatus']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-21002'), ['ウネビシノムネアブラムシ']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-21542'), ['Pyrolachnus imbricatus Buckton, 1899', 'Pyrolachnus imbricatus']);
   assert.deepEqual(getPreviousInsectRouteNames('species-20446'), []);
   assert.deepEqual(getPreviousInsectRouteNames('species-20449'), []);
 });

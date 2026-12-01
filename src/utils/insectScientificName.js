@@ -200,16 +200,27 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  'species-0268': { metaSlug: 'niditinea-tugurialis-meyrick-1932' },
   'species-0506': { metaSlug: 'epicephala-vitisidaea-li-wang-hu-2012' },
+  'species-0915': { names: ['リュウキュウコハルハキバガ'] },
+  'species-0942': { metaSlug: 'promalactis-sp-of-komatsu-2017' },
+  'species-1034': { metaSlug: 'cuprina-flaviscapella-sinev-1988' },
   'species-1140': { metaSlug: 'neoblastobasis-decolor' },
   'species-1234': { metaSlug: 'gisilia-sp-of-nasu-et-al-2020' },
   'species-1726': { metaSlug: 'gynnidomorpha-sp-of-jinbo-2013' },
   'species-3269': { metaSlug: 'dolicharthria-bilineatella' },
   'species-3270': { metaSlug: 'duponchelia-naitoi-sasaki-2008' },
+  'species-3302': { names: ['オオキバラノメイガ'] },
   'species-4943': { metaSlug: 'nycteola-costalis' },
+  'species-21002': { names: ['ウネビシノムネアブラムシ'], metaSlug: 'dinipponaphis-unebiensis-sorin-2006' },
   'species-21180': { names: ['Periphyllus hokkaidensis Sorin', 'Periphyllus hokkaidensis'] },
   'species-21182': { names: ['クワナタイケアブラムシ'] },
   'species-21183': { names: ['Periphyllus loricatus Pashchenko', 'Periphyllus loricatus'] },
+  'species-21542': {
+    names: ['Pyrolachnus imbricatus Buckton, 1899', 'Pyrolachnus imbricatus'],
+    metaSlug: 'pyrolachnus-imbricatus-buckton-1899',
+  },
+  'species-21776': { metaSlug: 'agrilus-obscurecinctus-obenberger-1935' },
   'species-H554': { names: ['ヒメムクゲサルハムシ'], metaSlug: 'parascela-cribrata' },
   'species-H864': { names: ['コミタマノリハムシ'] },
 };

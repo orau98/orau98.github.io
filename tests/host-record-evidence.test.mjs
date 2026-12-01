@@ -35,6 +35,8 @@ test('explicit evidence remains intact and an unknown stage is not inferred to b
   assert.equal(isFlowerVisitRecord({ lifeStage: '成虫', plantPart: '花' }), true);
   assert.equal(isFlowerVisitRecord({ lifeStage: '成虫', plantPart: '花梗' }), false);
   assert.equal(isFlowerVisitRecord({ lifeStage: '成虫', plantPart: '花', isFlowerVisit: false }), false);
+  assert.equal(isFlowerVisitRecord({ lifeStage: '成虫', plantPart: '花', notes: '成虫による花の食害を確認した' }), false);
+  assert.equal(isFlowerVisitRecord({ lifeStage: '成虫', plantPart: '花', notes: '花で吸蜜。花の食害は確認できなかった' }), true);
   const row = normalizeHostRecord({ observation_type: '野外（海外）', plant_part: '葉', life_stage: '幼虫' });
   assert.equal(row.observationType, '野外（海外）');
   assert.equal(row.plantPart, '葉');
@@ -65,7 +67,7 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.equal(hamabou?.observationType, '野外（国内）');
   assert.equal(hamabou?.plantPart, '花弁');
   assert.equal(hamabou?.lifeStage, '成虫');
-  assert.equal(isFlowerVisitRecord(hamabou), true);
+  assert.equal(isFlowerVisitRecord(hamabou), false);
 });
 
 test('legacy format fallbacks preserve uncertainty too', () => {
@@ -127,4 +129,18 @@ test('November literature records match the approved page evidence and stay dist
   const evidence = groupObservationEvidence(sasa);
   assert.deepEqual(evidence.map((group) => group.presentation.category), ['field', 'reared']);
   assert.ok(evidence.every((group) => group.records.length === 1 && group.records[0].reference === '松井ら (2023)'));
+});
+
+
+test('Eumetriochroa araliella の原記載にある Evodiopanax innovans はウコギ科のタカノツメ', () => {
+  const insects = readCsv('../normalized_data/insects.csv');
+  const species = insects.find((row) => row.genus === 'Eumetriochroa' && row.species === 'araliella');
+  assert.ok(species);
+  const records = readCsv('../normalized_data/hostplants.csv');
+  const host = records.find((row) => row.insect_id === species.insect_id && row.notes.includes('Evodiopanax innovans'));
+  assert.equal(host?.plant_name, 'タカノツメ');
+  assert.equal(host?.plant_family, 'ウコギ科');
+  assert.equal(normalizeHostRecord(host).name, 'タカノツメ');
+  assert.equal(normalizeHostRecord({ plant_name: 'タカノツメ', plant_family: 'ナス科' }).name, 'トウガラシ');
+  assert.equal(normalizeHostRecord({ plant_name: 'タカノツメ' }).name, 'タカノツメ');
 });

@@ -1,3 +1,14 @@
+import hostPlantHomonyms from '../../normalized_data/plant_name_homonyms.json' with { type: 'json' };
+
+export const resolveHostPlantHomonym = (name, family) =>
+  hostPlantHomonyms[name]?.[family] || name;
+
+// A name shared across plant families is an alias only when the family is known.
+export const isUnambiguousPlantAlias = (name) => !Object.hasOwn(hostPlantHomonyms, name);
+
+export const unambiguousPlantAliases = (aliases = {}) =>
+  Object.fromEntries(Object.entries(aliases).filter(([alias]) => isUnambiguousPlantAlias(alias)));
+
 /**
  * 植物名正規化ユーティリティ
  * 複数のコンポーネントで使用される植物名の正規化ロジックを統一

@@ -502,16 +502,16 @@ hostplant-000201,species-0223,粉状地衣類,,野外（国内）,葉,幼虫,日
 hostplant-000202,species-0224,粉状地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
 hostplant-000203,species-0225,地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
 hostplant-000204,species-0226,粉状地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
-hostplant-000205,species-0229,ツリガネタケ,多孔菌科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
-hostplant-000206,species-0231,ヒトクチタケ,多孔菌科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+hostplant-000205,species-0229,ツリガネタケ,多孔菌科,野外（国内）,,幼虫,日本産蛾類標準図鑑3,
+hostplant-000206,species-0231,ヒトクチタケ,多孔菌科,野外（国内）,子実体,幼虫,日本産蛾類標準図鑑3,
 hostplant-000207,species-0232,サルノコシカケ類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
-hostplant-000208,species-0235,オオミダレアミタケ,多孔菌科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
-hostplant-000209,species-0236,マンネンタケ,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+hostplant-000208,species-0235,オオミダレアミタケ,多孔菌科,野外（国内）,,幼虫,日本産蛾類標準図鑑3,
+hostplant-000209,species-0236,マンネンタケ,,野外（国内）,,幼虫,日本産蛾類標準図鑑3,
 hostplant-000210,species-0237,サルノコシカケ類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
-hostplant-000211,species-0238,シイタケ,キシメジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,シイタケ栽培の害虫 / 幼虫は梢木と子実体を食する
-hostplant-000212,species-0243,シイタケ,キシメジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+hostplant-000211,species-0238,シイタケ,キシメジ科,野外（国内）,榾木・子実体,幼虫,日本産蛾類標準図鑑3,シイタケ栽培の害虫 / 幼虫は榾木と子実体を食する
+hostplant-000212,species-0243,シイタケ,キシメジ科,野外（国内）,,幼虫,日本産蛾類標準図鑑3,
 hostplant-000213,species-0250,サルノコシカケ類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
-hostplant-000214,species-0252,シイタケ,キシメジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
+hostplant-000214,species-0252,シイタケ,キシメジ科,飼育,乾燥した子実体,幼虫,日本産蛾類標準図鑑3,
 hostplant-000215,species-0252,貯蔵穀物,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
 hostplant-000216,species-0252,ツツハナバチの集めた花粉団子,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,
 hostplant-000217,species-0257,ツリガネタケ,多孔菌科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,ブナに付着 / その表面で羽化殻が確認されている
@@ -2956,9 +2956,9 @@ hostplant-002967,species-4995,ネザサ,イネ科,野外（国内）,葉,幼虫,
 hostplant-002968,species-4996,エダウチチヂミザサ,イネ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-002969,species-5000,エノコログサ,イネ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-002970,species-5000,メヒシバ,イネ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-002971,species-5001,カワラタケ,サルノコシカケ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-002971,species-5001,カワラタケ,タマチョレイタケ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-002972,species-5001,シイタケ,キシメジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-002973,species-5006,カワラタケ,サルノコシカケ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-002973,species-5006,カワラタケ,タマチョレイタケ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-002974,species-5011,ハマアズキ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-002975,species-5013,ブナ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-002976,species-5013,イヌブナ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
@@ -7269,7 +7269,7 @@ hostplant-901228,species-4859,カシューナッツ,ウルシ科,野外（国内
 hostplant-901229,species-4860,パパイヤ,パパイヤ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901232,species-4876,ニガクサ,シソ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901233,species-4876,マツムシソウ,スイカズラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-901235,species-5006,カワラタケ  などの菌,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-901235,species-5006,カワラタケ  などの菌,,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-901237,species-5028,地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901238,species-5043,コケ植物,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901239,species-5046,ハッカ,シソ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
@@ -7319,7 +7319,7 @@ hostplant-901284,species-5165,ハギ,マメ科,野外（国内）,葉,幼虫,日
 hostplant-901285,species-5166,ハギ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901286,species-5167,ハギ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901287,species-5168,ヌスビトハギ属,マメ科,野外（国外）,葉,幼虫,日本産蛾類標準図鑑2; 杉繁郎 (1991) 蛾類通信161:180-181,インドにおける Desmodium 属の記録
-hostplant-901288,species-5187,カワラタケ  などの菌,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-901288,species-5187,カワラタケ  などの菌,,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-901289,species-5189,オオバアサガラ,エゴノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901290,species-5190,ヤナギ科,ヤナギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901291,species-5191,地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
@@ -7376,7 +7376,7 @@ hostplant-901350,species-5315,広葉樹,,野外（国内）,枯れ葉,幼虫,日
 hostplant-901351,species-5316,枯れ葉,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901352,species-5317,広葉樹,,野外（国内）,枯れ葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901353,species-5319,広葉樹,,野外（国内）,枯れ葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-901354,species-5321,菌類のカワラタケ,サルノコシカケ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-901354,species-5321,菌類のカワラタケ,タマチョレイタケ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-901355,species-5323,広葉樹,,野外（国内）,枯れ葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901356,species-5324,蘚類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901357,species-5325,蘚類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
@@ -7880,8 +7880,7 @@ hostplant-902180,species-21538,クリ,ブナ科,文献,幹、枝,,日本原色�
 hostplant-902180-1,species-21538,カシ,ブナ科,文献,幹、枝,,日本原色アブラムシ図鑑,まれに寄生する
 hostplant-902181,species-21538,クヌギ,ブナ科,文献,幹、枝,,日本原色アブラムシ図鑑,多数集合して寄生する
 hostplant-902182,species-21541,ナシ,バラ科,文献,葉裏,,日本原色アブラムシ図鑑,コロニーは大きい
-hostplant-902183,species-21541,ナナカマド,バラ科,文献,葉裏,,日本原色アブラムシ図鑑,コロニーは大きい
-hostplant-902184,species-21541,シャリンバイ,バラ科,文献,葉裏,,日本原色アブラムシ図鑑,コロニーは大きい
+hostplant-902184,species-23271,シャリンバイ,バラ科,文献,葉裏,,日本原色アブラムシ図鑑,コロニーは大きい / 図鑑での同定は広義の Nippolachnus piri / Kanturski et al. (2024) の再検討に従って帰属を変更
 hostplant-902185,species-21541,ビワ,バラ科,文献,葉裏,,日本原色アブラムシ図鑑,コロニーは大きい
 hostplant-902186,species-21561,コリヤナギ,ヤナギ科,文献,幹、枝,,日本原色アブラムシ図鑑,コロニーは大きい / 排泄物が多い
 hostplant-902187,species-21561,シダレヤナギ,ヤナギ科,文献,幹、枝,,日本原色アブラムシ図鑑,コロニーは大きい / 排泄物が多い
@@ -11104,19 +11103,19 @@ hostplant-905505,species-4876,ニガクサ属,シソ科,野外（国内）,葉,�
 hostplant-905506,species-4876,マツムシソウ属,スイカズラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905507,species-4882,カバノキ属,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905508,species-4882,キイチゴ属,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-905509,species-5006,カワラタケ  などの菌類,サルノコシカケ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-905509,species-5006,カワラタケ  などの菌類,サルノコシカケ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-905510,species-5017,シイ類,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905511,species-5165,ハギ類,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905512,species-5166,ハギ類,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905513,species-5167,ハギ類,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-905514,species-5187,カワラタケ  などの菌類,サルノコシカケ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-905514,species-5187,カワラタケ  などの菌類,サルノコシカケ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-905515,species-5213,サクラ類,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905516,species-5236,サクラ類,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905517,species-5239,サクラ類,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905518,species-5240,サクラ類,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905533,species-5299,スゲ類,カヤツリグサ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905536,species-5427,Astragalus属,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-905543,species-5321,菌類のカワラタケ類,サルノコシカケ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
+hostplant-905543,species-5321,菌類のカワラタケ類,サルノコシカケ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,
 hostplant-905546,species-5362,Cocculus属,ツヅラフジ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905547,species-5389,ポプラ類,ヤナギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-905548,species-5391,ポプラ類,ヤナギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
@@ -21597,3 +21596,282 @@ host-literature-20261201-170,species-21185,イタヤカエデ,ムクロジ科,�
 host-literature-20261201-171,species-21185,エゾイタヤ,ムクロジ科,野外（国内）,,成虫,sugimoto-2024-periphyllus,北海道の支笏湖で基亜種 P. viridis viridis の越夏型が成熟した個体を、エゾイタヤ（Acer pictum subsp. mono）から5個体採集した
 host-literature-20261201-172,species-21185,カエデ属,ムクロジ科,野外（国内）,,成虫,sugimoto-2024-periphyllus,神奈川県箱根町元箱根で基亜種 P. viridis viridis の有翅胎生雌1個体をオニイタヤ（Acer pictum subsp. pictum）から採集した / 原報の植物の同定は亜種まで
 host-literature-20261201-173,species-21186,カエデ属,ムクロジ科,野外（国内）,,成虫,sugimoto-2024-periphyllus,栃木県日光市田母沢でオニイタヤ（Acer pictum subsp. pictum）から幹母、胎生雌、産卵雌、雄などを採集した / 原報の植物の同定は亜種まで
+host-literature2-20261201-001,species-23235,タケ類,イネ科,野外（国内）,葉,幼虫,kyoto-2024-eumorphobotys,京都市と長岡京市のタケ類で幼虫と蛹が見つかりました / 幼虫が葉を食べ、被害葉が褐変したことが報告されています
+host-literature2-20261201-002,species-23238,フユイチゴ,バラ科,野外（国内）,葉,幼虫,matsui-et-al-2021-nagiella,鳥取県でフユイチゴ Rubus buergeri の葉をつづった中から幼虫を採集して飼育しました / 中齢幼虫は葉の中で越冬します
+host-literature2-20261201-003,species-3309,フユイチゴ,バラ科,野外（国内）,葉,幼虫,matsui-et-al-2021-nagiella,鳥取市でフユイチゴ Rubus buergeri からヨツメノメイガの幼虫を採集し、羽化した成虫を確認しました
+host-literature2-20261201-004,species-3309,モミジイチゴ類,バラ科,野外（国内）,葉,幼虫,matsui-et-al-2021-nagiella,ヨツメノメイガの幼虫が野外で Rubus palmatus を摂食していました / 原著は植物の変種を特定していません
+host-literature2-20261201-005,species-23238,カジイチゴ,バラ科,飼育,葉,幼虫,matsui-et-al-2021-nagiella,日本産個体の飼育で、幼虫によるカジイチゴ Rubus trifidus の葉の摂食が確認されました
+host-literature2-20261201-006,species-3308,カジイチゴ,バラ科,飼育,葉,幼虫,matsui-et-al-2021-nagiella,日本産個体の飼育で、幼虫によるカジイチゴ Rubus trifidus の葉の摂食が確認されました
+host-literature2-20261201-007,species-3309,カジイチゴ,バラ科,飼育,葉,幼虫,matsui-et-al-2021-nagiella,日本産個体の飼育で、幼虫によるカジイチゴ Rubus trifidus の葉の摂食が確認されました
+host-literature2-20261201-008,species-3308,フユイチゴ,バラ科,飼育,葉,幼虫,matsui-et-al-2021-nagiella,日本産個体の飼育で、幼虫がフユイチゴ Rubus buergeri の葉を食べました / 調査した鳥取県の野外では本種の幼虫を確認できていません
+host-literature2-20261201-009,species-3929,シラカシ,ブナ科,野外（国内）,殻斗,幼虫,yokota-mitamura-2025-geometrinae,川崎市の生田緑地で、シラカシのどんぐりの殻斗を食べるマルモンヒメアオシャクの終齢幼虫を採集し、羽化まで飼育しました
+host-literature2-20261201-010,species-3946,トキワサンザシ,バラ科,飼育,新芽,幼虫,yokota-mitamura-2025-geometrinae,川崎市の生田緑地でトキワサンザシの枝から越冬幼虫を採集しました / 飼育中の3月に新芽を食べ始め、5月14日に羽化しました
+host-literature2-20261201-011,species-4922,スダジイ,ブナ科,野外（国内）,葉,幼虫,yokota-et-al-2023-nolidae,川崎市の生田緑地でスダジイの葉裏からイナズマコブガの幼虫を採集しました / 同じ樹種を与えて飼育し、羽化を確認しました
+host-literature2-20261201-012,species-4943,マテバシイ,ブナ科,野外（国内）,新芽,幼虫,yokota-et-al-2023-nolidae,川崎市の生田緑地でマテバシイのひこばえの新芽をつづった終齢幼虫2個体を採集し、マエシロモンキノカワガの羽化を確認しました
+host-literature2-20261201-013,species-4957,スダジイ,ブナ科,野外（国内）,葉,幼虫,yokota-et-al-2023-nolidae,川崎市の生田緑地で、植栽されたスダジイの葉裏にいたトビイロリンガの幼虫と食痕を確認し、採集した幼虫を同じ樹種で羽化まで飼育しました
+host-literature2-20261201-014,species-23240,サツマイモ,ヒルガオ科,飼育,葉,幼虫,watabiki-arai-2026-aedia,日本産のリュウキュウナカジロシタバの幼虫にサツマイモ Ipomoea batatas の葉を与え、成虫まで飼育しました
+host-literature2-20261201-015,species-5678,コヒルガオ,ヒルガオ科,野外（国内）,葉,幼虫,watabiki-arai-2026-aedia,神奈川県でコヒルガオ Calystegia hederacea の葉を食べていた幼虫を飼育し、羽化個体がナカジロシタバ Aedia leucomelas と確認されました
+host-literature2-20261201-016,species-23241,ハクウンボク,エゴノキ科,野外（国内）,葉,幼虫,matsui-naka-2023-patania,国内のハクウンボク Styrax obassia の葉を巻いて食べる幼虫が採集され、形態とDNAを調べた結果、本種と確認されました
+host-literature2-20261201-017,species-23241,エゴノキ,エゴノキ科,飼育,葉,幼虫,matsui-naka-2023-patania,国内の飼育で、幼虫がエゴノキ Styrax japonicus の葉を利用することが確認されています
+host-literature2-20261201-018,species-3302,トチノキ,ムクロジ科,野外（国内）,葉,幼虫,matsui-naka-2021-pleuroptya,国内のトチノキ Aesculus turbinata から採集した幼虫を、ハクウンボクを食べる種と比較した記録です / トチノキを食べる個体が真の P. harutai であることは2023年の模式標本の検討で確かめられています
+host-literature2-20261201-019,species-1741,ネズミモチ,モクセイ科,野外（国内）,花蕾,幼虫,suzuki-2025-kobeana,ネズミモチ Ligustrum japonicum の花蕾から幼虫が見つかり、国内の寄主として報告された
+host-literature2-20261201-020,species-1741,トウネズミモチ,モクセイ科,野外（国内）,花蕾,幼虫,suzuki-2025-kobeana,トウネズミモチ Ligustrum lucidum の花蕾から幼虫が見つかり、国内の寄主として報告された
+host-literature2-20261201-021,species-1741,シャシャンボ,ツツジ科,野外（国内）,花蕾,幼虫,suzuki-2025-kobeana,シャシャンボ Vaccinium bracteatum の花蕾から幼虫が見つかり、国内の寄主として報告された
+host-literature2-20261201-022,species-3173,ヤブレガサ,キク科,野外（国内）,,幼虫,yoshiyasu-2014-anania,岩手県盛岡市でヤブレガサ Syneilesis palmata を食べていた幼虫を採集し、飼育して成虫を得た
+host-literature2-20261201-023,species-2871,アカウキクサ,サンショウモ科,野外（国内）,,幼虫,yoshiyasu-2015-ephestiopsis,沖縄県西表島の水田脇の水路でアカウキクサ（原著の学名 Azolla imbricata）を食べていた幼虫が確認された
+host-literature2-20261201-024,species-2340,カンコノキ,コミカンソウ科,野外（国内）,果実,幼虫,tenma-2024-cryptophlebia,和歌山県の友ヶ島でカンコノキ Glochidion obovatum の果実に食入する幼虫を確認した
+host-literature2-20261201-025,species-1034,オオベニシダ,オシダ科,野外（国内）,胞子嚢群,幼虫,kobayashi-2022-cuprina,大阪府大阪狭山市でオオベニシダ Dryopteris hondoensis の葉裏の胞子嚢群を摂食していた幼虫を採集し、飼育して成虫を得た
+host-literature2-20261201-026,species-1022,オオベニシダ,オシダ科,野外（国内）,,幼虫,kobayashi-2022-cuprina,大阪府大阪狭山市でオオベニシダ Dryopteris hondoensis の小羽片から幼虫を採集し、翌年3～4月に10個体が羽化した
+host-literature2-20261201-027,species-0979,オオベニシダ,オシダ科,飼育,枯葉,幼虫,kobayashi-2022-cuprina,大阪府大阪狭山市で採集したオオベニシダ Dryopteris hondoensis の葉が飼育容器内で枯れた後、幼虫がその枯葉をつづって食べた / 8月に成虫2個体が羽化した
+host-literature2-20261201-028,species-0731,ツゲモドキ,ツゲモドキ科,野外（国内）,若葉,幼虫,kobayashi-2018-tonza,沖縄県与那国島の久部良岳で幼虫を採集した / 幼虫はツゲモドキ Putranjiva matsumurae の若葉を糸でつづり、飼育個体から成虫を得た
+host-literature2-20261201-029,species-1064,ホソバハマアカザ,ヒユ科,野外（国内）,茎,幼虫,yoshida-2024-atriplex,有明海沿岸の干潟で、幼虫がホソバハマアカザ Atriplex patens の茎に虫えいを形成することを確認した
+host-literature2-20261201-030,species-23209,クララ,マメ科,文献,,幼虫,yagi-et-al-2022-bembecia,九州の草原でクララ Sophora flavescens を寄主として報告した / 雌の葉裏や茎への産卵が観察されており、幼虫の食入部位は確定していない
+host-literature2-20261201-031,species-23259,フカノキ,ウコギ科,野外（国内）,小葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,奄美大島大和村国直で Schefflera octophylla の葉に潜る幼虫を採集し、正基準標本の雄を得た
+host-literature2-20261201-032,species-23260,タカノツメ,ウコギ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,原記載の寄主は Evodiopanax innovans / 奈良県曽爾村の蛹から正基準標本が羽化した
+host-literature2-20261201-033,species-23260,カクレミノ,ウコギ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,原記載の寄主は Dendropanax trifidus / 奄美大島大和村国直で得た蛹から成虫が羽化した
+host-literature2-20261201-034,species-23260,ヤツデ,ウコギ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,原記載の寄主は Fatsia japonica / 奄美大島大和村国直で得た蛹から成虫が羽化した
+host-literature2-20261201-035,species-23260,コシアブラ,ウコギ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,原記載の寄主は Eleutherococcus sciadophylloides / 福岡県英彦山産の標本に寄主が記録されている
+host-literature2-20261201-036,species-23261,シロミミズ,アカネ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,沖縄県石垣島で Tricalysia dubia の葉に潜る幼虫と蛹を採集し、成虫を得た
+host-literature2-20261201-037,species-0592,タニワタリノキ,アカネ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,宮崎県の日向で Adina pilulifera から羽化した成虫10頭が報告された
+host-literature2-20261201-038,species-0592,コンロンカ,アカネ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,沖縄県石垣島と鹿児島県奄美大島などで Mussaenda parviflora の潜葉幼虫から成虫が羽化した
+host-literature2-20261201-039,species-0592,カギカズラ,アカネ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,奈良県春日山と長崎県対馬で Uncaria rhynchophylla から羽化した成虫が記録された
+host-literature2-20261201-040,species-0593,タカサゴシラタマ,マタタビ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,沖縄県石垣島で Saurauia tristyla の幼虫・蛹を採集し、成虫7頭を得た
+host-literature2-20261201-041,species-0590,ネズミモチ,モクセイ科,野外（国内）,葉,幼虫,kobayashi-et-al-2013-oecophyllembiinae,埼玉県と長崎県対馬で Ligustrum japonicum の幼虫・蛹を採集し、羽化した成虫を調べた
+host-literature2-20261201-042,species-23262,ミズキ,ミズキ科,野外（国内）,葉,幼虫,kirichenko-et-al-2018-phyllocnistis,北海道上富良野で Cornus controversa から蛹を採集し、羽化した雌2頭を調べた
+host-literature2-20261201-043,species-0603,ミズキ,ミズキ科,野外（国内）,葉,幼虫,kirichenko-et-al-2018-phyllocnistis,原記載の寄主は Cornus controversa / 奈良県曽爾村で採集した幼虫から正基準標本が羽化した
+host-literature2-20261201-044,species-0603,ハナミズキ,ミズキ科,野外（国内）,葉・総苞片,幼虫,kirichenko-et-al-2018-phyllocnistis,原記載の寄主は Cornus florida / 奈良県曽爾村で葉の幼虫と総苞片の蛹から成虫を得た
+host-literature2-20261201-045,species-0603,ヤマボウシ,ミズキ科,野外（国内）,葉・総苞片,幼虫,kirichenko-et-al-2018-phyllocnistis,原記載の寄主は Cornus kousa / 栃木県・長野県・奈良県などの飼育標本がある / 鳥取県大山の標本には総苞片の記録もある
+host-literature2-20261201-046,species-0603,クマノミズキ,ミズキ科,野外（国内）,葉,幼虫,kirichenko-et-al-2018-phyllocnistis,原記載の寄主は Cornus macrophylla / 奈良県曽爾村と福岡市の九州大学伊都キャンパスで、採集した幼虫から成虫を得た
+host-literature2-20261201-047,species-0604,イヌマキ,マキ科,野外（国内）,葉,幼虫,liu-et-al-2018-podocarpa,国内のイヌマキ Podocarpus macrophyllus の葉の潜孔から得られた個体に基づき記載された
+host-literature2-20261201-048,species-23263,アズキナシ,バラ科,野外（国内）,葉,幼虫,van-nieukerken-et-al-2016-nepticuloidea,日本の Aria alnifolia から採集された幼虫でDNAバーコードが調べられた
+host-literature2-20261201-049,species-0072,ミヤマウグイスカグラ,スイカズラ科,野外（国内）,葉,幼虫,tinea-23-1-hirano-2014,長野県で Lonicera gracilipes var. glandulosa に潜る幼虫を採集し、飼育した / 原記載の学名 Stigmella gracilipae は van Nieukerken et al. (2016) で S. monticulella の異名とされた
+host-literature2-20261201-050,species-0413,ムクノキ,アサ科,野外（国内）,葉,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / 2016年10月に Aphananthe aspera から雄2頭と雌2頭が羽化した
+host-literature2-20261201-051,species-0428,スダジイ,ブナ科,野外（国内）,新芽,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Castanopsis sieboldii subsp. sieboldii で幼虫を採集した
+host-literature2-20261201-052,species-0428,マテバシイ,ブナ科,野外（国内）,新芽,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Lithocarpus edulis の新芽で幼虫を確認し、飼育した
+host-literature2-20261201-053,species-0466,アカガシ,ブナ科,野外（国内）,葉,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Quercus acuta の幼虫を採集し、2018年12月に雄が羽化した
+host-literature2-20261201-054,species-0466,アラカシ,ブナ科,野外（国内）,葉,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Quercus glauca var. glauca の幼虫を採集し、2018年11月に雄4頭と雌1頭が羽化した
+host-literature2-20261201-055,species-0466,シラカシ,ブナ科,野外（国内）,葉,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Quercus myrsinifolia の幼虫を採集し、2018年11月に雄2頭が羽化した
+host-literature2-20261201-056,species-0526,コナラ,ブナ科,野外（国内）,葉,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Quercus serrata から2017年と2018年に成虫が羽化した
+host-literature2-20261201-057,species-0590,トウネズミモチ,モクセイ科,野外（国内）,葉,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Ligustrum lucidum から2018年3月に雌2頭が羽化した
+host-literature2-20261201-058,species-0595,ジャヤナギ,ヤナギ科,野外（国内）,,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Salix eriocarpa から2018年6月に雌1頭が羽化した
+host-literature2-20261201-059,species-23264,ツルアジサイ,アジサイ科,野外（国内）,葉,幼虫,kim-et-al-2023-antispila,原記載で日本産幼虫の寄主に Hydrangea petiolaris を挙げている
+host-literature2-20261201-060,species-23265,ヤマモモ,ヤマモモ科,野外（国内）,葉,幼虫,hirowatari-et-al-2021-vespina,沖縄本島国頭村で Morella rubra の葉から採集した幼虫を、正基準標本の雌とDNAバーコードで照合した
+host-literature2-20261201-061,species-0199,カシワ,ブナ科,野外（国内）,葉,幼虫,hirowatari-et-al-2021-vespina,長野県白馬村と大分県九重町で採集した幼虫を飼育し、成虫を得た / 標本に記録された寄主は Quercus dentata
+host-literature2-20261201-062,species-0199,アベマキ,ブナ科,野外（国内）,葉,幼虫,hirowatari-et-al-2021-vespina,長崎県対馬で採集した幼虫を飼育し、成虫を得た / 標本に記録された寄主は Quercus variabilis
+host-literature2-20261201-063,species-0199,ミズナラ,ブナ科,野外（国内）,葉,幼虫,hirowatari-et-al-2021-vespina,秋田県にかほ市・長野県茅野市などで採集した幼虫を飼育し、成虫を得た / 標本に記録された寄主は Quercus crispula
+host-literature2-20261201-064,species-0199,クリ,ブナ科,野外（国内）,葉,幼虫,hirowatari-et-al-2021-vespina,長野県茅野市で採集した幼虫を飼育し、成虫を得た / 標本に記録された寄主は Castanea crenata
+host-literature2-20261201-065,species-0199,コナラ,ブナ科,野外（国内）,葉,幼虫,hirowatari-et-al-2021-vespina,岩手県五葉山・愛知県豊根村などで採集した幼虫を飼育し、成虫を得た / 標本に記録された寄主は Quercus serrata
+host-literature2-20261201-066,species-23266,タマチョレイタケ科の菌類（種不明）,タマチョレイタケ科,野外（国内）,子実体,幼虫,park-et-al-2025-morophaga,母島で幼虫が白色のタマチョレイタケ科菌類に潜って食べた / 船木山で採集した菌からも羽化した / 寄主の属・種は未同定
+host-literature2-20261201-067,species-0236,タマチョレイタケ科の菌類（種不明）,タマチョレイタケ科,野外（国内）,,幼虫,park-et-al-2025-morophaga,父島と媒島で採集した白色のタマチョレイタケ科菌類から成虫が羽化した / 菌の属・種は未同定
+host-literature2-20261201-068,species-0239,シイタケ,キシメジ科,野外（国内）,,幼虫,osada-yoshimatsu-2017-morophagoides,山口県下松市で原木栽培のシイタケへの加害が報告された
+host-literature2-20261201-069,species-0240,シイタケ,キシメジ科,野外（国内）,,幼虫,osada-yoshimatsu-2017-morophagoides,福岡県八女市をはじめ、佐賀・長崎・大分県の原木栽培地でシイタケへの加害が報告された
+host-literature2-20261201-070,species-0241,シイタケ,キシメジ科,野外（国内）,,幼虫,osada-yoshimatsu-2017-morophagoides,大分県佐伯市と熊本県山都町で原木栽培のシイタケへの加害が報告された
+host-literature2-20261201-071,species-0253,ツリガネタケ,多孔菌科,野外（国内）,,幼虫,osada-et-al-2015-nemapogon,日本産の材料を調べた報告で、ツリガネタケ Fomes fomentarius から幼虫を採集した
+host-literature2-20261201-072,species-0255,ヒトクチタケ,多孔菌科,野外（国内）,,幼虫,osada-et-al-2015-nemapogon,日本産の幼虫がヒトクチタケから採集された / 原著での菌の学名は Cryptoporus volvatus
+host-literature2-20261201-073,species-0255,シハイタケ,,野外（国内）,,幼虫,osada-et-al-2015-nemapogon,日本産の幼虫がシハイタケから採集された / 原著での菌の学名は Trichaptum abietinum
+host-literature2-20261201-074,species-0255,ニクウスバタケ,,野外（国内）,,幼虫,osada-et-al-2015-nemapogon,日本産の幼虫がニクウスバタケから採集された / 原著での菌の学名は Coriolus brevis
+host-literature2-20261201-075,species-0255,カワウソタケ,,野外（国内）,子実体,幼虫,osada-2016-nemapogon-bidentata,幼虫がカワウソタケ Inonotus mikadoi の子実体内に食い入り、内部で蛹化した
+host-literature2-20261201-076,species-0256,ツリガネタケ,多孔菌科,野外（国内）,,幼虫,osada-et-al-2016-archinemapogon,北海道でツリガネタケ Fomes fomentarius から幼虫を採集した
+host-literature2-20261201-077,species-0230,ツリガネタケ,多孔菌科,野外（国内）,,幼虫,osada-et-al-2016-scardia,宮崎県五ヶ瀬町で採集したツリガネタケ Fomes fomentarius から羽化した雄がホロタイプ / 静岡・熊本県でも同じ菌から羽化した標本がある
+host-literature2-20261201-078,species-0229,エブリコ,,野外（国内）,,幼虫,osada-et-al-2016-scardia,北海道上士幌町糠平産の標本で、エブリコ Laricifomes officinalis が寄主として記録された
+host-literature2-20261201-079,species-0236,エビタケ,マンネンタケ科,野外（国内）,,幼虫,osada-et-al-2016-morophaga-sistrata,愛知県豊明市でエビタケ Ganoderma tsunodae から幼虫を採集した
+host-literature2-20261201-080,species-0236,カワウソタケ,,野外（国内）,,幼虫,osada-et-al-2016-morophaga-sistrata,和歌山県海南市でカワウソタケ Inonotus mikadoi から採集した幼虫が羽化した
+host-literature2-20261201-081,species-0235,カワラタケ,タマチョレイタケ科,野外（国内）,,幼虫,osada-hirowatari-2016-morophaga,鹿児島県垂水市のカワラタケ Trametes versicolor から成虫が羽化した
+host-literature2-20261201-082,species-0232,ミイロアミタケ,タマチョレイタケ科,野外（国内）,子実体,幼虫,osada-huang-2016-bucephala,福岡県みやこ町で採集したミイロアミタケ Daedaleopsis purpurea から成虫3個体が羽化した / 子実体内の繭にも蛹が確認された
+host-literature2-20261201-083,species-3781,スダジイ,ブナ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはスダジイの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-084,species-3781,マテバシイ,ブナ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはマテバシイの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-085,species-3781,シキミ,マツブサ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはシキミの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-086,species-3781,イヌガシ,クスノキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはイヌガシの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-087,species-3781,シロダモ,クスノキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはシロダモの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-088,species-3781,タブノキ,クスノキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはタブノキの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-089,species-3781,アオガシ,クスノキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはホソバタブの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-090,species-3781,ヤブニッケイ,クスノキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはヤブニッケイの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-091,species-3781,ヒサカキ,モッコク科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはヒサカキの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-092,species-3781,ヤブツバキ,ツバキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはツバキ（ヤブツバキ）の当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-093,species-3781,エゴノキ,エゴノキ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはエゴノキの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-094,species-3781,ネズミモチ,モクセイ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはネズミモチの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-095,species-3781,サンゴジュ,ガマズミ科,野外（国内）,葉,幼虫,doi-10-18984-lepid-39-3-199,1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した / 著者らはサンゴジュの当年葉の食害を調べ、表2に寄主植物として記録した
+host-literature2-20261201-096,species-6005,ススキ,イネ科,野外（国内）,茎,幼虫,doi-10-20848-kontyu-29-2-96,2024年6–7月、茨城県つくば市の半自然草原でススキの稈の内部から幼虫12頭を採集した / 新鮮な稈を与えて飼育し、羽化した雄2頭と雌2頭をテンオビヨトウと同定した
+host-literature2-20261201-097,species-4478,サイゴクイボタ,モクセイ科,野外（国内）,,幼虫,iwasaki2007ligustrum,2002年4月29日、宮崎市本郷北方の庭に植えたサイゴクイボタでイボタガの終齢幼虫1頭を確認した / 著者は同じ1本の木で両種の発生を記録し、幼虫の写真を掲載した
+host-literature2-20261201-098,species-4483,サイゴクイボタ,モクセイ科,野外（国内）,,幼虫,iwasaki2007ligustrum,2007年10月17日、宮崎市本郷北方の庭に植えたサイゴクイボタでシモフリスズメの終齢幼虫1頭を確認した / 著者は同じ1本の木で両種の発生を記録し、幼虫の写真を掲載した
+host-literature2-20261201-099,species-20293,ダイズ,マメ科,飼育,葉,幼虫,doi-10-18984-lepid-63-4-178,2011年6月に長野県駒ヶ根市の太田切川沿いで採集した母蝶から得た卵を用いた室内試験 / 孵化幼虫にダイズの葉を与え、44.4%が羽化した
+host-literature2-20261201-100,species-20293,クサフジ,マメ科,飼育,葉,幼虫,doi-10-18984-lepid-63-4-178,2011年6月に長野県駒ヶ根市の太田切川沿いで採集した母蝶から得た卵を用いた室内試験 / 孵化幼虫にクサフジの葉を与え、45.5%が羽化した
+host-literature2-20261201-101,species-20293,ナヨクサフジ,マメ科,飼育,葉,幼虫,doi-10-18984-lepid-63-4-178,2011年6月に長野県駒ヶ根市の太田切川沿いで採集した母蝶から得た卵を用いた室内試験 / 孵化幼虫にナヨクサフジの葉を与え、61.3%が羽化した
+host-literature2-20261201-102,species-20293,シロツメクサ,マメ科,飼育,葉,幼虫,doi-10-18984-lepid-63-4-178,2011年6月に長野県駒ヶ根市の太田切川沿いで採集した母蝶から得た卵を用いた室内試験 / 孵化幼虫にシロツメクサの葉を与え、20.8%が羽化した
+host-literature2-20261201-103,species-4838,アキニレ,ニレ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、アキニレを本種の加害植物として表1に記録した
+host-literature2-20261201-104,species-4838,アオギリ,アオイ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1986年の追加記録 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、アオギリを本種の加害植物として表1に記録した
+host-literature2-20261201-105,species-4838,ヤマナラシ属,ヤナギ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、ヤマナラシ属を本種の加害植物として表1に記録した / 原報の表記は「ポプラ」で、種名は記されていない
+host-literature2-20261201-106,species-1530,シラカシ,ブナ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、シラカシを本種の加害植物として表1に記録した
+host-literature2-20261201-107,species-1530,ヤマモモ,ヤマモモ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、ヤマモモを本種の加害植物として表1に記録した
+host-literature2-20261201-108,species-1530,カキノキ,カキノキ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、カキノキを本種の加害植物として表1に記録した / 原報の表記は「カキ」
+host-literature2-20261201-109,species-4712,フジ,マメ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1986年の追加記録 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、フジを本種の加害植物として表1に記録した
+host-literature2-20261201-110,species-4712,サツキ,ツツジ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1986年の追加記録 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、サツキを本種の加害植物として表1に記録した
+host-literature2-20261201-111,species-4712,カエデ属,ムクロジ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1986年の追加記録 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、カエデ属を本種の加害植物として表1に記録した / 原報の表記は「カエデ」で、種名は記されていない
+host-literature2-20261201-112,species-4443,ヒマラヤスギ,マツ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、ヒマラヤスギを本種の加害植物として表1に記録した
+host-literature2-20261201-113,species-4586,ケヤキ,ニレ科,野外（国内）,葉,幼虫,doi-10-18910-86011,1985年4月から1年間の調査 / 著者らは大阪府内の樹木で葉を加害する幼虫を採集し、ケヤキを本種の加害植物として表1に記録した
+host-literature2-20261201-114,species-20369,スズメノカタビラ,イネ科,飼育,,幼虫,takasaki2001masakii,2000年3月に孵化した累代飼育の第3世代にスズメノカタビラを与え、同年5月に成虫の羽化を確認した
+host-literature2-20261201-115,species-20369,オオアブラススキ,イネ科,飼育,,幼虫,takasaki2001masakii,2000年5月に孵化した累代飼育の第4世代に全幼虫期を通してオオアブラススキを与えた / 成虫が羽化し、交尾と次世代の孵化も記録された
+host-literature2-20261201-116,species-20367,オオアブラススキ,イネ科,飼育,,幼虫,takasaki2001foods,著者はリュウキュウウラナミジャノメの幼虫にオオアブラススキを与えて飼育し、正常な成虫を得たと報告した / 飼育個体の採集地は記されていない
+host-literature2-20261201-117,species-20273,デリス,マメ科,野外（国内）,新芽,幼虫,takasaki2002foods,2001年6月29日、著者が栽培していた鉢植えのデリスに雌が産卵し、幼虫が新芽を食べて羽化した / 9月にも飛来した雌が産卵し、孵化した幼虫による新芽の摂食が観察された / 報文に市町村名は記されていない
+host-literature2-20261201-118,species-H491,スダジイ,ブナ科,野外（国内）,葉,成虫,ohno-1981-nature-study,東京都の自然教育園正門近くのシイ林で、成虫によるスダジイの葉の食害を記録した
+host-literature2-20261201-119,species-H510,アレチマツヨイグサ,アカバナ科,野外（国内）,葉,成虫,ohno-1981-nature-study,東京都の自然教育園で採食する個体を1例観察し、給餌試験でも摂食を確認した / この植物で生活環を完結できるかは未確認
+host-literature2-20261201-120,species-H659,タチヤナギ,ヤナギ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園で生息を確認し、幼虫と成虫がタチヤナギの葉を食害すると報告した
+host-literature2-20261201-121,species-H659,イヌコリヤナギ,ヤナギ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園で生息を確認し、幼虫と成虫がイヌコリヤナギの葉を食害すると報告した
+host-literature2-20261201-122,species-H259,ワレモコウ,バラ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園でワレモコウを食草として記録し、幼虫と成虫の葉の食害を報告した / 原報名 Galerucella vittaticollis
+host-literature2-20261201-123,species-H259,ナガボノワレモコウ,バラ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園でナガボノシロワレモコウを食草として記録し、幼虫と成虫の葉の食害を報告した / 原報名 Galerucella vittaticollis
+host-literature2-20261201-124,species-H288,ミズヒキ,タデ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園の調査でミズヒキを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した
+host-literature2-20261201-125,species-H288,ノダイオウ,タデ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園の調査でノダイオウを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した
+host-literature2-20261201-126,species-H288,ツルドクダミ,タデ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園の調査でツルドクダミを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した
+host-literature2-20261201-127,species-H341,シラヤマギク,キク科,野外（国内）,葉,成虫,ohno-1981-nature-study,東京都の自然教育園・武蔵野植物教材園で成虫の加害を確認した / 著者は通常の食草アマチャヅルと区別し、園内で見つかった例外的な摂食として報告した
+host-literature2-20261201-128,species-H007,ミソハギ,ミソハギ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園・水生植物教材園でミソハギを食草として記録し、幼虫と成虫による葉の食害を報告した
+host-literature2-20261201-129,species-H007,ミズタマソウ,アカバナ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園・水生植物教材園で、少数ながらミズタマソウを利用する個体を確認した / 幼虫と成虫が葉を食害する
+host-literature2-20261201-130,species-H014,アレチマツヨイグサ,アカバナ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園でアレチマツヨイグサを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した
+host-literature2-20261201-131,species-H014,ミズタマソウ,アカバナ科,野外（国内）,葉,幼虫・成虫,ohno-1981-nature-study,東京都の自然教育園でミズタマソウを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した
+host-literature2-20261201-132,species-H113,オオバギボウシ,キジカクシ科,野外（国内）,葉,成虫,ohno-1981-nature-study,東京都の自然教育園・武蔵野植物教材園で成虫の生息を確認し、オオバギボウシを成虫の食草として挙げた
+host-literature2-20261201-133,species-H113,コバギボウシ,キジカクシ科,野外（国内）,葉,成虫,ohno-1981-nature-study,東京都の自然教育園・武蔵野植物教材園で成虫の生息を確認し、コバギボウシを成虫の食草として挙げた
+host-literature2-20261201-134,species-H129,コヒルガオ,ヒルガオ科,野外（国内）,葉,成虫,ohno-1981-nature-study,東京都の自然教育園正門東側の荒地で、コヒルガオを成虫の食草として記録した
+host-literature2-20261201-135,species-H176,イヌヌマトラノオ,サクラソウ科,野外（国内）,花,成虫,ohno-1981-nature-study,東京都の自然教育園で成虫によるイヌヌマトラノオの花の食害を確認した
+host-literature2-20261201-136,species-H176,チダケサシ,ユキノシタ科,野外（国内）,花,成虫,ohno-1981-nature-study,東京都の自然教育園で成虫によるチダケサシの花の食害を確認した
+host-literature2-20261201-137,species-H176,ミソハギ,ミソハギ科,野外（国内）,花,成虫,ohno-1981-nature-study,東京都の自然教育園で成虫によるミソハギの花の食害を確認した
+host-literature2-20261201-138,species-H176,カワラナデシコ,ナデシコ科,野外（国内）,花,成虫,ohno-1981-nature-study,東京都の自然教育園で成虫によるカワラナデシコの花の食害を確認した
+host-literature2-20261201-139,species-10095,クスノハカエデ,ムクロジ科,野外（国内）,枯れ枝,幼虫,saeki-2024-inadai,沖縄県今帰仁村玉城で採取した直径2～3 cmの枯れ枝から、2021年と2023年に計3個体が羽化脱出した
+host-literature2-20261201-140,species-10095,クスノハカエデ,ムクロジ科,飼育,葉,成虫,saeki-2024-inadai,飼育した成虫がクスノハカエデの生葉を摂食した
+host-literature2-20261201-141,species-23055,ヤクタネゴヨウ,マツ科,野外（国内）,幹の樹皮下・辺材,幼虫,makihara-2018-praolia,鹿児島県種子島で採取したヤクタネゴヨウの枯死幹から成虫が脱出した / 割材により樹皮下から辺材に続く食痕も確認された
+host-literature2-20261201-142,species-22102,ヒサカキ,モッコク科,野外（国内）,枯れ木,幼虫,makihara-2018-takeuchii,静岡県天城山のヒサカキ枯木から1968年5月に雌雄が羽化した / 原報名 Glaphyra takeuchii takeuchii
+host-literature2-20261201-143,species-22837,ヘゴ,ヘゴ科,野外（国内）,,幼虫,makihara-yoshitake-2014-cerambycidae,藤村コレクションの標本ラベルによると、奄美から運ばれたヘゴ（原報ではヘゴノキ、Cyathea spinulosa）から1955年3月に横浜で雄1個体が羽化した
+host-literature2-20261201-144,species-SC221,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Scolytoplatypus mikado / 養菌性キクイムシの穿入記録
+host-literature2-20261201-145,species-SC249,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus seiryorensis / 養菌性キクイムシの穿入記録
+host-literature2-20261201-146,species-SC250,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus defensus / 養菌性キクイムシの穿入記録
+host-literature2-20261201-147,species-SC267,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus validus / 養菌性キクイムシの穿入記録
+host-literature2-20261201-148,species-SC284,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus canus / 養菌性キクイムシの穿入記録
+host-literature2-20261201-149,species-SC287,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus saxeseni / 養菌性キクイムシの穿入記録
+host-literature2-20261201-150,species-SC300,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus adumbratus / 養菌性キクイムシの穿入記録
+host-literature2-20261201-151,species-SC307,クリ,ブナ科,野外（国内）,枝幹の孔道,成虫,yamashita-1968-chestnut,兵庫県旧山崎町のクリ試験林で、被害樹を割材し、孔道内から採集した / 原報名 Xyleborus semiopacus / 養菌性キクイムシの穿入記録
+host-literature2-20261201-152,species-SC307,マンゴー,ウルシ科,野外（国内）,枝の孔道,成虫,kagoshima-2021-mango,鹿児島市の施設栽培マンゴーで、2021年に被害枝の内部から成虫が得られ、植物防疫所が同定した
+host-literature2-20261201-153,species-SC307,ナシ,バラ科,野外（国内）,果実,成虫,kanagawa-2009-pear,神奈川県東部で栽培された日本ナシの収穫果に、成虫の穿孔を確認した / 果実内で多数確認され、同定された2種のうち優占種だった / 果実での繁殖は未確認
+host-literature2-20261201-154,species-SC310,ナシ,バラ科,野外（国内）,果実,成虫,kanagawa-2009-pear,神奈川県東部で栽培された日本ナシの収穫果に、成虫の穿孔を確認した / 採集して同定された個体のうち1頭が本種だった / 果実での繁殖は未確認
+host-literature2-20261201-155,species-SC227,アテモヤ,バンレイシ科,野外（国内）,幹・枝,成虫,obayashi-baba-2011-atemoya,東京都小笠原村父島で2011年に、施設栽培アテモヤの被害木の内部から採集した個体を同定した
+host-literature2-20261201-156,species-SC307,アテモヤ,バンレイシ科,野外（国内）,幹・枝,成虫,obayashi-baba-2011-atemoya,東京都小笠原村父島で2011年に、施設栽培アテモヤの被害木の内部から採集した個体を同定した
+host-literature2-20261201-157,species-SC307,ミズナラ,ブナ科,野外（国内）,伐倒幹,成虫,imai-kajimura-2014-quercus,愛知県北東部でミズナラの伐倒幹に本種が穿入し、回収後に割材して同定した
+host-literature2-20261201-158,species-H968,オオバヤドリギ,オオバヤドリギ科,飼育,葉,,shigetoh-2025-loranthaceae,国内で採集した個体にオオバヤドリギ（Taxillus yadoriki）の葉を給餌し、飼育下での摂食を確認した / この論文で新種として記載された
+host-literature2-20261201-159,species-H964,オオバヤドリギ,オオバヤドリギ科,飼育,葉,,shigetoh-2025-loranthaceae,国内で採集した個体にオオバヤドリギ（Taxillus yadoriki）の葉を給餌し、飼育下での摂食を確認した / 基亜種の記録
+host-literature2-20261201-160,species-H943,オオバヤドリギ,オオバヤドリギ科,飼育,葉,,shigetoh-2025-loranthaceae,国内で採集した個体にオオバヤドリギ（Taxillus yadoriki）の葉を給餌し、飼育下での摂食を確認した
+host-literature2-20261201-161,species-H093,ノアサガオ,ヒルガオ科,野外（国内）,葉,成虫,shigetoh-2020-oujima,沖縄県南城市の奥武島で、林縁のノアサガオの葉面を成虫が削るように食べる様子と食痕を観察した
+host-literature2-20261201-162,species-H093,タイワンクズ,マメ科,野外（国内）,葉,成虫,shigetoh-2025-kuroshima,沖縄県竹富町黒島の調査で成虫によるタイワンクズの葉の摂食を確認し、飼育下でも給餌した
+host-literature2-20261201-163,species-H093,ヤマグワ,クワ科,飼育,葉,成虫,shigetoh-2025-kuroshima,沖縄県竹富町黒島で採集した成虫を札幌で飼育し、ヤマグワ（Morus australis）の葉の摂食を確認した
+host-literature2-20261201-164,species-H354,クズ,マメ科,野外（国内）,茎の虫こぶ,幼虫,ando-2025-sagra,千葉県でクズの茎にできた虫こぶから幼虫と蛹を採集し、羽化を確認した
+host-literature2-20261201-165,species-23268,ウラジロモミ,マツ科,野外（国内）,,成虫,hebert-et-al-2023-cinara,長野県富士見高原の正基準標本と山梨県山中湖の副基準標本はいずれも無翅の胎生雌
+host-literature2-20261201-166,species-23268,モミ,マツ科,野外（国内）,,成虫,hebert-et-al-2023-cinara,宮城県金華山のモミから採集された無翅の胎生雌2頭を副基準標本に指定
+host-literature2-20261201-167,species-23269,ヒナウチワカエデ,ムクロジ科,野外（国内）,果実,成虫,sugimoto-2017-yamatocallis,日光でヒナウチワカエデの翼果に有翅の胎生雌を確認
+host-literature2-20261201-168,species-21068,チドリノキ,ムクロジ科,野外（国内）,葉,成虫,sugimoto-2017-yamatocallis,栃木県日光や東京都高尾山などで採集され、葉の表側で成虫を確認
+host-literature2-20261201-169,species-23280,ウバメガシ,ブナ科,野外（国内）,新梢・葉,成虫・幼虫,sasaki-2023-thelaxes,東京都内で新梢と葉にコロニーを確認
+host-literature2-20261201-170,species-23280,ウバメガシ,ブナ科,野外（国内）,,成虫・幼虫,sasaki-et-al-2025-thelaxes,大阪市長居公園を含む複数地点のウバメガシから採集
+host-literature2-20261201-171,species-23280,クヌギ,ブナ科,野外（国内）,,成虫・幼虫,sasaki-et-al-2025-thelaxes,横浜市で無翅の胎生雌4頭と幼虫2頭を採集
+host-literature2-20261201-172,species-23280,ウバメガシ,ブナ科,野外（国内）,葉,成虫・幼虫,kanto-2025-hyogo-aphids,兵庫県赤穂市で新葉に無翅成虫と幼虫を確認
+host-literature2-20261201-173,species-23279,クヌギ,ブナ科,野外（国内）,,成虫・幼虫,sasaki-et-al-2025-thelaxes,静岡県磐田市で採集した成虫・幼虫の標本を比較に使用
+host-literature2-20261201-174,species-21002,アラカシ,ブナ科,野外（国内）,枝,成虫,kanto-2025-hyogo-aphids,兵庫県内3地点でアラカシの枝から採集
+host-literature2-20261201-175,species-23281,ツクシシャクナゲ,ツツジ科,野外（国内）,葉,成虫,sasaki-et-al-2021-neoamphorophora,大分県中津市で Rhododendron japonoheptamerum var. japonoheptamerum の成熟葉表面から無翅の胎生雌を採集
+host-literature2-20261201-176,species-23281,イソツツジ,ツツジ科,野外（国内）,葉,成虫,sasaki-et-al-2021-neoamphorophora,北海道遠軽町で Rhododendron diversipilosum の若葉表面から無翅の胎生雌10頭を採集
+host-literature2-20261201-177,species-23281,アズマシャクナゲ,ツツジ科,野外（国内）,葉,成虫,sasaki-et-al-2021-neoamphorophora,長野県大町市の餓鬼岳で Rhododendron degronianum の葉から無翅の胎生雌6頭と有翅の胎生雌1頭を採集
+host-literature2-20261201-178,species-23281,ツツジ属,ツツジ科,野外（国内）,葉,成虫,yoshitomi-hayashi-2022-aphids,愛媛県宇和島市で葉の表側から採集 / 原著の寄主名はシャクナゲで、種は特定されていない
+host-literature2-20261201-179,species-23274,ブタナ,キク科,野外（国内）,根・根際,成虫,yoshitomi-hayashi-2022-aphids,島根県出雲市・浜田市・隠岐の島町で、ブタナの根や根際から採集
+host-literature2-20261201-180,species-23277,マダケ,イネ科,野外（国内）,葉,成虫,yoshitomi-hayashi-2022-aphids,愛媛県と島根県でマダケの葉裏から採集
+host-literature2-20261201-181,species-23282,イヌザクラ,バラ科,野外（国内）,,成虫・幼虫,kanturski-lee-2024-miyalachnus,茨城県のイヌザクラから採集した正基準標本と副基準標本
+host-literature2-20261201-182,species-23282,ヤマザクラ,バラ科,野外（国内）,,成虫・幼虫,kanturski-lee-2024-miyalachnus,茨城県のヤマザクラで採集した成虫と1齢幼虫を副基準標本に指定
+host-literature2-20261201-183,species-23282,サトザクラ,バラ科,野外（国内）,,成虫,kanturski-lee-2024-miyalachnus,茨城県で Cerasus lannesiana から無翅虫と両性世代の雌雄を採集
+host-literature2-20261201-184,species-21542,ソメイヨシノ,バラ科,野外（国内）,,成虫・幼虫,kanturski-lee-2024-miyalachnus,長野県松代の副基準標本および岩手県盛岡市の標本で確認
+host-literature2-20261201-185,species-21542,エドヒガン,バラ科,野外（国内）,,成虫・幼虫,kanturski-lee-2024-miyalachnus,長野県松代で Cerasus spachiana f. ascendens から採集した有翅成虫1頭と幼虫1頭が副基準標本
+host-literature2-20261201-186,species-21071,イロハモミジ,ムクロジ科,野外（国内）,果実,成虫,sugimoto-2017-yamatocallis,国内のイロハモミジの翼果上で成虫を採集
+host-literature2-20261201-187,species-21071,広義のオオモミジ,ムクロジ科,野外（国内）,果実,成虫,sugimoto-2017-yamatocallis,島根県安来市で2015年9月14日に Acer amoenum から有翅胎生雌2頭を採集 / 原著のオオモミジは広義で、寄主の変種は特定されていない
+host-literature2-20261201-188,species-21069,広義のオオモミジ,ムクロジ科,野外（国内）,冬芽,幼虫,sugimoto-2017-yamatocallis,箱根で Acer amoenum の冬芽上に終齢幼虫を確認 / 原著のオオモミジは広義で、寄主の変種は特定されていない
+host-literature2-20261201-189,species-21070,イタヤカエデ,ムクロジ科,野外（国内）,枝・幹・葉,成虫,sugimoto-2017-yamatocallis,高尾山で Acer pictum subsp. pictum に寄生する有翅胎生雌を採集 / 枝や幹、葉裏を利用する / 原著は寄主の品種を区別していない
+host-literature2-20261201-190,species-23270,アカガシ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 21b05）
+host-literature2-20261201-191,species-23271,シャリンバイ,バラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22613）
+host-literature2-20261201-192,species-21546,ムクノキ,アサ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22902）
+host-literature2-20261201-193,species-21551,クヌギ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23904）
+host-literature2-20261201-194,species-21560,エノキ,アサ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22805）
+host-literature2-20261201-195,species-23272,クロマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22530(1)）
+host-literature2-20261201-196,species-23091,ネズミサシ,ヒノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23702） / 触角に違いがみられるが、他の形質によって同定された
+host-literature2-20261201-197,species-23092,モミ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22410）
+host-literature2-20261201-198,species-23273,アカマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23202）
+host-literature2-20261201-199,species-21565,アカマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22b23）
+host-literature2-20261201-200,species-21565,クロマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22530(2)）
+host-literature2-20261201-201,species-21288,ムクノキ,アサ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22509）
+host-literature2-20261201-202,species-21228,ヤハズエンドウ,マメ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22406(2)）
+host-literature2-20261201-203,species-21228,ハリエンジュ,マメ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22707）
+host-literature2-20261201-204,species-21234,イタドリ,タデ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23707）
+host-literature2-20261201-205,species-21234,スイバ,タデ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22531）
+host-literature2-20261201-206,species-21234,ギシギシ,タデ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23516）
+host-literature2-20261201-207,species-21234,ギシギシ属,タデ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23558）
+host-literature2-20261201-208,species-21245,キヅタ,ウコギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22622）
+host-literature2-20261201-209,species-21246,キヅタ,ウコギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22503）
+host-literature2-20261201-210,species-23274,ブタナ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23517）
+host-literature2-20261201-211,species-21263,ヌルデ,ウルシ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22614）
+host-literature2-20261201-212,species-21263,ナンキンハゼ,トウダイグサ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23a04）
+host-literature2-20261201-213,species-21263,タラノキ,ウコギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23563）
+host-literature2-20261201-214,species-21263,トベラ,トベラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23561）
+host-literature2-20261201-215,species-21286,アレチマツヨイグサ,アカバナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23515）
+host-literature2-20261201-216,species-21275,タンポポ属,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22411(1)）
+host-literature2-20261201-217,species-21275,オヤブジラミ,セリ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22501）
+host-literature2-20261201-218,species-21275,イヌシデ,カバノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22535(2)）
+host-literature2-20261201-219,species-21275,ホトケノザ,シソ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23302）
+host-literature2-20261201-220,species-21295,ヨシ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22610）
+host-literature2-20261201-221,species-21297,アズマネザサ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22706）
+host-literature2-20261201-222,species-21297,カマツカ,バラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23b30） / 有翅の雄と卵生雌を確認
+host-literature2-20261201-223,species-23111,ヤハズエンドウ,マメ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22505(2)）
+host-literature2-20261201-224,species-21326,アオキ,アオキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22521）
+host-literature2-20261201-225,species-21331,オニタビラコ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22512(2)）
+host-literature2-20261201-226,species-21331,タンポポ属,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22411(1)）
+host-literature2-20261201-227,species-21363,カクレミノ,ウコギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22502）
+host-literature2-20261201-228,species-21386,ギシギシ属,タデ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22408）
+host-literature2-20261201-229,species-23275,ノゲシ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22532）
+host-literature2-20261201-230,species-21410,サルトリイバラ,サルトリイバラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22611）
+host-literature2-20261201-231,species-21411,ゴンズイ,ミツバウツギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23402）
+host-literature2-20261201-232,species-21411,ミツバウツギ,ミツバウツギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22306）
+host-literature2-20261201-233,species-21454,ヤハズエンドウ,マメ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22406(1)）
+host-literature2-20261201-234,species-23121,ハマダイコン,アブラナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23301(2)）
+host-literature2-20261201-235,species-21490,ヤブジラミ,セリ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22533）
+host-literature2-20261201-236,species-21493,ヤブニッケイ,クスノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22523）
+host-literature2-20261201-237,species-21493,クスノキ,クスノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23407）
+host-literature2-20261201-238,species-21498,ノイバラ,バラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22511）
+host-literature2-20261201-239,species-23132,スイカズラ,スイカズラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22524）
+host-literature2-20261201-240,species-21523,ヒメジョオン,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22504）
+host-literature2-20261201-241,species-23100,オニタビラコ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22512(1)）
+host-literature2-20261201-242,species-23100,オニノゲシ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22a29）
+host-literature2-20261201-243,species-23100,ノゲシ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23b34）
+host-literature2-20261201-244,species-23276,セイタカアワダチソウ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22527）
+host-literature2-20261201-245,species-23106,コウゾリナ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22506）
+host-literature2-20261201-246,species-21089,タブノキ,クスノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22612）
+host-literature2-20261201-247,species-21091,イヌシデ,カバノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22534）
+host-literature2-20261201-248,species-21098,イヌシデ,カバノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22535(1)）
+host-literature2-20261201-249,species-21100,イヌマキ,マキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22616）
+host-literature2-20261201-250,species-23277,マダケ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23102(2)）
+host-literature2-20261201-251,species-21116,マダケ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23102(3)）
+host-literature2-20261201-252,species-21117,マダケ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23102(1)） / 腹部の斑紋と尾片で同定された
+host-literature2-20261201-253,species-21119,マダケ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23103）
+host-literature2-20261201-254,species-21139,コナラ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22a32）
+host-literature2-20261201-255,species-21139,ミズナラ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23620）
+host-literature2-20261201-256,species-23140,ヤブタバコ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22525）
+host-literature2-20261201-257,species-20980,アズマネザサ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23808）
+host-literature2-20261201-258,species-20982,エゴノキ,エゴノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22726）
+host-literature2-20261201-259,species-21007,ミズナラ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22c04） / 本文中の採集記録による
+host-literature2-20261201-260,species-21007,コナラ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23b33(1)(2)） / 本文中の採集記録による
+host-literature2-20261201-261,species-21008,シロダモ,クスノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22538）
+host-literature2-20261201-262,species-21009,ミズナラ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23519） / 本文中の採集記録による
+host-literature2-20261201-263,species-21011,タブノキ,クスノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22618）
+host-literature2-20261201-264,species-21193,スダジイ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22529）
+host-literature2-20261201-265,species-21198,イヌシデ,カバノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22507）
+host-literature2-20261201-266,species-21200,クヌギ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22621）
+host-literature2-20261201-267,species-23278,シラカシ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23508）
+host-literature2-20261201-268,species-21204,スダジイ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22513）
+host-literature2-20261201-269,species-21205,ミズナラ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23708）
+host-literature2-20261201-270,species-23279,アベマキ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22405）
+host-literature2-20261201-271,species-23279,クヌギ,ブナ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22653）
+host-literature2-20261201-272,species-21026,トウネズミモチ,モクセイ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22556）
+host-literature2-20261201-273,species-23271,アズキナシ,バラ科,野外（国内）,,成虫・幼虫,kanturski-et-al-2024-nippolachnus,栃木県日光でアズキナシ（原報名 Sorbus alnifolia）から採集された有翅胎生雌5頭（MNHN 14506）と、無翅胎生雌1頭・幼虫2頭（NHMUK 2141）を再検討した
+host-literature2-20261201-274,species-23271,ハルニレ,ニレ科,野外（国内）,,成虫・幼虫,kanturski-et-al-2024-nippolachnus,札幌で1962年9月19日にハルニレ（原報名 Ulmus japonica、現 Ulmus davidiana var. japonica）から採集された有翅胎生雌4頭と幼虫2頭（MNHN 14494）を再検討した
+host-literature2-20261201-275,species-23271,シャリンバイ,バラ科,野外（国内）,,成虫,kanturski-et-al-2024-nippolachnus,茨城県つくば市天久保の有翅胎生雌の新基準標本と、新潟県村上市瀬波の雌の標本（MNHN 14513、NIAES 210102831）で、シャリンバイを寄主として確認した
+host-literature2-20261201-276,species-21541,ビワ,バラ科,野外（国内）,,成虫,kanturski-et-al-2024-nippolachnus,静岡県でビワ（Eriobotrya japonica）から採集された有翅胎生雌1頭が新基準標本
+host-literature2-20261201-277,species-21541,ビワ属,バラ科,野外（国内）,,成虫・幼虫,kanturski-et-al-2024-nippolachnus,1964年4月に福岡でビワ属の一種（原報名 Eriobotrya sp.）から得られた有翅胎生雌と幼虫を再検討した / 標本番号は NHMUK BM 1984-340 (2)、同 (3)
+host-literature2-20261201-278,species-21541,ナシ属,バラ科,野外（国内）,,成虫・幼虫,kanturski-et-al-2024-nippolachnus,東京のナシ属の一種（Pyrus sp.）から無翅胎生雌5頭と有翅胎生雌1頭、和歌山県高野山では有翅胎生雌2頭と幼虫2頭（MNHN 14487）が採集された / 両標本の寄主は属までの同定
+host-literature2-20261201-279,species-21541,セイヨウナシ,バラ科,野外（国内）,,成虫,kanturski-et-al-2024-nippolachnus,1980年10月1日に谷田部でセイヨウナシ（Pyrus communis）から採集された無翅胎生雌2頭と有翅胎生雌4頭を再検討した / 標本番号は NIAES 3754 (1) から (4)

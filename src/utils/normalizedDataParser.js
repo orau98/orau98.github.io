@@ -22,7 +22,7 @@ import {
   createEmptyInsectCollections,
   getInsectSectionConfig,
 } from './siteTaxonomy.js';
-import { getHostResourceType, isPlantHostRecord } from './hostResource.js';
+import { isPlantHostRecord } from './hostResource.js';
 import {
   getPublicHostPlantSectionNote,
 } from './publicHostPlantNotes.js';
@@ -166,14 +166,14 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       hostPlantsByInsect[hp.insect_id] = [];
     }
     
-    const resourceType = getHostResourceType(rawName);
+    const record = normalizeHostRecord(hp);
 
     // 表示用の食草名を構築
-    let displayName = rawName;
-    if (resourceType === 'plant' && hp.plant_family && hp.plant_family !== '以上バラ科' && hp.plant_family !== '以上ブナ科') {
-      displayName = rawName.endsWith('）')
-        ? `${rawName.slice(0, -1)}・${hp.plant_family}）`
-        : `${rawName}（${hp.plant_family}）`;
+    let displayName = record.name;
+    if (record.resourceType === 'plant' && hp.plant_family && hp.plant_family !== '以上バラ科' && hp.plant_family !== '以上ブナ科') {
+      displayName = record.name.endsWith('）')
+        ? `${record.name.slice(0, -1)}・${hp.plant_family}）`
+        : `${record.name}（${hp.plant_family}）`;
     }
     
     // species-6115のデバッグログ
@@ -189,7 +189,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
     }
     
     hostPlantsByInsect[hp.insect_id].push({
-      ...normalizeHostRecord(hp),
+      ...record,
       displayName,
     });
   });

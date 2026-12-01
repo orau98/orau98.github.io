@@ -5,6 +5,7 @@ import Papa from 'papaparse';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
+import { isUnambiguousPlantAlias, unambiguousPlantAliases } from '../src/utils/plantNameUtils.js';
 import {
   chooseBucketCount,
   getPlantProfileBucketFile,
@@ -135,7 +136,10 @@ function buildYListLite(rows, targets) {
 }
 
 function augmentYListLiteWithScientificAliases(lite = {}) {
-  const plants = lite?.plants && typeof lite.plants === 'object' ? lite.plants : {};
+  const plants = Object.fromEntries(Object.entries(lite?.plants || {}).map(([name, detail]) => [
+    name,
+    { ...detail, aliases: (detail.aliases || []).filter(isUnambiguousPlantAlias) },
+  ]));
   const scientificAliasBuckets = new Map();
 
   Object.entries(plants).forEach(([canonical, detail]) => {
@@ -154,7 +158,7 @@ function augmentYListLiteWithScientificAliases(lite = {}) {
     });
   });
 
-  const aliasToCanonical = { ...(lite?.aliasToCanonical || {}) };
+  const aliasToCanonical = unambiguousPlantAliases(lite?.aliasToCanonical);
   scientificAliasBuckets.forEach((canonicals, alias) => {
     if (canonicals.size !== 1) return;
     if (aliasToCanonical[alias]) return;

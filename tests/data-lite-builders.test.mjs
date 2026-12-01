@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { mergePlantEntries } from '../src/utils/plantListMerge.js';
 
 import {
   buildFlowerVisitPlantDataset,
@@ -157,6 +158,33 @@ test('buildHostPlantDataset keeps host records separate from YList aliases when 
   assert.equal(hostPlantsMap.オノマンネングサ, undefined);
   assert.equal(plantDetails.タカノツメ.family, 'ウコギ科');
   assert.equal(plantDetails.タカノツメ.scientificName, '');
+});
+
+test('タカノツメの寄主関係はウコギ科の樹木、マンネングサ、トウガラシを混同しない', () => {
+  const ylist = {
+    aliasToCanonical: { タカノツメ: 'オノマンネングサ' },
+    plants: {
+      オノマンネングサ: { scientificName: 'Sedum lineare', familyJp: 'ベンケイソウ科', aliases: ['マンネングサ', 'タカノツメ'] },
+    },
+  };
+  const byFamily = [
+    ['ウコギ科', 'タカノツメ'],
+    ['ベンケイソウ科', 'オノマンネングサ'],
+    ['ナス科', 'トウガラシ'],
+  ];
+  const insects = byFamily.map(([family]) => ({
+    name: family + 'で記録された昆虫',
+    hostPlantsDetailed: [{ name: 'タカノツメ', family, lifeStage: '幼虫', plantPart: '葉' }],
+  }));
+  const { hostPlantsMap, plantDetails, aliasToCanonical } = buildHostPlantDataset(insects, ylist);
+  for (const [family, name] of byFamily) {
+    assert.deepEqual(hostPlantsMap[name], [family + 'で記録された昆虫']);
+    assert.equal(plantDetails[name].family, family);
+  }
+  assert.ok(!plantDetails.オノマンネングサ.aliases.includes('タカノツメ'));
+  assert.ok(!plantDetails.トウガラシ.aliases.includes('タカノツメ'));
+  assert.notEqual(aliasToCanonical.タカノツメ, 'オノマンネングサ');
+  assert.deepEqual(mergePlantEntries({ hostPlants: hostPlantsMap, plantDetails }), hostPlantsMap);
 });
 
 test('buildFlowerVisitPlantDataset canonicalizes aliases and sorts insect names', () => {

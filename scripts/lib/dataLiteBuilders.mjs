@@ -1,6 +1,7 @@
 import { isFlowerVisitRecord } from '../../src/utils/flowerVisitPlants.js';
 export { isFlowerVisitRecord };
 import { isNonPlantResourceName, isPlantHostRecord } from '../../src/utils/hostResource.js';
+import { extractFamilyFromPlantName, isUnambiguousPlantAlias, resolveHostPlantHomonym, unambiguousPlantAliases } from '../../src/utils/plantNameUtils.js';
 
 export { isNonPlantResourceName, isPlantHostRecord };
 
@@ -243,6 +244,10 @@ const familyConflictsWithYlistAlias = (family, canonical, ylistPlants) => {
 
 const resolvePlantCanonical = (rawName, family, aliasToCanonical, ylistPlants) => {
   const normalized = normalizePlantNameLite(rawName) || rawName;
+  if (!isUnambiguousPlantAlias(normalized)) {
+    const canonical = resolveHostPlantHomonym(normalized, family || extractFamilyFromPlantName(rawName));
+    return { normalized, canonical, preserveLocalTaxonomy: true };
+  }
   const aliasCanonical =
     aliasToCanonical[normalized] ||
     aliasToCanonical[rawName] ||
@@ -318,7 +323,7 @@ const serializePlantProfile = (profile, canonicalName, includeSourceIdentity = f
 
 export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
   const flowerVisitPlants = {};
-  const aliasToCanonical = { ...(ylistLite.aliasToCanonical || {}) };
+  const aliasToCanonical = unambiguousPlantAliases(ylistLite.aliasToCanonical);
   const ylistPlants = ylistLite.plants || {};
 
   allInsects.forEach((insect) => {
@@ -392,7 +397,7 @@ export function normalizePlantProfileRows(rows = []) {
 export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = []) {
   const hostPlantsMap = {};
   const plantDetailsRaw = {};
-  const aliasToCanonical = { ...(ylistLite.aliasToCanonical || {}) };
+  const aliasToCanonical = unambiguousPlantAliases(ylistLite.aliasToCanonical);
   const ylistPlants = ylistLite.plants || {};
   const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
 
@@ -453,7 +458,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
         detail.family = detail.family && detail.family !== '不明' ? detail.family : hostPlant.family;
         detail.familyName = detail.familyName || hostPlant.family;
       }
-      detail.aliases.add(rawName);
+      if (rawName === canonical || isUnambiguousPlantAlias(rawName)) detail.aliases.add(rawName);
       if (!preserveLocalTaxonomy && canonical !== normalized) {
         detail.aliases.add(normalized);
         if (!aliasToCanonical[normalized]) aliasToCanonical[normalized] = canonical;
@@ -532,7 +537,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       }
       (yDetail.aliases || []).forEach((alias) => {
         const trimmedAlias = cleanString(alias);
-        if (!trimmedAlias) return;
+        if (!trimmedAlias || !isUnambiguousPlantAlias(trimmedAlias)) return;
         detail.aliases.add(trimmedAlias);
         if (!aliasToCanonical[trimmedAlias]) aliasToCanonical[trimmedAlias] = canonical;
       });
