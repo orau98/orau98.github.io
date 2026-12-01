@@ -14744,7 +14744,7 @@ hostplant-913018,species-1385,ミズハッカ属,シソ科,文献,,幼虫,日本
 hostplant-913019,species-1385,キダチハッカ,シソ科,文献,,幼虫,日本産蛾類標準図鑑3,
 hostplant-913020,species-1385,タイム,シソ科,文献,,幼虫,日本産蛾類標準図鑑3,
 hostplant-913021,species-1395,クロバイ,ハイノキ科,文献,,幼虫,日本産蛾類標準図鑑3,
-hostplant-913022,species-1399,シラカシ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,
+hostplant-913022,species-23284,シラカシ,ブナ科,文献,,幼虫,kyaw-et-al-2023-palumbina,英彦山のシラカシ食の記録 / 黒子（1957）および日本産蛾類標準図鑑3ではモンギンホソキバガとされたが、2023年の再検討で本種に帰属された
 hostplant-913023,species-1398,カシワ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,
 hostplant-913024,species-1398,モンゴリナラ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,
 hostplant-913025,species-1397,モンゴリナラ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,
@@ -21483,8 +21483,8 @@ host-literature-20261201-057,species-23211,アダン,タコノキ科,野外（�
 host-literature-20261201-058,species-1176,アダン,タコノキ科,野外（国内）,雄花序,幼虫,goto-et-al-2022-anatrachyntis,奄美大島・沖縄島・宮古島で採集したアダン（Pandanus odorifer）の雄花序を持ち帰り、成虫の羽化を確認 / 原著の表1に採集日と羽化日を掲載
 host-literature-20261201-059,species-0500,ウラジロカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,奄美大島でGlochidion acuminatumの果実内から幼虫を採集し、成虫まで飼育 / 幼虫は種子を食べる
 host-literature-20261201-060,species-0501,カキバカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,琉球列島の個体群はGlochidion zeylanicumを利用し、幼虫が種子を食べる
-host-literature-20261201-061,species-0502,カキバカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,沖縄島の辺戸岬でGlochidion lanceolatumの果実内から採集した幼虫を成虫まで飼育 / 幼虫は種子を食べる
-host-literature-20261201-062,species-0503,カキバカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,琉球列島でGlochidion lanceolatumの種子を利用する / キールンカンコハナホソガと同じ果実から羽化することもある
+host-literature-20261201-061,species-0502,キールンカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,沖縄島の辺戸岬でGlochidion lanceolatumの果実内から採集した幼虫を成虫まで飼育 / 幼虫は種子を食べる
+host-literature-20261201-062,species-0503,キールンカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,琉球列島でGlochidion lanceolatumの種子を利用する / キールンカンコハナホソガと同じ果実から羽化することもある
 host-literature-20261201-063,species-0504,カンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,和歌山県友ヶ島でGlochidion obovatumの果実内から採集した幼虫を成虫まで飼育 / 幼虫は種子を食べる
 host-literature-20261201-064,species-0504,ヒラミカンコノキ,コミカンソウ科,野外（国内）,種子,幼虫,kawakita-kato-2016-epicephala,与那国島でGlochidion rubrumを利用し、幼虫が種子を食べる
 host-literature-20261201-065,species-0505,カンコノキ,コミカンソウ科,野外（国内）,果実の子室にできた虫えい,幼虫,kawakita-kato-2016-epicephala,奄美大島・徳之島・沖縄島でGlochidion obovatumを利用 / 幼虫は果実の一つの子室に虫えいを形成する / 沖縄島で虫えいから採集した幼虫を成虫まで飼育
@@ -21875,3 +21875,14 @@ host-literature2-20261201-276,species-21541,ビワ,バラ科,野外（国内）,
 host-literature2-20261201-277,species-21541,ビワ属,バラ科,野外（国内）,,成虫・幼虫,kanturski-et-al-2024-nippolachnus,1964年4月に福岡でビワ属の一種（原報名 Eriobotrya sp.）から得られた有翅胎生雌と幼虫を再検討した / 標本番号は NHMUK BM 1984-340 (2)、同 (3)
 host-literature2-20261201-278,species-21541,ナシ属,バラ科,野外（国内）,,成虫・幼虫,kanturski-et-al-2024-nippolachnus,東京のナシ属の一種（Pyrus sp.）から無翅胎生雌5頭と有翅胎生雌1頭、和歌山県高野山では有翅胎生雌2頭と幼虫2頭（MNHN 14487）が採集された / 両標本の寄主は属までの同定
 host-literature2-20261201-279,species-21541,セイヨウナシ,バラ科,野外（国内）,,成虫,kanturski-et-al-2024-nippolachnus,1980年10月1日に谷田部でセイヨウナシ（Pyrus communis）から採集された無翅胎生雌2頭と有翅胎生雌4頭を再検討した / 標本番号は NIAES 3754 (1) から (4)
+host-micro-20261201-01,species-23283,テリハハマボウ,アオイ科,野外（国内）,葉,幼虫,yagi-et-al-2024-bucculatrix,父島と母島で確認 / 若齢幼虫は葉に潜り、その後は葉の表面を削って食べる
+host-micro-20261201-02,species-1399,スダジイ,ブナ科,野外（国内）,葉,幼虫,kyaw-et-al-2023-palumbina,福岡県で幼虫を採集して飼育 / 若齢幼虫は葉の主脈に潜る
+host-micro-20261201-03,species-1399,ツブラジイ,ブナ科,文献,葉,幼虫,kyaw-et-al-2023-palumbina,飼育標本のラベルに記載された寄主 / 葉片で作られた幼虫の巣も残されている
+host-micro-20261201-04,species-23284,アラカシ,ブナ科,野外（国内）,葉の主脈,幼虫,kyaw-et-al-2023-palumbina,奄美大島で若葉の主脈に潜る幼虫を確認
+host-micro-20261201-05,species-23285,ハゼノキ,ウルシ科,野外（国内）,葉柄,幼虫,kyaw-et-al-2023-palumbina,西表島で2019年6月26日に幼虫を採集し、7月22日に雌が羽化した
+host-micro-20261201-06,species-23288,イスノキ,マンサク科,野外（国内）,葉,幼虫,kyaw-et-al-2023-palumbina,沖縄島の金武町屋嘉で幼虫を採集し、成虫まで飼育した
+host-micro-20261201-07,species-23289,アカメガシワ,トウダイグサ科,野外（国内）,若葉の葉柄,幼虫,kyaw-et-al-2019-thiotricha,幼虫は若い葉柄の内部を食べる / 花期には花芽で持ち運べる巣を作る
+host-micro-20261201-08,species-23290,ホルトノキ,ホルトノキ科,野外（国内）,花芽,幼虫,kyaw-et-al-2019-thiotricha,沖縄島で2017年8月11日に幼虫を採集し、8月29日に雌が羽化した
+host-micro-20261201-09,species-23290,シャリンバイ,バラ科,野外（国内）,葉,幼虫,kyaw-et-al-2019-thiotricha,福岡で採集された飼育標本があり、若いシュートを利用した巣と葉の摂食が報告された
+host-micro-20261201-10,species-1398,ミズナラ,ブナ科,野外（国内）,葉,幼虫,kyaw-et-al-2019-thiotricha,北海道石狩の飼育標本 / 2005年7月25日に雌が羽化した
+host-micro-20261201-11,species-1397,カシワ,ブナ科,文献,葉,幼虫,kyaw-et-al-2019-thiotricha,原報の寄主欄は小木（2008）の国内記録を引用
