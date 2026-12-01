@@ -39,6 +39,8 @@ import {
 import { splitJapaneseNameAliases } from './utils/insectNameAliases';
 import { buildPlantPath, getInsectSectionConfig } from './utils/siteTaxonomy';
 import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
+import ObservationMapSection from './components/ObservationMapSection';
+import { hostMapOptions } from './utils/inaturalist';
 import EnhancedHostPlantDisplay from './components/EnhancedHostPlantDisplay';
 import RelatedInsectsSection from './components/RelatedInsectsSection';
 import NativeShareButton from './components/NativeShareButton';
@@ -2022,6 +2024,13 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
 
           </div>
         </div>
+
+        <ObservationMapSection
+          key={moth.id}
+          subject={{ key: moth.id, kind: 'insect', label: displayName || moth.name, scientificName: moth.scientificName }}
+          related={() => hostMapOptions(moth, fallbackHostPlants, plantDetails)}
+          isEnglish={isEnglish}
+        />
 
         {/* 食草ネットワーク（全幅） */}
         {renderFoodWebCard(graphContainerRef, "mt-6", "food-web")}
