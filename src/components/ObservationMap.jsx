@@ -97,7 +97,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
 
   useEffect(() => {
     const element = container.current;
-    const instance = L.map(element, { scrollWheelZoom: false, zoomControl: false, minZoom: 3, maxZoom: 18, maxBounds: [[15, 116], [51, 161]], maxBoundsViscosity: 1 })
+    const instance = L.map(element, { dragging: !window.matchMedia('(pointer: coarse)').matches, scrollWheelZoom: false, zoomControl: false, minZoom: 3, maxZoom: 18, maxBounds: [[15, 116], [51, 161]], maxBoundsViscosity: 1 })
       .fitBounds(japanBounds, { padding: [6, 6] });
     L.control.zoom({ zoomInTitle: isEnglish ? 'Zoom in' : '拡大', zoomOutTitle: isEnglish ? 'Zoom out' : '縮小' }).addTo(instance);
     instance.attributionControl.setPrefix(false);
@@ -139,8 +139,8 @@ export default function ObservationMap({ subject, related, isEnglish }) {
     {baseError && <p role="status" className="text-sm">{isEnglish ? 'The base map could not be loaded. ' : '背景地図を取得できませんでした。 '}
       <button type="button" className={actionStyle} onClick={() => setBaseAttempt(n => n + 1)}>{isEnglish ? 'Retry' : '再読み込み'}</button></p>}
     <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-      {isEnglish ? 'The map shows public iNaturalist observations in Japan. Recording effort varies and some locations are obscured. Overlapping records do not establish feeding at that site.' :
-        'iNaturalistで公開されている日本の観察地点を示します。記録の多さは地域によって異なり、一部の地点は位置がぼかされています。昆虫と食草の記録が重なっても、その場所での摂食を示すものではありません。'}
+      {isEnglish ? 'Public observations in Japan include captive insects and cultivated plants. Recording effort varies and some locations are obscured. Overlapping records do not establish feeding at that site.' :
+        '日本での公開記録には、飼育された昆虫や栽培された植物の観察も含まれます。記録の多さは地域によって異なり、一部の地点は位置がぼかされています。昆虫と食草の記録が重なっても、その場所での摂食を示すものではありません。'}
     </p>
   </div>;
 }

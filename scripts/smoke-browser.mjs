@@ -444,6 +444,70 @@ async function checkProfileAdLoading(browser, origin) {
   }
 }
 
+// Exercise both entry points using the real catalogue. Fixed API responses
+// keep the browser check reproducible as iNaturalist records change.
+async function checkObservationMaps(browser, origin) {
+  const records = [
+    { name: 'Papilio xuthus', id: 145586, ancestor_ids: [47158], count: 12 },
+    { name: 'Zanthoxylum piperitum', id: 332459, ancestor_ids: [47126], count: 3 },
+  ];
+  const routes = [
+    { path: '/butterfly/' + E('アゲハ') + '/', option: 'サンショウ', second: 'サンショウ', width: 390 },
+    { path: '/plant/' + E('サンショウ') + '/', option: 'species-20179', second: 'アゲハ', width: 1366 },
+  ];
+  for (const scenario of routes) {
+    const context = await browser.newContext({ viewport: { width: scenario.width, height: 844 }, hasTouch: scenario.width === 390, serviceWorkers: 'block' });
+    try {
+      const tab = await context.newPage();
+      const requests = [];
+      const headers = { 'Access-Control-Allow-Origin': '*' };
+      const tile = { contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII=', 'base64') };
+      await tab.route('https://tile.openstreetmap.org/**', route => route.fulfill(tile));
+      await tab.route('https://api.inaturalist.org/**', async route => {
+        const url = new URL(route.request().url());
+        requests.push(url);
+        if (url.pathname === '/v1/taxa') {
+          const results = records.filter(r => r.name === url.searchParams.get('q'))
+            .map(r => ({ ...r, is_active: true, rank: 'species' }));
+          return route.fulfill({ headers, json: { total_results: results.length, results } });
+        }
+        if (url.pathname === '/v1/observations') {
+          const record = records.find(r => String(r.id) === url.searchParams.get('taxon_id'));
+          return route.fulfill({ headers, json: { total_results: record?.count || 0, results: [] } });
+        }
+        return route.fulfill(tile);
+      });
+      await tab.goto(origin + scenario.path);
+      const section = tab.locator('#observation-map');
+      const open = section.getByRole('button', { name: /iNaturalist/ });
+      await open.waitFor();
+      if (requests.length) throw new Error('閉じている地図がiNaturalistに接続した');
+      await open.click();
+      const select = section.getByRole('combobox');
+      await select.locator('option[value="' + scenario.option + '"]').waitFor({ state: 'attached' });
+      await select.selectOption(scenario.option);
+      for (const record of records) {
+        await section.getByText('国内 ' + record.count + ' 件', { exact: true }).waitFor();
+        await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + record.id + '"]').first().waitFor();
+      }
+      const toggle = section.getByRole('checkbox', { name: scenario.second, exact: true });
+      const secondId = scenario.second === 'アゲハ' ? 145586 : 332459;
+      await toggle.uncheck();
+      await section.locator('img[src*="taxon_id=' + secondId + '"]').first().waitFor({ state: 'detached' });
+      await toggle.check();
+      await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + secondId + '"]').first().waitFor();
+      const links = await section.locator('a[href^="https://www.inaturalist.org/observations?"]').evaluateAll(nodes => nodes.map(n => n.href));
+      const urls = [...requests.filter(u => u.pathname !== '/v1/taxa'), ...links.map(link => new URL(link))];
+      if (links.length !== 2 || urls.some(u => u.searchParams.get('place_id') !== '6737' || u.searchParams.get('mappable') !== 'true')) {
+        throw new Error('観察タイル・件数・元記録の日本フィルターが一致しない');
+      }
+      console.log('[smoke-browser] ok 日本の観察記録の重ね合わせ ' + decodeURI(scenario.path));
+    } finally {
+      await context.close();
+    }
+  }
+}
+
 export async function runBrowserSmoke() {
   if (!fs.existsSync(path.join(DIST, 'index.html'))) throw new Error('dist がありません。先に npm run build を実行してください');
   const server = await startServer();
@@ -463,6 +527,7 @@ export async function runBrowserSmoke() {
         }
       }
     }
+    await checkObservationMaps(browser, origin);
     await checkProfileAdLoading(browser, origin);
   } finally {
     await browser.close();
