@@ -10,7 +10,7 @@ import Pagination from './Pagination';
 import ListFilterPanel from './ListFilterPanel';
 import MobileFilterSheet from './MobileFilterSheet';
 import logger from '../utils/logger';
-import { extractEmergenceTime, normalizeEmergenceTime, getEmergenceMonths } from '../utils/emergenceTimeUtils';
+import { getInsectSeasonMonths } from '../utils/insectDetailNotes.js';
 import { hiraganaToKatakana, normalizeNFKC } from '../utils/text';
 import { getSearchMatchTier, splitNameList } from '../utils/searchRelevance';
 import { filterBySearchQuery, parseSearchQuery } from '../utils/searchQuery';
@@ -300,14 +300,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   // Helper to check if a moth appears in a specific month
   const checkEmergenceMatch = useCallback((moth, monthFilter) => {
     if (!monthFilter) return true;
-    // Use emergenceTime property if available (priority over re-extraction)
-    const emergenceTime = moth.emergenceTime || extractEmergenceTime(moth?.notes || '').emergenceTime;
-    const normalized = normalizeEmergenceTime(emergenceTime);
-    if (!normalized) return false;
-
-    const months = getEmergenceMonths(normalized);
-    if (!months || months.length === 0) return false;
-
+    const months = getInsectSeasonMonths(moth);
     const monthMap = {
       Jan: 1,
       Feb: 2,
@@ -329,16 +322,9 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     return months.includes(targetMonth);
   }, []);
 
-  const getEmergenceMonthList = useCallback((insect) => {
-    const emergenceTime = insect?.emergenceTime || extractEmergenceTime(insect?.notes || '').emergenceTime;
-    const normalized = normalizeEmergenceTime(emergenceTime);
-    if (!normalized) return [];
-    return getEmergenceMonths(normalized) || [];
-  }, []);
-
   const checkSeasonMatch = useCallback((insect, season) => {
     if (!season) return true;
-    const months = getEmergenceMonthList(insect);
+    const months = getInsectSeasonMonths(insect);
     if (!months.length) return false;
     const seasonMonths = {
       spring: [3, 4, 5],
@@ -347,7 +333,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       winter: [12, 1, 2],
     }[season] || [];
     return months.some((month) => seasonMonths.includes(month));
-  }, [getEmergenceMonthList]);
+  }, []);
   
   const computeItemsPerPage = useCallback(() => {
     if (typeof window === 'undefined') return 48;
@@ -771,7 +757,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       const getFirstMonth = (insect) => {
         const key = insect?.id ?? insect;
         if (firstMonthCache.has(key)) return firstMonthCache.get(key);
-        const months = getEmergenceMonthList(insect);
+        const months = getInsectSeasonMonths(insect);
         const first = months.length ? Math.min(...months) : 99;
         firstMonthCache.set(key, first);
         return first;
@@ -865,7 +851,6 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     getFamilyLabel,
     getSubfamilyLabel,
     getTribeLabel,
-    getEmergenceMonthList,
     getVisibleName,
   ]);
 

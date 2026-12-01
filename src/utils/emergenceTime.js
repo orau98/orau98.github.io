@@ -6,7 +6,7 @@ const FUZZY_SEASON_CUES = [
   { pattern: /(翌春|春にも|春まで|春ごろ|春頃|春先|春に|春の|春型|春季|春期|春)/, months: [3, 4, 5] },
   { pattern: /(初夏)/, months: [5, 6] },
   { pattern: /(盛夏)/, months: [7, 8] },
-  { pattern: /(晩夏)/, months: [8, 9] },
+  { pattern: /(晩夏|夏の終わり(?:頃)?)/, months: [8, 9] },
   { pattern: /(翌夏|夏にも|夏まで|夏ごろ|夏頃|夏に|夏の|夏型|夏季|夏期|夏)/, months: [6, 7, 8] },
   { pattern: /(初秋)/, months: [9, 10] },
   { pattern: /(晩秋)/, months: [10, 11] },
@@ -46,22 +46,15 @@ const addBridgePeriodsUntilSeason = (monthSet, periodSet, anchorMonth, targetMon
   }
 };
 
-const extractMentionedMonths = (text = '') =>
-  Array.from(text.matchAll(/(\d{1,2})月/g))
-    .map((match) => parseInt(match[1], 10))
-    .filter((month) => month >= 1 && month <= 12);
-
 export const shouldAnalyzeEmergenceHint = (text = '', isPrimary = false) => {
   if (!text) return false;
   if (isPrimary) return true;
   return EMERGENCE_HINT_PATTERN.test(text);
 };
 
-const collectFuzzyEmergenceHints = (primaryText, supplementalTexts = [], anchorMonths = []) => {
+const collectFuzzyEmergenceHints = (primaryText, supplementalTexts = []) => {
   const fuzzyMonths = new Set();
   const fuzzyPeriods = new Set();
-  const bridgedMonths = new Set();
-  const bridgedPeriods = new Set();
   const texts = [primaryText, ...supplementalTexts]
     .map((text) => String(text || '').trim())
     .filter(Boolean);
@@ -70,35 +63,28 @@ const collectFuzzyEmergenceHints = (primaryText, supplementalTexts = [], anchorM
     const isPrimary = index === 0;
     if (!shouldAnalyzeEmergenceHint(text, isPrimary)) return;
 
-    const matchedSeasonMonths = [];
-    let cueText = extractMentionedMonths(text).length ? text.replace(/[春夏秋冬]型|越夏|夏眠/g, '') : text;
-    FUZZY_SEASON_CUES.forEach(({ pattern, months }) => {
-      if (pattern.test(cueText)) {
-        matchedSeasonMonths.push(months);
-        months.forEach((month) => addMonthPeriods(fuzzyMonths, fuzzyPeriods, month));
-        // 「初夏」などの限定された季節を、後続の「夏」でも拾わない。
-        cueText = cueText.replace(new RegExp(pattern.source, 'g'), ' ');
+    // 越冬・休眠は活動期を示さない。月の間を結ぶのは明記された範囲だけ。
+    let cueText = text.replace(EXCEPTED_SEASON, (phrase, excluded, annual) => {
+      if (annual && !/不明|可能性|記録がない|見られない/.test(annual)) {
+        const omitted = FUZZY_SEASON_CUES.find(({ pattern }) => pattern.test(excluded + 'に'))?.months;
+        if (omitted) {
+          for (let month = 1; month <= 12; month++) {
+            if (!omitted.includes(month)) addMonthPeriods(fuzzyMonths, fuzzyPeriods, month);
+          }
+        }
       }
-    });
-
-    const mentionedMonths = extractMentionedMonths(text);
-    const anchorMonth = mentionedMonths.length > 0
-      ? mentionedMonths[mentionedMonths.length - 1]
-      : (anchorMonths.length > 0 ? anchorMonths[anchorMonths.length - 1] : null);
-
-    if (anchorMonth && /(越冬|越年)/.test(text)) {
-      matchedSeasonMonths.forEach((months) => {
-        addBridgePeriodsUntilSeason(bridgedMonths, bridgedPeriods, anchorMonth, months);
-      });
+      return ' ';
+    }).replace(DORMANT_SEASON, '').replace(/越冬|越夏|冬眠|夏眠/g, '').replace(ABSENT_SEASON, '');
+    if (hasCalendarMonth(text)) cueText = cueText.replace(/[春夏秋冬]型/g, '');
+    for (const { pattern, months } of FUZZY_SEASON_CUES) {
+      if (!pattern.test(cueText)) continue;
+      months.forEach((month) => addMonthPeriods(fuzzyMonths, fuzzyPeriods, month));
+      // 「初夏」の「夏」をもう一度拾わない。
+      cueText = cueText.replace(new RegExp(pattern.source, 'g'), ' ');
     }
   });
 
-  return {
-    months: Array.from(fuzzyMonths).sort((a, b) => a - b),
-    periods: Array.from(fuzzyPeriods).sort((a, b) => a - b),
-    bridgedMonths: Array.from(bridgedMonths).sort((a, b) => a - b),
-    bridgedPeriods: Array.from(bridgedPeriods).sort((a, b) => a - b)
-  };
+  return { months: sorted(fuzzyMonths), periods: sorted(fuzzyPeriods) };
 };
 
 const MONTH_NUMBER = String.raw`\d{1,2}`;
@@ -121,12 +107,14 @@ const EXPLICIT_RANGE = new RegExp(
   String.raw`${DATE_PREFIX}(?<start>${DATE})\s*(?:に?${APPEARANCE})?\s*(?:${RANGE_MARK}|から|より)\s*${SCOPE}\s*${NEXT_YEAR}\s*(?<end>${DATE}|${PART})`,
   'g',
 );
-const RANGE_ENDING_IN_SEASON = new RegExp(
-  String.raw`${DATE_PREFIX}(${DATE})\s*(?:から|より)\s*((?:早|初|晩|盛)?[春夏秋冬])(?:季|期)?\s*(?:まで|にかけて)`,
-  'g',
-);
+const AFTER_APPEARANCE_DATE = String.raw`\s*(?:から|より|に)?\s*(?:成虫[がは])?${APPEARANCE_CLAUSE}\s*[、,]?\s*(?:(?:成虫(?:で|のまま))?越冬(?:して|し[、,]?))?\s*${SCOPE}\s*`;
+const SEASON_END = String.raw`(?:翌(?:年の?)?)?((?:早|初|晩|盛)?[春夏秋冬])(?:季|期)?`;
+const SEASON_RANGES = [
+  new RegExp(String.raw`${DATE_PREFIX}(${DATE})\s*${RANGE_MARK}\s*${SEASON_END}`, 'g'),
+  new RegExp(String.raw`${DATE_PREFIX}(${DATE})(?:\s*(?:から|より)\s*|${AFTER_APPEARANCE_DATE})${SEASON_END}\s*(?:まで|にかけて)`, 'g'),
+];
 const CONTINUOUS_APPEARANCE = new RegExp(
-  String.raw`${DATE_PREFIX}(?<start>${DATE})\s*(?:から|より|に)?\s*(?:成虫[がは])?${APPEARANCE_CLAUSE}\s*[、,]?\s*(?:(?:成虫(?:で|のまま))?越冬(?:して|し[、,]?))?\s*${SCOPE}\s*${NEXT_YEAR}\s*(?<end>${DATE})(?=\s*(?:まで|にかけて))`,
+  String.raw`${DATE_PREFIX}(?<start>${DATE})${AFTER_APPEARANCE_DATE}${NEXT_YEAR}\s*(?<end>${DATE})(?=\s*(?:まで|にかけて))`,
   'g',
 );
 const DATE_PARTS = new RegExp(
@@ -137,7 +125,11 @@ const UNPARSED_EXPLICIT_RANGE = new RegExp(
   String.raw`${DATE_PREFIX}${DATE}\s*(?:に?${APPEARANCE})?\s*${RANGE_MARK}[^、,。；;]{0,24}?${DATE}`,
   'g',
 );
-const NEGATED_APPEARANCE = /^\s*(?:頃|ごろ)?(?:までは?|には?|では?|は)?\s*(?:見られ|現れ|出現し|発生し|羽化し)な(?:い|かった)/;
+const ABSENCE = String.raw`\s*(?:頃|ごろ)?(?:以降|以後|まで)?(?:に(?:は|も)?|では?|は|も|の)?\s*(?:成虫[はが])?(?:(?:見られ|得られ|採集され|確認され|現れ|活動し|出現し|発生し|羽化し)(?:ない|なかった|ず)|活動せず|(?:採集)?記録[がは](?:ない|なかった))`;
+const NEGATED_APPEARANCE = new RegExp('^' + ABSENCE);
+const ABSENT_SEASON = new RegExp(String.raw`(?:翌(?:年の?)?)?(?:早|晩|初|盛)?[春夏秋冬](?:季|期)?${ABSENCE}`, 'g');
+const EXCEPTED_SEASON = /((?:早|晩|初|盛)?[春夏秋冬](?:季|期)?)を(?:除|のぞ)(?:き|く|いて)[、,]?\s*((?:ほぼ)?(?:通年|周年|一年中|年中)[^、,。！？;\r\n]*)?/g;
+const DORMANT_SEASON = /(?:早|晩|初|盛)?[春夏秋冬](?:季|期)?(?:には?|は|を)(?:夏眠|冬眠|休眠|越夏|越冬)/g;
 const PEAK_DAY = /ピーク\s*(?:は|が|:)\s*\d{1,2}\s*月\s*\d{1,2}\s*日(?:前後|頃|ごろ|過ぎ)?(?=\s*(?:[、,)]|$))/g;
 
 const KANJI_MONTHS = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
@@ -154,7 +146,10 @@ function normalizeCalendarText(value) {
 
 export const hasCalendarMonth = (text) => /\d{1,2}\s*月/.test(normalizeCalendarText(text));
 
-export const hasContinuousEmergenceRange = (text) => normalizeCalendarText(text).search(CONTINUOUS_APPEARANCE) !== -1;
+export function hasContinuousEmergenceRange(text) {
+  const calendar = normalizeCalendarText(text);
+  return [CONTINUOUS_APPEARANCE, ...SEASON_RANGES].some((pattern) => calendar.search(pattern) !== -1);
+}
 
 function boundsOfPart(part) {
   if (!part) return [1, 3];
@@ -191,17 +186,19 @@ function collectNumericPeriods(text, months, periods) {
   let remaining = text.replace(PEAK_DAY, '。');
   // 季節で終わる範囲は、始点と季節の間だけを確定枠にする。
   // 季節そのものは collectFuzzyEmergenceHints が目安として扱う。
-  remaining = remaining.replace(RANGE_ENDING_IN_SEASON, (phrase, startText, season, offset, sentence) => {
-    if (NEGATED_APPEARANCE.test(sentence.slice(offset + phrase.length))) return '。';
-    const [month, firstPart, , firstMonth] = readDate(startText);
-    if (firstMonth < 1 || month > 12) return '。';
-    addDateRange(months, periods, firstMonth, firstMonth === month ? firstPart : 1, month, 3, false);
-    const seasonMonths = FUZZY_SEASON_CUES.find(({ pattern }) => pattern.test(season))?.months || [];
-    if (!seasonMonths.includes(month)) {
-      addBridgePeriodsUntilSeason(months, periods, month, seasonMonths);
-    }
-    return '。';
-  });
+  for (const pattern of SEASON_RANGES) {
+    remaining = remaining.replace(pattern, (phrase, startText, season, offset, sentence) => {
+      if (NEGATED_APPEARANCE.test(sentence.slice(offset + phrase.length))) return '。';
+      const [month, firstPart, , firstMonth] = readDate(startText);
+      if (firstMonth < 1 || month > 12) return '。';
+      addDateRange(months, periods, firstMonth, firstMonth === month ? firstPart : 1, month, 3, false);
+      const seasonMonths = FUZZY_SEASON_CUES.find(({ pattern }) => pattern.test(season))?.months || [];
+      if (!seasonMonths.includes(month)) {
+        addBridgePeriodsUntilSeason(months, periods, month, seasonMonths);
+      }
+      return '。';
+    });
+  }
   // 完結した期間を先に消費し、両端の月を単独月として再解釈しない。
   for (const pattern of [CONTINUOUS_APPEARANCE, EXPLICIT_RANGE]) {
     remaining = remaining.replace(pattern, (phrase, startText, nextYear, endText, offset, sentence) => {
@@ -257,9 +254,7 @@ export const parseEmergenceTime = (emergenceTime, supplementalTexts = []) => {
     addDateRange(months, periods, 1, 1, 12, 3, false);
   }
   for (const sentence of primary.split(/[。！？;\r\n]/)) collectNumericPeriods(sentence, months, periods);
-  const fuzzy = collectFuzzyEmergenceHints(primary, supplemental, sorted(months));
-  fuzzy.bridgedMonths.forEach((month) => months.add(month));
-  fuzzy.bridgedPeriods.forEach((period) => periods.add(period));
+  const fuzzy = collectFuzzyEmergenceHints(primary, supplemental);
   const fuzzyMonths = new Set(fuzzy.months);
   const fuzzyPeriods = new Set(fuzzy.periods);
   if (!annual.includes('exact') && annual.includes('broad')) {

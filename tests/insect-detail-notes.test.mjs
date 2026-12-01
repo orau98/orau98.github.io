@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
-import { buildInsectDetailNotes, parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
+import { buildInsectDetailNotes, getInsectSeasonMonths, getInsectSeasonText, parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
 
 const season = (content, reference) => ({ type: '出現時期', content, reference });
 const ecology = (content, reference) => ({ type: '生態情報', content, reference });
@@ -152,4 +152,50 @@ test('a continuous adult overwintering record stays intact beside juvenile and c
   assert.deepEqual(result.seasonRecords.map(({ content }) => content), [record]);
   assert.deepEqual(parseInsectDetailSeason([record, '幼虫は7月、成虫は9月に見られる。']).months.toSorted((a, b) => a - b),
     [1, 2, 3, 4, 5, 9, 10, 11, 12]);
+});
+
+test('overwintering ecology and independent adult observations retain their own section and citation', () => {
+  for (const type of ['出現時期', '生態情報']) {
+    const record = { type, content: '10月に出現し、成虫で越冬するので翌春にも得られる。', reference: '図鑑', page: '210' };
+    const insect = { type: 'moth', generalNotes: [record] };
+    const { seasonRecords, ecologyNotes } = buildInsectDetailNotes(insect);
+    assert.deepEqual(seasonRecords, [{ content: '10月に出現する。翌春にも得られる。', sources: ['図鑑 p. 210'] }]);
+    assert.deepEqual(ecologyNotes, [{ content: '成虫で越冬する。', sources: ['図鑑 p. 210'] }]);
+    const catalog = { _detail: false, emergenceTime: getInsectSeasonText(insect) };
+    assert.deepEqual(getInsectSeasonMonths(insect), [3, 4, 5, 10]);
+    assert.deepEqual(getInsectSeasonMonths(catalog), getInsectSeasonMonths(insect));
+  }
+});
+
+test('adult emergence after larval overwintering is distinct from juvenile or captive spring records', () => {
+  const rows = [
+    ['通常は幼虫で越冬し、翌春に羽化する。', [3, 4, 5]],
+    ['幼虫は翌春に孵化する。', []],
+    ['幼虫からの飼育では、翌春に成虫が羽化した。', []],
+    ['台湾では幼虫が越冬し、成虫は翌春に出現する。', []],
+    ['成虫で越冬する。翌春には得られない。', []],
+    ['成虫で越冬する。翌春まで活動せず越冬する。', []],
+    ['10月に成虫が出現する。飼育下では翌春に羽化した。', [10]],
+  ];
+  for (const [content, months] of rows) {
+    const insect = { type: 'moth', generalNotes: [ecology(content, '図鑑')] };
+    assert.deepEqual(getInsectSeasonMonths(insect), months, content);
+  }
+});
+
+test('season exceptions and dormancy preserve the activity and its locality', () => {
+  const beetle = '夏の終わり頃から秋に新成虫が羽化し野外で成虫越冬するため盛夏を除き通年成虫を見られる。';
+  const result = buildInsectDetailNotes({ type: 'longhornbeetle', generalNotes: [ecology(beetle, '図鑑')] });
+  assert.deepEqual(result.seasonRecords.map(row => row.content), [
+    '夏の終わり頃から秋に新成虫が羽化する。盛夏を除き通年成虫を見られる。',
+  ]);
+  assert.deepEqual(result.ecologyNotes.map(row => row.content), ['成虫のまま野外で越冬する。']);
+  const chart = parseInsectDetailSeason(result.seasonRecords.map(row => row.content));
+  assert.ok(!chart.fuzzyMonths.includes(7));
+  assert.ok(chart.fuzzyMonths.includes(8));
+  const butterfly = '暖地では盛夏に夏眠し、秋に再び飛ぶ。';
+  const regional = buildInsectDetailNotes({ type: 'butterfly', generalNotes: [season(butterfly, '図鑑')] });
+  assert.deepEqual(regional.seasonRecords.map(row => row.content), ['暖地では秋に再び飛ぶ。']);
+  assert.deepEqual(regional.ecologyNotes.map(row => row.content), ['暖地では盛夏に夏眠する。']);
+  assert.deepEqual(parseInsectDetailSeason([butterfly]).fuzzyMonths, [9, 10, 11]);
 });

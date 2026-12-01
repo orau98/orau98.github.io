@@ -1,5 +1,4 @@
 import { useMemo } from 'react';
-import { parseEmergenceTime, shouldAnalyzeEmergenceHint } from '../utils/emergenceTime.js';
 import { parseInsectDetailSeason } from '../utils/insectDetailNotes.js';
 import SourceCitation from './ui/SourceCitation';
 import InsectDetailNoteList from './InsectDetailNoteList';
@@ -23,7 +22,7 @@ const MONTHS = [
 
 // Date parsing is shared with list cards and independently tested.
 
-const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = false, supplementalTexts = [], seasonRecords, locale = 'ja' }) => {
+const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = false, className, seasonRecords, locale = 'ja' }) => {
   const isEnglish = isEnglishLocale(locale);
   const getPeriodLabel = (periodNum) => {
     if (!isEnglish) return periodNum === 1 ? '上旬' : periodNum === 2 ? '中旬' : '下旬';
@@ -37,27 +36,13 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
     }
     return mode === 'header' ? month.short : month.short;
   };
-  const seasonTexts = useMemo(() => seasonRecords?.map((record) => record.content), [seasonRecords]);
   const emergenceData = useMemo(
-    () => seasonTexts?.length
-      ? parseInsectDetailSeason(seasonTexts)
-      : parseEmergenceTime(emergenceTime, supplementalTexts),
-    [emergenceTime, supplementalTexts, seasonTexts]
+    () => parseInsectDetailSeason(seasonRecords?.map(({ content }) => content) ?? [emergenceTime || '']),
+    [emergenceTime, seasonRecords]
   );
-  const activeMonths = emergenceData.months;
-  const activePeriods = emergenceData.periods;
-  const fuzzyMonths = emergenceData.fuzzyMonths || [];
-  const fuzzyPeriods = emergenceData.fuzzyPeriods || [];
-  const displayText = useMemo(() => {
-    if (seasonTexts?.length) return seasonTexts[0];
-    const primary = String(emergenceTime || '').trim();
-    if (primary && primary !== '不明') return primary;
-    const emergenceHintText = (supplementalTexts || [])
-      .map((text) => String(text || '').trim())
-      .find((text) => shouldAnalyzeEmergenceHint(text));
-    return emergenceHintText || (supplementalTexts || []).map((text) => String(text || '').trim()).find(Boolean) || '';
-  }, [emergenceTime, supplementalTexts, seasonTexts]);
-  
+  const { months: activeMonths, periods: activePeriods, fuzzyMonths, fuzzyPeriods } = emergenceData;
+  const displayText = seasonRecords?.[0]?.content || emergenceTime || '';
+  if (compact && !activePeriods.length && !fuzzyPeriods.length) return null;
   if ((!displayText || displayText === '不明') && activeMonths.length === 0 && fuzzyMonths.length === 0) {
     return (
       <div className="flex items-center space-x-2 text-slate-500 dark:text-slate-400">
@@ -70,15 +55,11 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
   }
   
   if (compact) {
-    // 月データを1つも導出できない場合は空のバーを出さない
-    // （一覧カードで「壊れた真っ白のバー」に見えてしまうため）
-    if (activePeriods.length === 0 && fuzzyPeriods.length === 0) {
-      return null;
-    }
     // コンパクト表示：スマートで洗練されたタイムライン
     // dense（一覧カード）は見出しをバーの左に置いて1段にまとめ、カードの高さを抑える
     return (
-      <div className={dense ? 'flex items-start gap-2' : 'space-y-2'}>
+      <div className={className}>
+        <div className={dense ? 'flex items-start gap-2' : 'space-y-2'}>
         {dense && (
           <span className="mt-px flex-shrink-0 text-[11px] font-bold leading-4 text-orange-800 dark:text-orange-300">
             {isEnglish ? 'Adults' : '成虫'}
@@ -136,6 +117,7 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
           </div>
         </div>
         
+        </div>
         {/* 出典情報 */}
         {source && (
           <div className="mt-4 pt-4 border-t border-line">

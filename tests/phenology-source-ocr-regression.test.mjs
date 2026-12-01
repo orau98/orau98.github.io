@@ -125,3 +125,33 @@ test('出典にない世代間の月や、飼育・偶産の月を足さない',
   assert.equal(notes.get('note-1004357').note_type, '生態情報');
   assert.deepEqual(parseInsectDetailSeason([notes.get('note-1004357').content]).months, []);
 });
+
+test('越冬前後の再照合結果と冊子頁を保存し、飼育の発生月を図から除く', () => {
+  const ledger = Papa.parse(read('../data/source_audits/adult-season-overwinter-2026-12-01.csv'), { header: true, skipEmptyLines: true });
+  assert.deepEqual(ledger.errors, []);
+  for (const entry of ledger.data) {
+    const row = notes.get(entry.record_id);
+    if (entry.decision === 'merge') {
+      assert.equal(row, undefined, entry.record_id);
+      continue;
+    }
+    assert.deepEqual([row?.insect_id, row?.reference, row?.page, row?.note_type, row?.content],
+      [entry.insect_id, entry.reference, entry.printed_page, entry.note_type, entry.content], entry.record_id);
+  }
+  const examples = [
+    ['species-5155', [10], [3, 4, 5]],
+    ['species-5146', [6, 7, 8, 9], [3, 4, 5]],
+    ['species-5162', [8], [3, 4, 5]],
+    ['species-5168', [], []],
+    ['species-5169', [], []],
+    ['species-5170', [], []],
+    ['species-5683', [1, 2, 7, 8, 9, 10, 11, 12], [3, 4, 5]],
+  ];
+  for (const [id, months, fuzzy] of examples) {
+    const generalNotes = parsedNotes.data.filter((n) => n.insect_id === id).map((n) => ({ ...n, type: n.note_type }));
+    const { seasonRecords } = buildInsectDetailNotes({ type: 'moth', generalNotes });
+    const chart = parseInsectDetailSeason(seasonRecords.map(({ content }) => content));
+    assert.deepEqual(chart.months, months, id);
+    assert.deepEqual(chart.fuzzyMonths, fuzzy, id);
+  }
+});

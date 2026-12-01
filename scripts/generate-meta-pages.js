@@ -1,3 +1,4 @@
+import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
@@ -1668,7 +1669,7 @@ function generateInsectHTML(
           <dd>${hostPlantsArray.length}項目</dd>` : ''}
           ${insect.emergenceTime && insect.emergenceTime !== '不明' ? `
           <dt>成虫出現時期</dt>
-          <dd>${insect.emergenceTime}</dd>` : ''}
+          <dd>${escapeRedirectHtml(insect.emergenceTime)}</dd>` : ''}
           ${citationSummaryHtml ? `
           <dt>出典</dt>
           <dd>${citationSummaryHtml}</dd>` : ''}
@@ -2721,6 +2722,7 @@ async function generateMetaPages() {
         type: type
       };
       
+      insect.emergenceTime = getInsectSeasonText({ ...insect, notes });
       const enSlugEntry = insectIdToEnSlug.get(insectId);
       const filename = path.join(__dirname, `../public/meta/${type}/${insectId}.html`);
       insectPageQueue.push({ insect, type, enSlugEntry, filename, enKey: insectId });

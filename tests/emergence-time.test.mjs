@@ -121,3 +121,28 @@ test('specific seasons stay distinct without masking a separate broad season', (
   const regional = parseInsectDetailSeason(['本州では初夏に、九州では夏に発生する。']);
   assert.deepEqual(regional.fuzzyMonths, [5, 6, 7, 8]);
 });
+
+test('subsequent spring observations do not imply continuous winter records', () => {
+  for (const text of ['10月に出現し、成虫で越冬するので翌春にも得られる。', '10月に出現し翌春にも見られる。']) {
+    const chart = parseEmergenceTime(text);
+    assert.deepEqual(chart.months, [10]);
+    assert.deepEqual(chart.fuzzyMonths, [3, 4, 5]);
+    assert.equal(chart.periods.length, 3);
+    assert.equal(chart.fuzzyPeriods.length, 9);
+  }
+  for (const text of ['10月〜翌春', '10月から翌年の春にかけて見られる。', '10月に出現し、成虫で越冬して翌春まで見られる。']) {
+    const chart = parseInsectDetailSeason([text]);
+    assert.deepEqual(chart.months, [1, 2, 10, 11, 12], text);
+    assert.deepEqual(chart.fuzzyMonths, [3, 4, 5], text);
+  }
+  const negative = parseEmergenceTime('10月に出現する。11月以降は記録がない。翌春には得られない。');
+  assert.deepEqual(negative.months, [10]);
+  assert.deepEqual(negative.fuzzyMonths, []);
+});
+
+test('an excluded season never supplies an affirmative adult observation', () => {
+  const chart = parseEmergenceTime('盛夏を除き通年成虫を見られる。');
+  assert.deepEqual(chart.months, []);
+  assert.deepEqual(chart.fuzzyMonths, [1, 2, 3, 4, 5, 6, 9, 10, 11, 12]);
+  assert.deepEqual(parseEmergenceTime('暖地では盛夏に夏眠する。').fuzzyMonths, []);
+});

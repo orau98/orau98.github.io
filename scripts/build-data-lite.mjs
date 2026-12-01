@@ -3,6 +3,7 @@ import path from 'path';
 import { createHash } from 'crypto';
 import Papa from 'papaparse';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
 import { isUnambiguousPlantAlias, unambiguousPlantAliases } from '../src/utils/plantNameUtils.js';
@@ -340,7 +341,7 @@ const slim = (arr) => (arr || []).map(i => ({
         .filter(Boolean),
     )),
     notes: i.notes || '',
-    emergenceTime: i.emergenceTime || '',
+    emergenceTime: getInsectSeasonText(i),
     _detail: false,
   }));
 
