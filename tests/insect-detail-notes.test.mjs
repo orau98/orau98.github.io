@@ -182,3 +182,20 @@ test('adult emergence after larval overwintering is distinct from juvenile or ca
     assert.deepEqual(getInsectSeasonMonths(insect), months, content);
   }
 });
+
+test('season exceptions and dormancy preserve the activity and its locality', () => {
+  const beetle = '夏の終わり頃から秋に新成虫が羽化し野外で成虫越冬するため盛夏を除き通年成虫を見られる。';
+  const result = buildInsectDetailNotes({ type: 'longhornbeetle', generalNotes: [ecology(beetle, '図鑑')] });
+  assert.deepEqual(result.seasonRecords.map(row => row.content), [
+    '夏の終わり頃から秋に新成虫が羽化する。盛夏を除き通年成虫を見られる。',
+  ]);
+  assert.deepEqual(result.ecologyNotes.map(row => row.content), ['成虫のまま野外で越冬する。']);
+  const chart = parseInsectDetailSeason(result.seasonRecords.map(row => row.content));
+  assert.ok(!chart.fuzzyMonths.includes(7));
+  assert.ok(chart.fuzzyMonths.includes(8));
+  const butterfly = '暖地では盛夏に夏眠し、秋に再び飛ぶ。';
+  const regional = buildInsectDetailNotes({ type: 'butterfly', generalNotes: [season(butterfly, '図鑑')] });
+  assert.deepEqual(regional.seasonRecords.map(row => row.content), ['暖地では秋に再び飛ぶ。']);
+  assert.deepEqual(regional.ecologyNotes.map(row => row.content), ['暖地では盛夏に夏眠する。']);
+  assert.deepEqual(parseInsectDetailSeason([butterfly]).fuzzyMonths, [9, 10, 11]);
+});

@@ -139,3 +139,10 @@ test('subsequent spring observations do not imply continuous winter records', ()
   assert.deepEqual(negative.months, [10]);
   assert.deepEqual(negative.fuzzyMonths, []);
 });
+
+test('an excluded season never supplies an affirmative adult observation', () => {
+  const chart = parseEmergenceTime('盛夏を除き通年成虫を見られる。');
+  assert.deepEqual(chart.months, []);
+  assert.deepEqual(chart.fuzzyMonths, [1, 2, 3, 4, 5, 6, 9, 10, 11, 12]);
+  assert.deepEqual(parseEmergenceTime('暖地では盛夏に夏眠する。').fuzzyMonths, []);
+});

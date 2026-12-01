@@ -5,7 +5,7 @@ const ECOLOGY_TYPE = /^(生態情報|生態)$/;
 const SEASON_TYPE = /出現|発生時期|羽化時期/;
 const MONTH = /[0-9０-９]{1,2}\s*月/;
 const SEASON = /(?:早|晩|初)?[春夏秋冬](?:季|期|先|頃|の|に|から|まで|[、。]|$)|周年|通年|年中/;
-const ADULT_EVENT = /出現|発生|羽化|あらわれ|現れ|見られ|確認され|得られ|採集され|観察され/;
+const ADULT_EVENT = /出現|発生|羽化|あらわれ|現れ|見られ|確認され|得られ|採集され|観察され|再び飛ぶ/;
 const OVERSEAS = /(?:外国|国外|海外|ヨーロッパ|欧州|台湾|中国(?!地方)|韓国|朝鮮半島|ロシア|北米|オーストラリア)(?:では|での|において|の記録|で[、，,])/;
 const IMMATURE_OR_CAPTIVE = /幼虫|幼生|幼体|若虫|幼若|卵|蛹|飼育|室内|実験|加温|低温処理|温室/;
 const ECOLOGY = /越冬|越年|配偶|交尾|産卵|羽化後|飛翔|昼飛|夜行|活動|摂食|後食|食害|食性|食葉|広食|加害|大発生|多発生|越夏|休眠|割り出|材から|寄主|食草|訪花|集ま|棲息|生息|分布|普通種|普通に産|スウィーピング|灯火|飛来/;
@@ -32,19 +32,19 @@ const OCR_RANGE = /[0-9０-９]\s*[一ー]\s*[0-9０-９]\s*月/;
 // 「成虫で越冬するので翌春にも得られる」には、越冬態と観察時期の二つの記録がある。
 function splitOverwinteringObservation(sentence) {
   if (OVERSEAS.test(sentence) || IMMATURE_OR_CAPTIVE.test(sentence) || INDIVIDUAL_RECORD.test(sentence)) return null;
-  const match = /^(.*?)(?:成虫(?:で|のまま)?(越冬|越年)|成虫で越)(?:(?:する(?:ので|ため)|して|し)[、，,]?|[、，,])\s*(.+)$/.exec(sentence);
+  const match = /^(.*?)(野外で)?(?:成虫(?:で|のまま)?(越冬|越年)|成虫で越)(?:(?:する(?:ので|ため)|して|し)[、，,]?|[、，,])\s*(.+)$/.exec(sentence);
   if (!match) return null;
-  const [, before, habit, after] = match;
+  const [, before, place, habit, after] = match;
   if (!isAdultTiming(after)) return null;
   const records = [];
   if (before) {
     // 前節の時期と場所を保ち、独立した文として読める場合だけ分ける。
     const first = before.replace(/[、，,]$/, '').replace(/るが$/, 'る')
       .replace(/(出現|発生|羽化)して?$/, '$1する').replace(/(現れ|あらわれ|得られ|見られ)て?$/, '$1る');
-    if (!isAdultTiming(first)) return null;
+    if (!/(?:する|る|した|れた)$/.test(first) || !isAdultTiming(first)) return null;
     records.push(first + '。');
   }
-  records.push('成虫で' + (habit || '越冬') + 'する。', after);
+  records.push((place ? '成虫のまま野外で' : '成虫で') + (habit || '越冬') + 'する。', after);
   return records;
 }
 
@@ -54,6 +54,10 @@ function splitAdultTimingClause(sentence) {
   // 羽化は成虫期、冬を過ごす幼虫・蛹は生態情報。国内の無条件な記述だけを分ける。
   const eclosion = /^((?:通常は)?(?:幼虫|蛹)で越冬)し[、，,]\s*((?:翌(?:年の?)?)?(?:早春|春|\d{1,2}月(?:頃)?)に羽化する[。]?)$/.exec(sentence);
   if (eclosion) return [eclosion[1] + 'する。', eclosion[2]];
+  const dormancy = /^([^、，,。]*?では)?((?:早|晩|初|盛)?[春夏秋冬]に(?:夏眠|冬眠|休眠|越夏))し[、，,]\s*(.+)$/.exec(sentence);
+  if (dormancy && isAdultTiming(dormancy[3])) {
+    return [(dormancy[1] || '') + dormancy[2] + 'する。', (dormancy[1] || '') + dormancy[3]];
+  }
   const overwintering = splitOverwinteringObservation(sentence);
   if (overwintering) return overwintering;
   // つなぎを終止形に戻し、同じ文の後食・訪花などを生態欄へ残す。
@@ -90,7 +94,7 @@ export function splitEcologyOccurrence(value) {
 }
 
 function hasEcologyInsteadOfTiming(sentence) {
-  return (IMMATURE_OR_CAPTIVE.test(sentence) || /配偶|産卵|後食|摂食|訪花|昼飛|飛翔|越冬する|越年する/.test(sentence))
+  return (IMMATURE_OR_CAPTIVE.test(sentence) || /配偶|産卵|後食|摂食|訪花|昼飛|飛翔|夏眠|冬眠|休眠|越夏|越冬する|越年する/.test(sentence))
     && !isAdultTiming(sentence)
     && !/(?:越冬成虫|成虫越冬).*(?:出現|見られ)|月[（(](?:新|越冬)成虫/.test(sentence);
 }
