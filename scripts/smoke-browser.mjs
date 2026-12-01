@@ -462,7 +462,12 @@ async function checkObservationMaps(browser, origin) {
       const requests = [];
       const headers = { 'Access-Control-Allow-Origin': '*' };
       const tile = { contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII=', 'base64') };
-      await tab.route('https://tile.openstreetmap.org/**', route => route.fulfill(tile));
+      const baseTiles = [];
+      await tab.route('https://tile.openstreetmap.org/**', route => {
+        const [, zoom, x, y] = new URL(route.request().url()).pathname.replace('.png', '').split('/').map(Number);
+        baseTiles.push({ zoom, x, y });
+        return route.fulfill(tile);
+      });
       await tab.route('https://api.inaturalist.org/**', async route => {
         const url = new URL(route.request().url());
         requests.push(url);
@@ -489,6 +494,9 @@ async function checkObservationMaps(browser, origin) {
       for (const record of records) {
         await section.getByText('国内 ' + record.count + ' 件', { exact: true }).waitFor();
         await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + record.id + '"]').first().waitFor();
+      }
+      if (!baseTiles.length || baseTiles.some(({ zoom, x, y }) => x < 0 || x >= 2 ** zoom || y < 0 || y >= 2 ** zoom)) {
+        throw new Error('背景地図が地球の範囲外のタイルを要求した');
       }
       const toggle = section.getByRole('checkbox', { name: scenario.second, exact: true });
       const secondId = scenario.second === 'アゲハ' ? 145586 : 332459;

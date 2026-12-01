@@ -116,7 +116,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
     if (!map) return;
     setBaseError(false);
     const base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 18, noWrap: true, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).on('tileerror', () => setBaseError(true)).addTo(map);
     return () => { base.off().remove(); };
   }, [map, baseAttempt]);
@@ -136,7 +136,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
     </div>
     <div ref={container} role="region" aria-label={isEnglish ? 'Observation locations in Japan' : '日本の観察地点'}
       className="isolate z-0 h-80 w-full rounded-lg bg-slate-100 sm:h-96" />
-    {baseError && <p role="status" className="text-sm">{isEnglish ? 'The base map could not be loaded. ' : '背景地図を取得できませんでした。 '}
+    {baseError && <p role="status" className="text-sm">{isEnglish ? 'Some base map tiles could not load. ' : '背景地図の一部を取得できませんでした。 '}
       <button type="button" className={actionStyle} onClick={() => setBaseAttempt(n => n + 1)}>{isEnglish ? 'Retry' : '再読み込み'}</button></p>}
     <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
       {isEnglish ? 'Public observations in Japan include captive insects and cultivated plants. Recording effort varies and some locations are obscured. Overlapping records do not establish feeding at that site.' :
