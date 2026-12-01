@@ -28,17 +28,21 @@ test('insects CSV parses every mixed-source row independently', () => {
     assert.deepEqual(parsed.errors, [], `${csvPath} should parse without joined rows`);
     const ids = parsed.data.map((row) => row.insect_id);
     assert.equal(new Set(ids).size, ids.length, `${csvPath} should keep unique insect rows`);
-    // Replaced insect records are covered by taxonomy redirects.
-    assert.equal(ids.length, 9942, `${csvPath} should retain every canonical insect row`);
+    // Later literature additions use numeric IDs above the original catalog.
+    const catalogRows = parsed.data.filter(({ insect_id }) => {
+      const number = /^species-(\d+)$/.exec(insect_id);
+      return !number || Number(number[1]) <= 23159;
+    });
+    assert.equal(catalogRows.length, 9941, `${csvPath} should retain every original non-synonymized row`);
     assert.equal(
-      parsed.data.filter((row) => row.family === 'Cerambycidae').length,
+      catalogRows.filter((row) => row.family === 'Cerambycidae').length,
       1166,
       `${csvPath} should retain every canonical Cerambycidae row`,
     );
     if (normalizedIds === null) normalizedIds = ids;
     else assert.deepEqual(ids, normalizedIds, `${csvPath} should match normalized_data IDs`);
     assert.equal(
-      parsed.data.filter((row) => row.subfamily === 'Scolytinae').length,
+      catalogRows.filter((row) => row.subfamily === 'Scolytinae').length,
       322,
       `${csvPath} should keep every Scolytinae catalog row`,
     );
@@ -49,6 +53,8 @@ test('insects CSV parses every mixed-source row independently', () => {
       assert.equal(byId.get(insectId)?.__parsed_extra, undefined, `${csvPath}: ${insectId} should not absorb adjacent rows`);
     }
     assert.equal(byId.has('species-22772'), false, `${csvPath}: old-combination duplicate should be merged`);
+    assert.equal(byId.has('species-21184'), false, `${csvPath}: P. tokyoensis should be merged`);
+    assert.match(byId.get('species-21182')?.synonyms || '', /Periphyllus tokyoensis Sorin, 1990/);
     assert.equal(
       byId.get('species-22771')?.synonyms.includes('Monochamus yokoyamai Gressitt, 1937'),
       true,

@@ -532,7 +532,7 @@ species-0502,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicep
 species-0503,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,perplexa,,Kawakita & Kato,2016,キールンカンコワキハナホソガ,,,,"Epicephala perplexa Kawakita & Kato, 2016",,新記録・再分類等,
 species-0504,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,obovatella,,Kawakita & Kato,2016,カンコハナホソガ,,,,"Epicephala obovatella Kawakita & Kato, 2016",,新記録・再分類等,
 species-0505,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,corruptrix,,Kawakita & Kato,2016,カンコツレハナホソガ,,,,"Epicephala corruptrix Kawakita & Kato, 2016",,新記録・再分類等,
-species-0506,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,vitisidaea,,"Li, Wang & Hu",2012,オオシマコバンノキハナホソガ,,,,"Epicephala vitisidaea Li, Wang & Hu, 2012",,新記録・再分類等,
+species-0506,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,vitisidaea,,"Li, Wang & Zhang",2012,オオシマコバンノキハナホソガ,,,,"Epicephala vitisidaea Li, Wang & Zhang, 2012",,新記録・再分類等,
 species-0507,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,parasitica,,Kawakita & Kato,2016,コミカンソウヤドリハナホソガ,,,,"Epicephala parasitica Kawakita & Kato, 2016",,新記録・再分類等,
 species-0508,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Epicephala,,nudilingua,,Kawakita & Kato,2016,ヒメミカンソウヤドリハナホソガ,,,,"Epicephala nudilingua Kawakita & Kato, 2016",,新記録・再分類等,
 species-0509,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Chrysaster,,hagicola,,Kumata,1961,ギンモンツヤホソガ,,,,"Chrysaster hagicola Kumata, 1961",,,
@@ -1329,7 +1329,7 @@ species-1136,Momphidae,アカバナキバガ科,,,,,Mompha,Psacaphora,locupletel
 species-1137,Momphidae,アカバナキバガ科,,,,,Mompha,Psacaphora,ludwigiae,,(Bradley),1973,クロガネアカバナキバガ,,,,"Mompha ludwigiae (Bradley, 1973)",,,
 species-1138,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,spiniharpella,,Kuznetzov & Sinev,1985,ウスイロネマルハキバガ,,,,"Neoblastobasis spiniharpella Kuznetzov & Sinev, 1985",,,
 species-1139,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,brevicornis,,Moriuti,1987,リュウキュウネマルハキバガ,,ミナミネマルハキバガ,,"Neoblastobasis brevicornis Moriuti, 1987",,,
-species-1140,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,decolor,,(Meyrick),1907,ウスオビネマルハキバガ,,,,"Neoblastobasis decolor (Meyrick, 1907)",,,
+species-1140,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Lateantenna,,decolor,,(Meyrick),1907,ウスオビネマルハキバガ,,,,"Lateantenna decolor (Meyrick, 1907)","Neoblastobasis decolor (Meyrick, 1907)",,
 species-1141,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Neoblastobasis,,biceratala,,(Park),1984,オオネマルハキバガ,,,,"Neoblastobasis biceratala (Park, 1984)",,,
 species-1142,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Blastobasis,,sprotundalis,,Park,1984,コネマルハキバガ,,,,"Blastobasis sprotundalis Park, 1984",,,
 species-1143,Blastobasidae,ネマルハキバガ科,Blastobasinae,ネマルハキバガ亜科,,,Blastobasis,,inouei,,Moriuti,1987,イノウエネマルハキバガ,,,,"Blastobasis inouei Moriuti, 1987",,,
@@ -1423,7 +1423,7 @@ species-1230,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ�
 species-1231,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Macrobathra,,sp. 2,,,,ミツモンホソマルハキバガ,,,,Macrobathra sp. 2,,,"文献での暫定表記は「Macrobathra sp. 2 of Oku, 2003」。"
 species-1232,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,melanobasis,,Sohn & Park,2018,ズグロコブカザリバ,,,,"Gisilia melanobasis Sohn & Park, 2018",,学名決定,
 species-1233,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,tamrae,,Sohn & Park,2018,ホソバネコブカザリバ,,,,"Gisilia tamrae Sohn & Park, 2018",,新記録・再分類等,
-species-1234,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,sp.,,,,ミナミコブカザリバ,,,,Gisilia sp.,,未同定種の追加,"文献での暫定表記は「Gisilia sp. of Nasu et al., 2020」。"
+species-1234,Chrysopeleiidae,コブカザリバガ科,,,,,Gisilia,,ryukyuensis,,"Goto, Tagawa & Yagi",2026,ミナミコブカザリバ,,,,"Gisilia ryukyuensis Goto, Tagawa & Yagi, 2026",,学名決定,"従来の文献での表記は「Gisilia sp. of Nasu et al., 2020」。"
 species-1235,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Apatetris,,elaeagnella,,Sakamaki,2000,グミハモグリキバガ,,,,"Apatetris elaeagnella Sakamaki, 2000",,,
 species-1236,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Apatetris,,elymicola,,Sakamaki,2000,ハマニンニクキバガ,,,,"Apatetris elymicola Sakamaki, 2000",,,
 species-1237,Gelechiidae,キバガ科,Apatetrinae,ハモグリキバガ亜科,,,Chrysoesthia,,drurella,,(Fabricius),1775,ヘルマンアカザキバガ,,,,"Chrysoesthia drurella (Fabricius, 1775)",,,
@@ -1913,7 +1913,7 @@ species-1722,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylin
 species-1723,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Phalonidia,,chlorolitha,,(Meyrick),1931,アミメホソハマキ,,,,"Phalonidia chlorolitha (Meyrick, 1931)",,,
 species-1724,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Phalonidia,,lydiae,,(Filipjev),1940,コホソオビホソハマキ,,,,"Phalonidia lydiae (Filipjev, 1940)",,,
 species-1725,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Phalonidia,,sp. 4,,,,マエオビホソハマキ,,,,Phalonidia sp. 4,,,"文献での暫定表記は「Phalonidia sp. 4 of Oku, 2003」。"
-species-1726,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Gynnidomorpha,,sp.,,,,リンドウホソハマキ,,,,Gynnidomorpha sp.,,,"文献での暫定表記は「Gynnidomorpha sp. of Jinbo, 2013」。"
+species-1726,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Gynnidomorpha,,gentianae,,Suzuki & Jinbo,2022,リンドウホソハマキ,,,,"Gynnidomorpha gentianae Suzuki & Jinbo, 2022",,学名決定,"従来の文献での表記は「Gynnidomorpha sp. of Jinbo, 2013」。"
 species-1727,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Gynnidomorpha,,vectisana,,(Humphreys & Westwood),1845,コホソハマキ,,,,"Gynnidomorpha vectisana (Humphreys & Westwood, 1845)",,,
 species-1728,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Gynnidomorpha,,alismana,,(Ragonot),1883,ウスモンコホソハマキ,,,,"Gynnidomorpha alismana (Ragonot, 1883)",,,
 species-1729,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Gynnidomorpha,,mesotypa,,(Razowski),1970,クワイホソハマキ,,,,"Gynnidomorpha mesotypa (Razowski, 1970)",,,
@@ -2504,10 +2504,10 @@ species-20442,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ
 species-20443,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Stigmella,,fumida,,Kemperman & Wilkinson,1985,クヌギギンモグリチビガ，クリモグリチビガ,,,,"Stigmella fumida Kemperman & Wilkinson, 1985",,,
 species-20444,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Etainia,,trifasciata,,,,"トラフモグリチビガ, ミスジチビガ",,,,Etainia trifasciata,,,
 species-20445,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,ortiva,,,,新記録・再分類等,,,,Ectoedemia ortiva,,,
-species-20446,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,picturata,,,,掲載漏れ,,,,Ectoedemia picturata,,,
+species-20446,Nepticulidae,モグリチビガ科,Nepticulinae,モグリチビガ亜科,,,Ectoedemia,,picturata,,Puplesis,1985,ハマナスモグリチビガ,,,,"Ectoedemia picturata Puplesis, 1985",,,
 species-20447,Incurvariidae,マガリガ科,,,,,Vespina,,nielseni,,Kozlov,1987,ヒメホソバネマガリガ,,,,"Vespina nielseni Kozlov, 1987",,,
 species-20448,Tischeriidae,ムモンハモグリガ科,,,,,Tischeria,,decidua,,Wocke,1876,ニセクヌギキハモグリガ，チャイロハモグリガ,,,,"Tischeria decidua Wocke, 1876",,,
-species-20449,Tischeriidae,ムモンハモグリガ科,,,,,Manitischeria,,kumatai,,,,学名決定,,,,Manitischeria kumatai,,,
+species-20449,Tischeriidae,ムモンハモグリガ科,,,,,Manitischeria,,kumatai,,"(Sato, Kobayashi & Hirowatari)",2016,クマタムモンハモグリ,,,,"Manitischeria kumatai (Sato, Kobayashi & Hirowatari, 2016)","Tischeria kumatai Sato, Kobayashi & Hirowatari, 2016",,
 species-2045,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Demeijerella,,catharota,,(Meyrick),1928,ミナミキオビヒメハマキ,,,,"Demeijerella catharota (Meyrick, 1928)",,,
 species-20450,Tineidae,ヒロズコガ科,Scardiinae,オオヒロズコガ亜科,,,Morophaga,,choragella,,,,非掲載,,,,Morophaga choragella,,,
 species-20451,Tineidae,ヒロズコガ科,Nemapogoninae,コクガ亜科,,,Triaxomera,,kurilensis,,,,非掲載：南千島,,,,Triaxomera kurilensis,,,
@@ -2946,11 +2946,10 @@ species-21177,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜�
 species-21178,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,brevisetosus,,Sorin,1990,Periphyllus brevisetosus Sorin,,,,"Periphyllus brevisetosus Sorin, 1990",,,
 species-21179,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,californiensis,,(Shinji),1917,モミジニタイケアブラムシ,,,,"Periphyllus californiensis (Shinji, 1917)",,,
 species-2118,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopalovalva,,moriutii,,Oku,2005,モリウチヒメハマキ,,,,"Rhopalovalva moriutii Oku, 2005",,,
-species-21180,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,hokkaidensis,,Sorin,1990,Periphyllus hokkaidensis Sorin,,,,"Periphyllus hokkaidensis Sorin, 1990",Periphyllus takahashii Sorin,,
+species-21180,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,hokkaidensis,,Sorin,1990,エゾイタヤニタイケアブラムシ,,,,"Periphyllus hokkaidensis Sorin, 1990",,,
 species-21181,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,koelreuteriae,,(Takahashi),1919,,,,,"Periphyllus koelreuteriae (Takahashi, 1919)",,,
-species-21182,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,kuwanaii,,(Takahashi),1919,クワナタイケアブラムシ,,,,"Periphyllus kuwanaii (Takahashi, 1919)",Periphyllus japonica Essig et Kuwana,,
-species-21183,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,loricatus,,Pashtshenko,1987,Periphyllus loricatus Pashchenko,,,,"Periphyllus loricatus Pashtshenko, 1987",,,
-species-21184,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,tokyoensis,,Sorin,1990,Periphyllus tokyoensis Sorin,,,,"Periphyllus tokyoensis Sorin, 1990",,,
+species-21182,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,kuwanaii,,(Takahashi),1919,クワナニタイケアブラムシ,クワナタイケアブラムシ,クロニタイケアブラムシ,,"Periphyllus kuwanaii (Takahashi, 1919)","Periphyllus japonica Essig et Kuwana; Periphyllus tokyoensis Sorin, 1990",,
+species-21183,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,loricatus,,Pashtshenko,1987,カラコギカエデニタイケアブラムシ,,,,"Periphyllus loricatus Pashtshenko, 1987","Periphyllus takahashii Sorin, 1990",,
 species-21185,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,viridis,,(Matsumura),1919,,,,,"Periphyllus viridis (Matsumura, 1919)",,,
 species-21186,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,Periphyllina,ニタイケアブラムシ亜族,Periphyllus,,viridis,osugiensis,Sorin,1990,オオスギイタヤミドリケアブラムシ,,,,"Periphyllus viridis osugiensis Sorin, 1990",,,
 species-21188,Aphididae,アブラムシ科,Greenideinae,ケダアブラムシ亜科,Cervaphidini,エダケダアブラムシ族,Cervaphis,,quercus,,Takahashi,1918,クヌギトゲアブラムシ,,,,"Cervaphis quercus Takahashi, 1918",Cervaphis kunugii Shinji,,
@@ -3478,11 +3477,11 @@ species-2182,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-21820,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Coraebini,,Toxoscelus,,akiyamai,,Y. Kurosawa,1977,アキヤマクリタマムシ,,,,"Toxoscelus akiyamai Y. Kurosawa, 1977",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21821,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Coraebini,,Toxoscelus,,inadai,,Hattori,2014,オキナワクリタマムシ,,,,"Toxoscelus inadai Hattori, 2014",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21822,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,,amurense,,(Obenberger),1922,,,,,"Habroloma amurense (Obenberger, 1922)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-21823,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,Parahabroloma,elaeocarpusi,,Kato & Kawakita,2023,コバンモチヒラタチビタマムシ,,,,"Habroloma (Parahabroloma) elaeocarpusi Kato & Kawakita, 2023",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-21823,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,Parahabroloma,elaeocarpusi,,Kato & Kawakita,2023,コバンモチヒラタチビタマムシ,,,,"Habroloma (Parahabroloma) elaeocarpusi Kato & Kawakita, 2023",,,日本列島の甲虫全種目録(2026)参照。
 species-21824,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,,kagosimanum,,(Obenberger),1940,,,,,"Habroloma kagosimanum (Obenberger, 1940)",,"Habroloma shirozui Kurosawa, 1959",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21825,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,,elegantulum,,(E.Saunders),1873,,,,,"Habroloma elegantulum (E.Saunders, 1873)",,"Habroloma ronino Obenberger, 1918",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-21826,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,Parahabroloma,taxillusi,,Kato & Kawakita,2023,オオバヤドリギヒラタチビタマムシ,,,,"Habroloma (Parahabroloma) taxillusi Kato & Kawakita, 2023",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-21827,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,Parahabroloma,tsutsumiuchii,,Tamadera,2025,オニヒラタチビタマムシ,,,,"Habroloma (Parahabroloma) tsutsumiuchii Tamadera, 2025",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-21826,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,Parahabroloma,taxillusi,,Kato & Kawakita,2023,オオバヤドリギヒラタチビタマムシ,,,,"Habroloma (Parahabroloma) taxillusi Kato & Kawakita, 2023",,,日本列島の甲虫全種目録(2026)参照。
+species-21827,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Habroloma,Parahabroloma,tsutsumiuchii,,Tamadera,2025,オニヒラタチビタマムシ,,,,"Habroloma (Parahabroloma) tsutsumiuchii Tamadera, 2025",,,日本列島の甲虫全種目録(2026)参照。
 species-21828,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Trachys,,cuneiferus,,Y. Kurosawa,1959,クサビチビタマムシ,,,,"Trachys cuneiferus Y. Kurosawa, 1959",,,日本列島の甲虫全種目録(2026)参照。
 species-21829,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Trachys,,yoshidai,,Kurosawa,1959,ヨシダチビタマムシ,,,,"Trachys yoshidai Kurosawa, 1959",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-2183,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,takabotti,,Nasu,2018,ツマグロアカチャヒメハマキ,,,,"Epinotia takabotti Nasu, 2018",,新記録・再分類等,
@@ -4754,7 +4753,7 @@ species-23069,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜�
 species-2307,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,okui,,Nasu,2000,ソヨゴチビヒメハマキ,,,,"Rhopobota okui Nasu, 2000",,,
 species-23070,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Xenoleini,,Jezohammus,,nubilis,,Matsushimta,1933,,,,,"Jezohammus nubilis Matsushimta, 1933",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-23071,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Xenoleini,,Xenolea,,asiatica,,(Pic),1925,シモフリナガヒゲカミキリ,,,,"Xenolea asiatica (Pic, 1925)",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
-species-23073,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Chrysaster,,ostensackenella,,(Fitch),1859,ハリエンジュギンモンツヤホソガ,,,,"Chrysaster ostensackenella (Fitch, 1859)",,"日本新記録（平野, 2023）",長野県から記録
+species-23073,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Chrysaster,,ostensackenella,,(Fitch),1859,ハリエンジュギンモンツヤホソガ,,,,"Chrysaster ostensackenella (Fitch, 1859)",,"日本新記録（澤田・櫻井, 2022）",長野県から記録
 species-23074,Momphidae,アカバナキバガ科,,,,,Mompha,Mompha,raschkiella,,(Zeller),1839,ヤナギランアカバナキバガ,,,,"Mompha raschkiella (Zeller, 1839)","Elachista raschkiella Zeller, 1839",日本新記録（蛾類通信305号 2023）,北海道・秋田県から記録
 species-23075,Aphididae,アブラムシ科,Drepanosiphinae,マダラアブラムシ亜科,Phyllaphidini,マダラアブラムシ族,Tuberculatus,,sp. A,,,,,,,,Tuberculatus sp. A,,,日本原色アブラムシ図鑑の未解決記録（No.26）を一意IDで暫定追加。
 species-23076,Aphididae,アブラムシ科,Drepanosiphinae,マダラアブラムシ亜科,Phyllaphidini,マダラアブラムシ族,Tuberculatus,,sp. B,,,,,,,,Tuberculatus sp. B,,,日本原色アブラムシ図鑑の未解決記録（No.27）を一意IDで暫定追加。
@@ -5368,7 +5367,7 @@ species-2836,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitin
 species-2837,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Assara,,formosana,,Yoshiyasu,1991,オオマエジロマダラメイガ,,,,"Assara formosana Yoshiyasu, 1991",,,
 species-2838,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Assara,,balanophorae,,Sasaki & Tanaka,2004,ツチトリモチマダラメイガ,,,,"Assara balanophorae Sasaki & Tanaka, 2004",,,
 species-2839,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Assara,,murasei,,Yamanaka,2008,フクギマダラメイガ,,,,"Assara murasei Yamanaka, 2008",,,
-species-2840,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Assara,,seminivalis,,(Tuener),1904,サキシマスオウノキマダラメイガ,,,,"Assara seminivalis (Tuener, 1904)",,新記録・再分類等,
+species-2840,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Assara,,seminivalis,,(Turner),1904,サキシマスオウノキマダラメイガ,,,,"Assara seminivalis (Turner, 1904)",,新記録・再分類等,
 species-2841,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Euzophera,,batangensis,,Caradja,1939,フタモンマダラメイガ,,クロフタモンマダラメイガ,,"Euzophera batangensis Caradja, 1939",,,
 species-2842,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Euzophera,,watanabei,,Roesler & Inoue,1980,マエジロオオマダラメイガ,,,,"Euzophera watanabei Roesler & Inoue, 1980",,,
 species-2843,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Euzophera,,fumatella,,Yamanaka,1993,ウススジクロマダラメイガ,,,,"Euzophera fumatella Yamanaka, 1993",,,
@@ -5797,8 +5796,8 @@ species-3265,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,�
 species-3266,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Glycythyma,,chrysorycta,,(Meyrick),1884,シロモンコノメイガ,,,,"Glycythyma chrysorycta (Meyrick, 1884)",,,
 species-3267,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Metoeca,,foedalis,,(Guenée),1854,クロミスジシロノメイガ,,クロミスジミズメイガ,,"Metoeca foedalis (Guenée, 1854)",,,
 species-3268,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Dolicharthria,,bruguieralis,,(Duponchel),1833,ハイイロホソバノメイガ,,,,"Dolicharthria bruguieralis (Duponchel, 1833)",,,
-species-3269,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Dolicharthria,,bilineatella,,(Inoue),1996,ハイイロノメイガ,,,,"Dolicharthria bilineatella (Inoue, 1996)",,,
-species-3270,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Duponchelia,,naitoi,,Sasaki,2008,ナイトウノメイガ,,,,"Duponchelia naitoi Sasaki, 2008",,,
+species-3269,Crambidae,ツトガ科,Spilomelinae,ヒゲナガノメイガ亜科,Steniini,,Micrometasia,,bilineatella,,(Inoue),1996,ハイイロノメイガ,,,,"Micrometasia bilineatella (Inoue, 1996)","Dolicharthria bilineatella (Inoue, 1996)",,
+species-3270,Crambidae,ツトガ科,Spilomelinae,ヒゲナガノメイガ亜科,Steniini,,Micrometasia,,naitoi,,(Sasaki),2008,ナイトウノメイガ,,,,"Micrometasia naitoi (Sasaki, 2008)","Duponchelia naitoi Sasaki, 2008",,
 species-3271,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Filodes,,fulvidorsalis,,(Geyer),1832,ヤハズカズラノメイガ,,,,"Filodes fulvidorsalis (Geyer, 1832)",,,
 species-3272,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Omiodes,,diemenalis,,(Guenée),1854,キオビノメイガ,,,,"Omiodes diemenalis (Guenée, 1854)",,,
 species-3273,Crambidae,ツトガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Omiodes,,tristrialis,,(Bremer),1864,シロアシクロノメイガ,,,,"Omiodes tristrialis (Bremer, 1864)",,,
@@ -7470,7 +7469,7 @@ species-4939,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Gyrtothripa,,p
 species-4940,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Garella,,ruficirra,,(Hampson),1905,ネスジキノカワガ,,,,"Garella ruficirra (Hampson, 1905)",,,
 species-4941,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Nycteola,,degenerana,,(Hübner),[1799],ミヤマクロスジキノカワガ,,,,"Nycteola degenerana (Hübner, 1799)",,,
 species-4942,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Nycteola,,asiatica,,(Krulikowski),1904,クロスジキノカワガ,,,,"Nycteola asiatica (Krulikowski, 1904)",,,
-species-4943,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Nycteola,,costalis,,Sugi,1959,マエシロモンキノカワガ,,,,"Nycteola costalis (Sugi, 1959)",,,
+species-4943,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Nycteola,,coreana,,(Leech),1900,マエシロモンキノカワガ,,,,"Nycteola coreana (Leech, 1900)","Nycteola costalis Sugi, 1959",,
 species-4944,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Nycteola,,dufayi,,Sugi,1982,クロテンキノカワガ,,,,"Nycteola dufayi (Sugi, 1982)",,,
 species-4945,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Giaura,,tortricoides,,(Walker),[1866],ヒロバキノカワガ,,,,"Giaura tortricoides (Walker, [1866])",,,
 species-4946,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Xenochroa,,internifusca,,(Hampson),1912,カバシタリンガ,,,,"Xenochroa internifusca (Hampson, 1912)",,,
@@ -9214,7 +9213,7 @@ species-H550,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typopho
 species-H551,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Pagria,,flavopustulata,,(Baly),1874,ツヤキバネサルハムシ,,,,"Pagria flavopustulata (Baly, 1874)",,,
 species-H552,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Pagria,,ingibbosa,,Pic,1929,チビキバネサルハムシ,,,,"Pagria ingibbosa Pic, 1929",,,
 species-H553,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Pagria,,ussuriensis,,Moseyko & Medvedev,2005,マルキバネサルハムシ,,,,"Pagria ussuriensis Moseyko & Medvedev, 2005",,,
-species-H554,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Parascela,,cribrata,,(Schaufuss),1871,ヒメムクゲサルハムシ,,,,"Parascela cribrata (Schaufuss, 1871)",,,
+species-H554,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Parascela,,tamaderai,,Shigetoh,2026,,,,,"Parascela tamaderai Shigetoh, 2026",,,
 species-H555,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Rhyparida,,lineolata,,(Weise),1913,セスジサルハムシ,,,,"Rhyparida lineolata (Weise, 1913)",,,
 species-H556,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Rhyparida,,sakisimensis,,Yuasa,1930,モモブトサルハムシ,,,,"Rhyparida sakisimensis Yuasa, 1930",,,
 species-H557,Chrysomelidae,ハムシ科,Lamprosomatinae,ツヤハムシ亜科,Lamprosomatini,,Oomorphoides,,cupreatus,,(Baly),1873,ドウガネツヤハムシ,,,,"Oomorphoides cupreatus (Baly, 1873)",,,
@@ -9382,7 +9381,7 @@ species-H730,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Plat
 species-H731,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Plateumarini,,Plateumaris,,hirashimai,,Kimoto,1963,ヒラシマミズクサハムシ,,,,"Plateumaris hirashimai Kimoto, 1963","Plateumaris weisei (Duvivier, 1885); Plateumaris hirashimai Kimoto, 1963",,
 species-H732,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Agrosteomela,,indica,,(Hope),1831,オオハムシ,,,,"Agrosteomela indica (Hope, 1831)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H733,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,?,seriepunctata,,(Weise),1887,シラタカハムシ,,,,"Chrysolina (?) seriepunctata (Weise, 1887)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H734,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,Allohypericia,orochi,,Takemoto,2022,ナナセキハムシ,,,,"Chrysolina (Allohypericia) orochi Takemoto, 2022",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H734,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,Allohypericia,orochi,,Takemoto,2022,ナナセキハムシ,,,,"Chrysolina (Allohypericia) orochi Takemoto, 2022",,,日本列島の甲虫全種目録(2026)参照。
 species-H735,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,Anopachys,aurichalcea,,(Mannerheim),1825,ヨモギハムシ,,,,"Chrysolina (Anopachys) aurichalcea (Mannerheim, 1825)",,,日本列島の甲虫全種目録(2026)参照。
 species-H736,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,Anopachys,watanabei,,Takizawa,1970,ワタナベハムシ,,,,"Chrysolina (Anopachys) watanabei Takizawa, 1970",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H737,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,,aino,,Takizawa,1970,アイヌヨモギハムシ,,,,"Chrysolina aino Takizawa, 1970","Chrysolina (Apterosoma) aino Takizawa, 1970; Chrysolina aino Takizawa, 1970",,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9501,7 +9500,7 @@ species-H860,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H861,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Psylliodes,Psylliodes,taiwana,,Takizawa,1979,,,,,"Psylliodes (Psylliodes) taiwana Takizawa, 1979",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H862,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Psylliodes,Psylliodes,angusticollis,,Baly,1874,,,,,"Psylliodes (Psylliodes) angusticollis Baly, 1874",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H863,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sangariola,,multicostata,,Jacoby,1885,ザゼンソウトビハムシ,,,,"Sangariola multicostata Jacoby, 1885",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H864,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,komiana,,Kato,2025,コミタマノリハムシ,,,,"Sphaeroderma komiana Kato, 2025",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H864,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,komiana,,Kato,2025,コミタマノミハムシ,,,,"Sphaeroderma komiana Kato, 2025",,,日本列島の甲虫全種目録(2026)参照。
 species-H865,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,nigripes,,Kimoto,1965,,,,,"Sphaeroderma nigripes Kimoto, 1965",,"Sphaeroderma nigripes S. -H. Chen, 1934",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H866,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,chujoi,,Ohno,1964,ボタンズルタマノミハムシ,,,,"Sphaeroderma chujoi Ohno, 1964",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H867,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,rubidum,,(Graells),1858,,,,,"Sphaeroderma rubidum (Graells, 1858)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9567,7 +9566,7 @@ species-H926,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,C
 species-H927,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,Cassidini,,Cassida,,subreticulata,,Suffrian,1844,,,,,"Cassida subreticulata Suffrian, 1844",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H928,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,Cassidini,,Cassida,,viridis,,Linnaeus,1758,,,,,"Cassida viridis Linnaeus, 1758",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H929,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,Cassidini,,Thlaspida,,biramosa,biramosa,(Boheman),1855,,,,,"Thlaspida biramosa biramosa (Boheman, 1855)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H930,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,Hispini,,Dactylispa,Triplispa,adinae,,Kato,2025,オビトゲハムシ,,,,"Dactylispa (Triplispa) adinae Kato, 2025",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H930,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,Hispini,,Dactylispa,Triplispa,adinae,,Kato,2025,オビトゲハムシ,,,,"Dactylispa (Triplispa) adinae Kato, 2025",,,日本列島の甲虫全種目録(2026)参照。
 species-H931,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Acrothinium,,gaschkevitchii,okinawense,Nakane,1985,アカガネサルハムシ 沖縄亜種,,,,"Acrothinium gaschkevitchii okinawense Nakane, 1985",,,日本列島の甲虫全種目録(2026)参照。
 species-H932,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,japana,,Ohno,1960,,,,,"Demotina japana Ohno, 1960",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H933,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Lypesthes,,fulvus,,(Baly),1878,セアカケブカハムシ,,セアカケブカサルハムシ,,"Lypesthes fulvus (Baly, 1878)",,,日本列島の甲虫全種目録(2026)参照。
@@ -9941,3 +9940,70 @@ species-23156,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜
 species-23157,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,moriutii,,Nasu,2006,モリウチマダラハマキ,,,,"Lopharcha moriutii Nasu, 2006",,新記録・再分類等,
 species-23158,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,tominagai,,Nasu,2021,ウスアサギマダラハマキ,,,,"Lopharcha tominagai Nasu, 2021",,新記録・再分類等,
 species-23159,Tortricidae,ハマキガ科,Chlidanotinae,マダラハマキガ亜科,Polyorthini,フサゲマダラハマキガ族,Lopharcha,,bicolor,,Nasu,2021,モトキマダラハマキ,,,,"Lopharcha bicolor Nasu, 2021",,新記録・再分類等,
+species-23160,Noctuidae,ヤガ科,Stictopterinae,ホソヤガ亜科,,,Sigmuncus,,tessellatus,,Eda,2026,ハイマダラホソヤガ,,,,"Sigmuncus tessellatus Eda, 2026",,,
+species-23161,Lasiocampidae,カレハガ科,Lasiocampinae,マツカレハ亜科,,,Kunugia,,hiratsuboi,,Kishida,2022,ヒラツボカレハ,,,,"Kunugia hiratsuboi Kishida, 2022",,,
+species-23162,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Thecobathra,,lambda,,(Moriuti),1963,フウノキギンバネスガ,,,,"Thecobathra lambda (Moriuti, 1963)",,,
+species-23163,Oecophoridae,マルハキバガ科,,,,,Elaeonoma,,ultima,,"Tomura, Yagi & Hirowatari",2026,ムニンハガネマルハキバガ,,,,"Elaeonoma ultima Tomura, Yagi & Hirowatari, 2026",,,
+species-23164,Tineidae,ヒロズコガ科,Myrmecozelinae,フサクチヒロズコガ亜科,,,Moerarchis,,rectitrigonia,,Yang & Li,2014,モクメヒロズコガ,,,,"Moerarchis rectitrigonia Yang & Li, 2014",,,
+species-23165,Lypusidae,クロガ科,,,,,Paralypusa,,chinensis,,(Lvovsky),2010,セッコウショウクロガ,,,,"Paralypusa chinensis (Lvovsky, 2010)",,,
+species-23166,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,saitoi,,"Arashima, Oku & Yagi",2025,トガリゴマフシロハビロキバガ,,,,"Odites saitoi Arashima, Oku & Yagi, 2025",,,
+species-23167,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,kumatai,,"Arashima, Oku & Yagi",2025,ホソバゴマフシロハビロキバガ,,,,"Odites kumatai Arashima, Oku & Yagi, 2025",,,
+species-23168,Peleopodidae,エグリキバガ科,Oditinae,ハビロキバガ亜科,,,Odites,,sungsookimi,,(Sohn & Wu),2023,ツマキシロハビロキバガ,,,,"Odites sungsookimi (Sohn & Wu, 2023)",,,
+species-23169,Scythrididae,キヌバコガ科,,,,,Eretmocera,,artemisiae,,Li,2019,ウスモンキヌバコガ,,,,"Eretmocera artemisiae Li, 2019",,,
+species-23170,Tineidae,ヒロズコガ科,Tineinae,ヒロズコガ亜科,,,Crypsithyris,,efflexa,,(Xiao & Li),2006,ハイマダラヒロズコガ,,,,"Crypsithyris efflexa (Xiao & Li, 2006)",,,
+species-23171,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,mirabilis,,"Park, Yagi & Hirowatari",2025,チチジマツマオレガ,,,,"Erechthias mirabilis Park, Yagi & Hirowatari, 2025",,,
+species-23172,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,nidumicola,,"Park, Yagi & Hirowatari",2025,トリノスツマオレガ,,,,"Erechthias nidumicola Park, Yagi & Hirowatari, 2025",,,
+species-23173,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,oculus,,"Park, Yagi & Hirowatari",2025,メダマモンツマオレガ,,,,"Erechthias oculus Park, Yagi & Hirowatari, 2025",,,
+species-23174,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,flavimacula,,"Park, Yagi & Hirowatari",2025,キモンツマオレガ,,,,"Erechthias flavimacula Park, Yagi & Hirowatari, 2025",,,
+species-23175,Crambidae,ツトガ科,Crambinae,ツトガ亜科,,,Glaucocharis,,triocellaris,,"Matsui, Yagi & Hirowatari",2024,ニシキエグリツトガ,,,,"Glaucocharis triocellaris Matsui, Yagi & Hirowatari, 2024",,,
+species-23176,Crambidae,ツトガ科,Crambinae,ツトガ亜科,,,Glaucocharis,,plumbofascialis,,"Matsui, Yagi & Hirowatari",2024,ムニンエグリツトガ,,,,"Glaucocharis plumbofascialis Matsui, Yagi & Hirowatari, 2024",,,
+species-23177,Douglasiidae,ダグラスモグリガ科,,,,,Tinagma,,nigripunctum,,Yagi,2026,クロホシヒメモグリガ,,,,"Tinagma nigripunctum Yagi, 2026",,,
+species-23178,Tineidae,ヒロズコガ科,Erechthiinae,ツマオレガ亜科,,,Erechthias,,varia,,"Park, Yoshimoto & Yagi",2026,カレクサチビツマオレガ,,,,"Erechthias varia Park, Yoshimoto & Yagi, 2026",,,
+species-23179,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,angustivalva,,"Lee, Hoare & Yang",2023,ニセマメヒロズコガ,,,,"Dryadaula angustivalva Lee, Hoare & Yang, 2023",,,
+species-23180,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,caucasica,,(Zagulajev),1970,コーカサスマメヒロズコガ,,,,"Dryadaula caucasica (Zagulajev, 1970)",,,
+species-23181,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,multifurcata,,Gaedike,2000,ウンモンマメヒロズコガ,,,,"Dryadaula multifurcata Gaedike, 2000",,,
+species-23182,Meessiidae,ヒメヒロズコガ科,,,,,Eudarcia,,cornea,,Roh & Byun,2019,ウスズミヒメヒロズコガ,,,,"Eudarcia cornea Roh & Byun, 2019",,,
+species-23183,Meessiidae,ヒメヒロズコガ科,,,,,Agnathosia,,mendicella,,(Denis & Schiffermüller),1775,キタヒメヒロズコガ,,,,"Agnathosia mendicella (Denis & Schiffermüller, 1775)",,,
+species-23184,Meessiidae,ヒメヒロズコガ科,,,,,Agnathosia,,obisagittalis,,Xiao & Li,2011,キモンヒメヒロズコガ,,,,"Agnathosia obisagittalis Xiao & Li, 2011",,,
+species-23185,Dryadaulidae,マメヒロズコガ科,,,,,Dryadaula,,orientalis,,Park & Yagi,2024,,,,,"Dryadaula orientalis Park & Yagi, 2024",,,
+species-23186,Tineidae,ヒロズコガ科,,,,,Ectropoceros,,sagittalis,,"Park, Tomura, Yagi & Hirowatari",2025,,,,,"Ectropoceros sagittalis Park, Tomura, Yagi & Hirowatari, 2025",,,
+species-23187,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,yanbaruana,,Suzuki & Jinbo,2025,ヤンバルホソハマキ,,,,"Eupoecilia yanbaruana Suzuki & Jinbo, 2025",,,
+species-23188,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,koreana,,Byun & Jung,2020,シノノメホソハマキ,,,,"Eupoecilia koreana Byun & Jung, 2020",,,
+species-23189,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Eupoecilia,,ingens,,Sun & Li,2014,ツマボシホソハマキ,,,,"Eupoecilia ingens Sun & Li, 2014",,,
+species-23190,Coleophoridae,ツツミノガ科,,,,,Coleophora,,deviella,,Zeller,1847,ウスコウツツミノガ,,,,"Coleophora deviella Zeller, 1847",,,
+species-23191,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Gibberifera,,xylosmae,,"Kawashima, Matsui & Yagi",2025,クスドイゲウスキシロヒメハマキ,,,,"Gibberifera xylosmae Kawashima, Matsui & Yagi, 2025",,,
+species-23192,Chrysopeleiidae,コブカザリバガ科,,,,,Ithome,,lassula,,Hodges,1962,ギンネムコブカザリバ,,,,"Ithome lassula Hodges, 1962",,,
+species-23193,Depressariidae,ヒラタマルハキバガ科,,,,,Agonopterix,,alstromeriana,,(Clerck),1759,ドクニンジンヒラタマルハキバガ,,,,"Agonopterix alstromeriana (Clerck, 1759)",,,
+species-23194,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Schoenotenini,タテゲハマキガ族,Homalernis,,fluctuosa,,Suzuki & Jinbo,2024,サザナミタテゲハマキ,,,,"Homalernis fluctuosa Suzuki & Jinbo, 2024",,,
+species-23195,Depressariidae,ヒラタマルハキバガ科,,,,,Agonopterix,,asebiella,,"Arashima, Yagi & Hirowatari",2023,アセビヒラタマルハキバガ,,,,"Agonopterix asebiella Arashima, Yagi & Hirowatari, 2023",,,
+species-23196,Tineidae,ヒロズコガ科,Tineinae,ヒロズコガ亜科,,,Wyoma,,yaeyamana,,"Park, Mano & Oku",2026,カザリヒロズコガ,,,,"Wyoma yaeyamana Park, Mano & Oku, 2026",,,
+species-23197,Praydidae,ニセスガ科,,,,,Prays,,nephelomima,,Meyrick,1907,レモンニセスガ,,,,"Prays nephelomima Meyrick, 1907",,,
+species-23198,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Pammenopsis,,barbata,,Komai & Horak,2006,オスアトフサゲヒメハマキ,,,,"Pammenopsis barbata Komai & Horak, 2006",,,
+species-23199,Immidae,ニセハマキガ科,,,,,Birthana,,taiwana,,Heppner,1990,タイワンキオビニセハマキ,,,,"Birthana taiwana Heppner, 1990",,,
+species-23200,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Enarmoniini,カギバヒメハマキガ族,Ancylophyes,,iriomotensis,,Nasu & Mano,2026,,,,,"Ancylophyes iriomotensis Nasu & Mano, 2026",,,
+species-23201,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,kazuyafukuzumii,,Nasu,2025,ミヤマフクズミヒメハマキ,,,,"Epinotia kazuyafukuzumii Nasu, 2025",,,
+species-23202,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,yanbarensis,,Kim & Yagi,2022,ヤンバルムモンハモグリ,,,,"Coptotriche yanbarensis Kim & Yagi, 2022",,,
+species-23203,Tischeriidae,ムモンハモグリガ科,,,,,Coptotriche,,symplocosella,,Kobayashi & Hirowatari,2016,クロキムモンハモグリ,,,,"Coptotriche symplocosella Kobayashi & Hirowatari, 2016",,,
+species-23204,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,serena,,Sawada & Ohshima,2025,トチニセキンホソガ,,,,"Cameraria serena Sawada & Ohshima, 2025",,,
+species-23205,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,corni,,Sawada & Ohshima,2024,ヤマボウシニセキンホソガ,,,,"Cameraria corni Sawada & Ohshima, 2024",,,
+species-23206,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Cameraria,,riparia,,Sawada & Ohshima,2024,,,,,"Cameraria riparia Sawada & Ohshima, 2024",,,
+species-23207,Gracillariidae,ホソガ科,Lithocolletinae,キンモンホソガ亜科,,,Phyllonorycter,,quintinipponicella,,Sato,2023,,,,,"Phyllonorycter quintinipponicella Sato, 2023",,,
+species-23208,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,rhynchosiae,,"Yagi, Goto & Sohn",2024,,,,,"Caloptilia rhynchosiae Yagi, Goto & Sohn, 2024",,,
+species-23209,Sesiidae,スカシバガ科,Sesiinae,スカシバガ亜科,,,Bembecia,,kaszabi,,(Căpuşe),1973,メスアカスカシバ,,,,"Bembecia kaszabi (Căpuşe, 1973)",,,
+species-23210,Adelidae,ヒゲナガガ科,Adelinae,ヒゲナガガ亜科,,,Nemophora,,takaosana,,Hirowatari & Yagi,2024,タカオコヒゲナガ,,,,"Nemophora takaosana Hirowatari & Yagi, 2024",,,
+species-23211,Cosmopterigidae,カザリバガ科,Cosmopteriginae,カザリバガ亜科,,,Anatrachyntis,,lunulifera,,(Meyrick),1934,,,,,"Anatrachyntis lunulifera (Meyrick, 1934)",,,
+species-23212,Crambidae,ツトガ科,Spilomelinae,ヒゲナガノメイガ亜科,Steniini,,Micrometasia,,ryukyuensis,,,2025,,,,,Micrometasia ryukyuensis,,,
+species-23213,Crambidae,ツトガ科,Spilomelinae,ヒゲナガノメイガ亜科,Steniini,,Micrometasia,,melanatella,,,2025,,,,,Micrometasia melanatella,,,
+species-23214,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,senohi,,Tôyama,1988,セノウナガタマムシ,,,,"Agrilus senohi Tôyama, 1988",,,
+species-23215,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Hyorrhynchini,,Hyorrhynchus,,takakumaensis,,"Setiawan, Hata & Smith",2026,タカクマオオキクイムシ,,,,"Hyorrhynchus takakumaensis Setiawan, Hata & Smith, 2026",,,
+species-23216,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Anisandrus,,auratipilus,,"Smith, Beaver & Cognato",2020,,,,,"Anisandrus auratipilus Smith, Beaver & Cognato, 2020",,,
+species-23217,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Debus,,shoreae,,(Stebbing),1907,,,,,"Debus shoreae (Stebbing, 1907)",,,
+species-23218,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,,,Periphyllus,,acerijaponicus,,Sugimoto,2024,ハウチワカエデニタイケアブラムシ,,,,"Periphyllus acerijaponicus Sugimoto, 2024",,,
+species-23219,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,,,Periphyllus,,amamiensis,,Sugimoto,2024,シマウリカエデニタイケアブラムシ,,,,"Periphyllus amamiensis Sugimoto, 2024",,,
+species-23220,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,,,Periphyllus,,chidoricola,,Sugimoto,2024,チドリノキニタイケアブラムシ,,,,"Periphyllus chidoricola Sugimoto, 2024",,,
+species-23221,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,,,Periphyllus,,kajicola,,Sugimoto,2024,カジカエデニタイケアブラムシ,,,,"Periphyllus kajicola Sugimoto, 2024",,,
+species-23222,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,,,Periphyllus,,allogenes,,Szelegiewicz,1981,メグスリノキニタイケアブラムシ,,,,"Periphyllus allogenes Szelegiewicz, 1981",,,
+species-23223,Aphididae,アブラムシ科,Drepanosiphinae,マダラアブラムシ亜科,,,Megalosiphonaphis,,nigrostriata,,Sugimoto,2024,クロスジオオクダアブラムシ,,,,"Megalosiphonaphis nigrostriata Sugimoto, 2024",,,
+species-23224,Aphididae,アブラムシ科,Drepanosiphinae,マダラアブラムシ亜科,,,Drepanaphis,,acerifoliae,,(Thomas),1878,ギンヨウカエデアブラムシ,,,,"Drepanaphis acerifoliae (Thomas, 1878)",,,
+species-23225,Aphididae,アブラムシ科,Calaphidinae,,,,Ctenocallis,,setosa,,(Kaltenbach),1846,エニシダトゲマダラアブラムシ,,,,"Ctenocallis setosa (Kaltenbach, 1846)",,,
+species-23226,Aphididae,アブラムシ科,Chaitophorinae,ケアブラムシ亜科,,,Periphyllus,,acerihabitans,,Zhang,1982,トウカエデニタイケアブラムシ,,,,"Periphyllus acerihabitans Zhang, 1982",,,

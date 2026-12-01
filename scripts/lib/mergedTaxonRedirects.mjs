@@ -181,6 +181,17 @@ export function loadMergedTaxonRedirects({ kamikiriPath, leafBeetlePath, butterf
     ...loadLeafBeetleMergedTaxonRedirects(leafBeetlePath),
     ...(butterflyPath ? loadButterflyMergedTaxonRedirects(butterflyPath) : []),
     ...loadMothMergedTaxonRedirects(),
+    // Sugimoto (2024: 54–56) synonymized P. tokyoensis with P. kuwanaii.
+    {
+      duplicateId: 'species-21184',
+      canonicalId: 'species-21182',
+      legacyJapaneseName: 'Periphyllus tokyoensis Sorin',
+      legacyDisplayName: 'Periphyllus tokyoensis',
+      legacyRouteName: 'species-21184',
+      legacyScientificName: 'Periphyllus tokyoensis Sorin, 1990',
+      taxonGroup: 'aphid',
+      englishTypeLabel: 'Aphid',
+    },
   ];
   const duplicateIds = new Set();
   for (const redirect of redirects) {

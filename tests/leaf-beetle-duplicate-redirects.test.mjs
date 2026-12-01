@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import Papa from 'papaparse';
 
 import { slugifyScientificLabel } from '../scripts/lib/englishNaming.mjs';
+import { getLegacyInsectRoute, getPreviousInsectMetaSlug, getPreviousInsectRouteNames } from '../src/utils/insectScientificName.js';
 import {
   loadLeafBeetleMergedTaxonRedirects,
   loadMergedTaxonRedirects,
@@ -78,10 +79,14 @@ test('the generic redirect inventory preserves all canonical taxon merges', () =
     leafBeetlePath: LEAF_AUDIT_PATH,
     butterflyPath: BUTTERFLY_AUDIT_PATH,
   });
-  assert.equal(all.length, 126);
+  assert.equal(all.length, 127);
   assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'longhornbeetle').length, 97);
   assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'leafbeetle').length, 13);
   assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'butterfly').length, 3);
+  const aphids = all.filter(({ taxonGroup }) => taxonGroup === 'aphid');
+  assert.deepEqual(aphids.map(({ duplicateId, canonicalId }) => [duplicateId, canonicalId]), [
+    ['species-21184', 'species-21182'],
+  ]);
   const moths = all.filter(({ taxonGroup }) => taxonGroup === 'moth');
   assert.equal(moths.length, 13);
   assert.equal(moths.find(({ duplicateId }) => duplicateId === 'species-21594')?.canonicalId, 'species-3823');
@@ -100,4 +105,32 @@ test('meta generators and the postbuild guard use permanent taxonomy-merge redir
   const postbuild = fs.readFileSync('scripts/postbuild-cleanup.mjs', 'utf8');
   assert.match(postbuild, /x-redirect-kind" content="taxonomy-merge/);
   assert.match(postbuild, /preservedTaxonomyRedirects/);
+});
+
+test('literature corrections preserve former paths without attributing generic labels to one insect', () => {
+  const publishedSlugs = {
+    'species-0506': 'epicephala-vitisidaea-li-wang-hu-2012',
+    'species-1140': 'neoblastobasis-decolor',
+    'species-1234': 'gisilia-sp-of-nasu-et-al-2020',
+    'species-1726': 'gynnidomorpha-sp-of-jinbo-2013',
+    'species-3269': 'dolicharthria-bilineatella',
+    'species-3270': 'duponchelia-naitoi-sasaki-2008',
+    'species-4943': 'nycteola-costalis',
+    'species-H554': 'parascela-cribrata',
+  };
+  const pins = JSON.parse(fs.readFileSync('scripts/lib/previousInsectMetaSlugs.json', 'utf8'));
+  for (const [id, oldSlug] of Object.entries(publishedSlugs)) {
+    assert.equal(getPreviousInsectMetaSlug(id), oldSlug);
+    const canonical = pins[id] || slugifyScientificLabel(insectsById.get(id).scientific_name);
+    assert.notEqual(oldSlug, canonical, id);
+  }
+  assert.equal(pins['species-20446'], 'ectoedemia-picturata');
+  assert.equal(getLegacyInsectRoute('species-2840'), insectsById.get('species-2840').japanese_name.normalize('NFD'));
+  assert.deepEqual(getPreviousInsectRouteNames('species-H554'), ['ヒメムクゲサルハムシ']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-H864'), ['コミタマノリハムシ']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-21180'), ['Periphyllus hokkaidensis Sorin', 'Periphyllus hokkaidensis']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-21182'), ['クワナタイケアブラムシ']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-21183'), ['Periphyllus loricatus Pashchenko', 'Periphyllus loricatus']);
+  assert.deepEqual(getPreviousInsectRouteNames('species-20446'), []);
+  assert.deepEqual(getPreviousInsectRouteNames('species-20449'), []);
 });

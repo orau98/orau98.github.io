@@ -20,7 +20,7 @@ import {
   META_PAGE_SECTIONS,
 } from '../src/utils/siteTaxonomy.js';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
-import { formatInsectScientificNameHTML as formatScientificNameHTML, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
+import { formatInsectScientificNameHTML as formatScientificNameHTML, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import {
   getPlantObservationGuide,
   PLANT_OBSERVATION_HEADING,
@@ -2511,6 +2511,12 @@ async function generateMetaPages() {
       if (seenRoutes.has(routePath)) continue;
       seenRoutes.add(routePath);
       queueLegacyRedirect(routePath, targetPath, title);
+    }
+    for (const name of getPreviousInsectRouteNames(insectId)) {
+      const routePath = `/${type}/${buildLegacyInsectSlug(name, insectId)}/index.html`;
+      if (seenRoutes.has(routePath)) continue;
+      const current = buildJapaneseInsectPath({ id: insectId, type, name: displayName }, type);
+      queueLegacyRedirect(routePath, current, title, 'ja', 'taxonomy-merge');
     }
     if (previousSection && previousSection !== type) {
       for (const name of new Set([displayName || insectId, insectId])) {

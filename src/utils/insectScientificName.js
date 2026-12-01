@@ -47,6 +47,8 @@ export function formatInsectScientificNameHTML(value) {
 
 // Retain published URLs for records whose source name was repaired.
 const LEGACY_ROUTES = {
+  // The published path used combining dakuten. Keep it alongside the NFC display name.
+  "species-2840": "サキシマスオウノキマダラメイガ".normalize("NFD"),
   "species-21150": "Tuberculatus yokoyamai",
   "species-21171": "Chaitophorus saliniger Shinji",
   "species-21179": "Periphyllus californiensis",
@@ -195,3 +197,22 @@ const LEGACY_ROUTES = {
 };
 
 export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
+
+// Retired URLs are route history, including spelling corrections and former identifications.
+const previousTaxonRoutes = {
+  'species-0506': { metaSlug: 'epicephala-vitisidaea-li-wang-hu-2012' },
+  'species-1140': { metaSlug: 'neoblastobasis-decolor' },
+  'species-1234': { metaSlug: 'gisilia-sp-of-nasu-et-al-2020' },
+  'species-1726': { metaSlug: 'gynnidomorpha-sp-of-jinbo-2013' },
+  'species-3269': { metaSlug: 'dolicharthria-bilineatella' },
+  'species-3270': { metaSlug: 'duponchelia-naitoi-sasaki-2008' },
+  'species-4943': { metaSlug: 'nycteola-costalis' },
+  'species-21180': { names: ['Periphyllus hokkaidensis Sorin', 'Periphyllus hokkaidensis'] },
+  'species-21182': { names: ['クワナタイケアブラムシ'] },
+  'species-21183': { names: ['Periphyllus loricatus Pashchenko', 'Periphyllus loricatus'] },
+  'species-H554': { names: ['ヒメムクゲサルハムシ'], metaSlug: 'parascela-cribrata' },
+  'species-H864': { names: ['コミタマノリハムシ'] },
+};
+
+export const getPreviousInsectRouteNames = (id) => previousTaxonRoutes[id]?.names || [];
+export const getPreviousInsectMetaSlug = (id) => previousTaxonRoutes[id]?.metaSlug || '';

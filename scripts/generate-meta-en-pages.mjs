@@ -1,4 +1,4 @@
-import { formatInsectScientificNameHTML, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
+import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
 import { getPlantUsage } from './lib/plantUsage.mjs';
 import path from 'path';
@@ -1312,6 +1312,15 @@ async function generateEnglishMetaPages() {
         englishInsectRouteMap[insect.id] = entry.href;
       }
       const japaneseName = cleanString(insect.name || insect.japaneseName);
+      for (const name of getPreviousInsectRouteNames(insect.id)) {
+        if (entry.japaneseRouteNames.includes(name)) continue;
+        queueLegacyRedirect(
+          `/en/${type}/${buildLegacyInsectSlug(name, insect.id)}/index.html`,
+          entry.cleanHref,
+          `${entry.primaryName} | ${section.singularLabel} profile from Japan`,
+          'taxonomy-merge',
+        );
+      }
       const previousSection = getPreviousInsectSection(insect.id);
       if (previousSection && previousSection !== type) {
         const title = `${entry.primaryName} | ${section.singularLabel} profile from Japan`;
@@ -1351,6 +1360,16 @@ async function generateEnglishMetaPages() {
     });
   });
 
+  for (const [id, entry] of insectEntriesById) {
+    const oldSlug = getPreviousInsectMetaSlug(id);
+    if (!oldSlug) continue;
+    const previousPath = `/en/meta/${entry.type}/${oldSlug}.html`;
+    if (entry.href === previousPath) continue;
+    if (usedInsectSlugsByType.get(entry.type).has(oldSlug)) {
+      throw new Error(`[meta-en] former scientific name URL belongs to another record: ${previousPath}`);
+    }
+    queueLegacyRedirect(previousPath, entry.cleanHref, entry.primaryName, 'taxonomy-merge');
+  }
   const mergedTaxonRedirects = loadMergedTaxonRedirects({
     kamikiriPath: KAMIKIRI_AUDIT_PATH,
     leafBeetlePath: LEAF_BEETLE_CANONICAL_AUDIT_PATH,

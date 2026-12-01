@@ -44,10 +44,14 @@ const sourceRecords = new Map(
 );
 
 test("Scolytinae catalog imports all 322 sequential species", () => {
-  assert.equal(insects.length, 322);
-  assert.equal(insects[0].insect_id, "species-SC001");
-  assert.equal(insects.at(-1).insect_id, "species-SC322");
-  assert.equal(new Set(insects.map((row) => row.scientific_name)).size, 322);
+  const expectedIds = Array.from({ length: 322 }, (_, i) =>
+    `species-SC${String(i + 1).padStart(3, "0")}`,
+  );
+  const catalogIds = insects
+    .map((row) => row.insect_id)
+    .filter((id) => /^species-SC\d{3}$/.test(id));
+  assert.deepEqual(catalogIds, expectedIds);
+  assert.equal(new Set(insects.map((row) => row.scientific_name)).size, insects.length);
   assert.equal(insects.some((row) => row.notes.includes("\n")), false);
 
   const corrected = insects.find((row) => row.insect_id === "species-SC214");
@@ -60,7 +64,8 @@ test("normalized parser keeps Scolytinae out of the moth collection", () => {
     hostplants,
     [],
   );
-  assert.equal(converted.barkbeetles.length, 322);
+  assert.deepEqual(new Set(converted.barkbeetles.map((row) => row.id)), insectIds);
+  assert.equal(converted.barkbeetles.length, insects.length);
   assert.equal(converted.moths.length, 0);
   assert.equal(converted.barkbeetles[0].type, "barkbeetle");
   const germanus = converted.barkbeetles.find(

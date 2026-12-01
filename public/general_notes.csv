@@ -8286,3 +8286,86 @@ note-nov27-season-4750,species-4750,出現時期,成虫は6〜8月に出現す�
 note-nov27-season-4751,species-4751,出現時期,成虫は6〜8月に得られている。年2化と考えられるが、詳しい化性は不明。,日本産蛾類標準図鑑2,151,
 note-nov27-season-4752,species-4752,出現時期,沖縄島で成虫が7月と9月に得られている。,日本産蛾類標準図鑑2,151,
 note-nov27-season-4753,species-4753,出現時期,成虫は7〜8月に出現する。,日本産蛾類標準図鑑2,151,
+note-literature-20261201-001,species-23160,生態情報,日本産の標本に基づいて新種記載されました。徳島県立博物館には徳島市と三好市の剣山で採集された副模式標本があります。,eda-2026-sigmuncus,53-55,2026
+note-literature-20261201-002,species-23161,生態情報,鹿児島県奄美大島の宇検村で採集された成虫をもとに新種記載されました。エゴノキで見つかった幼虫は羽化に至らず、原著では本種との対応を推定にとどめています。,kishida-2022-kunugia-hiratsuboi,1-3,2022
+note-literature-20261201-003,species-23162,生態情報,2017年に九州で初めて確認された外来種です。四国の愛媛・香川・徳島の各県と本州の兵庫県からも記録されました。,sakagami-et-al-2026-thecobathra,23-33,2026
+note-literature-20261201-004,species-23163,生態情報,小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察しましたが、幼虫の餌は特定できていません。,tomura-et-al-2026-elaeonoma,137-156,2026
+note-literature-20261201-005,species-23164,生態情報,本州・四国・九州の標本をもとに、日本から初めて記録されました。,park-et-al-2025-moerarchis,75-80,2025
+note-literature-20261201-006,species-23165,生態情報,本州と四国の成虫標本をもとに、日本から初めて記録されました。,kishida-2022-kunugia-hiratsuboi,13-14,2022
+note-literature-20261201-007,species-23166,生態情報,日本から新種記載されました。徳島市の眉山で採集された個体が副模式標本に含まれます。Miyano (2022) の Scythropiodes sp. 1に当たります。,arashima-et-al-2025-odites,352-356,2025
+note-literature-20261201-008,species-23167,生態情報,北海道の二股温泉産の雄が正模式標本です。徳島県の剣山からも記録されています。Miyano (2022) の Scythropiodes sp. 2に当たります。,arashima-et-al-2025-odites,356-359,2025
+note-literature-20261201-009,species-23168,生態情報,日本産標本を検討した2025年の論文で Odites 属に移されました。Miyano (2022) の Scythropiodes sp. 3に当たります。,arashima-et-al-2025-odites,359-362,2025
+note-literature-20261201-010,species-23169,生態情報,2022年に秋田県から国内初記録が報告されました。その後、福岡県と兵庫県の標本も形態とDNAバーコードで同定されました。,goto-et-al-2024-eretmocera,119-124,2024
+note-literature-20261201-011,species-23170,生態情報,北海道・本州・四国の標本をもとに、日本から初めて記録されました。,park-et-al-2025-crypsithyris,1-3,2025
+note-literature-20261201-012,species-23171,生態情報,父島の北袋沢産の個体を正模式標本として新種記載されました。,park-et-al-2025-erechthias-ogasawara,13-48,2025
+note-literature-20261201-013,species-23172,生態情報,父島のコペペ海岸の標本をもとに新種記載されました。幼虫は鳥の巣から見つかっています。,park-et-al-2025-erechthias-ogasawara,13-48,2025
+note-literature-20261201-014,species-23173,生態情報,母島の南崎産の個体を正模式標本として新種記載されました。,park-et-al-2025-erechthias-ogasawara,13-48,2025
+note-literature-20261201-015,species-23174,生態情報,父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。,park-et-al-2025-erechthias-ogasawara,13-48,2025
+note-literature-20261201-016,species-23175,生態情報,父島の時雨山産の雄を正模式標本として新種記載されました。母島で採集した蘚類からも成虫が羽化し、蘚類の葉片を使った繭が確認されています。,matsui-et-al-2024-glaucocharis,85-88,2024
+note-literature-20261201-017,species-23176,生態情報,母島で採集した蘚類から羽化した雄が正模式標本です。父島・兄島・弟島・向島・母島から記録されています。,matsui-et-al-2024-glaucocharis,88-92,2024
+note-literature-20261201-018,species-23177,生態情報,沖縄県南城市糸数の糸数城跡で採集した雌雄をもとに新種記載されました。ダグラスモグリガ科の日本初記録です。,yagi-2026-tinagma,97-98,2026
+note-literature-20261201-019,species-23178,生態情報,日本と中国から新種記載されました。徳島市の日峰山で採集された副模式標本があります。幼虫は果実や虫こぶ、枯れ茎などの枯死した植物質を食べます。,park-et-al-2026-erechthias-varia,189-197,2026
+note-literature-20261201-020,species-23179,生態情報,徳島県を含む国内産の成虫標本から、日本で初めて記録されました。,park-et-al-2026-dryadaula,356-357,2026
+note-literature-20261201-021,species-23180,生態情報,北海道の旭岳温泉・旭川市・札幌市で得られた成虫標本から、日本で初めて記録されました。,park-et-al-2026-dryadaula,357-359,2026
+note-literature-20261201-022,species-23181,生態情報,長崎県対馬市の目保呂ダムで得られた成虫標本が確認され、日本で初めて記録されました。,park-et-al-2026-dryadaula,359-363,2026
+note-literature-20261201-023,species-23182,生態情報,徳島県の剣山と高越山で採集された個体などが国内新記録として報告されました。形態とDNAバーコードを調べています。,park-komatsu-2026-meessiidae,417-421,2026
+note-literature-20261201-024,species-23183,生態情報,日本産成虫の形態とDNAバーコードの検討から、日本で初めて記録されました。,park-komatsu-2026-meessiidae,417-421,2026
+note-literature-20261201-025,species-23184,生態情報,島根県で1997年6月に採集された雄標本から、日本で初めて記録されました。,osada-2022-agnathosia,659-660,2022
+note-literature-20261201-026,species-23185,生態情報,東京都板橋区の赤塚公園で採集された雄が正模式標本です。本州・四国・九州から記録されました。原著では近似種ヒメツマオレガの模式産地の標本とも比較しています。,park-et-al-2024-dryadaula-orientalis,327-342,2024
+note-literature-20261201-027,species-23186,生態情報,日本産の標本から新種記載されました。原著には雌成虫と蛹の写真が掲載されています。,park-et-al-2025-ectropoceros,16-27,2025
+note-literature-20261201-028,species-23187,生態情報,沖縄島北部の標本に基づいて記載された。ホロタイプの産地は沖縄県東村高江。,suzuki-2025-eupoecilia,159–165,2025
+note-literature-20261201-029,species-23188,生態情報,長野県・静岡県・鳥取県の標本に基づく日本初記録。原著では幼生期は不明とされている。,suzuki-2025-eupoecilia,157–158,2025
+note-literature-20261201-030,species-23189,生態情報,本州・四国・九州の標本に基づく日本初記録。,suzuki-jinbo-2022-ingens,13–17,2022
+note-literature-20261201-031,species-23190,生態情報,国内の成虫標本に基づく日本初記録。成虫と交尾器が報告された。,terada-kobashi-2026-coleophora,153–154,2026
+note-literature-20261201-032,species-23191,生態情報,福岡県糸島市のクスドイゲから採集した幼虫を飼育し、羽化した雄をホロタイプとした。,kawashima-2025-gibberifera,549–553,2025
+note-literature-20261201-033,species-1234,生態情報,南西諸島の鳥の巣などから得られ、Gisilia sp. とされていた種が2026年に記載された。,goto-2026-chrysopeleiinae,52–70,2026
+note-literature-20261201-034,species-23192,生態情報,国内で採集された標本の再検討と野外調査により、Ithome 属としても日本から初めて報告された。,goto-2026-chrysopeleiinae,64–66,2026
+note-literature-20261201-035,species-23193,生態情報,北海道で採集した個体を形態とDNAで同定し、日本初記録として報告した。,arashima-2026-alstromeriana,103–116,2026
+note-literature-20261201-036,species-23194,生態情報,広島県安芸太田町産の雄をホロタイプとして記載された。千葉県君津市などの標本も原記載に含まれる。,suzuki-2024-homalernis,117–121,2024
+note-literature-20261201-037,species-23195,生態情報,本州・四国・九州本土の標本に基づいて記載された。,arashima-2023-asebiella,130–133,2023
+note-literature-20261201-038,species-23196,生態情報,石垣島と西表島の標本に基づいて記載された。ホロタイプは石垣島産。原記載時点で幼生期は不明。,park-2026-wyoma,232–234,2026
+note-literature-20261201-039,species-23197,生態情報,小笠原諸島の父島、長崎県の対馬、沖縄県の沖縄島・西表島から国内初記録。原著では日本への移入種と判断された。,oka-yagi-2026-prays,575–588,2026
+note-literature-20261201-040,species-23198,生態情報,長崎県で確認された日本初記録。原著で成虫の雄と交尾器が図示された。,nasu-mano-2026-pammenopsis,163–166,2026
+note-literature-20261201-041,species-1726,生態情報,北海道と本州の標本に基づいて記載された。原記載の電子版は2022年12月14日公表、冊子版は2023年刊。,suzuki-2023-gynnidomorpha,105–112,2023
+note-literature-20261201-042,species-23199,生態情報,2024年7月13日に鹿児島県奄美市名瀬知名瀬で採集された雄1個体に基づく日本初記録。著者らは偶産または移入の可能性を挙げており、定着は未確認。,kikuchi-2026-birthana,21–22,2026
+note-literature-20261201-043,species-23200,生態情報,沖縄県の西表島産の標本に基づいて記載された。Ancylophyes 属の日本初記録。,nasu-mano-2026-ancylophyes,9–11,2026
+note-literature-20261201-044,species-23201,生態情報,中央アルプスの高山帯で採集された標本に基づいて記載された。,nasu-2025-epinotia,428–430,2025
+note-literature-20261201-045,species-23202,生態情報,沖縄島で採集した潜葉幼虫を飼育し、得られた成虫に基づいて新種として記載された。,kim-et-al-2022-coptotriche,403–405,2022
+note-literature-20261201-046,species-23203,生態情報,福岡県小倉と長崎県対馬でクロキに潜っていた幼虫から成虫を得て、新種として記載された。,kobayashi-et-al-2016-tischeriidae,131–133,2016
+note-literature-20261201-047,species-20449,生態情報,北海道と長野県の標本に基づき、原記載では Tischeria kumatai とされた。,kobayashi-et-al-2016-tischeriidae,133,2016
+note-literature-20261201-048,species-23204,生態情報,北海道と本州でトチノキを利用する潜葉性の蛾として記載された。,sawada-et-al-2025-cameraria,表1、図5,2025
+note-literature-20261201-049,species-23205,生態情報,本州・九州から記載された。幼虫はヤマボウシの葉に細い線で始まる潜孔を作る。,sawada-et-al-2024-cameraria,177、190,2024
+note-literature-20261201-050,species-23206,生態情報,北海道と本州から記載された。幼虫はヤナギ属の葉に斑状の潜孔を作る。,sawada-et-al-2024-cameraria,177、181,2024
+note-literature-20261201-051,species-23207,生態情報,日本でウバメガシの葉に潜る幼虫が見つかり、クヌギキンモンホソガの近縁種として記載された。,sato-tabe-2023-phyllonorycter,360,2023
+note-literature-20261201-052,species-23208,生態情報,福岡市の九州大学伊都キャンパスで採集した幼虫を含む日本・韓国産の標本に基づいて記載された。原著が報告した寄主はタンキリマメ属。,yagi-et-al-2024-caloptilia,420、422–425,2024
+note-literature-20261201-053,species-20446,生態情報,北海道・本州・九州で、バラ属の葉に潜る幼虫から成虫が得られている。,yagi-et-al-2019-ectoedemia,222–223,2019
+note-literature-20261201-054,species-23073,生態情報,北海道から日本初記録として報告された。,sawada-sakurai-2022-chrysaster,106–110,2022
+note-literature-20261201-055,species-23209,生態情報,大分県と熊本県の草地から日本初記録。成虫は7～8月に見られ、クララの葉裏や茎への産卵が観察された。幼虫が根に入って越冬するという説明は著者の推定。,yagi-et-al-2022-bembecia,"135, 141-142",2022
+note-literature-20261201-056,species-23210,生態情報,東京都八王子市の高尾山麓で発見された新種。9月下旬から10月上旬に成虫を確認。ヒヨドリバナで吸蜜したのは雌成虫。,hirowatari-et-al-2024-takaosana,"109, 113-115, 119",2024
+note-literature-20261201-057,species-23211,生態情報,原記載の分冊は1934年11月16日発行。合本は翌1935年刊。,meyrick-1934-pyrales-marquesas,"333, 347–348",1934
+note-literature-20261201-058,species-23211,生態情報,奄美大島・沖縄島・宮古島で採集したアダンの雄花序から羽化。西表島の標本も確認され、日本初記録として報告された。,goto-et-al-2022-anatrachyntis,260-262,2022
+note-literature-20261201-059,species-0506,生態情報,"琉球列島の個体群は Kawakita & Kato (2016) が記録した。原記載の記載者は Li, Wang & Zhang。",zhang-et-al-2012-epicephala,50,2012
+note-literature-20261201-060,species-3269,生態情報,小笠原諸島産。Metasia bilineatellaとして記載され、Dolicharthria属でも扱われた。2025年に新設されたMicrometasia属に移された。,matsui-et-al-2025-micrometasia,IS25049（要旨）,2025
+note-literature-20261201-061,species-3270,生態情報,Duponchelia naitoiとして記載された日本本土の種。2025年に新設されたMicrometasia属に移された。,matsui-et-al-2025-micrometasia,IS25049（要旨）,2025
+note-literature-20261201-062,species-23212,生態情報,2025年に琉球列島から記載された新種。原著の抄録で新設属Micrometasiaに含まれることを確認。,matsui-et-al-2025-micrometasia,IS25049（要旨）,2025
+note-literature-20261201-063,species-23213,生態情報,2025年に小笠原諸島から記載された新種。原著の抄録で新設属Micrometasiaに含まれることを確認。,matsui-et-al-2025-micrometasia,IS25049（要旨）,2025
+note-literature-20261201-064,species-4943,生態情報,"松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬で採集して羽化させた雌雄成虫の記録がある。",matsui-yagi-2024-pyraloidea,1061-1062,2024
+note-literature-20261201-065,species-2840,生態情報,"西表島から日本初記録。原記載名は Hypanthidium seminivale Turner, 1904。",doi-10-18984-lepid-72-1-11,11,2021
+note-literature-20261201-066,species-1140,生態情報,"日本産個体に基づく大島ほか（2018）の扱いに従った。旧組合せは Neoblastobasis decolor (Meyrick, 1907)。",doi-10-18984-lepid-69-1-1,1–9,2018
+note-literature-20261201-067,species-23214,生態情報,兵庫県西宮市と大分県大分市から日本初記録。成虫はセンダンで観察されたが、原報では成虫・幼虫の餌は不明としている。,doi-10-69343-jjsystent-32-1-142,"142, 146",2026
+note-literature-20261201-068,species-H864,生態情報,西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。,doi-10-3897-zookeys-1238-124514,242–244,2025
+note-literature-20261201-069,species-H554,生態情報,八重山諸島で従来Parascela cribrataとして報告されていた標本を再検討して記載された。原報はP. cribrataを日本産から除外した。 国内での旧和名はヒメムクゲサルハムシ。,doi-10-11646-zootaxa-5890-2-10,294–300,2026
+note-literature-20261201-070,species-23215,生態情報,鹿児島県垂水市の高隈演習林で採集された雄2個体から記載された。寄主植物は不明。,doi-10-3897-zookeys-1284-195890,350–352,2026
+note-literature-20261201-071,species-23216,生態情報,鹿児島県垂水市の高隈演習林で飛翔阻止トラップにより雌5個体を採集。日本初記録。,doi-10-3897-zookeys-1284-195890,352,2026
+note-literature-20261201-072,species-23217,生態情報,鹿児島県垂水市の高隈演習林で飛翔阻止トラップにより雌2個体を採集。日本初記録。,doi-10-3897-zookeys-1284-195890,352–354,2026
+note-literature-20261201-073,species-23218,生態情報,栃木県日光市で採集された標本に基づく新種。,sugimoto-2024-periphyllus,32,2024
+note-literature-20261201-074,species-23219,生態情報,鹿児島県奄美大島で採集された標本に基づく新種。,sugimoto-2024-periphyllus,38,2024
+note-literature-20261201-075,species-23220,生態情報,栃木県日光市のほか東京都・兵庫県などで採集された標本に基づく新種。,sugimoto-2024-periphyllus,47,2024
+note-literature-20261201-076,species-23221,生態情報,栃木県日光市や福岡県英彦山などで採集された標本に基づく新種。,sugimoto-2024-periphyllus,53–54,2024
+note-literature-20261201-077,species-23222,生態情報,栃木県日光市で採集された標本に基づく日本初記録。,sugimoto-2024-periphyllus,34,2024
+note-literature-20261201-078,species-23223,生態情報,栃木県日光市と山梨県北杜市で採集された標本に基づく新種。,sugimoto-2024-drepanosiphinae,78,2024
+note-literature-20261201-079,species-23224,生態情報,北海道旭川市と帯広市で採集された標本に基づく日本初記録。,sugimoto-2024-drepanosiphinae,79,2024
+note-literature-20261201-080,species-23225,生態情報,北海道と山梨県で採集された標本に基づく日本初記録。,sasaki-koguchi-2025-ctenocallis,52–61,2025
+note-literature-20261201-081,species-23226,生態情報,兵庫県神戸市、神奈川県横浜市・伊勢原市、東京都江東区でトウカエデから採集され、北海道大学に標本が収蔵されている。杉本は幹母・雄など、それまで知られていなかった型を記載した。,sugimoto-2024-periphyllus,25–28,2024
+note-literature-20261201-082,species-21183,生態情報,Periphyllus takahashii は本種の異名。,sugimoto-2024-periphyllus,56–58,2024
+note-literature-20261201-083,species-21182,生態情報,従来別種とされた Periphyllus tokyoensis は、本種の異名として整理された。,sugimoto-2024-periphyllus,54–56,2024
