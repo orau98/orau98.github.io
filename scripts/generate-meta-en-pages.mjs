@@ -1,3 +1,4 @@
+import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
 import { getPlantUsage } from './lib/plantUsage.mjs';
@@ -534,10 +535,10 @@ function buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, additionalP
   return { plantRecords, aliasToCanonical };
 }
 
-function computeInsectRobotsContent({ hostPlantsArray, imageUrl, insect }) {
+function computeInsectRobotsContent({ hostPlantsArray, imageUrl, insect, seasonText }) {
   const hasHostPlants = hostPlantsArray.length > 0;
   const hasImage = Boolean(imageUrl);
-  const hasEmergence = cleanString(insect?.emergenceTime) && cleanString(insect?.emergenceTime) !== '不明';
+  const hasEmergence = Boolean(seasonText);
   const hasRichNotes = normalizedTextLength(insect?.notes || insect?.remarks) >= 80;
   return buildRobotsContent(hasHostPlants || hasImage || hasEmergence || hasRichNotes);
 }
@@ -617,7 +618,7 @@ function buildEnglishInsectPage({
   const englishPagePath = buildInsectPath(cleanInsect, 'en');
   const japaneseNavigationPath = japanesePagePath || '/moth/';
   const canonicalUrl = `${BASE_ORIGIN}${englishPagePath}`;
-  const seasonText = cleanString(insect.emergenceTime);
+  const seasonText = getInsectSeasonText(insect);
   const description = [
     japaneseReference,
     `${primaryName} is listed here as a ${section.singularLabel.toLowerCase()} from Japan.`,
@@ -631,7 +632,7 @@ function buildEnglishInsectPage({
   ]
     .filter(Boolean)
     .join(' ');
-  const robotsContent = computeInsectRobotsContent({ hostPlantsArray: [...hostPlantsArray, ...plantUsage.flowerPlants], imageUrl, insect });
+  const robotsContent = computeInsectRobotsContent({ hostPlantsArray: [...hostPlantsArray, ...plantUsage.flowerPlants], imageUrl, insect, seasonText });
   const title = `${primaryName} | ${section.singularLabel} profile from Japan`;
   const summaryParagraphs = [
     `${primaryName} is documented here as a ${section.singularLabel.toLowerCase()} associated with plants recorded in Japan.`,

@@ -6,9 +6,8 @@ import {
   repairScientificBinomial,
 } from '../utils/scientificNameFormatter.jsx';
 import EmergenceTimeDisplay from './EmergenceTimeDisplay';
-import { hasEmergencePeriods } from '../utils/emergenceTime.js';
 import logger from '../utils/logger';
-import { extractEmergenceTime, normalizeEmergenceTime } from '../utils/emergenceTimeUtils';
+import { getInsectSeasonText } from '../utils/insectDetailNotes.js';
 import ImageWithFallback from './ImageWithFallback';
 import NoPhotoPlaceholder, { SubjectSilhouette } from './ui/NoPhotoPlaceholder';
 import { resolvePlaceholderSubject } from '../utils/placeholderSubject';
@@ -124,8 +123,7 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
       flowerNames: plantDisplay.flowerNames.map(toDisplayName).filter(Boolean),
     };
   }, [plantDetails, plantDisplay.flowerNames, plantDisplay.hostNames, isEnglish]);
-  const emergenceTime = moth.emergenceTime || extractEmergenceTime(moth.notes || '').emergenceTime;
-  const normalizedTime = normalizeEmergenceTime(emergenceTime);
+  const seasonText = useMemo(() => getInsectSeasonText(moth), [moth]);
   const linkedPlantCount = plantDisplay.hostNames.length + plantDisplay.flowerNames.length;
   const visibleHostNames = localizedPlantDisplay.hostNames.slice(0, 3);
   const visibleFlowerNames = localizedPlantDisplay.flowerNames.slice(0, 2);
@@ -220,9 +218,9 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
                     {extraFlowerCount > 0 && moreLabel(extraFlowerCount)}
                   </p>
                 )}
-                {normalizedTime && (
+                {seasonText && (
                   <p className="line-clamp-1 text-xs text-slate-500 dark:text-slate-400">
-                    {isEnglish ? 'Season:' : '出現期:'} {normalizedTime}
+                    {isEnglish ? 'Season:' : '出現期:'} {seasonText}
                   </p>
                 )}
               </div>
@@ -389,36 +387,14 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
             </div>
 
             {/* 成虫発生時期表示（ガントチャートのみ）。mt-autoでカード下端にピン留めし、行内で位置を揃える */}
-            {(() => {
-              // Use emergenceTime property if available (priority over re-extraction)
-              const emergenceTime = moth.emergenceTime || extractEmergenceTime(moth.notes || '').emergenceTime;
-              const normalizedTime = normalizeEmergenceTime(emergenceTime);
-              const supplementalEmergenceTexts = Array.from(new Set([
-                moth.notes || '',
-                ...(Array.isArray(moth.generalNotes) ? moth.generalNotes.map((note) => note?.content || '') : [])
-              ].map((text) => String(text || '').trim()).filter(Boolean)));
-              const hasSupplementalEmergenceHint = supplementalEmergenceTexts.some((text) =>
-                /(成虫|出現|羽化|発生|得られ|見られ|採れ|採集|越冬|越年|春の蛾|夏の蛾|秋の蛾|冬の蛾|周年|通年|年中)/.test(text)
-              );
-
-              // 月データを導出できない種では空のバー（＋区切り線）を出さない
-              if ((normalizedTime || hasSupplementalEmergenceHint) &&
-                  hasEmergencePeriods(normalizedTime || '', supplementalEmergenceTexts)) {
-                return (
-                  <div className="mt-auto hidden border-t border-slate-100 pt-1.5 dark:border-slate-700/50 sm:block sm:pt-2">
-                    <EmergenceTimeDisplay
-                      emergenceTime={normalizedTime || ''}
-                      source={moth.source}
-                      compact={true}
-                      dense={true}
-                      locale={locale}
-                      supplementalTexts={supplementalEmergenceTexts}
-                    />
-                  </div>
-                );
-              }
-              return null;
-            })()}
+            <EmergenceTimeDisplay
+              emergenceTime={seasonText}
+              source={moth.source}
+              compact
+              dense
+              locale={locale}
+              className="mt-auto hidden border-t border-slate-100 pt-1.5 dark:border-slate-700/50 sm:block sm:pt-2"
+            />
           </div>
         </div>
       </Link>

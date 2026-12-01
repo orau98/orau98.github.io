@@ -45,7 +45,7 @@ import DetailNavigation from './components/DetailNavigation';
 import { sortPlantNamesTaxonomically } from './utils/taxonomicOrder';
 import NativeShareButton from './components/NativeShareButton';
 import ManualAdSlot from './components/ManualAdSlot';
-import { extractEmergenceTime, normalizeEmergenceTime } from './utils/emergenceTimeUtils';
+import { getInsectSeasonText } from './utils/insectDetailNotes.js';
 import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
 import { getBackTarget, makeDetailLinkState } from './utils/navState';
 import { buildCurrentHashHref } from './utils/sectionNavigation';
@@ -382,16 +382,7 @@ const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtens
   const secondaryName = isEnglish ? buildJapaneseReferenceLabel(name) : '';
   const linkState = href && href !== '#' ? makeDetailLinkState(location) : undefined;
   
-  // Extract emergence time with better fallback for different insect types
-  const getEmergenceSource = (i) => {
-    if (i.emergenceTime && i.emergenceTime !== '不明') return i.emergenceTime;
-    // For butterflies, check geographicalRemarks (mapped from remarks in CSV)
-    if (i.type === 'butterfly' && i.geographicalRemarks) return extractEmergenceTime(i.geographicalRemarks).emergenceTime;
-    // Fallback to notes or remarks
-    return extractEmergenceTime(i.notes || i.remarks || '').emergenceTime;
-  };
-  const emergenceTime = getEmergenceSource(insect);
-  const normalizedTime = normalizeEmergenceTime(emergenceTime);
+  const seasonText = getInsectSeasonText(insect);
 
   return (
     <Link to={href} state={linkState} className="block bg-white/80 dark:bg-slate-800/80 backdrop-blur rounded-xl sm:rounded-2xl shadow-md sm:shadow-lg overflow-hidden border border-slate-200/70 dark:border-slate-700/50 hover:shadow-xl hover:-translate-y-0.5 transition h-full flex flex-col">
@@ -445,32 +436,13 @@ const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtens
           <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mb-2 sm:mb-3 line-clamp-2">{formatInsectScientificNameReact(insect.scientificName)}</p>
         )}
         
-        {(() => {
-          const supplementalEmergenceTexts = Array.from(new Set([
-            insect.notes || '',
-            ...(Array.isArray(insect.generalNotes) ? insect.generalNotes.map((note) => note?.content || '') : [])
-          ].map((text) => String(text || '').trim()).filter(Boolean)));
-          const hasSupplementalEmergenceHint = supplementalEmergenceTexts.some((text) =>
-            /(成虫|出現|羽化|発生|得られ|見られ|採れ|採集|越冬|越年|春の蛾|夏の蛾|秋の蛾|冬の蛾|周年|通年|年中)/.test(text)
-          );
-
-          if (!normalizedTime && !hasSupplementalEmergenceHint) {
-            return null;
-          }
-
-          return (
-          // スマホは2列に並べるため、出現期の帯は幅に余裕のあるsm以上だけに出す
-          <div className="mt-auto hidden pt-2 border-t border-slate-100 dark:border-slate-700/50 sm:block">
-            <EmergenceTimeDisplay 
-              emergenceTime={normalizedTime || ''}
-              source={insect.source} 
-              compact={true}
-              supplementalTexts={supplementalEmergenceTexts}
-              locale={locale}
-            />
-          </div>
-          );
-        })()}
+        <EmergenceTimeDisplay
+          emergenceTime={seasonText}
+          source={insect.source}
+          compact
+          locale={locale}
+          className="mt-auto hidden border-t border-slate-100 pt-2 dark:border-slate-700/50 sm:block"
+        />
       </div>
     </Link>
   );

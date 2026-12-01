@@ -24,7 +24,8 @@ export const PAGES = [
   { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true },
   { name: '昆虫の初期表示（アトジロキリガ）', path: `/moth/${E('アトジロキリガ')}/`, waitFor: '発生時期', opening: 'アトジロキリガ', seo: true },
   { name: '発生時期の記録と出典（ウスバフユシャク）', path: `/moth/${E('ウスバフユシャク')}/`, waitFor: '発生時期', seasonSources: true },
-  { name: '年をまたぐ発生時期（チャマダラキリガ）', path: `/moth/${E('チャマダラキリガ')}/`, waitFor: '発生時期', seasonMonths: [11, 12, 1, 2, 3] },
+  { name: '年をまたぐ発生時期（チャマダラキリガ）', path: `/moth/${E('チャマダラキリガ')}/`, waitFor: '発生時期', seasonMonths: [11, 12, 1, 2, 3], seasonText: /11月頃に羽化し、翌年3月頃まで見られる/ },
+  { name: '越冬前後の離れた出現期（アオアツバ）', path: `/moth/${E('アオアツバ')}/`, waitFor: '発生時期', seasonText: /翌春にも得られる/, seasonMonths: [10], fuzzyMonths: [3, 4, 5], ecologyText: /成虫で越冬する/ },
   { name: '植物ごとの出典（ウスイロオナガシジミ）', path: `/butterfly/${E('ウスイロオナガシジミ')}/`, waitFor: 'ウラジロガシ', plantSources: true },
   { name: '訪花の書誌（アオスジアオリンガ）', path: `/moth/${E('アオスジアオリンガ')}/`, waitFor: 'リョウブ', flowerCitation: true },
   { name: '植物の詳細（クヌギ）', path: `/plant/${E('クヌギ')}/`, waitFor: 'クヌギ', opening: 'クヌギ', seo: true, plantTaxonomy: true },
@@ -342,14 +343,18 @@ async function checkPage(browser, origin, page, viewport) {
 
   if (page.seasonMonths) {
     const panel = tab.locator('#adult-season');
-    const periods = panel.locator('[title$=" (発生期)"]');
     try {
-      await panel.getByText(/11月頃に羽化し、翌年3月頃まで見られる/).waitFor({ timeout: 10000 });
-      await periods.first().waitFor({ timeout: 10000 });
-      const painted = await periods.evaluateAll((cells) => cells.map((cell) => Number.parseInt(cell.title, 10)));
-      if (painted.length !== 3 * page.seasonMonths.length
-        || page.seasonMonths.some((month) => painted.filter((value) => value === month).length !== 3)) {
-        problems.push(`本文と発生時期の着色が不一致（${painted.join(', ')}）`);
+      await panel.getByText(page.seasonText).waitFor({ timeout: 10000 });
+      for (const [label, months] of [['発生期', page.seasonMonths], ['月幅のある記述', page.fuzzyMonths || []]]) {
+        const cells = panel.locator(`[title$=" (${label})"]`);
+        const painted = await cells.evaluateAll((nodes) => nodes.map((node) => Number.parseInt(node.title, 10)));
+        if (painted.length !== 3 * months.length || months.some((month) => painted.filter((value) => value === month).length !== 3)) {
+          problems.push(`${label}の着色が本文と不一致（${painted.join(', ')}）`);
+        }
+      }
+      if (page.ecologyText) {
+        const ecology = await tab.locator('#ecology').innerText();
+        if (!page.ecologyText.test(ecology) || page.seasonText.test(ecology)) problems.push('越冬態と出現時期の欄が不一致');
       }
     } catch (error) {
       problems.push(`年をまたぐ発生時期を確認できない: ${error.message.split('\n')[0]}`);

@@ -6,6 +6,7 @@ const SEASON_TYPE = /出現|発生時期|羽化時期/;
 const MONTH = /[0-9０-９]{1,2}\s*月/;
 const SEASON = /(?:早|晩|初)?[春夏秋冬](?:季|期|先|頃|の|に|から|まで|[、。]|$)|周年|通年|年中/;
 const ADULT_EVENT = /出現|発生|羽化|あらわれ|現れ|見られ|確認され|得られ|採集され|観察され/;
+const OVERSEAS = /(?:外国|国外|海外|ヨーロッパ|欧州|台湾|中国(?!地方)|韓国|朝鮮半島|ロシア|北米|オーストラリア)(?:では|での|において|の記録|で[、，,])/;
 const IMMATURE_OR_CAPTIVE = /幼虫|幼生|幼体|若虫|幼若|卵|蛹|飼育|室内|実験|加温|低温処理|温室/;
 const ECOLOGY = /越冬|越年|配偶|交尾|産卵|羽化後|飛翔|昼飛|夜行|活動|摂食|後食|食害|食性|食葉|広食|加害|大発生|多発生|越夏|休眠|割り出|材から|寄主|食草|訪花|集ま|棲息|生息|分布|普通種|普通に産|スウィーピング|灯火|飛来/;
 const INDIVIDUAL_RECORD = /\d{4}年\s*\d{1,2}月|[0-9０-９一二三]\s*(?:♂|♀|頭|個体|例のみ)|(?:♂|♀)\s*[0-9０-９一二三]/;
@@ -28,9 +29,33 @@ const hasSeason = (text) => hasCalendarMonth(text) || SEASON.test(text);
 const ADULT_SEASON_LABEL = /成虫(?:の)?(?:活動|発生|出現|羽化)(?:時期|期)/;
 const OCR_RANGE = /[0-9０-９]\s*[一ー]\s*[0-9０-９]\s*月/;
 
+// 「成虫で越冬するので翌春にも得られる」には、越冬態と観察時期の二つの記録がある。
+function splitOverwinteringObservation(sentence) {
+  if (OVERSEAS.test(sentence) || IMMATURE_OR_CAPTIVE.test(sentence) || INDIVIDUAL_RECORD.test(sentence)) return null;
+  const match = /^(.*?)(?:成虫(?:で|のまま)?(越冬|越年)|成虫で越)(?:(?:する(?:ので|ため)|して|し)[、，,]?|[、，,])\s*(.+)$/.exec(sentence);
+  if (!match) return null;
+  const [, before, habit, after] = match;
+  if (!isAdultTiming(after)) return null;
+  const records = [];
+  if (before) {
+    // 前節の時期と場所を保ち、独立した文として読める場合だけ分ける。
+    const first = before.replace(/[、，,]$/, '').replace(/るが$/, 'る')
+      .replace(/(出現|発生|羽化)して?$/, '$1する').replace(/(現れ|あらわれ|得られ|見られ)て?$/, '$1る');
+    if (!isAdultTiming(first)) return null;
+    records.push(first + '。');
+  }
+  records.push('成虫で' + (habit || '越冬') + 'する。', after);
+  return records;
+}
+
 function splitAdultTimingClause(sentence) {
   if (!hasSeason(sentence)) return [sentence];
   if (hasContinuousEmergenceRange(sentence)) return [sentence];
+  // 羽化は成虫期、冬を過ごす幼虫・蛹は生態情報。国内の無条件な記述だけを分ける。
+  const eclosion = /^((?:通常は)?(?:幼虫|蛹)で越冬)し[、，,]\s*((?:翌(?:年の?)?)?(?:早春|春|\d{1,2}月(?:頃)?)に羽化する[。]?)$/.exec(sentence);
+  if (eclosion) return [eclosion[1] + 'する。', eclosion[2]];
+  const overwintering = splitOverwinteringObservation(sentence);
+  if (overwintering) return overwintering;
   // つなぎを終止形に戻し、同じ文の後食・訪花などを生態欄へ残す。
   const match = /^(.*?)(出現して?|発生して?|羽化(?:脱出)?して?|あらわれて?|現れて?|見られて?|確認されて?|得られて?|観察されて?|採集されて?)[、,，]\s*(.+)$/.exec(sentence);
   if (!match) return [sentence];
@@ -47,8 +72,10 @@ function splitAdultTimingClause(sentence) {
 function isAdultTiming(sentence) {
   const text = sentence.replace(/[。！？]$/, '');
   // 飼育羽化、幼生の季節、単発の採集を野外での一般的な成虫期と混同しない。
-  if (IMMATURE_OR_CAPTIVE.test(text) || INDIVIDUAL_RECORD.test(text) || OCR_RANGE.test(text)
-    || ECOLOGY.test(text.replace(/越冬成虫/g, '成虫').replace(ADULT_SEASON_LABEL, ''))) return false;
+  if (IMMATURE_OR_CAPTIVE.test(text) || INDIVIDUAL_RECORD.test(text) || OCR_RANGE.test(text)) return false;
+  const event = text.replace(/越冬(?:した|後の)?(?:成虫|個体)/g, '個体').replace(ADULT_SEASON_LABEL, '');
+  const timing = hasContinuousEmergenceRange(text) ? event.replace(/(?:成虫で)?越冬(?:して|し)/g, '') : event;
+  if (ECOLOGY.test(timing)) return false;
   return hasSeason(text) && (ADULT_EVENT.test(text) || ADULT_SEASON_LABEL.test(text));
 }
 
@@ -63,7 +90,7 @@ export function splitEcologyOccurrence(value) {
 }
 
 function hasEcologyInsteadOfTiming(sentence) {
-  return /幼虫|卵|蛹|配偶|産卵|後食|摂食|訪花|昼飛|飛翔|越冬する|越年する/.test(sentence)
+  return (IMMATURE_OR_CAPTIVE.test(sentence) || /配偶|産卵|後食|摂食|訪花|昼飛|飛翔|越冬する|越年する/.test(sentence))
     && !isAdultTiming(sentence)
     && !/(?:越冬成虫|成虫越冬).*(?:出現|見られ)|月[（(](?:新|越冬)成虫/.test(sentence);
 }
@@ -161,7 +188,7 @@ export function buildInsectDetailNotes(insect) {
   }
 
   if (!period.size && showLegacySeason) {
-    const legacyText = [insect.notes, insect.type === 'butterfly' ? insect.geographicalRemarks : '']
+    const legacyText = [insect.notes || insect.remarks, insect.type === 'butterfly' ? insect.geographicalRemarks : '']
       .map(cleanText).filter(Boolean).join('\n');
     const seasonalSentences = splitSentences(legacyText).filter(isAdultTiming);
     if (seasonalSentences.length) {
@@ -196,18 +223,34 @@ export function buildInsectDetailNotes(insect) {
   };
 }
 
+// 軽量一覧には出典や全文を複製せず、詳細と同じ分類を済ませた出現記録だけを渡す。
+export function getInsectSeasonText(insect) {
+  if (insect?._detail === false && !insect.generalNotes?.length) return cleanText(insect.emergenceTime);
+  const { seasonRecords } = buildInsectDetailNotes(insect);
+  return seasonRecords.map(({ content }) => content).join('\n');
+}
+
+export function getInsectSeasonMonths(insect) {
+  const { months, fuzzyMonths } = parseInsectDetailSeason([getInsectSeasonText(insect)]);
+  return [...new Set([...months, ...fuzzyMonths])].sort((a, b) => a - b);
+}
+
 export function parseInsectDetailSeason(seasonTexts) {
   // 表示文の国外・飼育・個別採集記録は残し、野外の国内成虫期の図には加えない。
-  const overseas = /(?:外国|国外|海外|ヨーロッパ|欧州|台湾|中国|韓国|朝鮮半島|ロシア|北米|オーストラリア)(?:では|での|において|の記録)/;
   const stages = /[、,，;；]\s*(?=(?:(?:成虫|幼虫|蛹|卵)(?:は|が|では)|(?:飼育下|室内)で))/;
-  const records = seasonTexts.flatMap((text) => splitSentences(text).flatMap((sentence) => sentence.split(stages)).flatMap((sentence) => {
-    const overseasAt = sentence.search(overseas);
+  const records = seasonTexts.flatMap(splitSentences).flatMap((sentence) => {
+    const overseasAt = sentence.search(OVERSEAS);
     const domestic = overseasAt < 0 ? sentence : sentence.slice(0, overseasAt);
-    const plotText = domestic.replace(/[。、，]$/, '').replace(DETAILED_RANGE, '$1$2〜$3');
-    if (!hasSeason(plotText) || IMMATURE_OR_CAPTIVE.test(plotText) || INDIVIDUAL_RECORD.test(plotText)
-      || /偶産(?:種)?(?:と考え|と思われ|の記録)/.test(plotText)) return [];
-    return [parseEmergenceTime(plotText)];
-  }));
+    // 海外・飼育・単発採集の条件が途中の「、成虫は」で落ちないようにする。
+    return domestic.split(stages).flatMap((clause, index, clauses) => {
+      if (index && /飼育|室内|加温|温室/.test(clauses[index - 1])) return [];
+      const plotText = clause.replace(/[。、，]$/, '').replace(DETAILED_RANGE, '$1$2〜$3')
+        .replace(/^(\d{1,2}\s*[〜～~–—−-]\s*\d{1,2})$/, '$1月');
+      if (!hasSeason(plotText) || IMMATURE_OR_CAPTIVE.test(plotText) || INDIVIDUAL_RECORD.test(domestic)
+        || /偶産(?:種)?(?:と考え|と思われ|の記録)/.test(domestic)) return [];
+      return [parseEmergenceTime(plotText)];
+    });
+  });
   const collect = (key) => [...new Set(records.flatMap((record) => record[key]))];
   const months = collect('months');
   const periods = collect('periods');
