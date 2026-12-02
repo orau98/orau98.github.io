@@ -81,21 +81,23 @@ export const getHostPlantNoteCleanup = (note = '') => {
 // sentence in public records so adjacent evidence and source pages survive.
 const publishedWording = new Map([
   ['本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用', ''],
-  ['Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き', ''],
   ['YListのAcacia mollissima auct. non Willd.（モリシマアカシア）として正規化したが、原著の著者名表記とは不整合があるため原綴りを保存',
     'YListでの表記は Acacia mollissima auct. non Willd.（モリシマアカシア）で、原著とは学名の綴りと著者名が異なる'],
 ]);
 
-const publicNoteSegment = (segment) => {
+const publicNoteSegment = (segment, plantName) => {
   if (/^(?:寄主植物・出現時期・生態情報は)?(?:『[^』]+』\s*[(（]\d{4}[)）]の)?原典ページを(?:再)?監査済み$/.test(segment)) return '';
+  if (segment === 'Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き') {
+    return plantName === 'チャノキ' ? '原著の備考欄に、日本でのチャノキの寄主記録がある' : '';
+  }
   return publishedWording.get(segment) ?? segment;
 };
 
-export const getPublicHostPlantNoteSegments = (note = '') =>
-  getHostPlantNoteCleanup(note).keptSegments.map(publicNoteSegment).filter(Boolean);
+export const getPublicHostPlantNoteSegments = (note = '', plantName) =>
+  getHostPlantNoteCleanup(note).keptSegments.map(segment => publicNoteSegment(segment, plantName)).filter(Boolean);
 
-export const getPublicHostPlantNote = (note = '') =>
-  getPublicHostPlantNoteSegments(note).join(' / ');
+export const getPublicHostPlantNote = (note = '', plantName) =>
+  getPublicHostPlantNoteSegments(note, plantName).join(' / ');
 
 export const getPublicHostPlantSectionNote = (note = '') =>
   getPublicHostPlantNoteSegments(note)
@@ -114,8 +116,8 @@ const describesRearingOutcome = (segment) =>
 
 // 出現時期の重複は省き、飼育の成否や同定の根拠は食草欄に残す。
 export const getPublicHostPlantEvidenceNotes = (records = []) =>
-  [...new Set(records.flatMap(({ notes }) =>
-    getPublicHostPlantNoteSegments(notes).filter((segment) =>
+  [...new Set(records.flatMap(({ notes, name }) =>
+    getPublicHostPlantNoteSegments(notes, name).filter((segment) =>
       !isLifecycleNote(segment) || mentionsPlantPart(segment) || describesRearingOutcome(segment),
     ),
   ))];

@@ -123,6 +123,10 @@ test('編集作業の文だけを除き、異名、文献の適用範囲、飼�
     assert.deepEqual(getPublicHostPlantEvidenceNotes([{ notes }]), ['基亜種の記録に基づく', '飼育で1頭が羽化']);
   }
   assert.equal(getPublicHostPlantNote('該当頁 471 / 野外で摂食を確認'), '該当頁 471 / 野外で摂食を確認');
+  const teaNote = 'Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き';
+  assert.deepEqual(getPublicHostPlantEvidenceNotes([{ name: 'アラカシ', notes: teaNote }]), []);
+  assert.deepEqual(getPublicHostPlantEvidenceNotes([{ name: 'チャノキ', notes: teaNote }]),
+    ['原著の備考欄に、日本でのチャノキの寄主記録がある']);
 });
 
 test('文献の判読や学名に不確かさがある記録には、その根拠を表示する', () => {
