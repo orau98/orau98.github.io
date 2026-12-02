@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { taxonQuery, matchTaxon, hostMapOptions, observationsLink, tileUrl } from '../src/utils/inaturalist.js';
+import { taxonQuery, matchTaxon, resolveTaxon, hostMapOptions, plantMapSubject, observationsLink, tileUrl } from '../src/utils/inaturalist.js';
 
 test('insect authorities and subgenera are removed while subspecies and uncertain identifications stay distinct', () => {
   const query = scientificName => taxonQuery({ kind: 'insect', scientificName });
@@ -46,6 +46,48 @@ test('host comparison uses the host record, distinguishing flower visitors, subs
   ] }, [], { 'トウガラシ': { scientificName: 'Capsicum annuum' } });
   assert.deepEqual(options, [{ key: 'トウガラシ', label: 'トウガラシ', kind: 'plant', scientificName: 'Capsicum annuum' }]);
   assert.deepEqual(hostMapOptions({ hostPlantsDetailed: [{ name: 'アザミ', isFlowerVisit: true }], hostPlants: ['アザミ'] }, [], {}), []);
+});
+
+test('family and order hosts use the same catalogue rank on insect and plant maps', () => {
+  const details = {
+    ミカン科: { family: 'ミカン科', scientificName: '' },
+    カラタチ: { familyName: 'ミカン科', familyLatin: 'Rutaceae', order: 'ムクロジ目', orderLatin: 'SAPINDALES', scientificName: 'Citrus trifoliata' },
+  };
+  const [host] = hostMapOptions({ hostPlants: ['ミカン科'] }, [], details);
+  assert.deepEqual(host, plantMapSubject('ミカン科', details));
+  const q = taxonQuery(host);
+  assert.deepEqual(q, { name: 'Rutaceae', rank: 'family' });
+  assert.deepEqual(taxonQuery(plantMapSubject('ムクロジ目', details)), { name: 'Sapindales', rank: 'order' });
+  const family = { id: 50623, name: 'Rutaceae', rank: 'family', ancestor_ids: [47126], is_active: true };
+  assert.equal(matchTaxon([{ ...family, rank: 'species' }, family], q, 'plant'), family);
+  assert.ok(observationsLink(family.id).includes('taxon_id=50623&place_id=6737'));
+});
+
+test('genus names and higher taxa without a unique catalogue mapping require exact rank-specific matches', () => {
+  const query = (label, details = {}) => taxonQuery(plantMapSubject(label, details));
+  assert.deepEqual(query('Citrus属'), { name: 'Citrus', rank: 'genus' });
+  const q = query('ミカン属');
+  assert.deepEqual(q, { name: 'ミカン属', rank: 'genus', vernacular: true });
+  const genus = { id: 54297, name: 'Citrus', rank: 'genus', matched_term: 'ミカン属', ancestor_ids: [47126], is_active: true };
+  assert.equal(matchTaxon([genus], q, 'plant'), genus);
+  assert.equal(matchTaxon([{ ...genus, rank: 'species' }], q, 'plant'), null);
+  assert.equal(matchTaxon([{ ...genus, matched_term: 'ワンピ属' }], q, 'plant'), null);
+  assert.deepEqual(query('ユリ科', { a: { family: 'ユリ科', familyLatin: 'Liliaceae' }, b: { family: 'ユリ科', familyLatin: 'Asparagaceae' } }),
+    { name: 'ユリ科', rank: 'family', vernacular: true });
+  for (const label of ['ミカン科の一種', 'ミカン亜科', 'ミカン属およびリンゴ属']) assert.equal(query(label), null);
+});
+
+test('Japanese genus lookup searches the stem and verifies the full name in the response', async t => {
+  t.mock.method(globalThis, 'fetch', async url => {
+    const params = new URL(url).searchParams;
+    assert.equal(params.get('q'), 'ミカン');
+    assert.equal(params.get('rank'), 'genus');
+    assert.equal(params.get('taxon_id'), '47126');
+    assert.equal(params.get('locale'), 'ja');
+    return Response.json({ total_results: 1, results: [{ name: 'Citrus', preferred_common_name: 'ミカン属', is_active: true, rank: 'genus', ancestor_ids: [47126], id: 54297 }] });
+  });
+  const taxon = await resolveTaxon(taxonQuery(plantMapSubject('ミカン属')), 'plant');
+  assert.equal(taxon.id, 54297);
 });
 
 test('grid, point and Explore links target the same taxon and Japanese mappable observations', () => {

@@ -8,10 +8,50 @@ const JAPAN = '6737';
 export const mapColors = { insect: '#c04a08', plant: '#006f79' };
 const ancestors = { insect: 47158, plant: 47126 };
 const rankWords = { subsp: 'subspecies', ssp: 'subspecies', var: 'variety', f: 'form' };
+const plantRanks = { 科: 'family', 属: 'genus', 目: 'order' };
+const plantRankNames = new WeakMap();
+
+// Family and order records often have no Latin name of their own. Their
+// member species carry the Japanese/Latin pairing in the same catalogue.
+function catalogueRankNames(details) {
+  if (plantRankNames.has(details)) return plantRankNames.get(details);
+  const names = new Map();
+  const add = (label, latin) => {
+    if (!label || !/^[a-z]+$/i.test(latin || '')) return;
+    const name = latin[0].toUpperCase() + latin.slice(1).toLowerCase();
+    names.set(label, names.has(label) && names.get(label) !== name ? '' : name);
+  };
+  for (const row of Object.values(details)) {
+    add(row?.familyName || row?.family, row?.familyLatin);
+    add(row?.order, row?.orderLatin);
+  }
+  plantRankNames.set(details, names);
+  return names;
+}
+
+export function plantMapSubject(label, details, scientificName = '') {
+  const entry = details?.[label];
+  const rank = plantRanks[label.slice(-1)];
+  let name = scientificName || entry?.scientificName || '';
+  if (rank === 'family' || rank === 'order') {
+    name = (details && catalogueRankNames(details).get(label)) || name;
+  } else if (rank === 'genus') {
+    name = entry?.genus || name;
+  }
+  return { key: label, kind: 'plant', label, scientificName: name };
+}
 
 export function taxonQuery({ kind, scientificName, label = '' }) {
   const raw = String(scientificName || '').trim().replace(/\s+/g, ' ');
-  if (kind === 'plant' && /(?:類|属|科|目|の一種|不明)$/.test(label)) return null;
+  if (kind === 'plant' && /(?:類|亜[科属目]|の一種|不明)$/.test(label)) return null;
+  const rank = kind === 'plant' && plantRanks[label.slice(-1)];
+  if (rank) {
+    const stem = label.slice(0, -1);
+    const latin = /^[A-Z][a-z-]+$/.test(stem) ? stem : raw;
+    if (/^[A-Z][a-z-]+$/.test(latin)) return { name: latin, rank };
+    if (/^[ァ-ヶー・]+$/u.test(stem)) return { name: label, rank, vernacular: true };
+    return null;
+  }
   if (!raw && kind === 'plant' && /^[ァ-ヶー・]+$/u.test(label) && isUnambiguousPlantAlias(label)) {
     return { name: label, rank: 'species', vernacular: true };
   }
@@ -40,7 +80,7 @@ const comparableName = (name) => String(name || '').toLowerCase()
 export function matchTaxon(results, query, kind) {
   const expected = comparableName(query.name);
   const nameMatches = taxon => query.vernacular
-    ? taxon.preferred_common_name === query.name
+    ? taxon.preferred_common_name === query.name || (query.rank !== 'species' && taxon.matched_term === query.name)
     : comparableName(taxon.name) === expected || comparableName(taxon.matched_term) === expected;
   const matches = results.filter(taxon => taxon.is_active && Number.isInteger(taxon.id)
     && taxon.ancestor_ids?.includes(ancestors[kind])
@@ -58,7 +98,7 @@ export function hostMapOptions(insect, fallback, plantDetails) {
     if (!isPlantHostRecord(record) || isFlowerVisitRecord(record)) continue;
     const label = resolveHostPlantHomonym(normalizePlantKey(record.name), record.family);
     if (!label || label === '不明' || isNonPlantResourceName(label)) continue;
-    plants.set(label, { kind: 'plant', key: label, label, scientificName: plantDetails[label]?.scientificName || '' });
+    plants.set(label, plantMapSubject(label, plantDetails));
   }
   return [...plants.values()];
 }
@@ -77,7 +117,10 @@ async function json(url, signal) {
 }
 
 export async function resolveTaxon(query, kind, signal) {
-  const params = new URLSearchParams({ q: query.name, taxon_id: ancestors[kind], is_active: 'true', rank: query.rank === 'hybrid' ? 'hybrid,species' : query.rank, per_page: '30' });
+  // iNaturalist tokenizes 属/科/目 separately and can return thousands of
+  // unrelated taxa for that character. Match the complete name after search.
+  const term = query.vernacular && plantRanks[query.name.slice(-1)] === query.rank ? query.name.slice(0, -1) : query.name;
+  const params = new URLSearchParams({ q: term, taxon_id: ancestors[kind], is_active: 'true', rank: query.rank === 'hybrid' ? 'hybrid,species' : query.rank, per_page: '30' });
   if (query.vernacular) params.set('locale', 'ja');
   const data = await json(API + '/taxa?' + params, signal);
   if (data.total_results > data.results.length) return null;

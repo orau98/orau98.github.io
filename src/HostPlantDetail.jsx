@@ -10,6 +10,7 @@ import useSeoMeta from './hooks/useSeoMeta';
 import useNearViewport from './hooks/useNearViewport';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
+import { plantMapSubject } from './utils/inaturalist';
 import ReportIssueLinks from './components/ReportIssueLinks';
 import {
   EN_SITE_NAME,
@@ -2276,16 +2277,14 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         </section>
       )}
 
-      {!isFamily && !isOrder && !isGenus && (
-        <ObservationMapSection
-          key={decodedPlantName}
-          subject={{ key: decodedPlantName, kind: 'plant', label: decodedPlantName, scientificName: plantScientificName }}
-          related={() => hostPlantInsects.map(insect => ({
-            key: insect.id, kind: 'insect', label: insect.name || insect.japaneseName, scientificName: insect.scientificName,
-          }))}
-          isEnglish={isEnglish}
-        />
-      )}
+      <ObservationMapSection
+        key={decodedPlantName}
+        subject={plantMapSubject(decodedPlantName, plantDetails, plantScientificName)}
+        related={() => hostPlantInsects.map(insect => ({
+          key: insect.id, kind: 'insect', label: insect.name || insect.japaneseName, scientificName: insect.scientificName,
+        }))}
+        isEnglish={isEnglish}
+      />
 
       {/* 食草・訪花ネットワーク（植物中心） */}
       <section id="plant-network" className="mb-12 md:mb-16 lg:mb-20 scroll-mt-24">

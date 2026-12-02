@@ -479,7 +479,8 @@ async function checkObservationMaps(browser, origin) {
         requests.push(url);
         if (url.pathname === '/v1/taxa') {
           const name = url.searchParams.get('q');
-          const known = records.find(r => r.name === name);
+          const known = name === 'Rutaceae' && url.searchParams.get('rank') === 'family'
+            ? { name, id: 50623, ancestor_ids: [47126] } : records.find(r => r.name === name);
           const taxon = known || { name, id: fallbackTaxon, ancestor_ids: [Number(url.searchParams.get('taxon_id'))] };
           const result = { ...taxon, preferred_common_name: name, is_active: true, rank: url.searchParams.get('rank') };
           return route.fulfill({ headers, json: { total_results: 1, results: [result] } });
@@ -526,6 +527,20 @@ async function checkObservationMaps(browser, origin) {
         throw new Error('観察タイル・件数・元記録の日本フィルターが一致しない');
       }
       console.log('[smoke-browser] ok 日本の観察記録の重ね合わせ ' + decodeURI(scenario.path));
+      // The same family must load from a host picker and as the plant page's main taxon.
+      const insectPage = scenario.second === 'サンショウ';
+      await tab.goto(origin + (insectPage ? '/moth/' + E('ヒラドチビナミシャク') : '/plant/' + E('ミカン科')) + '/');
+      await section.scrollIntoViewIfNeeded();
+      if (insectPage) {
+        await section.getByRole('button', { name: /^食草を変更/ }).click();
+        await dialog.getByRole('button', { name: 'ミカン科', exact: true }).click();
+      }
+      const familyLink = section.getByRole('link', { name: 'ミカン科の国内記録をiNaturalistで見る' });
+      await familyLink.waitFor();
+      if (new URL(await familyLink.getAttribute('href')).searchParams.get('taxon_id') !== '50623') {
+        throw new Error('ミカン科の記録リンクが科の分類群を参照していない');
+      }
+      await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=50623"]').first().waitFor();
     } finally {
       await context.close();
     }
