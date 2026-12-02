@@ -39,7 +39,7 @@ async function readLayout(tab, container, profile, english) {
     await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   });
   assert.equal(await tab.locator('h1:visible').count(), 1, 'visible species headings');
-  const header = tab.locator('header:visible');
+  const header = tab.getByRole('banner');
   assert.equal(await header.count(), 1, 'visible site headers');
   assert.match(await header.innerText(), english ? /Host Plants/i : /昆虫植物図鑑/, 'site brand');
   assert.equal(await tab.getByRole('heading', {
@@ -136,7 +136,7 @@ async function verifyPage(browser, origin, profile, english, viewport) {
           function observe() {
             const visible = selector => [...document.querySelectorAll(selector)].filter(el =>
               el.checkVisibility({ visibilityProperty: true, opacityProperty: true }) && el.getClientRects().length).length;
-            const headings = visible('h1'), headers = visible('header');
+            const headings = visible('h1'), headers = visible('header:not(main header)');
             const cards = visible(type === 'moth' ? '#host-plants h2' : '#plant-profile h2');
             const photos = visible('#plant-photos img');
             if ((headings !== 1 || headers !== 1 || cards !== 1 || (image && !photos)) && !window.profileFrameErrors.length) {
@@ -178,11 +178,20 @@ try {
   const server = await startServer();
   try {
     const origin = 'http://127.0.0.1:' + server.address().port;
+    const failures = [];
     for (const profile of profiles) {
       for (const english of [false, true]) {
-        for (const viewport of viewports) await verifyPage(browser, origin, profile, english, viewport);
+        for (const viewport of viewports) {
+          try {
+            await verifyPage(browser, origin, profile, english, viewport);
+          } catch (error) {
+            console.error(error.message);
+            failures.push(error);
+          }
+        }
       }
     }
+    if (failures.length) throw new AggregateError(failures, 'Profile rendering failed in ' + failures.length + ' configurations');
   } finally {
     server.close();
   }
