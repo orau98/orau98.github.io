@@ -1366,10 +1366,18 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     if (!selectedNodeId || !isCompactPanel || nodeListOpen || isPinDraggingRef.current) return;
     const frame = requestAnimationFrame(() => {
       const panel = selectionPanelRef.current;
+      const canvas = containerRef.current;
+      if (!panel || !canvas) return;
       const viewport = window.visualViewport;
-      const bottom = viewport ? viewport.offsetTop + viewport.height : window.innerHeight;
-      if (panel && panel.getBoundingClientRect().bottom > bottom) {
-        panel.scrollIntoView({ block: 'nearest', behavior: prefersReducedMotion ? 'instant' : 'smooth' });
+      const top = viewport?.offsetTop ?? 0;
+      const height = viewport?.height ?? window.innerHeight;
+      const graphTop = canvas.getBoundingClientRect().top;
+      const panelBottom = panel.getBoundingClientRect().bottom;
+      const behavior = prefersReducedMotion ? 'instant' : 'smooth';
+      if (graphTop < top && panelBottom - graphTop <= height) {
+        canvas.scrollIntoView({ block: 'start', behavior });
+      } else if (panelBottom > top + height) {
+        panel.scrollIntoView({ block: 'nearest', behavior });
       }
     });
     return () => cancelAnimationFrame(frame);
@@ -1544,7 +1552,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   const drawNode = useCallback((node, ctx, globalScale, focused = false) => {
     ctx.save();
     ctx.globalAlpha = 1;
-    const drawLabel = (x, y, label, { dim = false, below = false, gap = 4, emphasis = false } = {}) => {
+    const drawLabel = (x, y, label, { dim = false, below = false, gap = 4, sideGap = gap, emphasis = false } = {}) => {
       // ズームアウト時はラベル文字も少し縮めて重なりを抑える（画面上で最小約9.5px）
       const fontScale = Math.max(0.78, Math.min(1, globalScale));
       const fontSize = ((emphasis ? 13 : 12) * fontScale) / globalScale;
@@ -1558,8 +1566,8 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
       const candidates = [
         { left: x - labelWidth / 2, top: below ? y + gap : y - gap - labelHeight },
         { left: x - labelWidth / 2, top: below ? y - gap - labelHeight : y + gap },
-        { left: x + gap, top: y - labelHeight / 2 },
-        { left: x - gap - labelWidth, top: y - labelHeight / 2 },
+        { left: x + sideGap, top: y - labelHeight / 2 },
+        { left: x - sideGap - labelWidth, top: y - labelHeight / 2 },
       ].map(({ left, top }) => ({
         left, top,
         box: { left: left * globalScale, right: (left + labelWidth) * globalScale, top: top * globalScale, bottom: (top + labelHeight) * globalScale },
@@ -1662,7 +1670,8 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     const frame = focused ? focusedNetworkFrame(img?.naturalWidth, img?.naturalHeight, globalScale, graphSize.width, graphSize.height) : null;
     const markerRadius = frame && !img ? frame.width / 2 : radius;
 
-    if (!focused) {    ctx.save();
+    if (!focused) {
+      ctx.save();
       // 主役に直接つながらない種（tier 2）の光の輪は控えめにして、食草などを埋もれさせない
       ctx.globalAlpha = alpha * (node.tier === 2 ? 0.16 : 0.35);
       ctx.fillStyle = colors[node.type] || '#94a3b8';
@@ -1739,6 +1748,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
         // 中心（原点付近）から遠い側にラベルを出すことで、リンクや内側ノードとの重なりを減らす
         below: (node.y ?? 0) >= 0,
         gap: (frame ? frame.height / 2 : radius * (isCurrent ? 1.45 : 1.15)) + 4 / globalScale,
+        sideGap: frame ? frame.width / 2 + 4 / globalScale : undefined,
         emphasis: isCurrent || focused
       });
     }
