@@ -10,8 +10,8 @@ const EMPTY_EXTS = {};
 // 正規化エントリ（3,000件規模）も画面ごとに再構築していた。
 // ロード済みキャッシュがあれば同期初期化し、再マウント直後の初回レンダーから確定値を返す。
 // 返すSet/object/配列はサービス・消費側全体で共有する読み取り専用の参照。
-export default function useInsectImageIndex() {
-  const [index, setIndex] = useState(getCachedInsectImageIndexes);
+export default function useInsectImageIndex(initialIndex) {
+  const [index, setIndex] = useState(() => initialIndex || getCachedInsectImageIndexes());
 
   useEffect(() => {
     let cancelled = false;

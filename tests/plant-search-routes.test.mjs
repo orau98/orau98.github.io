@@ -6,6 +6,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
+import { INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const write = (root, file, content) => {
@@ -22,16 +23,27 @@ const indexHtml = `<!doctype html><html lang="ja"><head>
 <script type="module" src="/assets/index-fixture.js"></script><link rel="stylesheet" href="/assets/index-fixture.css">
 </head><body><div id="root"></div></body></html>`;
 
+function writePlantRenderFixture(root) {
+  const data = 'dist/assets/data-lite/';
+  write(root, 'dist/assets/index-fixture.css', '*{box-sizing:border-box}');
+  write(root, 'dist/plant_image_filenames.txt', '');
+  writeJson(root, data + 'flower-visit-plants.json', {});
+  writeJson(root, data + 'image-index.json', { names: [], exts: {} });
+  writeJson(root, data + 'ylist-lite.json', { plants: {}, familiesMap: {}, ordersMap: {}, aliasToCanonical: {} });
+  for (const { collectionKey } of INSECT_SECTION_CONFIGS) writeJson(root, data + collectionKey + '.json', []);
+}
+
 test('一覧の別名は既存のindexableな正規ページへ入り、薄い植物の直接URLも404にならない', (t) => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'plant-route-regression-'));
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   write(fixture, 'dist/index.html', indexHtml);
+  writePlantRenderFixture(fixture);
   writeJson(fixture, 'dist/assets/data-lite/hostplants.json', {
     統合名: ['蛾A', '蛾B'], 記録1種: ['蛾A'],
   });
   writeJson(fixture, 'dist/assets/data-lite/plant-details.json', {
-    統合名: { aliases: ['元表記', '統合名'] },
-    短いプロフィール: { profile: { habit: '多年草' } },
+    統合名: { name: '統合名', aliases: ['元表記', '統合名'] },
+    短いプロフィール: { name: '短いプロフィール', profile: { habit: '多年草' } },
   });
   for (const locale of ['', 'en/']) {
     const canonical = `https://orau98.github.io/${locale}plant/${encodeURIComponent('元表記')}/`;
@@ -51,6 +63,15 @@ test('一覧の別名は既存のindexableな正規ページへ入り、薄い�
   }
   const aliasBefore = read(fixture, 'dist/plant/統合名/index.html');
   for (const locale of ['', 'en/']) {
+    const canonical = read(fixture, `dist/${locale}plant/元表記/index.html`);
+    const body = canonical.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)[1];
+    const fallback = body.match(/<noscript\b[^>]*>([\s\S]*?)<\/noscript>/i);
+    assert.ok(fallback && fallback[1].includes('昆虫2種の利用記録'), '出典用の本文はJavaScriptがなくても読める');
+    const visible = body.replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, '');
+    assert.match(visible, /id="root"[^>]*data-static-profile="plant"/);
+    assert.match(visible, /\sdata-profile-header\b/);
+    assert.match(visible, /<main\b(?=[^>]*\bid="main-content")(?=[^>]*\sdata-profile-body\b)[^>]*>[\s\S]*?\sdata-route-page\b[\s\S]*?<h1\b/);
+    assert.doesNotMatch(visible, /class="[^"]*\bprofile-opening\b/);
     const alias = read(fixture, `dist/${locale}plant/統合名/index.html`);
     assert.ok(alias.includes(`rel="canonical" href="https://orau98.github.io/${locale}plant/${encodeURIComponent('元表記')}/"`));
     assert.match(alias, /name="robots" content="index, follow/);
@@ -75,6 +96,8 @@ test('本文のあるべき植物が欠落した場合はnoindexへ落とさず�
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'plant-route-guard-'));
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   write(fixture, 'dist/index.html', indexHtml);
+  writePlantRenderFixture(fixture);
+  writeJson(fixture, 'dist/assets/data-lite/plant-details.json', {});
   writeJson(fixture, 'dist/assets/data-lite/hostplants.json', { 未生成: ['蛾A', '蛾B'] });
   const run = spawnSync(process.execPath, [path.join(ROOT, 'scripts/postbuild-cleanup.mjs')], { cwd: fixture, encoding: 'utf8' });
   assert.equal(run.status, 1);

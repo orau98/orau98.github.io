@@ -99,7 +99,15 @@ prefetchDetailRoute();
 // 「サーバーが静的ファイルではなくSPAシェルを返している」と判断する
 const STATIC_DOC_NAV_LOOP_WINDOW_MS = 10000;
 
-function App() {
+function App({ onProfileHydrated } = {}) {
+  const [hydratingProfile, setHydratingProfile] = useState(Boolean(onProfileHydrated));
+  useEffect(() => {
+    if (onProfileHydrated) {
+      onProfileHydrated();
+      setHydratingProfile(false);
+    }
+  }, [onProfileHydrated]);
+
   const location = useLocation();
   const navigationType = useNavigationType();
   const locale = getLocaleFromPath(location.pathname);
@@ -736,6 +744,8 @@ function App() {
   const isDetailRoute = routeConfigs.some(
     ({ path, fallback }) => fallback && matchPath({ path, end: true }, location.pathname),
   );
+  const openingProfile = getPrerenderedSnapshotFor(location.pathname);
+  const keepOpeningHeader = openingProfile && (hydratingProfile || showRouteLoading);
   // 最初に開いたページの静的HTMLの本文の写しは、別のページへ移ったら片付ける
   // （そのページの画面を描いたときは hooks/useReleasePrerenderedSnapshot が片付ける）
   useEffect(() => {
@@ -769,30 +779,38 @@ function App() {
   }
   
   return (
-    <div className={theme === 'dark' ? 'dark' : ''}>
+    <div className={!hydratingProfile && theme === 'dark' ? 'dark' : ''}>
       {/* グローバルローディングバー */}
-      <LoadingBar isLoading={loading || (!routeDataReady && !visibleLoadError)} progress={routeDataReady ? 100 : Math.min(loadProgress, 90)} />
-      <a
-        href={skipToMainHref}
-        onClick={handleSkipToMainContent}
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-white focus:text-slate-900 focus:shadow-lg"
-      >
-        {isEnglish ? 'Skip to main content' : '本文へスキップ'}
-      </a>
-      <Header
-        locale={locale}
-        theme={theme}
-        setTheme={setTheme}
-        moths={moths}
-        butterflies={butterflies}
-        beetles={beetles}
-        longhornbeetles={longhornbeetles}
-        barkbeetles={barkbeetles}
-        leafbeetles={leafbeetles}
-        aphids={aphids}
-        hostPlants={hostPlants}
-        plantDetails={plantDetails}
-      />
+      {!hydratingProfile && (
+        <>
+          <LoadingBar isLoading={loading || (!routeDataReady && !visibleLoadError)} progress={routeDataReady ? 100 : Math.min(loadProgress, 90)} />
+          <a
+            href={skipToMainHref}
+            onClick={handleSkipToMainContent}
+            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-white focus:text-slate-900 focus:shadow-lg"
+          >
+            {isEnglish ? 'Skip to main content' : '本文へスキップ'}
+          </a>
+        </>
+      )}
+      {keepOpeningHeader ? (
+        <div data-profile-header="" dangerouslySetInnerHTML={openingProfile.header} />
+      ) : (
+        <Header
+          locale={locale}
+          theme={theme}
+          setTheme={setTheme}
+          moths={moths}
+          butterflies={butterflies}
+          beetles={beetles}
+          longhornbeetles={longhornbeetles}
+          barkbeetles={barkbeetles}
+          leafbeetles={leafbeetles}
+          aphids={aphids}
+          hostPlants={hostPlants}
+          plantDetails={plantDetails}
+        />
+      )}
 
       {visibleLoadError && (
         <div className="px-4 sm:px-6 lg:px-8 mt-4">
@@ -830,7 +848,7 @@ function App() {
         </div>
       )}
 
-      <main id="main-content" role="main" tabIndex={-1}>
+      <main id="main-content" data-profile-body={openingProfile ? '' : undefined} role="main" tabIndex={-1}>
         {showRouteLoading ? (
           // 個別ページは、最初に開いたページなら静的HTMLの本文をそのまま出し続ける。
           // データの読み込みに失敗したときも、本文があれば消さずに残す
@@ -852,17 +870,21 @@ function App() {
             ページの画面（data-route-page）が前に入った瞬間に CSS で隠し（index.css）、描画の後に片付ける */}
         <PrerenderedSnapshot />
       </main>
-        <FloatingActionButton />
-      {/* 404（キャッチオール）では広告を出さない: 低価値ページへの広告はポリシー上も体験上も避ける */}
-      {!isCatchAllRoute && (
-        <ManualAdSlot
-          placement="footer"
-          locale={locale}
-          className="mx-auto mt-10 w-[min(100%-1rem,64rem)] sm:mt-12"
-          minHeight="min-h-[96px]"
-        />
+      {!hydratingProfile && (
+        <>
+          <FloatingActionButton />
+          {/* 404ページには広告を掲載しない */}
+          {!isCatchAllRoute && (
+            <ManualAdSlot
+              placement="footer"
+              locale={locale}
+              className="mx-auto mt-10 w-[min(100%-1rem,64rem)] sm:mt-12"
+              minHeight="min-h-[96px]"
+            />
+          )}
+          <Footer locale={locale} />
+        </>
       )}
-      <Footer locale={locale} />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import ThemeToggle from './ThemeToggle';
-import { slugifyInsectName, decodeSlug } from '../utils/insectSlug';
+import { findInsectByRouteName, decodeSlug } from '../utils/insectSlug';
 import {
   isEnglishLocale,
   localizePath,
@@ -41,10 +41,9 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
   const findBySlugOrId = (list = [], slugOrId) => {
     if (!slugOrId) return null;
     const decoded = decodeSlug(slugOrId);
-    const normalizedSlug = slugifyInsectName(decoded);
     return (
-      list.find((m) => slugifyInsectName(m.name) === normalizedSlug) ||
-      list.find((m) => m.id === decoded || m.id === slugOrId)
+      list.find((m) => m.id === decoded || m.id === slugOrId) ||
+      findInsectByRouteName(list, decoded)
     );
   };
 

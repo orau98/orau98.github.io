@@ -1,11 +1,3 @@
-// 個別ページ（昆虫・植物）の静的HTMLには、JavaScript 実行前の表示用に本文（見出し＋main）が入っている。
-// 以前はアプリの起動時にこの本文を消し、データがそろうまでスケルトン（骨組み）を出していたため、
-// 遅い回線では一度見えた本文が数秒間消えていた。起動時に本文の写しを取っておき、
-// そのページの画面が描けるまでは写しを表示し続ける（components/PrerenderedSnapshot）。
-//
-// 現行の個別ページは通常画面のCSSで本文を表示する。キャッシュに残った旧HTMLでは
-// 全体に効く meta-styles.css が残っている場合があるため、画面を切り替える時に外す。
-
 const STATIC_STYLESHEET_SELECTOR = 'link[rel="stylesheet"][href*="meta-styles.css"]';
 
 // 写しを使ってよいかの判定用にパスをそろえる（%エンコード・末尾スラッシュの違いは同じページ）
@@ -23,13 +15,6 @@ export const normalizeSnapshotPath = (pathname = '') => {
 export const stripPrerenderedAds = (html = '') => String(html || '')
   .replace(/<aside\b[^>]*\bclass="[^"]*\bmanual-ad-slot\b[^"]*"[^>]*>[\s\S]*?<\/aside>/gi, '');
 
-// アプリ側に main があるので、写しでは main を div にしてランドマークの重複を避ける。
-export const toSnapshotHtml = (html = '') => stripPrerenderedAds(html)
-  .replace(/<script\b[\s\S]*?<\/script>/gi, '')
-  .replace(/<main\b/gi, '<div')
-  .replace(/<\/main>/gi, '</div>')
-  .trim();
-
 let snapshot = null;
 const listeners = new Set();
 
@@ -43,24 +28,26 @@ export const removeStaticStylesheet = () => {
   }
 };
 
-/**
- * React が #root を描き換える前に呼び、静的HTMLの本文の写しを取る。
- * 写しが無いページ（トップなど）では、静的ページ用のスタイルシートが残っていればすぐ外す。
- */
-export const capturePrerenderedSnapshot = (rootElement, pathname = '') => {
+// Hydration owns the same header and body nodes that the browser has already painted.
+// Capture their exact contents once, including the compact CSS class names from the build.
+export function capturePrerenderedSnapshot(rootElement, pathname = '') {
   snapshot = null;
-  try {
-    const profile = rootElement?.getAttribute?.('data-static-profile') || '';
-    const html = profile ? toSnapshotHtml(rootElement.innerHTML) : '';
-    // markup は React の dangerouslySetInnerHTML にそのまま渡す。毎回新しいオブジェクトを渡すと
-    // React が描き直しのたびに innerHTML を入れ直し、大きな本文の再レイアウトが繰り返される
-    if (html) snapshot = { profile, html, markup: { __html: html }, path: normalizeSnapshotPath(pathname) };
-  } catch {
-    snapshot = null;
+  const profile = rootElement?.getAttribute('data-static-profile');
+  if (profile === 'insect' || profile === 'plant') {
+    const header = rootElement.querySelector('[data-profile-header]');
+    const body = rootElement.querySelector('main[data-profile-body] > [data-prerendered-snapshot]');
+    if (header?.innerHTML && body?.innerHTML && body.getAttribute('data-prerendered-snapshot') === profile) {
+      snapshot = {
+        profile,
+        path: normalizeSnapshotPath(pathname),
+        header: { __html: header.innerHTML },
+        markup: { __html: body.innerHTML },
+      };
+    }
   }
   if (!snapshot) removeStaticStylesheet();
   return snapshot;
-};
+}
 
 export const getPrerenderedSnapshot = () => snapshot;
 

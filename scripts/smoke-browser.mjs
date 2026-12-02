@@ -42,7 +42,7 @@ const TYPES = {
 };
 
 // GitHub Pages と同じく、ファイルが無ければ 404.html（SPAの受け皿）を返す簡易サーバー
-function startServer() {
+export function startServer() {
   const server = http.createServer((req, res) => {
     let filePath = path.join(DIST, decodeURIComponent(new URL(req.url, 'http://x').pathname));
     if (!filePath.startsWith(DIST)) { res.writeHead(403).end(); return; }
@@ -109,14 +109,10 @@ async function openProfileWithDelayedAssets(context, tab, origin, page, problems
 
   try {
     await tab.goto(origin + page.path, { waitUntil: 'commit' });
-    const initial = tab.locator('#root > .profile-opening');
-    await initial.locator('.meta-header h1', { hasText: page.opening }).waitFor({ state: 'visible', timeout: 10000 });
-    await tab.waitForFunction(() => {
-      const layout = document.querySelector('#root > .profile-opening .profile-opening-layout');
-      return layout && getComputedStyle(layout).display === 'grid';
-    }, null, { timeout: 10000 });
-    const before = await initial.locator('.profile-opening-layout').evaluate((layout) => ({
-      photo: layout.querySelector('.profile-opening-photo img')?.getBoundingClientRect().width || 0,
+    const initial = tab.locator('#root[data-static-profile] [data-profile-body]');
+    await initial.getByRole('heading', { level: 1, name: page.opening, exact: true }).waitFor();
+    const before = await initial.evaluate((body) => ({
+      photo: body.querySelector('#plant-photos img')?.getBoundingClientRect().width || 0,
       legacyCss: Boolean(document.querySelector('link[href*="meta-styles.css"]')),
       dark: document.documentElement.classList.contains('dark'),
     }));
@@ -124,11 +120,11 @@ async function openProfileWithDelayedAssets(context, tab, origin, page, problems
     if (before.dark !== dark) problems.push('アプリの起動前に保存したテーマが反映されていない');
 
     release.entry();
-    const snapshot = tab.locator('[data-prerendered-snapshot] .profile-opening');
-    await snapshot.locator('.meta-header h1', { hasText: page.opening }).waitFor({ state: 'visible', timeout: 15000 });
-    if (await snapshot.locator('.profile-opening-brand').isVisible()) problems.push('読み込み中にヘッダーが重複している');
+    const snapshot = tab.locator('[data-prerendered-snapshot]');
+    await snapshot.getByRole('heading', { level: 1, name: page.opening, exact: true }).waitFor();
+    if (await snapshot.locator('header:visible').count()) problems.push('読み込み中にヘッダーが重複している');
     if (before.photo) {
-      const photo = await snapshot.locator('.profile-opening-photo img').first().boundingBox();
+      const photo = await snapshot.locator('#plant-photos img').first().boundingBox();
       if (!photo || Math.abs(photo.width - before.photo) > 2) problems.push('データ待ちに切り替わる際に写真の幅が変化した');
     }
   } catch (error) {
@@ -145,9 +141,9 @@ async function checkProfileWithoutJavaScript(browser, origin, page, viewport, pr
     await context.route((url) => url.origin !== origin, (route) => route.abort());
     const tab = await context.newPage();
     await tab.goto(origin + page.path, { waitUntil: 'domcontentloaded' });
-    const body = tab.locator('#root > .profile-opening main');
+    const body = tab.locator('#root[data-static-profile] [data-profile-body]');
     await body.getByRole('heading', { level: 1, name: page.opening, exact: true }).waitFor({ state: 'visible', timeout: 10000 });
-    if (!await body.locator('section.basic-info').isVisible()) problems.push('JavaScript 無効時に基本情報が表示されない');
+    if (!await body.locator('#basic-info').isVisible()) problems.push('JavaScript 無効時に種名欄が表示されない');
   } catch (error) {
     problems.push(`JavaScript 無効時の本文を確認できない: ${error.message.split('\n')[0]}`);
   } finally {

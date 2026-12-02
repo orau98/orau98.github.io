@@ -13,6 +13,7 @@ test('ビルド工程はすべて package.json に実在するスクリプトを
   assert.equal(pkg.scripts.build, 'node scripts/build-site.mjs');
   // 前処理を prebuild に分けると手順の定義が2か所になるため置かない
   assert.equal(pkg.scripts.prebuild, undefined);
+  assert.equal(pkg.scripts.postbuild, undefined);
 });
 
 test('ビルド工程の順番は依存関係を満たす', () => {

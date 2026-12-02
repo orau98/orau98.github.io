@@ -6,7 +6,11 @@ import { stripPrerenderedAds } from '../src/utils/prerenderedSnapshot.js';
 import { RETAINED_INSECT_JPEGS as RETAINED_INSECT_JPEG_LIST } from './lib/imageAssetConstants.mjs';
 import { ROUTE_PRELOAD_ATTRIBUTE, stripHomeOnlyPreloads } from './lib/earlyRouteResources.mjs';
 import { mergePlantEntries } from '../src/utils/plantListMerge.js';
-import { SITE_LOGO_SRC } from '../src/utils/siteBrand.js';
+import { loadProfileRenderer } from './lib/loadProfileRenderer.mjs';
+import { createProfileRenderData } from './lib/profileRenderData.mjs';
+import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
+import { createProfileMarkupCompactor } from './lib/compactProfileMarkup.mjs';
+import { compactLegacyProfileHead, compactSocialCards } from './lib/compactLegacyProfileHead.mjs';
 import { isIndexablePlantProfile } from './lib/dataLiteBuilders.mjs';
 
 // Keep a small margin below GitHub Pages' 1 GiB published-site limit.
@@ -342,7 +346,8 @@ const extractProfileHead = (html = '') => {
   ).join('\n    ');
   const jsonLdScripts = Array.from(
     html.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi),
-    (match) => match[0],
+    ([tag]) => tag.replace(/>([\s\S]*?)<\/script>/i, (_, value) =>
+      '>' + JSON.stringify(JSON.parse(value)).replace(/</g, '\\u003c') + '</script>'),
   ).join('\n    ');
   const resourceLinks = Array.from(
     html.matchAll(/<link\b[^>]*\brel=["'](?:stylesheet|preload)["'][^>]*>/gi),
@@ -354,6 +359,7 @@ const extractProfileHead = (html = '') => {
     .filter((tag) => (
       !/\bhref=["'](?:https:\/\/orau98\.github\.io)?\/assets\/index-[^"']+\.css/i.test(tag) &&
       !/\bhref=["'][^"']*\/meta-styles\.css(?:[?#][^"']*)?["']/i.test(tag) &&
+      !/\bdata-profile-styles\b/i.test(tag) &&
       !/\brel=["']preload["']/i.test(tag)
     ))
     .join('\n    ');
@@ -377,48 +383,84 @@ const extractProfileHead = (html = '') => {
   };
 };
 
-// Canonical profile routes must contain the same useful HTML as their legacy
-// /meta/ source before JavaScript runs. React still mounts into #root and
-// replaces this snapshot for interactive users, while crawlers and no-JS
-// clients receive the complete profile instead of an empty app shell.
-// The app keeps showing a copy of it until the React page is ready.
-// Standalone meta pages have their own ad slot, but only the app should
-// request ads on a profile route.
-const extractProfileBody = (html = '', locale = 'ja') => {
-  const body = String(html || '').match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || '';
-  // The build and npm's postbuild hook can both run this step. When the
-  // generated profile is the input on a later run, keep its photo and heading.
-  const existingOpening = body.match(
-    /<div id="root" data-static-profile="(?:insect|plant)">\s*(<div class="profile-opening">[\s\S]*?)<\/div>\s*$/i,
-  )?.[1];
-  if (existingOpening) return existingOpening.trim();
-  const main = body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
-  if (!main) return '';
-  // 種名・植物名の見出し（h1）は main の手前の meta-header にあるため、一緒に載せる
-  const heading = body.match(
-    /<header\b[^>]*\bclass=["'][^"']*\bmeta-header\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i,
-  )?.[0] || '';
-  const photo = main.match(/<section\b[^>]*\bclass=["'](?:image-section|image-gallery)["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || '';
-  const copy = photo ? main.replace(photo, '') : main;
-  const home = locale === 'en' ? '/en/' : '/';
-  const brand = locale === 'en' ? EN_SITE_NAME : '昆虫植物図鑑';
-  return stripPrerenderedAds(`
-    <div class="profile-opening">
-      <div class="profile-opening-brand">
-        <a href="${home}">
-          <img src="${SITE_LOGO_SRC}" width="48" height="48" alt="">
-          <span>${brand}</span>
-        </a>
-      </div>
-      <div class="profile-opening-layout${photo ? ' profile-opening-with-photo' : ''}">
-        ${photo ? `<div class="profile-opening-photo">${photo}</div>` : ''}
-        <main class="meta-content">${heading}${copy}</main>
-      </div>
-    </div>`)
+// Keep the reference lists, literature and full plant profiles accessible without
+// JavaScript. Only the detail components themselves supply the visible opening.
+const extractProfileSupplement = (html = '') => {
+  const existing = html.match(/<noscript data-profile-supplement>([\s\S]*?)<\/noscript>/i);
+  if (existing) return existing[0];
+  if (html.includes('data-profile-body=')) return '';
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
+  const copy = stripPrerenderedAds(main)
+    .replace(/<section class="basic-info">[\s\S]*?<\/section>/gi, section => section.replace(
+      /<dt>(?:和名|学名|分類|種類|Scientific name|Japanese name|Family|Order|Genus|Insect group|Group)<\/dt>\s*<dd>[\s\S]*?<\/dd>/gi, ''))
+    .replace(/<header\b[^>]*class=["']meta-header["'][^>]*>[\s\S]*?<\/header>/gi, '')
+    .replace(/<section\b[^>]*class=["'](?:image-section|image-gallery)["'][^>]*>[\s\S]*?<\/section>/gi, '')
+    .replace(/<section class="description">\s*<h3>(?:よくある疑問|Frequently asked questions|Summary)<\/h3>[\s\S]*?<\/section>/gi, '')
+    .replace(/<section class="navigation">[\s\S]*?<\/section>/gi, '')
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/>\s+</g, '><')
     .trim();
+  if (!copy) return '';
+  const english = /<html\b[^>]*lang=["']en["']/i.test(html);
+  const label = english ? 'Records and references' : '記録と出典';
+  const references = copy.replace(/<section class="(?:co-occurring|host-plants|flower-visits|related-insects)">[\s\S]*?<\/section>/gi, compactProfileUrls);
+  return `<noscript data-profile-supplement><details class="profile-supplement"><summary>${label}</summary>${references}</details></noscript>`;
+};
+
+let profileData;
+let profileRenderer;
+let profileMarkup;
+
+// Non-ASCII UTF-8 characters in an HTML URL resolve to exactly the same request
+// URL as their percent escapes. Reserved ASCII delimiters are never decoded.
+const compactProfileUrls = html => html.replace(/\b(href|src|srcset|imagesrcset)="([^"]*)"/gi, (_attr, key, value) =>
+  `${key}="${value.replace(/(?:%[89a-f][0-9a-f])+/gi, encoded => {
+    try { return decodeURIComponent(encoded); } catch { return encoded; }
+  })}"`);
+
+const getProfileMarkup = () => {
+  if (profileMarkup) return profileMarkup;
+  const indexHtml = fs.readFileSync('dist/index.html', 'utf8');
+  const cssPath = indexHtml.match(/<link\b(?=[^>]*\brel="stylesheet")[^>]*href="(\/assets\/index-[^"]+\.css)"/i)?.[1];
+  const entry = indexHtml.match(/<script\b[^>]*src="\/assets\/index-([\w-]+)\.js"/i)?.[1];
+  if (!cssPath || !entry) throw new Error('Missing built profile CSS or application entry');
+  const stylesheet = `/assets/profile-first-paint-${entry}.css`;
+  const spritePath = `/assets/i-${entry}.svg`;
+  const icons = createProfileIconSprite(spritePath);
+  const aliases = createProfileMarkupCompactor(fs.readFileSync(path.join('dist', cssPath), 'utf8'));
+  profileMarkup = {
+    assetTags: tags => tags.replace(`href="${cssPath}"`, `data-profile-styles href="${stylesheet}"`),
+    compact: html => aliases.compact(icons.compact(compactProfileUrls(html
+      // The eager <picture> is in the HTML already. React also emits a copy
+      // of its URL list as an inline preload when rendering to a string.
+      .replace(/<link\b[^>]*\brel="preload"[^>]*\bas="image"[^>]*\/?>/gi, '')
+      .replace(/ data-discover="true"/g, ''))))
+      .replace(/ class="(fP[0-9a-z]+)"(?=[\s>])/g, ' class=$1')
+      .replace(/ (aria-hidden|fill|stroke|height|width|stroke-width)="([\w.#-]+)"(?=[\s>])/g, ' $1=$2'),
+    writeAssets() {
+      fs.writeFileSync(path.join('dist', stylesheet), aliases.stylesheet());
+      fs.writeFileSync(path.join('dist', spritePath), icons.svg());
+    },
+  };
+  return profileMarkup;
+};
+
+// Strip only inter-tag padding in the head. Spaces in species names, text
+// nodes and executable scripts remain significant.
+const compactProfileDocument = html => html.replace(/<head>[\s\S]*?<\/head>/i, head =>
+  compactSocialCards(head).replace(/(<script\b[^>]*>[\s\S]*?<\/script>|<[^>]+>)\s+(?=<)/gi, '$1'));
+
+const renderProfileRoot = (pathname, kind, profileHtml) => {
+  profileData ??= createProfileRenderData('dist');
+  const data = profileData.getProfileData(pathname);
+  if (!data) throw new Error(`No first-paint data for ${pathname}`);
+  const { header, body } = profileRenderer.renderProfileFirstPaint(pathname, data);
+  if (!header.includes('<header') || !body.includes('id="basic-info"') || !body.includes('<h1')) {
+    throw new Error(`No species detail in the first paint for ${pathname}`);
+  }
+  const markup = `<div id="root" data-static-profile="${kind}"><div class=""><div data-profile-header="">${header}</div><main id="main-content" data-profile-body="" role="main" tabindex="-1"><div data-prerendered-snapshot="${kind}">${body}</div></main></div></div>`;
+  return getProfileMarkup().compact(markup) + extractProfileSupplement(profileHtml);
 };
 
 const replaceMetaContent = (html, attr, key, content) => {
@@ -466,11 +508,13 @@ const extractSpaAssetTags = (indexHtml) => {
 // これを抽出して埋め込まないと、詳細URL直リンクのセッションが丸ごと未計測になる。
 const extractAnalyticsLoaderScript = (indexHtml) => {
   if (!String(indexHtml || '').includes('G-MFEQF99G0H')) return '';
-  return '<script src="/assets/analytics-loader.js" data-measurement-id="G-MFEQF99G0H" data-send-page-view="false"></script>';
+  return '<script defer src="/assets/analytics-loader.js" data-measurement-id="G-MFEQF99G0H" data-send-page-view="false"></script>';
 };
 
-const extractThemeBootstrap = (indexHtml) =>
-  indexHtml.match(/<script data-theme-bootstrap>[\s\S]*?<\/script>/i)?.[0] || '';
+const extractThemeBootstrap = (indexHtml) => {
+  const script = indexHtml.match(/<script data-theme-bootstrap>[\s\S]*?<\/script>/i)?.[0] || '';
+  return script.replace(/^[ \t]+|\n/gm, '');
+};
 
 const extractSiteIconTags = (indexHtml) => {
   const headMatch = String(indexHtml || '').match(/<head[^>]*>([\s\S]*?)<\/head>/i);
@@ -648,7 +692,6 @@ const buildInsectProfileRouteShell = ({
   const isEnglish = locale === 'en';
   const siteName = isEnglish ? EN_SITE_NAME : '昆虫植物図鑑';
   const profileHead = extractProfileHead(profileHtml);
-  const staticProfileBody = extractProfileBody(profileHtml, locale);
   const fallbackTitle = isEnglish
     ? `${routeName} | Insect profile | ${siteName}`
     : `${routeName} | 昆虫詳細 - ${siteName}`;
@@ -663,7 +706,7 @@ const buildInsectProfileRouteShell = ({
   const canonicalUrl = resolveInsectProfileCanonicalUrl(profileHtml, locale)
     || new URL(canonicalPath, BASE_ORIGIN).href;
   const robotsContent = canonicalIndexable ? SPA_ROUTE_INDEX_ROBOTS : SPA_ROUTE_NOINDEX_ROBOTS;
-  const assetTags = extractSpaAssetTags(indexHtml);
+  const assetTags = getProfileMarkup().assetTags(extractSpaAssetTags(indexHtml));
   if (!assetTags) {
     throw new Error('SPA asset tags are missing from dist/index.html');
   }
@@ -689,7 +732,7 @@ const buildInsectProfileRouteShell = ({
     },
   };
 
-  return `<!doctype html>
+  return compactProfileDocument(`<!doctype html>
 <html lang="${escapeHtmlAttr(locale)}">
   <head>
     <meta charset="UTF-8">
@@ -720,10 +763,10 @@ ${profileHead.jsonLdScripts || renderJsonLdScript(structuredData)}
 ${assetTags}
   </head>
   <body>
-    <div id="root"${staticProfileBody ? ' data-static-profile="insect"' : ''}>${staticProfileBody ? `\n${staticProfileBody}\n    ` : ''}</div>
+    ${renderProfileRoot(canonicalPath, 'insect', profileHtml)}
   </body>
 </html>
-`;
+`);
 };
 
 // The generators create route inventories before Vite knows the hashed asset
@@ -871,7 +914,7 @@ const ensureInsectProfileRouteShells = () => {
       `[postbuild] Preserved ${preservedTaxonomyRedirects} taxonomy-merge insect redirect(s).`,
     );
   } catch (error) {
-    console.warn('[postbuild] Failed to sync insect profile SPA route shells:', error?.message || error);
+    throw new Error('Failed to build insect profiles', { cause: error });
   }
 };
 
@@ -923,23 +966,10 @@ const buildPlantProfileRouteShell = (
   profileHtml = '',
 ) => {
   const route = buildPlantRouteMetadata(plantName, locale, canonicalIndexable, profileHtml);
-  const staticProfileBody = extractProfileBody(profileHtml, locale);
   const canonicalUrl = `${BASE_ORIGIN}${route.canonicalPath}`;
-  const assetTags = extractSpaAssetTags(indexHtml);
+  const assetTags = getProfileMarkup().assetTags(extractSpaAssetTags(indexHtml));
   const siteIconTags = extractSiteIconTags(indexHtml);
-  if (!assetTags) {
-    const routeFlag = `    <script>${PLANT_PROFILE_ROUTE_SHELL_MARKER} = ${JSON.stringify(plantName)};</script>\n`;
-    let html = buildSpaRouteShell(indexHtml, route);
-    if (staticProfileBody) {
-      html = html.replace(
-        '<div id="root"></div>',
-        `<div id="root" data-static-profile="plant">\n${staticProfileBody}\n    </div>`,
-      );
-    }
-    return html.includes(PLANT_PROFILE_ROUTE_SHELL_MARKER)
-      ? html
-      : html.replace('</head>', `${routeFlag}  </head>`);
-  }
+  if (!assetTags) throw new Error('SPA asset tags are missing from dist/index.html');
   if (!siteIconTags) {
     throw new Error('Site icon tags are missing from dist/index.html');
   }
@@ -963,7 +993,7 @@ const buildPlantProfileRouteShell = (
     },
   };
 
-  return `<!doctype html>
+  return compactProfileDocument(`<!doctype html>
 <html lang="${escapeHtmlAttr(route.lang)}">
   <head>
     <meta charset="UTF-8">
@@ -994,10 +1024,10 @@ ${route.profileHead.jsonLdScripts || renderJsonLdScript(structuredData)}
 ${assetTags}
   </head>
   <body>
-    <div id="root"${staticProfileBody ? ' data-static-profile="plant"' : ''}>${staticProfileBody ? `\n${staticProfileBody}\n    ` : ''}</div>
+    ${renderProfileRoot(route.canonicalPath, 'plant', profileHtml)}
   </body>
 </html>
-`;
+`);
 };
 
 const readTextIfExists = (filePath) => {
@@ -1161,7 +1191,7 @@ const ensurePlantProfileRouteShells = () => {
         const aliases = plantDetails[plantName]?.aliases || plantDetails[plantName]?.aliasNames || [];
         // 元表記に静的な内容があれば、その正規URLとindex設定をそのまま継承する。
         // 履歴でURLを正規化してからReactを起動し、アプリによるcanonicalの再変更を防ぐ。
-        const target = routes.find((route) => aliases.includes(route.plantName) && extractProfileBody(route.profileHtml));
+        const target = routes.find((route) => aliases.includes(route.plantName) && extractProfileSupplement(route.profileHtml));
         const targetDir = path.join(baseDir, plantName);
         fs.mkdirSync(targetDir, { recursive: true });
         let shellHtml;
@@ -1277,7 +1307,7 @@ const cleanRouteShellFile = (targetPath) => {
 const buildLegacyMetaCompatibilityShell = ({ cleanHtml, sourceHtml, sourcePath, targetPath }) => {
   const sourceNoindex = /<meta\s+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(sourceHtml);
   let html = stripDirectoryNavigation(cleanHtml).replace(
-    /<div\s+id=["']root["'][^>]*>[\s\S]*<\/div>\s*<\/body>/i,
+    /<div\s+id=["']root["'][^>]*>[\s\S]*<\/body>/i,
     '<div id="root"></div>\n  </body>',
   ).replace(
     /^[^\S\r\n]*<link\b[^>\r\n]*meta-styles\.css[^>\r\n]*>\s*$/gim,
@@ -1295,7 +1325,7 @@ const buildLegacyMetaCompatibilityShell = ({ cleanHtml, sourceHtml, sourcePath, 
   const bootstrap = `
     <script>
       ${LEGACY_META_COMPATIBILITY_MARKER} = true;
-      window.__LEGACY_META_ENTRY_PATH__ = ${JSON.stringify(sourcePath)};
+      window.__LEGACY_META_ENTRY_PATH__ = window.location.pathname;
       window.__LEGACY_META_TARGET_PATH__ = ${JSON.stringify(targetPath)};
       window.history.replaceState(
         window.history.state,
@@ -1304,9 +1334,10 @@ const buildLegacyMetaCompatibilityShell = ({ cleanHtml, sourceHtml, sourcePath, 
       );
     </script>`;
   const noscript = `<noscript><p><a href="${escapeHtmlAttr(targetPath)}">Continue to the current page</a></p></noscript>`;
-  return html
+  const compatibilityHtml = html
     .replace(/<head([^>]*)>/i, `<head$1>${bootstrap}`)
     .replace('</body>', `  ${noscript}\n  </body>`);
+  return compactLegacyProfileHead(compatibilityHtml);
 };
 
 // Keep every published /meta/ URL as a 200-compatible entry point while the
@@ -1476,8 +1507,14 @@ for (const p of targets) {
 
 ensureSpa404();
 ensureSpaRouteShells();
-ensureInsectProfileRouteShells();
-ensurePlantProfileRouteShells();
+profileRenderer = await loadProfileRenderer();
+try {
+  ensureInsectProfileRouteShells();
+  ensurePlantProfileRouteShells();
+  profileMarkup?.writeAssets();
+} finally {
+  profileRenderer.dispose();
+}
 ensureLegacyMetaCompatibilityShells();
 syncGeneratedDiscoveryArtifacts();
 pruneRedundantInsectImageVariants();

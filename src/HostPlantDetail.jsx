@@ -9,6 +9,7 @@ import logger from './utils/logger';
 import useSeoMeta from './hooks/useSeoMeta';
 import useNearViewport from './hooks/useNearViewport';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
+import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
 import { plantMapSubject } from './utils/inaturalist';
 import ReportIssueLinks from './components/ReportIssueLinks';
@@ -108,49 +109,46 @@ const buildGenusCandidates = (name = '') => Array.from(new Set([
   name.replace(/属$/, '')
 ].filter(Boolean)));
 
-const PlantImageGallery = ({ images, plantName = '', locale = 'ja' }) => {
+const preparePlantGalleryImages = (images, plantName) => {
+  if (!Array.isArray(images)) return [];
+  const seenSlotKeys = new Set();
+  return images.flatMap((image, idx) => {
+    const candidates = Array.isArray(image.candidates) && image.candidates.length
+      ? image.candidates
+      : [image.src, image.srcJPG].filter(Boolean);
+    const uniqueCandidates = Array.from(new Set(candidates.filter(Boolean)));
+    const slotKey =
+      String(image.slotKey || `${plantName || ''}::${image.label || image.alt || idx}`).trim();
+    if (seenSlotKeys.has(slotKey)) {
+      return [];
+    }
+    seenSlotKeys.add(slotKey);
+    return [{
+      ...image,
+      id: image.id || `${image.alt || 'plant'}-${idx}`,
+      slotKey,
+      candidates: uniqueCandidates,
+      modalSrc: Array.isArray(image.originalCandidates) && image.originalCandidates.length
+        ? image.originalCandidates[0]
+        : uniqueCandidates[0],
+      candidateIndex: 0,
+      finalSrc: uniqueCandidates[0],
+    }];
+  });
+};
+
+const PlantImageGallery = ({ images, plantName = '', locale = 'ja', firstPaint = false, indexReady }) => {
   const isEnglish = isEnglishLocale(locale);
-  const [availableImages, setAvailableImages] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [availableImages, setAvailableImages] = useState(
+    () => indexReady ? preparePlantGalleryImages(images, plantName) : [],
+  );
+  const [loading, setLoading] = useState(!indexReady);
   const [selectedImage, setSelectedImage] = useState(null);
   const [modalOpen, setModalOpen] = useState(false);
-  const [mainImage, setMainImage] = useState(null);
+  const [mainImage, setMainImage] = useState(availableImages[0] || null);
 
   useEffect(() => {
-    if (!Array.isArray(images) || images.length === 0) {
-      setAvailableImages([]);
-      setMainImage(null);
-      setSelectedImage(null);
-      setModalOpen(false);
-      setLoading(false);
-      return;
-    }
-
-    const seenSlotKeys = new Set();
-    const normalized = images.flatMap((image, idx) => {
-      const candidates = Array.isArray(image.candidates) && image.candidates.length
-        ? image.candidates
-        : [image.src, image.srcJPG].filter(Boolean);
-      const uniqueCandidates = Array.from(new Set(candidates.filter(Boolean)));
-      const slotKey =
-        String(image.slotKey || `${plantName || ''}::${image.label || image.alt || idx}`).trim();
-      if (seenSlotKeys.has(slotKey)) {
-        return [];
-      }
-      seenSlotKeys.add(slotKey);
-      return [{
-        ...image,
-        id: image.id || `${image.alt || 'plant'}-${idx}`,
-        slotKey,
-        candidates: uniqueCandidates,
-        modalSrc: Array.isArray(image.originalCandidates) && image.originalCandidates.length
-          ? image.originalCandidates[0]
-          : uniqueCandidates[0],
-        candidateIndex: 0,
-        finalSrc: uniqueCandidates[0],
-      }];
-    });
-
+    const normalized = preparePlantGalleryImages(images, plantName);
     setAvailableImages(normalized);
     setMainImage(normalized[0] || null);
     setSelectedImage(normalized[0] || null);
@@ -261,7 +259,7 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja' }) => {
         )}
 
         {/* Thumbnail gallery */}
-        {availableImages.length > 1 && (
+        {!firstPaint && availableImages.length > 1 && (
           <div className="space-y-3">
             <p className="text-lg font-semibold text-emerald-700 dark:text-emerald-300">
               {isEnglish ? 'More photos' : 'その他の写真'}
@@ -612,10 +610,8 @@ const PlantInsectList = ({
   );
 };
 
-const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, locale = 'ja', insectPartitionsReady = true }) => {
+const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, locale = 'ja', insectPartitionsReady = true, firstPaint = null }) => {
   const isEnglish = isEnglishLocale(locale);
-  // 植物のページを描いたら、静的HTMLの本文の写しを片付ける（components/PrerenderedSnapshot）
-  useReleasePrerenderedSnapshot();
   const { plantName } = useParams();
   // useParamsの値はReact Routerが復号済み。ここでの再復号は %を含む値で
   // throwし得る（ChunkErrorBoundaryがチャンク障害と誤認してリロードループになる）
@@ -703,7 +699,14 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     () => resolvedPlantDetail || { family: '不明' },
     [resolvedPlantDetail],
   );
-  const [taxonomy, setTaxonomy] = useState({ familyJp: '', familyEn: '', orderJp: '', orderEn: '', genus: '', scientificName: '' });
+  const [taxonomy, setTaxonomy] = useState(() => ({
+    familyJp: firstPaint ? details.family : '',
+    familyEn: firstPaint ? details.familyLatin : '',
+    orderJp: firstPaint ? details.order : '',
+    orderEn: firstPaint ? details.orderLatin : '',
+    genus: firstPaint ? details.genus : '',
+    scientificName: firstPaint ? details.scientificName : '',
+  }));
   const [classificationMembers, setClassificationMembers] = useState([]); // 科/目/属ページ用の構成員（植物名）
   const [showAllMembers, setShowAllMembers] = useState(false);
   // 関連昆虫カードの段階表示（一括描画だと種数の多い植物でページが極端に長くなる）
@@ -1416,8 +1419,13 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     return () => window.removeEventListener('resize', update);
   }, [graphSize.width]);
   
-  const [plantImageNames, setPlantImageNames] = useState([]);
-  const [plantImageIndexReady, setPlantImageIndexReady] = useState(false);
+  const [plantImageNames, setPlantImageNames] = useState(firstPaint?.plantImageFilenames || []);
+  const [plantImageIndexReady, setPlantImageIndexReady] = useState(Boolean(firstPaint));
+  // 再読み込み時は写真と、最初に表示していた解説が揃うまで静的本文を保つ。
+  // プロフィールを取得できなかった時も、リクエストが終了すれば通常画面へ進む。
+  const profilePending = profileRequestKey && !plantProfile && loadedProfile.key !== profileRequestKey;
+  const waitForOpeningContent = getPrerenderedSnapshotFor(location.pathname) && (!plantImageIndexReady || profilePending);
+  useReleasePrerenderedSnapshot(!waitForOpeningContent);
 
   useEffect(() => {
     let cancelled = false;
@@ -2010,6 +2018,16 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     } catch {}
   }, [decodedPlantName, plantDetails, taxonomy.genus, taxonomy.scientificName]);
 
+  const navigationItems = useMemo(
+    () => firstPaint ? [] : sortPlantNamesTaxonomically(Object.keys(hostPlants), plantDetails).map(name => ({
+      name,
+      scientificName: plantDetails?.[name]?.scientificName || '',
+    })),
+    [firstPaint, hostPlants, plantDetails],
+  );
+
+  if (waitForOpeningContent) return null;
+
   return (
     <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
       {/* モバイルはヘッダー直下の余白を詰める（pt-3）。sm以上は従来の余白 */}
@@ -2068,7 +2086,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         )}
       </div>
       {/* 構造化データ（静的HTMLにあるページでは静的なものを使い、二重にしない） */}
-      {!isPrerenderedHeadFor(canonicalHref) && (
+      {!firstPaint && !isPrerenderedHeadFor(canonicalHref) && (
         <PlantStructuredData
           plant={{
             name: decodedPlantName,
@@ -2089,7 +2107,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           aria-label={isEnglish ? 'Plant photographs' : '植物の写真'}
           className={`scroll-mt-24 ${hasPlantPhotos ? 'lg:sticky lg:top-24 lg:col-span-3' : ''}`}
         >
-          <PlantImageGallery images={plantImages} plantName={decodedPlantName} locale={locale} />
+          <PlantImageGallery firstPaint={Boolean(firstPaint)} indexReady={plantImageIndexReady} images={plantImages} plantName={decodedPlantName} locale={locale} />
         </section>
 
         {/* 情報セクション */}
@@ -2173,7 +2191,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
               </div>
             </section>
           )}
-          {additionalPlantProfileEntries.map((entry, index) => (
+          {!firstPaint && additionalPlantProfileEntries.map((entry, index) => (
             <section
               id={`plant-profile-additional-${index + 1}`}
               key={entry.key}
@@ -2217,6 +2235,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         </div>
       </div>
 
+      {!firstPaint && <>
       {/* 科／目ページ用：この分類に属する植物一覧 */}
       {classificationMembers && classificationMembers.length > 0 && (
         <section id="classification-members" className="mb-12 md:mb-16 lg:mb-20 scroll-mt-24">
@@ -2475,10 +2494,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       {/* 前後の植物へのナビゲーション（五十音順ではなく分類順で近縁植物へ移動できる） */}
       <DetailNavigation
         // 英語版で学名表示できるよう、plantDetailsから学名も渡す
-        allItems={useMemo(() => sortPlantNamesTaxonomically(Object.keys(hostPlants), plantDetails).map(name => ({
-          name,
-          scientificName: plantDetails?.[name]?.scientificName || '',
-        })), [hostPlants, plantDetails])}
+        allItems={navigationItems}
         currentId={decodedPlantName}
         type="plant"
         locale={locale}
@@ -2590,6 +2606,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         />
       </div>
       */}
+      </>}
       </div>
     </div>
   );

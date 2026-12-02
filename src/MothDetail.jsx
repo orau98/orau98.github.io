@@ -17,6 +17,7 @@ import useSeoMeta from './hooks/useSeoMeta';
 import useNearViewport from './hooks/useNearViewport';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import ReportIssueLinks from './components/ReportIssueLinks';
+import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import {
   EN_SITE_NAME,
   buildLocalizedTaxonomyChip,
@@ -26,7 +27,7 @@ import {
 import { isEnglishLocale, localizePath } from './utils/locale';
 import { absUrl } from './utils/origin';
 import { isPrerenderedHeadFor } from './utils/prerenderedHead';
-import { buildInsectPath, decodeSlug, isLikelyInsectId, slugifyInsectName } from './utils/insectSlug';
+import { buildInsectPath, decodeSlug, findInsectByRouteName, isLikelyInsectId, slugifyInsectName } from './utils/insectSlug';
 import useInsectImageIndex from './hooks/useInsectImageIndex';
 import { getAssetVersionQuery, getPlaceholderImageUrl } from './utils/assetPaths';
 import { createSafeInsectFilename } from './utils/image';
@@ -117,7 +118,7 @@ const extractPlantPartsFromNotes = (notes) => {
   );
 };
 
-const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, flowerVisitPlants = {}, plantDetails = {}, theme, locale = 'ja', insectPartitionsReady = true, relatedDataError = null }) => {
+const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, flowerVisitPlants = {}, plantDetails = {}, theme, locale = 'ja', insectPartitionsReady = true, relatedDataError = null, firstPaint = null }) => {
   // 🔍 デバッグ：コンポーネント呼び出し確認
   logger.debug('🔍 MothDetail component called');
   const isEnglish = isEnglishLocale(locale);
@@ -207,11 +208,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   }, [allInsects]);
 
   // Utility: find by slugified Japanese name (URL-safe)
-  const findBySlugOrName = (value) => {
-    if (!value) return null;
-    const normalized = slugifyInsectName(value);
-    return allInsects.find((m) => slugifyInsectName(m.name) === normalized || m.name === value);
-  };
+  const findBySlugOrName = (value) => findInsectByRouteName(allInsects, value, routeType);
 
   let moth = allInsects.find(
     (candidate) => candidate.id === mappedInsectId || candidate.id === decodedRouteParam,
@@ -255,8 +252,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   // 一覧用catalogは検索・カード表示に必要な項目だけを持つ。
   // 個別種ではAppが該当分類の完全データへ差し替えるまで詳細骨格を維持する。
   const isDataLoading = isAnyInsectDataLoading || moth?._detail === false;
-  // 種のページを描けたら、静的HTMLの本文の写しを片付ける（components/PrerenderedSnapshot）
-  useReleasePrerenderedSnapshot(!isDataLoading);
 
   const resolvedInsectId = moth?.id || resolveInsectId(mappedInsectId);
   // 各分類ごとのID（構造化データ用）
@@ -473,7 +468,11 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     imageExtensions,
     normalizedEntries: normalizedImageEntries,
     isReady: isImageIndexReady,
-  } = useInsectImageIndex();
+    resolved: imageIndexResolved,
+  } = useInsectImageIndex(firstPaint?.insectImageIndex);
+  const hasOpeningSnapshot = Boolean(getPrerenderedSnapshotFor(location.pathname));
+  const waitForOpeningPhoto = hasOpeningSnapshot && !imageIndexResolved;
+  useReleasePrerenderedSnapshot(!isDataLoading && !waitForOpeningPhoto);
   // 学名の部分一致検索用に配列表現も保持する
   const imageBases = React.useMemo(() => Array.from(imageBaseSet), [imageBaseSet]);
 
@@ -928,7 +927,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
 
   // Show loading state if data is still loading
   // （最初に開いたページなら静的HTMLの本文を出し続け、それ以外は実レイアウトに合わせたスケルトン）
-  if (isDataLoading) {
+  if (isDataLoading || waitForOpeningPhoto) {
     return <RouteLoadingFallback />;
   }
 
@@ -1143,7 +1142,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   return (
     <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 sm:pt-6">
       {/* 構造化データ（静的HTMLにあるページでは静的なものを使い、二重にしない） */}
-      {!isPrerenderedHeadFor(canonicalHref) && (
+      {!firstPaint && !isPrerenderedHeadFor(canonicalHref) && (
         <>
           {mothId && moth && <MothStructuredData moth={moth} />}
           {butterflyId && moth && <ButterflyStructuredData butterfly={moth} />}
@@ -1269,6 +1268,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                 ) : (
                   <div className="relative aspect-[4/3] bg-blue-50 dark:bg-blue-900/20 group overflow-hidden">
                     <ImageWithFallback
+                      initiallyVisible={Boolean(firstPaint) || hasOpeningSnapshot}
                       src={mainImageProps.src}
                       srcSet={mainImageProps.srcSet}
                       sizes={mainImageProps.sizes}
@@ -1325,7 +1325,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                   </div>
                 )}
 
-                {!hasInstagramPost && additionalImageProps.length > 0 && (
+                {!firstPaint && !hasInstagramPost && additionalImageProps.length > 0 && (
                   <div className="grid grid-cols-2 gap-3 p-3 bg-white/80 dark:bg-slate-800/80 sm:grid-cols-3">
                     {additionalImageProps.map((image, index) => (
                       <button
@@ -1492,6 +1492,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                       hostPlantsDetailed={mergedDetailed}
                       showDetailsByDefault={false}
                       maxDisplayCount={10}
+                      initialItemLimit={firstPaint ? 3 : undefined}
                       locale={locale}
                       plantDetails={plantDetails}
                     />
@@ -1946,10 +1947,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               </div>
             </div>
 
-        {/* Food Web Network Graph */}
-        {/* 食草ネットワーク */}
-        
-
             {showSeason && (
               <div id="adult-season" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden scroll-mt-28">
                 <div className="p-4 bg-orange-500/10 dark:bg-orange-500/20 border-b border-orange-200/30 dark:border-orange-700/30">
@@ -1974,6 +1971,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               </div>
             )}
 
+            {!firstPaint && <>
             {/* 生態情報（general_notes.csv） */}
             {ecologyNotes.length > 0 && (
               <div id="ecology" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden scroll-mt-28">
@@ -2022,9 +2020,11 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               instanceKey={resolvedInsectId || ''}
             />
 
+            </>}
           </div>
         </div>
 
+        {!firstPaint && <>
         <ObservationMapSection
           key={moth.id}
           subject={{ key: moth.id, kind: 'insect', label: displayName || moth.name, scientificName: moth.scientificName }}
@@ -2133,6 +2133,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
           <ReportIssueLinks isEnglish={isEnglish} className="border-t border-slate-200/70 px-4 py-2 dark:border-slate-700/60" />
           </div>
         </div>
+        </>}
       </div>
     </div>
   );

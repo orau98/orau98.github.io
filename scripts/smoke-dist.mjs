@@ -158,6 +158,46 @@ const readDistText = (relativePath) =>
 const readPublicText = (relativePath) =>
   fs.readFileSync(path.join(PUBLIC_DIR, relativePath), 'utf8');
 
+function elementContents(html, opening) {
+  if (!opening) return '';
+  const tagName = opening[0].match(/^<([a-z0-9]+)/i)[1];
+  const tags = new RegExp(`<\\/?${tagName}\\b[^>]*>`, 'gi');
+  const content = html.slice(opening.index + opening[0].length);
+  let depth = 1;
+  for (const tag of content.matchAll(tags)) {
+    depth += tag[0][1] === '/' ? -1 : 1;
+    if (depth === 0) return content.slice(0, tag.index);
+  }
+  return '';
+}
+
+const noScriptContent = (html) => Array.from(
+  html.matchAll(/<noscript\b[^>]*>([\s\S]*?)<\/noscript>/gi), (match) => match[1],
+).join('\n');
+
+// Inspect the initial, script-enabled HTML separately from its no-JS bibliography.
+// Matching against the whole file would let hidden SEO headings pass as a working profile.
+function assertStandardProfile(html, kind, file, hasSourceProfile) {
+  const body = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || '')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
+  const visible = body.replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, '');
+  const root = /<div\b(?=[^>]*\sid="root")[^>]*>/i.exec(visible);
+  assert(root && root[0].includes(`data-static-profile="${kind}"`), `${file}: missing the initial ${kind} profile`);
+  assert(!/class="[^"]*\bprofile-opening\b/.test(visible), `${file}: old opening layout is visible`);
+  const markup = elementContents(visible, root);
+  const main = /<main\b(?=[^>]*\bid="main-content")(?=[^>]*\sdata-profile-body\b)[^>]*>([\s\S]*?)<\/main>/i.exec(markup);
+  assert(main && /\sdata-profile-header\b/.test(markup.slice(0, main.index)), `${file}: missing initial app header or main`);
+  const route = /<[a-z][^>]*\sdata-route-page\b[^>]*>/i.exec(main[1]);
+  const detail = elementContents(main[1], route);
+  const h1 = detail.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+  assert(h1?.[1].replace(/<[^>]*>/g, '').trim(), `${file}: missing visible detail heading`);
+  if (kind === 'insect') assert(detail.includes('id="basic-info"'), `${file}: missing the insect's identity card`);
+  if (hasSourceProfile) {
+    const fallback = noScriptContent(body.slice(body.indexOf(root[0])));
+    assert(/<(?:main|article|section|dl)\b/i.test(fallback), `${file}: source profile is missing from the no-JS fallback`);
+  }
+}
+
 const assertLegacyMetaCompatibility = (html, sourcePath) => {
   const canonicalHref = html.match(
     /<link\s+rel=["']canonical["'][^>]*href=(?:"([^"]+)"|'([^']+)')/i,
@@ -574,9 +614,7 @@ assert(
     okinagusaRouteHtml.includes('/assets/index-') &&
     !okinagusaRouteHtml.includes('meta-styles.css') &&
     okinagusaRouteHtml.includes('<script data-theme-bootstrap>') &&
-    okinagusaRouteHtml.includes('class="profile-opening-layout') &&
-    okinagusaRouteHtml.includes('<div id="root" data-static-profile="plant">') &&
-    okinagusaRouteHtml.includes('<main class="meta-content">'),
+    okinagusaRouteHtml.includes('オキナグサ'),
   'オキナグサ direct route must serve static profile content plus the Japanese SPA',
 );
 assert(
@@ -735,8 +773,7 @@ assert(
   okinagusaEnglishRouteHtml.includes('window.__PLANT_ROUTE_SHELL__') &&
     okinagusaEnglishRouteHtml.includes('<html lang="en"') &&
     okinagusaEnglishRouteHtml.includes('/assets/index-') &&
-    okinagusaEnglishRouteHtml.includes('<div id="root" data-static-profile="plant">') &&
-    okinagusaEnglishRouteHtml.includes('<main class="meta-content">'),
+    okinagusaEnglishRouteHtml.includes('オキナグサ'),
   'English オキナグサ direct route must serve static profile content plus the English SPA',
 );
 assert(
@@ -758,6 +795,18 @@ const insectProfileSegments = [
   'leafbeetle',
   'aphid',
 ];
+
+const plantSeoRoutes = readDistJson('assets/data-lite/plant-seo-routes.json');
+for (const [locale, plants] of Object.entries(plantSeoRoutes)) {
+  const routeDir = locale === 'en' ? 'en/plant' : 'plant';
+  for (const [name, { canonicalName }] of Object.entries(plants)) {
+    if (name !== canonicalName) continue;
+    const file = path.join(routeDir, name, 'index.html');
+    if (fs.existsSync(path.join(PUBLIC_DIR, file))) {
+      assertStandardProfile(readDistText(file), 'plant', file, true);
+    }
+  }
+}
 
 // Species/profile discovery must use only the short canonical namespace.
 // Legacy /meta/ documents stay live for inbound links, but submitting them in
@@ -800,8 +849,6 @@ for (const segment of insectProfileSegments) {
   assert(
     decodedRouteHtml.includes('window.__INSECT_ROUTE_SHELL__') &&
       decodedRouteHtml.includes('/assets/index-') &&
-      decodedRouteHtml.includes('<div id="root" data-static-profile="insect">') &&
-      decodedRouteHtml.includes('<main class="meta-content">') &&
       decodedRouteHtml.includes(`https://orau98.github.io/${segment}/`),
     `${segment} shared route must serve static profile content plus a self-canonical SPA`,
   );
@@ -817,9 +864,7 @@ assert(
   aoAtsubaRouteHtml.includes('window.__INSECT_ROUTE_SHELL__') &&
     !aoAtsubaRouteHtml.includes('meta-styles.css') &&
     aoAtsubaRouteHtml.includes('<script data-theme-bootstrap>') &&
-    aoAtsubaRouteHtml.includes('class="profile-opening-layout') &&
-    aoAtsubaRouteHtml.includes('<div id="root" data-static-profile="insect">') &&
-    aoAtsubaRouteHtml.includes('<main class="meta-content">') &&
+    aoAtsubaRouteHtml.includes('翌春にも得られる') &&
     !/http-equiv=["']refresh["']/i.test(aoAtsubaRouteHtml) &&
     !aoAtsubaRouteHtml.includes('window.location.replace'),
   'アオアツバ reload route must expose static content and keep the React detail instead of redirecting to /meta/',
@@ -835,10 +880,11 @@ assert(
     citationCanonicalHtml.includes('rel="sponsored nofollow noopener noreferrer"'),
   'profile references must separate full bibliography text from affiliate purchase links',
 );
+const citationFallbackHtml = noScriptContent(citationCanonicalHtml);
 assert(
-  citationCanonicalHtml.includes('<span class="citation-bibliography">') &&
-    citationCanonicalHtml.includes('ISBN 978-4-05-405109-6'),
-  'canonical profile snapshots must preserve complete bibliography details',
+  citationFallbackHtml.includes('<span class="citation-bibliography">') &&
+    citationFallbackHtml.includes('ISBN 978-4-05-405109-6'),
+  'the no-JS profile must preserve complete bibliography details',
 );
 
 const englishRouteMap = englishRouteMaps.insects;
@@ -865,13 +911,7 @@ for (const section of INSECT_SECTION_CONFIGS) {
           !routeHtml.includes('window.location.replace'),
         `${locale} app route must render the React detail without redirecting: ${routePath}`,
       );
-      if (locale === 'ja' || mappedEnglishTarget) {
-        assert(
-          routeHtml.includes('<div id="root" data-static-profile="insect">') &&
-            routeHtml.includes('<main class="meta-content">'),
-          `${locale} app route with a generated profile must expose static content: ${routePath}`,
-        );
-      }
+      assertStandardProfile(routeHtml, 'insect', routePath, locale === 'ja' || Boolean(mappedEnglishTarget));
       assert(
         routeHtml.includes(SHARED_ANALYTICS_LOADER),
         `${locale} app route must include the Google Analytics loader: ${routePath}`,
