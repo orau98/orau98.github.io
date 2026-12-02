@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import Papa from 'papaparse';
-import { getPublicHostPlantNote } from '../src/utils/publicHostPlantNotes.js';
+import { getHostPlantNoteCleanup } from '../src/utils/publicHostPlantNotes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -39,7 +39,7 @@ function syncCsv({ name, normalizedPath, publicPath }) {
   let sanitizedCount = 0;
   parsed.data.forEach((row) => {
     const current = row.notes || '';
-    const sanitized = getPublicHostPlantNote(current);
+    const sanitized = getHostPlantNoteCleanup(current).note;
     if (sanitized !== current) sanitizedCount += 1;
   });
   if (sanitizedCount > 0) {

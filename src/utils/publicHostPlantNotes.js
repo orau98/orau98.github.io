@@ -77,15 +77,28 @@ export const getHostPlantNoteCleanup = (note = '') => {
   };
 };
 
+// The source ledger retains the editorial decision. Only change the matching
+// sentence in public records so adjacent evidence and source pages survive.
+const publishedWording = new Map([
+  ['本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用', ''],
+  ['Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き', ''],
+  ['YListのAcacia mollissima auct. non Willd.（モリシマアカシア）として正規化したが、原著の著者名表記とは不整合があるため原綴りを保存',
+    'YListでの表記は Acacia mollissima auct. non Willd.（モリシマアカシア）で、原著とは学名の綴りと著者名が異なる'],
+]);
+
+const publicNoteSegment = (segment) => {
+  if (/^(?:寄主植物・出現時期・生態情報は)?(?:『[^』]+』\s*[(（]\d{4}[)）]の)?原典ページを(?:再)?監査済み$/.test(segment)) return '';
+  return publishedWording.get(segment) ?? segment;
+};
+
 export const getPublicHostPlantNoteSegments = (note = '') =>
-  getHostPlantNoteCleanup(note).keptSegments;
+  getHostPlantNoteCleanup(note).keptSegments.map(publicNoteSegment).filter(Boolean);
 
 export const getPublicHostPlantNote = (note = '') =>
   getPublicHostPlantNoteSegments(note).join(' / ');
 
 export const getPublicHostPlantSectionNote = (note = '') =>
-  splitSegments(note)
-    .filter((segment) => !isInternalHostPlantNoteSegment(segment))
+  getPublicHostPlantNoteSegments(note)
     .filter((segment) => !isInternalCatalogNoteSegment(segment))
     .join(' / ');
 

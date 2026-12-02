@@ -7,6 +7,7 @@ import Papa from 'papaparse';
 
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
 import {
+  getHostPlantNoteCleanup,
   getPublicHostPlantEvidenceNotes,
   getPublicHostPlantNote,
   getPublicHostPlantSectionNote,
@@ -107,6 +108,36 @@ test('host plant section notes hide source bookkeeping and no-data placeholders'
   );
 });
 
+test('編集作業の文だけを除き、異名、文献の適用範囲、飼育結果を残す', () => {
+  const audit = '『日本産カミキリムシ』(2007)の原典ページを再監査済み';
+  assert.equal(getPublicHostPlantSectionNote('旧名 Gaurotes aureopurpurea をシノニムとして整理。' + audit + '。'),
+    '旧名 Gaurotes aureopurpurea をシノニムとして整理');
+  for (const memo of [
+    audit,
+    '本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用',
+    'Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き',
+  ]) {
+    assert.equal(getHostPlantNoteCleanup(memo).note, memo);
+    assert.equal(getPublicHostPlantNote(memo), '');
+    const notes = '基亜種の記録に基づく / ' + memo + ' / 飼育で1頭が羽化';
+    assert.deepEqual(getPublicHostPlantEvidenceNotes([{ notes }]), ['基亜種の記録に基づく', '飼育で1頭が羽化']);
+  }
+  assert.equal(getPublicHostPlantNote('該当頁 471 / 野外で摂食を確認'), '該当頁 471 / 野外で摂食を確認');
+});
+
+test('文献の判読や学名に不確かさがある記録には、その根拠を表示する', () => {
+  const insect = parseCsv('normalized_data/insects.csv').filter(row => row.insect_id === 'species-4399');
+  const note = parseCsv('normalized_data/general_notes.csv').find(row => row.record_id === 'note-1005451');
+  const moth = convertNormalizedDataToStandardFormat(insect, [], [note]).moths[0];
+  assert.match(moth.generalNotes[0].content, /奄美大島で1個体.+読み取りには不確か/);
+  assert.equal(moth.generalNotes[0].reference, note.reference);
+  const host = parseCsv('normalized_data/hostplants.csv').find(row => row.record_id === 'hostplant-SC-N64-COMP-01');
+  const published = getPublicHostPlantNote(host.notes);
+  assert.match(published, /Acacia mollisima Willd\./);
+  assert.match(published, /Acacia mollissima auct\. non Willd\./);
+  assert.match(published, /原著とは学名の綴りと著者名が異なる/);
+});
+
 test('normalized hostplant conversion does not expose OCR metadata in public records', () => {
   const converted = convertNormalizedDataToStandardFormat(
     [
@@ -116,7 +147,7 @@ test('normalized hostplant conversion does not expose OCR metadata in public rec
         scientific_name: 'Testus testus',
         family: 'Cerambycidae',
         family_jp: 'カミキリムシ科',
-        notes: '日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。',
+        notes: '日本列島の甲虫全種目録(2026)参照。『日本産カミキリムシ』(2007)の原典ページを再監査済み。',
       },
     ],
     [
@@ -159,7 +190,7 @@ test('hostplants CSV files do not contain internal OCR or cleanup notes', () => 
   ['normalized_data/hostplants.csv', 'public/hostplants.csv'].forEach((csvPath) => {
     const offenders = parseCsv(csvPath).filter((row) => {
       const notes = row.notes || '';
-      return getPublicHostPlantNote(notes) !== notes;
+      return getHostPlantNoteCleanup(notes).note !== notes;
     });
     assert.equal(
       offenders.length,

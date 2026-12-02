@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import Papa from "papaparse";
-import { getPublicHostPlantNote } from "../src/utils/publicHostPlantNotes.js";
+import { getHostPlantNoteCleanup } from "../src/utils/publicHostPlantNotes.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE_FILES = [
@@ -162,7 +162,7 @@ for (const row of source.rows) {
     // Geography, source names, evidence type, and page are already retained in
     // the structured source JSON and audit output. Only visitor-facing ecology
     // notes belong in hostplants.csv.
-    notes: getPublicHostPlantNote(row.notes || ""),
+    notes: getHostPlantNoteCleanup(row.notes).note,
   });
 }
 
