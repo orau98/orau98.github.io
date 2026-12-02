@@ -699,14 +699,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     () => resolvedPlantDetail || { family: '不明' },
     [resolvedPlantDetail],
   );
-  const [taxonomy, setTaxonomy] = useState(() => ({
-    familyJp: firstPaint ? details.family : '',
-    familyEn: firstPaint ? details.familyLatin : '',
-    orderJp: firstPaint ? details.order : '',
-    orderEn: firstPaint ? details.orderLatin : '',
-    genus: firstPaint ? details.genus : '',
-    scientificName: firstPaint ? details.scientificName : '',
-  }));
+  const [taxonomy, setTaxonomy] = useState({
+    familyJp: '', familyEn: '', orderJp: '', orderEn: '', genus: '', scientificName: '',
+  });
   const [classificationMembers, setClassificationMembers] = useState([]); // 科/目/属ページ用の構成員（植物名）
   const [showAllMembers, setShowAllMembers] = useState(false);
   // 関連昆虫カードの段階表示（一括描画だと種数の多い植物でページが極端に長くなる）
@@ -773,8 +768,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   const familyLabel = taxonomy.familyJp || details.family || details.familyName || '';
   const orderChip = buildLocalizedTaxonomyChip({
     locale,
-    japaneseName: taxonomy.orderJp,
-    scientificName: taxonomy.orderEn,
+    japaneseName: details.order || taxonomy.orderJp,
+    scientificName: details.orderLatin || taxonomy.orderEn,
   });
   const familyChip = buildLocalizedTaxonomyChip({
     locale,
@@ -835,7 +830,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       ? loadedProfile.profile
       : (profileRequestKey ? getCachedPlantProfile(profileOwnerName, profileRef) || null : null));
   const genusJapanese = normalizePlantProfileText(plantProfile?.genusJp || details.genusJp);
-  const genusLatin = normalizePlantProfileText(taxonomy.genus || details.genus || plantProfile?.genus);
+  const genusLatin = normalizePlantProfileText(details.genusScientificName || details.genus || taxonomy.genus || plantProfile?.genus);
   const genusChip = buildLocalizedTaxonomyChip({
     locale,
     japaneseName: genusJapanese,
@@ -1219,6 +1214,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     () => Array.from(new Set([...aliasNames, ...detailAliasNames].filter(Boolean))),
     [aliasNames, detailAliasNames],
   );
+  const displayAliasNames = (resolvedPlantDetail ? detailAliasNames : aliasNames)
+    .filter(name => name !== decodedPlantName && name !== canonicalPlantName && name !== canonicalName);
   const targetNames = useMemo(
     () => Array.from(new Set([decodedPlantName, canonicalName, ...relatedAliasNames].filter(Boolean))),
     [decodedPlantName, canonicalName, relatedAliasNames],
@@ -2128,14 +2125,14 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
               {japaneseReference}
             </div>
           )}
-          {!isEnglish && aliasNames.length > 0 && (
+          {!isEnglish && displayAliasNames.length > 0 && (
             <div className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-              <span className="font-medium">別名:</span> {aliasNames.join('、')}
+              <span className="font-medium">別名:</span> {displayAliasNames.join('、')}
             </div>
           )}
-          {!isEnglish && taxonomy.scientificName && (
+          {!isEnglish && plantScientificName && (
             <div className="mt-1 text-left text-slate-600 dark:text-slate-300 text-lg">
-              {formatScientificNameReact(taxonomy.scientificName)}
+              {formatScientificNameReact(plantScientificName)}
             </div>
           )}
           {observationGuide && (

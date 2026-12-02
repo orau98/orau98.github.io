@@ -36,7 +36,10 @@ const ThemeToggle = ({ theme, setTheme, locale = 'ja', variant = 'compact' }) =>
   if (!theme || !setTheme) return null;
   const isEnglish = isEnglishLocale(locale);
   const isDark = theme === 'dark';
-  const label = isDark
+  // Before the app starts, the theme bootstrap on <html> already reflects
+  // this visitor's preference. Let the same CSS select the visible icon.
+  const auto = theme === 'auto';
+  const label = auto ? (isEnglish ? 'Switch theme' : 'テーマを切り替え') : isDark
     ? (isEnglish ? 'Switch to light theme' : 'ライトテーマに切り替え')
     : (isEnglish ? 'Switch to dark theme' : 'ダークテーマに切り替え');
   const icons = ICON_CLASSES[variant] || ICON_CLASSES.compact;
@@ -47,10 +50,15 @@ const ThemeToggle = ({ theme, setTheme, locale = 'ja', variant = 'compact' }) =>
       onClick={() => setTheme(isDark ? 'light' : 'dark')}
       className={VARIANT_CLASSES[variant] || VARIANT_CLASSES.compact}
       aria-label={label}
-      aria-pressed={isDark}
+      aria-pressed={auto ? undefined : isDark}
       title={label}
     >
-      {isDark ? (
+      {auto ? (
+        <>
+          <SunIcon className={`hidden dark:block ${icons.sun}`} aria-hidden="true" />
+          <MoonIcon className={`block dark:hidden ${icons.moon}`} aria-hidden="true" />
+        </>
+      ) : isDark ? (
         <SunIcon className={icons.sun} aria-hidden="true" />
       ) : (
         <MoonIcon className={icons.moon} aria-hidden="true" />

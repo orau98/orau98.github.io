@@ -25,7 +25,7 @@ export function renderProfileFirstPaint(pathname, data) {
 
   const render = (element) => renderToStaticMarkup(<StaticRouter location={pathname}>{element}</StaticRouter>);
   return {
-    header: render(<Header {...props} locale={locale} theme="light" setTheme={() => {}} />),
+    header: render(<Header {...props} locale={locale} theme="auto" setTheme={() => {}} />),
     body: render(
       <Routes>
         <Route path={route} element={<Detail {...props} locale={locale} theme="light" firstPaint={firstPaint} />} />

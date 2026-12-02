@@ -42,6 +42,9 @@ async function readLayout(tab, container, profile, english) {
   const header = tab.getByRole('banner');
   assert.equal(await header.count(), 1, 'visible site headers');
   assert.match(await header.innerText(), english ? /Host Plants/i : /昆虫植物図鑑/, 'site brand');
+  const themeIcon = header.locator('button[title*="テーマ"] svg:visible, button[title*="theme"] svg:visible');
+  assert.equal(await themeIcon.count(), 1, 'theme toggle icon');
+  const themeColor = await themeIcon.evaluate(el => getComputedStyle(el).color);
   assert.equal(await tab.getByRole('heading', {
     name: /^(基本情報|よくある疑問|詳細説明|Overview|Summary|Frequently asked questions)$/i,
   }).count(), 0, 'visible headings from the alternate SEO layout');
@@ -55,6 +58,11 @@ async function readLayout(tab, container, profile, english) {
   } else {
     assert.match(cardText, english ? /PlantProfile/i : /解説・植物情報/);
     assert.match(cardText, /落葉高木/);
+    if (!english) {
+      const identity = compact(await body.locator('#basic-info').innerText());
+      assert.match(identity, /オオナラ、オオミノミズナラ、ナガバミズナラ/);
+      assert.match(identity, /Quercuscrispula/);
+    }
   }
 
   const crumb = body.getByRole('navigation', { name: english ? 'Breadcrumb' : 'パンくずリスト', includeHidden: true });
@@ -79,12 +87,12 @@ async function readLayout(tab, container, profile, english) {
   const detailHeading = compact(await card.locator('h2').first().innerText());
   const colors = await card.locator('h2').first().evaluate(el => [getComputedStyle(el).color, getComputedStyle(el).fontSize]);
   if (profile.type === 'moth') assert.ok(boxes.season, 'adult season appears with the host plant');
-  return { title, detailHeading, photoUrl, breadcrumb, boxes, colors };
+  return { title, detailHeading, photoUrl, breadcrumb, boxes, colors, themeColor };
 }
 
 function compare(initialLayout, current, phase) {
   assert.deepEqual(current.colors, initialLayout.colors, phase + ' heading style');
-  for (const key of ['title', 'detailHeading', 'photoUrl', 'breadcrumb']) {
+  for (const key of ['title', 'detailHeading', 'photoUrl', 'breadcrumb', 'themeColor']) {
     assert.equal(current[key], initialLayout[key], phase + ' changed ' + key);
   }
   for (const [element, reference] of Object.entries(initialLayout.boxes)) {
