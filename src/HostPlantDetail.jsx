@@ -137,7 +137,7 @@ const preparePlantGalleryImages = (images, plantName) => {
   });
 };
 
-const PlantImageGallery = ({ images, plantName = '', locale = 'ja', firstPaint = false, indexReady }) => {
+const PlantImageGallery = ({ images, plantName = '', locale = 'ja', indexReady }) => {
   const isEnglish = isEnglishLocale(locale);
   const [availableImages, setAvailableImages] = useState(
     () => indexReady ? preparePlantGalleryImages(images, plantName) : [],
@@ -259,7 +259,7 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja', firstPaint =
         )}
 
         {/* Thumbnail gallery */}
-        {!firstPaint && availableImages.length > 1 && (
+        {availableImages.length > 1 && (
           <div className="space-y-3">
             <p className="text-lg font-semibold text-emerald-700 dark:text-emerald-300">
               {isEnglish ? 'More photos' : 'その他の写真'}
@@ -2107,7 +2107,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           aria-label={isEnglish ? 'Plant photographs' : '植物の写真'}
           className={`scroll-mt-24 ${hasPlantPhotos ? 'lg:sticky lg:top-24 lg:col-span-3' : ''}`}
         >
-          <PlantImageGallery firstPaint={Boolean(firstPaint)} indexReady={plantImageIndexReady} images={plantImages} plantName={decodedPlantName} locale={locale} />
+          <PlantImageGallery indexReady={plantImageIndexReady} images={plantImages} plantName={decodedPlantName} locale={locale} />
         </section>
 
         {/* 情報セクション */}
@@ -2191,7 +2191,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
               </div>
             </section>
           )}
-          {!firstPaint && additionalPlantProfileEntries.map((entry, index) => (
+          {additionalPlantProfileEntries.map((entry, index) => (
             <section
               id={`plant-profile-additional-${index + 1}`}
               key={entry.key}

@@ -1325,7 +1325,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                   </div>
                 )}
 
-                {!firstPaint && !hasInstagramPost && additionalImageProps.length > 0 && (
+                {!hasInstagramPost && additionalImageProps.length > 0 && (
                   <div className="grid grid-cols-2 gap-3 p-3 bg-white/80 dark:bg-slate-800/80 sm:grid-cols-3">
                     {additionalImageProps.map((image, index) => (
                       <button
@@ -1338,6 +1338,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                           : `写真${index + 2}を拡大表示`}
                       >
                         <ImageWithFallback
+                          initiallyVisible={Boolean(firstPaint) || hasOpeningSnapshot}
                           src={image.src}
                           srcSet={image.srcSet}
                           sizes={image.sizes}
@@ -1492,7 +1493,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                       hostPlantsDetailed={mergedDetailed}
                       showDetailsByDefault={false}
                       maxDisplayCount={10}
-                      initialItemLimit={firstPaint ? 3 : undefined}
                       locale={locale}
                       plantDetails={plantDetails}
                     />

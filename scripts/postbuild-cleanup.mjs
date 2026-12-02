@@ -436,7 +436,7 @@ const getProfileMarkup = () => {
       // of its URL list as an inline preload when rendering to a string.
       .replace(/<link\b[^>]*\brel="preload"[^>]*\bas="image"[^>]*\/?>/gi, '')
       .replace(/ data-discover="true"/g, ''))))
-      .replace(/ class="(fP[0-9a-z]+)"(?=[\s>])/g, ' class=$1')
+      .replace(/ class="([A-Za-z_][\w-]*)"(?=[\s>])/g, ' class=$1')
       .replace(/ (aria-hidden|fill|stroke|height|width|stroke-width)="([\w.#-]+)"(?=[\s>])/g, ' $1=$2'),
     writeAssets() {
       fs.writeFileSync(path.join('dist', stylesheet), aliases.stylesheet());
@@ -513,7 +513,7 @@ const extractAnalyticsLoaderScript = (indexHtml) => {
 
 const extractThemeBootstrap = (indexHtml) => {
   const script = indexHtml.match(/<script data-theme-bootstrap>[\s\S]*?<\/script>/i)?.[0] || '';
-  return script.replace(/^[ \t]+|\n/gm, '');
+  return script.replace(/^[ \t]+/gm, '');
 };
 
 const extractSiteIconTags = (indexHtml) => {
@@ -524,7 +524,7 @@ const extractSiteIconTags = (indexHtml) => {
     .filter((tag) =>
       /\brel=["'](?:icon|alternate icon|shortcut icon|apple-touch-icon|manifest)["']/i.test(tag),
     )
-    .map((tag) => `    ${tag}`)
+    .map(tag => tag.replace(/ type="(?:image\/png|image\/svg\+xml)"/i, '').replace(/\s*\/>$/, '>'))
     .join('\n');
 };
 

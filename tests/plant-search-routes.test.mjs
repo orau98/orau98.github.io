@@ -25,7 +25,7 @@ const indexHtml = `<!doctype html><html lang="ja"><head>
 
 function writePlantRenderFixture(root) {
   const data = 'dist/assets/data-lite/';
-  write(root, 'dist/assets/index-fixture.css', '*{box-sizing:border-box}');
+  write(root, 'dist/assets/index-fixture.css', '*{box-sizing:border-box}.min-h-screen{min-height:100vh}');
   write(root, 'dist/plant_image_filenames.txt', '');
   writeJson(root, data + 'flower-visit-plants.json', {});
   writeJson(root, data + 'image-index.json', { names: [], exts: {} });

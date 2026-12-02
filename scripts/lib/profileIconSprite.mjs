@@ -54,7 +54,7 @@ export function createProfileIconSprite(spriteUrl) {
         && !/(?:url|var)\s*\(|\[&/i.test(open) && /^0 0 [\d.]+ [\d.]+$/.test(viewBox)
         && fixedDimensions(attrs) && body && containsOnlyGeometry(body)) {
       const key = viewBox + '>' + body;
-      const id = 'i' + createHash('sha256').update(key).digest('hex').slice(0, 10);
+      const id = 'i' + createHash('sha256').update(key).digest('base64url').slice(0, 5);
       const instance = open.replace(/\s+viewBox="[^"]*"/, '') + `<use href="${href}#${id}"/></svg>`;
       if (instance.length < original.length) {
         const symbol = `<symbol id="${id}" viewBox="${viewBox}">${body}</symbol>`;

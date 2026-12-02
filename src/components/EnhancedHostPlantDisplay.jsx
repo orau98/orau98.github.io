@@ -296,7 +296,7 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage }) => {
   );
 };
 
-const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {}, initialItemLimit = INITIAL_PLANT_LIMIT }) => {
+const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} }) => {
   const isEnglish = isEnglishLocale(locale);
   const [showAll, setShowAll] = useState(false);
   const headingId = useId();
@@ -330,7 +330,7 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {},
   const items = summary.families.flatMap((family) => family.hasFamilyRecord
     ? [summary.items.find((item) => item.isFamilyRecord && item.familyKey === family.key), ...family.items]
     : family.items);
-  const visibleItems = showAll ? items : items.slice(0, initialItemLimit);
+  const visibleItems = showAll ? items : items.slice(0, INITIAL_PLANT_LIMIT);
 
   return (
     <section aria-labelledby={headingId} className="min-w-0">
@@ -353,7 +353,7 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {},
           />
         ))}
       </ul>
-      {items.length > initialItemLimit && (
+      {items.length > INITIAL_PLANT_LIMIT && (
         <button
           type="button"
           onClick={() => setShowAll(!showAll)}
@@ -542,7 +542,6 @@ const EnhancedHostPlantDisplay = ({
   hostPlantsDetailed = [], 
   showDetailsByDefault = false,
   maxDisplayCount: _maxDisplayCount = 5,
-  initialItemLimit,
   locale = 'ja',
   plantDetails = {},
 }) => {
@@ -631,11 +630,11 @@ const EnhancedHostPlantDisplay = ({
   return (
     <div className="space-y-4">
       {hostGroups.length > 0 && (
-        <PlantUseList initialItemLimit={initialItemLimit} groups={hostGroups} kind="host" locale={locale} plantDetails={plantDetails} />
+        <PlantUseList groups={hostGroups} kind="host" locale={locale} plantDetails={plantDetails} />
       )}
 
       {flowerGroups.length > 0 && (
-        <PlantUseList initialItemLimit={initialItemLimit} groups={flowerGroups} kind="flower" locale={locale} plantDetails={plantDetails} />
+        <PlantUseList groups={flowerGroups} kind="flower" locale={locale} plantDetails={plantDetails} />
       )}
 
       {resourceGroups.length > 0 && (
@@ -644,7 +643,7 @@ const EnhancedHostPlantDisplay = ({
             {isEnglish ? 'Other larval resources' : '植物以外の利用資源'}
           </div>
           <div className="space-y-2">
-            {resourceGroups.slice(0, initialItemLimit).map((plantGroup, index) => (
+            {resourceGroups.map((plantGroup, index) => (
               <HostPlantDetailCard
                 key={`${plantGroup.name}-resource-${index}`}
                 plantGroup={plantGroup}

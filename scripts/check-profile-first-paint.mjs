@@ -31,7 +31,13 @@ async function readLayout(tab, container, profile, english) {
     await image.waitFor({ state: 'visible' });
     await image.evaluate(img => img.decode());
   }
-  await tab.evaluate(() => document.fonts.ready.then(() => null));
+  // The deferred application script is deliberately paused on the first pass.
+  // Global fonts.ready can wait for the whole document to finish loading.
+  await heading.evaluate(async el => {
+    const style = getComputedStyle(el);
+    await document.fonts.load(style.fontSize + ' ' + style.fontFamily, el.textContent);
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  });
   assert.equal(await tab.locator('h1:visible').count(), 1, 'visible species headings');
   const header = tab.locator('header:visible');
   assert.equal(await header.count(), 1, 'visible site headers');
@@ -113,6 +119,8 @@ async function verifyPage(browser, origin, profile, english, viewport) {
       scripts = gate();
       data = gate();
       const label = [navigation, english ? 'en' : 'ja', profile.name, viewport.width].join(' ');
+      const deadline = setTimeout(() => { void tab.close().catch(() => {}); }, 60000);
+      console.log('[profile-first-paint] checking ' + label);
       try {
         const result = navigation === 'open'
           ? await tab.goto(url, { waitUntil: 'commit' }) : await tab.reload({ waitUntil: 'commit' });
@@ -155,6 +163,7 @@ async function verifyPage(browser, origin, profile, english, viewport) {
       } catch (error) {
         throw new Error(label + ': ' + error.message, { cause: error });
       } finally {
+        clearTimeout(deadline);
         scripts.release();
         data.release();
       }

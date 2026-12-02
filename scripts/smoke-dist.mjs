@@ -193,8 +193,10 @@ function assertStandardProfile(html, kind, file, hasSourceProfile) {
   assert(h1?.[1].replace(/<[^>]*>/g, '').trim(), `${file}: missing visible detail heading`);
   if (kind === 'insect') assert(detail.includes('id="basic-info"'), `${file}: missing the insect's identity card`);
   if (hasSourceProfile) {
-    const fallback = noScriptContent(body.slice(body.indexOf(root[0])));
-    assert(/<(?:main|article|section|dl)\b/i.test(fallback), `${file}: source profile is missing from the no-JS fallback`);
+    const mainEnd = body.indexOf('</main>', body.indexOf(root[0]));
+    const fallback = noScriptContent(body.slice(mainEnd + '</main>'.length));
+    assert(fallback.replace(/<[^>]*>/g, '').trim(), `${file}: missing source text after the initial profile`);
+    assert(!/<h1\b/i.test(fallback), `${file}: the no-JS supplement repeats the page heading`);
   }
 }
 
@@ -796,12 +798,10 @@ const insectProfileSegments = [
   'aphid',
 ];
 
-const plantSeoRoutes = readDistJson('assets/data-lite/plant-seo-routes.json');
-for (const [locale, plants] of Object.entries(plantSeoRoutes)) {
-  const routeDir = locale === 'en' ? 'en/plant' : 'plant';
-  for (const [name, { canonicalName }] of Object.entries(plants)) {
-    if (name !== canonicalName) continue;
-    const file = path.join(routeDir, name, 'index.html');
+for (const routeDir of ['plant', 'en/plant']) {
+  for (const entry of fs.readdirSync(path.join(PUBLIC_DIR, routeDir), { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const file = path.join(routeDir, entry.name, 'index.html');
     if (fs.existsSync(path.join(PUBLIC_DIR, file))) {
       assertStandardProfile(readDistText(file), 'plant', file, true);
     }
@@ -860,6 +860,12 @@ for (const segment of insectProfileSegments) {
 }
 
 const aoAtsubaRouteHtml = readDistText(path.join('moth', 'アオアツバ', 'index.html'));
+const bluebottleHtml = readDistText(path.join('butterfly', 'アオスジアゲハ', 'index.html'));
+const bluebottleHostCard = elementContents(bluebottleHtml, /<[a-z]+\b[^>]*\bid="host-plants"[^>]*>/i.exec(bluebottleHtml));
+assert(
+  ['シロモジ', 'ポーポー', 'ホソバタブ', 'ヤブガラシ'].every(name => bluebottleHostCard.includes(name)),
+  'アオスジアゲハ must show its regular host and nectar lists in the initial card',
+);
 assert(
   aoAtsubaRouteHtml.includes('window.__INSECT_ROUTE_SHELL__') &&
     !aoAtsubaRouteHtml.includes('meta-styles.css') &&
