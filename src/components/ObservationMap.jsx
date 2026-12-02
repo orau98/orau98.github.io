@@ -138,9 +138,5 @@ export default function ObservationMap({ subject, related, isEnglish }) {
       className="isolate z-0 h-80 w-full rounded-lg bg-slate-100 sm:h-96" />
     {baseError && <p role="status" className="text-sm">{isEnglish ? 'Some base map tiles could not load. ' : '背景地図の一部を取得できませんでした。 '}
       <button type="button" className={actionStyle} onClick={() => setBaseAttempt(n => n + 1)}>{isEnglish ? 'Retry' : '再読み込み'}</button></p>}
-    <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-      {isEnglish ? 'Public observations in Japan include captive insects and cultivated plants. Recording effort varies and some locations are obscured. Overlapping records do not establish feeding at that site.' :
-        '日本での公開記録には、飼育された昆虫や栽培された植物の観察も含まれます。記録の多さは地域によって異なり、一部の地点は位置がぼかされています。昆虫と食草の記録が重なっても、その場所での摂食を示すものではありません。'}
-    </p>
   </div>;
 }
