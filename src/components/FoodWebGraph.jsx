@@ -275,6 +275,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   const selectionPanelRef = useRef(null);
   const listButtonRef = useRef(null);
   const pendingKeyboardFocusRef = useRef(false);
+  const pendingSettledSelectionRef = useRef(null);
   const labelBoxesRef = useRef([]);
   // ラベルを写真や丸の上に重ねないよう、各フレームのノードの占有範囲（画面座標の倍率適用後）を持つ
   const nodeBoxesRef = useRef([]);
@@ -1325,6 +1326,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     const groupId = networkGroup(node).id;
     setExpandedGroups(new Set(graphData.groups.some(group => group.id === groupId) ? [groupId] : []));
     pendingKeyboardFocusRef.current = true;
+    pendingSettledSelectionRef.current = nodeId;
     setSelectedNodeId(nodeId);
     setHoverNodeId(null);
     setNodeListOpen(false);
@@ -1336,31 +1338,32 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     else navigate(typeHint === 'plant' ? buildPlantPath(name) : buildInsectPath(insectLookup.get(name) || { name }), { state: makeDetailLinkState(location) });
   }, [focusNodeById, relationshipGraphData.nodes, navigate, insectLookup, location]);
 
+  const keepSelectionInView = useCallback((force = false) => {
+    const graph = fgRef.current;
+    const node = graphData.nodes.find(item => item.id === selectedNodeId);
+    if (!graph || !node || nodeListOpen || isPinDraggingRef.current) return;
+    if (!Number.isFinite(node.x) || !Number.isFinite(node.y)) return;
+    const point = graph.graph2ScreenCoords(node.x, node.y);
+    const margin = focusedNetworkFrame(1, 1, 1, graphSize.width, graphSize.height).width / 2 + 12;
+    const nearEdge = point.x < margin + 40 || point.x > graphSize.width - margin - 40
+      || point.y < margin + 24 || point.y > graphSize.height - margin - 24;
+    if (!force && !nearEdge) return;
+    const duration = prefersReducedMotion ? 0 : 220;
+    programmaticZoomUntilRef.current = Date.now() + duration + 150;
+    graph.centerAt(node.x, node.y, duration);
+  }, [selectedNodeId, graphData.nodes, graphSize.width, graphSize.height, prefersReducedMotion, nodeListOpen]);
+
   useEffect(() => {
     if (!selectedNodeId || nodeListOpen) return;
-    const node = graphData.nodes.find(item => item.id === selectedNodeId);
-    if (!node) return;
     const frame = requestAnimationFrame(() => {
-      if (!fgRef.current) return;
-      const graph = fgRef.current;
-      const x = node.x ?? 0;
-      const y = node.y ?? 0;
-      const point = graph.graph2ScreenCoords(x, y);
-      const margin = focusedNetworkFrame(1, 1, 1, graphSize.width, graphSize.height).width / 2 + 12;
-      const nearEdge = point.x < margin + 40 || point.x > graphSize.width - margin - 40
-        || point.y < margin + 24 || point.y > graphSize.height - margin - 24;
-      if (!isPinDraggingRef.current && (nearEdge || pendingKeyboardFocusRef.current)) {
-        const duration = prefersReducedMotion ? 0 : 220;
-        programmaticZoomUntilRef.current = Date.now() + duration + 150;
-        graph.centerAt(x, y, duration);
-      }
+      keepSelectionInView(pendingKeyboardFocusRef.current);
       if (pendingKeyboardFocusRef.current) {
         pendingKeyboardFocusRef.current = false;
         selectionPanelRef.current?.focus({ preventScroll: true });
       }
     });
     return () => cancelAnimationFrame(frame);
-  }, [selectedNodeId, graphData.nodes, graphSize.width, graphSize.height, prefersReducedMotion, nodeListOpen]);
+  }, [selectedNodeId, nodeListOpen, keepSelectionInView]);
 
   useEffect(() => {
     if (!selectedNodeId || !isCompactPanel || nodeListOpen || isPinDraggingRef.current) return;
@@ -1473,6 +1476,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   }, [selectedNodeId]);
 
   const markUserInteracted = useCallback(() => {
+    pendingSettledSelectionRef.current = null;
     hasUserInteractedRef.current = true;
   }, []);
 
@@ -1489,6 +1493,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
       setExpandedGroups(previous => new Set([...previous, node.id]));
       return;
     }
+    pendingSettledSelectionRef.current = node.id;
     setNodeListOpen(false);
     setSelectedNodeId(prev => (prev === node.id ? null : node.id));
     setHoverNodeId(null);
@@ -2541,6 +2546,12 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
             }}
             onEngineStop={() => {
               if (!fgRef.current) return;
+              // Expanding a family from the list can move the selected node after its initial pan.
+              if (selectedNodeId && pendingSettledSelectionRef.current === selectedNodeId) {
+                pendingSettledSelectionRef.current = null;
+                keepSelectionInView();
+                return;
+              }
               if (hasUserInteractedRef.current) return;
               const runFit = () => {
                 if (!fgRef.current) return;

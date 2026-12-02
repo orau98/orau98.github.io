@@ -29,9 +29,9 @@ document.querySelector('#run').onclick=async()=>{
   const canvas=()=>root.querySelector('[data-network-canvas]').getBoundingClientRect();
   const panel=()=>root.querySelector('[data-network-inspector]');
   const inside=(inner,outer)=>inner.top>=outer.top-1&&inner.left>=outer.left-1&&inner.bottom<=outer.bottom+1&&inner.right<=outer.right+1;
-  assert('counts preserve source',root.querySelector('[data-network-counts]').textContent.includes(plant?'関係 77/77':'関係 8/8'),root.querySelector('[data-network-counts]').textContent);
   assert('canvas has usable height',canvas().height>=180,Math.round(canvas().height)+'px');
   const before=canvas().height;named('表示設定').click();await wait(150);
+  assert('counts preserve source',root.querySelector('[data-network-counts]').textContent.includes(plant?'関係 77/77':'関係 8/8'),root.querySelector('[data-network-counts]').textContent);
   assert('settings do not push down graph',Math.abs(canvas().height-before)<1);
   named('設定を閉じる').click();named('種の一覧').click();await wait(300);
   assert('all species remain in list',root.querySelectorAll('[data-network-list] button[aria-pressed]').length===(plant?78:9));
@@ -52,7 +52,10 @@ document.querySelector('#run').onclick=async()=>{
   assert('mobile description uses page flow without an internal scrollbar',+frame.width>=900||panel().scrollHeight<=panel().clientHeight+1);
   const relations=panel().querySelector('details');
   assert('mobile relationship list starts folded',+frame.width>=900||!relations.open);
-  named('表示設定').click();
+  if (+frame.width < 900) {
+    assert('graph and primary action share the viewport',canvas().top>=-1&&detail.getBoundingClientRect().bottom<=frame.contentWindow.innerHeight+1);
+  }
+  named('表示設定').click();await wait(150);
   assert('one zoom-in control',buttons().filter(button=>button.getAttribute('aria-label')==='拡大').length===1);
   const photoSize=root.querySelector('select[aria-label="写真サイズ"]');
   assert('larger photos are the default',photoSize?.value==='large');
