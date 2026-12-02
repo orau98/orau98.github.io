@@ -8,6 +8,14 @@ const JAPAN = '6737';
 export const mapColors = { insect: '#c04a08', plant: '#006f79' };
 const ancestors = { insect: 47158, plant: 47126 };
 const rankWords = { subsp: 'subspecies', ssp: 'subspecies', var: 'variety', f: 'form' };
+const plantObservationRanks = ['species', 'subspecies', 'variety', 'form', 'hybrid'];
+// iNaturalist moved the former Q. crispula (359971) to this variety (1609986).
+// Keep the map on the narrow Mizunara concept, including when only its old binomial is supplied.
+const acceptedPlantNames = new Map([
+  ['species:Quercus crispula', 'Quercus mongolica crispula'],
+  ['variety:Quercus crispula crispula', 'Quercus mongolica crispula'],
+  ['variety:Quercus mongolica grosseserrata', 'Quercus mongolica crispula'],
+]);
 const plantRanks = { 科: 'family', 属: 'genus', 目: 'order' };
 const plantRankNames = new WeakMap();
 
@@ -52,7 +60,7 @@ export function taxonQuery({ kind, scientificName, label = '' }) {
     if (/^[ァ-ヶー・]+$/u.test(stem)) return { name: label, rank, vernacular: true };
     return null;
   }
-  if (!raw && kind === 'plant' && /^[ァ-ヶー・]+$/u.test(label) && isUnambiguousPlantAlias(label)) {
+  if (!raw && kind === 'plant' && canSearchJapaneseName(label)) {
     return { name: label, rank: 'species', vernacular: true };
   }
   if (kind === 'insect') {
@@ -61,31 +69,40 @@ export function taxonQuery({ kind, scientificName, label = '' }) {
     const [genus, , species, subspecies] = parts;
     return { name: [genus, species, subspecies].filter(Boolean).join(' '), rank: subspecies ? 'subspecies' : 'species' };
   }
-  // Keep the infraspecific epithet and its rank. A parent species can cover a
-  // different set of observations from the variety recorded in the host list.
+  // Prefer the specific infraspecific epithet and rank recorded in the host list.
   // YList includes author citations both before and after infraspecific ranks.
   // Exclude qualifiers and cultivated groups before removing author tokens.
   if (/\b(?:cv|group|sensu|auct|non|cf|aff)\b|['"‘’]/i.test(raw)) return null;
   const botanical = raw.split(' ').filter((word, index) => index < 2 ||
     !/^(?:\(?[A-Z][\p{L}.()-]*|et|ex|&|\d{4})$/u.test(word)).join(' ');
-  const match = /^([A-Z][a-z-]+) (?:([×x]) ?)?([a-z][a-z-]+)(?: (subsp|ssp|var|f)\.? ([a-z][a-z-]+))?$/.exec(botanical);
+  const match = /^([A-Z][a-z-]+) (?:([×x]) ?)?([a-z][a-z-]+)((?: (?:subsp|ssp|var|f)\.? [a-z][a-z-]+)*)$/.exec(botanical);
   if (!match || ['sp', 'cf', 'aff', 'spp'].includes(match[3])) return null;
-  const [, genus, hybrid, species, rankWord, epithet] = match;
-  return { name: [genus, hybrid && '×', species, epithet].filter(Boolean).join(' '), rank: rankWords[rankWord] || (hybrid ? 'hybrid' : 'species') };
+  const [, genus, hybrid, species, suffix] = match;
+  const levels = [...suffix.matchAll(/ (subsp|ssp|var|f)\.? ([a-z][a-z-]+)/g)];
+  const botanicalRank = levels.length ? rankWords[levels.at(-1)[1]] : hybrid ? 'hybrid' : 'species';
+  // Intermediate nominotypical epithets add no search term. Keep a distinct
+  // intermediate name so that it cannot accidentally trigger a species fallback.
+  const epithets = levels.filter((level, i) => i === levels.length - 1 || level[2] !== species).map(level => level[2]);
+  return { name: [genus, hybrid && '×', species, ...epithets].filter(Boolean).join(' '), rank: botanicalRank };
 }
 
 const comparableName = (name) => String(name || '').toLowerCase()
   .replace(/\b(?:ssp|subsp|var|f)\.?\s+/g, '').replace(/\s+[x×]\s*/g, ' × ').replace(/\s+/g, ' ').trim();
 
-export function matchTaxon(results, query, kind) {
+function exactMatches(results, query, kind) {
   const expected = comparableName(query.name);
   const nameMatches = taxon => query.vernacular
     ? taxon.preferred_common_name === query.name || (query.rank !== 'species' && taxon.matched_term === query.name)
     : comparableName(taxon.name) === expected || comparableName(taxon.matched_term) === expected;
-  const matches = results.filter(taxon => taxon.is_active && Number.isInteger(taxon.id)
+  return results.filter(taxon => taxon.is_active && Number.isInteger(taxon.id)
     && taxon.ancestor_ids?.includes(ancestors[kind])
-    && (taxon.rank === query.rank || (query.rank === 'hybrid' && taxon.rank === 'species'))
+    && (taxon.rank === query.rank || (query.rank === 'hybrid' && taxon.rank === 'species')
+      || (kind === 'plant' && query.vernacular && query.rank === 'species' && plantObservationRanks.includes(taxon.rank)))
     && nameMatches(taxon));
+}
+
+export function matchTaxon(results, query, kind) {
+  const matches = exactMatches(results, query, kind);
   return matches.length === 1 ? matches[0] : null;
 }
 
@@ -116,15 +133,48 @@ async function json(url, signal) {
   return data;
 }
 
-export async function resolveTaxon(query, kind, signal) {
+function canSearchJapaneseName(label) {
+  return /^[ァ-ヶー・]+$/u.test(label) && isUnambiguousPlantAlias(label);
+}
+
+async function searchTaxa(term, ranks, kind, signal, japanese = false) {
+  const params = new URLSearchParams({ q: term, taxon_id: ancestors[kind], is_active: 'true', rank: ranks, per_page: japanese ? '100' : '30' });
+  if (japanese) params.set('locale', 'ja');
+  const data = await json(API + '/taxa?' + params, signal);
+  return data.total_results === data.results.length ? data.results : null;
+}
+
+export async function resolveTaxon(query, kind, signal, label = '') {
+  const accepted = kind === 'plant' && acceptedPlantNames.get(query.rank + ':' + query.name);
+  if (accepted) query = { name: accepted, rank: 'variety' };
   // iNaturalist tokenizes 属/科/目 separately and can return thousands of
   // unrelated taxa for that character. Match the complete name after search.
   const term = query.vernacular && plantRanks[query.name.slice(-1)] === query.rank ? query.name.slice(0, -1) : query.name;
-  const params = new URLSearchParams({ q: term, taxon_id: ancestors[kind], is_active: 'true', rank: query.rank === 'hybrid' ? 'hybrid,species' : query.rank, per_page: '30' });
-  if (query.vernacular) params.set('locale', 'ja');
-  const data = await json(API + '/taxa?' + params, signal);
-  if (data.total_results > data.results.length) return null;
-  return matchTaxon(data.results, query, kind);
+  const ranks = kind === 'plant' && query.vernacular && query.rank === 'species'
+    ? plantObservationRanks.join(',') : query.rank === 'hybrid' ? 'hybrid,species' : query.rank;
+  const results = await searchTaxa(term, ranks, kind, signal, query.vernacular);
+  const exact = exactMatches(results || [], query, kind);
+  if (exact.length) return exact.length === 1 ? exact[0] : null;
+  if (kind !== 'plant' || query.vernacular || !canSearchJapaneseName(label)
+    || !plantObservationRanks.includes(query.rank)) return null;
+
+  const alternatives = await searchTaxa(label, plantObservationRanks.join(','), kind, signal, true);
+  if (!alternatives) return null;
+  const japanese = alternatives.filter(t => t.is_active && Number.isInteger(t.id) && t.ancestor_ids?.includes(ancestors.plant)
+    && t.preferred_common_name === label);
+  if (query.rank === 'species' || query.rank === 'hybrid') return matchTaxon(japanese, query, kind);
+  const parts = query.name.split(' ');
+  const binomial = parts.slice(0, 2).join(' ');
+  const terminalName = binomial + ' ' + parts.at(-1);
+  // The same named taxon can be catalogued as a subspecies or a variety.
+  // Require the Japanese name AND the scientific name, including the final epithet.
+  const lower = japanese.filter(t => (t.rank === query.rank || (query.rank !== 'form' && ['variety', 'subspecies'].includes(t.rank)))
+    && [t.name, t.matched_term].some(n => comparableName(n) === comparableName(terminalName)));
+  if (lower.length) return lower.length === 1 ? lower[0] : null;
+  if (!results || parts.length !== 3 || parts[1] !== parts[2] || accepted) return null;
+  if (japanese.some(t => t.rank !== 'species' && comparableName(t.name).startsWith(comparableName(binomial) + ' '))) return null;
+  const parent = japanese.filter(t => t.rank === 'species' && comparableName(t.name) === comparableName(binomial));
+  return parent.length === 1 ? { ...parent[0], speciesWide: true } : null;
 }
 
 function observationParams(taxonId) {

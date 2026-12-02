@@ -102,3 +102,76 @@ test('grid, point and Explore links target the same taxon and Japanese mappable 
   assert.equal(explore.searchParams.get('swlat'), '34.40000');
   assert.equal(explore.searchParams.get('verifiable'), 'any');
 });
+
+function plantTaxon(id, name, rank, commonName) {
+  return { id, name, rank, ...(commonName && { preferred_common_name: commonName }), is_active: true, ancestor_ids: [47126] };
+}
+
+function mockTaxonSearch(t, responses) {
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async url => {
+    const params = new URL(url).searchParams;
+    const q = params.get('q');
+    calls.push(q);
+    assert.equal(params.get('taxon_id'), '47126');
+    if (/^[ァ-ヶー]+$/u.test(q)) assert.equal(params.get('locale'), 'ja');
+    assert.ok(Object.hasOwn(responses, q), 'unexpected search: ' + q);
+    const results = responses[q];
+    return Response.json({ total_results: results.length, results });
+  });
+  return calls;
+}
+
+test('Mizunara on plant and insect pages resolves to its active, narrow variety', async t => {
+  const narrow = plantTaxon(1609986, 'Quercus mongolica crispula', 'variety', 'Japanese oak');
+  const calls = mockTaxonSearch(t, { 'Quercus mongolica crispula': [narrow] });
+  const details = { ミズナラ: { scientificName: 'Quercus crispula var. crispula' } };
+  const [host] = hostMapOptions({ hostPlants: ['ミズナラ'] }, [], details);
+  for (const subject of [host, plantMapSubject('ミズナラ', details), plantMapSubject('ミズナラ', {}, 'Quercus crispula Blume')]) {
+    const taxon = await resolveTaxon(taxonQuery(subject), 'plant', undefined, subject.label);
+    assert.deepEqual(taxon, narrow);
+    assert.equal(new URL(observationsLink(taxon.id)).searchParams.get('taxon_id'), '1609986');
+  }
+  assert.deepEqual(calls, ['Quercus mongolica crispula']);
+});
+
+test('Asebi uses the named variety even when the source calls it a subspecies', async t => {
+  const variety = plantTaxon(1114995, 'Pieris japonica japonica', 'variety', 'アセビ');
+  mockTaxonSearch(t, { 'Pieris japonica japonica': [], アセビ: [
+    plantTaxon(127181, 'Pieris japonica', 'species', 'アセビ(広義)'), variety,
+    { ...variety, id: 2, ancestor_ids: [47158] }, { ...variety, id: 3, is_active: false },
+  ] });
+  assert.deepEqual(await resolveTaxon({ name: variety.name, rank: 'subspecies' }, 'plant', undefined, 'アセビ'), variety);
+});
+
+test('the exact variety wins even with no observations or Japanese common name', async t => {
+  const variety = { ...plantTaxon(1663490, 'Phellodendron amurense amurense', 'variety'), observations_count: 0 };
+  mockTaxonSearch(t, { 'Phellodendron amurense amurense': [
+    plantTaxon(441997, 'Phellodendron amurense wilsonii', 'variety'), variety,
+  ] });
+  assert.deepEqual(await resolveTaxon({ name: variety.name, rank: 'variety' }, 'plant', undefined, 'キハダ'), variety);
+});
+
+test('only nominotypical plants can show explicitly species-wide records', async t => {
+  const parent = plantTaxon(67539, 'Clerodendrum trichotomum', 'species', 'クサギ');
+  mockTaxonSearch(t, { 'Clerodendrum trichotomum trichotomum': [], 'Clerodendrum trichotomum esculentum': [], クサギ: [
+    plantTaxon(42, 'Clerodendrum bungei', 'species', 'ボタンクサギ'), parent,
+  ] });
+  const resolve = name => resolveTaxon({ name, rank: 'variety' }, 'plant', undefined, 'クサギ');
+  assert.deepEqual(await resolve('Clerodendrum trichotomum trichotomum'), { ...parent, speciesWide: true });
+  assert.equal(await resolve('Clerodendrum trichotomum esculentum'), null);
+});
+
+test('nested botanical ranks preserve distinct intermediate names and the final rank', () => {
+  const q = scientificName => taxonQuery({ kind: 'plant', scientificName });
+  assert.deepEqual(q('Quercus serrata subsp. serrata var. serrata'), { name: 'Quercus serrata serrata', rank: 'variety' });
+  assert.deepEqual(q('Boehmeria nivea var. concolor f. nipononivea'), { name: 'Boehmeria nivea concolor nipononivea', rank: 'form' });
+});
+
+test('a Japanese-only plant label can name a variety but ambiguous names remain unresolved', () => {
+  const query = taxonQuery({ kind: 'plant', label: 'ミズナラ' });
+  const variety = plantTaxon(1609986, 'Quercus mongolica crispula', 'variety', 'ミズナラ');
+  const parent = plantTaxon(1, 'Quercus mongolica', 'species', 'ミズナラ（広義）');
+  assert.equal(matchTaxon([parent, variety], query, 'plant'), variety);
+  assert.equal(matchTaxon([variety, { ...parent, preferred_common_name: 'ミズナラ' }], query, 'plant'), null);
+});

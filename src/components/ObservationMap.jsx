@@ -13,7 +13,7 @@ function optionLabel(taxon, isEnglish) {
 }
 
 function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerButton }) {
-  const { kind } = subject;
+  const { kind, label: japaneseName } = subject;
   const query = taxonQuery(subject);
   const name = query?.name;
   const rank = query?.rank;
@@ -32,7 +32,7 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
     async function load() {
       let taxon;
       try {
-        taxon = await resolveTaxon({ name, rank, vernacular }, kind, controller.signal);
+        taxon = await resolveTaxon({ name, rank, vernacular }, kind, controller.signal, japaneseName);
         if (!active) return;
         if (!taxon) {
           setResult({ status: 'unmatched' });
@@ -49,7 +49,7 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
     }
     load();
     return () => { active = false; clearTimeout(timeout); controller.abort(); };
-  }, [name, rank, vernacular, kind, attempt]);
+  }, [name, rank, vernacular, kind, japaneseName, attempt]);
 
   const id = result?.taxon?.id;
   const empty = result?.count === 0;
@@ -76,6 +76,7 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   else status = isEnglish ? 'Loading…' : '照合中…';
 
   const label = optionLabel(subject, isEnglish);
+  const scope = result?.taxon?.speciesWide ? (isEnglish ? 'Species-wide' : '種全体') : '';
   const role = kind === 'insect' ? (isEnglish ? 'Insect' : '昆虫') : (isEnglish ? 'Host plant' : '食草');
   return <div className="min-w-0 border-l-4 pl-3 pr-1" style={{ borderColor: mapColors[kind] }}>
     <div className="flex items-center justify-between gap-2">
@@ -97,8 +98,9 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
     </div>
     <div className="flex flex-wrap items-center gap-x-3 text-sm leading-6 text-ink-muted">
       <span role="status">
+        {scope && <span title={result.taxon.name}>{scope} · </span>}
         {id && (result?.count != null && !tileError) ? <a href={observationsLink(id)} target="_blank" rel="noopener noreferrer"
-          aria-label={label + (isEnglish ? ' · Japanese records on iNaturalist' : 'の国内記録をiNaturalistで見る')}
+          aria-label={[label, scope, isEnglish ? 'Japanese records on iNaturalist' : 'の国内記録をiNaturalistで見る'].filter(Boolean).join(isEnglish ? ' · ' : '')}
           className="inline-flex items-center gap-1 underline underline-offset-2">
           {status}<ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
         </a> : status}
