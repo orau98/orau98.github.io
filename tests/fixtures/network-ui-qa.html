@@ -48,14 +48,19 @@ document.querySelector('#run').onclick=async()=>{
   const detail=named('詳細ページへ →');
   assert('detail action visible inside inspector',Boolean(detail)&&inside(detail.getBoundingClientRect(),panel().getBoundingClientRect()));
   assert('canvas remains usable with inspector',canvas().height>=180,Math.round(canvas().height)+'px');
-  named('全体表示').click();await wait(500);
+  assert('no duplicate image in the selected species description',!panel().querySelector('img'));
+  assert('mobile description uses page flow without an internal scrollbar',+frame.width>=900||panel().scrollHeight<=panel().clientHeight+1);
+  const relations=panel().querySelector('details');
+  assert('mobile relationship list starts folded',+frame.width>=900||!relations.open);
+  named('表示設定').click();
   assert('one zoom-in control',buttons().filter(button=>button.getAttribute('aria-label')==='拡大').length===1);
   const photoSize=root.querySelector('select[aria-label="写真サイズ"]');
   assert('larger photos are the default',photoSize?.value==='large');
   photoSize.value='extra-large';photoSize.dispatchEvent(new frame.contentWindow.Event('change',{bubbles:true}));await wait(500);
   assert('photo size can change independently',photoSize.value==='extra-large'&&root.querySelector('[data-network-counts]').textContent.includes(plant?'関係 77/77':'関係 8/8'));
+  named('設定を閉じる').click();
   const preview=root.querySelector('[data-network-photo-preview]');
-  assert('selected species has a photo preview',Boolean(preview));
+  assert('selected species has a photo preview',Boolean(preview)&&root.querySelector('[data-network-canvas]').contains(preview));
   if(preview){
     preview.focus();preview.click();await wait(500);
     const dialog=doc.querySelector('[role=dialog]');
@@ -78,6 +83,8 @@ document.querySelector('#run').onclick=async()=>{
     assert('Escape closes preview and restores focus',!doc.querySelector('[role=dialog]')&&doc.activeElement===preview);
   }
   assert('detail footer stays inside the inspector after photo preview',inside(detail.getBoundingClientRect(),panel().getBoundingClientRect()));
+  named('全体表示').click();await wait(500);
+  assert('fit view clears selection',!panel());
   root.scrollIntoView({block:'start'});
   result.textContent=JSON.stringify({width:frame.width,plant,passed:checks.filter(check=>check.pass).length,total:checks.length,checks},null,2);
 };

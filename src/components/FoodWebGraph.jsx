@@ -21,7 +21,7 @@ import { buildPlantPath } from '../utils/siteTaxonomy';
 import InfoPopover from './InfoPopover';
 import ImageWithFallback from './ImageWithFallback';
 import ImageModal from './ImageModal';
-import { networkGroup, groupNetwork, searchNetworkNodes, fitNetworkBounds, NETWORK_PHOTO_SIZES, networkNodeRadius, coverNetworkImage, networkPreviewCandidates } from '../utils/networkView.js';
+import { networkGroup, groupNetwork, searchNetworkNodes, fitNetworkBounds, NETWORK_PHOTO_SIZES, networkNodeRadius, coverNetworkImage, focusedNetworkFrame, networkPreviewCandidates } from '../utils/networkView.js';
 
 // ネットワーク図: 画像がある種はサムネで表示。画像が無い場合は従来の円にフォールバック。
 // 依存の fetch 失敗や画像読み込み失敗があっても必ず描画が続くように防御的に実装。
@@ -275,7 +275,6 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   const selectionPanelRef = useRef(null);
   const listButtonRef = useRef(null);
   const pendingKeyboardFocusRef = useRef(false);
-  const pendingNodeFocusRef = useRef(false);
   const labelBoxesRef = useRef([]);
   // ラベルを写真や丸の上に重ねないよう、各フレームのノードの占有範囲（画面座標の倍率適用後）を持つ
   const nodeBoxesRef = useRef([]);
@@ -697,7 +696,6 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   const [selectedNodeId, setSelectedNodeId] = useState(null);
   const [labelMode, setLabelMode] = useState('auto'); // auto | all | none
   const [relationFilter, setRelationFilter] = useState('all');
-  const [panelCollapsed, setPanelCollapsed] = useState(false);
   const [nodeListOpen, setNodeListOpen] = useState(false);
   const [pinVersion, setPinVersion] = useState(0);
   const [isPinDragging, setIsPinDragging] = useState(false);
@@ -750,10 +748,6 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     mq.addListener(update);
     return () => mq.removeListener(update);
   }, []);
-
-  useEffect(() => {
-    setPanelCollapsed(false);
-  }, [selectedNodeId]);
 
   // 画像インデックスの読み込みは useInsectImageIndex / usePlantImageFilenames が担う
 
@@ -1028,7 +1022,6 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     return {
       chargeStrength: isCompactPanel ? -170 : nodeCount > 28 ? -250 : -220,
       denseLabelThreshold: isCompactPanel ? 12 : 16,
-      focusZoom: isCompactPanel ? 1.85 : nodeCount > 28 ? 1.7 : 2,
       minimumZoom: 0.01
     };
   }, [graphData.nodes.length, isCompactPanel]);
@@ -1331,7 +1324,6 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     hasUserInteractedRef.current = true;
     const groupId = networkGroup(node).id;
     setExpandedGroups(new Set(graphData.groups.some(group => group.id === groupId) ? [groupId] : []));
-    pendingNodeFocusRef.current = true;
     pendingKeyboardFocusRef.current = true;
     setSelectedNodeId(nodeId);
     setHoverNodeId(null);
@@ -1350,17 +1342,38 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     if (!node) return;
     const frame = requestAnimationFrame(() => {
       if (!fgRef.current) return;
-      programmaticZoomUntilRef.current = Date.now() + 600;
-      fgRef.current.centerAt(node.x || 0, node.y || 0, 280);
-      if (pendingNodeFocusRef.current) fgRef.current.zoom(Math.min(2.1, graphLayoutMetrics.focusZoom), 280);
-      pendingNodeFocusRef.current = false;
+      const graph = fgRef.current;
+      const x = node.x ?? 0;
+      const y = node.y ?? 0;
+      const point = graph.graph2ScreenCoords(x, y);
+      const margin = focusedNetworkFrame(1, 1, 1, graphSize.width, graphSize.height).width / 2 + 12;
+      const nearEdge = point.x < margin + 40 || point.x > graphSize.width - margin - 40
+        || point.y < margin + 24 || point.y > graphSize.height - margin - 24;
+      if (!isPinDraggingRef.current && (nearEdge || pendingKeyboardFocusRef.current)) {
+        const duration = prefersReducedMotion ? 0 : 220;
+        programmaticZoomUntilRef.current = Date.now() + duration + 150;
+        graph.centerAt(x, y, duration);
+      }
       if (pendingKeyboardFocusRef.current) {
         pendingKeyboardFocusRef.current = false;
         selectionPanelRef.current?.focus({ preventScroll: true });
       }
     });
     return () => cancelAnimationFrame(frame);
-  }, [selectedNodeId, graphData.nodes, graphSize.width, graphSize.height, graphLayoutMetrics.focusZoom, nodeListOpen]);
+  }, [selectedNodeId, graphData.nodes, graphSize.width, graphSize.height, prefersReducedMotion, nodeListOpen]);
+
+  useEffect(() => {
+    if (!selectedNodeId || !isCompactPanel || nodeListOpen || isPinDraggingRef.current) return;
+    const frame = requestAnimationFrame(() => {
+      const panel = selectionPanelRef.current;
+      const viewport = window.visualViewport;
+      const bottom = viewport ? viewport.offsetTop + viewport.height : window.innerHeight;
+      if (panel && panel.getBoundingClientRect().bottom > bottom) {
+        panel.scrollIntoView({ block: 'nearest', behavior: prefersReducedMotion ? 'instant' : 'smooth' });
+      }
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [selectedNodeId, isCompactPanel, nodeListOpen, prefersReducedMotion]);
 
   const beginProgrammaticZoom = useCallback((ms) => {
     programmaticZoomUntilRef.current = Math.max(programmaticZoomUntilRef.current, Date.now() + ms);
@@ -1399,7 +1412,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
 
   // Refitting after panel/viewport changes keeps labels inside the actual canvas.
   useEffect(() => {
-    if (selectedNodeId || pendingNodeFocusRef.current || hasUserInteractedRef.current) return;
+    if (selectedNodeId || hasUserInteractedRef.current) return;
     const frame = requestAnimationFrame(() => fitGraphToViewport(220));
     return () => cancelAnimationFrame(frame);
   }, [fitGraphToViewport, selectedNodeId]);
@@ -1468,6 +1481,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
       setExpandedGroups(previous => new Set([...previous, node.id]));
       return;
     }
+    setNodeListOpen(false);
     setSelectedNodeId(prev => (prev === node.id ? null : node.id));
     setHoverNodeId(null);
   }, [markUserInteracted]);
@@ -1526,7 +1540,8 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   };
 
   // node renderer with image fallback
-  const nodeCanvasObject = useCallback((node, ctx, globalScale) => {
+  const focusedNode = selectedNodeId && !nodeListOpen ? graphData.nodes.find(node => node.id === selectedNodeId) : null;
+  const drawNode = useCallback((node, ctx, globalScale, focused = false) => {
     ctx.save();
     ctx.globalAlpha = 1;
     const drawLabel = (x, y, label, { dim = false, below = false, gap = 4, emphasis = false } = {}) => {
@@ -1644,17 +1659,28 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     const foundUrl = ensureImage(node.imgCandidates);
     const img = foundUrl ? imageCacheRef.current[foundUrl] : null;
 
-    // glow
-    ctx.save();
-    // 主役に直接つながらない種（tier 2）の光の輪は控えめにして、食草などを埋もれさせない
-    ctx.globalAlpha = alpha * (node.tier === 2 ? 0.16 : 0.35);
-    ctx.fillStyle = colors[node.type] || '#94a3b8';
-    ctx.beginPath();
-    ctx.arc(node.x, node.y, radius * 1.5, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
+    const frame = focused ? focusedNetworkFrame(img?.naturalWidth, img?.naturalHeight, globalScale, graphSize.width, graphSize.height) : null;
+    const markerRadius = frame && !img ? frame.width / 2 : radius;
 
-    if (img) {
+    if (!focused) {    ctx.save();
+      // 主役に直接つながらない種（tier 2）の光の輪は控えめにして、食草などを埋もれさせない
+      ctx.globalAlpha = alpha * (node.tier === 2 ? 0.16 : 0.35);
+      ctx.fillStyle = colors[node.type] || '#94a3b8';
+      ctx.beginPath();
+      ctx.arc(node.x, node.y, radius * 1.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    if (focused && img) {
+      const left = node.x - frame.width / 2;
+      const top = node.y - frame.height / 2;
+      ctx.fillStyle = isDark ? '#0f172a' : '#fff';
+      ctx.fillRect(left, top, frame.width, frame.height);
+      ctx.drawImage(img, left, top, frame.width, frame.height);
+      ctx.strokeStyle = isDark ? '#5eead4' : '#0f766e';
+      ctx.lineWidth = 2 / globalScale;
+      ctx.strokeRect(left, top, frame.width, frame.height);
+    } else if (img) {
       ctx.save();
       ctx.beginPath();
       ctx.arc(node.x, node.y, radius, 0, Math.PI * 2);
@@ -1671,7 +1697,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
       ctx.stroke();
     } else {
       ctx.beginPath();
-      ctx.arc(node.x, node.y, radius, 0, Math.PI * 2);
+      ctx.arc(node.x, node.y, markerRadius, 0, Math.PI * 2);
       ctx.fillStyle = colors[node.type] || '#94a3b8';
       ctx.globalAlpha = alpha;
       ctx.fill();
@@ -1697,7 +1723,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
       }
     }
 
-    if (isCurrent) {
+    if (isCurrent && !focused) {
       ctx.save();
       ctx.lineWidth = 2.2 / Math.sqrt(globalScale);
       ctx.strokeStyle = isDark ? 'rgba(248,250,252,0.9)' : 'rgba(15,23,42,0.85)';
@@ -1712,21 +1738,39 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
         dim,
         // 中心（原点付近）から遠い側にラベルを出すことで、リンクや内側ノードとの重なりを減らす
         below: (node.y ?? 0) >= 0,
-        gap: radius * (isCurrent ? 1.45 : 1.15) + 3 / globalScale,
-        emphasis: isCurrent
+        gap: (frame ? frame.height / 2 : radius * (isCurrent ? 1.45 : 1.15)) + 4 / globalScale,
+        emphasis: isCurrent || focused
       });
     }
     ctx.restore();
   }, [photoSize, hoverNodeId, activeNodeId, graphData.nodes.length, graphLayoutMetrics.denseLabelThreshold, graphSize.width, graphSize.height, highlightNodeIds, isDark, isEnglish, labelMode, primaryNeighborIds, selectedNodeId]);
 
+  // Draw the selected species last so another node cannot obscure its photo.
+  const nodeCanvasObject = useCallback((node, ctx, scale) => {
+    if (node !== focusedNode) drawNode(node, ctx, scale);
+  }, [drawNode, focusedNode]);
+  const drawFocusedNode = useCallback((ctx, scale) => {
+    if (focusedNode) drawNode(focusedNode, ctx, scale, true);
+  }, [drawNode, focusedNode]);
+
   const nodePointerAreaPaint = useCallback((node, color, ctx, globalScale) => {
+    if (node === focusedNode) {
+      const url = node.imgCandidates?.find(candidate => imageCacheRef.current[candidate]);
+      const img = imageCacheRef.current[url];
+      const frame = focusedNetworkFrame(img?.naturalWidth, img?.naturalHeight, globalScale, graphSize.width, graphSize.height);
+      const width = Math.max(frame.width, 44 / globalScale);
+      const height = Math.max(frame.height, 44 / globalScale);
+      ctx.fillStyle = color;
+      ctx.fillRect(node.x - width / 2, node.y - height / 2, width, height);
+      return;
+    }
     // Include the circular photo and its halo, with a minimum 44px touch target.
     const radius = Math.max(networkNodeRadius(node, photoSize) * 1.5, 22 / globalScale);
     ctx.fillStyle = color;
     ctx.beginPath();
     ctx.arc(node.x, node.y, radius, 0, Math.PI * 2);
     ctx.fill();
-  }, [photoSize]);
+  }, [photoSize, focusedNode, graphSize.width, graphSize.height]);
 
   // zoom controls
   const zoomIn = useCallback(() => {
@@ -1741,9 +1785,12 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   }, [markUserInteracted]);
   const resetView = useCallback(() => {
     if (!fgRef.current) return;
-    markUserInteracted();
-    fitGraphToViewport(400);
-  }, [fitGraphToViewport, markUserInteracted]);
+    hasUserInteractedRef.current = false;
+    setSelectedNodeId(null);
+    setHoverNodeId(null);
+    setNodeListOpen(false);
+    fitGraphToViewport(prefersReducedMotion ? 0 : 240);
+  }, [fitGraphToViewport, prefersReducedMotion]);
   // touch interactions: long-press to pin-drag
   const cancelLongPress = useCallback(() => {
     if (longPressTimerRef.current) {
@@ -2196,7 +2243,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   );
 
   const selectionPanelContent = selectedNode ? (
-    <div className="flex h-full min-h-0 flex-col">
+    <div className="min-w-0">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
@@ -2216,7 +2263,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
                 {isEnglish ? 'Pinned' : '固定中'}
               </span>
             )}
-            <h3 className="font-bold truncate">{selectedNode.name}</h3>
+            <h3 className="break-words font-bold">{selectedNode.name}</h3>
           </div>
           <div className="mt-1 text-xs text-slate-600 dark:text-slate-300">
             {selectedNode.type.startsWith('plant') ? (() => {
@@ -2240,20 +2287,10 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
           )}
         </div>
         <div className="flex items-center gap-1">
-          {isCompactPanel && (
-            <button
-              type="button"
-              className="shrink-0 px-2 py-1 rounded-md text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/40 hover:bg-white dark:hover:bg-slate-800"
-              onClick={() => setPanelCollapsed((prev) => !prev)}
-              aria-label={panelCollapsed ? (isEnglish ? 'Show details' : '詳細を表示') : (isEnglish ? 'Collapse' : '縮小')}
-            >
-              {panelCollapsed ? (isEnglish ? 'Details' : '詳細') : (isEnglish ? 'Collapse' : '縮小')}
-            </button>
-          )}
           <button
             type="button"
-            className="shrink-0 p-2 -m-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-300 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
-            onClick={() => { setSelectedNodeId(null); listButtonRef.current?.focus(); }}
+            className="grid h-11 w-11 -m-2 shrink-0 place-items-center rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-300 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
+            onClick={() => { setSelectedNodeId(null); listButtonRef.current?.focus({ preventScroll: true }); }}
             aria-label={isEnglish ? 'Clear selection' : '選択を解除'}
             title={isEnglish ? 'Clear' : '解除'}
           >
@@ -2262,135 +2299,123 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
         </div>
       </div>
 
-      {!panelCollapsed && (
-        <>
-          <div className={`mt-3 min-h-0 flex-1 ${isCompactPanel ? 'overflow-y-auto pr-1' : 'overflow-y-auto'}`}>
-            {selectedNode.imgCandidates?.length > 0 && <button
-              type="button"
-              data-network-photo-preview
-              className="mb-3 block w-full rounded-lg border border-slate-200 bg-slate-50 p-1 text-xs text-slate-700 hover:border-emerald-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200"
-              onClick={() => setPhotoPreview({ id: selectedNode.id, label: selectedNode.name, alt: `${selectedNode.name}${isEnglish ? ' photograph' : 'の写真'}`, src: selectedNode.imgCandidates[0], originalCandidates: networkPreviewCandidates(selectedNode.imgCandidates) })}
-              aria-label={isEnglish ? `Enlarge photograph of ${selectedNode.name}` : `${selectedNode.name}の写真を大きく表示`}
-            >
-              <ImageWithFallback candidates={selectedNode.imgCandidates} alt="" className={isCompactPanel ? 'h-24 w-full' : 'h-44 w-full'} fit="contain" loading="eager" />
-              <span className="block py-1">{isEnglish ? 'Enlarge photograph' : '写真を大きく表示'}</span>
-            </button>}
-            <div className="space-y-2">
-              {selectedNode.type.startsWith('insect') ? (
-                <div className="space-y-3">
-                  <div>
-                    <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1">{isEnglish ? 'Host plants' : '食草・寄主植物'}</div>
-                    {selectedInsectHostPlants.length === 0 ? (
-                      <div className="text-xs text-slate-500 dark:text-slate-400">{isEnglish ? 'Unknown / not recorded' : '不明 / 未登録'}</div>
-                    ) : (
-                      <div className="flex flex-wrap gap-1.5">
-                        {selectedInsectHostPlants.map((p, idx) => (
-                          <button
-                            type="button"
-                            key={`host-${p.name}_${p.part}_${idx}`}
-                            onClick={() => focusNodeByName(p.name, 'plant')}
-                            className="inline-flex items-center px-2 py-0.5 rounded-full text-xs border bg-slate-50 border-slate-200 text-slate-700 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700"
-                            title={isEnglish ? `Focus ${p.name}` : `${p.name}を表示`}
-                          >
-                            {p.name}{p.part ? `（${p.part}）` : ''}
-                          </button>
-                        ))}
-                      </div>
-                    )}
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          className={`min-h-11 px-3 py-2 rounded-lg text-sm font-semibold border shadow-sm ${
+            selectedNodePinned
+              ? 'border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-200 dark:hover:bg-indigo-900/40'
+              : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/50 dark:text-slate-100 dark:hover:bg-slate-800'
+          }`}
+          onClick={() => {
+            if (!selectedNode) return;
+            if (selectedNodePinned) {
+              unpinNodeById(selectedNode.id);
+            } else {
+              pinNodeById(selectedNode.id);
+            }
+          }}
+        >
+          {selectedNodePinned ? (isEnglish ? 'Unpin' : '固定解除') : (isEnglish ? 'Pin' : '固定する')}
+        </button>
+        {pinnedNodeCount > 1 && (
+          <button
+            type="button"
+            className="px-3 py-2 rounded-lg text-[12px] font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/50 dark:text-slate-100 dark:hover:bg-slate-800"
+            onClick={clearPinnedNodes}
+          >
+            {isEnglish ? 'Unpin all' : '全固定解除'}
+          </button>
+        )}
+        <button
+          type="button"
+          className={`order-first min-h-11 px-3 py-2 rounded-lg text-sm font-semibold text-white shadow ${selectedNode.type.startsWith('plant') ? 'bg-emerald-600 hover:bg-emerald-700' : 'bg-sky-600 hover:bg-sky-700'}`}
+          onClick={() => {
+            if (!selectedNode) return;
+            if (selectedNode.type.startsWith('insect')) {
+              const path = selectedNode.raw?.path || buildInsectPath(selectedNode.raw || { name: selectedNode.name });
+              navigate(path, { state: makeDetailLinkState(location) });
+            } else {
+              navigate(buildPlantPath(selectedNode.name), { state: makeDetailLinkState(location) });
+            }
+          }}
+        >
+          {isEnglish ? 'View details →' : '詳細ページへ →'}
+        </button>
+      </div>
+      <details key={selectedNode.id + ':' + isCompactPanel} open={!isCompactPanel} className="mt-3 border-t border-line pt-1">
+        <summary className="cursor-pointer py-2 text-sm font-medium text-ink-muted">
+          {isEnglish ? 'Related species' : '関係する種'}
+        </summary>
+        <div className="space-y-2">
+          {selectedNode.type.startsWith('insect') ? (
+            <div className="space-y-3">
+              <div>
+                <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1">{isEnglish ? 'Host plants' : '食草・寄主植物'}</div>
+                {selectedInsectHostPlants.length === 0 ? (
+                  <div className="text-xs text-slate-500 dark:text-slate-400">{isEnglish ? 'Unknown / not recorded' : '不明 / 未登録'}</div>
+                ) : (
+                  <div className="flex flex-wrap gap-1.5">
+                    {selectedInsectHostPlants.map((p, idx) => (
+                      <button
+                        type="button"
+                        key={`host-${p.name}_${p.part}_${idx}`}
+                        onClick={() => focusNodeByName(p.name, 'plant')}
+                        className="inline-flex items-center px-2 py-0.5 rounded-full text-xs border bg-slate-50 border-slate-200 text-slate-700 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700"
+                        title={isEnglish ? `Focus ${p.name}` : `${p.name}を表示`}
+                      >
+                        {p.name}{p.part ? `（${p.part}）` : ''}
+                      </button>
+                    ))}
                   </div>
+                )}
+              </div>
 
-                  <div>
-                    <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1">{isEnglish ? 'Flower visits' : '訪花'}</div>
-                    {selectedInsectFlowerPlants.length === 0 ? (
-                      <div className="text-xs text-slate-500 dark:text-slate-400">{isEnglish ? 'Unknown / not recorded' : '不明 / 未登録'}</div>
-                    ) : (
-                      <div className="flex flex-wrap gap-1.5">
-                        {selectedInsectFlowerPlants.map((p, idx) => (
-                          <button
-                            type="button"
-                            key={`flower-${p.name}_${p.part}_${idx}`}
-                            onClick={() => focusNodeByName(p.name, 'plant')}
-                            className="inline-flex items-center px-2 py-0.5 rounded-full text-xs border bg-amber-50 border-amber-200 text-amber-700 dark:bg-amber-950/40 dark:border-amber-900/60 dark:text-amber-200 hover:bg-amber-100 dark:hover:bg-amber-900/40"
-                            title={isEnglish ? `Focus ${p.name}` : `${p.name}を表示`}
-                          >
-                            {p.name}{p.part ? `（${p.part}）` : ''}
-                          </button>
-                        ))}
-                      </div>
-                    )}
+              <div>
+                <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1">{isEnglish ? 'Flower visits' : '訪花'}</div>
+                {selectedInsectFlowerPlants.length === 0 ? (
+                  <div className="text-xs text-slate-500 dark:text-slate-400">{isEnglish ? 'Unknown / not recorded' : '不明 / 未登録'}</div>
+                ) : (
+                  <div className="flex flex-wrap gap-1.5">
+                    {selectedInsectFlowerPlants.map((p, idx) => (
+                      <button
+                        type="button"
+                        key={`flower-${p.name}_${p.part}_${idx}`}
+                        onClick={() => focusNodeByName(p.name, 'plant')}
+                        className="inline-flex items-center px-2 py-0.5 rounded-full text-xs border bg-amber-50 border-amber-200 text-amber-700 dark:bg-amber-950/40 dark:border-amber-900/60 dark:text-amber-200 hover:bg-amber-100 dark:hover:bg-amber-900/40"
+                        title={isEnglish ? `Focus ${p.name}` : `${p.name}を表示`}
+                      >
+                        {p.name}{p.part ? `（${p.part}）` : ''}
+                      </button>
+                    ))}
                   </div>
-                </div>
+                )}
+              </div>
+            </div>
+          ) : (
+            <div>
+              <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1">{isEnglish ? 'Insects using this plant' : 'この植物を利用する昆虫'}</div>
+              {selectedPlantInsects.length === 0 ? (
+                <div className="text-xs text-slate-500 dark:text-slate-400">{isEnglish ? 'Unknown / not recorded' : '不明 / 未登録'}</div>
               ) : (
-                <div>
-                  <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-1">{isEnglish ? 'Insects using this plant' : 'この植物を利用する昆虫'}</div>
-                  {selectedPlantInsects.length === 0 ? (
-                    <div className="text-xs text-slate-500 dark:text-slate-400">{isEnglish ? 'Unknown / not recorded' : '不明 / 未登録'}</div>
-                  ) : (
-                    <div className="flex flex-wrap gap-1.5">
-                      {selectedPlantInsects.map((name, idx) => (
-                        <button
-                          type="button"
-                          key={`${name}_${idx}`}
-                          onClick={() => focusNodeByName(name, 'insect')}
-                          className="inline-flex items-center px-2 py-0.5 rounded-full text-xs border bg-slate-50 border-slate-200 text-slate-700 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700"
-                          title={isEnglish ? `Focus ${name}` : `${name}を表示`}
-                        >
-                          {name}
-                        </button>
-                      ))}
-                    </div>
-                  )}
+                <div className="flex flex-wrap gap-1.5">
+                  {selectedPlantInsects.map((name, idx) => (
+                    <button
+                      type="button"
+                      key={`${name}_${idx}`}
+                      onClick={() => focusNodeByName(name, 'insect')}
+                      className="inline-flex items-center px-2 py-0.5 rounded-full text-xs border bg-slate-50 border-slate-200 text-slate-700 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700"
+                      title={isEnglish ? `Focus ${name}` : `${name}を表示`}
+                    >
+                      {name}
+                    </button>
+                  ))}
                 </div>
               )}
             </div>
-          </div>
-
-          <div className={`mt-4 flex flex-wrap items-center gap-2 ${isCompactPanel ? 'justify-start' : 'justify-end'}`}>
-            <button
-              type="button"
-              className={`px-3 py-2 rounded-lg text-[12px] font-semibold border shadow-sm ${
-                selectedNodePinned
-                  ? 'border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-200 dark:hover:bg-indigo-900/40'
-                  : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/50 dark:text-slate-100 dark:hover:bg-slate-800'
-              }`}
-              onClick={() => {
-                if (!selectedNode) return;
-                if (selectedNodePinned) {
-                  unpinNodeById(selectedNode.id);
-                } else {
-                  pinNodeById(selectedNode.id);
-                }
-              }}
-            >
-              {selectedNodePinned ? (isEnglish ? 'Unpin' : '固定解除') : (isEnglish ? 'Pin' : '固定する')}
-            </button>
-            {pinnedNodeCount > 1 && (
-              <button
-                type="button"
-                className="px-3 py-2 rounded-lg text-[12px] font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/50 dark:text-slate-100 dark:hover:bg-slate-800"
-                onClick={clearPinnedNodes}
-              >
-                {isEnglish ? 'Unpin all' : '全固定解除'}
-              </button>
-            )}
-            <button
-              type="button"
-              className={`px-3 py-2 rounded-lg text-[12px] font-semibold text-white shadow ${isCompactPanel ? 'order-first' : ''} ${selectedNode.type.startsWith('plant') ? 'bg-emerald-600 hover:bg-emerald-700' : 'bg-sky-600 hover:bg-sky-700'}`}
-              onClick={() => {
-                if (!selectedNode) return;
-                if (selectedNode.type.startsWith('insect')) {
-                  const path = selectedNode.raw?.path || buildInsectPath(selectedNode.raw || { name: selectedNode.name });
-                  navigate(path, { state: makeDetailLinkState(location) });
-                } else {
-                  navigate(buildPlantPath(selectedNode.name), { state: makeDetailLinkState(location) });
-                }
-              }}
-            >
-              {isEnglish ? 'View details →' : '詳細ページへ →'}
-            </button>
-          </div>
-        </>
-      )}
+          )}
+        </div>
+      </details>
     </div>
   ) : null;
 
@@ -2411,7 +2436,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   const zoomButtonClass = 'flex h-9 w-9 items-center justify-center text-sm font-semibold text-slate-700 hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-emerald-600 dark:text-slate-200 dark:hover:bg-slate-800';
 
   return (
-    <div data-network-root className="flex h-full min-h-0 w-full flex-col rounded-xl border border-slate-200 bg-slate-50 text-slate-800 shadow-md dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+    <div data-network-root className="flex h-auto min-[900px]:h-full min-h-0 w-full flex-col rounded-xl border border-slate-200 bg-slate-50 text-slate-800 shadow-md dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
       <div data-network-toolbar className="relative z-20 shrink-0 space-y-2 border-b border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900">
         <div className="flex items-center gap-2">
           <label className="min-w-0 flex-1">
@@ -2448,7 +2473,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
         </div>}
       </div>
       <div className={`flex min-h-0 flex-1 ${isCompactPanel ? 'flex-col' : 'flex-row'}`}>
-        <div ref={containerRef} data-network-canvas className={`food-web-graph-touch relative min-h-0 min-w-0 flex-1 overflow-hidden ${isCompactPanel && touchGraphActive ? 'food-web-graph-touch--active ring-2 ring-inset ring-emerald-500' : ''}`} style={{ cursor: graphCursor }} role="region" aria-label={graphAriaLabel} onWheelCapture={handleGraphWheelCapture} onPointerDownCapture={handlePointerDownCapture} onPointerMoveCapture={handlePointerMoveCapture} onPointerUpCapture={handlePointerUpCapture} onPointerCancelCapture={handlePointerUpCapture} onClick={activateDesktopZoom} onMouseLeave={deactivateDesktopZoom}>
+        <div ref={containerRef} data-network-canvas className={`food-web-graph-touch relative min-h-0 min-w-0 max-[899px]:h-[clamp(12rem,42svh,24rem)] min-[900px]:flex-1 overflow-hidden ${isCompactPanel && touchGraphActive ? 'food-web-graph-touch--active ring-2 ring-inset ring-emerald-500' : ''}`} style={{ cursor: graphCursor }} role="region" aria-label={graphAriaLabel} onWheelCapture={handleGraphWheelCapture} onPointerDownCapture={handlePointerDownCapture} onPointerMoveCapture={handlePointerMoveCapture} onPointerUpCapture={handlePointerUpCapture} onPointerCancelCapture={handlePointerUpCapture} onClick={activateDesktopZoom} onMouseLeave={deactivateDesktopZoom}>
           <div aria-live="polite" aria-atomic="true" className="sr-only">{selectedNodeAnnouncement}</div>
           <ForceGraph2D
             ref={fgRef}
@@ -2468,6 +2493,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
                   return { id: node.id, current, left: node.x * globalScale - r, right: node.x * globalScale + r, top: node.y * globalScale - r, bottom: node.y * globalScale + r };
                 });
             }}
+            onRenderFramePost={drawFocusedNode}
             nodeCanvasObject={nodeCanvasObject}
             nodePointerAreaPaint={nodePointerAreaPaint}
             onNodeHover={handleNodeHover}
@@ -2519,6 +2545,12 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
             }}
           />
 
+          {focusedNode?.imgCandidates?.length > 0 && <button
+            type="button" data-fg-ui data-network-photo-preview
+            className="absolute bottom-2 left-2 z-10 min-h-11 rounded-lg border border-line bg-surface px-3 text-xs font-semibold text-ink shadow-sm"
+            onClick={() => setPhotoPreview({ id: focusedNode.id, label: focusedNode.name, alt: focusedNode.name, src: focusedNode.imgCandidates[0], originalCandidates: networkPreviewCandidates(focusedNode.imgCandidates) })}
+            aria-label={isEnglish ? `Enlarge photograph of ${focusedNode.name}` : `${focusedNode.name}の写真を大きく表示`}
+          >{isEnglish ? 'Enlarge photo' : '写真を拡大'}</button>}
           {isCompactPanel && (
             <button
               type="button"
@@ -2551,10 +2583,10 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
           data-network-inspector
           aria-label={nodeListOpen ? (isEnglish ? 'Species list' : '種の一覧') : (isEnglish ? 'Selected species details' : '選択した種の詳細')}
           className={`min-h-0 shrink-0 overflow-hidden border-slate-200 bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-700 dark:bg-slate-900 ${isCompactPanel
-            ? (panelCollapsed && !nodeListOpen ? 'h-[128px] border-t' : 'h-[240px] border-t')
-            : 'w-[310px] border-l'}`}
+            ? (nodeListOpen ? 'h-[240px] border-t' : 'border-t')
+            : 'w-[310px] overflow-y-auto border-l'}`}
         >
-          {nodeListOpen ? nodeListPanel : <div className="h-full min-h-0 p-4">{selectionPanelContent}</div>}
+          {nodeListOpen ? nodeListPanel : <div className="px-4 py-3">{selectionPanelContent}</div>}
         </aside>}
       </div>
       {photoPreview && typeof document !== 'undefined' && createPortal(<ImageModal image={photoPreview} isOpen onClose={() => setPhotoPreview(null)} locale={isEnglish ? 'en' : 'ja'} />, document.body)}

@@ -33,6 +33,18 @@ export const coverNetworkImage = (width, height, radius) => {
   return { x: -width * scale / 2, y: -height * scale / 2, width: width * scale, height: height * scale };
 };
 
+// The selected photo fits inside a screen-sized frame even in a dense graph.
+// Return graph coordinates so drawing and pointer picking use the same bounds.
+export const focusedNetworkFrame = (imageWidth, imageHeight, scale, canvasWidth, canvasHeight) => {
+  const limit = Math.max(1, Math.min(148, canvasWidth * 0.36, canvasHeight * 0.5)) / scale;
+  if (!(imageWidth > 0 && imageHeight > 0)) {
+    const diameter = Math.min(limit, 44 / scale);
+    return { width: diameter, height: diameter };
+  }
+  const ratio = limit / Math.max(imageWidth, imageHeight);
+  return { width: imageWidth * ratio, height: imageHeight * ratio };
+};
+
 export const networkPreviewCandidates = (candidates = []) => {
   const resolution = url => Number(url.match(/\.(\d+)\.(?:avif|webp|jpe?g|png)(?:[?#]|$)/i)?.[1] || 2048);
   return [...new Set(candidates.filter(Boolean))].sort((a, b) => resolution(b) - resolution(a));
