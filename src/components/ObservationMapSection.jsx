@@ -1,24 +1,28 @@
-import { Suspense, useState } from 'react';
+import { Suspense, useRef } from 'react';
+import { MapIcon } from '@heroicons/react/24/outline';
 import lazyWithRetry from '../utils/lazyWithRetry';
+import useNearViewport from '../hooks/useNearViewport';
 
 const ObservationMap = lazyWithRetry(() => import('./ObservationMap'));
 
 export default function ObservationMapSection({ subject, related, isEnglish }) {
-  const [open, setOpen] = useState(false);
+  const section = useRef(null);
+  const near = useNearViewport(section, { rootMargin: '180px' });
+  const loading = <div aria-busy="true" className="grid min-h-80 place-items-center bg-surface-raised text-sm text-ink-muted">
+    {isEnglish ? 'Loading map…' : '地図を読み込んでいます…'}
+  </div>;
   return (
-    <section id="observation-map" className="my-6 scroll-mt-24 overflow-hidden rounded-card border border-line bg-surface shadow-e1">
-      <h2>
-        <button type="button" aria-expanded={open} aria-controls="observation-map-body" onClick={() => setOpen(!open)}
-          className="flex w-full items-center justify-between gap-3 p-4 text-left font-semibold text-slate-800 hover:bg-slate-50 dark:text-slate-100 dark:hover:bg-slate-800 sm:p-5">
-          {isEnglish ? 'iNaturalist observation map of Japan' : '日本の観察記録マップ（iNaturalist）'}
-          <span aria-hidden="true" className="text-xl">{open ? '−' : '＋'}</span>
-        </button>
-      </h2>
-      <div id="observation-map-body" hidden={!open}>
-        {open && <Suspense fallback={<p role="status" className="p-4">{isEnglish ? 'Loading map…' : '地図を読み込んでいます…'}</p>}>
-          <ObservationMap subject={subject} related={related()} isEnglish={isEnglish} />
-        </Suspense>}
-      </div>
+    <section ref={section} id="observation-map" className="my-6 scroll-mt-24 overflow-hidden rounded-card border border-line bg-surface shadow-e1">
+      <header className="flex items-center justify-between gap-2 border-b border-line px-4 py-3 sm:px-5">
+        <h2 className="flex items-center gap-2 text-lg font-semibold text-ink">
+          <MapIcon aria-hidden="true" className="h-5 w-5 text-brand-700" />
+          {isEnglish ? 'Observations in Japan' : '日本の観察記録マップ'}
+        </h2>
+        <span lang="en" className="text-sm text-ink-muted">iNaturalist</span>
+      </header>
+      {near ? <Suspense fallback={loading}>
+        <ObservationMap subject={subject} related={related()} isEnglish={isEnglish} />
+      </Suspense> : loading}
     </section>
   );
 }

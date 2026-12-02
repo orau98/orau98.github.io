@@ -465,6 +465,7 @@ async function checkObservationMaps(browser, origin) {
     try {
       const tab = await context.newPage();
       const requests = [];
+      const fallbackTaxon = 990001;
       const headers = { 'Access-Control-Allow-Origin': '*' };
       const tile = { contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII=', 'base64') };
       const baseTiles = [];
@@ -477,25 +478,33 @@ async function checkObservationMaps(browser, origin) {
         const url = new URL(route.request().url());
         requests.push(url);
         if (url.pathname === '/v1/taxa') {
-          const results = records.filter(r => r.name === url.searchParams.get('q'))
-            .map(r => ({ ...r, is_active: true, rank: 'species' }));
-          return route.fulfill({ headers, json: { total_results: results.length, results } });
+          const name = url.searchParams.get('q');
+          const known = records.find(r => r.name === name);
+          const taxon = known || { name, id: fallbackTaxon, ancestor_ids: [Number(url.searchParams.get('taxon_id'))] };
+          const result = { ...taxon, preferred_common_name: name, is_active: true, rank: url.searchParams.get('rank') };
+          return route.fulfill({ headers, json: { total_results: 1, results: [result] } });
         }
         if (url.pathname === '/v1/observations') {
           const record = records.find(r => String(r.id) === url.searchParams.get('taxon_id'));
-          return route.fulfill({ headers, json: { total_results: record?.count || 0, results: [] } });
+          return route.fulfill({ headers, json: { total_results: record?.count ?? 7, results: [] } });
         }
         return route.fulfill(tile);
       });
       await tab.goto(origin + scenario.path);
       const section = tab.locator('#observation-map');
-      const open = section.getByRole('button', { name: /iNaturalist/ });
-      await open.waitFor();
-      if (requests.length) throw new Error('閉じている地図がiNaturalistに接続した');
-      await open.click();
-      const select = section.getByRole('combobox');
-      await select.locator('option[value="' + scenario.option + '"]').waitFor({ state: 'attached' });
-      await select.selectOption(scenario.option);
+      await section.scrollIntoViewIfNeeded();
+      // Opening the map requires neither a choice nor another tap.
+      const picker = section.getByRole('button', { name: /^(食草|昆虫)を変更/ });
+      await picker.waitFor();
+      await tab.waitForFunction(() => {
+        const layers = document.querySelectorAll('#observation-map img.leaflet-tile-loaded[src*="taxon_id="]');
+        return new Set([...layers].map(tile => new URL(tile.src).searchParams.get('taxon_id'))).size === 2;
+      });
+      await picker.click();
+      const dialog = section.getByRole('dialog');
+      await dialog.getByRole('searchbox').fill(scenario.second);
+      await dialog.getByRole('button', { name: scenario.second, exact: true }).click();
+      await dialog.waitFor({ state: 'hidden' });
       for (const record of records) {
         await section.getByText('国内 ' + record.count + ' 件', { exact: true }).waitFor();
         await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + record.id + '"]').first().waitFor();
