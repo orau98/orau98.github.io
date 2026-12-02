@@ -19,7 +19,7 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   const rank = query?.rank;
   const vernacular = query?.vernacular;
   const [result, setResult] = useState(null);
-  const [visible, setVisible] = useState(true);
+  const [layerChoice, setLayerChoice] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const [tileError, setTileError] = useState(false);
 
@@ -52,6 +52,10 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   }, [name, rank, vernacular, kind, japaneseName, attempt]);
 
   const id = result?.taxon?.id;
+  const speciesWide = result?.taxon?.speciesWide === true;
+  // A species layer may include other varieties in Japan. Only draw it after
+  // the reader explicitly selects that broader scope for the resolved taxon.
+  const visible = id && layerChoice?.id === id ? layerChoice.visible : !speciesWide;
   const empty = result?.count === 0;
   useEffect(() => {
     if (empty || result?.status === 'unmatched') onEmpty?.(subject.key);
@@ -76,7 +80,8 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   else status = isEnglish ? 'Loading…' : '照合中…';
 
   const label = optionLabel(subject, isEnglish);
-  const scope = result?.taxon?.speciesWide ? (isEnglish ? 'Species-wide' : '種全体') : '';
+  const scope = speciesWide ? (isEnglish ? 'Species-wide' : '種全体') : '';
+  const toggleLabel = speciesWide ? (isEnglish ? 'Show whole species' : '種全体を表示') : '';
   const role = kind === 'insect' ? (isEnglish ? 'Insect' : '昆虫') : (isEnglish ? 'Host plant' : '食草');
   return <div className="min-w-0 border-l-4 pl-3 pr-1" style={{ borderColor: mapColors[kind] }}>
     <div className="flex items-center justify-between gap-2">
@@ -91,16 +96,18 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
           <span className="truncate">{label}</span><ChevronDownIcon aria-hidden="true" className="h-4 w-4 shrink-0" />
         </button> : <div className="py-1 font-semibold leading-snug text-ink">{label}</div>}
       </div>
-      <label className="inline-flex min-h-11 min-w-11 shrink-0 cursor-pointer items-center justify-center">
-        <input type="checkbox" aria-label={label} checked={visible} onChange={e => setVisible(e.target.checked)}
+      <label className="inline-flex min-h-11 min-w-11 shrink-0 cursor-pointer items-center justify-center gap-1 text-xs text-ink-muted">
+        {toggleLabel}
+        <input type="checkbox" aria-label={toggleLabel ? label + ' · ' + toggleLabel : label} checked={visible} disabled={!id}
+          onChange={e => setLayerChoice({ id, visible: e.target.checked })}
           className="h-5 w-5 cursor-pointer" style={{ accentColor: mapColors[kind] }} />
       </label>
     </div>
     <div className="flex flex-wrap items-center gap-x-3 text-sm leading-6 text-ink-muted">
       <span role="status">
-        {scope && <span title={result.taxon.name}>{scope} · </span>}
         {id && (result?.count != null && !tileError) ? <a href={observationsLink(id)} target="_blank" rel="noopener noreferrer"
           aria-label={[label, scope, isEnglish ? 'Japanese records on iNaturalist' : 'の国内記録をiNaturalistで見る'].filter(Boolean).join(isEnglish ? ' · ' : '')}
+          title={speciesWide ? result.taxon.name : undefined}
           className="inline-flex items-center gap-1 underline underline-offset-2">
           {status}<ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
         </a> : status}
