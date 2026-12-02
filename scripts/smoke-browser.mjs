@@ -518,7 +518,9 @@ async function checkObservationMaps(browser, origin) {
       await section.locator('img[src*="taxon_id=' + secondId + '"]').first().waitFor({ state: 'detached' });
       await toggle.check();
       await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + secondId + '"]').first().waitFor();
-      const links = await section.locator('a[href^="https://www.inaturalist.org/observations?"]').evaluateAll(nodes => nodes.map(n => n.href));
+      await section.locator('img.leaflet-tile-loaded[src*="/points/"][src*="taxon_id=145586"]').first().waitFor();
+      await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=332459"]').first().waitFor();
+      const links = await section.getByRole('link', { name: /の国内記録をiNaturalistで見る$/ }).evaluateAll(nodes => nodes.map(n => n.href));
       const urls = [...requests.filter(u => u.pathname !== '/v1/taxa'), ...links.map(link => new URL(link))];
       if (links.length !== 2 || urls.some(u => u.searchParams.get('place_id') !== '6737' || u.searchParams.get('mappable') !== 'true')) {
         throw new Error('観察タイル・件数・元記録の日本フィルターが一致しない');

@@ -59,13 +59,12 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   useEffect(() => {
     setTileError(false);
     if (!map || !id || !visible || empty) return;
-    const options = { bounds: [[19, 121], [47, 155]], noWrap: true, opacity: 0.78, zIndex: kind === 'insect' ? 410 : 405 };
-    const layers = [
-      L.tileLayer(tileUrl(id, kind, 'grid'), { ...options, maxZoom: 8 }),
-      L.tileLayer(tileUrl(id, kind, 'points'), { ...options, minZoom: 9, maxZoom: 18 }),
-    ];
-    for (const layer of layers) layer.on('tileerror', () => setTileError(true)).addTo(map);
-    return () => { for (const layer of layers) layer.off().remove(); };
+    // Points sit above plant grid cells, so coincident records retain both symbols.
+    const layer = L.tileLayer(tileUrl(id, kind, kind === 'insect' ? 'points' : 'grid'), {
+      bounds: [[19, 121], [47, 155]], noWrap: true, maxZoom: 18,
+      opacity: kind === 'insect' ? 0.9 : 0.65, zIndex: kind === 'insect' ? 410 : 405,
+    }).on('tileerror', () => setTileError(true)).addTo(map);
+    return () => { layer.off().remove(); };
   }, [id, kind, map, visible, empty, attempt]);
 
   let status;
@@ -81,10 +80,13 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   return <div className="min-w-0 border-l-4 pl-3 pr-1" style={{ borderColor: mapColors[kind] }}>
     <div className="flex items-center justify-between gap-2">
       <div className="min-w-0">
-        <div className="text-xs font-medium text-ink-muted">{role}</div>
+        <div className="flex items-center gap-1.5 text-xs font-medium text-ink-muted">
+          <span aria-hidden="true" className={'h-2.5 w-2.5 ' + (kind === 'insect' ? 'rounded-full' : '')} style={{ background: mapColors[kind] }} />
+          {role}
+        </div>
         {onPick ? <button type="button" ref={pickerButton} onClick={onPick} aria-haspopup="dialog"
           aria-label={(isEnglish ? 'Change ' + role.toLowerCase() : role + 'を変更') + '（' + label + '）'}
-          className="inline-flex min-h-9 max-w-full items-center gap-1 rounded-md border border-line-strong bg-surface px-2 text-left font-semibold text-ink hover:bg-surface-raised">
+          className="inline-flex min-h-11 max-w-full items-center gap-1 rounded-md border border-line-strong bg-surface px-2 text-left font-semibold text-ink hover:bg-surface-raised">
           <span className="truncate">{label}</span><ChevronDownIcon aria-hidden="true" className="h-4 w-4 shrink-0" />
         </button> : <div className="py-1 font-semibold leading-snug text-ink">{label}</div>}
       </div>
@@ -94,13 +96,17 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
       </label>
     </div>
     <div className="flex flex-wrap items-center gap-x-3 text-sm leading-6 text-ink-muted">
-      <span role="status">{status}</span>
+      <span role="status">
+        {id && (result?.count != null && !tileError) ? <a href={observationsLink(id)} target="_blank" rel="noopener noreferrer"
+          aria-label={label + (isEnglish ? ' · Japanese records on iNaturalist' : 'の国内記録をiNaturalistで見る')}
+          className="inline-flex items-center gap-1 underline underline-offset-2">
+          {status}<ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
+        </a> : status}
+      </span>
       {(tileError || result?.status === 'error' || result?.status === 'countError') &&
         <button type="button" onClick={() => setAttempt(n => n + 1)} className={actionStyle}>{isEnglish ? 'Retry' : '再読み込み'}</button>}
-      {id && <a href={observationsLink(id, bounds)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-ink-muted underline underline-offset-2"
-        aria-label={label + (isEnglish ? ' · View on iNaturalist' : 'の記録をiNaturalistで見る')}>
+      {id && (bounds || result?.status === 'countError' || tileError) && <a href={observationsLink(id, bounds)} target="_blank" rel="noopener noreferrer" className={actionStyle}>
         {bounds ? (isEnglish ? 'In this area' : 'この範囲の記録') : (isEnglish ? 'Records' : '観察記録')}
-        <ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
       </a>}
     </div>
   </div>;
@@ -190,7 +196,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
     </dialog>
     <div className="relative isolate">
       <div ref={container} role="region" aria-label={isEnglish ? 'Observation locations in Japan' : '日本の観察地点'}
-        className="isolate z-0 h-[22rem] w-full bg-slate-100 sm:h-[27rem]" />
+        className="isolate z-0 h-[min(25rem,60svh)] min-h-72 w-full bg-slate-100 sm:h-[27rem]" />
       {bounds && <button type="button" onClick={() => map?.fitBounds(japanBounds, { padding: [6, 6] })}
         className="absolute right-3 top-3 inline-flex min-h-10 items-center gap-1 rounded-control border border-line bg-surface px-3 text-sm font-medium text-ink shadow-e1">
         <ArrowsPointingOutIcon aria-hidden="true" className="h-4 w-4" />{isEnglish ? 'Japan' : '全国表示'}
