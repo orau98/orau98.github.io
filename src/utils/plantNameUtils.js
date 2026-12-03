@@ -106,3 +106,10 @@ export default {
   normalizePlantName,
   extractFamilyFromPlantName,
 };
+
+/** 現行の aliases と旧形式の aliasNames を、元の順序で参照する。 */
+export function getPlantAliases(detail) {
+  const aliases = detail?.aliases || detail?.aliasNames;
+  if (Array.isArray(aliases)) return aliases;
+  return aliases instanceof Set ? [...aliases] : [];
+}

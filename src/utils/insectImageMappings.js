@@ -141,3 +141,12 @@ export const SUPPLEMENTAL_INSECT_IMAGE_EXTS = {
   Xestia_semiherbida: '.jpg',
   Zizeeria_maha: '.jpg',
 };
+
+// 旧形式の索引には拡張子の表だけがある。明示された名前の配列は空でも優先する。
+export function prepareInsectImageIndex(index) {
+  const extensions = index?.exts || {};
+  const listed = Array.isArray(index?.names) ? index.names : Object.keys(extensions);
+  const names = new Set(listed.map(name => String(name).trim()).filter(Boolean));
+  for (const name of Object.keys(SUPPLEMENTAL_INSECT_IMAGE_EXTS)) names.add(name);
+  return { names, exts: { ...extensions, ...SUPPLEMENTAL_INSECT_IMAGE_EXTS } };
+}

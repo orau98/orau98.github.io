@@ -24,31 +24,34 @@ const normalizeFlowerVisitPlant = (value) => {
     .trim();
 };
 
-export const buildFlowerVisitMap = (insects = []) => {
-  const map = {};
-  (insects || []).forEach((insect) => {
-    if (!insect) return;
-    const insectName = (insect.name || insect.japaneseName || '').trim();
-    if (!insectName) return;
-    if (Array.isArray(insect.flowerVisitPlants)) {
-      insect.flowerVisitPlants.forEach((rawPlant) => {
-        const plantName = normalizeFlowerVisitPlant(String(rawPlant || '').trim());
-        if (!plantName || plantName === '不明') return;
-        if (!map[plantName]) map[plantName] = [];
-        if (!map[plantName].includes(insectName)) map[plantName].push(insectName);
-      });
+// 先に届いた植物側の索引と昆虫側の記録を合わせる。どちらも共有キャッシュなので変更しない。
+export function buildFlowerVisitMap(insects = [], indexedVisits = {}) {
+  const visitors = new Map();
+  const addVisit = (rawPlant, insectName) => {
+    const plant = normalizeFlowerVisitPlant(String(rawPlant || '').trim());
+    if (!plant || plant === '不明') return;
+    if (!visitors.has(plant)) {
+      const existing = indexedVisits?.[plant];
+      visitors.set(plant, new Set(Array.isArray(existing) ? existing : []));
     }
-    const records = insect.hostPlantsDetailed;
-    if (!Array.isArray(records) || records.length === 0) return;
-    records.forEach((record) => {
-      if (!isPlantHostRecord(record)) return;
-      if (!isFlowerVisitRecord(record)) return;
-      const rawPlant = record?.name || record?.displayName || record?.plant || '';
-      const plantName = normalizeFlowerVisitPlant(String(rawPlant || '').trim());
-      if (!plantName || plantName === '不明') return;
-      if (!map[plantName]) map[plantName] = [];
-      if (!map[plantName].includes(insectName)) map[plantName].push(insectName);
-    });
-  });
-  return map;
-};
+    visitors.get(plant).add(insectName);
+  };
+
+  for (const insect of insects || []) {
+    const name = (insect?.name || insect?.japaneseName || '').trim();
+    if (!name) continue;
+    if (Array.isArray(insect.flowerVisitPlants)) {
+      for (const plant of insect.flowerVisitPlants) addVisit(plant, name);
+    }
+    if (Array.isArray(insect.hostPlantsDetailed)) {
+      for (const record of insect.hostPlantsDetailed) {
+        if (isPlantHostRecord(record) && isFlowerVisitRecord(record)) {
+          addVisit(record.name || record.displayName || record.plant, name);
+        }
+      }
+    }
+  }
+  const merged = { ...indexedVisits };
+  for (const [plant, names] of visitors) merged[plant] = [...names];
+  return merged;
+}

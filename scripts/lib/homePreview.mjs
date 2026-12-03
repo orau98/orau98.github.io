@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { INSECT_COLLECTION_KEYS } from '../../src/utils/siteTaxonomy.js';
-import { SUPPLEMENTAL_INSECT_IMAGE_EXTS } from '../../src/utils/insectImageMappings.js';
+import { prepareInsectImageIndex } from '../../src/utils/insectImageMappings.js';
 import { buildNormalizedEntries } from '../../src/utils/insectImageResolver.js';
 import { selectInsectImageBase } from '../../src/utils/insectImageSelection.js';
 
@@ -24,13 +24,7 @@ const readJson = (filePath) => {
  * 最初のカードを出すためのもので、全データが届いたら通常の一覧に置き換わる。
  */
 export const buildHomePreview = ({ collections, imageIndex, version, size = HOME_PREVIEW_SIZE }) => {
-  const names = Array.isArray(imageIndex?.names) ? imageIndex.names : Object.keys(imageIndex?.exts || {});
-  const imageNames = new Set(names.map((name) => String(name).trim()).filter(Boolean));
-  const imageExtensions = { ...(imageIndex?.exts || {}) };
-  Object.entries(SUPPLEMENTAL_INSECT_IMAGE_EXTS).forEach(([name, ext]) => {
-    imageNames.add(name);
-    imageExtensions[name] = ext;
-  });
+  const { names: imageNames, exts: imageExtensions } = prepareInsectImageIndex(imageIndex);
   const normalizedEntries = buildNormalizedEntries(imageNames, imageExtensions);
   const context = { imageNames, imageExtensions, normalizedEntries, isReady: true };
 

@@ -1,6 +1,6 @@
-import fetchWithRetryShared from '../utils/fetchWithRetry';
-import { buildDataLiteAssetUrl } from '../utils/dataLitePlan';
-import { getPlantProfileBucketFile } from '../utils/speciesRecordKey';
+import fetchWithRetryShared from '../utils/fetchWithRetry.js';
+import { buildDataLiteAssetUrl } from '../utils/dataLitePlan.js';
+import { getPlantProfileBucketFile } from '../utils/speciesRecordKey.js';
 
 /**
  * 画面の途中で追加の小さなデータ（植物プロフィール本文など）を読むための共通口。
@@ -8,31 +8,43 @@ import { getPlantProfileBucketFile } from '../utils/speciesRecordKey';
  */
 let versionSuffix = '';
 const cache = new Map();
-// 読み終えたプロフィールのバケット（番号 → { 植物名: 本文 }）。描画時に同期で引けるようにする
-const resolvedProfileBuckets = new Map();
+const assetUrl = (file) => buildDataLiteAssetUrl(import.meta.env?.BASE_URL || '/', file, versionSuffix);
 
 export const setDataLiteVersionSuffix = (suffix = '') => {
-  if (suffix !== versionSuffix) {
-    cache.clear();
-    resolvedProfileBuckets.clear();
-  }
-  versionSuffix = suffix || '';
+  const nextSuffix = suffix || '';
+  if (nextSuffix === versionSuffix) return;
+  versionSuffix = nextSuffix;
+  cache.clear();
 };
 
 export const fetchDataLiteJson = (file) => {
-  const url = buildDataLiteAssetUrl(import.meta.env?.BASE_URL || '/', file, versionSuffix);
-  if (cache.has(url)) return cache.get(url);
-  const task = fetchWithRetryShared(url, { cache: import.meta.env?.DEV ? 'no-store' : 'default' }, { retries: 3, delay: 300 })
-    .then((response) => {
+  const url = assetUrl(file);
+  const cached = cache.get(url);
+  if (cached) return cached.promise;
+  // 古い要求が後から成功しても、書き込み先はその要求自身のエントリだけ。
+  const entry = { data: undefined, promise: null };
+  entry.promise = fetchWithRetryShared(url, { cache: import.meta.env?.DEV ? 'no-store' : 'default' }, { retries: 3, delay: 300 })
+    .then(async (response) => {
       if (!response?.ok) throw new Error(`Dataset request failed: ${file} (${response?.status})`);
-      return response.json();
+      entry.data = await response.json();
+      return entry.data;
     })
     .catch((error) => {
-      cache.delete(url);
+      if (cache.get(url) === entry) cache.delete(url);
       throw error;
     });
-  cache.set(url, task);
-  return task;
+  cache.set(url, entry);
+  return entry.promise;
+};
+
+const profileInBucket = (bucket, plantName) => {
+  const profile = bucket?.[plantName];
+  return profile && typeof profile === 'object' ? profile : null;
+};
+
+const profileBucketFile = (profileRef) => {
+  const number = Number(profileRef);
+  return Number.isInteger(number) && number > 0 ? getPlantProfileBucketFile(number - 1) : null;
 };
 
 /**
@@ -42,21 +54,20 @@ export const fetchDataLiteJson = (file) => {
  */
 export const loadPlantProfile = async (plantName, profileRef) => {
   if (profileRef && typeof profileRef === 'object') return profileRef;
-  const bucketNumber = Number(profileRef);
-  if (!plantName || !Number.isInteger(bucketNumber) || bucketNumber < 1) return null;
-  const bucket = await fetchDataLiteJson(getPlantProfileBucketFile(bucketNumber - 1));
-  if (bucket && typeof bucket === 'object') resolvedProfileBuckets.set(bucketNumber, bucket);
-  const profile = bucket?.[plantName];
-  return profile && typeof profile === 'object' ? profile : null;
+  const file = profileBucketFile(profileRef);
+  if (!plantName || !file) return null;
+  const bucket = await fetchDataLiteJson(file);
+  return profileInBucket(bucket, plantName);
 };
 
 /** 既に読み終えていれば同期で本文を返す（未取得なら undefined）。初回描画から解説を出して表示のずれを防ぐ */
 export const getCachedPlantProfile = (plantName, profileRef) => {
   if (profileRef && typeof profileRef === 'object') return profileRef;
-  const bucket = resolvedProfileBuckets.get(Number(profileRef));
-  if (!bucket) return undefined;
-  const profile = bucket[plantName];
-  return profile && typeof profile === 'object' ? profile : null;
+  const file = profileBucketFile(profileRef);
+  if (!file) return undefined;
+  const bucket = cache.get(assetUrl(file))?.data;
+  if (!bucket || typeof bucket !== 'object') return undefined;
+  return profileInBucket(bucket, plantName);
 };
 
 /** 植物ページを開いたら、ページの描画を待たずに解説本文の取得を始める */

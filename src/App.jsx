@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useSyncExternalStore } from 'react';
 import { Routes, Route, matchPath, useLocation, useNavigationType } from 'react-router-dom';
 import logger from './utils/logger';
 import lazyWithRetry from './utils/lazyWithRetry';
@@ -33,6 +33,7 @@ import { getLocaleFromPath, isEnglishLocale, stripLocalePrefix } from './utils/l
 import {
   getPrerenderedSnapshotFor,
   releasePrerenderedSnapshot,
+  subscribePrerenderedSnapshot,
 } from './utils/prerenderedSnapshot';
 import {
   buildCurrentHashHref,
@@ -720,12 +721,12 @@ function App({ onProfileHydrated } = {}) {
     })),
     {
       path: '/plant/:plantName',
-      element: <HostPlantDetail {...detailBaseProps} />,
+      element: <HostPlantDetail {...detailBaseProps} loaderGeneration={loaderGeneration} />,
       fallback: <RouteLoadingFallback />,
     },
     {
       path: '/en/plant/:plantName',
-      element: <HostPlantDetail {...detailBaseProps} />,
+      element: <HostPlantDetail {...detailBaseProps} loaderGeneration={loaderGeneration} />,
       fallback: <RouteLoadingFallback />,
     },
     {
@@ -744,7 +745,8 @@ function App({ onProfileHydrated } = {}) {
   const isDetailRoute = routeConfigs.some(
     ({ path, fallback }) => fallback && matchPath({ path, end: true }, location.pathname),
   );
-  const openingProfile = getPrerenderedSnapshotFor(location.pathname);
+  const readOpeningProfile = () => getPrerenderedSnapshotFor(location.pathname);
+  const openingProfile = useSyncExternalStore(subscribePrerenderedSnapshot, readOpeningProfile, readOpeningProfile);
   const keepOpeningHeader = openingProfile && (hydratingProfile || showRouteLoading);
   // 最初に開いたページの静的HTMLの本文の写しは、別のページへ移ったら片付ける
   // （そのページの画面を描いたときは hooks/useReleasePrerenderedSnapshot が片付ける）
@@ -878,6 +880,7 @@ function App({ onProfileHydrated } = {}) {
             <ManualAdSlot
               placement="footer"
               locale={locale}
+              waitForContent={isDetailRoute && Boolean(openingProfile || showRouteLoading)}
               className="mx-auto mt-10 w-[min(100%-1rem,64rem)] sm:mt-12"
               minHeight="min-h-[96px]"
             />

@@ -22,10 +22,12 @@ import usePlantImageFilenames from "../hooks/usePlantImageFilenames";
 import { getAssetBase, getAssetVersionQuery } from "../utils/assetPaths";
 import Pagination from "./Pagination";
 import ListFilterPanel from "./ListFilterPanel";
+import ListEmptyState from "./ListEmptyState";
+import { ListLoadingCards } from "./SkeletonLoader";
 import MobileFilterSheet from "./MobileFilterSheet";
 import { isEnglishLocale } from "../utils/locale";
 import { makeDetailLinkState } from "../utils/navState";
-import { normalizePlantKey } from "../utils/plantNameUtils";
+import { getPlantAliases, normalizePlantKey } from "../utils/plantNameUtils";
 import { buildPlantCanonicalMaps, countInsectLinkedPlants, mergePlantEntries } from "../utils/plantListMerge";
 import { buildPlantPath } from "../utils/siteTaxonomy";
 import {
@@ -1060,12 +1062,7 @@ const HostPlantList = ({
     // 無ければどれかを含むもの（例:「コナラ クヌギ」→ コナラとクヌギ）。漢字・通称は図鑑の表記に読み替える
     const filtered = filterBySearchQuery(criteriaFiltered, plantSearchQuery, ([plantName]) => {
       const detail = safePlantDetails[plantName] || {};
-      const aliasesRaw = detail.aliases || detail.aliasNames;
-      const aliases = Array.isArray(aliasesRaw)
-        ? aliasesRaw
-        : aliasesRaw instanceof Set
-          ? Array.from(aliasesRaw)
-          : [];
+      const aliases = getPlantAliases(detail);
       return [
         plantName,
         detail.family,
@@ -1090,12 +1087,7 @@ const HostPlantList = ({
     const getMatchTier = (plantName) => {
       if (matchTierCache.has(plantName)) return matchTierCache.get(plantName);
       const detail = safePlantDetails[plantName] || {};
-      const aliasesRaw = detail.aliases || detail.aliasNames;
-      const aliases = Array.isArray(aliasesRaw)
-        ? aliasesRaw
-        : aliasesRaw instanceof Set
-          ? Array.from(aliasesRaw)
-          : [];
+      const aliases = getPlantAliases(detail);
       const tier = getSearchMatchTier({
         names: [plantName, ...aliases],
         scientificNames: [normalizeLatinBinomialPlain(detail.scientificName || "")],
@@ -1467,28 +1459,7 @@ const HostPlantList = ({
           {plantCount === 0 && !hasAnyCriteria ? (
             /* データ未着（検索・フィルタなしで0件はロード中）: 昆虫リストと同じスケルトンを出し、
                「結果が見つかりませんでした」との誤認を防ぐ */
-            <div
-              className="grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4"
-              role="status"
-              aria-live="polite"
-              aria-busy="true"
-            >
-              <span className="sr-only">{isEnglish ? 'Loading plant list…' : '植物リストを読み込み中…'}</span>
-              {Array.from({ length: 12 }).map((_, i) => (
-                <div
-                  key={`skeleton-${i}`}
-                  aria-hidden="true"
-                  className="rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/50 overflow-hidden shadow-md animate-pulse"
-                >
-                  <div className="aspect-[4/3] bg-slate-200/70 dark:bg-slate-700/60" />
-                  <div className="p-4 space-y-3">
-                    <div className="h-4 w-3/4 bg-slate-200/70 dark:bg-slate-700/60 rounded-md" />
-                    <div className="h-3 w-1/2 bg-slate-200/60 dark:bg-slate-700/50 rounded-md" />
-                    <div className="h-3 w-2/3 bg-slate-200/60 dark:bg-slate-700/50 rounded-md" />
-                  </div>
-                </div>
-              ))}
-            </div>
+            <ListLoadingCards label={isEnglish ? 'Loading plant list…' : '植物リストを読み込み中…'} />
           ) : currentHostPlants.length > 0 ? (
             <div className={viewMode === "compact" ? "grid grid-cols-1 gap-3" : "grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4"}>
               {currentHostPlants.map(([plant, mothList], index) => {
@@ -1555,80 +1526,18 @@ const HostPlantList = ({
               })}
             </div>
           ) : (
-            <div className="text-center py-16">
-              {/* Empty state イラスト（昆虫一覧と対称） */}
-              <div className="w-24 h-24 mx-auto mb-6 relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-emerald-100 to-teal-100 dark:from-emerald-900/30 dark:to-teal-900/30 rounded-full animate-pulse" />
-                <div className="absolute inset-2 bg-white dark:bg-slate-800 rounded-full flex items-center justify-center">
-                  <svg className="w-10 h-10 text-slate-400 dark:text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                  </svg>
-                </div>
-              </div>
-              <p className="text-lg text-slate-600 dark:text-slate-300 font-semibold mb-2">{ui.emptyTitle}</p>
-              <p className="text-sm text-slate-500 dark:text-slate-400 mb-2">{emptyStateHint}</p>
-              {hasAnyCriteria && (
-                <p className="text-xs text-slate-400 dark:text-slate-500 mb-4">
-                  {ui.activeFilters} {activeFilterSummary}
-                </p>
-              )}
-              {!hasAnyCriteria && (
-                <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">{ui.tryAnother}</p>
-              )}
-              <div className="mb-6 flex flex-wrap items-center justify-center gap-2">
-                <span className="w-full text-xs text-slate-400 dark:text-slate-500 sm:w-auto">
-                  {ui.examples}
-                </span>
-                {ui.exampleSearches.map((example) => (
-                  <button
-                    key={example}
-                    type="button"
-                    onClick={() => applyExampleSearch(example)}
-                    className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700 transition hover:bg-emerald-100 focus:outline-none focus:ring-2 focus:ring-emerald-400 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200 dark:hover:bg-emerald-900/50"
-                  >
-                    {example}
-                  </button>
-                ))}
-              </div>
-              {hasAnyCriteria && (
-                <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-                  <button
-                    type="button"
-                    onClick={resetAll}
-                    className="ui-btn ui-btn-secondary"
-                  >
-                    {ui.resetAll}
-                  </button>
-                  {hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.searchOnlyClear}
-                    </button>
-                  )}
-                  {hasSearchQuery && !hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearSearch}
-                    </button>
-                  )}
-                  {!hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearFilters}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearFilters}
-                    </button>
-                  )}
-                </div>
-              )}
-            </div>
+            <ListEmptyState
+              kind="plant"
+              ui={ui}
+              emptyStateHint={emptyStateHint}
+              activeFilterSummary={activeFilterSummary}
+              hasSearchQuery={hasSearchQuery}
+              hasFilterCriteria={hasFilterCriteria}
+              applyExampleSearch={applyExampleSearch}
+              resetAll={resetAll}
+              clearSearch={clearSearch}
+              clearFilters={clearFilters}
+            />
           )}
         </div>
 

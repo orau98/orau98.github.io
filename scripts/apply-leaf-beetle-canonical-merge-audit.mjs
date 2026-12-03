@@ -5,7 +5,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { parseCsv, toObjects } from './lib/csvQuality.mjs';
+import { readAuditTable, transformAuditTable } from './lib/auditTable.mjs';
+import { writeAuditTables } from './lib/writeAuditTables.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_ROOT = process.env.LEAF_BEETLE_CANONICAL_DATA_ROOT
@@ -186,22 +188,6 @@ function readAudit() {
   return { audit, actionGroups };
 }
 
-function readTable(filePath, idColumn) {
-  const source = fs.readFileSync(filePath, 'utf8');
-  const parsed = parseCsv(source);
-  if (!parsed.header.includes(idColumn)) throw new Error(`${path.basename(filePath)} lacks ${idColumn}`);
-  const rows = toObjects(parsed);
-  const byId = new Map();
-  for (const row of rows) {
-    const id = row[idColumn];
-    if (!id || byId.has(id)) throw new Error(`${path.basename(filePath)} has blank/duplicate ${idColumn}: ${id}`);
-    byId.set(id, row);
-  }
-  const separators = new Set(parsed.records.map((record) => record.eol).filter(Boolean));
-  if (separators.size > 1) throw new Error(`${path.basename(filePath)} has mixed record separators`);
-  return { filePath, idColumn, source, parsed, rows, byId, eol: separators.values().next().value || '\n' };
-}
-
 function classifyAction(action, table) {
   const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
   const current = table.byId.get(id);
@@ -228,32 +214,6 @@ function classifyAll(actionGroups, tables) {
   return Object.entries(actionGroups).flatMap(([tableName, actions]) => (
     actions.map((action) => ({ tableName, ...classifyAction(action, tables[tableName]) }))
   ));
-}
-
-function transformTable(table, pendingStates) {
-  const indexes = Object.fromEntries(table.parsed.header.map((column, index) => [column, index]));
-  const replacements = [];
-  for (const { action } of pendingStates) {
-    const id = action.before[table.idColumn];
-    const current = table.byId.get(id);
-    const record = current && table.parsed.records[current.__recordIndex];
-    if (!record) throw new Error(`${action.action_id}: target disappeared during transform`);
-    if (!action.after) {
-      replacements.push({ start: record.start, end: record.end, value: '' });
-      continue;
-    }
-    for (const column of table.parsed.header) {
-      if ((action.before[column] ?? '') === (action.after[column] ?? '')) continue;
-      const [start, end] = record.ranges[indexes[column]];
-      replacements.push({ start, end, value: serializeField(action.after[column] ?? '') });
-    }
-  }
-  replacements.sort((left, right) => right.start - left.start);
-  let output = table.source;
-  for (const replacement of replacements) {
-    output = output.slice(0, replacement.start) + replacement.value + output.slice(replacement.end);
-  }
-  return output;
 }
 
 function tablesFromOutputs(outputs) {
@@ -317,42 +277,11 @@ function validateResult(outputs, actionGroups) {
   return tables;
 }
 
-function writeAllAtomically(outputs) {
-  const entries = Object.entries(outputs).filter(([tableName, output]) => (
-    fs.readFileSync(PATHS[tableName], 'utf8') !== output
-  ));
-  if (!entries.length) return;
-  const staged = [];
-  const backups = [];
-  try {
-    for (const [tableName, output] of entries) {
-      const target = PATHS[tableName];
-      const temporary = `${target}.leaf-beetle-canonical-${process.pid}.tmp`;
-      fs.writeFileSync(temporary, output, 'utf8');
-      staged.push({ target, temporary });
-    }
-    for (const item of staged) {
-      const backup = `${item.target}.leaf-beetle-canonical-${process.pid}.bak`;
-      fs.renameSync(item.target, backup);
-      backups.push({ target: item.target, backup });
-      fs.renameSync(item.temporary, item.target);
-    }
-    for (const { backup } of backups) fs.unlinkSync(backup);
-  } catch (error) {
-    for (const { target, backup } of backups.reverse()) {
-      if (fs.existsSync(target)) fs.unlinkSync(target);
-      if (fs.existsSync(backup)) fs.renameSync(backup, target);
-    }
-    for (const { temporary } of staged) if (fs.existsSync(temporary)) fs.unlinkSync(temporary);
-    throw error;
-  }
-}
-
 const { audit, actionGroups } = readAudit();
 const tables = {
-  insects: readTable(PATHS.insects, 'insect_id'),
-  hosts: readTable(PATHS.hosts, 'record_id'),
-  notes: readTable(PATHS.notes, 'record_id'),
+  insects: readAuditTable(PATHS.insects, 'insect_id'),
+  hosts: readAuditTable(PATHS.hosts, 'record_id'),
+  notes: readAuditTable(PATHS.notes, 'record_id'),
 };
 const states = classifyAll(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
@@ -372,10 +301,10 @@ if (pending.length && applied.length && !compatiblePredecessorState) {
 }
 const outputs = Object.fromEntries(Object.entries(tables).map(([tableName, table]) => [
   tableName,
-  transformTable(table, pending.filter((state) => state.tableName === tableName)),
+  transformAuditTable(table, pending.filter((state) => state.tableName === tableName)),
 ]));
 validateResult(outputs, actionGroups);
-if (!CHECK_ONLY) writeAllAtomically(outputs);
+if (!CHECK_ONLY) writeAuditTables(tables, outputs);
 console.log(JSON.stringify({
   mode: CHECK_ONLY ? 'check' : 'apply',
   state: pending.length ? 'pending' : 'applied',

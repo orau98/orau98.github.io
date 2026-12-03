@@ -112,12 +112,16 @@ export const createDataPartitionLoader = ({
     return task;
   };
 
-  // 一覧用の軽量データ（catalog）に、先に読んだ完全な1件を差し戻す
-  // （後から届いたcatalogで詳細表示中の種が軽量版に戻らないように）
+  // 一覧の順序を保って軽量レコードを詳細に置き換え、一覧にない取得済みの種も残す。
   function mergeDetailRecords(key, records) {
     const byId = detailRecordsById.get(key);
     if (!byId || byId.size === 0) return records;
-    return records.map((row) => (row?.id && byId.has(row.id) ? byId.get(row.id) : row));
+    const missing = new Map(byId);
+    const merged = records.map((row) => {
+      missing.delete(row?.id);
+      return byId.get(row?.id) || row;
+    });
+    return merged.concat([...missing.values()]);
   }
 
   const ensureDetailRecord = async ({ collectionKey, routeKey } = {}) => {
@@ -156,18 +160,13 @@ export const createDataPartitionLoader = ({
       if (!detailRecordsById.has(collectionKey)) detailRecordsById.set(collectionKey, new Map());
       detailRecordsById.get(collectionKey).set(record.id, record);
       detailRecords.set(stateKey, true);
+      const merged = mergeDetailRecords(collectionKey, collections[collectionKey] || []);
+      // 個別取得だけでは、分類全体を読み込んだことにしない。
       if (collections[collectionKey]) {
-        const current = collections[collectionKey];
-        const merged = mergeDetailRecords(collectionKey, current);
-        collections[collectionKey] = merged.some((row) => row?.id === record.id)
-          ? merged
-          : [...merged, record];
+        collections[collectionKey] = merged;
         revision += 1;
-        onCollection(collectionKey, collections[collectionKey]);
-      } else {
-        // 分類のデータがまだ無い間は、その1件だけを画面へ渡す（collections には入れない）
-        onCollection(collectionKey, [record]);
       }
+      onCollection(collectionKey, merged);
       emit();
     });
     pending.set(pendingKey, { promise: task });

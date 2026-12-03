@@ -4,7 +4,9 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { parseCsv, toObjects } from './lib/csvQuality.mjs';
+import { auditRowsMatch, readAuditTable, transformAuditTable, classifyAuditActions } from './lib/auditTable.mjs';
+import { writeAuditTables } from './lib/writeAuditTables.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DATA_ROOT = process.env.HAMUSHI6_DATA_ROOT ? path.resolve(process.env.HAMUSHI6_DATA_ROOT) : ROOT;
@@ -59,8 +61,6 @@ const ALLOWED_ACTIONS = Object.freeze({
 });
 
 const sha256 = (value) => crypto.createHash('sha256').update(value).digest('hex');
-const plainRow = (row, columns) => Object.fromEntries(columns.map((column) => [column, row?.[column] ?? '']));
-const equal = (left, right) => JSON.stringify(left) === JSON.stringify(right);
 const referenceParts = (value) => String(value || '').split(/\s*;\s*/u).filter(Boolean);
 const hasReference = (value, reference) => referenceParts(value).includes(reference);
 
@@ -129,92 +129,6 @@ function readAudit() {
   return actionGroups;
 }
 
-function readTable(filePath, idColumn) {
-  const source = fs.readFileSync(filePath, 'utf8');
-  const parsed = parseCsv(source);
-  if (!parsed.header.includes(idColumn)) throw new Error(`${path.basename(filePath)} is missing ${idColumn}`);
-  const rows = toObjects(parsed);
-  const byId = new Map();
-  for (const row of rows) {
-    const id = row[idColumn];
-    if (!id || byId.has(id)) throw new Error(`${path.basename(filePath)} has blank or duplicate ${idColumn}: ${id}`);
-    byId.set(id, row);
-  }
-  const separators = new Set(parsed.records.map((record) => record.eol).filter(Boolean));
-  if (separators.size > 1) throw new Error(`${path.basename(filePath)} has mixed record separators`);
-  return {
-    filePath,
-    idColumn,
-    source,
-    parsed,
-    rows,
-    byId,
-    eol: separators.values().next().value || '\n',
-  };
-}
-
-function classifyAction(action, table) {
-  const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
-  const current = table.byId.get(id);
-  const before = action.before ? plainRow(action.before, table.parsed.header) : null;
-  const after = action.after ? plainRow(action.after, table.parsed.header) : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
-  if (!before) {
-    if (!current) return { action, state: 'pending' };
-    if (equal(actual, after)) return { action, state: 'applied' };
-    return { action, state: 'conflict', reason: `addition target ${id} collides` };
-  }
-  if (!after) {
-    if (equal(actual, before)) return { action, state: 'pending' };
-    if (!current) return { action, state: 'applied' };
-    return { action, state: 'conflict', reason: `deletion target ${id} drifted` };
-  }
-  if (equal(actual, before)) return { action, state: 'pending' };
-  if (equal(actual, after)) return { action, state: 'applied' };
-  return { action, state: 'conflict', reason: `patch target ${id} drifted` };
-}
-
-function classifyAll(actionGroups, tables) {
-  return Object.entries(actionGroups).flatMap(([tableName, actions]) => (
-    actions.map((action) => ({ tableName, ...classifyAction(action, tables[tableName]) }))
-  ));
-}
-
-function transformTable(table, pendingStates) {
-  const indexes = Object.fromEntries(table.parsed.header.map((column, index) => [column, index]));
-  const replacements = [];
-  const additions = [];
-  for (const { action } of pendingStates) {
-    const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
-    const current = table.byId.get(id);
-    if (!action.before) {
-      additions.push(table.parsed.header.map((column) => serializeField(action.after[column] ?? '')).join(','));
-      continue;
-    }
-    const record = current && table.parsed.records[current.__recordIndex];
-    if (!record) throw new Error(`${action.action_id}: target disappeared during transform`);
-    if (!action.after) {
-      replacements.push({ start: record.start, end: record.end, value: '' });
-      continue;
-    }
-    for (const column of table.parsed.header) {
-      if ((action.before[column] ?? '') === (action.after[column] ?? '')) continue;
-      const [start, end] = record.ranges[indexes[column]];
-      replacements.push({ start, end, value: serializeField(action.after[column] ?? '') });
-    }
-  }
-  replacements.sort((left, right) => right.start - left.start);
-  let output = table.source;
-  for (const replacement of replacements) {
-    output = output.slice(0, replacement.start) + replacement.value + output.slice(replacement.end);
-  }
-  if (additions.length) {
-    if (output && !output.endsWith('\n') && !output.endsWith('\r')) output += table.eol;
-    output += `${additions.join(table.eol)}${table.eol}`;
-  }
-  return output;
-}
-
 function parseOutput(output, idColumn) {
   const parsed = parseCsv(output);
   const rows = toObjects(parsed);
@@ -268,66 +182,47 @@ function validateResult(outputs, actionGroups, insectTable) {
     hosts: parseOutput(outputs.hosts, 'record_id'),
     notes: parseOutput(outputs.notes, 'record_id'),
   };
-  const remaining = classifyAll(actionGroups, tables).find(({ state }) => state !== 'applied');
+  const remaining = classifyAuditActions(actionGroups, tables).find(({ state }) => state !== 'applied');
   if (remaining) throw new Error(`${remaining.action.action_id}: prospective output is not fully applied`);
   validateSourceData(tables, insectTable);
 }
 
-function canonicalMergeIsApplied(insectTable, tables) {
-  if (!fs.existsSync(CANONICAL_MERGE_PATH)) return false;
+function readAppliedCanonicalMerge(insectTable, tables) {
+  if (!fs.existsSync(CANONICAL_MERGE_PATH)) return null;
   const bytes = fs.readFileSync(CANONICAL_MERGE_PATH);
-  if (sha256(bytes) !== CANONICAL_MERGE_SHA256) return false;
+  if (sha256(bytes) !== CANONICAL_MERGE_SHA256) return null;
   const audit = JSON.parse(bytes);
-  if (audit.counts?.mappings !== 13 || audit.counts?.total_actions !== 48) return false;
+  if (audit.counts?.mappings !== 13 || audit.counts?.total_actions !== 48) return null;
   for (const { duplicate_id: duplicateId, canonical_id: canonicalId } of audit.mappings) {
-    if (insectTable.byId.has(duplicateId) || !insectTable.byId.has(canonicalId)) return false;
-    if (tables.hosts.rows.some((row) => row.insect_id === duplicateId)) return false;
-    if (tables.notes.rows.some((row) => row.insect_id === duplicateId)) return false;
+    if (insectTable.byId.has(duplicateId) || !insectTable.byId.has(canonicalId)) return null;
+    if (tables.hosts.rows.some((row) => row.insect_id === duplicateId)) return null;
+    if (tables.notes.rows.some((row) => row.insect_id === duplicateId)) return null;
   }
-  return insectTable.byId.get('species-H806')?.japanese_name === 'オキナワツブノミハムシ';
-}
-
-function writeAllAtomically(outputs) {
-  const entries = Object.entries(outputs).filter(([tableName, output]) => (
-    fs.readFileSync(PATHS[tableName], 'utf8') !== output
-  ));
-  if (!entries.length) return;
-  const staged = [];
-  const backups = [];
-  try {
-    for (const [tableName, output] of entries) {
-      const target = PATHS[tableName];
-      const temporary = `${target}.hamushi6-audit-${process.pid}.tmp`;
-      fs.writeFileSync(temporary, output, 'utf8');
-      staged.push({ target, temporary });
-    }
-    for (const item of staged) {
-      const backup = `${item.target}.hamushi6-audit-${process.pid}.bak`;
-      fs.renameSync(item.target, backup);
-      backups.push({ target: item.target, backup });
-      fs.renameSync(item.temporary, item.target);
-    }
-    for (const { backup } of backups) fs.unlinkSync(backup);
-  } catch (error) {
-    for (const { target, backup } of backups.reverse()) {
-      if (fs.existsSync(target)) fs.unlinkSync(target);
-      if (fs.existsSync(backup)) fs.renameSync(backup, target);
-    }
-    for (const { temporary } of staged) if (fs.existsSync(temporary)) fs.unlinkSync(temporary);
-    throw error;
-  }
+  if (insectTable.byId.get('species-H806')?.japanese_name !== 'オキナワツブノミハムシ') return null;
+  return { hosts: audit.host_actions, notes: audit.note_actions };
 }
 
 const actionGroups = readAudit();
-const insectTable = readTable(PATHS.insects, 'insect_id');
+const insectTable = readAuditTable(PATHS.insects, 'insect_id');
 const tables = {
-  hosts: readTable(PATHS.hosts, 'record_id'),
-  notes: readTable(PATHS.notes, 'record_id'),
+  hosts: readAuditTable(PATHS.hosts, 'record_id'),
+  notes: readAuditTable(PATHS.notes, 'record_id'),
 };
-const states = classifyAll(actionGroups, tables);
+const states = classifyAuditActions(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
 if (conflict) {
-  if (canonicalMergeIsApplied(insectTable, tables)) {
+  const merge = readAppliedCanonicalMerge(insectTable, tables);
+  if (merge) {
+    for (const { tableName, action, state } of states) {
+      if (state === 'applied') continue;
+      const table = tables[tableName];
+      const id = action.after?.record_id ?? action.before.record_id;
+      const next = merge[tableName].find((item) => item.before?.record_id === id);
+      if (!next || !auditRowsMatch(action.after, next.before, table.parsed.header)
+        || !auditRowsMatch(table.byId.get(id), next.after, table.parsed.header)) {
+        throw new Error(`${action.action_id}: ${state} target ${id} is not explained by the canonical merge`);
+      }
+    }
     validateSourceData(tables, insectTable);
     console.log(JSON.stringify({
       mode: CHECK_ONLY ? 'check' : 'apply',
@@ -354,10 +249,10 @@ if (pending.length && applied.length) {
 
 const outputs = Object.fromEntries(Object.entries(tables).map(([tableName, table]) => [
   tableName,
-  transformTable(table, pending.filter((state) => state.tableName === tableName)),
+  transformAuditTable(table, pending.filter((state) => state.tableName === tableName)),
 ]));
 validateResult(outputs, actionGroups, insectTable);
-if (!CHECK_ONLY) writeAllAtomically(outputs);
+if (!CHECK_ONLY) writeAuditTables({ ...tables, insects: insectTable }, outputs);
 
 console.log(JSON.stringify({
   mode: CHECK_ONLY ? 'check' : 'apply',

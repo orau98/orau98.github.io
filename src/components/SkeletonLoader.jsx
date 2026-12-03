@@ -1,14 +1,21 @@
 // 実際の初期画面（ヒーロー＋種一覧カードグリッド）に合わせたスケルトン。
 // 読み込み完了時のレイアウトシフト（CLS）を抑えるため、
 // カードの縦横比・カラム数を MothList の実グリッドと揃えている。
-const SkeletonCard = () => (
-  <div className="overflow-hidden rounded-xl border border-slate-200/70 bg-white/80 shadow-md dark:border-slate-700/50 dark:bg-slate-800/80">
+const SkeletonCard = ({ pulse = false }) => (
+  <div aria-hidden="true" className={`overflow-hidden rounded-xl border border-slate-200/70 bg-white/80 shadow-md dark:border-slate-700/50 dark:bg-slate-800/80${pulse ? ' animate-pulse' : ''}`}>
     <div className="aspect-[4/3] bg-slate-200/70 dark:bg-slate-700/60" />
     <div className="space-y-3 p-4">
       <div className="h-4 w-3/4 rounded-md bg-slate-200/70 dark:bg-slate-700/60" />
       <div className="h-3 w-1/2 rounded-md bg-slate-200/60 dark:bg-slate-700/50" />
       <div className="h-3 w-2/3 rounded-md bg-slate-200/60 dark:bg-slate-700/50" />
     </div>
+  </div>
+);
+
+export const ListLoadingCards = ({ label }) => (
+  <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4" role="status" aria-live="polite" aria-busy="true">
+    <span className="sr-only">{label}</span>
+    {Array.from({ length: 12 }, (_, i) => <SkeletonCard key={i} pulse />)}
   </div>
 );
 

@@ -48,13 +48,19 @@ const writeRows = (filePath, columns, rows, bom = true) => fs.writeFileSync(
   'utf8',
 );
 
-function makePendingFixture() {
+function copyCurrentFixture() {
   const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'hamushi6-audit-'));
   const normalizedDir = path.join(dataRoot, 'normalized_data');
   fs.mkdirSync(normalizedDir);
   for (const fileName of ['insects.csv', ...Object.values(TABLES).map((table) => table.fileName)]) {
     fs.copyFileSync(path.join(ROOT, 'normalized_data', fileName), path.join(normalizedDir, fileName));
   }
+  return dataRoot;
+}
+
+function makePendingFixture() {
+  const dataRoot = copyCurrentFixture();
+  const normalizedDir = path.join(dataRoot, 'normalized_data');
   const reverseTableActions = (filePath, idColumn, actions) => {
     const { parsed, rows: originalRows } = readRows(filePath);
     let rows = originalRows.map((row) => ({ ...row }));
@@ -155,6 +161,27 @@ test('the final checkout remains valid after the documented downstream canonical
   assert.equal(summary.would_change, false);
   assert.match(summary.downstream_audit, /leaf-beetle-canonical-taxonomy-merge/u);
 });
+
+for (const [description, id, change] of [
+  ['a pending source action', 'hostplant-900192', (row, action) => Object.assign(row, action.before)],
+  ['drift in a merged row', 'hostplant-900253', (row) => { row.plant_name += '予期しない変更'; }],
+]) {
+  test(`the downstream canonical merge does not mask ${description}`, (t) => {
+    const dataRoot = copyCurrentFixture();
+    t.after(() => fs.rmSync(dataRoot, { recursive: true, force: true }));
+    const filePath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+    const { parsed, rows } = readRows(filePath);
+    const action = audit.host_actions.find((item) => item.after?.record_id === id);
+    change(rows.find((row) => row.record_id === id), action);
+    writeRows(filePath, parsed.header, rows, Boolean(parsed.bom));
+    const before = dataHashes(dataRoot);
+    const result = runApply(dataRoot);
+    assert.notEqual(result.status, 0);
+    assert.ok(result.stderr.includes(action.action_id), result.stderr);
+    assert.match(result.stderr, /not explained by the canonical merge/u);
+    assert.deepEqual(dataHashes(dataRoot), before);
+  });
+}
 
 test('325 exact actions apply across host and note tables and become byte-idempotent', () => {
   const dataRoot = makePendingFixture();
