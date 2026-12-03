@@ -5,7 +5,7 @@ import { isUnambiguousPlantAlias, normalizePlantKey } from '../../src/utils/plan
 import { buildPlantCanonicalMaps } from '../../src/utils/plantListMerge.js';
 import { INSECT_SECTION_CONFIGS, createEmptyInsectCollections } from '../../src/utils/siteTaxonomy.js';
 import { sortInsectsTaxonomically, sortPlantNamesTaxonomically } from '../../src/utils/taxonomicOrder.js';
-import { SUPPLEMENTAL_INSECT_IMAGE_EXTS } from '../../src/utils/insectImageMappings.js';
+import { prepareInsectImageIndex } from '../../src/utils/insectImageMappings.js';
 import { getPlantUsage } from './plantUsage.mjs';
 
 const routeKey = (name) => String(name ?? '').trim().normalize('NFC');
@@ -44,9 +44,8 @@ export function createProfileRenderData(publicDir) {
   const flowerVisitPlants = readPartition('flower-visit-plants');
   const ylist = readPartition('ylist-lite');
   const maps = buildPlantCanonicalMaps(plantDetails);
-  const imageIndex = readPartition('image-index');
-  imageIndex.names = [...new Set([...imageIndex.names, ...Object.keys(SUPPLEMENTAL_INSECT_IMAGE_EXTS)])];
-  Object.assign(imageIndex.exts, SUPPLEMENTAL_INSECT_IMAGE_EXTS);
+  const { names, exts } = prepareInsectImageIndex(readPartition('image-index'));
+  const imageIndex = { names: [...names], exts };
   const plantImageFilenames = fs.readFileSync(path.join(publicDir, 'plant_image_filenames.txt'), 'utf8')
     .split(/\r?\n/).map(line => line.split('→').at(-1).trim()).filter(Boolean);
 

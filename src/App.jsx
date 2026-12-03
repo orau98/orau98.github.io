@@ -720,12 +720,12 @@ function App({ onProfileHydrated } = {}) {
     })),
     {
       path: '/plant/:plantName',
-      element: <HostPlantDetail {...detailBaseProps} />,
+      element: <HostPlantDetail {...detailBaseProps} loaderGeneration={loaderGeneration} />,
       fallback: <RouteLoadingFallback />,
     },
     {
       path: '/en/plant/:plantName',
-      element: <HostPlantDetail {...detailBaseProps} />,
+      element: <HostPlantDetail {...detailBaseProps} loaderGeneration={loaderGeneration} />,
       fallback: <RouteLoadingFallback />,
     },
     {

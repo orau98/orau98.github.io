@@ -248,6 +248,28 @@ test('a later catalog keeps the full record of the species being viewed', async 
   assert.equal(h.delivered.moths[1], h.fullRecord);
 });
 
+test('visiting two species before their catalog arrives keeps both ready records visible', async () => {
+  const h = speciesHarness();
+  const other = { id: 'other', name: 'other', _detail: true };
+  const otherFile = getSpeciesBucketFile('moths', 'other', 4);
+  const bucket = {
+    keys: { moths: 'moths', other: 'other' },
+    records: { moths: h.fullRecord, other },
+  };
+  h.files.set(h.file, bucket);
+  h.files.set(otherFile, bucket);
+  await ensureRoute(h.loader, '/moth/moths/');
+  await ensureRoute(h.loader, '/moth/other/');
+  await ensureRoute(h.loader, '/moth/moths/');
+  assert.equal(h.loader.getState().collectionLevels.moths, undefined);
+  assert.equal(isRouteDataReady(h.loader.getState(), '/moth/moths/'), true);
+  assert.deepEqual(h.delivered.moths, [h.fullRecord, other]);
+
+  h.files.set('catalog/moths.json', [{ id: 'moths', _detail: false }]);
+  await h.loader.ensureTypes(['moths']);
+  assert.deepEqual(h.delivered.moths, [h.fullRecord, other]);
+});
+
 test('a species record arriving after the catalog is merged into it', async () => {
   const h = speciesHarness();
   await h.loader.ensureTypes();

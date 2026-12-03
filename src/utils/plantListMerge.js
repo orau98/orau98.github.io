@@ -1,4 +1,4 @@
-import { normalizePlantKey } from './plantNameUtils.js';
+import { getPlantAliases, normalizePlantKey } from './plantNameUtils.js';
 
 /**
  * 植物一覧の「正規名への統合」を1か所にまとめたもの。
@@ -8,12 +8,6 @@ import { normalizePlantKey } from './plantNameUtils.js';
 
 const hasParenthesis = (value) => /[（(].*[)）]/.test(value);
 
-const toAliasList = (value) => {
-  if (Array.isArray(value)) return value;
-  if (value instanceof Set) return Array.from(value);
-  return [];
-};
-
 /** 植物詳細（別名つき）から、別名→正規名 と 正規化キー→正規名 の対応表を作る */
 export const buildPlantCanonicalMaps = (plantDetails = {}) => {
   const aliasToCanonical = new Map();
@@ -22,7 +16,7 @@ export const buildPlantCanonicalMaps = (plantDetails = {}) => {
 
   Object.entries(details).forEach(([canonical, detail]) => {
     if (!canonical || !detail) return;
-    toAliasList(detail.aliases || detail.aliasNames).forEach((alias) => {
+    getPlantAliases(detail).forEach((alias) => {
       const key = (alias || '').trim();
       if (key) aliasToCanonical.set(key, canonical);
     });

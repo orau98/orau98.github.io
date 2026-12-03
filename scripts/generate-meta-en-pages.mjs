@@ -4,12 +4,7 @@ import fs from 'fs';
 import { getPlantUsage } from './lib/plantUsage.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { globalJapaneseToScientificMapping } from '../src/utils/insectImageMappings.js';
-import {
-  buildInsectImageBaseCandidates,
-  buildNormalizedEntries,
-  resolveImageBaseCandidates,
-} from '../src/utils/insectImageResolver.js';
+import { createMetaInsectImageResolver } from './lib/metaInsectImage.mjs';
 import { buildPlantPath, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { comparePlantImageDisplayPriority } from '../src/utils/filename.js';
@@ -29,41 +24,31 @@ import {
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 import previousInsectMetaSlugs from './lib/previousInsectMetaSlugs.json' with { type: 'json' };
 import { hasNoindexRobotsMeta } from './lib/metaPageLinks.mjs';
-import { buildAnalyticsHeadTags } from './lib/analyticsHeadTags.mjs';
+import { INDEX_FOLLOW_ROBOTS, NOINDEX_FOLLOW_ROBOTS } from '../src/utils/robotsMeta.js';
+import { loadMetaPageSettings } from './lib/metaPageSettings.mjs';
+import {
+  DEFAULT_SOCIAL_IMAGE_PATH,
+  META_STYLE_PATH,
+  buildPlantResizedImageUrl,
+  escapeHtml,
+  renderJsonLd,
+  renderManualAdSlot,
+} from './lib/metaPageTemplate.mjs';
 import { SITE_LOGO_SRC } from '../src/utils/siteBrand.js';
 import { buildPlantCanonicalMaps, mergePlantEntries } from '../src/utils/plantListMerge.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-function loadProductionEnv() {
-  const envPath = path.join(__dirname, '../.env.production');
-  if (!fs.existsSync(envPath)) return;
-
-  fs.readFileSync(envPath, 'utf-8')
-    .split(/\r?\n/)
-    .forEach((line) => {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith('#')) return;
-      const separatorIndex = trimmed.indexOf('=');
-      if (separatorIndex === -1) return;
-
-      const key = trimmed.slice(0, separatorIndex).trim();
-      const value = trimmed.slice(separatorIndex + 1).trim().replace(/^(['"])(.*)\1$/, '$2');
-      if (key && process.env[key] === undefined) {
-        process.env[key] = value;
-      }
-    });
-}
-
-loadProductionEnv();
-
-const BASE_ORIGIN = process.env.BASE_ORIGIN || 'https://orau98.github.io';
+const {
+  baseOrigin: BASE_ORIGIN,
+  adsenseClient: ADSENSE_CLIENT,
+  adsenseHeadTags: ADSENSE_HEAD_TAGS,
+  analyticsHeadTags: GA_HEAD_TAGS,
+} = loadMetaPageSettings(path.join(__dirname, '../.env.production'));
 const DATA_LITE_DIR = path.join(__dirname, '../public/assets/data-lite');
 const PUBLIC_EN_DIR = path.join(__dirname, '../public/en');
 const EN_META_DIR = path.join(PUBLIC_EN_DIR, 'meta');
-const EN_META_STYLE_PATH = '/assets/meta-styles.css?v=4';
-const INSECT_RESIZED_DIR = path.join(__dirname, '../public/images/resized/insects');
 const PLANT_IMAGES_DIR = path.join(__dirname, '../public/images/plants');
 const PUBLIC_DIR = path.join(__dirname, '../public');
 const SEO_ROUTE_MAP_INSECTS_PATH = path.join(PUBLIC_DIR, 'seo-route-map.insects.json');
@@ -80,16 +65,9 @@ const BUTTERFLY_CANONICAL_AUDIT_PATH = path.join(
   __dirname,
   '../data/source_audits/butterfly-canonical-taxonomy-merge-2026-07-12.json',
 );
-const DEFAULT_SOCIAL_IMAGE_PATH = '/images/resized/insects/Cucullia_argentea.1024.jpg';
 // 写真のないページの共有画像はサイト共通の蛾の写真。その種・植物の写真と誤解させない説明にする
 const DEFAULT_SOCIAL_IMAGE_ALT = 'Default image of Insects and Host Plants of Japan (Cucullia argentea)';
 const EN_INDEX_PAGE_SIZE = 1000;
-const ADSENSE_CLIENT = process.env.VITE_ADSENSE_CLIENT || 'ca-pub-6982051533473293';
-const ADSENSE_HEAD_TAGS = `<meta name="google-adsense-account" content="${ADSENSE_CLIENT}">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
-const GA_MEASUREMENT_ID = process.env.VITE_GA_MEASUREMENT_ID || 'G-MFEQF99G0H';
-const GA_HEAD_TAGS = buildAnalyticsHeadTags(GA_MEASUREMENT_ID);
-
 const buildLegacyInsectSlug = (displayName, insectId) => {
   const normalizedName = cleanString(displayName);
   const routeKey = normalizedName && !/[/\\?#%]/.test(normalizedName)
@@ -111,6 +89,7 @@ const routePathToOutputPath = (rootDir, routePath) => {
 const MANUAL_AD_SLOTS = Object.freeze({
   detail: process.env.VITE_ADSENSE_SLOT_DETAIL || '',
 });
+const DETAIL_AD_HTML = renderManualAdSlot(MANUAL_AD_SLOTS.detail, ADSENSE_CLIENT, 'Advertisement');
 const DEFERRED_ADS_SCRIPT = MANUAL_AD_SLOTS.detail ? `<script>
     (function() {
       var loaded = false;
@@ -146,13 +125,10 @@ const DEFERRED_ADS_SCRIPT = MANUAL_AD_SLOTS.detail ? `<script>
 // 食草ガイドは廃止したため、保存対象の英語静的ファイルは無し。
 const PRESERVED_EN_STATIC_FILES = Object.freeze([]);
 
-const insectResizedFiles = fs.existsSync(INSECT_RESIZED_DIR)
-  ? fs.readdirSync(INSECT_RESIZED_DIR).filter((file) => file.match(/\.(320|640|1024)\.(?:jpg|webp)$/i))
-  : [];
-const insectResizedBaseSet = new Set(
-  insectResizedFiles.map((file) => file.replace(/\.(320|640|1024)\.(?:jpg|webp)$/i, '')),
+const resolveInsectImageUrl = createMetaInsectImageResolver(
+  path.join(__dirname, '../public/images/resized/insects'),
+  (insect) => cleanString(insect.name || insect.japaneseName),
 );
-const insectResizedEntries = buildNormalizedEntries(insectResizedBaseSet);
 
 const SECTION_CONFIGS = Object.freeze(
   INSECT_SECTION_CONFIGS.map((section) => ({
@@ -172,40 +148,8 @@ function loadJson(fileName, fallback = null) {
   return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
 }
 
-function escapeHtml(value = '') {
-  return String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
 function escapeAttr(value = '') {
   return escapeHtml(value);
-}
-
-function renderManualAdSlot(slotId, label = 'Advertisement') {
-  if (!slotId) return '';
-  return `<aside class="manual-ad-slot" aria-label="${label}" style="margin:32px 0;padding:12px;border:1px solid #dbe4ee;border-radius:12px;background:#ffffff;text-align:center">
-        <div class="manual-ad-label" style="margin-bottom:8px;font-size:11px;font-weight:700;letter-spacing:.08em;color:#8a98aa">${label}</div>
-        <ins class="adsbygoogle"
-             style="display:block;min-height:120px"
-             data-ad-client="${ADSENSE_CLIENT}"
-             data-ad-slot="${escapeAttr(slotId)}"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-      </aside>`;
-}
-
-function stripImageExtension(fileName) {
-  return String(fileName || '').replace(/\.[^.]+$/i, '');
-}
-
-function buildPlantResizedImageUrl(fileName, width = 1024, format = 'jpg') {
-  const baseName = stripImageExtension(fileName);
-  if (!baseName) return '';
-  return `/images/resized/plants/${encodeURIComponent(baseName)}.${width}.${format}`;
 }
 
 function buildPlantPictureHtml(file, altText) {
@@ -282,10 +226,6 @@ function buildLegacyRedirectHtml({
   </main>
 </body>
 </html>`;
-}
-
-function renderJsonLd(data) {
-  return JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
 }
 
 function formatScientificNameHTML(scientificName = '') {
@@ -399,10 +339,6 @@ function normalizedTextLength(value) {
   return String(value || '').replace(/\s+/g, '').length;
 }
 
-function buildRobotsContent(shouldIndex) {
-  return `${shouldIndex ? 'index' : 'noindex'}, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`;
-}
-
 function isGeneratedMetaPageIndexableByHref(href) {
   if (!href) return false;
   const relativePath = decodeURIComponent(String(href).replace(/^\//, ''));
@@ -410,29 +346,6 @@ function isGeneratedMetaPageIndexableByHref(href) {
   if (!fs.existsSync(filePath)) return false;
   const html = fs.readFileSync(filePath, 'utf-8');
   return !hasNoindexRobotsMeta(html);
-}
-
-function resolveInsectImageUrl(insect) {
-  if (!insect) return '';
-  const japaneseName = cleanString(insect.name || insect.japaneseName);
-  const mapped = japaneseName ? globalJapaneseToScientificMapping.get(japaneseName) : undefined;
-  const candidates = buildInsectImageBaseCandidates(insect, mapped);
-  const resolvedBases = resolveImageBaseCandidates(candidates, {
-    imageNames: insectResizedBaseSet,
-    normalizedEntries: insectResizedEntries,
-  });
-  for (const base of resolvedBases) {
-    if (!insectResizedBaseSet.has(base)) continue;
-    for (const width of [1024, 640, 320]) {
-      for (const format of ['webp', 'jpg']) {
-        const resizedPath = path.join(INSECT_RESIZED_DIR, `${base}.${width}.${format}`);
-        if (fs.existsSync(resizedPath)) {
-          return `/images/resized/insects/${encodeURIComponent(base)}.${width}.${format}`;
-        }
-      }
-    }
-  }
-  return '';
 }
 
 function normalizeInsectFamilyLabels(insect) {
@@ -540,14 +453,15 @@ function computeInsectRobotsContent({ hostPlantsArray, imageUrl, insect, seasonT
   const hasImage = Boolean(imageUrl);
   const hasEmergence = Boolean(seasonText);
   const hasRichNotes = normalizedTextLength(insect?.notes || insect?.remarks) >= 80;
-  return buildRobotsContent(hasHostPlants || hasImage || hasEmergence || hasRichNotes);
+  const shouldIndex = hasHostPlants || hasImage || hasEmergence || hasRichNotes;
+  return shouldIndex ? INDEX_FOLLOW_ROBOTS : NOINDEX_FOLLOW_ROBOTS;
 }
 
 function computePlantRobotsContent({ relatedInsects, plantImageFiles }) {
   const insectCount = Array.isArray(relatedInsects) ? relatedInsects.length : 0;
   const hasImage = Array.isArray(plantImageFiles) && plantImageFiles.length > 0;
   // 関連昆虫2種以上 or 画像あり でインデックス対象
-  return buildRobotsContent(insectCount >= 2 || hasImage);
+  return insectCount >= 2 || hasImage ? INDEX_FOLLOW_ROBOTS : NOINDEX_FOLLOW_ROBOTS;
 }
 
 // 食草ガイドは廃止したため、種ページからガイドへの逆リンクは生成しない（no-op）。
@@ -716,7 +630,7 @@ function buildEnglishInsectPage({
   <meta name="keywords" content="${escapeAttr([primaryName, scientificName, japaneseName, section.singularLabel, familyLabels.familyLatin || familyLabels.familyJapanese].filter(Boolean).join(', '))}">
   <link rel="canonical" href="${escapeAttr(canonicalUrl)}">
   ${buildAlternateLanguageLinks(japanesePagePath, englishPagePath)}
-  <link rel="stylesheet" href="${EN_META_STYLE_PATH}">
+  <link rel="stylesheet" href="${META_STYLE_PATH}">
   <meta property="og:title" content="${escapeAttr(title)}">
   <meta property="og:description" content="${escapeAttr(description)}">
   <meta property="og:type" content="article">
@@ -822,7 +736,7 @@ function buildEnglishInsectPage({
         <h3>Original source note</h3>
         <p>${escapeHtml(cleanString(insect.notes || insect.remarks))}</p>
       </section>` : ''}
-      ${renderManualAdSlot(MANUAL_AD_SLOTS.detail)}
+      ${DETAIL_AD_HTML}
     </main>
 
     <section class="navigation">
@@ -897,7 +811,7 @@ function buildEnglishPlantPage({
   <meta name="keywords" content="${escapeAttr([display.primaryName, display.scientificName, display.japaneseName, display.familyLatin, display.familyJapanese, 'host plant'].filter(Boolean).join(', '))}">
   <link rel="canonical" href="${escapeAttr(canonicalUrl)}">
   ${buildAlternateLanguageLinks(japanesePagePath, englishPagePath)}
-  <link rel="stylesheet" href="${EN_META_STYLE_PATH}">
+  <link rel="stylesheet" href="${META_STYLE_PATH}">
   <meta property="og:title" content="${escapeAttr(title)}">
   <meta property="og:description" content="${escapeAttr(description)}">
   <meta property="og:type" content="article">
@@ -1002,7 +916,7 @@ function buildEnglishPlantPage({
           </ul>`;
         }).join('\n        ')}
       </section>
-      ${renderManualAdSlot(MANUAL_AD_SLOTS.detail)}
+      ${DETAIL_AD_HTML}
     </main>
 
     <section class="navigation">
@@ -1054,13 +968,13 @@ function buildEnglishSectionIndex(section, entries, pageNumber = 1) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="${buildRobotsContent(true)}">
+  <meta name="robots" content="${INDEX_FOLLOW_ROBOTS}">
   ${GA_HEAD_TAGS}
   ${ADSENSE_HEAD_TAGS}
   <title>${escapeHtml(pageTitle)}</title>
   <meta name="description" content="${escapeAttr(listDescription)}">
   <link rel="canonical" href="${escapeAttr(canonicalUrl)}">
-  <link rel="stylesheet" href="${EN_META_STYLE_PATH}">
+  <link rel="stylesheet" href="${META_STYLE_PATH}">
   <meta property="og:title" content="${escapeAttr(pageTitle)}">
   <meta property="og:description" content="${escapeAttr(listDescription)}">
   <meta property="og:type" content="website">
@@ -1138,7 +1052,7 @@ function buildEnglishHomePage(counts) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="${buildRobotsContent(true)}">
+  <meta name="robots" content="${INDEX_FOLLOW_ROBOTS}">
   ${GA_HEAD_TAGS}
   ${ADSENSE_HEAD_TAGS}
   <title>${escapeHtml(EN_SITE_NAME)}</title>
@@ -1147,7 +1061,7 @@ function buildEnglishHomePage(counts) {
   <link rel="alternate" hreflang="ja" href="${BASE_ORIGIN}/">
   <link rel="alternate" hreflang="en" href="${canonicalUrl}">
   <link rel="alternate" hreflang="x-default" href="${BASE_ORIGIN}/">
-  <link rel="stylesheet" href="${EN_META_STYLE_PATH}">
+  <link rel="stylesheet" href="${META_STYLE_PATH}">
   <meta property="og:title" content="${escapeAttr(EN_SITE_NAME)}">
   <meta property="og:description" content="${escapeAttr(description)}">
   <meta property="og:type" content="website">

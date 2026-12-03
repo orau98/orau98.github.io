@@ -1,6 +1,6 @@
 // Preload and cache image filename indexes shared across components
 import fetchWithRetryBase from '../utils/fetchWithRetry';
-import { SUPPLEMENTAL_INSECT_IMAGE_EXTS } from '../utils/insectImageMappings';
+import { prepareInsectImageIndex } from '../utils/insectImageMappings';
 
 // 索引取得は「HTTPエラーも例外」「過負荷時は最低3秒待つ」契約で共有utilを使う
 const fetchWithRetry = (url, opts = {}, retries = 2, delay = 250) =>
@@ -72,28 +72,16 @@ export const loadPlantImageFilenames = async () => {
   return _plantImageLoading;
 };
 
-let _insectImageNames = null; // set of bases for insects
-let _insectExtMap = null; // map base -> extension (e.g., .jpg)
+let insectIndex = null;
 let _insectLoading = null;
-
-// 索引に未収録の画像（SUPPLEMENTAL_INSECT_IMAGE_EXTS）はビルド時の並び計算とも共有する
-const mergeSupplementalInsectImages = (namesSet, extsMap) => {
-  Object.entries(SUPPLEMENTAL_INSECT_IMAGE_EXTS).forEach(([name, ext]) => {
-    namesSet.add(name);
-    extsMap[name] = ext;
-  });
-};
 
 // ロード済みならインデックスを同期的に返す（未ロードはnull）。
 // 詳細ページから一覧へ戻った際、非同期解決を待たずに初回レンダーから
 // 画像ファイル名を確定させるために使う。返り値は読み取り専用として扱うこと。
-export const getCachedInsectImageIndexes = () =>
-  _insectImageNames && _insectExtMap
-    ? { names: _insectImageNames, exts: _insectExtMap }
-    : null;
+export const getCachedInsectImageIndexes = () => insectIndex;
 
 export const loadInsectImageIndexes = async () => {
-  if (_insectImageNames && _insectExtMap) return { names: _insectImageNames, exts: _insectExtMap };
+  if (insectIndex) return insectIndex;
   if (_insectLoading) return _insectLoading;
   _insectLoading = (async () => {
     try {
@@ -103,37 +91,26 @@ export const loadInsectImageIndexes = async () => {
       const bust = ver ? `?v=${ver}` : '';
       // Try combined lite index first
       const liteUrl = `${base}assets/data-lite/image-index.json${bust}`;
-      let namesSet = null;
-      let extsMap = null;
+      let rawIndex;
       try {
         const res = await fetchWithRetry(liteUrl, { cache: import.meta.env.DEV ? 'no-store' : 'default' }, 2, 200);
-        if (res.ok) {
-          const json = await res.json();
-          const arr = Array.isArray(json.names) ? json.names : Object.keys(json.exts || {});
-          namesSet = new Set(arr.map(s => String(s).trim()).filter(Boolean));
-          extsMap = { ...(json.exts || {}) };
-        }
+        if (res.ok) rawIndex = await res.json();
       } catch {}
-      if (!namesSet || !extsMap) {
+      if (rawIndex == null) {
         const [namesRes, extsRes] = await Promise.all([
           fetchWithRetry(`${base}image_filenames.txt${bust}`, {}, 2, 200),
           fetchWithRetry(`${base}image_extensions.json${bust}`, {}, 2, 200),
         ]);
         const namesText = namesRes.ok ? await namesRes.text() : '';
-        namesSet = new Set(namesText.split('\n').map(s => s.trim()).filter(Boolean));
-        extsMap = extsRes.ok ? await extsRes.json() : {};
+        rawIndex = { names: namesText.split('\n'), exts: extsRes.ok ? await extsRes.json() : {} };
       }
-      mergeSupplementalInsectImages(namesSet, extsMap);
-      _insectImageNames = namesSet;
-      _insectExtMap = extsMap;
-      return { names: _insectImageNames, exts: _insectExtMap };
+      insectIndex = prepareInsectImageIndex(rawIndex);
     } catch {
-      _insectImageNames = new Set();
-      _insectExtMap = {};
-      return { names: _insectImageNames, exts: _insectExtMap };
+      insectIndex = { names: new Set(), exts: {} };
     } finally {
       _insectLoading = null;
     }
+    return insectIndex;
   })();
   return _insectLoading;
 };

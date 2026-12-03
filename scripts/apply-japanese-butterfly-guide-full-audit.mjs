@@ -5,7 +5,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { parseCsv, toObjects } from './lib/csvQuality.mjs';
+import { readAuditTable, transformAuditTable, classifyAuditActions } from './lib/auditTable.mjs';
+import { writeAuditTables } from './lib/writeAuditTables.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -57,8 +59,6 @@ const ALLOWED_ACTIONS = Object.freeze({
 });
 
 const sha256 = (value) => crypto.createHash('sha256').update(value).digest('hex');
-const plainRow = (row, columns) => Object.fromEntries(columns.map((column) => [column, row?.[column] ?? '']));
-const equal = (left, right) => JSON.stringify(left) === JSON.stringify(right);
 const scientificKey = (row) => `${String(row.genus ?? '').trim().toLowerCase()}\u0000${String(row.species ?? '').trim().toLowerCase()}`;
 
 function countByAction(actions) {
@@ -156,97 +156,6 @@ function readAudit() {
   return { audit, actionGroups };
 }
 
-function readTable(filePath, idColumn) {
-  const source = fs.readFileSync(filePath, 'utf8');
-  const parsed = parseCsv(source);
-  if (!parsed.header.includes(idColumn)) throw new Error(`${path.basename(filePath)} is missing ${idColumn}`);
-  const rows = toObjects(parsed);
-  const byId = new Map();
-  for (const row of rows) {
-    const id = row[idColumn];
-    if (!id || byId.has(id)) throw new Error(`${path.basename(filePath)} has blank or duplicate ${idColumn}: ${id}`);
-    byId.set(id, row);
-  }
-  const separators = new Set(parsed.records.map((record) => record.eol).filter(Boolean));
-  if (separators.size > 1) throw new Error(`${path.basename(filePath)} has mixed record separators`);
-  return {
-    filePath,
-    idColumn,
-    source,
-    parsed,
-    rows,
-    byId,
-    eol: separators.values().next().value || '\n',
-  };
-}
-
-function classifyAction(action, table) {
-  const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
-  const current = table.byId.get(id);
-  const before = action.before ? plainRow(action.before, table.parsed.header) : null;
-  const after = action.after ? plainRow(action.after, table.parsed.header) : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
-  if (!before) {
-    if (!current) return { action, state: 'pending' };
-    if (equal(actual, after)) return { action, state: 'applied' };
-    return { action, state: 'conflict', reason: `addition target ${id} collides` };
-  }
-  if (!after) {
-    if (equal(actual, before)) return { action, state: 'pending' };
-    if (!current) return { action, state: 'applied' };
-    return { action, state: 'conflict', reason: `deletion target ${id} drifted` };
-  }
-  if (equal(actual, before)) return { action, state: 'pending' };
-  if (equal(actual, after)) return { action, state: 'applied' };
-  return { action, state: 'conflict', reason: `patch target ${id} drifted` };
-}
-
-function classifyAll(actionGroups, tables) {
-  const result = [];
-  for (const tableName of Object.keys(actionGroups)) {
-    for (const action of actionGroups[tableName]) {
-      result.push({ tableName, ...classifyAction(action, tables[tableName]) });
-    }
-  }
-  return result;
-}
-
-function transformTable(table, pendingStates) {
-  const indexes = Object.fromEntries(table.parsed.header.map((column, index) => [column, index]));
-  const replacements = [];
-  const additions = [];
-  for (const { action } of pendingStates) {
-    const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
-    const current = table.byId.get(id);
-    if (!action.before) {
-      additions.push(table.parsed.header.map((column) => serializeField(action.after[column] ?? '')).join(','));
-      continue;
-    }
-    const record = current && table.parsed.records[current.__recordIndex];
-    if (!record) throw new Error(`${action.action_id}: target disappeared during transform`);
-    if (!action.after) {
-      replacements.push({ start: record.start, end: record.end, value: '' });
-      continue;
-    }
-    for (const column of table.parsed.header) {
-      if ((action.before[column] ?? '') === (action.after[column] ?? '')) continue;
-      const fieldIndex = indexes[column];
-      const [start, end] = record.ranges[fieldIndex];
-      replacements.push({ start, end, value: serializeField(action.after[column] ?? '') });
-    }
-  }
-  replacements.sort((left, right) => right.start - left.start);
-  let output = table.source;
-  for (const replacement of replacements) {
-    output = output.slice(0, replacement.start) + replacement.value + output.slice(replacement.end);
-  }
-  if (additions.length) {
-    if (output && !output.endsWith('\n') && !output.endsWith('\r')) output += table.eol;
-    output += `${additions.join(table.eol)}${table.eol}`;
-  }
-  return output;
-}
-
 function tablesFromOutputs(outputs) {
   const tables = {};
   for (const [tableName, output] of Object.entries(outputs)) {
@@ -270,7 +179,7 @@ function tablesFromOutputs(outputs) {
 
 function validateResult(outputs, actionGroups, expectedSourceHostCount) {
   const tables = tablesFromOutputs(outputs);
-  const remaining = classifyAll(actionGroups, tables).find(({ state }) => state !== 'applied');
+  const remaining = classifyAuditActions(actionGroups, tables).find(({ state }) => state !== 'applied');
   if (remaining) throw new Error(`${remaining.action.action_id}: prospective output is not fully applied`);
 
   for (const action of actionGroups.insects.filter(({ action }) => action === 'add_insect_taxon')) {
@@ -310,45 +219,13 @@ function validateResult(outputs, actionGroups, expectedSourceHostCount) {
   return tables;
 }
 
-function writeAllAtomically(outputs) {
-  const entries = Object.entries(outputs).filter(([tableName, output]) => {
-    const target = PATHS[tableName];
-    return fs.readFileSync(target, 'utf8') !== output;
-  });
-  if (!entries.length) return;
-  const staged = [];
-  const backups = [];
-  try {
-    for (const [tableName, output] of entries) {
-      const target = PATHS[tableName];
-      const temporary = `${target}.butterfly-audit-${process.pid}.tmp`;
-      fs.writeFileSync(temporary, output, 'utf8');
-      staged.push({ tableName, target, temporary });
-    }
-    for (const item of staged) {
-      const backup = `${item.target}.butterfly-audit-${process.pid}.bak`;
-      fs.renameSync(item.target, backup);
-      backups.push({ target: item.target, backup });
-      fs.renameSync(item.temporary, item.target);
-    }
-    for (const { backup } of backups) fs.unlinkSync(backup);
-  } catch (error) {
-    for (const { target, backup } of backups.reverse()) {
-      if (fs.existsSync(target)) fs.unlinkSync(target);
-      if (fs.existsSync(backup)) fs.renameSync(backup, target);
-    }
-    for (const { temporary } of staged) if (fs.existsSync(temporary)) fs.unlinkSync(temporary);
-    throw error;
-  }
-}
-
 const { actionGroups } = readAudit();
 const tables = {
-  insects: readTable(PATHS.insects, 'insect_id'),
-  hosts: readTable(PATHS.hosts, 'record_id'),
-  notes: readTable(PATHS.notes, 'record_id'),
+  insects: readAuditTable(PATHS.insects, 'insect_id'),
+  hosts: readAuditTable(PATHS.hosts, 'record_id'),
+  notes: readAuditTable(PATHS.notes, 'record_id'),
 };
-const states = classifyAll(actionGroups, tables);
+const states = classifyAuditActions(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
 if (conflict) throw new Error(`${conflict.action.action_id}: ${conflict.reason}`);
 const pending = states.filter(({ state }) => state === 'pending');
@@ -359,7 +236,7 @@ if (pending.length && applied.length) {
 
 const outputs = Object.fromEntries(Object.entries(tables).map(([tableName, table]) => [
   tableName,
-  transformTable(table, pending.filter((state) => state.tableName === tableName)),
+  transformAuditTable(table, pending.filter((state) => state.tableName === tableName)),
 ]));
 // Later source audits can add or remove hosts independently of this audit.
 const sourceHostsBefore = tables.hosts.rows.filter((row) => row.reference === SOURCE).length;
@@ -369,7 +246,7 @@ const hostCountDelta = pending.filter(({ tableName }) => tableName === 'hosts')
   ), 0);
 validateResult(outputs, actionGroups, sourceHostsBefore + hostCountDelta);
 
-if (!CHECK_ONLY) writeAllAtomically(outputs);
+if (!CHECK_ONLY) writeAuditTables(tables, outputs);
 console.log(JSON.stringify({
   mode: CHECK_ONLY ? 'check' : 'apply',
   state: pending.length ? 'pending' : 'applied',

@@ -18,8 +18,9 @@ import useInsectImageIndex from "./hooks/useInsectImageIndex";
 import usePlantImageFilenames from "./hooks/usePlantImageFilenames";
 import lazyWithRetry from "./utils/lazyWithRetry";
 import { hiraganaToKatakana, normalizeNFKC } from "./utils/text";
-import { normalizePlantKey } from "./utils/plantNameUtils";
-import { isPlantHostRecord } from "./utils/hostResource";
+import { getPlantAliases } from "./utils/plantNameUtils";
+import { buildFlowerVisitMap } from "./utils/flowerVisitPlants";
+import { buildPlantInsectStats } from "./utils/plantInsectStats";
 import {
   comparePlantImageDisplayPriority,
   createSafePlantFilename,
@@ -272,160 +273,6 @@ const renderEnglishBibliographyEntry = (entry, href) => {
 // （タブ復帰時は focus/visibilitychange で即時再取得される）
 const DEFAULT_INSTAGRAM_REFRESH_INTERVAL_MS = 30 * 60 * 1000;
 const MIN_INSTAGRAM_REFRESH_INTERVAL_MS = 60 * 1000;
-
-const buildPlantInsectStats = (
-  insects = [],
-  plantDetails = {},
-  hostPlantsMap = {},
-  flowerVisitPlantsMap = {},
-) => {
-  if (!Array.isArray(insects) || insects.length === 0) {
-    return { countsByPlant: {}, namesByPlant: {} };
-  }
-  const insectNameToIds = new Map();
-  const insectIdToName = new Map();
-  insects.forEach((insect) => {
-    if (!insect) return;
-    const insectName = (insect.name || insect.japaneseName || "").trim();
-    const insectId = String(
-      insect.id || insect.name || insect.japaneseName || "",
-    ).trim();
-    if (!insectId) return;
-    if (insectName) {
-      if (!insectNameToIds.has(insectName)) {
-        insectNameToIds.set(insectName, new Set());
-      }
-      insectNameToIds.get(insectName).add(insectId);
-      if (!insectIdToName.has(insectId)) {
-        insectIdToName.set(insectId, insectName);
-      }
-    }
-  });
-
-  const idsByNormalizedPlant = new Map();
-  const addIdsToPlant = (rawPlant, ids = []) => {
-    const raw = String(rawPlant || "").trim();
-    if (!raw || raw === "不明") return;
-    const cleaned = raw.replace(/[(（][^)）]*[)）]/g, "").trim();
-    const normalizedRaw = normalizePlantKey(raw);
-    const normalizedClean = normalizePlantKey(cleaned);
-    const normalizedPlants = [normalizedRaw, normalizedClean].filter(
-      (name) => name && name !== "不明",
-    );
-    normalizedPlants.forEach((plantName) => {
-      if (!idsByNormalizedPlant.has(plantName)) {
-        idsByNormalizedPlant.set(plantName, new Set());
-      }
-      const set = idsByNormalizedPlant.get(plantName);
-      ids.forEach((id) => {
-        if (id) set.add(id);
-      });
-    });
-  };
-  const addPlantByInsectName = (plantName, insectName) => {
-    const ids = insectNameToIds.get(String(insectName || "").trim());
-    if (!ids || ids.size === 0) return;
-    addIdsToPlant(plantName, Array.from(ids));
-  };
-  const addPlantByInsectId = (plantName, insectId) => {
-    if (!insectId) return;
-    addIdsToPlant(plantName, [insectId]);
-  };
-
-  Object.entries(hostPlantsMap || {}).forEach(([plantName, insectNames]) => {
-    if (!Array.isArray(insectNames)) return;
-    insectNames.forEach((insectName) =>
-      addPlantByInsectName(plantName, insectName),
-    );
-  });
-  Object.entries(flowerVisitPlantsMap || {}).forEach(
-    ([plantName, insectNames]) => {
-      if (!Array.isArray(insectNames)) return;
-      insectNames.forEach((insectName) =>
-        addPlantByInsectName(plantName, insectName),
-      );
-    },
-  );
-
-  insects.forEach((insect) => {
-    if (!insect) return;
-    const insectId = String(
-      insect.id || insect.name || insect.japaneseName || "",
-    ).trim();
-    if (!insectId) return;
-    const records = insect.hostPlantsDetailed;
-    if (Array.isArray(records) && records.length > 0) {
-      records.forEach((record) => {
-        if (!isPlantHostRecord(record)) return;
-        const plantName =
-          record?.name || record?.displayName || record?.plant || "";
-        addPlantByInsectId(plantName, insectId);
-      });
-      return;
-    }
-    const hostPlantsRaw = insect.hostPlants;
-    if (Array.isArray(hostPlantsRaw)) {
-      hostPlantsRaw.forEach((plant) =>
-        addPlantByInsectId(plant, insectId),
-      );
-      return;
-    }
-    if (typeof hostPlantsRaw === "string") {
-      hostPlantsRaw
-        .split(/[;；、，,]/)
-        .forEach((plant) => addPlantByInsectId(plant, insectId));
-      return;
-    }
-    if (hostPlantsRaw) {
-      addPlantByInsectId(String(hostPlantsRaw), insectId);
-    }
-  });
-
-  const candidatePlants = new Set([
-    ...Object.keys(plantDetails || {}),
-    ...Object.keys(hostPlantsMap || {}),
-    ...Object.keys(flowerVisitPlantsMap || {}),
-  ]);
-
-  const countsByPlant = {};
-  const namesByPlantObj = {};
-  candidatePlants.forEach((plantName) => {
-    const canonical = String(plantName || "").trim();
-    if (!canonical || canonical === "不明") return;
-    const detail = plantDetails?.[canonical] || {};
-    const aliasesRaw = detail.aliases || detail.aliasNames;
-    const aliases = Array.isArray(aliasesRaw)
-      ? aliasesRaw
-      : aliasesRaw instanceof Set
-        ? Array.from(aliasesRaw)
-        : [];
-    const targetNames = [canonical, ...aliases].filter(Boolean);
-    const relatedIds = new Set();
-    targetNames.forEach((targetName) => {
-      const normalized = normalizePlantKey(targetName);
-      if (!normalized || normalized === "不明") return;
-      const ids = idsByNormalizedPlant.get(normalized);
-      if (!ids) return;
-      ids.forEach((id) => relatedIds.add(id));
-    });
-    countsByPlant[canonical] = relatedIds.size;
-    if (relatedIds.size === 0) {
-      namesByPlantObj[canonical] = [];
-      return;
-    }
-    const relatedNames = new Set();
-    relatedIds.forEach((id) => {
-      const name = insectIdToName.get(id);
-      if (name) relatedNames.add(name);
-    });
-    namesByPlantObj[canonical] = Array.from(relatedNames).sort((a, b) =>
-      a.localeCompare(b, "ja"),
-    );
-  });
-  return { countsByPlant, namesByPlant: namesByPlantObj };
-};
-
-
 
 const InsectsHostPlantExplorer = memo(
   ({
@@ -963,88 +810,32 @@ const InsectsHostPlantExplorer = memo(
       }
     }, [activeTab, onNeedInsectsData, onNeedPlantsData]);
 
-    const computedFlowerVisitPlants = useMemo(() => {
-      const map = {};
-      const allInsects = [
-        ...moths,
-        ...butterflies,
-        ...beetles,
-        ...longhornbeetles,
-        ...barkbeetles,
-        ...leafbeetles,
-        ...aphids,
-      ];
-      const normalizePlant = (value) => {
-        if (!value || typeof value !== "string") return "";
-        return value
-          .replace(/[（(][^）)]*科[^）)]*[）)]/g, "")
-          .replace(/[（(][^）)]*[）)]/g, "")
-          .trim();
-      };
-      allInsects.forEach((insect) => {
-        const insectName = (insect?.name || insect?.japaneseName || "").trim();
-        if (!insectName) return;
-        const records = insect?.hostPlantsDetailed;
-        if (!Array.isArray(records) || records.length === 0) return;
-        records.forEach((record) => {
-          if (!isPlantHostRecord(record)) return;
-          const lifeStage = (record?.lifeStage || "").trim();
-          const plantPart = (record?.plantPart || "").trim();
-          if (lifeStage !== "成虫" || plantPart !== "花") return;
-          const rawPlant = record?.name || record?.displayName || record?.plant || "";
-          const plantName = normalizePlant(String(rawPlant || "").trim());
-          if (!plantName || plantName === "不明") return;
-          if (!map[plantName]) map[plantName] = [];
-          if (!map[plantName].includes(insectName)) {
-            map[plantName].push(insectName);
-          }
-        });
-      });
-      return map;
-    }, [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids]);
-    const flowerVisitPlants = useMemo(() => {
-      const merged = { ...(flowerVisitPlantsProp || {}) };
-      Object.entries(computedFlowerVisitPlants || {}).forEach(([plant, insects]) => {
-        if (!plant) return;
-        const existing = Array.isArray(merged[plant]) ? new Set(merged[plant]) : new Set();
-        if (Array.isArray(insects)) {
-          insects.forEach((name) => {
-            if (name) existing.add(name);
-          });
-        }
-        merged[plant] = Array.from(existing);
-      });
-      return merged;
-    }, [flowerVisitPlantsProp, computedFlowerVisitPlants]);
-    const plantInsectStats = useMemo(() => {
-      const allInsects = [
-        ...moths,
-        ...butterflies,
-        ...beetles,
-        ...longhornbeetles,
-        ...barkbeetles,
-        ...leafbeetles,
-        ...aphids,
-      ];
-      if (allInsects.length === 0) return null;
-      return buildPlantInsectStats(
-        allInsects,
-        plantDetails,
-        hostPlants,
-        flowerVisitPlants,
-      );
-    }, [
-      moths,
-      butterflies,
-      beetles,
-      longhornbeetles,
-      barkbeetles,
-      leafbeetles,
-      aphids,
-      plantDetails,
-      hostPlants,
-      flowerVisitPlants,
-    ]);
+    // 全昆虫の結合配列。inline spreadだと毎レンダーで参照が変わり、
+    // MothList側のフィルタ再計算やサジェスト計算が毎打鍵で走ってしまう。
+    // さらにモジュールレベルのキャッシュを併用し、詳細ページから戻った
+    // 再マウントでも同一データなら同一参照を返す（画像解決キャッシュが効く）
+    const allInsects = useMemo(
+      () =>
+        combineInsectsStable([
+          moths,
+          butterflies,
+          beetles,
+          longhornbeetles,
+          barkbeetles,
+          leafbeetles,
+          aphids,
+        ]),
+      [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids],
+    );
+
+    const flowerVisitPlants = useMemo(
+      () => buildFlowerVisitMap(allInsects, flowerVisitPlantsProp),
+      [allInsects, flowerVisitPlantsProp],
+    );
+    const plantInsectStats = useMemo(
+      () => allInsects.length ? buildPlantInsectStats(allInsects, plantDetails, hostPlants, flowerVisitPlants) : null,
+      [allInsects, plantDetails, hostPlants, flowerVisitPlants],
+    );
     // 植物の件数は植物一覧と同じ規則（別名・表記ゆれを正規名へ統合し、昆虫の記録がある植物だけ数える）で
     // 数える。データ読み込み前はビルド時に同じ規則で数えた件数（manifest）を使う。
     const mergedHostPlantCount = useMemo(() => {
@@ -1478,24 +1269,6 @@ const InsectsHostPlantExplorer = memo(
       return Array.from(new Set(base)).slice(0, 4);
     }, [instagramTimelinePosts, instagramPosts, isInstagramPostUrl]);
 
-    // 全昆虫の結合配列。inline spreadだと毎レンダーで参照が変わり、
-    // MothList側のフィルタ再計算やサジェスト計算が毎打鍵で走ってしまう。
-    // さらにモジュールレベルのキャッシュを併用し、詳細ページから戻った
-    // 再マウントでも同一データなら同一参照を返す（画像解決キャッシュが効く）
-    const allInsects = useMemo(
-      () =>
-        combineInsectsStable([
-          moths,
-          butterflies,
-          beetles,
-          longhornbeetles,
-          barkbeetles,
-          leafbeetles,
-          aphids,
-        ]),
-      [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids],
-    );
-
     const baseToPlantFiles = useMemo(() => {
       const map = new Map();
       const plantImageIndex = Array.isArray(plantImageFilenames)
@@ -1689,12 +1462,7 @@ const InsectsHostPlantExplorer = memo(
         const getPlantImageUrl = (plantName) => {
           if (!plantName || baseToPlantFiles.size === 0) return null;
           const detail = plantDetails?.[plantName] || {};
-          const aliasesRaw = detail.aliases || detail.aliasNames;
-          const aliases = Array.isArray(aliasesRaw)
-            ? aliasesRaw
-            : aliasesRaw instanceof Set
-              ? Array.from(aliasesRaw)
-              : [];
+          const aliases = getPlantAliases(detail);
           const baseName = plantName.replace(/[（(].*[）)]/g, '').trim();
           const scientificBase = createSafeScientificPlantFilename(detail.scientificName || '');
           const candidates = new Set([
@@ -1725,12 +1493,7 @@ const InsectsHostPlantExplorer = memo(
 
         for (const plant of plantNames) {
           const detail = plantDetails?.[plant] || {};
-          const aliasesRaw = detail.aliases || detail.aliasNames;
-          const aliases = Array.isArray(aliasesRaw)
-            ? aliasesRaw
-            : aliasesRaw instanceof Set
-              ? Array.from(aliasesRaw)
-              : [];
+          const aliases = getPlantAliases(detail);
           const plantScore = Math.max(
             getMatchScore(plant),
             getMatchScore(detail.scientificName),

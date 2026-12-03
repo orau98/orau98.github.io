@@ -3,6 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { stripPrerenderedAds } from '../src/utils/prerenderedSnapshot.js';
+import { DEFAULT_SOCIAL_IMAGE_PATH, renderJsonLd } from './lib/metaPageTemplate.mjs';
 import { RETAINED_INSECT_JPEGS as RETAINED_INSECT_JPEG_LIST } from './lib/imageAssetConstants.mjs';
 import { ROUTE_PRELOAD_ATTRIBUTE, stripHomeOnlyPreloads } from './lib/earlyRouteResources.mjs';
 import { mergePlantEntries } from '../src/utils/plantListMerge.js';
@@ -19,7 +20,7 @@ const BASE_ORIGIN = process.env.BASE_ORIGIN || 'https://orau98.github.io';
 const EN_SITE_NAME = 'Insects and Host Plants of Japan';
 const EN_HOME_DESCRIPTION = 'Explore insects and host plants recorded in Japan. Search moths, butterflies, beetles, bark beetles, aphids, and host plants by scientific name, Japanese name, plant name, or taxonomy.';
 const EN_HOME_KEYWORDS = 'Japanese insects, host plants, larval host plants, moths, butterflies, beetles, bark beetles, aphids, plant-insect relationships, Japan biodiversity, scientific names';
-const DEFAULT_SOCIAL_IMAGE_URL = `${BASE_ORIGIN}/images/resized/insects/Cucullia_argentea.1024.jpg`;
+const DEFAULT_SOCIAL_IMAGE_URL = `${BASE_ORIGIN}${DEFAULT_SOCIAL_IMAGE_PATH}`;
 const RETAINED_INSECT_JPEGS = new Set(RETAINED_INSECT_JPEG_LIST);
 const DEFAULT_SOCIAL_IMAGE_ALT_EN = 'Cucullia argentea on Insects and Host Plants of Japan';
 const ADSENSE_CLIENT = process.env.VITE_ADSENSE_CLIENT || 'ca-pub-6982051533473293';
@@ -489,7 +490,7 @@ const ensureAdsenseScript = (html) => {
 };
 
 const renderJsonLdScript = (payload) =>
-  `    <script type="application/ld+json">\n${JSON.stringify(payload, null, 2).replace(/</g, '\\u003c')}\n    </script>`;
+  `    <script type="application/ld+json">\n${renderJsonLd(payload)}\n    </script>`;
 
 const extractSpaAssetTags = (indexHtml) => {
   const headMatch = String(indexHtml || '').match(/<head[^>]*>([\s\S]*?)<\/head>/i);

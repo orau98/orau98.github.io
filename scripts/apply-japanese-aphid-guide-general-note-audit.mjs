@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
 
+import { writeAuditTables } from './lib/writeAuditTables.mjs';
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
 import { collectGeneralNoteIssues } from './lib/generalNoteQuality.mjs';
 
@@ -404,19 +405,10 @@ for (const action of audit.insect_actions) {
 
 const changed = notesText !== notesCsv.source || hostsText !== hostsCsv.source || insectsText !== insectsCsv.source;
 if (!CHECK_ONLY && changed) {
-  const staged = [];
-  try {
-    for (const [filePath, text] of [
-      [NOTES_PATH, notesText], [HOSTS_PATH, hostsText], [INSECTS_PATH, insectsText],
-    ]) {
-      const temporaryPath = `${filePath}.aphid-guide-${process.pid}.tmp`;
-      fs.writeFileSync(temporaryPath, text, 'utf8');
-      staged.push({ filePath, temporaryPath });
-    }
-    for (const item of staged) fs.renameSync(item.temporaryPath, item.filePath);
-  } finally {
-    for (const item of staged) fs.rmSync(item.temporaryPath, { force: true });
-  }
+  writeAuditTables(
+    { notes: notesCsv, hosts: hostsCsv, insects: insectsCsv },
+    { notes: notesText, hosts: hostsText, insects: insectsText },
+  );
 }
 
 console.log(JSON.stringify({

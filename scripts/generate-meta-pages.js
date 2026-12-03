@@ -7,12 +7,7 @@ import fs from 'fs';
 import path from 'path';
 import Papa from 'papaparse';
 import { fileURLToPath } from 'url';
-import { globalJapaneseToScientificMapping } from '../src/utils/insectImageMappings.js';
-import {
-  buildInsectImageBaseCandidates,
-  buildNormalizedEntries,
-  resolveImageBaseCandidates,
-} from '../src/utils/insectImageResolver.js';
+import { createMetaInsectImageResolver } from './lib/metaInsectImage.mjs';
 import {
   buildPlantPath,
   classifyInsectType,
@@ -62,39 +57,30 @@ import {
   buildEnAlternateMarker,
   buildEnglishSlugMaps,
 } from './lib/metaEnglishAlternates.mjs';
-import { buildAnalyticsHeadTags } from './lib/analyticsHeadTags.mjs';
+import { INDEX_FOLLOW_ROBOTS, NOINDEX_FOLLOW_ROBOTS } from '../src/utils/robotsMeta.js';
+import { loadMetaPageSettings } from './lib/metaPageSettings.mjs';
+import {
+  DEFAULT_SOCIAL_IMAGE_PATH,
+  META_STYLE_PATH,
+  buildPlantResizedImageUrl,
+  escapeHtml as escapeRedirectHtml,
+  renderJsonLd,
+  renderManualAdSlot,
+  stripImageExtension,
+} from './lib/metaPageTemplate.mjs';
 import { SITE_LOGO_SRC } from '../src/utils/siteBrand.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-function loadProductionEnv() {
-  const envPath = path.join(__dirname, '../.env.production');
-  if (!fs.existsSync(envPath)) return;
-
-  fs.readFileSync(envPath, 'utf-8')
-    .split(/\r?\n/)
-    .forEach((line) => {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith('#')) return;
-      const separatorIndex = trimmed.indexOf('=');
-      if (separatorIndex === -1) return;
-
-      const key = trimmed.slice(0, separatorIndex).trim();
-      const value = trimmed.slice(separatorIndex + 1).trim().replace(/^(['"])(.*)\1$/, '$2');
-      if (key && process.env[key] === undefined) {
-        process.env[key] = value;
-      }
-    });
-}
-
-loadProductionEnv();
-
-const BASE_ORIGIN = process.env.BASE_ORIGIN || 'https://orau98.github.io';
-const DEFAULT_SOCIAL_IMAGE_PATH = '/images/resized/insects/Cucullia_argentea.1024.jpg';
+const {
+  baseOrigin: BASE_ORIGIN,
+  adsenseClient: ADSENSE_CLIENT,
+  adsenseHeadTags: ADSENSE_HEAD_TAGS,
+  analyticsHeadTags: GA_HEAD_TAGS,
+} = loadMetaPageSettings(path.join(__dirname, '../.env.production'));
 // 写真のないページの共有画像はサイト共通の蛾の写真。その種・植物の写真と誤解させない説明にする
 const DEFAULT_SOCIAL_IMAGE_ALT = '昆虫植物図鑑のサイト共通画像（アオモンギンセダカモクメ）';
-const META_STYLE_PATH = '/assets/meta-styles.css?v=4';
 // generate-meta:all では英語ページより先に日本語ページを作るため、英語版へのリンク（hreflang="en"）は
 // 目印だけ置いて記録し、英語の生成後に apply-meta-en-alternates.mjs が置き換える（全ページの2回生成を避ける）。
 // 単独実行（引数なし）では、既にある英語ページを見てその場でリンクを入れる。
@@ -119,14 +105,10 @@ const BUTTERFLY_CANONICAL_AUDIT_PATH = path.join(
   '../data/source_audits/butterfly-canonical-taxonomy-merge-2026-07-12.json',
 );
 
-const INSECT_RESIZED_DIR = path.join(__dirname, '../public/images/resized/insects');
-const insectResizedFiles = fs.existsSync(INSECT_RESIZED_DIR)
-  ? fs.readdirSync(INSECT_RESIZED_DIR).filter(file => file.match(/\.(320|640|1024)\.(?:jpg|webp)$/i))
-  : [];
-const insectResizedBaseSet = new Set(
-  insectResizedFiles.map(file => file.replace(/\.(320|640|1024)\.(?:jpg|webp)$/i, '')),
+const resolveInsectImageUrl = createMetaInsectImageResolver(
+  path.join(__dirname, '../public/images/resized/insects'),
+  (insect) => (insect.japaneseName || insect.name || '').trim(),
 );
-const insectResizedEntries = buildNormalizedEntries(insectResizedBaseSet);
 
 const META_SECTION_KEYS = META_PAGE_SECTIONS.map(({ key }) => key);
 const INSECT_TYPE_NAMES = Object.fromEntries(
@@ -197,19 +179,6 @@ function buildEnglishInsectPath(insect, fallbackType = 'moth') {
 
 function ensureDir(dirPath) {
   fs.mkdirSync(dirPath, { recursive: true });
-}
-
-function escapeRedirectHtml(value = '') {
-  return String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function renderJsonLd(data) {
-  return JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
 }
 
 function buildMetaWebPageData({ url, title, description, inLanguage, entityId, imageObject = null }) {
@@ -382,12 +351,6 @@ function renderCitationListHtml(entries = []) {
         </ol>`;
 }
 
-const ADSENSE_CLIENT = process.env.VITE_ADSENSE_CLIENT || 'ca-pub-6982051533473293';
-const ADSENSE_HEAD_TAGS = `<meta name="google-adsense-account" content="${ADSENSE_CLIENT}">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
-const GA_MEASUREMENT_ID = process.env.VITE_GA_MEASUREMENT_ID || 'G-MFEQF99G0H';
-const GA_HEAD_TAGS = buildAnalyticsHeadTags(GA_MEASUREMENT_ID);
-
 const buildLegacyInsectSlug = (displayName, insectId) => {
   const normalizedName = String(displayName || '').trim();
   const routeKey = normalizedName && !/[/\\?#%]/.test(normalizedName)
@@ -434,6 +397,7 @@ const MANUAL_AD_SLOTS = Object.freeze({
   detail: process.env.VITE_ADSENSE_SLOT_DETAIL || '',
 });
 const HAS_MANUAL_AD_SLOTS = Object.values(MANUAL_AD_SLOTS).some(Boolean);
+const DETAIL_AD_HTML = renderManualAdSlot(MANUAL_AD_SLOTS.detail, ADSENSE_CLIENT, '広告');
 const DEFERRED_ADS_SCRIPT = HAS_MANUAL_AD_SLOTS ? `<script>
     (function() {
       var loaded = false;
@@ -473,19 +437,6 @@ const DEFERRED_ADS_SCRIPT = HAS_MANUAL_AD_SLOTS ? `<script>
     })();
   </script>` : '';
 
-function renderManualAdSlot(slotId, label = '広告') {
-  if (!slotId) return '';
-  return `<aside class="manual-ad-slot" aria-label="${label}" style="margin:32px 0;padding:12px;border:1px solid #dbe4ee;border-radius:12px;background:#ffffff;text-align:center">
-        <div class="manual-ad-label" style="margin-bottom:8px;font-size:11px;font-weight:700;letter-spacing:.08em;color:#8a98aa">${label}</div>
-        <ins class="adsbygoogle"
-             style="display:block;min-height:120px"
-             data-ad-client="${ADSENSE_CLIENT}"
-             data-ad-slot="${escapeRedirectHtml(slotId)}"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-      </aside>`;
-}
-
 function buildExplorerSearchPath(tab, query) {
   const params = new URLSearchParams();
   params.set('tab', tab);
@@ -497,16 +448,6 @@ function buildExplorerSearchPath(tab, query) {
 // これらのパスはSPAルート（siteTaxonomy の EXPLORER_ROUTE_CONFIGS）として
 // 直接描画されるため、静的な meta-refresh を置くとクリーンURLを
 // `/?tab=...` に書き換えてしまい、余計なリダイレクトホップも発生していた。
-
-function stripImageExtension(fileName) {
-  return String(fileName || '').replace(/\.[^.]+$/i, '');
-}
-
-function buildPlantResizedImageUrl(fileName, width = 1024, format = 'jpg') {
-  const baseName = stripImageExtension(fileName);
-  if (!baseName) return '';
-  return `/images/resized/plants/${encodeURIComponent(baseName)}.${width}.${format}`;
-}
 
 // resized 画像の生成幅（build-responsive-images と対応）。
 const RESIZED_HERO_WIDTHS = [320, 640, 1024];
@@ -1093,82 +1034,38 @@ function getPlantImageFilesForMeta(displayPlantName, allPlantImages, dataPlantNa
   return Array.from(new Set(matches)).sort(comparePlantImageDisplayPriority);
 }
 
-function resolveInsectImageUrl(insect) {
-  if (!insect) return '';
-  const jpName = (insect.japaneseName || insect.name || '').trim();
-  const mapped = jpName ? globalJapaneseToScientificMapping.get(jpName) : undefined;
-  const candidates = buildInsectImageBaseCandidates(insect, mapped);
-  const resolvedBases = resolveImageBaseCandidates(candidates, {
-    imageNames: insectResizedBaseSet,
-    normalizedEntries: insectResizedEntries,
-  });
-
-  for (const base of resolvedBases) {
-    if (!insectResizedBaseSet.has(base)) continue;
-    for (const width of [1024, 640, 320]) {
-      for (const format of ['webp', 'jpg']) {
-        const resizedPath = path.join(INSECT_RESIZED_DIR, `${base}.${width}.${format}`);
-        if (fs.existsSync(resizedPath)) {
-          return `/images/resized/insects/${encodeURIComponent(base)}.${width}.${format}`;
-        }
-      }
-    }
-  }
-  for (const base of candidates) {
-    if (!base || !insectResizedBaseSet.has(base)) continue;
-    if (insectResizedBaseSet.has(base)) {
-      for (const width of [1024, 640, 320]) {
-        for (const format of ['webp', 'jpg']) {
-          const resizedPath = path.join(INSECT_RESIZED_DIR, `${base}.${width}.${format}`);
-          if (fs.existsSync(resizedPath)) {
-            return `/images/resized/insects/${encodeURIComponent(base)}.${width}.${format}`;
-          }
-        }
-      }
-    }
-  }
-  return '';
-}
-
-const ROBOTS_PREVIEW_DIRECTIVES =
-  'follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
-
-function buildRobotsContent(shouldIndex) {
-  return `${shouldIndex ? 'index' : 'noindex'}, ${ROBOTS_PREVIEW_DIRECTIVES}`;
-}
-
 function computeInsectRobotsContent({ insect }) {
   const name = String(insect?.japaneseName || insect?.name || '').trim();
   if (!name || name === '不明') {
-    return buildRobotsContent(false);
+    return NOINDEX_FOLLOW_ROBOTS;
   }
   // 種名検索での発見性を優先し、昆虫の個別種ページは原則 index へ。
   // 食草が未整理でも、和名・学名・分類だけでロングテール検索の入口になる。
-  return buildRobotsContent(true);
+  return INDEX_FOLLOW_ROBOTS;
 }
 
 function computePlantRobotsContent({ isAlias, relatedInsects, plantImageFiles, plantDetail }) {
-  if (isAlias) return buildRobotsContent(false);
+  if (isAlias) return NOINDEX_FOLLOW_ROBOTS;
   const insectCount = Array.isArray(relatedInsects) ? relatedInsects.length : 0;
   const hasImage = Array.isArray(plantImageFiles) && plantImageFiles.length > 0;
 
   // 関連昆虫が2種以上あればインデックス対象（ロングテールキーワードの機会確保）
   if (insectCount >= 2) {
-    return buildRobotsContent(true);
+    return INDEX_FOLLOW_ROBOTS;
   }
   // 画像がある場合もインデックス対象
   if (hasImage) {
-    return buildRobotsContent(true);
+    return INDEX_FOLLOW_ROBOTS;
   }
   // 食草関係や写真が無くても、原典確認済みで独自情報が十分な植物プロフィールは
   // 検索意図（形態・分布・類似種との見分け方）に応えられるため index へ。
   const plantProfiles = [plantDetail?.profile, ...(plantDetail?.additionalProfiles || [])]
     .filter(Boolean);
   if (plantProfiles.some((profile) => isIndexablePlantProfile(profile, plantDetail))) {
-    return buildRobotsContent(true);
+    return INDEX_FOLLOW_ROBOTS;
   }
   // 関連昆虫0-1種 + 画像なし は薄いページとして noindex
-  return buildRobotsContent(false);
+  return NOINDEX_FOLLOW_ROBOTS;
 }
 
 function isGeneratedMetaPageIndexable(filePath) {
@@ -1723,7 +1620,7 @@ function generateInsectHTML(
         ${citationListHtml}` : ''}
         <p>この種の詳細な生態情報や観察記録については、メインの図鑑ページでご確認ください。</p>
 	      </section>
-	      ${renderManualAdSlot(MANUAL_AD_SLOTS.detail)}
+	      ${DETAIL_AD_HTML}
 	    </main>
 	    
 	    <section class="navigation">
@@ -2352,7 +2249,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
           </li>`).join('')}
         </ul>`).join('')}
 	      </section>` : ''}
-	      ${renderManualAdSlot(MANUAL_AD_SLOTS.detail)}
+	      ${DETAIL_AD_HTML}
 	    </main>
 	    
 	    <section class="navigation">

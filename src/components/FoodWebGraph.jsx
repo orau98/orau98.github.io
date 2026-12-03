@@ -15,6 +15,7 @@ import {
 } from '../utils/insectImageResolver';
 import { buildInsectPath } from '../utils/insectSlug';
 import { makeDetailLinkState } from '../utils/navState';
+import { getPlantAliases } from '../utils/plantNameUtils';
 import { isNonPlantResourceName, isPlantHostRecord } from '../utils/hostResource';
 import { isEnglishLocale } from '../utils/locale';
 import { buildPlantPath } from '../utils/siteTaxonomy';
@@ -796,12 +797,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
       const scientificBase = createSafeScientificPlantFilename(detail?.scientificName || '');
       if (!scientificBase) return;
 
-      const aliasesRaw = detail?.aliases || detail?.aliasNames;
-      const aliases = Array.isArray(aliasesRaw)
-        ? aliasesRaw
-        : aliasesRaw instanceof Set
-          ? Array.from(aliasesRaw)
-          : [];
+      const aliases = getPlantAliases(detail);
 
       [name, normalizePlantName(name), ...aliases, ...aliases.map((alias) => normalizePlantName(alias))]
         .filter(Boolean)
