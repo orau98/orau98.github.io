@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 import { parseCsv, toObjects } from './lib/csvQuality.mjs';
-import { readAuditTable, transformAuditTable, classifyAuditActions } from './lib/auditTable.mjs';
+import { auditRowsMatch, readAuditTable, transformAuditTable, classifyAuditActions } from './lib/auditTable.mjs';
 import { writeAuditTables } from './lib/writeAuditTables.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -187,18 +187,19 @@ function validateResult(outputs, actionGroups, insectTable) {
   validateSourceData(tables, insectTable);
 }
 
-function canonicalMergeIsApplied(insectTable, tables) {
-  if (!fs.existsSync(CANONICAL_MERGE_PATH)) return false;
+function readAppliedCanonicalMerge(insectTable, tables) {
+  if (!fs.existsSync(CANONICAL_MERGE_PATH)) return null;
   const bytes = fs.readFileSync(CANONICAL_MERGE_PATH);
-  if (sha256(bytes) !== CANONICAL_MERGE_SHA256) return false;
+  if (sha256(bytes) !== CANONICAL_MERGE_SHA256) return null;
   const audit = JSON.parse(bytes);
-  if (audit.counts?.mappings !== 13 || audit.counts?.total_actions !== 48) return false;
+  if (audit.counts?.mappings !== 13 || audit.counts?.total_actions !== 48) return null;
   for (const { duplicate_id: duplicateId, canonical_id: canonicalId } of audit.mappings) {
-    if (insectTable.byId.has(duplicateId) || !insectTable.byId.has(canonicalId)) return false;
-    if (tables.hosts.rows.some((row) => row.insect_id === duplicateId)) return false;
-    if (tables.notes.rows.some((row) => row.insect_id === duplicateId)) return false;
+    if (insectTable.byId.has(duplicateId) || !insectTable.byId.has(canonicalId)) return null;
+    if (tables.hosts.rows.some((row) => row.insect_id === duplicateId)) return null;
+    if (tables.notes.rows.some((row) => row.insect_id === duplicateId)) return null;
   }
-  return insectTable.byId.get('species-H806')?.japanese_name === 'オキナワツブノミハムシ';
+  if (insectTable.byId.get('species-H806')?.japanese_name !== 'オキナワツブノミハムシ') return null;
+  return { hosts: audit.host_actions, notes: audit.note_actions };
 }
 
 const actionGroups = readAudit();
@@ -210,7 +211,18 @@ const tables = {
 const states = classifyAuditActions(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
 if (conflict) {
-  if (canonicalMergeIsApplied(insectTable, tables)) {
+  const merge = readAppliedCanonicalMerge(insectTable, tables);
+  if (merge) {
+    for (const { tableName, action, state } of states) {
+      if (state === 'applied') continue;
+      const table = tables[tableName];
+      const id = action.after?.record_id ?? action.before.record_id;
+      const next = merge[tableName].find((item) => item.before?.record_id === id);
+      if (!next || !auditRowsMatch(action.after, next.before, table.parsed.header)
+        || !auditRowsMatch(table.byId.get(id), next.after, table.parsed.header)) {
+        throw new Error(`${action.action_id}: ${state} target ${id} is not explained by the canonical merge`);
+      }
+    }
     validateSourceData(tables, insectTable);
     console.log(JSON.stringify({
       mode: CHECK_ONLY ? 'check' : 'apply',

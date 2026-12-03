@@ -433,7 +433,12 @@ async function checkProfileAdLoading(browser, origin) {
     await contentSlot.waitFor();
     const adScripts = tab.locator(`script[src^="${scriptPrefix}"]`);
     if (await adScripts.count() !== 0 || await contentSlot.locator('ins.adsbygoogle').count() !== 0) {
-      throw new Error('初期表示で画面外の広告枠がリクエストされた');
+      const slots = await tab.locator('.manual-ad-slot').evaluateAll((nodes) => nodes.map((node) => ({
+        placement: node.closest('main') ? 'detail' : 'footer',
+        top: Math.round(node.getBoundingClientRect().top),
+        requested: Boolean(node.querySelector('ins')),
+      })));
+      throw new Error(`初期表示で画面外の広告枠がリクエストされた: ${JSON.stringify(slots)}`);
     }
 
     await contentSlot.scrollIntoViewIfNeeded();

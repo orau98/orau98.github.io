@@ -2,8 +2,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parseCsv, serializeField, toObjects } from './csvQuality.mjs';
 
-const plainRow = (row, columns) => Object.fromEntries(columns.map(column => [column, row[column] ?? '']));
-const equal = (left, right) => JSON.stringify(left) === JSON.stringify(right);
+export function auditRowsMatch(left, right, columns) {
+  if (!left || !right) return !left && !right;
+  return columns.every((column) => (left[column] ?? '') === (right[column] ?? ''));
+}
 
 export function readAuditTable(filePath, idColumn) {
   const source = fs.readFileSync(filePath, 'utf8');
@@ -30,23 +32,22 @@ export function readAuditTable(filePath, idColumn) {
 }
 
 function classifyAction(action, table) {
-  const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
+  const { before, after } = action;
+  const id = before?.[table.idColumn] ?? after?.[table.idColumn];
   const current = table.byId.get(id);
-  const before = action.before ? plainRow(action.before, table.parsed.header) : null;
-  const after = action.after ? plainRow(action.after, table.parsed.header) : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
+  const columns = table.parsed.header;
   if (!before) {
     if (!current) return { action, state: 'pending' };
-    if (equal(actual, after)) return { action, state: 'applied' };
+    if (auditRowsMatch(current, after, columns)) return { action, state: 'applied' };
     return { action, state: 'conflict', reason: `addition target ${id} collides` };
   }
   if (!after) {
-    if (equal(actual, before)) return { action, state: 'pending' };
+    if (auditRowsMatch(current, before, columns)) return { action, state: 'pending' };
     if (!current) return { action, state: 'applied' };
     return { action, state: 'conflict', reason: `deletion target ${id} drifted` };
   }
-  if (equal(actual, before)) return { action, state: 'pending' };
-  if (equal(actual, after)) return { action, state: 'applied' };
+  if (auditRowsMatch(current, before, columns)) return { action, state: 'pending' };
+  if (auditRowsMatch(current, after, columns)) return { action, state: 'applied' };
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 

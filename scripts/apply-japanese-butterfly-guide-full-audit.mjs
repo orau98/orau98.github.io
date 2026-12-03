@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, toObjects } from './lib/csvQuality.mjs';
-import { readAuditTable, transformAuditTable, classifyAuditActions } from './lib/auditTable.mjs';
+import { auditRowsMatch, readAuditTable, transformAuditTable, classifyAuditActions } from './lib/auditTable.mjs';
 import { writeAuditTables } from './lib/writeAuditTables.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
@@ -22,6 +22,8 @@ const CANONICAL_MERGE_PATH = path.join(
   ROOT,
   'data/source_audits/butterfly-canonical-taxonomy-merge-2026-07-12.json',
 );
+const PHENOLOGY_PATH = path.join(ROOT, 'data/source_audits/adult-phenology-recheck-2026-11-27.csv');
+const PHENOLOGY_SHA256 = 'cfcaf5fb2745c1362148349010a4cad6b15eb87310c792d7c316646ce6ca1d12';
 const PATHS = {
   insects: path.join(DATA_ROOT, 'normalized_data/insects.csv'),
   hosts: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
@@ -177,6 +179,23 @@ function tablesFromOutputs(outputs) {
   return tables;
 }
 
+function recognizeLaterNotes(actions, notes) {
+  const rechecks = readAuditTable(PHENOLOGY_PATH, 'record_id');
+  if (sha256(rechecks.source) !== PHENOLOGY_SHA256) throw new Error('Phenology recheck ledger SHA-256 mismatch');
+  return actions.map((action) => {
+    const previous = action.after;
+    const review = rechecks.byId.get(previous?.record_id);
+    if (!review || review.decision !== 'update' || review.source !== SOURCE
+      || previous.reference !== review.source || previous.insect_id !== review.insect_id
+      || previous.content !== review.before || previous.page !== review.old_page
+      || previous.note_type !== review.old_type) return action;
+    const revised = { ...previous, content: review.after, page: review.printed_page, note_type: review.new_type };
+    // Only recognize a completed later correction. Pending July actions still apply their original snapshots.
+    if (!auditRowsMatch(notes.byId.get(previous.record_id), revised, notes.parsed.header)) return action;
+    return { ...action, after: revised };
+  });
+}
+
 function validateResult(outputs, actionGroups, expectedSourceHostCount) {
   const tables = tablesFromOutputs(outputs);
   const remaining = classifyAuditActions(actionGroups, tables).find(({ state }) => state !== 'applied');
@@ -219,12 +238,13 @@ function validateResult(outputs, actionGroups, expectedSourceHostCount) {
   return tables;
 }
 
-const { actionGroups } = readAudit();
+const { actionGroups: originalActions } = readAudit();
 const tables = {
   insects: readAuditTable(PATHS.insects, 'insect_id'),
   hosts: readAuditTable(PATHS.hosts, 'record_id'),
   notes: readAuditTable(PATHS.notes, 'record_id'),
 };
+const actionGroups = { ...originalActions, notes: recognizeLaterNotes(originalActions.notes, tables.notes) };
 const states = classifyAuditActions(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
 if (conflict) throw new Error(`${conflict.action.action_id}: ${conflict.reason}`);

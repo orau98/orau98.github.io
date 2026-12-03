@@ -42,7 +42,7 @@ const writeRows = (filePath, columns, rows, bom = true) => fs.writeFileSync(
   'utf8',
 );
 
-function makePendingFixture() {
+function copyCurrentFixture() {
   const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'butterfly-guide-full-'));
   const normalizedDir = path.join(dataRoot, 'normalized_data');
   fs.mkdirSync(normalizedDir);
@@ -52,7 +52,12 @@ function makePendingFixture() {
       path.join(normalizedDir, fileName),
     );
   }
+  return dataRoot;
+}
 
+function makePendingFixture() {
+  const dataRoot = copyCurrentFixture();
+  const normalizedDir = path.join(dataRoot, 'normalized_data');
   for (const { fileName, idColumn, actions } of Object.values(TABLES)) {
     const filePath = path.join(normalizedDir, fileName);
     const { parsed, rows: originalRows } = readRows(filePath);
@@ -130,6 +135,26 @@ test('the original-image ledger seals all 274 source accounts and approved mutat
   assert.ok(audit.note_actions.some(({ after }) => (
     after?.insect_id === 'species-20232' && after.content === '6月中旬～下旬、7月'
   )));
+});
+
+test('the later phenology recheck is recognized without rewriting either corrected note', (t) => {
+  const dataRoot = copyCurrentFixture();
+  t.after(() => fs.rmSync(dataRoot, { recursive: true, force: true }));
+  const before = dataHashes(dataRoot);
+  const result = runApply(dataRoot);
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(JSON.parse(result.stdout).changed, 0);
+  assert.deepEqual(dataHashes(dataRoot), before);
+
+  const filePath = path.join(dataRoot, 'normalized_data/general_notes.csv');
+  const { parsed, rows } = readRows(filePath);
+  rows.find((row) => row.record_id === 'note-1005099').page = '214';
+  writeRows(filePath, parsed.header, rows, Boolean(parsed.bom));
+  const drifted = dataHashes(dataRoot);
+  const rejected = runApply(dataRoot);
+  assert.notEqual(rejected.status, 0);
+  assert.match(rejected.stderr, /note-1005099 drifted/u);
+  assert.deepEqual(dataHashes(dataRoot), drifted);
 });
 
 test('112 exact actions apply across three tables and become byte-idempotent', () => {
