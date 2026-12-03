@@ -57,6 +57,10 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
         if (!(n in hooks)) hooks[n] = { current: initial };
         return hooks[n];
       },
+      useSyncExternalStore(subscribe, getSnapshot) {
+        state.React.useEffect(() => subscribe(() => { dirty = true; }), [subscribe]);
+        return getSnapshot();
+      },
       useEffect(effect, deps) {
         const n = index++;
         const prev = hooks[n];
@@ -84,7 +88,7 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
     },
   };
   const exact = {
-    react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef}=R;',
+    react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef,useSyncExternalStore}=R;',
     'react-router-dom': 'export const Routes="Routes", Route="Route"; export const matchPath=(pattern,pathname)=>{const p=typeof pattern==="string"?pattern:pattern.path;if(p==="*")return{pathname};const re=new RegExp("^"+p.replace(/\\/+$/,"").replace(/:[^/]+/g,"[^/]+")+"/?$");return re.test(pathname)?{pathname}:null;}; export const useLocation=()=>globalThis.PROBE.location; export const useNavigationType=()=>"POP";',
     './utils/logger': 'export default {debug(){},warn(){},error(){}};',
     './utils/lazyWithRetry': 'export default function lazy(){return "LazyComponent"}',
