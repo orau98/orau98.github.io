@@ -18,6 +18,8 @@ const E = encodeURIComponent;
 
 // 画面ごとに「表示されるまで待つ文字」を決める
 export const PAGES = [
+  { name: 'ホトケノザの関係図', path: '/plant/' + E('ホトケノザ') + '/', waitFor: 'この植物に関わる昆虫', network: { section: '#plant-network', neighbor: 'ユキヤナギアブラムシ' } },
+  { name: 'ユキヤナギアブラムシの関係図', path: '/aphid/' + E('ユキヤナギアブラムシ') + '/', waitFor: '食草ネットワーク', network: { section: '#food-web', neighbor: 'ホトケノザ' } },
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
   { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true },
@@ -194,6 +196,19 @@ async function checkPage(browser, origin, page, viewport) {
   // 静的ページ用のスタイルシートは JavaScript 実行前の表示専用。アプリの画面に残ると見た目が崩れる
   if (state.staticStylesheet) problems.push('静的ページ用のスタイルシート（meta-styles.css）がアプリの画面に残っている');
   if (page.expectCards && state.cards === 0) problems.push('昆虫カードが1枚も表示されない');
+  if (page.network) {
+    try {
+      const section = tab.locator(page.network.section);
+      await section.scrollIntoViewIfNeeded();
+      await section.locator('[data-network-canvas] canvas').first().waitFor({ timeout: 15000 });
+      await section.getByRole('button', { name: '種の一覧', exact: true }).click();
+      await section.locator('[data-network-list]:visible').getByRole('button', {
+        name: new RegExp(page.network.neighbor),
+      }).first().waitFor();
+    } catch (error) {
+      problems.push(`スクロール後に関係図と関連種を確認できない: ${error.message.split('\n')[0]}`);
+    }
+  }
   if (page.seo) {
     const expected = readStaticSeo(page.path);
     const rendered = await tab.evaluate(() => {

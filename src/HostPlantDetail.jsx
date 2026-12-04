@@ -7,7 +7,7 @@ import { PlantStructuredData } from './components/StructuredData';
 import ImageModal from './components/ImageModal';
 import logger from './utils/logger';
 import useSeoMeta from './hooks/useSeoMeta';
-import useNearViewport from './hooks/useNearViewport';
+import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
@@ -68,7 +68,6 @@ import {
 } from './utils/robotsMeta';
 import { INSECT_SECTION_CONFIGS, buildPlantPath } from './utils/siteTaxonomy';
 import Breadcrumb from './components/Breadcrumb';
-const FoodWebGraph = React.lazy(() => import('./components/FoodWebGraph'));
 
 let genusMappingPromise = null;
 
@@ -1398,24 +1397,6 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     logger.debug('DEBUG: First few related insects:', hostPlantInsects.slice(0, 5).map(i => i.name || i.japaneseName));
   }
 
-  // ネットワーク図サイズ
-  const [graphSize, setGraphSize] = useState({ width: 0, height: 520 });
-  const graphRef = useRef(null);
-  // 重い力学グラフはスクロールで近づくまでダウンロード・マウントしない
-  const graphNearViewport = useNearViewport(graphRef);
-
-  useEffect(() => {
-    const update = () => {
-      const w = graphRef.current?.offsetWidth || 0;
-      if (w && Math.abs(w - graphSize.width) > 8) {
-        setGraphSize({ width: w, height: 520 });
-      }
-    };
-    update();
-    window.addEventListener('resize', update);
-    return () => window.removeEventListener('resize', update);
-  }, [graphSize.width]);
-  
   const [plantImageNames, setPlantImageNames] = useState(firstPaint?.plantImageFilenames || []);
   const [plantImageIndexReady, setPlantImageIndexReady] = useState(Boolean(firstPaint));
   // 再読み込み時は写真と、最初に表示していた解説が揃うまで静的本文を保つ。
@@ -2362,36 +2343,16 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             </div>
           </div>
           {/* 凡例はグラフ内ツールバーの表示（絞り込みに追従する）に一本化し、二重表示を避ける */}
-          <div className="bg-gradient-to-br from-slate-50 via-white to-emerald-50 dark:from-slate-900 dark:via-slate-950 dark:to-emerald-950/25" ref={graphRef}>
-            <div className="min-h-[16rem] min-[900px]:h-[720px] lg:h-[820px]">
-              {graphSize.width === 0 || !graphNearViewport ? (
-                <div className="w-full h-full flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 text-sm animate-pulse">
-                  <div className="w-24 h-24 mb-4 rounded-full bg-emerald-200/60 dark:bg-emerald-900/40"></div>
-                  <div className="h-3 w-40 rounded-full bg-slate-200 dark:bg-slate-700 mb-2"></div>
-                  <div className="h-3 w-24 rounded-full bg-slate-200 dark:bg-slate-700"></div>
-                </div>
-              ) : (
-                <React.Suspense fallback={
-                  <div className="w-full h-full flex items-center justify-center text-slate-500 dark:text-slate-400 text-sm">
-                    {isEnglish ? 'Loading network graph...' : 'ネットワーク図を読み込み中...'}
-                  </div>
-                }>
-                  <FoodWebGraph
-                    currentPlantName={decodedPlantName}
-                    plantInsects={classifiedInsects}
-                    allInsects={allInsects}
-                    plantDetails={plantDetails}
-                    hostPlantsMap={hostPlants}
-                    flowerVisitPlants={flowerVisitPlants}
-                    width={graphSize.width}
-                    height={graphSize.height}
-                    theme={theme}
-                    locale={locale}
-                  />
-                </React.Suspense>
-              )}
-            </div>
-          </div>
+          <DeferredFoodWebGraph
+            currentPlantName={decodedPlantName}
+            plantInsects={classifiedInsects}
+            allInsects={allInsects}
+            plantDetails={plantDetails}
+            hostPlantsMap={hostPlants}
+            flowerVisitPlants={flowerVisitPlants}
+            theme={theme}
+            locale={locale}
+          />
         </div>
       </section>
 
