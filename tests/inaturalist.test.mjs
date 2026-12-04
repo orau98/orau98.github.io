@@ -1,6 +1,28 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { taxonQuery, matchTaxon, resolveTaxon, hostMapOptions, plantMapSubject, observationsLink, tileUrl } from '../src/utils/inaturalist.js';
+import { taxonQuery, matchTaxon, resolveTaxon, hostMapOptions, plantMapSubject, observationSummary, observationsLink, tileUrl } from '../src/utils/inaturalist.js';
+
+test('the domestic count and viewport come from the same filtered observations', async t => {
+  const bounds = { swlat: 24.3, swlng: 123.8, nelat: 24.3, nelng: 123.8 };
+  const samples = [
+    { total_results: 3, total_bounds: bounds },
+    { total_results: 0, total_bounds: bounds },
+    { total_results: 2 },
+    { total_results: 1, total_bounds: { ...bounds, swlng: null } },
+    { total_results: 4, total_bounds: { ...bounds, nelat: 22 } },
+  ];
+  t.mock.method(globalThis, 'fetch', async url => {
+    const params = new URL(url).searchParams;
+    assert.equal(params.get('place_id'), '6737');
+    assert.equal(params.get('mappable'), 'true');
+    assert.equal(params.get('per_page'), '0');
+    assert.equal(params.get('return_bounds'), 'true');
+    return Response.json({ ...samples[Number(params.get('taxon_id'))], results: [] });
+  });
+  for (const [id, sample] of samples.entries()) {
+    assert.deepEqual(await observationSummary(id), { count: sample.total_results, extent: id === 0 ? [[24.3, 123.8], [24.3, 123.8]] : null });
+  }
+});
 
 test('insect authorities and subgenera are removed while subspecies and uncertain identifications stay distinct', () => {
   const query = scientificName => taxonQuery({ kind: 'insect', scientificName });

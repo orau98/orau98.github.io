@@ -181,10 +181,15 @@ function observationParams(taxonId) {
   return new URLSearchParams({ taxon_id: taxonId, place_id: JAPAN, mappable: 'true' });
 }
 
-export async function observationCount(taxonId, signal) {
+export async function observationSummary(taxonId, signal) {
   const params = observationParams(taxonId);
   params.set('per_page', '0');
-  return (await json(API + '/observations?' + params, signal)).total_results;
+  params.set('return_bounds', 'true');
+  const { total_results: count, total_bounds: bounds } = await json(API + '/observations?' + params, signal);
+  const { swlat, swlng, nelat, nelng } = bounds || {};
+  const valid = count > 0 && [swlat, swlng, nelat, nelng].every(Number.isFinite)
+    && swlat >= -90 && swlat <= nelat && nelat <= 90 && swlng >= -180 && swlng <= nelng && nelng <= 180;
+  return { count, extent: valid ? [[swlat, swlng], [nelat, nelng]] : null };
 }
 
 export function tileUrl(taxonId, kind, style) {

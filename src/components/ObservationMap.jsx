@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowTopRightOnSquareIcon, ChevronDownIcon, XMarkIcon, ArrowsPointingOutIcon } from '@heroicons/react/24/outline';
+import { ArrowTopRightOnSquareIcon, ChevronDownIcon, XMarkIcon, ArrowsPointingOutIcon, ViewfinderCircleIcon } from '@heroicons/react/24/outline';
 import { normalizeForSearch } from '../utils/text';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { mapColors, observationCount, observationsLink, resolveTaxon, taxonQuery, tileUrl } from '../utils/inaturalist';
+import { mapColors, observationSummary, observationsLink, resolveTaxon, taxonQuery, tileUrl } from '../utils/inaturalist';
 
 const japanBounds = [[20.4, 122.9], [45.6, 154]];
 const actionStyle = 'text-sm font-medium text-brand-700 underline underline-offset-2 dark:text-brand-300';
@@ -12,7 +12,7 @@ function optionLabel(taxon, isEnglish) {
   return isEnglish ? taxonQuery(taxon)?.name || taxon.label : taxon.label;
 }
 
-function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerButton }) {
+function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEmpty, onPick, pickerButton }) {
   const { kind, label: japaneseName } = subject;
   const query = taxonQuery(subject);
   const name = query?.name;
@@ -39,8 +39,8 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
           return;
         }
         setResult({ status: 'ready', taxon });
-        const count = await observationCount(taxon.id, controller.signal);
-        if (active) setResult({ status: 'ready', taxon, count });
+        const summary = await observationSummary(taxon.id, controller.signal);
+        if (active) setResult({ status: 'ready', taxon, ...summary });
       } catch {
         if (active) setResult({ status: taxon ? 'countError' : 'error', taxon });
       } finally {
@@ -57,6 +57,12 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
   // the reader explicitly selects that broader scope for the resolved taxon.
   const visible = id && layerChoice?.id === id ? layerChoice.visible : !speciesWide;
   const empty = result?.count === 0;
+  const extent = result?.extent;
+  const area = bounds && (!extent || !L.latLngBounds([bounds.swlat, bounds.swlng], [bounds.nelat, bounds.nelng]).contains(extent)) ? bounds : null;
+  const settled = !name || Boolean(result && (result.status !== 'ready' || result.count != null));
+  useEffect(() => {
+    onCoverage({ key: subject.key, extent: settled ? (visible && extent) || null : undefined });
+  }, [subject.key, settled, visible, extent, onCoverage]);
   useEffect(() => {
     if (empty || result?.status === 'unmatched') onEmpty?.(subject.key);
   }, [empty, result?.status, onEmpty, subject.key]);
@@ -68,7 +74,8 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
       bounds: [[19, 121], [47, 155]], noWrap: true, maxZoom: 18,
       opacity: kind === 'insect' ? 0.9 : 0.65, zIndex: kind === 'insect' ? 410 : 405,
     }).on('tileerror', () => setTileError(true)).addTo(map);
-    return () => { layer.off().remove(); };
+    // Leaflet unregisters map listeners on 'remove'. Keep that handler alive until removal.
+    return () => { layer.remove().off(); };
   }, [id, kind, map, visible, empty, attempt]);
 
   let status;
@@ -94,9 +101,9 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
           aria-label={(isEnglish ? 'Change ' + role.toLowerCase() : role + 'を変更') + '（' + label + '）'}
           className="inline-flex min-h-11 max-w-full items-center gap-1 rounded-md border border-line-strong bg-surface px-2 text-left font-semibold text-ink hover:bg-surface-raised">
           <span className="truncate">{label}</span><ChevronDownIcon aria-hidden="true" className="h-4 w-4 shrink-0" />
-        </button> : <div className="py-1 font-semibold leading-snug text-ink">{label}</div>}
+        </button> : <div className="break-words py-1 font-semibold leading-snug text-ink">{label}</div>}
       </div>
-      <label className="inline-flex min-h-11 min-w-11 shrink-0 cursor-pointer items-center justify-center gap-1 text-xs text-ink-muted">
+      <label className="inline-flex min-h-11 min-w-11 max-w-16 shrink-0 cursor-pointer flex-col-reverse items-center justify-center gap-1 text-center text-xs text-ink-muted">
         {toggleLabel}
         <input type="checkbox" aria-label={toggleLabel ? label + ' · ' + toggleLabel : label} checked={visible} disabled={!id}
           onChange={e => setLayerChoice({ id, visible: e.target.checked })}
@@ -114,10 +121,15 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onEmpty, onPick, pickerBu
       </span>
       {(tileError || result?.status === 'error' || result?.status === 'countError') &&
         <button type="button" onClick={() => setAttempt(n => n + 1)} className={actionStyle}>{isEnglish ? 'Retry' : '再読み込み'}</button>}
-      {id && (bounds || result?.status === 'countError' || tileError) && <a href={observationsLink(id, bounds)} target="_blank" rel="noopener noreferrer" className={actionStyle}>
-        {bounds ? (isEnglish ? 'In this area' : 'この範囲の記録') : (isEnglish ? 'Records' : '観察記録')}
+      {id && (area || result?.status === 'countError' || tileError) && <a href={observationsLink(id, area)} target="_blank" rel="noopener noreferrer" className={actionStyle}>
+        {area ? (isEnglish ? 'In this area' : 'この範囲の記録') : (isEnglish ? 'Records' : '観察記録')}
       </a>}
     </div>
+    {map && visible && extent && <button type="button" onClick={() => onFocus(extent)}
+      aria-label={isEnglish ? 'Fit map to ' + label + ' observations' : label + 'の観察範囲を表示'}
+      className="mt-1 inline-flex min-h-11 items-center gap-1.5 rounded-control text-sm font-medium text-brand-700 hover:underline dark:text-brand-300">
+      <ViewfinderCircleIcon aria-hidden="true" className="h-4 w-4 shrink-0" />{isEnglish ? 'Show on map' : '観察範囲を表示'}
+    </button>}
   </div>;
 }
 
@@ -128,6 +140,10 @@ export default function ObservationMap({ subject, related, isEnglish }) {
   const [baseError, setBaseError] = useState(false);
   const [baseAttempt, setBaseAttempt] = useState(0);
   const [comparisonKey, setComparisonKey] = useState(null);
+  const [primaryCoverage, setPrimaryCoverage] = useState(null);
+  const [comparisonCoverage, setComparisonCoverage] = useState(null);
+  const [firstFrame, setFirstFrame] = useState(null);
+  const fitFrame = useRef(null);
   const [unavailable, setUnavailable] = useState([]);
   const noteUnavailable = useCallback(key => {
     setUnavailable(keys => keys.includes(key) ? keys : [...keys, key]);
@@ -139,24 +155,50 @@ export default function ObservationMap({ subject, related, isEnglish }) {
   const comparison = related.find(item => item.key === comparisonKey) || automatic;
 
   useEffect(() => {
+    if (firstFrame || primaryCoverage?.extent === undefined) return;
+    if (primaryCoverage.extent) {
+      setFirstFrame(primaryCoverage.extent);
+    } else if (!comparison) {
+      setFirstFrame(japanBounds);
+    } else if (comparisonCoverage?.key === comparison.key && comparisonCoverage.extent !== undefined) {
+      setFirstFrame(comparisonCoverage.extent || japanBounds);
+    }
+  }, [firstFrame, primaryCoverage, comparison, comparisonCoverage]);
+
+  useEffect(() => {
+    if (!firstFrame) return;
     const element = container.current;
-    const instance = L.map(element, { dragging: !window.matchMedia('(pointer: coarse)').matches, scrollWheelZoom: false, zoomControl: false, zoomSnap: 0.25, minZoom: 3, maxZoom: 18, maxBounds: [[15, 116], [51, 161]], maxBoundsViscosity: 1 })
-      .fitBounds(japanBounds, { padding: [6, 6] });
+    const instance = L.map(element, { dragging: !window.matchMedia('(pointer: coarse)').matches, scrollWheelZoom: false, zoomControl: false, zoomSnap: 0.25, minZoom: 3, maxZoom: 18, trackResize: false, maxBounds: [[15, 116], [51, 161]], maxBoundsViscosity: 1 });
     L.control.zoom({ zoomInTitle: isEnglish ? 'Zoom in' : '拡大', zoomOutTitle: isEnglish ? 'Zoom out' : '縮小' }).addTo(instance);
     instance.attributionControl.setPrefix(false);
     instance.attributionControl.addAttribution('<a href="https://www.inaturalist.org/">iNaturalist</a>');
-    instance.on('moveend', () => {
+    const updateBounds = () => {
       const b = instance.getBounds();
       setBounds(b.contains(japanBounds) ? null : {
         swlat: b.getSouth(), swlng: Math.max(-180, b.getWest()),
         nelat: b.getNorth(), nelng: Math.min(180, b.getEast()),
       });
+    };
+    let frame = firstFrame;
+    let fitting = false;
+    function fit(extent) {
+      frame = extent;
+      fitting = true;
+      instance.fitBounds(extent, { padding: extent === japanBounds ? [8, 8] : [26, 32], maxZoom: 9, animate: false });
+      fitting = false;
+    }
+    instance.on('moveend', updateBounds);
+    instance.on('movestart', () => { if (!fitting) frame = null; });
+    fit(firstFrame);
+    fitFrame.current = fit;
+    const observer = new ResizeObserver(() => {
+      instance.invalidateSize({ animate: false });
+      if (frame) fit(frame);
     });
-    const observer = new ResizeObserver(() => instance.invalidateSize({ pan: false }));
     observer.observe(element);
     setMap(instance);
-    return () => { observer.disconnect(); instance.remove(); };
-  }, [isEnglish]);
+    return () => { observer.disconnect(); fitFrame.current = null; instance.remove(); };
+  }, [firstFrame, isEnglish]);
 
   useEffect(() => {
     if (!map) return;
@@ -164,7 +206,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
     const base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).on('tileerror', () => setBaseError(true)).addTo(map);
-    return () => { base.off().remove(); };
+    return () => { base.remove().off(); };
   }, [map, baseAttempt]);
 
   const dialog = useRef(null);
@@ -174,12 +216,12 @@ export default function ObservationMap({ subject, related, isEnglish }) {
   const filter = normalizeForSearch(search.trim());
   const options = related.filter(item => !filter || normalizeForSearch(item.label + ' ' + (item.scientificName || '')).includes(filter));
   const openPicker = () => { setSearch(''); dialog.current?.showModal(); };
-  const layerProps = { map, bounds, isEnglish };
-  return <div>
-    <div className="grid gap-3 px-4 py-3 sm:grid-cols-2 sm:gap-5 sm:px-5">
-      <TaxonLayer key={subject.key + ':' + subject.scientificName} subject={subject} {...layerProps} />
+  const layerProps = { map, bounds, isEnglish, onFocus: extent => fitFrame.current?.(extent) };
+  return <div className="grid lg:grid-cols-[minmax(0,1fr)_16rem]">
+    <div className="grid content-start gap-3 border-b border-line px-4 py-3 min-[360px]:grid-cols-2 lg:col-start-2 lg:row-start-1 lg:grid-cols-1 lg:gap-5 lg:border-b-0 lg:border-l lg:p-5">
+      <TaxonLayer key={subject.key + ':' + subject.scientificName} subject={subject} {...layerProps} onCoverage={setPrimaryCoverage} />
       {comparison && <TaxonLayer key={comparison.kind + ':' + comparison.key + ':' + comparison.scientificName}
-        subject={comparison} {...layerProps} pickerButton={pickerButton} onPick={related.length > 1 ? openPicker : undefined}
+        subject={comparison} {...layerProps} onCoverage={setComparisonCoverage} pickerButton={pickerButton} onPick={related.length > 1 ? openPicker : undefined}
         onEmpty={comparisonKey === null ? noteUnavailable : undefined} />}
     </div>
     <dialog ref={dialog} aria-labelledby="observation-picker-title" onClose={() => pickerButton.current?.focus({ preventScroll: true })}
@@ -203,15 +245,18 @@ export default function ObservationMap({ subject, related, isEnglish }) {
         {!options.length && <p className="p-3 text-sm text-ink-muted">{isEnglish ? 'No matches' : '該当する種がありません'}</p>}
       </div>
     </dialog>
-    <div className="relative isolate">
+    <div className="relative isolate min-w-0 lg:col-start-1 lg:row-start-1">
       <div ref={container} role="region" aria-label={isEnglish ? 'Observation locations in Japan' : '日本の観察地点'}
-        className="isolate z-0 h-[min(25rem,60svh)] min-h-72 w-full bg-slate-100 sm:h-[27rem]" />
-      {bounds && <button type="button" onClick={() => map?.fitBounds(japanBounds, { padding: [6, 6] })}
+        className="isolate z-0 h-[clamp(19rem,56svh,28rem)] w-full bg-surface-raised lg:h-[clamp(26rem,42vw,36rem)]" />
+      {!map && <div role="status" className="absolute inset-0 grid place-items-center text-sm text-ink-muted">
+        {isEnglish ? 'Loading map…' : '地図を読み込んでいます…'}
+      </div>}
+      {bounds && <button type="button" onClick={() => fitFrame.current?.(japanBounds)}
         className="absolute right-3 top-3 inline-flex min-h-10 items-center gap-1 rounded-control border border-line bg-surface px-3 text-sm font-medium text-ink shadow-e1">
         <ArrowsPointingOutIcon aria-hidden="true" className="h-4 w-4" />{isEnglish ? 'Japan' : '全国表示'}
       </button>}
     </div>
-    {baseError && <p role="status" className="px-4 py-2 text-sm text-ink-muted">{isEnglish ? 'Some base map tiles could not load. ' : '背景地図の一部を取得できませんでした。 '}
+    {baseError && <p role="status" className="px-4 py-2 text-sm text-ink-muted lg:col-span-2">{isEnglish ? 'Some base map tiles could not load. ' : '背景地図の一部を取得できませんでした。 '}
       <button type="button" className={actionStyle} onClick={() => setBaseAttempt(n => n + 1)}>{isEnglish ? 'Retry' : '再読み込み'}</button></p>}
   </div>;
 }
