@@ -74,7 +74,8 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
       bounds: [[19, 121], [47, 155]], noWrap: true, maxZoom: 18,
       opacity: kind === 'insect' ? 0.9 : 0.65, zIndex: kind === 'insect' ? 410 : 405,
     }).on('tileerror', () => setTileError(true)).addTo(map);
-    return () => { layer.off().remove(); };
+    // Leaflet unregisters map listeners on 'remove'. Keep that handler alive until removal.
+    return () => { layer.remove().off(); };
   }, [id, kind, map, visible, empty, attempt]);
 
   let status;
@@ -205,7 +206,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
     const base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).on('tileerror', () => setBaseError(true)).addTo(map);
-    return () => { base.off().remove(); };
+    return () => { base.remove().off(); };
   }, [map, baseAttempt]);
 
   const dialog = useRef(null);
