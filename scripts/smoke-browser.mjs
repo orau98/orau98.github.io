@@ -489,8 +489,8 @@ async function checkProfileAdLoading(browser, origin) {
 // keep the browser check reproducible as iNaturalist records change.
 async function checkObservationMaps(browser, origin) {
   const records = [
-    { name: 'Papilio xuthus', id: 145586, ancestor_ids: [47158], count: 12 },
-    { name: 'Zanthoxylum piperitum', id: 332459, ancestor_ids: [47126], count: 3 },
+    { name: 'Papilio xuthus', id: 145586, ancestor_ids: [47158], count: 12, extent: { swlat: 34.35, swlng: 135.43, nelat: 36.92, nelng: 139.54 } },
+    { name: 'Zanthoxylum piperitum', id: 332459, ancestor_ids: [47126], count: 3, extent: { swlat: 28.3, swlng: 129.4, nelat: 28.3, nelng: 129.4 } },
   ];
   const routes = [
     { path: '/butterfly/' + E('アゲハ') + '/', option: 'サンショウ', second: 'サンショウ', width: 390 },
@@ -523,7 +523,8 @@ async function checkObservationMaps(browser, origin) {
         }
         if (url.pathname === '/v1/observations') {
           const record = records.find(r => String(r.id) === url.searchParams.get('taxon_id'));
-          return route.fulfill({ headers, json: { total_results: record?.count ?? 7, results: [] } });
+          const extent = url.searchParams.get('return_bounds') === 'true' ? record?.extent : undefined;
+          return route.fulfill({ headers, json: { total_results: record?.count ?? 7, total_bounds: extent, results: [] } });
         }
         return route.fulfill(tile);
       });
@@ -537,6 +538,16 @@ async function checkObservationMaps(browser, origin) {
         const layers = document.querySelectorAll('#observation-map img.leaflet-tile-loaded[src*="taxon_id="]');
         return new Set([...layers].map(tile => new URL(tile.src).searchParams.get('taxon_id'))).size === 2;
       });
+      const insectPage = scenario.second === 'サンショウ';
+      if (!baseTiles.length || !baseTiles.every(t => insectPage ? t.zoom >= 6 && t.zoom <= 8 : t.zoom === 9)) {
+        throw new Error('初期表示がこのページの種の観察範囲に合っていない');
+      }
+      const region = section.getByRole('region');
+      const size = await region.boundingBox();
+      if (!size || size.width / size.height > (insectPage ? 1.4 : 2.1)) throw new Error('観察地図が横長すぎる');
+      const japan = section.getByRole('button', { name: '全国表示' });
+      await japan.click();
+      await japan.waitFor({ state: 'hidden' });
       await picker.click();
       const dialog = section.getByRole('dialog');
       await dialog.getByRole('searchbox').fill(scenario.second);
@@ -546,6 +557,10 @@ async function checkObservationMaps(browser, origin) {
         await section.getByText('国内 ' + record.count + ' 件', { exact: true }).waitFor();
         await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + record.id + '"]').first().waitFor();
       }
+      if (await japan.isVisible()) throw new Error('比較する種の変更で全国表示が解除された');
+      await section.getByRole('button', { name: 'サンショウの観察範囲を表示' }).click();
+      await region.locator('img.leaflet-tile-loaded[src*="tile.openstreetmap.org/9/"]').first().waitFor();
+      await japan.waitFor();
       if (!baseTiles.length || baseTiles.some(({ zoom, x, y }) => x < 0 || x >= 2 ** zoom || y < 0 || y >= 2 ** zoom)) {
         throw new Error('背景地図が地球の範囲外のタイルを要求した');
       }
@@ -564,7 +579,6 @@ async function checkObservationMaps(browser, origin) {
       }
       console.log('[smoke-browser] ok 日本の観察記録の重ね合わせ ' + decodeURI(scenario.path));
       // The same family must load from a host picker and as the plant page's main taxon.
-      const insectPage = scenario.second === 'サンショウ';
       await tab.goto(origin + (insectPage ? '/moth/' + E('ヒラドチビナミシャク') : '/plant/' + E('ミカン科')) + '/');
       await section.scrollIntoViewIfNeeded();
       if (insectPage) {
