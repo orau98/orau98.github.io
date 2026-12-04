@@ -1,4 +1,4 @@
-import { splitInsectScientificName } from './insectScientificName.js';
+import { getInsectIdByPreviousRouteName, splitInsectScientificName } from './insectScientificName.js';
 import { getCurrentLocale } from './locale.js';
 import { getLocalizedInsectRouteBase } from './siteTaxonomy.js';
 import { decodeRouteParam } from './urlEncoding.js';
@@ -21,7 +21,10 @@ export function findInsectByRouteName(insects, decodedName, type) {
   const inSection = (insect) => !type || !insect.type || insect.type === type;
   const byName = insects.find((insect) => inSection(insect) && matches(insect.routeName)) ||
     insects.find((insect) => inSection(insect) && matches(insect.name));
-  if (byName || !/^[A-Z][a-z-]+ /.test(key)) return byName || null;
+  if (byName) return byName;
+  const previousId = getInsectIdByPreviousRouteName(key);
+  if (previousId) return insects.find((insect) => inSection(insect) && insect.id === previousId) || null;
+  if (!/^[A-Z][a-z-]+ /.test(key)) return null;
   // Older profiles used a scientific name without the author as their public URL.
   return insects.find((insect) => inSection(insect) &&
     (matches(insect.scientificName) || matches(splitInsectScientificName(insect.scientificName).name))) || null;

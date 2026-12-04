@@ -749,6 +749,7 @@ const applyNameAudits = (rows, nameAudits) => {
     if (oldIndex >= 0 && correctedIndex >= 0 && oldIndex !== correctedIndex) {
       const oldRow = rows[oldIndex];
       const correctedRow = rows[correctedIndex];
+      correctedRow.profile_id ||= oldRow.profile_id;
       for (const field of PROFILE_HEADERS) {
         if (['profile_id', 'plant_name'].includes(field)) continue;
         if (field === 'similar_taxa') {
@@ -889,8 +890,12 @@ const applyAudits = (sourceRows, profileAudits, identificationAudits, integrityA
     profileIncludes += 1;
     const replacement = profileRowFromAudit(audit);
     const index = chooseBestIndex(rows, replacement.source, replacement.plant_name);
-    if (index >= 0) rows[index] = replacement;
-    else rows.push(replacement);
+    if (index >= 0) {
+      replacement.profile_id = rows[index].profile_id;
+      rows[index] = replacement;
+    } else {
+      rows.push(replacement);
+    }
   }
 
   let cleanups = 0;
@@ -1035,9 +1040,21 @@ const applyAudits = (sourceRows, profileAudits, identificationAudits, integrityA
       (Number.parseInt(a.printed_page, 10) || 9999) - (Number.parseInt(b.printed_page, 10) || 9999) ||
       clean(a.plant_name).localeCompare(clean(b.plant_name), 'ja') ||
       clean(a.scientific_name).localeCompare(clean(b.scientific_name), 'en'));
-  sorted.forEach((row, index) => {
-    row.profile_id = `plant-profile-${String(index + 1).padStart(6, '0')}`;
-  });
+  // Correcting a name or a source page must keep the published profile ID.
+  const publishedIds = new Map(sourceRows.map((row) => [rowKey(row), clean(row.profile_id)]));
+  let lastId = 0;
+  for (const id of publishedIds.values()) {
+    if (id && !/^plant-profile-\d+$/u.test(id)) throw new Error(`Invalid plant profile ID: ${id}`);
+    if (id) lastId = Math.max(lastId, Number(id.slice('plant-profile-'.length)));
+  }
+  for (const row of sorted) {
+    row.profile_id = publishedIds.get(rowKey(row)) || row.profile_id;
+    if (!row.profile_id) {
+      lastId += 1;
+      row.profile_id = `plant-profile-${String(lastId).padStart(6, '0')}`;
+    }
+  }
+  sorted.sort((a, b) => a.profile_id.localeCompare(b.profile_id, 'en', { numeric: true }));
   return {
     rows: sorted,
     stats: {
@@ -1057,9 +1074,13 @@ const serializeProfiles = (rows) => `${Papa.unparse({
   data: rows.map((row) => PROFILE_HEADERS.map((field) => clean(row[field]))),
 }, { newline: '\n' })}\n`;
 
+// 花期の途中で切れた接続表現、単位の欠落、ページ見出しの混入を検出する。
+const INCOMPLETE_FLOWER_PERIOD = /(?:だが|ものの|月で|回あり|[、，])$|^[0-9０-９]{1,2}[～〜ー－一-][0-9０-９]{1,2}$|科\s*[0-9０-９]+|[0-9０-９]+\s*[ァ-ヶー]+科|Sect\.\s+[A-Z]/u;
+
 const validatePublishedResult = (scope, rows) => {
   const expected = scope.published_result || {};
   const uniqueKeys = new Set();
+  const uniqueIds = new Set();
   const sourceCounts = new Map();
   let profilesWithDistinguishingFeatures = 0;
   let profilesWithIdentificationReview = 0;
@@ -1068,7 +1089,12 @@ const validatePublishedResult = (scope, rows) => {
     const key = rowKey(row);
     if (uniqueKeys.has(key)) throw new Error(`Published profile source/name is duplicated: ${key}`);
     uniqueKeys.add(key);
+    if (uniqueIds.has(row.profile_id)) throw new Error(`Duplicate plant profile ID: ${row.profile_id}`);
+    uniqueIds.add(row.profile_id);
     if (!hasFacts(row)) throw new Error(`Published profile has no objective facts: ${key}`);
+    if (INCOMPLETE_FLOWER_PERIOD.test(clean(row.flower_period))) {
+      throw new Error(`Published flower period appears incomplete or contains a page heading: ${key}`);
+    }
     if (!isSingleJapanesePlantName(row.plant_name)) {
       throw new Error(`Published profile has an invalid plant name: ${key}`);
     }

@@ -30,7 +30,7 @@
     "identification_ledger": "data/source_audits/japanese-wild-plants-identification-2026-07-12.csv",
     "identification_ledger_sha256": "ce06288b4736a102b5355ebc022bf639489262b98278409be90b3463dba57341",
     "integrity_ledger": "data/source_audits/japanese-wild-plants-profile-integrity-2026-07-12.csv",
-    "integrity_ledger_sha256": "0517eb3c7d57407676f20b02791b0495edad9cc69146691aeafef3728089c8df",
+    "integrity_ledger_sha256": "d3ce0cce4ecec30b9390123b878289ae93054c8a60f7b0005f028b1c42c0986b",
     "ocr_token_ledger": "data/source_audits/japanese-wild-plants-ocr-token-verification-2026-07-12.csv",
     "ocr_token_ledger_sha256": "9c74214b9316c7eef234344ba2dcd3184335ad3777a750fe0cf3dea080f71318",
     "include_decision": "include",
@@ -41,7 +41,7 @@
     "single_identification_owner_per_profile": true,
     "exclude_plates_indexes_and_generic_keys": true,
     "name_ledger": "data/source_audits/japanese-wild-plants-name-integrity-2026-07-12.csv",
-    "name_ledger_sha256": "efaab75c5a15d68245ecf1932d6a7701de62aa951b5ab4aa0d913de1beb6b42a",
+    "name_ledger_sha256": "f5a1b0cf0d27587f836dd595d1a5f9b0bcd3c30cd0ac8a1df497952b389a9e42",
     "taxonomy_review_ledger": "data/source_audits/japanese-wild-plants-taxonomy-followup-2026-07-12.csv",
     "taxonomy_review_ledger_sha256": "b56ba39d720d30bc45836ceb74cec22be641560678fb09de45683cfa0e23971d"
   },
@@ -90,13 +90,13 @@
     "verified_ocr_token_mappings": 39,
     "individual_original_pdf_visual_corrections": 272,
     "page_relocated_representative_mapping_corrections": 0,
-    "corrections": 978,
-    "field_replacements": 888,
-    "field_deletions": 31,
+    "corrections": 1026,
+    "field_replacements": 921,
+    "field_deletions": 36,
     "correction_rows_with_identification_content": 88,
     "legacy_scope_note": "The omission and identification candidate inventories were visually reviewed in full. Every field changed by this integrity ledger was reviewed against the full target-species account on the original PDF image. Legacy profiles that did not trigger an integrity finding were not individually re-read and must not be described as original-image reviewed.",
-    "full_field_original_pdf_visual_corrections": 706,
-    "field_additions": 59,
+    "full_field_original_pdf_visual_corrections": 754,
+    "field_additions": 69,
     "layout_punctuation_fields_normalized": 350,
     "layout_punctuation_occurrences_normalized": 364,
     "numeric_range_glyph_fields_normalized": 1611,
@@ -108,18 +108,18 @@
     "volume2_profiles": 2397,
     "profiles_with_distinguishing_features": 515,
     "profiles_with_original_pdf_identification_review": 426,
-    "profiles_with_printed_page_provenance": 2277
+    "profiles_with_printed_page_provenance": 2294
   },
   "name_integrity_review": {
     "method": "Compare OCR-derived plant, scientific, family, and genus names with source headings and machine-suggested near matches, then accept only corrections visually confirmed on the original PDF image. Every close Latin-name candidate received an independent second visual check.",
-    "corrections": 434,
+    "corrections": 454,
     "plant_name_corrections": 14,
-    "scientific_name_corrections": 346,
+    "scientific_name_corrections": 358,
     "duplicate_profiles_merged": 5,
-    "genus_jp_corrections": 109,
-    "genus_scientific_corrections": 129,
-    "family_corrections": 98,
-    "family_latin_corrections": 98
+    "genus_jp_corrections": 127,
+    "genus_scientific_corrections": 145,
+    "family_corrections": 99,
+    "family_latin_corrections": 99
   },
   "taxonomy_followup_review": {
     "method": "Re-check every high-priority OCR/name-support candidate and every Latin-family conflict on the original PDF image. Keep source-era taxonomy when the heading is correct; apply only visually confirmed OCR or adjacent-heading errors.",
@@ -145,5 +145,8 @@
     "independently_resolved_field_review_errors": 1,
     "corrected_profile_page_references": 1,
     "unresolved_high_priority_findings_after_review": 0
-  }
+  },
+  "followup_review_dates": [
+    "2026-12-04"
+  ]
 }

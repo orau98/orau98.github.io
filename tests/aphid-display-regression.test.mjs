@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { buildInsectPath } from '../src/utils/insectSlug.js';
+import Papa from 'papaparse';
+import { buildInsectPath, findInsectByRouteName } from '../src/utils/insectSlug.js';
 import { formatInsectScientificNameHTML, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 
+import { getSearchMatchTier, SEARCH_MATCH_TIER, splitNameList } from '../src/utils/searchRelevance.js';
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
 
 test('blank aphid stages stay unspecified and are not misclassified as adult flower visits', () => {
@@ -108,4 +110,28 @@ test('provisional identification citations never become publication years', () =
     old_japanese_name: 'ソトグロヒメハマキ',
   }], [], []);
   assert.equal(decodeURIComponent(buildInsectPath(moths[0], 'ja')), '/moth/ソトグロヒメハマキ/');
+});
+
+test('aphid catalogue names exclude annotations, keep aliases searchable and resolve old routes', () => {
+  const csv = fs.readFileSync(new URL('../normalized_data/insects.csv', import.meta.url), 'utf8');
+  const rows = Papa.parse(csv, { header: true, skipEmptyLines: true }).data
+    .filter((row) => row.family === 'Aphididae');
+  for (const { insect_id, japanese_name } of rows) {
+    assert.doesNotMatch(japanese_name, /[（(](?:新称|[ァ-ヶー])|に対して/, insect_id);
+  }
+  const { aphids } = convertNormalizedDataToStandardFormat(rows, [], []);
+  for (const [id, name, alias, oldRoute] of [
+    ['species-21275', 'ユキヤナギアブラムシ', 'ミカンミドリアブラムシ', 'ユキヤナギアブラムシ (ミカンミドリアブラムシ(Aphis citricola van der Goot に対して))'],
+    ['species-21383', 'ホトケノザケクダアブラムシ', 'ハナトラノオコブアブラムシ', 'ホトケノザケクダアブラムシ (ハナトラノオコブアブラムシ)'],
+    ['species-21296', 'オヒシバクロアブラムシ', 'ホモノクロアブラムシ', 'species-21296'],
+    ['species-21028', 'ヒイラギオオワタムシ', 'ヒイラギハマキワタムシ', 'ヒイラギオオワタムシ (新称)'],
+  ]) {
+    const insect = aphids.find((entry) => entry.id === id);
+    assert.equal(insect.name, name);
+    assert.equal(getSearchMatchTier({ names: splitNameList(insect.alternativeNames) }, alias), SEARCH_MATCH_TIER.EXACT);
+    assert.equal(findInsectByRouteName(aphids, oldRoute, 'aphid')?.id, id);
+    assert.equal(findInsectByRouteName(aphids, oldRoute, 'moth'), null);
+  }
+  assert.equal(findInsectByRouteName(aphids, 'カバヒゲナガマダラアブラムシ', 'aphid')?.id, 'species-21073');
+  assert.equal(findInsectByRouteName(aphids, 'カバヒゲナガマダラアブラムシ (新称)', 'aphid')?.id, 'species-21076');
 });
