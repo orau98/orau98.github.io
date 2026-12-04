@@ -513,12 +513,17 @@ async function checkObservationMaps(browser, origin) {
       await tab.route('https://api.inaturalist.org/**', async route => {
         const url = new URL(route.request().url());
         requests.push(url);
+        if (url.pathname === '/v1/taxa/159288') {
+          return route.fulfill({ headers, json: { total_results: 1, results: [{ id: 159288, rank: 'species', name: 'Boehmeria nivea',
+            preferred_common_name: 'カラムシ（広義）', is_active: true, ancestor_ids: [47126] }] } });
+        }
         if (url.pathname === '/v1/taxa') {
           const name = url.searchParams.get('q');
+          if (name === 'Boehmeria nivea candicans') return route.fulfill({ headers, json: { total_results: 0, results: [] } });
           const known = name === 'Rutaceae' && url.searchParams.get('rank') === 'family'
             ? { name, id: 50623, ancestor_ids: [47126] } : records.find(r => r.name === name);
           const taxon = known || { name, id: fallbackTaxon, ancestor_ids: [Number(url.searchParams.get('taxon_id'))] };
-          const result = { ...taxon, preferred_common_name: name, is_active: true, rank: url.searchParams.get('rank') };
+          const result = { ...taxon, preferred_common_name: name, is_active: true, rank: url.searchParams.get('rank').split(',')[0] };
           return route.fulfill({ headers, json: { total_results: 1, results: [result] } });
         }
         if (url.pathname === '/v1/observations') {
@@ -603,6 +608,21 @@ async function checkObservationMaps(browser, origin) {
         throw new Error('ミカン科の記録リンクが科の分類群を参照していない');
       }
       await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=50623"]').first().waitFor();
+      // The host record is the variety; its available map covers the whole species.
+      await tab.goto(origin + (insectPage ? '/moth/' + E('タイワンキシタアツバ') : '/plant/' + E('ラミー')) + '/');
+      await section.scrollIntoViewIfNeeded();
+      if (insectPage) {
+        await section.getByRole('button', { name: /^食草を変更/ }).click();
+        await dialog.getByRole('button', { name: 'ラミー', exact: true }).click();
+      }
+      const speciesToggle = section.getByRole('checkbox', { name: 'ラミー · 種全体を表示' });
+      const speciesLink = section.getByRole('link', { name: 'カラムシ（広義）の国内記録をiNaturalistで見る' });
+      await speciesLink.waitFor();
+      if (await speciesToggle.isChecked() || !((await speciesLink.innerText()).includes('種全体')) ||
+        new URL(await speciesLink.getAttribute('href')).searchParams.get('taxon_id') !== '159288' ||
+        await section.locator('img[src*="taxon_id=159288"]').count()) throw new Error('ラミーと広義の種の記録が区別されていない');
+      await speciesToggle.check();
+      await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=159288"]').first().waitFor();
     } finally {
       await context.close();
     }
