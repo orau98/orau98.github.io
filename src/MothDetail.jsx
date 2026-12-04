@@ -1,5 +1,5 @@
 import { isFlowerVisitRecord } from './utils/flowerVisitPlants.js';
-import React, { useState, useEffect, useRef, useLayoutEffect, useCallback } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import logger from './utils/logger';
 import { useParams, useNavigate, useLocation, Link } from 'react-router-dom';
 import InstagramIcon from './components/InstagramIcon';
@@ -14,7 +14,7 @@ import { formatInsectScientificNameReact } from './utils/scientificNameFormatter
 import { insectHeadingName, splitInsectScientificName } from './utils/insectScientificName.js';
 import { MothStructuredData, ButterflyStructuredData, LeafBeetleStructuredData, BeetleStructuredData, LonghornBeetleStructuredData, BarkBeetleStructuredData, AphidStructuredData } from './components/StructuredData';
 import useSeoMeta from './hooks/useSeoMeta';
-import useNearViewport from './hooks/useNearViewport';
+import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import ReportIssueLinks from './components/ReportIssueLinks';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
@@ -59,7 +59,6 @@ import {
   setRobotsMetaContent,
 } from './utils/robotsMeta';
 import Breadcrumb from './components/Breadcrumb';
-const FoodWebGraph = React.lazy(() => import('./components/FoodWebGraph'));
 
 const PLANT_PART_KEYWORDS = ['花', '実', '果実', '葉', '茎', '根', '枝', '樹皮', '蕾', '若葉'];
 const INSECT_ORDER_LABELS = Object.freeze({
@@ -351,28 +350,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     return () => { aborted = true; };
   }, [moth, resolvedInsectId]);
   
-  const [graphDimensions, setGraphDimensions] = useState({ width: 0, height: 500 });
-  const graphContainerRef = useRef(null);
-  // 重い力学グラフはスクロールで近づくまでダウンロード・マウントしない
-  const graphNearViewport = useNearViewport(graphContainerRef);
-
-  useLayoutEffect(() => {
-    const updateSize = () => {
-      const width = graphContainerRef.current?.offsetWidth || 0;
-      if (width > 0) {
-        setGraphDimensions({
-          width,
-          height: 500
-        });
-      }
-    };
-    
-    window.addEventListener('resize', updateSize);
-    updateSize();
-    
-    return () => window.removeEventListener('resize', updateSize);
-  }, []);
-
   // Debug logging for ID mapping
   if (insectId !== mappedInsectId) {
     logger.debug(`ID mapped: ${insectId} -> ${mappedInsectId}`);
@@ -1039,8 +1016,8 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   logger.debug('Instagram URL:', moth?.instagramUrl);
   logger.debug('Has Instagram Post:', hasInstagramPost);
 
-  const renderFoodWebCard = (containerRef, className, id) => (
-    <div id={id} data-section-id={id} className={`${className} scroll-mt-28`} ref={containerRef}>
+  const renderFoodWebCard = () => (
+    <div id="food-web" data-section-id="food-web" className="mt-6 scroll-mt-28">
       <div className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
         <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200/80 dark:border-slate-700/70">
           <div className="flex items-center gap-3">
@@ -1061,40 +1038,24 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
         </div>
 
         {/* 凡例はグラフ内ツールバーの表示（絞り込みに追従する）に一本化し、二重表示を避ける */}
-        <div className="min-h-[16rem] min-[900px]:h-[720px] lg:h-[820px] bg-gradient-to-br from-slate-50 via-white to-emerald-50 dark:from-slate-900 dark:via-slate-950 dark:to-emerald-950/25">
-          {!insectPartitionsReady ? (
-            <p role="status" className="p-6 text-sm text-slate-500">
-              {relatedDataError
-                ? (isEnglish ? 'Related data could not be loaded. Please retry above.' : '関連データを取得できませんでした。上の再読み込みをお試しください。')
-                : (isEnglish ? 'Loading all insect groups...' : '全分類の関連データを読み込み中...')}
-            </p>
-          ) : graphDimensions.width === 0 || !graphNearViewport ? (
-            <div className="w-full h-full flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 text-sm animate-pulse">
-              <div className="w-24 h-24 mb-4 rounded-full bg-emerald-200/60 dark:bg-emerald-900/40"></div>
-              <div className="h-3 w-40 rounded-full bg-slate-200 dark:bg-slate-700 mb-2"></div>
-              <div className="h-3 w-24 rounded-full bg-slate-200 dark:bg-slate-700"></div>
-            </div>
-          ) : (
-            <React.Suspense fallback={
-              <div className="w-full h-full flex items-center justify-center text-slate-500 dark:text-slate-400 text-sm">
-                {isEnglish ? 'Loading network graph...' : 'ネットワーク図を読み込み中...'}
-              </div>
-            }>
-              <FoodWebGraph
-                currentInsect={moth}
-                allInsects={allInsects}
-                plantDetails={plantDetails}
-                hostPlantsMap={hostPlants}
-                flowerVisitPlants={flowerVisitPlants}
-                width={graphDimensions.width}
-                height={graphDimensions.height}
-                imageExtensions={imageExtensions}
-                theme={theme}
-                locale={locale}
-              />
-            </React.Suspense>
-          )}
-        </div>
+        {!insectPartitionsReady ? (
+          <p role="status" className="min-h-[16rem] p-6 text-sm text-slate-500">
+            {relatedDataError
+              ? (isEnglish ? 'Related data could not be loaded. Please retry above.' : '関連データを取得できませんでした。上の再読み込みをお試しください。')
+              : (isEnglish ? 'Loading all insect groups...' : '全分類の関連データを読み込み中...')}
+          </p>
+        ) : (
+          <DeferredFoodWebGraph
+            currentInsect={moth}
+            allInsects={allInsects}
+            plantDetails={plantDetails}
+            hostPlantsMap={hostPlants}
+            flowerVisitPlants={flowerVisitPlants}
+            height={500}
+            theme={theme}
+            locale={locale}
+          />
+        )}
       </div>
     </div>
   );
@@ -2033,7 +1994,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
         />
 
         {/* 食草ネットワーク（全幅） */}
-        {renderFoodWebCard(graphContainerRef, "mt-6", "food-web")}
+        {renderFoodWebCard()}
 
         {/* 前後の種へのナビゲーション */}
         <DetailNavigation allItems={sortedInsects} currentId={moth.id} type="insect" locale={locale} />
