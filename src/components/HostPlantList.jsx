@@ -333,6 +333,7 @@ const HostPlantListItem = React.memo(
 const HostPlantList = ({
   hostPlants = {},
   flowerVisitPlants = {},
+  deadLeafPlants = {},
   plantDetails = {},
   insectDisplayNameMap = null,
   embedded = false,
@@ -440,10 +441,11 @@ const HostPlantList = ({
     () => mergePlantEntries({
       hostPlants: safeHostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
       plantDetails: safePlantDetails,
       maps: plantCanonicalMaps,
     }),
-    [safeHostPlants, flowerVisitPlants, safePlantDetails, plantCanonicalMaps],
+    [safeHostPlants, flowerVisitPlants, deadLeafPlants, safePlantDetails, plantCanonicalMaps],
   );
 
   const plantCount = Object.keys(mergedHostPlants).length;

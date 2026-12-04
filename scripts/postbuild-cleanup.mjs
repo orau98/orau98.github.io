@@ -6,7 +6,7 @@ import { stripPrerenderedAds } from '../src/utils/prerenderedSnapshot.js';
 import { RETAINED_INSECT_JPEGS as RETAINED_INSECT_JPEG_LIST } from './lib/imageAssetConstants.mjs';
 import { ROUTE_PRELOAD_ATTRIBUTE, stripHomeOnlyPreloads } from './lib/earlyRouteResources.mjs';
 import { mergePlantEntries } from '../src/utils/plantListMerge.js';
-import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantMetaPaths } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths } from '../src/utils/siteTaxonomy.js';
 import { loadProfileRenderer } from './lib/loadProfileRenderer.mjs';
 import { createProfileRenderData } from './lib/profileRenderData.mjs';
 import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
@@ -1148,6 +1148,7 @@ const ensurePlantProfileRouteShells = () => {
     const searchablePlants = mergePlantEntries({
       hostPlants: readPlantData('hostplants'),
       flowerVisitPlants: readPlantData('flower-visit-plants'),
+      deadLeafPlants: readPlantData('dead-leaf-plants'),
       plantDetails,
     });
     let aliasCount = 0;
@@ -1221,7 +1222,8 @@ const ensurePlantProfileRouteShells = () => {
         recordPlantSeoRoute(locale, plantName, shellHtml);
       }
       // Previously published URLs remain entrances; they must never become separate plant records.
-      for (const [previousName, { currentName }] of FORMER_PLANT_ROUTES) {
+      for (const previousName of FORMER_PLANT_ROUTES.keys()) {
+        const currentName = getFormerPlantTarget(previousName, locale);
         if (Object.hasOwn(searchablePlants, previousName)) {
           throw new Error(`Invalid retired plant route: ${previousName} -> ${currentName}`);
         }

@@ -19,7 +19,7 @@ import usePlantImageFilenames from "./hooks/usePlantImageFilenames";
 import lazyWithRetry from "./utils/lazyWithRetry";
 import { hiraganaToKatakana, normalizeNFKC } from "./utils/text";
 import { normalizePlantKey } from "./utils/plantNameUtils";
-import { isPlantHostRecord } from "./utils/hostResource";
+import { isNamedDeadLeafRecord, isPlantHostRecord } from "./utils/hostResource";
 import {
   comparePlantImageDisplayPriority,
   createSafePlantFilename,
@@ -278,6 +278,7 @@ const buildPlantInsectStats = (
   plantDetails = {},
   hostPlantsMap = {},
   flowerVisitPlantsMap = {},
+  deadLeafPlants = {},
 ) => {
   if (!Array.isArray(insects) || insects.length === 0) {
     return { countsByPlant: {}, namesByPlant: {} };
@@ -332,20 +333,13 @@ const buildPlantInsectStats = (
     addIdsToPlant(plantName, [insectId]);
   };
 
-  Object.entries(hostPlantsMap || {}).forEach(([plantName, insectNames]) => {
-    if (!Array.isArray(insectNames)) return;
-    insectNames.forEach((insectName) =>
-      addPlantByInsectName(plantName, insectName),
-    );
-  });
-  Object.entries(flowerVisitPlantsMap || {}).forEach(
-    ([plantName, insectNames]) => {
-      if (!Array.isArray(insectNames)) return;
-      insectNames.forEach((insectName) =>
-        addPlantByInsectName(plantName, insectName),
-      );
-    },
-  );
+  for (const map of [hostPlantsMap, flowerVisitPlantsMap, deadLeafPlants]) {
+    for (const [plantName, insectNames] of Object.entries(map || {})) {
+      if (Array.isArray(insectNames)) {
+        insectNames.forEach((name) => addPlantByInsectName(plantName, name));
+      }
+    }
+  }
 
   insects.forEach((insect) => {
     if (!insect) return;
@@ -356,7 +350,7 @@ const buildPlantInsectStats = (
     const records = insect.hostPlantsDetailed;
     if (Array.isArray(records) && records.length > 0) {
       records.forEach((record) => {
-        if (!isPlantHostRecord(record)) return;
+        if (!isPlantHostRecord(record) && !isNamedDeadLeafRecord(record)) return;
         const plantName =
           record?.name || record?.displayName || record?.plant || "";
         addPlantByInsectId(plantName, insectId);
@@ -385,6 +379,7 @@ const buildPlantInsectStats = (
     ...Object.keys(plantDetails || {}),
     ...Object.keys(hostPlantsMap || {}),
     ...Object.keys(flowerVisitPlantsMap || {}),
+    ...Object.keys(deadLeafPlants || {}),
   ]);
 
   const countsByPlant = {};
@@ -438,6 +433,7 @@ const InsectsHostPlantExplorer = memo(
     aphids = [],
     hostPlants,
     flowerVisitPlants: flowerVisitPlantsProp = {},
+    deadLeafPlants = {},
     plantDetails,
     theme,
     setTheme,
@@ -1032,6 +1028,7 @@ const InsectsHostPlantExplorer = memo(
         plantDetails,
         hostPlants,
         flowerVisitPlants,
+        deadLeafPlants,
       );
     }, [
       moths,
@@ -1044,14 +1041,15 @@ const InsectsHostPlantExplorer = memo(
       plantDetails,
       hostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
     ]);
     // 植物の件数は植物一覧と同じ規則（別名・表記ゆれを正規名へ統合し、昆虫の記録がある植物だけ数える）で
     // 数える。データ読み込み前はビルド時に同じ規則で数えた件数（manifest）を使う。
     const mergedHostPlantCount = useMemo(() => {
-      const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0;
+      const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0 || Object.keys(deadLeafPlants).length > 0;
       if (!hasPlantData) return Number(summaryCounts?.hostPlants) || 0;
-      return countInsectLinkedPlants(mergePlantEntries({ hostPlants, flowerVisitPlants, plantDetails }));
-    }, [hostPlants, flowerVisitPlants, plantDetails, summaryCounts?.hostPlants]);
+      return countInsectLinkedPlants(mergePlantEntries({ hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails }));
+    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails, summaryCounts?.hostPlants]);
     // 逆引き動線のラベル: 検索語を保持して反対カテゴリへ誘導する。
     // 件数は親側では正確に算出できない（各リストが内部に独自フィルタ＋別名正規化マージを持ち、
     // 植物詳細は遅延ロード）ため、誤った数字を出さないよう数字なしの行動リンクにしている。
@@ -1143,7 +1141,7 @@ const InsectsHostPlantExplorer = memo(
           (Array.isArray(relatedInsects) ? relatedInsects.length : 0);
         merged.set(name, count);
       });
-      Object.entries(flowerVisitPlants || {}).forEach(([name, relatedInsects]) => {
+      [...Object.entries(flowerVisitPlants || {}), ...Object.entries(deadLeafPlants)].forEach(([name, relatedInsects]) => {
         if (!name) return;
         const fallbackCount = Array.isArray(relatedInsects) ? relatedInsects.length : 0;
         const count = plantInsectStats?.countsByPlant?.[name] ?? fallbackCount;
@@ -1156,7 +1154,7 @@ const InsectsHostPlantExplorer = memo(
           return a.name.localeCompare(b.name, "ja");
         })
         .slice(0, 10);
-    }, [hostPlants, flowerVisitPlants, plantInsectStats]);
+    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantInsectStats]);
 
     const listSeo = useMemo(() => {
       if (explorerHubPath === "/moth") {
@@ -1677,7 +1675,7 @@ const InsectsHostPlantExplorer = memo(
       } else {
         // plants
         const plantNameSet = new Set(Object.keys(hostPlants));
-        Object.keys(flowerVisitPlants || {}).forEach((name) => {
+        [...Object.keys(flowerVisitPlants || {}), ...Object.keys(deadLeafPlants)].forEach((name) => {
           if (name) plantNameSet.add(name);
         });
         Object.entries(plantDetails || {}).forEach(([name, detail]) => {
@@ -1817,6 +1815,7 @@ const InsectsHostPlantExplorer = memo(
       aphids,
       hostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
       plantDetails,
       baseToPlantFiles,
       insectImageExtensions,
@@ -2020,6 +2019,7 @@ const InsectsHostPlantExplorer = memo(
                       <HostPlantList
                         hostPlants={hostPlants}
                         flowerVisitPlants={flowerVisitPlants}
+                        deadLeafPlants={deadLeafPlants}
                         plantDetails={plantDetails}
                         insectDisplayNameMap={insectDisplayNameMap}
                         embedded={true}

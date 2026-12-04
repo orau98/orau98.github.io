@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-import { bibliography } from '../src/utils/bibliography.js';
+import { bibliography, getBibliographyEntry } from '../src/utils/bibliography.js';
 import { getSourceLink } from '../src/utils/sourceLinks.js';
 
 const expectedArticles = {
@@ -62,6 +62,21 @@ test('OCR audit corrections remain reflected in bibliography metadata', () => {
       assert.deepEqual(entry[field], value, `${key}.${field}`);
     }
   }
+});
+
+test('食草の記事を著者と年が共通する別号へ割り当てない', () => {
+  for (const [reference, issue] of [
+    ['富樫一次 (1982)', '115'],
+    ['富樫一次 (1983) 蛾類通信120:315-316', '120'],
+    ['富樫一次 (1983) 蛾類通信121:332-334', '121'],
+    ['中村正直・工藤広悦・内藤孝之助 (1996) 蛾類通信188号', '188'],
+    ['中村正直 (1996)', '191'],
+  ]) {
+    assert.equal(getBibliographyEntry(reference)?.issue, issue);
+    assert.ok(getSourceLink(reference).includes(`jhj${issue}.pdf`));
+  }
+  assert.equal(getBibliographyEntry('富樫一次 (1983)'), null);
+  assert.deepEqual(getBibliographyEntry('中村正直 (1996)').authors, ['中村正直']);
 });
 
 test('confirmed duplicate bibliography keys stay removed', () => {

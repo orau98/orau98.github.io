@@ -28,6 +28,7 @@ function writePlantRenderFixture(root) {
   write(root, 'dist/assets/index-fixture.css', '*{box-sizing:border-box}.min-h-screen{min-height:100vh}');
   write(root, 'dist/plant_image_filenames.txt', '');
   writeJson(root, data + 'flower-visit-plants.json', {});
+  writeJson(root, data + 'dead-leaf-plants.json', {});
   writeJson(root, data + 'image-index.json', { names: [], exts: {} });
   writeJson(root, data + 'ylist-lite.json', { plants: {}, familiesMap: {}, ordersMap: {}, aliasToCanonical: {} });
   for (const { collectionKey } of INSECT_SECTION_CONFIGS) writeJson(root, data + collectionKey + '.json', []);
@@ -124,9 +125,12 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
   writeJson(fixture, dataRoot + 'moths.json', [
     { id: 'species-1', name: '蛾A', scientificName: 'Testa alpha', type: 'moth', hostPlants: ['チシャノキ'] },
     { id: 'species-2', name: '蛾B', scientificName: 'Testa beta', type: 'moth', hostPlants: ['チシャノキ'] },
+    { id: 'species-3', name: '蛾C', scientificName: 'Testa gamma', type: 'moth',
+      hostPlantsDetailed: [{ name: 'チシャノキ', plantPart: '枯れ葉', resourceType: 'substrate' }] },
   ]);
   writeJson(fixture, dataRoot + 'hostplants.json', { チシャノキ: ['蛾A', '蛾B'] });
   writeJson(fixture, dataRoot + 'flower-visit-plants.json', { 訪花のみ: ['蛾A', '蛾B'] });
+  writeJson(fixture, dataRoot + 'dead-leaf-plants.json', { チシャノキ: ['蛾C'] });
   writeJson(fixture, dataRoot + 'plant-details.json', {
     チシャノキ: { name: 'チシャノキ', scientificName: 'Ehretia acuminata', aliases: ['チシャノキ'] },
     写真のみ: { name: '写真のみ', scientificName: 'Photo test', profile: { habit: '多年草' } },
@@ -152,6 +156,8 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
   assert.equal(map.エゴノキ, undefined, '別植物へ転送しない');
   const html = read(fixture, `public/${map.チシャノキ.slice(1)}`);
   assert.match(html, /Ehretia acuminata/);
+  assert.match(html, /Uses dead leaves/);
+  assert.match(html, /Testa gamma/);
   assert.match(html, /name="robots" content="index, follow/);
   assert.ok(map.写真のみ, '写真のあるページは従来のindex基準を満たす');
   assert.ok(map.訪花のみ, '訪花だけでも2昆虫の記録があるページをnoindexへ落とさない');
@@ -184,4 +190,18 @@ test('日本語メタ生成も写真のある短いプロフィールには本�
   assert.match(html, /name="robots" content="index, follow/);
   assert.match(html, /<h1[^>]*>写真のみ<\/h1>/);
   assert.ok(fs.existsSync(path.join(fixture, 'public/plant/写真のみ/index.html')));
+});
+
+test('OCR redirects retain the historical URLs for one verified plant', async () => {
+  const { FORMER_PLANT_ROUTES, getFormerPlantMetaPaths } = await import('../src/utils/siteTaxonomy.js');
+  assert.equal(FORMER_PLANT_ROUTES.get('ベニバナイチャクソウ').currentName, 'ベニバナイチヤクソウ');
+  assert.deepEqual(getFormerPlantMetaPaths('ベニバナイチャクソウ', 'ja'), [
+    'meta/plant/ベニバナイチャクソウ.html', 'meta/plant/ベニバナイチャクソウ(イチャクソウ科).html',
+  ]);
+  assert.deepEqual(getFormerPlantMetaPaths('ルバマンサク', 'ja'), ['meta/plant/ルバマンサク.html']);
+  assert.deepEqual(getFormerPlantMetaPaths('シマセンプリ', 'en'), []);
+  assert.equal(FORMER_PLANT_ROUTES.get('シマセンプリ').currentName, 'シマセンブリ');
+  for (const name of ['オナラ', 'スミレ', 'キンメヤナギ', 'タブノキの枯れ葉', 'サンザシ属およびリンゴ属']) {
+    assert.equal(FORMER_PLANT_ROUTES.get(name), undefined);
+  }
 });

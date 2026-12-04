@@ -20,6 +20,7 @@ const CANONICAL_MERGE_PATH = path.join(
   ROOT,
   'data/source_audits/butterfly-canonical-taxonomy-merge-2026-07-12.json',
 );
+const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
 const PATHS = {
   insects: path.join(DATA_ROOT, 'normalized_data/insects.csv'),
   hosts: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
@@ -32,6 +33,10 @@ if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArgume
 const SOURCE = '日本産蝶類標準図鑑';
 const PDF_SHA256 = '910e84199b94a18ab81071d5c7019655b20c03589eb1e8fbd7d668414eba0c5c';
 const AUDIT_SHA256 = '86f9795212cb5eee4c32cd6d9d7932691647158e47aaedf5cfbeec420def0bd9';
+const phenologyAudit = path.join(ROOT, 'data/source_audits/adult-phenology-recheck-2026-11-27.csv');
+const reviewedPhenology = new Map(toObjects(parseCsv(fs.readFileSync(phenologyAudit, 'utf8')))
+  .filter((row) => row.source === SOURCE && row.decision === 'update')
+  .map((row) => [row.record_id, row]));
 const EXPECTED_COUNTS = Object.freeze({
   sourceAccounts: 274,
   currentTaxa: 270,
@@ -198,6 +203,12 @@ function classifyAction(action, table) {
   }
   if (equal(actual, before)) return { action, state: 'pending' };
   if (equal(actual, after)) return { action, state: 'applied' };
+  const review = reviewedPhenology.get(id);
+  if (review && review.insect_id === after.insect_id && review.source === after.reference
+    && review.before === after.content && review.old_type === after.note_type && review.old_page === after.page) {
+    const updated = { ...after, content: review.after, note_type: review.new_type, page: review.printed_page };
+    if (equal(actual, updated)) return { action, state: 'applied' };
+  }
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 
@@ -295,7 +306,20 @@ function validateResult(outputs, actionGroups, expectedSourceHostCount) {
   if (sourceHosts.length !== expectedSourceHostCount) {
     throw new Error(`unexpected approved host count: ${sourceHosts.length}`);
   }
-  if (sourceNotes.length !== EXPECTED_COUNTS.noteRowsAfter) {
+  const laterNotes = JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8')).filter(
+    ({ file, before, after }) => file === 'general_notes.csv' && before === null && after?.reference === SOURCE,
+  );
+  let expectedSourceNotes = EXPECTED_COUNTS.noteRowsAfter;
+  for (const { id, after } of laterNotes) {
+    const actual = tables.notes.byId.get(id);
+    if (!actual) continue;
+    const columns = tables.notes.parsed.header;
+    if (!equal(plainRow(actual, columns), plainRow(after, columns))) {
+      throw new Error(`${id}: later approved source note drifted`);
+    }
+    expectedSourceNotes += 1;
+  }
+  if (sourceNotes.length !== expectedSourceNotes) {
     throw new Error(`unexpected approved note count: ${sourceNotes.length}`);
   }
   for (const action of actionGroups.hosts.filter(({ action }) => action === 'add_hostplant')) {

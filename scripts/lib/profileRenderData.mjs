@@ -42,6 +42,7 @@ export function createProfileRenderData(publicDir) {
   const plantDetails = readPartition('plant-details'); // Includes the full plant profile.
   const hostPlants = readPartition('hostplants');
   const flowerVisitPlants = readPartition('flower-visit-plants');
+  const deadLeafPlants = readPartition('dead-leaf-plants');
   const ylist = readPartition('ylist-lite');
   const maps = buildPlantCanonicalMaps(plantDetails);
   const imageIndex = readPartition('image-index');
@@ -68,8 +69,8 @@ export function createProfileRenderData(publicDir) {
       indexUnique(aliases, row.name, row);
       for (const alias of (row.alternativeNames || '').split(/[、,，]/)) indexUnique(aliases, alias, row);
       addToIndex(insectsByName, row.name, row);
-      const { hostPlants: hosts, flowerPlants: flowers } = getPlantUsage(row, normalizePlantKey);
-      const names = new Set([...hosts, ...flowers]);
+      const { hostPlants: hosts, flowerPlants: flowers, deadLeafPlants: deadLeaves } = getPlantUsage(row, normalizePlantKey);
+      const names = new Set([...hosts, ...flowers, ...deadLeaves]);
       plantsByInsect.set(row, names);
       for (const name of names) addToIndex(insectsByPlant, name, row);
     }
@@ -130,7 +131,7 @@ export function createProfileRenderData(publicDir) {
     }
     for (const name of keys) addNamedInsects(rows, hostPlants[name]);
     return { ...grouped(rows), plantDetails: selectKeys(plantDetails, keys),
-      hostPlants: selectKeys(hostPlants, keys), flowerVisitPlants: selectKeys(flowerVisitPlants, keys) };
+      hostPlants: selectKeys(hostPlants, keys), flowerVisitPlants: selectKeys(flowerVisitPlants, keys), deadLeafPlants: selectKeys(deadLeafPlants, keys) };
   }
 
   function plantProps(name, subject) {
@@ -140,13 +141,14 @@ export function createProfileRenderData(publicDir) {
     for (const key of names) {
       addNamedInsects(rows, hostPlants[key]);
       addNamedInsects(rows, flowerVisitPlants[key]);
+      addNamedInsects(rows, deadLeafPlants[key]);
       for (const row of insectsByPlant.get(key) ?? []) rows.add(row);
     }
     // Neighbor records are used only by the footer navigation. Never fold
     // their insects into this plant's host or flower-visitor lists.
     const navNames = new Set([...names, ...(plantNeighbors.get(name) || [])]);
     return { ...grouped(rows), plantDetails: selectKeys(plantDetails, navNames),
-      hostPlants: selectKeys(hostPlants, navNames), flowerVisitPlants: selectKeys(flowerVisitPlants, names) };
+      hostPlants: selectKeys(hostPlants, navNames), flowerVisitPlants: selectKeys(flowerVisitPlants, names), deadLeafPlants: selectKeys(deadLeafPlants, names) };
   }
 
   function getProfileData(pathname) {
@@ -161,7 +163,7 @@ export function createProfileRenderData(publicDir) {
       const canonical = findPlant(name);
       subject = Object.hasOwn(plantDetails, canonical) ? plantDetails[canonical] : null;
       if (!subject) {
-        const known = insectsByPlant.has(canonical) || [hostPlants, flowerVisitPlants, ylist.familiesMap, ylist.ordersMap]
+        const known = insectsByPlant.has(canonical) || [hostPlants, flowerVisitPlants, deadLeafPlants, ylist.familiesMap, ylist.ordersMap]
           .some(index => Object.hasOwn(index, canonical));
         const target = known ? canonical : legacyTarget(type, name);
         if (!target) return null;

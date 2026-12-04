@@ -807,10 +807,13 @@ for (const account of accounts) {
 }
 
 function foodContains(account, plantName) {
-  const sourceKey = japaneseKey(account.source_food_text)
-    .replace(/など|類|科植物|植物/gu, '');
-  const plantKey = japaneseKey(plantName).replace(/類/gu, '');
-  return Boolean(plantKey) && sourceKey.includes(plantKey);
+  const plantKey = japaneseKey(plantName);
+  if (!plantKey) return false;
+  // Compare named hosts before their usage notes (e.g. ギボウシ類などの花).
+  return normalizeWidth(account.source_food_text).split(/[、,・/]/u).some((entry) => {
+    const key = japaneseKey(entry.replace(/[（(].*$/u, ''));
+    return key === plantKey || key.startsWith(plantKey + 'など') || key.startsWith(plantKey + 'の');
+  });
 }
 
 const currentHostLedger = sourceHosts.map((row) => {

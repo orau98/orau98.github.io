@@ -9,12 +9,14 @@ const dataset = () => ({
   hostPlants: { テスト植物: [...INSECT_COLLECTION_KEYS] },
   plantDetails: { テスト植物: { family: 'ブナ科' } },
   flowerVisitPlants: { 花: ['moths'] },
+  deadLeafPlants: { ピラカンサ類: ['moths'] },
 });
 const harness = (overrides = {}) => {
   const data = dataset();
   const files = new Map([
     ['hostplants.json', data.hostPlants], ['plant-details-lite.json', data.plantDetails],
     ['flower-visit-plants.json', data.flowerVisitPlants],
+    ['dead-leaf-plants.json', data.deadLeafPlants],
     ...INSECT_COLLECTION_KEYS.flatMap((key) => [
       [`${key}.json`, data[key]], [`catalog/${key}.json`, data[key].map((row) => ({ ...row, _detail: false }))],
     ]),
@@ -61,6 +63,7 @@ test('home → plant and insect → quiz fetch all required data, including Engl
     assert.equal(isRouteDataReady(h.loader.getState(), to), true);
     assert.equal(Object.keys(h.loader.getState().collectionLevels).length, 7);
     assert.deepEqual(h.delivered.flowerVisitPlants, dataset().flowerVisitPlants);
+    assert.deepEqual(h.delivered.deadLeafPlants, dataset().deadLeafPlants);
   }
 });
 
@@ -79,7 +82,7 @@ test('a failed plant request is retried; successful companion partitions are ret
 });
 
 test('malformed or missing flower/profile JSON is not treated as an empty successful response', async () => {
-  for (const [file, key] of [['plant-details-lite.json', 'plantDetails'], ['flower-visit-plants.json', 'flowerVisitPlants']]) {
+  for (const [file, key] of [['plant-details-lite.json', 'plantDetails'], ['flower-visit-plants.json', 'flowerVisitPlants'], ['dead-leaf-plants.json', 'deadLeafPlants']]) {
     const h = harness();
     h.files.set(file, null);
     await h.loader.ensurePlants();
@@ -153,6 +156,12 @@ test('combined fallback/cache preserves flower maps and rejects incomplete paylo
   await ensureRoute(h.loader, '/plant/テスト/');
   assert.equal(h.requests.length, 0);
   assert.deepEqual(h.delivered.flowerVisitPlants, data.flowerVisitPlants);
+  assert.deepEqual(h.delivered.deadLeafPlants, data.deadLeafPlants);
+  const { deadLeafPlants: _absentMap, ...legacy } = data;
+  legacy.moths = [{ name: 'テストガ', hostPlantsDetailed: [{ name: 'ピラカンサ類', plantPart: '枯れ葉' }] }];
+  assert.deepEqual(harness({ initialPayload: legacy }).delivered.deadLeafPlants, { ピラカンサ類: ['テストガ'] });
+  legacy.moths = [{ name: 'テストガ', _detail: false }];
+  assert.equal(isCompleteDatasetPayload(legacy), false);
 });
 
 test('plant partitions arriving after all catalogs still cause a complete cache save', async () => {

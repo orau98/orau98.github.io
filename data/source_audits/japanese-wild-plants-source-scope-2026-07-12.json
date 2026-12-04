@@ -26,11 +26,11 @@
   },
   "publication_rules": {
     "profile_ledger": "data/source_audits/japanese-wild-plants-profile-completeness-2026-07-12.csv",
-    "profile_ledger_sha256": "31547e63ce225f9a62f6ef55ef1395d35fc24c1df93883bd90628b3fe6bad07a",
+    "profile_ledger_sha256": "90a70800c1ed801c04c5bef7531974622a55f2902e0c7b8975a089f604ee305b",
     "identification_ledger": "data/source_audits/japanese-wild-plants-identification-2026-07-12.csv",
     "identification_ledger_sha256": "ce06288b4736a102b5355ebc022bf639489262b98278409be90b3463dba57341",
     "integrity_ledger": "data/source_audits/japanese-wild-plants-profile-integrity-2026-07-12.csv",
-    "integrity_ledger_sha256": "d3ce0cce4ecec30b9390123b878289ae93054c8a60f7b0005f028b1c42c0986b",
+    "integrity_ledger_sha256": "cb342cdd9d18ee66ff309562115c4059cdab7952ba217ea3279966a915b28547",
     "ocr_token_ledger": "data/source_audits/japanese-wild-plants-ocr-token-verification-2026-07-12.csv",
     "ocr_token_ledger_sha256": "9c74214b9316c7eef234344ba2dcd3184335ad3777a750fe0cf3dea080f71318",
     "include_decision": "include",

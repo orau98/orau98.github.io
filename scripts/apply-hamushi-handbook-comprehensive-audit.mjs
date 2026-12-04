@@ -19,6 +19,7 @@ const CANONICAL_MERGE_PATH = path.join(
   ROOT,
   'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
 );
+const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
 const PATHS = {
   hostplants: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
   general_notes: path.join(DATA_ROOT, 'normalized_data/general_notes.csv'),
@@ -163,6 +164,18 @@ function readDownstreamCanonicalRows(actionGroups) {
     ) throw new Error(`${action.action_id}: invalid downstream handbook merge`);
     downstreamAfterByRecord.set(recordId, action.after);
   }
+  const hostActions = new Map(actionGroups.hostplants
+    .filter(({ after }) => after)
+    .map(({ after }) => [after.record_id, after]));
+  const decisions = JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8'));
+  for (const { file, id, before, after } of decisions) {
+    if (file !== 'hostplants.csv' || !hostActions.has(id) || !after) continue;
+    const preceding = downstreamAfterByRecord.get(id) ?? hostActions.get(id);
+    if (!Object.entries(before).every(([key, value]) => preceding[key] === value)) {
+      throw new Error(`${id}: host-name decision does not match the handbook migration`);
+    }
+    downstreamAfterByRecord.set(id, { ...preceding, ...after });
+  }
   return downstreamAfterByRecord;
 }
 
@@ -196,13 +209,13 @@ function classifyAction(action, table, downstreamAfterByRecord) {
   const before = action.before ? plainRow(action.before, table.parsed.header) : null;
   const after = action.after ? plainRow(action.after, table.parsed.header) : null;
   const actual = current ? plainRow(current, table.parsed.header) : null;
+  const downstreamAfter = downstreamAfterByRecord.get(id);
+  if (downstreamAfter && equal(actual, plainRow(downstreamAfter, table.parsed.header))) {
+    return { action, state: 'applied_downstream' };
+  }
   if (!before) {
     if (!current) return { action, state: 'pending' };
     if (equal(actual, after)) return { action, state: 'applied' };
-    const downstreamAfter = downstreamAfterByRecord.get(id);
-    if (downstreamAfter && equal(actual, plainRow(downstreamAfter, table.parsed.header))) {
-      return { action, state: 'applied_downstream' };
-    }
     return { action, state: 'conflict', reason: `addition target ${id} collides` };
   }
   if (!after) {
@@ -321,7 +334,7 @@ if (!pending.length) {
     state: hasDownstreamRows ? 'applied_downstream' : 'applied',
     changed: 0,
     ...(hasDownstreamRows ? {
-      downstream_audit: path.relative(ROOT, CANONICAL_MERGE_PATH),
+      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH].map((file) => path.relative(ROOT, file)),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),
   }, null, 2));

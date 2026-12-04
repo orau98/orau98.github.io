@@ -52474,7 +52474,7 @@
       "matched_name": "ナカジロサビカミキリ",
       "match_score": 1,
       "match_method": "exact_derived_base_name",
-      "plant_name": "サンテン",
+      "plant_name": "ナンテン",
       "plant_family": "メギ科",
       "is_new": false,
       "source_pdf_page": 197,
@@ -52483,6 +52483,11 @@
         727
       ],
       "source_ocr_line": 18683,
+      "plant_heading_correction": {
+        "ocr_heading": "サンテン Nandina domestica",
+        "printed_heading": "ナンテン Nandina domestica",
+        "printed_page": 727
+      },
       "manual_correction": false,
       "audit_id": "kamikiri-derived-base-192-220-0094",
       "audit_decision": "include",
@@ -53347,7 +53352,7 @@
       "matched_name": "コゲチャヒラタカミキリ",
       "match_score": 1,
       "match_method": "exact_derived_base_name",
-      "plant_name": "リンゴツパキ",
+      "plant_name": "リンゴツバキ",
       "plant_family": "ツバキ科",
       "is_new": true,
       "source_pdf_page": 198,
@@ -53356,6 +53361,11 @@
         729
       ],
       "source_ocr_line": 18749,
+      "plant_heading_correction": {
+        "ocr_heading": "リンゴツパキ（ヤクシマツバキ） Camelia japorica yar, macrocarpa",
+        "printed_heading": "リンゴツバキ（ヤクシマツバキ） Camellia japonica var. macrocarpa",
+        "printed_page": 728
+      },
       "manual_correction": false,
       "audit_id": "kamikiri-derived-base-192-220-0102",
       "audit_decision": "needs_review",
@@ -53366,7 +53376,7 @@
       "insect_name": "サクシマミドリカミキリ",
       "matched_name": null,
       "match_score": 0,
-      "plant_name": "リンゴツパキ",
+      "plant_name": "リンゴツバキ",
       "plant_family": "ツバキ科",
       "is_new": false,
       "match_method": "no_match",
@@ -53377,6 +53387,11 @@
         729
       ],
       "source_ocr_line": 18749,
+      "plant_heading_correction": {
+        "ocr_heading": "リンゴツパキ（ヤクシマツバキ） Camelia japorica yar, macrocarpa",
+        "printed_heading": "リンゴツバキ（ヤクシマツバキ） Camellia japonica var. macrocarpa",
+        "printed_page": 728
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -57733,7 +57748,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "エスラウメ",
+      "plant_name": "ユスラウメ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 201,
@@ -57742,6 +57757,11 @@
         735
       ],
       "source_ocr_line": 19036,
+      "plant_heading_correction": {
+        "ocr_heading": "エスラウメ Prunus tomeniosd",
+        "printed_heading": "ユスラウメ Prunus tomentosa 植栽（原産地：中国）",
+        "printed_page": 734
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -58995,7 +59015,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ホリバシャリンバイ",
+      "plant_name": "ホソバシャリンバイ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 201,
@@ -59004,6 +59024,11 @@
         735
       ],
       "source_ocr_line": 19106,
+      "plant_heading_correction": {
+        "ocr_heading": "ホリバシャリンバイ Riaphialepis umbellata war， liakineasis",
+        "printed_heading": "ホソバシャリンバイ Rhaphiolepis umbellata var. liukiuensis",
+        "printed_page": 735
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -61301,7 +61326,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "スクノキ",
+      "plant_name": "ユクノキ",
       "plant_family": "マメ科",
       "is_new": false,
       "source_pdf_page": 203,
@@ -61310,6 +61335,11 @@
         739
       ],
       "source_ocr_line": 19242,
+      "plant_heading_correction": {
+        "ocr_heading": "スクノキ（ミヤマフジキ） Cladrustis sikokiena",
+        "printed_heading": "ユクノキ（ミヤマフジキ） Cladrastis sikokiana",
+        "printed_page": 738
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -73023,7 +73053,7 @@
       "matched_name": "ニセビロウドカミキリ",
       "match_score": 1,
       "match_method": "exact_derived_base_name",
-      "plant_name": "ミヤマハハン",
+      "plant_name": "ミヤマハハソ",
       "plant_family": "アワブキ科",
       "is_new": false,
       "source_pdf_page": 208,
@@ -73032,6 +73062,11 @@
         749
       ],
       "source_ocr_line": 19890,
+      "plant_heading_correction": {
+        "ocr_heading": "ミヤマハハン（ミヤマホウソ） Meliesma tenais",
+        "printed_heading": "ミヤマハハソ（ミヤマホウソ） Meliosma tenuis",
+        "printed_page": 749
+      },
       "manual_correction": false,
       "audit_id": "kamikiri-derived-base-192-220-0256",
       "audit_decision": "include",
@@ -75380,7 +75415,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "エビツル",
+      "plant_name": "エビヅル",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75389,6 +75424,11 @@
         753
       ],
       "source_ocr_line": 20048,
+      "plant_heading_correction": {
+        "ocr_heading": "エビツル Vitis ficifnlia var. lobaia",
+        "printed_heading": "エビヅル Vitis ficifolia var. lobata",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75400,7 +75440,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "エビツル",
+      "plant_name": "エビヅル",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75409,6 +75449,11 @@
         753
       ],
       "source_ocr_line": 20048,
+      "plant_heading_correction": {
+        "ocr_heading": "エビツル Vitis ficifnlia var. lobaia",
+        "printed_heading": "エビヅル Vitis ficifolia var. lobata",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75420,7 +75465,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "エビツル",
+      "plant_name": "エビヅル",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75429,6 +75474,11 @@
         753
       ],
       "source_ocr_line": 20048,
+      "plant_heading_correction": {
+        "ocr_heading": "エビツル Vitis ficifnlia var. lobaia",
+        "printed_heading": "エビヅル Vitis ficifolia var. lobata",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75440,7 +75490,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "エビツル",
+      "plant_name": "エビヅル",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75449,6 +75499,11 @@
         753
       ],
       "source_ocr_line": 20048,
+      "plant_heading_correction": {
+        "ocr_heading": "エビツル Vitis ficifnlia var. lobaia",
+        "printed_heading": "エビヅル Vitis ficifolia var. lobata",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75460,7 +75515,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "サンカクジル",
+      "plant_name": "サンカクヅル",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75469,6 +75524,11 @@
         753
       ],
       "source_ocr_line": 20051,
+      "plant_heading_correction": {
+        "ocr_heading": "サンカクジル（ギョウジャノミズ） Vits fiexuesa",
+        "printed_heading": "サンカクヅル（ギョウジャノミズ） Vitis flexuosa",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -77584,7 +77644,7 @@
       "insect_name": "オキナワカノコサビカミキリ",
       "matched_name": null,
       "match_score": 0,
-      "plant_name": "オキナワススメウリ",
+      "plant_name": "オキナワスズメウリ",
       "plant_family": "ウリ科",
       "is_new": false,
       "match_method": "no_match",
@@ -77595,6 +77655,11 @@
         757
       ],
       "source_ocr_line": 20219,
+      "plant_heading_correction": {
+        "ocr_heading": "オキナワススメウリ Dipleyedos palmatus",
+        "printed_heading": "オキナワスズメウリ Diplocyclos palmatus",
+        "printed_page": 756
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -77605,7 +77670,7 @@
       "insect_name": "ヤエヤマカノコサビカミキリ",
       "matched_name": null,
       "match_score": 0,
-      "plant_name": "オキナワススメウリ",
+      "plant_name": "オキナワスズメウリ",
       "plant_family": "ウリ科",
       "is_new": false,
       "match_method": "no_match",
@@ -77616,6 +77681,11 @@
         757
       ],
       "source_ocr_line": 20219,
+      "plant_heading_correction": {
+        "ocr_heading": "オキナワススメウリ Dipleyedos palmatus",
+        "printed_heading": "オキナワスズメウリ Diplocyclos palmatus",
+        "printed_page": 756
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -77627,7 +77697,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "オキナワススメウリ",
+      "plant_name": "オキナワスズメウリ",
       "plant_family": "ウリ科",
       "is_new": false,
       "source_pdf_page": 212,
@@ -77636,6 +77706,11 @@
         757
       ],
       "source_ocr_line": 20219,
+      "plant_heading_correction": {
+        "ocr_heading": "オキナワススメウリ Dipleyedos palmatus",
+        "printed_heading": "オキナワスズメウリ Diplocyclos palmatus",
+        "printed_page": 756
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -79204,7 +79279,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "コシアプラ",
+      "plant_name": "コシアブラ",
       "plant_family": "ウコギ科",
       "is_new": false,
       "source_pdf_page": 212,
@@ -79213,6 +79288,11 @@
         757
       ],
       "source_ocr_line": 20310,
+      "plant_heading_correction": {
+        "ocr_heading": "コシアプラ Actnthopanar sciadophylloides",
+        "printed_heading": "コシアブラ Acanthopanax sciadophylloides",
+        "printed_page": 757
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -79224,7 +79304,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "コシアプラ",
+      "plant_name": "コシアブラ",
       "plant_family": "ウコギ科",
       "is_new": false,
       "source_pdf_page": 212,
@@ -79233,6 +79313,11 @@
         757
       ],
       "source_ocr_line": 20310,
+      "plant_heading_correction": {
+        "ocr_heading": "コシアプラ Actnthopanar sciadophylloides",
+        "printed_heading": "コシアブラ Acanthopanax sciadophylloides",
+        "printed_page": 757
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -80032,7 +80117,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "セイヨウキジタ",
+      "plant_name": "セイヨウキヅタ",
       "plant_family": "ウコギ科",
       "is_new": false,
       "source_pdf_page": 213,
@@ -80041,6 +80126,11 @@
         759
       ],
       "source_ocr_line": 20373,
+      "plant_heading_correction": {
+        "ocr_heading": "セイヨウキジタ Hedera helix 植栽（原産地：ヨーロッパ）",
+        "printed_heading": "セイヨウキヅタ Hedera helix 植栽（原産地：ヨーロッパ）",
+        "printed_page": 759
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -80052,7 +80142,7 @@
       "matched_name": "センノキカミキリ",
       "match_score": 1,
       "match_method": "exact_alternative_name",
-      "plant_name": "セイヨウキジタ",
+      "plant_name": "セイヨウキヅタ",
       "plant_family": "ウコギ科",
       "is_new": false,
       "source_pdf_page": 213,
@@ -80061,6 +80151,11 @@
         759
       ],
       "source_ocr_line": 20373,
+      "plant_heading_correction": {
+        "ocr_heading": "セイヨウキジタ Hedera helix 植栽（原産地：ヨーロッパ）",
+        "printed_heading": "セイヨウキヅタ Hedera helix 植栽（原産地：ヨーロッパ）",
+        "printed_page": 759
+      },
       "manual_correction": false,
       "audit_id": "kamikiri-host-index-192-220-0129",
       "audit_decision": "include",
@@ -89110,7 +89205,7 @@
       "insect_name": "クスイカミキリ",
       "matched_name": null,
       "match_score": 0,
-      "plant_name": "レチンギク",
+      "plant_name": "アレチノギク",
       "plant_family": "キク科",
       "is_new": false,
       "match_method": "no_match",
@@ -89121,6 +89216,11 @@
         771
       ],
       "source_ocr_line": 20939,
+      "plant_heading_correction": {
+        "ocr_heading": "レチンギク Conyzu bomarienst.",
+        "printed_heading": "アレチノギク Conyza bonariensis 帰化（原産地：南アメリカ）",
+        "printed_page": 770
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -89152,7 +89252,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ヒメムカショモギ",
+      "plant_name": "ヒメムカシヨモギ",
       "plant_family": "キク科",
       "is_new": false,
       "source_pdf_page": 219,
@@ -89161,6 +89261,11 @@
         771
       ],
       "source_ocr_line": 20944,
+      "plant_heading_correction": {
+        "ocr_heading": "ヒメムカショモギ Eriseron canadensis 帰化（原産地：北アメリカ）",
+        "printed_heading": "ヒメムカシヨモギ Erigeron canadensis 帰化（原産地：北アメリカ）",
+        "printed_page": 770
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,

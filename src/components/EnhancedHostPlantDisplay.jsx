@@ -9,7 +9,7 @@ import { buildPlantPath } from '../utils/siteTaxonomy';
 import { isEnglishLocale } from '../utils/locale';
 import { buildJapaneseReferenceLabel, getPrimaryEnglishName } from '../utils/englishNaming';
 import { formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
-import { getHostResourceType } from '../utils/hostResource';
+import { isPlantHostRecord } from '../utils/hostResource';
 import { HOST_STYLE, FLOWER_STYLE, buildShowMoreLabel } from '../utils/hostVisitStyle';
 import { getPublicHostPlantEvidenceNotes } from '../utils/publicHostPlantNotes';
 import { buildPlantUseSummary } from '../utils/plantUseSummary';
@@ -122,8 +122,8 @@ const groupPlantsByName = (plants) => {
   const groups = {};
   
   plants.forEach(plant => {
-    const key = plant.name;
-    const resourceType = plant.resourceType || getHostResourceType(plant.name);
+    const resourceType = isPlantHostRecord(plant) ? 'plant' : 'substrate';
+    const key = `${resourceType}:${plant.name}`;
     if (!groups[key]) {
       groups[key] = {
         name: plant.name,
@@ -640,7 +640,7 @@ const EnhancedHostPlantDisplay = ({
       {resourceGroups.length > 0 && (
         <div className="space-y-2">
           <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
-            {isEnglish ? 'Other larval resources' : '植物以外の利用資源'}
+            {isEnglish ? 'Other resources used' : 'その他の利用資源'}
           </div>
           <div className="space-y-2">
             {resourceGroups.map((plantGroup, index) => (

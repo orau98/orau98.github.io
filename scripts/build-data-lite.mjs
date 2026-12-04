@@ -3,6 +3,7 @@ import path from 'path';
 import { createHash } from 'crypto';
 import Papa from 'papaparse';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
@@ -19,6 +20,7 @@ import {
   buildHostPlantDataset,
   cleanString,
   isNonPlantResourceName,
+  isPlantHostRecord,
   isSuspiciousPlantName,
   isValidPlantName,
 } from './lib/dataLiteBuilders.mjs';
@@ -98,7 +100,9 @@ function buildYListLite(rows, targets) {
     const aliases = cleanString(row['別名'])
       .split(/[、,，;]/)
       .map(s => s.trim())
-      .filter(Boolean);
+      // The species-level Rubus palmatus row lists both Japanese names.
+      // Each variety also has its own accepted entry and must keep its own page.
+      .filter(alias => alias && !(name === 'モミジイチゴ' && alias === 'ナガバモミジイチゴ'));
     const matchTarget = !targets?.size || targets.has(name) || aliases.some(a => targets.has(a));
     if (!matchTarget) return;
 
@@ -242,7 +246,7 @@ async function build() {
   );
   const hostplantsRaw = parseCsv(hostplantsCsv);
   const suspiciousHostplants = hostplantsRaw.filter((row) => isSuspiciousPlantName(row?.plant_name));
-  const resourceHostplants = hostplantsRaw.filter((row) => isNonPlantResourceName(row?.plant_name));
+  const resourceHostplants = hostplantsRaw.filter((row) => !isPlantHostRecord(row));
   if (suspiciousHostplants.length > 0) {
     console.warn(`[data-lite] filtered suspicious hostplant rows from plant index: ${suspiciousHostplants.length}`);
   }
@@ -250,7 +254,7 @@ async function build() {
     console.warn(`[data-lite] filtered non-plant resource rows from plant index: ${resourceHostplants.length}`);
   }
   const hostplantsForInsects = hostplantsRaw.filter(
-    (row) => !isSuspiciousPlantName(row?.plant_name) || isNonPlantResourceName(row?.plant_name),
+    (row) => !isSuspiciousPlantName(row?.plant_name) || !isPlantHostRecord(row),
   );
   // 植物インデックス（一覧カード・植物ページの母集団）はメタページ生成と同じ
   // isValidPlantName 基準で厳格にフィルタし、「SPAには出るがメタページが無く
@@ -258,7 +262,7 @@ async function build() {
   const invalidIndexHostplants = hostplantsRaw.filter(
     (row) =>
       !isSuspiciousPlantName(row?.plant_name) &&
-      !isNonPlantResourceName(row?.plant_name) &&
+      (isPlantHostRecord(row) || isNamedDeadLeafRecord(row)) &&
       !isValidPlantName(row?.plant_name),
   );
   if (invalidIndexHostplants.length > 0) {
@@ -267,7 +271,7 @@ async function build() {
   const hostplants = hostplantsRaw.filter(
     (row) =>
       !isSuspiciousPlantName(row?.plant_name) &&
-      !isNonPlantResourceName(row?.plant_name) &&
+      (isPlantHostRecord(row) || isNamedDeadLeafRecord(row)) &&
       isValidPlantName(row?.plant_name),
   );
   const notes = parseCsv(notesCsv);
@@ -334,6 +338,8 @@ const slim = (arr) => (arr || []).map(i => ({
     type: i.type,
     classification: i.classification || {},
     hostPlants: Array.isArray(i.hostPlants) ? i.hostPlants.slice() : [],
+    deadLeafPlants: Array.from(new Set((i.hostPlantsDetailed || [])
+      .filter(isNamedDeadLeafRecord).map((record) => record.name))),
     flowerVisitPlants: Array.from(new Set(
       (Array.isArray(i.hostPlantsDetailed) ? i.hostPlantsDetailed : [])
         .filter((record) => record?.isFlowerVisit === true)
@@ -462,7 +468,7 @@ const slim = (arr) => (arr || []).map(i => ({
   const allProcessedInsects = INSECT_COLLECTION_KEYS.flatMap(
     (key) => processedCollections[key],
   );
-  const { hostPlantsMap: fullHostPlants, plantDetails, aliasToCanonical } = buildHostPlantDataset(
+  const { hostPlantsMap: fullHostPlants, deadLeafPlants, plantDetails, aliasToCanonical } = buildHostPlantDataset(
     allProcessedInsects,
     ylistLite,
     plantProfiles,
@@ -492,6 +498,7 @@ const slim = (arr) => (arr || []).map(i => ({
   console.log('[data-lite] wrote plant profile buckets', `buckets=${profileBucketCount} profiles=${profileEntries.length}`);
   write('plant-details-lite.json', plantDetailsLite);
   write('flower-visit-plants.json', flowerVisitPlants);
+  write('dead-leaf-plants.json', deadLeafPlants);
   const summaryCounts = {
     ...Object.fromEntries(
       INSECT_COLLECTION_KEYS.map((key) => [key, processedCollections[key].length]),
@@ -500,6 +507,7 @@ const slim = (arr) => (arr || []).map(i => ({
     hostPlants: countInsectLinkedPlants(mergePlantEntries({
       hostPlants: fullHostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
       plantDetails,
     })),
   };
@@ -513,6 +521,7 @@ const slim = (arr) => (arr || []).map(i => ({
       hostPlants: fullHostPlants,
       plantDetails,
       flowerVisitPlants,
+      deadLeafPlants,
       aliasToCanonical,
       summaryCounts,
     }))
@@ -531,6 +540,7 @@ const slim = (arr) => (arr || []).map(i => ({
     hostPlants: fullHostPlants,
     plantDetails,
     flowerVisitPlants,
+    deadLeafPlants,
     summaryCounts,
   };
   write('index.json', out);
@@ -540,6 +550,7 @@ const slim = (arr) => (arr || []).map(i => ({
     ...processedCollections,
     hostPlants: fullHostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails,
     aliasToCanonical,
   };

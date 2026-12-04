@@ -19,7 +19,7 @@ const AUDIT_PATH = process.env.OK23_AUDIT_PATH
 const PDF_ROOT = process.env.OK23_PDF_ROOT ? path.resolve(process.env.OK23_PDF_ROOT) : '';
 const CHECK_ONLY = process.argv.includes('--check');
 const COLLECTIONS = ['normalized_data', 'public'];
-const REVIEWED_ON = '2026-07-11';
+const REVIEW_DATES = new Set(['2026-07-11', '2026-12-04']);
 
 const EXPECTED_PDF_HASHES = new Map(Object.entries({
   'ga-tsushin/jhj106.pdf': '2af63f3ba94bba9c588ea29f40cae2e6026148cc4a516767ec168439048670ad',
@@ -110,7 +110,7 @@ function readAudit() {
     if (!/^\d+(;\d+)*$/.test(clean(raw.pdf_page)) || !/^\d+(;\d+)*$/.test(clean(raw.printed_page))) {
       throw new Error(`${auditId}: invalid PDF or printed page`);
     }
-    if (!clean(raw.evidence) || !clean(raw.decision) || clean(raw.reviewed_on) !== REVIEWED_ON || !clean(raw.review_note)) {
+    if (!clean(raw.evidence) || !clean(raw.decision) || !REVIEW_DATES.has(clean(raw.reviewed_on)) || !clean(raw.review_note)) {
       throw new Error(`${auditId}: incomplete review decision`);
     }
 
@@ -137,7 +137,7 @@ function readAudit() {
   });
 
   if (rows.length !== 37 || candidateIds.size !== 23) throw new Error('Audit must cover 37 decisions across all 23 candidates');
-  if (actions.add_host_relation !== 21 || actions.enrich_existing_relation !== 14 || actions.exclude_relation !== 2) {
+  if (actions.add_host_relation !== 20 || actions.enrich_existing_relation !== 14 || actions.exclude_relation !== 3) {
     throw new Error(`Unexpected action counts: ${JSON.stringify(actions)}`);
   }
   return rows;

@@ -201,6 +201,27 @@ test("1975 type records and 1981 Xylosandrus hosts keep their evidence scope", (
   );
 });
 
+test("published Japanese host names disambiguate Nobuchi's species records", () => {
+  const ylist = JSON.parse(fs.readFileSync("normalized_data/ylist-lite.json", "utf8"));
+  for (const [sourceId, name, original, accepted] of [
+    ["N75-ELON-03", "ヤマブドウ", "grape-vine", "Vitis coignetiae"],
+    ["N75-ALNI-01", "ヤマハンノキ", "Alnus hirsuta", "Alnus hirsuta var. sibirica"],
+    ["N81-GERM-62", "ナガバモミジイチゴ", "Rubus palmatus", "Rubus palmatus var. palmatus"],
+  ]) {
+    const source = sourceRecords.get(sourceId);
+    const published = importedHostplants.find((row) => row.record_id === `hostplant-SC-${sourceId}`);
+    assert.equal(source.plant_name, name);
+    assert.equal(source.plant_scientific_name_original, original);
+    assert.equal(source.plant_scientific_name_accepted, accepted);
+    assert.equal(published?.plant_name, name);
+    assert.equal(published.notes, source.notes);
+    assert.equal(ylist.plants[name].scientificName, accepted);
+  }
+  assert.equal(ylist.plants["モミジイチゴ"].scientificName, "Rubus palmatus var. coptophyllus");
+  assert.equal(ylist.plants["モミジイチゴ"].aliases.includes("ナガバモミジイチゴ"), false);
+  assert.equal(ylist.aliasToCanonical["ナガバモミジイチゴ"], undefined);
+});
+
 test("ambiguous taxonomy and source-flagged host errors stay excluded", () => {
   assert.equal(
     importedHostplants.some(

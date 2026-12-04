@@ -79,6 +79,7 @@ test('植物パーティションはhost mapを必須にし、補助JSON欠落�
       hostMap: { フジ: ['テストガ'] },
       plantDetails: {},
       flowerVisitPlants: {},
+      deadLeafPlants: {},
     },
   );
 });

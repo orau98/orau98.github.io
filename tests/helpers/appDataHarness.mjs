@@ -9,6 +9,7 @@ export const fixtureData = {
   ...Object.fromEntries(INSECT_COLLECTION_KEYS.map((key) => [key, [{ id: key, name: key }]])),
   hostPlants: { テスト植物: [...INSECT_COLLECTION_KEYS] },
   flowerVisitPlants: { 花: ['moths'] },
+  deadLeafPlants: { ピラカンサ類: ['moths'] },
   plantDetails: { テスト植物: { family: 'ブナ科' } },
 };
 const counts = { ...Object.fromEntries(INSECT_COLLECTION_KEYS.map((key) => [key, 1])), hostPlants: 1 };
@@ -19,6 +20,7 @@ const files = new Map([
   ['hostplants.json', fixtureData.hostPlants],
   ['plant-details-lite.json', fixtureData.plantDetails],
   ['flower-visit-plants.json', fixtureData.flowerVisitPlants],
+    ['dead-leaf-plants.json', fixtureData.deadLeafPlants],
   ...INSECT_COLLECTION_KEYS.flatMap((key) => [
     [key + '.json', fixtureData[key]],
     ['catalog/' + key + '.json', fixtureData[key].map((row) => ({ ...row, _detail: false }))],

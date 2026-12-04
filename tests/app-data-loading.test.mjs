@@ -10,6 +10,7 @@ test('actual App: insect → plant is equivalent to direct plant, with all seven
   assert.ok(app.requests.length >= before);
   const props = app.route('/plant/:plantName');
   assert.ok(props);
+  assert.equal(JSON.stringify(props.deadLeafPlants), JSON.stringify(fixtureData.deadLeafPlants));
   assert.equal(props.insectPartitionsReady, true);
   const direct = await createAppHarness('/plant/test/');
   const directProps = direct.route('/plant/:plantName');
@@ -27,7 +28,13 @@ test('actual App: former plant names use the corrected route in each language', 
     await app.navigate(plantRoute('ピラカンサ新'));
     assert.equal(app.redirect().to.pathname, plantRoute('ピラカンサ類'));
     assert.equal(app.redirect().replace, true);
+    for (const [oldName, currentName] of [['ヒカンオヨシ', 'ヒキオコシ'], ['クススギカズラ', 'クサスギカズラ'], ['パンダイクワガタ', prefix ? 'ミヤマクワガタ' : 'バンダイクワガタ']]) {
+      await app.navigate(plantRoute(oldName));
+      assert.equal(app.redirect().to.pathname, plantRoute(currentName));
+    }
     await app.navigate(plantRoute('ブドウ'));
+    assert.equal(app.redirect(), null);
+    await app.navigate(`${prefix}/plant/?q=${encodeURIComponent('ヒカンオヨシ')}`);
     assert.equal(app.redirect(), null);
   }
 });
@@ -93,6 +100,7 @@ test('actual App: combined fallback preserves flower-visit data', async () => {
   const app = await createAppHarness('/plant/test/', { failedFiles: ['manifest.json'] });
   const props = app.route('/plant/:plantName');
   assert.equal(JSON.stringify(props.flowerVisitPlants), JSON.stringify(fixtureData.flowerVisitPlants));
+  assert.equal(JSON.stringify(props.deadLeafPlants), JSON.stringify(fixtureData.deadLeafPlants));
   assert.equal(props.insectPartitionsReady, true);
   app.dispose();
 });

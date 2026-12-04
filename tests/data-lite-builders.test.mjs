@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { mergePlantEntries } from '../src/utils/plantListMerge.js';
 
 import {
@@ -9,6 +10,7 @@ import {
   isIndexablePlantProfile,
   isNonPlantResourceName,
   isSuspiciousPlantName,
+  isValidPlantName,
 } from '../scripts/lib/dataLiteBuilders.mjs';
 
 test('collectPlantPageNames includes audited profile-only plants for static pages', () => {
@@ -213,10 +215,24 @@ test('buildFlowerVisitPlantDataset canonicalizes aliases and sorts insect names'
 });
 
 test('plant indexes exclude non-plant larval resources', () => {
+  const antNest = normalizeHostRecord({
+    plant_name: 'ヤマアリ類の巣材の一部', life_stage: '幼虫', reference: 'ハムシハンドブック',
+  });
+  assert.equal(antNest.resourceType, 'substrate');
+  assert.equal(antNest.name, 'ヤマアリ類の巣材の一部');
+  assert.equal(isValidPlantName(antNest.name), false);
+  const foods = ['魚粉', '羽毛', '動物の毛皮', '毛織物', 'シリアル食品', '食用の豆類']
+    .map((name) => normalizeHostRecord({ plant_name: name, life_stage: '幼虫' }));
+  for (const food of foods) {
+    assert.equal(food.resourceType, 'substrate');
+    assert.equal(isValidPlantName(food.name), false);
+  }
   const insects = [
     {
       name: 'ガA',
       hostPlantsDetailed: [
+        antNest,
+        ...foods,
         { name: 'コナラ', family: 'ブナ科', lifeStage: '幼虫', plantPart: '葉', resourceType: 'plant' },
         { name: '枯れ葉', lifeStage: '幼虫', plantPart: '葉', resourceType: 'substrate' },
         { name: 'カワラタケ', family: 'サルノコシカケ科', lifeStage: '幼虫', plantPart: '葉' },
@@ -239,6 +255,20 @@ test('plant indexes exclude non-plant larval resources', () => {
   assert.deepEqual(flowerVisitPlants, {});
   assert.equal(isNonPlantResourceName('枯葉'), true);
   assert.equal(isNonPlantResourceName('カワラタケ'), true);
+});
+
+test('特定できた植物の枯れ葉は食草と独立した植物逆引きへ残す', () => {
+  const part = (plant_name, plant_part) => normalizeHostRecord({ plant_name, plant_part, life_stage: '幼虫' });
+  const { hostPlantsMap, deadLeafPlants, plantDetails } = buildHostPlantDataset([
+    { name: 'ルリカミキリ', hostPlantsDetailed: [part('ピラカンサ類', '枝')] },
+    { name: 'ヒロバミツボシキバガ', hostPlantsDetailed: [
+      part('ピラカンサ類', '枯れ葉'), part('アダン', '落ち葉'),
+      ...['不明', '広葉樹', '枯れ葉', '枯葉', '落葉', '巣材'].map(name => part(name, '枯れ葉')),
+    ] },
+  ]);
+  assert.deepEqual(hostPlantsMap, { ピラカンサ類: ['ルリカミキリ'] });
+  assert.deepEqual(deadLeafPlants, { ピラカンサ類: ['ヒロバミツボシキバガ'], アダン: ['ヒロバミツボシキバガ'] });
+  assert.deepEqual(Object.keys(plantDetails).sort(), ['アダン', 'ピラカンサ類']);
 });
 
 test('buildHostPlantDataset adds plant profiles even without linked insects', () => {

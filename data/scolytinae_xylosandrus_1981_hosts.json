@@ -512,10 +512,10 @@
           "plant_scientific_name_original": "Rubus crataegifolius"
         },
         {
-          "plant_name": "モミジイチゴ",
-          "plant_scientific_name_accepted": "Rubus palmatus",
+          "plant_name": "ナガバモミジイチゴ",
+          "plant_scientific_name_accepted": "Rubus palmatus var. palmatus",
           "plant_family": "バラ科",
-          "notes": "YListではRubus palmatusを広義として掲載",
+          "notes": "和文摘要（37頁）の寄主名はナガバモミジイチゴ",
           "plant_scientific_name_original": "Rubus palmatus"
         },
         {

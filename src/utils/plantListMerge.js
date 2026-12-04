@@ -59,6 +59,7 @@ export const buildPlantCanonicalMaps = (plantDetails = {}) => {
 export const mergePlantEntries = ({
   hostPlants = {},
   flowerVisitPlants = {},
+  deadLeafPlants = {},
   plantDetails = {},
   maps = null,
 } = {}) => {
@@ -86,6 +87,7 @@ export const mergePlantEntries = ({
 
   Object.entries(hostPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
   Object.entries(flowerVisitPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
+  Object.entries(deadLeafPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
   Object.entries(plantDetails || {}).forEach(([plant, detail]) => {
     if (detail?.profile) addEntry(plant, []);
   });

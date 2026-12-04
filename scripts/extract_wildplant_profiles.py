@@ -22,6 +22,8 @@ if TYPE_CHECKING:
 
 
 ROOT = Path(__file__).resolve().parent.parent
+REVIEWED_HEADINGS_PATH = ROOT / "reports" / "host-name-audit-2026-12-04" / "decisions.json"
+NAME_AUDIT_PATH = ROOT / "data" / "source_audits" / "japanese-wild-plants-name-integrity-2026-07-12.csv"
 DEFAULT_OUTPUT = ROOT / "work" / "wildplant_profile_candidates.csv"
 DEFAULT_REPORT = ROOT / "work" / "wildplant_profile_extraction_report.json"
 DEFAULT_CACHE_ROOT = Path.home() / "Codex_offload" / "wildplant_ocr_cache"
@@ -346,6 +348,77 @@ def iter_events(text: str):
         yield (match.start(), "entry", match)
 
 
+def cited_pages(reference):
+    # Some reviews give both printed pages of a spread.
+    pages = []
+    for part in re.split(r"[;,、]", str(reference)):
+        bounds = re.fullmatch(r"\s*(\d+)(?:\s*[–—〜～-]\s*(\d+))?\s*", part)
+        if bounds:
+            first = int(bounds[1])
+            last = int(bounds[2]) if bounds[2] else first
+            pages.extend(range(first, last + 1))
+    return pages
+
+
+def reviewed_species_headings(source_label):
+    headings = {}
+    for row in json.loads(REVIEWED_HEADINGS_PATH.read_text(encoding="utf-8")):
+        if row["file"] != "plant_profiles.csv" or row["source"] != source_label or not row["after"]:
+            continue
+        before, after = row["before"], row["after"]
+        names = {before["plant_name"], after.get("plant_name", before["plant_name"])}
+        scientific_names = {before["scientific_name"], after.get("scientific_name", before["scientific_name"])}
+        for name in names:
+            for scientific in scientific_names:
+                key = (str(row["pdf_page"]), name, scientific)
+                if key in headings and headings[key]["id"] != row["id"]:
+                    raise ValueError(f"Multiple reviewed species match the same heading: {key}")
+                headings[key] = row
+        raw_heading = ENTRY_RE.match(row.get("ocr_heading", ""))
+        if raw_heading:
+            raw_name = clean_plant_name(raw_heading["name"])
+            raw_scientific = clean_scientific_name(raw_heading["sci"])
+            headings[str(row["pdf_page"]), raw_name, raw_scientific] = row
+
+    # A previously repaired Japanese or Latin spelling may be the input to a subsequent correction.
+    # Follow this chain only when both reviews point to the same species and printed page.
+    with NAME_AUDIT_PATH.open(encoding="utf-8", newline="") as f:
+        for prior in csv.DictReader(f):
+            if prior["source"] != source_label or not (prior["corrected_plant_name"] or prior["corrected_scientific_name"]):
+                continue
+            page = prior["pdf_page"]
+            name = prior["corrected_plant_name"] or prior["plant_name"]
+            scientific = prior["corrected_scientific_name"] or prior["scientific_name"]
+            review = headings.get((page, name, scientific))
+            if not review or set(cited_pages(review["page"])).isdisjoint(cited_pages(prior["printed_page"])):
+                continue
+            corrected = {"plant_name": name, "scientific_name": scientific, **review["after"]}
+            headings[page, prior["plant_name"], prior["scientific_name"]] = {**review, "after": corrected}
+    return headings
+
+
+def apply_reviewed_species_heading(profile, review, state):
+    before, after = review["before"], review["after"]
+    scientific = after.get("scientific_name", profile["scientific_name"])
+    genus = scientific.split()[0]
+    replacements = {
+        "plant_name": after.get("plant_name", profile["plant_name"]),
+        "scientific_name": scientific,
+        "genus_scientific": genus,
+        "genus_jp": state.genus_jp if state.genus_scientific == genus else "",
+    }
+    # Rows can start halfway through a genus. Fill missing context from the exact
+    # species heading, or replace the previously observed erroneous context.
+    if "genus_jp" in after and replacements["genus_jp"] in ("", before["genus_jp"], after["genus_jp"]):
+        replacements["genus_jp"] = after["genus_jp"]
+    family_fields = [field for field in ("family", "family_latin") if field in after]
+    if all(profile[field] in ("", before[field], after[field]) for field in family_fields):
+        replacements.update({field: after[field] for field in family_fields})
+    if any(profile[field] != value for field, value in replacements.items()):
+        profile.update(replacements)
+        profile["extraction_method"] += "（種見出しは原本照合済み）"
+
+
 def parse_profiles(
     page_texts: list[tuple[int, int | None, str, bool]],
     source_label: str,
@@ -353,8 +426,18 @@ def parse_profiles(
 ) -> list[dict]:
     state = ParseState()
     profiles: list[dict] = []
+    reviewed_headings = reviewed_species_headings(source_label)
+    previous_page = None
+    previous_printed_page = None
 
     for page_number, printed_page, raw_text, _from_cache in page_texts:
+        if previous_page is not None and (
+            page_number not in (previous_page, previous_page + 1) or
+            (previous_printed_page is not None and printed_page is not None and printed_page != previous_printed_page + 1)
+        ):
+            state = ParseState()
+        previous_page = page_number
+        previous_printed_page = printed_page
         if not raw_text.strip():
             continue
         text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
@@ -402,6 +485,9 @@ def parse_profiles(
                     else "macOS Vision OCR + rule parser"
                 ),
             }
+            reviewed = reviewed_headings.get((str(page_number), plant_name, scientific_name))
+            if reviewed and (printed_page is None or printed_page in cited_pages(reviewed["page"])):
+                apply_reviewed_species_heading(profile, reviewed, state)
             profiles.append(profile)
     return profiles
 

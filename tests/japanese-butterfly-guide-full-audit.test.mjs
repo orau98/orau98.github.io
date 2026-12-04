@@ -132,6 +132,12 @@ test('the original-image ledger seals all 274 source accounts and approved mutat
   )));
 });
 
+test('the current checkout retains the later printed-page and oviposition records', () => {
+  const result = runApply(ROOT, '--check');
+  assert.equal(result.status, 0, result.stderr || result.stdout);
+  assert.equal(JSON.parse(result.stdout).changed, 0);
+});
+
 test('112 exact actions apply across three tables and become byte-idempotent', () => {
   const dataRoot = makePendingFixture();
   try {
@@ -158,10 +164,12 @@ test('112 exact actions apply across three tables and become byte-idempotent', (
     assert.equal(notes.get('note-1005175').content, '1月～11月');
     assert.equal(notes.get('note-000248').page, '78');
     assert.equal(notes.has('note-1005003'), false);
-    assert.equal(
-      noteRows.filter((row) => row.reference === SOURCE).length,
-      249,
-    );
+    const oviposition = notes.get('note-host-audit-20261204-butterfly-oviposition');
+    assert.equal(oviposition.insect_id, 'species-20302');
+    assert.equal(oviposition.reference, SOURCE);
+    assert.equal(oviposition.page, '183');
+    assert.equal(oviposition.content, 'ヒメトラノオに産卵した記録がある。');
+    assert.equal(noteRows.filter((row) => row.reference === SOURCE).length, 250);
     const currentHosts = readRows(path.join(ROOT, 'normalized_data/hostplants.csv')).rows;
     assert.equal(
       hostRows.filter((row) => row.reference === SOURCE).length,
@@ -185,9 +193,14 @@ test('112 exact actions apply across three tables and become byte-idempotent', (
   }
 });
 
-test('check mode validates the prospective result without writing pending data', () => {
+test('check mode also validates a historical fixture before the later oviposition note', () => {
   const dataRoot = makePendingFixture();
   try {
+    const filePath = path.join(dataRoot, 'normalized_data/general_notes.csv');
+    const { parsed, rows } = readRows(filePath);
+    writeRows(filePath, parsed.header, rows.filter(
+      (row) => row.record_id !== 'note-host-audit-20261204-butterfly-oviposition',
+    ), Boolean(parsed.bom));
     const before = dataHashes(dataRoot);
     const result = runApply(dataRoot, '--check');
     assert.equal(result.status, 0, result.stderr || result.stdout);
