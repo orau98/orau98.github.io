@@ -6,6 +6,7 @@ import { stripPrerenderedAds } from '../src/utils/prerenderedSnapshot.js';
 import { RETAINED_INSECT_JPEGS as RETAINED_INSECT_JPEG_LIST } from './lib/imageAssetConstants.mjs';
 import { ROUTE_PRELOAD_ATTRIBUTE, stripHomeOnlyPreloads } from './lib/earlyRouteResources.mjs';
 import { mergePlantEntries } from '../src/utils/plantListMerge.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantMetaPaths } from '../src/utils/siteTaxonomy.js';
 import { loadProfileRenderer } from './lib/loadProfileRenderer.mjs';
 import { createProfileRenderData } from './lib/profileRenderData.mjs';
 import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
@@ -1118,7 +1119,7 @@ const collectExistingPlantRouteIndexes = (baseDir, locale, legacyRouteMap = {}) 
         searchAlias,
       };
     })
-    .filter(({ plantName, indexPath, searchAlias }) => !searchAlias && isSafeRouteSegment(plantName) && fs.existsSync(indexPath));
+    .filter(({ plantName, indexPath, searchAlias }) => !searchAlias && !FORMER_PLANT_ROUTES.has(plantName) && isSafeRouteSegment(plantName) && fs.existsSync(indexPath));
 };
 
 const ensurePlantProfileRouteShells = () => {
@@ -1218,6 +1219,25 @@ const ensurePlantProfileRouteShells = () => {
         }
         fs.writeFileSync(path.join(targetDir, 'index.html'), shellHtml, 'utf8');
         recordPlantSeoRoute(locale, plantName, shellHtml);
+      }
+      // Previously published URLs remain entrances; they must never become separate plant records.
+      for (const [previousName, { currentName }] of FORMER_PLANT_ROUTES) {
+        if (Object.hasOwn(searchablePlants, previousName)) {
+          throw new Error(`Invalid retired plant route: ${previousName} -> ${currentName}`);
+        }
+        if (!plantSeoRoutes[locale][currentName]) continue;
+        const sourcePath = buildPlantPath(previousName, locale);
+        const targetPath = buildPlantPath(currentName, locale);
+        const cleanHtml = readTextIfExists(path.join(baseDir, currentName, 'index.html'));
+        const shell = buildLegacyMetaCompatibilityShell({ cleanHtml, sourceHtml: '', sourcePath, targetPath });
+        const previousFiles = [
+          path.join(baseDir, previousName, 'index.html'),
+          ...getFormerPlantMetaPaths(previousName, locale).map((file) => path.join('dist', file)),
+        ];
+        for (const file of previousFiles) {
+          fs.mkdirSync(path.dirname(file), { recursive: true });
+          fs.writeFileSync(file, shell, 'utf8');
+        }
       }
     }
     const seoMapPath = path.join('dist', 'assets', 'data-lite', 'plant-seo-routes.json');

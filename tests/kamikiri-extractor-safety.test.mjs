@@ -27,6 +27,22 @@ test('カミキリ寄主索引は監査済み完全一致だけを採用し、�
     assert.equal(report.safety.derived_base_candidates_require_index_and_taxon_account_review, true);
     assert.equal(report.safety.new_candidates_require_source_review_before_csv_application, true);
     assert.equal(report.summary.reviewed_derived_alias_overrides, 1);
+    for (const [page, ocrName, plant, insectId] of [
+      [732, 'ビク', 'ビワ', 'species-22647'],
+      [735, 'ピラカンサ新', 'ピラカンサ類', 'species-22647'],
+      [753, 'ブドウ', 'ブドウ類', 'species-22650'],
+      [759, 'キツタ類', 'キヅタ類', 'species-22594'],
+    ]) {
+      const result = rows.find((row) => row.plant_name === plant && row.insect_id === insectId);
+      assert.equal(result?.plant_heading_correction?.printed_page, page);
+      assert.equal(result.plant_heading_correction.ocr_heading.split(' ')[0], ocrName);
+      assert.equal(result.plant_heading_correction.printed_heading.split(' ')[0], plant);
+    }
+    for (const name of ['カザンデマリ', 'ブドウ']) {
+      const separateHost = rows.find((row) => row.plant_name === name && row.insect_id === 'species-22647');
+      assert.ok(separateHost, `${name} is a distinct heading`);
+      assert.equal(separateHost.plant_heading_correction, undefined);
+    }
     const exactOkinawa = rows.find((row) =>
       row.insect_id === 'species-22628' && row.plant_name === 'アコウ'
     );

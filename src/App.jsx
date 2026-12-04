@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useSyncExternalStore } from 'react';
-import { Routes, Route, matchPath, useLocation, useNavigationType } from 'react-router-dom';
+import { Navigate, Routes, Route, matchPath, useLocation, useNavigationType } from 'react-router-dom';
 import logger from './utils/logger';
 import lazyWithRetry from './utils/lazyWithRetry';
 import ChunkErrorBoundary from './components/ChunkErrorBoundary';
@@ -42,7 +42,9 @@ import {
   scrollElementWithOffset,
 } from './utils/sectionNavigation';
 import {
+  buildPlantPath,
   EXPLORER_ROUTE_CONFIGS,
+  FORMER_PLANT_ROUTES,
   INSECT_COLLECTION_KEYS,
   INSECT_DETAIL_ROUTE_PATTERNS,
   isExplorerRoutePath,
@@ -564,18 +566,13 @@ function App({ onProfileHydrated } = {}) {
 
   // 植物ページ: 画面用の植物データが届いたら、全データを待たずに解説本文の取得を始める
   // （ページを描く時点で揃っていれば、解説が後から差し込まれて表示がずれない）
+  const plantRoute = matchPath('/plant/:plantName', stripLocalePrefix(location.pathname));
+  const requestedPlantName = decodeRouteParam(plantRoute?.params?.plantName).trim();
+  const correctedPlantName = FORMER_PLANT_ROUTES.get(requestedPlantName)?.currentName;
+  const plantProfileName = correctedPlantName || requestedPlantName;
   useEffect(() => {
-    const match = matchPath({ path: '/plant/:plantName', end: false }, location.pathname) ||
-      matchPath({ path: '/en/plant/:plantName', end: false }, location.pathname);
-    if (!match?.params?.plantName) return;
-    let name = '';
-    try {
-      name = decodeRouteParam(match.params.plantName).trim();
-    } catch {
-      return;
-    }
-    prefetchPlantProfile(name, plantDetails?.[name]?.profile);
-  }, [location.pathname, plantDetails]);
+    if (plantProfileName) prefetchPlantProfile(plantProfileName, plantDetails?.[plantProfileName]?.profile);
+  }, [plantProfileName, plantDetails]);
 
   const visibleLoadError = loadError || getRouteDataError(partitionState, location.pathname);
   // 「データの読み込みに失敗しました」が表示され続けたら、件数をアクセス解析へ送る。
@@ -753,6 +750,14 @@ function App({ onProfileHydrated } = {}) {
   useEffect(() => {
     if (!getPrerenderedSnapshotFor(location.pathname)) releasePrerenderedSnapshot();
   }, [location.pathname]);
+
+  if (correctedPlantName) {
+    return <Navigate replace state={location.state} to={{
+      pathname: buildPlantPath(correctedPlantName, locale),
+      search: location.search,
+      hash: location.hash,
+    }} />;
+  }
 
   if (shouldForceDocumentNavigation) {
     return (

@@ -39,10 +39,11 @@ test('一覧の別名は既存のindexableな正規ページへ入り、薄い�
   write(fixture, 'dist/index.html', indexHtml);
   writePlantRenderFixture(fixture);
   writeJson(fixture, 'dist/assets/data-lite/hostplants.json', {
-    統合名: ['蛾A', '蛾B'], 記録1種: ['蛾A'],
+    統合名: ['蛾A', '蛾B'], 記録1種: ['蛾A'], ピラカンサ類: ['蛾A'],
   });
   writeJson(fixture, 'dist/assets/data-lite/plant-details.json', {
     統合名: { name: '統合名', aliases: ['元表記', '統合名'] },
+    ピラカンサ類: { name: 'ピラカンサ類', family: 'バラ科' },
     短いプロフィール: { name: '短いプロフィール', profile: { habit: '多年草' } },
   });
   for (const locale of ['', 'en/']) {
@@ -88,6 +89,17 @@ test('一覧の別名は既存のindexableな正規ページへ入り、薄い�
   }
   const second = run();
   assert.equal(second.status, 0, second.stdout + second.stderr);
+  for (const locale of ['', 'en/']) {
+    const target = `/${locale}plant/${encodeURIComponent('ピラカンサ類')}/`;
+    const oldEntries = ['plant/ピラカンサ新/index.html', 'meta/plant/ピラカンサ新.html'];
+    if (!locale) oldEntries.push('meta/plant/ピラカンサ新(バラ科).html');
+    for (const old of oldEntries) {
+      const html = read(fixture, `dist/${locale}${old}`);
+      assert.ok(html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`));
+      assert.match(html, /window\.location\.search \+ window\.location\.hash/);
+      assert.ok(html.includes(`rel="canonical" href="https://orau98.github.io${target}"`));
+    }
+  }
   const normalizeMarkup = (html) => html.replace(/>\s+</g, '><').trim();
   assert.equal(normalizeMarkup(read(fixture, 'dist/plant/統合名/index.html')), normalizeMarkup(aliasBefore));
 });

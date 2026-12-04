@@ -1,5 +1,5 @@
 import fs from 'fs';
-import { META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
@@ -676,6 +676,22 @@ const sourceLegacyFiles = [
   ...collectHtmlFiles(path.join(PUBLIC_DIR, 'en', 'meta')),
 ].filter((filePath) => !filePath.endsWith('support-test.html'));
 const sourceLegacyPaths = new Set(sourceLegacyFiles.map((filePath) => path.relative(PUBLIC_DIR, filePath)));
+// Previously published plant spellings survive in dist solely as entrances to the corrected page.
+for (const locale of ['ja', 'en']) {
+  for (const [previousName, { currentName }] of FORMER_PLANT_ROUTES) {
+    const target = buildPlantPath(currentName, locale);
+    for (const file of getFormerPlantMetaPaths(previousName, locale)) {
+      ensure(!sourceLegacyPaths.has(file), `Retired plant name generated as a public entry: ${file}`);
+      sourceLegacyPaths.add(file);
+      const fullPath = path.join(DIST_DIR, file);
+      if (!fs.existsSync(fullPath)) continue; // Inventory check below reports missing paths.
+      const html = readFile(fullPath);
+      ensure(getLinkHref(html, 'canonical') === SITE_ORIGIN + target
+        && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+      `Retired plant URL must open its corrected entry: ${file} -> ${target}`);
+    }
+  }
+}
 const distLegacyPaths = new Set(allLegacyMetaFiles.map((filePath) => path.relative(DIST_DIR, filePath)));
 ensure(
   sourceLegacyPaths.size === distLegacyPaths.size,

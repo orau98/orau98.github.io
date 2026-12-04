@@ -2,6 +2,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import * as esbuild from 'esbuild';
+import { matchPath } from 'react-router-dom';
 import { INSECT_COLLECTION_KEYS } from '../../src/utils/siteTaxonomy.js';
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const fixtureData = {
@@ -40,6 +41,7 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
   const noop = () => {};
   const state = {
     location,
+    matchPath,
     cache,
     React: {
       createElement: (type, props, ...children) => ({ type, props: props || {}, children }),
@@ -89,7 +91,7 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
   };
   const exact = {
     react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef,useSyncExternalStore}=R;',
-    'react-router-dom': 'export const Routes="Routes", Route="Route"; export const matchPath=(pattern,pathname)=>{const p=typeof pattern==="string"?pattern:pattern.path;if(p==="*")return{pathname};const re=new RegExp("^"+p.replace(/\\/+$/,"").replace(/:[^/]+/g,"[^/]+")+"/?$");return re.test(pathname)?{pathname}:null;}; export const useLocation=()=>globalThis.PROBE.location; export const useNavigationType=()=>"POP";',
+    'react-router-dom': 'export const Routes="Routes", Route="Route", Navigate="Navigate"; export const matchPath=globalThis.PROBE.matchPath; export const useLocation=()=>globalThis.PROBE.location; export const useNavigationType=()=>"POP";',
     './utils/logger': 'export default {debug(){},warn(){},error(){}};',
     './utils/lazyWithRetry': 'export default function lazy(){return "LazyComponent"}',
     './services/datasetCache': 'export const loadDatasetFromCache=async()=>globalThis.PROBE.cache; export const saveDatasetToCache=async()=>{};',
@@ -142,6 +144,7 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
   await settle();
   return {
     requests, failed, route, settle,
+    redirect: () => tree?.type === 'Navigate' ? tree.props : null,
     hasAlert: () => nodes(tree).some((node) => node.props.role === 'alert'),
     async retry() {
       const button = nodes(tree).find((node) => node.type === 'button' && node.children.includes('再読み込み'));

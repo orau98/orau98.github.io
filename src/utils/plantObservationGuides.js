@@ -3,6 +3,22 @@ import { normalizePlantKey } from './plantNameUtils.js';
 // Examples name a specific insect, plant part and, where the source states it,
 // life stage. The records themselves stay in the source data.
 const OBSERVATION_GUIDES = new Map([
+  ['ピラカンサ類', {
+    title: 'ピラカンサ類を利用する昆虫｜ルリカミキリとヒロバミツボシキバガ｜昆虫植物図鑑',
+    description: 'ピラカンサはバラ科トキワサンザシ属の総称です。ルリカミキリの寄主記録と、枯れ葉でヒロバミツボシキバガの幼虫を飼育した記録があります。',
+    sections: [
+      {
+        label: '寄主植物',
+        text: '『日本産カミキリムシ』735頁には、トキワサンザシ属の総称「ピラカンサ類」として記録されています。植物の種名と利用部位の記載はありません。',
+        examples: [{ id: 'species-22647', part: '', stage: '幼虫' }],
+      },
+      {
+        label: '枯れ葉での飼育',
+        text: '『日本産蛾類標準図鑑』第3巻252頁には、ピラカンサの枯れ葉で幼虫を飼育した記録があります。',
+        examples: [{ id: 'species-1150', part: '枯れ葉', stage: '幼虫' }],
+      },
+    ],
+  }],
   ['コナラ', {
     title: 'コナラにつく虫｜葉・ドングリを利用する昆虫｜昆虫植物図鑑',
     description: 'コナラの葉で記録された蛾の幼虫とハムシの成虫、ドングリを利用するハマキガの幼虫を、写真や出典のある図鑑ページから調べられます。',

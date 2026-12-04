@@ -45,6 +45,14 @@ function normalize(s) {
   return s.normalize('NFKC').replace(/[\s\u3000]/g, '').trim();
 }
 
+// 原紙で確認した植物見出し。別のページや別資料の同じ和名には適用しない。
+const REVIEWED_PLANT_HEADINGS = new Map([
+  ['200:ビク Eriobotraiaponica', { page: 732, heading: 'ビワ Eriobotrya japonica' }],
+  ['201:ピラカンサ新 Pyracantha spp. 植栽', { page: 735, heading: 'ピラカンサ類 Pyracantha spp. 植栽' }],
+  ['210:ブドウ Vitaceae spp.', { page: 753, heading: 'ブドウ類 Vitaceae spp.' }],
+  ['213:キツタ類 Hedera spp.', { page: 759, heading: 'キヅタ類 Hedera spp.' }],
+]);
+
 const PLANT_NAME_CORRECTIONS = new Map([
   ['ホソバムクイスビワ', 'ホソバムクイヌビワ'],
   ['ハチジョウグウ', 'ハチジョウグワ'],
@@ -227,6 +235,7 @@ function isPlantHeadingLine(line) {
 
 // OCRにはページ単位の空白しかないため、科名行・植物名行を境界にする。
 const segments = [];
+const headingCorrectionsByLine = new Map();
 let block = [];
 let currentPdfPage = null;
 for (let index = 0; index < startIndex; index += 1) {
@@ -245,12 +254,21 @@ const pushBlock = () => {
 };
 
 for (const { text: rawLine, lineNumber } of rawLines) {
-  const line = rawLine.trim();
-  const pageMatch = line.match(/^---\s*ページ\s+(\d+)\s*---$/);
+  const ocrLine = rawLine.trim();
+  const pageMatch = ocrLine.match(/^---\s*ページ\s+(\d+)\s*---$/);
   if (pageMatch) {
     pushBlock();
     currentPdfPage = Number.parseInt(pageMatch[1], 10);
     continue;
+  }
+  const correction = REVIEWED_PLANT_HEADINGS.get(`${currentPdfPage}:${ocrLine}`);
+  const line = correction?.heading ?? ocrLine;
+  if (correction) {
+    headingCorrectionsByLine.set(lineNumber, {
+      ocr_heading: ocrLine,
+      printed_heading: correction.heading,
+      printed_page: correction.page,
+    });
   }
   if (SKIP_RE.test(line) || line.startsWith('--- ページ')) continue;
 
@@ -583,6 +601,7 @@ for (const {
   manual = false,
 } of records) {
   const plantNorm = normalize(plant);
+  const headingCorrection = headingCorrectionsByLine.get(sourceOcrLine);
   for (const rawName of kamikiriNames) {
     const { iid, jname, score, method, possibleIds = [] } = findInsectId(rawName);
 
@@ -604,6 +623,7 @@ for (const {
           ? [sourcePdfPage * 2 + 332, sourcePdfPage * 2 + 333]
           : [],
         source_ocr_line: sourceOcrLine,
+        ...(headingCorrection && { plant_heading_correction: headingCorrection }),
         manual_correction: manual,
         audit_id: null,
         audit_decision: null,
@@ -643,6 +663,7 @@ for (const {
         ? [sourcePdfPage * 2 + 332, sourcePdfPage * 2 + 333]
         : [],
       source_ocr_line: sourceOcrLine,
+      ...(headingCorrection && { plant_heading_correction: headingCorrection }),
       manual_correction: manual,
       audit_id: hostIndexAudit?.audit_id || null,
       audit_decision: hostIndexAudit?.decision || null,
