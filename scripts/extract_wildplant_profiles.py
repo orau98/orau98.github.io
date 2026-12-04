@@ -15,11 +15,10 @@ import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
+from typing import TYPE_CHECKING
 
-import fitz  # PyMuPDF
-from Foundation import NSData
-from Quartz import CGImageSourceCreateImageAtIndex, CGImageSourceCreateWithData
-import Vision
+if TYPE_CHECKING:
+    import fitz
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,7 +48,7 @@ FIELDNAMES = [
 ]
 
 FAMILY_RE = re.compile(r"([一-龯ぁ-んァ-ヶー]+科)\s*([A-Z][A-Z]+ACEAE)\b")
-GENUS_RE = re.compile(r"[【\[]?\s*\d+\s*[】\]]\s*([一-龯ぁ-んァ-ヶー]+属)\s+([A-Z][A-Za-z-]+)")
+GENUS_RE = re.compile(r"[【［\[（(]?\s*\d+\s*[】］\]）)]\s*([一-龯ぁ-んァ-ヶー]+属)\s*([A-Z][A-Za-z-]+)")
 ENTRY_RE = re.compile(
     r"(?P<num>[0-9０-９]{1,3})[.．]\s*"
     r"(?P<name>[一-龯ぁ-んァ-ヶー]+(?:[ \u3000]+[一-龯ぁ-んァ-ヶー]+)?)"
@@ -65,7 +64,7 @@ HEIGHT_RE = re.compile(
     r"(?:全体の高さ|高さ|樹高)(?:は|が)?(?:約)?\s*"
     r"([0-9０-９]+(?:[.．][0-9０-９]+)?(?:[ー－〜～\-][0-9０-９]+(?:[.．][0-9０-９]+)?)?\s*(?:m|cm|mm))"
 )
-FLOWER_RE = re.compile(r"花期は([^。．]{1,40})")
+FLOWER_RE = re.compile(r"花期は([^。．]+)(?:[。．]|$)")
 
 PLANT_NAME_CORRECTIONS = {
     "アプラチャン": "アブラチャン",
@@ -116,6 +115,10 @@ def cache_dir_for(pdf_path: Path, cache_root: Path) -> Path:
 
 
 def ocr_image_data(image_bytes: bytes) -> str:
+    from Foundation import NSData
+    from Quartz import CGImageSourceCreateImageAtIndex, CGImageSourceCreateWithData
+    import Vision
+
     ns_data = NSData.dataWithBytes_length_(image_bytes, len(image_bytes))
     image_source = CGImageSourceCreateWithData(ns_data, None)
     if not image_source:
@@ -149,6 +152,8 @@ def ocr_page(doc: fitz.Document, page_number: int, dpi: int) -> str:
 
 
 def ocr_half_page(doc: fitz.Document, page_number: int, side: str, dpi: int) -> str:
+    import fitz
+
     page = doc[page_number - 1]
     rect = page.rect
     midpoint = rect.x0 + rect.width / 2
@@ -170,6 +175,8 @@ def load_or_ocr_pages(
     split_spreads: bool = False,
     printed_pages: set[int] | None = None,
 ) -> list[tuple[int, int | None, str, bool]]:
+    import fitz
+
     cache_dir.mkdir(parents=True, exist_ok=True)
     doc = fitz.open(str(pdf_path))
     results: list[tuple[int, int | None, str, bool]] = []
@@ -298,12 +305,26 @@ def extract_height(text: str) -> str:
 
 
 def extract_flower_period(text: str) -> str:
-    match = FLOWER_RE.search(clean_text(text))
+    # A comma often introduces an exception, a second flowering season, or a
+    # regional difference. Keep the complete short statement for review.
+    match = FLOWER_RE.search(text)
     if not match:
         return ""
     value = clean_text(match.group(1))
-    value = re.split(r"[、，;；]", value)[0].strip()
-    return value[:40].strip()
+    if len(value) > 100 or re.search(r"科|属|図版|PL\.|Sect\.|[…•]", value, re.I):
+        return ""
+    if not re.search(r"月|春|夏|秋|冬|周年|年中", value):
+        return ""
+    if re.search(r"(?:が|けれども|から|では|で|あり|[、，,;；ー～〜-])$", match.group(1).strip()):
+        return ""
+    # A scan can end halfway through a sentence at the page boundary.
+    # At such a boundary only retain self-contained calendar expressions.
+    if match.end(1) == match.end() and not re.fullmatch(
+        r"(?:\d{1,2}月?\s*[一ー～〜－-]\s*)?\d{1,2}\s*月(?:上旬|中旬|下旬|頃|ごろ)?"
+        r"|早春|春|夏|秋|冬|周年|一年中|1年中", value
+    ):
+        return ""
+    return value
 
 
 def is_valid_plant_name(name: str) -> bool:
@@ -356,14 +377,15 @@ def parse_profiles(
             next_start = events[idx + 1][0] if idx + 1 < len(events) else len(text)
             segment = text[match.start():next_start]
             scientific_name = clean_scientific_name(match.group("sci"))
+            species_genus = scientific_name.split()[0]
             profile = {
                 "profile_id": "",
                 "plant_name": plant_name,
                 "scientific_name": scientific_name,
                 "family": state.family,
                 "family_latin": state.family_latin,
-                "genus_jp": state.genus_jp,
-                "genus_scientific": clean_genus_name(state.genus_scientific or scientific_name.split(" ")[0]),
+                "genus_jp": state.genus_jp if state.genus_scientific == species_genus else "",
+                "genus_scientific": species_genus,
                 "habit": extract_habit(segment),
                 "height": extract_height(segment),
                 "flower_period": extract_flower_period(segment),
@@ -524,6 +546,8 @@ def main() -> int:
             file=sys.stderr,
         )
         return 2
+
+    import fitz
 
     doc = fitz.open(str(pdf_path))
     page_count = doc.page_count

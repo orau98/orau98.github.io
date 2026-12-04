@@ -370,7 +370,7 @@ test('the original-PDF ledgers seal the omission, identification, and integrity 
     assert.ok(source, row.audit_id);
     assert.equal(row.source_pdf_file, source.pdf_file, row.audit_id);
     assert.equal(row.source_pdf_sha256, source.source_pdf_sha256, row.audit_id);
-    assert.equal(row.reviewed_on, scope.reviewed_on, row.audit_id);
+    assert.ok([scope.reviewed_on, ...scope.followup_review_dates].includes(row.reviewed_on), row.audit_id);
     assert.ok(clean(row.review_note), row.audit_id);
     assert.ok(['merge', 'replace'].includes(clean(row.page_reference_action) || 'merge'), row.audit_id);
     if (clean(row.corrected_plant_name)) {
@@ -419,7 +419,7 @@ test('the original-PDF ledgers seal the omission, identification, and integrity 
     assert.ok(source, row.audit_id);
     assert.equal(row.source_pdf_file, source.pdf_file, row.audit_id);
     assert.equal(row.source_pdf_sha256, source.source_pdf_sha256, row.audit_id);
-    assert.equal(row.reviewed_on, scope.reviewed_on, row.audit_id);
+    assert.ok([scope.reviewed_on, ...scope.followup_review_dates].includes(row.reviewed_on), row.audit_id);
     assert.ok(
       clean(row.corrected_plant_name) ||
       clean(row.corrected_scientific_name) ||
@@ -497,6 +497,9 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
   );
   assert.equal(new Set(rows.map(rowKey)).size, rows.length, 'each source/plant pair should be unique');
   const byKey = new Map(rows.map((row) => [rowKey(row), row]));
+  assert.equal(new Set(rows.map((row) => row.profile_id)).size, rows.length);
+  assert.equal(byKey.get('日本の野生植物 第2巻\u0000ホトケノザ').profile_id, 'plant-profile-003939');
+  assert.equal(byKey.get('日本の野生植物 第1巻\u0000ヤブヘビイチゴ').profile_id, 'plant-profile-002137');
   const correctedNameByKey = new Map(nameAudits.map((row) => [
     rowKey(row),
     clean(row.corrected_plant_name) || clean(row.plant_name),
@@ -866,6 +869,20 @@ test('the production profile is byte-idempotent and a same-count substituted led
     });
     assert.notEqual(unknownColumn.status, 0);
     assert.match(unknownColumn.stderr, /unexpected header/u);
+
+    const truncatedPeriodPath = path.join(dir, 'truncated-flower-period.csv');
+    const { fields, rows } = parseCsv(PROFILE_PATH);
+    const legacyProfile = rows.find((row) => row.flower_period && row.extraction_method === 'macOS Vision OCR + rule parser');
+    assert.ok(legacyProfile);
+    legacyProfile.flower_period = '3～6月だが';
+    fs.writeFileSync(truncatedPeriodPath, Papa.unparse(rows, { columns: fields, newline: '\n' }));
+    const truncatedPeriod = spawnSync(process.execPath, [APPLY_PATH, '--check'], {
+      cwd: ROOT,
+      encoding: 'utf8',
+      env: { ...process.env, WILDPLANTS_PROFILE_PATH: truncatedPeriodPath },
+    });
+    assert.notEqual(truncatedPeriod.status, 0);
+    assert.match(truncatedPeriod.stderr, /Published flower period appears incomplete/u);
 
     const duplicatePath = path.join(dir, 'duplicate-profile.csv');
     fs.writeFileSync(duplicatePath, `${profileLines.join('\n')}\n${profileLines.at(-1)}\n`);

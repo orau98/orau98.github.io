@@ -973,15 +973,25 @@ for (const section of INSECT_SECTION_CONFIGS) {
   }
 }
 
-const unsafeAphidRouteHtml = readDistText(
-  path.join('aphid', 'species-21296', 'index.html'),
-);
-assert(
-  unsafeAphidRouteHtml.includes(
-    'https://orau98.github.io/aphid/species-21296/',
-  ),
-  'insect names containing a slash must fall back to a stable id route',
-);
+const aphidCatalog = readDistJson('assets/data-lite/catalog/aphids.json');
+const spiraeaAphid = aphidCatalog.find(({ id }) => id === 'species-21275');
+assert(spiraeaAphid?.name === 'ユキヤナギアブラムシ', 'Aphis spiraecola should show its Japanese name');
+assert(spiraeaAphid.alternativeNames === 'ミカンミドリアブラムシ', 'the other Japanese name must remain searchable');
+for (const [id, previousName] of [
+  ['species-21275', 'ユキヤナギアブラムシ (ミカンミドリアブラムシ(Aphis citricola van der Goot に対して))'],
+  ['species-21296', 'species-21296'],
+  ['species-21076', 'カバヒゲナガマダラアブラムシ (新称)'],
+]) {
+  const aphid = aphidCatalog.find((entry) => entry.id === id);
+  assert(aphid, `missing aphid: ${id}`);
+  for (const locale of ['ja', 'en']) {
+    const previousPath = buildInsectPath({ type: 'aphid', id, name: previousName }, locale);
+    const currentPath = buildInsectPath(aphid, locale);
+    const redirect = readDistText(`${decodeURIComponent(previousPath).slice(1)}index.html`);
+    assert(redirect.includes('name="x-redirect-kind" content="taxonomy-merge"'), `missing redirect: ${previousPath}`);
+    assert(redirect.includes(currentPath), `incorrect aphid redirect: ${previousPath}`);
+  }
+}
 
 const englishMothHubDir = path.join(PUBLIC_DIR, 'en', 'meta', 'moth');
 const englishMothHubFiles = fs.readdirSync(englishMothHubDir)
