@@ -1922,13 +1922,13 @@
           "geography_basis": "パラタイプ29個体をYashirogoya, Fukushima Pref., in Acer sp.として明記"
         },
         {
-          "plant_name": "ブドウ類",
+          "plant_name": "ヤマブドウ",
           "plant_family": "ブドウ科",
           "plant_scientific_name_original": "grape-vine",
-          "plant_scientific_name_accepted": "",
+          "plant_scientific_name_accepted": "Vitis coignetiae",
           "geography_label": "日本（福岡県浮羽）",
           "geography_basis": "パラタイプ3個体をUkita, Fukuoka Pref., in grape-vineとして明記",
-          "notes": "原著はgrape-vineとのみ記し、種・属を推定していない"
+          "notes": "和文摘要（60頁）の寄主名はヤマブドウ"
         }
       ]
     },
@@ -1978,11 +1978,11 @@
       "life_stage": "成虫",
       "hosts": [
         {
-          "plant_name": "ケヤマハンノキ類",
+          "plant_name": "ヤマハンノキ",
           "plant_family": "カバノキ科",
           "plant_scientific_name_original": "Alnus hirsuta",
-          "plant_scientific_name_accepted": "",
-          "notes": "原著は変種を記さないため、YListのケヤマハンノキとヤマハンノキへ分配していない"
+          "plant_scientific_name_accepted": "Alnus hirsuta var. sibirica",
+          "notes": "和文摘要（60頁）の寄主名はヤマハンノキ"
         }
       ]
     },

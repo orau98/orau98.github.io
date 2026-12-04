@@ -1,5 +1,5 @@
 import fs from 'fs';
-import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
@@ -678,7 +678,8 @@ const sourceLegacyFiles = [
 const sourceLegacyPaths = new Set(sourceLegacyFiles.map((filePath) => path.relative(PUBLIC_DIR, filePath)));
 // Previously published plant spellings survive in dist solely as entrances to the corrected page.
 for (const locale of ['ja', 'en']) {
-  for (const [previousName, { currentName }] of FORMER_PLANT_ROUTES) {
+  for (const previousName of FORMER_PLANT_ROUTES.keys()) {
+    const currentName = getFormerPlantTarget(previousName, locale);
     const target = buildPlantPath(currentName, locale);
     for (const file of getFormerPlantMetaPaths(previousName, locale)) {
       ensure(!sourceLegacyPaths.has(file), `Retired plant name generated as a public entry: ${file}`);

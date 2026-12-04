@@ -232,17 +232,17 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
   }
 });
 
-test('the production checkout recognizes four later canonical host merges', () => {
+test('the production checkout recognizes four canonical host merges and the reviewed Castanopsis group', () => {
   const result = runApply(ROOT, '--check');
   assert.equal(result.status, 0, result.stderr || result.stdout);
   const summary = JSON.parse(result.stdout);
   assert.equal(summary.state, 'applied_downstream');
   assert.equal(summary.changed, 0);
-  assert.equal(summary.downstream_rows, 4);
-  assert.equal(
-    summary.downstream_audit,
+  assert.equal(summary.downstream_rows, 5);
+  assert.deepEqual(summary.downstream_audits, [
     'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
-  );
+    'reports/host-name-audit-2026-12-04/decisions.json',
+  ]);
 });
 
 test('unexpected before-state drift is rejected before either table is written', () => {

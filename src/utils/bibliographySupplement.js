@@ -983,8 +983,8 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "115",
     pages: "240-243",
-    url: "https://www.moth.jp/pubs/jhj",
-    references: ["富樫 (1982)"],
+    url: "https://publ.moth.jp/tsushin/101-150/jhj115.pdf#page=12",
+    references: ["富樫 (1982)", "富樫一次 (1982)"],
   },
   {
     key: "ga-tsushin-151-p14-1",

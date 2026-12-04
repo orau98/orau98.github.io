@@ -1,7 +1,7 @@
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
-import { getPlantUsage } from './lib/plantUsage.mjs';
+import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage } from './lib/plantUsage.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { globalJapaneseToScientificMapping } from '../src/utils/insectImageMappings.js';
@@ -605,6 +605,7 @@ function buildEnglishInsectPage({
     : DEFAULT_SOCIAL_IMAGE_ALT;
   const plantUsage = getPlantUsage(insect, (value) => normalizePlantNameLite(cleanString(value)));
   const hostPlantsArray = plantUsage.hostPlants;
+  const substrateLabels = getSubstrateLabels(insect, 'en');
   const flowerPlantItems = buildPlantListItems(plantUsage.flowerPlants, plantRecords, plantDetails, aliasToCanonical);
   const hostPlantItems = buildPlantListItems(
     hostPlantsArray,
@@ -815,6 +816,10 @@ function buildEnglishInsectPage({
         <p>These records do not establish larval host use.</p>
         <ul>${flowerPlantItems.map((item) => `<li>${item.href ? `<a href="${escapeAttr(item.href)}">${escapeHtml(item.primaryName)}</a>` : escapeHtml(item.primaryName)}${item.japaneseReference ? ` <span class="meta-note">${escapeHtml(item.japaneseReference)}</span>` : ''}</li>`).join('')}</ul>
       </section>` : ''}
+      ${substrateLabels.length ? `<section>
+        <h3>Other resources used</h3>
+        <ul>${substrateLabels.map(label => `<li>${escapeHtml(label)}</li>`).join('')}</ul>
+      </section>` : ''}
       ${renderEnglishHostPlantGuideLinks(hostPlantsArray)}
 
       ${cleanString(insect.notes || insect.remarks) ? `
@@ -993,10 +998,17 @@ function buildEnglishPlantPage({
               });
               const japaneseReference = buildJapaneseReferenceLabel(insect.name || insect.japaneseName);
               const href = entry ? entry.cleanHref : null;
+              const usage = getPlantInsectUsage(insect, canonicalName, (name) => {
+                const normalized = normalizePlantNameLite(name);
+                return detail.aliases?.includes(normalized) ? canonicalName : normalized;
+              });
+              const usageLabel = [usage.host && 'Host plant', usage.flower && 'Flower visits',
+                usage.deadLeaf && 'Uses dead leaves'].filter(Boolean).join(' / ');
               return `<li>
                 <div class="insect-name">${href ? `<a href="${escapeAttr(href)}">${escapeHtml(primaryName)}</a>` : escapeHtml(primaryName)}</div>
                 ${insect.scientificName && insect.scientificName !== primaryName ? `<div class="insect-scientific">${formatInsectScientificNameHTML(insect.scientificName)}</div>` : ''}
                 ${japaneseReference ? `<div class="meta-note">${escapeHtml(japaneseReference)}</div>` : ''}
+                ${usageLabel ? `<div class="plant-use">${escapeHtml(usageLabel)}</div>` : ''}
               </li>`;
             }).join('\n            ')}
           </ul>`;
@@ -1228,6 +1240,7 @@ async function generateEnglishMetaPages() {
   const hostPlantsMap = mergePlantEntries({
     hostPlants: recordedHostPlants,
     flowerVisitPlants: loadJson('flower-visit-plants.json', {}),
+    deadLeafPlants: loadJson('dead-leaf-plants.json', {}),
     maps: buildPlantCanonicalMaps(plantDetails),
   });
   const ylistLite = loadJson('ylist-lite.json', { plants: {}, aliasToCanonical: {} });

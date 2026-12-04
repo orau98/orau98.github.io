@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { splitInsectScientificName } from '../src/utils/insectScientificName.js';
-import { buildPlantPath, FORMER_PLANT_ROUTES, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { slugifyScientificLabel } from './lib/englishNaming.mjs';
 import { loadKamikiriMergedTaxonRedirects } from './lib/kamikiriAuditRedirects.mjs';
 import {
@@ -105,6 +105,7 @@ const RUNTIME_DATA_FILES = [
     (section) => `assets/data-lite/species/${section.collectionKey}/0.json`,
   ),
   'assets/data-lite/flower-visit-plants.json',
+  'assets/data-lite/dead-leaf-plants.json',
   'assets/data-lite/image-index.json',
   'assets/data-lite/ylist-lite.json',
   'assets/data-lite/index.json',
@@ -440,21 +441,28 @@ const plantSeoRoutes = readDistJson('assets/data-lite/plant-seo-routes.json');
 for (const locale of ['ja', 'en']) {
   const prefix = locale === 'en' ? 'en/' : '';
   const plantSitemap = readDistText(locale === 'en' ? 'sitemap-en-plant.xml' : 'sitemap-plant.xml');
-  for (const [formerName, { currentName }] of FORMER_PLANT_ROUTES) {
+  for (const formerName of FORMER_PLANT_ROUTES.keys()) {
+    const currentName = getFormerPlantTarget(formerName, locale);
     const target = buildPlantPath(currentName, locale);
     assert(!plantSitemap.includes(buildPlantPath(formerName, locale)), `Retired plant leaked into sitemap: ${formerName}`);
     assert(!Object.hasOwn(plantSeoRoutes[locale], formerName), `Retired plant still listed: ${formerName}`);
     assert(plantSeoRoutes[locale][currentName]?.canonicalName === currentName, `Missing canonical plant: ${target}`);
-    for (const entry of [`plant/${formerName}/index.html`, `meta/plant/${formerName}.html`]) {
-      const html = readDistText(prefix + entry);
+    for (const entry of [`${prefix}plant/${formerName}/index.html`, ...getFormerPlantMetaPaths(formerName, locale)]) {
+      const html = readDistText(entry);
       assert(html.includes(`rel="canonical" href="https://orau98.github.io${target}"`)
         && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
-      `Retired plant URL must open ${target}: ${prefix}${entry}`);
+      `Retired plant URL must open ${target}: ${entry}`);
     }
   }
 }
 
 const pyracanthaPage = readDistText('plant/ピラカンサ類/index.html');
+const pyracanthaHosts = readDistJson('assets/data-lite/hostplants.json').ピラカンサ類 || [];
+const pyracanthaDeadLeaves = readDistJson('assets/data-lite/dead-leaf-plants.json').ピラカンサ類 || [];
+assert(pyracanthaHosts.includes('ルリカミキリ') && !pyracanthaHosts.includes('ヒロバミツボシキバガ')
+  && pyracanthaDeadLeaves.includes('ヒロバミツボシキバガ'), 'Keep the dead-leaf record separate from living host plants');
+assert(pyracanthaPage.includes('枯れ葉') && /dead[- ]lea(?:f|ves)/i.test(readDistText('en/plant/ピラカンサ類/index.html')),
+  'Pyracantha pages must identify use of dead leaves in both languages');
 for (const [type, name] of [['longhornbeetle', 'ルリカミキリ'], ['moth', 'ヒロバミツボシキバガ']]) {
   assert(pyracanthaPage.includes(`href="/${type}/${encodeURIComponent(name)}/"`),
     `ピラカンサ類 must link to its recorded insect: ${name}`);

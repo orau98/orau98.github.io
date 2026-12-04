@@ -12,9 +12,10 @@ test('aliases and parenthesised spellings merge into one canonical plant', () =>
   const merged = mergePlantEntries({
     hostPlants: { クヌギ: ['オオミズアオ'], 'クヌギ（ブナ科）': ['ヤママユ'], ナラ: ['アカシジミ'] },
     flowerVisitPlants: { クヌギ: ['オオミズアオ', 'キンケハラナガツチバチ'] },
+    deadLeafPlants: { 'クヌギ（ブナ科）': ['枯れ葉を使う蛾'], ナラ: ['アカシジミ'] },
     plantDetails,
   });
-  assert.deepEqual(merged.クヌギ.sort(), ['オオミズアオ', 'キンケハラナガツチバチ', 'ヤママユ'].sort());
+  assert.deepEqual(merged.クヌギ.sort(), ['オオミズアオ', 'キンケハラナガツチバチ', 'ヤママユ', '枯れ葉を使う蛾'].sort());
   assert.deepEqual(merged.コナラ, ['アカシジミ']);
 });
 

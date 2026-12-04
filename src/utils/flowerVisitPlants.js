@@ -1,4 +1,4 @@
-import { isPlantHostRecord } from './hostResource.js';
+import { isNamedDeadLeafRecord, isPlantHostRecord } from './hostResource.js';
 
 // Adults eating flower tissue are feeding on the host. Match affirmative
 // reports so nectar visits and notes about unconfirmed damage keep their meaning.
@@ -24,31 +24,30 @@ const normalizeFlowerVisitPlant = (value) => {
     .trim();
 };
 
-export const buildFlowerVisitMap = (insects = []) => {
+const buildPlantRelationMap = (insects, catalogField, usesPlant, acceptsName) => {
   const map = {};
-  (insects || []).forEach((insect) => {
-    if (!insect) return;
-    const insectName = (insect.name || insect.japaneseName || '').trim();
-    if (!insectName) return;
-    if (Array.isArray(insect.flowerVisitPlants)) {
-      insect.flowerVisitPlants.forEach((rawPlant) => {
-        const plantName = normalizeFlowerVisitPlant(String(rawPlant || '').trim());
-        if (!plantName || plantName === '不明') return;
-        if (!map[plantName]) map[plantName] = [];
-        if (!map[plantName].includes(insectName)) map[plantName].push(insectName);
-      });
+  for (const insect of insects || []) {
+    const insectName = (insect?.name || insect?.japaneseName || '').trim();
+    if (!insectName) continue;
+    const addPlant = (name) => {
+      const plantName = normalizeFlowerVisitPlant(String(name || '').trim());
+      if (!plantName || plantName === '不明' || !acceptsName(plantName)) return;
+      const names = map[plantName] ||= [];
+      if (!names.includes(insectName)) names.push(insectName);
+    };
+    if (Array.isArray(insect[catalogField])) insect[catalogField].forEach(addPlant);
+    if (Array.isArray(insect.hostPlantsDetailed)) {
+      for (const record of insect.hostPlantsDetailed) {
+        if (record && usesPlant(record)) addPlant(record.name || record.displayName || record.plant || record.plant_name);
+      }
     }
-    const records = insect.hostPlantsDetailed;
-    if (!Array.isArray(records) || records.length === 0) return;
-    records.forEach((record) => {
-      if (!isPlantHostRecord(record)) return;
-      if (!isFlowerVisitRecord(record)) return;
-      const rawPlant = record?.name || record?.displayName || record?.plant || '';
-      const plantName = normalizeFlowerVisitPlant(String(rawPlant || '').trim());
-      if (!plantName || plantName === '不明') return;
-      if (!map[plantName]) map[plantName] = [];
-      if (!map[plantName].includes(insectName)) map[plantName].push(insectName);
-    });
-  });
+  }
   return map;
 };
+
+export const buildFlowerVisitMap = (insects = []) =>
+  buildPlantRelationMap(insects, 'flowerVisitPlants',
+    (record) => isPlantHostRecord(record) && isFlowerVisitRecord(record), () => true);
+
+export const buildDeadLeafMap = (insects = []) =>
+  buildPlantRelationMap(insects, 'deadLeafPlants', isNamedDeadLeafRecord, (name) => isNamedDeadLeafRecord({ name, plantPart: '枯れ葉' }));

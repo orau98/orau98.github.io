@@ -16,8 +16,8 @@
       "出現時期": 35,
       "生態情報": 35
     },
-    "replace_note": 9,
-    "verify_and_add_page": 61,
+    "replace_note": 10,
+    "verify_and_add_page": 60,
     "unresolved_or_hold": 0
   },
   "method": "全9 PDFページ（冊子54-70ページ）を原画像で確認。OCRは候補探索に限定し、35種解説の既存70注記を全件照合した。客観的な生態・相対頻度・確認記録を保持し、壊れた月表記を復元、推論と採集難易度の案内を公開本文から分離した。",
@@ -905,11 +905,13 @@
       ],
       "old_content": "野外ではケヤキで採集。飼育でケヤキ、クヌギはよく食べたがヤマハンノキ、コナラには食いつかなかった。配偶行動は日没後比較的早い時間に起こる。",
       "old_page": "",
-      "action": "verify_and_add_page",
-      "approved_content": "野外ではケヤキで採集。飼育でケヤキ、クヌギはよく食べたがヤマハンノキ、コナラには食いつかなかった。配偶行動は日没後比較的早い時間に起こる。",
+      "action": "replace_note",
+      "approved_content": "野外の寄主は不明。飼育でケヤキ、クヌギはよく食べたがヤマハンノキ、コナラには食いつかなかった。配偶行動は日没後比較的早い時間に起こる。",
       "approved_page": "55",
-      "evidence": "原PDF画像で種見出し、生態欄、出現時期欄を照合。",
-      "decision": "verified_source_note_add_page_provenance"
+      "evidence": "印刷55頁の寄主植物欄と生態欄を再照合。野外の寄主は未知で、ケヤキは飼育での摂食。",
+      "decision": "correct_wild_vs_reared_foodplant",
+      "previously_approved_page": "55",
+      "followup_reviewed_at": "2026-12-04"
     },
     {
       "audit_id": "WINTER-GEOMETRID-039",

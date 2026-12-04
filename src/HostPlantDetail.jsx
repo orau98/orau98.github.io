@@ -1,3 +1,4 @@
+import { isNamedDeadLeafRecord, isPlantHostRecord } from './utils/hostResource.js';
 import { isFlowerVisitRecord } from './utils/flowerVisitPlants.js';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import Papa from 'papaparse';
@@ -609,7 +610,7 @@ const PlantInsectList = ({
   );
 };
 
-const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, locale = 'ja', insectPartitionsReady = true, firstPaint = null }) => {
+const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, deadLeafPlants = {}, locale = 'ja', insectPartitionsReady = true, firstPaint = null }) => {
   const isEnglish = isEnglishLocale(locale);
   const { plantName } = useParams();
   // useParamsの値はReact Routerが復号済み。ここでの再復号は %を含む値で
@@ -1223,43 +1224,20 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     () => new Set(targetNames.map(normalizePlantName).filter(Boolean)),
     [targetNames],
   );
-  const normalizedFlowerVisitPlants = useMemo(() => {
-    const map = {};
-    Object.entries(flowerVisitPlants || {}).forEach(([plant, insects]) => {
-      const normalized = normalizePlantName(plant);
-      if (!normalized || normalized === '不明') return;
-      if (!map[normalized]) map[normalized] = new Set();
-      if (Array.isArray(insects)) {
-        insects.forEach((name) => {
-          if (name) map[normalized].add(name);
-        });
+  const relationMembers = useMemo(() => {
+    const collect = (map) => {
+      const result = new Set();
+      for (const [name, insects] of Object.entries(map || {})) {
+        if (!normalizedTargets.has(normalizePlantName(name)) || !Array.isArray(insects)) continue;
+        for (const insectName of insects) result.add(insectName);
       }
-    });
-    const obj = {};
-    Object.entries(map).forEach(([key, set]) => {
-      obj[key] = Array.from(set);
-    });
-    return obj;
-  }, [flowerVisitPlants]);
-  const flowerVisitInsectSet = useMemo(() => {
-    const set = new Set();
-    const addList = (list) => {
-      if (!Array.isArray(list)) return;
-      list.forEach((name) => {
-        if (name) set.add(name);
-      });
+      return result;
     };
-    const keys = new Set([...targetNames, ...normalizedTargets]);
-    keys.forEach((key) => {
-      if (!key) return;
-      const normalizedKey = normalizePlantName(key);
-      addList(normalizedFlowerVisitPlants?.[normalizedKey] || normalizedFlowerVisitPlants?.[key]);
-    });
-    return set;
-  }, [normalizedFlowerVisitPlants, targetNames, normalizedTargets]);
+    return { hosts: collect(hostPlants), flowers: collect(flowerVisitPlants), deadLeaves: collect(deadLeafPlants) };
+  }, [hostPlants, flowerVisitPlants, deadLeafPlants, normalizedTargets]);
 
   const matchesTargetPlant = (plant) => {
-    if (!plant) return false;
+    if (typeof plant !== 'string' || !plant) return false;
     if (targetNames.includes(plant)) return true;
     const normalizedPlant = normalizePlantName(plant);
     if (normalizedTargets.has(normalizedPlant)) return true;
@@ -1270,71 +1248,31 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     return false;
   };
 
-  const classifiedInsects = allInsects.map((insect) => {
-    const insectDisplayName = (insect.name || insect.japaneseName || '').trim();
-    let hasHost = false;
-    let hasFlowerVisit = false;
-    let matchedTarget = false;
-    let matchedLarval = false;
-
-    const hostMapHit = () => {
-      if (!insectDisplayName) return false;
-      return targetNames.some(target => {
-        const normalizedTarget = normalizePlantName(target);
-        const list = hostPlants[target] || (normalizedTarget && hostPlants[normalizedTarget]);
-        return Array.isArray(list) && list.includes(insectDisplayName);
-      });
-    };
-    const flowerMapHit = () => {
-      if (!insectDisplayName) return false;
-      return flowerVisitInsectSet.has(insectDisplayName);
-    };
-
-    if (hostMapHit()) hasHost = true;
-    if (flowerMapHit()) hasFlowerVisit = true;
-
-    if (Array.isArray(insect.hostPlantsDetailed) && insect.hostPlantsDetailed.length > 0) {
-      insect.hostPlantsDetailed.forEach((record) => {
-        const plantName = String(record?.name || record?.displayName || record?.plant || '').trim();
-        if (!plantName) return;
-        if (!matchesTargetPlant(plantName)) return;
-        matchedTarget = true;
-        if (isFlowerVisitRecord(record)) {
-          hasFlowerVisit = true;
-        } else {
-          hasHost = true;
-          matchedLarval = true;
-        }
-      });
-    } else if (!hasHost && insect.hostPlants) {
-      // hostPlantsを文字列に変換（配列の場合も考慮）
-      let hostPlantsStr;
-      if (typeof insect.hostPlants === 'string') {
-        hostPlantsStr = insect.hostPlants;
-      } else if (Array.isArray(insect.hostPlants)) {
-        hostPlantsStr = insect.hostPlants.join('、');
-      } else {
-        hostPlantsStr = String(insect.hostPlants);
-      }
-
-      const hostPlantsList = hostPlantsStr.split(/[、,；;]/).map(p => p.trim());
-      if (hostPlantsList.some(matchesTargetPlant)) {
-        hasHost = true;
-      }
+  const classifiedInsects = allInsects.flatMap((insect) => {
+    const name = (insect.name || insect.japaneseName || '').trim();
+    const records = Array.isArray(insect.hostPlantsDetailed) ? insect.hostPlantsDetailed : [];
+    const matching = records.filter((row) => row && matchesTargetPlant(row.name || row.displayName || row.plant || row.plant_name));
+    let hasHost;
+    let hasFlowerVisit;
+    let hasDeadLeaves;
+    if (matching.length > 0) {
+      hasHost = matching.some((row) => isPlantHostRecord(row) && !isFlowerVisitRecord(row));
+      hasFlowerVisit = matching.some((row) => isPlantHostRecord(row) && isFlowerVisitRecord(row));
+      hasDeadLeaves = matching.some(isNamedDeadLeafRecord);
+    } else {
+      const hosts = Array.isArray(insect.hostPlants) ? insect.hostPlants : String(insect.hostPlants || '').split(/[、,；;]/);
+      hasHost = relationMembers.hosts.has(name) || hosts.some(matchesTargetPlant);
+      hasFlowerVisit = relationMembers.flowers.has(name) || (Array.isArray(insect.flowerVisitPlants) && insect.flowerVisitPlants.some(matchesTargetPlant));
+      hasDeadLeaves = relationMembers.deadLeaves.has(name) || (Array.isArray(insect.deadLeafPlants) && insect.deadLeafPlants.some(matchesTargetPlant));
     }
-
-    // If detailed records show only flower visits for this plant, avoid classifying as host
-    if (matchedTarget && !matchedLarval && hasFlowerVisit) {
-      hasHost = false;
-    }
-
-    if (!hasHost && !hasFlowerVisit) return null;
-    const path = buildInsectPath(insect, locale);
-    return { ...insect, path, hasHost, hasFlowerVisit };
-  }).filter(Boolean);
+    if (!hasHost && !hasFlowerVisit && !hasDeadLeaves) return [];
+    return [{ ...insect, path: buildInsectPath(insect, locale), hasHost, hasFlowerVisit, hasDeadLeaves }];
+  });
 
   const hostPlantInsects = classifiedInsects.filter(i => i.hasHost);
   const flowerVisitInsects = classifiedInsects.filter(i => i.hasFlowerVisit);
+  const deadLeafInsects = classifiedInsects.filter(i => i.hasDeadLeaves);
+  const networkInsects = classifiedInsects.filter(i => i.hasHost || i.hasFlowerVisit);
 
   // 関連昆虫を「写真あり（カード表示）」と「写真なし（チップ表示）」に分ける
   const relatedImageEntries = buildNormalizedEntriesCached(imageFilenames, imageExtensions);
@@ -1383,13 +1321,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     });
     return count;
   }, [hostInsectKeys, flowerInsectKeys]);
-  const totalInsectCount = useMemo(() => {
-    const set = new Set();
-    hostInsectKeys.forEach((key) => set.add(key));
-    flowerInsectKeys.forEach((key) => set.add(key));
-    return set.size;
-  }, [hostInsectKeys, flowerInsectKeys]);
-  
+  const totalInsectCount = new Set(classifiedInsects.map((insect) =>
+    insect.id || insect.name || insect.japaneseName)).size;
+
   // Debug logging for オニグルミ
   if (decodedPlantName === 'オニグルミ') {
     logger.debug('DEBUG: Related insects found for オニグルミ:', hostPlantInsects.length);
@@ -1606,10 +1540,10 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       const shouldIndex =
         isTaxonList ||
         (Array.isArray(hostPlantInsects) && hostPlantInsects.length > 0) ||
-        (Array.isArray(flowerVisitInsects) && flowerVisitInsects.length > 0);
+        (Array.isArray(flowerVisitInsects) && flowerVisitInsects.length > 0) || deadLeafInsects.length > 0;
       setRobotsMetaContent(shouldIndex ? INDEX_FOLLOW_ROBOTS : NOINDEX_FOLLOW_ROBOTS);
     } catch {}
-  }, [insectPartitionsReady, isFamily, isOrder, isGenus, hostPlantInsects, flowerVisitInsects, canonicalHref, generatedSeoRoute]);
+  }, [insectPartitionsReady, isFamily, isOrder, isGenus, hostPlantInsects, flowerVisitInsects, deadLeafInsects, canonicalHref, generatedSeoRoute]);
 
   // Load classification: prefer lite JSON, fallback to CSV
   useEffect(() => {
@@ -2318,6 +2252,11 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                       {isEnglish ? `Flower visitors ${flowerVisitInsects.length}` : `訪花 ${flowerVisitInsects.length}種`}
                     </span>
                   )}
+                  {deadLeafInsects.length > 0 && (
+                    <a href="#dead-leaf-insects" className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-amber-800 dark:border-amber-800 dark:bg-amber-900/30 dark:text-amber-200">
+                      {isEnglish ? `Dead leaves ${deadLeafInsects.length}` : `枯れ葉 ${deadLeafInsects.length}種`}
+                    </a>
+                  )}
                   {bothInsectCount > 0 && (
                     <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-800 dark:bg-violet-900/30 dark:text-violet-200">
                       {isEnglish ? `Both ${bothInsectCount}` : `両方 ${bothInsectCount}種`}
@@ -2343,16 +2282,16 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             </div>
           </div>
           {/* 凡例はグラフ内ツールバーの表示（絞り込みに追従する）に一本化し、二重表示を避ける */}
-          <DeferredFoodWebGraph
+          {(networkInsects.length > 0 || !insectPartitionsReady) && <DeferredFoodWebGraph
             currentPlantName={decodedPlantName}
-            plantInsects={classifiedInsects}
+            plantInsects={networkInsects}
             allInsects={allInsects}
             plantDetails={plantDetails}
             hostPlantsMap={hostPlants}
             flowerVisitPlants={flowerVisitPlants}
             theme={theme}
             locale={locale}
-          />
+          />}
         </div>
       </section>
 
@@ -2395,7 +2334,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             </ul>
           </section>
         )}
-        {hostPlantInsects.length === 0 && flowerVisitInsects.length === 0 ? (
+        {classifiedInsects.length === 0 ? (
           !insectPartitionsReady ? (
             // 昆虫データ未着: 「見つかりませんでした」と断定せず読み込み中を示す
             <div className="flex items-center gap-3 text-slate-500 dark:text-slate-400">
@@ -2436,6 +2375,25 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 locale={locale}
                 cardKeyPrefix="flower"
               />
+            )}
+            {deadLeafInsects.length > 0 && (
+              <section id="dead-leaf-insects" className="scroll-mt-24">
+                <h3 className="mb-2 text-lg font-semibold text-amber-800 dark:text-amber-200">
+                  {isEnglish ? 'Insects using dead leaves of this plant' : '枯れ葉を利用する昆虫'}{' '}
+                  <span className="text-base font-medium">({deadLeafInsects.length}{isEnglish ? '' : '種'})</span>
+                </h3>
+                <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">
+                  {isEnglish ? 'Open the species account for the observation, rearing details and source.'
+                    : '種名を開くと、枯れ葉の利用や飼育の記録と出典を確認できます。'}
+                </p>
+                <ul className="flex flex-wrap gap-2">
+                  {deadLeafInsects.map((insect) => (
+                    <li key={insect.id || insect.name}>
+                      <InsectNameChip insect={insect} locale={locale} />
+                    </li>
+                  ))}
+                </ul>
+              </section>
             )}
           </div>
         )}

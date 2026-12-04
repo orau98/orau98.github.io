@@ -1,5 +1,6 @@
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
-import { getPlantUsage, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
+import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
+import { isPlantHostRecord, isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
 import { buildImageIndex } from './build-image-index.mjs';
@@ -344,6 +345,7 @@ function buildPlantCitationEntries(relatedInsects = [], dataPlantName = '', disp
     let foundSpecificHostReference = false;
     if (Array.isArray(insect.hostPlantsDetailed)) {
       insect.hostPlantsDetailed.forEach((hostPlant) => {
+        if (!isPlantHostRecord(hostPlant) && !isNamedDeadLeafRecord(hostPlant)) return;
         const candidateNames = [
           hostPlant?.name,
           hostPlant?.displayName,
@@ -1265,6 +1267,7 @@ function generateInsectHTML(
   const typeNames = INSECT_TYPE_NAMES;
   
   const plantUsage = getPlantUsage(insect);
+  const substrateLabels = getSubstrateLabels(insect);
   const hostPlants = plantUsage.hostPlants.join('; ') || '不明';
   const flowerPlantsArray = plantUsage.flowerPlants.map(normalizePlantName).filter(isValidPlantName);
   const scientificName = insect.scientificName || '';
@@ -1698,6 +1701,10 @@ function generateInsectHTML(
         <p>成虫による花の利用記録です。幼虫の食草を示すものではありません。</p>
         <ul>${renderPlantItems(flowerPlantsArray)}</ul>
       </section>` : ''}
+      ${substrateLabels.length ? `<section>
+        <h3>その他の利用資源</h3>
+        <ul>${substrateLabels.map(label => `<li>${escapeRedirectHtml(label)}</li>`).join('')}</ul>
+      </section>` : ''}
       ${renderCoOccurringInsects(insect, type, hostPlantsArray, hostPlantsMap)}
 
       ${insectFaqItems.length > 0 ? `
@@ -1912,8 +1919,10 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const usageById = new Map(relatedInsects.map((insect) => [insect.id, getPlantInsectUsage(insect, dataPlantName, plantPageKey)]));
   const hostInsects = relatedInsects.filter((insect) => usageById.get(insect.id).host);
   const flowerInsects = relatedInsects.filter((insect) => usageById.get(insect.id).flower);
-  const relationSummary = `食草・寄主記録${hostInsects.length}種、成虫の訪花記録${flowerInsects.length}種（両方に含まれる昆虫もいます）`;
-  const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? '成虫の訪花' : ''].filter(Boolean).join(' / ');
+  const deadLeafInsects = relatedInsects.filter((insect) => usageById.get(insect.id).deadLeaf);
+  const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `成虫の訪花記録${flowerInsects.length}種`,
+    deadLeafInsects.length ? `枯れ葉の利用記録${deadLeafInsects.length}種` : ''].filter(Boolean).join('、');
+  const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? '成虫の訪花' : '', usageById.get(insect.id).deadLeaf ? '枯れ葉を利用' : ''].filter(Boolean).join(' / ');
   const displayPlantName = plantName;
   
   const isAlias = Boolean(originalPlantName && originalPlantName !== displayPlantName);
@@ -2086,7 +2095,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     inLanguage: 'ja',
     ...(hasRelatedInsects ? { hasEcologicalInteraction: relatedInsects.map(insect => ({
       '@type': 'EcologicalInteraction',
-      interactionType: [usageById.get(insect.id).host ? 'host plant association' : '', usageById.get(insect.id).flower ? 'flower visitation' : ''].filter(Boolean),
+      interactionType: [usageById.get(insect.id).host ? 'host plant association' : '', usageById.get(insect.id).flower ? 'flower visitation' : '', usageById.get(insect.id).deadLeaf ? 'dead leaf use' : ''].filter(Boolean),
       participantOrganism: {
         '@type': ['Animal', 'Species'],
         name: insect.japaneseName,
@@ -2688,7 +2697,7 @@ async function generateMetaPages() {
       
       // 食草データを取得
       const insectHostPlants = hostPlantsMapByInsectId.get(insectId) || [];
-      const hostPlantsString = insectHostPlants.map(hp => hp.displayName).join('; ') || '不明';
+      const hostPlantsString = insectHostPlants.filter(isPlantHostRecord).map(hp => hp.displayName).join('; ') || '不明';
       
       // 一般備考データを取得
       const generalNotes = generalNotesMapByInsectId.get(insectId) || [];
@@ -2745,6 +2754,7 @@ async function generateMetaPages() {
       // キーは科名を除いた基底名に統一し、同名植物（例「サクラ」と「サクラ(バラ科)」）を
       // 1つの正規ページに統合する。科名は plantFamilyByKey に退避し本文属性として表示する。
       insectHostPlants.forEach(hostPlant => {
+        if (!isPlantHostRecord(hostPlant) && !isNamedDeadLeafRecord(hostPlant)) return;
         const key = plantPageKey(hostPlant.displayName);
         if (isValidPlantName(key)) {
           if (!hostPlantsMap.has(key)) {

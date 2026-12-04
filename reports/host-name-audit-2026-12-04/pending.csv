@@ -1,0 +1,24 @@
+id,name,source,page,pdf_page,reason,scope,source_url
+hostplant-002905,カバノキ科,日本産蛾類標準図鑑2,172,29,原本の「シデクマ属」の意図は未確定。原文を備考に残し、確定できる科単位で掲載。,,
+hostplant-901324,蘚類,日本産蛾類標準図鑑2,223,54,原本の一項「□類の生葉」は、2人が読んでも第1字の草冠まで識別できない。現行の読みを暫定と明記。,,
+record-7494,オオバボダイ,日本の冬尺蛾,57,2,印刷表記はオオバボダイ。オオバボダイジュへの正規化の可否は植物の同定を要する。,,
+hostplant-909345,オオバボダイジュ,日本の冬尺蛾,57,2,印刷表記はオオバボダイ。オオバボダイジュへの正規化の可否は植物の同定を要する。,,
+hostplant-006630,ススキ,ハムシハンドブック,76,,食草欄は「ススキ類」だが同じ解説の写真等に「ススキ」の明記がある。種と群を統合せず保持。,,
+hostplant-006890,ヒルガオ,ハムシハンドブック,84,,食草欄は「ヒルガオ類」だが同じ解説の写真等に「ヒルガオ」の明記がある。種と群を統合せず保持。,,
+hostplant-006892,ヒルガオ,ハムシハンドブック,85,,食草欄は「ヒルガオ類」だが同じ解説の写真等に「ヒルガオ」の明記がある。種と群を統合せず保持。,,
+hostplant-902729,マルメロ？,日本原色アブラムシ図鑑,465,,PDF235でマルメロ？を目視。単なる誤字ではなく寄主の不確実性に該当。確定寄主に統合せず保留。,,
+hostplant-902346,多種の植物,日本原色アブラムシ図鑑,303,,PDF154原文は「多種の植物」のみ。個別植物を生成しない既存の設定を維持し、種の特定は保留。,,
+hostplant-004537,マツ,日本産タマムシ大図鑑,126,,寄主欄「マツ類」だが図版標本の記録は「マツ」から羽化脱出。この2つの証拠の関係は確認できないため統合を保留。,,
+hostplant-004631,ミカン,日本産タマムシ大図鑑,143,,寄主欄「ミカン類」だが図版標本に「ミカン」とある。この2つの証拠の関係は確認できないため統合を保留。,,
+hostplant-006347,チマキザサ,日本産蝶類標準図鑑,320,,オオチャバネセセリの食草欄ではチマキザサを確認できない。別の原資料に由来する可能性があるため保留。,,
+hostplant-906062,キバナカワラマツバ,月刊むし232号「ヒメスズメの幼虫」,"10–12, pl. 1（既存書誌）",,所蔵照合した月刊むしPDFディレクトリは空で、検索できた公開資料は二次言及のみ。著者表記を含め原報本文を検証できず変更保留。,,
+host-ok23-20260711-0004,カワラハンノキ,富樫一次「石川県産ガ類の食草 1」蛾類通信120号,315,3,原報にはGypsonoma distinctaとしてカワラハンノキから飼育した2個体を記録。現在の登録先はG. dealbana。那須（2021）日本のハマキガ1 pp.34–35は川辺（1982）のdistinctaをG. ephoropaの誤同定、川辺のephoropaをG. dealbanaと明確に区別する。富樫の当該2個体を改めて同定した記録は今回確認できず、どちらへの確定帰属も保留。,,https://publ.moth.jp/tsushin/101-150/jhj120.pdf
+hostplant-SC-N81-GERM-08,キタゴヨウ,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・36,5・10,英文 Pinus pentaphylla とデータ上のキタゴヨウに対し和文はヒメコマツ。地域差や変種の扱いもあり種内分類は保留。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N81-GERM-28,シラカシ,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・37,5・11,英文 Q. myrsinaefolia はシラカシに対応するが和文摘要の対応位置はウラジロガシ。標本の再同定が必要。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N81-GERM-40,イチジク,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・37,5・11,英文 Ficus carica var. johannis と和文イチジクは現在の分類で同じ範囲とは限らない。現在の採集情報では別種への変更を決められない。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N81-GERM-64,オクチョウジザクラ,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・37,5・11,英文 Prunus apetala var. pilosa はオクチョウジザクラ。和文摘要は広い呼称チョウジザクラのため種内分類の照合を保留。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N81-GERM-73,フジ,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・37,5・11,英文 Wisteria floribunda はフジだが、和文摘要のサイカチとモリシマアカシアの間はアカシア。新しい寄主の追加や置換は保留。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N81-GERM-94,エゾイタヤ,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・37,5・11,英文 Acer mono、和文摘要の名称はイタヤカエデ。現行台帳のエゾイタヤと現行植物辞典のイタヤカエデは異なる亜種を指す。歴史的なイタヤカエデの広義・狭義について再検討が必要。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N81-GERM-109,ユキツバキ,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,31・37,5・11,英文 Camellia japonica subsp. rusticana はユキツバキ。和文摘要はツバキ、ヤブツバキと並び英・和の対応が一致しない。,,https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf
+hostplant-SC-N64-NIIS-06,ヤマザクラ,Nobuchi (1964) Studies on Scolytidae III,130,2,Prunus donarium Sieb. の歴史的な適用先にはヤマザクラと栽培サクラがあり、学名だけで台帳のヤマザクラをサトザクラに変更できない。,,https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf
+hostplant-SCOLYT-KABE-1959-052-01,クワ,加辺正明 (1959) 日本産キクイムシ類食痕図説,104,64,直接観察は「クワ（高崎、岩島、法師）」で、ヤマグワは括弧付きの別の文献記録。マグワとヤマグワのどちらかを特定できない。,,

@@ -11,13 +11,17 @@ const PLANT_FILES = {
   hostPlants: 'hostplants.json',
   plantDetails: 'plant-details-lite.json',
   flowerVisitPlants: 'flower-visit-plants.json',
+  deadLeafPlants: 'dead-leaf-plants.json',
 };
 const isMap = (value) => Boolean(value && typeof value === 'object' && !Array.isArray(value));
 
 // A truncated combined file/cache must not turn omitted partitions into verified zeroes.
 export const isCompleteDatasetPayload = (payload) => Boolean(
   payload && INSECT_COLLECTION_KEYS.every((key) => Array.isArray(payload[key])) &&
-  Object.keys(PLANT_FILES).every((key) => isMap(payload[key])),
+  Object.keys(PLANT_FILES).every((key) => isMap(payload[key]) || (
+    key === 'deadLeafPlants' && !(key in payload)
+    && INSECT_COLLECTION_KEYS.every((type) => payload[type].every((row) => row?._detail !== false))
+  )),
 );
 
 /** State machine shared by initial loads, SPA navigation and explicit retries.
@@ -236,6 +240,7 @@ export const createDataPartitionLoader = ({
       hostPlants: normalized.hostPlants,
       plantDetails: normalized.plantDetails,
       flowerVisitPlants: normalized.flowerVisitPlants,
+      deadLeafPlants: normalized.deadLeafPlants,
     });
     onPlants({ ...plants });
   }

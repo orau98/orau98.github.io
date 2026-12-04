@@ -217,23 +217,8 @@ function mapAccount(account, insects) {
 }
 
 const plantNameAliases = new Map([
-  ['アザミ類', 'アザミ'],
-  ['タデ類', 'タデ'],
-  ['ゲンノショウコ類', 'ゲンノショウコ'],
-  ['ヤナギ類', 'ヤナギ'],
-  ['サクラ類', 'サクラ'],
-  ['キイチゴ類', 'キイチゴ'],
-  ['アケビ類', 'アケビ'],
-  ['アヤメ類', 'アヤメ'],
-  ['イボタ類', 'イボタ'],
-  ['ネズミモチ類', 'ネズミモチ'],
-  ['カエデ類', 'カエデ'],
-  ['ギボウシ類', 'ギボウシ'],
-  ['トリカブト類', 'トリカブト'],
-  ['ムラサキシキブ類', 'ムラサキシキブ'],
-  ['オオバコ類', 'オオバコ'],
-  ['イヌノフグリ類', 'イヌノフグリ'],
   ['温室メロン', 'メロン'],
+  ['ボタンズル', 'ボタンヅル'],
   ['ホウノキ', 'ホオノキ'],
   ['ヒメジオン', 'ヒメジョオン'],
 ]);
@@ -245,8 +230,13 @@ const specialPlants = new Map([
   ['species-H058', ['イヌタデ', 'ミゾソバ']],
   ['species-H074', ['ジャガイモ', 'ナス', 'ホウズキ']],
   ['species-H094', []],
-  ['species-H119', ['イボタ']],
-  ['species-H082', ['ムラサキシキブ']],
+  ['species-H119', ['イボタ類']],
+  ['species-H082', ['ムラサキシキブ類']],
+]);
+
+const originalHostNotes = new Map([
+  ['species-H082', '台湾での記録'],
+  ['species-H119', '中国での記録。原文の学名は Ligustrum sinense'],
 ]);
 
 function normalizePlantName(value) {
@@ -280,7 +270,7 @@ const manualPlantFamilies = new Map([
   ['トリカブト', 'キンポウゲ科'], ['ムラサキシキブ', 'シソ科'],
   ['オオバコ', 'オオバコ科'], ['イヌノフグリ', 'オオバコ科'],
   ['イネ科雑草', 'イネ科'], ['ホオノキ', 'モクレン科'], ['ミツマタ', 'ジンチョウゲ科'],
-  ['ボタンズル', 'キンポウゲ科'], ['オカボ', 'イネ科'], ['タニソバ', 'タデ科'],
+  ['ボタンヅル', 'キンポウゲ科'], ['オカボ', 'イネ科'], ['タニソバ', 'タデ科'],
   ['ホウズキ', 'ナス科'], ['ハマベンケイソウ', 'ムラサキ科'],
   ['オオキバムカシヨモギ', 'キク科'], ['ヒメジオン', 'キク科'],
 ]);
@@ -308,7 +298,7 @@ const preciseHostUse = new Map([
   ['species-H031\u0000トネリコ', ['葉', '幼虫・卵']],
   ['species-H031\u0000イボタ', ['葉', '幼虫・卵']],
   ['species-H031\u0000ハシドイ', ['葉', '幼虫・卵']],
-  ['species-H037\u0000ボタンズル', ['葉', '幼虫・卵']],
+  ['species-H037\u0000ボタンヅル', ['葉', '幼虫・卵']],
   ['species-H051\u0000イネ', ['茎', '幼虫・卵']],
   ['species-H056\u0000テンサイ', ['根', '幼虫']],
   ['species-H017\u0000ヒラミレモン', ['葉', '幼虫・卵']],
@@ -324,7 +314,7 @@ const preciseHostUse = new Map([
   ['species-H089\u0000オドリコソウ', ['葉', '幼虫・卵']],
   ['species-H089\u0000テンニンソウ', ['葉', '幼虫・卵']],
   ['species-H103\u0000ホオノキ', ['葉', '幼虫・卵']],
-  ['species-H113\u0000ギボウシ', ['根', '幼虫']],
+  ['species-H113\u0000ギボウシ類', ['根', '幼虫']],
   ['species-H134\u0000ムラサキシキブ', ['花', '成虫']],
   ['species-H134\u0000オオムラサキシキブ', ['花', '成虫']],
   ['species-H136\u0000オオバコ', ['根', '幼虫']],
@@ -457,7 +447,7 @@ for (const account of accounts) {
   for (const insectId of account.mapping.insect_ids) {
     const plants = plantsForAccount(account, insectId);
     for (const plantName of plants) {
-      const plantFamily = families.get(plantName) || '';
+      const plantFamily = families.get(plantName) || families.get(plantName.replace(/類$/u, '')) || '';
       const [plantPart, lifeStage] = hostUse(insectId, plantName);
       desiredHosts.push({
         insect_id: insectId,
@@ -469,7 +459,7 @@ for (const account of accounts) {
         plant_part: plantPart,
         life_stage: lifeStage,
         reference: SOURCE,
-        notes: '',
+        notes: originalHostNotes.get(insectId) || '',
         account,
       });
     }
@@ -558,7 +548,7 @@ for (const [key, desired] of [...desiredHostByPair.entries()].sort(([left], [rig
       plant_part: desired.plant_part,
       life_stage: desired.life_stage,
       reference: withReference(sourceCandidate.reference, SOURCE),
-      notes: '',
+      notes: desired.notes,
     };
     if (JSON.stringify(sourceCandidate) !== JSON.stringify(after)) {
       hostAction(
@@ -589,7 +579,7 @@ for (const [key, desired] of [...desiredHostByPair.entries()].sort(([left], [rig
       plant_part: desired.plant_part,
       life_stage: desired.life_stage,
       reference: withReference(movedSourceCandidate.reference, SOURCE),
-      notes: '',
+      notes: desired.notes,
     };
     hostAction(
       'move_hostplant',
@@ -610,7 +600,7 @@ for (const [key, desired] of [...desiredHostByPair.entries()].sort(([left], [rig
     plant_part: desired.plant_part,
     life_stage: desired.life_stage,
     reference: SOURCE,
-    notes: '',
+    notes: desired.notes,
   };
   hostAction('add_hostplant', null, after, desired, '原本で明示された食草を追加');
 }

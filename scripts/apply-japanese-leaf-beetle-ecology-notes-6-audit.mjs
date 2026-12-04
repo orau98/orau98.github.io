@@ -21,6 +21,10 @@ const PATHS = {
   hosts: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
   notes: path.join(DATA_ROOT, 'normalized_data/general_notes.csv'),
 };
+const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
+const reviewedHostNotes = new Map(JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8'))
+  .filter(({ file, after }) => file === 'hostplants.csv' && after?.notes)
+  .map(({ id, after }) => [id, after.notes]));
 const CHECK_ONLY = process.argv.includes('--check');
 const unknownArguments = process.argv.slice(2).filter((argument) => argument !== '--check');
 if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArguments.join(', ')}`);
@@ -257,7 +261,7 @@ function validateSourceData(tables, insectTable) {
     }
   }
   for (const row of sourceHosts) {
-    if (row.notes && row.reference === SOURCE) {
+    if (row.notes && row.reference === SOURCE && row.notes !== reviewedHostNotes.get(row.record_id)) {
       throw new Error(`Source6-only host has public editorial residue: ${row.record_id}`);
     }
   }

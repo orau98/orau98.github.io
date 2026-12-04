@@ -28,6 +28,19 @@ test('カミキリ寄主索引は監査済み完全一致だけを採用し、�
     assert.equal(report.safety.new_candidates_require_source_review_before_csv_application, true);
     assert.equal(report.summary.reviewed_derived_alias_overrides, 1);
     for (const [page, ocrName, plant, insectId] of [
+      [727, 'サンテン', 'ナンテン', 'species-22947'],
+      [728, 'リンゴツパキ', 'リンゴツバキ', '7-1'],
+      [734, 'エスラウメ', 'ユスラウメ', 'species-23028'],
+      [735, 'ホリバシャリンバイ', 'ホソバシャリンバイ', 'species-22064'],
+      [738, 'スクノキ', 'ユクノキ', 'species-22866'],
+      [749, 'ミヤマハハン', 'ミヤマハハソ', 'species-22755'],
+      [753, 'エビツル', 'エビヅル', 'species-21916'],
+      [753, 'サンカクジル', 'サンカクヅル', 'species-21892'],
+      [756, 'オキナワススメウリ', 'オキナワスズメウリ', 'species-22559'],
+      [757, 'コシアプラ', 'コシアブラ', 'species-22219'],
+      [759, 'セイヨウキジタ', 'セイヨウキヅタ', 'species-22536'],
+      [770, 'レチンギク', 'アレチノギク', null],
+      [770, 'ヒメムカショモギ', 'ヒメムカシヨモギ', 'species-23048'],
       [732, 'ビク', 'ビワ', 'species-22647'],
       [735, 'ピラカンサ新', 'ピラカンサ類', 'species-22647'],
       [753, 'ブドウ', 'ブドウ類', 'species-22650'],
@@ -35,8 +48,8 @@ test('カミキリ寄主索引は監査済み完全一致だけを採用し、�
     ]) {
       const result = rows.find((row) => row.plant_name === plant && row.insect_id === insectId);
       assert.equal(result?.plant_heading_correction?.printed_page, page);
-      assert.equal(result.plant_heading_correction.ocr_heading.split(' ')[0], ocrName);
-      assert.equal(result.plant_heading_correction.printed_heading.split(' ')[0], plant);
+      assert.equal(result.plant_heading_correction.ocr_heading.split(/[（\s]/u)[0], ocrName);
+      assert.equal(result.plant_heading_correction.printed_heading.split(/[（\s]/u)[0], plant);
     }
     for (const name of ['カザンデマリ', 'ブドウ']) {
       const separateHost = rows.find((row) => row.plant_name === name && row.insect_id === 'species-22647');

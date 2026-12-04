@@ -78,6 +78,14 @@ function makePendingFixture() {
     writeRows(filePath, parsed.header, rows, Boolean(parsed.bom));
   };
 
+  const hostDecisions = JSON.parse(fs.readFileSync(
+    path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json'), 'utf8',
+  )).filter(({ file, source }) => file === 'hostplants.csv' && source.includes(SOURCE));
+  reverseTableActions(path.join(normalizedDir, 'hostplants.csv'), 'record_id', hostDecisions.map((decision) => ({
+    before: decision.before && { record_id: decision.id, ...decision.before },
+    after: decision.after && { record_id: decision.id, ...decision.after },
+  })));
+
   // The final repository intentionally applies the canonical-taxonomy merge
   // after source6. Rewind that downstream audit first so this fixture tests
   // source6 at its documented point in the ordered migration chain.
@@ -140,6 +148,13 @@ test('the original-PDF ledger covers every source6 account and seals only object
   assert.equal(accounts.length, 112);
   assert.ok(accounts.every((account) => account.verification_status === 'original_pdf_page_verified'));
   assert.ok(accounts.every((account) => account.current_insect_ids));
+  const rawThistle = accounts.find((account) => account.source_account_id === 'H6-003');
+  assert.equal(rawThistle.accepted_host_memberships, 'species-H005:アザミ類');
+  const clematisAccounts = accounts.filter((account) => account.source_food_text.includes('ボタンズル'));
+  assert.equal(clematisAccounts.length, 3);
+  assert.ok(clematisAccounts.every((account) => account.accepted_host_memberships.includes(':ボタンヅル')));
+  const privet = accounts.find((account) => account.source_account_id === 'H6-091');
+  assert.equal(privet.accepted_host_memberships, 'species-H119:イボタ類');
   const approvedNotes = audit.note_actions.map((action) => action.after).filter(Boolean);
   assert.equal(
     approvedNotes.some((row) => /と思われ|可能性|情報はない|不明である/u.test(row.content)),

@@ -13,12 +13,12 @@ const ROOT = path.join(path.dirname(__filename), '..');
 
 const SOURCE = '日本の冬尺蛾';
 const EXPECTED_VERSION = 'japanese-winter-geometrid-all-notes-v1-2026-07-12';
-const EXPECTED_LEDGER_SHA256 = 'e55e637d36e29ac04ba4776196df951f7cf1ef42ed0197a23c24638a1912bb0b';
+const EXPECTED_LEDGER_SHA256 = '7a678b4d1bb962a381aa9bcb60e804637264de1efc0730dfc99e3fa83b244b9a';
 const EXPECTED_PDF_SHA256 = '7f11b77cd05835aa39d4e45dd5130ad58824e40ac0ba782a48d4ac920504d992';
 const EXPECTED_PDF_PAGES = 9;
 const EXPECTED_ACTIONS = new Map([
-  ['replace_note', 9],
-  ['verify_and_add_page', 61],
+  ['replace_note', 10],
+  ['verify_and_add_page', 60],
 ]);
 const INFERENCE_PATTERN = /可能性|かもしれな|思われ|おそらく|恐らく|推測|らしい|と考えられ/;
 const COLLECTOR_GUIDANCE_PATTERN = /採集難易度|採集は(?:非常に)?困難|採集が困難|ピークを掴めば/;
@@ -241,7 +241,10 @@ for (const auditRow of audit.rows) {
     && (
       isFollowUp(row) || (
         row.values[indexes.content] === auditRow.old_content
-        && (row.values[indexes.page] || '') === auditRow.old_page
+        && (
+          (row.values[indexes.page] || '') === auditRow.old_page
+          || row.values[indexes.page] === auditRow.previously_approved_page
+        )
       )
       || (
         row.values[indexes.content] === auditRow.approved_content

@@ -190,6 +190,13 @@ test('Scolytinae Kabe ledger covers 50 exact-binomial accounts and separates dir
   assert.ok(audit.accounts.every((account) => account.evidence_status === 'original_pdf_visual_confirmed'));
   assert.equal(audit.source.sha256, '1964fac26604728349a195d5b6f02e329499eec6da1d8b8484442c864a332c22');
   assert.equal(audit.source.method_page, 12);
+  const maples = audit.accounts.flatMap((account) => account.accepted_hosts
+    .filter((host) => host.source_name === 'カエデ')
+    .map((host) => [account.printed_page, host.locations, host.plant_name]));
+  assert.deepEqual(maples, [
+    [76, '日光', 'カエデ属'],
+    [210, '安倉', 'カエデ属'],
+  ]);
 });
 
 test('Scolytinae Kabe apply adds 52 direct hosts and 25 objective notes byte-idempotently', () => {

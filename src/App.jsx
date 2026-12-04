@@ -44,7 +44,7 @@ import {
 import {
   buildPlantPath,
   EXPLORER_ROUTE_CONFIGS,
-  FORMER_PLANT_ROUTES,
+  getFormerPlantTarget,
   INSECT_COLLECTION_KEYS,
   INSECT_DETAIL_ROUTE_PATTERNS,
   isExplorerRoutePath,
@@ -124,6 +124,7 @@ function App({ onProfileHydrated } = {}) {
   const [aphids, setAphids] = useState([]);
   const [hostPlants, setHostPlants] = useState({});
   const [flowerVisitPlants, setFlowerVisitPlants] = useState({});
+  const [deadLeafPlants, setDeadLeafPlants] = useState({});
   const [plantDetails, setPlantDetails] = useState({});
   const [loading, setLoading] = useState(true);
   // 初回データ読み込みの実進捗（LoadingBarに渡す。0-100）
@@ -423,6 +424,7 @@ function App({ onProfileHydrated } = {}) {
             if (plants.hostPlants) setHostPlants(plants.hostPlants);
             if (plants.plantDetails) setPlantDetails(plants.plantDetails);
             if (plants.flowerVisitPlants) setFlowerVisitPlants(plants.flowerVisitPlants);
+            if (plants.deadLeafPlants) setDeadLeafPlants(plants.deadLeafPlants);
           },
           onState: (state) => {
             setPartitionState(state);
@@ -568,7 +570,7 @@ function App({ onProfileHydrated } = {}) {
   // （ページを描く時点で揃っていれば、解説が後から差し込まれて表示がずれない）
   const plantRoute = matchPath('/plant/:plantName', stripLocalePrefix(location.pathname));
   const requestedPlantName = decodeRouteParam(plantRoute?.params?.plantName).trim();
-  const correctedPlantName = FORMER_PLANT_ROUTES.get(requestedPlantName)?.currentName;
+  const correctedPlantName = getFormerPlantTarget(requestedPlantName, locale);
   const plantProfileName = correctedPlantName || requestedPlantName;
   useEffect(() => {
     if (plantProfileName) prefetchPlantProfile(plantProfileName, plantDetails?.[plantProfileName]?.profile);
@@ -662,6 +664,7 @@ function App({ onProfileHydrated } = {}) {
     aphids,
     hostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails,
     theme,
     setTheme,
@@ -684,6 +687,7 @@ function App({ onProfileHydrated } = {}) {
     aphids,
     hostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails,
     theme,
     locale,

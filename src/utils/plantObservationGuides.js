@@ -1,3 +1,4 @@
+import { isNamedDeadLeafRecord } from './hostResource.js';
 import { normalizePlantKey } from './plantNameUtils.js';
 
 // Examples name a specific insect, plant part and, where the source states it,
@@ -107,13 +108,14 @@ export function getPlantObservationGuide(plantName, insects) {
       const records = insect?.hostPlantsDetailed;
       // 個別記録の部位と段階は静的ページの生成時に確認する。画面の軽量一覧には
       // 部位・段階が入らないため、同じIDと寄主名で、生成時に確認した例をたどる。
+      const catalogPlants = isNamedDeadLeafRecord({ name: plantName, plantPart: part }) ? insect?.deadLeafPlants : insect?.hostPlants;
       const hasRecord = Array.isArray(records)
         ? records.some((record) => record?.reference &&
           normalizePlantKey(record.displayName || record.name || record.plant) === plantName &&
           record.plantPart === part &&
           (!stage || record.lifeStage === stage))
-        : insect?._detail === false && Array.isArray(insect.hostPlants) &&
-          insect.hostPlants.some((host) => normalizePlantKey(host) === plantName);
+        : insect?._detail === false && Array.isArray(catalogPlants) &&
+          catalogPlants.some((host) => normalizePlantKey(host) === plantName);
       return hasRecord ? insect : null;
     }).filter(Boolean),
   })).filter((section) => section.insects.length > 0);

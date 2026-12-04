@@ -753,7 +753,8 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-114-togashi-1982',
-    references: ["富樫一次 (1982)"],
+    references: ["富樫一次 (1983) 蛾類通信120:315-316"],
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj120.pdf#page=3',
     type: 'article',
     title: '石川県産蛾類の食草 1',
     authors: ['富樫一次'],
@@ -818,7 +819,8 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-121-togashi-1983',
-    references: ["富樫一次 (1983)"],
+    references: ["富樫一次 (1983) 蛾類通信121:332-334"],
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=4',
     type: 'article',
     title: '石川県産蛾類の食草 2',
     authors: ['富樫一次'],
@@ -1551,6 +1553,18 @@ export const bibliography = [
     pages: '83-84'
   },
   {
+    key: 'ga-tsushin-188-nakamura-kudo-naito-1996',
+    references: ['中村正直・工藤広悦・内藤孝之助 (1996) 蛾類通信188号'],
+    type: 'article',
+    title: 'ヌマガヤ（イネ科）を喰うヤガ科3種の幼虫',
+    authors: ['中村正直', '工藤広悦', '内藤孝之助'],
+    year: '1996',
+    journal: '蛾類通信',
+    issue: '188',
+    pages: '205-209',
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj188.pdf#page=7'
+  },
+  {
     key: 'ga-tsushin-190-shimbo-1996',
     references: ["神保一義・中谷正彦・小木広行 (1996)"],
     type: 'article',
@@ -1563,10 +1577,11 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-191-nakamura-kudo-1996',
-    references: ["中村正直 (1996)", "中村正直, 工藤広悦, 内孝之助 (1996)"],
+    references: ["中村正直 (1996)"],
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj191.pdf#page=3',
     type: 'article',
     title: 'ホソバスズメ幼虫の確認',
-    authors: ['中村正直', '工藤広悦', '内孝之助'],
+    authors: ['中村正直'],
     year: '1996',
     journal: '蛾類通信',
     issue: '191',

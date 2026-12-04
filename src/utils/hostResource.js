@@ -1,3 +1,15 @@
+export const NON_PLANT_RESOURCE_NAMES = new Set([
+  'ヤマアリ類の巣材の一部',
+  '巣材',
+  '落葉',
+  '魚粉',
+  '羽毛',
+  '動物の毛皮',
+  '毛織物',
+  'シリアル食品',
+  '食用の豆類',
+]);
+
 const NON_PLANT_RESOURCE_PATTERNS = [
   /枯(?:れ)?(?:葉|木|枝|草|ススキ|果)/,
   /朽ち(?:木|葉|た)/,
@@ -12,11 +24,21 @@ const NON_PLANT_RESOURCE_PATTERNS = [
 export const isNonPlantResourceName = (value = '') => {
   const name = String(value || '').trim();
   if (!name) return false;
-  return NON_PLANT_RESOURCE_PATTERNS.some((pattern) => pattern.test(name));
+  return NON_PLANT_RESOURCE_NAMES.has(name) || NON_PLANT_RESOURCE_PATTERNS.some((pattern) => pattern.test(name));
 };
 
-export const getHostResourceType = (value = '') =>
-  isNonPlantResourceName(value) ? 'substrate' : 'plant';
+const deadLeaves = (part) => /^(?:枯れ?葉|落ち?葉)$/.test(String(part || '').trim());
+const unidentifiedPlants = new Set(['不明', '不詳', '植物', '樹木', '広葉樹', '針葉樹', '草本', '落葉樹', '常緑樹']);
+
+export const isNamedDeadLeafRecord = (record = {}) => {
+  const name = String(record.name || record.plant_name || '').trim();
+  return Boolean(name) && deadLeaves(record.plantPart || record.plant_part)
+    && !unidentifiedPlants.has(name) && !isNonPlantResourceName(name);
+};
+
+export const getHostResourceType = (name = '', plantPart = '') =>
+  isNonPlantResourceName(name) || deadLeaves(plantPart) ? 'substrate' : 'plant';
 
 export const isPlantHostRecord = (record) =>
-  !record || record.resourceType !== 'substrate';
+  !record || (record.resourceType !== 'substrate' &&
+    getHostResourceType(record.name || record.plant_name, record.plantPart || record.plant_part) === 'plant');

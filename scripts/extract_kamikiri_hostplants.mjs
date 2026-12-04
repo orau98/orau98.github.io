@@ -47,10 +47,23 @@ function normalize(s) {
 
 // 原紙で確認した植物見出し。別のページや別資料の同じ和名には適用しない。
 const REVIEWED_PLANT_HEADINGS = new Map([
+  ['197:サンテン Nandina domestica', { page: 727, heading: 'ナンテン Nandina domestica' }],
+  ['198:リンゴツパキ（ヤクシマツバキ） Camelia japorica yar, macrocarpa', { page: 728, heading: 'リンゴツバキ（ヤクシマツバキ） Camellia japonica var. macrocarpa' }],
   ['200:ビク Eriobotraiaponica', { page: 732, heading: 'ビワ Eriobotrya japonica' }],
   ['201:ピラカンサ新 Pyracantha spp. 植栽', { page: 735, heading: 'ピラカンサ類 Pyracantha spp. 植栽' }],
+  ['201:エスラウメ Prunus tomeniosd', { page: 734, heading: 'ユスラウメ Prunus tomentosa 植栽（原産地：中国）' }],
+  ['201:ホリバシャリンバイ Riaphialepis umbellata war， liakineasis', { page: 735, heading: 'ホソバシャリンバイ Rhaphiolepis umbellata var. liukiuensis' }],
+  ['203:スクノキ（ミヤマフジキ） Cladrustis sikokiena', { page: 738, heading: 'ユクノキ（ミヤマフジキ） Cladrastis sikokiana' }],
+  ['208:ミヤマハハン（ミヤマホウソ） Meliesma tenais', { page: 749, heading: 'ミヤマハハソ（ミヤマホウソ） Meliosma tenuis' }],
   ['210:ブドウ Vitaceae spp.', { page: 753, heading: 'ブドウ類 Vitaceae spp.' }],
+  ['210:エビツル Vitis ficifnlia var. lobaia', { page: 753, heading: 'エビヅル Vitis ficifolia var. lobata' }],
+  ['210:サンカクジル（ギョウジャノミズ） Vits fiexuesa', { page: 753, heading: 'サンカクヅル（ギョウジャノミズ） Vitis flexuosa' }],
+  ['212:オキナワススメウリ Dipleyedos palmatus', { page: 756, heading: 'オキナワスズメウリ Diplocyclos palmatus' }],
+  ['212:コシアプラ Actnthopanar sciadophylloides', { page: 757, heading: 'コシアブラ Acanthopanax sciadophylloides' }],
   ['213:キツタ類 Hedera spp.', { page: 759, heading: 'キヅタ類 Hedera spp.' }],
+  ['213:セイヨウキジタ Hedera helix 植栽（原産地：ヨーロッパ）', { page: 759, heading: 'セイヨウキヅタ Hedera helix 植栽（原産地：ヨーロッパ）' }],
+  ['219:レチンギク Conyzu bomarienst.', { page: 770, heading: 'アレチノギク Conyza bonariensis 帰化（原産地：南アメリカ）' }],
+  ['219:ヒメムカショモギ Eriseron canadensis 帰化（原産地：北アメリカ）', { page: 770, heading: 'ヒメムカシヨモギ Erigeron canadensis 帰化（原産地：北アメリカ）' }],
 ]);
 
 const PLANT_NAME_CORRECTIONS = new Map([

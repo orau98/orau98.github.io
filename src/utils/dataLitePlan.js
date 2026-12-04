@@ -1,4 +1,4 @@
-import { buildFlowerVisitMap } from './flowerVisitPlants.js';
+import { buildDeadLeafMap, buildFlowerVisitMap } from './flowerVisitPlants.js';
 import {
   getImmediateInsectCollectionKeys,
   getInsectDetailCollectionKey,
@@ -64,11 +64,11 @@ export const normalizeDatasetPayload = (data = {}) => {
     (key) => (Array.isArray(data[key]) ? data[key] : []),
   );
   const hostPlants = data.hostPlants || {};
+  const insects = INSECT_COLLECTION_KEYS.flatMap((key) => collections[key]);
+  const deadLeafPlants = data.deadLeafPlants || buildDeadLeafMap(insects);
   const flowerVisitPlants =
     data.flowerVisitPlants ||
-    buildFlowerVisitMap(
-      INSECT_COLLECTION_KEYS.flatMap((key) => collections[key]),
-    );
+    buildFlowerVisitMap(insects);
   const hasAny =
     INSECT_COLLECTION_KEYS.reduce(
       (total, key) => total + collections[key].length,
@@ -79,6 +79,7 @@ export const normalizeDatasetPayload = (data = {}) => {
     collections,
     hostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails: data.plantDetails || {},
     summaryCounts: data.summaryCounts || null,
     hasAny,
@@ -89,10 +90,12 @@ export const normalizePlantPartitions = ({
   hostMap,
   plantDetails,
   flowerVisitPlants,
+  deadLeafPlants,
 } = {}) => {
   if (!hostMap || typeof hostMap !== 'object') return null;
   return {
     hostMap,
+    deadLeafPlants: deadLeafPlants && typeof deadLeafPlants === 'object' ? deadLeafPlants : {},
     plantDetails:
       plantDetails && typeof plantDetails === 'object' ? plantDetails : {},
     flowerVisitPlants:

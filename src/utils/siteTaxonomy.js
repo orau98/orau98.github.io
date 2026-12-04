@@ -243,22 +243,7 @@ export const buildPlantMetaPagePath = (
   );
 };
 
-// Previously published plant URLs. Keep OCR spellings out of botanical aliases and search data.
-export const FORMER_PLANT_ROUTES = new Map([
-  ['ピラカンサ新', { currentName: 'ピラカンサ類', formerFamily: 'バラ科' }],
-  ['ピラカンサ', { currentName: 'ピラカンサ類', formerFamily: 'バラ科' }],
-  ['ビク', { currentName: 'ビワ', formerFamily: 'バラ科' }],
-  ['キツタ類', { currentName: 'キヅタ類', formerFamily: 'ウコギ科' }],
-]);
-
-// Old Japanese metadata also had family-qualified filenames. These are published paths,
-// so they retain their historical family even if the accepted classification changes.
-export function getFormerPlantMetaPaths(previousName, locale) {
-  const route = FORMER_PLANT_ROUTES.get(previousName);
-  if (!route) return [];
-  if (locale === 'en') return [`en/meta/plant/${previousName}.html`];
-  return [`meta/plant/${previousName}.html`, `meta/plant/${previousName}(${route.formerFamily}).html`];
-}
+export { FORMER_PLANT_ROUTES, getFormerPlantMetaPaths, getFormerPlantTarget } from './formerPlantRoutes.js';
 
 export const buildPlantPath = (plantName, locale = DEFAULT_LOCALE) => {
   if (!plantName) return localizePath('/plant', locale);

@@ -17,7 +17,7 @@ export const normalizeHostRecord = (row = {}) => {
     lifeStage: (row.life_stage || '').trim(),
     reference: (row.reference || '').trim(),
     notes: getPublicHostPlantNote(row.notes || '', name),
-    resourceType: getHostResourceType(name),
+    resourceType: getHostResourceType(name, row.plant_part),
     isDetailed: true,
   };
   return { ...record, isFlowerVisit: isFlowerVisitRecord(record) };

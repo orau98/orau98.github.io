@@ -60,10 +60,26 @@ test('再確認した寄主記録と掲載頁を保持する', () => {
 test('宮古島の枯れ葉食とリュウキュウハマキの同定根拠を区別する', () => {
   const reared = normalizeHostRecord(records.get('host-recheck-1837-shimaguwa'));
   const pupalId = normalizeHostRecord(records.get('host-recheck-1837-adan'));
+  assert.equal(reared.name, 'シマグワ');
+  assert.equal(pupalId.name, 'アダン');
+  assert.equal(reared.plantPart, '枯れ葉');
+  assert.equal(pupalId.plantPart, '枯れ葉');
   assert.equal(reared.resourceType, 'substrate');
   assert.equal(pupalId.resourceType, 'substrate');
   assert.match(reared.notes, /1頭が羽化/);
   assert.match(pupalId.notes, /羽化せず、蛹の形態/);
+});
+
+test('富樫の旧同定を現在のネグロヒメハマキの食草に確定しない', () => {
+  assert.equal(records.has('host-ok23-20260711-0004'), false);
+  const noteCsv = read('../normalized_data/general_notes.csv');
+  assert.equal(read('../public/general_notes.csv'), noteCsv);
+  const note = Papa.parse(noteCsv, { header: true, skipEmptyLines: true }).data
+    .find((row) => row.record_id === 'note-jhj120-gypsonoma-identification');
+  assert.equal(note?.insect_id, 'species-2218');
+  assert.equal(note.note_type, '生態情報');
+  assert.match(note.content, /カワラハンノキ.*Gypsonoma distincta/);
+  assert.match(note.content, /確認されていません/);
 });
 
 test('分類改訂で別種や別亜種とされた寄主を移さない', () => {
