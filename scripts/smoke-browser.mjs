@@ -559,8 +559,20 @@ async function checkObservationMaps(browser, origin) {
       }
       if (await japan.isVisible()) throw new Error('比較する種の変更で全国表示が解除された');
       await section.getByRole('button', { name: 'サンショウの観察範囲を表示' }).click();
-      await region.locator('img.leaflet-tile-loaded[src*="tile.openstreetmap.org/9/"]').first().waitFor();
-      await japan.waitFor();
+      // The public area link reports the actual Leaflet viewport independently of tile loading.
+      const areaLink = section.locator('a[href*="taxon_id=145586"][href*="swlat="]');
+      try {
+        await areaLink.waitFor({ state: 'visible', timeout: 5000 });
+        const params = new URL(await areaLink.getAttribute('href')).searchParams;
+        const [south, west, north, east] = ['swlat', 'swlng', 'nelat', 'nelng'].map(key => Number(params.get(key)));
+        if (!(south < 28.3 && north > 28.3 && west < 129.4 && east > 129.4 && north - south < 3)) {
+          throw new Error('サンショウの地点を中心に拡大できない: ' + params);
+        }
+        await japan.waitFor({ state: 'visible', timeout: 5000 });
+      } catch (error) {
+        throw new Error(error.message + ' — ' + await section.innerText() + ' / OSM zoom: ' +
+          [...new Set(baseTiles.map(t => t.zoom))].join(','));
+      }
       if (!baseTiles.length || baseTiles.some(({ zoom, x, y }) => x < 0 || x >= 2 ** zoom || y < 0 || y >= 2 ** zoom)) {
         throw new Error('背景地図が地球の範囲外のタイルを要求した');
       }
