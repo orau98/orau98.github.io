@@ -19,6 +19,19 @@ test('actual App: insect → plant is equivalent to direct plant, with all seven
   app.dispose(); direct.dispose();
 });
 
+test('actual App: former plant names use the corrected route in each language', async (t) => {
+  const app = await createAppHarness('/');
+  t.after(() => app.dispose());
+  for (const prefix of ['', '/en']) {
+    const plantRoute = (name) => `${prefix}/plant/${encodeURIComponent(name)}/`;
+    await app.navigate(plantRoute('ピラカンサ新'));
+    assert.equal(app.redirect().to.pathname, plantRoute('ピラカンサ類'));
+    assert.equal(app.redirect().replace, true);
+    await app.navigate(plantRoute('ブドウ'));
+    assert.equal(app.redirect(), null);
+  }
+});
+
 test('actual App: home → plant loads plant maps and insect → quiz loads all catalogs', async () => {
   const app = await createAppHarness('/');
   await app.navigate('/plant/test/');

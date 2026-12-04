@@ -112,6 +112,69 @@ test('共有台帳のrecord_idが壊れていたら正規化CSVを一切変更�
   }
 });
 
+test('再監査前の寄主見出しを修正し、既存のキヅタ類との重複を残さない', () => {
+  const dataRoot = createTemporaryDataRoot();
+  const hostsPath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+  try {
+    const before = hashes(dataRoot);
+    const current = fs.readFileSync(hostsPath, 'utf8');
+    const oldNames = new Map([
+      ['ピラカンサ類', 'ピラカンサ新'], ['ビワ', 'ビク'],
+      ['ブドウ類', 'ブドウ'], ['キヅタ類', 'キツタ類'],
+    ]);
+    const reviewedRecords = /^(?:hostplant-kamikiri-audit-20260625-(?:008[0-4]|0169|066[4-9]|0670)|host-kamikiri-shared-(?:3e713221fa8c|28706fd7167e|2c16a890ae00|7b33f70844bf|49949ea89c7f)|hostplant-912847),[^\r\n]+/gm;
+    let restored = 0;
+    const old = current.replace(reviewedRecords, (row) => {
+      const fields = row.split(',');
+      assert.equal(fields.length, 9);
+      assert.ok(oldNames.has(fields[2]));
+      fields[2] = fields[0] === 'hostplant-912847' ? 'ピラカンサ' : oldNames.get(fields[2]);
+      fields[8] = '';
+      restored += 1;
+      return fields.join(',');
+    });
+    assert.equal(restored, 19);
+    const oldIvy = [
+      'hostplant-908857,species-22594,キヅタ類,ウコギ科,文献,,幼虫,日本産カミキリムシ,',
+      'hostplant-911965,species-22596,キヅタ類,ウコギ科,文献,,幼虫,日本産カミキリムシ,基亜種(サタサビカミキリ)のデータに基づく',
+      'hostplant-911967,species-22598,キヅタ類,ウコギ科,文献,,幼虫,日本産カミキリムシ,基亜種(サタサビカミキリ)のデータに基づく',
+    ];
+    fs.writeFileSync(hostsPath, old + oldIvy.join('\r\n') + '\r\n');
+    const result = spawnSync(process.execPath, ['scripts/apply-kamikiri-literature-audit.mjs'], {
+      cwd: process.cwd(),
+      env: { ...process.env, KAMIKIRI_LITERATURE_DATA_ROOT: dataRoot },
+      encoding: 'utf8',
+    });
+    assert.equal(result.status, 0, result.stderr);
+    assert.deepEqual(hashes(dataRoot), before);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
+test('ピラカンサの旧記録に別の備考があれば上書きしない', () => {
+  const dataRoot = createTemporaryDataRoot();
+  const hostsPath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+  try {
+    const current = fs.readFileSync(hostsPath, 'utf8');
+    const updated = current.replace(/^(hostplant-912847,species-1150),ピラカンサ類,([^\r\n]+),原文の寄主名は[^\r\n]+/m,
+      '$1,ピラカンサ,$2,別の観察で確認された情報');
+    assert.notEqual(updated, current);
+    fs.writeFileSync(hostsPath, updated);
+    const before = hashes(dataRoot);
+    const result = spawnSync(process.execPath, ['scripts/apply-kamikiri-literature-audit.mjs'], {
+      cwd: process.cwd(),
+      env: { ...process.env, KAMIKIRI_LITERATURE_DATA_ROOT: dataRoot },
+      encoding: 'utf8',
+    });
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /hostplant-912847: reviewed host note gained additional evidence/);
+    assert.deepEqual(hashes(dataRoot), before);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
 test('監査適用は再実行しても同じCSVを生成する', () => {
   const dataRoot = createTemporaryDataRoot();
   try {

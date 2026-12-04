@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { splitInsectScientificName } from '../src/utils/insectScientificName.js';
-import { getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { slugifyScientificLabel } from './lib/englishNaming.mjs';
 import { loadKamikiriMergedTaxonRedirects } from './lib/kamikiriAuditRedirects.mjs';
 import {
@@ -434,6 +434,30 @@ for (const [mapName, routeMap] of Object.entries(englishRouteMaps)) {
       `${mapName} route map target must be indexable: ${key} -> ${href}`,
     );
   }
+}
+
+const plantSeoRoutes = readDistJson('assets/data-lite/plant-seo-routes.json');
+for (const locale of ['ja', 'en']) {
+  const prefix = locale === 'en' ? 'en/' : '';
+  const plantSitemap = readDistText(locale === 'en' ? 'sitemap-en-plant.xml' : 'sitemap-plant.xml');
+  for (const [formerName, { currentName }] of FORMER_PLANT_ROUTES) {
+    const target = buildPlantPath(currentName, locale);
+    assert(!plantSitemap.includes(buildPlantPath(formerName, locale)), `Retired plant leaked into sitemap: ${formerName}`);
+    assert(!Object.hasOwn(plantSeoRoutes[locale], formerName), `Retired plant still listed: ${formerName}`);
+    assert(plantSeoRoutes[locale][currentName]?.canonicalName === currentName, `Missing canonical plant: ${target}`);
+    for (const entry of [`plant/${formerName}/index.html`, `meta/plant/${formerName}.html`]) {
+      const html = readDistText(prefix + entry);
+      assert(html.includes(`rel="canonical" href="https://orau98.github.io${target}"`)
+        && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+      `Retired plant URL must open ${target}: ${prefix}${entry}`);
+    }
+  }
+}
+
+const pyracanthaPage = readDistText('plant/ピラカンサ類/index.html');
+for (const [type, name] of [['longhornbeetle', 'ルリカミキリ'], ['moth', 'ヒロバミツボシキバガ']]) {
+  assert(pyracanthaPage.includes(`href="/${type}/${encodeURIComponent(name)}/"`),
+    `ピラカンサ類 must link to its recorded insect: ${name}`);
 }
 
 const exactScientificPlantLinkCases = [

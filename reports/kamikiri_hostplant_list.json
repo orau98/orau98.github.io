@@ -55553,7 +55553,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ビク",
+      "plant_name": "ビワ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 200,
@@ -55562,6 +55562,11 @@
         733
       ],
       "source_ocr_line": 18916,
+      "plant_heading_correction": {
+        "ocr_heading": "ビク Eriobotraiaponica",
+        "printed_heading": "ビワ Eriobotrya japonica",
+        "printed_page": 732
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -55573,7 +55578,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ビク",
+      "plant_name": "ビワ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 200,
@@ -55582,6 +55587,11 @@
         733
       ],
       "source_ocr_line": 18916,
+      "plant_heading_correction": {
+        "ocr_heading": "ビク Eriobotraiaponica",
+        "printed_heading": "ビワ Eriobotrya japonica",
+        "printed_page": 732
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -55593,7 +55603,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ビク",
+      "plant_name": "ビワ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 200,
@@ -55602,6 +55612,11 @@
         733
       ],
       "source_ocr_line": 18916,
+      "plant_heading_correction": {
+        "ocr_heading": "ビク Eriobotraiaponica",
+        "printed_heading": "ビワ Eriobotrya japonica",
+        "printed_page": 732
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -55613,7 +55628,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ビク",
+      "plant_name": "ビワ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 200,
@@ -55622,6 +55637,11 @@
         733
       ],
       "source_ocr_line": 18916,
+      "plant_heading_correction": {
+        "ocr_heading": "ビク Eriobotraiaponica",
+        "printed_heading": "ビワ Eriobotrya japonica",
+        "printed_page": 732
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -55633,7 +55653,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ビク",
+      "plant_name": "ビワ",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 200,
@@ -55642,6 +55662,11 @@
         733
       ],
       "source_ocr_line": 18916,
+      "plant_heading_correction": {
+        "ocr_heading": "ビク Eriobotraiaponica",
+        "printed_heading": "ビワ Eriobotrya japonica",
+        "printed_page": 732
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -58641,7 +58666,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ピラカンサ新",
+      "plant_name": "ピラカンサ類",
       "plant_family": "バラ科",
       "is_new": false,
       "source_pdf_page": 201,
@@ -58650,6 +58675,11 @@
         735
       ],
       "source_ocr_line": 19090,
+      "plant_heading_correction": {
+        "ocr_heading": "ピラカンサ新 Pyracantha spp. 植栽",
+        "printed_heading": "ピラカンサ類 Pyracantha spp. 植栽",
+        "printed_page": 735
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75632,7 +75662,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75641,6 +75671,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75652,7 +75687,7 @@
       "matched_name": "チャイロチビヒラタカミキリ",
       "match_score": 1,
       "match_method": "exact_derived_base_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": true,
       "source_pdf_page": 210,
@@ -75661,6 +75696,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": "kamikiri-derived-base-192-220-0272",
       "audit_decision": "needs_review",
@@ -75672,7 +75712,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75681,6 +75721,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75692,7 +75737,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75701,6 +75746,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75712,7 +75762,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75721,6 +75771,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75732,7 +75787,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75741,6 +75796,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75752,7 +75812,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75761,6 +75821,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -75772,7 +75837,7 @@
       "matched_name": null,
       "match_score": 1,
       "match_method": "exact_japanese_name",
-      "plant_name": "ブドウ",
+      "plant_name": "ブドウ類",
       "plant_family": "ブドウ科",
       "is_new": false,
       "source_pdf_page": 210,
@@ -75781,6 +75846,11 @@
         753
       ],
       "source_ocr_line": 20061,
+      "plant_heading_correction": {
+        "ocr_heading": "ブドウ Vitaceae spp.",
+        "printed_heading": "ブドウ類 Vitaceae spp.",
+        "printed_page": 753
+      },
       "manual_correction": false,
       "audit_id": null,
       "audit_decision": null,
@@ -80022,7 +80092,7 @@
       "matched_name": "サタサビカミキリ",
       "match_score": 1,
       "match_method": "exact_derived_base_name",
-      "plant_name": "キツタ類",
+      "plant_name": "キヅタ類",
       "plant_family": "ウコギ科",
       "is_new": true,
       "source_pdf_page": 213,
@@ -80031,6 +80101,11 @@
         759
       ],
       "source_ocr_line": 20377,
+      "plant_heading_correction": {
+        "ocr_heading": "キツタ類 Hedera spp.",
+        "printed_heading": "キヅタ類 Hedera spp.",
+        "printed_page": 759
+      },
       "manual_correction": false,
       "audit_id": "kamikiri-derived-base-192-220-0284",
       "audit_decision": "needs_review",

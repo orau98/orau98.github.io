@@ -18,6 +18,7 @@ const E = encodeURIComponent;
 
 // 画面ごとに「表示されるまで待つ文字」を決める
 export const PAGES = [
+  { name: 'ピラカンサの旧URL', path: '/plant/' + E('ピラカンサ新') + '/?from=bookmark', waitFor: 'ルリカミキリ', formerPlant: true },
   { name: 'ホトケノザの関係図', path: '/plant/' + E('ホトケノザ') + '/', waitFor: 'この植物に関わる昆虫', network: { section: '#plant-network', neighbor: 'ユキヤナギアブラムシ' } },
   { name: 'ユキヤナギアブラムシの関係図', path: '/aphid/' + E('ユキヤナギアブラムシ') + '/', waitFor: '食草ネットワーク', network: { section: '#food-web', neighbor: 'ホトケノザ' } },
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
@@ -236,6 +237,25 @@ async function checkPage(browser, origin, page, viewport) {
       if (expected[key] !== rendered[key]) {
         problems.push(`SEO情報（${key}）が静的HTMLと違う: 「${expected[key]}」→「${rendered[key]}」`);
       }
+    }
+  }
+  if (page.formerPlant) {
+    const target = `/plant/${E('ピラカンサ類')}/`;
+    if (new URL(tab.url()).pathname !== target || new URL(tab.url()).search !== '?from=bookmark') {
+      problems.push('古いブックマークからピラカンサ類に移動できない');
+    }
+    // A history entry within the current document goes through React Router instead of the static shell.
+    await tab.evaluate((oldPath) => {
+      window.history.pushState(null, '', oldPath);
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    }, `/plant/${E('ピラカンサ')}/?from=history#plant-network`);
+    try {
+      await tab.waitForURL(origin + target + '?from=history#plant-network', { timeout: 10000 });
+      for (const name of ['ヒロバミツボシキバガ', 'ルリカミキリ']) {
+        await tab.locator('#related-insects').getByRole('link', { name: new RegExp(name) }).first().waitFor({ timeout: 10000 });
+      }
+    } catch {
+      problems.push('履歴からピラカンサ類に戻ると蛾の記録またはURLの位置情報が失われる');
     }
   }
   if (page.plantTaxonomy) {

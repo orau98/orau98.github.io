@@ -42,13 +42,15 @@ const graphiumRows = insectRows.filter((match) => match[1].includes('アオス�
 assert.equal(graphiumRows.length, 1, 'one insect row per species, regardless of source count');
 assert.match(graphiumRows[0][1], /<div class="plant-use">成虫の訪花<\/div>/);
 let checked = 0;
-for (const name of fs.readdirSync(path.join(dist, 'meta/plant'))) {
+const plantPages = path.resolve('public/meta/plant');
+for (const name of fs.readdirSync(plantPages)) {
   if (!name.endsWith('.html')) continue;
-  const html = fs.readFileSync(path.join('public/meta/plant', name), 'utf8');
+  const html = fs.readFileSync(path.join(plantPages, name), 'utf8');
   if (!html.includes('class="plant-use"')) continue;
   assert.doesNotMatch(html, /<div class="plant-use">\s*<\/div>/, `unclassified relation in ${name}`);
   checked += 1;
 }
+assert.ok(checked > 0, 'plant usage is present on generated plant pages');
 const fruit = read('guides/categories/fruit-trees.html');
 assert.match(fruit, /<link rel="canonical" href="https:\/\/orau98.github.io\/plant\/">/);
 assert.match(fruit, /content="0;url=https:\/\/orau98.github.io\/plant\/"/);

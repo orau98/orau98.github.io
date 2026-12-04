@@ -583,8 +583,9 @@ function unparseRecord(values) {
   return Papa.unparse([values], { newline: '' });
 }
 
-function buildRewrittenCsv(filePath, requiredColumns, transform, appendRows = []) {
-  const source = fs.readFileSync(filePath, 'utf8');
+function buildRewrittenCsv(
+  filePath, requiredColumns, transform, appendRows = [], source = fs.readFileSync(filePath, 'utf8'),
+) {
   const hasBom = source.charCodeAt(0) === 0xfeff;
   const body = hasBom ? source.slice(1) : source;
   const entries = splitCsvRecordsWithDelimiters(body);
@@ -798,8 +799,9 @@ const mergedAudits = [...auditsByInsectId.values()].filter(
   (audit) => audit.decision === MERGED_DUPLICATE_DECISION,
 );
 const mergedDuplicateIds = new Set(mergedAudits.map((audit) => audit.insect_id));
+const existingHosts = readCsv(HOSTPLANTS_PATH, ['record_id', 'insect_id', 'notes']);
 const mergedDuplicateEvidenceRows = [
-  ...readCsv(HOSTPLANTS_PATH, ['record_id', 'insect_id']).map((row) => ({
+  ...existingHosts.map((row) => ({
     file: path.relative(ROOT, HOSTPLANTS_PATH),
     recordId: clean(row.record_id),
     insectId: clean(row.insect_id),
@@ -829,9 +831,83 @@ for (const audit of mergedAudits) {
   }
 }
 
+// Bind each repair to its source record and insect, since other books may
+// legitimately use the same plant name at a different taxonomic rank.
+function correctReviewedHostHeadings(source, requireAllRecords = true) {
+  const index = 'hostplant-kamikiri-audit-20260625-';
+  const shared = 'host-kamikiri-shared-';
+  const inherited = '基亜種(サタサビカミキリ)のデータに基づく';
+  const ivyNote = '索引にはサタサビカミキリと記載され、亜種は特定されていません';
+  const corrections = [
+    { from: 'ビク', to: 'ビワ', family: 'バラ科', records: [
+      [index + '0080', 'species-22149'], [index + '0081', 'species-22960'],
+      [index + '0082', 'species-22650'], [index + '0083', 'species-22654'],
+      [index + '0084', 'species-22647'],
+    ] },
+    { from: 'ピラカンサ新', to: 'ピラカンサ類', family: 'バラ科',
+      note: 'トキワサンザシ属（Pyracantha spp.）の記録（該当頁735）',
+      records: [[index + '0169', 'species-22647']] },
+    { from: 'ピラカンサ', to: 'ピラカンサ類', family: 'バラ科',
+      reference: '日本産蛾類標準図鑑3', part: '枯れ葉',
+      note: '原文の寄主名は「ピラカンサ」 / 幼虫を枯れ葉で飼育した記録（該当頁252）',
+      records: [['hostplant-912847', 'species-1150']] },
+    { from: 'ブドウ', to: 'ブドウ類', family: 'ブドウ科', records: [
+      [index + '0664', 'species-22083'], [index + '0665', 'species-21894'],
+      [index + '0666', 'species-21892'], [index + '0667', 'species-22029'],
+      [index + '0668', 'species-21948'], [index + '0669', 'species-21952'],
+      [index + '0670', 'species-22650'],
+      [shared + '3e713221fa8c', 'species-21888'], [shared + '28706fd7167e', 'species-21890'],
+    ] },
+    { from: 'キツタ類', to: 'キヅタ類', family: 'ウコギ科', note: ivyNote, records: [
+      [shared + '2c16a890ae00', 'species-22594'], [shared + '7b33f70844bf', 'species-22596'],
+      [shared + '49949ea89c7f', 'species-22598'],
+    ] },
+    // Merge only the three legacy ivy rows that match these exact source snapshots.
+    { from: 'キヅタ類', to: null, family: 'ウコギ科', records: [
+      ['hostplant-908857', 'species-22594', ''], ['hostplant-911965', 'species-22596', inherited],
+      ['hostplant-911967', 'species-22598', inherited],
+    ] },
+  ];
+  const byId = new Map(corrections.flatMap((rule) =>
+    rule.records.map(([id, insectId, oldNote]) => [id, { ...rule, insectId, oldNote }])));
+  const required = ['record_id', 'insect_id', 'plant_name', 'plant_family', 'observation_type',
+    'plant_part', 'life_stage', 'reference', 'notes'];
+  const corrected = buildRewrittenCsv(HOSTPLANTS_PATH, required, (values, columns) => {
+    const id = values[columns.record_id];
+    const rule = byId.get(id);
+    if (!rule) return values;
+    const plant = values[columns.plant_name];
+    const notes = values[columns.notes];
+    if (![rule.from, rule.to].includes(plant) || values[columns.insect_id] !== rule.insectId ||
+        values[columns.plant_family] !== rule.family || values[columns.reference] !== (rule.reference ?? REFERENCE) ||
+        values[columns.plant_part] !== (rule.part ?? '') || values[columns.observation_type] !== '文献' ||
+        values[columns.life_stage] !== '幼虫') {
+      throw new Error(`${id}: reviewed host relation has changed`);
+    }
+    if (rule.to === null) {
+      if (notes !== rule.oldNote) throw new Error(`${id}: merged ivy record gained additional evidence`);
+      return null;
+    }
+    if (rule.note && notes && notes !== rule.note) {
+      throw new Error(`${id}: reviewed host note gained additional evidence`);
+    }
+    if (plant === rule.to && (!rule.note || notes === rule.note)) return values;
+    const fixed = [...values];
+    fixed[columns.plant_name] = rule.to;
+    fixed[columns.notes] = rule.note ?? notes;
+    return fixed;
+  }, [], source);
+  const retainedIds = [...byId].filter(([, rule]) => rule.to !== null).map(([id]) => id);
+  if (requireAllRecords) assertExpectedRecordIds(corrected, HOSTPLANTS_PATH, retainedIds);
+  return corrected;
+}
+
 const comprehensiveState = comprehensiveAuditState();
+const currentHostsCsv = fs.readFileSync(HOSTPLANTS_PATH, 'utf8');
+const correctedHostsCsv = correctReviewedHostHeadings(currentHostsCsv, comprehensiveState === 'applied');
 if (comprehensiveState === 'applied') {
-  console.log('Comprehensive 2026-07-12 audit is already applied; legacy audit makes no changes.');
+  if (correctedHostsCsv !== currentHostsCsv) writeOutputsAtomically([[HOSTPLANTS_PATH, correctedHostsCsv]]);
+  console.log('Comprehensive 2026-07-12 audit is already applied; rechecked host headings are current.');
   process.exit(0);
 }
 
@@ -903,6 +979,7 @@ for (const audit of includedHostIndexAudits) {
     notes: '',
   });
 }
+const existingHostNotes = new Map(existingHosts.map((row) => [row.record_id, row.notes]));
 const sharedHostRows = sharedHostIndexAudits.flatMap((audit) =>
   audit.target_insect_ids.map((targetInsectId, index) => ({
     record_id: audit.proposed_record_ids[index],
@@ -913,7 +990,9 @@ const sharedHostRows = sharedHostIndexAudits.flatMap((audit) =>
     plant_part: '',
     life_stage: '幼虫',
     reference: REFERENCE,
-    notes: '',
+    notes: ['20061', '20377'].includes(audit.source_ocr_line)
+      ? existingHostNotes.get(audit.proposed_record_ids[index]) || ''
+      : '',
   })),
 );
 if (sharedHostRows.length !== EXPECTED_SHARED_HOST_ROWS) {
@@ -927,7 +1006,7 @@ const hostIndexRecordIds = new Set(
 );
 const sharedHostRecordIds = new Set(sharedHostRows.map((row) => row.record_id));
 
-const rewrittenHostplants = buildRewrittenCsv(
+const auditedHostplants = buildRewrittenCsv(
   HOSTPLANTS_PATH,
   ['record_id', 'insect_id', 'plant_name', 'plant_family', 'reference'],
   (values, indexes) => {
@@ -950,7 +1029,10 @@ const rewrittenHostplants = buildRewrittenCsv(
     return updated;
   },
   hostRows,
+  correctedHostsCsv,
 );
+
+const rewrittenHostplants = correctReviewedHostHeadings(auditedHostplants);
 
 const noteRows = [];
 for (const audit of includedAudits) {
@@ -996,7 +1078,7 @@ const rewrittenNotes = buildRewrittenCsv(
 const reviewedNote = '『日本産カミキリムシ』(2007)の原典ページを再監査済み。';
 const notInSourceNote = '2023年記載のため、2007年刊『日本産カミキリムシ』には未収録。';
 const linkedEvidenceInsectIds = new Set([
-  ...readCsv(HOSTPLANTS_PATH, ['insect_id']).map((row) => clean(row.insect_id)),
+  ...existingHosts.map((row) => clean(row.insect_id)),
   ...readCsv(NOTES_PATH, ['insect_id']).map((row) => clean(row.insect_id)),
   ...hostRows.map((row) => row.insect_id),
   ...noteRows.map((row) => row.insect_id),
