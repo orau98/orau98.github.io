@@ -2210,7 +2210,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
 
       <ObservationMapSection
         key={decodedPlantName}
-        subject={plantMapSubject(decodedPlantName, plantDetails, plantScientificName)}
+        subject={plantMapSubject(decodedPlantName, plantDetails, canonicalName === decodedPlantName ? taxonomy.scientificName : '')}
         related={() => hostPlantInsects.map(insect => ({
           key: insect.id, kind: 'insect', label: insect.name || insect.japaneseName, scientificName: insect.scientificName,
         }))}

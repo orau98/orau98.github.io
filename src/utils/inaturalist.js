@@ -2,6 +2,7 @@ import { splitInsectScientificName } from './insectScientificName.js';
 import { isFlowerVisitRecord } from './flowerVisitPlants.js';
 import { isNonPlantResourceName, isPlantHostRecord } from './hostResource.js';
 import { isUnambiguousPlantAlias, normalizePlantKey, resolveHostPlantHomonym } from './plantNameUtils.js';
+import { observationAliasCandidate, observationAliasScientificName } from './observationPlantAliases.js';
 
 const API = 'https://api.inaturalist.org/v1';
 const JAPAN = '6737';
@@ -9,12 +10,23 @@ export const mapColors = { insect: '#c04a08', plant: '#006f79' };
 const ancestors = { insect: 47158, plant: 47126 };
 const rankWords = { subsp: 'subspecies', ssp: 'subspecies', var: 'variety', f: 'form' };
 const plantObservationRanks = ['species', 'subspecies', 'variety', 'form', 'hybrid'];
+const plantInfraRanks = ['subspecies', 'variety', 'form'];
 // iNaturalist moved the former Q. crispula (359971) to this variety (1609986).
 // Keep the map on the narrow Mizunara concept, including when only its old binomial is supplied.
 const acceptedPlantNames = new Map([
   ['species:Quercus crispula', 'Quercus mongolica crispula'],
   ['variety:Quercus crispula crispula', 'Quercus mongolica crispula'],
   ['variety:Quercus mongolica grosseserrata', 'Quercus mongolica crispula'],
+]);
+// Consult these only after looking for the catalogue's own scientific name.
+// The Kew WCVP synonym of var. candicans is B. nivea (IPNI 2678360-4).
+// iNaturalist retains var. nipononivea separately within that broader species.
+const reviewedPlantMatches = new Map([
+  ['variety:Boehmeria nivea candicans', { id: 159288, name: 'Boehmeria nivea', rank: 'species', speciesWide: true }],
+  ['variety:Boehmeria nivea nivea', { id: 159288, name: 'Boehmeria nivea', rank: 'species', speciesWide: true }],
+  ['form:Boehmeria nivea concolor nipononivea', { id: 448045, name: 'Boehmeria nivea nipononivea', rank: 'variety' }],
+  // Japanese walnut was raised to species rank. J. mandshurica is a different iNaturalist taxon.
+  ['variety:Juglans mandshurica sachalinensis', { id: 122793, name: 'Juglans ailantifolia', rank: 'species' }],
 ]);
 const plantRanks = { 科: 'family', 属: 'genus', 目: 'order' };
 const plantRankNames = new WeakMap();
@@ -37,19 +49,23 @@ function catalogueRankNames(details) {
   return names;
 }
 
-export function plantMapSubject(label, details, scientificName = '') {
+export function plantMapSubject(label, details, scientificName = '', family = '') {
   const entry = details?.[label];
   const rank = plantRanks[label.slice(-1)];
-  let name = scientificName || entry?.scientificName || '';
+  // The Japanese Red List and iNaturalist both distinguish タイワントリアシ
+  // (B. formosana, taxon 764815) from B. sieboldiana under its own name.
+  let name = label === 'タイワントリアシ' ? 'Boehmeria formosana'
+    : entry?.scientificName || scientificName || observationAliasScientificName(label, details, family);
   if (rank === 'family' || rank === 'order') {
     name = (details && catalogueRankNames(details).get(label)) || name;
   } else if (rank === 'genus') {
     name = entry?.genus || name;
   }
-  return { key: label, kind: 'plant', label, scientificName: name };
+  const aliasCandidate = !name && !rank && observationAliasCandidate(label, details, family);
+  return { key: label, kind: 'plant', label, scientificName: name, ...(aliasCandidate && { aliasCandidate }) };
 }
 
-export function taxonQuery({ kind, scientificName, label = '' }) {
+export function taxonQuery({ kind, scientificName, label = '', aliasCandidate }) {
   const raw = String(scientificName || '').trim().replace(/\s+/g, ' ');
   if (kind === 'plant' && /(?:類|亜[科属目]|の一種|不明)$/.test(label)) return null;
   const rank = kind === 'plant' && plantRanks[label.slice(-1)];
@@ -61,7 +77,7 @@ export function taxonQuery({ kind, scientificName, label = '' }) {
     return null;
   }
   if (!raw && kind === 'plant' && canSearchJapaneseName(label)) {
-    return { name: label, rank: 'species', vernacular: true };
+    return { name: label, rank: 'species', vernacular: true, ...(aliasCandidate && { aliasCandidate }) };
   }
   if (kind === 'insect') {
     const { parts, remainder } = splitInsectScientificName(raw);
@@ -115,7 +131,7 @@ export function hostMapOptions(insect, fallback, plantDetails) {
     if (!isPlantHostRecord(record) || isFlowerVisitRecord(record)) continue;
     const label = resolveHostPlantHomonym(normalizePlantKey(record.name), record.family);
     if (!label || label === '不明' || isNonPlantResourceName(label)) continue;
-    plants.set(label, plantMapSubject(label, plantDetails));
+    plants.set(label, plantMapSubject(label, plantDetails, '', record.family));
   }
   return [...plants.values()];
 }
@@ -151,10 +167,36 @@ export async function resolveTaxon(query, kind, signal, label = '') {
   // unrelated taxa for that character. Match the complete name after search.
   const term = query.vernacular && plantRanks[query.name.slice(-1)] === query.rank ? query.name.slice(0, -1) : query.name;
   const ranks = kind === 'plant' && query.vernacular && query.rank === 'species'
-    ? plantObservationRanks.join(',') : query.rank === 'hybrid' ? 'hybrid,species' : query.rank;
+    ? plantObservationRanks.join(',') : kind === 'plant' && plantInfraRanks.includes(query.rank)
+      ? plantInfraRanks.join(',') : query.rank === 'hybrid' ? 'hybrid,species' : query.rank;
   const results = await searchTaxa(term, ranks, kind, signal, query.vernacular);
   const exact = exactMatches(results || [], query, kind);
+  if (results && kind === 'plant' && query.vernacular && query.aliasCandidate) {
+    // An alternative common name alone can refer to several plants. Require
+    // agreement between the catalogue alias and the complete iNaturalist match.
+    const local = taxonQuery({ kind, scientificName: query.aliasCandidate });
+    const named = results.filter(t => t.is_active && Number.isInteger(t.id) && t.ancestor_ids?.includes(ancestors.plant)
+      && plantObservationRanks.includes(t.rank) && [t.matched_term, t.preferred_common_name].includes(query.name));
+    if (named.length !== 1) return null;
+    const [taxon] = named;
+    if (taxon.preferred_common_name === query.name) return taxon;
+    return local && taxon.rank === local.rank && comparableName(taxon.name) === comparableName(local.name) ? taxon : null;
+  }
   if (exact.length) return exact.length === 1 ? exact[0] : null;
+  if (kind === 'plant' && plantInfraRanks.includes(query.rank) && results) {
+    // Across infraspecific ranks, require the complete active scientific name.
+    // The same last epithet in a different species is insufficient.
+    const reranked = results.filter(t => plantInfraRanks.includes(t.rank) && comparableName(t.name) === comparableName(query.name)
+      && t.is_active && Number.isInteger(t.id) && t.ancestor_ids?.includes(ancestors.plant));
+    if (reranked.length) return reranked.length === 1 ? reranked[0] : null;
+    const reviewed = reviewedPlantMatches.get(query.rank + ':' + query.name);
+    if (reviewed) {
+      const response = await json(API + '/taxa/' + reviewed.id + '?locale=ja', signal);
+      const taxon = response.results.find(t => t.id === reviewed.id && t.is_active && t.rank === reviewed.rank
+        && comparableName(t.name) === comparableName(reviewed.name) && t.ancestor_ids?.includes(ancestors.plant));
+      if (taxon) return reviewed.speciesWide ? { ...taxon, speciesWide: true } : taxon;
+    }
+  }
   if (kind !== 'plant' || query.vernacular || !canSearchJapaneseName(label)
     || !plantObservationRanks.includes(query.rank)) return null;
 

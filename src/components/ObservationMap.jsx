@@ -12,12 +12,13 @@ function optionLabel(taxon, isEnglish) {
   return isEnglish ? taxonQuery(taxon)?.name || taxon.label : taxon.label;
 }
 
-function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEmpty, onPick, pickerButton }) {
+function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onFallback, onPick, pickerButton }) {
   const { kind, label: japaneseName } = subject;
   const query = taxonQuery(subject);
   const name = query?.name;
   const rank = query?.rank;
   const vernacular = query?.vernacular;
+  const aliasCandidate = query?.aliasCandidate;
   const [result, setResult] = useState(null);
   const [layerChoice, setLayerChoice] = useState(null);
   const [attempt, setAttempt] = useState(0);
@@ -32,7 +33,7 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
     async function load() {
       let taxon;
       try {
-        taxon = await resolveTaxon({ name, rank, vernacular }, kind, controller.signal, japaneseName);
+        taxon = await resolveTaxon({ name, rank, vernacular, aliasCandidate }, kind, controller.signal, japaneseName);
         if (!active) return;
         if (!taxon) {
           setResult({ status: 'unmatched' });
@@ -49,13 +50,13 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
     }
     load();
     return () => { active = false; clearTimeout(timeout); controller.abort(); };
-  }, [name, rank, vernacular, kind, japaneseName, attempt]);
+  }, [name, rank, vernacular, aliasCandidate, kind, japaneseName, attempt]);
 
   const id = result?.taxon?.id;
   const speciesWide = result?.taxon?.speciesWide === true;
   // A species layer may include other varieties in Japan. Only draw it after
   // the reader explicitly selects that broader scope for the resolved taxon.
-  const visible = id && layerChoice?.id === id ? layerChoice.visible : !speciesWide;
+  const visible = Boolean(id) && (layerChoice?.id === id ? layerChoice.visible : !speciesWide);
   const empty = result?.count === 0;
   const extent = result?.extent;
   const area = bounds && (!extent || !L.latLngBounds([bounds.swlat, bounds.swlng], [bounds.nelat, bounds.nelng]).contains(extent)) ? bounds : null;
@@ -64,8 +65,9 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
     onCoverage({ key: subject.key, extent: settled ? (visible && extent) || null : undefined });
   }, [subject.key, settled, visible, extent, onCoverage]);
   useEffect(() => {
-    if (empty || result?.status === 'unmatched') onEmpty?.(subject.key);
-  }, [empty, result?.status, onEmpty, subject.key]);
+    if (empty || result?.status === 'unmatched') onFallback?.(subject.key, 'empty');
+    else if (speciesWide && result?.count > 0) onFallback?.(subject.key, 'species');
+  }, [empty, speciesWide, result?.count, result?.status, onFallback, subject.key]);
   useEffect(() => {
     setTileError(false);
     if (!map || !id || !visible || empty) return;
@@ -79,7 +81,8 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
   }, [id, kind, map, visible, empty, attempt]);
 
   let status;
-  if (!name || result?.status === 'unmatched') status = isEnglish ? 'No exact taxon match' : '分類群を照合できませんでした';
+  if (!name) status = isEnglish ? 'This catalogue entry does not identify a mappable taxon.' : 'この名称では地図に表示する分類群を特定できません';
+  else if (result?.status === 'unmatched') status = isEnglish ? 'No confirmed iNaturalist match' : 'iNaturalistで対応する分類群を確認できません';
   else if (result?.status === 'error') status = isEnglish ? 'Could not reach iNaturalist' : 'iNaturalistに接続できませんでした';
   else if (tileError) status = isEnglish ? 'Some map tiles could not load' : '地図の一部を取得できませんでした';
   else if (result?.status === 'countError') status = isEnglish ? 'Count unavailable' : '件数を取得できませんでした';
@@ -88,6 +91,7 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
 
   const label = optionLabel(subject, isEnglish);
   const scope = speciesWide ? (isEnglish ? 'Species-wide' : '種全体') : '';
+  const scopeName = speciesWide && (isEnglish ? result.taxon.name : result.taxon.preferred_common_name || result.taxon.name);
   const toggleLabel = speciesWide ? (isEnglish ? 'Show whole species' : '種全体を表示') : '';
   const role = kind === 'insect' ? (isEnglish ? 'Insect' : '昆虫') : (isEnglish ? 'Host plant' : '食草');
   return <div className="min-w-0 border-l-4 pl-3 pr-1" style={{ borderColor: mapColors[kind] }}>
@@ -110,15 +114,23 @@ function TaxonLayer({ subject, map, bounds, isEnglish, onCoverage, onFocus, onEm
           className="h-5 w-5 cursor-pointer" style={{ accentColor: mapColors[kind] }} />
       </label>
     </div>
+    {speciesWide && <div className="mt-1 break-words text-xs leading-snug text-ink-muted">
+      {isEnglish ? 'Records for ' + scopeName : '記録の対象は' + scopeName + 'です'}
+    </div>}
     <div className="flex flex-wrap items-center gap-x-3 text-sm leading-6 text-ink-muted">
       <span role="status">
         {id && (result?.count != null && !tileError) ? <a href={observationsLink(id)} target="_blank" rel="noopener noreferrer"
-          aria-label={[label, scope, isEnglish ? 'Japanese records on iNaturalist' : 'の国内記録をiNaturalistで見る'].filter(Boolean).join(isEnglish ? ' · ' : '')}
+          aria-label={isEnglish ? (scopeName || label) + ' · Japanese records on iNaturalist' : (scopeName || label) + 'の国内記録をiNaturalistで見る'}
           title={speciesWide ? result.taxon.name : undefined}
           className="inline-flex items-center gap-1 underline underline-offset-2">
-          {status}<ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
+          {speciesWide && (isEnglish ? scope + ' · ' : '種全体で')}{status}<ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
         </a> : status}
       </span>
+      {result?.status === 'unmatched' && name && <a
+        href={'https://www.inaturalist.org/taxa/search?' + new URLSearchParams({ q: name })}
+        target="_blank" rel="noopener noreferrer" className={actionStyle}>
+        {isEnglish ? 'Search iNaturalist' : 'iNaturalistで名称を検索'}
+      </a>}
       {(tileError || result?.status === 'error' || result?.status === 'countError') &&
         <button type="button" onClick={() => setAttempt(n => n + 1)} className={actionStyle}>{isEnglish ? 'Retry' : '再読み込み'}</button>}
       {id && (area || result?.status === 'countError' || tileError) && <a href={observationsLink(id, area)} target="_blank" rel="noopener noreferrer" className={actionStyle}>
@@ -144,14 +156,15 @@ export default function ObservationMap({ subject, related, isEnglish }) {
   const [comparisonCoverage, setComparisonCoverage] = useState(null);
   const [firstFrame, setFirstFrame] = useState(null);
   const fitFrame = useRef(null);
-  const [unavailable, setUnavailable] = useState([]);
-  const noteUnavailable = useCallback(key => {
-    setUnavailable(keys => keys.includes(key) ? keys : [...keys, key]);
+  const [fallbacks, setFallbacks] = useState(new Map());
+  const noteFallback = useCallback((key, coverage) => {
+    setFallbacks(previous => previous.get(key) === coverage ? previous : new Map(previous).set(key, coverage));
   }, []);
   // Try a few identifiable hosts in catalogue order. Explicit choices always win,
   // including a taxon with zero Japanese observations.
   const candidates = related.filter(item => taxonQuery(item)).slice(0, 5);
-  const automatic = candidates.find(item => !unavailable.includes(item.key)) || candidates[0] || related[0];
+  const automatic = candidates.find(item => !fallbacks.has(item.key))
+    || candidates.find(item => fallbacks.get(item.key) === 'species') || candidates[0] || related[0];
   const comparison = related.find(item => item.key === comparisonKey) || automatic;
 
   useEffect(() => {
@@ -222,7 +235,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
       <TaxonLayer key={subject.key + ':' + subject.scientificName} subject={subject} {...layerProps} onCoverage={setPrimaryCoverage} />
       {comparison && <TaxonLayer key={comparison.kind + ':' + comparison.key + ':' + comparison.scientificName}
         subject={comparison} {...layerProps} onCoverage={setComparisonCoverage} pickerButton={pickerButton} onPick={related.length > 1 ? openPicker : undefined}
-        onEmpty={comparisonKey === null ? noteUnavailable : undefined} />}
+        onFallback={comparisonKey === null ? noteFallback : undefined} />}
     </div>
     <dialog ref={dialog} aria-labelledby="observation-picker-title" onClose={() => pickerButton.current?.focus({ preventScroll: true })}
       className="w-[min(28rem,calc(100%-2rem))] rounded-card border border-line bg-surface p-0 text-ink shadow-xl backdrop:bg-black/40">
