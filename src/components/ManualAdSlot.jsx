@@ -50,6 +50,7 @@ const AdSlotInstance = ({
   format,
   layout,
   showPreviewPlaceholder,
+  waitForContent,
 }) => {
   const isEnglish = isEnglishLocale(locale);
   const label = isEnglish ? 'Advertisement' : '広告';
@@ -58,7 +59,7 @@ const AdSlotInstance = ({
   const [collapsed, setCollapsed] = useState(false);
   const isNear = useNearViewport(containerRef, {
     rootMargin: '600px 0px',
-    disabled: showPreviewPlaceholder || collapsed,
+    disabled: showPreviewPlaceholder || collapsed || waitForContent,
   });
 
   useEffect(() => {
@@ -133,6 +134,7 @@ const ManualAdSlot = ({
   format = 'auto',
   layout,
   instanceKey = '',
+  waitForContent = false,
 }) => {
   const slotId = SLOT_IDS[placement] || '';
   const showPreviewPlaceholder = isLocalPreview() || (import.meta.env.DEV && !slotId);
@@ -151,6 +153,7 @@ const ManualAdSlot = ({
       format={format}
       layout={layout}
       showPreviewPlaceholder={showPreviewPlaceholder}
+      waitForContent={waitForContent}
     />
   );
 };
