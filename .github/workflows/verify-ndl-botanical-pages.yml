@@ -40,8 +40,11 @@ jobs:
                   super().__init__()
                   self.rows = []
                   self.stack = []
+                  self.inert = []
 
               def handle_starttag(self, tag, attrs):
+                  if tag in {"template", "noscript"}:
+                      self.inert.append(tag)
                   if tag == "li":
                       self.stack.append([[], []])
                   if tag == "a" and self.stack:
@@ -54,10 +57,12 @@ jobs:
               def handle_endtag(self, tag):
                   if tag == "li" and self.stack:
                       text, links = self.stack.pop()
-                      self.rows.append((" ".join(text), links))
+                      self.rows.append((" ".join(text), links, tuple(self.inert)))
+                  elif tag in self.inert:
+                      self.inert.remove(tag)
 
-          def verify(name, query=""):
-              url = "https://orau98.github.io/plant/" + quote(name) + "/" + query
+          def verify(name):
+              url = "https://orau98.github.io/plant/" + quote(name) + "/"
               request = Request(url, headers={"Cache-Control": "no-cache"})
               with urlopen(request, timeout=20) as response:
                   content_type = response.headers.get_content_type()
@@ -66,36 +71,31 @@ jobs:
                   html = response.read().decode()
               parser = Lists()
               parser.feed(html)
-              print("HTML_INFO", name, len(html), html.find("植物相調査の記録"), len(parser.rows), flush=True)
-              for row, hrefs in parser.rows:
-                  if ("丹沢" in row or "神津島" in row or "石井初男" in row) and len(row) < 900:
-                      print("FOUND_ROW", name, row, hrefs, flush=True)
               hits = []
               for words, links in expected[name]:
                   matching = [row for row in parser.rows if all(w in row[0] for w in words) and all(a in row[1] for a in links)]
-                  if len(matching) != 1:
+                  contexts = [row[2] for row in matching]
+                  print("ROW_CONTEXTS", name, words, contexts, flush=True)
+                  visible = [row for row in matching if not row[2]]
+                  if len(visible) != 1:
                       raise AssertionError((words, len(matching), "matching HTML rows"))
-                  hits.append(matching[0])
+                  hits.append(visible[0])
               print("VERIFIED", name, url, len(hits), flush=True)
-              for words, links in hits:
+              for words, links, context in hits:
                   print("PUBLIC_RECORD", name, words, links, flush=True)
 
           waiting = set(expected)
           for attempt in range(1, 2):
               for name in sorted(waiting.copy()):
                   try:
-                      try:
-                          verify(name)
-                      except Exception as cached:
-                          print("CANONICAL_FAILED", cached, flush=True)
-                          verify(name, "?catalogue=41ee6fe")
+                      verify(name)
                   except Exception as e:
                       print("WAIT", name, attempt, e, flush=True)
                   else:
                       waiting.remove(name)
               if not waiting:
                   break
-              print("UNCHECKED", waiting, flush=True)
+              print("UNCONFIRMED", sorted(waiting), flush=True)
           if waiting:
               raise SystemExit(f"Unverified public pages: {sorted(waiting)}")
           PY
