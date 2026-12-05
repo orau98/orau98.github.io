@@ -21713,3 +21713,22 @@ host-matsumoto2001-ins-14,species-21493,クスノキ,クスノキ科,野外（�
 host-matsumoto2001-ins-15,species-21495,アケビ,アケビ科,野外（国内）,蔓,,松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333,東京都・自然教育園（1999-04-21・99401）
 host-matsumoto2001-ins-16,species-21498,ノイバラ,バラ科,野外（国内）,新梢,,松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333,東京都・自然教育園（1998-09-09・98912、1999-04-21・99409、2000-04-09・00402）
 host-matsumoto2001-ins-17,species-21498,バラ属,バラ科,野外（国内）,新梢,,松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333,東京都・自然教育園（2000-04-19・00410(1)）
+host-regional-yagi-hirowatari-2017-unistriata-0467-field,species-0467,マテバシイ,ブナ科,野外（国内）,葉表,幼虫,yagi-hirowatari-2017-unistriata p. 726,福岡市東区の九州大学箱崎キャンパス / 2014年11月2日にひこばえの葉から幼虫を採集し、11月13日に雄1頭、15日に雌1頭が羽化した
+host-regional-yagi-2017-kyushu-leafminers-0060-field,species-0060,クロウメモドキ,クロウメモドキ科,野外（国内）,葉,幼虫,yagi-2017-kyushu-leafminers p. 727,大分県由布市の黒岳 / 2016年10月8日に葉に潜る幼虫を採集し、翌年4月に雄1頭が羽化した
+host-regional-yagi-2017-kyushu-leafminers-0078-field,species-0078,ウラジロノキ,バラ科,野外（国内）,葉,幼虫,yagi-2017-kyushu-leafminers p. 727,大分県日田市の釈迦岳 / 2015年8月22日に幼樹から幼虫を採集し、翌年4月11日に雄1頭と雌1頭が羽化した / 寄主の学名は Aria japonica
+host-regional-yagi-2017-kyushu-leafminers-0080-field,species-0080,カマツカ,バラ科,野外（国内）,葉,幼虫,yagi-2017-kyushu-leafminers pp. 727-728,福岡県添田町英彦山 / 2014年10月23日に採集した幼虫から、翌年3月25日に雌1頭が羽化した
+host-regional-yagi-2017-kyushu-leafminers-0116-field,species-0116,イタヤカエデ,ムクロジ科,文献,,,yagi-2017-kyushu-leafminers p. 728,福岡県英彦山の雌標本に付された寄主の記録 / ラベルの日付は1955年6月28日、寄主の学名は Acer pictum
+host-regional-yagi-2017-kyushu-leafminers-0375-field,species-0375,ゴンズイ,ミツバウツギ科,野外（国内）,,幼虫,yagi-2017-kyushu-leafminers p. 729,鹿児島県徳之島町山 / 2016年7月9日と12日に幼虫を採集し、それぞれ7月25日に雌1頭、8月25日に雄1頭が羽化した
+host-regional-yagi-et-al-2018-hikosan-0151-field,species-0151,ヤマアジサイ,アジサイ科,野外（国内）,,幼虫,yagi-et-al-2018-hikosan p. 750,福岡県英彦山 / 2014年10月16日に採集した幼虫から、11月3日に雌1頭が羽化した
+host-regional-yagi-et-al-2018-hikosan-0220-field,species-0220,ヒサカキ,モッコク科,野外（国内）,,幼虫,yagi-et-al-2018-hikosan p. 752,福岡県英彦山の深倉峡 / 2017年4月30日に採集した幼虫から、5月21日に雄1頭が羽化した
+host-regional-yagi-et-al-2018-osumi-0061-field,species-0061,コアカソ,イラクサ科,野外（国内）,葉,幼虫,yagi-et-al-2018-osumi p. 756,鹿児島県垂水市の高隈演習林 / 2018年5月8日に幼虫を採集 / 成虫は得られず、著者らは潜孔の形と寄主から同定した
+host-regional-yagi-et-al-2018-osumi-0135-field,species-0135,ヤマモモ,ヤマモモ科,野外（国内）,葉の主脈・葉身,幼虫,yagi-et-al-2018-osumi p. 756,鹿児島県鹿屋市の国立大隅青少年自然の家 / 2018年5月8日に幼虫を採集 / 主脈から葉身に進み、葉を切って楕円形のケースを作った / 原報の学名は Heliozela sp.
+host-regional-yagi-et-al-2018-osumi-0788-field,species-0788,サルトリイバラ,サルトリイバラ科,野外（国内）,葉,幼虫,yagi-et-al-2018-osumi p. 757,鹿児島県鹿屋市 / 2018年5月8日に葉に斑状の潜孔を作る幼虫を採集し、5月26日と27日に計3頭の雄が羽化した
+host-regional-yagi-et-al-2018-osumi-0351-field,species-0351,ヨモギ,キク科,野外（国内）,葉,幼虫,yagi-et-al-2018-osumi p. 757,鹿児島県鹿屋市 / 2018年5月8日に採集した若齢幼虫は、葉の内部から出た後も葉裏を食べた / 5月27日に雄2頭と雌3頭が羽化した
+host-regional-yagi-et-al-2018-osumi-0384-field,species-0384,ヤブツバキ,ツバキ科,野外（国内）,葉,幼虫,yagi-et-al-2018-osumi p. 757,鹿児島県鹿屋市 / 2018年5月8日に葉に潜る幼虫を採集し、5月27日に雌1頭が羽化した
+host-regional-yagi-et-al-2018-osumi-1158-field,species-1158,ヤマモモ,ヤマモモ科,野外（国内）,葉,幼虫,yagi-et-al-2018-osumi p. 757,鹿児島県鹿屋市 / 2018年5月8日に葉に帯状の巣を作った幼虫を採集し、5月31日に雄1頭が羽化した
+host-regional-yagi-et-al-2018-osumi-1393-field,species-1393,ヤマモモ,ヤマモモ科,野外（国内）,葉の主脈,幼虫,yagi-et-al-2018-osumi p. 757,鹿児島県鹿屋市 / 2018年5月8日に幼虫を採集 / 葉の先端を切り取って二つ折りのケースを作り、5月25日に雌1頭が羽化した
+host-regional-yagi-et-al-2018-osumi-1907-field,species-1907,ヤマモモ,ヤマモモ科,野外（国内）,葉,幼虫,yagi-et-al-2018-osumi p. 757,鹿児島県鹿屋市 / 2018年5月8日に葉を綴った幼虫を採集 / 丸めた葉の中で蛹になり、5月31日に雌1頭が羽化した
+host-regional-lee-et-al-2014-megoura-21455-field,species-21455,ハマエンドウ,マメ科,野外（国内）,茎・若葉,成虫,lee-et-al-2014-megoura pp. 39-41,北海道室蘭で2012年6月5日に正基準標本を含む12頭、長崎で同年3月9日に副基準標本5頭を採集 / 北海道大学所蔵
+host-regional-lee-et-al-2014-megoura-21455-rearing,species-21455,ソラマメ,マメ科,飼育,実生,,lee-et-al-2014-megoura p. 41,長崎で採集した系統を北海道大学で室内飼育し、ソラマメの実生で増殖を確認した
+host-regional-sasaki-sato-2017-megoura-21455-field,species-21455,ハマエンドウ,マメ科,野外（国内）,,成虫,sasaki-sato-2017-megoura pp. 60-61,山形県鶴岡市湯野浜で2015年11月17日に2頭、静岡県浜松市中田島で同年12月26日に1頭を採集 / いずれも無翅の胎生雌で、標本は山形大学附属博物館に収蔵
