@@ -7,7 +7,7 @@ permissions: {}
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 2
     steps:
       - name: Check dated records and bibliography links on the public domain
         run: |
@@ -56,8 +56,8 @@ jobs:
                       text, links = self.stack.pop()
                       self.rows.append((" ".join(text), links))
 
-          def verify(name):
-              url = "https://orau98.github.io/plant/" + quote(name) + "/"
+          def verify(name, query=""):
+              url = "https://orau98.github.io/plant/" + quote(name) + "/" + query
               request = Request(url, headers={"Cache-Control": "no-cache"})
               with urlopen(request, timeout=20) as response:
                   content_type = response.headers.get_content_type()
@@ -66,6 +66,10 @@ jobs:
                   html = response.read().decode()
               parser = Lists()
               parser.feed(html)
+              print("HTML_INFO", name, len(html), html.find("植物相調査の記録"), len(parser.rows), flush=True)
+              for row, hrefs in parser.rows:
+                  if ("丹沢" in row or "神津島" in row or "石井初男" in row) and len(row) < 900:
+                      print("FOUND_ROW", name, row, hrefs, flush=True)
               hits = []
               for words, links in expected[name]:
                   matching = [row for row in parser.rows if all(w in row[0] for w in words) and all(a in row[1] for a in links)]
@@ -77,17 +81,21 @@ jobs:
                   print("PUBLIC_RECORD", name, words, links, flush=True)
 
           waiting = set(expected)
-          for attempt in range(1, 35):
+          for attempt in range(1, 2):
               for name in sorted(waiting.copy()):
                   try:
-                      verify(name)
+                      try:
+                          verify(name)
+                      except Exception as cached:
+                          print("CANONICAL_FAILED", cached, flush=True)
+                          verify(name, "?catalogue=41ee6fe")
                   except Exception as e:
                       print("WAIT", name, attempt, e, flush=True)
                   else:
                       waiting.remove(name)
               if not waiting:
                   break
-              time.sleep(30)
+              print("UNCHECKED", waiting, flush=True)
           if waiting:
               raise SystemExit(f"Unverified public pages: {sorted(waiting)}")
           PY
