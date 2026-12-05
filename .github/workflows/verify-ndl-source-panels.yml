@@ -1,0 +1,99 @@
+name: Check opened Rostria source panels
+on:
+  push:
+    branches: [research/ndl-publication-list-20261205]
+    paths: [.github/workflows/verify-ndl-source-panels.yml]
+permissions: {}
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Expand source buttons in the published aphid profiles
+        run: |
+          python - <<'PY'
+          import json, shutil, subprocess, time, os
+          from urllib.parse import quote
+          from urllib.request import urlopen, Request
+          from urllib.error import HTTPError
+
+          port = 9515
+          base = f"http://127.0.0.1:{port}"
+          def api(endpoint, payload=None, method=None):
+              req = Request(base + endpoint, data=json.dumps(payload).encode() if payload is not None else None,
+                            method=method, headers={"Content-Type":"application/json;charset=utf-8"})
+              try:
+                  with urlopen(req, timeout=35) as response:
+                      value = json.load(response)["value"]
+                      return value
+              except HTTPError as e:
+                  raise RuntimeError(e.read().decode()[:2000])
+
+          driver = shutil.which("chromedriver") or os.path.join(os.environ.get("CHROMEWEBDRIVER",""),"chromedriver")
+          process = subprocess.Popen([driver, f"--port={port}"], stdout=subprocess.DEVNULL)
+          sid = None
+          try:
+              for n in range(30):
+                  try:
+                      api("/status")
+                      break
+                  except OSError:
+                      time.sleep(0.4)
+              session = api("/session", {"capabilities":{"alwaysMatch":{
+                  "browserName":"chrome","pageLoadStrategy":"eager",
+                  "goog:chromeOptions":{"args":["--headless","--no-sandbox","--disable-dev-shm-usage","--window-size=1440,1100"]}
+              }}})
+              sid = session["sessionId"]
+              def script(js,args=()):
+                  return api(f"/session/{sid}/execute/sync", {"script":js,"args":list(args)})
+
+              cases = [
+                  ("ニンジンオマルアブラムシ", "ノラニンジン", "13776878/1/33"),
+                  ("ニンジンオマルアブラムシ", "ニンジン", "13776878/1/33"),
+                  ("アシナガヒメヒゲナガアブラムシ", "ヨモギ", "13776884/1/24"),
+                  ("イタドリオマルアブラムシ", "ハチジョウイタドリ", "13776884/1/23"),
+                  ("セイタカアワダチソウヒゲナガアブラムシ", "", "13776888/1/4"),
+              ]
+              missing = []
+              for species, plant, pid in cases:
+                  path = "https://orau98.github.io/aphid/" + quote(species) + "/"
+                  api(f"/session/{sid}/url", {"url":path})
+                  selector = """
+                      const plant=arguments[0];
+                      const buttons=[...document.querySelectorAll("button[aria-expanded][aria-controls]")];
+                      const matches=buttons.filter(b=>{
+                        const t=b.getAttribute("aria-label")||b.textContent;
+                        return plant ? t.startsWith(plant+"の出典") : t.includes("出典");
+                      });
+                      for (const b of matches) if (b.getAttribute("aria-expanded")==="false") b.click();
+                      return matches.map(b=>({label:b.getAttribute("aria-label")||b.textContent,
+                                                 id:b.getAttribute("aria-controls")}));
+                  """
+                  found = []
+                  controls = []
+                  for n in range(36):
+                      controls = script(selector,[plant])
+                      if controls:
+                          time.sleep(.15)
+                          found = script("""
+                            const ids=arguments[0].map(o=>o.id);
+                            return [...new Set(ids.flatMap(id=>{
+                              const panel=document.getElementById(id);
+                              return panel?[...panel.querySelectorAll('a[href]')].map(a=>a.href):[];
+                            }).filter(h=>h.startsWith('https://dl.ndl.go.jp/pid/')))];
+                          """,[controls])
+                          if any(h.endswith("/"+pid) for h in found):
+                              break
+                      time.sleep(.25)
+                  ok=any(h.endswith("/"+pid) for h in found)
+                  print("PANEL_PROOF",species,plant or "生態",json.dumps(controls,ensure_ascii=False),found,"PASS" if ok else "FAIL",flush=True)
+                  if not ok:
+                      missing.append((species,plant,pid))
+                      print("BUTTON_LABELS",script("return [...document.querySelectorAll('button')].map(b=>b.getAttribute('aria-label')||b.textContent).filter(t=>t.includes('出典')||t.includes('記録')).slice(0,80)"),flush=True)
+              if missing:
+                  raise SystemExit(str(missing))
+          finally:
+              if sid:
+                  api("/session/"+sid,method="DELETE")
+              process.terminate()
+          PY
