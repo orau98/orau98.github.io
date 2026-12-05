@@ -282,6 +282,8 @@ async function build() {
     path.join(PUBLIC_DIR, 'plant_profiles.csv'),
   ]);
   const plantProfiles = plantProfilesCsv ? parseCsv(plantProfilesCsv) : [];
+  const floraCsv = readText(path.join(ROOT, 'data/source_audits/ndl-flora-occurrences-2026-12-05.csv'));
+  const floraOccurrences = floraCsv ? parseCsv(floraCsv) : [];
 
   // Import converter from app util (ESM)
   const { convertNormalizedDataToStandardFormat } = await import(pathToFileURL(path.join(ROOT, 'src', 'utils', 'normalizedDataParser.js')).href);
@@ -472,6 +474,7 @@ const slim = (arr) => (arr || []).map(i => ({
     allProcessedInsects,
     ylistLite,
     plantProfiles,
+    floraOccurrences,
   );
   const flowerVisitPlants = buildFlowerVisitPlantDataset(allProcessedInsects, ylistLite);
   write('hostplants.json', fullHostPlants);

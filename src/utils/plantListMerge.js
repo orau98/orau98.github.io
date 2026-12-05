@@ -89,7 +89,7 @@ export const mergePlantEntries = ({
   Object.entries(flowerVisitPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
   Object.entries(deadLeafPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
   Object.entries(plantDetails || {}).forEach(([plant, detail]) => {
-    if (detail?.profile) addEntry(plant, []);
+    if (detail?.profile || detail?.floraOccurrences?.length) addEntry(plant, []);
   });
 
   const result = {};

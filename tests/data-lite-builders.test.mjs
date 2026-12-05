@@ -1,3 +1,4 @@
+import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
@@ -611,4 +612,35 @@ test('isSuspiciousPlantName filters fragmentary substrate notes but keeps coarse
   assert.equal(isSuspiciousPlantName(',コウマゴヤシ'), true);
   assert.equal(isSuspiciousPlantName('アザミの一種'), false);
   assert.equal(isSuspiciousPlantName('コナラ属の一種'), false);
+});
+
+test('植物相調査は同じ島・年の標本を区別し、未収録種も昆虫との関係を作らず掲載する', () => {
+  const sample = {
+    record_id: 'sample-1', plant_name: 'オニクラマゴケ', locality: '東京都・神津島', survey_year: '1965',
+    collection_date: '1965-07', basis: '標本', collector: 'H. Ohba', collection_number: '2012', herbarium: 'TOFO',
+    reference: '伊豆諸島植物誌 1', printed_page: '52', source_url: 'https://example.org/source.pdf#page=11',
+  };
+  const { plantDetails, hostPlantsMap } = buildHostPlantDataset([], {}, [
+    { plant_name: 'オニクラマゴケ', family: 'イワヒバ科', habit: '常緑多年草' },
+  ], [
+    sample, { ...sample, record_id: 'sample-2', collection_date: '1965-12', collection_number: '2082', herbarium: 'TI' },
+    { ...sample, record_id: 'observed', basis: '野外観察', collection_date: '', collector: '', collection_number: '', herbarium: '' },
+    { ...sample, record_id: 'new', plant_name: 'ヒメクラマゴケ', scientific_name: 'Selaginella heterostachys' },
+    { ...sample, record_id: 'other', plant_name: '未登録植物' },
+  ]);
+  const rows = plantDetails.オニクラマゴケ.floraOccurrences;
+  assert.deepEqual(rows.map(row => [row.date, row.number, row.herbarium]), [
+    ['1965-07', '2012', 'TOFO'], ['1965-12', '2082', 'TI'], ['1965', '', ''],
+  ]);
+  assert.match(formatFloraOccurrence(rows[0]), /1965-07.*標本.*採集番号 2012.*標本庫 TOFO/);
+  assert.match(formatFloraOccurrence(rows[1], 'en'), /1965-12.*collection no. 2082.*herbarium TI/);
+  assert.equal(formatFloraOccurrence(rows[2]), '東京都・神津島 · 1965 · 野外観察');
+  assert.equal(formatFloraOccurrence({ date: '1957-09-02', catalogNumber: 'TNS-133457' }), '1957-09-02 · 標本登録番号 TNS-133457');
+  assert.equal(rows[0].citation, '伊豆諸島植物誌 1 p. 52');
+  assert.equal(rows[0].url, sample.source_url);
+  assert.equal(plantDetails.ヒメクラマゴケ.scientificName, 'Selaginella heterostachys');
+  assert.ok(collectPlantPageNames(hostPlantsMap, plantDetails).includes('ヒメクラマゴケ'));
+  assert.deepEqual(mergePlantEntries({ hostPlants: hostPlantsMap, plantDetails }).ヒメクラマゴケ, []);
+  assert.equal(plantDetails.未登録植物, undefined);
+  assert.deepEqual(hostPlantsMap, {});
 });

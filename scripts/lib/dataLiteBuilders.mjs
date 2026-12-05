@@ -187,7 +187,7 @@ export function collectPlantPageNames(hostPlantsMap = {}, plantDetails = {}, add
     // Generate extra static pages only when the original-PDF audit recovered
     // identification content. Indexability is judged separately by
     // isIndexablePlantProfile, so short profiles keep a stable noindex URL.
-    .filter(([, detail]) => [detail?.profile, ...(detail?.additionalProfiles || [])]
+    .filter(([, detail]) => detail?.floraOccurrences?.length || [detail?.profile, ...(detail?.additionalProfiles || [])]
       .some((profile) => cleanString(profile?.distinguishingFeatures)))
     .map(([name]) => name);
   return [...new Set([...hostNames, ...profileNames, ...additionalPageNames])]
@@ -395,7 +395,7 @@ export function normalizePlantProfileRows(rows = []) {
   return Array.from(bestByName.values());
 }
 
-export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = []) {
+export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
   const hostPlantsMap = {};
   const deadLeafPlants = {};
   const plantDetailsRaw = {};
@@ -522,6 +522,35 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     detail.profileHasFacts = true;
   });
 
+  // 調査記録は完全一致で紐付け、未収録種には文献の学名で独立ページを作る。
+  for (const row of floraOccurrences) {
+    const name = cleanString(row.plant_name);
+    if (!isValidPlantName(name) || !isUnambiguousPlantAlias(name)) continue;
+    const scientificName = cleanString(row.scientific_name);
+    if (!Object.hasOwn(plantDetailsRaw, name) && !scientificName) continue;
+    const record = {
+      id: cleanString(row.record_id),
+      locality: cleanString(row.locality),
+      date: cleanString(row.collection_date) || cleanString(row.survey_year),
+      basis: cleanString(row.basis),
+      sourceName: cleanString(row.source_plant_name),
+      catalogNumber: cleanString(row.specimen_catalog_number),
+      supplementaryUrl: /^https?:\/\//.test(row.supplementary_source_url) ? row.supplementary_source_url : '',
+      collector: cleanString(row.collector),
+      number: cleanString(row.collection_number),
+      herbarium: cleanString(row.herbarium),
+      citation: [row.reference, row.printed_page && `p. ${row.printed_page}`].filter(Boolean).join(' '),
+      url: cleanString(row.source_url),
+    };
+    if (!record.id || !record.locality || !record.date || !record.citation || !/^https?:\/\//.test(record.url)) continue;
+    const isNew = !Object.hasOwn(plantDetailsRaw, name);
+    const detail = ensureDetail(name);
+    if (isNew) detail.preserveAliasTaxonomy = true;
+    if (!detail.scientificName) detail.scientificName = scientificName;
+    if (!detail.genus && scientificName) detail.genus = scientificName.split(/\s+/)[0];
+    (detail.floraOccurrences ??= []).push(record);
+  }
+
   Object.entries(plantDetailsRaw).forEach(([name, detail]) => {
     const preserveLocalTaxonomy = detail.preserveProfileTaxonomy || detail.preserveAliasTaxonomy;
     const canonical = preserveLocalTaxonomy ? name : (aliasToCanonical[name] || name);
@@ -574,6 +603,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       scientificName: detail.scientificName || '',
       genus: detail.genus || '',
       profile: primaryProfile,
+      ...(detail.floraOccurrences ? { floraOccurrences: detail.floraOccurrences } : {}),
       ...(additionalProfiles.length > 0 ? { additionalProfiles } : {}),
       aliases,
     };
