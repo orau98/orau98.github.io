@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { getCompactReferenceMeta } from '../src/utils/sourceLinks.js';
 import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
 import { buildInsectDetailNotes, getInsectSeasonMonths, getInsectSeasonText, parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
 
@@ -198,4 +199,13 @@ test('season exceptions and dormancy preserve the activity and its locality', ()
   assert.deepEqual(regional.seasonRecords.map(row => row.content), ['暖地では秋に再び飛ぶ。']);
   assert.deepEqual(regional.ecologyNotes.map(row => row.content), ['暖地では盛夏に夏眠する。']);
   assert.deepEqual(parseInsectDetailSeason([butterfly]).fuzzyMonths, [9, 10, 11]);
+});
+
+test('an ecology record with a cited page range retains its scanned-page link', () => {
+  const reference = 'adachi-yoshitomi-2014-ehime pp. 6–7';
+  const note = { ...ecology('山地の調査地点では夏も確認されました。', reference), page: '6–7' };
+  const { ecologyNotes } = buildInsectDetailNotes({ type: 'aphid', generalNotes: [note] });
+
+  assert.deepEqual(ecologyNotes[0].sources, [reference]);
+  assert.equal(getCompactReferenceMeta(ecologyNotes[0].sources[0]).link, 'https://dl.ndl.go.jp/pid/13776888/1/4');
 });
