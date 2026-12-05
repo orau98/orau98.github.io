@@ -1,0 +1,121 @@
+name: Check NDL transmission catalogue
+on:
+  push:
+    branches: [research/ndl-publication-list-20261205]
+    paths: [.github/workflows/verify-ndl-release-20261204.yml]
+permissions: {}
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Read NDL public list and report matching identifiers
+        run: |
+          python - <<'PY'
+          import collections
+          import csv
+          import io
+          import json
+          import re
+          import urllib.request
+          import zipfile
+          from xml.etree import ElementTree as ET
+
+          pids = ("13776878","13776888","13776884","3197488","14138890","14138891","13845122","13882372")
+          pattern = re.compile(r"(?<![0-9])(?:" + "|".join(pids) + r")(?![0-9])")
+          url = "https://dl.ndl.go.jp/static/files/soshinstart_2026.zip"
+          with urllib.request.urlopen(url, timeout=65) as response:
+              raw = response.read()
+          print("SOURCE", url, len(raw))
+          ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+
+          def spreadsheet_tables(data):
+              with zipfile.ZipFile(io.BytesIO(data)) as book:
+                  strings = []
+                  if "xl/sharedStrings.xml" in book.namelist():
+                      with book.open("xl/sharedStrings.xml") as stream:
+                          for event, element in ET.iterparse(stream, events=["end"]):
+                              if element.tag == ns + "si":
+                                  strings.append("".join(x.text or "" for x in element.iter(ns + "t")))
+                                  element.clear()
+                  for part in book.namelist():
+                      if re.fullmatch(r"xl/worksheets/sheet[0-9]+\.xml", part):
+                          def rows(part=part):
+                              with book.open(part) as stream:
+                                  for event, element in ET.iterparse(stream, events=["end"]):
+                                      if element.tag != ns + "row":
+                                          continue
+                                      record = []
+                                      for cell in element.findall(ns + "c"):
+                                          val = cell.findtext(ns + "v", "")
+                                          if cell.get("t") == "s":
+                                              val = strings[int(val)]
+                                          if cell.get("t") == "inlineStr":
+                                              val = "".join(x.text or "" for x in cell.iter(ns + "t"))
+                                          record.append(val)
+                                      yield record
+                                      element.clear()
+                          yield part, rows()
+
+          def text_rows(data):
+              if data.startswith((b"\xff\xfe", b"\xfe\xff")):
+                  enc = "utf-16"
+              else:
+                  try:
+                      data[:8192].decode("utf-8-sig")
+                      enc = "utf-8-sig"
+                  except UnicodeDecodeError:
+                      try:
+                          data.decode("utf-8-sig")
+                          enc = "utf-8-sig"
+                      except UnicodeDecodeError:
+                          enc = "cp932"
+              stream = io.TextIOWrapper(io.BytesIO(data), encoding=enc, newline="")
+              first = stream.readline()
+              delim = "\t" if first.count("\t") > first.count(",") else ","
+              stream.seek(0)
+              yield from csv.reader(stream, delimiter=delim)
+
+          def tables(archive):
+              for name in archive.namelist():
+                  if name.endswith("/") or "__MACOSX/" in name:
+                      continue
+                  data = archive.read(name)
+                  if name.lower().endswith(".xlsx"):
+                      for part, rows in spreadsheet_tables(data):
+                          yield name + "/" + part, rows
+                  elif name.lower().endswith((".csv", ".tsv", ".txt")):
+                      yield name, text_rows(data)
+                  elif name.lower().endswith(".zip"):
+                      with zipfile.ZipFile(io.BytesIO(data)) as nested:
+                          yield from tables(nested)
+                  else:
+                      raise ValueError("Unrecognised catalogue member " + repr(name))
+
+          matches = collections.defaultdict(list)
+          rostria = []
+          total = 0
+          with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+              print("MEMBERS", json.dumps(archive.namelist(), ensure_ascii=False)[:1300])
+              for name, rows in tables(archive):
+                  rowcount = 0
+                  for rowcount, row in enumerate(rows, 1):
+                      fields = [str(x) for x in row]
+                      entry = " | ".join(fields)
+                      if rowcount <= 2:
+                          print("HEADER", name, rowcount, entry[:450])
+                      if "rostria" in entry.lower():
+                          rostria.append(entry)
+                      for pid in set(pattern.findall(entry)):
+                          matches[pid].append([name, rowcount, fields])
+                  total += rowcount
+                  print("TABLE_ROWS", name, rowcount)
+          if total < 480000:
+              raise ValueError(f"Only {total} catalogue rows could be read")
+          for pid in pids:
+              print("PID_RESULT", pid, len(matches[pid]), json.dumps(matches[pid], ensure_ascii=False)[:3000])
+          print("ROSTRIA_COUNT", len(rostria))
+          for row in rostria:
+              print("ROSTRIA", row[:450])
+          PY
