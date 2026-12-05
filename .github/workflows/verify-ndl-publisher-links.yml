@@ -48,6 +48,10 @@ jobs:
                   mime, final, blob = read(url)
                   if mime != "application/pdf" or not blob.startswith(b"%PDF-"):
                       print("NO_PDF", url, flush=True)
+                      if mime == "text/html":
+                          html = blob.decode("utf-8", errors="replace")
+                          print("WRAPPER", final, re.findall(r"<title[^>]*>(.*?)</title>|<(?:iframe|frame)[^>]{0,700}>", html, re.I | re.S)[:5], flush=True)
+                          print("FRAME_TAGS", re.findall(r"<(?:iframe|frame)\\b[^>]{0,700}>", html, re.I)[:4], flush=True)
                       return
                   with tempfile.NamedTemporaryFile(suffix=".pdf") as tmp:
                       tmp.write(blob)
@@ -71,19 +75,24 @@ jobs:
                   mime, final, blob = read(toc)
                   parser = Anchors()
                   parser.feed(blob.decode("utf-8", errors="replace"))
+                  html = blob.decode("utf-8", errors="replace")
+                  print("TOC_TITLE", re.findall(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)[:1], flush=True)
+                  print("TOC_FRAMES", re.findall(r"<(?:iframe|frame)\\b[^>]{0,1000}>", html, re.I | re.S)[:4], flush=True)
+                  print("TOC_LINKS", parser.links[:30], flush=True)
+                  print("TOC_CONTEXT", [m.group(0) for m in re.finditer(r".{0,80}(?:10122.pdf|第7章|第７章|kankyo_sogochosa.html|replay_iframe).{0,80}", html)][:10], flush=True)
                   paths = sorted(set(h for h in parser.links if "10122.pdf" in h))
                   print("TOC_ANCHORS", paths, flush=True)
                   for h in paths:
                       target = urljoin(final, h)
                       if urlparse(target).hostname == domain:
                           target = archive + domain + urlparse(target).path
-                      if urlparse(target).hostname == "warp.da.ndl.go.jp":
+                      if urlparse(target).hostname in {"warp.ndl.go.jp", "warp.da.ndl.go.jp"}:
                           inspect_pdf(target)
               except Exception as e:
                   print("ERROR", toc, str(e), flush=True)
 
           with ThreadPoolExecutor(3) as executor:
-              futures = [executor.submit(inspect_pdf, live), executor.submit(inspect_pdf, izu), executor.submit(inspect_archived)]
+              futures = [executor.submit(inspect_pdf, live), executor.submit(inspect_pdf, izu), executor.submit(inspect_archived), executor.submit(inspect_pdf, archive + domain + "/uploaded/attachment/10122.pdf")]
               for future in futures:
                   future.result()
           PY
