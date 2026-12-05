@@ -1,3 +1,4 @@
+import { formatFloraOccurrence } from './utils/floraOccurrences.js';
 import { isNamedDeadLeafRecord, isPlantHostRecord } from './utils/hostResource.js';
 import { isFlowerVisitRecord } from './utils/flowerVisitPlants.js';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
@@ -1024,6 +1025,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     ? (isEnglish ? `${primaryPlantName} plant index | ${EN_SITE_NAME}` : `${decodedPlantName}の植物一覧 | 昆虫植物図鑑`)
     : isEnglish
       ? `${primaryPlantName} | Plant profile from Japan`
+      : details.floraOccurrences?.length && !hasPlantProfileContent
+        ? `${decodedPlantName} - 植物相調査の記録 | 昆虫植物図鑑`
       : hasPlantProfileContent
         ? `${decodedPlantName} - 植物プロフィールと関連昆虫 | 昆虫植物図鑑`
         : `${decodedPlantName} - 食草植物の詳細 | 昆虫植物図鑑`;
@@ -1035,6 +1038,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     ? (isEnglish ? `${primaryPlantName}. Browse plants in this group and the insects linked to them.` : `${decodedPlantName}に属する植物${count}の一覧と、各植物を利用する昆虫情報。`)
     : isEnglish
       ? `${primaryPlantName}. ${japaneseReference || 'Japanese names are shown only as local references.'} Review the related insects, photos, and network links for this plant.`
+      : details.floraOccurrences?.length && !hasPlantProfileContent
+        ? `${decodedPlantName}の植物相調査の記録。調査地・採集日または調査年と出典を掲載しています。`
       : hasPlantProfileContent
         ? `${decodedPlantName}の形態・分布・類似種との見分け方（${familyLabel || '植物'}）と、当サイトに登録済みの関連昆虫・写真を掲載。`
         : `${decodedPlantName}を食草とする昆虫情報（${familyLabel || '植物'}）。関連する昆虫の一覧や写真ギャラリーを掲載。`;
@@ -2101,6 +2106,26 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                   className="mt-5 border-t border-slate-200/70 pt-4 dark:border-slate-800"
                 />
               </div>
+            </section>
+          )}
+          {details.floraOccurrences?.length > 0 && (
+            <section className="rounded-card border border-line bg-surface p-5 shadow-e1" aria-labelledby="flora-occurrences-heading">
+              <h2 id="flora-occurrences-heading" className="mb-3 text-xl font-bold text-slate-800 dark:text-slate-100">
+                {isEnglish ? 'Flora survey records' : '植物相調査の記録'}
+              </h2>
+              <ul className="space-y-3 text-sm leading-6">
+                {details.floraOccurrences.map(record => (
+                  <li key={record.id}>
+                    <span>{formatFloraOccurrence(record, locale)}</span>
+                    <a className="block text-emerald-800 underline dark:text-emerald-300" href={record.url}>{record.citation}</a>
+                    {record.supplementaryUrl && (
+                      <a className="text-emerald-800 underline dark:text-emerald-300" href={record.supplementaryUrl}>
+                        {isEnglish ? 'Additional source' : '補足資料'}
+                      </a>
+                    )}
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
           {additionalPlantProfileEntries.map((entry, index) => (

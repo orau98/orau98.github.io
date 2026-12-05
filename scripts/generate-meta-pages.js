@@ -1,3 +1,4 @@
+import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
 import { isPlantHostRecord, isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
@@ -2022,7 +2023,10 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const ogInsects = relatedInsects.slice(0, 5).map(i => i.japaneseName).join('、');
   const ogInsectsSuffix = relatedInsects.length > 5 ? 'など' : '';
   const insectBasedPlantOgDescription = `${displayPlantName}を利用する昆虫: ${ogInsects}${ogInsectsSuffix}。${relationSummary}。`.replace(/"/g, '');
-  const profileBasedPlantDescription = buildPlantProfileMetaDescription(
+  const floraOnly = plantDetail.floraOccurrences?.length > 0 && !hasRelatedInsects && !profileForMetadata;
+  const profileBasedPlantDescription = floraOnly
+    ? `${displayPlantName}の植物相調査の記録。調査地・採集日または調査年と出典を掲載しています。`
+    : buildPlantProfileMetaDescription(
     displayPlantName,
     profileForMetadata || {},
     plantDetail,
@@ -2049,7 +2053,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     : '図鑑で植物を検索';
   const plantProfileTopicSummary = getPlantProfileTopicLabels(profileForMetadata || {})
     .slice(0, 3)
-    .join('・') || '特徴';
+    .join('・') || (floraOnly ? '植物相調査の記録' : '特徴');
   const plantPageUrl = `${BASE_ORIGIN}${buildPlantPath(safeCanonicalName, 'ja')}`;
   const plantTitle = observationGuide?.title || (hasRelatedInsects
     ? `${displayPlantName}につく虫${relatedInsects.length}種｜食草記録と出典｜昆虫植物図鑑`
@@ -2258,7 +2262,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
 
     <header class="meta-header">
       <h1>${displayPlantName}</h1>
-      <h2>${hasRelatedInsects ? '食草植物の詳細情報' : `植物の${plantProfileTopicSummary}`}</h2>
+      <h2>${hasRelatedInsects ? '食草植物の詳細情報' : floraOnly ? plantProfileTopicSummary : `植物の${plantProfileTopicSummary}`}</h2>
     </header>
 
     ${hasRelatedInsects ? `
@@ -2315,6 +2319,12 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
       ` : ''}
       
       ${plantProfileHtml}
+      ${plantDetail.floraOccurrences?.length ? `
+      <section class="basic-info">
+        <h3>植物相調査の記録</h3>
+        <ul>${plantDetail.floraOccurrences.map(record =>
+          `<li>${escapeRedirectHtml(formatFloraOccurrence(record))} <a href="${escapeRedirectHtml(record.url)}">${escapeRedirectHtml(record.citation)}</a>${record.supplementaryUrl ? ` <a href="${escapeRedirectHtml(record.supplementaryUrl)}">補足資料</a>` : ''}</li>`).join('')}</ul>
+      </section>` : ''}
       ${hasRelatedInsects ? `
       <section class="description">
         <h3>昆虫による利用記録</h3>

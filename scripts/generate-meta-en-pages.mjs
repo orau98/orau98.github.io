@@ -1,3 +1,4 @@
+import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
@@ -860,10 +861,11 @@ function buildEnglishPlantPage({
   const socialImageAlt = mainImageUrl
     ? `${display.primaryName} photograph`
     : DEFAULT_SOCIAL_IMAGE_ALT;
-  const title = `${display.primaryName} | Host plant profile from Japan`;
+  const floraOnly = detail.floraOccurrences?.length > 0 && relatedInsects.length === 0;
+  const title = `${display.primaryName} | ${floraOnly ? 'Flora records from Japan' : 'Host plant profile from Japan'}`;
   const description = [
     display.japaneseReference,
-    `${display.primaryName} is documented here as a plant associated with ${relatedInsects.length} insect records from Japan.`,
+    floraOnly ? `Flora surveys recorded ${display.primaryName} in Japan.` : `${display.primaryName} is documented here as a plant associated with ${relatedInsects.length} insect records from Japan.`,
     display.scientificName
       ? 'Scientific names are used as the primary identifier on English pages.'
       : ENGLISH_NAMING_NOTICE,
@@ -962,6 +964,13 @@ function buildEnglishPlantPage({
         </dl>
       </section>
 
+      ${detail.floraOccurrences?.length ? `
+      <section class="basic-info">
+        <h3>Flora survey records</h3>
+        <ul>${detail.floraOccurrences.map(record =>
+          `<li>${escapeHtml(formatFloraOccurrence(record, 'en'))} <a href="${escapeAttr(record.url)}">${escapeHtml(record.citation)}</a>${record.supplementaryUrl ? ` <a href="${escapeAttr(record.supplementaryUrl)}">Additional source</a>` : ''}</li>`).join('')}</ul>
+      </section>` : ''}
+
       ${plantImageFiles.length > 0 ? `
       <section class="image-gallery">
         <h3>Images</h3>
@@ -977,7 +986,7 @@ function buildEnglishPlantPage({
 
       <section class="description">
         <h3>Summary</h3>
-        <p>${escapeHtml(`${display.primaryName} is listed here as a plant associated with insect records from Japan.`)}</p>
+        <p>${escapeHtml(floraOnly ? `Published flora survey records for ${display.primaryName} are listed above.` : `${display.primaryName} is listed here as a plant associated with insect records from Japan.`)}</p>
         <p>${escapeHtml(ENGLISH_NAMING_NOTICE)}</p>
       </section>
 
@@ -1252,7 +1261,7 @@ async function generateEnglishMetaPages() {
   Object.keys(insectsByType).forEach((type) => ensureDir(path.join(EN_META_DIR, type)));
   ensureDir(path.join(EN_META_DIR, 'plant'));
   const photoProfileNames = Object.keys(plantDetails).filter((name) =>
-    getPlantImageFiles(name, plantDetails[name], allPlantImages).length > 0,
+    plantDetails[name]?.floraOccurrences?.length || getPlantImageFiles(name, plantDetails[name], allPlantImages).length > 0,
   );
   const { plantRecords, aliasToCanonical } = buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, photoProfileNames);
 
