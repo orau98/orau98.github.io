@@ -1,0 +1,114 @@
+name: Verify public Rostria insect pages
+on:
+  push:
+    branches: [research/ndl-publication-list-20261205]
+    paths: [.github/workflows/verify-ndl-insect-pages.yml]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Wait for the new aphid page to appear on the public domain
+        run: |
+          python - <<'PY'
+          import time
+          from urllib.parse import quote
+          from urllib.request import urlopen
+          url = "https://orau98.github.io/aphid/" + quote("ニンジンオマルアブラムシ") + "/"
+          for n in range(31):
+              try:
+                  with urlopen(url, timeout=15) as r:
+                      body = r.read().decode()
+                      if "ノラニンジン" in body:
+                          print("Published page available", url)
+                          break
+              except OSError as e:
+                  print("Awaiting deployment", n + 1, e, flush=True)
+              time.sleep(25)
+          else:
+              raise SystemExit("New page was not served")
+          PY
+      - name: Read published aphid pages and match the reported observations and sources
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.parse import quote, unquote, urlparse
+          from urllib.request import Request, urlopen
+          import re
+          import shutil
+          import subprocess
+          import tempfile
+
+          tests = {
+              "ニンジンオマルアブラムシ": (["ノラニンジン","ニンジン"], [], "13776878/1/33"),
+              "アシナガヒメヒゲナガアブラムシ": (["ヨモギ"], [], "13776884/1/24"),
+              "イタドリオマルアブラムシ": (["ハチジョウイタドリ"], [], "13776884/1/23"),
+              "セイタカアワダチソウヒゲナガアブラムシ": ([], ["2012年", "愛媛県", "13地点", "9月中旬", "12地点"], "13776888/1/4"),
+          }
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ignored = []
+                  self.text = []
+                  self.hrefs = set()
+
+              def handle_starttag(self, tag, attrs):
+                  if tag in {"head","template","noscript","style","script"}:
+                      self.ignored.append(tag)
+                  if tag == "a" and not self.ignored:
+                      self.hrefs.add(unquote(dict(attrs).get("href","")))
+
+              def handle_endtag(self, tag):
+                  if tag in self.ignored:
+                      self.ignored.remove(tag)
+
+              def handle_data(self, data):
+                  if not self.ignored:
+                      self.text.append(data)
+
+          def assess(name, html, source_type):
+              plants, observations, source = tests[name]
+              p = Page()
+              p.feed(html)
+              visible = " ".join(p.text)
+              plant_results = {plant: any(urlparse(href).path.strip("/") == "plant/" + plant for href in p.hrefs)
+                               for plant in plants}
+              observation_results = {word: word in visible for word in observations}
+              source_results = sorted(href for href in p.hrefs if "dl.ndl.go.jp/pid/" in href)
+              print("PAGE_EVIDENCE", name, source_type, plant_results, observation_results, source_results, flush=True)
+              if observations:
+                  example = next((t.strip() for t in p.text if "13地点" in t), "")
+                  print("ECOLOGY_TEXT", example[:350], flush=True)
+              base_ok = all(plant_results.values()) and all(observation_results.values())
+              direct_ok = any(href.split("?")[0].endswith("/"+source) for href in source_results)
+              return base_ok, direct_ok
+
+          chrome = shutil.which("google-chrome") or shutil.which("chromium")
+          failures = []
+          for name in tests:
+              url = "https://orau98.github.io/aphid/" + quote(name) + "/"
+              try:
+                  with urlopen(Request(url,headers={"Cache-Control":"no-cache"}),timeout=25) as r:
+                      assert r.status == 200 and r.headers.get_content_type() == "text/html"
+                      html = r.read().decode()
+                  verified, has_url = assess(name, html, "server_html")
+                  if (not verified or not has_url) and chrome:
+                      with tempfile.TemporaryDirectory() as profile:
+                          rendered = subprocess.run([chrome, "--headless", "--disable-gpu","--no-sandbox",
+                              "--disable-dev-shm-usage","--no-first-run","--user-data-dir="+profile,
+                              "--virtual-time-budget=16000","--dump-dom",url],capture_output=True,timeout=70)
+                          print("CHROMIUM_STATUS", name, rendered.returncode, len(rendered.stdout), flush=True)
+                          if rendered.returncode == 0:
+                              client_ok, client_url = assess(name, rendered.stdout.decode(), "client_dom")
+                              verified = verified or client_ok
+                              has_url = has_url or client_url
+                  if not verified:
+                      failures.append(name)
+                  print("PAGE_RESULT", name, "records", verified, "direct_ndl_link", has_url, flush=True)
+              except Exception as e:
+                  print("ERROR", name, repr(e), flush=True)
+                  failures.append(name)
+          if failures:
+              raise SystemExit("Not verified: " + ", ".join(failures))
+          PY
