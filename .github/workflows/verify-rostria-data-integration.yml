@@ -1,0 +1,70 @@
+name: Prepare verified Rostria data
+on:
+  push:
+    branches: ['verify/rostria-data-integration-20261205']
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 41ee6fe6df6d81b756c1659b8bbd4ac02ea5230a
+      - name: Integrate verified records into the six public and source CSV files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv, io, json, pathlib, shutil
+          payload=json.loads(r'''{"hostplants":[["host-rostria58-a1168","species-21275","アシタバ","セリ科","野外（国内）","花","","yoshitomi-2015-izu-aphids p. 45","八丈島植物公園で採集 / 2014年11月7日（標本A1168）"],["host-rostria58-a1167","species-21316","ガマ","ガマ科","野外（国内）","葉","","yoshitomi-2015-izu-aphids p. 45","八丈島親水公園で採集 / 2014年11月7日（標本A1167）"],["host-rostria58-a1182","species-21364","アシタバ","セリ科","野外（国内）","茎","","yoshitomi-2015-izu-aphids p. 45","八丈島親水公園で採集 / 2014年11月7日（標本A1182）"],["host-rostria58-a1172","species-21419","ハチジョウイタドリ","タデ科","野外（国内）","葉裏","","yoshitomi-2015-izu-aphids p. 45","八丈島こん沢林道で採集 / 2014年11月8日（標本A1172）"],["host-rostria58-a1175","species-23304","ヨモギ","キク科","野外（国内）","葉裏","","yoshitomi-2015-izu-aphids p. 46","八丈島親水公園で採集 / 2014年11月7日（標本A1175）"],["host-rostria58-a1181","species-23095","ヨモギ","キク科","野外（国内）","葉裏","","yoshitomi-2015-izu-aphids p. 46","八丈島こん沢林道で採集 / 2014年11月8日（標本A1181）"],["host-rostria58-a785","species-21455","ハマエンドウ","マメ科","野外（国内）","新芽","","yoshitomi-2015-izu-aphids p. 47","三宅島錆ヶ浜で採集 / 2013年2月12日（標本A785）、2013年6月30日（標本A915・A916）"],["host-rostria58-a1170","species-21490","アシタバ","セリ科","野外（国内）","花","","yoshitomi-2015-izu-aphids p. 47","八丈島植物公園で採集 / 2014年11月7日（標本A1170）"],["host-rostria51-23305-muroran-20020801","species-23305","ノラニンジン","セリ科","野外（国内）","地際部","","sugimoto-2003-dysaphis p. 65","北海道室蘭市海岸町（2002年8月1日）、東京都江東区青海（2001年6月8日）、東京都江東区青海（2001年6月22日）で採集"],["host-rostria51-23305-izumi-20010620","species-23305","ニンジン","セリ科","野外（国内）","地際部","","sugimoto-2003-dysaphis p. 65","大阪府和泉市春木町（2001年6月20日）で採集"],["host-rostria51-21386-sapporo-20011003","species-21386","エゾノギシギシ","タデ科","野外（国内）","地際部","","sugimoto-2003-dysaphis p. 67","北海道札幌市羊ヶ丘（2001年10月3日）、東京都江東区青海（2001年6月4日）、神奈川県箱根町元箱根（2001年7月25日）で採集"]],"insects":[["species-21387","Aphididae","アブラムシ科","Aphidinae","亜科","Macrosiphini","ヒゲナガアブラムシ族","Dysaphis","Dysaphis","rumecicola","","(Hori)","1927","ギシギシオマルアブラムシ","","","","Dysaphis rumecicola (Hori, 1927)","","",""],["species-21389","Aphididae","アブラムシ科","Aphidinae","亜科","Macrosiphini","ヒゲナガアブラムシ族","Dysaphis","Dysaphis","tulipae","","(Boyer de Fonscolombe)","1841","キュウコンネアブラムシ","","チューリップネアブラムシ","","Dysaphis tulipae (Boyer de Fonscolombe, 1841)","","",""],["species-23304","Aphididae","アブラムシ科","Aphidinae","アブラムシ亜科","Macrosiphini","ヒゲナガアブラムシ族","Macrosiphoniella","Phalangomyzus","oblonga","","(Mordvilko)","1901","アシナガヒメヒゲナガアブラムシ","","","","Macrosiphoniella (Phalangomyzus) oblonga (Mordvilko, 1901)","","",""],["species-23305","Aphididae","アブラムシ科","Aphidinae","アブラムシ亜科","Macrosiphini","ヒゲナガアブラムシ族","Dysaphis","Dysaphis","foeniculus","","(Theobald)","1923","ニンジンオマルアブラムシ","","","","Dysaphis foeniculus (Theobald, 1923)","","",""]],"general_notes":[["note-rostria56-ehime-seasonality","species-23276","生態情報","2012年の愛媛県の調査では、平野部の13地点で7月上旬から約2か月間、セイタカアワダチソウ上で本種が見られなくなりました。9月中旬以降に12地点で再び見つかりました。山地の調査地点では夏も確認されました。","adachi-yoshitomi-2014-ehime pp. 6–7","6–7","2014"]]}''')
+          for table, updates in payload.items():
+              src=pathlib.Path('normalized_data',table+'.csv')
+              dst=pathlib.Path('public',table+'.csv')
+              original=src.read_bytes()
+              assert original==dst.read_bytes()
+              lines=original.splitlines(keepends=True)
+              assert lines[-1].endswith(b'\n')
+              newline='\r\n' if lines[-1].endswith(b'\r\n') else '\n'
+              rows=list(csv.reader(io.StringIO(original.decode('utf-8-sig'), newline='')))
+              first={r[0]:r for r in rows}
+              assert len(first)==len(rows)
+              replacements={}
+              additions=[]
+              def encode(record, ending):
+                  f=io.StringIO(newline='')
+                  csv.writer(f,lineterminator=ending).writerow(record)
+                  return f.getvalue().encode()
+              for update in updates:
+                  assert len(update)==len(rows[0])
+                  key=update[0]
+                  if key in ('species-21387','species-21389'):
+                      old=first[key]
+                      col=13 if key=='species-21387' else 15
+                      assert old[col] in ('',update[col])
+                      amended=list(old)
+                      amended[col]=update[col]
+                      replacements[key]=amended
+                  else:
+                      assert key not in first, key
+                      if table=='insects':
+                          assert not any(r[7]==update[7] and r[9]==update[9] for r in rows[1:])
+                      additions.append(update)
+              for i,line in enumerate(lines):
+                  key=line.split(b',',1)[0].decode('utf-8-sig')
+                  if key in replacements:
+                      assert line.endswith(b'\n')
+                      lines[i]=encode(replacements.pop(key),'\r\n' if line.endswith(b'\r\n') else '\n')
+              assert not replacements
+              updated=b''.join(lines)+b''.join(encode(r,newline) for r in additions)
+              check=list(csv.reader(io.StringIO(updated.decode('utf-8-sig'), newline='')))
+              assert len(check)==len(rows)+len(additions)
+              src.write_bytes(updated)
+              shutil.copyfile(src,dst)
+              print(table, 'appended',len(additions),'total',len(check)-1)
+          PY
+          git diff --stat
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add normalized_data/{hostplants,insects,general_notes}.csv public/{hostplants,insects,general_notes}.csv
+          git commit -m 'Rostria第51・56・58号で確認したアブラムシの寄主・生態を追加'
+          git push origin HEAD:refs/heads/data/rostria-ndlaudit-confirmed-20261205
