@@ -1,0 +1,93 @@
+name: Verify public botanical record pages
+on:
+  push:
+    branches: [research/ndl-publication-list-20261205]
+    paths: [.github/workflows/verify-ndl-botanical-pages.yml]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check dated records and bibliography links on the public domain
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.parse import quote
+          from urllib.request import Request, urlopen
+          import time
+
+          museum = "https://www.museum.yokosuka.kanagawa.jp/wp/wp-content/uploads/2021/02/s14-5_Jotani_and_Ohba_1968.pdf#page=11"
+          chapter = "https://www.pref.kanagawa.jp/documents/61123/10122.pdf#page="
+          specimen = "https://www.kahaku.go.jp/albums/abm.php?d=1313&f=abm00002086.pdf&n=Koyama_Takahashi1998SerB24_3_103-108.pdf#page=6"
+          expected = {
+              "オニクラマゴケ": [
+                  (["神津島", "1965", "採集番号 2012"], [museum]),
+                  (["神津島", "1965", "採集番号 2082"], [museum]),
+              ],
+              "セッコク": [
+                  (["西丹沢", "1993", "野外観察"], [chapter + "11"]),
+                  (["西丹沢", "1994", "野外観察"], [chapter + "11"]),
+                  (["南丹沢", "1993", "野外観察"], [chapter + "11"]),
+              ],
+              "サガミジョウロウホトトギス": [
+                  (["1957", "石井初男", "標本登録番号 TNS-133457"], [chapter + "10", specimen]),
+              ],
+          }
+
+          class Lists(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.rows = []
+                  self.stack = []
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "li":
+                      self.stack.append([[], []])
+                  if tag == "a" and self.stack:
+                      self.stack[-1][1].append(dict(attrs).get("href", ""))
+
+              def handle_data(self, data):
+                  if self.stack:
+                      self.stack[-1][0].append(data)
+
+              def handle_endtag(self, tag):
+                  if tag == "li" and self.stack:
+                      text, links = self.stack.pop()
+                      self.rows.append((" ".join(text), links))
+
+          def verify(name):
+              url = "https://orau98.github.io/plant/" + quote(name) + "/"
+              request = Request(url, headers={"Cache-Control": "no-cache"})
+              with urlopen(request, timeout=20) as response:
+                  content_type = response.headers.get_content_type()
+                  if response.status != 200 or content_type != "text/html":
+                      raise AssertionError((response.status, content_type))
+                  html = response.read().decode()
+              parser = Lists()
+              parser.feed(html)
+              hits = []
+              for words, links in expected[name]:
+                  matching = [row for row in parser.rows if all(w in row[0] for w in words) and all(a in row[1] for a in links)]
+                  if len(matching) != 1:
+                      raise AssertionError((words, len(matching), "matching HTML rows"))
+                  hits.append(matching[0])
+              print("VERIFIED", name, url, len(hits), flush=True)
+              for words, links in hits:
+                  print("PUBLIC_RECORD", name, words, links, flush=True)
+
+          waiting = set(expected)
+          for attempt in range(1, 35):
+              for name in sorted(waiting.copy()):
+                  try:
+                      verify(name)
+                  except Exception as e:
+                      print("WAIT", name, attempt, e, flush=True)
+                  else:
+                      waiting.remove(name)
+              if not waiting:
+                  break
+              time.sleep(30)
+          if waiting:
+              raise SystemExit(f"Unverified public pages: {sorted(waiting)}")
+          PY
