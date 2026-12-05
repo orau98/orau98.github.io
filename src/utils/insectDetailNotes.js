@@ -102,7 +102,8 @@ function hasEcologyInsteadOfTiming(sentence) {
 function addSentence(records, sentence, source, group) {
   const key = seasonKey(sentence);
   const page = cleanText(group?.page);
-  const citation = source && /^[0-9０-９]/.test(page) && !/[;；]/.test(source)
+  const hasPageInSource = /(?:^|\s)pp?\.\s*[0-9０-９]/i.test(source);
+  const citation = source && /^[0-9０-９]/.test(page) && !/[;；]/.test(source) && !hasPageInSource
     ? `${source} p. ${page.replace(/[;；]/g, '・')}`
     : source;
   const existing = records.get(key);
