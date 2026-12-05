@@ -1,0 +1,39 @@
+name: Check Izu herbarium dates by image OCR
+on:
+  push:
+    branches: ['verify/izu-voucher-ocr-20261205']
+permissions:
+  contents: read
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read collection dates from five rasterized original pages
+        shell: bash
+        run: |
+          set -eu
+          command -v pdftoppm && command -v tesseract || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr)
+          curl --fail --location --retry 2 --max-time 150 --silent --show-error --output "$RUNNER_TEMP/izu.pdf" 'https://www.museum.yokosuka.kanagawa.jp/wp/wp-content/uploads/2021/02/s14-5_Jotani_and_Ohba_1968.pdf'
+          curl --fail --location --retry 2 --silent --show-error --output "$RUNNER_TEMP/records.csv" 'https://raw.githubusercontent.com/orau98/orau98.github.io/bd9ce787795be1562a1dea4bc0d7734fc0a9929e/data/source_audits/ndl-flora-occurrences-2026-12-05.csv'
+          cd "$RUNNER_TEMP"
+          for page in 11 12 13 16 17; do
+              pdftoppm -f "$page" -l "$page" -r 265 -gray -png -singlefile izu.pdf "izu-$page"
+              tesseract "izu-$page.png" "izu-$page" -l eng --psm 6 2>/dev/null
+          done
+          python3 - <<'PY'
+          import csv, pathlib, re, calendar
+          for r in csv.DictReader(open('records.csv',encoding='utf-8-sig')):
+              if r['ndl_pid']!='3197488':
+                  continue
+              page=r['source_url'].split('page=')[-1]
+              text=pathlib.Path('izu-'+page+'.txt').read_text().lower()
+              text=re.sub(r'\s+',' ',text)
+              year,month=map(int,r['collection_date'].split('-'))
+              month=calendar.month_abbr[month].lower()
+              date=re.search(r'(?<!\d)'+str(year)+r'\W{0,8}'+month,text)
+              no=r['collection_number']
+              agree='--'
+              if no:
+                  agree=bool(re.search(r'\b'+no+r'\W{0,8}'+str(year)+r'\W{0,8}'+month,text))
+              print(page,r['plant_name'],r['locality'],r['collection_date'],no or '-', 'year-month:',bool(date),'number+year+month:',agree)
+          PY
