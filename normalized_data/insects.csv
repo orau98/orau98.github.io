@@ -2997,8 +2997,8 @@ species-21231,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphid
 species-21232,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,crinosa,,,,Aphis crinosa,,,,Aphis crinosa,,,
 species-21233,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,egomae,,Shinji,1922,エゴマアブラムシ,,,,"Aphis egomae Shinji, 1922",,,
 species-21234,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,fabae,,Scopoli,1763,,,,,"Aphis fabae Scopoli, 1763",,,
-species-21235,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,fabae,fabae,Scopoli,1763,,,,,"Aphis fabae fabae Scopoli, 1763",,,
-species-21236,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,fabae,solanella,Theobald,1914,,,,,"Aphis fabae solanella Theobald, 1914",,,
+species-21235,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,fabae,fabae,Scopoli,1763,マメクロアブラムシ,,,,"Aphis fabae fabae Scopoli, 1763",,,
+species-21236,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,fabae,solanella,Theobald,1914,イヌホウズキクロアブラムシ,,,,"Aphis fabae solanella Theobald, 1914",,,
 species-21237,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,farinosa,,,,Aphis farinosa,,,,Aphis farinosa,,,
 species-21238,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,farinosa,yanagicola,Matsumura,1917,ヤナギアブラムシ,,,,"Aphis farinosa yanagicola Matsumura, 1917",,,
 species-21239,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,filipendulae,,Matsumura,1917,,,,,"Aphis filipendulae Matsumura, 1917",,,
@@ -3055,7 +3055,7 @@ species-21284,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphid
 species-21285,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,yomogii,,Shinji,1922,,,,,"Aphis yomogii Shinji, 1922",,,
 species-21286,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Bursaphis,oenotherae,,Oestlund,1887,マツヨイグサアブラムシ,,,,"Aphis oenotherae Oestlund, 1887",,,
 species-21287,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Maculaphis,ichigocola,,Shinji,1924,ナワシロイチゴゴセツアブラムシ,,ボタイチゴアブラムシ,,"Aphis ichigocola Shinji, 1924",,,
-species-21288,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Toxoptera,aurantii,,Boyer de Fonscolombe,1841,,,,,"Aphis aurantii Boyer de Fonscolombe, 1841","Aphis (Toxoptera) soyogo Uye, 1923",,
+species-21288,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Toxoptera,aurantii,,Boyer de Fonscolombe,1841,コミカンアブラムシ,,,,"Aphis aurantii Boyer de Fonscolombe, 1841","Aphis (Toxoptera) soyogo Uye, 1923",,
 species-21289,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Toxoptera,celtis,,Shinji,1922,,,,,"Aphis celtis Shinji, 1922",,,
 species-2129,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Fibuloides,,aestuosa,,(Meyrick),1912,クリミドリシンクイガ,,,,"Fibuloides aestuosa (Meyrick, 1912)",,,
 species-21290,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Toxoptera,citricida,,Kirkaldy,1907,ミカンクロアブラムシ,,,,"Aphis (Toxoptera) citricida (Kirkaldy,1907)",,,
@@ -3155,7 +3155,7 @@ species-21380,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲ�
 species-21381,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Cryptaphis,,menthae,,Cryptaphis menthae Takahashi,1961,ヤマハッカハマフクレアブラムシ,,ヤマハッカコブアブラムシ,,"Cryptaphis menthae Takahashi,1961",,,
 species-21383,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Cryptomyzus,,taoi,,Cryptomyzus taoi Hille Ris Lambers,1965,ホトケノザケクダアブラムシ,,ハナトラノオコブアブラムシ,,"Cryptomyzus taoi Hille Ris Lambers,1965",,,
 species-21384,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Delphiniobium,,yezoense,,Delphiniobium yezoense Miyazaki,1971,トリカブトフクレアブラムシ,,,,"Delphiniobium yezoense Miyazaki,1971",,,
-species-21386,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Dysaphis,Dysaphis,radicola,,(Mordvilko),1897,,,,,"Dysaphis radicola (Mordvilko, 1897)",,,
+species-21386,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Dysaphis,Dysaphis,radicola,,(Mordvilko),1897,ギシギシネアブラムシ,,,,"Dysaphis radicola (Mordvilko, 1897)",,,
 species-21387,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Dysaphis,Dysaphis,rumecicola,,(Hori),1927,,,,,"Dysaphis rumecicola (Hori, 1927)",,,
 species-21388,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Dysaphis,Dysaphis,taisetsusana,,(Miyazaki),1971,,,,,"Dysaphis taisetsusana (Miyazaki, 1971)",,,
 species-21389,Aphididae,アブラムシ科,Aphidinae,亜科,Macrosiphini,ヒゲナガアブラムシ族,Dysaphis,Dysaphis,tulipae,,(Boyer de Fonscolombe),1841,キュウコンネアブラムシ,,,,"Dysaphis tulipae (Boyer de Fonscolombe, 1841)",,,
@@ -4773,6 +4773,9 @@ species-23088,Aphididae,アブラムシ科,,,,,Toxoptera,,sp. B,,,,,,,,Toxoptera
 species-23089,Aphididae,アブラムシ科,,,,,Aleurodaphis,,sp.,,,,,,,,Aleurodaphis sp.,,,日本原色アブラムシ図鑑の未解決記録（No.211）を一意IDで暫定追加。
 species-2309,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,araliphaga,,Nasu,2021,ウドヒメハマキ,,,,"Rhopobota araliphaga Nasu, 2021",,学名決定,
 species-23090,Aphididae,アブラムシ科,Eriosomatinae,ワタムシ亜科,Eriosomatini,ワタムシ族,Eriosoma,,sp.,,,,,,,,Eriosoma sp.,,,日本原色アブラムシ図鑑の未解決記録（No.232）を一意IDで暫定追加。
+species-23301,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Macrosiphoniella,Sinosiphoniella,yomogicola,,(Matsumura),1917,ヨモギヒメヒゲナガアブラムシ,,,,"Macrosiphoniella (Sinosiphoniella) yomogicola (Matsumura, 1917)",,,
+species-23302,Aphididae,アブラムシ科,Hormaphidinae,ヒラタアブラムシ亜科,Nipponaphidini,ムネアブラムシ族,Metanipponaphis,,rotunda,,Takahashi,1959,シイコムネアブラムシ,,,,"Metanipponaphis rotunda Takahashi, 1959",,,
+species-23303,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Cinarini,マツオオアブラムシ族,Cinara,Cinara,piniformosana,,(Takahashi),1923,アカマツオオアブラムシ,,マツオオアブラムシ,,"Cinara (Cinara) piniformosana (Takahashi, 1923)",,,
 species-23091,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Cinarini,マツオオアブラムシ族,Cinara,Cinara,juniperi,,(De Geer),1773,ネズミサシオオアブラムシ,,,,"Cinara juniperi (De Geer, 1773)",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.1）。
 species-23092,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Cinarini,マツオオアブラムシ族,Cinara,Cinara,longipennis,,(Matsumura),1917,ハネナガオオアブラムシ,,,,"Cinara longipennis (Matsumura, 1917)",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.2）。
 species-23093,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Cinarini,マツオオアブラムシ族,Cinara,Cinara,pini,,(Linnaeus),1758,マツオオアブラムシ,,,,"Cinara pini (Linnaeus, 1758)",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.3）。
