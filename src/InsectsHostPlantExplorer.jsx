@@ -1679,7 +1679,7 @@ const InsectsHostPlantExplorer = memo(
           if (name) plantNameSet.add(name);
         });
         Object.entries(plantDetails || {}).forEach(([name, detail]) => {
-          if (name && detail?.profile) plantNameSet.add(name);
+          if (name && (detail?.profile || detail?.floraOccurrences?.length)) plantNameSet.add(name);
         });
         const plantNames = Array.from(plantNameSet);
 
