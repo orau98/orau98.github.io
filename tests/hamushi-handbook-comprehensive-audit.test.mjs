@@ -213,7 +213,7 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
     assert.equal(notes.get('note-000507').content, '4〜9月');
     assert.equal(notes.has('note-000260'), false);
     assert.equal(
-      hostRows.filter((row) => row.reference === SOURCE).length,
+      hostRows.filter((row) => row.reference.replace(/ p\. \d+$/u, '') === SOURCE).length,
       expectedSourceCountAfterAudit(audit.counts.current_source_host_rows, audit.host_actions),
     );
     assert.equal(

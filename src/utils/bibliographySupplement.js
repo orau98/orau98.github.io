@@ -1,6 +1,51 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    key: "shinoda-et-al-1991-wild-hosts",
+    type: "article",
+    title: "Two Wild Leguminous Host Plants of the Azuki Bean Weevil, Callosobruchus chinensis (L.) (Coleoptera: Bruchidae)",
+    authors: ["Kazutaka Shinoda", "Toshiharu Yoshida", "Takaharu Okamoto"],
+    year: "1991",
+    journal: "Applied Entomology and Zoology",
+    volume: "26",
+    issue: "1",
+    pages: "91-98",
+    doi: "10.1303/aez.26.91",
+    url: "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_article",
+    pageLinks: {
+      "p. 94": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=4",
+    },
+  },
+  {
+    key: "iwasaki-et-al-2013-hokkaido",
+    type: "article",
+    title: "北海道におけるアズキゾウムシの野外寄生の確認と産卵時期の推定",
+    authors: ["岩崎暁生", "荻野瑠衣", "小野寺鶴将"],
+    year: "2013",
+    journal: "北日本病害虫研究会報",
+    issue: "64",
+    pages: "171-175",
+    doi: "10.11455/kitanihon.2013.64_171",
+    url: "https://www.jstage.jst.go.jp/article/kitanihon/2013/64/2013_171/_article/-char/ja",
+    pageLinks: {
+      "pp. 172-173": "https://www.jstage.jst.go.jp/article/kitanihon/2013/64/2013_171/_pdf/-char/ja#page=2",
+    },
+  },
+  {
+    key: "borowiec-1991-spermophagus",
+    type: "article",
+    title: "Revision of the genus Spermophagus Schoenherr (Coleoptera: Bruchidae: Amblycerinae)",
+    authors: ["Lech Borowiec"],
+    year: "1991",
+    journal: "Genus",
+    issue: "Supplement",
+    pages: "3-198",
+    url: "https://www.cassidae.uni.wroc.pl/suplemen.html",
+    pageLinks: {
+      "PDF p. 48": "https://bruchiteam.nhmus.hu/zsizsikespdf/Borowec/Lech_Borowiec_Spermophagus_1.pdf#page=48",
+    },
+  },
+  {
     key: "watanabe-1986-seed-beetles",
     type: "article",
     title: "栽培植物の分布拡大に伴う害虫の伝播と植物検疫の意義―特にマメゾウムシ類を中心として―",
