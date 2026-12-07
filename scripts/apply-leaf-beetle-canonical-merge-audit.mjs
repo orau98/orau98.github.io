@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { getObservationTypeCategory } from '../src/utils/observationType.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_ROOT = process.env.LEAF_BEETLE_CANONICAL_DATA_ROOT
@@ -286,11 +287,19 @@ function validateResult(outputs, actionGroups) {
     if (!tables.insects.byId.has(row.insect_id)) throw new Error(`Orphan relationship: ${row.record_id} -> ${row.insect_id}`);
     if (duplicateIds.has(row.insect_id)) throw new Error(`Relationship still uses duplicate ID: ${row.record_id}`);
   }
-  const pairKeys = new Set();
+  const pairKey = (row) => `${row.insect_id}\u0000${row.plant_name}`;
+  const auditedPairs = new Set(actionGroups.hosts.filter(({ after }) => after).map(({ after }) => pairKey(after)));
+  const evidenceByPair = new Map();
   for (const row of tables.hosts.rows.filter(({ insect_id }) => canonicalIds.has(insect_id))) {
-    const key = `${row.insect_id}\u0000${row.plant_name}`;
-    if (pairKeys.has(key)) throw new Error(`Affected canonical pair remains duplicated: ${key}`);
-    pairKeys.add(key);
+    const key = pairKey(row);
+    const category = getObservationTypeCategory(row.observation_type);
+    const seen = evidenceByPair.get(key) ?? new Set();
+    // Outside the historical merge, a field observation and a feeding trial are separate evidence.
+    if (seen.size && (auditedPairs.has(key) || seen.has(category) || seen.has('unknown') || category === 'unknown')) {
+      throw new Error(`Affected canonical pair remains duplicated: ${key}`);
+    }
+    seen.add(category);
+    evidenceByPair.set(key, seen);
   }
   const h808Reference = 'さやばね ニューシリーズ (さやばね ニューシリーズ No.17)';
   const h032TransferredHosts = tables.hosts.rows.filter((row) => (
