@@ -1,6 +1,20 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    key: "borowiec-1991-spermophagus",
+    type: "article",
+    title: "Revision of the genus Spermophagus Schoenherr (Coleoptera: Bruchidae: Amblycerinae)",
+    authors: ["Lech Borowiec"],
+    year: "1991",
+    journal: "Genus",
+    issue: "Supplement",
+    pages: "3-198",
+    url: "https://bruchiteam.nhmus.hu/zsizsikespdf/Borowec/Lech_Borowiec_Spermophagus_1.pdf#page=48",
+    pageLinks: {
+      "p. 48": "https://bruchiteam.nhmus.hu/zsizsikespdf/Borowec/Lech_Borowiec_Spermophagus_1.pdf#page=48",
+    },
+  },
+  {
     key: "watanabe-1986-seed-beetles",
     type: "article",
     title: "栽培植物の分布拡大に伴う害虫の伝播と植物検疫の意義―特にマメゾウムシ類を中心として―",
