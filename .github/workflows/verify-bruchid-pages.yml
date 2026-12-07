@@ -1,0 +1,102 @@
+name: Verify published seed beetle records
+on:
+  push:
+    branches: [verify/bruchid-pages-20261207]
+    paths: [.github/workflows/verify-bruchid-pages.yml]
+permissions: {}
+jobs:
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check the public species pages and expand their sources
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import shutil
+          import subprocess
+          import time
+          from urllib.parse import quote
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+
+          def call(path, payload=None, method=None):
+              data = json.dumps(payload).encode() if payload is not None else None
+              request = Request("http://127.0.0.1:9515" + path, data=data, method=method,
+                                headers={"Content-Type": "application/json"})
+              try:
+                  with urlopen(request, timeout=35) as response:
+                      return json.load(response)["value"]
+              except HTTPError as error:
+                  raise RuntimeError(error.read().decode()[:1500]) from error
+
+          driver = shutil.which("chromedriver") or os.path.join(os.environ.get("CHROMEWEBDRIVER", ""), "chromedriver")
+          process = subprocess.Popen([driver, "--port=9515"], stdout=subprocess.DEVNULL)
+          session = None
+          try:
+              for attempt in range(40):
+                  try:
+                      call("/status")
+                      break
+                  except OSError:
+                      time.sleep(0.25)
+              caps = {"browserName": "chrome", "pageLoadStrategy": "eager", "goog:chromeOptions": {
+                  "args": ["--headless", "--no-sandbox", "--disable-dev-shm-usage", "--window-size=1440,1100"]}}
+              session = "/session/" + call("/session", {"capabilities": {"alwaysMatch": caps}})["sessionId"]
+              def js(script, args=()):
+                  return call(session + "/execute/sync", {"script":script, "args":list(args)})
+
+              shinoda = "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=4"
+              iwasaki = "https://www.jstage.jst.go.jp/article/kitanihon/2013/64/2013_171/_pdf/-char/ja#page=2"
+              cases = {
+                  "アズキマメゾウムシ": [
+                      ("ヤブツルアズキ", "食草・食樹", ["11頭"], shinoda),
+                      ("ノアズキ", "食草・食樹", ["5頭"], shinoda),
+                      ("ヤブマメ", "食草・食樹", ["13.0%"], shinoda),
+                      ("クズ", "食草・食樹", ["15.4%"], shinoda),
+                      ("アズキ", "食草・食樹", ["25莢", "雄11頭と雌16頭", "9月10日", "9月5日"], iwasaki)],
+                  "イクビマメゾウムシ": [
+                      ("クララ", "食草・食樹", [], None),
+                      ("カエデ", "成虫の訪花", [], None),
+                      ("ウツギ", "成虫の訪花", [], None),
+                      ("ミズキ", "成虫の訪花", [], None)]}
+              failed = []
+              for species, rows in cases.items():
+                  url = "https://orau98.github.io/leafbeetle/" + quote(species) + "/?verify=" + os.environ["GITHUB_RUN_ID"]
+                  call(session + "/url", {"url":url})
+                  for attempt in range(120):
+                      if js("return [...document.querySelectorAll('button[aria-controls]')].some(b=>(b.getAttribute('aria-label')||'').includes('の出典'))"):
+                          break
+                      time.sleep(0.25)
+                  for plant, group, phrases, link in rows:
+                      state = None
+                      for attempt in range(14):
+                          state = js("""
+                            const [plant,group]=arguments;
+                            const section=[...document.querySelectorAll('section[aria-labelledby]')].find(
+                              s=>document.getElementById(s.getAttribute('aria-labelledby'))?.textContent.trim()===group);
+                            if(!section) return null;
+                            const more=section.querySelector('button[aria-expanded=false]:not([aria-controls])');
+                            if(more) more.click();
+                            const btn=[...section.querySelectorAll('button[aria-controls]')].find(
+                              b=>(b.getAttribute('aria-label')||'').startsWith(plant+'の出典'));
+                            if(!btn) return null;
+                            if(btn.getAttribute('aria-expanded')!=='true') {btn.click();return null;}
+                            const panel=document.getElementById(btn.getAttribute('aria-controls'));
+                            if(!panel) return null;
+                            return {text:panel.innerText,links:[...panel.querySelectorAll('a[href]')].map(a=>a.href)};
+                          """, [plant,group])
+                          if state and all(p in state["text"] for p in phrases) and (not link or link in state["links"]):
+                              break
+                          time.sleep(0.3)
+                      else:
+                          failed.append([species, plant])
+                      print(species, plant, group, json.dumps(state, ensure_ascii=False), flush=True)
+              if failed:
+                  raise SystemExit("See output for " + str(failed))
+          finally:
+              if session:
+                  call(session,method="DELETE")
+              process.terminate()
+          PY
