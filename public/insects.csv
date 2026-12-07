@@ -9077,7 +9077,7 @@ species-H365,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruch
 species-H366,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,terreus,,(Sharp),1886,ネムノキマメゾウムシ,,,,"Bruchidius terreus (Sharp, 1886)",,,
 species-H367,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,urbanus,,(Sharp),1886,シリアカマメゾウムシ,,,,"Bruchidius urbanus (Sharp, 1886)",,,
 species-H368,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,analis,,(Fabricius),1781,ワモンマメゾウムシ,,,,"Callosobruchus analis (Fabricius, 1781)",,,
-species-H369,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,chinensis,,(Linnaeus),1758,アズキマメゾウムシ,,,,"Callosobruchus chinensis (Linnaeus, 1758)",,,
+species-H369,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,chinensis,,(Linnaeus),1758,アズキマメゾウムシ,,アズキゾウムシ,,"Callosobruchus chinensis (Linnaeus, 1758)",,,
 species-H370,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,maculatus,,(Fabricius),1775,ヨツモンマメゾウムシ,,,,"Callosobruchus maculatus (Fabricius, 1775)",,,
 species-H371,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,phaseoli,,(Gyllenhal),1833,タテモンマメゾウムシ,,,,"Callosobruchus phaseoli (Gyllenhal, 1833)",,,
 species-H372,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Megabruchidius,,dorsalis,,(Fahraeus),1839,サイカチマメゾウムシ,,,,"Megabruchidius dorsalis (Fahraeus, 1839)",,,
