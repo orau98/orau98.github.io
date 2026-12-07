@@ -6289,30 +6289,30 @@ hostplant-006826,species-H354,ヒルガオ科,,国外,,,ハムシハンドブッ
 hostplant-006827,species-H354,ヤマノイモ科,,国外,,,ハムシハンドブック,海外で被害が報告されている
 hostplant-006828,species-H354,柑橘類,,国外,,,ハムシハンドブック,海外で被害が報告されている
 hostplant-006829,species-H354,コーヒー,,国外,,,ハムシハンドブック,海外で被害が報告されている
-hostplant-006830,species-H355,コクララ,,野外（国内）,実,成虫,ハムシハンドブック,
-hostplant-006831,species-H355,フジマメ,マメ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006832,species-H355,ヒルガオ,ヒルガオ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006833,species-H355,カエデ,ムクロジ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006834,species-H355,ウツギ,アジサイ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006835,species-H355,ミズキ,ミズキ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006837,species-H357,インゲン,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006838,species-H357,ベニバナインゲン,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006839,species-H357,アズキ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006841,species-H359,貯蔵インゲン,,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006842,species-H360,イタチハギ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006845,species-H363,ヤマハギ,マメ科,野外（国内）,実,成虫,ハムシハンドブック,
-hostplant-006846,species-H363,ニセアカシア,マメ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006852,species-H369,アズキ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006853,species-H369,ヤブツルアズキ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006854,species-H369,ヒメクズ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
+hostplant-006830,species-H355,クララ,マメ科,文献,実,,ハムシハンドブック p. 13,
+hostplant-006831,species-H355,フジマメ,マメ科,文献,,,ハムシハンドブック p. 13,食草として掲載 / 摂食部位と発育段階の記載はない
+hostplant-006832,species-H355,ヒルガオ,ヒルガオ科,文献,,,ハムシハンドブック p. 13,食草として掲載 / 摂食部位と発育段階の記載はない
+hostplant-006833,species-H355,カエデ,ムクロジ科,訪花,花,成虫,ハムシハンドブック p. 13,成虫が花に集まる
+hostplant-006834,species-H355,ウツギ,アジサイ科,訪花,花,成虫,ハムシハンドブック p. 13,成虫が花に集まる
+hostplant-006835,species-H355,ミズキ,ミズキ科,訪花,花,成虫,ハムシハンドブック p. 13,成虫が花に集まる
+hostplant-006837,species-H357,インゲンマメ,マメ科,文献,,,ハムシハンドブック p. 94,図鑑の表記は「インゲン」 / 寄主ごとの記録地は記されていない
+hostplant-006838,species-H357,ベニバナインゲン,マメ科,文献,,,ハムシハンドブック p. 94,食草として掲載 / 寄主ごとの記録地は記されていない
+hostplant-006839,species-H357,アズキ,マメ科,文献,,,ハムシハンドブック p. 94,食草として掲載 / 寄主ごとの記録地は記されていない
+hostplant-006841,species-H359,インゲンマメ,マメ科,文献,種子,,ハムシハンドブック p. 93,貯蔵中のインゲンマメを加害する
+hostplant-006842,species-H360,イタチハギ,マメ科,文献,,,ハムシハンドブック p. 94,食草として掲載
+hostplant-006845,species-H363,ヤマハギ,マメ科,文献,実,,ハムシハンドブック p. 13,
+hostplant-006846,species-H363,ニセアカシア,マメ科,訪花,花,成虫,ハムシハンドブック p. 13,成虫が花に集まる
+hostplant-006852,species-H369,アズキ,マメ科,文献,種子,,ハムシハンドブック p. 93,屋内では貯蔵中の豆を加害する
+hostplant-006853,species-H369,ヤブツルアズキ,マメ科,文献,,,ハムシハンドブック p. 93,野外型の食草として掲載
+hostplant-006854,species-H369,ノアズキ,マメ科,文献,,,ハムシハンドブック p. 93,図鑑には別名「ヒメクズ」で掲載 / 野外型の食草
 hostplant-006855,species-H370,アズキ類,,文献,,,ハムシハンドブック,アズキ類などマメ類の害虫として掲載
-hostplant-006857,species-H372,サイカチ,マメ科,野外（国内）,実,成虫,ハムシハンドブック,
-hostplant-006858,species-H373,エンジュ,マメ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006859,species-H373,マユミ,ニシキギ科,野外（国内）,花,成虫,ハムシハンドブック,
-hostplant-006862,species-H376,ミヤコグサ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006863,species-H376,ハマエンドウ,マメ科,野外（国内）,実,成虫,ハムシハンドブック,
-hostplant-006864,species-H377,エンドウ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
-hostplant-006865,species-H378,ソラマメ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,
+hostplant-006857,species-H372,サイカチ,マメ科,文献,実,,ハムシハンドブック p. 13,
+hostplant-006858,species-H373,エンジュ,マメ科,文献,,,ハムシハンドブック p. 13,食草として掲載
+hostplant-006859,species-H373,マユミ,ニシキギ科,訪花,花,成虫,ハムシハンドブック p. 13,成虫が花に集まる
+hostplant-006862,species-H376,ミヤコグサ,マメ科,文献,実,,ハムシハンドブック p. 92,
+hostplant-006863,species-H376,ハマエンドウ,マメ科,文献,実,,ハムシハンドブック p. 92,
+hostplant-006864,species-H377,エンドウ,マメ科,文献,,,ハムシハンドブック p. 92,害虫として掲載 / 加害部位と発育段階の記載はない
+hostplant-006865,species-H378,ソラマメ,マメ科,文献,,,ハムシハンドブック p. 92,害虫として掲載 / 加害部位と発育段階の記載はない
 hostplant-006868,species-H381,ジュンサイ,ジュンサイ科,野外（国内）,葉,成虫,ハムシハンドブック,
 hostplant-006869,species-H381,コウホネ,スイレン科,野外（国内）,葉,成虫,ハムシハンドブック,
 hostplant-006870,species-H381,ヒルムシロ,ヒルムシロ科,野外（国内）,葉,成虫,ハムシハンドブック,
@@ -21732,7 +21732,7 @@ host-regional-yagi-et-al-2018-osumi-1907-field,species-1907,ヤマモモ,ヤマ�
 host-regional-lee-et-al-2014-megoura-21455-field,species-21455,ハマエンドウ,マメ科,野外（国内）,茎・若葉,成虫,lee-et-al-2014-megoura pp. 39-41,北海道室蘭で2012年6月5日に正基準標本を含む12頭、長崎で同年3月9日に副基準標本5頭を採集 / 北海道大学所蔵
 host-regional-lee-et-al-2014-megoura-21455-rearing,species-21455,ソラマメ,マメ科,飼育,実生,,lee-et-al-2014-megoura p. 41,長崎で採集した系統を北海道大学で室内飼育し、ソラマメの実生で増殖を確認した
 host-regional-sasaki-sato-2017-megoura-21455-field,species-21455,ハマエンドウ,マメ科,野外（国内）,,成虫,sasaki-sato-2017-megoura pp. 60-61,山形県鶴岡市湯野浜で2015年11月17日に2頭、静岡県浜松市中田島で同年12月26日に1頭を採集 / いずれも無翅の胎生雌で、標本は山形大学附属博物館に収蔵
-host-watanabe-1986-seed-beetles-h355-kohirugao,species-H355,コヒルガオ,ヒルガオ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
+host-watanabe-1986-seed-beetles-h355-kohirugao,species-H355,コヒルガオ,ヒルガオ科,文献,,,watanabe-1986-seed-beetles p. 2; borowiec-1991-spermophagus PDF p. 48,渡辺（1986）はSpermophagus rufiventris、Borowiec（1991）はSpermophagus complectusの寄主としてコヒルガオを掲載 / 後者はこの寄主の記録地を特定していない
 host-watanabe-1986-seed-beetles-h362-kuzu,species-H362,クズ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
 host-watanabe-1986-seed-beetles-h363-yamahagi,species-H363,ヤマハギ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
 host-watanabe-1986-seed-beetles-h364-kusafuji,species-H364,クサフジ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
@@ -21747,11 +21747,11 @@ host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,文�
 host-watanabe-1986-seed-beetles-h359-ingenmame,species-H359,インゲンマメ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
 host-inoue-shinkaji-1989-seasonal-h032-murasakihashidoi,species-H032,ムラサキハシドイ,モクセイ科,野外（国内）,葉,幼虫,inoue-shinkaji-1989-seasonal p. 221,野外で少数の幼虫が終齢まで発育
 host-inoue-shinkaji-1989-seasonal-h032-hashidoi,species-H032,ハシドイ,モクセイ科,野外（国内）,葉,幼虫,inoue-shinkaji-1989-seasonal p. 221,野外で少数の幼虫が終齢まで発育
-host-inoue-shinkaji-1989-hosts-h032-obaibota,species-H032,オオバイボタ,モクセイ科,野外（国内）,葉,成虫,inoue-shinkaji-1989-hosts pp. 225-226,成虫の食害を野外で確認 / 正常に発育した幼虫は少数
+host-inoue-shinkaji-1989-hosts-h032-obaibota,species-H032,オオバイボタ,モクセイ科,野外（国内）,葉,幼虫; 成虫,inoue-shinkaji-1989-hosts pp. 225-226,野外で成虫の食害と少数の幼虫の正常な発育を確認 / 蛹化・羽化は未確認
 host-inoue-shinkaji-1989-hosts-h032-obai,species-H032,オウバイ,モクセイ科,野外（国内）,葉,成虫,inoue-shinkaji-1989-hosts pp. 225-226,野外で成虫の食害を確認 / 産卵は観察されなかった
 host-inoue-shinkaji-1989-hosts-h032-tonezumimochi,species-H032,トウネズミモチ,モクセイ科,飼育,葉,成虫,inoue-shinkaji-1989-hosts p. 226,新成虫に成熟葉を単独で与えた試験で少量の摂食を確認 / 野外では孵化した幼虫の正常な発育を確認できなかった
 host-hasegawa-kino-1997-zeugophora-h630-masaki,species-H630,マサキ,ニシキギ科,飼育,葉,,hasegawa-kino-1997-zeugophora p. 11,1997年5月1日に埼玉県の両神山から持ち帰った個体が飼育下で葉を摂食 / 現地での摂食は未確認
-host-tuda-et-al-2001-amorpha-h360-itachihagi,species-H360,イタチハギ,マメ科,野外（国内）,種子,幼虫,tuda-et-al-2001-amorpha p. 271,福岡県で1997年から1999年まで毎年10月に成熟した莢を採集し、種子の食害と成虫の羽化を確認
+host-tuda-et-al-2001-amorpha-h360-itachihagi,species-H360,イタチハギ,マメ科,野外（国内）,種子,幼虫,tuda-et-al-2001-amorpha p. 271,福岡県で1997年から1999年まで毎年10月に成熟した莢を採集 / 1997年と1998年の莢は空調のある室内、1999年の莢は屋外で紙袋に保管し、袋内で成虫の羽化と種子の食害を確認
 host-tuda-morimoto-2004-sophorae-h373-enju,species-H373,エンジュ,マメ科,野外（国内）,種子,幼虫,tuda-morimoto-2004-sophorae p. 107,茨城県つくば市竹園で1995年10月22日に採集した莢から11月に正基準標本の雄が羽化 / 大阪府堺市でも採集した莢から2000年11月20日に雄2頭が羽化
 host-rostria58-a1168,species-21275,アシタバ,セリ科,野外（国内）,花,,yoshitomi-2015-izu-aphids p. 45,八丈島植物公園で採集 / 2014年11月7日（標本A1168）
 host-rostria58-a1167,species-21316,ガマ,ガマ科,野外（国内）,葉,,yoshitomi-2015-izu-aphids p. 45,八丈島親水公園で採集 / 2014年11月7日（標本A1167）
@@ -21764,3 +21764,8 @@ host-rostria58-a1170,species-21490,アシタバ,セリ科,野外（国内）,花
 host-rostria51-23305-muroran-20020801,species-23305,ノラニンジン,セリ科,野外（国内）,地際部,,sugimoto-2003-dysaphis p. 65,北海道室蘭市海岸町（2002年8月1日）、東京都江東区青海（2001年6月8日）、東京都江東区青海（2001年6月22日）で採集
 host-rostria51-23305-izumi-20010620,species-23305,ニンジン,セリ科,野外（国内）,地際部,,sugimoto-2003-dysaphis p. 65,大阪府和泉市春木町（2001年6月20日）で採集
 host-rostria51-21386-sapporo-20011003,species-21386,エゾノギシギシ,タデ科,野外（国内）,地際部,,sugimoto-2003-dysaphis p. 67,北海道札幌市羊ヶ丘（2001年10月3日）、東京都江東区青海（2001年6月4日）、神奈川県箱根町元箱根（2001年7月25日）で採集
+host-shinoda-1991-h369-yabutsuruazuki,species-H369,ヤブツルアズキ,マメ科,野外（国内）,種子,幼虫,shinoda-et-al-1991-wild-hosts p. 94,岡山県で採集した莢を保管し、種子から成虫11頭の羽化を確認した
+host-shinoda-1991-h369-noazuki,species-H369,ノアズキ,マメ科,野外（国内）,種子,幼虫,shinoda-et-al-1991-wild-hosts p. 94,岡山県で採集した莢を保管し、種子から成虫5頭の羽化を確認した
+host-shinoda-1991-h369-yabumame,species-H369,ヤブマメ,マメ科,飼育,種子,幼虫,shinoda-et-al-1991-wild-hosts p. 94,室内で種子を与えると羽化率は13.0%だった / 同研究の野外採集種子からの羽化は0頭
+host-shinoda-1991-h369-kuzu,species-H369,クズ,マメ科,飼育,種子,幼虫,shinoda-et-al-1991-wild-hosts p. 94,室内で種子を与えると羽化率は15.4%だった / 同研究の野外採集種子からの羽化は0頭
+host-iwasaki-2013-h369-azuki,species-H369,アズキ,マメ科,野外（国内）,種子,幼虫,iwasaki-et-al-2013-hokkaido pp. 172-173,2011年9月5日に北海道洞爺湖町の畑で採集した25莢に29卵があり、室内で保管した種子から雄11頭と雌16頭が羽化した
