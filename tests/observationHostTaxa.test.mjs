@@ -57,6 +57,7 @@ test('catalogue and iNaturalist must independently agree on an alternative Japan
     { label: 'イロハカエデ', taxa: [good], expected: good.id },
     { label: 'タカオモミジ', taxa: [other], expected: undefined },
     { label: 'コハモミジ', taxa: [good, other], expected: undefined },
+    { label: 'タカオカエデ', taxa: [{ ...good, preferred_common_name: 'タカオカエデ' }, other], expected: undefined },
     { label: 'イロハモミジ', taxa: [{ ...good, is_active: false }], expected: undefined },
   ];
   t.mock.method(globalThis, 'fetch', async input => {
