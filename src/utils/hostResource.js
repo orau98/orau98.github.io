@@ -42,3 +42,9 @@ export const getHostResourceType = (name = '', plantPart = '') =>
 export const isPlantHostRecord = (record) =>
   !record || (record.resourceType !== 'substrate' &&
     getHostResourceType(record.name || record.plant_name, record.plantPart || record.plant_part) === 'plant');
+
+// 昆虫一覧と詳細で使う植物名から括弧内の科名だけを除く。部位などの注記は残す。
+export const cleanPlantName = (plant) => {
+  if (!plant || typeof plant !== 'string') return '';
+  return plant.replace(/[（(][^）)]*科[^）)]*[）)]/g, '').trim();
+};
