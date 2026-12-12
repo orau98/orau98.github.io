@@ -33,8 +33,8 @@ import { buildMoreLabel } from '../utils/hostVisitStyle';
 import {
   CARD_PLANT_PREVIEW_CAP,
   buildPlantDisplayData,
-  cleanPlantName,
 } from '../utils/insectCardData';
+import { cleanPlantName } from '../utils/hostResource.js';
 
 // 一覧の1カード（カード/コンパクト両表示）。
 // 表示用データ整形は utils/insectCardData、画像ファイル名の解決は
