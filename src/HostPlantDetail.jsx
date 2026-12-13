@@ -13,7 +13,7 @@ import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
-import { plantMapSubject } from './utils/inaturalist';
+import { plantMapSubject } from './utils/observationMapSubjects';
 import ReportIssueLinks from './components/ReportIssueLinks';
 import {
   EN_SITE_NAME,

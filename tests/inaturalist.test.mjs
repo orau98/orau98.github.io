@@ -45,7 +45,8 @@ test('plant ranks and hybrid signs are preserved', () => {
 test('taxon matching requires a unique active match of the expected rank and ancestry', () => {
   const q = { name: 'Papilio xuthus', rank: 'species' };
   const good = { name: q.name, rank: q.rank, is_active: true, ancestor_ids: [47158], id: 145586 };
-  const invalid = [{ ...good, ancestor_ids: [47126] }, { ...good, is_active: false }, { ...good, rank: 'subspecies' }, { ...good, name: 'Papilio machaon' }];
+  const invalid = [{ ...good, ancestor_ids: [47126] }, { ...good, is_active: false }, { ...good, id: String(good.id) },
+    { ...good, rank: 'subspecies' }, { ...good, name: 'Papilio machaon' }];
   assert.equal(matchTaxon([...invalid, good], q, 'insect'), good);
   assert.equal(matchTaxon([good, { ...good, id: 2 }], q, 'insect'), null);
   assert.equal(matchTaxon(invalid, q, 'insect'), null);
@@ -138,8 +139,8 @@ function mockTaxonSearch(t, responses) {
     assert.equal(params.get('taxon_id'), '47126');
     if (/^[ァ-ヶー]+$/u.test(q)) assert.equal(params.get('locale'), 'ja');
     assert.ok(Object.hasOwn(responses, q), 'unexpected search: ' + q);
-    const results = responses[q];
-    return Response.json({ total_results: results.length, results });
+    const response = responses[q];
+    return Response.json(Array.isArray(response) ? { total_results: response.length, results: response } : response);
   });
   return calls;
 }
@@ -196,4 +197,56 @@ test('a Japanese-only plant label can name a variety but ambiguous names remain 
   const parent = plantTaxon(1, 'Quercus mongolica', 'species', 'ミズナラ（広義）');
   assert.equal(matchTaxon([parent, variety], query, 'plant'), variety);
   assert.equal(matchTaxon([variety, { ...parent, preferred_common_name: 'ミズナラ' }], query, 'plant'), null);
+});
+
+test('a matching scientific name at another rank takes precedence over a reviewed plant ID', async t => {
+  const name = 'Boehmeria nivea candicans';
+  const subspecies = plantTaxon(1, name, 'subspecies');
+  const calls = mockTaxonSearch(t, { [name]: [subspecies] });
+  assert.deepEqual(await resolveTaxon({ name, rank: 'variety' }, 'plant', undefined, 'ラミー'), subspecies);
+  assert.deepEqual(calls, [name]);
+});
+
+test('multiple matches at another rank stop the lookup before a reviewed ID or common name', async t => {
+  const name = 'Boehmeria nivea concolor nipononivea';
+  const calls = mockTaxonSearch(t, { [name]: [plantTaxon(1, name, 'variety'), plantTaxon(2, name, 'subspecies')] });
+  assert.equal(await resolveTaxon({ name, rank: 'form' }, 'plant', undefined, 'カラムシ'), null);
+  assert.deepEqual(calls, [name]);
+});
+
+test('an incomplete scientific search can confirm a narrow Japanese match but cannot fall back to the parent species', async t => {
+  const name = 'Boehmeria nivea nivea';
+  const query = { name, rank: 'variety' };
+  const narrow = plantTaxon(1, name, 'variety');
+  const narrowWithName = { ...narrow, preferred_common_name: 'ナンバンカラムシ' };
+  const calls = mockTaxonSearch(t, {
+    [name]: { total_results: 2, results: [narrow] },
+    'ラミー': [plantTaxon(2, 'Boehmeria nivea', 'species', 'ラミー')],
+    'ナンバンカラムシ': [narrowWithName],
+  });
+  assert.equal(await resolveTaxon(query, 'plant', undefined, 'ラミー'), null);
+  assert.deepEqual(await resolveTaxon(query, 'plant', undefined, 'ナンバンカラムシ'), narrowWithName);
+  assert.deepEqual(calls, [name, 'ラミー', 'ナンバンカラムシ']);
+});
+
+test('an incomplete Japanese search cannot establish a species-wide match', async t => {
+  const name = 'Quercus serrata serrata';
+  const parent = plantTaxon(1, 'Quercus serrata', 'species', 'コナラ');
+  const calls = mockTaxonSearch(t, { [name]: [], 'コナラ': { total_results: 2, results: [parent] } });
+  assert.equal(await resolveTaxon({ name, rank: 'variety' }, 'plant', undefined, 'コナラ'), null);
+  assert.deepEqual(calls, [name, 'コナラ']);
+});
+
+test('an insect subspecies cannot use a different rank or trigger a Japanese plant lookup', async t => {
+  const name = 'Papilio helenus nicconicolens';
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async url => {
+    const params = new URL(url).searchParams;
+    calls.push(params.get('q'));
+    assert.equal(params.get('taxon_id'), '47158');
+    const taxon = { id: 1, name, rank: 'variety', is_active: true, ancestor_ids: [47158] };
+    return Response.json({ total_results: 1, results: [taxon] });
+  });
+  assert.equal(await resolveTaxon({ name, rank: 'subspecies' }, 'insect', undefined, 'モンキアゲハ'), null);
+  assert.deepEqual(calls, [name]);
 });
