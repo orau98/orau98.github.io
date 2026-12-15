@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { assertSource6NotePopulation } from './lib/decemberNoteHistory.mjs';
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -250,6 +251,7 @@ function validateSourceData(tables, insectTable) {
   if (sourceNotes.filter((row) => row.note_type === '生態情報').length !== EXPECTED_COUNTS.ecologyMembershipsAfter) {
     throw new Error('Unexpected source6 ecology membership count');
   }
+  assertSource6NotePopulation(sourceNotes.map(row => plainRow(row, tables.notes.parsed.header)));
   const unsafe = sourceNotes.find((row) => /と思われ|可能性|情報はない|不明である|同定には|検討が必要/u.test(row.content));
   if (unsafe) throw new Error(`Unsafe speculative/editorial source6 note remains: ${unsafe.record_id}`);
   for (const row of sourceNotes) {

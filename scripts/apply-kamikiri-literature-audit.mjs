@@ -922,11 +922,55 @@ function applyVerifiedChestnutBoundary(source) {
       !Array.isArray(rule.records) || rule.records.length !== 21) {
     throw new Error('Unexpected p.705 chestnut boundary evidence manifest');
   }
-  const byId = new Map(rule.records.map((row) => [row.record_id, row]));
-  if (byId.size !== rule.records.length || byId.has(rule.retain_record_id)) {
+  const bridgePath = path.join(
+    ROOT, 'data', 'source_audits',
+    'japanese-longhorn-beetles-2007-host-index-name-bridges-2026-12-15.json',
+  );
+  const bridges = JSON.parse(fs.readFileSync(bridgePath, 'utf8'));
+  const allowedBridges = new Map([
+    ['host-kamikiri-host-index-184-191-0194',
+      ['species-21933', 'Massicus raddei', 'Neocerambyx raddei']],
+    ['host-kamikiri-host-index-184-191-0180',
+      ['species-21988', 'Chlorophorus japonicus', 'Humeromaculatus japonicus']],
+  ]);
+  const protectedIds = new Set([
+    'host-kamikiri-host-index-184-191-0138', 'host-kamikiri-host-index-184-191-0167',
+    'host-kamikiri-host-index-184-191-0173', 'host-kamikiri-2007-batch-f-0005-01',
+  ]);
+  const holdIds = new Set([
+    'host-kamikiri-host-index-184-191-0187', 'host-kamikiri-host-index-184-191-0181',
+  ]);
+  if (bridges.version !== 1 || bridges.mode !== 'nominal-name-bridges' ||
+      ['source', 'source_sha256', 'printed_page', 'pdf_page', 'from_plant',
+        'to_plant', 'proof_panel_sha256'].some((field) => bridges[field] !== rule[field]) ||
+      !Array.isArray(bridges.records) || bridges.records.length !== allowedBridges.size ||
+      !Array.isArray(bridges.protected_existing_records) ||
+      new Set(bridges.protected_existing_records.map((item) => item.record_id)).size !== protectedIds.size ||
+      bridges.protected_existing_records.length !== protectedIds.size ||
+      !Array.isArray(bridges.held_records) ||
+      new Set(bridges.held_records.map((item) => item.record_id)).size !== holdIds.size ||
+      bridges.held_records.length !== holdIds.size) {
+    throw new Error('Unexpected p.705 nominal-name bridge evidence manifest');
+  }
+  for (const record of bridges.records) {
+    const expected = allowedBridges.get(record.record_id);
+    const legacy = hostIndexAuditsById.get(record.record_id.replace(/^host-/u, ''));
+    if (!expected || record.insect_id !== expected[0] || record.printed_name !== expected[1] ||
+        record.scientific_name !== expected[2] || record.assessment !== 'bridge_verified' ||
+        !/^https:\/\//u.test(record.supporting_urls?.[0] || '') ||
+        !record.justification || !/^[a-f0-9]{64}$/u.test(record.before_row_sha256) ||
+        !/^[a-f0-9]{64}$/u.test(record.after_row_sha256) ||
+        legacy?.decision !== HOST_INDEX_INCLUDED_DECISION || legacy.insect_id !== record.insect_id ||
+        legacy.canonical_reference !== REFERENCE || legacy.plant_name !== rule.from_plant) {
+      throw new Error(`${record.record_id}: unreviewed p.705 source-name bridge`);
+    }
+  }
+  const rowsToCorrect = [...rule.records, ...bridges.records];
+  const byId = new Map(rowsToCorrect.map((row) => [row.record_id, row]));
+  if (byId.size !== rowsToCorrect.length || byId.has(rule.retain_record_id)) {
     throw new Error('Unexpected IDs in p.705 chestnut boundary evidence manifest');
   }
-  for (const row of rule.records) {
+  for (const row of rowsToCorrect) {
     const insect = insectsById.get(row.insect_id);
     const name = insect && [insect.genus, insect.species, insect.subspecies].filter(Boolean).join(' ');
     if (name !== row.scientific_name) {
@@ -945,7 +989,22 @@ function applyVerifiedChestnutBoundary(source) {
   }
   const canonicalAliases = new Set(['スダジイ', 'イタジイ', 'スダジイ（イタジイ）',
     'Castanopsis sieboldii', 'Castanopsis sieboldii var. sieboldii']);
-  const affectedInsectIds = new Set(rule.records.map((row) => row.insect_id));
+  const parsedById = new Map(parsed.data.map((row) => [row.record_id, row]));
+  for (const record of [...bridges.protected_existing_records, ...bridges.held_records]) {
+    const expectedProtected = protectedIds.has(record.record_id);
+    const csvRow = parsedById.get(record.record_id);
+    const currentHash = csvRow && crypto.createHash('sha256')
+      .update(JSON.stringify(Object.fromEntries([...columns].sort().map((key) => [key, csvRow[key]]))))
+      .digest('hex');
+    if (!csvRow || byId.has(record.record_id) ||
+        (!expectedProtected && !holdIds.has(record.record_id)) ||
+        csvRow.insect_id !== record.insect_id || currentHash !== record.row_sha256 ||
+        (expectedProtected && csvRow.plant_name !== record.plant_name) ||
+        (!expectedProtected && csvRow.plant_name !== rule.from_plant)) {
+      throw new Error(`${record.record_id}: preserved or unresolved p.705 relation changed`);
+    }
+  }
+  const affectedInsectIds = new Set(rowsToCorrect.map((row) => row.insect_id));
   const duplicate = parsed.data.find((row) => affectedInsectIds.has(row.insect_id) &&
     canonicalAliases.has(row.plant_name) && !byId.has(row.record_id));
   if (duplicate) {
