@@ -7,6 +7,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
+import { kanagawaNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -57,6 +58,13 @@ function makePendingFixture() {
       path.join(normalizedDir, fileName),
     );
   }
+  // The July actions did not address the unresolved provenance rows.
+  // Restore the authenticated predecessor for the historical 249-note count.
+  const file = path.join(normalizedDir, 'general_notes.csv');
+  const { parsed, rows } = readRows(file);
+  const { prior } = kanagawaNoteHistory(rows);
+  assert.equal(prior.size, 281);
+  writeRows(file, parsed.header, rows.map(r => prior.get(r.record_id) ?? r), Boolean(parsed.bom));
   const reverseTableActions = (filePath, actions) => {
     const { parsed, rows: originalRows } = readRows(filePath);
     let rows = originalRows.map((row) => ({ ...row }));

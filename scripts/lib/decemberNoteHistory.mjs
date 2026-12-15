@@ -18,6 +18,12 @@ const batches = new Map([
   ['sy27', ['8b9ba654af799ee688bf738c40c6868916792bfab43dec00375513efe306d10b', 27, 21, 1]],
   ['px23', ['8733417dbd1a1988ff0ec0ebc9a58feeb2d24858171df3fe250d839c7a59746d', 23, 4, 0]],
   ['j22', ['0e6518e7c5af39fa12806b91152f43f7b0abd9afca181dcef4b3391d4b5f276a', 22, 1, 0]],
+  ['j15b', ['4ef33d1b06d795d0a1d116867d2e0cd29397a7aaf9140dd21d9284d43c7f910f', 15, 2, 0]],
+  ['j14c', ['fa45cd4d958d916321d7a371f9ca1c15e55fbd8fe5b0e3bec154ee0f24af2f33', 14, 2, 0]],
+  ['j1d', ['4e6dba33171cb2e88633528bd91593818a519668535105e5b2c744e80b767256', 1, 1, 0]],
+  ['bt250', ['33eea5a13f7340367593ee695f1a9744c58bb3362c03cd2996992adb16ba1bc5', 250, 204, 16]],
+  ['kh281', ['01504db7dda779118bbea868b577674adefa5833c3dba566a4242c86a20c1dd8', 281, 81, 21]],
+  ['hh225', ['ff6b2a227891ef0c9279cef10d83935eb8658e98bd2dee0ca3e0aa98d649f621', 225, 1, 50]],
 ]);
 const sha = value => createHash('sha256').update(value).digest('hex');
 const encode = row => JSON.stringify(row, Object.keys(row).sort());
@@ -49,17 +55,66 @@ function verifyBatch(label, entries, notes) {
     assert.ok(entry.printed_page && entry.pdf_page && entry.locator && entry.reason && entry.source_sha256, id);
     const current = notes.get(id);
     assert.ok(current, id);
-    // This single journal citation repair is not a change to the note body.
+    // For standalone reference repairs the note body remains unchanged.
     const citation = entry.field === 'reference';
-    assert.equal(citation, id === 'note-literature-20261201-006', id);
+    const dateChange = id === 'note-literature-20261201-059';
+    assert.equal(citation, dateChange || ['note-literature-20261201-006', 'note-literature-20261201-064'].includes(id), id);
+    if (dateChange) {
+      assert.equal(label, 'j1d');
+      assert.deepEqual([entry.old_year, entry.new_year], ['2012', '2016']);
+      assert.equal(entry.evidence_reference, entry.after);
+    }
     if (citation) assert.equal(entry.before, entry.source, id);
+    const beetle = label === 'kh281';
+    const handbook = label === 'hh225';
     const before = {
       record_id: id, insect_id: entry.insect_id, note_type: citation ? current.note_type : entry.field,
       content: citation ? current.content : entry.before, reference: entry.source,
-      page: entry.old_page, year: current.year,
+      page: entry.old_page, year: dateChange || beetle || handbook ? entry.old_year : current.year,
     };
     assert.equal(sha(encode(before)), entry.row_sha256, id);
-    const after = { ...before, [citation ? 'reference' : 'content']: entry.after, page: entry.new_page };
+    const after = { ...before, [citation ? 'reference' : 'content']: entry.after, page: entry.new_page, year: dateChange ? entry.new_year : before.year };
+    if (beetle) {
+      if (entry.old_year !== entry.new_year) assert.match(entry.new_year, /^(2006|2009|2011)$/, id);
+      if (entry.source !== entry.new_reference) {
+        assert.equal(entry.new_reference, entry.evidence_reference, id);
+        assert.equal(entry.new_reference, '神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)', id);
+      }
+      const larval = ['note-900003', 'note-900004', 'note-900005'].includes(id);
+      assert.equal(entry.new_type, larval ? '生態情報' : entry.field, id);
+      if (larval) assert.equal(entry.after, '幼虫期：' + entry.before + '。', id);
+      Object.assign(after, { year: entry.new_year, reference: entry.new_reference, note_type: entry.new_type });
+      const changed = Object.keys(before).filter(key => before[key] !== after[key]);
+      assert.equal(changed.join(';'), entry.changed_fields, id);
+      assert.equal(sha(encode(after)), entry.output_row_sha256, id);
+    }
+    if (handbook) {
+      const folio = id === 'note-000368';
+      assert.equal(entry.source, 'ハムシハンドブック', id);
+      assert.equal(entry.source, entry.new_reference, id);
+      assert.equal(entry.new_type, entry.field, id);
+      assert.equal(entry.after, entry.before, id);
+      assert.equal(entry.changed_fields, folio ? 'page;year' : '', id);
+      if (folio) {
+        assert.deepEqual([entry.old_page, entry.old_year, entry.new_page, entry.new_year], ['', '', '62', '2014']);
+        assert.equal(entry.hhb_july_hold, 'yes');
+      } else {
+        assert.equal(entry.old_page, entry.new_page, id);
+        assert.equal(entry.old_year, entry.new_year, id);
+      }
+      after.year = entry.new_year;
+      assert.equal(sha(encode(after)), entry.output_row_sha256, id);
+    }
+    if (label === 'bt250') {
+      const captive = id === 'note-1005092';
+      assert.equal(entry.new_type, captive ? '生態情報' : entry.field, id);
+      if (captive) {
+        assert.equal(entry.field, '出現時期');
+        assert.match(entry.after, /飼育室での記録/);
+        after.note_type = entry.new_type;
+      }
+      assert.equal(sha(encode(after)), entry.output_row_sha256, id);
+    }
     assert.deepEqual(current, after, id);
     const revised = encode(before) !== encode(after);
     if (entry.decision === 'hold') {
@@ -84,20 +139,60 @@ function verifyBatch(label, entries, notes) {
   return { prior, approved };
 }
 
+// The 14 jewel-beetle citations are a later field-level correction, not
+// a second batch of original page comparisons. The signed 404-row batch
+// and July approvals see their exact former inputs only in this projection.
+function beforeJewelCitations(notes) {
+  const raw = fs.readFileSync(new URL(
+    '../../data/source_audits/december-2026-12-15-tama-citations14.csv', import.meta.url,
+  ));
+  assert.equal(sha(raw), '06a48b8ee887201e8dd80977fb4a393605ffa8ebfdf04832142d6da364c88119', 'Jewel citation evidence changed');
+  const { data, errors } = Papa.parse(raw.toString('utf8'), { header: true, skipEmptyLines: true });
+  assert.deepEqual(errors, []);
+  assert.equal(data.length, 14);
+  const source = new Map(loadBatch('tama404').map(entry => [entry.row_id, entry]));
+  const snap = new Map(notes);
+  const seen = new Set();
+  for (const entry of data) {
+    const id = entry.row_id;
+    assert.ok(!seen.has(id), id);
+    seen.add(id);
+    const prior = source.get(id);
+    const row = notes.get(id);
+    assert.ok(prior && row && prior.decision === 'retain', id);
+    assert.equal(entry.source_commit, prior.source_commit, id);
+    assert.equal(entry.source_sha256, prior.source_sha256, id);
+    assert.equal(entry.insect_id, prior.insect_id, id);
+    assert.equal(entry.row_sha256, prior.row_sha256, id);
+    assert.equal(entry.changed_fields, 'page;year', id);
+    assert.equal(entry.old_year.replace(/\)$/, ''), entry.taxonomic_year, id);
+    assert.equal(entry.colophon_pdf_page, '104', id);
+    assert.equal(entry.publication_date, '2013-09-20', id);
+    assert.equal(entry.new_year, '2013', id);
+    assert.deepEqual([row.page, row.year], [entry.new_page, entry.new_year], id);
+    assert.equal(sha(encode(row)), entry.output_row_sha256, id);
+    const before = { ...row, page: entry.old_page, year: entry.old_year };
+    assert.equal(sha(encode(before)), prior.row_sha256, id);
+    snap.set(id, before);
+  }
+  assert.equal(population(snap), '7c7ce1d9ca52d18217448d1a2f41be3286f53c7325a02267927faed6ebef0c20', 'Jewel citation predecessor mismatch');
+  return snap;
+}
 export function notesBeforeSupplement(notes) {
-  assert.equal(population(notes), '819c75f256ff7125432d683cf235c8e307eb6e2f342c0a0808ae6f2d7c131f1d',
+  assert.equal(population(notes), '098d4ce5578717b412ab6c12b6270ef3ca5c050f6626f4460019e16ca327257f',
     'December supplemental population mismatch');
-  const previous = new Map(notes);
+  const asReviewed = beforeJewelCitations(notes);
+  const previous = new Map(asReviewed);
   const seen = new Set();
   for (const label of batches.keys()) {
-    const { prior } = verifyBatch(label, loadBatch(label), notes);
+    const { prior } = verifyBatch(label, loadBatch(label), asReviewed);
     for (const [id, before] of prior) {
       assert.ok(!seen.has(id), id);
       seen.add(id);
       previous.set(id, before);
     }
   }
-  assert.equal(seen.size, 2891);
+  assert.equal(seen.size, 3677);
   assert.equal(population(previous), '5ece5f3fe1934f9017a80f4ddf654fb28dbe3d69521a85c79366fdfb8424a5a3',
     'Pre-supplement population mismatch');
   return previous;
@@ -199,4 +294,59 @@ export function aphidNoteHistory(rows, legacy) {
   }
   assert.deepEqual([same, split, revised], [227, 7, 8]);
   return stage;
+}
+
+
+// The July ledger remains authoritative for the July transaction, including
+// the pre-oviposition fixture. A post-December transaction must authenticate
+// the complete 250-row successor before exposing its pre-December projection.
+// In particular, never accept arbitrary combinations of individually valid cells.
+export function butterflyNoteHistory(rows) {
+  const notes = new Map();
+  for (const row of rows) {
+    if (row.reference !== '日本産蝶類標準図鑑') continue;
+    const { record_id, insect_id, note_type, content, reference, page, year } = row;
+    assert.ok(record_id && !notes.has(record_id), 'Duplicate butterfly note ID');
+    notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
+  }
+  const fingerprint = population(notes);
+  const historic = new Set([
+    '61f57c1784a3057a96c760f9536c35f875a1911ea547694542c41083b69acaec', // pending_ovip (264)
+    '835f4437489dd2e2b6b4b66c1de8f7cb467eee90f481049911ee298821e8b0a9', // pending (263)
+    '9f9b73b9d9f9d2a4e45f6ef2a633a029abd28df6bf4714bccb1c9402b778a67e', // July_ovip (250)
+    '4a847c4a9cabc4c7214802c0dbb1bcc373461a9e05929001c69594273fc36345', // July (249)
+    '3ab5bfb2c2fb17b7099874410efbbd0004dd8689bb5fa237cd6364260ac2d5c0', // baseline_ovip (250)
+    '03dc85579e809355da9727ff4e970a2b8921a2bb9136b3dbf161355e817487d6', // baseline (249)
+  ]);
+  if (historic.has(fingerprint)) return null;
+  assert.equal(fingerprint, 'c570b171e752c2c1623f9b1ad278f1f6555652df15aed92c555e4502d4c8b9d5',
+    'Butterfly guide population drifted or mixes historical and current records');
+  const stage = verifyBatch('bt250', loadBatch('bt250'), notes);
+  assert.equal(population(stage.prior), '3ab5bfb2c2fb17b7099874410efbbd0004dd8689bb5fa237cd6364260ac2d5c0');
+  return stage;
+}
+
+
+// The 198 source-6 records are a full July transaction. A canonical host
+// merge alone does not prove that their notes are an intact successor.
+export function assertSource6NotePopulation(rows) {
+  const notes = new Map(rows.map(row => [row.record_id, row]));
+  assert.equal(notes.size, 198, 'Source6 duplicate or missing note');
+  const fingerprint = population(notes);
+  if (fingerprint === '8b9e2d8bf3da44e7d2af7601f661b225a0dcc7447b88a070b7c7130b5ce7d98c') return;
+  assert.equal(fingerprint, '59c6c94b239c03201bfde9886dd9a076f84256ad849120717a1b5fff16d07cf4',
+    'Source6 notes drifted or mix July and December rows');
+}
+
+
+export function kanagawaNoteHistory(rows) {
+  const entries = loadBatch('kh281');
+  const selected = new Set(entries.map(e => e.row_id));
+  const notes = new Map();
+  for (const { record_id, insect_id, note_type, content, reference, page, year } of rows) {
+    if (!selected.has(record_id)) continue;
+    assert.ok(!notes.has(record_id), 'Duplicate Kanagawa note ' + record_id);
+    notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
+  }
+  return verifyBatch('kh281', entries, notes);
 }

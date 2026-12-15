@@ -7,6 +7,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
+import { butterflyNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -56,7 +57,10 @@ function makePendingFixture() {
   for (const { fileName, idColumn, actions } of Object.values(TABLES)) {
     const filePath = path.join(normalizedDir, fileName);
     const { parsed, rows: originalRows } = readRows(filePath);
-    let rows = originalRows.map((row) => ({ ...row }));
+    // Restore all pre-December notes so pending is an actual July fixture,
+    // not 38 historical mutations mixed with the rest of a December successor.
+    const stage = fileName === 'general_notes.csv' ? butterflyNoteHistory(originalRows) : null;
+    let rows = originalRows.map((row) => ({ ...(stage?.prior.get(row.record_id) ?? row) }));
     let byId = new Map(rows.map((row) => [row[idColumn], row]));
     for (const action of actions) {
       const id = action.before?.[idColumn] ?? action.after?.[idColumn];
@@ -244,6 +248,41 @@ test('unexpected before-state drift is rejected without cross-table writes', () 
     assert.notEqual(result.status, 0);
     assert.match(result.stderr, /drifted/);
     assert.deepEqual(dataHashes(dataRoot), before);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
+
+test('December butterfly notes are pinned as a batch; even a non-July rollback fails before writes', () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'butterfly-recheck-'));
+  try {
+    const dir = path.join(dataRoot, 'normalized_data');
+    fs.mkdirSync(dir);
+    for (const { fileName } of Object.values(TABLES)) {
+      fs.copyFileSync(path.join(ROOT, 'normalized_data', fileName), path.join(dir, fileName));
+    }
+    const file = path.join(dir, 'general_notes.csv');
+    const { parsed, rows } = readRows(file);
+    const stage = butterflyNoteHistory(rows);
+    assert.equal(stage.approved.size, 250);
+    assert.match(stage.approved.get('note-1005098').content, /北海道/);
+    assert.match(stage.approved.get('note-1005175').content, /採集記録/);
+    assert.equal(stage.approved.get('note-000248').page, '152');
+    const baseline = dataHashes(dataRoot);
+    const run = runApply(dataRoot);
+    assert.equal(run.status, 0, run.stderr || run.stdout);
+    assert.equal(JSON.parse(run.stdout).changed, 0);
+    assert.deepEqual(dataHashes(dataRoot), baseline);
+    const id = 'note-1005092';
+    assert.ok(!audit.note_actions.some(a => (a.before ?? a.after).record_id === id));
+    Object.assign(rows.find(r => r.record_id === id), stage.prior.get(id));
+    writeRows(file, parsed.header, rows, Boolean(parsed.bom));
+    const changed = dataHashes(dataRoot);
+    const fail = runApply(dataRoot);
+    assert.notEqual(fail.status, 0);
+    assert.match(fail.stderr, /population drifted/);
+    assert.deepEqual(dataHashes(dataRoot), changed);
   } finally {
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }

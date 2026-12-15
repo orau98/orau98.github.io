@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { butterflyNoteHistory } from './lib/decemberNoteHistory.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -214,9 +215,16 @@ function classifyAction(action, table) {
 
 function classifyAll(actionGroups, tables) {
   const result = [];
+  const history = butterflyNoteHistory(tables.notes.rows);
   for (const tableName of Object.keys(actionGroups)) {
+    const table = tables[tableName];
+    // Classify July actions against the authenticated snapshot only. Neither
+    // the current data nor the prospective output is populated from this map.
+    const view = tableName === 'notes' && history
+      ? { ...table, byId: new Map([...table.byId, ...history.prior]) }
+      : table;
     for (const action of actionGroups[tableName]) {
-      result.push({ tableName, ...classifyAction(action, tables[tableName]) });
+      result.push({ tableName, ...classifyAction(action, view) });
     }
   }
   return result;

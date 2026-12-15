@@ -2597,6 +2597,17 @@ export const additionalBibliography = [
     doi: "10.1071/IS25049",
   },
   {
+    key: "matsui-oka-2024-nycteola",
+    type: "article",
+    title: "マエシロモンキノカワガをウバメガシから採集",
+    authors: ["松井悠樹", "岡太陽"],
+    year: "2024",
+    journal: "Pulex",
+    volume: "103",
+    pages: "1061-1062",
+    url: "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=51",
+  },
+  {
     key: "matsui-yagi-2024-pyraloidea",
     type: "article",
     title: "メイガ上科3種の新寄主記録",

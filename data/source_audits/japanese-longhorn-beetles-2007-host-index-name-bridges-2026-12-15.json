@@ -1,0 +1,85 @@
+{
+  "source": "日本産カミキリムシ（2007）",
+  "source_sha256": "452839944d1918e64525c36468b118494af0e3f0414531def453e446521923c4",
+  "printed_page": 705,
+  "pdf_page": 357,
+  "from_plant": "クリ類",
+  "to_plant": "スダジイ",
+  "proof_panel_sha256": "c99deb515fa359e6e532338c29c35816e2ab0c5a4f9006be07a5a6424ba21991",
+  "version": 1,
+  "mode": "nominal-name-bridges",
+  "records": [
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0194",
+      "insect_id": "species-21933",
+      "printed_name": "Massicus raddei",
+      "scientific_name": "Neocerambyx raddei",
+      "assessment": "bridge_verified",
+      "before_row_sha256": "5367916ccef9fd28bf537aa88ee3872661b97841183eba06a49c59d605fe8015",
+      "after_row_sha256": "5fb75dc2da846a1cd392f1002a704de2d3897bf1992ca5b87d02ef498412ec51",
+      "supporting_urls": [
+        "https://cerambyx.uochb.cz/assets/pdf/danilevski_2020_new_subspecies_dorcadion_politum.pdf#page=25",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308206/"
+      ],
+      "justification": "Lazarev 2020 explicitly discusses the 2007 Niisato use of Massicus for the same nominal raddei Blessig, 1872, now Neocerambyx; ZooKeys 2025 corroborates the current species designation. No change to insect name. Retain distinct クリ and シナグリ rows."
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0180",
+      "insect_id": "species-21988",
+      "printed_name": "Chlorophorus japonicus",
+      "scientific_name": "Humeromaculatus japonicus",
+      "assessment": "bridge_verified",
+      "before_row_sha256": "b27060ca3de2e64bb4ddeae83154ad48a61afdf57eefef52c607625c5abff83c",
+      "after_row_sha256": "ba04518b5001ef57b49c450cd9f79371daaed3ed591bfc137bf83b5c3b8b6e8c",
+      "supporting_urls": [
+        "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935632.pdf#page=349",
+        "https://japanesebeetles.jimdofree.com/%E7%9B%AE%E9%8C%B2/131-%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA%E3%83%A0%E3%82%B7%E7%A7%91/131-2-%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA%E4%BA%9C%E7%A7%91/"
+      ],
+      "justification": "Ibaraki Nature Museum catalogue item #111 expressly equates earlier Chlorophorus japonicus (Chevrolat, 1863) and Humeromaculatus japonicus (Chevrolat, 1863); catalogue no.90 independently agrees. Genus rank debate does not change nominal target. Retain distinct クリ row."
+    }
+  ],
+  "protected_existing_records": [
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0167",
+      "insect_id": "species-21933",
+      "plant_name": "クリ",
+      "row_sha256": "cc0aa1937d4b42e044eea19c4e0686f1f25933293e3d14c2878242383f00ed45"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0173",
+      "insect_id": "species-21933",
+      "plant_name": "シナグリ",
+      "row_sha256": "24f0432fbaabeb5d12130868f06a87564bf0a27e66bc0c3712d880b5b6130445"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0138",
+      "insect_id": "species-21988",
+      "plant_name": "クリ",
+      "row_sha256": "9e2cce0c2484e42ca7a29ac6a3f07d06968af752140e3ef0504c281b932cf9b5"
+    },
+    {
+      "record_id": "host-kamikiri-2007-batch-f-0005-01",
+      "insect_id": "species-22954",
+      "plant_name": "スダジイ",
+      "row_sha256": "7c4b6f118081ce5542882713896834ca3972c8e8624d91921253e85b6360aee8"
+    }
+  ],
+  "held_records": [
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0187",
+      "insect_id": "11",
+      "row_sha256": "c8cf650a14e7a7f0964851ce0e75a7400583d2a9437d0916f920e914e5ba63db",
+      "assessment": "hold_source_concept",
+      "printed_name": "Parandra formosana",
+      "reason": "Komiyandra uenoi and K. formosana are distinct; former Ryukyuan usage of formosana may be a misidentification. The 2007 host index itself does not scope this entry to the Ryukyuan species. Need localized supporting specimen/source."
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0181",
+      "insect_id": "species-22954",
+      "row_sha256": "6f1a3053c803360292e943aa7346390963a3d6e774fce516b18a7bf8d1c65f26",
+      "assessment": "hold_duplicate_resolution",
+      "printed_name": "Pterolophia izumikurana",
+      "reason": "Names match, and a separately recorded identical insect–スダジイ pair already exists from the same book. Check original record provenance and preservation semantics before converting or suppressing a duplicate. No deletion, no relocation by this batch."
+    }
+  ]
+}
