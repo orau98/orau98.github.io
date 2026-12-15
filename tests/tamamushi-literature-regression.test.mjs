@@ -215,7 +215,14 @@ test('twelve short note subsets are removed and source corrections remain', () =
     assert.equal(ecologyText.includes(fragment), false, fragment);
   }
   assert.match(ecologyText, /潜葉虫として生葉に潜り込み/);
-  assert.match(ecologyText, /特に雌はヒメコマツ/);
+  const july = readCsv('data/source_audits/japanese-jewel-beetles-grand-atlas-integrity-2026-07-11.csv');
+  const julyValue = (id) => july.find((row) => row.audit_id === id).approved_value;
+  assert.match(julyValue('BUP-007'), /特に雌はヒメコマツ/);
+  const account29 = sourceNotes.find((row) => (
+    row.insect_id === 'species-10029' && row.note_type === '生態情報'
+  ));
+  assert.equal(account29.content, julyValue('BUP-007').replace('特に雌', '特に雄'));
+  assert.equal(account29.page, '120-121');
   assert.match(ecologyText, /護摩壇山/);
   assert.match(ecologyText, /静岡県聖岳/);
   assert.match(ecologyText, /コウゾの属名に由来/);
@@ -225,9 +232,11 @@ test('twelve short note subsets are removed and source corrections remain', () =
     row.insect_id === 'species-10096' && row.note_type === '生態情報'
   ));
   assert.equal(
-    nipponigena.content,
+    julyValue('BUP-DUP-006K'),
     '平野部から山間部に現れ、カキ類を食害する。河原の灌木ヤナギ類の生葉から採集される個体は全体にやや光沢が強く、前胸背板の側縁は金緑赤色を帯びる。',
   );
+  assert.equal(nipponigena.content, julyValue('BUP-DUP-006K').replace('金緑赤色', '金橙赤色'));
+  assert.equal(nipponigena.page, '142');
   assert.doesNotMatch(nipponigena.content, /異名同種|疑問が残る|考えられ/);
   assert.match(ecologyText, /5〜6月にクズの葉上/);
   assert.match(ecologyText, /アデクやシマシャリンバイ/);

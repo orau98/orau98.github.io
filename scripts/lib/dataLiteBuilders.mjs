@@ -322,8 +322,26 @@ const serializePlantProfile = (profile, canonicalName, includeSourceIdentity = f
   return serialized;
 };
 
+// 各関係の記録は残し、逆引きに載せる昆虫名だけを植物ごとに重複排除する。
+function createPlantInsectIndex() {
+  const namesByPlant = new Map();
+  return {
+    add(plantName, insectName) {
+      if (!namesByPlant.has(plantName)) namesByPlant.set(plantName, new Set());
+      namesByPlant.get(plantName).add(insectName);
+    },
+    toObject() {
+      const index = {};
+      for (const [plantName, names] of namesByPlant) {
+        index[plantName] = [...names].sort((a, b) => a.localeCompare(b, 'ja'));
+      }
+      return index;
+    },
+  };
+}
+
 export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
-  const flowerVisitPlants = {};
+  const flowerVisits = createPlantInsectIndex();
   const aliasToCanonical = unambiguousPlantAliases(ylistLite.aliasToCanonical);
   const ylistPlants = ylistLite.plants || {};
 
@@ -345,22 +363,11 @@ export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
       if (!canonical || canonical === '不明') return;
       // 訪花植物も同じメタページ基準でフィルタし、植物一覧・詳細の整合を保つ
       if (!isValidPlantName(canonical)) return;
-      if (!flowerVisitPlants[canonical]) {
-        flowerVisitPlants[canonical] = [];
-      }
-      if (!flowerVisitPlants[canonical].includes(insectName)) {
-        flowerVisitPlants[canonical].push(insectName);
-      }
+      flowerVisits.add(canonical, insectName);
     });
   });
 
-  Object.keys(flowerVisitPlants).forEach((plantName) => {
-    flowerVisitPlants[plantName] = flowerVisitPlants[plantName]
-      .slice()
-      .sort((a, b) => a.localeCompare(b, 'ja'));
-  });
-
-  return flowerVisitPlants;
+  return flowerVisits.toObject();
 }
 
 export function normalizePlantProfileRows(rows = []) {
@@ -395,13 +402,56 @@ export function normalizePlantProfileRows(rows = []) {
   return Array.from(bestByName.values());
 }
 
+// The host-only snapshot omits some standard YList names while retaining them
+// as aliases of other taxa. These are independently checked 標準 rows from
+// 20210514YList_download.csv, not a taxonomy inferred from OCR. The guide's
+// headings, not a universal claim about rank/synonymy, define profile identity.
+const profileOnlyYListNames = new Map([
+  ['オオバコケモモ', 'Vaccinium emarginatum'], // ID 1277; 日本の野生植物 2 p.282 no.4
+  ['タカネヒゴタイ', 'Saussurea kaimontana'], // ID 26536; ibid. p.512 no.29
+]);
+
+const resolveProfileAliases = (lite, profiles) => {
+  // Require two substantive, independently named profiles in the same
+  // source and two matching species-level YList names. Do not generalize
+  // from a spelling difference, an alias alone, or infraspecific ranks.
+  const headings = new Map();
+  for (const p of profiles) {
+    const scientific = lite.plants?.[p.name]?.scientificName || profileOnlyYListNames.get(p.name);
+    if (!p.source || !plantProfileFactScore(p) || p.scientificName !== scientific) continue;
+    if (!/^[A-Z][a-z-]+ [a-z][a-z-]+$/.test(scientific)) continue;
+    headings.set(p.name, p);
+  }
+  const conflicts = (alias, target) => {
+    const a = headings.get(alias);
+    const b = headings.get(target);
+    return a && b && a.source === b.source && a.scientificName !== b.scientificName
+      && scientificGenus(a.scientificName) === scientificGenus(b.scientificName);
+  };
+  // Both maps are read independently (including when serializing aliases
+  // back into plant-details). Never mutate the supplied snapshot.
+  const aliasToCanonical = { ...lite.aliasToCanonical };
+  for (const [alias, target] of Object.entries(aliasToCanonical)) {
+    if (conflicts(alias, target)) delete aliasToCanonical[alias];
+  }
+  const plants = { ...lite.plants };
+  for (const target of headings.keys()) {
+    const detail = plants[target];
+    if (!Array.isArray(detail?.aliases)) continue;
+    const aliases = detail.aliases.filter((alias) => !conflicts(alias, target));
+    if (aliases.length !== detail.aliases.length) plants[target] = { ...detail, aliases };
+  }
+  return { ...lite, plants, aliasToCanonical };
+};
+
 export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
-  const hostPlantsMap = {};
-  const deadLeafPlants = {};
+  const hosts = createPlantInsectIndex();
+  const deadLeaves = createPlantInsectIndex();
   const plantDetailsRaw = {};
-  const aliasToCanonical = unambiguousPlantAliases(ylistLite.aliasToCanonical);
-  const ylistPlants = ylistLite.plants || {};
   const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
+  const resolvedYList = resolveProfileAliases(ylistLite, plantProfiles);
+  const aliasToCanonical = unambiguousPlantAliases(resolvedYList.aliasToCanonical);
+  const ylistPlants = resolvedYList.plants;
 
   const ensureDetail = (name) => {
     if (!plantDetailsRaw[name]) {
@@ -422,13 +472,6 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       };
     }
     return plantDetailsRaw[name];
-  };
-
-  const registerInsect = (index, plantName, insectName) => {
-    if (!index[plantName]) index[plantName] = [];
-    if (!index[plantName].includes(insectName)) {
-      index[plantName].push(insectName);
-    }
   };
 
   allInsects.forEach((insect) => {
@@ -469,9 +512,9 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
         aliasToCanonical[rawName] = canonical;
       }
       if (deadLeaf) {
-        registerInsect(deadLeafPlants, canonical, insectName);
+        deadLeaves.add(canonical, insectName);
       } else if (!isFlowerVisitRecord(hostPlant)) {
-        registerInsect(hostPlantsMap, canonical, insectName);
+        hosts.add(canonical, insectName);
       }
     });
   });
@@ -609,9 +652,11 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     };
   });
 
-  for (const index of [hostPlantsMap, deadLeafPlants]) {
-    for (const names of Object.values(index)) names.sort((a, b) => a.localeCompare(b, 'ja'));
-  }
-
-  return { hostPlantsMap, deadLeafPlants, plantDetails, aliasToCanonical };
+  return {
+    resolvedYList,
+    hostPlantsMap: hosts.toObject(),
+    deadLeafPlants: deadLeaves.toObject(),
+    plantDetails,
+    aliasToCanonical,
+  };
 }

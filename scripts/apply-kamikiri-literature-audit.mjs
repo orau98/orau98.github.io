@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import crypto from 'node:crypto';
+import { kamikiriNoteHistory } from './lib/decemberNoteHistory.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -138,6 +139,10 @@ function comprehensiveAuditState() {
     ]),
     insect: readCsv(INSECTS_PATH, ['insect_id', 'japanese_name', 'scientific_name', 'notes']),
   };
+  const stage = kamikiriNoteHistory(collections.note);
+  if (stage) {
+    collections.note = collections.note.map(row => stage.prior.get(row.record_id) ?? row);
+  }
   const byKind = Object.fromEntries(Object.entries(collections).map(([kind, rows]) => [
     kind,
     new Map(rows.map((row) => [kind === 'insect' ? clean(row.insect_id) : clean(row.record_id), row])),
@@ -171,7 +176,7 @@ function comprehensiveAuditState() {
     return 'conflict';
   });
   if (states.every((state) => state === 'applied')) return 'applied';
-  if (states.every((state) => state === 'pending')) return 'pending';
+  if (!stage && states.every((state) => state === 'pending')) return 'pending';
   throw new Error('Comprehensive audit is in a conflicting or partially applied state');
 }
 

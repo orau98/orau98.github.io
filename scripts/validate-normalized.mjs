@@ -1,3 +1,4 @@
+import { winterNoteRecheck, verifyWinterNoteRows } from './lib/winterNoteRecheck.mjs';
 import fs from 'fs';
 import path from 'path';
 import Papa from 'papaparse';
@@ -64,7 +65,7 @@ const parseCsv = (text) => {
 };
 const cleanString = (value) => (value ?? '').toString().trim();
 const kirigaAuditRows = fs.existsSync(KIRIGA_ECOLOGY_AUDIT_PATH)
-  ? parseCsv(fs.readFileSync(KIRIGA_ECOLOGY_AUDIT_PATH, 'utf-8'))
+  ? winterNoteRecheck(ROOT, 'ecology', parseCsv(fs.readFileSync(KIRIGA_ECOLOGY_AUDIT_PATH, 'utf-8')))
   : [];
 const kirigaAuditById = new Map();
 kirigaAuditRows.forEach((row) => {
@@ -95,7 +96,7 @@ kirigaAuditRows.forEach((row) => {
   kirigaAuditById.set(recordId, row);
 });
 const kirigaEmergenceAuditRows = fs.existsSync(KIRIGA_EMERGENCE_AUDIT_PATH)
-  ? parseCsv(fs.readFileSync(KIRIGA_EMERGENCE_AUDIT_PATH, 'utf-8'))
+  ? winterNoteRecheck(ROOT, 'emergence', parseCsv(fs.readFileSync(KIRIGA_EMERGENCE_AUDIT_PATH, 'utf-8')))
   : [];
 const kirigaEmergenceAuditByRecordId = new Map();
 const kirigaEmergenceInsectIds = new Set();
@@ -368,6 +369,7 @@ if (hostplantsPath) {
 if (notesPath) {
   const notesText = fs.readFileSync(notesPath, 'utf-8');
   const noteRows = parseCsv(notesText);
+  verifyWinterNoteRows(ROOT, noteRows);
   noteRows.forEach((row) => {
     const recordId = cleanString(row.record_id);
     const insectId = cleanString(row.insect_id);

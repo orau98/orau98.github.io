@@ -439,8 +439,11 @@ async function checkProfileAdLoading(browser, origin) {
   const testOrigin = 'https://ads-test.invalid';
   const scriptPrefix = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js';
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  const tab = await context.newPage();
   try {
-    await context.route('**/*', async (route) => {
+    // 片付け中も新しい外部リクエストを通さない。
+    await context.route('**/*', (route) => route.abort());
+    await tab.route('**/*', async (route) => {
       const url = new URL(route.request().url());
       if (url.origin === testOrigin) {
         const response = await route.fetch({ url: origin + url.pathname + url.search });
@@ -462,7 +465,6 @@ async function checkProfileAdLoading(browser, origin) {
       }
       await route.abort();
     });
-    const tab = await context.newPage();
     await tab.goto(`${testOrigin}/plant/${E('コナラ')}/?qa=1`);
     const contentSlot = tab.locator('main [data-route-page] .manual-ad-slot');
     await contentSlot.waitFor();
@@ -481,7 +483,12 @@ async function checkProfileAdLoading(browser, origin) {
     if (await adScripts.count() !== 1) throw new Error('広告スクリプトは文書につき1つ必要');
     console.log('[smoke-browser] ok スマホ 既存広告枠を表示位置に近づいてから読み込む');
   } finally {
-    await context.close();
+    // スクロールで並行して始まった画像の取得を待つ。例外は握りつぶさない。
+    try {
+      await tab.unrouteAll({ behavior: 'wait' });
+    } finally {
+      await context.close();
+    }
   }
 }
 

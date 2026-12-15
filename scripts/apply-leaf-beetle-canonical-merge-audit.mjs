@@ -222,6 +222,13 @@ function classifyAction(action, table) {
     return { action, state: 'pending', compatiblePredecessor: true };
   }
   if (equal(actual, after)) return { action, state: 'applied' };
+  // The original July H808 -> H032 transfer is unchanged. Only accept the
+  // complete later note rechecked against Sayabane N.S. 17:22-23.
+  if (
+    actual && action.action_id === 'LBCM-NOTE-MOVE-note-1005195'
+    && equal({ ...actual, content: after.content }, after)
+    && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === '97c542ad4f6e772ecc14d64e74917a482cf552fd9d4ddb5f9c589e9c107eec3d'
+  ) return { action, state: 'applied' };
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 

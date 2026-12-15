@@ -219,6 +219,47 @@ function classifyPageState(auditRows, byRecordId, indexes) {
   throw new Error('Hamakiga3 page provenance is partially applied');
 }
 
+// Never use the July replay to roll back a fully verified December update.
+// Select an overlay only for a complete match; all historic imports retain their old semantics.
+function selectRecheckedRows(auditRows, byRecordId, indexes) {
+  const file = path.join(ROOT, 'data', 'source_audits', 'japanese-tortricid-moths-3-recheck-2026-12-15.json');
+  const raw = fs.readFileSync(file);
+  if (crypto.createHash('sha256').update(raw).digest('hex') !== '3e4639df5deb1cc17e051d33ef930da10574d503898dcfc35889a30c804cc689') {
+    throw new Error('Hamakiga3 recheck ledger SHA-256 mismatch');
+  }
+  const revision = JSON.parse(raw.toString('utf8'));
+  const overlay = new Map(revision.rows.map((row) => [row.record_id, row]));
+  const prior = new Map(auditRows.map((row) => [row.record_id, row]));
+  if (revision.previous_ledger_sha256 !== LEDGER_SHA256 || revision.source !== SOURCE
+    || revision.rows.length !== 25 || overlay.size !== 25) {
+    throw new Error('Hamakiga3 recheck ledger shape mismatch');
+  }
+  let matches = 0;
+  for (const [id, row] of overlay) {
+    const before = prior.get(id);
+    if (before?.action !== 'verify_and_set_page'
+      || before.approved_content !== row.old_content || before.printed_page !== row.printed_page
+      || before.insect_id !== row.insect_id || before.note_type !== row.note_type
+      || before.source_account !== row.source_account || !row.approved_content
+      || row.old_content === row.approved_content) {
+      throw new Error(`${id}: Hamakiga3 recheck provenance mismatch`);
+    }
+    if (byRecordId.get(id)?.values[indexes.content] === row.approved_content) matches += 1;
+  }
+  if (matches === 0) return auditRows;
+  if (matches !== overlay.size || auditRows.some((row) => (
+    row.action === 'delete_note'
+      ? byRecordId.has(row.record_id)
+      : !overlay.has(row.record_id)
+        && byRecordId.get(row.record_id)?.values[indexes.content] !== row.approved_content
+  ))) {
+    throw new Error('Hamakiga3 recheck content is in an unsupported partial state');
+  }
+  return auditRows.map((row) => (overlay.has(row.record_id)
+    ? { ...row, approved_content: overlay.get(row.record_id).approved_content }
+    : row));
+}
+
 function transform(auditRows) {
   const source = fs.readFileSync(NOTES_PATH, 'utf8');
   const hasBom = source.charCodeAt(0) === 0xfeff;
@@ -259,6 +300,7 @@ function transform(auditRows) {
       throw new Error(`${audit.record_id}: note identity drifted`);
     }
   }
+  auditRows = selectRecheckedRows(auditRows, byRecordId, indexes);
   const contentState = classifyContentState(auditRows, byRecordId, indexes);
   const pageState = classifyPageState(auditRows, byRecordId, indexes);
   if (contentState.state === 'applied' && pageState !== 'applied') {

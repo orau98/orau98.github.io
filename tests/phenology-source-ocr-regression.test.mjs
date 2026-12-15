@@ -5,12 +5,15 @@ import Papa from 'papaparse';
 import { buildInsectDetailNotes, parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
 import { notesBeforeRedundancyAudit, redundancyAudit } from './fixtures/general-note-redundancy.mjs';
 
+import { notesBeforeDecemberRecheck } from './fixtures/general-note-december-recheck.mjs';
+
 const read = (path) => fs.readFileSync(new URL(path, import.meta.url), 'utf8');
 const canonical = read('../normalized_data/general_notes.csv');
 const parsedNotes = Papa.parse(canonical, { header: true, skipEmptyLines: true });
 const notes = new Map(parsedNotes.data.map((row) => [row.record_id, row]));
 const audit = JSON.parse(read('../data/source_audits/general-note-ocr-recheck-2026-11-26.json'));
-const previousNotes = notesBeforeRedundancyAudit(notes);
+const novemberNotes = notesBeforeDecemberRecheck(notes);
+const previousNotes = notesBeforeRedundancyAudit(novemberNotes);
 
 test('原典再確認を行った一般注記と公開用CSVが監査台帳に一致する', () => {
   assert.equal(read('../public/general_notes.csv'), canonical);
@@ -75,7 +78,7 @@ test('発生時期と生態情報の原本照合結果が正規化CSVに反映�
   assert.equal(new Set(redundancyAudit.map((entry) => entry.record_id)).size, redundancyAudit.length);
   for (const entry of redundancyAudit) {
     assert.ok(!Object.hasOwn(displayRevisions, entry.record_id), entry.record_id);
-    const note = notes.get(entry.record_id);
+    const note = novemberNotes.get(entry.record_id);
     if (entry.decision === 'exclude') {
       assert.equal(note, undefined, entry.record_id);
     } else {

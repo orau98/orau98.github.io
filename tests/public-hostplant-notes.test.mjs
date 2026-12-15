@@ -132,9 +132,21 @@ test('編集作業の文だけを除き、異名、文献の適用範囲、飼�
 test('文献の判読や学名に不確かさがある記録には、その根拠を表示する', () => {
   const insect = parseCsv('normalized_data/insects.csv').filter(row => row.insect_id === 'species-4399');
   const note = parseCsv('normalized_data/general_notes.csv').find(row => row.record_id === 'note-1005451');
+  const proof = parseCsv('data/source_audits/general-note-original-recheck-2026-12-15.csv')
+    .find(row => row.row_id === note.record_id);
+  assert.equal(proof.insect_id, 'species-4399');
+  assert.equal(proof.status, 'original_image_verified');
+  assert.equal(proof.printed_page, '311');
+  // 旧OCRのように判読が難しい段階では、その留保を読者に伝える。
+  const earlier = { ...note, content: proof.before, page: proof.old_page };
+  const historical = convertNormalizedDataToStandardFormat(insect, [], [earlier]).moths[0];
+  assert.match(historical.generalNotes[0].content, /奄美大島で1個体.+読み取りには不確か/);
+  assert.equal(historical.generalNotes[0].reference, note.reference);
+  // 第1巻311頁、シタベニチビナミシャクの見出し直下。現在の個体数とはしない。
   const moth = convertNormalizedDataToStandardFormat(insect, [], [note]).moths[0];
-  assert.match(moth.generalNotes[0].content, /奄美大島で1個体.+読み取りには不確か/);
-  assert.equal(moth.generalNotes[0].reference, note.reference);
+  assert.equal(moth.generalNotes[0].content, '本書では、日本産は1983年に奄美大島で採集された雌1頭のみとされている。');
+  assert.equal(moth.generalNotes[0].reference, '日本産蛾類標準図鑑1');
+  assert.equal(moth.generalNotes[0].page, '311');
   const host = parseCsv('normalized_data/hostplants.csv').find(row => row.record_id === 'hostplant-SC-N64-COMP-01');
   const published = getPublicHostPlantNote(host.notes);
   assert.match(published, /Acacia mollisima Willd\./);

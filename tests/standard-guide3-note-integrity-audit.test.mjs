@@ -12,6 +12,8 @@ import Papa from 'papaparse';
 import { collectGeneralNoteIssues } from '../scripts/lib/generalNoteQuality.mjs';
 import { notesBeforeRedundancyAudit } from './fixtures/general-note-redundancy.mjs';
 
+import { notesBeforeDecemberRecheck } from './fixtures/general-note-december-recheck.mjs';
+
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPLY_SCRIPT = path.join(ROOT, 'scripts', 'apply-standard-guide3-note-integrity-audit.mjs');
 const NOTES_PATH = path.join(ROOT, 'normalized_data', 'general_notes.csv');
@@ -50,7 +52,7 @@ const makeFixture = () => {
     fs.readFileSync(NOTES_PATH, 'utf8').replace(/^\ufeff/, ''),
     { header: true, skipEmptyLines: true },
   ).data;
-  const currentById = new Map(currentRows.map(row => [row.record_id, row]));
+  const currentById = notesBeforeDecemberRecheck(new Map(currentRows.map(row => [row.record_id, row])));
   for (const { before, after } of taxonomyFollowUp.note_actions) {
     assert.deepEqual(currentById.get(after.record_id), after);
     currentById.set(before.record_id, before);

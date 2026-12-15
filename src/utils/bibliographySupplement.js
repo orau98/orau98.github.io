@@ -1909,6 +1909,17 @@ export const additionalBibliography = [
     url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf#page=1",
   },
   {
+    key: "sohn-2022-paralypusa-chinensis",
+    type: "article",
+    title: "Paralypusa chinensis (Lvovsky, 2010) (Gelechioidea: Lypusidae) new to Japan",
+    authors: ["Jae-Cheon Sohn"],
+    year: "2022",
+    journal: "蛾類通信",
+    issue: "301",
+    pages: "13-14",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf#page=13",
+  },
+  {
     key: "sakagami-et-al-2026-thecobathra",
     type: "article",
     title: "Distribution range, genetic structure, and natural enemies of an invasive pest moth Thecobathra lambda (Lepidoptera: Yponomeutidae) damaging Liquidambar trees in Japan",
@@ -2867,7 +2878,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "307",
     pages: "216-217",
-    url: "https://publ.moth.jp/tsushin/301-350/jhj307.pdf",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj307.pdf#page=16",
   },
   {
     key: "tokumasu-eda-2022-hulodes",
@@ -2878,7 +2889,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "301",
     pages: "7-8",
-    url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf#page=7",
   },
   {
     key: "tanida-yoshiyasu-2022-haritalodes",
@@ -2889,7 +2900,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "302",
     pages: "53-54",
-    url: "https://publ.moth.jp/tsushin/301-350/jhj302.pdf",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj302.pdf#page=9",
   },
   {
     key: "kimura-eda-2021-eublemma",
@@ -2911,7 +2922,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "300",
     pages: "689-690",
-    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf",
+    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=17",
   },
   {
     key: "iwashita-matsui-2022-eumorphobotys",
@@ -2922,7 +2933,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "300",
     pages: "683-684",
-    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf",
+    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=11",
   },
   {
     key: "kyoto-2024-eumorphobotys",
@@ -3293,13 +3304,14 @@ export const additionalBibliography = [
   {
     key: "suzuki-2022-yubariana",
     type: "article",
-    title: "Eupoecilia yubariana Razowski, 2005 キタホソハマキ（新称）の日本からの追加記録",
+    title: "Eupoecilia yubariana Razowski キタホソハマキ（和名新称）の日本からの追加記録について",
+    references: ["Eupoecilia yubariana Razowski, 2005 キタホソハマキ（新称）の日本からの追加記録"],
     authors: ["鈴木信也", "神保宇嗣"],
     year: "2022",
     journal: "蛾類通信",
     volume: "300",
     pages: "698-699",
-    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf",
+    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=26",
   },
   {
     key: "ueda-2024-kobayashii",
