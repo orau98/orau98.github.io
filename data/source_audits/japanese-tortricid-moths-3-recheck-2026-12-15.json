@@ -1,0 +1,288 @@
+{
+  "source": "日本のハマキガ3",
+  "rechecked_on": "2026-12-15",
+  "source_pdf": {
+    "url": "https://publ.moth.jp/special/vol27sup1.pdf",
+    "source_sha256": "f79dfeb727020497491308cc874a39199c155b9af8f59f1fcf3506e9b8ea3354",
+    "pages": 156,
+    "filesize": 11434917
+  },
+  "previous_ledger_sha256": "207331e9d65e218f345fb3e2e08f9520d1e0f09f3e22fe52266b7b1af8f17c43",
+  "rows": [
+    {
+      "record_id": "note-H3-0009",
+      "source_account": 5,
+      "insect_id": "species-1900",
+      "note_type": "生態情報",
+      "printed_page": "15",
+      "old_content": "幼虫は葉を綴り、 蛹化は葉の縁に切れ込みを入れ、折り返して造られたシャルターの中でおこなわれる。本種の幼虫はしばしば同属の他種と一緒に発見される（Sakagami, 2023）",
+      "approved_content": "幼虫は葉を綴り、蛹化は葉の縁に切れ込みを入れ、折り返して造られたシャルターの中でおこなわれる。本種の幼虫はしばしば同属の他種と一緒に発見される（Sakagami, 2023）",
+      "evidence": "#5 Sorolopha plinthograpta (Meyrick, 1931)／タブノヒメハマキ（見出しp.15） 生態欄 p.15 y513-567 https://publ.moth.jp/special/vol27sup1.pdf#page=16",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0048",
+      "source_account": 30,
+      "insect_id": "species-1921",
+      "note_type": "出現時期",
+      "printed_page": "24",
+      "old_content": "4月",
+      "approved_content": "4月（羽化）",
+      "evidence": "#30 Statherotis leucaspis (Meyrick, 1902)／マエモンクロヒメハマキ（見出しp.24） 生態欄 p.24 y459-473 https://publ.moth.jp/special/vol27sup1.pdf#page=25",
+      "reason": "本種で明記されるのは羽化時期。採集月とは区別。"
+    },
+    {
+      "record_id": "note-H3-0049",
+      "source_account": 31,
+      "insect_id": "species-6171",
+      "note_type": "出現時期",
+      "printed_page": "24",
+      "old_content": "4-5月に羽化する",
+      "approved_content": "4-5月に羽化。石垣島では12月にも採集",
+      "evidence": "#31 Statherotis sp.／ウスムラサキモンヒメハマキ（見出しp.24） 生態欄 p.24 y648-662 / p.25 y54-68 https://publ.moth.jp/special/vol27sup1.pdf#page=25",
+      "reason": "石垣島の12月の採集例は幼虫ではなく成虫。地域限定を伴い成虫欄へ移動。"
+    },
+    {
+      "record_id": "note-H3-0050",
+      "source_account": 31,
+      "insect_id": "species-6171",
+      "note_type": "生態情報",
+      "printed_page": "24-25",
+      "old_content": "石垣島では12月にも採集されている。幼虫はコバンモチの新葉を2つに折り返す",
+      "approved_content": "幼虫はコバンモチの新葉を2つに折り返す",
+      "evidence": "#31 Statherotis sp.／ウスムラサキモンヒメハマキ（見出しp.24） 生態欄 p.24 y648-662 / p.25 y54-68 https://publ.moth.jp/special/vol27sup1.pdf#page=25",
+      "reason": "石垣島の成虫12月採集は同見出しの出現時期行に移し、幼虫による葉の折り返しを維持。"
+    },
+    {
+      "record_id": "note-H3-0054",
+      "source_account": 34,
+      "insect_id": "species-1924",
+      "note_type": "出現時期",
+      "printed_page": "26",
+      "old_content": "3-4月",
+      "approved_content": "3-4月に採集、7-8月に羽化（富永、私信）",
+      "evidence": "#34 Semniotes abrupta Diakonoff, 1973／アカギヒメハマキ（見出しp.26） 生態欄 p.26 y257-283 https://publ.moth.jp/special/vol27sup1.pdf#page=27",
+      "reason": "原文では野外採集の3～4月とは別に幼虫から7～8月の羽化も記録する。採集と羽化の区別を維持。"
+    },
+    {
+      "record_id": "note-H3-0055",
+      "source_account": 34,
+      "insect_id": "species-1924",
+      "note_type": "生態情報",
+      "printed_page": "26",
+      "old_content": "幼虫はアカギの新葉を軽く綴り、 7-8月に羽化した（富永、私信）",
+      "approved_content": "幼虫はアカギの新葉を軽く綴り、7-8月に羽化した（富永、私信）",
+      "evidence": "#34 Semniotes abrupta Diakonoff, 1973／アカギヒメハマキ（見出しp.26） 生態欄 p.26 y257-283 https://publ.moth.jp/special/vol27sup1.pdf#page=27",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0076",
+      "source_account": 47,
+      "insect_id": "species-1936",
+      "note_type": "生態情報",
+      "printed_page": "30-31",
+      "old_content": "幼虫は寄主植物の葉を綴る。蛹化は葉の縁に切れ込みを入れて、 折り返した中でおこなわれる",
+      "approved_content": "幼虫は寄主植物の葉を綴る。蛹化は葉の縁に切れ込みを入れて、折り返した中でおこなわれる",
+      "evidence": "#47 Aterpia praeceps (Meyrick, 1909)／ナカジロヒメハマキ（見出しp.30） 生態欄 p.31 y81-108 https://publ.moth.jp/special/vol27sup1.pdf#page=32",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0087",
+      "source_account": 53,
+      "insect_id": "species-1944",
+      "note_type": "生態情報",
+      "printed_page": "33",
+      "old_content": "河岸など水辺に多く、幼虫はヤナギ類の枝先の葉を数枚巻き、 内部の葉を摂食する。蛹化は巻葉の外側に近い所でおこなわれる",
+      "approved_content": "河岸など水辺に多く、幼虫はヤナギ類の枝先の葉を数枚巻き、内部の葉を摂食する。蛹化は巻葉の外側に近い所でおこなわれる",
+      "evidence": "#53 Saliciphaga caesia Falkovitsh, 1962／オオヤナギサザナミヒメハマキ（見出しp.33） 生態欄 p.33 y338-378 https://publ.moth.jp/special/vol27sup1.pdf#page=34",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0099",
+      "source_account": 61,
+      "insect_id": "species-1952",
+      "note_type": "出現時期",
+      "printed_page": "37",
+      "old_content": "5-8月",
+      "approved_content": "5-8月、暖地では3-10月",
+      "evidence": "#61 Hedya auricristana (Walsingham, 1900)／グミオオウスツマヒメハマキ（見出しp.36） 生態欄 p.37 y81-122 https://publ.moth.jp/special/vol27sup1.pdf#page=38",
+      "reason": "暖地の3～10月は成虫の時期であり、暖地の年化数や幼虫の記録ではない。"
+    },
+    {
+      "record_id": "note-H3-0100",
+      "source_account": 61,
+      "insect_id": "species-1952",
+      "note_type": "生態情報",
+      "printed_page": "37",
+      "old_content": "近畿地方では年2化。暖地では3-10月まで。幼虫は葉を2枚合わせて、舟形の隠れ場所をつくり、内部の表面を摂食する。幼虫越冬",
+      "approved_content": "近畿地方では年2化。幼虫は葉を2枚合わせて、舟形の隠れ場所をつくり、内部の表面を摂食する。幼虫越冬",
+      "evidence": "#61 Hedya auricristana (Walsingham, 1900)／グミオオウスツマヒメハマキ（見出しp.36） 生態欄 p.37 y81-122 https://publ.moth.jp/special/vol27sup1.pdf#page=38",
+      "reason": "暖地の3～10月は出現時期へ移し、近畿地方の年2化と幼虫の行動・越冬を維持。"
+    },
+    {
+      "record_id": "note-H3-0107",
+      "source_account": 65,
+      "insect_id": "species-1954",
+      "note_type": "出現時期",
+      "printed_page": "38",
+      "old_content": "5-8月に見られ、幼虫は若葉を乱雑に巻く",
+      "approved_content": "5-8月",
+      "evidence": "#65 Hedya dimidiana (Clerck, 1759)／シロモンヒメハマキ（見出しp.38） 生態欄 p.38 y243-270 https://publ.moth.jp/special/vol27sup1.pdf#page=39",
+      "reason": "幼虫の巻葉行動は時期ではなく生態情報へ移す。"
+    },
+    {
+      "record_id": "note-H3-0108",
+      "source_account": 65,
+      "insect_id": "species-1954",
+      "note_type": "生態情報",
+      "printed_page": "38",
+      "old_content": "オウトウ、スモモ、リンゴの害虫として知られるが、近年は少ない（奥、2003）",
+      "approved_content": "幼虫は若葉を乱雑に巻く。オウトウ、スモモ、リンゴの害虫として知られるが、近年は少ない（奥、2003）",
+      "evidence": "#65 Hedya dimidiana (Clerck, 1759)／シロモンヒメハマキ（見出しp.38） 生態欄 p.38 y243-270 https://publ.moth.jp/special/vol27sup1.pdf#page=39",
+      "reason": "同種の出現時期行に混入していた幼虫の巻葉行動を移し、害虫としての記録を維持。"
+    },
+    {
+      "record_id": "note-H3-0114",
+      "source_account": 69,
+      "insect_id": "species-1995",
+      "note_type": "出現時期",
+      "printed_page": "39",
+      "old_content": "4-5月",
+      "approved_content": "4-5月に採集。船越は11月中旬にも野外で成虫を採取",
+      "evidence": "#69 Hedya manoi Kawabe, 1987, rev. comb.／マノヒメハマキ（見出しp.39） 生態欄 p.39 y446-500 https://publ.moth.jp/special/vol27sup1.pdf#page=40",
+      "reason": "同じ見出しの野外採集例を反映。7月・9月は幼虫、最遅10月は羽化の記録であり、成虫の野外採集期には加えない。"
+    },
+    {
+      "record_id": "note-H3-0120",
+      "source_account": 72,
+      "insect_id": "species-1960",
+      "note_type": "出現時期",
+      "printed_page": "40",
+      "old_content": "春が高温のときは、5月中旬から、低温のときは7月中旬から約2ヶ月間活動し、幼虫は寄主植物の葉を2つ折りにして、内面を摂食する（奥、2003）",
+      "approved_content": "成虫は春が高温のときは、5月中旬から、低温のときは7月中旬から約2ヶ月間活動し、幼虫は寄主植物の葉を2つ折りにして、内面を摂食する（奥、2003）",
+      "evidence": "#72 Hedya corni Oku, 1974／ヤマボウシヒメハマキ（見出しp.40） 生態欄 p.40 y405-432 https://publ.moth.jp/special/vol27sup1.pdf#page=41",
+      "reason": "原文冒頭の主語「成虫は」を復元。春の気温と活動開始時期の関係を幼虫の食性と区別。"
+    },
+    {
+      "record_id": "note-H3-0141",
+      "source_account": 87,
+      "insect_id": "species-1965",
+      "note_type": "生態情報",
+      "printed_page": "45",
+      "old_content": "水辺のハンノキAlnusjaponica（カバノキ科）林に発生する（奥、2003）",
+      "approved_content": "水辺のハンノキAlnus japonica（カバノキ科）林に発生する（奥、2003）",
+      "evidence": "#87 Metendothenia inouei Kawabe, 1987, rev. comb.／ニセクロテンツマキヒメハマキ（見出しp.45） 生態欄 p.45 y297-311 https://publ.moth.jp/special/vol27sup1.pdf#page=46",
+      "reason": "原本の二名法Alnus japonicaの属名と種小名が抽出時に連結。原本通り空白を復元。"
+    },
+    {
+      "record_id": "note-H3-0168",
+      "source_account": 105,
+      "insect_id": "species-1991",
+      "note_type": "生態情報",
+      "printed_page": "51",
+      "old_content": "幼虫はトウヒ属Piceaで多く見いだされ、 古い葉を綴って加害し、 若齢幼虫が針葉中に潜って越冬する",
+      "approved_content": "幼虫はトウヒ属Piceaで多く見いだされ、古い葉を綴って加害し、若齢幼虫が針葉中に潜って越冬する",
+      "evidence": "#105 Cymolomia hartigiana (Ratzeburg, 1840)／トウヒヒメハマキ（見出しp.51） 生態欄 p.51 y203-243 https://publ.moth.jp/special/vol27sup1.pdf#page=52",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0177",
+      "source_account": 111,
+      "insect_id": "species-1997",
+      "note_type": "生態情報",
+      "printed_page": "53",
+      "old_content": "モンギンスジヒメハマキよりも樹陰を好み、昼間に低木樹冠上（高さ約3m）での群飛も観察されている（奥、 2003）",
+      "approved_content": "モンギンスジヒメハマキよりも樹陰を好み、昼間に低木樹冠上（高さ約3m）での群飛も観察されている（奥、2003）",
+      "evidence": "#111 Olethreutes subtilana (Falkovitsh, 1959)／コモンギンスジヒメハマキ（見出しp.53） 生態欄 p.53 y405-446 https://publ.moth.jp/special/vol27sup1.pdf#page=54",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0186",
+      "source_account": 118,
+      "insect_id": "species-2023",
+      "note_type": "生態情報",
+      "printed_page": "55",
+      "old_content": "日本ではシロツメクサの新芽や新葉を綴り、 害虫として知られる",
+      "approved_content": "日本ではシロツメクサの新芽や新葉を綴り、害虫として知られる",
+      "evidence": "#118 Olethreutes doubledayana (Barret, 1872)／クローバヒメハマキ（見出しp.55） 生態欄 p.55 y500-513 https://publ.moth.jp/special/vol27sup1.pdf#page=56",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0201",
+      "source_account": 127,
+      "insect_id": "species-2000",
+      "note_type": "出現時期",
+      "printed_page": "58",
+      "old_content": "6-7月に採集されているが、 灯火にはほとんど飛来せず、 幼虫はツタの葉を巻く（奥、 2003）",
+      "approved_content": "6-7月に採集されているが、灯火にはほとんど飛来せず、幼虫はツタの葉を巻く（奥、2003）",
+      "evidence": "#127 Olethreutes tsutavora Oku, 1971／ツタキオビヒメハマキ（見出しp.58） 生態欄 p.58 y500-527 https://publ.moth.jp/special/vol27sup1.pdf#page=59",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0220",
+      "source_account": 139,
+      "insect_id": "species-2021",
+      "note_type": "生態情報",
+      "printed_page": "62",
+      "old_content": "河床や小川の周辺で採集されている（川辺、1986；奥、 2003）",
+      "approved_content": "河床や小川の周辺で採集されている（川辺、1986；奥、2003）",
+      "evidence": "#139 Olethreutes semicremana (Christoph, 1881)／ウスキヒロオビヒメハマキ（見出しp.62） 生態欄 p.62 y338-365 https://publ.moth.jp/special/vol27sup1.pdf#page=63",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0231",
+      "source_account": 145,
+      "insect_id": "species-1998",
+      "note_type": "生態情報",
+      "printed_page": "64",
+      "old_content": "幼虫は山野ではまれで、 植栽のシモツケソウなどに多い（奥、2003）",
+      "approved_content": "幼虫は山野ではまれで、植栽のシモツケソウなどに多い（奥、2003）",
+      "evidence": "#145 Olethreutes obovata (Walsingham, 1900)／クリオビキヒメハマキ（見出しp.64） 生態欄 p.64 y243-257 https://publ.moth.jp/special/vol27sup1.pdf#page=65",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0239",
+      "source_account": 149,
+      "insect_id": "species-2036",
+      "note_type": "生態情報",
+      "printed_page": "65",
+      "old_content": "山野の比較的乾燥した野草地に多い（奥、 2003）。幼虫は、 ヨーロッパでは様々な植物の新梢や根に潜ったり、葉を綴ったりする（Razowski, 2001）",
+      "approved_content": "山野の比較的乾燥した野草地に多い（奥、2003）。幼虫は、ヨーロッパでは様々な植物の新梢や根に潜ったり、葉を綴ったりする（Razowski, 2001）",
+      "evidence": "#149 Celypha cespitana (Hübner, [1817])／ウスクリイロヒメハマキ（見出しp.65） 生態欄 p.65 y500-527 https://publ.moth.jp/special/vol27sup1.pdf#page=66",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0280",
+      "source_account": 173,
+      "insect_id": "species-2434",
+      "note_type": "生態情報",
+      "printed_page": "74",
+      "old_content": "幼虫は、サザンカなどのツバキ科植物を寄主とする。幼虫は新芽を数枚綴り、折り曲げた中に潜む。沖縄では、チャノキの害虫として知られる（南川・刑部、 1979）",
+      "approved_content": "幼虫は、サザンカなどのツバキ科植物を寄主とする。幼虫は新芽を数枚綴り、折り曲げた中に潜む。沖縄では、チャノキの害虫として知られる（南川・刑部、1979）",
+      "evidence": "#173 ‘Cydia’ leucostoma (Meyrick, 1912)／ミナミツマジロヒメハマキ（見出しp.74） 生態欄 p.74 y594-635 https://publ.moth.jp/special/vol27sup1.pdf#page=75",
+      "reason": "原本の和文読点に続く抽出由来の空白のみ削除。英文の単語間と欧文引用符号の空白は維持。"
+    },
+    {
+      "record_id": "note-H3-0284",
+      "source_account": 177,
+      "insect_id": "species-6184",
+      "note_type": "出現時期",
+      "printed_page": "76",
+      "old_content": "5月",
+      "approved_content": "5月（羽化）",
+      "evidence": "#177 Fibuloides matsugumi Nasu, 2023／マツグミヒメハマキ（見出しp.76） 生態欄 p.76 y621-635 https://publ.moth.jp/special/vol27sup1.pdf#page=77",
+      "reason": "本書で記載されるのは成虫の羽化。野外での採集時期とは区別。"
+    },
+    {
+      "record_id": "note-H3-0286",
+      "source_account": 178,
+      "insect_id": "species-6185",
+      "note_type": "出現時期",
+      "printed_page": "77",
+      "old_content": "6-8月",
+      "approved_content": "6-8月（羽化）",
+      "evidence": "#178 Fibuloides vaneeae (Pinkaew, 2005)／シリブカガシヒメハマキ（見出しp.77） 生態欄 p.77 y216-230 https://publ.moth.jp/special/vol27sup1.pdf#page=78",
+      "reason": "本書で記載されるのは成虫の羽化。野外での採集時期とは区別。"
+    }
+  ]
+}

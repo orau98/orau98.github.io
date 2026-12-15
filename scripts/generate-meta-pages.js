@@ -33,7 +33,7 @@ import {
   comparePlantImageDisplayPriority,
   createSafePlantFilename,
   createSafeScientificPlantFilename,
-  PLANT_IMAGE_SUFFIXES,
+  plantImageNameMatchesBase,
 } from '../src/utils/filename.js';
 import {
   formatBibliographyCitation,
@@ -1069,20 +1069,6 @@ function buildPlantImageLookupBases(displayPlantName, dataPlantName = null) {
   if (scientificBase) names.add(scientificBase);
 
   return Array.from(names).filter(Boolean);
-}
-
-function plantImageNameMatchesBase(rawBase, lookupBase) {
-  if (!rawBase || !lookupBase) return false;
-  if (rawBase === lookupBase) return true;
-  if (rawBase.startsWith(`${lookupBase}_`) || rawBase.startsWith(`${lookupBase}＿`)) return true;
-  if (!rawBase.startsWith(lookupBase)) return false;
-
-  const tail = rawBase.slice(lookupBase.length);
-  if (!tail) return true;
-  return PLANT_IMAGE_SUFFIXES.some(({ suffix, label }) => {
-    const suffixCore = String(suffix || '').replace(/^[_＿]+/, '');
-    return tail === label || tail === suffixCore;
-  });
 }
 
 function getPlantImageFilesForMeta(displayPlantName, allPlantImages, dataPlantName = null) {

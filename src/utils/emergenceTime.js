@@ -75,6 +75,8 @@ const collectFuzzyEmergenceHints = (primaryText, supplementalTexts = []) => {
       }
       return ' ';
     }).replace(DORMANT_SEASON, '').replace(/越冬|越夏|冬眠|夏眠/g, '').replace(ABSENT_SEASON, '');
+    // An explicitly quoted migrant-form name is not itself an observation date.
+    cueText = cueText.replace(/「[春夏秋冬]の移住虫」と呼ばれ/g, ' ');
     if (hasCalendarMonth(text)) cueText = cueText.replace(/[春夏秋冬]型/g, '');
     for (const { pattern, months } of FUZZY_SEASON_CUES) {
       if (!pattern.test(cueText)) continue;
@@ -113,8 +115,11 @@ const SEASON_RANGES = [
   new RegExp(String.raw`${DATE_PREFIX}(${DATE})\s*${RANGE_MARK}\s*${SEASON_END}`, 'g'),
   new RegExp(String.raw`${DATE_PREFIX}(${DATE})(?:\s*(?:から|より)\s*|${AFTER_APPEARANCE_DATE})${SEASON_END}\s*(?:まで|にかけて)`, 'g'),
 ];
+// A lower endpoint and a qualified maximum define one range only when
+// the prose explicitly says the later date is its endpoint (…まで).
+const ALTITUDE_UPPER_LIMIT = String.raw`(?:標高の高い(?:場所|所|地域)(?:で|では)\s*)?`;
 const CONTINUOUS_APPEARANCE = new RegExp(
-  String.raw`${DATE_PREFIX}(?<start>${DATE})${AFTER_APPEARANCE_DATE}${NEXT_YEAR}\s*(?<end>${DATE})(?=\s*(?:まで|にかけて))`,
+  String.raw`${DATE_PREFIX}(?<start>${DATE})${AFTER_APPEARANCE_DATE}${ALTITUDE_UPPER_LIMIT}${NEXT_YEAR}\s*(?<end>${DATE})(?=\s*(?:まで|にかけて))`,
   'g',
 );
 const DATE_PARTS = new RegExp(

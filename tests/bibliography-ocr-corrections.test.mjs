@@ -10,7 +10,7 @@ const expectedArticles = {
   'ga-tsushin-103-sugi-1979': { authors: ['宮田保'], pages: '37-39' },
   'ga-tsushin-108-iijima-1980': { pages: '127' },
   'ga-tsushin-114-togashi-1982': {
-    title: '石川県産蛾類の食草 1', year: '1983', issue: '120', pages: '315-316',
+    title: '石川県産ガ類の食草 1', year: '1983', issue: '120', pages: '315-316',
   },
   'ga-tsushin-116-shimbo-1982': {
     title: '乗鞍岳高山帯の蛾 ならびに高山植物を食餌とする蛾の幼虫 (4)', pages: '250-255',
@@ -93,4 +93,35 @@ test('Lophoptera hayesi uses the 1993 primary paper and resolves its source link
   assert.match(row, /,寺本憲之 \(1993\),/);
   assert.doesNotMatch(row, /寺本憲之 \(1994\)/);
   assert.equal(getSourceLink('寺本憲之 (1993)'), 'https://dl.ndl.go.jp/pid/10654502');
+});
+
+test('日本初記録と新種記載は同じ蛾類通信301号でも異なる出典に解決する', () => {
+  const file = new URL('../normalized_data/general_notes.csv', import.meta.url);
+  const rows = fs.readFileSync(file, 'utf8').split(/\r?\n/);
+  const getRef = suffix => rows.find(line => line.startsWith(`note-literature-20261201-${suffix},`))
+    .split(',').at(-3);
+  assert.equal(getRef('002'), 'kishida-2022-kunugia-hiratsuboi');
+  assert.equal(getRef('006'), 'sohn-2022-paralypusa-chinensis');
+  const entry = getBibliographyEntry(getRef('006'));
+  assert.deepEqual(entry.authors, ['Jae-Cheon Sohn']);
+  assert.equal(entry.pages, '13-14');
+  assert.match(getSourceLink(getRef('006')), /jhj301\.pdf#page=13$/);
+  assert.match(getSourceLink(getRef('002')), /jhj301\.pdf#page=1$/);
+});
+
+test('蛾類通信の本文見出しと既存の旧表題・号付き参照の両方を引ける', () => {
+  const titles = [
+    ['石川県産蛾類の食草 1', '石川県産ガ類の食草 1', 120, 3],
+    ['オレクギリンガの営巣', 'オレクギリンガの営繭', 139, 8],
+    ['Eupoecilia yubariana Razowski, 2005 キタホソハマキ（新称）の日本からの追加記録', 'Eupoecilia yubariana Razowski キタホソハマキ（和名新称）の日本からの追加記録について', 300, 26],
+  ];
+  for (const [alias, title, issue, page] of titles) {
+    const entry = getBibliographyEntry(alias);
+    assert.equal(entry.title, title);
+    assert.equal(getBibliographyEntry(title), entry);
+    assert.ok(getSourceLink(alias).endsWith(`jhj${issue}.pdf#page=${page}`));
+  }
+  assert.match(getSourceLink('西尾規孝 (1986) 蛾類通信139号'), /jhj139\.pdf#page=8$/);
+  assert.match(getSourceLink('渡辺一雄 (1990) 蛾類通信158号'), /jhj158\.pdf#page=11$/);
+  assert.match(getSourceLink('ga-tsushin-303-eda-2022a'), /jhj303\.pdf#page=1$/);
 });

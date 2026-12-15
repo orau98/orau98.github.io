@@ -1,3 +1,4 @@
+import { buildInsectNameIndex } from "./utils/insectNameIndex.js";
 import { Suspense, memo, useEffect, useRef, useState, useMemo, useCallback } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import InstagramIcon from "./components/InstagramIcon";
@@ -47,6 +48,7 @@ import {
   stripLocalePrefix,
 } from "./utils/locale";
 import { isPrerenderedHeadFor } from "./utils/prerenderedHead";
+import { buildExplorerSearchParams } from "./utils/explorerQueryParams";
 import { buildExplorerDetailContext } from "./utils/navState";
 import { countInsectLinkedPlants, mergePlantEntries } from "./utils/plantListMerge";
 import {
@@ -283,25 +285,7 @@ const buildPlantInsectStats = (
   if (!Array.isArray(insects) || insects.length === 0) {
     return { countsByPlant: {}, namesByPlant: {} };
   }
-  const insectNameToIds = new Map();
-  const insectIdToName = new Map();
-  insects.forEach((insect) => {
-    if (!insect) return;
-    const insectName = (insect.name || insect.japaneseName || "").trim();
-    const insectId = String(
-      insect.id || insect.name || insect.japaneseName || "",
-    ).trim();
-    if (!insectId) return;
-    if (insectName) {
-      if (!insectNameToIds.has(insectName)) {
-        insectNameToIds.set(insectName, new Set());
-      }
-      insectNameToIds.get(insectName).add(insectId);
-      if (!insectIdToName.has(insectId)) {
-        insectIdToName.set(insectId, insectName);
-      }
-    }
-  });
+  const { uniqueIdByName, nameById: insectIdToName } = buildInsectNameIndex(insects);
 
   const idsByNormalizedPlant = new Map();
   const addIdsToPlant = (rawPlant, ids = []) => {
@@ -324,9 +308,8 @@ const buildPlantInsectStats = (
     });
   };
   const addPlantByInsectName = (plantName, insectName) => {
-    const ids = insectNameToIds.get(String(insectName || "").trim());
-    if (!ids || ids.size === 0) return;
-    addIdsToPlant(plantName, Array.from(ids));
+    const id = uniqueIdByName.get(String(insectName || "").trim());
+    if (id) addIdsToPlant(plantName, [id]);
   };
   const addPlantByInsectId = (plantName, insectId) => {
     if (!insectId) return;
@@ -623,13 +606,7 @@ const InsectsHostPlantExplorer = memo(
         ) {
           return;
         }
-        const newParams = getCurrentParams();
-        newParams.set("tab", activeTab);
-        if (val) {
-          newParams.set("q", val);
-        } else {
-          newParams.delete("q");
-        }
+        const newParams = buildExplorerSearchParams(getCurrentParams(), activeTab, val);
         setSearchParams(newParams, { replace: true });
       }, 300);
     };
@@ -641,17 +618,12 @@ const InsectsHostPlantExplorer = memo(
       if (searchTimeoutRef.current) {
         clearTimeout(searchTimeoutRef.current);
       }
-      const newParams = getCurrentParams();
-      newParams.set("tab", activeTab);
-      if (nextValue) {
-        newParams.set("q", nextValue);
-      } else {
-        newParams.delete("q");
-      }
+      const current = getCurrentParams();
+      const newParams = buildExplorerSearchParams(current, activeTab, nextValue);
       // 明示的な検索確定は履歴に残し、戻るで1つ前の状態に戻れるようにする。
       // ただしデバウンスのreplace反映後などURLが既に同一の場合は、重複エントリを
       // 積むと「戻る」1回が無反応になるためスキップする
-      if (newParams.toString() === getCurrentParams().toString()) return;
+      if (newParams.toString() === current.toString()) return;
       setSearchParams(newParams);
     }, [activeTab, getCurrentParams, setSearchParams]);
 
@@ -660,15 +632,12 @@ const InsectsHostPlantExplorer = memo(
       if (searchTimeoutRef.current) {
         clearTimeout(searchTimeoutRef.current);
       }
-      const newParams = getCurrentParams();
-      if (tab) newParams.set("tab", tab);
-      else newParams.delete("tab");
+      const current = getCurrentParams();
       const nextSearch = (searchByTab[tab] || "").trim();
-      if (nextSearch) newParams.set("q", nextSearch);
-      else newParams.delete("q");
+      const newParams = buildExplorerSearchParams(current, tab, nextSearch);
       // タブ切替は履歴に残す（戻るでタブごと離脱しないように）。
       // 既に同じURLなら重複pushしない（同じタブの再クリック等）
-      if (newParams.toString() === getCurrentParams().toString()) return;
+      if (newParams.toString() === current.toString()) return;
       setSearchParams(newParams);
     };
 
@@ -686,10 +655,7 @@ const InsectsHostPlantExplorer = memo(
       if (searchTimeoutRef.current) {
         clearTimeout(searchTimeoutRef.current);
       }
-      const newParams = getCurrentParams();
-      newParams.set("tab", otherTab);
-      if (term) newParams.set("q", term);
-      else newParams.delete("q");
+      const newParams = buildExplorerSearchParams(getCurrentParams(), otherTab, term);
       setSearchParams(newParams);
       const resultsEl = typeof document !== "undefined" && document.getElementById("explorer-results");
       if (resultsEl) resultsEl.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -939,11 +905,8 @@ const InsectsHostPlantExplorer = memo(
       }
       // Ensure URL reflects current tab so戻る/共有で維持される
       const fallbackTab = normalizeTab(activeTab, "") || normalizeTab(initialTab, "") || "insects";
-      const newParams = new URLSearchParams(searchParams);
-      newParams.set("tab", fallbackTab);
       const initSearch = (searchByTab[fallbackTab] || "").trim();
-      if (initSearch) newParams.set("q", initSearch);
-      else newParams.delete("q");
+      const newParams = buildExplorerSearchParams(searchParams, fallbackTab, initSearch);
       setSearchParams(newParams, { replace: true });
       if (fallbackTab !== activeTab) {
         setActiveTab(fallbackTab);

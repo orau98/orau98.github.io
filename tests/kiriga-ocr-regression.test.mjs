@@ -1,3 +1,4 @@
+import { winterNoteRecheck } from '../scripts/lib/winterNoteRecheck.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -150,7 +151,11 @@ test('日本のキリガ OCR hostplant rows do not keep short note fragments', (
 });
 
 test('日本の冬夜蛾 ecology notes exactly match the species-by-species PDF audit', () => {
-  const auditRows = parseCsv('data/source_audits/japan-winter-noctuid-ecology.csv');
+  const july = parseCsv('data/source_audits/japan-winter-noctuid-ecology.csv');
+  const auditRows = winterNoteRecheck(ROOT, 'ecology', july);
+  assert.equal(july.filter((row, i) => row !== auditRows[i]).length, 14);
+  assert.match(july.find((row) => row.record_id === 'note-1004915').approved_content, /名古屋近郊/);
+  assert.match(auditRows.find((row) => row.record_id === 'note-1004915').approved_content, /都市近郊/);
   const includedAuditRows = auditRows.filter((row) => row.decision === 'include');
   const insectNames = new Map(
     parseCsv('normalized_data/insects.csv').map((row) => [row.insect_id, row.japanese_name]),

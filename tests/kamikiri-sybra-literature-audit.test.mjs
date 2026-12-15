@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { kamikiriNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -19,6 +20,8 @@ const readCsv = (filePath) => {
 const insects = readCsv('normalized_data/insects.csv');
 const hostplants = readCsv('normalized_data/hostplants.csv');
 const notes = readCsv('normalized_data/general_notes.csv');
+const december = kamikiriNoteHistory(notes);
+assert.ok(december);
 const audit = readCsv('data/source_audits/japanese-longhorn-beetles-2007.csv');
 const comprehensiveAudit = JSON.parse(fs.readFileSync(
   'data/source_audits/japanese-longhorn-beetles-2007-comprehensive-integrity-2026-07-12.json',
@@ -89,12 +92,14 @@ const expected = new Map([
   ['species-22630', {
     emergence: '4〜10月',
     page: '540',
+    ecologyPage: '539', // shared Sybra ordinata account, not the subspecies' flight period
     hosts: ['アコウ', 'ガジュマル', 'イヌビワ', 'ヤマグワ'],
     alias: 'オキノエラブアヤモンチビカミキリ',
   }],
   ['species-22628', {
     emergence: '3〜12月',
     page: '540',
+    ecologyPage: '539', // shared Sybra ordinata account, not the subspecies' flight period
     hosts: ['アコウ', 'ガジュマル', 'イヌビワ', 'ヤマグワ', 'アカメガシワ', 'ウラジロエノキ'],
     alias: 'オキナワアヤモンチビカミキリ',
   }],
@@ -134,7 +139,7 @@ test('アヤモンチビカミキリ各亜種の出現期と生態を原典ペ�
     assert.equal(emergence[0].content, row.emergence);
     assert.equal(emergence[0].page, row.page);
     assert.equal(emergence[0].year, '2007');
-    assert.equal(ecology[0].page, row.page);
+    assert.equal(ecology[0].page, row.ecologyPage ?? row.page);
     assert.match(ecology[0].content, /クワ科植物の枯枝/);
   }
 });
@@ -518,7 +523,8 @@ test('監査台帳の全採用行が正規化CSVへ過不足なく反映され�
       `${row.audit_id} host rows`,
     );
 
-    const sourceNotes = accountNotesFor(row.insect_id);
+    // Compare July's accepted values only after authenticating the 1,066 current notes.
+    const sourceNotes = accountNotesFor(row.insect_id).map(note => december.prior.get(note.record_id));
     const emergenceNotes = sourceNotes.filter((note) => note.note_type === '出現時期');
     const ecologyNotes = sourceNotes.filter((note) => note.note_type === '生態情報');
     const expectedEmergence = row.emergence

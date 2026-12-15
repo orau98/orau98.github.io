@@ -251,6 +251,7 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-303-eda-2022a',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj303.pdf#page=1',
     type: 'article',
     title: '利尻島で採集された日本未記録のMetaxmeste phrygialis (Hübner) リシリノクルマメイガ（新称）について',
     authors: ['枝恵太郎'],
@@ -753,10 +754,10 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-114-togashi-1982',
-    references: ["富樫一次 (1983) 蛾類通信120:315-316"],
+    references: ["富樫一次 (1983) 蛾類通信120:315-316", "石川県産蛾類の食草 1"],
     url: 'https://publ.moth.jp/tsushin/101-150/jhj120.pdf#page=3',
     type: 'article',
-    title: '石川県産蛾類の食草 1',
+    title: '石川県産ガ類の食草 1',
     authors: ['富樫一次'],
     year: '1983',
     journal: '蛾類通信',
@@ -1105,9 +1106,10 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-139-nishio-1986',
-    references: ["西尾規孝 (1986)"],
+    references: ["西尾規孝 (1986)", "西尾規孝 (1986) 蛾類通信139号", "オレクギリンガの営巣"],
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj139.pdf#page=8',
     type: 'article',
-    title: 'オレクギリンガの営巣',
+    title: 'オレクギリンガの営繭',
     authors: ['西尾規孝'],
     year: '1986',
     journal: '蛾類通信',
@@ -1297,7 +1299,8 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-158-watanabe-1990',
-    references: ["渡辺一雄 (1990)"],
+    references: ["渡辺一雄 (1990)", "渡辺一雄 (1990) 蛾類通信158号"],
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj158.pdf#page=11',
     type: 'article',
     title: 'ヒメカンアオイについていたワイギンモンウワバとビロードハマキの幼虫',
     authors: ['渡辺一雄'],

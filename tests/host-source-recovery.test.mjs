@@ -152,7 +152,16 @@ test('ワタムシの寄主を標本の同定・部位に基づいて表示す�
   assert.ok(!parsed.data.some((row) => row.insect_id === 'species-23149' && row.plant_family === 'ニレ科'));
   const notes = read('../normalized_data/general_notes.csv');
   assert.equal(read('../public/general_notes.csv'), notes);
-  assert.match(notes, /note-aphid-guide-a231-species-21047-ecology[^\r\n]+同図鑑では夏寄主を不明としている/);
+  // 日本原色アブラムシ図鑑 p. 457: leaf-margin gall and undersurface
+  // parasitism are distinct. Unknown summer host refers to this source only.
+  const note = Papa.parse(notes, { header: true, skipEmptyLines: true }).data
+    .find((row) => row.record_id === 'note-aphid-guide-a231-species-21047-ecology');
+  assert.equal(note?.insect_id, 'species-21047');
+  assert.equal(note.reference, '日本原色アブラムシ図鑑');
+  assert.equal(note.page, '457');
+  assert.match(note.content, /葉縁を巻いた偽虫癭をつくる。葉裏に寄生/);
+  assert.match(note.content, /その後の世代の有翅形は夏寄主へ移住する/);
+  assert.match(note.content, /秋にニレに戻って両性世代となる。図鑑では夏寄主を不明としている。$/);
 });
 
 test('西原の食樹記録をハネナガとヒロバに分けて保持する', () => {

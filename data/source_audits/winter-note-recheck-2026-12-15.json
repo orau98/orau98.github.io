@@ -1,0 +1,526 @@
+{
+  "reviewed_on": "2026-12-15",
+  "method": "Rechecked species headings and field text in the same original PDF editions as the July ledgers. Only changed rows are listed below. Private PDF images are not included.",
+  "sources": {
+    "日本の冬夜蛾": [
+      "日本のキリガ.pdf",
+      "8d6fdad849c967ec2ea5659fd1b455ea088e13d7bde74d936bbbea97586d703d"
+    ],
+    "日本の冬尺蛾": [
+      "日本のフユシャク.pdf",
+      "7f11b77cd05835aa39d4e45dd5130ad58824e40ac0ba782a48d4ac920504d992"
+    ]
+  },
+  "ecology": [
+    {
+      "record_id": "note-1004766",
+      "before_sha256": "6c74b951ac26c748ee53d0ba986ae0be03b5b46bd2b9f52f08866b7865e3fbae",
+      "content": "灯火、糖蜜トラップの両方に飛来する。普通種である。",
+      "page": "59",
+      "pdf_page": "3",
+      "source_pages": "58-59",
+      "locator": "#12 ナカオビキリガ p.58右下からp.59左上／採り方・生態",
+      "evidence": "見出しはp.58。両採集法・普通種・発生時期はp.59で、12月の記録は徳之島と沖縄。奄美全体に広げない。",
+      "after_sha256": "8e71d6f8a5d08aac74f6e31036da9a296dc4eebad770b93fabba22f8fb96c0ae"
+    },
+    {
+      "record_id": "note-1004776",
+      "before_sha256": "38da900fa52fd4b1dd5b6fd08c0760f8066f1eeb96e6eec9b214e5c7cdc7ce83",
+      "content": "荒れ地や湿地での灯火で得られているが、本州ではたいへん得にくい。浅間山では植生の貧弱な岩礫帯に生息し、ガスの巻くような夜に飛来する。飛来時間は深夜から明け方と思われる。北海道では比較的普通に得られる。",
+      "page": "63",
+      "pdf_page": "5",
+      "source_pages": "62-63",
+      "locator": "#18 シロスジキリガ p.62右下からp.63左上／採り方・生態",
+      "evidence": "見出しはp.62。8月下旬〜9月および荒れ地・湿地の灯火、浅間山と北海道、深夜から明け方との推定はp.63。",
+      "after_sha256": "9c3462016623ae994cc8c2d613e77c6a4312507792ef9fe44df83b93f4eab601"
+    },
+    {
+      "record_id": "note-1004800",
+      "before_sha256": "7c664b7153ae7806dc72529d8b7ce2d573b2519ee8f248881adf60988b3a5321",
+      "content": "糖蜜トラップが有効である。河川敷や公園、神社など人家周辺で多く得られ、山地では少ない。灯火にも飛来するが少ない。秋にまとまって得られることはほとんどない。",
+      "page": "68",
+      "pdf_page": "8",
+      "source_pages": "68",
+      "locator": "#32 ミツボシキリガ 右中／採り方・生態",
+      "evidence": "11月下旬〜翌年3月。人家周辺に多く山地と灯火では少ない。秋の分散羽化は著者の推測で、集中的に得にくいとの所見のみを残す。",
+      "after_sha256": "88020c9bc222cb81f086c747d23ce96d021d2d9090d3e0b70850e9dcdbf0155b"
+    },
+    {
+      "record_id": "note-1004828",
+      "before_sha256": "c75685b97676092840e32162ce701d6cfa653e517a9579a7d8bb391095e94a07",
+      "content": "糖蜜トラップに飛来し、灯火にはまったく飛来しない。他の越冬キリガに比べて早く姿を消す。",
+      "page": "75",
+      "pdf_page": "11",
+      "source_pages": "74-75",
+      "locator": "#48 フサヒゲオビキリガ p.74右下からp.75左上／採り方・生態",
+      "evidence": "見出しはp.74。11月頃出現〜翌年3月頃と糖蜜・灯火の差、春に早く姿を消すのはp.75。原文は出現で羽化とは書いていない。",
+      "after_sha256": "cca9d5e578a7deabb8337fc6085edf30fcace630dfa221aaece47a96d9870bff"
+    },
+    {
+      "record_id": "note-1004836",
+      "before_sha256": "d503273a9f5ec651d606f5e5737b5052a0999c57b746107f1068803f9520906f",
+      "content": "灯火、糖蜜トラップの両方に飛来する。山地帯では本種ばかりになることが多い。",
+      "page": "77",
+      "pdf_page": "12",
+      "source_pages": "76-77",
+      "locator": "#53 テンスジキリガ p.76右下からp.77左上／採り方・生態",
+      "evidence": "見出しはp.76。10〜11月羽化、寒冷地の5月頃までと灯火・糖蜜、山地帯で多いとの記載はp.77。",
+      "after_sha256": "2aef48c43b1cf3ff14c51f9f8e90857b7e3edb8565718c16756469d969282f88"
+    },
+    {
+      "record_id": "note-1004838",
+      "before_sha256": "0ac326bc422ee5966c73caf20bbfc55334d042f1ac40306f88456385154f7ea0",
+      "content": "里山での糖蜜トラップが有効で、暖地では晩秋から冬に、寒冷地では主に春先に他のConistraと共に飛来する。灯火にはほとんど飛来しない。テンスジキリガやミヤマオビキリガに比べて平地や丘陵地に多い。",
+      "page": "77-78",
+      "pdf_page": "12-13",
+      "source_pages": "77-78",
+      "locator": "#54 カシワオビキリガ p.77右欄からp.78左上／採り方・生態",
+      "evidence": "10〜11月羽化〜翌年4月頃。里山の糖蜜での季節差、灯火と平地・丘陵の比較は明記。混生するのは属の他種でテンスジキリガとの個別の混生は明記なし。",
+      "after_sha256": "ba0e733e7afc8e61751b0bee468d1c8582cb49fbe0479a384b7c444372823b20"
+    },
+    {
+      "record_id": "note-1004857",
+      "before_sha256": "917710cad5f7e993314a298e7692534777e540ed9dba29ae1863405c3515f339",
+      "content": "灯火にも糖蜜トラップにも飛来する。西日本の照葉樹林帯では、ヘーネアオハガタヨトウが生息していても本種が得られない場所もあるようだ。",
+      "page": "83-84",
+      "pdf_page": "15-16",
+      "source_pages": "83-84",
+      "locator": "#65 ヒマラヤハガタヨトウ p.83右欄からp.84左上／採り方・生態",
+      "evidence": "11〜12月。灯火・糖蜜。ヘーネアオハガタヨトウがいても本種の得られない場所があるとの記述は推測。",
+      "after_sha256": "cbd37ed9eb9a1126bc19cbf048e29d5eb076f897b005513626d5db45f958dc32"
+    },
+    {
+      "record_id": "note-1004868",
+      "before_sha256": "eafea881167a2402478dac9880023fe9e7b8decc3b3bc09875b9d16b0c89f3d1",
+      "content": "灯火で得られている。同書刊行時点で、記録のほとんどは40年以上前のもので、最も新しい記録は岩手県盛岡市で1992年と1996年にそれぞれ1個体が得られたというものである。",
+      "page": "86-87",
+      "pdf_page": "17",
+      "source_pages": "86-87",
+      "locator": "#72 オガサワラヒゲヨトウ p.86右下からp.87左上／採り方・生態",
+      "evidence": "11月羽化、越冬個体は3月にも採集。灯火と盛岡の1992、1996年の各1個体。「最新」の範囲は同書刊行時まで。",
+      "after_sha256": "fc93f008afca35ba589535d271b7d7fbc2127e8efa4c8b3a51337d5488ab3ef1"
+    },
+    {
+      "record_id": "note-1004897",
+      "before_sha256": "dff7d6acb9e1611f828accc4c03d679e0637b91b2416a8559ad3ffb1426ac2bd",
+      "content": "灯火にも糖蜜トラップにも飛来する。照葉樹林の優占種で、個体数が多い。",
+      "page": "96",
+      "pdf_page": "22",
+      "source_pages": "96",
+      "locator": "#88 クロテンキリガ 両欄／採り方・生態",
+      "evidence": "照葉樹林の優占種で灯火・糖蜜に来るとの記載も、2月下旬〜4月もp.96。p.97は次種と比較図。",
+      "after_sha256": "d089cd7768d8c3c980adb45753c2366861cf9c67af130f21c0bba4785722fdda"
+    },
+    {
+      "record_id": "note-1004899",
+      "before_sha256": "8f8c21493c5403705a09712c1195493a6c9e9c7bd7feaf4b0ff4249d8eab688e",
+      "content": "灯火に飛来する普通種である。",
+      "page": "96",
+      "pdf_page": "22",
+      "source_pages": "96-97",
+      "locator": "#89 クロミミキリガ p.96右中からp.97上段／採り方・生態",
+      "evidence": "4〜5月はp.97だが、灯火で普通の記述はp.96右欄の採り方の先頭。",
+      "after_sha256": "94ebfbeb6a58ef6f010f2460e0e7b7dfe00b5b0db30490bc3e80d617245e45b8"
+    },
+    {
+      "record_id": "note-1004903",
+      "before_sha256": "63ec980c05635e8620bededb7b20396e7fc2ec96b2764565ed2fbb1b29b47846",
+      "content": "灯火や糖蜜トラップで得られる。河川敷では発生初期の糖蜜トラップがやや有効である。幼虫は5～6月頃、農地周辺や河川敷で多数見つかり、ヨモギの成長点をつづって巣を作る。蛹は乾燥に強い。♂成虫はヨトウガ用の発生予察フェロモン剤に誘引される。",
+      "page": "98",
+      "pdf_page": "23",
+      "source_pages": "98-99",
+      "locator": "#91 ヨモギキリガ p.98右欄からp.99左上／採り方・生態",
+      "evidence": "暦はp.99の暖地の平地、信州、5月上旬であり、本州ではない。p.98の河川敷の糖蜜の有効性は「やや」で、幼虫期、ヨモギの巣、蛹、雄の誘引を照合。",
+      "after_sha256": "1b0395ec46bc189e7340bca59d72a2c1f1a34fd7a3292becdd022ce0f04c1272"
+    },
+    {
+      "record_id": "note-1004907",
+      "before_sha256": "220e15dbcaf32cba63166eecfae1c85338c9e4523e1fc44f7ddca297ccfc48bb",
+      "content": "灯火に飛来する。照葉樹林の混じる里山から山地帯のブナ林まで、幅広い標高帯で得られる。個体数は多くない。",
+      "page": "100",
+      "pdf_page": "24",
+      "source_pages": "100",
+      "locator": "#94 ナマリキリガ 右上／採り方・生態",
+      "evidence": "照葉樹林の混じる里山から山地のブナ林で灯火に少ない。「4月から」で4月だけではなく、山地の5月は採集例。",
+      "after_sha256": "ff9255236683e710b1f146b533282e466b59d9231edcf354d06c16a962d38595"
+    },
+    {
+      "record_id": "note-1004915",
+      "before_sha256": "de89e37ae4429efa62c987272dfad00cd428560be3101e81ab23a35a7a8d9b35",
+      "content": "灯火で得られる。都市近郊の雑木林、カシワ林、ブナ林などさまざまな環境で得られているが、産地は局所的である。",
+      "page": "102",
+      "pdf_page": "25",
+      "source_pages": "102",
+      "locator": "#100 アトジロキリガ 右中／採り方・生態",
+      "evidence": "4〜5月。採り方欄の薄い字を拡大し「都市近郊の雑木林、カシワ林、ブナ林」と確認。名古屋近郊とはない。愛知県の別記録と混ぜない。",
+      "after_sha256": "804e09806d4355dad7ae0b471cc3973b24ddf705cc0d5e950da658e621c07ba1"
+    },
+    {
+      "record_id": "note-1004919",
+      "before_sha256": "f5b44fce7d435ed868763eb45475c3d7b8701fe9e83e4120e988b46884343c8a",
+      "content": "灯火採集で得られる。国内の産地は北海道東部・北部の湿地に限られ、発生時期も短い。",
+      "page": "103",
+      "pdf_page": "25",
+      "source_pages": "103",
+      "locator": "#103 ネムロウスモンヤガ 右欄／採り方・生態",
+      "evidence": "4〜5月。灯火。分布欄は北海道東部・北部の湿地、国外にも分布。国内での局限と発生期間の短さに限定。",
+      "after_sha256": "ebdf630a80db602713107f203b40f3603282b4116c1b27e0755b9783681d9b49"
+    }
+  ],
+  "emergence": [
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-007",
+      "before_sha256": "f84f79bc9302863f769d2744ee6e91e7e9b576864470c7c2b9cc29aded37beb5",
+      "content": "5月上旬頃から出現し、標高の高い場所では7月上旬頃まで見られる。",
+      "page": "57",
+      "pdf_page": "2",
+      "source_pages": "56-57",
+      "locator": "#7 ミヤマゴマキリガ p.56右下からp.57左上／発生時期",
+      "evidence": "5月上旬頃〜7月上旬頃。後端は高標高地での記録。",
+      "after_sha256": "dca75cdf789a5c3406bf4daed3aee12e31e2d880f3a54a1235ae687eaa9ac0e8"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-012",
+      "before_sha256": "aa4f9bfb15dbe62803ddeb49b732d3aafe56a8c45ed0dbd42852a647de694cc6",
+      "content": "10〜11月（徳之島・沖縄では12月）",
+      "page": "59",
+      "pdf_page": "3",
+      "source_pages": "58-59",
+      "locator": "#12 ナカオビキリガ p.58右下からp.59左上／発生時期",
+      "evidence": "見出しはp.58。両採集法・普通種・発生時期はp.59で、12月の記録は徳之島と沖縄。奄美全体に広げない。",
+      "after_sha256": "f52a675dbac99525b933f9ec7530a95940794cbbe33a84c648a853728164089f"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-018",
+      "before_sha256": "bd634a2a01b958a64be33e2c838f6619ea4bd99e6006cc7089413c9b0cfe316f",
+      "content": "8月下旬〜9月",
+      "page": "63",
+      "pdf_page": "5",
+      "source_pages": "62-63",
+      "locator": "#18 シロスジキリガ p.62右下からp.63左上／発生時期",
+      "evidence": "見出しはp.62。8月下旬〜9月および荒れ地・湿地の灯火、浅間山と北海道、深夜から明け方との推定はp.63。",
+      "after_sha256": "8dfb11cff0286b6ae54ac66794ad5dbd6d4a9766bbfdcadb7a3823d635f8b692"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-019",
+      "before_sha256": "d9fd3e86266d0fd324d3c0eaf773c2439bce31706358e0af57741128ac8fde91",
+      "content": "10月頃羽化〜翌年5月",
+      "page": "63",
+      "pdf_page": "5",
+      "source_pages": "63",
+      "locator": "#19 シロクビキリガ 左中から右上／発生時期",
+      "evidence": "10月頃羽化〜翌年5月はp.63。p.64冒頭は既に第21種。",
+      "after_sha256": "bccaf495518ecfc450fa078149ee66c397987cb8485f1a805d29d5003615f3a1"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-048",
+      "before_sha256": "c73eb7b8f27f6b828f4a32d8ee7a5c853b7754dff9a6aacda8425c83be0765ac",
+      "content": "11月頃出現〜翌年3月頃",
+      "page": "75",
+      "pdf_page": "11",
+      "source_pages": "74-75",
+      "locator": "#48 フサヒゲオビキリガ p.74右下からp.75左上／発生時期",
+      "evidence": "見出しはp.74。11月頃出現〜翌年3月頃と糖蜜・灯火の差、春に早く姿を消すのはp.75。原文は出現で羽化とは書いていない。",
+      "after_sha256": "c5a451126609d5fec3289f1eaa68898899ba843962dc030fca4eb08f5fc3e586"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-053",
+      "before_sha256": "c7a85d336db318e3ce314ea0040ed977b7b150d1ce7760b15717de6739d09cfb",
+      "content": "10〜11月羽化〜寒冷地では翌年5月",
+      "page": "77",
+      "pdf_page": "12",
+      "source_pages": "76-77",
+      "locator": "#53 テンスジキリガ p.76右下からp.77左上／発生時期",
+      "evidence": "見出しはp.76。10〜11月羽化、寒冷地の5月頃までと灯火・糖蜜、山地帯で多いとの記載はp.77。",
+      "after_sha256": "dc3d5cd3d5dab406ba916020c24b1c6f444ac3d7dd597ca9803717a4b44d2be4"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-064",
+      "before_sha256": "92cbdebaf4d838e0b3befd2d8270cc8e3682012c9b7d7da363a36e969069aa97",
+      "content": "11月に発生。宮崎県で翌年1月中旬に記録があり、生き残った個体とみられる。",
+      "page": "83",
+      "pdf_page": "15",
+      "source_pages": "82-83",
+      "locator": "#64 ヤマトハガタヨトウ p.82右下からp.83左欄／発生時期",
+      "evidence": "11月発生。1月中旬は宮崎の記録から生残を推測したもの。佐賀の自宅灯火の多数例と他産地の少数例を区別。",
+      "after_sha256": "e9e388e010012b1ff14739267de87bc704a71cc45178cf05d422a6792ded9414"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-079",
+      "before_sha256": "766f8932360d5edb2da386c9ba2c7b48f3fc35e40cf3de142797f932e8e62ca9",
+      "content": "標高500m以下では3月下旬から発生し、標高1,800mほどの高地では5月中旬にも得られている。",
+      "page": "90,92",
+      "pdf_page": "19-20",
+      "source_pages": "90,92",
+      "locator": "#79 アズサキリガ p.90左下からp.92左欄／発生時期",
+      "evidence": "灯火と糖蜜、捕虫用ケミカルライト、19〜22時頃とその後、幕周辺。標高500 m以下の3月下旬から、約1,800 mの5月中旬は記録例で終期とは断定しない。",
+      "after_sha256": "9a128b961bffaedbd47046121dc505d7ed607173b5b19f44d1c081280931ba5d"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-081",
+      "before_sha256": "079f77f7fa1a4bc02c2e757af37305d222f8fc3f56d4ee4b8205bfffa74dc038",
+      "content": "平地では2月から、山地では3〜5月",
+      "page": "93",
+      "pdf_page": "20",
+      "source_pages": "93",
+      "locator": "#81 ホソバキリガ 左欄／発生時期",
+      "evidence": "平地は2月だけでなく2月から。山地3〜5月。灯火と糖蜜で普通に多い。",
+      "after_sha256": "3543d361493582d2eccb7d4e63729b58d0f6ef0b185c644e956ef8cfdd6d2a62"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-088",
+      "before_sha256": "67c252f391982fa1d7456fd3d614d649a1386c415f674462087bfd94c2d2aa03",
+      "content": "2月下旬〜4月",
+      "page": "96",
+      "pdf_page": "22",
+      "source_pages": "96",
+      "locator": "#88 クロテンキリガ 両欄／発生時期",
+      "evidence": "照葉樹林の優占種で灯火・糖蜜に来るとの記載も、2月下旬〜4月もp.96。p.97は次種と比較図。",
+      "after_sha256": "2040b0992132c2f62b937c62c214e56c7b627905b97c426f8dbaf6ede826a788"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-091",
+      "before_sha256": "5aede5fbb145b74e550aeafb8ccf3eec05cebf2686032f27ba1750ac72bf22b6",
+      "content": "暖地の平地では2月下旬から、信州でも3月中旬頃から羽化し、5月上旬まで見られる。",
+      "page": "99",
+      "pdf_page": "23",
+      "source_pages": "98-99",
+      "locator": "#91 ヨモギキリガ p.98右欄からp.99左上／発生時期",
+      "evidence": "暦はp.99の暖地の平地、信州、5月上旬であり、本州ではない。p.98の河川敷の糖蜜の有効性は「やや」で、幼虫期、ヨモギの巣、蛹、雄の誘引を照合。",
+      "after_sha256": "d5e25cc82d29a4f8c4ca9444d3512222c9d78f66b5fe7c24d692766c5df49c01"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-092",
+      "before_sha256": "fa121ff9790d3b0f8124088bcd1c2f249acf43362ce46ae75e6afca2fed698be",
+      "content": "3〜5月",
+      "page": "100",
+      "pdf_page": "23-24",
+      "source_pages": "99-100",
+      "locator": "#92 シロヘリキリガ p.99右欄からp.100左上／発生時期",
+      "evidence": "見出しはp.99。3〜5月の発生時期はp.100左上。",
+      "after_sha256": "395f9aa16a31f4ab146838e376c1cc1d402e8221c2f7892e8dc8e5539c73da79"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-094",
+      "before_sha256": "66590653e8ba723fbd6086ec1e742dabfc74bfd4d4ca3618aa1d34aea2597391",
+      "content": "平地でも4月から発生し、山地では5月に得られている。",
+      "page": "100",
+      "pdf_page": "24",
+      "source_pages": "100",
+      "locator": "#94 ナマリキリガ 右上／発生時期",
+      "evidence": "照葉樹林の混じる里山から山地のブナ林で灯火に少ない。「4月から」で4月だけではなく、山地の5月は採集例。",
+      "after_sha256": "e60e4a7c0cbe6e35aa6cdb4e26e7d7a5c230f8e1f839d19610a40b3f0eac9cf8"
+    },
+    {
+      "record_id": "note-KIRIGA-EMERGENCE-098",
+      "before_sha256": "67cf90efda37cd7995ef9f4844309e1e760e1861ca506bcc6bcfadd1d2efe267",
+      "content": "4〜5月",
+      "page": "102",
+      "pdf_page": "24-25",
+      "source_pages": "101-102",
+      "locator": "#98 ウスベニキリガ p.101右下からp.102左上／発生時期",
+      "evidence": "見出しはp.101。4〜5月の発生時期はp.102。",
+      "after_sha256": "19f4503db4bc1aa946c936348007bb0929a954280194e46cca35fe81a4d9f69e"
+    }
+  ],
+  "geometrid": [
+    {
+      "record_id": "note-1004716",
+      "before_sha256": "bb61c6f41fbba8232b0c38eaeef185b81f00dd31a1ee40e115ce7157d7f4fc29",
+      "content": "比較的広食性だがサクラ類によく見られる。配偶行動は日没後比較的早い時間に起き交尾に至る。飼育下では、ケージに入れた小枝の樹皮上や割れ目に産卵した。",
+      "page": "54",
+      "pdf_page": "1",
+      "source_pages": "54",
+      "locator": "#1 ヒロバフユエダシャク 左欄／生態・行動等の記載",
+      "evidence": "関東の2月上旬〜3月上旬、下旬ピークは2月。産卵記録は採集飼育時にケージ内の小枝を用いた観察。",
+      "after_sha256": "4795edfa5bd1125b4094b228b329951d649fc94ae498b7bec9596add9c226771"
+    },
+    {
+      "record_id": "note-1004717",
+      "before_sha256": "7e2277fb3ae8b5c1fa4521ca0b72bde1bd94528eb7ab77e1334da8d2a80e2830",
+      "content": "比較的広食性。飼育時、孵化幼虫はシダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+      "page": "54",
+      "pdf_page": "1",
+      "source_pages": "54",
+      "locator": "#2 フタマタフユエダシャク 右欄／生態・行動等の記載",
+      "evidence": "低所で3月下旬、北海道・関東周辺の山地で4月中旬〜5月上旬。2種への食いつきは孵化幼虫の飼育成績。",
+      "after_sha256": "2b91982024bd54ce7ec75019929a9fa03a2df3314a2fe143f80149b8b9ad30e5"
+    },
+    {
+      "record_id": "note-000569",
+      "before_sha256": "c5a3b1b46da3d94826f2836ecf856a444a428266cce05a976e237876f2cdbe04",
+      "content": "北海道では10月下旬から。関東地方の山地では11月上旬から下旬。ピークは年によって異なるが、11月10日前後のことが多い。",
+      "page": "55",
+      "pdf_page": "1",
+      "source_pages": "55",
+      "locator": "#3 ウスオビフユエダシャク 左欄／出現時期",
+      "evidence": "北海道と関東山地を区分。11月10日前後は年の気象によって変動。野外未知・2種摂食と2種不摂食は飼育例。",
+      "after_sha256": "65ebb065543e796d714eadf120e808ecd8b4581f4a0e4d82203a3ced0934ab5f"
+    },
+    {
+      "record_id": "note-1004722",
+      "before_sha256": "7d60b5c229813b299d7ea08b5153e945fccb4f80631062da3f9aee80e6cf1513",
+      "content": "昼飛性。午前中から日没まで飛翔し、多少曇っていても活動する。配偶行動は昼間や夕方に見られ、日没後には雌のコーリングが観察された。産卵は樹皮下や割れ目に産みつける。",
+      "page": "57",
+      "pdf_page": "2",
+      "source_pages": "56-57",
+      "locator": "#7 クロスジフユエダシャク p.56右欄からp.57左欄／生態・行動等の記載",
+      "evidence": "新旧発生期間はp.57。夕方の配偶行動のほか、日没後に観察したのは雌のコーリングで、夜間の交尾は推測。",
+      "after_sha256": "2a5b88d17a685c8ec474cf70d6b254cdc45dc12e42ef00c5967b02b0a3896959"
+    },
+    {
+      "record_id": "note-000577",
+      "before_sha256": "21adaedb7179dc0e04ae94365e95a37bc7001f825642b49a36f99d5c6cea8569",
+      "content": "関東平地から低山帯では1月上旬~3月上旬（12月下旬から見られることもある）。山地では4月中旬~5月中旬。",
+      "page": "59",
+      "pdf_page": "3",
+      "source_pages": "59",
+      "locator": "#11 シモフリトゲエダシャク 左欄／出現時期",
+      "evidence": "地域・標高で時期が異なる。12月下旬からは例外も含む表現で、毎年とは記さない。雌のコーリング時刻を確認。",
+      "after_sha256": "4c28ac6f39eb44abb2fd143cea4a5946300a6598fdb0c9406fc5b3b899514a2b"
+    },
+    {
+      "record_id": "note-1004727",
+      "before_sha256": "f0caa2d02074da678d66579eeafbe74e275a0f3de02d7bbca7061e65ad70b8d4",
+      "content": "野外での食草は不明。孵化幼虫はソメイヨシノで飼育された。同書刊行時点で野外採集が確実な雌は1頭で、交尾ペアの採集記録はない。",
+      "page": "59",
+      "pdf_page": "3",
+      "source_pages": "59",
+      "locator": "#12 ウスシモフリトゲエダシャク 右欄／生態・行動等の記載",
+      "evidence": "関東周辺山地の4月中旬〜5月上旬。雌1頭と交尾ペア採集未記録の時点を限定し、飼育のみ記載。",
+      "after_sha256": "63027fdf34905ccee70f5dec32932c618c74706e23ba93998b18ccc3893745c0"
+    },
+    {
+      "record_id": "note-1004728",
+      "before_sha256": "eabd93cce0702bb603e252b08572ee1cac369dbdaab98fda231c16ca54a74c06",
+      "content": "多食性で、ブナ科やバラ科の植物によく見られる。雌は23時頃からコーリングし、条件がよいと午前2時まで配偶行動が見られる。飼育下では容器内や、与えた枝の樹皮上・割れ目に産卵した。",
+      "page": "60",
+      "pdf_page": "3-4",
+      "source_pages": "59-60",
+      "locator": "#13 シロトゲエダシャク p.59右下からp.60左欄／生態・行動等の記載",
+      "evidence": "平地と山地の日付を区別。23時頃はコーリング開始、2時までの記述は条件のよいとき。産卵場所は飼育下での枝。",
+      "after_sha256": "45b8aa8b2eaab8c23930acfcdf8bc4c22649a5769a8b71630f0169daab1a2b22"
+    },
+    {
+      "record_id": "note-1004730",
+      "before_sha256": "1109c7cdd7be633f99b045fc295cdfa9ac9c0f4033d56d02a9d51a99de3133f9",
+      "content": "ニシキギ科に固有。マユミ、マサキ、ツルマサキでも終齢幼虫まで成長し、蛹化した。晴天で気温が上がると雌が樹幹を登ってコーリングし、雄がフェロモンを感知して交尾する。800〜1,200卵が産み付けられた例がある。",
+      "page": "61",
+      "pdf_page": "4",
+      "source_pages": "61",
+      "locator": "#15 カバシタムクゲエダシャク 左欄／生態・行動等の記載",
+      "evidence": "3月と旧4月を区別。雌が登るのは樹幹。800〜1,200卵は採集時に産卵中だった雌の事例で、1個体当たりの確定値と書かれていない。",
+      "after_sha256": "2f6c210728d27677f1adc1394044f328de410b0b364273b0430ddb30298def9f"
+    },
+    {
+      "record_id": "note-000582",
+      "before_sha256": "bae375007c520e312996cc5ac136c3b228321e397eab760b72a88041aa31bea2",
+      "content": "関東周辺の平地・丘陵部では12月下旬~2月中旬。山地や高緯度地域では10月下旬~11月下旬。",
+      "page": "61",
+      "pdf_page": "4-5",
+      "source_pages": "61-62",
+      "locator": "#16 シロオビフユシャク p.61右欄からp.62左欄／出現時期",
+      "evidence": "平地・丘陵と山地・高緯度の出現時期はp.61。多食性もp.61、尾毛とコーリングはp.61-62で、亜科傾向を本種固有としない。",
+      "after_sha256": "3496f60d442ca633f82c5f2c2ac78fde96336ca71e72e5cf2c8745bc905995a3"
+    },
+    {
+      "record_id": "note-1004731",
+      "before_sha256": "0f5d4938a6d18e49720303a768b72a71f78c3bbd214b9b09116095311c7dfe72",
+      "content": "非常に多食性で多くの植物につくが、ブナ科やバラ科の植物によく見られる。産卵は食樹などの幹や枝などに数十の卵塊を産みつけ、尾毛で覆う。フユシャク亜科は半球状のフェロモン腺を出してコーリングを行う。",
+      "page": "61-62",
+      "pdf_page": "4-5",
+      "source_pages": "61-62",
+      "locator": "#16 シロオビフユシャク p.61右欄からp.62左欄／生態・行動等の記載",
+      "evidence": "平地・丘陵と山地・高緯度の出現時期はp.61。多食性もp.61、尾毛とコーリングはp.61-62で、亜科傾向を本種固有としない。",
+      "after_sha256": "119efc029783be2e39652877c33d5c9f977bad5ffd03aae722651b9f7c072ed3"
+    },
+    {
+      "record_id": "note-1004733",
+      "before_sha256": "b9d43d2741774763168f93ede405cd47a1bd2c665b3388cda2f2f768a20913dc",
+      "content": "同書刊行時点で採集された交尾ペアは1組のみで、習性は不明。九州（熊本県・大分県）の固有種。",
+      "page": "62",
+      "pdf_page": "5",
+      "source_pages": "62-63",
+      "locator": "#18 サクフウフユシャク p.62右欄からp.63左端／生態・行動等の記載",
+      "evidence": "12月上旬〜下旬。p.62の1ペアは交尾ペアに限る。p.63には複数の個体記録あり、習性の未詳と時点を限定。",
+      "after_sha256": "e1d1aa35f6ae602ff4f595cb2afa912532a0ebbc260392834e6b5c0d38af6e51"
+    },
+    {
+      "record_id": "note-1004734",
+      "before_sha256": "91fbf5d0d0f5cd078a710d99100476a314f3de68c73e33c42f7926e83c837dd6",
+      "content": "食性はコナラ属（Quercus）に固有で、クヌギをより好む。成虫もクヌギ林に依存している。飼育下では交尾後約3時間で約130卵を帯状に産みつけ、卵塊は尾端の毛で覆われた。",
+      "page": "63",
+      "pdf_page": "5",
+      "source_pages": "63",
+      "locator": "#19 クロバネフユシャク 左欄／生態・行動等の記載",
+      "evidence": "当初と近年の出現期。クヌギ林依存。約3時間で約130卵は飼育時の観察で、野外での通常値にしない。",
+      "after_sha256": "7b02eb12d570a6a472e25418acc1ed0505c9b4362cd29eb98fd5cbbef880e4e3"
+    },
+    {
+      "record_id": "note-1004736",
+      "before_sha256": "b0b53e195e67a1b42128f7f63947d095240f332eccf80d107bd13a094718b3b1",
+      "content": "比較的広食性だが、ブナ科のコナラ属（Quercus）によくつく。採卵飼育でもコナラ、クヌギを好んで食べる。幼虫の体色には緑色型と褐色型がある。本属の多くの種は日没直後の薄明期に配偶行動を行い、交尾に至る。産卵は50〜80卵くらいの比較的大きい卵塊を1〜数カ所に産みつける。",
+      "page": "63-64",
+      "pdf_page": "5-6",
+      "source_pages": "63-64",
+      "locator": "#21 クロテンフユシャク p.63右欄からp.64左欄／生態・行動等の記載",
+      "evidence": "山地の秋と春。幼虫の食性・体色はp.63、p.64の薄明期の行動は本属の一般論。交尾ペアと卵数を区別。",
+      "after_sha256": "f6604022a562a61e44670070fb0e7a6a774354146acea2911575ee2c746c031e"
+    },
+    {
+      "record_id": "note-1004740",
+      "before_sha256": "5cc5f8c362f9cd521b2b106be4a0914cc991aa58c7f01f5f62b6b342a1a75456",
+      "content": "伊豆諸島（伊豆大島、神津島、三宅島、八丈島）固有種。野外食草は未知。孵化幼虫はソメイヨシノで飼育されている。配偶行動はウスバフユシャクと同じで日没とともに生じる。♀のコーリングは樹幹以外の周辺の灌木の枝や葉上で行われる。",
+      "page": "65",
+      "pdf_page": "6",
+      "source_pages": "65",
+      "locator": "#23 アカウスバフユシャク 左欄／生態・行動等の記載",
+      "evidence": "伊豆諸島の固有種。12月下旬〜1月中旬。コーリング場所は流木でなく灌木の枝や葉上。",
+      "after_sha256": "d3e14de4b41bcfee6ce5f9acd4d6bc558ebab628fa9aebaaea61a47933068a05"
+    },
+    {
+      "record_id": "note-1004743",
+      "before_sha256": "11289f9370ac8205ddb40fe6d4c20d149d1c968a6d9b823cc1293f24ef22517a",
+      "content": "比較的広食性だがブナ科のコナラ属（Quercus）を好み、クヌギ・コナラによく見られる。幼虫には緑色型と褐色型がある（同一卵塊からの飼育例では緑色型と褐色型が25対9）。配偶行動はウスバフユシャクなど他の種と同様で日没とともに生じ、早い時間に交尾に至る。産卵は130卵くらいの卵を帯状に産みつける（他種と異なる産卵様式）。",
+      "page": "67",
+      "pdf_page": "7",
+      "source_pages": "67",
+      "locator": "#28 ホソウスバフユシャク 左欄／生態・行動等の記載",
+      "evidence": "地域別出現時期、コナラ属、帯状の卵。色型25対9は同一卵塊からの飼育結果で種全体の比率ではない。",
+      "after_sha256": "b3ef9836f3648b072086b80ff94347aafdb7003e0b1bb10bc207d9ad679f4a93"
+    },
+    {
+      "record_id": "note-1004745",
+      "before_sha256": "d3ea62f86847979fcc4ab686e956e7f149fccc441d6aad05386f3a8c5f448f69",
+      "content": "多食性。採卵後、シダレヤナギやクヌギで飼育された。終齢幼虫は土中に入って土繭を作り蛹化する。配偶行動はウスバフユシャクの仲間同様日没後早い時間に起こることが多い。",
+      "page": "68",
+      "pdf_page": "8",
+      "source_pages": "68",
+      "locator": "#30 ナミスジフユナミシャク 両欄／生態・行動等の記載",
+      "evidence": "狭山湖・修善寺の例外を確認。多食性が同じ文中で重複、採卵飼育と土繭は維持。",
+      "after_sha256": "8c0e16ae41939cd6d388ccd47820438ccb749225bc60d86aab9613414504296a"
+    },
+    {
+      "record_id": "note-1004746",
+      "before_sha256": "c3515f11dcb0e7bd7eb560e2aa5b3cc0401235ff9b013593c82b58308fc9d1b1",
+      "content": "採卵飼育ではシダレヤナギ、コナラ、クヌギ、ノイバラで飼育されている。終齢幼虫は土中に潜り土繭を作り蛹化する。雌の翅は青緑色で、黒化型も生じる。青森県の弘前公園では黒化型の頻度が非常に高いという。",
+      "page": "68",
+      "pdf_page": "8",
+      "source_pages": "68",
+      "locator": "#31 イチモジフユナミシャク 右欄／生態・行動等の記載",
+      "evidence": "採集例4件の年月日を照合し、一般的な出現期ではなく記録例のまま。変異欄は雌の翅の青緑色、弘前公園の黒化は伝聞。",
+      "after_sha256": "10e344168e8d423a1ec20e1587e191d95342779f5cd660b4330bda29bd5cb2a1"
+    },
+    {
+      "record_id": "note-1004747",
+      "before_sha256": "77cb72b3c9c1448263c83a2b2bd6aa2cc5f5bc03e651f4910efdbd501754d744",
+      "content": "配偶行動は日没後少し時間が経ってから起こる。交尾したペアは樹幹を歩行し高い所に移動する。秋田県田沢湖で採れる個体は前翅の地色が淡色で全体に白っぽくなる変異がある。",
+      "page": "69",
+      "pdf_page": "8",
+      "source_pages": "69",
+      "locator": "#32 サザナミフユナミシャク 左欄／生態・行動等の記載",
+      "evidence": "関東平地12月と秋田10〜11月を区別。交尾ペアは樹幹を歩行し、高い所に移動と読め、広い所ではない。",
+      "after_sha256": "6a5a13e9345935d3556407e27795936ebe1e75bedb7d3bc29071662bde4a0f2e"
+    }
+  ]
+}

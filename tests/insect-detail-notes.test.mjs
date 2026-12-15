@@ -209,3 +209,31 @@ test('an ecology record with a cited page range retains its scanned-page link', 
   assert.deepEqual(ecologyNotes[0].sources, [reference]);
   assert.equal(getCompactReferenceMeta(ecologyNotes[0].sources[0]).link, 'https://dl.ndl.go.jp/pid/13776888/1/4');
 });
+
+// 『日本産タマムシ大図鑑』pp.162–163, no.186. Keep the negative
+// observation readable, but do not plot it as positive adult activity.
+test('negative survey months are not confirmation months for either detail or catalog', () => {
+  const reference = '日本産タマムシ大図鑑';
+  const period = '原名亜種は8月下旬頃から、越冬後3〜5月頃に再活動。奄美亜種は8〜10月に成虫確認';
+  const mixed = '奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。';
+  const insect = { type: 'beetle', generalNotes: [season(period, reference), ecology(mixed, reference)] };
+  const text = getInsectSeasonText(insect);
+  assert.ok(text.includes(mixed));
+  const expected = [3, 4, 5, 8, 9, 10];
+  assert.deepEqual(getInsectSeasonMonths(insect), expected);
+  assert.deepEqual(getInsectSeasonMonths({ _detail: false, emergenceTime: text }), expected);
+  assert.deepEqual(parseInsectDetailSeason([mixed]).months, [8, 9, 10]);
+});
+
+test('date-specific survey absences neither erase other evidence nor imply new months', () => {
+  const months = (...entries) => parseInsectDetailSeason(entries).months;
+  assert.deepEqual(months('2〜6月の調査では確認されなかった。'), []);
+  assert.deepEqual(months('５月～６月の調査では成虫を確認できなかった。'), []);
+  assert.deepEqual(months('2月の調査では観察されず、7月に出現する。'), [7]);
+  assert.deepEqual(months('3〜5月に出現する。', '2月〜6月の調査では確認されなかった。'), [3, 4, 5]);
+  assert.deepEqual(months('4月に確認されたが5月の調査では確認されなかった。'), [4]);
+  assert.deepEqual(months('6～7月頃、年1化の発生だが、あまり得られない。'), [6, 7]);
+  assert.deepEqual(months('5月上旬に出現するが一部地域以外では採れていない。'), [5]);
+  assert.deepEqual(months('2〜6月の調査では成虫を確認できた。'), [2, 3, 4, 5, 6]);
+  assert.deepEqual(months('7月に出現。国外では2〜6月の調査で発見された。'), [7]);
+});

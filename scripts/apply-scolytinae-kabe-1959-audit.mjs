@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
 
+import { kabeNoteHistory } from './lib/decemberNoteHistory.mjs';
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -239,6 +240,12 @@ function matchesObject(row, indexes, object) {
   return Object.entries(object).every(([field, value]) => (row[indexes[field]] ?? '') === value);
 }
 
+// The December 1 chestnut survey is not evidence from Kabe. Its single
+// overlapping host (Yamashita 1968, pp. 28–29, Table 1) must survive replay;
+// no different fields, other new hosts or fabricated associations qualify.
+const LATER_CHESTNUT_ID = 'host-literature2-20261201-144';
+const LATER_CHESTNUT_HASH = 'd71462c155b636af51183409976f4bce911a815db22400b06def26f8619ff043';
+
 function transformCsv(target, additions, targetInsectIds) {
   if (!fs.existsSync(target.path)) throw new Error(`Missing target: ${target.path}`);
   const source = fs.readFileSync(target.path, 'utf8');
@@ -256,6 +263,7 @@ function transformCsv(target, additions, targetInsectIds) {
   if (expectedById.size !== additions.length) throw new Error(`${target.kind}: duplicate generated record_id`);
   const rowsById = new Map();
   const pairOwners = new Map();
+  let hasLaterChestnut = false;
   const output = [entries[0]];
   let beforeCount = 0;
   for (const entry of entries.slice(1)) {
@@ -266,13 +274,32 @@ function transformCsv(target, additions, targetInsectIds) {
     rowsById.set(recordId, row);
     output.push(entry);
     beforeCount += 1;
+    if (target.kind === 'hosts' && recordId === LATER_CHESTNUT_ID) {
+      const canonical = Object.fromEntries([...HOST_COLUMNS].sort().map(key => [key, row[indexes[key]]]));
+      if (crypto.createHash('sha256').update(JSON.stringify(canonical)).digest('hex') !== LATER_CHESTNUT_HASH) {
+        throw new Error('Changed later chestnut host record');
+      }
+      hasLaterChestnut = true;
+    }
     if (target.kind === 'hosts' && targetInsectIds.has(row[indexes.insect_id])) {
-      if (!expectedById.has(recordId)) {
+      if (!expectedById.has(recordId) && recordId !== LATER_CHESTNUT_ID) {
         throw new Error(`${target.collection}: target insect no longer has the required host=0 baseline`);
       }
       const pairKey = `${row[indexes.insect_id]}\u0000${row[indexes.plant_name]}`;
       if (pairOwners.has(pairKey)) throw new Error(`${target.collection}: duplicate target insect-plant pair`);
       pairOwners.set(pairKey, recordId);
+    }
+  }
+
+  let rechecked = false;
+  if (target.kind === 'notes') {
+    const existing = [...rowsById]
+      .filter(([id]) => id.startsWith('note-SCOLYT-KABE-1959-'))
+      .map(([, row]) => Object.fromEntries(NOTE_COLUMNS.map(field => [field, row[indexes[field]] ?? ''])));
+    const stage = kabeNoteHistory(existing, additions);
+    if (stage) {
+      additions = [...stage.approved.values()];
+      rechecked = true;
     }
   }
 
@@ -309,6 +336,10 @@ function transformCsv(target, additions, targetInsectIds) {
   }
   if (target.kind === 'hosts') {
     const expectedIds = new Set(additions.map((row) => row.record_id));
+    if (hasLaterChestnut) {
+      if (addedRows) throw new Error('Incomplete Kabe hosts preceding the later chestnut record');
+      expectedIds.add(LATER_CHESTNUT_ID);
+    }
     const actualIds = new Set([...rowsById].filter(([, row]) => targetInsectIds.has(row[indexes.insect_id])).map(([id]) => id));
     if (actualIds.size !== expectedIds.size || [...actualIds].some((id) => !expectedIds.has(id))) {
       throw new Error(`${target.collection}: target host scope contains unapproved rows`);
@@ -320,6 +351,8 @@ function transformCsv(target, additions, targetInsectIds) {
     text: `${hasBom ? '\ufeff' : ''}${output.map(({ record, delimiter }) => `${record}${delimiter}`).join('')}`,
     beforeCount,
     afterCount: rowsById.size,
+    rechecked,
+    hasLaterChestnut,
     addedRows,
   };
 }
@@ -343,7 +376,13 @@ verifyPdf();
 const additions = buildAdditions(audit);
 const targetInsectIds = new Set(audit.accounts.map((account) => account.insect_id));
 const results = TARGETS.map((target) => transformCsv(target, additions[target.kind], targetInsectIds));
-if (!CHECK_ONLY) writeAtomically(results);
+const noteVersions = new Set(results.filter(result => result.target.kind === 'notes').map(result => result.rechecked));
+if (noteVersions.size !== 1) throw new Error('Mixed July/December Kabe collections');
+const chestnut = results.filter(result => result.target.kind === 'hosts' && result.hasLaterChestnut);
+if (chestnut.length === 1 || (noteVersions.has(true) && !chestnut.length)) {
+  throw new Error('Missing later chestnut host record');
+}
+if (!CHECK_ONLY) writeAtomically(results.filter(result => result.addedRows > 0));
 
 for (const result of results) {
   console.log(

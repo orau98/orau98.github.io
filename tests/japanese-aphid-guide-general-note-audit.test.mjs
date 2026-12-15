@@ -241,3 +241,41 @@ test('--check validates the full prospective result without writing and script i
     fs.rmSync(fixture.directory, { recursive: true, force: true });
   }
 });
+
+test('December aphid profile replays without writes; mixed notes and a stale insect identity are rejected', () => {
+  const fixture = createFixture();
+  try {
+    const first = runFixture(fixture);
+    assert.equal(first.status, 0, first.stderr || first.stdout);
+    const notes = parseCsv(path.join(ROOT, 'normalized_data/general_notes.csv')).filter(row => row.reference === SOURCE);
+    assert.equal(notes.length, 242);
+    writeCsv(fixture.notesPath, notes, NOTE_COLUMNS, true);
+    const oldInsects = parseCsv(fixture.insectsPath);
+    const reject = matcher => {
+      const before = hashes(fixture);
+      const outcome = runFixture(fixture);
+      assert.notEqual(outcome.status, 0);
+      assert.match(outcome.stderr, matcher);
+      assert.deepEqual(hashes(fixture), before);
+    };
+    reject(/Unexpected post-July aphid insect profile/);
+    const current = oldInsects.map(row => row.insect_id === 'species-21350'
+      ? { ...row, author: '(Walker)', year: '1852', scientific_name: 'Capitophorus hippophaes (Walker, 1852)' }
+      : row);
+    writeCsv(fixture.insectsPath, current, INSECT_COLUMNS, true);
+    const before = hashes(fixture);
+    const latest = runFixture(fixture);
+    assert.equal(latest.status, 0, latest.stderr || latest.stdout);
+    assert.equal(JSON.parse(latest.stdout).source_notes_after, 242);
+    assert.equal(JSON.parse(latest.stdout).changed, false);
+    assert.deepEqual(hashes(fixture), before);
+    const id = 'note-aphid-guide-a214-species-20982-ecology';
+    const stale = audit.approved_source_notes.find(r => r.record_id === id);
+    writeCsv(fixture.notesPath, notes.map(r => r.record_id === id ? stale : r), NOTE_COLUMNS, true);
+    reject(/note-aphid-guide-a214-species-20982-ecology/);
+    writeCsv(fixture.notesPath, notes.filter(r => r.record_id !== id), NOTE_COLUMNS, true);
+    reject(/Unexpected or partial source-note profile/);
+  } finally {
+    fs.rmSync(fixture.directory, { recursive: true, force: true });
+  }
+});

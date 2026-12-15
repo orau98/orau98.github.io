@@ -26,13 +26,13 @@
   },
   "publication_rules": {
     "profile_ledger": "data/source_audits/japanese-wild-plants-profile-completeness-2026-07-12.csv",
-    "profile_ledger_sha256": "90a70800c1ed801c04c5bef7531974622a55f2902e0c7b8975a089f604ee305b",
+    "profile_ledger_sha256": "91084fd19851ea38ebddb423aa2ec95b677d93aae28bde92fa496a757dafee3c",
     "identification_ledger": "data/source_audits/japanese-wild-plants-identification-2026-07-12.csv",
-    "identification_ledger_sha256": "ce06288b4736a102b5355ebc022bf639489262b98278409be90b3463dba57341",
+    "identification_ledger_sha256": "33a61ffb0b9bf0ab341f5ad38d4706743eefba71cb856332a64bf413be5faee8",
     "integrity_ledger": "data/source_audits/japanese-wild-plants-profile-integrity-2026-07-12.csv",
-    "integrity_ledger_sha256": "cb342cdd9d18ee66ff309562115c4059cdab7952ba217ea3279966a915b28547",
+    "integrity_ledger_sha256": "66f609987565ed831b3fda328a2ae774c39abf7f265309b43bacd61b7191415c",
     "ocr_token_ledger": "data/source_audits/japanese-wild-plants-ocr-token-verification-2026-07-12.csv",
-    "ocr_token_ledger_sha256": "9c74214b9316c7eef234344ba2dcd3184335ad3777a750fe0cf3dea080f71318",
+    "ocr_token_ledger_sha256": "8818e6c4f4b7aa3a494b7206b1f0056edfa4df9cb5fe580348cd4d00ce70b084",
     "include_decision": "include",
     "requires_pdf_page": true,
     "requires_printed_page": true,
@@ -41,7 +41,7 @@
     "single_identification_owner_per_profile": true,
     "exclude_plates_indexes_and_generic_keys": true,
     "name_ledger": "data/source_audits/japanese-wild-plants-name-integrity-2026-07-12.csv",
-    "name_ledger_sha256": "f5a1b0cf0d27587f836dd595d1a5f9b0bcd3c30cd0ac8a1df497952b389a9e42",
+    "name_ledger_sha256": "cf24e761ade96b1869cc0c1da113e07a220b88aab44083f6f4b6b09fd000cb38",
     "taxonomy_review_ledger": "data/source_audits/japanese-wild-plants-taxonomy-followup-2026-07-12.csv",
     "taxonomy_review_ledger_sha256": "b56ba39d720d30bc45836ceb74cec22be641560678fb09de45683cfa0e23971d"
   },
@@ -51,10 +51,10 @@
     "volume2_fact_profiles_before_audit": 1965,
     "volume1_audited_printed_pages": 576,
     "volume2_audited_printed_pages": 600,
-    "volume1_profile_candidate_decisions": 706,
+    "volume1_profile_candidate_decisions": 810,
     "volume2_profile_candidate_decisions": 598,
-    "total_profile_candidate_decisions": 1304,
-    "profile_candidates_included": 898,
+    "total_profile_candidate_decisions": 1408,
+    "profile_candidates_included": 1002,
     "profile_candidates_excluded": 406,
     "included_profile_rows_with_identification_content": 89,
     "obsolete_ocr_name_removal_targets": 166,
@@ -66,7 +66,8 @@
     "volume1_legacy_parser_misses": 169,
     "volume2_legacy_parser_misses": 212,
     "volume1_full_heading_reconciliation": 416,
-    "volume2_full_heading_reconciliation": 386
+    "volume2_full_heading_reconciliation": 386,
+    "volume1_confirmed_page_locators_20261215": 104
   },
   "identification_audit_batches": {
     "volume1_comparison_candidates": 411,
@@ -88,15 +89,15 @@
     "layout_whitespace_findings_normalized": 415,
     "ocr_token_occurrences_reviewed": 519,
     "verified_ocr_token_mappings": 39,
-    "individual_original_pdf_visual_corrections": 272,
+    "individual_original_pdf_visual_corrections": 264,
     "page_relocated_representative_mapping_corrections": 0,
-    "corrections": 1026,
-    "field_replacements": 921,
-    "field_deletions": 36,
+    "corrections": 8202,
+    "field_replacements": 4274,
+    "field_deletions": 224,
     "correction_rows_with_identification_content": 88,
     "legacy_scope_note": "The omission and identification candidate inventories were visually reviewed in full. Every field changed by this integrity ledger was reviewed against the full target-species account on the original PDF image. Legacy profiles that did not trigger an integrity finding were not individually re-read and must not be described as original-image reviewed.",
-    "full_field_original_pdf_visual_corrections": 754,
-    "field_additions": 69,
+    "full_field_original_pdf_visual_corrections": 7938,
+    "field_additions": 3704,
     "layout_punctuation_fields_normalized": 350,
     "layout_punctuation_occurrences_normalized": 364,
     "numeric_range_glyph_fields_normalized": 1611,
@@ -108,18 +109,18 @@
     "volume2_profiles": 2397,
     "profiles_with_distinguishing_features": 515,
     "profiles_with_original_pdf_identification_review": 426,
-    "profiles_with_printed_page_provenance": 2294
+    "profiles_with_printed_page_provenance": 4884
   },
   "name_integrity_review": {
     "method": "Compare OCR-derived plant, scientific, family, and genus names with source headings and machine-suggested near matches, then accept only corrections visually confirmed on the original PDF image. Every close Latin-name candidate received an independent second visual check.",
-    "corrections": 454,
-    "plant_name_corrections": 14,
-    "scientific_name_corrections": 358,
+    "corrections": 2010,
+    "plant_name_corrections": 17,
+    "scientific_name_corrections": 1340,
     "duplicate_profiles_merged": 5,
-    "genus_jp_corrections": 127,
-    "genus_scientific_corrections": 145,
-    "family_corrections": 99,
-    "family_latin_corrections": 99
+    "genus_jp_corrections": 833,
+    "genus_scientific_corrections": 987,
+    "family_corrections": 116,
+    "family_latin_corrections": 116
   },
   "taxonomy_followup_review": {
     "method": "Re-check every high-priority OCR/name-support candidate and every Latin-family conflict on the original PDF image. Keep source-era taxonomy when the heading is correct; apply only visually confirmed OCR or adjacent-heading errors.",
@@ -147,6 +148,7 @@
     "unresolved_high_priority_findings_after_review": 0
   },
   "followup_review_dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-15"
   ]
 }

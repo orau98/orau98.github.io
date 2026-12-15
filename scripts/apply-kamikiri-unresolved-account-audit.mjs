@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 
+import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
+import { kamikiriNoteHistory } from './lib/decemberNoteHistory.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -195,7 +197,14 @@ function transform(collection, kind, actions) {
     if (indexes[column] === undefined) throw new Error(`${filePath}: missing ${column}`);
   }
   const defaultDelimiter = entries.find((entry) => entry.delimiter)?.delimiter || '\r\n';
-  const approved = actions.filter((row) => row.action === (kind === 'host' ? 'add_host' : 'add_note'));
+  const stage = kind === 'note' ? kamikiriNoteHistory(parseCsv(filePath).data) : null;
+  const approved = actions.filter((row) => row.action === (kind === 'host' ? 'add_host' : 'add_note'))
+    .map(action => {
+      if (!stage) return action;
+      assert.deepEqual(stage.prior.get(action.record_id), expectedValues(action, kind), action.action_id);
+      const revised = stage.approved.get(action.record_id);
+      return { ...action, content: revised.content, printed_page: revised.page };
+    });
   const byRecordId = new Map(approved.map((row) => [row.record_id, row]));
   const seenRecordIds = new Set();
   const semanticKeys = new Map();

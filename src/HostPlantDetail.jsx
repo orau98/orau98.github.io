@@ -1,3 +1,4 @@
+import { buildInsectNameIndex } from './utils/insectNameIndex.js';
 import { formatFloraOccurrence } from './utils/floraOccurrences.js';
 import { isNamedDeadLeafRecord, isPlantHostRecord } from './utils/hostResource.js';
 import { isFlowerVisitRecord } from './utils/flowerVisitPlants.js';
@@ -29,6 +30,7 @@ import {
   createSafePlantFilename,
   createSafeScientificPlantFilename,
   PLANT_IMAGE_SUFFIXES,
+  plantImageNameMatchesBase,
 } from './utils/filename';
 import { globalJapaneseToScientificMapping } from './utils/insectImageMappings';
 import { buildInsectPath, decodeSlug } from './utils/insectSlug';
@@ -53,6 +55,7 @@ import { getInsectSeasonText } from './utils/insectDetailNotes.js';
 import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
 import { getBackTarget, makeDetailLinkState } from './utils/navState';
 import { buildCurrentHashHref } from './utils/sectionNavigation';
+import { splitYListAliases } from './utils/ylistAliases.js';
 import { normalizePlantKey as normalizePlantName } from './utils/plantNameUtils';
 import {
   getPlantObservationGuide,
@@ -1230,16 +1233,20 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     [targetNames],
   );
   const relationMembers = useMemo(() => {
+    const { uniqueIdByName } = buildInsectNameIndex(allInsects);
     const collect = (map) => {
       const result = new Set();
       for (const [name, insects] of Object.entries(map || {})) {
         if (!normalizedTargets.has(normalizePlantName(name)) || !Array.isArray(insects)) continue;
-        for (const insectName of insects) result.add(insectName);
+        for (const insectName of insects) {
+          const name = String(insectName || '').trim();
+          if (uniqueIdByName.get(name)) result.add(name);
+        }
       }
       return result;
     };
     return { hosts: collect(hostPlants), flowers: collect(flowerVisitPlants), deadLeaves: collect(deadLeafPlants) };
-  }, [hostPlants, flowerVisitPlants, deadLeafPlants, normalizedTargets]);
+  }, [allInsects, hostPlants, flowerVisitPlants, deadLeafPlants, normalizedTargets]);
 
   const matchesTargetPlant = (plant) => {
     if (typeof plant !== 'string' || !plant) return false;
@@ -1451,18 +1458,6 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       return trimmed.replace(/[_＿]+/g, '・') || fallback;
     };
 
-    const nameMatchesBase = (name, base) => {
-      if (!name || !base) return false;
-      if (name === base) return true;
-      if (name.startsWith(`${base}_`) || name.startsWith(`${base}＿`)) return true;
-      if (!name.startsWith(base)) return false;
-      const tail = name.slice(base.length);
-      return PLANT_IMAGE_SUFFIXES.some(({ suffix, label }) => {
-        const suffixCore = String(suffix || '').replace(/^[_＿]+/, '');
-        return tail === label || tail === suffixCore;
-      });
-    };
-
     const buildSlotKey = (base, label, appliedSuffix = '') => {
       const baseKey = String(base || plantName || '').trim();
       const slotLabel = String(label || buildLabelFromSuffix(appliedSuffix || '') || '全体')
@@ -1500,7 +1495,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       });
       // Include additional suffix variants present in the index (e.g., _紅葉)
       nameIndex
-        .filter((name) => nameMatchesBase(name, lookupBase))
+        .filter((name) => plantImageNameMatchesBase(name, lookupBase))
         .forEach((name) => {
           if (addedNames.has(name)) return;
           const suffixPart = name.startsWith(lookupBase) ? name.slice(lookupBase.length) : '';
@@ -1740,7 +1735,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         if (!hit) {
           for (const row0 of rows) {
             const row = normalizeKeys(row0);
-            const aliases = (row['別名'] || '').split(/[、,]/).map(s => s.trim()).filter(Boolean);
+            const aliases = splitYListAliases(row['別名']);
             if (aliases.includes(target)) { hit = row; break; }
           }
         }
@@ -1883,7 +1878,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
 
           // 別名を保持して正規化に利用
           const canonical = (hit['和名'] || '').trim();
-          const aliases = (hit['別名'] || '').split(/[、,]/).map(s => s.trim()).filter(Boolean);
+          const aliases = splitYListAliases(hit['別名']);
           setCanonicalName(canonical);
           setAliasNames(aliases);
 

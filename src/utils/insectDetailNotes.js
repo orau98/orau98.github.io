@@ -10,6 +10,9 @@ const OVERSEAS = /(?:外国|国外|海外|ヨーロッパ|欧州|台湾|中国(?
 const IMMATURE_OR_CAPTIVE = /幼虫|幼生|幼体|若虫|幼若|卵|蛹|飼育|室内|実験|加温|低温処理|温室/;
 const ECOLOGY = /越冬|越年|配偶|交尾|産卵|羽化後|飛翔|昼飛|夜行|活動|摂食|後食|食害|食性|食葉|広食|加害|大発生|多発生|越夏|休眠|割り出|材から|寄主|食草|訪花|集ま|棲息|生息|分布|普通種|普通に産|スウィーピング|灯火|飛来/;
 const INDIVIDUAL_RECORD = /\d{4}年\s*\d{1,2}月|[0-9０-９一二三]\s*(?:♂|♀|頭|個体|例のみ)|(?:♂|♀)\s*[0-9０-９一二三]/;
+// 調査で成虫を確認できなかった期間は、本文に残すが出現月に数えない。
+// 同じ文の肯定記録を残すため、日付を明記した否定節だけを対象にする。
+const NEGATIVE_SURVEY = /(?:[0-9０-９]{1,2}月?(?:[上中下]旬)?[〜～~–—−-])?[0-9０-９]{1,2}月(?:[上中下]旬|頃)?の調査(?:で[はも]?|中に)(?:成虫[をがは])?(?:確認|観察|発見)(?:され|でき)(?:なかった|ない|ず)/gu;
 const DETAILED_RANGE = /^(.*?)(\d{1,2}月[上中下]旬)[〜～~-]\d{1,2}月[上中下]旬に出現し始め、(\d{1,2}月[上中下]旬)まで見られる$/;
 
 const cleanText = (text) => String(text ?? '').trim();
@@ -249,7 +252,7 @@ export function parseInsectDetailSeason(seasonTexts) {
     // 海外・飼育・単発採集の条件が途中の「、成虫は」で落ちないようにする。
     return domestic.split(stages).flatMap((clause, index, clauses) => {
       if (index && /飼育|室内|加温|温室/.test(clauses[index - 1])) return [];
-      const plotText = clause.replace(/[。、，]$/, '').replace(DETAILED_RANGE, '$1$2〜$3')
+      const plotText = clause.replace(NEGATIVE_SURVEY, '').replace(/[。、，]$/, '').replace(DETAILED_RANGE, '$1$2〜$3')
         .replace(/^(\d{1,2}\s*[〜～~–—−-]\s*\d{1,2})$/, '$1月');
       if (!hasSeason(plotText) || IMMATURE_OR_CAPTIVE.test(plotText) || INDIVIDUAL_RECORD.test(domestic)
         || /偶産(?:種)?(?:と考え|と思われ|の記録)/.test(domestic)) return [];

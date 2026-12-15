@@ -146,3 +146,25 @@ test('an excluded season never supplies an affirmative adult observation', () =>
   assert.deepEqual(chart.fuzzyMonths, [1, 2, 3, 4, 5, 6, 9, 10, 11, 12]);
   assert.deepEqual(parseEmergenceTime('暖地では盛夏に夏眠する。').fuzzyMonths, []);
 });
+
+test('a quoted migrant-form name does not plot the season mentioned only in its name', () => {
+  // 『日本原色アブラムシ図鑑』p.440 No.214; the form is called
+  // 「春の移住虫」 but the observed emergence is explicitly in July.
+  const observation = '「春の移住虫」と呼ばれる有翅形は7月に出現する。';
+  assert.deepEqual(parseEmergenceTime(observation).months, [7]);
+  assert.deepEqual(parseEmergenceTime(observation).fuzzyMonths, []);
+  assert.deepEqual(parseInsectDetailSeason([observation]).months, [7]);
+  const fall = parseEmergenceTime('秋に「秋の移住虫」と呼ばれる有翅形が出現する。');
+  assert.deepEqual(fall.fuzzyMonths, [9, 10, 11]);
+  assert.deepEqual(parseEmergenceTime('春に成虫が出現する。').fuzzyMonths, [3, 4, 5]);
+});
+
+test('a high-altitude end date explicitly given as a limit closes the whole emergence period', () => {
+  // 『日本の冬夜蛾』pp.56–57 No.7. The July endpoint is qualified,
+  // but it is still a stated endpoint (まで), not a distinct July emergence.
+  const observation = '5月上旬頃から出現し、標高の高い場所では7月上旬頃まで見られる。';
+  assert.deepEqual(parseEmergenceTime(observation).months, [5, 6, 7]);
+  assert.deepEqual(parseInsectDetailSeason([observation]).periods, [5.1, 5.2, 5.3, 6.1, 6.2, 6.3, 7.1]);
+  const points = parseEmergenceTime('5月上旬頃から出現し、標高の高い場所では7月上旬頃に見られる。');
+  assert.deepEqual(points.months, [5, 7]);
+});

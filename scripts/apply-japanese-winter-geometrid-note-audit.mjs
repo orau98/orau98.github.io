@@ -1,3 +1,4 @@
+import { winterNoteRecheck } from './lib/winterNoteRecheck.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -228,7 +229,7 @@ const sourceFollowUp = new Map([
 ]);
 
 const states = [];
-for (const auditRow of audit.rows) {
+for (const auditRow of winterNoteRecheck(ROOT, 'geometrid', audit.rows, source)) {
   const followUp = sourceFollowUp.get(auditRow.insect_id + '/' + auditRow.note_type);
   const isFollowUp = ({ values }) => Boolean(followUp)
     && values[indexes.record_id] === followUp[0]

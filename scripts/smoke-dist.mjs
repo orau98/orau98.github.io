@@ -700,13 +700,14 @@ const indexableProfileUrl = `https://orau98.github.io/plant/${encodeURIComponent
 assert(
   hasIndexFollowRobots(indexableProfileHtml) &&
     indexableProfileHtml.includes('｜植物プロフィール｜昆虫植物図鑑</title>') &&
-    indexableProfileHtml.includes('Actaea erythroearpa') &&
+    indexableProfileHtml.includes('Actaea erythrocarpa') &&
+    !indexableProfileHtml.includes('Actaea erythroearpa') &&
     indexableProfileHtml.includes('日本の野生植物 第1巻 p.369'),
   'a complete twice-reviewed profile-only plant must be indexable with scientific name and source',
 );
 assert(
   indexableProfileHtml.includes('"@type": "WebPage"') &&
-    indexableProfileHtml.includes('"scientificName": "Actaea erythroearpa"') &&
+    indexableProfileHtml.includes('"scientificName": "Actaea erythrocarpa"') &&
     !indexableProfileHtml.includes('"hasEcologicalInteraction"') &&
     !indexableProfileHtml.includes('0種') &&
     !indexableProfileHtml.includes('食草として重要'),
