@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "record_id": "hostplant-SC-N75-ELON-03",
+  "source_id": "N75-ELON-03",
+  "reference": "Nobuchi (1975) Studies on Scolytidae XIII",
+  "source_url": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf",
+  "source_pdf_sha256": "cea2a8be77d05a25a0fce2c3dc321223878a9a1484eb47bf4868ecd87baa1206",
+  "english": {
+    "print_page": 42,
+    "pdf_page": 2,
+    "plant_name": "grape-vine",
+    "location_original": "Ukita, Fukuoka Pref.",
+    "material": "3 adult paratypes",
+    "image_sha256": "e97a83e7b9a6fa39fb61f8fb54385f90bd464dfbbf260f2df5fe7331dcb36d3c"
+  },
+  "japanese": {
+    "print_page": 59,
+    "pdf_page": 19,
+    "plant_name": "ブドウ",
+    "image_sha256": "15195c610399ed8a5d58b3c8a2282f32c40b885488082307df48488abd2e1559"
+  },
+  "historical_decision": {
+    "source_path": "reports/host-name-audit-2026-12-04/decisions.json",
+    "source_sha256": "e0720955190f04c89f5bd1a5914549b54d6ca20c59a91896aa11a4960d151118",
+    "record_id": "hostplant-SC-N75-ELON-03",
+    "before": {
+      "plant_name": "ブドウ類",
+      "notes": "原著はgrape-vineとのみ記し、種・属を推定していない",
+      "insect_id": "species-SC055",
+      "reference": "Nobuchi (1975) Studies on Scolytidae XIII"
+    },
+    "after": {
+      "plant_name": "ヤマブドウ",
+      "notes": "和文摘要（60頁）の寄主名はヤマブドウ"
+    },
+    "old_page_claim": "42・60"
+  },
+  "decision": "genus-level host collecting plant, no species-level determination",
+  "row_before_sha256": "7209599e9fa95bb98f36a5ac52966d7c9c77c0adb5c20632543262f991a4adcb",
+  "row_after_sha256": "f31c1648e7412eb2e7da59389c9b3040bbf56b7af7dda5a94be40050cf5acea2",
+  "unchanged_fields": {
+    "record_id": "hostplant-SC-N75-ELON-03",
+    "insect_id": "species-SC055",
+    "plant_family": "ブドウ科",
+    "observation_type": "文献（国内・明記）",
+    "plant_part": "材（詳細不明）",
+    "life_stage": "成虫",
+    "reference": "Nobuchi (1975) Studies on Scolytidae XIII"
+  },
+  "reason": "英文の成虫パラタイプ3個体の採集植物と和文の加害樹種名はいずれも種不明。ヤマブドウ、ヨーロッパブドウ、植物組織の摂食の記録ではない。"
+}

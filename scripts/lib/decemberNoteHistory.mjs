@@ -178,10 +178,56 @@ function beforeJewelCitations(notes) {
   assert.equal(population(snap), '7c7ce1d9ca52d18217448d1a2f41be3286f53c7325a02267927faed6ebef0c20', 'Jewel citation predecessor mismatch');
   return snap;
 }
+// Two formerly held records have separate positive evidence. Bind both
+// current rows and their exact kh281 predecessors; no global ID remapping.
+function beforeKanagawaClarifications(notes, subset = false) {
+  const raw = fs.readFileSync(new URL(
+    '../../data/source_audits/december-2026-12-15-kanagawa-clarifications2.csv', import.meta.url,
+  ));
+  assert.equal(sha(raw), '2f77cd390bc3eb503e81b894b755859d4034912717b440560f0798a49a8e6cfa', 'Kanagawa clarification evidence changed');
+  const { data, errors } = Papa.parse(raw.toString('utf8'), { header: true, skipEmptyLines: true });
+  assert.deepEqual(errors, []);
+  assert.deepEqual(data.map(entry => entry.row_id), ['note-000564', 'note-20260508-hostecology-003']);
+  const source = new Map(loadBatch('kh281').map(entry => [entry.row_id, entry]));
+  const snap = new Map(notes);
+  if (subset) assert.equal(notes.size, source.size, 'Kanagawa history size');
+  for (const entry of data) {
+    const id = entry.row_id;
+    const previous = source.get(id);
+    const row = notes.get(id);
+    assert.ok(previous && row && previous.decision === 'hold', id);
+    assert.equal(previous.scope, 'alternative_source_unresolved', id);
+    assert.equal(previous.row_sha256, entry.row_sha256, id);
+    assert.equal(previous.source_commit, entry.source_commit, id);
+    assert.equal(previous.source_sha256, entry.source_sha256, id);
+    assert.equal(entry.new_reference, previous.evidence_reference, id);
+    assert.equal(entry.new_reference, '神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)', id);
+    assert.equal(entry.new_year, '2006', id);
+    assert.equal(row.note_type, '生態情報', id);
+    assert.equal(sha(encode(row)), entry.output_row_sha256, id);
+    const before = {
+      record_id: id, insect_id: previous.insect_id, note_type: previous.field,
+      content: previous.before, reference: previous.source, page: previous.old_page, year: previous.old_year,
+    };
+    assert.equal(sha(encode(before)), previous.row_sha256, id);
+    const changed = Object.keys(before).filter(field => before[field] !== row[field]);
+    assert.equal(entry.changed_fields, changed.join(';'), id);
+    assert.equal(changed.join(';'), id === 'note-000564'
+      ? 'content;reference;page;year' : 'insect_id;reference;page;year', id);
+    assert.deepEqual(row, {
+      ...before, insect_id: entry.new_insect_id, content: entry.after, reference: entry.new_reference,
+      page: entry.new_page, year: entry.new_year,
+    }, id);
+    snap.set(id, before);
+  }
+  assert.equal(population(snap), subset ? 'f827b9b800cfc74700068854940567454b76c9436401820b9ad648aa96c0fc43'
+    : '098d4ce5578717b412ab6c12b6270ef3ca5c050f6626f4460019e16ca327257f', 'Kanagawa clarification predecessor mismatch');
+  return snap;
+}
 export function notesBeforeSupplement(notes) {
-  assert.equal(population(notes), '098d4ce5578717b412ab6c12b6270ef3ca5c050f6626f4460019e16ca327257f',
+  assert.equal(population(notes), '3e916087ba5a50e7675d9dd5f9876f82a41fdbb3d21ec1b4cfb0040dcc3ce7e0',
     'December supplemental population mismatch');
-  const asReviewed = beforeJewelCitations(notes);
+  const asReviewed = beforeJewelCitations(beforeKanagawaClarifications(notes));
   const previous = new Map(asReviewed);
   const seen = new Set();
   for (const label of batches.keys()) {
@@ -348,5 +394,5 @@ export function kanagawaNoteHistory(rows) {
     assert.ok(!notes.has(record_id), 'Duplicate Kanagawa note ' + record_id);
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
-  return verifyBatch('kh281', entries, notes);
+  return verifyBatch('kh281', entries, beforeKanagawaClarifications(notes, true));
 }

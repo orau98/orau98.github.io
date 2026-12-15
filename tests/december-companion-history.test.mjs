@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
-import { kamikiriNoteHistory, notesBeforeSupplement } from '../scripts/lib/decemberNoteHistory.mjs';
+import { kamikiriNoteHistory, kanagawaNoteHistory, notesBeforeSupplement } from '../scripts/lib/decemberNoteHistory.mjs';
 
 const read = file => {
   const raw = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -14,11 +14,14 @@ const rows = read('normalized_data/general_notes.csv');
 const current = new Map(rows.map(row => [row.record_id, row]));
 const prior = notesBeforeSupplement(current);
 
-test('3,677 additional source rechecks are disjoint; every held record is unchanged', () => {
+test('3,677 additional source rechecks are disjoint; only the two documented follow-ups resolve previous holds', () => {
   const base = new Set(read('data/source_audits/general-note-original-recheck-2026-12-15.csv').map(r => r.row_id));
   const reviewed = new Set();
   const citations = new Set(read('data/source_audits/december-2026-12-15-tama-citations14.csv')
     .map(entry => entry.row_id));
+  const followups = new Set(read('data/source_audits/december-2026-12-15-kanagawa-clarifications2.csv')
+    .map(entry => entry.row_id));
+  let resolved = 0;
   let citationCount = 0;
   let changed = 0;
   let held = 0;
@@ -27,7 +30,13 @@ test('3,677 additional source rechecks are disjoint; every held record is unchan
       const id = entry.row_id;
       assert.ok(!base.has(id) && !reviewed.has(id), id);
       reviewed.add(id);
-      if (citations.has(id)) {
+      if (followups.has(id)) {
+        assert.equal(label, 'kh281', id);
+        assert.equal(entry.decision, 'hold', id);
+        assert.notDeepEqual(prior.get(id), current.get(id), id);
+        held += 1;
+        resolved += 1;
+      } else if (citations.has(id)) {
         assert.equal(label, 'tama404', id);
         assert.equal(entry.decision, 'retain', id);
         assert.notDeepEqual(prior.get(id), current.get(id), id);
@@ -44,6 +53,9 @@ test('3,677 additional source rechecks are disjoint; every held record is unchan
   assert.deepEqual([base.size, reviewed.size, changed, held], [4664, 3677, 697, 116]);
   assert.equal(citationCount, 14);
   assert.equal(changed + citationCount, 711);
+  assert.equal(resolved, 2);
+  assert.equal(held - resolved, 114);
+  assert.equal(changed + citationCount + resolved, 713);
   for (const [id, row] of current) if (!reviewed.has(id)) assert.deepEqual(row, prior.get(id), id);
   const ref = 'note-literature-20261201-006';
   assert.equal(prior.get(ref).reference, 'kishida-2022-kunugia-hiratsuboi');
@@ -273,7 +285,8 @@ test('Kanagawa Chuho: corrected section folios, larvae, linked taxon treatments 
   assert.doesNotMatch(current.get('note-hamushi6-audit-20260712-0014').content, /；。/);
   assert.equal(current.get('note-hamushi6-audit-20260712-0053').page, '39');
   assert.equal(current.get('note-20260508-hostecology-020').page, '40-41');
-  for (const id of ['note-20260508-hostecology-003', 'note-000559',
+  assert.equal(batch.find(x => x.row_id === 'note-20260508-hostecology-003').decision, 'hold');
+  for (const id of ['note-000559',
     'note-hamushi6-audit-20260712-0082', 'note-hamushi6-audit-20260712-0098']) {
     assert.equal(batch.find(x => x.row_id === id).decision, 'hold', id);
     assert.deepEqual(current.get(id), prior.get(id), id);
@@ -343,7 +356,7 @@ test('Lema: three replacement citations supported by original spelling or publis
   }
   assert.equal(current.get('note-000554').content, '4-9月');
   assert.equal(current.get('note-000548').content, '食葉性。');
-  assert.deepEqual(current.get('note-000564'), prior.get('note-000564'));
+  assert.equal(batch.find(x => x.row_id === 'note-000564').decision, 'hold');
 });
 
 test('jewel citation layer: 14 existing rows, 8 taxa; nomenclatural dates are not publication dates', () => {
@@ -383,4 +396,46 @@ test('jewel citation layer: 14 existing rows, 8 taxa; nomenclatural dates are no
     assert.throws(() => notesBeforeSupplement(changed), /population mismatch/);
   }
   assert.equal(current.get('note-tamamushi-10010-ecology-e77e6a892e63').year, '');
+});
+
+test('Kanagawa 156: isolate overseas subspecies and restore the Oulema account crossing pp. 7–8', () => {
+  const evidence = read('data/source_audits/december-2026-12-15-kanagawa-clarifications2.csv');
+  assert.deepEqual(evidence.map(e => [e.old_insect_id, e.new_insect_id, e.legacy_line, e.new_page]), [
+    ['species-H707', 'species-H707', '678', '5'],
+    ['species-H685', 'species-H713', '647', '7-8'],
+  ]);
+  const beetle = current.get('note-000564');
+  assert.equal(beetle.insect_id, 'species-H707');
+  assert.equal(beetle.content, '亜種 unicolor は国外でラン科を食べると報告されている。');
+  assert.equal(prior.get('note-000564').year, 'Clark');
+  const lily = current.get('note-20260508-hostecology-001');
+  const rice = current.get('note-20260508-hostecology-003');
+  assert.equal(lily.insect_id, 'species-H685');
+  assert.equal(lily.page, '6');
+  assert.match(lily.content, /地中の白い繭/);
+  assert.equal(rice.insect_id, 'species-H713');
+  assert.equal(rice.content, prior.get(rice.record_id).content);
+  assert.match(rice.content, /葉上あるいは地表の白い繭/);
+  assert.equal(rows.filter(r => r.insect_id === rice.insect_id && r.content === rice.content).length, 1);
+  assert.ok(!rows.some(r => r.insect_id === lily.insect_id && r.content === rice.content));
+  for (const e of evidence) {
+    const row = current.get(e.row_id);
+    assert.equal(row.reference, '神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)');
+    assert.equal(row.year, '2006');
+    assert.equal(row.page, e.new_page);
+    const tampered = rows.map(r => r.record_id === e.row_id ? prior.get(e.row_id) : r);
+    assert.throws(() => kanagawaNoteHistory(tampered));
+    assert.throws(() => notesBeforeSupplement(new Map(tampered.map(r => [r.record_id, r]))));
+  }
+  const { prior: history } = kanagawaNoteHistory(rows);
+  for (const e of evidence) assert.deepEqual(history.get(e.row_id), prior.get(e.row_id));
+  const earlierCorrection = current.get('note-900002');
+  assert.equal(earlierCorrection.reference, rice.reference);
+  assert.equal(earlierCorrection.page, '5');
+  assert.equal(earlierCorrection.year, '2006');
+  assert.equal(earlierCorrection.content, current.get('note-000559').content);
+  assert.notEqual(earlierCorrection.reference, current.get('note-000559').reference);
+  for (const id of ['note-000559', 'note-000393', 'note-000394']) {
+    assert.deepEqual(current.get(id), prior.get(id));
+  }
 });
