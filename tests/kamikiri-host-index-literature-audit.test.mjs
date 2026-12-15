@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 
 import Papa from 'papaparse';
 
@@ -16,6 +17,16 @@ const readCsv = (filePath) => {
 const auditRows = readCsv('data/source_audits/japanese-longhorn-beetles-2007-host-index.csv');
 const insectRows = readCsv('normalized_data/insects.csv');
 const hostRows = readCsv('normalized_data/hostplants.csv');
+const boundary = JSON.parse(fs.readFileSync(
+  'data/source_audits/japanese-longhorn-beetles-2007-host-index-boundary-2026-12-15.json',
+  'utf8',
+));
+const boundaryByRecordId = new Map(
+  boundary.records.map((row) => [row.record_id, row]),
+);
+const stableRowHash = (row) => crypto.createHash('sha256')
+  .update(JSON.stringify(Object.fromEntries(Object.entries(row).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0))))
+  .digest('hex');
 const noteRows = readCsv('normalized_data/general_notes.csv');
 const report = JSON.parse(fs.readFileSync('reports/kamikiri_hostplant_list.json', 'utf8'));
 const insectsById = new Map(insectRows.map((row) => [row.insect_id, row]));
@@ -73,6 +84,11 @@ test('元索引台帳では採用1650組だけを元record_idで反映し、別�
       continue;
     }
     assert.ok(host, `${row.audit_id} should be published`);
+    const sourceBoundary = boundaryByRecordId.get(recordId);
+    if (sourceBoundary) {
+      assert.equal(row.plant_name, boundary.from_plant);
+      assert.equal(host.life_stage, '', `${row.audit_id}:寄主索引では発育段階不明`);
+    }
     assert.deepEqual(
       {
         insect_id: host.insect_id,
@@ -83,7 +99,7 @@ test('元索引台帳では採用1650組だけを元record_idで反映し、別�
       },
       {
         insect_id: row.insect_id,
-        plant_name: row.plant_name,
+        plant_name: sourceBoundary ? boundary.to_plant : row.plant_name,
         plant_family: row.plant_family,
         plant_part: '',
         reference: '日本産カミキリムシ',
@@ -104,4 +120,43 @@ test('文献データがあるカミキリムシに未入力表示を残さな�
     /食草・生態情報は未入力/u.test(row.notes || '')
   );
   assert.deepEqual(staleRows, []);
+});
+
+test('p.705の植物見出し訂正は原台帳を保持し、原典学名一致と重複なしの21行だけに適用する', () => {
+  assert.equal(boundary.source, '日本産カミキリムシ（2007）');
+  assert.equal(boundary.source_sha256, '452839944d1918e64525c36468b118494af0e3f0414531def453e446521923c4');
+  assert.equal(boundary.printed_page, 705);
+  assert.equal(boundary.pdf_page, 357);
+  assert.equal(boundary.from_plant, 'クリ類');
+  assert.equal(boundary.to_plant, 'スダジイ');
+  assert.match(boundary.proof_panel_sha256, /^[a-f0-9]{64}$/u);
+  assert.equal(boundary.records.length, 21);
+  assert.equal(boundaryByRecordId.size, boundary.records.length);
+  const originalById = new Map(auditRows.map((row) => [`host-${row.audit_id}`, row]));
+  const canonicalAliases = new Set(['スダジイ', 'イタジイ', 'スダジイ（イタジイ）', 'Castanopsis sieboldii', 'Castanopsis sieboldii var. sieboldii']);
+  for (const correction of boundary.records) {
+    const { record_id: id, insect_id: insectId, scientific_name: scientificName } = correction;
+    const old = originalById.get(id);
+    const row = hostsByRecordId.get(id);
+    const insect = insectsById.get(insectId);
+    assert.equal(old?.decision, 'include', id);
+    assert.equal(old.insect_id, insectId, id);
+    assert.equal(old.plant_name, 'クリ類', id);
+    assert.equal(insect && [insect.genus, insect.species, insect.subspecies].filter(Boolean).join(' '), scientificName, id);
+    assert.equal(row?.plant_name, 'スダジイ', id);
+    assert.equal(row.insect_id, insectId, id);
+    assert.equal(row.life_stage, '', id);
+    assert.equal(row.observation_type, '文献', id);
+    assert.equal(row.plant_part, '', id);
+    assert.equal(stableRowHash(row), correction.after_row_sha256, id);
+    assert.equal(stableRowHash({ ...row, plant_name: 'クリ類', life_stage: '幼虫' }), correction.before_row_sha256, id);
+    assert.deepEqual(hostRows.filter((host) =>
+      host.insect_id === insectId && canonicalAliases.has(host.plant_name)
+    ).map((host) => host.record_id), [id]);
+  }
+  const longhorn = hostsByRecordId.get(boundary.retain_record_id);
+  assert.equal(longhorn?.plant_name, 'クリ類');
+  assert.equal(longhorn?.reference, '日本産カミキリムシ');
+  const taxon = insectsById.get(longhorn.insect_id);
+  assert.equal([taxon.genus, taxon.species].join(' '), 'Batocera lineolata');
 });
