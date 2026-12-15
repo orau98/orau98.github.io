@@ -13510,10 +13510,10 @@ hostplant-909417,species-5789,ケヤキ,ニレ科,文献,,,日本のキリガ,
 hostplant-909418,species-5791,ケヤキ,ニレ科,文献,,,日本のキリガ,
 hostplant-909419,species-5793,チドリノキ,ムクロジ科,文献,,,日本のキリガ,
 hostplant-909420,species-5793,ヤマザクラ,バラ科,文献,,,日本のキリガ,
-hostplant-909421,species-5794,サクラ類,,文献,,,日本のキリガ,
+hostplant-909421,species-5794,サクラ類,,飼育,,,日本のキリガ,
 hostplant-909422,species-5792,ハルニレ,ニレ科,文献,,,日本のキリガ,
 hostplant-909423,species-6014,アラカシ,ブナ科,文献,,,日本のキリガ,
-hostplant-909424,species-6014,クヌギ,ブナ科,文献,,,日本のキリガ,
+hostplant-909424,species-6014,クヌギ,ブナ科,飼育,,,日本のキリガ,
 hostplant-909425,species-6019,アラカシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909426,species-6019,カナメモチ,バラ科,文献,,,日本のキリガ,
 hostplant-909427,species-6019,カマツカ,バラ科,文献,,,日本のキリガ,
@@ -13549,23 +13549,23 @@ hostplant-909467,species-6026,シナノキ,アオイ科,文献,,,日本のキリ
 hostplant-909484,species-6023,カシワ,ブナ科,文献,,,日本のキリガ,
 hostplant-909485,species-6023,クヌギ,ブナ科,文献,,,日本のキリガ,
 hostplant-909487,species-6029,サクラ類,,文献,,,日本のキリガ,
-hostplant-909498,species-6038,ケヤキ,ニレ科,文献,,,日本のキリガ,
-hostplant-909499,species-6038,サクラ類,,文献,,,日本のキリガ,
-hostplant-909500,species-6038,シラカンバ,カバノキ科,文献,,,日本のキリガ,
-hostplant-909501,species-6039,クヌギ,ブナ科,文献,,,日本のキリガ,
+hostplant-909498,species-6038,ケヤキ,ニレ科,飼育,,,日本のキリガ,
+hostplant-909499,species-6038,サクラ類,,飼育,,,日本のキリガ,
+hostplant-909500,species-6038,シラカンバ,カバノキ科,飼育,,,日本のキリガ,
+hostplant-909501,species-6039,クヌギ,ブナ科,飼育,,,日本のキリガ,
 hostplant-909502,species-6035,エノキ,アサ科,文献,,,日本のキリガ,
 hostplant-909503,species-6037,シナノキ,アオイ科,文献,,,日本のキリガ,
-hostplant-909505,species-6034,シナノキ,アオイ科,文献,,,日本のキリガ,
+hostplant-909505,species-6034,シナノキ,アオイ科,飼育,,,日本のキリガ,
 hostplant-909506,species-6033,コナラ,ブナ科,文献,,,日本のキリガ,
 hostplant-909507,species-6033,シラカンバ,カバノキ科,文献,,,日本のキリガ,
 hostplant-909508,species-6033,ズミ,バラ科,文献,,,日本のキリガ,
 hostplant-909509,species-6033,ハルニレ,ニレ科,文献,,,日本のキリガ,
 hostplant-909510,species-6033,ポプラ,ヤナギ科,文献,,,日本のキリガ,自育
-hostplant-909510-split,species-6033,サクラ類,バラ科,文献,,,日本のキリガ,自育
+hostplant-909510-split,species-6033,サクラ類,バラ科,飼育,,,日本のキリガ,自育
 hostplant-909511,species-6033,広葉樹,,文献,,,日本のキリガ,
 hostplant-909512,species-6043,ウバメガシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909514,species-6045,トドマツ,マツ科,文献,,,日本のキリガ,
-hostplant-909515,species-6045,ヒマラヤスギ,マツ科,文献,,,日本のキリガ,
+hostplant-909515,species-6045,ヒマラヤスギ,マツ科,飼育,,,日本のキリガ,
 hostplant-909516,species-6045,モミ,マツ科,文献,,,日本のキリガ,
 hostplant-909518,species-6042,アカガシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909519,species-6042,アラカシ,ブナ科,文献,,,日本のキリガ,
@@ -13580,20 +13580,20 @@ hostplant-909527,species-6051,クヌギ,ブナ科,文献,,,日本のキリガ,
 hostplant-909528,species-6051,サクラ,バラ科,文献,,,日本のキリガ,
 hostplant-909529,species-6057,アラカシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909530,species-6057,カシワ,ブナ科,文献,,,日本のキリガ,
-hostplant-909531,species-6057,コナラ,ブナ科,文献,,,日本のキリガ,
-hostplant-909532,species-6057,サクラ類,,文献,,,日本のキリガ,飼 / N
-hostplant-909532-split,species-6057,クヌギ,ブナ科,文献,,,日本のキリガ,飼 / N
+hostplant-909531,species-6057,コナラ,ブナ科,飼育,,,日本のキリガ,
+hostplant-909532,species-6057,サクラ類,,飼育,,,日本のキリガ,飼 / N
+hostplant-909532-split,species-6057,クヌギ,ブナ科,飼育,,,日本のキリガ,飼 / N
 hostplant-909533,species-6057,ツルグミ,グミ科,文献,,,日本のキリガ,
-hostplant-909534,species-6057,ミズナラ,ブナ科,文献,,,日本のキリガ,
-hostplant-909549,species-6054,クリ,ブナ科,文献,,,日本のキリガ,
-hostplant-909552,species-6054,ミズキ,ミズキ科,文献,,,日本のキリガ,
+hostplant-909534,species-6057,ミズナラ,ブナ科,飼育,,,日本のキリガ,
+hostplant-909549,species-6054,クリ,ブナ科,飼育,,,日本のキリガ,
+hostplant-909552,species-6054,ミズキ,ミズキ科,飼育,,,日本のキリガ,
 hostplant-909553,species-6054,ミズナラ,ブナ科,文献,,,日本のキリガ,
 hostplant-909569,species-6052,アベマキ,ブナ科,文献,,,日本のキリガ,
 hostplant-909570,species-6052,アラカシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909571,species-6052,カシワ,ブナ科,文献,,,日本のキリガ,
 hostplant-909572,species-6052,クヌギ,ブナ科,文献,,,日本のキリガ,
 hostplant-909573,species-6052,コナラ,ブナ科,文献,,,日本のキリガ,
-hostplant-909574,species-6052,サクラ類,,文献,,,日本のキリガ,
+hostplant-909574,species-6052,サクラ類,,飼育,,,日本のキリガ,
 hostplant-909575,species-6053,クヌギ,ブナ科,文献,,,日本のキリガ,
 hostplant-909576,species-6053,サクラ類,,文献,,,日本のキリガ,
 hostplant-909577,species-6053,シダレヤナギ,ヤナギ科,文献,,,日本のキリガ,
@@ -13601,12 +13601,12 @@ hostplant-909578,species-6053,リンゴ,バラ科,文献,,,日本のキリガ,
 hostplant-909580,species-6065,アラカシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909581,species-6065,カシワ,ブナ科,文献,,,日本のキリガ,
 hostplant-909582,species-6065,クヌギ,ブナ科,文献,,,日本のキリガ,
-hostplant-909590,species-6060,キイチゴ,バラ科,文献,,,日本のキリガ,
-hostplant-909591,species-6060,ギシギシ,タデ科,文献,,,日本のキリガ,
-hostplant-909592,species-6060,ソメイヨシノ,バラ科,文献,,,日本のキリガ,
-hostplant-909593,species-6060,ナナカマド,バラ科,文献,,,日本のキリガ,
+hostplant-909590,species-6060,キイチゴ,バラ科,飼育,,,日本のキリガ,
+hostplant-909591,species-6060,ギシギシ,タデ科,飼育,,,日本のキリガ,
+hostplant-909592,species-6060,ソメイヨシノ,バラ科,飼育,,,日本のキリガ,
+hostplant-909593,species-6060,ナナカマド,バラ科,飼育,,,日本のキリガ,
 hostplant-909594,species-6064,シナノキ,アオイ科,文献,,,日本のキリガ,
-hostplant-909595,species-6062,カワヤナギ,ヤナギ科,文献,,,日本のキリガ,
+hostplant-909595,species-6062,カワヤナギ,ヤナギ科,文献,花,,日本のキリガ,
 hostplant-909598,species-6063,ハルニレ,ニレ科,文献,種子,幼虫,日本の冬夜蛾,北海道で種子への食害記録
 hostplant-909600,species-6072,アラカシ,ブナ科,文献,,,日本のキリガ,
 hostplant-909625,species-6066,サクラ類,,文献,,,日本のキリガ,
@@ -21562,7 +21562,7 @@ host-literature2-20261201-194,species-21560,エノキ,アサ科,野外（国内�
 host-literature2-20261201-195,species-23272,クロマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22530(1)）
 host-literature2-20261201-196,species-23091,ネズミサシ,ヒノキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23702） / 触角に違いがみられるが、他の形質によって同定された
 host-literature2-20261201-197,species-23092,モミ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22410）
-host-literature2-20261201-198,species-23273,アカマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23202）
+host-literature2-20261201-198,species-23273,アカマツ,マツ科,野外（国内）,枝,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23202）
 host-literature2-20261201-199,species-21565,アカマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22b23）
 host-literature2-20261201-200,species-21565,クロマツ,マツ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22530(2)）
 host-literature2-20261201-201,species-21288,ムクノキ,アサ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22509）
@@ -21588,7 +21588,7 @@ host-literature2-20261201-220,species-21295,ヨシ,イネ科,野外（国内）,
 host-literature2-20261201-221,species-21297,アズマネザサ,イネ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22706）
 host-literature2-20261201-222,species-21297,カマツカ,バラ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 23b30） / 有翅の雄と卵生雌を確認
 host-literature2-20261201-223,species-23111,ヤハズエンドウ,マメ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22505(2)）
-host-literature2-20261201-224,species-21326,アオキ,アオキ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22521）
+host-literature2-20261201-224,species-21326,アオキ,アオキ科,野外（国内）,葉裏,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22521）
 host-literature2-20261201-225,species-21331,オニタビラコ,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22512(2)）
 host-literature2-20261201-226,species-21331,タンポポ属,キク科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22411(1)）
 host-literature2-20261201-227,species-21363,カクレミノ,ウコギ科,野外（国内）,,成虫,matsumoto-2024-chiba-aphids,千葉県立中央博物館生態園で採集（標本番号 22502）
