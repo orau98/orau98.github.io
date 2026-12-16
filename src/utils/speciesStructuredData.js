@@ -1,4 +1,5 @@
 import { isFlowerVisitRecord } from './flowerVisitPlants.js';
+import { isCollectionPlantRecord } from './hostResource.js';
 import { createSafeInsectFilename } from './image.js';
 import { buildResizedImageUrl } from './imageSrcset.js';
 import { getMappedScientificFilename } from './insectImageMappings.js';
@@ -25,7 +26,7 @@ function hostNamesForSchema({ hostPlantsDetailed, hostPlants }) {
   let names;
   if (Array.isArray(hostPlantsDetailed) && hostPlantsDetailed.length) {
     names = hostPlantsDetailed
-      .filter((record) => !isFlowerVisitRecord(record))
+      .filter((record) => !isCollectionPlantRecord(record) && !isFlowerVisitRecord(record))
       .map((record) => record.displayName || record.name || record.plant);
   } else if (Array.isArray(hostPlants)) {
     names = hostPlants;

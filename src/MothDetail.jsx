@@ -44,6 +44,7 @@ import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
 import ObservationMapSection from './components/ObservationMapSection';
 import { hostMapOptions } from './utils/inaturalist';
 import EnhancedHostPlantDisplay from './components/EnhancedHostPlantDisplay';
+import { isCollectionPlantRecord } from './utils/hostResource.js';
 import RelatedInsectsSection from './components/RelatedInsectsSection';
 import NativeShareButton from './components/NativeShareButton';
 import DetailNavigation from './components/DetailNavigation';
@@ -649,6 +650,10 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     );
   }
 
+  const explicitPlantEvidence = Array.isArray(moth.hostPlantsDetailed) ? moth.hostPlantsDetailed
+    : (Array.isArray(moth.hostPlantDetails) ? moth.hostPlantDetails : []);
+  const plantEvidence = explicitPlantEvidence.length > 0 ? explicitPlantEvidence : (fallbackHostPlants || []);
+  const hasCollectionEvidence = plantEvidence.some(isCollectionPlantRecord);
   const hostPlantNotes = getLegacyHostNotes(moth, fallbackHostPlants);
   const remainingNote = getRemainingHostNote(moth);
 
@@ -1040,7 +1045,8 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                     </svg>
                   </div>
                   <h2 className="text-xl font-bold text-emerald-600 dark:text-emerald-400">
-                    {isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花'}
+                    {hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
+                      : (isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花')}
                     {moth.isMonophagous && (
                       <span className="ml-2 inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
                         {isEnglish ? 'Monophagous' : '単食性'}
@@ -1057,17 +1063,11 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                     : (typeof moth.hostPlants === 'string' && moth.hostPlants.trim()
                         ? moth.hostPlants.split(/[;；、,]/).map(p => p.trim()).filter(Boolean)
                         : []);
-                  const hostPlantsDetailedArray = Array.isArray(moth.hostPlantsDetailed)
-                    ? moth.hostPlantsDetailed
-                    : (Array.isArray(moth.hostPlantDetails) ? moth.hostPlantDetails : []);
-                  const mergedDetailed = (hostPlantsDetailedArray && hostPlantsDetailedArray.length > 0)
-                    ? hostPlantsDetailedArray
-                    : (fallbackHostPlants || []);
                   return (
                     <EnhancedHostPlantDisplay 
                       key={resolvedInsectId || 'unknown'}
                       hostPlants={hostPlantsArray}
-                      hostPlantsDetailed={mergedDetailed}
+                      hostPlantsDetailed={plantEvidence}
                       showDetailsByDefault={false}
                       maxDisplayCount={10}
                       locale={locale}
