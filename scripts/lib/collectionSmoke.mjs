@@ -53,6 +53,14 @@ async function openProfile(tab, origin, pathname) {
   assert.equal(new URL(tab.url()).pathname, pathname, 'unexpected redirect or fallback');
 }
 
+async function countLinksTo(scope, expectedPath) {
+  return scope.locator('a[href]').evaluateAll((links, { expectedPath, site }) => links.filter((link) => {
+    const url = new URL(link.href);
+    return (url.origin === location.origin || url.origin === site)
+      && url.pathname === expectedPath && !url.search && !url.hash;
+  }).length, { expectedPath, site: SITE });
+}
+
 async function checkStaticProfile(tab, origin, row, locale, kind, { legacy = false } = {}) {
   const counterpart = kind === 'insect' ? 'plant' : 'insect';
   const pathname = collectionProfilePath(locale, kind, legacy ? row.sourcePlant : row[kind]);
@@ -73,19 +81,35 @@ async function checkStaticProfile(tab, origin, row, locale, kind, { legacy = fal
     );
   }
 
-  const profile = tab.locator(PROFILE);
-  const evidence = profile.locator(COLLECTION);
+  const qualifier = locale === 'ja' ? /摂食を示すものではありません/ : /do not establish feeding/;
+  // Plant first paint intentionally omits the entire relationships panel.
+  if (kind === 'insect') {
+    const profile = tab.locator(PROFILE);
+    const firstPaint = profile.locator(COLLECTION);
+    await firstPaint.getByRole('heading').waitFor({ state: 'visible', timeout: 10000 });
+    assert.match(await firstPaint.innerText(), qualifier, pathname);
+    assert.equal(await countLinksTo(firstPaint, expectedLink), 1, `first-paint evidence link: ${pathname}`);
+    assert.equal(await countLinksTo(profile.locator('[data-plant-relation="host"]'), expectedLink), 0,
+      `first-paint feeding false positive: ${pathname}`);
+  }
+
+  // The React first paint has a JS toggle; the full evidence is accessible without JS
+  // through the native details control in the generated noscript supplement.
+  const supplement = tab.locator('noscript[data-profile-supplement] > details');
+  await supplement.locator('summary').click({ timeout: 10000 });
+  const evidence = supplement.locator(COLLECTION);
   await evidence.getByRole('heading').waitFor({ state: 'visible', timeout: 10000 });
   const text = await evidence.innerText();
-  assert.match(text, locale === 'ja' ? /摂食を示すものではありません/ : /do not establish feeding/, pathname);
-  assert.ok(text.includes(PAPER), `primary source: ${pathname}`);
+  assert.match(text, qualifier, pathname);
+  assert.ok(text.includes(PAPER), `visible primary source: ${pathname}`);
   if (kind === 'insect') assert.ok(text.includes(row.sourcePlant), `original plant name: ${pathname}`);
-  assert.equal(await evidence.locator(`a[href="${expectedLink}"]`).count(), 1, `evidence link: ${pathname}`);
-  const ordinary = profile.locator(PARTS[kind].ordinary);
-  assert.equal(await ordinary.locator(`a[href="${expectedLink}"]`).count(), 0, `feeding false positive: ${pathname}`);
+  assert.equal(await countLinksTo(evidence, expectedLink), 1, `supplement evidence link: ${pathname}`);
+  const ordinary = supplement.locator(PARTS[kind].ordinary);
+  assert.equal(await countLinksTo(ordinary, expectedLink), 0, `supplement feeding false positive: ${pathname}`);
   if (kind === 'plant') {
     const positive = row.plant === 'アマシバ' ? collectionProfilePath(locale, 'insect', 'カタスジナガタマムシ') : null;
-    assert.ok(await ordinary.locator(positive ? `a[href="${positive}"]` : 'a').count(), `feeding positive: ${pathname}`);
+    assert.ok(positive ? await countLinksTo(ordinary, positive) : await ordinary.locator('a').count(),
+      `supplement feeding positive: ${pathname}`);
   }
 }
 

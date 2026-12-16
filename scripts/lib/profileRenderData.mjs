@@ -56,6 +56,7 @@ export function createProfileRenderData(publicDir) {
   const insectsByName = new Map();
   const insectsByPlant = new Map();
   const plantsByInsect = new Map();
+  const collectionPlantsByInsect = new Map();
   const collectionByType = new Map();
   for (const section of INSECT_SECTION_CONFIGS) {
     const canonical = new Map();
@@ -69,7 +70,8 @@ export function createProfileRenderData(publicDir) {
       indexUnique(aliases, row.name, row);
       for (const alias of (row.alternativeNames || '').split(/[、,，]/)) indexUnique(aliases, alias, row);
       addToIndex(insectsByName, row.name, row);
-      const { hostPlants: hosts, flowerPlants: flowers, deadLeafPlants: deadLeaves } = getPlantUsage(row, normalizePlantKey);
+      const { hostPlants: hosts, flowerPlants: flowers, deadLeafPlants: deadLeaves, collectionPlants = [] } = getPlantUsage(row, normalizePlantKey);
+      if (collectionPlants.length) collectionPlantsByInsect.set(row, collectionPlants);
       const names = new Set([...hosts, ...flowers, ...deadLeaves]);
       plantsByInsect.set(row, names);
       for (const name of names) addToIndex(insectsByPlant, name, row);
@@ -130,7 +132,13 @@ export function createProfileRenderData(publicDir) {
       if (part) keys.add(part[1]);
     }
     for (const name of keys) addNamedInsects(rows, hostPlants[name]);
-    return { ...grouped(rows), plantDetails: selectKeys(plantDetails, keys),
+    // Collection needs name/alias labels, but must not add feeding neighbors or records.
+    const detailKeys = new Set(keys);
+    for (const name of collectionPlantsByInsect.get(subject) ?? []) {
+      detailKeys.add(name);
+      detailKeys.add(findPlant(name));
+    }
+    return { ...grouped(rows), plantDetails: selectKeys(plantDetails, detailKeys),
       hostPlants: selectKeys(hostPlants, keys), flowerVisitPlants: selectKeys(flowerVisitPlants, keys), deadLeafPlants: selectKeys(deadLeafPlants, keys) };
   }
 
