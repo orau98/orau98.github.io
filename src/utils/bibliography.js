@@ -874,26 +874,88 @@ export const bibliography = [
     pages: '389'
   },
   {
+    key: 'ga-tsushin-125-kogi-1984-p393',
+    references: ["小木広行 (1984) 蛾類通信125:393-394"],
+    type: 'article',
+    title: 'ウスアオヨトウの幼虫と食草',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '125',
+    pages: '393-394',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=1'
+  },
+  {
+    key: 'ga-tsushin-125-kogi-1984-p399',
+    references: ["小木広行 (1984) 蛾類通信125:399"],
+    type: 'article',
+    title: 'カギモンヤガの食草と幼虫',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '125',
+    pages: '399',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=7'
+  },
+  {
+    key: 'ga-tsushin-125-kogi-1984-p406',
+    references: ["小木広行 (1984) 蛾類通信125:406"],
+    type: 'article',
+    title: 'ビロードコヤガの幼虫と食草',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '125',
+    pages: '406',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=14'
+  },
+  {
     key: 'ga-tsushin-126-ogi-1984',
-    references: ["小木広行 (1984)"],
+    references: ["小木広行 (1984) 蛾類通信126:1"],
     type: 'article',
     title: 'シラクモアツバの食草と幼虫',
     authors: ['小木広行'],
     year: '1984',
     journal: '蛾類通信',
     issue: '126',
-    pages: '1'
+    pages: '1',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=1'
   },
   {
-    key: 'ga-tsushin-126-gyotoku-1984',
-    references: ["行徳直巳 (1984)"],
+    key: 'ga-tsushin-126-gyotoku-1984-p2',
+    references: ["行徳直己 (1984) 蛾類通信126:2-3"],
     type: 'article',
-    title: 'クロモンシタバ幼虫の食樹と採集資料',
-    authors: ['行徳直巳'],
+    title: 'マルバネキシタケンモンの食樹と採集資料',
+    authors: ['行徳直己'],
     year: '1984',
     journal: '蛾類通信',
     issue: '126',
-    pages: '7-9'
+    pages: '2-3',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=2'
+  },
+  {
+    key: 'ga-tsushin-126-gyotoku-1984',
+    references: ["行徳直己 (1984) 蛾類通信126:7-8"],
+    type: 'article',
+    title: 'クロモンシタバ幼虫の食樹と採集資料',
+    authors: ['行徳直己'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '126',
+    pages: '7-8',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=7'
+  },
+  {
+    key: 'ga-tsushin-128-kogi-1984-p44',
+    references: ["小木広行 (1984) 蛾類通信128:44-45"],
+    type: 'article',
+    title: 'オオシラホシヨトウおよびオオチャイロヨトウの幼虫と食草',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '128',
+    pages: '44-45',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=12'
   },
   {
     key: 'ga-tsushin-126-togashi-1984',

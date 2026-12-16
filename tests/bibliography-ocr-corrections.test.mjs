@@ -17,7 +17,7 @@ const expectedArticles = {
   },
   'ga-tsushin-121-togashi-1983': { title: '石川県産蛾類の食草 2', pages: '332-334' },
   'ga-tsushin-123-kita-1983': { pages: '371' },
-  'ga-tsushin-126-gyotoku-1984': { title: 'クロモンシタバ幼虫の食樹と採集資料', pages: '7-9' },
+  'ga-tsushin-126-gyotoku-1984': { title: 'クロモンシタバ幼虫の食樹と採集資料', authors: ['行徳直己'], pages: '7-8' },
   'ga-tsushin-128-nakamura-1984': {
     title: 'ケンモンキリガの食樹追加',
     pages: '34',
@@ -124,4 +124,37 @@ test('蛾類通信の本文見出しと既存の旧表題・号付き参照の�
   assert.match(getSourceLink('西尾規孝 (1986) 蛾類通信139号'), /jhj139\.pdf#page=8$/);
   assert.match(getSourceLink('渡辺一雄 (1990) 蛾類通信158号'), /jhj158\.pdf#page=11$/);
   assert.match(getSourceLink('ga-tsushin-303-eda-2022a'), /jhj303\.pdf#page=1$/);
+});
+
+test('1984年の小木・行徳の食草18件を掲載号・記事・PDF先頭頁で区別する', () => {
+  const csv = fs.readFileSync(new URL('../normalized_data/hostplants.csv', import.meta.url), 'utf8');
+  assert.equal(fs.readFileSync(new URL('../public/hostplants.csv', import.meta.url), 'utf8'), csv);
+  const lines = new Map(csv.split(/\r?\n/).map(line => [line.split(',', 1)[0], line]));
+  const cases = [
+    ['小木広行', 125, '393-394', 1, 'ウスアオヨトウの幼虫と食草', [913229]],
+    ['小木広行', 125, '399', 7, 'カギモンヤガの食草と幼虫', [905901, 907312]],
+    ['小木広行', 125, '406', 14, 'ビロードコヤガの幼虫と食草', ['host-ok23-20260711-0003']],
+    ['小木広行', 126, '1', 1, 'シラクモアツバの食草と幼虫', [905903]],
+    ['行徳直己', 126, '2-3', 2, 'マルバネキシタケンモンの食樹と採集資料', [905904]],
+    // 126号の目次・実紙面は7–8頁。英文見出しの8–9頁と異なり、9頁は別著者の別報。
+    ['行徳直己', 126, '7-8', 7, 'クロモンシタバ幼虫の食樹と採集資料', [905905]],
+    ['小木広行', 128, '44-45', 12, 'オオシラホシヨトウおよびオオチャイロヨトウの幼虫と食草',
+      [905968, 913291, 913292, 913293, 913294, 913295, 913296, 913297, 913298, 913299, 913300]],
+  ];
+  for (const [author, issue, pages, pdfPage, title, ids] of cases) {
+    const reference = `${author} (1984) 蛾類通信${issue}:${pages}`;
+    const entry = getBibliographyEntry(reference);
+    assert.equal(entry?.title, title);
+    assert.deepEqual(entry.authors, [author]);
+    assert.equal(entry.issue, String(issue));
+    assert.equal(entry.pages, pages);
+    assert.equal(getSourceLink(reference), `https://publ.moth.jp/tsushin/101-150/jhj${issue}.pdf#page=${pdfPage}`);
+    for (const id of ids) {
+      const key = typeof id === 'number' ? `hostplant-${id}` : id;
+      assert.ok(lines.get(key)?.includes(`,${reference},`), key);
+    }
+  }
+  for (const author of ['小木広行', '行徳直己', '行徳直巳']) {
+    assert.equal(getBibliographyEntry(`${author} (1984)`), null);
+  }
 });
