@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
 import { kamikiriNoteHistory, kanagawaNoteHistory, notesBeforeSupplement } from '../scripts/lib/decemberNoteHistory.mjs';
+import { notesBeforeSugi } from '../scripts/lib/sugi1987.mjs';
 
 const read = file => {
   const raw = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -10,8 +11,11 @@ const read = file => {
   assert.deepEqual(parsed.errors, []);
   return parsed.data;
 };
-const rows = read('normalized_data/general_notes.csv');
-const current = new Map(rows.map(row => [row.record_id, row]));
+const allRows = read('normalized_data/general_notes.csv');
+const allNotes = new Map(allRows.map(row => [row.record_id, row]));
+assert.equal(allNotes.size, allRows.length);
+const current = notesBeforeSugi(allNotes);
+const rows = [...current.values()];
 const prior = notesBeforeSupplement(current);
 
 test('3,677 additional source rechecks are disjoint; only the two documented follow-ups resolve previous holds', () => {

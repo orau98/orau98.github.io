@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import Papa from 'papaparse';
 import { notesBeforeSupplement } from '../../scripts/lib/decemberNoteHistory.mjs';
+import { notesBeforeSugi } from '../../scripts/lib/sugi1987.mjs';
 
 // This is a chronological test fixture, not a production migration or a new
 // source of truth. Validate the December state before replaying July/November.
@@ -24,7 +25,7 @@ const population = notes => sha([...notes.keys()].sort().map(key => encode(notes
 
 export function notesBeforeDecemberRecheck(current, raw = ledger) {
   assert.equal(sha(raw), LEDGER_SHA, 'December source ledger changed');
-  const notes = notesBeforeSupplement(current);
+  const notes = notesBeforeSupplement(notesBeforeSugi(current));
   const parsed = Papa.parse(raw.toString('utf8'), { header: true, skipEmptyLines: true });
   assert.deepEqual(parsed.errors, []);
   assert.equal(parsed.data.length, 4664);

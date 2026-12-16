@@ -1,6 +1,18 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    key: "sugi-1987-moths",
+    type: "book",
+    title: "日本産蛾類生態図鑑",
+    authors: ["杉繁郎 編"],
+    year: "1987",
+    publisher: "講談社",
+    pages: "453p",
+    size: "27cm",
+    isbn10: "406201209X",
+    url: "https://ndlsearch.ndl.go.jp/books/R100000002-I000002033399",
+  },
+  {
     key: "shinoda-et-al-1991-wild-hosts",
     type: "article",
     title: "Two Wild Leguminous Host Plants of the Azuki Bean Weevil, Callosobruchus chinensis (L.) (Coleoptera: Bruchidae)",
