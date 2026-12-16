@@ -11,6 +11,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright';
+import { checkCollectionEvidence } from './lib/collectionSmoke.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -655,6 +656,7 @@ export async function runBrowserSmoke() {
         }
       }
     }
+    await checkCollectionEvidence(browser, origin);
     await checkObservationMaps(browser, origin);
     await checkProfileAdLoading(browser, origin);
   } finally {
