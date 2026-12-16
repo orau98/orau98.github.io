@@ -9,9 +9,20 @@ const read = path => fs.readFileSync(new URL('../../normalized_data/' + path, im
 const rows = path => toObjects(parseCsv(read(path)));
 const raw = fs.readFileSync(source);
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
-const approvedDigest = 'bfb696e0fd2b253e81b253060d83f5100a880921fe691e0e4f8f53a4616a5ec3';
+const approvedDigest = '0c604c60d1b164eb7dd48ace96b7760cd42a90a82855bbd2088f399fe92aad92';
 assert.equal(sha(raw), approvedDigest, '杉編（1987）監査台帳の変更を確認してください');
 const ledger = JSON.parse(raw);
+const followupRaw = fs.readFileSync(new URL('../../data/source_audits/sugi-1987-followup.json', import.meta.url));
+assert.equal(sha(followupRaw), '66dd03ec44156425e499be6f6dd4ddb77182fe78390e42c9eaea111ebb42f72b', '関連文献の寄主台帳の変更を確認してください');
+const followup = JSON.parse(followupRaw);
+const relatedPrefix = 'host-refcheck-';
+const citation = (page, continuation) => {
+  if (!continuation) return title + ' p. ' + page;
+  const next = page + 1;
+  assert.deepEqual(continuation, { printed_page: next, pdf_page: 2 + Math.floor(next / 2) });
+  return title + ' pp. ' + page + '-' + next;
+};
+
 export const isSugiRow = row => /^(?:note|host)-sugi1987-/.test(row.record_id)
   || /日本産蛾類生態図鑑|sugi-1987-moths/.test(row.reference);
 
@@ -31,7 +42,7 @@ export function projectSugi(records = ledger.records) {
       continue;
     }
     assert.ok(id && row.current_name && row.current_scientific_name && (content.trim() || row.hosts.length), key);
-    const reference = title + ' p. ' + p;
+    const reference = citation(p, row.continued_on);
     if (content) {
       const rid = 'note-sugi1987-' + key;
       notes.set(rid, { record_id: rid, insect_id: id, note_type: '生態情報', content, reference, page: String(p), year: '1987' });
@@ -43,11 +54,32 @@ export function projectSugi(records = ledger.records) {
       const rid = 'host-sugi1987-' + key + '-' + (index + 1);
       hosts.set(rid, {
         record_id: rid, insect_id: id, plant_name: plant.name, plant_family: plant.family,
-        observation_type: '文献', plant_part: plant.part || '', life_stage: '幼虫', reference, notes: plant.notes || '',
+        observation_type: '文献', plant_part: plant.part || '', life_stage: '幼虫',
+        reference: citation(p, plant.continued_on), notes: plant.notes || '',
       });
     }
   }
   return { hosts, notes };
+}
+
+// 保留を調べる過程で見つかった他文献は、原図鑑と別の出典・IDで取り込む。
+export function projectFollowupHosts() {
+  const hosts = new Map();
+  const origins = new Map(ledger.records.map(row => [row.source_id, row]));
+  for (const row of followup.records) {
+    const { origin_id, insect_id, source_key, reference, locator, url } = row;
+    assert.ok(origins.get(origin_id)?.related_sources?.includes(source_key), source_key);
+    assert.ok(row.decision === 'include' && row.hosts.length && row.reason && reference && locator && url, source_key);
+    for (const [index, h] of row.hosts.entries()) {
+      const record_id = relatedPrefix + source_key + '-' + (index + 1);
+      assert.ok(!hosts.has(record_id) && h.name && h.family, record_id);
+      hosts.set(record_id, {
+        record_id, insect_id, plant_name: h.name, plant_family: h.family,
+        observation_type: '文献', plant_part: h.part || '', life_stage: '幼虫', reference, notes: h.notes || '',
+      });
+    }
+  }
+  return hosts;
 }
 
 // 過去の監査は追加前の母集団で再現する。未承認行や改変行は除外せず、ここで検出する。
@@ -67,20 +99,38 @@ export function checkSugi(write = false) {
   const { hosts, notes } = projectSugi();
   const insects = new Map(rows('insects.csv').map(r => [r.insect_id, r]));
   const { plants } = JSON.parse(read('ylist-lite.json'));
-  for (const row of ledger.records) {
+  const profiles = new Map(rows('plant_profiles.csv').map(row => [row.profile_id, row]));
+  const followupHosts = projectFollowupHosts();
+  const approvedHosts = new Map([...hosts, ...followupHosts]);
+  const pairs = new Set();
+  for (const row of [...ledger.records, ...followup.records]) {
     if (row.decision !== 'include') continue;
     const insect = insects.get(row.insect_id);
     assert.equal(insect?.japanese_name, row.current_name, row.source_id);
     assert.equal(insect.scientific_name, row.current_scientific_name, row.source_id);
-    for (const h of row.hosts) assert.equal(plants[h.name]?.familyJp, h.family, h.name);
+    for (const h of row.hosts) {
+      const pair = row.insect_id + '/' + h.name;
+      assert.ok(!pairs.has(pair), pair);
+      pairs.add(pair);
+      if (plants[h.name]) {
+        assert.equal(plants[h.name].familyJp, h.family, h.name);
+      } else if (h.plant_profile) {
+        const profile = profiles.get(h.plant_profile);
+        assert.equal(profile?.plant_name, h.name, h.name);
+        assert.equal(profile.family, h.family, h.name);
+      } else {
+        // 両辞書の収録外はハッシュで固定した原典・学名付きの行だけを認める。
+        assert.ok(h.scientific_name && h.plant_source?.startsWith('https://'), h.name);
+      }
+    }
   }
   const changes = [];
-  for (const [file, expected] of [['hostplants.csv', hosts], ['general_notes.csv', notes]]) {
+  for (const [file, expected] of [['hostplants.csv', approvedHosts], ['general_notes.csv', notes]]) {
     const text = read(file);
     const parsed = parseCsv(text);
     const pending = new Map(expected);
     for (const row of toObjects(parsed)) {
-      if (!isSugiRow(row)) continue;
+      if (!isSugiRow(row) && !row.record_id.startsWith(relatedPrefix)) continue;
       const { __recordIndex: _index, ...record } = row;
       assert.deepEqual(record, pending.get(record.record_id), record.record_id);
       pending.delete(record.record_id);
@@ -93,5 +143,5 @@ export function checkSugi(write = false) {
     changes.push([file, text + addition]);
   }
   for (const [file, text] of changes) fs.writeFileSync(new URL('../../normalized_data/' + file, import.meta.url), text);
-  return { notes: notes.size, hosts: hosts.size };
+  return { notes: notes.size, hosts: hosts.size, relatedHosts: followupHosts.size };
 }

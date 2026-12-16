@@ -21951,3 +21951,47 @@ host-sugi1987-p236-05-1,species-5209,コナラ,ブナ科,文献,,幼虫,日本�
 host-sugi1987-p239-03-1,species-5161,イラクサ,イラクサ科,文献,,幼虫,日本産蛾類生態図鑑 p. 239,
 host-sugi1987-p239-03-2,species-5161,クズ,マメ科,文献,花・つぼみ,幼虫,日本産蛾類生態図鑑 p. 239,
 host-sugi1987-p239-03-3,species-5161,ヌスビトハギ,マメ科,文献,花・つぼみ,幼虫,日本産蛾類生態図鑑 p. 239,
+host-sugi1987-p096-01-1,species-3742,ブドウ類,ブドウ科,文献,,幼虫,日本産蛾類生態図鑑 p. 96,栽培ブドウの種・品種は不詳
+host-sugi1987-p098-02-3,species-3762,エゾノカワヤナギ,ヤナギ科,文献,,幼虫,日本産蛾類生態図鑑 p. 98,
+host-sugi1987-p127-01-1,species-4479,アサガオ,ヒルガオ科,文献,,幼虫,日本産蛾類生態図鑑 p. 127,
+host-sugi1987-p131-02-1,species-4503,ニワウメ,バラ科,文献,,幼虫,日本産蛾類生態図鑑 p. 131,
+host-sugi1987-p138-02-2,species-4563,コハウチワカエデ,ムクロジ科,文献,,幼虫,日本産蛾類生態図鑑 p. 138,ヒメウチワカエデでの観察例
+host-sugi1987-p156-04-1,species-4633,オヒョウ,ニレ科,文献,,幼虫,日本産蛾類生態図鑑 pp. 156-157,ハルニレとともに食樹として報告（個別の産地は不明）
+host-sugi1987-p159-01-7,species-4634,オオイタヤメイゲツ,ムクロジ科,文献,,幼虫,日本産蛾類生態図鑑 p. 159,
+host-sugi1987-p159-01-8,species-4634,ヒトツバカエデ,ムクロジ科,文献,,幼虫,日本産蛾類生態図鑑 p. 159,
+host-sugi1987-p169-04-1,species-4561,イヌコリヤナギ,ヤナギ科,文献,,幼虫,日本産蛾類生態図鑑 pp. 169-170,ヤナギ属の利用に関する文献記録
+host-sugi1987-p173-05-1,species-4689,ヒメクロマメノキ,ツツジ科,文献,,幼虫,日本産蛾類生態図鑑 p. 173,大雪山系での記録（原表記はコバノクロマメノキ）
+host-sugi1987-p220-03-3,species-5865,オオイヌタデ,タデ科,文献,,幼虫,日本産蛾類生態図鑑 p. 220,北海道苫小牧市での記録
+host-sugi1987-p229-05-1,species-5447,バンジロウ,フトモモ科,文献,,幼虫,日本産蛾類生態図鑑 p. 229,沖縄本島での記録
+host-sugi1987-p244-01-1,species-5299,ヌマスゲ,カヤツリグサ科,文献,葉,幼虫,日本産蛾類生態図鑑 p. 244,生葉を好むとの記録
+host-refcheck-sohn-2018-limacodidae-1,species-1532,リョウブ,リョウブ科,文献,,幼虫,Sohn et al. (2018) 3種のイラガ科,日本の既報をまとめた寄主目録による
+host-refcheck-sohn-2018-limacodidae-2,species-1532,フサザクラ,フサザクラ科,文献,,幼虫,Sohn et al. (2018) 3種のイラガ科,日本の既報をまとめた寄主目録による
+host-refcheck-sohn-2018-limacodidae-3,species-1532,マンサク,マンサク科,文献,,幼虫,Sohn et al. (2018) 3種のイラガ科,日本の既報をまとめた寄主目録による
+host-refcheck-ohbayashi-2020-natada-1,species-1537,ヤブツバキ,ツバキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,八丈島での食害記録（表1、図3）
+host-refcheck-ohbayashi-2020-natada-2,species-1537,タブノキ,クスノキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,八丈島での食害記録（表1、図4）
+host-refcheck-ohbayashi-2020-natada-3,species-1537,ヤブニッケイ,クスノキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,八丈島での食害記録（表1、図5）
+host-refcheck-ohbayashi-2020-natada-4,species-1537,スダジイ,ブナ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-5,species-1537,イヌマキ,マキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-6,species-1537,シンノウヤシ,ヤシ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,八丈島での食害記録（表1、図6）
+host-refcheck-ohbayashi-2020-natada-7,species-1537,ビロウ,ヤシ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-8,species-1537,ヒサカキ,モッコク科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-9,species-1537,ホルトノキ,ホルトノキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-10,species-1537,キンモクセイ,モクセイ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-11,species-1537,アオキ,アオキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-ohbayashi-2020-natada-12,species-1537,アオノクマタケラン,ショウガ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,八丈島での食害記録（表1、図7）
+host-refcheck-ohbayashi-2020-natada-13,species-1537,モチノキ,モチノキ科,文献,,幼虫,大林隆司ほか (2020) クロスジイラガの食害植物,青ヶ島・八丈島の調査で確認された食害植物（表1）
+host-refcheck-takahashi-1980-tea-geometrids-1,species-3708,チャノキ,ツバキ科,文献,葉,幼虫,高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類,第1表にチャの葉の食害を記載
+host-refcheck-odokon-cleora-insolita-1,species-3673,リンゴ,バラ科,文献,,幼虫,農林有害動物・昆虫名鑑 ルリモンエダシャク,
+host-refcheck-sohn-yen-2005-epipleminae-1,species-3524,オオカメノキ,ガマズミ科,文献,,幼虫,Sohn & Yen (2005) Epipleminae,日本産の寄主として文献に記載
+host-refcheck-hara-hokkaido-kususan-1,species-4471,ミズキ,ミズキ科,文献,,幼虫,北海道立林業試験場 クスサン,
+host-refcheck-kinki-odaigahara-monitoring-1-4-1,species-4506,サラサドウダン,ツツジ科,文献,,幼虫,近畿地方環境事務所 大台ヶ原の動物モニタリング資料1-4,種単位の食樹記録
+host-refcheck-chiba-muse-20211015-clanis-1,species-4497,エンジュ,マメ科,文献,,幼虫,斉藤明子 (2021) トビイロスズメ幼虫,
+host-refcheck-nara-edu-marumba-1,species-4502,アラカシ,ブナ科,文献,,幼虫,奈良教育大学 クチバスズメ,
+host-refcheck-yokota-2024-kawasaki-notodontidae-1,species-4561,フリソデヤナギ,ヤナギ科,文献,葉,幼虫,横田光邦ほか (2024) 川崎市のシャチホコガ科,2023年10月に川崎市で植栽木の葉を食べる終齢幼虫1頭を確認
+host-refcheck-ffpri-hkd-lymantria-dispar-1,species-4712,クリ,ブナ科,文献,葉,幼虫,森林総合研究所北海道支所 マイマイガ,
+host-refcheck-pogue-schaefer-2007-lymantria-1,species-4717,アベマキ,ブナ科,文献,,幼虫,Pogue & Schaefer (2007) Lymantria,愛知県豊田市で幼虫の摂食を確認
+host-refcheck-pogue-schaefer-2007-lymantria-2,species-4717,コナラ,ブナ科,文献,,幼虫,Pogue & Schaefer (2007) Lymantria,愛知県豊田市で幼虫の摂食を確認
+host-refcheck-pogue-schaefer-2007-lymantria-3,species-4717,アラカシ,ブナ科,文献,,幼虫,Pogue & Schaefer (2007) Lymantria,愛知県豊田市で幼虫の摂食を確認
+host-refcheck-hro-nonnemaimai-1,species-4714,エゾマツ,マツ科,文献,,幼虫,北海道立総合研究機構 ノンネマイマイ,美唄市で老齢幼虫を記録
+host-refcheck-hro-nonnemaimai-2,species-4714,ミズナラ,ブナ科,文献,,幼虫,北海道立総合研究機構 ノンネマイマイ,新得町で採集した幼虫を飼育し、成虫を確認
+host-refcheck-hro-nonnemaimai-3,species-4714,ドイツトウヒ,マツ科,文献,,幼虫,北海道立総合研究機構 ノンネマイマイ,1987年に江別市の防雪林で食害（原表記はヨーロッパトウヒ）

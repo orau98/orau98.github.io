@@ -1,0 +1,347 @@
+{
+  "checked_at": "2026-12-16",
+  "scope": "杉編（1987）の保留記録に関連して確認した別文献の寄主。origin_id は調査の契機となった原図鑑の項。判定は原図鑑の採否と独立。頁を持たないWeb資料では該当欄を locator に記載。",
+  "records": [
+    {
+      "origin_id": "p018-03",
+      "decision": "include",
+      "insect_id": "species-1532",
+      "current_name": "ウストビイラガ",
+      "current_scientific_name": "Ceratonema sericeum (Butler, 1881)",
+      "source_key": "sohn-2018-limacodidae",
+      "reference": "Sohn et al. (2018) 3種のイラガ科",
+      "locator": "p.392, Ceratonema butleri, Host plants / Remarks",
+      "url": "https://doi.org/10.1016/j.japb.2018.07.006",
+      "reason": "旧学名との関係をRemarksで確認。中臣（1968・1987）と井上（1982）に基づく寄主の整理で、新たな野外観察ではない。",
+      "hosts": [
+        {
+          "name": "リョウブ",
+          "family": "リョウブ科",
+          "notes": "日本の既報をまとめた寄主目録による"
+        },
+        {
+          "name": "フサザクラ",
+          "family": "フサザクラ科",
+          "notes": "日本の既報をまとめた寄主目録による"
+        },
+        {
+          "name": "マンサク",
+          "family": "マンサク科",
+          "notes": "日本の既報をまとめた寄主目録による"
+        }
+      ]
+    },
+    {
+      "origin_id": "p019-01",
+      "decision": "include",
+      "insect_id": "species-1537",
+      "current_name": "クロスジイラガ",
+      "current_scientific_name": "Natada takemurai Inoue, 1986",
+      "source_key": "ohbayashi-2020-natada",
+      "reference": "大林隆司ほか (2020) クロスジイラガの食害植物",
+      "locator": "pp.554–556、表1、図3–7（PDF 22–24頁）",
+      "url": "https://publ.moth.jp/tsushin/251-300/jhj296.pdf#page=23",
+      "reason": "原図鑑の未同定個体とは独立した青ヶ島・八丈島の調査。表の akemurai は本文・要旨・図説で takemurai と確認。食害記録で、植物ごとの飼育羽化は未確認。図示以外の島別内訳は付さない。アオキは原表のGarryaceaeに対しサイトのアオキ科に統一。",
+      "hosts": [
+        {
+          "name": "ヤブツバキ",
+          "family": "ツバキ科",
+          "notes": "八丈島での食害記録（表1、図3）"
+        },
+        {
+          "name": "タブノキ",
+          "family": "クスノキ科",
+          "notes": "八丈島での食害記録（表1、図4）"
+        },
+        {
+          "name": "ヤブニッケイ",
+          "family": "クスノキ科",
+          "notes": "八丈島での食害記録（表1、図5）"
+        },
+        {
+          "name": "スダジイ",
+          "family": "ブナ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）"
+        },
+        {
+          "name": "イヌマキ",
+          "family": "マキ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）"
+        },
+        {
+          "name": "シンノウヤシ",
+          "family": "ヤシ科",
+          "notes": "八丈島での食害記録（表1、図6）",
+          "scientific_name": "Phoenix roebelenii",
+          "plant_source": "https://publ.moth.jp/tsushin/251-300/jhj296.pdf#page=23"
+        },
+        {
+          "name": "ビロウ",
+          "family": "ヤシ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）",
+          "plant_profile": "plant-profile-000717"
+        },
+        {
+          "name": "ヒサカキ",
+          "family": "モッコク科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）"
+        },
+        {
+          "name": "ホルトノキ",
+          "family": "ホルトノキ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）"
+        },
+        {
+          "name": "キンモクセイ",
+          "family": "モクセイ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）"
+        },
+        {
+          "name": "アオキ",
+          "family": "アオキ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）",
+          "plant_profile": "plant-profile-003433"
+        },
+        {
+          "name": "アオノクマタケラン",
+          "family": "ショウガ科",
+          "notes": "八丈島での食害記録（表1、図7）"
+        },
+        {
+          "name": "モチノキ",
+          "family": "モチノキ科",
+          "notes": "青ヶ島・八丈島の調査で確認された食害植物（表1）"
+        }
+      ]
+    },
+    {
+      "origin_id": "p083-02",
+      "decision": "include",
+      "insect_id": "species-3708",
+      "current_name": "ナミガタエダシャク",
+      "current_scientific_name": "Heterarmia charon (Butler, 1878)",
+      "source_key": "takahashi-1980-tea-geometrids",
+      "reference": "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類",
+      "locator": "p.263 第1表（PDF 35頁）",
+      "url": "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35",
+      "reason": "茶の葉を食害する種の表でナミガタエダシャクを確認。応動昆の寄主一覧とも一致。",
+      "hosts": [
+        {
+          "name": "チャノキ",
+          "family": "ツバキ科",
+          "part": "葉",
+          "notes": "第1表にチャの葉の食害を記載"
+        }
+      ]
+    },
+    {
+      "origin_id": "p083-03",
+      "decision": "include",
+      "insect_id": "species-3673",
+      "current_name": "ルリモンエダシャク",
+      "current_scientific_name": "Cleora insolita (Butler, 1878)",
+      "source_key": "odokon-cleora-insolita",
+      "reference": "農林有害動物・昆虫名鑑 ルリモンエダシャク",
+      "locator": "影響を受ける作物（寄主植物）・果樹",
+      "url": "https://odokon.org/pest-detail/?p_name=%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%B3%E3%82%A8%E3%83%80%E3%82%B7%E3%83%A3%E3%82%AF&p_type=pest",
+      "reason": "名鑑でリンゴを寄主と明記。原図鑑は幼虫を得た記録。",
+      "hosts": [
+        {
+          "name": "リンゴ",
+          "family": "バラ科"
+        }
+      ]
+    },
+    {
+      "origin_id": "p115-02",
+      "decision": "include",
+      "insect_id": "species-3524",
+      "current_name": "クロオビシロフタオ",
+      "current_scientific_name": "Oroplema plagifera (Butler, 1881)",
+      "source_key": "sohn-yen-2005-epipleminae",
+      "reference": "Sohn & Yen (2005) Epipleminae",
+      "locator": "p.65, Oroplema plagifera, Host plants and Biology（PDF 22頁）",
+      "url": "https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=22",
+      "reason": "日本産について V. furcatum の利用を明記。井上（1982）と杉編（1987）を参照した二次資料。",
+      "hosts": [
+        {
+          "name": "オオカメノキ",
+          "family": "ガマズミ科",
+          "notes": "日本産の寄主として文献に記載"
+        }
+      ]
+    },
+    {
+      "origin_id": "p124-01",
+      "decision": "include",
+      "insect_id": "species-4471",
+      "current_name": "クスサン",
+      "current_scientific_name": "Saturnia japonica (Moore, 1872)",
+      "source_key": "hara-hokkaido-kususan",
+      "reference": "北海道立林業試験場 クスサン",
+      "locator": "PDF 2頁、生態・宿主",
+      "url": "https://www.hro.or.jp/forest/research/fri/kanko/fukyu/jumoku/konchu/data/cho-ga/yamamayu/kususan/kaisetu.pdf#page=2",
+      "reason": "原図鑑の観察を含む文献に基づく解説。ミズキを宿主として明記。",
+      "hosts": [
+        {
+          "name": "ミズキ",
+          "family": "ミズキ科"
+        }
+      ]
+    },
+    {
+      "origin_id": "p128-03",
+      "decision": "include",
+      "insect_id": "species-4506",
+      "current_name": "コウチスズメ",
+      "current_scientific_name": "Smerinthus tokyonis Matsumura, 1921",
+      "source_key": "kinki-odaigahara-monitoring-1-4",
+      "reference": "近畿地方環境事務所 大台ヶ原の動物モニタリング資料1-4",
+      "locator": "資料1-4 p.114 コウチスズメ（PDF 115頁）",
+      "url": "https://kinki.env.go.jp/nature/odaigahara/saisei/pdf/hyoukaiinkai/h24sn2/h24_sn2_08.pdf#page=115",
+      "reason": "奈良県（2008）を引いて食樹を記載。原図鑑のベニサラサドウダンに限定しない。",
+      "hosts": [
+        {
+          "name": "サラサドウダン",
+          "family": "ツツジ科",
+          "notes": "種単位の食樹記録"
+        }
+      ]
+    },
+    {
+      "origin_id": "p130-02",
+      "decision": "include",
+      "insect_id": "species-4497",
+      "current_name": "トビイロスズメ",
+      "current_scientific_name": "Clanis bilineata (Walker, 1866)",
+      "source_key": "chiba-muse-20211015-clanis",
+      "reference": "斉藤明子 (2021) トビイロスズメ幼虫",
+      "locator": "2021年10月15日、食草の列挙",
+      "url": "https://www.chiba-muse.or.jp/NATURAL/special/ecoparkwitness/2021/20211015_04.htm",
+      "reason": "ニセアカシアとエンジュを区別して記載。写真個体の採集木とはしない。",
+      "hosts": [
+        {
+          "name": "エンジュ",
+          "family": "マメ科"
+        }
+      ]
+    },
+    {
+      "origin_id": "p130-04",
+      "decision": "include",
+      "insect_id": "species-4502",
+      "current_name": "クチバスズメ",
+      "current_scientific_name": "Marumba sperchius (Ménétriès, 1857)",
+      "source_key": "nara-edu-marumba",
+      "reference": "奈良教育大学 クチバスズメ",
+      "locator": "説明・幼虫の食樹",
+      "url": "https://www.nara-edu.ac.jp/cnee/Narakyou-InsectAndSoil_folder/Narakyou-InsectAndSoil/INSECT%20PAGES/Kuchibasuzume.html",
+      "reason": "アラカシを食べると明示。ウラジロガシは引き続き保留。",
+      "hosts": [
+        {
+          "name": "アラカシ",
+          "family": "ブナ科"
+        }
+      ]
+    },
+    {
+      "origin_id": "p169-04",
+      "decision": "include",
+      "insect_id": "species-4561",
+      "current_name": "クワゴモドキシャチホコ",
+      "current_scientific_name": "Gonoclostera timoniorum (Bremer, 1861)",
+      "source_key": "yokota-2024-kawasaki-notodontidae",
+      "reference": "横田光邦ほか (2024) 川崎市のシャチホコガ科",
+      "locator": "p.16（3）図3（PDF 2頁）",
+      "url": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-3.pdf#page=2",
+      "reason": "植栽されたネコヤナギとバッコヤナギの雑種での直接摂食。両親種に割り振らない。",
+      "hosts": [
+        {
+          "name": "フリソデヤナギ",
+          "family": "ヤナギ科",
+          "part": "葉",
+          "notes": "2023年10月に川崎市で植栽木の葉を食べる終齢幼虫1頭を確認",
+          "scientific_name": "Salix × leucopithecia",
+          "plant_source": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "origin_id": "p175-04",
+      "decision": "include",
+      "insect_id": "species-4712",
+      "current_name": "マイマイガ",
+      "current_scientific_name": "Lymantria dispar (Linnaeus, 1758)",
+      "source_key": "ffpri-hkd-lymantria-dispar",
+      "reference": "森林総合研究所北海道支所 マイマイガ",
+      "locator": "マイマイガ・加害樹種、被害",
+      "url": "https://www.ffpri.go.jp/hkd/kenkyushokai/tree_pests/lepi_dokuga.html",
+      "reason": "クリを加害樹種に明記。原図鑑での観察や飼育試験とは区別。",
+      "hosts": [
+        {
+          "name": "クリ",
+          "family": "ブナ科",
+          "part": "葉"
+        }
+      ]
+    },
+    {
+      "origin_id": "p176-02",
+      "decision": "include",
+      "insect_id": "species-4717",
+      "current_name": "オオヤママイマイ",
+      "current_scientific_name": "Lymantria lucescens (Butler, 1881)",
+      "source_key": "pogue-schaefer-2007-lymantria",
+      "reference": "Pogue & Schaefer (2007) Lymantria",
+      "locator": "p.102 Lymantria lucescens, Food Plants（PDF 113頁）",
+      "url": "https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113",
+      "reason": "愛知県豊田市で著者らが Q. variabilis・Q. serrata・Q. glauca で摂食を直接確認。クヌギは既収録。カシワと別文献からの引用は含めない。",
+      "hosts": [
+        {
+          "name": "アベマキ",
+          "family": "ブナ科",
+          "notes": "愛知県豊田市で幼虫の摂食を確認"
+        },
+        {
+          "name": "コナラ",
+          "family": "ブナ科",
+          "notes": "愛知県豊田市で幼虫の摂食を確認"
+        },
+        {
+          "name": "アラカシ",
+          "family": "ブナ科",
+          "notes": "愛知県豊田市で幼虫の摂食を確認"
+        }
+      ]
+    },
+    {
+      "origin_id": "p176-04",
+      "decision": "include",
+      "insect_id": "species-4714",
+      "current_name": "ノンネマイマイ",
+      "current_scientific_name": "Lymantria monacha (Linnaeus, 1758)",
+      "source_key": "hro-nonnemaimai",
+      "reference": "北海道立総合研究機構 ノンネマイマイ",
+      "locator": "写真1–3、寄主、被害と防除",
+      "url": "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/cho-ga/dokuga/nonnema/note.html",
+      "reason": "北海道の写真・寄主欄または食害記録と結びつく樹種に限定。1943年の文献のみのものは留保。",
+      "hosts": [
+        {
+          "name": "エゾマツ",
+          "family": "マツ科",
+          "notes": "美唄市で老齢幼虫を記録"
+        },
+        {
+          "name": "ミズナラ",
+          "family": "ブナ科",
+          "notes": "新得町で採集した幼虫を飼育し、成虫を確認"
+        },
+        {
+          "name": "ドイツトウヒ",
+          "family": "マツ科",
+          "notes": "1987年に江別市の防雪林で食害（原表記はヨーロッパトウヒ）"
+        }
+      ]
+    }
+  ]
+}

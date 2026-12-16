@@ -1,6 +1,204 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    key: "sohn-2018-limacodidae",
+    type: "article",
+    title: "Three species of Limacodidae (Lepidoptera, Zygaenoidea), new to Korea",
+    authors: [
+      "Jae-Cheon Sohn",
+      "Sung-Soo Kim",
+      "Sei-Woong Choi"
+    ],
+    year: "2018",
+    journal: "Journal of Asia-Pacific Biodiversity",
+    volume: "11",
+    issue: "3",
+    pages: "391–394",
+    doi: "10.1016/j.japb.2018.07.006",
+    references: [
+      "Sohn et al. (2018) 3種のイラガ科"
+    ],
+    url: "https://doi.org/10.1016/j.japb.2018.07.006"
+  },
+  {
+    key: "ohbayashi-2020-natada",
+    type: "article",
+    title: "東京都青ヶ島・八丈島におけるクロスジイラガの大発生と食害植物",
+    authors: [
+      "大林隆司",
+      "加藤綾奈",
+      "野口貴",
+      "下野大輝",
+      "小林和郎",
+      "山内佑紀",
+      "山口修平",
+      "小野剛",
+      "竹内浩二"
+    ],
+    year: "2020",
+    journal: "蛾類通信",
+    issue: "296",
+    pages: "554–557",
+    references: [
+      "大林隆司ほか (2020) クロスジイラガの食害植物"
+    ],
+    url: "https://publ.moth.jp/tsushin/251-300/jhj296.pdf#page=23"
+  },
+  {
+    key: "takahashi-1980-tea-geometrids",
+    type: "article",
+    title: "茶園で多発しているヨモギエダシャクの生態と防除",
+    authors: [
+      "高橋浅夫"
+    ],
+    year: "1980",
+    journal: "植物防疫",
+    volume: "34",
+    issue: "6",
+    references: [
+      "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類"
+    ],
+    url: "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35"
+  },
+  {
+    key: "odokon-cleora-insolita",
+    type: "web",
+    title: "農林有害動物・昆虫名鑑 ルリモンエダシャク",
+    authors: [
+      "日本応用動物昆虫学会"
+    ],
+    references: [
+      "農林有害動物・昆虫名鑑 ルリモンエダシャク"
+    ],
+    url: "https://odokon.org/pest-detail/?p_name=%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%B3%E3%82%A8%E3%83%80%E3%82%B7%E3%83%A3%E3%82%AF&p_type=pest"
+  },
+  {
+    key: "sohn-yen-2005-epipleminae",
+    type: "article",
+    title: "A Taxonomic Revision of the Korean Epipleminae (Lepidoptera: Uraniidae), with Phylogenetic Comments on the Involved Genera",
+    authors: [
+      "Jae-Cheon Sohn",
+      "Shen-Horn Yen"
+    ],
+    year: "2005",
+    journal: "Zoological Studies",
+    volume: "44",
+    issue: "1",
+    pages: "44–70",
+    references: [
+      "Sohn & Yen (2005) Epipleminae"
+    ],
+    url: "https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=22"
+  },
+  {
+    key: "hara-hokkaido-kususan",
+    type: "report",
+    title: "クスサン",
+    authors: [
+      "原秀穂"
+    ],
+    publisher: "北海道立林業試験場",
+    references: [
+      "北海道立林業試験場 クスサン"
+    ],
+    url: "https://www.hro.or.jp/forest/research/fri/kanko/fukyu/jumoku/konchu/data/cho-ga/yamamayu/kususan/kaisetu.pdf#page=2"
+  },
+  {
+    key: "kinki-odaigahara-monitoring-1-4",
+    type: "report",
+    title: "動物モニタリング調査結果のとりまとめについて",
+    authors: [
+      "近畿地方環境事務所"
+    ],
+    references: [
+      "近畿地方環境事務所 大台ヶ原の動物モニタリング資料1-4"
+    ],
+    url: "https://kinki.env.go.jp/nature/odaigahara/saisei/pdf/hyoukaiinkai/h24sn2/h24_sn2_08.pdf#page=115"
+  },
+  {
+    key: "chiba-muse-20211015-clanis",
+    type: "web",
+    title: "生態園の自然　トビイロスズメ幼虫",
+    authors: [
+      "斉藤明子"
+    ],
+    year: "2021",
+    publisher: "千葉県立中央博物館",
+    references: [
+      "斉藤明子 (2021) トビイロスズメ幼虫"
+    ],
+    url: "https://www.chiba-muse.or.jp/NATURAL/special/ecoparkwitness/2021/20211015_04.htm"
+  },
+  {
+    key: "nara-edu-marumba",
+    type: "web",
+    title: "クチバスズメ",
+    authors: [
+      "奈良教育大学"
+    ],
+    references: [
+      "奈良教育大学 クチバスズメ"
+    ],
+    url: "https://www.nara-edu.ac.jp/cnee/Narakyou-InsectAndSoil_folder/Narakyou-InsectAndSoil/INSECT%20PAGES/Kuchibasuzume.html"
+  },
+  {
+    key: "yokota-2024-kawasaki-notodontidae",
+    type: "article",
+    title: "川崎市におけるヤナギ科 Salicaceae を寄主植物とするシャチホコガ科 Notodontidae の記録",
+    authors: [
+      "横田光邦",
+      "三田村瞬",
+      "平野敦士"
+    ],
+    year: "2024",
+    journal: "川崎市青少年科学館紀要",
+    issue: "34",
+    pages: "15–16",
+    references: [
+      "横田光邦ほか (2024) 川崎市のシャチホコガ科"
+    ],
+    url: "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-3.pdf#page=2"
+  },
+  {
+    key: "ffpri-hkd-lymantria-dispar",
+    type: "web",
+    title: "マイマイガ",
+    authors: [
+      "森林総合研究所北海道支所"
+    ],
+    references: [
+      "森林総合研究所北海道支所 マイマイガ"
+    ],
+    url: "https://www.ffpri.go.jp/hkd/kenkyushokai/tree_pests/lepi_dokuga.html"
+  },
+  {
+    key: "pogue-schaefer-2007-lymantria",
+    type: "report",
+    title: "A review of selected species of Lymantria Hübner [1819] including three new species (Lepidoptera: Noctuidae: Lymantriinae) from subtropical and temperate regions of Asia, some potentially invasive to North America",
+    authors: [
+      "Michael G. Pogue",
+      "Paul W. Schaefer"
+    ],
+    year: "2007",
+    publisher: "USDA Forest Service, FHTET-2006-07",
+    references: [
+      "Pogue & Schaefer (2007) Lymantria"
+    ],
+    url: "https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113"
+  },
+  {
+    key: "hro-nonnemaimai",
+    type: "web",
+    title: "ノンネマイマイ",
+    authors: [
+      "北海道立総合研究機構 林業試験場"
+    ],
+    references: [
+      "北海道立総合研究機構 ノンネマイマイ"
+    ],
+    url: "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/cho-ga/dokuga/nonnema/note.html"
+  },
+  {
     key: "sugi-1987-moths",
     type: "book",
     title: "日本産蛾類生態図鑑",

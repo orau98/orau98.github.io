@@ -6,7 +6,7 @@
   "source_sha256": "5829e44fd5eace114402e500e24bbd0e89081c3a108e7164c0628a25fa930cf4",
   "checked_at": "2026-12-16",
   "scope": "冊子13〜244頁の図版参照を伴う見出し候補と、解説中で区別した一部の関連種。headingは見出しの冊子頁と画像内の行番号。1見出しに複数の記録を含み、種数とは異なる。",
-  "verification": "見開き分割後に日英OCRと原画像を対照。current_name・current_scientific_nameは照合時のサイトの分類。既存の記録は保持し、飼育下の給餌や産卵基質だけで食草を追加しない。",
+  "verification": "見開き分割後に日英OCRと原画像を対照。current_name・current_scientific_nameは照合時のサイトの分類。既存の記録は保持し、飼育下の給餌や産卵基質だけで食草を追加しない。 再照合では国内での旧学名の適用と、当該記録に対する個別の再同定を区別した。related_sources は別出典の記録への参照で、原図鑑の未確定個体を同定するものではない。",
   "excluded_headings": [
     {
       "heading": "128.37",
@@ -129,14 +129,18 @@
       "printed_page": 13,
       "original_name": "タケノホソクロバ",
       "original_scientific_name": "Balataea funeralis",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-1547",
+      "current_name": "タケノホソクロバ",
+      "current_scientific_name": "Fuscartona martini (Efetov, 1997)",
+      "decision": "include",
+      "approved_content": "若い幼虫はタケやササに群れて葉肉を削り、白い食痕を残す。中齢以降は分散し、葉身を直線状に食べる。",
       "hosts": [],
-      "reason": "和名は現行のFuscartona martiniに対応するが、F. funeralisは別種のヒメクロバ。旧記録の帰属を保留。",
-      "heading": "13.24"
+      "reason": "Efetov & Tarmann（2024）p.424 の旧用法と、海老名産、黒色の成虫、タケ・ササの加害記述を照合。真の F. funeralis（ヒメクロバ）を異名とせず、越冬態も採らない。",
+      "heading": "13.24",
+      "sources": [
+        "https://shilap.org/revista/article/download/956/2894#page=16",
+        "https://doi.org/10.3897/zookeys.1285.189091"
+      ]
     },
     {
       "source_id": "p013-03",
@@ -177,14 +181,17 @@
       "printed_page": 14,
       "original_name": "ヘリジロクロマダラ",
       "original_scientific_name": "Clelea albicilia",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-1550",
+      "current_name": "ヘリジロクロマダラ",
+      "current_scientific_name": "Pseudoinope fusca (Leech, [1889])",
+      "decision": "include",
+      "approved_content": "幼虫は群れでヤマアジサイの新葉や花弁を食べる。葉裏などに扁平な楕円形の繭を作り、秋に蛹化した個体は蛹で越冬する。",
       "hosts": [],
-      "reason": "現在の和名に対応するPseudoinope fuscaとの関係が未確定。",
-      "heading": "14.16"
+      "reason": "Efetov & Tarmann（2024）p.438 で Clelea albicilia Inoue を Pseudoinope fusca の異名として確認。ヤマアジサイは既収録。",
+      "heading": "14.16",
+      "sources": [
+        "https://shilap.org/revista/article/download/956/2894#page=30"
+      ]
     },
     {
       "source_id": "p014-03",
@@ -240,14 +247,18 @@
       "printed_page": 15,
       "original_name": "ホタルガ",
       "original_scientific_name": "Pidorus glaucopis",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-1567",
+      "current_name": "ホタルガ",
+      "current_scientific_name": "Pidorus atratus Butler, 1877",
+      "decision": "include",
+      "approved_content": "平地では4月下旬〜5月中旬と8月下旬〜9月中旬に老熟幼虫が見られる。幼虫は刺激を受けると体を丸め、刺毛の付け根から特有のにおいがする液を出す。",
       "hosts": [],
-      "reason": "現在の日本産ホタルガはPidorus atratus。旧学名の適用範囲の精査が必要。",
-      "heading": "15.06"
+      "reason": "海老名の記録。佐藤・鶴崎（2010）p.73 第43項で国内の旧用法を確認。全域の P. glaucopis を異名とはしない。",
+      "heading": "15.06",
+      "sources": [
+        "https://www.pref.tottori.lg.jp/secure/1072780/4778.pdf#page=29",
+        "https://www.pref.kanagawa.jp/uploaded/attachment/10330.pdf#page=43"
+      ]
     },
     {
       "source_id": "p015-03",
@@ -373,14 +384,17 @@
       "printed_page": 17,
       "original_name": "ムラサキイラガ",
       "original_scientific_name": "Austrapoda nitobeana",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-1528",
+      "current_name": "ウスムラサキイラガ",
+      "current_scientific_name": "Austrapoda hepatica Inoue, 1987",
+      "decision": "include",
+      "approved_content": "神奈川県秦野市の弘法山で1984年9月9日に終齢幼虫が記録された。",
       "hosts": [],
-      "reason": "Owada & Hara, Immature stages of Pseudopsyche and Austrapoda, pp.7–8 によれば、学名は A. dentata の異名だが本書の図版2図3は A. hepatica。本文の帰属は保留。",
-      "heading": "17.20"
+      "reason": "Owada & Hara（2002）pp.7–8 が図版2図3の幼虫を A. hepatica と再同定したため、同図に対応する産地・齢期・日付だけを採用。A. nitobeana の異名関係だけでは本文の多食性や化性を移せない。",
+      "heading": "17.20",
+      "sources": [
+        "https://opac.std.cloud.iliswave.jp/iwjs0007opc/bdyview.do?bodyid=TC11005206&elmid=Body&fname=216355700010009.pdf#page=7"
+      ]
     },
     {
       "source_id": "p017-03",
@@ -481,7 +495,10 @@
           "reason": "幼虫の発見場所と摂食記録を区別。"
         }
       ],
-      "heading": "18.16"
+      "heading": "18.16",
+      "related_sources": [
+        "sohn-2018-limacodidae"
+      ]
     },
     {
       "source_id": "p018-04",
@@ -540,8 +557,14 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "図版3図4–5。国内でヒサカキに付着していたが種未確定。",
-      "heading": "19.10"
+      "reason": "図版3図4–5。国内でヒサカキに付着していたが種未確定。 大林（2020）『蛾類通信』296:564–565 はクロスジイラガ説を提示したが、液浸標本を確認できず推定にとどめた。別報の食害調査は別出典に分離。",
+      "heading": "19.10",
+      "sources": [
+        "https://publ.moth.jp/tsushin/251-300/jhj296.pdf#page=33"
+      ],
+      "related_sources": [
+        "ohbayashi-2020-natada"
+      ]
     },
     {
       "source_id": "p019-02",
@@ -1617,8 +1640,11 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "ユキムカエフユシャクなど近縁種の記載前。複数産地の記載と食樹数は再確認が必要。",
-      "heading": "34.02"
+      "reason": "ユキムカエフユシャクなど近縁種の記載前。複数産地の記載と食樹数は再確認が必要。 中島（1993）の三ツ池公園の種一覧からは同地の図示個体の再同定までは確認できない。",
+      "heading": "34.02",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/yadoriga/1993/152/1993_KJ00006298384/_pdf"
+      ]
     },
     {
       "source_id": "p034-02",
@@ -1680,8 +1706,11 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "旧記録の分類に著者自身が注意を促しており、1992年の同属近縁種の記載より前。多様な産地と食樹の記録を一括して帰属させない。",
-      "heading": "35.08"
+      "reason": "旧記録の分類に著者自身が注意を促しており、1992年の同属近縁種の記載より前。多様な産地と食樹の記録を一括して帰属させない。 中島（1993）の三ツ池公園の種一覧からは同地の図示個体の再同定までは確認できない。",
+      "heading": "35.08",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/yadoriga/1993/152/1993_KJ00006298384/_pdf"
+      ]
     },
     {
       "source_id": "p035-03",
@@ -2847,17 +2876,20 @@
       "decision": "include",
       "approved_content": "日光では9月初めに若齢幼虫が見られ、10月初旬に蛹になった。幼虫はサラシナショウマとオオバショウマの葉につき、サラシナショウマの花からも見つかった。",
       "hosts": [],
-      "reason": "見出しはp.48。農業環境技術研究所報告37号No.398でAcasis appensataの異名と確認。ルリオビナミシャクの食樹と欧州の記述は除外。花は発見のみ。",
+      "reason": "見出しはp.48。農業環境技術研究所報告37号No.398でAcasis appensataの異名と確認。ルリオビナミシャクの食樹と欧州の記述は除外。花は発見のみ。 国立科学博物館の標本で和名を照合。",
       "already_recorded": [
         "サラシナショウマ"
       ],
       "withheld_hosts": [
         {
           "name": "オオバショウマ",
-          "reason": "サイトの植物辞書に原表記なし。"
+          "reason": "キンポウゲ科のオオバショウマと確認。葉につくとの記載は既存の生態注記に残し、摂食部位までは断定しない。"
         }
       ],
-      "heading": "48.39"
+      "heading": "48.39",
+      "sources": [
+        "https://db.kahaku.go.jp/webmuseum/detail?cls=col_b1_01&pkey=TNS-VS%2C951671%2C"
+      ]
     },
     {
       "source_id": "p049-02",
@@ -3659,11 +3691,14 @@
       "insect_id": "species-4220",
       "current_name": "セスジナミシャク",
       "current_scientific_name": "Evecliptopera illitata (Wileman, 1911)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫は刺激を受けると体を丸める。年2化で、葉の間で蛹化し、蛹で越冬する。",
       "hosts": [],
-      "reason": "種小名と著者が現行名と異なり保留。",
-      "heading": "60.32"
+      "reason": "吉松ほか（2016）No.485 で日本産の旧亜種 E. decurrens illitata が E. illitata に対応。",
+      "heading": "60.32",
+      "sources": [
+        "https://dl.ndl.go.jp/pid/11097109"
+      ]
     },
     {
       "source_id": "p060-05",
@@ -3917,8 +3952,11 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "種小名・命名者の不一致。旧称での同定を保留。",
-      "heading": "63.19"
+      "reason": "種小名・命名者の不一致。旧称での同定を保留。 2020年にさらに O. mizunoi が区別された。旧記録を O. brunnea に一括しない。",
+      "heading": "63.19",
+      "sources": [
+        "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_62-70.pdf#page=4"
+      ]
     },
     {
       "source_id": "p063-04",
@@ -4308,11 +4346,18 @@
       "insect_id": "species-4339",
       "current_name": "オオウストビナミシャク",
       "current_scientific_name": "Eupithecia pernotata Guenée, 1858",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "赤城山の覚満淵周辺の草原では、タムラソウとマツムシソウから幼虫が多数見つかった。飼育下で翌年4月に羽化した。",
       "hosts": [],
-      "reason": "種小名・命名者が一致せず保留。",
-      "heading": "67.39"
+      "reason": "吉松ほか（2016）No.577 で E. antaggregata を E. pernotata の異名と確認。本文は次頁冒頭まで。両植物とも既収録。",
+      "heading": "67.39",
+      "sources": [
+        "https://dl.ndl.go.jp/pid/11097109"
+      ],
+      "continued_on": {
+        "printed_page": 68,
+        "pdf_page": 36
+      }
     },
     {
       "source_id": "p068-01",
@@ -4323,11 +4368,14 @@
       "insect_id": "species-4331",
       "current_name": "セアカカバナミシャク",
       "current_scientific_name": "Eupithecia quadripunctata Warren, 1888",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "新潟県糸魚川市平岩で9月下旬にオオヨモギから採集した幼虫を飼育したところ、翌年5月1日に雌が羽化した。蛹で越冬する。",
       "hosts": [],
-      "reason": "種小名・命名者が一致せず保留。",
-      "heading": "68.07"
+      "reason": "Mironov ほか（2008）が E. tricornuta を E. quadripunctata の異名とした。写真説明と本文で年が異なるため年を特定しない。",
+      "heading": "68.07",
+      "sources": [
+        "https://doi.org/10.18984/lepid.59.2_117"
+      ]
     },
     {
       "source_id": "p068-02",
@@ -4868,11 +4916,14 @@
       "insect_id": "species-3573",
       "current_name": "ミスジコナフエダシャク",
       "current_scientific_name": "Cabera insulata Inoue, 1958",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫は葉の間で蛹化し、蛹で越冬する。",
       "hosts": [],
-      "reason": "原本とサイトで種小名・命名者が異なるため保留。",
-      "heading": "74.09"
+      "reason": "吉松ほか（2016）No.28 の日本産旧亜種 C. exanthemata insulata に対応。バッコヤナギはヤマネコヤナギで既収録。",
+      "heading": "74.09",
+      "sources": [
+        "https://dl.ndl.go.jp/pid/11097109"
+      ]
     },
     {
       "source_id": "p074-03",
@@ -5060,8 +5111,11 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "同書でツクバネウツギ食とモチノキ属食の2型の交差給餌拒否を記載。種境界に疑義があり保留。",
-      "heading": "76.15"
+      "reason": "同書でツクバネウツギ食とモチノキ属食の2型の交差給餌拒否を記載。種境界に疑義があり保留。 ツクバネウツギ食の型を食樹だけから S. pallens と同定すると循環論になる。各型の標本の再同定を確認できない。",
+      "heading": "76.15",
+      "sources": [
+        "https://www.city.nasushiobara.tochigi.jp/material/files/group/13/mokuroku2.pdf#page=120"
+      ]
     },
     {
       "source_id": "p076-03",
@@ -5358,11 +5412,14 @@
       "insect_id": "species-3825",
       "current_name": "アカエダシャク",
       "current_scientific_name": "Xerodes semilutata (Lederer, 1853)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫によるリンゴの加害が報告されている。孵化直後からノイバラを与えて飼育した例があり、越冬態は蛹と推定されている。",
       "hosts": [],
-      "reason": "属名と種小名の両方が異なるため保留。",
-      "heading": "79.25"
+      "reason": "吉松ほか（2016）No.219 で国内の旧用法 Ectephrina semilutea pruinosaria と照合。ノイバラは飼育例。",
+      "heading": "79.25",
+      "sources": [
+        "https://dl.ndl.go.jp/pid/11097109"
+      ]
     },
     {
       "source_id": "p079-05",
@@ -5639,11 +5696,14 @@
       "insect_id": "species-3654",
       "current_name": "ヒョウモンエダシャク",
       "current_scientific_name": "Arichanna gaschkevitchii (Motschulsky, 1861)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "年1化で卵で越冬する。",
       "hosts": [],
-      "reason": "種小名と命名者が一致せず保留。",
-      "heading": "82.22"
+      "reason": "吉松ほか（2016）No.84-1・84-2 で旧日本産両亜種の対応を確認。サイトの種単位に限定。",
+      "heading": "82.22",
+      "sources": [
+        "https://dl.ndl.go.jp/pid/11097109"
+      ]
     },
     {
       "source_id": "p082-04",
@@ -5708,7 +5768,7 @@
       "decision": "include",
       "approved_content": "越冬後の幼虫は生葉から得られている。一方、飼育下では孵化幼虫がマサキの生葉を食べず、別の飼育例では幼虫が生葉を避けて枯葉を食べた。",
       "hosts": [],
-      "reason": "野外で越冬後の幼虫が生葉から得られた既報。生葉と枯葉の利用の季節変化は未確定。シダレヤナギは除外。",
+      "reason": "野外で越冬後の幼虫が生葉から得られた既報。生葉と枯葉の利用の季節変化は未確定。シダレヤナギは除外。 マサキについては堀（1927）の食樹記録があるが、応動昆の名鑑もニシキギ・マサキの集合表記。生葉の摂食を断定せず、別に葉の食害が確認できたチャのみを別出典で採用。",
       "already_recorded": [
         "コナラ",
         "ソメイヨシノ"
@@ -5735,7 +5795,13 @@
           "reason": "越冬後の幼虫が生葉から得られた食樹の既報。孵化幼虫は飼育下でマサキの生葉を食べず、別の飼育で枯葉を摂食。越冬後の採集記録として区別。"
         }
       ],
-      "heading": "83.10"
+      "heading": "83.10",
+      "sources": [
+        "https://odokon.org/pest-detail/?p_name=%E3%83%8A%E3%83%9F%E3%82%AC%E3%82%BF%E3%82%A8%E3%83%80%E3%82%B7%E3%83%A3%E3%82%AF&p_type=pest"
+      ],
+      "related_sources": [
+        "takahashi-1980-tea-geometrids"
+      ]
     },
     {
       "source_id": "p083-03",
@@ -5764,7 +5830,10 @@
           "reason": "多食性とするが、各植物については幼虫を得た記録に留まる。"
         }
       ],
-      "heading": "83.24"
+      "heading": "83.24",
+      "related_sources": [
+        "odokon-cleora-insolita"
+      ]
     },
     {
       "source_id": "p083-04",
@@ -6879,18 +6948,24 @@
       "current_scientific_name": "Thinopteryx crocoptera (Kollar, 1844)",
       "decision": "include",
       "approved_content": "幼虫は6月中旬〜7月上旬と9月下旬〜10月中旬に見られ、食樹の葉を糸でつづった粗い繭の中で蛹化する。",
-      "hosts": [],
-      "reason": "見出しはp.95。",
+      "hosts": [
+        {
+          "name": "ブドウ類",
+          "family": "ブドウ科",
+          "original_name": "ブドウ",
+          "notes": "栽培ブドウの種・品種は不詳",
+          "plant_source": "https://odokon.org/pest-detail/?p_name=%E3%82%AD%E3%83%9E%E3%83%80%E3%83%A9%E3%83%84%E3%83%90%E3%83%A1%E3%82%A8%E3%83%80%E3%82%B7%E3%83%A3%E3%82%AF&p_type=pest",
+          "scientific_name": "Vitis spp."
+        }
+      ],
+      "reason": "見出しはp.95。 原文は食樹と明記。応動昆の名鑑に従い種間雑種も含むブドウ類。単一種に限定しない。",
       "already_recorded": [
         "ノブドウ"
       ],
-      "withheld_hosts": [
-        {
-          "name": "ブドウ",
-          "reason": "食樹であるが栽培ブドウの種は不明。ヨーロッパブドウと自動同定しない。"
-        }
-      ],
-      "heading": "95.37"
+      "heading": "95.37",
+      "sources": [
+        "https://odokon.org/pest-detail/?p_name=%E3%82%AD%E3%83%9E%E3%83%80%E3%83%A9%E3%83%84%E3%83%90%E3%83%A1%E3%82%A8%E3%83%80%E3%82%B7%E3%83%A3%E3%82%AF&p_type=pest"
+      ]
     },
     {
       "source_id": "p096-02",
@@ -7101,20 +7176,25 @@
         {
           "name": "ハルニレ",
           "family": "ニレ科"
+        },
+        {
+          "name": "エゾノカワヤナギ",
+          "family": "ヤナギ科",
+          "original_name": "エゾカワヤナギ",
+          "plant_profile": "plant-profile-002522"
         }
       ],
-      "reason": "ポプラ類は個別種に展開しない。",
+      "reason": "ポプラ類は個別種に展開しない。 食べる広葉樹の列挙。北海道博物館研究紀要第5号 p.97 No.374 でエゾノカワヤナギと原表記の対応を確認。",
       "withheld_hosts": [
         {
           "name": "シラカンバ",
           "reason": "本州で図示個体を得た記録。他の広葉樹のような摂食記述がない。"
-        },
-        {
-          "name": "エゾカワヤナギ",
-          "reason": "サイトの植物辞書に原表記なし。"
         }
       ],
-      "heading": "98.09"
+      "heading": "98.09",
+      "sources": [
+        "https://www.hm.pref.hokkaido.lg.jp/wp-content/uploads/2020/04/bulletin_HM_vol5_02_p063_126.pdf#page=35"
+      ]
     },
     {
       "source_id": "p098-03",
@@ -7494,7 +7574,7 @@
       "decision": "include",
       "approved_content": "年1回発生し、蛹で越冬する。野外で幼虫が得られた食樹に加え、飼育下ではソメイヨシノやシラカンバでも育つ。",
       "hosts": [],
-      "reason": "見出しはp.101。給餌2種は寄主欄から除外。",
+      "reason": "見出しはp.101。給餌2種は寄主欄から除外。 コナラ、ミズナラ、タンナサワフタギは野外での採集木として区別。ソメイヨシノとシラカンバは飼育例のみ。",
       "withheld_hosts": [
         {
           "name": "コナラ",
@@ -7782,14 +7862,18 @@
       "printed_page": 105,
       "original_name": "モンシロツマキリエダシャク",
       "original_scientific_name": "Zethenia albonotaria",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-21593",
+      "current_name": "モンシロツマキリエダシャク",
+      "current_scientific_name": "Xerodes albonotaria (Bremer, 1894)",
+      "decision": "include",
+      "approved_content": "本州では、神奈川県箱根町で7月中旬、新潟県朝日村で8月上旬に終齢幼虫が記録されている。",
       "hosts": [],
-      "reason": "現行species-21593の学名欄にXerodes albonotaria、亜種欄にnesiotisが混在。原本の図版は本州産で屋久島以北亜種に相当し、帰属を保留。",
-      "heading": "105.15"
+      "reason": "吉松ほか（2016）No.216 で旧 nesiotis の範囲と図版43図3・4の産地が一致。本州の記録だけを採用。サイトの学名欄の綴り・年は改訂せず、亜種不詳の寄主は除外。",
+      "heading": "105.15",
+      "sources": [
+        "https://dl.ndl.go.jp/pid/11097109",
+        "https://www.pref.ehime.jp/uploaded/attachment/95392.pdf#page=89"
+      ]
     },
     {
       "source_id": "p105-04",
@@ -7827,10 +7911,10 @@
       "insect_id": "species-3826",
       "current_name": "ミカンコエダシャク",
       "current_scientific_name": "Hyposidra talaca (Walker, 1860)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "1987年の図鑑では、国内の分布地として沖縄本島、西表島、南大東島が挙げられている。",
       "hosts": [],
-      "reason": "台湾での記録とインドの食樹。国内幼虫の記録なし。",
+      "reason": "本文の国内分布のみ。台湾での飼育例とインドの寄主を除外。",
       "heading": "105.32"
     },
     {
@@ -8520,14 +8604,17 @@
       "printed_page": 113,
       "original_name": "アゲハモドキ",
       "original_scientific_name": "Epicopeia hainesii",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-3506",
+      "current_name": "アゲハモドキ本土亜種",
+      "current_scientific_name": "Epicopeia hainesii hainesii Holland, 1889",
+      "decision": "include",
+      "approved_content": "神奈川県箱根町畑宿では、1984年10月5日に野外で終齢幼虫が確認された。",
       "hosts": [],
-      "reason": "原本は種単位。現行は本土亜種species-3506と対馬亜種species-3507。越冬・食樹は亜種別の産地記載がなく保留。ヤマコウバシは誤記録と明示。",
-      "heading": "113.19"
+      "reason": "本文で自然状態と明記した図版47図2の箱根産に限る。対馬亜種には適用せず、種全体の越冬・寄主は保留。ヤマコウバシは誤記録。",
+      "heading": "113.19",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/yadoriga/2009/222/2009_KJ00005989964/_pdf/-char/en#page=2"
+      ]
     },
     {
       "source_id": "p113-03",
@@ -8608,12 +8695,15 @@
       "insect_id": "species-3514",
       "current_name": "キスジシロフタオ",
       "current_scientific_name": "Dysaethria cretacea (Butler, 1881)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫はユズリハ科のユズリハ属を食樹とする。",
       "hosts": [],
-      "reason": "クロホシフタオの解説でユズリハ属のみ。現行Dysaethria cretacea。",
+      "reason": "クロホシフタオの解説で2種を明記。Sohn & Yen（2005）pp.59–60 の属変更を確認。種別の寄主は増やさない。",
       "context": "解説内の別種",
-      "heading": "114.33"
+      "heading": "114.33",
+      "sources": [
+        "https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=17"
+      ]
     },
     {
       "source_id": "p114-05",
@@ -8621,15 +8711,18 @@
       "printed_page": 114,
       "original_name": "カバイロフタオ",
       "original_scientific_name": "Epiplema simplex",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-3525",
+      "current_name": "カバイロフタオ",
+      "current_scientific_name": "Oroplema oyamana (Matsumura, 1931)",
+      "decision": "include",
+      "approved_content": "幼虫はユズリハ科のユズリハ属を食樹とする。",
       "hosts": [],
-      "reason": "現行Oroplema oyamanaと種小名不一致。記述はユズリハ属のみで保留。",
+      "reason": "Sohn & Yen（2005）pp.64–65 は日本での Epiplema simplex の旧用法を Oroplema oyamana として扱う。真の simplex の記録にしない。種別の寄主は増やさない。",
       "context": "解説内の別種",
-      "heading": "114.33"
+      "heading": "114.33",
+      "sources": [
+        "https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=21"
+      ]
     },
     {
       "source_id": "p114-06",
@@ -8640,12 +8733,16 @@
       "insect_id": "species-3512",
       "current_name": "クロフタオ",
       "current_scientific_name": "\"Epiplema styx\" (Butler, 1881)",
-      "decision": "needs_review",
+      "decision": "already_covered",
       "approved_content": "",
       "hosts": [],
       "reason": "クロホシフタオの解説中にE. styxと明記されるが、ナナカマド、ハシドイの記録はp.114とp.115にまたがり、いずれも既収録。",
       "context": "解説内の別種",
-      "heading": "114.33"
+      "heading": "114.33",
+      "already_recorded": [
+        "ナナカマド",
+        "ハシドイ"
+      ]
     },
     {
       "source_id": "p115-01",
@@ -8689,7 +8786,10 @@
           "reason": "夏油温泉で図示個体を発見した植物。ガマズミとは別種だが、オオカメノキでの摂食は未記述。"
         }
       ],
-      "heading": "115.07"
+      "heading": "115.07",
+      "related_sources": [
+        "sohn-yen-2005-epipleminae"
+      ]
     },
     {
       "source_id": "p115-03",
@@ -9223,12 +9323,15 @@
       "insect_id": "species-4469",
       "current_name": "サクサン",
       "current_scientific_name": "Antheraea pernyi (Guérin-Méneville, 1855)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "長野県穂高町有明では、中国産で年2化の系統がヤママユとともに放飼されていた。",
       "hosts": [],
-      "reason": "ヤママユの項で中国産の放飼個体について言及。国内の野外個体群の食樹や年化性を示す記述ではない。",
+      "reason": "国内の放飼記録のみ。野生個体群の食性や化性には適用しない。",
       "context": "解説内の別種",
-      "heading": "123.10"
+      "heading": "123.10",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/jjaez1957/32/2/32_2_120/_pdf#page=2"
+      ]
     },
     {
       "source_id": "p123-04",
@@ -9269,7 +9372,10 @@
           "reason": "多食性とするが、ミズキはよく見られるとの記載。イチョウでの食害例とは区別。"
         }
       ],
-      "heading": "123.39"
+      "heading": "123.39",
+      "related_sources": [
+        "hara-hokkaido-kususan"
+      ]
     },
     {
       "source_id": "p124-02",
@@ -9298,10 +9404,10 @@
       "insect_id": "species-4472",
       "current_name": "クロウスタビガ",
       "current_scientific_name": "Rhodinia jankowskii (Oberthür, 1880)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "冷温帯に局地的に分布する。キハダを与えて幼虫を飼育した例がある。",
       "hosts": [],
-      "reason": "ウスタビガの項で言及。キハダは国内の野外摂食を特定できない既報と飼育例で、食性の狭さも推測のため保留。",
+      "reason": "ウスタビガの解説末尾。食性幅の推測は除き、飼育例と野外食を区別。",
       "context": "解説内の別種",
       "heading": "124.12"
     },
@@ -9443,8 +9549,11 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "本書のMeganoton scribaeはM. analisの亜種とされた後、2019年に別種に復帰。現在のサイトでは種名がM. analisのためホオノキの追加を保留。既収録。",
-      "heading": "126.38"
+      "reason": "本書のMeganoton scribaeはM. analisの亜種とされた後、2019年に別種に復帰。現在のサイトでは種名がM. analisのためホオノキの追加を保留。既収録。 日本産の scribae は独立種とする扱いがあり、現行IDの M. analis へ新たな生態を割り当てない。",
+      "heading": "126.38",
+      "sources": [
+        "https://sphingidae.myspecies.info/taxonomy/term/6047"
+      ]
     },
     {
       "source_id": "p127-01",
@@ -9457,18 +9566,20 @@
       "current_scientific_name": "Agrius convolvuli (Linnaeus, 1758)",
       "decision": "include",
       "approved_content": "蛹で越冬する。幼虫はヒルガオ科のほか、ナス科やマメ科の植物も利用する。",
-      "hosts": [],
-      "reason": "年2化は本書で推定。",
+      "hosts": [
+        {
+          "name": "アサガオ",
+          "family": "ヒルガオ科"
+        }
+      ],
+      "reason": "年2化は本書で推定。 庭での記述に加え段落末にサツマイモとアサガオを食草と明記。",
       "already_recorded": [
         "サツマイモ"
       ],
-      "withheld_hosts": [
-        {
-          "name": "アサガオ",
-          "reason": "庭のアサガオに幼虫がつくとの記載。サツマイモの害虫との記述とは区別。"
-        }
-      ],
-      "heading": "127.04"
+      "heading": "127.04",
+      "sources": [
+        "https://boujo.net/handbook/hana/hana-247.html"
+      ]
     },
     {
       "source_id": "p127-02",
@@ -9623,7 +9734,10 @@
           "reason": "日光で幼虫と卵殻を発見。直接の摂食は不明。飼育餌はドウダンツツジ。サイトの植物辞書に原表記なし。"
         }
       ],
-      "heading": "128.18"
+      "heading": "128.18",
+      "related_sources": [
+        "kinki-odaigahara-monitoring-1-4"
+      ]
     },
     {
       "source_id": "p128-04",
@@ -9810,7 +9924,10 @@
           "reason": "マメ科に固有と推定し、エンジュで普通に見られると記載。"
         }
       ],
-      "heading": "130.15"
+      "heading": "130.15",
+      "related_sources": [
+        "chiba-muse-20211015-clanis"
+      ]
     },
     {
       "source_id": "p130-03",
@@ -9875,7 +9992,10 @@
           "reason": "葉上でよく見られると記載。葉の食害を直接観察した記述はない。"
         }
       ],
-      "heading": "130.30"
+      "heading": "130.30",
+      "related_sources": [
+        "nara-edu-marumba"
+      ]
     },
     {
       "source_id": "p130-05",
@@ -9927,20 +10047,23 @@
       "current_scientific_name": "Langia zenzeroides Moore, 1872",
       "decision": "include",
       "approved_content": "幼虫は5〜6月に見られ、6月下旬に老熟する。越冬態は蛹。",
-      "hosts": [],
-      "reason": "サクラは飼育餌のみ。ニワウメはYList簡易版に未収録。",
+      "hosts": [
+        {
+          "name": "ニワウメ",
+          "family": "バラ科",
+          "plant_profile": "plant-profile-002265"
+        }
+      ],
+      "reason": "サクラは飼育餌のみ。ニワウメはYList簡易版に未収録。 食樹として列挙。森林総合研究所九州支所の樹木図鑑で和名と科を確認。",
       "already_recorded": [
         "ウメ",
         "モモ",
         "スモモ"
       ],
-      "withheld_hosts": [
-        {
-          "name": "ニワウメ",
-          "reason": "サイトの植物辞書に原表記なし。"
-        }
-      ],
-      "heading": "131.06"
+      "heading": "131.06",
+      "sources": [
+        "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/niwaume.html"
+      ]
     },
     {
       "source_id": "p131-03",
@@ -10063,12 +10186,15 @@
       "insect_id": "species-4538",
       "current_name": "ヒメスズメ",
       "current_scientific_name": "Deilephila askoldensis (Oberthür, 1879)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "主に高地の草原に生息する。",
       "hosts": [],
-      "reason": "ベニスズメの解説中で、ヒメスズメの旧記録であるブドウ・トネリコ・ハシドイを著者が疑問視。",
+      "reason": "ベニスズメ解説の生息環境のみ。原著が疑問視したブドウ・トネリコ・ハシドイを除外。",
       "context": "解説内の別種",
-      "heading": "132.28"
+      "heading": "132.28",
+      "sources": [
+        "https://www.pref.oita.jp/10550/reddata2011/09/kc168.html"
+      ]
     },
     {
       "source_id": "p132-06",
@@ -10361,15 +10487,18 @@
       "pdf_page": 70,
       "printed_page": 137,
       "original_name": "テイキチシャチホコ",
-      "original_scientific_name": "Stauropus teikichiana",
+      "original_scientific_name": "Stauropus teikichianus",
       "insect_id": "species-4604",
       "current_name": "テイキチシャチホコ",
       "current_scientific_name": "Stauropus teikichiana (Matsumura, 1929)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "国内では九州南部と屋久島から報告されている。",
       "hosts": [],
-      "reason": "台湾産個体へのクヌギ・マンサク等の給餌例で、国内の野外食樹は未確認。",
-      "heading": "137.05"
+      "reason": "原見出しの語尾を画像で再照合。末尾の国内分布だけを採り、台湾産の飼育と給餌植物を除外。",
+      "heading": "137.05",
+      "sources": [
+        "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/6329_20120306134113-1.pdf#page=2"
+      ]
     },
     {
       "source_id": "p138-01",
@@ -10407,16 +10536,20 @@
         {
           "name": "イタヤカエデ",
           "family": "ムクロジ科"
-        }
-      ],
-      "reason": "年1化は本書でも未確定。ヒメウチワカエデは原本の表記で、YList簡易版に未収録。",
-      "withheld_hosts": [
+        },
         {
-          "name": "ヒメウチワカエデ",
-          "reason": "サイトの植物辞書に原表記なし。"
+          "name": "コハウチワカエデ",
+          "family": "ムクロジ科",
+          "original_name": "ヒメウチワカエデ",
+          "notes": "ヒメウチワカエデでの観察例",
+          "plant_profile": "plant-profile-002738"
         }
       ],
-      "heading": "138.13"
+      "reason": "年1化は本書でも未確定。ヒメウチワカエデは原本の表記で、YList簡易版に未収録。 食樹の観察例。静岡県目録 No.2216–2217 のヒメウチワカエデ（f. microphyllum）を種単位でコハウチワカエデに対応。",
+      "heading": "138.13",
+      "sources": [
+        "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/017/681/01_plant_wildlifelistshiz_2020.pdf#page=36"
+      ]
     },
     {
       "source_id": "p138-03",
@@ -10569,11 +10702,16 @@
       "insect_id": "species-4622",
       "current_name": "オオモクメシャチホコ",
       "current_scientific_name": "Cerura erminea (Esper, 1783)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "群馬県の川古温泉では、庭に植えられたイタリアポプラの葉の上で卵と幼虫が見つかった。",
       "hosts": [],
-      "reason": "原本の綴りCerura menicianaはmencianaと異なり、後者の種階級も文献間で異なる。イタリアポプラの葉上での卵・幼虫の発見例を保留。",
-      "heading": "140.24"
+      "reason": "国内のオオモクメシャチホコの観察に限定。原綴り meniciana を保持。国内での C. erminea menciana の扱い、近隣の横田ほか（2024）p.16 と照合。C. menciana を別種とする扱いがあり、全域の異名にはしない。卵・幼虫の発見だけで寄主にはしない。",
+      "heading": "140.24",
+      "sources": [
+        "https://www.ffpri.go.jp/labs/kanko/182-1.pdf#page=24",
+        "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-3.pdf#page=2",
+        "https://academic.oup.com/isd/article/7/2/3/7103215"
+      ]
     },
     {
       "source_id": "p140-04",
@@ -10602,11 +10740,16 @@
       "insect_id": "species-4619",
       "current_name": "ホシナカグロモクメシャチホコ",
       "current_scientific_name": "Furcula bicuspis (Borkhausen, 1790)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "那須高原で11月にヤシャブシの葉上から幼虫11頭が見つかった。カバノキ科を利用する幼虫は、飼育下でヤナギ科の植物を与えても食べなかった。幹や枝に硬い繭を作る。",
       "hosts": [],
-      "reason": "旧和名オオナカグロモクメシャチホコ。F. infumataとF. bicuspisの扱いが地域目録により異なり、和名も変更。ヤシャブシほかカバノキ科の記録は再確認が必要。",
-      "heading": "141.10"
+      "reason": "Schintlmeister（1989）p.82 の当時の用法と北海道の目録第2219・2220項、本文の寄主科・斑紋の対比に従い国内の2項を区別。現在のタイプの帰属と旧用法を混ぜず、欧州産の別項も除外。",
+      "heading": "141.10",
+      "sources": [
+        "https://www.zobodat.at/pdf/Neue-Entomologische-Nachrichten_25_0001-0117.pdf#page=84",
+        "https://www.pref.hokkaido.lg.jp/fs/2/4/8/8/2/6/0/_/syuasyumokuroku_konchu.choumoku.pdf#page=29",
+        "https://academic.oup.com/isd/article/7/2/3/7103215"
+      ]
     },
     {
       "source_id": "p141-02",
@@ -10617,11 +10760,16 @@
       "insect_id": "species-4620",
       "current_name": "ナカグロモクメシャチホコ",
       "current_scientific_name": "Furcula furcula (Clerck, 1759)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "黒い半球状の卵をふつう葉の表に1個ずつ産み、まれに葉裏にも産む。幼虫は6〜7月と8〜9月に見られる。",
       "hosts": [],
-      "reason": "F. lanigeraの適用に混乱があり、現行分類との対応を保留。同頁末のF. furculaは欧州産であり転用しない。",
-      "heading": "141.26"
+      "reason": "Schintlmeister（1989）p.82 の当時の用法と北海道の目録第2219・2220項、本文の寄主科・斑紋の対比に従い国内の2項を区別。現在のタイプの帰属と旧用法を混ぜず、欧州産の別項も除外。",
+      "heading": "141.26",
+      "sources": [
+        "https://www.zobodat.at/pdf/Neue-Entomologische-Nachrichten_25_0001-0117.pdf#page=84",
+        "https://www.pref.hokkaido.lg.jp/fs/2/4/8/8/2/6/0/_/syuasyumokuroku_konchu.choumoku.pdf#page=29",
+        "https://academic.oup.com/isd/article/7/2/3/7103215"
+      ]
     },
     {
       "source_id": "p142-01",
@@ -11210,12 +11358,15 @@
       "insect_id": "species-4651",
       "current_name": "アマギシャチホコ",
       "current_scientific_name": "Eriodonta amagisana (Marumo, 1933)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "ブナ帯で多く見られる。",
       "hosts": [],
-      "reason": "スズキシャチホコの解説末尾で、ブナを給餌したが飼育に失敗したとある。自然食樹に用いない。",
+      "reason": "スズキシャチホコの項末。植生帯だけを採用し、ブナによる飼育失敗は寄主の根拠としない。",
       "context": "解説内の別種",
-      "heading": "153.02"
+      "heading": "153.02",
+      "sources": [
+        "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12042.pdf"
+      ]
     },
     {
       "source_id": "p153-04",
@@ -11425,11 +11576,26 @@
       "insect_id": "species-4633",
       "current_name": "シロスジシャチホコ",
       "current_scientific_name": "Nerice shigerosugii (Schintlmeister, 2008)",
-      "decision": "needs_review",
-      "approved_content": "",
-      "hosts": [],
-      "reason": "原本のNerice davidiと現行のN. shigerosugiiは別種。原本の記録を現行種に帰属できるか再検討を要する。p.157のオヒョウとハルニレも保留。",
-      "heading": "156.36"
+      "decision": "include",
+      "approved_content": "幼虫は土中で蛹になって冬を越す。北海道では年1化で、葉裏に3〜5個ずつ産卵するとの報告がある。",
+      "hosts": [
+        {
+          "name": "オヒョウ",
+          "family": "ニレ科",
+          "notes": "ハルニレとともに食樹として報告（個別の産地は不明）",
+          "continued_on": {
+            "printed_page": 157,
+            "pdf_page": 80
+          }
+        }
+      ],
+      "reason": "Schintlmeister（1989）p.30 の日本産2種の区分、北海道目録第2235・2236項、Gorbunov（2025）p.49 の分布と照合。日本での旧用法のみ。大陸産 N. davidi は別種であり、次頁の北米産の別種も含めない。 p.156末からp.157冒頭の食樹記載。図示個体の採集木とはしない。",
+      "heading": "156.36",
+      "sources": [
+        "https://www.zobodat.at/pdf/Neue-Entomologische-Nachrichten_25_0001-0117.pdf",
+        "https://www.pref.hokkaido.lg.jp/fs/2/4/8/8/2/6/0/_/syuasyumokuroku_konchu.choumoku.pdf#page=29",
+        "https://ceb.ssc-ras.ru/uploads/files/2025/03/25/21%281%29_6_Gorbunov.pdf"
+      ]
     },
     {
       "source_id": "p157-01",
@@ -11635,20 +11801,25 @@
           "name": "チドリノキ",
           "family": "ムクロジ科",
           "original_name": "ヤマシバカエデ"
-        }
-      ],
-      "reason": "p.158末に種見出し。ホザキカエデはオガラバナ、ヤマシバカエデはチドリノキの別名。オオイタヤメイゲツとマルバカエデはYList簡易版に未収録。",
-      "withheld_hosts": [
-        {
-          "name": "オオイタヤメイゲツ",
-          "reason": "サイトの植物辞書に原表記なし。"
         },
         {
-          "name": "マルバカエデ",
-          "reason": "サイトの植物辞書に原表記なし。"
+          "name": "オオイタヤメイゲツ",
+          "family": "ムクロジ科",
+          "plant_profile": "plant-profile-002741"
+        },
+        {
+          "name": "ヒトツバカエデ",
+          "family": "ムクロジ科",
+          "original_name": "マルバカエデ",
+          "plant_profile": "plant-profile-002756"
         }
       ],
-      "heading": "158.40"
+      "reason": "p.158末に種見出し。ホザキカエデはオガラバナ、ヤマシバカエデはチドリノキの別名。オオイタヤメイゲツとマルバカエデはYList簡易版に未収録。 食樹として列挙。兵庫県レッドデータブックで和名と科を確認。 食樹として列挙。東京大学日光植物園でヒトツバカエデの別名と確認。",
+      "heading": "158.40",
+      "sources": [
+        "https://www.kankyo.pref.hyogo.lg.jp/application/files/6115/8891/0975/1_hishi_HP_537_Oitayameigetsu.pdf",
+        "https://nikko-bg.jp/nikko-old/pra/acer/hitotsubakaede.html"
+      ]
     },
     {
       "source_id": "p159-02",
@@ -11941,14 +12112,17 @@
       "decision": "include",
       "approved_content": "北海道では幼虫が5〜7月と8〜10月に現れる。卵は1個ずつ産み付けられ、若齢幼虫も群れを作らない。",
       "hosts": [],
-      "reason": "長野県の昆虫類確認種一覧などのClostera albosigma curtuloidesに対応。ミネヤナギはYList簡易版に未収録。",
+      "reason": "長野県の昆虫類確認種一覧などのClostera albosigma curtuloidesに対応。ミネヤナギはYList簡易版に未収録。 ミネヤナギはミヤマヤナギの別名と照合できるが、綴った葉での発見に限る。",
       "withheld_hosts": [
         {
           "name": "ミネヤナギ",
           "reason": "湯の丸高原で綴った葉から発見。摂食記述なし。ミヤマヤナギに別名表記があるが確定しない。サイトの植物辞書に原表記なし。"
         }
       ],
-      "heading": "162.31"
+      "heading": "162.31",
+      "sources": [
+        "https://www.env.go.jp/content/000053309.pdf#page=1"
+      ]
     },
     {
       "source_id": "p163-01",
@@ -12082,11 +12256,14 @@
       "insect_id": "species-4579",
       "current_name": "オオエグリシャチホコ",
       "current_scientific_name": "Pterostoma gigantinum (Staudinger, 1892)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "7月下旬と9月に終齢幼虫が見られる。卵は葉裏に1個ずつ、または数個ずつ産み付けられる。",
       "hosts": [],
-      "reason": "本書のPterostoma sinicumと既存IDのP. gigantinumは別種名で、誤同定の範囲を要確認。記載4植物は既収録。",
-      "heading": "164.36"
+      "reason": "Schintlmeister & Fang（2001）p.84 の日本産標本と分布による。箱根・横浜を扱う国内の記述に限り、分離された2種を異名とはしない。",
+      "heading": "164.36",
+      "sources": [
+        "https://www.zobodat.at/pdf/Neue-Entomologische-Nachrichten_50_0001-0141.pdf#page=88"
+      ]
     },
     {
       "source_id": "p165-01",
@@ -12168,14 +12345,18 @@
       "printed_page": 166,
       "original_name": "キシャチホコ",
       "original_scientific_name": "Torigea straminea",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-4584",
+      "current_name": "キシャチホコ",
+      "current_scientific_name": "Cutuza straminea (Moore, 1877)",
+      "decision": "include",
+      "approved_content": "箱根の仙石では7月下旬にササの葉の上で終齢幼虫が見られる。7月下旬と9月に幼虫が老熟し、年2化と推定されている。蛹で越冬する。",
       "hosts": [],
-      "reason": "種小名と和名は現行Cutuza stramineaに対応するが、原本の著者Butler、サイトのMoore、標本目録のWalkerに不一致があり保留。",
-      "heading": "166.17"
+      "reason": "Schintlmeister（1989）p.25 は本図鑑を引き Torigea straminea Moore を明記。神奈川県内の目録も照合。原本の命名者表記との相違を留保し、ササの種は特定しない。",
+      "heading": "166.17",
+      "sources": [
+        "https://www.zobodat.at/pdf/Neue-Entomologische-Nachrichten_25_0001-0117.pdf",
+        "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-18.pdf#page=22"
+      ]
     },
     {
       "source_id": "p166-03",
@@ -12393,15 +12574,22 @@
       "current_scientific_name": "Gonoclostera timoniorum (Bremer, 1861)",
       "decision": "include",
       "approved_content": "幼虫はイヌコリヤナギによく見られる。卵は葉裏に1個ずつ産みつけられ、冬は土中で蛹として過ごす。",
-      "hosts": [],
-      "reason": "",
-      "withheld_hosts": [
+      "hosts": [
         {
           "name": "イヌコリヤナギ",
-          "reason": "幼虫の発見場所と摂食記録を区別。"
+          "family": "ヤナギ科",
+          "notes": "ヤナギ属の利用に関する文献記録",
+          "continued_on": {
+            "printed_page": 170,
+            "pdf_page": 87
+          }
         }
       ],
-      "heading": "169.38"
+      "reason": "p.169の発見例に加えp.170冒頭でヤナギ属の寄主として再掲。直接摂食を見たとはしない。",
+      "heading": "169.38",
+      "related_sources": [
+        "yokota-2024-kawasaki-notodontidae"
+      ]
     },
     {
       "source_id": "p170-01",
@@ -12672,19 +12860,25 @@
       "current_scientific_name": "Gynaephora rossii (Curtis, 1835)",
       "decision": "include",
       "approved_content": "北海道の大雪山系では、1年目に若齢幼虫、2年目に終齢幼虫で越冬し、3年目に蛹化して羽化する生活史が報告されている。",
-      "hosts": [],
-      "reason": "マルバヤナギは高山帯での植物名の適用に疑義があり保留。カナダ北極圏の記録は除外。",
+      "hosts": [
+        {
+          "name": "ヒメクロマメノキ",
+          "family": "ツツジ科",
+          "original_name": "コバノクロマメノキ",
+          "notes": "大雪山系での記録（原表記はコバノクロマメノキ）",
+          "scientific_name": "Vaccinium uliginosum var. alpinum",
+          "plant_source": "https://www.env.go.jp/content/900488829.pdf#page=3"
+        }
+      ],
+      "reason": "マルバヤナギは高山帯での植物名の適用に疑義があり保留。カナダ北極圏の記録は除外。 大雪山系で食べて成育。環境省の中央アルプス国定公園指定植物リスト案 No.226 でヒメクロマメノキの別名と確認。既収録のクロマメノキはサイトでは var. japonicum。",
       "already_recorded": [
         "エゾツツジ",
         "ガンコウラン"
       ],
-      "withheld_hosts": [
-        {
-          "name": "コバノクロマメノキ",
-          "reason": "食草記録は明確だが、既収録のクロマメノキとの分類上の範囲を要確認。サイトの植物辞書に原表記なし。"
-        }
-      ],
-      "heading": "173.32"
+      "heading": "173.32",
+      "sources": [
+        "https://www.env.go.jp/content/900488829.pdf#page=3"
+      ]
     },
     {
       "source_id": "p174-01",
@@ -12858,7 +13052,7 @@
       "decision": "include",
       "approved_content": "若齢幼虫は糸を吐いてぶら下がりながら分散する。中齢になると日中は樹皮などで静止し、ときに根元付近に多数が集まり、主に夜間に摂食する。",
       "hosts": [],
-      "reason": "サクラ、バラ、ヤナギは種を特定しない。",
+      "reason": "サクラ、バラ、ヤナギは種を特定しない。 クリ葉の給餌試験と野外の食害は区別した。",
       "already_recorded": [
         "ウメ",
         "クヌギ",
@@ -12868,10 +13062,16 @@
       "withheld_hosts": [
         {
           "name": "クリ",
-          "reason": "多数の樹木を食害するとの説明の後、クリで見られると記載。"
+          "reason": "原図鑑ではクリで見られるとの記録。農水省「我が国におけるマイマイガの生態と防除」の飼育試験とも区別し、森林総研の加害樹種を別に採用。"
         }
       ],
-      "heading": "175.32"
+      "heading": "175.32",
+      "sources": [
+        "https://www.maff.go.jp/pps/j/guidance/pestinfo/pdf/pestinfo_89_02.pdf#page=2"
+      ],
+      "related_sources": [
+        "ffpri-hkd-lymantria-dispar"
+      ]
     },
     {
       "source_id": "p176-01",
@@ -12900,7 +13100,7 @@
       "decision": "include",
       "approved_content": "1985年に愛知県豊田市近郊の丘陵地の雑木林で、マイマイガと混棲することが確認された。",
       "hosts": [],
-      "reason": "産卵習性の推測は除外。",
+      "reason": "産卵習性の推測は除外。 豊田市の資料でもコナラ・アベマキを食草として確認。直接観察のある Pogue & Schaefer（2007）を採用。",
       "withheld_hosts": [
         {
           "name": "アベマキ",
@@ -12915,7 +13115,13 @@
           "reason": "主にこれらの樹木で見られるとの記載。摂食を直接記したものではない。"
         }
       ],
-      "heading": "176.03"
+      "heading": "176.03",
+      "sources": [
+        "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/016/111/02new/003_03.pdf#page=134"
+      ],
+      "related_sources": [
+        "pogue-schaefer-2007-lymantria"
+      ]
     },
     {
       "source_id": "p176-03",
@@ -12948,11 +13154,18 @@
       "insect_id": "species-4714",
       "current_name": "ノンネマイマイ",
       "current_scientific_name": "Lymantria monacha (Linnaeus, 1758)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "卵で越冬して春に孵化すると考えられている。群馬県の法師温泉では6月下旬に終齢幼虫が記録された。",
       "hosts": [],
-      "reason": "日本での詳しい生態は不明とされ、図示個体の産地だけでは食樹の国内記録と断定できない。",
-      "heading": "176.19"
+      "reason": "推定を保ち、国内の図示個体の齢期と時期に限定。道総研の卵越冬の記載も確認。原図鑑からこの個体の寄主を推定しない。 ヨーロッパトウヒの和名を林産試験場で照合。",
+      "heading": "176.19",
+      "sources": [
+        "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/cho-ga/dokuga/nonnema/note.html",
+        "https://www.hro.or.jp/forest/research/fpri/koho/default/doumoku-index/eu-touhi.html"
+      ],
+      "related_sources": [
+        "hro-nonnemaimai"
+      ]
     },
     {
       "source_id": "p176-05",
@@ -13383,11 +13596,14 @@
       "insect_id": "species-4836",
       "current_name": "ハイイロヒトリ",
       "current_scientific_name": "Creatonotos transiens (Walker, 1855)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "インドから東南アジアに広く分布し、日本では南西諸島で見られる。",
       "hosts": [],
-      "reason": "図示個体はインド産。食餌の種名や日本国内の記録の根拠が不明。",
-      "heading": "181.17"
+      "reason": "本文の分布だけを採用。インド産の図示幼虫から国内の寄主を推定しない。",
+      "heading": "181.17",
+      "sources": [
+        "https://www.city.urasoe.lg.jp/sites/urasoe-envmap/zukan/konchuurui/haiirohitori.htm"
+      ]
     },
     {
       "source_id": "p181-05",
@@ -13983,11 +14199,14 @@
       "insect_id": "species-5718",
       "current_name": "アサケンモン",
       "current_scientific_name": "Acronicta pruinosa (Guenée, 1852)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫はグミ属の植物を食樹とする。",
       "hosts": [],
-      "reason": "ツルグミに付いていたことから種を推定した個体。原本による種同定が不確実。",
-      "heading": "188.33"
+      "reason": "解説後半のグミ属の利用を「きべりはむし」26巻2号 p.57 と照合。専食とは断定せず、石垣島の推定個体とそのツルグミの記録は除外。",
+      "heading": "188.33",
+      "sources": [
+        "https://www.konchukan.net/pdf/kiberihamushi/Vol26_2/kiberihamushi_26_2_44-58.pdf#page=14"
+      ]
     },
     {
       "source_id": "p189-01",
@@ -14020,8 +14239,11 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "種名に疑問符。図示個体は羽化せず、キハダケンモンとの区別に疑義。ハルニレの帰属も保留。",
-      "heading": "189.08"
+      "reason": "種名に疑問符。図示個体は羽化せず、キハダケンモンとの区別に疑義。ハルニレの帰属も保留。 木下（1990）による成虫分類の整理では、この未羽化個体を特定できない。",
+      "heading": "189.08",
+      "sources": [
+        "https://doi.org/10.18984/lepid.41.3_189"
+      ]
     },
     {
       "source_id": "p189-03",
@@ -14396,11 +14618,14 @@
       "insect_id": "species-20739",
       "current_name": "ノコスジモンヤガ",
       "current_scientific_name": "Coenophila subrosea (Stephens, 1829)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "北半球の亜寒帯の湿地に生息する。国内では北海道の根釧原野で記録されている。",
       "hosts": [],
-      "reason": "図示個体はフィンランド産。原本に国内幼生期の知見がない旨の明示あり。",
-      "heading": "193.30"
+      "reason": "本文で地域を特定できる分布と生息環境のみ。フィンランド産の図や海外の食草・越冬態は採らない。",
+      "heading": "193.30",
+      "sources": [
+        "https://www.pref.hokkaido.lg.jp/fs/2/4/8/8/2/6/2/_/redlist_konchyu.choumoku2016gojyuuonjyun.pdf"
+      ]
     },
     {
       "source_id": "p193-06",
@@ -14927,8 +15152,12 @@
       "decision": "needs_review",
       "approved_content": "",
       "hosts": [],
-      "reason": "原本の和名は現行のオオノコバヨトウ T. aureata の別名、学名はノコバヨトウ T. plagiata。屋久島産の図示個体と台湾の食害記録の帰属を確定できず保留。",
-      "heading": "199.28"
+      "reason": "原本の和名は現行のオオノコバヨトウ T. aureata の別名、学名はノコバヨトウ T. plagiata。屋久島産の図示個体と台湾の食害記録の帰属を確定できず保留。 Watabiki & Yoshimatsu（2021）は両種の寄主を再検討したが、図の屋久島産個体の直接の帰属は確認できない。 杉・神保編『日本産蛾類大図鑑以後の追加種と学名の変更』追録の記載も照合。",
+      "heading": "199.28",
+      "sources": [
+        "https://doi.org/10.1016/j.aspen.2020.10.004",
+        "https://publ.moth.jp/special/PostMJ2sup1.pdf#page=43"
+      ]
     },
     {
       "source_id": "p199-06",
@@ -15026,11 +15255,14 @@
       "insect_id": "species-5765",
       "current_name": "ミヤマセダカモクメ",
       "current_scientific_name": "Cucullia lucifuga (Denis & Schiffermüller, 1775)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "亜高山帯に局地的に分布する。",
       "hosts": [],
-      "reason": "図示個体は未羽化で、原本自身が幼虫の類似から種を推定。観察植物の摂食と同定の確証がないため保留。",
-      "heading": "200.34"
+      "reason": "冒頭の生息環境だけを採用。羽化しなかった個体の同定・観察植物は保留。",
+      "heading": "200.34",
+      "sources": [
+        "https://www.pref.gifu.lg.jp/page/6457.html"
+      ]
     },
     {
       "source_id": "p201-01",
@@ -15092,11 +15324,15 @@
       "insect_id": "species-5767",
       "current_name": "キクセダカモクメ",
       "current_scientific_name": "Cucullia kurilullia Bryk, 1942",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫は6〜7月と9〜10月に見られ、キク科の花の子房を好んで食べる。土中で蛹化し、蛹で越冬する。",
       "hosts": [],
-      "reason": "現在のキクセダカモクメは C. kurilullia、C. elongata はタカネキクセダカモクメ。原本の戸隠高原産の個体と各寄主の帰属が曖昧なため保留。",
-      "heading": "201.22"
+      "reason": "Hreblay & Ronkay（1998）pp.174–175 の日本を含む太平洋側の旧用法に限定。真の C. elongata とは区別し、図示個体自体の再同定はしない。食草4種は既収録。 杉・神保編『日本産蛾類大図鑑以後の追加種と学名の変更』追録の記載も照合。",
+      "heading": "201.22",
+      "sources": [
+        "https://www.moth.jp/wp/wp-content/uploads/2019/01/Moths-of-Nepal-part-5.pdf#page=191",
+        "https://publ.moth.jp/special/PostMJ2sup1.pdf#page=41"
+      ]
     },
     {
       "source_id": "p201-05",
@@ -16047,11 +16283,15 @@
       "insect_id": "species-5782",
       "current_name": "ヤヒコカラスヨトウ",
       "current_scientific_name": "Amphipyra subrigua Bremer & Grey, 1853",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "奥多摩の石灰岩地に自生するツゲで幼虫が見つかった。飼育下で5月22日に蛹化し、6月11日に羽化した記録がある。",
       "hosts": [],
-      "reason": "原本で種名未決、未記載種の可能性を指摘。現行 A. subrigua との同一性の直接根拠がなく保留。",
-      "heading": "210.30"
+      "reason": "荒井（2024）pp.160–161 が Amphipyra subrigua の終齢幼虫として山本（1987）p.210 を明示的に引用。後報の図番号と原図鑑の図版101図13には相違があり、見出しと頁で特定。ツゲは既収録。 杉・神保編『日本産蛾類大図鑑以後の追加種と学名の変更』追録の記載も照合。",
+      "heading": "210.30",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/kontyu/27/4/27_24-035/_pdf/-char/en",
+        "https://publ.moth.jp/special/PostMJ2sup1.pdf#page=44"
+      ]
     },
     {
       "source_id": "p211-01",
@@ -16338,7 +16578,7 @@
       "decision": "include",
       "approved_content": "幼虫はアメリカセンダングサを好み、葉裏で摂食する。土中で蛹化し、9月の幼虫は蛹で越冬する。",
       "hosts": [],
-      "reason": "Acosmetia biguttula と属変更。センダングサ属への専食は推定。",
+      "reason": "Acosmetia biguttula と属変更。センダングサ属への専食は推定。 シロノセンダングサの名は複数の変種に使われるため、原表記を維持。",
       "already_recorded": [
         "アメリカセンダングサ",
         "タウコギ"
@@ -16960,16 +17200,19 @@
         {
           "name": "イヌタデ",
           "family": "タデ科"
-        }
-      ],
-      "reason": "現行のタデキリガと同じ学名で、原本のタデコヤガはサイトの別名。オオイヌタデは国内採集の記述があり、3種は食草として列挙。",
-      "withheld_hosts": [
+        },
         {
           "name": "オオイヌタデ",
-          "reason": "サイトの植物辞書に原表記なし。"
+          "family": "タデ科",
+          "notes": "北海道苫小牧市での記録",
+          "plant_profile": "plant-profile-002971"
         }
       ],
-      "heading": "220.19"
+      "reason": "現行のタデキリガと同じ学名で、原本のタデコヤガはサイトの別名。オオイヌタデは国内採集の記述があり、3種は食草として列挙。 苫小牧市での発見に加え、タデ科の食草として列挙。東京都建設局の植物資料で和名と科を確認。",
+      "heading": "220.19",
+      "sources": [
+        "https://www.kensetsu.metro.tokyo.lg.jp/river/kankyo/ikimono/ikimono/plant/700442"
+      ]
     },
     {
       "source_id": "p220-04",
@@ -17010,11 +17253,19 @@
       "insect_id": "species-5066",
       "current_name": "シラホシコヤガ",
       "current_scientific_name": "Enispa bimaculata (Staudinger, 1892)",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "幼虫は地衣類の細片で体を覆い、体の両側に計3対の角状の突起が見える。幼虫で越冬し、5月ごろに地衣類をつづって柄のある繭を作り、つり下げる。",
       "hosts": [],
-      "reason": "原本のEnispa leucostictaとサイトのE. bimaculataの関係について、和名は同じだが学名資料には別掲載もあり保留。p.221に続く。",
-      "heading": "220.37"
+      "reason": "Kononenko（1990）Tinea 13 Suppl. 1 p.34 No.831 で leucosticta を bimaculata の異名とする処置を確認。神奈川県産の記述と次頁冒頭を照合。",
+      "heading": "220.37",
+      "sources": [
+        "https://publ.moth.jp/special/vol13sup1.pdf#page=36",
+        "https://www.kahaku.go.jp/albums/abm.php?d=3061&f=abm00004416.pdf&n=ns-r-46_1-6.pdf"
+      ],
+      "continued_on": {
+        "printed_page": 221,
+        "pdf_page": 112
+      }
     },
     {
       "source_id": "p221-01",
@@ -17107,11 +17358,15 @@
       "insect_id": "species-5600",
       "current_name": "ムラサキウワバ",
       "current_scientific_name": "Plusidia cheiranthi abrostoloides Butler, 1879",
-      "decision": "needs_review",
-      "approved_content": "",
+      "decision": "include",
+      "approved_content": "北海道早来町で、7月にアキカラマツから終齢幼虫が見つかった。",
       "hosts": [],
-      "reason": "記録の亜種への帰属が明示されていない。",
-      "heading": "222.05"
+      "reason": "早来町と明記された個体のみ。北海道目録第2644項と Butler（1879）p.28 の函館産の記載を照合。原本が亜種同定したとはみなさず、産地不詳の記録は採らない。",
+      "heading": "222.05",
+      "sources": [
+        "https://www.pref.hokkaido.lg.jp/fs/2/4/8/8/2/6/0/_/syuasyumokuroku_konchu.choumoku.pdf#page=34",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e7/Illustrations_of_typical_specimens_of_Lepidoptera_Heterocera_in_the_collection_of_the_British_Museum_.._%28IA_illustrationsoft31879brit%29.pdf#page=51"
+      ]
     },
     {
       "source_id": "p222-03",
@@ -17804,15 +18059,19 @@
       "current_scientific_name": "Ophiusa disjungens (Walker, 1858)",
       "decision": "include",
       "approved_content": "沖縄本島ではバンジロウに幼虫がつくことが記録されている。",
-      "hosts": [],
-      "reason": "図示した個体はフィリピンのセブ島産だが、沖縄本島でも同じ植物につくことを明記。フトモモ科。",
-      "withheld_hosts": [
+      "hosts": [
         {
           "name": "バンジロウ",
-          "reason": "植物辞書上での名称・科の対応を保留。"
+          "family": "フトモモ科",
+          "notes": "沖縄本島での記録",
+          "plant_profile": "plant-profile-002702"
         }
       ],
-      "heading": "229.29"
+      "reason": "図示した個体はフィリピンのセブ島産だが、沖縄本島でも同じ植物につくことを明記。フトモモ科。 沖縄本島での記述に限定。千葉県立中央博物館の幼生期欄でも食樹と確認。",
+      "heading": "229.29",
+      "sources": [
+        "https://www.chiba-muse.or.jp/NATURAL/special/moth/Haruta_Collection/80_Noctuidae/08_Catocalinae/Ophiusa/Ophiusa_disjungens/Ophiusa_disjungens.htm"
+      ]
     },
     {
       "source_id": "p229-06",
@@ -18685,14 +18944,18 @@
       "printed_page": 237,
       "original_name": "タケアツバ",
       "original_scientific_name": "Rivula leucanioides",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-4989",
+      "current_name": "タケアツバ",
+      "current_scientific_name": "Rivula aequalis (Walker, 1863)",
+      "decision": "include",
+      "approved_content": "徳島県ではタケ類の栽培林で幼虫が多発し、8月下旬から9月にかけて大きな食害が報告されている。",
       "hosts": [],
-      "reason": "図示個体はフィリピン産。日本産の R. aequalis と同一の範囲を扱うか確認が必要。",
-      "heading": "237.34"
+      "reason": "Holloway は leucanioides を R. aequalis の異名にし、本書の日本産の寄主記録を引用。小林ほか（1962）の国内記録に限定。フィリピン産の図示個体を含めない。",
+      "heading": "237.34",
+      "sources": [
+        "https://www.mothsofborneo.com/species/rivula-aequalis",
+        "https://dl.ndl.go.jp/pid/8793676"
+      ]
     },
     {
       "source_id": "p238-01",
@@ -18922,14 +19185,17 @@
       "printed_page": 240,
       "original_name": "ソトウスグロアツバ",
       "original_scientific_name": "Hydrillodes repugnalis",
-      "insect_id": "",
-      "current_name": "",
-      "current_scientific_name": "",
-      "decision": "needs_review",
-      "approved_content": "",
+      "insect_id": "species-5275",
+      "current_name": "ソトウスグロアツバ",
+      "current_scientific_name": "Hydrillodes lentalis Guenée, 1854",
+      "decision": "include",
+      "approved_content": "幼虫は静止するときに体をU字形に曲げる。25℃で飼育すると約40日で1世代を終える。",
       "hosts": [],
-      "reason": "H. lentalis や H. funeralis など近縁種との学名の適用に変遷があり、生活史の帰属を保留。",
-      "heading": "240.13"
+      "reason": "Sohn ほか（2005）pp.148–149 が repugnalis を H. lentalis の異名に挙げ、原図鑑の記録を引用。H. funeralis の越冬の推測は含めない。",
+      "heading": "240.13",
+      "sources": [
+        "https://doi.org/10.1016/S1226-8615(08)60085-0"
+      ]
     },
     {
       "source_id": "p240-02",
@@ -19188,15 +19454,21 @@
       "current_scientific_name": "Traudinges obliqua (Staudinger, 1892)",
       "decision": "include",
       "approved_content": "明るい湿地の草原に生息し、北海道の湿原や利根川水系の菅生沼などで記録されている。幼虫がヌマスゲを食べることが観察された。",
-      "hosts": [],
-      "reason": "見出しはp.243。現行属は Traudinges。原文のヌマスゲはカヤツリグサ科で、後段のウスグロアツバの記述と区別。",
-      "withheld_hosts": [
+      "hosts": [
         {
           "name": "ヌマスゲ",
-          "reason": "植物辞書上での名称・科の対応を保留。"
+          "family": "カヤツリグサ科",
+          "notes": "生葉を好むとの記録",
+          "part": "葉",
+          "scientific_name": "Carex rostrata var. borealis",
+          "plant_source": "https://www.env.go.jp/content/000164482.pdf#page=8"
         }
       ],
-      "heading": "243.39"
+      "reason": "見出しはp.243。現行属は Traudinges。原文のヌマスゲはカヤツリグサ科で、後段のウスグロアツバの記述と区別。 小木広行氏が摂食を観察。環境省の十和田八幡平国立公園指定植物リスト No.402 で和名と科を確認。",
+      "heading": "243.39",
+      "sources": [
+        "https://www.env.go.jp/content/000164482.pdf#page=8"
+      ]
     },
     {
       "source_id": "p244-02",
