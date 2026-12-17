@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
 import {buildFlowerVisitMap, getPlantRecordRole, isFlowerVisitRecord} from '../src/utils/flowerVisitPlants.js';
+import {getFoodWebPlantRole} from '../src/utils/foodWebRelations.js';
 import {normalizeHostRecord} from '../src/utils/hostRecord.js';
 import {isCollectionPlantRecord, isPlantHostRecord} from '../src/utils/hostResource.js';
 import {getDetailHostNames} from '../src/utils/relatedInsects.js';
@@ -27,7 +28,7 @@ const ylist = JSON.parse(readFileSync(new URL('../normalized_data/ylist-lite.jso
 const selected = [
   ['hostplant-004721','species-10159','オキナワツマキヒラタチビタマムシ','アマシバ','アマシバ',13,14],
   ['hostplant-tamamushi-10116-ryukyu-enoki','species-10116','リュウキュウナガタマムシ','リュウキュウエノキ','クワノハエノキ',13,14],
-  ['hostplant-tamamushi-21767-yachidamo','species-21767','コウヨウナガタマムシ','ヤチダモ','ヤチダモ',26,27],
+  ['hostplant-tamamushi-21767-yachidamo','species-21767','コウヨウナガタマムシ','ヤチダモ','ヤチダモ',27,28],
 ];
 
 test('an explicit collecting record remains a plant but is not host feeding or visiting, even on a flower or named dead leaf', () => {
@@ -141,6 +142,18 @@ test('three real release records retain raw evidence and plant names, lose only 
   const total=mergePlantEntries({hostPlants:ds.hostPlantsMap,flowerVisitPlants:flowers,deadLeafPlants:ds.deadLeafPlants,plantDetails:ds.plantDetails});
   const pages=collectPlantPageNames(ds.hostPlantsMap,ds.plantDetails,Object.keys(flowers));
   assert.deepEqual(Object.keys(ds.plantDetails).filter(k=>ds.plantDetails[k].collectionInsects?.length).sort(),selected.map(x=>x[4]).sort());
+  // Sugi (1987), p. 127: a larval food record on the same plant as the adult collection.
+  const feeder = insects.find(x => x.id === 'species-4490');
+  assert.equal(feeder?.name, 'サザナミスズメ');
+  const records = feeder.hostPlantsDetailed.filter(r => r.recordId === 'host-sugi1987-p127-03-3');
+  assert.equal(records.length, 1);
+  const [food] = records;
+  assert.deepEqual([food.name, food.observationType, food.lifeStage, food.reference],
+    ['ヤチダモ', '文献', '幼虫', '日本産蛾類生態図鑑 p. 127']);
+  assert.equal(getPlantRecordRole(food), 'host');
+  assert.equal(getFoodWebPlantRole(food, food.name), 'host');
+  assert.equal(ds.hostPlantsMap[food.name].filter(name => name === feeder.name).length, 1);
+  assert.equal(total[food.name].filter(name => name === feeder.name).length, 1);
   for(const [rid,iid,species,original,plant,hosts,related] of selected){
     const insect=insects.find(x=>x.id===iid);
     assert.ok(insect,iid);
