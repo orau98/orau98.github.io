@@ -5,6 +5,7 @@ import Papa from 'papaparse';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { splitYListAliases } from '../src/utils/ylistAliases.js';
 import { isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
+import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
@@ -340,7 +341,7 @@ const slim = (arr) => (arr || []).map(i => ({
     classification: i.classification || {},
     hostPlants: Array.isArray(i.hostPlants) ? i.hostPlants.slice() : [],
     deadLeafPlants: Array.from(new Set((i.hostPlantsDetailed || [])
-      .filter(isNamedDeadLeafRecord).map((record) => record.name))),
+      .filter((record) => getPlantRecordRole(record) === 'deadLeaf').map((record) => record.name))),
     flowerVisitPlants: Array.from(new Set(
       (Array.isArray(i.hostPlantsDetailed) ? i.hostPlantsDetailed : [])
         .filter((record) => record?.isFlowerVisit === true)

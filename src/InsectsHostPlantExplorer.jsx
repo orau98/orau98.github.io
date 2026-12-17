@@ -324,6 +324,12 @@ const buildPlantInsectStats = (
     }
   }
 
+  for (const [plantName, detail] of Object.entries(plantDetails || {})) {
+    if (Array.isArray(detail?.collectionInsects)) {
+      detail.collectionInsects.forEach((name) => addPlantByInsectName(plantName, name));
+    }
+  }
+
   insects.forEach((insect) => {
     if (!insect) return;
     const insectId = String(
@@ -1009,7 +1015,9 @@ const InsectsHostPlantExplorer = memo(
     // 植物の件数は植物一覧と同じ規則（別名・表記ゆれを正規名へ統合し、昆虫の記録がある植物だけ数える）で
     // 数える。データ読み込み前はビルド時に同じ規則で数えた件数（manifest）を使う。
     const mergedHostPlantCount = useMemo(() => {
-      const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0 || Object.keys(deadLeafPlants).length > 0;
+      const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0
+        || Object.keys(deadLeafPlants).length > 0
+        || Object.values(plantDetails || {}).some((detail) => detail?.collectionInsects?.length);
       if (!hasPlantData) return Number(summaryCounts?.hostPlants) || 0;
       return countInsectLinkedPlants(mergePlantEntries({ hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails }));
     }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails, summaryCounts?.hostPlants]);

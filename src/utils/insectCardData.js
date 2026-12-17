@@ -1,5 +1,5 @@
-import { isFlowerVisitRecord } from './flowerVisitPlants.js';
-import { cleanPlantName, isPlantHostRecord } from './hostResource.js';
+import { getPlantRecordRole } from './flowerVisitPlants.js';
+import { cleanPlantName } from './hostResource.js';
 
 // 昆虫カード（一覧・コンパクト表示）で使う食草/訪花の表示用データ整形。
 // MothList と MothListItem の双方から参照するため独立モジュールに置く。
@@ -18,11 +18,12 @@ export const buildPlantDisplayData = (moth) => {
 
   if (Array.isArray(moth?.hostPlantsDetailed) && moth.hostPlantsDetailed.length > 0) {
     moth.hostPlantsDetailed.forEach((record) => {
-      if (!isPlantHostRecord(record)) return;
+      const role = getPlantRecordRole(record);
+      if (role !== 'host' && role !== 'flower') return;
       const raw = record.displayName || record.name || '';
       const cleaned = cleanPlantName(String(raw).trim());
       if (!cleaned) return;
-      if (isFlowerVisitRecord(record)) {
+      if (role === 'flower') {
         flowerNames.push(cleaned);
       } else {
         hostNames.push(cleaned);

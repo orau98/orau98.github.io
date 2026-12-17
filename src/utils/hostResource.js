@@ -50,6 +50,13 @@ export const isPlantHostRecord = (record) =>
   !record || (record.resourceType !== 'substrate' &&
     getHostResourceType(record.name || record.plant_name, record.plantPart || record.plant_part) === 'plant');
 
+// 採集先が植物であることは、摂食・訪花を意味しない。出典の明示区分だけを
+// 認識し、備考に「採集」があるだけの別区分は変更しない。
+export const isCollectionPlantRecord = (record) =>
+  Boolean(record && String(record.observationType || record.observation_type || '')
+    .normalize('NFKC').trim() === '採集植物'
+    && (isPlantHostRecord(record) || isNamedDeadLeafRecord(record)));
+
 // 昆虫一覧と詳細で使う植物名から括弧内の科名だけを除く。部位などの注記は残す。
 export const cleanPlantName = (plant) => {
   if (!plant || typeof plant !== 'string') return '';

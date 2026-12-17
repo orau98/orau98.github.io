@@ -1,11 +1,12 @@
-import { isNamedDeadLeafRecord, isPlantHostRecord } from './hostResource.js';
+import { isCollectionPlantRecord, isNamedDeadLeafRecord, isPlantHostRecord } from './hostResource.js';
 
 // Adults eating flower tissue are feeding on the host. Match affirmative
 // reports so nectar visits and notes about unconfirmed damage keep their meaning.
 const flowerTissueFeeding = /花(?:弁|びら)?(?:の食害を(?:確認|観察|記録)した|を(?:摂食|食害)(?:した|(?=$|[。／/]))|を食べた)/;
 
 export const isFlowerVisitRecord = (record) => {
-  if (!record) return false;
+  // 明示した採集区分を、花や以前のキャッシュのヒントで上書きしない。
+  if (!record || isCollectionPlantRecord(record)) return false;
   if (typeof record.isFlowerVisit === 'boolean') return record.isFlowerVisit;
   const lifeStage = (record?.lifeStage || '').trim();
   const plantPart = (record?.plantPart || '').trim();
@@ -14,6 +15,15 @@ export const isFlowerVisitRecord = (record) => {
   return lifeStage === '成虫'
     && partCompact.replace(/花[梗茎]/g, '').includes('花')
     && !flowerTissueFeeding.test(record.notes || '');
+};
+
+// 植物という対象と、その植物との関係（証拠）を別に判定する。
+export const getPlantRecordRole = (record) => {
+  if (!record) return 'other';
+  if (isCollectionPlantRecord(record)) return 'collection';
+  if (isNamedDeadLeafRecord(record)) return 'deadLeaf';
+  if (!isPlantHostRecord(record)) return 'other';
+  return isFlowerVisitRecord(record) ? 'flower' : 'host';
 };
 
 const normalizeFlowerVisitPlant = (value) => {
@@ -47,7 +57,8 @@ const buildPlantRelationMap = (insects, catalogField, usesPlant, acceptsName) =>
 
 export const buildFlowerVisitMap = (insects = []) =>
   buildPlantRelationMap(insects, 'flowerVisitPlants',
-    (record) => isPlantHostRecord(record) && isFlowerVisitRecord(record), () => true);
+    (record) => getPlantRecordRole(record) === 'flower', () => true);
 
 export const buildDeadLeafMap = (insects = []) =>
-  buildPlantRelationMap(insects, 'deadLeafPlants', isNamedDeadLeafRecord, (name) => isNamedDeadLeafRecord({ name, plantPart: '枯れ葉' }));
+  buildPlantRelationMap(insects, 'deadLeafPlants',
+    (record) => getPlantRecordRole(record) === 'deadLeaf', (name) => isNamedDeadLeafRecord({ name, plantPart: '枯れ葉' }));

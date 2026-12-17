@@ -1,4 +1,5 @@
 import { isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
+import { getFoodWebPlantRole } from '../utils/foodWebRelations.js';
 import React, { useMemo, useRef, useEffect, useCallback, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useNavigate, useLocation } from 'react-router-dom';
@@ -15,7 +16,6 @@ import {
 } from '../utils/insectImageResolver';
 import { buildInsectPath } from '../utils/insectSlug';
 import { makeDetailLinkState } from '../utils/navState';
-import { isNonPlantResourceName, isPlantHostRecord } from '../utils/hostResource';
 import { isEnglishLocale } from '../utils/locale';
 import { buildPlantPath } from '../utils/siteTaxonomy';
 import InfoPopover from './InfoPopover';
@@ -192,8 +192,7 @@ const normalizePlantName = (name = '') =>
 
 
 
-const isGraphPlantRecord = (record, rawName = '') =>
-  isPlantHostRecord(record) && !isNonPlantResourceName(rawName);
+const isGraphPlantRecord = (record, rawName = '') => Boolean(getFoodWebPlantRole(record, rawName));
 
 const getRelationType = (hasHost, hasFlowerVisit) => {
   if (hasHost && hasFlowerVisit) return 'both';
@@ -591,13 +590,10 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     if (Array.isArray(insect.hostPlantsDetailed) && insect.hostPlantsDetailed.length > 0) {
       for (const p of insect.hostPlantsDetailed) {
         const raw = p?.name || p?.plant || p?.displayName || p?.hostPlant || p?.hostPlantName || '';
-        if (!isGraphPlantRecord(p, raw)) continue;
+        const role = getFoodWebPlantRole(p, raw);
+        if (!role) continue;
         const part = String(p?.part || p?.organ || p?.site || p?.parasiticPart || p?.plantPart || '').trim();
-        if (isFlowerVisitRecord(p)) {
-          addPlant(raw, 'flower', part);
-        } else {
-          addPlant(raw, 'host', part);
-        }
+        addPlant(raw, role, part);
       }
     } else if (Array.isArray(insect.hostPlants) && insect.hostPlants.length > 0) {
       insect.hostPlants.forEach((raw) => addPlant(raw, 'host'));

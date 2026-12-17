@@ -1,6 +1,6 @@
-import { isFlowerVisitRecord } from '../../src/utils/flowerVisitPlants.js';
+import { getPlantRecordRole, isFlowerVisitRecord } from '../../src/utils/flowerVisitPlants.js';
 export { isFlowerVisitRecord };
-import { NON_PLANT_RESOURCE_NAMES, isNonPlantResourceName, isPlantHostRecord, isNamedDeadLeafRecord } from '../../src/utils/hostResource.js';
+import { NON_PLANT_RESOURCE_NAMES, isNonPlantResourceName, isPlantHostRecord } from '../../src/utils/hostResource.js';
 import { extractFamilyFromPlantName, isUnambiguousPlantAlias, resolveHostPlantHomonym, unambiguousPlantAliases } from '../../src/utils/plantNameUtils.js';
 
 export { isNonPlantResourceName, isPlantHostRecord };
@@ -187,7 +187,9 @@ export function collectPlantPageNames(hostPlantsMap = {}, plantDetails = {}, add
     // Generate extra static pages only when the original-PDF audit recovered
     // identification content. Indexability is judged separately by
     // isIndexablePlantProfile, so short profiles keep a stable noindex URL.
-    .filter(([, detail]) => detail?.floraOccurrences?.length || [detail?.profile, ...(detail?.additionalProfiles || [])]
+    // 採集だけの植物も、従来の植物URLを失わない。
+    .filter(([, detail]) => detail?.floraOccurrences?.length || detail?.collectionInsects?.length
+      || [detail?.profile, ...(detail?.additionalProfiles || [])]
       .some((profile) => cleanString(profile?.distinguishingFeatures)))
     .map(([name]) => name);
   return [...new Set([...hostNames, ...profileNames, ...additionalPageNames])]
@@ -350,8 +352,7 @@ export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
     if (!insectName) return;
     const records = Array.isArray(insect?.hostPlantsDetailed) ? insect.hostPlantsDetailed : [];
     records.forEach((record) => {
-      if (!isPlantHostRecord(record)) return;
-      if (!isFlowerVisitRecord(record)) return;
+      if (getPlantRecordRole(record) !== 'flower') return;
       const rawName = cleanString(record?.displayName || record?.name || record?.plant);
       if (!rawName || isSuspiciousPlantName(rawName)) return;
       const { canonical } = resolvePlantCanonical(
@@ -447,6 +448,7 @@ const resolveProfileAliases = (lite, profiles) => {
 export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
   const hosts = createPlantInsectIndex();
   const deadLeaves = createPlantInsectIndex();
+  const collections = createPlantInsectIndex();
   const plantDetailsRaw = {};
   const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
   const resolvedYList = resolveProfileAliases(ylistLite, plantProfiles);
@@ -483,8 +485,8 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
 
     detailedPlants.forEach((hostPlant) => {
       const rawName = cleanString(hostPlant?.name);
-      const deadLeaf = isNamedDeadLeafRecord(hostPlant);
-      if (!deadLeaf && !isPlantHostRecord(hostPlant)) return;
+      const role = getPlantRecordRole(hostPlant);
+      if (role === 'other') return;
       if (!rawName || isSuspiciousPlantName(rawName)) return;
       const { normalized, canonical, preserveLocalTaxonomy } = resolvePlantCanonical(
         rawName,
@@ -511,11 +513,9 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       if (!preserveLocalTaxonomy && rawName !== canonical && !aliasToCanonical[rawName]) {
         aliasToCanonical[rawName] = canonical;
       }
-      if (deadLeaf) {
-        deadLeaves.add(canonical, insectName);
-      } else if (!isFlowerVisitRecord(hostPlant)) {
-        hosts.add(canonical, insectName);
-      }
+      if (role === 'deadLeaf') deadLeaves.add(canonical, insectName);
+      if (role === 'collection') collections.add(canonical, insectName);
+      if (role === 'host') hosts.add(canonical, insectName);
     });
   });
 
@@ -622,6 +622,9 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     if (!preserveLocalTaxonomy && !aliasToCanonical[name]) aliasToCanonical[name] = canonical;
   });
 
+  // 少数の採集記録を既存の植物詳細に付随させ、別ファイル取得や既存逆引きの
+  // 誤用を避ける。種別の証拠本文は既存の昆虫詳細レコードに残す。
+  const collectedInsects = collections.toObject();
   const plantDetails = {};
   Object.entries(plantDetailsRaw).forEach(([name, detail]) => {
     const aliases = Array.from(detail.aliases)
@@ -647,6 +650,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       genus: detail.genus || '',
       profile: primaryProfile,
       ...(detail.floraOccurrences ? { floraOccurrences: detail.floraOccurrences } : {}),
+      ...(collectedInsects[name]?.length ? { collectionInsects: collectedInsects[name] } : {}),
       ...(additionalProfiles.length > 0 ? { additionalProfiles } : {}),
       aliases,
     };

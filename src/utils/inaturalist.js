@@ -1,6 +1,6 @@
 import { splitInsectScientificName } from './insectScientificName.js';
-import { isFlowerVisitRecord } from './flowerVisitPlants.js';
-import { isNonPlantResourceName, isPlantHostRecord } from './hostResource.js';
+import { getPlantRecordRole } from './flowerVisitPlants.js';
+import { isNonPlantResourceName } from './hostResource.js';
 import { isUnambiguousPlantAlias, normalizePlantKey, resolveHostPlantHomonym } from './plantNameUtils.js';
 import { observationAliasCandidate, observationAliasScientificName } from './observationPlantAliases.js';
 
@@ -128,7 +128,7 @@ export function hostMapOptions(insect, fallback, plantDetails) {
   const records = detailed || plain.map(name => ({ name }));
   const plants = new Map();
   for (const record of records) {
-    if (!isPlantHostRecord(record) || isFlowerVisitRecord(record)) continue;
+    if (getPlantRecordRole(record) !== 'host') continue;
     const label = resolveHostPlantHomonym(normalizePlantKey(record.name), record.family);
     if (!label || label === '不明' || isNonPlantResourceName(label)) continue;
     plants.set(label, plantMapSubject(label, plantDetails, '', record.family));

@@ -1,4 +1,5 @@
-import { isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
+import { getPlantRecordRole, isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
+import { getCollectionPlantList, getCollectionPresentation } from '../utils/plantCollectionPresentation.js';
 import React, { useId, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import SourceCitation, { SourceReferenceList } from './ui/SourceCitation';
@@ -219,7 +220,7 @@ const observationBadges = (evidence, isEnglish) => (
 
 const sourcePagePattern = /該当頁\s*([0-9０-９]+(?:\s*[、,–〜-]\s*[0-9０-９]+)*)/g;
 
-const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage }) => {
+const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollection }) => {
   const isEnglish = isEnglishLocale(locale);
   const sourcePanelId = useId();
   const [isOpen, setIsOpen] = useState(false);
@@ -248,10 +249,12 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage }) => {
         {item.name === '不明' ? (
           <span className="text-sm font-semibold text-ink">{isEnglish ? 'Unknown plant' : '不明'}</span>
         ) : (
-          <RecordPlantLink name={item.name} locale={locale}>{label}</RecordPlantLink>
+          <RecordPlantLink name={item.group.canonical || item.name} locale={locale}>{label}</RecordPlantLink>
         )}
         {plantParts.length > 0 && (
-          <span className="inline-flex min-w-0 flex-wrap items-center gap-1" role="group" aria-label={isEnglish ? 'Plant parts used' : '利用部位'}>
+          <span className="inline-flex min-w-0 flex-wrap items-center gap-1" role="group" aria-label={isCollection
+            ? (isEnglish ? 'Plant parts noted' : '記録された部位')
+            : (isEnglish ? 'Plant parts used' : '利用部位')}>
             {plantParts.map((part) => {
               const { color, bgColor } = getPlantPartIcon(part);
               return (
@@ -262,7 +265,7 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage }) => {
             })}
           </span>
         )}
-        {observationBadges(item.observation.evidence, isEnglish)}
+        {!isCollection && observationBadges(item.observation.evidence, isEnglish)}
         {item.familyKey && !item.isFamilyRecord && (
           <RecordPlantLink name={item.familyKey} locale={locale} family>{familyLabel}</RecordPlantLink>
         )}
@@ -285,7 +288,7 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage }) => {
                 return [{ ...source, pages: recordPages || source.pages, notes }];
               })}
               renderDetails={(source) => ({
-                badges: observationBadges(groupObservationEvidence(source.records, isEnglish), isEnglish),
+                badges: !isCollection && observationBadges(groupObservationEvidence(source.records, isEnglish), isEnglish),
                 notes: source.notes.map((note) => <p className="break-words text-ink-muted" key={note}>{note}</p>),
               })}
             />
@@ -301,12 +304,16 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
   const [showAll, setShowAll] = useState(false);
   const headingId = useId();
   const style = kind === 'flower' ? FLOWER_STYLE : HOST_STYLE;
-  const title = kind === 'flower'
+  const isCollection = kind === 'collection';
+  const collectionText = getCollectionPresentation(locale);
+  const title = isCollection ? collectionText.insectHeading : kind === 'flower'
     ? (isEnglish ? 'Adult flower visits' : '成虫の訪花')
     : (isEnglish ? 'Host plants' : '食草・食樹');
 
   const summary = useMemo(() => buildPlantUseSummary(groups, {
-    usageLabelOf: (record) => getUsageLabel(record, isEnglish),
+    usageLabelOf: (record) => isCollection
+      ? getLifeStageLabel(record.lifeStage, isEnglish)
+      : getUsageLabel(record, isEnglish),
     observationOf: (group) => {
       const evidence = groupObservationEvidence(group.records, isEnglish);
       return {
@@ -316,12 +323,12 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
       };
     },
     notesOf: (group) => getPublicHostPlantEvidenceNotes(group.records),
-  }), [groups, isEnglish]);
+  }), [groups, isCollection, isEnglish]);
 
   if (summary.plantCount === 0) return null;
 
-  const plantLabel = (name) => {
-    const detail = plantDetails?.[name] || {};
+  const plantLabel = (name, canonical) => {
+    const detail = plantDetails?.[canonical || name] || {};
     if (!isEnglish) return name;
     const primary = getPrimaryEnglishName({ scientificName: detail.scientificName, japaneseName: name, fallback: name });
     return detail.scientificName ? formatScientificNameReact(primary) : primary;
@@ -333,22 +340,24 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
   const visibleItems = showAll ? items : items.slice(0, INITIAL_PLANT_LIMIT);
 
   return (
-    <section aria-labelledby={headingId} className="min-w-0">
+    <section data-plant-relation={kind} aria-labelledby={headingId} className="min-w-0">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-line pb-2">
         <h3 id={headingId} className={`text-sm font-semibold ${style.headingText}`}>{title}</h3>
         <span className="text-xs tabular-nums text-ink-muted">
           {isEnglish ? `${summary.plantCount} plants` : `${summary.plantCount}件`}
         </span>
       </div>
+      {isCollection && <p className="mt-1.5 text-xs text-ink-muted">{collectionText.qualifier}</p>}
       {summary.commonUsage && <p className="mt-1.5 text-xs text-ink-muted">{summary.commonUsage}</p>}
       <ul className="divide-y divide-line">
         {visibleItems.map((item) => (
           <PlantUseRow
             key={item.name}
             item={item}
-            label={plantLabel(item.name)}
+            label={plantLabel(item.name, item.group.canonical)}
             familyLabel={plantLabel(item.familyKey)}
             sharedUsage={summary.commonUsage}
+            isCollection={isCollection}
             locale={locale}
           />
         ))}
@@ -574,7 +583,9 @@ const EnhancedHostPlantDisplay = ({
   }
 
   // 同じ植物名の記録をグループ化
-  const groupedPlants = groupPlantsByName(plantsToDisplay);
+  const collectionGroups = getCollectionPlantList(plantsToDisplay, plantDetails, locale)
+    .map((group) => ({ ...group, family: group.records[0]?.family || '', usageCategory: 'collection' }));
+  const groupedPlants = groupPlantsByName(plantsToDisplay.filter((record) => getPlantRecordRole(record) !== 'collection'));
 
   // グループを「野外（国内）」を優先してソート
   const sortedGroups = groupedPlants.sort((a, b) => {
@@ -635,6 +646,10 @@ const EnhancedHostPlantDisplay = ({
 
       {flowerGroups.length > 0 && (
         <PlantUseList groups={flowerGroups} kind="flower" locale={locale} plantDetails={plantDetails} />
+      )}
+
+      {collectionGroups.length > 0 && (
+        <PlantUseList groups={collectionGroups} kind="collection" locale={locale} plantDetails={plantDetails} />
       )}
 
       {resourceGroups.length > 0 && (

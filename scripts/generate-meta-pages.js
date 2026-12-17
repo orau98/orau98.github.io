@@ -1,7 +1,11 @@
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
-import { isPlantHostRecord, isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
+import { isCollectionPlantRecord, isPlantHostRecord, isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
+import {
+  collectionMetaLinksForInsect, collectionMetaPlantKeys, collectionMetaRecordsForPlant, makeStaticCollectionInsectIndex,
+  renderCollectionMetaSection,
+} from './lib/collectionMeta.mjs';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
 import { buildImageIndex } from './build-image-index.mjs';
@@ -1257,6 +1261,10 @@ function generateInsectHTML(
   const substrateLabels = getSubstrateLabels(insect);
   const hostPlants = plantUsage.hostPlants.join('; ') || '不明';
   const flowerPlantsArray = plantUsage.flowerPlants.map(normalizePlantName).filter(isValidPlantName);
+  const collectionEntries = collectionMetaLinksForInsect(insect, plantDetailIndex, 'ja', (record) => {
+    const target = resolvePlantMetaTarget?.(record.canonical) || resolvePlantMetaTarget?.(record.name);
+    return target ? buildPlantPath(target, 'ja') : null;
+  });
   const scientificName = insect.scientificName || '';
   const { name: scientificHeading, authority } = splitInsectScientificName(scientificName);
   const hasJapaneseName = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(insect.japaneseName);
@@ -1688,6 +1696,7 @@ function generateInsectHTML(
         <p>成虫による花の利用記録です。幼虫の食草を示すものではありません。</p>
         <ul>${renderPlantItems(flowerPlantsArray)}</ul>
       </section>` : ''}
+      ${renderCollectionMetaSection(collectionEntries, 'ja', 'insect')}
       ${substrateLabels.length ? `<section>
         <h3>その他の利用資源</h3>
         <ul>${substrateLabels.map(label => `<li>${escapeRedirectHtml(label)}</li>`).join('')}</ul>
@@ -1903,12 +1912,31 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   // plantFamily は科名（例「バラ科」）。ページ識別子には含めず本文属性として表示する。
   const dataPlantName = originalPlantName || plantName;
   relatedInsects = uniqueInsects(relatedInsects);
-  const usageById = new Map(relatedInsects.map((insect) => [insect.id, getPlantInsectUsage(insect, dataPlantName, plantPageKey)]));
+  const plantDetail = getPlantDetailForMeta(dataPlantName);
+  const usageAliases = new Set(collectionMetaPlantKeys(dataPlantName, plantDetail, plantPageKey));
+  const normalizeUsageName = (name) => {
+    const key = plantPageKey(name);
+    return usageAliases.has(key) ? plantPageKey(dataPlantName) : key;
+  };
+  const usageById = new Map(relatedInsects.map((insect) => [insect.id, getPlantInsectUsage(insect, dataPlantName, normalizeUsageName)]));
+  const collectedIds = new Set();
+  const collectionEntries = relatedInsects.flatMap((insect) => {
+    const records = collectionMetaRecordsForPlant(insect, dataPlantName, plantDetail, plantPageKey);
+    if (!records.length) return [];
+    collectedIds.add(insect.id);
+    return [{ name: insect.japaneseName, href: buildJapaneseInsectPath(insect, insect.type || 'moth'), records }];
+  });
   const hostInsects = relatedInsects.filter((insect) => usageById.get(insect.id).host);
   const flowerInsects = relatedInsects.filter((insect) => usageById.get(insect.id).flower);
   const deadLeafInsects = relatedInsects.filter((insect) => usageById.get(insect.id).deadLeaf);
+  const plantUseInsects = relatedInsects.filter((insect) => {
+    const usage = usageById.get(insect.id);
+    return !collectedIds.has(insect.id) || usage.host || usage.flower || usage.deadLeaf;
+  });
+  const hasCollection = collectionEntries.length > 0;
   const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `成虫の訪花記録${flowerInsects.length}種`,
-    deadLeafInsects.length ? `枯れ葉の利用記録${deadLeafInsects.length}種` : ''].filter(Boolean).join('、');
+    deadLeafInsects.length ? `枯れ葉の利用記録${deadLeafInsects.length}種` : '',
+    hasCollection ? `採集記録${collectionEntries.length}種` : ''].filter(Boolean).join('、');
   const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? '成虫の訪花' : '', usageById.get(insect.id).deadLeaf ? '枯れ葉を利用' : ''].filter(Boolean).join(' / ');
   const displayPlantName = plantName;
   
@@ -1920,7 +1948,6 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const plantAliases = getPlantAliases(dataPlantName);
 
   // 形態・分布プロフィールは画像・robots・メタ情報・本文で共通利用する。
-  const plantDetail = getPlantDetailForMeta(dataPlantName);
   const plantProfiles = [plantDetail?.profile, ...(plantDetail?.additionalProfiles || [])]
     .filter(Boolean);
   const indexablePlantProfile = plantProfiles.find((profile) =>
@@ -1966,13 +1993,13 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
 
   // 植物ページ用に昆虫を種類別に分類
   const insectsByType = {
-    moth: relatedInsects.filter(i => getPlantGroupingType(i) === 'moth'),
-    butterfly: relatedInsects.filter(i => getPlantGroupingType(i) === 'butterfly'),
-    beetle: relatedInsects.filter(i => getPlantGroupingType(i) === 'beetle'),
-    longhornbeetle: relatedInsects.filter(i => getPlantGroupingType(i) === 'longhornbeetle'),
-    barkbeetle: relatedInsects.filter(i => getPlantGroupingType(i) === 'barkbeetle'),
-    leafbeetle: relatedInsects.filter(i => getPlantGroupingType(i) === 'leafbeetle'),
-    aphid: relatedInsects.filter(i => getPlantGroupingType(i) === 'aphid')
+    moth: plantUseInsects.filter(i => getPlantGroupingType(i) === 'moth'),
+    butterfly: plantUseInsects.filter(i => getPlantGroupingType(i) === 'butterfly'),
+    beetle: plantUseInsects.filter(i => getPlantGroupingType(i) === 'beetle'),
+    longhornbeetle: plantUseInsects.filter(i => getPlantGroupingType(i) === 'longhornbeetle'),
+    barkbeetle: plantUseInsects.filter(i => getPlantGroupingType(i) === 'barkbeetle'),
+    leafbeetle: plantUseInsects.filter(i => getPlantGroupingType(i) === 'leafbeetle'),
+    aphid: plantUseInsects.filter(i => getPlantGroupingType(i) === 'aphid')
   };
   
   const typeNames = {
@@ -2002,13 +2029,14 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     .join('、');
   // description: 昆虫数・内訳 + 代表的な昆虫名 + 末尾句
   const plantRepresentatives = relatedInsects.slice(0, 3).map(i => i.japaneseName).join('、');
-  const plantDescriptionBase = `${displayPlantName}の利用記録がある昆虫は${relatedInsects.length}種。${relationSummary}。`;
-  const plantDescriptionSuffix = `${plantRepresentatives}など${displayPlantName}につく幼虫・成虫の種類と生態情報。`;
+  const plantDescriptionBase = `${displayPlantName}${hasCollection ? 'に関わる' : 'の利用記録がある'}昆虫は${relatedInsects.length}種。${relationSummary}。`;
+  const plantDescriptionSuffix = hasCollection ? `${plantRepresentatives}などの昆虫の記録と出典。`
+    : `${plantRepresentatives}など${displayPlantName}につく幼虫・成虫の種類と生態情報。`;
   const insectBasedPlantDescription = (plantDescriptionBase + plantDescriptionSuffix).replace(/"/g, '');
   // og:description: 先頭5種の昆虫名 + など
   const ogInsects = relatedInsects.slice(0, 5).map(i => i.japaneseName).join('、');
   const ogInsectsSuffix = relatedInsects.length > 5 ? 'など' : '';
-  const insectBasedPlantOgDescription = `${displayPlantName}を利用する昆虫: ${ogInsects}${ogInsectsSuffix}。${relationSummary}。`.replace(/"/g, '');
+  const insectBasedPlantOgDescription = `${displayPlantName}${hasCollection ? 'に関わる' : 'を利用する'}昆虫: ${ogInsects}${ogInsectsSuffix}。${relationSummary}。`.replace(/"/g, '');
   const floraOnly = plantDetail.floraOccurrences?.length > 0 && !hasRelatedInsects && !profileForMetadata;
   const profileBasedPlantDescription = floraOnly
     ? `${displayPlantName}の植物相調査の記録。調査地・採集日または調査年と出典を掲載しています。`
@@ -2032,7 +2060,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const plantExplorerSearchPath = buildExplorerSearchPath('plants', displayPlantName);
   const plantActionPath = hasRelatedInsects ? explorerSearchPath : plantExplorerSearchPath;
   const plantHeaderActionLabel = hasRelatedInsects
-    ? 'この植物を利用する昆虫を見る →'
+    ? (hasCollection ? 'この植物に関わる昆虫を見る →' : 'この植物を利用する昆虫を見る →')
     : '図鑑でこの植物を探す →';
   const plantFooterActionLabel = hasRelatedInsects
     ? '関連昆虫を図鑑で見る'
@@ -2042,7 +2070,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     .join('・') || (floraOnly ? '植物相調査の記録' : '特徴');
   const plantPageUrl = `${BASE_ORIGIN}${buildPlantPath(safeCanonicalName, 'ja')}`;
   const plantTitle = observationGuide?.title || (hasRelatedInsects
-    ? `${displayPlantName}につく虫${relatedInsects.length}種｜食草記録と出典｜昆虫植物図鑑`
+    ? `${displayPlantName}につく虫${relatedInsects.length}種｜${hasCollection ? '食草・採集記録と出典' : '食草記録と出典'}｜昆虫植物図鑑`
     : `${displayPlantName}の${plantProfileTopicSummary}｜植物プロフィール｜昆虫植物図鑑`);
   const plantKeywords = hasRelatedInsects
     ? `${displayPlantName},食草,植物,昆虫図鑑,生態系,${relatedInsects.slice(0, 5).map(i => i.japaneseName).join(',')}`
@@ -2079,11 +2107,11 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
       value: displayPlantName,
     },
     description: hasRelatedInsects
-      ? `${displayPlantName}の昆虫利用記録。${relationSummary}。`
+      ? `${displayPlantName}の昆虫${hasCollection ? '関連' : '利用'}記録。${relationSummary}。`
       : plantDescription,
     url: plantPageUrl,
     inLanguage: 'ja',
-    ...(hasRelatedInsects ? { hasEcologicalInteraction: relatedInsects.map(insect => ({
+    ...(plantUseInsects.length ? { hasEcologicalInteraction: plantUseInsects.map(insect => ({
       '@type': 'EcologicalInteraction',
       interactionType: [usageById.get(insect.id).host ? 'host plant association' : '', usageById.get(insect.id).flower ? 'flower visitation' : '', usageById.get(insect.id).deadLeaf ? 'dead leaf use' : ''].filter(Boolean),
       participantOrganism: {
@@ -2143,20 +2171,21 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const plantFaqInsectSummary = relatedInsects.length > 5
     ? `${plantFaqInsectList}など${relatedInsects.length}種`
     : `${plantFaqInsectList}の${relatedInsects.length}種`;
+  const typeSummary = hasCollection ? '' : `分類群の内訳は${plantTypeBreakdown || `計${relatedInsects.length}種`}です。`;
   const shouldRenderPlantFaq = relatedInsects.length >= 5;
   const plantFaqItems = shouldRenderPlantFaq ? [
     {
       question: `${displayPlantName}につく虫は何種ありますか？`,
-      answer: `昆虫植物図鑑の整理済みデータでは、${displayPlantName}の利用記録がある昆虫を${relatedInsects.length}種掲載しています。${relationSummary}。分類群の内訳は${plantTypeBreakdown || `計${relatedInsects.length}種`}です。`,
+      answer: `昆虫植物図鑑の整理済みデータでは、${displayPlantName}${hasCollection ? 'に関わる' : 'の利用記録がある'}昆虫を${relatedInsects.length}種掲載しています。${relationSummary}。${typeSummary}`,
     },
     {
-      question: `${displayPlantName}の食草利用と訪花を見分けるには？`,
-      answer: `${displayPlantName}を利用する昆虫として、このページでは${plantFaqInsectSummary}を掲載しています。一覧の「食草・寄主記録」と「成虫の訪花」を区別し、各昆虫名から利用段階・部位・出典を確認できます。`,
+      question: `${displayPlantName}の${hasCollection ? '食草・訪花・採集' : '食草利用と訪花'}を見分けるには？`,
+      answer: `${displayPlantName}${hasCollection ? 'に関わる' : 'を利用する'}昆虫として、このページでは${plantFaqInsectSummary}を掲載しています。一覧の「食草・寄主記録」と「成虫の訪花」${hasCollection ? 'と「採集記録」' : ''}を区別し、各昆虫名から${hasCollection ? '記録の内容と出典' : '利用段階・部位・出典'}を確認できます。`,
     },
     {
       question: `${displayPlantName}の食草記録の出典はどこで確認できますか？`,
       answer: citationEntries.length > 0
-        ? `このページの出典欄で、${displayPlantName}を利用する昆虫の食草・寄主植物情報に関係する文献やデータ出典を確認できます。`
+        ? `このページの出典欄で、${displayPlantName}${hasCollection ? 'に関わる昆虫の記録' : 'を利用する昆虫の食草・寄主植物情報'}に関係する文献やデータ出典を確認できます。`
         : `このページの関連昆虫リストと各昆虫ページを確認し、報告や同定に使う場合は元データの出典を確認してください。`,
     },
   ] : [];
@@ -2313,9 +2342,9 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
       </section>` : ''}
       ${hasRelatedInsects ? `
       <section class="description">
-        <h3>昆虫による利用記録</h3>
-        <p>${displayPlantName}の利用記録として${relatedInsects.length}種を掲載しています。${relationSummary}。</p>
-        <p>利用段階・部位が未記載の記録は推定していません。掲載数は利用する昆虫の全種数を示すものではありません。</p>
+        <h3>${hasCollection ? '昆虫との関連記録' : '昆虫による利用記録'}</h3>
+        <p>${displayPlantName}の${hasCollection ? '関連' : '利用'}記録として${relatedInsects.length}種を掲載しています。${relationSummary}。</p>
+        <p>利用段階・部位が未記載の記録は推定していません。${hasCollection ? '採集記録は摂食を示しません。' : '掲載数は利用する昆虫の全種数を示すものではありません。'}</p>
         ${Object.entries(insectsByType)
           .filter(([_type, insects]) => insects.length > 0)
           .map(([type, insects]) => 
@@ -2340,8 +2369,8 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
         </dl>
       </section>` : ''}
       
-      ${hasRelatedInsects ? `<section class="related-insects">
-        <h3>この植物を利用する昆虫（${relatedInsects.length}種）</h3>
+      ${plantUseInsects.length > 0 ? `<section class="related-insects"${hasCollection ? ' data-plant-relation="use"' : ''}>
+        <h3>この植物を利用する昆虫（${plantUseInsects.length}種）</h3>
         ${Object.entries(insectsByType)
           .filter(([_type, insects]) => insects.length > 0)
           .map(([type, insects]) => `
@@ -2357,6 +2386,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
           </li>`).join('')}
         </ul>`).join('')}
 	      </section>` : ''}
+      ${renderCollectionMetaSection(collectionEntries, 'ja', 'plant')}
 	      ${renderManualAdSlot(MANUAL_AD_SLOTS.detail)}
 	    </main>
 	    
@@ -2693,7 +2723,9 @@ async function generateMetaPages() {
       
       // 食草データを取得
       const insectHostPlants = hostPlantsMapByInsectId.get(insectId) || [];
-      const hostPlantsString = insectHostPlants.filter(isPlantHostRecord).map(hp => hp.displayName).join('; ') || '不明';
+      const hostPlantsString = insectHostPlants
+        .filter((record) => isPlantHostRecord(record) && !isCollectionPlantRecord(record))
+        .map(hp => hp.displayName).join('; ') || '不明';
       
       // 一般備考データを取得
       const generalNotes = generalNotesMapByInsectId.get(insectId) || [];
@@ -3027,8 +3059,14 @@ async function generateMetaPages() {
     // 植物ページを生成
     let plantCount = 0;
     let skippedPlants = 0;
+    const collectionInsectsForDetail = makeStaticCollectionInsectIndex(insectPageQueue.map(({ insect }) => insect));
     plantPageNames.forEach((plantName) => {
-      const insects = hostPlantsMap.get(plantName) || [];
+      // 古い和名キーを消さず、植物詳細が付く正規名側にも同じ採集証拠を加える。
+      const detail = getPlantDetailForMeta(plantName);
+      const insects = uniqueInsects([
+        ...collectionMetaPlantKeys(plantName, detail, plantPageKey).flatMap((key) => hostPlantsMap.get(key) || []),
+        ...collectionInsectsForDetail(detail),
+      ]);
       if (!isValidPlantName(plantName)) {
         console.log(`スキップ: 無効な植物名 '${plantName}'`);
         skippedPlants++;
@@ -3938,16 +3976,19 @@ ${butterflyFilterScript}
   }
 }
 
-// 実行
-const generated = generateMetaPages();
-const writeDeferredEnAlternates = () => {
-  if (!DEFER_EN_ALTERNATES) return;
-  fs.mkdirSync(path.dirname(DEFERRED_EN_ALTERNATES_PATH), { recursive: true });
-  fs.writeFileSync(DEFERRED_EN_ALTERNATES_PATH, JSON.stringify({
-    pages: deferredEnAlternatePages,
-    redirects: deferredEnGuideRedirects,
-  }));
-  console.log(`[meta] 英語版リンクの後置き換え対象: ページ${deferredEnAlternatePages.length}件、旧英語ガイド転送${deferredEnGuideRedirects.length}件`);
-};
-if (generated && typeof generated.then === 'function') generated.then(writeDeferredEnAlternates);
-else writeDeferredEnAlternates();
+// テンプレートは個別ページ検査からimportできるようにし、CLIだけがファイルを書き出す。
+export { generateInsectHTML, generatePlantHTML, plantPageKey };
+if (process.argv[1] && fs.existsSync(process.argv[1]) && fs.realpathSync(process.argv[1]) === fs.realpathSync(__filename)) {
+  const generated = generateMetaPages();
+  const writeDeferredEnAlternates = () => {
+    if (!DEFER_EN_ALTERNATES) return;
+    fs.mkdirSync(path.dirname(DEFERRED_EN_ALTERNATES_PATH), { recursive: true });
+    fs.writeFileSync(DEFERRED_EN_ALTERNATES_PATH, JSON.stringify({
+      pages: deferredEnAlternatePages,
+      redirects: deferredEnGuideRedirects,
+    }));
+    console.log(`[meta] 英語版リンクの後置き換え対象: ページ${deferredEnAlternatePages.length}件、旧英語ガイド転送${deferredEnGuideRedirects.length}件`);
+  };
+  if (generated && typeof generated.then === 'function') generated.then(writeDeferredEnAlternates);
+  else writeDeferredEnAlternates();
+}

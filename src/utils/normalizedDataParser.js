@@ -22,7 +22,7 @@ import {
   createEmptyInsectCollections,
   getInsectSectionConfig,
 } from './siteTaxonomy.js';
-import { isPlantHostRecord } from './hostResource.js';
+import { getPlantRecordRole } from './flowerVisitPlants.js';
 import {
   getPublicHostPlantSectionNote,
 } from './publicHostPlantNotes.js';
@@ -299,8 +299,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
 
       const hostPlantList = Array.from(new Set(
         hostPlants
-          .filter(isPlantHostRecord)
-          .filter(hp => !hp.isFlowerVisit)
+          .filter((record) => getPlantRecordRole(record) === 'host')
           .map(hp => hp.displayName)
           .filter(Boolean)
       ));
