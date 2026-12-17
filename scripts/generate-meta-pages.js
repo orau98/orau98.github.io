@@ -2180,7 +2180,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     },
     {
       question: `${displayPlantName}の${hasCollection ? '食草・訪花・採集' : '食草利用と訪花'}を見分けるには？`,
-      answer: `${displayPlantName}${hasCollection ? 'に関わる' : 'を利用する'}昆虫として、このページでは${plantFaqInsectSummary}を掲載しています。一覧の「食草・寄主記録」と「成虫の訪花」${hasCollection ? 'と「採集記録」' : ''}を区別し、各昆虫名から${hasCollection ? '記録の内容' : '利用段階・部位'}と出典を確認できます。`,
+      answer: `${displayPlantName}${hasCollection ? 'に関わる' : 'を利用する'}昆虫として、このページでは${plantFaqInsectSummary}を掲載しています。一覧の「食草・寄主記録」と「成虫の訪花」${hasCollection ? 'と「採集記録」' : ''}を区別し、各昆虫名から${hasCollection ? '記録の内容と出典' : '利用段階・部位・出典'}を確認できます。`,
     },
     {
       question: `${displayPlantName}の食草記録の出典はどこで確認できますか？`,
