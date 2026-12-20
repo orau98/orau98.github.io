@@ -202,7 +202,7 @@ export const additionalBibliography = [
     key: "sugi-1987-moths",
     type: "book",
     title: "日本産蛾類生態図鑑",
-    authors: ["杉繁郎 編"],
+    editors: ["杉繁郎"],
     year: "1987",
     publisher: "講談社",
     pages: "453p",

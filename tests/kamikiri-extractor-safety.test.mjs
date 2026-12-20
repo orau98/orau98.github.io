@@ -5,20 +5,35 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
+function extractCandidates(ocrPath, outputPath) {
+  execFileSync(process.execPath, ['scripts/extract_kamikiri_hostplants.mjs'], {
+    env: { ...process.env, KAMIKIRI_OCR_FILE: ocrPath, KAMIKIRI_OUT_JSON: outputPath },
+    encoding: 'utf8',
+  });
+  return JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+}
+
+const fixture = path.resolve('tests/fixtures/kamikiri-hostplant-ocr-safety.txt');
+
+test('BOM・改行形式で先頭のページ番号や寄主索引の行番号が変わらない', (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kamikiri-lines-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const source = fs.readFileSync(fixture, 'utf8').trimStart().split(/\r\n?|\n/);
+  const ocrPath = path.join(dir, 'ocr.txt');
+  const outputPath = path.join(dir, 'report.json');
+  const reports = ['\n', '\r\n', '\r'].map((separator) => {
+    fs.writeFileSync(ocrPath, '\uFEFF  ' + source.join(separator));
+    return extractCandidates(ocrPath, outputPath).results;
+  });
+  assert.ok(reports[0].some((r) => r.source_pdf_page === 177));
+  assert.deepEqual(reports[1], reports[0]);
+  assert.deepEqual(reports[2], reports[0]);
+});
+
 test('カミキリ寄主索引は監査済み完全一致だけを採用し、類似名を隔離する', () => {
   const outputPath = path.join(os.tmpdir(), `kamikiri-hostplant-safety-${process.pid}.json`);
   try {
-    execFileSync(process.execPath, ['scripts/extract_kamikiri_hostplants.mjs'], {
-      cwd: process.cwd(),
-      env: {
-        ...process.env,
-        KAMIKIRI_OCR_FILE: path.resolve('tests/fixtures/kamikiri-hostplant-ocr-safety.txt'),
-        KAMIKIRI_OUT_JSON: outputPath,
-      },
-      encoding: 'utf8',
-    });
-
-    const report = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+    const report = extractCandidates(fixture, outputPath);
     const rows = report.results;
     assert.equal(report.schema_version, 3);
     assert.equal(report.mode, 'candidate_ledger_only_no_csv_writes');

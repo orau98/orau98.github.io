@@ -1,4 +1,6 @@
 insect_id,normalized_plant,count,plant_names,record_ids
+species-H373,エンジュ,5,エンジュ,hostplant-006858 | host-tuda-morimoto-2004-sophorae-h373-enju | host-tuda-morimoto-2004-sophorae-h373-enju-azuma | host-tuda-morimoto-2004-sophorae-h373-enju-kasuga | host-tuda-morimoto-2004-sophorae-h373-enju-sakai
+species-21297,カマツカ,4,カマツカ,hostplant-902591 | host-ndl-literature-20261125-003 | host-literature2-20261201-222 | host-matsumoto2001-ins-4
 species-3749,ブナ,3,ブナ,hostplant-001120 | hostplant-B1B6-0522 | hostplant-909332
 species-3749,コナラ,3,コナラ,hostplant-001122 | hostplant-B1B6-0523 | hostplant-909334
 species-3749,ミズナラ,3,ミズナラ,hostplant-001123 | hostplant-B1B6-0524 | hostplant-909335
@@ -21,6 +23,7 @@ species-5791,ケヤキ,3,ケヤキ,hostplant-003787 | hostplant-909418 | hostpla
 species-5920,オトギリソウ,3,オトギリソウ,hostplant-003957 | hostplant-913285 | hostplant-913321
 species-6024,ヤチヤナギ,3,ヤチヤナギ,hostplant-004134 | hostplant-909455 | hostplant-913360
 species-6037,シナノキ,3,シナノキ,hostplant-004158 | hostplant-909503 | hostplant-913303
+species-6048,ツバキ,3,ツバキ,hostplant-004174 | hostplant-909522 | host-nov26-source-6048
 species-6050,ツゲ,3,ツゲ,hostplant-004176 | hostplant-906061 | hostplant-909525
 species-6053,クヌギ,3,クヌギ,hostplant-004187 | hostplant-909575 | hostplant-913212
 species-6065,クヌギ,3,クヌギ,hostplant-004218 | record-007864 | hostplant-909582
@@ -29,12 +32,35 @@ species-6117,ホザキシモツケ,3,ホザキシモツケ,hostplant-004307 | ho
 species-6124,ツルグミ,3,ツルグミ,hostplant-004335 | record-007962 | hostplant-909758
 species-6127,ウラジロガシ,3,ウラジロガシ,hostplant-004347 | hostplant-909769 | hostplant-913391
 species-6155,シナノキ,3,シナノキ,hostplant-004432 | hostplant-913332 | hostplant-913420
+species-20235,ウラジロガシ,3,ウラジロガシ,hostplant-005345 | host-ndl-literature-20261125-027 | host-ndl-literature-20261125-028
+species-20249,ヤマザクラ,3,ヤマザクラ,hostplant-005413 | host-society-journals-20261124-023 | host-society-journals-20261124-024
+species-20262,ミヤコグサ,3,ミヤコグサ,hostplant-005534 | host-ndl-literature-20261125-008 | host-ndl-literature-20261125-009
+species-20262,ヤハズソウ,3,ヤハズソウ,hostplant-005539 | host-ndl-literature-20261125-006 | host-ndl-literature-20261125-007
+species-20317,スズムシバナ,3,スズムシバナ,hostplant-006018 | host-ndl-literature-20261125-010 | host-ndl-literature-20261125-011
+species-20379,ジュズダマ,3,ジュズダマ,hostplant-006211 | host-society-journals-20261124-030 | host-society-journals-20261124-031
+species-20379,ススキ,3,ススキ,hostplant-006212 | host-society-journals-20261124-028 | host-society-journals-20261124-029
+species-H369,アズキ,3,アズキ,hostplant-006852 | host-watanabe-1986-seed-beetles-h369-azuki | host-iwasaki-2013-h369-azuki
+species-21565,クロマツ,3,クロマツ,hostplant-902179 | host-literature2-20261201-200 | host-matsumoto2001-ins-1
+species-23271,シャリンバイ,3,シャリンバイ,hostplant-902184 | host-literature2-20261201-191 | host-literature2-20261201-275
+species-21560,エノキ,3,エノキ,hostplant-902237 | host-literature2-20261201-194 | host-matsumoto2001-ins-2
+species-21498,ノイバラ,3,ノイバラ,hostplant-902257 | host-literature2-20261201-238 | host-matsumoto2001-ins-16
+species-21493,クスノキ,3,クスノキ,hostplant-902307 | host-literature2-20261201-237 | host-matsumoto2001-ins-14
+species-21410,サルトリイバラ,3,サルトリイバラ,hostplant-902352 | host-literature2-20261201-230 | host-matsumoto2001-ins-11
 species-20438,シロバナエンレイソウ,3,シロバナエンレイソウ,hostplant-905901 | record-008035 | hostplant-909848
 species-5725,ハンノキ,3,ハンノキ,hostplant-906665 | hostplant-913282 | hostplant-PDFAUDIT-20260710-0141
 species-20644,ヨモギ,3,ヨモギ,hostplant-906685 | hostplant-913376 | hostplant-PDFAUDIT-20260710-0055
 species-4956,アキニレ,3,アキニレ,hostplant-906711 | hostplant-913266 | hostplant-PDFAUDIT-20260710-0096
 species-20438,アマドコロ,3,アマドコロ,hostplant-907312 | record-008036 | hostplant-909846
+species-6047,サザンカ,3,サザンカ,record-007830 | hostplant-909523 | host-nov26-source-6047
+species-23280,ウバメガシ,3,ウバメガシ,host-literature2-20261201-169 | host-literature2-20261201-170 | host-literature2-20261201-172
+species-21455,ハマエンドウ,3,ハマエンドウ,host-regional-lee-et-al-2014-megoura-21455-field | host-regional-sasaki-sato-2017-megoura-21455-field | host-rostria58-a785
+species-21236,イヌホオズキ,2,イヌホオズキ,host-izu2013-a804 | host-rostria56-a900
+species-21254,ヨモギ,2,ヨモギ,host-izu2013-a800 | host-rostria56-a939
+species-23301,ヨモギ,2,ヨモギ,host-izu2013-a760 | host-rostria56-a950
+species-23302,スダジイ,2,スダジイ,host-izu2013-a779 | host-rostria56-a931
 species-4442,クヌギ,2,クヌギ,host-B1B7-20251121002628-0278 | hostplant-001816
+species-4465,キールンカンコノキ,2,キールンカンコノキ,host-B1B7-20251121002628-0347 | hostplant-906034
+species-4483,クサギ,2,クサギ,host-B1B7-20251121002628-0402 | host-flower-moths-audit-301-002
 species-0024,ブナ,2,ブナ,hostplant-000018 | hostplant-912571
 species-0030,シラカンバ,2,シラカンバ,hostplant-000027 | hostplant-912573
 species-0031,シラカンバ,2,シラカンバ,hostplant-000028 | hostplant-912574
@@ -46,26 +72,28 @@ species-0053,ツノハシバミ,2,ツノハシバミ,hostplant-000054 | hostplan
 species-0055,シラカンバ,2,シラカンバ,hostplant-000057 | hostplant-912580
 species-0056,ハンノキ,2,ハンノキ,hostplant-000058 | hostplant-908274
 species-0060,クロツバラ,2,クロツバラ,hostplant-000062 | hostplant-912584
+species-0060,クロウメモドキ,2,クロウメモドキ,hostplant-000063 | host-regional-yagi-2017-kyushu-leafminers-0060-field
+species-0061,コアカソ,2,コアカソ,hostplant-000064 | host-regional-yagi-et-al-2018-osumi-0061-field
 species-0073,ヤマツツジ,2,ヤマツツジ,hostplant-000077 | hostplant-912585
+species-0116,イタヤカエデ,2,イタヤカエデ,hostplant-000119 | host-regional-yagi-2017-kyushu-leafminers-0116-field
 species-0119,シラカンバ,2,シラカンバ,hostplant-000122 | hostplant-912586
+species-0126,シラカンバ,2,シラカンバ,hostplant-000124 | host-literature-20261201-055
+species-0135,ヤマモモ,2,ヤマモモ,hostplant-000126 | host-regional-yagi-et-al-2018-osumi-0135-field
 species-0141,ノブドウ,2,ノブドウ,hostplant-000127 | hostplant-912587
 species-0142,ノブドウ,2,ノブドウ,hostplant-000129 | hostplant-912588
 species-0147,ヤマブドウ,2,ヤマブドウ,hostplant-000138 | hostplant-912589
 species-0149,ヤマブドウ,2,ヤマブドウ,hostplant-000141 | hostplant-912590
+species-0151,ヤマアジサイ,2,ヤマアジサイ,hostplant-000143 | host-regional-yagi-et-al-2018-hikosan-0151-field
 species-0151,ツルアジサイ,2,ツルアジサイ,hostplant-000144 | hostplant-912591
+species-0199,コナラ,2,コナラ,hostplant-000158 | host-literature2-20261201-065
 species-0204,コバノミツバツツジ,2,コバノミツバツツジ,hostplant-000163 | hostplant-912592
 species-0204,ゴヨウツツジ,2,ゴヨウツツジ,hostplant-000164 | hostplant-912593
 species-0213,アベマキ,2,アベマキ,hostplant-000179 | hostplant-912595
 species-0218,バラ,2,バラ,hostplant-000191 | hostplant-912596
 species-0219,ナガバモミジイチゴ,2,ナガバモミジイチゴ,hostplant-000194 | hostplant-912597
 species-0219,バライチゴ,2,バライチゴ,hostplant-000195 | hostplant-912598
+species-0220,ヒサカキ,2,ヒサカキ,hostplant-000198 | host-regional-yagi-et-al-2018-hikosan-0220-field
 species-0335,シマイズセンリョウ,2,シマイズセンリョウ,hostplant-000312 | hostplant-912601
-species-0609,ツブラジイ,2,ツブラジイ,hostplant-000327 | hostplant-912602
-species-0614,エゾノコリンゴ,2,エゾノコリンゴ,hostplant-000334 | hostplant-912603
-species-0614,ヒメリンゴ,2,ヒメリンゴ,hostplant-000335 | hostplant-913205
-species-0614,ハナカイドウ,2,ハナカイドウ,hostplant-000336 | hostplant-913206
-species-0622,ツリバナ,2,ツリバナ,hostplant-000348 | hostplant-912604
-species-0622,ヒロハツリバナ,2,ヒロハツリバナ,hostplant-000349 | hostplant-912605
 species-0625,ツリバナ,2,ツリバナ,hostplant-000353 | hostplant-912606
 species-0630,ミセバヤ,2,ミセバヤ,hostplant-000361 | hostplant-912608
 species-0638,ミヤマイボタ,2,ミヤマイボタ,hostplant-000365 | hostplant-912609
@@ -82,34 +110,19 @@ species-0683,ハイビャクシン,2,ハイビャクシン,hostplant-000397 | ho
 species-0692,サンゴジュ,2,サンゴジュ,hostplant-000404 | hostplant-907889
 species-0695,クロミノウグイスカグラ,2,クロミノウグイスカグラ,hostplant-000407 | hostplant-907890
 species-0701,コメツガ,2,コメツガ,hostplant-000411 | hostplant-912624
-species-0704,ブナ,2,ブナ,hostplant-000414 | hostplant-912625
-species-0705,ヤマノイモ,2,ヤマノイモ,hostplant-000415 | hostplant-907897
-species-0705,タチドコロ,2,タチドコロ,hostplant-000416 | hostplant-907895
-species-0705,オニドコロ,2,オニドコロ,hostplant-000417 | hostplant-907896
 species-0707,ウラジロガシ,2,ウラジロガシ,hostplant-000422 | hostplant-913329
 species-0711,ツクバネウツギ,2,ツクバネウツギ,hostplant-000427 | hostplant-907902
 species-0711,ベニバナノツクバネウツギ,2,ベニバナノツクバネウツギ,hostplant-000428 | hostplant-907903
 species-0711,ウゴツクバネウツギ,2,ウゴツクバネウツギ,hostplant-000429 | hostplant-907904
 species-0711,ミヤマウグイスカズラ,2,ミヤマウグイスカズラ,hostplant-000430 | hostplant-907905
 species-0711,ミヤマキリシマ,2,ミヤマキリシマ,hostplant-000431 | hostplant-907906
-species-0722,ムラサキマユミ,2,ムラサキマユミ,hostplant-000438 | hostplant-907907
-species-0722,サワダツ,2,サワダツ,hostplant-000439 | hostplant-907908
-species-0722,クロヅル,2,クロヅル,hostplant-000440 | hostplant-907909
-species-0722,ウグイスカグラ,2,ウグイスカグラ,hostplant-000441 | hostplant-907910
-species-0723,キャベツ,2,キャベツ,hostplant-000442 | hostplant-912628
-species-0723,ハナキャベツ,2,ハナキャベツ,hostplant-000443 | hostplant-912629
-species-0723,ブロッコリー,2,ブロッコリー,hostplant-000444 | hostplant-912630
-species-0723,ダイコン,2,ダイコン,hostplant-000445 | hostplant-912631
-species-0723,タネツケバナ,2,タネツケバナ,hostplant-000446 | hostplant-913200
-species-0723,アブラナ,2,アブラナ,hostplant-000448 | hostplant-912632
-species-0725,タカナ,2,タカナ,hostplant-000450 | hostplant-907917
-species-0725,ダイコン,2,ダイコン,hostplant-000451 | hostplant-907919
-species-0725,ハナヤサイ,2,ハナヤサイ,hostplant-000452 | hostplant-907918
 species-3434,ホウビカンジュ,2,ホウビカンジュ,hostplant-000602 | hostplant-B1B6-0001
 species-3476,ノイバラ,2,ノイバラ,hostplant-000737 | hostplant-913383
+species-3510,リョウブ,2,リョウブ,hostplant-000801 | host-flower-moths-audit-297-005
 species-3518,サンゴジュ,2,サンゴジュ,hostplant-000813 | hostplant-913385
 species-3528,クチナシ,2,クチナシ,hostplant-000825 | hostplant-913405
 species-3534,ガガイモ,2,ガガイモ,hostplant-000829 | hostplant-913245
+species-3720,カマツカ,2,カマツカ,hostplant-001084 | host-flower-moths-audit-245-002
 species-3741,ジュウモンジシダ,2,ジュウモンジシダ,hostplant-001106 | hostplant-B1B6-0499
 species-3741,リョウメンシダ,2,リョウメンシダ,hostplant-001107 | hostplant-B1B6-0500
 species-3746,ブナ,2,ブナ,hostplant-001115 | hostplant-909327
@@ -121,6 +134,8 @@ species-3752,モミ,2,モミ,hostplant-001134 | hostplant-909347
 species-3752,アカトドマツ,2,アカトドマツ,hostplant-001135 | hostplant-909348
 species-3752,オオシラビソ,2,オオシラビソ,hostplant-001136 | hostplant-909349
 species-3752,カラマツ,2,カラマツ,hostplant-001137 | hostplant-909350
+species-3809,モチノキ,2,モチノキ,hostplant-001169 | hostplant-904026
+species-3846,ヤマツツジ,2,ヤマツツジ,hostplant-001220 | hostplant-904146
 species-3875,ヤマハンノキ,2,ヤマハンノキ,hostplant-001224 | hostplant-909364
 species-3878,モミ,2,モミ,hostplant-001227 | hostplant-909367
 species-3881,ソメイヨシノ,2,ソメイヨシノ,hostplant-001228 | hostplant-909369
@@ -164,14 +179,16 @@ species-4274,イタヤカエデ,2,イタヤカエデ,hostplant-001654 | hostplan
 species-4419,モクタチバナ,2,モクタチバナ,hostplant-001763 | hostplant-913268
 species-4419,シマイズセンリョウ,2,シマイズセンリョウ,hostplant-001765 | hostplant-913269
 species-4426,イズセンリョウ,2,イズセンリョウ,hostplant-001772 | hostplant-913270
-species-4485,ツツジ,2,ツツジ,hostplant-002035 | hostplant-913375
 species-4495,ヌルデ,2,ヌルデ,hostplant-002065 | hostplant-913397
 species-4496,アカシデ,2,アカシデ,hostplant-002068 | hostplant-913389
 species-4513,ギョクシンカ,2,ギョクシンカ,hostplant-002113 | hostplant-913404
 species-4525,コンロンカ,2,コンロンカ,hostplant-002154 | hostplant-913388
 species-4528,シラタマカズラ,2,シラタマカズラ,hostplant-002165 | hostplant-913411
+species-4537,オオマツヨイグサ,2,オオマツヨイグサ,hostplant-002185 | host-flower-moths-audit-312-001
 species-4538,キバナカワラマツバ,2,キバナカワラマツバ,hostplant-002187 | hostplant-906062
 species-4539,クワズイモ,2,クワズイモ,hostplant-002189 | hostplant-913408
+species-4548,オオマツヨイグサ,2,オオマツヨイグサ,hostplant-002220 | host-flower-moths-audit-314-003
+species-4552,オオマツヨイグサ,2,オオマツヨイグサ,hostplant-002240 | host-flower-moths-audit-316-001
 species-4610,ウバメガシ,2,ウバメガシ,hostplant-002348 | hostplant-906049
 species-4624,エノキ,2,エノキ,hostplant-002369 | hostplant-913403
 species-4650,コナラ,2,コナラ,hostplant-002425 | hostplant-PDFAUDIT-20260710-0275
@@ -205,7 +222,6 @@ species-5164,シマツユクサ,2,シマツユクサ,hostplant-002996 | hostplan
 species-5169,キダチハマグルマ,2,キダチハマグルマ,hostplant-002997 | hostplant-913424
 species-5170,ケタデ,2,ケタデ,hostplant-002998 | hostplant-913425
 species-5171,イワガネ,2,イワガネ,hostplant-002999 | hostplant-913338
-species-5359,コウシュウウヤク,2,コウシュウウヤク,hostplant-003075 | hostplant-909852
 species-5376,ムクゲ,2,ムクゲ,hostplant-003103 | hostplant-901376
 species-5376,オクラ,2,オクラ,hostplant-003104 | hostplant-901377
 species-5376,フヨウ,2,フヨウ,hostplant-003105 | hostplant-003106
@@ -219,6 +235,7 @@ species-5424,マルバハギ,2,マルバハギ,hostplant-003192 | hostplant-9133
 species-5424,キハギ,2,キハギ,hostplant-003193 | hostplant-913343
 species-5424,ヤマハギ,2,ヤマハギ,hostplant-003194 | hostplant-913344
 species-5424,フジ,2,フジ,hostplant-003195 | hostplant-913345
+species-5426,イワオウギ,2,イワオウギ,hostplant-003199 | hostplant-913350
 species-5427,クサフジ,2,クサフジ,hostplant-003200 | hostplant-913225
 species-5428,クサフジ,2,クサフジ,hostplant-003201 | hostplant-913226
 species-5429,ヤブマメ,2,ヤブマメ,hostplant-003202 | hostplant-913224
@@ -227,6 +244,8 @@ species-5437,クサフジ,2,クサフジ,hostplant-003207 | hostplant-913366
 species-5442,ネムノキ,2,ネムノキ,hostplant-003210 | hostplant-913346
 species-5467,ナンキンハゼ,2,ナンキンハゼ,hostplant-003221 | hostplant-913412
 species-5467,コミカンソウ,2,コミカンソウ,hostplant-003222 | hostplant-913392
+species-5470,フジ,2,フジ,hostplant-003235 | hostplant-905111
+species-5477,シリブカガシ,2,シリブカガシ,hostplant-003249 | hostplant-913340
 species-5504,シラカシ,2,シラカシ,hostplant-003296 | hostplant-913230
 species-5531,クヌギ,2,クヌギ,hostplant-003319 | hostplant-913386
 species-5547,カジカエデ,2,カジカエデ,hostplant-003334 | hostplant-913402
@@ -236,8 +255,8 @@ species-5557,クワクサ,2,クワクサ,hostplant-003346 | hostplant-913256
 species-5581,オオバコ,2,オオバコ,hostplant-003440 | hostplant-913368
 species-5582,セリ,2,セリ,hostplant-003442 | hostplant-913369
 species-5587,ヤクシソウ,2,ヤクシソウ,hostplant-003465 | hostplant-905989
-species-5587,ヒメカンアオイ,2,ヒメカンアオイ,hostplant-003466 | hostplant-913367
 species-5595,ホザキシモツケ,2,ホザキシモツケ,hostplant-003481 | hostplant-913323
+species-5595,ナガボノシロワレモコウ,2,ナガボノシロワレモコウ,hostplant-003482 | hostplant-913324
 species-5608,コケモモ,2,コケモモ,hostplant-003530 | hostplant-913311
 species-5608,ガンコウラン,2,ガンコウラン,hostplant-003531 | hostplant-913310
 species-5609,ツルコケモモ,2,ツルコケモモ,hostplant-003532 | hostplant-913395
@@ -261,10 +280,8 @@ species-5758,ユウガギク,2,ユウガギク,hostplant-003718 | hostplant-9134
 species-5769,イワシモツケ,2,イワシモツケ,hostplant-003741 | hostplant-913288
 species-5775,アキグミ,2,アキグミ,hostplant-003754 | hostplant-913409
 species-5783,ブナ,2,ブナ,hostplant-003774 | hostplant-913304
-species-5786,ハルニレ,2,ハルニレ,hostplant-003777 | hostplant-909413
-species-5786,ミズナラ,2,ミズナラ,hostplant-003778 | hostplant-909415
-species-5786,ブナ,2,ブナ,hostplant-003779 | hostplant-909414
-species-5788,カラマツ,2,カラマツ,hostplant-003783 | hostplant-909408
+species-5786,ヤナギ類,2,ヤナギ類,hostplant-003780 | hostplant-905437
+species-5786,サクラ類,2,サクラ類,hostplant-003781 | hostplant-905438
 species-5789,ケヤキ,2,ケヤキ,hostplant-003784 | hostplant-909417
 species-5792,ハルニレ,2,ハルニレ,hostplant-003788 | hostplant-909422
 species-5793,チドリノキ,2,チドリノキ,hostplant-003789 | hostplant-909419
@@ -276,6 +293,7 @@ species-5815,ヨモギ,2,ヨモギ,hostplant-003833 | hostplant-913220
 species-5819,ヒマワリ,2,ヒマワリ,hostplant-003840 | hostplant-913260
 species-5819,ウスベニニガナ,2,ウスベニニガナ,hostplant-003841 | hostplant-913261
 species-5819,チチコグサモドキ,2,チチコグサモドキ,hostplant-003842 | hostplant-913262
+species-5819,カッコウアザミ,2,カッコウアザミ,hostplant-003843 | hostplant-913263
 species-5834,カニクサ,2,カニクサ,hostplant-003859 | hostplant-906735
 species-5873,ヤマモモ,2,ヤマモモ,hostplant-003910 | hostplant-913228
 species-5881,イタドリ,2,イタドリ,hostplant-003913 | hostplant-913221
@@ -301,10 +319,8 @@ species-6019,ツバキ,2,ツバキ,hostplant-004104 | hostplant-909430
 species-6019,アラカシ,2,アラカシ,hostplant-004105 | hostplant-909425
 species-6023,クヌギ,2,クヌギ,hostplant-004132 | hostplant-909485
 species-6023,カシワ,2,カシワ,hostplant-004133 | hostplant-909484
+species-6025,ハンノキ,2,ハンノキ,hostplant-004135 | host-nov26-source-6025-hannoki-reared
 species-6026,シナノキ,2,シナノキ,hostplant-004136 | hostplant-909467
-species-6028,クヌギ,2,クヌギ,hostplant-004142 | hostplant-909493
-species-6028,エノキ,2,エノキ,hostplant-004143 | hostplant-909490
-species-6028,カキノキ,2,カキノキ,hostplant-004144 | hostplant-909492
 species-6033,シラカンバ,2,シラカンバ,hostplant-004150 | hostplant-909507
 species-6033,コナラ,2,コナラ,hostplant-004151 | hostplant-909506
 species-6033,ズミ,2,ズミ,hostplant-004152 | hostplant-909508
@@ -321,8 +337,8 @@ species-6043,ウバメガシ,2,ウバメガシ,hostplant-004168 | hostplant-9095
 species-6045,トドマツ,2,トドマツ,hostplant-004169 | hostplant-909514
 species-6045,モミ,2,モミ,hostplant-004170 | hostplant-909516
 species-6045,ヒマラヤスギ,2,ヒマラヤスギ,hostplant-004171 | hostplant-909515
+species-6046,ツバキ,2,ツバキ,hostplant-004172 | host-nov26-source-6046-tsubaki-oshima
 species-6047,ブナ,2,ブナ,hostplant-004173 | hostplant-909524
-species-6048,ツバキ,2,ツバキ,hostplant-004174 | hostplant-909522
 species-6051,カシワ,2,カシワ,hostplant-004177 | hostplant-909526
 species-6051,クヌギ,2,クヌギ,hostplant-004178 | hostplant-909527
 species-6051,サクラ,2,サクラ,hostplant-004179 | hostplant-909528
@@ -345,6 +361,7 @@ species-6063,ハルニレ,2,ハルニレ,hostplant-004215 | hostplant-909598
 species-6064,シナノキ,2,シナノキ,hostplant-004217 | hostplant-909594
 species-6065,アラカシ,2,アラカシ,hostplant-004219 | hostplant-909580
 species-6066,ツバキ,2,ツバキ,hostplant-004221 | hostplant-909626
+species-6066,サクラ類,2,サクラ類,hostplant-004222 | hostplant-909625
 species-6069,ウラジロガシ,2,ウラジロガシ,hostplant-004230 | hostplant-909627
 species-6069,リンゴ,2,リンゴ,hostplant-004232 | hostplant-909632
 species-6072,アラカシ,2,アラカシ,hostplant-004233 | hostplant-909600
@@ -414,14 +431,40 @@ species-6146,オオイタドリ,2,オオイタドリ,hostplant-004407 | hostplan
 species-6146,ウラジロタデ,2,ウラジロタデ,hostplant-004408 | hostplant-913293
 species-6146,ヤマブキショウマ,2,ヤマブキショウマ,hostplant-004409 | hostplant-913294
 species-6146,アズマイチゲ,2,アズマイチゲ,hostplant-004410 | hostplant-913295
+species-6147,コナラ,2,コナラ,hostplant-004411 | host-citation-1987-140-004411
+species-6147,サクラ,2,サクラ,hostplant-004412 | host-citation-1987-140-004412
+species-6147,ウメ,2,ウメ,hostplant-004413 | host-citation-1987-140-004413
+species-6147,ヤナギ,2,ヤナギ,hostplant-004414 | host-citation-1987-140-004414
 species-6148,オオイタドリ,2,オオイタドリ,hostplant-004415 | hostplant-913296
 species-6148,ムラサキツメクサ,2,ムラサキツメクサ,hostplant-004416 | hostplant-913297
 species-6148,ホザキシモツケ,2,ホザキシモツケ,hostplant-004417 | hostplant-913298
+species-6148,ナガボノシロワレモコウ,2,ナガボノシロワレモコウ,hostplant-004418 | hostplant-913299
 species-6148,キンミズヒキ,2,キンミズヒキ,hostplant-004419 | hostplant-913300
+species-20170,ムラサキケマン,2,ムラサキケマン,hostplant-004755 | host-ndl-literature-20261125-015
+species-20170,ヤマエンゴサク,2,ヤマエンゴサク,hostplant-004757 | host-ndl-literature-20261125-016
+species-20183,カラスザンショウ,2,カラスザンショウ,hostplant-004923 | host-society-journals-20261124-025
+species-20190,コクサギ,2,コクサギ,hostplant-005008 | host-shirouzu-audit-20261125-010
 species-20215,クロマメノキ,2,クロマメノキ,hostplant-005215 | hostplant-913438
+species-20248,アベマキ,2,アベマキ,hostplant-005407 | host-shirouzu-audit-20261125-103
+species-20248,アラカシ,2,アラカシ,hostplant-005408 | host-shirouzu-audit-20261125-104
+species-20283,モクタチバナ,2,モクタチバナ,hostplant-005739 | host-ndl-literature-20261125-013
+species-20283,シマイズセンリョウ,2,シマイズセンリョウ,hostplant-005743 | host-ndl-literature-20261125-014
+species-20317,イワダレソウ,2,イワダレソウ,hostplant-006013 | host-ndl-literature-20261125-012
+species-20379,アシ,2,アシ,hostplant-006214 | host-society-journals-20261124-033
 species-20393,トウワタ,2,トウワタ,hostplant-006254 | hostplant-913483
+species-H036,ボタンヅル,2,ボタンヅル,hostplant-006419 | hostplant-900256
+species-H354,クズ,2,クズ,hostplant-006824 | host-literature2-20261201-164
+species-H359,インゲンマメ,2,インゲンマメ,hostplant-006841 | host-watanabe-1986-seed-beetles-h359-ingenmame
+species-H360,イタチハギ,2,イタチハギ,hostplant-006842 | host-tuda-et-al-2001-amorpha-h360-itachihagi
+species-H363,ヤマハギ,2,ヤマハギ,hostplant-006845 | host-watanabe-1986-seed-beetles-h363-yamahagi
+species-H369,ヤブツルアズキ,2,ヤブツルアズキ,hostplant-006853 | host-shinoda-1991-h369-yabutsuruazuki
+species-H369,ノアズキ,2,ノアズキ,hostplant-006854 | host-shinoda-1991-h369-noazuki
+species-H372,サイカチ,2,サイカチ,hostplant-006857 | host-watanabe-1986-seed-beetles-h372-saikachi
+species-H377,エンドウ,2,エンドウ,hostplant-006864 | host-watanabe-1986-seed-beetles-h377-endo
+species-H378,ソラマメ,2,ソラマメ,hostplant-006865 | host-watanabe-1986-seed-beetles-h378-soramame
 species-H445,サクラ,2,サクラ,hostplant-006898 | hostplant-900140
 species-H455,ケイトウ,2,ケイトウ,hostplant-006918 | hostplant-900155
+species-H461,ボタンヅル,2,ボタンヅル,hostplant-006926 | hostplant-900171
 species-H467,ココヤシ,2,ココヤシ,hostplant-006933 | hostplant-900107
 species-H472,サクラ,2,サクラ,hostplant-006940 | hostplant-900108
 species-H519,シロバナカモメヅル,2,シロバナカモメヅル,hostplant-007022 | hostplant-900876
@@ -431,17 +474,25 @@ species-H492,コナラ,2,コナラ,hostplant-007209 | hostplant-900889
 species-H498,クヌギ,2,クヌギ,hostplant-007210 | hostplant-900900
 species-H628,マユミ,2,マユミ,hostplant-007242 | hostplant-hhb-audit-20260712-0001
 species-H628,ニシキギ,2,ニシキギ,hostplant-007243 | hostplant-hhb-audit-20260712-0002
+species-H628,クロヅル,2,クロヅル,hostplant-007248 | hostplant-hhb-audit-20260712-0003
+species-H630,マサキ,2,マサキ,hostplant-007251 | host-hasegawa-kino-1997-zeugophora-h630-masaki
+species-H303,ウリ類,2,ウリ類,hostplant-007334 | hostplant-hhb-audit-20260712-0125
+species-H304,ウリ類,2,ウリ類,hostplant-007336 | hostplant-hhb-audit-20260712-0126
+species-H305,ウリ類,2,ウリ類,hostplant-007338 | hostplant-hhb-audit-20260712-0127
 species-3926,カツラ,2,カツラ,hostplant-091040 | hostplant-913330
 species-3926,ミヤマザクラ,2,ミヤマザクラ,hostplant-091046 | hostplant-913216
 species-H704,ヤマノイモ,2,ヤマノイモ,hostplant-900003 | hostplant-hhb-audit-20260712-0008
 species-H706,ヤマノイモ,2,ヤマノイモ,hostplant-900004 | hostplant-hhb-audit-20260712-0009
+species-2066,チマキザサ,2,チマキザサ,hostplant-900066 | host-ndl-literature-20261125-037
 species-H470,メダケ,2,メダケ,hostplant-900113 | hostplant-hhb-audit-20260712-0105
 species-H637,フキ,2,フキ,hostplant-900115 | hostplant-hhb-audit-20260712-0107
 species-H637,ヨメナ,2,ヨメナ,hostplant-900116 | hostplant-hhb-audit-20260712-0108
+species-H040,アザミ類,2,アザミ類,hostplant-900261 | hostplant-hhb-audit-20260712-0104
 species-H074,ジャガイモ,2,ジャガイモ,hostplant-900310 | hostplant-hhb-audit-20260712-0112
 species-H074,ナス,2,ナス,hostplant-900311 | hostplant-hhb-audit-20260712-0113
 species-H086,ネズミモチ,2,ネズミモチ,hostplant-900318 | hostplant-hhb-audit-20260712-0098
 species-H086,コバノトネリコ,2,コバノトネリコ,hostplant-900319 | hostplant-hhb-audit-20260712-0099
+species-H113,ギボウシ類,2,ギボウシ類,hostplant-900336 | hostplant-hhb-audit-20260712-0094
 species-H113,キチジョウソウ,2,キチジョウソウ,hostplant-900337 | hostplant-hhb-audit-20260712-0095
 species-H136,オオバコ,2,オオバコ,hostplant-900386 | hostplant-hhb-audit-20260712-0096
 species-H136,エゾオオバコ,2,エゾオオバコ,hostplant-900387 | hostplant-hhb-audit-20260712-0097
@@ -468,7 +519,6 @@ species-H536,ヨモギ,2,ヨモギ,hostplant-900849 | hostplant-hhb-audit-202607
 species-H540,コナラ,2,コナラ,hostplant-900864 | hostplant-hhb-audit-20260712-0018
 species-H540,クリ,2,クリ,hostplant-900865 | hostplant-hhb-audit-20260712-0019
 species-H530,サツマイモ,2,サツマイモ,hostplant-900883 | hostplant-hhb-audit-20260712-0022
-species-H530,ヒルガオ,2,ヒルガオ,hostplant-900884 | hostplant-hhb-audit-20260712-0023
 species-H492,ツバキ,2,ツバキ,hostplant-900890 | hostplant-hhb-audit-20260712-0031
 species-H492,ヒサカキ,2,ヒサカキ,hostplant-900891 | hostplant-hhb-audit-20260712-0032
 species-H492,ヤマグワ,2,ヤマグワ,hostplant-900892 | hostplant-hhb-audit-20260712-0033
@@ -489,9 +539,6 @@ species-5383,オオバボダイジュ,2,オオバボダイジュ,hostplant-90138
 species-5383,ヘラノキ,2,ヘラノキ,hostplant-901386 | hostplant-913250
 species-0989,ヤブミョウガ,2,ヤブミョウガ,hostplant-901770 | hostplant-912798
 species-0998,ヤブニッケイ,2,ヤブニッケイ,hostplant-901773 | hostplant-912800
-species-1001,オオムラサキシキブ,2,オオムラサキシキブ,hostplant-901782 | hostplant-912804
-species-1012,ブドウ,2,ブドウ,hostplant-901787 | hostplant-912806
-species-1012,ヨモギ,2,ヨモギ,hostplant-901789 | hostplant-912807
 species-0906,リョウブ,2,リョウブ,hostplant-901806 | hostplant-912757
 species-0906,ソメイヨシノ,2,ソメイヨシノ,hostplant-901808 | hostplant-912758
 species-0910,ヤマザクラ,2,ヤマザクラ,hostplant-901816 | hostplant-907759
@@ -549,19 +596,49 @@ species-1542,ダケカンバ,2,ダケカンバ,hostplant-902147 | hostplant-9131
 species-1530,カエデ属,2,カエデ属,hostplant-902154 | hostplant-913121
 species-1532,アワブキ,2,アワブキ,hostplant-902162 | hostplant-913122
 species-1536,サクラ属,2,サクラ属,hostplant-902166 | hostplant-913123
+species-23092,モミ,2,モミ,hostplant-902172 | host-literature2-20261201-197
+species-21565,アカマツ,2,アカマツ,hostplant-902178 | host-literature2-20261201-199
+species-21541,ビワ,2,ビワ,hostplant-902185 | host-literature2-20261201-276
+species-21098,イヌシデ,2,イヌシデ,hostplant-902195 | host-literature2-20261201-248
+species-21100,イヌマキ,2,イヌマキ,hostplant-902233 | host-literature2-20261201-249
+species-21551,クヌギ,2,クヌギ,hostplant-902236 | host-literature2-20261201-193
+species-23100,オニノゲシ,2,オニノゲシ,hostplant-902278 | host-literature2-20261201-242
+species-23100,ノゲシ,2,ノゲシ,hostplant-902281 | host-literature2-20261201-243
+species-23106,コウゾリナ,2,コウゾリナ,hostplant-902294 | host-literature2-20261201-245
+species-21411,ゴンズイ,2,ゴンズイ,hostplant-902298 | host-literature2-20261201-231
+species-21411,ミツバウツギ,2,ミツバウツギ,hostplant-902299 | host-literature2-20261201-232
+species-21326,アオキ,2,アオキ,hostplant-902324 | host-literature2-20261201-224
+species-21410,ツリフネソウ,2,ツリフネソウ,hostplant-902353 | host-matsumoto2001-ins-10
+species-21401,ツリフネソウ,2,ツリフネソウ,hostplant-902361 | host-matsumoto2001-ins-9
+species-21492,ワラビ,2,ワラビ,hostplant-902442 | host-ndl-literature-20261125-005
+species-21492,ガマズミ,2,ガマズミ,hostplant-902443 | host-ndl-literature-20261125-004
+species-21363,カクレミノ,2,カクレミノ,hostplant-902456 | host-literature2-20261201-227
+species-23132,スイカズラ,2,スイカズラ,hostplant-902474 | host-literature2-20261201-239
+species-21490,ヤブジラミ,2,ヤブジラミ,hostplant-902520 | host-literature2-20261201-235
+species-21295,ヨシ,2,ヨシ,hostplant-902589 | host-literature2-20261201-220
+species-21263,トベラ,2,トベラ,hostplant-902616 | host-literature2-20261201-214
+species-21263,ヌルデ,2,ヌルデ,hostplant-902617 | host-literature2-20261201-211
+species-21263,タラノキ,2,タラノキ,hostplant-902618 | host-literature2-20261201-213
+species-21200,クヌギ,2,クヌギ,hostplant-902647 | host-literature2-20261201-266
+species-23140,ヤブタバコ,2,ヤブタバコ,hostplant-902660 | host-literature2-20261201-256
+species-20982,エゴノキ,2,エゴノキ,hostplant-902669 | host-literature2-20261201-258
+species-21011,タブノキ,2,タブノキ,hostplant-902679 | host-literature2-20261201-263
+species-21007,コナラ,2,コナラ,hostplant-902684 | host-literature2-20261201-260
+species-21007,ミズナラ,2,ミズナラ,hostplant-902685 | host-literature2-20261201-259
 species-3979,フジ,2,フジ,hostplant-903473 | hostplant-SMGHOSTAUDIT-20260712-Z1-0010
-species-21591,モチノキ,2,モチノキ,hostplant-904026 | hostplant-PDFAUDIT-20260710-0031
+species-3781,ヒサカキ,2,ヒサカキ,hostplant-903919 | host-literature2-20261201-091
 species-6111,ソメイヨシノ,2,ソメイヨシノ,hostplant-904471 | hostplant-909683
 species-6069,サクラ類,2,サクラ類,hostplant-905425 | hostplant-909630
 species-6137,サクラ類,2,サクラ類,hostplant-905427 | hostplant-909795
 species-6017,サクラ類,2,サクラ類,hostplant-905430 | hostplant-909449
 species-6033,サクラ類,2,サクラ類,hostplant-905436 | hostplant-909510-split
-species-5786,ヤナギ類,2,ヤナギ類,hostplant-905437 | hostplant-909416
-species-5786,サクラ類,2,サクラ類,hostplant-905438 | hostplant-909412
+species-3207,ネザサ類,2,ネザサ類,hostplant-905866 | host-literature-20261124-006
+species-23073,ハリエンジュ,2,ハリエンジュ,hostplant-905867 | host-literature-20261201-046
 species-3505,ミズキ,2,ミズキ,hostplant-905884 | hostplant-PDFAUDIT-20260710-0004
 species-1968,クマシデ,2,クマシデ,hostplant-905907 | hostplant-H3-0160
 species-3896,ウラジロエノキ,2,ウラジロエノキ,hostplant-905934 | hostplant-913273
 species-0852,コナラ,2,コナラ,hostplant-905979 | hostplant-912696
+species-3790,フジマメ,2,フジマメ,hostplant-905982 | host-guide-audit-20261204-z1-bizia-lablab
 species-1568,アカギ,2,アカギ,hostplant-905986 | hostplant-913164
 species-5591,エゾイラクサ,2,エゾイラクサ,hostplant-905997 | hostplant-PDFAUDIT-20260710-0106
 species-4199,ヨモギ,2,ヨモギ,hostplant-905999 | hostplant-PDFAUDIT-20260710-0016
@@ -569,12 +646,13 @@ species-0934,ヤブツバキ,2,ヤブツバキ,hostplant-906001 | hostplant-9127
 species-0829,シシウド,2,シシウド,hostplant-906005 | hostplant-912684
 species-5026,オオキゴケ,2,オオキゴケ,hostplant-906024 | hostplant-913349
 species-0839,キオン,2,キオン,hostplant-906041 | hostplant-912688
-species-0833,タムラソウ,2,タムラソウ,hostplant-906043 | hostplant-912686
 species-4967,ヤマハギ,2,ヤマハギ,hostplant-906670 | hostplant-PDFAUDIT-20260710-0103
 species-0039,アキタブキ,2,アキタブキ,hostplant-906682 | hostplant-912576
 species-1997,枯葉,2,枯葉,hostplant-906697 | hostplant-H3-0207
 species-1930,ヒナウチワカエデ,2,ヒナウチワカエデ,hostplant-906698 | hostplant-H3-0070
+species-4527,ナガミボチョウジ,2,ナガミボチョウジ,hostplant-906716 | host-literature-20261124-018
 species-1541,タチスズメノヒエ,2,タチスズメノヒエ,hostplant-906727 | hostplant-913126
+species-0080,カマツカ,2,カマツカ,hostplant-907295 | host-regional-yagi-2017-kyushu-leafminers-0080-field
 species-0852,ミズナラ,2,ミズナラ,hostplant-907323 | hostplant-908039
 species-5591,エゾゴマナ,2,エゾゴマナ,hostplant-907329 | hostplant-PDFAUDIT-20260710-0107
 species-5591,チシマアザミ,2,チシマアザミ,hostplant-907330 | hostplant-PDFAUDIT-20260710-0108
@@ -582,22 +660,29 @@ species-1569,ミミズバイ,2,ミミズバイ,hostplant-907476 | hostplant-9131
 species-1569,ヒサカキ,2,ヒサカキ,hostplant-907478 | hostplant-PDFAUDIT-20260710-0222
 species-3770,ヤマモモ,2,ヤマモモ,hostplant-907486 | hostplant-B1B6-0597
 species-0039,クサソテツ,2,クサソテツ,hostplant-907487 | hostplant-912577
+species-0078,ウラジロノキ,2,ウラジロノキ,hostplant-907620 | host-regional-yagi-2017-kyushu-leafminers-0078-field
+species-1393,ヤマモモ,2,ヤマモモ,hostplant-907723 | host-regional-yagi-et-al-2018-osumi-1393-field
 species-0774,マルバアサガオ,2,マルバアサガオ,hostplant-907963 | hostplant-912648
+species-0788,サルトリイバラ,2,サルトリイバラ,hostplant-907989 | host-regional-yagi-et-al-2018-osumi-0788-field
 species-0814,オヤマボクチ,2,オヤマボクチ,hostplant-908017 | hostplant-912680
 species-2166,トドマツ,2,トドマツ,hostplant-908315 | hostplant-912614
 species-2315,オクラ,2,オクラ,hostplant-908340 | hostplant-913421
 species-2224,キバナシャクナゲ,2,キバナシャクナゲ,hostplant-908375 | hostplant-913244
 species-2244,ホウロクイチゴ,2,ホウロクイチゴ,hostplant-908399 | hostplant-913427
+species-2310,リュウキュウハリギリ,2,リュウキュウハリギリ,hostplant-908462 | host-literature-recheck-20261125-008
+species-3592,イスノキ,2,イスノキ,hostplant-B1B6-0236 | hostplant-PDFAUDIT-20260710-0023
+species-3674,キブシ,2,キブシ,hostplant-B1B6-0344 | host-flower-moths-audit-234-002
+species-3708,マユミ,2,マユミ,hostplant-B1B6-0435 | host-flower-moths-audit-248-007
+species-3708,フジ,2,フジ,hostplant-B1B6-0436 | host-flower-moths-audit-248-008
+species-3809,クロガネモチ,2,クロガネモチ,hostplant-B1B6-0696 | hostplant-PDFAUDIT-20260710-0032
 species-3874,ブナ,2,ブナ,hostplant-B1B6-0815 | record-7574
 species-3874,フジ,2,フジ,hostplant-B1B6-0816 | record-7595
 species-6018,イジュ,2,イジュ,record-007745 | hostplant-909433
 species-6021,ホロムイイチゴ,2,ホロムイイチゴ,record-007775 | hostplant-913359
 species-6021,ホザキシモツケ,2,ホザキシモツケ,record-007776 | hostplant-913308
-species-6028,トチノキ,2,トチノキ,record-007795 | hostplant-909495
 species-6033,広葉樹,2,広葉樹,record-007808 | hostplant-909511
 species-6033,ハルニレ,2,ハルニレ,record-007811 | hostplant-909509
 species-6033,ポプラ,2,ポプラ,record-007812 | hostplant-909510
-species-6047,サザンカ,2,サザンカ,record-007830 | hostplant-909523
 species-6057,ツルグミ,2,ツルグミ,record-007838 | hostplant-909533
 species-6052,アラカシ,2,アラカシ,record-007853 | hostplant-909570
 species-6060,ソメイヨシノ,2,ソメイヨシノ,record-007867 | hostplant-909592
@@ -660,9 +745,34 @@ species-0841,シャク,2,シャク,hostplant-912690 | hostplant-913355
 species-1541,ハイキビ,2,ハイキビ,hostplant-913125 | hostplant-913413
 species-5591,シソ科,2,シソ科,hostplant-913322 | hostplant-PDFAUDIT-20260710-0109
 species-20642,ムラサキモメンズル,2,ムラサキモメンズル,hostplant-913341 | hostplant-PDFAUDIT-20260710-0052
+species-1907,ヤマモモ,2,ヤマモモ,hostplant-H3-0028 | host-regional-yagi-et-al-2018-osumi-1907-field
+species-2009,アズキナシ,2,アズキナシ,hostplant-H3-0221 | host-ndl-literature-20261125-032
+species-2030,シナノキ,2,シナノキ,hostplant-H3-0274 | host-ndl-literature-20261125-031
+species-2004,エゾノシロバナシモツケ,2,エゾノシロバナシモツケ,hostplant-H3-0286 | host-ndl-literature-20261125-030
+species-2050,ハンゴンソウ,2,ハンゴンソウ,hostplant-H3-0323 | host-ndl-literature-20261125-033
+species-2050,ヨブスマソウ,2,ヨブスマソウ,hostplant-H3-0324 | host-ndl-literature-20261125-034
+species-2050,ゴボウ,2,ゴボウ,hostplant-H3-0325 | host-ndl-literature-20261125-035
+species-2053,ナガボノシロワレモコウ,2,ナガボノシロワレモコウ,hostplant-H3-0334 | host-ndl-literature-20261125-036
+species-22712,ヒメリンゴ,2,ヒメリンゴ,hostplant-kamikiri-audit-20260625-0105 | host-ndl-literature-20261125-019
+species-20654,ヌマガヤ,2,ヌマガヤ,hostplant-PDFAUDIT-20260710-0059 | host-jhj188-20654-numagaya
 species-SC306,モリシマアカシア,2,モリシマアカシア,hostplant-SC-N64-COMP-01 | hostplant-SC-N81-COMP-11
 species-SC306,ヌマミズキ,2,ヌマミズキ,hostplant-SC-N64-COMP-02 | hostplant-SC-N81-COMP-17
+species-0351,ヨモギ,2,ヨモギ,hostplant-ZUKAN4-P086155-0011 | host-regional-yagi-et-al-2018-osumi-0351-field
+species-0375,ゴンズイ,2,ゴンズイ,hostplant-ZUKAN4-P086155-0049 | host-regional-yagi-2017-kyushu-leafminers-0375-field
+species-0465,アカガシ,2,アカガシ,hostplant-ZUKAN4-P086155-0209 | host-literature2-20261201-053
+species-0465,アラカシ,2,アラカシ,hostplant-ZUKAN4-P086155-0210 | host-literature2-20261201-054
+species-0590,ネズミモチ,2,ネズミモチ,hostplant-ZUKAN4-P086155-0405 | host-literature2-20261201-041
 species-22988,オヒョウ,2,オヒョウ,host-KDB-0153 | host-kamikiri-comprehensive-59f39131cf2e47
 species-22988,トチノキ,2,トチノキ,host-kamikiri-derived-base-192-220-0255 | host-kamikiri-comprehensive-90810160d5b0d3
 species-22989,オヒョウ,2,オヒョウ,host-kamikiri-comprehensive-c6b5899098973a | host-kamikiri-comprehensive-9690e0bb55c5af
 species-22989,トチノキ,2,トチノキ,host-kamikiri-comprehensive-774fe2641261cb | host-kamikiri-comprehensive-86e07cd6544fdb
+species-20307,ゼニバアオイ,2,ゼニバアオイ,host-society-journals-20261124-019 | host-society-journals-20261124-020
+species-20183,ヤナギ属,2,ヤナギ属,host-society-journals-20261124-026 | host-society-journals-20261124-027
+species-20357,ヤナギ属,2,ヤナギ属,host-society-journals-20261124-034 | host-society-journals-20261124-035
+species-20307,オオオナモミ,2,オオオナモミ,host-literature-recheck-20261125-005 | host-literature-recheck-20261125-006
+species-10095,クスノハカエデ,2,クスノハカエデ,host-literature2-20261201-139 | host-literature2-20261201-140
+species-23279,クヌギ,2,クヌギ,host-literature2-20261201-173 | host-literature2-20261201-271
+species-23274,ブタナ,2,ブタナ,host-literature2-20261201-179 | host-literature2-20261201-210
+species-23277,マダケ,2,マダケ,host-literature2-20261201-180 | host-literature2-20261201-250
+species-21297,アズマネザサ,2,アズマネザサ,host-literature2-20261201-221 | host-matsumoto2001-ins-3
+species-H032,トウネズミモチ,2,トウネズミモチ,host-inoue-shinkaji-1989-hosts-h032-tonezumimochi | host-inoue-shinkaji-1989-hosts-h032-tonezumimochi-field

@@ -6,7 +6,7 @@ export const bibliography = [
   {
     key: 'nihonsan-garui-hyojun-1',
     title: '日本産蛾類標準図鑑 1',
-    authors: ['岸田泰則'],
+    editors: ['岸田泰則'],
     year: '2011',
     publisher: '学研教育出版',
     pages: '352p',
@@ -71,7 +71,7 @@ export const bibliography = [
   {
     key: 'nihonsan-garui-hyojun-2',
     title: '日本産蛾類標準図鑑 2',
-    authors: ['岸田泰則'],
+    editors: ['岸田泰則'],
     year: '2011',
     publisher: '学研教育出版',
     pages: '416p',
@@ -84,7 +84,7 @@ export const bibliography = [
   {
     key: 'nihonsan-garui-hyojun-3',
     title: '日本産蛾類標準図鑑 3',
-    authors: ['広渡 俊哉', '那須 義次', '坂巻 祥孝'],
+    editors: ['広渡 俊哉', '那須 義次', '坂巻 祥孝', '岸田 泰則'],
     year: '2013',
     publisher: '学研教育出版',
     pages: '359p',
@@ -131,6 +131,8 @@ export const bibliography = [
     editors: ['大橋広好', '門田裕一', '邑田仁', '米倉浩司', '木原浩'],
     year: '2021',
     publisher: '平凡社',
+    pages: '717p、図版668p',
+    size: '18cm',
     isbn13: '978-4-582-53538-9',
     url: 'https://ndlsearch.ndl.go.jp/books/R100000002-I031508900',
   },
@@ -141,6 +143,8 @@ export const bibliography = [
     editors: ['大橋広好', '門田裕一', '邑田仁', '米倉浩司', '木原浩'],
     year: '2021',
     publisher: '平凡社',
+    pages: '741p、図版664p',
+    size: '18cm',
     isbn13: '978-4-582-53539-6',
     url: 'https://ndlsearch.ndl.go.jp/books/R100000002-I031508901',
   },
@@ -150,6 +154,8 @@ export const bibliography = [
     authors: ['中島 秀雄', '小林 秀紀'],
     year: '2017',
     publisher: 'むし社',
+    pages: '152p',
+    size: '31cm',
     isbn13: '978-4-943955-51-1',
     url: 'https://www.mushi-sha.co.jp/shopdetail/000000000509/ct6/page1/recommend/'
   },
@@ -168,32 +174,38 @@ export const bibliography = [
   {
     key: 'nihon-no-hamakiga-1',
     title: '日本のハマキガ 1',
+    subtitle: 'モグリヒメハマキガ族（鱗翅目，ハマキガ科，ヒメハマキガ亜科）',
+    note: 'Tinea 26 (Supplement 1)',
     authors: ['那須 義次'],
     year: '2021',
     publisher: '日本蛾類学会',
     place: 'つくば',
     pages: '171p',
-    url: 'https://www.moth.jp/pubs/special'
+    url: 'https://publ.moth.jp/special/vol26sup1.pdf'
   },
   {
     key: 'nihon-no-hamakiga-2',
     title: '日本のハマキガ 2',
+    subtitle: 'ハラブトヒメハマキガ族，クラークヒメハマキガ族，トガリバヒメハマキガ族およびカギバヒメハマキガ族（鱗翅目，ハマキガ科，ヒメハマキガ亜科）',
+    note: 'Tinea 26 (Supplement 2)',
     authors: ['那須 義次'],
     year: '2022',
     publisher: '日本蛾類学会',
     place: 'つくば',
     pages: '88p',
-    url: 'https://www.moth.jp/pubs/special'
+    url: 'https://publ.moth.jp/special/vol26sup2.pdf'
   },
   {
     key: 'nihon-no-hamakiga-3',
     title: '日本のハマキガ 3',
+    subtitle: 'ヒメハマキガ族およびカギバヒメハマキガ族とモグリヒメハマキガ族の補遺（鱗翅目，ハマキガ科，ヒメハマキガ亜科）',
+    note: 'Tinea 27 (Supplement 1)',
     authors: ['那須 義次'],
     year: '2024',
     publisher: '日本蛾類学会',
     place: 'つくば',
     pages: '155p',
-    url: 'https://www.moth.jp/pubs/special'
+    url: 'https://publ.moth.jp/special/vol27sup1.pdf'
   },
   {
     key: 'nihonsan-tamamushi-daizukan',
@@ -497,7 +509,8 @@ export const bibliography = [
   {
     key: 'nihonsan-kamikiri',
     title: '日本産カミキリムシ',
-    authors: ['大林 延夫', '新里 達也'],
+    editors: ['大林 延夫', '新里 達也'],
+    editorRole: '編著',
     year: '2007',
     publisher: '東海大学出版会',
     pages: '818p',
@@ -524,6 +537,7 @@ export const bibliography = [
     year: '1983',
     publisher: '全国農村教育協会',
     pages: '545p',
+    size: '22cm',
     isbn10: '4881370170',
     isbn13: '978-4-88137-017-9',
     url: buildAmazonBookUrl('4881370170')
@@ -2267,13 +2281,17 @@ for (const entry of bibliography) {
 export const getBibliographyEntry = (reference) =>
   bibliographyByReference.get(normalizeCitationMatchKey(reference)) || null;
 
-const formatCitationNames = (names) => Array.isArray(names) ? names.join('・') : '';
-
-export const formatCitationContributors = (entry) => {
-  const authors = formatCitationNames(entry.authors);
-  if (authors) return authors;
-  const editors = formatCitationNames(entry.editors);
-  return editors ? `${editors}（編）` : '';
+export const formatCitationContributors = (entry, { english = false } = {}) => {
+  const separator = english ? ', ' : '・';
+  if (entry.authors?.length) return entry.authors.join(separator);
+  if (!entry.editors?.length) return '';
+  const editors = entry.editors.join(separator);
+  if (!english) return editors + '（' + (entry.editorRole || '編') + '）';
+  const plural = entry.editors.length > 1;
+  const role = entry.editorRole === '編著'
+    ? (plural ? 'authors and editors' : 'author and editor')
+    : (plural ? 'eds.' : 'ed.');
+  return editors + ' (' + role + ')';
 };
 
 export const formatCitationAuthorYear = (entry) => [

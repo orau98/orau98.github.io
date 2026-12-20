@@ -37,9 +37,9 @@ export const sourceLinks = {
   "Blackman & Eastop, Aphids on the World's Plants": "https://aphidsonworldsplants.info/d_aphids_s/",
   "Aphid Species File": "https://aphid.archive.speciesfile.org/Common/basic/Taxa.aspx?TaxonNameID=1166104",
   "日本のキリガ": "https://www.mushi-sha.co.jp/shopdetail/000000000506/",
-  "日本のハマキガ1": "https://www.moth.jp/pubs/special",
-  "日本のハマキガ2": "https://www.moth.jp/pubs/special",
-  "日本のハマキガ3": "https://www.moth.jp/pubs/special",
+  "日本のハマキガ1": getBibliographyEntry("nihon-no-hamakiga-1").url,
+  "日本のハマキガ2": getBibliographyEntry("nihon-no-hamakiga-2").url,
+  "日本のハマキガ3": getBibliographyEntry("nihon-no-hamakiga-3").url,
   "Arita et al. (2016)": "https://www.moth.jp/pubs/tinea",
   "Nasu (2021)": "https://www.moth.jp/pubs/tinea",
   "Yata et al. (2023)": "https://www.moth.jp/pubs/tinea",
@@ -55,39 +55,29 @@ export const sourceLinks = {
 
 const referenceAliases = {
   "日本のキリガ": "日本の冬夜蛾",
+  "さやばね ニューシリーズ": "さやばね",
+  "さやばねニューシリーズ": "さやばね",
+  "蛾類同志会通信": "蛾類通信",
 };
+
+// 長い書名や論文名を、含まれる短い誌名より先に調べる。
+const knownReferenceKeys = Object.keys(sourceLinks).sort((a, b) => b.length - a.length);
 
 const findKnownReferenceKey = (source = "") => {
   if (!source) return "";
-  for (const key of Object.keys(sourceLinks)) {
+  for (const key of knownReferenceKeys) {
     if (source.includes(key)) return key;
   }
   return "";
 };
 
-const canonicalizeReferenceKey = (key = "") => referenceAliases[key] || key;
+const canonicalizeReferenceKey = (key = "") =>
+  Object.hasOwn(referenceAliases, key) ? referenceAliases[key] : key;
 
 const getLinkByReferenceKey = (key = "") => {
   if (!key) return null;
   const canonicalKey = canonicalizeReferenceKey(key);
-  return sourceLinks[canonicalKey] || sourceLinks[key] || null;
-};
-
-// 出典から参考リンクを取得する関数
-export const getSourceLink = (source) => {
-  if (!source) return null;
-  const bibliographyEntry = getBibliographyEntry(source);
-  if (bibliographyEntry?.url) return bibliographyEntry.url;
-  const journalLink = getLinkByReferenceKey(bibliographyEntry?.journal);
-  if (journalLink) return journalLink;
-
-  const matchedKey = findKnownReferenceKey(String(source));
-  if (matchedKey) {
-    return getLinkByReferenceKey(matchedKey);
-  }
-
-  const normalized = normalizeReference(source);
-  return getLinkByReferenceKey(normalized);
+  return Object.hasOwn(sourceLinks, canonicalKey) ? sourceLinks[canonicalKey] : null;
 };
 
 // 出典表記を正規化（余計な書誌情報を除去して短縮名に）
@@ -132,12 +122,22 @@ const resolveReference = (source) => {
   return { raw, entry, location: entry ? pageSuffix[2] : '' };
 };
 
-const formatReferenceMeta = ({ raw, entry, location }) => {
+// 一覧・詳細・静的ページで、同じ出典に対して同じ掲載箇所を開く。
+const linkForReference = ({ raw, entry, location }) =>
+  entry?.pageLinks?.[location] ||
+  entry?.url ||
+  getLinkByReferenceKey(entry?.journal) ||
+  getLinkByReferenceKey(normalizeReference(raw));
+
+export const getSourceLink = (source) => linkForReference(resolveReference(source));
+
+const formatReferenceMeta = (reference) => {
+  const { raw, entry, location } = reference;
   const citation = entry ? formatBibliographyCitation(entry) : raw;
 
   return {
     displayLabel: [citation, location].filter(Boolean).join(' '),
-    link: entry?.pageLinks?.[location] || entry?.url || getSourceLink(raw),
+    link: linkForReference(reference),
     key: entry ? [entry.key, location].filter(Boolean).join(' ') : raw,
   };
 };

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { BUILD_STEPS, runBuild } from '../scripts/build-site.mjs';
+import { BUILD_STEPS, npmCommand, runBuild } from '../scripts/build-site.mjs';
 
 const pkg = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 const order = (script) => BUILD_STEPS.findIndex((step) => step.script === script);
@@ -43,11 +43,19 @@ test('本番公開とPRチェックは同じビルドコマンドだけを呼び
   assert.match(deploy, /RESPONSIVE_CACHE_DIR: \.cache\/resized/);
 });
 
+test('Windows では npm の CLI パスを分割せず Node に渡す', () => {
+  const cli = 'C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js';
+  assert.deepEqual(npmCommand('win32', cli), [process.execPath, cli]);
+  assert.equal(path.basename(npmCommand('win32', '')[1]), 'npm-cli.js');
+  assert.deepEqual(npmCommand('linux', cli), ['npm']);
+});
+
 test('途中の工程が失敗したら以降を実行せずに失敗を返す', () => {
   const calls = [];
   const run = (_cmd, args) => {
-    calls.push(args[1]);
-    return { status: args[1] === 'build:data-lite' ? 1 : 0 };
+    assert.equal(args.at(-2), 'run');
+    calls.push(args.at(-1));
+    return { status: args.at(-1) === 'build:data-lite' ? 1 : 0 };
   };
   const originalLog = console.log;
   const originalError = console.error;

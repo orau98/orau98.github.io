@@ -19,4 +19,4 @@ export const getAssetVersionQuery = () => {
 };
 
 export const getPlaceholderImageUrl = () =>
-  `${getAssetBase()}images/placeholder.jpg${getAssetVersionQuery()}`;
+  `${getAssetBase()}images/placeholder.png${getAssetVersionQuery()}`;

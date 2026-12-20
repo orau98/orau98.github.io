@@ -325,7 +325,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   // 実写真が解決できたか（候補ゼロでプレースホルダーだけの場合はfalse）
   const hasRealPhoto =
     Boolean(mainImageProps.base) ||
-    (typeof mainImageProps.src === 'string' && !mainImageProps.src.includes('placeholder.jpg'));
+    (Boolean(mainImageProps.src) && mainImageProps.src !== getPlaceholderImageUrl());
 
   // 写真ライトボックスの開閉状態（画像リストはprimaryName確定後にlightboxImagesとして構築）
   const [lightboxState, setLightboxState] = useState({ open: false, index: 0 });
@@ -591,7 +591,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
 
   useEffect(() => {
     if (!moth) return;
-    if (mainImageProps.src) {
+    if (hasRealPhoto && mainImageProps.src) {
       setOgTwitterImage(
         mainImageProps.src,
         isEnglish
@@ -599,7 +599,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
           : `${moth.name}（${moth.scientificName}）の写真`,
       );
     }
-  }, [isEnglish, mainImageProps.src, moth, setOgTwitterImage]);
+  }, [hasRealPhoto, isEnglish, mainImageProps.src, moth, setOgTwitterImage]);
 
   // ソフト404対策: 存在しない種のURLは検索エンジンにインデックスさせない
   // （データ読み込み完了後に判定。植物詳細のthin-contentガードと同じ方式）
