@@ -316,6 +316,14 @@ if (hostplantsPath) {
       cleanString(row.reference),
       linkedInsect,
     );
+    // Adjacent Catocala entries in Standard Atlas II were previously transposed.
+    const host = cleanString(row.plant_name);
+    if (cleanString(row.reference) === '日本産蛾類標準図鑑2' && (
+      (insectId === 'species-5393' && host === 'カマツカ') ||
+      (insectId === 'species-5396' && ['コナラ', 'クヌギ', 'ミズナラ', 'カシワ', 'アラカシ'].includes(host))
+    )) {
+      sourceTaxonIssues.push('standard2_catocala_host_misattribution');
+    }
     if (sourceTaxonIssues.length > 0) {
       literatureSourceTaxonMismatchRows.push({
         source_table: 'hostplants',
