@@ -445,16 +445,8 @@ const resolveProfileAliases = (lite, profiles) => {
   return { ...lite, plants, aliasToCanonical };
 };
 
-export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
-  const hosts = createPlantInsectIndex();
-  const deadLeaves = createPlantInsectIndex();
-  const collections = createPlantInsectIndex();
+function createPlantDetailStore() {
   const plantDetailsRaw = {};
-  const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
-  const resolvedYList = resolveProfileAliases(ylistLite, plantProfiles);
-  const aliasToCanonical = unambiguousPlantAliases(resolvedYList.aliasToCanonical);
-  const ylistPlants = resolvedYList.plants;
-
   const ensureDetail = (name) => {
     if (!plantDetailsRaw[name]) {
       plantDetailsRaw[name] = {
@@ -475,6 +467,13 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     }
     return plantDetailsRaw[name];
   };
+  return { plantDetailsRaw, ensureDetail };
+}
+
+function indexInsectPlants(allInsects, { ensureDetail, aliasToCanonical, ylistPlants }) {
+  const hosts = createPlantInsectIndex();
+  const deadLeaves = createPlantInsectIndex();
+  const collections = createPlantInsectIndex();
 
   allInsects.forEach((insect) => {
     const insectName = cleanString(insect?.name || insect?.japaneseName);
@@ -518,7 +517,14 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       if (role === 'host') hosts.add(canonical, insectName);
     });
   });
+  return {
+    hostPlantsMap: hosts.toObject(),
+    deadLeafPlants: deadLeaves.toObject(),
+    collectedInsects: collections.toObject(),
+  };
+}
 
+function attachPlantProfiles(plantProfiles, { ensureDetail, aliasToCanonical, ylistPlants }) {
   plantProfiles.forEach((profile) => {
     const profileHasFacts = plantProfileFactScore(profile) > 0;
     if (!profileHasFacts) return;
@@ -564,7 +570,9 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     });
     detail.profileHasFacts = true;
   });
+}
 
+function attachFloraOccurrences(floraOccurrences, { plantDetailsRaw, ensureDetail }) {
   // 調査記録は完全一致で紐付け、未収録種には文献の学名で独立ページを作る。
   for (const row of floraOccurrences) {
     const name = cleanString(row.plant_name);
@@ -593,7 +601,9 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     if (!detail.genus && scientificName) detail.genus = scientificName.split(/\s+/)[0];
     (detail.floraOccurrences ??= []).push(record);
   }
+}
 
+function applyYListTaxonomy({ plantDetailsRaw, aliasToCanonical, ylistPlants }) {
   Object.entries(plantDetailsRaw).forEach(([name, detail]) => {
     const preserveLocalTaxonomy = detail.preserveProfileTaxonomy || detail.preserveAliasTaxonomy;
     const canonical = preserveLocalTaxonomy ? name : (aliasToCanonical[name] || name);
@@ -621,10 +631,11 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     detail.aliases.add(name);
     if (!preserveLocalTaxonomy && !aliasToCanonical[name]) aliasToCanonical[name] = canonical;
   });
+}
 
+function serializePlantDetails(plantDetailsRaw, collectedInsects) {
   // 少数の採集記録を既存の植物詳細に付随させ、別ファイル取得や既存逆引きの
   // 誤用を避ける。種別の証拠本文は既存の昆虫詳細レコードに残す。
-  const collectedInsects = collections.toObject();
   const plantDetails = {};
   Object.entries(plantDetailsRaw).forEach(([name, detail]) => {
     const aliases = Array.from(detail.aliases)
@@ -655,12 +666,29 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       aliases,
     };
   });
+  return plantDetails;
+}
+
+export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
+  const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
+  const resolvedYList = resolveProfileAliases(ylistLite, plantProfiles);
+  const context = {
+    ...createPlantDetailStore(),
+    aliasToCanonical: unambiguousPlantAliases(resolvedYList.aliasToCanonical),
+    ylistPlants: resolvedYList.plants,
+  };
+
+  // 後続の処理は前段で追加した別名と分類の保持フラグを参照するため、順序を保つ。
+  const { hostPlantsMap, deadLeafPlants, collectedInsects } = indexInsectPlants(allInsects, context);
+  attachPlantProfiles(plantProfiles, context);
+  attachFloraOccurrences(floraOccurrences, context);
+  applyYListTaxonomy(context);
 
   return {
     resolvedYList,
-    hostPlantsMap: hosts.toObject(),
-    deadLeafPlants: deadLeaves.toObject(),
-    plantDetails,
-    aliasToCanonical,
+    hostPlantsMap,
+    deadLeafPlants,
+    plantDetails: serializePlantDetails(context.plantDetailsRaw, collectedInsects),
+    aliasToCanonical: context.aliasToCanonical,
   };
 }
