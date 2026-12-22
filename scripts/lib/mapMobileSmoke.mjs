@@ -21,6 +21,7 @@ export async function checkMapPhone(tab, origin) {
       const range = document.createRange();
       range.selectNodeContents([...el.querySelectorAll('div,span,strong,b')].find(n => n.textContent.trim() === 'アオスジアゲハ'));
       return {
+        footerHeight: Math.round(el.getBoundingClientRect().bottom - map.getBoundingClientRect().bottom),
         clipped, lines: new Set([...range.getClientRects()].map(r => r.y)).size,
         overflow: el.scrollWidth - el.clientWidth, controlsHeight: Math.round(map.getBoundingClientRect().top - el.getBoundingClientRect().top),
       };
