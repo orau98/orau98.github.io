@@ -11,6 +11,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright';
+import { runDisplaySmoke } from './lib/displaySmoke.mjs';
 import { checkCollectionEvidence } from './lib/collectionSmoke.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -20,7 +21,7 @@ const E = encodeURIComponent;
 // 画面ごとに「表示されるまで待つ文字」を決める
 export const PAGES = [
   { name: 'ピラカンサの旧URL', path: '/plant/' + E('ピラカンサ新') + '/?from=bookmark', waitFor: 'ルリカミキリ', formerPlant: true },
-  { name: 'ホトケノザの関係図', path: '/plant/' + E('ホトケノザ') + '/', waitFor: 'この植物に関わる昆虫', network: { section: '#plant-network', neighbor: 'ユキヤナギアブラムシ' } },
+  { name: 'ホトケノザの関係図', path: '/plant/' + E('ホトケノザ') + '/', waitFor: '関連する昆虫', network: { section: '#plant-network', neighbor: 'ユキヤナギアブラムシ' } },
   { name: 'ユキヤナギアブラムシの関係図', path: '/aphid/' + E('ユキヤナギアブラムシ') + '/', waitFor: '食草ネットワーク', network: { section: '#food-web', neighbor: 'ホトケノザ' } },
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
@@ -203,7 +204,15 @@ async function checkPage(browser, origin, page, viewport) {
   if (page.network) {
     try {
       const section = tab.locator(page.network.section);
-      await section.scrollIntoViewIfNeeded();
+      if (page.network.section === '#plant-network') {
+        if (!await section.getByRole('button', { name: '関係図を開く' }).isVisible() ||
+            await section.locator('canvas').count()) problems.push('目次を開く前に植物の関係図を描画している');
+        await tab.getByRole('button', { name: '目次を開く', exact: true }).click({ timeout: 5000 });
+        await tab.locator('#fab-menu').getByRole('button', { name: 'ネットワーク', exact: true }).click({ timeout: 5000 });
+        await tab.waitForURL(origin + page.path + '#plant-network', { timeout: 5000 });
+      } else {
+        await section.scrollIntoViewIfNeeded();
+      }
       await section.locator('[data-network-canvas] canvas').first().waitFor({ timeout: 15000 });
       await section.getByRole('button', { name: '種の一覧', exact: true }).click();
       await section.locator('[data-network-list]:visible').getByRole('button', {
@@ -254,6 +263,7 @@ async function checkPage(browser, origin, page, viewport) {
     }, `/plant/${E('ピラカンサ')}/?from=history#plant-network`);
     try {
       await tab.waitForURL(origin + target + '?from=history#plant-network', { timeout: 10000 });
+      await tab.locator('#plant-network').getByRole('button', { name: '関係図を閉じる' }).waitFor({ timeout: 10000 });
       for (const name of ['ヒロバミツボシキバガ', 'ルリカミキリ']) {
         await tab.locator('#related-insects').getByRole('link', { name: new RegExp(name) }).first().waitFor({ timeout: 10000 });
       }
@@ -269,6 +279,12 @@ async function checkPage(browser, origin, page, viewport) {
       await family.waitFor({ timeout: 10000 });
       const profile = tab.getByRole('region', { name: '解説・植物情報', exact: true });
       await profile.waitFor({ timeout: 10000 });
+      const order = await tab.locator('main [data-route-page] :is(#basic-info, #related-insects, #plant-profile, #observation-map, #plant-network)').evaluateAll(
+        (nodes) => nodes.map((node) => node.id).join(' '),
+      );
+      if (order !== 'basic-info related-insects plant-profile observation-map plant-network') {
+        problems.push('関連昆虫、解説、観察記録、関係図の表示順が正しくない: ' + order);
+      }
       const profileLabels = await profile.locator('dt').allTextContents();
       if (await family.getAttribute('href') !== `/?tab=plants&pfamily=${E('ブナ科')}` ||
           await tab.getByRole('link', familyLink).count() !== 1 ||
@@ -280,7 +296,22 @@ async function checkPage(browser, origin, page, viewport) {
       problems.push(`植物詳細上部の分類を確認できない: ${error.message.split('\n')[0]}`);
     }
   }
+  if (page.commonSource || page.observationGuide) {
+    const isPlant = page.observationGuide;
+    const route = tab.locator('main [data-route-page]');
+    const quiz = route.locator(isPlant ? 'a[href*="focusPlant="]' : 'a[href*="focusInsect="]');
+    const after = isPlant ? '#plant-network' : '#food-web';
+    if (await quiz.count() !== 1 || !await quiz.isVisible() || !await quiz.evaluate((link, selector) =>
+      Boolean(document.querySelector(selector)?.compareDocumentPosition(link) & Node.DOCUMENT_POSITION_FOLLOWING), after)) {
+      problems.push('種別のクイズへのリンクが関係図より後に1か所だけ表示されていない');
+    }
+  }
   if (page.commonSource) {
+    const family = tab.locator('main [data-route-page] a[href*="classification="]').filter({ hasText: 'ヤママユガ科' });
+    if (await family.count() !== 1 || !await family.isVisible() ||
+        new URL(await family.getAttribute('href'), origin).searchParams.get('classification') !== 'ヤママユガ科') {
+      problems.push('ヤママユガ科の分類検索リンクがないか重複している');
+    }
     try {
       const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
       const citation = hosts.locator('a[href*="405403845X"]');
@@ -364,6 +395,11 @@ async function checkPage(browser, origin, page, viewport) {
           Number((await photos.innerText()).match(/\d+/)?.[0]) !== withPhotos) {
         problems.push('科と出現月を保ったまま写真のある昆虫だけに絞り込めない');
       }
+      const butterfly = list.getByRole('button', { name: /^蝶/ });
+      if (/\d/.test(await butterfly.innerText()) || !await butterfly.isEnabled() ||
+          Number((await all.innerText()).match(/\d+/)?.[0]) !== withPhotos) {
+        problems.push('科が解除される分類群の件数と現在の検索結果が混在している');
+      }
       if (before !== await metadata()) problems.push('植物内の絞り込みでURLまたはSEO情報が変わった');
       if (await tab.evaluate(() => document.documentElement.scrollWidth - innerWidth > 2)) {
         problems.push('絞り込み欄が画面からはみ出している');
@@ -376,6 +412,11 @@ async function checkPage(browser, origin, page, viewport) {
       if (await family.inputValue() !== 'シャクガ科' || await month.inputValue() !== '6' ||
           await photos.getAttribute('aria-pressed') !== 'true') {
         problems.push('昆虫から植物へ戻ると絞り込み条件が失われる');
+      }
+      await butterfly.click({ timeout: 5000 });
+      if (await family.inputValue() || await month.inputValue() !== '6' ||
+          await photos.getAttribute('aria-pressed') !== 'true' || !/\d/.test(await butterfly.innerText())) {
+        problems.push('別の分類群に切り替えたときに科だけを解除して件数を再表示できない');
       }
       await list.getByRole('button', { name: '絞り込みをリセット' }).click({ timeout: 5000 });
       if (await all.innerText() !== original || await all.getAttribute('aria-pressed') !== 'true' ||
@@ -634,15 +675,19 @@ async function checkObservationMaps(browser, origin) {
       });
       await tab.goto(origin + scenario.path);
       const section = tab.locator('#observation-map');
+      const insectPage = scenario.second === 'サンショウ';
       await section.scrollIntoViewIfNeeded();
-      // Opening the map requires neither a choice nor another tap.
+      if (!insectPage) {
+        if (baseTiles.length || requests.length) throw new Error('開く前に植物の地図データを取得している');
+        await section.getByRole('button', { name: '地図を開く', exact: true }).press('Enter', { timeout: 5000 });
+      }
+      // Once opened, the map needs no further choice or tap.
       const picker = section.getByRole('button', { name: /^(食草|昆虫)を変更/ });
       await picker.waitFor();
       await tab.waitForFunction(() => {
         const layers = document.querySelectorAll('#observation-map img.leaflet-tile-loaded[src*="taxon_id="]');
         return new Set([...layers].map(tile => new URL(tile.src).searchParams.get('taxon_id'))).size === 2;
       });
-      const insectPage = scenario.second === 'サンショウ';
       if (!baseTiles.length || !baseTiles.every(t => insectPage ? t.zoom >= 6 && t.zoom <= 8 : t.zoom === 9)) {
         throw new Error('初期表示がこのページの種の観察範囲に合っていない');
       }
@@ -697,6 +742,7 @@ async function checkObservationMaps(browser, origin) {
       // The same family must load from a host picker and as the plant page's main taxon.
       await tab.goto(origin + (insectPage ? '/moth/' + E('ヒラドチビナミシャク') : '/plant/' + E('ミカン科')) + '/');
       await section.scrollIntoViewIfNeeded();
+      if (!insectPage) await section.getByRole('button', { name: '地図を開く', exact: true }).click({ timeout: 5000 });
       if (insectPage) {
         await section.getByRole('button', { name: /^食草を変更/ }).click();
         await dialog.getByRole('button', { name: 'ミカン科', exact: true }).click();
@@ -710,6 +756,7 @@ async function checkObservationMaps(browser, origin) {
       // The host record is the variety; its available map covers the whole species.
       await tab.goto(origin + (insectPage ? '/moth/' + E('タイワンキシタアツバ') : '/plant/' + E('ラミー')) + '/');
       await section.scrollIntoViewIfNeeded();
+      if (!insectPage) await section.getByRole('button', { name: '地図を開く', exact: true }).click({ timeout: 5000 });
       if (insectPage) {
         await section.getByRole('button', { name: /^食草を変更/ }).click();
         await dialog.getByRole('button', { name: 'ラミー', exact: true }).click();
@@ -747,9 +794,12 @@ export async function runBrowserSmoke() {
         }
       }
     }
+    await runDisplaySmoke(browser, origin);
     await checkCollectionEvidence(browser, origin);
     await checkObservationMaps(browser, origin);
     await checkProfileAdLoading(browser, origin);
+    const { checkPlantFirstPaint } = await import('./check-profile-first-paint.mjs');
+    await checkPlantFirstPaint(browser, origin);
   } finally {
     await browser.close();
     server.close();

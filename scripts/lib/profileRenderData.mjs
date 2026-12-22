@@ -78,6 +78,7 @@ export function createProfileRenderData(publicDir) {
     }
   }
 
+  const catalogOrder = new Map(allInsects.map((row, index) => [row, index]));
   const insectNeighbors = indexNeighbors(sortInsectsTaxonomically(allInsects));
   const plantNeighbors = indexNeighbors(sortPlantNamesTaxonomically(Object.keys(hostPlants), plantDetails));
   const legacyTargets = new Map();
@@ -146,6 +147,8 @@ export function createProfileRenderData(publicDir) {
     const names = new Set([name, subject.name, ...(subject.aliases || [])]);
     for (const key of [...names]) names.add(normalizePlantKey(key));
     const rows = new Set();
+    // Include collecting records in the initial profile without adding them to feeding records.
+    addNamedInsects(rows, subject.collectionInsects);
     for (const key of names) {
       addNamedInsects(rows, hostPlants[key]);
       addNamedInsects(rows, flowerVisitPlants[key]);
@@ -155,7 +158,10 @@ export function createProfileRenderData(publicDir) {
     // Neighbor records are used only by the footer navigation. Never fold
     // their insects into this plant's host or flower-visitor lists.
     const navNames = new Set([...names, ...(plantNeighbors.get(name) || [])]);
-    return { ...grouped(rows), plantDetails: selectKeys(plantDetails, navNames),
+    // The page lists the first few insects of each group. Keep the catalogue order the app
+    // uses, so that the static list is the one that stays on screen.
+    const inCatalogOrder = [...rows].sort((a, b) => catalogOrder.get(a) - catalogOrder.get(b));
+    return { ...grouped(inCatalogOrder), plantDetails: selectKeys(plantDetails, navNames),
       hostPlants: selectKeys(hostPlants, navNames), flowerVisitPlants: selectKeys(flowerVisitPlants, names), deadLeafPlants: selectKeys(deadLeafPlants, names) };
   }
 

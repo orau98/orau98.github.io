@@ -104,7 +104,9 @@ const FloatingActionButton = () => {
       const items = collectAvailableSectionItems(possibleSections);
       setTocItems(items);
       attempts += 1;
-      if (items.length === 0 && attempts < 20) {
+      // 静的HTMLの写しを出している間は地図・関係図の欄がまだないので、画面に切り替わるまで調べ直す
+      const isIncomplete = items.length === 0 || document.querySelector('[data-prerendered-snapshot]');
+      if (isIncomplete && attempts < 20) {
         timer = setTimeout(checkSections, 500);
       }
     };

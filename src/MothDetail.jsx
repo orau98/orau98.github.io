@@ -60,6 +60,7 @@ import {
   setRobotsMetaContent,
 } from './utils/robotsMeta';
 import Breadcrumb from './components/Breadcrumb';
+import TaxonomyNav from './components/TaxonomyNav';
 
 const INSECT_ORDER_LABELS = Object.freeze({
   moth: { ja: 'チョウ目', en: 'Lepidoptera' },
@@ -450,14 +451,23 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     japaneseName: moth?.classification?.subtribeJapanese,
     scientificName: moth?.classification?.subtribe,
   });
-  const taxonomyChips = orderTaxonomyRanks([
-    { rank: 'order', chip: orderChip },
-    { rank: 'family', chip: familyChip },
-    { rank: 'subfamily', chip: subfamilyChip },
-    { rank: 'tribe', chip: tribeChip },
-    { rank: 'subtribe', chip: subtribeChip },
-    { rank: 'genus', label: genusChipLabel },
-  ]);
+  const toClassification = ({ queryValue }) =>
+    queryValue ? localizePath(`/?classification=${encodeURIComponent(queryValue)}`, locale) : '';
+  // 亜科・族・亜族はこれまでどおり広い画面だけに出し、スマホの冒頭を短く保つ
+  const taxonomyItems = orderTaxonomyRanks([
+    { rank: 'order', ...orderChip },
+    { rank: 'family', ...familyChip, to: toClassification(familyChip) },
+    { rank: 'subfamily', ...subfamilyChip, to: toClassification(subfamilyChip), displayClassName: 'hidden lg:flex' },
+    { rank: 'tribe', ...tribeChip, to: toClassification(tribeChip), displayClassName: 'hidden xl:flex' },
+    { rank: 'subtribe', ...subtribeChip, to: toClassification(subtribeChip), displayClassName: 'hidden xl:flex' },
+    { rank: 'genus', label: genusChipLabel, italic: true, to: localizePath(`/?tab=insects&q=${encodeURIComponent(genusChipLabel)}`, locale) },
+  ])
+    .filter((item) => item.label && (item.to || item.rank === 'order'))
+    .map((item) => ({
+      ...item,
+      key: item.rank,
+      referenceClassName: 'hidden sm:inline',
+    }));
   const canonicalHref = moth
     ? absUrl(buildInsectPath(moth, locale))
     : undefined;
@@ -745,12 +755,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             items={[
               { label: isEnglish ? 'Home' : 'ホーム', path: localizePath('/', locale) },
               { label: insectTypeLabel, path: localizePath(`/?tab=insects`, locale) },
-              ...(familyChip.label && familyChip.queryValue
-                ? [{
-                    label: familyChip.label,
-                    path: localizePath(`/?classification=${encodeURIComponent(familyChip.queryValue)}`, locale),
-                  }]
-                : []),
               {
                 label: scientificHeading
                   ? <span className="whitespace-nowrap break-keep">{formatInsectScientificNameReact(primaryName)}</span>
@@ -759,8 +763,8 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             ]}
           />
         </div>
-        {/* モバイルは1行横スクロールにして冒頭の折り返しゴチャつきを防ぐ */}
-        <div className="mb-4 flex items-center gap-2 overflow-x-auto pb-1 scroll-fade-right sm-scroll-fade-none [&>*]:shrink-0 sm:mb-6 sm:flex-wrap sm:overflow-visible sm:pb-0 lg:mb-8">
+        {/* 科はパンくずと重ねず、下の分類リンクだけに出す（植物ページと同じ） */}
+        <div className="mb-4 flex flex-wrap items-center gap-x-3 sm:mb-6 lg:mb-8">
           <DetailBackLink
             fallback={localizePath('/?tab=insects', locale)}
             isEnglish={isEnglish}
@@ -770,55 +774,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
           </DetailBackLink>
-          {taxonomyChips.map((item) => {
-            if (item.rank === 'order') {
-              if (!item.chip.label) return null;
-              return (
-                <span key={item.rank} className="inline-flex items-center rounded-lg border border-emerald-200/60 bg-emerald-100 px-2.5 py-1.5 text-xs font-medium text-emerald-800 dark:border-emerald-700/50 dark:bg-emerald-900/30 dark:text-emerald-300 sm:px-3 sm:text-sm">
-                  <span className="font-medium">{item.chip.label}</span>
-                  {item.chip.referenceLabel && (
-                    <span className="ml-1 hidden text-[11px] opacity-80 sm:inline">{item.chip.referenceLabel}</span>
-                  )}
-                </span>
-              );
-            }
-
-            if (item.rank === 'genus') {
-              if (!item.label) return null;
-              return (
-                <Link
-                  key={item.rank}
-                  to={localizePath(`/?tab=insects&q=${encodeURIComponent(item.label)}`, locale)}
-                  className="inline-flex items-center rounded-lg border border-slate-200/60 bg-slate-100 px-2.5 py-1.5 text-xs font-medium text-slate-800 transition-all duration-200 hover:bg-slate-200 dark:border-slate-700/50 dark:bg-slate-900/30 dark:text-slate-300 dark:hover:bg-slate-900/50 sm:px-3 sm:text-sm"
-                >
-                  <span className="font-medium italic">{item.label}</span>
-                </Link>
-              );
-            }
-
-            if (!item.chip.label || !item.chip.queryValue) return null;
-            const isFamily = item.rank === 'family';
-            const isSubfamily = item.rank === 'subfamily';
-            const isTribe = item.rank === 'tribe';
-            const className = isFamily
-              ? 'inline-flex items-center rounded-lg border border-blue-200/60 bg-blue-100 px-2.5 py-1.5 text-xs font-medium text-blue-800 transition-all duration-200 hover:bg-blue-200 dark:border-blue-700/50 dark:bg-blue-900/30 dark:text-blue-300 dark:hover:bg-blue-900/50 sm:px-3 sm:text-sm'
-              : isSubfamily
-                ? 'hidden items-center rounded-lg border border-emerald-200/50 bg-emerald-100 px-3 py-1.5 text-sm font-medium text-emerald-800 transition-all duration-200 hover:bg-emerald-200 dark:border-emerald-700/50 dark:bg-emerald-900/30 dark:text-emerald-300 dark:hover:bg-emerald-900/50 lg:inline-flex'
-                : `hidden items-center rounded-lg border ${isTribe ? 'border-blue-200/50 bg-blue-100 text-blue-800 hover:bg-blue-200 dark:border-blue-700/50 dark:bg-blue-900/30 dark:text-blue-300 dark:hover:bg-blue-900/50' : 'border-violet-200/50 bg-violet-100 text-violet-800 hover:bg-violet-200 dark:border-violet-700/50 dark:bg-violet-900/30 dark:text-violet-300 dark:hover:bg-violet-900/50'} px-3 py-1.5 text-sm font-medium transition-all duration-200 xl:inline-flex`;
-
-            return (
-              <Link
-                key={item.rank}
-                to={localizePath(`/?classification=${encodeURIComponent(item.chip.queryValue)}`, locale)}
-                className={className}
-              >
-                <span className="font-medium">{item.chip.label}</span>
-                {item.chip.referenceLabel && (
-                  <span className={`${isFamily ? 'hidden text-[11px] sm:inline' : 'text-xs'} ml-1 opacity-80`}>{item.chip.referenceLabel}</span>
-                )}
-              </Link>
-            );
-          })}
+          <TaxonomyNav items={taxonomyItems} label={isEnglish ? 'Insect taxonomy' : '昆虫の分類'} />
         </div>
 
 
@@ -1021,16 +977,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                 <p className="text-xl text-slate-600 dark:text-slate-400 font-medium">
                   {formatInsectScientificNameReact(moth.scientificName)}
                 </p>
-              )}
-              {/* クイズ導線は種名カード内に1つだけ置く
-                  （冒頭チップ行に置くとヘッダーのクイズボタンと二重に見える。植物詳細と同じ配置） */}
-              {quizFocusHref && (
-                <Link
-                  to={quizFocusHref}
-                  className="mt-4 inline-flex items-center rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm font-bold text-emerald-800 shadow-sm transition hover:border-emerald-500 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-200 dark:hover:bg-emerald-950"
-                >
-                  {isEnglish ? 'Review this insect in quiz' : 'この昆虫をクイズで復習'}
-                </Link>
               )}
             </div>
 
@@ -1535,6 +1481,15 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
           <ReportIssueLinks isEnglish={isEnglish} className="border-t border-slate-200/70 px-4 py-2 dark:border-slate-700/60" />
           </div>
         </div>
+
+        {quizFocusHref && (
+          <Link
+            to={quizFocusHref}
+            className="mt-6 inline-flex min-h-11 items-center px-1 text-sm text-slate-600 underline underline-offset-4 hover:text-emerald-800 dark:text-slate-300 dark:hover:text-emerald-200"
+          >
+            {isEnglish ? 'Review this insect in quiz' : 'この昆虫をクイズで復習'}
+          </Link>
+        )}
         </>}
       </div>
     </div>

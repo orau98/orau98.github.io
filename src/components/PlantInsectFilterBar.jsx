@@ -41,6 +41,7 @@ export default function PlantInsectFilterBar({
 }) {
   const t = (ja, en) => (isEnglish ? en : ja);
   const panelId = useId();
+  const groupNoteId = useId();
   const toggleRef = useRef(null);
   const detailCount = countDetailFilters(filters);
   const [isOpen, setIsOpen] = useState(detailCount > 0);
@@ -51,6 +52,12 @@ export default function PlantInsectFilterBar({
   const showStatus = detailCount > 0 || matchedCount === 0;
   if (!showGroups && !showDetails && !showStatus) return null;
 
+  const groupChips = [{ type: '', label: 'すべて', labelEn: 'All' }, ...groups].map((group) => {
+    const next = switchInsectGroup(entries, filters, group.type);
+    const count = filterPlantInsects(entries, next).length;
+    // 選ぶと科の指定が外れる分類群の種数は条件が違い、「すべて」などと並べると食い違って見える
+    return { ...group, next, count, clearsFamily: next.family !== filters.family && count > 0 };
+  });
   const options = isOpen || detailCount > 0 ? getInsectFilterOptions(entries, filters) : null;
   const waiting = isPending || (filters.photo && photosPending);
   const update = (patch) => onChange({ ...filters, ...patch });
@@ -63,21 +70,20 @@ export default function PlantInsectFilterBar({
   return (
     <div className="mb-4">
       <div className="flex flex-wrap gap-2" role="group" aria-label={t('昆虫を絞り込む', 'Filter insects')}>
-        {showGroups && [{ type: '', label: 'すべて', labelEn: 'All' }, ...groups].map(({ type, label, labelEn }) => {
-          const next = switchInsectGroup(entries, filters, type);
-          const count = filterPlantInsects(entries, next).length;
+        {showGroups && groupChips.map(({ type, label, labelEn, next, count, clearsFamily }) => {
           const active = filters.group === type;
           return (
             <button
               key={type || 'all'}
               type="button"
               aria-pressed={active}
+              aria-describedby={clearsFamily ? groupNoteId : undefined}
               disabled={!active && count === 0}
               onClick={() => onChange(next)}
               className={chipClass(active)}
             >
               {t(label, labelEn)}
-              <ChipCount>{count}</ChipCount>
+              {!clearsFamily && <ChipCount>{count}</ChipCount>}
             </button>
           );
         })}
@@ -98,6 +104,12 @@ export default function PlantInsectFilterBar({
           </button>
         )}
       </div>
+      {showGroups && groupChips.some(({ clearsFamily }) => clearsFamily) && (
+        <p id={groupNoteId} className="mt-2 text-xs text-slate-600 dark:text-slate-300">
+          {t(`種数のない分類群を選ぶと、${filters.family}の指定が外れます。`,
+            `Selecting a group without a count clears the ${filters.family} filter.`)}
+        </p>
+      )}
 
       {showDetails && (
         <div id={panelId} hidden={!isOpen}>

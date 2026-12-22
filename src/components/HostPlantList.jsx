@@ -38,7 +38,7 @@ import {
 import ImageWithFallback from "./ImageWithFallback";
 import NoPhotoPlaceholder, { SubjectSilhouette } from "./ui/NoPhotoPlaceholder";
 import SearchableSelect from "./SearchableSelect";
-import { ListDisplayControls, PerPageSelect, PresetFilterChips } from "./ListToolbar";
+import { ListDisplayControls, PresetFilterChips } from "./ListToolbar";
 import ManualAdSlot from "./ManualAdSlot";
 import { Card } from "./ui";
 import { buildMoreLabel } from "../utils/hostVisitStyle";
@@ -363,6 +363,7 @@ const HostPlantList = ({
       familyLabel: isEnglish ? 'Family:' : '科で絞り込み:',
       allFamilies: isEnglish ? 'All' : 'すべて',
       filtersButton: isEnglish ? 'Filters' : '絞り込み',
+      displaySettings: isEnglish ? 'Display settings' : '表示設定',
       view: isEnglish ? 'View' : '表示',
       cards: isEnglish ? 'Cards' : 'カード',
       compact: isEnglish ? 'Compact' : 'コンパクト',
@@ -1317,14 +1318,6 @@ const HostPlantList = ({
     ];
     const resultCountValue = filteredHostPlants?.length ?? 0;
     const resultsLabel = ui.resultCount(resultCountValue);
-    const displayLabels = {
-      view: ui.view,
-      cards: ui.cards,
-      compact: ui.compact,
-      perPage: ui.perPage,
-      autoPerPage: ui.autoPerPage,
-      sort: ui.sort,
-    };
     const renderFullControls = ({ showResultsLabel = true, mobileInline = false } = {}) => {
       const idSuffix = mobileInline ? "-mobile" : "";
       const panelId = `${filtersPanelId}${idSuffix}`;
@@ -1332,7 +1325,6 @@ const HostPlantList = ({
       const familyId = `${familyFilterId}${idSuffix}`;
 
       return (
-      <>
         <ListFilterPanel
           title={ui.filterTitle}
           isOpen={mobileInline || isFiltersOpen}
@@ -1347,20 +1339,21 @@ const HostPlantList = ({
           getClearFilterLabel={(type) =>
             isEnglish ? `Clear ${type} filter` : `${type}フィルターを解除`
           }
-          controlsClassName={`${mobileInline ? "mt-2" : "mt-4"} grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4`}
+          controlsClassName={`${mobileInline ? "mt-2" : "mt-4"} grid grid-cols-1 gap-4 sm:grid-cols-2`}
           resultsLabel={showResultsLabel ? resultsLabel : ""}
-          // sm以上は表示切替・並び替えを見出し行に並べ、操作帯を1段にまとめる
-          headerEnd={mobileInline ? null : (
+          displayControls={
             <ListDisplayControls
-              variant="inline"
               viewMode={viewMode}
               onViewModeChange={setPViewMode}
               sortMode={sortMode}
               onSortModeChange={setPSortMode}
               sortOptions={sortOptions}
-              labels={displayLabels}
+              itemsPerPageValue={requestedItemsPerPage || 'auto'}
+              autoItemsPerPage={itemsPerPage}
+              onItemsPerPageChange={setPItemsPerPage}
+              labels={ui}
             />
-          )}
+          }
           // クイック絞り込み（食草あり/訪花のみ/写真あり）は結果を押し下げないよう絞り込みの中へ
           beforeControls={<PresetFilterChips label={ui.presetLabel} chips={presetChips} />}
         >
@@ -1383,31 +1376,7 @@ const HostPlantList = ({
             placeholder={ui.any}
             locale={locale}
           />
-
-        {!mobileInline && (
-          <PerPageSelect
-            block
-            value={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onChange={setPItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
         </ListFilterPanel>
-        {mobileInline && (
-          <ListDisplayControls
-            viewMode={viewMode}
-            onViewModeChange={setPViewMode}
-            sortMode={sortMode}
-            onSortModeChange={setPSortMode}
-            sortOptions={sortOptions}
-            itemsPerPageValue={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onItemsPerPageChange={setPItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
-      </>
       );
     };
     return (

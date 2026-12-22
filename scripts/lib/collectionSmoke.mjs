@@ -82,10 +82,10 @@ async function checkStaticProfile(tab, origin, row, locale, kind, { legacy = fal
   }
 
   const qualifier = locale === 'ja' ? /摂食を示すものではありません/ : /do not establish feeding/;
-  // Plant first paint intentionally omits the entire relationships panel.
-  if (kind === 'insect') {
+  // Keep collection records separate from feeding in both initial profiles.
+  if (!legacy || kind === 'insect') {
     const profile = tab.locator(PROFILE);
-    const firstPaint = profile.locator(COLLECTION);
+    const firstPaint = profile.locator(kind === 'insect' ? COLLECTION : '#collection-insects');
     await firstPaint.getByRole('heading').waitFor({ state: 'visible', timeout: 10000 });
     assert.match(await firstPaint.innerText(), qualifier, pathname);
     assert.equal(await countLinksTo(firstPaint, expectedLink), 1, `first-paint evidence link: ${pathname}`);
@@ -147,6 +147,9 @@ export async function checkCollectionGraphs(browser, origin) {
         await tab.waitForFunction(() => !document.querySelector('[data-prerendered-snapshot]'));
         const graph = tab.locator(selector);
         await graph.scrollIntoViewIfNeeded();
+        if (kind === 'plant') {
+          await graph.getByRole('button', { name: locale === 'ja' ? '関係図を開く' : 'Show network' }).click({ timeout: 5000 });
+        }
         await graph.locator('[data-network-canvas] canvas').first().waitFor({ timeout: 15000 });
         await graph.getByRole('button', { name: locale === 'ja' ? '種の一覧' : 'Species list', exact: true }).click();
         const species = graph.locator('[data-network-list]:visible').getByRole('button');

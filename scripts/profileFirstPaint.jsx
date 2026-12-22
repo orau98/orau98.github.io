@@ -21,7 +21,8 @@ export function renderProfileFirstPaint(pathname, data) {
   const section = isPlant ? PLANT_SECTION_CONFIG : getInsectSectionConfig(type);
   const route = (locale === 'en' ? '/en/' : '/') + section.routeSegment + '/:' + section.detailParam;
   const Detail = isPlant ? HostPlantDetail : MothDetail;
-  const firstPaint = isPlant ? { plantImageFilenames } : { insectImageIndex: prepareInsectImageIndex(imageIndex) };
+  // 植物ページは関連昆虫の一覧も静的HTMLに出す。写真の有無で並び方が変わるため、昆虫写真の索引も渡す。
+  const firstPaint = { insectImageIndex: prepareInsectImageIndex(imageIndex), ...(isPlant && { plantImageFilenames }) };
 
   const render = (element) => renderToStaticMarkup(<StaticRouter location={pathname}>{element}</StaticRouter>);
   return {

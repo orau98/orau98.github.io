@@ -2,7 +2,7 @@
 // Exercise the HTML shipped by Pages, the data-loading snapshot and the interactive profile.
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
-import { startServer } from './smoke-browser.mjs';
+import { pathToFileURL } from 'node:url';
 
 const profiles = [
   { type: 'moth', name: 'アカネシャチホコ', latin: 'Peridea lativitta', image: true },
@@ -74,10 +74,14 @@ async function readLayout(tab, container, profile, english) {
     season: profile.type === 'moth' ? await body.locator('#adult-season h2').boundingBox() : null,
     header: await header.boundingBox(),
     heading: await heading.boundingBox(),
+    relatedHeading: profile.type === 'plant' ? await body.locator('#related-insects > h2').boundingBox() : null,
     detailHeading: await card.locator('h2').first().boundingBox(),
     breadcrumb: await crumb.boundingBox(),
     photo: profile.image ? await image.boundingBox() : null,
   };
+  if (profile.type === 'plant') {
+    assert.ok(boxes.relatedHeading && boxes.relatedHeading.y < boxes.detailHeading.y, 'related insects precede the profile');
+  }
   if (!profile.image) {
     assert.equal(await body.locator('#plant-photos img:visible').count(), 0, 'an unpictured species should have no hero image');
     const photoPanel = await body.locator('#plant-photos').boundingBox();
@@ -181,8 +185,17 @@ async function verifyPage(browser, origin, profile, english, viewport) {
   }
 }
 
-const browser = await chromium.launch();
-try {
+// PRs skip responsive images. Check the unpictured plant there as well as in the full deploy check.
+export async function checkPlantFirstPaint(browser, origin) {
+  const plant = profiles.find(profile => profile.type === 'plant');
+  for (const english of [false, true]) {
+    for (const viewport of viewports) await verifyPage(browser, origin, plant, english, viewport);
+  }
+}
+
+async function main() {
+  const { startServer } = await import('./smoke-browser.mjs');
+  const browser = await chromium.launch();
   const server = await startServer();
   try {
     const origin = 'http://127.0.0.1:' + server.address().port;
@@ -202,7 +215,8 @@ try {
     if (failures.length) throw new AggregateError(failures, 'Profile rendering failed in ' + failures.length + ' configurations');
   } finally {
     server.close();
+    await browser.close();
   }
-} finally {
-  await browser.close();
 }
+
+if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) await main();
