@@ -19,14 +19,20 @@ export async function checkMapPhone(tab, origin) {
       const name = el.querySelector('button[aria-haspopup="dialog"]');
       const clipped = [name, ...name.querySelectorAll('span')].some(n => n.scrollWidth > n.clientWidth + 1 && n.clientWidth);
       const range = document.createRange();
-      range.selectNodeContents([...el.querySelectorAll('div,span,strong,b')].find(n => n.textContent.trim() === 'アオスジアゲハ'));
+      // Only measure glyphs. A matching flex wrapper also returns its child box as a separate rect.
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      let text;
+      while ((text = walker.nextNode()) && text.data.trim() !== 'アオスジアゲハ') continue;
+      if (!text) throw new Error('種名がありません');
+      range.selectNodeContents(text);
       return {
+        footerHeight: Math.round(el.getBoundingClientRect().bottom - map.getBoundingClientRect().bottom),
         clipped, lines: new Set([...range.getClientRects()].map(r => r.y)).size,
         overflow: el.scrollWidth - el.clientWidth, controlsHeight: Math.round(map.getBoundingClientRect().top - el.getBoundingClientRect().top),
       };
     });
     console.log('[map-phone]', width, JSON.stringify(metrics));
-    if (metrics.clipped || metrics.overflow > 1 || (width >= 360 && metrics.lines !== 1)) {
+    if (metrics.clipped || metrics.overflow > 1 || metrics.lines !== 1) {
       throw new Error('地図の種名表示が崩れています ' + width);
     }
   }

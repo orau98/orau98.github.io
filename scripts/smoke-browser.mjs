@@ -723,20 +723,27 @@ async function checkObservationMaps(browser, origin) {
         await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=' + id + '"]').first().waitFor();
       }
       if (await japan.isVisible()) throw new Error('比較する種の変更で全国表示が解除された');
-      await section.getByRole('button', { name: 'サンショウの観察範囲を表示' }).click();
-      // The public area link reports the actual Leaflet viewport independently of tile loading.
-      const areaLink = section.locator('a[href*="taxon_id=145586"][href*="swlat="]');
-      try {
-        await areaLink.waitFor({ state: 'visible', timeout: 5000 });
-        const params = new URL(await areaLink.getAttribute('href')).searchParams;
-        const [south, west, north, east] = ['swlat', 'swlng', 'nelat', 'nelng'].map(key => Number(params.get(key)));
-        if (!(south < 28.3 && north > 28.3 && west < 129.4 && east > 129.4 && north - south < 3)) {
-          throw new Error('サンショウの地点を中心に拡大できない: ' + params);
+      if (await section.getByRole('button', { name: /範囲/ }).count()) throw new Error('種ごとの範囲ボタンが残っています');
+      if (((await section.innerText()).match(/iNaturalist/g) || []).length !== 1) throw new Error('地図の出典が重複または欠落しています');
+      // Zoom with the standard Leaflet control and compare the linked viewport with the nationwide view.
+      const zoomIn = region.locator('.leaflet-control-zoom-in');
+      const points = region.locator('img.leaflet-tile-loaded[src*="/points/"]').first();
+      for (let n = 0; n < 3; n++) {
+        await zoomIn.click({ modifiers: ['Shift'] });
+        try {
+          await points.waitFor({ state: 'visible', timeout: 1800 });
+          break;
+        } catch (error) {
+          if (error.name !== 'TimeoutError' || n === 2) throw error;
         }
-        await japan.waitFor({ state: 'visible', timeout: 5000 });
-      } catch (error) {
-        throw new Error(error.message + ' — ' + await section.innerText() + ' / OSM zoom: ' +
-          [...new Set(baseTiles.map(t => t.zoom))].join(','));
+      }
+      await japan.waitFor({ state: 'visible', timeout: 5000 });
+      const areaLink = section.locator('a[href*="taxon_id=145586"][href*="swlat="]');
+      await areaLink.waitFor({ state: 'visible', timeout: 5000 });
+      const params = new URL(await areaLink.getAttribute('href')).searchParams;
+      const [south, west, north, east] = ['swlat', 'swlng', 'nelat', 'nelng'].map(key => Number(params.get(key)));
+      if (!(south < north && west < east && north - south < 10 && east - west < 20)) {
+        throw new Error('拡大後の記録リンクと表示領域が一致しません ' + params);
       }
       if (!baseTiles.length || baseTiles.some(({ zoom, x, y }) => x < 0 || x >= 2 ** zoom || y < 0 || y >= 2 ** zoom)) {
         throw new Error('背景地図が地球の範囲外のタイルを要求した');

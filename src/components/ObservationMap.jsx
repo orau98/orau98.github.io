@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
-import { ArrowTopRightOnSquareIcon, ChevronDownIcon, XMarkIcon, ArrowsPointingOutIcon, GlobeAsiaAustraliaIcon, ViewfinderCircleIcon } from '@heroicons/react/24/outline';
+import { ArrowTopRightOnSquareIcon, ChevronDownIcon, XMarkIcon, ArrowsPointingOutIcon, GlobeAsiaAustraliaIcon } from '@heroicons/react/24/outline';
 import { MapPinIcon } from '@heroicons/react/24/solid';
 import { normalizeForSearch } from '../utils/text';
 import L from 'leaflet';
@@ -23,30 +23,21 @@ function TaxonSymbol({ kind, detailed = false }) {
   return <span aria-hidden="true" className={'h-3 w-3 shrink-0 ' + (kind === 'insect' ? 'rounded-full' : '')} style={{ background: color }} />;
 }
 
-// The marks and the size of a square change with the zoom, so the key does too.
-function MapKey({ kinds, overlap, detailed, zoom, isEnglish }) {
+// Layer controls already identify the two symbols. Explain only the combined mark or obscured points.
+function MapKey({ overlap, detailed, zoom, isEnglish, hasPlant, hasInsect }) {
   const cell = gridCellKm(zoom);
   const width = cell >= 20 ? Math.round(cell / 10) * 10 : Math.round(cell);
-  const insect = kinds.includes('insect');
-  const plant = kinds.includes('plant');
-  const item = 'inline-flex items-center gap-1.5';
-  let note = '';
-  if (width > 0 && (!detailed || plant)) note = isEnglish ? 'Each square is about ' + width + ' km wide.' : '1マスは約' + width + 'km四方です。';
-  if (!detailed && insect) note += isEnglish ? ' Zoom in to see where insects were recorded.' : '拡大すると、昆虫は記録の地点で表示します。';
   return <>
-    <ul className="flex flex-wrap gap-x-4 gap-y-0.5 text-ink">
-      {insect && <li className={item}><TaxonSymbol kind="insect" detailed={detailed} />
-        {detailed ? (isEnglish ? 'Insect record' : '昆虫の記録地点') : (isEnglish ? 'Squares with insect records' : '昆虫の記録があるマス')}</li>}
-      {insect && detailed && <li className={item}>
-        <span aria-hidden="true" className="h-3 w-3 shrink-0 rounded-full border-2 border-slate-300" style={{ background: mapColors.insect + '66' }} />
-        {isEnglish ? 'Insect record, location obscured' : '位置をぼかした昆虫の記録'}</li>}
-      {plant && <li className={item}><TaxonSymbol kind="plant" />{isEnglish ? 'Squares with host plant records' : '食草の記録があるマス'}</li>}
-      {overlap && !detailed && <li className={item}>
-        <span aria-hidden="true" className="grid h-3 w-3 shrink-0 place-items-center" style={{ background: mapColors.plant }}>
-          <span className="h-2 w-2 rounded-full" style={{ background: mapColors.insect }} />
-        </span>{isEnglish ? 'Squares with both' : '両方の記録があるマス'}</li>}
-    </ul>
-    {note && <p>{note}</p>}
+    {overlap && !detailed && <span className="inline-flex items-center gap-1">
+      <span aria-hidden="true" className="grid h-3 w-3 place-items-center" style={{ background: mapColors.plant }}>
+        <span className="h-2 w-2 rounded-full" style={{ background: mapColors.insect }} />
+      </span>{isEnglish ? 'Both recorded' : '両方の記録'}
+    </span>}
+    {hasInsect && detailed && <span className="inline-flex items-center gap-1">
+      <span aria-hidden="true" className="h-3 w-3 rounded-full border-2 border-slate-300" style={{ background: mapColors.insect + '66' }} />
+      {isEnglish ? 'Obscured location' : '位置をぼかした記録'}
+    </span>}
+    {width > 0 && (!detailed || hasPlant) && <span>{isEnglish ? 'Grid ≈ ' + width + ' km' : '1マス約' + width + 'km四方'}</span>}
   </>;
 }
 
@@ -60,7 +51,7 @@ function keepFocusInside(event, element) {
   (event.shiftKey ? items.at(-1) : items[0])?.focus();
 }
 
-function TaxonLayer({ subject, map, bounds, detailed, isEnglish, onCoverage, onFocus, onFallback, onPick, pickerButton }) {
+function TaxonLayer({ subject, map, bounds, detailed, isEnglish, onCoverage, onFallback, onPick, pickerButton }) {
   const { kind, label: japaneseName } = subject;
   const query = taxonQuery(subject);
   const name = query?.name;
@@ -148,7 +139,7 @@ function TaxonLayer({ subject, map, bounds, detailed, isEnglish, onCoverage, onF
   // A name searched in Japanese has no Latin name in the catalogue. Show the one it matched.
   const scientific = vernacular ? result?.taxon?.name : name;
   const latin = text => text?.includes(' ') && text === scientific ? ' italic' : '';
-  return <div className="grid grid-cols-[3.5rem_minmax(0,1fr)_2.75rem] items-center gap-x-2 py-2">
+  return <div className="grid grid-cols-[3.5rem_minmax(0,1fr)] items-center gap-x-2 py-1.5">
     <label className="flex min-h-11 cursor-pointer flex-col items-center justify-center gap-1 text-center text-[11px] leading-tight text-ink-muted">
       <span className="flex items-center gap-1.5">
         <input type="checkbox" aria-label={toggleLabel ? label + ' · ' + toggleLabel : label} checked={visible} disabled={!id}
@@ -158,14 +149,14 @@ function TaxonLayer({ subject, map, bounds, detailed, isEnglish, onCoverage, onF
       </span>
       {role}{toggleLabel && <span>{toggleLabel}</span>}
     </label>
-    <div className="min-w-0">
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+    <div className="flex min-w-0 flex-wrap items-center justify-between gap-x-2">
+      <div className="flex min-w-0 max-w-full flex-wrap items-center gap-x-2 gap-y-0.5">
         {onPick ? <button type="button" ref={pickerButton} onClick={onPick} aria-haspopup="dialog"
           aria-label={(isEnglish ? 'Change ' + role.toLowerCase() : role + 'を変更') + '（' + label + '）'}
           className="relative inline-flex min-h-9 max-w-full items-center gap-1 rounded-md border border-line-strong bg-surface px-2 py-1 text-left font-semibold leading-snug text-ink before:absolute before:inset-x-0 before:-inset-y-1 before:content-[''] hover:bg-surface-raised">
           <span className={'min-w-0 break-words leading-snug' + latin(label)}>{label}</span><ChevronDownIcon aria-hidden="true" className="h-4 w-4 shrink-0" />
         </button> : <div className={'min-w-0 break-words font-semibold leading-snug text-ink' + latin(label)}>{label}</div>}
-        {scientific && scientific !== label && <div className={'min-w-0 break-words text-xs leading-snug text-ink-muted' + latin(scientific)}>{scientific}</div>}
+        {vernacular && scientific && scientific !== label && <div className={'min-w-0 break-words text-xs leading-snug text-ink-muted' + latin(scientific)}>{scientific}</div>}
       </div>
       {speciesWide && <div className="break-words text-xs leading-snug text-ink-muted">
         {isEnglish ? 'Records for ' + scopeName : '記録の対象は' + scopeName + 'です'}
@@ -175,7 +166,7 @@ function TaxonLayer({ subject, map, bounds, detailed, isEnglish, onCoverage, onF
           {id && (result?.count != null && !tileError) ? <a href={observationsLink(id)} target="_blank" rel="noopener noreferrer"
             aria-label={isEnglish ? (scopeName || label) + ' · Japanese records on iNaturalist' : (scopeName || label) + 'の国内記録をiNaturalistで見る'}
             title={speciesWide ? result.taxon.name : undefined}
-            className="inline-flex items-center gap-1 underline underline-offset-2">
+            className="inline-flex min-h-9 items-center gap-1 underline underline-offset-2">
             {speciesWide && (isEnglish ? scope + ' · ' : '種全体で')}{status}<ArrowTopRightOnSquareIcon aria-hidden="true" className="h-3.5 w-3.5" />
           </a> : status}
         </span>
@@ -191,11 +182,6 @@ function TaxonLayer({ subject, map, bounds, detailed, isEnglish, onCoverage, onF
         </a>}
       </div>
     </div>
-    {map && visible && extent && <button type="button" onClick={() => onFocus(extent)}
-      aria-label={isEnglish ? 'Fit map to ' + label + ' observations' : label + 'の観察範囲を表示'}
-      className="flex h-11 w-11 flex-col items-center justify-center gap-0.5 rounded-control text-[11px] font-medium leading-tight text-brand-700 hover:bg-surface-raised dark:text-brand-300">
-      <ViewfinderCircleIcon aria-hidden="true" className="h-5 w-5" />{isEnglish ? 'Fit' : '範囲'}
-    </button>}
   </div>;
 }
 
@@ -347,7 +333,7 @@ export default function ObservationMap({ subject, related, isEnglish }) {
   const filter = normalizeForSearch(search.trim());
   const options = related.filter(item => !filter || normalizeForSearch(item.label + ' ' + (item.scientificName || '')).includes(filter));
   const openPicker = () => { setSearch(''); dialog.current?.showModal(); };
-  const layerProps = { map, bounds, detailed, isEnglish, onFocus: extent => fitFrame.current?.(extent) };
+  const layerProps = { map, bounds, detailed, isEnglish };
   const title = isEnglish ? 'Observations in Japan' : '日本の観察記録マップ';
   const overlap = Boolean(primaryCoverage?.extent && comparisonCoverage?.extent && comparisonCoverage.key === comparison?.key);
   return <div style={isFullscreen ? { height: pageHeight } : undefined}>
@@ -406,14 +392,12 @@ export default function ObservationMap({ subject, related, isEnglish }) {
           </button>}
         </div>}
       </div>
-      <div className={'space-y-1 px-4 py-3 text-xs leading-5 text-ink-muted ' + (isFullscreen
+      <div className={'flex flex-wrap content-start items-center justify-between gap-x-2 gap-y-1 px-3 py-2 text-xs leading-5 text-ink-muted ' + (isFullscreen
         ? 'border-t border-line pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:col-start-2 sm:row-start-3 sm:border-l sm:border-t-0'
         : 'border-t border-line lg:col-start-2 lg:row-start-2 lg:border-l lg:border-t-0')}>
-        {zoom !== null && <MapKey kinds={[subject.kind, comparison?.kind]} overlap={overlap} detailed={detailed} zoom={zoom} isEnglish={isEnglish} />}
-        <p>{isEnglish ? 'These are records posted to iNaturalist, not the full range. A blank area does not mean the species is absent.'
-          : 'iNaturalistに投稿された記録で、分布の全体ではありません。空白の地域にも生息・生育している可能性があります。'}</p>
-        {!isFullscreen && <p className="hidden [@media(pointer:coarse)]:block">{isEnglish ? 'Move the map with two fingers, or open it full screen to use one.'
-          : '地図は2本指で動かせます。全画面では1本指で動かせます。'}</p>}
+        {zoom !== null && <MapKey hasInsect={subject.kind === 'insect' || comparison?.kind === 'insect'}
+          hasPlant={subject.kind === 'plant' || comparison?.kind === 'plant'} overlap={overlap} detailed={detailed} zoom={zoom} isEnglish={isEnglish} />}
+        {!isFullscreen && <span className="hidden [@media(pointer:coarse)]:block">{isEnglish ? 'Two fingers to pan' : '2本指で移動'}</span>}
         {baseError && <p role="status">{isEnglish ? 'Some base map tiles could not load. ' : '背景地図の一部を取得できませんでした。 '}
           <button type="button" className={actionStyle} onClick={() => setBaseAttempt(n => n + 1)}>{isEnglish ? 'Retry' : '再読み込み'}</button></p>}
       </div>
