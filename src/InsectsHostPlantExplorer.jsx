@@ -47,6 +47,7 @@ import { isPrerenderedHeadFor } from "./utils/prerenderedHead";
 import { buildExplorerSearchParams } from "./utils/explorerQueryParams";
 import { buildExplorerDetailContext } from "./utils/navState";
 import { countInsectLinkedPlants, mergePlantEntries } from "./utils/plantListMerge";
+import { SITE_POLICY_PATH } from "./utils/siteContact";
 import {
   trackCrossSearch,
   trackDetailSelection,
@@ -415,7 +416,6 @@ const InsectsHostPlantExplorer = memo(
     // サジェスト計算は毎打鍵ではなくdebounce後に行う（IME入力中のカクつき防止）
     const debouncedSuggestionTerm = useDebounce(activeSearchTerm, 150);
     const [isStickyHeaderVisible, setIsStickyHeaderVisible] = useState(false);
-    const [showAboutDetails, setShowAboutDetails] = useState(false);
     const [isDesktopLayout, setIsDesktopLayout] = useState(() => {
       if (typeof window === "undefined") return false;
       return window.matchMedia("(min-width: 1024px)").matches;
@@ -473,26 +473,8 @@ const InsectsHostPlantExplorer = memo(
         policySummary: isEnglish
           ? "This site publishes curated insect-plant relationship data compiled from field guides and academic literature. Please verify the original references for academic use."
           : "図鑑・文献ベースで整理した「昆虫と植物の関係データ」を公開しています。学術利用時は必ず原典をご確認ください。",
-        policyToggle: (open) => (isEnglish ? (open ? "Hide details" : "Show full policy") : (open ? "詳細を閉じる" : "詳細ポリシーを表示")),
-        introTitle: isEnglish ? "Introduction" : "はじめに",
-        introBody: isEnglish
-          ? "This site aims to make insect-plant relationships easier to browse. The published records are compiled by the site owner from existing field guides and academic references."
-          : "当サイトは、昆虫と植物の関係を、誰もが手軽に調べられるデータベースを目指して作成しています。掲載されている情報は、管理者が既存の図鑑や学術文献などを基にまとめたものです。",
-        disclaimerTitle: isEnglish ? "Disclaimer" : "免責事項",
-        disclaimerBody: isEnglish
-          ? "The data is curated carefully, but some cited literature may be old and some interpretations may still be imperfect. Please confirm the original references before using the data for research or other critical purposes."
-          : "データの正確性には細心の注意を払っておりますが、参照した文献が古かったり、解釈に誤りが含まれていたりする可能性があります。学術研究やその他重要な目的でデータを利用される場合は、必ずご自身で原典をご確認いただきますようお願いいたします。",
-        photosTitle: isEnglish ? "Photos" : "写真について",
-        photosBodyBeforeLink: isEnglish
-          ? "All photos on this site were taken by the site owner. Copyright remains with the owner. Reuse without permission is not allowed. For reuse requests, please contact us through"
-          : "掲載している写真は、すべて管理者自身が撮影したものです。写真の著作権は管理者に帰属します。無断での転載・利用は固くお断りいたします。写真の利用をご希望の場合は、",
-        photosBodyAfterLink: isEnglish ? "." : "よりお気軽にご連絡ください。",
-        contactTitle: isEnglish ? "Contact" : "お問い合わせ",
-        contactBodyBeforeLink: isEnglish
-          ? "Corrections and typo reports help improve the quality of the site. If you notice an issue, please send it through"
-          : "誤植・情報の修正依頼は、サイトの品質向上のために大変助かります。お気づきの点がありましたら、",
-        contactBodyAfterLink: isEnglish ? "." : "までお寄せください。",
-        formLinkLabel: isEnglish ? "this Google Form" : "こちらのGoogleフォーム",
+        // 免責事項・写真の利用・お問い合わせの本文は privacy.html（英語は #english）に一本化している
+        policyLink: isEnglish ? "About this site / Privacy policy" : "サイトについて・プライバシーポリシー",
         referencesTitle: isEnglish ? "Bibliography" : "出典一覧",
         bibliographyToggle: (open) => (isEnglish
           ? (open ? "Hide bibliography" : "Show bibliography")
@@ -501,9 +483,6 @@ const InsectsHostPlantExplorer = memo(
         instagramToggle: (open) => (isEnglish ? (open ? "Close Instagram" : "Open Instagram") : (open ? "Instagramを閉じる" : "Instagramを開く")),
         instagramUnavailable: isEnglish ? "Instagram posts are unavailable right now" : "Instagramの投稿を表示できません",
         instagramProfile: isEnglish ? "Open profile" : "プロフィールへ移動",
-        instagramCollapsedHint: isEnglish
-          ? 'Instagram is hidden. Use "Open Instagram" to expand it.'
-          : 'Instagramは現在非表示です。「Instagramを開く」から表示できます。',
         instagramIconAlt: isEnglish ? "Instagram icon" : "Instagramアイコン",
       }),
       [isEnglish],
@@ -1975,70 +1954,13 @@ const InsectsHostPlantExplorer = memo(
                       <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                         {infoUi.policySummary}
                       </p>
-                      <button
-                        type="button"
-                        onClick={() => setShowAboutDetails((v) => !v)}
-                        className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-300 transition-colors"
-                        aria-expanded={showAboutDetails}
+                      <a
+                        href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}${isEnglish ? "#english" : ""}`}
+                        className="mt-3 inline-flex min-h-[32px] items-center text-sm font-medium text-blue-700 underline underline-offset-2 hover:text-blue-800 dark:text-blue-300 dark:hover:text-blue-200"
                       >
-                        <span>{infoUi.policyToggle(showAboutDetails)}</span>
-                        <span className={`transition-transform duration-200 ${showAboutDetails ? "rotate-180" : ""}`}>⌄</span>
-                      </button>
+                        {infoUi.policyLink}
+                      </a>
                     </div>
-                    {showAboutDetails && (
-                      <div className="mt-4 space-y-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.introTitle}
-                          </p>
-                          <p>
-                            {infoUi.introBody}
-                          </p>
-                        </div>
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.disclaimerTitle}
-                          </p>
-                          <p>
-                            {infoUi.disclaimerBody}
-                          </p>
-                        </div>
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.photosTitle}
-                          </p>
-                          <p>
-                            {infoUi.photosBodyBeforeLink}{' '}
-                            <a
-                              href="https://docs.google.com/forms/d/e/1FAIpQLSfNf5n59JWmiYpH6ImyAQsIy00PK_fMk_lHVP5nbxzfwuoA4w/viewform?usp=header"
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 underline decoration-blue-300 hover:decoration-blue-500 transition-colors ml-1"
-                            >
-                              {infoUi.formLinkLabel}
-                            </a>
-                            {infoUi.photosBodyAfterLink}
-                          </p>
-                        </div>
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.contactTitle}
-                          </p>
-                          <p>
-                            {infoUi.contactBodyBeforeLink}{' '}
-                            <a
-                              href="https://docs.google.com/forms/d/e/1FAIpQLSfNf5n59JWmiYpH6ImyAQsIy00PK_fMk_lHVP5nbxzfwuoA4w/viewform?usp=header"
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 underline decoration-blue-300 hover:decoration-blue-500 transition-colors ml-1"
-                            >
-                              {infoUi.formLinkLabel}
-                            </a>
-                            {infoUi.contactBodyAfterLink}
-                          </p>
-                        </div>
-                      </div>
-                    )}
                   </section>
 
                   {/* 出典一覧 */}
@@ -2204,11 +2126,7 @@ const InsectsHostPlantExplorer = memo(
                               </div>
                             )}
                           </>
-                        ) : (
-                          <div className="rounded-lg border border-slate-200/80 dark:border-slate-600 bg-white/80 dark:bg-slate-800/70 p-3 text-xs text-slate-500 dark:text-slate-400">
-                            {infoUi.instagramCollapsedHint}
-                          </div>
-                        )}
+                        ) : null}
                       </div>
                     </div>
                   </div>

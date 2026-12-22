@@ -53,7 +53,11 @@ async function readLayout(tab, container, profile, english) {
   assert.ok(title.includes(compact(english ? profile.latin : profile.name)), 'expected species title: ' + title);
   const cardText = compact(await card.innerText());
   if (profile.type === 'moth') {
-    assert.match(cardText, english ? /Hostplantsandflowervisits/i : /食草・食樹\/訪花/);
+    // Without flower-visit records, one heading names the host plants and carries their count.
+    assert.match(cardText, english ? /^Hostplants\d+plants/i : /^食草・食樹\d+件/);
+    assert.doesNotMatch(cardText, english ? /flowervisits/i : /訪花/);
+    assert.equal(await card.locator('h3').filter({ hasText: english ? /^Host plants$/i : /^食草・食樹$/ }).count(), 0,
+      'the host-plant heading should appear once');
     assert.match(cardText, english ? /Quercuscrispula/i : /ミズナラ/);
   } else {
     assert.match(cardText, english ? /PlantProfile/i : /解説・植物情報/);
@@ -74,7 +78,7 @@ async function readLayout(tab, container, profile, english) {
     season: profile.type === 'moth' ? await body.locator('#adult-season h2').boundingBox() : null,
     header: await header.boundingBox(),
     heading: await heading.boundingBox(),
-    relatedHeading: profile.type === 'plant' ? await body.locator('#related-insects > h2').boundingBox() : null,
+    relatedHeading: profile.type === 'plant' ? await body.locator('#related-insects h2').first().boundingBox() : null,
     detailHeading: await card.locator('h2').first().boundingBox(),
     breadcrumb: await crumb.boundingBox(),
     photo: profile.image ? await image.boundingBox() : null,
@@ -83,9 +87,8 @@ async function readLayout(tab, container, profile, english) {
     assert.ok(boxes.relatedHeading && boxes.relatedHeading.y < boxes.detailHeading.y, 'related insects precede the profile');
   }
   if (!profile.image) {
-    assert.equal(await body.locator('#plant-photos img:visible').count(), 0, 'an unpictured species should have no hero image');
-    const photoPanel = await body.locator('#plant-photos').boundingBox();
-    assert.ok(!photoPanel || photoPanel.height < 100, 'an unpictured species should have no large empty frame');
+    assert.equal(await body.locator('#plant-photos').count(), 0, 'an unpictured species should have no hero image or empty frame');
+    assert.doesNotMatch(await body.innerText(), /写真はまだ登録されていません|No photographs/i, 'an unpictured species should have no photo notice');
   }
   const photoUrl = profile.image ? await image.evaluate(img => new URL(img.currentSrc).pathname) : '';
   const detailHeading = compact(await card.locator('h2').first().innerText());

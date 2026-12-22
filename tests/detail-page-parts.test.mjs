@@ -5,6 +5,7 @@ import test, { after, before } from 'node:test';
 import { pathToFileURL } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { build } from 'vite';
+import { hasFoodWebPlants } from '../src/utils/foodWebRelations.js';
 import { EMPTY_INSECT_FILTERS, buildPlantInsectEntries } from '../src/utils/plantInsectFilters.js';
 
 let directory;
@@ -88,4 +89,78 @@ test('科・出現月・写真の絞り込みは種数の多い植物だけに�
   assert.match(render(20, photo, { matchedCount: 0 }), /20種の中に条件に合う昆虫はいません。 絞り込みをリセット$/);
   assert.match(render(20, photo, { matchedCount: 0, photosPending: true }), /データを読み込み中です… 絞り込みをリセット$/);
   assert.match(render(20, photo, { matchedCount: 0, isPending: true, isEnglish: true }), /Loading data… Reset filters$/);
+});
+
+test('「すべて」の種数は、見出しと同じあいだは繰り返さず、絞り込みで変わったときに出す', () => {
+  const insects = Array.from({ length: 20 }, (_, index) => ({
+    id: `i${index}`, name: `虫${index}`, type: index < 12 ? 'moth' : 'butterfly', emergenceTime: index % 2 ? '6月' : '',
+    classification: { familyJapanese: index < 12 ? 'ヤガ科' : 'シジミチョウ科' }, _detail: false,
+  }));
+  const chips = (filters, isEnglish = false) => [...parts.renderFilterBar({
+    entries: buildPlantInsectEntries({ withoutPhoto: insects }), filters: { ...EMPTY_INSECT_FILTERS, ...filters }, matchedCount: 20, isEnglish,
+  }).matchAll(/<button[^>]*aria-pressed="[^"]*"[^>]*>([\s\S]*?)<\/button>/g)].map((match) => textOf(match[1])).slice(0, 3);
+  assert.deepEqual(chips({}), ['すべて', '蛾 12', '蝶 8']);
+  assert.deepEqual(chips({}, true), ['All', 'Moth 12', 'Butterfly 8']);
+  assert.deepEqual(chips({ group: 'moth' })[0], 'すべて');
+  assert.deepEqual(chips({ month: 6 }), ['すべて 10', '蛾 6', '蝶 4']);
+});
+
+test('食草だけの種は欄の見出し1つにまとめ、訪花・採集の記録があるときは区別を残す', () => {
+  const host = { name: 'ハンノキ', observationType: '文献', plantPart: '葉', lifeStage: '幼虫', reference: '図鑑' };
+  const flower = { name: 'ウツギ', observationType: '訪花', plantPart: '花', lifeStage: '成虫', reference: '図鑑' };
+  const collected = { name: 'アマシバ', observationType: '採集植物', reference: '図鑑' };
+  const render = (records, locale = 'ja') => {
+    const html = parts.renderHostPlantCard({ hostPlantsDetailed: records, locale });
+    const headingId = html.match(/<h2><span id="([^"]*)"/)[1];
+    return {
+      heading: html.match(/<h2><span[^>]*>([^<]*)/)[1],
+      count: html.match(/<b>([^<]*)<\/b>/)[1],
+      inner: [...html.matchAll(/<h3[^>]*>([^<]*)<\/h3>/g)].map((match) => match[1]),
+      isLabelled: html.includes(`data-plant-relation="host" aria-labelledby="${headingId}"`),
+      text: textOf(html),
+    };
+  };
+  const check = (records, expected, locale) => {
+    const { text, ...actual } = render(records, locale);
+    assert.deepEqual(actual, expected, text);
+  };
+  check([host], { heading: 'HOST', count: '1件', inner: [], isLabelled: true });
+  check([host], { heading: 'HOST', count: '1 plants', inner: [], isLabelled: true }, 'en');
+  check([host, flower], { heading: 'HOST / FLOWER', count: '', inner: ['食草・食樹', '成虫の訪花'], isLabelled: false });
+  check([flower], { heading: 'HOST / FLOWER', count: '', inner: ['成虫の訪花'], isLabelled: false });
+  check([host, collected], { heading: 'HOST', count: '', inner: ['食草・食樹', '採集植物'], isLabelled: false });
+  check([], { heading: 'HOST', count: '', inner: [], isLabelled: false });
+  assert.match(render([]).text, /食草情報なし/);
+});
+
+test('関係図の欄は、描く食草・訪花が1つでもある種にだけ出す', () => {
+  const host = { name: 'ハンノキ', observationType: '文献', plantPart: '葉', lifeStage: '幼虫' };
+  assert.equal(hasFoodWebPlants({ name: 'オオミズアオ', hostPlantsDetailed: [host] }), true);
+  assert.equal(hasFoodWebPlants({ name: 'オオミズアオ', hostPlants: ['ハンノキ'] }), true);
+  assert.equal(hasFoodWebPlants({ name: '訪花だけ', hostPlantsDetailed: [{ ...host, name: 'ウツギ', observationType: '訪花', plantPart: '花', lifeStage: '成虫' }] }), true);
+  assert.equal(hasFoodWebPlants({ name: '訪花だけ' }, { ウツギ: ['別の種', '訪花だけ'] }), true);
+  for (const hostPlantsDetailed of [
+    [], [{ ...host, name: '不明' }], [{ ...host, plantPart: '枯れ葉' }], [{ name: 'アマシバ', observationType: '採集植物' }],
+  ]) {
+    assert.equal(hasFoodWebPlants({ name: '記録なし', hostPlants: [], hostPlantsDetailed }, { ウツギ: ['別の種'] }), false, JSON.stringify(hostPlantsDetailed));
+  }
+  assert.equal(hasFoodWebPlants(null), false);
+});
+
+test('0件のときの解除ボタンは、押した結果が同じになるものを並べない', () => {
+  const labels = { resetAll: 'すべてリセット', searchOnlyClear: '検索のみクリア', clearSearch: '検索をクリア', clearFilters: 'フィルター解除' };
+  const buttons = (state) => [...parts.renderEmptyStateActions({ ...state, labels }).matchAll(/<button[^>]*>([^<]*)</g)].map((match) => match[1]);
+  assert.deepEqual(buttons({}), []);
+  assert.deepEqual(buttons({ hasSearch: true }), ['検索をクリア']);
+  assert.deepEqual(buttons({ hasFilters: true }), ['フィルター解除']);
+  assert.deepEqual(buttons({ hasGroup: true }), ['すべてリセット']);
+  assert.deepEqual(buttons({ hasSearch: true, hasFilters: true }), ['すべてリセット', '検索のみクリア']);
+  assert.deepEqual(buttons({ hasSearch: true, hasGroup: true }), ['すべてリセット', '検索のみクリア']);
+  assert.deepEqual(buttons({ hasFilters: true, hasGroup: true }), ['すべてリセット', 'フィルター解除']);
+});
+
+test('端末の共有を使えない環境では、代わりの共有方法を隠さない', () => {
+  const html = parts.renderShare({ url: 'https://example.com/', title: 't', text: 't' });
+  assert.match(html, /data-share-alternatives="true" class="contents"/);
+  assert.doesNotMatch(html, /<button/);
 });

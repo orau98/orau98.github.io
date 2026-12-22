@@ -22,11 +22,14 @@ const E = encodeURIComponent;
 // 画面ごとに「表示されるまで待つ文字」を決める
 export const PAGES = [
   { name: 'ピラカンサの旧URL', path: '/plant/' + E('ピラカンサ新') + '/?from=bookmark', waitFor: 'ルリカミキリ', formerPlant: true },
-  { name: 'ホトケノザの関係図', path: '/plant/' + E('ホトケノザ') + '/', waitFor: '関連する昆虫', network: { section: '#plant-network', neighbor: 'ユキヤナギアブラムシ' } },
+  { name: 'ホトケノザの関係図', path: '/plant/' + E('ホトケノザ') + '/', waitFor: '食草・寄主として利用する昆虫', network: { section: '#plant-network', neighbor: 'ユキヤナギアブラムシ' } },
   { name: 'ユキヤナギアブラムシの関係図', path: '/aphid/' + E('ユキヤナギアブラムシ') + '/', waitFor: '食草ネットワーク', network: { section: '#food-web', neighbor: 'ホトケノザ' } },
+  { name: '訪花だけの昆虫（ホソオビヒゲナガ）', path: '/moth/' + E('ホソオビヒゲナガ') + '/', waitFor: '食草・食樹 / 訪花', network: { section: '#food-web', neighbor: 'ハナウド' }, unpictured: true },
+  { name: '植物の記録がない昆虫（コナラキバガ）', path: '/moth/' + E('コナラキバガ') + '/', waitFor: '食草情報なし', unpictured: true, noNetwork: true },
+  { name: '昆虫の記録がない植物（ドクダミ）', path: '/plant/' + E('ドクダミ') + '/', waitFor: '関連する昆虫', unpictured: true, noNetwork: true },
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
-  { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true },
+  { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true, noContents: true },
   { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true, mothDetail: true },
   { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 18 },
   { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', '日本産蛾類標準図鑑 3', 'タニガワハンノキなど'] },
@@ -39,6 +42,9 @@ export const PAGES = [
   { name: '植物の詳細（クヌギ）', path: `/plant/${E('クヌギ')}/`, waitFor: 'クヌギ', opening: 'クヌギ', seo: true, plantTaxonomy: true },
   { name: '観察ガイド（コナラ）', path: `/plant/${E('コナラ')}/`, waitFor: '見つけた場所から虫を調べる', seo: true, observationGuide: true },
   { name: '検索（アゲハ）', path: `/?q=${E('アゲハ')}`, waitFor: '件が見つかりました' },
+  { name: '食草での検索（コナラ）', path: `/?q=${E('コナラ')}`, waitFor: '件が見つかりました', searchedPlant: 'コナラ' },
+  { name: '検索0件', path: `/?q=${E('該当なし')}`, waitFor: 'が見つかりません', emptyActions: ['検索をクリア'] },
+  { name: '検索と絞り込みで0件', path: `/?q=${E('該当なし')}&iphoto=has`, waitFor: 'が見つかりません', emptyActions: ['すべてリセット', '検索のみクリア'] },
   { name: '英語トップ', path: '/en/', waitFor: 'results', seo: true },
   { name: 'クイズ', path: '/quiz', waitFor: '問を始める', seo: true, quizFeedback: true },
 ];
@@ -76,11 +82,15 @@ const jsonLdTypeOf = (text) => {
   }
 };
 
-// 静的HTML（dist のファイル）から、比べる SEO 情報を取り出す
-function readStaticSeo(urlPath) {
+function readStaticHtml(urlPath) {
   let filePath = path.join(DIST, decodeURIComponent(new URL(urlPath, 'http://x').pathname));
   if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) filePath = path.join(filePath, 'index.html');
-  const html = fs.readFileSync(filePath, 'utf8');
+  return fs.readFileSync(filePath, 'utf8');
+}
+
+// 静的HTML（dist のファイル）から、比べる SEO 情報を取り出す
+function readStaticSeo(urlPath) {
+  const html = readStaticHtml(urlPath);
   const head = html.match(/<head[^>]*>([\s\S]*?)<\/head>/i)?.[1] || '';
   const attr = (tag, name) => decodeEntities(tag.match(new RegExp(`\\b${name}="([^"]*)"`))?.[1] || '');
   const tags = (pattern) => head.match(pattern) || [];
@@ -223,6 +233,53 @@ async function checkPage(browser, origin, page, viewport) {
       problems.push(`スクロール後に関係図と関連種を確認できない: ${error.message.split('\n')[0]}`);
     }
   }
+  if (page.unpictured) {
+    // 写真のない種・植物は、静的HTMLにもアプリの画面にも、写真欄や未登録の案内を出さない
+    const notice = /写真はまだ登録されていません|id="plant-photos"/;
+    if (notice.test(readStaticHtml(page.path)) || notice.test(await tab.locator('main').innerHTML())) {
+      problems.push('写真のない種に写真欄または未登録の案内が出ている');
+    }
+  }
+  if (page.noNetwork) {
+    try {
+      if (await tab.locator('#food-web, #plant-network').count()) problems.push('記録のない種に関係図の欄が出ている');
+      await tab.getByRole('button', { name: '目次を開く', exact: true }).click({ timeout: 5000 });
+      const items = await tab.locator('#fab-menu').getByRole('button').allInnerTexts();
+      if (!items.length || items.some((item) => /ネットワーク|写真/.test(item))) problems.push('目次に、ない欄の項目が出ている: ' + items.join('、'));
+    } catch (error) {
+      problems.push(`記録のない種の目次を確認できない: ${error.message.split('\n')[0]}`);
+    }
+  }
+  if (page.noContents && await tab.getByRole('button', { name: /目次/ }).count()) {
+    problems.push('項目のない一覧ページに目次ボタンが出ている');
+  }
+  if (page.searchedPlant) {
+    // 名前と「他N種」がカードの中に欠けずに入り、検索した植物が先頭に出ること
+    const cards = await tab.locator('#panel-insects article').evaluateAll((articles) => articles.map((article) => {
+      const card = article.getBoundingClientRect();
+      const host = Array.from(article.querySelectorAll('span[title="幼虫の食草・食樹"]'), (label) => label.parentElement)[0];
+      return {
+        name: article.querySelector('h3')?.innerText,
+        host: host?.innerText.replace(/^食草\s*/, '') || '',
+        clipped: Array.from(article.querySelectorAll('span')).filter((span) => /^他\d+種$/.test(span.innerText)).some((span) => {
+          const box = span.getBoundingClientRect();
+          return !box.width || box.right > card.right || box.bottom > card.bottom || span.parentElement.scrollHeight > span.parentElement.clientHeight + 1 && getComputedStyle(span.parentElement).overflow === 'hidden';
+        }),
+        band: /写真なし|写真はまだありません/.test(article.innerText),
+      };
+    }));
+    const listed = cards.filter(({ host }) => new RegExp(`(^|、)${page.searchedPlant}(、|\\s|$)`).test(host));
+    if (listed.length < 10 || listed.some(({ host }) => !host.startsWith(page.searchedPlant))) {
+      problems.push('検索した植物が食草の先頭に出ていない');
+    }
+    if (!cards.some(({ host }) => /他\d+種$/.test(host)) || cards.some(({ clipped }) => clipped)) problems.push('カードの「他N種」が切れている');
+    if (cards.some(({ band }) => band)) problems.push('写真のないカードに空の写真欄が残っている');
+  }
+  if (page.emptyActions) {
+    const actions = await tab.locator('main').getByRole('button', { name: /クリア$|リセット$|解除$/ }).allInnerTexts();
+    const emptyState = actions.filter((label) => /^(すべてリセット|検索のみクリア|検索をクリア|フィルター解除)$/.test(label.trim()));
+    if (emptyState.join() !== page.emptyActions.join()) problems.push('0件のときの解除ボタンが条件に合っていない: ' + emptyState.join('、'));
+  }
   if (page.seo) {
     const expected = readStaticSeo(page.path);
     const rendered = await tab.evaluate(() => {
@@ -362,20 +419,27 @@ async function checkPage(browser, origin, page, viewport) {
     }
   }
   if (page.observationGuide) {
-    const jump = tab.getByRole('link', { name: '虫の記録へ', exact: true });
-    const links = tab.locator('[data-plant-observation-guide] a');
-    if (await jump.getAttribute('href', { timeout: 3000 }).catch(() => null) !== `${page.path}#related-insects` ||
-        !(await links.allTextContents()).includes('ヒロバクロサンカクモンヒメハマキ')) {
-      problems.push('コナラの観察ガイドに記録への導線またはドングリの掲載例がない');
-    } else {
-      await jump.click();
-      try {
-        await tab.waitForFunction(() => location.hash === '#related-insects' &&
-          document.querySelector('#related-insects').getBoundingClientRect().top < innerHeight,
-        null, { timeout: 4000 });
-      } catch {
-        problems.push('虫の記録へのリンクで関連昆虫の一覧に移動できない');
+    try {
+      // 観察ガイドと昆虫の一覧は植物名のすぐ下に続くので、ページ内リンクは置かない
+      const related = tab.locator('#related-insects');
+      const guide = related.locator('[data-plant-observation-guide]');
+      if (!(await guide.locator('a').allTextContents()).includes('ヒロバクロサンカクモンヒメハマキ')) {
+        problems.push('コナラの観察ガイドにドングリの掲載例がない');
       }
+      if (await tab.locator('main a[href$="#related-insects"]').count()) problems.push('すぐ下の昆虫の一覧へ移動するリンクが残っている');
+      // 一覧の見出しは関係ごとに1つ。種数は見出しにだけ出し、「すべて」では繰り返さない
+      const heading = related.getByRole('heading', { name: /^食草・寄主として利用する昆虫\s*[(（]\d+種[)）]$/ });
+      const all = related.locator('[data-plant-relation="host"]').getByRole('button', { name: /^すべて/ });
+      if (await heading.count() !== 1 || await related.getByRole('heading', { name: '関連する昆虫' }).count() ||
+          (await all.innerText()).trim() !== 'すべて') {
+        problems.push('関連昆虫の見出しまたは種数が重複している');
+      }
+      const [guideBox, headingBox] = [await guide.boundingBox(), await heading.boundingBox()];
+      if (!guideBox || !headingBox || headingBox.y < guideBox.y + guideBox.height || headingBox.y - guideBox.y - guideBox.height > 80) {
+        problems.push('観察ガイドの直後に関連昆虫の一覧が続いていない');
+      }
+    } catch (error) {
+      problems.push(`観察ガイドと関連昆虫の見出しを確認できない: ${error.message.split('\n')[0]}`);
     }
     try {
       const list = tab.locator('#related-insects [data-plant-relation="host"]');

@@ -48,13 +48,32 @@ export async function checkMobileResults(browser, origin) {
       const result = await cards.evaluateAll(countVisible);
       console.log('[mobile-results]', JSON.stringify(result));
       assert.equal(result.cards, 24);
+      assert.ok(result.visible >= 10, 'コナラの表示件数が少なすぎます');
+      assert.equal(result.withName, result.visible);
+      assert.ok(result.overflow <= 1);
     }
+    // Stub only the OS boundary. Never open an actual share sheet or post anything.
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'share', { value: async () => {
+        throw new DOMException('Unavailable', 'NotAllowedError');
+      } });
+    });
     for (const [group, name, graph] of [['moth', 'コナラキバガ', '#food-web'], ['plant', 'ドクダミ', '#plant-network']]) {
       await page.goto(origin + '/' + group + '/' + encodeURIComponent(name) + '/');
       const body = page.locator('main [data-route-page]');
       await body.getByText('このページを共有', { exact: true }).first().waitFor();
       const info = { name, graph: await body.locator(graph).count(), missingPhoto: (await body.innerText()).includes('写真はまだ登録されていません'), top: Math.round((await body.locator('h1').first().boundingBox()).y) };
       console.log('[mobile-profile]', JSON.stringify(info));
+      assert.equal(info.graph, 0);
+      assert.equal(info.missingPhoto, false);
+      const share = body.locator('#share');
+      const fallback = share.locator('[data-share-alternatives] button').first();
+      const native = share.getByRole('button', { name: '端末の共有メニューで共有' });
+      await native.waitFor();
+      assert.equal(await fallback.isVisible(), false);
+      await native.tap();
+      await fallback.waitFor({ state: 'visible', timeout: 5000 });
+      console.log('[share-fallback]', name, 'ok');
     }
   } finally {
     await context.close();

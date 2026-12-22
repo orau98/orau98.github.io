@@ -1,4 +1,4 @@
-import React, { useMemo, useCallback, useRef } from 'react';
+import React, { useMemo, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
   formatInsectScientificNameReact,
@@ -33,13 +33,99 @@ import { buildMoreLabel } from '../utils/hostVisitStyle';
 import {
   CARD_PLANT_PREVIEW_CAP,
   buildPlantDisplayData,
+  orderPlantsByQuery,
 } from '../utils/insectCardData';
+import { countFittingNames, getNameLineWidths } from '../utils/cardNameFit';
 import { cleanPlantName } from '../utils/hostResource.js';
+
+// 食草・訪花のラベルと、その幅（右の余白を含む。rem）
+const PLANT_LABELS = {
+  host: {
+    ja: { text: '食草', title: '幼虫の食草・食樹', width: 2.65 },
+    en: { text: 'Host', title: 'Larval host plants', width: 2.85 },
+    chip: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300',
+    text: 'text-emerald-700 dark:text-emerald-300',
+  },
+  flower: {
+    ja: { text: '訪花', title: '成虫の訪花植物', width: 2.65 },
+    en: { text: 'Flower', title: 'Flower-visit plants (adults)', width: 3.5 },
+    chip: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300',
+    text: 'text-rose-700 dark:text-rose-300',
+  },
+};
+
+// カードの食草・訪花の1欄。名前は lines 行に入るだけ出し、残りは「他N種」にまとめる（どちらも途中で切らない）。
+// 2列に並ぶスマホでは幅が狭いので、2行目はラベルの下から始めて行の幅を使い切る
+const CardPlantRow = ({ kind, names, lines, column, isEnglish, locale }) => {
+  const label = PLANT_LABELS[kind][isEnglish ? 'en' : 'ja'];
+  const moreLabel = (count) => buildMoreLabel(count, isEnglish);
+  const visibleCount = countFittingNames(names, {
+    lineWidths: getNameLineWidths(column.width, {
+      lines,
+      chrome: column.isWide ? 1.625 : 1.375,
+      lead: label.width,
+      indent: column.isWide,
+      textSize: column.isWide ? 0.875 : 0.75,
+    }),
+    max: CARD_PLANT_PREVIEW_CAP,
+    separator: isEnglish ? ', ' : '、',
+    moreLabel,
+  });
+  return (
+    <div className="leading-snug sm:flex sm:items-start sm:space-x-2">
+      {/* マークだけでは意味が伝わらないため「食草」と文字で示す */}
+      <span
+        className={`mr-1.5 inline-flex flex-shrink-0 items-center rounded-full px-1.5 py-px text-[11px] font-bold leading-4 sm:mr-0 sm:mt-0.5 ${PLANT_LABELS[kind].chip}`}
+        title={label.title}
+      >
+        {label.text}
+      </span>
+      <span className="leading-snug text-slate-600 dark:text-slate-300">
+        {names.length > 0
+          ? renderLocalizedScientificNameListReact(names.slice(0, visibleCount), locale)
+          : (isEnglish ? 'No plant record' : '情報なし')}
+        {names.length > visibleCount && (
+          <>
+            {' '}
+            <span className="whitespace-nowrap text-slate-500 dark:text-slate-400">{moreLabel(names.length - visibleCount)}</span>
+          </>
+        )}
+      </span>
+    </div>
+  );
+};
+
+// コンパクト表示の食草・訪花の1行
+const CompactPlantRow = ({ kind, names, max, column, isEnglish, locale }) => {
+  const label = PLANT_LABELS[kind][isEnglish ? 'en' : 'ja'];
+  const moreLabel = (count) => `${isEnglish ? ' ' : '…'}${buildMoreLabel(count, isEnglish)}`;
+  const visibleCount = countFittingNames(names, {
+    lineWidths: getNameLineWidths(column.width, {
+      lines: 1,
+      chrome: column.isWide ? 8.375 : 7.375,
+      lead: label.width,
+      textSize: 0.875,
+    }),
+    max,
+    separator: isEnglish ? ', ' : '、',
+    moreLabel,
+  });
+  return (
+    <p>
+      <span className={`font-semibold ${PLANT_LABELS[kind].text}`}>{label.text}:</span>{' '}
+      {renderLocalizedScientificNameListReact(names.slice(0, visibleCount), locale)}
+      {names.length > visibleCount && <span className="whitespace-nowrap">{moreLabel(names.length - visibleCount)}</span>}
+    </p>
+  );
+};
+
+const UNMEASURED_COLUMN = { width: 0, isWide: false };
 
 // 一覧の1カード（カード/コンパクト両表示）。
 // 表示用データ整形は utils/insectCardData、画像ファイル名の解決は
 // 親（useInsectImageMap）が済ませたものを imageFilename として受け取る。
-const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false, imageFilename, plantDetails = {}, locale = 'ja', viewMode = 'cards' }) => {
+// searchQuery は一覧の検索語の解釈結果、column は1列の幅（useCardColumn）
+const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false, imageFilename, plantDetails = {}, locale = 'ja', viewMode = 'cards', searchQuery = null, column = UNMEASURED_COLUMN }) => {
   const location = useLocation();
   const isEnglish = isEnglishLocale(locale);
   const imgRef = useRef(null);
@@ -118,21 +204,19 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
         fallback: normalized,
       });
     };
+    // 植物名で検索したときは、その植物が「他N種」に隠れないよう先頭に出す
+    const toDisplayNames = (names) => orderPlantsByQuery(
+      names.map((name) => ({ name, label: toDisplayName(name) })).filter(({ label }) => label),
+      searchQuery,
+    ).map(({ label }) => label);
     return {
-      hostNames: plantDisplay.hostNames.map(toDisplayName).filter(Boolean),
-      flowerNames: plantDisplay.flowerNames.map(toDisplayName).filter(Boolean),
+      hostNames: toDisplayNames(plantDisplay.hostNames),
+      flowerNames: toDisplayNames(plantDisplay.flowerNames),
     };
-  }, [plantDetails, plantDisplay.flowerNames, plantDisplay.hostNames, isEnglish]);
+  }, [plantDetails, plantDisplay.flowerNames, plantDisplay.hostNames, isEnglish, searchQuery]);
+  const { hostNames, flowerNames } = localizedPlantDisplay;
   const seasonText = useMemo(() => getInsectSeasonText(moth), [moth]);
   const linkedPlantCount = plantDisplay.hostNames.length + plantDisplay.flowerNames.length;
-  const visibleHostNames = localizedPlantDisplay.hostNames.slice(0, 3);
-  const visibleFlowerNames = localizedPlantDisplay.flowerNames.slice(0, 2);
-  const extraHostCount = Math.max(0, localizedPlantDisplay.hostNames.length - visibleHostNames.length);
-  const extraFlowerCount = Math.max(0, localizedPlantDisplay.flowerNames.length - visibleFlowerNames.length);
-  const moreLabel = useCallback(
-    (value) => `${isEnglish ? ' ' : '…'}${buildMoreLabel(value, isEnglish)}`,
-    [isEnglish],
-  );
 
   // Error boundary for individual moth items
   if (!moth) {
@@ -204,19 +288,11 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
                 </div>
               </div>
               <div className="mt-2 space-y-1 text-sm text-slate-600 dark:text-slate-300">
-                {localizedPlantDisplay.hostNames.length > 0 && (
-                  <p className="line-clamp-1">
-                    <span className="font-semibold text-emerald-700 dark:text-emerald-300">{isEnglish ? 'Host:' : '食草:'}</span>{' '}
-                    {renderLocalizedScientificNameListReact(visibleHostNames, locale)}
-                    {extraHostCount > 0 && moreLabel(extraHostCount)}
-                  </p>
+                {hostNames.length > 0 && (
+                  <CompactPlantRow kind="host" names={hostNames} max={3} column={column} isEnglish={isEnglish} locale={locale} />
                 )}
-                {localizedPlantDisplay.flowerNames.length > 0 && (
-                  <p className="line-clamp-1">
-                    <span className="font-semibold text-rose-700 dark:text-rose-300">{isEnglish ? 'Flower:' : '訪花:'}</span>{' '}
-                    {renderLocalizedScientificNameListReact(visibleFlowerNames, locale)}
-                    {extraFlowerCount > 0 && moreLabel(extraFlowerCount)}
-                  </p>
+                {flowerNames.length > 0 && (
+                  <CompactPlantRow kind="flower" names={flowerNames} max={2} column={column} isEnglish={isEnglish} locale={locale} />
                 )}
                 {seasonText && (
                   <p className="line-clamp-1 text-xs text-slate-500 dark:text-slate-400">
@@ -240,9 +316,9 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
         className="block relative z-0 h-full"
       >
         <div className="flex flex-col h-full">
-          {/* Enhanced Image section - full card width */}
-          <div className="w-full relative overflow-hidden rounded-t-[10px] -mx-[2px] -mt-[2px]">
-            {hasImageFilename ? (
+          {/* 写真は、ある種だけカードの幅いっぱいに出す。写真のない種は名前から始める */}
+          {hasImageFilename && (
+            <div className="w-full relative overflow-hidden rounded-t-[10px] -mx-[2px] -mt-[2px]">
               <div className="relative w-full aspect-[4/3]">
                 {isVisible ? (
                   <ImageWithFallback
@@ -296,20 +372,8 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
                   )}
                 </div>
               </div>
-            ) : null}
-            
-            {/* 写真のない種（昆虫の約9割）は大きな灰色の枠を並べず、細い帯で示す */}
-            {!hasImageFilename && (
-              <div className="flex h-9 w-full items-center gap-2 bg-gradient-to-r from-slate-100 to-slate-200/70 px-2.5 text-slate-400 dark:from-slate-700 dark:to-slate-800 dark:text-slate-500 sm:h-11 sm:px-4">
-                <SubjectSilhouette subject={resolvePlaceholderSubject(moth.type)} className="h-5 w-5 flex-shrink-0" />
-                <span className="truncate text-xs font-semibold text-slate-500 dark:text-slate-400">
-                  <span className="sm:hidden">{isEnglish ? 'No photo' : '写真なし'}</span>
-                  <span className="hidden sm:inline">{isEnglish ? 'No photo yet' : '写真はまだありません'}</span>
-                </span>
-              </div>
-            )}
-            
-          </div>
+            </div>
+          )}
           
           {/* Enhanced Content section */}
           <div className="flex flex-col flex-grow p-2.5 sm:p-3">
@@ -335,54 +399,18 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
 
             {/* 食草・訪花はヘッダー直下に上詰めで配置（下詰めだと行数差で開始位置がカードごとにずれる） */}
             <div className="mb-1 space-y-1 text-xs sm:mb-2 sm:space-y-1.5 sm:text-sm">
-              {plantDisplay.hostNames.length > 0 && (
-                <div className="flex items-start space-x-1.5 sm:space-x-2">
-                  {/* マークだけでは意味が伝わらないため「食草」と文字で示す */}
-                  <span
-                    className="inline-flex flex-shrink-0 items-center rounded-full bg-emerald-100 px-1.5 py-px text-[11px] font-bold leading-4 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 mt-0.5"
-                    title={isEnglish ? 'Larval host plants' : '幼虫の食草・食樹'}
-                  >
-                    {isEnglish ? 'Host' : '食草'}
-                  </span>
-                  <span className="line-clamp-1 leading-snug text-slate-600 dark:text-slate-300 sm:line-clamp-2">
-                    {renderLocalizedScientificNameListReact(localizedPlantDisplay.hostNames.slice(0, CARD_PLANT_PREVIEW_CAP), locale)}
-                    {localizedPlantDisplay.hostNames.length > CARD_PLANT_PREVIEW_CAP && (
-                      <span className="text-slate-500 dark:text-slate-400">
-                        {' '}{buildMoreLabel(localizedPlantDisplay.hostNames.length - CARD_PLANT_PREVIEW_CAP, isEnglish)}
-                      </span>
-                    )}
-                  </span>
-                </div>
+              {(hostNames.length > 0 || flowerNames.length === 0) && (
+                <CardPlantRow kind="host" names={hostNames} lines={2} column={column} isEnglish={isEnglish} locale={locale} />
               )}
-
-              {plantDisplay.flowerNames.length > 0 && (
-                <div className="flex items-start space-x-1.5 sm:space-x-2">
-                  <span
-                    className="inline-flex flex-shrink-0 items-center rounded-full bg-rose-100 px-1.5 py-px text-[11px] font-bold leading-4 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300 mt-0.5"
-                    title={isEnglish ? "Flower-visit plants (adults)" : "成虫の訪花植物"}
-                  >
-                    {isEnglish ? 'Flower' : '訪花'}
-                  </span>
-                  <span className="line-clamp-1 leading-snug text-slate-600 dark:text-slate-300 sm:line-clamp-2">
-                    {renderLocalizedScientificNameListReact(localizedPlantDisplay.flowerNames.slice(0, CARD_PLANT_PREVIEW_CAP), locale)}
-                    {localizedPlantDisplay.flowerNames.length > CARD_PLANT_PREVIEW_CAP && (
-                      <span className="text-slate-500 dark:text-slate-400">
-                        {' '}{buildMoreLabel(localizedPlantDisplay.flowerNames.length - CARD_PLANT_PREVIEW_CAP, isEnglish)}
-                      </span>
-                    )}
-                  </span>
-                </div>
-              )}
-
-              {localizedPlantDisplay.hostNames.length === 0 && localizedPlantDisplay.flowerNames.length === 0 && (
-                <div className="flex items-start space-x-1.5 sm:space-x-2">
-                  <span className="inline-flex flex-shrink-0 items-center rounded-full bg-emerald-100 px-1.5 py-px text-[11px] font-bold leading-4 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 mt-0.5">
-                    {isEnglish ? 'Host' : '食草'}
-                  </span>
-                  <span className="text-slate-600 dark:text-slate-300 leading-snug">
-                    {isEnglish ? 'No plant record' : '情報なし'}
-                  </span>
-                </div>
+              {flowerNames.length > 0 && (
+                <CardPlantRow
+                  kind="flower"
+                  names={flowerNames}
+                  lines={column.isWide || hostNames.length === 0 ? 2 : 1}
+                  column={column}
+                  isEnglish={isEnglish}
+                  locale={locale}
+                />
               )}
             </div>
 

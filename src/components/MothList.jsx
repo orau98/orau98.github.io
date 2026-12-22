@@ -4,7 +4,9 @@ import { useNavigationType } from 'react-router-dom';
 import useDebounce from '../hooks/useDebounce';
 import useInsectImageMap from '../hooks/useInsectImageMap';
 import useInsectListParams from '../hooks/useInsectListParams';
+import useCardColumn from '../hooks/useCardColumn';
 import MothListItem from './MothListItem';
+import EmptyStateActions from './EmptyStateActions';
 import { buildPlantDisplayData } from '../utils/insectCardData';
 import Pagination from './Pagination';
 import ListFilterPanel from './ListFilterPanel';
@@ -352,7 +354,9 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   const filtersPanelId = `${filterIdBase}-filters`;
 
   const hasSearchQuery = searchQuery.length > 0;
-  const hasFilterCriteria = hostFilter !== 'all' || !!familyFilter || !!genusFilter || !!emergenceFilter || !!seasonFilter || photoFilter === 'has' || !!classificationFilter || !!groupFilter;
+  // 「フィルター解除」で外れる条件。昆虫のグループの切替は含まない
+  const hasNonGroupFilter = hostFilter !== 'all' || !!familyFilter || !!genusFilter || !!emergenceFilter || !!seasonFilter || photoFilter === 'has' || !!classificationFilter;
+  const hasFilterCriteria = hasNonGroupFilter || !!groupFilter;
   const hasAnyCriteria = hasFilterCriteria || hasSearchQuery;
   const seasonLabels = useMemo(() => ({
     spring: ui.spring,
@@ -583,6 +587,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   }, [moths]);
 
   const parsedSearch = useMemo(() => parseSearchQuery(debouncedSearchTerm), [debouncedSearchTerm]);
+  const [cardGridRef, cardColumn] = useCardColumn();
 
   // 検索語以外の条件で絞った結果（検索語は下の criteriaFilteredMoths で絞る）
   const nonSearchFilteredMoths = useMemo(() => {
@@ -1041,7 +1046,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
           hasAnyCriteria={hasAnyCriteria}
           filteredByLabel={ui.filteredBy}
           activeFilters={activeFilters}
-          onResetAll={resetAll}
+          onResetAll={mobileInline || currentMoths.length > 0 ? resetAll : undefined}
           resetAllLabel={ui.resetAll}
           getClearFilterLabel={(type) =>
             isEnglish ? `Clear ${type} filter` : `${type}フィルターを解除`
@@ -1197,7 +1202,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
               ))}
             </div>
           ) : currentMoths.length > 0 ? (
-            <div className={viewMode === 'compact' ? 'grid grid-cols-1 gap-3' : 'grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4'}>
+            <div ref={cardGridRef} className={viewMode === 'compact' ? 'grid grid-cols-1 gap-3' : 'grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4'}>
               {currentMoths.map((moth, index) => {
                 try {
                   return (
@@ -1220,6 +1225,8 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
                           plantDetails={plantDetails}
                           locale={locale}
                           viewMode={viewMode}
+                          searchQuery={parsedSearch}
+                          column={cardColumn}
                         />
                       </div>
                     </React.Fragment>
@@ -1272,44 +1279,15 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
                   </button>
                 ))}
               </div>
-              {hasAnyCriteria && (
-                <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-                  <button
-                    type="button"
-                    onClick={resetAll}
-                    className="ui-btn ui-btn-secondary"
-                  >
-                    {ui.resetAll}
-                  </button>
-                  {hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.searchOnlyClear}
-                    </button>
-                  )}
-                  {hasSearchQuery && !hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearSearch}
-                    </button>
-                  )}
-                  {!hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearFilters}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearFilters}
-                    </button>
-                  )}
-                </div>
-              )}
+              <EmptyStateActions
+                hasSearch={hasSearchQuery}
+                hasFilters={hasNonGroupFilter}
+                hasGroup={Boolean(groupFilter)}
+                labels={ui}
+                onResetAll={resetAll}
+                onClearSearch={clearSearch}
+                onClearFilters={clearFilters}
+              />
             </div>
           )}
         </div>
