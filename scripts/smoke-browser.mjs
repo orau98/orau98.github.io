@@ -11,6 +11,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright';
+import { checkMapPhone } from './lib/mapMobileSmoke.mjs';
 import { runDisplaySmoke } from './lib/displaySmoke.mjs';
 import { checkCollectionEvidence } from './lib/collectionSmoke.mjs';
 
@@ -781,6 +782,7 @@ async function checkObservationMaps(browser, origin) {
         await section.locator('img[src*="taxon_id=159288"]').count()) throw new Error('ラミーと広義の種の記録が区別されていない');
       await speciesToggle.check();
       await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=159288"]').first().waitFor();
+      if (insectPage) await checkMapPhone(tab, origin);
     } finally {
       await context.close();
     }
