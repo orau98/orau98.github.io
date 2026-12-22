@@ -35,7 +35,7 @@ test('詳細ページの戻るリンクは、行き先に合った文言を日�
   assert.deepEqual(render({ from: '/en/moth/x/' }, true), ['/en/moth/x/', 'Back Previous page']);
 });
 
-test('食草の全行が同じ出典1件なら見出しの下に一度だけ示し、行ごとの頁と備考は残す', () => {
+test('同じ文献でも食草ごとに出典を示し、頁・備考の有無でボタンの種類を変えない', () => {
   const book = '日本産蛾類標準図鑑1';
   const record = (name, overrides) => ({ name, observationType: '文献', reference: book, ...overrides });
   const render = (records, locale = 'ja') => {
@@ -47,10 +47,13 @@ test('食草の全行が同じ出典1件なら見出しの下に一度だけ示�
     record('ハンノキ'), record('ブナ科'),
     record('クスノキ', { notes: '該当頁 28' }), record('コナラ', { notes: '栽培' }),
   ]);
-  assert.equal(shared.text.split('出典（全4件共通）').length, 2);
-  assert.match(shared.text, /出典（全4件共通） \S+（編） \(2011\) 日本産蛾類標準図鑑 1/);
-  assert.deepEqual(shared.toggles.sort(), ['クスノキの記録の詳細', 'コナラの記録の詳細']);
-  assert.match(render([record('ハンノキ'), record('コナラ')], 'en').text, /Source \(all 2 plants\)/);
+  assert.doesNotMatch(shared.text, /件共通|記録の詳細/);
+  assert.deepEqual(shared.toggles.sort(), [
+    'ハンノキの出典 1件', 'ブナ科の出典 1件', 'クスノキの出典 1件', 'コナラの出典 1件',
+  ].sort());
+  const en = render([record('ハンノキ'), record('コナラ', { notes: '該当頁 28' })], 'en');
+  assert.doesNotMatch(en.text, /Source \(all|Record details/);
+  assert.deepEqual(en.toggles.sort(), ['コナラ: Sources (1)', 'ハンノキ: Sources (1)']);
 
   // 別の文献・出典のない記録が混ざるとき、1件だけのときは、これまでどおり行ごとに示す
   for (const [records, toggles] of [

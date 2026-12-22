@@ -26,9 +26,9 @@ export const PAGES = [
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
   { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true },
-  { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true, commonSource: true },
-  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '28頁'] },
-  { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', 'タニガワハンノキなど'] },
+  { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true, mothDetail: true },
+  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 18 },
+  { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', '日本産蛾類標準図鑑 3', 'タニガワハンノキなど'] },
   { name: '昆虫の初期表示（アトジロキリガ）', path: `/moth/${E('アトジロキリガ')}/`, waitFor: '発生時期', opening: 'アトジロキリガ', seo: true },
   { name: '発生時期の記録と出典（ウスバフユシャク）', path: `/moth/${E('ウスバフユシャク')}/`, waitFor: '発生時期', seasonSources: true },
   { name: '年をまたぐ発生時期（チャマダラキリガ）', path: `/moth/${E('チャマダラキリガ')}/`, waitFor: '発生時期', seasonMonths: [11, 12, 1, 2, 3], seasonText: /11月頃に羽化し、翌年3月頃まで見られる/ },
@@ -296,7 +296,7 @@ async function checkPage(browser, origin, page, viewport) {
       problems.push(`植物詳細上部の分類を確認できない: ${error.message.split('\n')[0]}`);
     }
   }
-  if (page.commonSource || page.observationGuide) {
+  if (page.mothDetail || page.observationGuide) {
     const isPlant = page.observationGuide;
     const route = tab.locator('main [data-route-page]');
     const quiz = route.locator(isPlant ? 'a[href*="focusPlant="]' : 'a[href*="focusInsect="]');
@@ -306,7 +306,7 @@ async function checkPage(browser, origin, page, viewport) {
       problems.push('種別のクイズへのリンクが関係図より後に1か所だけ表示されていない');
     }
   }
-  if (page.commonSource) {
+  if (page.mothDetail) {
     const family = tab.locator('main [data-route-page] a[href*="classification="]').filter({ hasText: 'ヤママユガ科' });
     if (await family.count() !== 1 || !await family.isVisible() ||
         new URL(await family.getAttribute('href'), origin).searchParams.get('classification') !== 'ヤママユガ科') {
@@ -314,11 +314,14 @@ async function checkPage(browser, origin, page, viewport) {
     }
     try {
       const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
+      const toggle = hosts.getByRole('button', { name: 'ハンノキの出典 1件', exact: true });
+      await toggle.click({ timeout: 10000 });
       const citation = hosts.locator('a[href*="405403845X"]');
-      await citation.waitFor({ timeout: 10000 });
-      if (!/岸田/.test(await citation.innerText()) || await hosts.getByRole('button', { name: /の出典/ }).count()) {
-        problems.push('食草全件で同じ出典を1か所にまとめていない');
+      await citation.waitFor({ timeout: 5000 });
+      if (!/岸田/.test(await citation.innerText()) || await hosts.getByText(/件共通/).count()) {
+        problems.push('ハンノキの出典から対応する文献を確認できない');
       }
+      await toggle.click({ timeout: 5000 });
       // 詳細ページへ直接来た場合、植物から昆虫へ一度戻った後は一覧へ抜けられること。
       await hosts.getByRole('link', { name: 'ハンノキ', exact: true }).click({ timeout: 5000 });
       await tab.waitForURL(origin + '/plant/' + E('ハンノキ') + '/', { timeout: 10000 });
@@ -330,20 +333,29 @@ async function checkPage(browser, origin, page, viewport) {
         problems.push('昆虫詳細から一覧へ戻るリンクが植物詳細を指している');
       }
     } catch (error) {
-      problems.push(`食草の共通出典と詳細間の戻り先を確認できない: ${error.message.split('\n')[0]}`);
+      problems.push(`食草の個別出典と詳細間の戻り先を確認できない: ${error.message.split('\n')[0]}`);
     }
   }
   if (page.hostDetail) {
     try {
-      const [plant, expected] = page.hostDetail;
+      const [plant, publication, expected] = page.hostDetail;
       const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
-      const toggle = hosts.getByRole('button', { name: plant + 'の記録の詳細', exact: true });
-      await toggle.click({ timeout: 10000 });
-      const panel = hosts.locator(`[id="${await toggle.getAttribute('aria-controls')}"]`);
-      if (!(await panel.innerText({ timeout: 5000 })).includes(expected) ||
-          await panel.locator('a').count() || await hosts.getByText(/出典（全\d+件共通）/).count() !== 1) {
-        problems.push('共通の出典と各植物の頁・備考が正しく分かれていない');
+      const toggle = hosts.getByRole('button', { name: plant + 'の出典 1件', exact: true });
+      await toggle.waitFor({ timeout: 10000 });
+      if (await hosts.getByRole('button', { name: /記録の詳細/ }).count() ||
+          await hosts.getByText(/件共通/).count() ||
+          (page.hostCount && await hosts.getByRole('button', { name: /の出典 1件$/ }).count() !== page.hostCount)) {
+        problems.push('各食草の行に出典が表示されていない');
       }
+      await toggle.click({ timeout: 5000 });
+      const panel = hosts.locator(`[id="${await toggle.getAttribute('aria-controls')}"]`);
+      const text = await panel.innerText({ timeout: 5000 });
+      if (!await panel.isVisible() || !text.includes(publication) || !text.includes(expected) ||
+          await panel.locator('a[href]').count() !== 1) {
+        problems.push('植物の出典を開くと書名・文献リンクと頁または備考が一緒に表示されない');
+      }
+      await toggle.click({ timeout: 5000 });
+      if (await panel.isVisible()) problems.push('食草の出典が閉じない');
     } catch (error) {
       problems.push(`食草の個別記録を確認できない: ${error.message.split('\n')[0]}`);
     }
