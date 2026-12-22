@@ -324,6 +324,21 @@ if (hostplantsPath) {
     )) {
       sourceTaxonIssues.push('standard2_catocala_host_misattribution');
     }
+    // Standard Atlas III distinguishes aphid prey from plant hosts (p. 230).
+    if (insectId === 'species-1039' &&
+        ['タケノアブラムシ', 'ワタアブラムシ'].includes(host)) {
+      sourceTaxonIssues.push('atkinsonia_aphid_prey_as_hostplant');
+    }
+    // The chickweed record belongs to Caryocolum junctellum (p. 279), not Scythropiodes leucostola.
+    if (insectId === 'species-0959' && host === 'ウシハコベ' &&
+        cleanString(row.reference) === '日本産蛾類標準図鑑3') {
+      sourceTaxonIssues.push('standard3_scythropiodes_chickweed_misattribution');
+    }
+    // Standard Atlas III p. 240 describes an adult habitat, not a larval food plant.
+    if (insectId === 'species-1089' && host === 'イタドリ' &&
+        cleanString(row.reference) === '日本産蛾類標準図鑑3') {
+      sourceTaxonIssues.push('standard3_coleophora_adult_habitat_as_hostplant');
+    }
     if (sourceTaxonIssues.length > 0) {
       literatureSourceTaxonMismatchRows.push({
         source_table: 'hostplants',
