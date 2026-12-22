@@ -30,7 +30,9 @@ export const PAGES = [
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
   { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true, noContents: true },
-  { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true, mothDetail: true },
+  { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true },
+  // 図鑑I p.325はオオミズアオのカバノキ科を示すがハンノキは特定しない。p.326のオナガミズアオはハンノキの記載あり。
+  { name: '昆虫の詳細（オナガミズアオ）', path: `/moth/${E('オナガミズアオ')}/`, waitFor: '食草', seo: true, mothDetail: true },
   { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 18 },
   { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', '日本産蛾類標準図鑑 3', 'タニガワハンノキなど'] },
   { name: '昆虫の初期表示（アトジロキリガ）', path: `/moth/${E('アトジロキリガ')}/`, waitFor: '発生時期', opening: 'アトジロキリガ', seo: true },
