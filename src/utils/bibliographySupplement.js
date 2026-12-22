@@ -4385,4 +4385,48 @@ export const additionalBibliography = [
     url: "https://doi.org/10.11646/zootaxa.4980.2.5",
     issue: "2",
   },
+  {
+    "key": "morimoto-shibao-1993-bamboo-aphid",
+    "type": "article",
+    "title": "Predators of the Bamboo Aphid Pseudoregma bambucicola (Homoptera: Pemphigidae) in Kagoshima, Southern Japan",
+    "authors": [
+      "Masahiro Morimoto",
+      "Harunobu Shibao"
+    ],
+    "year": "1993",
+    "journal": "Applied Entomology and Zoology",
+    "volume": "28",
+    "issue": "2",
+    "pages": "246–248",
+    "doi": "10.1303/aez.28.246",
+    "references": [
+      "Morimoto & Shibao (1993) Applied Entomology and Zoology 28:246–248"
+    ],
+    "url": "https://doi.org/10.1303/aez.28.246",
+    "pageLinks": {
+      "p. 247": "https://www.jstage.jst.go.jp/article/aez1966/28/2/28_2_246/_pdf/-char/en#page=2"
+    }
+  },
+  {
+    "key": "hattori-et-al-2022-aphid-predators",
+    "type": "article",
+    "title": "Positive geographic correlation between soldiers’ weapon size and defensive prowess in a eusocial aphid, Ceratovacuna japonica",
+    "authors": [
+      "Mitsuru Hattori",
+      "Masato Ono",
+      "Takao Itino"
+    ],
+    "year": "2022",
+    "journal": "Scientific Reports",
+    "volume": "12",
+    "pages": "15874",
+    "doi": "10.1038/s41598-022-20389-z",
+    "references": [
+      "Hattori et al. (2022) Scientific Reports 12:15874"
+    ],
+    "url": "https://doi.org/10.1038/s41598-022-20389-z",
+    "pageLinks": {
+      "p. 2–3": "https://d-nb.info/1275233821/34#page=2"
+    }
+  },
 ];
