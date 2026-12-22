@@ -23,13 +23,31 @@ function readLedger(){
  assert.ok(j.changes.every(({id,before,after,evidence})=>evidence&&(before||after)&&(!before||before.reference===SOURCE&&before.record_id===id)&&(!after||after.reference===SOURCE&&after.record_id===id)));
  return j;
 }
+// The later, separately sealed audit removes 131 disjoint source rows.
+// Validate each successor postimage before reconstructing the former snapshot.
+function restorePriorSnapshot(rs, prior) {
+ const raw=fs.readFileSync(path.join(ROOT,'data/source_audits/zukan1-nonnumeric-direct-original-2026-12-23.json'));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'26579b3716c610dac333d04038183409863122640461e31fe1dfde20049a0a38');
+ const j=JSON.parse(raw);
+ assert.deepEqual(j.counts,{modified:38,removed:131,added:0,net:-131});
+ assert.equal(j.changes.length,169);
+ assert.equal(new Set(j.changes.map(c=>c.id)).size,169);
+ const priorIds=new Set(prior.changes.map(c=>c.id));
+ assert.ok(j.changes.every(c=>!priorIds.has(c.id)&&c.before.reference===SOURCE&&(!c.after||c.after.reference===SOURCE)));
+ validate(rs,j);
+ const map=new Map(j.changes.map(c=>[c.id,c]));
+ const restored=rs.map(r=>map.has(r.record_id)?map.get(r.record_id).before:r);
+ restored.push(...j.changes.filter(c=>!c.after).map(c=>c.before));
+ assert.equal(restored.length-rs.length,131);
+ return restored;
+}
 function validate(rs,j){
  const by=new Map(rs.map(r=>[r.record_id,r]));
  assert.equal(by.size,rs.length);
  assert.ok(j.changes.every(({id,after})=>exact(by.get(id),after)));
 }
 test('I-volume direct image corrections are exact, bounded, and keep independent records',()=>{
- const j=readLedger(),r=rows();validate(r,j);
+ const j=readLedger(),actual=rows();validate(actual,j);const r=restorePriorSnapshot(actual,j);validate(r,j);
  assert.deepEqual(fs.readFileSync(HOST),fs.readFileSync(path.join(ROOT,'public/hostplants.csv')));
  const by=new Map(r.map(row=>[row.record_id,row])),changeById=new Map(j.changes.map(c=>[c.id,c]));
  const before=r.flatMap(row=>changeById.has(row.record_id)?(changeById.get(row.record_id).before?[changeById.get(row.record_id).before]:[]):[row]);
