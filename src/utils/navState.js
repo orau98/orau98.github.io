@@ -28,6 +28,29 @@ export const getBackTarget = (location, fallback = '/') => {
   return fallback;
 };
 
+// 一覧から来たときは fromList が付くので、from だけなら別の詳細ページから来ている。
+export const isBackToPreviousPage = (location) =>
+  Boolean(location?.state?.from) && !location.state.fromList;
+
+// 絞り込みや展開など、ページ内の表示状態を今の履歴に残し、戻ったとき(POP)に読み戻す。
+// navigate(replace) で残すと location.key が変わり、#セクション付きのURLでは
+// 操作のたびにセクションの先頭へスクロールされるため、履歴の state だけを書き換える。
+export const readHistoryView = (key) => {
+  try {
+    return window.history.state?.usr?.[key];
+  } catch {
+    return undefined;
+  }
+};
+
+export const saveHistoryView = (key, value) => {
+  try {
+    const { state } = window.history;
+    // ページ内リンクの直後は state が null。React Router の採番に合わせて idx も残す
+    window.history.replaceState({ idx: null, ...state, usr: { ...state?.usr, [key]: value } }, '');
+  } catch {}
+};
+
 export const buildExplorerListPath = ({
   pathname = '/',
   searchParams = '',

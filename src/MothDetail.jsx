@@ -47,11 +47,12 @@ import EnhancedHostPlantDisplay from './components/EnhancedHostPlantDisplay';
 import { isCollectionPlantRecord } from './utils/hostResource.js';
 import RelatedInsectsSection from './components/RelatedInsectsSection';
 import NativeShareButton from './components/NativeShareButton';
+import DetailBackLink from './components/DetailBackLink';
 import DetailNavigation from './components/DetailNavigation';
 import ManualAdSlot from './components/ManualAdSlot';
 import { extractEmergenceTime } from './utils/emergenceTimeUtils';
 import { buildInsectDetailNotes } from './utils/insectDetailNotes.js';
-import { getBackTarget, makeDetailLinkState } from './utils/navState';
+import { makeDetailLinkState } from './utils/navState';
 import { orderTaxonomyRanks, sortInsectsTaxonomically } from './utils/taxonomicOrder';
 import {
   INDEX_FOLLOW_ROBOTS,
@@ -760,17 +761,15 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
         </div>
         {/* モバイルは1行横スクロールにして冒頭の折り返しゴチャつきを防ぐ */}
         <div className="mb-4 flex items-center gap-2 overflow-x-auto pb-1 scroll-fade-right sm-scroll-fade-none [&>*]:shrink-0 sm:mb-6 sm:flex-wrap sm:overflow-visible sm:pb-0 lg:mb-8">
-          <Link
-            to={getBackTarget(location, localizePath('/?tab=insects', locale))}
-            state={makeDetailLinkState(location)}
+          <DetailBackLink
+            fallback={localizePath('/?tab=insects', locale)}
+            isEnglish={isEnglish}
             className="ui-btn ui-btn-secondary whitespace-nowrap px-3 py-2 text-xs shadow-sm transition-transform hover:shadow-md active:scale-95 sm:text-sm"
           >
             <svg className="mr-1.5 h-4 w-4 sm:mr-2 sm:h-5 sm:w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
-            <span className="sm:hidden">{isEnglish ? 'Back' : '一覧へ'}</span>
-            <span className="hidden sm:inline">{isEnglish ? 'Back to list' : '一覧に戻る'}</span>
-          </Link>
+          </DetailBackLink>
           {taxonomyChips.map((item) => {
             if (item.rank === 'order') {
               if (!item.chip.label) return null;

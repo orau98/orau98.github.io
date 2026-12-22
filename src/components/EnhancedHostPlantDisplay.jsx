@@ -2,7 +2,7 @@ import { getPlantRecordRole, isFlowerVisitRecord } from '../utils/flowerVisitPla
 import { getCollectionPlantList, getCollectionPresentation } from '../utils/plantCollectionPresentation.js';
 import React, { useId, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import SourceCitation, { SourceReferenceList } from './ui/SourceCitation';
+import SourceCitation, { SourceReferenceLine, SourceReferenceList } from './ui/SourceCitation';
 import { RecordPlantLink, RecordRow, RecordToggle } from './ui/RecordRow';
 import { getCompactReferenceMeta } from '../utils/sourceLinks';
 import { makeDetailLinkState } from '../utils/navState';
@@ -208,6 +208,17 @@ const getPlantSources = (records) => {
   return [...sources.values()];
 };
 
+// 2件以上の全行が同じ文献1件だけを出典とするとき、その文献を返す。
+// 別の文献や出典のない記録が1つでも混ざれば null（行ごとの表示のまま）
+const getSharedSource = (items) => {
+  const sourceLists = items.map((item) => getPlantSources(item.group.records));
+  const shared = sourceLists[0]?.[0];
+  return items.length > 1 && shared?.key &&
+    sourceLists.every((sources) => sources.length === 1 && sources[0].key === shared.key)
+    ? shared
+    : null;
+};
+
 const observationBadges = (evidence, isEnglish) => (
   <span className="inline-flex min-w-0 flex-wrap items-center gap-1" role="group" aria-label={isEnglish ? 'Observation setting' : '観察条件'}>
     {evidence.map(({ key, presentation }) => (
@@ -219,8 +230,14 @@ const observationBadges = (evidence, isEnglish) => (
 );
 
 const sourcePagePattern = /該当頁\s*([0-9０-９]+(?:\s*[、,–〜-]\s*[0-9０-９]+)*)/g;
+const getRecordPages = (records) => [...new Set(records.flatMap((record) =>
+  Array.from(String(record.notes || '').matchAll(sourcePagePattern), (match) => match[1])
+))].join('、');
+const withoutPageNumbers = (notes) => notes
+  .map((note) => note.replace(sourcePagePattern, '').replace(/（\s*）|\(\s*\)/g, '').trim())
+  .filter(Boolean);
 
-const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollection }) => {
+const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, hasSharedSource, isCollection }) => {
   const isEnglish = isEnglishLocale(locale);
   const sourcePanelId = useId();
   const [isOpen, setIsOpen] = useState(false);
@@ -228,9 +245,11 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollecti
     .filter((record) => !isFlowerVisitRecord(record))
     .map((record) => record.plantPart?.trim())
     .filter((part) => part && !['記載なし', '未記載', '不明'].includes(part)))];
-  const sources = getPlantSources(item.group.records);
+  const sources = hasSharedSource ? [] : getPlantSources(item.group.records);
+  // 出典を見出しの下にまとめたときは、その行だけの頁や備考がある場合に限って開閉欄を残す
   const sourceCount = sources.filter(({ key }) => key).length;
-  const hasDetails = sourceCount > 0 || item.notes.length > 0;
+  const pages = hasSharedSource ? getRecordPages(item.group.records) : '';
+  const hasDetails = sourceCount > 0 || item.notes.length > 0 || Boolean(pages);
   const sourceLabel = sourceCount
     ? (isEnglish ? `Sources (${sourceCount})` : `出典 ${sourceCount}件`)
     : (isEnglish ? 'Record details' : '記録の詳細');
@@ -273,19 +292,20 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollecti
       </RecordRow>
       {hasDetails && (
         <div id={sourcePanelId} hidden={!isOpen}>
-          {isOpen && (
+          {isOpen && hasSharedSource && (
+            <div className="mb-2 space-y-1 break-words rounded-lg border border-line bg-slate-50/70 px-3 py-2 text-xs text-ink-muted dark:bg-slate-900/40">
+              {pages && <p>{isEnglish ? `pp. ${pages}` : `${pages}頁`}</p>}
+              {withoutPageNumbers(item.notes).map((note) => <p key={note}>{note}</p>)}
+            </div>
+          )}
+          {isOpen && !hasSharedSource && (
             <SourceReferenceList
               label={sourceLabel}
               isEnglish={isEnglish}
               items={sources.flatMap((source) => {
-                const notes = getPublicHostPlantEvidenceNotes(source.records)
-                  .map((note) => note.replace(sourcePagePattern, '').replace(/（\s*）|\(\s*\)/g, '').trim())
-                  .filter(Boolean);
+                const notes = withoutPageNumbers(getPublicHostPlantEvidenceNotes(source.records));
                 if (!source.key && notes.length === 0) return [];
-                const recordPages = [...new Set(source.records.flatMap((record) =>
-                  Array.from(String(record.notes || '').matchAll(sourcePagePattern), (match) => match[1])
-                ))].join('、');
-                return [{ ...source, pages: recordPages || source.pages, notes }];
+                return [{ ...source, pages: getRecordPages(source.records) || source.pages, notes }];
               })}
               renderDetails={(source) => ({
                 badges: !isCollection && observationBadges(groupObservationEvidence(source.records, isEnglish), isEnglish),
@@ -338,6 +358,7 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
     ? [summary.items.find((item) => item.isFamilyRecord && item.familyKey === family.key), ...family.items]
     : family.items);
   const visibleItems = showAll ? items : items.slice(0, INITIAL_PLANT_LIMIT);
+  const sharedSource = kind === 'host' ? getSharedSource(items) : null;
 
   return (
     <section data-plant-relation={kind} aria-labelledby={headingId} className="min-w-0">
@@ -347,6 +368,15 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
           {isEnglish ? `${summary.plantCount} plants` : `${summary.plantCount}件`}
         </span>
       </div>
+      {sharedSource && (
+        <div className="mt-1.5 text-xs">
+          <SourceReferenceLine
+            item={sharedSource}
+            caption={isEnglish ? `Source (all ${summary.plantCount} plants)` : `出典（全${summary.plantCount}件共通）`}
+            isEnglish={isEnglish}
+          />
+        </div>
+      )}
       {isCollection && <p className="mt-1.5 text-xs text-ink-muted">{collectionText.qualifier}</p>}
       {summary.commonUsage && <p className="mt-1.5 text-xs text-ink-muted">{summary.commonUsage}</p>}
       <ul className="divide-y divide-line">
@@ -357,6 +387,7 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
             label={plantLabel(item.name, item.group.canonical)}
             familyLabel={plantLabel(item.familyKey)}
             sharedUsage={summary.commonUsage}
+            hasSharedSource={Boolean(sharedSource)}
             isCollection={isCollection}
             locale={locale}
           />
