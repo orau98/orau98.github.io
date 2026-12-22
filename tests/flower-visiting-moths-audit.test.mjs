@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
 import { restoreFlowerImagePreimage } from '../scripts/lib/flowerOriginalImageSuccessor.mjs';
+import { restoreLaterFlowerImagePreimage } from '../scripts/lib/flowerLaterImageSuccessor.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const AUDIT_PATH = path.join(
@@ -49,7 +50,7 @@ function makeDataRoot() {
   // Restore only the exact sealed successor for the isolated historical replay.
   // The signed July ledger and its original count assertions remain unchanged.
   const hostPath = path.join(dataRoot, 'normalized_data/hostplants.csv');
-  fs.writeFileSync(hostPath, serializeRows(restoreFlowerImagePreimage(readRows(hostPath))), 'utf8');
+  fs.writeFileSync(hostPath, serializeRows(restoreFlowerImagePreimage(restoreLaterFlowerImagePreimage(readRows(hostPath)))), 'utf8');
   return dataRoot;
 }
 

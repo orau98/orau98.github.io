@@ -7,6 +7,8 @@ import { spawnSync } from 'node:child_process';
 import { parseCsv, toObjects } from '../scripts/lib/csvQuality.mjs';
 import { flowerImageSuccessorState, readFlowerImageSuccessor, restoreFlowerImagePreimage } from '../scripts/lib/flowerOriginalImageSuccessor.mjs';
 
+import { restoreLaterFlowerImagePreimage } from '../scripts/lib/flowerLaterImageSuccessor.mjs';
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCE = '花を訪れる蛾たち　知られざる姿を求めて';
 const HOST = path.join(ROOT, 'normalized_data/hostplants.csv');
@@ -15,7 +17,7 @@ const relation = (r) => [r.insect_id, r.plant_name, r.life_stage, r.plant_part, 
 
 test('original-image successor preserves all exact current rows and independent visits', () => {
   assert.deepEqual(fs.readFileSync(HOST), fs.readFileSync(path.join(ROOT, 'public/hostplants.csv')));
-  const rows = load();
+  const rows = restoreLaterFlowerImagePreimage(load());
   const ledger = readFlowerImageSuccessor();
   assert.deepEqual(flowerImageSuccessorState(rows), { stage: 'after', net: 16 });
   assert.equal(rows.filter((row) => row.reference === SOURCE).length, 2995);
@@ -51,7 +53,7 @@ test('original-image successor preserves all exact current rows and independent 
 });
 
 test('a single reverted or invented successor row is rejected', () => {
-  const rows = load();
+  const rows = restoreLaterFlowerImagePreimage(load());
   for (const { id, before } of readFlowerImageSuccessor().changes) {
     const altered = rows.filter((row) => row.record_id !== id);
     if (before) altered.push(before);

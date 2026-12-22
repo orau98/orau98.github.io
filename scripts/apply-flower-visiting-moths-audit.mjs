@@ -11,6 +11,7 @@ import {
   toObjects,
 } from './lib/csvQuality.mjs';
 import { flowerImageSuccessorState } from './lib/flowerOriginalImageSuccessor.mjs';
+import { laterFlowerImageSuccessorState, projectLaterFlowerImageForHistoricalClassification } from './lib/flowerLaterImageSuccessor.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_ROOT = process.env.FLOWER_MOTHS_DATA_ROOT
@@ -180,6 +181,7 @@ function validateTaxa(ledger) {
 }
 
 function classifyActions(ledger, rows) {
+  rows = projectLaterFlowerImageForHistoricalClassification(rows);
   const byRecordId = new Map(rows.map((row) => [row.record_id, row]));
   const semantic = new Map();
   for (const row of rows) {
@@ -319,7 +321,9 @@ function validateResult(source, ledger, baselineRelationshipCounts) {
     throw new Error('moth source duplicates are only partially consolidated');
   }
   const successor = flowerImageSuccessorState(rows);
-  const expectedSourceRowCount = 2979 + legacyDuplicates + successor.net;
+  const laterSuccessor = laterFlowerImageSuccessorState(rows);
+  if (laterSuccessor.stage === 'after' && successor.stage !== 'after') throw new Error('Later flower image successor precedes its prerequisite');
+  const expectedSourceRowCount = 2979 + legacyDuplicates + successor.net + laterSuccessor.net;
   if (sourceRows.length !== expectedSourceRowCount) {
     throw new Error(`unexpected source row count: ${sourceRows.length} != ${expectedSourceRowCount}`);
   }
