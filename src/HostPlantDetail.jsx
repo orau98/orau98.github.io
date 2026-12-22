@@ -47,14 +47,24 @@ import {
   buildResponsivePicture,
   buildResizedImageUrl,
 } from './utils/imageSrcset';
+import DetailBackLink from './components/DetailBackLink';
 import DetailNavigation from './components/DetailNavigation';
+import PlantInsectFilterBar from './components/PlantInsectFilterBar';
 import { sortPlantNamesTaxonomically } from './utils/taxonomicOrder';
 import NativeShareButton from './components/NativeShareButton';
 import ManualAdSlot from './components/ManualAdSlot';
 import { getInsectSeasonText } from './utils/insectDetailNotes.js';
 import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
-import { getBackTarget, makeDetailLinkState } from './utils/navState';
-import { buildCurrentHashHref } from './utils/sectionNavigation';
+import { makeDetailLinkState, readHistoryView, saveHistoryView } from './utils/navState';
+import {
+  EMPTY_INSECT_FILTERS,
+  buildPlantInsectEntries,
+  countDetailFilters,
+  filterPlantInsects,
+  getInsectGroups,
+  switchInsectGroup,
+} from './utils/plantInsectFilters';
+import { buildCurrentHashHref, scrollToSection } from './utils/sectionNavigation';
 import { splitYListAliases } from './utils/ylistAliases.js';
 import { normalizePlantKey as normalizePlantName } from './utils/plantNameUtils';
 import {
@@ -71,7 +81,7 @@ import {
   NOINDEX_FOLLOW_ROBOTS,
   setRobotsMetaContent,
 } from './utils/robotsMeta';
-import { INSECT_SECTION_CONFIGS, buildPlantPath } from './utils/siteTaxonomy';
+import { buildPlantPath } from './utils/siteTaxonomy';
 import Breadcrumb from './components/Breadcrumb';
 
 let genusMappingPromise = null;
@@ -495,27 +505,36 @@ const PlantInsectList = ({
   onToggleExpanded,
   imageFilenames,
   imageExtensions,
+  isPending = false,
+  photosPending = false,
+  photosUnavailable = false,
   locale = 'ja',
   cardKeyPrefix = 'insect',
 }) => {
   const isEnglish = isEnglishLocale(locale);
-  const [groupFilter, setGroupFilter] = useState('');
-  const sections = useMemo(() => {
-    const typeOf = (insect) => insect?.type || 'moth';
-    return INSECT_SECTION_CONFIGS
-      .map((section) => ({
-        type: section.type,
-        label: isEnglish ? section.labelEn : section.label,
-        withPhoto: groups.withPhoto.filter((insect) => typeOf(insect) === section.type),
-        withoutPhoto: groups.withoutPhoto.filter((insect) => typeOf(insect) === section.type),
-      }))
-      .map((section) => ({ ...section, count: section.withPhoto.length + section.withoutPhoto.length }))
-      .filter((section) => section.count > 0);
-  }, [groups, isEnglish]);
+  // 絞り込みはURLに出さず、種のページから戻ったときに復元できるよう履歴に残す
+  const historyKey = `${cardKeyPrefix}InsectFilters`;
+  const [savedFilters, setFilters] = useState(() => ({ ...EMPTY_INSECT_FILTERS, ...readHistoryView(historyKey) }));
+  // 写真索引の取得失敗を「該当なし」と誤認させない。ほかの条件はそのまま使える。
+  const filters = photosUnavailable && savedFilters.photo ? { ...savedFilters, photo: false } : savedFilters;
+  const changeFilters = (next) => {
+    setFilters(next);
+    saveHistoryView(historyKey, next);
+    // 条件を変えたら「他N種を表示」の展開は戻す（昆虫一覧で1ページ目に戻るのと同じ）
+    if (expanded) onToggleExpanded();
+  };
+  const entries = useMemo(() => buildPlantInsectEntries(groups, locale), [groups, locale]);
+  const matchedEntries = filterPlantInsects(entries, filters);
+  const visibleSections = getInsectGroups(matchedEntries).map(({ type, label, labelEn }) => {
+    const members = matchedEntries.filter((entry) => entry.group === type);
+    const pick = (hasPhoto) => members.filter((entry) => entry.hasPhoto === hasPhoto).map(({ insect }) => insect);
+    return { type, label: isEnglish ? labelEn : label, count: members.length, withPhoto: pick(true), withoutPhoto: pick(false) };
+  });
 
-  const showGroupHeadings = sections.length > 1;
-  const visibleSections = groupFilter ? sections.filter((section) => section.type === groupFilter) : sections;
-  const isFiltered = Boolean(groupFilter) || !showGroupHeadings;
+  const showGroupHeadings = getInsectGroups(entries).length > 1;
+  // 分類群を1つに絞ったとき、または結果が少ないときは、分類群ごとの省略をやめて多めに出す
+  const isFiltered = Boolean(filters.group) || visibleSections.length <= 1 ||
+    (countDetailFilters(filters) > 0 && matchedEntries.length <= PHOTO_LIMIT_FILTERED + CHIP_LIMIT_FILTERED);
   const photoLimit = expanded ? Infinity : (isFiltered ? PHOTO_LIMIT_FILTERED : PHOTO_LIMIT_PER_GROUP);
   const chipLimit = expanded ? Infinity : (isFiltered ? CHIP_LIMIT_FILTERED : CHIP_LIMIT_PER_GROUP);
   const hiddenCount = visibleSections.reduce(
@@ -536,24 +555,16 @@ const PlantInsectList = ({
         {title}{' '}
         <span className="text-base font-medium">({countText(total)})</span>
       </h3>
-      {showGroupHeadings && (
-        <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label={isEnglish ? 'Filter by insect group' : '昆虫のグループで絞り込む'}>
-          {[{ type: '', label: isEnglish ? 'All' : 'すべて', count: total }, ...sections].map((section) => (
-            <button
-              key={section.type || 'all'}
-              type="button"
-              aria-pressed={groupFilter === section.type}
-              onClick={() => setGroupFilter(section.type)}
-              className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 text-sm font-semibold transition-colors ${groupFilter === section.type
-                ? 'border-emerald-300 bg-emerald-100 text-emerald-900 dark:border-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-100'
-                : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700'}`}
-            >
-              {section.label}
-              <span className="text-xs font-medium tabular-nums opacity-80">{section.count}</span>
-            </button>
-          ))}
-        </div>
-      )}
+      <PlantInsectFilterBar
+        entries={entries}
+        filters={filters}
+        matchedCount={matchedEntries.length}
+        onChange={changeFilters}
+        isPending={isPending}
+        photosPending={photosPending}
+        photosUnavailable={photosUnavailable}
+        isEnglish={isEnglish}
+      />
       <div className="space-y-8">
         {visibleSections.map((section) => {
           const sectionHidden = Math.max(0, section.withPhoto.length - photoLimit) + Math.max(0, section.withoutPhoto.length - chipLimit);
@@ -585,10 +596,10 @@ const PlantInsectList = ({
                 <div className="mt-3">
                   <button
                     type="button"
-                    onClick={() => setGroupFilter(section.type)}
+                    onClick={() => changeFilters(switchInsectGroup(entries, filters, section.type))}
                     className="inline-flex min-h-[40px] items-center rounded-lg px-3 text-sm font-semibold text-emerald-800 hover:bg-emerald-50 dark:text-emerald-200 dark:hover:bg-emerald-900/30"
                   >
-                    {isEnglish ? `Show all ${section.count} ${section.label}` : `${section.label}の${section.count}種をすべて見る`}
+                    {isEnglish ? `Filter to ${section.label} (${section.count})` : `${section.label}の${section.count}種に絞る`}
                   </button>
                 </div>
               )}
@@ -659,7 +670,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   // 昆虫画像インデックスは共有フックから取得。
   // 以前はここで image_filenames.txt / image_extensions.json を直接fetchしており、
   // サービス層のキャッシュ・リトライ・軽量インデックスを経由しない二重取得だった。
-  const { imageNames: imageFilenames, imageExtensions } = useInsectImageIndex();
+  const { imageNames: imageFilenames, imageExtensions, resolved: photosResolved, isReady: photosReady } = useInsectImageIndex();
 
   // Debug logging for plant detail
   logger.debug('HostPlantDetail - plantName param:', plantName);
@@ -713,13 +724,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   // 戻ってきた時(POP)に復元する。復元しないと24枚に畳まれた高さへ
   // ブラウザのスクロール復元がクランプされ、クリックしたカードが
   // 見えない位置に着地する
-  const readExpansionFromHistory = (key) => {
-    try {
-      return Boolean(window.history.state?.usr?.[key]);
-    } catch {
-      return false;
-    }
-  };
+  const readExpansionFromHistory = (key) => Boolean(readHistoryView(key));
   const [showAllHostInsectCards, setShowAllHostInsectCards] = useState(
     () => readExpansionFromHistory('showAllHostInsectCards'),
   );
@@ -762,12 +767,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     const next = !(key === 'showAllHostInsectCards' ? showAllHostInsectCards : showAllFlowerInsectCards);
     if (key === 'showAllHostInsectCards') setShowAllHostInsectCards(next);
     else setShowAllFlowerInsectCards(next);
-    try {
-      navigate(`${location.pathname}${location.search}${location.hash}`, {
-        replace: true,
-        state: { ...(location.state || {}), [key]: next },
-      });
-    } catch {}
+    saveHistoryView(key, next);
   };
   const familyLabel = taxonomy.familyJp || details.family || details.familyName || '';
   const orderChip = buildLocalizedTaxonomyChip({
@@ -1978,17 +1978,15 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         />
       </div>
       <div className="mb-4 sm:mb-6 lg:mb-8">
-        <Link
-          to={getBackTarget(location, localizePath('/?tab=plants', locale))}
-          state={makeDetailLinkState(location)}
+        <DetailBackLink
+          fallback={localizePath('/?tab=plants', locale)}
+          isEnglish={isEnglish}
           className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-1 text-sm font-semibold text-slate-700 hover:text-blue-800 dark:text-slate-200 dark:hover:text-blue-300"
         >
           <svg aria-hidden="true" className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
-          <span className="sm:hidden">{isEnglish ? 'Back' : '一覧へ'}</span>
-          <span className="hidden sm:inline">{isEnglish ? 'Back to list' : '一覧に戻る'}</span>
-        </Link>
+        </DetailBackLink>
         {plantTaxonomyLinks.length > 0 && (
           <nav aria-label={isEnglish ? 'Plant taxonomy' : '植物の分類'}>
             <ol className="flex flex-wrap items-center gap-x-2">
@@ -2071,6 +2069,11 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           {observationGuide && (
             <a
               href={buildCurrentHashHref(location, 'related-insects')}
+              onClick={(event) => {
+                if (event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+                // 通常のページ内移動で検索条件を含む履歴が消えないよう、目次と同じ処理を使う。
+                if (scrollToSection('related-insects', { behavior: 'auto' })) event.preventDefault();
+              }}
               className="mr-3 mt-4 inline-flex min-h-10 items-center text-sm font-semibold text-emerald-800 underline underline-offset-4 dark:text-emerald-200"
             >
               虫の記録へ
@@ -2393,6 +2396,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           <div className="space-y-10">
             {hostPlantInsects.length > 0 && (
               <PlantInsectList
+                key={`host-${locale}-${decodedPlantName}`}
                 title={isEnglish ? 'Insects using this plant as a host' : '食草・寄主として利用する昆虫'}
                 titleClassName="text-emerald-800 dark:text-emerald-200"
                 groups={hostInsectGroups}
@@ -2401,12 +2405,16 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 onToggleExpanded={() => toggleInsectCardsExpansion('showAllHostInsectCards')}
                 imageFilenames={imageFilenames}
                 imageExtensions={imageExtensions}
+                isPending={!insectPartitionsReady}
+                photosPending={!photosResolved}
+                photosUnavailable={photosResolved && !photosReady}
                 locale={locale}
                 cardKeyPrefix="host"
               />
             )}
             {flowerVisitInsects.length > 0 && (
               <PlantInsectList
+                key={`flower-${locale}-${decodedPlantName}`}
                 title={isEnglish ? 'Insects recorded as flower visitors' : '訪花で利用する昆虫'}
                 titleClassName="text-rose-700 dark:text-rose-300"
                 groups={flowerInsectGroups}
@@ -2415,6 +2423,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 onToggleExpanded={() => toggleInsectCardsExpansion('showAllFlowerInsectCards')}
                 imageFilenames={imageFilenames}
                 imageExtensions={imageExtensions}
+                isPending={!insectPartitionsReady}
+                photosPending={!photosResolved}
+                photosUnavailable={photosResolved && !photosReady}
                 locale={locale}
                 cardKeyPrefix="flower"
               />

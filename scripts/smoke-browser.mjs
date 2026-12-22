@@ -25,7 +25,9 @@ export const PAGES = [
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
   { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true },
-  { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true },
+  { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true, commonSource: true },
+  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '28頁'] },
+  { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', 'タニガワハンノキなど'] },
   { name: '昆虫の初期表示（アトジロキリガ）', path: `/moth/${E('アトジロキリガ')}/`, waitFor: '発生時期', opening: 'アトジロキリガ', seo: true },
   { name: '発生時期の記録と出典（ウスバフユシャク）', path: `/moth/${E('ウスバフユシャク')}/`, waitFor: '発生時期', seasonSources: true },
   { name: '年をまたぐ発生時期（チャマダラキリガ）', path: `/moth/${E('チャマダラキリガ')}/`, waitFor: '発生時期', seasonMonths: [11, 12, 1, 2, 3], seasonText: /11月頃に羽化し、翌年3月頃まで見られる/ },
@@ -278,6 +280,43 @@ async function checkPage(browser, origin, page, viewport) {
       problems.push(`植物詳細上部の分類を確認できない: ${error.message.split('\n')[0]}`);
     }
   }
+  if (page.commonSource) {
+    try {
+      const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
+      const citation = hosts.locator('a[href*="405403845X"]');
+      await citation.waitFor({ timeout: 10000 });
+      if (!/岸田/.test(await citation.innerText()) || await hosts.getByRole('button', { name: /の出典/ }).count()) {
+        problems.push('食草全件で同じ出典を1か所にまとめていない');
+      }
+      // 詳細ページへ直接来た場合、植物から昆虫へ一度戻った後は一覧へ抜けられること。
+      await hosts.getByRole('link', { name: 'ハンノキ', exact: true }).click({ timeout: 5000 });
+      await tab.waitForURL(origin + '/plant/' + E('ハンノキ') + '/', { timeout: 10000 });
+      const back = tab.getByRole('link', { name: /^(前のページへ|前のページに戻る)$/ });
+      await back.click({ timeout: 10000 });
+      await tab.waitForURL(origin + page.path, { timeout: 10000 });
+      const listLink = tab.getByRole('link', { name: /^一覧(に戻る|へ)$/ });
+      if (await listLink.getAttribute('href', { timeout: 10000 }) !== '/?tab=insects') {
+        problems.push('昆虫詳細から一覧へ戻るリンクが植物詳細を指している');
+      }
+    } catch (error) {
+      problems.push(`食草の共通出典と詳細間の戻り先を確認できない: ${error.message.split('\n')[0]}`);
+    }
+  }
+  if (page.hostDetail) {
+    try {
+      const [plant, expected] = page.hostDetail;
+      const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
+      const toggle = hosts.getByRole('button', { name: plant + 'の記録の詳細', exact: true });
+      await toggle.click({ timeout: 10000 });
+      const panel = hosts.locator(`[id="${await toggle.getAttribute('aria-controls')}"]`);
+      if (!(await panel.innerText({ timeout: 5000 })).includes(expected) ||
+          await panel.locator('a').count() || await hosts.getByText(/出典（全\d+件共通）/).count() !== 1) {
+        problems.push('共通の出典と各植物の頁・備考が正しく分かれていない');
+      }
+    } catch (error) {
+      problems.push(`食草の個別記録を確認できない: ${error.message.split('\n')[0]}`);
+    }
+  }
   if (page.observationGuide) {
     const jump = tab.getByRole('link', { name: '虫の記録へ', exact: true });
     const links = tab.locator('[data-plant-observation-guide] a');
@@ -293,6 +332,58 @@ async function checkPage(browser, origin, page, viewport) {
       } catch {
         problems.push('虫の記録へのリンクで関連昆虫の一覧に移動できない');
       }
+    }
+    try {
+      const list = tab.locator('#related-insects [data-plant-relation="host"]');
+      const family = list.getByRole('combobox', { name: /科/ });
+      const month = list.getByRole('combobox', { name: /月/ });
+      const photos = list.getByRole('button', { name: /^写真あり/ });
+      const cards = list.locator('section a[href]');
+      const metadata = () => tab.evaluate(() => [
+        location.href, document.title,
+        ...Array.from(document.head.querySelectorAll(
+          'link[rel="canonical"], link[hreflang], meta[name="description"], meta[name="robots"], script[type="application/ld+json"]',
+        ), (node) => node.outerHTML),
+      ].join('\n'));
+      const all = list.getByRole('button', { name: /^すべて/ });
+      const refine = list.getByRole('button', { name: /科・出現月・写真で絞る/ });
+      await refine.waitFor({ timeout: 10000 });
+      const before = await metadata();
+      const original = await all.innerText();
+      await list.getByRole('button', { name: /^蛾\s*\d/ }).click({ timeout: 5000 });
+      await refine.click({ timeout: 5000 });
+      await family.selectOption('シャクガ科', { timeout: 5000 });
+      await month.selectOption('6', { timeout: 5000 });
+      const juneCount = await cards.count();
+      if (juneCount < 2 || !(await cards.allTextContents()).some((text) => text.includes('カギバアオシャク'))) {
+        problems.push('コナラの6月のシャクガ科に該当する蛾が見つからない');
+      }
+      await photos.click({ timeout: 5000 });
+      const withPhotos = await cards.count();
+      if (!withPhotos || withPhotos >= juneCount || await photos.getAttribute('aria-pressed') !== 'true' ||
+          Number((await photos.innerText()).match(/\d+/)?.[0]) !== withPhotos) {
+        problems.push('科と出現月を保ったまま写真のある昆虫だけに絞り込めない');
+      }
+      if (before !== await metadata()) problems.push('植物内の絞り込みでURLまたはSEO情報が変わった');
+      if (await tab.evaluate(() => document.documentElement.scrollWidth - innerWidth > 2)) {
+        problems.push('絞り込み欄が画面からはみ出している');
+      }
+      const filteredUrl = tab.url();
+      await cards.first().click({ timeout: 5000 });
+      await tab.getByRole('link', { name: /^(前のページへ|前のページに戻る)$/ }).click({ timeout: 10000 });
+      await tab.waitForURL(filteredUrl, { timeout: 10000 });
+      await photos.waitFor({ timeout: 10000 });
+      if (await family.inputValue() !== 'シャクガ科' || await month.inputValue() !== '6' ||
+          await photos.getAttribute('aria-pressed') !== 'true') {
+        problems.push('昆虫から植物へ戻ると絞り込み条件が失われる');
+      }
+      await list.getByRole('button', { name: '絞り込みをリセット' }).click({ timeout: 5000 });
+      if (await all.innerText() !== original || await all.getAttribute('aria-pressed') !== 'true' ||
+          await family.inputValue() || await month.inputValue() || await photos.getAttribute('aria-pressed') !== 'false' || !await cards.count()) {
+        problems.push('リセット後にコナラの全分類群と初期条件に戻らない');
+      }
+    } catch (error) {
+      problems.push(`植物内の昆虫絞り込みを確認できない: ${error.message.split('\n')[0]}`);
     }
   }
   if (page.quizFeedback) {

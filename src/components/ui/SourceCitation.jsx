@@ -4,27 +4,38 @@ import { isAmazonAssociateUrl } from '../../utils/amazonAssociates';
 import { cx } from './cx';
 import { RecordToggle } from './RecordRow';
 
+const getReferenceTitle = (item, isEnglish) =>
+  item.label || item.displayLabel || (isEnglish ? 'Source unspecified' : '出典の記載なし');
+
+// 文献1件の1行表示。開閉欄の各行と、全件に共通する出典の行で同じ書き方にする
+export function SourceReferenceLine({ item, caption, isEnglish = false, children }) {
+  const title = getReferenceTitle(item, isEnglish);
+  return (
+    <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1 break-words text-ink-muted">
+      {caption && <span className="font-medium">{caption}</span>}
+      {item.link ? (
+        <a href={item.link} target="_blank" rel={isAmazonAssociateUrl(item.link) ? 'sponsored noopener noreferrer' : 'noopener noreferrer'} className="font-semibold text-ink underline underline-offset-2">
+          {title}
+        </a>
+      ) : (
+        <span className="font-medium text-ink">{title}</span>
+      )}
+      {item.publication && item.publication !== title && <span>{item.publication}</span>}
+      {item.pages && <span>{isEnglish ? `pp. ${item.pages}` : `${item.pages}頁`}</span>}
+      {item.location && <span>{item.location}</span>}
+      {children}
+    </div>
+  );
+}
+
 export function SourceReferenceList({ items, label, isEnglish = false, renderDetails }) {
   return (
     <ul aria-label={label} className="mb-2 divide-y divide-line rounded-lg border border-line bg-slate-50/70 px-3 dark:bg-slate-900/40">
       {items.map((item) => {
-        const title = item.label || item.displayLabel || (isEnglish ? 'Source unspecified' : '出典の記載なし');
         const details = renderDetails?.(item);
         return (
-          <li key={item.key || title} className="min-w-0 space-y-1 py-2 text-xs">
-            <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1 break-words text-ink-muted">
-              {item.link ? (
-                <a href={item.link} target="_blank" rel={isAmazonAssociateUrl(item.link) ? 'sponsored noopener noreferrer' : 'noopener noreferrer'} className="font-semibold text-ink underline underline-offset-2">
-                  {title}
-                </a>
-              ) : (
-                <span className="font-medium text-ink">{title}</span>
-              )}
-              {item.publication && item.publication !== title && <span>{item.publication}</span>}
-              {item.pages && <span>{isEnglish ? `pp. ${item.pages}` : `${item.pages}頁`}</span>}
-              {item.location && <span>{item.location}</span>}
-              {details?.badges}
-            </div>
+          <li key={item.key || getReferenceTitle(item, isEnglish)} className="min-w-0 space-y-1 py-2 text-xs">
+            <SourceReferenceLine item={item} isEnglish={isEnglish}>{details?.badges}</SourceReferenceLine>
             {details?.notes}
           </li>
         );
