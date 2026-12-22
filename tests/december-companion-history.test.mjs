@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
-import { kamikiriNoteHistory, kanagawaNoteHistory, notesBeforeSupplement } from '../scripts/lib/decemberNoteHistory.mjs';
+import { kamikiriNoteHistory, kanagawaNoteHistory, notesBeforeSourceRoleCorrections, notesBeforeSupplement } from '../scripts/lib/decemberNoteHistory.mjs';
 import { notesBeforeSugi } from '../scripts/lib/sugi1987.mjs';
 
 const read = file => {
@@ -14,7 +14,7 @@ const read = file => {
 const allRows = read('normalized_data/general_notes.csv');
 const allNotes = new Map(allRows.map(row => [row.record_id, row]));
 assert.equal(allNotes.size, allRows.length);
-const current = notesBeforeSugi(allNotes);
+const current = notesBeforeSugi(notesBeforeSourceRoleCorrections(allNotes));
 const rows = [...current.values()];
 const prior = notesBeforeSupplement(current);
 

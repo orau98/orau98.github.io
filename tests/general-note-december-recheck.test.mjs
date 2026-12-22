@@ -114,3 +114,32 @@ test('Volume I source names, dates, larval stages and actual page survive replay
   assert.match(current.get('note-1002255').content, /11月上旬～下旬/);
   assert.match(current.get('note-1005398').content, /3月上旬と7月下旬/);
 });
+
+test('December projection authenticates the four later source-role notes without weakening historical checks', () => {
+  const ids = [
+    'note-aphid-prey-901797-901798',
+    'note-aphid-prey-morimoto1993-1039',
+    'note-aphid-prey-hattori2022-1039',
+    'note-adult-habitat-901946',
+  ];
+  const snapshot = structuredClone(current);
+  const previous = notesBeforeDecemberRecheck(current);
+  for (const id of ids) {
+    const row = current.get(id);
+    assert.ok(row, id);
+    assert.ok(!previous.has(id), id);
+    const missing = new Map(current);
+    missing.delete(id);
+    assert.throws(() => notesBeforeDecemberRecheck(missing), /Missing source role note/);
+    for (const key of ['record_id', 'insect_id', 'note_type', 'content', 'reference', 'page', 'year']) {
+      const changed = new Map(current);
+      changed.set(id, { ...row, [key]: row[key] + '改' });
+      assert.throws(() => notesBeforeDecemberRecheck(changed), /source role notes population mismatch/, id + ':' + key);
+    }
+  }
+  const extra = new Map(current);
+  const unexpected = 'note-unreviewed-source-role-fixture';
+  extra.set(unexpected, { ...current.get(ids[0]), record_id: unexpected });
+  assert.throws(() => notesBeforeDecemberRecheck(extra), /population mismatch/);
+  assert.deepEqual(current, snapshot);
+});

@@ -224,6 +224,28 @@ function beforeKanagawaClarifications(notes, subset = false) {
     : '098d4ce5578717b412ab6c12b6270ef3ca5c050f6626f4460019e16ca327257f', 'Kanagawa clarification predecessor mismatch');
   return snap;
 }
+// The 2026-12-23 source-role correction added four independently verified
+// ecology notes after the signed December recheck. Authenticate exactly that
+// late population before projecting the older fixture; do not relax old hashes.
+export function notesBeforeSourceRoleCorrections(notes) {
+  const prior = new Map(notes);
+  const late = new Map();
+  for (const id of [
+    'note-aphid-prey-901797-901798',
+    'note-aphid-prey-morimoto1993-1039',
+    'note-aphid-prey-hattori2022-1039',
+    'note-adult-habitat-901946',
+  ]) {
+    const row = notes.get(id);
+    assert.ok(row, 'Missing source role note: ' + id);
+    late.set(id, row);
+    prior.delete(id);
+  }
+  assert.equal(population(late), 'c5c7bf9ec096137d30449df6d5b772bed14adfa72234e6198f89ab55fe7b32eb',
+    '2026-12-23 source role notes population mismatch');
+  return prior;
+}
+
 export function notesBeforeSupplement(notes) {
   assert.equal(population(notes), '3e916087ba5a50e7675d9dd5f9876f82a41fdbb3d21ec1b4cfb0040dcc3ce7e0',
     'December supplemental population mismatch');
