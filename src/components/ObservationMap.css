@@ -1,0 +1,20 @@
+/* iNaturalist draws every grid tile as 32 x 32 cells, so one cell is 8px of the 256px tile.
+   Trimming insect cells to dots keeps the plant square visible around them where both occur. */
+.observation-dots .leaflet-tile {
+  -webkit-mask-image: radial-gradient(circle closest-side, #000 78%, transparent 90%);
+  mask-image: radial-gradient(circle closest-side, #000 78%, transparent 90%);
+  -webkit-mask-size: 8px 8px;
+  mask-size: 8px 8px;
+}
+
+/* The faded base map needs a light ground in both themes. */
+.observation-map.leaflet-container {
+  background: #f8fafc;
+}
+
+.observation-map.leaflet-container .leaflet-control-zoom a {
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  line-height: 40px;
+}

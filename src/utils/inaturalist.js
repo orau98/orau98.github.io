@@ -7,6 +7,11 @@ import { observationAliasCandidate, observationAliasScientificName } from './obs
 const API = 'https://api.inaturalist.org/v1';
 const JAPAN = '6737';
 export const mapColors = { insect: '#c04a08', plant: '#006f79' };
+// Zoomed out, one point marker stands for a cell of 5 km or more and hides the plant grid.
+// From this zoom on iNaturalist places a marker for every 1 km or so.
+export const insectPointsZoom = 8;
+// Grid tiles are split into 32 x 32 cells at every zoom. Width in Japan, at about 36 degrees north.
+export const gridCellKm = zoom => 32400 / 2 ** (zoom + 5);
 const ancestors = { insect: 47158, plant: 47126 };
 const rankWords = { subsp: 'subspecies', ssp: 'subspecies', var: 'variety', f: 'form' };
 const plantObservationRanks = ['species', 'subspecies', 'variety', 'form', 'hybrid'];

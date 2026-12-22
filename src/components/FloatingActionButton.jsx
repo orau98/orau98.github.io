@@ -209,22 +209,24 @@ const FloatingActionButton = () => {
         className={`relative z-[70] flex h-11 items-center justify-center gap-1 rounded-full px-3.5 shadow-xl transition-all duration-300 md:h-14 md:gap-1.5 md:px-5 ${
           isOpen
             ? 'bg-slate-700 text-white'
-            : 'bg-emerald-700 text-white hover:bg-emerald-800 hover:scale-105'
+            : 'bg-emerald-700 text-white hover:bg-emerald-800 hover:scale-105 [[data-map-behind-contents]_&]:w-11 [[data-map-behind-contents]_&]:px-0 md:[[data-map-behind-contents]_&]:w-14'
         }`}
         aria-label={isOpen ? (isEnglish ? 'Close contents' : '目次を閉じる') : (isEnglish ? 'Open contents' : '目次を開く')}
         aria-expanded={isOpen}
         aria-controls="fab-menu"
       >
         <svg
-          className={`h-5 w-5 transition-transform duration-300 md:h-8 md:w-8 ${isOpen ? 'rotate-45' : ''}`}
+          className={`h-5 w-5 transition-transform duration-300 md:h-8 md:w-8 ${isOpen ? 'rotate-45' : '[[data-map-behind-contents]_&]:hidden'}`}
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
         >
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
         </svg>
-        {/* PCでも「＋」だけでは用途が分からないためラベルを常時表示する */}
-        <span className="text-sm font-semibold">
+        {!isOpen && <svg aria-hidden="true" className="hidden h-5 w-5 [[data-map-behind-contents]_&]:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeWidth={2} d="M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11" />
+        </svg>}
+        <span className={`text-sm font-semibold ${isOpen ? '' : '[[data-map-behind-contents]_&]:hidden'}`}>
           {isOpen ? (isEnglish ? 'Close' : '閉じる') : (isEnglish ? 'Contents' : '目次')}
         </span>
       </button>

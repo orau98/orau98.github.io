@@ -719,6 +719,9 @@ async function checkObservationMaps(browser, origin) {
         await section.getByText('国内 ' + record.count + ' 件', { exact: true }).waitFor();
         await section.locator('img.leaflet-tile-loaded[src*="taxon_id=' + record.id + '"]').first().waitFor();
       }
+      for (const { id } of records) {
+        await section.locator('img.leaflet-tile-loaded[src*="/grid/"][src*="taxon_id=' + id + '"]').first().waitFor();
+      }
       if (await japan.isVisible()) throw new Error('比較する種の変更で全国表示が解除された');
       await section.getByRole('button', { name: 'サンショウの観察範囲を表示' }).click();
       // The public area link reports the actual Leaflet viewport independently of tile loading.

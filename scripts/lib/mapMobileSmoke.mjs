@@ -26,5 +26,33 @@ export async function checkMapPhone(tab, origin) {
       };
     });
     console.log('[map-phone]', width, JSON.stringify(metrics));
+    if (metrics.clipped || metrics.overflow > 1 || (width >= 360 && metrics.lines !== 1)) {
+      throw new Error('地図の種名表示が崩れています ' + width);
+    }
+  }
+  const open = section.getByRole('button', { name: '全画面', exact: true });
+  await open.tap();
+  const full = section.getByRole('dialog', { name: '日本の観察記録マップ' });
+  const close = full.getByRole('button', { name: '閉じる', exact: true });
+  await close.waitFor();
+  for (const [width, height] of [[390, 844], [844, 390]]) {
+    await tab.setViewportSize({ width, height });
+    await tab.waitForFunction(() => {
+      const panel = document.querySelector('#observation-map [aria-modal="true"]');
+      const map = panel?.querySelector('.leaflet-grab')?.getBoundingClientRect();
+      return map && map.height >= 240 && map.width >= 300 && map.bottom <= innerHeight + 1 &&
+        panel.scrollWidth <= innerWidth + 1 && document.documentElement.style.overflow === 'hidden';
+    }, null, { timeout: 5000 });
+    console.log('[map-full]', width, await full.locator('.leaflet-container').boundingBox());
+  }
+  await full.locator('.leaflet-control-zoom-in').tap();
+  await close.tap();
+  await open.waitFor();
+  await open.tap();
+  await close.waitFor();
+  await tab.keyboard.press('Escape');
+  await open.waitFor();
+  if (!await open.evaluate(el => document.activeElement === el && document.documentElement.style.overflow !== 'hidden')) {
+    throw new Error('地図を閉じてもフォーカスまたはスクロールが戻りません');
   }
 }
