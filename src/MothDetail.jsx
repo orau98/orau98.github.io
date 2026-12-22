@@ -14,6 +14,7 @@ import { insectHeadingName, splitInsectScientificName } from './utils/insectScie
 import { InsectStructuredData } from './components/StructuredData';
 import useSeoMeta from './hooks/useSeoMeta';
 import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
+import { hasFoodWebPlants } from './utils/foodWebRelations.js';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import ReportIssueLinks from './components/ReportIssueLinks';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
@@ -343,9 +344,9 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   const closeLightbox = useCallback(() => {
     setLightboxState((prev) => ({ ...prev, open: false }));
   }, []);
-  // 写真パネルを出すか。画像インデックス読み込み中は写真がある前提で枠を維持し、
-  // 写真ゼロと確定したら巨大な空箱を出さずコンパクトな通知に切り替える
-  const showPhotoPanel = hasInstagramPost || hasRealPhoto || !isImageIndexReady;
+  // 写真パネルを出すか。写真のない種が約9割なので、有無が分かるまで空の枠を出さず、
+  // 写真がなければ案内も出さずに種名から始める（索引を取得できなかったときは、従来どおり写真を探す）
+  const showPhotoPanel = hasInstagramPost || (imageIndexResolved && (hasRealPhoto || !isImageIndexReady));
 
   const nameAliasInfo = React.useMemo(() => {
     return splitJapaneseNameAliases(moth?.name || '');
@@ -678,14 +679,9 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
               </svg>
             </div>
-            <div>
-              <p className="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                {isEnglish ? 'Plant relationships' : '食草・食樹'}
-              </p>
-              <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">
-                {isEnglish ? 'Plants used by this species' : '食草ネットワーク'}
-              </h2>
-            </div>
+            <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">
+              {isEnglish ? 'Plants used by this species' : '食草ネットワーク'}
+            </h2>
           </div>
         </div>
 
@@ -782,18 +778,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             初期表示で種名・食草情報が写真と同時に見えるようにする。
             写真が無い種では2カラムをやめ、種名を先頭にした1カラムに畳む */}
         <div className={showPhotoPanel ? 'space-y-6 lg:grid lg:grid-cols-5 lg:items-start lg:gap-6 lg:space-y-0' : 'space-y-6'}>
-          {!showPhotoPanel && (
-            <div className="rounded-card border border-line bg-surface shadow-e1 flex items-center gap-2.5 px-4 py-3 text-sm text-slate-500 dark:text-slate-400">
-              <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>
-                {isEnglish
-                  ? 'No photographs of this species are registered yet.'
-                  : 'この種の写真はまだ登録されていません。'}
-              </span>
-            </div>
-          )}
           {showPhotoPanel && (
           <div id="plant-photos" className="lg:sticky lg:top-24 lg:col-span-3">
             <div>
@@ -982,45 +966,53 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
 
             {/* 食草情報 */}
             <div id="host-plants" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
-              <div className="p-4 bg-emerald-500/10 dark:bg-emerald-500/20 border-b border-emerald-200/30 dark:border-emerald-700/30">
-                <div className="flex items-center space-x-3">
-                  <div className="p-2 bg-emerald-500 rounded-lg">
-                    <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
-                    </svg>
-                  </div>
-                  <h2 className="text-xl font-bold text-emerald-600 dark:text-emerald-400">
-                    {hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
-                      : (isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花')}
-                    {moth.isMonophagous && (
-                      <span className="ml-2 inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
-                        {isEnglish ? 'Monophagous' : '単食性'}
-                      </span>
-                    )}
-                  </h2>
-                </div>
-              </div>
-              
-              <div className="p-4">
-                {(() => {
-                  const hostPlantsArray = Array.isArray(moth.hostPlants)
-                    ? moth.hostPlants
-                    : (typeof moth.hostPlants === 'string' && moth.hostPlants.trim()
-                        ? moth.hostPlants.split(/[;；、,]/).map(p => p.trim()).filter(Boolean)
-                        : []);
-                  return (
-                    <EnhancedHostPlantDisplay 
-                      key={resolvedInsectId || 'unknown'}
-                      hostPlants={hostPlantsArray}
-                      hostPlantsDetailed={plantEvidence}
-                      showDetailsByDefault={false}
-                      maxDisplayCount={10}
-                      locale={locale}
-                      plantDetails={plantDetails}
-                    />
-                  );
-                })()}
+              <EnhancedHostPlantDisplay
+                key={resolvedInsectId || 'unknown'}
+                hostPlants={Array.isArray(moth.hostPlants)
+                  ? moth.hostPlants
+                  : (typeof moth.hostPlants === 'string' && moth.hostPlants.trim()
+                      ? moth.hostPlants.split(/[;；、,]/).map(p => p.trim()).filter(Boolean)
+                      : [])}
+                hostPlantsDetailed={plantEvidence}
+                showDetailsByDefault={false}
+                maxDisplayCount={10}
+                locale={locale}
+                plantDetails={plantDetails}
+              >
+                {({ body, headingId, hasFlowerVisits, countLabel }) => (
+                  <>
+                    <div className="p-4 bg-emerald-500/10 dark:bg-emerald-500/20 border-b border-emerald-200/30 dark:border-emerald-700/30">
+                      <div className="flex items-center space-x-3">
+                        <div className="p-2 bg-emerald-500 rounded-lg">
+                          <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
+                          </svg>
+                        </div>
+                        <h2 className="text-xl font-bold text-emerald-600 dark:text-emerald-400">
+                          {/* 訪花の記録がない種は「食草・食樹」だけにし、下の小見出しと件数もここにまとめる */}
+                          <span id={headingId}>
+                            {hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
+                              : hasFlowerVisits ? (isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花')
+                              : (isEnglish ? 'Host plants' : '食草・食樹')}
+                          </span>
+                          {moth.isMonophagous && (
+                            <span className="ml-2 inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
+                              {isEnglish ? 'Monophagous' : '単食性'}
+                            </span>
+                          )}
+                        </h2>
+                        {countLabel && (
+                          <span className="flex-1 whitespace-nowrap text-right text-xs tabular-nums text-ink-muted">{countLabel}</span>
+                        )}
+                      </div>
+                    </div>
+                    <div className="px-4 pt-4">{body}</div>
+                  </>
+                )}
+              </EnhancedHostPlantDisplay>
 
+              {/* 備考・出典。重複して出さないための記録をこの画面で付けているので、上の一覧とは別に描く */}
+              <div className="px-4 pb-4">
                 {/* 食草備考表示 */}
                 {hostPlantNotes.length > 0 && (() => {
                   const uniqueNotes = hostPlantNotes.filter(markRemarkAsDisplayed);
@@ -1380,8 +1372,8 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
           isEnglish={isEnglish}
         />
 
-        {/* 食草ネットワーク（全幅） */}
-        {renderFoodWebCard()}
+        {/* 食草ネットワーク（全幅）。描く植物が1つもない種では欄ごと出さない */}
+        {hasFoodWebPlants(moth, flowerVisitPlants) && renderFoodWebCard()}
 
         {/* 前後の種へのナビゲーション */}
         <DetailNavigation allItems={sortedInsects} currentId={moth.id} type="insect" locale={locale} />
@@ -1397,86 +1389,81 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               </h2>
             </div>
             <div className="p-4 flex flex-wrap gap-3">
-              {/* OS標準の共有シート（対応環境のみ表示） */}
-              <NativeShareButton
-                url={shareUrl}
-                title={shareTitle}
-                text={shareText}
-                isEnglish={isEnglish}
-              />
+              {/* OS標準の共有シート。使えるスマホではこれだけを出し、使えないときや開けないときは下の3つを出す */}
+              <NativeShareButton url={shareUrl} title={shareTitle} text={shareText} isEnglish={isEnglish}>
+                {/* X (Twitter) シェアボタン */}
+                <a
+                  href={shareXUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black text-white hover:bg-gray-800 transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
+                  aria-label={isEnglish ? `Share ${primaryName} on X` : `${moth.name}をXで共有`}
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                  {isEnglish ? 'Share on X' : 'Xで共有'}
+                </a>
 
-              {/* X (Twitter) シェアボタン */}
-              <a
-                href={shareXUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black text-white hover:bg-gray-800 transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
-                aria-label={isEnglish ? `Share ${primaryName} on X` : `${moth.name}をXで共有`}
-              >
-                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                </svg>
-                {isEnglish ? 'Share on X' : 'Xで共有'}
-              </a>
+                {/* LINE シェアボタン */}
+                <a
+                  href={shareLineUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-white hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
+                  aria-label={isEnglish ? `Share ${primaryName} on LINE` : `${moth.name}をLINEで共有`}
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" />
+                  </svg>
+                  {isEnglish ? 'Share on LINE' : 'LINEで共有'}
+                </a>
 
-              {/* LINE シェアボタン */}
-              <a
-                href={shareLineUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-white hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
-                aria-label={isEnglish ? `Share ${primaryName} on LINE` : `${moth.name}をLINEで共有`}
-              >
-                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" />
-                </svg>
-                {isEnglish ? 'Share on LINE' : 'LINEで共有'}
-              </a>
-
-              {/* リンクコピーボタン */}
-              <button
-                type="button"
-                onClick={handleCopyShareLink}
-                className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-white transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm ${
-                  copyFeedback === 'success'
-                    ? 'bg-emerald-600 hover:bg-emerald-500'
+                {/* リンクコピーボタン */}
+                <button
+                  type="button"
+                  onClick={handleCopyShareLink}
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-white transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm ${
+                    copyFeedback === 'success'
+                      ? 'bg-emerald-600 hover:bg-emerald-500'
+                      : copyFeedback === 'error'
+                        ? 'bg-rose-600 hover:bg-rose-500'
+                        : 'bg-slate-600 hover:bg-slate-500'
+                  }`}
+                  aria-label={
+                    copyFeedback === 'success'
+                      ? isEnglish
+                        ? 'Link copied'
+                        : 'リンクをコピーしました'
+                      : isEnglish
+                        ? 'Copy link to clipboard'
+                        : 'リンクをクリップボードにコピー'
+                  }
+                >
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                  </svg>
+                  {copyFeedback === 'success'
+                    ? isEnglish
+                      ? 'Copied!'
+                      : 'コピーしました！'
                     : copyFeedback === 'error'
-                      ? 'bg-rose-600 hover:bg-rose-500'
-                      : 'bg-slate-600 hover:bg-slate-500'
-                }`}
-                aria-label={
-                  copyFeedback === 'success'
-                    ? isEnglish
-                      ? 'Link copied'
-                      : 'リンクをコピーしました'
-                    : isEnglish
-                      ? 'Copy link to clipboard'
-                      : 'リンクをクリップボードにコピー'
-                }
-              >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
-                </svg>
-                {copyFeedback === 'success'
-                  ? isEnglish
-                    ? 'Copied!'
-                    : 'コピーしました！'
-                  : copyFeedback === 'error'
-                    ? isEnglish
-                      ? 'Copy failed'
-                      : 'コピー失敗'
-                    : isEnglish
-                      ? 'Copy link'
-                      : 'リンクをコピー'}
-              </button>
-              {/* コピー結果をスクリーンリーダーにも通知する（ボタン文言の変化だけでは読まれない） */}
-              <span role="status" aria-live="polite" className="sr-only">
-                {copyFeedback === 'success'
-                  ? (isEnglish ? 'Link copied to clipboard' : 'リンクをコピーしました')
-                  : copyFeedback === 'error'
-                    ? (isEnglish ? 'Failed to copy the link' : 'リンクのコピーに失敗しました')
-                    : ''}
-              </span>
+                      ? isEnglish
+                        ? 'Copy failed'
+                        : 'コピー失敗'
+                      : isEnglish
+                        ? 'Copy link'
+                        : 'リンクをコピー'}
+                </button>
+                {/* コピー結果をスクリーンリーダーにも通知する（ボタン文言の変化だけでは読まれない） */}
+                <span role="status" aria-live="polite" className="sr-only">
+                  {copyFeedback === 'success'
+                    ? (isEnglish ? 'Link copied to clipboard' : 'リンクをコピーしました')
+                    : copyFeedback === 'error'
+                      ? (isEnglish ? 'Failed to copy the link' : 'リンクのコピーに失敗しました')
+                      : ''}
+                </span>
+              </NativeShareButton>
             </div>
           <ReportIssueLinks isEnglish={isEnglish} className="border-t border-slate-200/70 px-4 py-2 dark:border-slate-700/60" />
           </div>

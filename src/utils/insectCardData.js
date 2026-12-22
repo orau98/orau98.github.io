@@ -1,5 +1,6 @@
 import { getPlantRecordRole } from './flowerVisitPlants.js';
 import { cleanPlantName } from './hostResource.js';
+import { matchesSearchQuery } from './searchQuery.js';
 
 // 昆虫カード（一覧・コンパクト表示）で使う食草/訪花の表示用データ整形。
 // MothList と MothListItem の双方から参照するため独立モジュールに置く。
@@ -54,4 +55,22 @@ export const buildPlantDisplayData = (moth) => {
     hostNames: [...new Set(filterUnknownPlantNames(hostNames))],
     flowerNames: [...new Set(filterUnknownPlantNames(flowerNames))],
   };
+};
+
+/**
+ * 検索語に当てはまる植物を先頭へ出す（ぴったり一致 → 一部が一致）。それ以外は元の記録順のまま。
+ * plants: [{ name: 図鑑での植物名, label: 画面に出す名前 }]。query は parseSearchQuery の結果（検索していなければ null）
+ */
+export const orderPlantsByQuery = (plants, query) => {
+  if (!query || plants.length < 2) return plants;
+  const terms = [query.compact, ...query.tokens].flat();
+  const getRank = ({ name, label }) => {
+    const fields = [name, label].map((value) => String(value || '').toLowerCase());
+    if (fields.some((field) => terms.includes(field))) return 0;
+    return matchesSearchQuery(query, fields, 'any') ? 1 : 2;
+  };
+  return plants
+    .map((plant) => ({ plant, rank: getRank(plant) }))
+    .sort((a, b) => a.rank - b.rank)
+    .map(({ plant }) => plant);
 };

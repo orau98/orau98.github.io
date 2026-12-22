@@ -194,6 +194,8 @@ const getUsageLabel = (record, isEnglish) => {
 
 const INITIAL_PLANT_LIMIT = 30;
 
+const formatPlantCount = (count, isEnglish) => (isEnglish ? `${count} plants` : `${count}件`);
+
 const getPlantSources = (records) => {
   const sources = new Map();
   for (const record of records) {
@@ -299,7 +301,8 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollecti
   );
 };
 
-const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} }) => {
+// labelledBy: 欄の見出しがこの一覧の見出しを兼ねるときの、その見出しの id（小見出しと件数は欄側に出す）
+const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {}, labelledBy = '' }) => {
   const isEnglish = isEnglishLocale(locale);
   const [showAll, setShowAll] = useState(false);
   const headingId = useId();
@@ -340,13 +343,13 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {} 
   const visibleItems = showAll ? items : items.slice(0, INITIAL_PLANT_LIMIT);
 
   return (
-    <section data-plant-relation={kind} aria-labelledby={headingId} className="min-w-0">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-line pb-2">
-        <h3 id={headingId} className={`text-sm font-semibold ${style.headingText}`}>{title}</h3>
-        <span className="text-xs tabular-nums text-ink-muted">
-          {isEnglish ? `${summary.plantCount} plants` : `${summary.plantCount}件`}
-        </span>
-      </div>
+    <section data-plant-relation={kind} aria-labelledby={labelledBy || headingId} className="min-w-0">
+      {!labelledBy && (
+        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-line pb-2">
+          <h3 id={headingId} className={`text-sm font-semibold ${style.headingText}`}>{title}</h3>
+          <span className="text-xs tabular-nums text-ink-muted">{formatPlantCount(summary.plantCount, isEnglish)}</span>
+        </div>
+      )}
       {isCollection && <p className="mt-1.5 text-xs text-ink-muted">{collectionText.qualifier}</p>}
       {summary.commonUsage && <p className="mt-1.5 text-xs text-ink-muted">{summary.commonUsage}</p>}
       <ul className="divide-y divide-line">
@@ -545,6 +548,12 @@ const HostPlantDetailCard = React.memo(({ plantGroup, locale = 'ja', plantDetail
 
 /**
  * 統合食草情報表示コンポーネント
+ *
+ * children に関数を渡すと、欄の見出しに要る情報と一覧の本体を受け取って配置できる。
+ * 食草の一覧だけのとき（訪花・採集の記録がないとき）は、欄の見出し1つで「食草・食樹」と件数を兼ねる。
+ *  - headingId: 欄の見出しの文言に付ける id
+ *  - hasFlowerVisits: 訪花の記録があるか
+ *  - countLabel: 欄の見出しに添える食草の件数（小見出しを兼ねるときだけ）
  */
 const EnhancedHostPlantDisplay = ({ 
   hostPlants = [], 
@@ -553,8 +562,10 @@ const EnhancedHostPlantDisplay = ({
   maxDisplayCount: _maxDisplayCount = 5,
   locale = 'ja',
   plantDetails = {},
+  children = null,
 }) => {
   const isEnglish = isEnglishLocale(locale);
+  const headingId = useId();
   const [expandedItems, setExpandedItems] = useState(new Set());
   
   // 詳細情報がある場合はそれを優先、なければ従来形式を使用
@@ -612,11 +623,12 @@ const EnhancedHostPlantDisplay = ({
   };
   
   if (!plantsToDisplay || plantsToDisplay.length === 0) {
-    return (
+    const empty = (
       <div className="text-sm text-slate-500 dark:text-slate-400">
         {isEnglish ? 'No plant-use records available.' : '食草情報なし'}
       </div>
     );
+    return children ? children({ body: empty, headingId, hasFlowerVisits: false, countLabel: '' }) : empty;
   }
   
   const splitGroupsByUsage = (groups) => {
@@ -637,11 +649,12 @@ const EnhancedHostPlantDisplay = ({
   };
 
   const { hostGroups, flowerGroups, resourceGroups } = splitGroupsByUsage(sortedGroups);
+  const isHostOnly = Boolean(children) && hostGroups.length > 0 && flowerGroups.length === 0 && collectionGroups.length === 0;
   
-  return (
+  const body = (
     <div className="space-y-4">
       {hostGroups.length > 0 && (
-        <PlantUseList groups={hostGroups} kind="host" locale={locale} plantDetails={plantDetails} />
+        <PlantUseList groups={hostGroups} kind="host" locale={locale} plantDetails={plantDetails} labelledBy={isHostOnly ? headingId : ''} />
       )}
 
       {flowerGroups.length > 0 && (
@@ -673,6 +686,12 @@ const EnhancedHostPlantDisplay = ({
       )}
     </div>
   );
+  return children ? children({
+    body,
+    headingId,
+    hasFlowerVisits: flowerGroups.length > 0,
+    countLabel: isHostOnly ? formatPlantCount(hostGroups.length, isEnglish) : '',
+  }) : body;
 };
 
 /**

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import {
   getLocaleFromPath,
@@ -15,6 +15,7 @@ const FloatingActionButton = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const [tocItems, setTocItems] = useState([]);
+  const refreshTocRef = useRef(null);
   // 下へ読み進めている間はボタンを隠す（右下の固定ボタンが食草欄のラベルなどに重なっていた）。
   // 少しでも上へ戻すと再び出る
   const [isScrollHidden, setIsScrollHidden] = useState(false);
@@ -22,7 +23,8 @@ const FloatingActionButton = () => {
   const locale = getLocaleFromPath(location.pathname || '/');
   const isEnglish = isEnglishLocale(locale);
   const normalizedPathname = stripLocalePrefix(location.pathname || '/');
-  const isDetailPage = /\/(moth|butterfly|beetle|longhornbeetle|barkbeetle|leafbeetle|aphid|plant)\//.test(normalizedPathname);
+  // 種名・植物名まで付いたURLだけを詳細ページとみなす。/moth/・/plant/ の一覧には目次に載せる欄がない
+  const isDetailPage = /^\/(moth|butterfly|beetle|longhornbeetle|barkbeetle|leafbeetle|aphid|plant)\/[^/]+/.test(normalizedPathname);
 
   // 詳細ページでは常時表示する。
   // 以前は上部にDetailSectionNav（セクションナビ帯）がありデスクトップは
@@ -99,10 +101,15 @@ const FloatingActionButton = () => {
     let cancelled = false;
     let attempts = 0;
     let timer = null;
-    const checkSections = () => {
-      if (cancelled) return;
+    const readSections = () => {
       const items = collectAvailableSectionItems(possibleSections);
       setTocItems(items);
+      return items;
+    };
+    refreshTocRef.current = readSections;
+    const checkSections = () => {
+      if (cancelled) return;
+      const items = readSections();
       attempts += 1;
       // 静的HTMLの写しを出している間は地図・関係図の欄がまだないので、画面に切り替わるまで調べ直す
       const isIncomplete = items.length === 0 || document.querySelector('[data-prerendered-snapshot]');
@@ -142,6 +149,8 @@ const FloatingActionButton = () => {
   };
 
   const toggleMenu = () => {
+    // 写真や関係図は、記録があるときだけ後から現れる。開くときに、いま表示中の欄を読み直す
+    if (!isOpen) refreshTocRef.current?.();
     setIsOpen(!isOpen);
   };
 

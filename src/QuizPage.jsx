@@ -172,6 +172,9 @@ const modeLabels = {
 
 const optionNumbers = ['1', '2', '3', '4'];
 
+// キーボードの操作説明はPCだけに出す（スマホ幅と、指で操作するタブレットでは出さない）
+const KEYBOARD_HINT_CLASS = 'hidden sm:[@media(pointer:fine)]:block';
+
 const labelsFor = (isEnglish) => ({
   title: isEnglish ? 'Four-Choice Host Plant Quiz' : '昆虫と食草の4択図鑑',
   subtitle: isEnglish
@@ -948,7 +951,7 @@ const QuizPage = ({
               {labels.startFailed}
             </p>
           )}
-          <p className="mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400">{labels.keyboard}</p>
+          <p className={`mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
         </div>
 
         <div className="mt-5 border-t border-slate-200 pt-5 dark:border-slate-800">
@@ -1124,7 +1127,7 @@ const QuizPage = ({
             <p className="sr-only" role="status">
               {currentAnswer && (currentAnswer.isCorrect ? labels.correct : incorrectFeedback)}
             </p>
-            <p className="mt-3 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">{labels.keyboard}</p>
+            <p className={`mt-3 text-xs text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
 
             {selectedOptionId && (
               <div className="mt-5 border-t border-slate-200 pt-4 dark:border-slate-700">
