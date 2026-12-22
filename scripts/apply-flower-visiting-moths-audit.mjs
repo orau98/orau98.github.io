@@ -10,6 +10,7 @@ import {
   serializeField,
   toObjects,
 } from './lib/csvQuality.mjs';
+import { flowerImageSuccessorState } from './lib/flowerOriginalImageSuccessor.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_ROOT = process.env.FLOWER_MOTHS_DATA_ROOT
@@ -317,7 +318,8 @@ function validateResult(source, ledger, baselineRelationshipCounts) {
   if (legacyDuplicates !== 0 && legacyDuplicates !== LEGACY_DUPLICATE_RECORD_IDS.length) {
     throw new Error('moth source duplicates are only partially consolidated');
   }
-  const expectedSourceRowCount = 2979 + legacyDuplicates;
+  const successor = flowerImageSuccessorState(rows);
+  const expectedSourceRowCount = 2979 + legacyDuplicates + successor.net;
   if (sourceRows.length !== expectedSourceRowCount) {
     throw new Error(`unexpected source row count: ${sourceRows.length} != ${expectedSourceRowCount}`);
   }
