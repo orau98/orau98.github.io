@@ -58,7 +58,14 @@ test('チャマダラキリガの文献上の食樹と成虫の訪花を区別�
   const visits = plantUse.filter((record) => record.isFlowerVisit);
   const feeds = plantUse.filter((record) => !record.isFlowerVisit);
   assert.deepEqual(feeds.map((record) => record.name).sort(), ['アカガシ', 'アラカシ']);
-  assert.equal(visits.length, 5);
+  // The original illustrated account (No. 416, pp. 165–166) lists exactly
+  // these seven plants. Kaki is not in its flower list; the independent
+  // literature-only oak records above remain distinct.
+  assert.deepEqual(visits.map((record) => record.name).sort(),
+    ['アオキ', 'アセビ', 'サザンカ', 'ツバキ', 'ツワブキ', 'ヒサカキ', 'ヤツデ'].sort());
+  assert.ok(visits.every((record) => record.lifeStage === '成虫'
+    && record.plantPart === '花'
+    && record.reference === '花を訪れる蛾たち　知られざる姿を求めて'));
   for (const host of feeds) {
     assert.equal(host.observationType, '文献');
     assert.equal(host.lifeStage, '');
