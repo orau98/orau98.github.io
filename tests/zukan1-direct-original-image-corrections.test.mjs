@@ -15,7 +15,7 @@ const counts=rs=>{const m=new Map();for(const r of rs)m.set(key(r),(m.get(key(r)
 const exact = (r,shape)=>shape===null?r===undefined:r!==undefined&&Object.keys(r).filter(k=>k!=='__recordIndex').length===Object.keys(shape).length&&Object.entries(shape).every(([k,v])=>r[k]===v);
 function readLedger(){
  const raw=fs.readFileSync(LEDGER);
- assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'099af758ddbb8033f9a30c426dd6555af25299e36b7c1d2a9675d6d7e07969a2');
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'d6b9b54e6219b0f7c2cb95cd2935b6ddd42a2ca1af6a2cb7c86d70674470a30b');
  const j=JSON.parse(raw);
  assert.deepEqual(j.counts,{modified:126,removed:64,added:1,net:-63});
  assert.equal(j.changes.length,191);
@@ -43,6 +43,8 @@ test('I-volume direct image corrections are exact, bounded, and keep independent
  for (const [id,part] of [['hostplant-001063','樹皮'],['hostplant-001064','枯れ葉'],['hostplant-001404','果実'],['hostplant-001678','球果'],['hostplant-001724','花・果実']]) assert.equal(by.get(id)?.plant_part,part);
  assert.equal(by.get('hostplant-001482')?.plant_name,'ウド');
  assert.equal(by.get('hostplant-001453')?.plant_family,'キツネノマゴ科');
+ assert.equal(by.get('hostplant-001453')?.plant_name,'コダチスズムシソウ');
+ assert.equal(by.get('hostplant-001453')?.plant_part,'');
  assert.ok(!by.has('hostplant-002067'));assert.equal(by.get('hostplant-002068')?.plant_name,'アカシデ');
  assert.equal(by.get('host-zukan1-recheck-20261223-3608-enju')?.observation_type,'国外');
 });
