@@ -72,3 +72,20 @@ test('別名と標準名をまたぐ昆虫記録・解説・植物相調査を�
   assert.deepEqual(collectPlantPageNames(result.hostPlantsMap, result.plantDetails), ['コナラ']);
   assert.deepEqual(ylist, snapshot);
 });
+
+test('調査記録だけの植物は別名の参照先ではなく自身のYList分類を使う', () => {
+  const { plantDetails } = buildHostPlantDataset([], {
+    aliasToCanonical: { ゴヨウマツ: 'ヒメコマツ' },
+    plants: {
+      ゴヨウマツ: { orderJp: 'マツ目', scientificName: 'Pinus parviflora' },
+      ヒメコマツ: { orderJp: 'マツ目', scientificName: 'Pinus parviflora var. parviflora' },
+    },
+  }, [], [{
+    plant_name: 'ゴヨウマツ', scientific_name: 'Pinus parviflora', record_id: 'r3',
+    locality: '青森', survey_year: '2025', reference: '調査報告',
+    source_url: 'https://example.org/record',
+  }]);
+  assert.equal(plantDetails.ゴヨウマツ.order, 'マツ目');
+  assert.equal(plantDetails.ゴヨウマツ.scientificName, 'Pinus parviflora');
+  assert.equal(plantDetails.ヒメコマツ, undefined);
+});
