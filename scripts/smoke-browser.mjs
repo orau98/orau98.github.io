@@ -819,6 +819,8 @@ export async function runBrowserSmoke() {
       }
     }
     await runDisplaySmoke(browser, origin);
+    const { checkMobileResults } = await import('./lib/mobileResultsSmoke.mjs');
+    await checkMobileResults(browser, origin);
     await checkCollectionEvidence(browser, origin);
     await checkObservationMaps(browser, origin);
     await checkProfileAdLoading(browser, origin);
