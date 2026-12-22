@@ -35,8 +35,40 @@ test('科別に同名植物を分け、採集のみの植物と調査記録の�
   }]);
   assert.deepEqual(result.hostPlantsMap, { タカノツメ: ['甲'], トウガラシ: ['乙'] });
   assert.equal(result.plantDetails.ブナ.genus, 'Fagus');
+  // 調査で初めて現れた植物にも、分類補完の段階で自身の和名が登録される。
+  assert.deepEqual(result.plantDetails.ブナ.aliases, ['ブナ']);
   assert.deepEqual(
     collectPlantPageNames(result.hostPlantsMap, result.plantDetails).sort(),
     ['タカノツメ', 'トウガラシ', 'サクラ', 'ブナ'].sort(),
   );
+});
+
+test('別名と標準名をまたぐ昆虫記録・解説・植物相調査を一つの植物詳細にまとめる', () => {
+  const ylist = {
+    plants: { コナラ: { aliases: ['ハハソ'], familyJp: 'ブナ科', scientificName: 'Quercus serrata' } },
+    aliasToCanonical: { ハハソ: 'コナラ' },
+  };
+  const snapshot = structuredClone(ylist);
+  const result = buildHostPlantDataset([
+    insect('ルリガ', { name: 'ハハソ' }, { name: 'コナラ' }),
+    insect('アオガ', { name: 'コナラ' }),
+    insect('シロガ', { name: 'ハハソ', observationType: '採集植物' }),
+    insect('キガ', { name: 'ハハソ', plantPart: '枯葉' }),
+  ], ylist, [{ plant_name: 'ハハソ', habit: '落葉高木' }], [{
+    plant_name: 'コナラ', record_id: 'r2', locality: '青森', survey_year: '2025',
+    reference: '調査報告', source_url: 'https://example.org/record',
+  }]);
+
+  assert.deepEqual(result.hostPlantsMap, { コナラ: ['アオガ', 'ルリガ'] });
+  assert.deepEqual(result.deadLeafPlants, { コナラ: ['キガ'] });
+  assert.deepEqual(Object.keys(result.plantDetails), ['コナラ']);
+  const detail = result.plantDetails.コナラ;
+  assert.deepEqual(detail.collectionInsects, ['シロガ']);
+  assert.equal(detail.profile.sourcePlantName, 'ハハソ');
+  assert.equal(detail.profile.habit, '落葉高木');
+  assert.equal(detail.floraOccurrences[0].id, 'r2');
+  assert.equal(detail.scientificName, 'Quercus serrata');
+  assert.equal(result.aliasToCanonical.ハハソ, 'コナラ');
+  assert.deepEqual(collectPlantPageNames(result.hostPlantsMap, result.plantDetails), ['コナラ']);
+  assert.deepEqual(ylist, snapshot);
 });
