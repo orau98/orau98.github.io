@@ -1,0 +1,3053 @@
+{
+  "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+  "source": {
+    "title": "花を訪れる蛾たち 知られざる姿を求めて",
+    "original_image_working_copy_sha256": "61d7ff1d3906ec4ce3c67b74b460a97619ebbf8327a9ad597ef9ca4e81f62fd7",
+    "basis": "original printed pp94–96,115–121,134–135, actual images and fixed source order"
+  },
+  "base_commit": "efdc3ad64d9596188d9ffc1d77c1d0d171ec3b28",
+  "counts": {
+    "modified": 102,
+    "removed": 4,
+    "added": 20,
+    "net": 16
+  },
+  "changes": [
+    {
+      "id": "hostplant-903566",
+      "before": {
+        "record_id": "hostplant-903566",
+        "insect_id": "species-4206",
+        "plant_name": "ヤクシソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903566",
+        "insect_id": "species-4232",
+        "plant_name": "ヤクシソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903567",
+      "before": {
+        "record_id": "hostplant-903567",
+        "insect_id": "species-4206",
+        "plant_name": "ヤマボクチ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903567",
+        "insect_id": "species-4232",
+        "plant_name": "ヤマボクチ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903568",
+      "before": {
+        "record_id": "hostplant-903568",
+        "insect_id": "species-4206",
+        "plant_name": "ノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903568",
+        "insect_id": "species-4232",
+        "plant_name": "ノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903569",
+      "before": {
+        "record_id": "hostplant-903569",
+        "insect_id": "species-4206",
+        "plant_name": "ヒメアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903569",
+        "insect_id": "species-4232",
+        "plant_name": "ヒメアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903570",
+      "before": {
+        "record_id": "hostplant-903570",
+        "insect_id": "species-4206",
+        "plant_name": "ヨシノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903570",
+        "insect_id": "species-4232",
+        "plant_name": "ヨシノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903571",
+      "before": {
+        "record_id": "hostplant-903571",
+        "insect_id": "species-4206",
+        "plant_name": "ツワブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903571",
+        "insect_id": "species-4232",
+        "plant_name": "ツワブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903572",
+      "before": {
+        "record_id": "hostplant-903572",
+        "insect_id": "species-4206",
+        "plant_name": "アメリカセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903572",
+        "insect_id": "species-4232",
+        "plant_name": "アメリカセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903573",
+      "before": {
+        "record_id": "hostplant-903573",
+        "insect_id": "species-4206",
+        "plant_name": "コセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903573",
+        "insect_id": "species-4232",
+        "plant_name": "コセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903574",
+      "before": {
+        "record_id": "hostplant-903574",
+        "insect_id": "species-4206",
+        "plant_name": "オオアレチノギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903574",
+        "insect_id": "species-4232",
+        "plant_name": "オオアレチノギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903575",
+      "before": {
+        "record_id": "hostplant-903575",
+        "insect_id": "species-4206",
+        "plant_name": "ノコンギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903575",
+        "insect_id": "species-4232",
+        "plant_name": "ノコンギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903576",
+      "before": {
+        "record_id": "hostplant-903576",
+        "insect_id": "species-4206",
+        "plant_name": "シロヨメナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903576",
+        "insect_id": "species-4232",
+        "plant_name": "シロヨメナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903577",
+      "before": {
+        "record_id": "hostplant-903577",
+        "insect_id": "species-4206",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903577",
+        "insect_id": "species-4232",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903578",
+      "before": {
+        "record_id": "hostplant-903578",
+        "insect_id": "species-4206",
+        "plant_name": "アキノキリンソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903578",
+        "insect_id": "species-4232",
+        "plant_name": "アキノキリンソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903579",
+      "before": {
+        "record_id": "hostplant-903579",
+        "insect_id": "species-4206",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903579",
+        "insect_id": "species-4232",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903580",
+      "before": {
+        "record_id": "hostplant-903580",
+        "insect_id": "species-4206",
+        "plant_name": "オトコエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903580",
+        "insect_id": "species-4232",
+        "plant_name": "オトコエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903581",
+      "before": {
+        "record_id": "hostplant-903581",
+        "insect_id": "species-4206",
+        "plant_name": "ヒキオコシ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903581",
+        "insect_id": "species-4232",
+        "plant_name": "ヒキオコシ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903582",
+      "before": {
+        "record_id": "hostplant-903582",
+        "insect_id": "species-4206",
+        "plant_name": "アキチョウジ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903582",
+        "insect_id": "species-4232",
+        "plant_name": "アキチョウジ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903583",
+      "before": {
+        "record_id": "hostplant-903583",
+        "insect_id": "species-4206",
+        "plant_name": "ミカエリソウ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903583",
+        "insect_id": "species-4232",
+        "plant_name": "ミカエリソウ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903584",
+      "before": {
+        "record_id": "hostplant-903584",
+        "insect_id": "species-4206",
+        "plant_name": "アケボノソウ",
+        "plant_family": "リンドウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903584",
+        "insect_id": "species-4232",
+        "plant_name": "アケボノソウ",
+        "plant_family": "リンドウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903585",
+      "before": {
+        "record_id": "hostplant-903585",
+        "insect_id": "species-4206",
+        "plant_name": "オカトラノオ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903585",
+        "insect_id": "species-4232",
+        "plant_name": "オカトラノオ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903586",
+      "before": {
+        "record_id": "hostplant-903586",
+        "insect_id": "species-4206",
+        "plant_name": "シラネセンキュウ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903586",
+        "insect_id": "species-4232",
+        "plant_name": "シラネセンキュウ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903587",
+      "before": {
+        "record_id": "hostplant-903587",
+        "insect_id": "species-4206",
+        "plant_name": "シシウド",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903587",
+        "insect_id": "species-4232",
+        "plant_name": "シシウド",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903588",
+      "before": {
+        "record_id": "hostplant-903588",
+        "insect_id": "species-4206",
+        "plant_name": "ハナウド",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903588",
+        "insect_id": "species-4232",
+        "plant_name": "ハナウド",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903589",
+      "before": {
+        "record_id": "hostplant-903589",
+        "insect_id": "species-4206",
+        "plant_name": "ウド",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903589",
+        "insect_id": "species-4232",
+        "plant_name": "ウド",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903590",
+      "before": {
+        "record_id": "hostplant-903590",
+        "insect_id": "species-4206",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903590",
+        "insect_id": "species-4232",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903591",
+      "before": {
+        "record_id": "hostplant-903591",
+        "insect_id": "species-4206",
+        "plant_name": "サラシナショウマ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903591",
+        "insect_id": "species-4232",
+        "plant_name": "サラシナショウマ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903592",
+      "before": {
+        "record_id": "hostplant-903592",
+        "insect_id": "species-4206",
+        "plant_name": "ハコネウツギ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903592",
+        "insect_id": "species-4232",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903593",
+      "before": {
+        "record_id": "hostplant-903593",
+        "insect_id": "species-4206",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903593",
+        "insect_id": "species-4232",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903594",
+      "before": {
+        "record_id": "hostplant-903594",
+        "insect_id": "species-4206",
+        "plant_name": "クサギ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903594",
+        "insect_id": "species-4232",
+        "plant_name": "クサギ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903595",
+      "before": {
+        "record_id": "hostplant-903595",
+        "insect_id": "species-4206",
+        "plant_name": "トウネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903595",
+        "insect_id": "species-4232",
+        "plant_name": "トウネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903596",
+      "before": {
+        "record_id": "hostplant-903596",
+        "insect_id": "species-4206",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903596",
+        "insect_id": "species-4232",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903597",
+      "before": {
+        "record_id": "hostplant-903597",
+        "insect_id": "species-4206",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903597",
+        "insect_id": "species-4232",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903598",
+      "before": {
+        "record_id": "hostplant-903598",
+        "insect_id": "species-4206",
+        "plant_name": "アサガラ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903598",
+        "insect_id": "species-4232",
+        "plant_name": "アサガラ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903599",
+      "before": {
+        "record_id": "hostplant-903599",
+        "insect_id": "species-4206",
+        "plant_name": "ネジキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903599",
+        "insect_id": "species-4232",
+        "plant_name": "ネジキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903600",
+      "before": {
+        "record_id": "hostplant-903600",
+        "insect_id": "species-4206",
+        "plant_name": "モチツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903600",
+        "insect_id": "species-4232",
+        "plant_name": "モチツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903601",
+      "before": {
+        "record_id": "hostplant-903601",
+        "insect_id": "species-4206",
+        "plant_name": "オオムラサキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903601",
+        "insect_id": "species-4232",
+        "plant_name": "オオムラサキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903602",
+      "before": {
+        "record_id": "hostplant-903602",
+        "insect_id": "species-4206",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903602",
+        "insect_id": "species-4232",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903603",
+      "before": {
+        "record_id": "hostplant-903603",
+        "insect_id": "species-4206",
+        "plant_name": "ヤツデ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903603",
+        "insect_id": "species-4232",
+        "plant_name": "ヤツデ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903604",
+      "before": {
+        "record_id": "hostplant-903604",
+        "insect_id": "species-4206",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903604",
+        "insect_id": "species-4232",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903605",
+      "before": {
+        "record_id": "hostplant-903605",
+        "insect_id": "species-4206",
+        "plant_name": "ツルウメモドキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903605",
+        "insect_id": "species-4232",
+        "plant_name": "ツルウメモドキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903606",
+      "before": {
+        "record_id": "hostplant-903606",
+        "insect_id": "species-4206",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903606",
+        "insect_id": "species-4232",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903607",
+      "before": {
+        "record_id": "hostplant-903607",
+        "insect_id": "species-4206",
+        "plant_name": "ヤマウルシ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903607",
+        "insect_id": "species-4232",
+        "plant_name": "ヤマウルシ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903608",
+      "before": {
+        "record_id": "hostplant-903608",
+        "insect_id": "species-4206",
+        "plant_name": "ヤマハゼ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903608",
+        "insect_id": "species-4232",
+        "plant_name": "ヤマハゼ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903609",
+      "before": {
+        "record_id": "hostplant-903609",
+        "insect_id": "species-4206",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903609",
+        "insect_id": "species-4232",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903610",
+      "before": {
+        "record_id": "hostplant-903610",
+        "insect_id": "species-4206",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903610",
+        "insect_id": "species-4232",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903611",
+      "before": {
+        "record_id": "hostplant-903611",
+        "insect_id": "species-4206",
+        "plant_name": "ネムノキ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903611",
+        "insect_id": "species-4232",
+        "plant_name": "ネムノキ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903612",
+      "before": {
+        "record_id": "hostplant-903612",
+        "insect_id": "species-4206",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903612",
+        "insect_id": "species-4232",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903613",
+      "before": {
+        "record_id": "hostplant-903613",
+        "insect_id": "species-4206",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903613",
+        "insect_id": "species-4232",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903614",
+      "before": {
+        "record_id": "hostplant-903614",
+        "insect_id": "species-4206",
+        "plant_name": "キイチゴ類",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903614",
+        "insect_id": "species-4232",
+        "plant_name": "キイチゴ類",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903615",
+      "before": {
+        "record_id": "hostplant-903615",
+        "insect_id": "species-4206",
+        "plant_name": "トベラ",
+        "plant_family": "トベラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903615",
+        "insect_id": "species-4232",
+        "plant_name": "トベラ",
+        "plant_family": "トベラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903616",
+      "before": {
+        "record_id": "hostplant-903616",
+        "insect_id": "species-4206",
+        "plant_name": "コガクウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903616",
+        "insect_id": "species-4232",
+        "plant_name": "コガクウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903617",
+      "before": {
+        "record_id": "hostplant-903617",
+        "insect_id": "species-4206",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903617",
+        "insect_id": "species-4232",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903618",
+      "before": {
+        "record_id": "hostplant-903618",
+        "insect_id": "species-4206",
+        "plant_name": "サザンカ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903618",
+        "insect_id": "species-4232",
+        "plant_name": "サザンカ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903619",
+      "before": {
+        "record_id": "hostplant-903619",
+        "insect_id": "species-4206",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903619",
+        "insect_id": "species-4232",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.181 pp116–117"
+    },
+    {
+      "id": "hostplant-903659",
+      "before": {
+        "record_id": "hostplant-903659",
+        "insect_id": "species-4324",
+        "plant_name": "ヤクシソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903659",
+        "insect_id": "species-4418",
+        "plant_name": "ヤクシソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903660",
+      "before": {
+        "record_id": "hostplant-903660",
+        "insect_id": "species-4324",
+        "plant_name": "コウヤボウキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903660",
+        "insect_id": "species-4418",
+        "plant_name": "コウヤボウキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903661",
+      "before": {
+        "record_id": "hostplant-903661",
+        "insect_id": "species-4324",
+        "plant_name": "ツワブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903661",
+        "insect_id": "species-4418",
+        "plant_name": "ツワブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903662",
+      "before": {
+        "record_id": "hostplant-903662",
+        "insect_id": "species-4324",
+        "plant_name": "ノジギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903662",
+        "insect_id": "species-4418",
+        "plant_name": "ノジギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903663",
+      "before": {
+        "record_id": "hostplant-903663",
+        "insect_id": "species-4324",
+        "plant_name": "シロヨメナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903663",
+        "insect_id": "species-4418",
+        "plant_name": "シロヨメナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903664",
+      "before": {
+        "record_id": "hostplant-903664",
+        "insect_id": "species-4324",
+        "plant_name": "ヘクソカズラ",
+        "plant_family": "アカネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903664",
+        "insect_id": "species-4418",
+        "plant_name": "ヘクソカズラ",
+        "plant_family": "アカネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903665",
+      "before": {
+        "record_id": "hostplant-903665",
+        "insect_id": "species-4324",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903665",
+        "insect_id": "species-4418",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903666",
+      "before": {
+        "record_id": "hostplant-903666",
+        "insect_id": "species-4324",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903666",
+        "insect_id": "species-4418",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903667",
+      "before": {
+        "record_id": "hostplant-903667",
+        "insect_id": "species-4324",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903667",
+        "insect_id": "species-4418",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903668",
+      "before": {
+        "record_id": "hostplant-903668",
+        "insect_id": "species-4324",
+        "plant_name": "ネジキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903668",
+        "insect_id": "species-4418",
+        "plant_name": "ネジキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903669",
+      "before": {
+        "record_id": "hostplant-903669",
+        "insect_id": "species-4324",
+        "plant_name": "ヤツデ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903669",
+        "insect_id": "species-4418",
+        "plant_name": "ヤツデ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903670",
+      "before": {
+        "record_id": "hostplant-903670",
+        "insect_id": "species-4324",
+        "plant_name": "トベラ",
+        "plant_family": "トベラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903670",
+        "insect_id": "species-4418",
+        "plant_name": "トベラ",
+        "plant_family": "トベラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903671",
+      "before": {
+        "record_id": "hostplant-903671",
+        "insect_id": "species-4324",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903671",
+        "insect_id": "species-4418",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.196 p120"
+    },
+    {
+      "id": "hostplant-903688",
+      "before": {
+        "record_id": "hostplant-903688",
+        "insect_id": "species-4418",
+        "plant_name": "ノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903688",
+        "insect_id": "species-4428",
+        "plant_name": "ノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903689",
+      "before": {
+        "record_id": "hostplant-903689",
+        "insect_id": "species-4418",
+        "plant_name": "ヨシノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903689",
+        "insect_id": "species-4428",
+        "plant_name": "ヨシノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903690",
+      "before": {
+        "record_id": "hostplant-903690",
+        "insect_id": "species-4418",
+        "plant_name": "アメリカセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903690",
+        "insect_id": "species-4428",
+        "plant_name": "アメリカセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903691",
+      "before": {
+        "record_id": "hostplant-903691",
+        "insect_id": "species-4418",
+        "plant_name": "コセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903691",
+        "insect_id": "species-4428",
+        "plant_name": "コセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903692",
+      "before": {
+        "record_id": "hostplant-903692",
+        "insect_id": "species-4418",
+        "plant_name": "ヒメジョオン",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903692",
+        "insect_id": "species-4428",
+        "plant_name": "ヒメジョオン",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903693",
+      "before": {
+        "record_id": "hostplant-903693",
+        "insect_id": "species-4418",
+        "plant_name": "オオアレチノギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903693",
+        "insect_id": "species-4428",
+        "plant_name": "オオアレチノギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903694",
+      "before": {
+        "record_id": "hostplant-903694",
+        "insect_id": "species-4418",
+        "plant_name": "ノコンギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903694",
+        "insect_id": "species-4428",
+        "plant_name": "ノコンギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903695",
+      "before": {
+        "record_id": "hostplant-903695",
+        "insect_id": "species-4418",
+        "plant_name": "コスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903695",
+        "insect_id": "species-4428",
+        "plant_name": "コスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903696",
+      "before": {
+        "record_id": "hostplant-903696",
+        "insect_id": "species-4418",
+        "plant_name": "マリーゴールド",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903696",
+        "insect_id": "species-4428",
+        "plant_name": "マリーゴールド",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903697",
+      "before": {
+        "record_id": "hostplant-903697",
+        "insect_id": "species-4418",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903697",
+        "insect_id": "species-4428",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903698",
+      "before": {
+        "record_id": "hostplant-903698",
+        "insect_id": "species-4418",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903698",
+        "insect_id": "species-4428",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903699",
+      "before": {
+        "record_id": "hostplant-903699",
+        "insect_id": "species-4418",
+        "plant_name": "ツリガネニンジン",
+        "plant_family": "キキョウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903699",
+        "insect_id": "species-4428",
+        "plant_name": "ツリガネニンジン",
+        "plant_family": "キキョウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903700",
+      "before": {
+        "record_id": "hostplant-903700",
+        "insect_id": "species-4418",
+        "plant_name": "オトコエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903700",
+        "insect_id": "species-4428",
+        "plant_name": "オトコエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903701",
+      "before": {
+        "record_id": "hostplant-903701",
+        "insect_id": "species-4418",
+        "plant_name": "ハナウド",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903701",
+        "insect_id": "species-4428",
+        "plant_name": "ハナウド",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903702",
+      "before": {
+        "record_id": "hostplant-903702",
+        "insect_id": "species-4418",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903702",
+        "insect_id": "species-4428",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903703",
+      "before": {
+        "record_id": "hostplant-903703",
+        "insect_id": "species-4418",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903703",
+        "insect_id": "species-4428",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903704",
+      "before": {
+        "record_id": "hostplant-903704",
+        "insect_id": "species-4418",
+        "plant_name": "ムラサキツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903704",
+        "insect_id": "species-4428",
+        "plant_name": "ムラサキツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903705",
+      "before": {
+        "record_id": "hostplant-903705",
+        "insect_id": "species-4418",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903705",
+        "insect_id": "species-4428",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903706",
+      "before": {
+        "record_id": "hostplant-903706",
+        "insect_id": "species-4418",
+        "plant_name": "クサギ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903706",
+        "insect_id": "species-4428",
+        "plant_name": "クサギ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903707",
+      "before": {
+        "record_id": "hostplant-903707",
+        "insect_id": "species-4418",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903707",
+        "insect_id": "species-4428",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903708",
+      "before": {
+        "record_id": "hostplant-903708",
+        "insect_id": "species-4418",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903708",
+        "insect_id": "species-4428",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903709",
+      "before": {
+        "record_id": "hostplant-903709",
+        "insect_id": "species-4418",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903709",
+        "insect_id": "species-4428",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903710",
+      "before": {
+        "record_id": "hostplant-903710",
+        "insect_id": "species-4418",
+        "plant_name": "オオムラサキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903710",
+        "insect_id": "species-4428",
+        "plant_name": "オオムラサキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903711",
+      "before": {
+        "record_id": "hostplant-903711",
+        "insect_id": "species-4418",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903711",
+        "insect_id": "species-4428",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903712",
+      "before": {
+        "record_id": "hostplant-903712",
+        "insect_id": "species-4418",
+        "plant_name": "ツルウメモドキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903712",
+        "insect_id": "species-4428",
+        "plant_name": "ツルウメモドキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903713",
+      "before": {
+        "record_id": "hostplant-903713",
+        "insect_id": "species-4418",
+        "plant_name": "ニシキギ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903713",
+        "insect_id": "species-4428",
+        "plant_name": "ニシキギ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903714",
+      "before": {
+        "record_id": "hostplant-903714",
+        "insect_id": "species-4418",
+        "plant_name": "ウンシュウミカン",
+        "plant_family": "ミカン科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903714",
+        "insect_id": "species-4428",
+        "plant_name": "ウンシュウミカン",
+        "plant_family": "ミカン科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903715",
+      "before": {
+        "record_id": "hostplant-903715",
+        "insect_id": "species-4418",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903715",
+        "insect_id": "species-4428",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903716",
+      "before": {
+        "record_id": "hostplant-903716",
+        "insect_id": "species-4418",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903716",
+        "insect_id": "species-4428",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903717",
+      "before": {
+        "record_id": "hostplant-903717",
+        "insect_id": "species-4418",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903717",
+        "insect_id": "species-4428",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903718",
+      "before": {
+        "record_id": "hostplant-903718",
+        "insect_id": "species-4418",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903718",
+        "insect_id": "species-4428",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903719",
+      "before": {
+        "record_id": "hostplant-903719",
+        "insect_id": "species-4418",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903719",
+        "insect_id": "species-4428",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.200 pp120–121"
+    },
+    {
+      "id": "hostplant-903024",
+      "before": {
+        "record_id": "hostplant-903024",
+        "insect_id": "species-3254",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903024",
+        "insect_id": "species-3293",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.69 p94"
+    },
+    {
+      "id": "hostplant-903025",
+      "before": {
+        "record_id": "hostplant-903025",
+        "insect_id": "species-3254",
+        "plant_name": "トウネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903025",
+        "insect_id": "species-3293",
+        "plant_name": "トウネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.69 p94"
+    },
+    {
+      "id": "hostplant-903027",
+      "before": {
+        "record_id": "hostplant-903027",
+        "insect_id": "species-3254",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-903027",
+        "insect_id": "species-3293",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No.69 p94"
+    },
+    {
+      "id": "hostplant-903064",
+      "before": {
+        "record_id": "hostplant-903064",
+        "insect_id": "species-3327",
+        "plant_name": "ノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "ノアザミ absent No76 p95–96; correct existing #903063 ヨシノアザミ and #903065 ヤツガタケアザミ retained"
+    },
+    {
+      "id": "hostplant-903737",
+      "before": {
+        "record_id": "hostplant-903737",
+        "insect_id": "species-4428",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "リョウブ absent No200; No204 correct #903744"
+    },
+    {
+      "id": "hostplant-903738",
+      "before": {
+        "record_id": "hostplant-903738",
+        "insect_id": "species-4428",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "クリ No200 actual #903719 after migration to4428; this is duplicate source block No204, #903745 correct 3554 preserved"
+    },
+    {
+      "id": "hostplant-903908",
+      "before": {
+        "record_id": "hostplant-903908",
+        "insect_id": "species-3783",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "No267 Pachyligia dolosa×ソメイヨシノ absent p135 list and p134 text; No266 #903903 and No268 #903917 true species rows preserve."
+    },
+    {
+      "id": "host-flower-2008-no177-001",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-001",
+        "insect_id": "species-4206",
+        "plant_name": "ヒメアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-002",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-002",
+        "insect_id": "species-4206",
+        "plant_name": "ヨシノアザミ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-003",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-003",
+        "insect_id": "species-4206",
+        "plant_name": "ノコンギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-004",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-004",
+        "insect_id": "species-4206",
+        "plant_name": "カントウヨメナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-005",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-005",
+        "insect_id": "species-4206",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-006",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-006",
+        "insect_id": "species-4206",
+        "plant_name": "アキノキリンソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-007",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-007",
+        "insect_id": "species-4206",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-008",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-008",
+        "insect_id": "species-4206",
+        "plant_name": "シラネセンキュウ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-009",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-009",
+        "insect_id": "species-4206",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-010",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-010",
+        "insect_id": "species-4206",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-011",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-011",
+        "insect_id": "species-4206",
+        "plant_name": "マユミ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-012",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-012",
+        "insect_id": "species-4206",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-013",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-013",
+        "insect_id": "species-4206",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-014",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-014",
+        "insect_id": "species-4206",
+        "plant_name": "サザンカ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no177-015",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no177-015",
+        "insect_id": "species-4206",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No177 pp115–116"
+    },
+    {
+      "id": "host-flower-2008-no190-001",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no190-001",
+        "insect_id": "species-4324",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No190 pp118–119"
+    },
+    {
+      "id": "host-flower-2008-no190-002",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no190-002",
+        "insect_id": "species-4324",
+        "plant_name": "アキノキリンソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No190 pp118–119"
+    },
+    {
+      "id": "host-flower-2008-no190-003",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no190-003",
+        "insect_id": "species-4324",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No190 pp118–119"
+    },
+    {
+      "id": "host-flower-2008-no069-001",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no069-001",
+        "insect_id": "species-3293",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No69 p94"
+    },
+    {
+      "id": "host-flower-2008-no069-002",
+      "before": null,
+      "after": {
+        "record_id": "host-flower-2008-no069-002",
+        "insect_id": "species-3293",
+        "plant_name": "ネジキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "evidence": "No69 p94"
+    }
+  ]
+}
