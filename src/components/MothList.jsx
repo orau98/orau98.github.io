@@ -15,7 +15,7 @@ import { hiraganaToKatakana, normalizeNFKC } from '../utils/text';
 import { getSearchMatchTier, splitNameList } from '../utils/searchRelevance';
 import { filterBySearchQuery, parseSearchQuery } from '../utils/searchQuery';
 import SearchableSelect from './SearchableSelect';
-import { ListDisplayControls, PerPageSelect, PresetFilterChips } from './ListToolbar';
+import { ListDisplayControls, PresetFilterChips } from './ListToolbar';
 import ManualAdSlot from './ManualAdSlot';
 import useSeoMeta from '../hooks/useSeoMeta';
 import {
@@ -97,6 +97,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       winter: isEnglish ? 'Winter' : '冬',
       seasonGroup: isEnglish ? 'Season' : '季節',
       monthGroup: isEnglish ? 'Month' : '月',
+      displaySettings: isEnglish ? 'Display settings' : '表示設定',
       view: isEnglish ? 'View' : '表示',
       cards: isEnglish ? 'Cards' : 'カード',
       compact: isEnglish ? 'Compact' : 'コンパクト',
@@ -1023,14 +1024,6 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     ];
     const resultCountValue = hasPreviewData ? listTotal : (sortedMoths?.length ?? filteredMoths?.length ?? 0);
     const resultsLabel = ui.resultCount(resultCountValue);
-    const displayLabels = {
-      view: ui.view,
-      cards: ui.cards,
-      compact: ui.compact,
-      perPage: ui.perPage,
-      autoPerPage: ui.autoPerPage,
-      sort: ui.sort,
-    };
     const renderFullControls = ({ showResultsLabel = true, mobileInline = false } = {}) => {
       const idSuffix = mobileInline ? '-mobile' : '';
       const panelId = `${filtersPanelId}${idSuffix}`;
@@ -1039,7 +1032,6 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       const emergenceId = `${emergenceFilterId}${idSuffix}`;
 
       return (
-      <>
         <ListFilterPanel
           title={ui.filterTitle}
           isOpen={mobileInline || isFiltersOpen}
@@ -1054,20 +1046,21 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
           getClearFilterLabel={(type) =>
             isEnglish ? `Clear ${type} filter` : `${type}フィルターを解除`
           }
-          controlsClassName={`${mobileInline ? 'mt-2' : 'mt-4'} grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4`}
+          controlsClassName={`${mobileInline ? 'mt-2' : 'mt-4'} grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3`}
           resultsLabel={showResultsLabel ? resultsLabel : ''}
-          // sm以上は表示切替・並び替えを見出し行に並べ、操作帯を1段にまとめる
-          headerEnd={mobileInline ? null : (
+          displayControls={
             <ListDisplayControls
-              variant="inline"
               viewMode={viewMode}
               onViewModeChange={setIViewMode}
               sortMode={sortMode}
               onSortModeChange={setISortMode}
               sortOptions={sortOptions}
-              labels={displayLabels}
+              itemsPerPageValue={requestedItemsPerPage || 'auto'}
+              autoItemsPerPage={itemsPerPage}
+              onItemsPerPageChange={setIItemsPerPage}
+              labels={ui}
             />
-          )}
+          }
           // クイック絞り込み（食草あり/写真あり/季節）は結果を押し下げないよう絞り込みの中へ
           beforeControls={<PresetFilterChips label={ui.presetLabel} chips={presetChips} />}
         >
@@ -1091,64 +1084,41 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
             locale={locale}
           />
 
-        <div className="space-y-1">
-          <label className="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1" htmlFor={emergenceId}>{ui.emergence}</label>
-          <div className="relative">
-            {/* 季節（春夏秋冬）と月は同じ「出現期」の選択肢にまとめる（以前は季節のチップと月の選択欄が別々にあった） */}
-            <select
-              id={emergenceId}
-              value={seasonFilter ? `season:${seasonFilter}` : emergenceFilter}
-              onChange={(e) => {
-                // 季節と月は片方を選ぶともう片方が外れる（useInsectListParams）
-                const { value } = e.target;
-                if (value.startsWith('season:')) setISeasonFilter(value.slice('season:'.length));
-                else setIEmergenceFilter(value);
-              }}
-              className="w-full appearance-none bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 pr-8 focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-sm"
-            >
-              <option value="">{ui.any}</option>
-              <optgroup label={ui.seasonGroup}>
-                {['spring', 'summer', 'autumn', 'winter'].map((season) => (
-                  <option key={season} value={`season:${season}`}>{ui[season]}</option>
-                ))}
-              </optgroup>
-              <optgroup label={ui.monthGroup}>
-                {emergenceOptions.map((em) => (
-                  <option key={em} value={em}>{em}</option>
-                ))}
-              </optgroup>
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
-              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-              </svg>
+          <div className="space-y-1">
+            <label className="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1" htmlFor={emergenceId}>{ui.emergence}</label>
+            <div className="relative">
+              {/* 季節（春夏秋冬）と月は同じ「出現期」の選択肢にまとめる（以前は季節のチップと月の選択欄が別々にあった） */}
+              <select
+                id={emergenceId}
+                value={seasonFilter ? `season:${seasonFilter}` : emergenceFilter}
+                onChange={(e) => {
+                  // 季節と月は片方を選ぶともう片方が外れる（useInsectListParams）
+                  const { value } = e.target;
+                  if (value.startsWith('season:')) setISeasonFilter(value.slice('season:'.length));
+                  else setIEmergenceFilter(value);
+                }}
+                className="w-full appearance-none bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 pr-8 focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-sm"
+              >
+                <option value="">{ui.any}</option>
+                <optgroup label={ui.seasonGroup}>
+                  {['spring', 'summer', 'autumn', 'winter'].map((season) => (
+                    <option key={season} value={`season:${season}`}>{ui[season]}</option>
+                  ))}
+                </optgroup>
+                <optgroup label={ui.monthGroup}>
+                  {emergenceOptions.map((em) => (
+                    <option key={em} value={em}>{em}</option>
+                  ))}
+                </optgroup>
+              </select>
+              <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
+                <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
             </div>
           </div>
-        </div>
-        {!mobileInline && (
-          <PerPageSelect
-            block
-            value={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onChange={setIItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
         </ListFilterPanel>
-        {mobileInline && (
-          <ListDisplayControls
-            viewMode={viewMode}
-            onViewModeChange={setIViewMode}
-            sortMode={sortMode}
-            onSortModeChange={setISortMode}
-            sortOptions={sortOptions}
-            itemsPerPageValue={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onItemsPerPageChange={setIItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
-      </>
       );
     };
     return (

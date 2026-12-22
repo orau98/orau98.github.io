@@ -281,7 +281,8 @@ function App({ onProfileHydrated } = {}) {
     const tryScroll = () => {
       if (cancelled) return;
       const target = findSectionTarget(id);
-      if (target && isVisibleSectionTarget(target)) {
+      // 静的な本文の写しでは、植物の解説などがまだ最終位置にない。
+      if (target && !target.closest('[data-prerendered-snapshot]') && isVisibleSectionTarget(target)) {
         scrollElementWithOffset(target, { behavior: 'auto', extraOffset: 16 });
         cancel();
         return;

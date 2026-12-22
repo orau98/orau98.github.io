@@ -14,6 +14,8 @@ import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
+import SectionToggle from './components/SectionToggle';
+import useSectionDisclosure from './hooks/useSectionDisclosure';
 import { plantMapSubject } from './utils/inaturalist';
 import ReportIssueLinks from './components/ReportIssueLinks';
 import {
@@ -83,6 +85,7 @@ import {
 } from './utils/robotsMeta';
 import { buildPlantPath } from './utils/siteTaxonomy';
 import Breadcrumb from './components/Breadcrumb';
+import TaxonomyNav from './components/TaxonomyNav';
 
 let genusMappingPromise = null;
 
@@ -341,7 +344,8 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja', indexReady }
 };
 
 // カードコンポーネント（昆虫詳細ページのデザインに近い表現）
-const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtensions = {}, locale = 'ja' }) => {
+// isStatic: 静的HTML用。写真は表示枠を確保し、成虫の時期は文字で示す
+const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtensions = {}, locale = 'ja', isStatic = false }) => {
   const [imgError, setImgError] = React.useState(false);
   const location = useLocation();
   const isEnglish = isEnglishLocale(locale);
@@ -400,7 +404,7 @@ const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtens
   return (
     <Link to={href} state={linkState} className="block bg-white/80 dark:bg-slate-800/80 backdrop-blur rounded-xl sm:rounded-2xl shadow-md sm:shadow-lg overflow-hidden border border-slate-200/70 dark:border-slate-700/50 hover:shadow-xl hover:-translate-y-0.5 transition h-full flex flex-col">
       <div className="relative aspect-[4/3] bg-blue-50 dark:bg-blue-900/20 overflow-hidden flex-shrink-0">
-        {!imgError && hasImage ? (
+        {isStatic ? null : !imgError && hasImage ? (
           <div className="relative h-full w-full">
             <ImageWithFallback
               src={imgSrc}
@@ -453,6 +457,7 @@ const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtens
           emergenceTime={seasonText}
           source={insect.source}
           compact
+          isStatic={isStatic}
           locale={locale}
           className="mt-auto hidden border-t border-slate-100 pt-2 dark:border-slate-700/50 sm:block"
         />
@@ -510,6 +515,7 @@ const PlantInsectList = ({
   photosUnavailable = false,
   locale = 'ja',
   cardKeyPrefix = 'insect',
+  isStatic = false,
 }) => {
   const isEnglish = isEnglishLocale(locale);
   // 絞り込みはURLに出さず、種のページから戻ったときに復元できるよう履歴に残す
@@ -579,7 +585,7 @@ const PlantInsectList = ({
               {section.withPhoto.length > 0 && (
                 <div className="grid grid-cols-2 gap-3 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
                   {section.withPhoto.slice(0, photoLimit).map((insect, idx) => (
-                    <InsectCard key={`${cardKeyPrefix}-${insect.id || idx}`} insect={insect} imageFilenames={imageFilenames} imageExtensions={imageExtensions} locale={locale} />
+                    <InsectCard key={`${cardKeyPrefix}-${insect.id || idx}`} insect={insect} imageFilenames={imageFilenames} imageExtensions={imageExtensions} locale={locale} isStatic={isStatic} />
                   ))}
                 </div>
               )}
@@ -622,6 +628,64 @@ const PlantInsectList = ({
         </div>
       )}
     </div>
+  );
+};
+
+// 種数の見出しは常に出し、関係図（検索・種の一覧・表示設定・ズームを含む）は開いたときだけ読み込む
+const PlantNetworkSection = ({ graph, children, isEnglish }) => {
+  const [isOpen, toggle] = useSectionDisclosure('plant-network');
+  return (
+    <section id="plant-network" className="my-6 scroll-mt-24">
+      <div className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
+        <div className={`flex flex-wrap items-center justify-between gap-3 px-4 py-3 ${isOpen && graph ? 'border-b border-slate-200/80 dark:border-slate-700/70' : ''}`}>
+          <div className="flex items-center gap-3">
+            <div className="w-11 h-11 shrink-0 rounded-xl bg-emerald-500/90 text-white flex items-center justify-center shadow-md">
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+              </svg>
+            </div>
+            <div>
+              <p className="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                {isEnglish ? 'Plant relationships' : '食草・訪花ネットワーク'}
+              </p>
+              <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">
+                {isEnglish ? 'Insects associated with this plant' : 'この植物に関わる昆虫'}
+              </h2>
+              <div className="mt-2 flex flex-wrap gap-2 text-xs">
+                {children}
+              </div>
+              {isOpen && graph && (
+                <div className="mt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                  <span>{isEnglish ? 'Legend' : '凡例の使い方'}</span>
+                  <InfoPopover
+                    title={isEnglish ? 'Legend' : '凡例'}
+                    align="center"
+                    buttonAriaLabel={isEnglish ? 'Show legend description' : '凡例の説明を表示'}
+                    buttonClassName='relative inline-flex h-5 w-5 items-center justify-center rounded-full border border-slate-300/80 bg-white/90 text-[11px] font-bold text-slate-700 shadow-sm transition-colors before:absolute before:-inset-3 before:content-[""] hover:border-slate-400 hover:bg-white dark:border-slate-600/80 dark:bg-slate-900/85 dark:text-slate-100 dark:hover:bg-slate-800'
+                    panelClassName="w-[min(18rem,calc(100vw-1.5rem))]"
+                    contentClassName="text-[11px] leading-5"
+                  >
+                    {isEnglish
+                      ? 'Node colors and line styles indicate host-plant and flower-visit relationships.'
+                      : 'ノード色と線のスタイルで、食草・訪花の関係を表示します。'}
+                  </InfoPopover>
+                </div>
+              )}
+            </div>
+          </div>
+          {graph && (
+            <SectionToggle
+              isOpen={isOpen}
+              onToggle={toggle}
+              controls="plant-network-panel"
+              label={isEnglish ? ['Show network', 'Hide network'] : ['関係図を開く', '関係図を閉じる']}
+            />
+          )}
+        </div>
+        {/* 凡例はグラフ内ツールバーの表示（絞り込みに追従する）に一本化し、二重表示を避ける */}
+        <div id="plant-network-panel">{isOpen && graph}</div>
+      </div>
+    </section>
   );
 };
 
@@ -670,7 +734,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   // 昆虫画像インデックスは共有フックから取得。
   // 以前はここで image_filenames.txt / image_extensions.json を直接fetchしており、
   // サービス層のキャッシュ・リトライ・軽量インデックスを経由しない二重取得だった。
-  const { imageNames: imageFilenames, imageExtensions, resolved: photosResolved, isReady: photosReady } = useInsectImageIndex();
+  const { imageNames: imageFilenames, imageExtensions, resolved: photosResolved, isReady: photosReady } = useInsectImageIndex(firstPaint?.insectImageIndex);
 
   // Debug logging for plant detail
   logger.debug('HostPlantDetail - plantName param:', plantName);
@@ -849,7 +913,16 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       queryValue: genusLatin || genusChip.queryValue,
       referenceLabel: isEnglish ? genusChip.referenceLabel : (genusJapanese && genusJapanese !== genusLatin ? genusLatin : ''),
     },
-  ].filter((item) => item?.label && item.queryValue);
+  ]
+    .filter((item) => item?.label && item.queryValue)
+    .map((item) => ({
+      key: item.filter,
+      label: item.label,
+      referenceLabel: item.referenceLabel,
+      referenceClassName: !isEnglish && item.filter === 'q' ? 'italic' : '',
+      to: localizePath(`/?tab=plants&${item.filter}=${encodeURIComponent(item.queryValue)}`, locale),
+      linkLabel: isEnglish ? `Search plants in ${item.label}` : `${item.label} の植物を検索`,
+    }));
 
   const plantProfileFacts = useMemo(() => {
     if (!plantProfile) return [];
@@ -1362,7 +1435,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   // 再読み込み時は写真と、最初に表示していた解説が揃うまで静的本文を保つ。
   // プロフィールを取得できなかった時も、リクエストが終了すれば通常画面へ進む。
   const profilePending = profileRequestKey && !plantProfile && loadedProfile.key !== profileRequestKey;
-  const waitForOpeningContent = getPrerenderedSnapshotFor(location.pathname) && (!plantImageIndexReady || profilePending);
+  // 関連昆虫は解説より上にあるため、写真の有無が決まる前に切り替えると解説の位置がずれる。
+  const waitForOpeningContent = getPrerenderedSnapshotFor(location.pathname) &&
+    (!plantImageIndexReady || profilePending || !photosResolved);
   useReleasePrerenderedSnapshot(!waitForOpeningContent);
 
   useEffect(() => {
@@ -1958,6 +2033,112 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
 
   if (waitForOpeningContent) return null;
 
+  const isTaxonPage = isFamily || isOrder || isGenus;
+  const hasRelatedInsects = classifiedInsects.length > 0;
+  // 関連昆虫が1種もない植物では、「見つかりませんでした」より先に解説を出す
+  const isProfileFirst = !hasRelatedInsects && insectPartitionsReady;
+  const hasProfileSections = plantProfileFacts.length > 0 || details.floraOccurrences?.length > 0
+    || additionalPlantProfileEntries.length > 0;
+  const profileSections = (
+    <>
+      {/* 要約だけ存在する植物（構造化factsが0件）でも解説を出す。
+          facts件数にセクション全体の表示を連動させない */}
+      {plantProfileFacts.length > 0 && (
+        <section id="plant-profile" className="scroll-mt-24" aria-labelledby="plant-profile-heading">
+          <div className="rounded-card border border-line bg-surface p-5 shadow-e1">
+            <h2 id="plant-profile-heading" className="mb-4 text-xl font-bold text-slate-800 dark:text-slate-100">
+          {isEnglish ? 'Plant Profile' : '解説・植物情報'}
+        </h2>
+        {/* 解説文（テンプレート生成の要約）は下の項目一覧と同一情報の再掲で
+            冗長だったため表示しない。項目のdlと出典のみを出す */}
+        <dl className="grid gap-x-6 gap-y-4 sm:grid-cols-2">
+          {plantProfileFacts.map((item) => (
+            <div
+              key={item.key}
+              className={`border-b border-slate-200/70 pb-3 dark:border-slate-800 ${item.key === 'distinguishingFeatures' ? 'sm:col-span-2' : ''}`}
+            >
+              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                {item.label}
+              </dt>
+              <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
+                {item.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
+            <SourceCitation
+              sources={buildSourceLabel(plantProfile)}
+              isEnglish={isEnglish}
+              collapsible
+              className="mt-5 border-t border-slate-200/70 pt-4 dark:border-slate-800"
+            />
+          </div>
+        </section>
+      )}
+      {details.floraOccurrences?.length > 0 && (
+        <section className="rounded-card border border-line bg-surface p-5 shadow-e1" aria-labelledby="flora-occurrences-heading">
+          <h2 id="flora-occurrences-heading" className="mb-3 text-xl font-bold text-slate-800 dark:text-slate-100">
+            {isEnglish ? 'Flora survey records' : '植物相調査の記録'}
+          </h2>
+          <ul className="space-y-3 text-sm leading-6">
+            {details.floraOccurrences.map(record => (
+              <li key={record.id}>
+                <span>{formatFloraOccurrence(record, locale)}</span>
+                <a className="block text-emerald-800 underline dark:text-emerald-300" href={record.url}>{record.citation}</a>
+                {record.supplementaryUrl && (
+                  <a className="text-emerald-800 underline dark:text-emerald-300" href={record.supplementaryUrl}>
+                    {isEnglish ? 'Additional source' : '補足資料'}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {additionalPlantProfileEntries.map((entry, index) => (
+        <section
+          id={`plant-profile-additional-${index + 1}`}
+          key={entry.key}
+          className="scroll-mt-24"
+        >
+          <div className="rounded-card border border-line bg-surface p-5 shadow-e1">
+            <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+              {isEnglish ? 'Source-specific profile' : '出典上の別プロフィール'}
+            </p>
+            <h2 className="mb-4 text-xl font-bold text-slate-800 dark:text-slate-100">
+              {isEnglish
+                ? `Profile recorded as ${entry.sourcePlantName}`
+                : `「${entry.sourcePlantName}」としての植物情報`}
+            </h2>
+            <dl className="grid gap-x-6 gap-y-4 sm:grid-cols-2">
+              {[...entry.identityFacts, ...entry.profileFacts].map((item) => (
+                <div
+                  key={item.key}
+                  className={`border-b border-slate-200/70 pb-3 dark:border-slate-800 ${item.key === 'distinguishingFeatures' ? 'sm:col-span-2' : ''}`}
+                >
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                    {item.label}
+                  </dt>
+                  <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
+                    {item.isScientificName
+                      ? formatScientificNameReact(item.value)
+                      : item.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <SourceCitation
+              sources={buildSourceLabel(entry.profile)}
+              isEnglish={isEnglish}
+              collapsible
+              className="mt-5 border-t border-slate-200/70 pt-4 dark:border-slate-800"
+            />
+          </div>
+        </section>
+      ))}
+    </>
+  );
+
   return (
     <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
       {/* モバイルはヘッダー直下の余白を詰める（pt-3）。sm以上は従来の余白 */}
@@ -1987,31 +2168,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
         </DetailBackLink>
-        {plantTaxonomyLinks.length > 0 && (
-          <nav aria-label={isEnglish ? 'Plant taxonomy' : '植物の分類'}>
-            <ol className="flex flex-wrap items-center gap-x-2">
-              {plantTaxonomyLinks.map((item, index) => (
-                <li key={item.filter} className="flex max-w-full items-center gap-2">
-                  <Link
-                    to={localizePath(`/?tab=plants&${item.filter}=${encodeURIComponent(item.queryValue)}`, locale)}
-                    aria-label={isEnglish ? `Search plants in ${item.label}` : `${item.label} の植物を検索`}
-                    className="inline-flex min-h-11 min-w-0 flex-wrap items-center gap-x-1.5 rounded-md px-1 py-1 text-sm font-semibold text-blue-800 underline underline-offset-4 hover:text-blue-950 dark:text-blue-300 dark:hover:text-blue-200"
-                  >
-                    <span className="break-words">{item.label}</span>
-                    {item.referenceLabel && (
-                      <span className={`break-words text-xs font-normal text-slate-600 dark:text-slate-300 ${!isEnglish && item.filter === 'q' ? 'italic' : ''}`}>
-                        {item.referenceLabel}
-                      </span>
-                    )}
-                  </Link>
-                  {index < plantTaxonomyLinks.length - 1 && (
-                    <span aria-hidden="true" className="text-sm text-slate-500 dark:text-slate-400">›</span>
-                  )}
-                </li>
-              ))}
-            </ol>
-          </nav>
-        )}
+        <TaxonomyNav items={plantTaxonomyLinks} label={isEnglish ? 'Plant taxonomy' : '植物の分類'} />
       </div>
       {/* 構造化データ（静的HTMLにあるページでは静的なものを使い、二重にしない） */}
       {!firstPaint && !isPrerenderedHeadFor(canonicalHref) && (
@@ -2027,8 +2184,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       )}
       
       {/* モバイルは写真ファーストの1カラム。lg以上は写真を左に固定した2カラムにして、
-          初期表示で種名・解説が写真と同時に見えるようにする（昆虫詳細と統一） */}
-      <div className={`mt-4 md:mt-6 mb-12 md:mb-16 lg:mb-20 ${hasPlantPhotos ? 'space-y-6 lg:grid lg:grid-cols-5 lg:items-start lg:gap-6 lg:space-y-0' : 'space-y-6'}`}>
+          初期表示で種名が写真と同時に見えるようにする（昆虫詳細と統一） */}
+      <div className={`mt-4 md:mt-6 mb-10 md:mb-12 ${hasPlantPhotos ? 'space-y-6 lg:grid lg:grid-cols-5 lg:items-start lg:gap-6 lg:space-y-0' : 'space-y-6'}`}>
         {/* 植物画像ギャラリー（昆虫ページと同様、写真を解説より先に出す） */}
         <section
           id="plant-photos"
@@ -2079,116 +2236,12 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
               虫の記録へ
             </a>
           )}
-          {/* クイズ導線は種名カード内に1つだけ置く（昆虫詳細と同じ配置） */}
-          {quizFocusHref && (
-            <Link
-              to={quizFocusHref}
-              className="mt-4 inline-flex items-center rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm font-bold text-emerald-800 shadow-sm transition hover:border-emerald-500 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-200 dark:hover:bg-emerald-950"
-            >
-              {isEnglish ? 'Review linked insects in quiz' : 'この植物をクイズで復習'}
-            </Link>
-          )}
           </div>
 
-          {/* 要約だけ存在する植物（構造化factsが0件）でも解説を出す。
-              facts件数にセクション全体の表示を連動させない */}
-          {plantProfileFacts.length > 0 && (
-            <section id="plant-profile" className="scroll-mt-24" aria-labelledby="plant-profile-heading">
-              <div className="rounded-card border border-line bg-surface p-5 shadow-e1">
-                <h2 id="plant-profile-heading" className="mb-4 text-xl font-bold text-slate-800 dark:text-slate-100">
-              {isEnglish ? 'Plant Profile' : '解説・植物情報'}
-            </h2>
-            {/* 解説文（テンプレート生成の要約）は下の項目一覧と同一情報の再掲で
-                冗長だったため表示しない。項目のdlと出典のみを出す */}
-            <dl className="grid gap-x-6 gap-y-4 sm:grid-cols-2">
-              {plantProfileFacts.map((item) => (
-                <div
-                  key={item.key}
-                  className={`border-b border-slate-200/70 pb-3 dark:border-slate-800 ${item.key === 'distinguishingFeatures' ? 'sm:col-span-2' : ''}`}
-                >
-                  <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                    {item.label}
-                  </dt>
-                  <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
-                    {item.value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-                <SourceCitation
-                  sources={buildSourceLabel(plantProfile)}
-                  isEnglish={isEnglish}
-                  collapsible
-                  className="mt-5 border-t border-slate-200/70 pt-4 dark:border-slate-800"
-                />
-              </div>
-            </section>
-          )}
-          {details.floraOccurrences?.length > 0 && (
-            <section className="rounded-card border border-line bg-surface p-5 shadow-e1" aria-labelledby="flora-occurrences-heading">
-              <h2 id="flora-occurrences-heading" className="mb-3 text-xl font-bold text-slate-800 dark:text-slate-100">
-                {isEnglish ? 'Flora survey records' : '植物相調査の記録'}
-              </h2>
-              <ul className="space-y-3 text-sm leading-6">
-                {details.floraOccurrences.map(record => (
-                  <li key={record.id}>
-                    <span>{formatFloraOccurrence(record, locale)}</span>
-                    <a className="block text-emerald-800 underline dark:text-emerald-300" href={record.url}>{record.citation}</a>
-                    {record.supplementaryUrl && (
-                      <a className="text-emerald-800 underline dark:text-emerald-300" href={record.supplementaryUrl}>
-                        {isEnglish ? 'Additional source' : '補足資料'}
-                      </a>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-          {additionalPlantProfileEntries.map((entry, index) => (
-            <section
-              id={`plant-profile-additional-${index + 1}`}
-              key={entry.key}
-              className="scroll-mt-24"
-            >
-              <div className="rounded-card border border-line bg-surface p-5 shadow-e1">
-                <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                  {isEnglish ? 'Source-specific profile' : '出典上の別プロフィール'}
-                </p>
-                <h2 className="mb-4 text-xl font-bold text-slate-800 dark:text-slate-100">
-                  {isEnglish
-                    ? `Profile recorded as ${entry.sourcePlantName}`
-                    : `「${entry.sourcePlantName}」としての植物情報`}
-                </h2>
-                <dl className="grid gap-x-6 gap-y-4 sm:grid-cols-2">
-                  {[...entry.identityFacts, ...entry.profileFacts].map((item) => (
-                    <div
-                      key={item.key}
-                      className={`border-b border-slate-200/70 pb-3 dark:border-slate-800 ${item.key === 'distinguishingFeatures' ? 'sm:col-span-2' : ''}`}
-                    >
-                      <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                        {item.label}
-                      </dt>
-                      <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
-                        {item.isScientificName
-                          ? formatScientificNameReact(item.value)
-                          : item.value}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-                <SourceCitation
-                  sources={buildSourceLabel(entry.profile)}
-                  isEnglish={isEnglish}
-                  collapsible
-                  className="mt-5 border-t border-slate-200/70 pt-4 dark:border-slate-800"
-                />
-              </div>
-            </section>
-          ))}
+          {isProfileFirst && profileSections}
         </div>
       </div>
 
-      {!firstPaint && <>
       {/* 科／目ページ用：この分類に属する植物一覧 */}
       {classificationMembers && classificationMembers.length > 0 && (
         <section id="classification-members" className="mb-12 md:mb-16 lg:mb-20 scroll-mt-24">
@@ -2249,100 +2302,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         </section>
       )}
 
-      <ObservationMapSection
-        key={decodedPlantName}
-        subject={plantMapSubject(decodedPlantName, plantDetails, canonicalName === decodedPlantName ? taxonomy.scientificName : '')}
-        related={() => hostPlantInsects.map(insect => ({
-          key: insect.id, kind: 'insect', label: insect.name || insect.japaneseName, scientificName: insect.scientificName,
-        }))}
-        isEnglish={isEnglish}
-      />
-
-      {/* 食草・訪花ネットワーク（植物中心） */}
-      <section id="plant-network" className="mb-12 md:mb-16 lg:mb-20 scroll-mt-24">
-        <div className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
-          <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200/80 dark:border-slate-700/70">
-            <div className="flex items-center gap-3">
-              <div className="w-11 h-11 rounded-xl bg-emerald-500/90 text-white flex items-center justify-center shadow-md">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-                </svg>
-              </div>
-              <div>
-                <p className="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                  {isEnglish ? 'Plant relationships' : '食草・訪花ネットワーク'}
-                </p>
-                <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">
-                  {isEnglish ? 'Insects associated with this plant' : 'この植物に関わる昆虫'}
-                </h2>
-                <div className="mt-2 flex flex-wrap gap-2 text-xs">
-                  <span data-plant-count="related" className="inline-flex items-center px-2 py-0.5 rounded-full border border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
-                    {/* 昆虫データ未着の間は0種と断定せず読み込み中表示にする */}
-                    {!insectPartitionsReady && totalInsectCount === 0
-                      ? (isEnglish ? 'Loading…' : '読み込み中…')
-                      : (isEnglish ? `${totalInsectCount} species` : `関連 ${totalInsectCount}種`)}
-                  </span>
-                  {/* 0種のチップはノイズになるだけなので出さない（「両方」と同じ扱い） */}
-                  {hostPlantInsects.length > 0 && (
-                    <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800 dark:bg-sky-900/30 dark:text-sky-200">
-                      <span data-plant-count="host">{isEnglish ? `Host use ${hostPlantInsects.length}` : `食草 ${hostPlantInsects.length}種`}</span>
-                    </span>
-                  )}
-                  {flowerVisitInsects.length > 0 && (
-                    <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-900/30 dark:text-rose-200">
-                      {isEnglish ? `Flower visitors ${flowerVisitInsects.length}` : `訪花 ${flowerVisitInsects.length}種`}
-                    </span>
-                  )}
-                  {deadLeafInsects.length > 0 && (
-                    <a href="#dead-leaf-insects" className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-amber-800 dark:border-amber-800 dark:bg-amber-900/30 dark:text-amber-200">
-                      {isEnglish ? `Dead leaves ${deadLeafInsects.length}` : `枯れ葉 ${deadLeafInsects.length}種`}
-                    </a>
-                  )}
-                  {collectionInsects.length > 0 && (
-                    <a href="#collection-insects" data-plant-count="collection" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
-                      {isEnglish ? `Collected ${collectionInsects.length}` : `採集 ${collectionInsects.length}種`}
-                    </a>
-                  )}
-                  {bothInsectCount > 0 && (
-                    <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-800 dark:bg-violet-900/30 dark:text-violet-200">
-                      {isEnglish ? `Both ${bothInsectCount}` : `両方 ${bothInsectCount}種`}
-                    </span>
-                  )}
-                </div>
-                <div className="mt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-                  <span>{isEnglish ? 'Legend' : '凡例の使い方'}</span>
-                  <InfoPopover
-                    title={isEnglish ? 'Legend' : '凡例'}
-                    align="center"
-                    buttonAriaLabel={isEnglish ? 'Show legend description' : '凡例の説明を表示'}
-                    buttonClassName='relative inline-flex h-5 w-5 items-center justify-center rounded-full border border-slate-300/80 bg-white/90 text-[11px] font-bold text-slate-700 shadow-sm transition-colors before:absolute before:-inset-3 before:content-[""] hover:border-slate-400 hover:bg-white dark:border-slate-600/80 dark:bg-slate-900/85 dark:text-slate-100 dark:hover:bg-slate-800'
-                    panelClassName="w-[min(18rem,calc(100vw-1.5rem))]"
-                    contentClassName="text-[11px] leading-5"
-                  >
-                    {isEnglish
-                      ? 'Node colors and line styles indicate host-plant and flower-visit relationships.'
-                      : 'ノード色と線のスタイルで、食草・訪花の関係を表示します。'}
-                  </InfoPopover>
-                </div>
-              </div>
-            </div>
-          </div>
-          {/* 凡例はグラフ内ツールバーの表示（絞り込みに追従する）に一本化し、二重表示を避ける */}
-          {(networkInsects.length > 0 || !insectPartitionsReady) && <DeferredFoodWebGraph
-            currentPlantName={decodedPlantName}
-            plantInsects={networkInsects}
-            allInsects={allInsects}
-            plantDetails={plantDetails}
-            hostPlantsMap={hostPlants}
-            flowerVisitPlants={flowerVisitPlants}
-            theme={theme}
-            locale={locale}
-          />}
-        </div>
-      </section>
-
-      {/* この植物を利用する昆虫一覧（カード表示） */}
-      <div id="related-insects" className="mt-12 md:mt-16 mb-10 scroll-mt-24">
+      {/* この植物を利用する昆虫一覧（カード表示）。静的HTMLにも同じ一覧を出し、画面のJSが動いたときに下の解説がずれないようにする */}
+      {(!firstPaint || (hasRelatedInsects && !isTaxonPage)) && (
+      <div id="related-insects" className="mb-10 scroll-mt-24">
         <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-8 flex items-center">
           <svg className="w-8 h-8 mr-3 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
@@ -2350,7 +2312,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           {isEnglish ? 'Related insects' : '関連する昆虫'}
         </h2>
         {observationGuide && (
-          <section data-plant-observation-guide className="mb-8 rounded-card border border-line bg-surface p-4 sm:p-5">
+          // 静的ページの本文（noscript）にある同名の section と区別できるよう div にする
+          <div data-plant-observation-guide className="mb-8 rounded-card border border-line bg-surface p-4 sm:p-5">
             <h3 className="text-lg font-semibold text-slate-800 dark:text-slate-100">
               {PLANT_OBSERVATION_HEADING}
             </h3>
@@ -2378,7 +2341,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 </li>
               ))}
             </ul>
-          </section>
+          </div>
         )}
         {classifiedInsects.length === 0 ? (
           !insectPartitionsReady ? (
@@ -2410,6 +2373,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 photosUnavailable={photosResolved && !photosReady}
                 locale={locale}
                 cardKeyPrefix="host"
+                isStatic={Boolean(firstPaint)}
               />
             )}
             {flowerVisitInsects.length > 0 && (
@@ -2428,6 +2392,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 photosUnavailable={photosResolved && !photosReady}
                 locale={locale}
                 cardKeyPrefix="flower"
+                isStatic={Boolean(firstPaint)}
               />
             )}
             {collectionInsects.length > 0 && (
@@ -2470,6 +2435,73 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           </div>
         )}
       </div>
+      )}
+
+      {!isProfileFirst && hasProfileSections && (
+        <div className="mb-10 space-y-4">{profileSections}</div>
+      )}
+
+      {!firstPaint && <>
+      <ObservationMapSection
+        key={decodedPlantName}
+        subject={plantMapSubject(decodedPlantName, plantDetails, canonicalName === decodedPlantName ? taxonomy.scientificName : '')}
+        related={() => hostPlantInsects.map(insect => ({
+          key: insect.id, kind: 'insect', label: insect.name || insect.japaneseName, scientificName: insect.scientificName,
+        }))}
+        isEnglish={isEnglish}
+        collapsible
+      />
+
+      {/* 食草・訪花ネットワーク（植物中心） */}
+      <PlantNetworkSection
+        key={`network-${decodedPlantName}`}
+        isEnglish={isEnglish}
+        graph={(networkInsects.length > 0 || !insectPartitionsReady) && (
+          <DeferredFoodWebGraph
+            currentPlantName={decodedPlantName}
+            plantInsects={networkInsects}
+            allInsects={allInsects}
+            plantDetails={plantDetails}
+            hostPlantsMap={hostPlants}
+            flowerVisitPlants={flowerVisitPlants}
+            theme={theme}
+            locale={locale}
+          />
+        )}
+      >
+        <span data-plant-count="related" className="inline-flex items-center px-2 py-0.5 rounded-full border border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+          {/* 昆虫データ未着の間は0種と断定せず読み込み中表示にする */}
+          {!insectPartitionsReady && totalInsectCount === 0
+            ? (isEnglish ? 'Loading…' : '読み込み中…')
+            : (isEnglish ? `${totalInsectCount} species` : `関連 ${totalInsectCount}種`)}
+        </span>
+        {/* 0種のチップはノイズになるだけなので出さない（「両方」と同じ扱い） */}
+        {hostPlantInsects.length > 0 && (
+          <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800 dark:bg-sky-900/30 dark:text-sky-200">
+            <span data-plant-count="host">{isEnglish ? `Host use ${hostPlantInsects.length}` : `食草 ${hostPlantInsects.length}種`}</span>
+          </span>
+        )}
+        {flowerVisitInsects.length > 0 && (
+          <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-900/30 dark:text-rose-200">
+            {isEnglish ? `Flower visitors ${flowerVisitInsects.length}` : `訪花 ${flowerVisitInsects.length}種`}
+          </span>
+        )}
+        {deadLeafInsects.length > 0 && (
+          <a href="#dead-leaf-insects" className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-amber-800 dark:border-amber-800 dark:bg-amber-900/30 dark:text-amber-200">
+            {isEnglish ? `Dead leaves ${deadLeafInsects.length}` : `枯れ葉 ${deadLeafInsects.length}種`}
+          </a>
+        )}
+        {collectionInsects.length > 0 && (
+          <a href="#collection-insects" data-plant-count="collection" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+            {isEnglish ? `Collected ${collectionInsects.length}` : `採集 ${collectionInsects.length}種`}
+          </a>
+        )}
+        {bothInsectCount > 0 && (
+          <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-800 dark:bg-violet-900/30 dark:text-violet-200">
+            {isEnglish ? `Both ${bothInsectCount}` : `両方 ${bothInsectCount}種`}
+          </span>
+        )}
+      </PlantNetworkSection>
 
       <ManualAdSlot
         placement="detail"
@@ -2583,6 +2615,15 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         <ReportIssueLinks isEnglish={isEnglish} className="border-t border-slate-200/70 px-4 py-2 dark:border-slate-700/60" />
         </div>
       </div>
+
+      {quizFocusHref && (
+        <Link
+          to={quizFocusHref}
+          className="mt-6 inline-flex min-h-11 items-center px-1 text-sm text-slate-600 underline underline-offset-4 hover:text-emerald-800 dark:text-slate-300 dark:hover:text-emerald-200"
+        >
+          {isEnglish ? 'Review linked insects in quiz' : 'この植物をクイズで復習'}
+        </Link>
+      )}
 
       {/* 関連する他の植物 - 一時的にコメントアウト */}
       {/* 
