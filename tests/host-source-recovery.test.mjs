@@ -16,15 +16,38 @@ const followup = JSON.parse(read('../data/source_audits/host-record-followup.jso
 test('原典で再確認した食草データと公開CSVが一致する', () => {
   assert.deepEqual(parsed.errors, []);
   assert.equal(read('../public/hostplants.csv'), csv);
+  for (const recordId of ['hostplant-902724', 'hostplant-902725']) {
+    assert.equal(verification.records.filter(item => item.recordId === recordId).length, 1, recordId);
+  }
   for (const item of verification.records) {
     if (item.after === null) {
       assert.equal(records.has(item.recordId), false, item.recordId);
       continue;
     }
     const fields = Papa.parse(item.after).data[0];
-    assert.deepEqual(records.get(item.recordId), Object.fromEntries(
+    const historical = Object.fromEntries(
       parsed.meta.fields.map((field, index) => [field, fields[index]]),
-    ), item.recordId);
+    );
+    // The November fixture is preserved verbatim. On p. 464 the original
+    // aphid guide limits the small colony statement to grass hosts, not elms.
+    // This exact successor changes only the two erroneous notes, never the
+    // historical row or any other field.
+    const laterElmNotes = {
+      'hostplant-902724': '初夏に葉に赤みをおびた虫癭を形成する',
+      'hostplant-902725': '',
+    };
+    if (Object.hasOwn(laterElmNotes, item.recordId)) {
+      assert.equal(historical.insect_id, 'species-21065');
+      assert.equal(historical.reference, '日本原色アブラムシ図鑑');
+      assert.equal(historical.plant_name, item.recordId === 'hostplant-902724' ? 'ハルニレ' : 'アキニレ');
+      assert.equal(historical.notes, 'コロニーは小さい');
+      assert.deepEqual(records.get(item.recordId), {
+        ...historical,
+        notes: laterElmNotes[item.recordId],
+      }, item.recordId);
+    } else {
+      assert.deepEqual(records.get(item.recordId), historical, item.recordId);
+    }
   }
 });
 
