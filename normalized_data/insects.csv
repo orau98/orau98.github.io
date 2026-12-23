@@ -1173,7 +1173,7 @@ species-10133,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Aph
 species-10134,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Aphanisticini,,Endelus,Endelus,bicarinatus,,Théry,1932,クロエグリタマムシ,,,,"Endelus (Endelus) bicarinatus Théry, 1932",,,
 species-10135,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,ケシタマムシ族,,Endelus,,collaris,,,,キンイロエグリタマムシ,,,,Endelus collaris,,日本列島の甲虫全種目録(2026)では「キンイロエグリタマムシ 基亜種」、「キンイロエグリタマムシ 琉球・台湾亜種」に細分。食草・生態情報の再配分は未実施。,
 species-10136,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,ケシタマムシ族,,Endelus,,pyrrosiae,,,,アカガネエグリタマムシ,,,,Endelus pyrrosiae,,日本列島の甲虫全種目録(2026)では「アカガネエグリタマムシ 基亜種」、「アカガネエグリタマムシ 奄美亜種」に細分。食草・生態情報の再配分は未実施。,
-species-10137,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Aphanisticini,,Paracylindromorphus,,japanensis,,E. Saunders,1873,ホソツツタマムシ,,,,"Paracylindromorphus japanensis E. Saunders, 1873",,,
+species-10137,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Aphanisticini,,Paracylindromorphus,,japanensis,,(E. Saunders),1873,ホソツツタマムシ,,,,"Paracylindromorphus japanensis (E. Saunders, 1873)",,,
 species-10138,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Trachys,,auricollis,,E. Saunders,1873,クズノチビタマムシ,,,,"Trachys auricollis E. Saunders, 1873",,,
 species-10139,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Tracheini,,Trachys,,saundersi,,Lewis,1893,ソーンダーズチビタマムシ,ソーンダースチビタマムシ,,,"Trachys saundersi Lewis, 1893",,,
 species-1014,Stathmopodidae,ニセマイコガ科,,,,,Stathmopoda,,vietnamella,,Sinev,1995,ハスモンマイコガ,,,,"Stathmopoda vietnamella Sinev, 1995",,新記録・再分類等,
@@ -3379,7 +3379,7 @@ species-2173,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-21730,Buprestidae,タマムシ科,Polycestinae,ツツタマムシ亜科,Haplostethini,,Haplostethus,,insperatus,,(Y.Kurosawa),1972,,,,,"Haplostethus insperatus (Y.Kurosawa, 1972)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21731,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Ovalisia,,kamikochiana,,(Obenberger),1940,,,,,"Ovalisia kamikochiana (Obenberger, 1940)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21732,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Scintillatrix,,chinganensis,nipponensis,(Y.Kurosawa),1953,,,,,"Scintillatrix chinganensis nipponensis (Y.Kurosawa, 1953)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-21733,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Scintillatrix,,pretiosa,bellula,(Lewis),1892,,,,,"Scintillatrix pretiosa bellula (Lewis, 1892)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-21733,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Scintillatrix,,pretiosa,bellula,(Lewis),1893,,,,,"Scintillatrix pretiosa bellula (Lewis, 1893)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21734,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Ovalisia,,virgata,,(Motschulsky),1859,,,,,"Ovalisia virgata (Motschulsky, 1859)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21735,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Ovalisia,,vivata,,(Lewis),1893,,,,,"Ovalisia vivata (Lewis, 1893)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21736,Buprestidae,タマムシ科,Chrysochroinae,ルリタマムシ亜科,Poecilonotini,,Poecilonota,,chinensis,cupreomaculata,Miwa & Chujo,1935,ヤノコモンタマムシ,,,,"Poecilonota chinensis cupreomaculata Miwa & Chujo, 1935",,Poecilonota chinensis yanoi,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -3394,7 +3394,7 @@ species-21743,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agr
 species-21744,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,amamioshimanus,,Y. Kurosawa,1964,オオシマナガタマムシ,,,,"Agrilus amamioshimanus Y. Kurosawa, 1964",,,日本列島の甲虫全種目録(2026)参照。
 species-21745,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,asahinai,,Y. Kurosawa,1956,アサヒナルリナガタマムシ,,,,"Agrilus asahinai Y. Kurosawa, 1956",,,日本列島の甲虫全種目録(2026)参照。
 species-21746,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,babai,,Tôyama,1988,ババナガタマムシ,,,,"Agrilus babai Tôyama, 1988",,,日本列島の甲虫全種目録(2026)参照。
-species-21747,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,betuleti,,(Retzburg),1867,ツヤケシアサギナガタマムシ,,,,"Agrilus betuleti (Retzburg, 1867)",,,日本列島の甲虫全種目録(2026)参照。
+species-21747,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,betuleti,,(Ratzeburg),1837,ツヤケシアサギナガタマムシ,,,,"Agrilus betuleti (Ratzeburg, 1837)",,,日本列島の甲虫全種目録(2026)参照。
 species-21748,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,carinihumeralis,,Y. Kurosawa,1964,カタスジナガタマムシ,,,,"Agrilus carinihumeralis Y. Kurosawa, 1964",,,日本列島の甲虫全種目録(2026)参照。
 species-21749,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,semivittatus,,Tôyama,1985,,,,,"Agrilus semivittatus Tôyama, 1985",,,日本列島の甲虫全種目録(2026)参照。
 species-2175,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,tsurugisana,,Oku,2005,ツルギクシヒゲヒメハマキ,,,,"Epinotia tsurugisana Oku, 2005",,,
@@ -3405,7 +3405,7 @@ species-21753,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agr
 species-21754,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,deguchii,,Tôyama,1985,デグチナガタマムシ,,,,"Agrilus deguchii Tôyama, 1985",,,日本列島の甲虫全種目録(2026)参照。
 species-21755,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,fleischeri,nipponicola,Y. Kurosawa,1963,,,,,"Agrilus fleischeri nipponicola Y. Kurosawa, 1963",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21756,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,friebi,,Obenberger,1922,クヌギナガタマムシ,,,,"Agrilus friebi Obenberger, 1922",,,日本列島の甲虫全種目録(2026)参照。
-species-21757,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,tibialis,,Lewis,1892,,,,,"Agrilus tibialis Lewis, 1892","Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940; Agrilus tibialis Lewis, 1892; Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940",,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-21757,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,tibialis,,Lewis,1893,,,,,"Agrilus tibialis Lewis, 1893","Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940; Agrilus tibialis Lewis, 1892; Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940",,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-21758,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,hattorii,,Nakane,1983,ヒメアサギナガタマムシ,,,,"Agrilus hattorii Nakane, 1983",,,日本列島の甲虫全種目録(2026)参照。
 species-21759,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,hirashimai,hirashimai,Y. Kurosawa,1964,ヒラシマナガタマムシ 基亜種,,,,"Agrilus hirashimai hirashimai Y. Kurosawa, 1964",,,日本列島の甲虫全種目録(2026)参照。
 species-2176,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,rubiginosana,,(Herrich-Schäffer),1851,マツヒメハマキ,,マツノクロマダラヒメハマキ,,"Epinotia rubiginosana (Herrich-Schäffer, 1851)",,,
@@ -9429,7 +9429,7 @@ species-H775,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomeli
 species-H776,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Gonioctena,Sinomela,hikosana,,Kimoto,1974,ヒコサンクロボシハムシ,,,,"Gonioctena (Sinomela) hikosana Kimoto, 1974",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H777,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Gonioctena,Sinomela,nagaii,,Nakane,1963,リュウキュウクロボシハムシ,,,,"Gonioctena (Sinomela) nagaii Nakane, 1963",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H778,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Gonioctena,Sinomela,nigroplagiata,,Baly,1862,ヤツボシハムシ,,,,"Gonioctena (Sinomela) nigroplagiata Baly, 1862",,,日本列島の甲虫全種目録(2026)参照。
-species-H779,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Paropsides,,soriculata,,Swartz,1808,ヤマトヨダンハムシ,,,,"Paropsides soriculata Swartz, 1808",,,日本列島の甲虫全種目録(2026)参照。
+species-H779,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Paropsides,,soriculata,,(Swartz),1808,ヤマトヨダンハムシ,,,,"Paropsides soriculata (Swartz, 1808)",,,日本列島の甲虫全種目録(2026)参照。
 species-H780,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Paropsides,,duodecimpustulatus,,(Gebler),1825,,,,,"Paropsides duodecimpustulatus (Gebler, 1825)",,"Paropsides duodecimpustulatus yuasai Ohno, 1958",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H781,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phaedon,,nigritus,,Chujo,1951,コンロンソウハムシ,,,,"Phaedon nigritus Chujo, 1951",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H782,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phola,,octodecimguttata,,(Fabricius),1775,ハマゴウハムシ,,,,"Phola octodecimguttata (Fabricius, 1775)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9444,7 +9444,7 @@ species-H790,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomeli
 species-H791,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Gastrolinoides,,japonicus,,(Harold),1877,シデハムシ,,,,"Gastrolinoides japonicus (Harold, 1877)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H792,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Plagiosterna,,maculicollis,,(Jacoby),1890,,,,,"Plagiosterna maculicollis (Jacoby, 1890)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H793,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Plagiosterna,,nigripes,,(Kimoto),1969,,,,,"Plagiosterna nigripes (Kimoto, 1969)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H794,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Prasocuris,,phelloandrii,,(Linnaeus),1758,キスジホソハムシ,,,,"Prasocuris phelloandrii (Linnaeus, 1758)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H794,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Prasocuris,,phellandrii,,(Linnaeus),1758,キスジホソハムシ,,,,"Prasocuris phellandrii (Linnaeus, 1758)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H795,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Suinzona,,cyrtonoides,,(Jacoby),1885,アカソハムシ,,,,"Suinzona cyrtonoides (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H796,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Potaninia,,cyrtonoides,,(Jacoby),1885,,,,,"Potaninia cyrtonoides (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H797,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Trachymela,,sloanei,,(Blackburn),1896,ユーカリハムシ,,,,"Trachymela sloanei (Blackburn, 1896)",,,日本列島の甲虫全種目録(2026)参照。
@@ -9539,7 +9539,7 @@ species-H896,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H897,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Monolepta,,tsushimanum,,Kimoto,1965,,,,,"Monolepta tsushimanum Kimoto, 1965",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H898,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Paraulaca,,angulicollis,,(Motschulsky),1853,,,,,"Paraulaca angulicollis (Motschulsky, 1853)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H899,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Paridea,,quadriplagiata,,(Baly),1874,,,,,"Paridea quadriplagiata (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H900,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Calmicrus,,akkoae,,Chûjô,1954,ヒメルリヒゲナガハムシ,,,,"Calmicrus akkoae Chûjô, 1954",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H900,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Calomicrus,,akkoae,,Chûjô,1954,ヒメルリヒゲナガハムシ,,,,"Calomicrus akkoae Chûjô, 1954",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H901,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Exosoma,,amamiense,,(Nakane & Kimoto),1961,,,,,"Exosoma amamiense (Nakane & Kimoto, 1961)",,"Calomicrus amamiensis Nakane & Kimoto, 1961",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H902,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Calomicrus,,chujoi,,Nakane,1958,,,,,"Calomicrus chujoi Nakane, 1958",,"Exosoma chujoi (Nakane, 1958)",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H903,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Calomicrus,,cyaneus,,(Jacoby),1885,,,,,"Calomicrus cyaneus (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9580,7 +9580,7 @@ species-H937,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiin
 species-H938,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Scelodonta,,lewisii,,Baly,1874,クサギサルハムシ,,,,"Scelodonta lewisii Baly, 1874",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H939,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Scelodonta,,sauteri,,Chûjô,1938,,,,,"Scelodonta sauteri Chûjô, 1938",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H940,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Osnaparis,,nucea,,Fairmaire,1889,アカチャサルハムシ,,,,"Osnaparis nucea Fairmaire, 1889",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H941,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Euryopini,,Colasposoma,,auripenne,,(Motschulsky),1860,,,,,"Colasposoma auripenne (Motschulsky, 1860)",,"Colasposoma oberthuri Jacoby, 1896",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H941,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Euryopini,,Colasposoma,,auripenne,,Motschulsky,1860,,,,,"Colasposoma auripenne Motschulsky, 1860",,"Colasposoma oberthuri Jacoby, 1896",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H942,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Basilepta,,uenoi,,Nakane,1958,ドウイロムナゲサルハムシ,,,,"Basilepta uenoi Nakane, 1958",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H943,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Cleoporus,,variabilis,,(Baly),1874,ヒトミヒメサルハムシ,ヒトミヒメサルハムシ; サクラサルハムシ,,,"Cleoporus variabilis (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。
 species-H944,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Cleorina,,aeneomicans,,(Baly),1867,イクビルリハムシ,,,,"Cleorina aeneomicans (Baly, 1867)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9610,7 +9610,7 @@ species-H967,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,C
 species-H968,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,Cryptocephalus,tsutsumiuchii,,Shigetoh,2025,ニセキボシツツハムシ,,,,"Cryptocephalus (Cryptocephalus) tsutsumiuchii Shigetoh, 2025",,,日本列島の甲虫全種目録(2026)参照。
 species-H969,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,difformis,,Jacoby,1885,,,,,"Cryptocephalus difformis Jacoby, 1885",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H970,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,Protophysus,manturiformis,,Pic,1920,,,,,"Cryptocephalus (Protophysus) manturiformis Pic, 1920",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H971,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,pumilo,,Suffrian,1854,,,,,"Cryptocephalus pumilo Suffrian, 1854",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H971,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,pumilio,,Suffrian,1854,,,,,"Cryptocephalus pumilio Suffrian, 1854",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H972,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Dioryctus,,lewisii,,Baly,1873,,,,,"Dioryctus lewisii Baly, 1873",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-SC001,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Corthylini,,Pityophthorus,,arakii,,Sawamoto,1942,アラキサエダキクイムシ,,,,"Pityophthorus arakii (Sawamoto, 1942)",,,日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.1（2026-07-10参照）。国内分布: HOK。国外分布: 記載なし
 species-SC002,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Corthylini,,Pityophthorus,,jucundus,,Blandford,1894,トウヒノヒメキクイムシ,,,,"Pityophthorus jucundus Blandford, 1894",,,"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.2（2026-07-10参照）。国内分布: HON, Iz-My, SHI, KYU。国外分布: Sakhalin, Korea, China(northeast)"

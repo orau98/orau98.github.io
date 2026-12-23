@@ -202,6 +202,15 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  "species-H779": {"names":["Paropsides soriculata Swartz, 1808","Paropsides soriculata"],"metaSlug":"paropsides-soriculata-swartz-1808"},
+  "species-H794": {"names":["Prasocuris phelloandrii (Linnaeus, 1758)","Prasocuris phelloandrii"],"metaSlug":"prasocuris-phelloandrii"},
+  "species-H900": {"names":["Calmicrus akkoae Chûjô, 1954","Calmicrus akkoae"],"metaSlug":"calmicrus-akkoae-chujo-1954"},
+  "species-H941": {"names":["Colasposoma auripenne (Motschulsky, 1860)","Colasposoma auripenne"],"metaSlug":"colasposoma-auripenne"},
+  "species-H971": {"names":["Cryptocephalus pumilo Suffrian, 1854","Cryptocephalus pumilo"],"metaSlug":"cryptocephalus-pumilo-suffrian-1854"},
+  "species-21733": {"names":["Scintillatrix pretiosa bellula (Lewis, 1892)","Scintillatrix pretiosa bellula"],"metaSlug":"scintillatrix-pretiosa-bellula"},
+  "species-21757": {"names":["Agrilus tibialis Lewis, 1892","Agrilus tibialis"],"metaSlug":"agrilus-tibialis-lewis-1892"},
+  "species-10137": {"names":["Paracylindromorphus japanensis E. Saunders, 1873","Paracylindromorphus japanensis"],"metaSlug":"paracylindromorphus-japanensis-e-saunders-1873"},
+  "species-21747": {"names":["Agrilus betuleti (Retzburg, 1867)","Agrilus betuleti"],"metaSlug":"agrilus-betuleti"},
   "species-H478": {"names": ["Rhadinosa nigrocyanea (Motschulsky, 1861)"], "metaSlug": "rhadinosa-nigrocyanea"},
   "species-H504": {"names": ["Fidia atra (Motschulsky, 1861)"], "metaSlug": "fidia-atra"},
   "species-H513": {"names": ["Trichochrysea japana (Motschulsky, 1858)"], "metaSlug": "trichochrysea-japana"},
