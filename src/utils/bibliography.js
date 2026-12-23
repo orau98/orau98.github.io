@@ -31,7 +31,7 @@ export const bibliography = [
     "journal": "さやばね ニューシリーズ",
     "issue": "1",
     "pages": "26-27",
-    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf"
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-26-27.pdf"
   },
   {
     "key": "sayabane-1-fukutomi-kurihara-2011-auroapicalis",

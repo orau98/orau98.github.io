@@ -1,6 +1,46 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "matsui-2024-pingasa",
+    "type": "article",
+    "title": "タイワンアヤシャク幼虫をフカノキの花序から採集",
+    "authors": [
+      "松井悠樹"
+    ],
+    "year": "2024",
+    "journal": "Pulex",
+    "issue": "103",
+    "pages": "1056-1057",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=46"
+  },
+  {
+    "key": "yagi-2024-lithosia",
+    "type": "article",
+    "title": "ウンナンヨツボシホソバ幼虫の蘚類への摂食例",
+    "authors": [
+      "屋宜禎央"
+    ],
+    "year": "2024",
+    "journal": "Pulex",
+    "issue": "103",
+    "pages": "1030-1031",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=20"
+  },
+  {
+    "key": "hamaguchi-yagi-2024-calicotis",
+    "type": "article",
+    "title": "クロガネシダマイコガの九州初記録と寄主の追加記録",
+    "authors": [
+      "浜口純平",
+      "屋宜禎央"
+    ],
+    "year": "2024",
+    "journal": "Pulex",
+    "issue": "103",
+    "pages": "1062-1063",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=52"
+  },
+  {
     key: "sohn-2018-limacodidae",
     type: "article",
     title: "Three species of Limacodidae (Lepidoptera, Zygaenoidea), new to Korea",
@@ -55,6 +95,7 @@ export const additionalBibliography = [
     journal: "植物防疫",
     volume: "34",
     issue: "6",
+    pages: "263-267",
     references: [
       "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類"
     ],
@@ -1954,7 +1995,7 @@ export const additionalBibliography = [
     key: "tatehamodoki-4-yoshikawa-1969",
     type: "article",
     title: "タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報",
-    authors: ["吉川正"],
+    authors: ["吉川正一"],
     year: "1969",
     journal: "タテハモドキ",
     issue: "4",
@@ -3006,7 +3047,7 @@ export const additionalBibliography = [
     year: "1993",
     journal: "甲虫ニュース",
     pages: "7",
-    url: "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf",
+    url: "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf#page=7",
     issue: "104",
   },
   {
