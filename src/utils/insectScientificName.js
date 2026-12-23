@@ -204,6 +204,7 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 const previousTaxonRoutes = {
   // Original-image nomenclature corrections: preserve technical publication URLs,
   // not additional taxonomic synonyms or changed species identities.
+  'species-1629': { metaSlug: 'cossus-insularis-staudinger-1892' },
   'species-21040': { metaSlug: 'aphidounguis-mali' },
   'species-21097': { metaSlug: 'neocalaphis-magnolicolens-takahashi-1921' },
   'species-21513': { names: ['Tuberocephalus higansakurae Monzen, 1927'], metaSlug: 'tuberocephalus-higansakurae-monzen-1927' },
