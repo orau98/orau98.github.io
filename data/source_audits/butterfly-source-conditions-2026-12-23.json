@@ -244,10 +244,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "タイサンボクで飼育すると摂食したが2齢で死亡。羽化までの成育は確認されていない（白水2006 p.29）。"
+        "notes": "タイサンボクで飼育すると摂食したが2齢で死亡 / 羽化までの成育は確認されていない（白水2006 p.29）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.29: コモンタイマイの1卵をタイサンボクで飼育、食いつきは順調だが2齢で死亡。",
-      "category": "captive trial failure"
+      "category": "captive trial failure",
+      "source_proposed_note": "タイサンボクで飼育すると摂食したが2齢で死亡。羽化までの成育は確認されていない（白水2006 p.29）。"
     },
     {
       "id": "hostplant-004779",
@@ -271,10 +272,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録。（白水2006 p.28）。"
+        "notes": "3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録（白水2006 p.28）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.28: 3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録。（白水2006 p.28）。"
     },
     {
       "id": "hostplant-004790",
@@ -298,10 +300,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録。（白水2006 p.28）。"
+        "notes": "3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録（白水2006 p.28）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.28: 3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録。（白水2006 p.28）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-027",
@@ -325,10 +328,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "インゲンマメで良好に成育する。（白水2006 p.86）。"
+        "notes": "インゲンマメで良好に成育する（白水2006 p.86）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.86: インゲンマメで良好に成育する。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "インゲンマメで良好に成育する。（白水2006 p.86）。"
     },
     {
       "id": "hostplant-005872",
@@ -352,10 +356,11 @@
         "plant_part": "本葉",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食。ゴボウの本葉だけを食べ、双葉は食べない。（白水2006 p.184）。"
+        "notes": "代用食 / ゴボウの本葉だけを食べ、双葉は食べない（白水2006 p.184）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.184: 代用食。ゴボウの本葉だけを食べ、双葉は食べない。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "代用食。ゴボウの本葉だけを食べ、双葉は食べない。（白水2006 p.184）。"
     },
     {
       "id": "hostplant-006018",
@@ -379,10 +384,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "スズムシバナによる全幼虫期飼育で正常食草と同程度に成育。（白水2006 p.197）。"
+        "notes": "スズムシバナによる全幼虫期飼育で正常食草と同程度に成育（白水2006 p.197）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.197: スズムシバナによる全幼虫期飼育で正常食草と同程度に成育。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "スズムシバナによる全幼虫期飼育で正常食草と同程度に成育。（白水2006 p.197）。"
     },
     {
       "id": "hostplant-006020",
@@ -406,10 +412,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育の際にオギノツメを食べる。（白水2006 p.198）。"
+        "notes": "飼育の際にオギノツメを食べる（白水2006 p.198）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.198: 飼育の際にオギノツメを食べる。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "飼育の際にオギノツメを食べる。（白水2006 p.198）。"
     },
     {
       "id": "hostplant-006089",
@@ -433,10 +440,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫に与えればヒカゲスミレを食べる。（白水2006 p.217）。"
+        "notes": "幼虫に与えればヒカゲスミレを食べる（白水2006 p.217）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.217: 幼虫に与えればヒカゲスミレを食べる。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "幼虫に与えればヒカゲスミレを食べる。（白水2006 p.217）。"
     },
     {
       "id": "hostplant-006131",
@@ -460,10 +468,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "クズは代用食。（白水2006 p.236）。"
+        "notes": "クズは代用食（白水2006 p.236）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.236: クズは代用食。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "クズは代用食。（白水2006 p.236）。"
     },
     {
       "id": "hostplant-006177",
@@ -487,10 +496,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "自然状態の食草コゴメスゲ・オオササガヤとは別に、ススキで飼育可能。（白水2006 p.256）。"
+        "notes": "自然状態の食草コゴメスゲ・オオササガヤとは別に、ススキで飼育可能（白水2006 p.256）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.256: 自然状態の食草コゴメスゲ・オオササガヤとは別に、ススキで飼育可能。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "自然状態の食草コゴメスゲ・オオササガヤとは別に、ススキで飼育可能。（白水2006 p.256）。"
     },
     {
       "id": "hostplant-006204",
@@ -514,10 +524,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育時にススキを与えるとよく成育。（白水2006 p.271）。"
+        "notes": "飼育時にススキを与えるとよく成育（白水2006 p.271）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.271: 飼育時にススキを与えるとよく成育。",
-      "category": "captive qualifier clarification"
+      "category": "captive qualifier clarification",
+      "source_proposed_note": "飼育時にススキを与えるとよく成育。（白水2006 p.271）。"
     },
     {
       "id": "hostplant-005844",
@@ -541,10 +552,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "ラオスにおける食草記録（白水2006 p.183）。"
+        "notes": "ラオスにおける食草記録（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: ムラサキテングチョウのコウトウエノキはラオス食草。",
-      "category": "overseas qualifier"
+      "category": "overseas qualifier",
+      "source_proposed_note": "ラオスにおける食草記録（白水2006 p.183）。"
     },
     {
       "id": "hostplant-006258",
@@ -568,10 +580,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "国外での食草記録（白水2006 p.289）。"
+        "notes": "国外での食草記録（白水2006 p.289）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.289: ガランピマダラのキョウチクトウは国外の食草群。八重山の食草はリュウキュウテイカカズラ。",
-      "category": "overseas qualifier"
+      "category": "overseas qualifier",
+      "source_proposed_note": "国外での食草記録（白水2006 p.289）。"
     },
     {
       "id": "hostplant-005557",
@@ -595,10 +608,11 @@
         "plant_part": "花蕾・子房",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫は花蕾に食入し子房を食べる。花蕾以外の部位は食べない（白水2006 p.145）。"
+        "notes": "幼虫は花蕾に食入し子房を食べる / 花蕾以外の部位は食べない（白水2006 p.145）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.145: 幼虫は花蕾に食入し子房を食べる。花蕾以外の部位は食べない",
-      "category": "plant part restriction"
+      "category": "plant part restriction",
+      "source_proposed_note": "幼虫は花蕾に食入し子房を食べる。花蕾以外の部位は食べない（白水2006 p.145）。"
     },
     {
       "id": "hostplant-005561",
@@ -622,10 +636,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "カナムグラの花穂を食べる場合がある（白水2006 p.146）。"
+        "notes": "カナムグラの花穂を食べる場合がある（白水2006 p.146）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.146: カナムグラの花穂を食べる場合がある",
-      "category": "plant part restriction"
+      "category": "plant part restriction",
+      "source_proposed_note": "カナムグラの花穂を食べる場合がある（白水2006 p.146）。"
     },
     {
       "id": "hostplant-005613",
@@ -649,10 +664,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない（白水2006 p.147）。"
+        "notes": "自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない（白水2006 p.147）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.147: 自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない",
-      "category": "poor host"
+      "category": "poor host",
+      "source_proposed_note": "自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない（白水2006 p.147）。"
     },
     {
       "id": "hostplant-005831",
@@ -676,10 +692,11 @@
         "plant_part": "蕾・花",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫はクララの蕾・花のみを食べる（白水2006 p.169）。"
+        "notes": "幼虫はクララの蕾・花のみを食べる（白水2006 p.169）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.169: 幼虫はクララの蕾・花のみを食べる",
-      "category": "plant part restriction"
+      "category": "plant part restriction",
+      "source_proposed_note": "幼虫はクララの蕾・花のみを食べる（白水2006 p.169）。"
     },
     {
       "id": "hostplant-005835",
@@ -703,10 +720,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）。"
+        "notes": "幼虫期前半は花穂を摂食 / 4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育",
-      "category": "early instar only"
+      "category": "early instar only",
+      "source_proposed_note": "幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）。"
     },
     {
       "id": "hostplant-005836",
@@ -730,10 +748,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）。"
+        "notes": "幼虫期前半は花穂を摂食 / 4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育",
-      "category": "early instar only"
+      "category": "early instar only",
+      "source_proposed_note": "幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）。"
     },
     {
       "id": "hostplant-005837",
@@ -757,10 +776,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+        "notes": "幼虫期前半は花穂の内部を摂食 / 4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
-      "category": "early instar only"
+      "category": "early instar only",
+      "source_proposed_note": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
     },
     {
       "id": "hostplant-005838",
@@ -784,10 +804,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+        "notes": "幼虫期前半は花穂の内部を摂食 / 4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
-      "category": "early instar only"
+      "category": "early instar only",
+      "source_proposed_note": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
     },
     {
       "id": "hostplant-005839",
@@ -811,10 +832,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+        "notes": "幼虫期前半は花穂の内部を摂食 / 4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
-      "category": "early instar only"
+      "category": "early instar only",
+      "source_proposed_note": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
     },
     {
       "id": "hostplant-005840",
@@ -838,10 +860,11 @@
         "plant_part": "花穂",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+        "notes": "幼虫期前半は花穂の内部を摂食 / 4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
-      "category": "early instar only"
+      "category": "early instar only",
+      "source_proposed_note": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-039",
@@ -865,10 +888,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "与えればよく食べるが、全幼虫期を飼育できるかどうかは不明（白水2006 p.105）。"
+        "notes": "与えればよく食べるが、全幼虫期を飼育できるかどうかは不明（白水2006 p.105）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 与えればよく食べるが、全幼虫期を飼育できるかどうかは不明",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "与えればよく食べるが、全幼虫期を飼育できるかどうかは不明（白水2006 p.105）。"
     },
     {
       "id": "hostplant-004778",
@@ -892,10 +916,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "ヤマザクラで全幼虫期を飼育した記録（白水2006 p.28）。"
+        "notes": "ヤマザクラで全幼虫期を飼育した記録（白水2006 p.28）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.28: ヤマザクラで全幼虫期を飼育した記録",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "ヤマザクラで全幼虫期を飼育した記録（白水2006 p.28）。"
     },
     {
       "id": "hostplant-004804",
@@ -919,10 +944,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "クスノキで飼育可能（白水2006 p.30）。"
+        "notes": "クスノキで飼育可能（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: クスノキで飼育可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "クスノキで飼育可能（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004846",
@@ -946,10 +972,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "産卵および摂食の報告がある（白水2006 p.30）。"
+        "notes": "産卵および摂食の報告がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 産卵および摂食の報告がある",
-      "category": "feeding and oviposition"
+      "category": "feeding and oviposition",
+      "source_proposed_note": "産卵および摂食の報告がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004842",
@@ -973,10 +1000,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
-      "category": "wild feeding and oviposition"
+      "category": "wild feeding and oviposition",
+      "source_proposed_note": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004843",
@@ -1000,10 +1028,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
-      "category": "wild feeding and oviposition"
+      "category": "wild feeding and oviposition",
+      "source_proposed_note": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004806",
@@ -1027,10 +1056,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
-      "category": "wild feeding and oviposition"
+      "category": "wild feeding and oviposition",
+      "source_proposed_note": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004848",
@@ -1054,10 +1084,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
-      "category": "wild feeding and oviposition"
+      "category": "wild feeding and oviposition",
+      "source_proposed_note": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004807",
@@ -1081,10 +1112,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
-      "category": "wild feeding and oviposition"
+      "category": "wild feeding and oviposition",
+      "source_proposed_note": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004809",
@@ -1108,10 +1140,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "終齢幼虫がセキチクを食べて蛹化した記録（白水2006 p.30）。"
+        "notes": "終齢幼虫がセキチクを食べて蛹化した記録（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 終齢幼虫がセキチクを食べて蛹化した記録",
-      "category": "late larval feeding"
+      "category": "late larval feeding",
+      "source_proposed_note": "終齢幼虫がセキチクを食べて蛹化した記録（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004811",
@@ -1135,10 +1168,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
+        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 全幼虫期を飼育できた例がある",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004849",
@@ -1162,10 +1196,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
+        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 全幼虫期を飼育できた例がある",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
     },
     {
       "id": "hostplant-004851",
@@ -1189,10 +1224,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
+        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 全幼虫期を飼育できた例がある",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-007",
@@ -1216,10 +1252,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育の際に与えると摂食するが順調に成育しない場合が多い（白水2006 p.31）。"
+        "notes": "飼育の際に与えると摂食するが順調に成育しない場合が多い（白水2006 p.31）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.31: 飼育の際に与えると摂食するが順調に成育しない場合が多い",
-      "category": "captive failure/scope"
+      "category": "captive failure/scope",
+      "source_proposed_note": "飼育の際に与えると摂食するが順調に成育しない場合が多い（白水2006 p.31）。"
     },
     {
       "id": "hostplant-004944",
@@ -1243,10 +1280,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育時の好適な代用食（白水2006 p.38）。"
+        "notes": "飼育時の好適な代用食（白水2006 p.38）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.38: 飼育時の好適な代用食",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "飼育時の好適な代用食（白水2006 p.38）。"
     },
     {
       "id": "hostplant-004946",
@@ -1270,10 +1308,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "クスノキで飼育された例がある（白水2006 p.39）。"
+        "notes": "クスノキで飼育された例がある（白水2006 p.39）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.39: クスノキで飼育された例がある",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "クスノキで飼育された例がある（白水2006 p.39）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-009",
@@ -1297,10 +1336,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "オクエゾサイシンで幼虫期を飼育できる（白水2006 p.45）。"
+        "notes": "オクエゾサイシンで幼虫期を飼育できる（白水2006 p.45）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.45: オクエゾサイシンで幼虫期を飼育できる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "オクエゾサイシンで幼虫期を飼育できる（白水2006 p.45）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-010",
@@ -1324,10 +1364,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "人為的に全幼虫期を飼育しうるが成育はよくない（白水2006 p.45）。"
+        "notes": "人為的に全幼虫期を飼育しうるが成育はよくない（白水2006 p.45）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.45: 人為的に全幼虫期を飼育しうるが成育はよくない",
-      "category": "captive poor growth"
+      "category": "captive poor growth",
+      "source_proposed_note": "人為的に全幼虫期を飼育しうるが成育はよくない（白水2006 p.45）。"
     },
     {
       "id": "hostplant-004810",
@@ -1351,10 +1392,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "食べたという報告がある。観察条件・齢・部位の詳細は当該出典に記載なし（白水2006 p.30）。"
+        "notes": "食べたという報告がある / 観察条件・齢・部位の詳細は当該出典に記載なし（白水2006 p.30）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 食べたという報告がある。観察条件・齢・部位の詳細は当該出典に記載なし",
-      "category": "feeding record"
+      "category": "feeding record",
+      "source_proposed_note": "食べたという報告がある。観察条件・齢・部位の詳細は当該出典に記載なし（白水2006 p.30）。"
     },
     {
       "id": "hostplant-005066",
@@ -1378,10 +1420,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "マレー半島での食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
+        "notes": "マレー半島での食草記録 / 日本国内の確実な食草は不明とされる（白水2006 p.58）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.58: マレー半島での食草記録。日本国内の確実な食草は不明とされる",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "マレー半島での食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
     },
     {
       "id": "hostplant-005066-1",
@@ -1405,10 +1448,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "パラワン島での食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
+        "notes": "パラワン島での食草記録 / 日本国内の確実な食草は不明とされる（白水2006 p.58）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.58: パラワン島での食草記録。日本国内の確実な食草は不明とされる",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "パラワン島での食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
     },
     {
       "id": "hostplant-005066-2",
@@ -1432,10 +1476,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "ラオスでの食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
+        "notes": "ラオスでの食草記録 / 日本国内の確実な食草は不明とされる（白水2006 p.58）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.58: ラオスでの食草記録。日本国内の確実な食草は不明とされる",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "ラオスでの食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-017",
@@ -1459,10 +1504,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.59）。"
+        "notes": "代用食となる（白水2006 p.59）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.59）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-018",
@@ -1486,10 +1532,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育可能だが食いつきが悪い（白水2006 p.59）。"
+        "notes": "飼育可能だが食いつきが悪い（白水2006 p.59）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: 飼育可能だが食いつきが悪い",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "飼育可能だが食いつきが悪い（白水2006 p.59）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-019",
@@ -1513,10 +1560,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "コマツナのみで累代飼育できる（白水2006 p.59）。"
+        "notes": "コマツナのみで累代飼育できる（白水2006 p.59）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: コマツナのみで累代飼育できる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "コマツナのみで累代飼育できる（白水2006 p.59）。"
     },
     {
       "id": "hostplant-005069",
@@ -1540,10 +1588,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "昆虫温室のセイヨウフウチョウソウによく産卵し幼虫も成育するが、成虫はギョボクを食べたものより小型（白水2006 p.59）。"
+        "notes": "昆虫温室のセイヨウフウチョウソウによく産卵し幼虫も成育するが、成虫はギョボクを食べたものより小型（白水2006 p.59）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: 昆虫温室のセイヨウフウチョウソウによく産卵し幼虫も成育するが、成虫はギョボクを食べたものより小型",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "昆虫温室のセイヨウフウチョウソウによく産卵し幼虫も成育するが、成虫はギョボクを食べたものより小型（白水2006 p.59）。"
     },
     {
       "id": "hostplant-005244",
@@ -1567,10 +1616,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
+        "notes": "国外での食草記録 / 石垣島での食草は植栽のモクセンナ（白水2006 p.78）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.78: 国外での食草記録。石垣島での食草は植栽のモクセンナ",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
     },
     {
       "id": "hostplant-005245",
@@ -1594,10 +1644,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
+        "notes": "国外での食草記録 / 石垣島での食草は植栽のモクセンナ（白水2006 p.78）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.78: 国外での食草記録。石垣島での食草は植栽のモクセンナ",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-026",
@@ -1621,10 +1672,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
+        "notes": "国外での食草記録 / 石垣島での食草は植栽のモクセンナ（白水2006 p.78）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.78: 国外での食草記録。石垣島での食草は植栽のモクセンナ",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-031",
@@ -1648,10 +1700,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "人工給餌で全幼虫期の飼育が可能（白水2006 p.91）。"
+        "notes": "人工給餌で全幼虫期の飼育が可能（白水2006 p.91）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 人工給餌で全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "人工給餌で全幼虫期の飼育が可能（白水2006 p.91）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-032",
@@ -1675,10 +1728,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.91）。"
+        "notes": "代用食となる（白水2006 p.91）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.91）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-033",
@@ -1702,10 +1756,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.91）。"
+        "notes": "代用食となる（白水2006 p.91）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.91）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-034",
@@ -1729,10 +1784,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.91）。"
+        "notes": "代用食となる（白水2006 p.91）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.91）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-035",
@@ -1756,10 +1812,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.91）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.91）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.91）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-094",
@@ -1783,10 +1840,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.106）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.106）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.106: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.106）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-095",
@@ -1810,10 +1868,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.106）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.106）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.106: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.106）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-096",
@@ -1837,10 +1896,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-097",
@@ -1864,10 +1924,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-098",
@@ -1891,10 +1952,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-099",
@@ -1918,10 +1980,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-100",
@@ -1945,10 +2008,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-101",
@@ -1972,10 +2036,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）。"
+        "notes": "自然状態の食草ではない / 全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型",
-      "category": "captive poor growth"
+      "category": "captive poor growth",
+      "source_proposed_note": "自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-102",
@@ -1999,10 +2064,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）。"
+        "notes": "自然状態の食草ではない / 全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型",
-      "category": "captive poor growth"
+      "category": "captive poor growth",
+      "source_proposed_note": "自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-105",
@@ -2026,10 +2092,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.122）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.122）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.122: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.122）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-106",
@@ -2053,10 +2120,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.122）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.122）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.122: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.122）。"
     },
     {
       "id": "hostplant-005852",
@@ -2080,10 +2148,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "越冬後幼虫が食べる植物として記載があり、代用食にもなる（白水2006 p.183）。"
+        "notes": "越冬後幼虫が食べる植物として記載があり、代用食にもなる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 越冬後幼虫が食べる植物として記載があり、代用食にもなる",
-      "category": "postwinter and substitute feeding"
+      "category": "postwinter and substitute feeding",
+      "source_proposed_note": "越冬後幼虫が食べる植物として記載があり、代用食にもなる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005854",
@@ -2107,10 +2176,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005855",
@@ -2134,10 +2204,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005856",
@@ -2161,10 +2232,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005857",
@@ -2188,10 +2260,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005858",
@@ -2215,10 +2288,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005859",
@@ -2242,10 +2316,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005860",
@@ -2269,10 +2344,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005864",
@@ -2296,10 +2372,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.183）。"
+        "notes": "代用食となる（白水2006 p.183）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.183）。"
     },
     {
       "id": "hostplant-005888",
@@ -2323,10 +2400,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった（白水2006 p.185）。"
+        "notes": "産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった（白水2006 p.185）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.185: 産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった",
-      "category": "captive poor growth and oviposition"
+      "category": "captive poor growth and oviposition",
+      "source_proposed_note": "産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった（白水2006 p.185）。"
     },
     {
       "id": "hostplant-006241",
@@ -2350,10 +2428,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
+        "notes": "日本での飼育記録 / 原典は自然状態の食草ではないと明記（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 日本での飼育記録。原典は自然状態の食草ではないと明記",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-044",
@@ -2377,10 +2456,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
+        "notes": "日本での飼育記録 / 原典は自然状態の食草ではないと明記（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 日本での飼育記録。原典は自然状態の食草ではないと明記",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-045",
@@ -2404,10 +2484,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
+        "notes": "日本での飼育記録 / 原典は自然状態の食草ではないと明記（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 日本での飼育記録。原典は自然状態の食草ではないと明記",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-046",
@@ -2431,10 +2512,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における食草記録（白水2006 p.283）。"
+        "notes": "台湾における食草記録（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における食草記録（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-047",
@@ -2458,10 +2540,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における食草記録（白水2006 p.283）。"
+        "notes": "台湾における食草記録（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における食草記録（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-048",
@@ -2485,10 +2568,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における食草記録（白水2006 p.283）。"
+        "notes": "台湾における食草記録（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における食草記録（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-049",
@@ -2512,10 +2596,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における食草記録（白水2006 p.283）。"
+        "notes": "台湾における食草記録（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における食草記録（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-051",
@@ -2539,10 +2624,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.282）。"
+        "notes": "代用食となる（白水2006 p.282）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.282）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-052",
@@ -2566,10 +2652,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.282）。"
+        "notes": "代用食となる（白水2006 p.282）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.282）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-053",
@@ -2593,10 +2680,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.282）。"
+        "notes": "代用食となる（白水2006 p.282）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.282）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-054",
@@ -2620,10 +2708,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における食草記録（白水2006 p.282）。"
+        "notes": "台湾における食草記録（白水2006 p.282）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 台湾における食草記録",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における食草記録（白水2006 p.282）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-055",
@@ -2647,10 +2736,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における食草記録（白水2006 p.282）。"
+        "notes": "台湾における食草記録（白水2006 p.282）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 台湾における食草記録",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における食草記録（白水2006 p.282）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-056",
@@ -2674,10 +2764,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "昆虫園内での産卵記録があり、代用食としても報告されている（白水2006 p.283）。"
+        "notes": "昆虫園内での産卵記録があり、代用食としても報告されている（白水2006 p.283）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 昆虫園内での産卵記録があり、代用食としても報告されている",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "昆虫園内での産卵記録があり、代用食としても報告されている（白水2006 p.283）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-001",
@@ -2701,10 +2792,11 @@
         "plant_part": "",
         "life_stage": "終齢幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "終齢幼虫に与えるとよく摂食する中国産植物（白水2006 p.18）。"
+        "notes": "終齢幼虫に与えるとよく摂食する中国産植物（白水2006 p.18）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.18: 終齢幼虫に与えるとよく摂食する中国産植物",
-      "category": "late instar captive"
+      "category": "late instar captive",
+      "source_proposed_note": "終齢幼虫に与えるとよく摂食する中国産植物（白水2006 p.18）。"
     },
     {
       "id": "hostplant-004764",
@@ -2728,10 +2820,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫の1–3齢で利用する食草（白水2006 p.21）。"
+        "notes": "幼虫の1–3齢で利用する食草（白水2006 p.21）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.21: 幼虫の1–3齢で利用する食草",
-      "category": "early instar food"
+      "category": "early instar food",
+      "source_proposed_note": "幼虫の1–3齢で利用する食草（白水2006 p.21）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-002",
@@ -2755,10 +2848,11 @@
         "plant_part": "",
         "life_stage": "終齢幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "終齢幼虫はムラサキケマンで飼育可能（白水2006 p.21）。"
+        "notes": "終齢幼虫はムラサキケマンで飼育可能（白水2006 p.21）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.21: 終齢幼虫はムラサキケマンで飼育可能",
-      "category": "late instar captive"
+      "category": "late instar captive",
+      "source_proposed_note": "終齢幼虫はムラサキケマンで飼育可能（白水2006 p.21）。"
     },
     {
       "id": "hostplant-004775",
@@ -2782,10 +2876,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "日本本土のウマノスズクサで全幼虫期の飼育が可能で成育も良好（白水2006 p.25）。"
+        "notes": "日本本土のウマノスズクサで全幼虫期の飼育が可能で成育も良好（白水2006 p.25）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.25: 日本本土のウマノスズクサで全幼虫期の飼育が可能で成育も良好",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "日本本土のウマノスズクサで全幼虫期の飼育が可能で成育も良好（白水2006 p.25）。"
     },
     {
       "id": "hostplant-005051",
@@ -2809,10 +2904,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "ダイコンに産卵例があり飼育も可能（白水2006 p.52）。"
+        "notes": "ダイコンに産卵例があり飼育も可能（白水2006 p.52）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.52: ダイコンに産卵例があり飼育も可能",
-      "category": "captive and oviposition"
+      "category": "captive and oviposition",
+      "source_proposed_note": "ダイコンに産卵例があり飼育も可能（白水2006 p.52）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-011",
@@ -2836,10 +2932,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.53）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-012",
@@ -2863,10 +2960,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.53）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-013",
@@ -2890,10 +2988,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.53）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-014",
@@ -2917,10 +3016,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.53）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-015",
@@ -2944,10 +3044,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）。"
+        "notes": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-016",
@@ -2971,10 +3072,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）。"
+        "notes": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）。"
     },
     {
       "id": "hostplant-005085",
@@ -2998,10 +3100,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "与えれば幼虫が食べる（白水2006 p.60）。"
+        "notes": "与えれば幼虫が食べる（白水2006 p.60）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.60: 与えれば幼虫が食べる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "与えれば幼虫が食べる（白水2006 p.60）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-024",
@@ -3025,10 +3128,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "代用食となる（白水2006 p.71）。"
+        "notes": "代用食となる（白水2006 p.71）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.71: 代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "代用食となる（白水2006 p.71）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-028",
@@ -3052,10 +3156,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "幼虫に与えればよく食べる（白水2006 p.89）。"
+        "notes": "幼虫に与えればよく食べる（白水2006 p.89）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.89: 幼虫に与えればよく食べる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "幼虫に与えればよく食べる（白水2006 p.89）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-020",
@@ -3079,10 +3184,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.105）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.105）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.105）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-021",
@@ -3106,10 +3212,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.105）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.105）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.105）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-038",
@@ -3133,10 +3240,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "全幼虫期の飼育が可能（白水2006 p.105）。"
+        "notes": "全幼虫期の飼育が可能（白水2006 p.105）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 全幼虫期の飼育が可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "全幼虫期の飼育が可能（白水2006 p.105）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-037",
@@ -3160,10 +3268,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "摂食良好で代用食となる（白水2006 p.105）。"
+        "notes": "摂食良好で代用食となる（白水2006 p.105）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 摂食良好で代用食となる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "摂食良好で代用食となる（白水2006 p.105）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-093",
@@ -3187,10 +3296,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育時に与えると良好に成育する（白水2006 p.156）。"
+        "notes": "飼育時に与えると良好に成育する（白水2006 p.156）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.156: 飼育時に与えると良好に成育する",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "飼育時に与えると良好に成育する（白水2006 p.156）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-041",
@@ -3214,10 +3324,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育時に与えると食べる（白水2006 p.170）。"
+        "notes": "飼育時に与えると食べる（白水2006 p.170）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 飼育時に与えると食べる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "飼育時に与えると食べる（白水2006 p.170）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-042",
@@ -3241,10 +3352,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育時に与えると食べる（白水2006 p.170）。"
+        "notes": "飼育時に与えると食べる（白水2006 p.170）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 飼育時に与えると食べる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "飼育時に与えると食べる（白水2006 p.170）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-043",
@@ -3268,10 +3380,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "飼育時に与えると食べる（白水2006 p.170）。"
+        "notes": "飼育時に与えると食べる（白水2006 p.170）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 飼育時に与えると食べる",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "飼育時に与えると食べる（白水2006 p.170）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-040",
@@ -3295,10 +3408,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "青森県でまれに食草となる。飼育時にも与えれば食べる（白水2006 p.170）。"
+        "notes": "青森県でまれに食草となる / 飼育時にも与えれば食べる（白水2006 p.170）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 青森県でまれに食草となる。飼育時にも与えれば食べる",
-      "category": "captive and wild host"
+      "category": "captive and wild host",
+      "source_proposed_note": "青森県でまれに食草となる。飼育時にも与えれば食べる（白水2006 p.170）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-077",
@@ -3322,10 +3436,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "良好な代用食（白水2006 p.241）。"
+        "notes": "良好な代用食（白水2006 p.241）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.241: 良好な代用食",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "良好な代用食（白水2006 p.241）。"
     },
     {
       "id": "hostplant-006235",
@@ -3349,10 +3464,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "房総半島における食草として報告されている（白水2006 p.277）。"
+        "notes": "房総半島における食草として報告されている（白水2006 p.277）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.277: 房総半島における食草として報告されている",
-      "category": "regional food"
+      "category": "regional food",
+      "source_proposed_note": "房総半島における食草として報告されている（白水2006 p.277）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-081",
@@ -3376,10 +3492,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "台湾における幼虫食草（白水2006 p.297）。"
+        "notes": "台湾における幼虫食草（白水2006 p.297）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.297: 台湾における幼虫食草",
-      "category": "overseas"
+      "category": "overseas",
+      "source_proposed_note": "台湾における幼虫食草（白水2006 p.297）。"
     },
     {
       "id": "host-shirouzu-audit-20261125-115",
@@ -3403,10 +3520,11 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蝶類標準図鑑",
-        "notes": "カモガヤで飼育可能（白水2006 p.314）。"
+        "notes": "カモガヤで飼育可能（白水2006 p.314）"
       },
       "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.314: カモガヤで飼育可能",
-      "category": "captive qualifier"
+      "category": "captive qualifier",
+      "source_proposed_note": "カモガヤで飼育可能（白水2006 p.314）。"
     },
     {
       "id": "hostplant-006216",

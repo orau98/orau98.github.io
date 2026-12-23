@@ -6,7 +6,7 @@ import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 const raw=fs.readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url));
 const rows=toObjects(parseCsv(raw.toString('utf8')));
 const bytes=fs.readFileSync(new URL('../data/source_audits/butterfly-source-conditions-2026-12-23.json',import.meta.url));
-assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'aa595e2939dd72f01c5583c58e5782562854b0933059723d2b386df9df166dad');
+assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'36b8ae714bc8b42f53d29ff86d1e234b5e401df69d272b79db4e920eb2a871bb');
 const ledger=JSON.parse(bytes);
 assert.equal(ledger.base_commit,'94e377717dbf4d17611cb8a251c735e066021e44');
 assert.deepEqual(ledger.counts,{modified:128,removed:0});
