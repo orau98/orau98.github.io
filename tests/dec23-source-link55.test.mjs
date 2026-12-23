@@ -1,3 +1,4 @@
+import {projectPages126Record} from './helpers/pages126-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -160,6 +161,7 @@ const ohnoSuccessors=new Map([
 ]);
 assert.equal(ohnoSuccessors.size,21);
 function check(d,row,link=getSourceLink){
+ row=projectPages126Record(row,link);
  const s=ohnoSuccessors.get(d.row.record_id);
  if(s){
   assert.equal(d.atom,'ohno-1981-nature-study');

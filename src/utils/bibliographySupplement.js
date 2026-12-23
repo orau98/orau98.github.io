@@ -1447,6 +1447,9 @@ export const additionalBibliography = [
     issue: "141",
     pages: "245-252",
     url: "https://publ.moth.jp/tsushin/101-150/jhj141.pdf#page=5",
+    pageLinks: {
+      "p. 248": "https://publ.moth.jp/tsushin/101-150/jhj141.pdf#page=8",
+    },
     references: ["楠祐一 (1987)"],
   },
   {
@@ -2011,6 +2014,9 @@ export const additionalBibliography = [
     year: "2018",
     journal: "きべりはむし",
     volume: "41",
+    pageLinks: {
+      "p. 13": "https://www.konchukan.net/pdf/kiberihamushi/Vol41_1/kiberihamushi_41_1_12-14.pdf#page=2",
+    },
     issue: "1",
     pages: "12-14",
     url: "https://www.konchukan.net/pdf/kiberihamushi/Vol41_1/kiberihamushi_41_1_12-14.pdf",
@@ -2023,6 +2029,10 @@ export const additionalBibliography = [
     year: "1962",
     journal: "昆蟲",
     volume: "30",
+    pageLinks: {
+      "p. 222": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163#page=2",
+      "p. 227": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163#page=7",
+    },
     issue: "4",
     pages: "221-229",
     url: "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
@@ -2046,6 +2056,10 @@ export const additionalBibliography = [
     authors: ["関照信"],
     year: "1969",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 21": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=22",
+      "p. 22": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=23",
+    },
     issue: "4",
     pages: "19-23",
     url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20",
@@ -2057,6 +2071,9 @@ export const additionalBibliography = [
     authors: ["吉川正一"],
     year: "1969",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 2": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=3",
+    },
     issue: "4",
     pages: "1-6",
     url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
@@ -2091,6 +2108,10 @@ export const additionalBibliography = [
     year: "2022",
     journal: "きべりはむし",
     volume: "45",
+    pageLinks: {
+      "p. 66": "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_66-72.pdf#page=1",
+      "p. 68": "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_66-72.pdf#page=3",
+    },
     issue: "1",
     pages: "66-72",
     url: "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_66-72.pdf",
@@ -2103,6 +2124,9 @@ export const additionalBibliography = [
     year: "2021",
     journal: "きべりはむし",
     volume: "44",
+    pageLinks: {
+      "p. 73": "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_71-77.pdf#page=3",
+    },
     issue: "1",
     pages: "71-77",
     url: "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_71-77.pdf",
@@ -2126,6 +2150,12 @@ export const additionalBibliography = [
     year: "1995",
     journal: "蝶と蛾",
     volume: "45",
+    pageLinks: {
+      "p. 263": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=1",
+      "p. 264": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=2",
+      "p. 265": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=3",
+      "p. 266": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=4",
+    },
     issue: "4",
     pages: "263-268",
     url: "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja",
@@ -2698,6 +2728,13 @@ export const additionalBibliography = [
     pages: "201–230",
     url: "https://doi.org/10.11646/zootaxa.4706.2.1",
     doi: "10.11646/zootaxa.4706.2.1",
+    pageLinks: {
+      "p. 224": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=24",
+      "p. 207": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=7",
+      "p. 226": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=26",
+      "p. 227": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=27",
+      "p. 223": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=23",
+    },
     issue: "2",
   },
   {
@@ -2815,6 +2852,9 @@ export const additionalBibliography = [
     pages: "283–287",
     url: "https://doi.org/10.1303/jjaez.34.283",
     doi: "10.1303/jjaez.34.283",
+    pageLinks: {
+      "pp. 284–287": "https://www.jstage.jst.go.jp/article/jjaez1957/34/4/34_4_283/_pdf#page=2",
+    },
     issue: "4",
   },
   {
@@ -2853,6 +2893,9 @@ export const additionalBibliography = [
     pages: "260-266",
     doi: "10.1016/j.japb.2022.02.001",
     url: "https://doi.org/10.1016/j.japb.2022.02.001",
+    pageLinks: {
+      "p. 261": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7161001/7161001.pdf#page=3",
+    },
     issue: "2",
   },
   {
@@ -2958,6 +3001,10 @@ export const additionalBibliography = [
     authors: ["岩田靖"],
     year: "1993",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 42": "https://miyakon.com/books/tatehamo/tatemo29.pdf#page=44",
+      "p. 43": "https://miyakon.com/books/tatehamo/tatemo29.pdf#page=45",
+    },
     issue: "29",
     pages: "41-45",
     url: "https://miyakon.com/books/tatehamo/tatemo29.pdf#page=43",
@@ -2980,6 +3027,9 @@ export const additionalBibliography = [
     authors: ["島崎正美"],
     year: "2011",
     journal: "やどりが",
+    pageLinks: {
+      "p. 32": "https://www.jstage.jst.go.jp/article/yadoriga/2011/229/2011_KJ00007331082/_pdf/-char/ja#page=1",
+    },
     issue: "229",
     pages: "32-39",
     doi: "10.18984/yadoriga.2011.229_32",
@@ -3046,6 +3096,9 @@ export const additionalBibliography = [
     pages: "457-474",
     url: "https://doi.org/10.37520/aemnp.2022.025",
     volume: "62",
+    pageLinks: {
+      "p. 467": "https://www.aemnp.eu/data/article-1930/1971-62_2_457.pdf#page=11",
+    },
     issue: "2",
     doi: "10.37520/aemnp.2022.025",
   },
@@ -3682,6 +3735,14 @@ export const additionalBibliography = [
     volume: "3619",
     pages: "101–129",
     url: "https://doi.org/10.11646/zootaxa.3619.2.1",
+    pageLinks: {
+      "p. 112": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=12",
+      "p. 114": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=14",
+      "p. 121": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=21",
+      "p. 122": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=22",
+      "p. 123": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=23",
+      "p. 110": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=10",
+    },
     issue: "2",
     doi: "10.11646/zootaxa.3619.2.1",
   },
@@ -3704,6 +3765,10 @@ export const additionalBibliography = [
     authors: ["神保 宇嗣", "大和田 守", "有田 豊"],
     year: "2019",
     journal: "自然教育園報告",
+    pageLinks: {
+      "p. 79": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=7",
+      "p. 80": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=8",
+    },
     volume: "51",
     pages: "73–108",
     url: "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf",
@@ -3756,6 +3821,11 @@ export const additionalBibliography = [
     volume: "4927",
     pages: "209–233",
     url: "https://doi.org/10.11646/zootaxa.4927.2.3",
+    pageLinks: {
+      "p. 217": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=9",
+      "p. 212": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=4",
+      "p. 213": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=5",
+    },
     issue: "2",
     doi: "10.11646/zootaxa.4927.2.3",
   },
@@ -3782,6 +3852,9 @@ export const additionalBibliography = [
     pages: "138-144",
     doi: "10.1303/jjaez.2017.138",
     url: "https://doi.org/10.1303/jjaez.2017.138",
+    pageLinks: {
+      "p. 139": "https://www.jstage.jst.go.jp/article/jjaez/61/2/61_JT16016/_pdf/-char/ja#page=2",
+    },
     issue: "2",
   },
   {
@@ -3960,6 +4033,9 @@ export const additionalBibliography = [
     authors: ["湯川淳一", "馬田英隆"],
     year: "1988",
     journal: "蝶と蛾",
+    pageLinks: {
+      "p. 202": "https://www.jstage.jst.go.jp/article/lepid/39/3/39_KJ00006597926/_pdf/-char/ja#page=4",
+    },
     issue: "3",
     pages: "199-205",
     url: "https://doi.org/10.18984/lepid.39.3_199",
@@ -3973,6 +4049,9 @@ export const additionalBibliography = [
     authors: ["飛詰峻", "神保宇嗣", "横井智之", "藏滿司夢", "廣田充"],
     year: "2026",
     journal: "昆蟲．ニューシリーズ",
+    pageLinks: {
+      "p. 97": "https://www.jstage.jst.go.jp/article/kontyu/29/2/29_04-25-047/_pdf/-char/ja#page=2",
+    },
     issue: "2",
     pages: "96-98",
     url: "https://doi.org/10.20848/kontyu.29.2_96",
@@ -3997,6 +4076,9 @@ export const additionalBibliography = [
     authors: ["江田慧子", "尾崎絵理", "中村寛志"],
     year: "2012",
     journal: "蝶と蛾",
+    pageLinks: {
+      "p. 180": "https://www.jstage.jst.go.jp/article/lepid/63/4/63_KJ00008520622/_pdf/-char/ja#page=3",
+    },
     issue: "4",
     pages: "178-185",
     url: "https://doi.org/10.18984/lepid.63.4_178",
@@ -4010,6 +4092,9 @@ export const additionalBibliography = [
     authors: ["山元正雄", "吉田政弘"],
     year: "1986",
     journal: "makoto",
+    pageLinks: {
+      "p. 7": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/86011/makoto_056_007.pdf#page=2",
+    },
     issue: "56",
     pages: "7-9",
     url: "https://doi.org/10.18910/86011",
@@ -4022,6 +4107,9 @@ export const additionalBibliography = [
     authors: ["高崎浩一朗"],
     year: "2001",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 30": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=32",
+    },
     issue: "37",
     pages: "29-30",
     url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=31",
@@ -4283,6 +4371,9 @@ export const additionalBibliography = [
     year: "2023",
     title: "A new species of Cinara (Hemiptera: Aphididae) from Japan, and concomitant specimen data publication",
     journal: "The Canadian Entomologist",
+    pageLinks: {
+      "p. 3": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/09BA0D5BDDEFF82B38F564CC8B6D402E/S0008347X23000160a.pdf/div-class-title-a-new-species-of-span-class-italic-cinara-span-hemiptera-aphididae-from-japan-and-concomitant-specimen-data-publication-div.pdf#page=3",
+    },
     volume: "155",
     pages: "e27",
     url: "https://doi.org/10.4039/tce.2023.16",
@@ -4295,6 +4386,14 @@ export const additionalBibliography = [
     year: "2017",
     title: "Revision of the genus Yamatocallis Matsumura in Japan (Hemiptera: Aphididae)",
     journal: "Insecta Matsumurana, New Series",
+    pageLinks: {
+      "p. 47": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=10",
+      "p. 57": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=20",
+      "p. 55": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=18",
+      "p. 54": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=17",
+      "p. 51": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=14",
+      "p. 60": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=23",
+    },
     volume: "73",
     pages: "39–63",
     url: "https://hdl.handle.net/2115/67682",
@@ -4310,6 +4409,9 @@ export const additionalBibliography = [
     pages: "66–75",
     url: "https://doi.org/10.20848/kontyu.26.2_66",
     doi: "10.20848/kontyu.26.2_66",
+    pageLinks: {
+      "p. 67": "https://www.jstage.jst.go.jp/article/kontyu/26/2/26_23-0006/_pdf#page=2",
+    },
     issue: "2",
   },
   {
@@ -4323,6 +4425,9 @@ export const additionalBibliography = [
     pages: "64–68",
     url: "https://doi.org/10.69343/jjsystent.31.1_64",
     doi: "10.69343/jjsystent.31.1_64",
+    pageLinks: {
+      "p. 65": "https://www.jstage.jst.go.jp/article/jjsystent/31/1/31_64/_pdf#page=2",
+    },
     issue: "1",
   },
   {
@@ -4448,6 +4553,9 @@ export const additionalBibliography = [
     pages: "29–33",
     url: "https://doi.org/10.20848/kontyu.24.2_29",
     doi: "10.20848/kontyu.24.2_29",
+    pageLinks: {
+      "p. 30": "https://www.jstage.jst.go.jp/article/kontyu/24/2/24_240208/_pdf/-char/en#page=2",
+    },
     issue: "2",
   },
   {

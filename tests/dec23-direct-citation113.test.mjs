@@ -1,3 +1,4 @@
+import {projectPages126Record} from './helpers/pages126-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -10,6 +11,7 @@ const {direct,rekeys}=JSON.parse(bytes);
 const read=p=>toObjects(parseCsv(fs.readFileSync(new URL(p,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
 const split=s=>String(s||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean);
 function checkDirect(d,row,link=getSourceLink){
+ row=projectPages126Record(row,link);
  assert.deepEqual(row,d.row,d.row.record_id);
  assert.ok(split(row.reference).includes(d.atom));
  assert.equal(link(d.atom),d.after,d.row.record_id);
