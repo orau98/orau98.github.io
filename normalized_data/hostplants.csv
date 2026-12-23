@@ -14514,7 +14514,7 @@ hostplant-913280,species-5397,イワシモツケ,バラ科,,,,ga-tsushin-118-p28
 hostplant-913281,species-3346,キョウチクトウ,キョウチクトウ科,,,,中村正直 (1982),キョウチクトウ（Nerium indicum、キョウチクトウ科）の花を食害する新害虫として記録
 hostplant-913282,species-5725,ハンノキ,カバノキ科,野外（国内）,葉,幼虫,富樫一次 (1983) 蛾類通信120:315-316,1981年9月にハンノキの葉を食べていた幼虫を採集 / 飼育すると蛹で越冬し、翌春に羽化した / 著者は初の食草記録と考えた
 hostplant-913284,species-6065,カシワ,ブナ科,,,,ga-tsushin-121-ogi-1983-jodia p. 331,カシワ（ブナ科）を食草として追加 / これまでにクヌギが知られていた
-hostplant-913285,species-5920,オトギリソウ,オトギリソウ科,,,,小木広行 (1983),オトギリソウ（オトギリソウ科）を食草として確認 / 推定されていたが実際の観察例は初めて
+hostplant-913285,species-5921,オトギリソウ,オトギリソウ科,文献,,幼虫,ga-tsushin-121-ogi-1983 p. 335; ga-tsushin-134-ogi-1986b p. 143,1982年9月5日、北海道苫小牧市明野でオトギリソウの根際から終齢幼虫5頭を採集し、1頭が10月10日に羽化（小木1983 p.335） / 小木1986 p.143にてコモクメヨトウと訂正 / 根際は幼虫の採集位置で、摂食部位の明記はない
 hostplant-913286,species-3296,アカソ,イラクサ科,,,幼虫,富樫一次 (1983) 蛾類通信121:332-334,石川県鶴来町でアカソを食草とした個体が1頭羽化した
 hostplant-913287,species-6002,ツゲ,ツゲ科,,,,"大和田守,山本光人 (1983)",ツゲ（Buxus microphylla var. japonica、ツゲ科）を食草として確認
 hostplant-913288,species-5769,イワシモツケ,バラ科,,,,"大和田守,山本光人 (1983)",イワシモツケ（Spiraea nipponica、バラ科）を食草として確認 / 堀江清史氏により長野県戸台で採集
@@ -14549,7 +14549,7 @@ hostplant-913317,species-20723,オドリコソウ,シソ科,,,,ga-tsushin-134-og
 hostplant-913318,species-20731,チシマアザミ,キク科,,,,ga-tsushin-134-ogi-1986a p. 142,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Trifolium repens（シロツメクサ、マメ科）、Oenothera biennis（アレチマツヨイグサ、アカバナ科）、Polygonum weyrichii（ウラジロタデ、タデ科）を記録
 hostplant-913319,species-20731,シロツメクサ,マメ科,,,,ga-tsushin-134-ogi-1986a p. 142,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Trifolium repens（シロツメクサ、マメ科）、Oenothera biennis（アレチマツヨイグサ、アカバナ科）、Polygonum weyrichii（ウラジロタデ、タデ科）を記録
 hostplant-913320,species-20731,アレチマツヨイグサ,アカバナ科,,,,ga-tsushin-134-ogi-1986a p. 142,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Trifolium repens（シロツメクサ、マメ科）、Oenothera biennis（アレチマツヨイグサ、アカバナ科）、Polygonum weyrichii（ウラジロタデ、タデ科）を記録
-hostplant-913321,species-5920,オトギリソウ,オトギリソウ科,,,,ga-tsushin-134-ogi-1986b p. 143,食草としてHypericum erectus（オトギリソウ、オトギリソウ科）を記録
+hostplant-913321,species-5920,オトギリソウ,オトギリソウ科,文献,,幼虫,ga-tsushin-134-ogi-1986b p. 143,1985年8月1日、北海道苫小牧市錦岡でオトギリソウにいた幼虫1頭を採集、8月24日雄1頭が羽化 / 前年8月13日にも同種幼虫を採集し蛹で越冬後、翌年5月21日に雄1頭羽化 / 旧報の別種誤同定を訂正した原報（小木1986 p.143）
 hostplant-913322,species-5591,シソ科,,,,,ga-tsushin-135-ogi-1986 pp. 145–146,
 hostplant-913323,species-5595,ホザキシモツケ,バラ科,,,,ga-tsushin-135-ogi-1986 p. 146,
 hostplant-913324,species-5595,ナガボノシロワレモコウ,バラ科,,,,ga-tsushin-135-ogi-1986 p. 146,
@@ -16377,378 +16377,378 @@ hostplant-PDFAUDIT-20260710-0278,species-4650,クリ,ブナ科,文献,,幼虫,�
 hostplant-PDFAUDIT-20260710-0279,species-4650,カエデ,ムクロジ科,文献,,幼虫,中村正直 (1958),
 hostplant-PDFAUDIT-20260710-0280,species-1510,イロハカエデ,ムクロジ科,野外（国内）,,幼虫,蛾類通信 66 (1971),
 hostplant-PDFAUDIT-20260710-0281,species-21759,スダジイ,ブナ科,文献,,幼虫,日本産タマムシ大図鑑,種本文の寄主欄 / 亜種区分前に記載
-hostplant-SC-N73-ARAT-01,species-SC208,アオガシ,クスノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ARAT-02,species-SC208,ウメ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ARAT-03,species-SC208,カラミザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ARAT-04,species-SC208,リンゴ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ARAT-05,species-SC208,ナナカマド,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-CLAV-01,species-SC211,アカシデ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-CLAV-02,species-SC211,クマシデ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-CLAV-03,species-SC211,サワシバ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-DAHU-01,species-SC212,シラカンバ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-DAHU-02,species-SC212,ダケカンバ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-DAHU-03,species-SC212,タブノキ,クスノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ELLI-01,species-SC213,クマシデ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ELLI-02,species-SC213,ウメ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ELLI-03,species-SC213,サクラ属,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-ELLI-04,species-SC213,ナナカマド,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-FRON-ZELK-01,species-SC215,ケヤキ,ニレ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-FRON-OTHER-01,species-SC215,ナラガシワ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-FRON-OTHER-02,species-SC215,オオヤマザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-01,species-SC217,ハルニレ,ニレ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-02,species-SC217,ケヤキ,ニレ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-03,species-SC217,スモモ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-04,species-SC217,ウメ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-05,species-SC217,モモ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-06,species-SC217,ヤマザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-07,species-SC217,サクラ属,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-08,species-SC217,リンゴ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N73-JAPO-09,species-SC217,ヤマナシ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI,
-hostplant-SC-N79-FULV-01,species-SC191,オオシラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-FULV-02,species-SC191,シラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-GRAC-TODO-01,species-SC192,トドマツ,マツ科,文献（国内・明記）,樹皮下,成虫,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-GRAC-OTHER-01,species-SC192,アカエゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-GRAC-OTHER-02,species-SC192,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-HORY-01,species-SC193,オオシラビソ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-HORY-02,species-SC193,カラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-HORY-03,species-SC193,ハイマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-HORY-04,species-SC193,ヒメコマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-JEZO-NATIVE-01,species-SC195,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-JEZO-NATIVE-02,species-SC195,ハリモミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-JEZO-NATIVE-03,species-SC195,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-JEZO-UNKNOWN-01,species-SC195,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-JEZO-UNKNOWN-02,species-SC195,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-KISO-01,species-SC197,トウヒ属,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-KISO-02,species-SC197,カラマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-KISO-03,species-SC197,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-KISO-04,species-SC197,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-MEAK-01,species-SC198,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-NIGR-01,species-SC199,ナナカマド,バラ科,文献（国内・明記）,樹皮下,成虫,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PARV-01,species-SC200,ケヤキ,ニレ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PARV-02,species-SC200,ソメイヨシノ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PARV-03,species-SC200,サクラ属,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-01,species-SC202,モミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-02,species-SC202,チョウセンモミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-03,species-SC202,ウラジロモミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-04,species-SC202,オオシラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-05,species-SC202,トドマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-06,species-SC202,シラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-07,species-SC202,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-08,species-SC202,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-09,species-SC202,ダフリアカラマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-10,species-SC202,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-11,species-SC202,チョウセンゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-PROX-12,species-SC202,ツガ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SHAR-01,species-SC203,ハンノキ属,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SHAR-02,species-SC203,シウリザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SHAR-03,species-SC203,ナナカマド,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SHAR-04,species-SC203,オガラバナ,ムクロジ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SHAR-05,species-SC203,カエデ属,ムクロジ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SQUA-01,species-SC204,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SSIO-01,species-SC205,ブナ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SSIO-02,species-SC205,ミズナラ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SSIO-03,species-SC205,マンサク,マンサク科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SSIO-04,species-SC205,シウリザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SSIO-05,species-SC205,ヤマザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SSIO-06,species-SC205,カラミザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SUBO-KOREA-01,species-SC206,エゾマツ,マツ科,文献（海外・明記）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-SUBO-KOREA-02,species-SC206,チョウセンゴヨウ,マツ科,文献（海外・明記）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,
-hostplant-SC-N79-JAPO-01,species-SC194,オオシラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII,原著名Polygraphus uchimappensisは2026年目録でP. japonicusの異名
-hostplant-SC-N74-BIST-01,species-SC172,キタゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-BIST-02,species-SC172,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-01,species-SC173,モミ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-02,species-SC173,トドマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-03,species-SC173,ベイマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-04,species-SC173,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-05,species-SC173,アカエゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-06,species-SC173,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-07,species-SC173,トウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-08,species-SC173,カラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-09,species-SC173,ダフリアカラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-10,species-SC173,バンクスマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-11,species-SC173,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-12,species-SC173,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-13,species-SC173,キタゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-14,species-SC173,ハイマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-15,species-SC173,ストローブマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-CHAL-16,species-SC173,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-FOVE-01,species-SC175,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-FOVE-02,species-SC175,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-JAPO-01,species-SC176,ハイマツ,マツ科,文献（国内・明記）,樹皮下,成虫,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SEIR-NATIVE-01,species-SC177,トドマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SEIR-NATIVE-02,species-SC177,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SEIR-NATIVE-03,species-SC177,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SEIR-UNKNOWN-01,species-SC177,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-01,species-SC163,ツガ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-02,species-SC163,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-03,species-SC163,リュウキュウマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-04,species-SC163,ヒメコマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-05,species-SC163,クロマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-06,species-SC163,スギ,ヒノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ANGU-07,species-SC163,ヒノキ,ヒノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-01,species-SC164,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-02,species-SC164,アカエゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-03,species-SC164,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-04,species-SC164,トウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-05,species-SC164,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-06,species-SC164,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-GOLO-07,species-SC164,クロマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-KUNI-01,species-SC165,リュウキュウマツ,マツ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-LARI-01,species-SC166,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-LARI-02,species-SC166,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-LARI-03,species-SC166,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-PROX-01,species-SC168,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-PROX-02,species-SC168,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-PROX-03,species-SC168,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-PROX-04,species-SC168,クロマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-PROX-05,species-SC168,キタゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SUTU-01,species-SC169,トウヒ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SUTU-02,species-SC169,カラマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SUTU-03,species-SC169,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SUTU-04,species-SC169,チョウセンゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SUTU-05,species-SC169,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-TOSA-01,species-SC170,アカマツ,マツ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-TOSA-02,species-SC170,クロマツ,マツ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ACUM-PINE-01,species-SC157,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ACUM-OTHER-01,species-SC157,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ACUM-OTHER-02,species-SC157,カラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ACUM-OTHER-03,species-SC157,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ACUM-OTHER-04,species-SC157,キタゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-ACUM-OTHER-05,species-SC157,ヒメコマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-DUPL-01,species-SC159,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-MULT-01,species-SC167,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips multidentatusは現行目録でOrthotomicus multidentatus
-hostplant-SC-N74-TYPO-NATIVE-01,species-SC162,トドマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips typographus japonicusは現行目録でI. typographusの異名
-hostplant-SC-N74-TYPO-NATIVE-02,species-SC162,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips typographus japonicusは現行目録でI. typographusの異名
-hostplant-SC-N74-TYPO-NATIVE-03,species-SC162,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips typographus japonicusは現行目録でI. typographusの異名
-hostplant-SC-N74-TYPO-NATIVE-04,species-SC162,トウヒ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips typographus japonicusは現行目録でI. typographusの異名
-hostplant-SC-N74-TYPO-NATIVE-05,species-SC162,チョウセンゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips typographus japonicusは現行目録でI. typographusの異名
-hostplant-SC-N74-TYPO-NATIVE-06,species-SC162,ヒメコマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,原著名Ips typographus japonicusは現行目録でI. typographusの異名
-hostplant-SC-N74-TYPO-UNKNOWN-01,species-SC162,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-TYPO-UNKNOWN-02,species-SC162,ポンデローサマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-TYPO-UNKNOWN-03,species-SC162,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SPIN-01,species-SC156,イチイガシ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SPIN-02,species-SC156,シラカシ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N74-SPIN-03,species-SC156,ウラジロガシ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII,
-hostplant-SC-N75-ELON-01,species-SC055,ミズキ,ミズキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Ericryphalus elongatus は2026年目録で本種の異名として明記
-hostplant-SC-N75-ELON-02,species-SC055,カエデ属,ムクロジ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Ericryphalus elongatus は2026年目録で本種の異名として明記
-hostplant-SC-N75-ELON-03,species-SC055,ブドウ類,ブドウ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,和文摘要（59頁）はブドウ、英文（42頁）はgrape-vineとあり、種は特定されていない
-hostplant-SC-N75-ATER-01,species-SC058,サワグルミ,クルミ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Ernoporicus ater は2026年目録で本種の異名として明記
-hostplant-SC-N75-ATER-02,species-SC058,ハリギリ,ウコギ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Ernoporicus ater は2026年目録で本種の異名として明記
-hostplant-SC-N75-ALNI-01,species-SC044,ヤマハンノキ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,和文摘要（59頁）の寄主名はヤマハンノキ
-hostplant-SC-N75-TAKA-01,species-SC060,ナナカマド,バラ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Ernoporicus takahashii は2026年目録で本種の異名として明記
-hostplant-SC-N75-BADI-01,species-SC045,フジ,マメ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Cryphalomorphus badius は2026年目録の異名欄を介して本種へ対応
-hostplant-SC-N75-CAME-01,species-SC047,ユキツバキ,ツバキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Cryphalomorphus camelliae は2026年目録の異名欄を介して本種へ対応
-hostplant-SC-N75-FUJI-01,species-SC051,サワグルミ,クルミ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Cryphalomorphus fujisanus は2026年目録の異名欄を介して本種へ対応
-hostplant-SC-N75-SCOL-01,species-SC049,テイカカズラ,キョウチクトウ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Cryphalomorphus scolytomimoides は2026年目録で本種の異名として明記
-hostplant-SC-N75-AQUI-01,species-SC006,サワシバ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Taenioglyptes aquilonius は現行組合せへ更新
-hostplant-SC-N75-PULC-01,species-SC037,トチノキ,ムクロジ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Taenioglyptes pulchellus は現行組合せへ更新
-hostplant-SC-N75-LONG-01,species-SC027,ウラジロモミ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Taenioglyptes longisetosus は現行組合せへ更新
-hostplant-SC-N75-LONG-02,species-SC027,コメツガ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Taenioglyptes longisetosus は現行組合せへ更新
-hostplant-SC-N75-LONG-03,species-SC027,シラビソ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Taenioglyptes longisetosus は現行組合せへ更新
-hostplant-SC-N75-DISS-01,species-SC014,ウラジロモミ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII,原著名 Taenioglyptes dissimilis は現行組合せへ更新
-hostplant-SC-N64-MONT-01,species-SC031,オオシラビソ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-MONT-02,species-SC031,シラビソ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-NIIS-01,species-SC155,ヒノキ,ヒノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-NIIS-02,species-SC155,クマシデ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-NIIS-03,species-SC155,シリブカガシ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-NIIS-04,species-SC155,アラカシ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-NIIS-05,species-SC155,エゴノキ,エゴノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-NIIS-06,species-SC155,ヤマザクラ,バラ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-NIIS-07,species-SC155,マテバシイ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
-hostplant-SC-N64-COMP-01,species-SC306,モリシマアカシア,マメ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著はAcacia mollisima Willd.と印刷 / YListのAcacia mollissima auct. non Willd.（モリシマアカシア）として正規化したが、原著の著者名表記とは不整合があるため原綴りを保存
-hostplant-SC-N64-COMP-02,species-SC306,ヌマミズキ,ヌマミズキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-ATER-01,species-SC238,クスノキ,クスノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Cnestus murayamaiは2026年目録でCnestus aterrimusの異名として明記
-hostplant-SC-N64-SPIN-01,species-SC190,エゾマツ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,原著名Phthorophloeus spinulosusは2026年目録に現行種の異名として明記
-hostplant-SC-N64-LONG-01,species-SC128,トウヒ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,"原著の印刷はHylurops longipilis Reitter, 1894 / 著者・原記載年と2026年目録の異名欄を照合し、現行名Hylurgops longipillusへ対応"
-hostplant-SC-N64-TRAN-01,species-SC131,トウヒ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-PALL-01,species-SC129,カラマツ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-PALL-02,species-SC129,トウヒ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-CARP-01,species-SC010,アカシデ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-SCOP-01,species-SC040,ブナ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N64-SCOP-02,species-SC040,イヌブナ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III,
-hostplant-SC-N81-BREV-01,species-SC305,サルトリイバラ,サルトリイバラ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-02,species-SC305,コナラ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-03,species-SC305,アラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-04,species-SC305,シラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-05,species-SC305,ウラジロガシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-06,species-SC305,コウゾ,クワ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-07,species-SC305,ヤブニッケイ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-08,species-SC305,タブノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-09,species-SC305,カナクギノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-10,species-SC305,クロモジ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-11,species-SC305,オオバクロモジ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-12,species-SC305,アブラチャン,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-13,species-SC305,マルバマンサク,マンサク科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-14,species-SC305,アワブキ,アワブキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-15,species-SC305,ヤブツバキ,ツバキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-16,species-SC305,シマイズセンリョウ,サクラソウ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-17,species-SC305,カキノキ,カキノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-BREV-18,species-SC305,タニウツギ,スイカズラ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
-hostplant-SC-N81-GERM-01,species-SC310,チャボガヤ,イチイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-02,species-SC310,ハイイヌガヤ,イチイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-03,species-SC310,モミ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-04,species-SC310,ツガ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-05,species-SC310,ドイツトウヒ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-06,species-SC310,カラマツ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-07,species-SC310,アカマツ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-08,species-SC310,キタゴヨウ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-09,species-SC310,スギ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-10,species-SC310,ヒノキ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-11,species-SC310,サワラ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-12,species-SC310,アスナロ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-13,species-SC310,ヤマモモ,ヤマモモ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-14,species-SC310,オニグルミ,クルミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-15,species-SC310,サワグルミ,クルミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-16,species-SC310,イヌシデ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-17,species-SC310,シラカンバ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-18,species-SC310,ミズメ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-19,species-SC310,ヤマハンノキ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-20,species-SC310,ハンノキ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-21,species-SC310,ブナ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-22,species-SC310,イヌブナ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-23,species-SC310,カシワ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-24,species-SC310,ミズナラ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-25,species-SC310,コナラ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-26,species-SC310,ツクバネガシ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-27,species-SC310,アカガシ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-28,species-SC310,シラカシ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-29,species-SC310,クリ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-30,species-SC310,ツブラジイ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-31,species-SC310,スダジイ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-32,species-SC310,ハルニレ,ニレ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-33,species-SC310,オヒョウ,ニレ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-34,species-SC310,ケヤキ,ニレ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-35,species-SC310,エノキ,アサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-36,species-SC310,ムクノキ,アサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-37,species-SC310,マグワ,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-38,species-SC310,ヤマグワ,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-39,species-SC310,コウゾ,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-40,species-SC310,イチジク,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-41,species-SC310,ヤマグルマ,ヤマグルマ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-42,species-SC310,カツラ,カツラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-43,species-SC310,ホオノキ,モクレン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-44,species-SC310,コブシ,モクレン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-45,species-SC310,シキミ,マツブサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-46,species-SC310,クスノキ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-47,species-SC310,ヤブニッケイ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-48,species-SC310,タブノキ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-49,species-SC310,アオガシ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-50,species-SC310,クロモジ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-51,species-SC310,オオバクロモジ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-52,species-SC310,アブラチャン,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-53,species-SC310,シロダモ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-54,species-SC310,バリバリノキ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-55,species-SC310,ハマビワ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-56,species-SC310,ツルアジサイ,アジサイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-57,species-SC310,ノリウツギ,アジサイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-58,species-SC310,ウツギ,アジサイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-59,species-SC310,マルバマンサク,マンサク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-60,species-SC310,イスノキ,マンサク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-61,species-SC310,クマイチゴ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-62,species-SC310,ナガバモミジイチゴ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,和文摘要（37頁）の寄主名はナガバモミジイチゴ
-hostplant-SC-N81-GERM-63,species-SC310,ウワミズザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-64,species-SC310,オクチョウジザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-65,species-SC310,オオヤマザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-66,species-SC310,ヤマザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-67,species-SC310,カスミザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-68,species-SC310,セイヨウリンゴ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-69,species-SC310,ナナカマド,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-70,species-SC310,アズキナシ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-71,species-SC310,ネムノキ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-72,species-SC310,サイカチ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-73,species-SC310,フジ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-74,species-SC310,モリシマアカシア,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-75,species-SC310,ハリエンジュ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-76,species-SC310,サンショウ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-77,species-SC310,イヌザンショウ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-78,species-SC310,カラスザンショウ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-79,species-SC310,ハマセンダン,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-80,species-SC310,キハダ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-81,species-SC310,ニガキ,ニガキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-82,species-SC310,センダン,センダン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-83,species-SC310,アカメガシワ,トウダイグサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-84,species-SC310,ツタウルシ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-85,species-SC310,ヌルデ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-86,species-SC310,ハゼノキ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-87,species-SC310,ヤマウルシ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-88,species-SC310,ウルシ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-89,species-SC310,ヤマハゼ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-90,species-SC310,アオハダ,モチノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-91,species-SC310,ソヨゴ,モチノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-92,species-SC310,カントウマユミ,ニシキギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-93,species-SC310,ウリハダカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-94,species-SC310,エゾイタヤ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-95,species-SC310,ハウチワカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-96,species-SC310,ヤマモミジ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-97,species-SC310,コミネカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-98,species-SC310,ミツデカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-99,species-SC310,トチノキ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-100,species-SC310,イソノキ,クロウメモドキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-101,species-SC310,ケンポナシ,クロウメモドキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-102,species-SC310,ヨーロッパブドウ,ブドウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-103,species-SC310,ヤマブドウ,ブドウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-104,species-SC310,ノブドウ,ブドウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-105,species-SC310,シナノキ,アオイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-106,species-SC310,アオギリ,アオイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-107,species-SC310,ムクゲ,アオイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-108,species-SC310,ヤブツバキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-109,species-SC310,ユキツバキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-110,species-SC310,チャノキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-111,species-SC310,ヒメシャラ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-112,species-SC310,サカキ,モッコク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-113,species-SC310,ハマヒサカキ,モッコク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-114,species-SC310,キブシ,キブシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-115,species-SC310,シマウリノキ,ミズキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-116,species-SC310,フカノキ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-117,species-SC310,ヤツデ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-118,species-SC310,コシアブラ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-119,species-SC310,タカノツメ（樹木）,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,同名のベンケイソウ科植物との混同を避けるため樹木と付記
-hostplant-SC-N81-GERM-120,species-SC310,ハリギリ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-121,species-SC310,アオキ,アオキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-122,species-SC310,ミズキ,ミズキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-123,species-SC310,ヤマボウシ,ミズキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-124,species-SC310,リョウブ,リョウブ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-125,species-SC310,ツクシシャクナゲ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-126,species-SC310,オオバツツジ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-127,species-SC310,モチツツジ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-128,species-SC310,ネジキ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-129,species-SC310,ナツハゼ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-130,species-SC310,シマイズセンリョウ,サクラソウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-131,species-SC310,モクタチバナ,サクラソウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-132,species-SC310,カキノキ,カキノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-133,species-SC310,エゴノキ,エゴノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-134,species-SC310,ハクウンボク,エゴノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-135,species-SC310,ヤチダモ,モクセイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-136,species-SC310,ヤマトアオダモ,モクセイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-137,species-SC310,アオダモ,モクセイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-138,species-SC310,ムラサキシキブ,シソ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-139,species-SC310,クサギ,シソ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-140,species-SC310,ハマクサギ,シソ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-141,species-SC310,キリ,キリ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-142,species-SC310,キササゲ,ノウゼンカズラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-143,species-SC310,ニワトコ,ガマズミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-144,species-SC310,ヤブデマリ,ガマズミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-145,species-SC310,ガマズミ,ガマズミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-GERM-146,species-SC310,タニウツギ,スイカズラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
-hostplant-SC-N81-COMP-01,species-SC306,アラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-02,species-SC306,シラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-03,species-SC306,ツブラジイ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-04,species-SC306,スダジイ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-05,species-SC306,ナンテン,メギ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-06,species-SC306,クスノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-07,species-SC306,ヤブニッケイ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-08,species-SC306,タブノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-09,species-SC306,ゲッケイジュ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-10,species-SC306,ギンゴウカン,マメ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-11,species-SC306,モリシマアカシア,マメ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-12,species-SC306,ネムノキ,マメ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-13,species-SC306,ヤマザクラ,バラ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-14,species-SC306,サンショウ,ミカン科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-15,species-SC306,ホルトノキ,ホルトノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-16,species-SC306,チャノキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-17,species-SC306,ヌマミズキ,ヌマミズキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-18,species-SC306,カキノキ,カキノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
-hostplant-SC-N81-COMP-19,species-SC306,オリーブ,モクセイ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N73-ARAT-01,species-SC208,アオガシ,クスノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 17,
+hostplant-SC-N73-ARAT-02,species-SC208,ウメ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 17,
+hostplant-SC-N73-ARAT-03,species-SC208,カラミザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 17,
+hostplant-SC-N73-ARAT-04,species-SC208,リンゴ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 17,
+hostplant-SC-N73-ARAT-05,species-SC208,ナナカマド,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 17,
+hostplant-SC-N73-CLAV-01,species-SC211,アカシデ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 19,
+hostplant-SC-N73-CLAV-02,species-SC211,クマシデ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 19,
+hostplant-SC-N73-CLAV-03,species-SC211,サワシバ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 19,
+hostplant-SC-N73-DAHU-01,species-SC212,シラカンバ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-DAHU-02,species-SC212,ダケカンバ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-DAHU-03,species-SC212,タブノキ,クスノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-ELLI-01,species-SC213,クマシデ,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-ELLI-02,species-SC213,ウメ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-ELLI-03,species-SC213,サクラ属,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-ELLI-04,species-SC213,ナナカマド,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 20,
+hostplant-SC-N73-FRON-ZELK-01,species-SC215,ケヤキ,ニレ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 22,
+hostplant-SC-N73-FRON-OTHER-01,species-SC215,ナラガシワ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 22,
+hostplant-SC-N73-FRON-OTHER-02,species-SC215,オオヤマザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 22,
+hostplant-SC-N73-JAPO-01,species-SC217,ハルニレ,ニレ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-02,species-SC217,ケヤキ,ニレ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-03,species-SC217,スモモ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-04,species-SC217,ウメ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-05,species-SC217,モモ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-06,species-SC217,ヤマザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-07,species-SC217,サクラ属,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-08,species-SC217,リンゴ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N73-JAPO-09,species-SC217,ヤマナシ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1973) Studies on Scolytidae XI p. 23,
+hostplant-SC-N79-FULV-01,species-SC191,オオシラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 4,
+hostplant-SC-N79-FULV-02,species-SC191,シラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 4,
+hostplant-SC-N79-GRAC-TODO-01,species-SC192,トドマツ,マツ科,文献（国内・明記）,樹皮下,成虫,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-GRAC-OTHER-01,species-SC192,アカエゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-GRAC-OTHER-02,species-SC192,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-HORY-01,species-SC193,オオシラビソ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-HORY-02,species-SC193,カラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-HORY-03,species-SC193,ハイマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-HORY-04,species-SC193,ヒメコマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 5,
+hostplant-SC-N79-JEZO-NATIVE-01,species-SC195,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-JEZO-NATIVE-02,species-SC195,ハリモミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-JEZO-NATIVE-03,species-SC195,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-JEZO-UNKNOWN-01,species-SC195,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-JEZO-UNKNOWN-02,species-SC195,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-KISO-01,species-SC197,トウヒ属,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-KISO-02,species-SC197,カラマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-KISO-03,species-SC197,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-KISO-04,species-SC197,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 6,
+hostplant-SC-N79-MEAK-01,species-SC198,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 7,
+hostplant-SC-N79-NIGR-01,species-SC199,ナナカマド,バラ科,文献（国内・明記）,樹皮下,成虫,Nobuchi (1979) Studies on Scolytidae XVIII p. 8,
+hostplant-SC-N79-PARV-01,species-SC200,ケヤキ,ニレ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 8,
+hostplant-SC-N79-PARV-02,species-SC200,ソメイヨシノ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 8,
+hostplant-SC-N79-PARV-03,species-SC200,サクラ属,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 8,
+hostplant-SC-N79-PROX-01,species-SC202,モミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-02,species-SC202,チョウセンモミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-03,species-SC202,ウラジロモミ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-04,species-SC202,オオシラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-05,species-SC202,トドマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-06,species-SC202,シラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-07,species-SC202,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-08,species-SC202,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-09,species-SC202,ダフリアカラマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-10,species-SC202,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-11,species-SC202,チョウセンゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-PROX-12,species-SC202,ツガ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-SHAR-01,species-SC203,ハンノキ属,カバノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-SHAR-02,species-SC203,シウリザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-SHAR-03,species-SC203,ナナカマド,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-SHAR-04,species-SC203,オガラバナ,ムクロジ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-SHAR-05,species-SC203,カエデ属,ムクロジ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 10,
+hostplant-SC-N79-SQUA-01,species-SC204,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SSIO-01,species-SC205,ブナ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SSIO-02,species-SC205,ミズナラ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SSIO-03,species-SC205,マンサク,マンサク科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SSIO-04,species-SC205,シウリザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SSIO-05,species-SC205,ヤマザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SSIO-06,species-SC205,カラミザクラ,バラ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 11,
+hostplant-SC-N79-SUBO-KOREA-01,species-SC206,エゾマツ,マツ科,文献（海外・明記）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 12,
+hostplant-SC-N79-SUBO-KOREA-02,species-SC206,チョウセンゴヨウ,マツ科,文献（海外・明記）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 12,
+hostplant-SC-N79-JAPO-01,species-SC194,オオシラビソ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1979) Studies on Scolytidae XVIII p. 13,原著名Polygraphus uchimappensisは2026年目録でP. japonicusの異名
+hostplant-SC-N74-BIST-01,species-SC172,キタゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 37,
+hostplant-SC-N74-BIST-02,species-SC172,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 37,
+hostplant-SC-N74-CHAL-01,species-SC173,モミ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-02,species-SC173,トドマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-03,species-SC173,ベイマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-04,species-SC173,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-05,species-SC173,アカエゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-06,species-SC173,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-07,species-SC173,トウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-08,species-SC173,カラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-09,species-SC173,ダフリアカラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-10,species-SC173,バンクスマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-11,species-SC173,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-12,species-SC173,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-13,species-SC173,キタゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-14,species-SC173,ハイマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-15,species-SC173,ストローブマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-CHAL-16,species-SC173,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 38,
+hostplant-SC-N74-FOVE-01,species-SC175,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 39,
+hostplant-SC-N74-FOVE-02,species-SC175,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 39,
+hostplant-SC-N74-JAPO-01,species-SC176,ハイマツ,マツ科,文献（国内・明記）,樹皮下,成虫,Nobuchi (1974) Studies on Scolytidae XII p. 40,
+hostplant-SC-N74-SEIR-NATIVE-01,species-SC177,トドマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 41,
+hostplant-SC-N74-SEIR-NATIVE-02,species-SC177,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 41,
+hostplant-SC-N74-SEIR-NATIVE-03,species-SC177,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 41,
+hostplant-SC-N74-SEIR-UNKNOWN-01,species-SC177,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 41,
+hostplant-SC-N74-ANGU-01,species-SC163,ツガ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-ANGU-02,species-SC163,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-ANGU-03,species-SC163,リュウキュウマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-ANGU-04,species-SC163,ヒメコマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-ANGU-05,species-SC163,クロマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-ANGU-06,species-SC163,スギ,ヒノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-ANGU-07,species-SC163,ヒノキ,ヒノキ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 44,
+hostplant-SC-N74-GOLO-01,species-SC164,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-GOLO-02,species-SC164,アカエゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-GOLO-03,species-SC164,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-GOLO-04,species-SC164,トウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-GOLO-05,species-SC164,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-GOLO-06,species-SC164,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-GOLO-07,species-SC164,クロマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-KUNI-01,species-SC165,リュウキュウマツ,マツ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 45,
+hostplant-SC-N74-LARI-01,species-SC166,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 46,
+hostplant-SC-N74-LARI-02,species-SC166,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 46,
+hostplant-SC-N74-LARI-03,species-SC166,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 46,
+hostplant-SC-N74-PROX-01,species-SC168,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-PROX-02,species-SC168,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-PROX-03,species-SC168,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-PROX-04,species-SC168,クロマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-PROX-05,species-SC168,キタゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-SUTU-01,species-SC169,トウヒ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-SUTU-02,species-SC169,カラマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-SUTU-03,species-SC169,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-SUTU-04,species-SC169,チョウセンゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-SUTU-05,species-SC169,ハイマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 47,
+hostplant-SC-N74-TOSA-01,species-SC170,アカマツ,マツ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 48,
+hostplant-SC-N74-TOSA-02,species-SC170,クロマツ,マツ科,文献（国内・明記）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 48,
+hostplant-SC-N74-ACUM-PINE-01,species-SC157,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 50,
+hostplant-SC-N74-ACUM-OTHER-01,species-SC157,エゾマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 50,
+hostplant-SC-N74-ACUM-OTHER-02,species-SC157,カラマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 50,
+hostplant-SC-N74-ACUM-OTHER-03,species-SC157,チョウセンゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 50,
+hostplant-SC-N74-ACUM-OTHER-04,species-SC157,キタゴヨウ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 50,
+hostplant-SC-N74-ACUM-OTHER-05,species-SC157,ヒメコマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 50,
+hostplant-SC-N74-DUPL-01,species-SC159,アカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 52,
+hostplant-SC-N74-MULT-01,species-SC167,アカマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 52,原著名Ips multidentatusは現行目録でOrthotomicus multidentatus
+hostplant-SC-N74-TYPO-NATIVE-01,species-SC162,トドマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,原著名Ips typographus japonicusは現行目録でI. typographusの異名
+hostplant-SC-N74-TYPO-NATIVE-02,species-SC162,アカエゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,原著名Ips typographus japonicusは現行目録でI. typographusの異名
+hostplant-SC-N74-TYPO-NATIVE-03,species-SC162,エゾマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,原著名Ips typographus japonicusは現行目録でI. typographusの異名
+hostplant-SC-N74-TYPO-NATIVE-04,species-SC162,トウヒ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,原著名Ips typographus japonicusは現行目録でI. typographusの異名
+hostplant-SC-N74-TYPO-NATIVE-05,species-SC162,チョウセンゴヨウ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,原著名Ips typographus japonicusは現行目録でI. typographusの異名
+hostplant-SC-N74-TYPO-NATIVE-06,species-SC162,ヒメコマツ,マツ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,原著名Ips typographus japonicusは現行目録でI. typographusの異名
+hostplant-SC-N74-TYPO-UNKNOWN-01,species-SC162,ドイツトウヒ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,
+hostplant-SC-N74-TYPO-UNKNOWN-02,species-SC162,ポンデローサマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,
+hostplant-SC-N74-TYPO-UNKNOWN-03,species-SC162,ヨーロッパアカマツ,マツ科,文献（地域不明）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 53,
+hostplant-SC-N74-SPIN-01,species-SC156,イチイガシ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 54,
+hostplant-SC-N74-SPIN-02,species-SC156,シラカシ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 54,
+hostplant-SC-N74-SPIN-03,species-SC156,ウラジロガシ,ブナ科,文献（国内・論文範囲）,樹皮下,記載なし,Nobuchi (1974) Studies on Scolytidae XII p. 54,
+hostplant-SC-N75-ELON-01,species-SC055,ミズキ,ミズキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 42,原著名 Ericryphalus elongatus は2026年目録で本種の異名として明記
+hostplant-SC-N75-ELON-02,species-SC055,カエデ属,ムクロジ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 42,原著名 Ericryphalus elongatus は2026年目録で本種の異名として明記
+hostplant-SC-N75-ELON-03,species-SC055,ブドウ類,ブドウ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 42,和文摘要（59頁）はブドウ、英文（42頁）はgrape-vineとあり、種は特定されていない
+hostplant-SC-N75-ATER-01,species-SC058,サワグルミ,クルミ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 42,原著名 Ernoporicus ater は2026年目録で本種の異名として明記
+hostplant-SC-N75-ATER-02,species-SC058,ハリギリ,ウコギ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 42,原著名 Ernoporicus ater は2026年目録で本種の異名として明記
+hostplant-SC-N75-ALNI-01,species-SC044,ヤマハンノキ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 59,和文摘要（59頁）の寄主名はヤマハンノキ
+hostplant-SC-N75-TAKA-01,species-SC060,ナナカマド,バラ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 44,原著名 Ernoporicus takahashii は2026年目録で本種の異名として明記
+hostplant-SC-N75-BADI-01,species-SC045,フジ,マメ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 45,原著名 Cryphalomorphus badius は2026年目録の異名欄を介して本種へ対応
+hostplant-SC-N75-CAME-01,species-SC047,ユキツバキ,ツバキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 46,原著名 Cryphalomorphus camelliae は2026年目録の異名欄を介して本種へ対応
+hostplant-SC-N75-FUJI-01,species-SC051,サワグルミ,クルミ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 46,原著名 Cryphalomorphus fujisanus は2026年目録の異名欄を介して本種へ対応
+hostplant-SC-N75-SCOL-01,species-SC049,テイカカズラ,キョウチクトウ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 51,原著名 Cryphalomorphus scolytomimoides は2026年目録で本種の異名として明記
+hostplant-SC-N75-AQUI-01,species-SC006,サワシバ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 52,原著名 Taenioglyptes aquilonius は現行組合せへ更新
+hostplant-SC-N75-PULC-01,species-SC037,トチノキ,ムクロジ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 55,原著名 Taenioglyptes pulchellus は現行組合せへ更新
+hostplant-SC-N75-LONG-01,species-SC027,ウラジロモミ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 57,原著名 Taenioglyptes longisetosus は現行組合せへ更新
+hostplant-SC-N75-LONG-02,species-SC027,コメツガ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 57,原著名 Taenioglyptes longisetosus は現行組合せへ更新
+hostplant-SC-N75-LONG-03,species-SC027,シラビソ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 57,原著名 Taenioglyptes longisetosus は現行組合せへ更新
+hostplant-SC-N75-DISS-01,species-SC014,ウラジロモミ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1975) Studies on Scolytidae XIII p. 58,原著名 Taenioglyptes dissimilis は現行組合せへ更新
+hostplant-SC-N64-MONT-01,species-SC031,オオシラビソ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 130,
+hostplant-SC-N64-MONT-02,species-SC031,シラビソ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 130,
+hostplant-SC-N64-NIIS-01,species-SC155,ヒノキ,ヒノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-NIIS-02,species-SC155,クマシデ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-NIIS-03,species-SC155,シリブカガシ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-NIIS-04,species-SC155,アラカシ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-NIIS-05,species-SC155,エゴノキ,エゴノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-NIIS-06,species-SC155,ヤマザクラ,バラ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-NIIS-07,species-SC155,マテバシイ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III pp. 130–131,原著名Neohyorrhynchus niisimaiはCognato et al. (2024) の分類学的再検討と2026年目録によりSueus niisimaiへ対応 / 原著の奈良県標本の日付1458はPDF画像でも確認できる印刷上の誤植で、地域判定には用いていない
+hostplant-SC-N64-COMP-01,species-SC306,モリシマアカシア,マメ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 131,原著はAcacia mollisima Willd.と印刷 / YListのAcacia mollissima auct. non Willd.（モリシマアカシア）として正規化したが、原著の著者名表記とは不整合があるため原綴りを保存
+hostplant-SC-N64-COMP-02,species-SC306,ヌマミズキ,ヌマミズキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 131,
+hostplant-SC-N64-ATER-01,species-SC238,クスノキ,クスノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 132,原著名Cnestus murayamaiは2026年目録でCnestus aterrimusの異名として明記
+hostplant-SC-N64-SPIN-01,species-SC190,エゾマツ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 132,原著名Phthorophloeus spinulosusは2026年目録に現行種の異名として明記
+hostplant-SC-N64-LONG-01,species-SC128,トウヒ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 132,"原著の印刷はHylurops longipilis Reitter, 1894 / 著者・原記載年と2026年目録の異名欄を照合し、現行名Hylurgops longipillusへ対応"
+hostplant-SC-N64-TRAN-01,species-SC131,トウヒ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 132,
+hostplant-SC-N64-PALL-01,species-SC129,カラマツ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 133,
+hostplant-SC-N64-PALL-02,species-SC129,トウヒ,マツ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 133,
+hostplant-SC-N64-CARP-01,species-SC010,アカシデ,カバノキ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 133,
+hostplant-SC-N64-SCOP-01,species-SC040,ブナ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 133,
+hostplant-SC-N64-SCOP-02,species-SC040,イヌブナ,ブナ科,文献（国内・明記）,材（詳細不明）,成虫,Nobuchi (1964) Studies on Scolytidae III p. 133,
+hostplant-SC-N81-BREV-01,species-SC305,サルトリイバラ,サルトリイバラ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-02,species-SC305,コナラ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-03,species-SC305,アラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-04,species-SC305,シラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-05,species-SC305,ウラジロガシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-06,species-SC305,コウゾ,クワ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-07,species-SC305,ヤブニッケイ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-08,species-SC305,タブノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-09,species-SC305,カナクギノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-10,species-SC305,クロモジ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-11,species-SC305,オオバクロモジ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-12,species-SC305,アブラチャン,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-13,species-SC305,マルバマンサク,マンサク科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-14,species-SC305,アワブキ,アワブキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-15,species-SC305,ヤブツバキ,ツバキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-16,species-SC305,シマイズセンリョウ,サクラソウ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-17,species-SC305,カキノキ,カキノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-BREV-18,species-SC305,タニウツギ,スイカズラ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 29,日本産Xylosandrusの再検討論文だが、植物ごとの産地は示されない
+hostplant-SC-N81-GERM-01,species-SC310,チャボガヤ,イチイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-02,species-SC310,ハイイヌガヤ,イチイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-03,species-SC310,モミ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-04,species-SC310,ツガ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-05,species-SC310,ドイツトウヒ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-06,species-SC310,カラマツ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-07,species-SC310,アカマツ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-08,species-SC310,キタゴヨウ,マツ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-09,species-SC310,スギ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-10,species-SC310,ヒノキ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-11,species-SC310,サワラ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-12,species-SC310,アスナロ,ヒノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-13,species-SC310,ヤマモモ,ヤマモモ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-14,species-SC310,オニグルミ,クルミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-15,species-SC310,サワグルミ,クルミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-16,species-SC310,イヌシデ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-17,species-SC310,シラカンバ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-18,species-SC310,ミズメ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-19,species-SC310,ヤマハンノキ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-20,species-SC310,ハンノキ,カバノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-21,species-SC310,ブナ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-22,species-SC310,イヌブナ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-23,species-SC310,カシワ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-24,species-SC310,ミズナラ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-25,species-SC310,コナラ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-26,species-SC310,ツクバネガシ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-27,species-SC310,アカガシ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-28,species-SC310,シラカシ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-29,species-SC310,クリ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-30,species-SC310,ツブラジイ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-31,species-SC310,スダジイ,ブナ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-32,species-SC310,ハルニレ,ニレ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-33,species-SC310,オヒョウ,ニレ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-34,species-SC310,ケヤキ,ニレ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-35,species-SC310,エノキ,アサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-36,species-SC310,ムクノキ,アサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-37,species-SC310,マグワ,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-38,species-SC310,ヤマグワ,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-39,species-SC310,コウゾ,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-40,species-SC310,イチジク,クワ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-41,species-SC310,ヤマグルマ,ヤマグルマ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-42,species-SC310,カツラ,カツラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-43,species-SC310,ホオノキ,モクレン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-44,species-SC310,コブシ,モクレン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-45,species-SC310,シキミ,マツブサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-46,species-SC310,クスノキ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-47,species-SC310,ヤブニッケイ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-48,species-SC310,タブノキ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-49,species-SC310,アオガシ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-50,species-SC310,クロモジ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-51,species-SC310,オオバクロモジ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-52,species-SC310,アブラチャン,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-53,species-SC310,シロダモ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-54,species-SC310,バリバリノキ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-55,species-SC310,ハマビワ,クスノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-56,species-SC310,ツルアジサイ,アジサイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-57,species-SC310,ノリウツギ,アジサイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-58,species-SC310,ウツギ,アジサイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-59,species-SC310,マルバマンサク,マンサク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-60,species-SC310,イスノキ,マンサク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-61,species-SC310,クマイチゴ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-62,species-SC310,ナガバモミジイチゴ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,和文摘要（37頁）の寄主名はナガバモミジイチゴ
+hostplant-SC-N81-GERM-63,species-SC310,ウワミズザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-64,species-SC310,オクチョウジザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-65,species-SC310,オオヤマザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-66,species-SC310,ヤマザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-67,species-SC310,カスミザクラ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-68,species-SC310,セイヨウリンゴ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-69,species-SC310,ナナカマド,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-70,species-SC310,アズキナシ,バラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-71,species-SC310,ネムノキ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-72,species-SC310,サイカチ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-73,species-SC310,フジ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-74,species-SC310,モリシマアカシア,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-75,species-SC310,ハリエンジュ,マメ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-76,species-SC310,サンショウ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-77,species-SC310,イヌザンショウ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-78,species-SC310,カラスザンショウ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-79,species-SC310,ハマセンダン,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-80,species-SC310,キハダ,ミカン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-81,species-SC310,ニガキ,ニガキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-82,species-SC310,センダン,センダン科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-83,species-SC310,アカメガシワ,トウダイグサ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-84,species-SC310,ツタウルシ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-85,species-SC310,ヌルデ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-86,species-SC310,ハゼノキ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-87,species-SC310,ヤマウルシ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-88,species-SC310,ウルシ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-89,species-SC310,ヤマハゼ,ウルシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-90,species-SC310,アオハダ,モチノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-91,species-SC310,ソヨゴ,モチノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-92,species-SC310,カントウマユミ,ニシキギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-93,species-SC310,ウリハダカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-94,species-SC310,エゾイタヤ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-95,species-SC310,ハウチワカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-96,species-SC310,ヤマモミジ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-97,species-SC310,コミネカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-98,species-SC310,ミツデカエデ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-99,species-SC310,トチノキ,ムクロジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-100,species-SC310,イソノキ,クロウメモドキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-101,species-SC310,ケンポナシ,クロウメモドキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-102,species-SC310,ヨーロッパブドウ,ブドウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-103,species-SC310,ヤマブドウ,ブドウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-104,species-SC310,ノブドウ,ブドウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-105,species-SC310,シナノキ,アオイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-106,species-SC310,アオギリ,アオイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-107,species-SC310,ムクゲ,アオイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-108,species-SC310,ヤブツバキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-109,species-SC310,ユキツバキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-110,species-SC310,チャノキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-111,species-SC310,ヒメシャラ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-112,species-SC310,サカキ,モッコク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-113,species-SC310,ハマヒサカキ,モッコク科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-114,species-SC310,キブシ,キブシ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-115,species-SC310,シマウリノキ,ミズキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-116,species-SC310,フカノキ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-117,species-SC310,ヤツデ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-118,species-SC310,コシアブラ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-119,species-SC310,タカノツメ（樹木）,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 31,同名のベンケイソウ科植物との混同を避けるため樹木と付記
+hostplant-SC-N81-GERM-120,species-SC310,ハリギリ,ウコギ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-121,species-SC310,アオキ,アオキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-122,species-SC310,ミズキ,ミズキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-123,species-SC310,ヤマボウシ,ミズキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-124,species-SC310,リョウブ,リョウブ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-125,species-SC310,ツクシシャクナゲ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-126,species-SC310,オオバツツジ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-127,species-SC310,モチツツジ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-128,species-SC310,ネジキ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-129,species-SC310,ナツハゼ,ツツジ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-130,species-SC310,シマイズセンリョウ,サクラソウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-131,species-SC310,モクタチバナ,サクラソウ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-132,species-SC310,カキノキ,カキノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-133,species-SC310,エゴノキ,エゴノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-134,species-SC310,ハクウンボク,エゴノキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-135,species-SC310,ヤチダモ,モクセイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-136,species-SC310,ヤマトアオダモ,モクセイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-137,species-SC310,アオダモ,モクセイ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-138,species-SC310,ムラサキシキブ,シソ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-139,species-SC310,クサギ,シソ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-140,species-SC310,ハマクサギ,シソ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-141,species-SC310,キリ,キリ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-142,species-SC310,キササゲ,ノウゼンカズラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-143,species-SC310,ニワトコ,ガマズミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-144,species-SC310,ヤブデマリ,ガマズミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-145,species-SC310,ガマズミ,ガマズミ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-GERM-146,species-SC310,タニウツギ,スイカズラ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32,本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用
+hostplant-SC-N81-COMP-01,species-SC306,アラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-02,species-SC306,シラカシ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-03,species-SC306,ツブラジイ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-04,species-SC306,スダジイ,ブナ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-05,species-SC306,ナンテン,メギ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-06,species-SC306,クスノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-07,species-SC306,ヤブニッケイ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-08,species-SC306,タブノキ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-09,species-SC306,ゲッケイジュ,クスノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-10,species-SC306,ギンゴウカン,マメ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-11,species-SC306,モリシマアカシア,マメ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-12,species-SC306,ネムノキ,マメ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-13,species-SC306,ヤマザクラ,バラ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-14,species-SC306,サンショウ,ミカン科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-15,species-SC306,ホルトノキ,ホルトノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-16,species-SC306,チャノキ,ツバキ科,文献（国内・明記）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-17,species-SC306,ヌマミズキ,ヌマミズキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-18,species-SC306,カキノキ,カキノキ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
+hostplant-SC-N81-COMP-19,species-SC306,オリーブ,モクセイ科,文献（地域不明）,材・枝,記載なし,Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 34,Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き
 hostplant-ZUKAN4-P086155-0001,species-0345,アカシデ,カバノキ科,文献,葉,幼虫,日本産蛾類標準図鑑4,
 hostplant-ZUKAN4-P086155-0002,species-0345,シナノキ属,アオイ科,野外（国外）,,幼虫,日本産蛾類標準図鑑4,
 hostplant-ZUKAN4-P086155-0003,species-0345,ブナ,ブナ科,文献,葉,幼虫,日本産蛾類標準図鑑4,

@@ -1706,7 +1706,8 @@ export const bibliography = [
     year: '1983',
     journal: '蛾類通信',
     issue: '121',
-    pages: '335'
+    pages: '335',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=7'
   },
   {
     key: 'ga-tsushin-122-ohwada-yamamoto-1983',
