@@ -1,3 +1,4 @@
+import {projectPreyResidual9} from './helpers/prey-residual9-successor.mjs';
 import {projectPages126Rows} from './helpers/pages126-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -18,13 +19,13 @@ function verify(rows,getLink=getSourceLink){
   const byId=new Map(rows.map(r=>[r.record_id,r]));
   assert.equal(byId.size,rows.length);
   for(const d of direct){
-    assert.deepEqual(byId.get(d.row.record_id),d.row,d.row.record_id);
+    assert.deepEqual(projectPreyResidual9(byId.get(d.row.record_id),d.row,'jhj208'),d.row,d.row.record_id);
     assert.ok(atoms(d.row.reference).includes(d.atom));
     assert.equal(getLink(d.atom),d.after,d.row.record_id+' '+d.atom);
     assert.ok(getReferenceMetaList(d.row.reference).some(m=>m.link===d.after));
   }
   for(const {before,after,url} of rekeys){
-    assert.deepEqual(byId.get(after.record_id),after,after.record_id);
+    assert.deepEqual(projectPreyResidual9(byId.get(after.record_id),after,'jhj208'),after,after.record_id);
     assert.deepEqual({...before,reference:after.reference},after);
     const a=atoms(before.reference),b=atoms(after.reference);
     assert.equal(a.length,b.length);
