@@ -1,3 +1,4 @@
+import { restoreFlowerCompletenessPreimage } from '../scripts/lib/flowerCompletenessSuccessor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -18,7 +19,7 @@ const counts = (rows) => {
 };
 test('later original-image successor has exact source rows and preserves other records', () => {
   assert.deepEqual(fs.readFileSync(PATH),fs.readFileSync(path.join(ROOT,'public/hostplants.csv')));
-  const rows=load(), old=restoreLaterFlowerImagePreimage(rows), ledger=readLaterFlowerImageSuccessor();
+  const rows=restoreFlowerCompletenessPreimage(load()), old=restoreLaterFlowerImagePreimage(rows), ledger=readLaterFlowerImageSuccessor();
   assert.deepEqual(laterFlowerImageSuccessorState(rows),{stage:'after',net:132});
   assert.deepEqual(laterFlowerImageSuccessorState(old),{stage:'before',net:0});
   assert.deepEqual(flowerImageSuccessorState(rows),{stage:'after',net:16});
