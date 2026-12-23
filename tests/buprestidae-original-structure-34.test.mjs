@@ -1,3 +1,4 @@
+import {projectOriginalAuthorSuccessor} from './helpers/original-author-successor.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -26,7 +27,7 @@ test('Buprestidae original classification 34 exact successor rows, 21 tribe-only
   assert.equal(c.after.family,'Buprestidae');
   assert.deepEqual(Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]),c.fields);
   assert.ok(c.fields.every(k=>['subfamily','subfamily_jp','tribe','tribe_jp'].includes(k)));
-  exact(byId.get(c.id),c.after);
+  exact(projectOriginalAuthorSuccessor(byId.get(c.id),c.after,'bup34'),c.after);
   assert.throws(()=>exact(c.before,c.after),{name:'AssertionError'});
   for(const [k,v] of Object.entries(c.after))assert.throws(()=>exact({...c.after,[k]:v+'__tampered__'},c.after),{name:'AssertionError'});
  }
