@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getReferenceMetaList} from '../src/utils/sourceLinks.js';
-const bytes=fs.readFileSync(new URL('../data/source_audits/dec23-biology-exact157-2026-12-23.json',import.meta.url));
+const bytes=fs.readFileSync(new URL('../data/source_audits/dec23-biology-exact156-2026-12-23.json',import.meta.url));
 const ledger=JSON.parse(bytes);
 const {entries,additions}=ledger;
 const read=p=>toObjects(parseCsv(fs.readFileSync(new URL(p,import.meta.url),'utf8'))).map(({__recordIndex,...row})=>row);
@@ -21,10 +21,10 @@ function check(map){
    assert.ok(getReferenceMetaList(row.reference).every(x=>x.link),row.record_id);
  }
 }
-test('138 exact original-source biological corrections and 19 original-source additions, sealed mirror and all columns',()=>{
- assert.equal(createHash('sha256').update(bytes).digest('hex'),'16c55b79ab268c8ef209bd8281a0334f70980b6ef1681ed8b5f945ab71a92d33');
- assert.equal(entries.length,138);assert.equal(additions.length,19);
- assert.equal(new Set([...entries.map(x=>x.after.record_id),...additions.map(x=>x.record_id)]).size,157);
+test('137 exact original-source biological corrections and 19 original-source additions, sealed mirror and all columns',()=>{
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),'4a161601c871d3f60ffe2b0d1053c450be5ffc7eaa97ba2409b239cf0aa31112');
+ assert.equal(entries.length,137);assert.equal(additions.length,19);
+ assert.equal(new Set([...entries.map(x=>x.after.record_id),...additions.map(x=>x.record_id)]).size,156);
  assert.deepEqual(rows,read('../public/hostplants.csv'));
  assert.equal(m.size,rows.length);
  check(m);

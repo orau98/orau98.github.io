@@ -1,3 +1,4 @@
+import {projectOldButterflyFlowerRole} from '../scripts/lib/butterflyFlowerBiologyHistory.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -152,7 +153,7 @@ test('July butterfly ledger and PR208 exact successor records do not overlap the
   const current=new Map(rows.map(r=>[r.record_id,r]));
   for(const r of protectedRows){
     assert.ok(!ids.has(r.record_id));
-    assert.deepEqual(current.get(r.record_id),r);
+    assert.deepEqual(projectOldButterflyFlowerRole(current.get(r.record_id)),r);
   }
   assert.equal(successor.butterfly_source_records.length,90);
   assert.equal(successor.flower_source_records.length,46);

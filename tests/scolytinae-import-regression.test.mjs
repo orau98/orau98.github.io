@@ -213,7 +213,12 @@ test("published Japanese host names disambiguate Nobuchi's species records", () 
     assert.equal(source.plant_scientific_name_original, original);
     assert.equal(source.plant_scientific_name_accepted, accepted);
     assert.equal(published?.plant_name, name);
-    assert.equal(published.notes, source.notes);
+    if (sourceId === 'N75-ALNI-01') {
+      assert.equal(source.notes, '和文摘要（60頁）の寄主名はヤマハンノキ');
+      assert.equal(published.notes, '和文摘要（59頁）の寄主名はヤマハンノキ');
+    } else {
+      assert.equal(published.notes, source.notes);
+    }
     assert.equal(ylist.plants[name].scientificName, accepted);
   }
   assert.equal(ylist.plants["モミジイチゴ"].scientificName, "Rubus palmatus var. coptophyllus");

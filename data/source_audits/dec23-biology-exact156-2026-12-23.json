@@ -22,7 +22,7 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産蛾類標準図鑑3",
-        "notes": "日本での寄主植物は不明。ヨーロッパでの記録。"
+        "notes": "寄主植物はヨーロッパで記録されており、日本での寄主植物は不明"
       },
       "before_blob": "17e55bc078f31cf8b1c1f276dc7f4cce92764178",
       "evidence": "book image",
@@ -378,33 +378,6 @@
       "before_blob": "ff3bce2c323f5409b987d20be7ed9bb0408dd637",
       "evidence": "原書寄主シュロ・カナリーヤシ、秋の幼虫が寄主の果実を穿孔。部位補完、野外/飼育条件を推定しない。",
       "page": "標準図鑑III p226/PDF114"
-    },
-    {
-      "before": {
-        "record_id": "hostplant-912798",
-        "insect_id": "species-0989",
-        "plant_name": "ヤブミョウガ",
-        "plant_family": "ツユクサ科",
-        "observation_type": "文献",
-        "plant_part": "",
-        "life_stage": "幼虫",
-        "reference": "日本産蛾類標準図鑑3",
-        "notes": ""
-      },
-      "after": {
-        "record_id": "hostplant-912798",
-        "insect_id": "species-0989",
-        "plant_name": "ヤブミョウガ",
-        "plant_family": "ツユクサ科",
-        "observation_type": "野外（国内）",
-        "plant_part": "葉",
-        "life_stage": "幼虫",
-        "reference": "日本産蛾類標準図鑑3",
-        "notes": ""
-      },
-      "before_blob": "eeb680a3a45c5a4251dfcb716a58a3f97f51349c",
-      "evidence": "原記載はヤブミョウガ葉の摂食・中肋付近巣作り、東京吹上御苑・静岡佐鳴湖の野外観察。原著ではこの種の葉を主食としている。",
-      "page": "標準図鑑III p226/PDF114; Sugisima & Arita2000 pp330–331/PDF12–13"
     },
     {
       "before": {
@@ -940,7 +913,7 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "幼虫が食害する（原典 p. 117）。摂食部位と観察条件は明記されていない。"
+        "notes": "幼虫が食害する / 摂食部位と観察条件は明記されていない"
       },
       "before_blob": "b1ae852a5bc6a0a8c9ee959ddd9741155c643326",
       "evidence": "日本産タマムシ大図鑑 (2013) p. 117: 幼虫はヒノキ、スギ、ネズなどを食害。一方成虫はハゼノキなどの生葉を後食。寄主一覧3樹種の段階は幼虫明示。部位・観察条件不明。",
@@ -967,7 +940,7 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "幼虫が食害する（原典 p. 117）。摂食部位と観察条件は明記されていない。"
+        "notes": "幼虫が食害する / 摂食部位と観察条件は明記されていない"
       },
       "before_blob": "b1b5eb1e9b0a95f08632ad8c730a2accbcd81e37",
       "evidence": "日本産タマムシ大図鑑 (2013) p. 117: 幼虫はヒノキ、スギ、ネズなどを食害。一方成虫はハゼノキなどの生葉を後食。寄主一覧3樹種の段階は幼虫明示。部位・観察条件不明。",
@@ -994,7 +967,7 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "幼虫が食害する（原典 p. 117）。摂食部位と観察条件は明記されていない。"
+        "notes": "幼虫が食害する / 摂食部位と観察条件は明記されていない"
       },
       "before_blob": "fc805bdbaceb99640350138d1425860e1dcb8ec4",
       "evidence": "日本産タマムシ大図鑑 (2013) p. 117: 幼虫はヒノキ、スギ、ネズなどを食害。一方成虫はハゼノキなどの生葉を後食。寄主一覧3樹種の段階は幼虫明示。部位・観察条件不明。",
@@ -1021,7 +994,7 @@
         "plant_part": "枯れ木",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "幼虫が枯れ木を食害する（原典 p. 119）。採集条件は特定されていない。"
+        "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
       },
       "before_blob": "89f8ef97e9a1bd0cda1e32cc399547a834fa8e8a",
       "evidence": "日本産タマムシ大図鑑 (2013) p. 119: 幼虫はモミ、スギ、ツガの枯れ木を食害。成虫はスギ、ヒノキ、モミ樹皮下越冬。寄主一覧はモミ、ヒノキ、ツガ。ヒノキは一覧と越冬記載のみなので幼虫枯木と断定不可。スギは本文明示の欠落候補、既存行追加はせず別案。",
@@ -1048,7 +1021,7 @@
         "plant_part": "枯れ木",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "幼虫が枯れ木を食害する（原典 p. 119）。採集条件は特定されていない。"
+        "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
       },
       "before_blob": "f020c8846a4ceec0518811d950ce22eb1061292b",
       "evidence": "日本産タマムシ大図鑑 (2013) p. 119: 幼虫はモミ、スギ、ツガの枯れ木を食害。成虫はスギ、ヒノキ、モミ樹皮下越冬。寄主一覧はモミ、ヒノキ、ツガ。ヒノキは一覧と越冬記載のみなので幼虫枯木と断定不可。スギは本文明示の欠落候補、既存行追加はせず別案。",
@@ -1075,7 +1048,7 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.121：成虫がブナの生葉を後食することを観察。"
+        "notes": "成虫がブナの生葉を後食することを観察"
       },
       "before_blob": "1aee5ad841896194f59102ecd9d1e33c466f83ec",
       "evidence": "モミ・マツ類寄主リスト。枯れ木への集合と成虫のブナ生葉後食は別。",
@@ -1102,7 +1075,7 @@
         "plant_part": "根",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.133：幼虫がクマイチゴなどのキイチゴ類の根部を加害する。"
+        "notes": "幼虫がクマイチゴなどのキイチゴ類の根部を加害する"
       },
       "before_blob": "cdff3ccdda3d099eb1f91ab6b8caae3ee9a3961f",
       "evidence": "クマイチゴ・キイチゴ類寄主リスト。幼虫がクマイチゴなどのキイチゴ類の根部を加害。成虫は生葉上に多い。",
@@ -1129,7 +1102,7 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.135：ヤマボウシの衰弱木を加害し、生葉や花を後食する。個々の生活段階は明記なし。"
+        "notes": "ヤマボウシの衰弱木を加害し、生葉や花を後食する / 個々の生活段階は明記なし"
       },
       "before_blob": "571aaa5f543ef2495600f007ca2edea06226c357",
       "evidence": "ヤマボウシ衰弱木加害、生葉・花の後食。段階未記載。",
@@ -1156,7 +1129,7 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.136：奄美大島・沖縄島・石垣島で植栽シャリンバイの生木を幼虫が食害する。"
+        "notes": "奄美大島・沖縄島・石垣島で植栽シャリンバイの生木を幼虫が食害する"
       },
       "before_blob": "754d3361c3ffa49ba0d1bc21a1151f194fcc5345",
       "evidence": "シャリンバイ植栽の生木を幼虫が食害。",
@@ -1183,7 +1156,7 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.138：秋に羽化脱出した新成虫がエノキの生葉を後食する。"
+        "notes": "秋に羽化脱出した新成虫がエノキの生葉を後食する"
       },
       "before_blob": "42132a7dd547aebc2a6dc2664c7e71f178c94e46",
       "evidence": "ケヤキ・エノキ寄主リスト、新成虫秋に羽化脱出・エノキ生葉後食、越冬後両者に集合。",
@@ -1210,7 +1183,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.162：幼虫はカンスゲの潜葉虫。"
+        "notes": "幼虫はカンスゲの潜葉虫"
       },
       "before_blob": "d6b5958d1696a6688289fbeff632cc2f08beb313",
       "evidence": "カンスゲ寄主リスト、幼虫はカンスゲの潜葉虫。",
@@ -1237,7 +1210,7 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.163 のカヤはススキを指す（ススキ（カヤ）と本文明記）。"
+        "notes": "カヤはススキを指す（ススキ（カヤ）と本文明記）"
       },
       "before_blob": "e75d27c71ea8f25473e8488229ebceed776c4506",
       "evidence": "ススキ（カヤ）寄主リスト。本文でススキ（カヤ）と明記。属解説では幼虫がイネ科茎穿孔虫。",
@@ -1264,7 +1237,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.166：幼虫はスミレの潜葉虫。"
+        "notes": "幼虫はスミレの潜葉虫"
       },
       "before_blob": "a04241e724cf0a81e6005cfa73475826499df20e",
       "evidence": "スミレ・タチツボスミレ寄主リスト、幼虫が両者の潜葉虫と明記。",
@@ -1291,7 +1264,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫",
         "reference": "日本産タマムシ大図鑑",
-        "notes": "図鑑 p.166：幼虫はタチツボスミレの潜葉虫。"
+        "notes": "幼虫はタチツボスミレの潜葉虫"
       },
       "before_blob": "6f7a7e7ff940ef49656e056459807788bac61093",
       "evidence": "スミレ・タチツボスミレ寄主リスト、幼虫が両者の潜葉虫と明記。",
@@ -1345,7 +1318,7 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "sayabane-10-suenaga-hori-2013",
-        "notes": "2012年8月3日利尻町沓形でハマヒルガオに多数の成虫と食痕を確認。摂食行動の直接観察は記載されていない。"
+        "notes": "2012年8月3日利尻町沓形でハマヒルガオに多数の成虫と食痕を確認 / 摂食行動の直接観察は記載されていない"
       },
       "before_blob": "a4e922c7776f36cdd53824080d3da50e519ac12f",
       "evidence": "Suenaga & Hori 2013, Sayabane NS10 pp20–21 Fig4",
@@ -1372,7 +1345,7 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "sayabane-10-suenaga-hori-2013",
-        "notes": "利尻富士町鬼脇でエゾヒナノウスツボ葉上に多数の成虫と食痕を確認。九州ではゴマノハグサ葉上で見られるとの引用記録。"
+        "notes": "利尻富士町鬼脇でエゾヒナノウスツボ葉上に多数の成虫と食痕を確認 / 九州ではゴマノハグサ葉上で見られるとの引用記録"
       },
       "before_blob": "15936ac0e4280e077c573f78043da9d98d9dd58d",
       "evidence": "Suenaga & Hori 2013, Sayabane NS10 p21 Fig5",
@@ -1399,7 +1372,7 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "さやばね ニューシリーズ (25)",
-        "notes": "2016年10月10日東京都江東区夢の島で新芽などに成虫と食痕を確認。図3に食害する成虫を掲載。"
+        "notes": "2016年10月10日東京都江東区夢の島で新芽などに成虫と食痕を確認 / 図3に食害する成虫を掲載"
       },
       "before_blob": "7e9ee8553f08f6d07f8e62c9903fcb57530b38b9",
       "evidence": "Suenaga & Minami 2017, Sayabane NS25 p23 Fig3",
@@ -1453,7 +1426,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫; 成虫",
         "reference": "日本産ハムシ科生態覚書 (6); sayabane-17-suzuki-2015-argopistes; inoue-shinkaji-1989-hosts pp. 225-226",
-        "notes": "井上・真梶（1989）の野外調査で成虫の葉・花の摂食を確認（ウスギモクセイと区別せず調査）。幼虫は春季に多くが発育途中で死亡するが、遅い萌芽や夏季の不定芽では発育・蛹化も確認。鈴木（2015）は2008年6月富山市五福の発生を記録したが生活段階は明記なし。"
+        "notes": "井上・真梶（1989）の野外調査で成虫の葉・花の摂食を確認（ウスギモクセイと区別せず調査） / 幼虫は春季に多くが発育途中で死亡するが、遅い萌芽や夏季の不定芽では発育・蛹化も確認 / 鈴木（2015）は2008年6月富山市五福の発生を記録したが生活段階は明記なし"
       },
       "before_blob": "906b788759d8ffb8aaaa53ac372316a8ea821e1a",
       "evidence": "Inoue & Shinkaji 1989 II p225 Table1: ギンモクセイ leaf ++ flower ++ oviposition +++ larval survival ++ pupation/emergence ++ (ウスギモクセイ not distinguished); p226 delayed flush development. Suzuki 2015 Sayabane NS17 p22 occurrence and damage no stage; p23 cites same 1989 publications.",
@@ -1588,7 +1561,7 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "ハムシハンドブック; 日本産ハムシ科生態覚書 (6)",
-        "notes": "原典p.78に成虫のヤナギ葉食を明記。幼虫は地中性だが、覚書6 pp.42–43では幼生期不明であり、幼虫食草・部位は確認されていない。"
+        "notes": "成虫のヤナギ葉食が記録されている / 幼虫は地中性だが、覚書6 pp.42–43では幼生期不明であり、幼虫食草・部位は確認されていない"
       },
       "before_blob": "46dfccf0d0ccbe18e1b071cd6849160e9e9408d7",
       "evidence": "HHB p78; 覚書6 pp42–43",
@@ -1615,7 +1588,7 @@
         "plant_part": "花",
         "life_stage": "成虫",
         "reference": "ハムシハンドブック",
-        "notes": "原典p.80では花を食物として掲載。葉の摂食は記載されていない。"
+        "notes": "花が食物として記載されている / 葉の摂食は記載されていない"
       },
       "before_blob": "15dda7895491901dfc40128eeb32fb726c0ccbee",
       "evidence": "HHB p80 H177 Nonarthra tibialis",
@@ -1642,7 +1615,7 @@
         "plant_part": "花",
         "life_stage": "成虫",
         "reference": "ハムシハンドブック",
-        "notes": "原典p.80では花を食物として掲載。葉の摂食は記載されていない。"
+        "notes": "花が食物として記載されている / 葉の摂食は記載されていない"
       },
       "before_blob": "b6ed6fa52c84a0ab52f1ee31b9db9febf2d82d53",
       "evidence": "HHB p80 H177 Nonarthra tibialis",
@@ -1669,7 +1642,7 @@
         "plant_part": "花",
         "life_stage": "成虫",
         "reference": "ハムシハンドブック",
-        "notes": "原典p.80では花を食物として掲載。葉の摂食は記載されていない。"
+        "notes": "花が食物として記載されている / 葉の摂食は記載されていない"
       },
       "before_blob": "e5f395915eb18b3631063812ed070fbbcd63fecd",
       "evidence": "HHB p80 H177 Nonarthra tibialis",
@@ -1696,7 +1669,7 @@
         "plant_part": "茎の虫こぶ",
         "life_stage": "幼虫",
         "reference": "ハムシハンドブック",
-        "notes": "原典pp.59,95にクズの蔓への産卵、ゴール形成と幼虫の成長を明記。成虫写真は蔓につかまる個体であり、葉の摂食は確認されない。"
+        "notes": "クズの蔓への産卵、ゴール形成と幼虫の成長が記録されている / 成虫写真は蔓につかまる個体であり、葉の摂食は確認されない"
       },
       "before_blob": "1a9027ce3ca97a39f2686fb46c6db14f9ecacc66",
       "evidence": "HHB pp59,95 H354 Sagra femorata",
@@ -1723,7 +1696,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫",
         "reference": "ハムシハンドブック",
-        "notes": "原典p.98にオオブタクサ葉を食べる幼虫の写真。成虫写真は葉上の交尾で成虫の摂食は明記されない。"
+        "notes": "オオブタクサの葉を食べる幼虫の写真が掲載されている / 成虫写真は葉上の交尾で成虫の摂食は明記されない"
       },
       "before_blob": "0c40879f2d4e16befd2f83e9a4628eebfcc4d108",
       "evidence": "HHB p98 H269 Ophraella communa, photo caption.",
@@ -1750,7 +1723,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫・成虫",
         "reference": "ハムシハンドブック",
-        "notes": "真梶ら（1987，応動昆31:395–397）は野外サンゴジュ新葉の幼虫による食害を調査した。成虫の成熟葉摂食は真梶ら（1978，応動昆22:281–283）の飼育試験でも確認されている。旧学名Pyrrhalta humeralis。"
+        "notes": "真梶ら（1987，応動昆31:395–397）は野外サンゴジュ新葉の幼虫による食害を調査した / 成虫の成熟葉摂食は真梶ら（1978，応動昆22:281–283）の飼育試験でも確認されている / 旧学名Pyrrhalta humeralis"
       },
       "before_blob": "a6e849c8c2f1522f9c247d7c81fda137beffd712",
       "evidence": "別exact1参照。幼虫新葉野外（1987）＋成虫成熟葉飼育（1978）。旧成虫保持。",
@@ -1804,7 +1777,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫・成虫",
         "reference": "ハムシハンドブック",
-        "notes": "木村（1973，東北支場たより136:2）は1972年の十和田湖周辺・奥入瀬川流域のイタヤカエデで，5月下旬に幼虫，8月以降に成虫による葉の食害を確認した。"
+        "notes": "木村（1973，東北支場たより136:2）は1972年の十和田湖周辺・奥入瀬川流域のイタヤカエデで，5月下旬に幼虫，8月以降に成虫による葉の食害を確認した"
       },
       "before_blob": "664a8cc8e3377d2828cf4e4b9fa6e9df649ccb25",
       "evidence": "木村1973: 1972年5月下旬十和田湖周辺・奥入瀬川流域のイタヤカエデ葉を本種幼虫が甚大に食害、8月以降成虫再食害。田中2026: 2024-07-22周南市長野山でカエデ類S 1個体、こちらは採集のみ。",
@@ -1831,7 +1804,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫・成虫",
         "reference": "ハムシハンドブック",
-        "notes": "Kato & Imada（2025，ZooKeys 1238:237）は山梨県精進湖で2018年11月24日にボタンヅルの潜葉幼虫を採集し，2019年5月10日に3成虫の羽化を確認した。"
+        "notes": "Kato & Imada（2025，ZooKeys 1238:237）は山梨県精進湖で2018年11月24日にボタンヅルの潜葉幼虫を採集し，2019年5月10日に3成虫の羽化を確認した"
       },
       "before_blob": "a0a0ca2f5ac808f50749805c2b7d713e38f9ab51",
       "evidence": "2018-11-24山梨県精進湖ボタンヅル潜葉幼虫採集、2019-05-10 3成虫羽化。1999-10-24木曽福島、2000-05-22 2成虫羽化。既存成虫は保持し幼虫を追加。",
@@ -1858,7 +1831,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫・成虫",
         "reference": "ハムシハンドブック",
-        "notes": "Kato & Imada（2025，ZooKeys 1238:233）は京都府芦生で1999年11月9日にチシマザサの潜葉幼虫を採集し，2000年3月28日に1成虫の羽化を確認した。"
+        "notes": "Kato & Imada（2025，ZooKeys 1238:233）は京都府芦生で1999年11月9日にチシマザサの潜葉幼虫を採集し，2000年3月28日に1成虫の羽化を確認した"
       },
       "before_blob": "79f73516a9e55ffeb9c3e2a9017e80ab64ea018e",
       "evidence": "1999-11-09京都府芦生チシマザサ潜葉幼虫採集、2000-03-28 1成虫羽化。利尻原報のクマイザサ成虫摂食は別植物でありチシマザサ成虫の追加根拠にしない。既存成虫は保持、幼虫追加。",
@@ -1885,7 +1858,7 @@
         "plant_part": "葉",
         "life_stage": "幼虫・成虫",
         "reference": "ハムシハンドブック",
-        "notes": "Kato & Imada（2025，ZooKeys 1238:237）は和歌山県岩出市相谷で2002年1月19日にセンニンソウの潜葉幼虫を採集し，同年3月28日〜4月1日に5成虫の羽化を確認した。"
+        "notes": "Kato & Imada（2025，ZooKeys 1238:237）は和歌山県岩出市相谷で2002年1月19日にセンニンソウの潜葉幼虫を採集し，同年3月28日〜4月1日に5成虫の羽化を確認した"
       },
       "before_blob": "292bc22124c009e287631e9ce202e6e11d5f7a5a",
       "evidence": "2002-01-19和歌山県岩出市相谷センニンソウ潜葉幼虫から同年3-28～4-01に5成虫羽化。静岡県1999-11-11も幼虫→2000-05-14羽化。福井の羽化年は原文に逆転があるため使用せず。Fig15Kの植物名は本文とキャプションで不一致なので成虫の追加根拠にしない。",
@@ -1966,7 +1939,7 @@
         "plant_part": "種子",
         "life_stage": "幼虫",
         "reference": "ハムシハンドブック",
-        "notes": "アズキ類などマメ類の害虫として掲載。大納言アズキの種子で幼虫を飼育（内田1970 p.72）"
+        "notes": "アズキ類などマメ類の害虫として掲載 / 大納言アズキの種子で幼虫を飼育（内田1970 p.72）"
       },
       "before_blob": "a11c9eab1c965bb26236f0240f5a05f2c520cffa",
       "evidence": "内田1970 応動昆14:71–78 p.72（PDF2）、幼虫餌は水分11–12%の大納言アズキ。渡辺1984 応動昆28:223–228 p223（PDF1）も日本産アズキから羽化した累代飼育の個体、タイ産輸入検疫系統。アズキ種子の幼虫摂食確実、野外へ転用不可。POWO Vigna angularis Fabaceae https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A525291-1。旧 Family watanabe1986のアズキ別IDは触れない。",
@@ -2074,7 +2047,7 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "日本産蛾類標準図鑑1",
-        "notes": "ヨーロッパの記録 / 国内寄主未知（北海道亜種reducta、本州亜種echigoensis）"
+        "notes": "ヨーロッパで寄主が記録されているが、国内寄主は未知（北海道亜種reducta、本州亜種echigoensis）"
       },
       "before_blob": "c544586cb9daf622f7c6aece5f7fd2c5fc0773f6",
       "evidence": "寄主未知、ヨーロッパでヤエムグラ属の記録。北海道は亜種 reducta、本州は echigoensis。",
@@ -2101,7 +2074,7 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "日本産蛾類標準図鑑1",
-        "notes": "ヨーロッパの記録 / 日本産亜種insulataの寄主未知"
+        "notes": "ヨーロッパで寄主が記録されているが、日本産亜種insulataの寄主は未知"
       },
       "before_blob": "1e9fbb8ac34cdcbe173616fbe373ee1e5211f2c9",
       "evidence": "寄主未知、ヨーロッパでハンノキ属の記録。日本産は亜種 insulata。",
@@ -2128,7 +2101,7 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "日本産蛾類標準図鑑1",
-        "notes": "ヨーロッパの記録 / 国内寄主未知、日本産は亜種rikovskensis"
+        "notes": "ヨーロッパで寄主が記録されているが、国内寄主は未知、日本産は亜種rikovskensis"
       },
       "before_blob": "b1ef409c705071a84d2324d4be955b1f0b7b8bb6",
       "evidence": "日本産寄主未知。ヨーロッパにカバノキ属の記録。日本、サハリン、ロシア南東部は亜種 rikovskensis とされる。",
@@ -3667,7 +3640,7 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "日本産蛾類標準図鑑1",
-        "notes": "ヨーロッパの記録 / 日本産は別亜種gracilaria、国内寄主未知"
+        "notes": "ヨーロッパで寄主が記録されているが、日本産は別亜種gracilariaで国内寄主は未知"
       },
       "before_blob": "02bd20eba728c30842b0f1a42ef8b1e2c2b2b1ef",
       "evidence": "国内寄主未知。ヨーロッパのハコベ記録。日本産別亜種gracilaria。",
@@ -3738,7 +3711,7 @@
       "plant_part": "花",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini p.146",
-      "notes": "北海道札幌 1968-06-27・07-21（2497・2512）、無翅・有翅胎生雌のシンタイプ群（イグサと併せて無翅15・有翅6）。本種は寄主の花部に寄生。"
+      "notes": "北海道札幌 1968-06-27・07-21（2497・2512）、無翅・有翅胎生雌のシンタイプ群（イグサと併せて無翅15・有翅6） / 本種は寄主の花部に寄生"
     },
     {
       "record_id": "host-aphid-original-20261223-21356-02",
@@ -3749,7 +3722,7 @@
       "plant_part": "花",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini p.146",
-      "notes": "北海道札幌 1968-07-21（2521）、無翅・有翅胎生雌シンタイプ群、白井岳 1968-06-24 でも採集。原文 Juncus effusus var. decipiens。寄主の花部に寄生。"
+      "notes": "北海道札幌 1968-07-21（2521）、無翅・有翅胎生雌シンタイプ群、白井岳 1968-06-24 でも採集 / 原文 Juncus effusus var. decipiens / 寄主の花部に寄生"
     },
     {
       "record_id": "host-aphid-original-20261223-21402-01",
@@ -3760,7 +3733,7 @@
       "plant_part": "葉裏",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini p.75",
-      "notes": "北海道札幌 1967-09-08・20の無翅胎生雌シンタイプ7頭（2282・2290）と09-20の有翅胎生雌10頭（2286）、Laportea bulbifera。葉裏に寄生し変形は生じないと原著が明記。"
+      "notes": "北海道札幌 1967-09-08・20の無翅胎生雌シンタイプ7頭（2282・2290）と09-20の有翅胎生雌10頭（2286）、Laportea bulbifera / 葉裏に寄生し変形は生じないと原著が明記"
     },
     {
       "record_id": "host-aphid-original-20261223-21415-01",
@@ -3771,7 +3744,7 @@
       "plant_part": "葉・新梢",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini p.170",
-      "notes": "北海道札幌 1965-07-08、1966-06-13・09-20、1968-06-01、無翅胎生雌シンタイプ群、1968-06-01・1966-06-13の有翅胎生雌、1967-05-16の幹母。Berberis thunbergii。葉・若枝に寄生。"
+      "notes": "北海道札幌 1965-07-08、1966-06-13・09-20、1968-06-01、無翅胎生雌シンタイプ群、1968-06-01・1966-06-13の有翅胎生雌、1967-05-16の幹母 / Berberis thunbergii / 葉・若枝に寄生"
     },
     {
       "record_id": "host-aoki2024-s20989-styrax",
@@ -3782,7 +3755,7 @@
       "plant_part": "虫こぶ",
       "life_stage": "",
       "reference": "aoki-2024-tuberaphis-coreana pp.90–91",
-      "notes": "木化した枝に生じた虫こぶ内から幼虫・有翅成虫を採集。熊本・神奈川・長野の標本をDNA・形態で確認した一次寄主。"
+      "notes": "木化した枝に生じた虫こぶ内から幼虫・有翅成虫を採集 / 熊本・神奈川・長野の標本をDNA・形態で確認した一次寄主"
     },
     {
       "record_id": "host-aoki2024-s20989-viscum",
@@ -3793,7 +3766,7 @@
       "plant_part": "",
       "life_stage": "",
       "reference": "aoki-2024-tuberaphis-coreana p.90",
-      "notes": "東京都八王子市2023年6月8日など国内のヤドリギ上のコロニー。DNA・形態で確認した二次寄主。吸汁部位は未確認。 原文 Viscum album subsp. coloratum。"
+      "notes": "東京都八王子市2023年6月8日など国内のヤドリギ上のコロニー / DNA・形態で確認した二次寄主 / 吸汁部位は未確認 / 原文 Viscum album subsp. coloratum"
     },
     {
       "record_id": "host-nakamura2010-s20991-styrax",
@@ -3804,7 +3777,7 @@
       "plant_part": "虫こぶ",
       "life_stage": "",
       "reference": "nakamura-2010-tuberaphis-takenouchii pp.51–52",
-      "notes": "神奈川県小田原市2009年1月13日、生木の幹に形成された虫こぶを採集。一次寄主。 原文 Styrax japonica。形態同定による記録。"
+      "notes": "神奈川県小田原市2009年1月13日、生木の幹に形成された虫こぶを採集 / 一次寄主 / 原文 Styrax japonica / 形態同定による記録"
     },
     {
       "record_id": "host-nakamura2010-s20991-taxillus",
@@ -3815,7 +3788,7 @@
       "plant_part": "虫こぶ",
       "life_stage": "",
       "reference": "nakamura-2010-tuberaphis-takenouchii pp.53–54",
-      "notes": "神奈川県小田原市2009年7月31日、葉に形成された虫こぶを確認。青木重幸氏同定の国内初の二次寄主世代記録。 原文 Scurrula yadoriki。形態同定による記録。 一次寄主の発見地点とは約9.5 km離れ、同一個体群からの移住かは未確認。"
+      "notes": "神奈川県小田原市2009年7月31日、葉に形成された虫こぶを確認 / 青木重幸氏同定の国内初の二次寄主世代記録 / 原文 Scurrula yadoriki / 形態同定による記録 / 一次寄主の発見地点とは約9.5 km離れ、同一個体群からの移住かは未確認"
     },
     {
       "record_id": "host-aphid-original-20261223-21250-01",
@@ -3826,7 +3799,7 @@
       "plant_part": "",
       "life_stage": "成虫・幼虫",
       "reference": "kagawa-inaizumi-takahashi-2000-aphis-indigoferae pp.183–184",
-      "notes": "栃木県宇都宮市鬼怒川河川敷で 1989–1992 年に野外で寄生・繁殖を確認。3月下旬に幹母幼虫が新芽に寄生。葉付き枝及び新芽による飼育実験も実施。コマツナギ以外の寄主は当調査で確認できなかった。 原文 Indigofera pseudo-tinctoria。"
+      "notes": "栃木県宇都宮市鬼怒川河川敷で 1989–1992 年に野外で寄生・繁殖を確認 / 3月下旬に幹母幼虫が新芽に寄生 / 葉付き枝及び新芽による飼育実験も実施 / コマツナギ以外の寄主は当調査で確認できなかった / 原文 Indigofera pseudo-tinctoria"
     },
     {
       "record_id": "host-aphid-original-20261223-21261-01",
@@ -3837,7 +3810,7 @@
       "plant_part": "新梢",
       "life_stage": "成虫",
       "reference": "sugimoto-seino-2004-aphis-neospiraeae pp.98,102–103",
-      "notes": "北海道苫小牧市2公園の株で 2002 年、2003 年5–10月に採集・形態比較。新梢など若い部位に寄生するコロニーに大型無翅胎生雌が確認された。非移住性の完全生活環。"
+      "notes": "北海道苫小牧市2公園の株で 2002 年、2003 年5–10月に採集・形態比較 / 新梢など若い部位に寄生するコロニーに大型無翅胎生雌が確認された / 非移住性の完全生活環"
     },
     {
       "record_id": "host-aphid-original-20261223-21064-01",
@@ -3848,7 +3821,7 @@
       "plant_part": "虫こぶ",
       "life_stage": "幼虫",
       "reference": "akimoto-1999-tetraneura pp.31–33",
-      "notes": "北海道大学札幌キャンパスのハルニレ16本で自然虫こぶ密度を調査し、孵化幼虫を移した野外実験で虫こぶ形成も確認。一次寄主。秋の移住虫・有性世代は一次寄主で摂食しない。 原文 Ulmus davidiana var. japonica。札幌の自然発生虫こぶと野外移植実験を区別。"
+      "notes": "北海道大学札幌キャンパスのハルニレ16本で自然虫こぶ密度を調査し、孵化幼虫を移した野外実験で虫こぶ形成も確認 / 一次寄主 / 秋の移住虫・有性世代は一次寄主で摂食しない / 原文 Ulmus davidiana var. japonica / 札幌の自然発生虫こぶと野外移植実験を区別"
     },
     {
       "record_id": "host-aphid-original-20261223-21066-01",
@@ -3859,7 +3832,7 @@
       "plant_part": "虫こぶ",
       "life_stage": "幼虫",
       "reference": "akimoto-1999-tetraneura pp.31–33",
-      "notes": "北海道大学札幌キャンパスのハルニレ16本で自然虫こぶ密度を調査し、孵化幼虫を移した野外実験で虫こぶ形成も確認。一次寄主。秋の移住虫・有性世代は一次寄主で摂食しない。 原文 Ulmus davidiana var. japonica。札幌の自然発生虫こぶと野外移植実験を区別。"
+      "notes": "北海道大学札幌キャンパスのハルニレ16本で自然虫こぶ密度を調査し、孵化幼虫を移した野外実験で虫こぶ形成も確認 / 一次寄主 / 秋の移住虫・有性世代は一次寄主で摂食しない / 原文 Ulmus davidiana var. japonica / 札幌の自然発生虫こぶと野外移植実験を区別"
     },
     {
       "record_id": "host-aphid-original-20261223-21190-01",
@@ -3870,7 +3843,7 @@
       "plant_part": "葉裏",
       "life_stage": "成虫",
       "reference": "sugimoto-2011-eutrichosiphum pp.23–24,31",
-      "notes": "神奈川県川崎市千鳥町 2006-05-12（ホロタイプ無翅胎生雌）、2006–2007 年の野外観察で若葉裏の無翅胎生雌を確認。5月中旬以後に両性型出現。吸汁行動の直接記載はない。"
+      "notes": "神奈川県川崎市千鳥町 2006-05-12（ホロタイプ無翅胎生雌）、2006–2007 年の野外観察で若葉裏の無翅胎生雌を確認 / 5月中旬以後に両性型出現 / 吸汁行動の直接記載はない"
     },
     {
       "record_id": "host-aphid-original-20261223-21192-01",
@@ -3881,7 +3854,7 @@
       "plant_part": "葉裏",
       "life_stage": "成虫",
       "reference": "sugimoto-2011-eutrichosiphum pp.23–24,27,31",
-      "notes": "神奈川県横浜市本牧 2006-05-14（ホロタイプ無翅胎生雌）、川崎市千鳥町など。2006–2007 年の野外観察で若葉裏の無翅胎生雌を確認。5月中旬以後に両性型出現。吸汁行動の直接記載はない。"
+      "notes": "神奈川県横浜市本牧 2006-05-14（ホロタイプ無翅胎生雌）、川崎市千鳥町など / 2006–2007 年の野外観察で若葉裏の無翅胎生雌を確認 / 5月中旬以後に両性型出現 / 吸汁行動の直接記載はない"
     },
     {
       "record_id": "host-aphid-original-20261223-21317-01",
@@ -3892,7 +3865,7 @@
       "plant_part": "葉",
       "life_stage": "成虫",
       "reference": "miyazaki-1988-schizaphis p.23",
-      "notes": "茨城県谷田部 1984-10-06（ホロタイプ）、10-06・14、11-17（パラタイプ30無翅胎生雌、標本群84407・84432・84462）。11月中旬の葉上コロニーで産卵雌・雄・黒色卵多数を確認。原著は単一寄主で完全生活環と判断。 卵は産卵記録であり摂食段階ではない。原文 Pennisetum alopecuroides。"
+      "notes": "茨城県谷田部 1984-10-06（ホロタイプ）、10-06・14、11-17（パラタイプ30無翅胎生雌、標本群84407・84432・84462） / 11月中旬の葉上コロニーで産卵雌・雄・黒色卵多数を確認 / 原著は単一寄主で完全生活環と判断 / 卵は産卵記録であり摂食段階ではない / 原文 Pennisetum alopecuroides"
     },
     {
       "record_id": "host-aphid-original-20261223-21384-02",
@@ -3903,7 +3876,7 @@
       "plant_part": "新梢・花茎",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini p.42",
-      "notes": "原著の国内採集標本の寄主一覧 Aconitum kitadakense。個別の採集地・日付との対応未記載。新梢または花茎に寄生。"
+      "notes": "原著の国内採集標本の寄主一覧 Aconitum kitadakense / 個別の採集地・日付との対応未記載 / 新梢または花茎に寄生"
     },
     {
       "record_id": "host-aphid-original-20261223-21384-03",
@@ -3914,7 +3887,7 @@
       "plant_part": "新梢・花茎",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini p.42",
-      "notes": "原著の国内採集標本の寄主一覧 Aconitum sachalinense。個別の採集地・日付との対応未記載。新梢または花茎に寄生。"
+      "notes": "原著の国内採集標本の寄主一覧 Aconitum sachalinense / 個別の採集地・日付との対応未記載 / 新梢または花茎に寄生"
     },
     {
       "record_id": "host-aphid-original-20261223-21502-01",
@@ -3925,7 +3898,7 @@
       "plant_part": "葉",
       "life_stage": "成虫",
       "reference": "miyazaki-1971-macrosiphini pp.202–203",
-      "notes": "Sorbus commixta から札幌1969-06-15 に採集された幹母・有翅胎生雌。被害葉は下方へ巻き赤変。日本初記録。"
+      "notes": "Sorbus commixta から札幌1969-06-15 に採集された幹母・有翅胎生雌 / 被害葉は下方へ巻き赤変 / 日本初記録"
     },
     {
       "record_id": "host-aphid-original-20261223-21564-01",
@@ -3936,7 +3909,7 @@
       "plant_part": "葉",
       "life_stage": "成虫",
       "reference": "inouye-1939-conifer-aphids pp.135–137",
-      "notes": "原記載 Pinus pumila 葉寄生。北海道川湯1938-07-11/20、M. Inouye採集の無翅・有翅胎生雌がタイプ材料。部位は原文 leaves、ハイマツは針葉。"
+      "notes": "原記載 Pinus pumila 葉寄生 / 北海道川湯1938-07-11・20、M. Inouye採集の無翅・有翅胎生雌がタイプ材料 / 部位は原文 leaves、ハイマツは針葉"
     }
   ]
 }
