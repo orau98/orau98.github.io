@@ -61,6 +61,14 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
         if (!(n in hooks)) hooks[n] = { current: initial };
         return hooks[n];
       },
+      useCallback(callback, deps) {
+        const n = index++;
+        const prev = hooks[n];
+        if (!prev || !deps || !prev.deps || deps.length !== prev.deps.length || deps.some((x, k) => !Object.is(x, prev.deps[k]))) {
+          hooks[n] = { callback, deps };
+        }
+        return hooks[n].callback;
+      },
       useSyncExternalStore(subscribe, getSnapshot) {
         state.React.useEffect(() => subscribe(() => { dirty = true; }), [subscribe]);
         return getSnapshot();

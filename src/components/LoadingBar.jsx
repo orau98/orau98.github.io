@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { isEnglishLocale } from '../utils/locale';
 
 /**
  * グローバルローディングバー
@@ -6,7 +7,7 @@ import { useEffect, useState } from 'react';
  * progress（0-100）が渡された場合は実際の読み込み段階に連動し、
  * 渡されない場合は従来どおりタイマーによる演出で進行する。
  */
-const LoadingBar = ({ isLoading, progress: externalProgress = null }) => {
+const LoadingBar = ({ isLoading, progress: externalProgress = null, locale = 'ja' }) => {
   const [progress, setProgress] = useState(0);
   const [visible, setVisible] = useState(false);
 
@@ -54,7 +55,7 @@ const LoadingBar = ({ isLoading, progress: externalProgress = null }) => {
       aria-valuenow={progress}
       aria-valuemin={0}
       aria-valuemax={100}
-      aria-label="ページ読み込み中"
+      aria-label={isEnglishLocale(locale) ? 'Loading page' : 'ページ読み込み中'}
     >
       <div
         className="h-full bg-gradient-to-r from-emerald-500 via-blue-500 to-emerald-500 transition-all duration-300 ease-out shadow-lg shadow-emerald-500/30"

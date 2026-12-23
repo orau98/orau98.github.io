@@ -146,7 +146,7 @@ function App({ onProfileHydrated } = {}) {
   const insectDataLoadTimerRef = useRef(null);
   const insectDataLoadScheduledRef = useRef(false);
   const insectDataInteractionCleanupRef = useRef(null);
-  const [theme, setTheme] = useState(() => {
+  const [theme, setResolvedTheme] = useState(() => {
     try {
       // 1. 保存された設定があればそれを使用
       const saved = localStorage.getItem('theme');
@@ -160,7 +160,16 @@ function App({ onProfileHydrated } = {}) {
       return 'light';
     }
   });
-  
+  // OS由来の初期値と手動指定を区別し、明示的な切り替えだけを永続化する。
+  const setTheme = React.useCallback((nextTheme) => {
+    try {
+      localStorage.setItem('theme', nextTheme);
+    } catch (error) {
+      logger.debug('Theme preference storage error (harmless):', error);
+    }
+    setResolvedTheme(nextTheme);
+  }, []);
+
   // 静的ドキュメントパス(/meta/等)のセーフティネット(location.replace)が
   // 無限フルリロードに陥らないためのガード:
   // - __IS_SPA_404__: サーバーが404フォールバックとしてSPAを配信した
@@ -329,7 +338,6 @@ function App({ onProfileHydrated } = {}) {
       }
       // index.html のFOUC防止スクリプトが設定したインラインcolor-schemeを追従させる
       document.documentElement.style.colorScheme = theme === 'dark' ? 'dark' : 'light';
-      localStorage.setItem('theme', theme);
     } catch (error) {
       logger.debug('Theme change error (harmless):', error);
     }
@@ -345,7 +353,7 @@ function App({ onProfileHydrated } = {}) {
         // 手動設定がない場合のみOS設定に追従
         const saved = localStorage.getItem('theme');
         if (!saved) {
-          setTheme(e.matches ? 'dark' : 'light');
+          setResolvedTheme(e.matches ? 'dark' : 'light');
         }
       } catch {}
     };
@@ -769,7 +777,7 @@ function App({ onProfileHydrated } = {}) {
   if (shouldForceDocumentNavigation) {
     return (
       <div className={theme === 'dark' ? 'dark' : ''}>
-        <LoadingBar isLoading={true} />
+        <LoadingBar isLoading={true} locale={locale} />
         <main
           id="main-content"
           role="main"
@@ -797,7 +805,7 @@ function App({ onProfileHydrated } = {}) {
       {/* グローバルローディングバー */}
       {!hydratingProfile && (
         <>
-          <LoadingBar isLoading={loading || (!routeDataReady && !visibleLoadError)} progress={routeDataReady ? 100 : Math.min(loadProgress, 90)} />
+          <LoadingBar isLoading={loading || (!routeDataReady && !visibleLoadError)} progress={routeDataReady ? 100 : Math.min(loadProgress, 90)} locale={locale} />
           <a
             href={skipToMainHref}
             onClick={handleSkipToMainContent}

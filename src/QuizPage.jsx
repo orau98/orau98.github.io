@@ -238,8 +238,8 @@ const labelsFor = (isEnglish) => ({
   session: isEnglish ? 'Session' : 'セッション',
   insectPrompt: isEnglish ? 'Choose the larval host plant.' : 'この昆虫の幼虫食草を選んでください。',
   plantPrompt: isEnglish ? 'Choose the insect linked to this host plant.' : 'この植物を食草にする昆虫を選んでください。',
-  openInsect: isEnglish ? 'Open insect page' : '昆虫ページへ',
-  openPlant: isEnglish ? 'Open plant page' : '植物ページへ',
+  openInsect: isEnglish ? 'Open insect page (new tab)' : '昆虫ページへ（別タブ）',
+  openPlant: isEnglish ? 'Open plant page (new tab)' : '植物ページへ（別タブ）',
   home: isEnglish ? 'Back to explorer' : '図鑑へ戻る',
   focused: isEnglish ? 'Focused from detail page' : '詳細ページから優先出題',
 });
@@ -888,6 +888,8 @@ const QuizPage = ({
       {question.detailLinks?.insect && (
         <Link
           to={buildInsectPath(question.detailLinks.insect, locale)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-emerald-300"
         >
           {labels.openInsect}
@@ -896,6 +898,8 @@ const QuizPage = ({
       {question.detailLinks?.plantName && (
         <Link
           to={buildPlantPath(question.detailLinks.plantName, locale)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-500 hover:text-blue-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-blue-300"
         >
           {labels.openPlant}
