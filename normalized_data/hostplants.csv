@@ -11081,7 +11081,7 @@ hostplant-906735,species-5834,カニクサ,カニクサ科,,,,ga-tsushin-206-mur
 hostplant-906737,species-4853,シンジュ,ニガキ科,,,,宮田彬 (1999),シンジュ Ailanthus altissima（ニガキ科）から幼虫を採集・飼育し成虫を羽化
 hostplant-907007,species-6079,エノキ,アサ科,,,,ga-tsushin-206-sasaki-1999 p. 100,食草がケヤキ Zelkova serrata（ニレ科）と判明 / ハルニレとエノキでも摂食
 hostplant-907286,species-5359,イソヤマアオキ,ツヅラフジ科,飼育,,幼虫,"Kishida, Y. (2010)",沖縄島でイソヤマアオキから飼育羽化した個体に基づく記録 / 原報の和名は「コウシュウヤク」
-hostplant-907287,species-4950,リュウキュウガキ,カキノキ科,,,,"Kishida, Y. (2010)",リュウキュウガキ Diospyros maritima（カキノキ科）から幼虫を採取・飼育
+hostplant-907287,species-4950,リュウキュウガキ,カキノキ科,,,幼虫,"Kishida, Y. (2010)",富永（2008）が石垣島のリュウキュウガキから幼虫2頭を採集し、飼育羽化を確認（蛾類通信250:444–446）
 hostplant-907291,species-3807,クスドイゲ,ヤナギ科,,,,"Sato, Fu & Kawakami (2011)",クスドイゲ Xylosma congesta（ヤナギ科）を食草
 hostplant-907292,species-1597,エビヅル,ブドウ科,,,,"Kishida, Kudo & Kudo (2014)",エビヅル Vitis ficifolia、ノブドウ Ampelopsis glandulosa を食草
 hostplant-907293,species-0057,クマシデ,カバノキ科,,,,Hirano (2014),クマシデ Carpinus japonica（カバノキ科）を食草
@@ -11106,7 +11106,7 @@ hostplant-907317,species-20640,ガンコウラン,ツツジ科,,,,神保一義�
 hostplant-907323,species-0852,ミズナラ,ブナ科,,,,藤沢勝利 (1985),コナラ（Quercus serrata）、ミズナラ（Quercus mongolica）を食草として確認
 hostplant-907324,species-5298,カワラスゲ,カヤツリグサ科,,,,ga-tsushin-132-ogi-1985b p. 97,オニウシノケグサ（イネ科）、カワラスゲ（カヤツリグサ科）を食草として確認
 hostplant-907325,species-5299,オニウシノケグサ,イネ科,,,,ga-tsushin-132-ogi-1985b p. 98,ビロードスゲ、アゼスゲ（カヤツリグサ科）、オニウシノケグサ（イネ科）を食草として確認
-hostplant-907326,species-5608,クロマメノキ,ツツジ科,,,,"保田信紀,渡辺康之 (1985)",幼虫はガンコウラン、クロマメノキ、コケモモを摂食するが、特にガンコウランを好む
+hostplant-907326,species-5608,クロマメノキ,ツツジ科,飼育（国内）,,幼虫,"保田信紀,渡辺康之 (1985)",大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食
 hostplant-907327,species-20723,オオイタドリ,タデ科,,,,ga-tsushin-134-ogi-1986a p. 142,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Polygonum sachalinense（オオイタドリ、タデ科）、Primula japonica（クリンソウ、サクラソウ科）、Lamium barbatum（オドリコソウ、シソ科）を記録
 hostplant-907328,species-20731,ウラジロタデ,タデ科,,,,ga-tsushin-134-ogi-1986a pp. 142–143,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Trifolium repens（シロツメクサ、マメ科）、Oenothera biennis（アレチマツヨイグサ、アカバナ科）、Polygonum weyrichii（ウラジロタデ、タデ科）を記録
 hostplant-907329,species-5591,エゾゴマナ,キク科,,,,ga-tsushin-135-ogi-1986 p. 145,食草：エゾイラクサ（イラクサ科）、エゾゴマナ（キク科）、チシマアザミ（キク科）、シソ科植物からも確認
@@ -14538,8 +14538,8 @@ hostplant-913306,species-5905,オオイタドリ,タデ科,,,,ga-tsushin-130-ogi
 hostplant-913307,species-4274,イタヤカエデ,ムクロジ科,,,,矢崎克己 (1985),イタヤカエデ（Acer Mono Maxim.）を食草として確認（従来チビヒメナミシャクの食草とされていた記録を訂正）
 hostplant-913308,species-6021,ホザキシモツケ,バラ科,,,,ga-tsushin-131-ogi-1985a p. 83,ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認
 hostplant-913309,species-5299,ビロードスゲ,カヤツリグサ科,,,,ga-tsushin-132-ogi-1985b p. 98,ビロードスゲ、アゼスゲ（カヤツリグサ科）、オニウシノケグサ（イネ科）を食草として確認
-hostplant-913310,species-5608,ガンコウラン,ツツジ科,,,,"保田信紀,渡辺康之 (1985)",幼虫はガンコウラン、クロマメノキ、コケモモを摂食するが、特にガンコウランを好む
-hostplant-913311,species-5608,コケモモ,ツツジ科,,,,"保田信紀,渡辺康之 (1985)",幼虫はガンコウラン、クロマメノキ、コケモモを摂食するが、特にガンコウランを好む
+hostplant-913310,species-5608,ガンコウラン,ツツジ科,飼育（国内）,,幼虫,"保田信紀,渡辺康之 (1985)",大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食
+hostplant-913311,species-5608,コケモモ,ツツジ科,飼育（国内）,,幼虫,"保田信紀,渡辺康之 (1985)",大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食
 hostplant-913312,species-6088,シナノキ,アオイ科,,,,佐々木明夫 (1985),シナノキ Tilia japonica（シナノキ科）を食草として確認
 hostplant-913313,species-5217,ミヤマハハソ,アワブキ科,,,,山本義丸 (1985),ミヤマハハソ Meliosma tenuis（アワブキ科）を食草として確認
 hostplant-913314,species-20763,コヌカグサ,イネ科,,,幼虫,ga-tsushin-134-ogi-1986a p. 142,ナカグロヤガの幼虫の食草としてコヌカグサが記載されている
@@ -14645,9 +14645,9 @@ hostplant-913418,species-3905,テイカカズラ,キョウチクトウ科,,,,竹
 hostplant-913419,species-6079,ケヤキ,ニレ科,,,,ga-tsushin-206-sasaki-1999 p. 100,食草がケヤキ Zelkova serrata（ニレ科）と判明 / ハルニレとエノキでも摂食
 hostplant-913420,species-6155,シナノキ,アオイ科,,,,杉繁郎 (1999),シナノキの葉をつづる老熟幼虫を採集し、飼育下で蛹化・羽化した / 採集後の摂食はほとんど観察されなかった
 hostplant-913421,species-2315,オクラ,アオイ科,,,,那須義次・安田耕司 (1993),石垣島でオクラに加害することが観察された
-hostplant-913423,species-5164,シマツユクサ,ツユクサ科,,,,"Kishida, Y. (2010)",シマツユクサ Commelina diffusa（ツユクサ科）を食草
-hostplant-913424,species-5169,キダチハマグルマ,キク科,,,,"Kishida, Y. (2010)",キダチハマグルマ Wadalia biflora（キク科）から飼育羽化
-hostplant-913425,species-5170,ケタデ,タデ科,,,,"Kishida, Y. (2010)",ケタデ Polygonum barbatum（タデ科）から飼育羽化
+hostplant-913423,species-5164,シマツユクサ,ツユクサ科,飼育（国内）,,,"Kishida, Y. (2010)",沖縄島でシマツユクサ Commelina diffusa から飼育羽化したタイプ標本に基づく記録
+hostplant-913424,species-5169,キダチハマグルマ,キク科,飼育（国内）,,幼虫,"Kishida, Y. (2010)",沖縄島具志頭村でキダチハマグルマから飼育羽化したタイプ標本に基づく記録
+hostplant-913425,species-5170,ケタデ,タデ科,飼育（国内）,,幼虫,"Kishida, Y. (2010)",沖縄島でケタデ Polygonum barbatum から飼育羽化したタイプ標本に基づく記録
 hostplant-913427,species-2244,ホウロクイチゴ,バラ科,,,,Nasu (2012),ホウロクイチゴ Rubus sieboldii（バラ科）を食草
 hostplant-H3-0001,species-1896,サガリバナ,サガリバナ科,野外（国内）,葉、蕾、枝先,幼虫,日本のハマキガ3,
 hostplant-H3-0002,species-1897,フクギ,フクギ科,野外（国内）,葉,幼虫,日本のハマキガ3,
@@ -20965,7 +20965,7 @@ host-literature-20261201-015,species-0849,キノクニシオギク,キク科,野
 host-literature-20261201-016,species-23195,アセビ,ツツジ科,文献,,幼虫,arashima-2023-asebiella,原記載でアセビ Pieris japonica を寄主として報告
 host-literature-20261201-017,species-23197,レモン,ミカン科,野外（国内）,花蕾・若い果実・葉,幼虫,oka-yagi-2026-prays,小笠原諸島父島の栽培品種「菊池レモン」（Citrus × limon）で幼虫を確認 / 花蕾と若い果実に食入し、葉も食べる
 host-literature-20261201-018,species-6161,サネカズラ,マツブサ科,野外（国内）,葉芽,幼虫,oka-2026-semnostola,福岡県でサネカズラ Kadsura japonica の葉芽に食入していた幼虫1個体を確認
-host-literature-20261201-019,species-1726,リンドウ,リンドウ科,文献,,幼虫,suzuki-2023-gynnidomorpha,国内で幼虫によるリンドウ Gentiana scabra var. buergeri の食害が報告された
+host-literature-20261201-019,species-1726,リンドウ,リンドウ科,野外（国内）,茎,幼虫,suzuki-2023-gynnidomorpha,岩手県で栽培リンドウ Gentiana scabra var. buergeri から著者が幼虫を採集し、茎の食害を図示した / 幼虫による茎内部の摂食が記載されている / 野生リンドウでの幼虫記録は本報では確認されていない
 host-literature-20261201-020,species-23202,ヤンバルミミズバイ,ハイノキ科,野外（国内）,葉,幼虫,kim-et-al-2022-coptotriche,沖縄島で Symplocos stellaris の葉に潜る幼虫を採集し、成虫まで飼育した
 host-literature-20261201-021,species-23202,リュウキュウハイノキ,ハイノキ科,野外（国内）,葉,幼虫,kim-et-al-2022-coptotriche,沖縄島で Symplocos okinawensis の葉に潜る幼虫を採集し、成虫まで飼育した
 host-literature-20261201-022,species-23203,クロキ,ハイノキ科,野外（国内）,葉,幼虫,kobayashi-et-al-2016-tischeriidae,福岡県小倉と長崎県対馬で潜葉幼虫を採集し、成虫を得た / 原記載の植物学名は Symplocos lucida、Kim et al. (2022) では S. kuroki

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getSourceLink,getReferenceMetaList} from '../src/utils/sourceLinks.js';
+import {projectCondition8} from './helpers/condition8-successor.mjs';
 const bytes=fs.readFileSync(new URL('../data/source_audits/dec23-direct-citation113-2026-12-23.json',import.meta.url));
 const {direct,rekeys}=JSON.parse(bytes);
 const read=p=>toObjects(parseCsv(fs.readFileSync(new URL(p,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
@@ -34,7 +35,8 @@ test('113 original-source references are sealed, exact and reference-only',()=>{
  for(const t of ['hostplants','general_notes']){
  const rows=read('../normalized_data/'+t+'.csv');
  assert.deepEqual(rows,read('../public/'+t+'.csv'));
- maps[t]=new Map(rows.map(r=>[r.record_id,r]));assert.equal(maps[t].size,rows.length);
+ const prior=t==='hostplants'?projectCondition8(rows,'citation113'):rows;
+ maps[t]=new Map(prior.map(r=>[r.record_id,r]));assert.equal(maps[t].size,rows.length);
  }
  for(const d of direct){const row=maps[d.table].get(d.row.record_id);checkDirect(d,row);assert.throws(()=>checkDirect(d,row,a=>a===d.atom?d.before:getSourceLink(a)));assert.throws(()=>checkDirect(d,{...row,[Object.hasOwn(row,'notes')?'notes':'content']:(row.notes||row.content||'')+'altered'}));}
  for(const d of rekeys){const row=maps[d.table].get(d.after.record_id);checkRekey(d,row);assert.throws(()=>checkRekey(d,d.before));const added=split(d.after.reference).find(a=>!split(d.before.reference).includes(a));assert.throws(()=>checkRekey(d,row,a=>a===added?null:getSourceLink(a)));}
