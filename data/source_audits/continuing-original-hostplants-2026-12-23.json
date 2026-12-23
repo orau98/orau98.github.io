@@ -1,0 +1,36 @@
+{
+  "base_commit": "b75ff230b32b0fd8bc2f5ca95ecc214bd2789846",
+  "base_table_sha256": "d278143e8a3afdfbb7873d8681eb5fff11d419013029860f6f56a5e4eafb6bf6",
+  "counts": {
+    "modified": 1,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "host-literature2-20261201-023",
+      "before": {
+        "record_id": "host-literature2-20261201-023",
+        "insect_id": "species-2871",
+        "plant_name": "アカウキクサ",
+        "plant_family": "サンショウモ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "yoshiyasu-2015-ephestiopsis",
+        "notes": "沖縄県西表島の水田脇の水路でアカウキクサ（原著の学名 Azolla imbricata）を食べていた幼虫が確認された"
+      },
+      "after": {
+        "record_id": "host-literature2-20261201-023",
+        "insect_id": "species-2871",
+        "plant_name": "アカウキクサ",
+        "plant_family": "サンショウモ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yoshiyasu-2015-ephestiopsis",
+        "notes": "沖縄県西表島祖納の水田脇の水路で2013年3月5日、アカウキクサ（原著 Azolla imbricata）の上葉のみ摂食する幼虫を確認 / 下葉は摂食しない"
+      },
+      "evidence": "吉安2015 Ephestiopsis原著、上葉のみ、下葉否定。"
+    }
+  ]
+}
