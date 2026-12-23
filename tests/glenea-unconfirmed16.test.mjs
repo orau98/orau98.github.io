@@ -41,7 +41,10 @@ test('all sixteen exact new associations preserve IDs/plants/citations and old c
 test('only 16 record roles change and 15 distinct feeding pairs leave host/network/quiz data; independent feeding stays',()=>{
  const targets=new Map(glenea16.map(c=>[c.id,c]));
  const old=hosts.map(r=>targets.get(r.record_id)?.before||r);
- assert.equal(hosts.length,22086);
+ const archive=JSON.parse(read('../data/source_audits/hostplant-duplicate-archive2-2026-12-23.json'));
+ assert.deepEqual(archive.changes.map(c=>c.retired.record_id),['hostplant-905931','hostplant-905936']);
+ for(const c of archive.changes)assert.ok(!map.has(c.retired.record_id));
+ assert.equal(hosts.length+archive.changes.length,22086);
  const roles=hosts.filter((r,i)=>getPlantRecordRole(normalized(r))!==getPlantRecordRole(normalized(old[i]))).map(r=>r.record_id);
  assert.deepEqual(new Set(roles),new Set(targets.keys()));
  const ids=new Set(glenea16.map(c=>c.after.insect_id));

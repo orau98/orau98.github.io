@@ -142,7 +142,19 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.ok(corrected.size<=128,'bounded prior plus sixteen exact unconfirmed feeding categories');
 
 
-  assert.ok(blanks + corrected.size > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections`);
+  // These two original blank-observation rows were archived because their
+  // plant names duplicate different, incorrectly generalized taxon relations.
+  // Preserve the historical coverage floor with their exact archived records.
+  const archived=JSON.parse(fs.readFileSync(new URL('../data/source_audits/hostplant-duplicate-archive2-2026-12-23.json',import.meta.url),'utf8'));
+  assert.deepEqual(archived.changes.map(c=>c.retired.record_id),['hostplant-905931','hostplant-905936']);
+  for(const c of archived.changes){
+    assert.equal(c.retired.observation_type,'');
+    assert.ok(!records.has(c.retired.record_id) && !byId.has(c.retired.record_id));
+    assert.ok(records.has(c.retained.record_id));
+    assert.equal(c.retired.notes,c.retained.notes);
+  }
+  const archivedBlankCount=archived.changes.length;
+  assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');
