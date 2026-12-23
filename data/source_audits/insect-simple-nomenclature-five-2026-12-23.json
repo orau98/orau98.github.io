@@ -1,0 +1,762 @@
+[
+  {
+    "before": {
+      "insect_id": "species-H478",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Cassidinae",
+      "subfamily_jp": "カメノコハムシ亜科",
+      "tribe": "Hispini",
+      "tribe_jp": "",
+      "genus": "Rhadinosa",
+      "subgenus": "",
+      "species": "nigrocyanea",
+      "subspecies": "",
+      "author": "(Motschulsky)",
+      "year": "1861",
+      "japanese_name": "クロルリトゲハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "ムナグロナガツツハムシ",
+      "scientific_name": "Rhadinosa nigrocyanea (Motschulsky, 1861)",
+      "synonyms": "Rhadinosa nigrocyanea (Motschulsky, 1861); ムナグロナガツツハムシ; Rhadinosa nigrocyanea (Motschulsky, 1860); Rhadinosa nigrocyanea (Motschulsky, 1861);ムナグロナガツツハムシ",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-H478",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Cassidinae",
+      "subfamily_jp": "カメノコハムシ亜科",
+      "tribe": "Hispini",
+      "tribe_jp": "",
+      "genus": "Rhadinosa",
+      "subgenus": "",
+      "species": "nigrocyanea",
+      "subspecies": "",
+      "author": "(Motschulsky)",
+      "year": "1860",
+      "japanese_name": "クロルリトゲハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "ムナグロナガツツハムシ",
+      "scientific_name": "Rhadinosa nigrocyanea (Motschulsky, 1860)",
+      "synonyms": "Rhadinosa nigrocyanea (Motschulsky, 1861); ムナグロナガツツハムシ; Rhadinosa nigrocyanea (Motschulsky, 1860); Rhadinosa nigrocyanea (Motschulsky, 1861);ムナグロナガツツハムシ",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "change_fields": [
+      "year",
+      "scientific_name"
+    ],
+    "legacy_synonyms_unchanged": "1861 legacy searchable while canonical year corrected. Separate alias audit not included.",
+    "evidence": "Motschulsky Coléoptères II(2) original image p237 no442 Hispa nigro-cyanea, PDF247. Title verso PDF86 Im December 1860. Schrenck vol2 third part contents independently date second part December1860; Bousquet2012 December1860 and 2024 bibliographic study title verso corroborate. Kato&Imada2025 primary 1860.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Reisen_und_Forschungen_im_Amur-Lande_in_den_Jahren_1854-1856._Bd._2%2C_Lfg._1_%2B_2_%28IA_reisenundforschu02schr%29.pdf#page=247",
+    "date_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Reisen_und_Forschungen_im_Amur-Lande_in_den_Jahren_1854-1856._Bd._2%2C_Lfg._1_%2B_2_%28IA_reisenundforschu02schr%29.pdf#page=86",
+    "source_ledger": "/agent_notes/atlas_H469_H470_H471_H478_H572_date_alias_primary_ec134fe_2026-12-23.json",
+    "id": "species-H478",
+    "delta": {
+      "year": "1860",
+      "scientific_name": "Rhadinosa nigrocyanea (Motschulsky, 1860)"
+    },
+    "technical_route": {
+      "names": [
+        "Rhadinosa nigrocyanea (Motschulsky, 1861)"
+      ],
+      "oldSlug": "rhadinosa-nigrocyanea",
+      "newSlug": "rhadinosa-nigrocyanea"
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-006948",
+          "insect_id": "species-H478",
+          "plant_name": "ススキ",
+          "plant_family": "イネ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-000418",
+          "insect_id": "species-H478",
+          "note_type": "出現時期",
+          "content": "5〜11月",
+          "reference": "ハムシハンドブック",
+          "page": "83",
+          "year": "2014"
+        }
+      ]
+    }
+  },
+  {
+    "before": {
+      "insect_id": "species-H504",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Bromiini",
+      "tribe_jp": "",
+      "genus": "Fidia",
+      "subgenus": "",
+      "species": "atra",
+      "subspecies": "",
+      "author": "(Motschulsky)",
+      "year": "1861",
+      "japanese_name": "リンゴコフキハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "コフキサルハムシ",
+      "scientific_name": "Fidia atra (Motschulsky, 1861)",
+      "synonyms": "Lypesthes ater (Motschulsky, 1861); Lypesthes ater fulvipes Chûjô, 1954",
+      "changes_since_standard": "",
+      "notes": "species-H505"
+    },
+    "after": {
+      "insect_id": "species-H504",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Bromiini",
+      "tribe_jp": "",
+      "genus": "Fidia",
+      "subgenus": "",
+      "species": "atra",
+      "subspecies": "",
+      "author": "Motschulsky",
+      "year": "1861",
+      "japanese_name": "リンゴコフキハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "コフキサルハムシ",
+      "scientific_name": "Fidia atra Motschulsky, 1861",
+      "synonyms": "Lypesthes ater (Motschulsky, 1861); Lypesthes ater fulvipes Chûjô, 1954",
+      "changes_since_standard": "",
+      "notes": "species-H505"
+    },
+    "change_fields": [
+      "author",
+      "scientific_name"
+    ],
+    "evidence": "Motschulsky Insectes du Japon, Études Entomologiques 9 p22 (volume nominal 1860, effective 1861). Original image PDF912 reads Fidia atra Motsch. Thus original genus identical, retain 1861 per Kumari et al2020 date correction citing Griffin1936; ICZN Article51.3 parentheses inapplicable. Original same genus despite table error in Kumari2020. Keep all synonyms and notes literally.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Etudes_entomologiques_%28IA_etudesentomolog00moch%29.pdf#page=912",
+    "date_reference": "https://europeanjournaloftaxonomy.eu/index.php/ejt/article/view/957",
+    "source_ledger": "/agent_notes/atlas_H504_Fidia_original_author_parenthesis_ec134fe_2026-12-23.json",
+    "id": "species-H504",
+    "delta": {
+      "author": "Motschulsky",
+      "scientific_name": "Fidia atra Motschulsky, 1861"
+    },
+    "technical_route": {
+      "names": [
+        "Fidia atra (Motschulsky, 1861)"
+      ],
+      "oldSlug": "fidia-atra",
+      "newSlug": "fidia-atra-motschulsky-1861"
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-900952",
+          "insect_id": "species-H504",
+          "plant_name": "クルミ",
+          "plant_family": "クルミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900953",
+          "insect_id": "species-H504",
+          "plant_name": "サワグルミ",
+          "plant_family": "クルミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900954",
+          "insect_id": "species-H504",
+          "plant_name": "クリ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900955",
+          "insect_id": "species-H504",
+          "plant_name": "クヌギ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900956",
+          "insect_id": "species-H504",
+          "plant_name": "リンゴ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900957",
+          "insect_id": "species-H504",
+          "plant_name": "ナシ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900958",
+          "insect_id": "species-H504",
+          "plant_name": "ウメ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900959",
+          "insect_id": "species-H504",
+          "plant_name": "エゴノキ",
+          "plant_family": "エゴノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900960",
+          "insect_id": "species-H504",
+          "plant_name": "ケヤキ",
+          "plant_family": "ニレ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900961",
+          "insect_id": "species-H504",
+          "plant_name": "トサミズキ",
+          "plant_family": "マンサク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900962",
+          "insect_id": "species-H504",
+          "plant_name": "トチノキ",
+          "plant_family": "ムクロジ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900963",
+          "insect_id": "species-H504",
+          "plant_name": "イヌシデ",
+          "plant_family": "カバノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "根",
+          "life_stage": "幼虫・成虫・卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0039",
+          "insect_id": "species-H504",
+          "plant_name": "リンゴ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0040",
+          "insect_id": "species-H504",
+          "plant_name": "ナシ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0041",
+          "insect_id": "species-H504",
+          "plant_name": "ウメ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0042",
+          "insect_id": "species-H504",
+          "plant_name": "クルミ",
+          "plant_family": "クルミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-000431",
+          "insect_id": "species-H504",
+          "note_type": "出現時期",
+          "content": "4〜7月（山地では7〜9月）",
+          "reference": "ハムシハンドブック",
+          "page": "37",
+          "year": "2014"
+        },
+        {
+          "record_id": "note-20260508-hostecology-097",
+          "insect_id": "species-H504",
+          "note_type": "生態情報",
+          "content": "成虫は卵を1個づつ糞で包んで地表に落とし、幼虫は土中で根を食害するものと思われる。",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "page": "7",
+          "year": "2009"
+        }
+      ]
+    }
+  },
+  {
+    "before": {
+      "insect_id": "species-H513",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Bromiini",
+      "tribe_jp": "",
+      "genus": "Trichochrysea",
+      "subgenus": "",
+      "species": "japana",
+      "subspecies": "",
+      "author": "(Motschulsky)",
+      "year": "1858",
+      "japanese_name": "トビサルハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Trichochrysea japana (Motschulsky, 1858)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-H513",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Bromiini",
+      "tribe_jp": "",
+      "genus": "Trichochrysea",
+      "subgenus": "",
+      "species": "japana",
+      "subspecies": "",
+      "author": "(Motschulsky)",
+      "year": "1857",
+      "japanese_name": "トビサルハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Trichochrysea japana (Motschulsky, 1857)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "change_fields": [
+      "year",
+      "scientific_name"
+    ],
+    "evidence": "Motschulsky Insectes du Japon Études Entomologiques 6 p37 original PDF431 Heteraspis japana M. St. P. Bouchard et al2024 bibliographic original research p716 lists exact paper published by 26 Nov 1857 (Bousquet2016 p372). Komiya1985 Elytra12 p23 confirms author/year and original p37. 1858 from recent checklist not primary date; retain parentheses due original genus difference.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Etudes_entomologiques_%28IA_etudesentomolog00moch%29.pdf#page=431",
+    "date_reference": "https://doi.org/10.3897/zookeys.1194.106440",
+    "source_ledger": "/agent_notes/atlas_H513_H516_Trichochrysea_date_original_ec134fe_2026-12-23.json",
+    "id": "species-H513",
+    "delta": {
+      "year": "1857",
+      "scientific_name": "Trichochrysea japana (Motschulsky, 1857)"
+    },
+    "technical_route": {
+      "names": [
+        "Trichochrysea japana (Motschulsky, 1858)"
+      ],
+      "oldSlug": "trichochrysea-japana",
+      "newSlug": "trichochrysea-japana"
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-900926",
+          "insect_id": "species-H513",
+          "plant_name": "コナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900927",
+          "insect_id": "species-H513",
+          "plant_name": "サクラ",
+          "plant_family": "",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900928",
+          "insect_id": "species-H513",
+          "plant_name": "クヌギ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900929",
+          "insect_id": "species-H513",
+          "plant_name": "クリ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "卵",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0029",
+          "insect_id": "species-H513",
+          "plant_name": "クリ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0030",
+          "insect_id": "species-H513",
+          "plant_name": "クヌギ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-000434",
+          "insect_id": "species-H513",
+          "note_type": "出現時期",
+          "content": "4〜6月（低山地では5〜8月）",
+          "reference": "ハムシハンドブック",
+          "page": "34",
+          "year": "2014"
+        },
+        {
+          "record_id": "note-20260508-hostecology-094",
+          "insect_id": "species-H513",
+          "note_type": "生態情報",
+          "content": "室内では6月初旬に産卵し、20日ほどで孵化した。",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "page": "10",
+          "year": "2009"
+        }
+      ]
+    }
+  },
+  {
+    "before": {
+      "insect_id": "species-H518",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Eumolpini",
+      "tribe_jp": "",
+      "genus": "Abirus",
+      "subgenus": "",
+      "species": "fortunei",
+      "subspecies": "",
+      "author": "(Baly)",
+      "year": "1864",
+      "japanese_name": "ツツサルハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Abirus fortunei (Baly, 1864)",
+      "synonyms": "Abirus fortunei (Baly, 1864); Abirus fortunei (Baly, 1861)",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-H518",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Eumolpini",
+      "tribe_jp": "",
+      "genus": "Abirus",
+      "subgenus": "",
+      "species": "fortunei",
+      "subspecies": "",
+      "author": "(Baly)",
+      "year": "1861",
+      "japanese_name": "ツツサルハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Abirus fortunei (Baly, 1861)",
+      "synonyms": "Abirus fortunei (Baly, 1864); Abirus fortunei (Baly, 1861)",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "change_fields": [
+      "year",
+      "scientific_name"
+    ],
+    "evidence": "Baly Journal of Entomology vol1 noIV original PDF213 printed December1861; p283 PDF289 original name Dermorhytis Fortunei, northern China collected by Mr Fortune. Original genre distinct, parentheses remain. Staines & Staines1999 pp491 and 510 names/index, Chûjô1938 p31 primary Taiwanese vouchers cite 1861. Legacy synonyms untouched.",
+    "url": "https://archive.org/download/journalofentomol01metc/journalofentomol01metc.pdf#page=289",
+    "date_url": "https://archive.org/download/journalofentomol01metc/journalofentomol01metc.pdf#page=213",
+    "date_reference": "https://doi.org/10.21248/contrib.entomol.49.2.489-530",
+    "source_ledger": "/agent_notes/atlas_H510_H511_H517_H518_Abirus_date_primary_ec134fe_2026-12-23.json",
+    "id": "species-H518",
+    "delta": {
+      "year": "1861",
+      "scientific_name": "Abirus fortunei (Baly, 1861)"
+    },
+    "technical_route": {
+      "names": [
+        "Abirus fortunei (Baly, 1864)"
+      ],
+      "oldSlug": "abirus-fortunei",
+      "newSlug": "abirus-fortunei"
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-900845",
+          "insect_id": "species-H518",
+          "plant_name": "クワ",
+          "plant_family": "クワ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": "不明 / 中型の顕著な種であるが、生態的な情報はない"
+        }
+      ],
+      "general_notes": []
+    }
+  },
+  {
+    "before": {
+      "insect_id": "species-H530",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Euryopini",
+      "tribe_jp": "",
+      "genus": "Colasposoma",
+      "subgenus": "",
+      "species": "dauricum",
+      "subspecies": "",
+      "author": "Mannerheim",
+      "year": "1849",
+      "japanese_name": "イモサルハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Colasposoma dauricum Mannerheim, 1849",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-H530",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Euryopini",
+      "tribe_jp": "",
+      "genus": "Colasposoma",
+      "subgenus": "",
+      "species": "dauricum",
+      "subspecies": "",
+      "author": "(Mannerheim)",
+      "year": "1849",
+      "japanese_name": "イモサルハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Colasposoma dauricum (Mannerheim, 1849)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "evidence": "Mannerheim (1849), Bull Soc Imp Nat Moscou22(1) p247, original image PDF page253, number20 Acis Daurica mihi. Current Colasposoma genus differs; ICZN51.3 author parentheses. Multiple later primary publications use inconsistent punctuation, including Montagna2016 without parentheses and 2022 Baikal Zool J p130 with parentheses; original governs. No rank change.",
+    "original_pdf": "https://archive.org/download/bulletindelasoci22mosk/bulletindelasoci22mosk.pdf#page=253",
+    "later_primary": "https://birdsrussia.ru/upload/iblock/835/835283cad0378aef82188936566b0f00.pdf#page=130",
+    "source_ledger": "/agent_notes/atlas_H527_H531_Colasposoma_parenthesis_primary_ec134fe_2026-12-23.json",
+    "id": "species-H530",
+    "delta": {
+      "author": "(Mannerheim)",
+      "scientific_name": "Colasposoma dauricum (Mannerheim, 1849)"
+    },
+    "technical_route": {
+      "names": [
+        "Colasposoma dauricum Mannerheim, 1849"
+      ],
+      "oldSlug": "colasposoma-dauricum-mannerheim-1849",
+      "newSlug": "colasposoma-dauricum"
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-900883",
+          "insect_id": "species-H530",
+          "plant_name": "サツマイモ",
+          "plant_family": "ヒルガオ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900884",
+          "insect_id": "species-H530",
+          "plant_name": "ヒルガオ類",
+          "plant_family": "ヒルガオ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900885",
+          "insect_id": "species-H530",
+          "plant_name": "イヨカズラ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-900886",
+          "insect_id": "species-H530",
+          "plant_name": "ハコネカモメヅル",
+          "plant_family": "",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "notes": "原報の表記は「ハコネカモメズル」"
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0022",
+          "insect_id": "species-H530",
+          "plant_name": "サツマイモ",
+          "plant_family": "ヒルガオ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0023",
+          "insect_id": "species-H530",
+          "plant_name": "ヒルガオ",
+          "plant_family": "ヒルガオ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-000439",
+          "insect_id": "species-H530",
+          "note_type": "出現時期",
+          "content": "5〜8月",
+          "reference": "ハムシハンドブック",
+          "page": "33",
+          "year": "2014"
+        },
+        {
+          "record_id": "note-20260508-hostecology-084",
+          "insect_id": "species-H530",
+          "note_type": "生態情報",
+          "content": "成虫は細長い卵を1個づつ地表に産み、幼虫は土中で根を加害し, 翌5~6月に蛹化し, 6~7月に羽化する (高木, 1920)。サツマイモの害虫である。",
+          "reference": "日本産ハムシ科生態覚書 (4)",
+          "page": "5",
+          "year": "2009"
+        }
+      ]
+    }
+  }
+]

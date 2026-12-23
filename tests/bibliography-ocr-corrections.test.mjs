@@ -92,7 +92,7 @@ test('Lophoptera hayesi uses the 1993 primary paper and resolves its source link
   assert.ok(row);
   assert.match(row, /,寺本憲之 \(1993\),/);
   assert.doesNotMatch(row, /寺本憲之 \(1994\)/);
-  assert.equal(getSourceLink('寺本憲之 (1993)'), 'https://dl.ndl.go.jp/pid/10654502');
+  assert.equal(getSourceLink('寺本憲之 (1993)'), 'https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10654502#page=1');
 });
 
 test('日本初記録と新種記載は同じ蛾類通信301号でも異なる出典に解決する', () => {

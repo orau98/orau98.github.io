@@ -114,6 +114,11 @@ export default function SearchableSelect({
   };
 
   const handleKeyDown = (event) => {
+    // IMEの変換確定・候補移動・取消は分類フィルタや親のダイアログへ伝えない。
+    if (event.nativeEvent?.isComposing || event.nativeEvent?.keyCode === 229) {
+      event.stopPropagation();
+      return;
+    }
     if (event.key === 'ArrowDown') {
       event.preventDefault();
       setOpen(true);
@@ -163,7 +168,12 @@ export default function SearchableSelect({
             setActiveIndex(0);
             if (!event.target.value) onChange?.('');
           }}
-          onFocus={() => setOpen(true)}
+          onFocus={() => {
+            // 直前のblurによる自動確定を取り消し、再入力中は候補を維持する。
+            if (blurTimerRef.current) clearTimeout(blurTimerRef.current);
+            blurTimerRef.current = null;
+            setOpen(true);
+          }}
           onBlur={handleBlur}
           onKeyDown={handleKeyDown}
           className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 pr-16 text-sm text-slate-700 focus:border-transparent focus:ring-2 focus:ring-blue-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200"

@@ -16,17 +16,23 @@ export default function useSectionDisclosure(id) {
 
   // 表示中のページで #id へ移ったとき
   useEffect(() => {
-    if (isTarget) setIsOpen(true);
-  }, [isTarget, key]);
+    if (isTarget) {
+      setIsOpen(true);
+      saveHistoryView(historyKey, true);
+    }
+  }, [isTarget, key, historyKey]);
 
   useEffect(() => {
     // 移動先の位置を測る前に、開いた高さで描いておく
     const openForJump = (event) => {
-      if (event.detail === id) flushSync(() => setIsOpen(true));
+      if (event.detail === id) {
+        flushSync(() => setIsOpen(true));
+        saveHistoryView(historyKey, true);
+      }
     };
     window.addEventListener(SECTION_JUMP_EVENT, openForJump);
     return () => window.removeEventListener(SECTION_JUMP_EVENT, openForJump);
-  }, [id]);
+  }, [id, historyKey]);
 
   const toggle = () => {
     setIsOpen(!isOpen);

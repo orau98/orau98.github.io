@@ -924,6 +924,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             images={lightboxImages}
             currentIndex={lightboxState.index}
             onNavigate={(nextIndex) => setLightboxState({ open: true, index: nextIndex })}
+            onReopen={(nextIndex) => setLightboxState({ open: true, index: nextIndex })}
             locale={locale}
           />
 
