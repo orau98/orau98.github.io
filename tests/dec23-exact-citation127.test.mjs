@@ -33,7 +33,42 @@ const successor = {
   }
 };
 const successorFields = ['observation_type','plant_part','life_stage','notes'];
+const actinotiaSuccessor = {
+  "before": {
+    "record_id": "hostplant-913321",
+    "insect_id": "species-5920",
+    "plant_name": "オトギリソウ",
+    "plant_family": "オトギリソウ科",
+    "observation_type": "",
+    "plant_part": "",
+    "life_stage": "",
+    "reference": "ga-tsushin-134-ogi-1986b p. 143",
+    "notes": "食草としてHypericum erectus（オトギリソウ、オトギリソウ科）を記録"
+  },
+  "after": {
+    "record_id": "hostplant-913321",
+    "insect_id": "species-5920",
+    "plant_name": "オトギリソウ",
+    "plant_family": "オトギリソウ科",
+    "observation_type": "文献",
+    "plant_part": "",
+    "life_stage": "幼虫",
+    "reference": "ga-tsushin-134-ogi-1986b p. 143",
+    "notes": "1985年8月1日、北海道苫小牧市錦岡でオトギリソウにいた幼虫1頭を採集、8月24日雄1頭が羽化。前年8月13日にも同種幼虫を採集し蛹で越冬後、翌年5月21日に雄1頭羽化。旧報の別種誤同定を訂正した原報（小木1986 p.143）。"
+  }
+};
+const actinotiaSuccessorFields = ['observation_type','life_stage','notes'];
 function projectSuccessor(actual, predecessorAfter) {
+  if (predecessorAfter.record_id === actinotiaSuccessor.before.record_id) {
+    assert.deepEqual(predecessorAfter, actinotiaSuccessor.before);
+    assert.deepEqual(actual, actinotiaSuccessor.after);
+    const changed=Object.keys(actinotiaSuccessor.before).filter(k=>actinotiaSuccessor.before[k]!==actinotiaSuccessor.after[k]).sort();
+    assert.deepEqual(changed,[...actinotiaSuccessorFields].sort());
+    const projected={...actual};
+    for(const key of actinotiaSuccessorFields) projected[key]=actinotiaSuccessor.before[key];
+    assert.deepEqual(projected,predecessorAfter);
+    return projected;
+  }
   if (predecessorAfter.record_id !== successor.before.record_id) return actual;
   assert.deepEqual(predecessorAfter, successor.before, 'successor must start from sealed B127 after');
   assert.deepEqual(actual, successor.after, 'entire successor row must match');
@@ -99,4 +134,18 @@ test('one exact biological successor; mutation of any single field is rejected',
   assert.throws(()=>verify(rows),undefined,'citation-only reversal rejected');
   rows[i]=old;
   verify(rows);
+});
+
+test('Actinotia author-correction successor permits only exact row and preserves sealed citation',()=>{
+  const rows=read('../normalized_data/hostplants.csv');
+  const i=rows.findIndex(x=>x.record_id===actinotiaSuccessor.after.record_id);
+  const saved=rows[i]; assert.deepEqual(saved,actinotiaSuccessor.after);
+  for(const key of Object.keys(saved)){
+    rows[i]={...saved,[key]:actinotiaSuccessorFields.includes(key)?actinotiaSuccessor.before[key]:saved[key]+'-tampered'};
+    assert.throws(()=>verify(rows),undefined,key);
+  }
+  const historical=changes.find(x=>x.after.record_id===saved.record_id);
+  rows[i]={...saved,reference:historical.before.reference};
+  assert.throws(()=>verify(rows));
+  rows[i]=saved; verify(rows);
 });

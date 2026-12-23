@@ -1,0 +1,74 @@
+[
+  {
+    "before": {
+      "record_id": "note-batch-b-007-ecology",
+      "insect_id": "species-22154",
+      "note_type": "生態情報",
+      "content": "成虫はカシ類などの立木で見つかる。寄主植物は未知とされる。",
+      "reference": "日本産カミキリムシ",
+      "page": "468",
+      "year": "2007"
+    },
+    "after": {
+      "record_id": "note-batch-b-007-ecology",
+      "insect_id": "species-22154",
+      "note_type": "生態情報",
+      "content": "成虫はカシ類などの立枯木で見つかる。寄主植物は未知とされる。",
+      "reference": "日本産カミキリムシ",
+      "page": "468",
+      "year": "2007"
+    },
+    "status": "clear_original_condition",
+    "printed_page": 468,
+    "source_evidence": "p468ベニボシカミキリ種本文は成虫はカシ類などの立枯木で発見される。現行立木は枯死条件を欠落。",
+    "mirror_exact": true
+  },
+  {
+    "before": {
+      "record_id": "note-batch-b-004-ecology",
+      "insect_id": "species-22261",
+      "note_type": "生態情報",
+      "content": "成虫はリョウブ・ノリウツギなどの花に集まり、針葉樹の立木や伐採木に飛来する。",
+      "reference": "日本産カミキリムシ",
+      "page": "411",
+      "year": "2007"
+    },
+    "after": {
+      "record_id": "note-batch-b-004-ecology",
+      "insect_id": "species-22261",
+      "note_type": "生態情報",
+      "content": "成虫はリョウブ・ノリウツギなどの花に集まり、針葉樹の立枯木や伐採木に飛来する。",
+      "reference": "日本産カミキリムシ",
+      "page": "411",
+      "year": "2007"
+    },
+    "status": "clear_original_condition",
+    "printed_page": 411,
+    "source_evidence": "p411同種 Bellamira regalis 原典「針葉樹の立枯木や伐採木に飛来する。」。現行立木は枯死条件欠落。",
+    "mirror_exact": true
+  },
+  {
+    "before": {
+      "record_id": "note-kamikiri-a-003-ecology",
+      "insect_id": "species-22477",
+      "note_type": "生態情報",
+      "content": "成虫はカラマツの天然林の生木に見られ、樹皮下に潜むことがある。低標高地のカラマツ造林地でも確認されている。",
+      "reference": "日本産カミキリムシ",
+      "page": "351",
+      "year": "2007"
+    },
+    "after": {
+      "record_id": "note-kamikiri-a-003-ecology",
+      "insect_id": "species-22477",
+      "note_type": "生態情報",
+      "content": "成虫は天然のカラマツの生木に見られ、樹皮下に潜むことがある。低標高地のカラマツ造林地でも確認されている。",
+      "reference": "日本産カミキリムシ",
+      "page": "351",
+      "year": "2007"
+    },
+    "status": "clear_original_typo",
+    "printed_page": "350–351",
+    "source_evidence": "p351の本文はカラマツの天然木の生木に見られる。現行の天然林は誤読。",
+    "mirror_exact": true
+  }
+]

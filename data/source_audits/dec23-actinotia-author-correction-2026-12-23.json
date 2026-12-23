@@ -1,0 +1,74 @@
+{
+  "base": "c55450dda903e8a89f4341b13a65db530b32142f",
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-913321",
+        "insect_id": "species-5920",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-134-ogi-1986b p. 143",
+        "notes": "食草としてHypericum erectus（オトギリソウ、オトギリソウ科）を記録"
+      },
+      "after": {
+        "record_id": "hostplant-913321",
+        "insect_id": "species-5920",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-134-ogi-1986b p. 143",
+        "notes": "1985年8月1日、北海道苫小牧市錦岡でオトギリソウにいた幼虫1頭を採集、8月24日雄1頭が羽化。前年8月13日にも同種幼虫を採集し蛹で越冬後、翌年5月21日に雄1頭羽化。旧報の別種誤同定を訂正した原報（小木1986 p.143）。"
+      },
+      "status": "verified_source_precision",
+      "page": "134:143",
+      "evidence": "明示食草、採集・飼育羽化は有り、摂食部位・直接摂食の観察は明記されない。",
+      "url": "https://publ.moth.jp/tsushin/101-150/jhj134.pdf#page=15",
+      "referenceContext": "Both old and corrected primary reports retained; notes distinguish the author’s explicit 1986 correction from the separate 1985 and 1984 observations."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913285",
+        "insect_id": "species-5920",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1983)",
+        "notes": "オトギリソウ（オトギリソウ科）を食草として確認 / 推定されていたが実際の観察例は初めて"
+      },
+      "after": {
+        "record_id": "hostplant-913285",
+        "insect_id": "species-5921",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-121-ogi-1983 p. 335; ga-tsushin-134-ogi-1986b p. 143",
+        "notes": "1982年9月5日、北海道苫小牧市明野でオトギリソウの根際から終齢幼虫5頭を採集し、1頭が10月10日に羽化（小木1983 p.335）。小木1986 p.143にてコモクメヨトウと訂正。根際は幼虫の採集位置で、摂食部位の明記はない。"
+      },
+      "status": "author_explicit_misattribution_correction",
+      "page": "121:335;134:143",
+      "evidence": "1986年の著者自身が1983年のA. polyodonをA. intermediataに訂正。両種の寄主植物は同じと明記。species-5921には標準図鑑IIの別出典 #003958 があり、同一原報の既存独立行なし。移管は親承認まで行わない。",
+      "url": "https://publ.moth.jp/tsushin/101-150/jhj134.pdf#page=15",
+      "referenceContext": "Both old and corrected primary reports retained; notes distinguish the author’s explicit 1986 correction from the separate 1985 and 1984 observations.",
+      "originalSourceUrl": "https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=7",
+      "correctionSourceUrl": "https://publ.moth.jp/tsushin/101-150/jhj134.pdf#page=15"
+    }
+  ],
+  "linkedBeforeRaw": [
+    "hostplant-003957,species-5920,オトギリソウ,オトギリソウ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r",
+    "hostplant-003958,species-5921,オトギリソウ,オトギリソウ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r",
+    "hostplant-904775,species-5920,ヤツガタケアザミ,キク科,野外（国内）,花,成虫,花を訪れる蛾たち　知られざる姿を求めて,\r",
+    "hostplant-904776,species-5921,セイタカアワダチソウ,キク科,野外（国内）,花,成虫,花を訪れる蛾たち　知られざる姿を求めて,\r",
+    "hostplant-904777,species-5921,アセビ,ツツジ科,野外（国内）,花,成虫,花を訪れる蛾たち　知られざる姿を求めて,\r",
+    "hostplant-913285,species-5920,オトギリソウ,オトギリソウ科,,,,小木広行 (1983),オトギリソウ（オトギリソウ科）を食草として確認 / 推定されていたが実際の観察例は初めて\r",
+    "hostplant-913321,species-5920,オトギリソウ,オトギリソウ科,,,,ga-tsushin-134-ogi-1986b p. 143,食草としてHypericum erectus（オトギリソウ、オトギリソウ科）を記録\r"
+  ]
+}
