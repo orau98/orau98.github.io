@@ -1,6 +1,6 @@
 import fs from 'node:fs';import test from 'node:test';import assert from 'node:assert/strict';import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
-import {getReferenceMetaList,getCompactReferenceMeta,getSourceLink} from '../src/utils/sourceLinks.js';
+import {getReferenceMetaList,getSourceLink} from '../src/utils/sourceLinks.js';
 const bytes=fs.readFileSync('data/source_audits/dec23-actinotia-author-correction-2026-12-23.json');
 const fixture=JSON.parse(bytes),changes=fixture.changes;
 const input=fs.readFileSync('normalized_data/hostplants.csv');
