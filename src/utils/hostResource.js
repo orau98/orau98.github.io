@@ -53,6 +53,9 @@ export const NON_PLANT_RESOURCE_NAMES = new Set([
   '毛織物',
   'シリアル食品',
   '食用の豆類',
+  // Sakabe (1988), 蛾類通信 148 p. 365: this named lichen is cocoon
+  // material / inferred food, not a plant host. Keep the exact name only.
+  'オオキゴケ',
   ...RECLASSIFIED_NON_PLANT_RESOURCE_NAMES,
 ]);
 
