@@ -42,14 +42,20 @@ const Footer = ({ locale = 'ja' }) => {
         { to: '/plant/', label: '植物から昆虫を逆引き検索' },
         { to: localizePath('/quiz', locale), label: '4択クイズ' },
       ];
-  const hubLink = (segment, label) => ({
-    // 日本語の名前一覧は、検索画面へ置き換わる旧metaハブではなく
-    // 各分類の全詳細へたどれるHTML一覧を使う。
-    href: isEnglish
-      ? `${import.meta.env.BASE_URL}${metaBase}/${segment}/index.html`
-      : `${import.meta.env.BASE_URL}sitemap/${segment}/`,
-    label,
-  });
+  const hubLink = (segment, label) => {
+    // 英語の旧分類metaハブは全部同じ昆虫検索へ統合され、分類が消える。
+    // 既存の検索パラメータで該当分類の結果へ直接進む。
+    if (isEnglish && segment !== 'plant') {
+      return { href: `${import.meta.env.BASE_URL}en/moth/?tab=insects&igroup=${segment}`, label };
+    }
+    // 日本語は全詳細へたどれる分類別静的一覧を使う。
+    return {
+      href: isEnglish
+        ? `${import.meta.env.BASE_URL}${metaBase}/${segment}/index.html`
+        : `${import.meta.env.BASE_URL}sitemap/${segment}/`,
+      label,
+    };
+  };
   const utilityLinks = isEnglish
     ? [
         { href: `${import.meta.env.BASE_URL}sitemap.html`, label: 'Sitemap' },
@@ -115,7 +121,7 @@ const Footer = ({ locale = 'ja' }) => {
             {isEnglish ? 'Report an error / Contact' : '誤りの報告・お問い合わせ'}
           </a>
           <StaticPageLink
-            href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}`}
+            href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}${isEnglish ? '#english' : ''}`}
             className="inline-flex min-h-[32px] items-center text-slate-700 hover:underline dark:text-slate-200"
           >
             {isEnglish ? 'About this site / Privacy policy' : 'サイトについて・プライバシーポリシー'}

@@ -16,11 +16,14 @@ const NotFoundPage = ({ locale = 'ja' }) => {
     event.preventDefault();
     const term = query.trim();
     if (!term) return;
-    navigate(`${localizePath('/', locale)}?q=${encodeURIComponent(term)}`);
+    const tab = event.nativeEvent.submitter?.value === 'plants' ? 'plants' : 'insects';
+    navigate(`${localizePath('/', locale)}?tab=${tab}&q=${encodeURIComponent(term)}`);
   };
 
   useEffect(() => {
     const prevTitle = document.title;
+    const prevLang = document.documentElement.getAttribute('lang');
+    document.documentElement.setAttribute('lang', isEnglish ? 'en' : 'ja');
     const robots = document.querySelector('meta[name="robots"]');
     const prevRobots = robots ? robots.getAttribute('content') : null;
     // 親Appのrobotsメタeffect（location変化時にINDEXへ更新する）が
@@ -37,6 +40,8 @@ const NotFoundPage = ({ locale = 'ja' }) => {
 
     return () => {
       document.title = prevTitle;
+      if (prevLang === null) document.documentElement.removeAttribute('lang');
+      else document.documentElement.setAttribute('lang', prevLang);
       if (typeof window !== 'undefined') {
         window.__SEO_FORCE_NOINDEX__ = prevForceNoindex;
       }
@@ -66,7 +71,7 @@ const NotFoundPage = ({ locale = 'ja' }) => {
           </p>
         )}
         {/* その場で再検索できる回復動線 */}
-        <form onSubmit={handleSearchSubmit} className="mb-6 flex items-center justify-center gap-2">
+        <form onSubmit={handleSearchSubmit} className="mb-6 flex flex-col sm:flex-row items-center justify-center gap-2">
           <label htmlFor="notfound-search" className="sr-only">
             {isEnglish ? 'Search insects and plants' : '昆虫・植物を検索'}
           </label>
@@ -78,9 +83,14 @@ const NotFoundPage = ({ locale = 'ja' }) => {
             placeholder={isEnglish ? 'Search insects or plants…' : '昆虫名・植物名で検索…'}
             className="w-full max-w-xs rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-700 focus:border-transparent focus:ring-2 focus:ring-emerald-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200"
           />
-          <button type="submit" className="ui-btn ui-btn-primary shrink-0">
-            {isEnglish ? 'Search' : '検索'}
-          </button>
+          <div className="flex flex-wrap justify-center gap-2 shrink-0">
+            <button type="submit" value="insects" className="ui-btn ui-btn-primary">
+              {isEnglish ? 'Search insects' : '昆虫を検索'}
+            </button>
+            <button type="submit" value="plants" className="ui-btn ui-btn-secondary">
+              {isEnglish ? 'Search plants' : '植物を検索'}
+            </button>
+          </div>
         </form>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link to={localizePath('/', locale)} className="ui-btn ui-btn-primary">

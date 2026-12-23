@@ -519,9 +519,16 @@ async function checkPage(browser, origin, page, viewport) {
       if (await redundant.count() > 0) problems.push('回答済みの選択肢と同じ情報を繰り返し表示している');
       const detailsToggle = tab.getByRole('button', { name: /^(詳しい記録を見る|詳細を閉じる)$/ });
       if (await detailsToggle.count() !== 0) problems.push('クイズの回答欄に重複する詳細ボタンが表示される');
-      for (const name of ['昆虫ページへ', '植物ページへ']) {
-        if (await tab.getByRole('link', { name, exact: true }).count() !== 1) {
+      for (const name of ['昆虫ページへ（別タブ）', '植物ページへ（別タブ）']) {
+        const link = tab.getByRole('link', { name, exact: true });
+        if (await link.count() !== 1) {
           problems.push(`クイズの回答欄に「${name}」が1件だけ表示されない`);
+          continue;
+        }
+        const target = await link.getAttribute('target');
+        const rel = (await link.getAttribute('rel') || '').split(/\s+/);
+        if (target !== '_blank' || !rel.includes('noopener') || !rel.includes('noreferrer')) {
+          problems.push(`クイズ進捗を残す「${name}」の別タブ指定がない`);
         }
       }
       await tab.getByRole('button', { name: '次の問題' }).click();
