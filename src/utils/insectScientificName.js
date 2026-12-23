@@ -213,6 +213,8 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Original species spelling correction: technical historical routes, not biological synonyms.
+  'species-2988': { names: ["Parapediasia teterella (Zincken, 1821)", "Parapediasia teterella"], metaSlug: "parapediasia-teterella" },
   // Original nomenclatural authorship/date corrections: technical historical routes, not biological synonyms.
   'species-1931': { names: ["Aterpia flavipunctana (Christoph, 1881)"] },
   'species-1966': { names: ["Pseudohedya gradana (Christoph, 1881)"] },
