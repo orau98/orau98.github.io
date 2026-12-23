@@ -14,7 +14,7 @@ function verify(list){
  for(const x of changes)assert.deepEqual(list.find(r=>r.record_id===x.after.record_id),x.after);
 }
 test('published explicit 1986 correction of 1983 misidentification preserves exactly seven existing records and IDs',()=>{
- assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'9c714a253975a7b898be88ea4c72f6464cdf22da017c0bbb60ef1c6ea440a6b4');
+ assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'ffef279e61d6c563da4975a27a2d717c510a4d53ad017914e32c8da01fccc575');
  assert.deepEqual(input,fs.readFileSync('public/hostplants.csv'));verify(rows);
  const correction=changes.find(x=>x.after.record_id==='hostplant-913285').after;
  assert.equal(correction.insect_id,'species-5921');assert.equal(correction.plant_part,'');assert.equal(correction.life_stage,'幼虫');

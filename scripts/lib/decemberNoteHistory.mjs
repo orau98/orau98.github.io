@@ -269,6 +269,32 @@ function additionalOriginalNoteLedger() {
   assert.equal(new Set(ledger.changes.map(c=>c.id)).size,2);
   return ledger.changes;
 }
+// The three later original-image ecology corrections supersede historical
+// note content only. Verify all current columns before projecting the sealed
+// predecessor; never rewrite the current CSV or accept a rolled-back row.
+function kamikiriThreeLedger() {
+  const raw = fs.readFileSync(new URL('../../data/source_audits/dec23-kamikiri-notes-three-2026-12-23.json', import.meta.url));
+  assert.equal(sha(raw), 'c0cd95f358fed92fe29c9383cc9ae033a8eb5af2994f994813222b50a4a66a2d',
+    'Kamikiri three successor ledger changed');
+  const changes = JSON.parse(raw);
+  assert.equal(changes.length, 3);
+  assert.equal(new Set(changes.map(({ before }) => before.record_id)).size, 3);
+  return changes;
+}
+export function notesBeforeKamikiriThree(current) {
+  const changes = kamikiriThreeLedger();
+  const prior = new Map(current);
+  for (const { before, after, source_evidence } of changes) {
+    const id = before.record_id;
+    assert.ok(id && source_evidence, id);
+    assert.deepEqual(Object.keys(before).sort(), ['content','insect_id','note_type','page','record_id','reference','year']);
+    assert.notEqual(before.content, after.content, id);
+    assert.deepEqual(after, { ...before, content: after.content }, id);
+    assert.deepEqual(current.get(id), after, 'Kamikiri three note successor mismatch: ' + id);
+    prior.set(id, { ...before });
+  }
+  return prior;
+}
 // Citation-only successors preserve the sealed source-note history. Require
 // the complete 22-row successor, not a permissive old/new reference alias.
 export function notesBeforeCitation188(current) {
@@ -292,7 +318,7 @@ export function notesBeforeCitation188(current) {
   return prior;
 }
 export function notesBeforeContinuingOriginal(current) {
-  current = notesBeforeCitation188(current);
+  current = notesBeforeCitation188(notesBeforeKamikiriThree(current));
   const additional=restoreExactNextNotes(current,additionalOriginalNoteLedger());
   const notes=restoreExactNextNotes(restoreExactNextNotes(additional,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
@@ -391,8 +417,14 @@ export function kamikiriNoteHistory(rows) {
   const entries = loadBatch('kam-1066');
   const ids = new Set(entries.map(row => row.row_id));
   const target = rows.filter(row => ids.has(row.record_id));
-  const notes = new Map(target.map(row => [row.record_id, row]));
+  let notes = new Map(target.map(row => [row.record_id, row]));
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
+  const threeChanges = kamikiriThreeLedger();
+  // Preserve genuinely historical July pending inputs, but a partial
+  // later successor (one or two updated rows) must fail closed.
+  const hasThreeSuccessor = threeChanges.some(({ after }) =>
+    notes.has(after.record_id) && encode(notes.get(after.record_id)) === encode(after));
+  if (hasThreeSuccessor) notes = notesBeforeKamikiriThree(notes);
   const fingerprint = population(notes);
   if (fingerprint === '0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf') return null;
   // Only the complete and independently authenticated new successor may
@@ -405,6 +437,7 @@ export function kamikiriNoteHistory(rows) {
     const stage=verifyBatch('kam-1066',entries,previous);
     assert.equal(population(stage.prior),'0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
     for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
+    if (hasThreeSuccessor) for (const { after } of threeChanges) stage.approved.set(after.record_id, after);
     return stage;
   }
   if (notes.size < entries.length) {

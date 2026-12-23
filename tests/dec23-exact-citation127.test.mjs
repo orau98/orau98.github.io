@@ -54,7 +54,7 @@ const actinotiaSuccessor = {
     "plant_part": "",
     "life_stage": "幼虫",
     "reference": "ga-tsushin-134-ogi-1986b p. 143",
-    "notes": "1985年8月1日、北海道苫小牧市錦岡でオトギリソウにいた幼虫1頭を採集、8月24日雄1頭が羽化。前年8月13日にも同種幼虫を採集し蛹で越冬後、翌年5月21日に雄1頭羽化。旧報の別種誤同定を訂正した原報（小木1986 p.143）。"
+    "notes": "1985年8月1日、北海道苫小牧市錦岡でオトギリソウにいた幼虫1頭を採集、8月24日雄1頭が羽化 / 前年8月13日にも同種幼虫を採集し蛹で越冬後、翌年5月21日に雄1頭羽化 / 旧報の別種誤同定を訂正した原報（小木1986 p.143）"
   }
 };
 const actinotiaSuccessorFields = ['observation_type','life_stage','notes'];
