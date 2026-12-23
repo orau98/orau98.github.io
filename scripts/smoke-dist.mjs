@@ -1212,9 +1212,23 @@ const kunugiPlantMetaHtml = readPublicText(path.join('meta', 'plant', 'クヌギ
 const kunugiInsectSearchHref = '/?tab=insects&amp;q=%E3%82%AF%E3%83%8C%E3%82%AE';
 assert(
   kunugiPlantMetaHtml.includes(kunugiInsectSearchHref) &&
-    kunugiPlantMetaHtml.includes('この植物を利用する昆虫を見る') &&
-    kunugiPlantMetaHtml.includes('関連昆虫を図鑑で見る'),
-  'plant profiles must continue into the SPA insect results for that host plant',
+    kunugiPlantMetaHtml.includes('この植物に関わる昆虫を見る') &&
+    kunugiPlantMetaHtml.includes('関連昆虫を図鑑で見る') &&
+    kunugiPlantMetaHtml.includes('data-plant-relation="collection"') &&
+    kunugiPlantMetaHtml.includes('採集記録は摂食を示しません。'),
+  'mixed plant profiles must link to the SPA insect results and distinguish collection from feeding',
+);
+assert(
+  !kunugiPlantMetaHtml.includes('この植物を利用する昆虫を見る'),
+  'a mixed plant profile must not label every association as plant use',
+);
+const inePlantMetaHtml = readPublicText(path.join('meta', 'plant', 'イネ.html'));
+assert(
+  inePlantMetaHtml.includes('/?tab=insects&amp;q=%E3%82%A4%E3%83%8D') &&
+    inePlantMetaHtml.includes('この植物を利用する昆虫を見る') &&
+    inePlantMetaHtml.includes('関連昆虫を図鑑で見る') &&
+    !inePlantMetaHtml.includes('data-plant-relation="collection"'),
+  'a plant profile with feeding records only must retain its precise use label and SPA search link',
 );
 assert(
   !kunugiPlantMetaHtml.includes('/?tab=plants&amp;q=%E3%82%AF%E3%83%8C%E3%82%AE'),
