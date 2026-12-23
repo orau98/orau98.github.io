@@ -1,0 +1,109 @@
+{
+  "base_tree": "b89d4d020eff56ce4ed8135b73b402b2004a64f5",
+  "base_profile_blob": "1531146e00459deab42b3608d955d770138045ed",
+  "counts": {
+    "modified": 2
+  },
+  "changes": [
+    {
+      "id": "plant-profile-002990",
+      "before": {
+        "profile_id": "plant-profile-002990",
+        "plant_name": "エゾノギシギシ",
+        "scientific_name": "Rumex obtusifolius",
+        "family": "タデ科",
+        "family_latin": "POLYGONACEAE",
+        "genus_jp": "ギシギシ属",
+        "genus_scientific": "Rumex",
+        "habit": "多年草",
+        "height": "50-130cm",
+        "flower_period": "5～8月",
+        "distribution": "ヨーロッパ原産。南千島・北海道～九州でふつうに見られ、世界中に広く帰化している",
+        "habitat": "荒れ地や林縁、畑地など、幅広い環境に生える多年生の帰化植物",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "178",
+        "source": "日本の野生植物 第2巻",
+        "page": "90",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002990",
+        "plant_name": "エゾノギシギシ",
+        "scientific_name": "Rumex obtusifolius",
+        "family": "タデ科",
+        "family_latin": "POLYGONACEAE",
+        "genus_jp": "ギシギシ属",
+        "genus_scientific": "Rumex",
+        "habit": "多年草",
+        "height": "50-130cm",
+        "flower_period": "5～8月",
+        "distribution": "ヨーロッパ原産。南千島・北海道～九州でふつうに見られ、世界中に広く帰化している",
+        "habitat": "荒れ地や牧草地、畑地など、幅広い環境に生える多年生の帰化植物",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "178",
+        "source": "日本の野生植物 第2巻",
+        "page": "90",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "evidence": {
+        "title": "日本の野生植物 第2巻",
+        "printed_page": 178,
+        "pdf_page": 90,
+        "exact": "荒れ地や牧草地，畑地などに生える多年生の帰化植物",
+        "image_sha256": "9cf0888e03eb98ffa6ec711748978e0e76c973bb015bf58126e2c1a380351c17"
+      }
+    },
+    {
+      "id": "plant-profile-002106",
+      "before": {
+        "profile_id": "plant-profile-002106",
+        "plant_name": "ツルマオ",
+        "scientific_name": "Pouzolzia hirta",
+        "family": "イラクサ科",
+        "family_latin": "URTICACEAE",
+        "genus_jp": "ツルマオ属",
+        "genus_scientific": "Pouzolzia",
+        "habit": "茎が長く地をはってつる状になる多年草",
+        "height": "茎の先は高さ約30 cm",
+        "flower_period": "9～10月",
+        "distribution": "本州（静岡県・紀伊半島南部・中国地方）・屋久島・種子島～琉球、中国（中南部）・台湾・東南アジア・インドに分布",
+        "habitat": "暖地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "517",
+        "source": "日本の野生植物 第1巻",
+        "page": "259",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002106",
+        "plant_name": "ツルマオ",
+        "scientific_name": "Pouzolzia hirta",
+        "family": "イラクサ科",
+        "family_latin": "URTICACEAE",
+        "genus_jp": "ツルマオ属",
+        "genus_scientific": "Pouzolzia",
+        "habit": "茎が長く地をはってつる状になる多年草",
+        "height": "茎の先は高さ約30 cm",
+        "flower_period": "9～10月",
+        "distribution": "本州（静岡県・紀伊半島南部・中国地方）・屋久島・種子島～琉球、中国（中南部）・台湾・東南アジア・インドに分布",
+        "habitat": "湿地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "517",
+        "source": "日本の野生植物 第1巻",
+        "page": "259",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "evidence": {
+        "title": "日本の野生植物 第1巻",
+        "printed_page": 517,
+        "pdf_page": 259,
+        "exact": "湿地に生える多年草",
+        "image_sha256": "05ef1039baf610b7d3fc1df12b8e68404c5dad0ea2756362b1f3ce5c10a3152b"
+      }
+    }
+  ]
+}
