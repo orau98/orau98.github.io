@@ -1323,7 +1323,7 @@ async function generateEnglishMetaPages() {
   const legacyPlantNoindexPaths = new Set();
   // Former URLs of previously nonindexable bark beetle records stay nonindexable.
   const legacyInsectNoindexPaths = new Set();
-  const preserveNoindexInsectHistoryIds = new Set(['species-SC207', 'species-SC032', 'species-SC072']);
+  const preserveNoindexInsectHistoryIds = new Set(['species-SC207', 'species-SC032', 'species-SC072', 'species-22364', 'species-22415', 'species-22538', 'species-23070', 'species-22242', 'species-21893']);
   let legacyRedirectConflicts = 0;
   let legacyRedirectWriteSkips = 0;
   const queueLegacyRedirect = (routePath, targetPath, title, redirectKind = '') => {
