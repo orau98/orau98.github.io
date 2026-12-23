@@ -1,3 +1,4 @@
+import {projectBlank40ToPriorCsv} from './helpers/plantBlank40History.mjs';
 import {projectBoundary3ToPriorCsv} from './helpers/plantBoundary3History.mjs';
 import {projectAceram13Predecessor} from '../scripts/lib/aceram13History.mjs';
 import test from 'node:test';
@@ -27,7 +28,7 @@ test('13 original longhorn name-component corrections keep all raw linked rows, 
  }
  for(const [path,hex] of Object.entries(fixture.non_target_raw_sha256)){
   const raw=read('../'+path);
-  const prior=path==='normalized_data/plant_profiles.csv'?projectBoundary3ToPriorCsv(raw):raw;
+  const prior=path==='normalized_data/plant_profiles.csv'?projectBoundary3ToPriorCsv(projectBlank40ToPriorCsv(raw)):raw;
   assert.equal(createHash('sha256').update(prior).digest('hex'),hex,path);
  }
  const jezo=by.get('species-23070');assert.equal(jezo.species,'nubilis');assert.equal(jezo.author,'Matsushita');
