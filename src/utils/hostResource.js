@@ -52,9 +52,16 @@ export const isPlantHostRecord = (record) =>
 
 // 採集先が植物であることは、摂食・訪花を意味しない。出典の明示区分だけを
 // 認識し、備考に「採集」があるだけの別区分は変更しない。
+// Explicit source roles for plant associations that do not demonstrate feeding.
+const NON_FEEDING_PLANT_TYPES = new Set(['採集植物', '産卵植物']);
+export const getNonFeedingPlantType = (record) => {
+  const type = String(typeof record === 'string' ? record : record?.observationType || record?.observation_type || '')
+    .normalize('NFKC').trim();
+  return NON_FEEDING_PLANT_TYPES.has(type) ? type : '';
+};
+
 export const isCollectionPlantRecord = (record) =>
-  Boolean(record && String(record.observationType || record.observation_type || '')
-    .normalize('NFKC').trim() === '採集植物'
+  Boolean(record && getNonFeedingPlantType(record)
     && (isPlantHostRecord(record) || isNamedDeadLeafRecord(record)));
 
 // 昆虫一覧と詳細で使う植物名から括弧内の科名だけを除く。部位などの注記は残す。

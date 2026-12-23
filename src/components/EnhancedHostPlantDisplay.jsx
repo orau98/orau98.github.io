@@ -1,5 +1,5 @@
 import { getPlantRecordRole, isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
-import { getCollectionPlantList, getCollectionPresentation } from '../utils/plantCollectionPresentation.js';
+import { getCollectionPlantList, getCollectionPresentation, getCollectionRecordLabel } from '../utils/plantCollectionPresentation.js';
 import React, { useId, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import SourceCitation, { SourceReferenceList } from './ui/SourceCitation';
@@ -308,14 +308,15 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {},
   const headingId = useId();
   const style = kind === 'flower' ? FLOWER_STYLE : HOST_STYLE;
   const isCollection = kind === 'collection';
-  const collectionText = getCollectionPresentation(locale);
+  const collectionText = getCollectionPresentation(locale, isCollection ? groups.flatMap(group => group.records) : []);
   const title = isCollection ? collectionText.insectHeading : kind === 'flower'
     ? (isEnglish ? 'Adult flower visits' : '成虫の訪花')
     : (isEnglish ? 'Host plants' : '食草・食樹');
 
   const summary = useMemo(() => buildPlantUseSummary(groups, {
     usageLabelOf: (record) => isCollection
-      ? getLifeStageLabel(record.lifeStage, isEnglish)
+      ? [record.observationType === '採集植物' ? '' : getCollectionRecordLabel(record, locale),
+        getLifeStageLabel(record.lifeStage, isEnglish)].filter(Boolean).join(isEnglish ? ' / ' : '・')
       : getUsageLabel(record, isEnglish),
     observationOf: (group) => {
       const evidence = groupObservationEvidence(group.records, isEnglish);
@@ -326,7 +327,7 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {},
       };
     },
     notesOf: (group) => getPublicHostPlantEvidenceNotes(group.records),
-  }), [groups, isCollection, isEnglish]);
+  }), [groups, isCollection, isEnglish, locale]);
 
   if (summary.plantCount === 0) return null;
 

@@ -18,6 +18,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-1',
+    url: 'https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view',
     references: ['神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)'],
     type: 'article',
     title: '日本産ハムシ科生態覚書 (1)',
@@ -29,6 +30,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-2',
+    url: 'https://drive.google.com/file/d/1adj-t2WBb_2HaWcvay7Gi7xLvLUlGOyu/view',
     references: ['神奈川虫報 (157): 日本産ハムシ科生態覚書 (2)'],
     type: 'article',
     title: '日本産ハムシ科生態覚書 (2)',
@@ -50,6 +52,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-4',
+    url: 'https://drive.google.com/file/d/1X_SIRZWD7p9eXdgErxMt-n66GhPptVH/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (4)',
     authors: ['滝沢 春雄'],
@@ -60,6 +63,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-5',
+    url: 'https://drive.google.com/file/d/1spCNwXgiP5OYw-GBRZvVRWC-NCNGESOY/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (5)',
     authors: ['滝沢 春雄'],
@@ -233,6 +237,7 @@ export const bibliography = [
   },
   {
     key: 'nihonsan-hamushi-seitai-obogaki',
+    url: 'https://drive.google.com/file/d/1MEtH7_TKIue3ZlE4wsr5GIBRnCUso_Y7/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (6)',
     authors: ['滝沢 春雄'],
@@ -253,6 +258,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-8',
+    url: 'https://drive.google.com/file/d/15E5qi-gbM3k0hHROwfNAjOgMrq5kwHAH/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (8)',
     authors: ['滝沢 春雄'],
@@ -2216,13 +2222,16 @@ export const bibliography = [
   },
   {
     key: 'sayabane-30-kunio-2017',
+    references: ['鈴木邦雄・南雅之 (2018)'],
     type: 'article',
     title: 'Geographical Distribution and Host Plants of Cryptocephalus perelegans Baly, 1873 and C. ohnoi Kimoto, 1983 (Chrysomelidae, Cryptocephalinae) in Japan',
     authors: ['Kunio Suzuki, Masayuki Minami'],
-    year: '2017',
+    year: '2018',
     journal: 'さやばね ニューシリーズ',
     issue: '30',
-    pages: '10-21'
+    pages: '10-21',
+    url: 'https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2830%29_10-21.pdf',
+    pageLinks: { 'p. 18': 'https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2830%29_10-21.pdf#page=9' }
   },
   {
     key: 'sayabane-30-hiroshi-2017',

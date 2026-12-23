@@ -74,7 +74,31 @@ test('all retained normalized host records preserve source metadata instead of f
       }
     }
   }
-  assert.ok(corrected.size <= 95, 'bounded original-evidence correction coverage');
+  assert.ok(corrected.size <= 95, 'bounded previous original-evidence correction coverage');
+  const nonfeeding = JSON.parse(fs.readFileSync(new URL('../data/source_audits/nonfeeding-roles-direct-2026-12-23.json', import.meta.url), 'utf8'));
+  const nonfeedingBlankIds = new Set();
+  for (const c of nonfeeding.changes) {
+    assert.deepEqual(byId.get(c.id), c.after, c.id);
+    if (!c.before.observation_type && c.after.observation_type && records.has(c.id)) {
+      assert.ok(!corrected.has(c.id), c.id);
+      nonfeedingBlankIds.add(c.id);
+      corrected.add(c.id);
+    }
+  }
+  assert.equal(nonfeedingBlankIds.size, 7, 'exact verified new nonfeeding coverage');
+  assert.ok(corrected.size <= 102, 'bounded historical plus nonfeeding original evidence');
+  const homonym = JSON.parse(fs.readFileSync(new URL('../data/source_audits/suzumushi-homonym-original-2026-12-23.json', import.meta.url), 'utf8'));
+  const butterfly = JSON.parse(fs.readFileSync(new URL('../data/source_audits/two-butterfly-independent-sources-2026-12-23.json', import.meta.url), 'utf8'));
+  const newEvidence = [homonym, ...butterfly.new_candidates];
+  assert.equal(newEvidence.length, 3);
+  for (const change of newEvidence) {
+    const id = change.after.record_id;
+    assert.deepEqual(byId.get(id), change.after, id);
+    assert.equal(change.before.observation_type, '', id);
+    assert.ok(change.after.observation_type && records.has(id) && !corrected.has(id), id);
+    corrected.add(id);
+  }
+  assert.ok(corrected.size <= 105, 'bounded historical plus exact recent source evidence');
   assert.ok(blanks + corrected.size > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
@@ -135,6 +159,11 @@ test('November literature records match the approved page evidence and stay dist
   for (const entry of approvedHosts) {
     const row = hostsById.get(entry.record_id);
     for (const field of ['insect_id', 'plant_name', 'plant_family', 'observation_type', 'plant_part', 'life_stage', 'reference']) {
+      if (entry.record_id === 'host-literature-20261124-018' && field === 'observation_type') {
+        assert.equal(entry[field], '野外（国内）', entry.record_id + ': sealed');
+        assert.equal(row[field], '産卵植物', entry.record_id + ': successor');
+        continue;
+      }
       assert.equal(row[field], entry[field], `${entry.record_id}: ${field}`);
     }
     assert.equal(row.notes, entry.approved_note, entry.record_id);

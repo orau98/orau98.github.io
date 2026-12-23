@@ -1,7 +1,7 @@
 import { buildInsectNameIndex } from './utils/insectNameIndex.js';
 import { formatFloraOccurrence } from './utils/floraOccurrences.js';
 import { getPlantRecordRole } from './utils/flowerVisitPlants.js';
-import { getCollectionPresentation } from './utils/plantCollectionPresentation.js';
+import { getCollectionPresentation, getCollectionRecordLabel } from './utils/plantCollectionPresentation.js';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import Papa from 'papaparse';
 import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
@@ -1085,7 +1085,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         ? `${decodedPlantName} - 植物相調査の記録 | 昆虫植物図鑑`
       : hasPlantProfileContent
         ? `${decodedPlantName} - 植物プロフィールと関連昆虫 | 昆虫植物図鑑`
-        : `${decodedPlantName} - 食草植物の詳細 | 昆虫植物図鑑`;
+        : resolvedPlantDetail?.collectionInsects?.length
+          ? `${decodedPlantName} - 植物の詳細と関連昆虫 | 昆虫植物図鑑`
+          : `${decodedPlantName} - 食草植物の詳細 | 昆虫植物図鑑`;
   const pageDesc = isFamily
     ? (isEnglish ? `${primaryPlantName}. Browse plants in this group and the insects linked to them.` : `${decodedPlantName}に属する植物${count}の一覧と、各植物を利用する昆虫情報。`)
     : isOrder
@@ -1099,7 +1101,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       : hasPlantProfileContent
         ? `${decodedPlantName}の形態・分布・類似種との見分け方（${familyLabel || '植物'}）と、当サイトに登録済みの関連昆虫・写真を掲載。`
         : resolvedPlantDetail?.collectionInsects?.length
-          ? `${decodedPlantName}に関わる昆虫情報（${familyLabel || '植物'}）。食草・訪花・採集の記録を区別して掲載。`
+          ? `${decodedPlantName}に関わる昆虫情報（${familyLabel || '植物'}）。食草・訪花・摂食未確認の記録を区別して掲載。`
           : `${decodedPlantName}を食草とする昆虫情報（${familyLabel || '植物'}）。関連する昆虫の一覧や写真ギャラリーを掲載。`;
   const canonicalPlantName = resolvedCanonicalName || decodedPlantName;
   // SEO 上の正規名。ビルド時の静的ページがこの名前で作られているときは、その名前を正規とする
@@ -1348,14 +1350,18 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     const collectionReferences = hasCollection ? [...new Set(matching
       .filter((row) => getPlantRecordRole(row) === 'collection')
       .flatMap((row) => String(row.reference || '').split(/[;；]/).map((source) => source.trim()).filter(Boolean)))] : [];
-    return [{ ...insect, path: buildInsectPath(insect, locale), hasHost, hasFlowerVisit, hasDeadLeaves, hasCollection, collectionReferences }];
+    const collectionObservationTypes = hasCollection ? [...new Set(matching.filter(row => getPlantRecordRole(row) === 'collection').map(row => row.observationType).filter(Boolean))] : [];
+    return [{ ...insect, path: buildInsectPath(insect, locale), hasHost, hasFlowerVisit, hasDeadLeaves, hasCollection, collectionReferences, collectionObservationTypes }];
   });
 
   const hostPlantInsects = classifiedInsects.filter(i => i.hasHost);
   const flowerVisitInsects = classifiedInsects.filter(i => i.hasFlowerVisit);
   const deadLeafInsects = classifiedInsects.filter(i => i.hasDeadLeaves);
   const collectionInsects = classifiedInsects.filter(i => i.hasCollection);
-  const collectionText = getCollectionPresentation(locale);
+  const collectionText = getCollectionPresentation(locale, [
+    ...collectionInsects.flatMap(insect => insect.collectionObservationTypes),
+    ...(resolvedPlantDetail?.collectionObservationTypes || []),
+  ]);
   const networkInsects = classifiedInsects.filter(i => i.hasHost || i.hasFlowerVisit);
 
   // 関連昆虫を「写真あり（カード表示）」と「写真なし（チップ表示）」に分ける
@@ -2386,6 +2392,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                   {collectionInsects.map((insect) => (
                     <li key={insect.id || insect.name} className="space-y-1">
                       <InsectNameChip insect={insect} locale={locale} />
+                      {insect.collectionObservationTypes.some(type => type !== '採集植物') && (
+                        <p className="text-xs text-ink-muted">{insect.collectionObservationTypes.map(type => getCollectionRecordLabel(type, locale)).filter(Boolean).join(isEnglish ? ' / ' : '・')}</p>
+                      )}
                       {insect.collectionReferences.length > 0 && (
                         <SourceCitation sources={insect.collectionReferences} isEnglish={isEnglish} />
                       )}
@@ -2475,7 +2484,9 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           )}
           {collectionInsects.length > 0 && (
             <a href="#collection-insects" data-plant-count="collection" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
-              {isEnglish ? `Collected ${collectionInsects.length}` : `採集 ${collectionInsects.length}種`}
+              {collectionText.summaryLabel
+                ? (isEnglish ? `${collectionText.summaryLabel} ${collectionInsects.length}` : `${collectionText.summaryLabel} ${collectionInsects.length}種`)
+                : (isEnglish ? `Collected ${collectionInsects.length}` : `採集 ${collectionInsects.length}種`)}
             </a>
           )}
           {bothInsectCount > 0 && (
@@ -2594,7 +2605,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         </div>
       </div>
 
-      {quizFocusHref && (
+      {quizFocusHref && hostPlantInsects.length > 0 && (
         <Link
           to={quizFocusHref}
           className="mt-6 inline-flex min-h-11 items-center px-1 text-sm text-slate-600 underline underline-offset-4 hover:text-emerald-800 dark:text-slate-300 dark:hover:text-emerald-200"
