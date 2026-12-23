@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { groupByPhoto, indexInsectsByName } from '../utils/relatedInsects.js';
+import { groupResolvedRelatedCards, resolveRelatedInsectGroups } from '../utils/relatedInsects.js';
 import { buildInsectPath } from '../utils/insectSlug';
 import { isEnglishLocale } from '../utils/locale';
 import { makeDetailLinkState } from '../utils/navState';
@@ -37,12 +37,12 @@ function togglePlant(setPlants, plant) {
 }
 
 // 開いた欄だけで写真候補を解決する。表示件数の切り替え時は結果を再利用する。
-function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc, locale, isExpanded, onToggle }) {
+function RelatedInsectCards({ entries, getImageCandidates, placeholderSrc, locale, isExpanded, onToggle }) {
   const location = useLocation();
   const isEnglish = isEnglishLocale(locale);
   const { withPhoto, withoutPhoto } = useMemo(
-    () => groupByPhoto(names, byName, getImageCandidates),
-    [names, byName, getImageCandidates],
+    () => groupResolvedRelatedCards(entries, getImageCandidates),
+    [entries, getImageCandidates],
   );
   const displayCount = isExpanded ? withPhoto.length : COLLAPSED_PHOTO_COUNT;
   const hiddenCount = Math.max(0, withPhoto.length - COLLAPSED_PHOTO_COUNT)
@@ -56,7 +56,7 @@ function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc,
           横スクロールはモバイルで操作しづらいため廃止 */}
       {withPhoto.length > 0 && (
         <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(150px,1fr))]">
-          {withPhoto.slice(0, displayCount).map(({ name: relatedMothName, insect: relatedMoth, candidates }) => {
+          {withPhoto.slice(0, displayCount).map(({ name: relatedMothName, insect: relatedMoth, candidates, disambiguated }) => {
             const primaryName = isEnglish
               ? getPrimaryEnglishName({
                   scientificName: relatedMoth.scientificName,
@@ -64,7 +64,7 @@ function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc,
                   fallback: relatedMothName,
                 })
               : relatedMothName;
-            const secondaryName = isEnglish ? buildJapaneseReferenceLabel(relatedMothName) : '';
+            const secondaryName = isEnglish ? buildJapaneseReferenceLabel(relatedMothName) : (disambiguated ? relatedMoth.scientificName : '');
             const primarySrc = candidates[0] || placeholderSrc;
 
             return (
@@ -124,7 +124,13 @@ function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc,
       {withoutPhoto.length > 0 && (
         <div>
           <div className="flex flex-wrap gap-2">
-            {withoutPhoto.slice(0, isExpanded ? withoutPhoto.length : COLLAPSED_CHIP_COUNT).map(({ name: relatedMothName, insect: relatedMoth }) => {
+            {withoutPhoto.slice(0, isExpanded ? withoutPhoto.length : COLLAPSED_CHIP_COUNT).map(({ name: relatedMothName, insect: relatedMoth, disambiguated }) => {
+              if (!relatedMoth) return (
+                <span key={`unresolved-${relatedMothName}`} className="inline-flex max-w-full flex-wrap items-center gap-1 rounded-xl border border-line px-3 py-2 text-[13px] text-ink-muted">
+                  {relatedMothName}
+                  <span className="text-xs">{isEnglish ? '(Species unresolved)' : '（同名別種・種不明）'}</span>
+                </span>
+              );
               const chipName = isEnglish
                 ? getPrimaryEnglishName({
                     scientificName: relatedMoth.scientificName,
@@ -137,7 +143,7 @@ function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc,
                   key={relatedMoth.id}
                   to={buildInsectPath(relatedMoth, locale)}
                   state={makeDetailLinkState(location)}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/80 bg-white px-3 py-2 text-[13px] font-medium text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 hover:shadow-md dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-blue-500 dark:hover:bg-blue-950/40 dark:hover:text-blue-300"
+                  className={`inline-flex ${disambiguated ? "max-w-full flex-wrap " : ""}items-center gap-1.5 rounded-xl border border-slate-200/80 bg-white px-3 py-2 text-[13px] font-medium text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 hover:shadow-md dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-blue-500 dark:hover:bg-blue-950/40 dark:hover:text-blue-300`}
                 >
                   <span
                     className={`h-2 w-2 flex-shrink-0 rounded-full ${typeDotClass(relatedMoth.type)}`}
@@ -146,6 +152,9 @@ function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc,
                   {isEnglish && relatedMoth.scientificName
                     ? formatInsectScientificNameReact(chipName)
                     : chipName}
+                  {!isEnglish && disambiguated && relatedMoth.scientificName && (
+                    <span className="min-w-0 break-words text-xs text-ink-muted">{formatInsectScientificNameReact(relatedMoth.scientificName, { allowWrap: true })}</span>
+                  )}
                 </Link>
               );
             })}
@@ -173,22 +182,19 @@ function RelatedInsectCards({ names, byName, getImageCandidates, placeholderSrc,
   );
 }
 
-const RelatedInsectsSection = ({ relatedMothsByPlant, allInsects, locale = 'ja', plantDetails = {} }) => {
+const RelatedInsectsSection = ({ relatedMothsByPlant, allInsects, locale = 'ja', plantDetails = {}, currentInsectId = null }) => {
   const isEnglish = isEnglishLocale(locale);
+  const resolvedGroups = useMemo(() => resolveRelatedInsectGroups(relatedMothsByPlant, allInsects, plantDetails, currentInsectId), [relatedMothsByPlant, allInsects, plantDetails, currentInsectId]);
   // 各植物の展開状態を管理（写真カードの「残りN種」・写真なしの全件表示）
   const [expandedPlants, setExpandedPlants] = useState(new Set());
   // 開いている植物のグループ。最初は先頭の1グループだけ開く
   // （以前は全グループが開いていて、オオミズアオではページの約6割を占め、同じ種が何度も出ていた）
-  const [openPlants, setOpenPlants] = useState(() => new Set(Object.keys(relatedMothsByPlant || {}).slice(0, 1)));
+  const [openPlants, setOpenPlants] = useState(() => new Set(Object.keys(resolvedGroups).slice(0, 1)));
   // 植物が多い種（アゲハは49件）では、植物の行だけでも長くなるので最初は8件まで
   const GROUP_LIMIT = 8;
   const [showAllGroups, setShowAllGroups] = useState(false);
-  const plantEntries = Object.entries(relatedMothsByPlant || {});
+  const plantEntries = Object.entries(resolvedGroups);
   const hasGroups = plantEntries.length > 0;
-  const byName = useMemo(
-    () => hasGroups ? indexInsectsByName(allInsects) : null,
-    [allInsects, hasGroups],
-  );
   const { placeholderSrc, getImageCandidates } = useInsectImageCandidates();
   if (!hasGroups) return null;
 
@@ -243,8 +249,7 @@ const RelatedInsectsSection = ({ relatedMothsByPlant, allInsects, locale = 'ja',
               <div id={panelId} hidden={!isOpen} className="space-y-4 pb-3">
                 {isOpen && (
                   <RelatedInsectCards
-                    names={relatedMothNames}
-                    byName={byName}
+                    entries={relatedMothNames}
                     getImageCandidates={getImageCandidates}
                     placeholderSrc={placeholderSrc}
                     locale={locale}

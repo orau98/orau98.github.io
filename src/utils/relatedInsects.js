@@ -1,5 +1,7 @@
 import { getPlantRecordRole } from './flowerVisitPlants.js';
 import { cleanPlantName, isCollectionPlantRecord } from './hostResource.js';
+import { normalizePlantKey, isUnambiguousPlantAlias } from './plantNameUtils.js';
+import { buildPlantCanonicalMaps } from './plantListMerge.js';
 
 function uniquePlantNames(values) {
   const names = values.map((value) => cleanPlantName(String(value || '')));
@@ -56,6 +58,61 @@ export function groupByPhoto(names, byName, getImageCandidates) {
     const candidates = getImageCandidates(insect);
     if (candidates.length) withPhoto.push({ name, insect, candidates });
     else withoutPhoto.push({ name, insect });
+  }
+  return { withPhoto, withoutPhoto };
+}
+
+// The reverse map stores display names, not IDs. For homonymous insects, use
+// the already loaded host evidence to avoid choosing an unrelated first ID.
+// A name with no proved matching candidate remains visible without a link.
+export function resolveRelatedInsectGroups(groups, insects, plantDetails = {}, currentId = null) {
+  if (!Object.keys(groups || {}).length) return {};
+  const byName = new Map();
+  for (const insect of insects || []) {
+    if (!byName.has(insect.name)) byName.set(insect.name, []);
+    byName.get(insect.name).push(insect);
+  }
+  const maps = buildPlantCanonicalMaps(plantDetails);
+  const plantKey = (name) => {
+    const base = name.match(/^([^の]+)の/)?.[1] || name;
+    const key = normalizePlantKey(base);
+    if (!isUnambiguousPlantAlias(base) || !isUnambiguousPlantAlias(key)) return key;
+    return maps.aliasToCanonical.get(base) || maps.aliasToCanonical.get(key) || maps.normalizedToCanonical.get(key) || key;
+  };
+  const hostKeysById = new Map();
+  const hostKeys = (insect) => {
+    if (!hostKeysById.has(insect.id)) hostKeysById.set(insect.id, new Set(getDetailHostNames(insect).map(plantKey)));
+    return hostKeysById.get(insect.id);
+  };
+  return Object.fromEntries(Object.entries(groups || {}).flatMap(([plant, names]) => {
+    const result = [];
+    const seen = new Set();
+    const target = plantKey(plant);
+    for (const name of names) {
+      const candidates = byName.get(name) || byName.get(name.replace(/類$/, '')) || [];
+      if (!candidates.length) continue;
+      const disambiguated = candidates.length > 1;
+      const matched = disambiguated ? candidates.filter(insect => hostKeys(insect).has(target)) : candidates;
+      if (disambiguated && !matched.length) {
+        result.push({ name, insect: null, disambiguated });
+      }
+      for (const insect of matched) {
+        if (insect.id === currentId || seen.has(insect.id)) continue;
+        seen.add(insect.id);
+        result.push({ name, insect, disambiguated });
+      }
+    }
+    return result.length ? [[plant, result]] : [];
+  }));
+}
+
+export function groupResolvedRelatedCards(entries, getImageCandidates) {
+  const withPhoto = [];
+  const withoutPhoto = [];
+  for (const entry of entries) {
+    const candidates = entry.insect ? getImageCandidates(entry.insect) : [];
+    if (candidates.length) withPhoto.push({ ...entry, candidates });
+    else withoutPhoto.push(entry);
   }
   return { withPhoto, withoutPhoto };
 }

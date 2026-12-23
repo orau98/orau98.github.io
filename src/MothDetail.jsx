@@ -362,8 +362,11 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
 
   const larvalHostPlants = React.useMemo(() => getDetailHostNames(moth), [moth]);
   const relatedMothsByPlant = React.useMemo(
-    () => moth && insectPartitionsReady ? groupRelatedInsects(larvalHostPlants, hostPlants, moth.name) : {},
-    [moth, insectPartitionsReady, larvalHostPlants, hostPlants],
+    () => moth && insectPartitionsReady ? groupRelatedInsects(
+      larvalHostPlants, hostPlants,
+      allInsects.some(insect => insect.name === moth.name && insect.id !== moth.id) ? null : moth.name,
+    ) : {},
+    [moth, insectPartitionsReady, larvalHostPlants, hostPlants, allInsects],
   );
 
   // SEO（メタ/カノニカル/パンくず）を共通フックで設定
@@ -1341,6 +1344,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               ) : <RelatedInsectsSection
                 relatedMothsByPlant={relatedMothsByPlant}
                 allInsects={allInsects}
+                currentInsectId={moth.id}
                 locale={locale}
                 plantDetails={plantDetails}
               />}
