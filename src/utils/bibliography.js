@@ -1465,6 +1465,7 @@ export const bibliography = [
     volume: '23',
     issue: '1',
     pages: '19-32',
+    pageLinks: { 'p. 24': 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=26' },
     url: 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=21'
   },
   {

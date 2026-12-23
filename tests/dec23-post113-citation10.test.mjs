@@ -1,3 +1,4 @@
+import {projectPages126Record} from './helpers/pages126-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -29,7 +30,8 @@ test('ten original citation successors after B113 remain exact and mirrors match
    assert.equal(rows[t].size,rs.length);
  }
  for(const e of edits){
-   const row=rows[e.table].get(e.afterRow.record_id);
+   const actual=rows[e.table].get(e.afterRow.record_id);
+   const row=e.afterRow.record_id==='host-ndl-literature-20261125-011'?projectPages126Record(actual):actual;
    check(e,row);
    assert.ok(getReferenceMetaList(row.reference).some(m=>m.link===e.afterMeta.link&&m.displayLabel===e.afterMeta.displayLabel));
    assert.ok(getReferenceMetaList(row.reference,{compact:true}).some(m=>JSON.stringify(m)===JSON.stringify(e.afterCompact)));
@@ -39,5 +41,17 @@ test('ten original citation successors after B113 remain exact and mirrors match
    assert.throws(()=>check(e,row,getReferenceMeta,x=>x===e.afterAtom?e.beforeCompact:getCompactReferenceMeta(x)));
    const field=e.table==='hostplants'?'notes':'content';
    assert.throws(()=>check(e,{...row,[field]:row[field]+' changed'}));
+ }
+});
+
+test('the sole later-page successor in the post113 ledger retains the complete historical row',()=>{
+ const id='host-ndl-literature-20261125-011';
+ const old=edits.find(e=>e.afterRow.record_id===id).afterRow;
+ const current=read('../normalized_data/hostplants.csv').find(r=>r.record_id===id);
+ assert.deepEqual(projectPages126Record(current),old);
+ assert.throws(()=>projectPages126Record(old));
+ for(const [field,value] of Object.entries(current)){
+   if(field==='record_id'){assert.notDeepEqual(projectPages126Record({...current,[field]:value+'__tampered__'}),old);continue;} // unrelated IDs cannot match the sealed row
+   assert.throws(()=>projectPages126Record({...current,[field]:value+'__tampered__'}));
  }
 });
