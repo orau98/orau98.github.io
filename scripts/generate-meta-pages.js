@@ -3,7 +3,7 @@ import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
 import { isCollectionPlantRecord, isPlantHostRecord, isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
 import {
-  collectionMetaLinksForInsect, collectionMetaPlantKeys, collectionMetaRecordsForPlant, makeStaticCollectionInsectIndex,
+  collectionMetaLinksForInsect, collectionMetaPlantKeys, getStaticPlantRelation, makeStaticCollectionInsectIndex,
   renderCollectionMetaSection,
 } from './lib/collectionMeta.mjs';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
@@ -1914,26 +1914,19 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const dataPlantName = originalPlantName || plantName;
   relatedInsects = uniqueInsects(relatedInsects);
   const plantDetail = getPlantDetailForMeta(dataPlantName);
-  const usageAliases = new Set(collectionMetaPlantKeys(dataPlantName, plantDetail, plantPageKey));
-  const normalizeUsageName = (name) => {
-    const key = plantPageKey(name);
-    return usageAliases.has(key) ? plantPageKey(dataPlantName) : key;
-  };
-  const usageById = new Map(relatedInsects.map((insect) => [insect.id, getPlantInsectUsage(insect, dataPlantName, normalizeUsageName)]));
-  const collectedIds = new Set();
+  const relationById = new Map(relatedInsects.map((insect) => [
+    insect.id, getStaticPlantRelation(insect, dataPlantName, plantDetail, plantPageKey),
+  ]));
+  const usageById = new Map([...relationById].map(([id, relation]) => [id, relation.usage]));
   const collectionEntries = relatedInsects.flatMap((insect) => {
-    const records = collectionMetaRecordsForPlant(insect, dataPlantName, plantDetail, plantPageKey);
+    const { records } = relationById.get(insect.id);
     if (!records.length) return [];
-    collectedIds.add(insect.id);
     return [{ name: insect.japaneseName, href: buildJapaneseInsectPath(insect, insect.type || 'moth'), records }];
   });
   const hostInsects = relatedInsects.filter((insect) => usageById.get(insect.id).host);
   const flowerInsects = relatedInsects.filter((insect) => usageById.get(insect.id).flower);
   const deadLeafInsects = relatedInsects.filter((insect) => usageById.get(insect.id).deadLeaf);
-  const plantUseInsects = relatedInsects.filter((insect) => {
-    const usage = usageById.get(insect.id);
-    return !collectedIds.has(insect.id) || usage.host || usage.flower || usage.deadLeaf;
-  });
+  const plantUseInsects = relatedInsects.filter((insect) => relationById.get(insect.id).isUse);
   const hasCollection = collectionEntries.length > 0;
   const collectionCopy = getCollectionPresentation('ja', collectionEntries.flatMap(entry => entry.records));
   const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `成虫の訪花記録${flowerInsects.length}種`,
@@ -3062,6 +3055,7 @@ async function generateMetaPages() {
     let plantCount = 0;
     let skippedPlants = 0;
     const collectionInsectsForDetail = makeStaticCollectionInsectIndex(insectPageQueue.map(({ insect }) => insect));
+    const plantRelatedInsectsMap = new Map();
     plantPageNames.forEach((plantName) => {
       // 古い和名キーを消さず、植物詳細が付く正規名側にも同じ採集証拠を加える。
       const detail = getPlantDetailForMeta(plantName);
@@ -3075,6 +3069,7 @@ async function generateMetaPages() {
         return;
       }
       plantCount++;
+      plantRelatedInsectsMap.set(plantName, insects);
       const safePlantName = plantName.replace(/[/\\?%*:|"<>]/g, '-');
       const plantEnSlug = plantNameToEnSlug.get(safePlantName) || null;
       const plantFamily = plantFamilyByKey.get(plantName) || getPlantDetailForMeta(plantName)?.family || '';
@@ -3310,7 +3305,7 @@ async function generateMetaPages() {
       plantIndexByFamily[family].push({ name: plantName, file: safePlantName });
     });
 
-    generateMetaIndexes({ insectIndexData, plantIndexByFamily, hostPlantsMap });
+    generateMetaIndexes({ insectIndexData, plantIndexByFamily, hostPlantsMap, plantRelatedInsectsMap });
   } catch (e) {
     console.warn('メタインデックス生成で警告:', e.message || e);
   }
@@ -3370,6 +3365,7 @@ function generateMetaIndexes(indexData) {
   const insectIndexData = (indexData && indexData.insectIndexData) || null;
   const plantIndexByFamily = (indexData && indexData.plantIndexByFamily) || null;
   const hostPlantsMap = (indexData && indexData.hostPlantsMap) || null;
+  const plantRelatedInsectsMap = indexData?.plantRelatedInsectsMap || hostPlantsMap;
 
   // 50音順比較
   const jaSort = (a, b) => a.localeCompare(b, 'ja');
@@ -3377,7 +3373,7 @@ function generateMetaIndexes(indexData) {
   // 蝶ハブでは、植物ページと蝶ページの双方が indexable な関係だけを逆引きに使う。
   // 件数は利用頻度ではなく、収録レコードにひもづく distinct な蝶ID数として数える。
   const buildButterflyHostPlantDirectory = () => {
-    if (!hostPlantsMap) return [];
+    if (!plantRelatedInsectsMap) return [];
     const butterflyDir = path.join(base, 'butterfly');
     const plantDir = path.join(base, 'plant');
     const butterflyIndexability = new Map();
@@ -3392,14 +3388,16 @@ function generateMetaIndexes(indexData) {
     };
     const plantsByFile = new Map();
 
-    hostPlantsMap.forEach((insects, plantName) => {
+    plantRelatedInsectsMap.forEach((insects, plantName) => {
       if (!isValidPlantName(plantName) || !Array.isArray(insects)) return;
+      const detail = getPlantDetailForMeta(plantName);
       const file = plantName.replace(/[/\\?%*:|"<>]/g, '-');
       if (!isGeneratedMetaPageIndexable(path.join(plantDir, `${file}.html`))) return;
 
       const butterflyIds = new Set(
         insects
-          .filter((insect) => insect?.type === 'butterfly' && insect?.id)
+          .filter((insect) => insect?.type === 'butterfly' && insect?.id
+            && getStaticPlantRelation(insect, plantName, detail, plantPageKey).isUse)
           .map((insect) => insect.id)
           .filter(isIndexableButterfly),
       );

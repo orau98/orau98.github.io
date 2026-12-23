@@ -10,7 +10,7 @@ import { buildHostPlantDataset, buildFlowerVisitPlantDataset } from '../scripts/
 import { getPlantUsage, getPlantInsectUsage } from '../scripts/lib/plantUsage.mjs';
 import { getQuizHostPlantRecords, buildQuizQuestions, QUIZ_MODES } from '../src/utils/quiz.js';
 import { getCollectionPresentation, getCollectionRecordLabel } from '../src/utils/plantCollectionPresentation.js';
-import { collectionMetaRecordsForPlant, renderCollectionMetaSection } from '../scripts/lib/collectionMeta.mjs';
+import { collectionMetaRecordsForPlant, getStaticPlantRelation, renderCollectionMetaSection } from '../scripts/lib/collectionMeta.mjs';
 
 const read = (file) => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const readCsv = (file) => Papa.parse(read(file), {header:true,skipEmptyLines:true}).data;
@@ -98,6 +98,10 @@ test('18 source roles only, protected feeding, canonical reverse, network/quiz i
     if(c.canonical_pair_preserved)assert(newDs.hostPlantsMap[canonical].includes(i.name),c.id);
     const sourceRecords=collectionMetaRecordsForPlant(i,canonical,newDs.plantDetails[canonical],x=>keyOf(x,newDs));
     assert(sourceRecords.some(x=>x.recordId===c.id),c.id);
+    const staticRelation=getStaticPlantRelation(i,canonical,newDs.plantDetails[canonical],x=>keyOf(x,newDs));
+    assert(staticRelation.records.some(x=>x.recordId===c.id),c.id);
+    assert.equal(staticRelation.isUse,c.canonical_pair_preserved,c.id);
+
     for(const locale of ['ja','en']){
       const rendered=renderCollectionMetaSection([{name:i.name,records:sourceRecords}],locale,'plant');
       assert(rendered.includes('data-plant-relation="collection"'),c.id);

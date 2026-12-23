@@ -1,4 +1,5 @@
 import { getPlantRecordRole } from '../../src/utils/flowerVisitPlants.js';
+import { getPlantInsectUsage } from './plantUsage.mjs';
 import { buildInsectNameIndex } from '../../src/utils/insectNameIndex.js';
 import { isEnglishLocale } from '../../src/utils/locale.js';
 import { getCollectionPlantList, getCollectionPresentation, getCollectionRecordLabel } from '../../src/utils/plantCollectionPresentation.js';
@@ -59,6 +60,21 @@ export function collectionMetaPlantKeys(plantName, detail, normalize) {
   return [...new Set([
     canonical, ...aliases.filter(isUnambiguousPlantAlias).map(normalize),
   ].filter(Boolean))];
+}
+
+// Both the plant profile and its directory use the same relationship rule.
+// A collection/oviposition-only association is related but not plant use.
+// A separate host/flower/dead-leaf record on the same plant is retained.
+export function getStaticPlantRelation(insect, plantName, detail = {}, normalize = value => value) {
+  const canonical = normalize(plantName);
+  const aliases = new Set(collectionMetaPlantKeys(plantName, detail, normalize));
+  const normalizeUsageName = (name) => {
+    const key = normalize(name);
+    return aliases.has(key) ? canonical : key;
+  };
+  const usage = getPlantInsectUsage(insect, plantName, normalizeUsageName);
+  const records = collectionMetaRecordsForPlant(insect, plantName, detail, normalize);
+  return { usage, records, isUse: !records.length || usage.host || usage.flower || usage.deadLeaf };
 }
 
 export function collectionPlantDetailsOnly(plantDetails = {}) {
