@@ -6,6 +6,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {collectGeneralNoteIssues} from '../scripts/lib/generalNoteQuality.mjs';
+import {additionalAphidSuccessor,aphidExact,projectAphidSuccessor} from './helpers/aphidNomenclatureSuccessor.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const configs={
  insects:['insect_id','78e587a621c7502c3ce681d5a54ae1ec5d0aa3dabf8b89c3ef5a0b2b7ee05c9c',47],
@@ -49,7 +50,7 @@ for(const [table,[idField,digest,count]] of Object.entries(configs)){
  assert.equal(ledger.changes.length,count);assert.equal(new Set(ledger.changes.map(c=>c.id)).size,count);
  function validate(list){
   const m=new Map(list.map(x=>[x[idField],x]));assert.equal(m.size,list.length);
-  for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);let actual=m.get(c.id);if(table==='insects'&&c.id===h824.id){assert.deepEqual(c.after,h824.before,'sealed H824 predecessor');assert.ok(exact(actual,h824.after),'sealed H824 exact successor');actual=h824.before;}if(table==='insects'&&c.id===h941.id){assert.deepEqual(c.after,h941.before,'sealed H941 predecessor');assert.deepEqual(c.before,h941.after,'sealed H941 original state explicitly restored');assert.ok(exact(actual,h941.after),'sealed H941 exact successor');actual=h941.before;}assert.ok(exact(actual,c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
+  for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);let actual=m.get(c.id);if(table==='insects'&&c.id===h824.id){assert.deepEqual(c.after,h824.before,'sealed H824 predecessor');assert.ok(exact(actual,h824.after),'sealed H824 exact successor');actual=h824.before;}if(table==='insects'&&c.id===h941.id){assert.deepEqual(c.after,h941.before,'sealed H941 predecessor');assert.deepEqual(c.before,h941.after,'sealed H941 original state explicitly restored');assert.ok(exact(actual,h941.after),'sealed H941 exact successor');actual=h941.before;}if(table==='insects'&&c.id===additionalAphidSuccessor){assert.deepEqual(c.after,aphidExact.get(c.id).before,'sealed aphid predecessor');actual=projectAphidSuccessor(actual,c.id,c.after);}assert.ok(exact(actual,c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
  }
  test(table+' additional original evidence and mirrors',()=>{validate(rows);assert.deepEqual(raw,fs.readFileSync(path.join(ROOT,'public',table+'.csv')));});
  test(table+' reject reversion of each record',()=>{for(const c of ledger.changes)assert.throws(()=>validate(rows.map(row=>row[idField]===c.id?(table==='insects'&&c.id===h941.id?h941.before:c.before):row)),{name:'AssertionError'},c.id);});

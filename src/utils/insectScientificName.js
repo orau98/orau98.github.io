@@ -202,6 +202,12 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Original-image nomenclature corrections: preserve technical publication URLs,
+  // not additional taxonomic synonyms or changed species identities.
+  'species-21040': { metaSlug: 'aphidounguis-mali' },
+  'species-21097': { metaSlug: 'neocalaphis-magnolicolens-takahashi-1921' },
+  'species-21513': { names: ['Tuberocephalus higansakurae Monzen, 1927'], metaSlug: 'tuberocephalus-higansakurae-monzen-1927' },
+  'species-23130': { names: ['タデヨソオヒゲナガアブラムシ'] },
   "species-H779": {"names":["Paropsides soriculata Swartz, 1808","Paropsides soriculata"],"metaSlug":"paropsides-soriculata-swartz-1808"},
   "species-H794": {"names":["Prasocuris phelloandrii (Linnaeus, 1758)","Prasocuris phelloandrii"],"metaSlug":"prasocuris-phelloandrii"},
   "species-H900": {"names":["Calmicrus akkoae Chûjô, 1954","Calmicrus akkoae"],"metaSlug":"calmicrus-akkoae-chujo-1954"},
@@ -261,7 +267,7 @@ const previousTaxonRoutes = {
   'species-21002': { names: ['ウネビシノムネアブラムシ'], metaSlug: 'dinipponaphis-unebiensis-sorin-2006' },
   'species-21005': { names: ['シラカシツブネアブラムシ (新称) (シラカシコムネアブラムシ, アカガシコムネアブラムシ)', 'シラカシツブネアブラムシ (新称)'] },
   'species-21006': { names: ['アラカシツブネアブラムシ (新称) (サラマオコムネアブラムシ, アラカシコムネアブラムシ)', 'アラカシツブネアブラムシ (新称)'] },
-  'species-21008': { names: ['イスオオムネアブラムシ (イスノキオオムネアブラムシ, シロダモムネアブラムシ)'] },
+  'species-21008': { names: ['イスオオムネアブラムシ (イスノキオオムネアブラムシ, シロダモムネアブラムシ)'], metaSlug: 'nipponaphis-distychii-pergande-1909' },
   'species-21010': { names: ['リュウキュウイスアブラムシ (新称) (イスノオオフシアブラムシ)', 'リュウキュウイスアブラムシ (新称)'] },
   'species-21011': { names: ['タブノキオオムネアブラムシ (新称) (タブノキコムネアブラムシ)', 'タブノキオオムネアブラムシ (新称)'] },
   'species-21012': { names: ['カシノキコムネアブラムシ (新称) (シラカシムネアブラムシ)', 'カシノキコムネアブラムシ (新称)'] },

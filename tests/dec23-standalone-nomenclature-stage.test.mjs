@@ -8,6 +8,7 @@ import {findInsectByRouteName} from '../src/utils/insectSlug.js';
 import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
 import {normalizeHostRecord} from '../src/utils/hostRecord.js';
 import {getPlantRecordRole,isFlowerVisitRecord} from '../src/utils/flowerVisitPlants.js';
+import {standaloneAphidSuccessors,projectAphidSuccessor} from './helpers/aphidNomenclatureSuccessor.mjs';
 const load=(name)=>{
   const normalized=fs.readFileSync(new URL('../normalized_data/'+name,import.meta.url));
   assert.deepEqual(normalized,fs.readFileSync(new URL('../public/'+name,import.meta.url)));
@@ -20,7 +21,7 @@ const byInsect=new Map(insects.map(r=>[r.insect_id,r])),byHost=new Map(hosts.map
 const exact=(row,expected)=>assert.deepEqual(row,expected);
 function validate(rows,changes,key) {
   const map=new Map(rows.map(r=>[r[key],r]));assert.equal(map.size,rows.length);
-  for(const c of changes){assert.ok(c.evidence);assert.equal(c.id,c.before[key]);assert.equal(c.id,c.after[key]);assert.notDeepEqual(c.before,c.after);exact(map.get(c.id),c.after);}
+  for(const c of changes){assert.ok(c.evidence);assert.equal(c.id,c.before[key]);assert.equal(c.id,c.after[key]);assert.notDeepEqual(c.before,c.after);exact(key==='insect_id'&&standaloneAphidSuccessors.has(c.id)?projectAphidSuccessor(map.get(c.id),c.id,c.after):map.get(c.id),c.after);}
 }
 test('exact 16 independent name corrections and three explicit adult stage records, with untouched original links',()=>{
   assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'dcf81874eb41377b6a837d555d6e0a9499bc020cb95981fb04411c4da424e67a');
