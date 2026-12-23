@@ -1,0 +1,209 @@
+{
+  "base_stage": "zukan2-zukan3-tamamushi-direct-2026-12-23",
+  "counts": {
+    "modified": 7,
+    "removed": 0,
+    "added": 1
+  },
+  "changes": [
+    {
+      "id": "hostplant-905893",
+      "before": {
+        "record_id": "hostplant-905893",
+        "insect_id": "species-3541",
+        "plant_name": "ミヤマホツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、Empetrum nigrum L. var. japonicum ガンコウラン（ガンコウラン科）、Pleurobteropyrum Weyrichii オンタデ（タデ科）、Vaccinium Vitis-Idaea L. var. minus コケモモ（ツツジ科）、Vaccinium uliginosum L. クロマメノキ（ツツジ科）を高山植物食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-905893",
+        "insect_id": "species-4238",
+        "plant_name": "ミヤマホツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "肩ノ小屋–位ヶ原登山道（2,600–2,700 m）、8月12日23–0時、幼虫6個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "蛾類通信116 p.254 高山植物を食餌とする蛾の幼虫。Dysstroma citrata conformalis（ツマキナカジロナミシャク）に列挙、左欄Abraxas grossulariataは成虫採集のみ。"
+    },
+    {
+      "id": "hostplant-907307",
+      "before": {
+        "record_id": "hostplant-907307",
+        "insect_id": "species-3541",
+        "plant_name": "ガンコウラン",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、Empetrum nigrum L. var. japonicum ガンコウラン（ガンコウラン科）、Pleurobteropyrum Weyrichii オンタデ（タデ科）、Vaccinium Vitis-Idaea L. var. minus コケモモ（ツツジ科）、Vaccinium uliginosum L. クロマメノキ（ツツジ科）を高山植物食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-907307",
+        "insect_id": "species-4238",
+        "plant_name": "ガンコウラン",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "肩ノ小屋–位ヶ原登山道（2,600–2,700 m）、8月12日23–0時、幼虫4個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "蛾類通信116 p.254 高山植物を食餌とする蛾の幼虫。Dysstroma citrata conformalis（ツマキナカジロナミシャク）に列挙、左欄Abraxas grossulariataは成虫採集のみ。"
+    },
+    {
+      "id": "hostplant-907308",
+      "before": {
+        "record_id": "hostplant-907308",
+        "insect_id": "species-3541",
+        "plant_name": "オンタデ",
+        "plant_family": "タデ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、Empetrum nigrum L. var. japonicum ガンコウラン（ガンコウラン科）、Pleurobteropyrum Weyrichii オンタデ（タデ科）、Vaccinium Vitis-Idaea L. var. minus コケモモ（ツツジ科）、Vaccinium uliginosum L. クロマメノキ（ツツジ科）を高山植物食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-907308",
+        "insect_id": "species-4238",
+        "plant_name": "オンタデ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "肩ノ小屋–位ヶ原登山道（2,600–2,700 m）、8月12日23–0時、幼虫3個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "蛾類通信116 p.254 高山植物を食餌とする蛾の幼虫。Dysstroma citrata conformalis（ツマキナカジロナミシャク）に列挙、左欄Abraxas grossulariataは成虫採集のみ。"
+    },
+    {
+      "id": "hostplant-907309",
+      "before": {
+        "record_id": "hostplant-907309",
+        "insect_id": "species-3541",
+        "plant_name": "コケモモ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、Empetrum nigrum L. var. japonicum ガンコウラン（ガンコウラン科）、Pleurobteropyrum Weyrichii オンタデ（タデ科）、Vaccinium Vitis-Idaea L. var. minus コケモモ（ツツジ科）、Vaccinium uliginosum L. クロマメノキ（ツツジ科）を高山植物食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-907309",
+        "insect_id": "species-4238",
+        "plant_name": "コケモモ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "肩ノ小屋（2,800 m）、8月14日7時、幼虫1個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "蛾類通信116 p.254 高山植物を食餌とする蛾の幼虫。Dysstroma citrata conformalis（ツマキナカジロナミシャク）に列挙、左欄Abraxas grossulariataは成虫採集のみ。"
+    },
+    {
+      "id": "hostplant-907310",
+      "before": {
+        "record_id": "hostplant-907310",
+        "insect_id": "species-3541",
+        "plant_name": "クロマメノキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、Empetrum nigrum L. var. japonicum ガンコウラン（ガンコウラン科）、Pleurobteropyrum Weyrichii オンタデ（タデ科）、Vaccinium Vitis-Idaea L. var. minus コケモモ（ツツジ科）、Vaccinium uliginosum L. クロマメノキ（ツツジ科）を高山植物食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-907310",
+        "insect_id": "species-4238",
+        "plant_name": "クロマメノキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "位ヶ原（2,500 m）、8月15日20時、幼虫1個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "蛾類通信116 p.254 高山植物を食餌とする蛾の幼虫。Dysstroma citrata conformalis（ツマキナカジロナミシャク）に列挙、左欄Abraxas grossulariataは成虫採集のみ。"
+    },
+    {
+      "id": "hostplant-905894",
+      "before": {
+        "record_id": "hostplant-905894",
+        "insect_id": "species-4412",
+        "plant_name": "ミヤマホツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、クロマメノキを食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-905894",
+        "insect_id": "species-4412",
+        "plant_name": "ミヤマホツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "位ヶ原（2,500 m）、8月15日20時、幼虫4個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "p.255 Chloroclystis excisa（ソトシロオビナミシャク）のミヤマホツツジ野外幼虫4個体。"
+    },
+    {
+      "id": "hostplant-913227",
+      "before": {
+        "record_id": "hostplant-913227",
+        "insect_id": "species-4412",
+        "plant_name": "クロマメノキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "Tripetaleia bracteata Maxim. ミヤマホツツジ（ツツジ科）、クロマメノキを食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-913227",
+        "insect_id": "species-4412",
+        "plant_name": "クロマメノキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "ミヤマホツツジのほかクロマメノキも食したとの記載 / 観察・飼育の別及び部位は不明"
+      },
+      "evidence": "p.255 ソトシロオビナミシャクはクロマメノキも食したと別記。野外採集条件を転用しない。"
+    },
+    {
+      "id": "host-jinbo-yanagita-1982-miyama-akinokirinso",
+      "before": null,
+      "after": {
+        "record_id": "host-jinbo-yanagita-1982-miyama-akinokirinso",
+        "insect_id": "species-4238",
+        "plant_name": "ミヤマアキノキリンソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "神保一義・柳田慶浩 (1982)",
+        "notes": "畳平（2,700 m）、8月15日、幼虫6個体 / 調査年は原著本文と英文Summaryで不一致"
+      },
+      "evidence": "蛾類通信116 pp.254–255、Dysstroma citrata conformalis節末尾のSolidago Virgaurea var. leiocarpa、幼虫6個体。"
+    }
+  ],
+  "base_commit": "d4eb748dc680c4fc6500131b88deb1d3cbf00c2f"
+}

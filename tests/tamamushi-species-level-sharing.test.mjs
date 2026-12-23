@@ -81,7 +81,7 @@ test('species-level records are shared only to the two audited current subspecie
       .map((row) => `${row.insect_id}:${row.plant_name}`)
       .sort(),
     [
-      'species-21789:アメリカナシ',
+      'species-21789:アズキナシ',
       'species-21789:ナナカマド',
       'species-21800:エノキ',
       'species-21800:ケヤキ',
@@ -147,4 +147,20 @@ test('optional PDF verification rejects a different file', (t) => {
   const result = runApply(fixture, [], { TAMAMUSHI_SHARING_SOURCE_PDF: fakePdf });
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /Source PDF SHA-256 mismatch/);
+});
+
+test('the later original-image correction cannot accept a partial or altered shared record', (t) => {
+  const fixture = makeFixture();
+  t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
+  const target = path.join(fixture, 'normalized_data', 'hostplants.csv');
+  const original = fs.readFileSync(target, 'utf8');
+  for (const id of ['hostplant-909201', 'host-tamamushi-scope-21789-amerikanashi']) {
+    const mutated = original.replace(new RegExp('^' + id + ',[^\\r\\n]*', 'm'), row => row.replace('アズキナシ', 'アメリカナシ'));
+    assert.notEqual(mutated, original, id);
+    fs.writeFileSync(target, mutated);
+    const result = runApply(fixture, ['--check']);
+    assert.notEqual(result.status, 0, id);
+    assert.match(result.stderr, /BUP-SHARE-002/);
+  }
+  fs.writeFileSync(target, original);
 });

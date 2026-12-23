@@ -229,6 +229,18 @@ function classifyAction(action, table) {
     && equal({ ...actual, content: after.content }, after)
     && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === '97c542ad4f6e772ecc14d64e74917a482cf552fd9d4ddb5f9c589e9c107eec3d'
   ) return { action, state: 'applied' };
+  // The ID transfer remains sealed. Accept only the exact later original-photo
+  // corrections to adult leaf feeding / unspecified-stage field damage
+  // (Sayabane N.S. 17 p.22).
+  if (
+    actual && ['LBCM-HOST-UPDATE-hostplant-909961','LBCM-HOST-UPDATE-hostplant-909964'].includes(action.action_id)
+    && equal({ ...actual, observation_type: after.observation_type, plant_part: after.plant_part,
+      life_stage: after.life_stage, notes: after.notes }, after)
+    && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === ({
+      'LBCM-HOST-UPDATE-hostplant-909961': '5319dd97f732f67d7593bf6bfba50fe026c36efafdad67c3c2f74326ea84f8dc',
+      'LBCM-HOST-UPDATE-hostplant-909964': '5ceb326c7ca0c07e5b398751c3d360db677b71d426de492beb7e74599e446d7f',
+    })[action.action_id]
+  ) return { action, state: 'applied' };
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 
