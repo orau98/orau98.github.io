@@ -47,6 +47,10 @@ export function formatInsectScientificNameHTML(value) {
 
 // Retain published URLs for records whose source name was repaired.
 const LEGACY_ROUTES = {
+  // Same Japanese label, separate nominal species and described subspecies.
+  // Preserve the pre-existing parent species URL; the subspecies uses its ID.
+  'species-3142': 'キイロフチグロノメイガ',
+  'species-21569': 'species-21569',
   // The plain-name URL predates the identically named Calaphis similis record.
   "species-21073": "カバヒゲナガマダラアブラムシ",
   // The published path used combining dakuten. Keep it alongside the NFC display name.
@@ -200,8 +204,16 @@ const LEGACY_ROUTES = {
 
 export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
+// Explicit ownership preserves this published nominal-species route when the
+// independently verified subspecies Japanese name becomes identical. This
+// is route history only; neither record is a synonym or merged taxon.
+export const getReservedInsectRouteOwner = (type,name) =>
+  (!type || type === 'moth') && String(name || '').trim().normalize('NFC') === 'キイロフチグロノメイガ'
+    ? 'species-3142' : '';
+
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  'species-21569': { names: ['キイロフタスジノメイガ'] },
   // Original-image nomenclature corrections: preserve technical publication URLs,
   // not additional taxonomic synonyms or changed species identities.
   'species-1629': { metaSlug: 'cossus-insularis-staudinger-1892' },

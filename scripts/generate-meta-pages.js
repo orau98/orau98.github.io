@@ -28,7 +28,7 @@ import {
   META_PAGE_SECTIONS,
 } from '../src/utils/siteTaxonomy.js';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
-import { formatInsectScientificNameHTML as formatScientificNameHTML, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
+import { formatInsectScientificNameHTML as formatScientificNameHTML, getPreviousInsectRouteNames, getReservedInsectRouteOwner, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import {
   getPlantObservationGuide,
   PLANT_OBSERVATION_HEADING,
@@ -2537,6 +2537,8 @@ async function generateMetaPages() {
     ].filter((entry) => entry?.type && entry?.name);
     const seenRoutes = new Set();
     for (const routeEntry of routeEntries) {
+      const reservedId = getReservedInsectRouteOwner(routeEntry.type,routeEntry.name);
+      if (reservedId && reservedId !== insectId) continue;
       const legacySlug = buildLegacyInsectSlug(routeEntry.name, insectId);
       const routePath = `/${routeEntry.type}/${legacySlug}/index.html`;
       if (seenRoutes.has(routePath)) continue;

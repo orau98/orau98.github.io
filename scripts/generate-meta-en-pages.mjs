@@ -1,6 +1,6 @@
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
-import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
+import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, getReservedInsectRouteOwner, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage } from './lib/plantUsage.mjs';
 import { hasReclassifiedNonPlantEvidence } from '../src/utils/hostResource.js';
@@ -1415,6 +1415,8 @@ async function generateEnglishMetaPages() {
           japaneseName,
         ].filter(Boolean));
         for (const routeName of routeNames) {
+          const reservedId = getReservedInsectRouteOwner(type,routeName);
+          if (reservedId && reservedId !== insect.id) continue;
           queueLegacyRedirect(
             `/en/${type}/${buildLegacyInsectSlug(routeName, insect.id)}/index.html`,
             targetPath,
@@ -1515,7 +1517,20 @@ async function generateEnglishMetaPages() {
     .forEach((plantRecord) => {
       const relatedNames = hostPlantsMap[plantRecord.canonicalName] || [];
       const relatedInsects = relatedNames
-        .flatMap((name) => insectObjectsByJapaneseName.get(name) || [])
+        .flatMap((name) => {
+          const candidates = insectObjectsByJapaneseName.get(name) || [];
+          // The nominal species and its separately documented subspecies share
+          // a display name, not all plant records. Resolve reserved collisions
+          // using the actual per-ID plant evidence, not the display name.
+          return candidates.filter((insect) => {
+            if (!getReservedInsectRouteOwner(insect.type, name)) return true;
+            const normalize = (value) => {
+              const normalized = normalizePlantNameLite(value);
+              return aliasToCanonical[normalized] || normalized;
+            };
+            return Object.values(getPlantInsectUsage(insect, plantRecord.canonicalName, normalize)).some(Boolean);
+          });
+        })
         .filter(Boolean)
         .filter((insect, index, array) => array.findIndex((candidate) => candidate.id === insect.id) === index);
       const plantImageFiles = getPlantImageFiles(

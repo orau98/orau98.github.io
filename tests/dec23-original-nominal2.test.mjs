@@ -26,7 +26,15 @@ test('two exact primary-image spelling and authority-punctuation corrections pre
   assert.throws(()=>projectNominal2Successor(c.before,c.id,c.before.scientific_name),{name:'AssertionError'});
   for(const [k,v] of Object.entries(c.after))assert.throws(()=>projectNominal2Successor({...c.after,[k]:v+'__tampered__'},c.id,c.before.scientific_name),{name:'AssertionError'});
  }
- assert.equal(insects.find(r=>r.insect_id==='species-21569').japanese_name,'キイロフタスジノメイガ','name-collision candidate remains separately held');
+ // A later independent original-image and collision-safe route candidate
+ // permits only the exact #21569 Japanese name successor; prior scope held.
+ const later=JSON.parse(read('../data/source_audits/paratalanta21569-name-route-2026-12-23.json')).changes;
+ assert.equal(later.length,1);
+ const successor=later[0];
+ assert.equal(successor.id,'species-21569');
+ assert.equal(successor.before.japanese_name,'キイロフタスジノメイガ');
+ assert.deepEqual({...successor.before,japanese_name:'キイロフチグロノメイガ'},successor.after);
+ assert.deepEqual(insects.find(r=>r.insect_id===successor.id),successor.after);
 });
 test('both primary-image corrections preserve Japanese and English clean routes, retire only the two prior technical English metadata URLs',()=>{
  for(const c of f.changes){
