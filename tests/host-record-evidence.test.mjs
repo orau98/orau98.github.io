@@ -56,7 +56,26 @@ test('all retained normalized host records preserve source metadata instead of f
     }
     if (!source.observation_type) blanks += 1;
   }
-  assert.ok(blanks > 3000, `expected full source coverage, got ${blanks}`);
+  // Count source-verified records whose observation class was originally unknown
+  // but is now explicit. Retain the historical coverage floor without penalizing
+  // original-evidence corrections, or accepting unrelated invented categories.
+  const byId = new Map(hosts.map(row => [row.record_id, row]));
+  const corrected = new Set();
+  for (const name of [
+    'jinbo-yanagita-1982-direct-2026-12-23.json',
+    'sayabane-adult-feeding-original-2026-12-23.json',
+    'zukan2-zukan3-tamamushi-direct-2026-12-23.json',
+  ]) {
+    const audit = JSON.parse(fs.readFileSync(new URL('../data/source_audits/' + name, import.meta.url), 'utf8'));
+    for (const c of audit.changes) {
+      if (c.before && !c.before.observation_type && c.after?.observation_type && records.has(c.id)) {
+        assert.deepEqual(byId.get(c.id), c.after, c.id);
+        corrected.add(c.id);
+      }
+    }
+  }
+  assert.ok(corrected.size <= 95, 'bounded original-evidence correction coverage');
+  assert.ok(blanks + corrected.size > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');
