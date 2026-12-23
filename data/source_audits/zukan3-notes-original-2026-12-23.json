@@ -1,0 +1,353 @@
+{
+  "base_stage": "d4eb748; PR201 no general notes changes",
+  "counts": {
+    "modified": 13,
+    "removed": 4
+  },
+  "changes": [
+    {
+      "id": "note-200260",
+      "before": {
+        "record_id": "note-200260",
+        "insect_id": "species-0029",
+        "note_type": "出現時期",
+        "content": "愛知県で4月下旬、奈良県大台ヶ原で5月中旬",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "図鑑III p75 Eriocrania sp.1 オオダイスイコバネの採集記録で sp.2 ミズメスイコバネではない。別種IDは未確認のため根拠は本台帳で保留、誤帰属表示のみ除去。"
+    },
+    {
+      "id": "note-200265",
+      "before": {
+        "record_id": "note-200265",
+        "insect_id": "species-0029",
+        "note_type": "出現時期",
+        "content": "長野県で4月下旬",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "図鑑III p76 Eriocrania sp.3 キンオビスイコバネの採集記録で sp.2 ミズメスイコバネではない。別種IDは未確認のため根拠は本台帳で保留、誤帰属表示のみ除去。"
+    },
+    {
+      "id": "note-999367",
+      "before": {
+        "record_id": "note-999367",
+        "insect_id": "species-0961",
+        "note_type": "出現時期",
+        "content": "出現期などは前種とほぼ同様である。幼虫は葉に切れ目を入れて二つ折りにし、その中に潜む。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "220",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "図鑑III p220 前種に準ずるという間接出現記録は既存 note-1005883、幼虫葉折りは note-999983。同典拠・同じ内容の重複削除。"
+    },
+    {
+      "id": "note-999441",
+      "before": {
+        "record_id": "note-999441",
+        "insect_id": "species-1603",
+        "note_type": "出現時期",
+        "content": "タイプ産地では9月2日と10日、本州ではおよそ8月11日に飛来",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999441",
+        "insect_id": "species-1603",
+        "note_type": "生態情報",
+        "content": "成虫の野外採集記録はない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "338",
+        "year": ""
+      },
+      "evidence": "図鑑III p338 ビロードスカシバ。9月2日・10日の採集は前種クロスカシバ。"
+    },
+    {
+      "id": "note-999445",
+      "before": {
+        "record_id": "note-999445",
+        "insect_id": "species-1612",
+        "note_type": "出現時期",
+        "content": "7月ごろから発生する",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999445",
+        "insect_id": "species-1612",
+        "note_type": "生態情報",
+        "content": "合成性フェロモンルアーによる誘引は確認されていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "evidence": "図鑑III p340 アカオビコスカシバ。7月から発生の根拠なし。ルアー誘引は否定。"
+    },
+    {
+      "id": "note-999449",
+      "before": {
+        "record_id": "note-999449",
+        "insect_id": "species-1617",
+        "note_type": "出現時期",
+        "content": "本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーに飛来する。年1化と推定される。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999449",
+        "insect_id": "species-1617",
+        "note_type": "出現時期",
+        "content": "本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーへの誘引は知られていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340–341",
+        "year": ""
+      },
+      "evidence": "図鑑III pp340–341 キオビコスカシバ。6月以降、誘引記録なし、年1化明記なし。"
+    },
+    {
+      "id": "note-999451",
+      "before": {
+        "record_id": "note-999451",
+        "insect_id": "species-1621",
+        "note_type": "出現時期",
+        "content": "6月から10月に羽化するようだ。くわしくはわからない",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999451",
+        "insect_id": "species-1621",
+        "note_type": "出現時期",
+        "content": "6月中旬から10月末に成虫が採集されている。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "341",
+        "year": ""
+      },
+      "evidence": "図鑑III p341 カシコスカシバ。採集時期であって羽化時期でない。"
+    },
+    {
+      "id": "note-999453",
+      "before": {
+        "record_id": "note-999453",
+        "insect_id": "species-1627",
+        "note_type": "出現時期",
+        "content": "6～8月に出現する",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "図鑑III p342 オオボクトウは6–7月、6–8月は次のボクトウガ。正しい同典拠 note-1006110 を残す。"
+    },
+    {
+      "id": "note-999524",
+      "before": {
+        "record_id": "note-999524",
+        "insect_id": "species-1500",
+        "note_type": "出現時期",
+        "content": "秋遅く",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999524",
+        "insect_id": "species-1500",
+        "note_type": "生態情報",
+        "content": "幼虫による被害は7～8月に目立つ。年2化で、蛹で越冬する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "317",
+        "year": ""
+      },
+      "evidence": "図鑑III p317 ネムスガ。成虫の秋遅くという記載なし、幼虫被害時期・年2化・蛹越冬明記。"
+    },
+    {
+      "id": "note-1006110",
+      "before": {
+        "record_id": "note-1006110",
+        "insect_id": "species-1627",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1006110",
+        "insect_id": "species-1627",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "342",
+        "year": ""
+      },
+      "evidence": "図鑑III p342 オオボクトウの成虫6–7月出現、既有同一内容を引用頁まで保持。"
+    },
+    {
+      "id": "note-999580",
+      "before": {
+        "record_id": "note-999580",
+        "insect_id": "species-1598",
+        "note_type": "出現時期",
+        "content": "北海道、本州では6月下旬～8月上旬に採集される。成虫は短期間の採集期間内に限定される",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999580",
+        "insect_id": "species-1598",
+        "note_type": "生態情報",
+        "content": "ノブドウなどの小枝に入り、虫こぶを作る。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "337",
+        "year": ""
+      },
+      "evidence": "図鑑III p337 ムラサキスカシバ。前種ブドウスカシバ同様にノブドウなどの小枝に入り虫こぶを作る。成虫時期は未記載であり、北海道・本州の採集月を支持しない。"
+    },
+    {
+      "id": "note-999669",
+      "before": {
+        "record_id": "note-999669",
+        "insect_id": "species-0739",
+        "note_type": "出現時期",
+        "content": "3月、11月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999669",
+        "insect_id": "species-0739",
+        "note_type": "生態情報",
+        "content": "年に数回発生し、成虫で越冬する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "178",
+        "year": ""
+      },
+      "evidence": "図鑑III p178 ヤマノイモコガ。原典に3・11月記述なし。"
+    },
+    {
+      "id": "note-999670",
+      "before": {
+        "record_id": "note-999670",
+        "insect_id": "species-0740",
+        "note_type": "出現時期",
+        "content": "5月と8月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999670",
+        "insect_id": "species-0740",
+        "note_type": "生態情報",
+        "content": "幼虫は初齢では葉に潜り、中・老齢では葉裏から摂食する。秋にはむかごにも食入する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "178",
+        "year": ""
+      },
+      "evidence": "図鑑III p178 ヤマノイモムカゴコガ。5・8月の出現記述なし。"
+    },
+    {
+      "id": "note-999674",
+      "before": {
+        "record_id": "note-999674",
+        "insect_id": "species-0746",
+        "note_type": "出現時期",
+        "content": "10月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999674",
+        "insect_id": "species-0746",
+        "note_type": "生態情報",
+        "content": "幼虫は新梢のまだ展開していない葉を綴り、網目状の繭を作る。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "179",
+        "year": ""
+      },
+      "evidence": "図鑑III p179 トリアシショウマツヅリコガ。10月は先行するギボウシ類の記述。"
+    },
+    {
+      "id": "note-999695",
+      "before": {
+        "record_id": "note-999695",
+        "insect_id": "species-0782",
+        "note_type": "出現時期",
+        "content": "5月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999695",
+        "insect_id": "species-0782",
+        "note_type": "生態情報",
+        "content": "幼虫は新葉に線状の潜孔を作り、終齢幼虫は淡緑黄色を呈する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "185",
+        "year": ""
+      },
+      "evidence": "図鑑III p185 ヤスダハモグリガ。5月の出現記述なし。"
+    },
+    {
+      "id": "note-999703",
+      "before": {
+        "record_id": "note-999703",
+        "insect_id": "species-0795",
+        "note_type": "出現時期",
+        "content": "7月下旬から8月上旬",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999703",
+        "insect_id": "species-0795",
+        "note_type": "生態情報",
+        "content": "長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月中旬の採集記録もある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "187",
+        "year": ""
+      },
+      "evidence": "図鑑III p187 カラコギカエデシロハモグリ。幼虫採集時期であり成虫出現時期でない。"
+    },
+    {
+      "id": "note-999746",
+      "before": {
+        "record_id": "note-999746",
+        "insect_id": "species-0876",
+        "note_type": "出現時期",
+        "content": "6月〜7月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999746",
+        "insect_id": "species-0876",
+        "note_type": "生態情報",
+        "content": "青森県八甲田の高層湿原で6月下旬に幼虫が採集され、多数の潜葉痕が確認された。年1化、若齢幼虫での越冬が推定される。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "205",
+        "year": ""
+      },
+      "evidence": "図鑑III p205 シロクサモグリガ。野外成虫時期は未記載。"
+    }
+  ],
+  "base_commit": "0b91b2bb53374977c6ef889dc669536a0f1b2148",
+  "base_table_sha256": "974fd4c3d2ff1dd37173cbfe972c8d9a76370633c3673b8c083107a958de980f"
+}
