@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { getLegacyHostNotes, getRemainingHostNote } from '../src/utils/insectHostNotes.js';
-import { getDetailHostNames, groupByPhoto, groupRelatedInsects, indexInsectsByName } from '../src/utils/relatedInsects.js';
+import { getDetailHostNames, groupByPhoto, groupRelatedInsects, indexInsectsByName, resolveRelatedInsectGroups, groupResolvedRelatedCards } from '../src/utils/relatedInsects.js';
 
 test('食草の照合は詳細記録の名前を優先し、訪花・基質・不明と科名を除く', () => {
   const insect = {
@@ -46,4 +46,20 @@ test('旧形式の備考と詳細記録を二重に表示せず、発生時期�
   assert.deepEqual(getLegacyHostNotes({ ...insect, hostPlantsDetailed: rows }), []);
   assert.equal(getRemainingHostNote({ notes: '成虫発生時期:5月;飼育記録' }), '飼育記録');
   assert.equal(getRemainingHostNote({ id: 'catalog-2604', notes: 'フジの花' }), '');
+});
+
+
+test('関連昆虫の同名別種は食草記録でIDを特定し、複数該当と未解決を区別する', () => {
+  const make = (id, name, hosts) => ({ id, name, hostPlantsDetailed: hosts.map(plant => ({ name: plant, lifeStage: '幼虫' })) });
+  const insects = [make('first', '同名', ['別植物']), make('second', '同名', ['アシ', '共有']), make('third', '同名', ['共有']), make('unique', '通常種', ['ヨシ'])];
+  const details = { ヨシ: { aliases: ['アシ'] }, 共有: { aliases: [] } };
+  const groups = resolveRelatedInsectGroups({ ヨシ: ['同名', '通常種'], 共有: ['同名'], 未解決: ['同名'] }, insects, details);
+  assert.deepEqual(groups.ヨシ.map(x => [x.insect?.id, x.disambiguated]), [['second', true], ['unique', false]]);
+  assert.deepEqual(groups.共有.map(x => x.insect.id), ['second', 'third']);
+  assert.deepEqual(groups.未解決, [{ name: '同名', insect: null, disambiguated: true }]);
+  assert.deepEqual(resolveRelatedInsectGroups({ 共有: ['同名'] }, insects, details, 'second').共有.map(x => x.insect.id), ['third']);
+  // Unresolved records stay as visible chips, never as a fabricated link.
+  const cards = groupResolvedRelatedCards(groups.未解決, () => { throw new Error('unresolved has no image'); });
+  assert.deepEqual(cards.withPhoto, []);
+  assert.equal(cards.withoutPhoto[0].insect, null);
 });
