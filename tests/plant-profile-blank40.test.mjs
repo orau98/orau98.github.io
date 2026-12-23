@@ -1,3 +1,4 @@
+import {projectBlank60ToPriorCsv} from './helpers/plantBlank60History.mjs';
 import {projectBoundary3ToPriorCsv} from './helpers/plantBoundary3History.mjs';
 import {projectBlank40ToPriorCsv} from './helpers/plantBlank40History.mjs';
 import test from 'node:test';
@@ -30,7 +31,7 @@ test('forty exact original botanical blank-field completions and explicit source
 
 test('strict blank40 CSV projection reproduces the old complete byte seal and rejects target rollback',()=>{
  const raw=read('../normalized_data/plant_profiles.csv');
- const predecessor=projectBlank40ToPriorCsv(raw);const projected=projectBoundary3ToPriorCsv(predecessor);
+ const predecessor=projectBlank40ToPriorCsv(projectBlank60ToPriorCsv(raw));const projected=projectBoundary3ToPriorCsv(predecessor);
  const previousSeal=JSON.parse(read('../data/source_audits/cerambycidae-original-name-fields13-2026-12-24.json')).non_target_raw_sha256['normalized_data/plant_profiles.csv'];
  assert.equal(createHash('sha256').update(projected).digest('hex'),previousSeal);
  assert.throws(()=>projectBlank40ToPriorCsv(projected));
