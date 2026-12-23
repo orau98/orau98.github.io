@@ -142,8 +142,13 @@ function comprehensiveAuditState() {
   };
   const stage = kamikiriNoteHistory(collections.note);
   if (stage) {
-    collections.note = collections.note.map(row => stage.prior.get(row.record_id) ?? row);
+    const projected = new Map(collections.note.map(row => [row.record_id,row]));
+    for(const [id,row] of stage.prior) projected.set(id,row);
+    collections.note=[...projected.values()];
   }
+  // No writes: reconstruct the historical identity only if the entire new
+  // row matches the pinned source correction ledger.
+  collections.insect=collections.insect.map(priorNextInsect);
   const byKind = Object.fromEntries(Object.entries(collections).map(([kind, rows]) => [
     kind,
     new Map(rows.map((row) => [kind === 'insect' ? clean(row.insect_id) : clean(row.record_id), row])),

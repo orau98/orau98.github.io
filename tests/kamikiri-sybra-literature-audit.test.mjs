@@ -1,5 +1,6 @@
 import test from 'node:test';
 import { kamikiriNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
+import { priorNextInsect } from '../scripts/lib/nextOriginalInsectSuccessors.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -552,9 +553,12 @@ test('監査台帳の全採用行が正規化CSVへ過不足なく反映され�
       `${row.audit_id} ecology note`,
     );
 
+    // Check the original source-name identity against the exact audited
+    // predecessor, rather than requiring an OCR typo to remain a public alias.
+    const priorIdentity=priorNextInsect(insect);
     const registeredNames = new Set([
-      insect.japanese_name,
-      ...(insect.old_japanese_name || '').split(/[;；]/).map((value) => value.trim()).filter(Boolean),
+      priorIdentity.japanese_name,
+      ...(priorIdentity.old_japanese_name || '').split(/[;；]/).map((value) => value.trim()).filter(Boolean),
     ]);
     if (row.decision === 'include') {
       assert.equal(
