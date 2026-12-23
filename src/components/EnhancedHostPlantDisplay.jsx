@@ -1,3 +1,4 @@
+import { getPlantPartLabel } from '../utils/plantPartLabels.js';
 import { getPlantRecordRole, isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
 import { getCollectionPlantList, getCollectionPresentation, getCollectionRecordLabel } from '../utils/plantCollectionPresentation.js';
 import React, { useId, useMemo, useState } from 'react';
@@ -160,21 +161,6 @@ const getLifeStageLabel = (lifeStage, isEnglish = false) => {
     蛹: 'Pupa',
     卵: 'Egg',
   })[lifeStage] || lifeStage;
-};
-
-const getPlantPartLabel = (plantPart, isEnglish = false) => {
-  if (!isEnglish) return plantPart;
-  return ({
-    葉: 'Leaf',
-    花: 'Flower',
-    実: 'Fruit',
-    果実: 'Fruit',
-    樹皮: 'Bark',
-    茎: 'Stem',
-    根: 'Root',
-    新芽: 'Bud',
-    芽: 'Bud',
-  })[plantPart] || plantPart;
 };
 
 const getObservationLabel = ({ label, regionLabel }, isEnglish) =>
