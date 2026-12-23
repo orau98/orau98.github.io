@@ -3,6 +3,7 @@ import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage } from './lib/plantUsage.mjs';
+import { hasReclassifiedNonPlantEvidence } from '../src/utils/hostResource.js';
 import {
   collectionMetaLinksForInsect, collectionMetaRecordsForPlant, collectionPlantDetailsOnly, renderCollectionMetaSection,
 } from './lib/collectionMeta.mjs';
@@ -544,7 +545,11 @@ function computeInsectRobotsContent({ hostPlantsArray, imageUrl, insect, seasonT
   const hasImage = Boolean(imageUrl);
   const hasEmergence = Boolean(seasonText);
   const hasRichNotes = normalizedTextLength(insect?.notes || insect?.remarks) >= 80;
-  return buildRobotsContent(hasHostPlants || hasImage || hasEmergence || hasRichNotes);
+  // Preserve the index eligibility of source-backed records that have only
+  // changed role from host plant to other resource; do not broadly index
+  // previously nonindexable species with historical substrate-only records.
+  const hasReclassifiedResource = hasReclassifiedNonPlantEvidence(insect?.hostPlantsDetailed);
+  return buildRobotsContent(hasHostPlants || hasReclassifiedResource || hasImage || hasEmergence || hasRichNotes);
 }
 
 function computePlantRobotsContent({ relatedInsects, plantImageFiles }) {
