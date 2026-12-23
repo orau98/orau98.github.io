@@ -8,7 +8,7 @@ import {
   stripLocalePrefix,
 } from '../utils/locale';
 import { getSectionConfigByRouteSegment } from '../utils/siteTaxonomy';
-import { formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatPlantScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 import LocaleSwitcher from './LocaleSwitcher';
 import { SITE_LOGO_SRC } from '../utils/siteBrand';
 
@@ -167,7 +167,7 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
                     <div className="text-sm">
                       <span className="text-white font-medium">
                         {isEnglish && speciesInfo.scientificName
-                          ? formatScientificNameReact(speciesInfo.name)
+                          ? formatPlantScientificNameReact(speciesInfo.name)
                           : speciesInfo.name}
                       </span>
                     </div>

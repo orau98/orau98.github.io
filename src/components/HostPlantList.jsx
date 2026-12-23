@@ -31,7 +31,7 @@ import { normalizePlantKey } from "../utils/plantNameUtils";
 import { buildPlantCanonicalMaps, countInsectLinkedPlants, mergePlantEntries } from "../utils/plantListMerge";
 import { buildPlantPath } from "../utils/siteTaxonomy";
 import {
-  formatScientificNameReact,
+  formatPlantScientificNameReact,
   renderLocalizedScientificNameListReact,
 } from "../utils/scientificNameFormatter.jsx";
 import {
@@ -199,7 +199,7 @@ const HostPlantListItem = React.memo(
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div className="min-w-0">
                   <h3 className="line-clamp-1 text-base font-bold text-emerald-800 dark:text-emerald-200">
-                    {isEnglish && detail.scientificName ? formatScientificNameReact(primaryName) : primaryName}
+                    {isEnglish && detail.scientificName ? formatPlantScientificNameReact(primaryName) : primaryName}
                   </h3>
                   {secondaryName && (
                     <p className="line-clamp-1 text-sm text-emerald-700 dark:text-emerald-400">
@@ -295,7 +295,7 @@ const HostPlantListItem = React.memo(
               <div className="mb-1.5 sm:mb-3">
                 <h3 className="mb-1 line-clamp-1 text-sm font-bold leading-tight tracking-tight text-emerald-800 dark:text-emerald-200 sm:line-clamp-none sm:text-lg">
                   {isEnglish && detail.scientificName
-                    ? formatScientificNameReact(primaryName)
+                    ? formatPlantScientificNameReact(primaryName)
                     : primaryName}
                 </h3>
                 {secondaryName && (
