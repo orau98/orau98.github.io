@@ -22,6 +22,7 @@ export default function MobileFilterSheet({
   const [open, setOpen] = useState(false);
   const triggerRef = useRef(null);
   const sheetRef = useRef(null);
+  const lastSearchRef = useRef(null);
   const titleId = useId();
 
   useEffect(() => {
@@ -113,6 +114,9 @@ export default function MobileFilterSheet({
           />
           <div
             ref={sheetRef}
+            onFocusCapture={(event) => {
+              if (event.target.matches?.('input[role="combobox"]')) lastSearchRef.current = event.target;
+            }}
             role="dialog"
             aria-modal="true"
             aria-labelledby={titleId}
@@ -140,7 +144,13 @@ export default function MobileFilterSheet({
             <div className="border-t border-slate-200 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 dark:border-slate-700">
               <button
                 type="button"
-                onClick={() => setOpen(false)}
+                onClick={() => {
+                  const input = lastSearchRef.current;
+                  if (input && sheetRef.current?.contains(input)) {
+                    input.dispatchEvent(new Event('searchable-select:apply'));
+                  }
+                  setOpen(false);
+                }}
                 className="flex min-h-[48px] w-full items-center justify-center rounded-xl bg-emerald-700 text-sm font-bold text-white shadow-sm hover:bg-emerald-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2"
               >
                 {showLabel}

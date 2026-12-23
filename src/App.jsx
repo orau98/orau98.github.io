@@ -556,6 +556,20 @@ function App({ onProfileHydrated } = {}) {
   }, []);
 
   const routeDataReady = isRouteDataReady(partitionState, location.pathname, location.search);
+  const readyExplorerPathRef = useRef(null);
+  // Keep an already rendered plant-search input mounted while its new URL
+  // starts background insect catalog loading. A cold direct query or a
+  // different path still waits for its normal required data.
+  useEffect(() => {
+    if (!isExplorerRoutePath(location.pathname)) readyExplorerPathRef.current = null;
+    else if (routeDataReady && !loading) readyExplorerPathRef.current = location.pathname;
+    else if (readyExplorerPathRef.current !== location.pathname) readyExplorerPathRef.current = null;
+  }, [location.pathname, routeDataReady, loading]);
+  const keepPlantSearch = !routeDataReady && partitionState.plantsReady &&
+    readyExplorerPathRef.current === location.pathname &&
+    isExplorerRoutePath(location.pathname) &&
+    new URLSearchParams(location.search).get('tab') === 'plants';
+
   // 先読みを出したトップは、全データ到着前に検索語の入力等でURLが変わっても一覧を外さない
   // （外すと入力中の検索窓ごと消える）。一覧側が条件つきの間はスケルトンを出す
   const showHomePreview = Boolean(homePreview) && !routeDataReady && !isEnglish &&
@@ -753,7 +767,7 @@ function App({ onProfileHydrated } = {}) {
     ({ path }) => path !== '*' && matchPath({ path, end: true }, location.pathname),
   );
   const showRouteLoading = !isCatchAllRoute &&
-    (loading || (!routeDataReady && !(showHomePreview && !visibleLoadError)));
+    (loading || (!routeDataReady && !((showHomePreview || keepPlantSearch) && !visibleLoadError)));
   const isDetailRoute = routeConfigs.some(
     ({ path, fallback }) => fallback && matchPath({ path, end: true }, location.pathname),
   );

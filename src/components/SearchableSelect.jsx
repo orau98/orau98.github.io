@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { normalizeForSearch } from '../utils/text';
 
 // メイン検索と同じかな正規化を通し、「ぶな」でも「ブナ」候補が出るようにする
@@ -22,6 +22,7 @@ export default function SearchableSelect({
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const blurTimerRef = useRef(null);
+  const inputRef = useRef(null);
   const listboxRef = useRef(null);
 
   useEffect(() => {
@@ -75,12 +76,12 @@ export default function SearchableSelect({
   const selectedLabel = value || '';
   const hasValue = !!selectedLabel;
 
-  const selectOption = (option) => {
+  const selectOption = useCallback((option) => {
     setQuery(option || '');
     setOpen(false);
     setActiveIndex(0);
     onChange?.(option || '');
-  };
+  }, [onChange]);
 
   const clearValue = () => {
     setQuery('');
@@ -88,6 +89,37 @@ export default function SearchableSelect({
     setActiveIndex(0);
     onChange?.('');
   };
+
+  // Both the existing blur behavior and the sheet's explicit apply action use
+  // exactly the same unambiguous-selection rule.
+  const commitPendingOption = useCallback(() => {
+    const typed = normalize(query);
+    if (!typed || query === (value || '')) return false;
+    const exact = (options || []).find((option) => normalize(option) === typed);
+    if (exact) {
+      selectOption(exact);
+      return true;
+    }
+    if (filteredOptions.length === 1) {
+      selectOption(filteredOptions[0]);
+      return true;
+    }
+    return false;
+  }, [query, value, options, filteredOptions, selectOption]);
+
+  useEffect(() => {
+    const input = inputRef.current;
+    if (!input) return undefined;
+    // Explicit Show results can unmount the input before its 120ms blur timer
+    // runs. Flush only the pending input that was last focused in the sheet.
+    const apply = () => {
+      if (blurTimerRef.current) clearTimeout(blurTimerRef.current);
+      blurTimerRef.current = null;
+      commitPendingOption();
+    };
+    input.addEventListener('searchable-select:apply', apply);
+    return () => input.removeEventListener('searchable-select:apply', apply);
+  }, [commitPendingOption]);
 
   const handleBlur = () => {
     blurTimerRef.current = setTimeout(() => {
@@ -97,19 +129,7 @@ export default function SearchableSelect({
       // 自動確定する（従来は入力を破棄して何も適用されず、取りこぼしが起きていた）。
       // 「完全一致」または「絞り込み結果が1件だけ」のときのみ確定し、
       // 曖昧な場合は従来どおり元の値に戻す。
-      const typed = normalize(query);
-      if (typed && query !== (value || '')) {
-        const exact = (options || []).find((option) => normalize(option) === typed);
-        if (exact) {
-          selectOption(exact);
-          return;
-        }
-        if (filteredOptions.length === 1) {
-          selectOption(filteredOptions[0]);
-          return;
-        }
-      }
-      setQuery(value || '');
+      if (!commitPendingOption()) setQuery(value || '');
     }, 120);
   };
 
@@ -153,6 +173,7 @@ export default function SearchableSelect({
       </label>
       <div className="relative">
         <input
+          ref={inputRef}
           id={inputId}
           type="search"
           role="combobox"

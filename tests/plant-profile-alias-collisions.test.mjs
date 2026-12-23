@@ -74,3 +74,83 @@ test('an OCR-only disagreement, a variety, or a single heading must not invalida
     assert.equal(aliasToCanonical.別名, '標準名');
   }
 });
+
+test('reviewed historical homonyms are searchable separately without becoming canonical aliases', () => {
+  const independentlyVerified = [
+    ['チシャノキ', 'エゴノキ'],
+    ['ハイノキ', 'クロバイ'],
+    ['サワアザミ', 'キセルアザミ'],
+    ['チョウジザクラ', 'フジモドキ'],
+    ['チゴザサ', 'シマダケ'],
+    ['ユウガオ', 'ヨルガオ'],
+    ['グミモドキ', 'カラサイカチモドキ'],
+  ];
+  const original = structuredClone(ylist);
+  for (const [name, target] of independentlyVerified) {
+    const profiles = rows.filter((row) => [name, target].includes(row.plant_name));
+    const insects = [name, target].map((label, i) => ({
+      name: ['ガ甲', 'ガ乙'][i],
+      hostPlantsDetailed: [
+        { name: label, family: ylist.plants[label].familyJp, lifeStage: '幼虫', plantPart: '葉' },
+        { name: label, family: ylist.plants[label].familyJp, lifeStage: '成虫', plantPart: '花' },
+      ],
+    }));
+    for (const ordered of [profiles, profiles.toReversed()]) {
+      const { plantDetails, aliasToCanonical, hostPlantsMap, resolvedYList } =
+        buildHostPlantDataset(insects, ylist, ordered);
+      assert.equal(plantDetails[name].scientificName, ylist.plants[name].scientificName);
+      assert.equal(plantDetails[target].scientificName, ylist.plants[target].scientificName);
+      assert.equal(aliasToCanonical[name], name);
+      assert.ok(!plantDetails[target].aliases.includes(name));
+      assert.ok(plantDetails[target].ambiguousAliases.includes(name));
+      assert.ok(!resolvedYList.plants[target].aliases.includes(name));
+      assert.ok(resolvedYList.plants[target].ambiguousAliases.includes(name));
+      assert.notEqual(resolvedYList.aliasToCanonical[name], target);
+      const expected = { [name]: ['ガ甲'], [target]: ['ガ乙'] };
+      const flowerVisitPlants = buildFlowerVisitPlantDataset(insects, resolvedYList);
+      assert.deepEqual(hostPlantsMap, expected);
+      assert.deepEqual(flowerVisitPlants, expected);
+      assert.deepEqual(mergePlantEntries({ plantDetails, hostPlants: hostPlantsMap, flowerVisitPlants }), expected);
+      const maps = buildPlantCanonicalMaps(plantDetails);
+      assert.equal(maps.aliasToCanonical.get(name), name);
+      assert.equal(maps.aliasToCanonical.get(target), target);
+    }
+  }
+  assert.deepEqual(ylist, original);
+});
+
+test('known Chigozasa host names do not create bamboo host records; old taxon remains a separate search result', () => {
+  const insects = [{ name: 'ガ甲', hostPlantsDetailed: [
+    { name: 'チゴザサ', family: 'イネ科', lifeStage: '幼虫', plantPart: '葉' },
+  ] }];
+  const { plantDetails, hostPlantsMap, resolvedYList } =
+    buildHostPlantDataset(insects, ylist, rows.filter(row=>row.plant_name==='チゴザサ'));
+  assert.deepEqual(hostPlantsMap, { チゴザサ: ['ガ甲'] });
+  assert.equal(plantDetails.チゴザサ.scientificName, 'Isachne globosa');
+  assert.equal(plantDetails.シマダケ.scientificName, 'Pleioblastus variegatus');
+  assert.equal(plantDetails.シマダケ.profile, null);
+  assert.deepEqual(plantDetails.シマダケ.ambiguousAliases, ['チゴザサ']);
+  assert.deepEqual(mergePlantEntries({ plantDetails, hostPlants: hostPlantsMap }),
+    { チゴザサ: ['ガ甲'], シマダケ: [] });
+  assert.equal(resolvedYList.aliasToCanonical.コツブチゴザサ, 'チゴザサ');
+  assert.equal(buildPlantCanonicalMaps(plantDetails).aliasToCanonical.get('コツブチゴザサ'), 'チゴザサ');
+});
+
+test('reviewed homonyms do not synthesize a new unrepresented taxonomy-only target page', () => {
+  for (const [name, target] of [
+    ['チョウジザクラ', 'フジモドキ'],
+    ['ユウガオ', 'ヨルガオ'],
+    ['グミモドキ', 'カラサイカチモドキ'],
+  ]) {
+    const insects = [{ name: 'ガ甲', hostPlantsDetailed: [
+      { name, family: ylist.plants[name].familyJp, lifeStage: '幼虫', plantPart: '葉' },
+    ] }];
+    const { plantDetails, hostPlantsMap, resolvedYList } =
+      buildHostPlantDataset(insects, ylist, rows.filter(row=>row.plant_name===name));
+    assert.deepEqual(hostPlantsMap, { [name]: ['ガ甲'] });
+    assert.ok(!plantDetails[target]);
+    assert.ok(resolvedYList.plants[target].ambiguousAliases.includes(name));
+    assert.deepEqual(mergePlantEntries({ plantDetails, hostPlants: hostPlantsMap }),
+      { [name]: ['ガ甲'] });
+  }
+});
