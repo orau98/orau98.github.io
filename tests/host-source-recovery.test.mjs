@@ -191,7 +191,7 @@ test('ワタムシの寄主を標本の同定・部位に基づいて表示す�
   ]);
   const citation = getCompactReferenceMeta(hosts[1].reference);
   assert.equal(citation.location, 'p. 52');
-  assert.match(citation.link, /\/9821\/27_p37-106\.pdf$/);
+  assert.equal(citation.link, 'https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=17');
   assert.ok(!parsed.data.some((row) => row.insect_id === 'species-23149' && row.plant_family === 'ニレ科'));
   const notes = read('../normalized_data/general_notes.csv');
   assert.equal(read('../public/general_notes.csv'), notes);

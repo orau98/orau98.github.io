@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -211,7 +212,7 @@ function classifyAction(action, table) {
   const compatiblePredecessorBefore = action.compatible_predecessor_before
     ? plainRow(action.compatible_predecessor_before, table.parsed.header)
     : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
+  const actual = current ? projectExactCitationPredecessor(plainRow(current, table.parsed.header)) : null;
   if (!after) {
     if (equal(actual, before)) return { action, state: 'pending' };
     if (!current) return { action, state: 'applied' };
@@ -322,7 +323,7 @@ function validateResult(outputs, actionGroups) {
   }
   const h808Reference = 'さやばね ニューシリーズ (さやばね ニューシリーズ No.17)';
   const h032TransferredHosts = tables.hosts.rows.filter((row) => (
-    row.insect_id === 'species-H032' && row.reference.split(';').map((value) => value.trim()).includes(h808Reference)
+    row.insect_id === 'species-H032' && projectExactCitationPredecessor(row).reference.split(';').map((value) => value.trim()).includes(h808Reference)
   ));
   if (h032TransferredHosts.length !== 7 || new Set(h032TransferredHosts.map(({ plant_name }) => plant_name)).size !== 7) {
     throw new Error(`H808 host payload was not preserved exactly: ${h032TransferredHosts.length}`);

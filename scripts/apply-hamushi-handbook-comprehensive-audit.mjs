@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -208,7 +209,7 @@ function classifyAction(action, table, downstreamAfterByRecord) {
   const current = table.byId.get(id);
   const before = action.before ? plainRow(action.before, table.parsed.header) : null;
   const after = action.after ? plainRow(action.after, table.parsed.header) : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
+  const actual = current ? projectExactCitationPredecessor(plainRow(current, table.parsed.header)) : null;
   const downstreamAfter = downstreamAfterByRecord.get(id);
   if (downstreamAfter && equal(actual, plainRow(downstreamAfter, table.parsed.header))) {
     return { action, state: 'applied_downstream' };
