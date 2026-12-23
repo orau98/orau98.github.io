@@ -1,3 +1,4 @@
+import {preyResidual9} from './helpers/prey-residual9-successor.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import { projectExactCitationPredecessor } from '../scripts/lib/sayabaneSourceHistory.mjs';
 import test from 'node:test';
@@ -101,6 +102,18 @@ test('all retained normalized host records preserve source metadata instead of f
     corrected.add(id);
   }
   assert.ok(corrected.size <= 105, 'bounded historical plus exact recent source evidence');
+  const newlyExplicit=new Set();
+  for(const c of preyResidual9){
+    if(!c.before.observation_type && c.after.observation_type){
+      assert.deepEqual(byId.get(c.id),c.after,c.id);
+      assert.ok(records.has(c.id)&&!corrected.has(c.id),c.id);
+      newlyExplicit.add(c.id);
+      corrected.add(c.id);
+    }
+  }
+  assert.deepEqual(newlyExplicit,new Set(['hostplant-906724','hostplant-913414','hostplant-906711','hostplant-906047']));
+  assert.ok(corrected.size <= 109, 'bounded prior plus four exact original-evidence observation categories');
+
   assert.ok(blanks + corrected.size > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');

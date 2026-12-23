@@ -6,7 +6,17 @@ import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getSourceLink,getReferenceMeta,getCompactReferenceMeta,getReferenceMetaList} from '../src/utils/sourceLinks.js';
 const fixture=JSON.parse(fs.readFileSync(new URL('../data/source_audits/dec23-original-page8b-exact-2026-12-23.json',import.meta.url),'utf8'));
 const read=name=>toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
+// A later original-image leaf-part correction retains this earlier page-only seal.
+const laterRaw=fs.readFileSync(new URL('../data/source_audits/prey-residual9-original-2026-12-23.json',import.meta.url));
+assert.equal(createHash('sha256').update(laterRaw).digest('hex'),'7827f8cbbf3e28ded691c31926fc0e131548b3fbd6a6ebe6176ba80bf2c573b8');
+const later=JSON.parse(laterRaw).changes.find(c=>c.id==='host-literature2-20261201-022');
 function check(f,row,link=getSourceLink){
+ if(f.after.record_id==='host-literature2-20261201-022'){
+  assert.deepEqual(later.before,f.after);
+  assert.deepEqual({...later.before,plant_part:'葉'},later.after);
+  assert.deepEqual(row,later.after);
+  row={...row,plant_part:later.before.plant_part};
+ }
  assert.deepEqual(row,f.after,f.after.record_id);
  assert.notEqual(f.beforeReference,f.after.reference,f.after.record_id);
  assert.notEqual(f.beforeUrl,f.url,f.after.record_id);
