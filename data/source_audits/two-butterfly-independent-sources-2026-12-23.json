@@ -1,0 +1,131 @@
+{
+  "scope": "Additional source search on 132 unresolved previous holds; no site modification",
+  "new_candidates": [
+    {
+      "before": {
+        "record_id": "hostplant-006109",
+        "insect_id": "species-20339",
+        "plant_name": "コスミレ",
+        "plant_family": "スミレ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006109",
+        "insect_id": "species-20339",
+        "plant_name": "コスミレ",
+        "plant_family": "スミレ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "目黒区 (2020) 目黒区の蝶と蛾 p. 20",
+        "notes": "2006年4月2日、東京都目黒区中目黒で枯れたクロマツの伐根時に現れた終齢幼虫1頭を自生のコスミレの鉢に移したところ摂食し、2日後に蛹化、その後雌成虫が羽化した / 摂食部位の記載なし"
+      },
+      "source": "公開第三刷：目黒区（2020）目黒区の蝶と蛾（めぐろグリーンデータブック2015、2020年3月第三刷）p.20 (PDF8). https://www.city.meguro.tokyo.jp/documents/2020/choutoga3.pdf#page=8",
+      "evidence": "Municipal observation compilation, original record code 05-06 not retrieved, explicit feeding and emergence after transfer onto potted コスミレ. No claim field feeding, entire instar growth or leaf part. Separate field larval occurrence record by 広畑・近藤 (2001) p7 supports association, not feeding. Parent independently verified original image 2001 p7: 三原町諭鶴羽山、幼虫3頭、1977-08-31、近藤伸一 (no feeding or collection method).",
+      "guard": "No current exact duplicate apart from before row. Check latest PRs and original page image before implementation."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006285",
+        "insect_id": "species-20407",
+        "plant_name": "カエデドコロ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006285",
+        "insect_id": "species-20407",
+        "plant_name": "カエデドコロ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "広畑政巳・近藤伸一 (2001) p. 9",
+        "notes": "1984年7月22日、兵庫県相生市小河で幼虫を確認（広畑政巳） / 原著は食餌植物として報告しているが、摂食・採集方法・植物部位の記載なし"
+      },
+      "source": "広畑政巳・近藤伸一（2001）兵庫県の蝶観察記録―食餌植物―．きべりはむし 29(1):5–9, p.9. https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1.pdf#page=10",
+      "evidence": "Authors' firsthand larval observation; article presents plants as food resources broadly. Individual record reports larvae, but no explicit feeding, collection or part. Authors' 2007 later synthesis (same observers) lists the target as a confirmed food plant in Hyogo, with no individual feeding method. https://www.konchukan.net/pdf/butterflies_of_hyogo/11_pp275-300_Hesperiidae.pdf#page=2 (p276). Retain literature classification, not collection. Parent independently verified original image 2001 p9 with exact text カエデドコロ 相生市小河 幼虫 22-VII-1984 広畑政巳. Parent verified original introduction p5 (PDF6): authors report examples of food plants confirmed in Hyogo for 91 butterfly taxa and note many other species' natural food plants remained unconfirmed. This explicitly establishes food-plant-list scope, without changing the individual row's evidence limits.",
+      "guard": "No current exact duplicate apart from before row. Original image independently verified by parent. Check latest PRs before implementation."
+    }
+  ],
+  "other_searches": [
+    "No new primary exact positive for ヒメヒカゲ×アゼスゲ/カサスゲ/シバスゲ; Environment Ministry habitat list repeats カサスゲ, not original observation; 2013 Yadoriga 237 direct observations in Kakogawa establish other taxa.",
+    "No exact primary evidence for ヒカゲチョウ×ミヤコザサ, クロヒカゲ×ネザサ, ミヤマセセリ×アベマキ/ナラガシワ in search; institutional and general host accounts only. GloBI lists Erynnis montanus×Quercus variabilis but original provider data not retrieved.",
+    "Umbrella primary compilations 高崎2001/2002 reached; 2002 text notes geographic form variation in Hypolimnas bolina and other substitute foods, not target six plants. Original 1990 dietary handbook not found in local collection; 浜2019 seasonal ゆずりは and 比嘉2019 butterfly book catalogue only.",
+    "New personal blog lead says previous year リュウキュウムラサキ fed オギノツメ, but origin, stage, exact direct documentation not sufficiently certain. Not upgraded.",
+    "Broad plant family listing, nearby plant occurrence, or another butterfly's food cannot establish exact target host.",
+    "セイタカスズムシソウ #006021: current plant profile refers to orchid Liparis makinoana, whereas 足立区生物園 FY2023 report PDF101 explicitly lists a plant under this Japanese name as Acanthaceae used by タテハモドキ and コノハチョウ, not target アオタテハモドキ. Homonym problem: not a new exact target relationship, no guessed identification. https://seibutuen.jp/_src/92765642/nenposeibutuR5.pdf#page=101"
+  ],
+  "bibliography": [
+    {
+      "key": "meguro-butterflies-moths-2020-third-print",
+      "type": "report",
+      "title": "目黒区の蝶と蛾",
+      "subtitle": "めぐろグリーンデータブック2015（2020年3月第三刷）",
+      "authors": [
+        "目黒区"
+      ],
+      "year": "2020",
+      "publisher": "目黒区",
+      "pages": "32p",
+      "references": [
+        "目黒区 (2020) 目黒区の蝶と蛾"
+      ],
+      "url": "https://www.city.meguro.tokyo.jp/midori/kurashi/kankyou/ikimono_daicho.html",
+      "pageLinks": {
+        "p. 20": "https://www.city.meguro.tokyo.jp/documents/2020/choutoga3.pdf#page=8"
+      }
+    },
+    {
+      "key": "hirohata-kondo-2001-hyogo-butterfly-foodplants",
+      "type": "article",
+      "title": "兵庫県の蝶観察記録－食餌植物－",
+      "authors": [
+        "広畑政巳",
+        "近藤伸一"
+      ],
+      "year": "2001",
+      "journal": "きべりはむし",
+      "volume": "29",
+      "issue": "1",
+      "pages": "5–9",
+      "references": [
+        "広畑政巳・近藤伸一 (2001)"
+      ],
+      "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1_5-9.pdf",
+      "pageLinks": {
+        "p. 9": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1.pdf#page=10"
+      }
+    }
+  ],
+  "source_addendum": "市公開第三刷2020年3月、表紙「めぐろグリーンデータブック 2015」。2006観察の原資料番号※05-06。CSV資料一覧は取得不能（Web unsupported, Mac DNS unavailable）、個別観察者・原資料は未確認。自治体台帳が明記する観察内容を引用し、原資料を直接照合したとはしない。広畑・近藤の原著p9原画像は親が確認。発行元目次で原題・著者・頁確認。",
+  "currentMain": "bbb20000780fcd0f1e3e3f0ff8aeec35c2264d34 (PR208 merged)",
+  "regression": {
+    "projectedRaw": 22067,
+    "source": "c782d30 validated raw + exact 136 PR208 additions; both current raw CSV mirrors independently fetched target ranges 5795–5803 and 5949–5957; no duplicate IDs",
+    "mapDiff": {
+      "host": [],
+      "flower": [],
+      "dead": [],
+      "detail": [],
+      "merged": [],
+      "alias": []
+    },
+    "july": "Neither of the two target IDs is in historical July host_actions (49 entries). Current July test and apply script count source host rows dynamically; two source substitutions do not alter old sealed ledger.",
+    "pr208": "90/46 addition IDs, 9 preserved other-role links, 7 prohibited-subspecific records, 14 withheld entries inspected with zero target overlap. PR208 source note/role test applies only exact insertions; floral source 3173 count unaffected.",
+    "registry": "Neither title/reference present; add two bibliographySupplement entries only. Actual source resolver executed with both -> precise pageLinks and canonical meta; no new sourceLinks hardcodes.",
+    "notes": "Actual getHostPlantNoteCleanup and public evidence formatter return both source-condition notes unchanged with standardized slash separator. Node24 --check passes for regression JS. Full repo test not executed.",
+    "patches": [
+      "/agent_notes/atlas_butterfly_two_independent_source_minimal_2026-12-23.patch",
+      "/agent_notes/atlas_butterfly_two_independent_source_regression_2026-12-23.mjs"
+    ]
+  }
+}

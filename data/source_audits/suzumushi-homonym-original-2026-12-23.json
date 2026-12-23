@@ -1,0 +1,50 @@
+{
+  "source": "白水隆2006 日本産蝶類標準図鑑 p197 original image; 国立科学博物館 琉球の植物 https://www.kahaku.go.jp/research/activities/project/hotspot_japan/ryukyus/db/S1396.html confirms Acanthaceae aliases plus YList Orchidaceae homonyms.",
+  "before": {
+    "record_id": "hostplant-006016",
+    "insect_id": "species-20317",
+    "plant_name": "セイタカスズムシソウ",
+    "plant_family": "ラン科",
+    "observation_type": "",
+    "plant_part": "",
+    "life_stage": "幼虫",
+    "reference": "日本産蝶類標準図鑑",
+    "notes": ""
+  },
+  "after": {
+    "record_id": "hostplant-006016",
+    "insect_id": "species-20317",
+    "plant_name": "コダチスズムシソウ",
+    "plant_family": "キツネノマゴ科",
+    "observation_type": "文献",
+    "plant_part": "",
+    "life_stage": "幼虫",
+    "reference": "日本産蝶類標準図鑑",
+    "notes": "原典のセイタカスズムシソウ（キツネノマゴ科）はコダチスズムシソウの別名（白水2006 p.197）"
+  },
+  "source_proposed_note": "原典のセイタカスズムシソウ（キツネノマゴ科）はコダチスズムシソウの別名（白水2006 p.197）。",
+  "taxonomy_hold_id": "hostplant-006021",
+  "hold_reason": "アオタテハモドキ 白水p198に記載なし; 既存行無変更・他科移管なし",
+  "homonyms_before": {
+    "タカノツメ": {
+      "ウコギ科": "タカノツメ",
+      "ベンケイソウ科": "オノマンネングサ",
+      "ナス科": "トウガラシ"
+    }
+  },
+  "homonyms_after": {
+    "タカノツメ": {
+      "ウコギ科": "タカノツメ",
+      "ベンケイソウ科": "オノマンネングサ",
+      "ナス科": "トウガラシ"
+    },
+    "セイタカスズムシソウ": {
+      "ラン科": "セイタカスズムシソウ",
+      "キツネノマゴ科": "コダチスズムシソウ"
+    },
+    "セイタカスズムシ": {
+      "ラン科": "セイタカスズムシソウ",
+      "キツネノマゴ科": "コダチスズムシソウ"
+    }
+  }
+}

@@ -1728,12 +1728,12 @@ export const additionalBibliography = [
     key: "gekkan-mushi-nozaki-miyata-1990",
     type: "article",
     title: "ヒメスズメの幼虫",
-    authors: ["野崎敦士", "宮田税"],
+    authors: ["野崎敦士", "宮田彬"],
     year: "1990",
     journal: "月刊むし",
     issue: "232",
     pages: "10-12, pl. 1",
-    references: ["野崎敦士,宮田税 (1990)"],
+    references: ["野崎敦士,宮田彬 (1990)"],
   },
   {
     key: "kabe-1959",
@@ -4114,7 +4114,7 @@ export const additionalBibliography = [
     authors: ["安藤徒樹", "平井幸成", "重藤裕彬"],
     year: "2025",
     journal: "さやばねニューシリーズ",
-    pages: "1-4",
+    pages: "1-3",
     url: "https://coleoptera.sakura.ne.jp/publication/sayabane/SayabaneNS%2859%29.html",
     issue: "59",
   },
@@ -4427,6 +4427,46 @@ export const additionalBibliography = [
     "url": "https://doi.org/10.1038/s41598-022-20389-z",
     "pageLinks": {
       "p. 2–3": "https://d-nb.info/1275233821/34#page=2"
+    }
+  },
+  {
+    "key": "meguro-butterflies-moths-2020-third-print",
+    "type": "report",
+    "title": "目黒区の蝶と蛾",
+    "subtitle": "めぐろグリーンデータブック2015（2020年3月第三刷）",
+    "authors": [
+      "目黒区"
+    ],
+    "year": "2020",
+    "publisher": "目黒区",
+    "pages": "32p",
+    "references": [
+      "目黒区 (2020) 目黒区の蝶と蛾"
+    ],
+    "url": "https://www.city.meguro.tokyo.jp/midori/kurashi/kankyou/ikimono_daicho.html",
+    "pageLinks": {
+      "p. 20": "https://www.city.meguro.tokyo.jp/documents/2020/choutoga3.pdf#page=8"
+    }
+  },
+  {
+    "key": "hirohata-kondo-2001-hyogo-butterfly-foodplants",
+    "type": "article",
+    "title": "兵庫県の蝶観察記録－食餌植物－",
+    "authors": [
+      "広畑政巳",
+      "近藤伸一"
+    ],
+    "year": "2001",
+    "journal": "きべりはむし",
+    "volume": "29",
+    "issue": "1",
+    "pages": "5–9",
+    "references": [
+      "広畑政巳・近藤伸一 (2001)"
+    ],
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1_5-9.pdf",
+    "pageLinks": {
+      "p. 9": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1.pdf#page=10"
     }
   },
 ];
