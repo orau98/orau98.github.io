@@ -1,3 +1,41 @@
+// Exact resource labels migrated from the former plant-host role. Retain
+// their previously established English species index eligibility without
+// extending indexing to historical non-plant records in this change.
+export const RECLASSIFIED_NON_PLANT_RESOURCE_NAMES = new Set([
+  '粉状地衣類',
+  '地衣類',
+  'ツリガネタケ',
+  'ヒトクチタケ',
+  'サルノコシカケ類',
+  'オオミダレアミタケ',
+  'マンネンタケ',
+  'シイタケ',
+  'ツツハナバチの集めた花粉団子',
+  'アリ類幼虫',
+  '羊毛と毛皮',
+  '羊毛と毛皮の加工品',
+  '羽毛や鳥のペレット',
+  '哺乳類の毛や鳥類の羽毛',
+  '鰹節',
+  'フクロウのペリット',
+  '動物',
+  '猛禽類のペリット',
+  '鳥の羽',
+  'ペレット',
+  '昆虫',
+  'カビ',
+  '倒木のカビ',
+  '葉状地衣',
+  'イボタコスガ',
+  'エノキタケ',
+  'シハイタケ',
+  'ニクウスバタケ',
+  'カワウソタケ',
+  'エブリコ',
+  'エビタケ',
+  'ミイロアミタケ',
+]);
+
 export const NON_PLANT_RESOURCE_NAMES = new Set([
   'ヤマアリ類の巣材の一部',
   '巣材',
@@ -15,6 +53,7 @@ export const NON_PLANT_RESOURCE_NAMES = new Set([
   '毛織物',
   'シリアル食品',
   '食用の豆類',
+  ...RECLASSIFIED_NON_PLANT_RESOURCE_NAMES,
 ]);
 
 const NON_PLANT_RESOURCE_PATTERNS = [
@@ -42,6 +81,14 @@ export const isNamedDeadLeafRecord = (record = {}) => {
   return Boolean(name) && deadLeaves(record.plantPart || record.plant_part)
     && !unidentifiedPlants.has(name) && !isNonPlantResourceName(name);
 };
+
+// The migration retains a documented species association, not a plant host.
+// Require the exact converted name, resource role and an explicit source.
+export const hasReclassifiedNonPlantEvidence = (records = []) =>
+  records.some(record =>
+    RECLASSIFIED_NON_PLANT_RESOURCE_NAMES.has(String(record?.name || record?.plant_name || '').trim()) &&
+    record?.resourceType === 'substrate' &&
+    Boolean(String(record?.reference || '').trim()));
 
 export const getHostResourceType = (name = '', plantPart = '') =>
   isNonPlantResourceName(name) || deadLeaves(plantPart) ? 'substrate' : 'plant';
