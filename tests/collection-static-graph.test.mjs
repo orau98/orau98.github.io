@@ -22,10 +22,10 @@ test('graph only emits feeding/flower edges on the same plant, never collection 
   assert.equal(getFoodWebPlantRole({...input[1],isFlowerVisit:true},'アマシバ'),null);
   assert.equal(getFoodWebPlantRole(input[2],'カワラタケ'),null);
 });
-test('no graph edge for any of the three production collection records',()=>{
+test('no graph edge for any of the four production collection records',()=>{
   const b=readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url),'utf8');
   const rows=Papa.parse(b,{header:true,skipEmptyLines:true}).data.filter((x)=>x.observation_type==='採集植物');
-  assert.equal(rows.length,3);
+  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707'].sort());
   assert.equal(rows.map(normalizeHostRecord).filter(r=>getFoodWebPlantRole(r,r.name)).length,0);
 });
 test('static collection evidence filters by role and alias and escapes untrusted record text',()=>{

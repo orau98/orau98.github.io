@@ -16,7 +16,7 @@ function validate(rows) {
  for(const id of ['hostplant-007021','hostplant-007193','hostplant-004070','hostplant-913332','hostplant-004867'])assert.ok(m.has(id),id);
 }
 test('independent evidence is retained and false or over-specific original citations corrected',()=>{
- assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'2ee5a0b383e76ac42a404028d9a75b28d55cce07bd64dacc17ed3c13768dbfe2');
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'fcab8c96ebe48ef66a7e3d338dc7f8fae1ec7a6cd50805a940d36d0a36c75f3a');
  assert.deepEqual(j.counts,{modified:11,removed:3});assert.equal(j.changes.length,14);assert.equal(new Set(j.changes.map(c=>c.id)).size,14);
  assert.deepEqual(fs.readFileSync(file),fs.readFileSync(path.join(root,'public/hostplants.csv')));validate(read());
 });

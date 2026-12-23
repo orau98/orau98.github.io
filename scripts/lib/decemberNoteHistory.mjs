@@ -227,7 +227,44 @@ function beforeKanagawaClarifications(notes, subset = false) {
 // The 2026-12-23 source-role correction added four independently verified
 // ecology notes after the signed December recheck. Authenticate exactly that
 // late population before projecting the older fixture; do not relax old hashes.
-export function notesBeforeSourceRoleCorrections(notes) {
+// The later III note audit is a fixed, exact successor. Reverse it only
+// for historical validation, after authenticating every changed or removed
+// row. A partial or reverted successor is an error, never a fallback.
+export function notesBeforeZukan3Original(notes) {
+  const raw = fs.readFileSync(new URL(
+    '../../data/source_audits/zukan3-notes-original-2026-12-23.json', import.meta.url,
+  ));
+  assert.equal(sha(raw), '14146bc823412546674002559171034563022248f5b8d0a2f3c772f5bac94f35',
+    'Zukan3 original note ledger changed');
+  const ledger = JSON.parse(raw);
+  assert.deepEqual(ledger.counts, { modified: 13, removed: 4 });
+  assert.equal(ledger.changes.length, 17);
+  const prior = new Map(notes);
+  const seen = new Set();
+  let modified = 0;
+  let removed = 0;
+  for (const { id, before, after, evidence } of ledger.changes) {
+    assert.ok(id && !seen.has(id) && evidence, id);
+    seen.add(id);
+    assert.equal(before.record_id, id);
+    assert.equal(before.reference, '日本産蛾類標準図鑑3', id);
+    if (after === null) {
+      assert.ok(!notes.has(id), 'Removed Zukan3 note reappeared: ' + id);
+      removed++;
+    } else {
+      assert.equal(after.record_id, id);
+      assert.deepEqual(notes.get(id), after, 'Zukan3 note successor mismatch: ' + id);
+      assert.notDeepEqual(before, after, id);
+      modified++;
+    }
+    prior.set(id, { ...before });
+  }
+  assert.deepEqual([modified, removed], [13, 4]);
+  return prior;
+}
+
+export function notesBeforeSourceRoleCorrections(current) {
+  const notes = notesBeforeZukan3Original(current);
   const prior = new Map(notes);
   const late = new Map();
   for (const id of [

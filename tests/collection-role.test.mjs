@@ -132,16 +132,34 @@ test('bilingual collection display model uses a separate label, original evidenc
   }
 });
 
-test('three real release records retain raw evidence and plant names, lose only the mistaken host relation, and preserve the related total and route names',()=>{
+test('four real release records retain raw evidence and plant names, lose only the mistaken host relation, and preserve the related total and route names',()=>{
   const hostRows=csv('hostplants.csv');
-  assert.deepEqual(hostRows.filter(r=>r.observation_type==='採集植物').map(r=>r.record_id).sort(),selected.map(x=>x[0]).sort());
+  const ledger=JSON.parse(readFileSync(new URL('../data/source_audits/short-source-host-original-2026-12-23.json',import.meta.url),'utf8'));
+  const late=ledger.changes.filter(x=>x.id==='hostplant-906707');
+  assert.equal(late.length,1);
+  const [entry]=late;
+  assert.equal(entry.before.observation_type,'');
+  assert.deepEqual([entry.after.insect_id,entry.after.plant_name,entry.after.observation_type,entry.after.plant_part,entry.after.life_stage],['species-4468','イヌブナ','採集植物','材・枝','卵']);
+  assert.deepEqual(hostRows.find(x=>x.record_id===entry.id),entry.after);
+  assert.deepEqual(hostRows.filter(r=>r.observation_type==='採集植物').map(r=>r.record_id).sort(),[...selected.map(x=>x[0]),entry.id].sort());
   const result=convertNormalizedDataToStandardFormat(csv('insects.csv'),hostRows,csv('general_notes.csv'));
   const insects=Object.values(result).flat();
   const ds=buildHostPlantDataset(insects,ylist,csv('plant_profiles.csv'));
   const flowers=buildFlowerVisitPlantDataset(insects,ds.resolvedYList);
   const total=mergePlantEntries({hostPlants:ds.hostPlantsMap,flowerVisitPlants:flowers,deadLeafPlants:ds.deadLeafPlants,plantDetails:ds.plantDetails});
   const pages=collectPlantPageNames(ds.hostPlantsMap,ds.plantDetails,Object.keys(flowers));
-  assert.deepEqual(Object.keys(ds.plantDetails).filter(k=>ds.plantDetails[k].collectionInsects?.length).sort(),selected.map(x=>x[4]).sort());
+  assert.deepEqual(Object.keys(ds.plantDetails).filter(k=>ds.plantDetails[k].collectionInsects?.length).sort(),[...selected.map(x=>x[4]),'イヌブナ'].sort());
+  const yamamai=insects.find(x=>x.id==='species-4468');
+  assert.equal(yamamai?.name,'ヤママユ');
+  const oviposition=yamamai.hostPlantsDetailed.find(x=>x.recordId===entry.id);
+  assert.ok(oviposition);
+  assert.equal(getPlantRecordRole(oviposition),'collection');
+  assert.equal(getFoodWebPlantRole(oviposition,oviposition.name),null);
+  assert.equal(oviposition.lifeStage,'卵');
+  assert.deepEqual(ds.plantDetails['イヌブナ'].collectionInsects,['ヤママユ']);
+  assert.equal((ds.hostPlantsMap['イヌブナ']??[]).includes('ヤママユ'),false);
+  assert.equal(total['イヌブナ'].includes('ヤママユ'),true);
+  assert.equal(pages.includes('イヌブナ'),true);
   // Sugi (1987), p. 127: a larval food record on the same plant as the adult collection.
   const feeder = insects.find(x => x.id === 'species-4490');
   assert.equal(feeder?.name, 'サザナミスズメ');

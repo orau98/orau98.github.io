@@ -1,0 +1,42 @@
+// Original-image reviewed successors; old sealed ledger remains unchanged.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+
+const ledgerFile = new URL('../../data/source_audits/plant-profile-original-rock-distribution-2026-12-23.json', import.meta.url);
+const ledgerBytes = fs.readFileSync(ledgerFile);
+if (crypto.createHash('sha256').update(ledgerBytes).digest('hex') !== 'bbe1bb095a5680721f29f891ffd751b6b9d40ab01d08b6044907bcb56ccd1b3a') throw new Error('Original-image plant successor ledger SHA-256 mismatch');
+const entries = JSON.parse(ledgerBytes).changes;
+const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
+const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && c.before.page === row.page && c.before.printed_page === row.printed_page && fields(c).includes(field));
+export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
+export const originalSuccessorExpected = (row, field, expected) => {
+ const entry = lookup(row, field);
+ if (!entry) return expected;
+ if (entry.before[field] !== expected) throw new Error('Original-image plant successor disagrees with prior ledger: ' + entry.id + ':' + field);
+ return entry.after[field];
+};
+// For each reviewed row, reverse only exact new values. All legacy checks operate unchanged.
+export function restorePriorOriginalValues(rows) {
+ return rows.map(row => {
+   const entry = entries.find(c => c.id === row.profile_id);
+   if (!entry) return row;
+   const out = {...row};
+   for (const field of fields(entry)) {
+      if (!lookup(row, field) || ![entry.before[field], entry.after[field]].includes(row[field])) throw new Error('Original-image plant successor source value changed: ' + entry.id + ':' + field);
+      out[field] = entry.before[field];
+   }
+   return out;
+ });
+}
+export function applyOriginalSuccessors(rows) {
+ for (const entry of entries) {
+   const matches = rows.filter(row => row.profile_id === entry.id);
+   if (matches.length !== 1) throw new Error('Original-image plant successor missing or repeated: ' + entry.id);
+   const row = matches[0];
+   for (const field of fields(entry)) {
+      if (!lookup(row, field) || row[field] !== entry.before[field]) throw new Error('Original-image plant successor prior value changed: ' + entry.id + ':' + field);
+      row[field] = entry.after[field];
+   }
+ }
+}
+
