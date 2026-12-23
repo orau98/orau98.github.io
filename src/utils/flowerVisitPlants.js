@@ -4,6 +4,10 @@ import { isCollectionPlantRecord, isNamedDeadLeafRecord, isPlantHostRecord } fro
 // reports so nectar visits and notes about unconfirmed damage keep their meaning.
 const flowerTissueFeeding = /花(?:弁|びら)?(?:の食害を(?:確認|観察|記録)した|を(?:摂食|食害)(?:した|(?=$|[。／/]))|を食べた)/;
 
+// A documented host association at the flower itself is not a nectar visit.
+// Keep this affirmative source phrase narrow; uncertain or negated claims do not match.
+const flowerHostParasitism = /寄主の花部に寄生(?:した)?(?=$|[。／/])/;
+
 export const isFlowerVisitRecord = (record) => {
   // 明示した採集区分を、花や以前のキャッシュのヒントで上書きしない。
   if (!record || isCollectionPlantRecord(record)) return false;
@@ -14,7 +18,8 @@ export const isFlowerVisitRecord = (record) => {
   // An unspecified stage (or flower-stalk feeding) does not establish an adult visit.
   return lifeStage === '成虫'
     && partCompact.replace(/花[梗茎]/g, '').includes('花')
-    && !flowerTissueFeeding.test(record.notes || '');
+    && !flowerTissueFeeding.test(record.notes || '')
+    && !flowerHostParasitism.test(record.notes || '');
 };
 
 // 植物という対象と、その植物との関係（証拠）を別に判定する。
