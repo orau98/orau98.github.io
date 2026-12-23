@@ -1,0 +1,521 @@
+{
+  "changes": [
+    {
+      "id": "host-kamikiri-e-012-01",
+      "before": {
+        "record_id": "host-kamikiri-e-012-01",
+        "insect_id": "species-22327",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-e-012-01",
+        "insect_id": "species-22327",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "生木の枯死部",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p422 の寄主欄は生木の枯死部"
+      },
+      "proof": "p422原典寄主欄にカラマツ、トウヒ、コメツガの生木の枯死部。部位の具体的組織は推定しない。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p422 の寄主欄は生木の枯死部。",
+      "evidence": [
+        {
+          "sha256": "b38c6ad22010a7c8c300e44db13b4bbcb63fdccba411116c7b32ca2a3aee3014",
+          "printed_page": "422"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-e-012-02",
+      "before": {
+        "record_id": "host-kamikiri-e-012-02",
+        "insect_id": "species-22327",
+        "plant_name": "トウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-e-012-02",
+        "insect_id": "species-22327",
+        "plant_name": "トウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "生木の枯死部",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p422 の寄主欄は生木の枯死部"
+      },
+      "proof": "p422原典寄主欄にカラマツ、トウヒ、コメツガの生木の枯死部。部位の具体的組織は推定しない。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p422 の寄主欄は生木の枯死部。",
+      "evidence": [
+        {
+          "sha256": "b38c6ad22010a7c8c300e44db13b4bbcb63fdccba411116c7b32ca2a3aee3014",
+          "printed_page": "422"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-e-012-03",
+      "before": {
+        "record_id": "host-kamikiri-e-012-03",
+        "insect_id": "species-22327",
+        "plant_name": "コメツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-e-012-03",
+        "insect_id": "species-22327",
+        "plant_name": "コメツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "生木の枯死部",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p422 の寄主欄は生木の枯死部"
+      },
+      "proof": "p422原典寄主欄にカラマツ、トウヒ、コメツガの生木の枯死部。部位の具体的組織は推定しない。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p422 の寄主欄は生木の枯死部。",
+      "evidence": [
+        {
+          "sha256": "b38c6ad22010a7c8c300e44db13b4bbcb63fdccba411116c7b32ca2a3aee3014",
+          "printed_page": "422"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-host-index-p179-l16354-species-22061",
+      "before": {
+        "record_id": "host-kamikiri-host-index-p179-l16354-species-22061",
+        "insect_id": "species-22061",
+        "plant_name": "コメツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-host-index-p179-l16354-species-22061",
+        "insect_id": "species-22061",
+        "plant_name": "コメツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "樹皮下",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p483 の寄主欄は衰弱木の樹皮下"
+      },
+      "proof": "p483原典寄主欄はツガ、コメツガの衰弱木の樹皮下と明記。p690索引にも両植物掲載。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p483 の寄主欄は衰弱木の樹皮下。",
+      "evidence": [
+        {
+          "sha256": "86871201efefb37169230b435f11e29efd9df6a39e2e49c334197f0ddf1fe71d",
+          "printed_page": "483"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-host-index-p179-l16363-species-22061",
+      "before": {
+        "record_id": "host-kamikiri-host-index-p179-l16363-species-22061",
+        "insect_id": "species-22061",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-host-index-p179-l16363-species-22061",
+        "insect_id": "species-22061",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "樹皮下",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p483 の寄主欄は衰弱木の樹皮下"
+      },
+      "proof": "p483原典寄主欄はツガ、コメツガの衰弱木の樹皮下と明記。p690索引にも両植物掲載。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p483 の寄主欄は衰弱木の樹皮下。",
+      "evidence": [
+        {
+          "sha256": "86871201efefb37169230b435f11e29efd9df6a39e2e49c334197f0ddf1fe71d",
+          "printed_page": "483"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-909087",
+      "before": {
+        "record_id": "hostplant-909087",
+        "insect_id": "species-22534",
+        "plant_name": "ユウスゲ",
+        "plant_family": "ワスレグサ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909087",
+        "insect_id": "species-22534",
+        "plant_name": "ユウスゲ",
+        "plant_family": "ワスレグサ科",
+        "observation_type": "文献",
+        "plant_part": "葉・花茎",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p547 は成虫のユウスゲ・ノハナショウブの葉や花茎の後食を記載し、幼生期の生態は未詳とする"
+      },
+      "proof": "p547成虫がユウスゲ・ノハナショウブの葉や花茎を後食、幼生期の生態は不明と明記。p771寄主一覧はユウスゲ。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p547 は成虫のユウスゲ・ノハナショウブの葉や花茎の後食を記載し、幼生期の生態は未詳とする。",
+      "evidence": [
+        {
+          "sha256": "8bf39a987948a95a8384b08cc1795d4970a36c9a41768b07d991603ed5509335",
+          "printed_page": "547"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-911503",
+      "before": {
+        "record_id": "hostplant-911503",
+        "insect_id": "species-21961",
+        "plant_name": "アカテツ",
+        "plant_family": "アカテツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(オガサワラキイロトラカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911503",
+        "insect_id": "species-21961",
+        "plant_name": "アカテツ",
+        "plant_family": "アカテツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p500 のムコジマキイロトラカミキリ独立種項にアカテツを寄主植物として明記"
+      },
+      "proof": "旧独立種C. masatakai本文p500当該寄主に明記、索引p761にも明記、現亜種の同小名・和名と一致。基亜種からのデータではない。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p500 のムコジマキイロトラカミキリ独立種項にアカテツを寄主植物として明記。",
+      "evidence": [
+        {
+          "sha256": "b6e30d773e481a9ee9af9459a800a65be4d9b22be24b01fd6f4d40077549d281",
+          "printed_page": "500"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-911921",
+      "before": {
+        "record_id": "hostplant-911921",
+        "insect_id": "species-22564",
+        "plant_name": "カラスウリ",
+        "plant_family": "ウリ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(カノコサビカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911921",
+        "insect_id": "species-22564",
+        "plant_name": "カラスウリ",
+        "plant_family": "ウリ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p531 の当該亜種項にカラスウリを寄主植物として明記"
+      },
+      "proof": "p531当該亜種本文にカラスウリ明記、p756にも明記。現notesの基亜種由来限定説明は不要。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p531 の当該亜種項にカラスウリを寄主植物として明記。",
+      "evidence": [
+        {
+          "sha256": "16bcef1fd0985b2d6295fa5432c682794d4c2d9b747d1e6dacc42d03ddd6bf5b",
+          "printed_page": "531"
+        },
+        {
+          "sha256": "92786722eabf82fdda54160cb126fc9c1797f4fffc7ad7516a84acf3b48e5ba3",
+          "printed_page": "756–757"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-911923",
+      "before": {
+        "record_id": "hostplant-911923",
+        "insect_id": "species-22566",
+        "plant_name": "カラスウリ",
+        "plant_family": "ウリ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(カノコサビカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911923",
+        "insect_id": "species-22566",
+        "plant_name": "カラスウリ",
+        "plant_family": "ウリ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p531 の当該亜種項にカラスウリを寄主植物として明記"
+      },
+      "proof": "p531当該亜種本文にカラスウリ明記、p756にも明記。現notesの基亜種由来限定説明は不要。",
+      "decision": "exact_candidate",
+      "source_proposed_note": "原典 p531 の当該亜種項にカラスウリを寄主植物として明記。",
+      "evidence": [
+        {
+          "sha256": "16bcef1fd0985b2d6295fa5432c682794d4c2d9b747d1e6dacc42d03ddd6bf5b",
+          "printed_page": "531"
+        },
+        {
+          "sha256": "92786722eabf82fdda54160cb126fc9c1797f4fffc7ad7516a84acf3b48e5ba3",
+          "printed_page": "756–757"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-912473",
+      "before": {
+        "record_id": "hostplant-912473",
+        "insect_id": "species-22909",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アカガネカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-912473",
+        "insect_id": "species-22909",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p570 種総論にミズキを寄主植物として記載し、当該本州亜種の項にもミズキ等の灌木上や葉上での発見を記載 / p757 寄主一覧に両亜種が掲載される / 幼虫の摂食観察は明記されない"
+      },
+      "proof": "p757ミズキ見出しにP. metallica metallica及びP. metallica yoshihiroiの両方を列挙。p570は本州亜種がミズキ等の灌木上や葉上から発見される。幼虫の直接観察は明示しない。基亜種に基づくとする現注記が誤り。",
+      "decision": "exact_note_only_stage_hold",
+      "source_proposed_note": "原典 p570 種総論にミズキを寄主植物として記載し、当該本州亜種の項にもミズキ等の灌木上や葉上での発見を記載。p757 寄主一覧に両亜種が掲載される。幼虫の摂食観察は明記されない。",
+      "evidence": [
+        {
+          "sha256": "08d2f3fe739fd61458bb02686898b9e656dd33582e9064fdfbeeb43c9d4729a9",
+          "printed_page": "570"
+        },
+        {
+          "sha256": "92786722eabf82fdda54160cb126fc9c1797f4fffc7ad7516a84acf3b48e5ba3",
+          "printed_page": "756–757"
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "host-kamikiri-comprehensive-92eaf38f20cb62",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-92eaf38f20cb62",
+        "insect_id": "species-22767",
+        "plant_name": "イヌツゲ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": null,
+      "proof": "本文と索引ともイスノキ明記、別候補。 p584トクノシマゴマダラのみ生け垣イスノキ加害と明記。イヌツゲ（科も異なる）を支持せず、他原典及び正pair重複照合要。",
+      "decision": "hold_wrong_plant_independent_source_duplicate",
+      "qualifier_proposal": null,
+      "evidence": [
+        {
+          "sha256": "90f77a080531b88162d59a8f3036a7c50028c3b481fd05737fa876611cfeee43",
+          "printed_page": "584"
+        },
+        {
+          "sha256": "1209f24f945e3a6bc79ec90f11bc045bca9eb0d4797c2adb4722892bce1a651f",
+          "printed_page": "730"
+        }
+      ],
+      "reason": "原典別植物イヌツゲ不支持、無断移管なし"
+    },
+    {
+      "id": "host-kamikiri-host-index-p179-l16414-species-22777",
+      "before": {
+        "record_id": "host-kamikiri-host-index-p179-l16414-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "スギ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": null,
+      "proof": "原典 p579 はスギ食樹説を誤りと明記。索引 p691 と矛盾。削除不可、別候補。 本文p579はスギ食樹説を明示否定。食草確定表示から外すrole設計が必要だが削除禁止。",
+      "decision": "hold_explicit_negative_role_policy",
+      "qualifier_proposal": null,
+      "evidence": [
+        {
+          "sha256": "ee4b1916b5d197e6bc039c911137a42e2e63a56c9b667625a87665a5203fa129",
+          "printed_page": "579"
+        }
+      ],
+      "reason": "原典p579明示否定と索引矛盾、公開関係変更は別gate"
+    },
+    {
+      "id": "hostplant-kamikiri-audit-20260625-0314",
+      "before": {
+        "record_id": "hostplant-kamikiri-audit-20260625-0314",
+        "insect_id": "species-23023",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": null,
+      "proof": "p739–740 O.hebescens ?、p670本文寄主クスノキ科。",
+      "decision": "hold_pending_exact_image_qualifier",
+      "qualifier_proposal": {
+        "id": "hostplant-kamikiri-audit-20260625-0314",
+        "before": {
+          "record_id": "hostplant-kamikiri-audit-20260625-0314",
+          "insect_id": "species-23023",
+          "plant_name": "フジ",
+          "plant_family": "マメ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        },
+        "after": {
+          "record_id": "hostplant-kamikiri-audit-20260625-0314",
+          "insect_id": "species-23023",
+          "plant_name": "フジ",
+          "plant_family": "マメ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": "原典 p740 の寄主一覧では当該種に疑問符が付く。p683 の凡例によれば、近年の研究成果から誤同定の可能性が高いと判断された既報記録である。"
+        },
+        "proof": "原画像 p740 Oberea hebescens ?（フジ見出し続き）を直接確認。p683凡例は誤同定の可能性が高い記録に疑問符付記。"
+      },
+      "evidence": [
+        {
+          "sha256": "2100f5ff76eb71d6e0e86644d242127fef86e51e35e65f109cfe49b0706c6875",
+          "printed_page": "740"
+        },
+        {
+          "sha256": "e2c9fadf76bd1f94b6f2ee11a075bf4d4f45521719d81e1b695b7707c59013ab",
+          "printed_page": "683"
+        }
+      ],
+      "reason": "原典p683凡例で誤同定可能性高い既報として疑問符。単なる摂食未確認/採集roleは不適切。表示設計別gate。"
+    },
+    {
+      "id": "hostplant-kamikiri-longblock-20260626-0003",
+      "before": {
+        "record_id": "hostplant-kamikiri-longblock-20260626-0003",
+        "insect_id": "species-22139",
+        "plant_name": "イスノキ",
+        "plant_family": "マンサク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": null,
+      "proof": "p730 Uenobrium takeshitai ? と付記。p683序文は誤同定可能性が高い記録への疑問符。p445本文の確実寄主はモッコク。",
+      "decision": "hold_pending_exact_image_qualifier",
+      "qualifier_proposal": {
+        "id": "hostplant-kamikiri-longblock-20260626-0003",
+        "before": {
+          "record_id": "hostplant-kamikiri-longblock-20260626-0003",
+          "insect_id": "species-22139",
+          "plant_name": "イスノキ",
+          "plant_family": "マンサク科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        },
+        "after": {
+          "record_id": "hostplant-kamikiri-longblock-20260626-0003",
+          "insect_id": "species-22139",
+          "plant_name": "イスノキ",
+          "plant_family": "マンサク科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": "原典 p730 の寄主一覧では当該種に疑問符が付く。p683 の凡例によれば、近年の研究成果から誤同定の可能性が高いと判断された既報記録である。"
+        },
+        "proof": "原画像 p730 Uenobrium takeshitai ?（イスノキ見出し）を直接確認。p683凡例は誤同定の可能性が高い記録に疑問符付記。"
+      },
+      "evidence": [
+        {
+          "sha256": "1209f24f945e3a6bc79ec90f11bc045bca9eb0d4797c2adb4722892bce1a651f",
+          "printed_page": "730"
+        },
+        {
+          "sha256": "e2c9fadf76bd1f94b6f2ee11a075bf4d4f45521719d81e1b695b7707c59013ab",
+          "printed_page": "683"
+        }
+      ],
+      "reason": "原典p683凡例で誤同定可能性高い既報として疑問符。単なる摂食未確認/採集roleは不適切。表示設計別gate。"
+    }
+  ],
+  "scope": "Ten direct original condition or attribution corrections; four independent uncertainties retain all existing rows, no unsupported role or relationship reassignment."
+}

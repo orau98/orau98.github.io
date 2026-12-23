@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 
 import Papa from 'papaparse';
+import { projectKamikiriIndexConditionSuccessor } from './helpers/kamikiri-residual10-successor.mjs';
 
 const readCsv = (filePath) => {
   const parsed = Papa.parse(fs.readFileSync(filePath, 'utf8').replace(/^\ufeff/, ''), {
@@ -96,13 +97,14 @@ test('元索引台帳では採用1650組だけを元record_idで反映し、別�
       assert.equal(row.plant_name, boundary.from_plant);
       assert.equal(host.life_stage, '', `${row.audit_id}:寄主索引では発育段階不明`);
     }
+    const originalHost=projectKamikiriIndexConditionSuccessor(host,recordId);
     assert.deepEqual(
       {
-        insect_id: host.insect_id,
-        plant_name: host.plant_name,
-        plant_family: host.plant_family,
-        plant_part: host.plant_part,
-        reference: host.reference,
+        insect_id: originalHost.insect_id,
+        plant_name: originalHost.plant_name,
+        plant_family: originalHost.plant_family,
+        plant_part: originalHost.plant_part,
+        reference: originalHost.reference,
       },
       {
         insect_id: row.insect_id,
