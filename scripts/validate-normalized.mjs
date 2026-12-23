@@ -65,7 +65,7 @@ const parseCsv = (text) => {
 };
 const cleanString = (value) => (value ?? '').toString().trim();
 const kirigaAuditRows = fs.existsSync(KIRIGA_ECOLOGY_AUDIT_PATH)
-  ? winterNoteRecheck(ROOT, 'ecology', parseCsv(fs.readFileSync(KIRIGA_ECOLOGY_AUDIT_PATH, 'utf-8')), fs.readFileSync(notesPath, 'utf-8'))
+  ? winterNoteRecheck(ROOT, 'ecology', parseCsv(fs.readFileSync(KIRIGA_ECOLOGY_AUDIT_PATH, 'utf-8')), fs.readFileSync(notesPath, 'utf-8').replace(/\r\n/g, '\n').replace(/\r/g, '\n'))
   : [];
 const kirigaAuditById = new Map();
 kirigaAuditRows.forEach((row) => {
