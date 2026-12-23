@@ -7,6 +7,13 @@ import {getSourceLink,getReferenceMeta,getCompactReferenceMeta,getReferenceMetaL
 const fixture=JSON.parse(fs.readFileSync(new URL('../data/source_audits/dec23-page126-exact-2026-12-23.json',import.meta.url),'utf8'));
 const read=name=>toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
 function check(f,row,link=getSourceLink){
+ if(f.after.record_id==='host-literature2-20261201-061'){
+  // The later page range covers both expressly recorded localities, same PDF entrance.
+  assert.equal(f.after.reference,'hirowatari-et-al-2021-vespina p. 212');
+  assert.deepEqual(row,{...f.after,reference:'hirowatari-et-al-2021-vespina pp. 212-213'});
+  assert.equal(link(row.reference),f.url);
+  row={...row,reference:f.after.reference};
+ }
  assert.deepEqual(row,f.after,f.after.record_id);
  assert.notEqual(f.beforeReference,f.after.reference,f.after.record_id);
  assert.notEqual(f.beforeUrl,f.url,f.after.record_id);
@@ -25,6 +32,7 @@ test('126 precise original-page references, exact row seal, mirror and individua
  assert.deepEqual(rows,read('../public/hostplants.csv'));
  const map=new Map(rows.map(r=>[r.record_id,r]));assert.equal(map.size,rows.length);
  for(const f of fixture){const row=map.get(f.after.record_id);check(f,row);
+ if(f.after.record_id==='host-literature2-20261201-061')assert.throws(()=>check(f,f.after),undefined,row.record_id+' page-range rollback');
  assert.throws(()=>check(f,{...row,reference:f.beforeReference}),undefined,row.record_id+' reference rollback');
  assert.throws(()=>check(f,{...row,notes:row.notes+'altered'}),undefined,row.record_id+' unrelated field drift');
  assert.throws(()=>check(f,row,a=>a===row.reference?f.beforeUrl:getSourceLink(a)),undefined,row.record_id+' URL rollback');

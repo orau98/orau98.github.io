@@ -3933,6 +3933,7 @@ export const additionalBibliography = [
       "p. 217": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=9",
       "p. 212": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=4",
       "p. 213": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=5",
+      "pp. 212-213": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=4",
     },
     issue: "2",
     doi: "10.11646/zootaxa.4927.2.3",
@@ -3947,6 +3948,10 @@ export const additionalBibliography = [
     volume: "48",
     pages: "215-228",
     doi: "10.3897/nl.48.143817",
+    pageLinks: {
+      "pp. 219-222": "https://nl.pensoft.net/article/143817/download/pdf/#page=5",
+      "p. 225": "https://nl.pensoft.net/article/143817/download/pdf/#page=11",
+    },
     url: "https://doi.org/10.3897/nl.48.143817",
   },
   {
