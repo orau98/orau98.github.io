@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {notesBeforeCitation188} from '../scripts/lib/decemberNoteHistory.mjs';
 import {collectGeneralNoteIssues} from '../scripts/lib/generalNoteQuality.mjs';
+import {followingAphidSuccessor,projectAphidSuccessor} from './helpers/aphidNomenclatureSuccessor.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const tableInfo={
  insects:['insect_id','82fd61a464df37c9c59ded37e4ab78239b43b587874807a149c11d352dc94122'],
@@ -24,7 +25,7 @@ for(const [table,[idField,sha]] of Object.entries(tableInfo)){
  function validate(list){
   let m=new Map(list.map(x=>[x[idField],x]));assert.equal(m.size,list.length);
   if(table==='general_notes') m=notesBeforeCitation188(new Map([...m].map(([id,{__recordIndex,...row}])=>[id,row])));
-  for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);assert.ok(exact(m.get(c.id),c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
+  for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);assert.ok(exact(table==='insects'&&c.id===followingAphidSuccessor?projectAphidSuccessor(m.get(c.id),c.id,c.after):m.get(c.id),c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
  }
  test(table+' following source evidence, exact data and mirrors',()=>{validate(rows);assert.deepEqual(raw,fs.readFileSync(path.join(ROOT,'public',table+'.csv')));});
  test(table+' following source reversion rejects every changed row',()=>{for(const c of ledger.changes)assert.throws(()=>validate(rows.map(row=>row[idField]===c.id?c.before:row)),{name:'AssertionError'},c.id);});

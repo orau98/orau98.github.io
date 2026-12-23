@@ -8,6 +8,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
+import {p0AphidSuccessors,projectAphidSuccessor} from './helpers/aphidNomenclatureSuccessor.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const ROOT = path.join(path.dirname(__filename), '..');
@@ -196,7 +197,8 @@ test('versioned aphid ledger is narrowly scoped and applied to normalized and pu
         assert.equal(hosts.has(audit.record_id), false, `${collection}: ${audit.record_id}`);
         continue;
       }
-      const row = audit.entity === 'insect' ? insects.get(audit.record_id) : hosts.get(audit.record_id);
+      let row = audit.entity === 'insect' ? insects.get(audit.record_id) : hosts.get(audit.record_id);
+      if (audit.entity === 'insect' && p0AphidSuccessors.has(audit.record_id)) row=projectAphidSuccessor(row,audit.record_id,approved);
       assert.ok(row, `${collection}: ${audit.record_id}`);
       for (const [field, value] of Object.entries(approved)) {
         assert.equal(row[field], value, `${collection}: ${audit.record_id}.${field}`);
