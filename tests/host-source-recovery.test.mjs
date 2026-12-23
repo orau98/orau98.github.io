@@ -36,7 +36,20 @@ test('原典で再確認した食草データと公開CSVが一致する', () =>
       'hostplant-902724': '初夏に葉に赤みをおびた虫癭を形成する',
       'hostplant-902725': '',
     };
-    if (Object.hasOwn(laterElmNotes, item.recordId)) {
+    if (['host-nov26-source-H595-momi','host-nov26-source-0832-ooyomogi'].includes(item.recordId)) {
+      const ledger=JSON.parse(read('../data/source_audits/short-source-host-original-2026-12-23.json'));
+      const entries=ledger.changes.filter(x=>x.id===item.recordId);
+      assert.equal(entries.length,1);
+      const [entry]=entries;
+      assert.deepEqual(entry.before,historical);
+      assert.deepEqual(records.get(item.recordId),entry.after);
+      if (item.recordId==='host-nov26-source-H595-momi') {
+        assert.equal(entry.after.reference,'鈴木邦雄・南雅之 (2018) p. 18');
+      } else {
+        assert.equal(entry.after.observation_type,'文献（海外・明記）');
+        assert.equal(entry.after.plant_part,'');
+      }
+    } else if (Object.hasOwn(laterElmNotes, item.recordId)) {
       assert.equal(historical.insect_id, 'species-21065');
       assert.equal(historical.reference, '日本原色アブラムシ図鑑');
       assert.equal(historical.plant_name, item.recordId === 'hostplant-902724' ? 'ハルニレ' : 'アキニレ');

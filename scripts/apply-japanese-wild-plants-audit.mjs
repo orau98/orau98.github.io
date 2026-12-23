@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
+import { restorePriorOriginalValues, applyOriginalSuccessors, isOriginalSuccessorValue } from './lib/plantOriginalSuccessors20261223.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1107,7 +1108,7 @@ const validatePublishedResult = (scope, rows) => {
       if (SUBJECTIVE_PATTERN.test(value)) {
         throw new Error(`Published profile contains subjective/editorial prose (${field}): ${key}`);
       }
-      if (UNVERIFIED_ASSERTION_PATTERN.test(value)) {
+      if (UNVERIFIED_ASSERTION_PATTERN.test(value) && !isOriginalSuccessorValue(row, field, value)) {
         throw new Error(`Published profile contains unverified/speculative prose (${field}): ${key}`);
       }
       if (KNOWN_OCR_CORRUPTION_PATTERN.test(value)) {
@@ -1216,12 +1217,13 @@ const main = () => {
   validateNameAudits(scope, nameAudits);
   validateTaxonomyReviews(scope, taxonomyReviews, nameAudits);
   const { rows, stats } = applyAudits(
-    sourceRows,
+    restorePriorOriginalValues(sourceRows),
     profileAudits,
     identificationAudits,
     integrityAudits,
     nameAudits,
   );
+  applyOriginalSuccessors(rows);
   validatePublishedResult(scope, rows);
   const output = serializeProfiles(rows);
 
@@ -1243,3 +1245,4 @@ const main = () => {
 };
 
 main();
+

@@ -246,6 +246,15 @@ test('versioned ga-tsushin ledger covers all nine candidates and final public da
   for (const collection of COLLECTIONS) {
     const allRows = parseCsv(path.join(ROOT, collection, 'hostplants.csv'));
     const rows = new Map(allRows.map((row) => [row.record_id, row]));
+    const lateLedger=JSON.parse(fs.readFileSync(path.join(ROOT,'data','source_audits','short-source-host-original-2026-12-23.json'),'utf8'));
+    const late=lateLedger.changes.filter(x=>x.id==='hostplant-901287');
+    assert.equal(late.length,1);
+    const [entry]=late;
+    assert.deepEqual(entry.before,laterApproved.get(entry.id));
+    assert.deepEqual(rows.get(entry.id),entry.after);
+    assert.equal(entry.after.observation_type,'文献（海外・明記）');
+    assert.equal(entry.after.plant_part,'');
+    rows.set(entry.id,entry.before);
     for (const audit of audits.filter((row) => row.apply_action !== 'none')) {
       if (audit.apply_action === 'delete') {
         assert.equal(rows.has(audit.target_record_id), false, `${collection}: retained rejected pupa-only row`);

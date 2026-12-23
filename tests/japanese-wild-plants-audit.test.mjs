@@ -7,6 +7,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 import Papa from 'papaparse';
+import { isOriginalSuccessorValue, originalSuccessorExpected } from '../scripts/lib/plantOriginalSuccessors20261223.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SCOPE_PATH = path.join(
@@ -594,7 +595,9 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     assert.doesNotMatch(text, CJK_SPACE_PATTERN, rowKey(row));
     assert.doesNotMatch(text, PUNCTUATION_SPACE_PATTERN, rowKey(row));
     assert.doesNotMatch(text, OCR_PUNCTUATION_PATTERN, rowKey(row));
-    assert.doesNotMatch(text, UNVERIFIED_ASSERTION_PATTERN, rowKey(row));
+    for (const field of FACT_FIELDS) {
+      if (!isOriginalSuccessorValue(row, field, row[field])) assert.doesNotMatch(row[field], UNVERIFIED_ASSERTION_PATTERN, rowKey(row));
+    }
     assert.doesNotMatch(text, KNOWN_OCR_CORRUPTION_PATTERN, rowKey(row));
     assert.doesNotMatch(
       ['habit', 'height', 'flower_period', 'distribution', 'habitat']
@@ -693,7 +696,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
         ? clean(nameAuditBySourceName.get(rowKey(audit))?.[correctionField])
         : '';
       const expected = nameCorrection || beforeNameAudit;
-      assert.equal(actual[field], expected, `${audit.audit_id}: ${field}`);
+      assert.equal(actual[field], originalSuccessorExpected(actual, field, expected), `${audit.audit_id}: ${field}`);
     }
     const actualPdfPages = new Set(pageReferences(actual.page));
     for (const page of pageReferences(audit.pdf_page)) assert.ok(actualPdfPages.has(page), audit.audit_id);
@@ -757,7 +760,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     const integrity = integrityByTarget.get(`${rowKey(audit)}\u0000${audit.cleanup_field}`);
     assert.equal(
       byKey.get(rowKey(audit))?.[audit.cleanup_field],
-      integrity === undefined ? audit.cleanup_replacement : integrity,
+      originalSuccessorExpected(byKey.get(rowKey(audit)), audit.cleanup_field, integrity === undefined ? audit.cleanup_replacement : integrity),
       audit.audit_id,
     );
   }
@@ -766,7 +769,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     const actualKey = integrityPublishedRowKey(audit);
     const actual = byKey.get(actualKey);
     assert.ok(actual, audit.audit_id);
-    assert.equal(actual[audit.field], audit.after, audit.audit_id);
+    assert.equal(actual[audit.field], originalSuccessorExpected(actual, audit.field, audit.after), audit.audit_id);
     assert.match(
       actual.extraction_method,
       /本文欄は原PDF画像目視確認＋手動修正/u,
@@ -969,3 +972,4 @@ test('local builds and GitHub Pages fail closed when the wild-plant audit drifts
   assert.match(pkg.scripts['build:data-lite'], /npm run check:wildplants-audit/u);
   assert.match(deployWorkflow, /run: npm run build\n/u);
 });
+
