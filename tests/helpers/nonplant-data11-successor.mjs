@@ -1,3 +1,4 @@
+import {projectJhj22Predecessor} from './jhj22-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -17,7 +18,7 @@ for(const id of ids)assert.deepEqual(byFix.get(id).before,oldRows.get(id),id);
 function assertSuccessors(rows){
  const m=new Map(rows.map(r=>[r.record_id,r]));
  assert.equal(m.size,rows.length);
- for(const {after} of fixture.rows)assert.deepEqual(m.get(after.record_id),after,after.record_id);
+ for(const {after} of fixture.rows)assert.deepEqual(after.record_id==='hostplant-905950'?projectJhj22Predecessor(m.get(after.record_id)):m.get(after.record_id),after,after.record_id);
 }
 export function projectToPriorJhj208(rows){
  assertSuccessors(rows);

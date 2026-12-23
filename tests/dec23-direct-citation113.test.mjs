@@ -1,3 +1,4 @@
+import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {projectPages126Record} from './helpers/pages126-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -37,7 +38,7 @@ test('113 original-source references are sealed, exact and reference-only',()=>{
  for(const t of ['hostplants','general_notes']){
  const rows=read('../normalized_data/'+t+'.csv');
  assert.deepEqual(rows,read('../public/'+t+'.csv'));
- const prior=t==='hostplants'?projectCondition8(rows,'citation113'):rows;
+ const prior=t==='hostplants'?projectCondition8(rows.map(projectJhj22Predecessor),'citation113'):rows;
  maps[t]=new Map(prior.map(r=>[r.record_id,r]));assert.equal(maps[t].size,rows.length);
  }
  for(const d of direct){const row=maps[d.table].get(d.row.record_id);checkDirect(d,row);assert.throws(()=>checkDirect(d,row,a=>a===d.atom?d.before:getSourceLink(a)));assert.throws(()=>checkDirect(d,{...row,[Object.hasOwn(row,'notes')?'notes':'content']:(row.notes||row.content||'')+'altered'}));}

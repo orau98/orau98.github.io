@@ -10954,16 +10954,16 @@ hostplant-905888,species-5559,ノゲシ,キク科,,,,富樫 (1982),食草とし�
 hostplant-905893,species-4238,ミヤマホツツジ,ツツジ科,野外（国内）,,幼虫,神保一義・柳田慶浩 (1982),"肩ノ小屋–位ヶ原登山道（2,600–2,700 m）、8月12日23–0時、幼虫6個体 / 調査年は原著本文と英文Summaryで不一致"
 hostplant-905894,species-4412,ミヤマホツツジ,ツツジ科,野外（国内）,,幼虫,神保一義・柳田慶浩 (1982),"位ヶ原（2,500 m）、8月15日20時、幼虫4個体 / 調査年は原著本文と英文Summaryで不一致"
 hostplant-905895,species-3940,ウンシュウミカン,ミカン科,,,,行徳直巳 (1982),新寄主植物として記録
-hostplant-905896,species-4389,ビワ,バラ科,,花,幼虫,行徳直巳 (1982),原文: ビワの花から幼虫を採集飼育
+hostplant-905896,species-4389,ビワ,バラ科,野外（国内）,花,幼虫,行徳直巳 (1982),原文: ビワの花から幼虫を採集飼育
 hostplant-905897,species-4476,クリ,ブナ科,飼育（国内）,葉,幼虫,町島佳幸 (1983),クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食
 hostplant-905898,species-5404,イブキシモツケ,バラ科,,,,喜多斉 (1983),イブキシモツケ（Spiraea nervosa）を食草として確認
 hostplant-905901,species-20438,シロバナエンレイソウ,シュロソウ科,,,,小木広行 (1984) 蛾類通信125:399,シロバナエンレイソウ（ユリ科）とアマドコロ（ユリ科）を食草として記録
 hostplant-905903,species-5177,ミヤマザクラ,バラ科,,,,小木広行 (1984) 蛾類通信126:1,ミヤマザクラ（バラ科）を食草として確認 / 北海道苫小牧で幼虫を採集、飼育により羽化
 hostplant-905904,species-5685,イチイガシ,ブナ科,野外（国内）,葉,幼虫,行徳直己 (1984) 蛾類通信126:2-3,福岡県甘木市でイチイガシ（Quercus gilva）から幼虫を採集して飼育・羽化を確認した / 吉井町では同じ樹種から繭を採集した
-hostplant-905905,species-5445,ヌルデ,ウルシ科,,,,行徳直己 (1984) 蛾類通信126:7-8,ヌルデ（ウルシ科）を食草として確認 / 福岡県浮羽郡で幼虫を採集、飼育により羽化
+hostplant-905905,species-5445,ヌルデ,ウルシ科,飼育（国内）,葉,幼虫,行徳直己 (1984) 蛾類通信126:7-8,ヌルデ（ウルシ科）を食草として確認 / 福岡県浮羽郡で幼虫を採集、飼育により羽化
 hostplant-905906,species-1842,ミネヤナギ,ヤナギ科,,,,ga-tsushin-126-togashi-1984 p. 9,ミネヤナギを食草として確認 / 石川県加賀白山で幼虫を採集、飼育により羽化
 hostplant-905907,species-1968,クマシデ,カバノキ科,,,,ga-tsushin-126-togashi-1984 p. 9,クマシデを食草として確認 / 石川県中宮温泉で幼虫を採集、飼育により羽化
-hostplant-905910,species-20705,アキタブキ,キク科,,,,ga-tsushin-141-ogi-1987 p. 244,食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認
+hostplant-905910,species-20705,アキタブキ,キク科,野外（国内）,,幼虫,ga-tsushin-141-ogi-1987 p. 244,食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認
 hostplant-905911,species-2224,ツツジ,ツツジ科,,,,ga-tsushin-141-p245-1 p. 248,キバナシャクナゲ（ツツジ科Rhododendron aureum）をつづった巣から蛹を得て、食草として確認
 hostplant-905922,species-2562,サツマイモ,ヒルガオ科,,,,富永 (1997),サツマイモ Ipomoea batatasを食草として沖縄本島で確認
 hostplant-905924,species-5821,ハルノノゲシ,キク科,,,,"大林, 竹内 (1997)",小笠原でオオバナノセンダングサ、ハルノノゲシ（キク科）を食草として確認
@@ -10972,13 +10972,13 @@ hostplant-905932,species-3256,ショウベンノキ,ミツバウツギ科,,,,ga-
 hostplant-905934,species-3896,ウラジロエノキ,アサ科,,,,ga-tsushin-201-tanahara-e-1998 p. 12,ニレ科のウラジロエノキ Trema orientalisを食草として追加
 hostplant-905937,species-2786,オニグルミ,クルミ科,,,,ga-tsushin-204-murase-1999-phycitinae p. 61,オニグルミ（クルミ科 Juglans mandshurica var. sachalinensis）での寄生を確認
 hostplant-905938,species-2565,イボタノキ,モクセイ科,,,,ga-tsushin-204-murase-1999-moca p. 62,イボタノキ（モクセイ科 Ligustrum obtusifolium）での寄生を確認
-hostplant-905939,species-4945,オオハマボウ,アオイ科,,,,ga-tsushin-204-tominaga-1999 p. 76,幼虫の食草がオオハマボウ（アオイ科 Hibiscus tiliaceus）であることを確認
+hostplant-905939,species-4945,オオハマボウ,アオイ科,野外（国内）,葉,幼虫,ga-tsushin-204-tominaga-1999 p. 76,幼虫の食草がオオハマボウ（アオイ科 Hibiscus tiliaceus）であることを確認
 hostplant-905942,species-20640,クロマメノキ,ツツジ科,,,,神保一義・柳田慶浩 (1981),クロマメノキ、ガンコウラン、ナツハゼを食草として確認
 hostplant-905943,species-5695,チドリノキ,ムクロジ科,野外（国内）,,,藤原麒一郎 (1981) 蛾類通信111号「ネグロケンモンの食草追加」,チドリノキ（カエデ科）を食草として確認
 hostplant-905944,species-4686,リョウブ,リョウブ科,野外（国内）,,,藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」,リョウブ（岐阜県岐阜市金華山）を食草として確認
 hostplant-905947,species-5290,ツゲ,ツゲ科,,,,大和田守 (1982),ツゲ（Buxus microphylla、ツゲ科）の若葉を食草として確認 / 東京都奥多摩日原で採集
-hostplant-905949,species-3373,クチナシ,アカネ科,,,,行徳直己 (1982),クチナシ（Gardenia jasminoides、アカネ科）の実を寄主植物として確認 / 福岡県浮羽郡吉井町で採集
-hostplant-905950,species-5403,ナシ属,バラ科,,,,ga-tsushin-118-p291-sugi,Pyrus（ナシ属、バラ科）につくことを確認 / 長野県開田村で野生のPyrusから終齢幼虫を発見
+hostplant-905949,species-3373,クチナシ,アカネ科,野外（国内）,果実,幼虫,行徳直己 (1982),クチナシ（Gardenia jasminoides、アカネ科）の実を寄主植物として確認 / 福岡県浮羽郡吉井町で採集
+hostplant-905950,species-5403,ナシ属,バラ科,野外（国内）,,幼虫,ga-tsushin-118-p291-sugi,Pyrus（ナシ属、バラ科）につくことを確認 / 長野県開田村で野生のPyrusから終齢幼虫を発見
 hostplant-905951,species-4991,チヂミザサ,イネ科,,葉,幼虫,山本光人 (1982),神奈川県海老名市で葉から幼虫を採集し、飼育して雌成虫の羽化を確認した
 hostplant-905952,species-2027,キクザキイチリンソウ,キンポウゲ科,野外（国内）,葉,幼虫,富樫一次 (1983) 蛾類通信120:315-316,幼虫はキクザキイチリンソウの葉を巻き、中で葉を食べていた / 著者は本種の初の食草記録と考えた
 hostplant-905954,species-4941,バッコヤナギ,ヤナギ科,野外（国内）,葉,幼虫,富樫一次 (1983) 蛾類通信120:315-316,白山の別当出合でバッコヤナギの葉を食べていた幼虫を採集し、飼育した / 1982年8月16日、17日に各1頭が羽化した / 著者は国内で最初の確実な食草記録と考えた
@@ -10995,18 +10995,18 @@ hostplant-905973,species-5398,アベマキ,ブナ科,,,,伊藤国彦 (1984),ア�
 hostplant-905975,species-1679,ブナ,ブナ科,,,,ga-tsushin-129-togashi-1984 p. 59,ブナ（Fagus crenata）を食草として確認 / これまで本種の食草記録はなかった
 hostplant-905979,species-0852,コナラ,ブナ科,,,,藤沢勝利 (1985),コナラ（Quercus serrata）、ミズナラ（Quercus mongolica）を食草として確認
 hostplant-905981,species-6021,ナガボノワレモコウ,バラ科,,,,ga-tsushin-131-ogi-1985a p. 83,ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認
-hostplant-905982,species-3790,フジマメ,マメ科,,,,大野正男 (1985),フジマメ（Dolichos lablab、マメ科）を食草として確認
+hostplant-905982,species-3790,フジマメ,マメ科,野外（国内）,葉,幼虫,大野正男 (1985),フジマメ（Dolichos lablab、マメ科）を食草として確認
 hostplant-905983,species-5224,ハクウンボク,エゴノキ科,,,,ga-tsushin-131-p93-sugi,ハクウンボク（Styrax obassia、エゴノキ科）を食草として確認
 hostplant-905984,species-5298,オニウシノケグサ,イネ科,,,,ga-tsushin-132-ogi-1985b p. 97,オニウシノケグサ（イネ科）、カワラスゲ（カヤツリグサ科）を食草として確認
 hostplant-905985,species-5299,アゼスゲ,カヤツリグサ科,,,,ga-tsushin-132-ogi-1985b p. 98,ビロードスゲ、アゼスゲ（カヤツリグサ科）、オニウシノケグサ（イネ科）を食草として確認
 hostplant-905986,species-1568,アカギ,コミカンソウ科,,,,ga-tsushin-132-p103-sugi,大発生、奄美大島で初記録
 hostplant-905987,species-4090,サラシナショウマ,キンポウゲ科,,,,大和田守 (1985),サラシナショウマ（Cimicifuga simplex）を食草として確認
-hostplant-905988,species-3131,ゴマナ,キク科,,,,富樫一次 (1985),ゴマナ（Aster glehnii hondoensis）を食草として確認、本種の食草としては初記録
-hostplant-905989,species-5587,ヤクシソウ,キク科,,,,富樫一次 (1985),ヤクシソウ（Youngia denticulata）を食草として確認、野外における食草としては初記録
+hostplant-905988,species-3131,ゴマナ,キク科,野外（国内）,葉,幼虫,富樫一次 (1985),ゴマナ（Aster glehnii hondoensis）を食草として確認、本種の食草としては初記録
+hostplant-905989,species-5587,ヤクシソウ,キク科,野外（国内）,葉,幼虫,富樫一次 (1985),ヤクシソウ（Youngia denticulata）を食草として確認、野外における食草としては初記録
 hostplant-905994,species-20723,アキタブキ,キク科,,,,ga-tsushin-134-ogi-1986a p. 142,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Polygonum sachalinense（オオイタドリ、タデ科）、Primula japonica（クリンソウ、サクラソウ科）、Lamium barbatum（オドリコソウ、シソ科）を記録
 hostplant-905995,species-20731,アキタブキ,キク科,,,,ga-tsushin-134-ogi-1986a p. 142,食草としてCirsium kamtschaticum（チシマアザミ、キク科）、Petasites japonicus var. giganteus（アキタブキ、キク科）、Trifolium repens（シロツメクサ、マメ科）、Oenothera biennis（アレチマツヨイグサ、アカバナ科）、Polygonum weyrichii（ウラジロタデ、タデ科）を記録
 hostplant-905997,species-5591,エゾイラクサ,イラクサ科,,,,ga-tsushin-135-ogi-1986 p. 145,食草：エゾイラクサ（イラクサ科）、エゾゴマナ（キク科）、チシマアザミ（キク科）、シソ科植物からも確認
-hostplant-905999,species-4199,ヨモギ,キク科,,,,ga-tsushin-135-sato-1986 p. 154,幼虫の食草はヨモギ属（Artemisia）のみ、ヨモギ属に固有であることが判明
+hostplant-905999,species-4199,ヨモギ,キク科,野外（国内）,,幼虫,ga-tsushin-135-sato-1986 p. 154,野外でヨモギ（Artemisia princeps）への寄生を確認し、飼育でもヨモギを使用 / 他の供試植物を摂食しなかったため、著者はヨモギ属に特異的であると考察
 hostplant-906001,species-0934,ヤブツバキ,ツバキ科,,,,倉永善太郎 (1986),ヤブツバキ（ツバキ科）、サザンカ（ツバキ科）の害虫として確認、長崎県壱岐郡、宮崎市で発見
 hostplant-906003,species-2138,ネジキ,ツツジ科,,,,ga-tsushin-137-p183-togashi-exact,
 hostplant-906005,species-0829,シシウド,セリ科,,,,ga-tsushin-137-p183-togashi-exact,
@@ -11030,8 +11030,8 @@ hostplant-906046,species-6024,ヤマモモ,ヤマモモ科,,,,小木広行 (1989
 hostplant-906047,species-5316,ケヤキ,ニレ科,飼育（国内）,枯れ葉,幼虫,ga-tsushin-156-iwasaki-herminia-1989,1989年、宮城県古川市で得た雌から採卵し、幼虫を湿らせたケヤキの枯れ葉で飼育した / 全齢期にわたり摂食し、成虫が羽化した（岩崎1989 p. 81）
 hostplant-906049,species-4610,ウバメガシ,ブナ科,,,,"ga-tsushin-156-nakamura-sugi-quadricalcarifera-1989",ウバメガシ(Quercus phillyraeoides)を新食樹として確認
 hostplant-906050,species-20708,フジハタザオ,アブラナ科,,,,ga-tsushin-156-nakamura-1989 p. 87,フジハタザオ(Arabis serrata)を食草として確認 / 幼虫期の初記載
-hostplant-906052,species-3187,イヌビワ,クワ科,,,,吉安裕 (1989),イヌビワ(Ficus erecta)の果実を食害することを確認
-hostplant-906053,species-3040,コナギ,ミズアオイ科,,,,吉安裕 (1989),コナギ(Monochoria vaginalis var. plantaginea)を食草として確認
+hostplant-906052,species-3187,イヌビワ,クワ科,野外（国内）,果実,幼虫,吉安裕 (1989),イヌビワ(Ficus erecta)の果実を食害することを確認
+hostplant-906053,species-3040,コナギ,ミズアオイ科,野外（国内）,,幼虫,吉安裕 (1989),コナギ(Monochoria vaginalis var. plantaginea)を食草として確認 / 原報は野外のコナギ上で幼虫を発見し、葉片を切り取って携帯巣を作ることを記載 / 摂食部位の直接記載はない
 hostplant-906057,species-20762,エゾノギシギシ,タデ科,,,,ga-tsushin-158-ogi-xestia-1990,エゾノギシギシ（タデ科）、オオイタドリ（タデ科）、フキ（キク科）、エゾノキツネアザミ（キク科）、アレチマツヨイグサ（アカバナ科）、シロツメクサ（マメ科）、バイケイソウ（ユリ科）、オドリコソウ（シソ科）、ダイコンソウ（バラ科）、ビロードモウズイカ（ゴマノハグサ科）を確認
 hostplant-906061,species-6050,ツゲ,ツゲ科,,,,"ga-tsushin-160-nakamura-funakoshi-conistra-1990",ツゲ（Buxus microphylla var. japonica）を食草として確認 / ツゲを食する6番目の蛾として記録
 hostplant-906062,species-4538,キバナカワラマツバ,アカネ科,,,,"野崎敦士,宮田彬 (1990)",キバナカワラマツバ（Galium verum var. asiaticum）を食草として確認 / 熊本県での幼虫採集・羽化成功
@@ -11064,8 +11064,8 @@ hostplant-906700,species-5609,ガンコウラン,ツツジ科,,,,神保一義・
 hostplant-906703,species-3142,サンカヨウ,メギ科,,,,富樫一次 (1996),サンカヨウ Diphyleia grayi（メギ科）から幼虫を飼育
 hostplant-906705,species-4944,ミズナラ,ブナ科,,,,富樫一次 (1996),ミズナラ Quercus mongolica var. grosseserrata から幼虫を飼育
 hostplant-906707,species-4468,イヌブナ,ブナ科,採集植物,材・枝,卵,三田村敏正 (1997),1996年2月24日、福島県いわき市田人町才鉢のイヌブナ枝で8卵を確認 / 幼虫の摂食は未確認
-hostplant-906708,species-20645,フシグロ,ナデシコ科,,,,小木広行 (1997),フシグロ Silene firma（ナデシコ科）から幼虫を採集・飼育
-hostplant-906709,species-20650,カワラナデシコ,ナデシコ科,,,,小木広行 (1997),カワラナデシコ Dianthus superbus（ナデシコ科）から幼虫を多数採集・飼育
+hostplant-906708,species-20645,フシグロ,ナデシコ科,,,幼虫,小木広行 (1997),フシグロ Silene firma（ナデシコ科）から幼虫を採集・飼育
+hostplant-906709,species-20650,カワラナデシコ,ナデシコ科,野外（国内）,種子,幼虫,小木広行 (1997),カワラナデシコ Dianthus superbus（ナデシコ科）から幼虫を多数採集・飼育
 hostplant-906711,species-4956,アキニレ,ニレ科,飼育（国内）,葉,幼虫,ga-tsushin-196-murase-1997 p. 349,1997年、和歌山県の複数地点でアキニレ Ulmus parvifolia（ニレ科）の小枝から幼虫・繭を採集し、飼育・観察 / 幼虫は葉を食した（村瀬1997 p. 349）
 hostplant-906713,species-4812,ウスベニニガナ,キク科,,,,ga-tsushin-197-tominaga-1998 p. 353,ウスベニニガナ Emilia sonchifolia（キク科）を食草と確認
 hostplant-906716,species-4527,ナガミボチョウジ,アカネ科,飼育,葉,幼虫,富永智 (1998) 蛾類通信198号,沖縄本島で産み付けられた卵を植物ごと持ち帰り、鉢植えのナガミボチョウジを与えて成虫まで飼育
@@ -11110,7 +11110,7 @@ hostplant-907328,species-20731,ウラジロタデ,タデ科,,,,ga-tsushin-134-og
 hostplant-907329,species-5591,エゾゴマナ,キク科,,,,ga-tsushin-135-ogi-1986 p. 145,食草：エゾイラクサ（イラクサ科）、エゾゴマナ（キク科）、チシマアザミ（キク科）、シソ科植物からも確認
 hostplant-907330,species-5591,チシマアザミ,キク科,,,,ga-tsushin-135-ogi-1986 p. 145,食草：エゾイラクサ（イラクサ科）、エゾゴマナ（キク科）、チシマアザミ（キク科）、シソ科植物からも確認
 hostplant-907331,species-0934,サザンカ,ツバキ科,,,,倉永善太郎 (1986),ヤブツバキ（ツバキ科）、サザンカ（ツバキ科）の害虫として確認、長崎県壱岐郡、宮崎市で発見
-hostplant-907336,species-5628,メヒシバ,イネ科,,,,船越 (1989),エノコログサ、メヒシバを摂食することを確認
+hostplant-907336,species-5628,メヒシバ,イネ科,飼育（国内）,,幼虫,船越 (1989),エノコログサ、メヒシバを摂食することを確認
 hostplant-907337,species-20762,オオイタドリ,タデ科,,,,ga-tsushin-158-ogi-xestia-1990,エゾノギシギシ（タデ科）、オオイタドリ（タデ科）、フキ（キク科）、エゾノキツネアザミ（キク科）、アレチマツヨイグサ（アカバナ科）、シロツメクサ（マメ科）、バイケイソウ（ユリ科）、オドリコソウ（シソ科）、ダイコンソウ（バラ科）、ビロードモウズイカ（ゴマノハグサ科）を確認
 hostplant-907338,species-20762,フキ,キク科,,,,ga-tsushin-158-ogi-xestia-1990,エゾノギシギシ（タデ科）、オオイタドリ（タデ科）、フキ（キク科）、エゾノキツネアザミ（キク科）、アレチマツヨイグサ（アカバナ科）、シロツメクサ（マメ科）、バイケイソウ（ユリ科）、オドリコソウ（シソ科）、ダイコンソウ（バラ科）、ビロードモウズイカ（ゴマノハグサ科）を確認
 hostplant-907339,species-20762,エゾノキツネアザミ,キク科,,,,ga-tsushin-158-ogi-xestia-1990,エゾノギシギシ（タデ科）、オオイタドリ（タデ科）、フキ（キク科）、エゾノキツネアザミ（キク科）、アレチマツヨイグサ（アカバナ科）、シロツメクサ（マメ科）、バイケイソウ（ユリ科）、オドリコソウ（シソ科）、ダイコンソウ（バラ科）、ビロードモウズイカ（ゴマノハグサ科）を確認
@@ -14475,7 +14475,7 @@ hostplant-913239,species-4849,ヨモギ,キク科,飼育,,,寺本憲之 (1984),�
 hostplant-913240,species-4849,セイヨウタンポポ,キク科,飼育,,,寺本憲之 (1984),クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す
 hostplant-913241,species-4849,ノゲシ,キク科,飼育,,,寺本憲之 (1984),クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す
 hostplant-913242,species-5795,カラマツ,マツ科,,,幼虫,ga-tsushin-127-nakamura-1984 p. 27,1983年9月3〜4日、群馬県湯の丸高原でカラマツ（原著 Larix leptolepis Gord.）から幼虫13頭を叩き落として採集（うち9頭は老熟幼虫） / 飼育し羽化を確認した（中村1984 p. 27）
-hostplant-913243,species-20705,アマドコロ,クサスギカズラ科,,,,ga-tsushin-141-ogi-1987 p. 244,食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認
+hostplant-913243,species-20705,アマドコロ,クサスギカズラ科,野外（国内）,,幼虫,ga-tsushin-141-ogi-1987 p. 244,食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認
 hostplant-913244,species-2224,キバナシャクナゲ,ツツジ科,,,,ga-tsushin-141-p245-1 p. 248,キバナシャクナゲ（ツツジ科Rhododendron aureum）をつづった巣から蛹を得て、食草として確認
 hostplant-913245,species-3534,ガガイモ,キョウチクトウ科,,,,吉安裕 (1991),ガガイモ科ガガイモ（Metaplexis japonica）を食草として確認
 hostplant-913246,species-1544,ヌマガヤ,イネ科,野外（国内）,葉,幼虫,ga-tsushin-172-nakamura-1993-balataea p. 385,愛知県豊橋市の葦毛湿原で、幼虫がヌマガヤの葉の上から見つかった
@@ -14508,8 +14508,8 @@ hostplant-913276,species-5679,ヒルガオ,ヒルガオ科,,,,小木広行 (1980
 hostplant-913277,species-4177,キバナシャクナゲ,ツツジ科,,,,神保一義・柳田慶浩 (1981),キバナシャクナゲ（ツツジ科）を食草として確認
 hostplant-913278,species-20640,ナツハゼ,ツツジ科,,,,神保一義・柳田慶浩 (1981),クロマメノキ、ガンコウラン、ナツハゼを食草として確認
 hostplant-913279,species-4973,トキワガキ,カキノキ科,野外（国内）,,,藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」,トキワガキ（岐阜県岐阜市長良）を食草として確認
-hostplant-913280,species-5397,イワシモツケ,バラ科,,,,ga-tsushin-118-p286-sugi,Spiraea nipponica Maxim（イワシモツケ、バラ科）を食草として確認 / 長野県白馬村で終齢幼虫5頭を採取
-hostplant-913281,species-3346,キョウチクトウ,キョウチクトウ科,,,,中村正直 (1982),キョウチクトウ（Nerium indicum、キョウチクトウ科）の花を食害する新害虫として記録
+hostplant-913280,species-5397,イワシモツケ,バラ科,野外（国内）,,幼虫,ga-tsushin-118-p286-sugi,Spiraea nipponica Maxim（イワシモツケ、バラ科）を食草として確認 / 長野県白馬村で終齢幼虫5頭を採取
+hostplant-913281,species-3346,キョウチクトウ,キョウチクトウ科,野外（国内）,花・蕾,幼虫,中村正直 (1982),キョウチクトウ（Nerium indicum、キョウチクトウ科）の花を食害する新害虫として記録
 hostplant-913282,species-5725,ハンノキ,カバノキ科,野外（国内）,葉,幼虫,富樫一次 (1983) 蛾類通信120:315-316,1981年9月にハンノキの葉を食べていた幼虫を採集 / 飼育すると蛹で越冬し、翌春に羽化した / 著者は初の食草記録と考えた
 hostplant-913284,species-6065,カシワ,ブナ科,,,,ga-tsushin-121-ogi-1983-jodia p. 331,カシワ（ブナ科）を食草として追加 / これまでにクヌギが知られていた
 hostplant-913285,species-5921,オトギリソウ,オトギリソウ科,文献,,幼虫,ga-tsushin-121-ogi-1983 p. 335; ga-tsushin-134-ogi-1986b p. 143,1982年9月5日、北海道苫小牧市明野でオトギリソウの根際から終齢幼虫5頭を採集し、1頭が10月10日に羽化（小木1983 p.335） / 小木1986 p.143にてコモクメヨトウと訂正 / 根際は幼虫の採集位置で、摂食部位の明記はない
@@ -14553,8 +14553,8 @@ hostplant-913323,species-5595,ホザキシモツケ,バラ科,,,,ga-tsushin-135-
 hostplant-913324,species-5595,ナガボノシロワレモコウ,バラ科,,,,ga-tsushin-135-ogi-1986 p. 146,
 hostplant-913325,species-4199,ヨモギ属,キク科,,,,ga-tsushin-135-sato-1986 p. 154,幼虫の食草はヨモギ属（Artemisia）のみ、ヨモギ属に固有であることが判明
 hostplant-913326,species-4861,ガジュマル,クワ科,,,,"中村正直, 中本英一 (1986)",
-hostplant-913327,species-5980,アキタブキ,キク科,,,,ga-tsushin-136-ogi-1986-hydraecia p. 168,アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認
-hostplant-913328,species-5980,ハンゴンソウ,キク科,,,,ga-tsushin-136-ogi-1986-hydraecia p. 168,アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認
+hostplant-913327,species-5980,アキタブキ,キク科,野外（国内）,根,幼虫,ga-tsushin-136-ogi-1986-hydraecia p. 168,アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認
+hostplant-913328,species-5980,ハンゴンソウ,キク科,,,幼虫,ga-tsushin-136-ogi-1986-hydraecia p. 168,アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認
 hostplant-913329,species-0707,ウラジロガシ,ブナ科,,,,ga-tsushin-137-p183-togashi-exact,
 hostplant-913330,species-3926,カツラ,カツラ科,,,,ga-tsushin-137-p183-togashi-exact,
 hostplant-913331,species-5806,キリ,キリ科,,,,ga-tsushin-137-p183-togashi-exact,
@@ -14576,7 +14576,7 @@ hostplant-913350,species-5426,イワオウギ,マメ科,野外（国内）,,幼�
 hostplant-913351,species-6117,ホザキシモツケ,バラ科,,,,小木 (1988),ホザキシモツケ Spiraea pinnatifida Maxim.（バラ科）を食草として確認
 hostplant-913352,species-6006,ススキ,イネ科,野外（国内）,茎,幼虫,工藤 (1988),枯れた株の地際～根茎・地上茎内部に幼虫が穿孔し、髄を摂食していた
 hostplant-913353,species-3389,フモトシダ,コバノイシカグマ科,,,,"吉安, 金野 (1988)",フモトシダ Microlepia marginata (Panzer) C. Chr.を新食草として確認
-hostplant-913354,species-5628,エノコログサ,イネ科,,,,船越 (1989),エノコログサ、メヒシバを摂食することを確認
+hostplant-913354,species-5628,エノコログサ,イネ科,飼育（国内）,,幼虫,船越 (1989),エノコログサ、メヒシバを摂食することを確認
 hostplant-913355,species-0841,シャク,セリ科,,,,ga-tsushin-153-fujisawa-1989 p. 39,シャクAnthriscus sylestris subsp. aemulaより幼虫を採集し、飼育羽化させた
 hostplant-913356,species-0819,マルバハギ,マメ科,,,,ga-tsushin-153-fujisawa-1989 p. 41,食草はマメ科のハギ属（Lespedeza）のヤマハギL. bicolor，マルバハギL. cyrtobotrya，メドハギL. cuneata，キハギL. buergeri
 hostplant-913357,species-0819,メドハギ,マメ科,,,,ga-tsushin-153-fujisawa-1989 p. 41,食草はマメ科のハギ属（Lespedeza）のヤマハギL. bicolor，マルバハギL. cyrtobotrya，メドハギL. cuneata，キハギL. buergeri
@@ -14639,7 +14639,7 @@ hostplant-913414,species-4910,サルスベリ,ミソハギ科,野外（国内）
 hostplant-913415,species-5698,クロツバラ,クロウメモドキ科,,,,高橋滋 (1999),クロツバラ Rhamnus davurica（クロウメモドキ科）であることが判明
 hostplant-913416,species-6110,エゾリンドウ,リンドウ科,,,,小木広行 (1999),エゾリンドウ Gentiana triflora（リンドウ科）から終齢幼虫を採集
 hostplant-913417,species-4005,コンロンカ,アカネ科,,,,棚原功 (1999),コンロンカ葉上の幼虫を採集・飼育し、途中でウスギコンロンカに切り替えて羽化した
-hostplant-913418,species-3905,テイカカズラ,キョウチクトウ科,,,,竹内浩二・大林隆司 (1999),テイカカズラ Trachelospermum asiaticum（キョウチクトウ科）から幼虫を採集
+hostplant-913418,species-3905,テイカカズラ,キョウチクトウ科,野外（国内）,新芽・新葉,幼虫,竹内浩二・大林隆司 (1999),テイカカズラ Trachelospermum asiaticum（キョウチクトウ科）から幼虫を採集
 hostplant-913419,species-6079,ケヤキ,ニレ科,,,,ga-tsushin-206-sasaki-1999 p. 100,食草がケヤキ Zelkova serrata（ニレ科）と判明 / ハルニレとエノキでも摂食
 hostplant-913420,species-6155,シナノキ,アオイ科,,,,杉繁郎 (1999),シナノキの葉をつづる老熟幼虫を採集し、飼育下で蛹化・羽化した / 採集後の摂食はほとんど観察されなかった
 hostplant-913421,species-2315,オクラ,アオイ科,,,,那須義次・安田耕司 (1993),石垣島でオクラに加害することが観察された
