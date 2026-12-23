@@ -721,7 +721,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "203",
     pages: "43-46",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=3",
     references: ["高橋滋 (1999)"],
   },
   {
@@ -769,7 +769,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "199",
     pages: "397-398",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=1",
     references: ["山本光人 (1998)"],
   },
   {
@@ -841,7 +841,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "143",
     pages: "275-276",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=3",
     references: ["西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」"],
   },
   {
@@ -901,7 +901,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "202",
     pages: "21-22",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=5",
     references: ["棚原功・棚原恵 (1999)"],
   },
   {
@@ -925,7 +925,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "131",
     pages: "87-88",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=7",
     references: ["鳥倉英徳 (1985) 蛾類通信131号「湿原のヤガ科 borer の幼生期覚え書」"],
   },
   {
@@ -997,7 +997,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "106",
     pages: "90-92",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj106.pdf#page=8",
     references: ["井上寛 (1980)"],
   },
   {
@@ -1045,7 +1045,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "151",
     pages: "15",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj151.pdf#page=15",
     references: ["工藤広悦 (1989)"],
   },
   {
@@ -1117,7 +1117,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "143",
     pages: "287",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=15",
     references: ["坂部元宏 (1987)"],
   },
   {
@@ -1165,7 +1165,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "205",
     pages: "84",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=4",
     references: ["小木広行 (1999)"],
   },
   {
@@ -1201,7 +1201,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "206",
     pages: "110-111",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj206.pdf#page=14",
     references: ["杉繁郎 (1999)"],
   },
   {
@@ -1225,7 +1225,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "140",
     pages: "231",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7",
     references: ["西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」"],
   },
   {
@@ -1273,7 +1273,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "205",
     pages: "89",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=9",
     references: ["棚原功 (1999)"],
   },
   {
@@ -1357,7 +1357,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "131",
     pages: "88",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=8",
     references: ["鳥倉英徳 (1985) 蛾類通信131号「ビロードコヤガの追加食草」"],
   },
   {
@@ -1369,7 +1369,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "110",
     pages: "161",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj110.pdf#page=15",
     references: ["藤原麒一郎 (1981) 蛾類通信110号「ハラナガキマダラメイガの食草」"],
   },
   {
@@ -1381,7 +1381,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "111",
     pages: "176",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12",
     references: ["藤原麒一郎 (1981) 蛾類通信111号「ネグロケンモンの食草追加」"],
   },
   {
@@ -1393,7 +1393,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "111",
     pages: "176",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12",
     references: ["藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」"],
   },
   {
@@ -1417,7 +1417,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "326",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=6",
     references: ["富永 (1997)"],
   },
   {
@@ -1480,7 +1480,7 @@ export const additionalBibliography = [
     journal: "蛾類同志会通信",
     issue: "12",
     pages: "96-99",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6",
     references: ["中村正直 (1958)"],
   },
   {
@@ -1504,7 +1504,7 @@ export const additionalBibliography = [
     journal: "蛾類同志会通信",
     issue: "18",
     pages: "177",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/1-99/jhs18.pdf#page=11",
     references: ["竹中英雄 (1959)"],
   },
   {
@@ -1516,7 +1516,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "66",
     pages: "97",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/1-99/jhs66.pdf#page=15",
     references: ["蛾類通信 66 (1971)"],
   },
   {
@@ -1601,7 +1601,7 @@ export const additionalBibliography = [
     volume: "24",
     issue: "3",
     pages: "198-213",
-    url: "https://www.moth.jp/pubs/tinea",
+    url: "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64",
     references: ["Oku & Kusunoki (2018)"],
   },
   {
@@ -1614,7 +1614,7 @@ export const additionalBibliography = [
     volume: "24",
     issue: "1",
     pages: "27-40",
-    url: "https://www.moth.jp/pubs/tinea",
+    url: "https://publ.moth.jp/tinea/tinea24-1.pdf#page=29",
     references: ["Owada (2017)"],
   },
   {
@@ -1627,7 +1627,7 @@ export const additionalBibliography = [
     volume: "24",
     issue: "4",
     pages: "233-237",
-    url: "https://www.moth.jp/pubs/tinea",
+    url: "https://publ.moth.jp/tinea/tinea24-4.pdf#page=15",
     references: ["Watabiki et al. (2019)"],
   },
   {
@@ -1767,7 +1767,7 @@ export const additionalBibliography = [
     references: ["杉繁郎 (1983) 蛾類通信121:329-331"],
     type: "article",
     journal: "蛾類通信",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=1",
   },
   {
     key: "ga-tsushin-194-p307-yanagita-iizuka",
@@ -1779,7 +1779,7 @@ export const additionalBibliography = [
     references: ["柳田慶浩・飯塚新真 (1997) 蛾類通信194:307-310"],
     type: "article",
     journal: "蛾類通信",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj194.pdf#page=3",
   },
   {
     key: "ga-tsushin-195-p325-jinbo",
@@ -1791,7 +1791,7 @@ export const additionalBibliography = [
     references: ["神保一義 (1997) 蛾類通信195:325-326"],
     type: "article",
     journal: "蛾類通信",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=5",
   },
   {
     key: "tentomushi-okamoto-foodplants-1995",
@@ -4859,4 +4859,7 @@ export const additionalBibliography = [
       "pp.135–137": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9421/13%284%29_p132-142.pdf#page=5"
     }
   },
+  {"key": "ga-tsushin-161-p180-sugi-1991", "type": "article", "title": "日本未記録のヤガ4種", "authors": ["杉繁郎"], "year": "1991", "journal": "蛾類通信", "issue": "161", "pages": "180-181", "url": "https://publ.moth.jp/tsushin/151-200/jhj161.pdf#page=4"},
+  {"key": "ga-tsushin-203-p48-takeuchi-ohbayashi-1999", "type": "article", "title": "オガサワラミドリノメイガの幼虫と食草について", "authors": ["竹内浩二", "大林隆司"], "year": "1999", "journal": "蛾類通信", "issue": "203", "pages": "48", "url": "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=8"},
+  {"key": "ga-tsushin-199-p409-sugi-1998", "type": "article", "title": "ナンカイカラスヨトウの羽化", "authors": ["杉繁郎"], "year": "1998", "journal": "蛾類通信", "issue": "199", "pages": "409", "url": "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=13"},
 ];

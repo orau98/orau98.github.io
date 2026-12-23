@@ -251,7 +251,19 @@ test('versioned ga-tsushin ledger covers all nine candidates and final public da
     assert.equal(late.length,1);
     const [entry]=late;
     assert.deepEqual(entry.before,laterApproved.get(entry.id));
-    assert.deepEqual(rows.get(entry.id),entry.after);
+    // A later, sealed citation-only successor must match this exact historical row.
+    const citationBytes=fs.readFileSync(path.join(ROOT,'data','source_audits','dec23-direct-citation113-2026-12-23.json'));
+    assert.equal(crypto.createHash('sha256').update(citationBytes).digest('hex'),'e697ecda5efe9b8c40745e889108640fd07f0aec14e9c0a5da361478b8ae4ded');
+    const citationRekeys=JSON.parse(citationBytes).rekeys.filter(x=>x.after.record_id===entry.id);
+    assert.equal(citationRekeys.length,1);
+    const [citation]=citationRekeys;
+    assert.equal(citation.table,'hostplants');
+    assert.equal(entry.id,'hostplant-901287');
+    assert.equal(entry.after.reference,'日本産蛾類標準図鑑2; 杉繁郎 (1991) 蛾類通信161:180-181');
+    assert.deepEqual(citation.before,entry.after);
+    assert.deepEqual(citation.after,{...entry.after,reference:'日本産蛾類標準図鑑2; ga-tsushin-161-p180-sugi-1991'});
+    assert.equal(citation.url,'https://publ.moth.jp/tsushin/151-200/jhj161.pdf#page=4');
+    assert.deepEqual(rows.get(entry.id),citation.after);
     assert.equal(entry.after.observation_type,'文献（海外・明記）');
     assert.equal(entry.after.plant_part,'');
     rows.set(entry.id,entry.before);

@@ -1282,7 +1282,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '149-151'
+    pages: '149-151',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=1'
   },
   {
     key: 'ga-tsushin-305-yagi-2023',
@@ -1313,7 +1314,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '154-158'
+    pages: '154-158',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=6'
   },
   {
     key: 'ga-tsushin-305-kohno-2023',
@@ -1324,7 +1326,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '161-162'
+    pages: '161-162',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=13'
   },
   {
     key: 'ga-tsushin-305-matsui-2023',
@@ -1335,7 +1338,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '164-166'
+    pages: '164-166',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=16'
   },
   {
     key: 'nihonsan-kamikiri',
@@ -1395,7 +1399,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '21',
     issue: '2',
-    pages: '57-69'
+    pages: '57-69',
+    url: 'https://publ.moth.jp/tinea/tinea21-2.pdf#page=15'
   },
   {
     key: 'tinea-21-5-sato-2011',
@@ -1407,7 +1412,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '21',
     issue: '5',
-    pages: '259-267'
+    pages: '259-267',
+    url: 'https://publ.moth.jp/tinea/tinea21-5.pdf#page=23'
   },
   {
     key: 'tinea-22-1-nasu-2012',
@@ -1419,7 +1425,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '22',
     issue: '1',
-    pages: '12-24'
+    pages: '12-24',
+    url: 'https://publ.moth.jp/tinea/tinea22-1.pdf#page=14'
   },
   {
     key: 'tinea-22-3-gielis-2013',
@@ -1431,7 +1438,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '22',
     issue: '3',
-    pages: '149-155'
+    pages: '149-155',
+    url: 'https://publ.moth.jp/tinea/tinea22-3.pdf#page=3'
   },
   {
     key: 'tinea-23-1-kishida-2014',
@@ -1443,7 +1451,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '1',
-    pages: '4-9'
+    pages: '4-9',
+    url: 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=6'
   },
   {
     key: 'tinea-23-1-hirano-2014',
@@ -1455,7 +1464,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '1',
-    pages: '19-32'
+    pages: '19-32',
+    url: 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=21'
   },
   {
     key: 'tinea-23-4-arita-2016',
@@ -1467,7 +1477,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '4',
-    pages: '184-198'
+    pages: '184-198',
+    url: 'https://publ.moth.jp/tinea/tinea23-4.pdf#page=10'
   },
   {
     key: 'tinea-23-4-nakao-2016',
@@ -1490,7 +1501,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '4',
-    pages: '216-219'
+    pages: '216-219',
+    url: 'https://publ.moth.jp/tinea/tinea23-4.pdf#page=42'
   },
   {
     key: 'tinea-25-1-hashimoto-2019',
@@ -1502,7 +1514,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '25',
     issue: '1',
-    pages: '45-65'
+    pages: '45-65',
+    url: 'https://publ.moth.jp/tinea/tinea25-1.pdf#page=47'
   },
   {
     key: 'tinea-26-1-nasu-2021',
@@ -1514,7 +1527,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '26',
     issue: '1',
-    pages: '66-78'
+    pages: '66-78',
+    url: 'https://publ.moth.jp/tinea/tinea26-1.pdf#page=68'
   },
   {
     key: 'tinea-26-4-yata-2023',
@@ -1526,7 +1540,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '26',
     issue: '4',
-    pages: '392-399'
+    pages: '392-399',
+    url: 'https://publ.moth.jp/tinea/tinea26-4.pdf#page=94'
   }
 ,
   {
@@ -1847,7 +1862,8 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '128',
-    pages: '34'
+    pages: '34',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=2'
   },
   {
     key: 'ga-tsushin-129-ito-1984',
@@ -2042,7 +2058,8 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '137',
-    pages: '183-185'
+    pages: '183-185',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7'
   },
   {
     key: 'ga-tsushin-137-sato-1986',
@@ -2222,7 +2239,8 @@ export const bibliography = [
     year: '1989',
     journal: '蛾類通信',
     issue: '154',
-    pages: '61'
+    pages: '61',
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=13'
   },
   {
     key: 'ga-tsushin-155-fujisawa-1989',
@@ -2755,7 +2773,8 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '198',
-    pages: '379'
+    pages: '379',
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=3'
   },
   {
     key: 'ga-tsushin-199-tanahara-1998',
@@ -2942,7 +2961,8 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '205',
-    pages: '92'
+    pages: '92',
+    url: 'https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=12'
   },
   {
     key: 'ga-tsushin-206-sasaki-1999',

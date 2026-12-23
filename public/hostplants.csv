@@ -7180,7 +7180,7 @@ hostplant-901283,species-5164,シマフヨウ,フヨウ科,野外（国内）,�
 hostplant-901284,species-5165,ハギ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901285,species-5166,ハギ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901286,species-5167,ハギ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
-hostplant-901287,species-5168,ヌスビトハギ属,マメ科,文献（海外・明記）,,幼虫,日本産蛾類標準図鑑2; 杉繁郎 (1991) 蛾類通信161:180-181,インドでのヌスビトハギ属の寄主記録（Gardner 1946の引用） / 国内寄主・摂食部位・野外採食条件は不明
+hostplant-901287,species-5168,ヌスビトハギ属,マメ科,文献（海外・明記）,,幼虫,日本産蛾類標準図鑑2; ga-tsushin-161-p180-sugi-1991,インドでのヌスビトハギ属の寄主記録（Gardner 1946の引用） / 国内寄主・摂食部位・野外採食条件は不明
 hostplant-901289,species-5189,オオバアサガラ,エゴノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901290,species-5190,ヤナギ科,ヤナギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
 hostplant-901291,species-5191,地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,
@@ -11075,7 +11075,7 @@ hostplant-906722,species-1510,ヤハズハンノキ,カバノキ科,,,,佐々木
 hostplant-906724,species-3826,サルスベリ,ミソハギ科,,,,ga-tsushin-202-tominaga-1999-hyposidra p. 20,サルスベリ Lagerstroemia indica（ミソハギ科）から幼虫を採集・飼育し羽化
 hostplant-906726,species-5467,シラキ,トウダイグサ科,飼育,葉,幼虫,越野誠一郎 (1999) 蛾類通信202号,飼育下でシラキの葉を与え、幼虫が摂食することを確認
 hostplant-906727,species-1541,タチスズメノヒエ,イネ科,,,,ga-tsushin-202b-tominaga-1999 p. 36,ハイキビとタチスズメノヒエ（イネ科）から幼虫を確認
-hostplant-906730,species-3355,ヤロード,キョウチクトウ科,,,,竹内浩二・大林隆司 (1999),ヤロード Ochrosia nakaiana（キョウチクトウ科）から幼虫を初めて確認
+hostplant-906730,species-3355,ヤロード,キョウチクトウ科,,,,ga-tsushin-203-p48-takeuchi-ohbayashi-1999,ヤロード Ochrosia nakaiana（キョウチクトウ科）から幼虫を初めて確認
 hostplant-906734,species-6079,ハルニレ,ニレ科,,,,ga-tsushin-206-sasaki-1999 p. 100,食草がケヤキ Zelkova serrata（ニレ科）と判明 / ハルニレとエノキでも摂食
 hostplant-906735,species-5834,カニクサ,カニクサ科,,,,ga-tsushin-206-murase-1999 p. 101,カニクサ Lygodium japonicum（フサシダ科）から幼虫を採集
 hostplant-906737,species-4853,シンジュ,ニガキ科,,,,宮田彬 (1999),シンジュ Ailanthus altissima（ニガキ科）から幼虫を採集・飼育し成虫を羽化
@@ -14632,7 +14632,7 @@ hostplant-913405,species-3528,クチナシ,アカネ科,,,,村瀬ますみ (1998
 hostplant-913406,species-5706,ミカエリソウ,シソ科,野外（国内）,,,岡本清 (1995),シソ科ミカエリソウ Comanthosphace stellipila から幼虫が採集された
 hostplant-913407,species-5810,ミゾソバ,タデ科,,,,山本光人 (1998),ミゾソバ Polygonum thunbergii（タデ科）から幼虫を採集
 hostplant-913408,species-4539,クワズイモ,サトイモ科,,,,ga-tsushin-199-tanahara-1998 p. 408,クワズイモ Alocasia odora（サトイモ科）から幼虫 / サトイモ等も食べる
-hostplant-913409,species-5775,アキグミ,グミ科,,,,杉繁郎 (1998),アキグミ Elaeagnus umbellata から終齢幼虫を採集、羽化を確認
+hostplant-913409,species-5775,アキグミ,グミ科,,,,ga-tsushin-199-p409-sugi-1998,アキグミ Elaeagnus umbellata から終齢幼虫を採集、羽化を確認
 hostplant-913410,species-5740,イボタノキ,モクセイ科,,,,ga-tsushin-202-sasaki-1999 p. 18,食草がイボタ（モクセイ科）と判明
 hostplant-913411,species-4528,シラタマカズラ,アカネ科,,,,棚原功・棚原恵 (1999),シラタマカズラ Psychotria serpens（アカネ科）から幼虫を初めて発見 / 世界初記録
 hostplant-913412,species-5467,ナンキンハゼ,トウダイグサ科,飼育,葉,幼虫,越野誠一郎 (1999) 蛾類通信202号,採卵飼育でナンキンハゼの葉を与え、幼虫が摂食して成虫に達した
