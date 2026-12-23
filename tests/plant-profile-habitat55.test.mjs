@@ -1,3 +1,4 @@
+import {projectH30140PriorCsv} from './helpers/hamaki3-sucker-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -28,5 +29,5 @@ test('55 direct original habitat records only, eight independently rejected orig
  const previous=projectHabitat55ToPriorCsv(current);
  assert.equal(createHash('sha256').update(previous).digest('hex'),f.preceding_plant_sha256);
  assert.throws(()=>projectHabitat55ToPriorCsv(previous));
- for(const [p,sha] of Object.entries(f.other_csv_sha256))assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+p,import.meta.url))).digest('hex'),sha,p);
+ for(const [p,sha] of Object.entries(f.other_csv_sha256)){const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');const prior=['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p)?projectH30140PriorCsv(raw):raw;assert.equal(createHash('sha256').update(prior).digest('hex'),sha,p);}
 });

@@ -1,3 +1,4 @@
+import {projectH30140PriorCsv} from './hamaki3-sucker-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -16,7 +17,7 @@ export function projectJhj40Predecessor(row){
 
 export function projectJhj40PriorCsv(raw){
  if(!Buffer.isBuffer(raw))throw new TypeError('expected raw CSV buffer');
- const s=raw.toString('utf8');
+ const s=projectH30140PriorCsv(raw.toString('utf8'));
  const lines=s.match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);
  const seen=new Set();
  const prior=lines.map(line=>{const id=line.substring(0,line.indexOf(','));const c=byId.get(id);if(!c)return line;assert.ok(!seen.has(id));seen.add(id);assert.equal(line,c.raw_after,id);return c.raw_before;}).join('');
