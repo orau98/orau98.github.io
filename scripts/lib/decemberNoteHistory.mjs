@@ -230,7 +230,25 @@ function beforeKanagawaClarifications(notes, subset = false) {
 // The later III note audit is a fixed, exact successor. Reverse it only
 // for historical validation, after authenticating every changed or removed
 // row. A partial or reverted successor is an error, never a fallback.
-export function notesBeforeZukan3Original(notes) {
+// Exact successor projection preserves sealed earlier source ledgers.
+export function notesBeforeContinuingOriginal(notes) {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
+  assert.equal(sha(raw),'edee236d640ef6a5315e50f96848ff012ec1beb9406a414b333184ae635434d7','Continuing original note ledger changed');
+  const ledger=JSON.parse(raw);
+  assert.deepEqual(ledger.counts,{modified:9,removed:20});
+  assert.equal(ledger.changes.length,29);
+  const prior=new Map(notes),seen=new Set();
+  for (const {id,before,after,evidence} of ledger.changes) {
+    assert.ok(id && !seen.has(id) && evidence,id);
+    seen.add(id);assert.equal(before.record_id,id);
+    if(after===null)assert.ok(!notes.has(id),'Removed later note reappeared: '+id);
+    else{assert.equal(after.record_id,id);assert.deepEqual(notes.get(id),after,'Later note successor mismatch: '+id);assert.notDeepEqual(before,after,id);}
+    prior.set(id,{...before});
+  }
+  return prior;
+}
+export function notesBeforeZukan3Original(current) {
+  const notes=notesBeforeContinuingOriginal(current);
   const raw = fs.readFileSync(new URL(
     '../../data/source_audits/zukan3-notes-original-2026-12-23.json', import.meta.url,
   ));

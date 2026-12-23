@@ -1,0 +1,54 @@
+{
+  "base_commit": "b75ff230b32b0fd8bc2f5ca95ecc214bd2789846",
+  "base_table_sha256": "2f3c5516c91634e1f29997f0fe1764e2e42de361fa58d1e1b0526c9ba688531f",
+  "counts": {
+    "modified": 1,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "plant-profile-003842",
+      "before": {
+        "profile_id": "plant-profile-003842",
+        "plant_name": "サツキヒナノウスツボ",
+        "scientific_name": "Scrophularia musashiensis var. musashiensis",
+        "family": "ゴマノハグサ科",
+        "family_latin": "SCROPHULARIACEAE",
+        "genus_jp": "ゴマノハグサ属",
+        "genus_scientific": "Scrophularia",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "4月末～5月",
+        "distribution": "関東地方（東京都・埼玉県・栃木県）から滋賀県・福井県",
+        "habitat": "",
+        "similar_taxa": "ヒナノウスツボ",
+        "distinguishing_features": "サツキヒナノウスツボは花が葉腋から1～3個出て、花冠は長さ9～12 mm、蒴果は長さ8～12 mmの卵状球形である。ヒナノウスツボは花が茎先の円錐花序につき、花冠は長さ6～9 mm、蒴果は長さ6～7 mmの球形である。",
+        "printed_page": "384",
+        "source": "日本の野生植物 第2巻",
+        "page": "193",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；識別欄は原PDF画像目視確認＋手動要約"
+      },
+      "after": {
+        "profile_id": "plant-profile-003842",
+        "plant_name": "サツキヒナノウスツボ",
+        "scientific_name": "Scrophularia musashiensis var. musashiensis",
+        "family": "ゴマノハグサ科",
+        "family_latin": "SCROPHULARIACEAE",
+        "genus_jp": "ゴマノハグサ属",
+        "genus_scientific": "Scrophularia",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "4月末～5月",
+        "distribution": "関東地方（東京都・埼玉県・栃木県）と滋賀県・福井県に飛び離れて分布する。",
+        "habitat": "",
+        "similar_taxa": "ヒナノウスツボ",
+        "distinguishing_features": "サツキヒナノウスツボは花が葉腋から1～3個出て、花冠は長さ9～12 mm、蒴果は長さ8～12 mmの卵状球形である。ヒナノウスツボは花が茎先の円錐花序につき、花冠は長さ6～9 mm、蒴果は長さ6～7 mmの球形である。",
+        "printed_page": "384",
+        "source": "日本の野生植物 第2巻",
+        "page": "193",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；識別欄は原PDF画像目視確認＋手動要約"
+      },
+      "evidence": "日本の野生植物 第2巻 p384、飛び離れて分布。"
+    }
+  ]
+}
