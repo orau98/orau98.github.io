@@ -1,3 +1,4 @@
+import { projectExactBiologyPredecessor } from '../scripts/lib/citationBiologyHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -11,8 +12,8 @@ const split=s=>String(s||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean);
 function check(rows,getLink=getSourceLink){
  const maps=Object.fromEntries(Object.entries(rows).map(([t,rs])=>[t,new Map(rs.map(r=>[r.record_id,r]))]));
  for(const [t,rs] of Object.entries(rows))assert.equal(maps[t].size,rs.length);
- for(const d of direct){const r=maps[d.table].get(d.row.record_id);assert.deepEqual(r,d.row,d.row.record_id);assert.ok(split(r.reference).includes(d.atom));assert.equal(getLink(d.atom),d.after,d.row.record_id);assert.ok(getReferenceMetaList(r.reference).some(x=>x.link===d.after));}
- for(const d of rekeys){const r=maps[d.table].get(d.after.record_id);assert.deepEqual(r,d.after,d.after.record_id);assert.deepEqual({...d.before,reference:d.after.reference},d.after);const a=split(d.before.reference),b=split(d.after.reference);assert.equal(a.length,b.length);const added=b.filter(x=>!a.includes(x));assert.equal(added.length,1);assert.equal(getLink(added[0]),d.url,d.after.record_id);assert.ok(getReferenceMetaList(r.reference).some(x=>x.link===d.url));}
+ for(const d of direct){const r=maps[d.table].get(d.row.record_id);assert.deepEqual(projectExactBiologyPredecessor(r),d.row,d.row.record_id);assert.ok(split(r.reference).includes(d.atom));assert.equal(getLink(d.atom),d.after,d.row.record_id);assert.ok(getReferenceMetaList(r.reference).some(x=>x.link===d.after));}
+ for(const d of rekeys){const r=maps[d.table].get(d.after.record_id);assert.deepEqual(projectExactBiologyPredecessor(r),d.after,d.after.record_id);assert.deepEqual({...d.before,reference:d.after.reference},d.after);const a=split(d.before.reference),b=split(d.after.reference);assert.equal(a.length,b.length);const added=b.filter(x=>!a.includes(x));assert.equal(added.length,1);assert.equal(getLink(added[0]),d.url,d.after.record_id);assert.ok(getReferenceMetaList(r.reference).some(x=>x.link===d.url));}
 }
 function rows(){return Object.fromEntries(['hostplants','general_notes'].map(t=>[t,read('../normalized_data/'+t+'.csv')]));}
 test('188 original-source fixes are sealed and reference-only per row',()=>{

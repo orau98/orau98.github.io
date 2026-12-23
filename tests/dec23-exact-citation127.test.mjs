@@ -8,6 +8,44 @@ const ledgerUrl = new URL('../data/source_audits/dec23-exact-citation127-2026-12
 const ledgerBytes=fs.readFileSync(ledgerUrl);
 const changes=JSON.parse(ledgerBytes);
 const expectedHash='2e431fd420ffe4b9085b4ea24fbe3ff2bbb53de3c1342ddd7624ecafc144045b';
+const successor = {
+  "before": {
+    "record_id": "hostplant-906682",
+    "insect_id": "species-0039",
+    "plant_name": "アキタブキ",
+    "plant_family": "キク科",
+    "observation_type": "",
+    "plant_part": "",
+    "life_stage": "",
+    "reference": "ga-tsushin-177-torikura-1994a p. 24",
+    "notes": "アキタブキの根茎基部を食害 / クサソテツからも幼虫発見"
+  },
+  "after": {
+    "record_id": "hostplant-906682",
+    "insect_id": "species-0039",
+    "plant_name": "アキタブキ",
+    "plant_family": "キク科",
+    "observation_type": "野外（国内）",
+    "plant_part": "根茎基部",
+    "life_stage": "幼虫",
+    "reference": "ga-tsushin-177-torikura-1994a p. 24",
+    "notes": "北海道芽室町美生川の河畔林で根茎の食害部または根回りの土中から幼虫を採集、飼育して成虫9頭が羽化（鳥倉1994 p24）"
+  }
+};
+const successorFields = ['observation_type','plant_part','life_stage','notes'];
+function projectSuccessor(actual, predecessorAfter) {
+  if (predecessorAfter.record_id !== successor.before.record_id) return actual;
+  assert.deepEqual(predecessorAfter, successor.before, 'successor must start from sealed B127 after');
+  assert.deepEqual(actual, successor.after, 'entire successor row must match');
+  const changed = Object.keys(successor.before).filter(k => successor.before[k] !== successor.after[k]);
+  assert.deepEqual(changed.sort(), [...successorFields].sort());
+  const projected = {...actual};
+  for (const key of successorFields) projected[key] = successor.before[key];
+  assert.deepEqual(projected, predecessorAfter, 'limited inverse projection');
+  return projected;
+}
+
+
 function read(name){
   return toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...row})=>row);
 }
@@ -15,7 +53,7 @@ function verify(rows){
   const byId=new Map(rows.map(row=>[row.record_id,row]));
   assert.equal(byId.size,rows.length);
   for(const {before,after,url} of changes){
-    assert.deepEqual(byId.get(after.record_id),after,after.record_id);
+    assert.deepEqual(projectSuccessor(byId.get(after.record_id),after),after,after.record_id);
     assert.deepEqual({...before,reference:after.reference},after,after.record_id);
     const oldAtoms=before.reference.split(/[;；]/).map(x=>x.trim()).filter(Boolean);
     const newAtoms=after.reference.split(/[;；]/).map(x=>x.trim()).filter(Boolean);
@@ -43,4 +81,22 @@ test('each single reverted citation is rejected',()=>{
     assert.throws(()=>verify(rows),undefined,after.record_id);
     rows[i]=saved;
   }
+});
+
+test('one exact biological successor; mutation of any single field is rejected',()=>{
+  const rows=read('../normalized_data/hostplants.csv');
+  const i=rows.findIndex(x=>x.record_id===successor.after.record_id);
+  assert.ok(i>=0); assert.deepEqual(rows[i],successor.after);
+  const old=rows[i];
+  for (const key of Object.keys(successor.after)) {
+    // Specifically revert the biological fields; preserve the other fields when testing a mutation.
+    rows[i]={...old,[key]:successorFields.includes(key)?successor.before[key]:old[key]+'-tampered'};
+    assert.throws(()=>verify(rows),undefined,key);
+  }
+  const historical = changes.find(x=>x.after.record_id===successor.after.record_id);
+  assert.ok(historical);
+  rows[i]={...old,reference:historical.before.reference};
+  assert.throws(()=>verify(rows),undefined,'citation-only reversal rejected');
+  rows[i]=old;
+  verify(rows);
 });

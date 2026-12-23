@@ -1,3 +1,4 @@
+import {projectOldButterflyFlowerRole,checkButterflyFlowerBiologySuccessor} from '../scripts/lib/butterflyFlowerBiologyHistory.mjs';
 import {flowerCompletenessSuccessorState,restoreFlowerCompletenessPreimage} from '../scripts/lib/flowerCompletenessSuccessor.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
@@ -38,8 +39,9 @@ test('136 source-backed additions preserve exact records, evidence conditions, a
 });
 test('different biological relations remain separate and no source-established subspecies is duplicated',()=>{
   for(const x of ledger.flower_source_records){
-    for(const old of x.existing_same_pair_other_roles_preserve)assert.deepEqual(rows.get(old.record_id),old);
+    for(const old of x.existing_same_pair_other_roles_preserve)assert.deepEqual(projectOldButterflyFlowerRole(rows.get(old.record_id)),old);
   }
+  checkButterflyFlowerBiologySuccessor(csv);
   assert.equal(ledger.prohibited.length,7);
   for(const x of ledger.prohibited){
     assert.deepEqual(rows.get(x.existing_exact_subspecies_row.record_id),x.existing_exact_subspecies_row);
