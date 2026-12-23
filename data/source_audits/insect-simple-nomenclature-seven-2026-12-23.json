@@ -1,0 +1,438 @@
+[
+  {
+    "id": "species-H824",
+    "before": {
+      "insect_id": "species-H824",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Schenklingia",
+      "subgenus": "",
+      "species": "sauteri",
+      "subspecies": "",
+      "author": "(Chen)",
+      "year": "1933",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Schenklingia sauteri (Chen, 1933)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H824",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Schenklingia",
+      "subgenus": "",
+      "species": "sauteri",
+      "subspecies": "",
+      "author": "(Chen)",
+      "year": "1934",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Schenklingia sauteri (Chen, 1934)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "year": "1934",
+      "scientific_name": "Schenklingia sauteri (Chen, 1934)"
+    },
+    "evidence": "Annales Soc Ent France volume103 contents year1934, Chen article pp175–185, 2008 original p181 citation. Modern catalogs and Kato agree.",
+    "source_ledger": "/agent_notes/atlas_H079_H080_H081_H184_H185_H188_H189_H824_H827_H855_H856_H857_exact_931f31d_2026-12-23.json",
+    "technical_route": {
+      "names": [
+        "Schenklingia sauteri (Chen, 1933)"
+      ],
+      "oldSlug": "schenklingia-sauteri",
+      "newSlug": "schenklingia-sauteri"
+    }
+  },
+  {
+    "id": "species-H885",
+    "before": {
+      "insect_id": "species-H885",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Galerucini",
+      "tribe_jp": "",
+      "genus": "Pyrrhalta",
+      "subgenus": "",
+      "species": "nigricornis",
+      "subspecies": "",
+      "author": "Ohno",
+      "year": "1961",
+      "japanese_name": "クロヒゲケブカハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Pyrrhalta nigricornis Ohno, 1961",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H885",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Galerucini",
+      "tribe_jp": "",
+      "genus": "Pyrrhalta",
+      "subgenus": "",
+      "species": "nigricornis",
+      "subspecies": "",
+      "author": "Ohno",
+      "year": "1962",
+      "japanese_name": "クロヒゲケブカハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Pyrrhalta nigricornis Ohno, 1962",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "year": "1962",
+      "scientific_name": "Pyrrhalta nigricornis Ohno, 1962"
+    },
+    "evidence": "Ohno 1962 Kontyû30:27–29 original NDL10650090 page1 sp nov/page3 header 1962, original screenshot verified. https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650090 ; Kimoto/Gressitt1966 p521 confirms year. Current checklist assigns nigricornis to H267 issikii but primary revision unavailable, synonym hold.",
+    "source_ledger": "/agent_notes/atlas_H170_H237_H254_H259_H267_H275_H875_H878_H880_H881_H882_H885_H887_exact_931f31d_2026-12-23.json",
+    "technical_route": {
+      "names": [
+        "Pyrrhalta nigricornis Ohno, 1961"
+      ],
+      "oldSlug": "pyrrhalta-nigricornis-ohno-1961",
+      "newSlug": "pyrrhalta-nigricornis-ohno-1962"
+    }
+  },
+  {
+    "id": "species-H711",
+    "before": {
+      "insect_id": "species-H711",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Criocerinae",
+      "subfamily_jp": "クビボソハムシ亜科",
+      "tribe": "Lemini",
+      "tribe_jp": "",
+      "genus": "Oulema",
+      "subgenus": "Oulema",
+      "species": "erichsoni",
+      "subspecies": "",
+      "author": "(Suffrian)",
+      "year": "1841",
+      "japanese_name": "ムギクビボソハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Oulema (Oulema) erichsoni (Suffrian, 1841)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-H711",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Criocerinae",
+      "subfamily_jp": "クビボソハムシ亜科",
+      "tribe": "Lemini",
+      "tribe_jp": "",
+      "genus": "Oulema",
+      "subgenus": "Oulema",
+      "species": "erichsonii",
+      "subspecies": "",
+      "author": "(Suffrian)",
+      "year": "1841",
+      "japanese_name": "ムギクビボソハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Oulema (Oulema) erichsonii (Suffrian, 1841)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "delta": {
+      "species": "erichsonii",
+      "scientific_name": "Oulema (Oulema) erichsonii (Suffrian, 1841)"
+    },
+    "evidence": "Mikhailov & Hayashi 2002 ERJ57 p32 original image confirms erichsoni lapsus calami; Schmitt & Uhl 2017 ZooKeys720 pp121–130 lectotypification, distinguishes melanopus. Subgenus classification independent, not changed.",
+    "source_ledger": "/agent_notes/atlas_H644_H684_H691_H695_H698_H706_H711_H712_H714_H715_H717_H718_exact_931f31d_2026-12-23.json",
+    "technical_route": {
+      "names": [
+        "Oulema (Oulema) erichsoni (Suffrian, 1841)",
+        "Oulema (Oulema) erichsoni"
+      ],
+      "oldSlug": "oulema-oulema-erichsoni",
+      "newSlug": "oulema-oulema-erichsonii"
+    }
+  },
+  {
+    "id": "species-H638",
+    "before": {
+      "insect_id": "species-H638",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Donaciinae",
+      "subfamily_jp": "ネクイハムシ亜科",
+      "tribe": "Plateumarini",
+      "tribe_jp": "",
+      "genus": "Plateumaris",
+      "subgenus": "",
+      "species": "sericea",
+      "subspecies": "sibirica",
+      "author": "(Solsky)",
+      "year": "1872",
+      "japanese_name": "キヌツヤミズクサハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Plateumaris sericea sibirica (Solsky, 1872)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-H638",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Donaciinae",
+      "subfamily_jp": "ネクイハムシ亜科",
+      "tribe": "Plateumarini",
+      "tribe_jp": "",
+      "genus": "Plateumaris",
+      "subgenus": "",
+      "species": "sericea",
+      "subspecies": "sibirica",
+      "author": "(Solsky)",
+      "year": "1871",
+      "japanese_name": "キヌツヤミズクサハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Plateumaris sericea sibirica (Solsky, 1871)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "delta": {
+      "year": "1871",
+      "scientific_name": "Plateumaris sericea sibirica (Solsky, 1871)"
+    },
+    "evidence": "Geiser 2023 pp212–213 directly resolves 1871 / 1872 publication dating, type locality Irkutsk, cited Standfuss & Kerzhner2004. Correct date independent of rank, but subspecies retained only provisionally; Geiser examined 60+ and supports Hayashi2020 synonym status. Domestic checklist still recognizes subspecies. No rank change proposed.",
+    "source_ledger": "/agent_notes/atlas_H393_H638_H721_H724_H725_H726_H727_H728_H730_H731_exact_931f31d_2026-12-23.json",
+    "technical_route": {
+      "names": [
+        "Plateumaris sericea sibirica (Solsky, 1872)"
+      ],
+      "oldSlug": "plateumaris-sericea-sibirica",
+      "newSlug": "plateumaris-sericea-sibirica"
+    }
+  },
+  {
+    "id": "species-H789",
+    "before": {
+      "insect_id": "species-H789",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Chrysomelinae",
+      "subfamily_jp": "ハムシ亜科",
+      "tribe": "Chrysomelini",
+      "tribe_jp": "",
+      "genus": "Plagiosterna",
+      "subgenus": "",
+      "species": "adamsi",
+      "subspecies": "",
+      "author": "(Baly)",
+      "year": "1884",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Plagiosterna adamsi (Baly, 1884)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H789",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Chrysomelinae",
+      "subfamily_jp": "ハムシ亜科",
+      "tribe": "Chrysomelini",
+      "tribe_jp": "",
+      "genus": "Plagiosterna",
+      "subgenus": "",
+      "species": "adamsii",
+      "subspecies": "",
+      "author": "(Baly)",
+      "year": "1864",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Plagiosterna adamsii (Baly, 1864)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "species": "adamsii",
+      "year": "1864",
+      "scientific_name": "Plagiosterna adamsii (Baly, 1864)"
+    },
+    "evidence": "Baly 1864 p229 Lina Adamsii Chusan original https://wallace-online.org/converted/supplementary/specimens/1864_Phytophaga_WSPEC204.pdf#page=7; Cho & Świętojańska 2017 Zootaxa4236(2) p384 DOI10.11646/zootaxa.4236.2.12. Japanese occurrence reported erroneous; no deletion.",
+    "source_ledger": "/agent_notes/atlas_H081_H084_H143_H144_H150_H663_H665_H683_H789_H790_H793_H825_H826_H843_H845_H846_exact_931f31d_2026-12-23.json",
+    "technical_route": {
+      "names": [
+        "Plagiosterna adamsi (Baly, 1884)",
+        "Plagiosterna adamsi"
+      ],
+      "oldSlug": "plagiosterna-adamsi",
+      "newSlug": "plagiosterna-adamsii"
+    }
+  },
+  {
+    "id": "species-H869",
+    "before": {
+      "insect_id": "species-H869",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Stenoluperus",
+      "subgenus": "",
+      "species": "moori",
+      "subspecies": "",
+      "author": "(Baly)",
+      "year": "1874",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Stenoluperus moori (Baly, 1874)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H869",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Stenoluperus",
+      "subgenus": "",
+      "species": "moorii",
+      "subspecies": "",
+      "author": "(Baly)",
+      "year": "1874",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Stenoluperus moorii (Baly, 1874)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "species": "moorii",
+      "scientific_name": "Stenoluperus moorii (Baly, 1874)"
+    },
+    "evidence": "Baly original image p188, explicit corrigendum 2011 p560",
+    "source_ledger": "/agent_notes/atlas_H251_H326_H869_H879_exact_931f31d_2026-12-23.json",
+    "technical_route": {
+      "names": [
+        "Stenoluperus moori (Baly, 1874)",
+        "Stenoluperus moori"
+      ],
+      "oldSlug": "stenoluperus-moori",
+      "newSlug": "stenoluperus-moorii"
+    }
+  },
+  {
+    "id": "species-H950",
+    "before": {
+      "insect_id": "species-H950",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Cryptocephalinae",
+      "subfamily_jp": "ツツハムシ亜科",
+      "tribe": "Cryptocephalini",
+      "tribe_jp": "",
+      "genus": "Cryptocephalus",
+      "subgenus": "",
+      "species": "semenovi",
+      "subspecies": "",
+      "author": "Weise",
+      "year": "1889",
+      "japanese_name": "ミスジツツハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Cryptocephalus semenovi Weise,1889",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H950",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Cryptocephalinae",
+      "subfamily_jp": "ツツハムシ亜科",
+      "tribe": "Cryptocephalini",
+      "tribe_jp": "",
+      "genus": "Cryptocephalus",
+      "subgenus": "",
+      "species": "semenovi",
+      "subspecies": "",
+      "author": "Weise",
+      "year": "1889",
+      "japanese_name": "ミスジツツハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Cryptocephalus semenovi Weise, 1889",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "scientific_name": "Cryptocephalus semenovi Weise, 1889"
+    },
+    "evidence": "Chujo & Kimoto 1961 p135 original image PDF19 cites Weise1889 Horae23:580 (Ordos), Nikko. Rank held; H574 exists, no synonym action.",
+    "technical_route": {
+      "names": [
+        "Cryptocephalus semenovi Weise,1889"
+      ],
+      "oldSlug": "cryptocephalus-semenovi-weise-1889",
+      "newSlug": "cryptocephalus-semenovi-weise-1889"
+    }
+  }
+]

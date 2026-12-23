@@ -31,6 +31,7 @@ import { buildInsectPath } from './utils/insectSlug';
 import { getInsectDetailRoute, resolveInsectDetail } from './utils/insectDetailRoute.js';
 import { getDetailHostNames, groupRelatedInsects } from './utils/relatedInsects.js';
 import { getLegacyHostNotes, getRemainingHostNote } from './utils/insectHostNotes.js';
+import { shouldFetchLegacyHostPlants } from './utils/legacyHostFallback.js';
 import useInsectImageIndex from './hooks/useInsectImageIndex';
 import { getAssetVersionQuery, getPlaceholderImageUrl } from './utils/assetPaths';
 import { buildResponsivePicture, buildResizedImageUrl } from './utils/imageSrcset';
@@ -119,17 +120,9 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     }
   }, [locale, moth, rawRouteParam, navigate, location.pathname, location.state]);
 
-  // Fallback: if no host plants are available (e.g., data-lite initial state),
-  // lazily load from normalized CSV (public/hostplants.csv) and synthesize minimal records.
+  // Legacy CSV fallback only when host data is not explicitly complete.
   useEffect(() => {
-    if (!moth) {
-      setFallbackHostPlants([]);
-      return;
-    }
-    const hasHostPlants =
-      (Array.isArray(moth.hostPlantsDetailed) && moth.hostPlantsDetailed.length > 0) ||
-      (Array.isArray(moth.hostPlants) && moth.hostPlants.length > 0);
-    if (hasHostPlants) {
+    if (!shouldFetchLegacyHostPlants(moth)) {
       setFallbackHostPlants([]);
       return;
     }
@@ -461,7 +454,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     { rank: 'subfamily', ...subfamilyChip, to: toClassification(subfamilyChip), displayClassName: 'hidden lg:flex' },
     { rank: 'tribe', ...tribeChip, to: toClassification(tribeChip), displayClassName: 'hidden xl:flex' },
     { rank: 'subtribe', ...subtribeChip, to: toClassification(subtribeChip), displayClassName: 'hidden xl:flex' },
-    { rank: 'genus', label: genusChipLabel, italic: true, to: localizePath(`/?tab=insects&q=${encodeURIComponent(genusChipLabel)}`, locale) },
+    { rank: 'genus', label: genusChipLabel, italic: true, to: localizePath(`/?tab=insects&igenus=${encodeURIComponent(genusChipLabel)}`, locale) },
   ])
     .filter((item) => item.label && (item.to || item.rank === 'order'))
     .map((item) => ({
@@ -939,8 +932,8 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             
             {/* 種名情報 */}
             <div id="basic-info" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden p-6">
-              <h1 className="text-3xl font-bold text-slate-800 dark:text-slate-100 mb-3">
-                {scientificHeading ? formatInsectScientificNameReact(primaryName) : primaryName}
+              <h1 className="text-3xl font-bold text-slate-800 dark:text-slate-100 mb-3 [overflow-wrap:anywhere]">
+                {scientificHeading ? formatInsectScientificNameReact(primaryName, { allowWrap: true }) : primaryName}
               </h1>
               {isEnglish && japaneseReference && (
                 <p className="text-base text-slate-600 dark:text-slate-400 mb-2">
@@ -958,8 +951,8 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                 </p>
               )}
               {!isEnglish && !scientificHeading && moth.scientificName && (
-                <p className="text-xl text-slate-600 dark:text-slate-400 font-medium">
-                  {formatInsectScientificNameReact(moth.scientificName)}
+                <p className="text-xl text-slate-600 dark:text-slate-400 font-medium [overflow-wrap:anywhere]">
+                  {formatInsectScientificNameReact(moth.scientificName, { allowWrap: true })}
                 </p>
               )}
             </div>
@@ -1410,7 +1403,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                   href={shareLineUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-white hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-[#002d14] hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
                   aria-label={isEnglish ? `Share ${primaryName} on LINE` : `${moth.name}をLINEで共有`}
                 >
                   <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">

@@ -227,7 +227,7 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja', onUnavailabl
               onClick={() => handleImageClick(mainImage)}
               aria-label={isEnglish ? `Open enlarged photo of ${plantName || mainImage.label || mainImage.alt}` : `${plantName || mainImage.alt}の写真を拡大表示`}
             >
-              <div className="relative bg-slate-100 dark:bg-slate-900 overflow-hidden aspect-[16/10] min-h-[200px] md:min-h-[300px] lg:min-h-[400px]">
+              <div className="relative w-full bg-slate-100 dark:bg-slate-900 overflow-hidden aspect-[16/10] min-h-[200px] md:min-h-[300px] lg:min-h-[400px]">
                 <img
                   src={mainImage.finalSrc}
                   alt={isEnglish ? `${plantName || mainImage.label || mainImage.alt} photograph` : `${mainImage.alt}の写真`}
@@ -420,9 +420,9 @@ const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtens
       </div>
       
       <div className="p-3 sm:p-4 flex flex-col flex-grow">
-        <h3 className="text-slate-800 dark:text-slate-100 font-bold text-[15px] sm:text-lg mb-1 leading-tight">
+        <h3 className="text-slate-800 dark:text-slate-100 font-bold text-[15px] sm:text-lg mb-1 leading-tight [overflow-wrap:anywhere]">
           {isEnglish && insect.scientificName
-            ? formatInsectScientificNameReact(primaryName)
+            ? formatInsectScientificNameReact(primaryName, { allowWrap: true })
             : primaryName}
         </h3>
         {isEnglish ? (
@@ -430,7 +430,7 @@ const InsectCard = React.memo(({ insect, imageFilenames = new Set(), imageExtens
             <p className="text-slate-600 dark:text-slate-400 text-sm mb-3">{secondaryName}</p>
           )
         ) : insect.scientificName && (
-          <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mb-2 sm:mb-3 line-clamp-2">{formatInsectScientificNameReact(insect.scientificName)}</p>
+          <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm mb-2 sm:mb-3 line-clamp-2">{formatInsectScientificNameReact(insect.scientificName, { allowWrap: true })}</p>
         )}
         
         <EmergenceTimeDisplay
@@ -464,10 +464,10 @@ const InsectNameChip = React.memo(({ insect, locale = 'ja' }) => {
     <Link
       to={href}
       state={href && href !== '#' ? makeDetailLinkState(location) : undefined}
-      className="inline-flex items-center rounded-lg border border-slate-200/80 bg-white px-3 py-2 text-xs font-medium text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-blue-500 dark:hover:bg-blue-950/40 dark:hover:text-blue-300"
+      className="inline-block max-w-full [overflow-wrap:anywhere] rounded-lg border border-slate-200/80 bg-white px-3 py-2 text-xs font-medium text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-blue-500 dark:hover:bg-blue-950/40 dark:hover:text-blue-300"
     >
       {isEnglish && insect.scientificName
-        ? formatInsectScientificNameReact(primaryName)
+        ? formatInsectScientificNameReact(primaryName, { allowWrap: true })
         : primaryName}
     </Link>
   );
@@ -2197,12 +2197,12 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           {/* 概要セクション（和名＋学名のみ） */}
           <div id="basic-info" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden p-6 scroll-mt-24">
           {/* 学名は単語間で自然に折り返す（nowrapだと長い亜種名でモバイル幅からはみ出す） */}
-          <h1 className="text-3xl font-bold text-slate-800 dark:text-slate-100 text-left">
+          <h1 className="text-3xl font-bold text-slate-800 dark:text-slate-100 text-left [overflow-wrap:anywhere]">
             {isEnglish
-              ? formatScientificNameReact(primaryPlantName)
+              ? formatScientificNameReact(primaryPlantName, { allowWrap: true })
               : /^[\u3040-\u30ff\u3400-\u9fff]/.test(decodedPlantName)
                 ? decodedPlantName
-                : formatScientificNameReact(displayLatin)}
+                : formatScientificNameReact(displayLatin, { allowWrap: true })}
           </h1>
           {/* h1が和名フォールバックのときは「Japanese name: 同じ和名」の重複表示を避ける */}
           {isEnglish && japaneseReference && primaryPlantName !== decodedPlantName && (
@@ -2216,8 +2216,8 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             </div>
           )}
           {!isEnglish && plantScientificName && (
-            <div className="mt-1 text-left text-slate-600 dark:text-slate-300 text-lg">
-              {formatScientificNameReact(plantScientificName)}
+            <div className="mt-1 text-left text-slate-600 dark:text-slate-300 text-lg [overflow-wrap:anywhere]">
+              {formatScientificNameReact(plantScientificName, { allowWrap: true })}
             </div>
           )}
           </div>
@@ -2546,7 +2546,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 href={shareLineUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-white hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-[#002d14] hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
                 aria-label={isEnglish ? `Share ${primaryPlantName} on LINE` : `${decodedPlantName}をLINEで共有`}
               >
                 <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">

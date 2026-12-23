@@ -22,6 +22,7 @@ export default function SearchableSelect({
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const blurTimerRef = useRef(null);
+  const listboxRef = useRef(null);
 
   useEffect(() => {
     setQuery(value || '');
@@ -54,6 +55,22 @@ export default function SearchableSelect({
       hiddenMatchCount: Math.max(0, matched.length - 40),
     };
   }, [options, query]);
+
+  // Keep the keyboard-highlighted option in view without scrolling the page or filter sheet.
+  useEffect(() => {
+    if (!open) return;
+    const listbox = listboxRef.current;
+    const option = document.getElementById(`${listboxId}-${activeIndex}`);
+    if (!listbox || !option || !listbox.contains(option)) return;
+    const listTop = listbox.getBoundingClientRect().top + listbox.clientTop;
+    const listBottom = listTop + listbox.clientHeight;
+    const optionRect = option.getBoundingClientRect();
+    if (optionRect.top < listTop) {
+      listbox.scrollTop += optionRect.top - listTop;
+    } else if (optionRect.bottom > listBottom) {
+      listbox.scrollTop += optionRect.bottom - listBottom;
+    }
+  }, [open, activeIndex, listboxId, filteredOptions.length]);
 
   const selectedLabel = value || '';
   const hasValue = !!selectedLabel;
@@ -117,6 +134,8 @@ export default function SearchableSelect({
     }
     if (event.key === 'Escape') {
       event.preventDefault();
+      // 閉じる対象はまず開いている分類候補。親のモバイル絞り込みは維持する。
+      if (open) event.stopPropagation();
       setOpen(false);
       setQuery(value || '');
     }
@@ -171,6 +190,7 @@ export default function SearchableSelect({
         {open && (
           <div
             id={listboxId}
+            ref={listboxRef}
             role="listbox"
             className="absolute z-50 mt-1 max-h-64 w-full overflow-y-auto rounded-lg border border-slate-200 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900"
           >

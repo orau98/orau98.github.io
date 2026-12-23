@@ -1,3 +1,7 @@
+// The shared list cards are two columns below md, three from md, four from lg.
+// The explorer is capped at 1152px; these conservative bounds avoid undersizing.
+export const LIST_CARD_IMAGE_SIZES = '(min-width: 1152px) 288px, (min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw';
+
 export const normalizeAssetBase = (baseUrl = '/') =>
   (baseUrl || '/').endsWith('/') ? baseUrl : `${baseUrl}/`;
 

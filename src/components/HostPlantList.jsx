@@ -36,6 +36,7 @@ import {
 } from "../utils/scientificNameFormatter.jsx";
 import {
   buildResponsivePicture,
+  LIST_CARD_IMAGE_SIZES,
 } from "../utils/imageSrcset";
 import ImageWithFallback from "./ImageWithFallback";
 import NoPhotoPlaceholder from "./ui/NoPhotoPlaceholder";
@@ -90,9 +91,8 @@ const HostPlantListItem = React.memo(
           baseUrl: normalizedBase,
           folder: "plants",
           filename: imageFilename,
-          // グリッドは md:2列 / lg:3列 / 2xl:4列。実際の表示幅と一致させ、
-          // 過小指定でぼやけたり過大指定で帯域を無駄にしないようにする
-          sizes: "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, (max-width: 1536px) 33vw, 25vw",
+          // 一覧の2/3/4列幅または既存コンパクト画像の最大幅。
+          sizes: viewMode === "compact" ? "96px" : LIST_CARD_IMAGE_SIZES,
           query: assetVer,
           sourceFormats: ["webp"],
         })
@@ -174,6 +174,9 @@ const HostPlantListItem = React.memo(
               {hasPhoto ? (
                 <ImageWithFallback
                   src={primaryImageSrc}
+                  srcSet={responsiveImage?.srcSet}
+                  sizes={responsiveImage?.sizes}
+                  sources={responsiveImage?.sources}
                   candidates={fallbackImageCandidates}
                   subject="sprout"
                   errorLabel={isEnglish ? "No image" : "画像なし"}
@@ -246,6 +249,9 @@ const HostPlantListItem = React.memo(
                 <div className="relative w-full aspect-[4/3] bg-slate-100 dark:bg-slate-900">
                   <ImageWithFallback
                     src={primaryImageSrc}
+                    srcSet={responsiveImage?.srcSet}
+                    sizes={responsiveImage?.sizes}
+                    sources={responsiveImage?.sources}
                     candidates={fallbackImageCandidates}
                     subject="sprout"
                     errorLabel={isEnglish ? "No image" : "画像なし"}
@@ -1177,14 +1183,9 @@ const HostPlantList = ({
     getPlantPrimaryName,
   ]);
 
-  const hasImagePriority = plantImageMap.size > 0;
-  const imagePriorityRef = useRef(hasImagePriority);
-  useEffect(() => {
-    if (!imagePriorityRef.current && hasImagePriority) {
-      setPPage(1);
-    }
-    imagePriorityRef.current = hasImagePriority;
-  }, [hasImagePriority, setPPage]);
+  // The image index arrives asynchronously on cold entry. It can change the
+  // resulting sort order, but must not erase a requested/restored ppage.
+  // Only explicit filter/sort actions and existing resize rules reset the page.
 
   // Add rel=prev/next for plant list pagination
   useEffect(() => {

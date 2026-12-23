@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { ENGLISH_LOCALE, isEnglishLocale, localizePath } from '../utils/locale';
+import { makeLocaleSwitchState } from '../utils/navState.js';
 
 const LocaleSwitcher = ({
   locale = 'ja',
@@ -56,6 +57,7 @@ const LocaleSwitcher = ({
       {isEnglish ? (
         <Link
           to={jaPath}
+          state={makeLocaleSwitchState(location, 'ja')}
           className={`${baseItemClass} ${inactiveItemClass}`}
           aria-label="Switch to Japanese"
         >
@@ -80,6 +82,7 @@ const LocaleSwitcher = ({
       ) : (
         <Link
           to={enPath}
+          state={makeLocaleSwitchState(location, ENGLISH_LOCALE)}
           className={`${baseItemClass} ${inactiveItemClass}`}
           aria-label="Switch to English"
         >

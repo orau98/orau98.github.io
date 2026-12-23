@@ -520,7 +520,7 @@ export const additionalBibliography = [
     volume: "70",
     issue: "276",
     pages: "57",
-    url: "https://nagoyakondo.com/kakocho-zenntai61-90.html",
+    url: "https://drive.google.com/file/d/1aGh46pBPqnXDPMSPFEhb-zDNo-PXrqiD/view",
     references: ["大熊・間野 (2018)"],
   },
   {
@@ -543,6 +543,7 @@ export const additionalBibliography = [
     pages: "37-106",
     url: "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
     references: ["秋元信一 (1983)"],
+    pageLinks: {"p. 89": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=54", "p. 64": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=29", "p. 56": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=21", "p. 52": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=17", "p. 76": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=41", "p. 69": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=34", "p. 61": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=26", "p. 48": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=13", "p. 43": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=8", "p. 84": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=49", "p. 93": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=58"},
   },
   {
     key: "akimoto-1985-gall-aphids",
@@ -555,6 +556,7 @@ export const additionalBibliography = [
     pages: "1-79",
     url: "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
     references: ["秋元信一 (1985)"],
+    pageLinks: {"p. 40": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=41", "p. 30": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=31", "p. 39": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=40", "p. 34": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=35"},
   },
   {
     key: "aoki-1977-colophina-arma",
@@ -1685,7 +1687,7 @@ export const additionalBibliography = [
     journal: "やどりが",
     issue: "171",
     pages: "43",
-    url: "https://www.jstage.jst.go.jp/browse/yadoriga/1997/171/_contents/-char/ja",
+    url: "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
     references: ["中臣謙太郎 (1997)"],
   },
   {
@@ -1697,7 +1699,7 @@ export const additionalBibliography = [
     journal: "やどりが",
     issue: "168",
     pages: "49",
-    url: "https://www.jstage.jst.go.jp/browse/yadoriga/1996/168/_contents/-char/ja",
+    url: "https://www.jstage.jst.go.jp/article/yadoriga/1996/168/1996_KJ00006420519/_pdf/-char/ja",
     references: ["中臣謙太郎・大橋拓也 (1996)", "中臣謙太郎・大橋拓也 (1998)"],
   },
   {
@@ -1803,7 +1805,7 @@ export const additionalBibliography = [
     volume: "25",
     issue: "2",
     pages: "59",
-    url: "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf",
+    url: "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf#page=60",
     references: ["近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」"],
   },
   {
@@ -1816,7 +1818,7 @@ export const additionalBibliography = [
     volume: "18",
     issue: "1",
     pages: "7",
-    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf",
+    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf#page=9",
     references: ["近藤光宏 (1969) 「ニイジマチビカミキリ岡山県に産す」"],
   },
   {
@@ -1828,7 +1830,7 @@ export const additionalBibliography = [
     journal: "すずむし",
     issue: "140",
     pages: "95",
-    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf",
+    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf#page=95",
     references: ["中村具見 (2005) 「高梁市玉川町でメスアカミドリシジミを採集」"],
   },
   {
@@ -1840,7 +1842,7 @@ export const additionalBibliography = [
     journal: "すずむし",
     issue: "140",
     pages: "95-96",
-    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf",
+    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf#page=95",
     references: ["中村具見 (2005) 「美星町中央部におけるメスアカミドリシジミの記録」"],
   },
   {
@@ -1852,7 +1854,7 @@ export const additionalBibliography = [
     journal: "ひろおび",
     issue: "4",
     pages: "20",
-    url: "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf",
+    url: "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf#page=22",
     references: ["佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」"],
   },
   {
@@ -1936,7 +1938,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "4",
     pages: "19-23",
-    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20",
   },
   {
     key: "tatehamodoki-4-yoshikawa-1969",
@@ -1947,7 +1949,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "4",
     pages: "1-6",
-    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
   },
   {
     key: "tatehamodoki-43-iwasaki-2007",
@@ -1958,7 +1960,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "43",
     pages: "72-73",
-    url: "https://miyakon.com/books/tatehamo/tatemo43.pdf",
+    url: "https://miyakon.com/books/tatehamo/tatemo43.pdf#page=74",
   },
   {
     key: "iratsume-8-9-adachi-1985",

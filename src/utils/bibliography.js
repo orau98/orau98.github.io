@@ -4,6 +4,185 @@ import { buildAmazonBookUrl } from './amazonAssociates.js';
 // サイトに掲載した記録の書誌情報。
 export const bibliography = [
   {
+    "key": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+    "type": "article",
+    "title": "御蔵島におけるシラホシカミキリ属2種の後食植物",
+    "authors": [
+      "高桑正敏",
+      "岸本年郎",
+      "岸田泰則",
+      "須田真一"
+    ],
+    "year": "2011",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "1",
+    "pages": "18-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+  },
+  {
+    "key": "sayabane-1-kurihara-fukutomi-2011-cupes",
+    "type": "article",
+    "title": "ツヤナガタマムシの寄主植物の記録",
+    "authors": [
+      "栗原隆",
+      "福富宏和"
+    ],
+    "year": "2011",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "1",
+    "pages": "26-27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf"
+  },
+  {
+    "key": "sayabane-1-fukutomi-kurihara-2011-auroapicalis",
+    "type": "article",
+    "title": "日本におけるツマキナガタマムシの寄主植物および西表島からの記録",
+    "authors": [
+      "福富宏和",
+      "栗原隆"
+    ],
+    "year": "2011",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "1",
+    "pages": "27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf"
+  },
+  {
+    "key": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+    "title": "サクラサルハムシ（ハムシ科，サルハムシ亜科）の寄主植物選好性－富山県射水市の県民公園‘太閤山ランド’における大発生をめぐって－",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之",
+      "増岡裕大"
+    ],
+    "type": "article",
+    "year": "2013",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "12",
+    "pages": "38-55",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+  },
+  {
+    "key": "sayabane-12-suzuki-2013-lypesthes",
+    "title": "ニホンケブカサルハムシの新寄主植物",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2013",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "12",
+    "pages": "55",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+  },
+  {
+    "key": "sayabane-17-suzuki-2015-basilepta",
+    "title": "アオバネサルハムシ（ハムシ科，サルハムシ亜科）の寄主植物選好性（予報）",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "17",
+    "pages": "17-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+  },
+  {
+    "key": "sayabane-17-suzuki-2015-lypesthes",
+    "title": "ニホンケブカサルハムシ（ハムシ科，サルハムシ亜科）の新寄主植物（追加）",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "17",
+    "pages": "21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=5"
+  },
+  {
+    "key": "sayabane-17-suzuki-2015-argopistes",
+    "title": "富山県におけるヘリグロテントウトビハムシ（ハムシ科，トビハムシ亜科）の寄主植物",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "17",
+    "pages": "22-23",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+  },
+  {
+    "key": "sayabane-5-imasaka-ishizeki-2012",
+    "title": "サツマイモヒサゴトビハムシのエンサイへの加害，および国内における分布と単為生殖個体群の存在について",
+    "authors": [
+      "今坂正一",
+      "石関博"
+    ],
+    "type": "article",
+    "year": "2012",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "5",
+    "pages": "18-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-18-21.pdf"
+  },
+  {
+    "key": "sayabane-5-kusakabe-2012",
+    "title": "シカの採食に伴う林床植生の単純化がハムシ科甲虫数種の食性に及ぼす影響",
+    "authors": [
+      "日下部良康"
+    ],
+    "type": "article",
+    "year": "2012",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "5",
+    "pages": "22-27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+  },
+  {
+    "key": "sayabane-10-suenaga-hori-2013",
+    "title": "北海道におけるアシナガトビハムシ属Longitarsus4種の分布記録と生態に関する知見",
+    "authors": [
+      "末長晴輝",
+      "堀繁久"
+    ],
+    "type": "article",
+    "year": "2013",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "10",
+    "pages": "20-22",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+  },
+  {
+    "key": "sayabane-30-suzuki-minami-2018",
+    "title": "キボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布と寄主植物",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之"
+    ],
+    "type": "article",
+    "year": "2018",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "30",
+    "pages": "10-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf"
+  },
+  {
+    "key": "sayabane-5-takakuwa-2012-glenea",
+    "type": "article",
+    "title": "御蔵島および三宅島におけるシラホシカミキリ属の後食植物の追加知見",
+    "authors": [
+      "高桑正敏"
+    ],
+    "year": "2012",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "5",
+    "pages": "53-54",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+  },
+  {
     "key": "ga-tsushin-175-sugi-yamamoto-protomiselia-1993",
     "title": "針葉樹につくフタスジヨトウ",
     "authors": [
@@ -2882,7 +3061,8 @@ export const bibliography = [
     year: '2012',
     journal: 'さやばね ニューシリーズ',
     issue: '6',
-    pages: '35'
+    pages: '35',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(6)-35.pdf",
   },
   {
     key: 'sayabane-8-森正人-2012',
@@ -2893,7 +3073,8 @@ export const bibliography = [
     year: '2012',
     journal: 'さやばね ニューシリーズ',
     issue: '8',
-    pages: '50-51'
+    pages: '50-51',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(8)-50-51.pdf",
   },
   {
     key: 'sayabane-10-末長晴輝-2013',
@@ -2979,12 +3160,13 @@ export const bibliography = [
     key: 'sayabane-23-naotada-2016',
     references: ["さやばね ニューシリーズ (23)"],
     type: 'article',
-    title: 'Life cycle of an endangered beetle, Agapanthia (Epotes) japonica Kano, especially on the relation of open burning of grassland and pupation (Coleoptera, Cerambycidae, Lamiinae)',
+    title: 'Life cycle of an endangered beetle, Agapanthia (Epoptes) japonica Kano, especially on the relation of open burning of grassland and pupation (Coleoptera, Cerambycidae, Lamiinae)',
     authors: ['Naotada Kako, Michihiro Ogawa, Hiroshi Wakimoto, Takeshi Kishimoto, Takashi Nishimoto'],
     year: '2016',
     journal: 'さやばね ニューシリーズ',
     issue: '23',
-    pages: '8-14'
+    pages: '8-14',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(23)-08-14.pdf",
   },
   {
     key: 'sayabane-24-yutaka-2016',
@@ -3005,18 +3187,20 @@ export const bibliography = [
     year: '2017',
     journal: 'さやばね ニューシリーズ',
     issue: '25',
-    pages: '23'
+    pages: '23-24',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(25).pdf#page=23",
   },
   {
     key: 'sayabane-28-kunio-2017',
     references: ["さやばね ニューシリーズ (28)"],
     type: 'article',
     title: 'Chrysochus chinensis Baly, 1859 (Chrysomelidae, Eumolpinae) in Toyama Prefecture, Chubu District, Japan, with Some Notes on Its Host Plants',
-    authors: ['Kunio Suzuki, Taku Iwata, Masayuki Minami'],
+    authors: ['Kunio Suzuki, Tomofumi Iwata, Masayuki Minami'],
     year: '2017',
     journal: 'さやばね ニューシリーズ',
     issue: '28',
-    pages: '43-45'
+    pages: '43-45',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(28)_43-45.pdf",
   },
   {
     key: 'sayabane-30-kunio-2017',
@@ -3060,7 +3244,8 @@ export const bibliography = [
     year: '2018',
     journal: 'さやばね ニューシリーズ',
     issue: '32',
-    pages: '20'
+    pages: '20-22',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf",
   },
   ...additionalBibliography,
 ];

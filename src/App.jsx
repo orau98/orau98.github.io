@@ -673,6 +673,8 @@ function App({ onProfileHydrated } = {}) {
     locale,
     onNeedInsectsData: triggerInsectsDataLoad,
     onNeedPlantsData: triggerPlantsDataLoad,
+    plantPartitionsReady: partitionState.plantsReady,
+    plantProfilesStatus: partitionState.plantProfilesReady ? 'ready' : partitionState.errors?.plantDetails ? 'error' : 'loading',
     insectPreview: homePreview,
     // 全分類のデータが揃ったか（揃うまでトップは先読みの48件のまま出し、届いた分ごとに組み直さない）
     insectDataComplete: routeDataReady,

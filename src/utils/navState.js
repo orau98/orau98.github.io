@@ -1,3 +1,5 @@
+import { localizePath } from './locale.js';
+
 export const buildCurrentPath = (location) => {
   if (!location) return '';
   const pathname = location.pathname || '';
@@ -19,6 +21,21 @@ export const makeDetailLinkState = (location, { setFromList = false } = {}) => {
   const state = { from };
   if (fromList) state.fromList = fromList;
   return state;
+};
+
+// An explicit language switch from a search-result detail must retain the
+// original list context, localized to the language of the detail. The list's
+// ordering can change by language, so this does not copy a scroll offset.
+// Without fromList, keep the existing direct/previous-page switch behavior.
+export const makeLocaleSwitchState = (location, locale) => {
+  const state = location?.state;
+  const isInternalPath = (value) => typeof value === 'string' && value.startsWith('/') && !value.startsWith('//');
+  if (!isInternalPath(state?.fromList)) return undefined;
+  const fromList = localizePath(state.fromList, locale);
+  return {
+    from: isInternalPath(state.from) ? localizePath(state.from, locale) : fromList,
+    fromList,
+  };
 };
 
 export const getBackTarget = (location, fallback = '/') => {

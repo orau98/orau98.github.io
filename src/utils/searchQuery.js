@@ -47,13 +47,19 @@ export const PLANT_QUERY_ALIASES = Object.freeze({
   ドングリ: 'ブナ科',
 });
 
+// 昆虫検索にも既存の植物名の表記対応を使う。ドングリは果実であり
+// ブナ科全体を利用する昆虫とは等価でないため、植物一覧だけの分類検索に留める。
+export const INSECT_PLANT_QUERY_ALIASES = Object.freeze(
+  Object.fromEntries(Object.entries(PLANT_QUERY_ALIASES).filter(([name]) => name !== 'ドングリ')),
+);
+
 const unique = (values) => Array.from(new Set(values.filter(Boolean)));
 
 const variantsOf = (token, aliases) => {
   const lower = token.toLowerCase();
   const katakana = hiraganaToKatakana(lower);
-  const alias = aliases[token] || aliases[lower] || aliases[katakana];
-  return unique([lower, katakana, alias ? alias.toLowerCase() : '']);
+  const alias = [token, lower, katakana].find((key) => Object.hasOwn(aliases, key));
+  return unique([lower, katakana, alias ? aliases[alias].toLowerCase() : '']);
 };
 
 /**

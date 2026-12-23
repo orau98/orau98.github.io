@@ -202,6 +202,13 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  "species-H824": { names: ["Schenklingia sauteri (Chen, 1933)"], metaSlug: "schenklingia-sauteri" },
+  "species-H885": { names: ["Pyrrhalta nigricornis Ohno, 1961"], metaSlug: "pyrrhalta-nigricornis-ohno-1961" },
+  "species-H711": { names: ["Oulema (Oulema) erichsoni (Suffrian, 1841)","Oulema (Oulema) erichsoni"], metaSlug: "oulema-oulema-erichsoni" },
+  "species-H638": { names: ["Plateumaris sericea sibirica (Solsky, 1872)"], metaSlug: "plateumaris-sericea-sibirica" },
+  "species-H789": { names: ["Plagiosterna adamsi (Baly, 1884)","Plagiosterna adamsi"], metaSlug: "plagiosterna-adamsi" },
+  "species-H869": { names: ["Stenoluperus moori (Baly, 1874)","Stenoluperus moori"], metaSlug: "stenoluperus-moori" },
+  "species-H950": { names: ["Cryptocephalus semenovi Weise,1889"], metaSlug: "cryptocephalus-semenovi-weise-1889" },
   'species-H374': { names: ["Sennius lebasi Fåhraeus, 1839", "Sennius lebasi"], metaSlug: 'sennius-lebasi-fahraeus-1839' },
   'species-H290': { names: ["Gallerucida lewisi (Jacoby, 1885)"], metaSlug: 'gallerucida-lewisi' },
   'species-H289': { names: ["Gallerucida flavipennis (Solsky, 1872)"], metaSlug: 'gallerucida-flavipennis' },

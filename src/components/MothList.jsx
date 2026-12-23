@@ -1,13 +1,14 @@
 import React, { useState, useMemo, useEffect, useRef, useCallback, useId, useDeferredValue } from 'react';
 import { trackSearchNoResults } from '../utils/analytics';
 import { useNavigationType } from 'react-router-dom';
+import { hasPlantScientificSearch } from '../utils/insectDataLoading';
 import useDebounce from '../hooks/useDebounce';
 import useInsectImageMap from '../hooks/useInsectImageMap';
 import useInsectListParams from '../hooks/useInsectListParams';
 import useCardColumn from '../hooks/useCardColumn';
 import MothListItem from './MothListItem';
 import EmptyStateActions from './EmptyStateActions';
-import { buildPlantDisplayData } from '../utils/insectCardData';
+import { buildPlantDisplayData, buildPlantSearchText } from '../utils/insectCardData';
 import Pagination from './Pagination';
 import ListFilterPanel from './ListFilterPanel';
 import MobileFilterSheet from './MobileFilterSheet';
@@ -15,7 +16,7 @@ import logger from '../utils/logger';
 import { getInsectSeasonMonths } from '../utils/insectDetailNotes.js';
 import { hiraganaToKatakana, normalizeNFKC } from '../utils/text';
 import { getSearchMatchTier, splitNameList } from '../utils/searchRelevance';
-import { filterBySearchQuery, parseSearchQuery } from '../utils/searchQuery';
+import { filterBySearchQuery, parseSearchQuery, INSECT_PLANT_QUERY_ALIASES } from '../utils/searchQuery';
 import SearchableSelect from './SearchableSelect';
 import { ListDisplayControls, PresetFilterChips } from './ListToolbar';
 import ManualAdSlot from './ManualAdSlot';
@@ -35,7 +36,7 @@ const PER_PAGE_OPTIONS = [20, 50, 100];
 
 const EMPTY_INSECT_LIST = [];
 
-const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedded = false, initialSearchTerm = "", plantDetails = {}, locale = 'ja', preview = null, dataComplete = true }) => {
+const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedded = false, initialSearchTerm = "", plantDetails = {}, plantProfilesStatus = 'ready', locale = 'ja', preview = null, dataComplete = true }) => {
   // 先読み（トップの最初の48件）があるときは、最初の描画を空の一覧で行って先読みのカードを先に出し、
   // 約1万種の絞り込み・並べ替え（スマホでは数秒かかる）はその後の描画に回す
   const moths = useDeferredValue(
@@ -452,8 +453,13 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     () => classificationFilter || initialSearchTerm || '',
   );
   const debouncedSearchTerm = useDebounce(searchTerm, 300);
+  const waitingForPlantProfiles = !classificationFilter && hasPlantScientificSearch(debouncedSearchTerm) && plantProfilesStatus === 'loading';
+  const plantProfilesUnavailable = !classificationFilter && hasPlantScientificSearch(debouncedSearchTerm) && plantProfilesStatus === 'error';
   // 既定の並び（写真あり優先）で検索中は、名前の一致度を最優先にする（分類リンク経由の絞り込みは対象外）
-  const relevanceSearchTerm = !classificationFilter ? String(debouncedSearchTerm || '').trim() : '';
+  const rawRelevanceTerm = !classificationFilter ? String(debouncedSearchTerm || '').trim() : '';
+  const normalizedRelevanceTerm = normalizeNFKC(rawRelevanceTerm).trim();
+  const relevanceSearchTerm = Object.hasOwn(INSECT_PLANT_QUERY_ALIASES, normalizedRelevanceTerm)
+    ? INSECT_PLANT_QUERY_ALIASES[normalizedRelevanceTerm] : rawRelevanceTerm;
   const isRelevanceSort = sortMode === 'image' && relevanceSearchTerm.length > 0;
   // 戻る/進む(POP)による復元をユーザーの絞り込み操作と区別するために参照する
   const navigationType = useNavigationType();
@@ -579,14 +585,13 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     const map = new Map();
     (moths || []).forEach((moth) => {
       if (!moth || moth.id == null) return;
-      const { hostNames, flowerNames } = buildPlantDisplayData(moth);
-      const joined = [...hostNames, ...flowerNames].join(' ').toLowerCase();
+      const joined = buildPlantSearchText(moth, plantDetails);
       if (joined) map.set(moth.id, joined);
     });
     return map;
-  }, [moths]);
+  }, [moths, plantDetails]);
 
-  const parsedSearch = useMemo(() => parseSearchQuery(debouncedSearchTerm), [debouncedSearchTerm]);
+  const parsedSearch = useMemo(() => parseSearchQuery(debouncedSearchTerm, INSECT_PLANT_QUERY_ALIASES), [debouncedSearchTerm]);
   const [cardGridRef, cardColumn] = useCardColumn();
 
   // 検索語以外の条件で絞った結果（検索語は下の criteriaFilteredMoths で絞る）
@@ -864,11 +869,11 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   const reportedNoResultRef = useRef('');
   useEffect(() => {
     const term = String(debouncedSearchTerm || '').trim();
-    if (!term || hasFilterCriteria || !(moths?.length > 0) || (sortedMoths?.length ?? 0) > 0) return;
+    if (waitingForPlantProfiles || plantProfilesUnavailable || !term || hasFilterCriteria || !(moths?.length > 0) || (sortedMoths?.length ?? 0) > 0) return;
     if (reportedNoResultRef.current === term) return;
     reportedNoResultRef.current = term;
     trackSearchNoResults({ query: term, scope: 'insects' });
-  }, [debouncedSearchTerm, hasFilterCriteria, moths?.length, sortedMoths?.length]);
+  }, [debouncedSearchTerm, hasFilterCriteria, moths?.length, sortedMoths?.length, waitingForPlantProfiles, plantProfilesUnavailable]);
 
   const listTotal = hasPreviewData ? Number(preview?.total) || 0 : (sortedMoths?.length || 0);
   const totalPages = Math.ceil(listTotal / effectiveItemsPerPage);
@@ -1028,7 +1033,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       { value: 'season', label: ui.sortSeason },
     ];
     const resultCountValue = hasPreviewData ? listTotal : (sortedMoths?.length ?? filteredMoths?.length ?? 0);
-    const resultsLabel = ui.resultCount(resultCountValue);
+    const resultsLabel = waitingForPlantProfiles ? (isEnglish ? 'Loading plant names…' : '植物名を照合中…') : ui.resultCount(resultCountValue);
     const renderFullControls = ({ showResultsLabel = true, mobileInline = false } = {}) => {
       const idSuffix = mobileInline ? '-mobile' : '';
       const panelId = `${filtersPanelId}${idSuffix}`;
@@ -1185,7 +1190,10 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
           {/* データ未着(moths=[])かつ条件なしのときも、空状態ではなくスケルトンを出す。
               画像インデックスは即時解決するため、これが無いと初回ロード中に一瞬
               「該当する昆虫が見つかりません」「昆虫(0)」が出てしまう（植物一覧と対称化）。 */}
-          {!showPreviewCards && (isImageIndexPending || ((moths?.length ?? 0) === 0 && (!hasAnyCriteria || previewRecords))) ? (
+          {plantProfilesUnavailable && (
+            <p role="status" className="mb-3 text-sm text-slate-600 dark:text-slate-300">{isEnglish ? 'Plant names could not be loaded; these results may omit matching plant records.' : '植物学名を取得できなかったため、一部の植物に一致する昆虫が検索結果に含まれていない可能性があります。'}</p>
+          )}
+          {!showPreviewCards && (waitingForPlantProfiles || isImageIndexPending || ((moths?.length ?? 0) === 0 && (!hasAnyCriteria || previewRecords))) ? (
             <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
               {Array.from({ length: 12 }).map((_, i) => (
                 <div
@@ -1292,7 +1300,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
           )}
         </div>
         
-        {totalPages > 1 && (
+        {!waitingForPlantProfiles && totalPages > 1 && (
           <div className="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-700/60 overflow-x-hidden">
             <Pagination
               currentPage={effectivePage}

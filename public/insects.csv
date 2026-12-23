@@ -9300,7 +9300,7 @@ species-H634,Megalopodidae,カタビロハムシ科,Zeugophorinae,モモブト�
 species-H635,Megalopodidae,カタビロハムシ科,Zeugophorinae,モモブトハムシ亜科,,,Zeugophora,,unifasciata,,(Jacoby),1885,オビモンナガハムシ,,,,"Zeugophora unifasciata (Jacoby, 1885)",,,
 species-H636,Megalopodidae,カタビロハムシ科,Zeugophorinae,モモブトハムシ亜科,,,Zeugophora,,varipes,,(Jacoby),1885,アカイロナガハムシ,,,,"Zeugophora varipes (Jacoby, 1885)",,,
 species-H637,Chrysomelidae,ハムシ科,Cassidinae,カメノコハムシ亜科,Hispini,,Dactylispa,,masonii,,Gestro,1923,キベリトゲハムシ,,,,"Dactylispa masonii Gestro, 1923",,,
-species-H638,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Plateumarini,,Plateumaris,,sericea,sibirica,(Solsky),1872,キヌツヤミズクサハムシ,,,,"Plateumaris sericea sibirica (Solsky, 1872)",,,
+species-H638,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Plateumarini,,Plateumaris,,sericea,sibirica,(Solsky),1871,キヌツヤミズクサハムシ,,,,"Plateumaris sericea sibirica (Solsky, 1871)",,,
 species-H644,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Lema,concinnipennis,,Baly,1865,キバラルリクビボソハムシ,,,,"Lema (Lema) concinnipennis Baly, 1865",,,
 species-H646,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysomela,,vigintipunctata,vigintipunctata,(Scopoli),1763,ヤナギハムシ,,,,"Chrysomela vigintipunctata vigintipunctata (Scopoli, 1763)",,,
 species-H647,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,ナガツツハムシ族,Physosmaragdia,,nigrifrons,,,,クロオビハムシ,,,,Physosmaragdia nigrifrons,,,
@@ -9365,7 +9365,7 @@ species-H707,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,
 species-H708,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,trivittata,,Say,1824,ナスクビボソハムシ,,,ミスジクビボソハムシ,"Lema (Petauristes) trivittata Say, 1824",,,
 species-H709,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,Oulema,atrosuturalis,,(Pic),1923,セスジクビボソハムシ,,,ヒシバクビボソハムシ,"Oulema (Oulema) atrosuturalis (Pic, 1923)",,,
 species-H710,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,Oulema,dilutipes,,(Fairmaire),1888,アワクビボソハムシ,,,,"Oulema (Oulema) dilutipes (Fairmaire, 1888)",,,
-species-H711,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,Oulema,erichsoni,,(Suffrian),1841,ムギクビボソハムシ,,,,"Oulema (Oulema) erichsoni (Suffrian, 1841)",,,
+species-H711,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,Oulema,erichsonii,,(Suffrian),1841,ムギクビボソハムシ,,,,"Oulema (Oulema) erichsonii (Suffrian, 1841)",,,
 species-H712,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,Oulema,melanopus,,(Linnaeus),1758,クビアカクビボソハムシ,,,,"Oulema (Oulema) melanopus (Linnaeus, 1758)",,,
 species-H713,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,Oulema,oryzae,,(Kuwayama),1931,イネクビボソハムシ,,,,"Oulema (Oulema) oryzae (Kuwayama, 1931)",,,
 species-H714,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Oulema,,tristis,,(Herbst),1786,キアシクビボソハムシ,,,,"Oulema tristis (Herbst, 1786)",,日本列島の甲虫全種目録(2026)では「キアシクビボソハムシ」に細分。食草・生態情報の再配分は未実施。,
@@ -9439,7 +9439,7 @@ species-H785,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomeli
 species-H786,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phratora,Phyllodecta,grandis,,(Chûjô),1956,オオホソルリハムシ,,,,"Phratora (Phyllodecta) grandis (Chûjô, 1956)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H787,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phratora,Phyllodecta,koreana,,Takizawa,1985,フタイロホソルリハムシ,,,,"Phratora (Phyllodecta) koreana Takizawa, 1985",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H788,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phratora,Phyllodecta,laticollis,,(Suffrian),1851,ヤマナラシハムシ,,,,"Phratora (Phyllodecta) laticollis (Suffrian, 1851)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H789,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Plagiosterna,,adamsi,,(Baly),1884,,,,,"Plagiosterna adamsi (Baly, 1884)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H789,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Plagiosterna,,adamsii,,(Baly),1864,,,,,"Plagiosterna adamsii (Baly, 1864)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H790,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Plagiosterna,,aenea,aenea,(Linnaeus),1758,ルリハムシ 基亜種,タイワンハムシ,,,"Plagiosterna aenea aenea (Linnaeus, 1758)","Linaeidea aenea aenea (Linnaeus, 1758); Plagiosterna formosana (Bates, 1866)",旧称タイワンハムシ等を別名・シノニムとして整理,旧称タイワンハムシ等を別名・シノニムとして整理。日本列島の甲虫全種目録(2026)参照。
 species-H791,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Gastrolinoides,,japonicus,,(Harold),1877,シデハムシ,,,,"Gastrolinoides japonicus (Harold, 1877)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H792,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Plagiosterna,,maculicollis,,(Jacoby),1890,,,,,"Plagiosterna maculicollis (Jacoby, 1890)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9466,7 +9466,7 @@ species-H820,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H821,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Schenklingia,,duodecimmaculata,,(Chen),1934,,,,,"Schenklingia duodecimmaculata (Chen, 1934)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H822,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Schenklingia,,hiranoi,,Takizawa,1982,,,,,"Schenklingia hiranoi Takizawa, 1982",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H823,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Schenklingia,,kasuga,,Nakane,1963,トホシマルトビハムシ,,,,"Schenklingia kasuga Nakane, 1963",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H824,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Schenklingia,,sauteri,,(Chen),1933,,,,,"Schenklingia sauteri (Chen, 1933)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H824,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Schenklingia,,sauteri,,(Chen),1934,,,,,"Schenklingia sauteri (Chen, 1934)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H825,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Hemipyxis,,balyi,,(Bates),1866,,,,,"Hemipyxis balyi (Bates, 1866)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H826,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Hemipyxis,,balyi,okinawana,Nakane & Kimoto,1961,,,,,"Hemipyxis balyi okinawana Nakane & Kimoto, 1961",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H827,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Hemipyxis,,quadripustulata,,(Baly),1876,,,,,"Hemipyxis quadripustulata (Baly, 1876)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9508,7 +9508,7 @@ species-H865,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H866,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,chujoi,,Ohno,1964,ボタンズルタマノミハムシ,,,,"Sphaeroderma chujoi Ohno, 1964",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H867,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,rubidum,,(Graells),1858,,,,,"Sphaeroderma rubidum (Graells, 1858)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H868,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Sphaeroderma,,uenoi,,Takizawa,2021,,,,,"Sphaeroderma uenoi Takizawa, 2021",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H869,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Stenoluperus,,moori,,(Baly),1874,,,,,"Stenoluperus moori (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H869,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Stenoluperus,,moorii,,(Baly),1874,,,,,"Stenoluperus moorii (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H870,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Zipangia,,amamiana,,(Ohno),1961,,,,,"Zipangia amamiana (Ohno, 1961)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H871,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Trachyaphthona,,collaris,,Kimoto,1996,,,,,"Trachyaphthona collaris Kimoto, 1996",,台湾がタイプロカリティ,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H872,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Zipangia,,lewisi,,(Jacoby),1885,,,,,"Zipangia lewisi (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9524,7 +9524,7 @@ species-H881,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H882,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Galerucella,,distincta,,(Baly),1874,,,,,"Galerucella distincta (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H883,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,calmariensis,,(Linnaeus),1767,,,,,"Pyrrhalta calmariensis (Linnaeus, 1767)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H884,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,lineola,,(Fabricius),1781,,,,,"Pyrrhalta lineola (Fabricius, 1781)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H885,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,nigricornis,,Ohno,1961,クロヒゲケブカハムシ,,,,"Pyrrhalta nigricornis Ohno, 1961",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H885,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,nigricornis,,Ohno,1962,クロヒゲケブカハムシ,,,,"Pyrrhalta nigricornis Ohno, 1962",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H886,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Galleruca,,annulicornis,,Baly,1874,,,,,"Galleruca annulicornis Baly, 1874",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H887,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,humeralis,,(Chen),1942,,,,,"Pyrrhalta humeralis (Chen, 1942)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H888,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Tricholochmaea,,semifulva,,(Jacoby),1885,サクラケブカハムシ,,,,"Tricholochmaea semifulva (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9589,7 +9589,7 @@ species-H946,Chrysomelidae,ハムシ科,Lamprosomatinae,ツヤハムシ亜科,La
 species-H947,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,,Smaragdina,,aurita,,(Linnaeus),1766,キボシナガツツハムシ,,,,"Smaragdina aurita (Linnaeus, 1766)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H948,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,,Smaragdina,,golda,,(Jacobson),1925,,,,,"Smaragdina golda (Jacobson, 1925)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H949,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,,Smaragdina,,garretai,,(Achard),1921,キムネナガツツハムシ,,,,"Smaragdina garretai (Achard, 1921)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H950,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,semenovi,,Weise,1889,ミスジツツハムシ,,,,"Cryptocephalus semenovi Weise,1889",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H950,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,semenovi,,Weise,1889,ミスジツツハムシ,,,,"Cryptocephalus semenovi Weise, 1889",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H951,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,discretus,,Baly,1873,,,,,"Cryptocephalus discretus Baly, 1873",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H952,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,,amiculus,,Baly,1873,,,,モモグロチビツツハムシ,"Cryptocephalus amiculus Baly, 1873",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H953,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,,Cryptocephalus,Burlinius,frontalis,,Marsham,1802,,,,,"Cryptocephalus (Burlinius) frontalis Marsham, 1802",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
