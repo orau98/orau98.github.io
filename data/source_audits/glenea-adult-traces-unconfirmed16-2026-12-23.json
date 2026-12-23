@@ -1,0 +1,541 @@
+{
+  "scope": "Species-specific feeding not confirmed in original Glenea genus traces. Preserve 16 raw relationship IDs, plant identity and citations as explicit unconfirmed associations, remove unsupported larval stage; no positive adult-feeding assertion. Separate hold one unknown genus attribution and retain two original adult-associated rows.",
+  "source_images_sha256": {
+    "2011-1.jpg": "6978cf2ff0c7154d3817ac57a1e0df0d85b14154bcf88380c1dbcd11687d0910",
+    "2011-2.jpg": "1424418450d75e630b6ae97191bf0bb01f464c724f611381739652fa8e4fcd84",
+    "2011-3.jpg": "253f407be8792a43a5491f91f9ef720640f2a16d22e239f4a358d735692ad9ee",
+    "2011-4.jpg": "4b062dbeb24d393c01d01cb901b55b0036cfc39b4e633b3b693fc378361e7aea",
+    "2012-1.jpg": "09a290d90361f2b58e00e6133bf2cabf57eff751ca01160324c7a2094154bc1e",
+    "2012-2.jpg": "bbd070747780536d7936a0eb87bea4f0ba830e2c833a30ff8e23f96b7ced4dbe"
+  },
+  "changes": [
+    {
+      "id": "hostplant-909854",
+      "before": {
+        "record_id": "hostplant-909854",
+        "insect_id": "species-23008",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909854",
+        "insect_id": "species-23008",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 著者は両種が後食した可能性が強いとしたが、後食中の個体は未確認（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909855",
+      "before": {
+        "record_id": "hostplant-909855",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909855",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 後食中の個体は未確認で種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909856",
+      "before": {
+        "record_id": "hostplant-909856",
+        "insect_id": "species-23008",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909856",
+        "insect_id": "species-23008",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年7月5日、御蔵島でシラホシカミキリ属2種の成虫を葉上に確認し、少数の後食痕を認めた / 観察例が少なく種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909857",
+      "before": {
+        "record_id": "hostplant-909857",
+        "insect_id": "species-23008",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909857",
+        "insect_id": "species-23008",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年7月4日、御蔵島の下生え2箇所でシラホシカミキリ属の後食痕を確認 / 成虫の種別摂食は不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909858",
+      "before": {
+        "record_id": "hostplant-909858",
+        "insect_id": "species-23008",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909858",
+        "insect_id": "species-23008",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年、御蔵島の1株からわずかなシラホシカミキリ属の後食痕を確認 / 2種ともに後食するかは不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909860",
+      "before": {
+        "record_id": "hostplant-909860",
+        "insect_id": "species-22995",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909860",
+        "insect_id": "species-22995",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 著者は両種が後食した可能性が強いとしたが、後食中の個体は未確認（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909861",
+      "before": {
+        "record_id": "hostplant-909861",
+        "insect_id": "species-22995",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909861",
+        "insect_id": "species-22995",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 後食中の個体は未確認で種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909862",
+      "before": {
+        "record_id": "hostplant-909862",
+        "insect_id": "species-22995",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909862",
+        "insect_id": "species-22995",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年7月5日、御蔵島でシラホシカミキリ属2種の成虫を葉上に確認し、少数の後食痕を認めた / 観察例が少なく種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909863",
+      "before": {
+        "record_id": "hostplant-909863",
+        "insect_id": "species-22995",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909863",
+        "insect_id": "species-22995",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年7月4日、御蔵島の下生え2箇所でシラホシカミキリ属の後食痕を確認 / 成虫の種別摂食は不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909864",
+      "before": {
+        "record_id": "hostplant-909864",
+        "insect_id": "species-22995",
+        "plant_name": "エビヅル",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909864",
+        "insect_id": "species-22995",
+        "plant_name": "エビヅル",
+        "plant_family": "ブドウ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年、御蔵島で後食痕を確認 / ブドウ科3種の葉上ではリュウキュウルリボシカミキリの成虫のみが確認され、著者は本種のみが後食した可能性を指摘した / 種別の後食行動は未確認（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909865",
+      "before": {
+        "record_id": "hostplant-909865",
+        "insect_id": "species-22995",
+        "plant_name": "ノブドウ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909865",
+        "insect_id": "species-22995",
+        "plant_name": "ノブドウ",
+        "plant_family": "ブドウ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年、御蔵島で後食痕を確認 / ブドウ科3種の葉上ではリュウキュウルリボシカミキリの成虫のみが確認され、著者は本種のみが後食した可能性を指摘した / 種別の後食行動は未確認（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909866",
+      "before": {
+        "record_id": "hostplant-909866",
+        "insect_id": "species-22995",
+        "plant_name": "ツタ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909866",
+        "insect_id": "species-22995",
+        "plant_name": "ツタ",
+        "plant_family": "ブドウ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年、御蔵島で後食痕を確認 / ブドウ科3種の葉上ではリュウキュウルリボシカミキリの成虫のみが確認され、著者は本種のみが後食した可能性を指摘した / 種別の後食行動は未確認（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909867",
+      "before": {
+        "record_id": "hostplant-909867",
+        "insect_id": "species-22995",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909867",
+        "insect_id": "species-22995",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "2010年、御蔵島の1株からわずかなシラホシカミキリ属の後食痕を確認 / 2種ともに後食するかは不明（高桑ほか2011 pp. 18–21）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%281%29-18-21.pdf (pp.18–21, original PDF text; p18/19/21 direct images). pp19–20 expressly distinguish adult feeding traces and genus-level attribution, direct feeding individual not verified."
+    },
+    {
+      "id": "hostplant-909878",
+      "before": {
+        "record_id": "hostplant-909878",
+        "insect_id": "species-23008",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909878",
+        "insect_id": "species-23008",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": "2011年4月19日、御蔵島のハクサンボク低木に前年のものと思われるシラホシカミキリ属の後食痕を確認 / 同年8月5〜6日にも多数の後食痕を認めたが、種別の摂食は未確認（高桑2012 pp. 53–54）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS%285%29-53-54.pdf (pp.53–54, both original images). Genus-level trace; no direct species feeding. Ligustrum trace author explicitly uncertain."
+    },
+    {
+      "id": "hostplant-909880",
+      "before": {
+        "record_id": "hostplant-909880",
+        "insect_id": "species-22995",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909880",
+        "insect_id": "species-22995",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": "2011年4月19日、御蔵島のハクサンボク低木に前年のものと思われるシラホシカミキリ属の後食痕を確認 / 同年8月5〜6日にも多数の後食痕を認めたが、種別の摂食は未確認（高桑2012 pp. 53–54）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS%285%29-53-54.pdf (pp.53–54, both original images). Genus-level trace; no direct species feeding. Ligustrum trace author explicitly uncertain."
+    },
+    {
+      "id": "hostplant-909881",
+      "before": {
+        "record_id": "hostplant-909881",
+        "insect_id": "species-22995",
+        "plant_name": "カラムシ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909881",
+        "insect_id": "species-22995",
+        "plant_name": "カラムシ",
+        "plant_family": "イラクサ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": "2011年8月7〜8日、三宅島大路池でカラムシ葉にシラホシカミキリ属の後食痕を確認 / 調査時に成虫は1頭も確認されず、種別の摂食は未確認（高桑2012 pp. 53–54）"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ],
+      "evidence": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS%285%29-53-54.pdf (pp.53–54, both original images). Genus-level trace; no direct species feeding. Ligustrum trace author explicitly uncertain."
+    }
+  ],
+  "hold": [
+    {
+      "id": "hostplant-909879",
+      "before": {
+        "record_id": "hostplant-909879",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "reason": "p53 explicitly says trace attribution to Glenea not yet confirmed; existing larval stage is also unsupported; distinct candidate, no reassignment",
+      "proposed": {
+        "record_id": "hostplant-909879",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": "2011年8月、御蔵島で痕跡的な後食痕を認めたが、著者はシラホシカミキリ属によるものか未確認とした / 種別の後食も不明（高桑2012 pp. 53–54）"
+      }
+    }
+  ],
+  "retain": [
+    "hostplant-909853",
+    "hostplant-909859"
+  ]
+}
