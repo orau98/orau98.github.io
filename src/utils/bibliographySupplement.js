@@ -3755,6 +3755,11 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     volume: "736",
     pages: "79–118",
+    pageLinks: {
+      "p. 108": "https://elib.sfu-kras.ru/bitstream/handle/2311/110836/2-kirichenko_2018_zookeys.pdf?isAllowed=y&sequence=1#page=30",
+      "p. 88": "https://elib.sfu-kras.ru/bitstream/handle/2311/110836/2-kirichenko_2018_zookeys.pdf?isAllowed=y&sequence=1#page=10",
+      "p. 91": "https://elib.sfu-kras.ru/bitstream/handle/2311/110836/2-kirichenko_2018_zookeys.pdf?isAllowed=y&sequence=1#page=13",
+    },
     url: "https://doi.org/10.3897/zookeys.736.20739",
     doi: "10.3897/zookeys.736.20739",
   },
@@ -3880,6 +3885,9 @@ export const additionalBibliography = [
     volume: "67",
     pages: "115-118",
     doi: "10.18984/lepid.67.3-4_115",
+    pageLinks: {
+      "p. 116": "https://www.jstage.jst.go.jp/article/lepid/67/3-4/67_115/_pdf#page=2",
+    },
     url: "https://doi.org/10.18984/lepid.67.3-4_115",
     issue: "3-4",
   },
@@ -3893,6 +3901,9 @@ export const additionalBibliography = [
     volume: "67",
     pages: "7-11",
     doi: "10.18984/lepid.67.1_7",
+    pageLinks: {
+      "p. 9": "https://www.jstage.jst.go.jp/article/lepid/67/1/67_7/_pdf/-char/ja#page=3",
+    },
     url: "https://doi.org/10.18984/lepid.67.1_7",
     issue: "1",
   },
@@ -3984,6 +3995,9 @@ export const additionalBibliography = [
     volume: "27",
     pages: "93-96",
     doi: "10.11257/jjeez.27.93",
+    pageLinks: {
+      "p. 94": "https://www.jstage.jst.go.jp/article/jjeez/27/3/27_93/_pdf#page=2",
+    },
     url: "https://doi.org/10.11257/jjeez.27.93",
     issue: "3",
   },
