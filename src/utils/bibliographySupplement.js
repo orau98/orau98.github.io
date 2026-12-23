@@ -3379,6 +3379,10 @@ export const additionalBibliography = [
     journal: "川崎市青少年科学館紀要",
     volume: "35",
     pages: "20-22",
+    pageLinks: {
+      "p. 21": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2025/05/kiyou-35-5.pdf#page=2",
+      "pp. 21-22": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2025/05/kiyou-35-5.pdf#page=2",
+    },
     url: "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2025/05/kiyou-35-5.pdf",
   },
   {
@@ -3390,6 +3394,11 @@ export const additionalBibliography = [
     journal: "川崎市青少年科学館紀要",
     volume: "33",
     pages: "22-25",
+    pageLinks: {
+      "p. 22": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf#page=1",
+      "p. 23": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf#page=2",
+      "p. 24": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf#page=3",
+    },
     url: "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf",
   },
   {
@@ -3671,6 +3680,9 @@ export const additionalBibliography = [
     journal: "European Journal of Taxonomy",
     volume: "443",
     pages: "1-32",
+    pageLinks: {
+      "pp. 18-19": "https://www.zobodat.at/pdf/EJT_0443_0001-0032.pdf#page=18",
+    },
     url: "https://doi.org/10.5852/ejt.2018.443",
     doi: "10.5852/ejt.2018.443",
   },
@@ -3787,6 +3799,9 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     volume: "628",
     pages: "65–246",
+    pageLinks: {
+      "pp. 183-184": "https://www.vliz.be/imisdocs/publications/310303.pdf#page=119",
+    },
     url: "https://doi.org/10.3897/zookeys.628.9799",
     doi: "10.3897/zookeys.628.9799",
   },
