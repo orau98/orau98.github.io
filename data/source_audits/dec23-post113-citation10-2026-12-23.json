@@ -1,0 +1,550 @@
+{
+  "base": "B113 projected on 0e116d0f10a9b834f90e9b307a9c3b3a028d47ca",
+  "edits": [
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-ndl-literature-20261125-010",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "宮崎市野島で著者が屋外に植えた株から、自然に生じた幼虫を1965年11月と1966年4月に確認 / 1966年6月に食痕と羽化後の蛹殻を発見 / 成虫の羽化を直接目撃した記録ではない（該当頁 1）"
+      },
+      "afterRow": {
+        "record_id": "host-ndl-literature-20261125-010",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "宮崎市野島で著者が屋外に植えた株から、自然に生じた幼虫を1965年11月と1966年4月に確認 / 1966年6月に食痕と羽化後の蛹殻を発見 / 成虫の羽化を直接目撃した記録ではない（該当頁 1）"
+      },
+      "beforeAtom": "tatehamodoki-4-yoshikawa-1969",
+      "afterAtom": "tatehamodoki-4-yoshikawa-1969",
+      "beforeMeta": {
+        "displayLabel": "吉川正 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969"
+      },
+      "afterMeta": {
+        "displayLabel": "吉川正一 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969"
+      },
+      "beforeCompact": {
+        "displayLabel": "吉川正 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969",
+        "label": "吉川正 (1969)",
+        "publication": "タテハモドキ 4",
+        "pages": "1-6",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "吉川正一 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969",
+        "label": "吉川正一 (1969)",
+        "publication": "タテハモドキ 4",
+        "pages": "1-6",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-ndl-literature-20261125-011",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "1965年の飼育は蛹化後に死亡 / 1966年春の別試行では羽化を記録 / 原文のスズムシソウは学名からスズムシバナに対応し、ラン科のセイタカスズムシソウと別（該当頁 1–2）"
+      },
+      "afterRow": {
+        "record_id": "host-ndl-literature-20261125-011",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "1965年の飼育は蛹化後に死亡 / 1966年春の別試行では羽化を記録 / 原文のスズムシソウは学名からスズムシバナに対応し、ラン科のセイタカスズムシソウと別（該当頁 1–2）"
+      },
+      "beforeAtom": "tatehamodoki-4-yoshikawa-1969",
+      "afterAtom": "tatehamodoki-4-yoshikawa-1969",
+      "beforeMeta": {
+        "displayLabel": "吉川正 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969"
+      },
+      "afterMeta": {
+        "displayLabel": "吉川正一 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969"
+      },
+      "beforeCompact": {
+        "displayLabel": "吉川正 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969",
+        "label": "吉川正 (1969)",
+        "publication": "タテハモドキ 4",
+        "pages": "1-6",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "吉川正一 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969",
+        "label": "吉川正一 (1969)",
+        "publication": "タテハモドキ 4",
+        "pages": "1-6",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-ndl-literature-20261125-012",
+        "insect_id": "species-20317",
+        "plant_name": "イワダレソウ",
+        "plant_family": "クマツヅラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "宮崎市野島に植えた株で1966年4月26日に幼虫12頭 / 5月4日は1頭 / この記事の当該記録には羽化確認なし（該当頁 1）"
+      },
+      "afterRow": {
+        "record_id": "host-ndl-literature-20261125-012",
+        "insect_id": "species-20317",
+        "plant_name": "イワダレソウ",
+        "plant_family": "クマツヅラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "宮崎市野島に植えた株で1966年4月26日に幼虫12頭 / 5月4日は1頭 / この記事の当該記録には羽化確認なし（該当頁 1）"
+      },
+      "beforeAtom": "tatehamodoki-4-yoshikawa-1969",
+      "afterAtom": "tatehamodoki-4-yoshikawa-1969",
+      "beforeMeta": {
+        "displayLabel": "吉川正 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969"
+      },
+      "afterMeta": {
+        "displayLabel": "吉川正一 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969"
+      },
+      "beforeCompact": {
+        "displayLabel": "吉川正 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969",
+        "label": "吉川正 (1969)",
+        "publication": "タテハモドキ 4",
+        "pages": "1-6",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "吉川正一 (1969)。タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報。タテハモドキ 第4号 pp. 1-6",
+        "link": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
+        "key": "tatehamodoki-4-yoshikawa-1969",
+        "label": "吉川正一 (1969)",
+        "publication": "タテハモドキ 4",
+        "pages": "1-6",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-literature-20261201-073",
+        "insect_id": "species-3896",
+        "plant_name": "フカノキ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花序",
+        "life_stage": "幼虫",
+        "reference": "matsui-yagi-2024-pyraloidea",
+        "notes": "奄美大島でフカノキの花序を摂食する幼虫を2023年11月に採集し、12月に雌成虫の羽化を確認"
+      },
+      "afterRow": {
+        "record_id": "host-literature-20261201-073",
+        "insect_id": "species-3896",
+        "plant_name": "フカノキ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花序",
+        "life_stage": "幼虫",
+        "reference": "matsui-2024-pingasa",
+        "notes": "奄美大島でフカノキの花序を摂食する幼虫を2023年11月に採集し、12月に雌成虫の羽化を確認"
+      },
+      "beforeAtom": "matsui-yagi-2024-pyraloidea",
+      "afterAtom": "matsui-2024-pingasa",
+      "beforeMeta": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea"
+      },
+      "afterMeta": {
+        "displayLabel": "松井悠樹 (2024)。タイワンアヤシャク幼虫をフカノキの花序から採集。Pulex 第103号 pp. 1056-1057",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=46",
+        "key": "matsui-2024-pingasa"
+      },
+      "beforeCompact": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea",
+        "label": "松井悠樹・屋宜禎央 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1057-1059",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "松井悠樹 (2024)。タイワンアヤシャク幼虫をフカノキの花序から採集。Pulex 第103号 pp. 1056-1057",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=46",
+        "key": "matsui-2024-pingasa",
+        "label": "松井悠樹 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1056-1057",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-literature-20261201-074",
+        "insect_id": "species-4943",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "matsui-yagi-2024-pyraloidea",
+        "notes": "対馬の2地点でウバメガシの新芽を糸で綴って摂食する幼虫を採集し、雌雄の成虫まで飼育 / 原著ではNycteola coreanaとして扱う"
+      },
+      "afterRow": {
+        "record_id": "host-literature-20261201-074",
+        "insect_id": "species-4943",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "matsui-oka-2024-nycteola",
+        "notes": "対馬の2地点でウバメガシの新芽を糸で綴って摂食する幼虫を採集し、雌雄の成虫まで飼育 / 原著ではNycteola coreanaとして扱う"
+      },
+      "beforeAtom": "matsui-yagi-2024-pyraloidea",
+      "afterAtom": "matsui-oka-2024-nycteola",
+      "beforeMeta": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea"
+      },
+      "afterMeta": {
+        "displayLabel": "松井悠樹・岡太陽 (2024)。マエシロモンキノカワガをウバメガシから採集。Pulex 103 pp. 1061-1062",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=51",
+        "key": "matsui-oka-2024-nycteola"
+      },
+      "beforeCompact": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea",
+        "label": "松井悠樹・屋宜禎央 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1057-1059",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "松井悠樹・岡太陽 (2024)。マエシロモンキノカワガをウバメガシから採集。Pulex 103 pp. 1061-1062",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=51",
+        "key": "matsui-oka-2024-nycteola",
+        "label": "松井悠樹・岡太陽 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1061-1062",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-literature-20261201-075",
+        "insect_id": "species-4766",
+        "plant_name": "蘚類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "matsui-yagi-2024-pyraloidea",
+        "notes": "鹿児島県伊佐市でクヌギの幹に生えた蘚類を摂食する終齢幼虫を5個体以上確認 / 一部を飼育し、羽化成虫の交尾器で同定した"
+      },
+      "afterRow": {
+        "record_id": "host-literature-20261201-075",
+        "insect_id": "species-4766",
+        "plant_name": "蘚類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "yagi-2024-lithosia",
+        "notes": "鹿児島県伊佐市でクヌギの幹に生えた蘚類を摂食する終齢幼虫を5個体以上確認 / 一部を飼育し、羽化成虫の交尾器で同定した"
+      },
+      "beforeAtom": "matsui-yagi-2024-pyraloidea",
+      "afterAtom": "yagi-2024-lithosia",
+      "beforeMeta": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea"
+      },
+      "afterMeta": {
+        "displayLabel": "屋宜禎央 (2024)。ウンナンヨツボシホソバ幼虫の蘚類への摂食例。Pulex 第103号 pp. 1030-1031",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=20",
+        "key": "yagi-2024-lithosia"
+      },
+      "beforeCompact": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea",
+        "label": "松井悠樹・屋宜禎央 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1057-1059",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "屋宜禎央 (2024)。ウンナンヨツボシホソバ幼虫の蘚類への摂食例。Pulex 第103号 pp. 1030-1031",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=20",
+        "key": "yagi-2024-lithosia",
+        "label": "屋宜禎央 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1030-1031",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-literature-20261201-076",
+        "insect_id": "species-1032",
+        "plant_name": "ナチシダ",
+        "plant_family": "イノモトソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "胞子",
+        "life_stage": "幼虫",
+        "reference": "matsui-yagi-2024-pyraloidea",
+        "notes": "福岡県嘉麻市でナチシダ（Pteris wallichiana）の胞子を食べる幼虫を2024年10月に採集し、11月に成虫の羽化を確認"
+      },
+      "afterRow": {
+        "record_id": "host-literature-20261201-076",
+        "insect_id": "species-1032",
+        "plant_name": "ナチシダ",
+        "plant_family": "イノモトソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "胞子",
+        "life_stage": "幼虫",
+        "reference": "hamaguchi-yagi-2024-calicotis",
+        "notes": "福岡県嘉麻市でナチシダ（Pteris wallichiana）の胞子を食べる幼虫を2024年10月に採集し、11月に成虫の羽化を確認"
+      },
+      "beforeAtom": "matsui-yagi-2024-pyraloidea",
+      "afterAtom": "hamaguchi-yagi-2024-calicotis",
+      "beforeMeta": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea"
+      },
+      "afterMeta": {
+        "displayLabel": "浜口純平・屋宜禎央 (2024)。クロガネシダマイコガの九州初記録と寄主の追加記録。Pulex 第103号 pp. 1062-1063",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=52",
+        "key": "hamaguchi-yagi-2024-calicotis"
+      },
+      "beforeCompact": {
+        "displayLabel": "松井悠樹・屋宜禎央 (2024)。メイガ上科3種の新寄主記録。Pulex 103 pp. 1057-1059",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=47",
+        "key": "matsui-yagi-2024-pyraloidea",
+        "label": "松井悠樹・屋宜禎央 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1057-1059",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "浜口純平・屋宜禎央 (2024)。クロガネシダマイコガの九州初記録と寄主の追加記録。Pulex 第103号 pp. 1062-1063",
+        "link": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=52",
+        "key": "hamaguchi-yagi-2024-calicotis",
+        "label": "浜口純平・屋宜禎央 (2024)",
+        "publication": "Pulex 103",
+        "pages": "1062-1063",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-literature-20261201-144",
+        "insect_id": "species-22136",
+        "plant_name": "ダンコウバイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枯れ枝",
+        "life_stage": "幼虫",
+        "reference": "nunokawa-1993-longhorn",
+        "notes": "茨城県の武生林道で採取した細い枯れ枝から成虫が羽化脱出した"
+      },
+      "afterRow": {
+        "record_id": "host-literature-20261201-144",
+        "insect_id": "species-22136",
+        "plant_name": "ダンコウバイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枯れ枝",
+        "life_stage": "幼虫",
+        "reference": "nunokawa-1993-longhorn",
+        "notes": "茨城県の武生林道で採取した細い枯れ枝から成虫が羽化脱出した"
+      },
+      "beforeAtom": "nunokawa-1993-longhorn",
+      "afterAtom": "nunokawa-1993-longhorn",
+      "beforeMeta": {
+        "displayLabel": "沼田稔・進藤琢也・進藤健朗 (1993)。茨城県で発見された西日本分布型カミキリムシ3種他。甲虫ニュース 第104号 pp. 7",
+        "link": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf",
+        "key": "nunokawa-1993-longhorn"
+      },
+      "afterMeta": {
+        "displayLabel": "沼田稔・進藤琢也・進藤健朗 (1993)。茨城県で発見された西日本分布型カミキリムシ3種他。甲虫ニュース 第104号 pp. 7",
+        "link": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf#page=7",
+        "key": "nunokawa-1993-longhorn"
+      },
+      "beforeCompact": {
+        "displayLabel": "沼田稔・進藤琢也・進藤健朗 (1993)。茨城県で発見された西日本分布型カミキリムシ3種他。甲虫ニュース 第104号 pp. 7",
+        "link": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf",
+        "key": "nunokawa-1993-longhorn",
+        "label": "沼田稔・進藤琢也・進藤健朗 (1993)",
+        "publication": "甲虫ニュース 104",
+        "pages": "7",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "沼田稔・進藤琢也・進藤健朗 (1993)。茨城県で発見された西日本分布型カミキリムシ3種他。甲虫ニュース 第104号 pp. 7",
+        "link": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf#page=7",
+        "key": "nunokawa-1993-longhorn",
+        "label": "沼田稔・進藤琢也・進藤健朗 (1993)",
+        "publication": "甲虫ニュース 104",
+        "pages": "7",
+        "location": ""
+      }
+    },
+    {
+      "table": "hostplants",
+      "beforeRow": {
+        "record_id": "host-refcheck-takahashi-1980-tea-geometrids-1",
+        "insect_id": "species-3708",
+        "plant_name": "チャノキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類",
+        "notes": "第1表にチャの葉の食害を記載"
+      },
+      "afterRow": {
+        "record_id": "host-refcheck-takahashi-1980-tea-geometrids-1",
+        "insect_id": "species-3708",
+        "plant_name": "チャノキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類",
+        "notes": "第1表にチャの葉の食害を記載"
+      },
+      "beforeAtom": "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類",
+      "afterAtom": "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類",
+      "beforeMeta": {
+        "displayLabel": "高橋浅夫 (1980)。茶園で多発しているヨモギエダシャクの生態と防除。植物防疫 34(6)",
+        "link": "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35",
+        "key": "takahashi-1980-tea-geometrids"
+      },
+      "afterMeta": {
+        "displayLabel": "高橋浅夫 (1980)。茶園で多発しているヨモギエダシャクの生態と防除。植物防疫 34(6) pp. 263-267",
+        "link": "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35",
+        "key": "takahashi-1980-tea-geometrids"
+      },
+      "beforeCompact": {
+        "displayLabel": "高橋浅夫 (1980)。茶園で多発しているヨモギエダシャクの生態と防除。植物防疫 34(6)",
+        "link": "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35",
+        "key": "takahashi-1980-tea-geometrids",
+        "label": "高橋浅夫 (1980)",
+        "publication": "植物防疫 34(6)",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "高橋浅夫 (1980)。茶園で多発しているヨモギエダシャクの生態と防除。植物防疫 34(6) pp. 263-267",
+        "link": "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35",
+        "key": "takahashi-1980-tea-geometrids",
+        "label": "高橋浅夫 (1980)",
+        "publication": "植物防疫 34(6)",
+        "pages": "263-267",
+        "location": ""
+      }
+    },
+    {
+      "table": "general_notes",
+      "beforeRow": {
+        "record_id": "note-1005178",
+        "insect_id": "species-21751",
+        "note_type": "生態情報",
+        "content": "山梨県北杜市比志で採集したバイカウツギの枯れ枝から5〜6月に成虫が羽化脱出した。同地では生葉を食べる成虫も確認され、幼虫・成虫ともにバイカウツギを利用する。",
+        "reference": "sayabane-1-kurihara-fukutomi-2011-cupes",
+        "page": "26-27",
+        "year": "2011"
+      },
+      "afterRow": {
+        "record_id": "note-1005178",
+        "insect_id": "species-21751",
+        "note_type": "生態情報",
+        "content": "山梨県北杜市比志で採集したバイカウツギの枯れ枝から5〜6月に成虫が羽化脱出した。同地では生葉を食べる成虫も確認され、幼虫・成虫ともにバイカウツギを利用する。",
+        "reference": "sayabane-1-kurihara-fukutomi-2011-cupes",
+        "page": "26-27",
+        "year": "2011"
+      },
+      "beforeAtom": "sayabane-1-kurihara-fukutomi-2011-cupes",
+      "afterAtom": "sayabane-1-kurihara-fukutomi-2011-cupes",
+      "beforeMeta": {
+        "displayLabel": "栗原隆・福富宏和 (2011)。ツヤナガタマムシの寄主植物の記録。さやばね ニューシリーズ 第1号 pp. 26-27",
+        "link": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf",
+        "key": "sayabane-1-kurihara-fukutomi-2011-cupes"
+      },
+      "afterMeta": {
+        "displayLabel": "栗原隆・福富宏和 (2011)。ツヤナガタマムシの寄主植物の記録。さやばね ニューシリーズ 第1号 pp. 26-27",
+        "link": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-26-27.pdf",
+        "key": "sayabane-1-kurihara-fukutomi-2011-cupes"
+      },
+      "beforeCompact": {
+        "displayLabel": "栗原隆・福富宏和 (2011)。ツヤナガタマムシの寄主植物の記録。さやばね ニューシリーズ 第1号 pp. 26-27",
+        "link": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf",
+        "key": "sayabane-1-kurihara-fukutomi-2011-cupes",
+        "label": "栗原隆・福富宏和 (2011)",
+        "publication": "さやばね ニューシリーズ 1",
+        "pages": "26-27",
+        "location": ""
+      },
+      "afterCompact": {
+        "displayLabel": "栗原隆・福富宏和 (2011)。ツヤナガタマムシの寄主植物の記録。さやばね ニューシリーズ 第1号 pp. 26-27",
+        "link": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-26-27.pdf",
+        "key": "sayabane-1-kurihara-fukutomi-2011-cupes",
+        "label": "栗原隆・福富宏和 (2011)",
+        "publication": "さやばね ニューシリーズ 1",
+        "pages": "26-27",
+        "location": ""
+      }
+    }
+  ]
+}
