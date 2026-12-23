@@ -22,6 +22,16 @@ const successorRaw = fs.readFileSync(new URL('../../data/source_audits/sugi2-cos
 assert.equal(sha(successorRaw), '87eb867b59d76258fc5866daf5893da4c6fc79d67095b7bbecaaeef2d252e327');
 const noteSuccessors = new Map(JSON.parse(successorRaw).noteChanges.map(row => [row.id, row]));
 assert.deepEqual([...noteSuccessors.keys()], ['note-sugi1987-p050-03','note-sugi1987-p091-03']);
+// Three later independently checked original-image notes. Prior sealed ledgers remain untouched.
+const laterRaw = fs.readFileSync(new URL('../../data/source_audits/sugi3-original-2026-12-23.json', import.meta.url));
+assert.equal(sha(laterRaw), 'e5a0b08809d74d76cdcbb9a6ec578c9d364ef2a82303ff4b69981deaddc39921');
+const later = JSON.parse(laterRaw);
+assert.deepEqual(later.map(r => r.id), ['note-sugi1987-p180-01','note-sugi1987-p194-03','note-sugi1987-p236-03']);
+for (const row of later) {
+  assert.ok(!noteSuccessors.has(row.id));
+  noteSuccessors.set(row.id, row);
+}
+
 export function applySugiNoteSuccessor(note) {
   const edit = noteSuccessors.get(note.record_id);
   if (!edit) return note;
