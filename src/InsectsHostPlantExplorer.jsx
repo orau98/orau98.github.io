@@ -356,6 +356,8 @@ const InsectsHostPlantExplorer = memo(
     locale = "ja",
     onNeedInsectsData,
     onNeedPlantsData,
+    plantProfilesStatus,
+    plantPartitionsReady,
     initialTab = "insects",
     insectPreview = null,
     insectDataComplete = true,
@@ -922,9 +924,9 @@ const InsectsHostPlantExplorer = memo(
       const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0
         || Object.keys(deadLeafPlants).length > 0
         || Object.values(plantDetails || {}).some((detail) => detail?.collectionInsects?.length);
-      if (!hasPlantData) return Number(summaryCounts?.hostPlants) || 0;
+      if (plantPartitionsReady === false || !hasPlantData) return Number(summaryCounts?.hostPlants) || 0;
       return countInsectLinkedPlants(mergePlantEntries({ hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails }));
-    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails, summaryCounts?.hostPlants]);
+    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails, summaryCounts?.hostPlants, plantPartitionsReady]);
     // 逆引き動線のラベル: 検索語を保持して反対カテゴリへ誘導する。
     // 件数は親側では正確に算出できない（各リストが内部に独自フィルタ＋別名正規化マージを持ち、
     // 植物詳細は遅延ロード）ため、誤った数字を出さないよう数字なしの行動リンクにしている。
@@ -1862,6 +1864,7 @@ const InsectsHostPlantExplorer = memo(
                         embedded={true}
                         initialSearchTerm={activeSearchTerm}
                         plantDetails={plantDetails}
+                        plantProfilesStatus={plantProfilesStatus}
                         locale={locale}
                         preview={insectPreview}
                         dataComplete={insectDataComplete}

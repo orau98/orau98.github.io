@@ -57,6 +57,21 @@ export const buildPlantDisplayData = (moth) => {
   };
 };
 
+// 記録の植物名に対応する既存プロフィールの学名のみを使う。
+// 属・科・別種への推定展開はしない。
+export const getPlantSearchScientificName = (name, plantDetails = {}) => {
+  const key = cleanPlantName(name);
+  return plantDetails && Object.hasOwn(plantDetails, key)
+    ? String(plantDetails[key]?.scientificName || '').trim() : '';
+};
+
+export const buildPlantSearchText = (moth, plantDetails = {}) => {
+  const { hostNames, flowerNames } = buildPlantDisplayData(moth);
+  return [...hostNames, ...flowerNames]
+    .flatMap((name) => [name, getPlantSearchScientificName(name, plantDetails)])
+    .filter(Boolean).join(' ').toLowerCase();
+};
+
 /**
  * 検索語に当てはまる植物を先頭へ出す（ぴったり一致 → 一部が一致）。それ以外は元の記録順のまま。
  * plants: [{ name: 図鑑での植物名, label: 画面に出す名前 }]。query は parseSearchQuery の結果（検索していなければ null）
@@ -64,9 +79,9 @@ export const buildPlantDisplayData = (moth) => {
 export const orderPlantsByQuery = (plants, query) => {
   if (!query || plants.length < 2) return plants;
   const terms = [query.compact, ...query.tokens].flat();
-  const getRank = ({ name, label }) => {
-    const fields = [name, label].map((value) => String(value || '').toLowerCase());
-    if (fields.some((field) => terms.includes(field))) return 0;
+  const getRank = ({ name, label, scientificName }) => {
+    const fields = [name, label, scientificName].map((value) => String(value || '').toLowerCase());
+    if (fields.some((field) => field === query.text?.toLowerCase() || terms.includes(field))) return 0;
     return matchesSearchQuery(query, fields, 'any') ? 1 : 2;
   };
   return plants

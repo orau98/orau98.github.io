@@ -13,6 +13,17 @@ const configs={
  hostplants:['record_id','5be4e184f1bc5706f23496cf12395d478d3bb18a97670d00ea75e3a9ba9d67fe',2]
 };
 const exact=(row,value)=>row&&Object.keys(row).filter(k=>k!=='__recordIndex').length===Object.keys(value).length&&Object.entries(value).every(([k,v])=>row[k]===v);
+// Preserve the historical sealed H824 author-parentheses ledger; only its evaluator
+// projects the independently sealed, exact successor row back to that expected state.
+const successorBytes=fs.readFileSync(path.join(ROOT,'data/source_audits/insect-simple-nomenclature-seven-2026-12-23.json'));
+assert.equal(crypto.createHash('sha256').update(successorBytes).digest('hex'),'a2556d11e04fc37052f7c76faad15c4200c877187b0d5dd504a524861a13f93a');
+const successorRows=JSON.parse(successorBytes).filter(c=>c.id==='species-H824');
+assert.equal(successorRows.length,1);
+const h824=successorRows[0];
+assert.equal(h824.before.insect_id,h824.id);
+assert.equal(h824.after.insect_id,h824.id);
+assert.deepEqual(h824.after,{...h824.before,year:'1934',scientific_name:'Schenklingia sauteri (Chen, 1934)'});
+
 for(const [table,[idField,digest,count]] of Object.entries(configs)){
  const raw=fs.readFileSync(path.join(ROOT,'normalized_data',table+'.csv'));
  const rows=toObjects(parseCsv(raw.toString('utf8')));
@@ -23,8 +34,9 @@ for(const [table,[idField,digest,count]] of Object.entries(configs)){
  assert.equal(ledger.changes.length,count);assert.equal(new Set(ledger.changes.map(c=>c.id)).size,count);
  function validate(list){
   const m=new Map(list.map(x=>[x[idField],x]));assert.equal(m.size,list.length);
-  for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);assert.ok(exact(m.get(c.id),c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
+  for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);let actual=m.get(c.id);if(table==='insects'&&c.id===h824.id){assert.deepEqual(c.after,h824.before,'sealed H824 predecessor');assert.ok(exact(actual,h824.after),'sealed H824 exact successor');actual=h824.before;}assert.ok(exact(actual,c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
  }
  test(table+' additional original evidence and mirrors',()=>{validate(rows);assert.deepEqual(raw,fs.readFileSync(path.join(ROOT,'public',table+'.csv')));});
  test(table+' reject reversion of each record',()=>{for(const c of ledger.changes)assert.throws(()=>validate(rows.map(row=>row[idField]===c.id?c.before:row)),{name:'AssertionError'},c.id);});
+ if(table==='insects')test('H824 successor is required independently of prior sealed author correction',()=>{assert.throws(()=>validate(rows.map(row=>row.insect_id===h824.id?h824.before:row)),{name:'AssertionError'});assert.throws(()=>validate(rows.map(row=>row.insect_id===h824.id?{...h824.after,notes:'未確認'}:row)),{name:'AssertionError'});});
 }

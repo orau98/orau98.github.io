@@ -269,7 +269,30 @@ function additionalOriginalNoteLedger() {
   assert.equal(new Set(ledger.changes.map(c=>c.id)).size,2);
   return ledger.changes;
 }
+// Citation-only successors preserve the sealed source-note history. Require
+// the complete 22-row successor, not a permissive old/new reference alias.
+export function notesBeforeCitation188(current) {
+  const raw = fs.readFileSync(new URL('../../data/source_audits/dec23-exact-citation188-2026-12-23.json', import.meta.url));
+  assert.equal(sha(raw), '29b829255140eab6715c1976147206f4e820a9abcb25d59738b6621e273d0c5e',
+    'Citation188 successor ledger changed');
+  const ledger = JSON.parse(raw);
+  const changes = ledger.rekeys.filter(row => row.table === 'general_notes');
+  assert.equal(changes.length, 22);
+  assert.equal(new Set(changes.map(c => c.before.record_id)).size, 22);
+  const prior = new Map(current);
+  for (const { before, after, url } of changes) {
+    const id = before.record_id;
+    assert.ok(url && id, id);
+    assert.deepEqual(Object.keys(before).sort(), ['content','insect_id','note_type','page','record_id','reference','year']);
+    assert.notEqual(before.reference, after.reference, id);
+    assert.deepEqual(after, { ...before, reference: after.reference }, id);
+    assert.deepEqual(current.get(id), after, 'Citation188 note successor mismatch: ' + id);
+    prior.set(id, { ...before });
+  }
+  return prior;
+}
 export function notesBeforeContinuingOriginal(current) {
+  current = notesBeforeCitation188(current);
   const additional=restoreExactNextNotes(current,additionalOriginalNoteLedger());
   const notes=restoreExactNextNotes(restoreExactNextNotes(additional,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));

@@ -1,3 +1,4 @@
+import { projectExactCitationPredecessor } from '../scripts/lib/sayabaneSourceHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -59,7 +60,7 @@ test('all retained normalized host records preserve source metadata instead of f
   // Count source-verified records whose observation class was originally unknown
   // but is now explicit. Retain the historical coverage floor without penalizing
   // original-evidence corrections, or accepting unrelated invented categories.
-  const byId = new Map(hosts.map(row => [row.record_id, row]));
+  const byId = new Map(hosts.map(row => [row.record_id, projectExactCitationPredecessor(row)]));
   const corrected = new Set();
   for (const name of [
     'jinbo-yanagita-1982-direct-2026-12-23.json',

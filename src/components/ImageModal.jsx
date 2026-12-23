@@ -9,6 +9,7 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
   const isEnglish = isEnglishLocale(locale);
   const dialogRef = useRef(null);
   const closeButtonRef = useRef(null);
+  const imageViewportRef = useRef(null);
   const lastActiveElementRef = useRef(null);
   const labelId = useId();
   const hasLabel = Boolean(image?.label);
@@ -62,6 +63,15 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
         onClose();
         return;
       }
+      if (zoomed && !e.altKey && !e.ctrlKey && !e.metaKey && dialogRef.current?.contains(document.activeElement)) {
+        const offsets = { ArrowLeft: [-64, 0], ArrowRight: [64, 0], ArrowUp: [0, -64], ArrowDown: [0, 64] };
+        const offset = offsets[e.key];
+        if (offset && imageViewportRef.current) {
+          e.preventDefault();
+          imageViewportRef.current.scrollBy(offset[0], offset[1]);
+          return;
+        }
+      }
       if (e.key === 'ArrowLeft') {
         handlePrev(e);
         return;
@@ -103,7 +113,7 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isActive, handlePrev, handleNext, onClose]);
+  }, [isActive, handlePrev, handleNext, onClose, zoomed]);
 
   // Open/close focus management
   useEffect(() => {
@@ -236,7 +246,7 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
       >
         {/* メイン画像: クリック/ズームボタンで等倍fit⇔2倍を切り替え。
             ズーム中はコンテナ内スクロールでパンできる */}
-        <div className={zoomed ? 'overflow-auto max-h-[90vh] rounded-lg overscroll-contain' : ''}>
+        <div ref={imageViewportRef} className={zoomed ? 'overflow-auto max-h-[90vh] rounded-lg overscroll-contain' : ''}>
           <img
             src={modalSrc}
             alt={image.alt}

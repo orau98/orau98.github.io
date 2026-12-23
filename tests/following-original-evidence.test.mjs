@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
+import {notesBeforeCitation188} from '../scripts/lib/decemberNoteHistory.mjs';
 import {collectGeneralNoteIssues} from '../scripts/lib/generalNoteQuality.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const tableInfo={
@@ -21,7 +22,8 @@ for(const [table,[idField,sha]] of Object.entries(tableInfo)){
  assert.deepEqual(ledger.counts,{modified:14,removed:0});
  assert.equal(ledger.changes.length,14);assert.equal(new Set(ledger.changes.map(c=>c.id)).size,14);
  function validate(list){
-  const m=new Map(list.map(x=>[x[idField],x]));assert.equal(m.size,list.length);
+  let m=new Map(list.map(x=>[x[idField],x]));assert.equal(m.size,list.length);
+  if(table==='general_notes') m=notesBeforeCitation188(new Map([...m].map(([id,{__recordIndex,...row}])=>[id,row])));
   for(const c of ledger.changes){assert.equal(c.id,c.before[idField]);assert.equal(c.id,c.after[idField]);assert.notDeepEqual(c.before,c.after);assert.ok(c.evidence);assert.ok(exact(m.get(c.id),c.after),c.id);if(table==='general_notes')assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
  }
  test(table+' following source evidence, exact data and mirrors',()=>{validate(rows);assert.deepEqual(raw,fs.readFileSync(path.join(ROOT,'public',table+'.csv')));});

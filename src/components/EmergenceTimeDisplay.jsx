@@ -118,9 +118,9 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
           </div>
           
           {/* 月のラベル */}
-          <div className={`flex justify-between px-0.5 ${dense ? 'mt-0.5' : 'mt-1.5'}`}>
+          <div className={`grid grid-cols-12 px-px ${dense ? 'mt-0.5' : 'mt-1.5'}`}>
             {[1, 3, 6, 9, 12].map(monthNum => (
-              <span key={monthNum} className={`${dense ? 'text-[10px] leading-3' : 'text-xs'} text-slate-500 dark:text-slate-400 font-medium`}>
+              <span key={monthNum} style={{ gridColumnStart: monthNum }} className={`justify-self-center whitespace-nowrap ${dense ? 'text-[10px] leading-3' : 'text-xs'} text-slate-500 dark:text-slate-400 font-medium`}>
                 {getMonthLabel(MONTHS[monthNum - 1], 'header')}
               </span>
             ))}

@@ -1,0 +1,4332 @@
+{
+  "rekeys": [
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-900253",
+        "insect_id": "species-H032",
+        "plant_name": "ギンモクセイ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産ハムシ科生態覚書 (6); さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-900253",
+        "insect_id": "species-H032",
+        "plant_name": "ギンモクセイ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産ハムシ科生態覚書 (6); sayabane-17-suzuki-2015-argopistes",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909853",
+        "insect_id": "species-23008",
+        "plant_name": "タマアジサイ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉・葉柄・若枝",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+      },
+      "after": {
+        "record_id": "hostplant-909853",
+        "insect_id": "species-23008",
+        "plant_name": "タマアジサイ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉・葉柄・若枝",
+        "life_stage": "成虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909854",
+        "insect_id": "species-23008",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909854",
+        "insect_id": "species-23008",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909855",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909855",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909856",
+        "insect_id": "species-23008",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909856",
+        "insect_id": "species-23008",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909857",
+        "insect_id": "species-23008",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909857",
+        "insect_id": "species-23008",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909858",
+        "insect_id": "species-23008",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909858",
+        "insect_id": "species-23008",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909859",
+        "insect_id": "species-22995",
+        "plant_name": "タマアジサイ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉・葉柄・若枝",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+      },
+      "after": {
+        "record_id": "hostplant-909859",
+        "insect_id": "species-22995",
+        "plant_name": "タマアジサイ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉・葉柄・若枝",
+        "life_stage": "成虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909860",
+        "insect_id": "species-22995",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909860",
+        "insect_id": "species-22995",
+        "plant_name": "ラセイタソウ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909861",
+        "insect_id": "species-22995",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909861",
+        "insect_id": "species-22995",
+        "plant_name": "ハチジョウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909862",
+        "insect_id": "species-22995",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909862",
+        "insect_id": "species-22995",
+        "plant_name": "オオムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909863",
+        "insect_id": "species-22995",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909863",
+        "insect_id": "species-22995",
+        "plant_name": "オオシマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909864",
+        "insect_id": "species-22995",
+        "plant_name": "エビヅル",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909864",
+        "insect_id": "species-22995",
+        "plant_name": "エビヅル",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909865",
+        "insect_id": "species-22995",
+        "plant_name": "ノブドウ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909865",
+        "insect_id": "species-22995",
+        "plant_name": "ノブドウ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909866",
+        "insect_id": "species-22995",
+        "plant_name": "ツタ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909866",
+        "insect_id": "species-22995",
+        "plant_name": "ツタ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909867",
+        "insect_id": "species-22995",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909867",
+        "insect_id": "species-22995",
+        "plant_name": "ゴトウヅル",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909868",
+        "insect_id": "species-H057",
+        "plant_name": "ヨウサイ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909868",
+        "insect_id": "species-H057",
+        "plant_name": "ヨウサイ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-imasaka-ishizeki-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909869",
+        "insect_id": "species-H057",
+        "plant_name": "ヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909869",
+        "insect_id": "species-H057",
+        "plant_name": "ヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-imasaka-ishizeki-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-18-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909870",
+        "insect_id": "species-H254",
+        "plant_name": "アザミ属",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909870",
+        "insect_id": "species-H254",
+        "plant_name": "アザミ属",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909871",
+        "insect_id": "species-H254",
+        "plant_name": "トリカブト属",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909871",
+        "insect_id": "species-H254",
+        "plant_name": "トリカブト属",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909872",
+        "insect_id": "species-H089",
+        "plant_name": "ミヤマイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909872",
+        "insect_id": "species-H089",
+        "plant_name": "ミヤマイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909873",
+        "insect_id": "species-H089",
+        "plant_name": "ヒメシャラ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909873",
+        "insect_id": "species-H089",
+        "plant_name": "ヒメシャラ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909874",
+        "insect_id": "species-H089",
+        "plant_name": "トリカブト属",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": "室内選択・非選択試験で成虫の葉摂食 / 野外での摂食は未確認"
+      },
+      "after": {
+        "record_id": "hostplant-909874",
+        "insect_id": "species-H089",
+        "plant_name": "トリカブト属",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": "室内選択・非選択試験で成虫の葉摂食 / 野外での摂食は未確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909875",
+        "insect_id": "species-H089",
+        "plant_name": "ムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": "既知寄主の引用 / 本書から生活段階は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909875",
+        "insect_id": "species-H089",
+        "plant_name": "ムラサキシキブ",
+        "plant_family": "シソ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": "既知寄主の引用 / 本書から生活段階は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909876",
+        "insect_id": "species-H040",
+        "plant_name": "トリカブト属",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909876",
+        "insect_id": "species-H040",
+        "plant_name": "トリカブト属",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909877",
+        "insect_id": "species-H040",
+        "plant_name": "アザミ属",
+        "plant_family": "キク科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": "室内選択・非選択試験で成虫の葉摂食 / 野外での摂食は未確認"
+      },
+      "after": {
+        "record_id": "hostplant-909877",
+        "insect_id": "species-H040",
+        "plant_name": "アザミ属",
+        "plant_family": "キク科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-5-kusakabe-2012",
+        "notes": "室内選択・非選択試験で成虫の葉摂食 / 野外での摂食は未確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909878",
+        "insect_id": "species-23008",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909878",
+        "insect_id": "species-23008",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909879",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909879",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909880",
+        "insect_id": "species-22995",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909880",
+        "insect_id": "species-22995",
+        "plant_name": "ハクサンボク",
+        "plant_family": "ガマズミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909881",
+        "insect_id": "species-22995",
+        "plant_name": "カラムシ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909881",
+        "insect_id": "species-22995",
+        "plant_name": "カラムシ",
+        "plant_family": "イラクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909885",
+        "insect_id": "species-H130",
+        "plant_name": "ハマヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909885",
+        "insect_id": "species-H130",
+        "plant_name": "ハマヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909886",
+        "insect_id": "species-H131",
+        "plant_name": "ゴマノハグサ属",
+        "plant_family": "ゴマノハグサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909886",
+        "insect_id": "species-H131",
+        "plant_name": "ゴマノハグサ属",
+        "plant_family": "ゴマノハグサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909887",
+        "insect_id": "species-H135",
+        "plant_name": "ナミキソウ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909887",
+        "insect_id": "species-H135",
+        "plant_name": "ナミキソウ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909888",
+        "insect_id": "species-H135",
+        "plant_name": "タツナミソウ類",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909888",
+        "insect_id": "species-H135",
+        "plant_name": "タツナミソウ類",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909889",
+        "insect_id": "species-H943",
+        "plant_name": "イロハモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909889",
+        "insect_id": "species-H943",
+        "plant_name": "イロハモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909890",
+        "insect_id": "species-H943",
+        "plant_name": "キヅタ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909890",
+        "insect_id": "species-H943",
+        "plant_name": "キヅタ",
+        "plant_family": "ウコギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909891",
+        "insect_id": "species-H943",
+        "plant_name": "ハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909891",
+        "insect_id": "species-H943",
+        "plant_name": "ハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909892",
+        "insect_id": "species-H943",
+        "plant_name": "ヤマボウシ",
+        "plant_family": "ミズキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909892",
+        "insect_id": "species-H943",
+        "plant_name": "ヤマボウシ",
+        "plant_family": "ミズキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909893",
+        "insect_id": "species-H943",
+        "plant_name": "ツツジ属の1種",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909893",
+        "insect_id": "species-H943",
+        "plant_name": "ツツジ属の1種",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909894",
+        "insect_id": "species-H943",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909894",
+        "insect_id": "species-H943",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909895",
+        "insect_id": "species-H943",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909895",
+        "insect_id": "species-H943",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909896",
+        "insect_id": "species-H943",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909896",
+        "insect_id": "species-H943",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909897",
+        "insect_id": "species-H943",
+        "plant_name": "キンシバイ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909897",
+        "insect_id": "species-H943",
+        "plant_name": "キンシバイ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909898",
+        "insect_id": "species-H943",
+        "plant_name": "ヒュウガミズキ",
+        "plant_family": "マンサク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909898",
+        "insect_id": "species-H943",
+        "plant_name": "ヒュウガミズキ",
+        "plant_family": "マンサク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909899",
+        "insect_id": "species-H943",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909899",
+        "insect_id": "species-H943",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909900",
+        "insect_id": "species-H943",
+        "plant_name": "サルスベリ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909900",
+        "insect_id": "species-H943",
+        "plant_name": "サルスベリ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909901",
+        "insect_id": "species-H943",
+        "plant_name": "マルバアオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909901",
+        "insect_id": "species-H943",
+        "plant_name": "マルバアオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909902",
+        "insect_id": "species-H943",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909902",
+        "insect_id": "species-H943",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909903",
+        "insect_id": "species-H943",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909903",
+        "insect_id": "species-H943",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909904",
+        "insect_id": "species-H943",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909904",
+        "insect_id": "species-H943",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909905",
+        "insect_id": "species-H943",
+        "plant_name": "カスミサクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909905",
+        "insect_id": "species-H943",
+        "plant_name": "カスミサクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909906",
+        "insect_id": "species-H943",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909906",
+        "insect_id": "species-H943",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909907",
+        "insect_id": "species-H943",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909907",
+        "insect_id": "species-H943",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909908",
+        "insect_id": "species-H943",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909908",
+        "insect_id": "species-H943",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909909",
+        "insect_id": "species-H943",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909909",
+        "insect_id": "species-H943",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909910",
+        "insect_id": "species-H943",
+        "plant_name": "シモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909910",
+        "insect_id": "species-H943",
+        "plant_name": "シモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909911",
+        "insect_id": "species-H943",
+        "plant_name": "ヤナギ属の1種",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909911",
+        "insect_id": "species-H943",
+        "plant_name": "ヤナギ属の1種",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909912",
+        "insect_id": "species-H943",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909912",
+        "insect_id": "species-H943",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909913",
+        "insect_id": "species-H507",
+        "plant_name": "ヤブツバキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "Ohno（1958）の既知寄主の引用 / 本研究ではツバキ科植物から未採集"
+      },
+      "after": {
+        "record_id": "hostplant-909913",
+        "insect_id": "species-H507",
+        "plant_name": "ヤブツバキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-12-suzuki-2013-lypesthes",
+        "notes": "Ohno（1958）の既知寄主の引用 / 本研究ではツバキ科植物から未採集"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909914",
+        "insect_id": "species-H507",
+        "plant_name": "トウカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "自然状態の成虫の葉摂食と採集後の生葉給餌で摂食を確認"
+      },
+      "after": {
+        "record_id": "hostplant-909914",
+        "insect_id": "species-H507",
+        "plant_name": "トウカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-2013-lypesthes",
+        "notes": "自然状態の成虫の葉摂食と採集後の生葉給餌で摂食を確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909915",
+        "insect_id": "species-H507",
+        "plant_name": "イロハモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "葉上で採集した成虫に無傷の葉を給餌し摂食を確認 / 野外摂食は未確認"
+      },
+      "after": {
+        "record_id": "hostplant-909915",
+        "insect_id": "species-H507",
+        "plant_name": "イロハモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-2013-lypesthes",
+        "notes": "葉上で採集した成虫に無傷の葉を給餌し摂食を確認 / 野外摂食は未確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909916",
+        "insect_id": "species-H507",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "自然状態の成虫の葉摂食と採集後の生葉給餌で摂食を確認"
+      },
+      "after": {
+        "record_id": "hostplant-909916",
+        "insect_id": "species-H507",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-2013-lypesthes",
+        "notes": "自然状態の成虫の葉摂食と採集後の生葉給餌で摂食を確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909917",
+        "insect_id": "species-H507",
+        "plant_name": "カスミサクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "notes": "葉上で採集した成虫に無傷の葉を給餌し摂食を確認 / 野外摂食は未確認"
+      },
+      "after": {
+        "record_id": "hostplant-909917",
+        "insect_id": "species-H507",
+        "plant_name": "カスミサクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-12-suzuki-2013-lypesthes",
+        "notes": "葉上で採集した成虫に無傷の葉を給餌し摂食を確認 / 野外摂食は未確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909918",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマハハコ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909918",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマハハコ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909919",
+        "insect_id": "species-H536",
+        "plant_name": "ヨモギ類",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909919",
+        "insect_id": "species-H536",
+        "plant_name": "ヨモギ類",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909920",
+        "insect_id": "species-H536",
+        "plant_name": "キク類",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909920",
+        "insect_id": "species-H536",
+        "plant_name": "キク類",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909921",
+        "insect_id": "species-H536",
+        "plant_name": "ヒマワリ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909921",
+        "insect_id": "species-H536",
+        "plant_name": "ヒマワリ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909922",
+        "insect_id": "species-H536",
+        "plant_name": "ハンノキ類",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909922",
+        "insect_id": "species-H536",
+        "plant_name": "ハンノキ類",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909923",
+        "insect_id": "species-H536",
+        "plant_name": "ミヤマハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909923",
+        "insect_id": "species-H536",
+        "plant_name": "ミヤマハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909924",
+        "insect_id": "species-H536",
+        "plant_name": "ハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909924",
+        "insect_id": "species-H536",
+        "plant_name": "ハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909925",
+        "insect_id": "species-H536",
+        "plant_name": "ガマズミ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909925",
+        "insect_id": "species-H536",
+        "plant_name": "ガマズミ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909926",
+        "insect_id": "species-H536",
+        "plant_name": "ヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909926",
+        "insect_id": "species-H536",
+        "plant_name": "ヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909927",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマボウシ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909927",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマボウシ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909928",
+        "insect_id": "species-H536",
+        "plant_name": "ナツグミ",
+        "plant_family": "グミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909928",
+        "insect_id": "species-H536",
+        "plant_name": "ナツグミ",
+        "plant_family": "グミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909929",
+        "insect_id": "species-H536",
+        "plant_name": "ツツジの1種",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909929",
+        "insect_id": "species-H536",
+        "plant_name": "ツツジの1種",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909930",
+        "insect_id": "species-H536",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909930",
+        "insect_id": "species-H536",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909931",
+        "insect_id": "species-H536",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909931",
+        "insect_id": "species-H536",
+        "plant_name": "オトギリソウ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909932",
+        "insect_id": "species-H536",
+        "plant_name": "キンシバイ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909932",
+        "insect_id": "species-H536",
+        "plant_name": "キンシバイ",
+        "plant_family": "オトギリソウ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909933",
+        "insect_id": "species-H536",
+        "plant_name": "ヒュウガミズキ",
+        "plant_family": "マンサク科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909933",
+        "insect_id": "species-H536",
+        "plant_name": "ヒュウガミズキ",
+        "plant_family": "マンサク科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909934",
+        "insect_id": "species-H536",
+        "plant_name": "ツルマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909934",
+        "insect_id": "species-H536",
+        "plant_name": "ツルマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909935",
+        "insect_id": "species-H536",
+        "plant_name": "ハギ類",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909935",
+        "insect_id": "species-H536",
+        "plant_name": "ハギ類",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909936",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909936",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909937",
+        "insect_id": "species-H536",
+        "plant_name": "サルスベリ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909937",
+        "insect_id": "species-H536",
+        "plant_name": "サルスベリ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909938",
+        "insect_id": "species-H536",
+        "plant_name": "イチジク",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909938",
+        "insect_id": "species-H536",
+        "plant_name": "イチジク",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909939",
+        "insect_id": "species-H536",
+        "plant_name": "マルバアオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909939",
+        "insect_id": "species-H536",
+        "plant_name": "マルバアオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909940",
+        "insect_id": "species-H536",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909940",
+        "insect_id": "species-H536",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909941",
+        "insect_id": "species-H536",
+        "plant_name": "イヌタデ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909941",
+        "insect_id": "species-H536",
+        "plant_name": "イヌタデ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909942",
+        "insect_id": "species-H536",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909942",
+        "insect_id": "species-H536",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909943",
+        "insect_id": "species-H536",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909943",
+        "insect_id": "species-H536",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909944",
+        "insect_id": "species-H536",
+        "plant_name": "オランダイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909944",
+        "insect_id": "species-H536",
+        "plant_name": "オランダイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909945",
+        "insect_id": "species-H536",
+        "plant_name": "セイヨウリンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909945",
+        "insect_id": "species-H536",
+        "plant_name": "セイヨウリンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909946",
+        "insect_id": "species-H536",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909946",
+        "insect_id": "species-H536",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909947",
+        "insect_id": "species-H536",
+        "plant_name": "ニワウメ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909947",
+        "insect_id": "species-H536",
+        "plant_name": "ニワウメ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909948",
+        "insect_id": "species-H536",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909948",
+        "insect_id": "species-H536",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909949",
+        "insect_id": "species-H536",
+        "plant_name": "カスミサクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909949",
+        "insect_id": "species-H536",
+        "plant_name": "カスミサクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909950",
+        "insect_id": "species-H536",
+        "plant_name": "ナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909950",
+        "insect_id": "species-H536",
+        "plant_name": "ナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909951",
+        "insect_id": "species-H536",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909951",
+        "insect_id": "species-H536",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909952",
+        "insect_id": "species-H536",
+        "plant_name": "キイチゴ類",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909952",
+        "insect_id": "species-H536",
+        "plant_name": "キイチゴ類",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909953",
+        "insect_id": "species-H536",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909953",
+        "insect_id": "species-H536",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909954",
+        "insect_id": "species-H536",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909954",
+        "insect_id": "species-H536",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909955",
+        "insect_id": "species-H536",
+        "plant_name": "シモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909955",
+        "insect_id": "species-H536",
+        "plant_name": "シモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909956",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマナラシ（ハコヤナギ）類",
+        "plant_family": "ヤナギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "after": {
+        "record_id": "hostplant-909956",
+        "insect_id": "species-H536",
+        "plant_name": "ヤマナラシ（ハコヤナギ）類",
+        "plant_family": "ヤナギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "Chûjô & Kimoto（1961）の既知寄主の引用 / 本書から摂食段階・観察条件は特定できない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909957",
+        "insect_id": "species-H536",
+        "plant_name": "ヤナギ類",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909957",
+        "insect_id": "species-H536",
+        "plant_name": "ヤナギ類",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "notes": "著者が自然状態の成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909958",
+        "insect_id": "species-H507",
+        "plant_name": "ヒュウガミズキ",
+        "plant_family": "マンサク科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "富山県射水市太閤山ランドで採集した成虫に無傷の葉を給餌し好食を確認"
+      },
+      "after": {
+        "record_id": "hostplant-909958",
+        "insect_id": "species-H507",
+        "plant_name": "ヒュウガミズキ",
+        "plant_family": "マンサク科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-lypesthes",
+        "notes": "富山県射水市太閤山ランドで採集した成虫に無傷の葉を給餌し好食を確認"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=5"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909959",
+        "insect_id": "species-H507",
+        "plant_name": "オニグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "千葉県市川市国府台じゅん菜池公園で2014年5月に成虫の葉摂食を観察"
+      },
+      "after": {
+        "record_id": "hostplant-909959",
+        "insect_id": "species-H507",
+        "plant_name": "オニグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-lypesthes",
+        "notes": "千葉県市川市国府台じゅん菜池公園で2014年5月に成虫の葉摂食を観察"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=5"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909961",
+        "insect_id": "species-H032",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "2014年4月25日富山県射水市で成虫の葉摂食を撮影"
+      },
+      "after": {
+        "record_id": "hostplant-909961",
+        "insect_id": "species-H032",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sayabane-17-suzuki-2015-argopistes",
+        "notes": "2014年4月25日富山県射水市で成虫の葉摂食を撮影"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909964",
+        "insect_id": "species-H032",
+        "plant_name": "マルバヒイラギ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "notes": "2008年6月富山市五福の大学構内で発生・加害 / 生活段階と部位は明記されていない"
+      },
+      "after": {
+        "record_id": "hostplant-909964",
+        "insect_id": "species-H032",
+        "plant_name": "マルバヒイラギ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-17-suzuki-2015-argopistes",
+        "notes": "2008年6月富山市五福の大学構内で発生・加害 / 生活段階と部位は明記されていない"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-909972",
+        "insect_id": "species-H598",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (30)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909972",
+        "insect_id": "species-H598",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-30-suzuki-minami-2018",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0100",
+        "insect_id": "species-H032",
+        "plant_name": "ヒイラギモクセイ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); さやばね ニューシリーズ (さやばね ニューシリーズ No.17); ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0100",
+        "insect_id": "species-H032",
+        "plant_name": "ヒイラギモクセイ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); sayabane-17-suzuki-2015-argopistes; ハムシハンドブック",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0101",
+        "insect_id": "species-H032",
+        "plant_name": "ヒイラギ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); さやばね ニューシリーズ (さやばね ニューシリーズ No.17); ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0101",
+        "insect_id": "species-H032",
+        "plant_name": "ヒイラギ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); sayabane-17-suzuki-2015-argopistes; ハムシハンドブック",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0102",
+        "insect_id": "species-H032",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); さやばね ニューシリーズ (さやばね ニューシリーズ No.17); ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0102",
+        "insect_id": "species-H032",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); sayabane-17-suzuki-2015-argopistes; ハムシハンドブック",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0103",
+        "insect_id": "species-H032",
+        "plant_name": "キンモクセイ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); さやばね ニューシリーズ (さやばね ニューシリーズ No.17); ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0103",
+        "insect_id": "species-H032",
+        "plant_name": "キンモクセイ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫; 成虫",
+        "reference": "日本産ハムシ科生態覚書 (6); sayabane-17-suzuki-2015-argopistes; ハムシハンドブック",
+        "notes": ""
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005176",
+        "insect_id": "species-23008",
+        "note_type": "生態情報",
+        "content": "御蔵島で2010年6〜7月に成虫が観察された。同属のリュウキュウルリボシカミキリと合わせてタマアジサイに後食痕が多く、ガクアジサイでは見つからなかった。ラセイタソウとハチジョウイチゴの葉上では両種が確認されたが、それぞれの後食の有無は確定していない。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "page": "18-21",
+        "year": "2011"
+      },
+      "after": {
+        "record_id": "note-1005176",
+        "insect_id": "species-23008",
+        "note_type": "生態情報",
+        "content": "御蔵島で2010年6〜7月に成虫が観察された。同属のリュウキュウルリボシカミキリと合わせてタマアジサイに後食痕が多く、ガクアジサイでは見つからなかった。ラセイタソウとハチジョウイチゴの葉上では両種が確認されたが、それぞれの後食の有無は確定していない。",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "page": "18-21",
+        "year": "2011"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005177",
+        "insect_id": "species-22995",
+        "note_type": "生態情報",
+        "content": "御蔵島で2010年6〜7月に成虫が観察された。エビヅル・ノブドウ・ツタの後食痕は本種によるものと推定された。ラセイタソウにはシラホシカミキリとともに訪れ、両種が後食する可能性が高いとされた。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "page": "18-21",
+        "year": "2011"
+      },
+      "after": {
+        "record_id": "note-1005177",
+        "insect_id": "species-22995",
+        "note_type": "生態情報",
+        "content": "御蔵島で2010年6〜7月に成虫が観察された。エビヅル・ノブドウ・ツタの後食痕は本種によるものと推定された。ラセイタソウにはシラホシカミキリとともに訪れ、両種が後食する可能性が高いとされた。",
+        "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+        "page": "18-21",
+        "year": "2011"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005178",
+        "insect_id": "species-21751",
+        "note_type": "生態情報",
+        "content": "山梨県北杜市比志で採集したバイカウツギの枯れ枝から5〜6月に成虫が羽化脱出した。同地では生葉を食べる成虫も確認され、幼虫・成虫ともにバイカウツギを利用する。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "page": "26-27",
+        "year": "2011"
+      },
+      "after": {
+        "record_id": "note-1005178",
+        "insect_id": "species-21751",
+        "note_type": "生態情報",
+        "content": "山梨県北杜市比志で採集したバイカウツギの枯れ枝から5〜6月に成虫が羽化脱出した。同地では生葉を食べる成虫も確認され、幼虫・成虫ともにバイカウツギを利用する。",
+        "reference": "sayabane-1-kurihara-fukutomi-2011-cupes",
+        "page": "26-27",
+        "year": "2011"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005179",
+        "insect_id": "species-10102",
+        "note_type": "生態情報",
+        "content": "沖縄県石垣島・西表島に分布する日本亜種。ハマセンダンの枯れ枝より羽化脱出し、成虫がハマセンダンの生葉上でも確認。羽化脱出時期は4〜5月。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.1)",
+        "page": "27",
+        "year": "2011"
+      },
+      "after": {
+        "record_id": "note-1005179",
+        "insect_id": "species-10102",
+        "note_type": "生態情報",
+        "content": "沖縄県石垣島・西表島に分布する日本亜種。ハマセンダンの枯れ枝より羽化脱出し、成虫がハマセンダンの生葉上でも確認。羽化脱出時期は4〜5月。",
+        "reference": "sayabane-1-fukutomi-kurihara-2011-auroapicalis",
+        "page": "27",
+        "year": "2011"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005180",
+        "insect_id": "species-H057",
+        "note_type": "生態情報",
+        "content": "北アメリカ原産。九州・種子島・沖縄島で調べた337個体はすべて雌で、単為生殖が示唆された。沖縄県西原町では2011年10月中旬にエンサイの葉に多数の茶黄色の食痕を残し、10月下旬には成虫が減少して動きも鈍った。成虫で越冬すると考えられている。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "page": "18-21",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005180",
+        "insect_id": "species-H057",
+        "note_type": "生態情報",
+        "content": "北アメリカ原産。九州・種子島・沖縄島で調べた337個体はすべて雌で、単為生殖が示唆された。沖縄県西原町では2011年10月中旬にエンサイの葉に多数の茶黄色の食痕を残し、10月下旬には成虫が減少して動きも鈍った。成虫で越冬すると考えられている。",
+        "reference": "sayabane-5-imasaka-ishizeki-2012",
+        "page": "18-21",
+        "year": "2012"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-18-21.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005181",
+        "insect_id": "species-H254",
+        "note_type": "生態情報",
+        "content": "西丹沢の標高約800〜1300 mの調査地で、2010年7月18日と10月11日にトリカブト属植物を後食する成虫が確認された。別地点ではアザミ類を後食していた。飼育試験ではトリカブトへの産卵は確認されなかった。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "page": "22-27",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005181",
+        "insect_id": "species-H254",
+        "note_type": "生態情報",
+        "content": "西丹沢の標高約800〜1300 mの調査地で、2010年7月18日と10月11日にトリカブト属植物を後食する成虫が確認された。別地点ではアザミ類を後食していた。飼育試験ではトリカブトへの産卵は確認されなかった。",
+        "reference": "sayabane-5-kusakabe-2012",
+        "page": "22-27",
+        "year": "2012"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005182",
+        "insect_id": "species-H089",
+        "note_type": "生態情報",
+        "content": "西丹沢の標高約800〜1300 mの調査地で、2010年7月にテンニンソウの葉上で成虫が多数確認された。ミヤマイボタやヒメシャラも後食し、テンニンソウとミヤマイボタの間を飛んで移動した。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "page": "22-27",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005182",
+        "insect_id": "species-H089",
+        "note_type": "生態情報",
+        "content": "西丹沢の標高約800〜1300 mの調査地で、2010年7月にテンニンソウの葉上で成虫が多数確認された。ミヤマイボタやヒメシャラも後食し、テンニンソウとミヤマイボタの間を飛んで移動した。",
+        "reference": "sayabane-5-kusakabe-2012",
+        "page": "22-27",
+        "year": "2012"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005183",
+        "insect_id": "species-H040",
+        "note_type": "生態情報",
+        "content": "西丹沢の標高約800〜1300 mの調査地では、2010年7月にトリカブト属植物でのみ成虫が確認され、多くは葉裏にとまっていた。8・10月は食痕のみで、飼育試験ではアザミ類も後食した。幼虫は潜葉性で、成虫は発達した後翅から飛翔可能と推定された。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "page": "22-27",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005183",
+        "insect_id": "species-H040",
+        "note_type": "生態情報",
+        "content": "西丹沢の標高約800〜1300 mの調査地では、2010年7月にトリカブト属植物でのみ成虫が確認され、多くは葉裏にとまっていた。8・10月は食痕のみで、飼育試験ではアザミ類も後食した。幼虫は潜葉性で、成虫は発達した後翅から飛翔可能と推定された。",
+        "reference": "sayabane-5-kusakabe-2012",
+        "page": "22-27",
+        "year": "2012"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005184",
+        "insect_id": "species-23008",
+        "note_type": "生態情報",
+        "content": "御蔵島では2011年8月上旬に活動末期の成虫が確認された。シラホシカミキリ属2種の後食痕はタマアジサイに最も多く、次いでハクサンボクに多かった。4月の食痕は前年のものとみられ、三宅島のカラムシの食痕は種まで特定されていない。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "page": "53-54",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005184",
+        "insect_id": "species-23008",
+        "note_type": "生態情報",
+        "content": "御蔵島では2011年8月上旬に活動末期の成虫が確認された。シラホシカミキリ属2種の後食痕はタマアジサイに最も多く、次いでハクサンボクに多かった。4月の食痕は前年のものとみられ、三宅島のカラムシの食痕は種まで特定されていない。",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "page": "53-54",
+        "year": "2012"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005185",
+        "insect_id": "species-22995",
+        "note_type": "生態情報",
+        "content": "御蔵島では2011年8月上旬に活動末期の成虫が確認された。シラホシカミキリ属2種の後食痕はタマアジサイに最も多く、次いでハクサンボクに多かった。4月の食痕は前年のものとみられ、三宅島のカラムシの食痕は種まで特定されていない。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.5)",
+        "page": "53-54",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005185",
+        "insect_id": "species-22995",
+        "note_type": "生態情報",
+        "content": "御蔵島では2011年8月上旬に活動末期の成虫が確認された。シラホシカミキリ属2種の後食痕はタマアジサイに最も多く、次いでハクサンボクに多かった。4月の食痕は前年のものとみられ、三宅島のカラムシの食痕は種まで特定されていない。",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "page": "53-54",
+        "year": "2012"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005188",
+        "insect_id": "species-H130",
+        "note_type": "生態情報",
+        "content": "北海道利尻島の海岸部でハマヒルガオ上に多数が見られた（2012年8月）。北海道では焼尻島・釧路地方等での記録があるが、利尻島では初記録と思われる。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "page": "20-22",
+        "year": "2013"
+      },
+      "after": {
+        "record_id": "note-1005188",
+        "insect_id": "species-H130",
+        "note_type": "生態情報",
+        "content": "北海道利尻島の海岸部でハマヒルガオ上に多数が見られた（2012年8月）。北海道では焼尻島・釧路地方等での記録があるが、利尻島では初記録と思われる。",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "page": "20-22",
+        "year": "2013"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005189",
+        "insect_id": "species-H131",
+        "note_type": "生態情報",
+        "content": "北海道では1968年の原記載以来の再確認で、2012年8月に利尻島の礫浜でエゾヒナノウスツボの葉上に多数の成虫と食痕が見つかった。九州では草原のゴマノハグサでも記録され、生息地は海岸に限らず寄主植物の分布に左右されると考えられる。北海道レッドリスト（2001年）では希少種。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "page": "20-22",
+        "year": "2013"
+      },
+      "after": {
+        "record_id": "note-1005189",
+        "insect_id": "species-H131",
+        "note_type": "生態情報",
+        "content": "北海道では1968年の原記載以来の再確認で、2012年8月に利尻島の礫浜でエゾヒナノウスツボの葉上に多数の成虫と食痕が見つかった。九州では草原のゴマノハグサでも記録され、生息地は海岸に限らず寄主植物の分布に左右されると考えられる。北海道レッドリスト（2001年）では希少種。",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "page": "20-22",
+        "year": "2013"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005190",
+        "insect_id": "species-H135",
+        "note_type": "生態情報",
+        "content": "北海道では1968年の原記載後、幌延町の天塩川右岸（1992年）、島牧村大平山（2004年）、苫小牧市のウトナイ湖（2012年）で採集された。ウトナイ湖ではナミキソウを含む草地ですくい採られ、ナミキソウに本種の可能性がある食痕が見つかった。北海道レッドリスト（2001年）では希少種。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.10)",
+        "page": "20-22",
+        "year": "2013"
+      },
+      "after": {
+        "record_id": "note-1005190",
+        "insect_id": "species-H135",
+        "note_type": "生態情報",
+        "content": "北海道では1968年の原記載後、幌延町の天塩川右岸（1992年）、島牧村大平山（2004年）、苫小牧市のウトナイ湖（2012年）で採集された。ウトナイ湖ではナミキソウを含む草地ですくい採られ、ナミキソウに本種の可能性がある食痕が見つかった。北海道レッドリスト（2001年）では希少種。",
+        "reference": "sayabane-10-suenaga-hori-2013",
+        "page": "20-22",
+        "year": "2013"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005191",
+        "insect_id": "species-H943",
+        "note_type": "生態情報",
+        "content": "本州・四国・九州に分布。富山県射水市の県民公園「太閤山ランド」で大発生し、14科20属24種の植物への加害が2011〜2013年に観察された。年1化性。幼虫は土中で寄主植物の根を摂食。全既知寄主植物は27科40属60種以上に及ぶ広食性種。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "page": "38-55",
+        "year": "2013"
+      },
+      "after": {
+        "record_id": "note-1005191",
+        "insect_id": "species-H943",
+        "note_type": "生態情報",
+        "content": "本州・四国・九州に分布。富山県射水市の県民公園「太閤山ランド」で大発生し、14科20属24種の植物への加害が2011〜2013年に観察された。年1化性。幼虫は土中で寄主植物の根を摂食。全既知寄主植物は27科40属60種以上に及ぶ広食性種。",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "page": "38-55",
+        "year": "2013"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005191-adult-season",
+        "insect_id": "species-H943",
+        "note_type": "出現時期",
+        "content": "成虫活動期は6月上旬〜9月中旬で、ピークは6月下旬〜7月下旬。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "page": "38-55",
+        "year": "2013"
+      },
+      "after": {
+        "record_id": "note-1005191-adult-season",
+        "insect_id": "species-H943",
+        "note_type": "出現時期",
+        "content": "成虫活動期は6月上旬〜9月中旬で、ピークは6月下旬〜7月下旬。",
+        "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+        "page": "38-55",
+        "year": "2013"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005192",
+        "insect_id": "species-H507",
+        "note_type": "生態情報",
+        "content": "富山県射水市の太閤山ランドで2012年と2013年の5月に成虫を採集し、トウカエデ・イロハモミジ・ソメイヨシノ・カスミサクラの2科4種を新たな寄主として報告した。いずれも飼育下で、トウカエデとソメイヨシノでは野外でも摂食を確認した。既知の寄主は当時4科にわたり、産卵時には葉裏にぶら下がって卵に糞を塗り、地上に落とす行動が見られた。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.12)",
+        "page": "55",
+        "year": "2013"
+      },
+      "after": {
+        "record_id": "note-1005192",
+        "insect_id": "species-H507",
+        "note_type": "生態情報",
+        "content": "富山県射水市の太閤山ランドで2012年と2013年の5月に成虫を採集し、トウカエデ・イロハモミジ・ソメイヨシノ・カスミサクラの2科4種を新たな寄主として報告した。いずれも飼育下で、トウカエデとソメイヨシノでは野外でも摂食を確認した。既知の寄主は当時4科にわたり、産卵時には葉裏にぶら下がって卵に糞を塗り、地上に落とす行動が見られた。",
+        "reference": "sayabane-12-suzuki-2013-lypesthes",
+        "page": "55",
+        "year": "2013"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005193",
+        "insect_id": "species-H536",
+        "note_type": "生態情報",
+        "content": "既報と富山県などでの観察から、寄主植物として少なくとも18科33属38種が挙げられ、うち27種は新記録とされた。富山県の神通川・常願寺川の河川敷ではナツグミやイタドリ、ヤナギ類の葉を食べる成虫がしばしば観察された。生活史の詳細は未解明。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "page": "17-21",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-1005193",
+        "insect_id": "species-H536",
+        "note_type": "生態情報",
+        "content": "既報と富山県などでの観察から、寄主植物として少なくとも18科33属38種が挙げられ、うち27種は新記録とされた。富山県の神通川・常願寺川の河川敷ではナツグミやイタドリ、ヤナギ類の葉を食べる成虫がしばしば観察された。生活史の詳細は未解明。",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "page": "17-21",
+        "year": "2015"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005193-adult-season",
+        "insect_id": "species-H536",
+        "note_type": "出現時期",
+        "content": "6〜7月に成虫の摂食記録がある。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "page": "17-21",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-1005193-adult-season",
+        "insect_id": "species-H536",
+        "note_type": "出現時期",
+        "content": "6〜7月に成虫の摂食記録がある。",
+        "reference": "sayabane-17-suzuki-2015-basilepta",
+        "page": "17-21",
+        "year": "2015"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005194",
+        "insect_id": "species-H507",
+        "note_type": "生態情報",
+        "content": "富山県射水市太閤山ランド内（2014年4月）および千葉県市川市国府台（2014年5月）で追加寄主植物を確認。ヒュウガミズキ・コナラからも成虫を採集し、飼育容器内で好食を確認。千葉県市川市でケヤキの他にオニグルミの葉を摂食中の成虫を複数個体観察。計7科の植物を利用する多食性種であることが判明。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "page": "21",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-1005194",
+        "insect_id": "species-H507",
+        "note_type": "生態情報",
+        "content": "富山県射水市太閤山ランド内（2014年4月）および千葉県市川市国府台（2014年5月）で追加寄主植物を確認。ヒュウガミズキ・コナラからも成虫を採集し、飼育容器内で好食を確認。千葉県市川市でケヤキの他にオニグルミの葉を摂食中の成虫を複数個体観察。計7科の植物を利用する多食性種であることが判明。",
+        "reference": "sayabane-17-suzuki-2015-lypesthes",
+        "page": "21",
+        "year": "2015"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=5"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005195",
+        "insect_id": "species-H032",
+        "note_type": "生態情報",
+        "content": "富山県では2015年の報告時まで公式記録がなかったが、富山市・射水市などで10年ほど前から植栽されたモクセイ科の植物への加害が観察されていた。射水市では4月に成虫が葉を食べ、県内では冬にケヤキなどの樹皮下で越冬する個体が見つかっている。モクセイ科の数属を利用する狭食性の種。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "page": "22-23",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-1005195",
+        "insect_id": "species-H032",
+        "note_type": "生態情報",
+        "content": "富山県では2015年の報告時まで公式記録がなかったが、富山市・射水市などで10年ほど前から植栽されたモクセイ科の植物への加害が観察されていた。射水市では4月に成虫が葉を食べ、県内では冬にケヤキなどの樹皮下で越冬する個体が見つかっている。モクセイ科の数属を利用する狭食性の種。",
+        "reference": "sayabane-17-suzuki-2015-argopistes",
+        "page": "22-23",
+        "year": "2015"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005200",
+        "insect_id": "species-H598",
+        "note_type": "生態情報",
+        "content": "本州・四国・九州・南西諸島に分布し、近畿以西に広く、太平洋沿岸では関東まで北上する。8科の植物を寄主として利用する。",
+        "reference": "さやばね ニューシリーズ (30)",
+        "page": "10-21",
+        "year": "2018"
+      },
+      "after": {
+        "record_id": "note-1005200",
+        "insect_id": "species-H598",
+        "note_type": "生態情報",
+        "content": "本州・四国・九州・南西諸島に分布し、近畿以西に広く、太平洋沿岸では関東まで北上する。8科の植物を寄主として利用する。",
+        "reference": "sayabane-30-suzuki-minami-2018",
+        "page": "10-21",
+        "year": "2018"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf"
+    },
+    {
+      "table": "general_notes",
+      "before": {
+        "record_id": "note-1005201",
+        "insect_id": "species-H595",
+        "note_type": "生態情報",
+        "content": "東北南部から中国地方まで局所的に分布する。カラマツでは採集記録があり、飼育下ではモミ葉を摂食した。",
+        "reference": "さやばね ニューシリーズ (30)",
+        "page": "10-21",
+        "year": "2018"
+      },
+      "after": {
+        "record_id": "note-1005201",
+        "insect_id": "species-H595",
+        "note_type": "生態情報",
+        "content": "東北南部から中国地方まで局所的に分布する。カラマツでは採集記録があり、飼育下ではモミ葉を摂食した。",
+        "reference": "sayabane-30-suzuki-minami-2018",
+        "page": "10-21",
+        "year": "2018"
+      },
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf"
+    }
+  ],
+  "direct": [
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-006",
+        "insect_id": "species-20262",
+        "plant_name": "ヤハズソウ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵・幼虫",
+        "reference": "tatehamodoki-4-seki-1969",
+        "notes": "1968年7月3日、宮崎市下北方町の大淀川堤防で産卵を撮影し卵6個を採集 / 考察に野外の幼虫採集も明記（該当頁 19–20、22）"
+      },
+      "atom": "tatehamodoki-4-seki-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-007",
+        "insect_id": "species-20262",
+        "plant_name": "ヤハズソウ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-seki-1969",
+        "notes": "野外採卵と室内採卵の両群をヤハズソウで飼育し、全幼虫期を経て羽化 / ミヤコグサ区より蛹・羽化成虫が小さかった（該当頁 19、21–23）"
+      },
+      "atom": "tatehamodoki-4-seki-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-008",
+        "insect_id": "species-20262",
+        "plant_name": "ミヤコグサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵・幼虫",
+        "reference": "tatehamodoki-4-seki-1969",
+        "notes": "大淀川堤防ではヤハズソウより多くの卵と幼虫がミヤコグサから見つかった（該当頁 22）"
+      },
+      "atom": "tatehamodoki-4-seki-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-009",
+        "insect_id": "species-20262",
+        "plant_name": "ミヤコグサ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-seki-1969",
+        "notes": "既知食草を使った対照区で幼虫を飼育し、成虫羽化まで記録（該当頁 21–23）"
+      },
+      "atom": "tatehamodoki-4-seki-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-010",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "宮崎市野島で著者が屋外に植えた株から、自然に生じた幼虫を1965年11月と1966年4月に確認 / 1966年6月に食痕と羽化後の蛹殻を発見 / 成虫の羽化を直接目撃した記録ではない（該当頁 1）"
+      },
+      "atom": "tatehamodoki-4-yoshikawa-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-011",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "1965年の飼育は蛹化後に死亡 / 1966年春の別試行では羽化を記録 / 原文のスズムシソウは学名からスズムシバナに対応し、ラン科のセイタカスズムシソウと別（該当頁 1–2）"
+      },
+      "atom": "tatehamodoki-4-yoshikawa-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-012",
+        "insect_id": "species-20317",
+        "plant_name": "イワダレソウ",
+        "plant_family": "クマツヅラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tatehamodoki-4-yoshikawa-1969",
+        "notes": "宮崎市野島に植えた株で1966年4月26日に幼虫12頭 / 5月4日は1頭 / この記事の当該記録には羽化確認なし（該当頁 1）"
+      },
+      "atom": "tatehamodoki-4-yoshikawa-1969",
+      "before": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-013",
+        "insect_id": "species-20283",
+        "plant_name": "モクタチバナ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵・幼虫",
+        "reference": "tatehamodoki-43-iwasaki-2007",
+        "notes": "2004年10月23日、串間市都井岬西海岸 / 野外で産卵を観察し、採取した新芽の間から3齢と終齢幼虫を発見 / 持ち帰った幼虫の羽化を記録（該当頁 72–73）"
+      },
+      "atom": "tatehamodoki-43-iwasaki-2007",
+      "before": "https://miyakon.com/books/tatehamo/tatemo43.pdf",
+      "after": "https://miyakon.com/books/tatehamo/tatemo43.pdf#page=74"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ndl-literature-20261125-014",
+        "insect_id": "species-20283",
+        "plant_name": "シマイズセンリョウ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵・幼虫",
+        "reference": "tatehamodoki-43-iwasaki-2007",
+        "notes": "2007年9月29日、串間市都井岬ニシ谷 / 産卵を観察し、採取枝の柔らかい新芽で卵と2齢幼虫を確認 / 幼虫の摂食も記載（該当頁 72–73）"
+      },
+      "atom": "tatehamodoki-43-iwasaki-2007",
+      "before": "https://miyakon.com/books/tatehamo/tatemo43.pdf",
+      "after": "https://miyakon.com/books/tatehamo/tatemo43.pdf#page=74"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21040-akinire",
+        "insect_id": "species-21040",
+        "plant_name": "アキニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 89",
+        "notes": "京都で葉巻型虫えいから有翅成虫を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 89",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=54"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21040-ringo",
+        "insect_id": "species-21040",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "根",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 93",
+        "notes": "リンゴの根から得た標本に基づく高橋の種記載を引用 / 二次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 93",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=58"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21045-harunire",
+        "insect_id": "species-21045",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 64",
+        "notes": "札幌で葉巻型虫えいからホロタイプを採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 64",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=29"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21046-harunire",
+        "insect_id": "species-21046",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 56",
+        "notes": "札幌で葉巻型虫えいからホロタイプを採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 56",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21047-harunire",
+        "insect_id": "species-21047",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 52",
+        "notes": "札幌で葉巻型虫えいから新基準標本を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 52",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=17"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21047-kinmizuhiki",
+        "insect_id": "species-21047",
+        "plant_name": "キンミズヒキ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 52",
+        "notes": "札幌で根から無翅成虫5個体を採集 / 二次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 52",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=17"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21049-harunire",
+        "insect_id": "species-21049",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 76",
+        "notes": "定山渓で葉巻型虫えいから有翅成虫を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 76",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=41"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21049-ohyou",
+        "insect_id": "species-21049",
+        "plant_name": "オヒョウ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 76",
+        "notes": "網走で葉巻型虫えいから有翅成虫を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 76",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=41"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21050-harunire",
+        "insect_id": "species-21050",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 69",
+        "notes": "札幌で葉巻型虫えいから有翅成虫を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 69",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=34"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21050-sedum",
+        "insect_id": "species-21050",
+        "plant_name": "マンネングサ属",
+        "plant_family": "ベンケイソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 69",
+        "notes": "札幌で根から無翅成虫1個体を採集 / 植物は原著で Sedum sp."
+      },
+      "atom": "秋元信一 (1983) p. 69",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=34"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21051-epilobium",
+        "insect_id": "species-21051",
+        "plant_name": "アカバナ属",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 61",
+        "notes": "定山渓で根から無翅成虫のホロタイプなどを採集 / 植物は属までの同定"
+      },
+      "atom": "秋元信一 (1983) p. 61",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=26"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21052-harunire",
+        "insect_id": "species-21052",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 48",
+        "notes": "札幌で葉巻型虫えいから有翅成虫を採集 / 幹母は他種が形成した虫えいを利用する"
+      },
+      "atom": "秋元信一 (1983) p. 48",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21052-salix",
+        "insect_id": "species-21052",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1983) p. 48",
+        "notes": "定山渓で根から二次寄主世代の成虫1個体を採集 / 植物は属までの同定"
+      },
+      "atom": "秋元信一 (1983) p. 48",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21053-akinire",
+        "insect_id": "species-21053",
+        "plant_name": "アキニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "芽",
+        "life_stage": "幼虫",
+        "reference": "秋元信一 (1983) p. 43",
+        "notes": "大阪府美原で初期虫えいと展開中の芽から幹母幼虫を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 43",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=8"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21054-keyaki",
+        "insect_id": "species-21054",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1983) p. 84",
+        "notes": "札幌でケヤキの葉巻型虫えいからホロタイプを採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1983) p. 84",
+      "before": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=49"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21055-naginatakouju",
+        "insect_id": "species-21055",
+        "plant_name": "ナギナタコウジュ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1985) p. 40",
+        "notes": "札幌で葉の巻き込み部分から幼虫・成虫を採集 / 一次寄主は未確認"
+      },
+      "atom": "秋元信一 (1985) p. 40",
+      "before": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=41"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21056-harunire",
+        "insect_id": "species-21056",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1985) p. 30",
+        "notes": "ハルニレの虫えいから新基準標本を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1985) p. 30",
+      "before": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=31"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21057-harunire",
+        "insect_id": "species-21057",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1985) p. 39",
+        "notes": "北海道野幌で葉の虫えいから新基準標本を採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1985) p. 39",
+      "before": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=40"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21057-ooketade",
+        "insect_id": "species-21057",
+        "plant_name": "オオケタデ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "成虫",
+        "reference": "秋元信一 (1985) p. 39",
+        "notes": "北海道野幌で根から二次寄主世代の成虫3個体を採集"
+      },
+      "atom": "秋元信一 (1985) p. 39",
+      "before": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=40"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21058-harunire",
+        "insect_id": "species-21058",
+        "plant_name": "ハルニレ",
+        "plant_family": "ニレ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "秋元信一 (1985) p. 34",
+        "notes": "北海道美唄で葉の虫えいからホロタイプを採集 / 一次寄主"
+      },
+      "atom": "秋元信一 (1985) p. 34",
+      "before": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
+      "after": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=35"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-3760-mitsubaakebi",
+        "insect_id": "species-3760",
+        "plant_name": "ミツバアケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "大熊・間野 (2018) p. 57",
+        "notes": "2018年4月22日、愛知県豊田市井上町の民家のミツバアケビで見つかった終齢幼虫を譲受し、同樹種を与えた飼育で摂食を確認 / 4月25日に蛹化 / 野外摂食は本文に明記されない"
+      },
+      "atom": "大熊・間野 (2018) p. 57",
+      "before": "https://nagoyakondo.com/kakocho-zenntai61-90.html",
+      "after": "https://drive.google.com/file/d/1aGh46pBPqnXDPMSPFEhb-zDNo-PXrqiD/view"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-019",
+        "insect_id": "species-20307",
+        "plant_name": "ゼニバアオイ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+        "notes": "神戸市西区岩岡町で幼虫の巣を多数確認 / 1996年12月に持ち帰った終齢幼虫は同じ植物を食べて蛹化"
+      },
+      "atom": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+      "before": "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf",
+      "after": "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf#page=60"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-020",
+        "insect_id": "species-20307",
+        "plant_name": "ゼニバアオイ",
+        "plant_family": "アオイ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+        "notes": "1997年10月10日、神戸市西区岩岡町で産卵を観察 / 若齢〜中齢幼虫の巣も確認"
+      },
+      "atom": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+      "before": "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf",
+      "after": "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf#page=60"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-021",
+        "insect_id": "species-22934",
+        "plant_name": "クワ属",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枯枝",
+        "life_stage": "幼虫",
+        "reference": "近藤光宏 (1969) 「ニイジマチビカミキリ岡山県に産す」",
+        "notes": "岡山県英田郡福本町井口の河川敷で1968年4月に持ち帰ったクワ属の枯枝から成虫4個体が羽化 / 植物は属までの同定"
+      },
+      "atom": "近藤光宏 (1969) 「ニイジマチビカミキリ岡山県に産す」",
+      "before": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf",
+      "after": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf#page=9"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-022",
+        "insect_id": "species-21765",
+        "plant_name": "クワ属",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枯枝",
+        "life_stage": "幼虫",
+        "reference": "近藤光宏 (1969) 「ニイジマチビカミキリ岡山県に産す」",
+        "notes": "岡山県英田郡福本町井口で1968年4月に採取したクワ属の枯枝から成虫3個体が羽化 / 原文は Agrilus sapporoensis"
+      },
+      "atom": "近藤光宏 (1969) 「ニイジマチビカミキリ岡山県に産す」",
+      "before": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf",
+      "after": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf#page=9"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-023",
+        "insect_id": "species-20249",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "中村具見 (2005) 「高梁市玉川町でメスアカミドリシジミを採集」",
+        "notes": "2004年2月1日、岡山県高梁市玉川町下切のヤマザクラから19卵を採集 / 飼育羽化した雌雄の標本写真が掲載されている"
+      },
+      "atom": "中村具見 (2005) 「高梁市玉川町でメスアカミドリシジミを採集」",
+      "before": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf",
+      "after": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf#page=95"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-024",
+        "insect_id": "species-20249",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "中村具見 (2005) 「美星町中央部におけるメスアカミドリシジミの記録」",
+        "notes": "2004年2月29日、岡山県小田郡美星町明治と三山のヤマザクラから卵を採集 / 両地点で飼育羽化を確認"
+      },
+      "atom": "中村具見 (2005) 「美星町中央部におけるメスアカミドリシジミの記録」",
+      "before": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf",
+      "after": "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf#page=95"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-025",
+        "insect_id": "species-20183",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+        "notes": "1977年6月、屋外の庭の鉢植えで葉への産卵を観察"
+      },
+      "atom": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+      "before": "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf",
+      "after": "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf#page=22"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-026",
+        "insect_id": "species-20183",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "卵・幼虫",
+        "reference": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+        "notes": "屋外の庭でヤナギに産卵し、幼虫2個体の葉の摂食と3齢までの成長を確認 / 原著ではコリヤナギの可能性を挙げている"
+      },
+      "atom": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+      "before": "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf",
+      "after": "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf#page=22"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-society-journals-20261124-027",
+        "insect_id": "species-20183",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+        "notes": "カラスザンショウで採卵後、瓶挿しのヤナギを与えると摂食・成長した / 羽化には至らなかった"
+      },
+      "atom": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+      "before": "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf",
+      "after": "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf#page=22"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-909882",
+        "insect_id": "species-22647",
+        "plant_name": "セイヨウベニカナメモチ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.6)",
+        "notes": ""
+      },
+      "atom": "さやばね ニューシリーズ (さやばね ニューシリーズ No.6)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(6)-35.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-909883",
+        "insect_id": "species-22647",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.6)",
+        "notes": ""
+      },
+      "atom": "さやばね ニューシリーズ (さやばね ニューシリーズ No.6)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(6)-35.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-909884",
+        "insect_id": "species-10080",
+        "plant_name": "シオジ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.8)",
+        "notes": ""
+      },
+      "atom": "さやばね ニューシリーズ (さやばね ニューシリーズ No.8)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(8)-50-51.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-909970",
+        "insect_id": "species-H074",
+        "plant_name": "ハコベホオズキ",
+        "plant_family": "ナス科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (25)",
+        "notes": ""
+      },
+      "atom": "さやばね ニューシリーズ (25)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(25).pdf#page=23"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-909975",
+        "insect_id": "species-H743",
+        "plant_name": "ヒメシロネ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (32)",
+        "notes": ""
+      },
+      "atom": "さやばね ニューシリーズ (32)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-909976",
+        "insect_id": "species-H743",
+        "plant_name": "シロネ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (32)",
+        "notes": ""
+      },
+      "atom": "さやばね ニューシリーズ (32)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913402",
+        "insect_id": "species-5547",
+        "plant_name": "カジカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "中臣謙太郎 (1997)",
+        "notes": "カジカエデ Acer diabolicum から幼虫を発見し飼育に成功"
+      },
+      "atom": "中臣謙太郎 (1997)",
+      "before": "https://www.jstage.jst.go.jp/browse/yadoriga/1997/171/_contents/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913403",
+        "insect_id": "species-4624",
+        "plant_name": "エノキ",
+        "plant_family": "アサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "中臣謙太郎・大橋拓也 (1996)",
+        "notes": "食草はエノキ Celtis sinensis と判明"
+      },
+      "atom": "中臣謙太郎・大橋拓也 (1996)",
+      "before": "https://www.jstage.jst.go.jp/browse/yadoriga/1996/168/_contents/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/yadoriga/1996/168/1996_KJ00006420519/_pdf/-char/ja"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005186",
+        "insect_id": "species-22647",
+        "note_type": "生態情報",
+        "content": "神奈川県厚木市と横浜市の計3か所でセイヨウベニカナメモチの被害が記録された。幼虫は主幹や太い枝を食害し、樹皮下から繊維状の木屑を出す。横浜市都筑区では2010年5月29日に成虫が採集された。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.6)",
+        "page": "35",
+        "year": "2012"
+      },
+      "atom": "さやばね ニューシリーズ (さやばね ニューシリーズ No.6)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(6)-35.pdf"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005187",
+        "insect_id": "species-10080",
+        "note_type": "生態情報",
+        "content": "兵庫県宍粟市の氷ノ山で2012年7月下旬〜8月中旬にシオジの衰弱木から成虫が多数採集された。気温が上がる午前11時頃から飛来し、産卵管で樹皮を探る行動と交尾が観察された。日当たりが悪くても条件がよければ午後4時頃にも飛来し、8月中旬まで羽化が続くと考えられた。北米では外来種としてトネリコ属の街路樹などを加害する。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.8)",
+        "page": "50-51",
+        "year": "2012"
+      },
+      "atom": "さやばね ニューシリーズ (さやばね ニューシリーズ No.8)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(8)-50-51.pdf"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005197",
+        "insect_id": "species-22534",
+        "note_type": "生態情報",
+        "content": "岡山県の蒜山高原で野焼きと蛹化の関係が調べられた。成虫はユウスゲの葉や花茎を食べ、雌は花茎や葉の基部に産卵する。越冬した幼虫は野焼き後に残った花茎の内部や葉の基部などに蛹室を作る。環境省レッドリスト（2012年）では絶滅危惧IA類で、2016年の報告時に生息が確認されていたのは蒜山高原のみとされた。",
+        "reference": "さやばね ニューシリーズ (23)",
+        "page": "8-14",
+        "year": "2016"
+      },
+      "atom": "さやばね ニューシリーズ (23)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(23)-08-14.pdf"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005197-adult-season",
+        "insect_id": "species-22534",
+        "note_type": "出現時期",
+        "content": "成虫は6〜7月に出現する。",
+        "reference": "さやばね ニューシリーズ (23)",
+        "page": "8-14",
+        "year": "2016"
+      },
+      "atom": "さやばね ニューシリーズ (23)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(23)-08-14.pdf"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005198",
+        "insect_id": "species-H074",
+        "note_type": "生態情報",
+        "content": "2016年10月10日に東京都江東区夢の島で、南米原産のハコベホオズキから計78個体が採集され、国内での新たな寄主として報告された。国内では2011年に群馬県で初めて確認された。ナス・ジャガイモ・トマトなどで発生し、米国ではタバコの重要害虫だが、国内でのタバコの食害は報告当時確認されていなかった。",
+        "reference": "さやばね ニューシリーズ (25)",
+        "page": "23-24",
+        "year": "2017"
+      },
+      "atom": "さやばね ニューシリーズ (25)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(25).pdf#page=23"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005199",
+        "insect_id": "species-H519",
+        "note_type": "生態情報",
+        "content": "富山県では1935年宇奈月町栃屋と1976年黒部市嘉例沢の標本を確認。国内の寄主記録は主にヒルガオ科とキョウチクトウ科で、国外文献を含む寄主は5科に及び、分断狭食性を示すとされた。",
+        "reference": "さやばね ニューシリーズ (28)",
+        "page": "43-45",
+        "year": "2017"
+      },
+      "atom": "さやばね ニューシリーズ (28)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(28)_43-45.pdf"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-1005202",
+        "insect_id": "species-H743",
+        "note_type": "生態情報",
+        "content": "富山県では2015年に氷見市でシロネに発生する個体群が見つかり、2018年6月に射水市でヒメシロネを食べる個体群が県内2例目として発見された。両地点とも耕作放棄後に湿地化した水田跡で、射水市の個体には背面に緑青色と赤褐色の変異が見られた。",
+        "reference": "さやばね ニューシリーズ (32)",
+        "page": "20-22",
+        "year": "2018"
+      },
+      "atom": "さやばね ニューシリーズ (32)",
+      "before": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabane-bibliography.html",
+      "after": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf"
+    }
+  ],
+  "metadata": [
+    {
+      "key": "sayabane-23-naotada-2016",
+      "before": "    key: 'sayabane-23-naotada-2016',\n    references: [\"さやばね ニューシリーズ (23)\"],\n    type: 'article',\n    title: 'Life cycle of an endangered beetle, Agapanthia (Epotes) japonica Kano, especially on the relation of open burning of grassland and pupation (Coleoptera, Cerambycidae, Lamiinae)',\n    authors: ['Naotada Kako, Michihiro Ogawa, Hiroshi Wakimoto, Takeshi Kishimoto, Takashi Nishimoto'],\n    year: '2016',\n    journal: 'さやばね ニューシリーズ',\n    issue: '23',\n    pages: '8-14'\n  },",
+      "after": "    key: 'sayabane-23-naotada-2016',\n    references: [\"さやばね ニューシリーズ (23)\"],\n    type: 'article',\n    title: 'Life cycle of an endangered beetle, Agapanthia (Epoptes) japonica Kano, especially on the relation of open burning of grassland and pupation (Coleoptera, Cerambycidae, Lamiinae)',\n    authors: ['Naotada Kako, Michihiro Ogawa, Hiroshi Wakimoto, Takeshi Kishimoto, Takashi Nishimoto'],\n    year: '2016',\n    journal: 'さやばね ニューシリーズ',\n    issue: '23',\n    pages: '8-14'\n  },",
+      "evidence": "original PDF p8 title"
+    },
+    {
+      "key": "sayabane-28-kunio-2017",
+      "before": "    key: 'sayabane-28-kunio-2017',\n    references: [\"さやばね ニューシリーズ (28)\"],\n    type: 'article',\n    title: 'Chrysochus chinensis Baly, 1859 (Chrysomelidae, Eumolpinae) in Toyama Prefecture, Chubu District, Japan, with Some Notes on Its Host Plants',\n    authors: ['Kunio Suzuki, Taku Iwata, Masayuki Minami'],\n    year: '2017',\n    journal: 'さやばね ニューシリーズ',\n    issue: '28',\n    pages: '43-45'\n  },",
+      "after": "    key: 'sayabane-28-kunio-2017',\n    references: [\"さやばね ニューシリーズ (28)\"],\n    type: 'article',\n    title: 'Chrysochus chinensis Baly, 1859 (Chrysomelidae, Eumolpinae) in Toyama Prefecture, Chubu District, Japan, with Some Notes on Its Host Plants',\n    authors: ['Kunio Suzuki, Tomofumi Iwata, Masayuki Minami'],\n    year: '2017',\n    journal: 'さやばね ニューシリーズ',\n    issue: '28',\n    pages: '43-45'\n  },",
+      "evidence": "original PDF p43 English author; Iwata朋文"
+    },
+    {
+      "key": "sayabane-25-haruki-2017",
+      "before": "    key: 'sayabane-25-haruki-2017',\n    references: [\"さやばね ニューシリーズ (25)\"],\n    type: 'article',\n    title: 'Epitrix hirtipennis (Melsheimer) Collected from Salpichroa origanifolia in Tokyo, Japan',\n    authors: ['Haruki Suenaga and Masayuki Minami'],\n    year: '2017',\n    journal: 'さやばね ニューシリーズ',\n    issue: '25',\n    pages: '23'\n  },",
+      "after": "    key: 'sayabane-25-haruki-2017',\n    references: [\"さやばね ニューシリーズ (25)\"],\n    type: 'article',\n    title: 'Epitrix hirtipennis (Melsheimer) Collected from Salpichroa origanifolia in Tokyo, Japan',\n    authors: ['Haruki Suenaga and Masayuki Minami'],\n    year: '2017',\n    journal: 'さやばね ニューシリーズ',\n    issue: '25',\n    pages: '23-24'\n  },",
+      "evidence": "original PDF pp23-24 article end on p24"
+    },
+    {
+      "key": "sayabane-32-kunio-2018",
+      "before": "    key: 'sayabane-32-kunio-2018',\n    references: [\"さやばね ニューシリーズ (32)\"],\n    type: 'article',\n    title: 'Discovery of the Second Habitat of Chrysolina (Euchrysolina) virgata (Motschulsky, 1860) from Toyama Prefecture',\n    authors: ['Kunio Suzuki'],\n    year: '2018',\n    journal: 'さやばね ニューシリーズ',\n    issue: '32',\n    pages: '20'\n  },",
+      "after": "    key: 'sayabane-32-kunio-2018',\n    references: [\"さやばね ニューシリーズ (32)\"],\n    type: 'article',\n    title: 'Discovery of the Second Habitat of Chrysolina (Euchrysolina) virgata (Motschulsky, 1860) from Toyama Prefecture',\n    authors: ['Kunio Suzuki'],\n    year: '2018',\n    journal: 'さやばね ニューシリーズ',\n    issue: '32',\n    pages: '20-22'\n  },",
+      "evidence": "original pp20-22; signature p22"
+    }
+  ]
+}

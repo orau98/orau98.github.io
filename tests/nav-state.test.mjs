@@ -7,6 +7,7 @@ import {
   getBackTarget,
   isBackToPreviousPage,
   makeDetailLinkState,
+  makeLocaleSwitchState,
   readHistoryView,
   saveHistoryView,
 } from '../src/utils/navState.js';
@@ -101,4 +102,28 @@ test('ページ内の表示状態は、URLと戻り先の情報を変えずに�
   assert.equal(readHistoryView('hostInsectFilters'), undefined);
   saveHistoryView('showAllHostInsectCards', true);
   assert.deepEqual(history.state, { idx: null, usr: { showAllHostInsectCards: true } });
+});
+
+
+test('language switch keeps the list search and filters in the new locale', () => {
+  const fromList = '/?tab=insects&q=%E3%82%A2%E3%82%AA%E3%82%B9%E3%82%B8&igroup=butterfly&page=3';
+  const before = { pathname:'/butterfly/example/', state:{ from:fromList, fromList } };
+  const english = makeLocaleSwitchState(before, 'en');
+  assert.deepEqual(english, {
+    from: '/en?tab=insects&q=%E3%82%A2%E3%82%AA%E3%82%B9%E3%82%B8&igroup=butterfly&page=3',
+    fromList: '/en?tab=insects&q=%E3%82%A2%E3%82%AA%E3%82%B9%E3%82%B8&igroup=butterfly&page=3',
+  });
+  assert.equal(getBackTarget({state:english}, '/en?tab=insects'), english.fromList);
+  assert.equal(isBackToPreviousPage({state:english}), false);
+  assert.deepEqual(makeLocaleSwitchState({state:english}, 'ja'), before.state);
+  assert.equal(before.state.fromList,fromList);
+});
+
+test('language switch preserves original list context across detail links but keeps direct/previous behavior intact', () => {
+  const before={state:{from:'/plant/クヌギ/#profile',fromList:'/?tab=plants&q=クヌギ&pgroup=trees'}};
+  assert.deepEqual(makeLocaleSwitchState(before,'en'),{from:'/en/plant/クヌギ#profile',fromList:'/en?tab=plants&q=クヌギ&pgroup=trees'});
+  assert.equal(makeLocaleSwitchState({state:{from:'/plant/クヌギ/'}},'en'),undefined);
+  assert.equal(makeLocaleSwitchState({state:null},'en'),undefined);
+  assert.equal(makeLocaleSwitchState({state:{fromList:'https://example.test/'}},'en'),undefined);
+  assert.equal(makeLocaleSwitchState({state:{fromList:'//example.test/'}},'en'),undefined);
 });

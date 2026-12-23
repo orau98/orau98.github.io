@@ -545,6 +545,8 @@ const QuizPage = ({
   const [selectedOptionId, setSelectedOptionId] = useState('');
   // 回答すると選択肢がdisabledになりフォーカスがbodyへ落ちるため、「次へ」ボタンへ移す
   const nextButtonRef = useRef(null);
+  const questionHeadingRef = useRef(null);
+  const resultHeadingRef = useRef(null);
   useEffect(() => {
     if (selectedOptionId && nextButtonRef.current) {
       nextButtonRef.current.focus({ preventScroll: true });
@@ -623,6 +625,12 @@ const QuizPage = ({
   const hasData = (moths?.length || 0) + (butterflies?.length || 0) > 0;
   const isResult = questions.length > 0 && currentIndex >= questions.length;
   const currentQuestion = questions[currentIndex] || null;
+  const currentQuestionId = currentQuestion?.id;
+  // 開始・次問・結果表示時に消えた操作ボタンから新しい見出しへ移す。
+  useEffect(() => {
+    const heading = isResult ? resultHeadingRef.current : questionHeadingRef.current;
+    heading?.focus();
+  }, [currentQuestionId, currentIndex, isResult]);
   const currentAnswer = answers[currentIndex] || null;
   const answeredCount = answers.filter(Boolean).length;
   const currentScore = answers.filter((answer) => answer.isCorrect).length;
@@ -847,7 +855,7 @@ const QuizPage = ({
   useEffect(() => {
     const handleKeyDown = (event) => {
       if (!currentQuestion || isResult) return;
-      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
       const targetTag = event.target?.tagName;
       if (targetTag === 'INPUT' || targetTag === 'TEXTAREA' || event.target?.isContentEditable) return;
       if (!selectedOptionId && /^[1-4]$/.test(event.key)) {
@@ -858,6 +866,8 @@ const QuizPage = ({
         }
       }
       if (selectedOptionId && event.key === 'Enter') {
+        // ネイティブなリンク・ボタンのEnter操作を横取りしない。
+        if (event.target?.closest?.('a[href], button, select, summary, [role="button"], [role="link"]')) return;
         event.preventDefault();
         nextQuestion();
       }
@@ -1059,7 +1069,7 @@ const QuizPage = ({
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700 dark:text-emerald-300">
               {promptInstruction}
             </p>
-            <h2 className="mt-1.5 text-xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:mt-3 sm:text-3xl">
+            <h2 ref={questionHeadingRef} tabIndex={-1} className="mt-1.5 text-xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:mt-3 sm:text-3xl">
               {currentQuestion.prompt.title}
             </h2>
             {currentQuestion.prompt.subtitle && (
@@ -1185,7 +1195,7 @@ const QuizPage = ({
         <div className="overflow-hidden rounded-card border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
           <div className="bg-slate-950 p-5 text-white sm:p-7">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">{labels.result}</p>
-            <h1 className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
+            <h1 ref={resultHeadingRef} tabIndex={-1} className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
             <div className="mt-5">
               <ProgressDots total={questions.length} answered={questions.length} currentIndex={questions.length - 1} />
             </div>

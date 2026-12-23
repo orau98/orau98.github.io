@@ -14,6 +14,7 @@ import { resolvePlaceholderSubject } from '../utils/placeholderSubject';
 import { Card, Badge } from './ui';
 import {
   buildResponsivePicture,
+  LIST_CARD_IMAGE_SIZES,
   buildResizedImageUrl,
 } from '../utils/imageSrcset';
 import {
@@ -34,6 +35,7 @@ import {
   CARD_PLANT_PREVIEW_CAP,
   buildPlantDisplayData,
   orderPlantsByQuery,
+  getPlantSearchScientificName,
 } from '../utils/insectCardData';
 import { countFittingNames, getNameLineWidths } from '../utils/cardNameFit';
 import { cleanPlantName } from '../utils/hostResource.js';
@@ -166,9 +168,8 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
     ? buildResponsivePicture({
         folder: 'insects',
         filename: finalImageFilename,
-        // グリッドは sm:2列 / lg:3列 / 2xl:4列。実際の表示幅に合わせて
-        // 過大なサイズ候補を選ばないよう 2xl のブレークポイントも明示する
-        sizes: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1536px) 33vw, 25vw',
+        // 一覧の実際の2/3/4列幅に合わせて過大な候補を避ける。
+        sizes: LIST_CARD_IMAGE_SIZES,
         query: assetVersionQuery,
       })
     : null;
@@ -206,7 +207,7 @@ const MothListItem = React.memo(({ moth, baseRoute = "/moth", isPriority = false
     };
     // 植物名で検索したときは、その植物が「他N種」に隠れないよう先頭に出す
     const toDisplayNames = (names) => orderPlantsByQuery(
-      names.map((name) => ({ name, label: toDisplayName(name) })).filter(({ label }) => label),
+      names.map((name) => ({ name, label: toDisplayName(name), scientificName: getPlantSearchScientificName(name, plantDetails) })).filter(({ label }) => label),
       searchQuery,
     ).map(({ label }) => label);
     return {

@@ -55,6 +55,7 @@ export const createDataPartitionLoader = ({
   const getState = () => ({
     collectionLevels: Object.fromEntries(levels),
     plantsReady: Object.keys(PLANT_FILES).every((key) => key in plants),
+    plantProfilesReady: 'plantDetails' in plants,
     errors: Object.fromEntries(errors),
     errorLevels: Object.fromEntries(errorLevels),
     detailRecords: Object.fromEntries(detailRecords),
@@ -224,7 +225,7 @@ export const createDataPartitionLoader = ({
         ? ensureTypes(immediateKeys, plan.immediateDetailLevel) : null,
       useDetailRecord ? ensureDetailRecord(detail) : null,
       plan.requiredFullCollectionKeys?.length ? ensureTypes(plan.requiredFullCollectionKeys, 'full') : null,
-      plan.loadPlantsImmediately ? ensurePlants() : null,
+      plan.loadPlantsImmediately ? ensurePlants() : plan.loadPlantProfilesImmediately ? ensurePlant('plantDetails') : null,
     ]);
   };
 
