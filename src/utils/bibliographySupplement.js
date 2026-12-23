@@ -2921,6 +2921,9 @@ export const additionalBibliography = [
     volume: "73",
     pages: "135-146",
     doi: "10.18984/lepid.73.3-4_135",
+    pageLinks: {
+      "pp. 141-142": "https://www.jstage.jst.go.jp/article/lepid/73/3-4/73_135/_pdf/-char/en#page=7",
+    },
     url: "https://doi.org/10.18984/lepid.73.3-4_135",
     issue: "3-4",
   },
@@ -3421,6 +3424,10 @@ export const additionalBibliography = [
     journal: "Applied Entomology and Zoology",
     volume: "61",
     pages: "233-246",
+    pageLinks: {
+      "p. 238": "https://link.springer.com/content/pdf/10.1007/s13355-026-00963-x.pdf#page=6",
+      "p. 241": "https://link.springer.com/content/pdf/10.1007/s13355-026-00963-x.pdf#page=9",
+    },
     url: "https://doi.org/10.1007/s13355-026-00963-x",
     issue: "2",
     doi: "10.1007/s13355-026-00963-x",
@@ -3564,6 +3571,10 @@ export const additionalBibliography = [
     volume: "73",
     issue: "3-4",
     pages: "111-121",
+    pageLinks: {
+      "p. 117": "https://www.jstage.jst.go.jp/article/lepid/73/3-4/73_111/_pdf/-char/en#page=7",
+      "p. 115": "https://www.jstage.jst.go.jp/article/lepid/73/3-4/73_111/_pdf/-char/en#page=5",
+    },
     url: "https://doi.org/10.18984/lepid.73.3-4_111",
     doi: "10.18984/lepid.73.3-4_111",
   },
@@ -3603,6 +3614,9 @@ export const additionalBibliography = [
     volume: "65",
     issue: "4",
     pages: "142-149",
+    pageLinks: {
+      "pp. 146-147": "https://www.jstage.jst.go.jp/article/lepid/65/4/65_KJ00009650063/_pdf/-char/ja#page=5",
+    },
     url: "https://doi.org/10.18984/lepid.65.4_142",
     doi: "10.18984/lepid.65.4_142",
   },
@@ -3616,6 +3630,9 @@ export const additionalBibliography = [
     volume: "66",
     issue: "2",
     pages: "77-81",
+    pageLinks: {
+      "pp. 77-79": "https://www.jstage.jst.go.jp/article/lepid/66/2/66_KJ00010078506/_pdf/-char/ja#page=1",
+    },
     url: "https://doi.org/10.18984/lepid.66.2_77",
     doi: "10.18984/lepid.66.2_77",
   },
