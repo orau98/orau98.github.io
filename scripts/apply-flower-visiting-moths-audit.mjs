@@ -10,6 +10,7 @@ import {
   serializeField,
   toObjects,
 } from './lib/csvQuality.mjs';
+import { flowerCompletenessSuccessorState, restoreFlowerCompletenessPreimage } from './lib/flowerCompletenessSuccessor.mjs';
 import { flowerImageSuccessorState } from './lib/flowerOriginalImageSuccessor.mjs';
 import { laterFlowerImageSuccessorState, projectLaterFlowerImageForHistoricalClassification } from './lib/flowerLaterImageSuccessor.mjs';
 
@@ -181,7 +182,7 @@ function validateTaxa(ledger) {
 }
 
 function classifyActions(ledger, rows) {
-  rows = projectLaterFlowerImageForHistoricalClassification(rows);
+  rows = projectLaterFlowerImageForHistoricalClassification(restoreFlowerCompletenessPreimage(rows));
   const byRecordId = new Map(rows.map((row) => [row.record_id, row]));
   const semantic = new Map();
   for (const row of rows) {
@@ -323,7 +324,9 @@ function validateResult(source, ledger, baselineRelationshipCounts) {
   const successor = flowerImageSuccessorState(rows);
   const laterSuccessor = laterFlowerImageSuccessorState(rows);
   if (laterSuccessor.stage === 'after' && successor.stage !== 'after') throw new Error('Later flower image successor precedes its prerequisite');
-  const expectedSourceRowCount = 2979 + legacyDuplicates + successor.net + laterSuccessor.net;
+  const completeness = flowerCompletenessSuccessorState(rows);
+  if (completeness.stage === 'after' && laterSuccessor.stage !== 'after') throw new Error('Flower completeness successor precedes its prerequisite');
+  const expectedSourceRowCount = 2979 + legacyDuplicates + successor.net + laterSuccessor.net + completeness.net;
   if (sourceRows.length !== expectedSourceRowCount) {
     throw new Error(`unexpected source row count: ${sourceRows.length} != ${expectedSourceRowCount}`);
   }

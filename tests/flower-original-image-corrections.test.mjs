@@ -1,3 +1,4 @@
+import { restoreFlowerCompletenessPreimage } from '../scripts/lib/flowerCompletenessSuccessor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -17,7 +18,7 @@ const relation = (r) => [r.insect_id, r.plant_name, r.life_stage, r.plant_part, 
 
 test('original-image successor preserves all exact current rows and independent visits', () => {
   assert.deepEqual(fs.readFileSync(HOST), fs.readFileSync(path.join(ROOT, 'public/hostplants.csv')));
-  const rows = restoreLaterFlowerImagePreimage(load());
+  const rows = restoreLaterFlowerImagePreimage(restoreFlowerCompletenessPreimage(load()));
   const ledger = readFlowerImageSuccessor();
   assert.deepEqual(flowerImageSuccessorState(rows), { stage: 'after', net: 16 });
   assert.equal(rows.filter((row) => row.reference === SOURCE).length, 2995);
@@ -53,7 +54,7 @@ test('original-image successor preserves all exact current rows and independent 
 });
 
 test('a single reverted or invented successor row is rejected', () => {
-  const rows = restoreLaterFlowerImagePreimage(load());
+  const rows = restoreLaterFlowerImagePreimage(restoreFlowerCompletenessPreimage(load()));
   for (const { id, before } of readFlowerImageSuccessor().changes) {
     const altered = rows.filter((row) => row.record_id !== id);
     if (before) altered.push(before);
