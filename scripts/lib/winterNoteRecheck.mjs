@@ -13,12 +13,34 @@ function readReview(root) {
   return JSON.parse(raw.toString('utf8'));
 }
 const hashNote = (row) => sha(JSON.stringify(row, Object.keys(row).sort()));
+const FOLLOWING_SHA = 'a98c50bb0106c24678f58d1303d65910968978ec37d7b48b215b15fed667f7c1';
+function followingWinterEdits(root) {
+  const raw=fs.readFileSync(path.join(root,'data/source_audits/following-original-general_notes-2026-12-23.json'));
+  if(sha(raw)!==FOLLOWING_SHA)throw new Error('Winter successor ledger SHA-256 mismatch');
+  const ledger=JSON.parse(raw);
+  const keys=['note-1004729','note-1004736','note-1004748','note-1004776'];
+  const rows=ledger.changes.filter(x=>keys.includes(x.id));
+  if(rows.length!==keys.length || new Set(rows.map(x=>x.id)).size!==keys.length)throw new Error('Incomplete winter successor ledger');
+  for(const e of rows){
+    if(e.before.record_id!==e.id||e.after.record_id!==e.id||!e.evidence||hashNote(e.before)===hashNote(e.after))throw new Error('Invalid winter successor '+e.id);
+    if(hashNote({...e.before,content:e.after.content})!==hashNote(e.after))throw new Error('Unexpected winter successor field '+e.id);
+    if(collectGeneralNoteIssues(e.after).length)throw new Error('Invalid winter successor content '+e.id);
+  }
+  return new Map(rows.map(e=>[e.id,e]));
+}
+
 
 // Gate all 46 reviewed rows, including the 18 geometrid notes which have a
 // separate historical migration. An old snapshot is never a release target.
 export function verifyWinterNoteRows(root, notes) {
   const { ecology, emergence, geometrid } = readReview(root);
   const edits = new Map([...ecology, ...emergence, ...geometrid].map((row) => [row.record_id, row]));
+  const followers=followingWinterEdits(root);
+  for(const [id,e] of followers) {
+    const prev=edits.get(id);
+    if(prev && prev.after_sha256!==hashNote(e.before))throw new Error('Wrong prior winter-note approval: '+id);
+    edits.set(id,{after_sha256:hashNote(e.after)});
+  }
   const seen = new Set();
   for (const row of notes) {
     const edit = edits.get(row.record_id);
@@ -39,11 +61,22 @@ export function winterNoteRecheck(root, scope, audits, replayCsv = null) {
   const edits = new Map(review[scope].map((edit) => [edit.record_id, edit]));
   const geometrid = scope === 'geometrid';
   const pageKey = geometrid ? 'approved_page' : 'printed_page';
+
+  let successorEdits=new Map();
   if (replayCsv !== null) {
     const notes = Papa.parse(replayCsv, { header: true, skipEmptyLines: true });
     if (notes.errors.length) throw new Error('Malformed winter-note input: ' + notes.errors[0].message);
+    const scopedIds=new Set(audits.map(a=>a.record_id??'note-'+a.audit_id));
+    const followers=new Map([...followingWinterEdits(root)].filter(([id])=>scopedIds.has(id)));
+    const byId=new Map(notes.data.map(row=>[row.record_id,row]));
+    const matches=[...followers].filter(([id,e])=>byId.has(id)&&hashNote(byId.get(id))===hashNote(e.after));
+    if(matches.length){
+      if(matches.length!==followers.size)throw new Error('Incomplete winter-note recheck: '+scope);
+      successorEdits=followers;
+    }
     const seen = new Set();
-    for (const row of notes.data) {
+    for (const input of notes.data) {
+      const row=successorEdits.has(input.record_id)?successorEdits.get(input.record_id).before:input;
       const next = edits.get(row.record_id);
       if (!next || row.content !== next.content || row.page !== next.page) continue;
       if (seen.has(row.record_id) || hashNote(row) !== next.after_sha256) throw new Error('Invalid winter-note row: ' + row.record_id);
@@ -76,5 +109,27 @@ export function winterNoteRecheck(root, scope, audits, replayCsv = null) {
     return { ...audit, approved_content: edit.content, [pageKey]: edit.page };
   });
   if (applied.size !== edits.size) throw new Error('Missing winter-note approvals: ' + scope);
+  if(successorEdits.size){
+    const appliedFollowing=new Set();
+    const final=result.map(a=>{
+      const id=a.record_id??'note-'+a.audit_id, e=successorEdits.get(id);
+      if(!e)return a;
+      const approved={content:a.approved_content,insect_id:a.insect_id,note_type:a.note_type,page:a[pageKey],record_id:id,reference:geometrid?'日本の冬尺蛾':a.canonical_reference,year:''};
+      if(hashNote(approved)!==hashNote(e.before)) {
+        // The December image audit refined one July observation before
+        // this correction. Require the complete sealed bridge, not a
+        // partial comparison of the current content.
+        const raw=fs.readFileSync(path.join(root,'data/source_audits/december-2026-12-15-winter256.csv'));
+        if(sha(raw)!=='163448842c7461c38c6a78fa2a36194aa1198e5bdcfa82659a95907c986c93e1')throw new Error('Winter December predecessor ledger mismatch');
+        const entry=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true}).data.find(x=>x.row_id===id);
+        if(!entry||entry.legacy_content!==approved.content||entry.legacy_printed!==approved.page||entry.insect_id!==approved.insect_id||entry.source!==approved.reference||entry.field!==approved.note_type||entry.after!==e.before.content||entry.new_page!==e.before.page||hashNote({...approved,content:entry.after,page:entry.new_page})!==hashNote(e.before))throw new Error('Wrong prior winter successor approval: '+id);
+      }
+      if(appliedFollowing.has(id))throw new Error('Duplicate prior winter successor approval: '+id);
+      appliedFollowing.add(id);
+      return {...a,approved_content:e.after.content};
+    });
+    if(appliedFollowing.size!==successorEdits.size)throw new Error('Incomplete winter-note recheck: '+scope);
+    return final;
+  }
   return result;
 }

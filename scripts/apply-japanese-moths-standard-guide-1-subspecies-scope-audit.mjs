@@ -7,6 +7,7 @@ import Papa from 'papaparse';
 
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
 import { collectGeneralNoteIssues } from './lib/generalNoteQuality.mjs';
+import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
 import { splitInsectScientificName } from '../src/utils/insectScientificName.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -166,7 +167,7 @@ const expectedTaxa = new Map([
   ['species-21573', ['Xenortholitha propinguata niphonica', 'フタクチトガリナミシャク']],
 ]);
 for (const [insectId, [scientificName, japaneseName]] of expectedTaxa) {
-  const row = insects.get(insectId);
+  const row = priorNextInsect(insects.get(insectId));
   if (splitInsectScientificName(row?.scientific_name).name !== scientificName || row?.japanese_name !== japaneseName) {
     throw new Error(`Target taxon identity mismatch: ${insectId}`);
   }
