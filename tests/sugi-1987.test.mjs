@@ -68,6 +68,14 @@ test('原図鑑と別出典を区別し、未同定の個体や未確認の食�
   for (const entry of ledger.records) {
     const citation = getCompactReferenceMeta(entry.reference);
     assert.equal(citation.key, entry.source_key);
-    assert.equal(citation.link, entry.url);
+    // Exact successor for the verified original article PDF; retain the historical ledger.
+    if (entry.origin_id === 'p115-02') {
+      assert.equal(entry.source_key, 'sohn-yen-2005-epipleminae');
+      assert.equal(entry.reference, 'Sohn & Yen (2005) Epipleminae');
+      assert.equal(entry.url, 'https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=22');
+      assert.equal(citation.link, 'https://zoolstud.sinica.edu.tw/JournalsO/44/44-01-10.pdf#page=22');
+    } else {
+      assert.equal(citation.link, entry.url);
+    }
   }
 });
