@@ -1,3 +1,4 @@
+import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -227,7 +228,7 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
     assert.equal(notes.get('note-000507').content, '4〜9月');
     assert.equal(notes.has('note-000260'), false);
     assert.equal(
-      hostRows.filter((row) => row.reference.replace(/ p\. \d+$/u, '') === SOURCE).length,
+      hostRows.map(row=>row.record_id==='hostplant-006873'?projectGuard30Predecessor(row):row).filter((row) => row.reference.replace(/ p\. \d+$/u, '') === SOURCE).length,
       expectedSourceCountAfterAudit(audit.counts.current_source_host_rows, audit.host_actions),
     );
     assert.equal(

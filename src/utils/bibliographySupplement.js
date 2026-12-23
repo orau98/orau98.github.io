@@ -1,6 +1,24 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "isai-et-al-1969-rice-rootworm",
+    "type": "article",
+    "title": "レンコンおよびイネを加害するイネネクイハムシの発生と防除",
+    "authors": [
+      "以西信夫",
+      "柏木彌太郎",
+      "谷幸泰"
+    ],
+    "year": "1969",
+    "journal": "四国植物防疫研究",
+    "issue": "4",
+    "pages": "79-86",
+    "url": "https://shikoku-shokubo.org/shikoku-shokubo/images/file/backnumber/4/4-3.pdf",
+    "pageLinks": {
+      "p. 79": "https://shikoku-shokubo.org/shikoku-shokubo/images/file/backnumber/4/4-3.pdf#page=1"
+    }
+  },
+  {
     "key": "ga-tsushin-165-sugi-1991-aptalis-pupa",
     "type": "article",
     "title": "ナカキノメイガの蛹をガガイモから採集",
