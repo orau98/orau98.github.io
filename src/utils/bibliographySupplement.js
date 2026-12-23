@@ -224,6 +224,8 @@ export const additionalBibliography = [
     url: "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_article",
     pageLinks: {
       "p. 94": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=4",
+      "pp. 92-93": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=3",
+      "pp. 92-95": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=4",
     },
   },
   {
@@ -4681,6 +4683,180 @@ export const additionalBibliography = [
     url: "https://www.g-agri.rd.pref.gifu.lg.jp/pdf/research/houkoku/h25r/14hou03.pdf",
     pageLinks: {
       "pp.17–18 第2図": "https://www.g-agri.rd.pref.gifu.lg.jp/pdf/research/houkoku/h25r/14hou03.pdf#page=2"
+    }
+  },
+
+  {
+    "key": "miyazaki-1971-macrosiphini",
+    "type": "article",
+    "title": "A revision of the tribe Macrosiphini of Japan (Homoptera: Aphididae, Aphidinae)",
+    "authors": [
+      "Masahisa Miyazaki"
+    ],
+    "year": "1971",
+    "journal": "Insecta matsumurana",
+    "volume": "34",
+    "issue": "1",
+    "pages": "1–247",
+    "url": "https://hdl.handle.net/2115/9767",
+    "pageLinks": {
+      "p.146": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=147",
+      "p.75": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=76",
+      "p.170": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=171",
+      "p.42": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=43",
+      "pp.202–203": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=203"
+    }
+  },
+  {
+    "key": "aoki-2024-tuberaphis-coreana",
+    "type": "article",
+    "title": "Galls of the Aphid Tuberaphis coreana (Hemiptera) Found on Styrax japonicus in Japan",
+    "authors": [
+      "Shigeyuki Aoki",
+      "Utako Kurosu",
+      "Keigo Uematsu",
+      "Takema Fukatsu",
+      "Haruo Ogawa",
+      "Makoto Tokuda",
+      "Mayako Kutsukake"
+    ],
+    "year": "2024",
+    "journal": "Japanese Journal of Systematic Entomology",
+    "volume": "30",
+    "issue": "1",
+    "pages": "89–98",
+    "doi": "10.69343/jjsystent.30.1_89",
+    "url": "https://doi.org/10.69343/jjsystent.30.1_89",
+    "pageLinks": {
+      "p.90": "https://www.jstage.jst.go.jp/article/jjsystent/30/1/30_89/_pdf/-char/ja#page=2",
+      "pp.90–91": "https://www.jstage.jst.go.jp/article/jjsystent/30/1/30_89/_pdf/-char/ja#page=2"
+    }
+  },
+  {
+    "key": "nakamura-2010-tuberaphis-takenouchii",
+    "type": "article",
+    "title": "日本初記録のタケノウチエゴアブラムシの二次寄生世代とその虫こぶについて",
+    "authors": [
+      "中村静男",
+      "飯田佳津子",
+      "出川洋介"
+    ],
+    "year": "2010",
+    "journal": "神奈川自然誌資料",
+    "issue": "31",
+    "pages": "51–54",
+    "url": "https://nh.kanagawa-museum.jp/assets/icp/pdf/nhr31_51-54_nakamura.pdf",
+    "pageLinks": {
+      "pp.51–52": "https://nh.kanagawa-museum.jp/assets/icp/pdf/nhr31_51-54_nakamura.pdf#page=1",
+      "pp.53–54": "https://nh.kanagawa-museum.jp/assets/icp/pdf/nhr31_51-54_nakamura.pdf#page=3"
+    }
+  },
+  {
+    "key": "kagawa-inaizumi-takahashi-2000-aphis-indigoferae",
+    "type": "article",
+    "title": "コマツナギアブラムシの生活環と未記載モルフの記載",
+    "authors": [
+      "香川清彦",
+      "稲泉三丸",
+      "高橋滋"
+    ],
+    "year": "2000",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "44",
+    "issue": "3",
+    "pages": "183–187",
+    "doi": "10.1303/jjaez.2000.183",
+    "url": "https://doi.org/10.1303/jjaez.2000.183",
+    "pageLinks": {
+      "pp.183–184": "https://www.jstage.jst.go.jp/article/jjaez/44/3/44_3_183/_pdf#page=1"
+    }
+  },
+  {
+    "key": "sugimoto-seino-2004-aphis-neospiraeae",
+    "type": "article",
+    "title": "ホザキシモツケを寄主とするアブラムシAphis neospiraeae Takahashiの個体変異と生活環",
+    "authors": [
+      "杉本俊一郎",
+      "清野芳典"
+    ],
+    "year": "2004",
+    "journal": "昆蟲ニューシリーズ",
+    "volume": "7",
+    "issue": "3",
+    "pages": "97–104",
+    "doi": "10.20848/kontyu.7.3_97",
+    "url": "https://doi.org/10.20848/kontyu.7.3_97",
+    "pageLinks": {
+      "pp.98,102–103": "https://www.jstage.jst.go.jp/article/kontyu/7/3/7_KJ00005496442/_pdf/-char/ja#page=2"
+    }
+  },
+  {
+    "key": "akimoto-1999-tetraneura",
+    "type": "article",
+    "title": "Host preference and galling success in closely related aphids, Tetraneura yezoensis and T. radicicola (Pemphigidae: Aphidoidea), associated with the Japanese elm",
+    "authors": [
+      "Shin-ichi Akimoto"
+    ],
+    "year": "1999",
+    "journal": "Applied Entomology and Zoology",
+    "volume": "34",
+    "issue": "1",
+    "pages": "31–38",
+    "doi": "10.1303/aez.34.31",
+    "url": "https://doi.org/10.1303/aez.34.31",
+    "pageLinks": {
+      "pp.31–33": "https://www.jstage.jst.go.jp/article/aez1966/34/1/34_1_31/_pdf#page=1"
+    }
+  },
+  {
+    "key": "sugimoto-2011-eutrichosiphum",
+    "type": "article",
+    "title": "Two new species of the genus Eutrichosiphum Essig et Kuwana (Hemiptera: Aphididae: Greenideinae) on Lithocarpus edulis (Fagaceae) from Japan",
+    "authors": [
+      "Shun'ichiro Sugimoto"
+    ],
+    "year": "2011",
+    "journal": "Insecta Matsumurana, New Series",
+    "volume": "67",
+    "pages": "23–32",
+    "url": "https://hdl.handle.net/2115/47451",
+    "pageLinks": {
+      "pp.23–24,31": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/47451/1/02%20Sugimoto1.pdf#page=10",
+      "pp.23–24,27,31": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/47451/1/02%20Sugimoto1.pdf#page=6"
+    }
+  },
+  {
+    "key": "miyazaki-1988-schizaphis",
+    "type": "article",
+    "title": "Schizaphis (Homoptera, Aphididae) of Japan with Descriptions of Two New Species",
+    "authors": [
+      "Masahisa Miyazaki"
+    ],
+    "year": "1988",
+    "journal": "昆蟲",
+    "volume": "56",
+    "issue": "1",
+    "pages": "21–34",
+    "url": "https://dl.ndl.go.jp/pid/10653578",
+    "pageLinks": {
+      "p.23": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10653578#page=3"
+    }
+  },
+  {
+    "key": "inouye-1939-conifer-aphids",
+    "type": "article",
+    "title": "On eight Conifer Aphids occurring in Hokkaido",
+    "authors": [
+      "Motonori Inouye"
+    ],
+    "year": "1939",
+    "journal": "Insecta matsumurana",
+    "volume": "13",
+    "issue": "4",
+    "pages": "132–142",
+    "url": "https://hdl.handle.net/2115/9421",
+    "pageLinks": {
+      "pp.135–137": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9421/13%284%29_p132-142.pdf#page=5"
     }
   },
 ];

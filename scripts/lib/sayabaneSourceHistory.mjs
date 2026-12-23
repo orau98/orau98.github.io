@@ -1,3 +1,4 @@
+import { projectExactBiologyPredecessor } from './citationBiologyHistory.mjs';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
@@ -26,6 +27,7 @@ for (const {table, before, after} of rekeys) {
 // For historical audit comparisons only: never project a modified or partial row.
 export function projectExactCitationPredecessor(row) {
   if (!row) return row;
+  row = projectExactBiologyPredecessor(row);
   const entry = byId.get(row.record_id);
   if (!entry) return row;
   const {__recordIndex, ...plain} = row;
