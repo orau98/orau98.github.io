@@ -649,7 +649,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "189",
     pages: "217-221",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj189.pdf#page=3",
     references: ["井上 (1996)"],
   },
   {
@@ -661,7 +661,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "204",
     pages: "57-59",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj204.pdf#page=1",
     references: ["井上寛,山中浩 (1999)"],
   },
   {
@@ -673,7 +673,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "201",
     pages: "5-6",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=5",
     references: ["越野誠一郎, 村瀬ますみ (1998)"],
   },
   {
@@ -685,7 +685,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "162",
     pages: "201",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj162.pdf#page=9",
     references: ["吉安裕 (1991)"],
   },
   {
@@ -697,7 +697,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "150",
     pages: "392-394",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj150.pdf#page=8",
     references: ["工藤 (1988)"],
   },
   {
@@ -721,7 +721,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "156",
     pages: "92",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=12",
     references: ["佐々木明夫 (1989)"],
   },
   {
@@ -733,7 +733,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "160",
     pages: "174-175",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj160.pdf#page=14",
     references: ["佐々木明夫 (1990)"],
   },
   {
@@ -745,7 +745,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "133",
     pages: "122",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=10",
     references: ["山本義丸 (1985)"],
   },
   {
@@ -769,7 +769,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "127",
     pages: "17-22",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj127.pdf#page=1",
     references: ["寺本憲之 (1984)"],
   },
   {
@@ -781,7 +781,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "163",
     pages: "215",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj163.pdf#page=7",
     references: ["小木広行 (1991)"],
   },
   {
@@ -793,7 +793,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "330",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=10",
     references: ["松浦 (1997)"],
   },
   {
@@ -805,7 +805,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "176",
     pages: "1-2",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj176.pdf#page=1",
     references: ["杉繁郎 (1994)"],
   },
   {
@@ -817,7 +817,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "157",
     pages: "122-123",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj157.pdf#page=26",
     references: ["杉繁郎, 山本光人 (1990)"],
   },
   {
@@ -841,7 +841,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "323-324",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=3",
     references: ["村瀬 (1997)"],
   },
   {
@@ -853,7 +853,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "191",
     pages: "255-256",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj191.pdf#page=1",
     references: ["村瀬ますみ (1996)"],
   },
   {
@@ -865,7 +865,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "198",
     pages: "381-382",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=5",
     references: ["村瀬ますみ (1998)"],
   },
   {
@@ -877,7 +877,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "327-329",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=7",
     references: ["大林, 竹内 (1997)"],
   },
   {
@@ -901,7 +901,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "192",
     pages: "275-279",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj192.pdf#page=3",
     references: ["中村正直・工藤広悦 (1997)"],
   },
   {
@@ -925,7 +925,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "183",
     pages: "128-129",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=14",
     references: ["富樫一次 (1995)"],
   },
   {
@@ -937,7 +937,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "178",
     pages: "44",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj178.pdf#page=12",
     references: ["木村正明 (1994)"],
   },
   {
@@ -949,7 +949,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "130",
     pages: "72-74",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj130.pdf#page=8",
     references: ["矢崎克己 (1985)"],
   },
   {
@@ -961,7 +961,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "180",
     pages: "76-81",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj180.pdf#page=12",
     references: ["裵良燮 (1994)"],
   },
   {
@@ -973,7 +973,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "114",
     pages: "217-220",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj114.pdf#page=5",
     references: ["増井武彦 (1982)"],
   },
   {
@@ -997,7 +997,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "150",
     pages: "397",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj150.pdf#page=13",
     references: ["吉安, 金野 (1988)"],
   },
   {
@@ -1009,7 +1009,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "148",
     pages: "355",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj148.pdf#page=3",
     references: ["吉安裕 (1988)"],
   },
   {
@@ -1021,7 +1021,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "156",
     pages: "91",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=11",
     references: ["吉安裕 (1989)"],
   },
   {
@@ -1045,7 +1045,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "118",
     pages: "290-291",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=10",
     references: ["行徳直己 (1982)"],
   },
   {
@@ -1057,7 +1057,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "140",
     pages: "231",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7",
     references: ["行徳直己 (1987)"],
   },
   {
@@ -1069,7 +1069,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "117",
     pages: "262",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj117.pdf#page=2",
     references: ["行徳直巳 (1982)"],
   },
   {
@@ -1081,7 +1081,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "133",
     pages: "121",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=9",
     references: ["佐々木明夫 (1985)"],
   },
   {
@@ -1093,7 +1093,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "137",
     pages: "185",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=9",
     references: ["佐々木明夫 (1986)"],
   },
   {
@@ -1117,7 +1117,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "148",
     pages: "365",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj148.pdf#page=13",
     references: ["坂部元宏 (1988)"],
   },
   {
@@ -1129,7 +1129,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "152",
     pages: "26",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj152.pdf#page=10",
     references: ["山崎 (1989)"],
   },
   {
@@ -1141,7 +1141,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "107",
     pages: "99-100",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj107.pdf#page=1",
     references: ["小木広行 (1980)"],
   },
   {
@@ -1165,7 +1165,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "188",
     pages: "211",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj188.pdf#page=13",
     references: ["森展二 (1996)"],
   },
   {
@@ -1177,7 +1177,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "129",
     pages: "52",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=4",
     references: ["杉繁郎 (1984)"],
   },
   {
@@ -1201,7 +1201,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "203",
     pages: "51-52",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=11",
     references: ["杉繁郎・川原進 (1999)"],
   },
   {
@@ -1225,7 +1225,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "128",
     pages: "46",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=14",
     references: ["船越進太郎 (1984)"],
   },
   {
@@ -1237,7 +1237,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "131",
     pages: "86",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=6",
     references: ["大野正男 (1985)"],
   },
   {
@@ -1249,7 +1249,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "132",
     pages: "107",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj132.pdf#page=11",
     references: ["大和田守 (1985)"],
   },
   {
@@ -1273,7 +1273,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "118",
     pages: "290",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=10",
     references: ["中村正直 (1982)"],
   },
   {
@@ -1285,7 +1285,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "122",
     pages: "352",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj122.pdf#page=8",
     references: ["中村正直 (1983)"],
   },
   {
@@ -1297,7 +1297,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "186",
     pages: "178",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj186.pdf#page=12",
     references: ["中村正直 (1995)"],
   },
   {
@@ -1309,7 +1309,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "135",
     pages: "155-157",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj135.pdf#page=11",
     references: ["中村正直, 中本英一 (1986)"],
   },
   {
@@ -1321,7 +1321,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "143",
     pages: "276-277",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=4",
     references: ["中島秀雄 (1987)"],
   },
   {
@@ -1333,7 +1333,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "123",
     pages: "363",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj123.pdf#page=3",
     references: ["町島佳幸 (1983)"],
   },
   {
@@ -1393,7 +1393,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "141",
     pages: "245-252",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj141.pdf#page=5",
     references: ["楠祐一 (1987)"],
   },
   {
@@ -1429,7 +1429,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "151",
     pages: "14-15",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj151.pdf#page=14",
     references: ["福田彰 (1989)"],
   },
   {
@@ -1441,7 +1441,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "103",
     pages: "35-36",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj103.pdf#page=1",
     references: ["矢崎克己 (1979)"],
   },
   {
