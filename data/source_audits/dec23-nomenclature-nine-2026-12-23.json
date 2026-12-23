@@ -1,0 +1,790 @@
+[
+  {
+    "id": "species-H779",
+    "before": {
+      "insect_id": "species-H779",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Chrysomelinae",
+      "subfamily_jp": "ハムシ亜科",
+      "tribe": "Chrysomelini",
+      "tribe_jp": "",
+      "genus": "Paropsides",
+      "subgenus": "",
+      "species": "soriculata",
+      "subspecies": "",
+      "author": "Swartz",
+      "year": "1808",
+      "japanese_name": "ヤマトヨダンハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Paropsides soriculata Swartz, 1808",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。"
+    },
+    "after": {
+      "insect_id": "species-H779",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Chrysomelinae",
+      "subfamily_jp": "ハムシ亜科",
+      "tribe": "Chrysomelini",
+      "tribe_jp": "",
+      "genus": "Paropsides",
+      "subgenus": "",
+      "species": "soriculata",
+      "subspecies": "",
+      "author": "(Swartz)",
+      "year": "1808",
+      "japanese_name": "ヤマトヨダンハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Paropsides soriculata (Swartz, 1808)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。"
+    },
+    "delta": {
+      "author": {
+        "before": "Swartz",
+        "after": "(Swartz)"
+      },
+      "scientific_name": {
+        "before": "Paropsides soriculata Swartz, 1808",
+        "after": "Paropsides soriculata (Swartz, 1808)"
+      }
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0067",
+          "insect_id": "species-H779",
+          "plant_name": "ヤマナシ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-hhb-audit-20260712-0068",
+          "insect_id": "species-H779",
+          "plant_name": "アオナシ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-hhb-audit-20260712-0030",
+          "insect_id": "species-H779",
+          "note_type": "出現時期",
+          "content": "5〜9月",
+          "reference": "ハムシハンドブック",
+          "page": "47",
+          "year": "2014"
+        }
+      ]
+    },
+    "technical_route": {
+      "oldSlug": "paropsides-soriculata-swartz-1808",
+      "newSlug": "paropsides-soriculata",
+      "names": [
+        "Paropsides soriculata Swartz, 1808",
+        "Paropsides soriculata"
+      ]
+    },
+    "type": "leafbeetle",
+    "primaryEvidence": {
+      "source": {
+        "original": "https://www.biodiversitylibrary.org/page/52042501",
+        "image": "https://archive.org/download/synonymiainsecto122scho/page/246.jpg",
+        "page": 246,
+        "observation": "Original genus heading CHRYSOMELA, item58 Soriculata, footnote description Chrys. soriculata, signed SWARTZ; China stated. Collected among dried tea leaves, not feeding.",
+        "modern": "Cho & An 2020 https://doi.org/10.25221/fee.404.1 p14 uses Paropsides soriculata (Swartz,1808). Paropsides Motschulsky1860 p192. ICZN Art51.3 requires parentheses upon changed genus."
+      },
+      "scope": "Only authority punctuation, no identity merge with H780. Both mirrors exact verified, parent to crosscheck previous candidate ledgers/current production. Existing URLs generated from genus/species unchanged; no changes performed."
+    }
+  },
+  {
+    "id": "species-H794",
+    "before": {
+      "insect_id": "species-H794",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Chrysomelinae",
+      "subfamily_jp": "ハムシ亜科",
+      "tribe": "Chrysomelini",
+      "tribe_jp": "",
+      "genus": "Prasocuris",
+      "subgenus": "",
+      "species": "phelloandrii",
+      "subspecies": "",
+      "author": "(Linnaeus)",
+      "year": "1758",
+      "japanese_name": "キスジホソハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Prasocuris phelloandrii (Linnaeus, 1758)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H794",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Chrysomelinae",
+      "subfamily_jp": "ハムシ亜科",
+      "tribe": "Chrysomelini",
+      "tribe_jp": "",
+      "genus": "Prasocuris",
+      "subgenus": "",
+      "species": "phellandrii",
+      "subspecies": "",
+      "author": "(Linnaeus)",
+      "year": "1758",
+      "japanese_name": "キスジホソハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Prasocuris phellandrii (Linnaeus, 1758)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "species": {
+        "before": "phelloandrii",
+        "after": "phellandrii"
+      },
+      "scientific_name": {
+        "before": "Prasocuris phelloandrii (Linnaeus, 1758)",
+        "after": "Prasocuris phellandrii (Linnaeus, 1758)"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "technical_route": {
+      "oldSlug": "prasocuris-phelloandrii",
+      "newSlug": "prasocuris-phellandrii",
+      "names": [
+        "Prasocuris phelloandrii (Linnaeus, 1758)",
+        "Prasocuris phelloandrii"
+      ]
+    },
+    "type": "leafbeetle",
+    "primaryEvidence": {
+      "source": "https://archive.org/download/mobot31753000798865/page/376.jpg",
+      "image": "Linnaeus 1758, Systema Naturae 10th, p. 376 item 69 Chrysomela Phellandrii; visually confirmed no o; source image also says habitat Phellandrio aquatico, not domestic explicit feeding.",
+      "scope": "https://japanesebeetles.jimdofree.com/目録/134-ハムシ科/134-1-ハムシ亜科/ repeats erroneous phelloandrii, Hokkaido; 2019 Hokkaido red list changed phellandrii to phelloandrii; no distinct name under same author/date. Current global taxonomic sources use phellandrii. Japanese identity may differ; spelling correction only, no distribution or food reassignment."
+    }
+  },
+  {
+    "id": "species-H900",
+    "before": {
+      "insect_id": "species-H900",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Luperini",
+      "tribe_jp": "",
+      "genus": "Calmicrus",
+      "subgenus": "",
+      "species": "akkoae",
+      "subspecies": "",
+      "author": "Chûjô",
+      "year": "1954",
+      "japanese_name": "ヒメルリヒゲナガハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Calmicrus akkoae Chûjô, 1954",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H900",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Luperini",
+      "tribe_jp": "",
+      "genus": "Calomicrus",
+      "subgenus": "",
+      "species": "akkoae",
+      "subspecies": "",
+      "author": "Chûjô",
+      "year": "1954",
+      "japanese_name": "ヒメルリヒゲナガハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Calomicrus akkoae Chûjô, 1954",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "genus": {
+        "before": "Calmicrus",
+        "after": "Calomicrus"
+      },
+      "scientific_name": {
+        "before": "Calmicrus akkoae Chûjô, 1954",
+        "after": "Calomicrus akkoae Chûjô, 1954"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "technical_route": {
+      "oldSlug": "calmicrus-akkoae-chujo-1954",
+      "newSlug": "calomicrus-akkoae-chujo-1954",
+      "names": [
+        "Calmicrus akkoae Chûjô, 1954",
+        "Calmicrus akkoae"
+      ]
+    },
+    "type": "leafbeetle",
+    "primaryEvidence": {
+      "source": "Chûjô 1954 Transactions of the Shikoku Entomological Society 4(4) p53 (PDF p3), heading and Fig1 both Calomicrus akkoae sp. nov.; November 1954. Image verified. Official society archive https://drive.google.com/file/d/1XMIZfhzG5k8UtUP0Mh6Pb5H81z5cgIVl/view; p55 type series localities (Honshu, Shikoku, Kyushu) also verified.",
+      "scope": "Pure correction of misspelt historical original genus Calmicrus → Calomicrus; accepted genus Taphinellina/Charaea held. Source old ID H900 no host or general notes, H343 current accepted ID unchanged. Technical old route preserve separately. No production action."
+    }
+  },
+  {
+    "id": "species-H941",
+    "before": {
+      "insect_id": "species-H941",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Euryopini",
+      "tribe_jp": "",
+      "genus": "Colasposoma",
+      "subgenus": "",
+      "species": "auripenne",
+      "subspecies": "",
+      "author": "(Motschulsky)",
+      "year": "1860",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Colasposoma auripenne (Motschulsky, 1860)",
+      "synonyms": "",
+      "changes_since_standard": "Colasposoma oberthuri Jacoby, 1896",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H941",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Eumolpinae",
+      "subfamily_jp": "サルハムシ亜科",
+      "tribe": "Euryopini",
+      "tribe_jp": "",
+      "genus": "Colasposoma",
+      "subgenus": "",
+      "species": "auripenne",
+      "subspecies": "",
+      "author": "Motschulsky",
+      "year": "1860",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Colasposoma auripenne Motschulsky, 1860",
+      "synonyms": "",
+      "changes_since_standard": "Colasposoma oberthuri Jacoby, 1896",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "author": {
+        "before": "(Motschulsky)",
+        "after": "Motschulsky"
+      },
+      "scientific_name": {
+        "before": "Colasposoma auripenne (Motschulsky, 1860)",
+        "after": "Colasposoma auripenne Motschulsky, 1860"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "technical_route": {
+      "oldSlug": "colasposoma-auripenne",
+      "newSlug": "colasposoma-auripenne-motschulsky-1860",
+      "names": [
+        "Colasposoma auripenne (Motschulsky, 1860)",
+        "Colasposoma auripenne"
+      ]
+    },
+    "type": "leafbeetle",
+    "primaryEvidence": {
+      "source": "Motschulsky 1860 Reisen und Forschungen im Amur-Lande Bd2 p179 original image https://archive.org/download/reisenundforschu02schr/page/179.jpg. Original combination Colasposoma auripennis Mötsch. Type locality East Indies. Generic combination unchanged; auripenne is neuter gender corrected form, no author parentheses. Medvedev2007 lectotype original revision REJ15(4)409–417 p416 lists Colasposoma auripenne Motschulsky,1860 synonym viridicoeruleum, treating genus unchanged https://kmkjournals.com/upload/PDF/REJ/15/ent15_4_409_417%20%28Medvedev%29.pdf#page=8",
+      "scope": "Historical name author parentheses only; no accepted name selection or synonym merge. Existing H941 host/general rows preserved. Parent duplicate check required."
+    }
+  },
+  {
+    "id": "species-H971",
+    "before": {
+      "insect_id": "species-H971",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Cryptocephalinae",
+      "subfamily_jp": "ツツハムシ亜科",
+      "tribe": "Cryptocephalini",
+      "tribe_jp": "",
+      "genus": "Cryptocephalus",
+      "subgenus": "",
+      "species": "pumilo",
+      "subspecies": "",
+      "author": "Suffrian",
+      "year": "1854",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Cryptocephalus pumilo Suffrian, 1854",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-H971",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Cryptocephalinae",
+      "subfamily_jp": "ツツハムシ亜科",
+      "tribe": "Cryptocephalini",
+      "tribe_jp": "",
+      "genus": "Cryptocephalus",
+      "subgenus": "",
+      "species": "pumilio",
+      "subspecies": "",
+      "author": "Suffrian",
+      "year": "1854",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Cryptocephalus pumilio Suffrian, 1854",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "species": {
+        "before": "pumilo",
+        "after": "pumilio"
+      },
+      "scientific_name": {
+        "before": "Cryptocephalus pumilo Suffrian, 1854",
+        "after": "Cryptocephalus pumilio Suffrian, 1854"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "technical_route": {
+      "oldSlug": "cryptocephalus-pumilo-suffrian-1854",
+      "newSlug": "cryptocephalus-pumilio-suffrian-1854",
+      "names": [
+        "Cryptocephalus pumilo Suffrian, 1854",
+        "Cryptocephalus pumilo"
+      ]
+    },
+    "type": "leafbeetle",
+    "primaryEvidence": {
+      "source": "Suffrian 1854 Linnaea entomologica 9 p139, item107, original image PDF p143 reads Cr. pumilio m., https://archive.org/download/bub_gb_cZ4-AAAAcAAJ/bub_gb_cZ4-AAAAcAAJ.pdf#page=143 . Weise1895 Deutsche entomologische Zeitschrift p58 cites type Cryptocephalus pumilio, modern Melixanthus pumilio accepted. 2025 Rishiri study alternates pumilo/pumilio, no reason to reproduce lost i. Simple correction to historical epithet, not genus transfer.",
+      "scope": "Historical record H971 only. Preserve old route as technical alias if accepted. Parent duplicate and latest main check required; no production."
+    }
+  },
+  {
+    "id": "species-21733",
+    "before": {
+      "insect_id": "species-21733",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Chrysochroinae",
+      "subfamily_jp": "ルリタマムシ亜科",
+      "tribe": "Poecilonotini",
+      "tribe_jp": "",
+      "genus": "Scintillatrix",
+      "subgenus": "",
+      "species": "pretiosa",
+      "subspecies": "bellula",
+      "author": "(Lewis)",
+      "year": "1892",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Scintillatrix pretiosa bellula (Lewis, 1892)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-21733",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Chrysochroinae",
+      "subfamily_jp": "ルリタマムシ亜科",
+      "tribe": "Poecilonotini",
+      "tribe_jp": "",
+      "genus": "Scintillatrix",
+      "subgenus": "",
+      "species": "pretiosa",
+      "subspecies": "bellula",
+      "author": "(Lewis)",
+      "year": "1893",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Scintillatrix pretiosa bellula (Lewis, 1893)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "year": {
+        "before": "1892",
+        "after": "1893"
+      },
+      "scientific_name": {
+        "before": "Scintillatrix pretiosa bellula (Lewis, 1892)",
+        "after": "Scintillatrix pretiosa bellula (Lewis, 1893)"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "technical_route": {
+      "oldSlug": "scintillatrix-pretiosa-bellula",
+      "newSlug": "scintillatrix-pretiosa-bellula",
+      "names": [
+        "Scintillatrix pretiosa bellula (Lewis, 1892)",
+        "Scintillatrix pretiosa bellula"
+      ]
+    },
+    "type": "beetle",
+    "primaryEvidence": {
+      "source": "https://doi.org/10.1111/j.1096-3642.1893.tb02486.x",
+      "image": "https://archive.org/download/biostor-283885/biostor-283885.pdf",
+      "evidence": "Lewis (1893) p329 Poecilonota bellula sp. n.; Junsai, Yezo Aug 1880.",
+      "date": "Original p327 explicitly read 17 Nov 1892, publisher issue May 1893, not publication 1892."
+    }
+  },
+  {
+    "id": "species-21757",
+    "before": {
+      "insect_id": "species-21757",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "tibialis",
+      "subspecies": "",
+      "author": "Lewis",
+      "year": "1892",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus tibialis Lewis, 1892",
+      "synonyms": "Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940; Agrilus tibialis Lewis, 1892; Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "after": {
+      "insect_id": "species-21757",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "tibialis",
+      "subspecies": "",
+      "author": "Lewis",
+      "year": "1893",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus tibialis Lewis, 1893",
+      "synonyms": "Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940; Agrilus tibialis Lewis, 1892; Agrilus tibialis Lewis, 1893; Agrilus friebi ainu Miwa & Chûjô, 1940",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    },
+    "delta": {
+      "year": {
+        "before": "1892",
+        "after": "1893"
+      },
+      "scientific_name": {
+        "before": "Agrilus tibialis Lewis, 1892",
+        "after": "Agrilus tibialis Lewis, 1893"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "technical_route": {
+      "oldSlug": "agrilus-tibialis-lewis-1892",
+      "newSlug": "agrilus-tibialis-lewis-1893",
+      "names": [
+        "Agrilus tibialis Lewis, 1892",
+        "Agrilus tibialis"
+      ]
+    },
+    "type": "beetle",
+    "primaryEvidence": {
+      "source": "https://doi.org/10.1111/j.1096-3642.1893.tb02486.x",
+      "image": "https://archive.org/download/biostor-283885/biostor-283885.pdf",
+      "evidence": "Lewis (1893) actual p335 Agrilus tibialis sp. n.; Junsai/Sapporo (not p334 as atlas index).",
+      "date": "Original p327 explicitly read 17 Nov 1892, publisher issue May 1893, not publication 1892."
+    }
+  },
+  {
+    "id": "species-10137",
+    "before": {
+      "insect_id": "species-10137",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Aphanisticini",
+      "tribe_jp": "",
+      "genus": "Paracylindromorphus",
+      "subgenus": "",
+      "species": "japanensis",
+      "subspecies": "",
+      "author": "E. Saunders",
+      "year": "1873",
+      "japanese_name": "ホソツツタマムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Paracylindromorphus japanensis E. Saunders, 1873",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-10137",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Aphanisticini",
+      "tribe_jp": "",
+      "genus": "Paracylindromorphus",
+      "subgenus": "",
+      "species": "japanensis",
+      "subspecies": "",
+      "author": "(E. Saunders)",
+      "year": "1873",
+      "japanese_name": "ホソツツタマムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Paracylindromorphus japanensis (E. Saunders, 1873)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "delta": {
+      "author": {
+        "before": "E. Saunders",
+        "after": "(E. Saunders)"
+      },
+      "scientific_name": {
+        "before": "Paracylindromorphus japanensis E. Saunders, 1873",
+        "after": "Paracylindromorphus japanensis (E. Saunders, 1873)"
+      }
+    },
+    "linked": {
+      "hostplants": [
+        {
+          "record_id": "hostplant-004681",
+          "insect_id": "species-10137",
+          "plant_name": "ススキ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": "カヤはススキを指す（ススキ（カヤ）と本文明記）"
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-tamamushi-10137-ecology-7f33be5868e4",
+          "insect_id": "species-10137",
+          "note_type": "生態情報",
+          "content": "5〜7月頃に平野部から中山間地域の広い河川敷やマツなどの疎林に現れ、ススキ（カヤ）などのイネ科植物あるいはその周辺の葉上で採集されるが産地は局所的である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        {
+          "record_id": "note-tamamushi-10137-emergence-6d85510f2806",
+          "insect_id": "species-10137",
+          "note_type": "出現時期",
+          "content": "5~7月頃",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        }
+      ]
+    },
+    "technical_route": {
+      "oldSlug": "paracylindromorphus-japanensis-e-saunders-1873",
+      "newSlug": "paracylindromorphus-japanensis",
+      "names": [
+        "Paracylindromorphus japanensis E. Saunders, 1873",
+        "Paracylindromorphus japanensis"
+      ]
+    },
+    "type": "beetle",
+    "primaryEvidence": {
+      "source": "https://doi.org/10.1111/j.1096-3642.1873.tb01672.x",
+      "image": "https://archive.org/download/biostor-283952/biostor-283952.pdf",
+      "evidence": "Saunders 1873 original printed p519 PDF11 Cylindromorphus japanensis E.S.; 2013 Japanese Buprestidae book pp163,191 cites changed genus Paracylindromorphus and author in parentheses; ICZN 51.3 generic combination changed. No species name/genus change."
+    }
+  },
+  {
+    "id": "species-21747",
+    "before": {
+      "insect_id": "species-21747",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "betuleti",
+      "subspecies": "",
+      "author": "(Retzburg)",
+      "year": "1867",
+      "japanese_name": "ツヤケシアサギナガタマムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus betuleti (Retzburg, 1867)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。"
+    },
+    "after": {
+      "insect_id": "species-21747",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "betuleti",
+      "subspecies": "",
+      "author": "(Ratzeburg)",
+      "year": "1837",
+      "japanese_name": "ツヤケシアサギナガタマムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus betuleti (Ratzeburg, 1837)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。"
+    },
+    "delta": {
+      "author": {
+        "before": "(Retzburg)",
+        "after": "(Ratzeburg)"
+      },
+      "year": {
+        "before": "1867",
+        "after": "1837"
+      },
+      "scientific_name": {
+        "before": "Agrilus betuleti (Retzburg, 1867)",
+        "after": "Agrilus betuleti (Ratzeburg, 1837)"
+      }
+    },
+    "linked": {
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-tamamushi-21747-emergence-8fb30a753892",
+          "insect_id": "species-21747",
+          "note_type": "出現時期",
+          "content": "6月",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        {
+          "record_id": "note-tamamushi-21747-ecology-62badc3485d0",
+          "insect_id": "species-21747",
+          "note_type": "生態情報",
+          "content": "6月に、シラカバのスウィーピングで採集されているが少ない。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        }
+      ]
+    },
+    "technical_route": {
+      "oldSlug": "agrilus-betuleti",
+      "newSlug": "agrilus-betuleti",
+      "names": [
+        "Agrilus betuleti (Retzburg, 1867)",
+        "Agrilus betuleti"
+      ]
+    },
+    "type": "beetle",
+    "primaryEvidence": {
+      "source": "J.T.C. Ratzeburg Die Forst-Insecten, Erster Theil Die Käfer, Berlin 1837",
+      "image": [
+        "https://archive.org/download/10231777bsb/page/n6/mode/1up",
+        "https://archive.org/download/10231777bsb/page/n80/mode/1up"
+      ],
+      "evidence": "14. B. Betuleti. Birken-Prachtkäfer (Taf. II. Fig. 4.). Author explicitly coined name due beetles repeatedly occurring on young birch; not direct feeding. Cover explicitly Ratzeburg and 1837.",
+      "modern": "Jendek 2016 p9–10 https://doi.org/10.12976/jib/2016.4.2 (Ratzeburg, 1837), Jendek 1995 https://www.zobodat.at/pdf/KOR_65_1995_0171-0178.pdf (Ratzeburg, 1837)."
+    }
+  }
+]
