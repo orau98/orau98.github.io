@@ -3,6 +3,7 @@
 import crypto from 'node:crypto';
 import { kamikiriNoteHistory } from './lib/decemberNoteHistory.mjs';
 import fs from 'node:fs';
+import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -717,7 +718,7 @@ const insects = readCsv(INSECTS_PATH, [
   'species',
   'scientific_name',
 ]);
-const insectsById = new Map(insects.map((row) => [clean(row.insect_id), row]));
+const insectsById = new Map(insects.map((row) => [clean(row.insect_id), priorNextInsect(row)]));
 for (const audit of auditsByInsectId.values()) {
   const insect = insectsById.get(audit.insect_id);
   if (!insect && audit.decision === MERGED_DUPLICATE_DECISION) continue;

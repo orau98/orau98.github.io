@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import Papa from 'papaparse';
 
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
+import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_ROOT = process.env.KAMIKIRI_COMPREHENSIVE_DATA_ROOT
@@ -160,7 +161,7 @@ function validateTaxonIdentities(audit) {
     .filter((action) => action.op === 'update_insect' && action.before && action.after)
     .map((action) => [action.insect_id, action]));
   for (const action of [...audit.actions, ...audit.metadata_cleanup_actions]) {
-    const insect = byId.get(action.insect_id);
+    const insect = priorNextInsect(byId.get(action.insect_id));
     if (!insect) throw new Error(`${action.action_id}: current insect is missing`);
     const matchesCurrent = insect.japanese_name === action.current_japanese_name
       && insect.scientific_name === action.current_scientific_name;
