@@ -259,8 +259,19 @@ function followingOriginalNoteLedger() {
   assert.equal(new Set(ledger.changes.map(c=>c.id)).size,14);
   return ledger.changes;
 }
+function additionalOriginalNoteLedger() {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/additional-original-general_notes-2026-12-23.json',import.meta.url));
+  assert.equal(sha(raw),'3d6d1053a7922bba5ce1d95cf0bb01d233d4d3c0bd54c270bf788072c3fa62ea','Additional original note ledger changed');
+  const ledger=JSON.parse(raw);
+  assert.equal(ledger.base_commit,'06c02e8e0961b0534809b9a7434b231c58c8a457');
+  assert.deepEqual(ledger.counts,{modified:2,removed:0});
+  assert.equal(ledger.changes.length,2);
+  assert.equal(new Set(ledger.changes.map(c=>c.id)).size,2);
+  return ledger.changes;
+}
 export function notesBeforeContinuingOriginal(current) {
-  const notes=restoreExactNextNotes(restoreExactNextNotes(current,followingOriginalNoteLedger()),nextOriginalNoteLedger());
+  const additional=restoreExactNextNotes(current,additionalOriginalNoteLedger());
+  const notes=restoreExactNextNotes(restoreExactNextNotes(additional,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
   assert.equal(sha(raw),'edee236d640ef6a5315e50f96848ff012ec1beb9406a414b333184ae635434d7','Continuing original note ledger changed');
   const ledger=JSON.parse(raw);
@@ -483,9 +494,18 @@ export function butterflyNoteHistory(rows) {
     '03dc85579e809355da9727ff4e970a2b8921a2bb9136b3dbf161355e817487d6', // baseline (249)
   ]);
   if (historic.has(fingerprint)) return null;
-  assert.equal(fingerprint, 'c570b171e752c2c1623f9b1ad278f1f6555652df15aed92c555e4502d4c8b9d5',
+  // A source-verified successor moved one butterfly note and corrected its
+  // source page and text. Authenticate the exact new row before reversing it
+  // solely for the sealed historical population checks.
+  const additional = additionalOriginalNoteLedger().filter(c => c.after.reference === '日本産蝶類標準図鑑');
+  assert.equal(additional.length,1);
+  assert.equal(additional[0].id,'note-1005174');
+  assert.deepEqual(notes.get(additional[0].id),additional[0].after,
     'Butterfly guide population drifted or mixes historical and current records');
-  const stage = verifyBatch('bt250', loadBatch('bt250'), notes);
+  const prior=restoreExactNextNotes(notes,additional);
+  assert.equal(population(prior), 'c570b171e752c2c1623f9b1ad278f1f6555652df15aed92c555e4502d4c8b9d5',
+    'Butterfly guide population drifted or mixes historical and current records');
+  const stage = verifyBatch('bt250', loadBatch('bt250'), prior);
   assert.equal(population(stage.prior), '3ab5bfb2c2fb17b7099874410efbbd0004dd8689bb5fa237cd6364260ac2d5c0');
   return stage;
 }
