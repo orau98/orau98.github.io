@@ -1100,6 +1100,7 @@ const HostPlantList = ({
         detail.order,
         detail.orderLatin,
         ...aliases,
+        ...(detail.ambiguousAliases || []),
       ].map((value) => String(value || "").toLowerCase());
     });
 

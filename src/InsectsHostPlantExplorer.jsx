@@ -1556,7 +1556,7 @@ const InsectsHostPlantExplorer = memo(
           if (name) plantNameSet.add(name);
         });
         Object.entries(plantDetails || {}).forEach(([name, detail]) => {
-          if (name && (detail?.profile || detail?.floraOccurrences?.length)) plantNameSet.add(name);
+          if (name && (detail?.profile || detail?.floraOccurrences?.length || detail?.ambiguousAliases?.length)) plantNameSet.add(name);
         });
         const plantNames = Array.from(plantNameSet);
 
@@ -1610,6 +1610,12 @@ const InsectsHostPlantExplorer = memo(
             getMatchScore(plant),
             getMatchScore(detail.scientificName),
             ...aliases.map((alias) => getMatchScore(alias)),
+            // A matching historical name must be discoverable on the five-item
+            // mobile suggestions list, but never outrank its exact standard name.
+            ...(detail.ambiguousAliases || []).map((alias) => {
+              const score = getMatchScore(alias);
+              return score === 500 ? 400 : score === 350 ? 300 : score === 200 ? 100 : 0;
+            }),
           );
 
           // 画像URL解決・パス生成はマッチした候補に対してのみ行う

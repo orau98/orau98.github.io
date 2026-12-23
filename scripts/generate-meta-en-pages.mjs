@@ -1298,7 +1298,7 @@ async function generateEnglishMetaPages() {
   Object.keys(insectsByType).forEach((type) => ensureDir(path.join(EN_META_DIR, type)));
   ensureDir(path.join(EN_META_DIR, 'plant'));
   const photoProfileNames = Object.keys(plantDetails).filter((name) =>
-    plantDetails[name]?.floraOccurrences?.length || getPlantImageFiles(name, plantDetails[name], allPlantImages).length > 0,
+    plantDetails[name]?.floraOccurrences?.length || plantDetails[name]?.ambiguousAliases?.length || getPlantImageFiles(name, plantDetails[name], allPlantImages).length > 0,
   );
   const { plantRecords, aliasToCanonical } = buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, photoProfileNames);
 

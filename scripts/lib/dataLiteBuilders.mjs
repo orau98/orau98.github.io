@@ -189,6 +189,7 @@ export function collectPlantPageNames(hostPlantsMap = {}, plantDetails = {}, add
     // isIndexablePlantProfile, so short profiles keep a stable noindex URL.
     // 採集だけの植物も、従来の植物URLを失わない。
     .filter(([, detail]) => detail?.floraOccurrences?.length || detail?.collectionInsects?.length
+      || detail?.ambiguousAliases?.length
       || [detail?.profile, ...(detail?.additionalProfiles || [])]
       .some((profile) => cleanString(profile?.distinguishingFeatures)))
     .map(([name]) => name);
@@ -412,6 +413,19 @@ const profileOnlyYListNames = new Map([
   ['タカネヒゴタイ', 'Saussurea kaimontana'], // ID 26536; ibid. p.512 no.29
 ]);
 
+// Distinct standard headings verified from original floras. A historical alias
+// used by another taxon remains a search term, never a canonical relation key.
+// Keep the source snapshot intact; these are exact display-resolution pairs.
+const reviewedStandardNameCollisions = [
+  ['チシャノキ', 'Ehretia acuminata var. obovata', 'エゴノキ', 'Styrax japonicus'],
+  ['ハイノキ', 'Symplocos myrtacea', 'クロバイ', 'Symplocos prunifolia'],
+  ['サワアザミ', 'Cirsium yezoense', 'キセルアザミ', 'Cirsium sieboldii'],
+  ['チョウジザクラ', 'Cerasus apetala var. tetsuyae', 'フジモドキ', 'Daphne genkwa'],
+  ['チゴザサ', 'Isachne globosa', 'シマダケ', 'Pleioblastus variegatus'],
+  ['ユウガオ', 'Lagenaria siceraria var. hispida', 'ヨルガオ', 'Ipomoea alba'],
+  ['グミモドキ', 'Croton cascarilloides', 'カラサイカチモドキ', 'Prinsepia sinensis'],
+];
+
 const resolveProfileAliases = (lite, profiles) => {
   // Require two substantive, independently named profiles in the same
   // source and two matching species-level YList names. Do not generalize
@@ -441,6 +455,20 @@ const resolveProfileAliases = (lite, profiles) => {
     if (!Array.isArray(detail?.aliases)) continue;
     const aliases = detail.aliases.filter((alias) => !conflicts(alias, target));
     if (aliases.length !== detail.aliases.length) plants[target] = { ...detail, aliases };
+  }
+  for (const [name, nameScientific, target, targetScientific] of reviewedStandardNameCollisions) {
+    const raw = lite.plants?.[name];
+    const oldTarget = lite.plants?.[target];
+    // Do not apply a name-only override to a changed or incomplete input.
+    if (raw?.scientificName !== nameScientific || oldTarget?.scientificName !== targetScientific
+      || lite.aliasToCanonical?.[name] !== target || !oldTarget.aliases?.includes(name)) continue;
+    delete aliasToCanonical[name];
+    const targetDetail = plants[target];
+    plants[target] = {
+      ...targetDetail,
+      aliases: (targetDetail.aliases || []).filter((alias) => alias !== name),
+      ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
+    };
   }
   return { ...lite, plants, aliasToCanonical };
 };
@@ -628,6 +656,9 @@ function applyYListTaxonomy({ plantDetailsRaw, aliasToCanonical, ylistPlants }) 
       if (scientificName) {
         detail.genus = scientificName.split(/\s+/)[0] || '';
       }
+      // These historic homonyms are discoverable by search but may not be
+      // used for relationships, canonical aliases, route redirects or images.
+      if (yDetail.ambiguousAliases?.length) detail.ambiguousAliases = yDetail.ambiguousAliases;
       (yDetail.aliases || []).forEach((alias) => {
         const trimmedAlias = cleanString(alias);
         if (!trimmedAlias || !isUnambiguousPlantAlias(trimmedAlias)) return;
@@ -673,6 +704,7 @@ function serializePlantDetails(plantDetailsRaw, collectedInsects, collectionType
         ? { collectionObservationTypes: [...collectionTypes.get(name)].sort() } : {}),
       ...(additionalProfiles.length > 0 ? { additionalProfiles } : {}),
       aliases,
+      ...(detail.ambiguousAliases?.length ? { ambiguousAliases: detail.ambiguousAliases } : {}),
     };
   });
   return plantDetails;
@@ -691,6 +723,14 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
   const { hostPlantsMap, deadLeafPlants, collectedInsects, collectionTypes } = indexInsectPlants(allInsects, context);
   attachPlantProfiles(plantProfiles, context);
   attachFloraOccurrences(floraOccurrences, context);
+  // The old published シマダケ page existed solely because two raw チゴザサ
+  // host rows were routed to it. Keep that already-published valid taxon's URL
+  // and search identity without inventing a profile or any relationship.
+  // Do not create new taxonomy-only pages for the other unrepresented aliases.
+  if (context.plantDetailsRaw.チゴザサ
+    && context.ylistPlants.シマダケ?.ambiguousAliases?.includes('チゴザサ')) {
+    context.ensureDetail('シマダケ');
+  }
   applyYListTaxonomy(context);
 
   return {
