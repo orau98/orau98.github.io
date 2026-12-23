@@ -18,7 +18,7 @@ function check(c,row){
  assert.deepEqual(getPublicHostPlantEvidenceNotes([{notes:row.notes,name:row.plant_name,recordId:row.record_id}]),row.notes.split(' / '),c.id+' all source-specific evidence remains visible');
 }
 test('nine independent original-evidence corrections only, three unnecessary attribution edits held, prior page link retained',()=>{
- assert.equal(createHash('sha256').update(raw).digest('hex'),'7827f8cbbf3e28ded691c31926fc0e131548b3fbd6a6ebe6176ba80bf2c573b8');
+ assert.equal(createHash('sha256').update(raw).digest('hex'),'c8ec877ee1ea025311e125e1d2789258a192034b96365d67510a1272e7bd983f');
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
  assert.equal(fixture.changes.length,9);
  const byId=new Map(rows.map(r=>[r.record_id,r]));assert.equal(rows.length,byId.size);
@@ -28,6 +28,7 @@ test('nine independent original-evidence corrections only, three unnecessary att
  }
  for(const c of fixture.holds)assert.deepEqual(byId.get(c.id),c.row);
  const corrected=byId.get('hostplant-913401');assert.match(corrected.notes,/1996年11月6日/);assert.doesNotMatch(corrected.notes,/11月16日/);
+ const evidence=fixture.changes.find(c=>c.id==='hostplant-913401').evidence;assert.match(evidence,/1996年11月6日/);assert.doesNotMatch(evidence,/11月16日/);
  const leaf=byId.get('host-literature2-20261201-022');assert.equal(leaf.reference,'yoshiyasu-2014-anania pp. 146-147');assert.equal(leaf.plant_part,'葉');
 });
 test('only exact supported wet dead-leaf role changes, no speculative reclassification of collected larvae',()=>{
