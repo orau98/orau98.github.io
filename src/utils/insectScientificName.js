@@ -202,6 +202,11 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  "species-H478": {"names": ["Rhadinosa nigrocyanea (Motschulsky, 1861)"], "metaSlug": "rhadinosa-nigrocyanea"},
+  "species-H504": {"names": ["Fidia atra (Motschulsky, 1861)"], "metaSlug": "fidia-atra"},
+  "species-H513": {"names": ["Trichochrysea japana (Motschulsky, 1858)"], "metaSlug": "trichochrysea-japana"},
+  "species-H518": {"names": ["Abirus fortunei (Baly, 1864)"], "metaSlug": "abirus-fortunei"},
+  "species-H530": {"names": ["Colasposoma dauricum Mannerheim, 1849"], "metaSlug": "colasposoma-dauricum-mannerheim-1849"},
   "species-H824": { names: ["Schenklingia sauteri (Chen, 1933)"], metaSlug: "schenklingia-sauteri" },
   "species-H885": { names: ["Pyrrhalta nigricornis Ohno, 1961"], metaSlug: "pyrrhalta-nigricornis-ohno-1961" },
   "species-H711": { names: ["Oulema (Oulema) erichsoni (Suffrian, 1841)","Oulema (Oulema) erichsoni"], metaSlug: "oulema-oulema-erichsoni" },

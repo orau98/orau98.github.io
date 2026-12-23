@@ -160,9 +160,15 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja', onUnavailabl
   const [selectedImage, setSelectedImage] = useState(null);
   const [modalOpen, setModalOpen] = useState(false);
   const [mainImage, setMainImage] = useState(availableImages[0] || null);
+  const gallerySourceRef = useRef({ plantName, signature: JSON.stringify(availableImages) });
 
   useEffect(() => {
     const normalized = preparePlantGalleryImages(images, plantName);
+    const signature = JSON.stringify(normalized);
+    // A navigation rerender can rebuild the same array; do not close a photo
+    // when the source plant and all of its image records are unchanged.
+    if (gallerySourceRef.current.plantName === plantName && gallerySourceRef.current.signature === signature) return;
+    gallerySourceRef.current = { plantName, signature };
     setAvailableImages(normalized);
     setMainImage(normalized[0] || null);
     setSelectedImage(normalized[0] || null);
@@ -311,6 +317,14 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja', onUnavailabl
         images={availableImages}
         currentIndex={availableImages.findIndex(img => img.id === selectedImage?.id)}
         locale={locale}
+        onReopen={(newIndex) => {
+          const newImage = availableImages[newIndex];
+          if (newImage) {
+            setSelectedImage(newImage);
+            setMainImage(newImage);
+            setModalOpen(true);
+          }
+        }}
         onNavigate={(newIndex) => {
           const newImage = availableImages[newIndex];
           if (newImage) {

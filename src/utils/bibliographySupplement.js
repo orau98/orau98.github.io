@@ -88,7 +88,7 @@ export const additionalBibliography = [
     references: [
       "Sohn & Yen (2005) Epipleminae"
     ],
-    url: "https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=22"
+    url: "https://zoolstud.sinica.edu.tw/JournalsO/44/44-01-10.pdf#page=22"
   },
   {
     key: "hara-hokkaido-kususan",
@@ -420,6 +420,7 @@ export const additionalBibliography = [
     pages: "37-44",
     doi: "10.3897/zookeys.417.7167",
     url: "https://doi.org/10.3897/zookeys.417.7167",
+    pageLinks: {"pp. 39-41": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56697/7167-G-3-layout.pdf#page=4", "p. 41": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56697/7167-G-3-layout.pdf#page=6"},
   },
   {
     key: "sasaki-sato-2017-megoura",
@@ -433,6 +434,7 @@ export const additionalBibliography = [
     pages: "60-62",
     doi: "10.20848/kontyu.20.2_60",
     url: "https://doi.org/10.20848/kontyu.20.2_60",
+    pageLinks: {"pp. 60-61": "https://www.jstage.jst.go.jp/article/kontyu/20/2/20_60/_pdf#page=1"},
   },
   {
     key: "funakoshi-2024-miyako-dead-leaves",
@@ -446,6 +448,7 @@ export const additionalBibliography = [
     pages: "15-17",
     doi: "10.18984/lepid.75.1_15",
     url: "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+    pageLinks: {"p. 15": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1", "pp. 15-16": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"},
     references: ["船越進太郎 (2024)"],
   },
   {
@@ -460,6 +463,7 @@ export const additionalBibliography = [
     pages: "101-105",
     doi: "10.1016/j.aspen.2008.12.004",
     url: "https://doi.org/10.1016/j.aspen.2008.12.004",
+    pageLinks: {"p. 104": "https://www.researchgate.net/profile/Soowon-Cho/publication/257507821_A_taxonomic_review_of_the_genus_Batrachedra_Lepidoptera_Gelechioidea_Batrachedridae_in_Korea/links/62bbfc6b056dae24e8ec3141/A-taxonomic-review-of-the-genus-Batrachedra-Lepidoptera-Gelechioidea-Batrachedridae-in-Korea.pdf#page=4"},
     references: ["Sohn et al. (2009)"],
   },
   {
@@ -474,6 +478,7 @@ export const additionalBibliography = [
     doi: "10.3897/zookeys.1085.76853",
     url: "https://zookeys.pensoft.net/article/76853/",
     references: ["Berggren et al. (2022)"],
+    pageLinks: {"p. 177": "https://archive.org/download/integrativetaxo1085berg/integrativetaxo1085berg.pdf#page=13"},
   },
   {
     key: "niisato-han-2011-amamiclytus",
@@ -487,6 +492,7 @@ export const additionalBibliography = [
     doi: "10.3897/zookeys.118.1165",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175110/",
     references: ["Niisato & Han (2011)"],
+    pageLinks: {"p. 31": "https://archive.org/download/revisiongenusam118chan/revisiongenusam118chan.pdf#page=13"},
   },
   {
     key: "gifu-red-list-xylotrechus-chinensis",
@@ -508,6 +514,7 @@ export const additionalBibliography = [
     pages: "99-104",
     doi: "10.18984/lepid.61.2_99",
     url: "https://www.jstage.jst.go.jp/article/lepid/61/2/61_KJ00006537869/_article/-char/ja",
+    pageLinks: {"p. 100": "https://www.jstage.jst.go.jp/article/lepid/61/2/61_KJ00006537869/_pdf/-char/ja#page=2"},
     references: ["船越・宮野 (2010)"],
   },
   {
@@ -570,6 +577,7 @@ export const additionalBibliography = [
     pages: "333-337",
     url: "https://dl.ndl.go.jp/pid/10652027",
     references: ["青木重幸 (1977)"],
+    pageLinks: {"p. 336": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10652027#page=4"},
   },
   {
     key: "turner-et-al-2010-yponomeuta",
@@ -582,7 +590,7 @@ export const additionalBibliography = [
     issue: "3",
     pages: "e9933",
     doi: "10.1371/journal.pone.0009933",
-    url: "https://pure.uva.nl/ws/files/948165/89153_332269.pdf#page=4",
+    url: "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009933&type=printable#page=3",
     references: ["Turner et al. (2010)"],
   },
   {
@@ -1455,7 +1463,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "183",
     pages: "117-125",
-    url: "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10",
     pageLinks: {
       "p. 120": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=6",
     },
@@ -2094,7 +2102,7 @@ export const additionalBibliography = [
     journal: "北海道立農業試験場集報",
     issue: "16",
     pages: "44-62",
-    url: "https://www.hro.or.jp/agricultural/center/publication/syuhou/60/16_5.html",
+    url: "https://www.hro.or.jp/upload/15848/16-5.pdf",
     references: ["奥 俊夫 (1967)"],
   },
   {
@@ -3914,7 +3922,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "37",
     pages: "29-30",
-    url: "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=31",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=31",
   },
   {
     key: "takasaki2001foods",
@@ -3925,7 +3933,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "37",
     pages: "34-39",
-    url: "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=36",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=37",
   },
   {
     key: "takasaki2002foods",
@@ -3946,7 +3954,7 @@ export const additionalBibliography = [
     year: "1981",
     journal: "自然教育園報告",
     pages: "3-19",
-    url: "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+    url: "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf",
     issue: "12",
   },
   {

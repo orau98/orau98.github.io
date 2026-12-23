@@ -1540,7 +1540,7 @@ export const bibliography = [
     volume: '61',
     issue: '2',
     pages: '197-202',
-    url: 'https://dl.ndl.go.jp/pid/10654502'
+    url: 'https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10654502#page=1'
   },
   {
     key: 'ga-tsushin-103-yamamoto-1979',
@@ -1871,6 +1871,7 @@ export const bibliography = [
     journal: '蛾類通信',
     issue: '129',
     pages: '59-62',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=12",
     pageLinks: {
       "p. 59": "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=11",
       "p. 61": "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=13"

@@ -72,7 +72,7 @@ const NeighborLink = ({ item, direction, type = 'insect', locale = 'ja' }) => {
               ? 'Next'
               : type === 'plant' ? '次の植物' : '次の種'}
         </span>
-        <span className="text-sm font-bold text-slate-800 dark:text-slate-200 group-hover:text-blue-600 dark:group-hover:text-blue-400 line-clamp-1">
+        <span className="text-sm font-bold text-slate-800 dark:text-slate-200 group-hover:text-blue-600 dark:group-hover:text-blue-400 line-clamp-1 max-w-full max-[479px]:line-clamp-none max-[479px]:[overflow-wrap:anywhere]">
           {displayName}
         </span>
       </div>
@@ -97,7 +97,7 @@ const DetailNavigation = ({ allItems, currentId, type = 'insect', locale = 'ja' 
   if (!prevItem && !nextItem) return null;
 
   return (
-    <div className="flex justify-between gap-4 mt-12 border-t border-slate-200/50 dark:border-slate-700/50 pt-8">
+    <div className="flex max-[479px]:flex-col justify-between gap-4 mt-12 border-t border-slate-200/50 dark:border-slate-700/50 pt-8">
       <NeighborLink item={prevItem} direction="prev" type={type} locale={locale} />
       <NeighborLink item={nextItem} direction="next" type={type} locale={locale} />
     </div>
