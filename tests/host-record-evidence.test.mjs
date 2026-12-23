@@ -1,3 +1,4 @@
+import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import { projectExactCitationPredecessor } from '../scripts/lib/sayabaneSourceHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -139,7 +140,9 @@ test('November literature records match the approved page evidence and stay dist
   const audit = readCsv('../data/source_audits/japanese-moth-host-literature-2026-11-24.csv');
   const insects = readCsv('../normalized_data/insects.csv');
   const hosts = readCsv('../normalized_data/hostplants.csv');
+  const preyPrior = projectToPriorPrey11(hosts);
   const hostsById = new Map(hosts.map((row) => [row.record_id, row]));
+  const originalCollection = preyPrior.find(row => row.record_id === 'hostplant-913230');
   const insectsById = new Map(insects.map((row) => [row.insect_id, row]));
   const approvedHosts = audit.filter((row) => row.decision === 'include' && row.entity.startsWith('host_'));
   const bibliographyKeys = new Set(bibliography.map((entry) => entry.key));
@@ -158,7 +161,8 @@ test('November literature records match the approved page evidence and stay dist
     }
   }
   for (const entry of approvedHosts) {
-    const row = hostsById.get(entry.record_id);
+    // Only the original Matsui row has a later, fully sealed source correction.
+    const row = entry.record_id === 'hostplant-913230' ? originalCollection : hostsById.get(entry.record_id);
     for (const field of ['insect_id', 'plant_name', 'plant_family', 'observation_type', 'plant_part', 'life_stage', 'reference']) {
       if (entry.record_id === 'host-literature-20261124-018' && field === 'observation_type') {
         assert.equal(entry[field], '野外（国内）', entry.record_id + ': sealed');

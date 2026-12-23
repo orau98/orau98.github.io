@@ -1,3 +1,4 @@
+import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
@@ -25,12 +26,16 @@ test('graph only emits feeding/flower edges on the same plant, never collection 
 test('no graph edge for any of the four original and three source-audited collection records',()=>{
   const b=readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url),'utf8');
   const all=Papa.parse(b,{header:true,skipEmptyLines:true}).data;
+  // Preserve the historic population and explicitly check three exact later collection successors.
+  const prior=projectToPriorPrey11(all);
   const rows=all.filter((x)=>x.observation_type==='採集植物');
+  const addedPrey=rows.filter(r=>prior.find(x=>x.record_id===r.record_id).observation_type!=='採集植物');
+  assert.deepEqual(addedPrey.map(r=>r.record_id).sort(),['hostplant-002982','hostplant-002983','hostplant-913230']);
   const source=JSON.parse(readFileSync(new URL('../data/source_audits/nonfeeding-roles-direct-2026-12-23.json',import.meta.url),'utf8'));
   const added=source.changes.filter(c=>c.after.observation_type==='採集植物'&&c.before.observation_type!=='採集植物');
   assert.deepEqual(added.map(c=>c.id).sort(),['host-society-journals-20261124-023','host-society-journals-20261124-024','hostplant-005325'].sort());
   for(const c of added) assert.deepEqual(all.find(r=>r.record_id===c.id),c.after,c.id);
-  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707',...added.map(c=>c.id)].sort());
+  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707',...added.map(c=>c.id),...addedPrey.map(c=>c.record_id)].sort());
   assert.equal(rows.map(normalizeHostRecord).filter(r=>getFoodWebPlantRole(r,r.name)).length,0);
 });
 test('static collection evidence filters by role and alias and escapes untrusted record text',()=>{
