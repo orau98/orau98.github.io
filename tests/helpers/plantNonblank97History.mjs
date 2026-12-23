@@ -8,7 +8,21 @@ const fixture=JSON.parse(bytes);
 const diagnosticBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-diagnostic-one-2026-12-24.json',import.meta.url));
 assert.equal(createHash('sha256').update(diagnosticBytes).digest('hex'),'c455703c589571f025924c0d3d15d83591854467f8b3c3c1f6d29cf90d089463');
 const [diagnostic]=JSON.parse(diagnosticBytes).changes;
+const habitat55Bytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-habitat55-2026-12-24.json',import.meta.url));
+assert.equal(createHash('sha256').update(habitat55Bytes).digest('hex'),'f8e7bd9b162ddad2c3d63fe9d1f20e04234326fee8bf387f089368ec6df1fd85');
+const habitat55=JSON.parse(habitat55Bytes);
+export function projectHabitat55ToPriorCsv(raw) {
+ const parsed=parseCsv(raw),by=new Map(toObjects(parsed).map(({__recordIndex,...row})=>[row.profile_id,{row,index:__recordIndex}]));
+ assert.equal(by.size,4884);assert.equal(habitat55.changes.length,55);
+ const edits=[];
+ for(const c of habitat55.changes) {
+  const entry=by.get(c.id);assert.deepEqual(entry.row,c.after,c.id);
+  edits.push({recordIndex:entry.index,fieldIndex:parsed.header.indexOf('habitat'),newValue:c.before.habitat});
+ }
+ return applyEdits(raw,parsed.records,edits);
+}
 export function projectDiagnosticToPriorCsv(raw) {
+ raw=projectHabitat55ToPriorCsv(raw);
  const parsed=parseCsv(raw);const entry=toObjects(parsed).find(row=>row.profile_id===diagnostic.id);
  const {__recordIndex,...row}=entry;assert.deepEqual(row,diagnostic.after);
  return applyEdits(raw,parsed.records,[{recordIndex:__recordIndex,fieldIndex:parsed.header.indexOf('distinguishing_features'),newValue:diagnostic.before.distinguishing_features}]);

@@ -1,3 +1,4 @@
+import {projectHabitat55ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
@@ -6,7 +7,7 @@ const exact=(r,e)=>Boolean(r)&&Object.keys(r).length===Object.keys(e).length&&Ob
 test('52 original botanical names and hierarchy cells are completed only from blanks; all 39 uncertain original profiles stay blank',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'c9cc8e54709dd1bdb088d5d07e1f38a994e49bc9aa1de04fdf903b5088e973f7');
  assert.deepEqual(f.counts,{rows:4884,blank_before:91,changed:52,blank_after:39});
- const rows=toObjects(parseCsv(read('../normalized_data/plant_profiles.csv'))).map(({__recordIndex,...r})=>r),by=new Map(rows.map(r=>[r.profile_id,r]));assert.equal(by.size,4884);
+ const rows=toObjects(parseCsv(projectHabitat55ToPriorCsv(read('../normalized_data/plant_profiles.csv')))).map(({__recordIndex,...r})=>r),by=new Map(rows.map(r=>[r.profile_id,r]));assert.equal(by.size,4884);
  const allowed=new Set(['scientific_name','family','family_latin','genus_jp','genus_scientific']);
  assert.equal(f.changes.length,52);assert.equal(f.holds.length,39);assert.equal(new Set([...f.changes,...f.holds].map(c=>c.id)).size,91);
  for(const c of f.changes){
