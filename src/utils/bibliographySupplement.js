@@ -225,7 +225,7 @@ export const additionalBibliography = [
     references: [
       "Pogue & Schaefer (2007) Lymantria"
     ],
-    url: "https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113"
+    url: "https://web.archive.org/web/20220817142432/https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113"
   },
   {
     key: "hro-nonnemaimai",
@@ -1905,6 +1905,11 @@ export const additionalBibliography = [
     journal: "てんとうむし",
     issue: "特別号「遊蟲千年」",
     pages: "19-21",
+    pageLinks: {
+      "p. 19": "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf#page=1",
+      "p. 20": "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf#page=2",
+      "p. 21": "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf#page=3",
+    },
     url: "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf",
     references: ["岡本清 (1995) 「メイガ幼虫の食草について」"],
   },
@@ -1979,6 +1984,10 @@ export const additionalBibliography = [
     journal: "PARNASSIUS",
     issue: "40",
     pages: "7-10",
+    pageLinks: {
+      "pp. 8-10": "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_7-10.pdf#page=2",
+      "p. 8": "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_7-10.pdf#page=2",
+    },
     url: "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_7-10.pdf",
     references: ["谷川大海 (1993) 「クロコノマチョウの飼育」"],
   },
@@ -1991,6 +2000,10 @@ export const additionalBibliography = [
     journal: "PARNASSIUS",
     issue: "42",
     pages: "15-17",
+    pageLinks: {
+      "pp. 16-17": "https://www.konchukan.net/pdf/parnassius/Vol42/parnassius_42_15-17.pdf#page=2",
+      "pp. 15-16": "https://www.konchukan.net/pdf/parnassius/Vol42/parnassius_42_15-17.pdf#page=1",
+    },
     url: "https://www.konchukan.net/pdf/parnassius/Vol42/parnassius_42_15-17.pdf",
     references: ["谷川大海 (1995) 「クロコノマチョウについて」"],
   },
@@ -2003,6 +2016,9 @@ export const additionalBibliography = [
     journal: "PARNASSIUS",
     issue: "40",
     pages: "10-13",
+    pageLinks: {
+      "p. 12": "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_10-13.pdf#page=3",
+    },
     url: "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_10-13.pdf",
     references: ["谷川大海 (1993) 「コムラサキの飼育」"],
   },
@@ -4726,6 +4742,9 @@ export const additionalBibliography = [
     volume: "47",
     pages: "29-42",
     doi: "10.3897/nl.47.107485",
+    pageLinks: {
+      "p. 33": "https://nl.pensoft.net/article/107485/download/pdf/#page=5",
+    },
     url: "https://doi.org/10.3897/nl.47.107485",
   },
   {
@@ -4738,6 +4757,12 @@ export const additionalBibliography = [
     volume: "1165",
     pages: "61-99",
     doi: "10.3897/zookeys.1165.101983",
+    pageLinks: {
+      "p. 68": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=8",
+      "pp. 64-68": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=4",
+      "p. 73": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=13",
+      "p. 82": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=22",
+    },
     url: "https://doi.org/10.3897/zookeys.1165.101983",
   },
   {
@@ -4750,6 +4775,12 @@ export const additionalBibliography = [
     volume: "897",
     pages: "67-99",
     doi: "10.3897/zookeys.897.38529",
+    pageLinks: {
+      "p. 80": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=14",
+      "p. 81": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=15",
+      "pp. 81-85": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=15",
+      "p. 75": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=9",
+    },
     url: "https://doi.org/10.3897/zookeys.897.38529",
   },
   {

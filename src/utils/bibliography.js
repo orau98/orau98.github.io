@@ -60,6 +60,9 @@ export const bibliography = [
     "journal": "さやばね ニューシリーズ",
     "issue": "12",
     "pages": "38-55",
+    "pageLinks": {
+      "p. 41": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=4",
+    },
     "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
   },
   {
@@ -86,6 +89,10 @@ export const bibliography = [
     "journal": "さやばね ニューシリーズ",
     "issue": "17",
     "pages": "17-21",
+    "pageLinks": {
+      "p. 18": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=2",
+      "p. 19": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=3",
+    },
     "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
   },
   {
