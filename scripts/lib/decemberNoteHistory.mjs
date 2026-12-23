@@ -231,7 +231,27 @@ function beforeKanagawaClarifications(notes, subset = false) {
 // for historical validation, after authenticating every changed or removed
 // row. A partial or reverted successor is an error, never a fallback.
 // Exact successor projection preserves sealed earlier source ledgers.
-export function notesBeforeContinuingOriginal(notes) {
+function nextOriginalNoteLedger() {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/next-original-general_notes-2026-12-23.json',import.meta.url));
+  assert.equal(sha(raw),'ae0a793dd64aeb74d80e5d82c4d7d3cd347e5eff99ee9297b8c554c2725a238b','Next original note ledger changed');
+  const ledger=JSON.parse(raw);
+  assert.deepEqual(ledger.counts,{modified:11,removed:7});
+  assert.equal(ledger.changes.length,18);
+  assert.equal(new Set(ledger.changes.map(c => c.id)).size,18);
+  return ledger.changes;
+}
+function restoreExactNextNotes(notes, changes) {
+  const prior=new Map(notes);
+  for(const {id,before,after,evidence} of changes) {
+    assert.ok(evidence && before.record_id===id,id);
+    if(after===null) assert.ok(!notes.has(id),'Removed next note reappeared: '+id);
+    else { assert.equal(after.record_id,id);assert.deepEqual(notes.get(id),after,'Next note successor mismatch: '+id);assert.notDeepEqual(before,after,id); }
+    prior.set(id,{...before});
+  }
+  return prior;
+}
+export function notesBeforeContinuingOriginal(current) {
+  const notes=restoreExactNextNotes(current,nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
   assert.equal(sha(raw),'edee236d640ef6a5315e50f96848ff012ec1beb9406a414b333184ae635434d7','Continuing original note ledger changed');
   const ledger=JSON.parse(raw);
@@ -332,6 +352,18 @@ export function kamikiriNoteHistory(rows) {
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
   const fingerprint = population(notes);
   if (fingerprint === '0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf') return null;
+  // Only the complete and independently authenticated new successor may
+  // project into the 1066-row December audit. Historical pending inputs
+  // remain eligible under the old checks; partial successors fail closed.
+  const nextChanges=nextOriginalNoteLedger().filter(c=>ids.has(c.id));
+  if(nextChanges.some(c=>c.after && notes.has(c.id) && encode(notes.get(c.id))===encode(c.after))) {
+    const previous=restoreExactNextNotes(notes,nextChanges);
+    assert.equal(population(previous),'4836434cd21f8212805e709dd1bf67a81892245b27e18fa77eb4c61149843fb9','December kamikiri predecessor mismatch');
+    const stage=verifyBatch('kam-1066',entries,previous);
+    assert.equal(population(stage.prior),'0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
+    for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
+    return stage;
+  }
   if (notes.size < entries.length) {
     const revised = entries.some(entry => {
       const note = notes.get(entry.row_id);

@@ -1,0 +1,350 @@
+{
+  "base_commit": "9e5d09c433e4699570f0053e9b054679916229cf",
+  "base_table_sha256": "1c983be7f73fed4b9fffca12b197b64f65605a12e36cfbe6ad2699aad03784a7",
+  "counts": {
+    "modified": 11,
+    "removed": 7
+  },
+  "changes": [
+    {
+      "id": "note-1003716",
+      "before": {
+        "record_id": "note-1003716",
+        "insect_id": "species-4397",
+        "note_type": "出現時期",
+        "content": "個体数は少ない。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "311",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003716",
+        "insect_id": "species-4397",
+        "note_type": "生態情報",
+        "content": "個体数は少ない。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "311",
+        "year": ""
+      },
+      "evidence": "Standard I p311 individual abundance; not adult season."
+    },
+    {
+      "id": "note-1001930",
+      "before": {
+        "record_id": "note-1001930",
+        "insect_id": "species-5396",
+        "note_type": "生態情報",
+        "content": "年1化。幼虫はカマツカの花を食する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001930",
+        "insect_id": "species-5396",
+        "note_type": "生態情報",
+        "content": "年1化。若齢幼虫はカマツカの花を食する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "245",
+        "year": ""
+      },
+      "evidence": "Standard II p245 original explicitly early instar, not generalized larval feeding."
+    },
+    {
+      "id": "note-1005435",
+      "before": {
+        "record_id": "note-1005435",
+        "insect_id": "species-4163",
+        "note_type": "出現時期",
+        "content": "四国では愛媛県、九州では熊本県・宮崎県・大分県で採れている。本州では岩手県盛岡市で採集されているにすぎなかったが、最近、岐阜県関市板取杉原（500m）で雌1個体得られている。昼飛性で、四国・九州では4～6月と9月に、岩手県では6～7月に、岐阜県では5月に採れている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "261",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005435",
+        "insect_id": "species-4163",
+        "note_type": "出現時期",
+        "content": "四国では愛媛県、九州では熊本県・宮崎県・大分県で採れている。本州では岩手県盛岡市で採集されているにすぎなかったが、最近、岐阜県関市板取杉原谷（500m）で雌1個体得られている。昼飛性で、四国・九州では4～6月と9月に、岩手県では6～7月に、岐阜県では5月に採れている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "261",
+        "year": ""
+      },
+      "evidence": "Standard I p261 direct original locality 板取杉原谷."
+    },
+    {
+      "id": "note-1001795-adult-season",
+      "before": {
+        "record_id": "note-1001795-adult-season",
+        "insect_id": "species-4539",
+        "note_type": "出現時期",
+        "content": "7～9月に採集されている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "Standard I p337 wrong preceding species 7–9 month; correct note-1002601 4–10 remains."
+    },
+    {
+      "id": "note-200749",
+      "before": {
+        "record_id": "note-200749",
+        "insect_id": "species-4222",
+        "note_type": "出現時期",
+        "content": "5月と7月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200749",
+        "insect_id": "species-4222",
+        "note_type": "出現時期",
+        "content": "関東地方では5月上旬～6月と8月下旬～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "273",
+        "year": ""
+      },
+      "evidence": "Standard I p273 Kanto two generations."
+    },
+    {
+      "id": "note-200799",
+      "before": {
+        "record_id": "note-200799",
+        "insect_id": "species-4222",
+        "note_type": "出現時期",
+        "content": "6月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "Standard I p273 unsupported 6–8 month; corrected note-200749 preserves exact seasons."
+    },
+    {
+      "id": "note-200733",
+      "before": {
+        "record_id": "note-200733",
+        "insect_id": "species-4236",
+        "note_type": "出現時期",
+        "content": "7月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "Standard I p276 incorrect 7–8 month; note-1003657-adult-season correctly preserves 5–6 and10–11."
+    },
+    {
+      "id": "note-200727",
+      "before": {
+        "record_id": "note-200727",
+        "insect_id": "species-4238",
+        "note_type": "出現時期",
+        "content": "7月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "Standard I p276 incomplete 7–8; note-1003659-adult-season preserves actual altitude and season."
+    },
+    {
+      "id": "note-200763",
+      "before": {
+        "record_id": "note-200763",
+        "insect_id": "species-4243",
+        "note_type": "出現時期",
+        "content": "6月と8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "Standard I p277 6–7 months, note-1003664-adult-season correct."
+    },
+    {
+      "id": "note-200800",
+      "before": {
+        "record_id": "note-200800",
+        "insect_id": "species-4292",
+        "note_type": "出現時期",
+        "content": "8月～9月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "Standard I p286 mountain 7–8 and lowland from May late, note-1003684-adult-season correct."
+    },
+    {
+      "id": "note-1000838",
+      "before": {
+        "record_id": "note-1000838",
+        "insect_id": "12",
+        "note_type": "出現時期",
+        "content": "5月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000838",
+        "insect_id": "12",
+        "note_type": "出現時期",
+        "content": "5月?（雌1頭のみ）",
+        "reference": "日本産カミキリムシ",
+        "page": "343",
+        "year": ""
+      },
+      "evidence": "Japanese Cerambycidae p343 5月? and only one female, retain qualifier."
+    },
+    {
+      "id": "note-1000859",
+      "before": {
+        "record_id": "note-1000859",
+        "insect_id": "species-22260",
+        "note_type": "出現時期",
+        "content": "9月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "日本産カミキリムシ p677 Lepturobosca virens 偶産・疑問種、札幌 1943 複数個体・戦後採集例なし、出現月なし。p363 9月は別種 Acmaeops angusticollis。学名索引 p795 は p677 のみ。誤帰属を撤回し別種へ無断移動しない。"
+    },
+    {
+      "id": "note-1004452",
+      "before": {
+        "record_id": "note-1004452",
+        "insect_id": "species-5692",
+        "note_type": "出現時期",
+        "content": "6～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "90",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004452",
+        "insect_id": "species-5692",
+        "note_type": "出現時期",
+        "content": "6～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "294",
+        "year": ""
+      },
+      "evidence": "標準蛾II p294 original printed page, source page90 wrong; current month6–9 correct."
+    },
+    {
+      "id": "note-999019",
+      "before": {
+        "record_id": "note-999019",
+        "insect_id": "species-5933",
+        "note_type": "生態情報",
+        "content": "年1化と思われ、幼虫で越冬する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999019",
+        "insect_id": "species-5933",
+        "note_type": "生態情報",
+        "content": "年1化と思われる。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "334",
+        "year": ""
+      },
+      "evidence": "標準蛾II p334 states presumably annual, no larval overwintering; note999018 correct adult6–8."
+    },
+    {
+      "id": "note-batch-b-006-ecology",
+      "before": {
+        "record_id": "note-batch-b-006-ecology",
+        "insect_id": "species-22138",
+        "note_type": "生態情報",
+        "content": "ブナに依存し、西日本では産地が局所的だが本州中部以北では少なくない。成虫はミズキ・カエデなどの花に集まり、幼虫はブナの1〜2年枝に食入する。",
+        "reference": "日本産カミキリムシ",
+        "page": "445",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-batch-b-006-ecology",
+        "insect_id": "species-22138",
+        "note_type": "生態情報",
+        "content": "ブナに依存し、西日本では産地が局所的だが本州中部以北では少なくない。成虫はミズキ・カエデなどの花に集まり、幼虫はブナの1〜2年性の枯枝に食入する。",
+        "reference": "日本産カミキリムシ",
+        "page": "445",
+        "year": "2007"
+      },
+      "evidence": "日本産カミキリムシ p445 original dead branches age1–2, OCR missing 枯; preserve other text."
+    },
+    {
+      "id": "note-999061",
+      "before": {
+        "record_id": "note-999061",
+        "insect_id": "species-5943",
+        "note_type": "生態情報",
+        "content": "年1化。幼虫越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999061",
+        "insect_id": "species-5943",
+        "note_type": "生態情報",
+        "content": "年1化。湿原に生息すると思われる。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "336",
+        "year": ""
+      },
+      "evidence": "標準蛾II p336 原文年1化・成虫7下–9上・湿原生息推定、幼虫越冬は原典不支持。"
+    },
+    {
+      "id": "note-999018",
+      "before": {
+        "record_id": "note-999018",
+        "insect_id": "species-5933",
+        "note_type": "出現時期",
+        "content": "6月～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999018",
+        "insect_id": "species-5933",
+        "note_type": "出現時期",
+        "content": "6月～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "334",
+        "year": ""
+      },
+      "evidence": "標準蛾II p334 original adult period 6–8月."
+    },
+    {
+      "id": "note-999060",
+      "before": {
+        "record_id": "note-999060",
+        "insect_id": "species-5943",
+        "note_type": "出現時期",
+        "content": "7月下旬～9月上旬",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999060",
+        "insect_id": "species-5943",
+        "note_type": "出現時期",
+        "content": "7月下旬～9月上旬",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "336",
+        "year": ""
+      },
+      "evidence": "標準蛾II p336 original adult period 7月下旬～9月上旬."
+    }
+  ]
+}
