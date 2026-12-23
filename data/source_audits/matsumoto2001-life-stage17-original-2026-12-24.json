@@ -1,0 +1,679 @@
+{
+  "changes": [
+    {
+      "id": "host-matsumoto2001-ins-1",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-1",
+        "insect_id": "species-21565",
+        "plant_name": "クロマツ",
+        "plant_family": "マツ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新葉",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1998-11-29・98x42）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-1",
+        "insect_id": "species-21565",
+        "plant_name": "クロマツ",
+        "plant_family": "マツ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新葉",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1998-11-29・98x42）"
+      },
+      "printed_page": 332,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p332に該当種・クロマツ・寄生部位新葉・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。 当該採集記録に有性世代、幹母、有翅雄、卵生雌等の特記もあり。",
+      "image_sha256": "7396331c4bf7ddf68645517bf67bbe959d89c81a6cde5fad00570ae610e238f4"
+    },
+    {
+      "id": "host-matsumoto2001-ins-2",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-2",
+        "insect_id": "species-21560",
+        "plant_name": "エノキ",
+        "plant_family": "アサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "樹皮",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1998-07-31・98747、1998-09-09・98901、1998-11-29・98x57）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-2",
+        "insect_id": "species-21560",
+        "plant_name": "エノキ",
+        "plant_family": "アサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "樹皮",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1998-07-31・98747、1998-09-09・98901、1998-11-29・98x57）"
+      },
+      "printed_page": 332,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p332に該当種・エノキ・寄生部位樹皮・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。 当該採集記録に有性世代、幹母、有翅雄、卵生雌等の特記もあり。",
+      "image_sha256": "7396331c4bf7ddf68645517bf67bbe959d89c81a6cde5fad00570ae610e238f4"
+    },
+    {
+      "id": "host-matsumoto2001-ins-3",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-3",
+        "insect_id": "species-21297",
+        "plant_name": "アズマネザサ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉身",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1998-10-28・98040、1999-05-12・99510）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-3",
+        "insect_id": "species-21297",
+        "plant_name": "アズマネザサ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉身",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1998-10-28・98040、1999-05-12・99510）"
+      },
+      "printed_page": 332,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p332に該当種・アズマネザサ・寄生部位葉身・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "7396331c4bf7ddf68645517bf67bbe959d89c81a6cde5fad00570ae610e238f4"
+    },
+    {
+      "id": "host-matsumoto2001-ins-4",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-4",
+        "insect_id": "species-21297",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1999-04-21・99413）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-4",
+        "insect_id": "species-21297",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1999-04-21・99413）"
+      },
+      "printed_page": 332,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p332に該当種・カマツカ・寄生部位葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。 当該採集記録に有性世代、幹母、有翅雄、卵生雌等の特記もあり。",
+      "image_sha256": "7396331c4bf7ddf68645517bf67bbe959d89c81a6cde5fad00570ae610e238f4"
+    },
+    {
+      "id": "host-matsumoto2001-ins-5",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-5",
+        "insect_id": "species-21290",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1999-05-12・99512）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-5",
+        "insect_id": "species-21290",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 332",
+        "notes": "東京都・自然教育園（1999-05-12・99512）"
+      },
+      "printed_page": 332,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p332に該当種・エゴノキ・寄生部位葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "7396331c4bf7ddf68645517bf67bbe959d89c81a6cde5fad00570ae610e238f4"
+    },
+    {
+      "id": "host-matsumoto2001-ins-6",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-6",
+        "insect_id": "species-21483",
+        "plant_name": "ニワトコ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-11-29・98x44、2000-04-09・00404）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-6",
+        "insect_id": "species-21483",
+        "plant_name": "ニワトコ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-11-29・98x44、2000-04-09・00404）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ニワトコ・寄生部位葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-7",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-7",
+        "insect_id": "species-21368",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-04-21・99416）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-7",
+        "insect_id": "species-21368",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-04-21・99416）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ヤナギ属・寄生部位葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-8",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-8",
+        "insect_id": "species-21364",
+        "plant_name": "ノダケ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉柄基部・葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-05-12・99517(1)）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-8",
+        "insect_id": "species-21364",
+        "plant_name": "ノダケ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉柄基部・葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-05-12・99517(1)）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ノダケ・寄生部位葉柄基部・葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-9",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-9",
+        "insect_id": "species-21401",
+        "plant_name": "ツリフネソウ",
+        "plant_family": "ツリフネソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-10-28・98037）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-9",
+        "insect_id": "species-21401",
+        "plant_name": "ツリフネソウ",
+        "plant_family": "ツリフネソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-10-28・98037）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ツリフネソウ・寄生部位根・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。 当該採集記録に有性世代、幹母、有翅雄、卵生雌等の特記もあり。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-10",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-10",
+        "insect_id": "species-21410",
+        "plant_name": "ツリフネソウ",
+        "plant_family": "ツリフネソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏・花梗",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-10-28・98038、1998-11-29・98x43）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-10",
+        "insect_id": "species-21410",
+        "plant_name": "ツリフネソウ",
+        "plant_family": "ツリフネソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏・花梗",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-10-28・98038、1998-11-29・98x43）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ツリフネソウ・寄生部位葉裏・花梗・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。 当該採集記録に有性世代、幹母、有翅雄、卵生雌等の特記もあり。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-11",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-11",
+        "insect_id": "species-21410",
+        "plant_name": "サルトリイバラ",
+        "plant_family": "サルトリイバラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-04-21・99415、1999-05-12・99511、2000-04-19・00409）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-11",
+        "insect_id": "species-21410",
+        "plant_name": "サルトリイバラ",
+        "plant_family": "サルトリイバラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-04-21・99415、1999-05-12・99511、2000-04-19・00409）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・サルトリイバラ・寄生部位葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-12",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-12",
+        "insect_id": "species-21412",
+        "plant_name": "ゴンズイ",
+        "plant_family": "ミツバウツギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "小枝",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-11-29・98x58、1999-04-21・99412、1999-05-12・99508）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-12",
+        "insect_id": "species-21412",
+        "plant_name": "ゴンズイ",
+        "plant_family": "ミツバウツギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "小枝",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-11-29・98x58、1999-04-21・99412、1999-05-12・99508）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ゴンズイ・寄生部位小枝・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。 当該採集記録に有性世代、幹母、有翅雄、卵生雌等の特記もあり。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-13",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-13",
+        "insect_id": "species-21412",
+        "plant_name": "ミツバウツギ",
+        "plant_family": "ミツバウツギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-05-12・99506、2000-04-19・00412）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-13",
+        "insect_id": "species-21412",
+        "plant_name": "ミツバウツギ",
+        "plant_family": "ミツバウツギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉裏",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-05-12・99506、2000-04-19・00412）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ミツバウツギ・寄生部位葉裏・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-14",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-14",
+        "insect_id": "species-21493",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（2000-04-19・00406）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-14",
+        "insect_id": "species-21493",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（2000-04-19・00406）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・クスノキ・寄生部位新梢・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-15",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-15",
+        "insect_id": "species-21495",
+        "plant_name": "アケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "蔓",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-04-21・99401）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-15",
+        "insect_id": "species-21495",
+        "plant_name": "アケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "蔓",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1999-04-21・99401）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・アケビ・寄生部位蔓・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-16",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-16",
+        "insect_id": "species-21498",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-09-09・98912、1999-04-21・99409、2000-04-09・00402）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-16",
+        "insect_id": "species-21498",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（1998-09-09・98912、1999-04-21・99409、2000-04-09・00402）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・ノイバラ・寄生部位新梢・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    },
+    {
+      "id": "host-matsumoto2001-ins-17",
+      "before": {
+        "record_id": "host-matsumoto2001-ins-17",
+        "insect_id": "species-21498",
+        "plant_name": "バラ属",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（2000-04-19・00410(1)）"
+      },
+      "after": {
+        "record_id": "host-matsumoto2001-ins-17",
+        "insect_id": "species-21498",
+        "plant_name": "バラ属",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（2000-04-19・00410(1)）"
+      },
+      "printed_page": 333,
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+      "evidence": "原図p333に該当種・バラ属・寄生部位新梢・標本番号と採集日一致。p332調査結果に生活型の特記なしは胎生雌虫と明記。",
+      "image_sha256": "21c1a4aa69a9d3287de4cce638eb167f36e18e7b1a34ff852c0976c235b4c2ff"
+    }
+  ],
+  "preserved_independent_rows": [
+    {
+      "record_id": "hostplant-902179",
+      "insect_id": "species-21565",
+      "plant_name": "クロマツ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きい"
+    },
+    {
+      "record_id": "host-literature2-20261201-200",
+      "insect_id": "species-21565",
+      "plant_name": "クロマツ",
+      "plant_family": "マツ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 122",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22530(2)）"
+    },
+    {
+      "record_id": "hostplant-902237",
+      "insect_id": "species-21560",
+      "plant_name": "エノキ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "地ぎわの幹",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは小さい / アリが訪れて土砂でおおう"
+    },
+    {
+      "record_id": "host-literature2-20261201-194",
+      "insect_id": "species-21560",
+      "plant_name": "エノキ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 122",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22805）"
+    },
+    {
+      "record_id": "host-literature2-20261201-221",
+      "insect_id": "species-21297",
+      "plant_name": "アズマネザサ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22706）"
+    },
+    {
+      "record_id": "hostplant-902591",
+      "insect_id": "species-21297",
+      "plant_name": "カマツカ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "冬寄主植物にカマツカが知られる"
+    },
+    {
+      "record_id": "host-ndl-literature-20261125-003",
+      "insect_id": "species-21297",
+      "plant_name": "カマツカ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "卵・幼虫・成虫",
+      "reference": "kontyu-30-4-sorin-1962 p. 222",
+      "notes": "完全生活環の主寄主 / 芽の基部の卵が越冬し、春に孵化 / 春の有翅世代は中間寄主に移り、秋に産雌虫と雄が戻る（該当頁 221–222、228）"
+    },
+    {
+      "record_id": "host-literature2-20261201-222",
+      "insect_id": "species-21297",
+      "plant_name": "カマツカ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 23b30） / 有翅の雄と卵生雌を確認"
+    },
+    {
+      "record_id": "hostplant-902361",
+      "insect_id": "species-21401",
+      "plant_name": "ツリフネソウ",
+      "plant_family": "ツリフネソウ科",
+      "observation_type": "文献",
+      "plant_part": "地ぎわの茎と地下の根",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902353",
+      "insect_id": "species-21410",
+      "plant_name": "ツリフネソウ",
+      "plant_family": "ツリフネソウ科",
+      "observation_type": "文献",
+      "plant_part": "新梢部の茎、葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きいことが多い"
+    },
+    {
+      "record_id": "hostplant-902352",
+      "insect_id": "species-21410",
+      "plant_name": "サルトリイバラ",
+      "plant_family": "サルトリイバラ科",
+      "observation_type": "文献",
+      "plant_part": "新梢部の茎、葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きいことが多い"
+    },
+    {
+      "record_id": "host-literature2-20261201-230",
+      "insect_id": "species-21410",
+      "plant_name": "サルトリイバラ",
+      "plant_family": "サルトリイバラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22611）"
+    },
+    {
+      "record_id": "hostplant-902307",
+      "insect_id": "species-21493",
+      "plant_name": "クスノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "新梢の茎",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "葉裏にも寄生し、コロニーは小さい"
+    },
+    {
+      "record_id": "host-literature2-20261201-237",
+      "insect_id": "species-21493",
+      "plant_name": "クスノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 124",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 23407）"
+    },
+    {
+      "record_id": "hostplant-902257",
+      "insect_id": "species-21498",
+      "plant_name": "ノイバラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "新梢",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーはきわめて大きい"
+    },
+    {
+      "record_id": "host-literature2-20261201-238",
+      "insect_id": "species-21498",
+      "plant_name": "ノイバラ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 124",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22511）"
+    }
+  ],
+  "method_page": 332,
+  "method_evidence": "原典p332調査結果：アブラムシの生活型(morph)はとくに記していない限り胎生雌虫。例外記載の有性世代・有翅雄・卵生雌・幹母等も成虫。",
+  "method_image_sha256": "7396331c4bf7ddf68645517bf67bbe959d89c81a6cde5fad00570ae610e238f4",
+  "scope": "17 source-specific life_stage cells only, other fields and roles unchanged."
+}
