@@ -1,0 +1,318 @@
+{
+  "base_commit": "4cd509af5a37da59c08eba4831e6bdeaf3e5bbe5",
+  "base_table_sha256": "78c3c0a69a48335e079c1d41dcff6b8205360803577d6dc37978e19901743a37",
+  "counts": {
+    "modified": 14,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "note-1004729",
+      "before": {
+        "record_id": "note-1004729",
+        "insect_id": "species-3757",
+        "note_type": "生態情報",
+        "content": "多食性で草本類の多くの植物につく。採卵飼育ではマメ科の植物をよく食べる。昼飛性で、晴天でなければ飛翔しない。産卵はクズの樹皮の割れ目に産卵管をさし入れて行う。",
+        "reference": "日本の冬尺蛾",
+        "page": "60",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004729",
+        "insect_id": "species-3757",
+        "note_type": "生態情報",
+        "content": "多食性で草本類の多くの植物につく。採卵飼育ではマメ科の植物をよく食べる。昼飛性で、晴天でなければ飛翔しない。産卵はフジの樹皮の割れ目に産卵管をさし入れて行う。",
+        "reference": "日本の冬尺蛾",
+        "page": "60",
+        "year": ""
+      },
+      "evidence": "日本の冬尺蛾 p60 (産卵基質であり食草ではない)"
+    },
+    {
+      "id": "note-1004736",
+      "before": {
+        "record_id": "note-1004736",
+        "insect_id": "species-3879",
+        "note_type": "生態情報",
+        "content": "比較的広食性だが、ブナ科のコナラ属（Quercus）によくつく。採卵飼育でもコナラ、クヌギを好んで食べる。幼虫の体色には緑色型と褐色型がある。本属の多くの種は日没直後の薄明期に配偶行動を行い、交尾に至る。産卵は50〜80卵くらいの比較的大きい卵塊を1〜数カ所に産みつける。",
+        "reference": "日本の冬尺蛾",
+        "page": "63-64",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004736",
+        "insect_id": "species-3879",
+        "note_type": "生態情報",
+        "content": "比較的広食性だが、ブナ科のコナラ属（Quercus）によくつく。採卵飼育でもコナラ、クヌギを好んで食べる。幼虫の体色には緑色型と有色型がある。本属の多くの種は日没直後の薄明期に配偶行動を行い、交尾に至る。産卵は50〜80卵くらいの比較的大きい卵塊を1〜数カ所に産みつける。",
+        "reference": "日本の冬尺蛾",
+        "page": "63-64",
+        "year": ""
+      },
+      "evidence": "日本の冬尺蛾 p63"
+    },
+    {
+      "id": "note-1004776",
+      "before": {
+        "record_id": "note-1004776",
+        "insect_id": "species-6021",
+        "note_type": "生態情報",
+        "content": "荒れ地や湿地での灯火で得られているが、本州ではたいへん得にくい。浅間山では植生の貧弱な岩礫帯に生息し、ガスの巻くような夜に飛来する。飛来時間は深夜から明け方と思われる。北海道では比較的普通に得られる。",
+        "reference": "日本の冬夜蛾",
+        "page": "63",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004776",
+        "insect_id": "species-6021",
+        "note_type": "生態情報",
+        "content": "荒れ地や湿地での灯火で得られているが、本州ではたいへん得にくい。浅間山では植生の貧弱な溶岩地帯に生息し、ガスの巻くような夜に飛来する。飛来時間は深夜から明け方と思われる。北海道では比較的普通に得られる。",
+        "reference": "日本の冬夜蛾",
+        "page": "63",
+        "year": ""
+      },
+      "evidence": "日本の冬夜蛾 p63"
+    },
+    {
+      "id": "note-1005194",
+      "before": {
+        "record_id": "note-1005194",
+        "insect_id": "species-H507",
+        "note_type": "生態情報",
+        "content": "富山県射水市太閤山ランド内（2014年4月）および千葉県市川市国府台（2014年5月）で追加寄主植物を確認。ヒュウガミズキ・コナラからも成虫を採集し好食を確認。千葉県市川市でケヤキの他にオニグルミの葉を摂食中の成虫を複数個体観察。計7科の植物を利用する多食性種であることが判明。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "page": "21",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-1005194",
+        "insect_id": "species-H507",
+        "note_type": "生態情報",
+        "content": "富山県射水市太閤山ランド内（2014年4月）および千葉県市川市国府台（2014年5月）で追加寄主植物を確認。ヒュウガミズキ・コナラからも成虫を採集し、飼育容器内で好食を確認。千葉県市川市でケヤキの他にオニグルミの葉を摂食中の成虫を複数個体観察。計7科の植物を利用する多食性種であることが判明。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.17)",
+        "page": "21",
+        "year": "2015"
+      },
+      "evidence": "さやばねNS17 p21"
+    },
+    {
+      "id": "note-1005199",
+      "before": {
+        "record_id": "note-1005199",
+        "insect_id": "species-H536",
+        "note_type": "生態情報",
+        "content": "富山県中部地域（中部地方）における本種の記録と寄主植物に関する知見を報告。Chrysochus属はキョウチクトウ科（旧ガガイモ科）の植物に依存することが知られており、有毒成分（カルデノリド等）を体内に蓄積する特性がある。",
+        "reference": "さやばね ニューシリーズ (28)",
+        "page": "43-45",
+        "year": "2017"
+      },
+      "after": {
+        "record_id": "note-1005199",
+        "insect_id": "species-H519",
+        "note_type": "生態情報",
+        "content": "富山県では1935年宇奈月町栃屋と1976年黒部市嘉例沢の標本を確認。国内の寄主記録は主にヒルガオ科とキョウチクトウ科で、国外文献を含む寄主は5科に及び、分断狭食性を示すとされた。",
+        "reference": "さやばね ニューシリーズ (28)",
+        "page": "43-45",
+        "year": "2017"
+      },
+      "evidence": "鈴木・岩田・南2017 さやばねNS28 pp43–45 https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(28)_43-45.pdf"
+    },
+    {
+      "id": "note-1005200",
+      "before": {
+        "record_id": "note-1005200",
+        "insect_id": "species-H598",
+        "note_type": "生態情報",
+        "content": "静岡県・中部本州を中心に北海道以外の日本全域に分布。広食性で8科以上の植物を利用。地理的分布と寄主植物の関係を詳細に記載。著者鈴木・南は本種の富山県内分布についても追補記事（さやばね NS No.32 p.14）を発表。",
+        "reference": "さやばね ニューシリーズ (30)",
+        "page": "10-21",
+        "year": "2017"
+      },
+      "after": {
+        "record_id": "note-1005200",
+        "insect_id": "species-H598",
+        "note_type": "生態情報",
+        "content": "本州・四国・九州・南西諸島に分布し、近畿以西に広く、太平洋沿岸では関東まで北上する。8科の植物を寄主として利用する。",
+        "reference": "さやばね ニューシリーズ (30)",
+        "page": "10-21",
+        "year": "2018"
+      },
+      "evidence": "さやばねNS30 pp10,17–18 https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf (June 2018)"
+    },
+    {
+      "id": "note-1005201",
+      "before": {
+        "record_id": "note-1005201",
+        "insect_id": "species-H595",
+        "note_type": "生態情報",
+        "content": "静岡県・中部本州における分布記録と寄主植物の知見を報告。Cryptocephalus perelegansとともに地理的分布と寄主植物の関係が詳細に論じられている。",
+        "reference": "さやばね ニューシリーズ (30)",
+        "page": "10-21",
+        "year": "2017"
+      },
+      "after": {
+        "record_id": "note-1005201",
+        "insect_id": "species-H595",
+        "note_type": "生態情報",
+        "content": "東北南部から中国地方まで局所的に分布する。カラマツでは採集記録があり、飼育下ではモミ葉を摂食した。",
+        "reference": "さやばね ニューシリーズ (30)",
+        "page": "10-21",
+        "year": "2018"
+      },
+      "evidence": "さやばねNS30 pp10,17–18 https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf (June 2018)"
+    },
+    {
+      "id": "note-literature-20261201-070",
+      "before": {
+        "record_id": "note-literature-20261201-070",
+        "insect_id": "species-23215",
+        "note_type": "生態情報",
+        "content": "鹿児島県垂水市の高隈演習林で採集された雄2個体から記載された。寄主植物は不明。",
+        "reference": "doi-10-3897-zookeys-1284-195890",
+        "page": "350–352",
+        "year": "2026"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-070",
+        "insect_id": "species-23215",
+        "note_type": "生態情報",
+        "content": "鹿児島県垂水市の高隈演習林で採集された雄2個体から記載された。寄主植物は不明。",
+        "reference": "doi-10-3897-zookeys-1284-195890",
+        "page": "349,351,354",
+        "year": "2026"
+      },
+      "evidence": "Setiawan et al. 2026 DOI:10.3897/zookeys.1284.195890 original affected pages 349,351,354"
+    },
+    {
+      "id": "note-literature-20261201-071",
+      "before": {
+        "record_id": "note-literature-20261201-071",
+        "insect_id": "species-23216",
+        "note_type": "生態情報",
+        "content": "鹿児島県垂水市の高隈演習林で飛翔阻止トラップにより雌5個体を採集。日本初記録。",
+        "reference": "doi-10-3897-zookeys-1284-195890",
+        "page": "352",
+        "year": "2026"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-071",
+        "insect_id": "species-23216",
+        "note_type": "生態情報",
+        "content": "鹿児島県垂水市の高隈演習林で飛翔阻止トラップにより雌5個体を採集。日本初記録。",
+        "reference": "doi-10-3897-zookeys-1284-195890",
+        "page": "351",
+        "year": "2026"
+      },
+      "evidence": "Setiawan et al. 2026 DOI:10.3897/zookeys.1284.195890 original affected pages 351"
+    },
+    {
+      "id": "note-literature-20261201-072",
+      "before": {
+        "record_id": "note-literature-20261201-072",
+        "insect_id": "species-23217",
+        "note_type": "生態情報",
+        "content": "鹿児島県垂水市の高隈演習林で飛翔阻止トラップにより雌2個体を採集。日本初記録。",
+        "reference": "doi-10-3897-zookeys-1284-195890",
+        "page": "352–354",
+        "year": "2026"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-072",
+        "insect_id": "species-23217",
+        "note_type": "生態情報",
+        "content": "鹿児島県垂水市の高隈演習林で飛翔阻止トラップにより雌2個体を採集。日本初記録。",
+        "reference": "doi-10-3897-zookeys-1284-195890",
+        "page": "351–354",
+        "year": "2026"
+      },
+      "evidence": "Setiawan et al. 2026 DOI:10.3897/zookeys.1284.195890 original affected pages 351–354"
+    },
+    {
+      "id": "note-1004748",
+      "before": {
+        "record_id": "note-1004748",
+        "insect_id": "species-4257",
+        "note_type": "生態情報",
+        "content": "食性はカラマツの単食性なので、成虫の分布もカラマツ林に限定される。配偶行動は日没後まもなく起きる。産卵はカラマツの樹皮下や割れ目に産卵管をさし込んで行う。交尾後は枝を歩行し枝の先端に移動する。",
+        "reference": "日本の冬尺蛾",
+        "page": "69",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004748",
+        "insect_id": "species-4257",
+        "note_type": "生態情報",
+        "content": "食性はカラマツの単食性なので、成虫の分布もカラマツ林に限定される。配偶行動は日没後まもなく起きる。産卵はカラマツの樹皮下や割れ目に産卵管をさし込んで行う。交尾後は樹幹を歩行し枝の先端に移動する。",
+        "reference": "日本の冬尺蛾",
+        "page": "69",
+        "year": ""
+      },
+      "evidence": "日本の冬尺蛾 p69 〈交尾ペアの採り方〉樹幹を歩行、枝の先端に移動。原画像再確認。"
+    },
+    {
+      "id": "note-literature-20261201-046",
+      "before": {
+        "record_id": "note-literature-20261201-046",
+        "insect_id": "species-23203",
+        "note_type": "生態情報",
+        "content": "福岡県小倉と長崎県対馬でクロキに潜っていた幼虫から成虫を得て、新種として記載された。",
+        "reference": "kobayashi-et-al-2016-tischeriidae",
+        "page": "131–133",
+        "year": "2016"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-046",
+        "insect_id": "species-23203",
+        "note_type": "生態情報",
+        "content": "福岡県小倉と長崎県対馬でクロキに潜っていた幼虫から成虫を得て、新種として記載された。",
+        "reference": "kobayashi-et-al-2016-tischeriidae",
+        "page": "135–136",
+        "year": "2016"
+      },
+      "evidence": "Kobayashi et al.2016 Tischeriidae original images pp135–136"
+    },
+    {
+      "id": "note-literature-20261201-047",
+      "before": {
+        "record_id": "note-literature-20261201-047",
+        "insect_id": "species-20449",
+        "note_type": "生態情報",
+        "content": "北海道と長野県の標本に基づき、原記載では Tischeria kumatai とされた。",
+        "reference": "kobayashi-et-al-2016-tischeriidae",
+        "page": "133",
+        "year": "2016"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-047",
+        "insect_id": "species-20449",
+        "note_type": "生態情報",
+        "content": "北海道と長野県の標本に基づき、原記載では Tischeria kumatai とされた。",
+        "reference": "kobayashi-et-al-2016-tischeriidae",
+        "page": "136",
+        "year": "2016"
+      },
+      "evidence": "Kobayashi et al.2016 Tischeriidae original image p136"
+    },
+    {
+      "id": "note-literature-20261201-007",
+      "before": {
+        "record_id": "note-literature-20261201-007",
+        "insect_id": "species-23166",
+        "note_type": "生態情報",
+        "content": "日本から新種記載されました。徳島市の眉山で採集された個体が副模式標本に含まれます。Miyano (2022) の Scythropiodes sp. 1に当たります。",
+        "reference": "arashima-et-al-2025-odites",
+        "page": "352-356",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-007",
+        "insect_id": "species-23166",
+        "note_type": "生態情報",
+        "content": "日本から新種記載されました。徳島市の眉山で採集された雄が正模式標本です。Miyano (2022) の Scythropiodes sp. 1に当たります。",
+        "reference": "arashima-et-al-2025-odites",
+        "page": "352-356",
+        "year": "2025"
+      },
+      "evidence": "Arashima et al.2025 original treatment excerpt https://zenodo.org/records/18259619 includes male holotype Bizan2023-07-24 S.Tomura HA24-4757"
+    }
+  ]
+}

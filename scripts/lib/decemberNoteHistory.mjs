@@ -250,8 +250,17 @@ function restoreExactNextNotes(notes, changes) {
   }
   return prior;
 }
+function followingOriginalNoteLedger() {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/following-original-general_notes-2026-12-23.json',import.meta.url));
+  assert.equal(sha(raw),'a98c50bb0106c24678f58d1303d65910968978ec37d7b48b215b15fed667f7c1','Following original note ledger changed');
+  const ledger=JSON.parse(raw);
+  assert.deepEqual(ledger.counts,{modified:14,removed:0});
+  assert.equal(ledger.changes.length,14);
+  assert.equal(new Set(ledger.changes.map(c=>c.id)).size,14);
+  return ledger.changes;
+}
 export function notesBeforeContinuingOriginal(current) {
-  const notes=restoreExactNextNotes(current,nextOriginalNoteLedger());
+  const notes=restoreExactNextNotes(restoreExactNextNotes(current,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
   assert.equal(sha(raw),'edee236d640ef6a5315e50f96848ff012ec1beb9406a414b333184ae635434d7','Continuing original note ledger changed');
   const ledger=JSON.parse(raw);

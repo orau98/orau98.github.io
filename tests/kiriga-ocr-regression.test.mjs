@@ -181,7 +181,9 @@ test('日本の冬夜蛾 ecology notes exactly match the species-by-species PDF 
     assert.equal(actualRows.length, includedAuditRows.length, `${csvPath} should match the audit row count`);
     const actualById = new Map(actualRows.map((row) => [row.record_id, row]));
 
-    includedAuditRows.forEach((audit) => {
+    const currentAuditRows = winterNoteRecheck(ROOT, 'ecology', july, fs.readFileSync(path.join(ROOT,csvPath),'utf8')).filter(row=>row.decision==='include');
+    assert.equal(currentAuditRows.length,includedAuditRows.length);
+    currentAuditRows.forEach((audit) => {
       const actual = actualById.get(audit.record_id);
       assert.ok(actual, `${csvPath} should include ${audit.record_id} (${audit.japanese_name})`);
       assert.equal(actual.insect_id, audit.insect_id);
