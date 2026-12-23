@@ -4204,6 +4204,7 @@ export const additionalBibliography = [
   },
   {
     key: "yoshitomi-2013-izu-aphids",
+    references: ["吉富博之 (2013) 伊豆諸島のアブラムシ相（予報）. Mikurensis 2,"],
     type: "article",
     authors: ["吉富博之"],
     year: "2013",
@@ -4268,6 +4269,7 @@ export const additionalBibliography = [
   },
   {
     key: "yoshitomi-2014-izu-aphids",
+    references: ["吉富博之 (2014) 伊豆諸島のアブラムシ. Rostria 56,"],
     type: "article",
     authors: ["吉富博之"],
     year: "2014",
@@ -4275,15 +4277,18 @@ export const additionalBibliography = [
     journal: "Rostria",
     issue: "56",
     pages: "9–15",
-    url: "https://dl.ndl.go.jp/pid/13776888/1/5",
+    url: "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf",
     pageLinks: {
-      "p. 9": "https://dl.ndl.go.jp/pid/13776888/1/5",
-      "p. 10": "https://dl.ndl.go.jp/pid/13776888/1/6",
-      "p. 11": "https://dl.ndl.go.jp/pid/13776888/1/6",
-      "p. 12": "https://dl.ndl.go.jp/pid/13776888/1/7",
-      "p. 13": "https://dl.ndl.go.jp/pid/13776888/1/7",
-      "p. 14": "https://dl.ndl.go.jp/pid/13776888/1/8",
-      "p. 15": "https://dl.ndl.go.jp/pid/13776888/1/8",
+      "p. 9": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=1",
+      "p. 10": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=2",
+      "p. 11": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=3",
+      "p. 12": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=4",
+      "p. 13": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=5",
+      "p. 14": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=6",
+      "p. 15": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=7",
+      "p. 9–10": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=1",
+      "p. 10–11": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=2",
+      "p. 14–15": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=6",
     },
   },
   {
@@ -4467,6 +4472,205 @@ export const additionalBibliography = [
     "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1_5-9.pdf",
     "pageLinks": {
       "p. 9": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1.pdf#page=10"
+    }
+  },
+  {
+    key: "terada-2012-stathmopoda",
+    type: "article",
+    references: [
+      "Terada (2012) doi:10.18984/lepid.63.1_47"
+    ],
+    title: "Four new species of the genus Stathmopoda (Lepidoptera, Stathmopodidae) closely related to S. flavescens from Japan",
+    authors: [
+      "Takeshi Terada"
+    ],
+    year: "2012",
+    journal: "Lepidoptera Science",
+    volume: "63",
+    issue: "1",
+    pages: "47–59",
+    doi: "10.18984/lepid.63.1_47",
+    url: "https://doi.org/10.18984/lepid.63.1_47"
+  },
+  {
+    key: "arita-gorbunov-1995-synanthedon",
+    type: "article",
+    references: [
+      "Arita & Gorbunov (1995) doi:10.18984/lepid.46.3_137"
+    ],
+    title: "A new host plant for Synanthedon tenue (Butler) in Japan (Lepidoptera, Sesiidae)",
+    authors: [
+      "Yutaka Arita",
+      "Oleg G. Gorbunov"
+    ],
+    year: "1995",
+    journal: "Lepidoptera Science",
+    volume: "46",
+    issue: "3",
+    pages: "137–140",
+    doi: "10.18984/lepid.46.3_137",
+    url: "https://doi.org/10.18984/lepid.46.3_137"
+  },
+  {
+    key: "yamazaki-sugiura-2008-wisteria",
+    type: "article",
+    references: [
+      "Yamazaki & Sugiura (2008) doi:10.1303/aez.2008.191"
+    ],
+    title: "Arthropods associated with bacterium galls on wisteria",
+    authors: [
+      "Kazuo Yamazaki",
+      "Shinji Sugiura"
+    ],
+    year: "2008",
+    journal: "Applied Entomology and Zoology",
+    volume: "43",
+    issue: "2",
+    pages: "191–196",
+    doi: "10.1303/aez.2008.191",
+    url: "https://doi.org/10.1303/aez.2008.191"
+  },
+  {
+    key: "arita-et-al-1997-synanthedon",
+    type: "article",
+    references: [
+      "Arita et al. (1997) doi:10.18984/lepid.48.4_199"
+    ],
+    title: "Four new host plants of Synanthedon tenue (Butler) (Lepidoptera, Sesiidae) in Japan",
+    authors: [
+      "Yutaka Arita",
+      "Oleg G. Gorbunov",
+      "Masumi Ikeda",
+      "Kazuo Hirao"
+    ],
+    year: "1997",
+    journal: "Lepidoptera Science",
+    volume: "48",
+    issue: "4",
+    pages: "199–202",
+    doi: "10.18984/lepid.48.4_199",
+    url: "https://doi.org/10.18984/lepid.48.4_199"
+  },
+  {
+    key: "yamazaki-sugiura-2003-mugwort",
+    type: "article",
+    references: [
+      "Yamazaki & Sugiura (2003) doi:10.18984/lepid.54.3_143"
+    ],
+    title: "Gall-feeding habits in Lepidoptera of Japan. II : A cecidophagous stathmopodid moth attacking the gall of a tortricid moth on the Japanese mugwort",
+    authors: [
+      "Kazuo Yamazaki",
+      "Shinji Sugiura"
+    ],
+    year: "2003",
+    journal: "Lepidoptera Science",
+    volume: "54",
+    issue: "3",
+    pages: "143–146",
+    doi: "10.18984/lepid.54.3_143",
+    url: "https://doi.org/10.18984/lepid.54.3_143"
+  },
+  {
+    key: "matsumoto-2001-nature-study-aphids",
+    type: "article",
+    references: [
+      "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号"
+    ],
+    title: "自然教育園のアブラムシ類",
+    authors: [
+      "松本嘉幸"
+    ],
+    year: "2001",
+    journal: "自然教育園報告",
+    issue: "33",
+    pages: "331–340",
+    url: "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+    pageLinks: {
+      "p. 332": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf#page=2",
+      "p. 333": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf#page=3"
+    }
+  },
+  {
+    key: "nakanishi-et-al-2009-cossus",
+    type: "article",
+    references: [
+      "中西ほか (2009)"
+    ],
+    title: "ナシ園におけるヒメボクトウの寄生状況に関する調査",
+    authors: [
+      "中西友章",
+      "兼田武典",
+      "服部弘明"
+    ],
+    year: "2009",
+    journal: "徳島県立農林水産総合技術支援センター果樹研究所研究報告",
+    issue: "5",
+    pages: "7–15",
+    url: "https://www.pref.tokushima.lg.jp/file/attachment/430690.pdf",
+    pageLinks: {
+      "PDF pp.3・5": "https://www.pref.tokushima.lg.jp/file/attachment/430690.pdf#page=3"
+    }
+  },
+  {
+    key: "konishi-2016-eriborus",
+    type: "article",
+    references: [
+      "Konishi (2016)"
+    ],
+    title: "A New Record of Eriborus applicitus Sheng & Sun, 2006 (Hymenoptera: Ichneumonidae) Parasitic on Cossus insularis (Staudinger, 1892) (Lepidoptera: Cossidae) from Japan",
+    authors: [
+      "Kazuhiko Konishi"
+    ],
+    year: "2016",
+    journal: "Japanese Journal of Systematic Entomology",
+    volume: "22",
+    issue: "2",
+    pages: "155–157",
+    doi: "10.69343/jjsystent.22.2_155",
+    url: "https://doi.org/10.69343/jjsystent.22.2_155",
+    pageLinks: {
+      "p.156": "https://www.jstage.jst.go.jp/article/jjsystent/22/2/22_155/_pdf/-char/en#page=2"
+    }
+  },
+  {
+    key: "takahashi-1992-kiwifruit",
+    type: "article",
+    references: [
+      "高橋 (1992)"
+    ],
+    title: "キイロマイコガのキウイフルーツにおける生態と防除",
+    authors: [
+      "高橋浅夫"
+    ],
+    year: "1992",
+    journal: "植物防疫",
+    volume: "46",
+    issue: "8",
+    pages: "291–294",
+    url: "https://jppa.or.jp/archive/pdf/46_07.pdf#page=23",
+    pageLinks: {
+      "p.291": "https://jppa.or.jp/archive/pdf/46_07.pdf#page=23"
+    }
+  },
+  {
+    key: "tsueda-et-al-2014-persimmon",
+    type: "article",
+    references: [
+      "杖田・妙楽・鈴木 (2014) 岐阜県農業技術センター研究報告14:16–21"
+    ],
+    title: "樹幹害虫フタモンマダラメイガとヒメコスカシバによるカキの被害実態とジアミド系殺虫剤の高濃度少量散布による被害抑制効果について",
+    authors: [
+      "杖田浩二",
+      "妙楽崇",
+      "鈴木俊郎"
+    ],
+    year: "2014",
+    journal: "岐阜県農業技術センター研究報告",
+    issue: "14",
+    pages: "16–21",
+    url: "https://www.g-agri.rd.pref.gifu.lg.jp/pdf/research/houkoku/h25r/14hou03.pdf",
+    pageLinks: {
+      "pp.17–18 第2図": "https://www.g-agri.rd.pref.gifu.lg.jp/pdf/research/houkoku/h25r/14hou03.pdf#page=2"
     }
   },
 ];

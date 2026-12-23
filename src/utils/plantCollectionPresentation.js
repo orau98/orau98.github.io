@@ -1,11 +1,36 @@
 import { getPlantRecordRole } from './flowerVisitPlants.js';
+import { getNonFeedingPlantType } from './hostResource.js';
 import { buildInsectPath } from './insectSlug.js';
 import { isEnglishLocale } from './locale.js';
 import { buildPlantCanonicalMaps } from './plantListMerge.js';
 import { normalizePlantKey } from './plantNameUtils.js';
 import { buildPlantPath } from './siteTaxonomy.js';
 
-export function getCollectionPresentation(locale = 'ja') {
+export function getCollectionRecordLabel(record, locale = 'ja') {
+  const type = getNonFeedingPlantType(record);
+  const labels = {
+    採集植物: ['採集', 'Collection'],
+    産卵植物: ['産卵', 'Oviposition'],
+  };
+  return labels[type]?.[isEnglishLocale(locale) ? 1 : 0] || '';
+}
+
+export function getCollectionPresentation(locale = 'ja', records = []) {
+  const extended = records.some((record) => {
+    const type = getNonFeedingPlantType(record);
+    return type && type !== '採集植物';
+  });
+  if (extended) return isEnglishLocale(locale) ? {
+    insectHeading: 'Plant associations without confirmed feeding',
+    plantHeading: 'Insects associated with this plant without confirmed feeding',
+    qualifier: 'These collection or oviposition records do not establish feeding.',
+    summaryLabel: 'Other records',
+  } : {
+    insectHeading: '摂食未確認の植物との関係',
+    plantHeading: 'この植物で摂食以外の記録がある昆虫',
+    qualifier: '採集・産卵の記録であり、摂食を示すものではありません。',
+    summaryLabel: '摂食未確認',
+  };
   return isEnglishLocale(locale) ? {
     insectHeading: 'Plants on which insects were collected',
     plantHeading: 'Insects collected on this plant',

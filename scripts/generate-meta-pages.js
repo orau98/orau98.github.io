@@ -7,6 +7,7 @@ import {
   renderCollectionMetaSection,
 } from './lib/collectionMeta.mjs';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
+import { getCollectionPresentation } from '../src/utils/plantCollectionPresentation.js';
 import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
 import { buildImageIndex } from './build-image-index.mjs';
 import fs from 'fs';
@@ -1934,9 +1935,10 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     return !collectedIds.has(insect.id) || usage.host || usage.flower || usage.deadLeaf;
   });
   const hasCollection = collectionEntries.length > 0;
+  const collectionCopy = getCollectionPresentation('ja', collectionEntries.flatMap(entry => entry.records));
   const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `成虫の訪花記録${flowerInsects.length}種`,
     deadLeafInsects.length ? `枯れ葉の利用記録${deadLeafInsects.length}種` : '',
-    hasCollection ? `採集記録${collectionEntries.length}種` : ''].filter(Boolean).join('、');
+    hasCollection ? `${collectionCopy.summaryLabel || '採集記録'}${collectionEntries.length}種` : ''].filter(Boolean).join('、');
   const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? '成虫の訪花' : '', usageById.get(insect.id).deadLeaf ? '枯れ葉を利用' : ''].filter(Boolean).join(' / ');
   const displayPlantName = plantName;
   

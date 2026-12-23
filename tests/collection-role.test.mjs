@@ -133,7 +133,16 @@ test('bilingual collection display model uses a separate label, original evidenc
 });
 
 test('four real release records retain raw evidence and plant names, lose only the mistaken host relation, and preserve the related total and route names',()=>{
-  const hostRows=csv('hostplants.csv');
+  // This historical fixture describes the four original collection records.
+  // Restore only the exact, independently audited successor rows; the
+  // dedicated nonfeeding-role regression checks their current representation.
+  const currentRows=csv('hostplants.csv');
+  const later=JSON.parse(readFileSync(new URL('../data/source_audits/nonfeeding-roles-direct-2026-12-23.json',import.meta.url),'utf8'));
+  const byId=new Map(currentRows.map(row=>[row.record_id,row]));
+  const successor=new Map(later.changes.map(row=>[row.id,row]));
+  assert.equal(successor.size,18);
+  for(const [id,entry] of successor)assert.deepEqual(byId.get(id),entry.after,id);
+  const hostRows=currentRows.map(row=>successor.get(row.record_id)?.before??row);
   const ledger=JSON.parse(readFileSync(new URL('../data/source_audits/short-source-host-original-2026-12-23.json',import.meta.url),'utf8'));
   const late=ledger.changes.filter(x=>x.id==='hostplant-906707');
   assert.equal(late.length,1);
