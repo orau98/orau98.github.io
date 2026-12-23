@@ -315,9 +315,12 @@ test('Kabe recheck: July replay is idempotent on a complete successor; mixed bat
     const repeat = runFixture(root);
     assert.equal(repeat.status, 0, repeat.stderr);
     assert.deepEqual(hashes(root), snapshot);
+    assert.equal(later.reference, 'yamashita-1968-chestnut p. 29');
     for (const fakeHosts of [source, [...source.slice(1), later],
       [...source, { ...later, insect_id: 'species-SC000' }],
-      [...source, { ...later, plant_name: 'モミ' }]]) {
+      [...source, { ...later, plant_name: 'モミ' }],
+      [...source, { ...later, reference: 'yamashita-1968-chestnut' }],
+      ...HOST_COLUMNS.map(key => [...source, { ...later, [key]: later[key] + '改変' }])]) {
       writeFixtureCsv(hostPaths[0], fakeHosts, HOST_COLUMNS);
       const before = hashes(root);
       const reject = runFixture(root);

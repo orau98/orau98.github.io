@@ -3393,7 +3393,7 @@ export const additionalBibliography = [
     key: "takahashi-tsubota-2025-crambidae",
     type: "article",
     title: "兵庫県で報告の少ないツトガ科の蛾類について",
-    authors: ["高橋輝男", "坪田瑛"],
+    authors: ["髙橋輝男", "坪田瑛"],
     year: "2025",
     journal: "きべりはむし",
     volume: "48",
@@ -4057,6 +4057,13 @@ export const additionalBibliography = [
     journal: "自然教育園報告",
     pages: "3-19",
     url: "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf",
+    pageLinks: {
+      "p. 6": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=4",
+      "p. 7": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=5",
+      "p. 8": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=6",
+      "p. 9": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=7",
+      "p. 16": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=14",
+    },
     issue: "12",
   },
   {
@@ -4114,6 +4121,9 @@ export const additionalBibliography = [
     journal: "さやばねニューシリーズ",
     pages: "50-51",
     url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%2813%29-50-51.pdf",
+    pageLinks: {
+      "p. 51": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%2813%29-50-51.pdf#page=2",
+    },
     issue: "13",
   },
   {
@@ -4137,6 +4147,9 @@ export const additionalBibliography = [
     journal: "関西病虫害研究会報",
     pages: "28-34",
     url: "https://www.jstage.jst.go.jp/article/kapps1958/10/0/10_28/_pdf",
+    pageLinks: {
+      "p. 29": "https://www.jstage.jst.go.jp/article/kapps1958/10/0/10_28/_pdf#page=2",
+    },
     volume: "10",
   },
   {
@@ -4169,6 +4182,7 @@ export const additionalBibliography = [
     year: "2011",
     journal: "東京都小笠原支庁亜熱帯農業センター 平成23年度試験研究成果概要",
     pages: "1-2",
+    issue: "39-1",
     url: "https://www.tokyo-aff.or.jp/uploaded/attachment/6310.pdf",
   },
   {
@@ -4205,6 +4219,9 @@ export const additionalBibliography = [
     journal: "Fauna Ryukyuana",
     pages: "47-56",
     url: "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf",
+    pageLinks: {
+      "p. 51": "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf#page=6",
+    },
     volume: "58",
   },
   {
@@ -4251,6 +4268,12 @@ export const additionalBibliography = [
     journal: "千葉中央博研究報告特別号",
     pages: "121–130",
     url: "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf",
+    pageLinks: {
+      "p. 122": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=2",
+      "p. 123": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=3",
+      "p. 124": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=4",
+      "p. 125": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=5",
+    },
     issue: "12",
   },
   {

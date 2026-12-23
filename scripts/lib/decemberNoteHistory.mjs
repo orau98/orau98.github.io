@@ -317,8 +317,26 @@ export function notesBeforeCitation188(current) {
   }
   return prior;
 }
+// The integrated original-page audit supersedes only note016's citation.
+// All seven fields must match its sealed successor before projecting the old row.
+export function notesBeforeIntegrated117(current) {
+  const raw = fs.readFileSync(new URL('../../data/source_audits/dec23-integrated117-2026-12-23.json', import.meta.url));
+  assert.equal(sha(raw), '67ea15da3ac308aa16b7d1851417e24872160832de17369d68155b1c904e8d25',
+    'Integrated117 successor ledger changed');
+  const { id, before, after } = JSON.parse(raw).noteChange;
+  assert.equal(id, 'note-literature2-20261201-016');
+  assert.equal(before.record_id, id);
+  assert.deepEqual(Object.keys(before).sort(), ['content','insect_id','note_type','page','record_id','reference','year']);
+  assert.equal(before.reference, 'takahashi-tsubota-2025-crambidae');
+  assert.equal(after.reference, 'matsui-naka-2023-patania pp. 275-276; takahashi-tsubota-2025-crambidae p. 16');
+  assert.deepEqual(after, { ...before, reference: after.reference });
+  assert.deepEqual(current.get(id), after, 'Integrated117 note successor mismatch: ' + id);
+  const prior = new Map(current);
+  prior.set(id, { ...before });
+  return prior;
+}
 export function notesBeforeContinuingOriginal(current) {
-  current = notesBeforeCitation188(notesBeforeKamikiriThree(current));
+  current = notesBeforeCitation188(notesBeforeKamikiriThree(notesBeforeIntegrated117(current)));
   const additional=restoreExactNextNotes(current,additionalOriginalNoteLedger());
   const notes=restoreExactNextNotes(restoreExactNextNotes(additional,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));

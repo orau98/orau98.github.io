@@ -245,6 +245,9 @@ function matchesObject(row, indexes, object) {
 // no different fields, other new hosts or fabricated associations qualify.
 const LATER_CHESTNUT_ID = 'host-literature2-20261201-144';
 const LATER_CHESTNUT_HASH = 'd71462c155b636af51183409976f4bce911a815db22400b06def26f8619ff043';
+// B117 original printed-page correction (Yamashita, 1968, p. 29).
+// Seal every successor field and authenticate the historical reference-only projection.
+const LATER_CHESTNUT_SUCCESSOR_HASH = 'c002a8b6f9f7ae78c3f9594f14778742bc31f961cdcc99114d56eb6acf491afb';
 
 function transformCsv(target, additions, targetInsectIds) {
   if (!fs.existsSync(target.path)) throw new Error(`Missing target: ${target.path}`);
@@ -276,7 +279,11 @@ function transformCsv(target, additions, targetInsectIds) {
     beforeCount += 1;
     if (target.kind === 'hosts' && recordId === LATER_CHESTNUT_ID) {
       const canonical = Object.fromEntries([...HOST_COLUMNS].sort().map(key => [key, row[indexes[key]]]));
-      if (crypto.createHash('sha256').update(JSON.stringify(canonical)).digest('hex') !== LATER_CHESTNUT_HASH) {
+      const shaRow = value => crypto.createHash('sha256').update(JSON.stringify(value)).digest('hex');
+      const predecessor = { ...canonical, reference: 'yamashita-1968-chestnut' };
+      if (canonical.reference !== 'yamashita-1968-chestnut p. 29' ||
+          shaRow(canonical) !== LATER_CHESTNUT_SUCCESSOR_HASH ||
+          shaRow(predecessor) !== LATER_CHESTNUT_HASH) {
         throw new Error('Changed later chestnut host record');
       }
       hasLaterChestnut = true;
