@@ -8,6 +8,10 @@ import {
 
 // 文献名とリンクのマッピング（書籍はAmazonアソシエイト、非売品・論文等は一次情報）
 export const sourceLinks = {
+  "村瀬ますみ (2002) 蛾類通信220:383": "https://publ.moth.jp/tsushin/201-250/jhj220.pdf#page=9",
+  "村瀬ますみ (2006) 蛾類通信238:232": "https://publ.moth.jp/tsushin/201-250/jhj238.pdf#page=2",
+  "村瀬 (2011) 蛾類通信260:232–234, pp.232–234 Figs. 4–6": "https://publ.moth.jp/tsushin/251-300/jhj260.pdf#page=4",
+
   "日本産蛾類標準図鑑1": buildAmazonBookUrl('405403845X'),
   "日本産蛾類標準図鑑2": buildAmazonBookUrl('4054038468'),
   "日本産蛾類標準図鑑3": buildAmazonBookUrl('405405109X'),
