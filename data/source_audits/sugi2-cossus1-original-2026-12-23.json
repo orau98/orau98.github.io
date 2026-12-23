@@ -1,0 +1,107 @@
+{
+  "noteChanges": [
+    {
+      "id": "note-sugi1987-p050-03",
+      "before": {
+        "record_id": "note-sugi1987-p050-03",
+        "insect_id": "species-4113",
+        "note_type": "生態情報",
+        "content": "新潟県の弥彦山では、ガマズミのつぼみと葉をつづった巣から幼虫が見つかった。成熟した幼虫は巣を出て土中で蛹になる。",
+        "reference": "日本産蛾類生態図鑑 p. 50",
+        "page": "50",
+        "year": "1987"
+      },
+      "after": {
+        "record_id": "note-sugi1987-p050-03",
+        "insect_id": "species-4113",
+        "note_type": "生態情報",
+        "content": "新潟県の弥彦山では、ガマズミの変色したつぼみと糞をつづった巣から幼虫が見つかった。成熟した幼虫は巣を出て土中で蛹になる。",
+        "reference": "日本産蛾類生態図鑑 p. 50",
+        "page": "50",
+        "year": "1987"
+      },
+      "source": "杉繁郎編 (1987) 日本産蛾類生態図鑑",
+      "page": "50",
+      "pdfPage": 27,
+      "evidence": "原画像p50は変色した蕾と糞で綴られた巣。葉は糞の誤読。成熟巣脱出土中蛹。"
+    },
+    {
+      "id": "note-sugi1987-p091-03",
+      "before": {
+        "record_id": "note-sugi1987-p091-03",
+        "insect_id": "species-3689",
+        "note_type": "生態情報",
+        "content": "クリのいがの刺を食べ、果実の発育停止や落果を引き起こす例が報告されている。年に2〜3回発生し、蛹で越冬する。",
+        "reference": "日本産蛾類生態図鑑 p. 91",
+        "page": "91",
+        "year": "1987"
+      },
+      "after": {
+        "record_id": "note-sugi1987-p091-03",
+        "insect_id": "species-3689",
+        "note_type": "生態情報",
+        "content": "クリのいがの刺を食べ、果実の発育停止や若はぜを引き起こす例が報告されている。年に2〜3回発生し、蛹で越冬する。",
+        "reference": "日本産蛾類生態図鑑 p. 91",
+        "page": "91",
+        "year": "1987"
+      },
+      "source": "杉繁郎編 (1987) 日本産蛾類生態図鑑",
+      "page": "91",
+      "pdfPage": 47,
+      "evidence": "原画像p91は毬果の刺を食害し発育停止や若はぜ。若はぜは落果と区別する（栃木農試研報1974 https://www.agrinet.pref.tochigi.lg.jp/nousi/kenpou/kp_018/kp_018_07.pdf#page=3）"
+    }
+  ],
+  "insectChange": {
+    "id": "species-1629",
+    "before": {
+      "insect_id": "species-1629",
+      "family": "Cossidae",
+      "family_jp": "ボクトウガ科",
+      "subfamily": "Cossinae",
+      "subfamily_jp": "ボクトウガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Cossus",
+      "subgenus": "",
+      "species": "insularis",
+      "subspecies": "",
+      "author": "(Staudinger)",
+      "year": "1892",
+      "japanese_name": "ヒメボクトウ",
+      "old_japanese_name": "",
+      "alternative_name": "コガタボクトウ",
+      "other_names": "",
+      "scientific_name": "Cossus insularis Staudinger, 1892",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-1629",
+      "family": "Cossidae",
+      "family_jp": "ボクトウガ科",
+      "subfamily": "Cossinae",
+      "subfamily_jp": "ボクトウガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Cossus",
+      "subgenus": "",
+      "species": "insularis",
+      "subspecies": "",
+      "author": "(Staudinger)",
+      "year": "1892",
+      "japanese_name": "ヒメボクトウ",
+      "old_japanese_name": "",
+      "alternative_name": "コガタボクトウ",
+      "other_names": "",
+      "scientific_name": "Cossus insularis (Staudinger, 1892)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "source": "日本産蛾類標準図鑑 III p342 PDF172, original visual heading",
+    "evidence": "Cossus insularis (Staudinger, 1892); author field already parenthesized. Preserve published old English scientific meta URL as technical redirect.",
+    "oldMetaSlug": "cossus-insularis-staudinger-1892",
+    "newMetaSlug": "cossus-insularis"
+  }
+}

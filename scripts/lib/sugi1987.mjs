@@ -16,6 +16,19 @@ const ledger = JSON.parse(raw);
 const followupRaw = fs.readFileSync(new URL('../../data/source_audits/sugi-1987-followup.json', import.meta.url));
 assert.equal(sha(followupRaw), '66dd03ec44156425e499be6f6dd4ddb77182fe78390e42c9eaea111ebb42f72b', '関連文献の寄主台帳の変更を確認してください');
 const followup = JSON.parse(followupRaw);
+// The two later original-image OCR corrections retain the historical ledger
+// bytes, and require the complete original projected row before applying.
+const successorRaw = fs.readFileSync(new URL('../../data/source_audits/sugi2-cossus1-original-2026-12-23.json', import.meta.url));
+assert.equal(sha(successorRaw), '87eb867b59d76258fc5866daf5893da4c6fc79d67095b7bbecaaeef2d252e327');
+const noteSuccessors = new Map(JSON.parse(successorRaw).noteChanges.map(row => [row.id, row]));
+assert.deepEqual([...noteSuccessors.keys()], ['note-sugi1987-p050-03','note-sugi1987-p091-03']);
+export function applySugiNoteSuccessor(note) {
+  const edit = noteSuccessors.get(note.record_id);
+  if (!edit) return note;
+  assert.deepEqual(note, edit.before, edit.id + ' sealed predecessor');
+  assert.deepEqual({...edit.before, content:edit.after.content}, edit.after, edit.id + ' content-only successor');
+  return edit.after;
+}
 const relatedPrefix = 'host-refcheck-';
 const citation = (page, continuation) => {
   if (!continuation) return title + ' p. ' + page;
@@ -46,7 +59,7 @@ export function projectSugi(records = ledger.records) {
     const reference = citation(p, row.continued_on);
     if (content) {
       const rid = 'note-sugi1987-' + key;
-      notes.set(rid, { record_id: rid, insect_id: id, note_type: '生態情報', content, reference, page: String(p), year: '1987' });
+      notes.set(rid, applySugiNoteSuccessor({ record_id: rid, insect_id: id, note_type: '生態情報', content, reference, page: String(p), year: '1987' }));
     }
     for (const [index, plant] of row.hosts.entries()) {
       const pair = id + '/' + plant.name;
