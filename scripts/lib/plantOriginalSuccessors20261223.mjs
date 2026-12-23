@@ -9,7 +9,12 @@ const laterBytes=fs.readFileSync(new URL('../../data/source_audits/continuing-or
 if (crypto.createHash('sha256').update(laterBytes).digest('hex') !== '37dd42e8bcdc6b7cafc0c45946439f0f8f3ab25953ebff6579f81111c41ceecc') throw new Error('Continuing plant ledger SHA-256 mismatch');
 const nextBytes=fs.readFileSync(new URL('../../data/source_audits/next-original-plant_profiles-2026-12-23.json',import.meta.url));
 if (crypto.createHash('sha256').update(nextBytes).digest('hex') !== '3ebc169ee4c2a9ed37545c2eddaff8e9d638c54538c8cc46011bc06017dd8f79') throw new Error('Next plant ledger SHA-256 mismatch');
-const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes];
+const habitatBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-habitat-two-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(habitatBytes).digest('hex') !== 'b4c295719bc8f165313ba051356945d023b8bdf5a2f4142e0cdb9f1587c5a046') throw new Error('Habitat two successor ledger SHA-256 mismatch');
+const habitatEntries=JSON.parse(habitatBytes).changes;
+const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
+const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
+const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
 const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && c.before.page === row.page && c.before.printed_page === row.printed_page && fields(c).includes(field));
 export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
@@ -24,6 +29,9 @@ export function restorePriorOriginalValues(rows) {
  return rows.map(row => {
    const entry = entries.find(c => c.id === row.profile_id);
    if (!entry) return row;
+   // For these two new habitat corrections, only the full audited predecessor
+   // or successor may be replayed; the production --check requires successor.
+   if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Habitat successor row changed: '+entry.id);
    const out = {...row};
    for (const field of fields(entry)) {
       if (!lookup(row, field) || ![entry.before[field], entry.after[field]].includes(row[field])) throw new Error('Original-image plant successor source value changed: ' + entry.id + ':' + field);
@@ -37,6 +45,7 @@ export function applyOriginalSuccessors(rows) {
    const matches = rows.filter(row => row.profile_id === entry.id);
    if (matches.length !== 1) throw new Error('Original-image plant successor missing or repeated: ' + entry.id);
    const row = matches[0];
+   if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Habitat predecessor row changed: '+entry.id);
    for (const field of fields(entry)) {
       if (!lookup(row, field) || row[field] !== entry.before[field]) throw new Error('Original-image plant successor prior value changed: ' + entry.id + ':' + field);
       row[field] = entry.after[field];
