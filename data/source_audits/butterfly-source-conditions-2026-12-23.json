@@ -1,0 +1,3466 @@
+{
+  "base_commit": "94e377717dbf4d17611cb8a251c735e066021e44",
+  "base_table_sha256": "ce0e14cc00bede8c4968c4e6a042bc8c68fe5626aaa9a74d909a1e1a64bedd7a",
+  "counts": {
+    "modified": 128,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "hostplant-006166",
+      "before": {
+        "record_id": "hostplant-006166",
+        "insect_id": "species-20364",
+        "plant_name": "チヂミザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006166",
+        "insect_id": "species-20363",
+        "plant_name": "チヂミザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.251: チヂミザサはヒメヒカゲの食草欄。シロオビヒメヒカゲ食草欄とは分離。",
+      "category": "wrong species attribution"
+    },
+    {
+      "id": "hostplant-006199",
+      "before": {
+        "record_id": "hostplant-006199",
+        "insect_id": "species-20374",
+        "plant_name": "イワノガリヤス",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006199",
+        "insect_id": "species-20373",
+        "plant_name": "イワノガリヤス",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.263: ツマジロウラジャノメ Lasiommata deidamia の食草欄にイワノガリヤス。現行 species-20374 は同じ和名だが学名 L. epimenides。",
+      "category": "wrong species attribution"
+    },
+    {
+      "id": "hostplant-006200",
+      "before": {
+        "record_id": "hostplant-006200",
+        "insect_id": "species-20374",
+        "plant_name": "ヒメノガリヤス",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006200",
+        "insect_id": "species-20373",
+        "plant_name": "ヒメノガリヤス",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.263: ツマジロウラジャノメ Lasiommata deidamia の食草欄にヒメノガリヤス。現行 species-20374 は同じ和名だが学名 L. epimenides。",
+      "category": "wrong species attribution"
+    },
+    {
+      "id": "hostplant-913480",
+      "before": {
+        "record_id": "hostplant-913480",
+        "insect_id": "species-20382",
+        "plant_name": "ノリウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-913480",
+        "insect_id": "species-20380",
+        "plant_name": "ノリウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.274: ヒカゲチョウ Lethe sicelis の生態欄に訪花植物としてノリウツギ。クロヒカゲモドキの記載ではない。",
+      "category": "wrong species attribution / adult flower visit"
+    },
+    {
+      "id": "hostplant-913481",
+      "before": {
+        "record_id": "hostplant-913481",
+        "insect_id": "species-20382",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-913481",
+        "insect_id": "species-20380",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.274: ヒカゲチョウ Lethe sicelis の生態欄に訪花植物としてヒヨドリバナ。クロヒカゲモドキの記載ではない。",
+      "category": "wrong species attribution / adult flower visit"
+    },
+    {
+      "id": "hostplant-913482",
+      "before": {
+        "record_id": "hostplant-913482",
+        "insect_id": "species-20382",
+        "plant_name": "オカトラノオ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-913482",
+        "insect_id": "species-20380",
+        "plant_name": "オカトラノオ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.274: ヒカゲチョウ Lethe sicelis の生態欄に訪花植物としてオカトラノオ。クロヒカゲモドキの記載ではない。",
+      "category": "wrong species attribution / adult flower visit"
+    },
+    {
+      "id": "hostplant-006266",
+      "before": {
+        "record_id": "hostplant-006266",
+        "insect_id": "species-20398",
+        "plant_name": "ホウライカガミ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006266",
+        "insect_id": "species-20397",
+        "plant_name": "ホウライカガミ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.289: ツマムラサキマダラ Euploea mulciber の食草欄にホウライカガミ。現行 species-20398 E. tulliolus は同じ和名だが学名別。",
+      "category": "wrong species attribution"
+    },
+    {
+      "id": "hostplant-006267",
+      "before": {
+        "record_id": "hostplant-006267",
+        "insect_id": "species-20398",
+        "plant_name": "ガジュマル",
+        "plant_family": "クワ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006267",
+        "insect_id": "species-20397",
+        "plant_name": "ガジュマル",
+        "plant_family": "クワ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.289: ツマムラサキマダラ Euploea mulciber の食草欄にガジュマル。現行 species-20398 E. tulliolus は同じ和名だが学名別。",
+      "category": "wrong species attribution"
+    },
+    {
+      "id": "hostplant-004802",
+      "before": {
+        "record_id": "hostplant-004802",
+        "insect_id": "species-20178",
+        "plant_name": "タイサンボク",
+        "plant_family": "モクレン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 29"
+      },
+      "after": {
+        "record_id": "hostplant-004802",
+        "insect_id": "species-20178",
+        "plant_name": "タイサンボク",
+        "plant_family": "モクレン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "タイサンボクで飼育すると摂食したが2齢で死亡。羽化までの成育は確認されていない（白水2006 p.29）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.29: コモンタイマイの1卵をタイサンボクで飼育、食いつきは順調だが2齢で死亡。",
+      "category": "captive trial failure"
+    },
+    {
+      "id": "hostplant-004779",
+      "before": {
+        "record_id": "hostplant-004779",
+        "insect_id": "species-20176",
+        "plant_name": "オガタマノキ",
+        "plant_family": "モクレン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004779",
+        "insect_id": "species-20176",
+        "plant_name": "オガタマノキ",
+        "plant_family": "モクレン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録。（白水2006 p.28）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.28: 3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-004790",
+      "before": {
+        "record_id": "hostplant-004790",
+        "insect_id": "species-20176",
+        "plant_name": "タイサンボク",
+        "plant_family": "モクレン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004790",
+        "insect_id": "species-20176",
+        "plant_name": "タイサンボク",
+        "plant_family": "モクレン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録。（白水2006 p.28）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.28: 3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-027",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-027",
+        "insect_id": "species-20220",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 86"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-027",
+        "insect_id": "species-20220",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "インゲンマメで良好に成育する。（白水2006 p.86）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.86: インゲンマメで良好に成育する。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-005872",
+      "before": {
+        "record_id": "hostplant-005872",
+        "insect_id": "species-20303",
+        "plant_name": "ゴボウ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005872",
+        "insect_id": "species-20303",
+        "plant_name": "ゴボウ",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "本葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食。ゴボウの本葉だけを食べ、双葉は食べない。（白水2006 p.184）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.184: 代用食。ゴボウの本葉だけを食べ、双葉は食べない。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-006018",
+      "before": {
+        "record_id": "hostplant-006018",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006018",
+        "insect_id": "species-20317",
+        "plant_name": "スズムシバナ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "スズムシバナによる全幼虫期飼育で正常食草と同程度に成育。（白水2006 p.197）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.197: スズムシバナによる全幼虫期飼育で正常食草と同程度に成育。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-006020",
+      "before": {
+        "record_id": "hostplant-006020",
+        "insect_id": "species-20318",
+        "plant_name": "オギノツメ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006020",
+        "insect_id": "species-20318",
+        "plant_name": "オギノツメ",
+        "plant_family": "キツネノマゴ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育の際にオギノツメを食べる。（白水2006 p.198）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.198: 飼育の際にオギノツメを食べる。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-006089",
+      "before": {
+        "record_id": "hostplant-006089",
+        "insect_id": "species-20335",
+        "plant_name": "ヒカゲスミレ",
+        "plant_family": "スミレ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006089",
+        "insect_id": "species-20335",
+        "plant_name": "ヒカゲスミレ",
+        "plant_family": "スミレ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫に与えればヒカゲスミレを食べる。（白水2006 p.217）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.217: 幼虫に与えればヒカゲスミレを食べる。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-006131",
+      "before": {
+        "record_id": "hostplant-006131",
+        "insect_id": "species-20348",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006131",
+        "insect_id": "species-20348",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "クズは代用食。（白水2006 p.236）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.236: クズは代用食。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-006177",
+      "before": {
+        "record_id": "hostplant-006177",
+        "insect_id": "species-20367",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006177",
+        "insect_id": "species-20367",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "自然状態の食草コゴメスゲ・オオササガヤとは別に、ススキで飼育可能。（白水2006 p.256）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.256: 自然状態の食草コゴメスゲ・オオササガヤとは別に、ススキで飼育可能。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-006204",
+      "before": {
+        "record_id": "hostplant-006204",
+        "insect_id": "species-20378",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006204",
+        "insect_id": "species-20378",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育時にススキを与えるとよく成育。（白水2006 p.271）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.271: 飼育時にススキを与えるとよく成育。",
+      "category": "captive qualifier clarification"
+    },
+    {
+      "id": "hostplant-005844",
+      "before": {
+        "record_id": "hostplant-005844",
+        "insect_id": "species-20301",
+        "plant_name": "コウトウエノキ",
+        "plant_family": "アサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005844",
+        "insect_id": "species-20301",
+        "plant_name": "コウトウエノキ",
+        "plant_family": "アサ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "ラオスにおける食草記録（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: ムラサキテングチョウのコウトウエノキはラオス食草。",
+      "category": "overseas qualifier"
+    },
+    {
+      "id": "hostplant-006258",
+      "before": {
+        "record_id": "hostplant-006258",
+        "insect_id": "species-20395",
+        "plant_name": "キョウチクトウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006258",
+        "insect_id": "species-20395",
+        "plant_name": "キョウチクトウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "国外での食草記録（白水2006 p.289）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.289: ガランピマダラのキョウチクトウは国外の食草群。八重山の食草はリュウキュウテイカカズラ。",
+      "category": "overseas qualifier"
+    },
+    {
+      "id": "hostplant-005557",
+      "before": {
+        "record_id": "hostplant-005557",
+        "insect_id": "species-20265",
+        "plant_name": "シシンラン",
+        "plant_family": "イワタバコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005557",
+        "insect_id": "species-20265",
+        "plant_name": "シシンラン",
+        "plant_family": "イワタバコ科",
+        "observation_type": "",
+        "plant_part": "花蕾・子房",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫は花蕾に食入し子房を食べる。花蕾以外の部位は食べない（白水2006 p.145）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.145: 幼虫は花蕾に食入し子房を食べる。花蕾以外の部位は食べない",
+      "category": "plant part restriction"
+    },
+    {
+      "id": "hostplant-005561",
+      "before": {
+        "record_id": "hostplant-005561",
+        "insect_id": "species-20267",
+        "plant_name": "カナムグラ",
+        "plant_family": "アサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005561",
+        "insect_id": "species-20267",
+        "plant_name": "カナムグラ",
+        "plant_family": "アサ科",
+        "observation_type": "",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "カナムグラの花穂を食べる場合がある（白水2006 p.146）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.146: カナムグラの花穂を食べる場合がある",
+      "category": "plant part restriction"
+    },
+    {
+      "id": "hostplant-005613",
+      "before": {
+        "record_id": "hostplant-005613",
+        "insect_id": "species-20268",
+        "plant_name": "ミセバヤ",
+        "plant_family": "ベンケイソウ科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 147"
+      },
+      "after": {
+        "record_id": "hostplant-005613",
+        "insect_id": "species-20268",
+        "plant_name": "ミセバヤ",
+        "plant_family": "ベンケイソウ科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない（白水2006 p.147）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.147: 自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない",
+      "category": "poor host"
+    },
+    {
+      "id": "hostplant-005831",
+      "before": {
+        "record_id": "hostplant-005831",
+        "insect_id": "species-20296",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005831",
+        "insect_id": "species-20296",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "蕾・花",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫はクララの蕾・花のみを食べる（白水2006 p.169）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.169: 幼虫はクララの蕾・花のみを食べる",
+      "category": "plant part restriction"
+    },
+    {
+      "id": "hostplant-005835",
+      "before": {
+        "record_id": "hostplant-005835",
+        "insect_id": "species-20298",
+        "plant_name": "カメバヒキオコシ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半"
+      },
+      "after": {
+        "record_id": "hostplant-005835",
+        "insect_id": "species-20298",
+        "plant_name": "カメバヒキオコシ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育",
+      "category": "early instar only"
+    },
+    {
+      "id": "hostplant-005836",
+      "before": {
+        "record_id": "hostplant-005836",
+        "insect_id": "species-20298",
+        "plant_name": "クロバナヒキオコシ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半"
+      },
+      "after": {
+        "record_id": "hostplant-005836",
+        "insect_id": "species-20298",
+        "plant_name": "クロバナヒキオコシ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育（白水2006 p.170）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 幼虫期前半は花穂を摂食。4齢からシワクシケアリの巣内でアリ幼虫を食べて成育",
+      "category": "early instar only"
+    },
+    {
+      "id": "hostplant-005837",
+      "before": {
+        "record_id": "hostplant-005837",
+        "insect_id": "species-20299",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005837",
+        "insect_id": "species-20299",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
+      "category": "early instar only"
+    },
+    {
+      "id": "hostplant-005838",
+      "before": {
+        "record_id": "hostplant-005838",
+        "insect_id": "species-20299",
+        "plant_name": "ナガボノシロワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005838",
+        "insect_id": "species-20299",
+        "plant_name": "ナガボノシロワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
+      "category": "early instar only"
+    },
+    {
+      "id": "hostplant-005839",
+      "before": {
+        "record_id": "hostplant-005839",
+        "insect_id": "species-20299",
+        "plant_name": "ナガボノアカワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005839",
+        "insect_id": "species-20299",
+        "plant_name": "ナガボノアカワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
+      "category": "early instar only"
+    },
+    {
+      "id": "hostplant-005840",
+      "before": {
+        "record_id": "hostplant-005840",
+        "insect_id": "species-20299",
+        "plant_name": "カライトソウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期後半はクシケアリの幼虫・卵を捕食"
+      },
+      "after": {
+        "record_id": "hostplant-005840",
+        "insect_id": "species-20299",
+        "plant_name": "カライトソウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "花穂",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育（白水2006 p.171）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.171: 幼虫期前半は花穂の内部を摂食。4齢からクシケアリの巣内でアリの卵・幼虫を食べて成育",
+      "category": "early instar only"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-039",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-039",
+        "insect_id": "species-20236",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 105"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-039",
+        "insect_id": "species-20236",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "与えればよく食べるが、全幼虫期を飼育できるかどうかは不明（白水2006 p.105）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 与えればよく食べるが、全幼虫期を飼育できるかどうかは不明",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-004778",
+      "before": {
+        "record_id": "hostplant-004778",
+        "insect_id": "species-20176",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 28"
+      },
+      "after": {
+        "record_id": "hostplant-004778",
+        "insect_id": "species-20176",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "ヤマザクラで全幼虫期を飼育した記録（白水2006 p.28）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.28: ヤマザクラで全幼虫期を飼育した記録",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-004804",
+      "before": {
+        "record_id": "hostplant-004804",
+        "insect_id": "species-20179",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004804",
+        "insect_id": "species-20179",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "クスノキで飼育可能（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: クスノキで飼育可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-004846",
+      "before": {
+        "record_id": "hostplant-004846",
+        "insect_id": "species-20179",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004846",
+        "insect_id": "species-20179",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵および摂食の報告がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 産卵および摂食の報告がある",
+      "category": "feeding and oviposition"
+    },
+    {
+      "id": "hostplant-004842",
+      "before": {
+        "record_id": "hostplant-004842",
+        "insect_id": "species-20179",
+        "plant_name": "コクサギ",
+        "plant_family": "ミカン科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004842",
+        "insect_id": "species-20179",
+        "plant_name": "コクサギ",
+        "plant_family": "ミカン科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
+      "category": "wild feeding and oviposition"
+    },
+    {
+      "id": "hostplant-004843",
+      "before": {
+        "record_id": "hostplant-004843",
+        "insect_id": "species-20179",
+        "plant_name": "マツカゼソウ",
+        "plant_family": "ミカン科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004843",
+        "insect_id": "species-20179",
+        "plant_name": "マツカゼソウ",
+        "plant_family": "ミカン科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
+      "category": "wild feeding and oviposition"
+    },
+    {
+      "id": "hostplant-004806",
+      "before": {
+        "record_id": "hostplant-004806",
+        "insect_id": "species-20179",
+        "plant_name": "コスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004806",
+        "insect_id": "species-20179",
+        "plant_name": "コスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
+      "category": "wild feeding and oviposition"
+    },
+    {
+      "id": "hostplant-004848",
+      "before": {
+        "record_id": "hostplant-004848",
+        "insect_id": "species-20179",
+        "plant_name": "キバナコスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004848",
+        "insect_id": "species-20179",
+        "plant_name": "キバナコスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
+      "category": "wild feeding and oviposition"
+    },
+    {
+      "id": "hostplant-004807",
+      "before": {
+        "record_id": "hostplant-004807",
+        "insect_id": "species-20179",
+        "plant_name": "シャクヤク",
+        "plant_family": "ボタン科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004807",
+        "insect_id": "species-20179",
+        "plant_name": "シャクヤク",
+        "plant_family": "ボタン科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "野外で産卵し幼虫が摂食して成長する場合がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 野外で産卵し幼虫が摂食して成長する場合がある",
+      "category": "wild feeding and oviposition"
+    },
+    {
+      "id": "hostplant-004809",
+      "before": {
+        "record_id": "hostplant-004809",
+        "insect_id": "species-20179",
+        "plant_name": "セキチク",
+        "plant_family": "ナデシコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004809",
+        "insect_id": "species-20179",
+        "plant_name": "セキチク",
+        "plant_family": "ナデシコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "終齢幼虫がセキチクを食べて蛹化した記録（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 終齢幼虫がセキチクを食べて蛹化した記録",
+      "category": "late larval feeding"
+    },
+    {
+      "id": "hostplant-004811",
+      "before": {
+        "record_id": "hostplant-004811",
+        "insect_id": "species-20179",
+        "plant_name": "ウイキョウ",
+        "plant_family": "セリ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004811",
+        "insect_id": "species-20179",
+        "plant_name": "ウイキョウ",
+        "plant_family": "セリ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 全幼虫期を飼育できた例がある",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-004849",
+      "before": {
+        "record_id": "hostplant-004849",
+        "insect_id": "species-20179",
+        "plant_name": "アフリカンマリーゴールド",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004849",
+        "insect_id": "species-20179",
+        "plant_name": "アフリカンマリーゴールド",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 全幼虫期を飼育できた例がある",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-004851",
+      "before": {
+        "record_id": "hostplant-004851",
+        "insect_id": "species-20179",
+        "plant_name": "パセリ",
+        "plant_family": "セリ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 30"
+      },
+      "after": {
+        "record_id": "hostplant-004851",
+        "insect_id": "species-20179",
+        "plant_name": "パセリ",
+        "plant_family": "セリ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期を飼育できた例がある（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 全幼虫期を飼育できた例がある",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-007",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-007",
+        "insect_id": "species-20180",
+        "plant_name": "オクエゾサイシン",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 31"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-007",
+        "insect_id": "species-20180",
+        "plant_name": "オクエゾサイシン",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育の際に与えると摂食するが順調に成育しない場合が多い（白水2006 p.31）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.31: 飼育の際に与えると摂食するが順調に成育しない場合が多い",
+      "category": "captive failure/scope"
+    },
+    {
+      "id": "hostplant-004944",
+      "before": {
+        "record_id": "hostplant-004944",
+        "insect_id": "species-20184",
+        "plant_name": "カラタチ",
+        "plant_family": "ミカン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 38"
+      },
+      "after": {
+        "record_id": "hostplant-004944",
+        "insect_id": "species-20184",
+        "plant_name": "カラタチ",
+        "plant_family": "ミカン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育時の好適な代用食（白水2006 p.38）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.38: 飼育時の好適な代用食",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-004946",
+      "before": {
+        "record_id": "hostplant-004946",
+        "insect_id": "species-20185",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 39"
+      },
+      "after": {
+        "record_id": "hostplant-004946",
+        "insect_id": "species-20185",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "クスノキで飼育された例がある（白水2006 p.39）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.39: クスノキで飼育された例がある",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-009",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-009",
+        "insect_id": "species-20190",
+        "plant_name": "オクエゾサイシン",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 45"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-009",
+        "insect_id": "species-20190",
+        "plant_name": "オクエゾサイシン",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "オクエゾサイシンで幼虫期を飼育できる（白水2006 p.45）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.45: オクエゾサイシンで幼虫期を飼育できる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-010",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-010",
+        "insect_id": "species-20190",
+        "plant_name": "コクサギ",
+        "plant_family": "ミカン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 45"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-010",
+        "insect_id": "species-20190",
+        "plant_name": "コクサギ",
+        "plant_family": "ミカン科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "人為的に全幼虫期を飼育しうるが成育はよくない（白水2006 p.45）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.45: 人為的に全幼虫期を飼育しうるが成育はよくない",
+      "category": "captive poor growth"
+    },
+    {
+      "id": "hostplant-004810",
+      "before": {
+        "record_id": "hostplant-004810",
+        "insect_id": "species-20179",
+        "plant_name": "イヌコウジュ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004810",
+        "insect_id": "species-20179",
+        "plant_name": "イヌコウジュ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "食べたという報告がある。観察条件・齢・部位の詳細は当該出典に記載なし（白水2006 p.30）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.30: 食べたという報告がある。観察条件・齢・部位の詳細は当該出典に記載なし",
+      "category": "feeding record"
+    },
+    {
+      "id": "hostplant-005066",
+      "before": {
+        "record_id": "hostplant-005066",
+        "insect_id": "species-20197",
+        "plant_name": "Capparis heyneana",
+        "plant_family": "フウチョウソウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005066",
+        "insect_id": "species-20197",
+        "plant_name": "Capparis heyneana",
+        "plant_family": "フウチョウソウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "マレー半島での食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.58: マレー半島での食草記録。日本国内の確実な食草は不明とされる",
+      "category": "overseas"
+    },
+    {
+      "id": "hostplant-005066-1",
+      "before": {
+        "record_id": "hostplant-005066-1",
+        "insect_id": "species-20197",
+        "plant_name": "テリハツゲモドキ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典の学名は Drypetes littoralis"
+      },
+      "after": {
+        "record_id": "hostplant-005066-1",
+        "insect_id": "species-20197",
+        "plant_name": "テリハツゲモドキ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "パラワン島での食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.58: パラワン島での食草記録。日本国内の確実な食草は不明とされる",
+      "category": "overseas"
+    },
+    {
+      "id": "hostplant-005066-2",
+      "before": {
+        "record_id": "hostplant-005066-2",
+        "insect_id": "species-20197",
+        "plant_name": "Drypetes poilanei",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005066-2",
+        "insect_id": "species-20197",
+        "plant_name": "Drypetes poilanei",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "ラオスでの食草記録。日本国内の確実な食草は不明とされる（白水2006 p.58）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.58: ラオスでの食草記録。日本国内の確実な食草は不明とされる",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-017",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-017",
+        "insect_id": "species-20198",
+        "plant_name": "コマツナ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 59"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-017",
+        "insect_id": "species-20198",
+        "plant_name": "コマツナ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.59）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-018",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-018",
+        "insect_id": "species-20198",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 59"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-018",
+        "insect_id": "species-20198",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育可能だが食いつきが悪い（白水2006 p.59）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: 飼育可能だが食いつきが悪い",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-019",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-019",
+        "insect_id": "species-20199",
+        "plant_name": "コマツナ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 59"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-019",
+        "insect_id": "species-20199",
+        "plant_name": "コマツナ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "コマツナのみで累代飼育できる（白水2006 p.59）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: コマツナのみで累代飼育できる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005069",
+      "before": {
+        "record_id": "hostplant-005069",
+        "insect_id": "species-20199",
+        "plant_name": "セイヨウフウチョウソウ",
+        "plant_family": "フウチョウソウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 59"
+      },
+      "after": {
+        "record_id": "hostplant-005069",
+        "insect_id": "species-20199",
+        "plant_name": "セイヨウフウチョウソウ",
+        "plant_family": "フウチョウソウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "昆虫温室のセイヨウフウチョウソウによく産卵し幼虫も成育するが、成虫はギョボクを食べたものより小型（白水2006 p.59）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.59: 昆虫温室のセイヨウフウチョウソウによく産卵し幼虫も成育するが、成虫はギョボクを食べたものより小型",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005244",
+      "before": {
+        "record_id": "hostplant-005244",
+        "insect_id": "species-20217",
+        "plant_name": "ハブソウ",
+        "plant_family": "マメ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 78"
+      },
+      "after": {
+        "record_id": "hostplant-005244",
+        "insect_id": "species-20217",
+        "plant_name": "ハブソウ",
+        "plant_family": "マメ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.78: 国外での食草記録。石垣島での食草は植栽のモクセンナ",
+      "category": "overseas"
+    },
+    {
+      "id": "hostplant-005245",
+      "before": {
+        "record_id": "hostplant-005245",
+        "insect_id": "species-20217",
+        "plant_name": "ハネセンナ",
+        "plant_family": "マメ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 78"
+      },
+      "after": {
+        "record_id": "hostplant-005245",
+        "insect_id": "species-20217",
+        "plant_name": "ハネセンナ",
+        "plant_family": "マメ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.78: 国外での食草記録。石垣島での食草は植栽のモクセンナ",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-026",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-026",
+        "insect_id": "species-20217",
+        "plant_name": "ナンバンサイカチ",
+        "plant_family": "マメ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 78"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-026",
+        "insect_id": "species-20217",
+        "plant_name": "ナンバンサイカチ",
+        "plant_family": "マメ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "国外での食草記録。石垣島での食草は植栽のモクセンナ（白水2006 p.78）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.78: 国外での食草記録。石垣島での食草は植栽のモクセンナ",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-031",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-031",
+        "insect_id": "species-20226",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 91"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-031",
+        "insect_id": "species-20226",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "人工給餌で全幼虫期の飼育が可能（白水2006 p.91）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 人工給餌で全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-032",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-032",
+        "insect_id": "species-20226",
+        "plant_name": "ウラジロガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 91"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-032",
+        "insect_id": "species-20226",
+        "plant_name": "ウラジロガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.91）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-033",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-033",
+        "insect_id": "species-20226",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 91"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-033",
+        "insect_id": "species-20226",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.91）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-034",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-034",
+        "insect_id": "species-20226",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 91"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-034",
+        "insect_id": "species-20226",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.91）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-035",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-035",
+        "insect_id": "species-20227",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 91"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-035",
+        "insect_id": "species-20227",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.91）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.91: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-094",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-094",
+        "insect_id": "species-20237",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 106"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-094",
+        "insect_id": "species-20237",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.106）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.106: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-095",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-095",
+        "insect_id": "species-20237",
+        "plant_name": "キンキマメザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 106"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-095",
+        "insect_id": "species-20237",
+        "plant_name": "キンキマメザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.106）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.106: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-096",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-096",
+        "insect_id": "species-20246",
+        "plant_name": "ナラガシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-096",
+        "insect_id": "species-20246",
+        "plant_name": "ナラガシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-097",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-097",
+        "insect_id": "species-20246",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-097",
+        "insect_id": "species-20246",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-098",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-098",
+        "insect_id": "species-20246",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-098",
+        "insect_id": "species-20246",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-099",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-099",
+        "insect_id": "species-20246",
+        "plant_name": "ブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-099",
+        "insect_id": "species-20246",
+        "plant_name": "ブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-100",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-100",
+        "insect_id": "species-20246",
+        "plant_name": "イヌブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-100",
+        "insect_id": "species-20246",
+        "plant_name": "イヌブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-101",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-101",
+        "insect_id": "species-20247",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-101",
+        "insect_id": "species-20247",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型",
+      "category": "captive poor growth"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-102",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-102",
+        "insect_id": "species-20247",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 117"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-102",
+        "insect_id": "species-20247",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.117: 自然状態の食草ではない。全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型",
+      "category": "captive poor growth"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-105",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-105",
+        "insect_id": "species-20248",
+        "plant_name": "シリブカガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 122"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-105",
+        "insect_id": "species-20248",
+        "plant_name": "シリブカガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.122）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.122: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-106",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-106",
+        "insect_id": "species-20248",
+        "plant_name": "キンキマメザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 122"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-106",
+        "insect_id": "species-20248",
+        "plant_name": "キンキマメザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.122）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.122: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005852",
+      "before": {
+        "record_id": "hostplant-005852",
+        "insect_id": "species-20302",
+        "plant_name": "オオイヌノフグリ",
+        "plant_family": "オオバコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005852",
+        "insect_id": "species-20302",
+        "plant_name": "オオイヌノフグリ",
+        "plant_family": "オオバコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "越冬後幼虫が食べる植物として記載があり、代用食にもなる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 越冬後幼虫が食べる植物として記載があり、代用食にもなる",
+      "category": "postwinter and substitute feeding"
+    },
+    {
+      "id": "hostplant-005854",
+      "before": {
+        "record_id": "hostplant-005854",
+        "insect_id": "species-20302",
+        "plant_name": "ミヤマクワガタ類",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005854",
+        "insect_id": "species-20302",
+        "plant_name": "ミヤマクワガタ類",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005855",
+      "before": {
+        "record_id": "hostplant-005855",
+        "insect_id": "species-20302",
+        "plant_name": "キクバクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005855",
+        "insect_id": "species-20302",
+        "plant_name": "キクバクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005856",
+      "before": {
+        "record_id": "hostplant-005856",
+        "insect_id": "species-20302",
+        "plant_name": "シラゲキクバクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005856",
+        "insect_id": "species-20302",
+        "plant_name": "シラゲキクバクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005857",
+      "before": {
+        "record_id": "hostplant-005857",
+        "insect_id": "species-20302",
+        "plant_name": "エゾミヤマトラノオ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005857",
+        "insect_id": "species-20302",
+        "plant_name": "エゾミヤマトラノオ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005858",
+      "before": {
+        "record_id": "hostplant-005858",
+        "insect_id": "species-20302",
+        "plant_name": "アポイクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005858",
+        "insect_id": "species-20302",
+        "plant_name": "アポイクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005859",
+      "before": {
+        "record_id": "hostplant-005859",
+        "insect_id": "species-20302",
+        "plant_name": "バンダイクワガタ",
+        "plant_family": "",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005859",
+        "insect_id": "species-20302",
+        "plant_name": "バンダイクワガタ",
+        "plant_family": "",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005860",
+      "before": {
+        "record_id": "hostplant-005860",
+        "insect_id": "species-20302",
+        "plant_name": "シナノヒメクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005860",
+        "insect_id": "species-20302",
+        "plant_name": "シナノヒメクワガタ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005864",
+      "before": {
+        "record_id": "hostplant-005864",
+        "insect_id": "species-20302",
+        "plant_name": "ヒロハヤマヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "原典では代用食として記載"
+      },
+      "after": {
+        "record_id": "hostplant-005864",
+        "insect_id": "species-20302",
+        "plant_name": "ヒロハヤマヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.183）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.183: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005888",
+      "before": {
+        "record_id": "hostplant-005888",
+        "insect_id": "species-20306",
+        "plant_name": "カラムシ",
+        "plant_family": "イラクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 185"
+      },
+      "after": {
+        "record_id": "hostplant-005888",
+        "insect_id": "species-20306",
+        "plant_name": "カラムシ",
+        "plant_family": "イラクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった（白水2006 p.185）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.185: 産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった",
+      "category": "captive poor growth and oviposition"
+    },
+    {
+      "id": "hostplant-006241",
+      "before": {
+        "record_id": "hostplant-006241",
+        "insect_id": "species-20389",
+        "plant_name": "ツルモウリンカ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "hostplant-006241",
+        "insect_id": "species-20389",
+        "plant_name": "ツルモウリンカ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 日本での飼育記録。原典は自然状態の食草ではないと明記",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-044",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-044",
+        "insect_id": "species-20389",
+        "plant_name": "キジョラン",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-044",
+        "insect_id": "species-20389",
+        "plant_name": "キジョラン",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 日本での飼育記録。原典は自然状態の食草ではないと明記",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-045",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-045",
+        "insect_id": "species-20389",
+        "plant_name": "ホウライアオカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-045",
+        "insect_id": "species-20389",
+        "plant_name": "ホウライアオカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "日本での飼育記録。原典は自然状態の食草ではないと明記（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 日本での飼育記録。原典は自然状態の食草ではないと明記",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-046",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-046",
+        "insect_id": "species-20389",
+        "plant_name": "ソメモノカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-046",
+        "insect_id": "species-20389",
+        "plant_name": "ソメモノカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における食草記録（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-047",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-047",
+        "insect_id": "species-20389",
+        "plant_name": "タイワンキジョラン",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-047",
+        "insect_id": "species-20389",
+        "plant_name": "タイワンキジョラン",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における食草記録（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-048",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-048",
+        "insect_id": "species-20389",
+        "plant_name": "フナバラソウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-048",
+        "insect_id": "species-20389",
+        "plant_name": "フナバラソウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における食草記録（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-049",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-049",
+        "insect_id": "species-20389",
+        "plant_name": "タイワンシタキソウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-049",
+        "insect_id": "species-20389",
+        "plant_name": "タイワンシタキソウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における食草記録（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 台湾における食草記録",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-051",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-051",
+        "insect_id": "species-20390",
+        "plant_name": "リュウキュウガシワ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 282"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-051",
+        "insect_id": "species-20390",
+        "plant_name": "リュウキュウガシワ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.282）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-052",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-052",
+        "insect_id": "species-20390",
+        "plant_name": "ツルモウリンカ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 282"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-052",
+        "insect_id": "species-20390",
+        "plant_name": "ツルモウリンカ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.282）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-053",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-053",
+        "insect_id": "species-20390",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 282"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-053",
+        "insect_id": "species-20390",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.282）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-054",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-054",
+        "insect_id": "species-20390",
+        "plant_name": "ホウライカモメヅル",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 282"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-054",
+        "insect_id": "species-20390",
+        "plant_name": "ホウライカモメヅル",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における食草記録（白水2006 p.282）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 台湾における食草記録",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-055",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-055",
+        "insect_id": "species-20390",
+        "plant_name": "コウトウイケマ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 282"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-055",
+        "insect_id": "species-20390",
+        "plant_name": "コウトウイケマ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における食草記録（白水2006 p.282）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.282: 台湾における食草記録",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-056",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-056",
+        "insect_id": "species-20392",
+        "plant_name": "マダガスカルジャスミン",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 283"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-056",
+        "insect_id": "species-20392",
+        "plant_name": "マダガスカルジャスミン",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "昆虫園内での産卵記録があり、代用食としても報告されている（白水2006 p.283）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.283: 昆虫園内での産卵記録があり、代用食としても報告されている",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-001",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-001",
+        "insect_id": "species-20167",
+        "plant_name": "タカアシサイシン",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "終齢幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 18"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-001",
+        "insect_id": "species-20167",
+        "plant_name": "タカアシサイシン",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "終齢幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "終齢幼虫に与えるとよく摂食する中国産植物（白水2006 p.18）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.18: 終齢幼虫に与えるとよく摂食する中国産植物",
+      "category": "late instar captive"
+    },
+    {
+      "id": "hostplant-004764",
+      "before": {
+        "record_id": "hostplant-004764",
+        "insect_id": "species-20171",
+        "plant_name": "ヤマエンゴサク",
+        "plant_family": "ケシ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 21"
+      },
+      "after": {
+        "record_id": "hostplant-004764",
+        "insect_id": "species-20171",
+        "plant_name": "ヤマエンゴサク",
+        "plant_family": "ケシ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫の1–3齢で利用する食草（白水2006 p.21）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.21: 幼虫の1–3齢で利用する食草",
+      "category": "early instar food"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-002",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-002",
+        "insect_id": "species-20171",
+        "plant_name": "ムラサキケマン",
+        "plant_family": "ケシ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "終齢幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 21"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-002",
+        "insect_id": "species-20171",
+        "plant_name": "ムラサキケマン",
+        "plant_family": "ケシ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "終齢幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "終齢幼虫はムラサキケマンで飼育可能（白水2006 p.21）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.21: 終齢幼虫はムラサキケマンで飼育可能",
+      "category": "late instar captive"
+    },
+    {
+      "id": "hostplant-004775",
+      "before": {
+        "record_id": "hostplant-004775",
+        "insect_id": "species-20174",
+        "plant_name": "ウマノスズクサ",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 25"
+      },
+      "after": {
+        "record_id": "hostplant-004775",
+        "insect_id": "species-20174",
+        "plant_name": "ウマノスズクサ",
+        "plant_family": "ウマノスズクサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "日本本土のウマノスズクサで全幼虫期の飼育が可能で成育も良好（白水2006 p.25）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.25: 日本本土のウマノスズクサで全幼虫期の飼育が可能で成育も良好",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005051",
+      "before": {
+        "record_id": "hostplant-005051",
+        "insect_id": "species-20193",
+        "plant_name": "ダイコン",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 52"
+      },
+      "after": {
+        "record_id": "hostplant-005051",
+        "insect_id": "species-20193",
+        "plant_name": "ダイコン",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "ダイコンに産卵例があり飼育も可能（白水2006 p.52）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.52: ダイコンに産卵例があり飼育も可能",
+      "category": "captive and oviposition"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-011",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-011",
+        "insect_id": "species-20194",
+        "plant_name": "エゾワサビ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 53"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-011",
+        "insect_id": "species-20194",
+        "plant_name": "エゾワサビ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-012",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-012",
+        "insect_id": "species-20194",
+        "plant_name": "コンロンソウ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 53"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-012",
+        "insect_id": "species-20194",
+        "plant_name": "コンロンソウ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-013",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-013",
+        "insect_id": "species-20194",
+        "plant_name": "キレハイヌガラシ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 53"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-013",
+        "insect_id": "species-20194",
+        "plant_name": "キレハイヌガラシ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-014",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-014",
+        "insect_id": "species-20194",
+        "plant_name": "イヌガラシ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 53"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-014",
+        "insect_id": "species-20194",
+        "plant_name": "イヌガラシ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.53）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-015",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-015",
+        "insect_id": "species-20195",
+        "plant_name": "イヌガラシ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 53"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-015",
+        "insect_id": "species-20195",
+        "plant_name": "イヌガラシ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-016",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-016",
+        "insect_id": "species-20195",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 53"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-016",
+        "insect_id": "species-20195",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.53: 全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-005085",
+      "before": {
+        "record_id": "hostplant-005085",
+        "insect_id": "species-20200",
+        "plant_name": "ハルザキイヌガラシ",
+        "plant_family": "",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 60"
+      },
+      "after": {
+        "record_id": "hostplant-005085",
+        "insect_id": "species-20200",
+        "plant_name": "ハルザキイヌガラシ",
+        "plant_family": "",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "与えれば幼虫が食べる（白水2006 p.60）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.60: 与えれば幼虫が食べる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-024",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-024",
+        "insect_id": "species-20211",
+        "plant_name": "ヒイラギナンテン",
+        "plant_family": "メギ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 71"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-024",
+        "insect_id": "species-20211",
+        "plant_name": "ヒイラギナンテン",
+        "plant_family": "メギ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "代用食となる（白水2006 p.71）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.71: 代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-028",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-028",
+        "insect_id": "species-20224",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 89"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-028",
+        "insect_id": "species-20224",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "幼虫に与えればよく食べる（白水2006 p.89）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.89: 幼虫に与えればよく食べる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-020",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-020",
+        "insect_id": "species-20235",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 105"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-020",
+        "insect_id": "species-20235",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.105）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-021",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-021",
+        "insect_id": "species-20235",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 105"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-021",
+        "insect_id": "species-20235",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.105）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-038",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-038",
+        "insect_id": "species-20236",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 105"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-038",
+        "insect_id": "species-20236",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "全幼虫期の飼育が可能（白水2006 p.105）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 全幼虫期の飼育が可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-037",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-037",
+        "insect_id": "species-20236",
+        "plant_name": "ペカン",
+        "plant_family": "クルミ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 105"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-037",
+        "insect_id": "species-20236",
+        "plant_name": "ペカン",
+        "plant_family": "クルミ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "摂食良好で代用食となる（白水2006 p.105）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.105: 摂食良好で代用食となる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-093",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-093",
+        "insect_id": "species-20284",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 156"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-093",
+        "insect_id": "species-20284",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育時に与えると良好に成育する（白水2006 p.156）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.156: 飼育時に与えると良好に成育する",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-041",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-041",
+        "insect_id": "species-20297",
+        "plant_name": "ハマエンドウ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 170"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-041",
+        "insect_id": "species-20297",
+        "plant_name": "ハマエンドウ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育時に与えると食べる（白水2006 p.170）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 飼育時に与えると食べる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-042",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-042",
+        "insect_id": "species-20297",
+        "plant_name": "エゾヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 170"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-042",
+        "insect_id": "species-20297",
+        "plant_name": "エゾヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育時に与えると食べる（白水2006 p.170）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 飼育時に与えると食べる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-043",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-043",
+        "insect_id": "species-20297",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 170"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-043",
+        "insect_id": "species-20297",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "飼育時に与えると食べる（白水2006 p.170）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 飼育時に与えると食べる",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-040",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-040",
+        "insect_id": "species-20297",
+        "plant_name": "ツルフジバカマ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 170"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-040",
+        "insect_id": "species-20297",
+        "plant_name": "ツルフジバカマ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "青森県でまれに食草となる。飼育時にも与えれば食べる（白水2006 p.170）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.170: 青森県でまれに食草となる。飼育時にも与えれば食べる",
+      "category": "captive and wild host"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-077",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-077",
+        "insect_id": "species-20358",
+        "plant_name": "クワノハエノキ",
+        "plant_family": "アサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 241"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-077",
+        "insect_id": "species-20358",
+        "plant_name": "クワノハエノキ",
+        "plant_family": "アサ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "良好な代用食（白水2006 p.241）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.241: 良好な代用食",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-006235",
+      "before": {
+        "record_id": "hostplant-006235",
+        "insect_id": "species-20386",
+        "plant_name": "メダケ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006235",
+        "insect_id": "species-20386",
+        "plant_name": "メダケ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "房総半島における食草として報告されている（白水2006 p.277）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.277: 房総半島における食草として報告されている",
+      "category": "regional food"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-081",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-081",
+        "insect_id": "species-20401",
+        "plant_name": "ホザキサルノオ",
+        "plant_family": "キントラノオ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 297"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-081",
+        "insect_id": "species-20401",
+        "plant_name": "ホザキサルノオ",
+        "plant_family": "キントラノオ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "台湾における幼虫食草（白水2006 p.297）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.297: 台湾における幼虫食草",
+      "category": "overseas"
+    },
+    {
+      "id": "host-shirouzu-audit-20261125-115",
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-115",
+        "insect_id": "species-20423",
+        "plant_name": "カモガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 314"
+      },
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-115",
+        "insect_id": "species-20423",
+        "plant_name": "カモガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "カモガヤで飼育可能（白水2006 p.314）。"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.314: カモガヤで飼育可能",
+      "category": "captive qualifier"
+    },
+    {
+      "id": "hostplant-006216",
+      "before": {
+        "record_id": "hostplant-006216",
+        "insect_id": "species-20380",
+        "plant_name": "アズマザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006216",
+        "insect_id": "species-20380",
+        "plant_name": "アズマネザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "Shirozu2006 p274 original アズマネザサ; Tokyo RDB distinguishes Sasaella ramosa from Pleioblastus chino, profile001209; exact OCR missing ネ",
+      "category": "OCR"
+    },
+    {
+      "id": "hostplant-006314",
+      "before": {
+        "record_id": "hostplant-006314",
+        "insect_id": "species-20419",
+        "plant_name": "アズマザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006314",
+        "insect_id": "species-20419",
+        "plant_name": "アズマネザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "Shirozu2006 p312 original アズマネザサ; Tokyo RDB distinguishes Sasaella ramosa from Pleioblastus chino, profile001209; exact OCR missing ネ",
+      "category": "OCR"
+    }
+  ]
+}
