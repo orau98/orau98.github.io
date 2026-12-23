@@ -29,7 +29,7 @@ export const sourceLinks = {
   "松井英子 (1984)": "https://www.moth.jp/pubs/jhj",
   "大林隆司・竹内浩二 (1996)": "https://www.moth.jp/pubs/jhj",
   "富永智 (1998) 蛾類通信198号": "https://www.moth.jp/pubs/jhj",
-  "越野誠一郎 (1999) 蛾類通信202号": "https://www.moth.jp/pubs/jhj",
+  "越野誠一郎 (1999) 蛾類通信202号": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=15",
   "蛾類通信": "https://www.moth.jp/pubs/jhj",
   "日本産カミキリムシ": buildAmazonBookUrl('4486017412'),
   "日本産蝶類標準図鑑": buildAmazonBookUrl('4052022963'),

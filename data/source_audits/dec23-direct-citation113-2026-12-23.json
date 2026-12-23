@@ -1,0 +1,1957 @@
+{
+  "base": "3325e5a250649211c50f880609fe9c482705b32d",
+  "all": 31845,
+  "direct": [
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004285",
+        "insect_id": "species-6112",
+        "plant_name": "ヒノキ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾; 日本のキリガ; 杉繁郎 (1983) 蛾類通信121:329-331",
+        "notes": "1982年6月25日、長野県開田村西野付近のヒノキで幼虫4頭を採集 / ヒノキを与えて飼育し、翌春に1雌が羽化 / 同年7月18日、神奈川県丹沢山塊のヤビツ峠でも幼虫を採集"
+      },
+      "atom": "杉繁郎 (1983) 蛾類通信121:329-331",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004286",
+        "insect_id": "species-6112",
+        "plant_name": "アスナロ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾; 日本のキリガ; 富樫一次 (1986) 蛾類通信137:183-185",
+        "notes": "石川県中島町のアスナロ林内で幼虫1頭を採集 / 成虫は得られなかった"
+      },
+      "atom": "富樫一次 (1986) 蛾類通信137:183-185",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004287",
+        "insect_id": "species-6112",
+        "plant_name": "スギ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾; 日本のキリガ; 中村正直 (1984) 蛾類通信128:34",
+        "notes": "1984年7月15日、埼玉県三峰神社付近のスギから多数の幼虫を採集 / 採集幼虫を飼育して新食草として記録"
+      },
+      "atom": "中村正直 (1984) 蛾類通信128:34",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=2"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004294",
+        "insect_id": "species-6115",
+        "plant_name": "コメツガ",
+        "plant_family": "マツ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 神保一義 (1997) 蛾類通信195:325-326",
+        "notes": "卵からの給餌試験 / 終齢幼虫がコメツガ Tsuga diversifolia を摂食 / 野外寄主の確認ではない"
+      },
+      "atom": "神保一義 (1997) 蛾類通信195:325-326",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=5"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004296",
+        "insect_id": "species-6115",
+        "plant_name": "ウラジロモミ",
+        "plant_family": "マツ科",
+        "observation_type": "飼育",
+        "plant_part": "新芽基部の柔らかい枝、葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 柳田慶浩・飯塚新真 (1997) 蛾類通信194:307-310; 神保一義 (1997) 蛾類通信195:325-326",
+        "notes": "卵からの給餌試験 / 若齢はウラジロモミの新芽基部の柔らかい枝を主に摂食 / 4齢以降は新葉も摂食 / 数十卵のうち終齢まで残ったのは2頭 / 1頭は前蛹化後に蛹化せず死亡 / ウラジロモミは好適な食餌植物ではないと評価"
+      },
+      "atom": "柳田慶浩・飯塚新真 (1997) 蛾類通信194:307-310",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj194.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004296",
+        "insect_id": "species-6115",
+        "plant_name": "ウラジロモミ",
+        "plant_family": "マツ科",
+        "observation_type": "飼育",
+        "plant_part": "新芽基部の柔らかい枝、葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 柳田慶浩・飯塚新真 (1997) 蛾類通信194:307-310; 神保一義 (1997) 蛾類通信195:325-326",
+        "notes": "卵からの給餌試験 / 若齢はウラジロモミの新芽基部の柔らかい枝を主に摂食 / 4齢以降は新葉も摂食 / 数十卵のうち終齢まで残ったのは2頭 / 1頭は前蛹化後に蛹化せず死亡 / ウラジロモミは好適な食餌植物ではないと評価"
+      },
+      "atom": "神保一義 (1997) 蛾類通信195:325-326",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=5"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-citation-1987-140-004411",
+        "insect_id": "species-6147",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+        "notes": "長野県上田市山口でコナラの新芽を食べていた終齢幼虫を観察"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-citation-1987-140-004412",
+        "insect_id": "species-6147",
+        "plant_name": "サクラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+        "notes": "コナラで採集した終齢幼虫に飼育下で与え、摂食を確認"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-citation-1987-140-004413",
+        "insect_id": "species-6147",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+        "notes": "コナラで採集した終齢幼虫に飼育下で与え、摂食を確認"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-citation-1987-140-004414",
+        "insect_id": "species-6147",
+        "plant_name": "ヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+        "notes": "コナラで採集した終齢幼虫に飼育下で与え、摂食を確認"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905865",
+        "insect_id": "species-23074",
+        "plant_name": "ヤナギラン",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "梅津 (2023)",
+        "notes": "葉にmineを作る / 北海道・秋田県で飼育により確認"
+      },
+      "atom": "梅津 (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905866",
+        "insect_id": "species-3207",
+        "plant_name": "ネザサ類",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "松井ら (2023)",
+        "notes": "鳥取県産の成虫から採卵し、ネザサの一種で幼虫が葉面組織を食べて成虫まで生育"
+      },
+      "atom": "松井ら (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=16"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905867",
+        "insect_id": "species-23073",
+        "plant_name": "ハリエンジュ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "平野 (2023)",
+        "notes": "長野県で確認 / Robinia pseudoacacia"
+      },
+      "atom": "平野 (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905877",
+        "insect_id": "species-3251",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "藤原麒一郎 (1981) 蛾類通信110号「ハラナガキマダラメイガの食草」",
+        "notes": "バラ科のアズキナシ（Sorbus alnifolia）を食草として確認"
+      },
+      "atom": "藤原麒一郎 (1981) 蛾類通信110号「ハラナガキマダラメイガの食草」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj110.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905922",
+        "insect_id": "species-2562",
+        "plant_name": "サツマイモ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "富永 (1997)",
+        "notes": "サツマイモ Ipomoea batatasを食草として沖縄本島で確認"
+      },
+      "atom": "富永 (1997)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905943",
+        "insect_id": "species-5695",
+        "plant_name": "チドリノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "藤原麒一郎 (1981) 蛾類通信111号「ネグロケンモンの食草追加」",
+        "notes": "チドリノキ（カエデ科）を食草として確認"
+      },
+      "atom": "藤原麒一郎 (1981) 蛾類通信111号「ネグロケンモンの食草追加」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-905944",
+        "insect_id": "species-4686",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」",
+        "notes": "リョウブ（岐阜県岐阜市金華山）を食草として確認"
+      },
+      "atom": "藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-906046",
+        "insect_id": "species-6024",
+        "plant_name": "ヤマモモ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1989)",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "atom": "小木広行 (1989)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-906716",
+        "insect_id": "species-4527",
+        "plant_name": "ナガミボチョウジ",
+        "plant_family": "アカネ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "富永智 (1998) 蛾類通信198号",
+        "notes": "沖縄本島で産み付けられた卵を植物ごと持ち帰り、鉢植えのナガミボチョウジを与えて成虫まで飼育"
+      },
+      "atom": "富永智 (1998) 蛾類通信198号",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-906726",
+        "insect_id": "species-5467",
+        "plant_name": "シラキ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "越野誠一郎 (1999) 蛾類通信202号",
+        "notes": "飼育下でシラキの葉を与え、幼虫が摂食することを確認"
+      },
+      "atom": "越野誠一郎 (1999) 蛾類通信202号",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907286",
+        "insect_id": "species-5359",
+        "plant_name": "イソヤマアオキ",
+        "plant_family": "ツヅラフジ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "沖縄島でイソヤマアオキから飼育羽化した個体に基づく記録 / 原報の和名は「コウシュウヤク」"
+      },
+      "atom": "Kishida, Y. (2010)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-2.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907287",
+        "insect_id": "species-4950",
+        "plant_name": "リュウキュウガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "リュウキュウガキ Diospyros maritima（カキノキ科）から幼虫を採取・飼育"
+      },
+      "atom": "Kishida, Y. (2010)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-2.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907291",
+        "insect_id": "species-3807",
+        "plant_name": "クスドイゲ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Sato, Fu & Kawakami (2011)",
+        "notes": "クスドイゲ Xylosma congesta（ヤナギ科）を食草"
+      },
+      "atom": "Sato, Fu & Kawakami (2011)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-5.pdf#page=23"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907292",
+        "insect_id": "species-1597",
+        "plant_name": "エビヅル",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Kudo & Kudo (2014)",
+        "notes": "エビヅル Vitis ficifolia、ノブドウ Ampelopsis glandulosa を食草"
+      },
+      "atom": "Kishida, Kudo & Kudo (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907293",
+        "insect_id": "species-0057",
+        "plant_name": "クマシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "クマシデ Carpinus japonica（カバノキ科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907294",
+        "insect_id": "species-0079",
+        "plant_name": "マンサク",
+        "plant_family": "マンサク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "マンサク Hamamelis japonica（マンサク科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907295",
+        "insect_id": "species-0080",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "カマツカ Pourthiaea villosa（バラ科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907296",
+        "insect_id": "species-0078",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907297",
+        "insect_id": "species-0063",
+        "plant_name": "シバヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "シバヤナギ Salix japonica（ヤナギ科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907298",
+        "insect_id": "species-0051",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "シナノキ Tilia japonica（シナノキ科）を食草 / 日本初記録"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907299",
+        "insect_id": "species-1973",
+        "plant_name": "リュウキュウマメガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Nasu (2012)",
+        "notes": "リュウキュウマメガキ Diospyros japonica（カキノキ科）を食草"
+      },
+      "atom": "Nasu (2012)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea22-1.pdf#page=14"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907301",
+        "insect_id": "species-4137",
+        "plant_name": "ムニンイヌグス",
+        "plant_family": "クスノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hashimoto (2019)",
+        "notes": "ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草"
+      },
+      "atom": "Hashimoto (2019)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea25-1.pdf#page=47"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907302",
+        "insect_id": "species-4139",
+        "plant_name": "ヤマモモ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hashimoto (2019)",
+        "notes": "ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集"
+      },
+      "atom": "Hashimoto (2019)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea25-1.pdf#page=47"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907618",
+        "insect_id": "species-3807",
+        "plant_name": "ヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Sato, Fu & Kawakami (2011)",
+        "notes": "クスドイゲ Xylosma congesta（ヤナギ科）を食草"
+      },
+      "atom": "Sato, Fu & Kawakami (2011)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-5.pdf#page=23"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907619",
+        "insect_id": "species-1597",
+        "plant_name": "ノブドウ",
+        "plant_family": "ブドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Kudo & Kudo (2014)",
+        "notes": "エビヅル Vitis ficifolia、ノブドウ Ampelopsis glandulosa を食草"
+      },
+      "atom": "Kishida, Kudo & Kudo (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907620",
+        "insect_id": "species-0078",
+        "plant_name": "ウラジロノキ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907621",
+        "insect_id": "species-0063",
+        "plant_name": "ヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "シバヤナギ Salix japonica（ヤナギ科）を食草"
+      },
+      "atom": "Hirano (2014)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907622",
+        "insect_id": "species-4137",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hashimoto (2019)",
+        "notes": "ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草"
+      },
+      "atom": "Hashimoto (2019)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea25-1.pdf#page=47"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-907623",
+        "insect_id": "species-4139",
+        "plant_name": "フトモモ",
+        "plant_family": "フトモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hashimoto (2019)",
+        "notes": "ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集"
+      },
+      "atom": "Hashimoto (2019)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea25-1.pdf#page=47"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913279",
+        "insect_id": "species-4973",
+        "plant_name": "トキワガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」",
+        "notes": "トキワガキ（岐阜県岐阜市長良）を食草として確認"
+      },
+      "atom": "藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913342",
+        "insect_id": "species-5424",
+        "plant_name": "マルバハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913343",
+        "insect_id": "species-5424",
+        "plant_name": "キハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913344",
+        "insect_id": "species-5424",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913345",
+        "insect_id": "species-5424",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "atom": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913407",
+        "insect_id": "species-5810",
+        "plant_name": "ミゾソバ",
+        "plant_family": "タデ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "山本光人 (1998)",
+        "notes": "ミゾソバ Polygonum thunbergii（タデ科）から幼虫を採集"
+      },
+      "atom": "山本光人 (1998)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913411",
+        "insect_id": "species-4528",
+        "plant_name": "シラタマカズラ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "棚原功・棚原恵 (1999)",
+        "notes": "シラタマカズラ Psychotria serpens（アカネ科）から幼虫を初めて発見 / 世界初記録"
+      },
+      "atom": "棚原功・棚原恵 (1999)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=5"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913412",
+        "insect_id": "species-5467",
+        "plant_name": "ナンキンハゼ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "越野誠一郎 (1999) 蛾類通信202号",
+        "notes": "採卵飼育でナンキンハゼの葉を与え、幼虫が摂食して成虫に達した"
+      },
+      "atom": "越野誠一郎 (1999) 蛾類通信202号",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913415",
+        "insect_id": "species-5698",
+        "plant_name": "クロツバラ",
+        "plant_family": "クロウメモドキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "高橋滋 (1999)",
+        "notes": "クロツバラ Rhamnus davurica（クロウメモドキ科）であることが判明"
+      },
+      "atom": "高橋滋 (1999)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913416",
+        "insect_id": "species-6110",
+        "plant_name": "エゾリンドウ",
+        "plant_family": "リンドウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1999)",
+        "notes": "エゾリンドウ Gentiana triflora（リンドウ科）から終齢幼虫を採集"
+      },
+      "atom": "小木広行 (1999)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=4"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913417",
+        "insect_id": "species-4005",
+        "plant_name": "コンロンカ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "棚原功 (1999)",
+        "notes": "コンロンカ葉上の幼虫を採集・飼育し、途中でウスギコンロンカに切り替えて羽化した"
+      },
+      "atom": "棚原功 (1999)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=9"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913418",
+        "insect_id": "species-3905",
+        "plant_name": "テイカカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "竹内浩二・大林隆司 (1999)",
+        "notes": "テイカカズラ Trachelospermum asiaticum（キョウチクトウ科）から幼虫を採集"
+      },
+      "atom": "竹内浩二・大林隆司 (1999)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=12"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913420",
+        "insect_id": "species-6155",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "杉繁郎 (1999)",
+        "notes": "シナノキの葉をつづる老熟幼虫を採集し、飼育下で蛹化・羽化した / 採集後の摂食はほとんど観察されなかった"
+      },
+      "atom": "杉繁郎 (1999)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/201-250/jhj206.pdf#page=14"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913423",
+        "insect_id": "species-5164",
+        "plant_name": "シマツユクサ",
+        "plant_family": "ツユクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "シマツユクサ Commelina diffusa（ツユクサ科）を食草"
+      },
+      "atom": "Kishida, Y. (2010)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-2.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913424",
+        "insect_id": "species-5169",
+        "plant_name": "キダチハマグルマ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "キダチハマグルマ Wadalia biflora（キク科）から飼育羽化"
+      },
+      "atom": "Kishida, Y. (2010)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-2.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913425",
+        "insect_id": "species-5170",
+        "plant_name": "ケタデ",
+        "plant_family": "タデ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "ケタデ Polygonum barbatum（タデ科）から飼育羽化"
+      },
+      "atom": "Kishida, Y. (2010)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea21-2.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913427",
+        "insect_id": "species-2244",
+        "plant_name": "ホウロクイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Nasu (2012)",
+        "notes": "ホウロクイチゴ Rubus sieboldii（バラ科）を食草"
+      },
+      "atom": "Nasu (2012)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea22-1.pdf#page=14"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0256",
+        "insect_id": "species-1048",
+        "plant_name": "ヤチヤナギ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0257",
+        "insect_id": "species-1060",
+        "plant_name": "ホザキナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0258",
+        "insect_id": "species-1082",
+        "plant_name": "ノコギリソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0259",
+        "insect_id": "species-1119",
+        "plant_name": "ゴマナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0260",
+        "insect_id": "species-1119",
+        "plant_name": "ノコンギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0261",
+        "insect_id": "species-1093",
+        "plant_name": "ウラジロタデ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0262",
+        "insect_id": "species-1087",
+        "plant_name": "オオヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0263",
+        "insect_id": "species-1120",
+        "plant_name": "イグサ",
+        "plant_family": "イグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "Oku & Kusunoki (2018)",
+        "notes": ""
+      },
+      "atom": "Oku & Kusunoki (2018)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0264",
+        "insect_id": "species-2589",
+        "plant_name": "イジュ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Owada (2017)",
+        "notes": ""
+      },
+      "atom": "Owada (2017)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-1.pdf#page=29"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0265",
+        "insect_id": "species-2587",
+        "plant_name": "ヤマモモ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Owada (2017)",
+        "notes": ""
+      },
+      "atom": "Owada (2017)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-1.pdf#page=29"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0266",
+        "insect_id": "species-2587",
+        "plant_name": "オニグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Owada (2017)",
+        "notes": ""
+      },
+      "atom": "Owada (2017)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-1.pdf#page=29"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0267",
+        "insect_id": "species-5369",
+        "plant_name": "カキノキ属",
+        "plant_family": "カキノキ科",
+        "observation_type": "野外（国外）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Watabiki et al. (2019)",
+        "notes": ""
+      },
+      "atom": "Watabiki et al. (2019)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-4.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0268",
+        "insect_id": "species-5369",
+        "plant_name": "Planchonella属",
+        "plant_family": "アカテツ科",
+        "observation_type": "野外（国外）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Watabiki et al. (2019)",
+        "notes": ""
+      },
+      "atom": "Watabiki et al. (2019)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea24-4.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0269",
+        "insect_id": "species-3638",
+        "plant_name": "ハコネウツギ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "竹中英雄 (1959)",
+        "notes": ""
+      },
+      "atom": "竹中英雄 (1959)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs18.pdf#page=11"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0270",
+        "insect_id": "species-3640",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "竹中英雄 (1959)",
+        "notes": ""
+      },
+      "atom": "竹中英雄 (1959)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs18.pdf#page=11"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0271",
+        "insect_id": "species-3640",
+        "plant_name": "ハコネウツギ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "竹中英雄 (1959)",
+        "notes": ""
+      },
+      "atom": "竹中英雄 (1959)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs18.pdf#page=11"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0273",
+        "insect_id": "species-4650",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0274",
+        "insect_id": "species-4650",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0275",
+        "insect_id": "species-4650",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0276",
+        "insect_id": "species-4650",
+        "plant_name": "カシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0277",
+        "insect_id": "species-4650",
+        "plant_name": "イタジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0278",
+        "insect_id": "species-4650",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0279",
+        "insect_id": "species-4650",
+        "plant_name": "カエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1958)",
+        "notes": ""
+      },
+      "atom": "中村正直 (1958)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0280",
+        "insect_id": "species-1510",
+        "plant_name": "イロハカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "蛾類通信 66 (1971)",
+        "notes": ""
+      },
+      "atom": "蛾類通信 66 (1971)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/1-99/jhs66.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0001",
+        "insect_id": "species-2841",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "いが",
+        "life_stage": "幼虫",
+        "reference": "井上寛 (1980)",
+        "notes": "クリのいがから得た幼虫を飼育し、成虫を確認"
+      },
+      "atom": "井上寛 (1980)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj106.pdf#page=8"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0005",
+        "insect_id": "species-6000",
+        "plant_name": "スゲ属",
+        "plant_family": "カヤツリグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "鳥倉英徳 (1985) 蛾類通信131号「湿原のヤガ科 borer の幼生期覚え書」",
+        "notes": "Carex sp.の茎の髄を食べて成長した幼虫"
+      },
+      "atom": "鳥倉英徳 (1985) 蛾類通信131号「湿原のヤガ科 borer の幼生期覚え書」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=7"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0006",
+        "insect_id": "species-5867",
+        "plant_name": "ハッカ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "鳥倉英徳 (1985) 蛾類通信131号「ビロードコヤガの追加食草」",
+        "notes": "ハッカ畑で採集した幼虫を飼育し、成虫を確認"
+      },
+      "atom": "鳥倉英徳 (1985) 蛾類通信131号「ビロードコヤガの追加食草」",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=8"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0014",
+        "insect_id": "species-2925",
+        "plant_name": "カサスゲ",
+        "plant_family": "カヤツリグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎・根茎",
+        "life_stage": "幼虫",
+        "reference": "工藤広悦 (1989)",
+        "notes": "枯れた株の茎・根茎内から成熟幼虫を採集し、飼育羽化"
+      },
+      "atom": "工藤広悦 (1989)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj151.pdf#page=15"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0016",
+        "insect_id": "species-2531",
+        "plant_name": "シシンラン",
+        "plant_family": "イワタバコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Gielis & Mano (2013)",
+        "notes": "幼虫から飼育したタイプ標本に基づく食草記録"
+      },
+      "atom": "Gielis & Mano (2013)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea22-3.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0017",
+        "insect_id": "species-2531",
+        "plant_name": "イワタバコ",
+        "plant_family": "イワタバコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Gielis & Mano (2013)",
+        "notes": "幼虫から飼育したタイプ標本に基づく食草記録"
+      },
+      "atom": "Gielis & Mano (2013)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea22-3.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0018",
+        "insect_id": "species-2736",
+        "plant_name": "ナンバンサイカチ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉・花",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka (2016)",
+        "notes": "葉と花を食べていた幼虫を採集し、飼育羽化"
+      },
+      "atom": "Yamanaka (2016)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-4.pdf#page=42"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0019",
+        "insect_id": "species-1593",
+        "plant_name": "アマチャヅル",
+        "plant_family": "ウリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "Arita et al. (2016)",
+        "notes": "奄美群島で幼虫がアマチャヅルの茎に細長い虫こぶを作る"
+      },
+      "atom": "Arita et al. (2016)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-4.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0020",
+        "insect_id": "species-1855",
+        "plant_name": "シロダモ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実・種子",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "果実に穿入し、内部の種子を摂食する幼虫を飼育"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-ok23-20260711-0021",
+        "insect_id": "species-1855",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実・種子",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "果実に穿入し、内部の種子を摂食する幼虫を飼育"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-001",
+        "insect_id": "species-0407",
+        "plant_name": "マンサク",
+        "plant_family": "マンサク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "平野 (2023)",
+        "notes": "長野県生坂村でマンサクから採集した幼虫を飼育し成虫を確認"
+      },
+      "atom": "平野 (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-002",
+        "insect_id": "species-0433",
+        "plant_name": "アブラチャン",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "平野 (2023)",
+        "notes": "長野県松本市と阿南町でアブラチャンから採集した幼虫を飼育し成虫を確認"
+      },
+      "atom": "平野 (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-003",
+        "insect_id": "species-0433",
+        "plant_name": "クロモジ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "平野 (2023)",
+        "notes": "長野県松本市と阿南町でクロモジから採集した幼虫を飼育し成虫を確認"
+      },
+      "atom": "平野 (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-004",
+        "insect_id": "species-4445",
+        "plant_name": "リュウキュウマツ",
+        "plant_family": "マツ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "河野 (2023)",
+        "notes": "2004年2月に石垣島でリュウキュウマツの葉を食べる幼虫を撮影し、後にタイリクマツカレハと同定"
+      },
+      "atom": "河野 (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-005",
+        "insect_id": "species-3207",
+        "plant_name": "リュウキュウチク",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "松井ら (2023)",
+        "notes": "沖縄本島でリュウキュウチクの葉を綴る幼虫を採集し、羽化した成虫で種を確認"
+      },
+      "atom": "松井ら (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=16"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-006",
+        "insect_id": "species-3207",
+        "plant_name": "ネザサ類",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "松井ら (2023)",
+        "notes": "鳥取市でネザサの一種の葉の表面を食べる幼虫を採集し、羽化した成虫で種を確認"
+      },
+      "atom": "松井ら (2023)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=16"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-007",
+        "insect_id": "species-1594",
+        "plant_name": "アマチャヅル",
+        "plant_family": "ウリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "Arita et al. (2016)",
+        "notes": "沖縄本島で幼虫がアマチャヅルの茎に細長い虫こぶを作る"
+      },
+      "atom": "Arita et al. (2016)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-4.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-008",
+        "insect_id": "species-1595",
+        "plant_name": "アマチャヅル",
+        "plant_family": "ウリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "Arita et al. (2016)",
+        "notes": "石垣島でアマチャヅルの茎内から幼虫が見つかり、飼育で成虫を確認"
+      },
+      "atom": "Arita et al. (2016)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-4.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-009",
+        "insect_id": "species-1594",
+        "plant_name": "センダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "Arita et al. (2016)",
+        "notes": "沖縄本島で雌成虫のセンダングサへの訪花を確認"
+      },
+      "atom": "Arita et al. (2016)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-4.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-010",
+        "insect_id": "species-1856",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "不明",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "幼虫はヤブニッケイの葉を折って巣を作り、その内側を食べる"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-011",
+        "insect_id": "species-23156",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "沖縄本島の国頭村でヤブニッケイの新芽から採集した幼虫を飼育し成虫を確認"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-012",
+        "insect_id": "species-23156",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "沖縄本島の知念でクスノキの新芽から採集した幼虫を飼育し成虫を確認"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-013",
+        "insect_id": "species-23157",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "沖縄本島でヤブニッケイの葉から幼虫が採集され、飼育で成虫を確認"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-014",
+        "insect_id": "species-23157",
+        "plant_name": "バリバリノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "石垣島でバリバリノキから採集した幼虫を飼育し成虫を確認"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-015",
+        "insect_id": "species-23158",
+        "plant_name": "シロダモ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "神奈川県と沖縄本島などでシロダモから幼虫が採集され、幼虫は若葉を糸で綴る"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-016",
+        "insect_id": "species-23159",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "Nasu (2021)",
+        "notes": "奄美大島でタブノキの果実に潜る幼虫が確認され、飼育で成虫を確認"
+      },
+      "atom": "Nasu (2021)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-1.pdf#page=68"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-017",
+        "insect_id": "species-23155",
+        "plant_name": "カジノキ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "幹",
+        "life_stage": "蛹",
+        "reference": "Yata et al. (2023)",
+        "notes": "愛媛県松山市でカジノキの幹から蛹殻を確認し、持ち帰った幹から羽化した成虫を同定"
+      },
+      "atom": "Yata et al. (2023)",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea26-4.pdf#page=94"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-20261124-018",
+        "insect_id": "species-4527",
+        "plant_name": "ナガミボチョウジ",
+        "plant_family": "アカネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "富永智 (1998) 蛾類通信198号",
+        "notes": "沖縄本島でナガミボチョウジの葉裏の縁に産卵する成虫を観察"
+      },
+      "atom": "富永智 (1998) 蛾類通信198号",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-049",
+        "insect_id": "species-0072",
+        "plant_name": "ミヤマウグイスカグラ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "tinea-23-1-hirano-2014",
+        "notes": "長野県で Lonicera gracilipes var. glandulosa に潜る幼虫を採集し、飼育した / 原記載の学名 Stigmella gracilipae は van Nieukerken et al. (2016) で S. monticulella の異名とされた"
+      },
+      "atom": "tinea-23-1-hirano-2014",
+      "before": "https://www.moth.jp/pubs/tinea",
+      "after": "https://publ.moth.jp/tinea/tinea23-1.pdf#page=21"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-host-audit-20261204-2619",
+        "insect_id": "species-2619",
+        "note_type": "生態情報",
+        "content": "三重県松阪市で、2種の苔類と腐植が混じる黒褐色の部分に幼虫が見つかり、飼育で成虫が羽化した。苔の緑色部分を食べる様子は観察されなかった。",
+        "reference": "坂部元宏 (1987)",
+        "page": "287",
+        "year": "1987"
+      },
+      "atom": "坂部元宏 (1987)",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=15"
+    }
+  ],
+  "rekeys": [
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-901287",
+        "insect_id": "species-5168",
+        "plant_name": "ヌスビトハギ属",
+        "plant_family": "マメ科",
+        "observation_type": "文献（海外・明記）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 杉繁郎 (1991) 蛾類通信161:180-181",
+        "notes": "インドでのヌスビトハギ属の寄主記録（Gardner 1946の引用） / 国内寄主・摂食部位・野外採食条件は不明"
+      },
+      "after": {
+        "record_id": "hostplant-901287",
+        "insect_id": "species-5168",
+        "plant_name": "ヌスビトハギ属",
+        "plant_family": "マメ科",
+        "observation_type": "文献（海外・明記）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; ga-tsushin-161-p180-sugi-1991",
+        "notes": "インドでのヌスビトハギ属の寄主記録（Gardner 1946の引用） / 国内寄主・摂食部位・野外採食条件は不明"
+      },
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj161.pdf#page=4",
+      "evidence": "p180/PDF4 heading; p181/PDF5 Hypena conscitalis: host Desmodium in India, Gardner1946 cited. Existing independent standard guide atom preserved; no new domestic claim."
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-906730",
+        "insect_id": "species-3355",
+        "plant_name": "ヤロード",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "竹内浩二・大林隆司 (1999)",
+        "notes": "ヤロード Ochrosia nakaiana（キョウチクトウ科）から幼虫を初めて確認"
+      },
+      "after": {
+        "record_id": "hostplant-906730",
+        "insect_id": "species-3355",
+        "plant_name": "ヤロード",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-203-p48-takeuchi-ohbayashi-1999",
+        "notes": "ヤロード Ochrosia nakaiana（キョウチクトウ科）から幼虫を初めて確認"
+      },
+      "url": "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=8",
+      "evidence": "p48/PDF8 heading and article; Parotis ogasawarensis larvae found and reared on Ochrosia nakaiana in Chichijima, leaf folding and emergence."
+    },
+    {
+      "table": "hostplants",
+      "before": {
+        "record_id": "hostplant-913409",
+        "insect_id": "species-5775",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "杉繁郎 (1998)",
+        "notes": "アキグミ Elaeagnus umbellata から終齢幼虫を採集、羽化を確認"
+      },
+      "after": {
+        "record_id": "hostplant-913409",
+        "insect_id": "species-5775",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-199-p409-sugi-1998",
+        "notes": "アキグミ Elaeagnus umbellata から終齢幼虫を採集、羽化を確認"
+      },
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=13",
+      "evidence": "p409/PDF13 heading and article; Amphipyra horiei final instar collected on Elaeagnus umbellata, Mie Hamajima May9 1998, adult male emerged June23; direct feeding not observed."
+    }
+  ]
+}
