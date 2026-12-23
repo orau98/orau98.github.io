@@ -107,7 +107,21 @@ export function checkSugi(write = false) {
     if (row.decision !== 'include') continue;
     const insect = insects.get(row.insect_id);
     assert.equal(insect?.japanese_name, row.current_name, row.source_id);
-    assert.equal(insect.scientific_name, row.current_scientific_name, row.source_id);
+    // Later primary taxonomic revision: only the exact audited successor may
+    // stand in for the sealed 1987 ledger's historical name.
+    if (row.insect_id === 'species-6057') {
+      const successorRaw = fs.readFileSync(new URL('../../data/source_audits/continuing-original-insects-2026-12-23.json', import.meta.url));
+      assert.equal(sha(successorRaw), '6b60847db397dbd7e899e542ba29a7d33872bfbc73559271aa73658950331c53', 'Later nomenclature ledger changed');
+      const successors = JSON.parse(successorRaw).changes.filter(c => c.id === 'species-6057');
+      assert.equal(successors.length, 1);
+      const [entry] = successors;
+      const { __recordIndex: _index, ...actual } = insect;
+      assert.deepEqual(actual, entry.after, row.source_id);
+      assert.equal(entry.before.scientific_name, row.current_scientific_name, row.source_id);
+      assert.equal(entry.after.scientific_name, 'Agrocholorta nawae (Matsumura, 1926)', row.source_id);
+    } else {
+      assert.equal(insect.scientific_name, row.current_scientific_name, row.source_id);
+    }
     for (const h of row.hosts) {
       const pair = row.insect_id + '/' + h.name;
       assert.ok(!pairs.has(pair), pair);
