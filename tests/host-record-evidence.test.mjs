@@ -1,3 +1,4 @@
+import {condition4Fixture} from './helpers/condition4-successor.mjs';
 import {projectNominal2Successor} from './helpers/nominal2-successor.mjs';
 import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import {preyResidual9} from './helpers/prey-residual9-successor.mjs';
@@ -115,6 +116,17 @@ test('all retained normalized host records preserve source metadata instead of f
   }
   assert.deepEqual(newlyExplicit,new Set(['hostplant-906724','hostplant-913414','hostplant-906711','hostplant-906047']));
   assert.ok(corrected.size <= 109, 'bounded prior plus four exact original-evidence observation categories');
+  const condition4BlankIds=new Set();
+  for(const c of condition4Fixture.changes){
+    assert.deepEqual(byId.get(c.id),c.after,c.id);
+    if(!c.before.observation_type&&c.after.observation_type){
+      assert.ok(records.has(c.id)&&!corrected.has(c.id),c.id);
+      condition4BlankIds.add(c.id);
+      corrected.add(c.id);
+    }
+  }
+  assert.deepEqual(condition4BlankIds,new Set(['hostplant-913383','hostplant-905897','hostplant-907311']));
+  assert.ok(corrected.size<=112,'bounded prior plus three exact original-evidence rearing categories');
 
   assert.ok(blanks + corrected.size > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections`);
   const adeku = records.get('hostplant-004439');
