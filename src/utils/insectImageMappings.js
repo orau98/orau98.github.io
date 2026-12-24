@@ -1,6 +1,9 @@
 // Shared mapping between Japanese common names and the actual insect image basenames.
 // Values intentionally match keys in public/image_extensions.json so downstream lookup works.
 export const globalJapaneseToScientificMapping = new Map([
+  ['シナカミキリ 基亜種', 'シナカミキリ'],
+  ['シロモンアカガネヨトウ', 'Valeria_dilutiapicana'],
+  ['Olenecamptus bilobus nipponensis', 'イツホシシロカミキリ_nipponensis'],
   ['アオアツバ', 'アオアツバ'],
   ['ウスムラサキケンモン', 'Acronicta_subpurpurea'],
   ['ウスクモエダシャク', 'ウスクモエダシャク'],
@@ -114,7 +117,6 @@ export const SUPPLEMENTAL_INSECT_IMAGE_EXTS = {
   Bhadorcosma_lonicerae: '.jpg',
   Botyodes_principalis: '.jpg',
   Cnephasia_stephensiana: '.jpg',
-  Cyrtoclytus_caproides: '.jpg',
   Enarmonia_flammeata: '.jpg',
   Epiblema_strenuana: '.jpg',
   Epodonta_lineata: '.jpg',
@@ -133,7 +135,6 @@ export const SUPPLEMENTAL_INSECT_IMAGE_EXTS = {
   Neoanathamna_nipponica: '.jpg',
   Pandemis_monticolana: '.jpg',
   Polygonia_c: '.jpg',
-  Psacothea_hilaris: '.jpg',
   Pygopteryx_suava: '.jpg',
   Rusicada_leucolopha: '.jpg',
   Xerodes_rufescentarius: '.jpg',

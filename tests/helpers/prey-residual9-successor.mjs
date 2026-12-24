@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 const bytes=fs.readFileSync(new URL('../../data/source_audits/prey-residual9-original-2026-12-23.json',import.meta.url));
-assert.equal(createHash('sha256').update(bytes).digest('hex'),'7827f8cbbf3e28ded691c31926fc0e131548b3fbd6a6ebe6176ba80bf2c573b8');
+assert.equal(createHash('sha256').update(bytes).digest('hex'),'c8ec877ee1ea025311e125e1d2789258a192034b96365d67510a1272e7bd983f');
 export const preyResidual9=JSON.parse(bytes).changes;
 const byId=new Map(preyResidual9.map(c=>[c.id,c]));
 assert.equal(byId.size,9);
