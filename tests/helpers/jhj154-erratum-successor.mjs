@@ -1,3 +1,4 @@
+import {projectOku1075PriorCsv} from './baldizzone-oku1990-1075-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/jhj154-author-erra
 export const jhj154Fixture=JSON.parse(bytes);
 const f=jhj154Fixture,plain=({__recordIndex,...r})=>r;
 export function projectJhj154PriorCsv(raw){
+ raw=projectOku1075PriorCsv(raw);
  assert.equal(digest(raw),f.after_host_csv_sha256);
  const arr=toObjects(parseCsv(raw)).map(plain),m=new Map(arr.map(z=>[z.record_id,z]));
  assert.equal(m.size,arr.length);assert.equal(arr.length,f.after_count);

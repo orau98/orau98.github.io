@@ -1,6 +1,25 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "baldizzone-oku-1990-coleophoridae-iii",
+    "type": "article",
+    "title": "Descriptions of Japanese Coleophoridae III",
+    "authors": [
+      "Giorgio Baldizzone",
+      "Toshio Oku"
+    ],
+    "year": "1990",
+    "journal": "Tyô to Ga",
+    "volume": "41",
+    "issue": "2",
+    "pages": "97-112",
+    "doi": "10.18984/lepid.41.2_97",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598166/_article/-char/en",
+    "pageLinks": {
+      "p. 107": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598166/_pdf/-char/en#page=11"
+    }
+  },
+  {
     "key": "tominaga-2020-cryptophlebia-sigerui",
     "type": "article",
     "title": "沖縄島，西表島から得られた日本未記録種ミナミアシブトヒメハマキ（新称）の報告",

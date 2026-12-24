@@ -1,0 +1,80 @@
+{
+  "insect_id": "species-1075",
+  "existing": [
+    {
+      "record_id": "hostplant-901923",
+      "insect_id": "species-1075",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901924",
+      "insect_id": "species-1075",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901925",
+      "insect_id": "species-1075",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    }
+  ],
+  "source": {
+    "key": "baldizzone-oku-1990-coleophoridae-iii",
+    "type": "article",
+    "title": "Descriptions of Japanese Coleophoridae III",
+    "authors": [
+      "Giorgio Baldizzone",
+      "Toshio Oku"
+    ],
+    "year": "1990",
+    "journal": "Tyô to Ga",
+    "volume": "41",
+    "issue": "2",
+    "pages": "97-112",
+    "doi": "10.18984/lepid.41.2_97",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598166/_article/-char/en",
+    "pageLinks": {
+      "p. 107": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598166/_pdf/-char/en#page=11"
+    }
+  },
+  "original_image": {
+    "path": "/tmp/atlas07d/Acoleo/oku1990-11.jpg",
+    "sha256": "3700d376bfb48c9162e55123c6ccd4e2d41cb09fefbedb418eafca1ed31c9989",
+    "scope": "p107 exactly Quercus serrata specimens Morioka 1♂13.VII.1966 and Nishinomiya 5♂9♀1–7.VII.1949; host plant list includes Q. serrata; larvae feed upper Quercus-leaf surface without mines; no field/rearing method inferred."
+  },
+  "insert": {
+    "record_id": "host-baldizzone-oku1990-1075-quercus-serrata-20261224",
+    "insect_id": "species-1075",
+    "plant_name": "コナラ",
+    "plant_family": "ブナ科",
+    "observation_type": "文献（国内・明記）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "baldizzone-oku-1990-coleophoridae-iii p. 107",
+    "notes": "岩手県盛岡市および兵庫県西宮市のコナラ由来の標本が記録されている / 幼虫はコナラ属の葉の表面を摂食し、潜葉しないと記載されている"
+  },
+  "plant_profile_id": "plant-profile-002303",
+  "current_plant_profile_name": "Quercus serrata subsp. serrata var. serrata",
+  "before_host_csv_sha256": "bc57a255d320c4c1c58d587153b6f151bcd8343401d6157791b9157965b3284b",
+  "after_host_csv_sha256": "a13be8c63660d1f0f144329265e5b80a62d4924fe474e11d321b0c25041aade0",
+  "preceding_count": 22051,
+  "after_count": 22052,
+  "new_raw": "host-baldizzone-oku1990-1075-quercus-serrata-20261224,species-1075,コナラ,ブナ科,文献（国内・明記）,葉,幼虫,baldizzone-oku-1990-coleophoridae-iii p. 107,岩手県盛岡市および兵庫県西宮市のコナラ由来の標本が記録されている / 幼虫はコナラ属の葉の表面を摂食し、潜葉しないと記載されている\r\n"
+}

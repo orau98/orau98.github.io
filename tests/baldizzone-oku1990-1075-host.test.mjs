@@ -1,0 +1,26 @@
+import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
+import {getBibliographyEntry} from '../src/utils/bibliography.js';
+import {getSourceLink,getReferenceMeta} from '../src/utils/sourceLinks.js';
+import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
+import {projectOku1075PriorCsv,oku1075Fixture as f} from './helpers/baldizzone-oku1990-1075-successor.mjs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const sha=s=>createHash('sha256').update(s).digest('hex');
+const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
+test('one source-confirmed Quercus serrata larva association is inserted with precise direct original citation, no old record rewritten',()=>{
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));assert.equal(sha(raw),f.after_host_csv_sha256);
+ const all=rows(raw),prior=projectOku1075PriorCsv(raw),old=rows(prior);assert.equal(old.length,f.preceding_count);assert.equal(all.length,old.length+1);assert.deepEqual(all,[...old,f.insert]);assert.equal(sha(prior),f.before_host_csv_sha256);
+ assert.throws(()=>projectOku1075PriorCsv(prior));assert.equal(new Set(all.map(r=>r.record_id)).size,all.length);
+ const parsed=parseCsv(raw),entry=toObjects(parsed).find(r=>r.record_id===f.insert.record_id);
+ for(const [k,v]of Object.entries(f.insert))assert.throws(()=>projectOku1075PriorCsv(applyEdits(raw,parsed.records,[{recordIndex:entry.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));
+ assert.deepEqual(old.filter(r=>r.insect_id==='species-1075'),f.existing);assert.deepEqual(all.filter(r=>r.insect_id==='species-1075'),[...f.existing,f.insert]);
+ assert.equal(getPlantRecordRole({name:f.insert.plant_name,observationType:f.insert.observation_type,plantPart:f.insert.plant_part,lifeStage:f.insert.life_stage,notes:f.insert.notes}),'host');
+ assert.equal(getHostPlantNoteCleanup(f.insert.notes).note,f.insert.notes);
+ assert.deepEqual(getBibliographyEntry(f.source.key),f.source);
+ assert.equal(getSourceLink(f.insert.reference),f.source.pageLinks['p. 107']);assert.match(getReferenceMeta(f.insert.reference).displayLabel,/p\. 107/);
+ const profile=rows(read('normalized_data/plant_profiles.csv')).find(r=>r.profile_id===f.plant_profile_id);assert.equal(profile.plant_name,f.insert.plant_name);assert.equal(profile.scientific_name,f.current_plant_profile_name);
+});
