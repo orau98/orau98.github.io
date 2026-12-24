@@ -9,7 +9,7 @@ test('English Flower bud label matches singular badge convention; all source par
  assert.deepEqual(bud.filter(r=>r.insect_id==='species-3974').map(r=>r.record_id),['hostplant-001375','hostplant-001376','hostplant-001378']);
  for(const r of rows){
   assert.equal(getPlantPartLabel(r.plant_part,false),prior(r.plant_part,false));
-  assert.equal(getPlantPartLabel(r.plant_part,true),r.plant_part==='花蕾'?'Flower bud':prior(r.plant_part,true));
+  assert.equal(getPlantPartLabel(r.plant_part,true),r.plant_part==='花蕾'?'Flower bud':r.plant_part==='葉柄・葉脈'?'Petiole and leaf veins':prior(r.plant_part,true));
  }
  assert.equal(getPlantPartLabel('花蕾・葉',true),'花蕾・葉','composite labels are a separate scope');
  const component=read('../src/components/EnhancedHostPlantDisplay.jsx');assert.match(component,/import \{ getPlantPartLabel \} from '..\/utils\/plantPartLabels.js'/);

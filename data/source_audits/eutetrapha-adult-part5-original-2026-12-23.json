@@ -1,0 +1,346 @@
+{
+  "status": "five exact adult part corrections plus one hold",
+  "source_context": "p654 species-level adult feeding on petioles and veins of fresh leaves; no twig feeding stated. Index confirms exact five taxon-plant combinations, not subspecies-specific feeding observations.",
+  "changes": [
+    {
+      "id": "host-kamikiri-comprehensive-59f39131cf2e47",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-59f39131cf2e47",
+        "insect_id": "species-22988",
+        "plant_name": "オヒョウ",
+        "plant_family": "ニレ科",
+        "observation_type": "後食",
+        "plant_part": "葉・若枝",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-59f39131cf2e47",
+        "insect_id": "species-22988",
+        "plant_name": "オヒョウ",
+        "plant_family": "ニレ科",
+        "observation_type": "後食",
+        "plant_part": "葉柄・葉脈",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない"
+      },
+      "source_proposed_note": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載。亜種別の観察条件は特定されていない。",
+      "evidence": [
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            654,
+            655
+          ],
+          "sha256": "305576983f72dc7786b703925366c52ecf6ad0d9c9659b26dfa7dbb7187052d4"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            714,
+            715
+          ],
+          "sha256": "9f1811313eb0e0409ec2262e42adf959c2cc92f2b700e5b0f23612e521d453a0"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-comprehensive-2c894b1caba82e",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-2c894b1caba82e",
+        "insect_id": "species-22988",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "後食",
+        "plant_part": "葉・若枝",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-2c894b1caba82e",
+        "insect_id": "species-22988",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "後食",
+        "plant_part": "葉柄・葉脈",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない"
+      },
+      "source_proposed_note": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載。亜種別の観察条件は特定されていない。",
+      "evidence": [
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            654,
+            655
+          ],
+          "sha256": "305576983f72dc7786b703925366c52ecf6ad0d9c9659b26dfa7dbb7187052d4"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            752,
+            753
+          ],
+          "sha256": "3ab055005c8f835a50557f35feb510479ccb66e63818d445434b7198183a31c6"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            754,
+            755
+          ],
+          "sha256": "071394380114aa8cab3a0b174181454222eb6d05e85a00a916206ba1896c66ce"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-comprehensive-90810160d5b0d3",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-90810160d5b0d3",
+        "insect_id": "species-22988",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "後食",
+        "plant_part": "葉・若枝",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-90810160d5b0d3",
+        "insect_id": "species-22988",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "後食",
+        "plant_part": "葉柄・葉脈",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない"
+      },
+      "source_proposed_note": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載。亜種別の観察条件は特定されていない。",
+      "evidence": [
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            654,
+            655
+          ],
+          "sha256": "305576983f72dc7786b703925366c52ecf6ad0d9c9659b26dfa7dbb7187052d4"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            748,
+            749
+          ],
+          "sha256": "b3717c7a1ef2873e1849bbd8ea6923e02177f4af6cc35e183dc05197fb9353ad"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-comprehensive-9f6b199fbc1775",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-9f6b199fbc1775",
+        "insect_id": "species-22989",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "後食",
+        "plant_part": "葉・若枝",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-9f6b199fbc1775",
+        "insect_id": "species-22989",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "後食",
+        "plant_part": "葉柄・葉脈",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない"
+      },
+      "source_proposed_note": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載。亜種別の観察条件は特定されていない。",
+      "evidence": [
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            654,
+            655
+          ],
+          "sha256": "305576983f72dc7786b703925366c52ecf6ad0d9c9659b26dfa7dbb7187052d4"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            752,
+            753
+          ],
+          "sha256": "3ab055005c8f835a50557f35feb510479ccb66e63818d445434b7198183a31c6"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            754,
+            755
+          ],
+          "sha256": "071394380114aa8cab3a0b174181454222eb6d05e85a00a916206ba1896c66ce"
+        }
+      ]
+    },
+    {
+      "id": "host-kamikiri-comprehensive-774fe2641261cb",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-774fe2641261cb",
+        "insect_id": "species-22989",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "後食",
+        "plant_part": "葉・若枝",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-774fe2641261cb",
+        "insect_id": "species-22989",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "後食",
+        "plant_part": "葉柄・葉脈",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない"
+      },
+      "source_proposed_note": "原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載。亜種別の観察条件は特定されていない。",
+      "evidence": [
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            654,
+            655
+          ],
+          "sha256": "305576983f72dc7786b703925366c52ecf6ad0d9c9659b26dfa7dbb7187052d4"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            748,
+            749
+          ],
+          "sha256": "b3717c7a1ef2873e1849bbd8ea6923e02177f4af6cc35e183dc05197fb9353ad"
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "host-kamikiri-comprehensive-c6b5899098973a",
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-c6b5899098973a",
+        "insect_id": "species-22989",
+        "plant_name": "オヒョウ",
+        "plant_family": "ニレ科",
+        "observation_type": "後食",
+        "plant_part": "葉・若枝",
+        "life_stage": "成虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "after": null,
+      "reason": "p654 species-level feeding includes Ulmus laciniata, but p714–715 index lists only nominate E. chrysochloris chrysochloris; chrysargyrea specific attribution unsupported by index. Keep unchanged pending independent evidence.",
+      "evidence": [
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            654,
+            655
+          ],
+          "sha256": "305576983f72dc7786b703925366c52ecf6ad0d9c9659b26dfa7dbb7187052d4"
+        },
+        {
+          "source": "日本産カミキリムシ",
+          "printed_pages": [
+            714,
+            715
+          ],
+          "sha256": "9f1811313eb0e0409ec2262e42adf959c2cc92f2b700e5b0f23612e521d453a0"
+        }
+      ]
+    }
+  ],
+  "independent_preserved": [
+    {
+      "record_id": "hostplant-908644",
+      "insect_id": "species-22988",
+      "plant_name": "シナノキ",
+      "plant_family": "アオイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912531",
+      "insect_id": "species-22989",
+      "plant_name": "シナノキ",
+      "plant_family": "アオイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": "基亜種(ハンノアオカミキリ)のデータに基づく"
+    },
+    {
+      "record_id": "host-KDB-0153",
+      "insect_id": "species-22988",
+      "plant_name": "オヒョウ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0255",
+      "insect_id": "species-22988",
+      "plant_name": "トチノキ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-9690e0bb55c5af",
+      "insect_id": "species-22989",
+      "plant_name": "オヒョウ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-86e07cd6544fdb",
+      "insect_id": "species-22989",
+      "plant_name": "トチノキ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ]
+}
