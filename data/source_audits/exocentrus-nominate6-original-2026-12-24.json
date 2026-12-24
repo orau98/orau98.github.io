@@ -1,0 +1,1004 @@
+{
+  "source_evidence": [
+    {
+      "current": {
+        "record_id": "hostplant-912479",
+        "insect_id": "species-22924",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "nominal_matches": [
+        {
+          "record_id": "hostplant-908774",
+          "insect_id": "species-22915",
+          "plant_name": "ミズキ",
+          "plant_family": "ミズキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-383.jpg",
+      "sha256": "eddc6580238c388d456f03e3aa8d6d5e247cd387b569bcea33837b23079985b4"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-912480",
+        "insect_id": "species-22924",
+        "plant_name": "ハリギリ",
+        "plant_family": "ウコギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "nominal_matches": [
+        {
+          "record_id": "hostplant-908775",
+          "insect_id": "species-22915",
+          "plant_name": "ハリギリ",
+          "plant_family": "ウコギ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-384.jpg",
+      "sha256": "e391fff62dea89054e4fe214c3a3963473fa4872362fc9bbcb5b9a1f7c00fac1"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-912481",
+        "insect_id": "species-22924",
+        "plant_name": "ハクウンボク",
+        "plant_family": "エゴノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "nominal_matches": [
+        {
+          "record_id": "hostplant-908776",
+          "insect_id": "species-22915",
+          "plant_name": "ハクウンボク",
+          "plant_family": "エゴノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-386.jpg",
+      "sha256": "841f3556441cced1bdce0ff56c357e94d19c7f98bc163461e284f9793b0d3bc3"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-912482",
+        "insect_id": "species-22924",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "nominal_matches": [
+        {
+          "record_id": "hostplant-908777",
+          "insect_id": "species-22915",
+          "plant_name": "エゴノキ",
+          "plant_family": "エゴノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-386.jpg",
+      "sha256": "841f3556441cced1bdce0ff56c357e94d19c7f98bc163461e284f9793b0d3bc3"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-912483",
+        "insect_id": "species-22924",
+        "plant_name": "シオジ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "nominal_matches": [
+        {
+          "record_id": "hostplant-908778",
+          "insect_id": "species-22915",
+          "plant_name": "シオジ",
+          "plant_family": "モクセイ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-387.jpg",
+      "sha256": "fb5b9a5923171ea1114223488a1a49d80a16de13e100257dfc42bd8c62f174a2"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-912484",
+        "insect_id": "species-22924",
+        "plant_name": "テイカカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "nominal_matches": [
+        {
+          "record_id": "hostplant-908779",
+          "insect_id": "species-22915",
+          "plant_name": "テイカカズラ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-388.jpg",
+      "sha256": "0416837c8f8655b81e8d8ef047adf616a3b24979f3b83cb21d50a95124a5ffd0"
+    }
+  ],
+  "archive": [
+    {
+      "before": {
+        "record_id": "hostplant-912479",
+        "insect_id": "species-22924",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "beforeRaw": "hostplant-912479,species-22924,ミズキ,ミズキ科,文献,,幼虫,日本産カミキリムシ,基亜種(アトモンマルケシカミキリ)のデータに基づく\r\n",
+      "original_line_index": 13740
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912480",
+        "insect_id": "species-22924",
+        "plant_name": "ハリギリ",
+        "plant_family": "ウコギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "beforeRaw": "hostplant-912480,species-22924,ハリギリ,ウコギ科,文献,,幼虫,日本産カミキリムシ,基亜種(アトモンマルケシカミキリ)のデータに基づく\r\n",
+      "original_line_index": 13741
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912481",
+        "insect_id": "species-22924",
+        "plant_name": "ハクウンボク",
+        "plant_family": "エゴノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "beforeRaw": "hostplant-912481,species-22924,ハクウンボク,エゴノキ科,文献,,幼虫,日本産カミキリムシ,基亜種(アトモンマルケシカミキリ)のデータに基づく\r\n",
+      "original_line_index": 13742
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912482",
+        "insect_id": "species-22924",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "beforeRaw": "hostplant-912482,species-22924,エゴノキ,エゴノキ科,文献,,幼虫,日本産カミキリムシ,基亜種(アトモンマルケシカミキリ)のデータに基づく\r\n",
+      "original_line_index": 13743
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912483",
+        "insect_id": "species-22924",
+        "plant_name": "シオジ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "beforeRaw": "hostplant-912483,species-22924,シオジ,モクセイ科,文献,,幼虫,日本産カミキリムシ,基亜種(アトモンマルケシカミキリ)のデータに基づく\r\n",
+      "original_line_index": 13744
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912484",
+        "insect_id": "species-22924",
+        "plant_name": "テイカカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(アトモンマルケシカミキリ)のデータに基づく"
+      },
+      "beforeRaw": "hostplant-912484,species-22924,テイカカズラ,キョウチクトウ科,文献,,幼虫,日本産カミキリムシ,基亜種(アトモンマルケシカミキリ)のデータに基づく\r\n",
+      "original_line_index": 13745
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "hostplant-908774",
+      "insect_id": "species-22915",
+      "plant_name": "ミズキ",
+      "plant_family": "ミズキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908775",
+      "insect_id": "species-22915",
+      "plant_name": "ハリギリ",
+      "plant_family": "ウコギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908776",
+      "insect_id": "species-22915",
+      "plant_name": "ハクウンボク",
+      "plant_family": "エゴノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908777",
+      "insect_id": "species-22915",
+      "plant_name": "エゴノキ",
+      "plant_family": "エゴノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908778",
+      "insect_id": "species-22915",
+      "plant_name": "シオジ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908779",
+      "insect_id": "species-22915",
+      "plant_name": "テイカカズラ",
+      "plant_family": "キョウチクトウ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-curated-20260625-0019",
+      "insect_id": "species-22915",
+      "plant_name": "クマノミズキ",
+      "plant_family": "ミズキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0032",
+      "insect_id": "species-22915",
+      "plant_name": "イヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0114",
+      "insect_id": "species-22915",
+      "plant_name": "クワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0126",
+      "insect_id": "species-22915",
+      "plant_name": "ハチジョウグワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0166",
+      "insect_id": "species-22915",
+      "plant_name": "シキミ",
+      "plant_family": "マツブサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0271",
+      "insect_id": "species-22915",
+      "plant_name": "タブノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p183-l16824-species-22915",
+      "insect_id": "species-22915",
+      "plant_name": "ヤナギ類",
+      "plant_family": "ヤナギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0451",
+      "insect_id": "species-22915",
+      "plant_name": "カシ類",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0534",
+      "insect_id": "species-22915",
+      "plant_name": "オヒョウ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0018",
+      "insect_id": "species-22915",
+      "plant_name": "アケビ",
+      "plant_family": "アケビ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0038",
+      "insect_id": "species-22915",
+      "plant_name": "サクラ類",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0041",
+      "insect_id": "species-22915",
+      "plant_name": "モリシマアカシア",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0043",
+      "insect_id": "species-22915",
+      "plant_name": "ハギ類",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0044",
+      "insect_id": "species-22915",
+      "plant_name": "クロヨナ",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0045",
+      "insect_id": "species-22915",
+      "plant_name": "シナアブラギリ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0053",
+      "insect_id": "species-22915",
+      "plant_name": "ミカン類",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0056",
+      "insect_id": "species-22915",
+      "plant_name": "キハダ",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0058",
+      "insect_id": "species-22915",
+      "plant_name": "ヤマハゼ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0097",
+      "insect_id": "species-22915",
+      "plant_name": "トチノキ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0098",
+      "insect_id": "species-22915",
+      "plant_name": "アワブキ",
+      "plant_family": "アワブキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "changes": [],
+  "scope": "Original handbook p641 distinguishes E.lineatus and E.satoi (=old E.lineatus satoi); E.satoi hosts イヌビワ・ミカン類 explicit; six source plant index entries pp757/759/762/765/766 under E.lineatus only, same source current E.lineatus preserved. Do not merge IDs or transfer.",
+  "body_images": [
+    {
+      "path": "/tmp/atlas_a_longhorn/body-325.jpg",
+      "sha256": "2e16f364f7531b04269ed110638d2f9e2d3632f5d6612981e374d2bc6d16d9f3"
+    }
+  ],
+  "protected_notes": [
+    {
+      "record_id": "note-1001211",
+      "insect_id": "species-22915",
+      "note_type": "出現時期",
+      "content": "4〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "641",
+      "year": ""
+    },
+    {
+      "record_id": "note-1001212",
+      "insect_id": "species-22923",
+      "note_type": "出現時期",
+      "content": "5〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "",
+      "year": ""
+    },
+    {
+      "record_id": "note-1005647",
+      "insect_id": "species-22924",
+      "note_type": "出現時期",
+      "content": "5〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "641",
+      "year": ""
+    }
+  ],
+  "protected_positive_rows": [
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0183",
+      "insect_id": "species-21894",
+      "plant_name": "ヤマイバラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0001",
+      "insect_id": "species-21885",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0547",
+      "insect_id": "species-22970",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p179-l16414-species-21859",
+      "insect_id": "species-21859",
+      "plant_name": "スギ",
+      "plant_family": "ヒノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0540",
+      "insect_id": "species-21868",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0011",
+      "insect_id": "species-21868",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p183-l16812-species-21870",
+      "insect_id": "species-21870",
+      "plant_name": "カワヤナギ類",
+      "plant_family": "ヤナギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0440",
+      "insect_id": "species-21939",
+      "plant_name": "ハゼノキ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0075",
+      "insect_id": "species-22650",
+      "plant_name": "サンザシ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0328",
+      "insect_id": "species-22110",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0054",
+      "insect_id": "species-22655",
+      "plant_name": "アコウ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "before_sha256": "79568f58a86d63a399f2a86bf22d43f1767124cf19c28792f03d45ca6088ed10",
+  "after_sha256": "53f18966df55bf837b0cc32ac8d8fb8ced9ff954469b01aa74a39048b094237f",
+  "before_count": 21923,
+  "after_count": 21917,
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-908774",
+      "insect_id": "species-22915",
+      "plant_name": "ミズキ",
+      "plant_family": "ミズキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908775",
+      "insect_id": "species-22915",
+      "plant_name": "ハリギリ",
+      "plant_family": "ウコギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908776",
+      "insect_id": "species-22915",
+      "plant_name": "ハクウンボク",
+      "plant_family": "エゴノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908777",
+      "insect_id": "species-22915",
+      "plant_name": "エゴノキ",
+      "plant_family": "エゴノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908778",
+      "insect_id": "species-22915",
+      "plant_name": "シオジ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908779",
+      "insect_id": "species-22915",
+      "plant_name": "テイカカズラ",
+      "plant_family": "キョウチクトウ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-curated-20260625-0019",
+      "insect_id": "species-22915",
+      "plant_name": "クマノミズキ",
+      "plant_family": "ミズキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0032",
+      "insect_id": "species-22915",
+      "plant_name": "イヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0114",
+      "insect_id": "species-22915",
+      "plant_name": "クワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0126",
+      "insect_id": "species-22915",
+      "plant_name": "ハチジョウグワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0166",
+      "insect_id": "species-22915",
+      "plant_name": "シキミ",
+      "plant_family": "マツブサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0271",
+      "insect_id": "species-22915",
+      "plant_name": "タブノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p183-l16824-species-22915",
+      "insect_id": "species-22915",
+      "plant_name": "ヤナギ類",
+      "plant_family": "ヤナギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0451",
+      "insect_id": "species-22915",
+      "plant_name": "カシ類",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0534",
+      "insect_id": "species-22915",
+      "plant_name": "オヒョウ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0018",
+      "insect_id": "species-22915",
+      "plant_name": "アケビ",
+      "plant_family": "アケビ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0038",
+      "insect_id": "species-22915",
+      "plant_name": "サクラ類",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0041",
+      "insect_id": "species-22915",
+      "plant_name": "モリシマアカシア",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0043",
+      "insect_id": "species-22915",
+      "plant_name": "ハギ類",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0044",
+      "insect_id": "species-22915",
+      "plant_name": "クロヨナ",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0045",
+      "insect_id": "species-22915",
+      "plant_name": "シナアブラギリ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0053",
+      "insect_id": "species-22915",
+      "plant_name": "ミカン類",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0056",
+      "insect_id": "species-22915",
+      "plant_name": "キハダ",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0058",
+      "insect_id": "species-22915",
+      "plant_name": "ヤマハゼ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0097",
+      "insect_id": "species-22915",
+      "plant_name": "トチノキ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-192-220-0098",
+      "insect_id": "species-22915",
+      "plant_name": "アワブキ",
+      "plant_family": "アワブキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ]
+}
