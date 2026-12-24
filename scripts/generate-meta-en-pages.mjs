@@ -1,3 +1,4 @@
+import { splitPlantScientificTypography } from '../src/utils/plantScientificTypography.js';
 import { getRetainedPlantMetaSlug } from './lib/plantMetaSlugHistory.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
@@ -297,6 +298,8 @@ function renderJsonLd(data) {
 function formatScientificNameHTML(scientificName = '') {
   const trimmed = String(scientificName || '').trim();
   if (!trimmed) return '';
+  const plantParts = splitPlantScientificTypography(trimmed);
+  if (plantParts) return plantParts.map(part => part.italic ? `<em>${escapeHtml(part.text)}</em>` : escapeHtml(part.text)).join('');
   const authorMatch = trimmed.match(/^(.+?)\s*(\([^)]+\))?\s*$/);
   if (authorMatch) {
     const nameWithoutAuthor = authorMatch[1].trim();
@@ -989,7 +992,7 @@ function buildEnglishPlantPage({
     </nav>
 
     <header class="meta-header">
-      <h1>${escapeHtml(display.primaryName)}</h1>
+      <h1>${display.primaryName === display.scientificName && splitPlantScientificTypography(display.primaryName) ? formatScientificNameHTML(display.primaryName) : escapeHtml(display.primaryName)}</h1>
       ${display.scientificName && display.scientificName !== display.primaryName ? `<h2>${formatScientificNameHTML(display.scientificName)}</h2>` : ''}
       ${display.japaneseReference ? `<p class="meta-note">${escapeHtml(display.japaneseReference)}</p>` : ''}
       <p class="meta-note">${escapeHtml(ENGLISH_NAMING_NOTICE)}</p>
