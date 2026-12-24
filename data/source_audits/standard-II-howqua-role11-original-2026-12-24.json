@@ -1,0 +1,485 @@
+{
+  "scope": "11 exact source-listed plant records; one narrow タンポポ duplicate remains hold and independent Teramoto records unchanged",
+  "parent_host_sha256": "b1b2ede38749353b020dc988f4798d6931c56447e0d3d85fd005f055c9555c02",
+  "hold": {
+    "record_id": "hostplant-002847",
+    "insect_id": "species-4849",
+    "plant_name": "タンポポ",
+    "plant_family": "キク科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "日本産蛾類標準図鑑2",
+    "notes": ""
+  },
+  "before_sha256": "b1b2ede38749353b020dc988f4798d6931c56447e0d3d85fd005f055c9555c02",
+  "after_sha256": "6cd57b4e58bccbb53ccb41ddbb48984f1ac0df3ff56f3eb25a55079aa8d63ed7",
+  "before_count": 21997,
+  "after_count": 21997,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-002840",
+        "insect_id": "species-4849",
+        "plant_name": "イチジク",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002840",
+        "insect_id": "species-4849",
+        "plant_name": "イチジク",
+        "plant_family": "クワ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002840,species-4849,イチジク,クワ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002840,species-4849,イチジク,クワ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002841",
+        "insect_id": "species-4849",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002841",
+        "insect_id": "species-4849",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002841,species-4849,ギシギシ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002841,species-4849,ギシギシ,タデ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002842",
+        "insect_id": "species-4849",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002842",
+        "insect_id": "species-4849",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002842,species-4849,イタドリ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002842,species-4849,イタドリ,タデ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002843",
+        "insect_id": "species-4849",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002843",
+        "insect_id": "species-4849",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002843,species-4849,クズ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002843,species-4849,クズ,マメ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002844",
+        "insect_id": "species-4849",
+        "plant_name": "シロツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002844",
+        "insect_id": "species-4849",
+        "plant_name": "シロツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002844,species-4849,シロツメクサ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002844,species-4849,シロツメクサ,マメ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002845",
+        "insect_id": "species-4849",
+        "plant_name": "オオバコ",
+        "plant_family": "オオバコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002845",
+        "insect_id": "species-4849",
+        "plant_name": "オオバコ",
+        "plant_family": "オオバコ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002845,species-4849,オオバコ,オオバコ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002845,species-4849,オオバコ,オオバコ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002846",
+        "insect_id": "species-4849",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002846",
+        "insect_id": "species-4849",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002846,species-4849,ヨモギ,キク科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002846,species-4849,ヨモギ,キク科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002848",
+        "insect_id": "species-4849",
+        "plant_name": "ノゲシ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002848",
+        "insect_id": "species-4849",
+        "plant_name": "ノゲシ",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002848,species-4849,ノゲシ,キク科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002848,species-4849,ノゲシ,キク科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002849",
+        "insect_id": "species-4849",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002849",
+        "insect_id": "species-4849",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-002849,species-4849,キャベツ,アブラナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002849,species-4849,キャベツ,アブラナ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901208",
+        "insect_id": "species-4849",
+        "plant_name": "クワ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901208",
+        "insect_id": "species-4849",
+        "plant_name": "クワ",
+        "plant_family": "クワ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-901208,species-4849,クワ,クワ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-901208,species-4849,クワ,クワ科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-905496",
+        "insect_id": "species-4849",
+        "plant_name": "タンポポ類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-905496",
+        "insect_id": "species-4849",
+        "plant_name": "タンポポ類",
+        "plant_family": "キク科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "各種の草本で飼育可能とされる（摂食部位不詳）"
+      },
+      "page": 165,
+      "image": {
+        "path": "/tmp/cII/024.jpg",
+        "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+      },
+      "beforeRaw": "hostplant-905496,species-4849,タンポポ類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-905496,species-4849,タンポポ類,キク科,飼育,,幼虫,日本産蛾類標準図鑑2,各種の草本で飼育可能とされる（摂食部位不詳）\r\n"
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-002847",
+      "insect_id": "species-4849",
+      "plant_name": "タンポポ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-913232",
+      "insect_id": "species-4849",
+      "plant_name": "クワ",
+      "plant_family": "クワ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913233",
+      "insect_id": "species-4849",
+      "plant_name": "イチジク",
+      "plant_family": "クワ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913234",
+      "insect_id": "species-4849",
+      "plant_name": "ギシギシ",
+      "plant_family": "タデ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913235",
+      "insect_id": "species-4849",
+      "plant_name": "イタドリ",
+      "plant_family": "タデ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913236",
+      "insect_id": "species-4849",
+      "plant_name": "クズ",
+      "plant_family": "マメ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913237",
+      "insect_id": "species-4849",
+      "plant_name": "シロツメクサ",
+      "plant_family": "マメ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913238",
+      "insect_id": "species-4849",
+      "plant_name": "オオバコ",
+      "plant_family": "オオバコ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913239",
+      "insect_id": "species-4849",
+      "plant_name": "ヨモギ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913240",
+      "insect_id": "species-4849",
+      "plant_name": "セイヨウタンポポ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913241",
+      "insect_id": "species-4849",
+      "plant_name": "ノゲシ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    }
+  ]
+}
