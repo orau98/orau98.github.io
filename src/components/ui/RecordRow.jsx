@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { makeDetailLinkState } from '../../utils/navState';
-import { buildPlantPath } from '../../utils/siteTaxonomy';
+import { buildRecordPlantPath } from '../../utils/recordPlantRoute';
 
 export function RecordRow({ children, action, compact = false }) {
   return (
@@ -17,7 +17,7 @@ export function RecordPlantLink({ name, locale, children, family = false }) {
   const location = useLocation();
   return (
     <Link
-      to={buildPlantPath(name, locale)}
+      to={buildRecordPlantPath(name, locale)}
       state={makeDetailLinkState(location)}
       className={`min-w-0 break-words underline-offset-2 hover:underline ${family ? 'text-xs text-ink-muted' : 'text-sm font-semibold text-emerald-800 dark:text-emerald-300'}`}
     >
