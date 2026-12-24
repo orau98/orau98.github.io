@@ -1,3 +1,4 @@
+import {projectCNegativeScope8PriorCsv} from './helpers/c-negative-scope8-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,14 +26,14 @@ const gn=()=>audit('zukan3-notes-original-2026-12-23.json','14146bc8234125466740
 const plFile='normalized_data/plant_profiles.csv';
 const pl=()=>audit('plant-profile-original-rock-distribution-2026-12-23.json','bbe1bb095a5680721f29f891ffd751b6b9d40ab01d08b6044907bcb56ccd1b3a',{modified:5});
 test('original moth notes preserve the correct species and remove unsupported or duplicate evidence',()=>{
- const j=gn(),rows=read(gnFile);validate(rows,j,'record_id');
+ const j=gn(),rows=toObjects(parseCsv(projectCNegativeScope8PriorCsv(fs.readFileSync(path.join(root,gnFile),'utf8'))));validate(rows,j,'record_id');
  assert.deepEqual(fs.readFileSync(path.join(root,gnFile)),fs.readFileSync(path.join(root,'public/general_notes.csv')));
  for(const c of j.changes.filter(c=>c.after)) {for(const key of ['record_id','insect_id','reference','year'])assert.equal(c.before[key],c.after[key]);assert.deepEqual(collectGeneralNoteIssues(c.after),[]);}
  const by=new Map(rows.map(x=>[x.record_id,x]));
  for(const id of ['note-200264','note-1005883','note-999983','note-1006110'])assert.ok(by.has(id),id);
 });
 test('every note correction and every removal independently rejects reversion',()=>{
- const j=gn(),rows=read(gnFile);
+ const j=gn(),rows=toObjects(parseCsv(projectCNegativeScope8PriorCsv(fs.readFileSync(path.join(root,gnFile),'utf8'))));
  for(const c of j.changes)assert.throws(()=>validate(c.after?rows.map(r=>r.record_id===c.id?c.before:r):[...rows,c.before],j,'record_id'),{name:'AssertionError'},c.id);
 });
 test('plant profile OCR and historical distribution caveats only change evidenced fields',()=>{

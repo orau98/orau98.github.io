@@ -1,0 +1,889 @@
+{
+  "scope": "Eight original scope corrections by direct image. Literature time/region qualification, no current range or host inference; pre-existing exact p155/p263 protected.",
+  "rows": [
+    {
+      "id": "note-900201",
+      "before": {
+        "record_id": "note-900201",
+        "insect_id": "species-3457",
+        "note_type": "生態情報",
+        "content": "年3〜4回出現すると思われる。越冬態は未確認で、春の幼虫記録から幼虫越冬と推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "118",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900201",
+        "insect_id": "species-3457",
+        "note_type": "生態情報",
+        "content": "関東地方周辺では4月下旬〜10月まで年3〜4回出現すると思われる。越冬態は未確認で、4月中〜下旬の幼虫記録から幼虫越冬と推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "118",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-004.jpg",
+          "sha256": "81f8ceeeee0a77f005119fda62947887efb75260ed0de1e755a771d05961110f"
+        }
+      ],
+      "source_page": "118",
+      "source_evidence": {
+        "record_id": "note-900201",
+        "current": {
+          "record_id": "note-900201",
+          "insect_id": "species-3457",
+          "note_type": "生態情報",
+          "content": "年3〜4回出現すると思われる。越冬態は未確認で、春の幼虫記録から幼虫越冬と推定される。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "118",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cI/p-004.jpg"
+        ],
+        "page": "118",
+        "sha256": [
+          "81f8ceeeee0a77f005119fda62947887efb75260ed0de1e755a771d05961110f"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "関東地方周辺では4月下旬〜10月まで年3〜4回出現すると思われる。越冬態は未確認で、4月中〜下旬の幼虫記録から幼虫越冬と推定される。"
+      }
+    },
+    {
+      "id": "note-1002697",
+      "before": {
+        "record_id": "note-1002697",
+        "insect_id": "species-4778",
+        "note_type": "出現時期",
+        "content": "5月に得られた、わずかな個体しか知られていない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002697",
+        "insect_id": "species-4778",
+        "note_type": "出現時期",
+        "content": "同図鑑刊行時点では、5月に得られたわずかな個体しか知られていない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cII/019.jpg",
+          "sha256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0"
+        }
+      ],
+      "source_page": "155",
+      "source_evidence": {
+        "record_id": "note-1002697",
+        "current": {
+          "record_id": "note-1002697",
+          "insect_id": "species-4778",
+          "note_type": "出現時期",
+          "content": "5月に得られた、わずかな個体しか知られていない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "155",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cII/019.jpg"
+        ],
+        "page": "155",
+        "sha256": [
+          "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では、5月に得られたわずかな個体しか知られていない",
+        "prior_ledger_before": {
+          "record_id": "note-1002697",
+          "insect_id": "species-4778",
+          "note_type": "出現時期",
+          "content": "5月に得られた、わずかな個体しか知られていない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "",
+          "year": ""
+        },
+        "repin_reason": "Direct original visually confirmed p155 exact current source-page improvement; content-only edit, never reset page"
+      }
+    },
+    {
+      "id": "note-1003006",
+      "before": {
+        "record_id": "note-1003006",
+        "insect_id": "species-5513",
+        "note_type": "生態情報",
+        "content": "灯火に飛来した記録はない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "263",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003006",
+        "insect_id": "species-5513",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では灯火に飛来した記録はない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "263",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cII/073.jpg",
+          "sha256": "2b324dae4efe5df98e754a35b06fa238119d8ebf100bcb87a44c80d0acb122e8"
+        }
+      ],
+      "source_page": "263",
+      "source_evidence": {
+        "record_id": "note-1003006",
+        "current": {
+          "record_id": "note-1003006",
+          "insect_id": "species-5513",
+          "note_type": "生態情報",
+          "content": "灯火に飛来した記録はない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "263",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cII/073.jpg"
+        ],
+        "page": "263",
+        "sha256": [
+          "2b324dae4efe5df98e754a35b06fa238119d8ebf100bcb87a44c80d0acb122e8"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では灯火に飛来した記録はない",
+        "prior_ledger_before": {
+          "record_id": "note-1003006",
+          "insect_id": "species-5513",
+          "note_type": "生態情報",
+          "content": "灯火に飛来した記録はない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "",
+          "year": ""
+        },
+        "repin_reason": "Direct original visually confirmed p263 exact current source-page improvement; content-only edit, never reset page"
+      }
+    },
+    {
+      "id": "note-999441",
+      "before": {
+        "record_id": "note-999441",
+        "insect_id": "species-1603",
+        "note_type": "生態情報",
+        "content": "成虫の野外採集記録はない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "338",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999441",
+        "insect_id": "species-1603",
+        "note_type": "生態情報",
+        "content": "日本では同図鑑刊行時点で成虫の野外採集記録はない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "338",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-136.jpg",
+          "sha256": "ff5ad8340f99269c6b75ea146009e670b993235d285dee014877ead143704a56"
+        }
+      ],
+      "source_page": "338",
+      "source_evidence": {
+        "record_id": "note-999441",
+        "current": {
+          "record_id": "note-999441",
+          "insect_id": "species-1603",
+          "note_type": "生態情報",
+          "content": "成虫の野外採集記録はない。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "338",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/qa-std3cmp-136.jpg"
+        ],
+        "page": "338",
+        "sha256": [
+          "ff5ad8340f99269c6b75ea146009e670b993235d285dee014877ead143704a56"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "日本では同図鑑刊行時点で成虫の野外採集記録はない。"
+      }
+    },
+    {
+      "id": "note-999445",
+      "before": {
+        "record_id": "note-999445",
+        "insect_id": "species-1612",
+        "note_type": "生態情報",
+        "content": "合成性フェロモンルアーによる誘引は確認されていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999445",
+        "insect_id": "species-1612",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では合成性フェロモンルアーによる誘引は確認されていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-137.jpg",
+          "sha256": "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        }
+      ],
+      "source_page": "340",
+      "source_evidence": {
+        "record_id": "note-999445",
+        "current": {
+          "record_id": "note-999445",
+          "insect_id": "species-1612",
+          "note_type": "生態情報",
+          "content": "合成性フェロモンルアーによる誘引は確認されていない。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/qa-std3cmp-137.jpg"
+        ],
+        "page": "340",
+        "sha256": [
+          "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では合成性フェロモンルアーによる誘引は確認されていない。"
+      }
+    },
+    {
+      "id": "note-999449",
+      "before": {
+        "record_id": "note-999449",
+        "insect_id": "species-1617",
+        "note_type": "出現時期",
+        "content": "本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーへの誘引は知られていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340–341",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999449",
+        "insect_id": "species-1617",
+        "note_type": "出現時期",
+        "content": "本州の平地では6月以降に成虫が出現する。同図鑑刊行時点では合成性フェロモンルアーへの誘引は知られていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340–341",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-137.jpg",
+          "sha256": "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        }
+      ],
+      "source_page": "340–341",
+      "source_evidence": {
+        "record_id": "note-999449",
+        "current": {
+          "record_id": "note-999449",
+          "insect_id": "species-1617",
+          "note_type": "出現時期",
+          "content": "本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーへの誘引は知られていない。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340–341",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/qa-std3cmp-137.jpg"
+        ],
+        "page": "340–341",
+        "sha256": [
+          "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "本州の平地では6月以降に成虫が出現する。同図鑑刊行時点では合成性フェロモンルアーへの誘引は知られていない。"
+      }
+    },
+    {
+      "id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+      "before": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "insect_id": "species-21795",
+        "note_type": "生態情報",
+        "content": "ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "insect_id": "species-21795",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では、ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "149",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-21.jpg",
+          "sha256": "739521a7d3b0d6516c6d73366740bedba26df767654eca6cd3b2aab134e1943e"
+        }
+      ],
+      "source_page": "149",
+      "source_evidence": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "current": {
+          "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+          "insect_id": "species-21795",
+          "note_type": "生態情報",
+          "content": "ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-21.jpg"
+        ],
+        "page": "149",
+        "sha256": [
+          "739521a7d3b0d6516c6d73366740bedba26df767654eca6cd3b2aab134e1943e"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では、ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。"
+      }
+    },
+    {
+      "id": "note-kamikiri-g1-009-ecology",
+      "before": {
+        "record_id": "note-kamikiri-g1-009-ecology",
+        "insect_id": "species-22135",
+        "note_type": "生態情報",
+        "content": "成虫出現期と寄主植物は未知とされる。長崎の産地名が付された雌の後基準標本1個体以外には知られていない。",
+        "reference": "日本産カミキリムシ",
+        "page": "444;679",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-g1-009-ecology",
+        "insect_id": "species-22135",
+        "note_type": "生態情報",
+        "content": "成虫出現期と寄主植物は未知とされる。同図鑑刊行時点では長崎の産地名が付された雌の後基準標本1個体以外には知られていない。",
+        "reference": "日本産カミキリムシ",
+        "page": "444;679",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/saper-344.jpg",
+          "sha256": "d4712ac9419bfe574b4ce0c825fd7da6d6d611b40d9ac3cca02eff3584872381"
+        }
+      ],
+      "source_page": "444;679",
+      "source_evidence": {
+        "record_id": "note-kamikiri-g1-009-ecology",
+        "current": {
+          "record_id": "note-kamikiri-g1-009-ecology",
+          "insect_id": "species-22135",
+          "note_type": "生態情報",
+          "content": "成虫出現期と寄主植物は未知とされる。長崎の産地名が付された雌の後基準標本1個体以外には知られていない。",
+          "reference": "日本産カミキリムシ",
+          "page": "444;679",
+          "year": "2007"
+        },
+        "source_images": [
+          "/tmp/atlas_a_longhorn/body-227.jpg",
+          "/tmp/atlas_a_longhorn/saper-344.jpg"
+        ],
+        "page": "444;679",
+        "sha256": [
+          "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843",
+          "d4712ac9419bfe574b4ce0c825fd7da6d6d611b40d9ac3cca02eff3584872381"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "成虫出現期と寄主植物は未知とされる。同図鑑刊行時点では長崎の産地名が付された雌の後基準標本1個体以外には知られていない。"
+      }
+    }
+  ],
+  "note_sha": "7771afdcfb913ce2af113f04e7f545fcf2f3f4de0692f26b76c44ea562f5c1f8",
+  "before_sha256": "7771afdcfb913ce2af113f04e7f545fcf2f3f4de0692f26b76c44ea562f5c1f8",
+  "after_sha256": "8e54f90fe3f8f8a13050ade420819e2311090e9c1f02165101f019eb25baeb07",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "id": "note-900201",
+      "before": {
+        "record_id": "note-900201",
+        "insect_id": "species-3457",
+        "note_type": "生態情報",
+        "content": "年3〜4回出現すると思われる。越冬態は未確認で、春の幼虫記録から幼虫越冬と推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "118",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900201",
+        "insect_id": "species-3457",
+        "note_type": "生態情報",
+        "content": "関東地方周辺では4月下旬〜10月まで年3〜4回出現すると思われる。越冬態は未確認で、4月中〜下旬の幼虫記録から幼虫越冬と推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "118",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-004.jpg",
+          "sha256": "81f8ceeeee0a77f005119fda62947887efb75260ed0de1e755a771d05961110f"
+        }
+      ],
+      "source_page": "118",
+      "source_evidence": {
+        "record_id": "note-900201",
+        "current": {
+          "record_id": "note-900201",
+          "insect_id": "species-3457",
+          "note_type": "生態情報",
+          "content": "年3〜4回出現すると思われる。越冬態は未確認で、春の幼虫記録から幼虫越冬と推定される。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "118",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cI/p-004.jpg"
+        ],
+        "page": "118",
+        "sha256": [
+          "81f8ceeeee0a77f005119fda62947887efb75260ed0de1e755a771d05961110f"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "関東地方周辺では4月下旬〜10月まで年3〜4回出現すると思われる。越冬態は未確認で、4月中〜下旬の幼虫記録から幼虫越冬と推定される。"
+      },
+      "beforeRaw": "note-900201,species-3457,生態情報,年3〜4回出現すると思われる。越冬態は未確認で、春の幼虫記録から幼虫越冬と推定される。,日本産蛾類標準図鑑1,118,\r\n",
+      "afterRaw": "note-900201,species-3457,生態情報,関東地方周辺では4月下旬〜10月まで年3〜4回出現すると思われる。越冬態は未確認で、4月中〜下旬の幼虫記録から幼虫越冬と推定される。,日本産蛾類標準図鑑1,118,\r\n",
+      "original_line_index": 1436
+    },
+    {
+      "id": "note-1002697",
+      "before": {
+        "record_id": "note-1002697",
+        "insect_id": "species-4778",
+        "note_type": "出現時期",
+        "content": "5月に得られた、わずかな個体しか知られていない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002697",
+        "insect_id": "species-4778",
+        "note_type": "出現時期",
+        "content": "同図鑑刊行時点では、5月に得られたわずかな個体しか知られていない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cII/019.jpg",
+          "sha256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0"
+        }
+      ],
+      "source_page": "155",
+      "source_evidence": {
+        "record_id": "note-1002697",
+        "current": {
+          "record_id": "note-1002697",
+          "insect_id": "species-4778",
+          "note_type": "出現時期",
+          "content": "5月に得られた、わずかな個体しか知られていない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "155",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cII/019.jpg"
+        ],
+        "page": "155",
+        "sha256": [
+          "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では、5月に得られたわずかな個体しか知られていない",
+        "prior_ledger_before": {
+          "record_id": "note-1002697",
+          "insect_id": "species-4778",
+          "note_type": "出現時期",
+          "content": "5月に得られた、わずかな個体しか知られていない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "",
+          "year": ""
+        },
+        "repin_reason": "Direct original visually confirmed p155 exact current source-page improvement; content-only edit, never reset page"
+      },
+      "beforeRaw": "note-1002697,species-4778,出現時期,5月に得られた、わずかな個体しか知られていない,日本産蛾類標準図鑑2,155,\r\n",
+      "afterRaw": "note-1002697,species-4778,出現時期,同図鑑刊行時点では、5月に得られたわずかな個体しか知られていない,日本産蛾類標準図鑑2,155,\r\n",
+      "original_line_index": 3066
+    },
+    {
+      "id": "note-1003006",
+      "before": {
+        "record_id": "note-1003006",
+        "insect_id": "species-5513",
+        "note_type": "生態情報",
+        "content": "灯火に飛来した記録はない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "263",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003006",
+        "insect_id": "species-5513",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では灯火に飛来した記録はない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "263",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cII/073.jpg",
+          "sha256": "2b324dae4efe5df98e754a35b06fa238119d8ebf100bcb87a44c80d0acb122e8"
+        }
+      ],
+      "source_page": "263",
+      "source_evidence": {
+        "record_id": "note-1003006",
+        "current": {
+          "record_id": "note-1003006",
+          "insect_id": "species-5513",
+          "note_type": "生態情報",
+          "content": "灯火に飛来した記録はない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "263",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cII/073.jpg"
+        ],
+        "page": "263",
+        "sha256": [
+          "2b324dae4efe5df98e754a35b06fa238119d8ebf100bcb87a44c80d0acb122e8"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では灯火に飛来した記録はない",
+        "prior_ledger_before": {
+          "record_id": "note-1003006",
+          "insect_id": "species-5513",
+          "note_type": "生態情報",
+          "content": "灯火に飛来した記録はない",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "",
+          "year": ""
+        },
+        "repin_reason": "Direct original visually confirmed p263 exact current source-page improvement; content-only edit, never reset page"
+      },
+      "beforeRaw": "note-1003006,species-5513,生態情報,灯火に飛来した記録はない,日本産蛾類標準図鑑2,263,\r\n",
+      "afterRaw": "note-1003006,species-5513,生態情報,同図鑑刊行時点では灯火に飛来した記録はない,日本産蛾類標準図鑑2,263,\r\n",
+      "original_line_index": 3790
+    },
+    {
+      "id": "note-999441",
+      "before": {
+        "record_id": "note-999441",
+        "insect_id": "species-1603",
+        "note_type": "生態情報",
+        "content": "成虫の野外採集記録はない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "338",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999441",
+        "insect_id": "species-1603",
+        "note_type": "生態情報",
+        "content": "日本では同図鑑刊行時点で成虫の野外採集記録はない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "338",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-136.jpg",
+          "sha256": "ff5ad8340f99269c6b75ea146009e670b993235d285dee014877ead143704a56"
+        }
+      ],
+      "source_page": "338",
+      "source_evidence": {
+        "record_id": "note-999441",
+        "current": {
+          "record_id": "note-999441",
+          "insect_id": "species-1603",
+          "note_type": "生態情報",
+          "content": "成虫の野外採集記録はない。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "338",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/qa-std3cmp-136.jpg"
+        ],
+        "page": "338",
+        "sha256": [
+          "ff5ad8340f99269c6b75ea146009e670b993235d285dee014877ead143704a56"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "日本では同図鑑刊行時点で成虫の野外採集記録はない。"
+      },
+      "beforeRaw": "note-999441,species-1603,生態情報,成虫の野外採集記録はない。,日本産蛾類標準図鑑3,338,\r\n",
+      "afterRaw": "note-999441,species-1603,生態情報,日本では同図鑑刊行時点で成虫の野外採集記録はない。,日本産蛾類標準図鑑3,338,\r\n",
+      "original_line_index": 5085
+    },
+    {
+      "id": "note-999445",
+      "before": {
+        "record_id": "note-999445",
+        "insect_id": "species-1612",
+        "note_type": "生態情報",
+        "content": "合成性フェロモンルアーによる誘引は確認されていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999445",
+        "insect_id": "species-1612",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では合成性フェロモンルアーによる誘引は確認されていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-137.jpg",
+          "sha256": "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        }
+      ],
+      "source_page": "340",
+      "source_evidence": {
+        "record_id": "note-999445",
+        "current": {
+          "record_id": "note-999445",
+          "insect_id": "species-1612",
+          "note_type": "生態情報",
+          "content": "合成性フェロモンルアーによる誘引は確認されていない。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/qa-std3cmp-137.jpg"
+        ],
+        "page": "340",
+        "sha256": [
+          "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では合成性フェロモンルアーによる誘引は確認されていない。"
+      },
+      "beforeRaw": "note-999445,species-1612,生態情報,合成性フェロモンルアーによる誘引は確認されていない。,日本産蛾類標準図鑑3,340,\r\n",
+      "afterRaw": "note-999445,species-1612,生態情報,同図鑑刊行時点では合成性フェロモンルアーによる誘引は確認されていない。,日本産蛾類標準図鑑3,340,\r\n",
+      "original_line_index": 5089
+    },
+    {
+      "id": "note-999449",
+      "before": {
+        "record_id": "note-999449",
+        "insect_id": "species-1617",
+        "note_type": "出現時期",
+        "content": "本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーへの誘引は知られていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340–341",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999449",
+        "insect_id": "species-1617",
+        "note_type": "出現時期",
+        "content": "本州の平地では6月以降に成虫が出現する。同図鑑刊行時点では合成性フェロモンルアーへの誘引は知られていない。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340–341",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-137.jpg",
+          "sha256": "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        }
+      ],
+      "source_page": "340–341",
+      "source_evidence": {
+        "record_id": "note-999449",
+        "current": {
+          "record_id": "note-999449",
+          "insect_id": "species-1617",
+          "note_type": "出現時期",
+          "content": "本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーへの誘引は知られていない。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340–341",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/qa-std3cmp-137.jpg"
+        ],
+        "page": "340–341",
+        "sha256": [
+          "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "本州の平地では6月以降に成虫が出現する。同図鑑刊行時点では合成性フェロモンルアーへの誘引は知られていない。"
+      },
+      "beforeRaw": "note-999449,species-1617,出現時期,本州の平地では6月以降に成虫が出現する。合成性フェロモンルアーへの誘引は知られていない。,日本産蛾類標準図鑑3,340–341,\r\n",
+      "afterRaw": "note-999449,species-1617,出現時期,本州の平地では6月以降に成虫が出現する。同図鑑刊行時点では合成性フェロモンルアーへの誘引は知られていない。,日本産蛾類標準図鑑3,340–341,\r\n",
+      "original_line_index": 5092
+    },
+    {
+      "id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+      "before": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "insect_id": "species-21795",
+        "note_type": "生態情報",
+        "content": "ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "insect_id": "species-21795",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では、ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "149",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-21.jpg",
+          "sha256": "739521a7d3b0d6516c6d73366740bedba26df767654eca6cd3b2aab134e1943e"
+        }
+      ],
+      "source_page": "149",
+      "source_evidence": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "current": {
+          "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+          "insect_id": "species-21795",
+          "note_type": "生態情報",
+          "content": "ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-21.jpg"
+        ],
+        "page": "149",
+        "sha256": [
+          "739521a7d3b0d6516c6d73366740bedba26df767654eca6cd3b2aab134e1943e"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "同図鑑刊行時点では、ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。"
+      },
+      "beforeRaw": "note-tamamushi-21795-ecology-3d5979e32fe8,species-21795,生態情報,ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-21795-ecology-3d5979e32fe8,species-21795,生態情報,同図鑑刊行時点では、ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。,日本産タマムシ大図鑑,149,\r\n",
+      "original_line_index": 5527
+    },
+    {
+      "id": "note-kamikiri-g1-009-ecology",
+      "before": {
+        "record_id": "note-kamikiri-g1-009-ecology",
+        "insect_id": "species-22135",
+        "note_type": "生態情報",
+        "content": "成虫出現期と寄主植物は未知とされる。長崎の産地名が付された雌の後基準標本1個体以外には知られていない。",
+        "reference": "日本産カミキリムシ",
+        "page": "444;679",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-g1-009-ecology",
+        "insect_id": "species-22135",
+        "note_type": "生態情報",
+        "content": "成虫出現期と寄主植物は未知とされる。同図鑑刊行時点では長崎の産地名が付された雌の後基準標本1個体以外には知られていない。",
+        "reference": "日本産カミキリムシ",
+        "page": "444;679",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/saper-344.jpg",
+          "sha256": "d4712ac9419bfe574b4ce0c825fd7da6d6d611b40d9ac3cca02eff3584872381"
+        }
+      ],
+      "source_page": "444;679",
+      "source_evidence": {
+        "record_id": "note-kamikiri-g1-009-ecology",
+        "current": {
+          "record_id": "note-kamikiri-g1-009-ecology",
+          "insect_id": "species-22135",
+          "note_type": "生態情報",
+          "content": "成虫出現期と寄主植物は未知とされる。長崎の産地名が付された雌の後基準標本1個体以外には知られていない。",
+          "reference": "日本産カミキリムシ",
+          "page": "444;679",
+          "year": "2007"
+        },
+        "source_images": [
+          "/tmp/atlas_a_longhorn/body-227.jpg",
+          "/tmp/atlas_a_longhorn/saper-344.jpg"
+        ],
+        "page": "444;679",
+        "sha256": [
+          "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843",
+          "d4712ac9419bfe574b4ce0c825fd7da6d6d611b40d9ac3cca02eff3584872381"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "成虫出現期と寄主植物は未知とされる。同図鑑刊行時点では長崎の産地名が付された雌の後基準標本1個体以外には知られていない。"
+      },
+      "beforeRaw": "note-kamikiri-g1-009-ecology,species-22135,生態情報,成虫出現期と寄主植物は未知とされる。長崎の産地名が付された雌の後基準標本1個体以外には知られていない。,日本産カミキリムシ,444;679,2007\r\n",
+      "afterRaw": "note-kamikiri-g1-009-ecology,species-22135,生態情報,成虫出現期と寄主植物は未知とされる。同図鑑刊行時点では長崎の産地名が付された雌の後基準標本1個体以外には知られていない。,日本産カミキリムシ,444;679,2007\r\n",
+      "original_line_index": 7549
+    }
+  ],
+  "retained": []
+}

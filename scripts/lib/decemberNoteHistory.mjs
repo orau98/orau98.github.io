@@ -473,6 +473,16 @@ export function kamikiriNoteHistory(rows) {
   const target = rows.filter(row => ids.has(row.record_id));
   let notes = new Map(target.map(row => [row.record_id, row]));
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
+  // Recognize only the authenticated, exact successor within this historical batch.
+  const scopeRaw=fs.readFileSync(new URL('../../data/source_audits/c-negative-scope8-original-2026-12-25.json',import.meta.url));
+  assert.equal(sha(scopeRaw),'bef3a1f4e76ce2649ac6c91b20ce03a5c3d8afa0f646ee31dfe127bb82e94e5a','Negative scope ledger changed');
+  const scopeChanges=JSON.parse(scopeRaw).changes.filter(c=>ids.has(c.id));
+  assert.equal(scopeChanges.length,1);
+  const scopeSuccessors=[];
+  for(const c of scopeChanges) if(encode(notes.get(c.id)||{})===encode(c.after)){
+    notes.set(c.id,c.before);scopeSuccessors.push(c);
+  }
+  const publishScopeSuccessors=stage=>{for(const c of scopeSuccessors){assert.deepEqual(stage.approved.get(c.id),c.before,c.id);stage.approved.set(c.id,c.after);}return stage;};
   const pageSuccessors = restoreLonghornPageHistory(notes);
   notes = pageSuccessors.restored;
   const publishPageSuccessors = stage => { for (const after of pageSuccessors.approved) { assert.deepEqual(stage.approved.get(after.record_id), {...after, page: ''}, after.record_id); stage.approved.set(after.record_id, after); } return stage; };
@@ -495,7 +505,7 @@ export function kamikiriNoteHistory(rows) {
     assert.equal(population(stage.prior),'0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
     for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
     if (hasThreeSuccessor) for (const { after } of threeChanges) stage.approved.set(after.record_id, after);
-    return publishPageSuccessors(stage);
+    return publishScopeSuccessors(publishPageSuccessors(stage));
   }
   if (notes.size < entries.length) {
     const revised = entries.some(entry => {
@@ -509,7 +519,7 @@ export function kamikiriNoteHistory(rows) {
     'December kamikiri population mismatch');
   const stage = verifyBatch('kam-1066', entries, notes);
   assert.equal(population(stage.prior), '0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
-  return publishPageSuccessors(stage);
+  return publishScopeSuccessors(publishPageSuccessors(stage));
 }
 
 // A fresh July reconstruction still produces the independently reviewed July
