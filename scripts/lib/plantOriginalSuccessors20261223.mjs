@@ -15,6 +15,10 @@ const rankBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-
 if (crypto.createHash('sha256').update(rankBytes).digest('hex') !== '79cadda69beddbe3d8fa64b917c785bbf705f778d6d864a8edcd1ad83fff6d9f') throw new Error('Plant original rank successor ledger SHA-256 mismatch');
 const blankBytes=fs.readFileSync(new URL('../../data/source_audits/plant-blank-identity52-original-2026-12-23.json',import.meta.url));
 if (crypto.createHash('sha256').update(blankBytes).digest('hex') !== 'c9cc8e54709dd1bdb088d5d07e1f38a994e49bc9aa1de04fdf903b5088e973f7') throw new Error('Plant original blank identity ledger SHA-256 mismatch');
+const boundaryBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-boundary-three-2026-12-24.json',import.meta.url));
+if (crypto.createHash('sha256').update(boundaryBytes).digest('hex')!=='6ac880a86ec2988eaea986edcf249a40d31fdb19cfb3479840d5c3d57a69d9a7') throw new Error('Plant boundary successor ledger SHA-256 mismatch');
+const boundaryEntries=JSON.parse(boundaryBytes).changes;
+const strictBoundaryIds=new Set(boundaryEntries.map(c=>c.id));
 const blankLedger=JSON.parse(blankBytes);
 const blankEntries=blankLedger.changes;
 const strictBlankIds=new Set(blankEntries.map(c=>c.id));
@@ -23,9 +27,9 @@ const strictRankIds=new Set(rankEntries.map(c=>c.id));
 const habitatEntries=JSON.parse(habitatBytes).changes;
 const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
 const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
-const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries];
+const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
-const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && c.before.page === row.page && c.before.printed_page === row.printed_page && fields(c).includes(field));
+const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && (strictBoundaryIds.has(c.id)?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
 export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
 export const originalSuccessorExpected = (row, field, expected) => {
  const entry = lookup(row, field);
@@ -38,6 +42,10 @@ export function restorePriorOriginalValues(rows) {
  return rows.map(row => {
    const entry = entries.find(c => c.id === row.profile_id);
    if (!entry) return row;
+   if (strictBoundaryIds.has(entry.id)) {
+      if (!exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Boundary successor row changed: '+entry.id);
+      return {...entry.before};
+   }
    // For these two new habitat corrections, only the full audited predecessor
    // or successor may be replayed; the production --check requires successor.
    if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Habitat successor row changed: '+entry.id);
@@ -56,6 +64,10 @@ export function applyOriginalSuccessors(rows) {
    const matches = rows.filter(row => row.profile_id === entry.id);
    if (matches.length !== 1) throw new Error('Original-image plant successor missing or repeated: ' + entry.id);
    const row = matches[0];
+   if (strictBoundaryIds.has(entry.id)) {
+      if (!exactRow(row,entry.before)) throw new Error('Boundary predecessor row changed: '+entry.id);
+      Object.assign(row,entry.after);continue;
+   }
    if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Habitat predecessor row changed: '+entry.id);
    if (strictRankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Rank predecessor row changed: '+entry.id);
    if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Blank identity predecessor row changed: '+entry.id);
