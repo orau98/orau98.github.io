@@ -213,6 +213,13 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Technical history of original-evidence name component corrections; no biological synonym change.
+  'species-SC044': { metaSlug: 'eidophelus-alniphagus-nobuchi-1975' },
+  'species-SC207': { metaSlug: 'scolytus-aomoriense-nobuchi-1973' },
+  'species-SC032': { metaSlug: 'cryphalus-niponensis-inolue-nobuchi-1957' },
+  'species-SC072': { metaSlug: 'hypothenemus-sapporensis' },
+  'species-SC033': { metaSlug: 'cryphalus-oblongus' },
+  'species-SC224': { names: ["Amasa schlichii (Stebbing, 1907)", "Amasa schlichii"] },
   'species-21569': { names: ['キイロフタスジノメイガ'] },
   // Original-image nomenclature corrections: preserve technical publication URLs,
   // not additional taxonomic synonyms or changed species identities.

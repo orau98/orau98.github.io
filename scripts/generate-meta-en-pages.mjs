@@ -1321,6 +1321,9 @@ async function generateEnglishMetaPages() {
   const englishPlantRouteMap = {};
   const legacyRedirects = new Map();
   const legacyPlantNoindexPaths = new Set();
+  // Former URLs of previously nonindexable bark beetle records stay nonindexable.
+  const legacyInsectNoindexPaths = new Set();
+  const preserveNoindexInsectHistoryIds = new Set(['species-SC207', 'species-SC032', 'species-SC072']);
   let legacyRedirectConflicts = 0;
   let legacyRedirectWriteSkips = 0;
   const queueLegacyRedirect = (routePath, targetPath, title, redirectKind = '') => {
@@ -1442,6 +1445,7 @@ async function generateEnglishMetaPages() {
     if (usedInsectSlugsByType.get(entry.type).has(oldSlug)) {
       throw new Error(`[meta-en] former scientific name URL belongs to another record: ${previousPath}`);
     }
+    if (preserveNoindexInsectHistoryIds.has(id) && !isGeneratedMetaPageIndexableByHref(entry.href)) legacyInsectNoindexPaths.add(previousPath);
     queueLegacyRedirect(previousPath, entry.cleanHref, entry.primaryName, 'taxonomy-merge');
   }
   const mergedTaxonRedirects = loadMergedTaxonRedirects({
@@ -1610,7 +1614,7 @@ async function generateEnglishMetaPages() {
       fs.writeFileSync(outputPath, buildLegacyRedirectHtml({
         title,
         targetUrl,
-        noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath),
+        noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath),
         redirectKind,
       }));
     } catch (error) {
