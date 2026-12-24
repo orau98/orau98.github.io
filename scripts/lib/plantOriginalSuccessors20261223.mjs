@@ -13,12 +13,17 @@ const habitatBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profi
 if (crypto.createHash('sha256').update(habitatBytes).digest('hex') !== 'b4c295719bc8f165313ba051356945d023b8bdf5a2f4142e0cdb9f1587c5a046') throw new Error('Habitat two successor ledger SHA-256 mismatch');
 const rankBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-name-ranks-five-2026-12-23.json',import.meta.url));
 if (crypto.createHash('sha256').update(rankBytes).digest('hex') !== '79cadda69beddbe3d8fa64b917c785bbf705f778d6d864a8edcd1ad83fff6d9f') throw new Error('Plant original rank successor ledger SHA-256 mismatch');
+const blankBytes=fs.readFileSync(new URL('../../data/source_audits/plant-blank-identity52-original-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(blankBytes).digest('hex') !== 'c9cc8e54709dd1bdb088d5d07e1f38a994e49bc9aa1de04fdf903b5088e973f7') throw new Error('Plant original blank identity ledger SHA-256 mismatch');
+const blankLedger=JSON.parse(blankBytes);
+const blankEntries=blankLedger.changes;
+const strictBlankIds=new Set(blankEntries.map(c=>c.id));
 const rankEntries=JSON.parse(rankBytes).changes;
 const strictRankIds=new Set(rankEntries.map(c=>c.id));
 const habitatEntries=JSON.parse(habitatBytes).changes;
 const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
 const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
-const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries];
+const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
 const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && c.before.page === row.page && c.before.printed_page === row.printed_page && fields(c).includes(field));
 export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
@@ -37,6 +42,7 @@ export function restorePriorOriginalValues(rows) {
    // or successor may be replayed; the production --check requires successor.
    if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Habitat successor row changed: '+entry.id);
    if (strictRankIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Rank successor row changed: '+entry.id);
+   if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Blank identity successor row changed: '+entry.id);
    const out = {...row};
    for (const field of fields(entry)) {
       if (!lookup(row, field) || ![entry.before[field], entry.after[field]].includes(row[field])) throw new Error('Original-image plant successor source value changed: ' + entry.id + ':' + field);
@@ -52,6 +58,7 @@ export function applyOriginalSuccessors(rows) {
    const row = matches[0];
    if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Habitat predecessor row changed: '+entry.id);
    if (strictRankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Rank predecessor row changed: '+entry.id);
+   if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Blank identity predecessor row changed: '+entry.id);
    for (const field of fields(entry)) {
       if (!lookup(row, field) || row[field] !== entry.before[field]) throw new Error('Original-image plant successor prior value changed: ' + entry.id + ':' + field);
       row[field] = entry.after[field];
@@ -59,3 +66,11 @@ export function applyOriginalSuccessors(rows) {
  }
 }
 
+
+// The historical edit-distance OCR heuristic cannot distinguish two real
+// infraspecific pairs on the same original page. Permit only these two
+// fully sealed distinct pairs, not any general rank or name exception.
+export function isOriginalDistinctPlantPair(first,second) {
+ return blankLedger.distinctPairs.some(({first:a,second:b})=>
+  (exactRow(first,a)&&exactRow(second,b))||(exactRow(first,b)&&exactRow(second,a)));
+}

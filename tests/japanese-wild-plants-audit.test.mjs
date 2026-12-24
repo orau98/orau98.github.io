@@ -7,7 +7,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 import Papa from 'papaparse';
-import { isOriginalSuccessorValue, originalSuccessorExpected } from '../scripts/lib/plantOriginalSuccessors20261223.mjs';
+import { isOriginalDistinctPlantPair, isOriginalSuccessorValue, originalSuccessorExpected } from '../scripts/lib/plantOriginalSuccessors20261223.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SCOPE_PATH = path.join(
@@ -655,7 +655,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
         const sameTaxonAfterOcr = editDistance(firstBinomial[0], secondBinomial[0]) <= 1 &&
           editDistance(firstBinomial[1], secondBinomial[1]) <= 1;
         assert.equal(
-          sameTaxonAfterOcr,
+          sameTaxonAfterOcr && !isOriginalDistinctPlantPair(first, second),
           false,
           `probable retained OCR-name duplicate: ${rowKey(first)} / ${second.plant_name}`,
         );
