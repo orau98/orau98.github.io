@@ -1,5 +1,5 @@
 import { splitPlantScientificTypography } from '../src/utils/plantScientificTypography.js';
-import { getRetainedPlantMetaSlug } from './lib/plantMetaSlugHistory.mjs';
+import { getPreviousPlantMetaSlug, getRetainedPlantMetaSlug } from './lib/plantMetaSlugHistory.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, getReservedInsectRouteOwner, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
@@ -1320,6 +1320,7 @@ async function generateEnglishMetaPages() {
   const englishInsectRouteMap = {};
   const englishPlantRouteMap = {};
   const legacyRedirects = new Map();
+  const legacyPlantNoindexPaths = new Set();
   let legacyRedirectConflicts = 0;
   let legacyRedirectWriteSkips = 0;
   const queueLegacyRedirect = (routePath, targetPath, title, redirectKind = '') => {
@@ -1569,6 +1570,20 @@ async function generateEnglishMetaPages() {
         plantRecord.href,
         `${display.primaryName} | Plant profile from Japan`,
       );
+      const previousPlantSlug = getPreviousPlantMetaSlug(plantRecord.canonicalName);
+      if (previousPlantSlug && plantRecord.slug !== previousPlantSlug) {
+        if ([...plantRecords.values()].some(record => record.slug === previousPlantSlug)) {
+          throw new Error(`[meta-en] former plant metadata URL belongs to another record: ${previousPlantSlug}`);
+        }
+        const previousPath = `/en/meta/plant/${encodeURIComponent(previousPlantSlug)}.html`;
+        legacyPlantNoindexPaths.add(previousPath);
+        queueLegacyRedirect(
+          previousPath,
+          buildPlantPath(plantRecord.canonicalName, 'en'),
+          `${display.primaryName} | Plant profile from Japan`,
+          'taxonomy-merge',
+        );
+      }
     });
 
   const indexableInsectEntriesByType = new Map();
@@ -1595,7 +1610,7 @@ async function generateEnglishMetaPages() {
       fs.writeFileSync(outputPath, buildLegacyRedirectHtml({
         title,
         targetUrl,
-        noindex: routePath === misassignedMetaPath,
+        noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath),
         redirectKind,
       }));
     } catch (error) {
