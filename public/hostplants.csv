@@ -10955,7 +10955,7 @@ hostplant-905893,species-4238,ミヤマホツツジ,ツツジ科,野外（国内
 hostplant-905894,species-4412,ミヤマホツツジ,ツツジ科,野外（国内）,,幼虫,神保一義・柳田慶浩 (1982),"位ヶ原（2,500 m）、8月15日20時、幼虫4個体 / 調査年は原著本文と英文Summaryで不一致"
 hostplant-905895,species-3940,ウンシュウミカン,ミカン科,,,,行徳直巳 (1982),新寄主植物として記録
 hostplant-905896,species-4389,ビワ,バラ科,,花,幼虫,行徳直巳 (1982),原文: ビワの花から幼虫を採集飼育
-hostplant-905897,species-4476,クリ,ブナ科,,,,町島佳幸 (1983),クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食
+hostplant-905897,species-4476,クリ,ブナ科,飼育（国内）,葉,幼虫,町島佳幸 (1983),クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食
 hostplant-905898,species-5404,イブキシモツケ,バラ科,,,,喜多斉 (1983),イブキシモツケ（Spiraea nervosa）を食草として確認
 hostplant-905901,species-20438,シロバナエンレイソウ,シュロソウ科,,,,小木広行 (1984) 蛾類通信125:399,シロバナエンレイソウ（ユリ科）とアマドコロ（ユリ科）を食草として記録
 hostplant-905903,species-5177,ミヤマザクラ,バラ科,,,,小木広行 (1984) 蛾類通信126:1,ミヤマザクラ（バラ科）を食草として確認 / 北海道苫小牧で幼虫を採集、飼育により羽化
@@ -11100,7 +11100,7 @@ hostplant-907307,species-4238,ガンコウラン,ツツジ科,野外（国内）
 hostplant-907308,species-4238,オンタデ,タデ科,野外（国内）,,幼虫,神保一義・柳田慶浩 (1982),"肩ノ小屋–位ヶ原登山道（2,600–2,700 m）、8月12日23–0時、幼虫3個体 / 調査年は原著本文と英文Summaryで不一致"
 hostplant-907309,species-4238,コケモモ,ツツジ科,野外（国内）,,幼虫,神保一義・柳田慶浩 (1982),"肩ノ小屋（2,800 m）、8月14日7時、幼虫1個体 / 調査年は原著本文と英文Summaryで不一致"
 hostplant-907310,species-4238,クロマメノキ,ツツジ科,野外（国内）,,幼虫,神保一義・柳田慶浩 (1982),"位ヶ原（2,500 m）、8月15日20時、幼虫1個体 / 調査年は原著本文と英文Summaryで不一致"
-hostplant-907311,species-4476,シラカンバ,カバノキ科,,,,町島佳幸 (1983),クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食
+hostplant-907311,species-4476,シラカンバ,カバノキ科,飼育（国内）,,幼虫,町島佳幸 (1983),クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食
 hostplant-907312,species-20438,アマドコロ,クサスギカズラ科,,,,小木広行 (1984) 蛾類通信125:399,シロバナエンレイソウ（ユリ科）とアマドコロ（ユリ科）を食草として記録
 hostplant-907317,species-20640,ガンコウラン,ツツジ科,,,,神保一義・柳田慶浩 (1981),クロマメノキ、ガンコウラン、ナツハゼを食草として確認
 hostplant-907323,species-0852,ミズナラ,ブナ科,,,,藤沢勝利 (1985),コナラ（Quercus serrata）、ミズナラ（Quercus mongolica）を食草として確認
@@ -14606,7 +14606,7 @@ hostplant-913379,species-4794,ミミズバイ,ハイノキ科,,,,ga-tsushin-169-
 hostplant-913380,species-4794,ヒサカキ,モッコク科,,,,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認
 hostplant-913381,species-4794,サカキ,モッコク科,,,,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認
 hostplant-913382,species-5689,ネザサ,イネ科,,,,ga-tsushin-170-sugi-1992-anacronicta p. 366,ネザサ Pleioblastus sp. で飼育に成功
-hostplant-913383,species-3476,ノイバラ,バラ科,,,,ga-tsushin-171-nakamura-1992 p. 377,幼虫がノイバラで飼育され羽化確認
+hostplant-913383,species-3476,ノイバラ,バラ科,飼育（国内）,葉,幼虫,ga-tsushin-171-nakamura-1992 p. 377,幼虫がノイバラで飼育され羽化確認
 hostplant-913384,species-3888,ヤマモガシ,ヤマモガシ科,,,,松下弘・後藤伸・谷幸子 (1993),ヤマモガシ Helicia cochinchinensis を食餌とすることが特定された
 hostplant-913385,species-3518,サンゴジュ,ガマズミ科,,,,杉繁郎 (1994),サンゴジュ Viburnum odoratissimum の葉上から幼虫が採集され飼育羽化
 hostplant-913386,species-5531,クヌギ,ブナ科,,,,寺本憲之 (1993),幼虫がクヌギにつくことが確認
@@ -21742,7 +21742,7 @@ host-refcheck-hara-hokkaido-kususan-1,species-4471,ミズキ,ミズキ科,文献
 host-refcheck-kinki-odaigahara-monitoring-1-4-1,species-4506,サラサドウダン,ツツジ科,文献,,幼虫,近畿地方環境事務所 大台ヶ原の動物モニタリング資料1-4,種単位の食樹記録
 host-refcheck-chiba-muse-20211015-clanis-1,species-4497,エンジュ,マメ科,文献,,幼虫,斉藤明子 (2021) トビイロスズメ幼虫,
 host-refcheck-nara-edu-marumba-1,species-4502,アラカシ,ブナ科,文献,,幼虫,奈良教育大学 クチバスズメ,
-host-refcheck-yokota-2024-kawasaki-notodontidae-1,species-4561,フリソデヤナギ,ヤナギ科,文献,葉,幼虫,横田光邦ほか (2024) 川崎市のシャチホコガ科,2023年10月に川崎市で植栽木の葉を食べる終齢幼虫1頭を確認
+host-refcheck-yokota-2024-kawasaki-notodontidae-1,species-4561,フリソデヤナギ,ヤナギ科,野外（国内）,葉,幼虫,横田光邦ほか (2024) 川崎市のシャチホコガ科,2023年10月に川崎市で植栽木の葉を食べる終齢幼虫1頭を確認
 host-refcheck-ffpri-hkd-lymantria-dispar-1,species-4712,クリ,ブナ科,文献,葉,幼虫,森林総合研究所北海道支所 マイマイガ,
 host-refcheck-pogue-schaefer-2007-lymantria-1,species-4717,アベマキ,ブナ科,文献,,幼虫,Pogue & Schaefer (2007) Lymantria,愛知県豊田市で幼虫の摂食を確認
 host-refcheck-pogue-schaefer-2007-lymantria-2,species-4717,コナラ,ブナ科,文献,,幼虫,Pogue & Schaefer (2007) Lymantria,愛知県豊田市で幼虫の摂食を確認

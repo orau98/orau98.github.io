@@ -39,6 +39,19 @@ export function applySugiNoteSuccessor(note) {
   assert.deepEqual({...edit.before, content:edit.after.content}, edit.after, edit.id + ' content-only successor');
   return edit.after;
 }
+// Preserve the frozen follow-up ledger and replay only the exact later
+// original-image observation category for Yokota et al. p16/Fig.3.
+const condition4Raw=fs.readFileSync(new URL('../../data/source_audits/dec23-original-condition4-2026-12-23.json',import.meta.url));
+assert.equal(sha(condition4Raw),'25c974850cf18a422f1c211026ad98786472d3030db63ebd80a57a1f4c837cae');
+const yokotaCondition=JSON.parse(condition4Raw).changes.filter(r=>r.id==='host-refcheck-yokota-2024-kawasaki-notodontidae-1');
+assert.equal(yokotaCondition.length,1);
+export function applyFollowupHostSuccessor(record){
+ const [edit]=yokotaCondition;
+ if(record.record_id!==edit.id)return record;
+ assert.deepEqual(record,edit.before,edit.id+' historical follow-up row');
+ assert.deepEqual({...edit.before,observation_type:'野外（国内）'},edit.after,edit.id+' exact observation-only successor');
+ return edit.after;
+}
 const relatedPrefix = 'host-refcheck-';
 const citation = (page, continuation) => {
   if (!continuation) return title + ' p. ' + page;
@@ -97,10 +110,10 @@ export function projectFollowupHosts() {
     for (const [index, h] of row.hosts.entries()) {
       const record_id = relatedPrefix + source_key + '-' + (index + 1);
       assert.ok(!hosts.has(record_id) && h.name && h.family, record_id);
-      hosts.set(record_id, {
+      hosts.set(record_id, applyFollowupHostSuccessor({
         record_id, insect_id, plant_name: h.name, plant_family: h.family,
         observation_type: '文献', plant_part: h.part || '', life_stage: '幼虫', reference, notes: h.notes || '',
-      });
+      }));
     }
   }
   return hosts;

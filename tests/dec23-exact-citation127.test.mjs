@@ -1,3 +1,4 @@
+import {projectCondition4Row} from './helpers/condition4-successor.mjs';
 import {projectPreyResidual9} from './helpers/prey-residual9-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -60,6 +61,7 @@ const actinotiaSuccessor = {
 };
 const actinotiaSuccessorFields = ['observation_type','life_stage','notes'];
 function projectSuccessor(actual, predecessorAfter) {
+  actual=projectCondition4Row(actual,predecessorAfter,'citation127');
   actual=projectPreyResidual9(actual,predecessorAfter,'citation127');
   if (predecessorAfter.record_id === actinotiaSuccessor.before.record_id) {
     assert.deepEqual(predecessorAfter, actinotiaSuccessor.before);

@@ -1,0 +1,155 @@
+{
+  "base_tree": "03085f8ddfa4a0911b9328979871efe52cfc6516",
+  "scope": "Original image conditions only: 3 rearing records, 1 direct field observation. Unknown part for birch retained. All source refs, notes, plant names, species IDs and roles unchanged.",
+  "historical": {
+    "citation127": [
+      "hostplant-913383"
+    ],
+    "jhj208": [
+      "hostplant-905897",
+      "hostplant-907311"
+    ]
+  },
+  "changes": [
+    {
+      "id": "hostplant-913383",
+      "before": {
+        "record_id": "hostplant-913383",
+        "insect_id": "species-3476",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-171-nakamura-1992 p. 377",
+        "notes": "幼虫がノイバラで飼育され羽化確認"
+      },
+      "after": {
+        "record_id": "hostplant-913383",
+        "insect_id": "species-3476",
+        "plant_name": "ノイバラ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-171-nakamura-1992 p. 377",
+        "notes": "幼虫がノイバラで飼育され羽化確認"
+      },
+      "fields": [
+        "observation_type",
+        "plant_part",
+        "life_stage"
+      ],
+      "evidence": {
+        "source": "蛾類通信 171: 377",
+        "evidence": "静岡県雄踏町の庭で1992年1月16日にノイバラ葉を綴った巣内の終齢幼虫、飼育容器で摂食継続、3月28日雌羽化。",
+        "pdf_page": 9,
+        "image_sha256": "9ad5e408d805fad42e9db1f1933490ea56ad936a1c7893208f3e2054a6c5eb3b"
+      }
+    },
+    {
+      "id": "hostplant-905897",
+      "before": {
+        "record_id": "hostplant-905897",
+        "insect_id": "species-4476",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "町島佳幸 (1983)",
+        "notes": "クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食"
+      },
+      "after": {
+        "record_id": "hostplant-905897",
+        "insect_id": "species-4476",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "町島佳幸 (1983)",
+        "notes": "クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食"
+      },
+      "fields": [
+        "observation_type",
+        "plant_part",
+        "life_stage"
+      ],
+      "evidence": {
+        "source": "蛾類通信 123: 363",
+        "evidence": "卵から孵化した幼虫をクリの葉で飼育し1972年1月10日1頭、1982年8月2日1頭羽化。野外で自然摂食するかは不明と著者明記。",
+        "pdf_page": 3,
+        "image_sha256": "a69122cd43f7f4fea18185eb13e34596f8a94a3ed8fe53a646cfea594e0c8247"
+      }
+    },
+    {
+      "id": "hostplant-907311",
+      "before": {
+        "record_id": "hostplant-907311",
+        "insect_id": "species-4476",
+        "plant_name": "シラカンバ",
+        "plant_family": "カバノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "町島佳幸 (1983)",
+        "notes": "クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食"
+      },
+      "after": {
+        "record_id": "hostplant-907311",
+        "insect_id": "species-4476",
+        "plant_name": "シラカンバ",
+        "plant_family": "カバノキ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "町島佳幸 (1983)",
+        "notes": "クリ（ブナ科）での飼育に成功、シラカンバ（カバノキ科）も摂食"
+      },
+      "fields": [
+        "observation_type",
+        "life_stage"
+      ],
+      "evidence": {
+        "source": "蛾類通信 123: 363",
+        "evidence": "同じクリ飼育の終齢幼虫がシラカンバも2日間程度摂食。シラカンバ単独での羽化・部位明示なし。自然摂食不明。",
+        "pdf_page": 3,
+        "image_sha256": "a69122cd43f7f4fea18185eb13e34596f8a94a3ed8fe53a646cfea594e0c8247"
+      }
+    },
+    {
+      "id": "host-refcheck-yokota-2024-kawasaki-notodontidae-1",
+      "before": {
+        "record_id": "host-refcheck-yokota-2024-kawasaki-notodontidae-1",
+        "insect_id": "species-4561",
+        "plant_name": "フリソデヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "横田光邦ほか (2024) 川崎市のシャチホコガ科",
+        "notes": "2023年10月に川崎市で植栽木の葉を食べる終齢幼虫1頭を確認"
+      },
+      "after": {
+        "record_id": "host-refcheck-yokota-2024-kawasaki-notodontidae-1",
+        "insect_id": "species-4561",
+        "plant_name": "フリソデヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "横田光邦ほか (2024) 川崎市のシャチホコガ科",
+        "notes": "2023年10月に川崎市で植栽木の葉を食べる終齢幼虫1頭を確認"
+      },
+      "fields": [
+        "observation_type"
+      ],
+      "evidence": {
+        "source": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-3.pdf#page=2",
+        "evidence": "p16 PDF2 左上・図3: 水沢の森で2023年10月1日、フリソデヤナギ葉を摂食中の幼虫を発見・採集。既存note一致。",
+        "image_sha256": "892f9044aee64b5888f48f05fc701d1ae2cb996c89473cccc93b0a179a139bd9"
+      }
+    }
+  ]
+}
