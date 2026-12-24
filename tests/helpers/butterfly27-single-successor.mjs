@@ -1,3 +1,4 @@
+import {projectOpogona6PriorCsv} from './opogona6-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -14,6 +15,7 @@ export function projectButterfly27Predecessor(row){
 }
 const digest=s=>createHash('sha256').update(s).digest('hex');
 export function projectButterfly27PriorCsv(raw){
+ raw=projectOpogona6PriorCsv(raw);
  assert.equal(digest(raw),butterfly27Fixture.after_host_csv_sha256);
  const parsed=parseCsv(raw),all=toObjects(parsed),byId=new Map(all.map(x=>[x.record_id,x])),edits=[];
  assert.equal(all.length,butterfly27Fixture.row_count);assert.equal(byId.size,all.length);

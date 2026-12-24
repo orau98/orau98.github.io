@@ -1,0 +1,219 @@
+{
+  "scope": "Original Standard Moths III pp132–133 PDF33. Six incorrect associations of Opogona thiadelpha species-0299 are corrected to exact evidence of Opogona sacchari species-0301. Three duplicates are archived only because every corrected field except record ID matches the independently existing correct record. No unique source evidence is removed. No speculative leaf/field claims and no new host beyond existing erroneous six is inferred.",
+  "source_image_sha256": "e0764f9e20ef05a40f5f884a3f4396e99ed3151229ee350a8101077a833238bd",
+  "source_page": 133,
+  "source_comparison_page": 132,
+  "source_pdf_page": 33,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-004433",
+        "insect_id": "species-0299",
+        "plant_name": "サトウキビ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": {
+        "record_id": "hostplant-908267",
+        "insect_id": "species-0301",
+        "plant_name": "サトウキビ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "corrected_equivalent": {
+        "record_id": "hostplant-004433",
+        "insect_id": "species-0301",
+        "plant_name": "サトウキビ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-004433,species-0299,サトウキビ,イネ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_record_index": 4223,
+      "basis": "p133 クロテンオオメンコガ、日本でサトウキビ・バナナ・ドラセナ・ベンジャミンなどの観葉植物や腐葉土から発生。部位記載なし、野外・摂食個別断定なし。p132モトキメンコガ食餌不明。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-004434",
+        "insect_id": "species-0299",
+        "plant_name": "バナナ",
+        "plant_family": "バショウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": {
+        "record_id": "hostplant-908265",
+        "insect_id": "species-0301",
+        "plant_name": "バナナ",
+        "plant_family": "バショウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "corrected_equivalent": {
+        "record_id": "hostplant-004434",
+        "insect_id": "species-0301",
+        "plant_name": "バナナ",
+        "plant_family": "バショウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-004434,species-0299,バナナ,バショウ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_record_index": 4224,
+      "basis": "p133 クロテンオオメンコガ、日本でサトウキビ・バナナ・ドラセナ・ベンジャミンなどの観葉植物や腐葉土から発生。部位記載なし、野外・摂食個別断定なし。p132モトキメンコガ食餌不明。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-004435",
+        "insect_id": "species-0299",
+        "plant_name": "ドラセナ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": {
+        "record_id": "hostplant-908266",
+        "insect_id": "species-0301",
+        "plant_name": "ドラセナ",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "corrected_equivalent": {
+        "record_id": "hostplant-004435",
+        "insect_id": "species-0301",
+        "plant_name": "ドラセナ",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-004435,species-0299,ドラセナ,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_record_index": 4225,
+      "basis": "p133 クロテンオオメンコガ、日本でサトウキビ・バナナ・ドラセナ・ベンジャミンなどの観葉植物や腐葉土から発生。部位記載なし、野外・摂食個別断定なし。p132モトキメンコガ食餌不明。"
+    }
+  ],
+  "reassigned": [
+    {
+      "before": {
+        "record_id": "hostplant-004436",
+        "insect_id": "species-0299",
+        "plant_name": "ベンジャミン",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004436",
+        "insect_id": "species-0301",
+        "plant_name": "ベンジャミン",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "changedFields": [
+        "insect_id",
+        "observation_type",
+        "plant_part"
+      ],
+      "basis": "p133 クロテンオオメンコガ、日本でサトウキビ・バナナ・ドラセナ・ベンジャミンなどの観葉植物や腐葉土から発生。部位記載なし、野外・摂食個別断定なし。p132モトキメンコガ食餌不明。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-004437",
+        "insect_id": "species-0299",
+        "plant_name": "トウモロコシ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004437",
+        "insect_id": "species-0301",
+        "plant_name": "トウモロコシ",
+        "plant_family": "イネ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "changedFields": [
+        "insect_id",
+        "observation_type",
+        "plant_part"
+      ],
+      "basis": "p133 クロテンオオメンコガ、海外においてトウモロコシ・サツマイモ等の農作物を加害。部位は不明。p132モトキメンコガ食餌不明。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-004438",
+        "insect_id": "species-0299",
+        "plant_name": "サツマイモ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-004438",
+        "insect_id": "species-0301",
+        "plant_name": "サツマイモ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "changedFields": [
+        "insect_id",
+        "observation_type",
+        "plant_part"
+      ],
+      "basis": "p133 クロテンオオメンコガ、海外においてトウモロコシ・サツマイモ等の農作物を加害。部位は不明。p132モトキメンコガ食餌不明。"
+    }
+  ],
+  "prior_count": 22085,
+  "final_count": 22082,
+  "before_host_csv_sha256": "3f577fdf89d430e33fe82d4e99f698a1015abcb618062027c1c59df54440a993",
+  "after_host_csv_sha256": "c190cd1162cff6c0fb6d06bdb0b378754edd1da575d7c8fccc95da018930b9cc"
+}

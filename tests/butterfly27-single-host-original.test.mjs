@@ -1,3 +1,4 @@
+import {projectOpogona6PriorCsv} from './helpers/opogona6-successor.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('27 source-specific butterfly fields, exact 2 preference-only holds, no other row or relation altered',()=>{
  const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
- const before=projectButterfly27PriorCsv(raw),old=rows(before),all=rows(raw),map=new Map(f.rows.map(z=>[z.before.record_id,z]));
+ const before=projectButterfly27PriorCsv(raw),old=rows(before),all=rows(projectOpogona6PriorCsv(raw)),map=new Map(f.rows.map(z=>[z.before.record_id,z]));
  assert.equal(f.rows.length,29);assert.equal(map.size,29);assert.equal(f.changed_row_count,27);assert.equal(f.changed_field_count,28);assert.equal(old.length,all.length);
  let count=0;for(let i=0;i<old.length;i++){const a=old[i],b=all[i],z=map.get(a.record_id);
   if(!z||z.independent_status==='hold')assert.deepEqual(a,b);
