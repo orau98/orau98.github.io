@@ -1,0 +1,254 @@
+{
+  "before_sha256": "bd5e45d255a69346784ace2a7492469524e7791b944dde782a8c25b1d807cb10",
+  "after_sha256": "8181e3618b2facfefa940b582b6687033f32f13763797e199ba03031f561e324",
+  "before_count": 21994,
+  "after_count": 21994,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-912841",
+        "insect_id": "species-1135",
+        "plant_name": "イワアカバナ",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912841",
+        "insect_id": "species-1135",
+        "plant_name": "イワアカバナ",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "未熟種子莢",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は未熟種子莢に穿孔し、成長までに複数の種子莢を渡ることがある"
+      },
+      "beforeRaw": "hostplant-912841,species-1135,イワアカバナ,アカバナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912841,species-1135,イワアカバナ,アカバナ科,文献,未熟種子莢,幼虫,日本産蛾類標準図鑑3,幼虫は未熟種子莢に穿孔し、成長までに複数の種子莢を渡ることがある\r\n",
+      "page": 248,
+      "sourceImageName": "cpage124.jpg",
+      "sourceImageSha256": "770e30957aa3bb398e9f75746088e84630847131ab224484198b555336a90161"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907871",
+        "insect_id": "species-1136",
+        "plant_name": "アカバナ",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907871",
+        "insect_id": "species-1136",
+        "plant_name": "アカバナ",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "未熟種子莢",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は未熟種子莢に穿孔し、成長までに複数の種子莢を渡ることがある"
+      },
+      "beforeRaw": "hostplant-907871,species-1136,アカバナ,アカバナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907871,species-1136,アカバナ,アカバナ科,文献,未熟種子莢,幼虫,日本産蛾類標準図鑑3,幼虫は未熟種子莢に穿孔し、成長までに複数の種子莢を渡ることがある\r\n",
+      "page": 248,
+      "sourceImageName": "cpage124.jpg",
+      "sourceImageSha256": "770e30957aa3bb398e9f75746088e84630847131ab224484198b555336a90161"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907872",
+        "insect_id": "species-1136",
+        "plant_name": "イワアカバナ",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907872",
+        "insect_id": "species-1136",
+        "plant_name": "イワアカバナ",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "未熟種子莢",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は未熟種子莢に穿孔し、成長までに複数の種子莢を渡ることがある"
+      },
+      "beforeRaw": "hostplant-907872,species-1136,イワアカバナ,アカバナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907872,species-1136,イワアカバナ,アカバナ科,文献,未熟種子莢,幼虫,日本産蛾類標準図鑑3,幼虫は未熟種子莢に穿孔し、成長までに複数の種子莢を渡ることがある\r\n",
+      "page": 248,
+      "sourceImageName": "cpage124.jpg",
+      "sourceImageSha256": "770e30957aa3bb398e9f75746088e84630847131ab224484198b555336a90161"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912843",
+        "insect_id": "species-1141",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912843",
+        "insect_id": "species-1141",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "落下果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫がコナラ属の落下果実を摂食すると記載される"
+      },
+      "beforeRaw": "hostplant-912843,species-1141,コナラ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912843,species-1141,コナラ,ブナ科,文献,落下果実,幼虫,日本産蛾類標準図鑑3,幼虫がコナラ属の落下果実を摂食すると記載される\r\n",
+      "page": 250,
+      "sourceImageName": "cpage125.jpg",
+      "sourceImageSha256": "3ebae0a092f4ab5ae32878ba88da1918ca2f49d49e8e036c7b1bcf1fac2ab351"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912844",
+        "insect_id": "species-1141",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912844",
+        "insect_id": "species-1141",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "落下果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫がコナラ属の落下果実を摂食すると記載される"
+      },
+      "beforeRaw": "hostplant-912844,species-1141,ミズナラ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912844,species-1141,ミズナラ,ブナ科,文献,落下果実,幼虫,日本産蛾類標準図鑑3,幼虫がコナラ属の落下果実を摂食すると記載される\r\n",
+      "page": 250,
+      "sourceImageName": "cpage125.jpg",
+      "sourceImageSha256": "3ebae0a092f4ab5ae32878ba88da1918ca2f49d49e8e036c7b1bcf1fac2ab351"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912846",
+        "insect_id": "species-1148",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912846",
+        "insect_id": "species-1148",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "樹皮",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "樹皮を摂食すると記載される / 寄主植物欄はソメイヨシノ"
+      },
+      "beforeRaw": "hostplant-912846,species-1148,ソメイヨシノ,バラ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912846,species-1148,ソメイヨシノ,バラ科,文献,樹皮,幼虫,日本産蛾類標準図鑑3,樹皮を摂食すると記載される / 寄主植物欄はソメイヨシノ\r\n",
+      "page": 251,
+      "sourceImageName": "cpage125.jpg",
+      "sourceImageSha256": "3ebae0a092f4ab5ae32878ba88da1918ca2f49d49e8e036c7b1bcf1fac2ab351"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912871",
+        "insect_id": "species-1165",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912871",
+        "insect_id": "species-1165",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "朽ち木",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "日本でクヌギの朽ち木を食べていた幼虫を飼育し羽化させた記録"
+      },
+      "beforeRaw": "hostplant-912871,species-1165,クヌギ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912871,species-1165,クヌギ,ブナ科,文献,朽ち木,幼虫,日本産蛾類標準図鑑3,日本でクヌギの朽ち木を食べていた幼虫を飼育し羽化させた記録\r\n",
+      "page": 255,
+      "sourceImageName": "cosmo-128.jpg",
+      "sourceImageSha256": "8cdb6a84750f17e7777d68d24bbbbdfcd08ec06c41d620efdfd2b0bb26a40f2e"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907633",
+        "insect_id": "species-1166",
+        "plant_name": "エンジュ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907633",
+        "insect_id": "species-1166",
+        "plant_name": "エンジュ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "幹の病瘤組織",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫がエンジュの幹の病瘤組織中に食入すると記載される"
+      },
+      "beforeRaw": "hostplant-907633,species-1166,エンジュ,マメ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907633,species-1166,エンジュ,マメ科,文献,幹の病瘤組織,幼虫,日本産蛾類標準図鑑3,幼虫がエンジュの幹の病瘤組織中に食入すると記載される\r\n",
+      "page": 255,
+      "sourceImageName": "cosmo-128.jpg",
+      "sourceImageSha256": "8cdb6a84750f17e7777d68d24bbbbdfcd08ec06c41d620efdfd2b0bb26a40f2e"
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-907874",
+      "insect_id": "species-1148",
+      "plant_name": "サクラ類",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    }
+  ],
+  "scope": "Eight exact Standard III organ refinements with literature and larva retained. Preserve immature seed pods, dropped fruits, bark, rotten wood and trunk lesion tissue without inferring unsupported living-leaf feeding. All names, IDs, references, independent host rows unchanged."
+}
