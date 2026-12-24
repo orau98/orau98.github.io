@@ -12432,7 +12432,6 @@ hostplant-908528,species-21988,マメガキ,カキノキ科,文献,,幼虫,日�
 hostplant-908529,species-21988,クサギ,シソ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-908530,species-21988,マダケ,イネ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-908531,species-21988,タケ類,イネ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-908532,species-21988,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-908533,species-22871,シナノキ,アオイ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-908534,species-22871,ミズキ,ミズキ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-908535,species-22890,シナノキ,アオイ科,文献,,幼虫,日本産カミキリムシ,
@@ -15106,9 +15105,7 @@ hostplant-kamikiri-audit-20260625-0245,species-22650,サイカチ,マメ科,文�
 hostplant-kamikiri-audit-20260625-0246,species-21984,ヤマハギ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0247,species-21923,キハギ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0248,species-22912,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0249,species-21851,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0250,species-21912,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0251,species-22054,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0252,species-22463,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0253,species-22914,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0254,species-22486,ハギ類,マメ科,文献,,幼虫,日本産カミキリムシ,
@@ -15121,16 +15118,12 @@ hostplant-kamikiri-audit-20260625-0260,species-22280,クロヨナ,マメ科,文�
 hostplant-kamikiri-audit-20260625-0261,species-22062,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0262,species-22881,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0263,species-22638,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0264,species-21973,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0265,species-22862,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0266,species-22871,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0267,species-22866,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0268,species-22583,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0269,species-22941,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0270,species-22218,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0271,species-22176,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0272,species-21975,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0273,species-21988,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0274,species-21854,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0275,species-22880,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0276,species-22972,クロヨナ,マメ科,文献,,幼虫,日本産カミキリムシ,
@@ -15428,7 +15421,6 @@ hostplant-kamikiri-audit-20260625-0573,species-22800,モチノキ,モチノキ�
 hostplant-kamikiri-audit-20260625-0574,species-22065,タラヨウ,モチノキ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0575,species-22850,タラヨウ,モチノキ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0576,species-22046,アオハダ,モチノキ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0577,species-22185,アオハダ,モチノキ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0578,species-22093,ソヨゴ,モチノキ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0580,species-22064,シマイヌツゲ,モチノキ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0581,species-22046,ツルウメモドキ,ニシキギ科,文献,,幼虫,日本産カミキリムシ,
@@ -15492,12 +15484,10 @@ hostplant-kamikiri-audit-20260625-0638,species-21966,ノブドウ,ブドウ科,�
 hostplant-kamikiri-audit-20260625-0639,species-21986,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0641,species-22701,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0642,species-22029,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0643,species-22440,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0644,species-22083,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0645,species-21894,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0646,species-21892,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0647,species-21948,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
-hostplant-kamikiri-audit-20260625-0648,species-21973,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0649,species-22026,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0650,species-21966,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 hostplant-kamikiri-audit-20260625-0651,species-22941,ヤブガラシ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
@@ -18250,9 +18240,7 @@ host-kamikiri-host-index-184-191-0083,species-22980,カンバ類,カバノキ科
 host-kamikiri-host-index-184-191-0095,species-21868,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0091,species-21973,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0093,species-21974,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0087,species-21988,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0086,species-22045,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0089,species-22185,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0097,species-22515,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0098,species-22558,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0094,species-22642,サワシバ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
@@ -18543,9 +18531,6 @@ host-KDB-0086,species-23007,クヌギ,ブナ科,文献,,幼虫,日本産カミ�
 host-kamikiri-host-index-184-191-0335,species-21896,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0323,species-21924,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0332,species-21933,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0324,species-21973,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0329,species-21974,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0327,species-22015,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0330,species-22053,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0333,species-22173,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0334,species-22175,ナラガシワ,ブナ科,文献,,幼虫,日本産カミキリムシ,
@@ -18828,12 +18813,10 @@ host-kamikiri-host-index-184-191-0579,species-21923,ケヤキ,ニレ科,文献,,
 host-kamikiri-host-index-184-191-0577,species-21939,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0565,species-21952,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0552,species-21973,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0560,species-21974,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0551,species-21976,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0578,species-21984,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0550,species-21986,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0546,species-21988,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-184-191-0557,species-22015,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-KDB-0159,species-22022,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0545,species-22045,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-184-191-0572,species-22046,ケヤキ,ニレ科,文献,,幼虫,日本産カミキリムシ,
@@ -19120,11 +19103,8 @@ host-kamikiri-host-index-192-220-0107,species-22040,テリハノブドウ,ブド
 host-kamikiri-derived-base-192-220-0267,species-22633,テリハノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-192-220-0108,species-22894,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-derived-base-192-220-0268,species-22994,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-192-220-0111,species-21973,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-192-220-0110,species-21976,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-192-220-0112,species-21988,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-derived-base-192-220-0270,species-22354,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-192-220-0109,species-22440,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-derived-base-192-220-0269,species-22856,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-192-220-0113,species-22941,ノブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-derived-base-192-220-0271,13-1,ヨーロッパブドウ,ブドウ科,文献,,幼虫,日本産カミキリムシ,
@@ -21909,3 +21889,22 @@ hostplant-stdIV-20261224-p139-0551,species-0551,ダケカンバ,カバノキ科,
 hostplant-stdIV-20261224-p145-0568,species-0568,サクラツツジ,ツツジ科,文献,葉,幼虫,日本産蛾類標準図鑑4,幼虫は葉の裏面に潜り、老熟すると潜られた部分が裏側に折りたたまれると記載
 host-takei1916-lineatipes-001,species-H275,オトコヨウゾメ,ガマズミ科,文献,葉,幼虫・成虫,takei-1916-galerucella-lineatipes pp. 255-256,原記載の表記 Galerucella lineatipes Mats. (n. sp.)、クロスヂアシハムシ（新稱）、オトコヨウヅメ Viburnum phlebotrichum / 幼虫は4月下旬頃孵化後に葉を食害し、成虫も7～8月に現れて同植物の葉を食害すると記載（武井1916 pp.255–256）
 host-takizawa2005-chujoe-001,species-H204,ミツバコンロンソウ,アブラナ科,野外（国内）,,成虫,takizawa-2005-psylliodes p. 182; takizawa-2015-chrysomelidae-iii pp. 242-243,岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし / 2005年の原報はP. chujoeと同定したが、Takizawa（2015）pp. 242–243でP. sasakiiとして訂正された / 2015年の成虫のCardamine属植物の葉上記録は、2005年の摂食部位を示さない
+host-index-adjacency-20261225-001,species-22440,ヤマブドウ,ブドウ科,文献,,,日本産カミキリムシ p.752–753,原典の寄主植物索引にヤマブドウが明記される / 原典の昆虫名：Lemula decipiens / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-002,species-21973,ヤマブドウ,ブドウ科,文献,,,日本産カミキリムシ p.752–753,原典の寄主植物索引にヤマブドウが明記される / 原典の昆虫名：Clytus auripilis / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-003,species-21988,ヤマブドウ,ブドウ科,文献,,,日本産カミキリムシ p.752–753,原典の寄主植物索引にヤマブドウが明記される / 原典の昆虫名：Chlorophorus japonicus / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-004,species-22185,クマシデ,カバノキ科,文献,,,日本産カミキリムシ p.703,原典の寄主植物索引にクマシデが明記される / 原典の昆虫名：Gaurotes doris / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-005,species-21988,クマシデ,カバノキ科,文献,,,日本産カミキリムシ p.703,原典の寄主植物索引にクマシデが明記される / 原典の昆虫名：Chlorophorus japonicus / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-006,species-21973,クマシデ,カバノキ科,文献,,,日本産カミキリムシ p.703,原典の寄主植物索引にクマシデが明記される / 原典の昆虫名：Clytus auripilis / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-007,species-21974,クマシデ,カバノキ科,文献,,,日本産カミキリムシ p.703,原典の寄主植物索引にクマシデが明記される / 原典の昆虫名：Clytus melaenus / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-008,species-22185,タマミズキ,モチノキ科,文献,,,日本産カミキリムシ p.750,原典の寄主植物索引にタマミズキが明記される / 原典の昆虫名：Gaurotes doris / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-009,species-21973,カシワ,ブナ科,文献,,,日本産カミキリムシ p.709,原典の寄主植物索引にカシワが明記される / 原典の昆虫名：Clytus auripilis / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-010,species-21974,カシワ,ブナ科,文献,,,日本産カミキリムシ p.709,原典の寄主植物索引にカシワが明記される / 原典の昆虫名：Clytus melaenus / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-011,species-22015,カシワ,ブナ科,文献,,,日本産カミキリムシ p.709,原典の寄主植物索引にカシワが明記される / 原典の昆虫名：Plagionotus pulcher / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-012,species-21974,ニレ類,ニレ科,文献,,,日本産カミキリムシ p.715,原典の寄主植物索引にニレ類（Ulmaceae spp.）が明記される / 原典の昆虫名：Clytus melaenus / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-013,species-22015,ニレ類,ニレ科,文献,,,日本産カミキリムシ p.715,原典の寄主植物索引にニレ類（Ulmaceae spp.）が明記される / 原典の昆虫名：Plagionotus pulcher / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-014,species-21851,ギンゴウカン,マメ科,文献,,,日本産カミキリムシ p.738,原典の寄主植物索引にギンネム（ギンゴウカン）が明記される / 原典の昆虫名：Nortia kusuii / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-015,species-22054,ギンゴウカン,マメ科,文献,,,日本産カミキリムシ p.738,原典の寄主植物索引にギンネム（ギンゴウカン）が明記される / 原典の昆虫名：Xylotrechus ogasawarensis / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-016,species-21973,クズ,マメ科,文献,,,日本産カミキリムシ p.739,原典の寄主植物索引にクズ（Pueraria lobata）が明記される / 原典の昆虫名：Clytus auripilis / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-017,species-22218,ハリエンジュ,マメ科,文献,,,日本産カミキリムシ p.739,原典の寄主植物索引にハリエンジュが明記される / 原典の昆虫名：Eustrangalis anticereductus / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-018,species-21975,ハリエンジュ,マメ科,文献,,,日本産カミキリムシ p.739,原典の寄主植物索引にハリエンジュが明記される / 原典の昆虫名：Clytus raddensis / 生活期・摂食部位・観察条件は記載されていない
+host-index-adjacency-20261225-019,species-21988,ハリエンジュ,マメ科,文献,,,日本産カミキリムシ p.739,原典の寄主植物索引にハリエンジュが明記される / 原典の昆虫名：Chlorophorus japonicus / 生活期・摂食部位・観察条件は記載されていない
