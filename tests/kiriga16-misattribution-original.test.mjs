@@ -1,3 +1,4 @@
+import {projectColeo15PriorCsv} from './helpers/coleo15-successor.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -7,7 +8,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('fifteen wrong taxon duplicate source links archived and one distinct source reassigned; genuine links preserved',()=>{
  const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
- const prior=projectKiriga16PriorCsv(raw),old=rows(prior),all=rows(raw),m=new Map(old.map(z=>[z.record_id,z])),n=new Map(all.map(z=>[z.record_id,z]));
+ const prior=projectKiriga16PriorCsv(raw),old=rows(prior),all=rows(projectColeo15PriorCsv(raw)),m=new Map(old.map(z=>[z.record_id,z])),n=new Map(all.map(z=>[z.record_id,z]));
  assert.equal(f.archived.length,15);assert.equal(f.changed.length,1);assert.equal(f.retained.length,2);assert.equal(all.length,old.length-15);
  const retired=new Set(f.archived.map(z=>z.retired.record_id)),changes=new Map(f.changed.map(z=>[z.before.record_id,z.after]));
  for(const z of f.archived){assert.deepEqual(m.get(z.retired.record_id),z.retired);assert(!n.has(z.retired.record_id));assert.deepEqual(n.get(z.retained.record_id),z.retained);assert.equal(z.retired.plant_name,z.retained.plant_name);assert.equal(z.retired.plant_family,z.retained.plant_family);assert.ok(z.retained.reference.includes('日本の冬夜蛾'));assert.equal(z.retired.notes,'');assert.equal(z.retired.plant_part,'');assert.equal(z.retired.life_stage,'');}

@@ -1,0 +1,1084 @@
+{
+  "scope": "Original Japanese Standard Moths III printed pp232–253. Fifteen unsupported cited-source associations archived with full original raw, original image evidence, and retained correct source relationships. No unsupported reassignment or correction beyond these exact false-source records.",
+  "before_host_csv_sha256": "9d5e89fcda107cee01cdaa97b79ed1886ad13bd8a64dfa23dc6d268f66190135",
+  "after_host_csv_sha256": "a62d09d27b9a75c1b498225fd453ffc3137f0ee17f2861813fb4fc11ba98bb4f",
+  "before_count": 22067,
+  "after_count": 22052,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-907831",
+        "insect_id": "species-1046",
+        "plant_name": "バラ科の木",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907831,species-1046,バラ科の木,バラ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11250,
+      "source_page": 232,
+      "source_image_sha256": "98e7fe26c269655f635da9f3436b05caf1cbad53fce9fec0359d7bf08faab4d8",
+      "basis": "C. eteropennella ホストはハルニレとまれにシラカンバ。隣接 C. spinella にバラ科の植物が列挙されている。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901876",
+          "insect_id": "species-1046",
+          "plant_name": "ハルニレ",
+          "plant_family": "ニレ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901877",
+          "insect_id": "species-1046",
+          "plant_name": "シラカンバ",
+          "plant_family": "カバノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901873",
+          "insect_id": "species-1045",
+          "plant_name": "ズミ",
+          "plant_family": "バラ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901874",
+          "insect_id": "species-1045",
+          "plant_name": "エゾノコリンゴ",
+          "plant_family": "バラ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901875",
+          "insect_id": "species-1045",
+          "plant_name": "リンゴ",
+          "plant_family": "",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-907830",
+          "insect_id": "species-1045",
+          "plant_name": "スモモ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": "幼虫がスモモやオウトウへ移ることがある"
+        },
+        {
+          "record_id": "hostplant-912814",
+          "insect_id": "species-1045",
+          "plant_name": "エゾサンザシ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912815",
+          "insect_id": "species-1045",
+          "plant_name": "ヒメリンゴ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "host-guide-audit-20261204-z3-spinella-outou",
+          "insect_id": "species-1045",
+          "plant_name": "オウトウ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": "幼虫がスモモやオウトウへ移ることがある"
+        }
+      ]
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907869",
+        "insect_id": "species-1051",
+        "plant_name": "ヤチ類",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907869,species-1051,ヤチ類,,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11266,
+      "source_page": 235,
+      "source_image_sha256": "9675617ae8435e03ce6e3f24a5ecf0c7e6588c6a9cf7e5ac07a565de5a62e258",
+      "basis": "C. uliginosella はエゾムラサキツツジ、ヨーロッパではクロマメノキ。ヤチ類の記載なし。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901884",
+          "insect_id": "species-1051",
+          "plant_name": "エゾムラサキツツジ",
+          "plant_family": "ツツジ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912818",
+          "insect_id": "species-1051",
+          "plant_name": "エゾムラサキツツジ",
+          "plant_family": "ツツジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907834",
+        "insect_id": "species-1057",
+        "plant_name": "イソツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907834,species-1057,イソツツジ,ツツジ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11251,
+      "source_page": 235,
+      "source_image_sha256": "9675617ae8435e03ce6e3f24a5ecf0c7e6588c6a9cf7e5ac07a565de5a62e258",
+      "basis": "C. orbitella は5種のカバノキ科植物のみ。イソツツジは隣接 C. ledi の寄主。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901889",
+          "insect_id": "species-1057",
+          "plant_name": "ダケカンバ",
+          "plant_family": "カバノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901890",
+          "insect_id": "species-1057",
+          "plant_name": "シラカンバ",
+          "plant_family": "カバノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901891",
+          "insect_id": "species-1057",
+          "plant_name": "ミヤマハンノキ",
+          "plant_family": "カバノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901892",
+          "insect_id": "species-1057",
+          "plant_name": "ヤハズハンノキ",
+          "plant_family": "カバノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901893",
+          "insect_id": "species-1057",
+          "plant_name": "ヒメヤシャブシ",
+          "plant_family": "カバノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912822",
+          "insect_id": "species-1057",
+          "plant_name": "シラカンバ",
+          "plant_family": "カバノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912823",
+          "insect_id": "species-1057",
+          "plant_name": "ヒメヤシャブシ",
+          "plant_family": "カバノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901885",
+          "insect_id": "species-1052",
+          "plant_name": "イソツツジ",
+          "plant_family": "ツツジ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912819",
+          "insect_id": "species-1052",
+          "plant_name": "イソツツジ",
+          "plant_family": "ツツジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907840",
+        "insect_id": "species-1069",
+        "plant_name": "シロウメモドキ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907840,species-1069,シロウメモドキ,マメ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11252,
+      "source_page": 237,
+      "source_image_sha256": "a77d506fcf81fcbee294eca18583232cc06206a70bc42532969406d78f61b58f",
+      "basis": "C. enkomiella はオオヨモギ、ヨモギのみ。シロウメモドキ記載なし。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901910",
+          "insect_id": "species-1069",
+          "plant_name": "オオヨモギ",
+          "plant_family": "キク科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901911",
+          "insect_id": "species-1069",
+          "plant_name": "ヨモギ",
+          "plant_family": "キク科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907844",
+        "insect_id": "species-1089",
+        "plant_name": "ノリウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907844,species-1089,ノリウツギ,アジサイ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11255,
+      "source_page": 240,
+      "source_image_sha256": "da2e219ca71c1f8a573d5cc66b3c1839688f452ed240301b7f5e78e152e01d09",
+      "basis": "C. therinella はヨーロッパのソバカズラのみ。日本ではイタドリ群生地に成虫が多いが、寄主は未確認。",
+      "retained_same_taxon_source_rows": [],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907845",
+        "insect_id": "species-1089",
+        "plant_name": "セイヨウフキ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907845,species-1089,セイヨウフキ,キク科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11256,
+      "source_page": 240,
+      "source_image_sha256": "da2e219ca71c1f8a573d5cc66b3c1839688f452ed240301b7f5e78e152e01d09",
+      "basis": "C. therinella はヨーロッパのソバカズラのみ。日本ではイタドリ群生地に成虫が多いが、寄主は未確認。",
+      "retained_same_taxon_source_rows": [],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907856",
+        "insect_id": "species-1100",
+        "plant_name": "アカザ",
+        "plant_family": "ヒユ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907856,species-1100,アカザ,ヒユ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11261,
+      "source_page": 242,
+      "source_image_sha256": "9e22bbe2354cd667dee16b04a1ae2d5a7162fb76988cd34fe76660925dbfc9f0",
+      "basis": "C. virgaureae の寄主はヨーロッパのミヤマアキノキリンソウ。日本未確認。アカザは隣接 C. sternipennella/chenopodii の記述。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901954",
+          "insect_id": "species-1100",
+          "plant_name": "ミヤマアキノキリンソウ",
+          "plant_family": "",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912833",
+          "insect_id": "species-1100",
+          "plant_name": "ミヤマアキノキリンソウ",
+          "plant_family": "キク科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901955",
+          "insect_id": "species-1101",
+          "plant_name": "アカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901956",
+          "insect_id": "species-1101",
+          "plant_name": "ホソバアカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901957",
+          "insect_id": "species-1101",
+          "plant_name": "ハマアカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901958",
+          "insect_id": "species-1102",
+          "plant_name": "アカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901959",
+          "insect_id": "species-1102",
+          "plant_name": "ホソバアカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-901960",
+          "insect_id": "species-1102",
+          "plant_name": "ハマアカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912834",
+          "insect_id": "species-1101",
+          "plant_name": "ホソバアカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912835",
+          "insect_id": "species-1102",
+          "plant_name": "ホソバアカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907857",
+        "insect_id": "species-1100",
+        "plant_name": "カワラサイコ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907857,species-1100,カワラサイコ,バラ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11262,
+      "source_page": 242,
+      "source_image_sha256": "9e22bbe2354cd667dee16b04a1ae2d5a7162fb76988cd34fe76660925dbfc9f0",
+      "basis": "C. virgaureae の寄主はヨーロッパのミヤマアキノキリンソウ。日本未確認。カワラサイコ記載なし。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901954",
+          "insect_id": "species-1100",
+          "plant_name": "ミヤマアキノキリンソウ",
+          "plant_family": "",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912833",
+          "insect_id": "species-1100",
+          "plant_name": "ミヤマアキノキリンソウ",
+          "plant_family": "キク科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907858",
+        "insect_id": "species-1100",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907858,species-1100,ヤマハギ,マメ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11263,
+      "source_page": 242,
+      "source_image_sha256": "9e22bbe2354cd667dee16b04a1ae2d5a7162fb76988cd34fe76660925dbfc9f0",
+      "basis": "C. virgaureae の寄主はヨーロッパのミヤマアキノキリンソウ。日本未確認。ヤマハギ記載なし。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901954",
+          "insect_id": "species-1100",
+          "plant_name": "ミヤマアキノキリンソウ",
+          "plant_family": "",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912833",
+          "insect_id": "species-1100",
+          "plant_name": "ミヤマアキノキリンソウ",
+          "plant_family": "キク科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907851",
+        "insect_id": "species-1105",
+        "plant_name": "オオイタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907851,species-1105,オオイタドリ,タデ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11259,
+      "source_page": 243,
+      "source_image_sha256": "9e22bbe2354cd667dee16b04a1ae2d5a7162fb76988cd34fe76660925dbfc9f0",
+      "basis": "C. kudrosella の寄主植物は明示的に不明。",
+      "retained_same_taxon_source_rows": [],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907867",
+        "insect_id": "species-1116",
+        "plant_name": "イグサ類",
+        "plant_family": "イグサ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907867,species-1116,イグサ類,イグサ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11264,
+      "source_page": 245,
+      "source_image_sha256": "2f7e8b56885a684eca09bb14e9794a56bac9d3a40981d0593a1beb62480f8793",
+      "basis": "C. clypeiferella の実食寄主はヨーロッパのアカザのみ、日本未確認。イグサ類は隣接別種の記述。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901981",
+          "insect_id": "species-1116",
+          "plant_name": "アカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": "未確認"
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907868",
+        "insect_id": "species-1116",
+        "plant_name": "イグサ属",
+        "plant_family": "イグサ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907868,species-1116,イグサ属,イグサ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11265,
+      "source_page": 245,
+      "source_image_sha256": "2f7e8b56885a684eca09bb14e9794a56bac9d3a40981d0593a1beb62480f8793",
+      "basis": "C. clypeiferella の実食寄主はヨーロッパのアカザのみ、日本未確認。イグサ属は別種の記述。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-901981",
+          "insect_id": "species-1116",
+          "plant_name": "アカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": "未確認"
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907625",
+        "insect_id": "species-1153",
+        "plant_name": "ヒマラヤスギ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907625,species-1153,ヒマラヤスギ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11136,
+      "source_page": 252,
+      "source_image_sha256": "71ffb91c26e3a459ced815026ca05a84b90d8a23c5f3fcdd2cda2f97d9154009",
+      "basis": "A. truncicola はエンジュ、ハリエンジュ、ウメのさび病患部。ヒマラヤスギは隣接 A. kyotensis の枯葉。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-907626",
+          "insect_id": "species-1153",
+          "plant_name": "ウメ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912852",
+          "insect_id": "species-1153",
+          "plant_name": "エンジュ",
+          "plant_family": "マメ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912853",
+          "insect_id": "species-1153",
+          "plant_name": "ハリエンジュ",
+          "plant_family": "マメ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": [
+        {
+          "record_id": "hostplant-912849",
+          "insect_id": "species-1152",
+          "plant_name": "ヒマラヤスギ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "枯れ葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912850",
+          "insect_id": "species-1152",
+          "plant_name": "ウメ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "枯れ枝の樹皮",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907628",
+        "insect_id": "species-1157",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907628,species-1157,ミズキ,ミズキ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11138,
+      "source_page": 253,
+      "source_image_sha256": "71ffb91c26e3a459ced815026ca05a84b90d8a23c5f3fcdd2cda2f97d9154009",
+      "basis": "A. emarginella の国外寄主はミズキ属と明記、種ミズキとは同定されていない。現正しい外国ミズキ属レコード維持。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-912858",
+          "insect_id": "species-1157",
+          "plant_name": "ミズナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3; ga-tsushin-137-p183-togashi-exact",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912859",
+          "insect_id": "species-1157",
+          "plant_name": "カシワ",
+          "plant_family": "ブナ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912860",
+          "insect_id": "species-1157",
+          "plant_name": "アカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0245",
+          "insect_id": "species-1157",
+          "plant_name": "リベリカコーヒー",
+          "plant_family": "アカネ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0246",
+          "insect_id": "species-1157",
+          "plant_name": "トウグワ",
+          "plant_family": "クワ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0247",
+          "insect_id": "species-1157",
+          "plant_name": "ヒマ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0248",
+          "insect_id": "species-1157",
+          "plant_name": "チーク",
+          "plant_family": "クマツヅラ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0249",
+          "insect_id": "species-1157",
+          "plant_name": "ウマノスズクサ属",
+          "plant_family": "ウマノスズクサ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0250",
+          "insect_id": "species-1157",
+          "plant_name": "イワシデ",
+          "plant_family": "カバノキ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0251",
+          "insect_id": "species-1157",
+          "plant_name": "ヤブウツギ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0252",
+          "insect_id": "species-1157",
+          "plant_name": "ミズキ属",
+          "plant_family": "ミズキ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0253",
+          "insect_id": "species-1157",
+          "plant_name": "Leptopus属",
+          "plant_family": "コミカンソウ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0254",
+          "insect_id": "species-1157",
+          "plant_name": "デリス属",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-907629",
+        "insect_id": "species-1157",
+        "plant_name": "シイ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "original_text": "hostplant-907629,species-1157,シイ,ブナ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11139,
+      "source_page": 253,
+      "source_image_sha256": "71ffb91c26e3a459ced815026ca05a84b90d8a23c5f3fcdd2cda2f97d9154009",
+      "basis": "A. emarginella は寄主リストにシイなし。ミズナラ、カシワ、アカザと国外の植物リストは維持。",
+      "retained_same_taxon_source_rows": [
+        {
+          "record_id": "hostplant-912858",
+          "insect_id": "species-1157",
+          "plant_name": "ミズナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3; ga-tsushin-137-p183-togashi-exact",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912859",
+          "insect_id": "species-1157",
+          "plant_name": "カシワ",
+          "plant_family": "ブナ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-912860",
+          "insect_id": "species-1157",
+          "plant_name": "アカザ",
+          "plant_family": "ヒユ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0245",
+          "insect_id": "species-1157",
+          "plant_name": "リベリカコーヒー",
+          "plant_family": "アカネ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0246",
+          "insect_id": "species-1157",
+          "plant_name": "トウグワ",
+          "plant_family": "クワ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0247",
+          "insect_id": "species-1157",
+          "plant_name": "ヒマ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0248",
+          "insect_id": "species-1157",
+          "plant_name": "チーク",
+          "plant_family": "クマツヅラ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0249",
+          "insect_id": "species-1157",
+          "plant_name": "ウマノスズクサ属",
+          "plant_family": "ウマノスズクサ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0250",
+          "insect_id": "species-1157",
+          "plant_name": "イワシデ",
+          "plant_family": "カバノキ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0251",
+          "insect_id": "species-1157",
+          "plant_name": "ヤブウツギ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0252",
+          "insect_id": "species-1157",
+          "plant_name": "ミズキ属",
+          "plant_family": "ミズキ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0253",
+          "insect_id": "species-1157",
+          "plant_name": "Leptopus属",
+          "plant_family": "コミカンソウ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0254",
+          "insect_id": "species-1157",
+          "plant_name": "デリス属",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国外）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "retained_adjacent_taxon_source_rows": []
+    }
+  ]
+}

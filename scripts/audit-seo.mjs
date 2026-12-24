@@ -2,6 +2,7 @@ import fs from 'fs';
 import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { retainedPlantMetaRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -692,6 +693,19 @@ for (const locale of ['ja', 'en']) {
       `Retired plant URL must open its corrected entry: ${file} -> ${target}`);
     }
   }
+}
+// Previously published exact plant aliases may outlive a disproved host relation.
+// Include them only for the same surviving plant identity, and test their target.
+const retainedPlantDetails = JSON.parse(readFile(path.join(DIST_DIR, 'assets', 'data-lite', 'plant-details.json')));
+for (const [file, target] of retainedPlantMetaRoutes(retainedPlantDetails)) {
+  sourceLegacyPaths.add(file);
+  const fullPath = path.join(DIST_DIR, file);
+  if (!fs.existsSync(fullPath)) continue;
+  const html = readFile(fullPath);
+  ensure(getLinkHref(html, 'canonical') === SITE_ORIGIN + target
+    && getMetaContent(html, 'name', 'robots').includes('noindex')
+    && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+  `Retained plant legacy URL must open its exact canonical: ${file} -> ${target}`);
 }
 const distLegacyPaths = new Set(allLegacyMetaFiles.map((filePath) => path.relative(DIST_DIR, filePath)));
 ensure(

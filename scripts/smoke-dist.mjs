@@ -1235,6 +1235,20 @@ assert(
   'plant profiles must not send readers back to the same plant card search',
 );
 
+// The independent Potentilla chinensis profile survives the source correction.
+// Old family and scientific-name meta entrances must remain exact noindex
+// canonical links even when the plant has no related insect records.
+for (const [legacyFile, localePrefix] of [
+  ['meta/plant/カワラサイコ.html', ''],
+  ['meta/plant/カワラサイコ(バラ科).html', ''],
+  ['en/meta/plant/potentilla-chinensis.html', '/en'],
+]) {
+  const html = readDistText(legacyFile);
+  const canonical = `https://orau98.github.io${localePrefix}/plant/${encodeURIComponent('カワラサイコ')}/`;
+  assert(html.includes(canonical) && /<meta\s+name=["']robots["'][^>]*content=["']noindex/i.test(html), `retained plant legacy canonical/noindex required: ${legacyFile}`);
+  assert(html.includes('window.__LEGACY_META_COMPATIBILITY__'), `legacy plant entrance must use compatibility shell: ${legacyFile}`);
+}
+
 const defaultSocialJpgPath = '/images/resized/insects/Cucullia_argentea.1024.jpg';
 const defaultSocialJpgFile = path.join(
   DIST_DIR,

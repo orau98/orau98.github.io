@@ -14,6 +14,7 @@ import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
 import { createProfileMarkupCompactor } from './lib/compactProfileMarkup.mjs';
 import { compactLegacyProfileHead, compactSocialCards } from './lib/compactLegacyProfileHead.mjs';
 import { isIndexablePlantProfile } from './lib/dataLiteBuilders.mjs';
+import { retainedPlantMetaRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 
 // Keep a small margin below GitHub Pages' 1 GiB published-site limit.
 const MAX_PAGES_DIST_BYTES = 980 * 1024 * 1024;
@@ -1377,6 +1378,22 @@ const ensureLegacyMetaCompatibilityShells = () => {
   const sourceFiles = roots.flatMap(collectHtmlFiles);
   for (const aliasFile of retiredHubAliases) {
     if (!sourceFiles.includes(aliasFile)) sourceFiles.push(aliasFile);
+  }
+  // These exact legacy links were published when Potentilla chinensis had a
+  // now-disproved insect association. The independent plant profile remains;
+  // preserve navigation without restoring that false relation or indexing aliases.
+  const plantDetails = JSON.parse(readTextIfExists(path.join('dist', 'assets', 'data-lite', 'plant-details.json')) || '{}');
+  for (const [file, targetPath] of retainedPlantMetaRoutes(plantDetails)) {
+    const sourceFile = path.join('dist', file);
+    const cleanHtml = readTextIfExists(cleanRouteShellFile(targetPath));
+    if (!cleanHtml || extractCanonicalPath(cleanHtml) !== targetPath) {
+      throw new Error(`Missing exact retained plant canonical: ${targetPath}`);
+    }
+    if (!sourceFiles.includes(sourceFile)) {
+      fs.mkdirSync(path.dirname(sourceFile), { recursive: true });
+      fs.writeFileSync(sourceFile, `<meta name="robots" content="noindex, follow"><link rel="canonical" href="${BASE_ORIGIN}${targetPath}">`, 'utf8');
+      sourceFiles.push(sourceFile);
+    }
   }
   let detailCount = 0;
   let hubCount = 0;
