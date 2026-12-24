@@ -1,6 +1,7 @@
-import { isFlowerVisitRecord } from '../../src/utils/flowerVisitPlants.js';
+import { getPlantRecordRole, isFlowerVisitRecord } from '../../src/utils/flowerVisitPlants.js';
 export { isFlowerVisitRecord };
-import { isNonPlantResourceName, isPlantHostRecord } from '../../src/utils/hostResource.js';
+import { NON_PLANT_RESOURCE_NAMES, isNonPlantResourceName, isPlantHostRecord } from '../../src/utils/hostResource.js';
+import { extractFamilyFromPlantName, isUnambiguousPlantAlias, resolveHostPlantHomonym, unambiguousPlantAliases } from '../../src/utils/plantNameUtils.js';
 
 export { isNonPlantResourceName, isPlantHostRecord };
 
@@ -17,6 +18,7 @@ export const normalizeLatinTaxonName = (value = '') => {
 };
 
 export const SUSPICIOUS_PLANT_NAME_SET = new Set([
+  ...NON_PLANT_RESOURCE_NAMES,
   '葉',
   '葉裏',
   '葉表',
@@ -185,7 +187,10 @@ export function collectPlantPageNames(hostPlantsMap = {}, plantDetails = {}, add
     // Generate extra static pages only when the original-PDF audit recovered
     // identification content. Indexability is judged separately by
     // isIndexablePlantProfile, so short profiles keep a stable noindex URL.
-    .filter(([, detail]) => [detail?.profile, ...(detail?.additionalProfiles || [])]
+    // 採集だけの植物も、従来の植物URLを失わない。
+    .filter(([, detail]) => detail?.floraOccurrences?.length || detail?.collectionInsects?.length
+      || detail?.ambiguousAliases?.length
+      || [detail?.profile, ...(detail?.additionalProfiles || [])]
       .some((profile) => cleanString(profile?.distinguishingFeatures)))
     .map(([name]) => name);
   return [...new Set([...hostNames, ...profileNames, ...additionalPageNames])]
@@ -243,6 +248,10 @@ const familyConflictsWithYlistAlias = (family, canonical, ylistPlants) => {
 
 const resolvePlantCanonical = (rawName, family, aliasToCanonical, ylistPlants) => {
   const normalized = normalizePlantNameLite(rawName) || rawName;
+  if (!isUnambiguousPlantAlias(normalized)) {
+    const canonical = resolveHostPlantHomonym(normalized, family || extractFamilyFromPlantName(rawName));
+    return { normalized, canonical, preserveLocalTaxonomy: true };
+  }
   const aliasCanonical =
     aliasToCanonical[normalized] ||
     aliasToCanonical[rawName] ||
@@ -316,9 +325,27 @@ const serializePlantProfile = (profile, canonicalName, includeSourceIdentity = f
   return serialized;
 };
 
+// 各関係の記録は残し、逆引きに載せる昆虫名だけを植物ごとに重複排除する。
+function createPlantInsectIndex() {
+  const namesByPlant = new Map();
+  return {
+    add(plantName, insectName) {
+      if (!namesByPlant.has(plantName)) namesByPlant.set(plantName, new Set());
+      namesByPlant.get(plantName).add(insectName);
+    },
+    toObject() {
+      const index = {};
+      for (const [plantName, names] of namesByPlant) {
+        index[plantName] = [...names].sort((a, b) => a.localeCompare(b, 'ja'));
+      }
+      return index;
+    },
+  };
+}
+
 export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
-  const flowerVisitPlants = {};
-  const aliasToCanonical = { ...(ylistLite.aliasToCanonical || {}) };
+  const flowerVisits = createPlantInsectIndex();
+  const aliasToCanonical = unambiguousPlantAliases(ylistLite.aliasToCanonical);
   const ylistPlants = ylistLite.plants || {};
 
   allInsects.forEach((insect) => {
@@ -326,8 +353,7 @@ export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
     if (!insectName) return;
     const records = Array.isArray(insect?.hostPlantsDetailed) ? insect.hostPlantsDetailed : [];
     records.forEach((record) => {
-      if (!isPlantHostRecord(record)) return;
-      if (!isFlowerVisitRecord(record)) return;
+      if (getPlantRecordRole(record) !== 'flower') return;
       const rawName = cleanString(record?.displayName || record?.name || record?.plant);
       if (!rawName || isSuspiciousPlantName(rawName)) return;
       const { canonical } = resolvePlantCanonical(
@@ -339,22 +365,11 @@ export function buildFlowerVisitPlantDataset(allInsects = [], ylistLite = {}) {
       if (!canonical || canonical === '不明') return;
       // 訪花植物も同じメタページ基準でフィルタし、植物一覧・詳細の整合を保つ
       if (!isValidPlantName(canonical)) return;
-      if (!flowerVisitPlants[canonical]) {
-        flowerVisitPlants[canonical] = [];
-      }
-      if (!flowerVisitPlants[canonical].includes(insectName)) {
-        flowerVisitPlants[canonical].push(insectName);
-      }
+      flowerVisits.add(canonical, insectName);
     });
   });
 
-  Object.keys(flowerVisitPlants).forEach((plantName) => {
-    flowerVisitPlants[plantName] = flowerVisitPlants[plantName]
-      .slice()
-      .sort((a, b) => a.localeCompare(b, 'ja'));
-  });
-
-  return flowerVisitPlants;
+  return flowerVisits.toObject();
 }
 
 export function normalizePlantProfileRows(rows = []) {
@@ -389,13 +404,77 @@ export function normalizePlantProfileRows(rows = []) {
   return Array.from(bestByName.values());
 }
 
-export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = []) {
-  const hostPlantsMap = {};
-  const plantDetailsRaw = {};
-  const aliasToCanonical = { ...(ylistLite.aliasToCanonical || {}) };
-  const ylistPlants = ylistLite.plants || {};
-  const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
+// The host-only snapshot omits some standard YList names while retaining them
+// as aliases of other taxa. These are independently checked 標準 rows from
+// 20210514YList_download.csv, not a taxonomy inferred from OCR. The guide's
+// headings, not a universal claim about rank/synonymy, define profile identity.
+const profileOnlyYListNames = new Map([
+  ['オオバコケモモ', 'Vaccinium emarginatum'], // ID 1277; 日本の野生植物 2 p.282 no.4
+  ['タカネヒゴタイ', 'Saussurea kaimontana'], // ID 26536; ibid. p.512 no.29
+]);
 
+// Distinct standard headings verified from original floras. A historical alias
+// used by another taxon remains a search term, never a canonical relation key.
+// Keep the source snapshot intact; these are exact display-resolution pairs.
+const reviewedStandardNameCollisions = [
+  ['チシャノキ', 'Ehretia acuminata var. obovata', 'エゴノキ', 'Styrax japonicus'],
+  ['ハイノキ', 'Symplocos myrtacea', 'クロバイ', 'Symplocos prunifolia'],
+  ['サワアザミ', 'Cirsium yezoense', 'キセルアザミ', 'Cirsium sieboldii'],
+  ['チョウジザクラ', 'Cerasus apetala var. tetsuyae', 'フジモドキ', 'Daphne genkwa'],
+  ['チゴザサ', 'Isachne globosa', 'シマダケ', 'Pleioblastus variegatus'],
+  ['ユウガオ', 'Lagenaria siceraria var. hispida', 'ヨルガオ', 'Ipomoea alba'],
+  ['グミモドキ', 'Croton cascarilloides', 'カラサイカチモドキ', 'Prinsepia sinensis'],
+];
+
+const resolveProfileAliases = (lite, profiles) => {
+  // Require two substantive, independently named profiles in the same
+  // source and two matching species-level YList names. Do not generalize
+  // from a spelling difference, an alias alone, or infraspecific ranks.
+  const headings = new Map();
+  for (const p of profiles) {
+    const scientific = lite.plants?.[p.name]?.scientificName || profileOnlyYListNames.get(p.name);
+    if (!p.source || !plantProfileFactScore(p) || p.scientificName !== scientific) continue;
+    if (!/^[A-Z][a-z-]+ [a-z][a-z-]+$/.test(scientific)) continue;
+    headings.set(p.name, p);
+  }
+  const conflicts = (alias, target) => {
+    const a = headings.get(alias);
+    const b = headings.get(target);
+    return a && b && a.source === b.source && a.scientificName !== b.scientificName
+      && scientificGenus(a.scientificName) === scientificGenus(b.scientificName);
+  };
+  // Both maps are read independently (including when serializing aliases
+  // back into plant-details). Never mutate the supplied snapshot.
+  const aliasToCanonical = { ...lite.aliasToCanonical };
+  for (const [alias, target] of Object.entries(aliasToCanonical)) {
+    if (conflicts(alias, target)) delete aliasToCanonical[alias];
+  }
+  const plants = { ...lite.plants };
+  for (const target of headings.keys()) {
+    const detail = plants[target];
+    if (!Array.isArray(detail?.aliases)) continue;
+    const aliases = detail.aliases.filter((alias) => !conflicts(alias, target));
+    if (aliases.length !== detail.aliases.length) plants[target] = { ...detail, aliases };
+  }
+  for (const [name, nameScientific, target, targetScientific] of reviewedStandardNameCollisions) {
+    const raw = lite.plants?.[name];
+    const oldTarget = lite.plants?.[target];
+    // Do not apply a name-only override to a changed or incomplete input.
+    if (raw?.scientificName !== nameScientific || oldTarget?.scientificName !== targetScientific
+      || lite.aliasToCanonical?.[name] !== target || !oldTarget.aliases?.includes(name)) continue;
+    delete aliasToCanonical[name];
+    const targetDetail = plants[target];
+    plants[target] = {
+      ...targetDetail,
+      aliases: (targetDetail.aliases || []).filter((alias) => alias !== name),
+      ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
+    };
+  }
+  return { ...lite, plants, aliasToCanonical };
+};
+
+function createPlantDetailStore() {
+  const plantDetailsRaw = {};
   const ensureDetail = (name) => {
     if (!plantDetailsRaw[name]) {
       plantDetailsRaw[name] = {
@@ -416,14 +495,14 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     }
     return plantDetailsRaw[name];
   };
+  return { plantDetailsRaw, ensureDetail };
+}
 
-  const registerInsect = (plantName, insectName) => {
-    if (!plantName) return;
-    if (!hostPlantsMap[plantName]) hostPlantsMap[plantName] = [];
-    if (!hostPlantsMap[plantName].includes(insectName)) {
-      hostPlantsMap[plantName].push(insectName);
-    }
-  };
+function indexInsectPlants(allInsects, { ensureDetail, aliasToCanonical, ylistPlants }) {
+  const hosts = createPlantInsectIndex();
+  const deadLeaves = createPlantInsectIndex();
+  const collections = createPlantInsectIndex();
+  const collectionTypes = new Map();
 
   allInsects.forEach((insect) => {
     const insectName = cleanString(insect?.name || insect?.japaneseName);
@@ -434,7 +513,8 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
 
     detailedPlants.forEach((hostPlant) => {
       const rawName = cleanString(hostPlant?.name);
-      if (!isPlantHostRecord(hostPlant) || isNonPlantResourceName(rawName)) return;
+      const role = getPlantRecordRole(hostPlant);
+      if (role === 'other') return;
       if (!rawName || isSuspiciousPlantName(rawName)) return;
       const { normalized, canonical, preserveLocalTaxonomy } = resolvePlantCanonical(
         rawName,
@@ -453,7 +533,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
         detail.family = detail.family && detail.family !== '不明' ? detail.family : hostPlant.family;
         detail.familyName = detail.familyName || hostPlant.family;
       }
-      detail.aliases.add(rawName);
+      if (rawName === canonical || isUnambiguousPlantAlias(rawName)) detail.aliases.add(rawName);
       if (!preserveLocalTaxonomy && canonical !== normalized) {
         detail.aliases.add(normalized);
         if (!aliasToCanonical[normalized]) aliasToCanonical[normalized] = canonical;
@@ -461,12 +541,25 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       if (!preserveLocalTaxonomy && rawName !== canonical && !aliasToCanonical[rawName]) {
         aliasToCanonical[rawName] = canonical;
       }
-      if (!isFlowerVisitRecord(hostPlant)) {
-        registerInsect(canonical, insectName);
+      if (role === 'deadLeaf') deadLeaves.add(canonical, insectName);
+      if (role === 'collection') {
+        collections.add(canonical, insectName);
+        if (!collectionTypes.has(canonical)) collectionTypes.set(canonical, new Set());
+        const type = cleanString(hostPlant.observationType);
+        if (type) collectionTypes.get(canonical).add(type);
       }
+      if (role === 'host') hosts.add(canonical, insectName);
     });
   });
+  return {
+    hostPlantsMap: hosts.toObject(),
+    deadLeafPlants: deadLeaves.toObject(),
+    collectedInsects: collections.toObject(),
+    collectionTypes,
+  };
+}
 
+function attachPlantProfiles(plantProfiles, { ensureDetail, aliasToCanonical, ylistPlants }) {
   plantProfiles.forEach((profile) => {
     const profileHasFacts = plantProfileFactScore(profile) > 0;
     if (!profileHasFacts) return;
@@ -512,7 +605,40 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     });
     detail.profileHasFacts = true;
   });
+}
 
+function attachFloraOccurrences(floraOccurrences, { plantDetailsRaw, ensureDetail }) {
+  // 調査記録は完全一致で紐付け、未収録種には文献の学名で独立ページを作る。
+  for (const row of floraOccurrences) {
+    const name = cleanString(row.plant_name);
+    if (!isValidPlantName(name) || !isUnambiguousPlantAlias(name)) continue;
+    const scientificName = cleanString(row.scientific_name);
+    if (!Object.hasOwn(plantDetailsRaw, name) && !scientificName) continue;
+    const record = {
+      id: cleanString(row.record_id),
+      locality: cleanString(row.locality),
+      date: cleanString(row.collection_date) || cleanString(row.survey_year),
+      basis: cleanString(row.basis),
+      sourceName: cleanString(row.source_plant_name),
+      catalogNumber: cleanString(row.specimen_catalog_number),
+      supplementaryUrl: /^https?:\/\//.test(row.supplementary_source_url) ? row.supplementary_source_url : '',
+      collector: cleanString(row.collector),
+      number: cleanString(row.collection_number),
+      herbarium: cleanString(row.herbarium),
+      citation: [row.reference, row.printed_page && `p. ${row.printed_page}`].filter(Boolean).join(' '),
+      url: cleanString(row.source_url),
+    };
+    if (!record.id || !record.locality || !record.date || !record.citation || !/^https?:\/\//.test(record.url)) continue;
+    const isNew = !Object.hasOwn(plantDetailsRaw, name);
+    const detail = ensureDetail(name);
+    if (isNew) detail.preserveAliasTaxonomy = true;
+    if (!detail.scientificName) detail.scientificName = scientificName;
+    if (!detail.genus && scientificName) detail.genus = scientificName.split(/\s+/)[0];
+    (detail.floraOccurrences ??= []).push(record);
+  }
+}
+
+function applyYListTaxonomy({ plantDetailsRaw, aliasToCanonical, ylistPlants }) {
   Object.entries(plantDetailsRaw).forEach(([name, detail]) => {
     const preserveLocalTaxonomy = detail.preserveProfileTaxonomy || detail.preserveAliasTaxonomy;
     const canonical = preserveLocalTaxonomy ? name : (aliasToCanonical[name] || name);
@@ -530,9 +656,12 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       if (scientificName) {
         detail.genus = scientificName.split(/\s+/)[0] || '';
       }
+      // These historic homonyms are discoverable by search but may not be
+      // used for relationships, canonical aliases, route redirects or images.
+      if (yDetail.ambiguousAliases?.length) detail.ambiguousAliases = yDetail.ambiguousAliases;
       (yDetail.aliases || []).forEach((alias) => {
         const trimmedAlias = cleanString(alias);
-        if (!trimmedAlias) return;
+        if (!trimmedAlias || !isUnambiguousPlantAlias(trimmedAlias)) return;
         detail.aliases.add(trimmedAlias);
         if (!aliasToCanonical[trimmedAlias]) aliasToCanonical[trimmedAlias] = canonical;
       });
@@ -540,7 +669,11 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     detail.aliases.add(name);
     if (!preserveLocalTaxonomy && !aliasToCanonical[name]) aliasToCanonical[name] = canonical;
   });
+}
 
+function serializePlantDetails(plantDetailsRaw, collectedInsects, collectionTypes) {
+  // 少数の採集記録を既存の植物詳細に付随させ、別ファイル取得や既存逆引きの
+  // 誤用を避ける。種別の証拠本文は既存の昆虫詳細レコードに残す。
   const plantDetails = {};
   Object.entries(plantDetailsRaw).forEach(([name, detail]) => {
     const aliases = Array.from(detail.aliases)
@@ -565,15 +698,46 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
       scientificName: detail.scientificName || '',
       genus: detail.genus || '',
       profile: primaryProfile,
+      ...(detail.floraOccurrences ? { floraOccurrences: detail.floraOccurrences } : {}),
+      ...(collectedInsects[name]?.length ? { collectionInsects: collectedInsects[name] } : {}),
+      ...([...(collectionTypes.get(name) || [])].some(type => type !== '採集植物')
+        ? { collectionObservationTypes: [...collectionTypes.get(name)].sort() } : {}),
       ...(additionalProfiles.length > 0 ? { additionalProfiles } : {}),
       aliases,
+      ...(detail.ambiguousAliases?.length ? { ambiguousAliases: detail.ambiguousAliases } : {}),
     };
   });
+  return plantDetails;
+}
 
-  Object.keys(hostPlantsMap).forEach((plantName) => {
-    hostPlantsMap[plantName] = Array.from(new Set(hostPlantsMap[plantName]))
-      .sort((a, b) => a.localeCompare(b, 'ja'));
-  });
+export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
+  const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
+  const resolvedYList = resolveProfileAliases(ylistLite, plantProfiles);
+  const context = {
+    ...createPlantDetailStore(),
+    aliasToCanonical: unambiguousPlantAliases(resolvedYList.aliasToCanonical),
+    ylistPlants: resolvedYList.plants,
+  };
 
-  return { hostPlantsMap, plantDetails, aliasToCanonical };
+  // 後続の処理は前段で追加した別名と分類の保持フラグを参照するため、順序を保つ。
+  const { hostPlantsMap, deadLeafPlants, collectedInsects, collectionTypes } = indexInsectPlants(allInsects, context);
+  attachPlantProfiles(plantProfiles, context);
+  attachFloraOccurrences(floraOccurrences, context);
+  // The old published シマダケ page existed solely because two raw チゴザサ
+  // host rows were routed to it. Keep that already-published valid taxon's URL
+  // and search identity without inventing a profile or any relationship.
+  // Do not create new taxonomy-only pages for the other unrepresented aliases.
+  if (context.plantDetailsRaw.チゴザサ
+    && context.ylistPlants.シマダケ?.ambiguousAliases?.includes('チゴザサ')) {
+    context.ensureDetail('シマダケ');
+  }
+  applyYListTaxonomy(context);
+
+  return {
+    resolvedYList,
+    hostPlantsMap,
+    deadLeafPlants,
+    plantDetails: serializePlantDetails(context.plantDetailsRaw, collectedInsects, collectionTypes),
+    aliasToCanonical: context.aliasToCanonical,
+  };
 }

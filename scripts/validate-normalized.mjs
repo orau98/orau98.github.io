@@ -1,3 +1,4 @@
+import { winterNoteRecheck, verifyWinterNoteRows } from './lib/winterNoteRecheck.mjs';
 import fs from 'fs';
 import path from 'path';
 import Papa from 'papaparse';
@@ -64,7 +65,7 @@ const parseCsv = (text) => {
 };
 const cleanString = (value) => (value ?? '').toString().trim();
 const kirigaAuditRows = fs.existsSync(KIRIGA_ECOLOGY_AUDIT_PATH)
-  ? parseCsv(fs.readFileSync(KIRIGA_ECOLOGY_AUDIT_PATH, 'utf-8'))
+  ? winterNoteRecheck(ROOT, 'ecology', parseCsv(fs.readFileSync(KIRIGA_ECOLOGY_AUDIT_PATH, 'utf-8')), fs.readFileSync(notesPath, 'utf-8').replace(/\r\n/g, '\n').replace(/\r/g, '\n'))
   : [];
 const kirigaAuditById = new Map();
 kirigaAuditRows.forEach((row) => {
@@ -95,7 +96,7 @@ kirigaAuditRows.forEach((row) => {
   kirigaAuditById.set(recordId, row);
 });
 const kirigaEmergenceAuditRows = fs.existsSync(KIRIGA_EMERGENCE_AUDIT_PATH)
-  ? parseCsv(fs.readFileSync(KIRIGA_EMERGENCE_AUDIT_PATH, 'utf-8'))
+  ? winterNoteRecheck(ROOT, 'emergence', parseCsv(fs.readFileSync(KIRIGA_EMERGENCE_AUDIT_PATH, 'utf-8')))
   : [];
 const kirigaEmergenceAuditByRecordId = new Map();
 const kirigaEmergenceInsectIds = new Set();
@@ -315,6 +316,29 @@ if (hostplantsPath) {
       cleanString(row.reference),
       linkedInsect,
     );
+    // Adjacent Catocala entries in Standard Atlas II were previously transposed.
+    const host = cleanString(row.plant_name);
+    if (cleanString(row.reference) === '日本産蛾類標準図鑑2' && (
+      (insectId === 'species-5393' && host === 'カマツカ') ||
+      (insectId === 'species-5396' && ['コナラ', 'クヌギ', 'ミズナラ', 'カシワ', 'アラカシ'].includes(host))
+    )) {
+      sourceTaxonIssues.push('standard2_catocala_host_misattribution');
+    }
+    // Standard Atlas III distinguishes aphid prey from plant hosts (p. 230).
+    if (insectId === 'species-1039' &&
+        ['タケノアブラムシ', 'ワタアブラムシ'].includes(host)) {
+      sourceTaxonIssues.push('atkinsonia_aphid_prey_as_hostplant');
+    }
+    // The chickweed record belongs to Caryocolum junctellum (p. 279), not Scythropiodes leucostola.
+    if (insectId === 'species-0959' && host === 'ウシハコベ' &&
+        cleanString(row.reference) === '日本産蛾類標準図鑑3') {
+      sourceTaxonIssues.push('standard3_scythropiodes_chickweed_misattribution');
+    }
+    // Standard Atlas III p. 240 describes an adult habitat, not a larval food plant.
+    if (insectId === 'species-1089' && host === 'イタドリ' &&
+        cleanString(row.reference) === '日本産蛾類標準図鑑3') {
+      sourceTaxonIssues.push('standard3_coleophora_adult_habitat_as_hostplant');
+    }
     if (sourceTaxonIssues.length > 0) {
       literatureSourceTaxonMismatchRows.push({
         source_table: 'hostplants',
@@ -368,6 +392,7 @@ if (hostplantsPath) {
 if (notesPath) {
   const notesText = fs.readFileSync(notesPath, 'utf-8');
   const noteRows = parseCsv(notesText);
+  verifyWinterNoteRows(ROOT, noteRows);
   noteRows.forEach((row) => {
     const recordId = cleanString(row.record_id);
     const insectId = cleanString(row.insect_id);

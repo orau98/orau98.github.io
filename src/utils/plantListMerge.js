@@ -52,13 +52,14 @@ export const buildPlantCanonicalMaps = (plantDetails = {}) => {
 };
 
 /**
- * 食草・訪花・植物プロフィールを正規名ごとに統合する。
+ * 食草・訪花・枯葉・採集と植物プロフィールを正規名ごとに統合する。
  * 戻り値は { 正規名: 関係する昆虫名の配列 }。
  * プロフィール（図鑑の説明）だけあって昆虫の記録がない植物は、空配列で含まれる。
  */
 export const mergePlantEntries = ({
   hostPlants = {},
   flowerVisitPlants = {},
+  deadLeafPlants = {},
   plantDetails = {},
   maps = null,
 } = {}) => {
@@ -86,8 +87,11 @@ export const mergePlantEntries = ({
 
   Object.entries(hostPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
   Object.entries(flowerVisitPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
+  Object.entries(deadLeafPlants || {}).forEach(([plant, insects]) => addEntry(plant, insects));
   Object.entries(plantDetails || {}).forEach(([plant, detail]) => {
-    if (detail?.profile) addEntry(plant, []);
+    if (detail?.profile || detail?.floraOccurrences?.length || detail?.collectionInsects?.length || detail?.ambiguousAliases?.length) {
+      addEntry(plant, detail.collectionInsects || []);
+    }
   });
 
   const result = {};
@@ -97,6 +101,6 @@ export const mergePlantEntries = ({
   return result;
 };
 
-/** 昆虫（食草・訪花）の記録がある植物の数。トップのタブと植物一覧の既定表示の件数になる */
+/** 昆虫と関連する記録がある植物の数。トップのタブと植物一覧の既定表示の件数になる */
 export const countInsectLinkedPlants = (mergedPlants = {}) =>
   Object.values(mergedPlants || {}).filter((insects) => Array.isArray(insects) && insects.length > 0).length;

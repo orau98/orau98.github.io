@@ -77,14 +77,79 @@ export const getHostPlantNoteCleanup = (note = '') => {
   };
 };
 
-export const getPublicHostPlantNoteSegments = (note = '') =>
-  getHostPlantNoteCleanup(note).keptSegments;
+// The source ledger retains the editorial decision. Only change the matching
+// sentence in public records so adjacent evidence and source pages survive.
+const publishedWording = new Map([
+  ['本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用', ''],
+  ['YListのAcacia mollissima auct. non Willd.（モリシマアカシア）として正規化したが、原著の著者名表記とは不整合があるため原綴りを保存',
+    'YListでの表記は Acacia mollissima auct. non Willd.（モリシマアカシア）で、原著とは学名の綴りと著者名が異なる'],
+]);
 
-export const getPublicHostPlantNote = (note = '') =>
-  getPublicHostPlantNoteSegments(note).join(' / ');
+const publicNoteSegment = (segment, plantName) => {
+  if (/^(?:寄主植物・出現時期・生態情報は)?(?:『[^』]+』\s*[(（]\d{4}[)）]の)?原典ページを(?:再)?監査済み$/.test(segment)) return '';
+  if (segment === 'Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き') {
+    return plantName === 'チャノキ' ? '原著の備考欄に、日本でのチャノキの寄主記録がある' : '';
+  }
+  return publishedWording.get(segment) ?? segment;
+};
+
+export const getPublicHostPlantNoteSegments = (note = '', plantName) =>
+  getHostPlantNoteCleanup(note).keptSegments.map(segment => publicNoteSegment(segment, plantName)).filter(Boolean);
+
+export const getPublicHostPlantNote = (note = '', plantName) =>
+  getPublicHostPlantNoteSegments(note, plantName).join(' / ');
 
 export const getPublicHostPlantSectionNote = (note = '') =>
-  splitSegments(note)
-    .filter((segment) => !isInternalHostPlantNoteSegment(segment))
+  getPublicHostPlantNoteSegments(note)
     .filter((segment) => !isInternalCatalogNoteSegment(segment))
     .join(' / ');
+
+const isLifecycleNote = (segment) =>
+  /地中性|越冬|年[0-9一二三]化|出現|発生|羽化/.test(segment);
+
+const mentionsPlantPart = (segment) =>
+  /葉|花|蕾|茎|根|枝|幹|樹皮|果実|種子|花粉|（[^）]*科）/.test(segment);
+
+const evidenceReviewHolds = new Set(["フクロウの巣や鳥類のペリットなどから発生する","大発生、奄美大島で初記録","稈内で越冬し、翌春蛹化・羽化","日本で羽化した個体を本種と同定","原著の表1に採集日と羽化日を掲載","宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した","奄美大島大和村国直で得た蛹から成虫が羽化した","中国で羽化が確認された"]);
+// These shared notes were verified against the source for these record IDs only.
+// Unknown/missing IDs fail closed, avoiding attribution to an unverified host.
+const verifiedSharedEvidence = new Map([
+  ["宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した", new Set([
+    'host-literature-20261201-077',
+    'host-literature-20261201-078',
+    'host-literature-20261201-080',
+    'host-literature-20261201-081',
+    'host-literature-20261201-082',
+    'host-literature-20261201-083',
+    'host-literature-20261201-084',
+    'host-literature-20261201-085',
+    'host-literature-20261201-086',
+    'host-literature-20261201-087',
+    'host-literature-20261201-088',
+    'host-literature-20261201-089',
+    'host-literature-20261201-090',
+    'host-literature-20261201-091',
+    'host-literature-20261201-092',
+    'host-literature-20261201-093',
+    'host-literature-20261201-094',
+  ])],
+  ["奄美大島大和村国直で得た蛹から成虫が羽化した", new Set([
+    'host-literature2-20261201-033',
+    'host-literature2-20261201-034',
+  ])],
+]);
+const mentionsHostEvidence = (segment, recordId) => evidenceReviewHolds.has(segment)
+  ? verifiedSharedEvidence.get(segment)?.has(recordId) === true
+  : /飼育|給餌|摂食|食べ|食草|代用食|食痕|加害|同定|訂正|羽化(?:まで|に(?:は)?至|を確認|例|成功|せず|殻|後の蛹殻)|羽化(?:の)?(?:成虫|標本)|採集.{0,40}羽化|(?:から|より|由来).{0,50}(?:発生|羽化)|(?:発生|羽化).{0,20}(?:新記録|確認|記録)|堅果|稈|芽|(?:成虫|雄|雌)(?:\d+個体)?が羽化/.test(segment);
+
+const describesRearingOutcome = (segment) =>
+  /から(?:の)?羽化|羽化(?:個体|標本)|(?:[0-9０-９]+|全)頭(?:が|とも)?羽化/.test(segment)
+  || (/飼育|蛹|同定/.test(segment) && /羽化(?:せず|しなかった)/.test(segment));
+
+// 出現時期の重複は省き、飼育の成否や同定の根拠は食草欄に残す。
+export const getPublicHostPlantEvidenceNotes = (records = []) =>
+  [...new Set(records.flatMap(({ notes, name, recordId }) =>
+    getPublicHostPlantNoteSegments(notes, name).filter((segment) =>
+      !isLifecycleNote(segment) || mentionsPlantPart(segment) || describesRearingOutcome(segment) || mentionsHostEvidence(segment, recordId),
+    ),
+  ))];

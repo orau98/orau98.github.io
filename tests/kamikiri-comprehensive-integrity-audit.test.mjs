@@ -72,6 +72,11 @@ function restorePendingState(root) {
   const insectsPath = path.join(root, 'normalized_data', 'insects.csv');
   const insects = readCsv(insectsPath);
   for (const action of ledger.metadata_cleanup_actions) {
+    // The original July fixture predates the later synonym merge.
+    if (action.insect_id === 'species-22707' && !insects.some(row => row.insect_id === action.insect_id)) {
+      assert.ok(insects.find(row => row.insect_id === 'species-22706')?.synonyms.includes('Olenecamptus bilobus nipponensis'));
+      insects.push(action.before);
+    }
     const index = insects.findIndex((row) => row.insect_id === action.insect_id);
     assert.notEqual(index, -1);
     insects[index] = action.before;
@@ -203,4 +208,19 @@ test('source hash or exact before-value drift fails before writes', (t) => {
   assert.notEqual(drift.status, 0);
   assert.match(drift.stderr, /Conflicting state/);
   assert.equal(hash(notesPath), driftBefore);
+});
+
+test('later exact Xylotrechus nominotypical epithet correction cannot be rolled back or tampered during historical replay', t=>{
+ const fixture=makeFixture();t.after(()=>fs.rmSync(fixture,{recursive:true,force:true}));
+ const files=['insects.csv','hostplants.csv','general_notes.csv'].map(name=>path.join(fixture,'normalized_data',name));
+ const rows=readCsv(files[0]),i=rows.findIndex(row=>row.insect_id==='species-22030'),current=rows[i];
+ assert.equal(current.subspecies,'rufilius');
+ for(const changed of [{...current,subspecies:'rufilus',scientific_name:current.scientific_name.replace(/rufilius(?= Bates)/,'rufilus')},{...current,notes:current.notes+'tamper'},{...current,year:'1900'}]){
+  rows[i]=changed;writeCsv(files[0],rows,INSECT_COLUMNS);
+  const before=files.map(hash),out=runApply(fixture);
+  assert.notEqual(out.status,0);assert.match(out.stderr,/species-22030/);
+  assert.deepEqual(files.map(hash),before);
+ }
+ rows[i]=current;writeCsv(files[0],rows,INSECT_COLUMNS);
+ const result=runApply(fixture,['--check']);assert.equal(result.status,0,result.stderr||result.stdout);
 });

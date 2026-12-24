@@ -10,6 +10,9 @@ import {
   serializeField,
   toObjects,
 } from './lib/csvQuality.mjs';
+import { flowerCompletenessSuccessorState, restoreFlowerCompletenessPreimage } from './lib/flowerCompletenessSuccessor.mjs';
+import { flowerImageSuccessorState } from './lib/flowerOriginalImageSuccessor.mjs';
+import { laterFlowerImageSuccessorState, projectLaterFlowerImageForHistoricalClassification } from './lib/flowerLaterImageSuccessor.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_ROOT = process.env.FLOWER_MOTHS_DATA_ROOT
@@ -28,9 +31,11 @@ if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArgume
 const HOST_PATH = path.join(DATA_ROOT, 'normalized_data/hostplants.csv');
 const INSECT_PATH = path.join(DATA_ROOT, 'normalized_data/insects.csv');
 const SOURCE_REFERENCE = '花を訪れる蛾たち　知られざる姿を求めて';
-const LEDGER_SHA256 = 'bad54f975389bef5db313beca0f1114156781c36faec99ebcd9e082ec90b9f87';
-const EXPECTED_ACTIONS = 363;
-const EXPECTED_ADDITIONS = 357;
+const LEDGER_SHA256 = 'e7a05673c9141371a981f041672016acbe690d8bd14dfd74ab52910a0ff2c56d';
+const EXPECTED_ACTIONS = 372;
+const EXPECTED_ADDITIONS = 366;
+// These two redundant source rows were consolidated by the moth taxonomy audit.
+const LEGACY_DUPLICATE_RECORD_IDS = ['hostplant-903947', 'hostplant-903948'];
 const HOST_COLUMNS = [
   'record_id',
   'insect_id',
@@ -119,7 +124,7 @@ function desiredRow(action) {
 }
 
 function relationshipKey(row) {
-  return `${row.insect_id}\u0000${row.plant_name}`;
+  return [row.insect_id, row.plant_name, row.life_stage, row.plant_part, row.reference].join('\u0000');
 }
 
 function relationshipCounts(rows) {
@@ -177,6 +182,7 @@ function validateTaxa(ledger) {
 }
 
 function classifyActions(ledger, rows) {
+  rows = projectLaterFlowerImageForHistoricalClassification(restoreFlowerCompletenessPreimage(rows));
   const byRecordId = new Map(rows.map((row) => [row.record_id, row]));
   const semantic = new Map();
   for (const row of rows) {
@@ -191,7 +197,7 @@ function classifyActions(ledger, rows) {
     const current = byRecordId.get(action.record_id);
     if (action.action === 'add_relationship') {
       const after = desiredRow(action);
-      const key = `${after.insect_id}\u0000${after.plant_name}`;
+      const key = relationshipKey(after);
       if (!current && !semantic.has(key)) {
         states.push({ action, state: 'pending' });
       } else if (current && equalFields(current, after) && semantic.get(key)?.length === 1) {
@@ -218,8 +224,8 @@ function classifyActions(ledger, rows) {
       continue;
     }
     const after = { ...action.expected_before, ...action.after };
-    const beforeKey = relationshipKey(action.expected_before);
-    const afterKey = relationshipKey(after);
+    const beforeKey = relationshipKey({ ...current, ...action.expected_before });
+    const afterKey = relationshipKey({ ...current, ...after });
     const changesRelationship = beforeKey !== afterKey;
     if (equalFields(current, action.expected_before)) {
       if (changesRelationship && semantic.has(afterKey)) {
@@ -302,7 +308,7 @@ function validateResult(source, ledger, baselineRelationshipCounts) {
   for (const [key, count] of resultRelationshipCounts) {
     const allowed = Math.max(1, baselineRelationshipCounts.get(key) || 0);
     if (count > allowed) {
-      throw new Error(`audit introduced an insect/plant duplicate: ${key} (${allowed} -> ${count})`);
+      throw new Error(`audit introduced a duplicate observation: ${key} (${allowed} -> ${count})`);
     }
   }
   const states = classifyActions(ledger, rows);
@@ -311,7 +317,19 @@ function validateResult(source, ledger, baselineRelationshipCounts) {
     throw new Error(`post-transform actions are not fully applied: ${failures[0].action.action_id}`);
   }
   const sourceRows = rows.filter((row) => row.reference === SOURCE_REFERENCE);
-  if (sourceRows.length !== 2972) throw new Error(`unexpected source row count: ${sourceRows.length}`);
+  const legacyDuplicates = LEGACY_DUPLICATE_RECORD_IDS.filter((id) => ids.has(id)).length;
+  if (legacyDuplicates !== 0 && legacyDuplicates !== LEGACY_DUPLICATE_RECORD_IDS.length) {
+    throw new Error('moth source duplicates are only partially consolidated');
+  }
+  const successor = flowerImageSuccessorState(rows);
+  const laterSuccessor = laterFlowerImageSuccessorState(rows);
+  if (laterSuccessor.stage === 'after' && successor.stage !== 'after') throw new Error('Later flower image successor precedes its prerequisite');
+  const completeness = flowerCompletenessSuccessorState(rows);
+  if (completeness.stage === 'after' && laterSuccessor.stage !== 'after') throw new Error('Flower completeness successor precedes its prerequisite');
+  const expectedSourceRowCount = 2979 + legacyDuplicates + successor.net + laterSuccessor.net + completeness.net;
+  if (sourceRows.length !== expectedSourceRowCount) {
+    throw new Error(`unexpected source row count: ${sourceRows.length} != ${expectedSourceRowCount}`);
+  }
   if (sourceRows.some((row) => !row.plant_family || row.plant_name === '（リスト無し）')) {
     throw new Error('source rows still contain blank families or invalid placeholders');
   }
@@ -332,7 +350,9 @@ if (conflict) throw new Error(`${conflict.action.action_id}: ${conflict.reason}`
 
 const pending = states.filter(({ state }) => state === 'pending');
 const applied = states.filter(({ state }) => state === 'applied');
-if (pending.length && applied.length) {
+const onlyFollowUpPending = pending.every(({ action }) => action.action_id.startsWith('FVM-VISIT-'))
+  && applied.every(({ action }) => !action.action_id.startsWith('FVM-VISIT-'));
+if (pending.length && applied.length && !onlyFollowUpPending) {
   throw new Error(`Partial audit state is not allowed: pending=${pending.length}, applied=${applied.length}`);
 }
 if (CHECK_ONLY) {

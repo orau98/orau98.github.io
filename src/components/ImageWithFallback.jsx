@@ -57,6 +57,7 @@ const ImageWithFallback = ({
   width, 
   height, 
   loading = 'lazy',
+  initiallyVisible = false,
   candidates = [], // Optional: array of URLs to try if src fails
   fallbackSrc, // Optional: specific fallback image URL
   onLoad,
@@ -80,7 +81,10 @@ const ImageWithFallback = ({
     [normalizedSources],
   );
   const initialSrc = src || normalizedCandidates[0] || fallbackSrc || '';
-  const lastResetSignatureRef = useRef('');
+  const resetSignature = [
+    initialSrc, srcSet || '', sizes || '', fallbackSrc || '', candidatesSignature, sourcesSignature,
+  ].join('\u0002');
+  const lastResetSignatureRef = useRef(initiallyVisible ? resetSignature : '');
   const imgElRef = useRef(null);
   // 低速回線で進行中のダウンロードをタイムアウトで打ち切らないための猶予フラグ
   const stallGraceUsedRef = useRef(false);
@@ -94,7 +98,7 @@ const ImageWithFallback = ({
   const [currentSources, setCurrentSources] = useState(normalizedSources);
   const [pictureSourcesDisabled, setPictureSourcesDisabled] = useState(false);
   const [srcSetDisabled, setSrcSetDisabled] = useState(false);
-  const [status, setStatus] = useState(initialSrc ? 'loading' : 'error'); // loading, loaded, error
+  const [status, setStatus] = useState(initialSrc ? (initiallyVisible ? 'loaded' : 'loading') : 'error'); // loading, loaded, error
 
   // Reset loading state only when the primary src actually changes.
   // Changing only array identities from parent rerenders should NOT force the image
@@ -102,19 +106,8 @@ const ImageWithFallback = ({
   useEffect(() => {
     const nextCandidates = normalizedCandidates;
     const nextSrc = src || nextCandidates[0] || fallbackSrc || '';
-    const nextResetSignature = [
-      nextSrc,
-      srcSet || '',
-      sizes || '',
-      fallbackSrc || '',
-      candidatesSignature,
-      sourcesSignature,
-    ].join('\u0002');
-
-    if (lastResetSignatureRef.current === nextResetSignature) {
-      return;
-    }
-    lastResetSignatureRef.current = nextResetSignature;
+    if (lastResetSignatureRef.current === resetSignature) return;
+    lastResetSignatureRef.current = resetSignature;
 
     setCurrentSrc(nextSrc);
     setCurrentCandidates(nextCandidates.filter((candidate) => candidate !== nextSrc));
@@ -133,6 +126,7 @@ const ImageWithFallback = ({
     normalizedSources,
     candidatesSignature,
     sourcesSignature,
+    resetSignature,
   ]);
 
   // Keep srcset/sizes in sync without resetting the load status.

@@ -1,15 +1,18 @@
 import fs from 'fs';
 import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
-import { INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
+import { splitInsectScientificName } from '../src/utils/insectScientificName.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { slugifyScientificLabel } from './lib/englishNaming.mjs';
 import { loadKamikiriMergedTaxonRedirects } from './lib/kamikiriAuditRedirects.mjs';
 import {
   loadButterflyMergedTaxonRedirects,
   loadLeafBeetleMergedTaxonRedirects,
+  loadMothMergedTaxonRedirects,
 } from './lib/mergedTaxonRedirects.mjs';
 import { hasNoindexRobotsMeta } from './lib/metaPageLinks.mjs';
 import { SITE_ICON_VERSION } from '../src/utils/siteBrand.js';
+import { getPlantObservationGuide } from '../src/utils/plantObservationGuides.js';
 
 const ROOT = process.cwd();
 const DIST_DIR = path.join(ROOT, 'dist');
@@ -102,6 +105,7 @@ const RUNTIME_DATA_FILES = [
     (section) => `assets/data-lite/species/${section.collectionKey}/0.json`,
   ),
   'assets/data-lite/flower-visit-plants.json',
+  'assets/data-lite/dead-leaf-plants.json',
   'assets/data-lite/image-index.json',
   'assets/data-lite/ylist-lite.json',
   'assets/data-lite/index.json',
@@ -154,6 +158,48 @@ const readDistText = (relativePath) =>
   fs.readFileSync(path.join(DIST_DIR, relativePath), 'utf8');
 const readPublicText = (relativePath) =>
   fs.readFileSync(path.join(PUBLIC_DIR, relativePath), 'utf8');
+
+function elementContents(html, opening) {
+  if (!opening) return '';
+  const tagName = opening[0].match(/^<([a-z0-9]+)/i)[1];
+  const tags = new RegExp(`<\\/?${tagName}\\b[^>]*>`, 'gi');
+  const content = html.slice(opening.index + opening[0].length);
+  let depth = 1;
+  for (const tag of content.matchAll(tags)) {
+    depth += tag[0][1] === '/' ? -1 : 1;
+    if (depth === 0) return content.slice(0, tag.index);
+  }
+  return '';
+}
+
+const noScriptContent = (html) => Array.from(
+  html.matchAll(/<noscript\b[^>]*>([\s\S]*?)<\/noscript>/gi), (match) => match[1],
+).join('\n');
+
+// Inspect the initial, script-enabled HTML separately from its no-JS bibliography.
+// Matching against the whole file would let hidden SEO headings pass as a working profile.
+function assertStandardProfile(html, kind, file, hasSourceProfile) {
+  const body = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || '')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
+  const visible = body.replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, '');
+  const root = /<div\b(?=[^>]*\sid="root")[^>]*>/i.exec(visible);
+  assert(root && root[0].includes(`data-static-profile="${kind}"`), `${file}: missing the initial ${kind} profile`);
+  assert(!/class="[^"]*\bprofile-opening\b/.test(visible), `${file}: old opening layout is visible`);
+  const markup = elementContents(visible, root);
+  const main = /<main\b(?=[^>]*\bid="main-content")(?=[^>]*\sdata-profile-body\b)[^>]*>([\s\S]*?)<\/main>/i.exec(markup);
+  assert(main && /\sdata-profile-header\b/.test(markup.slice(0, main.index)), `${file}: missing initial app header or main`);
+  const route = /<[a-z][^>]*\sdata-route-page\b[^>]*>/i.exec(main[1]);
+  const detail = elementContents(main[1], route);
+  const h1 = detail.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+  assert(h1?.[1].replace(/<[^>]*>/g, '').trim(), `${file}: missing visible detail heading`);
+  if (kind === 'insect') assert(detail.includes('id="basic-info"'), `${file}: missing the insect's identity card`);
+  if (hasSourceProfile) {
+    const mainEnd = body.indexOf('</main>', body.indexOf(root[0]));
+    const fallback = noScriptContent(body.slice(mainEnd + '</main>'.length));
+    assert(fallback.replace(/<[^>]*>/g, '').trim(), `${file}: missing source text after the initial profile`);
+    assert(!/<h1\b/i.test(fallback), `${file}: the no-JS supplement repeats the page heading`);
+  }
+}
 
 const assertLegacyMetaCompatibility = (html, sourcePath) => {
   const canonicalHref = html.match(
@@ -391,6 +437,37 @@ for (const [mapName, routeMap] of Object.entries(englishRouteMaps)) {
   }
 }
 
+const plantSeoRoutes = readDistJson('assets/data-lite/plant-seo-routes.json');
+for (const locale of ['ja', 'en']) {
+  const prefix = locale === 'en' ? 'en/' : '';
+  const plantSitemap = readDistText(locale === 'en' ? 'sitemap-en-plant.xml' : 'sitemap-plant.xml');
+  for (const formerName of FORMER_PLANT_ROUTES.keys()) {
+    const currentName = getFormerPlantTarget(formerName, locale);
+    const target = buildPlantPath(currentName, locale);
+    assert(!plantSitemap.includes(buildPlantPath(formerName, locale)), `Retired plant leaked into sitemap: ${formerName}`);
+    assert(!Object.hasOwn(plantSeoRoutes[locale], formerName), `Retired plant still listed: ${formerName}`);
+    assert(plantSeoRoutes[locale][currentName]?.canonicalName === currentName, `Missing canonical plant: ${target}`);
+    for (const entry of [`${prefix}plant/${formerName}/index.html`, ...getFormerPlantMetaPaths(formerName, locale)]) {
+      const html = readDistText(entry);
+      assert(html.includes(`rel="canonical" href="https://orau98.github.io${target}"`)
+        && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+      `Retired plant URL must open ${target}: ${entry}`);
+    }
+  }
+}
+
+const pyracanthaPage = readDistText('plant/ピラカンサ類/index.html');
+const pyracanthaHosts = readDistJson('assets/data-lite/hostplants.json').ピラカンサ類 || [];
+const pyracanthaDeadLeaves = readDistJson('assets/data-lite/dead-leaf-plants.json').ピラカンサ類 || [];
+assert(pyracanthaHosts.includes('ルリカミキリ') && !pyracanthaHosts.includes('ヒロバミツボシキバガ')
+  && pyracanthaDeadLeaves.includes('ヒロバミツボシキバガ'), 'Keep the dead-leaf record separate from living host plants');
+assert(pyracanthaPage.includes('枯れ葉') && /dead[- ]lea(?:f|ves)/i.test(readDistText('en/plant/ピラカンサ類/index.html')),
+  'Pyracantha pages must identify use of dead leaves in both languages');
+for (const [type, name] of [['longhornbeetle', 'ルリカミキリ'], ['moth', 'ヒロバミツボシキバガ']]) {
+  assert(pyracanthaPage.includes(`href="/${type}/${encodeURIComponent(name)}/"`),
+    `ピラカンサ類 must link to its recorded insect: ${name}`);
+}
+
 const exactScientificPlantLinkCases = [
   {
     source: 'meta/moth/species-0353.html',
@@ -466,6 +543,44 @@ assert(
   mothsLite.every((record) => record?._detail === true),
   'full insect partitions must be marked as detail-ready',
 );
+const mothsById = new Map(mothsLite.map((moth) => [moth.id, moth]));
+const pinkBollworm = mothsById.get('species-1498');
+assert(pinkBollworm?.scientificName === 'Pectinophora gossypiella (Saunders, 1844)', 'pink bollworm identity mismatch');
+assert(/^Crocidosema plebejana\b/.test(mothsById.get('species-2315')?.scientificName || ''), 'false pink bollworm taxon merge');
+const formerPinkBollwormMeta = readDistText('en/meta/moth/crocidosema-plebejana.html');
+assertLegacyMetaCompatibility(formerPinkBollwormMeta, 'former pink bollworm URL');
+assert(
+  formerPinkBollwormMeta.includes(`window.__LEGACY_META_TARGET_PATH__ = ${JSON.stringify(buildInsectPath(pinkBollworm, 'en'))}`),
+  'incorrect former pink bollworm URL target',
+);
+assert(/name="robots" content="noindex, follow(?:,|")/.test(formerPinkBollwormMeta), 'misassigned pink bollworm URL must stay noindex');
+for (const moth of mothsLite.filter((insect) => insect.classification?.family === 'Hyblaeidae')) {
+  const previousSection = getPreviousInsectSection(moth.id);
+  assert(previousSection === 'butterfly', `missing former section: ${moth.id}`);
+  for (const locale of ['ja', 'en']) {
+    const currentPath = buildInsectPath(moth, locale);
+    const oldPath = buildInsectPath({ ...moth, type: previousSection }, locale);
+    const redirect = readDistText(`${decodeURIComponent(oldPath).slice(1)}index.html`);
+    assert(redirect.includes('name="x-redirect-kind" content="taxonomy-merge"'), `missing redirect: ${oldPath}`);
+    assert(redirect.includes(currentPath), `wrong redirect target: ${oldPath}`);
+  }
+}
+for (const { duplicateId, canonicalId } of loadMothMergedTaxonRedirects()) {
+  const canonicalMoth = mothsById.get(canonicalId);
+  assert(!mothsById.has(duplicateId), `duplicate moth remains in the catalog: ${duplicateId}`);
+  const { authority } = splitInsectScientificName(canonicalMoth?.scientificName);
+  assert(/\d{4}\b/.test(authority), `moth authority is incomplete: ${canonicalId}`);
+  const redirectPath = path.join('moth', duplicateId, 'index.html');
+  assert(
+    readDistText(redirectPath).includes('name="x-redirect-kind" content="taxonomy-merge"'),
+    `missing moth redirect: ${redirectPath}`,
+  );
+  const englishRedirectPath = path.join('en', redirectPath);
+  assert(
+    readDistText(englishRedirectPath).includes('name="x-redirect-kind" content="taxonomy-merge"'),
+    `missing English moth redirect: ${englishRedirectPath}`,
+  );
+}
 assert(
   fs.statSync(path.join(DIST_DIR, 'assets/data-lite/catalog/moths.json')).size <
     fs.statSync(path.join(DIST_DIR, 'assets/data-lite/moths.json')).size * 0.7,
@@ -531,9 +646,9 @@ assertAnalyticsLoader(okinagusaRouteHtml, okinagusaRoutePath);
 assert(
   okinagusaRouteHtml.includes('window.__PLANT_ROUTE_SHELL__') &&
     okinagusaRouteHtml.includes('/assets/index-') &&
-    okinagusaRouteHtml.includes('/assets/meta-styles.css?v=4') &&
-    okinagusaRouteHtml.includes('<div id="root" data-static-profile="plant">') &&
-    okinagusaRouteHtml.includes('<main class="meta-content">'),
+    !okinagusaRouteHtml.includes('meta-styles.css') &&
+    okinagusaRouteHtml.includes('<script data-theme-bootstrap>') &&
+    okinagusaRouteHtml.includes('オキナグサ'),
   'オキナグサ direct route must serve static profile content plus the Japanese SPA',
 );
 assert(
@@ -545,6 +660,30 @@ assert(
     okinagusaRouteHtml.includes('rel="canonical" href="https://orau98.github.io/plant/%E3%82%AA%E3%82%AD%E3%83%8A%E3%82%B0%E3%82%B5/'),
   'オキナグサ interactive route must be the self-canonical plant profile',
 );
+
+const observationCatalog = INSECT_SECTION_CONFIGS.flatMap(({ collectionKey }) =>
+  readDistJson(`assets/data-lite/catalog/${collectionKey}.json`));
+for (const [plant, part, insect] of [
+  ['コナラ', 'ドングリ', 'ヒロバクロサンカクモンヒメハマキ'],
+  ['ケヤキ', '虫こぶ', 'ケヤキフシアブラムシ'],
+  ['サクラ', '葉で見つけた幼虫', 'クロマダラシロヒメハマキ'],
+]) {
+  const html = readDistText(`plant/${plant}/index.html`);
+  const guide = html.match(/<section[^>]*data-plant-observation-guide[\s\S]*?<\/section>/)?.[0] || '';
+  assert(
+    guide.includes(part) && [...guide.matchAll(/<a href="([^"]+)">([^<]+)/g)].some(([, href, label]) =>
+      label.includes(insect) && fs.existsSync(path.join(DIST_DIR, siteUrlToDistRelativeFile(href)))),
+    `${plant} initial HTML must link its observation example to an existing insect page`,
+  );
+  const guidePaths = [...guide.matchAll(/<a href="([^"]+)">/g)].map(([, href]) => href);
+  const appPaths = getPlantObservationGuide(plant, observationCatalog)?.sections
+    .flatMap((section) => section.insects.map((item) => buildInsectPath(item, 'ja'))) || [];
+  assert(
+    appPaths.length === guidePaths.length && appPaths.every((href) => guidePaths.includes(href)),
+    `${plant} observation examples must match between the static page and the lightweight catalog`,
+  );
+  assert(!html.includes('class="manual-ad-slot"'), `${plant} initial HTML must leave ad requests to the app`);
+}
 
 const identificationProfileHtml = readPublicText('meta/plant/グスクカンアオイ.html');
 assert(
@@ -561,13 +700,14 @@ const indexableProfileUrl = `https://orau98.github.io/plant/${encodeURIComponent
 assert(
   hasIndexFollowRobots(indexableProfileHtml) &&
     indexableProfileHtml.includes('｜植物プロフィール｜昆虫植物図鑑</title>') &&
-    indexableProfileHtml.includes('Actaea erythroearpa') &&
+    indexableProfileHtml.includes('Actaea erythrocarpa') &&
+    !indexableProfileHtml.includes('Actaea erythroearpa') &&
     indexableProfileHtml.includes('日本の野生植物 第1巻 p.369'),
   'a complete twice-reviewed profile-only plant must be indexable with scientific name and source',
 );
 assert(
   indexableProfileHtml.includes('"@type": "WebPage"') &&
-    indexableProfileHtml.includes('"scientificName": "Actaea erythroearpa"') &&
+    indexableProfileHtml.includes('"scientificName": "Actaea erythrocarpa"') &&
     !indexableProfileHtml.includes('"hasEcologicalInteraction"') &&
     !indexableProfileHtml.includes('0種') &&
     !indexableProfileHtml.includes('食草として重要'),
@@ -668,8 +808,7 @@ assert(
   okinagusaEnglishRouteHtml.includes('window.__PLANT_ROUTE_SHELL__') &&
     okinagusaEnglishRouteHtml.includes('<html lang="en"') &&
     okinagusaEnglishRouteHtml.includes('/assets/index-') &&
-    okinagusaEnglishRouteHtml.includes('<div id="root" data-static-profile="plant">') &&
-    okinagusaEnglishRouteHtml.includes('<main class="meta-content">'),
+    okinagusaEnglishRouteHtml.includes('オキナグサ'),
   'English オキナグサ direct route must serve static profile content plus the English SPA',
 );
 assert(
@@ -691,6 +830,16 @@ const insectProfileSegments = [
   'leafbeetle',
   'aphid',
 ];
+
+for (const routeDir of ['plant', 'en/plant']) {
+  for (const entry of fs.readdirSync(path.join(PUBLIC_DIR, routeDir), { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const file = path.join(routeDir, entry.name, 'index.html');
+    if (fs.existsSync(path.join(PUBLIC_DIR, file))) {
+      assertStandardProfile(readDistText(file), 'plant', file, true);
+    }
+  }
+}
 
 // Species/profile discovery must use only the short canonical namespace.
 // Legacy /meta/ documents stay live for inbound links, but submitting them in
@@ -733,8 +882,6 @@ for (const segment of insectProfileSegments) {
   assert(
     decodedRouteHtml.includes('window.__INSECT_ROUTE_SHELL__') &&
       decodedRouteHtml.includes('/assets/index-') &&
-      decodedRouteHtml.includes('<div id="root" data-static-profile="insect">') &&
-      decodedRouteHtml.includes('<main class="meta-content">') &&
       decodedRouteHtml.includes(`https://orau98.github.io/${segment}/`),
     `${segment} shared route must serve static profile content plus a self-canonical SPA`,
   );
@@ -746,11 +893,17 @@ for (const segment of insectProfileSegments) {
 }
 
 const aoAtsubaRouteHtml = readDistText(path.join('moth', 'アオアツバ', 'index.html'));
+const bluebottleHtml = readDistText(path.join('butterfly', 'アオスジアゲハ', 'index.html'));
+const bluebottleHostCard = elementContents(bluebottleHtml, /<[a-z]+\b[^>]*\bid="host-plants"[^>]*>/i.exec(bluebottleHtml));
+assert(
+  ['シロモジ', 'ポーポー', 'ホソバタブ', 'ヤブガラシ'].every(name => bluebottleHostCard.includes(name)),
+  'アオスジアゲハ must show its regular host and nectar lists in the initial card',
+);
 assert(
   aoAtsubaRouteHtml.includes('window.__INSECT_ROUTE_SHELL__') &&
-    aoAtsubaRouteHtml.includes('/assets/meta-styles.css?v=4') &&
-    aoAtsubaRouteHtml.includes('<div id="root" data-static-profile="insect">') &&
-    aoAtsubaRouteHtml.includes('<main class="meta-content">') &&
+    !aoAtsubaRouteHtml.includes('meta-styles.css') &&
+    aoAtsubaRouteHtml.includes('<script data-theme-bootstrap>') &&
+    aoAtsubaRouteHtml.includes('翌春にも得られる') &&
     !/http-equiv=["']refresh["']/i.test(aoAtsubaRouteHtml) &&
     !aoAtsubaRouteHtml.includes('window.location.replace'),
   'アオアツバ reload route must expose static content and keep the React detail instead of redirecting to /meta/',
@@ -766,10 +919,11 @@ assert(
     citationCanonicalHtml.includes('rel="sponsored nofollow noopener noreferrer"'),
   'profile references must separate full bibliography text from affiliate purchase links',
 );
+const citationFallbackHtml = noScriptContent(citationCanonicalHtml);
 assert(
-  citationCanonicalHtml.includes('<span class="citation-bibliography">') &&
-    citationCanonicalHtml.includes('ISBN 978-4-05-405109-6'),
-  'canonical profile snapshots must preserve complete bibliography details',
+  citationFallbackHtml.includes('<span class="citation-bibliography">') &&
+    citationFallbackHtml.includes('ISBN 978-4-05-405109-6'),
+  'the no-JS profile must preserve complete bibliography details',
 );
 
 const englishRouteMap = englishRouteMaps.insects;
@@ -796,13 +950,7 @@ for (const section of INSECT_SECTION_CONFIGS) {
           !routeHtml.includes('window.location.replace'),
         `${locale} app route must render the React detail without redirecting: ${routePath}`,
       );
-      if (locale === 'ja' || mappedEnglishTarget) {
-        assert(
-          routeHtml.includes('<div id="root" data-static-profile="insect">') &&
-            routeHtml.includes('<main class="meta-content">'),
-          `${locale} app route with a generated profile must expose static content: ${routePath}`,
-        );
-      }
+      assertStandardProfile(routeHtml, 'insect', routePath, locale === 'ja' || Boolean(mappedEnglishTarget));
       assert(
         routeHtml.includes(SHARED_ANALYTICS_LOADER),
         `${locale} app route must include the Google Analytics loader: ${routePath}`,
@@ -858,15 +1006,25 @@ for (const section of INSECT_SECTION_CONFIGS) {
   }
 }
 
-const unsafeAphidRouteHtml = readDistText(
-  path.join('aphid', 'species-21296', 'index.html'),
-);
-assert(
-  unsafeAphidRouteHtml.includes(
-    'https://orau98.github.io/aphid/species-21296/',
-  ),
-  'insect names containing a slash must fall back to a stable id route',
-);
+const aphidCatalog = readDistJson('assets/data-lite/catalog/aphids.json');
+const spiraeaAphid = aphidCatalog.find(({ id }) => id === 'species-21275');
+assert(spiraeaAphid?.name === 'ユキヤナギアブラムシ', 'Aphis spiraecola should show its Japanese name');
+assert(spiraeaAphid.alternativeNames === 'ミカンミドリアブラムシ', 'the other Japanese name must remain searchable');
+for (const [id, previousName] of [
+  ['species-21275', 'ユキヤナギアブラムシ (ミカンミドリアブラムシ(Aphis citricola van der Goot に対して))'],
+  ['species-21296', 'species-21296'],
+  ['species-21076', 'カバヒゲナガマダラアブラムシ (新称)'],
+]) {
+  const aphid = aphidCatalog.find((entry) => entry.id === id);
+  assert(aphid, `missing aphid: ${id}`);
+  for (const locale of ['ja', 'en']) {
+    const previousPath = buildInsectPath({ type: 'aphid', id, name: previousName }, locale);
+    const currentPath = buildInsectPath(aphid, locale);
+    const redirect = readDistText(`${decodeURIComponent(previousPath).slice(1)}index.html`);
+    assert(redirect.includes('name="x-redirect-kind" content="taxonomy-merge"'), `missing redirect: ${previousPath}`);
+    assert(redirect.includes(currentPath), `incorrect aphid redirect: ${previousPath}`);
+  }
+}
 
 const englishMothHubDir = path.join(PUBLIC_DIR, 'en', 'meta', 'moth');
 const englishMothHubFiles = fs.readdirSync(englishMothHubDir)
@@ -1054,9 +1212,23 @@ const kunugiPlantMetaHtml = readPublicText(path.join('meta', 'plant', 'クヌギ
 const kunugiInsectSearchHref = '/?tab=insects&amp;q=%E3%82%AF%E3%83%8C%E3%82%AE';
 assert(
   kunugiPlantMetaHtml.includes(kunugiInsectSearchHref) &&
-    kunugiPlantMetaHtml.includes('この植物を利用する昆虫を見る') &&
-    kunugiPlantMetaHtml.includes('関連昆虫を図鑑で見る'),
-  'plant profiles must continue into the SPA insect results for that host plant',
+    kunugiPlantMetaHtml.includes('この植物に関わる昆虫を見る') &&
+    kunugiPlantMetaHtml.includes('関連昆虫を図鑑で見る') &&
+    kunugiPlantMetaHtml.includes('data-plant-relation="collection"') &&
+    kunugiPlantMetaHtml.includes('採集記録は摂食を示しません。'),
+  'mixed plant profiles must link to the SPA insect results and distinguish collection from feeding',
+);
+assert(
+  !kunugiPlantMetaHtml.includes('この植物を利用する昆虫を見る'),
+  'a mixed plant profile must not label every association as plant use',
+);
+const inePlantMetaHtml = readPublicText(path.join('meta', 'plant', 'イネ.html'));
+assert(
+  inePlantMetaHtml.includes('/?tab=insects&amp;q=%E3%82%A4%E3%83%8D') &&
+    inePlantMetaHtml.includes('この植物を利用する昆虫を見る') &&
+    inePlantMetaHtml.includes('関連昆虫を図鑑で見る') &&
+    !inePlantMetaHtml.includes('data-plant-relation="collection"'),
+  'a plant profile with feeding records only must retain its precise use label and SPA search link',
 );
 assert(
   !kunugiPlantMetaHtml.includes('/?tab=plants&amp;q=%E3%82%AF%E3%83%8C%E3%82%AE'),
@@ -1306,10 +1478,6 @@ for (const redirect of mergedLeafBeetleRedirects) {
 const mergedButterflyRedirects = loadButterflyMergedTaxonRedirects(
   BUTTERFLY_CANONICAL_AUDIT_PATH,
 );
-assert(
-  mergedButterflyRedirects.length === 1,
-  `expected 1 merged butterfly redirect, found ${mergedButterflyRedirects.length}`,
-);
 const butterflyRuntimeIds = new Set(
   readDistJson('assets/data-lite/butterflies.json').map((insect) => insect.id),
 );
@@ -1333,6 +1501,14 @@ for (const redirect of mergedButterflyRedirects) {
     `${jaRelativePath} migration URL must not be submitted in the sitemap`,
   );
   assert(!englishInsectRoutes[redirect.duplicateId], `duplicate butterfly must not have an English canonical route: ${redirect.duplicateId}`);
+  if (redirect.legacyRouteName === redirect.duplicateId) {
+    const cleanRelativePath = path.join('butterfly', redirect.duplicateId, 'index.html');
+    const cleanHtml = readDistText(cleanRelativePath);
+    assert(/http-equiv=["']refresh["']/i.test(cleanHtml), `${cleanRelativePath} must refresh immediately`);
+    assert(cleanHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${cleanRelativePath} migration marker missing`);
+    const canonicalHtml = readDistText(path.join('meta', 'butterfly', `${redirect.canonicalId}.html`));
+    assert(!canonicalHtml.includes('成虫出現時期</dt>'), `${jaTarget} must not inherit the former record's emergence period`);
+  }
   // The English route map intentionally contains indexable pages only. The exhaustive
   // app-route loop above separately verifies unmapped noindex canonical profiles.
 }

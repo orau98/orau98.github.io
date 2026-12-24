@@ -1,9 +1,11 @@
 #!/usr/bin/env node
+import {projectGuard30Predecessor} from './lib/guard30History.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { assertSource6NotePopulation } from './lib/decemberNoteHistory.mjs';
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -21,6 +23,10 @@ const PATHS = {
   hosts: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
   notes: path.join(DATA_ROOT, 'normalized_data/general_notes.csv'),
 };
+const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
+const reviewedHostNotes = new Map(JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8'))
+  .filter(({ file, after }) => file === 'hostplants.csv' && after?.notes)
+  .map(({ id, after }) => [id, after.notes]));
 const CHECK_ONLY = process.argv.includes('--check');
 const unknownArguments = process.argv.slice(2).filter((argument) => argument !== '--check');
 if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArguments.join(', ')}`);
@@ -246,6 +252,7 @@ function validateSourceData(tables, insectTable) {
   if (sourceNotes.filter((row) => row.note_type === '生態情報').length !== EXPECTED_COUNTS.ecologyMembershipsAfter) {
     throw new Error('Unexpected source6 ecology membership count');
   }
+  assertSource6NotePopulation(sourceNotes.map(row => plainRow(row, tables.notes.parsed.header)));
   const unsafe = sourceNotes.find((row) => /と思われ|可能性|情報はない|不明である|同定には|検討が必要/u.test(row.content));
   if (unsafe) throw new Error(`Unsafe speculative/editorial source6 note remains: ${unsafe.record_id}`);
   for (const row of sourceNotes) {
@@ -257,7 +264,8 @@ function validateSourceData(tables, insectTable) {
     }
   }
   for (const row of sourceHosts) {
-    if (row.notes && row.reference === SOURCE) {
+    const evidence = row.record_id==='hostplant-900386' && row.notes ? projectGuard30Predecessor(row) : row;
+    if (evidence.notes && evidence.reference === SOURCE && evidence.notes !== reviewedHostNotes.get(evidence.record_id)) {
       throw new Error(`Source6-only host has public editorial residue: ${row.record_id}`);
     }
   }
@@ -328,6 +336,9 @@ const states = classifyAll(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
 if (conflict) {
   if (canonicalMergeIsApplied(insectTable, tables)) {
+    const successor = tables.hosts.byId.get('hostplant-900386');
+    if (!successor) throw new Error('Missing source6 exact later original-evidence row hostplant-900386');
+    projectGuard30Predecessor(successor);
     validateSourceData(tables, insectTable);
     console.log(JSON.stringify({
       mode: CHECK_ONLY ? 'check' : 'apply',

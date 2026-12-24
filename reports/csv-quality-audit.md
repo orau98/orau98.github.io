@@ -1,6 +1,6 @@
 # CSVデータ品質 全量監査レポート
 
-生成日時: 2026-07-12T17:53:45.805Z
+生成日時: 2026-12-19T16:22:43.549Z
 
 本レポートは `scripts/audit-csv-quality.mjs` により自動生成される。判定基準はサイト表示ロジック
 （`scripts/lib/dataLiteBuilders.mjs` = メタページ生成と同基準）および YList（`normalized_data/ylist-lite.json`,
@@ -10,22 +10,22 @@
 
 | 指標 | 件数 |
 | --- | --- |
-| hostplants 行数 | 21239 |
+| hostplants 行数 | 21996 |
 | 表記ゆれバケット | 2 |
 | 完全重複グループ | 0 |
-| 昆虫-植物ペア重複 | 667 |
+| 昆虫-植物ペア重複 | 777 |
 | record_id 重複 | 0 |
 | insect_id 重複 | 0 |
-| ノート重複 | 26 |
+| ノート重複 | 25 |
 | プロファイル重複 | 0 |
-| 無効植物名（種類数） | 48 |
+| 無効植物名（種類数） | 19 |
 | 科名不整合（植物数） | 0 |
 | 　└ YListで裁定可 | 0 |
 | 　└ 原典・外部分類DBで裁定済み | 0 |
 | 　└ 誤記(実在科へ) | 0 |
 | 　└ 要判断 | 0 |
-| 非標準の科名（種類数） | 48 |
-| 非植物キー（種類数） | 24 |
+| 非標準の科名（種類数） | 46 |
+| 非植物キー（種類数） | 33 |
 | 孤立 hostplants(insect_id欠落) | 0 |
 | 孤立 notes(insect_id欠落) | 0 |
 | 列数不整合行 | 0 |
@@ -36,7 +36,7 @@
 
 | key | distinct | total | variants |
 | --- | --- | --- | --- |
-| タカノツメ | 2 | 5 | タカノツメ (4) \| タカノツメ（樹木） (1) |
+| タカノツメ | 2 | 6 | タカノツメ (5) \| タカノツメ（樹木） (1) |
 | マルメロ | 2 | 5 | マルメロ (4) \| マルメロ？ (1) |
 
 ## 2. 重複
@@ -44,9 +44,11 @@
 ### 完全重複行（record_id以外一致）: 0グループ
 - なし
 
-### 昆虫-植物ペア重複: 667
+### 昆虫-植物ペア重複: 777
 | insect_id | normalized_plant | count | plant_names |
 | --- | --- | --- | --- |
+| species-H373 | エンジュ | 5 | エンジュ |
+| species-21297 | カマツカ | 4 | カマツカ |
 | species-3749 | ブナ | 3 | ブナ |
 | species-3749 | コナラ | 3 | コナラ |
 | species-3749 | ミズナラ | 3 | ミズナラ |
@@ -65,8 +67,6 @@
 | species-3885 | ミヤマキリシマ | 3 | ミヤマキリシマ |
 | species-3887 | カシワ | 3 | カシワ |
 | species-3887 | アベマキ | 3 | アベマキ |
-| species-5791 | ケヤキ | 3 | ケヤキ |
-| species-5920 | オトギリソウ | 3 | オトギリソウ |
 
 ### record_id 重複: 0 / insect_id 重複: 0
 
@@ -74,26 +74,25 @@
 
 | plant_name | normalized | normalized_would_show | count |
 | --- | --- | --- | --- |
-| Molinia japonica | Molinia japonica | no | 3 |
-| Spiraea nipponica | Spiraea nipponica | no | 3 |
-| Astragalus | Astragalus | no | 2 |
-| Vicia | Vicia | no | 2 |
-| Pasania glabra | Pasania glabra | no | 2 |
 | 綿 | 綿 | no | 1 |
 | Endospermum | Endospermum | no | 1 |
 | Ficus | Ficus | no | 1 |
 | Capparis heyneana | Capparis heyneana | no | 1 |
 | Drypetes poilanei | Drypetes poilanei | no | 1 |
 | Cocculus | Cocculus | no | 1 |
-| Larix leptolepis | Larix leptolepis | no | 1 |
-| Boehmeria nipononivea | Boehmeria nipononivea | no | 1 |
-| Actinidia arguta | Actinidia arguta | no | 1 |
-| Scaevola taccata | Scaevola taccata | no | 1 |
-| Cayratia japonica | Cayratia japonica | no | 1 |
-| Nerium indicum | Nerium indicum | no | 1 |
-| Desmodium oryphyllum | Desmodium oryphyllum | no | 1 |
-| Symplocos paniculata | Symplocos paniculata | no | 1 |
-| Meliosma tenuis | Meliosma tenuis | no | 1 |
+| Vicia | Vicia | no | 1 |
+| Astragalus | Astragalus | no | 1 |
+| Spiraea nipponica | Spiraea nipponica | no | 1 |
+| Viburnum | Viburnum | no | 1 |
+| Hippocrepis comosa | Hippocrepis comosa | no | 1 |
+| Salix caprea | Salix caprea | no | 1 |
+| Caragana frutex | Caragana frutex | no | 1 |
+| Artemisia laciniata | Artemisia laciniata | no | 1 |
+| Artemisia maritima | Artemisia maritima | no | 1 |
+| 栽培豆類 | 栽培豆類 | no | 1 |
+| 栽培ブドウ | 栽培ブドウ | no | 1 |
+| Glochidion ferdinandi | Glochidion ferdinandi | no | 1 |
+| Cardamine pratensis | Cardamine pratensis | no | 1 |
 
 ## 4. 科名不整合
 
@@ -101,7 +100,7 @@
 
 - なし
 
-### 非標準の科名（YList-lite の科集合に無い値）: 48
+### 非標準の科名（YList-lite の科集合に無い値）: 46
 注: YList-lite は収録植物に現れる科のみを持つ部分集合のため、この一覧には
 (a) OCR誤記・説明混入等の真の異常値（例「，ナス科」「キネ科」「クリノキ科（推定）」）と、
 (b) 部分集合外の正当な科（例「キキョウ科」「キジカクシ科」）や菌類・地衣類・非植物ホストの科（例「サルノコシカケ科」「多孔菌科」「セミ科」）が混在する。
@@ -109,50 +108,50 @@
 | plant_family | ends_with_ka | count | sample_plant | sample_ylist_family |
 | --- | --- | --- | --- | --- |
 | キキョウ科 | yes | 36 | ツリガネニンジン |  |
-| カエデ科 | yes | 9 | ヒナウチワ |  |
-| アオキ科 | yes | 8 | アオキ |  |
+| アオキ科 | yes | 10 | アオキ |  |
+| 多孔菌科 | yes | 8 | ツリガネタケ |  |
+| キシメジ科 | yes | 7 | シイタケ |  |
+| タマチョレイタケ科 | yes | 7 | カワラタケ |  |
 | ワスレグサ科 | yes | 7 | ユウスゲ |  |
-| サルノコシカケ科 | yes | 6 | カワラタケ |  |
+| タコノキ科 | yes | 7 | タコノキ |  |
+| キジカクシ科 | yes | 6 | ジャノヒゲ |  |
 | セミ科 | yes | 6 | ヒグラシ |  |
-| 多孔菌科 | yes | 4 | ツリガネタケ |  |
-| キシメジ科 | yes | 4 | シイタケ |  |
-| キジカクシ科 | yes | 4 | ジャノヒゲ |  |
+| オオバヤドリギ科 | yes | 6 | マツグミ |  |
+| ツゲモドキ科 | yes | 4 | ツゲモドキ |  |
 | ショウブ科 | yes | 4 | ショウブ |  |
-| キンボウゲ科 | yes | 4 | ヤエヤマセンニンソウ |  |
-| ツゲモドキ科 | yes | 3 | ツゲモドキ |  |
-| キントラノオ科 | yes | 3 | コウシュンカズラ |  |
 | ヤマゴボウ科 | yes | 3 | ヨウシュヤマゴボウ |  |
-| タコノキ科 | yes | 3 | タコノキ |  |
+| カエデ科 | yes | 3 | ウラゲエンコウカエデ |  |
 | センリョウ科 | yes | 3 | ヒトリシズカ |  |
 | スギ科 | yes | 3 | コウヨウザン |  |
+| キントラノオ科 | yes | 3 | コウシュンカズラ |  |
 | シナノキ科 | yes | 2 | シナノキ類 |  |
-| ，ナス科 | yes | 2 | タパコ |  |
-| ウロコゴケ綱 | no | 2 | ウニヤバネゴケ |  |
+| ヘゴ科 | yes | 2 | ヒカゲヘゴ |  |
+| ヤマグルマ科 | yes | 2 | ヤマグルマ |  |
 
 ## 5. 非植物キー（植物ページに載せるべきでない記録） 上位
 
 | plant_name | kind | count |
 | --- | --- | --- |
 | 枯れ葉 | substrate/resource | 17 |
-| 朽ち木 | substrate/resource | 6 |
+| 朽ち木 | substrate/resource | 7 |
+| 昆虫の死骸 | substrate/resource | 4 |
+| 毛織物 | substrate/resource | 3 |
 | 枯れ木 | substrate/resource | 3 |
+| カワラタケ | substrate/resource | 3 |
 | 枯葉 | substrate/resource | 3 |
-| 魚粉などの動物質 | suspicious/ambiguous | 2 |
+| 動物の毛皮 | substrate/resource | 2 |
+| 魚粉 | substrate/resource | 2 |
 | 菌類に侵された枯れ木 | substrate/resource | 2 |
 | 樹皮 | substrate/resource | 2 |
-| カワラタケ | substrate/resource | 2 |
-| カワラタケ  などの菌 | substrate/resource | 2 |
 | 落ち葉 | substrate/resource | 2 |
-| カワラタケ  などの菌類 | substrate/resource | 2 |
-| シリアル食品や豆類などの植物性のもの | suspicious/ambiguous | 1 |
+| タマチョレイタケ科の菌類（種不明） | substrate/resource | 2 |
+| 羽毛 | substrate/resource | 2 |
+| アリの巣 | substrate/resource | 1 |
+| 動物の毛や鳥の羽 | substrate/resource | 1 |
+| ハトの巣 | substrate/resource | 1 |
+| モグラの巣 | substrate/resource | 1 |
+| シリアル食品 | substrate/resource | 1 |
 | 朽ち木・枯れ木の樹皮 | substrate/resource | 1 |
-| キノコ | substrate/resource | 1 |
-| トウゴマ枯れ果 | substrate/resource | 1 |
-| 菌類の生葉 | substrate/resource | 1 |
-| アブラナ科その他の草本など多種の植物 | suspicious/ambiguous | 1 |
-| 菌類のカワラタケ | substrate/resource | 1 |
-| 多種の植物 | suspicious/ambiguous | 1 |
-| 菌類のカワラタケ類 | substrate/resource | 1 |
 
 ## 6. 参照整合性
 

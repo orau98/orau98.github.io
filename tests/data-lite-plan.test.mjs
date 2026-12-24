@@ -79,6 +79,7 @@ test('植物パーティションはhost mapを必須にし、補助JSON欠落�
       hostMap: { フジ: ['テストガ'] },
       plantDetails: {},
       flowerVisitPlants: {},
+      deadLeafPlants: {},
     },
   );
 });
@@ -122,6 +123,7 @@ test('キャッシュ保存は全分類と植物パーティションが揃っ�
 test('初回取得計画はルート、検索、キャッシュ版不一致を一箇所で判定する', () => {
   assert.deepEqual(planInitialDataLoad({ pathname: '/' }), {
     loadPlantsImmediately: false,
+    loadPlantProfilesImmediately: false,
     loadTypesImmediately: true,
     cacheVersionMismatch: false,
     immediateCollectionKeys: [...INSECT_COLLECTION_KEYS],
@@ -133,6 +135,7 @@ test('初回取得計画はルート、検索、キャッシュ版不一致を�
 
   assert.deepEqual(planInitialDataLoad({ pathname: '/plant' }), {
     loadPlantsImmediately: true,
+    loadPlantProfilesImmediately: false,
     loadTypesImmediately: false,
     cacheVersionMismatch: false,
     immediateCollectionKeys: [...INSECT_COLLECTION_KEYS],
@@ -144,6 +147,7 @@ test('初回取得計画はルート、検索、キャッシュ版不一致を�
 
   assert.deepEqual(planInitialDataLoad({ pathname: '/moth/オオミズアオ/' }), {
     loadPlantsImmediately: true,
+    loadPlantProfilesImmediately: false,
     loadTypesImmediately: true,
     cacheVersionMismatch: false,
     immediateCollectionKeys: ['moths'],
@@ -172,6 +176,7 @@ test('初回取得計画はルート、検索、キャッシュ版不一致を�
   );
   assert.deepEqual(planInitialDataLoad({ pathname: '/en' }), {
     loadPlantsImmediately: true,
+    loadPlantProfilesImmediately: false,
     loadTypesImmediately: true,
     cacheVersionMismatch: false,
     immediateCollectionKeys: [...INSECT_COLLECTION_KEYS],

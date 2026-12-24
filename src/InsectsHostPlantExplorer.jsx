@@ -1,3 +1,4 @@
+import { buildInsectNameIndex } from "./utils/insectNameIndex.js";
 import { Suspense, memo, useEffect, useRef, useState, useMemo, useCallback } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import InstagramIcon from "./components/InstagramIcon";
@@ -7,20 +8,15 @@ import ExplorerHero from "./components/ExplorerHero";
 import StickyHeader from "./components/StickyHeader";
 import { ExplorerStructuredData } from "./components/StructuredData";
 import logger from "./utils/logger";
-import { bibliography as rawBibliography } from "./utils/bibliography";
-import { getSourceLink, normalizeReference } from "./utils/sourceLinks";
-import {
-  AMAZON_ASSOCIATES_DISCLOSURE,
-  isAmazonAssociateUrl,
-} from "./utils/amazonAssociates";
+import BibliographyList from "./components/BibliographyList";
 import useSeoMeta from "./hooks/useSeoMeta";
 import useDebounce from "./hooks/useDebounce";
 import useInsectImageIndex from "./hooks/useInsectImageIndex";
 import usePlantImageFilenames from "./hooks/usePlantImageFilenames";
 import lazyWithRetry from "./utils/lazyWithRetry";
-import { hiraganaToKatakana } from "./utils/text";
+import { hiraganaToKatakana, normalizeNFKC } from "./utils/text";
 import { normalizePlantKey } from "./utils/plantNameUtils";
-import { isPlantHostRecord } from "./utils/hostResource";
+import { isNamedDeadLeafRecord, isPlantHostRecord } from "./utils/hostResource";
 import {
   comparePlantImageDisplayPriority,
   createSafePlantFilename,
@@ -48,8 +44,10 @@ import {
   stripLocalePrefix,
 } from "./utils/locale";
 import { isPrerenderedHeadFor } from "./utils/prerenderedHead";
+import { buildExplorerSearchParams } from "./utils/explorerQueryParams";
 import { buildExplorerDetailContext } from "./utils/navState";
 import { countInsectLinkedPlants, mergePlantEntries } from "./utils/plantListMerge";
+import { SITE_POLICY_PATH } from "./utils/siteContact";
 import {
   trackCrossSearch,
   trackDetailSelection,
@@ -198,77 +196,6 @@ const sortInstagramPostsByLatest = (posts = []) =>
     .slice()
     .sort((a, b) => getInstagramTimestampValue(b) - getInstagramTimestampValue(a));
 
-const joinBibliographyNames = (arr) =>
-  Array.isArray(arr)
-    ? arr.filter(Boolean).join(", ")
-    : typeof arr === "string"
-      ? arr
-      : "";
-
-const renderBibliographyTitle = (titlePlain, href) => {
-  if (!titlePlain) return null;
-  if (href) {
-    return (
-      <a
-        href={href}
-        target="_blank"
-        rel={isAmazonAssociateUrl(href) ? "sponsored noopener noreferrer" : "noopener noreferrer"}
-        className="underline decoration-slate-300 hover:decoration-slate-500 hover:text-emerald-600 transition-colors"
-      >
-        {titlePlain}
-      </a>
-    );
-  }
-  return <span>{titlePlain}</span>;
-};
-
-const renderEnglishBibliographyEntry = (entry, href) => {
-  const authorStr =
-    joinBibliographyNames(entry.authors) ||
-    (entry.editors ? `${joinBibliographyNames(entry.editors)} (ed.)` : "");
-  const titlePlain = entry.title
-    ? `${entry.title}${entry.note ? ` ${entry.note}` : ""}`
-    : "";
-  const publisherStr = entry.publisher || "";
-  const yearStr = entry.year || "";
-  const isArticle = entry.type === "article" || !!entry.journal;
-  const journalStr = entry.journal || "";
-  const volumeStr = entry.volume || "";
-  const issueStr = entry.issue || "";
-  const pagesStr = entry.pages || "";
-  const issueDisplay = issueStr
-    ? volumeStr
-      ? `(${issueStr})`
-      : `No. ${issueStr}`
-    : "";
-
-  if (isArticle) {
-    const lead = `${authorStr ? `${authorStr}. ` : ""}${yearStr ? `(${yearStr}). ` : ""}`;
-    const tailParts = [];
-    if (journalStr) tailParts.push(journalStr);
-    if (volumeStr || issueDisplay) tailParts.push(`${volumeStr}${issueDisplay}`.trim());
-    if (pagesStr) tailParts.push(`pp. ${pagesStr}`);
-
-    return (
-      <>
-        {lead && <span>{lead}</span>}
-        {renderBibliographyTitle(titlePlain, href)}
-        {tailParts.length > 0 ? <span>{`. ${tailParts.join(", ")}.`}</span> : <span>.</span>}
-      </>
-    );
-  }
-
-  const lead = authorStr ? `${authorStr}. ` : "";
-  const tail = [publisherStr, yearStr].filter(Boolean).join(", ");
-  return (
-    <>
-      {lead && <span>{lead}</span>}
-      {renderBibliographyTitle(titlePlain, href)}
-      {tail ? <span>{`. ${tail}.`}</span> : <span>.</span>}
-    </>
-  );
-};
-
 // 投稿リストの更新頻度は低いため、定期リフェッチは30分間隔で十分
 // （タブ復帰時は focus/visibilitychange で即時再取得される）
 const DEFAULT_INSTAGRAM_REFRESH_INTERVAL_MS = 30 * 60 * 1000;
@@ -279,29 +206,12 @@ const buildPlantInsectStats = (
   plantDetails = {},
   hostPlantsMap = {},
   flowerVisitPlantsMap = {},
+  deadLeafPlants = {},
 ) => {
   if (!Array.isArray(insects) || insects.length === 0) {
     return { countsByPlant: {}, namesByPlant: {} };
   }
-  const insectNameToIds = new Map();
-  const insectIdToName = new Map();
-  insects.forEach((insect) => {
-    if (!insect) return;
-    const insectName = (insect.name || insect.japaneseName || "").trim();
-    const insectId = String(
-      insect.id || insect.name || insect.japaneseName || "",
-    ).trim();
-    if (!insectId) return;
-    if (insectName) {
-      if (!insectNameToIds.has(insectName)) {
-        insectNameToIds.set(insectName, new Set());
-      }
-      insectNameToIds.get(insectName).add(insectId);
-      if (!insectIdToName.has(insectId)) {
-        insectIdToName.set(insectId, insectName);
-      }
-    }
-  });
+  const { uniqueIdByName, nameById: insectIdToName } = buildInsectNameIndex(insects);
 
   const idsByNormalizedPlant = new Map();
   const addIdsToPlant = (rawPlant, ids = []) => {
@@ -324,29 +234,27 @@ const buildPlantInsectStats = (
     });
   };
   const addPlantByInsectName = (plantName, insectName) => {
-    const ids = insectNameToIds.get(String(insectName || "").trim());
-    if (!ids || ids.size === 0) return;
-    addIdsToPlant(plantName, Array.from(ids));
+    const id = uniqueIdByName.get(String(insectName || "").trim());
+    if (id) addIdsToPlant(plantName, [id]);
   };
   const addPlantByInsectId = (plantName, insectId) => {
     if (!insectId) return;
     addIdsToPlant(plantName, [insectId]);
   };
 
-  Object.entries(hostPlantsMap || {}).forEach(([plantName, insectNames]) => {
-    if (!Array.isArray(insectNames)) return;
-    insectNames.forEach((insectName) =>
-      addPlantByInsectName(plantName, insectName),
-    );
-  });
-  Object.entries(flowerVisitPlantsMap || {}).forEach(
-    ([plantName, insectNames]) => {
-      if (!Array.isArray(insectNames)) return;
-      insectNames.forEach((insectName) =>
-        addPlantByInsectName(plantName, insectName),
-      );
-    },
-  );
+  for (const map of [hostPlantsMap, flowerVisitPlantsMap, deadLeafPlants]) {
+    for (const [plantName, insectNames] of Object.entries(map || {})) {
+      if (Array.isArray(insectNames)) {
+        insectNames.forEach((name) => addPlantByInsectName(plantName, name));
+      }
+    }
+  }
+
+  for (const [plantName, detail] of Object.entries(plantDetails || {})) {
+    if (Array.isArray(detail?.collectionInsects)) {
+      detail.collectionInsects.forEach((name) => addPlantByInsectName(plantName, name));
+    }
+  }
 
   insects.forEach((insect) => {
     if (!insect) return;
@@ -357,7 +265,7 @@ const buildPlantInsectStats = (
     const records = insect.hostPlantsDetailed;
     if (Array.isArray(records) && records.length > 0) {
       records.forEach((record) => {
-        if (!isPlantHostRecord(record)) return;
+        if (!isPlantHostRecord(record) && !isNamedDeadLeafRecord(record)) return;
         const plantName =
           record?.name || record?.displayName || record?.plant || "";
         addPlantByInsectId(plantName, insectId);
@@ -386,6 +294,7 @@ const buildPlantInsectStats = (
     ...Object.keys(plantDetails || {}),
     ...Object.keys(hostPlantsMap || {}),
     ...Object.keys(flowerVisitPlantsMap || {}),
+    ...Object.keys(deadLeafPlants || {}),
   ]);
 
   const countsByPlant = {};
@@ -439,6 +348,7 @@ const InsectsHostPlantExplorer = memo(
     aphids = [],
     hostPlants,
     flowerVisitPlants: flowerVisitPlantsProp = {},
+    deadLeafPlants = {},
     plantDetails,
     theme,
     setTheme,
@@ -446,6 +356,8 @@ const InsectsHostPlantExplorer = memo(
     locale = "ja",
     onNeedInsectsData,
     onNeedPlantsData,
+    plantProfilesStatus,
+    plantPartitionsReady,
     initialTab = "insects",
     insectPreview = null,
     insectDataComplete = true,
@@ -506,7 +418,6 @@ const InsectsHostPlantExplorer = memo(
     // サジェスト計算は毎打鍵ではなくdebounce後に行う（IME入力中のカクつき防止）
     const debouncedSuggestionTerm = useDebounce(activeSearchTerm, 150);
     const [isStickyHeaderVisible, setIsStickyHeaderVisible] = useState(false);
-    const [showAboutDetails, setShowAboutDetails] = useState(false);
     const [isDesktopLayout, setIsDesktopLayout] = useState(() => {
       if (typeof window === "undefined") return false;
       return window.matchMedia("(min-width: 1024px)").matches;
@@ -564,40 +475,16 @@ const InsectsHostPlantExplorer = memo(
         policySummary: isEnglish
           ? "This site publishes curated insect-plant relationship data compiled from field guides and academic literature. Please verify the original references for academic use."
           : "図鑑・文献ベースで整理した「昆虫と植物の関係データ」を公開しています。学術利用時は必ず原典をご確認ください。",
-        amazonAssociatesDisclosure: isEnglish
-          ? AMAZON_ASSOCIATES_DISCLOSURE.en
-          : AMAZON_ASSOCIATES_DISCLOSURE.ja,
-        policyToggle: (open) => (isEnglish ? (open ? "Hide details" : "Show full policy") : (open ? "詳細を閉じる" : "詳細ポリシーを表示")),
-        introTitle: isEnglish ? "Introduction" : "はじめに",
-        introBody: isEnglish
-          ? "This site aims to make insect-plant relationships easier to browse. The published records are compiled by the site owner from existing field guides and academic references."
-          : "当サイトは、昆虫と植物の関係を、誰もが手軽に調べられるデータベースを目指して作成しています。掲載されている情報は、管理者が既存の図鑑や学術文献などを基にまとめたものです。",
-        disclaimerTitle: isEnglish ? "Disclaimer" : "免責事項",
-        disclaimerBody: isEnglish
-          ? "The data is curated carefully, but some cited literature may be old and some interpretations may still be imperfect. Please confirm the original references before using the data for research or other critical purposes."
-          : "データの正確性には細心の注意を払っておりますが、参照した文献が古かったり、解釈に誤りが含まれていたりする可能性があります。学術研究やその他重要な目的でデータを利用される場合は、必ずご自身で原典をご確認いただきますようお願いいたします。",
-        photosTitle: isEnglish ? "Photos" : "写真について",
-        photosBodyBeforeLink: isEnglish
-          ? "All photos on this site were taken by the site owner. Copyright remains with the owner. Reuse without permission is not allowed. For reuse requests, please contact us through"
-          : "掲載している写真は、すべて管理者自身が撮影したものです。写真の著作権は管理者に帰属します。無断での転載・利用は固くお断りいたします。写真の利用をご希望の場合は、",
-        photosBodyAfterLink: isEnglish ? "." : "よりお気軽にご連絡ください。",
-        contactTitle: isEnglish ? "Contact" : "お問い合わせ",
-        contactBodyBeforeLink: isEnglish
-          ? "Corrections and typo reports help improve the quality of the site. If you notice an issue, please send it through"
-          : "誤植・情報の修正依頼は、サイトの品質向上のために大変助かります。お気づきの点がありましたら、",
-        contactBodyAfterLink: isEnglish ? "." : "までお寄せください。",
-        formLinkLabel: isEnglish ? "this Google Form" : "こちらのGoogleフォーム",
+        // 免責事項・写真の利用・お問い合わせの本文は privacy.html（英語は #english）に一本化している
+        policyLink: isEnglish ? "About this site / Privacy policy" : "サイトについて・プライバシーポリシー",
         referencesTitle: isEnglish ? "Bibliography" : "出典一覧",
-        bibliographyToggle: (open) => (isEnglish ? (open ? "Hide bibliography" : "Show selected bibliography") : "主要引用文献リストを表示"),
-        otherTitle: isEnglish ? "Other" : "その他",
-        otherItem: isEnglish ? "Additional academic papers and references" : "各種学術論文等",
+        bibliographyToggle: (open) => (isEnglish
+          ? (open ? "Hide bibliography" : "Show bibliography")
+          : (open ? "引用文献一覧を閉じる" : "引用文献一覧を表示")),
         instagramTagline: isEnglish ? "Field notes and wildlife observation posts" : "野生生物の観察記録を投稿しています",
         instagramToggle: (open) => (isEnglish ? (open ? "Close Instagram" : "Open Instagram") : (open ? "Instagramを閉じる" : "Instagramを開く")),
         instagramUnavailable: isEnglish ? "Instagram posts are unavailable right now" : "Instagramの投稿を表示できません",
         instagramProfile: isEnglish ? "Open profile" : "プロフィールへ移動",
-        instagramCollapsedHint: isEnglish
-          ? 'Instagram is hidden. Use "Open Instagram" to expand it.'
-          : 'Instagramは現在非表示です。「Instagramを開く」から表示できます。',
         instagramIconAlt: isEnglish ? "Instagram icon" : "Instagramアイコン",
       }),
       [isEnglish],
@@ -631,13 +518,7 @@ const InsectsHostPlantExplorer = memo(
         ) {
           return;
         }
-        const newParams = getCurrentParams();
-        newParams.set("tab", activeTab);
-        if (val) {
-          newParams.set("q", val);
-        } else {
-          newParams.delete("q");
-        }
+        const newParams = buildExplorerSearchParams(getCurrentParams(), activeTab, val);
         setSearchParams(newParams, { replace: true });
       }, 300);
     };
@@ -649,17 +530,12 @@ const InsectsHostPlantExplorer = memo(
       if (searchTimeoutRef.current) {
         clearTimeout(searchTimeoutRef.current);
       }
-      const newParams = getCurrentParams();
-      newParams.set("tab", activeTab);
-      if (nextValue) {
-        newParams.set("q", nextValue);
-      } else {
-        newParams.delete("q");
-      }
+      const current = getCurrentParams();
+      const newParams = buildExplorerSearchParams(current, activeTab, nextValue);
       // 明示的な検索確定は履歴に残し、戻るで1つ前の状態に戻れるようにする。
       // ただしデバウンスのreplace反映後などURLが既に同一の場合は、重複エントリを
       // 積むと「戻る」1回が無反応になるためスキップする
-      if (newParams.toString() === getCurrentParams().toString()) return;
+      if (newParams.toString() === current.toString()) return;
       setSearchParams(newParams);
     }, [activeTab, getCurrentParams, setSearchParams]);
 
@@ -668,15 +544,12 @@ const InsectsHostPlantExplorer = memo(
       if (searchTimeoutRef.current) {
         clearTimeout(searchTimeoutRef.current);
       }
-      const newParams = getCurrentParams();
-      if (tab) newParams.set("tab", tab);
-      else newParams.delete("tab");
+      const current = getCurrentParams();
       const nextSearch = (searchByTab[tab] || "").trim();
-      if (nextSearch) newParams.set("q", nextSearch);
-      else newParams.delete("q");
+      const newParams = buildExplorerSearchParams(current, tab, nextSearch);
       // タブ切替は履歴に残す（戻るでタブごと離脱しないように）。
       // 既に同じURLなら重複pushしない（同じタブの再クリック等）
-      if (newParams.toString() === getCurrentParams().toString()) return;
+      if (newParams.toString() === current.toString()) return;
       setSearchParams(newParams);
     };
 
@@ -694,10 +567,7 @@ const InsectsHostPlantExplorer = memo(
       if (searchTimeoutRef.current) {
         clearTimeout(searchTimeoutRef.current);
       }
-      const newParams = getCurrentParams();
-      newParams.set("tab", otherTab);
-      if (term) newParams.set("q", term);
-      else newParams.delete("q");
+      const newParams = buildExplorerSearchParams(getCurrentParams(), otherTab, term);
       setSearchParams(newParams);
       const resultsEl = typeof document !== "undefined" && document.getElementById("explorer-results");
       if (resultsEl) resultsEl.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -785,6 +655,20 @@ const InsectsHostPlantExplorer = memo(
         sessionStorage.removeItem(key);
       } catch {}
     };
+
+    // 一覧を表示している間は、ブラウザのスクロールアンカー（内容の高さが変わっても見ていた要素の
+    // 位置を保つ機能）を止める。詳細から戻ったとき、位置を戻した直後に骨組み→カード、写真の
+    // 読み込み表示への切り替えで高さが変わり、アンカーに引っ張られて先頭付近や下の方へ飛んでいた
+    // （分類チップで絞った一覧で 943px → 125px、検索結果で 1078px → 2308px）。位置は下の復元処理が戻す
+    useEffect(() => {
+      if (typeof document === 'undefined') return undefined;
+      const root = document.documentElement;
+      const previous = root.style.overflowAnchor;
+      root.style.overflowAnchor = 'none';
+      return () => {
+        root.style.overflowAnchor = previous;
+      };
+    }, []);
 
     // Save scroll position before navigating away (single source of truth)
     useEffect(() => {
@@ -933,11 +817,8 @@ const InsectsHostPlantExplorer = memo(
       }
       // Ensure URL reflects current tab so戻る/共有で維持される
       const fallbackTab = normalizeTab(activeTab, "") || normalizeTab(initialTab, "") || "insects";
-      const newParams = new URLSearchParams(searchParams);
-      newParams.set("tab", fallbackTab);
       const initSearch = (searchByTab[fallbackTab] || "").trim();
-      if (initSearch) newParams.set("q", initSearch);
-      else newParams.delete("q");
+      const newParams = buildExplorerSearchParams(searchParams, fallbackTab, initSearch);
       setSearchParams(newParams, { replace: true });
       if (fallbackTab !== activeTab) {
         setActiveTab(fallbackTab);
@@ -1022,6 +903,7 @@ const InsectsHostPlantExplorer = memo(
         plantDetails,
         hostPlants,
         flowerVisitPlants,
+        deadLeafPlants,
       );
     }, [
       moths,
@@ -1034,14 +916,17 @@ const InsectsHostPlantExplorer = memo(
       plantDetails,
       hostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
     ]);
     // 植物の件数は植物一覧と同じ規則（別名・表記ゆれを正規名へ統合し、昆虫の記録がある植物だけ数える）で
     // 数える。データ読み込み前はビルド時に同じ規則で数えた件数（manifest）を使う。
     const mergedHostPlantCount = useMemo(() => {
-      const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0;
-      if (!hasPlantData) return Number(summaryCounts?.hostPlants) || 0;
-      return countInsectLinkedPlants(mergePlantEntries({ hostPlants, flowerVisitPlants, plantDetails }));
-    }, [hostPlants, flowerVisitPlants, plantDetails, summaryCounts?.hostPlants]);
+      const hasPlantData = Object.keys(hostPlants || {}).length > 0 || Object.keys(flowerVisitPlants || {}).length > 0
+        || Object.keys(deadLeafPlants).length > 0
+        || Object.values(plantDetails || {}).some((detail) => detail?.collectionInsects?.length);
+      if (plantPartitionsReady === false || !hasPlantData) return Number(summaryCounts?.hostPlants) || 0;
+      return countInsectLinkedPlants(mergePlantEntries({ hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails }));
+    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantDetails, summaryCounts?.hostPlants, plantPartitionsReady]);
     // 逆引き動線のラベル: 検索語を保持して反対カテゴリへ誘導する。
     // 件数は親側では正確に算出できない（各リストが内部に独自フィルタ＋別名正規化マージを持ち、
     // 植物詳細は遅延ロード）ため、誤った数字を出さないよう数字なしの行動リンクにしている。
@@ -1133,7 +1018,7 @@ const InsectsHostPlantExplorer = memo(
           (Array.isArray(relatedInsects) ? relatedInsects.length : 0);
         merged.set(name, count);
       });
-      Object.entries(flowerVisitPlants || {}).forEach(([name, relatedInsects]) => {
+      [...Object.entries(flowerVisitPlants || {}), ...Object.entries(deadLeafPlants)].forEach(([name, relatedInsects]) => {
         if (!name) return;
         const fallbackCount = Array.isArray(relatedInsects) ? relatedInsects.length : 0;
         const count = plantInsectStats?.countsByPlant?.[name] ?? fallbackCount;
@@ -1146,7 +1031,7 @@ const InsectsHostPlantExplorer = memo(
           return a.name.localeCompare(b.name, "ja");
         })
         .slice(0, 10);
-    }, [hostPlants, flowerVisitPlants, plantInsectStats]);
+    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantInsectStats]);
 
     const listSeo = useMemo(() => {
       if (explorerHubPath === "/moth") {
@@ -1502,9 +1387,11 @@ const InsectsHostPlantExplorer = memo(
     }, [plantImageFilenames]);
 
     const suggestions = useMemo(() => {
-      if (!debouncedSuggestionTerm || debouncedSuggestionTerm.trim() === "") return [];
-      const term = debouncedSuggestionTerm.toLowerCase();
-      const katakanaTerm = hiraganaToKatakana(debouncedSuggestionTerm).toLowerCase();
+      // 全角スペース（NFKCで半角になる）や半角カナも吸収してから比べる
+      const normalizedSuggestionTerm = normalizeNFKC(debouncedSuggestionTerm || "").trim();
+      if (!normalizedSuggestionTerm) return [];
+      const term = normalizedSuggestionTerm.toLowerCase();
+      const katakanaTerm = hiraganaToKatakana(normalizedSuggestionTerm).toLowerCase();
       const suggestionsByKey = new Map();
       let sequence = 0;
 
@@ -1665,11 +1552,11 @@ const InsectsHostPlantExplorer = memo(
       } else {
         // plants
         const plantNameSet = new Set(Object.keys(hostPlants));
-        Object.keys(flowerVisitPlants || {}).forEach((name) => {
+        [...Object.keys(flowerVisitPlants || {}), ...Object.keys(deadLeafPlants)].forEach((name) => {
           if (name) plantNameSet.add(name);
         });
         Object.entries(plantDetails || {}).forEach(([name, detail]) => {
-          if (name && detail?.profile) plantNameSet.add(name);
+          if (name && (detail?.profile || detail?.floraOccurrences?.length || detail?.ambiguousAliases?.length)) plantNameSet.add(name);
         });
         const plantNames = Array.from(plantNameSet);
 
@@ -1723,6 +1610,12 @@ const InsectsHostPlantExplorer = memo(
             getMatchScore(plant),
             getMatchScore(detail.scientificName),
             ...aliases.map((alias) => getMatchScore(alias)),
+            // A matching historical name must be discoverable on the five-item
+            // mobile suggestions list, but never outrank its exact standard name.
+            ...(detail.ambiguousAliases || []).map((alias) => {
+              const score = getMatchScore(alias);
+              return score === 500 ? 400 : score === 350 ? 300 : score === 200 ? 100 : 0;
+            }),
           );
 
           // 画像URL解決・パス生成はマッチした候補に対してのみ行う
@@ -1805,6 +1698,7 @@ const InsectsHostPlantExplorer = memo(
       aphids,
       hostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
       plantDetails,
       baseToPlantFiles,
       insectImageExtensions,
@@ -1935,11 +1829,11 @@ const InsectsHostPlantExplorer = memo(
             {/* 逆引き動線: 検索語があるとき、反対カテゴリの概算一致件数つきリンクを1本だけ出す。
                 説明文（「○○を表示中」）は冗長なので撤去し、行動リンクに集約。 */}
             {activeSearchTerm.trim() && (
-              <div className="flex justify-center border-b border-line bg-surface-raised px-4 py-1.5 text-xs">
+              <div className="flex justify-center border-b border-line bg-surface-raised px-4 py-0.5 text-sm">
                 <button
                   type="button"
                   onClick={crossSearchOtherTab}
-                  className="inline-flex items-center gap-1 font-medium text-brand-600 underline decoration-brand-300 underline-offset-2 transition-colors hover:text-brand-700 dark:text-brand-300 dark:hover:text-brand-200"
+                  className="inline-flex min-h-[36px] items-center gap-1 font-medium text-brand-700 underline decoration-brand-300 underline-offset-2 transition-colors hover:text-brand-800 dark:text-brand-300 dark:hover:text-brand-200"
                 >
                   {crossLinkLabel}
                   <span aria-hidden="true">→</span>
@@ -1976,6 +1870,7 @@ const InsectsHostPlantExplorer = memo(
                         embedded={true}
                         initialSearchTerm={activeSearchTerm}
                         plantDetails={plantDetails}
+                        plantProfilesStatus={plantProfilesStatus}
                         locale={locale}
                         preview={insectPreview}
                         dataComplete={insectDataComplete}
@@ -2008,6 +1903,7 @@ const InsectsHostPlantExplorer = memo(
                       <HostPlantList
                         hostPlants={hostPlants}
                         flowerVisitPlants={flowerVisitPlants}
+                        deadLeafPlants={deadLeafPlants}
                         plantDetails={plantDetails}
                         insectDisplayNameMap={insectDisplayNameMap}
                         embedded={true}
@@ -2067,73 +1963,13 @@ const InsectsHostPlantExplorer = memo(
                       <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                         {infoUi.policySummary}
                       </p>
-                      <p className="mt-3 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                        {infoUi.amazonAssociatesDisclosure}
-                      </p>
-                      <button
-                        type="button"
-                        onClick={() => setShowAboutDetails((v) => !v)}
-                        className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-300 transition-colors"
-                        aria-expanded={showAboutDetails}
+                      <a
+                        href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}${isEnglish ? "#english" : ""}`}
+                        className="mt-3 inline-flex min-h-[32px] items-center text-sm font-medium text-blue-700 underline underline-offset-2 hover:text-blue-800 dark:text-blue-300 dark:hover:text-blue-200"
                       >
-                        <span>{infoUi.policyToggle(showAboutDetails)}</span>
-                        <span className={`transition-transform duration-200 ${showAboutDetails ? "rotate-180" : ""}`}>⌄</span>
-                      </button>
+                        {infoUi.policyLink}
+                      </a>
                     </div>
-                    {showAboutDetails && (
-                      <div className="mt-4 space-y-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.introTitle}
-                          </p>
-                          <p>
-                            {infoUi.introBody}
-                          </p>
-                        </div>
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.disclaimerTitle}
-                          </p>
-                          <p>
-                            {infoUi.disclaimerBody}
-                          </p>
-                        </div>
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.photosTitle}
-                          </p>
-                          <p>
-                            {infoUi.photosBodyBeforeLink}{' '}
-                            <a
-                              href="https://docs.google.com/forms/d/e/1FAIpQLSfNf5n59JWmiYpH6ImyAQsIy00PK_fMk_lHVP5nbxzfwuoA4w/viewform?usp=header"
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 underline decoration-blue-300 hover:decoration-blue-500 transition-colors ml-1"
-                            >
-                              {infoUi.formLinkLabel}
-                            </a>
-                            {infoUi.photosBodyAfterLink}
-                          </p>
-                        </div>
-                        <div>
-                          <p className="font-bold text-slate-700 dark:text-slate-300 mb-1">
-                            {infoUi.contactTitle}
-                          </p>
-                          <p>
-                            {infoUi.contactBodyBeforeLink}{' '}
-                            <a
-                              href="https://docs.google.com/forms/d/e/1FAIpQLSfNf5n59JWmiYpH6ImyAQsIy00PK_fMk_lHVP5nbxzfwuoA4w/viewform?usp=header"
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 underline decoration-blue-300 hover:decoration-blue-500 transition-colors ml-1"
-                            >
-                              {infoUi.formLinkLabel}
-                            </a>
-                            {infoUi.contactBodyAfterLink}
-                          </p>
-                        </div>
-                      </div>
-                    )}
                   </section>
 
                   {/* 出典一覧 */}
@@ -2159,170 +1995,7 @@ const InsectsHostPlantExplorer = memo(
                       </button>
                       {showBibliography && (
                         <div className="mt-3 pl-2 border-l-2 border-slate-200 dark:border-slate-700">
-                          <ul
-                            id="bibliography-list"
-                            className="space-y-2 text-xs text-slate-600 dark:text-slate-400"
-                          >
-                            {(() => {
-                              const normalize = (s) =>
-                                (s || "").toString().trim().toLowerCase();
-                              const authorKey = (b) => {
-                                const names = Array.isArray(b.authors)
-                                  ? b.authors
-                                  : Array.isArray(b.editors)
-                                    ? b.editors
-                                    : [];
-                                return normalize(
-                                  names && names.length > 0 ? names[0] : "",
-                                );
-                              };
-                              const bibliography = Array.from(
-                                rawBibliography.reduce((map, entry) => {
-                                  const title = (entry?.title || "").trim();
-                                  const canonicalTitle = normalizeReference(title) || title;
-                                  if (!canonicalTitle) return map;
-                                  if (!map.has(canonicalTitle)) {
-                                    map.set(canonicalTitle, entry);
-                                  }
-                                  return map;
-                                }, new Map()).values(),
-                              ).sort((a, b) =>
-                                authorKey(a).localeCompare(
-                                  authorKey(b),
-                                  "en",
-                                  { sensitivity: "base" },
-                                ),
-                              );
-                              return bibliography.map((b) => {
-                                const href =
-                                  b.url || getSourceLink(normalizeReference(b.title)) || undefined;
-                                const authorStr =
-                                  joinBibliographyNames(b.authors) ||
-                                  (b.editors
-                                    ? isEnglish
-                                      ? `${joinBibliographyNames(b.editors)} (ed.)`
-                                      : `${joinBibliographyNames(b.editors)}（編）`
-                                    : "");
-                                const titlePlain = b.title
-                                  ? `${b.title}${b.note ? " " + b.note : ""}`
-                                  : "";
-                                const publisherStr = b.publisher || "";
-                                const yearStr = b.year || "";
-                                const isArticle =
-                                  b.type === "article" || !!b.journal;
-                                const journalStr = b.journal || "";
-                                const volStr = b.volume || "";
-                                const issueStr = b.issue || "";
-                                const pagesStr = b.pages || "";
-
-                                // Books: 著者名. 図書名. 出版社, 出版年.
-                                // Articles: 著者名(年)論文名. 誌名, 巻(号): 頁.
-                                return (
-                                  <li key={b.key} className="flex items-start leading-normal">
-                                    <span className="text-slate-400 mr-2 mt-0.5">
-                                      •
-                                    </span>
-                                    <div className="text-slate-700 dark:text-slate-300">
-                                      {isEnglish ? (
-                                        renderEnglishBibliographyEntry(b, href)
-                                      ) : isArticle ? (
-                                        // 著者名(年)論文名. 誌名, 巻(号): 頁.
-                                        <>
-                                          {authorStr && (
-                                            <span>{authorStr}</span>
-                                          )}
-                                          {yearStr && (
-                                            <span>（{yearStr}）</span>
-                                          )}{" "}
-                                          {titlePlain ? (
-                                            href ? (
-                                              <a
-                                                href={href}
-                                                target="_blank"
-                                                rel={isAmazonAssociateUrl(href) ? "sponsored noopener noreferrer" : "noopener noreferrer"}
-                                                className="underline decoration-slate-300 hover:decoration-slate-500 hover:text-emerald-600 transition-colors"
-                                              >
-                                                {titlePlain}
-                                              </a>
-                                            ) : (
-                                              <span>{titlePlain}</span>
-                                            )
-                                          ) : null}
-                                          {". "}
-                                          {journalStr && (
-                                            <span>{journalStr}</span>
-                                          )}
-                                          {(volStr || issueStr) && (
-                                            <span>{", "}</span>
-                                          )}
-                                          {volStr && <span>{volStr}</span>}
-                                          {issueStr && (
-                                            <span>
-                                              {volStr
-                                                ? `(${issueStr})`
-                                                : `(${issueStr})`}
-                                            </span>
-                                          )}
-                                          {pagesStr && (
-                                            <span>{`: ${pagesStr}`}</span>
-                                          )}
-                                          {"."}
-                                        </>
-                                      ) : (
-                                        // 著者名. 図書名. 出版社, 出版年.
-                                        <>
-                                          {authorStr && (
-                                            <>
-                                              <span>{authorStr}</span>
-                                              {". "}
-                                            </>
-                                          )}
-                                          {titlePlain && (
-                                            <>
-                                              {href ? (
-                                                <a
-                                                  href={href}
-                                                  target="_blank"
-                                                  rel={isAmazonAssociateUrl(href) ? "sponsored noopener noreferrer" : "noopener noreferrer"}
-                                                  className="underline decoration-slate-300 hover:decoration-slate-500 hover:text-emerald-600 transition-colors"
-                                                >
-                                                  {titlePlain}
-                                                </a>
-                                              ) : (
-                                                <span>{titlePlain}</span>
-                                              )}
-                                              {". "}
-                                            </>
-                                          )}
-                                          {publisherStr && (
-                                            <span>{publisherStr}</span>
-                                          )}
-                                          {publisherStr && yearStr && (
-                                            <span>{", "}</span>
-                                          )}
-                                          {yearStr && <span>{yearStr}</span>}
-                                          {(publisherStr || yearStr) && "."}
-                                        </>
-                                      )}
-                                    </div>
-                                  </li>
-                                );
-                              });
-                            })()}
-                          </ul>
-                          <div className="pt-3 mt-3 border-t border-slate-200 dark:border-slate-700/50">
-                            <p className="font-medium text-xs mb-2 text-slate-500 dark:text-slate-400">
-                              {infoUi.otherTitle}
-                            </p>
-                            <ul className="space-y-1 text-xs text-slate-500 dark:text-slate-400">
-                              <li className="flex items-start">
-                                <span className="text-slate-400 mr-2">
-                                  •
-                                </span>
-                                <span>{infoUi.otherItem}</span>
-                              </li>
-                            </ul>
-                          </div>
+                          <BibliographyList isEnglish={isEnglish} />
                         </div>
                       )}
                     </div>
@@ -2462,11 +2135,7 @@ const InsectsHostPlantExplorer = memo(
                               </div>
                             )}
                           </>
-                        ) : (
-                          <div className="rounded-lg border border-slate-200/80 dark:border-slate-600 bg-white/80 dark:bg-slate-800/70 p-3 text-xs text-slate-500 dark:text-slate-400">
-                            {infoUi.instagramCollapsedHint}
-                          </div>
-                        )}
+                        ) : null}
                       </div>
                     </div>
                   </div>

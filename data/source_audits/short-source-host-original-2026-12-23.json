@@ -1,0 +1,345 @@
+{
+  "base_stage": "PR201 combined plus IV319",
+  "counts": {
+    "modified": 11,
+    "removed": 3
+  },
+  "changes": [
+    {
+      "id": "hostplant-007261",
+      "before": {
+        "record_id": "hostplant-007261",
+        "insect_id": "species-H685",
+        "plant_name": "サルトリイバラ",
+        "plant_family": "サルトリイバラ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック; 神奈川虫報 (157): 日本産ハムシ科生態覚書 (2)",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "ハムシハンドブック p17 サルトリイバラはアカクビナガハムシ species-H690、既存007193。神奈川虫報157 pp17–26にユリクビナガハムシなし。"
+    },
+    {
+      "id": "hostplant-901287",
+      "before": {
+        "record_id": "hostplant-901287",
+        "insect_id": "species-5168",
+        "plant_name": "ヌスビトハギ属",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国外）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 杉繁郎 (1991) 蛾類通信161:180-181",
+        "notes": "インドにおける Desmodium 属の記録"
+      },
+      "after": {
+        "record_id": "hostplant-901287",
+        "insect_id": "species-5168",
+        "plant_name": "ヌスビトハギ属",
+        "plant_family": "マメ科",
+        "observation_type": "文献（海外・明記）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 杉繁郎 (1991) 蛾類通信161:180-181",
+        "notes": "インドでのヌスビトハギ属の寄主記録（Gardner 1946の引用） / 国内寄主・摂食部位・野外採食条件は不明"
+      },
+      "evidence": "標準図鑑II p212 と杉1991 蛾類通信161 p181。インドで寄主として知られるとの二次引用のみ。"
+    },
+    {
+      "id": "hostplant-SCHIZAPHIS-20260710-0001",
+      "before": {
+        "record_id": "hostplant-SCHIZAPHIS-20260710-0001",
+        "insect_id": "species-21313",
+        "plant_name": "ショウブ",
+        "plant_family": "ショウブ科",
+        "observation_type": "文献",
+        "plant_part": "葉身",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2005)",
+        "notes": "赤坂御用地で2003年5月30日・6月20日・7月18日に採集（一部はアリを伴う）"
+      },
+      "after": {
+        "record_id": "hostplant-SCHIZAPHIS-20260710-0001",
+        "insect_id": "species-21313",
+        "plant_name": "ショウブ",
+        "plant_family": "ショウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉身",
+        "life_stage": "",
+        "reference": "松本嘉幸 (2005)",
+        "notes": "赤坂御用地で2003年5月30日・6月20日・7月18日に採集され、いずれもアリを伴った"
+      },
+      "evidence": "松本2005 国立科博専報39 pp410,414、3標本すべてアリ同伴、野外葉身。"
+    },
+    {
+      "id": "hostplant-906707",
+      "before": {
+        "record_id": "hostplant-906707",
+        "insect_id": "species-4468",
+        "plant_name": "イヌブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "三田村敏正 (1997)",
+        "notes": "イヌブナ Fagus japonica に産卵を確認 / イヌブナの明確な記録は初"
+      },
+      "after": {
+        "record_id": "hostplant-906707",
+        "insect_id": "species-4468",
+        "plant_name": "イヌブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "採集植物",
+        "plant_part": "材・枝",
+        "life_stage": "卵",
+        "reference": "三田村敏正 (1997)",
+        "notes": "1996年2月24日、福島県いわき市田人町才鉢のイヌブナ枝で8卵を確認 / 幼虫の摂食は未確認"
+      },
+      "evidence": "三田村1997 蛾類通信192 p279、枝に8卵、摂食なし。採集・産卵関係として食草確証と区別。"
+    },
+    {
+      "id": "hostplant-909971",
+      "before": {
+        "record_id": "hostplant-909971",
+        "insect_id": "species-H536",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "さやばね ニューシリーズ (28)",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "さやばね28 p45 ガガイモはオオサルハムシ species-H519 の既報寄主、アオバネサルハムシではない。正種独立007021を保持。"
+    },
+    {
+      "id": "hostplant-913352",
+      "before": {
+        "record_id": "hostplant-913352",
+        "insect_id": "species-6006",
+        "plant_name": "枯ススキ",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "工藤 (1988)",
+        "notes": "枯ススキ Miscanthus sinensis Anderss.の根茎中で発見、茎内の髄を食餌"
+      },
+      "after": {
+        "record_id": "hostplant-913352",
+        "insect_id": "species-6006",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "工藤 (1988)",
+        "notes": "枯れた株の地際～根茎・地上茎内部に幼虫が穿孔し、髄を摂食していた"
+      },
+      "evidence": "工藤1988 蛾類通信150 pp392–394 旧浦和市休耕田、枯ススキは植物の状態。Miscanthus sinensis。独立004070は別出典。"
+    },
+    {
+      "id": "hostplant-913388",
+      "before": {
+        "record_id": "hostplant-913388",
+        "insect_id": "species-4525",
+        "plant_name": "コンロンカ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "木村正明 (1994)",
+        "notes": "コンロンカ Mussaenda parviflora（アカネ科）から卵を採取し飼育に成功"
+      },
+      "after": {
+        "record_id": "hostplant-913388",
+        "insect_id": "species-4525",
+        "plant_name": "コンロンカ",
+        "plant_family": "アカネ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "木村正明 (1994)",
+        "notes": "沖縄で若葉裏の卵を採集 / 飼育初期はコンロンカを摂食し、その後ヘクソカズラに切り替えて羽化した"
+      },
+      "evidence": "木村1994 蛾類通信178 p44、全飼育期間コンロンカとしない。"
+    },
+    {
+      "id": "hostplant-913417",
+      "before": {
+        "record_id": "hostplant-913417",
+        "insect_id": "species-4005",
+        "plant_name": "コンロンカ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "棚原功 (1999)",
+        "notes": "コンロンカ Mussaenda parviflora（アカネ科）から幼虫を採集・飼育"
+      },
+      "after": {
+        "record_id": "hostplant-913417",
+        "insect_id": "species-4005",
+        "plant_name": "コンロンカ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "棚原功 (1999)",
+        "notes": "コンロンカ葉上の幼虫を採集・飼育し、途中でウスギコンロンカに切り替えて羽化した"
+      },
+      "evidence": "棚原1999 蛾類通信205 p89、飼育途中で植物変更。"
+    },
+    {
+      "id": "hostplant-913420",
+      "before": {
+        "record_id": "hostplant-913420",
+        "insect_id": "species-6155",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "杉繁郎 (1999)",
+        "notes": "シナノキ Tilia japonica の葉をつづる幼虫を採集・飼育し成虫を羽化 / 食草の初記録"
+      },
+      "after": {
+        "record_id": "hostplant-913420",
+        "insect_id": "species-6155",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "杉繁郎 (1999)",
+        "notes": "シナノキの葉をつづる老熟幼虫を採集し、飼育下で蛹化・羽化した / 採集後の摂食はほとんど観察されなかった"
+      },
+      "evidence": "杉1999 蛾類通信206 pp110–111。既報佐々木1986 913332あり、初記録断定を削除。"
+    },
+    {
+      "id": "hostplant-PDFAUDIT-20260710-0272",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0272",
+        "insect_id": "species-5988",
+        "plant_name": "ショウブ",
+        "plant_family": "ショウブ科",
+        "observation_type": "飼育",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "蛾類通信 18 (1959)",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "蛾類通信18 p176 岡野1959 ミヤマショウブヨトウ盛岡飼育羽化記録のみ。ショウブや茎の記述なし、示された出典による寄主根拠がない。"
+    },
+    {
+      "id": "host-literature-recheck-20261125-007",
+      "before": {
+        "record_id": "host-literature-recheck-20261125-007",
+        "insect_id": "species-20180",
+        "plant_name": "マツバボウフウ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "広畑 政巳 (2017)",
+        "notes": "兵庫県高砂市の加古川河口で産卵"
+      },
+      "after": {
+        "record_id": "host-literature-recheck-20261125-007",
+        "insect_id": "species-20180",
+        "plant_name": "ハマボウフウ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "広畑 政巳 (2017)",
+        "notes": "兵庫県高砂市の加古川河口で産卵"
+      },
+      "evidence": "広畑2017 きべりはむし40(1) p35 原画像明瞭。単頁と全巻画像一致、野外産卵のみ。https://www.konchukan.net/pdf/kiberihamushi/Vol40_1/kiberihamushi_40_1_35.pdf"
+    },
+    {
+      "id": "host-nov26-source-H595-momi",
+      "before": {
+        "record_id": "host-nov26-source-H595-momi",
+        "insect_id": "species-H595",
+        "plant_name": "モミ",
+        "plant_family": "マツ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "鈴木邦雄・南雅之 (2018) p. 17",
+        "notes": "松原豊（2017）の飼育観察を引用 / 成虫がモミの葉を摂食した"
+      },
+      "after": {
+        "record_id": "host-nov26-source-H595-momi",
+        "insect_id": "species-H595",
+        "plant_name": "モミ",
+        "plant_family": "マツ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "鈴木邦雄・南雅之 (2018) p. 18",
+        "notes": "松原豊（2017）の飼育観察を引用 / 成虫がモミの葉を好んで摂食し、後食植物の可能性が述べられている"
+      },
+      "evidence": "さやばねNS30 p18/PDF9 https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf#page=9、原松原2017本文未取得。"
+    },
+    {
+      "id": "host-nov26-source-0832-ooyomogi",
+      "before": {
+        "record_id": "host-nov26-source-0832-ooyomogi",
+        "insect_id": "species-0832",
+        "plant_name": "オオヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3 p. 195",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-nov26-source-0832-ooyomogi",
+        "insect_id": "species-0832",
+        "plant_name": "オオヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "文献（海外・明記）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3 p. 195",
+        "notes": "ヨーロッパでの寄主植物の記載 / 国内でのオオヨモギ利用を示すものではない"
+      },
+      "evidence": "図鑑III p195 ヨーロッパではオオヨモギが寄主。"
+    },
+    {
+      "id": "host-recheck-3760-mitsubaakebi",
+      "before": {
+        "record_id": "host-recheck-3760-mitsubaakebi",
+        "insect_id": "species-3760",
+        "plant_name": "ミツバアケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "大熊・間野 (2018) p. 57",
+        "notes": "愛知県豊田市で摂食中の幼虫を採集した短報"
+      },
+      "after": {
+        "record_id": "host-recheck-3760-mitsubaakebi",
+        "insect_id": "species-3760",
+        "plant_name": "ミツバアケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "大熊・間野 (2018) p. 57",
+        "notes": "2018年4月22日、愛知県豊田市井上町の民家のミツバアケビで見つかった終齢幼虫を譲受し、同樹種を与えた飼育で摂食を確認 / 4月25日に蛹化 / 野外摂食は本文に明記されない"
+      },
+      "evidence": "大熊・間野2018 佳香蝶70(276) p57/PDF9 公式アーカイブ。タイトルと本文の証拠範囲を区別。"
+    }
+  ],
+  "base_commit": "0b91b2bb53374977c6ef889dc669536a0f1b2148",
+  "base_table_sha256": "7330c9b90b299156314d6c67d1147ae489c58952d810d5299a315f67c594c6bd"
+}

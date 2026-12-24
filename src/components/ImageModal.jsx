@@ -1,14 +1,18 @@
 import { useState, useEffect, useMemo, useRef, useId, useCallback } from 'react';
+import { useLocation } from 'react-router-dom';
 import { isEnglishLocale } from '../utils/locale';
 
 // 全画面画像ライトボックス（植物・昆虫詳細ページ共通）
 // キーボード操作（Escape/←/→）・フォーカストラップ・前後ナビ・カウンタ付き。
 // z-indexはFAB(z-[70])やスティッキーヘッダー(z-[60])より上のモーダル層に置く。
-const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], currentIndex = 0, onNavigate, locale = 'ja' }) => {
+const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], currentIndex = 0, onNavigate, onReopen, locale = 'ja' }) => {
   const isActive = Boolean(isOpen && image);
+  const location = useLocation();
+  const historyRoute = location.pathname + location.search;
   const isEnglish = isEnglishLocale(locale);
   const dialogRef = useRef(null);
   const closeButtonRef = useRef(null);
+  const imageViewportRef = useRef(null);
   const lastActiveElementRef = useRef(null);
   const labelId = useId();
   const hasLabel = Boolean(image?.label);
@@ -62,6 +66,15 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
         onClose();
         return;
       }
+      if (zoomed && !e.altKey && !e.ctrlKey && !e.metaKey && dialogRef.current?.contains(document.activeElement)) {
+        const offsets = { ArrowLeft: [-64, 0], ArrowRight: [64, 0], ArrowUp: [0, -64], ArrowDown: [0, 64] };
+        const offset = offsets[e.key];
+        if (offset && imageViewportRef.current) {
+          e.preventDefault();
+          imageViewportRef.current.scrollBy(offset[0], offset[1]);
+          return;
+        }
+      }
       if (e.key === 'ArrowLeft') {
         handlePrev(e);
         return;
@@ -103,7 +116,7 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isActive, handlePrev, handleNext, onClose]);
+  }, [isActive, handlePrev, handleNext, onClose, zoomed]);
 
   // Open/close focus management
   useEffect(() => {
@@ -122,6 +135,85 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
       }
     };
   }, [isActive]);
+
+  // スマホでは拡大表示を「戻る」で閉じる操作が自然なので、開いている間だけ履歴を1つ積む。
+  // 以前は拡大中に「戻る」を押すとページごと前の画面（一覧）へ戻ってしまっていた。
+  // 積む履歴は今の履歴の内容（React Router の key・idx など）をそのまま写して目印だけ足すので、
+  // 戻ったときも同じページ・同じ位置のまま。ボタンや Esc で閉じたときは積んだ履歴を取り消す
+  const closingMarkerRef = useRef(null);
+  const reopenContextRef = useRef({ isActive, images, onReopen });
+  useEffect(() => {
+    reopenContextRef.current = { isActive, images, onReopen };
+  }, [isActive, images, onReopen]);
+
+  // A forward history entry for this same detail page restores the exact image.
+  // Ignore markers from other pages and entries that lack the image identity.
+  useEffect(() => {
+    const restore = () => {
+      const state = window.history.state;
+      if (state?.imageModal !== closingMarkerRef.current) closingMarkerRef.current = null;
+      const context = reopenContextRef.current;
+      if (context.isActive || !context.onReopen || !state?.imageModal ||
+          closingMarkerRef.current === state.imageModal ||
+          state.imageModalRoute !== historyRoute ||
+          window.location.pathname + window.location.search !== historyRoute) return;
+      const index = state.imageModalImageId == null
+        ? state.imageModalIndex
+        : context.images.findIndex(item => item?.id === state.imageModalImageId);
+      if (Number.isInteger(index) && index >= 0 && index < context.images.length) context.onReopen(index);
+    };
+    // Let the parent reset its image state on a route change before restoration.
+    let restoreTimer;
+    const scheduleRestore = () => {
+      window.clearTimeout(restoreTimer);
+      restoreTimer = window.setTimeout(restore, 0);
+    };
+    scheduleRestore();
+    window.addEventListener('popstate', scheduleRestore);
+    return () => {
+      window.clearTimeout(restoreTimer);
+      window.removeEventListener('popstate', scheduleRestore);
+    };
+  }, [historyRoute, images]);
+
+  const onCloseRef = useRef(onClose);
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
+  useEffect(() => {
+    if (!isActive || typeof window === 'undefined' || !window.history?.pushState) return undefined;
+    const existing = window.history.state;
+    const adopted = existing?.imageModal && existing.imageModalRoute === historyRoute;
+    const marker = adopted ? existing.imageModal : `image-modal:${Date.now()}:${Math.random().toString(36).slice(2)}`;
+    try {
+      if (!adopted) window.history.pushState({ ...(existing || {}), imageModal: marker, imageModalRoute: historyRoute }, '');
+    } catch {
+      return undefined;
+    }
+    let closedByHistory = false;
+    const handlePopState = () => {
+      if (window.history.state?.imageModal === marker) return;
+      closedByHistory = true;
+      onCloseRef.current?.();
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      if (!closedByHistory && window.history.state?.imageModal === marker &&
+          window.location.pathname + window.location.search === historyRoute) {
+        closingMarkerRef.current = marker;
+        window.history.back();
+      }
+    };
+  }, [isActive, historyRoute]);
+
+  useEffect(() => {
+    const state = window.history.state;
+    if (!isActive || !state?.imageModal || state.imageModalRoute !== historyRoute) return;
+    try {
+      window.history.replaceState({ ...state, imageModalIndex: currentIndex, imageModalImageId: image?.id ?? null }, '');
+    } catch {}
+  }, [isActive, historyRoute, currentIndex, image?.id]);
 
   // モーダル表示中は背景ページのスクロールを止める（閉じたら元の値へ戻す）
   useEffect(() => {
@@ -205,7 +297,7 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
       >
         {/* メイン画像: クリック/ズームボタンで等倍fit⇔2倍を切り替え。
             ズーム中はコンテナ内スクロールでパンできる */}
-        <div className={zoomed ? 'overflow-auto max-h-[90vh] rounded-lg overscroll-contain' : ''}>
+        <div ref={imageViewportRef} className={zoomed ? 'overflow-auto max-h-[90vh] rounded-lg overscroll-contain' : ''}>
           <img
             src={modalSrc}
             alt={image.alt}

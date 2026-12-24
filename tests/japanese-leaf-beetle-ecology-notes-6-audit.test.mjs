@@ -78,6 +78,14 @@ function makePendingFixture() {
     writeRows(filePath, parsed.header, rows, Boolean(parsed.bom));
   };
 
+  const hostDecisions = JSON.parse(fs.readFileSync(
+    path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json'), 'utf8',
+  )).filter(({ file, source }) => file === 'hostplants.csv' && source.includes(SOURCE));
+  reverseTableActions(path.join(normalizedDir, 'hostplants.csv'), 'record_id', hostDecisions.map((decision) => ({
+    before: decision.before && { record_id: decision.id, ...decision.before },
+    after: decision.after && { record_id: decision.id, ...decision.after },
+  })));
+
   // The final repository intentionally applies the canonical-taxonomy merge
   // after source6. Rewind that downstream audit first so this fixture tests
   // source6 at its documented point in the ordered migration chain.
@@ -140,6 +148,13 @@ test('the original-PDF ledger covers every source6 account and seals only object
   assert.equal(accounts.length, 112);
   assert.ok(accounts.every((account) => account.verification_status === 'original_pdf_page_verified'));
   assert.ok(accounts.every((account) => account.current_insect_ids));
+  const rawThistle = accounts.find((account) => account.source_account_id === 'H6-003');
+  assert.equal(rawThistle.accepted_host_memberships, 'species-H005:アザミ類');
+  const clematisAccounts = accounts.filter((account) => account.source_food_text.includes('ボタンズル'));
+  assert.equal(clematisAccounts.length, 3);
+  assert.ok(clematisAccounts.every((account) => account.accepted_host_memberships.includes(':ボタンヅル')));
+  const privet = accounts.find((account) => account.source_account_id === 'H6-091');
+  assert.equal(privet.accepted_host_memberships, 'species-H119:イボタ類');
   const approvedNotes = audit.note_actions.map((action) => action.after).filter(Boolean);
   assert.equal(
     approvedNotes.some((row) => /と思われ|可能性|情報はない|不明である/u.test(row.content)),
@@ -252,4 +267,60 @@ test('unexpected before-state drift is rejected without cross-table writes', () 
   } finally {
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
+});
+
+test('canonical host merges cannot mask a mixed successor or a one-cell source6 drift', () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'source6-verify-'));
+  try {
+    const dir = path.join(dataRoot, 'normalized_data');
+    fs.mkdirSync(dir);
+    for (const file of ['insects.csv', 'hostplants.csv', 'general_notes.csv']) {
+      fs.copyFileSync(path.join(ROOT, 'normalized_data', file), path.join(dir, file));
+    }
+    const file = path.join(dir, 'general_notes.csv');
+    const { parsed, rows } = readRows(file);
+    const row = rows.find(x => x.record_id === 'note-hamushi6-audit-20260712-0053');
+    assert.equal(row.page, '39');
+    const July = new Map(audit.note_actions.filter(x => x.after).map(x => [x.after.record_id, x.after]));
+    assert.equal(July.get(row.record_id).page, '38');
+    for (const value of ['38', '999']) {
+      row.page = value;
+      writeRows(file, parsed.header, rows, Boolean(parsed.bom));
+      const before = dataHashes(dataRoot);
+      const run = runApply(dataRoot);
+      assert.notEqual(run.status, 0);
+      assert.match(run.stderr, /Source6 notes drifted/);
+      assert.deepEqual(dataHashes(dataRoot), before);
+    }
+    writeRows(file, parsed.header, rows.map(r => July.get(r.record_id) ?? r), Boolean(parsed.bom));
+    const before = dataHashes(dataRoot);
+    const run = runApply(dataRoot);
+    assert.equal(run.status, 0, run.stderr);
+    assert.equal(JSON.parse(run.stdout).changed, 0);
+    assert.deepEqual(dataHashes(dataRoot), before);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
+test('the later exact source6 plant stage and note cannot be rolled back or tampered in the canonical checkout', () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'source6-guard30-'));
+  try {
+    const dir=path.join(dataRoot,'normalized_data');fs.mkdirSync(dir);
+    for(const file of ['insects.csv','hostplants.csv','general_notes.csv'])fs.copyFileSync(path.join(ROOT,'normalized_data',file),path.join(dir,file));
+    const file=path.join(dir,'hostplants.csv'),{parsed,rows}=readRows(file);
+    const index=rows.findIndex(r=>r.record_id==='hostplant-900386'),after=rows[index];
+    assert.equal(after.observation_type,'飼育');
+    assert.match(after.notes,/孵化幼虫/);
+    for(const changed of [{...after,observation_type:'野外（国内）',notes:''},{...after,notes:after.notes+'tamper'},{...after,plant_part:'葉'}]){
+      rows[index]=changed;writeRows(file,parsed.header,rows,Boolean(parsed.bom));
+      const before=dataHashes(dataRoot),run=runApply(dataRoot);
+      assert.notEqual(run.status,0);
+      assert.match(run.stderr,/hostplant-900386/);
+      assert.deepEqual(dataHashes(dataRoot),before);
+    }
+    rows[index]=after;writeRows(file,parsed.header,rows,Boolean(parsed.bom));
+    const before=dataHashes(dataRoot),run=runApply(dataRoot);
+    assert.equal(run.status,0,run.stderr);assert.deepEqual(dataHashes(dataRoot),before);
+  }finally{fs.rmSync(dataRoot,{recursive:true,force:true});}
 });

@@ -6,6 +6,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
+import { INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const write = (root, file, content) => {
@@ -15,6 +16,12 @@ const write = (root, file, content) => {
 };
 const writeJson = (root, file, data) => write(root, file, JSON.stringify(data));
 const read = (root, file) => fs.readFileSync(path.join(root, file), 'utf8');
+// Generator modules are also imported by focused render probes. Use their actual CLI entry rather than Node stdin.
+function runBundledGenerator(fixture, generatorPath, bundle) {
+  writeJson(fixture, 'package.json', { type: 'module' });
+  write(fixture, path.relative(fixture, generatorPath), bundle.outputFiles[0].text);
+  return spawnSync(process.execPath, [generatorPath], { cwd: fixture, encoding: 'utf8' });
+}
 const indexHtml = `<!doctype html><html lang="ja"><head>
 <title>Home</title><meta name="description" content="Home"><meta name="robots" content="index, follow">
 <link rel="canonical" href="https://orau98.github.io/"><link rel="icon" href="/favicon.ico">
@@ -22,16 +29,29 @@ const indexHtml = `<!doctype html><html lang="ja"><head>
 <script type="module" src="/assets/index-fixture.js"></script><link rel="stylesheet" href="/assets/index-fixture.css">
 </head><body><div id="root"></div></body></html>`;
 
+function writePlantRenderFixture(root) {
+  const data = 'dist/assets/data-lite/';
+  write(root, 'dist/assets/index-fixture.css', '*{box-sizing:border-box}.min-h-screen{min-height:100vh}');
+  write(root, 'dist/plant_image_filenames.txt', '');
+  writeJson(root, data + 'flower-visit-plants.json', {});
+  writeJson(root, data + 'dead-leaf-plants.json', {});
+  writeJson(root, data + 'image-index.json', { names: [], exts: {} });
+  writeJson(root, data + 'ylist-lite.json', { plants: {}, familiesMap: {}, ordersMap: {}, aliasToCanonical: {} });
+  for (const { collectionKey } of INSECT_SECTION_CONFIGS) writeJson(root, data + collectionKey + '.json', []);
+}
+
 test('一覧の別名は既存のindexableな正規ページへ入り、薄い植物の直接URLも404にならない', (t) => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'plant-route-regression-'));
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   write(fixture, 'dist/index.html', indexHtml);
+  writePlantRenderFixture(fixture);
   writeJson(fixture, 'dist/assets/data-lite/hostplants.json', {
-    統合名: ['蛾A', '蛾B'], 記録1種: ['蛾A'],
+    統合名: ['蛾A', '蛾B'], 記録1種: ['蛾A'], ピラカンサ類: ['蛾A'],
   });
   writeJson(fixture, 'dist/assets/data-lite/plant-details.json', {
-    統合名: { aliases: ['元表記', '統合名'] },
-    短いプロフィール: { profile: { habit: '多年草' } },
+    統合名: { name: '統合名', aliases: ['元表記', '統合名'] },
+    ピラカンサ類: { name: 'ピラカンサ類', family: 'バラ科' },
+    短いプロフィール: { name: '短いプロフィール', profile: { habit: '多年草' } },
   });
   for (const locale of ['', 'en/']) {
     const canonical = `https://orau98.github.io/${locale}plant/${encodeURIComponent('元表記')}/`;
@@ -51,6 +71,15 @@ test('一覧の別名は既存のindexableな正規ページへ入り、薄い�
   }
   const aliasBefore = read(fixture, 'dist/plant/統合名/index.html');
   for (const locale of ['', 'en/']) {
+    const canonical = read(fixture, `dist/${locale}plant/元表記/index.html`);
+    const body = canonical.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)[1];
+    const fallback = body.match(/<noscript\b[^>]*>([\s\S]*?)<\/noscript>/i);
+    assert.ok(fallback && fallback[1].includes('昆虫2種の利用記録'), '出典用の本文はJavaScriptがなくても読める');
+    const visible = body.replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, '');
+    assert.match(visible, /id="root"[^>]*data-static-profile="plant"/);
+    assert.match(visible, /\sdata-profile-header\b/);
+    assert.match(visible, /<main\b(?=[^>]*\bid="main-content")(?=[^>]*\sdata-profile-body\b)[^>]*>[\s\S]*?\sdata-route-page\b[\s\S]*?<h1\b/);
+    assert.doesNotMatch(visible, /class="[^"]*\bprofile-opening\b/);
     const alias = read(fixture, `dist/${locale}plant/統合名/index.html`);
     assert.ok(alias.includes(`rel="canonical" href="https://orau98.github.io/${locale}plant/${encodeURIComponent('元表記')}/"`));
     assert.match(alias, /name="robots" content="index, follow/);
@@ -67,6 +96,17 @@ test('一覧の別名は既存のindexableな正規ページへ入り、薄い�
   }
   const second = run();
   assert.equal(second.status, 0, second.stdout + second.stderr);
+  for (const locale of ['', 'en/']) {
+    const target = `/${locale}plant/${encodeURIComponent('ピラカンサ類')}/`;
+    const oldEntries = ['plant/ピラカンサ新/index.html', 'meta/plant/ピラカンサ新.html'];
+    if (!locale) oldEntries.push('meta/plant/ピラカンサ新(バラ科).html');
+    for (const old of oldEntries) {
+      const html = read(fixture, `dist/${locale}${old}`);
+      assert.ok(html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`));
+      assert.match(html, /window\.location\.search \+ window\.location\.hash/);
+      assert.ok(html.includes(`rel="canonical" href="https://orau98.github.io${target}"`));
+    }
+  }
   const normalizeMarkup = (html) => html.replace(/>\s+</g, '><').trim();
   assert.equal(normalizeMarkup(read(fixture, 'dist/plant/統合名/index.html')), normalizeMarkup(aliasBefore));
 });
@@ -75,6 +115,8 @@ test('本文のあるべき植物が欠落した場合はnoindexへ落とさず�
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'plant-route-guard-'));
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   write(fixture, 'dist/index.html', indexHtml);
+  writePlantRenderFixture(fixture);
+  writeJson(fixture, 'dist/assets/data-lite/plant-details.json', {});
   writeJson(fixture, 'dist/assets/data-lite/hostplants.json', { 未生成: ['蛾A', '蛾B'] });
   const run = spawnSync(process.execPath, [path.join(ROOT, 'scripts/postbuild-cleanup.mjs')], { cwd: fixture, encoding: 'utf8' });
   assert.equal(run.status, 1);
@@ -89,9 +131,12 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
   writeJson(fixture, dataRoot + 'moths.json', [
     { id: 'species-1', name: '蛾A', scientificName: 'Testa alpha', type: 'moth', hostPlants: ['チシャノキ'] },
     { id: 'species-2', name: '蛾B', scientificName: 'Testa beta', type: 'moth', hostPlants: ['チシャノキ'] },
+    { id: 'species-3', name: '蛾C', scientificName: 'Testa gamma', type: 'moth',
+      hostPlantsDetailed: [{ name: 'チシャノキ', plantPart: '枯れ葉', resourceType: 'substrate' }] },
   ]);
   writeJson(fixture, dataRoot + 'hostplants.json', { チシャノキ: ['蛾A', '蛾B'] });
   writeJson(fixture, dataRoot + 'flower-visit-plants.json', { 訪花のみ: ['蛾A', '蛾B'] });
+  writeJson(fixture, dataRoot + 'dead-leaf-plants.json', { チシャノキ: ['蛾C'] });
   writeJson(fixture, dataRoot + 'plant-details.json', {
     チシャノキ: { name: 'チシャノキ', scientificName: 'Ehretia acuminata', aliases: ['チシャノキ'] },
     写真のみ: { name: '写真のみ', scientificName: 'Photo test', profile: { habit: '多年草' } },
@@ -110,13 +155,15 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
       }));
     } }],
   });
-  const run = spawnSync(process.execPath, ['--input-type=module'], { cwd: fixture, input: bundle.outputFiles[0].text, encoding: 'utf8' });
+  const run = runBundledGenerator(fixture, fakeGenerator, bundle);
   assert.equal(run.status, 0, run.stdout + run.stderr);
   const map = JSON.parse(read(fixture, 'public/seo-route-map.plants.json'));
   assert.ok(map.チシャノキ, '昆虫2種の通常ページがindex対象として生成される');
   assert.equal(map.エゴノキ, undefined, '別植物へ転送しない');
   const html = read(fixture, `public/${map.チシャノキ.slice(1)}`);
   assert.match(html, /Ehretia acuminata/);
+  assert.match(html, /Uses dead leaves/);
+  assert.match(html, /Testa gamma/);
   assert.match(html, /name="robots" content="index, follow/);
   assert.ok(map.写真のみ, '写真のあるページは従来のindex基準を満たす');
   assert.ok(map.訪花のみ, '訪花だけでも2昆虫の記録があるページをnoindexへ落とさない');
@@ -143,10 +190,24 @@ test('日本語メタ生成も写真のある短いプロフィールには本�
       }));
     } }],
   });
-  const run = spawnSync(process.execPath, ['--input-type=module'], { cwd: fixture, input: bundle.outputFiles[0].text, encoding: 'utf8' });
+  const run = runBundledGenerator(fixture, fakeGenerator, bundle);
   assert.equal(run.status, 0, run.stdout + run.stderr);
   const html = read(fixture, 'public/meta/plant/写真のみ.html');
   assert.match(html, /name="robots" content="index, follow/);
   assert.match(html, /<h1[^>]*>写真のみ<\/h1>/);
   assert.ok(fs.existsSync(path.join(fixture, 'public/plant/写真のみ/index.html')));
+});
+
+test('OCR redirects retain the historical URLs for one verified plant', async () => {
+  const { FORMER_PLANT_ROUTES, getFormerPlantMetaPaths } = await import('../src/utils/siteTaxonomy.js');
+  assert.equal(FORMER_PLANT_ROUTES.get('ベニバナイチャクソウ').currentName, 'ベニバナイチヤクソウ');
+  assert.deepEqual(getFormerPlantMetaPaths('ベニバナイチャクソウ', 'ja'), [
+    'meta/plant/ベニバナイチャクソウ.html', 'meta/plant/ベニバナイチャクソウ(イチャクソウ科).html',
+  ]);
+  assert.deepEqual(getFormerPlantMetaPaths('ルバマンサク', 'ja'), ['meta/plant/ルバマンサク.html']);
+  assert.deepEqual(getFormerPlantMetaPaths('シマセンプリ', 'en'), []);
+  assert.equal(FORMER_PLANT_ROUTES.get('シマセンプリ').currentName, 'シマセンブリ');
+  for (const name of ['オナラ', 'スミレ', 'キンメヤナギ', 'タブノキの枯れ葉', 'サンザシ属およびリンゴ属']) {
+    assert.equal(FORMER_PLANT_ROUTES.get(name), undefined);
+  }
 });

@@ -1,3 +1,4 @@
+import { winterNoteRecheck } from './lib/winterNoteRecheck.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -127,6 +128,17 @@ if (enforceProductionAudit) {
 }
 
 const source = fs.readFileSync(NOTES_PATH, 'utf8');
+if (enforceProductionAudit) {
+  // GNQ-005 was cleaned provisionally before the scan was available.
+  const july = JSON.parse(fs.readFileSync(path.join(
+    ROOT, 'data/source_audits/japanese-winter-geometrid-all-notes-audit-2026-07-12.json',
+  ), 'utf8'));
+  const revised = winterNoteRecheck(ROOT, 'geometrid', july.rows, source);
+  if (revised !== july.rows) {
+    const corrected = revised.find((row) => row.record_id === 'note-1004746');
+    supersedingApprovedById.set(corrected.record_id, corrected.approved_content);
+  }
+}
 const hasBom = source.charCodeAt(0) === 0xfeff;
 const body = hasBom ? source.slice(1) : source;
 const entries = splitCsvRecordsWithDelimiters(body);

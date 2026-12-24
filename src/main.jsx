@@ -238,13 +238,19 @@ if (
 }
 
 const rootElement = document.getElementById('root');
-// React が #root を描き換える前に、静的HTMLの本文（個別ページ）の写しを取る。
-// アプリの画面が描けるまで、スケルトンの代わりにこの本文を出し続ける（utils/prerenderedSnapshot）
-capturePrerenderedSnapshot(rootElement, window.location.pathname);
-
-ReactDOM.createRoot(rootElement).render(
+const profile = capturePrerenderedSnapshot(rootElement, window.location.pathname);
+const onProfileHydrated = profile
+  ? () => rootElement.setAttribute('data-profile-hydrated', '')
+  : undefined;
+const app = (
   <BrowserRouter basename={import.meta.env.BASE_URL}>
     <PageViewTracker />
-    <App />
+    <App onProfileHydrated={onProfileHydrated} />
   </BrowserRouter>
 );
+
+if (profile) {
+  ReactDOM.hydrateRoot(rootElement, app);
+} else {
+  ReactDOM.createRoot(rootElement).render(app);
+}

@@ -10,6 +10,9 @@ import { fileURLToPath } from 'node:url';
 import Papa from 'papaparse';
 
 import { collectGeneralNoteIssues } from '../scripts/lib/generalNoteQuality.mjs';
+import { notesBeforeRedundancyAudit } from './fixtures/general-note-redundancy.mjs';
+
+import { notesBeforeDecemberRecheck } from './fixtures/general-note-december-recheck.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPLY_SCRIPT = path.join(ROOT, 'scripts', 'apply-standard-guide3-note-integrity-audit.mjs');
@@ -28,6 +31,14 @@ const ALL_ROWS_PATH = path.join(
 );
 const rawAudit = fs.readFileSync(AUDIT_PATH, 'utf8');
 const audit = JSON.parse(rawAudit);
+const followUp = JSON.parse(fs.readFileSync(new URL(
+  '../data/source_audits/general-note-ocr-recheck-2026-11-26.json',
+  import.meta.url,
+), 'utf8'));
+const taxonomyFollowUp = JSON.parse(fs.readFileSync(new URL(
+  '../data/source_audits/catalog-taxonomy-followup-2026-11-27.json',
+  import.meta.url,
+), 'utf8'));
 const reviewedRows = Papa.parse(
   fs.readFileSync(ALL_ROWS_PATH, 'utf8').replace(/^\ufeff/, ''),
   { header: true, skipEmptyLines: true },
@@ -37,11 +48,25 @@ const COLUMNS = ['record_id', 'insect_id', 'note_type', 'content', 'reference', 
 const makeFixture = () => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'standard-guide3-note-audit-'));
   const notesPath = path.join(directory, 'general_notes.csv');
-  const rows = Papa.parse(
+  const currentRows = Papa.parse(
     fs.readFileSync(NOTES_PATH, 'utf8').replace(/^\ufeff/, ''),
     { header: true, skipEmptyLines: true },
   ).data;
-  const byId = new Map(rows.map(row => [row.record_id, row]));
+  const currentById = notesBeforeDecemberRecheck(new Map(currentRows.map(row => [row.record_id, row])));
+  for (const { before, after } of taxonomyFollowUp.note_actions) {
+    assert.deepEqual(currentById.get(after.record_id), after);
+    currentById.set(before.record_id, before);
+  }
+  const byId = notesBeforeRedundancyAudit(currentById);
+  const rows = [...byId.values()];
+  // Recover the rows as reviewed in July before applying the original audit.
+  for (const entry of followUp.rows) {
+    if (entry.reference !== '日本産蛾類標準図鑑3' || entry.decision !== 'include') continue;
+    const row = byId.get(entry.record_id);
+    assert.equal(row?.insect_id, entry.insect_id, entry.record_id);
+    row.content = entry.previous_content;
+    row.page = entry.previous_page;
+  }
   for (const entry of audit.rows) {
     let row = byId.get(entry.record_id);
     if (!row) {

@@ -8,19 +8,25 @@ import {
   releasePrerenderedSnapshot,
   resetPrerenderedSnapshotForTest,
   subscribePrerenderedSnapshot,
-  toSnapshotHtml,
+  stripPrerenderedAds,
 } from '../src/utils/prerenderedSnapshot.js';
 
-// postbuild-cleanup が個別ページの #root に入れる本文と同じ形
-const SHELL_BODY = `
-<header class="meta-header"><h1>オオミズアオ</h1></header><main class="meta-content"><section class="basic-info"><h3>基本情報</h3></section><aside class="manual-ad-slot" aria-label="広告" style="margin:32px 0"><div class="manual-ad-label">広告</div><ins class="adsbygoogle"
-             data-ad-slot="2212346930"></ins></aside></main>
-    `;
+const HEADER = '<header class="p1"><a href="/">昆虫植物図鑑</a></header>';
+const BODY = '<div data-route-page=""><h1>オオミズアオ</h1><img src="/images/moth.jpg"></div>';
 
-const fakeRoot = (html, profile = 'insect') => ({
-  innerHTML: html,
-  getAttribute: (name) => (name === 'data-static-profile' ? profile : null),
-});
+function fakeRoot({ header = HEADER, body = BODY, profile = 'insect', bodyProfile = profile } = {}) {
+  return {
+    getAttribute: name => name === 'data-static-profile' ? profile : null,
+    querySelector(selector) {
+      if (selector === '[data-profile-header]') return header === null ? null : { innerHTML: header };
+      if (selector !== 'main[data-profile-body] > [data-prerendered-snapshot]') return null;
+      return body === null ? null : {
+        innerHTML: body,
+        getAttribute: name => name === 'data-prerendered-snapshot' ? bodyProfile : null,
+      };
+    },
+  };
+}
 
 // 静的ページ用のスタイルシートを外したかを数える簡易 document
 const withFakeDocument = async (run) => {
@@ -39,13 +45,17 @@ const withFakeDocument = async (run) => {
   }
 };
 
-test('写しから静的ページ用の広告枠を外し、main を div にする（アプリの main と入れ子にしない）', () => {
-  const html = toSnapshotHtml(SHELL_BODY);
-  assert.ok(html.startsWith('<header class="meta-header"><h1>オオミズアオ</h1>'));
-  assert.ok(!/adsbygoogle|manual-ad-slot|<aside/.test(html));
-  assert.ok(!/<main\b|<\/main>/.test(html));
-  assert.ok(html.includes('<div class="meta-content">'));
-  assert.ok(html.includes('<h3>基本情報</h3>'));
+test('postbuild removes obsolete ad slots from the no-script supplement', () => {
+  const html = '<main><h1>オオミズアオ</h1><aside class="manual-ad-slot"><ins class="adsbygoogle"></ins></aside></main>';
+  assert.equal(stripPrerenderedAds(html), '<main><h1>オオミズアオ</h1></main>');
+});
+
+test('hydration requires both wrappers and the matching profile type', () => {
+  for (const options of [
+    { header: null }, { body: null }, { body: '' }, { profile: 'other' }, { bodyProfile: 'plant' },
+  ]) assert.equal(capturePrerenderedSnapshot(fakeRoot(options), '/moth/オオミズアオ/'), null);
+  const legacyOpening = { getAttribute: () => 'insect', querySelector: () => null, innerHTML: '<div class="profile-opening">旧本文</div>' };
+  assert.equal(capturePrerenderedSnapshot(legacyOpening, '/moth/オオミズアオ/'), null);
 });
 
 test('パスは %エンコードと末尾スラッシュの違いを同じページとみなす', () => {
@@ -59,12 +69,13 @@ test('パスは %エンコードと末尾スラッシュの違いを同じペー
 
 test('最初に開いたページでだけ写しを使い、別のページでは使わない', () => {
   resetPrerenderedSnapshotForTest();
-  capturePrerenderedSnapshot(fakeRoot(SHELL_BODY), '/moth/%E3%82%AA%E3%82%AA%E3%83%9F%E3%82%BA%E3%82%A2%E3%82%AA/');
+  capturePrerenderedSnapshot(fakeRoot(), '/moth/%E3%82%AA%E3%82%AA%E3%83%9F%E3%82%BA%E3%82%A2%E3%82%AA/');
   const snapshot = getPrerenderedSnapshotFor('/moth/オオミズアオ/');
   assert.ok(snapshot);
   assert.equal(snapshot.profile, 'insect');
   // React に毎回同じオブジェクトを渡し、描き直しで innerHTML を入れ直させない
-  assert.equal(snapshot.markup.__html, snapshot.html);
+  assert.equal(snapshot.markup.__html, BODY);
+  assert.equal(snapshot.header.__html, HEADER);
   assert.equal(getPrerenderedSnapshotFor('/moth/オオミズアオ').markup, snapshot.markup);
   assert.equal(getPrerenderedSnapshotFor('/moth/オナガミズアオ/'), null);
   assert.equal(getPrerenderedSnapshotFor('/'), null);
@@ -75,7 +86,7 @@ test('最初に開いたページでだけ写しを使い、別のページで�
 test('本文の無いページ（トップなど）では写しを取らず、静的ページ用のスタイルシートをすぐ外す', async () => {
   resetPrerenderedSnapshotForTest();
   await withFakeDocument(async (removed) => {
-    assert.equal(capturePrerenderedSnapshot(fakeRoot('', ''), '/'), null);
+    assert.equal(capturePrerenderedSnapshot(fakeRoot({ profile: '' }), '/'), null);
     assert.equal(capturePrerenderedSnapshot(null, '/'), null);
     assert.equal(removed.length, 2);
   });
@@ -84,7 +95,7 @@ test('本文の無いページ（トップなど）では写しを取らず、�
 test('ページの画面を描いたら写しを片付け、表示側へ知らせ、静的ページ用のスタイルシートを外す', async () => {
   resetPrerenderedSnapshotForTest();
   await withFakeDocument(async (removed) => {
-    capturePrerenderedSnapshot(fakeRoot(SHELL_BODY), '/plant/クヌギ/');
+    capturePrerenderedSnapshot(fakeRoot({ profile: 'plant' }), '/plant/クヌギ/');
     assert.equal(removed.length, 0, '写しを出している間は静的ページ用のスタイルシートを残す');
     let notified = 0;
     const unsubscribe = subscribePrerenderedSnapshot(() => { notified += 1; });

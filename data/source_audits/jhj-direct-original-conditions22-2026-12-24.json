@@ -1,0 +1,848 @@
+{
+  "changes": [
+    {
+      "id": "hostplant-905896",
+      "before": {
+        "record_id": "hostplant-905896",
+        "insect_id": "species-4389",
+        "plant_name": "ビワ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "花",
+        "life_stage": "幼虫",
+        "reference": "行徳直巳 (1982)",
+        "notes": "原文: ビワの花から幼虫を採集飼育"
+      },
+      "after": {
+        "record_id": "hostplant-905896",
+        "insect_id": "species-4389",
+        "plant_name": "ビワ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "幼虫",
+        "reference": "行徳直巳 (1982)",
+        "notes": "原文: ビワの花から幼虫を採集飼育"
+      },
+      "original": "ビワ花から幼虫採集飼育羽化、英文花摂食明記",
+      "source": "蛾類通信117 PDF2",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-117-02.jpg",
+          "sha256": "e50a3303794579739520604df0b29bd1ff7b518dfb3ec257cbeb66177c88098c"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905905",
+      "before": {
+        "record_id": "hostplant-905905",
+        "insect_id": "species-5445",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "行徳直己 (1984) 蛾類通信126:7-8",
+        "notes": "ヌルデ（ウルシ科）を食草として確認 / 福岡県浮羽郡で幼虫を採集、飼育により羽化"
+      },
+      "after": {
+        "record_id": "hostplant-905905",
+        "insect_id": "species-5445",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "行徳直己 (1984) 蛾類通信126:7-8",
+        "notes": "ヌルデ（ウルシ科）を食草として確認 / 福岡県浮羽郡で幼虫を採集、飼育により羽化"
+      },
+      "original": "野外ヌルデ葉上幼虫を採集、飼育で葉摂食完食・羽化",
+      "source": "蛾類通信126 PDF7",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-126-07.jpg",
+          "sha256": "be9c4d7b0744801712b3a65c0f9845076ecd9f6490ed69f2e1511aa10979202a"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905910",
+      "before": {
+        "record_id": "hostplant-905910",
+        "insect_id": "species-20705",
+        "plant_name": "アキタブキ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-141-ogi-1987 p. 244",
+        "notes": "食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認"
+      },
+      "after": {
+        "record_id": "hostplant-905910",
+        "insect_id": "species-20705",
+        "plant_name": "アキタブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-141-ogi-1987 p. 244",
+        "notes": "食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認"
+      },
+      "original": "英文both field confirmed; フキ枯葉に潜む幼虫6採集、飼育2羽化；個別摂食部位なし",
+      "source": "蛾類通信141 PDF4",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-141-04.jpg",
+          "sha256": "1531f8fe8a47b9ca29849504d5499fc58c0b57e92e16b11adaf033c10d4f6e3b"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913243",
+      "before": {
+        "record_id": "hostplant-913243",
+        "insect_id": "species-20705",
+        "plant_name": "アマドコロ",
+        "plant_family": "クサスギカズラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-141-ogi-1987 p. 244",
+        "notes": "食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認"
+      },
+      "after": {
+        "record_id": "hostplant-913243",
+        "insect_id": "species-20705",
+        "plant_name": "アマドコロ",
+        "plant_family": "クサスギカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-141-ogi-1987 p. 244",
+        "notes": "食草としてアキタブキ（キク科Petasites japonicus var. giganteus）とアマドコロ（ユリ科Polygonatum odoratum）を確認"
+      },
+      "original": "英文both field confirmed; アマドコロ個別摂食部位なし",
+      "source": "蛾類通信141 PDF4",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-141-04.jpg",
+          "sha256": "1531f8fe8a47b9ca29849504d5499fc58c0b57e92e16b11adaf033c10d4f6e3b"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905939",
+      "before": {
+        "record_id": "hostplant-905939",
+        "insect_id": "species-4945",
+        "plant_name": "オオハマボウ",
+        "plant_family": "アオイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-204-tominaga-1999 p. 76",
+        "notes": "幼虫の食草がオオハマボウ（アオイ科 Hibiscus tiliaceus）であることを確認"
+      },
+      "after": {
+        "record_id": "hostplant-905939",
+        "insect_id": "species-4945",
+        "plant_name": "オオハマボウ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-204-tominaga-1999 p. 76",
+        "notes": "幼虫の食草がオオハマボウ（アオイ科 Hibiscus tiliaceus）であることを確認"
+      },
+      "original": "具志頭村オオハマボウ葉の食痕と幼虫計10程度、飼育羽化",
+      "source": "蛾類通信204 PDF20",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-204-20.jpg",
+          "sha256": "a3501118f845dba7fa79797673fe24fd3f63272b232beff78e3f3fcfb3a318f7"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-906052",
+      "before": {
+        "record_id": "hostplant-906052",
+        "insect_id": "species-3187",
+        "plant_name": "イヌビワ",
+        "plant_family": "クワ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "吉安裕 (1989)",
+        "notes": "イヌビワ(Ficus erecta)の果実を食害することを確認"
+      },
+      "after": {
+        "record_id": "hostplant-906052",
+        "insect_id": "species-3187",
+        "plant_name": "イヌビワ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "吉安裕 (1989)",
+        "notes": "イヌビワ(Ficus erecta)の果実を食害することを確認"
+      },
+      "original": "野外イヌビワ果実を穿孔し摂食する幼虫、羽化",
+      "source": "蛾類通信156 PDF11",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-156-11.jpg",
+          "sha256": "3c580f5a05af1ee8110f1303a11dd547080b7058cf8bf2199d909315fcb08dde"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-906053",
+      "before": {
+        "record_id": "hostplant-906053",
+        "insect_id": "species-3040",
+        "plant_name": "コナギ",
+        "plant_family": "ミズアオイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "吉安裕 (1989)",
+        "notes": "コナギ(Monochoria vaginalis var. plantaginea)を食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-906053",
+        "insect_id": "species-3040",
+        "plant_name": "コナギ",
+        "plant_family": "ミズアオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "吉安裕 (1989)",
+        "notes": "コナギ(Monochoria vaginalis var. plantaginea)を食草として確認 / 原報は野外のコナギ上で幼虫を発見し、葉片を切り取って携帯巣を作ることを記載 / 摂食部位の直接記載はない"
+      },
+      "original": "水田コナギ葉を切り綴り巣、幼虫採集羽化、自然食性と明記",
+      "source": "蛾類通信156 PDF11",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-156-11.jpg",
+          "sha256": "3c580f5a05af1ee8110f1303a11dd547080b7058cf8bf2199d909315fcb08dde"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-906708",
+      "before": {
+        "record_id": "hostplant-906708",
+        "insect_id": "species-20645",
+        "plant_name": "フシグロ",
+        "plant_family": "ナデシコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1997)",
+        "notes": "フシグロ Silene firma（ナデシコ科）から幼虫を採集・飼育"
+      },
+      "after": {
+        "record_id": "hostplant-906708",
+        "insect_id": "species-20645",
+        "plant_name": "フシグロ",
+        "plant_family": "ナデシコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "小木広行 (1997)",
+        "notes": "フシグロ Silene firma（ナデシコ科）から幼虫を採集・飼育"
+      },
+      "original": "フサクビヨトウ幼虫フシグロ葉裏採集、飼育羽化、英文feeds on plant；部位は葉裏位置のみ",
+      "source": "蛾類通信193 PDF1–2",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-193-01.jpg",
+          "sha256": "c2177f3a970ee10dc651086185ca90234ef8fa1017998ac736673a6123e7750c"
+        },
+        {
+          "path": "/tmp/atlas07_c/re-ext-193-02.jpg",
+          "sha256": "aacb240706fbda7cde081cc358ac06993f23492548093b8bf244771b68d61867"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-906709",
+      "before": {
+        "record_id": "hostplant-906709",
+        "insect_id": "species-20650",
+        "plant_name": "カワラナデシコ",
+        "plant_family": "ナデシコ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1997)",
+        "notes": "カワラナデシコ Dianthus superbus（ナデシコ科）から幼虫を多数採集・飼育"
+      },
+      "after": {
+        "record_id": "hostplant-906709",
+        "insect_id": "species-20650",
+        "plant_name": "カワラナデシコ",
+        "plant_family": "ナデシコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "小木広行 (1997)",
+        "notes": "カワラナデシコ Dianthus superbus（ナデシコ科）から幼虫を多数採集・飼育"
+      },
+      "original": "シロオビヨトウ 野外カワラナデシコ幼虫、果実内種子のみ摂食、葉を食べないようだ。飼育羽化",
+      "source": "蛾類通信193 PDF1–2",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-193-01.jpg",
+          "sha256": "c2177f3a970ee10dc651086185ca90234ef8fa1017998ac736673a6123e7750c"
+        },
+        {
+          "path": "/tmp/atlas07_c/re-ext-193-02.jpg",
+          "sha256": "aacb240706fbda7cde081cc358ac06993f23492548093b8bf244771b68d61867"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913418",
+      "before": {
+        "record_id": "hostplant-913418",
+        "insect_id": "species-3905",
+        "plant_name": "テイカカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "竹内浩二・大林隆司 (1999)",
+        "notes": "テイカカズラ Trachelospermum asiaticum（キョウチクトウ科）から幼虫を採集"
+      },
+      "after": {
+        "record_id": "hostplant-913418",
+        "insect_id": "species-3905",
+        "plant_name": "テイカカズラ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新芽・新葉",
+        "life_stage": "幼虫",
+        "reference": "竹内浩二・大林隆司 (1999)",
+        "notes": "テイカカズラ Trachelospermum asiaticum（キョウチクトウ科）から幼虫を採集"
+      },
+      "original": "テイカカズラ新芽・新葉摂食明記、父島採集飼育羽化、出典JHJ205（203ではない）",
+      "source": "蛾類通信205 PDF12",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-205-12.jpg",
+          "sha256": "6381e3a125215f0e569dba1cf0c8ef592e902f987259428b5dcf30b273afde58"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905949",
+      "before": {
+        "record_id": "hostplant-905949",
+        "insect_id": "species-3373",
+        "plant_name": "クチナシ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "行徳直己 (1982)",
+        "notes": "クチナシ（Gardenia jasminoides、アカネ科）の実を寄主植物として確認 / 福岡県浮羽郡吉井町で採集"
+      },
+      "after": {
+        "record_id": "hostplant-905949",
+        "insect_id": "species-3373",
+        "plant_name": "クチナシ",
+        "plant_family": "アカネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "行徳直己 (1982)",
+        "notes": "クチナシ（Gardenia jasminoides、アカネ科）の実を寄主植物として確認 / 福岡県浮羽郡吉井町で採集"
+      },
+      "original": "野生クチナシ果実に幼虫食害と糞、採集羽化",
+      "source": "JHJ",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/newext-118-10.jpg",
+          "sha256": "1364bef630fc0647942d2dd1471e9db35be06bcea09d80c4ffcdedb0fdd07635"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905982",
+      "before": {
+        "record_id": "hostplant-905982",
+        "insect_id": "species-3790",
+        "plant_name": "フジマメ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "大野正男 (1985)",
+        "notes": "フジマメ（Dolichos lablab、マメ科）を食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-905982",
+        "insect_id": "species-3790",
+        "plant_name": "フジマメ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "大野正男 (1985)",
+        "notes": "フジマメ（Dolichos lablab、マメ科）を食草として確認"
+      },
+      "original": "栽培フジマメ葉摂食中の初齢幼虫、採集飼育羽化",
+      "source": "JHJ",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/newext-131-06.jpg",
+          "sha256": "3de048846c747d97d9d1d390f4b407c2df9226089c6578bf015106a58cebe239"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913281",
+      "before": {
+        "record_id": "hostplant-913281",
+        "insect_id": "species-3346",
+        "plant_name": "キョウチクトウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "中村正直 (1982)",
+        "notes": "キョウチクトウ（Nerium indicum、キョウチクトウ科）の花を食害する新害虫として記録"
+      },
+      "after": {
+        "record_id": "hostplant-913281",
+        "insect_id": "species-3346",
+        "plant_name": "キョウチクトウ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花・蕾",
+        "life_stage": "幼虫",
+        "reference": "中村正直 (1982)",
+        "notes": "キョウチクトウ（Nerium indicum、キョウチクトウ科）の花を食害する新害虫として記録"
+      },
+      "original": "キョウチクトウ花・蕾に糸を掛け住み食害、飼育羽化。葉食否定",
+      "source": "JHJ",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/newext-118-10.jpg",
+          "sha256": "1364bef630fc0647942d2dd1471e9db35be06bcea09d80c4ffcdedb0fdd07635"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905950",
+      "before": {
+        "record_id": "hostplant-905950",
+        "insect_id": "species-5403",
+        "plant_name": "ナシ属",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-118-p291-sugi",
+        "notes": "Pyrus（ナシ属、バラ科）につくことを確認 / 長野県開田村で野生のPyrusから終齢幼虫を発見"
+      },
+      "after": {
+        "record_id": "hostplant-905950",
+        "insect_id": "species-5403",
+        "plant_name": "ナシ属",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-118-p291-sugi",
+        "notes": "Pyrus（ナシ属、バラ科）につくことを確認 / 長野県開田村で野生のPyrusから終齢幼虫を発見"
+      },
+      "original": "野生ナシ属より終齢幼虫1、蛹化死亡、英文feed、植物種未同定",
+      "source": "蛾類通信118 PDF11",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-118-11.jpg",
+          "sha256": "5bdb5f1d25b10eddf572d8f4a9fdfbaef8c34b3bf087502d99c4f309d78a9c88"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913280",
+      "before": {
+        "record_id": "hostplant-913280",
+        "insect_id": "species-5397",
+        "plant_name": "イワシモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-118-p286-sugi",
+        "notes": "Spiraea nipponica Maxim（イワシモツケ、バラ科）を食草として確認 / 長野県白馬村で終齢幼虫5頭を採取"
+      },
+      "after": {
+        "record_id": "hostplant-913280",
+        "insect_id": "species-5397",
+        "plant_name": "イワシモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-118-p286-sugi",
+        "notes": "Spiraea nipponica Maxim（イワシモツケ、バラ科）を食草として確認 / 長野県白馬村で終齢幼虫5頭を採取"
+      },
+      "original": "白馬村自然林シモツケ野生株5終齢幼虫、英文feeding",
+      "source": "蛾類通信118 PDF6",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-118-06.jpg",
+          "sha256": "4abeaf55229cd90ef0f1811f2f367cf4dffbc8e4f2e83b924b950a3a5344f87c"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905988",
+      "before": {
+        "record_id": "hostplant-905988",
+        "insect_id": "species-3131",
+        "plant_name": "ゴマナ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "富樫一次 (1985)",
+        "notes": "ゴマナ（Aster glehnii hondoensis）を食草として確認、本種の食草としては初記録"
+      },
+      "after": {
+        "record_id": "hostplant-905988",
+        "insect_id": "species-3131",
+        "plant_name": "ゴマナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "富樫一次 (1985)",
+        "notes": "ゴマナ（Aster glehnii hondoensis）を食草として確認、本種の食草としては初記録"
+      },
+      "original": "ゴマナ茎先端部葉間を綴り群棲食害、羽化複数",
+      "source": "蛾類通信132 PDF13–14",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-132-13.jpg",
+          "sha256": "6c4bd40692b17ee187e9e3c7035cf5f3f6e852c4843e6324cce101ceebebdcce"
+        },
+        {
+          "path": "/tmp/atlas07_c/re-ext-132-14.jpg",
+          "sha256": "db536b275743d2b312e59fdf99e59630775fdb20fa7f723be3b5df7952a901c0"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905989",
+      "before": {
+        "record_id": "hostplant-905989",
+        "insect_id": "species-5587",
+        "plant_name": "ヤクシソウ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "富樫一次 (1985)",
+        "notes": "ヤクシソウ（Youngia denticulata）を食草として確認、野外における食草としては初記録"
+      },
+      "after": {
+        "record_id": "hostplant-905989",
+        "insect_id": "species-5587",
+        "plant_name": "ヤクシソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "富樫一次 (1985)",
+        "notes": "ヤクシソウ（Youngia denticulata）を食草として確認、野外における食草としては初記録"
+      },
+      "original": "英文field larvae fed on foliage、羽化",
+      "source": "蛾類通信132 PDF15",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-132-15.jpg",
+          "sha256": "86e0d2c72e417992350259e10c3583f9136e3a7c530247cdfdc54129ec6e7083"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-905999",
+      "before": {
+        "record_id": "hostplant-905999",
+        "insect_id": "species-4199",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-135-sato-1986 p. 154",
+        "notes": "幼虫の食草はヨモギ属（Artemisia）のみ、ヨモギ属に固有であることが判明"
+      },
+      "after": {
+        "record_id": "hostplant-905999",
+        "insect_id": "species-4199",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-135-sato-1986 p. 154",
+        "notes": "野外でヨモギ（Artemisia princeps）への寄生を確認し、飼育でもヨモギを使用 / 他の供試植物を摂食しなかったため、著者はヨモギ属に特異的であると考察"
+      },
+      "original": "野外ヨモギA.princeps幼虫・飼育摂食、他植物拒食、属全種確認ではない",
+      "source": "蛾類通信135 PDF5,10",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-135-05.jpg",
+          "sha256": "468ebc94de4cfa6664693c25b91cc70b009883062f58d5f1e3ce8f9bbdf06ed3"
+        },
+        {
+          "path": "/tmp/atlas07_c/re-ext-135-10.jpg",
+          "sha256": "011d35ccd6dc8acb088cde11fdea4df009ad543e0a6e62d5238bf13118959b30"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-907336",
+      "before": {
+        "record_id": "hostplant-907336",
+        "insect_id": "species-5628",
+        "plant_name": "メヒシバ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "船越 (1989)",
+        "notes": "エノコログサ、メヒシバを摂食することを確認"
+      },
+      "after": {
+        "record_id": "hostplant-907336",
+        "insect_id": "species-5628",
+        "plant_name": "メヒシバ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "船越 (1989)",
+        "notes": "エノコログサ、メヒシバを摂食することを確認"
+      },
+      "original": "メヒシバとエノコログサを与え双方幼虫摂食、飼育羽化。個別部位断定なし",
+      "source": "蛾類通信152 PDF1",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-152-01.jpg",
+          "sha256": "612cb47bb786fcca8420052a1ddb1ce515e3b45a0cecf5b282e0a308a19af49b"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913327",
+      "before": {
+        "record_id": "hostplant-913327",
+        "insect_id": "species-5980",
+        "plant_name": "アキタブキ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-136-ogi-1986-hydraecia p. 168",
+        "notes": "アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-913327",
+        "insect_id": "species-5980",
+        "plant_name": "アキタブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "根",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-136-ogi-1986-hydraecia p. 168",
+        "notes": "アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認"
+      },
+      "original": "野外アキタブキ根から幼虫、外部から穿孔し根内部摂食、飼育羽化",
+      "source": "蛾類通信136 PDF8",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-136-08.jpg",
+          "sha256": "6e2b3694e80541ece8e4616d88005a1149f687a467547cad877c2d0e558dfb6f"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913328",
+      "before": {
+        "record_id": "hostplant-913328",
+        "insect_id": "species-5980",
+        "plant_name": "ハンゴンソウ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-136-ogi-1986-hydraecia p. 168",
+        "notes": "アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-913328",
+        "insect_id": "species-5980",
+        "plant_name": "ハンゴンソウ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-136-ogi-1986-hydraecia p. 168",
+        "notes": "アキタブキ（Petasites japonicus var. giganteus、キク科）、ハンゴンソウ（Senecio cannabifolius、キク科）を食草として確認"
+      },
+      "original": "ハンゴンソウ食草明記、英文also injures、部位条件はアキタブキ記述を移さない",
+      "source": "蛾類通信136 PDF8",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-136-08.jpg",
+          "sha256": "6e2b3694e80541ece8e4616d88005a1149f687a467547cad877c2d0e558dfb6f"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-913354",
+      "before": {
+        "record_id": "hostplant-913354",
+        "insect_id": "species-5628",
+        "plant_name": "エノコログサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "船越 (1989)",
+        "notes": "エノコログサ、メヒシバを摂食することを確認"
+      },
+      "after": {
+        "record_id": "hostplant-913354",
+        "insect_id": "species-5628",
+        "plant_name": "エノコログサ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "船越 (1989)",
+        "notes": "エノコログサ、メヒシバを摂食することを確認"
+      },
+      "original": "エノコログサ葉で産卵、メヒシバとエノコログサ与え双方幼虫摂食、飼育羽化",
+      "source": "蛾類通信152 PDF1",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/re-ext-152-01.jpg",
+          "sha256": "612cb47bb786fcca8420052a1ddb1ce515e3b45a0cecf5b282e0a308a19af49b"
+        }
+      ]
+    }
+  ],
+  "preserved_independent_rows": [
+    {
+      "record_id": "hostplant-001264",
+      "insect_id": "species-3905",
+      "plant_name": "テイカカズラ",
+      "plant_family": "キョウチクトウ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "host-guide-audit-20261204-z1-bizia-lablab",
+      "insect_id": "species-3790",
+      "plant_name": "フジマメ",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003151",
+      "insect_id": "species-5397",
+      "plant_name": "イワシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003465",
+      "insect_id": "species-5587",
+      "plant_name": "ヤクシソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "host-flower-2008-later-no513-001",
+      "insect_id": "species-5587",
+      "plant_name": "ヤクシソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0016",
+      "insect_id": "species-4199",
+      "plant_name": "ヨモギ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": "採卵飼育 / 野外寄主は未確認"
+    },
+    {
+      "record_id": "hostplant-004025",
+      "insect_id": "species-5980",
+      "plant_name": "アキタブキ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004026",
+      "insect_id": "species-5980",
+      "plant_name": "ハンゴンソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003553",
+      "insect_id": "species-5628",
+      "plant_name": "エノコログサ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    }
+  ],
+  "scope": "22 unique directly checked source row conditions only; preserve all taxon and plant attribution and citations; source caveats in notes retained."
+}

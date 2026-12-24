@@ -625,17 +625,21 @@ img[loading="lazy"] {
   touch-action: pan-y !important;
 }
 
-/* 個別ページの静的HTMLの本文の写し（アプリの画面が描けるまでの表示。components/RouteLoadingFallback）。
-   植物ページでは数千pxになるため、読み込み中の再計算が重くならないよう、
-   画面外の区切りの描画を省き、外の変化の影響を本文の中へ広げない */
-[data-prerendered-snapshot] {
-  contain: layout style paint;
+/* スマホで「図を動かす」を押している間だけ、1本指のドラッグとピンチを図に渡す */
+.food-web-graph-touch.food-web-graph-touch--active,
+.food-web-graph-touch.food-web-graph-touch--active canvas {
+  touch-action: none !important;
 }
 
-[data-prerendered-snapshot] section {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 600px;
-  backdrop-filter: none;
+/* Extended records and sources are also available to readers without JavaScript. */
+.profile-supplement {
+  @apply mx-auto max-w-7xl space-y-4 px-4 py-6 text-ink sm:px-6 lg:px-8;
+}
+.profile-supplement summary {
+  @apply cursor-pointer font-semibold;
+}
+.profile-supplement a {
+  @apply text-emerald-700 underline dark:text-emerald-300;
 }
 
 /* ページの画面を描いた瞬間に写しを隠す。写しの片付け（DOMから外す）は描画の後に回すため、

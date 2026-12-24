@@ -1,3 +1,4 @@
+import { winterNoteRecheck } from './lib/winterNoteRecheck.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,7 +35,8 @@ const readCsv = (filePath) => {
   return parsed.data;
 };
 
-const auditRows = readCsv(AUDIT_PATH);
+const source = fs.readFileSync(NOTES_PATH, 'utf-8');
+const auditRows = winterNoteRecheck(ROOT, 'ecology', readCsv(AUDIT_PATH), source);
 const auditById = new Map();
 
 auditRows.forEach((row) => {
@@ -72,7 +74,6 @@ auditRows.forEach((row) => {
   auditById.set(recordId, row);
 });
 
-const source = fs.readFileSync(NOTES_PATH, 'utf-8');
 const hasBom = source.charCodeAt(0) === 0xfeff;
 const body = hasBom ? source.slice(1) : source;
 const recordEntries = splitCsvRecordsWithDelimiters(body);
@@ -148,5 +149,5 @@ auditById.forEach((audit, recordId) => {
 const updated = `${hasBom ? '\ufeff' : ''}${output
   .map(({ record, delimiter }) => `${record}${delimiter}`)
   .join('')}`;
-fs.writeFileSync(NOTES_PATH, updated, 'utf-8');
+if (updated !== source) fs.writeFileSync(NOTES_PATH, updated, 'utf-8');
 console.log(`[kiriga-ecology-audit] applied ${auditRows.length} PDF-audited decisions to normalized_data/general_notes.csv`);

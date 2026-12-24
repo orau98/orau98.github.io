@@ -2,12 +2,14 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import * as esbuild from 'esbuild';
+import { matchPath } from 'react-router-dom';
 import { INSECT_COLLECTION_KEYS } from '../../src/utils/siteTaxonomy.js';
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const fixtureData = {
   ...Object.fromEntries(INSECT_COLLECTION_KEYS.map((key) => [key, [{ id: key, name: key }]])),
   hostPlants: { テスト植物: [...INSECT_COLLECTION_KEYS] },
   flowerVisitPlants: { 花: ['moths'] },
+  deadLeafPlants: { ピラカンサ類: ['moths'] },
   plantDetails: { テスト植物: { family: 'ブナ科' } },
 };
 const counts = { ...Object.fromEntries(INSECT_COLLECTION_KEYS.map((key) => [key, 1])), hostPlants: 1 };
@@ -18,6 +20,7 @@ const files = new Map([
   ['hostplants.json', fixtureData.hostPlants],
   ['plant-details-lite.json', fixtureData.plantDetails],
   ['flower-visit-plants.json', fixtureData.flowerVisitPlants],
+    ['dead-leaf-plants.json', fixtureData.deadLeafPlants],
   ...INSECT_COLLECTION_KEYS.flatMap((key) => [
     [key + '.json', fixtureData[key]],
     ['catalog/' + key + '.json', fixtureData[key].map((row) => ({ ...row, _detail: false }))],
@@ -40,6 +43,7 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
   const noop = () => {};
   const state = {
     location,
+    matchPath,
     cache,
     React: {
       createElement: (type, props, ...children) => ({ type, props: props || {}, children }),
@@ -56,6 +60,18 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
         const n = index++;
         if (!(n in hooks)) hooks[n] = { current: initial };
         return hooks[n];
+      },
+      useCallback(callback, deps) {
+        const n = index++;
+        const prev = hooks[n];
+        if (!prev || !deps || !prev.deps || deps.length !== prev.deps.length || deps.some((x, k) => !Object.is(x, prev.deps[k]))) {
+          hooks[n] = { callback, deps };
+        }
+        return hooks[n].callback;
+      },
+      useSyncExternalStore(subscribe, getSnapshot) {
+        state.React.useEffect(() => subscribe(() => { dirty = true; }), [subscribe]);
+        return getSnapshot();
       },
       useEffect(effect, deps) {
         const n = index++;
@@ -84,8 +100,8 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
     },
   };
   const exact = {
-    react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef}=R;',
-    'react-router-dom': 'export const Routes="Routes", Route="Route"; export const matchPath=()=>null; export const useLocation=()=>globalThis.PROBE.location; export const useNavigationType=()=>"POP";',
+    react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef,useSyncExternalStore}=R;',
+    'react-router-dom': 'export const Routes="Routes", Route="Route", Navigate="Navigate"; export const matchPath=globalThis.PROBE.matchPath; export const useLocation=()=>globalThis.PROBE.location; export const useNavigationType=()=>"POP";',
     './utils/logger': 'export default {debug(){},warn(){},error(){}};',
     './utils/lazyWithRetry': 'export default function lazy(){return "LazyComponent"}',
     './services/datasetCache': 'export const loadDatasetFromCache=async()=>globalThis.PROBE.cache; export const saveDatasetToCache=async()=>{};',
@@ -138,6 +154,7 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
   await settle();
   return {
     requests, failed, route, settle,
+    redirect: () => tree?.type === 'Navigate' ? tree.props : null,
     hasAlert: () => nodes(tree).some((node) => node.props.role === 'alert'),
     async retry() {
       const button = nodes(tree).find((node) => node.type === 'button' && node.children.includes('再読み込み'));

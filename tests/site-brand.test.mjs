@@ -10,15 +10,15 @@ const pngSize = (buffer) => {
   return [buffer.readUInt32BE(16), buffer.readUInt32BE(20)];
 };
 
-test('C1 icon exports have their declared dimensions and a self-contained SVG', () => {
-  assert.deepEqual(pngSize(read('assets/brand/logo-c1-source.png')), [1254, 1254]);
+test('leaf icon exports have their declared dimensions and a self-contained SVG', () => {
   for (const size of [48, 192, 512]) {
     assert.deepEqual(pngSize(read(`public/favicon-${size}.png`)), [size, size]);
   }
   assert.deepEqual(pngSize(read('public/apple-touch-icon.png')), [180, 180]);
-  const embedded = text('public/favicon.svg').match(/href="data:image\/png;base64,([^"]+)"/);
-  assert.ok(embedded, 'SVG must embed the C1 artwork rather than reference another URL');
-  assert.deepEqual(Buffer.from(embedded[1], 'base64'), read('public/favicon-192.png'));
+  const svg = text('public/favicon.svg');
+  assert.match(svg, /<path fill="#F5F0E4"/);
+  assert.match(svg, /<rect [^>]*fill="#22584B"/);
+  assert.doesNotMatch(svg, /href=|<image|gradient/i);
 });
 
 test('ICO contains valid 16/32/48px PNG frames', () => {
@@ -52,7 +52,7 @@ test('entry and manifest invalidate the old icon URLs consistently', () => {
   }
 });
 
-test('React and both static generators share C1 instead of the old inline mark', () => {
+test('React and both static generators share leaf instead of the old inline mark', () => {
   assert.equal(SITE_LOGO_SRC, `/favicon-192.png?v=${SITE_ICON_VERSION}`);
   const header = text('src/components/Header.jsx');
   assert.ok(header.includes('src={SITE_LOGO_SRC}'));

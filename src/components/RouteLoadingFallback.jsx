@@ -7,8 +7,6 @@ import {
   subscribePrerenderedSnapshot,
 } from '../utils/prerenderedSnapshot';
 
-const getServerSnapshot = () => null;
-
 /**
  * 個別ページ（昆虫・植物）のデータや画面のJSを待つ間の表示。
  * 最初に開いたページでは、静的HTMLの本文の写し（components/PrerenderedSnapshot）が
@@ -19,7 +17,7 @@ const RouteLoadingFallback = ({ showSkeleton = true }) => {
   const snapshot = useSyncExternalStore(
     subscribePrerenderedSnapshot,
     getPrerenderedSnapshot,
-    getServerSnapshot,
+    getPrerenderedSnapshot,
   );
   if (snapshot && normalizeSnapshotPath(pathname) === snapshot.path) return null;
   return showSkeleton ? <DetailSkeleton /> : null;

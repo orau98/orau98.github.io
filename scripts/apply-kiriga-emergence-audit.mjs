@@ -1,3 +1,4 @@
+import { winterNoteRecheck } from './lib/winterNoteRecheck.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -71,7 +72,6 @@ const parseCsv = (filePath) => {
 const auditRows = parseCsv(AUDIT_PATH);
 const auditIds = new Set();
 const insectIds = new Set();
-const auditByInsectId = new Map();
 const replacementIds = new Map();
 
 for (const audit of auditRows) {
@@ -93,7 +93,6 @@ for (const audit of auditRows) {
   }
   if (audit.taxon_scope !== 'species_account') throw new Error(`Unexpected taxon scope for ${auditId}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(audit.reviewed_on || '')) throw new Error(`Invalid review date for ${auditId}`);
-  auditByInsectId.set(insectId, audit);
   for (const recordId of (audit.replaced_record_ids || '').split(';').map((value) => value.trim()).filter(Boolean)) {
     if (replacementIds.has(recordId)) throw new Error(`Replacement record_id appears twice: ${recordId}`);
     replacementIds.set(recordId, insectId);
@@ -118,6 +117,8 @@ if (PDF_PATH && sha256File(PDF_PATH) !== PDF_SHA256) {
 }
 
 const source = fs.readFileSync(NOTES_PATH, 'utf-8');
+const appliedAudits = winterNoteRecheck(ROOT, 'emergence', auditRows, source);
+const appliedByInsect = new Map(appliedAudits.map((row) => [row.insect_id, row]));
 const hasBom = source.charCodeAt(0) === 0xfeff;
 const body = hasBom ? source.slice(1) : source;
 const entries = splitCsvRecordsWithDelimiters(body);
@@ -146,7 +147,7 @@ for (const entry of entries.slice(1)) {
   const insectId = (row[indexes.insect_id] || '').trim();
   const reference = (row[indexes.reference] || '').trim();
   const noteType = (row[indexes.note_type] || '').trim();
-  const audit = auditByInsectId.get(insectId);
+  const audit = appliedByInsect.get(insectId);
   const appliedRecordId = audit ? `note-${audit.audit_id}` : '';
 
   if (audit && recordId === appliedRecordId) {
@@ -181,7 +182,7 @@ for (const [recordId, insectId] of replacementIds) {
 
 const delimiter = entries.findLast((entry) => entry.delimiter)?.delimiter || '\r\n';
 let added = 0;
-for (const audit of auditRows) {
+for (const audit of appliedAudits) {
   if (seenAppliedIds.has(audit.insect_id)) continue;
   const appliedRecordId = `note-${audit.audit_id}`;
   if (allRecordIds.has(appliedRecordId)) {
@@ -211,7 +212,7 @@ for (const row of finalParsed.data) {
   }
   finalIds.add(row.record_id);
 }
-for (const audit of auditRows) {
+for (const audit of appliedAudits) {
   const finalRow = finalParsed.data.find((row) => row.record_id === `note-${audit.audit_id}`);
   if (
     !finalRow

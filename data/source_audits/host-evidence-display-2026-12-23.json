@@ -1,0 +1,807 @@
+[
+  {
+    "id": "hostplant-000217",
+    "seg": "その表面で羽化殻が確認されている",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-000228",
+    "seg": "フクロウの巣や鳥類のペリットなどから発生する",
+    "decision": "hide"
+  },
+  {
+    "id": "hostplant-004285",
+    "seg": "ヒノキを与えて飼育し、翌春に1雌が羽化",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-004779",
+    "seg": "3–4齢幼虫にオガタマノキを給餌し、蛹化・羽化した記録（白水2006 p.28）",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-004790",
+    "seg": "3–4齢幼虫にタイサンボクを給餌し、蛹化・羽化した記録（白水2006 p.28）",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-004802",
+    "seg": "羽化までの成育は確認されていない（白水2006 p.29）",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-005613",
+    "seg": "自然状態の幼虫が確認され、羽化例もあるが、良好な食草ではない（白水2006 p.147）",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-005852",
+    "seg": "越冬後幼虫が食べる植物として記載があり、代用食にもなる（白水2006 p.183）",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-005888",
+    "seg": "産卵例があり、カラムシで飼育し羽化したが成育不良で6齢になった（白水2006 p.185）",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-090009",
+    "seg": "幼虫はコナラの堅果に潜り、5月に羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905903",
+    "seg": "北海道苫小牧で幼虫を採集、飼育により羽化",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905904",
+    "seg": "福岡県甘木市でイチイガシ（Quercus gilva）から幼虫を採集して飼育・羽化を確認した",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905905",
+    "seg": "福岡県浮羽郡で幼虫を採集、飼育により羽化",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905906",
+    "seg": "石川県加賀白山で幼虫を採集、飼育により羽化",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905907",
+    "seg": "石川県中宮温泉で幼虫を採集、飼育により羽化",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905973",
+    "seg": "アベマキ（Quercus variabilis）を食草として確認、羽化成功",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-905986",
+    "seg": "大発生、奄美大島で初記録",
+    "decision": "hide"
+  },
+  {
+    "id": "hostplant-906022",
+    "seg": "稈内で越冬し、翌春蛹化・羽化",
+    "decision": "hold"
+  },
+  {
+    "id": "hostplant-906041",
+    "seg": "キオン（Senecio nemorensis）より幼虫を得て飼育羽化させた",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-906062",
+    "seg": "熊本県での幼虫採集・羽化成功",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-907286",
+    "seg": "沖縄島でイソヤマアオキから飼育羽化した個体に基づく記録",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-908220",
+    "seg": "ヤマブドウ上の幼虫を飼育し翌年に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-909964",
+    "seg": "2008年6月富山市五福の大学構内で発生・加害",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913218",
+    "seg": "幼虫はミズナラを食べ，卵で越冬した",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913276",
+    "seg": "北海道においてもヒルガオを食草として土着発生",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913282",
+    "seg": "飼育すると蛹で越冬し、翌春に羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913302",
+    "seg": "平塚市高麗山でヌスビトハギから幼虫を採集し、飼育して羽化を確認した",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913355",
+    "seg": "シャクAnthriscus sylestris subsp. aemulaより幼虫を採集し、飼育羽化させた",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913383",
+    "seg": "幼虫がノイバラで飼育され羽化確認",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913388",
+    "seg": "飼育初期はコンロンカを摂食し、その後ヘクソカズラに切り替えて羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913390",
+    "seg": "ヒラドツツジ Rhododendron sp. からの発生を新記録",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913397",
+    "seg": "ヌルデ Rhus javanica から終齢幼虫を採集しホソバスズメの羽化を確認",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-913409",
+    "seg": "アキグミ Elaeagnus umbellata から終齢幼虫を採集、羽化を確認",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-PDFAUDIT-20260710-0046",
+    "seg": "孵化幼虫の給餌試験で羽化まで到達",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-ZUKAN4-P086155-0364",
+    "seg": "日本で羽化した個体を本種と同定",
+    "decision": "hold"
+  },
+  {
+    "id": "host-ok23-20260711-0012",
+    "seg": "幼虫を採集し、飼育羽化した最初の食草記録",
+    "decision": "show"
+  },
+  {
+    "id": "host-ok23-20260711-0013",
+    "seg": "幼虫を採集し、飼育羽化した最初の食草記録",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-003",
+    "seg": "兵庫県高砂でクズから得た幼虫を飼育して羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-005",
+    "seg": "兵庫県高砂で採集し、1971年10月に飼育下で羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-006",
+    "seg": "飼育した成虫は1968年4月24日に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-007",
+    "seg": "兵庫県船越と笠形山で採集した幼虫を飼育して羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-008",
+    "seg": "兵庫県高砂で採集した幼虫を飼育して羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-010",
+    "seg": "飼育した成虫は1963年7月27日に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-011",
+    "seg": "兵庫県船越と笠形山で採集した幼虫を飼育し、1964年7月に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-012",
+    "seg": "飼育した成虫は1965年7月26日に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-013",
+    "seg": "飼育した成虫は1965年8月と1966年5月に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-014",
+    "seg": "兵庫県高砂で採集した幼虫を飼育して羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-015",
+    "seg": "兵庫県高砂で採集した幼虫を飼育し、1969年8月と1971年7月に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-016",
+    "seg": "兵庫県高砂で採集した幼虫を飼育し、1975年7月12〜15日に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-017",
+    "seg": "兵庫県高砂で採集した幼虫を飼育し、1976年8〜9月に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-018",
+    "seg": "兵庫県高砂で採集した幼虫を飼育し、1964年6月に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-023",
+    "seg": "飼育羽化した雌雄の標本写真が掲載されている",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-024",
+    "seg": "両地点で飼育羽化を確認",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-027",
+    "seg": "羽化には至らなかった",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-028",
+    "seg": "その後に袋がけ飼育し、羽化を確認した例がある",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-029",
+    "seg": "淡路島でススキを与え、飼育で羽化まで確認",
+    "decision": "show"
+  },
+  {
+    "id": "host-society-journals-20261124-030",
+    "seg": "淡路島でジュズダマを与え、室内の飼育箱や袋がけで羽化まで確認",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-003",
+    "seg": "芽の基部の卵が越冬し、春に孵化",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-004",
+    "seg": "芽の基部で卵越冬",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-007",
+    "seg": "野外採卵と室内採卵の両群をヤハズソウで飼育し、全幼虫期を経て羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-007",
+    "seg": "ミヤコグサ区より蛹・羽化成虫が小さかった（該当頁 19、21–23）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-009",
+    "seg": "既知食草を使った対照区で幼虫を飼育し、成虫羽化まで記録（該当頁 21–23）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-010",
+    "seg": "1966年6月に食痕と羽化後の蛹殻を発見",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-010",
+    "seg": "成虫の羽化を直接目撃した記録ではない（該当頁 1）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-011",
+    "seg": "1966年春の別試行では羽化を記録",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-012",
+    "seg": "この記事の当該記録には羽化確認なし（該当頁 1）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-013",
+    "seg": "持ち帰った幼虫の羽化を記録（該当頁 72–73）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-027",
+    "seg": "羽化した成虫で同定した（該当頁 42）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-030",
+    "seg": "この植物から飼育した成虫3頭が1992年6月9～11日に羽化（該当頁 264、267）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-031",
+    "seg": "この植物から飼育した成虫1頭が1992年6月9日に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-037",
+    "seg": "同じ場所・植物に由来する成虫3頭が1993年6月3～5日に羽化（該当頁 265–266、268、図1–3）",
+    "decision": "show"
+  },
+  {
+    "id": "host-ndl-literature-20261125-038",
+    "seg": "この植物に由来する成虫3頭が1991年5月24日に羽化",
+    "decision": "show"
+  },
+  {
+    "id": "host-shirouzu-audit-20261125-015",
+    "seg": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）",
+    "decision": "show"
+  },
+  {
+    "id": "host-shirouzu-audit-20261125-016",
+    "seg": "全幼虫期の飼育が可能で摂食も良好だが、羽化成虫は野外のものより一回り小さい（白水2006 p.53）",
+    "decision": "show"
+  },
+  {
+    "id": "host-shirouzu-audit-20261125-101",
+    "seg": "全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）",
+    "decision": "show"
+  },
+  {
+    "id": "host-shirouzu-audit-20261125-102",
+    "seg": "全幼虫期を飼育できる場合があるものの成虫まで成育する個体は少なく、羽化成虫はハンノキ類による飼育より小型（白水2006 p.117）",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-015",
+    "seg": "飼育した幼虫は5月に羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-026",
+    "seg": "北海道札幌市清田区有明で採集された Salix schwerinii から正基準標本が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-057",
+    "seg": "原著の表1に採集日と羽化日を掲載",
+    "decision": "hide"
+  },
+  {
+    "id": "host-literature-20261201-058",
+    "seg": "原著の表1に採集日と羽化日を掲載",
+    "decision": "hide"
+  },
+  {
+    "id": "host-literature-20261201-072",
+    "seg": "羽化に至らず、幼虫のDNAバーコードで種を同定した（LC852877）",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-075",
+    "seg": "一部を飼育し、羽化成虫の交尾器で同定した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-076",
+    "seg": "福岡県嘉麻市でナチシダ（Pteris wallichiana）の胞子を食べる幼虫を2024年10月に採集し、11月に成虫の羽化を確認",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-077",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-078",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-079",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "hold"
+  },
+  {
+    "id": "host-literature-20261201-080",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-081",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-082",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-083",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-084",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-085",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-086",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-087",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-088",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-089",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-090",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-091",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-092",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-093",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature-20261201-094",
+    "seg": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-003",
+    "seg": "鳥取市でフユイチゴ Rubus buergeri からヨツメノメイガの幼虫を採集し、羽化した成虫を確認しました",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-009",
+    "seg": "川崎市の生田緑地で、シラカシのどんぐりの殻斗を食べるマルモンヒメアオシャクの終齢幼虫を採集し、羽化まで飼育しました",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-010",
+    "seg": "飼育中の3月に新芽を食べ始め、5月14日に羽化しました",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-011",
+    "seg": "同じ樹種を与えて飼育し、羽化を確認しました",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-012",
+    "seg": "川崎市の生田緑地でマテバシイのひこばえの新芽をつづった終齢幼虫2個体を採集し、マエシロモンキノカワガの羽化を確認しました",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-026",
+    "seg": "大阪府大阪狭山市でオオベニシダ Dryopteris hondoensis の小羽片から幼虫を採集し、翌年3～4月に10個体が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-027",
+    "seg": "8月に成虫2個体が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-032",
+    "seg": "奈良県曽爾村の蛹から正基準標本が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-033",
+    "seg": "奄美大島大和村国直で得た蛹から成虫が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-034",
+    "seg": "奄美大島大和村国直で得た蛹から成虫が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-041",
+    "seg": "埼玉県と長崎県対馬で Ligustrum japonicum の幼虫・蛹を採集し、羽化した成虫を調べた",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-042",
+    "seg": "北海道上富良野で Cornus controversa から蛹を採集し、羽化した雌2頭を調べた",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-043",
+    "seg": "奈良県曽爾村で採集した幼虫から正基準標本が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-053",
+    "seg": "Quercus acuta の幼虫を採集し、2018年12月に雄が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-056",
+    "seg": "Quercus serrata から2017年と2018年に成虫が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-066",
+    "seg": "船木山で採集した菌からも羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-067",
+    "seg": "父島と媒島で採集した白色のタマチョレイタケ科菌類から成虫が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-080",
+    "seg": "和歌山県海南市でカワウソタケ Inonotus mikadoi から採集した幼虫が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-081",
+    "seg": "鹿児島県垂水市のカワラタケ Trametes versicolor から成虫が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-082",
+    "seg": "福岡県みやこ町で採集したミイロアミタケ Daedaleopsis purpurea から成虫3個体が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-096",
+    "seg": "新鮮な稈を与えて飼育し、羽化した雄2頭と雌2頭をテンオビヨトウと同定した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-097",
+    "seg": "著者は同じ1本の木で両種の発生を記録し、幼虫の写真を掲載した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-098",
+    "seg": "著者は同じ1本の木で両種の発生を記録し、幼虫の写真を掲載した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-114",
+    "seg": "2000年3月に孵化した累代飼育の第3世代にスズメノカタビラを与え、同年5月に成虫の羽化を確認した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-115",
+    "seg": "成虫が羽化し、交尾と次世代の孵化も記録された",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-117",
+    "seg": "2001年6月29日、著者が栽培していた鉢植えのデリスに雌が産卵し、幼虫が新芽を食べて羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-142",
+    "seg": "静岡県天城山のヒサカキ枯木から1968年5月に雌雄が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-literature2-20261201-143",
+    "seg": "藤村コレクションの標本ラベルによると、奄美から運ばれたヘゴ（原報ではヘゴノキ、Cyathea spinulosa）から1955年3月に横浜で雄1個体が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-micro-20261201-05",
+    "seg": "西表島で2019年6月26日に幼虫を採集し、7月22日に雌が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-micro-20261201-08",
+    "seg": "沖縄島で2017年8月11日に幼虫を採集し、8月29日に雌が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-micro-20261201-10",
+    "seg": "2005年7月25日に雌が羽化した",
+    "decision": "show"
+  },
+  {
+    "id": "host-guide-audit-20261204-z3-prays-syringa",
+    "seg": "中国で羽化が確認された",
+    "decision": "hold"
+  },
+  {
+    "id": "host-inoue-shinkaji-1989-hosts-h032-obaibota",
+    "seg": "蛹化・羽化は未確認",
+    "decision": "show"
+  },
+  {
+    "id": "host-tuda-et-al-2001-amorpha-h360-itachihagi",
+    "seg": "1999年は莢を入れた紙袋を屋外に置いて羽化を記録",
+    "decision": "show"
+  },
+  {
+    "id": "hostplant-900855",
+    "seg": "東京の市街地では植え込みのツゲ類に多く発生する",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902415",
+    "seg": "秋に移住して卵態越冬し、翌春に大繁殖する",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902425",
+    "seg": "コロニーは大きくしばしば大発生となる",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902426",
+    "seg": "コロニーは大きくしばしば大発生となる",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902427",
+    "seg": "コロニーは大きくしばしば大発生となる",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902428",
+    "seg": "コロニーは大きくしばしば大発生となる",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902442",
+    "seg": "コロニーは大きく、大発生する",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-902443",
+    "seg": "コロニーは大きく、大発生する",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-906022",
+    "seg": "マコモ(Zizania latifolia)での越冬態と蛹化習性を報告",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-906023",
+    "seg": "幼虫は蛹で越冬",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "hostplant-aphid-guide-a113-species-21350-04",
+    "seg": "秋に移住して卵態越冬し、翌春に大繁殖する",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature-recheck-20261125-010",
+    "seg": "北海道後志地方で発生",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-083",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-084",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-085",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-086",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-087",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-088",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-089",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-090",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-091",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-092",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-093",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-094",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-literature2-20261201-095",
+    "seg": "1987年6月、鹿児島県垂水市の高隈演習林で幼虫が大発生した",
+    "decision": "legacy-hide"
+  },
+  {
+    "id": "host-sugi1987-p212-05-1",
+    "seg": "群馬県でニセハルタギンガと同じ木に発生",
+    "decision": "legacy-hide"
+  }
+]

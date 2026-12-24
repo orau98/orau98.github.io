@@ -94,11 +94,10 @@ export function loadButterflyMergedTaxonRedirects(filePath) {
   if (
     audit.schema_version !== 1
     || audit.audit_name !== '蝶類重複分類群の正準ID統合追補'
-    || audit.counts?.mappings !== 1
-    || audit.counts?.duplicate_taxon_deletions !== 1
-    || audit.counts?.duplicate_hostplant_deletions !== 8
-    || audit.counts?.duplicate_note_deletions !== 1
-    || audit.mappings?.length !== 1
+    || !Array.isArray(audit.mappings)
+    || audit.mappings.length === 0
+    || audit.counts?.mappings !== audit.mappings.length
+    || audit.counts?.duplicate_taxon_deletions !== audit.mappings.length
   ) throw new Error(`${filePath}: unexpected butterfly canonical-merge ledger`);
 
   return audit.mappings.map((mapping) => {
@@ -106,6 +105,7 @@ export function loadButterflyMergedTaxonRedirects(filePath) {
     const canonicalId = clean(mapping.canonical_id);
     const japaneseName = clean(mapping.japanese_name);
     const scientificName = clean(mapping.scientific_name);
+    const isMisassigned = mapping.decision === 'correct_misassigned_taxon';
     if (
       !duplicateId
       || !canonicalId
@@ -113,7 +113,7 @@ export function loadButterflyMergedTaxonRedirects(filePath) {
       || !japaneseName
       || !scientificName
       || clean(mapping.taxon_group) !== 'butterfly'
-      || clean(mapping.decision) !== 'merge_duplicate_taxon'
+      || (!isMisassigned && clean(mapping.decision) !== 'merge_duplicate_taxon')
       || !clean(mapping.evidence)
     ) throw new Error(`${filePath}: invalid butterfly redirect ${duplicateId} -> ${canonicalId}`);
     return {
@@ -125,15 +125,50 @@ export function loadButterflyMergedTaxonRedirects(filePath) {
       sourceTaxon: scientificName,
       legacyJapaneseName: japaneseName,
       legacyScientificName: scientificName,
-      legacyRouteName: japaneseName,
+      legacyRouteName: isMisassigned ? duplicateId : japaneseName,
       legacyDisplayName: japaneseName,
       taxonGroup: 'butterfly',
       englishTypeLabel: 'Butterfly',
-      // The duplicate and canonical rows had the same scientific name, so
-      // there is no distinct legacy English slug to generate.
+      // Preserve old record URLs without treating misassigned names as synonyms.
       skipEnglishScientificRedirect: true,
     };
   });
+}
+
+function loadMothMergeLedger(filePath) {
+  const audit = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  if (audit.schema_version !== 1 || !Array.isArray(audit.mappings) || audit.mappings.length === 0) {
+    throw new Error(`${filePath}: unexpected moth canonical-merge ledger`);
+  }
+
+  return audit.mappings.map((mapping) => {
+    const duplicateId = clean(mapping.duplicate_id);
+    const canonicalId = clean(mapping.canonical_id);
+    const legacyJapaneseName = clean(mapping.legacy_japanese_name);
+    const legacyScientificName = clean(mapping.legacy_scientific_name);
+    if (
+      !duplicateId || !canonicalId || duplicateId === canonicalId
+      || !legacyJapaneseName || !legacyScientificName || !clean(mapping.source) || !clean(mapping.evidence)
+    ) {
+      throw new Error(`${filePath}: invalid moth redirect ${duplicateId} -> ${canonicalId}`);
+    }
+    return {
+      duplicateId,
+      canonicalId,
+      legacyJapaneseName,
+      legacyScientificName,
+      legacyDisplayName: legacyJapaneseName,
+      legacyRouteName: duplicateId,
+      taxonGroup: 'moth',
+    };
+  });
+}
+
+export function loadMothMergedTaxonRedirects() {
+  return [
+    'moth-canonical-taxonomy-merge-2026-11-27.json',
+    'catalog-taxonomy-followup-2026-11-27.json',
+  ].flatMap((filename) => loadMothMergeLedger(new URL(`../../data/source_audits/${filename}`, import.meta.url)));
 }
 
 export function loadMergedTaxonRedirects({ kamikiriPath, leafBeetlePath, butterflyPath }) {
@@ -145,6 +180,28 @@ export function loadMergedTaxonRedirects({ kamikiriPath, leafBeetlePath, butterf
     })),
     ...loadLeafBeetleMergedTaxonRedirects(leafBeetlePath),
     ...(butterflyPath ? loadButterflyMergedTaxonRedirects(butterflyPath) : []),
+    ...loadMothMergedTaxonRedirects(),
+    // 日本列島の甲虫全種目録 131.5, no. 139 lists nipponensis under bilobus.
+    {
+      duplicateId: 'species-22707',
+      canonicalId: 'species-22706',
+      legacyDisplayName: 'Olenecamptus bilobus nipponensis',
+      legacyRouteName: 'species-22707',
+      legacyScientificName: 'Olenecamptus bilobus nipponensis Dillon & Dillon, 1948',
+      taxonGroup: 'longhornbeetle',
+      englishTypeLabel: 'Longhorn Beetle',
+    },
+    // Sugimoto (2024: 54–56) synonymized P. tokyoensis with P. kuwanaii.
+    {
+      duplicateId: 'species-21184',
+      canonicalId: 'species-21182',
+      legacyJapaneseName: 'Periphyllus tokyoensis Sorin',
+      legacyDisplayName: 'Periphyllus tokyoensis',
+      legacyRouteName: 'species-21184',
+      legacyScientificName: 'Periphyllus tokyoensis Sorin, 1990',
+      taxonGroup: 'aphid',
+      englishTypeLabel: 'Aphid',
+    },
   ];
   const duplicateIds = new Set();
   for (const redirect of redirects) {

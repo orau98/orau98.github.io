@@ -7,6 +7,8 @@ import Papa from 'papaparse';
 
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
 import {
+  getHostPlantNoteCleanup,
+  getPublicHostPlantEvidenceNotes,
   getPublicHostPlantNote,
   getPublicHostPlantSectionNote,
   getPublicHostPlantNoteSegments,
@@ -106,6 +108,52 @@ test('host plant section notes hide source bookkeeping and no-data placeholders'
   );
 });
 
+test('編集作業の文だけを除き、異名、文献の適用範囲、飼育結果を残す', () => {
+  const audit = '『日本産カミキリムシ』(2007)の原典ページを再監査済み';
+  assert.equal(getPublicHostPlantSectionNote('旧名 Gaurotes aureopurpurea をシノニムとして整理。' + audit + '。'),
+    '旧名 Gaurotes aureopurpurea をシノニムとして整理');
+  for (const memo of [
+    audit,
+    '本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用',
+    'Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き',
+  ]) {
+    assert.equal(getHostPlantNoteCleanup(memo).note, memo);
+    assert.equal(getPublicHostPlantNote(memo), '');
+    const notes = '基亜種の記録に基づく / ' + memo + ' / 飼育で1頭が羽化';
+    assert.deepEqual(getPublicHostPlantEvidenceNotes([{ notes }]), ['基亜種の記録に基づく', '飼育で1頭が羽化']);
+  }
+  assert.equal(getPublicHostPlantNote('該当頁 471 / 野外で摂食を確認'), '該当頁 471 / 野外で摂食を確認');
+  const teaNote = 'Camellia sinensisだけはRemarks欄の日本記録により国内・明記へ上書き';
+  assert.deepEqual(getPublicHostPlantEvidenceNotes([{ name: 'アラカシ', notes: teaNote }]), []);
+  assert.deepEqual(getPublicHostPlantEvidenceNotes([{ name: 'チャノキ', notes: teaNote }]),
+    ['原著の備考欄に、日本でのチャノキの寄主記録がある']);
+});
+
+test('文献の判読や学名に不確かさがある記録には、その根拠を表示する', () => {
+  const insect = parseCsv('normalized_data/insects.csv').filter(row => row.insect_id === 'species-4399');
+  const note = parseCsv('normalized_data/general_notes.csv').find(row => row.record_id === 'note-1005451');
+  const proof = parseCsv('data/source_audits/general-note-original-recheck-2026-12-15.csv')
+    .find(row => row.row_id === note.record_id);
+  assert.equal(proof.insect_id, 'species-4399');
+  assert.equal(proof.status, 'original_image_verified');
+  assert.equal(proof.printed_page, '311');
+  // 旧OCRのように判読が難しい段階では、その留保を読者に伝える。
+  const earlier = { ...note, content: proof.before, page: proof.old_page };
+  const historical = convertNormalizedDataToStandardFormat(insect, [], [earlier]).moths[0];
+  assert.match(historical.generalNotes[0].content, /奄美大島で1個体.+読み取りには不確か/);
+  assert.equal(historical.generalNotes[0].reference, note.reference);
+  // 第1巻311頁、シタベニチビナミシャクの見出し直下。現在の個体数とはしない。
+  const moth = convertNormalizedDataToStandardFormat(insect, [], [note]).moths[0];
+  assert.equal(moth.generalNotes[0].content, '本書では、日本産は1983年に奄美大島で採集された雌1頭のみとされている。');
+  assert.equal(moth.generalNotes[0].reference, '日本産蛾類標準図鑑1');
+  assert.equal(moth.generalNotes[0].page, '311');
+  const host = parseCsv('normalized_data/hostplants.csv').find(row => row.record_id === 'hostplant-SC-N64-COMP-01');
+  const published = getPublicHostPlantNote(host.notes);
+  assert.match(published, /Acacia mollisima Willd\./);
+  assert.match(published, /Acacia mollissima auct\. non Willd\./);
+  assert.match(published, /原著とは学名の綴りと著者名が異なる/);
+});
+
 test('normalized hostplant conversion does not expose OCR metadata in public records', () => {
   const converted = convertNormalizedDataToStandardFormat(
     [
@@ -115,7 +163,7 @@ test('normalized hostplant conversion does not expose OCR metadata in public rec
         scientific_name: 'Testus testus',
         family: 'Cerambycidae',
         family_jp: 'カミキリムシ科',
-        notes: '日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。',
+        notes: '日本列島の甲虫全種目録(2026)参照。『日本産カミキリムシ』(2007)の原典ページを再監査済み。',
       },
     ],
     [
@@ -158,7 +206,7 @@ test('hostplants CSV files do not contain internal OCR or cleanup notes', () => 
   ['normalized_data/hostplants.csv', 'public/hostplants.csv'].forEach((csvPath) => {
     const offenders = parseCsv(csvPath).filter((row) => {
       const notes = row.notes || '';
-      return getPublicHostPlantNote(notes) !== notes;
+      return getHostPlantNoteCleanup(notes).note !== notes;
     });
     assert.equal(
       offenders.length,
@@ -188,4 +236,26 @@ test('overseas status is structured and is not repeated in visitor-facing notes'
       assert.equal(getPublicHostPlantNote(row.notes || ''), row.notes || '', `${csvPath}: ${recordId}`);
     }
   }
+});
+
+test('食草欄に飼育の成否と蛹による同定を残す', () => {
+  const rows = parseCsv('normalized_data/hostplants.csv');
+  const records = rows
+    .filter(({ record_id }) => [
+      'host-recheck-1837-adan',
+      'host-recheck-1837-shimaguwa',
+      'host-recheck-5331-tabunoki',
+    ].includes(record_id))
+    .map(({ notes }) => ({ notes }));
+
+  const notes = getPublicHostPlantEvidenceNotes([
+    ...records,
+    { notes: '6月に羽化する / 冬は蛹で越冬する' },
+  ]);
+
+  assert.ok(notes.some((note) => note.includes('羽化せず、蛹の形態に基づく同定')));
+  assert.ok(notes.some((note) => note.includes('1頭が羽化し、2頭は寄生')));
+  assert.ok(notes.some((note) => note.includes('植物別の羽化成否は未記載')));
+  assert.ok(!notes.includes('6月に羽化する'));
+  assert.ok(!notes.includes('冬は蛹で越冬する'));
 });

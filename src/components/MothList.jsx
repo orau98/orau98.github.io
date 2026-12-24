@@ -1,19 +1,24 @@
 import React, { useState, useMemo, useEffect, useRef, useCallback, useId, useDeferredValue } from 'react';
 import { trackSearchNoResults } from '../utils/analytics';
 import { useNavigationType } from 'react-router-dom';
+import { hasPlantScientificSearch } from '../utils/insectDataLoading';
 import useDebounce from '../hooks/useDebounce';
 import useInsectImageMap from '../hooks/useInsectImageMap';
 import useInsectListParams from '../hooks/useInsectListParams';
+import useCardColumn from '../hooks/useCardColumn';
 import MothListItem from './MothListItem';
-import { buildPlantDisplayData } from '../utils/insectCardData';
+import EmptyStateActions from './EmptyStateActions';
+import { buildPlantDisplayData, buildPlantSearchText } from '../utils/insectCardData';
 import Pagination from './Pagination';
 import ListFilterPanel from './ListFilterPanel';
+import MobileFilterSheet from './MobileFilterSheet';
 import logger from '../utils/logger';
-import { extractEmergenceTime, normalizeEmergenceTime, getEmergenceMonths } from '../utils/emergenceTimeUtils';
+import { getInsectSeasonMonths } from '../utils/insectDetailNotes.js';
 import { hiraganaToKatakana, normalizeNFKC } from '../utils/text';
 import { getSearchMatchTier, splitNameList } from '../utils/searchRelevance';
+import { filterBySearchQuery, parseSearchQuery, INSECT_PLANT_QUERY_ALIASES } from '../utils/searchQuery';
 import SearchableSelect from './SearchableSelect';
-import { ListDisplayControls, PerPageSelect, PresetFilterChips } from './ListToolbar';
+import { ListDisplayControls, PresetFilterChips } from './ListToolbar';
 import ManualAdSlot from './ManualAdSlot';
 import useSeoMeta from '../hooks/useSeoMeta';
 import {
@@ -31,7 +36,7 @@ const PER_PAGE_OPTIONS = [20, 50, 100];
 
 const EMPTY_INSECT_LIST = [];
 
-const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedded = false, initialSearchTerm = "", plantDetails = {}, locale = 'ja', preview = null, dataComplete = true }) => {
+const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedded = false, initialSearchTerm = "", plantDetails = {}, plantProfilesStatus = 'ready', locale = 'ja', preview = null, dataComplete = true }) => {
   // 先読み（トップの最初の48件）があるときは、最初の描画を空の一覧で行って先読みのカードを先に出し、
   // 約1万種の絞り込み・並べ替え（スマホでは数秒かかる）はその後の描画に回す
   const moths = useDeferredValue(
@@ -93,6 +98,9 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       summer: isEnglish ? 'Summer' : '夏',
       autumn: isEnglish ? 'Autumn' : '秋',
       winter: isEnglish ? 'Winter' : '冬',
+      seasonGroup: isEnglish ? 'Season' : '季節',
+      monthGroup: isEnglish ? 'Month' : '月',
+      displaySettings: isEnglish ? 'Display settings' : '表示設定',
       view: isEnglish ? 'View' : '表示',
       cards: isEnglish ? 'Cards' : 'カード',
       compact: isEnglish ? 'Compact' : 'コンパクト',
@@ -296,14 +304,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   // Helper to check if a moth appears in a specific month
   const checkEmergenceMatch = useCallback((moth, monthFilter) => {
     if (!monthFilter) return true;
-    // Use emergenceTime property if available (priority over re-extraction)
-    const emergenceTime = moth.emergenceTime || extractEmergenceTime(moth?.notes || '').emergenceTime;
-    const normalized = normalizeEmergenceTime(emergenceTime);
-    if (!normalized) return false;
-
-    const months = getEmergenceMonths(normalized);
-    if (!months || months.length === 0) return false;
-
+    const months = getInsectSeasonMonths(moth);
     const monthMap = {
       Jan: 1,
       Feb: 2,
@@ -325,16 +326,9 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     return months.includes(targetMonth);
   }, []);
 
-  const getEmergenceMonthList = useCallback((insect) => {
-    const emergenceTime = insect?.emergenceTime || extractEmergenceTime(insect?.notes || '').emergenceTime;
-    const normalized = normalizeEmergenceTime(emergenceTime);
-    if (!normalized) return [];
-    return getEmergenceMonths(normalized) || [];
-  }, []);
-
   const checkSeasonMatch = useCallback((insect, season) => {
     if (!season) return true;
-    const months = getEmergenceMonthList(insect);
+    const months = getInsectSeasonMonths(insect);
     if (!months.length) return false;
     const seasonMonths = {
       spring: [3, 4, 5],
@@ -343,7 +337,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       winter: [12, 1, 2],
     }[season] || [];
     return months.some((month) => seasonMonths.includes(month));
-  }, [getEmergenceMonthList]);
+  }, []);
   
   const computeItemsPerPage = useCallback(() => {
     if (typeof window === 'undefined') return 48;
@@ -355,14 +349,15 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   const [itemsPerPage, setItemsPerPage] = useState(computeItemsPerPage());
   const effectiveItemsPerPage = requestedItemsPerPage || itemsPerPage;
   const filterIdBase = useId();
-  const hostFilterId = `${filterIdBase}-host`;
   const familyFilterId = `${filterIdBase}-family`;
   const genusFilterId = `${filterIdBase}-genus`;
   const emergenceFilterId = `${filterIdBase}-emergence`;
   const filtersPanelId = `${filterIdBase}-filters`;
 
   const hasSearchQuery = searchQuery.length > 0;
-  const hasFilterCriteria = hostFilter !== 'all' || !!familyFilter || !!genusFilter || !!emergenceFilter || !!seasonFilter || photoFilter === 'has' || !!classificationFilter || !!groupFilter;
+  // 「フィルター解除」で外れる条件。昆虫のグループの切替は含まない
+  const hasNonGroupFilter = hostFilter !== 'all' || !!familyFilter || !!genusFilter || !!emergenceFilter || !!seasonFilter || photoFilter === 'has' || !!classificationFilter;
+  const hasFilterCriteria = hasNonGroupFilter || !!groupFilter;
   const hasAnyCriteria = hasFilterCriteria || hasSearchQuery;
   const seasonLabels = useMemo(() => ({
     spring: ui.spring,
@@ -458,8 +453,13 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     () => classificationFilter || initialSearchTerm || '',
   );
   const debouncedSearchTerm = useDebounce(searchTerm, 300);
+  const waitingForPlantProfiles = !classificationFilter && hasPlantScientificSearch(debouncedSearchTerm) && plantProfilesStatus === 'loading';
+  const plantProfilesUnavailable = !classificationFilter && hasPlantScientificSearch(debouncedSearchTerm) && plantProfilesStatus === 'error';
   // 既定の並び（写真あり優先）で検索中は、名前の一致度を最優先にする（分類リンク経由の絞り込みは対象外）
-  const relevanceSearchTerm = !classificationFilter ? String(debouncedSearchTerm || '').trim() : '';
+  const rawRelevanceTerm = !classificationFilter ? String(debouncedSearchTerm || '').trim() : '';
+  const normalizedRelevanceTerm = normalizeNFKC(rawRelevanceTerm).trim();
+  const relevanceSearchTerm = Object.hasOwn(INSECT_PLANT_QUERY_ALIASES, normalizedRelevanceTerm)
+    ? INSECT_PLANT_QUERY_ALIASES[normalizedRelevanceTerm] : rawRelevanceTerm;
   const isRelevanceSort = sortMode === 'image' && relevanceSearchTerm.length > 0;
   // 戻る/進む(POP)による復元をユーザーの絞り込み操作と区別するために参照する
   const navigationType = useNavigationType();
@@ -585,17 +585,19 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     const map = new Map();
     (moths || []).forEach((moth) => {
       if (!moth || moth.id == null) return;
-      const { hostNames, flowerNames } = buildPlantDisplayData(moth);
-      const joined = [...hostNames, ...flowerNames].join(' ').toLowerCase();
+      const joined = buildPlantSearchText(moth, plantDetails);
       if (joined) map.set(moth.id, joined);
     });
     return map;
-  }, [moths]);
+  }, [moths, plantDetails]);
 
-  // グループ以外の全条件で絞った結果。グループ切替チップの件数はここから数える
-  const criteriaFilteredMoths = useMemo(() => {
+  const parsedSearch = useMemo(() => parseSearchQuery(debouncedSearchTerm, INSECT_PLANT_QUERY_ALIASES), [debouncedSearchTerm]);
+  const [cardGridRef, cardColumn] = useCardColumn();
+
+  // 検索語以外の条件で絞った結果（検索語は下の criteriaFilteredMoths で絞る）
+  const nonSearchFilteredMoths = useMemo(() => {
     try {
-      logger.debug('DEBUG: Filtering moths, total count:', moths.length, 'search term:', debouncedSearchTerm);
+      logger.debug('DEBUG: Filtering moths, total count:', moths.length);
       
       if (!moths || moths.length === 0) {
         return [];
@@ -643,14 +645,8 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
             if (!checkSeasonMatch(moth, seasonFilter)) return false;
           }
 
-          // NFKC正規化で半角カナ・全角英数の表記ゆれを吸収（例: ﾌﾞﾅ→ブナ）
-          const nfkcSearchTerm = normalizeNFKC(debouncedSearchTerm);
-          const lowerCaseSearchTerm = nfkcSearchTerm.toLowerCase();
-          // ひらがなをカタカナに変換した検索語も用意
-          const katakanaSearchTerm = hiraganaToKatakana(nfkcSearchTerm).toLowerCase();
-
           // If there's a classification filter from URL, prioritize that
-          if (classificationFilter && !debouncedSearchTerm) {
+          if (classificationFilter && !parsedSearch) {
             const nfkcClassification = normalizeNFKC(classificationFilter);
             const lowerClassification = nfkcClassification.toLowerCase();
             const katakanaClassification = hiraganaToKatakana(nfkcClassification).toLowerCase();
@@ -666,32 +662,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
                    (moth.classification?.tribe?.toLowerCase().includes(lowerClassification)) ||
                    (moth.scientificName?.toLowerCase().includes(lowerClassification));
           }
-          
-          // If no search term, include all moths
-          if (!lowerCaseSearchTerm) {
-            return true;
-          }
-          
-          // Regular search filtering - check both original and katakana converted search terms
-          const alt = (moth.alternativeNames || '').toLowerCase();
-          // 食草・訪花植物名も検索対象に含める（UIの案内どおり「サクラ/ヤナギ/Quercus」等で
-          // その植物を食べる昆虫がヒットするようにする）
-          const hostSearch = hostSearchIndex.get(moth.id) || '';
-          return (moth.name?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.name?.toLowerCase().includes(katakanaSearchTerm)) ||
-                 (alt && (alt.includes(lowerCaseSearchTerm) || alt.includes(katakanaSearchTerm))) ||
-                 (moth.scientificName?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.familyJapanese?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.familyJapanese?.toLowerCase().includes(katakanaSearchTerm)) ||
-                 (moth.classification?.subfamilyJapanese?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.subfamilyJapanese?.toLowerCase().includes(katakanaSearchTerm)) ||
-                 (moth.classification?.tribeJapanese?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.tribeJapanese?.toLowerCase().includes(katakanaSearchTerm)) ||
-                 (moth.classification?.genus?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.family?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.subfamily?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (moth.classification?.tribe?.toLowerCase().includes(lowerCaseSearchTerm)) ||
-                 (hostSearch && (hostSearch.includes(lowerCaseSearchTerm) || hostSearch.includes(katakanaSearchTerm)));
+          return true;
         } catch (error) {
           logger.error('Error filtering moth:', moth, error);
           return false;
@@ -701,8 +672,29 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       logger.error('Error in filteredMoths calculation:', error);
       return [];
     }
-  }, [moths, debouncedSearchTerm, classificationFilter, hostFilter, familyFilter, genusFilter, emergenceFilter, seasonFilter, hasRealHost, hostSearchIndex, checkEmergenceMatch, checkSeasonMatch, normalizeText]);
+  }, [moths, parsedSearch, classificationFilter, hostFilter, familyFilter, genusFilter, emergenceFilter, seasonFilter, hasRealHost, checkEmergenceMatch, checkSeasonMatch, normalizeText]);
 
+  // 検索語での絞り込み。和名・別名・学名・分類名に加えて食草・訪花植物名も対象にする
+  // （UIの案内どおり「サクラ/ヤナギ/Quercus」等でその植物を食べる昆虫がヒットするようにする）。
+  // 空白で区切った語はすべて含むもの（例:「コナラ クヌギ」→ 両方を食べる昆虫）、無ければどれかを含むもの
+  const criteriaFilteredMoths = useMemo(() => filterBySearchQuery(
+    nonSearchFilteredMoths,
+    parsedSearch,
+    (moth) => [
+      moth.name,
+      moth.alternativeNames,
+      moth.scientificName,
+      moth.classification?.familyJapanese,
+      moth.classification?.subfamilyJapanese,
+      moth.classification?.tribeJapanese,
+      moth.classification?.genus,
+      moth.classification?.family,
+      moth.classification?.subfamily,
+      moth.classification?.tribe,
+    ].map((value) => String(value || '').toLowerCase()).concat(hostSearchIndex.get(moth.id) || ''),
+  ), [nonSearchFilteredMoths, parsedSearch, hostSearchIndex]);
+
+  // グループ以外の全条件で絞った結果（criteriaFilteredMoths）。グループ切替チップの件数はここから数える
   const filteredMoths = useMemo(
     () => (groupFilter
       ? criteriaFilteredMoths.filter((moth) => (moth.type || 'moth') === groupFilter)
@@ -714,7 +706,15 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   // ビルド時に同じ並び（写真あり優先→五十音順）で作った1ページ目をそのまま出す。
   // 検索・絞り込み・2ページ目以降は全データが要るので、その間はスケルトンにする
   const previewRecords = !isEnglish && Array.isArray(preview?.records) ? preview.records : null;
-  const isImageIndexPending = !isImageIndexReady && !imageIndexResolved;
+  // 写真の索引が届いた後も、全種の写真の割り当て（useInsectImageMap）は1タスク遅れて終わる。
+  // その前にカードを出すと「写真なし」の形で並んだ後に写真つきへ切り替わり、画面が大きくずれていた
+  // （英語トップ・検索結果のURLを直接開いたとき）。最初の割り当てが済むまでは骨組みを出す
+  const [imageMapSettled, setImageMapSettled] = useState(isImageMapCurrent);
+  useEffect(() => {
+    if (isImageMapCurrent && !imageMapSettled) setImageMapSettled(true);
+  }, [isImageMapCurrent, imageMapSettled]);
+  const isImageIndexPending = (!isImageIndexReady && !imageIndexResolved)
+    || (isImageIndexReady && !imageMapSettled && (moths?.length ?? 0) > 0);
   const isPreviewMode = Boolean(previewRecords) && (insectDataPending || isImageIndexPending);
   const hasPreviewData = Boolean(previewRecords) && insectDataPending;
 
@@ -768,7 +768,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       const getFirstMonth = (insect) => {
         const key = insect?.id ?? insect;
         if (firstMonthCache.has(key)) return firstMonthCache.get(key);
-        const months = getEmergenceMonthList(insect);
+        const months = getInsectSeasonMonths(insect);
         const first = months.length ? Math.min(...months) : 99;
         firstMonthCache.set(key, first);
         return first;
@@ -862,7 +862,6 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     getFamilyLabel,
     getSubfamilyLabel,
     getTribeLabel,
-    getEmergenceMonthList,
     getVisibleName,
   ]);
 
@@ -870,11 +869,11 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
   const reportedNoResultRef = useRef('');
   useEffect(() => {
     const term = String(debouncedSearchTerm || '').trim();
-    if (!term || hasFilterCriteria || !(moths?.length > 0) || (sortedMoths?.length ?? 0) > 0) return;
+    if (waitingForPlantProfiles || plantProfilesUnavailable || !term || hasFilterCriteria || !(moths?.length > 0) || (sortedMoths?.length ?? 0) > 0) return;
     if (reportedNoResultRef.current === term) return;
     reportedNoResultRef.current = term;
     trackSearchNoResults({ query: term, scope: 'insects' });
-  }, [debouncedSearchTerm, hasFilterCriteria, moths?.length, sortedMoths?.length]);
+  }, [debouncedSearchTerm, hasFilterCriteria, moths?.length, sortedMoths?.length, waitingForPlantProfiles, plantProfilesUnavailable]);
 
   const listTotal = hasPreviewData ? Number(preview?.total) || 0 : (sortedMoths?.length || 0);
   const totalPages = Math.ceil(listTotal / effectiveItemsPerPage);
@@ -1024,10 +1023,6 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
     const presetChips = [
       { key: 'host', label: ui.hasHostPlant, active: hostFilter === 'has', onClick: () => setIHostFilter(hostFilter === 'has' ? 'all' : 'has') },
       { key: 'photo', label: ui.withPhoto, active: photoFilter === 'has', onClick: () => setIPhotoFilter(photoFilter === 'has' ? 'all' : 'has') },
-      { key: 'spring', label: ui.spring, active: seasonFilter === 'spring', onClick: () => setISeasonFilter(seasonFilter === 'spring' ? '' : 'spring') },
-      { key: 'summer', label: ui.summer, active: seasonFilter === 'summer', onClick: () => setISeasonFilter(seasonFilter === 'summer' ? '' : 'summer') },
-      { key: 'autumn', label: ui.autumn, active: seasonFilter === 'autumn', onClick: () => setISeasonFilter(seasonFilter === 'autumn' ? '' : 'autumn') },
-      { key: 'winter', label: ui.winter, active: seasonFilter === 'winter', onClick: () => setISeasonFilter(seasonFilter === 'winter' ? '' : 'winter') },
       { key: 'unknown', label: ui.unregisteredOnly, active: hostFilter === 'none', onClick: () => setIHostFilter(hostFilter === 'none' ? 'all' : 'none') },
     ];
     const sortOptions = [
@@ -1037,25 +1032,16 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       { value: 'plantCount', label: ui.sortPlantCount },
       { value: 'season', label: ui.sortSeason },
     ];
-    const resultsLabel = ui.resultCount(hasPreviewData ? listTotal : (sortedMoths?.length ?? filteredMoths?.length ?? 0));
-    const displayLabels = {
-      view: ui.view,
-      cards: ui.cards,
-      compact: ui.compact,
-      perPage: ui.perPage,
-      autoPerPage: ui.autoPerPage,
-      sort: ui.sort,
-    };
+    const resultCountValue = hasPreviewData ? listTotal : (sortedMoths?.length ?? filteredMoths?.length ?? 0);
+    const resultsLabel = waitingForPlantProfiles ? (isEnglish ? 'Loading plant names…' : '植物名を照合中…') : ui.resultCount(resultCountValue);
     const renderFullControls = ({ showResultsLabel = true, mobileInline = false } = {}) => {
       const idSuffix = mobileInline ? '-mobile' : '';
       const panelId = `${filtersPanelId}${idSuffix}`;
-      const hostId = `${hostFilterId}${idSuffix}`;
       const familyId = `${familyFilterId}${idSuffix}`;
       const genusId = `${genusFilterId}${idSuffix}`;
       const emergenceId = `${emergenceFilterId}${idSuffix}`;
 
       return (
-      <>
         <ListFilterPanel
           title={ui.filterTitle}
           isOpen={mobileInline || isFiltersOpen}
@@ -1065,49 +1051,29 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
           hasAnyCriteria={hasAnyCriteria}
           filteredByLabel={ui.filteredBy}
           activeFilters={activeFilters}
-          onResetAll={resetAll}
+          onResetAll={mobileInline || currentMoths.length > 0 ? resetAll : undefined}
           resetAllLabel={ui.resetAll}
           getClearFilterLabel={(type) =>
             isEnglish ? `Clear ${type} filter` : `${type}フィルターを解除`
           }
-          controlsClassName={`${mobileInline ? 'mt-2' : 'mt-4'} grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4`}
+          controlsClassName={`${mobileInline ? 'mt-2' : 'mt-4'} grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3`}
           resultsLabel={showResultsLabel ? resultsLabel : ''}
-          // sm以上は表示切替・並び替えを見出し行に並べ、操作帯を1段にまとめる
-          headerEnd={mobileInline ? null : (
+          displayControls={
             <ListDisplayControls
-              variant="inline"
               viewMode={viewMode}
               onViewModeChange={setIViewMode}
               sortMode={sortMode}
               onSortModeChange={setISortMode}
               sortOptions={sortOptions}
-              labels={displayLabels}
+              itemsPerPageValue={requestedItemsPerPage || 'auto'}
+              autoItemsPerPage={itemsPerPage}
+              onItemsPerPageChange={setIItemsPerPage}
+              labels={ui}
             />
-          )}
+          }
           // クイック絞り込み（食草あり/写真あり/季節）は結果を押し下げないよう絞り込みの中へ
           beforeControls={<PresetFilterChips label={ui.presetLabel} chips={presetChips} />}
         >
-            <div className="space-y-1">
-              <label className="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1" htmlFor={hostId}>{ui.hostPlantFilter}</label>
-              <div className="relative">
-                <select
-                  id={hostId}
-                  value={hostFilter}
-                  onChange={(e) => setIHostFilter(e.target.value)}
-                  className="w-full appearance-none bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 pr-8 focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-sm"
-                >
-                  <option value="all">{ui.all}</option>
-                  <option value="has">{ui.hasHostPlant}</option>
-                  <option value="none">{ui.unregisteredOnly}</option>
-                </select>
-                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
-                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                </div>
-              </div>
-            </div>
-
           <SearchableSelect
             id={familyId}
             label={ui.family}
@@ -1128,51 +1094,41 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
             locale={locale}
           />
 
-        <div className="space-y-1">
-          <label className="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1" htmlFor={emergenceId}>{ui.emergence}</label>
-          <div className="relative">
-            <select
-              id={emergenceId}
-              value={emergenceFilter}
-              onChange={(e) => setIEmergenceFilter(e.target.value)}
-              className="w-full appearance-none bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 pr-8 focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-sm"
-            >
-              <option value="">{ui.any}</option>
-              {emergenceOptions.map((em) => (
-                <option key={em} value={em}>{em}</option>
-              ))}
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
-              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-              </svg>
+          <div className="space-y-1">
+            <label className="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1" htmlFor={emergenceId}>{ui.emergence}</label>
+            <div className="relative">
+              {/* 季節（春夏秋冬）と月は同じ「出現期」の選択肢にまとめる（以前は季節のチップと月の選択欄が別々にあった） */}
+              <select
+                id={emergenceId}
+                value={seasonFilter ? `season:${seasonFilter}` : emergenceFilter}
+                onChange={(e) => {
+                  // 季節と月は片方を選ぶともう片方が外れる（useInsectListParams）
+                  const { value } = e.target;
+                  if (value.startsWith('season:')) setISeasonFilter(value.slice('season:'.length));
+                  else setIEmergenceFilter(value);
+                }}
+                className="w-full appearance-none bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 pr-8 focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-sm"
+              >
+                <option value="">{ui.any}</option>
+                <optgroup label={ui.seasonGroup}>
+                  {['spring', 'summer', 'autumn', 'winter'].map((season) => (
+                    <option key={season} value={`season:${season}`}>{ui[season]}</option>
+                  ))}
+                </optgroup>
+                <optgroup label={ui.monthGroup}>
+                  {emergenceOptions.map((em) => (
+                    <option key={em} value={em}>{em}</option>
+                  ))}
+                </optgroup>
+              </select>
+              <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
+                <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
             </div>
           </div>
-        </div>
-        {!mobileInline && (
-          <PerPageSelect
-            block
-            value={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onChange={setIItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
         </ListFilterPanel>
-        {mobileInline && (
-          <ListDisplayControls
-            viewMode={viewMode}
-            onViewModeChange={setIViewMode}
-            sortMode={sortMode}
-            onSortModeChange={setISortMode}
-            sortOptions={sortOptions}
-            itemsPerPageValue={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onItemsPerPageChange={setIItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
-      </>
       );
     };
     return (
@@ -1183,30 +1139,16 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
             <PresetFilterChips label={ui.groupLabel} chips={groupChips} scrollable locale={locale} />
           </div>
         )}
-        <details className="group rounded-xl border border-slate-200/70 bg-white/75 dark:border-slate-700/70 dark:bg-slate-900/55 sm:hidden">
-          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-3 py-2.5 [&::-webkit-details-marker]:hidden">
-            <span className="min-w-0 truncate text-xs font-semibold text-slate-600 dark:text-slate-300" role="status" aria-live="polite">
-              {resultsLabel}
-            </span>
-            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-slate-300/70 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm dark:border-slate-600/70 dark:bg-slate-800 dark:text-slate-200">
-              <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
-              </svg>
-              {ui.filtersButton}
-              {activeFilters.length > 0 && (
-                <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[11px] tabular-nums text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-200">
-                  {activeFilters.length}
-                </span>
-              )}
-              <svg className="h-3.5 w-3.5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-              </svg>
-            </span>
-          </summary>
-          <div className="border-t border-slate-200/70 px-3 pb-3 pt-3 dark:border-slate-700/70">
-            {renderFullControls({ showResultsLabel: false, mobileInline: true })}
-          </div>
-        </details>
+        {/* スマホの絞り込みは下から出るシート（結果を押し下げない）。sm以上は一覧の上の絞り込み欄 */}
+        <MobileFilterSheet
+          locale={locale}
+          resultsLabel={resultsLabel}
+          resultCount={resultCountValue}
+          activeCount={activeFilters.length}
+          buttonLabel={ui.filtersButton}
+        >
+          {renderFullControls({ showResultsLabel: false, mobileInline: true })}
+        </MobileFilterSheet>
         <div className="hidden sm:block">
           {renderFullControls()}
         </div>
@@ -1248,7 +1190,10 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
           {/* データ未着(moths=[])かつ条件なしのときも、空状態ではなくスケルトンを出す。
               画像インデックスは即時解決するため、これが無いと初回ロード中に一瞬
               「該当する昆虫が見つかりません」「昆虫(0)」が出てしまう（植物一覧と対称化）。 */}
-          {!showPreviewCards && (isImageIndexPending || ((moths?.length ?? 0) === 0 && (!hasAnyCriteria || previewRecords))) ? (
+          {plantProfilesUnavailable && (
+            <p role="status" className="mb-3 text-sm text-slate-600 dark:text-slate-300">{isEnglish ? 'Plant names could not be loaded; these results may omit matching plant records.' : '植物学名を取得できなかったため、一部の植物に一致する昆虫が検索結果に含まれていない可能性があります。'}</p>
+          )}
+          {!showPreviewCards && (waitingForPlantProfiles || isImageIndexPending || ((moths?.length ?? 0) === 0 && (!hasAnyCriteria || previewRecords))) ? (
             <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
               {Array.from({ length: 12 }).map((_, i) => (
                 <div
@@ -1265,7 +1210,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
               ))}
             </div>
           ) : currentMoths.length > 0 ? (
-            <div className={viewMode === 'compact' ? 'grid grid-cols-1 gap-3' : 'grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4'}>
+            <div ref={cardGridRef} className={viewMode === 'compact' ? 'grid grid-cols-1 gap-3' : 'grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4'}>
               {currentMoths.map((moth, index) => {
                 try {
                   return (
@@ -1288,6 +1233,8 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
                           plantDetails={plantDetails}
                           locale={locale}
                           viewMode={viewMode}
+                          searchQuery={parsedSearch}
+                          column={cardColumn}
                         />
                       </div>
                     </React.Fragment>
@@ -1340,49 +1287,20 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
                   </button>
                 ))}
               </div>
-              {hasAnyCriteria && (
-                <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-                  <button
-                    type="button"
-                    onClick={resetAll}
-                    className="ui-btn ui-btn-secondary"
-                  >
-                    {ui.resetAll}
-                  </button>
-                  {hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.searchOnlyClear}
-                    </button>
-                  )}
-                  {hasSearchQuery && !hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearSearch}
-                    </button>
-                  )}
-                  {!hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearFilters}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearFilters}
-                    </button>
-                  )}
-                </div>
-              )}
+              <EmptyStateActions
+                hasSearch={hasSearchQuery}
+                hasFilters={hasNonGroupFilter}
+                hasGroup={Boolean(groupFilter)}
+                labels={ui}
+                onResetAll={resetAll}
+                onClearSearch={clearSearch}
+                onClearFilters={clearFilters}
+              />
             </div>
           )}
         </div>
         
-        {totalPages > 1 && (
+        {!waitingForPlantProfiles && totalPages > 1 && (
           <div className="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-700/60 overflow-x-hidden">
             <Pagination
               currentPage={effectivePage}

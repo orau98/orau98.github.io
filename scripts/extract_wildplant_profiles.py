@@ -15,14 +15,15 @@ import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
+from typing import TYPE_CHECKING
 
-import fitz  # PyMuPDF
-from Foundation import NSData
-from Quartz import CGImageSourceCreateImageAtIndex, CGImageSourceCreateWithData
-import Vision
+if TYPE_CHECKING:
+    import fitz
 
 
 ROOT = Path(__file__).resolve().parent.parent
+REVIEWED_HEADINGS_PATH = ROOT / "reports" / "host-name-audit-2026-12-04" / "decisions.json"
+NAME_AUDIT_PATH = ROOT / "data" / "source_audits" / "japanese-wild-plants-name-integrity-2026-07-12.csv"
 DEFAULT_OUTPUT = ROOT / "work" / "wildplant_profile_candidates.csv"
 DEFAULT_REPORT = ROOT / "work" / "wildplant_profile_extraction_report.json"
 DEFAULT_CACHE_ROOT = Path.home() / "Codex_offload" / "wildplant_ocr_cache"
@@ -49,7 +50,7 @@ FIELDNAMES = [
 ]
 
 FAMILY_RE = re.compile(r"([一-龯ぁ-んァ-ヶー]+科)\s*([A-Z][A-Z]+ACEAE)\b")
-GENUS_RE = re.compile(r"[【\[]?\s*\d+\s*[】\]]\s*([一-龯ぁ-んァ-ヶー]+属)\s+([A-Z][A-Za-z-]+)")
+GENUS_RE = re.compile(r"[【［\[（(]?\s*\d+\s*[】］\]）)]\s*([一-龯ぁ-んァ-ヶー]+属)\s*([A-Z][A-Za-z-]+)")
 ENTRY_RE = re.compile(
     r"(?P<num>[0-9０-９]{1,3})[.．]\s*"
     r"(?P<name>[一-龯ぁ-んァ-ヶー]+(?:[ \u3000]+[一-龯ぁ-んァ-ヶー]+)?)"
@@ -65,7 +66,7 @@ HEIGHT_RE = re.compile(
     r"(?:全体の高さ|高さ|樹高)(?:は|が)?(?:約)?\s*"
     r"([0-9０-９]+(?:[.．][0-9０-９]+)?(?:[ー－〜～\-][0-9０-９]+(?:[.．][0-9０-９]+)?)?\s*(?:m|cm|mm))"
 )
-FLOWER_RE = re.compile(r"花期は([^。．]{1,40})")
+FLOWER_RE = re.compile(r"花期は([^。．]+)(?:[。．]|$)")
 
 PLANT_NAME_CORRECTIONS = {
     "アプラチャン": "アブラチャン",
@@ -116,6 +117,10 @@ def cache_dir_for(pdf_path: Path, cache_root: Path) -> Path:
 
 
 def ocr_image_data(image_bytes: bytes) -> str:
+    from Foundation import NSData
+    from Quartz import CGImageSourceCreateImageAtIndex, CGImageSourceCreateWithData
+    import Vision
+
     ns_data = NSData.dataWithBytes_length_(image_bytes, len(image_bytes))
     image_source = CGImageSourceCreateWithData(ns_data, None)
     if not image_source:
@@ -149,6 +154,8 @@ def ocr_page(doc: fitz.Document, page_number: int, dpi: int) -> str:
 
 
 def ocr_half_page(doc: fitz.Document, page_number: int, side: str, dpi: int) -> str:
+    import fitz
+
     page = doc[page_number - 1]
     rect = page.rect
     midpoint = rect.x0 + rect.width / 2
@@ -170,6 +177,8 @@ def load_or_ocr_pages(
     split_spreads: bool = False,
     printed_pages: set[int] | None = None,
 ) -> list[tuple[int, int | None, str, bool]]:
+    import fitz
+
     cache_dir.mkdir(parents=True, exist_ok=True)
     doc = fitz.open(str(pdf_path))
     results: list[tuple[int, int | None, str, bool]] = []
@@ -298,12 +307,26 @@ def extract_height(text: str) -> str:
 
 
 def extract_flower_period(text: str) -> str:
-    match = FLOWER_RE.search(clean_text(text))
+    # A comma often introduces an exception, a second flowering season, or a
+    # regional difference. Keep the complete short statement for review.
+    match = FLOWER_RE.search(text)
     if not match:
         return ""
     value = clean_text(match.group(1))
-    value = re.split(r"[、，;；]", value)[0].strip()
-    return value[:40].strip()
+    if len(value) > 100 or re.search(r"科|属|図版|PL\.|Sect\.|[…•]", value, re.I):
+        return ""
+    if not re.search(r"月|春|夏|秋|冬|周年|年中", value):
+        return ""
+    if re.search(r"(?:が|けれども|から|では|で|あり|[、，,;；ー～〜-])$", match.group(1).strip()):
+        return ""
+    # A scan can end halfway through a sentence at the page boundary.
+    # At such a boundary only retain self-contained calendar expressions.
+    if match.end(1) == match.end() and not re.fullmatch(
+        r"(?:\d{1,2}月?\s*[一ー～〜－-]\s*)?\d{1,2}\s*月(?:上旬|中旬|下旬|頃|ごろ)?"
+        r"|早春|春|夏|秋|冬|周年|一年中|1年中", value
+    ):
+        return ""
+    return value
 
 
 def is_valid_plant_name(name: str) -> bool:
@@ -325,6 +348,77 @@ def iter_events(text: str):
         yield (match.start(), "entry", match)
 
 
+def cited_pages(reference):
+    # Some reviews give both printed pages of a spread.
+    pages = []
+    for part in re.split(r"[;,、]", str(reference)):
+        bounds = re.fullmatch(r"\s*(\d+)(?:\s*[–—〜～-]\s*(\d+))?\s*", part)
+        if bounds:
+            first = int(bounds[1])
+            last = int(bounds[2]) if bounds[2] else first
+            pages.extend(range(first, last + 1))
+    return pages
+
+
+def reviewed_species_headings(source_label):
+    headings = {}
+    for row in json.loads(REVIEWED_HEADINGS_PATH.read_text(encoding="utf-8")):
+        if row["file"] != "plant_profiles.csv" or row["source"] != source_label or not row["after"]:
+            continue
+        before, after = row["before"], row["after"]
+        names = {before["plant_name"], after.get("plant_name", before["plant_name"])}
+        scientific_names = {before["scientific_name"], after.get("scientific_name", before["scientific_name"])}
+        for name in names:
+            for scientific in scientific_names:
+                key = (str(row["pdf_page"]), name, scientific)
+                if key in headings and headings[key]["id"] != row["id"]:
+                    raise ValueError(f"Multiple reviewed species match the same heading: {key}")
+                headings[key] = row
+        raw_heading = ENTRY_RE.match(row.get("ocr_heading", ""))
+        if raw_heading:
+            raw_name = clean_plant_name(raw_heading["name"])
+            raw_scientific = clean_scientific_name(raw_heading["sci"])
+            headings[str(row["pdf_page"]), raw_name, raw_scientific] = row
+
+    # A previously repaired Japanese or Latin spelling may be the input to a subsequent correction.
+    # Follow this chain only when both reviews point to the same species and printed page.
+    with NAME_AUDIT_PATH.open(encoding="utf-8", newline="") as f:
+        for prior in csv.DictReader(f):
+            if prior["source"] != source_label or not (prior["corrected_plant_name"] or prior["corrected_scientific_name"]):
+                continue
+            page = prior["pdf_page"]
+            name = prior["corrected_plant_name"] or prior["plant_name"]
+            scientific = prior["corrected_scientific_name"] or prior["scientific_name"]
+            review = headings.get((page, name, scientific))
+            if not review or set(cited_pages(review["page"])).isdisjoint(cited_pages(prior["printed_page"])):
+                continue
+            corrected = {"plant_name": name, "scientific_name": scientific, **review["after"]}
+            headings[page, prior["plant_name"], prior["scientific_name"]] = {**review, "after": corrected}
+    return headings
+
+
+def apply_reviewed_species_heading(profile, review, state):
+    before, after = review["before"], review["after"]
+    scientific = after.get("scientific_name", profile["scientific_name"])
+    genus = scientific.split()[0]
+    replacements = {
+        "plant_name": after.get("plant_name", profile["plant_name"]),
+        "scientific_name": scientific,
+        "genus_scientific": genus,
+        "genus_jp": state.genus_jp if state.genus_scientific == genus else "",
+    }
+    # Rows can start halfway through a genus. Fill missing context from the exact
+    # species heading, or replace the previously observed erroneous context.
+    if "genus_jp" in after and replacements["genus_jp"] in ("", before["genus_jp"], after["genus_jp"]):
+        replacements["genus_jp"] = after["genus_jp"]
+    family_fields = [field for field in ("family", "family_latin") if field in after]
+    if all(profile[field] in ("", before[field], after[field]) for field in family_fields):
+        replacements.update({field: after[field] for field in family_fields})
+    if any(profile[field] != value for field, value in replacements.items()):
+        profile.update(replacements)
+        profile["extraction_method"] += "（種見出しは原本照合済み）"
+
+
 def parse_profiles(
     page_texts: list[tuple[int, int | None, str, bool]],
     source_label: str,
@@ -332,8 +426,18 @@ def parse_profiles(
 ) -> list[dict]:
     state = ParseState()
     profiles: list[dict] = []
+    reviewed_headings = reviewed_species_headings(source_label)
+    previous_page = None
+    previous_printed_page = None
 
     for page_number, printed_page, raw_text, _from_cache in page_texts:
+        if previous_page is not None and (
+            page_number not in (previous_page, previous_page + 1) or
+            (previous_printed_page is not None and printed_page is not None and printed_page != previous_printed_page + 1)
+        ):
+            state = ParseState()
+        previous_page = page_number
+        previous_printed_page = printed_page
         if not raw_text.strip():
             continue
         text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
@@ -356,14 +460,15 @@ def parse_profiles(
             next_start = events[idx + 1][0] if idx + 1 < len(events) else len(text)
             segment = text[match.start():next_start]
             scientific_name = clean_scientific_name(match.group("sci"))
+            species_genus = scientific_name.split()[0]
             profile = {
                 "profile_id": "",
                 "plant_name": plant_name,
                 "scientific_name": scientific_name,
                 "family": state.family,
                 "family_latin": state.family_latin,
-                "genus_jp": state.genus_jp,
-                "genus_scientific": clean_genus_name(state.genus_scientific or scientific_name.split(" ")[0]),
+                "genus_jp": state.genus_jp if state.genus_scientific == species_genus else "",
+                "genus_scientific": species_genus,
                 "habit": extract_habit(segment),
                 "height": extract_height(segment),
                 "flower_period": extract_flower_period(segment),
@@ -380,6 +485,9 @@ def parse_profiles(
                     else "macOS Vision OCR + rule parser"
                 ),
             }
+            reviewed = reviewed_headings.get((str(page_number), plant_name, scientific_name))
+            if reviewed and (printed_page is None or printed_page in cited_pages(reviewed["page"])):
+                apply_reviewed_species_heading(profile, reviewed, state)
             profiles.append(profile)
     return profiles
 
@@ -524,6 +632,8 @@ def main() -> int:
             file=sys.stderr,
         )
         return 2
+
+    import fitz
 
     doc = fitz.open(str(pdf_path))
     page_count = doc.page_count

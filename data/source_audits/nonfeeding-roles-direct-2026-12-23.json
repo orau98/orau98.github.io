@@ -1,0 +1,858 @@
+{
+  "base_commit": "bbb2000",
+  "scope": "18 direct-original-image source-role corrections only. Historical audit sheets are unchanged. Independent host rows protected.",
+  "source_audit_scope": "White (Shirouzu) 2006 plus separately reviewed primary literature",
+  "changes": [
+    {
+      "id": "hostplant-005528",
+      "before": {
+        "record_id": "hostplant-005528",
+        "insect_id": "species-20260",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005528",
+        "insect_id": "species-20260",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物 / アブラムシが寄生したクヌギに産卵することが多い / 植物を摂食する記録ではない（白水2006 p.135）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.135: アブラムシが寄生したクヌギに産卵することが多い。孵化幼虫はアブラムシまたはキジラミの甘露をなめ、3齢からクロオオアリの巣内で養育される。",
+      "category": "non-feeding oviposition substrate",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.135 原画像の別見出し「産卵植物」。孵化幼虫は甘露、3齢以降はアリによる養育。植物組織食の記録ではない。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-005528",
+        "insect_id": "species-20260",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物。アブラムシが寄生したクヌギに産卵することが多い。植物を摂食する記録ではない（白水2006 p.135）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-005529",
+      "before": {
+        "record_id": "hostplant-005529",
+        "insect_id": "species-20260",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005529",
+        "insect_id": "species-20260",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物 / アブラムシが寄生したコナラに産卵することが多い / 植物を摂食する記録ではない（白水2006 p.135）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.135: アブラムシが寄生したコナラに産卵することが多い。孵化幼虫はアブラムシまたはキジラミの甘露をなめ、3齢からクロオオアリの巣内で養育される。",
+      "category": "non-feeding oviposition substrate",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.135 原画像の別見出し「産卵植物」。孵化幼虫は甘露、3齢以降はアリによる養育。植物組織食の記録ではない。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-005529",
+        "insect_id": "species-20260",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物。アブラムシが寄生したコナラに産卵することが多い。植物を摂食する記録ではない（白水2006 p.135）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-005530",
+      "before": {
+        "record_id": "hostplant-005530",
+        "insect_id": "species-20260",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005530",
+        "insect_id": "species-20260",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物 / 鹿児島県鹿屋市および九州中部阿蘇地方でアキグミへの産卵が観察されている / 植物を摂食する記録ではない（白水2006 p.135）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.135: 鹿児島県鹿屋市および九州中部阿蘇地方でアキグミへの産卵が観察されている。孵化幼虫はアブラムシまたはキジラミの甘露をなめ、3齢からクロオオアリの巣内で養育される。",
+      "category": "non-feeding oviposition substrate",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.135 原画像の別見出し「産卵植物」。孵化幼虫は甘露、3齢以降はアリによる養育。植物組織食の記録ではない。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-005530",
+        "insect_id": "species-20260",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物。鹿児島県鹿屋市および九州中部阿蘇地方でアキグミへの産卵が観察されている。植物を摂食する記録ではない（白水2006 p.135）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-005531",
+      "before": {
+        "record_id": "hostplant-005531",
+        "insect_id": "species-20260",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005531",
+        "insect_id": "species-20260",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物 / 三重県でススキノアブラムシの寄生したススキに多く産卵するのが観察されている / 植物を摂食する記録ではない（白水2006 p.135）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.135: 三重県でススキノアブラムシの寄生したススキに多く産卵するのが観察されている。孵化幼虫はアブラムシまたはキジラミの甘露をなめ、3齢からクロオオアリの巣内で養育される。",
+      "category": "non-feeding oviposition substrate",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.135 原画像の別見出し「産卵植物」。孵化幼虫は甘露、3齢以降はアリによる養育。植物組織食の記録ではない。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-005531",
+        "insect_id": "species-20260",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵植物。三重県でススキノアブラムシの寄生したススキに多く産卵するのが観察されている。植物を摂食する記録ではない（白水2006 p.135）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-005830",
+      "before": {
+        "record_id": "hostplant-005830",
+        "insect_id": "species-20295",
+        "plant_name": "エゾツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005830",
+        "insect_id": "species-20295",
+        "plant_name": "エゾツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "羅臼岳で産卵を観察 / 幼虫の摂食は当該出典に記載なし（白水2006 p.169）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.169: カラフトルリシジミが羅臼岳でエゾツツジに産卵。幼虫摂食記載なし。",
+      "category": "oviposition only",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.169 原画像では幼虫食草リストと羅臼岳の産卵観察を別記。別報告ではエゾツツジが食草と推察されるが直接幼虫摂食の証拠なし。産卵という出典の証拠区分だけを変更。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-005830",
+        "insect_id": "species-20295",
+        "plant_name": "エゾツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "羅臼岳で産卵を観察。幼虫の摂食は当該出典に記載なし（白水2006 p.169）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-006213",
+      "before": {
+        "record_id": "hostplant-006213",
+        "insect_id": "species-20379",
+        "plant_name": "チガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006213",
+        "insect_id": "species-20379",
+        "plant_name": "チガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵が観察された植物 / 幼虫の摂食は当該出典に記載なし（白水2006 p.272）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.272: クロコノマチョウの食草欄はチガヤ・アシボソ・チョウセンガリヤスへの産卵を別記。チガヤでの幼虫食餌記録は同頁にない。",
+      "category": "oviposition only",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.272 原画像で主な食草とチガヤ・アシボソ・チョウセンガリヤスへの産卵観察を別記。チガヤの摂食は同出典に具体的に記載されない。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-006213",
+        "insect_id": "species-20379",
+        "plant_name": "チガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵が観察された植物。幼虫の摂食は当該出典に記載なし（白水2006 p.272）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-005325",
+      "before": {
+        "record_id": "hostplant-005325",
+        "insect_id": "species-20232",
+        "plant_name": "ホソバガシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005325",
+        "insect_id": "species-20232",
+        "plant_name": "ホソバガシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "カシワとミズナラの雑種ホソバガシワから卵が得られた / 幼虫の摂食は当該出典に記載なし（白水2006 p.98）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.98: カシワとミズナラの雑種ホソバガシワから卵が得られた。幼虫の摂食は当該出典に記載なし",
+      "category": "egg-only association",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.98 原画像でカシワを食樹とし、カシワとミズナラの雑種ホソバガシワは卵が得られたと別記。卵採集を記録し、摂食不可とは主張しない。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-005324",
+          "insect_id": "species-20232",
+          "plant_name": "カシワ",
+          "plant_family": "ブナ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        }
+      ],
+      "canonical_pair_preserved": true,
+      "source_proposed_after": {
+        "record_id": "hostplant-005325",
+        "insect_id": "species-20232",
+        "plant_name": "ホソバガシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "カシワとミズナラの雑種ホソバガシワから卵が得られた。幼虫の摂食は当該出典に記載なし（白水2006 p.98）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "hostplant-butterfly-audit-20260704-0016",
+      "before": {
+        "record_id": "hostplant-butterfly-audit-20260704-0016",
+        "insect_id": "species-20435",
+        "plant_name": "サトウキビ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "産卵例"
+      },
+      "after": {
+        "record_id": "hostplant-butterfly-audit-20260704-0016",
+        "insect_id": "species-20435",
+        "plant_name": "サトウキビ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "サトウキビに産卵した例がある / 幼虫の摂食は当該出典に記載なし（白水2006 p.324）"
+      },
+      "evidence": "白水隆 (2006) 日本産蝶類標準図鑑 p.324: サトウキビに産卵した例がある。幼虫の摂食は当該出典に記載なし",
+      "category": "oviposition only",
+      "decision": "source_role_only_validated",
+      "independent_reason": "p.324 原画像でオガサワラススキと飼育時のススキを記載し、サトウキビ産卵例は別記。",
+      "original_image_direct": true,
+      "live_before_exact": true,
+      "local_worktree_before_exact": true,
+      "other_current_exact_insect_plant_pairs": [],
+      "require_before_exact_on_target": true,
+      "independent_host_records": [],
+      "canonical_pair_preserved": false,
+      "source_proposed_after": {
+        "record_id": "hostplant-butterfly-audit-20260704-0016",
+        "insect_id": "species-20435",
+        "plant_name": "サトウキビ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "サトウキビに産卵した例がある。幼虫の摂食は当該出典に記載なし（白水2006 p.324）。"
+      },
+      "notes_normalization": "Existing getHostPlantNoteCleanup: delimiter and terminal punctuation normalization only; wording, locality, limits and reference retained."
+    },
+    {
+      "id": "host-literature-20261124-018",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-literature-20261124-018",
+        "insect_id": "species-4527",
+        "plant_name": "ナガミボチョウジ",
+        "plant_family": "アカネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "富永智 (1998) 蛾類通信198号",
+        "notes": "沖縄本島でナガミボチョウジの葉裏の縁に産卵する成虫を観察"
+      },
+      "after": {
+        "record_id": "host-literature-20261124-018",
+        "insect_id": "species-4527",
+        "plant_name": "ナガミボチョウジ",
+        "plant_family": "アカネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "富永智 (1998) 蛾類通信198号",
+        "notes": "沖縄本島でナガミボチョウジの葉裏の縁に産卵する成虫を観察"
+      },
+      "evidence": {
+        "source": "富永 (1998), 蛾類通信198, p. 379",
+        "reason": "成虫がナガミボチョウジ葉裏縁に産卵。別の幼虫飼育行 hostplant-906716 を維持。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-906716",
+          "insect_id": "species-4527",
+          "plant_name": "ナガミボチョウジ",
+          "plant_family": "アカネ科",
+          "observation_type": "飼育",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "富永智 (1998) 蛾類通信198号",
+          "notes": "沖縄本島で産み付けられた卵を植物ごと持ち帰り、鉢植えのナガミボチョウジを与えて成虫まで飼育"
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-society-journals-20261124-020",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-society-journals-20261124-020",
+        "insect_id": "species-20307",
+        "plant_name": "ゼニバアオイ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+        "notes": "1997年10月10日、神戸市西区岩岡町で産卵を観察 / 若齢〜中齢幼虫の巣も確認"
+      },
+      "after": {
+        "record_id": "host-society-journals-20261124-020",
+        "insect_id": "species-20307",
+        "plant_name": "ゼニバアオイ",
+        "plant_family": "アオイ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+        "notes": "1997年10月10日、神戸市西区岩岡町で産卵を観察 / 若齢〜中齢幼虫の巣も確認"
+      },
+      "evidence": {
+        "source": "近藤 (1997), きべりはむし25(2), p. 59",
+        "reason": "ゼニバアオイへの産卵目撃と幼虫巣確認。別の幼虫行 host-society-journals-20261124-019 を維持。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [
+        {
+          "record_id": "host-society-journals-20261124-019",
+          "insect_id": "species-20307",
+          "plant_name": "ゼニバアオイ",
+          "plant_family": "アオイ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」",
+          "notes": "神戸市西区岩岡町で幼虫の巣を多数確認 / 1996年12月に持ち帰った終齢幼虫は同じ植物を食べて蛹化"
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-society-journals-20261124-023",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-society-journals-20261124-023",
+        "insect_id": "species-20249",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "中村具見 (2005) 「高梁市玉川町でメスアカミドリシジミを採集」",
+        "notes": "2004年2月1日、岡山県高梁市玉川町下切のヤマザクラから19卵を採集 / 飼育羽化した雌雄の標本写真が掲載されている"
+      },
+      "after": {
+        "record_id": "host-society-journals-20261124-023",
+        "insect_id": "species-20249",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "中村具見 (2005) 「高梁市玉川町でメスアカミドリシジミを採集」",
+        "notes": "2004年2月1日、岡山県高梁市玉川町下切のヤマザクラから19卵を採集 / 飼育羽化した雌雄の標本写真が掲載されている"
+      },
+      "evidence": {
+        "source": "中村 (2005), すずむし140, p. 95",
+        "reason": "ヤマザクラから19卵採集、飼育羽化標本写真。具体的な飼育食材は記載されない。",
+        "direct_image_verified": true
+      },
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-005413",
+          "insect_id": "species-20249",
+          "plant_name": "ヤマザクラ",
+          "plant_family": "バラ科",
+          "observation_type": "野外",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "該当頁 122"
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-society-journals-20261124-024",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-society-journals-20261124-024",
+        "insect_id": "species-20249",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "中村具見 (2005) 「美星町中央部におけるメスアカミドリシジミの記録」",
+        "notes": "2004年2月29日、岡山県小田郡美星町明治と三山のヤマザクラから卵を採集 / 両地点で飼育羽化を確認"
+      },
+      "after": {
+        "record_id": "host-society-journals-20261124-024",
+        "insect_id": "species-20249",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "中村具見 (2005) 「美星町中央部におけるメスアカミドリシジミの記録」",
+        "notes": "2004年2月29日、岡山県小田郡美星町明治と三山のヤマザクラから卵を採集 / 両地点で飼育羽化を確認"
+      },
+      "evidence": {
+        "source": "中村 (2005), すずむし140, pp. 95–96",
+        "reason": "ヤマザクラから計9卵採集、羽化写真。具体的な飼育食材は記載されない。",
+        "direct_image_verified": true
+      },
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-005413",
+          "insect_id": "species-20249",
+          "plant_name": "ヤマザクラ",
+          "plant_family": "バラ科",
+          "observation_type": "野外",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "該当頁 122"
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-society-journals-20261124-025",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-society-journals-20261124-025",
+        "insect_id": "species-20183",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+        "notes": "1977年6月、屋外の庭の鉢植えで葉への産卵を観察"
+      },
+      "after": {
+        "record_id": "host-society-journals-20261124-025",
+        "insect_id": "species-20183",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」",
+        "notes": "1977年6月、屋外の庭の鉢植えで葉への産卵を観察"
+      },
+      "evidence": {
+        "source": "佐々木 (1979), ひろおび4, p. 20",
+        "reason": "鉢植えカラスザンショウ葉への産卵目撃。別行 hostplant-004923 の幼虫記録を維持。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-004923",
+          "insect_id": "species-20183",
+          "plant_name": "カラスザンショウ",
+          "plant_family": "ミカン科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-society-journals-20261124-031",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-society-journals-20261124-031",
+        "insect_id": "species-20379",
+        "plant_name": "ジュズダマ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "谷川大海 (1995) 「クロコノマチョウについて」",
+        "notes": "兵庫県洲本市の林床で野外の卵を確認 / 調査で野外の卵が最も多かった植物"
+      },
+      "after": {
+        "record_id": "host-society-journals-20261124-031",
+        "insect_id": "species-20379",
+        "plant_name": "ジュズダマ",
+        "plant_family": "イネ科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "谷川大海 (1995) 「クロコノマチョウについて」",
+        "notes": "兵庫県洲本市の林床で野外の卵を確認 / 調査で野外の卵が最も多かった植物"
+      },
+      "evidence": {
+        "source": "谷川 (1995), Parnassius 42, pp. 15–17",
+        "reason": "自然状態の卵数最多。別行 host-society-journals-20261124-030 の飼育および食草記録を維持。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-006211",
+          "insect_id": "species-20379",
+          "plant_name": "ジュズダマ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "host-society-journals-20261124-030",
+          "insect_id": "species-20379",
+          "plant_name": "ジュズダマ",
+          "plant_family": "イネ科",
+          "observation_type": "飼育（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "谷川大海 (1993) 「クロコノマチョウの飼育」",
+          "notes": "淡路島でジュズダマを与え、室内の飼育箱や袋がけで羽化まで確認"
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-society-journals-20261124-034",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-society-journals-20261124-034",
+        "insect_id": "species-20357",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉表・枝",
+        "life_stage": "卵",
+        "reference": "谷川大海 (1993) 「コムラサキの飼育」",
+        "notes": "淡路島で野外の雌がヤナギの葉表や枝に産卵するのを確認 / ヤナギは属まで"
+      },
+      "after": {
+        "record_id": "host-society-journals-20261124-034",
+        "insect_id": "species-20357",
+        "plant_name": "ヤナギ属",
+        "plant_family": "ヤナギ科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉表・枝",
+        "life_stage": "卵",
+        "reference": "谷川大海 (1993) 「コムラサキの飼育」",
+        "notes": "淡路島で野外の雌がヤナギの葉表や枝に産卵するのを確認 / ヤナギは属まで"
+      },
+      "evidence": {
+        "source": "谷川 (1993), Parnassius 40, p. 12",
+        "reason": "自然条件で葉表・枝への産卵目撃。別行 host-society-journals-20261124-035 の飼育を維持。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [
+        {
+          "record_id": "host-society-journals-20261124-035",
+          "insect_id": "species-20357",
+          "plant_name": "ヤナギ属",
+          "plant_family": "ヤナギ科",
+          "observation_type": "飼育（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "谷川大海 (1993) 「コムラサキの飼育」",
+          "notes": "淡路島で葉幅の狭いヤナギを与え、飼育下で羽化まで確認 / ヤナギは属まで"
+        }
+      ],
+      "canonical_pair_preserved": true
+    },
+    {
+      "id": "host-literature-recheck-20261125-003",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-literature-recheck-20261125-003",
+        "insect_id": "species-20392",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "新家 勝 (2001)",
+        "notes": "兵庫県武田尾で産卵 / ふ化は未確認"
+      },
+      "after": {
+        "record_id": "host-literature-recheck-20261125-003",
+        "insect_id": "species-20392",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "新家 勝 (2001)",
+        "notes": "兵庫県武田尾で産卵 / ふ化は未確認"
+      },
+      "evidence": {
+        "source": "新家 (2001), きべりはむし29(1), p. 50",
+        "reason": "武田尾でガガイモに産卵目撃。孵化が見られず、食草との判断は推定。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [],
+      "canonical_pair_preserved": false
+    },
+    {
+      "id": "host-literature-recheck-20261125-004",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-literature-recheck-20261125-004",
+        "insect_id": "species-20280",
+        "plant_name": "セイヨウミヤコグサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "浅田 卓 (2001)",
+        "notes": "淡路島で葉の表側の縁に産卵 / 近くの食痕の加害種は不明"
+      },
+      "after": {
+        "record_id": "host-literature-recheck-20261125-004",
+        "insect_id": "species-20280",
+        "plant_name": "セイヨウミヤコグサ",
+        "plant_family": "マメ科",
+        "observation_type": "産卵植物",
+        "plant_part": "葉",
+        "life_stage": "卵",
+        "reference": "浅田 卓 (2001)",
+        "notes": "淡路島で葉の表側の縁に産卵 / 近くの食痕の加害種は不明"
+      },
+      "evidence": {
+        "source": "浅田 (2001), きべりはむし29(1), p. 51",
+        "reason": "セイヨウミヤコグサに産卵目撃。近隣の食痕の加害種不明。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [],
+      "canonical_pair_preserved": false
+    },
+    {
+      "id": "host-literature-recheck-20261125-007",
+      "scope": "C",
+      "status": "役割修正候補",
+      "before": {
+        "record_id": "host-literature-recheck-20261125-007",
+        "insect_id": "species-20180",
+        "plant_name": "ハマボウフウ",
+        "plant_family": "セリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "広畑 政巳 (2017)",
+        "notes": "兵庫県高砂市の加古川河口で産卵"
+      },
+      "after": {
+        "record_id": "host-literature-recheck-20261125-007",
+        "insect_id": "species-20180",
+        "plant_name": "ハマボウフウ",
+        "plant_family": "セリ科",
+        "observation_type": "産卵植物",
+        "plant_part": "",
+        "life_stage": "卵",
+        "reference": "広畑 政巳 (2017)",
+        "notes": "兵庫県高砂市の加古川河口で産卵"
+      },
+      "evidence": {
+        "source": "広畑 (2017), きべりはむし40(1), p. 35",
+        "reason": "2017年4月16日加古川河口でハマボウフウへの産卵確認。原典は食餌植物と報告するが摂食観察なし。",
+        "direct_image_verified": true
+      },
+      "dependency": "産卵植物の役割表示対応と同時適用。CSV単独適用不可。",
+      "independent_host_records": [
+        {
+          "record_id": "hostplant-004867",
+          "insect_id": "species-20180",
+          "plant_name": "ハマボウフウ",
+          "plant_family": "セリ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        }
+      ],
+      "canonical_pair_preserved": true
+    }
+  ]
+}

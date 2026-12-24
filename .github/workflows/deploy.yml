@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       CI: true
       TZ: UTC
@@ -61,6 +61,11 @@ jobs:
       - name: Validate built artifact before upload
         run: npm run check:dist
 
+      - name: Verify direct profile loads and reloads in Chromium
+        run: |
+          npx playwright install --with-deps chromium
+          npm run check:profile-paint
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
@@ -71,7 +76,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

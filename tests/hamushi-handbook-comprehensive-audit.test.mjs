@@ -1,3 +1,4 @@
+import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -7,7 +8,9 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
+import { kanagawaNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
+import { getBibliographyEntry } from '../src/utils/bibliography.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const AUDIT_PATH = path.join(
@@ -23,7 +26,7 @@ const CANONICAL_MERGE_PATH = path.join(
   ROOT,
   'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
 );
-const AUDIT_SHA256 = '54a9150178ce632cf8e3422ca6009c17f23168e0eb4eb82cc0d3c84a78e7d5e8';
+const AUDIT_SHA256 = '22e6fbca2462eee16f76de4e3df301277ba43152e286f43e36ba9f566abbaa68';
 const SOURCE = 'ハムシハンドブック';
 const audit = JSON.parse(fs.readFileSync(AUDIT_PATH, 'utf8'));
 const source6Audit = JSON.parse(fs.readFileSync(SOURCE6_AUDIT_PATH, 'utf8'));
@@ -57,6 +60,13 @@ function makePendingFixture() {
       path.join(normalizedDir, fileName),
     );
   }
+  // The July actions did not address the unresolved provenance rows.
+  // Restore the authenticated predecessor for the historical 249-note count.
+  const file = path.join(normalizedDir, 'general_notes.csv');
+  const { parsed, rows } = readRows(file);
+  const { prior } = kanagawaNoteHistory(rows);
+  assert.equal(prior.size, 281);
+  writeRows(file, parsed.header, rows.map(r => prior.get(r.record_id) ?? r), Boolean(parsed.bom));
   const reverseTableActions = (filePath, actions) => {
     const { parsed, rows: originalRows } = readRows(filePath);
     let rows = originalRows.map((row) => ({ ...row }));
@@ -132,6 +142,11 @@ const expectedSourceCountAfterAudit = (beforeCount, actions) => beforeCount + ac
 test('the ledger covers every current handbook row and all 203 transcribed accounts', () => {
   assert.equal(sha256(fs.readFileSync(AUDIT_PATH)), AUDIT_SHA256);
   assert.equal(audit.source.reference, SOURCE);
+  const book = getBibliographyEntry(SOURCE);
+  assert.equal(audit.source.author, '尾園暁');
+  assert.equal(audit.source.author, book.authors.join('').replace(/\s/g, ''));
+  assert.equal(audit.source.publisher, book.publisher);
+  assert.equal(audit.source.year, Number(book.year));
   assert.equal(audit.source.year, 2014);
   assert.equal(audit.source.original_files.length, 44);
   assert.equal(audit.source_accounts.length, 203);
@@ -213,7 +228,7 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
     assert.equal(notes.get('note-000507').content, '4〜9月');
     assert.equal(notes.has('note-000260'), false);
     assert.equal(
-      hostRows.filter((row) => row.reference === SOURCE).length,
+      hostRows.map(row=>row.record_id==='hostplant-006873'?projectGuard30Predecessor(row):row).filter((row) => row.reference.replace(/ p\. \d+$/u, '') === SOURCE).length,
       expectedSourceCountAfterAudit(audit.counts.current_source_host_rows, audit.host_actions),
     );
     assert.equal(
@@ -232,17 +247,17 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
   }
 });
 
-test('the production checkout recognizes four later canonical host merges', () => {
+test('the production checkout recognizes four canonical host merges and the reviewed Castanopsis group', () => {
   const result = runApply(ROOT, '--check');
   assert.equal(result.status, 0, result.stderr || result.stdout);
   const summary = JSON.parse(result.stdout);
   assert.equal(summary.state, 'applied_downstream');
   assert.equal(summary.changed, 0);
-  assert.equal(summary.downstream_rows, 4);
-  assert.equal(
-    summary.downstream_audit,
+  assert.equal(summary.downstream_rows, 5);
+  assert.deepEqual(summary.downstream_audits, [
     'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
-  );
+    'reports/host-name-audit-2026-12-04/decisions.json',
+  ]);
 });
 
 test('unexpected before-state drift is rejected before either table is written', () => {

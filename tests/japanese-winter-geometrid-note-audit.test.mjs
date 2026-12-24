@@ -48,7 +48,7 @@ test('all 70 winter-geometrid notes are restored or verified with page provenanc
 
   const first = runApply(notesPath);
   assert.equal(first.status, 0, first.stderr || first.stdout);
-  assert.match(first.stdout, /"content_replaced": 9/);
+  assert.match(first.stdout, /"content_replaced": 10/);
   assert.match(first.stdout, /"page_added": 70/);
   const afterFirst = fs.readFileSync(notesPath);
   const rows = Papa.parse(afterFirst.toString('utf8'), { header: true, skipEmptyLines: true }).data;

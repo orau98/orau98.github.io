@@ -18,8 +18,8 @@ export default function ListFilterPanel({
   getClearFilterLabel,
   controlsClassName = '',
   resultsLabel = '',
-  // 見出し行の右端に並べる要素（sm以上: 表示切替・並び替え）。操作帯を1段にまとめて結果を上へ寄せる
-  headerEnd = null,
+  // 表示設定は見出し行の右端、モバイルシートでは絞り込み条件の下に置く
+  displayControls = null,
   // 開閉パネル内、各種セレクトの上に置く要素（クイック絞り込みチップ）
   beforeControls = null,
   children,
@@ -85,20 +85,16 @@ export default function ListFilterPanel({
                 )}
               </div>
 
-              {(resultsLabel || headerEnd) && (
-                <div className="ml-auto flex flex-wrap items-center justify-end gap-2 sm:gap-3">
-                  {resultsLabel && (
-                    <div
-                      className="text-right text-xs font-semibold text-slate-600 dark:text-slate-300"
-                      role="status"
-                      aria-live="polite"
-                    >
-                      {resultsLabel}
-                    </div>
-                  )}
-                  {headerEnd}
+              {resultsLabel && (
+                <div
+                  className="ml-auto text-right text-xs font-semibold text-slate-600 dark:text-slate-300"
+                  role="status"
+                  aria-live="polite"
+                >
+                  {resultsLabel}
                 </div>
               )}
+              {displayControls}
             </div>
           </div>
         </div>
@@ -155,7 +151,7 @@ export default function ListFilterPanel({
           {children}
         </fieldset>
       </div>
-
+      {hideHeader && displayControls}
     </div>
   );
 }

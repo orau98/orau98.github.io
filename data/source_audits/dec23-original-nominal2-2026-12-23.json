@@ -1,0 +1,129 @@
+{
+  "base_tree": "2bf843ad285cf2d05a7489c33c0648e4ef129685",
+  "scope": "Two independent original-image exact name spelling/punctuation corrections; no taxonomic rank, species identity, relationships or Japanese route changes. Former English metadata URL redirects to same taxon. Hold species-21569 due to Japanese name collision.",
+  "changes": [
+    {
+      "id": "species-2936",
+      "before": {
+        "insect_id": "species-2936",
+        "family": "Crambidae",
+        "family_jp": "ツトガ科",
+        "subfamily": "Crambinae",
+        "subfamily_jp": "ツトガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Calamotropha",
+        "subgenus": "",
+        "species": "atkinsoni",
+        "subspecies": "",
+        "author": "Zeeler",
+        "year": "1863",
+        "japanese_name": "クロテンツトガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Calamotropha atkinsoni Zeeler, 1863",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-2936",
+        "family": "Crambidae",
+        "family_jp": "ツトガ科",
+        "subfamily": "Crambinae",
+        "subfamily_jp": "ツトガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Calamotropha",
+        "subgenus": "",
+        "species": "atkinsoni",
+        "subspecies": "",
+        "author": "Zeller",
+        "year": "1863",
+        "japanese_name": "クロテンツトガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Calamotropha atkinsoni Zeller, 1863",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "fields": [
+        "author",
+        "scientific_name"
+      ],
+      "previous_meta_slug": "calamotropha-atkinsoni-zeeler-1863",
+      "current_meta_slug": "calamotropha-atkinsoni-zeller-1863",
+      "evidence": {
+        "source": "Zeller (1863) Chilonidarum et Crambidarum genera et species. title PDF5, p8 PDF16 Calamotropha nov. gen., p9 PDF17 no.3 ATKINSONI. https://archive.org/download/CUbiodiversity1128015/CUbiodiversity1128015.pdf#page=17",
+        "images_sha256": [
+          "1422f21bc4d4fffda32b36a769169f2d65606d1329ed1eff30ff15127e93aa95",
+          "695a10444c7cd742a11f148a1decb0e2e8649c4a9d687592f80c2cb89d7e8b33",
+          "d6b072a482d4a9923950f0e0cb85e69e1e50e5a1639a768456bae88bd449ae79"
+        ]
+      }
+    },
+    {
+      "id": "species-23155",
+      "before": {
+        "insect_id": "species-23155",
+        "family": "Sesiidae",
+        "family_jp": "スカシバガ科",
+        "subfamily": "Tinthiinae",
+        "subfamily_jp": "ヒメスカシバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Tinthia",
+        "subgenus": "",
+        "species": "cuprealis",
+        "subspecies": "",
+        "author": "(Moore)",
+        "year": "1877",
+        "japanese_name": "カジノキヒメスカシバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Tinthia cuprealis (Moore), 1877",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-23155",
+        "family": "Sesiidae",
+        "family_jp": "スカシバガ科",
+        "subfamily": "Tinthiinae",
+        "subfamily_jp": "ヒメスカシバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Tinthia",
+        "subgenus": "",
+        "species": "cuprealis",
+        "subspecies": "",
+        "author": "(Moore)",
+        "year": "1877",
+        "japanese_name": "カジノキヒメスカシバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Tinthia cuprealis (Moore, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "fields": [
+        "scientific_name"
+      ],
+      "previous_meta_slug": "tinthia-cuprealis-moore-1877",
+      "current_meta_slug": "tinthia-cuprealis",
+      "evidence": {
+        "source": "Yata et al. (2023) Tinea 26(4):392-399, p392/PDF94 title and abstract, original first Japanese record. https://publ.moth.jp/tinea/tinea26-4.pdf#page=94",
+        "images_sha256": [
+          "0a95efc3af6789196c7cdc17584dfc2572633bf2edac07cc3b2c8e7dd583d415"
+        ]
+      }
+    }
+  ]
+}

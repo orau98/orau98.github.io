@@ -1,0 +1,62 @@
+{
+  "base_commit": "06c02e8e0961b0534809b9a7434b231c58c8a457",
+  "base_table_sha256": "49df78796baa6a7cd2cd4a4d6b7c9017f1c8dfc7eb23c8f50c276fdae2136e6c",
+  "counts": {
+    "modified": 2,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "hostplant-006157",
+      "before": {
+        "record_id": "hostplant-006157",
+        "insect_id": "species-20359",
+        "plant_name": "ヒゲノガリヤス",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006157",
+        "insect_id": "species-20359",
+        "plant_name": "ヒメノガリヤス",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "Shirozu2006 p246 exact plant name, distinct Calamagrostis longiseta vs hakonensis profiles; no conditions inferred"
+    },
+    {
+      "id": "hostplant-005909",
+      "before": {
+        "record_id": "hostplant-005909",
+        "insect_id": "species-20308",
+        "plant_name": "カラムグラ",
+        "plant_family": "クワ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005909",
+        "insect_id": "species-20308",
+        "plant_name": "カナムグラ",
+        "plant_family": "アサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "evidence": "Shirozu2006 p187 アカタテハ lists カナムグラ, OCR カラムグラ, plant-profile-002039 and 6 existing rows アサ科"
+    }
+  ]
+}

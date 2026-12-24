@@ -7,6 +7,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 import Papa from 'papaparse';
+import { isOriginalDistinctPlantPair, isOriginalSuccessorValue, originalSuccessorExpected } from '../scripts/lib/plantOriginalSuccessors20261223.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SCOPE_PATH = path.join(
@@ -178,6 +179,13 @@ test('the original-PDF ledgers seal the omission, identification, and integrity 
   assert.equal(scope.publication_rules.single_identification_owner_per_profile, true);
   assert.deepEqual(countBy(profileAudits, 'audit_batch'), scope.profile_audit_batches);
   assert.deepEqual(countBy(identificationAudits, 'audit_batch'), scope.identification_audit_batches);
+  for (const [source, { volume }] of Object.entries(scope.sources)) {
+    assert.equal(
+      profileAudits.filter((row) => row.source === source).length,
+      scope.coverage_reconciliation[`volume${volume}_profile_candidate_decisions`],
+      source,
+    );
+  }
   assert.equal(profileAudits.length, scope.coverage_reconciliation.total_profile_candidate_decisions);
   assert.equal(
     profileAudits.filter((row) => row.decision === 'include').length,
@@ -338,7 +346,10 @@ test('the original-PDF ledgers seal the omission, identification, and integrity 
       assert.ok(source, `${label}: unknown source in ${row.audit_id}`);
       assert.equal(row.source_pdf_file, source.pdf_file, `${label}: ${row.audit_id}`);
       assert.equal(row.source_pdf_sha256, source.source_pdf_sha256, `${label}: ${row.audit_id}`);
-      assert.equal(row.reviewed_on, scope.reviewed_on, `${label}: ${row.audit_id}`);
+      assert.ok(
+        [scope.reviewed_on, ...scope.followup_review_dates].includes(row.reviewed_on),
+        `${label}: ${row.audit_id}`,
+      );
       assert.ok(clean(row.review_note), `${label}: ${row.audit_id} should explain the decision`);
       const pdfPages = numericPageReferences(row.pdf_page);
       const printedPages = numericPageReferences(row.printed_page);
@@ -370,7 +381,7 @@ test('the original-PDF ledgers seal the omission, identification, and integrity 
     assert.ok(source, row.audit_id);
     assert.equal(row.source_pdf_file, source.pdf_file, row.audit_id);
     assert.equal(row.source_pdf_sha256, source.source_pdf_sha256, row.audit_id);
-    assert.equal(row.reviewed_on, scope.reviewed_on, row.audit_id);
+    assert.ok([scope.reviewed_on, ...scope.followup_review_dates].includes(row.reviewed_on), row.audit_id);
     assert.ok(clean(row.review_note), row.audit_id);
     assert.ok(['merge', 'replace'].includes(clean(row.page_reference_action) || 'merge'), row.audit_id);
     if (clean(row.corrected_plant_name)) {
@@ -419,7 +430,7 @@ test('the original-PDF ledgers seal the omission, identification, and integrity 
     assert.ok(source, row.audit_id);
     assert.equal(row.source_pdf_file, source.pdf_file, row.audit_id);
     assert.equal(row.source_pdf_sha256, source.source_pdf_sha256, row.audit_id);
-    assert.equal(row.reviewed_on, scope.reviewed_on, row.audit_id);
+    assert.ok([scope.reviewed_on, ...scope.followup_review_dates].includes(row.reviewed_on), row.audit_id);
     assert.ok(
       clean(row.corrected_plant_name) ||
       clean(row.corrected_scientific_name) ||
@@ -497,6 +508,9 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
   );
   assert.equal(new Set(rows.map(rowKey)).size, rows.length, 'each source/plant pair should be unique');
   const byKey = new Map(rows.map((row) => [rowKey(row), row]));
+  assert.equal(new Set(rows.map((row) => row.profile_id)).size, rows.length);
+  assert.equal(byKey.get('日本の野生植物 第2巻\u0000ホトケノザ').profile_id, 'plant-profile-003939');
+  assert.equal(byKey.get('日本の野生植物 第1巻\u0000ヤブヘビイチゴ').profile_id, 'plant-profile-002137');
   const correctedNameByKey = new Map(nameAudits.map((row) => [
     rowKey(row),
     clean(row.corrected_plant_name) || clean(row.plant_name),
@@ -523,6 +537,37 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
   const integrityByTarget = new Map(
     integrityAudits.map((row) => [`${integrityPublishedRowKey(row)}\u0000${row.field}`, row.after]),
   );
+  // These three July citations pointed to the facing key/page instead
+  // of the account. Validate *both* historical coordinates and the exact
+  // authenticated replacement. All other historical locators must survive.
+  const citationMoves = new Map([
+    ['wildplants-v2-parser-miss-0100', ['タマサンゴ', '172', '342', '343', '003673-habitat']],
+    ['wildplants-v2-parser-miss-0155', ['ナガバキタアザミ', '256', '510', '511', '004314-citation']],
+    ['wildplants-profile-integrity-manual-0026', ['エダウチアカバナ', '44', '86', '87', '002684-flower_period']],
+  ]);
+  const resolvedMoves = new Set();
+  const expectedPrintedPages = (audit, actual) => {
+    const move = citationMoves.get(audit.audit_id);
+    if (!move) return pageReferences(audit.printed_page);
+    const [name, pdf, from, to, suffix] = move;
+    const source = '日本の野生植物 第2巻';
+    const bookHash = '2d104638c72cbfc58f17ab38223bce3d7798f72abc2d14fa4495a3a7546f3b12';
+    assert.deepEqual(
+      [audit.source, audit.source_pdf_sha256, audit.plant_name, audit.pdf_page, audit.printed_page],
+      [source, bookHash, name, pdf, from], audit.audit_id,
+    );
+    const successor = integrityAudits.find(row => row.audit_id === 'wildplants-profile-integrity-20261215-' + suffix);
+    assert.ok(successor, audit.audit_id);
+    assert.deepEqual(
+      [successor.source, successor.source_pdf_sha256, successor.plant_name, successor.pdf_page,
+        successor.printed_page, successor.page_reference_action, successor.verification_method],
+      [source, bookHash, name, pdf, to, 'replace', 'original_pdf_full_field_visual_review'], audit.audit_id,
+    );
+    assert.deepEqual([actual.page, actual.printed_page], [pdf, to], audit.audit_id);
+    assert.equal(2 * Number(pdf) - 1, Number(to));
+    resolvedMoves.add(audit.audit_id);
+    return [to];
+  };
   const integrityByProfile = new Map();
   for (const audit of integrityAudits) {
     if (!integrityByProfile.has(integrityPublishedRowKey(audit))) {
@@ -550,7 +595,9 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     assert.doesNotMatch(text, CJK_SPACE_PATTERN, rowKey(row));
     assert.doesNotMatch(text, PUNCTUATION_SPACE_PATTERN, rowKey(row));
     assert.doesNotMatch(text, OCR_PUNCTUATION_PATTERN, rowKey(row));
-    assert.doesNotMatch(text, UNVERIFIED_ASSERTION_PATTERN, rowKey(row));
+    for (const field of FACT_FIELDS) {
+      if (!isOriginalSuccessorValue(row, field, row[field])) assert.doesNotMatch(row[field], UNVERIFIED_ASSERTION_PATTERN, rowKey(row));
+    }
     assert.doesNotMatch(text, KNOWN_OCR_CORRUPTION_PATTERN, rowKey(row));
     assert.doesNotMatch(
       ['habit', 'height', 'flower_period', 'distribution', 'habitat']
@@ -608,7 +655,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
         const sameTaxonAfterOcr = editDistance(firstBinomial[0], secondBinomial[0]) <= 1 &&
           editDistance(firstBinomial[1], secondBinomial[1]) <= 1;
         assert.equal(
-          sameTaxonAfterOcr,
+          sameTaxonAfterOcr && !isOriginalDistinctPlantPair(first, second),
           false,
           `probable retained OCR-name duplicate: ${rowKey(first)} / ${second.plant_name}`,
         );
@@ -635,7 +682,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
       }
       if (field === 'printed_page') {
         const actualPages = new Set(pageReferences(actual.printed_page));
-        for (const page of pageReferences(audit.printed_page)) assert.ok(actualPages.has(page), audit.audit_id);
+        for (const page of expectedPrintedPages(audit, actual)) assert.ok(actualPages.has(page), audit.audit_id);
         continue;
       }
       const target = `${rowKey(audit)}\u0000${field}`;
@@ -649,7 +696,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
         ? clean(nameAuditBySourceName.get(rowKey(audit))?.[correctionField])
         : '';
       const expected = nameCorrection || beforeNameAudit;
-      assert.equal(actual[field], expected, `${audit.audit_id}: ${field}`);
+      assert.equal(actual[field], originalSuccessorExpected(actual, field, expected), `${audit.audit_id}: ${field}`);
     }
     const actualPdfPages = new Set(pageReferences(actual.page));
     for (const page of pageReferences(audit.pdf_page)) assert.ok(actualPdfPages.has(page), audit.audit_id);
@@ -713,7 +760,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     const integrity = integrityByTarget.get(`${rowKey(audit)}\u0000${audit.cleanup_field}`);
     assert.equal(
       byKey.get(rowKey(audit))?.[audit.cleanup_field],
-      integrity === undefined ? audit.cleanup_replacement : integrity,
+      originalSuccessorExpected(byKey.get(rowKey(audit)), audit.cleanup_field, integrity === undefined ? audit.cleanup_replacement : integrity),
       audit.audit_id,
     );
   }
@@ -722,7 +769,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     const actualKey = integrityPublishedRowKey(audit);
     const actual = byKey.get(actualKey);
     assert.ok(actual, audit.audit_id);
-    assert.equal(actual[audit.field], audit.after, audit.audit_id);
+    assert.equal(actual[audit.field], originalSuccessorExpected(actual, audit.field, audit.after), audit.audit_id);
     assert.match(
       actual.extraction_method,
       /本文欄は原PDF画像目視確認＋手動修正/u,
@@ -736,10 +783,12 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     for (const page of pageReferences(audit.pdf_page)) {
       assert.ok(new Set(pageReferences(actual.page)).has(page), audit.audit_id);
     }
-    for (const page of pageReferences(audit.printed_page)) {
+    for (const page of expectedPrintedPages(audit, actual)) {
       assert.ok(new Set(pageReferences(actual.printed_page)).has(page), audit.audit_id);
     }
   }
+
+  assert.deepEqual(resolvedMoves, new Set(citationMoves.keys()));
 
   for (const audit of nameAudits) {
     const actual = byKey.get(nameAuditPublishedKey(audit));
@@ -747,8 +796,18 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     if (clean(audit.corrected_scientific_name)) {
       assert.equal(actual.scientific_name, audit.corrected_scientific_name, audit.audit_id);
     }
-    assert.ok(new Set(pageReferences(actual.page)).has(audit.pdf_page), audit.audit_id);
-    assert.ok(new Set(pageReferences(actual.printed_page)).has(audit.printed_page), audit.audit_id);
+    // The ledger preserves pairs (44;44 → 86;87); the profile deduplicates PDF pages.
+    const pdfPages = pageReferences(audit.pdf_page);
+    const printedPages = pageReferences(audit.printed_page);
+    assert.ok(pdfPages.length > 0, audit.audit_id);
+    assert.equal(pdfPages.length, printedPages.length, audit.audit_id);
+    const actualPdf = new Set(pageReferences(actual.page));
+    const actualPrinted = new Set(pageReferences(actual.printed_page));
+    for (const [i, pdf] of pdfPages.entries()) {
+      assert.ok(actualPdf.has(pdf), audit.audit_id);
+      assert.ok(actualPrinted.has(printedPages[i]), audit.audit_id);
+      assert.ok([2 * Number(pdf) - 2, 2 * Number(pdf) - 1].includes(Number(printedPages[i])), audit.audit_id);
+    }
   }
 
   assert.ok(byKey.has('日本の野生植物 第2巻\u0000ブゾロイバナ'));
@@ -795,9 +854,9 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
 
   for (const [plantName, expectedPdfPages, expectedPrintedPages] of [
     ['カンアオイ', '32', '62;63'],
-    ['イヌムギ', '150;151', '300'],
-    ['ジュズダマ', '165;166', '330'],
-    ['メノマンネングサ', '214;215', '428'],
+    ['イヌムギ', '150;151', '299;300'],
+    ['ジュズダマ', '165;166', '329;330'],
+    ['メノマンネングサ', '214;215', '427;428'],
     ['ダケカンバ', '286', '570;571'],
   ]) {
     const profile = byKey.get(`日本の野生植物 第1巻\u0000${plantName}`);
@@ -867,6 +926,28 @@ test('the production profile is byte-idempotent and a same-count substituted led
     assert.notEqual(unknownColumn.status, 0);
     assert.match(unknownColumn.stderr, /unexpected header/u);
 
+    const truncatedPeriodPath = path.join(dir, 'truncated-flower-period.csv');
+    const { fields, rows } = parseCsv(PROFILE_PATH);
+    // A locator-only profile decision also owns its flower period. Mutate an
+    // unowned field so replay cannot silently repair the injected truncation.
+    const owned = new Set([
+      ...parseCsv(PROFILE_AUDIT_PATH).rows.filter((r) => r.decision === 'include').map(rowKey),
+      ...parseCsv(IDENTIFICATION_AUDIT_PATH).rows.filter((r) => r.cleanup_field === 'flower_period').map(rowKey),
+      ...parseCsv(INTEGRITY_AUDIT_PATH).rows.filter((r) => r.field === 'flower_period').map(integrityPublishedRowKey),
+    ]);
+    const legacyProfile = rows.find((row) => row.flower_period
+      && row.extraction_method === 'macOS Vision OCR + rule parser' && !owned.has(rowKey(row)));
+    assert.ok(legacyProfile);
+    legacyProfile.flower_period = '3～6月だが';
+    fs.writeFileSync(truncatedPeriodPath, Papa.unparse(rows, { columns: fields, newline: '\n' }));
+    const truncatedPeriod = spawnSync(process.execPath, [APPLY_PATH, '--check'], {
+      cwd: ROOT,
+      encoding: 'utf8',
+      env: { ...process.env, WILDPLANTS_PROFILE_PATH: truncatedPeriodPath },
+    });
+    assert.notEqual(truncatedPeriod.status, 0);
+    assert.match(truncatedPeriod.stderr, /Published flower period appears incomplete/u);
+
     const duplicatePath = path.join(dir, 'duplicate-profile.csv');
     fs.writeFileSync(duplicatePath, `${profileLines.join('\n')}\n${profileLines.at(-1)}\n`);
     const duplicate = spawnSync(process.execPath, [APPLY_PATH, '--check'], {
@@ -891,3 +972,4 @@ test('local builds and GitHub Pages fail closed when the wild-plant audit drifts
   assert.match(pkg.scripts['build:data-lite'], /npm run check:wildplants-audit/u);
   assert.match(deployWorkflow, /run: npm run build\n/u);
 });
+

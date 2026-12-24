@@ -16,31 +16,36 @@ import {
   createSafeScientificPlantFilename,
   splitFilenameBase,
 } from "../utils/filename";
-import { hiraganaToKatakana, normalizeNFKC } from "../utils/text";
 import { getSearchMatchTier } from "../utils/searchRelevance";
+import { PLANT_QUERY_ALIASES, filterBySearchQuery, getRelevanceTerm, parseSearchQuery } from "../utils/searchQuery";
 import usePlantImageFilenames from "../hooks/usePlantImageFilenames";
+import useCardColumn from "../hooks/useCardColumn";
 import { getAssetBase, getAssetVersionQuery } from "../utils/assetPaths";
 import Pagination from "./Pagination";
 import ListFilterPanel from "./ListFilterPanel";
+import EmptyStateActions from "./EmptyStateActions";
+import MobileFilterSheet from "./MobileFilterSheet";
 import { isEnglishLocale } from "../utils/locale";
 import { makeDetailLinkState } from "../utils/navState";
 import { normalizePlantKey } from "../utils/plantNameUtils";
 import { buildPlantCanonicalMaps, countInsectLinkedPlants, mergePlantEntries } from "../utils/plantListMerge";
 import { buildPlantPath } from "../utils/siteTaxonomy";
 import {
-  formatScientificNameReact,
+  formatPlantScientificNameReact,
   renderLocalizedScientificNameListReact,
 } from "../utils/scientificNameFormatter.jsx";
 import {
   buildResponsivePicture,
+  LIST_CARD_IMAGE_SIZES,
 } from "../utils/imageSrcset";
 import ImageWithFallback from "./ImageWithFallback";
-import NoPhotoPlaceholder, { SubjectSilhouette } from "./ui/NoPhotoPlaceholder";
+import NoPhotoPlaceholder from "./ui/NoPhotoPlaceholder";
 import SearchableSelect from "./SearchableSelect";
-import { ListDisplayControls, PerPageSelect, PresetFilterChips } from "./ListToolbar";
+import { ListDisplayControls, PresetFilterChips } from "./ListToolbar";
 import ManualAdSlot from "./ManualAdSlot";
 import { Card } from "./ui";
 import { buildMoreLabel } from "../utils/hostVisitStyle";
+import { countFittingNames, getNameLineWidths } from "../utils/cardNameFit";
 
 const PER_PAGE_OPTIONS = [20, 50, 100];
 
@@ -56,6 +61,9 @@ const normalizeLatinBinomialPlain = (name) => {
   return t;
 };
 
+const UNMEASURED_COLUMN = { width: 0, isWide: false };
+
+// column は一覧の1列の幅（useCardColumn）。名前は入るだけ出し、残りを必ず「他N種」と書くために使う
 const HostPlantListItem = React.memo(
   ({
     plant,
@@ -68,6 +76,7 @@ const HostPlantListItem = React.memo(
     hasFlowerVisit = false,
     locale = "ja",
     viewMode = "cards",
+    column = UNMEASURED_COLUMN,
   }) => {
     const location = useLocation();
     const isEnglish = isEnglishLocale(locale);
@@ -82,9 +91,8 @@ const HostPlantListItem = React.memo(
           baseUrl: normalizedBase,
           folder: "plants",
           filename: imageFilename,
-          // グリッドは md:2列 / lg:3列 / 2xl:4列。実際の表示幅と一致させ、
-          // 過小指定でぼやけたり過大指定で帯域を無駄にしないようにする
-          sizes: "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, (max-width: 1536px) 33vw, 25vw",
+          // 一覧の2/3/4列幅または既存コンパクト画像の最大幅。
+          sizes: viewMode === "compact" ? "96px" : LIST_CARD_IMAGE_SIZES,
           query: assetVer,
           sourceFormats: ["webp"],
         })
@@ -110,17 +118,37 @@ const HostPlantListItem = React.memo(
       Number.isFinite(relatedCount) && relatedCount >= 0
         ? relatedCount
         : mothNames.length;
-    const visibleNames = mothNames.slice(0, 4);
-    const visibleDisplayNames = useMemo(
+    const isCompact = viewMode === "compact";
+    const insectCountLabel = isEnglish ? `${totalCount} insect species` : `昆虫 ${totalCount}種`;
+    const hasPhoto = Boolean(imageFilename) && !imageError;
+    const insectNames = useMemo(
       () =>
-        visibleNames
+        mothNames
+          .slice(0, 4)
           .map((name) =>
             isEnglish ? insectDisplayNameMap?.get(name) || name : name,
           )
           .filter(Boolean),
-      [visibleNames, insectDisplayNameMap, isEnglish],
+      [mothNames, insectDisplayNameMap, isEnglish],
     );
-    const extraCount = Math.max(0, totalCount - visibleNames.length);
+    const moreLabel = (count) => `${isEnglish ? ' ' : '…'}${buildMoreLabel(count, isEnglish)}`;
+    const visibleInsectCount = countFittingNames(insectNames, {
+      lineWidths: getNameLineWidths(column.width, isCompact
+        ? { lines: 1, chrome: column.isWide ? 8.375 : 7.375, textSize: 0.875 }
+        : column.isWide
+          ? { lines: 3, chrome: 2.125, lead: 1.75, indent: true, textSize: 0.875 }
+          : { lines: 1, chrome: 1.375, lead: 1.625, textSize: 0.75 }),
+      total: totalCount,
+      separator: isEnglish ? ', ' : '、',
+      moreLabel,
+    });
+    const extraCount = Math.max(0, totalCount - visibleInsectCount);
+    const insectSummary = (
+      <>
+        {renderLocalizedScientificNameListReact(insectNames.slice(0, visibleInsectCount), locale)}
+        {extraCount > 0 && <span className="whitespace-nowrap">{moreLabel(extraCount)}</span>}
+      </>
+    );
     const detail = plantDetails[plant] || {};
     const primaryName = isEnglish
       ? getPrimaryEnglishName({
@@ -134,7 +162,7 @@ const HostPlantListItem = React.memo(
         : (plant.replace(/\s*[\uFF08(][^\uFF09)]*\u79D1[^\uFF09)]*[\uFF09)]\s*$/, '').trim() || plant);
     const secondaryName = isEnglish ? buildJapaneseReferenceLabel(plant) : detail.familyName;
 
-    if (viewMode === "compact") {
+    if (isCompact) {
       return (
         <Card as="article" interactive className="group list-none overflow-hidden hover:border-emerald-400/60 dark:hover:border-emerald-500/60">
           <Link
@@ -143,9 +171,12 @@ const HostPlantListItem = React.memo(
             className="flex gap-3 p-3"
           >
             <div className="h-20 w-20 flex-shrink-0 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-900 sm:h-24 sm:w-24">
-              {imageFilename && !imageError ? (
+              {hasPhoto ? (
                 <ImageWithFallback
                   src={primaryImageSrc}
+                  srcSet={responsiveImage?.srcSet}
+                  sizes={responsiveImage?.sizes}
+                  sources={responsiveImage?.sources}
                   candidates={fallbackImageCandidates}
                   subject="sprout"
                   errorLabel={isEnglish ? "No image" : "画像なし"}
@@ -168,7 +199,7 @@ const HostPlantListItem = React.memo(
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div className="min-w-0">
                   <h3 className="line-clamp-1 text-base font-bold text-emerald-800 dark:text-emerald-200">
-                    {isEnglish && detail.scientificName ? formatScientificNameReact(primaryName) : primaryName}
+                    {isEnglish && detail.scientificName ? formatPlantScientificNameReact(primaryName) : primaryName}
                   </h3>
                   {secondaryName && (
                     <p className="line-clamp-1 text-sm text-emerald-700 dark:text-emerald-400">
@@ -195,10 +226,7 @@ const HostPlantListItem = React.memo(
                   {imageFilename ? (isEnglish ? "Photo" : "写真") : (isEnglish ? "No image listed" : "画像未掲載")}
                 </span>
               </div>
-              <p className="mt-2 line-clamp-1 text-sm text-slate-600 dark:text-slate-300">
-                {renderLocalizedScientificNameListReact(visibleDisplayNames, locale)}
-                {extraCount > 0 && `${isEnglish ? ' ' : '…'}${buildMoreLabel(extraCount, isEnglish)}`}
-              </p>
+              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{insectSummary}</p>
             </div>
           </Link>
         </Card>
@@ -215,13 +243,15 @@ const HostPlantListItem = React.memo(
           className="block relative z-0 h-full"
         >
           <div className="flex flex-col h-full">
-            {/* Enhanced Plant Image/Icon section */}
-            <div className="w-full relative overflow-hidden rounded-t-[10px] -mx-[2px] -mt-[2px]">
-              {imageFilename && !imageError ? (
-                // Actual plant image
+            {/* 写真は、ある植物だけカードの幅いっぱいに出す。写真のない植物は名前から始める */}
+            {hasPhoto && (
+              <div className="w-full relative overflow-hidden rounded-t-[10px] -mx-[2px] -mt-[2px]">
                 <div className="relative w-full aspect-[4/3] bg-slate-100 dark:bg-slate-900">
                   <ImageWithFallback
                     src={primaryImageSrc}
+                    srcSet={responsiveImage?.srcSet}
+                    sizes={responsiveImage?.sizes}
+                    sources={responsiveImage?.sources}
                     candidates={fallbackImageCandidates}
                     subject="sprout"
                     errorLabel={isEnglish ? "No image" : "画像なし"}
@@ -237,46 +267,35 @@ const HostPlantListItem = React.memo(
                     }}
                   />
                 </div>
-              ) : (
-                // 写真のない植物は大きな枠を並べず、細い帯で示す（件数バッジは帯の右端に載る）
-                <div className="flex h-9 w-full items-center gap-2 bg-gradient-to-r from-emerald-50 to-emerald-100/80 px-2.5 pr-24 text-emerald-500/80 dark:from-emerald-900/40 dark:to-emerald-800/40 dark:text-emerald-400/80 sm:h-11 sm:px-4 sm:pr-24">
-                  <SubjectSilhouette subject="sprout" className="h-5 w-5 flex-shrink-0" />
-                  <span className="truncate text-xs font-semibold text-emerald-800/70 dark:text-emerald-200/70">
-                    <span className="sm:hidden">{isEnglish ? "No photo" : "写真なし"}</span>
-                    <span className="hidden sm:inline">{isEnglish ? "No photo yet" : "写真はまだありません"}</span>
+
+                {/* Species count badge */}
+                <div className="absolute top-2 right-2">
+                  <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-emerald-500/90 text-white backdrop-blur-sm shadow-sm">
+                    <svg
+                      className="w-3 h-3 mr-1"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                      />
+                    </svg>
+                    {insectCountLabel}
                   </span>
                 </div>
-              )}
-
-              {/* Species count badge */}
-              <div className="absolute top-2 right-2">
-                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-emerald-500/90 text-white backdrop-blur-sm shadow-sm">
-                  <svg
-                    className="w-3 h-3 mr-1"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                    />
-                  </svg>
-                  {isEnglish ? `${totalCount} insect species` : `昆虫 ${totalCount}種`}
-                </span>
               </div>
-
-              {/* Gradient overlay - Removed since name is now below */}
-            </div>
+            )}
 
             {/* Enhanced Content section */}
             <div className="flex flex-col flex-grow p-2.5 sm:p-4">
               <div className="mb-1.5 sm:mb-3">
                 <h3 className="mb-1 line-clamp-1 text-sm font-bold leading-tight tracking-tight text-emerald-800 dark:text-emerald-200 sm:line-clamp-none sm:text-lg">
                   {isEnglish && detail.scientificName
-                    ? formatScientificNameReact(primaryName)
+                    ? formatPlantScientificNameReact(primaryName)
                     : primaryName}
                 </h3>
                 {secondaryName && (
@@ -284,8 +303,14 @@ const HostPlantListItem = React.memo(
                     {secondaryName}
                   </p>
                 )}
-                {(hasLarvalHost || hasFlowerVisit) && (
+                {(!hasPhoto || hasLarvalHost || hasFlowerVisit) && (
                   <div className="flex flex-wrap gap-1 mt-1.5">
+                    {/* 昆虫の種数は写真の右上に重ねている。写真のない植物ではここに出す */}
+                    {!hasPhoto && (
+                      <span className="inline-flex items-center px-1.5 py-0.5 rounded text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-700/60 dark:text-slate-200 border border-slate-200 dark:border-slate-600">
+                        {insectCountLabel}
+                      </span>
+                    )}
                     {hasLarvalHost && (
                       <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-xs font-medium bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-700/50">
                         <svg className="w-3 h-3 flex-shrink-0" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -315,10 +340,7 @@ const HostPlantListItem = React.memo(
                       <path d="M268.305,179.339c2-14.047,50.984-52.375,57.563-77.469c6.563-25.125-3.734-40.219-15.047-38.703c-12.641,1.719-18.766,19.391-4.172,29.469c11.781,12.188-9.016,35.094-23.844,51.578c-17.391,19.313-24.109,30.5-22.219,36.531C262.492,186.777,267.602,184.246,268.305,179.339z"/>
                     </svg>
                   </span>
-                  <span className="text-slate-600 dark:text-slate-300 line-clamp-1 leading-snug sm:line-clamp-3">
-                    {renderLocalizedScientificNameListReact(visibleDisplayNames, locale)}
-                    {extraCount > 0 && `${isEnglish ? ' ' : '…'}${buildMoreLabel(extraCount, isEnglish)}`}
-                  </span>
+                  <span className="text-slate-600 dark:text-slate-300 leading-snug">{insectSummary}</span>
                 </div>
               </div>
             </div>
@@ -332,6 +354,7 @@ const HostPlantListItem = React.memo(
 const HostPlantList = ({
   hostPlants = {},
   flowerVisitPlants = {},
+  deadLeafPlants = {},
   plantDetails = {},
   insectDisplayNameMap = null,
   embedded = false,
@@ -361,6 +384,7 @@ const HostPlantList = ({
       familyLabel: isEnglish ? 'Family:' : '科で絞り込み:',
       allFamilies: isEnglish ? 'All' : 'すべて',
       filtersButton: isEnglish ? 'Filters' : '絞り込み',
+      displaySettings: isEnglish ? 'Display settings' : '表示設定',
       view: isEnglish ? 'View' : '表示',
       cards: isEnglish ? 'Cards' : 'カード',
       compact: isEnglish ? 'Compact' : 'コンパクト',
@@ -439,10 +463,11 @@ const HostPlantList = ({
     () => mergePlantEntries({
       hostPlants: safeHostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
       plantDetails: safePlantDetails,
       maps: plantCanonicalMaps,
     }),
-    [safeHostPlants, flowerVisitPlants, safePlantDetails, plantCanonicalMaps],
+    [safeHostPlants, flowerVisitPlants, deadLeafPlants, safePlantDetails, plantCanonicalMaps],
   );
 
   const plantCount = Object.keys(mergedHostPlants).length;
@@ -670,10 +695,16 @@ const HostPlantList = ({
   // フィルタと検索チップ/空状態表示が常に一致するようにする（URL q との二系統ずれを解消）
   const debouncedPlantSearch = useDebounce(initialSearchTerm, 300);
   // 既定の並び（写真あり優先）で検索中は、名前の一致度を最優先にする
-  const relevancePlantSearch = String(debouncedPlantSearch || "").trim();
+  const plantSearchQuery = useMemo(
+    () => parseSearchQuery(debouncedPlantSearch, PLANT_QUERY_ALIASES),
+    [debouncedPlantSearch],
+  );
+  // 一致度の並べ替えは読み替え後の語で行う（例:「桜」→「サクラ」本体を先頭に）
+  const relevancePlantSearch = getRelevanceTerm(plantSearchQuery);
   const isRelevanceSort = sortMode === "image" && relevancePlantSearch.length > 0;
   // 戻る/進む(POP)による復元をユーザーの絞り込み操作と区別するために参照する
   const navigationType = useNavigationType();
+  const [cardGridRef, cardColumn] = useCardColumn();
   const searchQuery = useMemo(() => (debouncedPlantSearch || '').trim(), [debouncedPlantSearch]);
   const hasSearchQuery = searchQuery.length > 0;
   const hasFilterCriteria = !!familyFilter || !!orderFilter || visitFilter !== 'all' || hostOnlyFilter || photoFilter === 'has' || showAllPlants;
@@ -773,7 +804,6 @@ const HostPlantList = ({
   const filterIdBase = useId();
   const orderFilterId = `${filterIdBase}-order`;
   const familyFilterId = `${filterIdBase}-family`;
-  const visitFilterId = `${filterIdBase}-visit`;
   const filtersPanelId = `${filterIdBase}-filters`;
 
   // Update itemsPerPage on resize to keep pages filling complete rows
@@ -971,22 +1001,13 @@ const HostPlantList = ({
     logger.debug(
       "DEBUG: Filtering plants (summary only)",
       Object.keys(mergedHostPlants).length,
-      "search term:",
-      debouncedPlantSearch,
     );
     if (!mergedHostPlants || Object.keys(mergedHostPlants).length === 0) {
       logger.debug("DEBUG: No host plants available");
       return [];
     }
-    // NFKC正規化で半角カナ・全角英数の表記ゆれを吸収（例: ﾌﾞﾅ→ブナ）
-    const nfkcPlantSearch = normalizeNFKC(debouncedPlantSearch);
-    const lowerCaseSearchTerm = nfkcPlantSearch.toLowerCase();
-    // ひらがな入力をカタカナに変換して検索
-    const katakanaSearchTerm =
-      hiraganaToKatakana(nfkcPlantSearch).toLowerCase();
-
-    const includeProfileOnlyPlants = showAllPlants || nfkcPlantSearch.trim().length > 0;
-    const filtered = Object.entries(mergedHostPlants).filter(([plantName, insects]) => {
+    const includeProfileOnlyPlants = showAllPlants || Boolean(plantSearchQuery);
+    const criteriaFiltered = Object.entries(mergedHostPlants).filter(([plantName, insects]) => {
       // Explicitly exclude empty, undefined, or invalid plant names
       if (
         !plantName ||
@@ -1057,48 +1078,30 @@ const HostPlantList = ({
         return false;
       }
 
-      // Apply Search Term
-      if (!lowerCaseSearchTerm) {
-        return true; // No search term, pass
-      }
+      return true;
+    });
 
-      const family = (detail.family || "").toLowerCase();
-      const familyLatin = (detail.familyLatin || "").toLowerCase();
-      const scientificName = normalizeLatinBinomialPlain(
-        detail.scientificName || "",
-      ).toLowerCase();
-      const genus = (detail.genus || "").toLowerCase();
-      const order = (detail.order || "").toLowerCase();
-      const orderLatin = (detail.orderLatin || "").toLowerCase();
+    // 検索語での絞り込み（和名・別名・科・属・目・学名）。空白で区切った語はすべて含むもの、
+    // 無ければどれかを含むもの（例:「コナラ クヌギ」→ コナラとクヌギ）。漢字・通称は図鑑の表記に読み替える
+    const filtered = filterBySearchQuery(criteriaFiltered, plantSearchQuery, ([plantName]) => {
+      const detail = safePlantDetails[plantName] || {};
       const aliasesRaw = detail.aliases || detail.aliasNames;
       const aliases = Array.isArray(aliasesRaw)
         ? aliasesRaw
         : aliasesRaw instanceof Set
           ? Array.from(aliasesRaw)
           : [];
-      const aliasHit = aliases.some((a) => {
-        const aLower = (a || "").toLowerCase();
-        return (
-          aLower.includes(lowerCaseSearchTerm) ||
-          aLower.includes(katakanaSearchTerm)
-        );
-      });
-
-      // オリジナルの検索条件に加えて、カタカナ変換後の検索も追加
-      return (
-        plantName.toLowerCase().includes(lowerCaseSearchTerm) ||
-        plantName.toLowerCase().includes(katakanaSearchTerm) ||
-        family.includes(lowerCaseSearchTerm) ||
-        family.includes(katakanaSearchTerm) ||
-        familyLatin.includes(lowerCaseSearchTerm) ||
-        scientificName.includes(lowerCaseSearchTerm) ||
-        genus.includes(lowerCaseSearchTerm) ||
-        genus.includes(katakanaSearchTerm) ||
-        order.includes(lowerCaseSearchTerm) ||
-        order.includes(katakanaSearchTerm) ||
-        orderLatin.includes(lowerCaseSearchTerm) ||
-        aliasHit
-      );
+      return [
+        plantName,
+        detail.family,
+        detail.familyLatin,
+        normalizeLatinBinomialPlain(detail.scientificName || ""),
+        detail.genus,
+        detail.order,
+        detail.orderLatin,
+        ...aliases,
+        ...(detail.ambiguousAliases || []),
+      ].map((value) => String(value || "").toLowerCase());
     });
 
     const getRelatedCount = (plantName, insects = []) => {
@@ -1163,7 +1166,7 @@ const HostPlantList = ({
     flowerVisitPlants,
     safeHostPlants,
     safePlantDetails,
-    debouncedPlantSearch,
+    plantSearchQuery,
     plantImageMap,
     familyFilter,
     orderFilter,
@@ -1181,14 +1184,9 @@ const HostPlantList = ({
     getPlantPrimaryName,
   ]);
 
-  const hasImagePriority = plantImageMap.size > 0;
-  const imagePriorityRef = useRef(hasImagePriority);
-  useEffect(() => {
-    if (!imagePriorityRef.current && hasImagePriority) {
-      setPPage(1);
-    }
-    imagePriorityRef.current = hasImagePriority;
-  }, [hasImagePriority, setPPage]);
+  // The image index arrives asynchronously on cold entry. It can change the
+  // resulting sort order, but must not erase a requested/restored ppage.
+  // Only explicit filter/sort actions and existing resize rules reset the page.
 
   // Add rel=prev/next for plant list pagination
   useEffect(() => {
@@ -1336,24 +1334,15 @@ const HostPlantList = ({
       { value: "family", label: ui.sortFamily },
       { value: "related", label: ui.sortRelated },
     ];
-    const resultsLabel = ui.resultCount(filteredHostPlants?.length ?? 0);
-    const displayLabels = {
-      view: ui.view,
-      cards: ui.cards,
-      compact: ui.compact,
-      perPage: ui.perPage,
-      autoPerPage: ui.autoPerPage,
-      sort: ui.sort,
-    };
+    const resultCountValue = filteredHostPlants?.length ?? 0;
+    const resultsLabel = ui.resultCount(resultCountValue);
     const renderFullControls = ({ showResultsLabel = true, mobileInline = false } = {}) => {
       const idSuffix = mobileInline ? "-mobile" : "";
       const panelId = `${filtersPanelId}${idSuffix}`;
       const orderId = `${orderFilterId}${idSuffix}`;
       const familyId = `${familyFilterId}${idSuffix}`;
-      const visitId = `${visitFilterId}${idSuffix}`;
 
       return (
-      <>
         <ListFilterPanel
           title={ui.filterTitle}
           isOpen={mobileInline || isFiltersOpen}
@@ -1363,25 +1352,26 @@ const HostPlantList = ({
           hasAnyCriteria={hasAnyCriteria}
           filteredByLabel={ui.filteredBy}
           activeFilters={activeFilters}
-          onResetAll={resetAll}
+          onResetAll={mobileInline || currentHostPlants.length > 0 ? resetAll : undefined}
           resetAllLabel={ui.resetAll}
           getClearFilterLabel={(type) =>
             isEnglish ? `Clear ${type} filter` : `${type}フィルターを解除`
           }
-          controlsClassName={`${mobileInline ? "mt-2" : "mt-4"} grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4`}
+          controlsClassName={`${mobileInline ? "mt-2" : "mt-4"} grid grid-cols-1 gap-4 sm:grid-cols-2`}
           resultsLabel={showResultsLabel ? resultsLabel : ""}
-          // sm以上は表示切替・並び替えを見出し行に並べ、操作帯を1段にまとめる
-          headerEnd={mobileInline ? null : (
+          displayControls={
             <ListDisplayControls
-              variant="inline"
               viewMode={viewMode}
               onViewModeChange={setPViewMode}
               sortMode={sortMode}
               onSortModeChange={setPSortMode}
               sortOptions={sortOptions}
-              labels={displayLabels}
+              itemsPerPageValue={requestedItemsPerPage || 'auto'}
+              autoItemsPerPage={itemsPerPage}
+              onItemsPerPageChange={setPItemsPerPage}
+              labels={ui}
             />
-          )}
+          }
           // クイック絞り込み（食草あり/訪花のみ/写真あり）は結果を押し下げないよう絞り込みの中へ
           beforeControls={<PresetFilterChips label={ui.presetLabel} chips={presetChips} />}
         >
@@ -1404,50 +1394,7 @@ const HostPlantList = ({
             placeholder={ui.any}
             locale={locale}
           />
-
-        <div className="space-y-1">
-          <label className="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1" htmlFor={visitId}>{ui.flowerVisit}</label>
-          <div className="relative">
-            <select
-              id={visitId}
-              value={visitFilter}
-              onChange={(e) => setPVisitFilter(e.target.value)}
-              className="w-full appearance-none bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 pr-8 focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-sm"
-            >
-              <option value="all">{ui.any}</option>
-              <option value="flower">{ui.flowerOnly}</option>
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
-              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-              </svg>
-            </div>
-          </div>
-        </div>
-        {!mobileInline && (
-          <PerPageSelect
-            block
-            value={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onChange={setPItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
         </ListFilterPanel>
-        {mobileInline && (
-          <ListDisplayControls
-            viewMode={viewMode}
-            onViewModeChange={setPViewMode}
-            sortMode={sortMode}
-            onSortModeChange={setPSortMode}
-            sortOptions={sortOptions}
-            itemsPerPageValue={requestedItemsPerPage || 'auto'}
-            autoItemsPerPage={itemsPerPage}
-            onItemsPerPageChange={setPItemsPerPage}
-            labels={displayLabels}
-          />
-        )}
-      </>
       );
     };
     return (
@@ -1459,30 +1406,16 @@ const HostPlantList = ({
             <PresetFilterChips label={ui.familyLabel} chips={familyChips} scrollable locale={locale} />
           </div>
         )}
-        <details className="group rounded-xl border border-slate-200/70 bg-white/75 dark:border-slate-700/70 dark:bg-slate-900/55 sm:hidden">
-          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-3 py-2.5 [&::-webkit-details-marker]:hidden">
-            <span className="min-w-0 truncate text-xs font-semibold text-slate-600 dark:text-slate-300" role="status" aria-live="polite">
-              {resultsLabel}
-            </span>
-            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-slate-300/70 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm dark:border-slate-600/70 dark:bg-slate-800 dark:text-slate-200">
-              <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
-              </svg>
-              {ui.filtersButton}
-              {activeFilters.length > 0 && (
-                <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[11px] tabular-nums text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-200">
-                  {activeFilters.length}
-                </span>
-              )}
-              <svg className="h-3.5 w-3.5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-              </svg>
-            </span>
-          </summary>
-          <div className="border-t border-slate-200/70 px-3 pb-3 pt-3 dark:border-slate-700/70">
-            {renderFullControls({ showResultsLabel: false, mobileInline: true })}
-          </div>
-        </details>
+        {/* スマホの絞り込みは下から出るシート（結果を押し下げない）。sm以上は一覧の上の絞り込み欄 */}
+        <MobileFilterSheet
+          locale={locale}
+          resultsLabel={resultsLabel}
+          resultCount={resultCountValue}
+          activeCount={activeFilters.length}
+          buttonLabel={ui.filtersButton}
+        >
+          {renderFullControls({ showResultsLabel: false, mobileInline: true })}
+        </MobileFilterSheet>
         <div className="hidden sm:block">
           {renderFullControls()}
         </div>
@@ -1546,7 +1479,7 @@ const HostPlantList = ({
               ))}
             </div>
           ) : currentHostPlants.length > 0 ? (
-            <div className={viewMode === "compact" ? "grid grid-cols-1 gap-3" : "grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4"}>
+            <div ref={cardGridRef} className={viewMode === "compact" ? "grid grid-cols-1 gap-3" : "grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4"}>
               {currentHostPlants.map(([plant, mothList], index) => {
                 const normalizedPlant = normalizePlantKey(plant);
                 const statsNames =
@@ -1604,6 +1537,7 @@ const HostPlantList = ({
                       hasFlowerVisit={hasFlowerVisit}
                       locale={locale}
                       viewMode={viewMode}
+                      column={cardColumn}
                     />
                   </div>
                 </React.Fragment>
@@ -1646,44 +1580,14 @@ const HostPlantList = ({
                   </button>
                 ))}
               </div>
-              {hasAnyCriteria && (
-                <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-                  <button
-                    type="button"
-                    onClick={resetAll}
-                    className="ui-btn ui-btn-secondary"
-                  >
-                    {ui.resetAll}
-                  </button>
-                  {hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.searchOnlyClear}
-                    </button>
-                  )}
-                  {hasSearchQuery && !hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearSearch}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearSearch}
-                    </button>
-                  )}
-                  {!hasSearchQuery && hasFilterCriteria && (
-                    <button
-                      type="button"
-                      onClick={clearFilters}
-                      className="ui-btn ui-btn-secondary"
-                    >
-                      {ui.clearFilters}
-                    </button>
-                  )}
-                </div>
-              )}
+              <EmptyStateActions
+                hasSearch={hasSearchQuery}
+                hasFilters={hasFilterCriteria}
+                labels={ui}
+                onResetAll={resetAll}
+                onClearSearch={clearSearch}
+                onClearFilters={clearFilters}
+              />
             </div>
           )}
         </div>

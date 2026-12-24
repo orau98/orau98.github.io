@@ -80,13 +80,17 @@ function runApply(dataRoot, args = []) {
 test('resolved candidate ledger covers all 23 candidates with source-faithful decisions', () => {
   assert.equal(auditRows.length, 37);
   assert.equal(new Set(auditRows.map((row) => row.candidate_id)).size, 23);
-  assert.equal(auditRows.filter((row) => row.action === 'add_host_relation').length, 21);
+  assert.equal(auditRows.filter((row) => row.action === 'add_host_relation').length, 20);
   assert.equal(auditRows.filter((row) => row.action === 'enrich_existing_relation').length, 14);
-  assert.equal(auditRows.filter((row) => row.action === 'exclude_relation').length, 2);
+  assert.equal(auditRows.filter((row) => row.action === 'exclude_relation').length, 3);
   assert.equal(new Set(auditRows.map((row) => row.source_pdf_sha256)).size, 16);
   assert.equal(auditRows.every((row) => /^[a-f0-9]{64}$/.test(row.source_pdf_sha256)), true);
   assert.equal(auditRows.every((row) => /^\d+(;\d+)*$/.test(row.pdf_page) && /^\d+(;\d+)*$/.test(row.printed_page)), true);
 
+  const historicId = auditRows.find((row) => row.candidate_id === 'ok23-05');
+  assert.equal(historicId.action, 'exclude_relation');
+  assert.equal(historicId.decision, 'exclude_unconfirmed_modern_identification');
+  assert.match(historicId.source_scientific_name, /Gypsonoma distincta/);
   const carex = auditRows.find((row) => row.candidate_id === 'ok23-06');
   assert.equal(carex.source_plant_taxon, 'Carex sp.');
   assert.equal(carex.approved_plant_name, 'スゲ属');
@@ -108,7 +112,7 @@ test('apply repairs a missing final delimiter, adds and enriches idempotently', 
   const tmp = makeFixture();
   const first = runApply(tmp);
   assert.equal(first.status, 0, first.stderr || first.stdout);
-  assert.match(first.stdout, /changed=35 format_fixed=1/);
+  assert.match(first.stdout, /changed=34 format_fixed=1/);
 
   const hashes = new Map();
   for (const collection of ['normalized_data', 'public']) {
@@ -118,8 +122,8 @@ test('apply repairs a missing final delimiter, adds and enriches idempotently', 
     const parsed = Papa.parse(text, { header: true, skipEmptyLines: true });
     assert.deepEqual(parsed.errors, []);
     assert.equal(parsed.data.some((row) => Object.hasOwn(row, '__parsed_extra')), false);
-    assert.equal(parsed.data.length, 36);
-    assert.equal(parsed.data.filter((row) => row.record_id.startsWith('host-ok23-')).length, 21);
+    assert.equal(parsed.data.length, 35);
+    assert.equal(parsed.data.filter((row) => row.record_id.startsWith('host-ok23-')).length, 20);
     assert.equal((text.match(/(?<!\r)\n/g) || []).length, 0);
     assert.equal(parsed.data.some((row) => row.insect_id === 'species-3885' && row.plant_name === 'ミヤマハンノキ'), false);
     assert.equal(parsed.data.some((row) => row.insect_id === 'species-0814' && row.plant_name === 'ノブキ'), false);
@@ -148,13 +152,13 @@ test('apply repairs a mixed-LF tail without duplicating approved rows', () => {
   const tmp = makeFixture({ mixedTail: true });
   const result = runApply(tmp);
   assert.equal(result.status, 0, result.stderr || result.stdout);
-  assert.match(result.stdout, /changed=14 format_fixed=22/);
+  assert.match(result.stdout, /changed=14 format_fixed=21/);
   for (const collection of ['normalized_data', 'public']) {
     const text = fs.readFileSync(path.join(tmp, collection, 'hostplants.csv'), 'utf8');
     const parsed = Papa.parse(text, { header: true, skipEmptyLines: true });
     assert.deepEqual(parsed.errors, []);
     assert.equal(parsed.data.some((row) => Object.hasOwn(row, '__parsed_extra')), false);
-    assert.equal(parsed.data.filter((row) => row.record_id.startsWith('host-ok23-')).length, 21);
+    assert.equal(parsed.data.filter((row) => row.record_id.startsWith('host-ok23-')).length, 20);
     assert.equal((text.match(/(?<!\r)\n/g) || []).length, 0);
   }
   const second = runApply(tmp, ['--check']);

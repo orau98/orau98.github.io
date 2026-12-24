@@ -1,3 +1,4 @@
+import { restoreFlowerCompletenessPreimage } from '../scripts/lib/flowerCompletenessSuccessor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -8,6 +9,8 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
+import { restoreFlowerImagePreimage } from '../scripts/lib/flowerOriginalImageSuccessor.mjs';
+import { restoreLaterFlowerImagePreimage } from '../scripts/lib/flowerLaterImageSuccessor.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const AUDIT_PATH = path.join(
@@ -16,7 +19,7 @@ const AUDIT_PATH = path.join(
 );
 const APPLY_PATH = path.join(ROOT, 'scripts/apply-flower-visiting-moths-audit.mjs');
 const SOURCE_REFERENCE = '花を訪れる蛾たち　知られざる姿を求めて';
-const AUDIT_SHA256 = 'bad54f975389bef5db313beca0f1114156781c36faec99ebcd9e082ec90b9f87';
+const AUDIT_SHA256 = 'e7a05673c9141371a981f041672016acbe690d8bd14dfd74ab52910a0ff2c56d';
 const HOST_COLUMNS = [
   'record_id',
   'insect_id',
@@ -34,7 +37,7 @@ const readRows = (filePath) => toObjects(parseCsv(fs.readFileSync(filePath, 'utf
 const serializeRows = (rows) => `${HOST_COLUMNS.join(',')}\n${rows.map((row) => (
   HOST_COLUMNS.map((column) => serializeField(row[column] ?? '')).join(',')
 )).join('\n')}\n`;
-const relationshipKey = (row) => `${row.insect_id}\u0000${row.plant_name}`;
+const relationshipKey = (row) => [row.insect_id, row.plant_name, row.life_stage, row.plant_part, row.reference].join('\u0000');
 
 function makeDataRoot() {
   const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'flower-moths-audit-'));
@@ -45,6 +48,10 @@ function makeDataRoot() {
       path.join(dataRoot, 'normalized_data', fileName),
     );
   }
+  // Restore only the exact sealed successor for the isolated historical replay.
+  // The signed July ledger and its original count assertions remain unchanged.
+  const hostPath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+  fs.writeFileSync(hostPath, serializeRows(restoreFlowerImagePreimage(restoreLaterFlowerImagePreimage(restoreFlowerCompletenessPreimage(readRows(hostPath))))), 'utf8');
   return dataRoot;
 }
 
@@ -112,7 +119,7 @@ test('original-PDF audit ledger seals the complete 614-account review', () => {
   });
   assert.equal(ledger.source_taxa_recovered.length, 70);
   assert.equal(ledger.verified_existing_relationships.length, 9);
-  assert.equal(ledger.actions.length, 363);
+  assert.equal(ledger.actions.length, 372);
   assert.deepEqual(
     Object.fromEntries(Object.entries(Object.groupBy(ledger.actions, ({ action }) => action))
       .map(([action, rows]) => [action, rows.length])),
@@ -121,7 +128,7 @@ test('original-PDF audit ledger seals the complete 614-account review', () => {
       delete_invalid_placeholder: 1,
       replace_plant_name: 1,
       set_plant_family: 1,
-      add_relationship: 357,
+      add_relationship: 366,
     },
   );
   assert.ok(ledger.actions.every((action) => (
@@ -137,8 +144,8 @@ test('all verified flower relationships apply atomically and remain idempotent',
     const before = fs.readFileSync(hostPath);
     const first = runApply(dataRoot);
     assert.equal(first.status, 0, first.stderr || first.stdout);
-    assert.match(first.stdout, /"changed": 363/);
-    assert.match(first.stdout, /"additions": 357/);
+    assert.match(first.stdout, /"changed": 372/);
+    assert.match(first.stdout, /"additions": 366/);
     assert.match(first.stdout, /"reassignments": 3/);
     assert.match(first.stdout, /"deletions": 1/);
     assert.match(first.stdout, /"cell_repairs": 2/);
@@ -157,7 +164,7 @@ test('all verified flower relationships apply atomically and remain idempotent',
       const key = relationshipKey(row);
       relationCounts.set(key, (relationCounts.get(key) || 0) + 1);
     }
-    assert.equal(sourceRows.length, 2972);
+    assert.equal(sourceRows.length, 2979);
     assert.equal(sourceRows.some((row) => row.plant_name === '（リスト無し）'), false);
     assert.equal(sourceRows.some((row) => !row.plant_family), false);
     assert.equal(sourceRows.some((row) => row.plant_name === 'ヤマタケタケアザミ'), false);
@@ -178,7 +185,7 @@ test('all verified flower relationships apply atomically and remain idempotent',
     for (const taxon of ledger.source_taxa_recovered) {
       for (const plantName of taxon.plants) {
         assert.ok(
-          relationCounts.has(`${taxon.insect_id}\u0000${plantName}`),
+          relationCounts.has(relationshipKey({ insect_id: taxon.insect_id, plant_name: plantName, life_stage: '成虫', plant_part: '花', reference: SOURCE_REFERENCE })),
           `${taxon.source_japanese_name}: missing ${plantName}`,
         );
       }
@@ -218,6 +225,31 @@ test('a partially applied audit fails before changing the CSV', () => {
     assert.notEqual(result.status, 0);
     assert.match(result.stderr, /Partial audit state is not allowed/);
     assert.deepEqual(fs.readFileSync(hostPath), before);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
+test('previously completed audits can add the independently verified flower visits', () => {
+  const ledger = JSON.parse(fs.readFileSync(AUDIT_PATH, 'utf8'));
+  const followUpIds = new Set(ledger.actions.filter(({ action_id }) => action_id.startsWith('FVM-VISIT-'))
+    .map(({ record_id }) => record_id));
+  const dataRoot = makeDataRoot();
+  try {
+    const hostPath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+    const rows = readRows(hostPath).filter(({ record_id }) => !followUpIds.has(record_id));
+    fs.writeFileSync(hostPath, serializeRows(rows));
+    const first = runApply(dataRoot);
+    assert.equal(first.status, 0, first.stderr || first.stdout);
+    assert.match(first.stdout, /"additions": 9/);
+    const updated = readRows(hostPath);
+    for (const reviewed of ledger.verified_existing_relationships) {
+      const matches = updated.filter((row) => row.insect_id === reviewed.insect_id
+        && row.plant_name === reviewed.plant_name);
+      assert.equal(matches.filter((row) => row.reference === SOURCE_REFERENCE
+        && row.life_stage === '成虫' && row.plant_part === '花').length, 1);
+      assert.ok(reviewed.existing_record_ids.every((id) => matches.some((row) => row.record_id === id)));
+    }
   } finally {
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }

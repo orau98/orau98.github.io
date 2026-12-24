@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { butterflyNoteHistory } from './lib/decemberNoteHistory.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -20,6 +21,7 @@ const CANONICAL_MERGE_PATH = path.join(
   ROOT,
   'data/source_audits/butterfly-canonical-taxonomy-merge-2026-07-12.json',
 );
+const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
 const PATHS = {
   insects: path.join(DATA_ROOT, 'normalized_data/insects.csv'),
   hosts: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
@@ -32,6 +34,10 @@ if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArgume
 const SOURCE = '日本産蝶類標準図鑑';
 const PDF_SHA256 = '910e84199b94a18ab81071d5c7019655b20c03589eb1e8fbd7d668414eba0c5c';
 const AUDIT_SHA256 = '86f9795212cb5eee4c32cd6d9d7932691647158e47aaedf5cfbeec420def0bd9';
+const phenologyAudit = path.join(ROOT, 'data/source_audits/adult-phenology-recheck-2026-11-27.csv');
+const reviewedPhenology = new Map(toObjects(parseCsv(fs.readFileSync(phenologyAudit, 'utf8')))
+  .filter((row) => row.source === SOURCE && row.decision === 'update')
+  .map((row) => [row.record_id, row]));
 const EXPECTED_COUNTS = Object.freeze({
   sourceAccounts: 274,
   currentTaxa: 270,
@@ -39,9 +45,7 @@ const EXPECTED_COUNTS = Object.freeze({
   newTaxonActions: 4,
   hostActions: 49,
   noteActions: 38,
-  // The later canonical-ID addendum removes eight legacy host rows and one
-  // duplicate note from species-20436 after the original guide audit.
-  hostRowsAfter: 1711,
+  // The canonical-ID addendum removes one duplicate note from species-20436.
   noteRowsAfter: 249,
 });
 const ALLOWED_ACTIONS = Object.freeze({
@@ -182,6 +186,20 @@ function readTable(filePath, idColumn) {
   };
 }
 
+// The current source-backed authorship correction is an exact successor of
+// these two already-applied July name actions. Preserve the sealed July
+// values; only accept the fully authenticated successor row as applied.
+function additionalInsectSuccessors() {
+  const raw=fs.readFileSync(path.join(ROOT,'data/source_audits/additional-original-insects-2026-12-23.json'));
+  if (sha256(raw) !== '78e587a621c7502c3ce681d5a54ae1ec5d0aa3dabf8b89c3ef5a0b2b7ee05c9c') throw new Error('Additional insect ledger changed');
+  const ledger=JSON.parse(raw);
+  if (ledger.base_commit !== '06c02e8e0961b0534809b9a7434b231c58c8a457' || ledger.changes.length !== 47 || new Set(ledger.changes.map(c=>c.id)).size !== 47) throw new Error('Invalid additional insect ledger');
+  const ids=new Set(['species-20329','species-20434']);
+  const selected=ledger.changes.filter(c=>ids.has(c.id));
+  if(selected.length !== ids.size || selected.some(c=>!c.evidence || c.id!==c.before.insect_id || c.id!==c.after.insect_id)) throw new Error('Invalid butterfly name successor');
+  return new Map(selected.map(c=>[c.id,c]));
+}
+const additionalInsects=additionalInsectSuccessors();
 function classifyAction(action, table) {
   const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
   const current = table.byId.get(id);
@@ -200,14 +218,31 @@ function classifyAction(action, table) {
   }
   if (equal(actual, before)) return { action, state: 'pending' };
   if (equal(actual, after)) return { action, state: 'applied' };
+  if (table.idColumn==='insect_id' && additionalInsects.has(id)) {
+    const successor=additionalInsects.get(id);
+    if (equal(after,successor.before) && equal(actual,successor.after)) return { action, state: 'applied' };
+  }
+  const review = reviewedPhenology.get(id);
+  if (review && review.insect_id === after.insect_id && review.source === after.reference
+    && review.before === after.content && review.old_type === after.note_type && review.old_page === after.page) {
+    const updated = { ...after, content: review.after, note_type: review.new_type, page: review.printed_page };
+    if (equal(actual, updated)) return { action, state: 'applied' };
+  }
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 
 function classifyAll(actionGroups, tables) {
   const result = [];
+  const history = butterflyNoteHistory(tables.notes.rows);
   for (const tableName of Object.keys(actionGroups)) {
+    const table = tables[tableName];
+    // Classify July actions against the authenticated snapshot only. Neither
+    // the current data nor the prospective output is populated from this map.
+    const view = tableName === 'notes' && history
+      ? { ...table, byId: new Map([...table.byId, ...history.prior]) }
+      : table;
     for (const action of actionGroups[tableName]) {
-      result.push({ tableName, ...classifyAction(action, tables[tableName]) });
+      result.push({ tableName, ...classifyAction(action, view) });
     }
   }
   return result;
@@ -270,7 +305,7 @@ function tablesFromOutputs(outputs) {
   return tables;
 }
 
-function validateResult(outputs, actionGroups) {
+function validateResult(outputs, actionGroups, expectedSourceHostCount) {
   const tables = tablesFromOutputs(outputs);
   const remaining = classifyAll(actionGroups, tables).find(({ state }) => state !== 'applied');
   if (remaining) throw new Error(`${remaining.action.action_id}: prospective output is not fully applied`);
@@ -294,10 +329,23 @@ function validateResult(outputs, actionGroups) {
   ) throw new Error('butterfly canonical-ID addendum is not fully applied');
   const sourceHosts = tables.hosts.rows.filter((row) => row.reference === SOURCE);
   const sourceNotes = tables.notes.rows.filter((row) => row.reference === SOURCE);
-  if (sourceHosts.length !== EXPECTED_COUNTS.hostRowsAfter) {
+  if (sourceHosts.length !== expectedSourceHostCount) {
     throw new Error(`unexpected approved host count: ${sourceHosts.length}`);
   }
-  if (sourceNotes.length !== EXPECTED_COUNTS.noteRowsAfter) {
+  const laterNotes = JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8')).filter(
+    ({ file, before, after }) => file === 'general_notes.csv' && before === null && after?.reference === SOURCE,
+  );
+  let expectedSourceNotes = EXPECTED_COUNTS.noteRowsAfter;
+  for (const { id, after } of laterNotes) {
+    const actual = tables.notes.byId.get(id);
+    if (!actual) continue;
+    const columns = tables.notes.parsed.header;
+    if (!equal(plainRow(actual, columns), plainRow(after, columns))) {
+      throw new Error(`${id}: later approved source note drifted`);
+    }
+    expectedSourceNotes += 1;
+  }
+  if (sourceNotes.length !== expectedSourceNotes) {
     throw new Error(`unexpected approved note count: ${sourceNotes.length}`);
   }
   for (const action of actionGroups.hosts.filter(({ action }) => action === 'add_hostplant')) {
@@ -363,7 +411,13 @@ const outputs = Object.fromEntries(Object.entries(tables).map(([tableName, table
   tableName,
   transformTable(table, pending.filter((state) => state.tableName === tableName)),
 ]));
-validateResult(outputs, actionGroups);
+// Later source audits can add or remove hosts independently of this audit.
+const sourceHostsBefore = tables.hosts.rows.filter((row) => row.reference === SOURCE).length;
+const hostCountDelta = pending.filter(({ tableName }) => tableName === 'hosts')
+  .reduce((delta, { action }) => (
+    delta + Number(action.after?.reference === SOURCE) - Number(action.before?.reference === SOURCE)
+  ), 0);
+validateResult(outputs, actionGroups, sourceHostsBefore + hostCountDelta);
 
 if (!CHECK_ONLY) writeAllAtomically(outputs);
 console.log(JSON.stringify({

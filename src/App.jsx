@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useRef } from 'react';
-import { Routes, Route, matchPath, useLocation, useNavigationType } from 'react-router-dom';
+import React, { useState, useEffect, useRef, useSyncExternalStore } from 'react';
+import { Navigate, Routes, Route, matchPath, useLocation, useNavigationType } from 'react-router-dom';
 import logger from './utils/logger';
 import lazyWithRetry from './utils/lazyWithRetry';
 import ChunkErrorBoundary from './components/ChunkErrorBoundary';
@@ -33,6 +33,7 @@ import { getLocaleFromPath, isEnglishLocale, stripLocalePrefix } from './utils/l
 import {
   getPrerenderedSnapshotFor,
   releasePrerenderedSnapshot,
+  subscribePrerenderedSnapshot,
 } from './utils/prerenderedSnapshot';
 import {
   buildCurrentHashHref,
@@ -41,7 +42,9 @@ import {
   scrollElementWithOffset,
 } from './utils/sectionNavigation';
 import {
+  buildPlantPath,
   EXPLORER_ROUTE_CONFIGS,
+  getFormerPlantTarget,
   INSECT_COLLECTION_KEYS,
   INSECT_DETAIL_ROUTE_PATTERNS,
   isExplorerRoutePath,
@@ -99,7 +102,15 @@ prefetchDetailRoute();
 // 「サーバーが静的ファイルではなくSPAシェルを返している」と判断する
 const STATIC_DOC_NAV_LOOP_WINDOW_MS = 10000;
 
-function App() {
+function App({ onProfileHydrated } = {}) {
+  const [hydratingProfile, setHydratingProfile] = useState(Boolean(onProfileHydrated));
+  useEffect(() => {
+    if (onProfileHydrated) {
+      onProfileHydrated();
+      setHydratingProfile(false);
+    }
+  }, [onProfileHydrated]);
+
   const location = useLocation();
   const navigationType = useNavigationType();
   const locale = getLocaleFromPath(location.pathname);
@@ -113,6 +124,7 @@ function App() {
   const [aphids, setAphids] = useState([]);
   const [hostPlants, setHostPlants] = useState({});
   const [flowerVisitPlants, setFlowerVisitPlants] = useState({});
+  const [deadLeafPlants, setDeadLeafPlants] = useState({});
   const [plantDetails, setPlantDetails] = useState({});
   const [loading, setLoading] = useState(true);
   // 初回データ読み込みの実進捗（LoadingBarに渡す。0-100）
@@ -134,7 +146,7 @@ function App() {
   const insectDataLoadTimerRef = useRef(null);
   const insectDataLoadScheduledRef = useRef(false);
   const insectDataInteractionCleanupRef = useRef(null);
-  const [theme, setTheme] = useState(() => {
+  const [theme, setResolvedTheme] = useState(() => {
     try {
       // 1. 保存された設定があればそれを使用
       const saved = localStorage.getItem('theme');
@@ -148,7 +160,16 @@ function App() {
       return 'light';
     }
   });
-  
+  // OS由来の初期値と手動指定を区別し、明示的な切り替えだけを永続化する。
+  const setTheme = React.useCallback((nextTheme) => {
+    try {
+      localStorage.setItem('theme', nextTheme);
+    } catch (error) {
+      logger.debug('Theme preference storage error (harmless):', error);
+    }
+    setResolvedTheme(nextTheme);
+  }, []);
+
   // 静的ドキュメントパス(/meta/等)のセーフティネット(location.replace)が
   // 無限フルリロードに陥らないためのガード:
   // - __IS_SPA_404__: サーバーが404フォールバックとしてSPAを配信した
@@ -269,7 +290,8 @@ function App() {
     const tryScroll = () => {
       if (cancelled) return;
       const target = findSectionTarget(id);
-      if (target && isVisibleSectionTarget(target)) {
+      // 静的な本文の写しでは、植物の解説などがまだ最終位置にない。
+      if (target && !target.closest('[data-prerendered-snapshot]') && isVisibleSectionTarget(target)) {
         scrollElementWithOffset(target, { behavior: 'auto', extraOffset: 16 });
         cancel();
         return;
@@ -316,7 +338,6 @@ function App() {
       }
       // index.html のFOUC防止スクリプトが設定したインラインcolor-schemeを追従させる
       document.documentElement.style.colorScheme = theme === 'dark' ? 'dark' : 'light';
-      localStorage.setItem('theme', theme);
     } catch (error) {
       logger.debug('Theme change error (harmless):', error);
     }
@@ -332,7 +353,7 @@ function App() {
         // 手動設定がない場合のみOS設定に追従
         const saved = localStorage.getItem('theme');
         if (!saved) {
-          setTheme(e.matches ? 'dark' : 'light');
+          setResolvedTheme(e.matches ? 'dark' : 'light');
         }
       } catch {}
     };
@@ -412,6 +433,7 @@ function App() {
             if (plants.hostPlants) setHostPlants(plants.hostPlants);
             if (plants.plantDetails) setPlantDetails(plants.plantDetails);
             if (plants.flowerVisitPlants) setFlowerVisitPlants(plants.flowerVisitPlants);
+            if (plants.deadLeafPlants) setDeadLeafPlants(plants.deadLeafPlants);
           },
           onState: (state) => {
             setPartitionState(state);
@@ -534,6 +556,20 @@ function App() {
   }, []);
 
   const routeDataReady = isRouteDataReady(partitionState, location.pathname, location.search);
+  const readyExplorerPathRef = useRef(null);
+  // Keep an already rendered plant-search input mounted while its new URL
+  // starts background insect catalog loading. A cold direct query or a
+  // different path still waits for its normal required data.
+  useEffect(() => {
+    if (!isExplorerRoutePath(location.pathname)) readyExplorerPathRef.current = null;
+    else if (routeDataReady && !loading) readyExplorerPathRef.current = location.pathname;
+    else if (readyExplorerPathRef.current !== location.pathname) readyExplorerPathRef.current = null;
+  }, [location.pathname, routeDataReady, loading]);
+  const keepPlantSearch = !routeDataReady && partitionState.plantsReady &&
+    readyExplorerPathRef.current === location.pathname &&
+    isExplorerRoutePath(location.pathname) &&
+    new URLSearchParams(location.search).get('tab') === 'plants';
+
   // 先読みを出したトップは、全データ到着前に検索語の入力等でURLが変わっても一覧を外さない
   // （外すと入力中の検索窓ごと消える）。一覧側が条件つきの間はスケルトンを出す
   const showHomePreview = Boolean(homePreview) && !routeDataReady && !isEnglish &&
@@ -555,18 +591,13 @@ function App() {
 
   // 植物ページ: 画面用の植物データが届いたら、全データを待たずに解説本文の取得を始める
   // （ページを描く時点で揃っていれば、解説が後から差し込まれて表示がずれない）
+  const plantRoute = matchPath('/plant/:plantName', stripLocalePrefix(location.pathname));
+  const requestedPlantName = decodeRouteParam(plantRoute?.params?.plantName).trim();
+  const correctedPlantName = getFormerPlantTarget(requestedPlantName, locale);
+  const plantProfileName = correctedPlantName || requestedPlantName;
   useEffect(() => {
-    const match = matchPath({ path: '/plant/:plantName', end: false }, location.pathname) ||
-      matchPath({ path: '/en/plant/:plantName', end: false }, location.pathname);
-    if (!match?.params?.plantName) return;
-    let name = '';
-    try {
-      name = decodeRouteParam(match.params.plantName).trim();
-    } catch {
-      return;
-    }
-    prefetchPlantProfile(name, plantDetails?.[name]?.profile);
-  }, [location.pathname, plantDetails]);
+    if (plantProfileName) prefetchPlantProfile(plantProfileName, plantDetails?.[plantProfileName]?.profile);
+  }, [plantProfileName, plantDetails]);
 
   const visibleLoadError = loadError || getRouteDataError(partitionState, location.pathname);
   // 「データの読み込みに失敗しました」が表示され続けたら、件数をアクセス解析へ送る。
@@ -656,6 +687,7 @@ function App() {
     aphids,
     hostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails,
     theme,
     setTheme,
@@ -663,6 +695,8 @@ function App() {
     locale,
     onNeedInsectsData: triggerInsectsDataLoad,
     onNeedPlantsData: triggerPlantsDataLoad,
+    plantPartitionsReady: partitionState.plantsReady,
+    plantProfilesStatus: partitionState.plantProfilesReady ? 'ready' : partitionState.errors?.plantDetails ? 'error' : 'loading',
     insectPreview: homePreview,
     // 全分類のデータが揃ったか（揃うまでトップは先読みの48件のまま出し、届いた分ごとに組み直さない）
     insectDataComplete: routeDataReady,
@@ -678,6 +712,7 @@ function App() {
     aphids,
     hostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails,
     theme,
     locale,
@@ -726,20 +761,37 @@ function App() {
     },
   ];
 
-  const showRouteLoading = loading || (!routeDataReady && !(showHomePreview && !visibleLoadError));
+  // どの画面にも当たらないURL（404）はデータを使わないので、読み込みを待たずにすぐ案内を出す
+  // （以前は一覧用の骨組みを出してから404に切り替わり、画面が大きくずれていた）
+  const isCatchAllRoute = !routeConfigs.some(
+    ({ path }) => path !== '*' && matchPath({ path, end: true }, location.pathname),
+  );
+  const showRouteLoading = !isCatchAllRoute &&
+    (loading || (!routeDataReady && !((showHomePreview || keepPlantSearch) && !visibleLoadError)));
   const isDetailRoute = routeConfigs.some(
     ({ path, fallback }) => fallback && matchPath({ path, end: true }, location.pathname),
   );
+  const readOpeningProfile = () => getPrerenderedSnapshotFor(location.pathname);
+  const openingProfile = useSyncExternalStore(subscribePrerenderedSnapshot, readOpeningProfile, readOpeningProfile);
+  const keepOpeningHeader = openingProfile && (hydratingProfile || showRouteLoading);
   // 最初に開いたページの静的HTMLの本文の写しは、別のページへ移ったら片付ける
   // （そのページの画面を描いたときは hooks/useReleasePrerenderedSnapshot が片付ける）
   useEffect(() => {
     if (!getPrerenderedSnapshotFor(location.pathname)) releasePrerenderedSnapshot();
   }, [location.pathname]);
 
+  if (correctedPlantName) {
+    return <Navigate replace state={location.state} to={{
+      pathname: buildPlantPath(correctedPlantName, locale),
+      search: location.search,
+      hash: location.hash,
+    }} />;
+  }
+
   if (shouldForceDocumentNavigation) {
     return (
       <div className={theme === 'dark' ? 'dark' : ''}>
-        <LoadingBar isLoading={true} />
+        <LoadingBar isLoading={true} locale={locale} />
         <main
           id="main-content"
           role="main"
@@ -763,30 +815,38 @@ function App() {
   }
   
   return (
-    <div className={theme === 'dark' ? 'dark' : ''}>
+    <div className={!hydratingProfile && theme === 'dark' ? 'dark' : ''}>
       {/* グローバルローディングバー */}
-      <LoadingBar isLoading={loading || (!routeDataReady && !visibleLoadError)} progress={routeDataReady ? 100 : Math.min(loadProgress, 90)} />
-      <a
-        href={skipToMainHref}
-        onClick={handleSkipToMainContent}
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-white focus:text-slate-900 focus:shadow-lg"
-      >
-        {isEnglish ? 'Skip to main content' : '本文へスキップ'}
-      </a>
-      <Header
-        locale={locale}
-        theme={theme}
-        setTheme={setTheme}
-        moths={moths}
-        butterflies={butterflies}
-        beetles={beetles}
-        longhornbeetles={longhornbeetles}
-        barkbeetles={barkbeetles}
-        leafbeetles={leafbeetles}
-        aphids={aphids}
-        hostPlants={hostPlants}
-        plantDetails={plantDetails}
-      />
+      {!hydratingProfile && (
+        <>
+          <LoadingBar isLoading={loading || (!routeDataReady && !visibleLoadError)} progress={routeDataReady ? 100 : Math.min(loadProgress, 90)} locale={locale} />
+          <a
+            href={skipToMainHref}
+            onClick={handleSkipToMainContent}
+            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-white focus:text-slate-900 focus:shadow-lg"
+          >
+            {isEnglish ? 'Skip to main content' : '本文へスキップ'}
+          </a>
+        </>
+      )}
+      {keepOpeningHeader ? (
+        <div data-profile-header="" dangerouslySetInnerHTML={openingProfile.header} />
+      ) : (
+        <Header
+          locale={locale}
+          theme={theme}
+          setTheme={setTheme}
+          moths={moths}
+          butterflies={butterflies}
+          beetles={beetles}
+          longhornbeetles={longhornbeetles}
+          barkbeetles={barkbeetles}
+          leafbeetles={leafbeetles}
+          aphids={aphids}
+          hostPlants={hostPlants}
+          plantDetails={plantDetails}
+        />
+      )}
 
       {visibleLoadError && (
         <div className="px-4 sm:px-6 lg:px-8 mt-4">
@@ -824,7 +884,7 @@ function App() {
         </div>
       )}
 
-      <main id="main-content" role="main" tabIndex={-1}>
+      <main id="main-content" data-profile-body={openingProfile ? '' : undefined} role="main" tabIndex={-1}>
         {showRouteLoading ? (
           // 個別ページは、最初に開いたページなら静的HTMLの本文をそのまま出し続ける。
           // データの読み込みに失敗したときも、本文があれば消さずに残す
@@ -846,17 +906,22 @@ function App() {
             ページの画面（data-route-page）が前に入った瞬間に CSS で隠し（index.css）、描画の後に片付ける */}
         <PrerenderedSnapshot />
       </main>
-        <FloatingActionButton />
-      {/* 404（キャッチオール）では広告を出さない: 低価値ページへの広告はポリシー上も体験上も避ける */}
-      {routeConfigs.some(({ path }) => path !== '*' && matchPath({ path, end: true }, location.pathname)) && (
-        <ManualAdSlot
-          placement="footer"
-          locale={locale}
-          className="mx-auto mt-10 w-[min(100%-1rem,64rem)] sm:mt-12"
-          minHeight="min-h-[96px]"
-        />
+      {!hydratingProfile && (
+        <>
+          <FloatingActionButton />
+          {/* 404ページには広告を掲載しない */}
+          {!isCatchAllRoute && (
+            <ManualAdSlot
+              placement="footer"
+              locale={locale}
+              waitForContent={isDetailRoute && Boolean(openingProfile || showRouteLoading)}
+              className="mx-auto mt-10 w-[min(100%-1rem,64rem)] sm:mt-12"
+              minHeight="min-h-[96px]"
+            />
+          )}
+          <Footer locale={locale} />
+        </>
       )}
-      <Footer locale={locale} />
     </div>
   );
 }

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { fitNetworkBounds, groupNetwork, groupNodeRadius, networkGroup, searchNetworkNodes, endpointId, NETWORK_PHOTO_SIZES, networkNodeRadius, coverNetworkImage, networkPreviewCandidates } from '../src/utils/networkView.js';
+import { fitNetworkBounds, groupNetwork, groupNodeRadius, networkGroup, searchNetworkNodes, endpointId, NETWORK_PHOTO_SIZES, networkNodeRadius, coverNetworkImage, focusedNetworkFrame, networkPreviewCandidates } from '../src/utils/networkView.js';
 
 const plant = { id: 'plant:p', name: 'ハンノキ', type: 'plant-current', x: 0, y: 0 };
 const insect = (i, family = 'ヤガ科') => ({ id: `insect:${i}`, name: `昆虫${i}`, type: 'insect-host', x: Math.cos(i) * 160, y: Math.sin(i) * 160, raw: { classification: { familyJapanese: family, family: family === 'ヤガ科' ? 'Noctuidae' : 'Geometridae' } } });
@@ -129,6 +129,18 @@ test('circular photos cover the full diameter without letterboxing or stretching
   assert.equal(coverNetworkImage(0, 400, 32), null);
   assert.equal(coverNetworkImage(400, 0, 32), null);
   assert.equal(coverNetworkImage(400, 400, 0), null);
+});
+
+test('selected nodes show the entire photo at a readable size without changing graph zoom', () => {
+  for (const scale of [0.35, 1, 2.1]) {
+    for (const [w, h] of [[1600, 900], [900, 1600], [640, 640]]) {
+      const frame = focusedNetworkFrame(w, h, scale, 340, 300);
+      assert.ok(Math.abs(frame.width / frame.height - w / h) < 0.001);
+      assert.ok(Math.abs(Math.max(frame.width, frame.height) * scale - 122.4) < 0.01);
+    }
+    assert.equal(focusedNetworkFrame(0, 0, scale, 340, 300).width * scale, 44);
+    assert.ok(focusedNetworkFrame(640, 640, scale, 320, 160).height * scale <= 80.01);
+  }
 });
 
 test('large photo previews prefer originals and high resolution while retaining all fallbacks', () => {

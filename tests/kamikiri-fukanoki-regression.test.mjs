@@ -334,7 +334,7 @@ test('additional verified short-block spillovers stay removed without deleting s
     ['species-22848', 'ハスノハギリ'],
     ['species-22064', 'マメガキ'],
     ['species-22177', 'ハチク'],
-    ['species-23020', 'レチンギク'],
+    ['species-23020', 'アレチノギク'],
     ['species-22833', 'カクレミノ'],
   ];
 
@@ -350,7 +350,7 @@ test('additional verified short-block spillovers stay removed without deleting s
     ['species-21998', 'ハスノハギリ'],
     ['species-22065', 'マメガキ'],
     ['species-21952', 'ハチク'],
-    ['species-23048', 'レチンギク'],
+    ['species-23048', 'アレチノギク'],
     ['species-22832', 'カクレミノ'],
   ];
 
@@ -513,7 +513,7 @@ test('OCR-garbled but source-supported residual rows stay present', () => {
     ['species-22540', 'ムラサキシキブ'],
     ['species-21916', 'ヤツデ'],
     ['species-21990', 'リュウキュウガキ'],
-    ['species-23048', 'レチンギク'],
+    ['species-23048', 'アレチノギク'],
   ];
 
   for (const [insectId, plantName] of truePairs) {
@@ -543,8 +543,8 @@ test('public source data reflects representative broad kamikiri corrections', ()
   assert.doesNotMatch((hostplantsJson['マメガキ'] || []).join('\n'), /イエカミキリ/);
   assert.match((hostplantsJson['ハチク'] || []).join('\n'), /タケトラカミキリ/);
   assert.doesNotMatch((hostplantsJson['ハチク'] || []).join('\n'), /ベニカミキリ/);
-  assert.match((hostplantsJson['レチンギク'] || []).join('\n'), /キクスイカミキリ/);
-  assert.doesNotMatch((hostplantsJson['レチンギク'] || []).join('\n'), /ヘリグロリンゴカミキリ/);
+  assert.match((hostplantsJson['アレチノギク'] || []).join('\n'), /キクスイカミキリ/);
+  assert.doesNotMatch((hostplantsJson['アレチノギク'] || []).join('\n'), /ヘリグロリンゴカミキリ/);
   assert.match((hostplantsJson['カクレミノ'] || []).join('\n'), /キボシカミキリ 基亜種/);
   assert.doesNotMatch((hostplantsJson['カクレミノ'] || []).join('\n'), /キボシカミキリ 熊毛諸島亜種/);
 

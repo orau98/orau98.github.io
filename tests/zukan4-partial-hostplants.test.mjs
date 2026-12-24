@@ -99,7 +99,7 @@ test('巻末側の代表種を欠落させない', () => {
     }
 
     const grape = rowsFor(rows, 'species-0601');
-    for (const name of ['エビツル', 'ノブドウ', 'サンカクヅル', '栽培ブドウ', 'ナツヅタ', 'ヤブガラシ']) {
+    for (const name of ['エビヅル', 'ノブドウ', 'サンカクヅル', '栽培ブドウ', 'ナツヅタ', 'ヤブガラシ']) {
       assert.equal(grape.some((row) => row.plant_name === name && row.observation_type === '文献'), true, `${csvPath}: species-0601 missing ${name}`);
     }
     assert.equal(grape.some((row) => row.plant_name === 'Vitis属' && row.observation_type === '野外（国外）'), true);

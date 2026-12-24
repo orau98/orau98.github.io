@@ -1,3 +1,5 @@
+import { useId, useRef, useState } from 'react';
+
 const buttonBase =
   'inline-flex items-center justify-center rounded-lg border px-3 py-1.5 text-xs font-semibold transition focus:outline-none focus:ring-2 focus:ring-offset-2 dark:focus:ring-offset-slate-900';
 
@@ -27,7 +29,7 @@ export function PresetFilterChips({ label, chips = [], scrollable = false, local
       {typeof chip.count === 'number' && (
         <span
           className={`ml-1.5 font-medium tabular-nums ${
-            chip.active ? 'text-emerald-700/80 dark:text-emerald-200/80' : 'text-slate-400 dark:text-slate-500'
+            chip.active ? 'text-emerald-800 dark:text-emerald-200' : 'text-slate-500 dark:text-slate-400'
           }`}
         >
           {formatCount(chip.count, locale)}
@@ -66,10 +68,10 @@ export function PresetFilterChips({ label, chips = [], scrollable = false, local
 }
 
 const selectClassName =
-  'max-w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 focus:border-transparent focus:ring-2 focus:ring-emerald-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200';
+  'min-h-11 max-w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 focus:border-transparent focus:ring-2 focus:ring-emerald-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 sm:min-h-0';
 
 const ViewModeToggle = ({ viewMode, onViewModeChange, labels }) => (
-  <div className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 dark:border-slate-700 dark:bg-slate-800">
+  <div role="group" aria-label={labels.view} className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 dark:border-slate-700 dark:bg-slate-800">
     {[
       { value: 'cards', label: labels.cards },
       { value: 'compact', label: labels.compact },
@@ -78,7 +80,7 @@ const ViewModeToggle = ({ viewMode, onViewModeChange, labels }) => (
         key={item.value}
         type="button"
         onClick={() => onViewModeChange(item.value)}
-        className={`rounded-md px-3 py-1.5 text-xs font-semibold transition ${
+        className={`min-h-11 rounded-md px-3 py-1.5 text-xs font-semibold transition focus-visible:ring-2 focus-visible:ring-emerald-500 sm:min-h-0 ${
           viewMode === item.value
             ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900'
             : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700'
@@ -108,22 +110,15 @@ const SortSelect = ({ sortMode, onSortModeChange, sortOptions, label }) => (
   </label>
 );
 
-/** 表示件数の選択（sm以上では詳細フィルタ内、スマホでは表示設定の行に置く） */
-export function PerPageSelect({ value = 'auto', autoItemsPerPage, onChange, labels, block = false }) {
+function PerPageSelect({ value = 'auto', autoItemsPerPage, onChange, labels }) {
   if (!onChange) return null;
   return (
-    <label
-      className={
-        block
-          ? 'block space-y-1 text-xs font-medium text-slate-500 dark:text-slate-400'
-          : 'flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400'
-      }
-    >
-      <span className={block ? 'ml-1 block' : ''}>{labels.perPage}</span>
+    <label className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+      {labels.perPage}
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className={block ? `${selectClassName} w-full py-2` : selectClassName}
+        className={selectClassName}
       >
         <option value="auto">{labels.autoPerPage ? labels.autoPerPage(autoItemsPerPage) : 'Auto'}</option>
         {[20, 50, 100].map((option) => (
@@ -136,10 +131,7 @@ export function PerPageSelect({ value = 'auto', autoItemsPerPage, onChange, labe
   );
 }
 
-/**
- * 表示方法（カード/コンパクト）・表示件数・並び替え。
- * variant="inline": sm以上の詳細フィルタ見出し行に並べる省スペース版（表示件数は詳細フィルタ内へ）
- */
+/** 表示設定は、PCでは見出し行の下、スマホでは絞り込みシート内に展開する。 */
 export function ListDisplayControls({
   viewMode,
   onViewModeChange,
@@ -150,44 +142,49 @@ export function ListDisplayControls({
   autoItemsPerPage,
   onItemsPerPageChange,
   labels,
-  variant = 'full',
 }) {
-  if (variant === 'inline') {
-    return (
-      <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-        <ViewModeToggle viewMode={viewMode} onViewModeChange={onViewModeChange} labels={labels} />
-        <SortSelect
-          sortMode={sortMode}
-          onSortModeChange={onSortModeChange}
-          sortOptions={sortOptions}
-          label={labels.sort}
-        />
-      </div>
-    );
-  }
+  const [open, setOpen] = useState(false);
+  const panelId = useId();
+  const triggerRef = useRef(null);
+  const handleKeyDown = (event) => {
+    if (!open || event.key !== 'Escape') return;
+    // スマホの絞り込みシートまで同時に閉じない。
+    event.stopPropagation();
+    setOpen(false);
+    triggerRef.current?.focus();
+  };
 
   return (
-    <div className="mt-2 flex flex-col gap-2 rounded-xl border border-slate-200/70 bg-white/70 p-2.5 dark:border-slate-700/70 dark:bg-slate-900/50 sm:mt-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3 sm:p-3">
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-          {labels.view}
-        </span>
-        <ViewModeToggle viewMode={viewMode} onViewModeChange={onViewModeChange} labels={labels} />
-      </div>
-
-      <div className="flex flex-wrap items-center gap-2 sm:ml-auto">
-        <PerPageSelect
-          value={itemsPerPageValue}
-          autoItemsPerPage={autoItemsPerPage}
-          onChange={onItemsPerPageChange}
-          labels={labels}
-        />
-        <SortSelect
-          sortMode={sortMode}
-          onSortModeChange={onSortModeChange}
-          sortOptions={sortOptions}
-          label={labels.sort}
-        />
+    <div className="mt-3 sm:contents" onKeyDown={handleKeyDown}>
+      <button
+        type="button"
+        ref={triggerRef}
+        onClick={() => setOpen((value) => !value)}
+        aria-expanded={open}
+        aria-controls={panelId}
+        className="inline-flex min-h-11 w-full items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-100 focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 dark:hover:bg-slate-800 sm:min-h-0 sm:w-auto"
+      >
+        {labels.displaySettings}
+        <svg className={`h-3 w-3 transition-transform ${open ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+      <div id={panelId} hidden={!open} className="basis-full border-t border-slate-200 pt-2 dark:border-slate-700">
+        <div className="flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-end sm:gap-3">
+          <ViewModeToggle viewMode={viewMode} onViewModeChange={onViewModeChange} labels={labels} />
+          <SortSelect
+            sortMode={sortMode}
+            onSortModeChange={onSortModeChange}
+            sortOptions={sortOptions}
+            label={labels.sort}
+          />
+          <PerPageSelect
+            value={itemsPerPageValue}
+            autoItemsPerPage={autoItemsPerPage}
+            onChange={onItemsPerPageChange}
+            labels={labels}
+          />
+        </div>
       </div>
     </div>
   );

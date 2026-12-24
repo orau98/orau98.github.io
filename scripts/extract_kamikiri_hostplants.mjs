@@ -45,6 +45,27 @@ function normalize(s) {
   return s.normalize('NFKC').replace(/[\s\u3000]/g, '').trim();
 }
 
+// 原紙で確認した植物見出し。別のページや別資料の同じ和名には適用しない。
+const REVIEWED_PLANT_HEADINGS = new Map([
+  ['197:サンテン Nandina domestica', { page: 727, heading: 'ナンテン Nandina domestica' }],
+  ['198:リンゴツパキ（ヤクシマツバキ） Camelia japorica yar, macrocarpa', { page: 728, heading: 'リンゴツバキ（ヤクシマツバキ） Camellia japonica var. macrocarpa' }],
+  ['200:ビク Eriobotraiaponica', { page: 732, heading: 'ビワ Eriobotrya japonica' }],
+  ['201:ピラカンサ新 Pyracantha spp. 植栽', { page: 735, heading: 'ピラカンサ類 Pyracantha spp. 植栽' }],
+  ['201:エスラウメ Prunus tomeniosd', { page: 734, heading: 'ユスラウメ Prunus tomentosa 植栽（原産地：中国）' }],
+  ['201:ホリバシャリンバイ Riaphialepis umbellata war， liakineasis', { page: 735, heading: 'ホソバシャリンバイ Rhaphiolepis umbellata var. liukiuensis' }],
+  ['203:スクノキ（ミヤマフジキ） Cladrustis sikokiena', { page: 738, heading: 'ユクノキ（ミヤマフジキ） Cladrastis sikokiana' }],
+  ['208:ミヤマハハン（ミヤマホウソ） Meliesma tenais', { page: 749, heading: 'ミヤマハハソ（ミヤマホウソ） Meliosma tenuis' }],
+  ['210:ブドウ Vitaceae spp.', { page: 753, heading: 'ブドウ類 Vitaceae spp.' }],
+  ['210:エビツル Vitis ficifnlia var. lobaia', { page: 753, heading: 'エビヅル Vitis ficifolia var. lobata' }],
+  ['210:サンカクジル（ギョウジャノミズ） Vits fiexuesa', { page: 753, heading: 'サンカクヅル（ギョウジャノミズ） Vitis flexuosa' }],
+  ['212:オキナワススメウリ Dipleyedos palmatus', { page: 756, heading: 'オキナワスズメウリ Diplocyclos palmatus' }],
+  ['212:コシアプラ Actnthopanar sciadophylloides', { page: 757, heading: 'コシアブラ Acanthopanax sciadophylloides' }],
+  ['213:キツタ類 Hedera spp.', { page: 759, heading: 'キヅタ類 Hedera spp.' }],
+  ['213:セイヨウキジタ Hedera helix 植栽（原産地：ヨーロッパ）', { page: 759, heading: 'セイヨウキヅタ Hedera helix 植栽（原産地：ヨーロッパ）' }],
+  ['219:レチンギク Conyzu bomarienst.', { page: 770, heading: 'アレチノギク Conyza bonariensis 帰化（原産地：南アメリカ）' }],
+  ['219:ヒメムカショモギ Eriseron canadensis 帰化（原産地：北アメリカ）', { page: 770, heading: 'ヒメムカシヨモギ Erigeron canadensis 帰化（原産地：北アメリカ）' }],
+]);
+
 const PLANT_NAME_CORRECTIONS = new Map([
   ['ホソバムクイスビワ', 'ホソバムクイヌビワ'],
   ['ハチジョウグウ', 'ハチジョウグワ'],
@@ -176,7 +197,10 @@ if (fs.existsSync(HOST_INDEX_AUDIT_CSV)) {
 // 2. OCRテキスト読み込み
 // ===================================================================
 const ocrText  = fs.readFileSync(OCR_FILE, 'utf8');
-const allLines = ocrText.split('\n');
+// 最初の科名より前のページ見出しも、本文中の見出しと同じ条件で読む。
+// CRLF を 2 行に数えない。source_ocr_line は原本の行番号を指す。
+const allLines = ocrText.replace(/^\uFEFF/, '').split(/\r\n?|\n/);
+const PAGE_HEADING_RE = /^---\s*ページ\s+(\d+)\s*---$/u;
 let headingIndex = allLines.findIndex((line) => HOSTPLANT_SECTION_START_RE.test(line.trim()));
 if (headingIndex === -1) {
   headingIndex = allLines.findIndex((line) => HOSTPLANT_LIST_HEADING_RE.test(line.trim()));
@@ -200,7 +224,7 @@ const endIndex = Number.isFinite(configuredEndLine)
   ? Math.min(configuredEndLine, allLines.length)
   : (nextIndexHeading >= 0 ? nextIndexHeading : allLines.length);
 const rawLines = allLines.slice(startIndex, endIndex).map((line, offset) => ({
-  text: line.replace(/\r$/, ''),
+  text: line.trim(),
   lineNumber: startIndex + offset + 1,
 }));
 console.log(`OCR対象行数: ${rawLines.length} (${startIndex + 1}〜${endIndex}行、見出し=${headingIndex + 1}行)`);
@@ -227,10 +251,11 @@ function isPlantHeadingLine(line) {
 
 // OCRにはページ単位の空白しかないため、科名行・植物名行を境界にする。
 const segments = [];
+const headingCorrectionsByLine = new Map();
 let block = [];
 let currentPdfPage = null;
 for (let index = 0; index < startIndex; index += 1) {
-  const pageMatch = allLines[index].match(/^---\s*ページ\s+(\d+)\s*---$/);
+  const pageMatch = allLines[index].trim().match(PAGE_HEADING_RE);
   if (pageMatch) currentPdfPage = Number.parseInt(pageMatch[1], 10);
 }
 const pushBlock = () => {
@@ -244,13 +269,21 @@ const pushBlock = () => {
   }
 };
 
-for (const { text: rawLine, lineNumber } of rawLines) {
-  const line = rawLine.trim();
-  const pageMatch = line.match(/^---\s*ページ\s+(\d+)\s*---$/);
+for (const { text: ocrLine, lineNumber } of rawLines) {
+  const pageMatch = ocrLine.match(PAGE_HEADING_RE);
   if (pageMatch) {
     pushBlock();
     currentPdfPage = Number.parseInt(pageMatch[1], 10);
     continue;
+  }
+  const correction = REVIEWED_PLANT_HEADINGS.get(`${currentPdfPage}:${ocrLine}`);
+  const line = correction?.heading ?? ocrLine;
+  if (correction) {
+    headingCorrectionsByLine.set(lineNumber, {
+      ocr_heading: ocrLine,
+      printed_heading: correction.heading,
+      printed_page: correction.page,
+    });
   }
   if (SKIP_RE.test(line) || line.startsWith('--- ページ')) continue;
 
@@ -583,6 +616,7 @@ for (const {
   manual = false,
 } of records) {
   const plantNorm = normalize(plant);
+  const headingCorrection = headingCorrectionsByLine.get(sourceOcrLine);
   for (const rawName of kamikiriNames) {
     const { iid, jname, score, method, possibleIds = [] } = findInsectId(rawName);
 
@@ -604,6 +638,7 @@ for (const {
           ? [sourcePdfPage * 2 + 332, sourcePdfPage * 2 + 333]
           : [],
         source_ocr_line: sourceOcrLine,
+        ...(headingCorrection && { plant_heading_correction: headingCorrection }),
         manual_correction: manual,
         audit_id: null,
         audit_decision: null,
@@ -643,6 +678,7 @@ for (const {
         ? [sourcePdfPage * 2 + 332, sourcePdfPage * 2 + 333]
         : [],
       source_ocr_line: sourceOcrLine,
+      ...(headingCorrection && { plant_heading_correction: headingCorrection }),
       manual_correction: manual,
       audit_id: hostIndexAudit?.audit_id || null,
       audit_decision: hostIndexAudit?.decision || null,

@@ -1,0 +1,185 @@
+{
+  "changes": [
+    {
+      "id": "hostplant-911785",
+      "before": {
+        "record_id": "hostplant-911785",
+        "insect_id": "species-22213",
+        "plant_name": "クロキ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(モウセンハナカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911785",
+        "insect_id": "species-22213",
+        "plant_name": "クロキ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典の寄主植物一覧（p.764）に当該亜種を明記 / 個別の利用段階・観察方法は未特定"
+      },
+      "body_scope": "p.403 (PDF 206 right): Okinawan subspecies host family Symplocaceae explicitly stated, no stage or particular observation; index p.764 lists Ephies japonicus okinawanus under クロキ.",
+      "index_printed_page": 764,
+      "index_legend": "p.683: host lists aim at subspecies-level arrangement; question marks indicate suspected misidentifications; no stage definition.",
+      "images": [
+        {
+          "file": "/tmp/preykdb-216.jpg",
+          "sha256": "1903bafd35994788e0019f9c464cfe5bb21dc8ce93debba6439826a1d19f3d43"
+        },
+        {
+          "file": "/tmp/prey14-175.jpg",
+          "sha256": "e2c9fadf76bd1f94b6f2ee11a075bf4d4f45521719d81e1b695b7707c59013ab"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-206.jpg",
+          "sha256": "c477d0f7b824eddc266265915dd1ef119a2e59999cf9eb0f5debce4327cdcba5"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-911835",
+      "before": {
+        "record_id": "hostplant-911835",
+        "insect_id": "species-22297",
+        "plant_name": "タンナサワフタギ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(ヘリウスハナカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911835",
+        "insect_id": "species-22297",
+        "plant_name": "タンナサワフタギ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典の寄主植物一覧（p.763）に当該亜種を明記 / 個別の利用段階・観察方法は未特定"
+      },
+      "body_scope": "pp.393–394 (PDF 201 right, 202 left): species account says visits flowers and flies to standing dead host trees, lists Symplocos genus as host; subspecies account only morphology, adult season and geographic distribution; index names taxon separately; no individual larval observation.",
+      "index_printed_page": 763,
+      "index_legend": "p.683: host lists aim at subspecies-level arrangement; question marks indicate suspected misidentifications; no stage definition.",
+      "images": [
+        {
+          "file": "/tmp/preykdb-215.jpg",
+          "sha256": "6f8be5b91a705e8aeac5012166d723bee73ab664d59e64149045cc3ead76db4a"
+        },
+        {
+          "file": "/tmp/prey14-175.jpg",
+          "sha256": "e2c9fadf76bd1f94b6f2ee11a075bf4d4f45521719d81e1b695b7707c59013ab"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-201.jpg",
+          "sha256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-911836",
+      "before": {
+        "record_id": "hostplant-911836",
+        "insect_id": "species-22297",
+        "plant_name": "クロキ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(ヘリウスハナカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911836",
+        "insect_id": "species-22297",
+        "plant_name": "クロキ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典の寄主植物一覧（p.764）に当該亜種を明記 / 個別の利用段階・観察方法は未特定"
+      },
+      "body_scope": "pp.393–394 (PDF 201 right, 202 left): species account says visits flowers and flies to standing dead host trees, lists Symplocos genus as host; subspecies account only morphology, adult season and geographic distribution; index names taxon separately; no individual larval observation.",
+      "index_printed_page": 764,
+      "index_legend": "p.683: host lists aim at subspecies-level arrangement; question marks indicate suspected misidentifications; no stage definition.",
+      "images": [
+        {
+          "file": "/tmp/preykdb-216.jpg",
+          "sha256": "1903bafd35994788e0019f9c464cfe5bb21dc8ce93debba6439826a1d19f3d43"
+        },
+        {
+          "file": "/tmp/prey14-175.jpg",
+          "sha256": "e2c9fadf76bd1f94b6f2ee11a075bf4d4f45521719d81e1b695b7707c59013ab"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-201.jpg",
+          "sha256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        }
+      ]
+    },
+    {
+      "id": "hostplant-911837",
+      "before": {
+        "record_id": "hostplant-911837",
+        "insect_id": "species-22297",
+        "plant_name": "ハイノキ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(ヘリウスハナカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-911837",
+        "insect_id": "species-22297",
+        "plant_name": "ハイノキ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産カミキリムシ",
+        "notes": "原典の寄主植物一覧（p.764）に当該亜種を明記 / 個別の利用段階・観察方法は未特定"
+      },
+      "body_scope": "pp.393–394 (PDF 201 right, 202 left): species account says visits flowers and flies to standing dead host trees, lists Symplocos genus as host; subspecies account only morphology, adult season and geographic distribution; index names taxon separately; no individual larval observation.",
+      "index_printed_page": 764,
+      "index_legend": "p.683: host lists aim at subspecies-level arrangement; question marks indicate suspected misidentifications; no stage definition.",
+      "images": [
+        {
+          "file": "/tmp/preykdb-216.jpg",
+          "sha256": "1903bafd35994788e0019f9c464cfe5bb21dc8ce93debba6439826a1d19f3d43"
+        },
+        {
+          "file": "/tmp/prey14-175.jpg",
+          "sha256": "e2c9fadf76bd1f94b6f2ee11a075bf4d4f45521719d81e1b695b7707c59013ab"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-201.jpg",
+          "sha256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534"
+        },
+        {
+          "file": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        }
+      ]
+    }
+  ],
+  "scope": "Four exact existing relations remain; remove unsupported larval stage and incorrect nominate attribution only. Source unchanged, not adult feeding inference."
+}

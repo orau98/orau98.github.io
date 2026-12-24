@@ -1,14 +1,14 @@
 import { useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import ThemeToggle from './ThemeToggle';
-import { slugifyInsectName, decodeSlug } from '../utils/insectSlug';
+import { findInsectByRouteName, decodeSlug } from '../utils/insectSlug';
 import {
   isEnglishLocale,
   localizePath,
   stripLocalePrefix,
 } from '../utils/locale';
 import { getSectionConfigByRouteSegment } from '../utils/siteTaxonomy';
-import { formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatPlantScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 import LocaleSwitcher from './LocaleSwitcher';
 import { SITE_LOGO_SRC } from '../utils/siteBrand';
 
@@ -41,10 +41,9 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
   const findBySlugOrId = (list = [], slugOrId) => {
     if (!slugOrId) return null;
     const decoded = decodeSlug(slugOrId);
-    const normalizedSlug = slugifyInsectName(decoded);
     return (
-      list.find((m) => slugifyInsectName(m.name) === normalizedSlug) ||
-      list.find((m) => m.id === decoded || m.id === slugOrId)
+      list.find((m) => m.id === decoded || m.id === slugOrId) ||
+      findInsectByRouteName(list, decoded)
     );
   };
 
@@ -64,10 +63,6 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
           type: 'plant',
           name: isEnglish ? (scientificPlantName || displayName) : displayName,
           scientificName: scientificPlantName,
-          family: isEnglish
-            ? (plantDetail.familyLatin || plantDetail.family || '')
-            : plantDetail.family,
-          genus: plantDetail.genus
         };
       }
       return null;
@@ -123,9 +118,9 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
   // 白いタイトル文字が読みにくくなっていた）
   return (
     <header ref={headerRef} className="bg-gradient-to-r from-slate-900 via-[#0c3b31] to-slate-900 dark:from-slate-950 dark:via-[#06241e] dark:to-slate-950 border-b border-emerald-600/20 dark:border-emerald-500/20 shadow-2xl relative z-40">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 max-[359px]:px-2 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-2.5 py-3 sm:min-h-20 sm:py-2">
-          <Link to={homePath} className="group flex min-w-0 flex-1 items-center gap-2.5 transition-transform duration-200 sm:gap-3 sm:hover:scale-105">
+          <Link to={homePath} className="group flex min-w-0 flex-1 items-center gap-2.5 max-[359px]:gap-1.5 transition-transform duration-200 sm:gap-3 sm:hover:scale-105">
             <img
               src={SITE_LOGO_SRC}
               width="48"
@@ -163,7 +158,7 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
             </div>
           </Link>
           
-          <div className="flex flex-shrink-0 items-center gap-2 sm:gap-4">
+          <div className="flex flex-shrink-0 items-center gap-2 max-[359px]:gap-1 sm:gap-4">
             {/* Dynamic species classification info */}
             {speciesInfo && (
               <div className="hidden min-w-0 max-w-[16rem] lg:flex items-center space-x-3 bg-gradient-to-r from-emerald-500/10 to-blue-500/10 backdrop-blur-sm rounded-2xl px-5 py-2.5 border border-emerald-400/20 shadow-lg xl:max-w-xs">
@@ -172,25 +167,9 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
                     <div className="text-sm">
                       <span className="text-white font-medium">
                         {isEnglish && speciesInfo.scientificName
-                          ? formatScientificNameReact(speciesInfo.name)
+                          ? formatPlantScientificNameReact(speciesInfo.name)
                           : speciesInfo.name}
                       </span>
-                      {speciesInfo.family && (
-                        <>
-                          {' '}
-                          <Link
-                            to={localizePath(`/?tab=plants&pfamily=${encodeURIComponent(speciesInfo.family)}`, locale)}
-                            className="text-slate-300 ml-2 underline decoration-emerald-300/60 hover:decoration-emerald-400"
-                            aria-label={
-                              isEnglish
-                                ? `Search plants in ${speciesInfo.family}`
-                                : `${speciesInfo.family} の植物を検索`
-                            }
-                          >
-                            ({speciesInfo.family})
-                          </Link>
-                        </>
-                      )}
                     </div>
                   </div>
                 ) : (

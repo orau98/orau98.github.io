@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -19,6 +20,7 @@ const CANONICAL_MERGE_PATH = path.join(
   ROOT,
   'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
 );
+const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
 const PATHS = {
   hostplants: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
   general_notes: path.join(DATA_ROOT, 'normalized_data/general_notes.csv'),
@@ -28,7 +30,7 @@ const unknownArguments = process.argv.slice(2).filter((argument) => argument !==
 if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArguments.join(', ')}`);
 
 const SOURCE = 'ハムシハンドブック';
-const AUDIT_SHA256 = '54a9150178ce632cf8e3422ca6009c17f23168e0eb4eb82cc0d3c84a78e7d5e8';
+const AUDIT_SHA256 = '22e6fbca2462eee16f76de4e3df301277ba43152e286f43e36ba9f566abbaa68';
 const CANONICAL_MERGE_SHA256 = '54640b5efb70df438e1629871e36f5dfb8d57a4c2bea8536c149b3e1f25898a6';
 const DOWNSTREAM_HOST_ACTION_IDS = Object.freeze([
   'LBCM-HOST-UPDATE-hostplant-hhb-audit-20260712-0100',
@@ -163,6 +165,18 @@ function readDownstreamCanonicalRows(actionGroups) {
     ) throw new Error(`${action.action_id}: invalid downstream handbook merge`);
     downstreamAfterByRecord.set(recordId, action.after);
   }
+  const hostActions = new Map(actionGroups.hostplants
+    .filter(({ after }) => after)
+    .map(({ after }) => [after.record_id, after]));
+  const decisions = JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8'));
+  for (const { file, id, before, after } of decisions) {
+    if (file !== 'hostplants.csv' || !hostActions.has(id) || !after) continue;
+    const preceding = downstreamAfterByRecord.get(id) ?? hostActions.get(id);
+    if (!Object.entries(before).every(([key, value]) => preceding[key] === value)) {
+      throw new Error(`${id}: host-name decision does not match the handbook migration`);
+    }
+    downstreamAfterByRecord.set(id, { ...preceding, ...after });
+  }
   return downstreamAfterByRecord;
 }
 
@@ -195,14 +209,14 @@ function classifyAction(action, table, downstreamAfterByRecord) {
   const current = table.byId.get(id);
   const before = action.before ? plainRow(action.before, table.parsed.header) : null;
   const after = action.after ? plainRow(action.after, table.parsed.header) : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
+  const actual = current ? projectExactCitationPredecessor(plainRow(current, table.parsed.header)) : null;
+  const downstreamAfter = downstreamAfterByRecord.get(id);
+  if (downstreamAfter && equal(actual, plainRow(downstreamAfter, table.parsed.header))) {
+    return { action, state: 'applied_downstream' };
+  }
   if (!before) {
     if (!current) return { action, state: 'pending' };
     if (equal(actual, after)) return { action, state: 'applied' };
-    const downstreamAfter = downstreamAfterByRecord.get(id);
-    if (downstreamAfter && equal(actual, plainRow(downstreamAfter, table.parsed.header))) {
-      return { action, state: 'applied_downstream' };
-    }
     return { action, state: 'conflict', reason: `addition target ${id} collides` };
   }
   if (!after) {
@@ -321,7 +335,8 @@ if (!pending.length) {
     state: hasDownstreamRows ? 'applied_downstream' : 'applied',
     changed: 0,
     ...(hasDownstreamRows ? {
-      downstream_audit: path.relative(ROOT, CANONICAL_MERGE_PATH),
+      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH]
+        .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),
   }, null, 2));

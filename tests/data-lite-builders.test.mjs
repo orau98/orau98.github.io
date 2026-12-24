@@ -1,5 +1,8 @@
+import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { normalizeHostRecord } from '../src/utils/hostRecord.js';
+import { mergePlantEntries } from '../src/utils/plantListMerge.js';
 
 import {
   buildFlowerVisitPlantDataset,
@@ -8,6 +11,7 @@ import {
   isIndexablePlantProfile,
   isNonPlantResourceName,
   isSuspiciousPlantName,
+  isValidPlantName,
 } from '../scripts/lib/dataLiteBuilders.mjs';
 
 test('collectPlantPageNames includes audited profile-only plants for static pages', () => {
@@ -159,6 +163,33 @@ test('buildHostPlantDataset keeps host records separate from YList aliases when 
   assert.equal(plantDetails.タカノツメ.scientificName, '');
 });
 
+test('タカノツメの寄主関係はウコギ科の樹木、マンネングサ、トウガラシを混同しない', () => {
+  const ylist = {
+    aliasToCanonical: { タカノツメ: 'オノマンネングサ' },
+    plants: {
+      オノマンネングサ: { scientificName: 'Sedum lineare', familyJp: 'ベンケイソウ科', aliases: ['マンネングサ', 'タカノツメ'] },
+    },
+  };
+  const byFamily = [
+    ['ウコギ科', 'タカノツメ'],
+    ['ベンケイソウ科', 'オノマンネングサ'],
+    ['ナス科', 'トウガラシ'],
+  ];
+  const insects = byFamily.map(([family]) => ({
+    name: family + 'で記録された昆虫',
+    hostPlantsDetailed: [{ name: 'タカノツメ', family, lifeStage: '幼虫', plantPart: '葉' }],
+  }));
+  const { hostPlantsMap, plantDetails, aliasToCanonical } = buildHostPlantDataset(insects, ylist);
+  for (const [family, name] of byFamily) {
+    assert.deepEqual(hostPlantsMap[name], [family + 'で記録された昆虫']);
+    assert.equal(plantDetails[name].family, family);
+  }
+  assert.ok(!plantDetails.オノマンネングサ.aliases.includes('タカノツメ'));
+  assert.ok(!plantDetails.トウガラシ.aliases.includes('タカノツメ'));
+  assert.notEqual(aliasToCanonical.タカノツメ, 'オノマンネングサ');
+  assert.deepEqual(mergePlantEntries({ hostPlants: hostPlantsMap, plantDetails }), hostPlantsMap);
+});
+
 test('buildFlowerVisitPlantDataset canonicalizes aliases and sorts insect names', () => {
   const insects = [
     {
@@ -185,10 +216,24 @@ test('buildFlowerVisitPlantDataset canonicalizes aliases and sorts insect names'
 });
 
 test('plant indexes exclude non-plant larval resources', () => {
+  const antNest = normalizeHostRecord({
+    plant_name: 'ヤマアリ類の巣材の一部', life_stage: '幼虫', reference: 'ハムシハンドブック',
+  });
+  assert.equal(antNest.resourceType, 'substrate');
+  assert.equal(antNest.name, 'ヤマアリ類の巣材の一部');
+  assert.equal(isValidPlantName(antNest.name), false);
+  const foods = ['魚粉', '羽毛', '動物の毛皮', '毛織物', 'シリアル食品', '食用の豆類']
+    .map((name) => normalizeHostRecord({ plant_name: name, life_stage: '幼虫' }));
+  for (const food of foods) {
+    assert.equal(food.resourceType, 'substrate');
+    assert.equal(isValidPlantName(food.name), false);
+  }
   const insects = [
     {
       name: 'ガA',
       hostPlantsDetailed: [
+        antNest,
+        ...foods,
         { name: 'コナラ', family: 'ブナ科', lifeStage: '幼虫', plantPart: '葉', resourceType: 'plant' },
         { name: '枯れ葉', lifeStage: '幼虫', plantPart: '葉', resourceType: 'substrate' },
         { name: 'カワラタケ', family: 'サルノコシカケ科', lifeStage: '幼虫', plantPart: '葉' },
@@ -211,6 +256,39 @@ test('plant indexes exclude non-plant larval resources', () => {
   assert.deepEqual(flowerVisitPlants, {});
   assert.equal(isNonPlantResourceName('枯葉'), true);
   assert.equal(isNonPlantResourceName('カワラタケ'), true);
+});
+
+test('食草・枯れ葉・訪花の逆引きごとに別名を統合し、昆虫名を重複なく和名順に並べる', () => {
+  const ylist = { aliasToCanonical: { ヤナギ類: 'ヤナギ' } };
+  const leaf = { name: 'ヤナギ類', lifeStage: '幼虫', plantPart: '葉' };
+  const dead = { name: 'ヤナギ', lifeStage: '幼虫', plantPart: '枯れ葉' };
+  const flower = { name: 'ヤナギ類', lifeStage: '成虫', plantPart: '花' };
+  const insects = [
+    { name: 'ルリガ', hostPlantsDetailed: [leaf, dead, flower, { ...leaf, name: 'ヤナギ' }] },
+    { name: 'アオガ', hostPlantsDetailed: [leaf, flower] },
+    { name: 'キガ', hostPlantsDetailed: [dead] },
+    { name: 'シロガ', hostPlantsDetailed: [flower] },
+    { japaneseName: 'ルリガ', hostPlantsDetailed: [leaf, dead, { ...flower, name: 'ヤナギ' }] },
+  ];
+
+  const { hostPlantsMap, deadLeafPlants } = buildHostPlantDataset(insects, ylist);
+  assert.deepEqual(hostPlantsMap, { ヤナギ: ['アオガ', 'ルリガ'] });
+  assert.deepEqual(deadLeafPlants, { ヤナギ: ['キガ', 'ルリガ'] });
+  assert.deepEqual(buildFlowerVisitPlantDataset(insects, ylist), { ヤナギ: ['アオガ', 'シロガ', 'ルリガ'] });
+});
+
+test('特定できた植物の枯れ葉は食草と独立した植物逆引きへ残す', () => {
+  const part = (plant_name, plant_part) => normalizeHostRecord({ plant_name, plant_part, life_stage: '幼虫' });
+  const { hostPlantsMap, deadLeafPlants, plantDetails } = buildHostPlantDataset([
+    { name: 'ルリカミキリ', hostPlantsDetailed: [part('ピラカンサ類', '枝')] },
+    { name: 'ヒロバミツボシキバガ', hostPlantsDetailed: [
+      part('ピラカンサ類', '枯れ葉'), part('アダン', '落ち葉'),
+      ...['不明', '広葉樹', '枯れ葉', '枯葉', '落葉', '巣材'].map(name => part(name, '枯れ葉')),
+    ] },
+  ]);
+  assert.deepEqual(hostPlantsMap, { ピラカンサ類: ['ルリカミキリ'] });
+  assert.deepEqual(deadLeafPlants, { ピラカンサ類: ['ヒロバミツボシキバガ'], アダン: ['ヒロバミツボシキバガ'] });
+  assert.deepEqual(Object.keys(plantDetails).sort(), ['アダン', 'ピラカンサ類']);
 });
 
 test('buildHostPlantDataset adds plant profiles even without linked insects', () => {
@@ -553,4 +631,44 @@ test('isSuspiciousPlantName filters fragmentary substrate notes but keeps coarse
   assert.equal(isSuspiciousPlantName(',コウマゴヤシ'), true);
   assert.equal(isSuspiciousPlantName('アザミの一種'), false);
   assert.equal(isSuspiciousPlantName('コナラ属の一種'), false);
+});
+
+test('植物相調査は同じ島・年の標本を区別し、未収録種も昆虫との関係を作らず掲載する', () => {
+  const sample = {
+    record_id: 'sample-1', plant_name: 'オニクラマゴケ', locality: '東京都・神津島', survey_year: '1965',
+    collection_date: '1965-07', basis: '標本', collector: 'H. Ohba', collection_number: '2012', herbarium: 'TOFO',
+    reference: '伊豆諸島植物誌 1', printed_page: '52', source_url: 'https://example.org/source.pdf#page=11',
+  };
+  const { plantDetails, hostPlantsMap } = buildHostPlantDataset([], {}, [
+    { plant_name: 'オニクラマゴケ', family: 'イワヒバ科', habit: '常緑多年草' },
+  ], [
+    sample, { ...sample, record_id: 'sample-2', collection_date: '1965-12', collection_number: '2082', herbarium: 'TI' },
+    { ...sample, record_id: 'observed', basis: '野外観察', collection_date: '', collector: '', collection_number: '', herbarium: '' },
+    { ...sample, record_id: 'new', plant_name: 'ヒメクラマゴケ', scientific_name: 'Selaginella heterostachys' },
+    { ...sample, record_id: 'other', plant_name: '未登録植物' },
+  ]);
+  const rows = plantDetails.オニクラマゴケ.floraOccurrences;
+  assert.deepEqual(rows.map(row => [row.date, row.number, row.herbarium]), [
+    ['1965-07', '2012', 'TOFO'], ['1965-12', '2082', 'TI'], ['1965', '', ''],
+  ]);
+  assert.match(formatFloraOccurrence(rows[0]), /1965-07.*標本.*採集番号 2012.*標本庫 TOFO/);
+  assert.match(formatFloraOccurrence(rows[1], 'en'), /1965-12.*collection no. 2082.*herbarium TI/);
+  assert.equal(formatFloraOccurrence(rows[2]), '東京都・神津島 · 1965 · 野外観察');
+  assert.equal(formatFloraOccurrence({ date: '1957-09-02', catalogNumber: 'TNS-133457' }), '1957-09-02 · 標本登録番号 TNS-133457');
+  assert.equal(rows[0].citation, '伊豆諸島植物誌 1 p. 52');
+  assert.equal(rows[0].url, sample.source_url);
+  assert.equal(plantDetails.ヒメクラマゴケ.scientificName, 'Selaginella heterostachys');
+  assert.ok(collectPlantPageNames(hostPlantsMap, plantDetails).includes('ヒメクラマゴケ'));
+  assert.deepEqual(mergePlantEntries({ hostPlants: hostPlantsMap, plantDetails }).ヒメクラマゴケ, []);
+  assert.equal(plantDetails.未登録植物, undefined);
+  assert.deepEqual(hostPlantsMap, {});
+});
+
+test('卵塊や巣は植物以外の利用資源として分類し、同音の植物名を除外しない', () => {
+  for (const name of ['卵塊', 'アリの巣', '昆虫の死骸', '動物の毛や鳥の羽', 'ハトの巣', 'モグラの巣', 'カツラマルカイガラムシ']) {
+    assert.equal(isNonPlantResourceName(name), true, name);
+  }
+  for (const name of ['アリノトウグサ', 'ハトムギ', 'フジ']) {
+    assert.equal(isNonPlantResourceName(name), false, name);
+  }
 });

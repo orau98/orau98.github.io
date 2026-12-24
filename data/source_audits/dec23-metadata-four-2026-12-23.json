@@ -1,0 +1,205 @@
+{
+  "total": 31865,
+  "changes": [
+    {
+      "t": "hostplants",
+      "id": "hostplant-913402",
+      "atom": "中臣謙太郎 (1997)",
+      "before": [
+        "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
+        {
+          "displayLabel": "中臣謙太郎 (1997)。ノコバフサヤガはカジカエデに固有（講演要旨）。やどりが 第171号 pp. 43",
+          "link": "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
+          "key": "yadoriga-nakatomi-1997"
+        },
+        {
+          "displayLabel": "中臣謙太郎 (1997)。ノコバフサヤガはカジカエデに固有（講演要旨）。やどりが 第171号 pp. 43",
+          "link": "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
+          "key": "yadoriga-nakatomi-1997",
+          "label": "中臣謙太郎 (1997)",
+          "publication": "やどりが 171",
+          "pages": "43",
+          "location": ""
+        }
+      ],
+      "after": [
+        "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
+        {
+          "displayLabel": "中臣謙太郎 (1997)。ノコバフサヤガはカジカエデ1種に固有（講演要旨）。やどりが 第171号 pp. 43",
+          "link": "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
+          "key": "yadoriga-nakatomi-1997"
+        },
+        {
+          "displayLabel": "中臣謙太郎 (1997)。ノコバフサヤガはカジカエデ1種に固有（講演要旨）。やどりが 第171号 pp. 43",
+          "link": "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
+          "key": "yadoriga-nakatomi-1997",
+          "label": "中臣謙太郎 (1997)",
+          "publication": "やどりが 171",
+          "pages": "43",
+          "location": ""
+        }
+      ]
+    },
+    {
+      "t": "hostplants",
+      "id": "host-ndl-literature-20261125-002",
+      "atom": "kontyu-30-4-sorin-1962",
+      "before": [
+        "https://dl.ndl.go.jp/pid/10650163",
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/pid/10650163",
+          "key": "kontyu-30-4-sorin-1962"
+        },
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/pid/10650163",
+          "key": "kontyu-30-4-sorin-1962",
+          "label": "宗林正人 (1962)",
+          "publication": "昆蟲 30(4)",
+          "pages": "221-229",
+          "location": ""
+        }
+      ],
+      "after": [
+        "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+          "key": "kontyu-30-4-sorin-1962"
+        },
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+          "key": "kontyu-30-4-sorin-1962",
+          "label": "宗林正人 (1962)",
+          "publication": "昆蟲 30(4)",
+          "pages": "221-229",
+          "location": ""
+        }
+      ]
+    },
+    {
+      "t": "hostplants",
+      "id": "host-ndl-literature-20261125-003",
+      "atom": "kontyu-30-4-sorin-1962",
+      "before": [
+        "https://dl.ndl.go.jp/pid/10650163",
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/pid/10650163",
+          "key": "kontyu-30-4-sorin-1962"
+        },
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/pid/10650163",
+          "key": "kontyu-30-4-sorin-1962",
+          "label": "宗林正人 (1962)",
+          "publication": "昆蟲 30(4)",
+          "pages": "221-229",
+          "location": ""
+        }
+      ],
+      "after": [
+        "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+          "key": "kontyu-30-4-sorin-1962"
+        },
+        {
+          "displayLabel": "宗林正人 (1962)。タケノアブラムシ Melanaphis bambusae (Fullaway) の生活史と寄主植物への口針のそう入。昆蟲 30(4) pp. 221-229",
+          "link": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+          "key": "kontyu-30-4-sorin-1962",
+          "label": "宗林正人 (1962)",
+          "publication": "昆蟲 30(4)",
+          "pages": "221-229",
+          "location": ""
+        }
+      ]
+    },
+    {
+      "t": "hostplants",
+      "id": "host-literature-recheck-20261125-008",
+      "atom": "那須 義次・富永 智 (2005)",
+      "before": [
+        "https://doi.org/10.18984/lepid.56.4_267",
+        {
+          "displayLabel": "那須 義次・富永 智 (2005)。日本新記録種ハリギリミドリヒメハマキの記録および幼生期の記載。蝶と蛾 56(4) pp. 267-275",
+          "link": "https://doi.org/10.18984/lepid.56.4_267",
+          "key": "nasu-tominaga-2005-rhopobota"
+        },
+        {
+          "displayLabel": "那須 義次・富永 智 (2005)。日本新記録種ハリギリミドリヒメハマキの記録および幼生期の記載。蝶と蛾 56(4) pp. 267-275",
+          "link": "https://doi.org/10.18984/lepid.56.4_267",
+          "key": "nasu-tominaga-2005-rhopobota",
+          "label": "那須 義次・富永 智 (2005)",
+          "publication": "蝶と蛾 56(4)",
+          "pages": "267-275",
+          "location": ""
+        }
+      ],
+      "after": [
+        "https://doi.org/10.18984/lepid.56.4_267",
+        {
+          "displayLabel": "那須 義次・富永 智 (2005)。日本新記録種ハリギリミドリヒメハマキ(新称)Rhopobota grypodes (Meyrick)(鱗翅目, ハマキガ科, ヒメハマキガ亜科)の記録および幼生期の記載。蝶と蛾 56(4) pp. 267-275",
+          "link": "https://doi.org/10.18984/lepid.56.4_267",
+          "key": "nasu-tominaga-2005-rhopobota"
+        },
+        {
+          "displayLabel": "那須 義次・富永 智 (2005)。日本新記録種ハリギリミドリヒメハマキ(新称)Rhopobota grypodes (Meyrick)(鱗翅目, ハマキガ科, ヒメハマキガ亜科)の記録および幼生期の記載。蝶と蛾 56(4) pp. 267-275",
+          "link": "https://doi.org/10.18984/lepid.56.4_267",
+          "key": "nasu-tominaga-2005-rhopobota",
+          "label": "那須 義次・富永 智 (2005)",
+          "publication": "蝶と蛾 56(4)",
+          "pages": "267-275",
+          "location": ""
+        }
+      ]
+    }
+  ],
+  "before": "82f334498431d9812b3088d7609ef9b41903eaea",
+  "after": "bacca1df3f49c2f0868612055d189c79fce1a93d",
+  "evidence": [
+    {
+      "base": "ddfb4cf741cc23c8e6401561620befbf2ec3fcad",
+      "key": "yadoriga-nakatomi-1997",
+      "target": "hostplant-913402",
+      "path": "src/utils/bibliographySupplement.js",
+      "before": "ノコバフサヤガはカジカエデに固有（講演要旨）",
+      "after": "ノコバフサヤガはカジカエデ1種に固有（講演要旨）",
+      "evidence": "Publisher original printed p43 exact title ノコバフサヤガはカジカエデ1種に固有. Article record metadata https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_article/-char/ja; direct original PDF recovered via article download link https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja. DOI 10.18984/yadoriga.1997.171_43_2. Original text explicitly inferred host restriction, no stronger biological claim. Prey handles biology separately.",
+      "keep": "same source URL, author, date, page, reference atom, biological columns"
+    },
+    {
+      "base": "ddfb4cf741cc23c8e6401561620befbf2ec3fcad",
+      "key": "kontyu-30-4-sorin-1962",
+      "target": [
+        "host-ndl-literature-20261125-002",
+        "host-ndl-literature-20261125-003"
+      ],
+      "path": "src/utils/bibliographySupplement.js",
+      "before": "https://dl.ndl.go.jp/pid/10650163",
+      "after": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
+      "evidence": "Official NDL public article PDF, Python HTTP 200 application/pdf %PDF-1.5 header, indexed original text 30(4):221–229 1962-11-30, 宗林正人, title and Melanaphis bambusae life cycle. Original full source URL with #page=1 https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163#page=1; p222 host cycle, p225 needle insertion. Existing viewer is same persistent record, not claimed dead. Direct improvement only, leaves data, title, alias and other sources intact."
+    },
+    {
+      "base": "ddfb4cf741cc23c8e6401561620befbf2ec3fcad",
+      "path": "src/utils/bibliographySupplement.js",
+      "key": "nasu-tominaga-2005-rhopobota",
+      "field": "title",
+      "before": "日本新記録種ハリギリミドリヒメハマキの記録および幼生期の記載",
+      "after": "日本新記録種ハリギリミドリヒメハマキ(新称)Rhopobota grypodes (Meyrick)(鱗翅目, ハマキガ科, ヒメハマキガ亜科)の記録および幼生期の記載",
+      "officialMetadata": "https://www.jstage.jst.go.jp/article/lepid/56/4/56_KJ00003988429/_article/-char/ja",
+      "primaryPDF": "https://www.jstage.jst.go.jp/article/lepid/56/4/56_KJ00003988429/_pdf",
+      "evidence": "Publisher exact Japanese title; original PDF p267 English title with Rhopobota grypodes (Meyrick), family/subfamily; p275 Japanese abstract. Web PDF text retrieved; screenshot returned no inspectable image to tool, so no new original-image credit.",
+      "active": [
+        "host-literature-recheck-20261125-008"
+      ],
+      "rawRef": "那須 義次・富永 智 (2005)",
+      "condition": "Existing host row matches primary abstract and page267: Okinawa, larvae feeding underside leaves and reared adults identified. No correction. URL, aliases, authors, year, pages and original host row unchanged.",
+      "test": "Assert getBibliographyEntry('那須 義次・富永 智 (2005)').title exact corrected and URL unchanged, before string exactly one occurrence; no other source label changed, both CSV mirrors byte-identical. No existing title literal test found in tests/scripts."
+    }
+  ],
+  "base": "c55450dda903e8a89f4341b13a65db530b32142f"
+}

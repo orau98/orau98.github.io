@@ -102,10 +102,9 @@ test('日本産蛾類標準図鑑1のチャオビコバネナミシャク寄主�
 test('日本産蝶類標準図鑑の欠落食草とCapparis綴りを保持する', () => {
   const expected = {
     'species-20196': ['ツゲモドキ'],
-    'species-20287': ['クロヨナ'],
     'species-20340': ['シダレヤナギ'],
-    'species-20391': ['キジョラン', 'フルモウリンカ', 'ホウライアオカズラ'],
-    'species-20402': ['コウシュンカズラ', 'アセロラ', 'モモタマナ'],
+    'species-20389': ['キジョラン', 'ツルモウリンカ', 'ホウライアオカズラ'],
+    'species-20401': ['コウシュンカズラ', 'アセロラ', 'モモタマナ'],
     'species-20435': ['ムニンススキ', 'サトウキビ', 'ススキ'],
   };
 
@@ -121,6 +120,11 @@ test('日本産蝶類標準図鑑の欠落食草とCapparis綴りを保持する
         assert.equal(names.has(plantName), true, `${csvPath} should include ${plantName} for ${insectId}`);
       }
     }
+
+    const guide = '日本産蝶類標準図鑑';
+    assert.equal(hostNames(rows, 'species-20287', guide).has('クロヨナ'), false);
+    assert.equal(hostNames(rows, 'species-20391', guide).has('キジョラン'), false);
+    assert.equal(hostNames(rows, 'species-20402', guide).has('モモタマナ'), false);
 
     const kawakami = rows.filter((row) => row.insect_id === 'species-20197');
     const kawakamiNames = new Set(kawakami.map((row) => row.plant_name));
@@ -236,5 +240,27 @@ test('日本産蛾類標準図鑑3のホタルガ類とモモブトスカシバ�
     assert.equal(shitaki.has('キカラスウリ'), true, `${csvPath} should keep キカラスウリ for シタキモモブトスカシバ`);
     assert.equal(oo.has('カラスウリ'), true, `${csvPath} should keep カラスウリ for オオモモブトスカシバ`);
     assert.equal(oo.has('キカラスウリ'), true, `${csvPath} should keep キカラスウリ for オオモモブトスカシバ`);
+  }
+});
+
+test('標準図鑑の生態・出現時期は原本照合した訂正とページ番号を保持する', () => {
+  const auditPaths = [
+    'data/source_audits/standard-moth-guide-1-note-recheck-2026-11-25.json',
+    'data/source_audits/standard-moth-guide-2-note-recheck-2026-11-25.json',
+  ];
+  const notes = new Map(parseCsv('normalized_data/general_notes.csv').map((row) => [row.record_id, row]));
+
+  for (const auditPath of auditPaths) {
+    const audit = JSON.parse(fs.readFileSync(path.join(ROOT, auditPath), 'utf-8'));
+    for (const entry of audit.corrected_records) {
+      const row = notes.get(entry.record_id);
+      assert.ok(row, entry.record_id);
+      assert.equal(entry.decision, 'include', entry.record_id);
+      assert.equal(row.insect_id, entry.insect_id, entry.record_id);
+      assert.equal(row.note_type, entry.type, entry.record_id);
+      assert.equal(row.reference, audit.source, entry.record_id);
+      assert.equal(row.content, entry.after, entry.record_id);
+      assert.equal(row.page, entry.page, entry.record_id);
+    }
   }
 });

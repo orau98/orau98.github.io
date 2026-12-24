@@ -1243,7 +1243,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 245,
@@ -1257,7 +1257,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 248,
@@ -1271,7 +1271,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 248,
@@ -1285,7 +1285,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 297,
@@ -1299,7 +1299,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 301,
@@ -1313,7 +1313,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 312,
@@ -1327,7 +1327,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 314,
@@ -1341,7 +1341,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     },
     {
       "source_ordinal": 316,
@@ -1355,7 +1355,7 @@
       "existing_references": [
         "日本産蛾類標準図鑑1"
       ],
-      "status": "relationship_already_present_from_other_source"
+      "status": "other_relationship_retained_flower_visit_added"
     }
   ],
   "actions": [
@@ -10021,6 +10021,222 @@
       "current_scientific_name": "Macdunnoughia crassisigna (Warren, 1913)",
       "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
       "evidence": "原本PDF画像の対象見出し・訪花植物欄を目視確認"
+    },
+    {
+      "action_id": "FVM-VISIT-001",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-234-002",
+      "after": {
+        "insect_id": "species-3674",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 234,
+      "printed_page": 128,
+      "pdf_page": 25,
+      "source_scientific_name": "Cleora leucophaea",
+      "source_japanese_name": "シロテンエダシャク",
+      "current_japanese_name": "シロテンエダシャク",
+      "current_scientific_name": "Cleora leucophaea (Butler, 1878)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-002",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-245-002",
+      "after": {
+        "insect_id": "species-3720",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 245,
+      "printed_page": 130,
+      "pdf_page": 26,
+      "source_scientific_name": "Ophthalmitis irrorataria",
+      "source_japanese_name": "コヨツメエダシャク",
+      "current_japanese_name": "コヨツメエダシャク",
+      "current_scientific_name": "Ophthalmitis irrorataria (Bremer & Grey, 1853)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-003",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-248-007",
+      "after": {
+        "insect_id": "species-3708",
+        "plant_name": "マユミ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 248,
+      "printed_page": 131,
+      "pdf_page": 26,
+      "source_scientific_name": "Heterarmia charon charon",
+      "source_japanese_name": "ナミガタエダシャク",
+      "current_japanese_name": "ナミガタエダシャク",
+      "current_scientific_name": "Heterarmia charon (Butler, 1878)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-004",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-248-008",
+      "after": {
+        "insect_id": "species-3708",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 248,
+      "printed_page": 131,
+      "pdf_page": 26,
+      "source_scientific_name": "Heterarmia charon charon",
+      "source_japanese_name": "ナミガタエダシャク",
+      "current_japanese_name": "ナミガタエダシャク",
+      "current_scientific_name": "Heterarmia charon (Butler, 1878)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-005",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-297-005",
+      "after": {
+        "insect_id": "species-3510",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 297,
+      "printed_page": 142,
+      "pdf_page": 32,
+      "source_scientific_name": "Psychostrophia melanargia",
+      "source_japanese_name": "キンモンガ",
+      "current_japanese_name": "キンモンガ",
+      "current_scientific_name": "Psychostrophia melanargia Butler, 1877",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-006",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-301-002",
+      "after": {
+        "insect_id": "species-4483",
+        "plant_name": "クサギ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 301,
+      "printed_page": 143,
+      "pdf_page": 32,
+      "source_scientific_name": "Psilogramma incretum",
+      "source_japanese_name": "シモフリスズメ",
+      "current_japanese_name": "シモフリスズメ",
+      "current_scientific_name": "Psilogramma increta (Walker, 1865)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-007",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-312-001",
+      "after": {
+        "insect_id": "species-4537",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 312,
+      "printed_page": 145,
+      "pdf_page": 33,
+      "source_scientific_name": "Deilephila elpenor lewisii",
+      "source_japanese_name": "ベニスズメ",
+      "current_japanese_name": "ベニスズメ",
+      "current_scientific_name": "Deilephila elpenor (Linnaeus, 1758)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-008",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-314-003",
+      "after": {
+        "insect_id": "species-4548",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 314,
+      "printed_page": 145,
+      "pdf_page": 33,
+      "source_scientific_name": "Theretra japonica",
+      "source_japanese_name": "コスズメ",
+      "current_japanese_name": "コスズメ",
+      "current_scientific_name": "Theretra japonica (Boisduval, 1869)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
+    },
+    {
+      "action_id": "FVM-VISIT-009",
+      "action": "add_relationship",
+      "record_id": "host-flower-moths-audit-316-001",
+      "after": {
+        "insect_id": "species-4552",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      "source_ordinal": 316,
+      "printed_page": 146,
+      "pdf_page": 34,
+      "source_scientific_name": "Rhagastis mongoliana",
+      "source_japanese_name": "ビロードスズメ",
+      "current_japanese_name": "ビロードスズメ",
+      "current_scientific_name": "Rhagastis mongoliana (Butler, 1875)",
+      "source_scope": "source_taxon_account; current target fixed by scientific/Japanese-name reconciliation",
+      "evidence": "訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。"
     }
   ],
   "action_summary": {
@@ -10028,14 +10244,15 @@
     "delete_invalid_placeholder": 1,
     "replace_plant_name": 1,
     "set_plant_family": 1,
-    "add_relationship": 357
+    "add_relationship": 366
   },
   "invariants": {
     "added_observation_type": "野外（国内）",
     "added_plant_part": "花",
     "added_life_stage": "成虫",
     "exact_source_reference": "花を訪れる蛾たち　知られざる姿を求めて",
-    "duplicate_key": "insect_id + plant_name (all references)",
+    "duplicate_key": "insect_id + plant_name + life_stage + plant_part + reference",
     "subspecies_policy": "種レベル記載は現行亜種へ共有可能。ただし本資料の70欠落分類群には現行の同種別亜種行がなく、地域・島・亜種限定情報の横展開は0件。"
-  }
+  },
+  "followup_reviewed_at": "2026-12-04"
 }

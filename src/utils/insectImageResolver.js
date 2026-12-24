@@ -100,13 +100,16 @@ export const buildInsectImageBaseCandidates = (insect, mappedFilename) => {
     insect.other_names,
     insect.synonyms,
   ]);
+  // 亜種の旧和名が種名だけの場合、別亜種の画像を前方一致で拾わない。
+  const speciesName = nameJp.match(/^(.+?)\s+\S+亜種$/u)?.[1];
   return uniqueNonEmpty([
     insect.scientificFilename,
     mappedFilename,
     safeFromSci,
     safeWithSpaces,
     nameJp,
-    ...aliasCandidates.flatMap((alias) => [alias, ...buildScientificFilenameAliases(alias)]),
+    ...aliasCandidates.filter((alias) => alias !== speciesName)
+      .flatMap((alias) => [alias, ...buildScientificFilenameAliases(alias)]),
   ]);
 };
 
@@ -161,10 +164,25 @@ const getEntryLookup = (normalizedEntries) => {
   return lookup;
 };
 
+// Only these species-level pages use a subspecies-labelled file.
+// A shorter Japanese name (including a shared alias) cannot identify a subspecies.
+const speciesPhotoAliases = new Map([
+  ['オナガミズアオ', 'オナガミズアオ本州・九州亜種'],
+  ['オオミドリサルハムシ', 'オオミドリサルハムシ基亜種'],
+].map(([name, file]) => [normalizeCompactImageBase(name), normalizeCompactImageBase(file)]));
+
 const findByPrefix = (sorted, prefix) => {
   if (!prefix) return null;
   const idx = lowerBound(sorted, prefix);
-  if (idx < sorted.length && sorted[idx].key.startsWith(prefix)) return sorted[idx].name;
+  const japanese = /[ァ-ヺ一-龠]/u.test(prefix);
+  for (let i = idx; i < sorted.length && sorted[i].key.startsWith(prefix); i++) {
+    // カバマダラとカバマダラヨトウなど、別種の和名を前方一致で拾わない。
+    const suffix = sorted[i].key.slice(prefix.length);
+    if (!japanese || /^\d+$/u.test(suffix) ||
+      speciesPhotoAliases.get(prefix) === sorted[i].key) {
+      return sorted[i].name;
+    }
+  }
   return null;
 };
 

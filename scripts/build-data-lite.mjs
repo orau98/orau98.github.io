@@ -3,8 +3,14 @@ import path from 'path';
 import { createHash } from 'crypto';
 import Papa from 'papaparse';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { splitYListAliases } from '../src/utils/ylistAliases.js';
+import { isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
+import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
+import { getReservedInsectRouteOwner } from '../src/utils/insectScientificName.js';
+import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
+import { isUnambiguousPlantAlias, unambiguousPlantAliases } from '../src/utils/plantNameUtils.js';
 import {
   chooseBucketCount,
   getPlantProfileBucketFile,
@@ -17,6 +23,7 @@ import {
   buildHostPlantDataset,
   cleanString,
   isNonPlantResourceName,
+  isPlantHostRecord,
   isSuspiciousPlantName,
   isValidPlantName,
 } from './lib/dataLiteBuilders.mjs';
@@ -93,10 +100,10 @@ function buildYListLite(rows, targets) {
   rows.forEach(row => {
     const name = cleanString(row['和名']);
     if (!name) return;
-    const aliases = cleanString(row['別名'])
-      .split(/[、,，;]/)
-      .map(s => s.trim())
-      .filter(Boolean);
+    const aliases = splitYListAliases(row['別名'])
+      // The species-level Rubus palmatus row lists both Japanese names.
+      // Each variety also has its own accepted entry and must keep its own page.
+      .filter(alias => alias && !(name === 'モミジイチゴ' && alias === 'ナガバモミジイチゴ'));
     const matchTarget = !targets?.size || targets.has(name) || aliases.some(a => targets.has(a));
     if (!matchTarget) return;
 
@@ -135,7 +142,10 @@ function buildYListLite(rows, targets) {
 }
 
 function augmentYListLiteWithScientificAliases(lite = {}) {
-  const plants = lite?.plants && typeof lite.plants === 'object' ? lite.plants : {};
+  const plants = Object.fromEntries(Object.entries(lite?.plants || {}).map(([name, detail]) => [
+    name,
+    { ...detail, aliases: (detail.aliases || []).filter(isUnambiguousPlantAlias) },
+  ]));
   const scientificAliasBuckets = new Map();
 
   Object.entries(plants).forEach(([canonical, detail]) => {
@@ -154,7 +164,7 @@ function augmentYListLiteWithScientificAliases(lite = {}) {
     });
   });
 
-  const aliasToCanonical = { ...(lite?.aliasToCanonical || {}) };
+  const aliasToCanonical = unambiguousPlantAliases(lite?.aliasToCanonical);
   scientificAliasBuckets.forEach((canonicals, alias) => {
     if (canonicals.size !== 1) return;
     if (aliasToCanonical[alias]) return;
@@ -237,7 +247,7 @@ async function build() {
   );
   const hostplantsRaw = parseCsv(hostplantsCsv);
   const suspiciousHostplants = hostplantsRaw.filter((row) => isSuspiciousPlantName(row?.plant_name));
-  const resourceHostplants = hostplantsRaw.filter((row) => isNonPlantResourceName(row?.plant_name));
+  const resourceHostplants = hostplantsRaw.filter((row) => !isPlantHostRecord(row));
   if (suspiciousHostplants.length > 0) {
     console.warn(`[data-lite] filtered suspicious hostplant rows from plant index: ${suspiciousHostplants.length}`);
   }
@@ -245,7 +255,7 @@ async function build() {
     console.warn(`[data-lite] filtered non-plant resource rows from plant index: ${resourceHostplants.length}`);
   }
   const hostplantsForInsects = hostplantsRaw.filter(
-    (row) => !isSuspiciousPlantName(row?.plant_name) || isNonPlantResourceName(row?.plant_name),
+    (row) => !isSuspiciousPlantName(row?.plant_name) || !isPlantHostRecord(row),
   );
   // 植物インデックス（一覧カード・植物ページの母集団）はメタページ生成と同じ
   // isValidPlantName 基準で厳格にフィルタし、「SPAには出るがメタページが無く
@@ -253,7 +263,7 @@ async function build() {
   const invalidIndexHostplants = hostplantsRaw.filter(
     (row) =>
       !isSuspiciousPlantName(row?.plant_name) &&
-      !isNonPlantResourceName(row?.plant_name) &&
+      (isPlantHostRecord(row) || isNamedDeadLeafRecord(row)) &&
       !isValidPlantName(row?.plant_name),
   );
   if (invalidIndexHostplants.length > 0) {
@@ -262,7 +272,7 @@ async function build() {
   const hostplants = hostplantsRaw.filter(
     (row) =>
       !isSuspiciousPlantName(row?.plant_name) &&
-      !isNonPlantResourceName(row?.plant_name) &&
+      (isPlantHostRecord(row) || isNamedDeadLeafRecord(row)) &&
       isValidPlantName(row?.plant_name),
   );
   const notes = parseCsv(notesCsv);
@@ -273,6 +283,8 @@ async function build() {
     path.join(PUBLIC_DIR, 'plant_profiles.csv'),
   ]);
   const plantProfiles = plantProfilesCsv ? parseCsv(plantProfilesCsv) : [];
+  const floraCsv = readText(path.join(ROOT, 'data/source_audits/ndl-flora-occurrences-2026-12-05.csv'));
+  const floraOccurrences = floraCsv ? parseCsv(floraCsv) : [];
 
   // Import converter from app util (ESM)
   const { convertNormalizedDataToStandardFormat } = await import(pathToFileURL(path.join(ROOT, 'src', 'utils', 'normalizedDataParser.js')).href);
@@ -292,9 +304,7 @@ async function build() {
     for (const insect of normalized[key] || []) {
       const name = String(insect?.name || '').trim();
       const countKey = `${insect?.type || key}:${name}`;
-      insect.routeName = name && insectRouteNameCounts.get(countKey) > 1
-        ? insect.id
-        : '';
+      insect.routeName ||= name && insectRouteNameCounts.get(countKey) > 1 ? insect.id : '';
     }
   }
 
@@ -331,6 +341,8 @@ const slim = (arr) => (arr || []).map(i => ({
     type: i.type,
     classification: i.classification || {},
     hostPlants: Array.isArray(i.hostPlants) ? i.hostPlants.slice() : [],
+    deadLeafPlants: Array.from(new Set((i.hostPlantsDetailed || [])
+      .filter((record) => getPlantRecordRole(record) === 'deadLeaf').map((record) => record.name))),
     flowerVisitPlants: Array.from(new Set(
       (Array.isArray(i.hostPlantsDetailed) ? i.hostPlantsDetailed : [])
         .filter((record) => record?.isFlowerVisit === true)
@@ -338,7 +350,7 @@ const slim = (arr) => (arr || []).map(i => ({
         .filter(Boolean),
     )),
     notes: i.notes || '',
-    emergenceTime: i.emergenceTime || '',
+    emergenceTime: getInsectSeasonText(i),
     _detail: false,
   }));
 
@@ -385,6 +397,8 @@ const slim = (arr) => (arr || []).map(i => ({
     records.forEach((record) => {
       new Set([record.id, record.routeName, record.name].map(normalizeRecordKey).filter(Boolean))
         .forEach((routeKey) => {
+          const reservedId = getReservedInsectRouteOwner(record.type,routeKey);
+          if (reservedId && record.id !== reservedId && byId.has(reservedId)) return;
           if (!owners.has(routeKey)) owners.set(routeKey, record.id);
           else if (owners.get(routeKey) !== record.id) owners.set(routeKey, null);
         });
@@ -452,19 +466,20 @@ const slim = (arr) => (arr || []).map(i => ({
       'snapshot, and no previous output found. Aborting so plant alias/family resolution does not break.',
     );
   }
-  write('ylist-lite.json', ylistLite);
   const processedCollections = Object.fromEntries(
     INSECT_COLLECTION_KEYS.map((key) => [key, processInsects(normalized[key])]),
   );
   const allProcessedInsects = INSECT_COLLECTION_KEYS.flatMap(
     (key) => processedCollections[key],
   );
-  const { hostPlantsMap: fullHostPlants, plantDetails, aliasToCanonical } = buildHostPlantDataset(
+  const { hostPlantsMap: fullHostPlants, deadLeafPlants, plantDetails, aliasToCanonical, resolvedYList } = buildHostPlantDataset(
     allProcessedInsects,
     ylistLite,
     plantProfiles,
+    floraOccurrences,
   );
-  const flowerVisitPlants = buildFlowerVisitPlantDataset(allProcessedInsects, ylistLite);
+  write('ylist-lite.json', resolvedYList);
+  const flowerVisitPlants = buildFlowerVisitPlantDataset(allProcessedInsects, resolvedYList);
   write('hostplants.json', fullHostPlants);
   write('plant-details.json', plantDetails);
   // 画面用の植物詳細は、容量の半分以上を占める『日本の野生植物』プロフィール本文を
@@ -489,6 +504,7 @@ const slim = (arr) => (arr || []).map(i => ({
   console.log('[data-lite] wrote plant profile buckets', `buckets=${profileBucketCount} profiles=${profileEntries.length}`);
   write('plant-details-lite.json', plantDetailsLite);
   write('flower-visit-plants.json', flowerVisitPlants);
+  write('dead-leaf-plants.json', deadLeafPlants);
   const summaryCounts = {
     ...Object.fromEntries(
       INSECT_COLLECTION_KEYS.map((key) => [key, processedCollections[key].length]),
@@ -497,6 +513,7 @@ const slim = (arr) => (arr || []).map(i => ({
     hostPlants: countInsectLinkedPlants(mergePlantEntries({
       hostPlants: fullHostPlants,
       flowerVisitPlants,
+      deadLeafPlants,
       plantDetails,
     })),
   };
@@ -510,6 +527,7 @@ const slim = (arr) => (arr || []).map(i => ({
       hostPlants: fullHostPlants,
       plantDetails,
       flowerVisitPlants,
+      deadLeafPlants,
       aliasToCanonical,
       summaryCounts,
     }))
@@ -528,6 +546,7 @@ const slim = (arr) => (arr || []).map(i => ({
     hostPlants: fullHostPlants,
     plantDetails,
     flowerVisitPlants,
+    deadLeafPlants,
     summaryCounts,
   };
   write('index.json', out);
@@ -537,6 +556,7 @@ const slim = (arr) => (arr || []).map(i => ({
     ...processedCollections,
     hostPlants: fullHostPlants,
     flowerVisitPlants,
+    deadLeafPlants,
     plantDetails,
     aliasToCanonical,
   };

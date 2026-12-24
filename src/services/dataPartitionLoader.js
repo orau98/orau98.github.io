@@ -11,13 +11,17 @@ const PLANT_FILES = {
   hostPlants: 'hostplants.json',
   plantDetails: 'plant-details-lite.json',
   flowerVisitPlants: 'flower-visit-plants.json',
+  deadLeafPlants: 'dead-leaf-plants.json',
 };
 const isMap = (value) => Boolean(value && typeof value === 'object' && !Array.isArray(value));
 
 // A truncated combined file/cache must not turn omitted partitions into verified zeroes.
 export const isCompleteDatasetPayload = (payload) => Boolean(
   payload && INSECT_COLLECTION_KEYS.every((key) => Array.isArray(payload[key])) &&
-  Object.keys(PLANT_FILES).every((key) => isMap(payload[key])),
+  Object.keys(PLANT_FILES).every((key) => isMap(payload[key]) || (
+    key === 'deadLeafPlants' && !(key in payload)
+    && INSECT_COLLECTION_KEYS.every((type) => payload[type].every((row) => row?._detail !== false))
+  )),
 );
 
 /** State machine shared by initial loads, SPA navigation and explicit retries.
@@ -51,6 +55,7 @@ export const createDataPartitionLoader = ({
   const getState = () => ({
     collectionLevels: Object.fromEntries(levels),
     plantsReady: Object.keys(PLANT_FILES).every((key) => key in plants),
+    plantProfilesReady: 'plantDetails' in plants,
     errors: Object.fromEntries(errors),
     errorLevels: Object.fromEntries(errorLevels),
     detailRecords: Object.fromEntries(detailRecords),
@@ -220,7 +225,7 @@ export const createDataPartitionLoader = ({
         ? ensureTypes(immediateKeys, plan.immediateDetailLevel) : null,
       useDetailRecord ? ensureDetailRecord(detail) : null,
       plan.requiredFullCollectionKeys?.length ? ensureTypes(plan.requiredFullCollectionKeys, 'full') : null,
-      plan.loadPlantsImmediately ? ensurePlants() : null,
+      plan.loadPlantsImmediately ? ensurePlants() : plan.loadPlantProfilesImmediately ? ensurePlant('plantDetails') : null,
     ]);
   };
 
@@ -236,6 +241,7 @@ export const createDataPartitionLoader = ({
       hostPlants: normalized.hostPlants,
       plantDetails: normalized.plantDetails,
       flowerVisitPlants: normalized.flowerVisitPlants,
+      deadLeafPlants: normalized.deadLeafPlants,
     });
     onPlants({ ...plants });
   }

@@ -24,7 +24,6 @@ const TABLES = {
   notes: { fileName: 'general_notes.csv', idColumn: 'record_id', actions: audit.note_actions },
 };
 const DUPLICATE_IDS = new Set(audit.mappings.map(({ duplicate_id }) => duplicate_id));
-const CANONICAL_IDS = new Set(audit.mappings.map(({ canonical_id }) => canonical_id));
 const sha256 = (value) => crypto.createHash('sha256').update(value).digest('hex');
 
 const readRows = (filePath) => {
@@ -276,10 +275,59 @@ test('production normalized data has no removed IDs, affected duplicate pairs, o
   const insectIds = new Set(insects.map(({ insect_id }) => insect_id));
   assert.ok([...DUPLICATE_IDS].every((id) => !insectIds.has(id)));
   assert.ok([...hosts, ...notes].every(({ insect_id }) => insectIds.has(insect_id)));
-  const pairs = new Set();
-  for (const row of hosts.filter(({ insect_id }) => CANONICAL_IDS.has(insect_id))) {
-    const key = `${row.insect_id}\u0000${row.plant_name}`;
-    assert.equal(pairs.has(key), false, key);
-    pairs.add(key);
+  const check = runApply(ROOT, '--check');
+  assert.equal(check.status, 0, check.stderr || check.stdout);
+  const tonezumimochi = hosts.filter((row) => row.insect_id === 'species-H032' && row.plant_name === 'トウネズミモチ');
+  assert.deepEqual(tonezumimochi.map((row) => row.observation_type).sort(), ['野外（国内）', '飼育'].sort());
+});
+
+test('canonical duplicate checks still protect the merged hosts and repeated evidence', () => {
+  const dataRoot = makePendingFixture();
+  try {
+    const filePath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+    const { parsed, rows } = readRows(filePath);
+    const field = rows.find((row) => row.record_id === 'host-inoue-shinkaji-1989-hosts-h032-tonezumimochi-field');
+    // Even a different observation category must not recreate a pair in the sealed merge.
+    for (const [plant_name, observation_type] of [['トウネズミモチ', '野外（国内）'], ['ヒイラギ', '飼育']]) {
+      const duplicate = { ...field, record_id: 'duplicate-evidence', plant_name, observation_type };
+      writeRows(filePath, parsed.header, [...rows, duplicate], Boolean(parsed.bom));
+      const result = runApply(dataRoot, '--check');
+      assert.notEqual(result.status, 0);
+      assert.match(result.stderr, /Affected canonical pair remains duplicated/);
+    }
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
+test('H032: preserve the exact post-merge Sayabane note; reject even a one-character change', () => {
+  const dataRoot = makePendingFixture();
+  try {
+    assert.equal(runApply(dataRoot).status, 0);
+    const target = path.join(dataRoot, 'normalized_data/general_notes.csv');
+    const { parsed, rows } = readRows(target);
+    const row = rows.find(r => r.record_id === 'note-1005195');
+    assert.equal(row.insect_id, 'species-H032');
+    assert.match(row.content, /円形/);
+    const verified = readRows(path.join(ROOT, 'normalized_data/general_notes.csv')).rows.find(
+      r => r.record_id === row.record_id,
+    );
+    assert.doesNotMatch(verified.content, /円形/);
+    row.content = verified.content;
+    writeRows(target, parsed.header, rows, Boolean(parsed.bom));
+    const before = dataHashes(dataRoot);
+    const result = runApply(dataRoot);
+    assert.equal(result.status, 0, result.stderr || result.stdout);
+    assert.equal(JSON.parse(result.stdout).changed, 0);
+    assert.deepEqual(dataHashes(dataRoot), before);
+    row.content += '改';
+    writeRows(target, parsed.header, rows, Boolean(parsed.bom));
+    const changed = dataHashes(dataRoot);
+    const invalid = runApply(dataRoot);
+    assert.notEqual(invalid.status, 0);
+    assert.match(invalid.stderr, /drifted/);
+    assert.deepEqual(dataHashes(dataRoot), changed);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
   }
 });

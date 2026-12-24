@@ -73,6 +73,10 @@ export const getImmediateInsectCollectionKeys = (pathname = '/') => {
     : [...INSECT_COLLECTION_KEYS];
 };
 
+// Latin-script searches may refer to host/flower scientific names.
+export const hasPlantScientificSearch = (query = '') =>
+  /[A-Za-z]{2}/.test(String(query || '').normalize('NFKC'));
+
 export const shouldLoadPlantPartitionsImmediately = (
   pathname = '/',
   params = new URLSearchParams(),

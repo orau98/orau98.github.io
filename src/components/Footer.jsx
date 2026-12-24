@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { isEnglishLocale, localizePath } from '../utils/locale';
+import { CONTACT_FORM_URL, SITE_POLICY_PATH } from '../utils/siteContact';
 
 const shouldPreserveNativeNavigation = (event) =>
   event.defaultPrevented ||
@@ -41,14 +42,20 @@ const Footer = ({ locale = 'ja' }) => {
         { to: '/plant/', label: '植物から昆虫を逆引き検索' },
         { to: localizePath('/quiz', locale), label: '4択クイズ' },
       ];
-  const hubLink = (segment, label) => ({
-    // 日本語の名前一覧は、検索画面へ置き換わる旧metaハブではなく
-    // 各分類の全詳細へたどれるHTML一覧を使う。
-    href: isEnglish
-      ? `${import.meta.env.BASE_URL}${metaBase}/${segment}/index.html`
-      : `${import.meta.env.BASE_URL}sitemap/${segment}/`,
-    label,
-  });
+  const hubLink = (segment, label) => {
+    // 英語の旧分類metaハブは全部同じ昆虫検索へ統合され、分類が消える。
+    // 既存の検索パラメータで該当分類の結果へ直接進む。
+    if (isEnglish && segment !== 'plant') {
+      return { href: `${import.meta.env.BASE_URL}en/moth/?tab=insects&igroup=${segment}`, label };
+    }
+    // 日本語は全詳細へたどれる分類別静的一覧を使う。
+    return {
+      href: isEnglish
+        ? `${import.meta.env.BASE_URL}${metaBase}/${segment}/index.html`
+        : `${import.meta.env.BASE_URL}sitemap/${segment}/`,
+      label,
+    };
+  };
   const utilityLinks = isEnglish
     ? [
         { href: `${import.meta.env.BASE_URL}sitemap.html`, label: 'Sitemap' },
@@ -74,42 +81,51 @@ const Footer = ({ locale = 'ja' }) => {
       ];
   return (
     <footer className="bg-white/80 dark:bg-neutral-900/80 backdrop-blur-md shadow-sm mt-12">
-      <div className="container mx-auto px-4 py-6 text-center text-neutral-500 dark:text-neutral-400">
+      <div className="container mx-auto px-4 py-6 text-center text-neutral-600 dark:text-neutral-300">
         <p className="text-sm">
           {isEnglish
-            ? 'A database built from personal field observation and collection records. Source code on '
-            : '個人の観察・採集記録にもとづく図鑑データベースです。ソースコードは '}
-          <a
-            href="https://github.com/orau98/orau98.github.io"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-blue-600 dark:text-blue-400 hover:underline"
-          >
-            GitHub
-          </a>
-          {isEnglish ? '.' : ' で公開しています。'}
+            ? 'A database built from personal field observation and collection records.'
+            : '個人の観察・採集記録にもとづく図鑑データベースです。'}
         </p>
-        <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
+        {/* リンクは指で押しやすいよう高さ32px以上・間隔を広めにする（以前は高さ16pxで隣と近かった） */}
+        <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm">
           {appLinks.map((link) => (
             <Link
               key={link.to}
               to={link.to}
-              className="text-emerald-700 hover:underline dark:text-emerald-300"
+              className="inline-flex min-h-[32px] items-center text-emerald-800 hover:underline dark:text-emerald-300"
             >
               {link.label}
             </Link>
           ))}
         </div>
-        <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
+        <div className="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm">
           {utilityLinks.map((link) => (
             <StaticPageLink
               key={link.href}
               href={link.href}
-              className="text-blue-600 dark:text-blue-400 hover:underline"
+              className="inline-flex min-h-[32px] items-center text-blue-700 dark:text-blue-300 hover:underline"
             >
               {link.label}
             </StaticPageLink>
           ))}
+        </div>
+        {/* 誤りの報告先・サイトの方針（免責・写真・プライバシー）へは、どのページからも行けるようにする */}
+        <div className="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm">
+          <a
+            href={CONTACT_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[32px] items-center font-semibold text-slate-700 hover:underline dark:text-slate-200"
+          >
+            {isEnglish ? 'Report an error / Contact' : '誤りの報告・お問い合わせ'}
+          </a>
+          <StaticPageLink
+            href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}${isEnglish ? '#english' : ''}`}
+            className="inline-flex min-h-[32px] items-center text-slate-700 hover:underline dark:text-slate-200"
+          >
+            {isEnglish ? 'About this site / Privacy policy' : 'サイトについて・プライバシーポリシー'}
+          </StaticPageLink>
         </div>
       </div>
     </footer>

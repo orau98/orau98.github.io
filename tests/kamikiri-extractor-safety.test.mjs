@@ -5,20 +5,35 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
+function extractCandidates(ocrPath, outputPath) {
+  execFileSync(process.execPath, ['scripts/extract_kamikiri_hostplants.mjs'], {
+    env: { ...process.env, KAMIKIRI_OCR_FILE: ocrPath, KAMIKIRI_OUT_JSON: outputPath },
+    encoding: 'utf8',
+  });
+  return JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+}
+
+const fixture = path.resolve('tests/fixtures/kamikiri-hostplant-ocr-safety.txt');
+
+test('BOM・改行形式で先頭のページ番号や寄主索引の行番号が変わらない', (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kamikiri-lines-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const source = fs.readFileSync(fixture, 'utf8').trimStart().split(/\r\n?|\n/);
+  const ocrPath = path.join(dir, 'ocr.txt');
+  const outputPath = path.join(dir, 'report.json');
+  const reports = ['\n', '\r\n', '\r'].map((separator) => {
+    fs.writeFileSync(ocrPath, '\uFEFF  ' + source.join(separator));
+    return extractCandidates(ocrPath, outputPath).results;
+  });
+  assert.ok(reports[0].some((r) => r.source_pdf_page === 177));
+  assert.deepEqual(reports[1], reports[0]);
+  assert.deepEqual(reports[2], reports[0]);
+});
+
 test('カミキリ寄主索引は監査済み完全一致だけを採用し、類似名を隔離する', () => {
   const outputPath = path.join(os.tmpdir(), `kamikiri-hostplant-safety-${process.pid}.json`);
   try {
-    execFileSync(process.execPath, ['scripts/extract_kamikiri_hostplants.mjs'], {
-      cwd: process.cwd(),
-      env: {
-        ...process.env,
-        KAMIKIRI_OCR_FILE: path.resolve('tests/fixtures/kamikiri-hostplant-ocr-safety.txt'),
-        KAMIKIRI_OUT_JSON: outputPath,
-      },
-      encoding: 'utf8',
-    });
-
-    const report = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+    const report = extractCandidates(fixture, outputPath);
     const rows = report.results;
     assert.equal(report.schema_version, 3);
     assert.equal(report.mode, 'candidate_ledger_only_no_csv_writes');
@@ -27,6 +42,35 @@ test('カミキリ寄主索引は監査済み完全一致だけを採用し、�
     assert.equal(report.safety.derived_base_candidates_require_index_and_taxon_account_review, true);
     assert.equal(report.safety.new_candidates_require_source_review_before_csv_application, true);
     assert.equal(report.summary.reviewed_derived_alias_overrides, 1);
+    for (const [page, ocrName, plant, insectId] of [
+      [727, 'サンテン', 'ナンテン', 'species-22947'],
+      [728, 'リンゴツパキ', 'リンゴツバキ', '7-1'],
+      [734, 'エスラウメ', 'ユスラウメ', 'species-23028'],
+      [735, 'ホリバシャリンバイ', 'ホソバシャリンバイ', 'species-22064'],
+      [738, 'スクノキ', 'ユクノキ', 'species-22866'],
+      [749, 'ミヤマハハン', 'ミヤマハハソ', 'species-22755'],
+      [753, 'エビツル', 'エビヅル', 'species-21916'],
+      [753, 'サンカクジル', 'サンカクヅル', 'species-21892'],
+      [756, 'オキナワススメウリ', 'オキナワスズメウリ', 'species-22559'],
+      [757, 'コシアプラ', 'コシアブラ', 'species-22219'],
+      [759, 'セイヨウキジタ', 'セイヨウキヅタ', 'species-22536'],
+      [770, 'レチンギク', 'アレチノギク', null],
+      [770, 'ヒメムカショモギ', 'ヒメムカシヨモギ', 'species-23048'],
+      [732, 'ビク', 'ビワ', 'species-22647'],
+      [735, 'ピラカンサ新', 'ピラカンサ類', 'species-22647'],
+      [753, 'ブドウ', 'ブドウ類', 'species-22650'],
+      [759, 'キツタ類', 'キヅタ類', 'species-22594'],
+    ]) {
+      const result = rows.find((row) => row.plant_name === plant && row.insect_id === insectId);
+      assert.equal(result?.plant_heading_correction?.printed_page, page);
+      assert.equal(result.plant_heading_correction.ocr_heading.split(/[（\s]/u)[0], ocrName);
+      assert.equal(result.plant_heading_correction.printed_heading.split(/[（\s]/u)[0], plant);
+    }
+    for (const name of ['カザンデマリ', 'ブドウ']) {
+      const separateHost = rows.find((row) => row.plant_name === name && row.insect_id === 'species-22647');
+      assert.ok(separateHost, `${name} is a distinct heading`);
+      assert.equal(separateHost.plant_heading_correction, undefined);
+    }
     const exactOkinawa = rows.find((row) =>
       row.insect_id === 'species-22628' && row.plant_name === 'アコウ'
     );

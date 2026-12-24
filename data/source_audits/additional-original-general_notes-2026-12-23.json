@@ -1,0 +1,54 @@
+{
+  "base_commit": "06c02e8e0961b0534809b9a7434b231c58c8a457",
+  "base_table_sha256": "3fc43b3f64d767abd632b5a588d8f564d2a7d333c832c6c402863bf38be21113",
+  "counts": {
+    "modified": 2,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "note-literature-20261201-056",
+      "before": {
+        "record_id": "note-literature-20261201-056",
+        "insect_id": "species-23210",
+        "note_type": "生態情報",
+        "content": "東京都八王子市の高尾山麓で発見された新種。9月下旬から10月上旬に成虫を確認。ヒヨドリバナで吸蜜したのは雌成虫。",
+        "reference": "hirowatari-et-al-2024-takaosana",
+        "page": "109, 113-115, 119",
+        "year": "2024"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-056",
+        "insect_id": "species-23210",
+        "note_type": "生態情報",
+        "content": "東京都八王子市の高尾山麓で発見された新種。9月下旬から10月上旬に成虫を確認。ヒヨドリバナで雌雄成虫（雌多数・雄少数）の吸蜜が確認された。",
+        "reference": "hirowatari-et-al-2024-takaosana",
+        "page": "109, 113-115, 119",
+        "year": "2024"
+      },
+      "evidence": "Hirowatari2024 p114 right original image 2022-10-1 14–15 https://researchmap.jp/read0021087/published_papers/48345234/attachment_file.pdf"
+    },
+    {
+      "id": "note-1005174",
+      "before": {
+        "record_id": "note-1005174",
+        "insect_id": "species-20430",
+        "note_type": "出現時期",
+        "content": "5月、4～6月、3月下旬、7～8月",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "162",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005174",
+        "insect_id": "species-20434",
+        "note_type": "出現時期",
+        "content": "年2回発生するのが普通で、第1化は4～6月（九州南部付近の暖地では3月下旬から発生する場合もある）、第2化は7～8月に出現する。飼育下では秋季に第3化を生ずることがある。分布北限の青森県でも年2回の発生が認められ、第1化は5月に発生する。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "321",
+        "year": ""
+      },
+      "evidence": "Shirozu2006 p321 Pelopidas jansonis heading, original ecological text; wrong species20430 attribution corrected, old ID retained"
+    }
+  ]
+}

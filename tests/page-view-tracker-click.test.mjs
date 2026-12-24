@@ -31,7 +31,7 @@ function mountTracker() {
     },
   };
   const source = fs.readFileSync(new URL('../src/components/PageViewTracker.jsx', import.meta.url), 'utf8')
-    .replace(/^import[\s\S]*?;\n/gm, '').replace('export default function', 'function');
+    .replace(/^import[\s\S]*?;\r?\n/gm, '').replace('export default function', 'function');
   vm.runInNewContext(`${source}\nPageViewTracker();`, context);
   return { listeners, selections, unmount: () => cleanup.filter(Boolean).forEach((fn) => fn()) };
 }

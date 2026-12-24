@@ -110,7 +110,9 @@ const insectById = new Map(insects.map((row) => [row.insect_id, row]));
 
 const sourceRows = hostRows.filter((row) => row.reference === SOURCE_REFERENCE);
 const relationshipKeys = new Set(hostRows.map((row) => `${row.insect_id}\u0000${row.plant_name}`));
-const sourceKeys = new Set(sourceRows.map((row) => `${row.insect_id}\u0000${row.plant_name}`));
+const sourceKeys = new Set(sourceRows
+  .filter((row) => row.life_stage === '成虫' && row.plant_part === '花')
+  .map((row) => `${row.insect_id}\u0000${row.plant_name}`));
 
 const familyByPlant = new Map();
 for (const row of hostRows) {
@@ -214,6 +216,7 @@ const candidateRelations = [
 ];
 
 const verifiedExistingRelationships = [];
+const followUpActions = [];
 let addSequence = 0;
 for (const taxon of candidateRelations) {
   for (const [plantIndex, plantName] of taxon.plants.entries()) {
@@ -235,14 +238,18 @@ for (const taxon of candidateRelations) {
         existing_references: [...new Set(matches.map((row) => row.reference))],
         status: sourceKeys.has(key)
           ? 'already_present_from_source'
-          : 'relationship_already_present_from_other_source',
+          : 'other_relationship_retained_flower_visit_added',
       });
-      continue;
+      if (sourceKeys.has(key)) continue;
     }
 
-    addSequence += 1;
-    actions.push({
-      action_id: `FVM-ADD-${String(addSequence).padStart(3, '0')}`,
+    const otherRelationshipPresent = relationshipKeys.has(key);
+    const actionId = otherRelationshipPresent
+      ? `FVM-VISIT-${String(followUpActions.length + 1).padStart(3, '0')}`
+      : `FVM-ADD-${String(++addSequence).padStart(3, '0')}`;
+    const batch = otherRelationshipPresent ? followUpActions : actions;
+    batch.push({
+      action_id: actionId,
       action: 'add_relationship',
       record_id: `host-flower-moths-audit-${String(taxon.source_ordinal).padStart(3, '0')}-${String(plantIndex + 1).padStart(3, '0')}`,
       after: {
@@ -263,12 +270,16 @@ for (const taxon of candidateRelations) {
       current_japanese_name: taxon.current_japanese_name,
       current_scientific_name: taxon.current_scientific_name,
       source_scope: 'source_taxon_account; current target fixed by scientific/Japanese-name reconciliation',
-      evidence: '原本PDF画像の対象見出し・訪花植物欄を目視確認',
+      evidence: otherRelationshipPresent
+        ? '訪花植物欄を原画像で再確認。他資料の食草行とは別に成虫の訪花を登録。'
+        : '原本PDF画像の対象見出し・訪花植物欄を目視確認',
     });
     relationshipKeys.add(key);
     sourceKeys.add(key);
   }
 }
+
+actions.push(...followUpActions);
 
 const sourceTaxonIds = new Set(sourceRows.map((row) => row.insect_id));
 const audit = {
@@ -311,9 +322,10 @@ const audit = {
     added_plant_part: '花',
     added_life_stage: '成虫',
     exact_source_reference: SOURCE_REFERENCE,
-    duplicate_key: 'insect_id + plant_name (all references)',
+    duplicate_key: 'insect_id + plant_name + life_stage + plant_part + reference',
     subspecies_policy: '種レベル記載は現行亜種へ共有可能。ただし本資料の70欠落分類群には現行の同種別亜種行がなく、地域・島・亜種限定情報の横展開は0件。',
   },
+  followup_reviewed_at: '2026-12-04',
 };
 
 fs.writeFileSync(OUT_PATH, `${JSON.stringify(audit, null, 2)}\n`, 'utf8');

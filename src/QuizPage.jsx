@@ -22,7 +22,9 @@ import { getAssetBase } from './utils/assetPaths';
 import {
   DEFAULT_QUIZ_LENGTH,
   QUIZ_MODES,
+  QUIZ_LEVELS,
   buildQuizQuestions,
+  normalizeQuizLevel,
   getQuizHostPlantRecords,
   isCorrectAnswer,
   normalizePlantNameForQuiz,
@@ -170,6 +172,9 @@ const modeLabels = {
 
 const optionNumbers = ['1', '2', '3', '4'];
 
+// キーボードの操作説明はPCだけに出す（スマホ幅と、指で操作するタブレットでは出さない）
+const KEYBOARD_HINT_CLASS = 'hidden sm:[@media(pointer:fine)]:block';
+
 const labelsFor = (isEnglish) => ({
   title: isEnglish ? 'Four-Choice Host Plant Quiz' : '昆虫と食草の4択図鑑',
   subtitle: isEnglish
@@ -201,13 +206,9 @@ const labelsFor = (isEnglish) => ({
   noWeakPoints: isEnglish ? 'No weak point stood out in this round.' : 'この回で目立った弱点はありません。',
   reviewTop: isEnglish ? 'Review these first' : 'まず復習する3問',
   source: isEnglish ? 'Source' : '出典',
-  details: isEnglish ? 'Show details' : '詳しい記録を見る',
-  hideDetails: isEnglish ? 'Hide details' : '詳細を閉じる',
   correct: isEnglish ? 'Correct' : '正解',
-  incorrect: isEnglish ? 'Review this one' : '復習しよう',
-  correctPair: isEnglish ? 'Correct link' : '正しいつながり',
-  yourChoice: isEnglish ? 'Your choice' : '選んだ答え',
-  learningPoint: isEnglish ? 'Learning point' : '覚えるポイント',
+  incorrect: isEnglish ? 'Incorrect' : '不正解',
+  options: isEnglish ? 'Answer choices' : '選択肢',
   comparePhotos: isEnglish ? 'Photo comparison' : '写真で確認',
   loading: isEnglish ? 'Preparing quiz data...' : 'クイズデータを準備しています…',
   notReady: isEnglish
@@ -221,6 +222,15 @@ const labelsFor = (isEnglish) => ({
   keyboard: isEnglish ? 'Keys 1-4 answer, Enter advances.' : '1〜4で回答、Enterで次へ進めます。',
   mode: isEnglish ? 'Mode' : 'モード',
   style: isEnglish ? 'Style' : '表示',
+  level: isEnglish ? 'Level' : '難しさ',
+  beginnerLevel: isEnglish ? 'Beginner' : '初級',
+  standardLevel: isEnglish ? 'Standard' : '標準',
+  beginnerLevelDesc: isEnglish
+    ? 'Familiar species only: insects with photos and widely used plants. Wrong choices come from other families.'
+    : '写真のある身近な昆虫と、よく知られた植物だけを出します。誤答は別の科から選びます。',
+  standardLevelDesc: isEnglish
+    ? 'All species. Wrong choices include close relatives.'
+    : 'すべての種から出します。近い仲間も選択肢に入ります。',
   guidedStyle: isEnglish ? 'Guided' : '標準',
   photoStyle: isEnglish ? 'Photo ID' : '写真識別',
   guidedStyleDesc: isEnglish ? 'Balanced photo and text practice.' : '写真と文字をバランスよく確認します。',
@@ -228,8 +238,8 @@ const labelsFor = (isEnglish) => ({
   session: isEnglish ? 'Session' : 'セッション',
   insectPrompt: isEnglish ? 'Choose the larval host plant.' : 'この昆虫の幼虫食草を選んでください。',
   plantPrompt: isEnglish ? 'Choose the insect linked to this host plant.' : 'この植物を食草にする昆虫を選んでください。',
-  openInsect: isEnglish ? 'Open insect page' : '昆虫ページへ',
-  openPlant: isEnglish ? 'Open plant page' : '植物ページへ',
+  openInsect: isEnglish ? 'Open insect page (new tab)' : '昆虫ページへ（別タブ）',
+  openPlant: isEnglish ? 'Open plant page (new tab)' : '植物ページへ（別タブ）',
   home: isEnglish ? 'Back to explorer' : '図鑑へ戻る',
   focused: isEnglish ? 'Focused from detail page' : '詳細ページから優先出題',
 });
@@ -254,49 +264,6 @@ const getPlantRankLabel = (rank, isEnglish) => {
 
 const getInsectFamily = (insect = {}) =>
   insect.classification?.familyJapanese || insect.classification?.family || insect.family || '';
-
-const buildCorrectLinkLabel = (question, isEnglish) => {
-  const insectName = question.explanation?.insect?.name || question.prompt?.title || '';
-  const plantName = question.explanation?.plant?.name || question.explanation?.correctLabel || '';
-  return isEnglish ? `${insectName} - ${plantName}` : `${insectName} → ${plantName}`;
-};
-
-const buildLearningPoint = ({ question, selectedOption, correctOption, isEnglish }) => {
-  if (!question || !correctOption) return '';
-  if (question.mode === QUIZ_MODES.INSECT_TO_PLANT) {
-    const rankLabel = getPlantRankLabel(correctOption.taxonRank, isEnglish);
-    const family = correctOption.family || question.explanation?.plant?.family || '';
-    const correctGroup = family || correctOption.label;
-    if (selectedOption && selectedOption.id !== correctOption.id) {
-      if (family && selectedOption.family === family) {
-        return isEnglish
-          ? `Both choices are in ${family}. Use the exact host-plant name after checking the family.`
-          : `選んだ候補も${family}です。まず科をそろえた上で、正確な食草名を見分ける問題です。`;
-      }
-      return isEnglish
-        ? `This is a ${rankLabel} question. The correct answer is ${correctGroup}.`
-        : `これは${rankLabel}を選ぶ問題です。正解は${correctGroup}です。`;
-    }
-    return isEnglish
-      ? `You matched the insect to the recorded ${rankLabel}${family ? ` in ${family}` : ''}.`
-      : `${rankLabel}${family ? `（${family}）` : ''}として記録された食草を選べています。`;
-  }
-
-  const insectFamily = getInsectFamily(question.explanation?.insect);
-  if (selectedOption && selectedOption.id !== correctOption.id) {
-    if (insectFamily && selectedOption.family === insectFamily) {
-      return isEnglish
-        ? `Both insects are in ${insectFamily}. The useful cue is the exact host-plant link.`
-        : `選んだ昆虫も${insectFamily}です。科だけでなく、この植物との食草関係で見分けます。`;
-    }
-    return isEnglish
-      ? `The recorded insect is in ${insectFamily || 'the linked moth/butterfly group'}.`
-      : `この植物に記録されている昆虫は${insectFamily || '関連する蛾・蝶のグループ'}です。`;
-  }
-  return isEnglish
-    ? `You matched the plant to the linked insect${insectFamily ? ` in ${insectFamily}` : ''}.`
-    : `この植物と結びつく昆虫${insectFamily ? `（${insectFamily}）` : ''}を選べています。`;
-};
 
 const countBy = (items, getKey) => {
   const map = new Map();
@@ -390,7 +357,7 @@ const PlantMedia = ({ plantName, plantDetails, plantImageFilenames, isEnglish, v
 
   return (
     <div className={`relative overflow-hidden rounded-lg bg-emerald-100 dark:bg-emerald-950/60 ${
-      variant === 'photo' ? 'aspect-[16/10] lg:aspect-[4/3]' : 'aspect-[4/3]'
+      variant === 'photo' ? 'aspect-[16/10] lg:aspect-[4/3]' : 'aspect-[16/9] sm:aspect-[4/3]'
     }`}
     >
       {filename ? (
@@ -419,7 +386,7 @@ const InsectMedia = ({ insect, isEnglish, variant = 'default' }) => {
   const candidates = useMemo(() => getImageCandidates(insect), [getImageCandidates, insect]);
   return (
     <div className={`relative overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 ${
-      variant === 'photo' ? 'aspect-[16/10] lg:aspect-[4/3]' : 'aspect-[4/3]'
+      variant === 'photo' ? 'aspect-[16/10] lg:aspect-[4/3]' : 'aspect-[16/9] sm:aspect-[4/3]'
     }`}
     >
       {candidates.length > 0 ? (
@@ -528,7 +495,7 @@ const Metric = ({ icon: Icon, label, value, tone = 'slate' }) => {
           <Icon className="h-4 w-4" />
         </span>
         <span className="min-w-0">
-          <span className="block text-xs font-bold text-slate-500 dark:text-slate-400">{label}</span>
+          <span className="block text-xs font-bold text-slate-600 dark:text-slate-300">{label}</span>
           <span className="block text-base font-bold leading-tight text-slate-950 dark:text-white">{value}</span>
         </span>
       </div>
@@ -562,6 +529,7 @@ const QuizPage = ({
   const labels = labelsFor(isEnglish);
   const mode = normalizeQuizMode(searchParams.get('mode'));
   const quizStyle = normalizeQuizStyle(searchParams.get('style'));
+  const quizLevel = normalizeQuizLevel(searchParams.get('level'));
   const isPhotoStyle = quizStyle === QUIZ_STYLES.PHOTO;
   const focusedInsectKey = searchParams.get('focusInsect') || '';
   const focusedPlantKey = searchParams.get('focusPlant') || '';
@@ -577,12 +545,13 @@ const QuizPage = ({
   const [selectedOptionId, setSelectedOptionId] = useState('');
   // 回答すると選択肢がdisabledになりフォーカスがbodyへ落ちるため、「次へ」ボタンへ移す
   const nextButtonRef = useRef(null);
+  const questionHeadingRef = useRef(null);
+  const resultHeadingRef = useRef(null);
   useEffect(() => {
     if (selectedOptionId && nextButtonRef.current) {
       nextButtonRef.current.focus({ preventScroll: true });
     }
   }, [selectedOptionId]);
-  const [detailsOpen, setDetailsOpen] = useState(false);
   const [isStarting, setIsStarting] = useState(false);
   const [startStage, setStartStage] = useState('');
   // 出題を作れなかった時に「押しても何も起きない」状態にせず理由を表示する
@@ -656,6 +625,12 @@ const QuizPage = ({
   const hasData = (moths?.length || 0) + (butterflies?.length || 0) > 0;
   const isResult = questions.length > 0 && currentIndex >= questions.length;
   const currentQuestion = questions[currentIndex] || null;
+  const currentQuestionId = currentQuestion?.id;
+  // 開始・次問・結果表示時に消えた操作ボタンから新しい見出しへ移す。
+  useEffect(() => {
+    const heading = isResult ? resultHeadingRef.current : questionHeadingRef.current;
+    heading?.focus();
+  }, [currentQuestionId, currentIndex, isResult]);
   const currentAnswer = answers[currentIndex] || null;
   const answeredCount = answers.filter(Boolean).length;
   const currentScore = answers.filter((answer) => answer.isCorrect).length;
@@ -714,6 +689,20 @@ const QuizPage = ({
     setStartFailed(false);
   }, [searchParams, setSearchParams]);
 
+  const setQuizLevel = useCallback((nextLevel) => {
+    const normalized = normalizeQuizLevel(nextLevel);
+    const next = new URLSearchParams(searchParams);
+    if (normalized === QUIZ_LEVELS.STANDARD) next.delete('level');
+    else next.set('level', normalized);
+    setSearchParams(next, { replace: true });
+    setQuestions([]);
+    setCurrentIndex(0);
+    setAnswers([]);
+    setSelectedOptionId('');
+    setPriorityIncluded(null);
+    setStartFailed(false);
+  }, [searchParams, setSearchParams]);
+
   const setQuizStyle = useCallback((nextStyle) => {
     const normalized = normalizeQuizStyle(nextStyle);
     const next = new URLSearchParams(searchParams);
@@ -739,7 +728,6 @@ const QuizPage = ({
     setCurrentIndex(0);
     setAnswers([]);
     setSelectedOptionId('');
-    setDetailsOpen(false);
     setStartStage('questions');
 
     const prepareSession = async () => {
@@ -770,6 +758,7 @@ const QuizPage = ({
           seed,
           reviewKeys,
           prioritySubjectKeys,
+          level: quizLevel,
         });
         setQuestions(nextQuestions);
         setStartFailed(nextQuestions.length === 0);
@@ -796,7 +785,7 @@ const QuizPage = ({
       return;
     }
     void prepareSession();
-  }, [butterflies, hasData, insectImageIndex, isStarting, locale, mode, moths, plantDetails, prioritySubjectKeys]);
+  }, [butterflies, hasData, insectImageIndex, isStarting, locale, mode, moths, plantDetails, prioritySubjectKeys, quizLevel]);
 
   const persistSession = useCallback((nextAnswers) => {
     const score = nextAnswers.filter((answer) => answer.isCorrect).length;
@@ -839,23 +828,16 @@ const QuizPage = ({
       correctOptionId: currentQuestion.correctOptionId,
       correctLabel: correctOption?.label || '',
       correctOption,
-      learningPoint: buildLearningPoint({
-        question: currentQuestion,
-        selectedOption: option,
-        correctOption,
-        isEnglish,
-      }),
       isCorrect,
       question: currentQuestion,
     };
     setSelectedOptionId(optionId);
-    setDetailsOpen(false);
     setAnswers((prev) => {
       const next = [...prev];
       next[currentIndex] = answer;
       return next;
     });
-  }, [currentIndex, currentQuestion, isEnglish, selectedOptionId]);
+  }, [currentIndex, currentQuestion, selectedOptionId]);
 
   const nextQuestion = useCallback(() => {
     if (!currentQuestion || !selectedOptionId) return;
@@ -864,18 +846,16 @@ const QuizPage = ({
       persistSession(nextAnswers);
       setCurrentIndex(questions.length);
       setSelectedOptionId('');
-      setDetailsOpen(false);
       return;
     }
     setCurrentIndex((index) => index + 1);
     setSelectedOptionId('');
-    setDetailsOpen(false);
   }, [answers, currentIndex, currentQuestion, persistSession, questions.length, selectedOptionId]);
 
   useEffect(() => {
     const handleKeyDown = (event) => {
       if (!currentQuestion || isResult) return;
-      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
       const targetTag = event.target?.tagName;
       if (targetTag === 'INPUT' || targetTag === 'TEXTAREA' || event.target?.isContentEditable) return;
       if (!selectedOptionId && /^[1-4]$/.test(event.key)) {
@@ -886,6 +866,8 @@ const QuizPage = ({
         }
       }
       if (selectedOptionId && event.key === 'Enter') {
+        // ネイティブなリンク・ボタンのEnter操作を横取りしない。
+        if (event.target?.closest?.('a[href], button, select, summary, [role="button"], [role="link"]')) return;
         event.preventDefault();
         nextQuestion();
       }
@@ -906,6 +888,8 @@ const QuizPage = ({
       {question.detailLinks?.insect && (
         <Link
           to={buildInsectPath(question.detailLinks.insect, locale)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-emerald-300"
         >
           {labels.openInsect}
@@ -914,6 +898,8 @@ const QuizPage = ({
       {question.detailLinks?.plantName && (
         <Link
           to={buildPlantPath(question.detailLinks.plantName, locale)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-500 hover:text-blue-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-blue-300"
         >
           {labels.openPlant}
@@ -979,14 +965,28 @@ const QuizPage = ({
               {labels.startFailed}
             </p>
           )}
-          <p className="mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400">{labels.keyboard}</p>
+          <p className={`mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
         </div>
 
         <div className="mt-5 border-t border-slate-200 pt-5 dark:border-slate-800">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400">
             {labels.settings}
           </p>
-          <div className="mt-3 grid gap-3 md:grid-cols-2">
+          <div className="mt-3 grid gap-3 md:grid-cols-3">
+            <div>
+              <p className="mb-2 text-sm font-bold text-slate-700 dark:text-slate-200">{labels.level}</p>
+              <div className="grid grid-cols-2 gap-2">
+                <ModeButton active={quizLevel === QUIZ_LEVELS.BEGINNER} onClick={() => setQuizLevel(QUIZ_LEVELS.BEGINNER)}>
+                  {labels.beginnerLevel}
+                </ModeButton>
+                <ModeButton active={quizLevel === QUIZ_LEVELS.STANDARD} onClick={() => setQuizLevel(QUIZ_LEVELS.STANDARD)}>
+                  {labels.standardLevel}
+                </ModeButton>
+              </div>
+              <p className="mt-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
+                {quizLevel === QUIZ_LEVELS.BEGINNER ? labels.beginnerLevelDesc : labels.standardLevelDesc}
+              </p>
+            </div>
             <div>
               <p className="mb-2 text-sm font-bold text-slate-700 dark:text-slate-200">{labels.mode}</p>
               <div className="grid grid-cols-2 gap-2">
@@ -1022,34 +1022,36 @@ const QuizPage = ({
   const renderQuestion = () => {
     const promptInstruction =
       mode === QUIZ_MODES.PLANT_TO_INSECT ? labels.plantPrompt : labels.insectPrompt;
-    const feedbackIcon = currentAnswer?.isCorrect ? CheckCircleIcon : XCircleIcon;
-    const FeedbackIcon = feedbackIcon;
-    const correctOption = currentQuestion.options.find((item) => item.id === currentQuestion.correctOptionId);
-    const selectedOption = currentAnswer?.selectedOption;
+    const correctAnswerLabel = currentQuestion.explanation.correctLabel;
+    const incorrectFeedback = isEnglish
+      ? `${labels.incorrect}. The correct answer is ${correctAnswerLabel}.`
+      : `${labels.incorrect}。正解は${correctAnswerLabel}です。`;
     const questionGridClass = isPhotoStyle
       ? 'grid gap-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(22rem,0.75fr)]'
       : 'grid gap-4 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]';
     return (
-      <section className={`${isPhotoStyle ? 'mx-auto max-w-7xl' : 'mx-auto max-w-6xl'} px-3 py-4 md:px-8 md:py-7`}>
-        <div className="sticky top-0 z-20 -mx-3 mb-4 border-b border-slate-200 bg-slate-100/95 px-3 py-3 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95 md:-mx-8 md:px-8">
+      // スマホでも写真・問題・4択が1画面に収まるよう、見出し帯と写真を小さくする。
+      // 回答後の「次の問題」はスマホでは画面下に固定する（以前は選択肢の3・4番目と「次の問題」が画面外だった）
+      <section className={`${isPhotoStyle ? 'mx-auto max-w-7xl' : 'mx-auto max-w-6xl'} px-3 py-2 md:px-8 md:py-7 ${selectedOptionId ? 'pb-28 lg:pb-7' : ''}`}>
+        <div className="sticky top-0 z-20 -mx-3 mb-3 border-b border-slate-200 bg-slate-100/95 px-3 py-2 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95 md:-mx-8 md:mb-4 md:px-8 md:py-3">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-              <div className="min-w-0">
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400">
-                  {modeLabel}
-                </p>
-                <h1 className="mt-1 text-xl font-bold text-slate-950 dark:text-white">
+            <div className="mb-2 flex flex-wrap items-center justify-between gap-2 md:mb-3 md:gap-3">
+              <div className="flex min-w-0 items-baseline gap-2 md:block">
+                <h1 className="text-lg font-bold text-slate-950 dark:text-white md:order-2 md:mt-1 md:text-xl">
                   {currentIndex + 1}/{questions.length}
                 </h1>
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-600 dark:text-slate-300 md:order-1">
+                  {modeLabel}
+                </p>
               </div>
-              <div className="flex flex-wrap gap-2 text-sm font-bold">
-                <span className="rounded-lg bg-white px-3 py-1.5 text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200">
+              <div className="flex flex-wrap gap-1.5 text-xs font-bold md:gap-2 md:text-sm">
+                <span className="rounded-lg bg-white px-2.5 py-1 text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200 md:px-3 md:py-1.5">
                   {labels.score} {currentScore}/{answeredCount}
                 </span>
-                <span className="rounded-lg bg-amber-100 px-3 py-1.5 text-amber-800 dark:bg-amber-950/60 dark:text-amber-200">
+                <span className="rounded-lg bg-amber-100 px-2.5 py-1 text-amber-800 dark:bg-amber-950/60 dark:text-amber-200 md:px-3 md:py-1.5">
                   {labels.streak} {currentStreak}
                 </span>
-                <span className="rounded-lg bg-blue-100 px-3 py-1.5 text-blue-800 dark:bg-blue-950/60 dark:text-blue-200">
+                <span className="hidden rounded-lg bg-blue-100 px-3 py-1.5 text-blue-800 dark:bg-blue-950/60 dark:text-blue-200 md:inline">
                   {selectedOptionId ? labels.stageCheck : labels.stageChoose}
                 </span>
               </div>
@@ -1058,7 +1060,7 @@ const QuizPage = ({
           </div>
         </div>
 
-        <div className={questionGridClass}>
+        <div className={`${questionGridClass} gap-3`}>
           <PromptMedia
             question={currentQuestion}
             plantDetails={plantDetails}
@@ -1067,25 +1069,25 @@ const QuizPage = ({
             variant={isPhotoStyle ? 'photo' : 'default'}
           />
 
-          <div className="rounded-card border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-5">
+          <div className="rounded-card border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-5">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700 dark:text-emerald-300">
               {promptInstruction}
             </p>
-            <h2 className="mt-3 text-2xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:text-3xl">
+            <h2 ref={questionHeadingRef} tabIndex={-1} className="mt-1.5 text-xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:mt-3 sm:text-3xl">
               {currentQuestion.prompt.title}
             </h2>
             {currentQuestion.prompt.subtitle && (
-              <p className="mt-2 text-base text-slate-500 dark:text-slate-300">
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300 sm:mt-2 sm:text-base">
                 {currentQuestion.prompt.type === 'insect'
                   ? formatScientificNameReact(currentQuestion.prompt.subtitle)
                   : currentQuestion.prompt.subtitle}
               </p>
             )}
             {currentQuestion.prompt.family && (
-              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{currentQuestion.prompt.family}</p>
+              <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-300 sm:mt-1 sm:text-sm">{currentQuestion.prompt.family}</p>
             )}
 
-            <div className="mt-5 grid gap-2.5">
+            <div className="mt-3 grid gap-2 sm:mt-5 sm:gap-2.5" role="group" aria-label={labels.options}>
               {currentQuestion.options.map((option, index) => {
                 const isSelected = selectedOptionId === option.id;
                 const isCorrect = Boolean(selectedOptionId && option.id === currentQuestion.correctOptionId);
@@ -1096,7 +1098,7 @@ const QuizPage = ({
                     type="button"
                     onClick={() => answerQuestion(option.id)}
                     disabled={Boolean(selectedOptionId)}
-                    className={`group flex min-h-[4.35rem] w-full items-center gap-3 rounded-lg border px-3 py-3 text-left transition sm:px-4 ${
+                    className={`group flex min-h-[3.5rem] w-full items-center gap-3 rounded-lg border px-3 py-2 text-left transition sm:min-h-[4.35rem] sm:px-4 sm:py-3 ${
                       isCorrect
                         ? 'border-emerald-500 bg-emerald-50 text-emerald-950 dark:bg-emerald-950/50 dark:text-emerald-100'
                         : isWrong
@@ -1106,7 +1108,7 @@ const QuizPage = ({
                             : 'border-slate-200 bg-slate-50 text-slate-900 hover:border-slate-400 hover:bg-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-slate-500'
                     }`}
                   >
-                    <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-white text-sm font-bold text-slate-700 shadow-sm dark:bg-slate-950 dark:text-slate-100">
+                    <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-white text-sm font-bold text-slate-700 shadow-sm dark:bg-slate-950 dark:text-slate-100 sm:h-9 sm:w-9">
                       {optionNumbers[index]}
                     </span>
                     <span className="min-w-0">
@@ -1114,120 +1116,61 @@ const QuizPage = ({
                         {option.type === 'insect' && option.subtitle ? option.label : option.label}
                       </span>
                       {option.subtitle && (
-                        <span className="mt-0.5 block text-sm text-slate-500 dark:text-slate-300">
+                        <span className="mt-0.5 block text-xs text-slate-600 dark:text-slate-300 sm:text-sm">
                           {option.type === 'insect' ? formatScientificNameReact(option.subtitle) : option.subtitle}
                         </span>
                       )}
                     </span>
-                    {isCorrect && <CheckCircleIcon className="ml-auto h-6 w-6 flex-shrink-0 text-emerald-600 dark:text-emerald-300" />}
-                    {isWrong && <XCircleIcon className="ml-auto h-6 w-6 flex-shrink-0 text-rose-600 dark:text-rose-300" />}
+                    {isCorrect && (
+                      <>
+                        <CheckCircleIcon aria-hidden="true" className="ml-auto h-6 w-6 flex-shrink-0 text-emerald-600 dark:text-emerald-300" />
+                        <span className="sr-only">{labels.correct}</span>
+                      </>
+                    )}
+                    {isWrong && (
+                      <>
+                        <XCircleIcon aria-hidden="true" className="ml-auto h-6 w-6 flex-shrink-0 text-rose-600 dark:text-rose-300" />
+                        <span className="sr-only">{labels.incorrect}</span>
+                      </>
+                    )}
                   </button>
                 );
               })}
             </div>
 
-            <p className="mt-3 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">{labels.keyboard}</p>
+            <p className="sr-only" role="status">
+              {currentAnswer && (currentAnswer.isCorrect ? labels.correct : incorrectFeedback)}
+            </p>
+            <p className={`mt-3 text-xs text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
 
             {selectedOptionId && (
-              // role=status + aria-live で正誤と正解をスクリーンリーダーへ即時通知する
-              <div
-                className="mt-5 border-t border-slate-200 pt-4 dark:border-slate-700"
-                role="status"
-                aria-live="polite"
-              >
+              <div className="mt-5 border-t border-slate-200 pt-4 dark:border-slate-700">
                 <div className="flex flex-wrap items-start justify-between gap-3">
-                  <div className="flex min-w-0 flex-1 gap-3">
-                    <span className={`mt-0.5 flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg ${
-                      currentAnswer?.isCorrect
-                        ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-200'
-                        : 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-200'
-                    }`}
-                    >
-                      <FeedbackIcon className="h-5 w-5" />
-                    </span>
-                    <div className="min-w-0">
-                      <p className={`text-sm font-bold ${currentAnswer?.isCorrect ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}`}>
-                        {currentAnswer?.isCorrect ? labels.correct : labels.incorrect}
-                      </p>
-                      <p className="mt-1 text-lg font-bold text-slate-950 dark:text-white">
-                        {currentQuestion.explanation.correctLabel}
-                      </p>
-                      <p className="mt-1 text-sm font-semibold text-slate-600 dark:text-slate-300">
-                        {labels.correctPair}: {buildCorrectLinkLabel(currentQuestion, isEnglish)}
-                      </p>
-                    </div>
-                  </div>
-                  <button
-                    type="button"
-                    ref={nextButtonRef}
-                    onClick={nextQuestion}
-                    className="flex min-h-[44px] items-center gap-2 rounded-lg bg-slate-950 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
-                  >
-                    {labels.next}
-                    <ArrowRightIcon className="h-4 w-4" />
-                  </button>
-                </div>
-
-                <div className="mt-3 pl-12">
-                  {currentAnswer?.selectedLabel && !currentAnswer?.isCorrect && (
-                    <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                      {labels.yourChoice}: {currentAnswer.selectedLabel}
-                    </p>
-                  )}
-                  {(currentAnswer?.learningPoint || buildLearningPoint({
-                    question: currentQuestion,
-                    selectedOption,
-                    correctOption,
-                    isEnglish,
-                  })) && (
-                    <p className="mt-2 text-sm font-semibold text-slate-700 dark:text-slate-200">
-                      {labels.learningPoint}: {currentAnswer?.learningPoint || buildLearningPoint({
-                        question: currentQuestion,
-                        selectedOption,
-                        correctOption,
-                        isEnglish,
-                      })}
-                    </p>
-                  )}
-                  {currentQuestion.explanation.sourceLabel && (
-                    <SourceCitation
-                      sources={currentQuestion.explanation.sourceLabel}
-                      isEnglish={isEnglish}
-                      resolveLinks={false}
-                      className="mt-1"
-                    />
-                  )}
-                  {midpointMessage && (
-                    <p className="mt-2 text-sm font-semibold text-amber-700 dark:text-amber-300">{midpointMessage}</p>
-                  )}
-                  {!currentAnswer?.isCorrect && renderDetailLinks(currentQuestion)}
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => setDetailsOpen((value) => !value)}
-                  className="mt-4 inline-flex min-h-[44px] items-center py-2 pl-12 text-sm font-bold text-blue-700 underline decoration-blue-300 underline-offset-4 dark:text-blue-300"
-                >
-                  {detailsOpen ? labels.hideDetails : labels.details}
-                </button>
-                {detailsOpen && (
-                  <div className="mt-3 border-t border-slate-200 pt-3 text-sm leading-6 text-slate-700 dark:border-slate-700 dark:text-slate-200">
-                    {currentQuestion.explanation.sourceRecords?.length > 0 ? (
-                      <ul className="space-y-1">
-                        {currentQuestion.explanation.sourceRecords.map((record, index) => (
-                          <li key={`${record.name}-${index}`}>
-                            {record.displayName || record.name}
-                            {record.reference ? ` / ${record.reference}` : ''}
-                            {record.notes ? ` / ${record.notes}` : ''}
-                          </li>
-                        ))}
-                      </ul>
-                    ) : (
-                      <p>{currentQuestion.explanation.sourceLabel || currentQuestion.explanation.correctLabel}</p>
+                  <div className="min-w-0 flex-1">
+                    {currentQuestion.explanation.sourceLabel && (
+                      <SourceCitation
+                        sources={currentQuestion.explanation.sourceLabel}
+                        isEnglish={isEnglish}
+                        resolveLinks={false}
+                      />
+                    )}
+                    {midpointMessage && (
+                      <p className="mt-2 text-sm font-semibold text-amber-700 dark:text-amber-300">{midpointMessage}</p>
                     )}
                     {renderDetailLinks(currentQuestion)}
                   </div>
-                )}
+                  <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-4px_16px_rgba(15,23,42,0.08)] backdrop-blur dark:border-slate-800 dark:bg-slate-950/95 lg:static lg:z-auto lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:backdrop-blur-none dark:lg:bg-transparent">
+                    <button
+                      type="button"
+                      ref={nextButtonRef}
+                      onClick={nextQuestion}
+                      className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-slate-950 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200 lg:min-h-[44px] lg:w-auto"
+                    >
+                      {labels.next}
+                      <ArrowRightIcon className="h-4 w-4" />
+                    </button>
+                  </div>
+                </div>
                 {isPhotoStyle && (
                   <FeedbackPhotoPair
                     question={currentQuestion}
@@ -1256,7 +1199,7 @@ const QuizPage = ({
         <div className="overflow-hidden rounded-card border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
           <div className="bg-slate-950 p-5 text-white sm:p-7">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">{labels.result}</p>
-            <h1 className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
+            <h1 ref={resultHeadingRef} tabIndex={-1} className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
             <div className="mt-5">
               <ProgressDots total={questions.length} answered={questions.length} currentIndex={questions.length - 1} />
             </div>
@@ -1322,9 +1265,6 @@ const QuizPage = ({
                     <p className="mt-1 text-base font-bold text-slate-950 dark:text-white">
                       {answer.correctLabel}
                     </p>
-                    {answer.learningPoint && (
-                      <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{answer.learningPoint}</p>
-                    )}
                   </div>
                 ))}
               </div>
@@ -1354,11 +1294,6 @@ const QuizPage = ({
                   <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
                     {isEnglish ? 'Your answer:' : 'あなたの回答:'} {answer.selectedLabel}
                   </p>
-                  {answer.learningPoint && (
-                    <p className="mt-2 text-sm font-semibold text-slate-700 dark:text-slate-200">
-                      {labels.learningPoint}: {answer.learningPoint}
-                    </p>
-                  )}
                   {renderDetailLinks(answer.question)}
                 </div>
               ))}

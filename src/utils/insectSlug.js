@@ -1,3 +1,4 @@
+import { getInsectIdByPreviousRouteName, getReservedInsectRouteOwner, splitInsectScientificName } from './insectScientificName.js';
 import { getCurrentLocale } from './locale.js';
 import { getLocalizedInsectRouteBase } from './siteTaxonomy.js';
 import { decodeRouteParam } from './urlEncoding.js';
@@ -11,6 +12,25 @@ export const slugifyInsectName = (name = '') => {
   if (!normalizedName || /[/\\?#%]/.test(normalizedName)) return '';
   return encodeURIComponent(normalizedName);
 };
+
+// The canonical slug can include the authority when the species has no Japanese name.
+export function findInsectByRouteName(insects, decodedName, type) {
+  const key = String(decodedName || '').trim().normalize('NFC');
+  if (!key) return null;
+  const matches = (value) => typeof value === 'string' && value.trim().normalize('NFC') === key;
+  const inSection = (insect) => !type || !insect.type || insect.type === type;
+  const reservedId = getReservedInsectRouteOwner(type,key);
+  if (reservedId) return insects.find(insect => inSection(insect) && insect.id === reservedId) || null;
+  const byName = insects.find((insect) => inSection(insect) && matches(insect.routeName)) ||
+    insects.find((insect) => inSection(insect) && matches(insect.name));
+  if (byName) return byName;
+  const previousId = getInsectIdByPreviousRouteName(key);
+  if (previousId) return insects.find((insect) => inSection(insect) && insect.id === previousId) || null;
+  if (!/^[A-Z][a-z-]+ /.test(key)) return null;
+  // Older profiles used a scientific name without the author as their public URL.
+  return insects.find((insect) => inSection(insect) &&
+    (matches(insect.scientificName) || matches(splitInsectScientificName(insect.scientificName).name))) || null;
+}
 
 export const isLikelyInsectId = (value = '') =>
   /^(species|catalog|moth|butterfly|butterfly-csv|beetle|longhornbeetle|barkbeetle|leafbeetle|aphid)[-_]?[a-z]*\d+[a-z]*$/i

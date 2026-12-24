@@ -127,9 +127,9 @@ const InfoPopover = ({
       const fitsBelow = triggerRect.bottom + gap + panelRect.height <= viewportHeight - margin;
       const fitsAbove = triggerRect.top - gap - panelRect.height >= margin;
       const placeAbove = !fitsBelow && fitsAbove;
-      const top = placeAbove
+      const top = Math.max(margin, placeAbove
         ? triggerRect.top - panelRect.height - gap
-        : Math.min(triggerRect.bottom + gap, viewportHeight - panelRect.height - margin);
+        : Math.min(triggerRect.bottom + gap, viewportHeight - panelRect.height - margin));
 
       setPanelStyle({
         left,
@@ -206,9 +206,11 @@ const InfoPopover = ({
           id={panelId}
           ref={panelRef}
           role="dialog"
+          aria-labelledby={title ? `${panelId}-title` : undefined}
+          aria-label={title ? undefined : buttonAriaLabel}
           tabIndex={-1}
           className={`pointer-events-auto fixed z-[120] w-[min(22rem,calc(100vw-1.5rem))] rounded-2xl border border-slate-200/95 bg-white p-3 text-left text-slate-700 shadow-[0_24px_80px_-28px_rgba(15,23,42,0.55)] ring-1 ring-black/5 backdrop-blur-sm outline-none dark:border-slate-700/95 dark:bg-slate-950 dark:text-slate-100 dark:ring-white/10 ${panelClassName}`}
-          style={panelStyle || undefined}
+          style={{ maxHeight: "calc(100vh - 24px)", overflowY: "auto", overscrollBehavior: "contain", ...panelStyle }}
           onPointerEnter={(event) => {
             if (event.pointerType === 'mouse') openPopover();
           }}
@@ -217,7 +219,7 @@ const InfoPopover = ({
           }}
         >
           {title && (
-            <div className={`mb-2 text-sm font-semibold text-slate-900 dark:text-white ${titleClassName}`}>
+            <div id={`${panelId}-title`} className={`mb-2 text-sm font-semibold text-slate-900 dark:text-white ${titleClassName}`}>
               {title}
             </div>
           )}

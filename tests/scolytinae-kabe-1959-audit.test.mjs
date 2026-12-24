@@ -8,6 +8,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
+import { kabeNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const ROOT = path.join(path.dirname(__filename), '..');
@@ -132,7 +133,7 @@ function assertApprovedData(root) {
   const targetIds = new Set(audit.accounts.map((account) => account.insect_id));
   for (const collection of ['normalized_data', 'public']) {
     const hostRows = parseCsv(path.join(root, collection, 'hostplants.csv'));
-    const targetHosts = hostRows.filter((row) => targetIds.has(row.insect_id));
+    const targetHosts = hostRows.filter((row) => targetIds.has(row.insect_id) && row.reference === SOURCE_REFERENCE);
     assert.equal(targetHosts.length, 52);
     const hostsById = new Map(targetHosts.map((row) => [row.record_id, row]));
     for (const account of audit.accounts) {
@@ -162,7 +163,9 @@ function assertApprovedData(root) {
     const noteRows = parseCsv(path.join(root, collection, 'general_notes.csv'));
     const sourceNotes = noteRows.filter((row) => row.record_id.startsWith('note-SCOLYT-KABE-1959-'));
     assert.equal(sourceNotes.length, 25);
-    const notesById = new Map(sourceNotes.map((row) => [row.record_id, row]));
+    const history = kabeNoteHistory(sourceNotes);
+    assert.equal(Boolean(history), root === ROOT, 'historical fixtures and current snapshot are distinct');
+    const notesById = history?.prior ?? new Map(sourceNotes.map((row) => [row.record_id, row]));
     for (const account of audit.accounts.filter((item) => item.ecology_note)) {
       const row = notesById.get(expectedNoteId(account.account_no));
       assert.ok(row, `${collection}: missing ecology note for account ${account.account_no}`);
@@ -190,6 +193,13 @@ test('Scolytinae Kabe ledger covers 50 exact-binomial accounts and separates dir
   assert.ok(audit.accounts.every((account) => account.evidence_status === 'original_pdf_visual_confirmed'));
   assert.equal(audit.source.sha256, '1964fac26604728349a195d5b6f02e329499eec6da1d8b8484442c864a332c22');
   assert.equal(audit.source.method_page, 12);
+  const maples = audit.accounts.flatMap((account) => account.accepted_hosts
+    .filter((host) => host.source_name === 'カエデ')
+    .map((host) => [account.printed_page, host.locations, host.plant_name]));
+  assert.deepEqual(maples, [
+    [76, '日光', 'カエデ属'],
+    [210, '安倉', 'カエデ属'],
+  ]);
 });
 
 test('Scolytinae Kabe apply adds 52 direct hosts and 25 objective notes byte-idempotently', () => {
@@ -256,4 +266,78 @@ test('Scolytinae Kabe apply fails closed if a current binomial is no longer uniq
 
 test('live normalized and public data match all approved Scolytinae Kabe actions', () => {
   assertApprovedData(ROOT);
+});
+
+const currentKabe = () => parseCsv(path.join(ROOT, 'normalized_data', 'general_notes.csv'))
+  .filter(row => row.record_id.startsWith('note-SCOLYT-KABE-1959-'));
+
+test('Kabe recheck: distinguishing galeried damage, life stage, upper bound and heartwood', () => {
+  const history = kabeNoteHistory(currentKabe());
+  const revised = [...history.approved].filter(([id, row]) => history.prior.get(id).content !== row.content);
+  assert.deepEqual(revised.map(([id]) => id), [15, 37, 54, 67, 123, 143, 199].map(expectedNoteId));
+  for (const account of readAudit().accounts.filter(item => item.ecology_note)) {
+    const key = expectedNoteId(account.account_no);
+    assert.equal(history.prior.get(key).page, '');
+    assert.equal(history.approved.get(key).page, String(account.printed_page));
+  }
+  const text = no => history.approved.get(expectedNoteId(no)).content;
+  assert.match(text(15), /平行.*屈曲/);
+  assert.doesNotMatch(text(15), /放射状/);
+  assert.match(text(37), /多いときで50〜60本/);
+  assert.match(text(54), /成虫で越冬.*靭皮部.*集団越冬/);
+  assert.match(text(67), /孵化した幼虫が.*幼虫孔を作る/);
+  assert.match(text(199), /^心材部に向かって/);
+  assert.match(text(172), /アンブロシア菌/);
+});
+
+test('Kabe recheck: July replay is idempotent on a complete successor; mixed batches cannot be written', () => {
+  const root = createFixture();
+  try {
+    const current = currentKabe();
+    const prior = [...kabeNoteHistory(current).prior.values()];
+    assert.equal(kabeNoteHistory(prior), null);
+    assert.throws(() => kabeNoteHistory(current.slice(1)), /Incomplete/);
+    assert.throws(() => kabeNoteHistory([...current, current[0]]), /Duplicate/);
+    const paths = ['normalized_data', 'public'].map(dir => path.join(root, dir, 'general_notes.csv'));
+    for (const file of paths) writeFixtureCsv(file, current, NOTE_COLUMNS);
+    const later = parseCsv(path.join(ROOT, 'normalized_data', 'hostplants.csv'))
+      .find(row => row.record_id === 'host-literature2-20261201-144');
+    const hostPaths = ['normalized_data', 'public'].map(dir => path.join(root, dir, 'hostplants.csv'));
+    const isolated = runFixture(root, ['--check']);
+    assert.notEqual(isolated.status, 0);
+    assert.match(isolated.stderr, /Missing later chestnut/);
+    const source = parseCsv(path.join(ROOT, 'normalized_data', 'hostplants.csv'))
+      .filter(row => row.record_id.startsWith('hostplant-SCOLYT-KABE-1959-'));
+    for (const file of hostPaths) writeFixtureCsv(file, [...source, later], HOST_COLUMNS);
+    const result = runFixture(root);
+    assert.equal(result.status, 0, result.stderr);
+    const snapshot = hashes(root);
+    const repeat = runFixture(root);
+    assert.equal(repeat.status, 0, repeat.stderr);
+    assert.deepEqual(hashes(root), snapshot);
+    assert.equal(later.reference, 'yamashita-1968-chestnut p. 29');
+    for (const fakeHosts of [source, [...source.slice(1), later],
+      [...source, { ...later, insect_id: 'species-SC000' }],
+      [...source, { ...later, plant_name: 'モミ' }],
+      [...source, { ...later, reference: 'yamashita-1968-chestnut' }],
+      ...HOST_COLUMNS.map(key => [...source, { ...later, [key]: later[key] + '改変' }])]) {
+      writeFixtureCsv(hostPaths[0], fakeHosts, HOST_COLUMNS);
+      const before = hashes(root);
+      const reject = runFixture(root);
+      assert.notEqual(reject.status, 0);
+      assert.deepEqual(hashes(root), before);
+    }
+    writeFixtureCsv(hostPaths[0], [...source, later], HOST_COLUMNS);
+    for (const fake of [prior, current.slice(1),
+      current.map(row => row.record_id === expectedNoteId(67) ? prior.find(p => p.record_id === row.record_id) : row),
+      current.map(row => row.record_id === expectedNoteId(54) ? { ...row, year: '1960' } : row)]) {
+      writeFixtureCsv(paths[1], fake, NOTE_COLUMNS);
+      const before = hashes(root);
+      const reject = runFixture(root);
+      assert.notEqual(reject.status, 0);
+      assert.deepEqual(hashes(root), before);
+    }
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
 });

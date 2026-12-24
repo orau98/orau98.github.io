@@ -1,5 +1,14 @@
+import { splitPlantScientificTypography } from '../src/utils/plantScientificTypography.js';
+import { getPreviousPlantMetaSlug, getRetainedPlantMetaSlug } from './lib/plantMetaSlugHistory.mjs';
+import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
+import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
+import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, getReservedInsectRouteOwner, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import fs from 'fs';
-import { getPlantUsage } from './lib/plantUsage.mjs';
+import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage } from './lib/plantUsage.mjs';
+import { hasReclassifiedNonPlantEvidence } from '../src/utils/hostResource.js';
+import {
+  collectionMetaLinksForInsect, collectionMetaRecordsForPlant, collectionPlantDetailsOnly, renderCollectionMetaSection,
+} from './lib/collectionMeta.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { globalJapaneseToScientificMapping } from '../src/utils/insectImageMappings.js';
@@ -8,7 +17,7 @@ import {
   buildNormalizedEntries,
   resolveImageBaseCandidates,
 } from '../src/utils/insectImageResolver.js';
-import { buildPlantPath, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { comparePlantImageDisplayPriority } from '../src/utils/filename.js';
 import {
@@ -25,6 +34,7 @@ import {
   slugifyScientificLabel,
 } from './lib/englishNaming.mjs';
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
+import previousInsectMetaSlugs from './lib/previousInsectMetaSlugs.json' with { type: 'json' };
 import { hasNoindexRobotsMeta } from './lib/metaPageLinks.mjs';
 import { buildAnalyticsHeadTags } from './lib/analyticsHeadTags.mjs';
 import { SITE_LOGO_SRC } from '../src/utils/siteBrand.js';
@@ -288,6 +298,8 @@ function renderJsonLd(data) {
 function formatScientificNameHTML(scientificName = '') {
   const trimmed = String(scientificName || '').trim();
   if (!trimmed) return '';
+  const plantParts = splitPlantScientificTypography(trimmed);
+  if (plantParts) return plantParts.map(part => part.italic ? `<em>${escapeHtml(part.text)}</em>` : escapeHtml(part.text)).join('');
   const authorMatch = trimmed.match(/^(.+?)\s*(\([^)]+\))?\s*$/);
   if (authorMatch) {
     const nameWithoutAuthor = authorMatch[1].trim();
@@ -519,8 +531,10 @@ function buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, additionalP
       const canonical = aliasToCanonical[plantName] || aliasToCanonical[normalized] || normalized;
       const detail = normalizePlantDetail(canonical, plantDetails);
       const scientificSlug = slugifyScientificLabel(detail?.scientificName || canonical);
-      const fileBase = scientificSlug || createSafeFileName(canonical);
+      const retainedSlug = getRetainedPlantMetaSlug(canonical);
+      const fileBase = retainedSlug || scientificSlug || createSafeFileName(canonical);
       const slug = createUniqueSlug(fileBase, usedSlugs, `plant-${usedSlugs.size + 1}`);
+      if (retainedSlug && slug !== retainedSlug) throw new Error(`[meta-en] retained plant metadata filename conflicts: ${canonical} -> ${retainedSlug}`);
       plantRecords.set(canonical, {
         canonicalName: canonical,
         detail,
@@ -532,12 +546,16 @@ function buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, additionalP
   return { plantRecords, aliasToCanonical };
 }
 
-function computeInsectRobotsContent({ hostPlantsArray, imageUrl, insect }) {
+function computeInsectRobotsContent({ hostPlantsArray, imageUrl, insect, seasonText }) {
   const hasHostPlants = hostPlantsArray.length > 0;
   const hasImage = Boolean(imageUrl);
-  const hasEmergence = cleanString(insect?.emergenceTime) && cleanString(insect?.emergenceTime) !== '不明';
+  const hasEmergence = Boolean(seasonText);
   const hasRichNotes = normalizedTextLength(insect?.notes || insect?.remarks) >= 80;
-  return buildRobotsContent(hasHostPlants || hasImage || hasEmergence || hasRichNotes);
+  // Preserve the index eligibility of source-backed records that have only
+  // changed role from host plant to other resource; do not broadly index
+  // previously nonindexable species with historical substrate-only records.
+  const hasReclassifiedResource = hasReclassifiedNonPlantEvidence(insect?.hostPlantsDetailed);
+  return buildRobotsContent(hasHostPlants || hasReclassifiedResource || hasImage || hasEmergence || hasRichNotes);
 }
 
 function computePlantRobotsContent({ relatedInsects, plantImageFiles }) {
@@ -585,13 +603,15 @@ function buildEnglishInsectPage({
   aliasToCanonical,
 }) {
   const scientificName = cleanString(insect.scientificName);
-  const japaneseName = cleanString(insect.name || insect.japaneseName);
+  const { name: scientificHeading, authority } = splitInsectScientificName(scientificName);
+  const japaneseName = insectHeadingName(insect.name || insect.japaneseName, scientificName);
   const primaryName = getPrimaryEnglishName({
-    scientificName,
+    scientificName: scientificHeading,
     japaneseName,
     fallback: insect.id || 'Unknown species',
   });
-  const japaneseReference = buildJapaneseReferenceLabel(japaneseName);
+  const hasJapaneseName = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(japaneseName);
+  const japaneseReference = hasJapaneseName ? buildJapaneseReferenceLabel(japaneseName) : '';
   const familyLabels = normalizeInsectFamilyLabels(insect);
   const imageUrl = resolveInsectImageUrl(insect);
   const socialImageUrl = `${BASE_ORIGIN}${imageUrl || DEFAULT_SOCIAL_IMAGE_PATH}`;
@@ -600,7 +620,13 @@ function buildEnglishInsectPage({
     : DEFAULT_SOCIAL_IMAGE_ALT;
   const plantUsage = getPlantUsage(insect, (value) => normalizePlantNameLite(cleanString(value)));
   const hostPlantsArray = plantUsage.hostPlants;
+  const substrateLabels = getSubstrateLabels(insect, 'en');
   const flowerPlantItems = buildPlantListItems(plantUsage.flowerPlants, plantRecords, plantDetails, aliasToCanonical);
+  const collectionPlantItems = collectionMetaLinksForInsect(insect, plantDetails, 'en', (item) =>
+    plantRecords.has(item.canonical) ? buildPlantPath(item.canonical, 'en') : null).map((item) => ({
+    ...item, sourceName: item.name,
+    name: buildPlantDisplay(normalizePlantDetail(item.canonical, plantDetails), item.canonical).primaryName,
+  }));
   const hostPlantItems = buildPlantListItems(
     hostPlantsArray,
     plantRecords,
@@ -613,7 +639,7 @@ function buildEnglishInsectPage({
   const englishPagePath = buildInsectPath(cleanInsect, 'en');
   const japaneseNavigationPath = japanesePagePath || '/moth/';
   const canonicalUrl = `${BASE_ORIGIN}${englishPagePath}`;
-  const seasonText = cleanString(insect.emergenceTime);
+  const seasonText = getInsectSeasonText(insect);
   const description = [
     japaneseReference,
     `${primaryName} is listed here as a ${section.singularLabel.toLowerCase()} from Japan.`,
@@ -627,7 +653,11 @@ function buildEnglishInsectPage({
   ]
     .filter(Boolean)
     .join(' ');
-  const robotsContent = computeInsectRobotsContent({ hostPlantsArray: [...hostPlantsArray, ...plantUsage.flowerPlants], imageUrl, insect });
+  const robotsContent = computeInsectRobotsContent({
+    // 採集のみが掲載された既存種ページも、食草と誤表示することなく以前のrobots判定を保つ。
+    hostPlantsArray: [...hostPlantsArray, ...plantUsage.flowerPlants, ...(plantUsage.collectionPlants || [])],
+    imageUrl, insect, seasonText,
+  });
   const title = `${primaryName} | ${section.singularLabel} profile from Japan`;
   const summaryParagraphs = [
     `${primaryName} is documented here as a ${section.singularLabel.toLowerCase()} associated with plants recorded in Japan.`,
@@ -753,7 +783,7 @@ function buildEnglishInsectPage({
 
     <header class="meta-header">
       <h1>${escapeHtml(primaryName)}</h1>
-      ${scientificName && scientificName !== primaryName ? `<h2>${formatScientificNameHTML(scientificName)}</h2>` : ''}
+      ${authority ? `<p class="sci-author">${escapeHtml(authority)}</p>` : ''}
       ${japaneseReference ? `<p class="meta-note">${escapeHtml(japaneseReference)}</p>` : ''}
       <p class="meta-note">${escapeHtml(ENGLISH_NAMING_NOTICE)}</p>
     </header>
@@ -762,8 +792,8 @@ function buildEnglishInsectPage({
       <section class="basic-info">
         <h3>Overview</h3>
         <dl>
-          ${scientificName ? `<dt>Scientific name</dt><dd>${formatScientificNameHTML(scientificName)}</dd>` : ''}
-          ${japaneseName ? `<dt>Japanese name</dt><dd>${escapeHtml(japaneseName)}</dd>` : ''}
+          ${scientificName ? `<dt>Scientific name</dt><dd>${formatInsectScientificNameHTML(scientificName)}</dd>` : ''}
+          ${hasJapaneseName ? `<dt>Japanese name</dt><dd>${escapeHtml(japaneseName)}</dd>` : ''}
           <dt>Group</dt>
           <dd>${escapeHtml(section.singularLabel)}</dd>
           ${(familyLabels.familyLatin || familyLabels.familyJapanese)
@@ -797,7 +827,7 @@ function buildEnglishInsectPage({
         <ul>
           ${hostPlantItems.map((item) => `<li>
             ${item.href ? `<a href="${escapeAttr(item.href)}">${escapeHtml(item.primaryName)}</a>` : escapeHtml(item.primaryName)}
-            ${item.scientificName && item.primaryName !== item.scientificName ? `<div class="insect-scientific">${formatScientificNameHTML(item.scientificName)}</div>` : ''}
+            ${item.scientificName && item.primaryName !== item.scientificName ? `<div class="insect-scientific">${formatInsectScientificNameHTML(item.scientificName)}</div>` : ''}
             ${item.japaneseReference ? `<div class="meta-note">${escapeHtml(item.japaneseReference)}</div>` : ''}
           </li>`).join('\n          ')}
         </ul>` : `
@@ -809,6 +839,11 @@ function buildEnglishInsectPage({
         <h3>Adult flower visits (${flowerPlantItems.length} plant entries)</h3>
         <p>These records do not establish larval host use.</p>
         <ul>${flowerPlantItems.map((item) => `<li>${item.href ? `<a href="${escapeAttr(item.href)}">${escapeHtml(item.primaryName)}</a>` : escapeHtml(item.primaryName)}${item.japaneseReference ? ` <span class="meta-note">${escapeHtml(item.japaneseReference)}</span>` : ''}</li>`).join('')}</ul>
+      </section>` : ''}
+      ${renderCollectionMetaSection(collectionPlantItems, 'en', 'insect')}
+      ${substrateLabels.length ? `<section>
+        <h3>Other resources used</h3>
+        <ul>${substrateLabels.map(label => `<li>${escapeHtml(label)}</li>`).join('')}</ul>
       </section>` : ''}
       ${renderEnglishHostPlantGuideLinks(hostPlantsArray)}
 
@@ -837,6 +872,29 @@ function buildEnglishPlantPage({
   insectEntriesById,
 }) {
   const display = buildPlantDisplay(detail, canonicalName);
+  const normalizeUsageName = (name) => {
+    const normalized = normalizePlantNameLite(name);
+    return detail.aliases?.includes(normalized) ? canonicalName : normalized;
+  };
+  const usageById = new Map(relatedInsects.map((insect) => [
+    insect.id, getPlantInsectUsage(insect, canonicalName, normalizeUsageName),
+  ]));
+  const collectedIds = new Set();
+  const collectionItems = relatedInsects.flatMap((insect) => {
+    const records = collectionMetaRecordsForPlant(insect, canonicalName, detail, normalizeUsageName);
+    if (!records.length) return [];
+    collectedIds.add(insect.id);
+    const entry = insectEntriesById.get(insect.id);
+    const sourceName = cleanString(insect.name || insect.japaneseName);
+    return [{
+      name: getPrimaryEnglishName({ scientificName: insect.scientificName, japaneseName: sourceName, fallback: insect.id }),
+      href: entry?.cleanHref || null, sourceName, records,
+    }];
+  });
+  const plantUseInsects = relatedInsects.filter((insect) => {
+    const usage = usageById.get(insect.id);
+    return !collectedIds.has(insect.id) || usage.host || usage.flower || usage.deadLeaf;
+  });
   const japaneseMetaPath = resolveJapanesePlantMetaPath(canonicalName, detail);
   const japanesePagePath = japaneseMetaPath ? buildPlantPath(canonicalName, 'ja') : '';
   const englishPagePath = buildPlantPath(canonicalName, 'en');
@@ -850,10 +908,12 @@ function buildEnglishPlantPage({
   const socialImageAlt = mainImageUrl
     ? `${display.primaryName} photograph`
     : DEFAULT_SOCIAL_IMAGE_ALT;
-  const title = `${display.primaryName} | Host plant profile from Japan`;
+  const floraOnly = detail.floraOccurrences?.length > 0 && relatedInsects.length === 0;
+  const title = `${display.primaryName} | ${floraOnly ? 'Flora records from Japan'
+    : collectionItems.length ? 'Plant profile from Japan' : 'Host plant profile from Japan'}`;
   const description = [
     display.japaneseReference,
-    `${display.primaryName} is documented here as a plant associated with ${relatedInsects.length} insect records from Japan.`,
+    floraOnly ? `Flora surveys recorded ${display.primaryName} in Japan.` : `${display.primaryName} is documented here as a plant associated with ${relatedInsects.length} insect records from Japan.`,
     display.scientificName
       ? 'Scientific names are used as the primary identifier on English pages.'
       : ENGLISH_NAMING_NOTICE,
@@ -861,7 +921,7 @@ function buildEnglishPlantPage({
     .filter(Boolean)
     .join(' ');
   const grouped = Object.entries(
-    relatedInsects.reduce((acc, insect) => {
+    plantUseInsects.reduce((acc, insect) => {
       const type = cleanString(insect.type) || 'moth';
       if (!acc[type]) acc[type] = [];
       acc[type].push(insect);
@@ -932,7 +992,7 @@ function buildEnglishPlantPage({
     </nav>
 
     <header class="meta-header">
-      <h1>${escapeHtml(display.primaryName)}</h1>
+      <h1>${display.primaryName === display.scientificName && splitPlantScientificTypography(display.primaryName) ? formatScientificNameHTML(display.primaryName) : escapeHtml(display.primaryName)}</h1>
       ${display.scientificName && display.scientificName !== display.primaryName ? `<h2>${formatScientificNameHTML(display.scientificName)}</h2>` : ''}
       ${display.japaneseReference ? `<p class="meta-note">${escapeHtml(display.japaneseReference)}</p>` : ''}
       <p class="meta-note">${escapeHtml(ENGLISH_NAMING_NOTICE)}</p>
@@ -952,6 +1012,13 @@ function buildEnglishPlantPage({
         </dl>
       </section>
 
+      ${detail.floraOccurrences?.length ? `
+      <section class="basic-info">
+        <h3>Flora survey records</h3>
+        <ul>${detail.floraOccurrences.map(record =>
+          `<li>${escapeHtml(formatFloraOccurrence(record, 'en'))} <a href="${escapeAttr(record.url)}">${escapeHtml(record.citation)}</a>${record.supplementaryUrl ? ` <a href="${escapeAttr(record.supplementaryUrl)}">Additional source</a>` : ''}</li>`).join('')}</ul>
+      </section>` : ''}
+
       ${plantImageFiles.length > 0 ? `
       <section class="image-gallery">
         <h3>Images</h3>
@@ -967,13 +1034,13 @@ function buildEnglishPlantPage({
 
       <section class="description">
         <h3>Summary</h3>
-        <p>${escapeHtml(`${display.primaryName} is listed here as a plant associated with insect records from Japan.`)}</p>
+        <p>${escapeHtml(floraOnly ? `Published flora survey records for ${display.primaryName} are listed above.` : `${display.primaryName} is listed here as a plant associated with insect records from Japan.`)}</p>
         <p>${escapeHtml(ENGLISH_NAMING_NOTICE)}</p>
       </section>
 
       ${renderEnglishHostPlantGuideLinks(collectPlantGuideCandidateNames(canonicalName, detail))}
 
-      <section class="related-insects">
+      ${grouped.length || !collectionItems.length ? `<section class="related-insects"${collectionItems.length ? ' data-plant-relation="use"' : ''}>
         <h3>Associated insects</h3>
         ${grouped.map(([type, insects]) => {
           const label = EN_TYPE_PLURALS[type] || EN_TYPE_LABELS[type] || 'Insects';
@@ -988,15 +1055,20 @@ function buildEnglishPlantPage({
               });
               const japaneseReference = buildJapaneseReferenceLabel(insect.name || insect.japaneseName);
               const href = entry ? entry.cleanHref : null;
+              const usage = usageById.get(insect.id);
+              const usageLabel = [usage.host && 'Host plant', usage.flower && 'Flower visits',
+                usage.deadLeaf && 'Uses dead leaves'].filter(Boolean).join(' / ');
               return `<li>
                 <div class="insect-name">${href ? `<a href="${escapeAttr(href)}">${escapeHtml(primaryName)}</a>` : escapeHtml(primaryName)}</div>
-                ${insect.scientificName && insect.scientificName !== primaryName ? `<div class="insect-scientific">${formatScientificNameHTML(insect.scientificName)}</div>` : ''}
+                ${insect.scientificName && insect.scientificName !== primaryName ? `<div class="insect-scientific">${formatInsectScientificNameHTML(insect.scientificName)}</div>` : ''}
                 ${japaneseReference ? `<div class="meta-note">${escapeHtml(japaneseReference)}</div>` : ''}
+                ${usageLabel ? `<div class="plant-use">${escapeHtml(usageLabel)}</div>` : ''}
               </li>`;
             }).join('\n            ')}
           </ul>`;
         }).join('\n        ')}
-      </section>
+      </section>` : ''}
+      ${renderCollectionMetaSection(collectionItems, 'en', 'plant')}
       ${renderManualAdSlot(MANUAL_AD_SLOTS.detail)}
     </main>
 
@@ -1090,7 +1162,7 @@ function buildEnglishSectionIndex(section, entries, pageNumber = 1) {
         <ul style="list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:0;margin:1rem 0 0;">
           ${pageEntries.map((entry) => `<li style="border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.9rem 1rem;">
             <a href="${escapeAttr(entry.cleanHref || entry.href)}" style="font-weight:700;display:block;margin-bottom:0.25rem;">${escapeHtml(entry.primaryName)}</a>
-            ${entry.scientificName && entry.scientificName !== entry.primaryName ? `<div class="insect-scientific">${formatScientificNameHTML(entry.scientificName)}</div>` : ''}
+            ${entry.scientificName && entry.scientificName !== entry.primaryName ? `<div class="insect-scientific">${formatInsectScientificNameHTML(entry.scientificName)}</div>` : ''}
             ${entry.japaneseReference ? `<div class="meta-note">${escapeHtml(entry.japaneseReference)}</div>` : ''}
           </li>`).join('\n          ')}
         </ul>
@@ -1223,6 +1295,9 @@ async function generateEnglishMetaPages() {
   const hostPlantsMap = mergePlantEntries({
     hostPlants: recordedHostPlants,
     flowerVisitPlants: loadJson('flower-visit-plants.json', {}),
+    deadLeafPlants: loadJson('dead-leaf-plants.json', {}),
+    // 全プロフィールを追加して既定の静的ページ母集団を拡大しない。
+    plantDetails: collectionPlantDetailsOnly(plantDetails),
     maps: buildPlantCanonicalMaps(plantDetails),
   });
   const ylistLite = loadJson('ylist-lite.json', { plants: {}, aliasToCanonical: {} });
@@ -1234,7 +1309,7 @@ async function generateEnglishMetaPages() {
   Object.keys(insectsByType).forEach((type) => ensureDir(path.join(EN_META_DIR, type)));
   ensureDir(path.join(EN_META_DIR, 'plant'));
   const photoProfileNames = Object.keys(plantDetails).filter((name) =>
-    getPlantImageFiles(name, plantDetails[name], allPlantImages).length > 0,
+    plantDetails[name]?.floraOccurrences?.length || plantDetails[name]?.ambiguousAliases?.length || getPlantImageFiles(name, plantDetails[name], allPlantImages).length > 0,
   );
   const { plantRecords, aliasToCanonical } = buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, photoProfileNames);
 
@@ -1245,6 +1320,10 @@ async function generateEnglishMetaPages() {
   const englishInsectRouteMap = {};
   const englishPlantRouteMap = {};
   const legacyRedirects = new Map();
+  const legacyPlantNoindexPaths = new Set();
+  // Former URLs of previously nonindexable bark beetle records stay nonindexable.
+  const legacyInsectNoindexPaths = new Set();
+  const preserveNoindexInsectHistoryIds = new Set(['species-SC207', 'species-SC032', 'species-SC072', 'species-22364', 'species-22415', 'species-22538', 'species-23070', 'species-22242', 'species-21893']);
   let legacyRedirectConflicts = 0;
   let legacyRedirectWriteSkips = 0;
   const queueLegacyRedirect = (routePath, targetPath, title, redirectKind = '') => {
@@ -1269,7 +1348,8 @@ async function generateEnglishMetaPages() {
     const section = SECTION_CONFIGS.find((entry) => entry.type === type);
     insectEntriesByType.set(type, []);
     insects.forEach((insect) => {
-      const scientificSlug = slugifyScientificLabel(insect.scientificName);
+      // Keep existing English metadata URLs when a scientific name is corrected.
+      const scientificSlug = previousInsectMetaSlugs[insect.id] || slugifyScientificLabel(insect.scientificName);
       const slug = createUniqueSlug(
         scientificSlug || cleanString(insect.id),
         usedInsectSlugsByType.get(type),
@@ -1307,6 +1387,33 @@ async function generateEnglishMetaPages() {
         englishInsectRouteMap[insect.id] = entry.href;
       }
       const japaneseName = cleanString(insect.name || insect.japaneseName);
+      for (const name of getPreviousInsectRouteNames(insect.id)) {
+        if (entry.japaneseRouteNames.includes(name)) continue;
+        queueLegacyRedirect(
+          `/en/${type}/${buildLegacyInsectSlug(name, insect.id)}/index.html`,
+          entry.cleanHref,
+          `${entry.primaryName} | ${section.singularLabel} profile from Japan`,
+          'taxonomy-merge',
+        );
+      }
+      const previousSection = getPreviousInsectSection(insect.id);
+      if (previousSection && previousSection !== type) {
+        const title = `${entry.primaryName} | ${section.singularLabel} profile from Japan`;
+        queueLegacyRedirect(
+          `/en/meta/${previousSection}/${encodeURIComponent(scientificSlug)}.html`,
+          entry.href,
+          title,
+          'taxonomy-merge',
+        );
+        for (const name of new Set([...entry.japaneseRouteNames, insect.id])) {
+          queueLegacyRedirect(
+            `/en/${previousSection}/${buildLegacyInsectSlug(name, insect.id)}/index.html`,
+            entry.cleanHref,
+            title,
+            'taxonomy-merge',
+          );
+        }
+      }
       if (japaneseName) {
         if (!insectObjectsByJapaneseName.has(japaneseName)) {
           insectObjectsByJapaneseName.set(japaneseName, []);
@@ -1318,6 +1425,8 @@ async function generateEnglishMetaPages() {
           japaneseName,
         ].filter(Boolean));
         for (const routeName of routeNames) {
+          const reservedId = getReservedInsectRouteOwner(type,routeName);
+          if (reservedId && reservedId !== insect.id) continue;
           queueLegacyRedirect(
             `/en/${type}/${buildLegacyInsectSlug(routeName, insect.id)}/index.html`,
             targetPath,
@@ -1328,11 +1437,37 @@ async function generateEnglishMetaPages() {
     });
   });
 
+  for (const [id, entry] of insectEntriesById) {
+    const oldSlug = getPreviousInsectMetaSlug(id);
+    if (!oldSlug) continue;
+    const previousPath = `/en/meta/${entry.type}/${oldSlug}.html`;
+    if (entry.href === previousPath) continue;
+    if (usedInsectSlugsByType.get(entry.type).has(oldSlug)) {
+      throw new Error(`[meta-en] former scientific name URL belongs to another record: ${previousPath}`);
+    }
+    if (preserveNoindexInsectHistoryIds.has(id) && !isGeneratedMetaPageIndexableByHref(entry.href)) legacyInsectNoindexPaths.add(previousPath);
+    queueLegacyRedirect(previousPath, entry.cleanHref, entry.primaryName, 'taxonomy-merge');
+  }
   const mergedTaxonRedirects = loadMergedTaxonRedirects({
     kamikiriPath: KAMIKIRI_AUDIT_PATH,
     leafBeetlePath: LEAF_BEETLE_CANONICAL_AUDIT_PATH,
     butterflyPath: BUTTERFLY_CANONICAL_AUDIT_PATH,
   });
+  // This URL was published for the pink bollworm under another species' name.
+  const pinkBollworm = insectEntriesById.get('species-1498');
+  const misassignedSlug = 'crocidosema-plebejana';
+  const misassignedMetaPath = `/en/meta/moth/${misassignedSlug}.html`;
+  if (pinkBollworm) {
+    if (usedInsectSlugsByType.get(pinkBollworm.type)?.has(misassignedSlug)) {
+      throw new Error(`[meta-en] misassigned insect slug conflicts: ${misassignedSlug}`);
+    }
+    queueLegacyRedirect(
+      misassignedMetaPath,
+      pinkBollworm.cleanHref,
+      `${pinkBollworm.primaryName} | Moth profile from Japan`,
+      'taxonomy-merge',
+    );
+  }
   for (const redirect of mergedTaxonRedirects) {
     const canonical = insectEntriesById.get(redirect.canonicalId);
     if (!canonical) {
@@ -1393,7 +1528,20 @@ async function generateEnglishMetaPages() {
     .forEach((plantRecord) => {
       const relatedNames = hostPlantsMap[plantRecord.canonicalName] || [];
       const relatedInsects = relatedNames
-        .flatMap((name) => insectObjectsByJapaneseName.get(name) || [])
+        .flatMap((name) => {
+          const candidates = insectObjectsByJapaneseName.get(name) || [];
+          // The nominal species and its separately documented subspecies share
+          // a display name, not all plant records. Resolve reserved collisions
+          // using the actual per-ID plant evidence, not the display name.
+          return candidates.filter((insect) => {
+            if (!getReservedInsectRouteOwner(insect.type, name)) return true;
+            const normalize = (value) => {
+              const normalized = normalizePlantNameLite(value);
+              return aliasToCanonical[normalized] || normalized;
+            };
+            return Object.values(getPlantInsectUsage(insect, plantRecord.canonicalName, normalize)).some(Boolean);
+          });
+        })
         .filter(Boolean)
         .filter((insect, index, array) => array.findIndex((candidate) => candidate.id === insect.id) === index);
       const plantImageFiles = getPlantImageFiles(
@@ -1426,6 +1574,20 @@ async function generateEnglishMetaPages() {
         plantRecord.href,
         `${display.primaryName} | Plant profile from Japan`,
       );
+      const previousPlantSlug = getPreviousPlantMetaSlug(plantRecord.canonicalName);
+      if (previousPlantSlug && plantRecord.slug !== previousPlantSlug) {
+        if ([...plantRecords.values()].some(record => record.slug === previousPlantSlug)) {
+          throw new Error(`[meta-en] former plant metadata URL belongs to another record: ${previousPlantSlug}`);
+        }
+        const previousPath = `/en/meta/plant/${encodeURIComponent(previousPlantSlug)}.html`;
+        legacyPlantNoindexPaths.add(previousPath);
+        queueLegacyRedirect(
+          previousPath,
+          buildPlantPath(plantRecord.canonicalName, 'en'),
+          `${display.primaryName} | Plant profile from Japan`,
+          'taxonomy-merge',
+        );
+      }
     });
 
   const indexableInsectEntriesByType = new Map();
@@ -1452,7 +1614,7 @@ async function generateEnglishMetaPages() {
       fs.writeFileSync(outputPath, buildLegacyRedirectHtml({
         title,
         targetUrl,
-        noindex: false,
+        noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath),
         redirectKind,
       }));
     } catch (error) {
@@ -1500,7 +1662,10 @@ async function generateEnglishMetaPages() {
   }
 }
 
-generateEnglishMetaPages().catch((error) => {
-  console.error('[meta-en] failed:', error);
-  process.exitCode = 1;
-});
+export { buildEnglishInsectPage, buildEnglishPlantPage, buildPlantRecordMap, SECTION_CONFIGS };
+if (process.argv[1] && fs.existsSync(process.argv[1]) && fs.realpathSync(process.argv[1]) === fs.realpathSync(__filename)) {
+  generateEnglishMetaPages().catch((error) => {
+    console.error('[meta-en] failed:', error);
+    process.exitCode = 1;
+  });
+}

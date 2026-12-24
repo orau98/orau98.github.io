@@ -8,17 +8,21 @@
  * @returns {Object} - 分類群別に整理されたデータ
  */
 import logger from './logger.js';
+import { projectInsectNotes } from './insectNoteRevisions.js';
 import { normalizeHostRecord } from './hostRecord.js';
 import { createSafeInsectFilename } from './image.js';
 import {
   normalizeJapaneseInsectName,
   splitJapaneseNameAliases,
 } from './insectNameAliases.js';
+import { getLegacyInsectRoute, insectHeadingName } from './insectScientificName.js';
 import {
   INSECT_COLLECTION_KEYS,
+  classifyInsectType,
   createEmptyInsectCollections,
+  getInsectSectionConfig,
 } from './siteTaxonomy.js';
-import { getHostResourceType, isPlantHostRecord } from './hostResource.js';
+import { getPlantRecordRole } from './flowerVisitPlants.js';
 import {
   getPublicHostPlantSectionNote,
 } from './publicHostPlantNotes.js';
@@ -39,7 +43,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
   };
 
   const buildDedupKey = (insectRow, insectData) => {
-    const name = (insectData?.name || '').trim();
+    const name = (insectData?.routeName || insectData?.name || '').trim();
     if (!name) return null;
     const genus = (insectRow?.genus || insectData?.genus || '').trim();
     const species = (insectRow?.species || insectData?.species || '').trim();
@@ -107,6 +111,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
 
     const detailKey = (d) => [
       (d?.name || '').trim(),
+      (d?.observationType || '').trim(),
       (d?.lifeStage || '').trim(),
       (d?.plantPart || '').trim(),
       (d?.reference || '').trim(),
@@ -132,7 +137,6 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       detailKey,
       (a, b) => {
         a.displayName = preferValue(a.displayName, b.displayName);
-        a.observationType = preferValue(a.observationType, b.observationType);
         a.plantPart = preferValue(a.plantPart, b.plantPart);
         a.lifeStage = preferValue(a.lifeStage, b.lifeStage);
         a.reference = preferValue(a.reference, b.reference);
@@ -162,14 +166,14 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       hostPlantsByInsect[hp.insect_id] = [];
     }
     
-    const resourceType = getHostResourceType(rawName);
+    const record = normalizeHostRecord(hp);
 
     // 表示用の食草名を構築
-    let displayName = rawName;
-    if (resourceType === 'plant' && hp.plant_family && hp.plant_family !== '以上バラ科' && hp.plant_family !== '以上ブナ科') {
-      displayName = rawName.endsWith('）')
-        ? `${rawName.slice(0, -1)}・${hp.plant_family}）`
-        : `${rawName}（${hp.plant_family}）`;
+    let displayName = record.name;
+    if (record.resourceType === 'plant' && hp.plant_family && hp.plant_family !== '以上バラ科' && hp.plant_family !== '以上ブナ科') {
+      displayName = record.name.endsWith('）')
+        ? `${record.name.slice(0, -1)}・${hp.plant_family}）`
+        : `${record.name}（${hp.plant_family}）`;
     }
     
     // species-6115のデバッグログ
@@ -185,14 +189,14 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
     }
     
     hostPlantsByInsect[hp.insect_id].push({
-      ...normalizeHostRecord(hp),
+      ...record,
       displayName,
     });
   });
 
   // 総合備考をinsect_idでグループ化
   const generalNotesByInsect = {};
-  generalNotesData.forEach(note => {
+  projectInsectNotes(generalNotesData).forEach(note => {
     if (!note || !note.insect_id) return;
     if (!generalNotesByInsect[note.insect_id]) {
       generalNotesByInsect[note.insect_id] = [];
@@ -265,7 +269,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       const alternativeNames = altNames.join('、');
 
       // 和名が欠落/壊れている場合（例: "1758)" など年号だけが入っている）に、表示用の名称をフォールバック
-      const displayName = (() => {
+      const originalName = (() => {
         if (primaryName) return primaryName;
         const fallbackFromAlt = altNames.find((n) => n.length >= 2 && !looksLikeYearOnly(n));
         if (fallbackFromAlt) return fallbackFromAlt;
@@ -279,6 +283,9 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
         return '不明';
       })();
 
+      const displayName = insectHeadingName(originalName, insect.scientific_name);
+      const routeName = getLegacyInsectRoute(insectId) || (displayName !== originalName ? originalName : '');
+
       // 出現時期（general_notesからの詳細一覧も構築）
       const emergenceNotes = (generalNotes || []).filter(n => {
         const t = (n.type || '').trim();
@@ -290,23 +297,9 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
         notes: (n.page || '').trim()
       }));
 
-      // 英語キーでのタイプ判定（UIコンポーネントの条件分岐で使用）
-      const getTypeKey = (famJp = '', fam = '') => {
-        const fj = (famJp || '').trim();
-        const f = (fam || '').trim();
-        if (fj.includes('チョウ') || fj.includes('シジミ') || fj.includes('セセリ')) return 'butterfly';
-        if (fj.includes('アブラムシ') || f === 'Aphididae') return 'aphid';
-        if (f === 'Chrysomelidae' || fj.includes('ハムシ')) return 'leafbeetle';
-        if (f === 'Cerambycidae' || fj.includes('カミキリ')) return 'longhornbeetle';
-        if (insect.subfamily === 'Scolytinae' || insect.subfamily_jp?.includes('キクイムシ')) return 'barkbeetle';
-        if (f === 'Buprestidae' || fj.includes('タマムシ')) return 'beetle';
-        return 'moth';
-      };
-
       const hostPlantList = Array.from(new Set(
         hostPlants
-          .filter(isPlantHostRecord)
-          .filter(hp => !hp.isFlowerVisit)
+          .filter((record) => getPlantRecordRole(record) === 'host')
           .map(hp => hp.displayName)
           .filter(Boolean)
       ));
@@ -314,6 +307,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       const insectData = {
         id: insectId,
         name: displayName,
+        routeName,
         scientificName: insect.scientific_name?.trim() || '',
         family: insect.family_jp?.trim() || insect.family?.trim() || '',
         subfamily: insect.subfamily_jp?.trim() || insect.subfamily?.trim() || '',
@@ -342,7 +336,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
         alternativeNames,
         synonyms: insect.synonyms?.trim() || '',
         // 分類用フィールド（英語キー）
-        type: getTypeKey(insect.family_jp, insect.family)
+        type: classifyInsectType(insect)
       };
 
       insectData.scientificFilename = createSafeInsectFilename(insectData.scientificName);
@@ -371,41 +365,14 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       } catch {}
 
       // 分類群ごとに振り分け（同名・同学名の重複は統合）
-      const classification = classifyInsect(insect);
-      const pushWithDedupe = (bucket, map) => {
-        const key = buildDedupKey(insect, insectData);
-        if (key && map.has(key)) {
-          mergeInsectRecords(map.get(key), insectData);
-          return;
-        }
-        bucket.push(insectData);
-        if (key) map.set(key, insectData);
-      };
-      switch (classification) {
-        case '蛾類':
-          pushWithDedupe(result.moths, dedupeMaps.moths);
-          break;
-        case '蝶類':
-          pushWithDedupe(result.butterflies, dedupeMaps.butterflies);
-          break;
-        case 'タマムシ類':
-          pushWithDedupe(result.beetles, dedupeMaps.beetles);
-          break;
-        case 'カミキリムシ類':
-          pushWithDedupe(result.longhornbeetles, dedupeMaps.longhornbeetles);
-          break;
-        case 'キクイムシ類':
-          pushWithDedupe(result.barkbeetles, dedupeMaps.barkbeetles);
-          break;
-        case 'ハムシ類':
-          pushWithDedupe(result.leafbeetles, dedupeMaps.leafbeetles);
-          break;
-        case 'アブラムシ類':
-          pushWithDedupe(result.aphids, dedupeMaps.aphids);
-          break;
-        default:
-          // デフォルトは蛾類として扱う
-          pushWithDedupe(result.moths, dedupeMaps.moths);
+      const { collectionKey } = getInsectSectionConfig(insectData.type);
+      const dedupeMap = dedupeMaps[collectionKey];
+      const key = buildDedupKey(insect, insectData);
+      if (key && dedupeMap.has(key)) {
+        mergeInsectRecords(dedupeMap.get(key), insectData);
+      } else {
+        result[collectionKey].push(insectData);
+        if (key) dedupeMap.set(key, insectData);
       }
 
     } catch (error) {
@@ -426,63 +393,6 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
 
   return result;
 };;
-
-/**
- * 昆虫の分類群を判定
- * @param {Object} insect - 昆虫データ
- * @returns {string} - 分類群
- */
-const classifyInsect = (insect) => {
-  const familyJp = insect.family_jp?.trim() || '';
-  const family = insect.family?.trim() || '';
-  const subfamilyJp = insect.subfamily_jp?.trim() || '';
-  const subfamily = insect.subfamily?.trim() || '';
-  
-  // 日本語科名による判定
-  if (familyJp.includes('チョウ') || familyJp.includes('シジミ') || familyJp.includes('セセリ')) {
-    return '蝶類';
-  }
-  
-  if (familyJp.includes('タマムシ')) {
-    return 'タマムシ類';
-  }
-
-  if (familyJp.includes('アブラムシ')) {
-    return 'アブラムシ類';
-  }
-  
-  if (familyJp.includes('カミキリ')) {
-    return 'カミキリムシ類';
-  }
-
-  if (subfamily === 'Scolytinae' || subfamilyJp.includes('キクイムシ')) {
-    return 'キクイムシ類';
-  }
-  
-  if (familyJp.includes('ハムシ')) {
-    return 'ハムシ類';
-  }
-  
-  // 英語科名による判定
-  if (family === 'Chrysomelidae') {
-    return 'ハムシ類';
-  }
-  
-  if (family === 'Buprestidae') {
-    return 'タマムシ類';
-  }
-  
-  if (family === 'Cerambycidae') {
-    return 'カミキリムシ類';
-  }
-
-  if (family === 'Aphididae') {
-    return 'アブラムシ類';
-  }
-  
-  // その他は蛾類として扱う
-  return '蛾類';
-};
 
 /**
  * データ品質チェック

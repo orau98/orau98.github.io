@@ -1,0 +1,44 @@
+{
+  "id": "hostplant-906664",
+  "before": {
+    "record_id": "hostplant-906664",
+    "insect_id": "species-3363",
+    "plant_name": "ガガイモ",
+    "plant_family": "キョウチクトウ科",
+    "observation_type": "",
+    "plant_part": "",
+    "life_stage": "",
+    "reference": "杉繁郎 (1991)",
+    "notes": "ガガイモ Metaplexis japonica を食草として確認"
+  },
+  "after": {
+    "record_id": "hostplant-906664",
+    "insect_id": "species-3363",
+    "plant_name": "ガガイモ",
+    "plant_family": "キョウチクトウ科",
+    "observation_type": "採集植物",
+    "plant_part": "葉",
+    "life_stage": "蛹",
+    "reference": "ga-tsushin-165-sugi-1991-aptalis-pupa p. 262",
+    "notes": "1991年7月22日、浦和市秋ヶ瀬公園の荒川河川敷でガガイモのつる先端部の筒状に巻かれた葉約8枚を確認し、うち3個から蛹を採集、7月28・29日に雌3頭が羽化 / 蛹室内に脱糞等はなく、著者は蛹化のために作られた巣と判断 / 葉の片側半分ほどが切り落とされたような形であったが、摂食の直接観察はない"
+  },
+  "bibliography": {
+    "key": "ga-tsushin-165-sugi-1991-aptalis-pupa",
+    "type": "article",
+    "title": "ナカキノメイガの蛹をガガイモから採集",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1991",
+    "journal": "蛾類通信",
+    "issue": "165",
+    "pages": "262",
+    "pageLinks": {
+      "p. 262": "https://publ.moth.jp/tsushin/151-200/jhj165.pdf#page=6"
+    }
+  },
+  "source_url": "https://publ.moth.jp/tsushin/151-200/jhj165.pdf#page=6",
+  "evidence": "杉繁郎 1991、蛾類通信165 p262/PDF6。原著はガガイモの蛹の採集・羽化と蛹室の記載であり、実際の摂食観察はない。植物相手と蛹化場所を維持するが確定食草とは扱わない。",
+  "pdf_sha256": "03922a1fa546ed320c00d866fcb468c7d0446cceadc7282467edb43d1aa4d2a2",
+  "image_sha256": "e234ba6fe95228c8ff07db9cfcf1eb034b6d4fa06c0c1a60a23e442c6c7f4fe0"
+}

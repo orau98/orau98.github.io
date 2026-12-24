@@ -1,0 +1,98 @@
+{
+  "base_commit": "9e5d09c433e4699570f0053e9b054679916229cf",
+  "base_table_sha256": "9d8276e6315caad4fd6e540e1f4bf8264f8d3a7b876c5bbb605cf8300dbd30a3",
+  "counts": {
+    "modified": 2,
+    "removed": 0
+  },
+  "changes": [
+    {
+      "id": "plant-profile-000316",
+      "before": {
+        "profile_id": "plant-profile-000316",
+        "plant_name": "ソクシンラン",
+        "scientific_name": "Aletris spicata",
+        "family": "キンコウカ科",
+        "family_latin": "NARTHECIACEAE",
+        "genus_jp": "ソクシンラン属",
+        "genus_scientific": "Aletris",
+        "habit": "多年草",
+        "height": "30-50cm",
+        "flower_period": "4～6月",
+        "distribution": "本州（関東地方以西）～琉球（吐噶喇列島と宮古列島を除く）、韓国・中国・台湾・フィリピン（ルソン島）に分布する",
+        "habitat": "日当たりのよい草原や山地に生える多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "111",
+        "source": "日本の野生植物 第1巻",
+        "page": "56",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000316",
+        "plant_name": "ソクシンラン",
+        "scientific_name": "Aletris spicata",
+        "family": "キンコウカ科",
+        "family_latin": "NARTHECIACEAE",
+        "genus_jp": "ソクシンラン属",
+        "genus_scientific": "Aletris",
+        "habit": "多年草",
+        "height": "30-50cm",
+        "flower_period": "4～6月",
+        "distribution": "本州（関東地方以西）～琉球（吐噶喇列島と宮古列島を除く）、韓国・中国・台湾・フィリピン（ルソン島）に分布する",
+        "habitat": "日当たりのよい草原や山麓に生える多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "111",
+        "source": "日本の野生植物 第1巻",
+        "page": "56",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "evidence": "日本の野生植物1 p111 original image 山麓 not 山地."
+    },
+    {
+      "id": "plant-profile-004502",
+      "before": {
+        "profile_id": "plant-profile-004502",
+        "plant_name": "ミヤマオグルマ",
+        "scientific_name": "Tephroseris kawakamii",
+        "family": "キク科",
+        "family_latin": "ASTERACEAE",
+        "genus_jp": "オカオグルマ属",
+        "genus_scientific": "Tephroseris",
+        "habit": "多年草",
+        "height": "17～30cm",
+        "flower_period": "7～8月",
+        "distribution": "南千島（色丹島）・北海道（利尻山・ポロヌプリ山・斜里岳・大雪山系・夕張岳・暑寒別岳・徳舜啓岳・ホロホロ山）、サハリンに分布",
+        "habitat": "高山帯の草地や礫地に生える高さ17～30cmの多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "546",
+        "source": "日本の野生植物 第2巻",
+        "page": "274",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-004502",
+        "plant_name": "ミヤマオグルマ",
+        "scientific_name": "Tephroseris kawakamii",
+        "family": "キク科",
+        "family_latin": "ASTERACEAE",
+        "genus_jp": "オカオグルマ属",
+        "genus_scientific": "Tephroseris",
+        "habit": "多年草",
+        "height": "17～30cm",
+        "flower_period": "7～8月",
+        "distribution": "南千島（色丹島）・北海道（利尻山・ポロヌプリ山・斜里岳・大雪山系・夕張岳・暑寒別岳・徳舜瞥岳・ホロホロ山）、サハリンに分布",
+        "habitat": "高山帯の草地や礫地に生える高さ17～30cmの多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "546",
+        "source": "日本の野生植物 第2巻",
+        "page": "274",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "evidence": "日本の野生植物2 p546 original image 徳舜瞥岳 not 徳舜啓岳."
+    }
+  ]
+}

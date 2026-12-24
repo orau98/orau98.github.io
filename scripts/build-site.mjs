@@ -35,18 +35,26 @@ export const BUILD_STEPS = [
 
 const formatSeconds = (ms) => `${(ms / 1000).toFixed(1)}s`;
 
+// Windows の npm.cmd は spawnSync で直接起動できない。シェル展開を避け、
+// npm run build を起動した CLI（直接実行時は Node 同梱の CLI）を使う。
+export function npmCommand(platform = process.platform, npmCli = process.env.npm_execpath) {
+  if (platform !== 'win32') return ['npm'];
+  return [process.execPath, npmCli || path.join(path.dirname(process.execPath), 'node_modules', 'npm', 'bin', 'npm-cli.js')];
+}
+
 export function runBuild({ steps = BUILD_STEPS, cwd = ROOT, run = spawnSync } = {}) {
-  const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm';
+  const [command, ...prefix] = npmCommand();
   const timings = [];
   const startedAt = Date.now();
   for (const [index, step] of steps.entries()) {
     const stepStartedAt = Date.now();
     console.log(`\n[build-site] (${index + 1}/${steps.length}) ${step.label} — npm run ${step.script}`);
-    const result = run(npm, ['run', step.script], { cwd, stdio: 'inherit', env: process.env });
+    const result = run(command, [...prefix, 'run', step.script], { cwd, stdio: 'inherit', env: process.env });
     const elapsed = Date.now() - stepStartedAt;
     timings.push({ ...step, elapsed });
     if (result.status !== 0) {
-      console.error(`\n[build-site] 失敗: ${step.label}（npm run ${step.script}、終了コード ${result.status}）`);
+      const reason = result.error?.message || result.signal || `終了コード ${result.status}`;
+      console.error(`\n[build-site] 失敗: ${step.label}（npm run ${step.script}、${reason}）`);
       return { ok: false, timings };
     }
   }

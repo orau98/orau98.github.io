@@ -1,5 +1,5 @@
 import fs from 'fs';
-import { META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
+import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
@@ -524,6 +524,18 @@ const expectedDirectoryTargets = new Set(META_PAGE_SECTIONS.flatMap(({ key }) =>
 }));
 for (const loc of expectedDirectoryTargets) ensure(directoryTargets.has(loc), `HTML directory missing -> ${loc}`);
 for (const loc of directoryTargets) ensure(expectedDirectoryTargets.has(loc), `HTML directory contains non-indexable URL -> ${loc}`);
+// ホームと検索画面から、JavaScript 実行前にも各分類を発見できること。
+const directoryEntryLinks = ['/sitemap.html', ...META_PAGE_SECTIONS.map(({ key }) => `/sitemap/${key}/`)];
+for (const entryPath of ['index.html', 'moth/index.html', 'plant/index.html']) {
+  const html = readFile(path.join(DIST_DIR, entryPath)).replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, '');
+  const navigation = html.match(/<nav id="species-directory-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1] || '';
+  const hrefs = new Set(getTags(navigation, 'a').map((tag) => parseAttributes(tag).href));
+  for (const href of directoryEntryLinks) ensure(hrefs.has(href), `${entryPath}: missing initial directory link to ${href}`);
+}
+for (const entryPath of ['en/index.html', 'quiz/index.html', '404.html']) {
+  ensure(!readFile(path.join(DIST_DIR, entryPath)).includes('id="species-directory-nav"'),
+    `${entryPath}: Japanese search navigation copied from homepage`);
+}
 const directoryRoot = readFile(path.join(DIST_DIR, 'sitemap.html'));
 for (const { key } of META_PAGE_SECTIONS) {
   ensure(directoryRoot.includes(`href="/sitemap/${key}/"`), `Directory category missing from sitemap.html: ${key}`);
@@ -664,6 +676,23 @@ const sourceLegacyFiles = [
   ...collectHtmlFiles(path.join(PUBLIC_DIR, 'en', 'meta')),
 ].filter((filePath) => !filePath.endsWith('support-test.html'));
 const sourceLegacyPaths = new Set(sourceLegacyFiles.map((filePath) => path.relative(PUBLIC_DIR, filePath)));
+// Previously published plant spellings survive in dist solely as entrances to the corrected page.
+for (const locale of ['ja', 'en']) {
+  for (const previousName of FORMER_PLANT_ROUTES.keys()) {
+    const currentName = getFormerPlantTarget(previousName, locale);
+    const target = buildPlantPath(currentName, locale);
+    for (const file of getFormerPlantMetaPaths(previousName, locale)) {
+      ensure(!sourceLegacyPaths.has(file), `Retired plant name generated as a public entry: ${file}`);
+      sourceLegacyPaths.add(file);
+      const fullPath = path.join(DIST_DIR, file);
+      if (!fs.existsSync(fullPath)) continue; // Inventory check below reports missing paths.
+      const html = readFile(fullPath);
+      ensure(getLinkHref(html, 'canonical') === SITE_ORIGIN + target
+        && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+      `Retired plant URL must open its corrected entry: ${file} -> ${target}`);
+    }
+  }
+}
 const distLegacyPaths = new Set(allLegacyMetaFiles.map((filePath) => path.relative(DIST_DIR, filePath)));
 ensure(
   sourceLegacyPaths.size === distLegacyPaths.size,
