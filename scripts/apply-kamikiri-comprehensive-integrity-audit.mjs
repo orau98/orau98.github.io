@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import Papa from 'papaparse';
 
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
+import {projectAceram13Predecessor} from './lib/aceram13History.mjs';
 import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -161,7 +162,9 @@ function validateTaxonIdentities(audit) {
     .filter((action) => action.op === 'update_insect' && action.before && action.after)
     .map((action) => [action.insect_id, action]));
   for (const action of [...audit.actions, ...audit.metadata_cleanup_actions]) {
-    const insect = priorNextInsect(byId.get(action.insect_id));
+    const current = byId.get(action.insect_id);
+    // Only the sealed original epithet correction changed a taxon covered by this audit.
+    const insect = priorNextInsect(action.insect_id==='species-22030' ? projectAceram13Predecessor(current) : current);
     if (!insect) throw new Error(`${action.action_id}: current insect is missing`);
     const matchesCurrent = insect.japanese_name === action.current_japanese_name
       && insect.scientific_name === action.current_scientific_name;

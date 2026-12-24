@@ -213,6 +213,19 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Technical history for original-source longhorn name component corrections, not biological synonyms.
+  'species-22182': { metaSlug: "gaurotes-atripennis" },
+  'species-22364': { metaSlug: "omphalodera-testacea-testacea" },
+  'species-22391': { metaSlug: "pseudopidonia-limbaticollis-ohbayashii" },
+  'species-22415': { names: ["Pseudopidonia oculata (Matsushita, 1933)"], metaSlug: "pseudopidonia-oculata" },
+  'species-22484': { metaSlug: "acanthocinus-sachalinensis" },
+  'species-22538': { metaSlug: "hyllisia-hyllisia-taihokensis-matsushita-1933" },
+  'species-23070': { names: ["Jezohammus nubilis Matsushimta, 1933"], metaSlug: "jezohammus-nubilis-matsushimta-1933" },
+  'species-22242': { names: ["Leptura mimica Panzer, 1884"], metaSlug: "leptura-mimica-panzer-1884" },
+  'species-22030': { names: ["Xylotrechus (Igneotrechus) rufilius rufilus Bates, 1884", "Xylotrechus (Igneotrechus) rufilius rufilus"], metaSlug: "xylotrechus-igneotrechus-rufilius-rufilus-bates-1884" },
+  '1-1': { metaSlug: "aegosoma-sinicum-sinicum" },
+  'species-21893': { metaSlug: "phymatodes-paraphymatodes-albicinctus-kraatz-1873" },
+  'species-22244': { metaSlug: "leptura-modicenotata" },
   // Technical history of original-evidence name component corrections; no biological synonym change.
   'species-SC044': { metaSlug: 'eidophelus-alniphagus-nobuchi-1975' },
   'species-SC207': { metaSlug: 'scolytus-aomoriense-nobuchi-1973' },
