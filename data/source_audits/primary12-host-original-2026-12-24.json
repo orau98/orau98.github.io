@@ -1,0 +1,1706 @@
+{
+  "scope": "Twelve independently confirmed primary domestic larval food records (8 wild-collected/reared, 4 source-literature feeding/rearing without explicit field collection); 4 explicitly held, no profile creation or taxon/other row change.",
+  "held": [
+    {
+      "insect": {
+        "insect_id": "species-2712",
+        "family": "Pyralidae",
+        "family_jp": "メイガ科",
+        "subfamily": "Phycitinae",
+        "subfamily_jp": "マダラメイガ亜科",
+        "tribe": "Phycitini",
+        "tribe_jp": "マダラメイガ族",
+        "genus": "Acrobasis",
+        "subgenus": "",
+        "species": "malifoliella",
+        "subspecies": "",
+        "author": "Yamanaka",
+        "year": "2003",
+        "japanese_name": "リンゴハマキマダラメイガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acrobasis malifoliella Yamanaka, 2003",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "current_hosts": [],
+      "current_notes": [],
+      "plant": "リンゴ",
+      "plant_family": "バラ科",
+      "plant_profile": null,
+      "ylist": {
+        "familyJp": "バラ科",
+        "familyEn": "Rosaceae",
+        "orderJp": "バラ目",
+        "orderEn": "ROSALES",
+        "scientificName": "Malus pumila var. domestica",
+        "aliases": [
+          "リンゴ"
+        ]
+      },
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "Yamanaka 2003 Tinea17(4):165–172 pp165,172",
+      "evidence": "原典 Malus pumila var. dulcissima、福島県産、熊倉正昭が葉を食していた幼虫を飼育羽化。",
+      "source_pdf": {
+        "path": "/tmp/atlas_A_grapholitini/tinea17-4.pdf",
+        "sha256": "31ba9ee76285eb4a0d070b03c318edb917c3e549f3e9b0d79af7a9cb9e64fdc2"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/ac03-11.jpg",
+          "sha256": "36f3c0ae323f5b4e73d12c81cdcfc0d9a99da9ae47027f7d786fabad2e40f391"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/ac03-18.jpg",
+          "sha256": "52bf6ea4be762d79f4eeff07f7b1b51c9f1e5c5ad4505f11effd6c656e964505"
+        }
+      ],
+      "disposition": "hold botanical source Japanese リンゴ versus original Latin Malus pumila var.dulcissima, B flags current Kew synonym M. asiatica; current ylist M.pumila var.domestica. Preserve literal common name and author, no unqualified modern taxon assignment."
+    },
+    {
+      "insect": {
+        "insect_id": "species-2769",
+        "family": "Pyralidae",
+        "family_jp": "メイガ科",
+        "subfamily": "Phycitinae",
+        "subfamily_jp": "マダラメイガ亜科",
+        "tribe": "Phycitini",
+        "tribe_jp": "マダラメイガ族",
+        "genus": "Faveria",
+        "subgenus": "",
+        "species": "subdasyptera",
+        "subspecies": "",
+        "author": "Yamanaka",
+        "year": "2002",
+        "japanese_name": "ジャスミンマダラメイガ",
+        "old_japanese_name": "",
+        "alternative_name": "コチンダマダラメイガ",
+        "other_names": "",
+        "scientific_name": "Faveria subdasyptera Yamanaka, 2002",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "current_hosts": [],
+      "current_notes": [],
+      "plant": "ホシソケイ",
+      "plant_family": "モクセイ科",
+      "plant_profile": null,
+      "ylist": null,
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "Yamanaka 2002 Tinea17(2):81–85 pp81,85",
+      "evidence": "Jasminum pubescens、沖縄東風平・胡屋1999年10月–2000年10月、葉食幼虫飼育羽化。",
+      "source_pdf": {
+        "path": "/tmp/atlas_A_grapholitini/tinea17-2.pdf",
+        "sha256": "edd235c19349d4f1b7a152cc4413982036966923fc9b2ea2e5b417ded2cc3e16"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/fav02-35.jpg",
+          "sha256": "689d3beb27ef1519fbe074f69e93b0ea0dfb737f56a92c5d5ea94ca7ab26ddf5"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/fav02-39.jpg",
+          "sha256": "cfe2cfa360b014ea9088ab6cc5ae8e5281472aa6a6ffc5343525f0cda22de8d2"
+        }
+      ],
+      "disposition": "hold plant identity/route",
+      "botanical_crosswalk": {
+        "original": "Jasminum pubescens Willd.",
+        "accepted": "Jasminum multiflorum (Burm.f.) Andrews",
+        "source": "https://powo.science.kew.org/taxon/609714-1",
+        "scope": "original author Willd. direct; no current profile/ylist; hold route expansion"
+      }
+    },
+    {
+      "insect": {
+        "insect_id": "species-2769",
+        "family": "Pyralidae",
+        "family_jp": "メイガ科",
+        "subfamily": "Phycitinae",
+        "subfamily_jp": "マダラメイガ亜科",
+        "tribe": "Phycitini",
+        "tribe_jp": "マダラメイガ族",
+        "genus": "Faveria",
+        "subgenus": "",
+        "species": "subdasyptera",
+        "subspecies": "",
+        "author": "Yamanaka",
+        "year": "2002",
+        "japanese_name": "ジャスミンマダラメイガ",
+        "old_japanese_name": "",
+        "alternative_name": "コチンダマダラメイガ",
+        "other_names": "",
+        "scientific_name": "Faveria subdasyptera Yamanaka, 2002",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "current_hosts": [],
+      "current_notes": [],
+      "plant": "マツリカ",
+      "plant_family": "モクセイ科",
+      "plant_profile": null,
+      "ylist": null,
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "Yamanaka 2002 Tinea17(2):81–85 pp81,85",
+      "evidence": "Jasminum sambac、同前。",
+      "source_pdf": {
+        "path": "/tmp/atlas_A_grapholitini/tinea17-2.pdf",
+        "sha256": "edd235c19349d4f1b7a152cc4413982036966923fc9b2ea2e5b417ded2cc3e16"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/fav02-35.jpg",
+          "sha256": "689d3beb27ef1519fbe074f69e93b0ea0dfb737f56a92c5d5ea94ca7ab26ddf5"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/fav02-39.jpg",
+          "sha256": "cfe2cfa360b014ea9088ab6cc5ae8e5281472aa6a6ffc5343525f0cda22de8d2"
+        }
+      ],
+      "disposition": "hold plant identity/route",
+      "botanical_crosswalk": {
+        "original": "Jasminum sambac (L.) Ait.",
+        "accepted": "Jasminum sambac (L.) Aiton",
+        "source": "https://powo.science.kew.org/taxon/609755-1",
+        "scope": "no current profile/ylist; hold route expansion"
+      }
+    },
+    {
+      "insect": {
+        "insect_id": "species-2771",
+        "family": "Pyralidae",
+        "family_jp": "メイガ科",
+        "subfamily": "Phycitinae",
+        "subfamily_jp": "マダラメイガ亜科",
+        "tribe": "Phycitini",
+        "tribe_jp": "マダラメイガ族",
+        "genus": "Addyme",
+        "subgenus": "",
+        "species": "confusalis",
+        "subspecies": "",
+        "author": "Yamanaka",
+        "year": "2006",
+        "japanese_name": "ウスアカムラサキマダラメイガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Addyme confusalis Yamanaka, 2006",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "current_hosts": [],
+      "current_notes": [],
+      "plant": "ショウロウクサギ",
+      "plant_family": "シソ科",
+      "plant_profile": null,
+      "ylist": null,
+      "plant_part": "蕾",
+      "life_stage": "幼虫",
+      "reference": "Yamanaka 2006 Tinea19(3):180–187 pp180,187",
+      "evidence": "原典クマツヅラ科、沖縄の蕾摂食幼虫飼育羽化。現行植物クロスウォーク保留。",
+      "source_pdf": {
+        "path": "/tmp/atlas_A_grapholitini/tinea19-3.pdf",
+        "sha256": "3834141afdaa75af274e16ae50e5c25f4ca5696401d5cfff7e18bec2788fa241"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/ac06b-18.jpg",
+          "sha256": "fd85bff51fbfdd172c3aee4db8dd61ed8087f9423c066f1f0961fba0c5e0c331"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/ac06b-25.jpg",
+          "sha256": "42ec1b8ed7f9c470df6b303754502754f679aa84ac4a455c222baeb26a1cb7f1"
+        }
+      ],
+      "disposition": "hold plant identity/route",
+      "botanical_crosswalk": {
+        "original": "Clerodendron trichotomum Thunb. var. esculentum Makino",
+        "accepted_JP": "Clerodendron trichotomum var. esculentum Makino",
+        "source": "https://makinomigoro.jp/flower/flower-10846/",
+        "scope": "existing profile クサギ specifically var.trichotomum, not collapse. Current シソ科, originalクマツヅラ科. Hold route expansion"
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "tomura-2026-tokushima-moths-1",
+      "type": "article",
+      "title": "徳島県で採集された蛾類 I",
+      "authors": [
+        "外村俊輔"
+      ],
+      "year": "2026",
+      "journal": "徳島県立博物館研究報告",
+      "pages": "63-82",
+      "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+      "pageLinks": {
+        "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4"
+      },
+      "volume": "36"
+    },
+    {
+      "key": "yamanaka-2004-acrobasis-three",
+      "type": "article",
+      "title": "Three new species of the genus Acrobasis Zeller from Japan (Pyralidae, Phycitinae)",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2004",
+      "journal": "Tinea",
+      "pages": "15-21",
+      "url": "https://publ.moth.jp/tinea/tinea18-1.pdf",
+      "pageLinks": {
+        "p. 15-16": "https://publ.moth.jp/tinea/tinea18-1.pdf#page=17"
+      },
+      "volume": "18",
+      "issue": "1"
+    },
+    {
+      "key": "yamanaka-2006-phycitinae-three",
+      "type": "article",
+      "title": "Descriptions of three new species of the Phycitinae (Pyralidae) from Japan",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2006",
+      "journal": "Tinea",
+      "pages": "137-142",
+      "url": "https://publ.moth.jp/tinea/tinea19-2.pdf",
+      "pageLinks": {
+        "p. 137-142": "https://publ.moth.jp/tinea/tinea19-2.pdf#page=71"
+      },
+      "volume": "19",
+      "issue": "2"
+    },
+    {
+      "key": "yamanaka-2004-phycitinae-two-three",
+      "type": "article",
+      "title": "Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2004",
+      "journal": "Tinea",
+      "pages": "184-191",
+      "url": "https://publ.moth.jp/tinea/tinea18-3.pdf",
+      "pageLinks": {
+        "p. 190": "https://publ.moth.jp/tinea/tinea18-3.pdf#page=32"
+      },
+      "volume": "18",
+      "issue": "3"
+    },
+    {
+      "key": "sasaki-tanaka-2004-assara-balanophorae",
+      "type": "article",
+      "title": "キイレツチトリモチの花序に食入するマダラメイガの1新種とその幼期",
+      "authors": [
+        "佐々木明夫",
+        "田中清"
+      ],
+      "year": "2004",
+      "journal": "蛾類通信",
+      "pages": "85-88",
+      "url": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf",
+      "pageLinks": {
+        "p. 85-88": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=7"
+      },
+      "volume": "230"
+    },
+    {
+      "key": "yamanaka-2008-assara-murasei",
+      "type": "article",
+      "title": "A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2008",
+      "journal": "Tinea",
+      "pages": "170-172",
+      "url": "https://publ.moth.jp/tinea/tinea20-3.pdf",
+      "pageLinks": {
+        "p. 172": "https://publ.moth.jp/tinea/tinea20-3.pdf#page=40"
+      },
+      "volume": "20",
+      "issue": "3"
+    },
+    {
+      "key": "yamanaka-2003-cathyalia-okinawana",
+      "type": "article",
+      "title": "A new species of the genus Cathyalia Ragonot from Japan (Lepidoptera, Pyralidae)",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2003",
+      "journal": "Tinea",
+      "pages": "113-115",
+      "url": "https://publ.moth.jp/tinea/tinea17-3.pdf",
+      "pageLinks": {
+        "p. 113-115": "https://publ.moth.jp/tinea/tinea17-3.pdf#page=3"
+      },
+      "volume": "17",
+      "issue": "3"
+    },
+    {
+      "key": "yamanaka-2002-phycitinae-two",
+      "type": "article",
+      "title": "Descriptions of two new species of the Phycitinae (Lepidoptera, Pyralidae) from Japan",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2002",
+      "journal": "Tinea",
+      "pages": "81-85",
+      "url": "https://publ.moth.jp/tinea/tinea17-2.pdf",
+      "pageLinks": {
+        "p. 81-85": "https://publ.moth.jp/tinea/tinea17-2.pdf#page=35"
+      },
+      "volume": "17",
+      "issue": "2"
+    },
+    {
+      "key": "yamanaka-2003-hypargyria-metalliferella",
+      "type": "article",
+      "title": "沖縄本島で発見された日本未記録のマダラメイガ",
+      "authors": [
+        "山中浩"
+      ],
+      "year": "2003",
+      "journal": "蛾類通信",
+      "pages": "461-463",
+      "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf",
+      "pageLinks": {
+        "p. 461-463": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"
+      },
+      "volume": "224"
+    },
+    {
+      "key": "yamanaka-2006-phycitinae-four",
+      "type": "article",
+      "title": "Descriptions of four new species of the subfamily Phycitinae (Pyralidae) from Japan",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2006",
+      "journal": "Tinea",
+      "pages": "180-187",
+      "url": "https://publ.moth.jp/tinea/tinea19-3.pdf",
+      "pageLinks": {
+        "p. 187": "https://publ.moth.jp/tinea/tinea19-3.pdf#page=25"
+      },
+      "volume": "19",
+      "issue": "3"
+    }
+  ],
+  "inserted": [
+    {
+      "record": {
+        "record_id": "host-primary-20261224-3137-tomura-2026-tokushima-moths-1",
+        "insect_id": "species-3137",
+        "plant_name": "ハマゴウ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花芽",
+        "life_stage": "幼虫",
+        "reference": "tomura-2026-tokushima-moths-1 p. 66",
+        "notes": "徳島県各地の海岸で2024年7〜9月に花芽を摂食する幼虫を採集し飼育羽化 / 寄主は全てハマゴウと明記されている"
+      },
+      "raw": "host-primary-20261224-3137-tomura-2026-tokushima-moths-1,species-3137,ハマゴウ,シソ科,野外（国内）,花芽,幼虫,tomura-2026-tokushima-moths-1 p. 66,徳島県各地の海岸で2024年7〜9月に花芽を摂食する幼虫を採集し飼育羽化 / 寄主は全てハマゴウと明記されている\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-3137",
+          "family": "Crambidae",
+          "family_jp": "ツトガ科",
+          "subfamily": "Pyraustinae",
+          "subfamily_jp": "ノメイガ亜科",
+          "tribe": "Pyraustini",
+          "tribe_jp": "ノメイガ族",
+          "genus": "Aglaops",
+          "subgenus": "",
+          "species": "albipennis",
+          "subspecies": "",
+          "author": "(Inoue)",
+          "year": "2000",
+          "japanese_name": "ハマゴウノメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Aglaops albipennis (Inoue, 2000)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "ハマゴウ",
+        "plant_family": "シソ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-003883",
+          "plant_name": "ハマゴウ",
+          "scientific_name": "Vitex rotundifolia",
+          "family": "シソ科",
+          "family_latin": "LAMIACEAE",
+          "genus_jp": "ハマゴウ属",
+          "genus_scientific": "Vitex",
+          "habit": "落葉小低木",
+          "height": "",
+          "flower_period": "7～9月",
+          "distribution": "本州・四国・九州・琉球、韓国・台湾・中国・東南アジア・太平洋諸島・オーストラリアに分布する",
+          "habitat": "海岸の砂浜に群生する落葉小低木",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "396",
+          "source": "日本の野生植物 第2巻",
+          "page": "199",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "シソ科",
+          "familyEn": "Lamiaceae",
+          "orderJp": "シソ目",
+          "orderEn": "LAMIALES",
+          "scientificName": "Vitex rotundifolia",
+          "aliases": [
+            "ハマハヒ"
+          ]
+        },
+        "plant_part": "花芽",
+        "life_stage": "幼虫",
+        "reference": "外村俊輔 2026 徳島県立博物館研究報告36:63–82 p66",
+        "evidence": "徳島県各地の海岸、2024年7–9月に花芽を摂食する幼虫を採集して羽化。複数地点の標本。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tomura2026.pdf",
+          "sha256": "6ffa4188efd48c0af8ebeaabe689d6ec029ca6e9723e4b3c02e4209b87203022"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/tomura2026-04.jpg",
+            "sha256": "0bbfecc6734a955a05c6d929a944fc7af9af68f05ed1764dc62c3408c5746e76"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "tomura-2026-tokushima-moths-1",
+        "type": "article",
+        "title": "徳島県で採集された蛾類 I",
+        "authors": [
+          "外村俊輔"
+        ],
+        "year": "2026",
+        "journal": "徳島県立博物館研究報告",
+        "pages": "63-82",
+        "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+        "pageLinks": {
+          "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4"
+        },
+        "volume": "36"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2721-yamanaka-2004-acrobasis-three",
+        "insect_id": "species-2721",
+        "plant_name": "クワノハエノキ",
+        "plant_family": "アサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2004-acrobasis-three p. 15-16",
+        "notes": "沖縄島東風平町で1998〜2003年に葉を摂食する幼虫を採集・飼育し羽化した標本に基づく原記載 / 原典の植物名 Celtis boninensis（旧ニレ科）"
+      },
+      "raw": "host-primary-20261224-2721-yamanaka-2004-acrobasis-three,species-2721,クワノハエノキ,アサ科,野外（国内）,葉,幼虫,yamanaka-2004-acrobasis-three p. 15-16,沖縄島東風平町で1998〜2003年に葉を摂食する幼虫を採集・飼育し羽化した標本に基づく原記載 / 原典の植物名 Celtis boninensis（旧ニレ科）\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2721",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Acrobasis",
+          "subgenus": "",
+          "species": "celtifoliella",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2004",
+          "japanese_name": "エノキアカオビマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Acrobasis celtifoliella Yamanaka, 2004",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "クワノハエノキ",
+        "plant_family": "アサ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002035",
+          "plant_name": "クワノハエノキ",
+          "scientific_name": "Celtis boninensis",
+          "family": "アサ科",
+          "family_latin": "CANNABACEAE",
+          "genus_jp": "エノキ属",
+          "genus_scientific": "Celtis",
+          "habit": "落葉高木",
+          "height": "",
+          "flower_period": "",
+          "distribution": "本州（山口県）・九州（西部海岸）・琉球・小笠原に自生する日本固有種",
+          "habitat": "",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "501",
+          "source": "日本の野生植物 第1巻",
+          "page": "251",
+          "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+        },
+        "ylist": {
+          "familyJp": "アサ科",
+          "familyEn": "Cannabaceae",
+          "orderJp": "バラ目",
+          "orderEn": "ROSALES",
+          "scientificName": "Celtis boninensis",
+          "aliases": [
+            "オガサワラエノキ",
+            "ムニンエノキ",
+            "リュウキュウエノキ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2004 Tinea18(1):15–21 pp15–16,20",
+        "evidence": "Celtis boninensis（原典旧科名ニレ科）、沖縄東風平1998–2003、葉を摂食する幼虫採集・飼育羽化標本。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea18-1.pdf",
+          "sha256": "05d23a0a7f9e99d334bf910673c00e20bf121b998984ed4af93a4ce029ad4302"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac04-17.jpg",
+            "sha256": "2a0aa778f46dd51048fd76c9bf7747ca5e6ce09519a7109c2db4b2711913dde9"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac04-18.jpg",
+            "sha256": "ff3636137e2b065ac6d257764a6be452a8a1a06a1deba5550d1e43915b09a892"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac04-22.jpg",
+            "sha256": "ee66ebd313e1bde9680c3e68ca655ade16317f43d6b65af58b371b491fa17f37"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2004-acrobasis-three",
+        "type": "article",
+        "title": "Three new species of the genus Acrobasis Zeller from Japan (Pyralidae, Phycitinae)",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2004",
+        "journal": "Tinea",
+        "pages": "15-21",
+        "url": "https://publ.moth.jp/tinea/tinea18-1.pdf",
+        "pageLinks": {
+          "p. 15-16": "https://publ.moth.jp/tinea/tinea18-1.pdf#page=17"
+        },
+        "volume": "18",
+        "issue": "1"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2722-yamanaka-2006-phycitinae-three",
+        "insect_id": "species-2722",
+        "plant_name": "エノキ",
+        "plant_family": "アサ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2006-phycitinae-three p. 137-142",
+        "notes": "東京都港区と石川県産の、エノキの葉を摂食していた幼虫を飼育し羽化した標本 / 採集状況の明記なし / 原典 Celtis sinensis var. japonica（旧ニレ科）"
+      },
+      "raw": "host-primary-20261224-2722-yamanaka-2006-phycitinae-three,species-2722,エノキ,アサ科,文献,葉,幼虫,yamanaka-2006-phycitinae-three p. 137-142,東京都港区と石川県産の、エノキの葉を摂食していた幼虫を飼育し羽化した標本 / 採集状況の明記なし / 原典 Celtis sinensis var. japonica（旧ニレ科）\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2722",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Acrobasis",
+          "subgenus": "",
+          "species": "subceltifoliella",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2006",
+          "japanese_name": "ヒメエノキアカオビマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Acrobasis subceltifoliella Yamanaka, 2006",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "エノキ",
+        "plant_family": "アサ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002034",
+          "plant_name": "エノキ",
+          "scientific_name": "Celtis sinensis",
+          "family": "アサ科",
+          "family_latin": "CANNABACEAE",
+          "genus_jp": "エノキ属",
+          "genus_scientific": "Celtis",
+          "habit": "落葉大高木",
+          "height": "",
+          "flower_period": "",
+          "distribution": "本州・四国・九州、朝鮮半島・中国中部の暖温帯に分布し、種としては中国南部に及ぶ",
+          "habitat": "向陽適潤の地によく生じ、沿海地に特にふつう",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "501",
+          "source": "日本の野生植物 第1巻",
+          "page": "251",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "アサ科",
+          "familyEn": "Cannabaceae",
+          "orderJp": "バラ目",
+          "orderEn": "ROSALES",
+          "scientificName": "Celtis sinensis",
+          "aliases": [
+            "ナガバエノキ",
+            "マルバエノキ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2006 Tinea19(2):137–142 p142",
+        "evidence": "Celtis sinensis var. japonica（原典旧科名ニレ科）、東京港区・石川県産で葉を食していた幼虫を飼育羽化。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea19-2.pdf",
+          "sha256": "910d118f30ff7e10e7bd5b10506a1b2e00f315e2c36cf07556dae799b9cc506e"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06-76.jpg",
+            "sha256": "6d7fdafec068eaa3ded428e731386699f0da2dca1236deed9b953afabb6623d4"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06-71.jpg",
+            "sha256": "95bfbc416af0249fb38b9194d8557bbe7872a8a60d80b7360d89b2f7072f7934"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2006-phycitinae-three",
+        "type": "article",
+        "title": "Descriptions of three new species of the Phycitinae (Pyralidae) from Japan",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2006",
+        "journal": "Tinea",
+        "pages": "137-142",
+        "url": "https://publ.moth.jp/tinea/tinea19-2.pdf",
+        "pageLinks": {
+          "p. 137-142": "https://publ.moth.jp/tinea/tinea19-2.pdf#page=71"
+        },
+        "volume": "19",
+        "issue": "2"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2746-yamanaka-2006-phycitinae-three",
+        "insect_id": "species-2746",
+        "plant_name": "ハカマカズラ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2006-phycitinae-three p. 137-142",
+        "notes": "沖縄島東風平町産のハカマカズラの種子を摂食していた幼虫を飼育し、2004年8〜9月に羽化 / 採集状況の明記なし / 原典 Bauhinia japonica"
+      },
+      "raw": "host-primary-20261224-2746-yamanaka-2006-phycitinae-three,species-2746,ハカマカズラ,マメ科,文献,種子,幼虫,yamanaka-2006-phycitinae-three p. 137-142,沖縄島東風平町産のハカマカズラの種子を摂食していた幼虫を飼育し、2004年8〜9月に羽化 / 採集状況の明記なし / 原典 Bauhinia japonica\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2746",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Didia",
+          "subgenus": "",
+          "species": "fuscostriatella",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2006",
+          "japanese_name": "ウスグロマルバスジマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Didia fuscostriatella Yamanaka, 2006",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "ハカマカズラ",
+        "plant_family": "マメ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-001842",
+          "plant_name": "ハカマカズラ",
+          "scientific_name": "Phanera japonica",
+          "family": "マメ科",
+          "family_latin": "FABACEAE",
+          "genus_jp": "ハカマカズラ属",
+          "genus_scientific": "Phanera",
+          "habit": "常緑のつる性木本",
+          "height": "",
+          "flower_period": "5～6月",
+          "distribution": "本州（紀伊半島）・四国（高知県）・九州・琉球に分布する",
+          "habitat": "海岸近くの森や林に野生する",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "447",
+          "source": "日本の野生植物 第1巻",
+          "page": "224",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "マメ科",
+          "familyEn": "Fabaceae",
+          "orderJp": "マメ目",
+          "orderEn": "FABALES",
+          "scientificName": "Phanera japonica",
+          "aliases": [
+            "ワンジュ"
+          ]
+        },
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2006 Tinea19(2):137–142 p142",
+        "evidence": "Bauhinia japonica（現Phanera japonica）、沖縄東風平で種子摂食幼虫飼育、2004年8–9月羽化。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea19-2.pdf",
+          "sha256": "910d118f30ff7e10e7bd5b10506a1b2e00f315e2c36cf07556dae799b9cc506e"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06-76.jpg",
+            "sha256": "6d7fdafec068eaa3ded428e731386699f0da2dca1236deed9b953afabb6623d4"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06-71.jpg",
+            "sha256": "95bfbc416af0249fb38b9194d8557bbe7872a8a60d80b7360d89b2f7072f7934"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2006-phycitinae-three",
+        "type": "article",
+        "title": "Descriptions of three new species of the Phycitinae (Pyralidae) from Japan",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2006",
+        "journal": "Tinea",
+        "pages": "137-142",
+        "url": "https://publ.moth.jp/tinea/tinea19-2.pdf",
+        "pageLinks": {
+          "p. 137-142": "https://publ.moth.jp/tinea/tinea19-2.pdf#page=71"
+        },
+        "volume": "19",
+        "issue": "2"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2821-yamanaka-2004-phycitinae-two-three",
+        "insect_id": "species-2821",
+        "plant_name": "ハリツルマサキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2004-phycitinae-two-three p. 190",
+        "notes": "沖縄島具志頭村具志頭で葉を摂食していた幼虫を採集し飼育、2000年12月〜2001年4月に4雄4雌が羽化 / 原典 Maytenus diversifolia"
+      },
+      "raw": "host-primary-20261224-2821-yamanaka-2004-phycitinae-two-three,species-2821,ハリツルマサキ,ニシキギ科,野外（国内）,葉,幼虫,yamanaka-2004-phycitinae-two-three p. 190,沖縄島具志頭村具志頭で葉を摂食していた幼虫を採集し飼育、2000年12月〜2001年4月に4雄4雌が羽化 / 原典 Maytenus diversifolia\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2821",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Bahiria",
+          "subgenus": "",
+          "species": "maytenella",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2004",
+          "japanese_name": "ハリツルマサキマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Bahiria maytenella Yamanaka, 2004",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "ハリツルマサキ",
+        "plant_family": "ニシキギ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002388",
+          "plant_name": "ハリツルマサキ",
+          "scientific_name": "Gymnosporia diversifolia",
+          "family": "ニシキギ科",
+          "family_latin": "CELASTRACEAE",
+          "genus_jp": "ハリツルマサキ属",
+          "genus_scientific": "Gymnosporia",
+          "habit": "半つる性の常緑低木",
+          "height": "通常1～2 m（まれに4 m）",
+          "flower_period": "",
+          "distribution": "奄美・琉球、台湾・中国南部・ベトナム・マレーシア・フィリピン・タイ",
+          "habitat": "海岸の隆起サンゴ礁石灰岩上",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "584",
+          "source": "日本の野生植物 第1巻",
+          "page": "293",
+          "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+        },
+        "ylist": {
+          "familyJp": "ニシキギ科",
+          "familyEn": "Celastraceae",
+          "orderJp": "ニシキギ目",
+          "orderEn": "CELASTRALES",
+          "scientificName": "Gymnosporia diversifolia",
+          "aliases": [
+            "トゲマサキ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2004 Tinea18(3) p190",
+        "evidence": "Maytenus diversifolia（現Gymnosporia diversifolia）、沖縄具志頭、葉食幼虫採集飼育、2000年12月–2001年4月羽化4♂4♀。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea18-3.pdf",
+          "sha256": "1e04848ca228308f6ff0e88d390773c7d317283f79822746e9914882b20b7f60"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/cat04-32.jpg",
+            "sha256": "fd584d6905f2a6ffd7e9929ed05d510f553186e9747d25a8bf026c2d0a58c5b2"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/cat04-26.jpg",
+            "sha256": "bb3ad1a7c75b49f5b776fb89dfa59934094201fca4289a8bb226b7b205788452"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2004-phycitinae-two-three",
+        "type": "article",
+        "title": "Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2004",
+        "journal": "Tinea",
+        "pages": "184-191",
+        "url": "https://publ.moth.jp/tinea/tinea18-3.pdf",
+        "pageLinks": {
+          "p. 190": "https://publ.moth.jp/tinea/tinea18-3.pdf#page=32"
+        },
+        "volume": "18",
+        "issue": "3"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2838-sasaki-tanaka-2004-assara-balanophorae",
+        "insect_id": "species-2838",
+        "plant_name": "キイレツチトリモチ",
+        "plant_family": "ツチトリモチ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花序",
+        "life_stage": "幼虫",
+        "reference": "sasaki-tanaka-2004-assara-balanophorae p. 85-88",
+        "notes": "長崎県および鹿児島県で肉質の花序内に食入する幼虫を採集し飼育羽化 / 原典 Balanophora tobiracola"
+      },
+      "raw": "host-primary-20261224-2838-sasaki-tanaka-2004-assara-balanophorae,species-2838,キイレツチトリモチ,ツチトリモチ科,野外（国内）,花序,幼虫,sasaki-tanaka-2004-assara-balanophorae p. 85-88,長崎県および鹿児島県で肉質の花序内に食入する幼虫を採集し飼育羽化 / 原典 Balanophora tobiracola\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2838",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Assara",
+          "subgenus": "",
+          "species": "balanophorae",
+          "subspecies": "",
+          "author": "Sasaki & Tanaka",
+          "year": "2004",
+          "japanese_name": "ツチトリモチマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Assara balanophorae Sasaki & Tanaka, 2004",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "キイレツチトリモチ",
+        "plant_family": "ツチトリモチ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002908",
+          "plant_name": "キイレツチトリモチ",
+          "scientific_name": "Balanophora tobiracola",
+          "family": "ツチトリモチ科",
+          "family_latin": "BALANOPHORACEAE",
+          "genus_jp": "ツチトリモチ属",
+          "genus_scientific": "Balanophora",
+          "habit": "多年草",
+          "height": "花時に1～5 cm",
+          "flower_period": "10月下旬～11月中旬",
+          "distribution": "四国（高知県）・九州（長崎県・宮崎県・鹿児島県）・南西諸島から台湾を経て中国およびインドシナ半島に分布する",
+          "habitat": "暖かい地方の、主として海岸近くの自然林中に生える多年草",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "156",
+          "source": "日本の野生植物 第2巻",
+          "page": "79",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": null,
+        "plant_part": "花序",
+        "life_stage": "幼虫",
+        "reference": "Sasaki & Tanaka 2004 蛾類通信230:85–88 pp85,88",
+        "evidence": "Balanophora tobiracola、長崎・鹿児島の肉質花序内食入幼虫を採集し飼育羽化。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/jhj230.pdf",
+          "sha256": "57486f682be3de1531478d3f6d742e8c7c0d1bec2d5a7ed11f06f3cc201cca49"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/as04real-07.jpg",
+            "sha256": "1affe2d575cd477923a8d0e94e82298b9a6951561d0ea54c1b46d7053e08940c"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/as04real-10.jpg",
+            "sha256": "3567cbf2814e777b25c1edc8a5e548f8c6cc5d2a33c37947efac2468c6a9d16a"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "sasaki-tanaka-2004-assara-balanophorae",
+        "type": "article",
+        "title": "キイレツチトリモチの花序に食入するマダラメイガの1新種とその幼期",
+        "authors": [
+          "佐々木明夫",
+          "田中清"
+        ],
+        "year": "2004",
+        "journal": "蛾類通信",
+        "pages": "85-88",
+        "url": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf",
+        "pageLinks": {
+          "p. 85-88": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=7"
+        },
+        "volume": "230"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2839-yamanaka-2008-assara-murasei",
+        "insect_id": "species-2839",
+        "plant_name": "フクギ",
+        "plant_family": "フクギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "落下果実",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2008-assara-murasei p. 172",
+        "notes": "沖縄島本部町山川で落下果実内に食入していた幼虫を採集・飼育し、2006年2〜5月に羽化 / 原典 Garcinia subelliptica（旧オトギリソウ科）"
+      },
+      "raw": "host-primary-20261224-2839-yamanaka-2008-assara-murasei,species-2839,フクギ,フクギ科,野外（国内）,落下果実,幼虫,yamanaka-2008-assara-murasei p. 172,沖縄島本部町山川で落下果実内に食入していた幼虫を採集・飼育し、2006年2〜5月に羽化 / 原典 Garcinia subelliptica（旧オトギリソウ科）\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2839",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Assara",
+          "subgenus": "",
+          "species": "murasei",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2008",
+          "japanese_name": "フクギマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Assara murasei Yamanaka, 2008",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "フクギ",
+        "plant_family": "フクギ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002594",
+          "plant_name": "フクギ",
+          "scientific_name": "Garcinia subelliptica",
+          "family": "フクギ科",
+          "family_latin": "CLUSIACEAE",
+          "genus_jp": "フクギ属",
+          "genus_scientific": "Garcinia",
+          "habit": "常緑の小・中高木",
+          "height": "",
+          "flower_period": "",
+          "distribution": "琉球で広く植栽され、フィリピン・インドネシア（ジャワ）・スリランカ・台湾（本島南部・蘭嶼）に野生する",
+          "habitat": "低地林に散生する",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "64",
+          "source": "日本の野生植物 第2巻",
+          "page": "33",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "フクギ科",
+          "familyEn": "Clusiaceae",
+          "orderJp": "キントラノオ目",
+          "orderEn": "MALPIGHIALES",
+          "scientificName": "Garcinia subelliptica",
+          "aliases": []
+        },
+        "plant_part": "落下果実",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2008 Tinea20(3) p172",
+        "evidence": "Garcinia subelliptica（原典オトギリソウ科）、沖縄本部町山川、落下果実内食入幼虫採集・飼育，2006年2–5月羽化。生きた果実ではない。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea20-3.pdf",
+          "sha256": "5724491891c85d4d4b97e98cdaad226995bc97c6d59ca5678b8174c833dcf160"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/as08-40.jpg",
+            "sha256": "e836f47e58f33a8f61d6fba115aa9ca4fb59db2605825faa62a97cdba71aa695"
+          },
+          {
+            "path": "/tmp/atlas07d/Primary16/as08-38.jpg",
+            "sha256": "345bbbecdb5193a749d97f2c835968336ed5ce7aa4e96d25142e4978777f9288"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2008-assara-murasei",
+        "type": "article",
+        "title": "A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2008",
+        "journal": "Tinea",
+        "pages": "170-172",
+        "url": "https://publ.moth.jp/tinea/tinea20-3.pdf",
+        "pageLinks": {
+          "p. 172": "https://publ.moth.jp/tinea/tinea20-3.pdf#page=40"
+        },
+        "volume": "20",
+        "issue": "3"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2756-yamanaka-2003-cathyalia-okinawana",
+        "insect_id": "species-2756",
+        "plant_name": "シロダモ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2003-cathyalia-okinawana p. 113-115",
+        "notes": "沖縄島今帰仁村乙羽岳、シロダモの葉を摂食していた幼虫を採集・飼育羽化、2002年3月13〜25日 / 原典 Neolitsea sericea"
+      },
+      "raw": "host-primary-20261224-2756-yamanaka-2003-cathyalia-okinawana,species-2756,シロダモ,クスノキ科,野外（国内）,葉,幼虫,yamanaka-2003-cathyalia-okinawana p. 113-115,沖縄島今帰仁村乙羽岳、シロダモの葉を摂食していた幼虫を採集・飼育羽化、2002年3月13〜25日 / 原典 Neolitsea sericea\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2756",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Cathyalia",
+          "subgenus": "",
+          "species": "okinawana",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2003",
+          "japanese_name": "ナキジンマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Cathyalia okinawana Yamanaka, 2003",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "シロダモ",
+        "plant_family": "クスノキ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-000153",
+          "plant_name": "シロダモ",
+          "scientific_name": "Neolitsea sericea",
+          "family": "クスノキ科",
+          "family_latin": "LAURACEAE",
+          "genus_jp": "シロダモ属",
+          "genus_scientific": "Neolitsea",
+          "habit": "常緑中高木",
+          "height": "",
+          "flower_period": "",
+          "distribution": "本州・四国・九州・琉球、朝鮮半島南部・中国東部に分布する",
+          "habitat": "",
+          "similar_taxa": "キンショクダモ",
+          "distinguishing_features": "キンショクダモはシロダモと異なり、葉裏の黄褐色の毛が遅くまで残り、春に開花する。",
+          "printed_page": "75",
+          "source": "日本の野生植物 第1巻",
+          "page": "38",
+          "extraction_method": "macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "クスノキ科",
+          "familyEn": "Lauraceae",
+          "orderJp": "クスノキ目",
+          "orderEn": "LAURALES",
+          "scientificName": "Neolitsea sericea",
+          "aliases": [
+            "オオシマダモ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2003 Tinea17(3):113–115 pp113,115",
+        "evidence": "Neolitsea sericea、沖縄今帰仁村乙羽岳、葉を食す幼虫採集飼育羽化 2002年3月13–25日。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea17-3.pdf",
+          "sha256": "0a6f1293966a74e15aa65ef0ba080cfba1dfc0b1b84023995721228f88b543ae"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/cath03-03.jpg",
+            "sha256": "0f81ff08c8f2752984a258233923051d2b69a03ab5b10ca388f5ba94b5b19b1e"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/cath03-05.jpg",
+            "sha256": "1ef02e73e81f61167130c8f87db2b809f61cea9897ee498d19e3df79de7af51c"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2003-cathyalia-okinawana",
+        "type": "article",
+        "title": "A new species of the genus Cathyalia Ragonot from Japan (Lepidoptera, Pyralidae)",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2003",
+        "journal": "Tinea",
+        "pages": "113-115",
+        "url": "https://publ.moth.jp/tinea/tinea17-3.pdf",
+        "pageLinks": {
+          "p. 113-115": "https://publ.moth.jp/tinea/tinea17-3.pdf#page=3"
+        },
+        "volume": "17",
+        "issue": "3"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2769-yamanaka-2002-phycitinae-two",
+        "insect_id": "species-2769",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2002-phycitinae-two p. 81-85",
+        "notes": "沖縄島東風平町と沖縄市胡屋で1999年10月〜2000年10月、葉を摂食する幼虫を採集・飼育羽化 / 原典 Ligustrum japonicum"
+      },
+      "raw": "host-primary-20261224-2769-yamanaka-2002-phycitinae-two,species-2769,ネズミモチ,モクセイ科,野外（国内）,葉,幼虫,yamanaka-2002-phycitinae-two p. 81-85,沖縄島東風平町と沖縄市胡屋で1999年10月〜2000年10月、葉を摂食する幼虫を採集・飼育羽化 / 原典 Ligustrum japonicum\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2769",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Faveria",
+          "subgenus": "",
+          "species": "subdasyptera",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2002",
+          "japanese_name": "ジャスミンマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "コチンダマダラメイガ",
+          "other_names": "",
+          "scientific_name": "Faveria subdasyptera Yamanaka, 2002",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-003754",
+          "plant_name": "ネズミモチ",
+          "scientific_name": "Ligustrum japonicum var. japonicum",
+          "family": "モクセイ科",
+          "family_latin": "OLEACEAE",
+          "genus_jp": "イボタノキ属",
+          "genus_scientific": "Ligustrum",
+          "habit": "常緑小高木",
+          "height": "数mに達する",
+          "flower_period": "6月",
+          "distribution": "本州・四国・九州・琉球、朝鮮半島・台湾・中国に分布",
+          "habitat": "山地にふつう",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "360",
+          "source": "日本の野生植物 第2巻",
+          "page": "181",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "モクセイ科",
+          "familyEn": "Oleaceae",
+          "orderJp": "シソ目",
+          "orderEn": "LAMIALES",
+          "scientificName": "Ligustrum japonicum",
+          "aliases": [
+            "タマツバキ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2002 Tinea17(2):81–85 pp81,85",
+        "evidence": "Ligustrum japonicum、同前。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea17-2.pdf",
+          "sha256": "edd235c19349d4f1b7a152cc4413982036966923fc9b2ea2e5b417ded2cc3e16"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/fav02-35.jpg",
+            "sha256": "689d3beb27ef1519fbe074f69e93b0ea0dfb737f56a92c5d5ea94ca7ab26ddf5"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/fav02-39.jpg",
+            "sha256": "cfe2cfa360b014ea9088ab6cc5ae8e5281472aa6a6ffc5343525f0cda22de8d2"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2002-phycitinae-two",
+        "type": "article",
+        "title": "Descriptions of two new species of the Phycitinae (Lepidoptera, Pyralidae) from Japan",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2002",
+        "journal": "Tinea",
+        "pages": "81-85",
+        "url": "https://publ.moth.jp/tinea/tinea17-2.pdf",
+        "pageLinks": {
+          "p. 81-85": "https://publ.moth.jp/tinea/tinea17-2.pdf#page=35"
+        },
+        "volume": "17",
+        "issue": "2"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2770-yamanaka-2003-hypargyria-metalliferella",
+        "insect_id": "species-2770",
+        "plant_name": "ハリツルマサキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2003-hypargyria-metalliferella p. 461-463",
+        "notes": "沖縄島東風平町で葉を摂食していた幼虫を採集・飼育し、2002年5月28日〜8月30日に12頭が羽化 / 原典 Maytenus diversifolia"
+      },
+      "raw": "host-primary-20261224-2770-yamanaka-2003-hypargyria-metalliferella,species-2770,ハリツルマサキ,ニシキギ科,野外（国内）,葉,幼虫,yamanaka-2003-hypargyria-metalliferella p. 461-463,沖縄島東風平町で葉を摂食していた幼虫を採集・飼育し、2002年5月28日〜8月30日に12頭が羽化 / 原典 Maytenus diversifolia\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2770",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Hypargyria",
+          "subgenus": "",
+          "species": "metalliferella",
+          "subspecies": "",
+          "author": "Ragonot",
+          "year": "1888",
+          "japanese_name": "ウラギンマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Hypargyria metalliferella Ragonot, 1888",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "ハリツルマサキ",
+        "plant_family": "ニシキギ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002388",
+          "plant_name": "ハリツルマサキ",
+          "scientific_name": "Gymnosporia diversifolia",
+          "family": "ニシキギ科",
+          "family_latin": "CELASTRACEAE",
+          "genus_jp": "ハリツルマサキ属",
+          "genus_scientific": "Gymnosporia",
+          "habit": "半つる性の常緑低木",
+          "height": "通常1～2 m（まれに4 m）",
+          "flower_period": "",
+          "distribution": "奄美・琉球、台湾・中国南部・ベトナム・マレーシア・フィリピン・タイ",
+          "habitat": "海岸の隆起サンゴ礁石灰岩上",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "584",
+          "source": "日本の野生植物 第1巻",
+          "page": "293",
+          "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+        },
+        "ylist": {
+          "familyJp": "ニシキギ科",
+          "familyEn": "Celastraceae",
+          "orderJp": "ニシキギ目",
+          "orderEn": "CELASTRALES",
+          "scientificName": "Gymnosporia diversifolia",
+          "aliases": [
+            "トゲマサキ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2003 蛾類通信224 p463",
+        "evidence": "Maytenus diversifolia（現Gymnosporia diversifolia）、沖縄、2002年葉食幼虫飼育羽化12頭。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/jhj224.pdf",
+          "sha256": "6e10d094b691d31c763c1e208df170129faeb431af3e78c2b12dc53e4b925fdd"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/cat03-13.jpg",
+            "sha256": "85a36baa6fe82ac6ee63173200c5b584bf81ea7d930923dfcb9c759738eb70dd"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/cat03-11.jpg",
+            "sha256": "f1baf942f1f508d4395b56da4aebad5f134263408faf7963c829306921227f36"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2003-hypargyria-metalliferella",
+        "type": "article",
+        "title": "沖縄本島で発見された日本未記録のマダラメイガ",
+        "authors": [
+          "山中浩"
+        ],
+        "year": "2003",
+        "journal": "蛾類通信",
+        "pages": "461-463",
+        "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf",
+        "pageLinks": {
+          "p. 461-463": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"
+        },
+        "volume": "224"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2771-yamanaka-2006-phycitinae-four",
+        "insect_id": "species-2771",
+        "plant_name": "オオバギ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "文献",
+        "plant_part": "花",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2006-phycitinae-four p. 187",
+        "notes": "沖縄島産のオオバギの花を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Macaranga tanarius"
+      },
+      "raw": "host-primary-20261224-2771-yamanaka-2006-phycitinae-four,species-2771,オオバギ,トウダイグサ科,文献,花,幼虫,yamanaka-2006-phycitinae-four p. 187,沖縄島産のオオバギの花を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Macaranga tanarius\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2771",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Addyme",
+          "subgenus": "",
+          "species": "confusalis",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2006",
+          "japanese_name": "ウスアカムラサキマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Addyme confusalis Yamanaka, 2006",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "オオバギ",
+        "plant_family": "トウダイグサ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-002454",
+          "plant_name": "オオバギ",
+          "scientific_name": "Macaranga tanarius",
+          "family": "トウダイグサ科",
+          "family_latin": "EUPHORBIACEAE",
+          "genus_jp": "オオバギ属",
+          "genus_scientific": "Macaranga",
+          "habit": "雌雄異株の常緑小高木",
+          "height": "4-10m",
+          "flower_period": "",
+          "distribution": "琉球各島、東アジア・東南アジア・オーストラリア・太平洋諸島西部の熱帯・亜熱帯に分布する",
+          "habitat": "二次林や疎林に生える",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "600",
+          "source": "日本の野生植物 第1巻",
+          "page": "301",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "トウダイグサ科",
+          "familyEn": "Euphorbiaceae",
+          "orderJp": "キントラノオ目",
+          "orderEn": "MALPIGHIALES",
+          "scientificName": "Macaranga tanarius var. tomentosa",
+          "aliases": [
+            "オオバキ (Hayata 1903)"
+          ]
+        },
+        "plant_part": "花",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2006 Tinea19(3) p187",
+        "evidence": "沖縄の花摂食幼虫飼育羽化。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea19-3.pdf",
+          "sha256": "3834141afdaa75af274e16ae50e5c25f4ca5696401d5cfff7e18bec2788fa241"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06b-25.jpg",
+            "sha256": "42ec1b8ed7f9c470df6b303754502754f679aa84ac4a455c222baeb26a1cb7f1"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06b-18.jpg",
+            "sha256": "fd85bff51fbfdd172c3aee4db8dd61ed8087f9423c066f1f0961fba0c5e0c331"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2006-phycitinae-four",
+        "type": "article",
+        "title": "Descriptions of four new species of the subfamily Phycitinae (Pyralidae) from Japan",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2006",
+        "journal": "Tinea",
+        "pages": "180-187",
+        "url": "https://publ.moth.jp/tinea/tinea19-3.pdf",
+        "pageLinks": {
+          "p. 187": "https://publ.moth.jp/tinea/tinea19-3.pdf#page=25"
+        },
+        "volume": "19",
+        "issue": "3"
+      }
+    },
+    {
+      "record": {
+        "record_id": "host-primary-20261224-2773-yamanaka-2006-phycitinae-four",
+        "insect_id": "species-2773",
+        "plant_name": "トベラ",
+        "plant_family": "トベラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "yamanaka-2006-phycitinae-four p. 187",
+        "notes": "沖縄島産のトベラの葉を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Pittosporum tobira"
+      },
+      "raw": "host-primary-20261224-2773-yamanaka-2006-phycitinae-four,species-2773,トベラ,トベラ科,文献,葉,幼虫,yamanaka-2006-phycitinae-four p. 187,沖縄島産のトベラの葉を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Pittosporum tobira\r\n",
+      "evidence": {
+        "insect": {
+          "insect_id": "species-2773",
+          "family": "Pyralidae",
+          "family_jp": "メイガ科",
+          "subfamily": "Phycitinae",
+          "subfamily_jp": "マダラメイガ亜科",
+          "tribe": "Phycitini",
+          "tribe_jp": "マダラメイガ族",
+          "genus": "Calguia",
+          "subgenus": "",
+          "species": "rufobrunnealis",
+          "subspecies": "",
+          "author": "Yamanaka",
+          "year": "2006",
+          "japanese_name": "ホソバムラサキマダラメイガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Calguia rufobrunnealis Yamanaka, 2006",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_hosts": [],
+        "current_notes": [],
+        "plant": "トベラ",
+        "plant_family": "トベラ科",
+        "plant_profile": {
+          "profile_id": "plant-profile-004709",
+          "plant_name": "トベラ",
+          "scientific_name": "Pittosporum tobira",
+          "family": "トベラ科",
+          "family_latin": "PITTOSPORACEAE",
+          "genus_jp": "トベラ属",
+          "genus_scientific": "Pittosporum",
+          "habit": "常緑低木",
+          "height": "2-4m",
+          "flower_period": "3～6月",
+          "distribution": "本州（太平洋側では岩手県以南、日本海側では新潟県以南）・四国・九州・奄美・琉球に産し、朝鮮半島（南部および島嶼）・台湾北部・中国にも分布する",
+          "habitat": "ふつう海岸林などに生育する",
+          "similar_taxa": "",
+          "distinguishing_features": "",
+          "printed_page": "589",
+          "source": "日本の野生植物 第2巻",
+          "page": "295",
+          "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+        },
+        "ylist": {
+          "familyJp": "トベラ科",
+          "familyEn": "Pittosporaceae",
+          "orderJp": "セリ目",
+          "orderEn": "APIALES",
+          "scientificName": "Pittosporum tobira",
+          "aliases": [
+            "トビラノキ"
+          ]
+        },
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Yamanaka 2006 Tinea19(3) p187",
+        "evidence": "沖縄の葉摂食幼虫飼育羽化。",
+        "source_pdf": {
+          "path": "/tmp/atlas_A_grapholitini/tinea19-3.pdf",
+          "sha256": "3834141afdaa75af274e16ae50e5c25f4ca5696401d5cfff7e18bec2788fa241"
+        },
+        "images": [
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06b-25.jpg",
+            "sha256": "42ec1b8ed7f9c470df6b303754502754f679aa84ac4a455c222baeb26a1cb7f1"
+          },
+          {
+            "path": "/tmp/atlas_A_grapholitini/ac06b-18.jpg",
+            "sha256": "fd85bff51fbfdd172c3aee4db8dd61ed8087f9423c066f1f0961fba0c5e0c331"
+          }
+        ],
+        "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+      },
+      "bibliography": {
+        "key": "yamanaka-2006-phycitinae-four",
+        "type": "article",
+        "title": "Descriptions of four new species of the subfamily Phycitinae (Pyralidae) from Japan",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2006",
+        "journal": "Tinea",
+        "pages": "180-187",
+        "url": "https://publ.moth.jp/tinea/tinea19-3.pdf",
+        "pageLinks": {
+          "p. 187": "https://publ.moth.jp/tinea/tinea19-3.pdf#page=25"
+        },
+        "volume": "19",
+        "issue": "3"
+      }
+    }
+  ],
+  "before_count": 22047,
+  "before_sha256": "ba85f56df9c7f87b0ed19979ca0ef4bea1d58027b7ae800f2abe26de371af7d3",
+  "after_count": 22059,
+  "after_sha256": "e83251c028b318b4b264f80401c67245c20e613e33e1fcaa53f9a9e4ff49731d"
+}

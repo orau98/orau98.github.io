@@ -1,0 +1,109 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2769-yamanaka-2002-phycitinae-two",
+    "insect_id": "species-2769",
+    "plant_name": "ネズミモチ",
+    "plant_family": "モクセイ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2002-phycitinae-two p. 81-85",
+    "notes": "沖縄島東風平町と沖縄市胡屋で1999年10月〜2000年10月、葉を摂食する幼虫を採集・飼育羽化 / 原典 Ligustrum japonicum"
+  },
+  "raw": "host-primary-20261224-2769-yamanaka-2002-phycitinae-two,species-2769,ネズミモチ,モクセイ科,野外（国内）,葉,幼虫,yamanaka-2002-phycitinae-two p. 81-85,沖縄島東風平町と沖縄市胡屋で1999年10月〜2000年10月、葉を摂食する幼虫を採集・飼育羽化 / 原典 Ligustrum japonicum\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2769",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Faveria",
+      "subgenus": "",
+      "species": "subdasyptera",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2002",
+      "japanese_name": "ジャスミンマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "コチンダマダラメイガ",
+      "other_names": "",
+      "scientific_name": "Faveria subdasyptera Yamanaka, 2002",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "ネズミモチ",
+    "plant_family": "モクセイ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-003754",
+      "plant_name": "ネズミモチ",
+      "scientific_name": "Ligustrum japonicum var. japonicum",
+      "family": "モクセイ科",
+      "family_latin": "OLEACEAE",
+      "genus_jp": "イボタノキ属",
+      "genus_scientific": "Ligustrum",
+      "habit": "常緑小高木",
+      "height": "数mに達する",
+      "flower_period": "6月",
+      "distribution": "本州・四国・九州・琉球、朝鮮半島・台湾・中国に分布",
+      "habitat": "山地にふつう",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "360",
+      "source": "日本の野生植物 第2巻",
+      "page": "181",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "モクセイ科",
+      "familyEn": "Oleaceae",
+      "orderJp": "シソ目",
+      "orderEn": "LAMIALES",
+      "scientificName": "Ligustrum japonicum",
+      "aliases": [
+        "タマツバキ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2002 Tinea17(2):81–85 pp81,85",
+    "evidence": "Ligustrum japonicum、同前。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea17-2.pdf",
+      "sha256": "edd235c19349d4f1b7a152cc4413982036966923fc9b2ea2e5b417ded2cc3e16"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/fav02-35.jpg",
+        "sha256": "689d3beb27ef1519fbe074f69e93b0ea0dfb737f56a92c5d5ea94ca7ab26ddf5"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/fav02-39.jpg",
+        "sha256": "cfe2cfa360b014ea9088ab6cc5ae8e5281472aa6a6ffc5343525f0cda22de8d2"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2002-phycitinae-two",
+    "type": "article",
+    "title": "Descriptions of two new species of the Phycitinae (Lepidoptera, Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2002",
+    "journal": "Tinea",
+    "pages": "81-85",
+    "url": "https://publ.moth.jp/tinea/tinea17-2.pdf",
+    "pageLinks": {
+      "p. 81-85": "https://publ.moth.jp/tinea/tinea17-2.pdf#page=35"
+    },
+    "volume": "17",
+    "issue": "2"
+  }
+}

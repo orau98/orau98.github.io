@@ -1,0 +1,109 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2756-yamanaka-2003-cathyalia-okinawana",
+    "insect_id": "species-2756",
+    "plant_name": "シロダモ",
+    "plant_family": "クスノキ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2003-cathyalia-okinawana p. 113-115",
+    "notes": "沖縄島今帰仁村乙羽岳、シロダモの葉を摂食していた幼虫を採集・飼育羽化、2002年3月13〜25日 / 原典 Neolitsea sericea"
+  },
+  "raw": "host-primary-20261224-2756-yamanaka-2003-cathyalia-okinawana,species-2756,シロダモ,クスノキ科,野外（国内）,葉,幼虫,yamanaka-2003-cathyalia-okinawana p. 113-115,沖縄島今帰仁村乙羽岳、シロダモの葉を摂食していた幼虫を採集・飼育羽化、2002年3月13〜25日 / 原典 Neolitsea sericea\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2756",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Cathyalia",
+      "subgenus": "",
+      "species": "okinawana",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2003",
+      "japanese_name": "ナキジンマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Cathyalia okinawana Yamanaka, 2003",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "シロダモ",
+    "plant_family": "クスノキ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-000153",
+      "plant_name": "シロダモ",
+      "scientific_name": "Neolitsea sericea",
+      "family": "クスノキ科",
+      "family_latin": "LAURACEAE",
+      "genus_jp": "シロダモ属",
+      "genus_scientific": "Neolitsea",
+      "habit": "常緑中高木",
+      "height": "",
+      "flower_period": "",
+      "distribution": "本州・四国・九州・琉球、朝鮮半島南部・中国東部に分布する",
+      "habitat": "",
+      "similar_taxa": "キンショクダモ",
+      "distinguishing_features": "キンショクダモはシロダモと異なり、葉裏の黄褐色の毛が遅くまで残り、春に開花する。",
+      "printed_page": "75",
+      "source": "日本の野生植物 第1巻",
+      "page": "38",
+      "extraction_method": "macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "クスノキ科",
+      "familyEn": "Lauraceae",
+      "orderJp": "クスノキ目",
+      "orderEn": "LAURALES",
+      "scientificName": "Neolitsea sericea",
+      "aliases": [
+        "オオシマダモ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2003 Tinea17(3):113–115 pp113,115",
+    "evidence": "Neolitsea sericea、沖縄今帰仁村乙羽岳、葉を食す幼虫採集飼育羽化 2002年3月13–25日。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea17-3.pdf",
+      "sha256": "0a6f1293966a74e15aa65ef0ba080cfba1dfc0b1b84023995721228f88b543ae"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/cath03-03.jpg",
+        "sha256": "0f81ff08c8f2752984a258233923051d2b69a03ab5b10ca388f5ba94b5b19b1e"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/cath03-05.jpg",
+        "sha256": "1ef02e73e81f61167130c8f87db2b809f61cea9897ee498d19e3df79de7af51c"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2003-cathyalia-okinawana",
+    "type": "article",
+    "title": "A new species of the genus Cathyalia Ragonot from Japan (Lepidoptera, Pyralidae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2003",
+    "journal": "Tinea",
+    "pages": "113-115",
+    "url": "https://publ.moth.jp/tinea/tinea17-3.pdf",
+    "pageLinks": {
+      "p. 113-115": "https://publ.moth.jp/tinea/tinea17-3.pdf#page=3"
+    },
+    "volume": "17",
+    "issue": "3"
+  }
+}

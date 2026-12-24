@@ -1,3 +1,4 @@
+import {projectPrimary12PriorCsv} from './helpers/primary12-successor.mjs';
 import {glenea16,projectGleneaPredecessor} from '../scripts/lib/gleneaUnconfirmedHistory.mjs';
 import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
@@ -139,7 +140,7 @@ test('four real release records retain raw evidence and plant names, lose only t
   // This historical fixture describes the four original collection records.
   // Restore only the exact, independently audited successor rows; the
   // dedicated nonfeeding-role regression checks their current representation.
-  const live=csv('hostplants.csv');
+  const live=Papa.parse(projectPrimary12PriorCsv(readFileSync(new URL('../normalized_data/hostplants.csv', import.meta.url), 'utf8')), {header:true,skipEmptyLines:true}).data;
   const liveById=new Map(live.map(r=>[r.record_id,r]));
   for(const c of glenea16)assert.deepEqual(liveById.get(c.id),c.after,c.id);
   const sugi165=JSON.parse(readFileSync(new URL('../data/source_audits/sugi165-pupa-original-2026-12-23.json',import.meta.url),'utf8'));

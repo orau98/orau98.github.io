@@ -1,0 +1,109 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2771-yamanaka-2006-phycitinae-four",
+    "insect_id": "species-2771",
+    "plant_name": "オオバギ",
+    "plant_family": "トウダイグサ科",
+    "observation_type": "文献",
+    "plant_part": "花",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2006-phycitinae-four p. 187",
+    "notes": "沖縄島産のオオバギの花を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Macaranga tanarius"
+  },
+  "raw": "host-primary-20261224-2771-yamanaka-2006-phycitinae-four,species-2771,オオバギ,トウダイグサ科,文献,花,幼虫,yamanaka-2006-phycitinae-four p. 187,沖縄島産のオオバギの花を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Macaranga tanarius\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2771",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Addyme",
+      "subgenus": "",
+      "species": "confusalis",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2006",
+      "japanese_name": "ウスアカムラサキマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Addyme confusalis Yamanaka, 2006",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "オオバギ",
+    "plant_family": "トウダイグサ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002454",
+      "plant_name": "オオバギ",
+      "scientific_name": "Macaranga tanarius",
+      "family": "トウダイグサ科",
+      "family_latin": "EUPHORBIACEAE",
+      "genus_jp": "オオバギ属",
+      "genus_scientific": "Macaranga",
+      "habit": "雌雄異株の常緑小高木",
+      "height": "4-10m",
+      "flower_period": "",
+      "distribution": "琉球各島、東アジア・東南アジア・オーストラリア・太平洋諸島西部の熱帯・亜熱帯に分布する",
+      "habitat": "二次林や疎林に生える",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "600",
+      "source": "日本の野生植物 第1巻",
+      "page": "301",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "トウダイグサ科",
+      "familyEn": "Euphorbiaceae",
+      "orderJp": "キントラノオ目",
+      "orderEn": "MALPIGHIALES",
+      "scientificName": "Macaranga tanarius var. tomentosa",
+      "aliases": [
+        "オオバキ (Hayata 1903)"
+      ]
+    },
+    "plant_part": "花",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2006 Tinea19(3) p187",
+    "evidence": "沖縄の花摂食幼虫飼育羽化。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea19-3.pdf",
+      "sha256": "3834141afdaa75af274e16ae50e5c25f4ca5696401d5cfff7e18bec2788fa241"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06b-25.jpg",
+        "sha256": "42ec1b8ed7f9c470df6b303754502754f679aa84ac4a455c222baeb26a1cb7f1"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06b-18.jpg",
+        "sha256": "fd85bff51fbfdd172c3aee4db8dd61ed8087f9423c066f1f0961fba0c5e0c331"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2006-phycitinae-four",
+    "type": "article",
+    "title": "Descriptions of four new species of the subfamily Phycitinae (Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2006",
+    "journal": "Tinea",
+    "pages": "180-187",
+    "url": "https://publ.moth.jp/tinea/tinea19-3.pdf",
+    "pageLinks": {
+      "p. 187": "https://publ.moth.jp/tinea/tinea19-3.pdf#page=25"
+    },
+    "volume": "19",
+    "issue": "3"
+  }
+}

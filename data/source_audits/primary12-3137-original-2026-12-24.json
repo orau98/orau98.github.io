@@ -1,0 +1,104 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-3137-tomura-2026-tokushima-moths-1",
+    "insect_id": "species-3137",
+    "plant_name": "ハマゴウ",
+    "plant_family": "シソ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "花芽",
+    "life_stage": "幼虫",
+    "reference": "tomura-2026-tokushima-moths-1 p. 66",
+    "notes": "徳島県各地の海岸で2024年7〜9月に花芽を摂食する幼虫を採集し飼育羽化 / 寄主は全てハマゴウと明記されている"
+  },
+  "raw": "host-primary-20261224-3137-tomura-2026-tokushima-moths-1,species-3137,ハマゴウ,シソ科,野外（国内）,花芽,幼虫,tomura-2026-tokushima-moths-1 p. 66,徳島県各地の海岸で2024年7〜9月に花芽を摂食する幼虫を採集し飼育羽化 / 寄主は全てハマゴウと明記されている\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-3137",
+      "family": "Crambidae",
+      "family_jp": "ツトガ科",
+      "subfamily": "Pyraustinae",
+      "subfamily_jp": "ノメイガ亜科",
+      "tribe": "Pyraustini",
+      "tribe_jp": "ノメイガ族",
+      "genus": "Aglaops",
+      "subgenus": "",
+      "species": "albipennis",
+      "subspecies": "",
+      "author": "(Inoue)",
+      "year": "2000",
+      "japanese_name": "ハマゴウノメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Aglaops albipennis (Inoue, 2000)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "ハマゴウ",
+    "plant_family": "シソ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-003883",
+      "plant_name": "ハマゴウ",
+      "scientific_name": "Vitex rotundifolia",
+      "family": "シソ科",
+      "family_latin": "LAMIACEAE",
+      "genus_jp": "ハマゴウ属",
+      "genus_scientific": "Vitex",
+      "habit": "落葉小低木",
+      "height": "",
+      "flower_period": "7～9月",
+      "distribution": "本州・四国・九州・琉球、韓国・台湾・中国・東南アジア・太平洋諸島・オーストラリアに分布する",
+      "habitat": "海岸の砂浜に群生する落葉小低木",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "396",
+      "source": "日本の野生植物 第2巻",
+      "page": "199",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "シソ科",
+      "familyEn": "Lamiaceae",
+      "orderJp": "シソ目",
+      "orderEn": "LAMIALES",
+      "scientificName": "Vitex rotundifolia",
+      "aliases": [
+        "ハマハヒ"
+      ]
+    },
+    "plant_part": "花芽",
+    "life_stage": "幼虫",
+    "reference": "外村俊輔 2026 徳島県立博物館研究報告36:63–82 p66",
+    "evidence": "徳島県各地の海岸、2024年7–9月に花芽を摂食する幼虫を採集して羽化。複数地点の標本。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tomura2026.pdf",
+      "sha256": "6ffa4188efd48c0af8ebeaabe689d6ec029ca6e9723e4b3c02e4209b87203022"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/tomura2026-04.jpg",
+        "sha256": "0bbfecc6734a955a05c6d929a944fc7af9af68f05ed1764dc62c3408c5746e76"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "tomura-2026-tokushima-moths-1",
+    "type": "article",
+    "title": "徳島県で採集された蛾類 I",
+    "authors": [
+      "外村俊輔"
+    ],
+    "year": "2026",
+    "journal": "徳島県立博物館研究報告",
+    "pages": "63-82",
+    "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+    "pageLinks": {
+      "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4"
+    },
+    "volume": "36"
+  }
+}

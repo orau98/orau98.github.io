@@ -1,6 +1,174 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "tomura-2026-tokushima-moths-1",
+    "type": "article",
+    "title": "徳島県で採集された蛾類 I",
+    "authors": [
+      "外村俊輔"
+    ],
+    "year": "2026",
+    "journal": "徳島県立博物館研究報告",
+    "pages": "63-82",
+    "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+    "pageLinks": {
+      "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4"
+    },
+    "volume": "36"
+  },
+  {
+    "key": "yamanaka-2004-acrobasis-three",
+    "type": "article",
+    "title": "Three new species of the genus Acrobasis Zeller from Japan (Pyralidae, Phycitinae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2004",
+    "journal": "Tinea",
+    "pages": "15-21",
+    "url": "https://publ.moth.jp/tinea/tinea18-1.pdf",
+    "pageLinks": {
+      "p. 15-16": "https://publ.moth.jp/tinea/tinea18-1.pdf#page=17"
+    },
+    "volume": "18",
+    "issue": "1"
+  },
+  {
+    "key": "yamanaka-2006-phycitinae-three",
+    "type": "article",
+    "title": "Descriptions of three new species of the Phycitinae (Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2006",
+    "journal": "Tinea",
+    "pages": "137-142",
+    "url": "https://publ.moth.jp/tinea/tinea19-2.pdf",
+    "pageLinks": {
+      "p. 137-142": "https://publ.moth.jp/tinea/tinea19-2.pdf#page=71"
+    },
+    "volume": "19",
+    "issue": "2"
+  },
+  {
+    "key": "yamanaka-2004-phycitinae-two-three",
+    "type": "article",
+    "title": "Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2004",
+    "journal": "Tinea",
+    "pages": "184-191",
+    "url": "https://publ.moth.jp/tinea/tinea18-3.pdf",
+    "pageLinks": {
+      "p. 190": "https://publ.moth.jp/tinea/tinea18-3.pdf#page=32"
+    },
+    "volume": "18",
+    "issue": "3"
+  },
+  {
+    "key": "sasaki-tanaka-2004-assara-balanophorae",
+    "type": "article",
+    "title": "キイレツチトリモチの花序に食入するマダラメイガの1新種とその幼期",
+    "authors": [
+      "佐々木明夫",
+      "田中清"
+    ],
+    "year": "2004",
+    "journal": "蛾類通信",
+    "pages": "85-88",
+    "url": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf",
+    "pageLinks": {
+      "p. 85-88": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=7"
+    },
+    "volume": "230"
+  },
+  {
+    "key": "yamanaka-2008-assara-murasei",
+    "type": "article",
+    "title": "A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2008",
+    "journal": "Tinea",
+    "pages": "170-172",
+    "url": "https://publ.moth.jp/tinea/tinea20-3.pdf",
+    "pageLinks": {
+      "p. 172": "https://publ.moth.jp/tinea/tinea20-3.pdf#page=40"
+    },
+    "volume": "20",
+    "issue": "3"
+  },
+  {
+    "key": "yamanaka-2003-cathyalia-okinawana",
+    "type": "article",
+    "title": "A new species of the genus Cathyalia Ragonot from Japan (Lepidoptera, Pyralidae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2003",
+    "journal": "Tinea",
+    "pages": "113-115",
+    "url": "https://publ.moth.jp/tinea/tinea17-3.pdf",
+    "pageLinks": {
+      "p. 113-115": "https://publ.moth.jp/tinea/tinea17-3.pdf#page=3"
+    },
+    "volume": "17",
+    "issue": "3"
+  },
+  {
+    "key": "yamanaka-2002-phycitinae-two",
+    "type": "article",
+    "title": "Descriptions of two new species of the Phycitinae (Lepidoptera, Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2002",
+    "journal": "Tinea",
+    "pages": "81-85",
+    "url": "https://publ.moth.jp/tinea/tinea17-2.pdf",
+    "pageLinks": {
+      "p. 81-85": "https://publ.moth.jp/tinea/tinea17-2.pdf#page=35"
+    },
+    "volume": "17",
+    "issue": "2"
+  },
+  {
+    "key": "yamanaka-2003-hypargyria-metalliferella",
+    "type": "article",
+    "title": "沖縄本島で発見された日本未記録のマダラメイガ",
+    "authors": [
+      "山中浩"
+    ],
+    "year": "2003",
+    "journal": "蛾類通信",
+    "pages": "461-463",
+    "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf",
+    "pageLinks": {
+      "p. 461-463": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"
+    },
+    "volume": "224"
+  },
+  {
+    "key": "yamanaka-2006-phycitinae-four",
+    "type": "article",
+    "title": "Descriptions of four new species of the subfamily Phycitinae (Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2006",
+    "journal": "Tinea",
+    "pages": "180-187",
+    "url": "https://publ.moth.jp/tinea/tinea19-3.pdf",
+    "pageLinks": {
+      "p. 187": "https://publ.moth.jp/tinea/tinea19-3.pdf#page=25"
+    },
+    "volume": "19",
+    "issue": "3"
+  },
+  {
     "key": "komai-1979-grapholita-dimorpha",
     "type": "article",
     "title": "A New Species of the Genus Grapholita TREITSCHKE from Japan Allied to the Oriental Fruit Moth, Grapholita molesta (BUSCK) (Lepidoptera : Tortricidae)",

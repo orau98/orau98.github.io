@@ -1,0 +1,109 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2821-yamanaka-2004-phycitinae-two-three",
+    "insect_id": "species-2821",
+    "plant_name": "ハリツルマサキ",
+    "plant_family": "ニシキギ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2004-phycitinae-two-three p. 190",
+    "notes": "沖縄島具志頭村具志頭で葉を摂食していた幼虫を採集し飼育、2000年12月〜2001年4月に4雄4雌が羽化 / 原典 Maytenus diversifolia"
+  },
+  "raw": "host-primary-20261224-2821-yamanaka-2004-phycitinae-two-three,species-2821,ハリツルマサキ,ニシキギ科,野外（国内）,葉,幼虫,yamanaka-2004-phycitinae-two-three p. 190,沖縄島具志頭村具志頭で葉を摂食していた幼虫を採集し飼育、2000年12月〜2001年4月に4雄4雌が羽化 / 原典 Maytenus diversifolia\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2821",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Bahiria",
+      "subgenus": "",
+      "species": "maytenella",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2004",
+      "japanese_name": "ハリツルマサキマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Bahiria maytenella Yamanaka, 2004",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "ハリツルマサキ",
+    "plant_family": "ニシキギ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002388",
+      "plant_name": "ハリツルマサキ",
+      "scientific_name": "Gymnosporia diversifolia",
+      "family": "ニシキギ科",
+      "family_latin": "CELASTRACEAE",
+      "genus_jp": "ハリツルマサキ属",
+      "genus_scientific": "Gymnosporia",
+      "habit": "半つる性の常緑低木",
+      "height": "通常1～2 m（まれに4 m）",
+      "flower_period": "",
+      "distribution": "奄美・琉球、台湾・中国南部・ベトナム・マレーシア・フィリピン・タイ",
+      "habitat": "海岸の隆起サンゴ礁石灰岩上",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "584",
+      "source": "日本の野生植物 第1巻",
+      "page": "293",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    },
+    "ylist": {
+      "familyJp": "ニシキギ科",
+      "familyEn": "Celastraceae",
+      "orderJp": "ニシキギ目",
+      "orderEn": "CELASTRALES",
+      "scientificName": "Gymnosporia diversifolia",
+      "aliases": [
+        "トゲマサキ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2004 Tinea18(3) p190",
+    "evidence": "Maytenus diversifolia（現Gymnosporia diversifolia）、沖縄具志頭、葉食幼虫採集飼育、2000年12月–2001年4月羽化4♂4♀。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea18-3.pdf",
+      "sha256": "1e04848ca228308f6ff0e88d390773c7d317283f79822746e9914882b20b7f60"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/cat04-32.jpg",
+        "sha256": "fd584d6905f2a6ffd7e9929ed05d510f553186e9747d25a8bf026c2d0a58c5b2"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/cat04-26.jpg",
+        "sha256": "bb3ad1a7c75b49f5b776fb89dfa59934094201fca4289a8bb226b7b205788452"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2004-phycitinae-two-three",
+    "type": "article",
+    "title": "Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2004",
+    "journal": "Tinea",
+    "pages": "184-191",
+    "url": "https://publ.moth.jp/tinea/tinea18-3.pdf",
+    "pageLinks": {
+      "p. 190": "https://publ.moth.jp/tinea/tinea18-3.pdf#page=32"
+    },
+    "volume": "18",
+    "issue": "3"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2838-sasaki-tanaka-2004-assara-balanophorae",
+    "insect_id": "species-2838",
+    "plant_name": "キイレツチトリモチ",
+    "plant_family": "ツチトリモチ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "花序",
+    "life_stage": "幼虫",
+    "reference": "sasaki-tanaka-2004-assara-balanophorae p. 85-88",
+    "notes": "長崎県および鹿児島県で肉質の花序内に食入する幼虫を採集し飼育羽化 / 原典 Balanophora tobiracola"
+  },
+  "raw": "host-primary-20261224-2838-sasaki-tanaka-2004-assara-balanophorae,species-2838,キイレツチトリモチ,ツチトリモチ科,野外（国内）,花序,幼虫,sasaki-tanaka-2004-assara-balanophorae p. 85-88,長崎県および鹿児島県で肉質の花序内に食入する幼虫を採集し飼育羽化 / 原典 Balanophora tobiracola\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2838",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Assara",
+      "subgenus": "",
+      "species": "balanophorae",
+      "subspecies": "",
+      "author": "Sasaki & Tanaka",
+      "year": "2004",
+      "japanese_name": "ツチトリモチマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Assara balanophorae Sasaki & Tanaka, 2004",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "キイレツチトリモチ",
+    "plant_family": "ツチトリモチ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002908",
+      "plant_name": "キイレツチトリモチ",
+      "scientific_name": "Balanophora tobiracola",
+      "family": "ツチトリモチ科",
+      "family_latin": "BALANOPHORACEAE",
+      "genus_jp": "ツチトリモチ属",
+      "genus_scientific": "Balanophora",
+      "habit": "多年草",
+      "height": "花時に1～5 cm",
+      "flower_period": "10月下旬～11月中旬",
+      "distribution": "四国（高知県）・九州（長崎県・宮崎県・鹿児島県）・南西諸島から台湾を経て中国およびインドシナ半島に分布する",
+      "habitat": "暖かい地方の、主として海岸近くの自然林中に生える多年草",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "156",
+      "source": "日本の野生植物 第2巻",
+      "page": "79",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": null,
+    "plant_part": "花序",
+    "life_stage": "幼虫",
+    "reference": "Sasaki & Tanaka 2004 蛾類通信230:85–88 pp85,88",
+    "evidence": "Balanophora tobiracola、長崎・鹿児島の肉質花序内食入幼虫を採集し飼育羽化。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/jhj230.pdf",
+      "sha256": "57486f682be3de1531478d3f6d742e8c7c0d1bec2d5a7ed11f06f3cc201cca49"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/as04real-07.jpg",
+        "sha256": "1affe2d575cd477923a8d0e94e82298b9a6951561d0ea54c1b46d7053e08940c"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/as04real-10.jpg",
+        "sha256": "3567cbf2814e777b25c1edc8a5e548f8c6cc5d2a33c37947efac2468c6a9d16a"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "sasaki-tanaka-2004-assara-balanophorae",
+    "type": "article",
+    "title": "キイレツチトリモチの花序に食入するマダラメイガの1新種とその幼期",
+    "authors": [
+      "佐々木明夫",
+      "田中清"
+    ],
+    "year": "2004",
+    "journal": "蛾類通信",
+    "pages": "85-88",
+    "url": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf",
+    "pageLinks": {
+      "p. 85-88": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=7"
+    },
+    "volume": "230"
+  }
+}

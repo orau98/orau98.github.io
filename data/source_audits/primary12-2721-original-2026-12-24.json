@@ -1,0 +1,115 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2721-yamanaka-2004-acrobasis-three",
+    "insect_id": "species-2721",
+    "plant_name": "クワノハエノキ",
+    "plant_family": "アサ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2004-acrobasis-three p. 15-16",
+    "notes": "沖縄島東風平町で1998〜2003年に葉を摂食する幼虫を採集・飼育し羽化した標本に基づく原記載 / 原典の植物名 Celtis boninensis（旧ニレ科）"
+  },
+  "raw": "host-primary-20261224-2721-yamanaka-2004-acrobasis-three,species-2721,クワノハエノキ,アサ科,野外（国内）,葉,幼虫,yamanaka-2004-acrobasis-three p. 15-16,沖縄島東風平町で1998〜2003年に葉を摂食する幼虫を採集・飼育し羽化した標本に基づく原記載 / 原典の植物名 Celtis boninensis（旧ニレ科）\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2721",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Acrobasis",
+      "subgenus": "",
+      "species": "celtifoliella",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2004",
+      "japanese_name": "エノキアカオビマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Acrobasis celtifoliella Yamanaka, 2004",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "クワノハエノキ",
+    "plant_family": "アサ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002035",
+      "plant_name": "クワノハエノキ",
+      "scientific_name": "Celtis boninensis",
+      "family": "アサ科",
+      "family_latin": "CANNABACEAE",
+      "genus_jp": "エノキ属",
+      "genus_scientific": "Celtis",
+      "habit": "落葉高木",
+      "height": "",
+      "flower_period": "",
+      "distribution": "本州（山口県）・九州（西部海岸）・琉球・小笠原に自生する日本固有種",
+      "habitat": "",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "501",
+      "source": "日本の野生植物 第1巻",
+      "page": "251",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    },
+    "ylist": {
+      "familyJp": "アサ科",
+      "familyEn": "Cannabaceae",
+      "orderJp": "バラ目",
+      "orderEn": "ROSALES",
+      "scientificName": "Celtis boninensis",
+      "aliases": [
+        "オガサワラエノキ",
+        "ムニンエノキ",
+        "リュウキュウエノキ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2004 Tinea18(1):15–21 pp15–16,20",
+    "evidence": "Celtis boninensis（原典旧科名ニレ科）、沖縄東風平1998–2003、葉を摂食する幼虫採集・飼育羽化標本。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea18-1.pdf",
+      "sha256": "05d23a0a7f9e99d334bf910673c00e20bf121b998984ed4af93a4ce029ad4302"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac04-17.jpg",
+        "sha256": "2a0aa778f46dd51048fd76c9bf7747ca5e6ce09519a7109c2db4b2711913dde9"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac04-18.jpg",
+        "sha256": "ff3636137e2b065ac6d257764a6be452a8a1a06a1deba5550d1e43915b09a892"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac04-22.jpg",
+        "sha256": "ee66ebd313e1bde9680c3e68ca655ade16317f43d6b65af58b371b491fa17f37"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2004-acrobasis-three",
+    "type": "article",
+    "title": "Three new species of the genus Acrobasis Zeller from Japan (Pyralidae, Phycitinae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2004",
+    "journal": "Tinea",
+    "pages": "15-21",
+    "url": "https://publ.moth.jp/tinea/tinea18-1.pdf",
+    "pageLinks": {
+      "p. 15-16": "https://publ.moth.jp/tinea/tinea18-1.pdf#page=17"
+    },
+    "volume": "18",
+    "issue": "1"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2746-yamanaka-2006-phycitinae-three",
+    "insect_id": "species-2746",
+    "plant_name": "ハカマカズラ",
+    "plant_family": "マメ科",
+    "observation_type": "文献",
+    "plant_part": "種子",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2006-phycitinae-three p. 137-142",
+    "notes": "沖縄島東風平町産のハカマカズラの種子を摂食していた幼虫を飼育し、2004年8〜9月に羽化 / 採集状況の明記なし / 原典 Bauhinia japonica"
+  },
+  "raw": "host-primary-20261224-2746-yamanaka-2006-phycitinae-three,species-2746,ハカマカズラ,マメ科,文献,種子,幼虫,yamanaka-2006-phycitinae-three p. 137-142,沖縄島東風平町産のハカマカズラの種子を摂食していた幼虫を飼育し、2004年8〜9月に羽化 / 採集状況の明記なし / 原典 Bauhinia japonica\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2746",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Didia",
+      "subgenus": "",
+      "species": "fuscostriatella",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2006",
+      "japanese_name": "ウスグロマルバスジマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Didia fuscostriatella Yamanaka, 2006",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "ハカマカズラ",
+    "plant_family": "マメ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-001842",
+      "plant_name": "ハカマカズラ",
+      "scientific_name": "Phanera japonica",
+      "family": "マメ科",
+      "family_latin": "FABACEAE",
+      "genus_jp": "ハカマカズラ属",
+      "genus_scientific": "Phanera",
+      "habit": "常緑のつる性木本",
+      "height": "",
+      "flower_period": "5～6月",
+      "distribution": "本州（紀伊半島）・四国（高知県）・九州・琉球に分布する",
+      "habitat": "海岸近くの森や林に野生する",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "447",
+      "source": "日本の野生植物 第1巻",
+      "page": "224",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "マメ科",
+      "familyEn": "Fabaceae",
+      "orderJp": "マメ目",
+      "orderEn": "FABALES",
+      "scientificName": "Phanera japonica",
+      "aliases": [
+        "ワンジュ"
+      ]
+    },
+    "plant_part": "種子",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2006 Tinea19(2):137–142 p142",
+    "evidence": "Bauhinia japonica（現Phanera japonica）、沖縄東風平で種子摂食幼虫飼育、2004年8–9月羽化。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea19-2.pdf",
+      "sha256": "910d118f30ff7e10e7bd5b10506a1b2e00f315e2c36cf07556dae799b9cc506e"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06-76.jpg",
+        "sha256": "6d7fdafec068eaa3ded428e731386699f0da2dca1236deed9b953afabb6623d4"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06-71.jpg",
+        "sha256": "95bfbc416af0249fb38b9194d8557bbe7872a8a60d80b7360d89b2f7072f7934"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2006-phycitinae-three",
+    "type": "article",
+    "title": "Descriptions of three new species of the Phycitinae (Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2006",
+    "journal": "Tinea",
+    "pages": "137-142",
+    "url": "https://publ.moth.jp/tinea/tinea19-2.pdf",
+    "pageLinks": {
+      "p. 137-142": "https://publ.moth.jp/tinea/tinea19-2.pdf#page=71"
+    },
+    "volume": "19",
+    "issue": "2"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2773-yamanaka-2006-phycitinae-four",
+    "insect_id": "species-2773",
+    "plant_name": "トベラ",
+    "plant_family": "トベラ科",
+    "observation_type": "文献",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2006-phycitinae-four p. 187",
+    "notes": "沖縄島産のトベラの葉を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Pittosporum tobira"
+  },
+  "raw": "host-primary-20261224-2773-yamanaka-2006-phycitinae-four,species-2773,トベラ,トベラ科,文献,葉,幼虫,yamanaka-2006-phycitinae-four p. 187,沖縄島産のトベラの葉を摂食していた幼虫を飼育羽化 / 採集状況の明記なし / 原典 Pittosporum tobira\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2773",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Calguia",
+      "subgenus": "",
+      "species": "rufobrunnealis",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2006",
+      "japanese_name": "ホソバムラサキマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Calguia rufobrunnealis Yamanaka, 2006",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "トベラ",
+    "plant_family": "トベラ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-004709",
+      "plant_name": "トベラ",
+      "scientific_name": "Pittosporum tobira",
+      "family": "トベラ科",
+      "family_latin": "PITTOSPORACEAE",
+      "genus_jp": "トベラ属",
+      "genus_scientific": "Pittosporum",
+      "habit": "常緑低木",
+      "height": "2-4m",
+      "flower_period": "3～6月",
+      "distribution": "本州（太平洋側では岩手県以南、日本海側では新潟県以南）・四国・九州・奄美・琉球に産し、朝鮮半島（南部および島嶼）・台湾北部・中国にも分布する",
+      "habitat": "ふつう海岸林などに生育する",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "589",
+      "source": "日本の野生植物 第2巻",
+      "page": "295",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "トベラ科",
+      "familyEn": "Pittosporaceae",
+      "orderJp": "セリ目",
+      "orderEn": "APIALES",
+      "scientificName": "Pittosporum tobira",
+      "aliases": [
+        "トビラノキ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2006 Tinea19(3) p187",
+    "evidence": "沖縄の葉摂食幼虫飼育羽化。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea19-3.pdf",
+      "sha256": "3834141afdaa75af274e16ae50e5c25f4ca5696401d5cfff7e18bec2788fa241"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06b-25.jpg",
+        "sha256": "42ec1b8ed7f9c470df6b303754502754f679aa84ac4a455c222baeb26a1cb7f1"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06b-18.jpg",
+        "sha256": "fd85bff51fbfdd172c3aee4db8dd61ed8087f9423c066f1f0961fba0c5e0c331"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2006-phycitinae-four",
+    "type": "article",
+    "title": "Descriptions of four new species of the subfamily Phycitinae (Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2006",
+    "journal": "Tinea",
+    "pages": "180-187",
+    "url": "https://publ.moth.jp/tinea/tinea19-3.pdf",
+    "pageLinks": {
+      "p. 187": "https://publ.moth.jp/tinea/tinea19-3.pdf#page=25"
+    },
+    "volume": "19",
+    "issue": "3"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2770-yamanaka-2003-hypargyria-metalliferella",
+    "insect_id": "species-2770",
+    "plant_name": "ハリツルマサキ",
+    "plant_family": "ニシキギ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2003-hypargyria-metalliferella p. 461-463",
+    "notes": "沖縄島東風平町で葉を摂食していた幼虫を採集・飼育し、2002年5月28日〜8月30日に12頭が羽化 / 原典 Maytenus diversifolia"
+  },
+  "raw": "host-primary-20261224-2770-yamanaka-2003-hypargyria-metalliferella,species-2770,ハリツルマサキ,ニシキギ科,野外（国内）,葉,幼虫,yamanaka-2003-hypargyria-metalliferella p. 461-463,沖縄島東風平町で葉を摂食していた幼虫を採集・飼育し、2002年5月28日〜8月30日に12頭が羽化 / 原典 Maytenus diversifolia\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2770",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Hypargyria",
+      "subgenus": "",
+      "species": "metalliferella",
+      "subspecies": "",
+      "author": "Ragonot",
+      "year": "1888",
+      "japanese_name": "ウラギンマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Hypargyria metalliferella Ragonot, 1888",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "ハリツルマサキ",
+    "plant_family": "ニシキギ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002388",
+      "plant_name": "ハリツルマサキ",
+      "scientific_name": "Gymnosporia diversifolia",
+      "family": "ニシキギ科",
+      "family_latin": "CELASTRACEAE",
+      "genus_jp": "ハリツルマサキ属",
+      "genus_scientific": "Gymnosporia",
+      "habit": "半つる性の常緑低木",
+      "height": "通常1～2 m（まれに4 m）",
+      "flower_period": "",
+      "distribution": "奄美・琉球、台湾・中国南部・ベトナム・マレーシア・フィリピン・タイ",
+      "habitat": "海岸の隆起サンゴ礁石灰岩上",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "584",
+      "source": "日本の野生植物 第1巻",
+      "page": "293",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    },
+    "ylist": {
+      "familyJp": "ニシキギ科",
+      "familyEn": "Celastraceae",
+      "orderJp": "ニシキギ目",
+      "orderEn": "CELASTRALES",
+      "scientificName": "Gymnosporia diversifolia",
+      "aliases": [
+        "トゲマサキ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2003 蛾類通信224 p463",
+    "evidence": "Maytenus diversifolia（現Gymnosporia diversifolia）、沖縄、2002年葉食幼虫飼育羽化12頭。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/jhj224.pdf",
+      "sha256": "6e10d094b691d31c763c1e208df170129faeb431af3e78c2b12dc53e4b925fdd"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/cat03-13.jpg",
+        "sha256": "85a36baa6fe82ac6ee63173200c5b584bf81ea7d930923dfcb9c759738eb70dd"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/cat03-11.jpg",
+        "sha256": "f1baf942f1f508d4395b56da4aebad5f134263408faf7963c829306921227f36"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2003-hypargyria-metalliferella",
+    "type": "article",
+    "title": "沖縄本島で発見された日本未記録のマダラメイガ",
+    "authors": [
+      "山中浩"
+    ],
+    "year": "2003",
+    "journal": "蛾類通信",
+    "pages": "461-463",
+    "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf",
+    "pageLinks": {
+      "p. 461-463": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"
+    },
+    "volume": "224"
+  }
+}

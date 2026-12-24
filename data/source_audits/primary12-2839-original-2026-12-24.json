@@ -1,0 +1,107 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2839-yamanaka-2008-assara-murasei",
+    "insect_id": "species-2839",
+    "plant_name": "フクギ",
+    "plant_family": "フクギ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "落下果実",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2008-assara-murasei p. 172",
+    "notes": "沖縄島本部町山川で落下果実内に食入していた幼虫を採集・飼育し、2006年2〜5月に羽化 / 原典 Garcinia subelliptica（旧オトギリソウ科）"
+  },
+  "raw": "host-primary-20261224-2839-yamanaka-2008-assara-murasei,species-2839,フクギ,フクギ科,野外（国内）,落下果実,幼虫,yamanaka-2008-assara-murasei p. 172,沖縄島本部町山川で落下果実内に食入していた幼虫を採集・飼育し、2006年2〜5月に羽化 / 原典 Garcinia subelliptica（旧オトギリソウ科）\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2839",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Assara",
+      "subgenus": "",
+      "species": "murasei",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2008",
+      "japanese_name": "フクギマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Assara murasei Yamanaka, 2008",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "フクギ",
+    "plant_family": "フクギ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002594",
+      "plant_name": "フクギ",
+      "scientific_name": "Garcinia subelliptica",
+      "family": "フクギ科",
+      "family_latin": "CLUSIACEAE",
+      "genus_jp": "フクギ属",
+      "genus_scientific": "Garcinia",
+      "habit": "常緑の小・中高木",
+      "height": "",
+      "flower_period": "",
+      "distribution": "琉球で広く植栽され、フィリピン・インドネシア（ジャワ）・スリランカ・台湾（本島南部・蘭嶼）に野生する",
+      "habitat": "低地林に散生する",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "64",
+      "source": "日本の野生植物 第2巻",
+      "page": "33",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "フクギ科",
+      "familyEn": "Clusiaceae",
+      "orderJp": "キントラノオ目",
+      "orderEn": "MALPIGHIALES",
+      "scientificName": "Garcinia subelliptica",
+      "aliases": []
+    },
+    "plant_part": "落下果実",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2008 Tinea20(3) p172",
+    "evidence": "Garcinia subelliptica（原典オトギリソウ科）、沖縄本部町山川、落下果実内食入幼虫採集・飼育，2006年2–5月羽化。生きた果実ではない。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea20-3.pdf",
+      "sha256": "5724491891c85d4d4b97e98cdaad226995bc97c6d59ca5678b8174c833dcf160"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/as08-40.jpg",
+        "sha256": "e836f47e58f33a8f61d6fba115aa9ca4fb59db2605825faa62a97cdba71aa695"
+      },
+      {
+        "path": "/tmp/atlas07d/Primary16/as08-38.jpg",
+        "sha256": "345bbbecdb5193a749d97f2c835968336ed5ce7aa4e96d25142e4978777f9288"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2008-assara-murasei",
+    "type": "article",
+    "title": "A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2008",
+    "journal": "Tinea",
+    "pages": "170-172",
+    "url": "https://publ.moth.jp/tinea/tinea20-3.pdf",
+    "pageLinks": {
+      "p. 172": "https://publ.moth.jp/tinea/tinea20-3.pdf#page=40"
+    },
+    "volume": "20",
+    "issue": "3"
+  }
+}

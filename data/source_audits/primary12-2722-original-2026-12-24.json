@@ -1,0 +1,110 @@
+{
+  "record": {
+    "record_id": "host-primary-20261224-2722-yamanaka-2006-phycitinae-three",
+    "insect_id": "species-2722",
+    "plant_name": "エノキ",
+    "plant_family": "アサ科",
+    "observation_type": "文献",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "yamanaka-2006-phycitinae-three p. 137-142",
+    "notes": "東京都港区と石川県産の、エノキの葉を摂食していた幼虫を飼育し羽化した標本 / 採集状況の明記なし / 原典 Celtis sinensis var. japonica（旧ニレ科）"
+  },
+  "raw": "host-primary-20261224-2722-yamanaka-2006-phycitinae-three,species-2722,エノキ,アサ科,文献,葉,幼虫,yamanaka-2006-phycitinae-three p. 137-142,東京都港区と石川県産の、エノキの葉を摂食していた幼虫を飼育し羽化した標本 / 採集状況の明記なし / 原典 Celtis sinensis var. japonica（旧ニレ科）\r\n",
+  "evidence": {
+    "insect": {
+      "insect_id": "species-2722",
+      "family": "Pyralidae",
+      "family_jp": "メイガ科",
+      "subfamily": "Phycitinae",
+      "subfamily_jp": "マダラメイガ亜科",
+      "tribe": "Phycitini",
+      "tribe_jp": "マダラメイガ族",
+      "genus": "Acrobasis",
+      "subgenus": "",
+      "species": "subceltifoliella",
+      "subspecies": "",
+      "author": "Yamanaka",
+      "year": "2006",
+      "japanese_name": "ヒメエノキアカオビマダラメイガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Acrobasis subceltifoliella Yamanaka, 2006",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "current_hosts": [],
+    "current_notes": [],
+    "plant": "エノキ",
+    "plant_family": "アサ科",
+    "plant_profile": {
+      "profile_id": "plant-profile-002034",
+      "plant_name": "エノキ",
+      "scientific_name": "Celtis sinensis",
+      "family": "アサ科",
+      "family_latin": "CANNABACEAE",
+      "genus_jp": "エノキ属",
+      "genus_scientific": "Celtis",
+      "habit": "落葉大高木",
+      "height": "",
+      "flower_period": "",
+      "distribution": "本州・四国・九州、朝鮮半島・中国中部の暖温帯に分布し、種としては中国南部に及ぶ",
+      "habitat": "向陽適潤の地によく生じ、沿海地に特にふつう",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "501",
+      "source": "日本の野生植物 第1巻",
+      "page": "251",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    "ylist": {
+      "familyJp": "アサ科",
+      "familyEn": "Cannabaceae",
+      "orderJp": "バラ目",
+      "orderEn": "ROSALES",
+      "scientificName": "Celtis sinensis",
+      "aliases": [
+        "ナガバエノキ",
+        "マルバエノキ"
+      ]
+    },
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "Yamanaka 2006 Tinea19(2):137–142 p142",
+    "evidence": "Celtis sinensis var. japonica（原典旧科名ニレ科）、東京港区・石川県産で葉を食していた幼虫を飼育羽化。",
+    "source_pdf": {
+      "path": "/tmp/atlas_A_grapholitini/tinea19-2.pdf",
+      "sha256": "910d118f30ff7e10e7bd5b10506a1b2e00f315e2c36cf07556dae799b9cc506e"
+    },
+    "images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06-76.jpg",
+        "sha256": "6d7fdafec068eaa3ded428e731386699f0da2dca1236deed9b953afabb6623d4"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ac06-71.jpg",
+        "sha256": "95bfbc416af0249fb38b9194d8557bbe7872a8a60d80b7360d89b2f7072f7934"
+      }
+    ],
+    "disposition": "independently verified original candidate; root approval and fresh raw exact required"
+  },
+  "bibliography": {
+    "key": "yamanaka-2006-phycitinae-three",
+    "type": "article",
+    "title": "Descriptions of three new species of the Phycitinae (Pyralidae) from Japan",
+    "authors": [
+      "Hiroshi Yamanaka"
+    ],
+    "year": "2006",
+    "journal": "Tinea",
+    "pages": "137-142",
+    "url": "https://publ.moth.jp/tinea/tinea19-2.pdf",
+    "pageLinks": {
+      "p. 137-142": "https://publ.moth.jp/tinea/tinea19-2.pdf#page=71"
+    },
+    "volume": "19",
+    "issue": "2"
+  }
+}
