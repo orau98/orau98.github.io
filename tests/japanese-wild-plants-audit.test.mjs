@@ -936,7 +936,7 @@ test('the production profile is byte-idempotent and a same-count substituted led
       ...parseCsv(INTEGRITY_AUDIT_PATH).rows.filter((r) => r.field === 'flower_period').map(integrityPublishedRowKey),
       // Full-row original successors own their entire current profile. The
       // injected legacy truncation must still target a genuinely unowned row.
-      ...['plant-profile-habitat-two-2026-12-23.json','plant-profile-name-ranks-five-2026-12-23.json','plant-blank-identity52-original-2026-12-23.json','plant-profile-boundary-three-2026-12-24.json','plant-profile-blank40-2026-12-24.json'].flatMap(name=>JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits',name),'utf8')).changes.map(c=>rowKey(c.after))),
+      ...['plant-profile-habitat-two-2026-12-23.json','plant-profile-name-ranks-five-2026-12-23.json','plant-blank-identity52-original-2026-12-23.json','plant-profile-boundary-three-2026-12-24.json','plant-profile-blank40-2026-12-24.json','plant-profile-blank60-2026-12-24.json'].flatMap(name=>JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits',name),'utf8')).changes.map(c=>rowKey(c.after))),
     ]);
     const legacyProfile = rows.find((row) => row.flower_period
       && row.extraction_method === 'macOS Vision OCR + rule parser' && !owned.has(rowKey(row)));
