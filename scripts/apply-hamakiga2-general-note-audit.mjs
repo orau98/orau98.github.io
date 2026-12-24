@@ -292,7 +292,14 @@ const splitRows = csvRows.filter(row => row.values[indexes.reference] === SOURCE
 const isSplit = splitRows.some(row => row.values[indexes.record_id].endsWith('-adult-season'));
 if (isSplit) {
   const fields = ['record_id', 'insect_id', 'note_type', 'content', 'reference', 'page', 'year'];
-  const entries = splitRows.map(row => fields.map(field => row.values[indexes[field]]));
+  const methodRaw=fs.readFileSync(path.join(ROOT,'data/source_audits/c-methodscope21-original-2026-12-25.json'));
+  if(crypto.createHash('sha256').update(methodRaw).digest('hex')!=='7f0e4d13ae3c20a5a4daef718185edebe0804a1b2ba2c7a4e709b47a17276370')throw new Error('Hamakiga2 method scope ledger changed');
+  const method=JSON.parse(methodRaw).changes.filter(c=>c.id==='note-hamakiga2-2107-ecology-a5c1bb75fd65');
+  if(method.length!==1)throw new Error('Hamakiga2 method scope ledger count');
+  const {id,before,after}=method[0];
+  const exact = (row, target) => fields.every(field => row.values[indexes[field]]===target[field]);
+  const entries = splitRows.map(row => row.values[indexes.record_id]===id&&exact(row,after)
+    ? fields.map(field=>before[field]) : fields.map(field => row.values[indexes[field]]));
   entries.sort(([left], [right]) => (left < right ? -1 : left > right ? 1 : 0));
   const digest = crypto.createHash('sha256').update(JSON.stringify(entries)).digest('hex');
   const allowed = new Set([

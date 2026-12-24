@@ -338,6 +338,22 @@ test('Tamamushi replay rejects partially changed revisions, including old add_no
       assert.match(result.stderr,/Duplicate historical boundary successor/);
     }
   }
+  // The authenticated method-scope successor covers BUP-021.
+  const methodFixture = JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits/c-methodscope21-original-2026-12-25.json')));
+  for (const id of ['note-tamamushi-10020-ecology-0512bc7e1900']) {
+    const row = notes.find(r => r.record_id === id), change = methodFixture.changes.find(c => c.id === id);
+    assert.deepEqual(row,change.after);
+    for (const key of Object.keys(row)) {
+      const result = trial(notes.map(r => r===row ? {...r,[key]:r[key]+'-tamper'} : r));
+      assert.notEqual(result.status,0);
+      assert.match(result.stderr,/Incomplete or unexpected historical method scope successor/);
+    }
+    for (const value of [change.before,change.after]) {
+      const result = trial([...notes,{...value,record_id:'historic-methodscope-duplicate'}]);
+      assert.notEqual(result.status,0);
+      assert.match(result.stderr,/Duplicate historical method scope successor/);
+    }
+  }
   // A replay of the unmodified July approvals is still a no-op.
   const july = parse(auditPath);
   const restored = notes.map((row) => {

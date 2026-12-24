@@ -502,6 +502,39 @@ if (auditSha256 === EXPECTED_PRODUCTION_AUDIT_SHA256) {
 }
 
 
+// Later publication-time qualifiers retain the exact corrected July statements.
+// Authenticate the exact row successor independently of the historical replay.
+const methodSuccessors = new Set();
+if (auditSha256 === EXPECTED_PRODUCTION_AUDIT_SHA256) {
+  const raw = fs.readFileSync(path.join(ROOT, 'data/source_audits/c-methodscope21-original-2026-12-25.json'));
+  if (crypto.createHash('sha256').update(raw).digest('hex') !== '7f0e4d13ae3c20a5a4daef718185edebe0804a1b2ba2c7a4e709b47a17276370') throw new Error('Historical method scope ledger changed');
+  const history = new Map([
+    ['note-tamamushi-10020-ecology-0512bc7e1900', ['BUP-021']],
+  ]);
+  const candidates = JSON.parse(raw).changes.filter(z => history.has(z.id));
+  if (candidates.length !== history.size) throw new Error('Historical method scope ledger count mismatch');
+  const exact = (row, record) => notesCsv.header.length === Object.keys(record).length &&
+    notesCsv.header.every((key,i) => row[i] === record[key]);
+  for (const {before, after, id} of candidates) {
+    const actions = history.get(id).map(aid => auditRows.find(a => a.audit_id === aid));
+    if (actions.some(a => !a || a.action !== 'replace_note_content' || a.insect_id !== before.insect_id ||
+      a.note_type !== before.note_type || a.reference !== before.reference || a.approved_value !== before.content ||
+      a.note_page !== before.page || a.note_year !== before.year)) throw new Error('Historical method scope predecessor mismatch');
+    const found = notesCsv.rows.filter(({row}) => row[noteIndex.record_id] === id);
+    const sameSource = notesCsv.rows.filter(({row}) => row[noteIndex.insect_id] === after.insect_id &&
+      row[noteIndex.note_type] === after.note_type && row[noteIndex.reference] === after.reference &&
+      [before.content,after.content,...actions.flatMap(a=>[a.match_content,a.expected_value]).filter(Boolean)].includes(row[noteIndex.content]));
+    if (found.length > 1 || (found.length === 1 && exact(found[0].row, after) && sameSource.length !== 1)) throw new Error('Duplicate historical method scope successor');
+    if (found.length === 0 && sameSource.some(({row})=>row[noteIndex.content]===after.content)) throw new Error('Incomplete or unexpected historical method scope successor');
+    if (found.length === 1) {
+      if (exact(found[0].row,after)) {
+        for (const action of actions) methodSuccessors.add(action.audit_id);
+      } else if (!exact(found[0].row,before)) throw new Error('Incomplete or unexpected historical method scope successor');
+    }
+  }
+}
+
+
 for (const audit of auditRows.filter((row) => row.entity === 'general_note')) {
   const action = audit.action.trim();
   const insectId = audit.insect_id || '';
@@ -510,7 +543,7 @@ for (const audit of auditRows.filter((row) => row.entity === 'general_note')) {
   const before = audit.match_content || '';
   const after = audit.approved_value || '';
 
-  if (noveltySuccessors.has(audit.audit_id) || boundarySuccessors.has(audit.audit_id)) continue;
+  if (noveltySuccessors.has(audit.audit_id) || boundarySuccessors.has(audit.audit_id) || methodSuccessors.has(audit.audit_id)) continue;
 
   if (hasReviewedRevision && revisedEcologyIds.has(insectId) && noteType === '生態情報'
     && (action === 'replace_note_content' || action === 'add_note')) continue;

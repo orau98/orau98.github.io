@@ -269,6 +269,18 @@ test('December aphid profile replays without writes; mixed notes and a stale ins
     assert.equal(JSON.parse(latest.stdout).source_notes_after, 242);
     assert.equal(JSON.parse(latest.stdout).changed, false);
     assert.deepEqual(hashes(fixture), before);
+    const method=JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits/c-methodscope21-original-2026-12-25.json'),'utf8')).changes.filter(c=>c.after.reference===SOURCE);
+    assert.equal(method.length,8);
+    for(const c of method){
+      const row=notes.find(r=>r.record_id===c.id);
+      assert.deepEqual(row,c.after);
+      writeCsv(fixture.notesPath,notes.map(r=>r===row?c.before:r),NOTE_COLUMNS,true);
+      reject(/Aphid exact method successor mismatch/);
+      for(const key of Object.keys(row)){
+        writeCsv(fixture.notesPath,notes.map(r=>r===row?{...row,[key]:row[key]+'-tamper'}:r),NOTE_COLUMNS,true);
+        reject(/Aphid exact method successor mismatch|Unexpected or partial source-note profile/);
+      }
+    }
     const id = 'note-aphid-guide-a214-species-20982-ecology';
     const stale = audit.approved_source_notes.find(r => r.record_id === id);
     writeCsv(fixture.notesPath, notes.map(r => r.record_id === id ? stale : r), NOTE_COLUMNS, true);

@@ -1,0 +1,2544 @@
+{
+  "scope": "Twenty-one independently verified source note-only method and historical scope corrections, three exact previously blank printed pages filled.",
+  "rows": [
+    {
+      "id": "note-1001652",
+      "before": {
+        "record_id": "note-1001652",
+        "insect_id": "species-3893",
+        "note_type": "生態情報",
+        "content": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "205",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001652",
+        "insect_id": "species-3893",
+        "note_type": "生態情報",
+        "content": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。イボタノキの細枝や、その周辺のクモの糸に列状の卵塊として産卵する例も観察されている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "205",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-048.jpg",
+          "sha256": "6a8c61dbaa5ee3863f5ffb620a8f0244de8e108798290a21c9d0c7529f746156"
+        }
+      ],
+      "source_page": "205",
+      "source_evidence": {
+        "record_id": "note-1001652",
+        "current": {
+          "record_id": "note-1001652",
+          "insect_id": "species-3893",
+          "note_type": "生態情報",
+          "content": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "205",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cI/p-048.jpg"
+        ],
+        "page": "205",
+        "sha256": [
+          "6a8c61dbaa5ee3863f5ffb620a8f0244de8e108798290a21c9d0c7529f746156"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。イボタノキの細枝や、その周辺のクモの糸に列状の卵塊として産卵する例も観察されている。"
+      },
+      "source_ledger_sha256": "c3cbc17af8269d50e6dc09869e738e70a1c942734e78e304b3fca6f8279683b5"
+    },
+    {
+      "id": "note-1004717",
+      "before": {
+        "record_id": "note-1004717",
+        "insect_id": "species-3745",
+        "note_type": "生態情報",
+        "content": "比較的広食性。飼育時、孵化幼虫はシダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+        "reference": "日本の冬尺蛾",
+        "page": "54",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004717",
+        "insect_id": "species-3745",
+        "note_type": "生態情報",
+        "content": "比較的広食性。飼育時、孵化幼虫はケヤキで飼育され、シダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+        "reference": "日本の冬尺蛾",
+        "page": "54",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey_fuyu-1.jpg",
+          "sha256": "7c15daf6663e68bb0e4620c32c5c7dcbf66d83b4978329e0247b8ad998bee7ce"
+        }
+      ],
+      "source_page": "54",
+      "source_evidence": {
+        "record_id": "note-1004717",
+        "current": {
+          "record_id": "note-1004717",
+          "insect_id": "species-3745",
+          "note_type": "生態情報",
+          "content": "比較的広食性。飼育時、孵化幼虫はシダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+          "reference": "日本の冬尺蛾",
+          "page": "54",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/prey_fuyu-1.jpg"
+        ],
+        "page": "54",
+        "sha256": [
+          "7c15daf6663e68bb0e4620c32c5c7dcbf66d83b4978329e0247b8ad998bee7ce"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "比較的広食性。飼育時、孵化幼虫はケヤキで飼育され、シダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。"
+      },
+      "source_ledger_sha256": "c3cbc17af8269d50e6dc09869e738e70a1c942734e78e304b3fca6f8279683b5"
+    },
+    {
+      "id": "note-000249",
+      "before": {
+        "record_id": "note-000249",
+        "insect_id": "species-20298",
+        "note_type": "生態情報",
+        "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "170",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-000249",
+        "insect_id": "species-20298",
+        "note_type": "生態情報",
+        "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。 4齢幼虫はシワクシケアリの巣に運ばれ、その幼虫を食べて成育する。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "170",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cButterHi/p-087.jpg",
+          "sha256": "4369a35b2c5c72e90c88703e35f4caea5530ed27af771594edc40d5994e04fc0"
+        }
+      ],
+      "source_page": "170",
+      "source_evidence": {
+        "id": "note-000249",
+        "before": {
+          "record_id": "note-000249",
+          "insect_id": "species-20298",
+          "note_type": "生態情報",
+          "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "170",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-000249",
+          "insect_id": "species-20298",
+          "note_type": "生態情報",
+          "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。 4齢幼虫はシワクシケアリの巣に運ばれ、その幼虫を食べて成育する。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "170",
+          "year": ""
+        },
+        "source_image": "/tmp/cButterHi/p-087.jpg",
+        "image_sha256": "4369a35b2c5c72e90c88703e35f4caea5530ed27af771594edc40d5994e04fc0",
+        "source_page": "170",
+        "disposition": "candidate",
+        "reason": "4齢幼虫はシワクシケアリ巣に運ばれ、アリ幼虫を食べて成育。現記述では単に宿主とあり、実際の動物食と齢を補足。"
+      },
+      "source_ledger_sha256": "4f6311e3a8cb0941fcb8a1bedbe6bcdb9212cd311794229dfc7be1e08f58918c"
+    },
+    {
+      "id": "note-aphid-guide-a166-species-21240-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a166-species-21240-ecology",
+        "insect_id": "species-21240",
+        "note_type": "生態情報",
+        "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れたコロニーは土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "391",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a166-species-21240-ecology",
+        "insect_id": "species-21240",
+        "note_type": "生態情報",
+        "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れ、地ぎわの個体は土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "391",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-084.jpg",
+          "sha256": "5c7ee30844480e7f22a8d753800ff1462c57f94d7d699156247914d127422948"
+        }
+      ],
+      "source_page": "391",
+      "source_evidence": {
+        "id": "note-aphid-guide-a166-species-21240-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a166-species-21240-ecology",
+          "insect_id": "species-21240",
+          "note_type": "生態情報",
+          "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れたコロニーは土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "391",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a166-species-21240-ecology",
+          "insect_id": "species-21240",
+          "note_type": "生態情報",
+          "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れ、地ぎわの個体は土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "391",
+          "year": ""
+        },
+        "source_image": "/tmp/prey-aphid511/p-084.jpg",
+        "image_sha256": "5c7ee30844480e7f22a8d753800ff1462c57f94d7d699156247914d127422948",
+        "source_page": "391",
+        "disposition": "candidate",
+        "reason": "原典は土で覆う対象を地ぎわに限定。地上部葉裏のコロニーまで含めない。"
+      },
+      "source_ledger_sha256": "4f6311e3a8cb0941fcb8a1bedbe6bcdb9212cd311794229dfc7be1e08f58918c"
+    },
+    {
+      "id": "note-1003412",
+      "before": {
+        "record_id": "note-1003412",
+        "insect_id": "species-20440",
+        "note_type": "生態情報",
+        "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "400",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003412",
+        "insect_id": "species-20440",
+        "note_type": "生態情報",
+        "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパでは、多食性にもかかわらず、ラン科の花を食べた幼虫が他の食草を拒否するようになるという。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "400",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cII/142.jpg",
+          "sha256": "95ceb4b92f51b5cf8a01563442205253dc12fa165906403be00bec8361fc35a7"
+        }
+      ],
+      "source_page": "400",
+      "source_evidence": {
+        "id": "note-1003412",
+        "before": {
+          "record_id": "note-1003412",
+          "insect_id": "species-20440",
+          "note_type": "生態情報",
+          "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "400",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1003412",
+          "insect_id": "species-20440",
+          "note_type": "生態情報",
+          "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパでは、多食性にもかかわらず、ラン科の花を食べた幼虫が他の食草を拒否するようになるという。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "400",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1003412",
+          "insect_id": "species-20440",
+          "note_type": "生態情報",
+          "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "400",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_image": "/tmp/cII/142.jpg",
+        "image_sha256": "95ceb4b92f51b5cf8a01563442205253dc12fa165906403be00bec8361fc35a7",
+        "source_page": "400",
+        "disposition": "candidate",
+        "reason": "ネムロウスモンヤガ、ラン科食後他食草拒否は原典で多食性にもかかわらずと明記、feeding specialization誤読防止。"
+      },
+      "source_ledger_sha256": "3a9af65ca9c37cd4b4dde2447316a93c59298d12f00f9e475ac222e1a35c0b42"
+    },
+    {
+      "id": "note-aphid-guide-a194-species-21290-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a194-species-21290-ecology",
+        "insect_id": "species-21290",
+        "note_type": "生態情報",
+        "content": "ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "420",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a194-species-21290-ecology",
+        "insect_id": "species-21290",
+        "note_type": "生態情報",
+        "content": "原典本文ではミカン属のみに寄生するとされ、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "420",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-099.jpg",
+          "sha256": "7ed95b54ceb7bab3dac2f775bcdecf9eae260e55efa452e125564a263549075b"
+        }
+      ],
+      "source_page": "420",
+      "source_evidence": {
+        "id": "note-aphid-guide-a194-species-21290-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a194-species-21290-ecology",
+          "insect_id": "species-21290",
+          "note_type": "生態情報",
+          "content": "ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "420",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a194-species-21290-ecology",
+          "insect_id": "species-21290",
+          "note_type": "生態情報",
+          "content": "原典本文ではミカン属のみに寄生するとされ、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "420",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-aphid-guide-a194-species-21290-ecology",
+          "insect_id": "species-21290",
+          "note_type": "生態情報",
+          "content": "ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "420",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_image": "/tmp/prey-aphid511/p-099.jpg",
+        "image_sha256": "7ed95b54ceb7bab3dac2f775bcdecf9eae260e55efa452e125564a263549075b",
+        "source_page": "420",
+        "disposition": "candidate",
+        "reason": "原典本文Citrusのみ、独立寄主欄ミカン類ほか。本文の見解と限定して独自絶対化を避ける。"
+      },
+      "source_ledger_sha256": "3a9af65ca9c37cd4b4dde2447316a93c59298d12f00f9e475ac222e1a35c0b42"
+    },
+    {
+      "id": "note-1005450",
+      "before": {
+        "record_id": "note-1005450",
+        "insect_id": "species-4394",
+        "note_type": "生態情報",
+        "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "310",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005450",
+        "insect_id": "species-4394",
+        "note_type": "生態情報",
+        "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、原典刊行時点では、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "310",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-101.jpg",
+          "sha256": "4ded6e69d21cc62261956cc210bc2fa73daf85dbc34ce913487342c472246bba"
+        }
+      ],
+      "source_page": "310",
+      "source_evidence": {
+        "id": "note-1005450",
+        "before": {
+          "record_id": "note-1005450",
+          "insect_id": "species-4394",
+          "note_type": "生態情報",
+          "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "310",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1005450",
+          "insect_id": "species-4394",
+          "note_type": "生態情報",
+          "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、原典刊行時点では、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "310",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1005450",
+          "insect_id": "species-4394",
+          "note_type": "生態情報",
+          "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "310",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_image": [
+          "/tmp/cI/p-101.jpg"
+        ],
+        "image_sha256": [
+          "4ded6e69d21cc62261956cc210bc2fa73daf85dbc34ce913487342c472246bba"
+        ],
+        "source_page": "310",
+        "disposition": "candidate",
+        "reason": "野外成虫唯一1♀は図鑑刊行時点の記録。現時点の唯一記録との混同防止"
+      },
+      "source_ledger_sha256": "eac7cb24a5a1350f90f2096ddb4ddf1d912f4a13c93e9d07d56f68e3906663f7"
+    },
+    {
+      "id": "note-aphid-guide-a213-species-20981-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a213-species-20981-ecology",
+        "insect_id": "species-20981",
+        "note_type": "生態情報",
+        "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "439",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a213-species-20981-ecology",
+        "insect_id": "species-20981",
+        "note_type": "生態情報",
+        "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多い。原典では、本種を含む群の生態的特徴として有翅形の出現期間が短いことが挙げられている。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "439",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-108.jpg",
+          "sha256": "4ee5fa16d57a77e45a83f507899abb562397be54f179655d1f79705deac6a6c9"
+        }
+      ],
+      "source_page": "439",
+      "source_evidence": {
+        "id": "note-aphid-guide-a213-species-20981-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a213-species-20981-ecology",
+          "insect_id": "species-20981",
+          "note_type": "生態情報",
+          "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "439",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a213-species-20981-ecology",
+          "insect_id": "species-20981",
+          "note_type": "生態情報",
+          "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多い。原典では、本種を含む群の生態的特徴として有翅形の出現期間が短いことが挙げられている。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "439",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "pinned_raw": {
+          "record_id": "note-aphid-guide-a213-species-20981-ecology",
+          "insect_id": "species-20981",
+          "note_type": "生態情報",
+          "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "439",
+          "year": ""
+        },
+        "source_page": "439",
+        "source_image": [
+          "/tmp/prey-aphid511/p-108.jpg"
+        ],
+        "image_sha256": [
+          "4ee5fa16d57a77e45a83f507899abb562397be54f179655d1f79705deac6a6c9"
+        ],
+        "disposition": "candidate",
+        "reason": "原典で有翅形出現期短いことは本種の含まれる群の生態的特徴として記述。種単独確認と区別"
+      },
+      "source_ledger_sha256": "ff1d92609d810c47a465b32f0dd8f464c9cf0a6340ab3733b243dd28494adbcd"
+    },
+    {
+      "id": "note-1004983",
+      "before": {
+        "record_id": "note-1004983",
+        "insect_id": "species-20333",
+        "note_type": "出現時期",
+        "content": "日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "214-215",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004983",
+        "insect_id": "species-20333",
+        "note_type": "出現時期",
+        "content": "日本西南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "214-215",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cButterHi/p-109.jpg",
+          "sha256": "65ad26611d0b2a0905d25ee4f6ff34adb79ff080bc854d5b2d92148865ffb41b"
+        }
+      ],
+      "source_page": "214-215",
+      "source_evidence": {
+        "id": "note-1004983",
+        "before": {
+          "record_id": "note-1004983",
+          "insect_id": "species-20333",
+          "note_type": "出現時期",
+          "content": "日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "214-215",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1004983",
+          "insect_id": "species-20333",
+          "note_type": "出現時期",
+          "content": "日本西南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "214-215",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1004983",
+          "insect_id": "species-20333",
+          "note_type": "出現時期",
+          "content": "日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "214-215",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "214-215",
+        "source_image": [
+          "/tmp/cButterHi/p-109.jpg"
+        ],
+        "image_sha256": [
+          "65ad26611d0b2a0905d25ee4f6ff34adb79ff080bc854d5b2d92148865ffb41b"
+        ],
+        "disposition": "candidate",
+        "reason": "クモガタヒョウモン原典日本西南部の暖地5月上中旬、北海道西南部6月中旬–7月下旬および8月下旬–10月上旬、寒冷地7月夏眠なし報告"
+      },
+      "source_ledger_sha256": "96bb603161b9247e4b7fe1591ab05e6999466dcd77be2057929914deca4212be"
+    },
+    {
+      "id": "note-aphid-guide-a032-species-21179-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a032-species-21179-ecology",
+        "insect_id": "species-21179",
+        "note_type": "生態情報",
+        "content": "越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "256",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a032-species-21179-ecology",
+        "insect_id": "species-21179",
+        "note_type": "生態情報",
+        "content": "越夏型の1齢幼虫は葉裏で動かず夏を越し、秋に発育を再開して無翅形の成虫になる。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "256",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-017.jpg",
+          "sha256": "3808504e76f98fbb2a554db1ce7291f99bd57adc2a6b26b82ae572fcff20f2a5"
+        }
+      ],
+      "source_page": "256",
+      "source_evidence": {
+        "id": "note-aphid-guide-a032-species-21179-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a032-species-21179-ecology",
+          "insect_id": "species-21179",
+          "note_type": "生態情報",
+          "content": "越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "256",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a032-species-21179-ecology",
+          "insect_id": "species-21179",
+          "note_type": "生態情報",
+          "content": "越夏型の1齢幼虫は葉裏で動かず夏を越し、秋に発育を再開して無翅形の成虫になる。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "256",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-aphid-guide-a032-species-21179-ecology",
+          "insect_id": "species-21179",
+          "note_type": "生態情報",
+          "content": "越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "256",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "256",
+        "source_image": [
+          "/tmp/prey-aphid511/p-017.jpg"
+        ],
+        "image_sha256": [
+          "3808504e76f98fbb2a554db1ce7291f99bd57adc2a6b26b82ae572fcff20f2a5"
+        ],
+        "disposition": "candidate",
+        "reason": "モミジニタイケアブラムシ、原画像越夏形は1齢幼虫で秋発育再開し無翅形になる。齢限定を復元"
+      },
+      "source_ledger_sha256": "96bb603161b9247e4b7fe1591ab05e6999466dcd77be2057929914deca4212be"
+    },
+    {
+      "id": "note-999958",
+      "before": {
+        "record_id": "note-999958",
+        "insect_id": "species-0907",
+        "note_type": "生態情報",
+        "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "213",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999958",
+        "insect_id": "species-0907",
+        "note_type": "生態情報",
+        "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。幼虫は刺激を受けると音を発する習性があり、つくったシェルター内で蛹化して越冬する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "213",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-073.jpg",
+          "sha256": "09e7c5bf7a1ea5c8f610e54e4eb52085fdcb42b4e5dca47432feaab55719fa36"
+        }
+      ],
+      "source_page": "213",
+      "source_evidence": {
+        "id": "note-999958",
+        "before": {
+          "record_id": "note-999958",
+          "insect_id": "species-0907",
+          "note_type": "生態情報",
+          "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "213",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-999958",
+          "insect_id": "species-0907",
+          "note_type": "生態情報",
+          "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。幼虫は刺激を受けると音を発する習性があり、つくったシェルター内で蛹化して越冬する。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "213",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-999958",
+          "insect_id": "species-0907",
+          "note_type": "生態情報",
+          "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "213",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "213",
+        "source_image": [
+          "/tmp/atlas07_c/qa-std3cmp-073.jpg"
+        ],
+        "image_sha256": [
+          "09e7c5bf7a1ea5c8f610e54e4eb52085fdcb42b4e5dca47432feaab55719fa36"
+        ],
+        "disposition": "candidate",
+        "reason": "ミヤマメスコバネキバガ5月幼虫、二葉重ね巣、原典刺激時発音・シェルター内蛹化越冬を明示。他noteに未記載なので生活史・行動の具体的補足"
+      },
+      "source_ledger_sha256": "eb44f7b46d1cc86169451119ce13526f3edb511771a66766822fd2f3d23ac93a"
+    },
+    {
+      "id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+      "before": {
+        "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+        "insect_id": "species-2107",
+        "note_type": "生態情報",
+        "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+        "reference": "日本のハマキガ2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+        "insect_id": "species-2107",
+        "note_type": "生態情報",
+        "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。巣は葉の表側では絹糸で造られたテント状、裏側では長い円錐形状である。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+        "reference": "日本のハマキガ2",
+        "page": "44",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cH2/p-45.jpg",
+          "sha256": "e2a113e1d51509a5b4be8aff492d2b0d0884826efbe5f60945af09105eafa57b"
+        }
+      ],
+      "source_page": "44",
+      "source_evidence": {
+        "id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+        "before": {
+          "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+          "insect_id": "species-2107",
+          "note_type": "生態情報",
+          "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+          "reference": "日本のハマキガ2",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+          "insect_id": "species-2107",
+          "note_type": "生態情報",
+          "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。巣は葉の表側では絹糸で造られたテント状、裏側では長い円錐形状である。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+          "reference": "日本のハマキガ2",
+          "page": "",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+          "insect_id": "species-2107",
+          "note_type": "生態情報",
+          "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+          "reference": "日本のハマキガ2",
+          "page": "",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "44",
+        "source_image": [
+          "/tmp/cH2/p-45.jpg"
+        ],
+        "image_sha256": [
+          "e2a113e1d51509a5b4be8aff492d2b0d0884826efbe5f60945af09105eafa57b"
+        ],
+        "disposition": "candidate",
+        "reason": "p44 species85 distinctive tent/cone morphology omitted; not generic addition."
+      },
+      "source_ledger_sha256": "5cd45d62da58a25cb7beaa82a35d625403c08ffcf761d4e76e2e8beb27ba05a1"
+    },
+    {
+      "id": "note-1000703",
+      "before": {
+        "record_id": "note-1000703",
+        "insect_id": "species-2290",
+        "note_type": "生態情報",
+        "content": "幼虫はアキノキリンソウなどの下葉を巻く",
+        "reference": "日本のハマキガ1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000703",
+        "insect_id": "species-2290",
+        "note_type": "生態情報",
+        "content": "幼虫はアキノキリンソウなどの下葉を巻く。原典では寄主植物は国内未確認で、アキノキリンソウはヨーロッパの記録とされている。",
+        "reference": "日本のハマキガ1",
+        "page": "57",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cH1/p-058.jpg",
+          "sha256": "364ea29cf6064dacef24ba6e4d9df4cd49e7e9e31502008a14c4e91f752209f2"
+        }
+      ],
+      "source_page": "57",
+      "source_evidence": {
+        "id": "note-1000703",
+        "before": {
+          "record_id": "note-1000703",
+          "insect_id": "species-2290",
+          "note_type": "生態情報",
+          "content": "幼虫はアキノキリンソウなどの下葉を巻く",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1000703",
+          "insect_id": "species-2290",
+          "note_type": "生態情報",
+          "content": "幼虫はアキノキリンソウなどの下葉を巻く。原典では寄主植物は国内未確認で、アキノキリンソウはヨーロッパの記録とされている。",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1000703",
+          "insect_id": "species-2290",
+          "note_type": "生態情報",
+          "content": "幼虫はアキノキリンソウなどの下葉を巻く",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "57",
+        "source_image": [
+          "/tmp/cH1/p-058.jpg"
+        ],
+        "image_sha256": [
+          "364ea29cf6064dacef24ba6e4d9df4cd49e7e9e31502008a14c4e91f752209f2"
+        ],
+        "disposition": "candidate",
+        "reason": "p57 Eriopsela quadrana host heading domestic unknown and Europe Solidago; retain original ecology but explicit geographical scope."
+      },
+      "source_ledger_sha256": "5cd45d62da58a25cb7beaa82a35d625403c08ffcf761d4e76e2e8beb27ba05a1"
+    },
+    {
+      "id": "note-aphid-guide-a093-species-23114-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a093-species-23114-ecology",
+        "insect_id": "species-23114",
+        "note_type": "生態情報",
+        "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "317",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a093-species-23114-ecology",
+        "insect_id": "species-23114",
+        "note_type": "生態情報",
+        "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。巻葉は変色しない。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "317",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-047.jpg",
+          "sha256": "9360846a27743120d73ca3e581bd5ca8386d6bd15cc826e6cd43bbf7d1fb1f15"
+        }
+      ],
+      "source_page": "317",
+      "source_evidence": {
+        "id": "note-aphid-guide-a093-species-23114-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a093-species-23114-ecology",
+          "insect_id": "species-23114",
+          "note_type": "生態情報",
+          "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "317",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a093-species-23114-ecology",
+          "insect_id": "species-23114",
+          "note_type": "生態情報",
+          "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。巻葉は変色しない。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "317",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "317",
+        "source_image": [
+          "/tmp/prey-aphid511/p-047.jpg"
+        ],
+        "image_sha256": [
+          "9360846a27743120d73ca3e581bd5ca8386d6bd15cc826e6cd43bbf7d1fb1f15"
+        ],
+        "disposition": "candidate",
+        "reason": "原典p317の巻葉診断条件「葉は変色することはなく」を確保。"
+      },
+      "source_ledger_sha256": "66a64a04ae687e0ba4552f97e3262ac8bc1687e226c4400077560fbb471d2bec"
+    },
+    {
+      "id": "note-1000084",
+      "before": {
+        "record_id": "note-1000084",
+        "insect_id": "species-20962",
+        "note_type": "生態情報",
+        "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に枝へ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000084",
+        "insect_id": "species-20962",
+        "note_type": "生態情報",
+        "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に2年以上の枝の表皮に1個ずつ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-137.jpg",
+          "sha256": "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        }
+      ],
+      "source_page": "340",
+      "source_evidence": {
+        "id": "note-1000084",
+        "before": {
+          "record_id": "note-1000084",
+          "insect_id": "species-20962",
+          "note_type": "生態情報",
+          "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に枝へ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1000084",
+          "insect_id": "species-20962",
+          "note_type": "生態情報",
+          "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に2年以上の枝の表皮に1個ずつ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "340",
+        "source_image": [
+          "/tmp/atlas07_c/qa-std3cmp-137.jpg"
+        ],
+        "image_sha256": [
+          "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        ],
+        "source_url": null,
+        "modality": "original_visual",
+        "disposition": "candidate",
+        "reason": "p340 スグリコスカシバの年枝年齢と産卵位置/卵数を明示。"
+      },
+      "source_ledger_sha256": "d64639fcac2bef67b24830ac441038fb3b48ad064ab68387bb615a1635850a46"
+    },
+    {
+      "id": "note-aphid-guide-a088-species-21401-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a088-species-21401-ecology",
+        "insect_id": "species-21401",
+        "note_type": "生態情報",
+        "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "312",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a088-species-21401-ecology",
+        "insect_id": "species-21401",
+        "note_type": "生態情報",
+        "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。アリが訪れる。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "312",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-045.jpg",
+          "sha256": "72def53c85e078b6029478bf10e25f9fc76e21f226cd77f289d472e4f19ee0aa"
+        }
+      ],
+      "source_page": "312",
+      "source_evidence": {
+        "id": "note-aphid-guide-a088-species-21401-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a088-species-21401-ecology",
+          "insect_id": "species-21401",
+          "note_type": "生態情報",
+          "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "312",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a088-species-21401-ecology",
+          "insect_id": "species-21401",
+          "note_type": "生態情報",
+          "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。アリが訪れる。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "312",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "312",
+        "source_image": [
+          "/tmp/prey-aphid511/p-045.jpg"
+        ],
+        "image_sha256": [
+          "72def53c85e078b6029478bf10e25f9fc76e21f226cd77f289d472e4f19ee0aa"
+        ],
+        "disposition": "candidate",
+        "reason": "p312 対象種の根ぎわ・根に寄生してアリが訪れると明記。宿主植物や共生強度は推定しない。"
+      },
+      "source_ledger_sha256": "5dcc761760b7597ad7dafbf6becd7b6d30846e292b3344b74cd90f58e96fde13"
+    },
+    {
+      "id": "note-aphid-guide-a110-species-21346-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a110-species-21346-ecology",
+        "insect_id": "species-21346",
+        "note_type": "生態情報",
+        "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "334",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a110-species-21346-ecology",
+        "insect_id": "species-21346",
+        "note_type": "生態情報",
+        "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。コロニーはグミでは大きいが、夏寄主植物ではやや小さい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "334",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-056.jpg",
+          "sha256": "ee3ba0ebfb92b0560a0d76191fa5df0751b8354e0cc0fc0433a549228852c917"
+        }
+      ],
+      "source_page": "334",
+      "source_evidence": {
+        "id": "note-aphid-guide-a110-species-21346-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a110-species-21346-ecology",
+          "insect_id": "species-21346",
+          "note_type": "生態情報",
+          "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "334",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a110-species-21346-ecology",
+          "insect_id": "species-21346",
+          "note_type": "生態情報",
+          "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。コロニーはグミでは大きいが、夏寄主植物ではやや小さい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "334",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "334",
+        "source_image": [
+          "/tmp/prey-aphid511/p-056.jpg"
+        ],
+        "image_sha256": [
+          "ee3ba0ebfb92b0560a0d76191fa5df0751b8354e0cc0fc0433a549228852c917"
+        ],
+        "disposition": "candidate",
+        "reason": "p334 原典の冬夏寄主比較のコロニー規模条件を保持。"
+      },
+      "source_ledger_sha256": "5dcc761760b7597ad7dafbf6becd7b6d30846e292b3344b74cd90f58e96fde13"
+    },
+    {
+      "id": "note-tamamushi-10020-ecology-0512bc7e1900",
+      "before": {
+        "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+        "insect_id": "species-10020",
+        "note_type": "生態情報",
+        "content": "6〜8月にハルニレ高木葉上に見られるが、現在知られる産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+        "insect_id": "species-10020",
+        "note_type": "生態情報",
+        "content": "6〜8月にハルニレ高木葉上に見られるが、原典刊行時に知られていた産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "117",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-05.jpg",
+          "sha256": "4c2781714fcab700b9de613d473679782f32f6155bf6b387c40fb862bd4047a0"
+        }
+      ],
+      "source_page": "117",
+      "source_evidence": {
+        "id": "note-tamamushi-10020-ecology-0512bc7e1900",
+        "before": {
+          "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+          "insect_id": "species-10020",
+          "note_type": "生態情報",
+          "content": "6〜8月にハルニレ高木葉上に見られるが、現在知られる産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+          "insect_id": "species-10020",
+          "note_type": "生態情報",
+          "content": "6〜8月にハルニレ高木葉上に見られるが、原典刊行時に知られていた産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "117",
+        "source_image": [
+          "/tmp/atlas07_c/tama-05.jpg"
+        ],
+        "image_sha256": [
+          "4c2781714fcab700b9de613d473679782f32f6155bf6b387c40fb862bd4047a0"
+        ],
+        "disposition": "candidate",
+        "reason": "同一種原画像標高・採集状況・記載内容一致。10020は現在という時点の明示のみ。"
+      },
+      "source_ledger_sha256": "42ff9f2e59516aba60d9ba8e13e8443f4ef76b66d6fdf8388d04262549b5db38"
+    },
+    {
+      "id": "note-1004726",
+      "before": {
+        "record_id": "note-1004726",
+        "insect_id": "species-3754",
+        "note_type": "生態情報",
+        "content": "多食性で、ソメイヨシノやコナラによく見られる。♀のコーリングは日没後2〜3時間後に起こる。交尾ペアは樹幹の上方に移動する傾向がある。",
+        "reference": "日本の冬尺蛾",
+        "page": "59",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004726",
+        "insect_id": "species-3754",
+        "note_type": "生態情報",
+        "content": "多食性で、ソメイヨシノやコナラ属によく見られる。♀のコーリングは日没後2〜3時間後に起こる。交尾ペアは樹幹の上方に移動する傾向がある。",
+        "reference": "日本の冬尺蛾",
+        "page": "59",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey_fuyu-3.jpg",
+          "sha256": "8dc1784fcf4baea4009d88eb0dd7667a5fe93c9a65c59dc89218acfe20ecea03"
+        }
+      ],
+      "source_page": "59",
+      "source_evidence": "Direct original exact p59, シモフリトゲエダシャク幼虫欄、コナラ属. Root approved exact content only."
+    },
+    {
+      "id": "note-aphid-guide-a204-species-21193-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a204-species-21193-ecology",
+        "insect_id": "species-21193",
+        "note_type": "生態情報",
+        "content": "西日本に広く分布し、初夏にツブラジイ等の新梢小枝へ大きなコロニーをつくる。 枝に寄生し、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "430",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a204-species-21193-ecology",
+        "insect_id": "species-21193",
+        "note_type": "生態情報",
+        "content": "西日本に広く分布し、初夏にツブラジイの新梢の小枝に大きなコロニーを形成するのが見られる。 枝に寄生し、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "430",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-104.jpg",
+          "sha256": "744dc54fd5f6f64e308cd1a6a25b56d17c16a989492cd77f4437ca51983441e1"
+        }
+      ],
+      "source_page": "430",
+      "source_evidence": "Independently visual-read #204 Eutrichosiphum pasaniae: initial summer colonies specifically ツブラジイ, actual host table separately lists ツブラジイ、アカガシ、コナラ; all host data preserved.",
+      "source_ledger_sha256": null
+    },
+    {
+      "id": "note-999703",
+      "before": {
+        "record_id": "note-999703",
+        "insect_id": "species-0795",
+        "note_type": "生態情報",
+        "content": "長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月中旬の採集記録もある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "187",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999703",
+        "insect_id": "species-0795",
+        "note_type": "生態情報",
+        "content": "長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月上～中旬の採集記録もある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "187",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "187",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-060.jpg",
+          "sha256": "385eaa536eedbf5b44aa332fce157ae629130e407a2e502b2bb1335702c17f37"
+        }
+      ],
+      "source_evidence": "Actual p187 Leucoptera ermolaevi larval specimen line 5月上中旬, 7月中旬から8月上旬."
+    }
+  ],
+  "note_sha": "34e048a2c192c44346bb5def6d08187fa41270f758d9d74a87792255313bc43d",
+  "before_sha256": "34e048a2c192c44346bb5def6d08187fa41270f758d9d74a87792255313bc43d",
+  "after_sha256": "b6e36aedb7eb2a95c2d161f37c6fc02b62905a6c41e744f507c290291dc788ec",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "id": "note-1001652",
+      "before": {
+        "record_id": "note-1001652",
+        "insect_id": "species-3893",
+        "note_type": "生態情報",
+        "content": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "205",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001652",
+        "insect_id": "species-3893",
+        "note_type": "生態情報",
+        "content": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。イボタノキの細枝や、その周辺のクモの糸に列状の卵塊として産卵する例も観察されている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "205",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-048.jpg",
+          "sha256": "6a8c61dbaa5ee3863f5ffb620a8f0244de8e108798290a21c9d0c7529f746156"
+        }
+      ],
+      "source_page": "205",
+      "source_evidence": {
+        "record_id": "note-1001652",
+        "current": {
+          "record_id": "note-1001652",
+          "insect_id": "species-3893",
+          "note_type": "生態情報",
+          "content": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "205",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/cI/p-048.jpg"
+        ],
+        "page": "205",
+        "sha256": [
+          "6a8c61dbaa5ee3863f5ffb620a8f0244de8e108798290a21c9d0c7529f746156"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。イボタノキの細枝や、その周辺のクモの糸に列状の卵塊として産卵する例も観察されている。"
+      },
+      "source_ledger_sha256": "c3cbc17af8269d50e6dc09869e738e70a1c942734e78e304b3fca6f8279683b5",
+      "beforeRaw": "note-1001652,species-3893,生態情報,幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。,日本産蛾類標準図鑑1,205,\r\n",
+      "afterRaw": "note-1001652,species-3893,生態情報,幼虫は食樹の葉裏に張った糸の上で生活し、越冬する。産卵と蛹化も葉裏の糸の上で行われる。イボタノキの細枝や、その周辺のクモの糸に列状の卵塊として産卵する例も観察されている。,日本産蛾類標準図鑑1,205,\r\n",
+      "original_line_index": 2051
+    },
+    {
+      "id": "note-1004717",
+      "before": {
+        "record_id": "note-1004717",
+        "insect_id": "species-3745",
+        "note_type": "生態情報",
+        "content": "比較的広食性。飼育時、孵化幼虫はシダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+        "reference": "日本の冬尺蛾",
+        "page": "54",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004717",
+        "insect_id": "species-3745",
+        "note_type": "生態情報",
+        "content": "比較的広食性。飼育時、孵化幼虫はケヤキで飼育され、シダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+        "reference": "日本の冬尺蛾",
+        "page": "54",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey_fuyu-1.jpg",
+          "sha256": "7c15daf6663e68bb0e4620c32c5c7dcbf66d83b4978329e0247b8ad998bee7ce"
+        }
+      ],
+      "source_page": "54",
+      "source_evidence": {
+        "record_id": "note-1004717",
+        "current": {
+          "record_id": "note-1004717",
+          "insect_id": "species-3745",
+          "note_type": "生態情報",
+          "content": "比較的広食性。飼育時、孵化幼虫はシダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。",
+          "reference": "日本の冬尺蛾",
+          "page": "54",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/prey_fuyu-1.jpg"
+        ],
+        "page": "54",
+        "sha256": [
+          "7c15daf6663e68bb0e4620c32c5c7dcbf66d83b4978329e0247b8ad998bee7ce"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "比較的広食性。飼育時、孵化幼虫はケヤキで飼育され、シダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。"
+      },
+      "source_ledger_sha256": "c3cbc17af8269d50e6dc09869e738e70a1c942734e78e304b3fca6f8279683b5",
+      "beforeRaw": "note-1004717,species-3745,生態情報,比較的広食性。飼育時、孵化幼虫はシダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。,日本の冬尺蛾,54,\r\n",
+      "afterRaw": "note-1004717,species-3745,生態情報,比較的広食性。飼育時、孵化幼虫はケヤキで飼育され、シダレヤナギとソメイヨシノには食いつきが悪かった。配偶行動は日没後比較的早い時間に生じる。産卵は樹皮下に産みつける。,日本の冬尺蛾,54,\r\n",
+      "original_line_index": 5664
+    },
+    {
+      "id": "note-000249",
+      "before": {
+        "record_id": "note-000249",
+        "insect_id": "species-20298",
+        "note_type": "生態情報",
+        "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "170",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-000249",
+        "insect_id": "species-20298",
+        "note_type": "生態情報",
+        "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。 4齢幼虫はシワクシケアリの巣に運ばれ、その幼虫を食べて成育する。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "170",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cButterHi/p-087.jpg",
+          "sha256": "4369a35b2c5c72e90c88703e35f4caea5530ed27af771594edc40d5994e04fc0"
+        }
+      ],
+      "source_page": "170",
+      "source_evidence": {
+        "id": "note-000249",
+        "before": {
+          "record_id": "note-000249",
+          "insect_id": "species-20298",
+          "note_type": "生態情報",
+          "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "170",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-000249",
+          "insect_id": "species-20298",
+          "note_type": "生態情報",
+          "content": "幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。 4齢幼虫はシワクシケアリの巣に運ばれ、その幼虫を食べて成育する。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "170",
+          "year": ""
+        },
+        "source_image": "/tmp/cButterHi/p-087.jpg",
+        "image_sha256": "4369a35b2c5c72e90c88703e35f4caea5530ed27af771594edc40d5994e04fc0",
+        "source_page": "170",
+        "disposition": "candidate",
+        "reason": "4齢幼虫はシワクシケアリ巣に運ばれ、アリ幼虫を食べて成育。現記述では単に宿主とあり、実際の動物食と齢を補足。"
+      },
+      "source_ledger_sha256": "4f6311e3a8cb0941fcb8a1bedbe6bcdb9212cd311794229dfc7be1e08f58918c",
+      "beforeRaw": "note-000249,species-20298,生態情報,幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。,日本産蝶類標準図鑑,170,\r\n",
+      "afterRaw": "note-000249,species-20298,生態情報,幼虫期前半の食草はシソ科のカメバヒキオコシ・クロバナヒキオコシの花穂。オオゴマシジミの宿主となるアリは、シワクシケアリ。 4齢幼虫はシワクシケアリの巣に運ばれ、その幼虫を食べて成育する。,日本産蝶類標準図鑑,170,\r\n",
+      "original_line_index": 360
+    },
+    {
+      "id": "note-aphid-guide-a166-species-21240-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a166-species-21240-ecology",
+        "insect_id": "species-21240",
+        "note_type": "生態情報",
+        "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れたコロニーは土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "391",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a166-species-21240-ecology",
+        "insect_id": "species-21240",
+        "note_type": "生態情報",
+        "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れ、地ぎわの個体は土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "391",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-084.jpg",
+          "sha256": "5c7ee30844480e7f22a8d753800ff1462c57f94d7d699156247914d127422948"
+        }
+      ],
+      "source_page": "391",
+      "source_evidence": {
+        "id": "note-aphid-guide-a166-species-21240-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a166-species-21240-ecology",
+          "insect_id": "species-21240",
+          "note_type": "生態情報",
+          "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れたコロニーは土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "391",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a166-species-21240-ecology",
+          "insect_id": "species-21240",
+          "note_type": "生態情報",
+          "content": "北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れ、地ぎわの個体は土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "391",
+          "year": ""
+        },
+        "source_image": "/tmp/prey-aphid511/p-084.jpg",
+        "image_sha256": "5c7ee30844480e7f22a8d753800ff1462c57f94d7d699156247914d127422948",
+        "source_page": "391",
+        "disposition": "candidate",
+        "reason": "原典は土で覆う対象を地ぎわに限定。地上部葉裏のコロニーまで含めない。"
+      },
+      "source_ledger_sha256": "4f6311e3a8cb0941fcb8a1bedbe6bcdb9212cd311794229dfc7be1e08f58918c",
+      "beforeRaw": "note-aphid-guide-a166-species-21240-ecology,species-21240,生態情報,北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れたコロニーは土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。,日本原色アブラムシ図鑑,391,\r\n",
+      "afterRaw": "note-aphid-guide-a166-species-21240-ecology,species-21240,生態情報,北米でイチゴ害虫として知られ、日本では卵態で越冬する。アリが訪れ、地ぎわの個体は土で覆われることが多い。 根ぎわの茎、葉柄に多く、大きいコロニーでは地上部の葉裏にも寄生する。,日本原色アブラムシ図鑑,391,\r\n",
+      "original_line_index": 7836
+    },
+    {
+      "id": "note-1003412",
+      "before": {
+        "record_id": "note-1003412",
+        "insect_id": "species-20440",
+        "note_type": "生態情報",
+        "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "400",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003412",
+        "insect_id": "species-20440",
+        "note_type": "生態情報",
+        "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパでは、多食性にもかかわらず、ラン科の花を食べた幼虫が他の食草を拒否するようになるという。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "400",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cII/142.jpg",
+          "sha256": "95ceb4b92f51b5cf8a01563442205253dc12fa165906403be00bec8361fc35a7"
+        }
+      ],
+      "source_page": "400",
+      "source_evidence": {
+        "id": "note-1003412",
+        "before": {
+          "record_id": "note-1003412",
+          "insect_id": "species-20440",
+          "note_type": "生態情報",
+          "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "400",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1003412",
+          "insect_id": "species-20440",
+          "note_type": "生態情報",
+          "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパでは、多食性にもかかわらず、ラン科の花を食べた幼虫が他の食草を拒否するようになるという。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "400",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1003412",
+          "insect_id": "species-20440",
+          "note_type": "生態情報",
+          "content": "北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "400",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_image": "/tmp/cII/142.jpg",
+        "image_sha256": "95ceb4b92f51b5cf8a01563442205253dc12fa165906403be00bec8361fc35a7",
+        "source_page": "400",
+        "disposition": "candidate",
+        "reason": "ネムロウスモンヤガ、ラン科食後他食草拒否は原典で多食性にもかかわらずと明記、feeding specialization誤読防止。"
+      },
+      "source_ledger_sha256": "3a9af65ca9c37cd4b4dde2447316a93c59298d12f00f9e475ac222e1a35c0b42",
+      "beforeRaw": "note-1003412,species-20440,生態情報,北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパではラン科の花を食べた幼虫が、他の食草を拒否することがあるという。,日本産蛾類標準図鑑2,400,\r\n",
+      "afterRaw": "note-1003412,species-20440,生態情報,北海道の寒冷地の湿原のみに産するが、個体は少ない。幼虫は7月に終齢となり、土中で蛹化して越夏・越冬する。ヨーロッパでは、多食性にもかかわらず、ラン科の花を食べた幼虫が他の食草を拒否するようになるという。,日本産蛾類標準図鑑2,400,\r\n",
+      "original_line_index": 366
+    },
+    {
+      "id": "note-aphid-guide-a194-species-21290-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a194-species-21290-ecology",
+        "insect_id": "species-21290",
+        "note_type": "生態情報",
+        "content": "ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "420",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a194-species-21290-ecology",
+        "insect_id": "species-21290",
+        "note_type": "生態情報",
+        "content": "原典本文ではミカン属のみに寄生するとされ、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "420",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-099.jpg",
+          "sha256": "7ed95b54ceb7bab3dac2f775bcdecf9eae260e55efa452e125564a263549075b"
+        }
+      ],
+      "source_page": "420",
+      "source_evidence": {
+        "id": "note-aphid-guide-a194-species-21290-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a194-species-21290-ecology",
+          "insect_id": "species-21290",
+          "note_type": "生態情報",
+          "content": "ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "420",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a194-species-21290-ecology",
+          "insect_id": "species-21290",
+          "note_type": "生態情報",
+          "content": "原典本文ではミカン属のみに寄生するとされ、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "420",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-aphid-guide-a194-species-21290-ecology",
+          "insect_id": "species-21290",
+          "note_type": "生態情報",
+          "content": "ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "420",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_image": "/tmp/prey-aphid511/p-099.jpg",
+        "image_sha256": "7ed95b54ceb7bab3dac2f775bcdecf9eae260e55efa452e125564a263549075b",
+        "source_page": "420",
+        "disposition": "candidate",
+        "reason": "原典本文Citrusのみ、独立寄主欄ミカン類ほか。本文の見解と限定して独自絶対化を避ける。"
+      },
+      "source_ledger_sha256": "3a9af65ca9c37cd4b4dde2447316a93c59298d12f00f9e475ac222e1a35c0b42",
+      "beforeRaw": "note-aphid-guide-a194-species-21290-ecology,species-21290,生態情報,ミカン属だけに寄生し、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。,日本原色アブラムシ図鑑,420,\r\n",
+      "afterRaw": "note-aphid-guide-a194-species-21290-ecology,species-21290,生態情報,原典本文ではミカン属のみに寄生するとされ、世界に広く分布する主要なミカン害虫である。 新梢の茎、葉裏に多く、コロニーは大きい。,日本原色アブラムシ図鑑,420,\r\n",
+      "original_line_index": 7863
+    },
+    {
+      "id": "note-1005450",
+      "before": {
+        "record_id": "note-1005450",
+        "insect_id": "species-4394",
+        "note_type": "生態情報",
+        "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "310",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005450",
+        "insect_id": "species-4394",
+        "note_type": "生態情報",
+        "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、原典刊行時点では、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "310",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-101.jpg",
+          "sha256": "4ded6e69d21cc62261956cc210bc2fa73daf85dbc34ce913487342c472246bba"
+        }
+      ],
+      "source_page": "310",
+      "source_evidence": {
+        "id": "note-1005450",
+        "before": {
+          "record_id": "note-1005450",
+          "insect_id": "species-4394",
+          "note_type": "生態情報",
+          "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "310",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1005450",
+          "insect_id": "species-4394",
+          "note_type": "生態情報",
+          "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、原典刊行時点では、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "310",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1005450",
+          "insect_id": "species-4394",
+          "note_type": "生態情報",
+          "content": "本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "310",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_image": [
+          "/tmp/cI/p-101.jpg"
+        ],
+        "image_sha256": [
+          "4ded6e69d21cc62261956cc210bc2fa73daf85dbc34ce913487342c472246bba"
+        ],
+        "source_page": "310",
+        "disposition": "candidate",
+        "reason": "野外成虫唯一1♀は図鑑刊行時点の記録。現時点の唯一記録との混同防止"
+      },
+      "source_ledger_sha256": "eac7cb24a5a1350f90f2096ddb4ddf1d912f4a13c93e9d07d56f68e3906663f7",
+      "beforeRaw": "note-1005450,species-4394,生態情報,本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。,日本産蛾類標準図鑑1,310,\r\n",
+      "afterRaw": "note-1005450,species-4394,生態情報,本種は幼虫を飼育・羽化させた標本によって記載されたもので、それ以降も幼虫は採集されているが、原典刊行時点では、野外で成虫が採集された記録は石垣島の1♀だけである。くわしい周年経過は不明。,日本産蛾類標準図鑑1,310,\r\n",
+      "original_line_index": 6145
+    },
+    {
+      "id": "note-aphid-guide-a213-species-20981-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a213-species-20981-ecology",
+        "insect_id": "species-20981",
+        "note_type": "生態情報",
+        "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "439",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a213-species-20981-ecology",
+        "insect_id": "species-20981",
+        "note_type": "生態情報",
+        "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多い。原典では、本種を含む群の生態的特徴として有翅形の出現期間が短いことが挙げられている。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "439",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-108.jpg",
+          "sha256": "4ee5fa16d57a77e45a83f507899abb562397be54f179655d1f79705deac6a6c9"
+        }
+      ],
+      "source_page": "439",
+      "source_evidence": {
+        "id": "note-aphid-guide-a213-species-20981-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a213-species-20981-ecology",
+          "insect_id": "species-20981",
+          "note_type": "生態情報",
+          "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "439",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a213-species-20981-ecology",
+          "insect_id": "species-20981",
+          "note_type": "生態情報",
+          "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多い。原典では、本種を含む群の生態的特徴として有翅形の出現期間が短いことが挙げられている。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "439",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "pinned_raw": {
+          "record_id": "note-aphid-guide-a213-species-20981-ecology",
+          "insect_id": "species-20981",
+          "note_type": "生態情報",
+          "content": "東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "439",
+          "year": ""
+        },
+        "source_page": "439",
+        "source_image": [
+          "/tmp/prey-aphid511/p-108.jpg"
+        ],
+        "image_sha256": [
+          "4ee5fa16d57a77e45a83f507899abb562397be54f179655d1f79705deac6a6c9"
+        ],
+        "disposition": "candidate",
+        "reason": "原典で有翅形出現期短いことは本種の含まれる群の生態的特徴として記述。種単独確認と区別"
+      },
+      "source_ledger_sha256": "ff1d92609d810c47a465b32f0dd8f464c9cf0a6340ab3733b243dd28494adbcd",
+      "beforeRaw": "note-aphid-guide-a213-species-20981-ecology,species-20981,生態情報,東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多く、有翅形の出現期間は短い。,日本原色アブラムシ図鑑,439,\r\n",
+      "afterRaw": "note-aphid-guide-a213-species-20981-ecology,species-20981,生態情報,東南アジアに分布するサトウキビの害虫で、日本ではススキに多い。葉裏に大きなコロニーを形成することが多い。原典では、本種を含む群の生態的特徴として有翅形の出現期間が短いことが挙げられている。,日本原色アブラムシ図鑑,439,\r\n",
+      "original_line_index": 7883
+    },
+    {
+      "id": "note-1004983",
+      "before": {
+        "record_id": "note-1004983",
+        "insect_id": "species-20333",
+        "note_type": "出現時期",
+        "content": "日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "214-215",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004983",
+        "insect_id": "species-20333",
+        "note_type": "出現時期",
+        "content": "日本西南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+        "reference": "日本産蝶類標準図鑑",
+        "page": "214-215",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cButterHi/p-109.jpg",
+          "sha256": "65ad26611d0b2a0905d25ee4f6ff34adb79ff080bc854d5b2d92148865ffb41b"
+        }
+      ],
+      "source_page": "214-215",
+      "source_evidence": {
+        "id": "note-1004983",
+        "before": {
+          "record_id": "note-1004983",
+          "insect_id": "species-20333",
+          "note_type": "出現時期",
+          "content": "日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "214-215",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1004983",
+          "insect_id": "species-20333",
+          "note_type": "出現時期",
+          "content": "日本西南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "214-215",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1004983",
+          "insect_id": "species-20333",
+          "note_type": "出現時期",
+          "content": "日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "214-215",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "214-215",
+        "source_image": [
+          "/tmp/cButterHi/p-109.jpg"
+        ],
+        "image_sha256": [
+          "65ad26611d0b2a0905d25ee4f6ff34adb79ff080bc854d5b2d92148865ffb41b"
+        ],
+        "disposition": "candidate",
+        "reason": "クモガタヒョウモン原典日本西南部の暖地5月上中旬、北海道西南部6月中旬–7月下旬および8月下旬–10月上旬、寒冷地7月夏眠なし報告"
+      },
+      "source_ledger_sha256": "96bb603161b9247e4b7fe1591ab05e6999466dcd77be2057929914deca4212be",
+      "beforeRaw": "note-1004983,species-20333,出現時期,日本南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。,日本産蝶類標準図鑑,214-215,\r\n",
+      "afterRaw": "note-1004983,species-20333,出現時期,日本西南部の暖地では5月上旬〜中旬から出現し、夏眠後の秋に再び飛ぶ。北海道西南部では6月中旬〜7月下旬と8月下旬〜10月上旬に見られる。さらに寒冷な地域では7月から出現し、夏眠しないという報告もある。,日本産蝶類標準図鑑,214-215,\r\n",
+      "original_line_index": 5845
+    },
+    {
+      "id": "note-aphid-guide-a032-species-21179-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a032-species-21179-ecology",
+        "insect_id": "species-21179",
+        "note_type": "生態情報",
+        "content": "越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "256",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a032-species-21179-ecology",
+        "insect_id": "species-21179",
+        "note_type": "生態情報",
+        "content": "越夏型の1齢幼虫は葉裏で動かず夏を越し、秋に発育を再開して無翅形の成虫になる。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "256",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-017.jpg",
+          "sha256": "3808504e76f98fbb2a554db1ce7291f99bd57adc2a6b26b82ae572fcff20f2a5"
+        }
+      ],
+      "source_page": "256",
+      "source_evidence": {
+        "id": "note-aphid-guide-a032-species-21179-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a032-species-21179-ecology",
+          "insect_id": "species-21179",
+          "note_type": "生態情報",
+          "content": "越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "256",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a032-species-21179-ecology",
+          "insect_id": "species-21179",
+          "note_type": "生態情報",
+          "content": "越夏型の1齢幼虫は葉裏で動かず夏を越し、秋に発育を再開して無翅形の成虫になる。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "256",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-aphid-guide-a032-species-21179-ecology",
+          "insect_id": "species-21179",
+          "note_type": "生態情報",
+          "content": "越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "256",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "256",
+        "source_image": [
+          "/tmp/prey-aphid511/p-017.jpg"
+        ],
+        "image_sha256": [
+          "3808504e76f98fbb2a554db1ce7291f99bd57adc2a6b26b82ae572fcff20f2a5"
+        ],
+        "disposition": "candidate",
+        "reason": "モミジニタイケアブラムシ、原画像越夏形は1齢幼虫で秋発育再開し無翅形になる。齢限定を復元"
+      },
+      "source_ledger_sha256": "96bb603161b9247e4b7fe1591ab05e6999466dcd77be2057929914deca4212be",
+      "beforeRaw": "note-aphid-guide-a032-species-21179-ecology,species-21179,生態情報,越夏型幼虫は葉裏で動かず夏を越して秋に発育を再開する。,日本原色アブラムシ図鑑,256,\r\n",
+      "afterRaw": "note-aphid-guide-a032-species-21179-ecology,species-21179,生態情報,越夏型の1齢幼虫は葉裏で動かず夏を越し、秋に発育を再開して無翅形の成虫になる。,日本原色アブラムシ図鑑,256,\r\n",
+      "original_line_index": 7698
+    },
+    {
+      "id": "note-999958",
+      "before": {
+        "record_id": "note-999958",
+        "insect_id": "species-0907",
+        "note_type": "生態情報",
+        "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "213",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999958",
+        "insect_id": "species-0907",
+        "note_type": "生態情報",
+        "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。幼虫は刺激を受けると音を発する習性があり、つくったシェルター内で蛹化して越冬する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "213",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-073.jpg",
+          "sha256": "09e7c5bf7a1ea5c8f610e54e4eb52085fdcb42b4e5dca47432feaab55719fa36"
+        }
+      ],
+      "source_page": "213",
+      "source_evidence": {
+        "id": "note-999958",
+        "before": {
+          "record_id": "note-999958",
+          "insect_id": "species-0907",
+          "note_type": "生態情報",
+          "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "213",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-999958",
+          "insect_id": "species-0907",
+          "note_type": "生態情報",
+          "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。幼虫は刺激を受けると音を発する習性があり、つくったシェルター内で蛹化して越冬する。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "213",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-999958",
+          "insect_id": "species-0907",
+          "note_type": "生態情報",
+          "content": "幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "213",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "213",
+        "source_image": [
+          "/tmp/atlas07_c/qa-std3cmp-073.jpg"
+        ],
+        "image_sha256": [
+          "09e7c5bf7a1ea5c8f610e54e4eb52085fdcb42b4e5dca47432feaab55719fa36"
+        ],
+        "disposition": "candidate",
+        "reason": "ミヤマメスコバネキバガ5月幼虫、二葉重ね巣、原典刺激時発音・シェルター内蛹化越冬を明示。他noteに未記載なので生活史・行動の具体的補足"
+      },
+      "source_ledger_sha256": "eb44f7b46d1cc86169451119ce13526f3edb511771a66766822fd2f3d23ac93a",
+      "beforeRaw": "note-999958,species-0907,生態情報,幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。,日本産蛾類標準図鑑3,213,\r\n",
+      "afterRaw": "note-999958,species-0907,生態情報,幼虫は5月に現れ、寄主植物の葉を2枚重ね合わせてシェルターをつくる。幼虫は刺激を受けると音を発する習性があり、つくったシェルター内で蛹化して越冬する。,日本産蛾類標準図鑑3,213,\r\n",
+      "original_line_index": 5452
+    },
+    {
+      "id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+      "before": {
+        "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+        "insect_id": "species-2107",
+        "note_type": "生態情報",
+        "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+        "reference": "日本のハマキガ2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+        "insect_id": "species-2107",
+        "note_type": "生態情報",
+        "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。巣は葉の表側では絹糸で造られたテント状、裏側では長い円錐形状である。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+        "reference": "日本のハマキガ2",
+        "page": "44",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cH2/p-45.jpg",
+          "sha256": "e2a113e1d51509a5b4be8aff492d2b0d0884826efbe5f60945af09105eafa57b"
+        }
+      ],
+      "source_page": "44",
+      "source_evidence": {
+        "id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+        "before": {
+          "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+          "insect_id": "species-2107",
+          "note_type": "生態情報",
+          "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+          "reference": "日本のハマキガ2",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+          "insect_id": "species-2107",
+          "note_type": "生態情報",
+          "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。巣は葉の表側では絹糸で造られたテント状、裏側では長い円錐形状である。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+          "reference": "日本のハマキガ2",
+          "page": "",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-hamakiga2-2107-ecology-a5c1bb75fd65",
+          "insect_id": "species-2107",
+          "note_type": "生態情報",
+          "content": "幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。",
+          "reference": "日本のハマキガ2",
+          "page": "",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "44",
+        "source_image": [
+          "/tmp/cH2/p-45.jpg"
+        ],
+        "image_sha256": [
+          "e2a113e1d51509a5b4be8aff492d2b0d0884826efbe5f60945af09105eafa57b"
+        ],
+        "disposition": "candidate",
+        "reason": "p44 species85 distinctive tent/cone morphology omitted; not generic addition."
+      },
+      "source_ledger_sha256": "5cd45d62da58a25cb7beaa82a35d625403c08ffcf761d4e76e2e8beb27ba05a1",
+      "beforeRaw": "note-hamakiga2-2107-ecology-a5c1bb75fd65,species-2107,生態情報,幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。近畿地方では幼虫で越冬、岩手県では蛹越冬。,日本のハマキガ2,,\r\n",
+      "afterRaw": "note-hamakiga2-2107-ecology-a5c1bb75fd65,species-2107,生態情報,幼虫は葉の裏表に貫通した巣を造り中に潜みながら、葉の表を摂食する。巣は葉の表側では絹糸で造られたテント状、裏側では長い円錐形状である。近畿地方では幼虫で越冬、岩手県では蛹越冬。,日本のハマキガ2,44,\r\n",
+      "original_line_index": 589
+    },
+    {
+      "id": "note-1000703",
+      "before": {
+        "record_id": "note-1000703",
+        "insect_id": "species-2290",
+        "note_type": "生態情報",
+        "content": "幼虫はアキノキリンソウなどの下葉を巻く",
+        "reference": "日本のハマキガ1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000703",
+        "insect_id": "species-2290",
+        "note_type": "生態情報",
+        "content": "幼虫はアキノキリンソウなどの下葉を巻く。原典では寄主植物は国内未確認で、アキノキリンソウはヨーロッパの記録とされている。",
+        "reference": "日本のハマキガ1",
+        "page": "57",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cH1/p-058.jpg",
+          "sha256": "364ea29cf6064dacef24ba6e4d9df4cd49e7e9e31502008a14c4e91f752209f2"
+        }
+      ],
+      "source_page": "57",
+      "source_evidence": {
+        "id": "note-1000703",
+        "before": {
+          "record_id": "note-1000703",
+          "insect_id": "species-2290",
+          "note_type": "生態情報",
+          "content": "幼虫はアキノキリンソウなどの下葉を巻く",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1000703",
+          "insect_id": "species-2290",
+          "note_type": "生態情報",
+          "content": "幼虫はアキノキリンソウなどの下葉を巻く。原典では寄主植物は国内未確認で、アキノキリンソウはヨーロッパの記録とされている。",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        "pinned_raw": {
+          "record_id": "note-1000703",
+          "insect_id": "species-2290",
+          "note_type": "生態情報",
+          "content": "幼虫はアキノキリンソウなどの下葉を巻く",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "57",
+        "source_image": [
+          "/tmp/cH1/p-058.jpg"
+        ],
+        "image_sha256": [
+          "364ea29cf6064dacef24ba6e4d9df4cd49e7e9e31502008a14c4e91f752209f2"
+        ],
+        "disposition": "candidate",
+        "reason": "p57 Eriopsela quadrana host heading domestic unknown and Europe Solidago; retain original ecology but explicit geographical scope."
+      },
+      "source_ledger_sha256": "5cd45d62da58a25cb7beaa82a35d625403c08ffcf761d4e76e2e8beb27ba05a1",
+      "beforeRaw": "note-1000703,species-2290,生態情報,幼虫はアキノキリンソウなどの下葉を巻く,日本のハマキガ1,,\r\n",
+      "afterRaw": "note-1000703,species-2290,生態情報,幼虫はアキノキリンソウなどの下葉を巻く。原典では寄主植物は国内未確認で、アキノキリンソウはヨーロッパの記録とされている。,日本のハマキガ1,57,\r\n",
+      "original_line_index": 1232
+    },
+    {
+      "id": "note-aphid-guide-a093-species-23114-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a093-species-23114-ecology",
+        "insect_id": "species-23114",
+        "note_type": "生態情報",
+        "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "317",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a093-species-23114-ecology",
+        "insect_id": "species-23114",
+        "note_type": "生態情報",
+        "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。巻葉は変色しない。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "317",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-047.jpg",
+          "sha256": "9360846a27743120d73ca3e581bd5ca8386d6bd15cc826e6cd43bbf7d1fb1f15"
+        }
+      ],
+      "source_page": "317",
+      "source_evidence": {
+        "id": "note-aphid-guide-a093-species-23114-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a093-species-23114-ecology",
+          "insect_id": "species-23114",
+          "note_type": "生態情報",
+          "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "317",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a093-species-23114-ecology",
+          "insect_id": "species-23114",
+          "note_type": "生態情報",
+          "content": "春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。巻葉は変色しない。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "317",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "317",
+        "source_image": [
+          "/tmp/prey-aphid511/p-047.jpg"
+        ],
+        "image_sha256": [
+          "9360846a27743120d73ca3e581bd5ca8386d6bd15cc826e6cd43bbf7d1fb1f15"
+        ],
+        "disposition": "candidate",
+        "reason": "原典p317の巻葉診断条件「葉は変色することはなく」を確保。"
+      },
+      "source_ledger_sha256": "66a64a04ae687e0ba4552f97e3262ac8bc1687e226c4400077560fbb471d2bec",
+      "beforeRaw": "note-aphid-guide-a093-species-23114-ecology,species-23114,生態情報,春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。,日本原色アブラムシ図鑑,317,\r\n",
+      "afterRaw": "note-aphid-guide-a093-species-23114-ecology,species-23114,生態情報,春から初夏にヨメナの幼植物の葉表に大きなコロニーを形成し、葉を裏面から表面へ筒状に巻く。巻葉は変色しない。,日本原色アブラムシ図鑑,317,\r\n",
+      "original_line_index": 7761
+    },
+    {
+      "id": "note-1000084",
+      "before": {
+        "record_id": "note-1000084",
+        "insect_id": "species-20962",
+        "note_type": "生態情報",
+        "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に枝へ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000084",
+        "insect_id": "species-20962",
+        "note_type": "生態情報",
+        "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に2年以上の枝の表皮に1個ずつ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-137.jpg",
+          "sha256": "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        }
+      ],
+      "source_page": "340",
+      "source_evidence": {
+        "id": "note-1000084",
+        "before": {
+          "record_id": "note-1000084",
+          "insect_id": "species-20962",
+          "note_type": "生態情報",
+          "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に枝へ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-1000084",
+          "insect_id": "species-20962",
+          "note_type": "生態情報",
+          "content": "北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に2年以上の枝の表皮に1個ずつ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。",
+          "reference": "日本産蛾類標準図鑑3",
+          "page": "340",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "340",
+        "source_image": [
+          "/tmp/atlas07_c/qa-std3cmp-137.jpg"
+        ],
+        "image_sha256": [
+          "ae3cb76f71c626e29a09630e22c637bd56523c4f19ec0a5e6a242327ef8ec8b1"
+        ],
+        "source_url": null,
+        "modality": "original_visual",
+        "disposition": "candidate",
+        "reason": "p340 スグリコスカシバの年枝年齢と産卵位置/卵数を明示。"
+      },
+      "source_ledger_sha256": "d64639fcac2bef67b24830ac441038fb3b48ad064ab68387bb615a1635850a46",
+      "beforeRaw": "note-1000084,species-20962,生態情報,北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に枝へ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。,日本産蛾類標準図鑑3,340,\r\n",
+      "afterRaw": "note-1000084,species-20962,生態情報,北海道でカーランツを加害する本種が2006年に発見され、2008年に同定された。6月下旬〜7月上旬に2年以上の枝の表皮に1個ずつ産卵し、幼虫は枝内に潜って越冬する。翌年6月中下旬に羽化する。,日本産蛾類標準図鑑3,340,\r\n",
+      "original_line_index": 571
+    },
+    {
+      "id": "note-aphid-guide-a088-species-21401-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a088-species-21401-ecology",
+        "insect_id": "species-21401",
+        "note_type": "生態情報",
+        "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "312",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a088-species-21401-ecology",
+        "insect_id": "species-21401",
+        "note_type": "生態情報",
+        "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。アリが訪れる。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "312",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-045.jpg",
+          "sha256": "72def53c85e078b6029478bf10e25f9fc76e21f226cd77f289d472e4f19ee0aa"
+        }
+      ],
+      "source_page": "312",
+      "source_evidence": {
+        "id": "note-aphid-guide-a088-species-21401-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a088-species-21401-ecology",
+          "insect_id": "species-21401",
+          "note_type": "生態情報",
+          "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "312",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a088-species-21401-ecology",
+          "insect_id": "species-21401",
+          "note_type": "生態情報",
+          "content": "ツリフネソウ類の地際の茎と地下の根に寄生する。アリが訪れる。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "312",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "312",
+        "source_image": [
+          "/tmp/prey-aphid511/p-045.jpg"
+        ],
+        "image_sha256": [
+          "72def53c85e078b6029478bf10e25f9fc76e21f226cd77f289d472e4f19ee0aa"
+        ],
+        "disposition": "candidate",
+        "reason": "p312 対象種の根ぎわ・根に寄生してアリが訪れると明記。宿主植物や共生強度は推定しない。"
+      },
+      "source_ledger_sha256": "5dcc761760b7597ad7dafbf6becd7b6d30846e292b3344b74cd90f58e96fde13",
+      "beforeRaw": "note-aphid-guide-a088-species-21401-ecology,species-21401,生態情報,ツリフネソウ類の地際の茎と地下の根に寄生する。,日本原色アブラムシ図鑑,312,\r\n",
+      "afterRaw": "note-aphid-guide-a088-species-21401-ecology,species-21401,生態情報,ツリフネソウ類の地際の茎と地下の根に寄生する。アリが訪れる。,日本原色アブラムシ図鑑,312,\r\n",
+      "original_line_index": 7756
+    },
+    {
+      "id": "note-aphid-guide-a110-species-21346-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a110-species-21346-ecology",
+        "insect_id": "species-21346",
+        "note_type": "生態情報",
+        "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "334",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a110-species-21346-ecology",
+        "insect_id": "species-21346",
+        "note_type": "生態情報",
+        "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。コロニーはグミでは大きいが、夏寄主植物ではやや小さい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "334",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-056.jpg",
+          "sha256": "ee3ba0ebfb92b0560a0d76191fa5df0751b8354e0cc0fc0433a549228852c917"
+        }
+      ],
+      "source_page": "334",
+      "source_evidence": {
+        "id": "note-aphid-guide-a110-species-21346-ecology",
+        "before": {
+          "record_id": "note-aphid-guide-a110-species-21346-ecology",
+          "insect_id": "species-21346",
+          "note_type": "生態情報",
+          "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "334",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-aphid-guide-a110-species-21346-ecology",
+          "insect_id": "species-21346",
+          "note_type": "生態情報",
+          "content": "冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。コロニーはグミでは大きいが、夏寄主植物ではやや小さい。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "334",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "334",
+        "source_image": [
+          "/tmp/prey-aphid511/p-056.jpg"
+        ],
+        "image_sha256": [
+          "ee3ba0ebfb92b0560a0d76191fa5df0751b8354e0cc0fc0433a549228852c917"
+        ],
+        "disposition": "candidate",
+        "reason": "p334 原典の冬夏寄主比較のコロニー規模条件を保持。"
+      },
+      "source_ledger_sha256": "5dcc761760b7597ad7dafbf6becd7b6d30846e292b3344b74cd90f58e96fde13",
+      "beforeRaw": "note-aphid-guide-a110-species-21346-ecology,species-21346,生態情報,冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。,日本原色アブラムシ図鑑,334,\r\n",
+      "afterRaw": "note-aphid-guide-a110-species-21346-ecology,species-21346,生態情報,冬寄主のグミでは春に新芽や葉裏、葉柄でしばしば大繁殖する。夏はアザミ類に移り、ときにゴボウにも寄生する。コロニーはグミでは大きいが、夏寄主植物ではやや小さい。,日本原色アブラムシ図鑑,334,\r\n",
+      "original_line_index": 7778
+    },
+    {
+      "id": "note-tamamushi-10020-ecology-0512bc7e1900",
+      "before": {
+        "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+        "insect_id": "species-10020",
+        "note_type": "生態情報",
+        "content": "6〜8月にハルニレ高木葉上に見られるが、現在知られる産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+        "insect_id": "species-10020",
+        "note_type": "生態情報",
+        "content": "6〜8月にハルニレ高木葉上に見られるが、原典刊行時に知られていた産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "117",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-05.jpg",
+          "sha256": "4c2781714fcab700b9de613d473679782f32f6155bf6b387c40fb862bd4047a0"
+        }
+      ],
+      "source_page": "117",
+      "source_evidence": {
+        "id": "note-tamamushi-10020-ecology-0512bc7e1900",
+        "before": {
+          "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+          "insect_id": "species-10020",
+          "note_type": "生態情報",
+          "content": "6〜8月にハルニレ高木葉上に見られるが、現在知られる産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-tamamushi-10020-ecology-0512bc7e1900",
+          "insect_id": "species-10020",
+          "note_type": "生態情報",
+          "content": "6〜8月にハルニレ高木葉上に見られるが、原典刊行時に知られていた産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "pinned_equal": true,
+        "source_page": "117",
+        "source_image": [
+          "/tmp/atlas07_c/tama-05.jpg"
+        ],
+        "image_sha256": [
+          "4c2781714fcab700b9de613d473679782f32f6155bf6b387c40fb862bd4047a0"
+        ],
+        "disposition": "candidate",
+        "reason": "同一種原画像標高・採集状況・記載内容一致。10020は現在という時点の明示のみ。"
+      },
+      "source_ledger_sha256": "42ff9f2e59516aba60d9ba8e13e8443f4ef76b66d6fdf8388d04262549b5db38",
+      "beforeRaw": "note-tamamushi-10020-ecology-0512bc7e1900,species-10020,生態情報,6〜8月にハルニレ高木葉上に見られるが、現在知られる産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10020-ecology-0512bc7e1900,species-10020,生態情報,6〜8月にハルニレ高木葉上に見られるが、原典刊行時に知られていた産地は長野県、群馬県武尊山、岩手県北部北上山地だけで、珍しい種である。,日本産タマムシ大図鑑,117,\r\n",
+      "original_line_index": 5486
+    },
+    {
+      "id": "note-1004726",
+      "before": {
+        "record_id": "note-1004726",
+        "insect_id": "species-3754",
+        "note_type": "生態情報",
+        "content": "多食性で、ソメイヨシノやコナラによく見られる。♀のコーリングは日没後2〜3時間後に起こる。交尾ペアは樹幹の上方に移動する傾向がある。",
+        "reference": "日本の冬尺蛾",
+        "page": "59",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004726",
+        "insect_id": "species-3754",
+        "note_type": "生態情報",
+        "content": "多食性で、ソメイヨシノやコナラ属によく見られる。♀のコーリングは日没後2〜3時間後に起こる。交尾ペアは樹幹の上方に移動する傾向がある。",
+        "reference": "日本の冬尺蛾",
+        "page": "59",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey_fuyu-3.jpg",
+          "sha256": "8dc1784fcf4baea4009d88eb0dd7667a5fe93c9a65c59dc89218acfe20ecea03"
+        }
+      ],
+      "source_page": "59",
+      "source_evidence": "Direct original exact p59, シモフリトゲエダシャク幼虫欄、コナラ属. Root approved exact content only.",
+      "beforeRaw": "note-1004726,species-3754,生態情報,多食性で、ソメイヨシノやコナラによく見られる。♀のコーリングは日没後2〜3時間後に起こる。交尾ペアは樹幹の上方に移動する傾向がある。,日本の冬尺蛾,59,\r\n",
+      "afterRaw": "note-1004726,species-3754,生態情報,多食性で、ソメイヨシノやコナラ属によく見られる。♀のコーリングは日没後2〜3時間後に起こる。交尾ペアは樹幹の上方に移動する傾向がある。,日本の冬尺蛾,59,\r\n",
+      "original_line_index": 5673
+    },
+    {
+      "id": "note-aphid-guide-a204-species-21193-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a204-species-21193-ecology",
+        "insect_id": "species-21193",
+        "note_type": "生態情報",
+        "content": "西日本に広く分布し、初夏にツブラジイ等の新梢小枝へ大きなコロニーをつくる。 枝に寄生し、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "430",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a204-species-21193-ecology",
+        "insect_id": "species-21193",
+        "note_type": "生態情報",
+        "content": "西日本に広く分布し、初夏にツブラジイの新梢の小枝に大きなコロニーを形成するのが見られる。 枝に寄生し、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "430",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-aphid511/p-104.jpg",
+          "sha256": "744dc54fd5f6f64e308cd1a6a25b56d17c16a989492cd77f4437ca51983441e1"
+        }
+      ],
+      "source_page": "430",
+      "source_evidence": "Independently visual-read #204 Eutrichosiphum pasaniae: initial summer colonies specifically ツブラジイ, actual host table separately lists ツブラジイ、アカガシ、コナラ; all host data preserved.",
+      "source_ledger_sha256": null,
+      "beforeRaw": "note-aphid-guide-a204-species-21193-ecology,species-21193,生態情報,西日本に広く分布し、初夏にツブラジイ等の新梢小枝へ大きなコロニーをつくる。 枝に寄生し、コロニーは大きい。,日本原色アブラムシ図鑑,430,\r\n",
+      "afterRaw": "note-aphid-guide-a204-species-21193-ecology,species-21193,生態情報,西日本に広く分布し、初夏にツブラジイの新梢の小枝に大きなコロニーを形成するのが見られる。 枝に寄生し、コロニーは大きい。,日本原色アブラムシ図鑑,430,\r\n",
+      "original_line_index": 7873
+    },
+    {
+      "id": "note-999703",
+      "before": {
+        "record_id": "note-999703",
+        "insect_id": "species-0795",
+        "note_type": "生態情報",
+        "content": "長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月中旬の採集記録もある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "187",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999703",
+        "insect_id": "species-0795",
+        "note_type": "生態情報",
+        "content": "長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月上～中旬の採集記録もある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "187",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "187",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-060.jpg",
+          "sha256": "385eaa536eedbf5b44aa332fce157ae629130e407a2e502b2bb1335702c17f37"
+        }
+      ],
+      "source_evidence": "Actual p187 Leucoptera ermolaevi larval specimen line 5月上中旬, 7月中旬から8月上旬.",
+      "beforeRaw": "note-999703,species-0795,生態情報,長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月中旬の採集記録もある。,日本産蛾類標準図鑑3,187,\r\n",
+      "afterRaw": "note-999703,species-0795,生態情報,長野県の松本・菅平・開田高原では7月中旬～8月上旬に幼虫が採集されている。5月上～中旬の採集記録もある。,日本産蛾類標準図鑑3,187,\r\n",
+      "original_line_index": 5342
+    }
+  ],
+  "retained": []
+}

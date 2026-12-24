@@ -371,7 +371,12 @@ test('adult-season split replays read-only; mixed, missing and edited records ar
   assert.equal(pass.status, 0, pass.stderr);
   assert.equal(JSON.parse(pass.stdout).source_rows_after, 129);
   assert.equal(fs.readFileSync(target, 'utf8'), serialize(rows));
+  const method=JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits/c-methodscope21-original-2026-12-25.json'),'utf8')).changes.find(c=>c.id==='note-hamakiga2-2107-ecology-a5c1bb75fd65');
+  const methodRow=rows.find(r=>r.record_id===method.id);
+  assert.deepEqual(methodRow,method.after);
   for (const variant of [
+    ...Object.keys(methodRow).map(key=>rows.map(row=>row===methodRow?{...row,[key]:row[key]+'-tamper'}:row)),
+    rows.filter(row=>row!==methodRow),
     rows.filter(row => row !== child),
     rows.map(row => (row === child ? { ...row, content: '6月に出現する。' } : row)),
     rows.map(row => (row === child ? { ...row, page: '1' } : row)),

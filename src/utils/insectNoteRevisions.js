@@ -1,5 +1,6 @@
 import revisions from '../../normalized_data/general_note_display_revisions.json' with { type: 'json' };
 import boundarySuccessors from '../../normalized_data/c_boundary16_display_successors.json' with { type: 'json' };
+import methodSuccessors from '../../normalized_data/c_methodscope21_display_successors.json' with { type: 'json' };
 import { matchingMothDisplays } from './recheckedMothNotes.js';
 
 const sourceFields = ['insect_id', 'note_type', 'content', 'reference', 'page', 'year'];
@@ -14,7 +15,7 @@ export function projectInsectNotes(rows) {
 
     // Retain the historical exact display projection, selecting only an authenticated
     // successor row when the later printed-page and source-scope changes match.
-    const candidates = [revisions[id], boundarySuccessors[id]].filter(Boolean);
+    const candidates = [revisions[id], boundarySuccessors[id], methodSuccessors[id]].filter(Boolean);
     const matched = candidates.find(([expected]) => sourceFields.every((field, i) => (row[field] || '') === expected[i]));
     if (!matched) return [row];
     const [, replacement] = matched;

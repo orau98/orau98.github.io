@@ -74,3 +74,16 @@ for (const [scope, script, envKey] of [
     assert.equal(fs.readFileSync(target, 'utf8'), mixed);
   });
 }
+
+test('Both authenticated method-scope successors retain the complete winter-note identities',()=>{
+ const f=JSON.parse(read('data/source_audits/c-methodscope21-original-2026-12-25.json'));
+ for(const id of ['note-1004717','note-1004726']){
+  const c=f.changes.find(x=>x.id===id),row=notes.find(x=>x.record_id===id);
+  assert.deepEqual(row,c.after);
+  for(const key of Object.keys(row)){
+   assert.throws(()=>verifyWinterNoteRows(root,notes.map(x=>x===row?{...x,[key]:x[key]+'-tamper'}:x)),/drift|Missing/);
+  }
+  assert.throws(()=>verifyWinterNoteRows(root,notes.map(x=>x===row?c.before:x)),/drift/);
+  assert.throws(()=>verifyWinterNoteRows(root,[...notes,row]),/drift/);
+ }
+});

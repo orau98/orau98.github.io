@@ -26,7 +26,15 @@ function followingWinterEdits(root) {
     if(hashNote({...e.before,content:e.after.content})!==hashNote(e.after))throw new Error('Unexpected winter successor field '+e.id);
     if(collectGeneralNoteIssues(e.after).length)throw new Error('Invalid winter successor content '+e.id);
   }
-  return new Map(rows.map(e=>[e.id,e]));
+  const methodRaw=fs.readFileSync(path.join(root,'data/source_audits/c-methodscope21-original-2026-12-25.json'));
+  if(sha(methodRaw)!=='7f0e4d13ae3c20a5a4daef718185edebe0804a1b2ba2c7a4e709b47a17276370')throw new Error('Winter method successor ledger SHA-256 mismatch');
+  const method=JSON.parse(methodRaw).changes.filter(x=>['note-1004717','note-1004726'].includes(x.id));
+  if(method.length!==2||new Set(method.map(x=>x.id)).size!==2)throw new Error('Incomplete winter method successor ledger');
+  for(const e of method){
+    if(e.before.record_id!==e.id||e.after.record_id!==e.id||!e.source_evidence||hashNote(e.before)===hashNote(e.after)||hashNote({...e.before,content:e.after.content})!==hashNote(e.after)||collectGeneralNoteIssues(e.after).length)throw new Error('Invalid winter method successor '+e.id);
+    if(rows.some(x=>x.id===e.id))throw new Error('Duplicate winter method successor '+e.id);
+  }
+  return new Map([...rows,...method].map(e=>[e.id,e]));
 }
 
 

@@ -287,3 +287,15 @@ test('December butterfly notes are pinned as a batch; even a non-July rollback f
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
 });
+
+test('The two exact method-scope successors preserve butterfly guide historical population and reject partial rollback',()=>{
+ const {rows}=readRows(path.join(ROOT,'normalized_data/general_notes.csv'));
+ const f=JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits/c-methodscope21-original-2026-12-25.json'),'utf8'));
+ const pairs=f.changes.filter(c=>c.after.reference==='日本産蝶類標準図鑑');
+ assert.equal(pairs.length,2); assert.equal(butterflyNoteHistory(rows).approved.size,250);
+ for(const c of pairs){
+  const replace=(record)=>rows.map(r=>r.record_id===c.id?{...r,...record}:r);
+  assert.throws(()=>butterflyNoteHistory(replace(c.before)),/population drifted/);
+  for(const key of Object.keys(c.after))assert.throws(()=>butterflyNoteHistory(replace({...c.after,[key]:c.after[key]+'-tamper'})),/population drifted/);
+ }
+});

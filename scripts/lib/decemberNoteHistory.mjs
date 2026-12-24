@@ -557,6 +557,15 @@ export function aphidNoteHistory(rows, legacy) {
   const notes = new Map(rows.map(row => [row.record_id, row]));
   const july = new Map(legacy.map(row => [row.record_id, row]));
   assert.deepEqual([notes.size, rows.length, july.size, legacy.length], [242, 242, 235, 235]);
+  const methodRaw=fs.readFileSync(new URL('../../data/source_audits/c-methodscope21-original-2026-12-25.json',import.meta.url));
+  assert.equal(sha(methodRaw),'7f0e4d13ae3c20a5a4daef718185edebe0804a1b2ba2c7a4e709b47a17276370','Aphid method scope ledger changed');
+  const method=JSON.parse(methodRaw).changes.filter(c=>c.after.reference==='日本原色アブラムシ図鑑');
+  assert.equal(method.length,8);assert.equal(new Set(method.map(c=>c.id)).size,8);
+  const hasMethod=method.some(c=>notes.get(c.id)?.content===c.after.content);
+  if(hasMethod){
+    for(const c of method)assert.deepEqual(notes.get(c.id),c.after,'Aphid exact method successor mismatch: '+c.id);
+    for(const c of method)notes.set(c.id,{...c.before});
+  }
   const stage = verifyBatch('aph242', entries, notes);
   let same = 0;
   let split = 0;
@@ -591,6 +600,7 @@ export function aphidNoteHistory(rows, legacy) {
     revised += 1;
   }
   assert.deepEqual([same, split, revised], [227, 7, 8]);
+  if(hasMethod)for(const c of method)stage.approved.set(c.id,{...c.after});
   return stage;
 }
 
@@ -617,6 +627,14 @@ export function butterflyNoteHistory(rows) {
     '03dc85579e809355da9727ff4e970a2b8921a2bb9136b3dbf161355e817487d6', // baseline (249)
   ]);
   if (historic.has(fingerprint)) return null;
+  const methodRaw=fs.readFileSync(new URL('../../data/source_audits/c-methodscope21-original-2026-12-25.json',import.meta.url));
+  assert.equal(sha(methodRaw),'7f0e4d13ae3c20a5a4daef718185edebe0804a1b2ba2c7a4e709b47a17276370','Butterfly method scope ledger changed');
+  const method=JSON.parse(methodRaw).changes.filter(c=>c.after.reference==='日本産蝶類標準図鑑');
+  assert.deepEqual(method.map(c=>c.id).sort(),['note-000249','note-1004983']);
+  if(method.some(c=>JSON.stringify(notes.get(c.id))===JSON.stringify(c.after))) {
+    for(const c of method) assert.deepEqual(notes.get(c.id),c.after,'Butterfly guide population drifted or mixes historical and current records');
+    for(const c of method) notes.set(c.id,{...c.before});
+  }
   // A source-verified successor moved one butterfly note and corrected its
   // source page and text. Authenticate the exact new row before reversing it
   // solely for the sealed historical population checks.
