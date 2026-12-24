@@ -1,0 +1,274 @@
+{
+  "before_sha256": "11dde018cdc295c7447528aea2c8ca1b2271a9b95a25a40bbd1fe062e26e6d6e",
+  "after_sha256": "8a15eb25644b874fb67d3822699bdcd7767dfc0c1d0df2f79ff4a274c5a12c76",
+  "before_count": 21994,
+  "after_count": 21994,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-907942",
+        "insect_id": "species-0742",
+        "plant_name": "オニドコロ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907942",
+        "insect_id": "species-0742",
+        "plant_name": "オニドコロ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "果実内の種子、茎、新梢、葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "秋は寄主植物の果実内の種子を食べ、春から秋にオニドコロの茎や新梢に食入し、少数ながら葉も食べると記載される"
+      },
+      "beforeRaw": "hostplant-907942,species-0742,オニドコロ,ヤマノイモ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907942,species-0742,オニドコロ,ヤマノイモ科,文献,果実内の種子、茎、新梢、葉,幼虫,日本産蛾類標準図鑑3,秋は寄主植物の果実内の種子を食べ、春から秋にオニドコロの茎や新梢に食入し、少数ながら葉も食べると記載される\r\n",
+      "page": 178,
+      "sourceImageName": "acro-090.jpg",
+      "sourceImageSha256": "2e7ac32bf54ffd32897a18e872128fb13ecfc4b4b2b26855b434ef873600d972",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907943",
+        "insect_id": "species-0742",
+        "plant_name": "ヤマノイモ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907943",
+        "insect_id": "species-0742",
+        "plant_name": "ヤマノイモ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "果実内の種子",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "寄主植物欄にヤマノイモが挙げられる / 本種幼虫は秋に寄主植物の果実に穿孔して種子を食べる / 茎・新梢の記述はオニドコロについてである"
+      },
+      "beforeRaw": "hostplant-907943,species-0742,ヤマノイモ,ヤマノイモ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907943,species-0742,ヤマノイモ,ヤマノイモ科,文献,果実内の種子,幼虫,日本産蛾類標準図鑑3,寄主植物欄にヤマノイモが挙げられる / 本種幼虫は秋に寄主植物の果実に穿孔して種子を食べる / 茎・新梢の記述はオニドコロについてである\r\n",
+      "page": 178,
+      "sourceImageName": "acro-090.jpg",
+      "sourceImageSha256": "2e7ac32bf54ffd32897a18e872128fb13ecfc4b4b2b26855b434ef873600d972",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907944",
+        "insect_id": "species-0742",
+        "plant_name": "タチドコロ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907944",
+        "insect_id": "species-0742",
+        "plant_name": "タチドコロ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "文献",
+        "plant_part": "果実内の種子",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "寄主植物欄にタチドコロが挙げられる / 本種幼虫は秋に寄主植物の果実に穿孔して種子を食べる / 茎・新梢の記述はオニドコロについてである"
+      },
+      "beforeRaw": "hostplant-907944,species-0742,タチドコロ,ヤマノイモ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907944,species-0742,タチドコロ,ヤマノイモ科,文献,果実内の種子,幼虫,日本産蛾類標準図鑑3,寄主植物欄にタチドコロが挙げられる / 本種幼虫は秋に寄主植物の果実に穿孔して種子を食べる / 茎・新梢の記述はオニドコロについてである\r\n",
+      "page": 178,
+      "sourceImageName": "acro-090.jpg",
+      "sourceImageSha256": "2e7ac32bf54ffd32897a18e872128fb13ecfc4b4b2b26855b434ef873600d972",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912639",
+        "insect_id": "species-0744",
+        "plant_name": "コバギボウシ",
+        "plant_family": "キジカクシ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912639",
+        "insect_id": "species-0744",
+        "plant_name": "コバギボウシ",
+        "plant_family": "キジカクシ科",
+        "observation_type": "文献",
+        "plant_part": "果実内の種子",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "コバギボウシの果実に潜って種子を食べた幼虫が10月に羽化した例が記載される / 個別の採集・飼育条件は記載されていない"
+      },
+      "beforeRaw": "hostplant-912639,species-0744,コバギボウシ,キジカクシ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912639,species-0744,コバギボウシ,キジカクシ科,文献,果実内の種子,幼虫,日本産蛾類標準図鑑3,コバギボウシの果実に潜って種子を食べた幼虫が10月に羽化した例が記載される / 個別の採集・飼育条件は記載されていない\r\n",
+      "page": 179,
+      "sourceImageName": "acro-090.jpg",
+      "sourceImageSha256": "2e7ac32bf54ffd32897a18e872128fb13ecfc4b4b2b26855b434ef873600d972",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907952",
+        "insect_id": "species-0745",
+        "plant_name": "コバギボウシ",
+        "plant_family": "キジカクシ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-907952",
+        "insect_id": "species-0745",
+        "plant_name": "コバギボウシ",
+        "plant_family": "キジカクシ科",
+        "observation_type": "文献",
+        "plant_part": "果実内の種子",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "コバギボウシの果実内の種子を食べた幼虫が10月に羽化した例が記載される / 個別の採集・飼育条件は記載されていない"
+      },
+      "beforeRaw": "hostplant-907952,species-0745,コバギボウシ,キジカクシ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-907952,species-0745,コバギボウシ,キジカクシ科,文献,果実内の種子,幼虫,日本産蛾類標準図鑑3,コバギボウシの果実内の種子を食べた幼虫が10月に羽化した例が記載される / 個別の採集・飼育条件は記載されていない\r\n",
+      "page": 179,
+      "sourceImageName": "acro-090.jpg",
+      "sourceImageSha256": "2e7ac32bf54ffd32897a18e872128fb13ecfc4b4b2b26855b434ef873600d972",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912641",
+        "insect_id": "species-0747",
+        "plant_name": "ショウブ",
+        "plant_family": "ショウブ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912641",
+        "insect_id": "species-0747",
+        "plant_name": "ショウブ",
+        "plant_family": "ショウブ科",
+        "observation_type": "文献",
+        "plant_part": "基部の重なった葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は寄主植物の基部で葉が重なる部分に潜り内部を食べ、その中で蛹化する"
+      },
+      "beforeRaw": "hostplant-912641,species-0747,ショウブ,ショウブ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912641,species-0747,ショウブ,ショウブ科,文献,基部の重なった葉,幼虫,日本産蛾類標準図鑑3,幼虫は寄主植物の基部で葉が重なる部分に潜り内部を食べ、その中で蛹化する\r\n",
+      "page": 180,
+      "sourceImageName": "cpage90.jpg",
+      "sourceImageSha256": "fa627fe18f4024d80eb9d248ba5e60e9f76e491311c3e27076fb630a99751c49",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912642",
+        "insect_id": "species-0747",
+        "plant_name": "セキショウ",
+        "plant_family": "サトイモ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912642",
+        "insect_id": "species-0747",
+        "plant_name": "セキショウ",
+        "plant_family": "サトイモ科",
+        "observation_type": "文献",
+        "plant_part": "基部の重なった葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は寄主植物の基部で葉が重なる部分に潜り内部を食べ、その中で蛹化する"
+      },
+      "beforeRaw": "hostplant-912642,species-0747,セキショウ,サトイモ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912642,species-0747,セキショウ,サトイモ科,文献,基部の重なった葉,幼虫,日本産蛾類標準図鑑3,幼虫は寄主植物の基部で葉が重なる部分に潜り内部を食べ、その中で蛹化する\r\n",
+      "page": 180,
+      "sourceImageName": "cpage90.jpg",
+      "sourceImageSha256": "fa627fe18f4024d80eb9d248ba5e60e9f76e491311c3e27076fb630a99751c49",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912643",
+        "insect_id": "species-0749",
+        "plant_name": "ネザサ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-912643",
+        "insect_id": "species-0749",
+        "plant_name": "ネザサ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "稈の先端部",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫はネザサ先端部の稈内に潜り、終齢幼虫で越冬すると記載される / 直接の摂食観察条件は記載されていない"
+      },
+      "beforeRaw": "hostplant-912643,species-0749,ネザサ,イネ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-912643,species-0749,ネザサ,イネ科,文献,稈の先端部,幼虫,日本産蛾類標準図鑑3,幼虫はネザサ先端部の稈内に潜り、終齢幼虫で越冬すると記載される / 直接の摂食観察条件は記載されていない\r\n",
+      "page": 180,
+      "sourceImageName": "cpage90.jpg",
+      "sourceImageSha256": "fa627fe18f4024d80eb9d248ba5e60e9f76e491311c3e27076fb630a99751c49",
+      "scope": "原画像の明示記録のみ。個別の野外観察条件の推定なし。寄主名・昆虫ID・出典・幼虫は不変。",
+      "sourcePageRange": "180–181（生態本文180、寄主植物181）"
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-907950",
+      "insect_id": "species-0744",
+      "plant_name": "ギボウシ",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-907951",
+      "insect_id": "species-0744",
+      "plant_name": "オオバギボウシ",
+      "plant_family": "キジカクシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    }
+  ],
+  "scope": "Eight source-proven organ precision fixes (Standard III pp178–181), no observation type change (all literature). Fruit seeds generic species description; stem/shoot/leaf specifically オニドコロ only, not extrapolated to other host taxa. Two Lepidotarphius exact overlapping basal leaves, not stem; Glyphipterix explicitly enters tip of culm and overwinters, not inferred feeding. All IDs, host identities, reference and life stage unchanged."
+}
