@@ -1,3 +1,4 @@
+import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedData
 import {glenea16,projectGleneaPredecessor} from '../scripts/lib/gleneaUnconfirmedHistory.mjs';
 const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
 const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);
-const hosts=rows('../normalized_data/hostplants.csv');
+const hosts=toObjects(parseCsv(projectSigeruiPriorCsv(read('../normalized_data/hostplants.csv')))).map(({__recordIndex,...r})=>r);
 const insects=rows('../normalized_data/insects.csv');
 const map=new Map(hosts.map(r=>[r.record_id,r]));
 const fixture=JSON.parse(read('../data/source_audits/glenea-adult-traces-unconfirmed16-2026-12-23.json'));

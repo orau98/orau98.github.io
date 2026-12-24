@@ -1,3 +1,4 @@
+import {projectSigeruiPriorCsv} from './tominaga2020-sigerui-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -12,6 +13,7 @@ export function projectH30140Predecessor(row){
  return __recordIndex===undefined?suckerFixture.before:{...suckerFixture.before,__recordIndex};
 }
 export function projectH30140PriorCsv(raw){
+ raw=projectSigeruiPriorCsv(raw);
  const parsed=parseCsv(raw),matches=toObjects(parsed).filter(row=>row.record_id===suckerFixture.after.record_id);
  assert.equal(matches.length,1);const row=matches[0];const before=projectH30140Predecessor(row);
  const prior=applyEdits(raw,parsed.records,[{recordIndex:row.__recordIndex,fieldIndex:parsed.header.indexOf('plant_part'),newValue:before.plant_part}]);

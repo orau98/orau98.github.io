@@ -1,0 +1,51 @@
+{
+  "insert": {
+    "record_id": "host-audit-tominaga2020-sigerui-glochidion",
+    "insect_id": "species-2341",
+    "plant_name": "カキバカンコノキ",
+    "plant_family": "コミカンソウ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "果実",
+    "life_stage": "幼虫",
+    "reference": "tominaga-2020-cryptophlebia-sigerui p. 498",
+    "notes": "沖縄島宜野座村漢那ダム湖畔公園（2008年10月）・西表島大正池（2012年11月）でカキバカンコノキ Glochidion zeylanicum の果実に食入する幼虫を採集 / 15頭が飼育下で羽化 / 2011年・2017年にコアシブトヒメハマキとした記録を交尾器の検討により本種へ訂正"
+  },
+  "source": {
+    "key": "tominaga-2020-cryptophlebia-sigerui",
+    "type": "article",
+    "title": "沖縄島，西表島から得られた日本未記録種ミナミアシブトヒメハマキ（新称）の報告",
+    "authors": [
+      "冨永智"
+    ],
+    "year": "2020",
+    "journal": "蛾類通信",
+    "issue": "294",
+    "pages": "497-499",
+    "url": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf",
+    "pageLinks": {
+      "p. 497": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=25",
+      "p. 498": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=26",
+      "p. 499": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=27"
+    }
+  },
+  "source_original_pdf_sha256": "0b6b85c93ee995dcc620084648b8ae3b7359cccb479a095bd8f9101946c24d8bd",
+  "direct_images": {
+    "title.jpg": "a60b5077e6079527c7dcf6dd7e530e08b3635512997418870547382f370bbd68",
+    "p497crop1.jpg": "e46bd91db5dac01e6138cd2f4ead139bed354289212d364bf734557a8be7ec04",
+    "p497crop2.jpg": "62ecad947f1f401891b60a968c2ede10d1da6b01438a589d80525a5f183884f9",
+    "crop1.jpg": "5fd5b2d9de866da6b16186e3bea9973ebcbfd54e1b0e6ed2ade0bea149002d5c",
+    "crop2.jpg": "b5617185f3bb4d7b3472c8281b3134fa6e88e83b104e43de99d01ae79d012e59",
+    "summary.jpg": "c352e17deec2f686fce745eb2d4ca4b0762a3152ba1f22d185fa90bc23233280"
+  },
+  "before_host_csv_sha256": "4844240ca17bec4b0bd6bf4df100efda3294d15a5d1058e1ea1dd41af228fa2c",
+  "after_host_csv_sha256": "05aa9443fa2a0974fa0925a8f9a018eefd82123200dcabe62823e8fd06ea71a6",
+  "preceding_count": 22084,
+  "plant_profile_id": "plant-profile-002480",
+  "original_plant_name": "Glochidion zeylanicum",
+  "current_plant_profile_name": "Phyllanthus nitidus",
+  "plant_name_evidence_urls": [
+    "https://powo.science.kew.org/taxon/349711-1",
+    "https://powo.science.kew.org/taxon/354354-1"
+  ],
+  "taxon_scope": "Earlier 2011/2017 identification corrected explicitly; Manabe2014 only possible, not changed; Kawabe date 1955 typo in English heading, current 1995 preserved."
+}
