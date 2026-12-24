@@ -1,0 +1,456 @@
+{
+  "before_sha256": "2d79bcdaf9c61fe086dec88d113f66ddf71852e57ffa7928176370158ce63403",
+  "after_sha256": "2f9f15303c17604e55da5e2e72d0e5925bfe64871c0e22381156a9e67a652b98",
+  "before_count": 21999,
+  "after_count": 21992,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-003810",
+        "insect_id": "species-5805",
+        "plant_name": "タデ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-003810",
+        "insect_id": "species-5805",
+        "plant_name": "ソバ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-003810,species-5805,タデ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-003810,species-5805,ソバ,タデ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n"
+    }
+  ],
+  "archive": [
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0143",
+        "insect_id": "species-5806",
+        "plant_name": "ソバ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0143,species-5806,ソバ,タデ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16127
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0144",
+        "insect_id": "species-5806",
+        "plant_name": "ダイズ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0144,species-5806,ダイズ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16128
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0145",
+        "insect_id": "species-5806",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0145,species-5806,インゲンマメ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16129
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0146",
+        "insect_id": "species-5806",
+        "plant_name": "アズキ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0146,species-5806,アズキ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16130
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0147",
+        "insect_id": "species-5806",
+        "plant_name": "ササゲ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0147,species-5806,ササゲ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16131
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0148",
+        "insect_id": "species-5806",
+        "plant_name": "アブラナ科野菜",
+        "plant_family": "アブラナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0148,species-5806,アブラナ科野菜,アブラナ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16132
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0149",
+        "insect_id": "species-5806",
+        "plant_name": "タバコ",
+        "plant_family": "ナス科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0149,species-5806,タバコ,ナス科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 16133
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-003811",
+      "insect_id": "species-5805",
+      "plant_name": "ダイズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003812",
+      "insect_id": "species-5805",
+      "plant_name": "インゲンマメ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003813",
+      "insect_id": "species-5805",
+      "plant_name": "アズキ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003814",
+      "insect_id": "species-5805",
+      "plant_name": "ササゲ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003815",
+      "insect_id": "species-5805",
+      "plant_name": "アブラナ科野菜",
+      "plant_family": "",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003816",
+      "insect_id": "species-5805",
+      "plant_name": "タバコ",
+      "plant_family": "ナス科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904239",
+      "insect_id": "species-5805",
+      "plant_name": "ツリガネニンジン",
+      "plant_family": "キキョウ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904240",
+      "insect_id": "species-5806",
+      "plant_name": "クララ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-913331",
+      "insect_id": "species-5806",
+      "plant_name": "キリ",
+      "plant_family": "キリ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "ga-tsushin-137-p183-togashi-exact",
+      "notes": ""
+    },
+    {
+      "record_id": "host-sugi1987-p192-02-1",
+      "insect_id": "species-5806",
+      "plant_name": "サワグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 192",
+      "notes": ""
+    },
+    {
+      "record_id": "host-sugi1987-p192-02-2",
+      "insect_id": "species-5806",
+      "plant_name": "オニグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 192",
+      "notes": ""
+    }
+  ],
+  "source": "日本産蛾類標準図鑑II p313",
+  "source_image_sha256": "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2",
+  "resolution": "P. bifasciata p313 exact オニグルミ・サワグルミ・キリ; 7 crop records belong to adjacent P. umbra, existing alternate independent host references preserved. P. umbra ソバ, not タデ; no other same-source ソバ or independent タデ. Host list only, no field or organ explicit; species-5805 six other rows retained for separate role precision if authorized later.",
+  "historical_guard_sha256": {
+    "japanese-standard-moth-guides-hostplant-integrity-2026-07-12.json": "627bc2a7d2c939fffc60fb442b6e0f8e4e8c0b63d09aa522f698fd082d2ab6f9"
+  },
+  "historical_rows": [
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0143",
+        "insect_id": "species-5806",
+        "plant_name": "ソバ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0143",
+        "insect_id": "species-5806",
+        "plant_name": "ソバ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "32a3b65fc25162e927ff5e84eaed6f0a3cafb555efe3fb25187ba01bc144747b",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0144",
+        "insect_id": "species-5806",
+        "plant_name": "ダイズ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0144",
+        "insect_id": "species-5806",
+        "plant_name": "ダイズ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "2ffb22eebad46fa1aec3b4795f3b044e330060e842b17340d8e78ce0bb2b758f",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0145",
+        "insect_id": "species-5806",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0145",
+        "insect_id": "species-5806",
+        "plant_name": "インゲンマメ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "3f09ae2204c86cbfaca695087084e0cff89f3a09f2714696fca1de7903536b54",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0146",
+        "insect_id": "species-5806",
+        "plant_name": "アズキ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0146",
+        "insect_id": "species-5806",
+        "plant_name": "アズキ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "c50f12932837d92a0abadcd3c14d023c3563f4d86f91007caa5eb8069da2f92f",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0147",
+        "insect_id": "species-5806",
+        "plant_name": "ササゲ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0147",
+        "insect_id": "species-5806",
+        "plant_name": "ササゲ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "4b36a5357fcb7eb707c1f8ca45f0b4461582d2bfcdeee2b2da27adfd068bd5f4",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0148",
+        "insect_id": "species-5806",
+        "plant_name": "アブラナ科野菜",
+        "plant_family": "アブラナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0148",
+        "insect_id": "species-5806",
+        "plant_name": "アブラナ科野菜",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "2d21c61e8943169f14ae66a7ce1e87cd0ab91c7406c0f936bb28f1db58febd73",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0149",
+        "insect_id": "species-5806",
+        "plant_name": "タバコ",
+        "plant_family": "ナス科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0149",
+        "insect_id": "species-5806",
+        "plant_name": "タバコ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "ced376ae6116c10467c273787551802753e8efe31190a7146c5d628fde2b1a35",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-003810",
+        "insect_id": "species-5805",
+        "plant_name": "タデ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-003810",
+        "insect_id": "species-5805",
+        "plant_name": "タデ",
+        "reference": "日本産蛾類標準図鑑2",
+        "row_sha256": "6ddb53163cdf71ba332e5ebc8ef4145ce3b802c62a82bc65d1d8a1cdeb0f2634",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    }
+  ]
+}
