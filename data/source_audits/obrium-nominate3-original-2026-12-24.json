@@ -1,0 +1,402 @@
+{
+  "source_evidence": [
+    {
+      "current": {
+        "record_id": "hostplant-909026",
+        "insect_id": "species-22116",
+        "plant_name": "コバノトネリコ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "takakuwai_same_refs": [
+        {
+          "record_id": "host-kamikiri-h2-005-03",
+          "insect_id": "species-22118",
+          "plant_name": "コバノトネリコ",
+          "plant_family": "モクセイ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "current": {
+        "record_id": "hostplant-909027",
+        "insect_id": "species-22116",
+        "plant_name": "ヤマトアオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "takakuwai_same_refs": [
+        {
+          "record_id": "host-kamikiri-h2-005-02",
+          "insect_id": "species-22118",
+          "plant_name": "ヤマトアオダモ",
+          "plant_family": "モクセイ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "current": {
+        "record_id": "hostplant-909028",
+        "insect_id": "species-22116",
+        "plant_name": "ヤチダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "takakuwai_same_refs": [
+        {
+          "record_id": "host-kamikiri-h2-005-01",
+          "insect_id": "species-22118",
+          "plant_name": "ヤチダモ",
+          "plant_family": "モクセイ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "before": {
+        "record_id": "hostplant-909026",
+        "insect_id": "species-22116",
+        "plant_name": "コバノトネリコ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-909026,species-22116,コバノトネリコ,モクセイ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 12892
+    },
+    {
+      "before": {
+        "record_id": "hostplant-909027",
+        "insect_id": "species-22116",
+        "plant_name": "ヤマトアオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-909027,species-22116,ヤマトアオダモ,モクセイ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 12893
+    },
+    {
+      "before": {
+        "record_id": "hostplant-909028",
+        "insect_id": "species-22116",
+        "plant_name": "ヤチダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-909028,species-22116,ヤチダモ,モクセイ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 12894
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "host-kamikiri-h2-005-01",
+      "insect_id": "species-22118",
+      "plant_name": "ヤチダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-02",
+      "insect_id": "species-22118",
+      "plant_name": "ヤマトアオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-03",
+      "insect_id": "species-22118",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-04",
+      "insect_id": "species-22118",
+      "plant_name": "オニグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-05",
+      "insect_id": "species-22118",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "changes": [],
+  "scope": "Original p447 molbody-228 O.obscuripenne obscuripenne Japan Tsushima host unknown, Russian Far East Fraxinus genus only, adult on maple flowers. Next distinct takakuwai specific ヤチダモ・ヤマトアオダモ・コバノトネリコ (+オニグルミ/ケヤキ), p765 index387 explicit O.obscuripenne takakuwai. Current nominal 3 wrong cited rank duplicate existing #22118. No count or write.",
+  "body_images": [
+    {
+      "path": "/tmp/atlas_a_longhorn/molbody-228.jpg",
+      "sha256": "ddc17c14505c563305803526d3a3a7a2c76872ad700a4204df68a70711adede9"
+    },
+    {
+      "path": "/tmp/atlas_a_longhorn/index-387.jpg",
+      "sha256": "fb5b9a5923171ea1114223488a1a49d80a16de13e100257dfc42bd8c62f174a2"
+    }
+  ],
+  "protected_notes": [
+    {
+      "record_id": "note-kamikiri-h2-005-emergence",
+      "insect_id": "species-22118",
+      "note_type": "出現時期",
+      "content": "6〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "447",
+      "year": "2007"
+    },
+    {
+      "record_id": "note-kamikiri-h2-005-ecology",
+      "insect_id": "species-22118",
+      "note_type": "生態情報",
+      "content": "成虫はミズキ、ゴトウヅルなどの花上から得られる。",
+      "reference": "日本産カミキリムシ",
+      "page": "447",
+      "year": "2007"
+    }
+  ],
+  "protected_positive_rows": [
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0183",
+      "insect_id": "species-21894",
+      "plant_name": "ヤマイバラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0001",
+      "insect_id": "species-21885",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0547",
+      "insect_id": "species-22970",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p179-l16414-species-21859",
+      "insect_id": "species-21859",
+      "plant_name": "スギ",
+      "plant_family": "ヒノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0540",
+      "insect_id": "species-21868",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0011",
+      "insect_id": "species-21868",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p183-l16812-species-21870",
+      "insect_id": "species-21870",
+      "plant_name": "カワヤナギ類",
+      "plant_family": "ヤナギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0440",
+      "insect_id": "species-21939",
+      "plant_name": "ハゼノキ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0075",
+      "insect_id": "species-22650",
+      "plant_name": "サンザシ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0328",
+      "insect_id": "species-22110",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0054",
+      "insect_id": "species-22655",
+      "plant_name": "アコウ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "before_sha256": "9bf41c0766ce3751ba2088ac9677f8312d71c7e68a763eda1981d4a09510864d",
+  "after_sha256": "5ccf86a5bb77fa1560288f740eecc8f026e9067f285dc7178bba10824042bba4",
+  "before_count": 21913,
+  "after_count": 21910,
+  "retained_same_insect_rows": [
+    {
+      "record_id": "host-kamikiri-h2-005-01",
+      "insect_id": "species-22118",
+      "plant_name": "ヤチダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-02",
+      "insect_id": "species-22118",
+      "plant_name": "ヤマトアオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-03",
+      "insect_id": "species-22118",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-04",
+      "insect_id": "species-22118",
+      "plant_name": "オニグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-05",
+      "insect_id": "species-22118",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ]
+}
