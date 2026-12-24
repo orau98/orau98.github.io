@@ -1,0 +1,828 @@
+{
+  "scope": "12 direct source-relative references clarified without new ecology claim; two already explicit retained. All original pages directly read independently; p177–178 source exact for spanning note.",
+  "rows": [
+    {
+      "id": "note-1001522",
+      "before": {
+        "record_id": "note-1001522",
+        "insect_id": "species-20653",
+        "note_type": "生態情報",
+        "content": "本種と次の3種は北海道では、土中において蛹態で越冬することが観察されている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "377",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001522",
+        "insect_id": "species-20653",
+        "note_type": "生態情報",
+        "content": "フタオビキヨトウとミヤマフタオビキヨトウ、オオフタオビキヨトウ、ナガフタオビキヨトウは北海道では、土中において蛹態で越冬することが観察されている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "377",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cII/130.jpg",
+          "sha256": "58ef2e6867e482ac75ac5348e1f3561489c5c62f6da6e060c74c692236409c56"
+        },
+        {
+          "path": "/tmp/cII/131.jpg",
+          "sha256": "8ce7e839a5caaa3d6e50c39f91075ce2d2159b77cc5cab9eeca34192de1b958b"
+        }
+      ]
+    },
+    {
+      "id": "note-200467",
+      "before": {
+        "record_id": "note-200467",
+        "insect_id": "species-3440",
+        "note_type": "生態情報",
+        "content": "経過習性は前種とほぼ同じ。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200467",
+        "insect_id": "species-3440",
+        "note_type": "生態情報",
+        "content": "経過習性はヤマトカギバとほぼ同じ。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "114",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-001.jpg",
+          "sha256": "ac99bf85273b2af5d22add8ff1c96d75eaf17a4730816b92865e946b0f1818f2"
+        },
+        {
+          "path": "/tmp/cI/p-002.jpg",
+          "sha256": "9cbd25274f7cbbcfedf49b513ca37aa749e94c3d3d14c5e2d4dc39cdb8fa180e"
+        }
+      ]
+    },
+    {
+      "id": "note-200490",
+      "before": {
+        "record_id": "note-200490",
+        "insect_id": "species-3462",
+        "note_type": "生態情報",
+        "content": "経過習性は前種とほぼ同じと思われる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200490",
+        "insect_id": "species-3462",
+        "note_type": "生態情報",
+        "content": "経過習性はクロスジカギバとほぼ同じと思われる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "119",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-004.jpg",
+          "sha256": "81f8ceeeee0a77f005119fda62947887efb75260ed0de1e755a771d05961110f"
+        }
+      ]
+    },
+    {
+      "id": "note-1003416",
+      "before": {
+        "record_id": "note-1003416",
+        "insect_id": "species-3467",
+        "note_type": "生態情報",
+        "content": "年2化。幼虫は前種同様ウリノキにつくが、微小な二次刺毛があり、尾脚も退化していて前種とかなり相違が見られる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "120",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003416",
+        "insect_id": "species-3467",
+        "note_type": "生態情報",
+        "content": "年2化。幼虫はオオカギバ同様ウリノキにつくが、微小な二次刺毛があり、尾脚も退化していてオオカギバとかなり相違が見られる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "120",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-005.jpg",
+          "sha256": "0b7fd3e9c769d8e6aae279e7bb5a3ac63979a6300854b837cf0e3092356c2dc1"
+        }
+      ]
+    },
+    {
+      "id": "note-1003470",
+      "before": {
+        "record_id": "note-1003470",
+        "insect_id": "species-3665",
+        "note_type": "出現時期",
+        "content": "前種と同じように9～11月にあらわれる秋の蛾で、同時に採集されることも多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "156",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003470",
+        "insect_id": "species-3665",
+        "note_type": "出現時期",
+        "content": "ネグロエダシャクと同じように9～11月にあらわれる秋の蛾で、同時に採集されることも多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "156",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-024.jpg",
+          "sha256": "a635a45288e33cdf47fe4e20b5b1988e92514c731df545b00d410c4c4da464d2"
+        }
+      ]
+    },
+    {
+      "id": "note-1002258",
+      "before": {
+        "record_id": "note-1002258",
+        "insect_id": "species-3747",
+        "note_type": "生態情報",
+        "content": "関東地方には前種との混生地もあるが、おおむね関東地方以南には本種、以北には前種が分布している。晩秋〜初冬の年1化。日没後1〜2時間内に配偶行動を始め、比較的遅い時間まで交尾行動を継続する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002258",
+        "insect_id": "species-3747",
+        "note_type": "生態情報",
+        "content": "関東地方にはウスオビフユエダシャクとの混生地もあるが、おおむね関東地方以南には本種、以北にはウスオビフユエダシャクが分布している。晩秋〜初冬の年1化。日没後1〜2時間内に配偶行動を始め、比較的遅い時間まで交尾行動を継続する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "174",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-033.jpg",
+          "sha256": "9538c1b862225176bf51e4edad5c27dc8d1bb3de3dd2a4243d2176552b1b6c46"
+        }
+      ]
+    },
+    {
+      "id": "note-1001613",
+      "before": {
+        "record_id": "note-1001613",
+        "insect_id": "species-3760",
+        "note_type": "生態情報",
+        "content": "♂成虫と幼虫の静止姿勢は前種と同様。かつては各地でクワ（クワ科）の害虫であったが、養蚕業の衰退とともに数が減り、本種は得がたい種になった。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "178",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001613",
+        "insect_id": "species-3760",
+        "note_type": "生態情報",
+        "content": "♂成虫と幼虫の静止姿勢はオカモトトゲエダシャクと同様。かつては各地でクワ（クワ科）の害虫であったが、養蚕業の衰退とともに数が減り、本種は得がたい種になった。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "177–178",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-034.jpg",
+          "sha256": "f217eeb0c9e2af1956aaaeccebba4832381b5f1522e2a459b29f5d47da76a4b9"
+        },
+        {
+          "path": "/tmp/cI/p-035.jpg",
+          "sha256": "3f01aec5fe14efed05a9670a999105b5a016779d53ad112ef18da625d664d46b"
+        }
+      ]
+    },
+    {
+      "id": "note-900446",
+      "before": {
+        "record_id": "note-900446",
+        "insect_id": "species-4048",
+        "note_type": "生態情報",
+        "content": "幼生期も未詳、前種とともに解明が待たれる",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900446",
+        "insect_id": "species-4048",
+        "note_type": "生態情報",
+        "content": "幼生期も未詳、ミチノクヒメシャクとともに解明が待たれる",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "239",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-065.jpg",
+          "sha256": "c1c98ca606724e7b03742f185a33e1d20c9b98bfd2e29e33e5a4242d1b924cab"
+        }
+      ]
+    },
+    {
+      "id": "note-999305",
+      "before": {
+        "record_id": "note-999305",
+        "insect_id": "species-1338",
+        "note_type": "出現時期",
+        "content": "日本では成虫は4〜5月と7〜8月に採集されている。過去の採集記録は次種と混同されている可能性がある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "287",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999305",
+        "insect_id": "species-1338",
+        "note_type": "出現時期",
+        "content": "日本では成虫は4〜5月と7〜8月に採集されている。過去の採集記録はニセナラクロオビキバガと混同されている可能性がある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "287",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-110.jpg",
+          "sha256": "6bf7598a317955ed011bcfdd2ce240677cbc2e7b030e81c3ac49702f4ef522bd"
+        }
+      ]
+    },
+    {
+      "id": "note-1005356",
+      "before": {
+        "record_id": "note-1005356",
+        "insect_id": "species-3535",
+        "note_type": "生態情報",
+        "content": "前種と同様、昼間は葉の表面に止まっていることが多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "130",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005356",
+        "insect_id": "species-3535",
+        "note_type": "生態情報",
+        "content": "ギンツバメと同様、昼間は葉の表面に止まっていることが多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "130",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-010.jpg",
+          "sha256": "358ea7cf1d46c6ed784c61d514d3876309fe82f0c3d0e117b536d7fd50b5c712"
+        }
+      ]
+    },
+    {
+      "id": "note-1005368",
+      "before": {
+        "record_id": "note-1005368",
+        "insect_id": "species-3636",
+        "note_type": "生態情報",
+        "content": "前種と同様に、静止時は前翅と後翅が離れる特異な姿勢をとる。地域によって年2～4化するものと推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "151",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005368",
+        "insect_id": "species-3636",
+        "note_type": "生態情報",
+        "content": "スカシエダシャクと同様に、静止時は前翅と後翅が離れる特異な姿勢をとる。地域によって年2～4化するものと推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "151",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-021.jpg",
+          "sha256": "8a8803f689e8a9ee5b7249eb0cfc673fb3282930caf9f30986458ab6305cefc0"
+        }
+      ]
+    },
+    {
+      "id": "note-1003886",
+      "before": {
+        "record_id": "note-1003886",
+        "insect_id": "species-5273",
+        "note_type": "生態情報",
+        "content": "周年経過はヒロオビウスグロアツバと同様で、1化目の個体はやや大きい。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "226",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003886",
+        "insect_id": "species-5273",
+        "note_type": "生態情報",
+        "content": "周年経過はヒロオビウスグロアツバと同様で、1化目の個体はやや大きい。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "226",
+        "year": ""
+      },
+      "status": "retain_explicit_comparator",
+      "images": [
+        {
+          "path": "/tmp/cII/055.jpg",
+          "sha256": "4c4b654366b63ff7fe1c22b14fdbe0ccda3a88e02773ec41e61110acd111b660"
+        }
+      ]
+    },
+    {
+      "id": "note-1004743",
+      "before": {
+        "record_id": "note-1004743",
+        "insect_id": "species-3886",
+        "note_type": "生態情報",
+        "content": "比較的広食性だがブナ科のコナラ属（Quercus）を好み、クヌギ・コナラによく見られる。幼虫には緑色型と褐色型がある（同一卵塊からの飼育例では緑色型と褐色型が25対9）。配偶行動はウスバフユシャクなど他の種と同様で日没とともに生じ、早い時間に交尾に至る。産卵は130卵くらいの卵を帯状に産みつける（他種と異なる産卵様式）。",
+        "reference": "日本の冬尺蛾",
+        "page": "67",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1004743",
+        "insect_id": "species-3886",
+        "note_type": "生態情報",
+        "content": "比較的広食性だがブナ科のコナラ属（Quercus）を好み、クヌギ・コナラによく見られる。幼虫には緑色型と褐色型がある（同一卵塊からの飼育例では緑色型と褐色型が25対9）。配偶行動はウスバフユシャクなど他の種と同様で日没とともに生じ、早い時間に交尾に至る。産卵は130卵くらいの卵を帯状に産みつける（他種と異なる産卵様式）。",
+        "reference": "日本の冬尺蛾",
+        "page": "67",
+        "year": ""
+      },
+      "status": "retain_explicit_comparator",
+      "images": [
+        {
+          "path": "/tmp/prey_fuyu-7.jpg",
+          "sha256": "63d763d9f0a1a4afe6c699f24ef9a0ff7919571a0bc33d6c5140294a757b4a3e"
+        }
+      ]
+    },
+    {
+      "id": "note-1002409-adult-season",
+      "before": {
+        "record_id": "note-1002409-adult-season",
+        "insect_id": "species-4123",
+        "note_type": "出現時期",
+        "content": "5～6月と8月に出現するが前2種のように多くない",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002409-adult-season",
+        "insect_id": "species-4123",
+        "note_type": "出現時期",
+        "content": "5～6月と8月に出現するが、シロオビクロナミシャクやシラフシロオビナミシャクほど多くない。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "254",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-072.jpg",
+          "sha256": "7337e2b041a5abed1be5708a5f4a809332a5ceb804f405c90237b363c8599f8b"
+        },
+        {
+          "path": "/tmp/cI/p-073.jpg",
+          "sha256": "a2434d4022502c4036fcdd5db2f80c08183d16f01ebfda9356f1c5e667b0cd78"
+        }
+      ]
+    }
+  ],
+  "note_sha": "148c8dbebdedfd69e9c437d9205b310d48574d7a545f1dbefe58ef40b76c1405",
+  "before_sha256": "148c8dbebdedfd69e9c437d9205b310d48574d7a545f1dbefe58ef40b76c1405",
+  "after_sha256": "7771afdcfb913ce2af113f04e7f545fcf2f3f4de0692f26b76c44ea562f5c1f8",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "id": "note-1001522",
+      "before": {
+        "record_id": "note-1001522",
+        "insect_id": "species-20653",
+        "note_type": "生態情報",
+        "content": "本種と次の3種は北海道では、土中において蛹態で越冬することが観察されている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "377",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001522",
+        "insect_id": "species-20653",
+        "note_type": "生態情報",
+        "content": "フタオビキヨトウとミヤマフタオビキヨトウ、オオフタオビキヨトウ、ナガフタオビキヨトウは北海道では、土中において蛹態で越冬することが観察されている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "377",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cII/130.jpg",
+          "sha256": "58ef2e6867e482ac75ac5348e1f3561489c5c62f6da6e060c74c692236409c56"
+        },
+        {
+          "path": "/tmp/cII/131.jpg",
+          "sha256": "8ce7e839a5caaa3d6e50c39f91075ce2d2159b77cc5cab9eeca34192de1b958b"
+        }
+      ],
+      "beforeRaw": "note-1001522,species-20653,生態情報,本種と次の3種は北海道では、土中において蛹態で越冬することが観察されている。,日本産蛾類標準図鑑2,377,\r\n",
+      "afterRaw": "note-1001522,species-20653,生態情報,フタオビキヨトウとミヤマフタオビキヨトウ、オオフタオビキヨトウ、ナガフタオビキヨトウは北海道では、土中において蛹態で越冬することが観察されている。,日本産蛾類標準図鑑2,377,\r\n",
+      "original_line_index": 397
+    },
+    {
+      "id": "note-200467",
+      "before": {
+        "record_id": "note-200467",
+        "insect_id": "species-3440",
+        "note_type": "生態情報",
+        "content": "経過習性は前種とほぼ同じ。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200467",
+        "insect_id": "species-3440",
+        "note_type": "生態情報",
+        "content": "経過習性はヤマトカギバとほぼ同じ。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "114",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-001.jpg",
+          "sha256": "ac99bf85273b2af5d22add8ff1c96d75eaf17a4730816b92865e946b0f1818f2"
+        },
+        {
+          "path": "/tmp/cI/p-002.jpg",
+          "sha256": "9cbd25274f7cbbcfedf49b513ca37aa749e94c3d3d14c5e2d4dc39cdb8fa180e"
+        }
+      ],
+      "beforeRaw": "note-200467,species-3440,生態情報,経過習性は前種とほぼ同じ。,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-200467,species-3440,生態情報,経過習性はヤマトカギバとほぼ同じ。,日本産蛾類標準図鑑1,114,\r\n",
+      "original_line_index": 1387
+    },
+    {
+      "id": "note-200490",
+      "before": {
+        "record_id": "note-200490",
+        "insect_id": "species-3462",
+        "note_type": "生態情報",
+        "content": "経過習性は前種とほぼ同じと思われる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200490",
+        "insect_id": "species-3462",
+        "note_type": "生態情報",
+        "content": "経過習性はクロスジカギバとほぼ同じと思われる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "119",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-004.jpg",
+          "sha256": "81f8ceeeee0a77f005119fda62947887efb75260ed0de1e755a771d05961110f"
+        }
+      ],
+      "beforeRaw": "note-200490,species-3462,生態情報,経過習性は前種とほぼ同じと思われる。,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-200490,species-3462,生態情報,経過習性はクロスジカギバとほぼ同じと思われる。,日本産蛾類標準図鑑1,119,\r\n",
+      "original_line_index": 1450
+    },
+    {
+      "id": "note-1003416",
+      "before": {
+        "record_id": "note-1003416",
+        "insect_id": "species-3467",
+        "note_type": "生態情報",
+        "content": "年2化。幼虫は前種同様ウリノキにつくが、微小な二次刺毛があり、尾脚も退化していて前種とかなり相違が見られる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "120",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003416",
+        "insect_id": "species-3467",
+        "note_type": "生態情報",
+        "content": "年2化。幼虫はオオカギバ同様ウリノキにつくが、微小な二次刺毛があり、尾脚も退化していてオオカギバとかなり相違が見られる。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "120",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-005.jpg",
+          "sha256": "0b7fd3e9c769d8e6aae279e7bb5a3ac63979a6300854b837cf0e3092356c2dc1"
+        }
+      ],
+      "beforeRaw": "note-1003416,species-3467,生態情報,年2化。幼虫は前種同様ウリノキにつくが、微小な二次刺毛があり、尾脚も退化していて前種とかなり相違が見られる。,日本産蛾類標準図鑑1,120,\r\n",
+      "afterRaw": "note-1003416,species-3467,生態情報,年2化。幼虫はオオカギバ同様ウリノキにつくが、微小な二次刺毛があり、尾脚も退化していてオオカギバとかなり相違が見られる。,日本産蛾類標準図鑑1,120,\r\n",
+      "original_line_index": 1467
+    },
+    {
+      "id": "note-1003470",
+      "before": {
+        "record_id": "note-1003470",
+        "insect_id": "species-3665",
+        "note_type": "出現時期",
+        "content": "前種と同じように9～11月にあらわれる秋の蛾で、同時に採集されることも多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "156",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003470",
+        "insect_id": "species-3665",
+        "note_type": "出現時期",
+        "content": "ネグロエダシャクと同じように9～11月にあらわれる秋の蛾で、同時に採集されることも多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "156",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-024.jpg",
+          "sha256": "a635a45288e33cdf47fe4e20b5b1988e92514c731df545b00d410c4c4da464d2"
+        }
+      ],
+      "beforeRaw": "note-1003470,species-3665,出現時期,前種と同じように9～11月にあらわれる秋の蛾で、同時に採集されることも多い。,日本産蛾類標準図鑑1,156,\r\n",
+      "afterRaw": "note-1003470,species-3665,出現時期,ネグロエダシャクと同じように9～11月にあらわれる秋の蛾で、同時に採集されることも多い。,日本産蛾類標準図鑑1,156,\r\n",
+      "original_line_index": 1752
+    },
+    {
+      "id": "note-1002258",
+      "before": {
+        "record_id": "note-1002258",
+        "insect_id": "species-3747",
+        "note_type": "生態情報",
+        "content": "関東地方には前種との混生地もあるが、おおむね関東地方以南には本種、以北には前種が分布している。晩秋〜初冬の年1化。日没後1〜2時間内に配偶行動を始め、比較的遅い時間まで交尾行動を継続する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002258",
+        "insect_id": "species-3747",
+        "note_type": "生態情報",
+        "content": "関東地方にはウスオビフユエダシャクとの混生地もあるが、おおむね関東地方以南には本種、以北にはウスオビフユエダシャクが分布している。晩秋〜初冬の年1化。日没後1〜2時間内に配偶行動を始め、比較的遅い時間まで交尾行動を継続する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "174",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-033.jpg",
+          "sha256": "9538c1b862225176bf51e4edad5c27dc8d1bb3de3dd2a4243d2176552b1b6c46"
+        }
+      ],
+      "beforeRaw": "note-1002258,species-3747,生態情報,関東地方には前種との混生地もあるが、おおむね関東地方以南には本種、以北には前種が分布している。晩秋〜初冬の年1化。日没後1〜2時間内に配偶行動を始め、比較的遅い時間まで交尾行動を継続する。,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-1002258,species-3747,生態情報,関東地方にはウスオビフユエダシャクとの混生地もあるが、おおむね関東地方以南には本種、以北にはウスオビフユエダシャクが分布している。晩秋〜初冬の年1化。日没後1〜2時間内に配偶行動を始め、比較的遅い時間まで交尾行動を継続する。,日本産蛾類標準図鑑1,174,\r\n",
+      "original_line_index": 1851
+    },
+    {
+      "id": "note-1001613",
+      "before": {
+        "record_id": "note-1001613",
+        "insect_id": "species-3760",
+        "note_type": "生態情報",
+        "content": "♂成虫と幼虫の静止姿勢は前種と同様。かつては各地でクワ（クワ科）の害虫であったが、養蚕業の衰退とともに数が減り、本種は得がたい種になった。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "178",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001613",
+        "insect_id": "species-3760",
+        "note_type": "生態情報",
+        "content": "♂成虫と幼虫の静止姿勢はオカモトトゲエダシャクと同様。かつては各地でクワ（クワ科）の害虫であったが、養蚕業の衰退とともに数が減り、本種は得がたい種になった。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "177–178",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-034.jpg",
+          "sha256": "f217eeb0c9e2af1956aaaeccebba4832381b5f1522e2a459b29f5d47da76a4b9"
+        },
+        {
+          "path": "/tmp/cI/p-035.jpg",
+          "sha256": "3f01aec5fe14efed05a9670a999105b5a016779d53ad112ef18da625d664d46b"
+        }
+      ],
+      "beforeRaw": "note-1001613,species-3760,生態情報,♂成虫と幼虫の静止姿勢は前種と同様。かつては各地でクワ（クワ科）の害虫であったが、養蚕業の衰退とともに数が減り、本種は得がたい種になった。,日本産蛾類標準図鑑1,178,\r\n",
+      "afterRaw": "note-1001613,species-3760,生態情報,♂成虫と幼虫の静止姿勢はオカモトトゲエダシャクと同様。かつては各地でクワ（クワ科）の害虫であったが、養蚕業の衰退とともに数が減り、本種は得がたい種になった。,日本産蛾類標準図鑑1,177–178,\r\n",
+      "original_line_index": 1884
+    },
+    {
+      "id": "note-900446",
+      "before": {
+        "record_id": "note-900446",
+        "insect_id": "species-4048",
+        "note_type": "生態情報",
+        "content": "幼生期も未詳、前種とともに解明が待たれる",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900446",
+        "insect_id": "species-4048",
+        "note_type": "生態情報",
+        "content": "幼生期も未詳、ミチノクヒメシャクとともに解明が待たれる",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "239",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-065.jpg",
+          "sha256": "c1c98ca606724e7b03742f185a33e1d20c9b98bfd2e29e33e5a4242d1b924cab"
+        }
+      ],
+      "beforeRaw": "note-900446,species-4048,生態情報,幼生期も未詳、前種とともに解明が待たれる,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-900446,species-4048,生態情報,幼生期も未詳、ミチノクヒメシャクとともに解明が待たれる,日本産蛾類標準図鑑1,239,\r\n",
+      "original_line_index": 2190
+    },
+    {
+      "id": "note-999305",
+      "before": {
+        "record_id": "note-999305",
+        "insect_id": "species-1338",
+        "note_type": "出現時期",
+        "content": "日本では成虫は4〜5月と7〜8月に採集されている。過去の採集記録は次種と混同されている可能性がある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "287",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999305",
+        "insect_id": "species-1338",
+        "note_type": "出現時期",
+        "content": "日本では成虫は4〜5月と7〜8月に採集されている。過去の採集記録はニセナラクロオビキバガと混同されている可能性がある。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "287",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-110.jpg",
+          "sha256": "6bf7598a317955ed011bcfdd2ce240677cbc2e7b030e81c3ac49702f4ef522bd"
+        }
+      ],
+      "beforeRaw": "note-999305,species-1338,出現時期,日本では成虫は4〜5月と7〜8月に採集されている。過去の採集記録は次種と混同されている可能性がある。,日本産蛾類標準図鑑3,287,\r\n",
+      "afterRaw": "note-999305,species-1338,出現時期,日本では成虫は4〜5月と7〜8月に採集されている。過去の採集記録はニセナラクロオビキバガと混同されている可能性がある。,日本産蛾類標準図鑑3,287,\r\n",
+      "original_line_index": 4956
+    },
+    {
+      "id": "note-1005356",
+      "before": {
+        "record_id": "note-1005356",
+        "insect_id": "species-3535",
+        "note_type": "生態情報",
+        "content": "前種と同様、昼間は葉の表面に止まっていることが多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "130",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005356",
+        "insect_id": "species-3535",
+        "note_type": "生態情報",
+        "content": "ギンツバメと同様、昼間は葉の表面に止まっていることが多い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "130",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-010.jpg",
+          "sha256": "358ea7cf1d46c6ed784c61d514d3876309fe82f0c3d0e117b536d7fd50b5c712"
+        }
+      ],
+      "beforeRaw": "note-1005356,species-3535,生態情報,前種と同様、昼間は葉の表面に止まっていることが多い。,日本産蛾類標準図鑑1,130,\r\n",
+      "afterRaw": "note-1005356,species-3535,生態情報,ギンツバメと同様、昼間は葉の表面に止まっていることが多い。,日本産蛾類標準図鑑1,130,\r\n",
+      "original_line_index": 6051
+    },
+    {
+      "id": "note-1005368",
+      "before": {
+        "record_id": "note-1005368",
+        "insect_id": "species-3636",
+        "note_type": "生態情報",
+        "content": "前種と同様に、静止時は前翅と後翅が離れる特異な姿勢をとる。地域によって年2～4化するものと推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "151",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005368",
+        "insect_id": "species-3636",
+        "note_type": "生態情報",
+        "content": "スカシエダシャクと同様に、静止時は前翅と後翅が離れる特異な姿勢をとる。地域によって年2～4化するものと推定される。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "151",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-021.jpg",
+          "sha256": "8a8803f689e8a9ee5b7249eb0cfc673fb3282930caf9f30986458ab6305cefc0"
+        }
+      ],
+      "beforeRaw": "note-1005368,species-3636,生態情報,前種と同様に、静止時は前翅と後翅が離れる特異な姿勢をとる。地域によって年2～4化するものと推定される。,日本産蛾類標準図鑑1,151,\r\n",
+      "afterRaw": "note-1005368,species-3636,生態情報,スカシエダシャクと同様に、静止時は前翅と後翅が離れる特異な姿勢をとる。地域によって年2～4化するものと推定される。,日本産蛾類標準図鑑1,151,\r\n",
+      "original_line_index": 6063
+    },
+    {
+      "id": "note-1002409-adult-season",
+      "before": {
+        "record_id": "note-1002409-adult-season",
+        "insect_id": "species-4123",
+        "note_type": "出現時期",
+        "content": "5～6月と8月に出現するが前2種のように多くない",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002409-adult-season",
+        "insect_id": "species-4123",
+        "note_type": "出現時期",
+        "content": "5～6月と8月に出現するが、シロオビクロナミシャクやシラフシロオビナミシャクほど多くない。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "254",
+        "year": ""
+      },
+      "status": "clarify_source_relative_pointer",
+      "images": [
+        {
+          "path": "/tmp/cI/p-072.jpg",
+          "sha256": "7337e2b041a5abed1be5708a5f4a809332a5ceb804f405c90237b363c8599f8b"
+        },
+        {
+          "path": "/tmp/cI/p-073.jpg",
+          "sha256": "a2434d4022502c4036fcdd5db2f80c08183d16f01ebfda9356f1c5e667b0cd78"
+        }
+      ],
+      "beforeRaw": "note-1002409-adult-season,species-4123,出現時期,5～6月と8月に出現するが前2種のように多くない,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-1002409-adult-season,species-4123,出現時期,5～6月と8月に出現するが、シロオビクロナミシャクやシラフシロオビナミシャクほど多くない。,日本産蛾類標準図鑑1,254,\r\n",
+      "original_line_index": 2253
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "note-1003886",
+      "insect_id": "species-5273",
+      "note_type": "生態情報",
+      "content": "周年経過はヒロオビウスグロアツバと同様で、1化目の個体はやや大きい。",
+      "reference": "日本産蛾類標準図鑑2",
+      "page": "226",
+      "year": ""
+    },
+    {
+      "record_id": "note-1004743",
+      "insect_id": "species-3886",
+      "note_type": "生態情報",
+      "content": "比較的広食性だがブナ科のコナラ属（Quercus）を好み、クヌギ・コナラによく見られる。幼虫には緑色型と褐色型がある（同一卵塊からの飼育例では緑色型と褐色型が25対9）。配偶行動はウスバフユシャクなど他の種と同様で日没とともに生じ、早い時間に交尾に至る。産卵は130卵くらいの卵を帯状に産みつける（他種と異なる産卵様式）。",
+      "reference": "日本の冬尺蛾",
+      "page": "67",
+      "year": ""
+    }
+  ]
+}
