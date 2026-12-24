@@ -1,0 +1,2710 @@
+{
+  "scope": "日本産カミキリムシ p662 species-level ecology and original host index pp684–765: 23 explicitly nominotypical host entries copied to izuinsulana; all 23 existing nominate records preserved. 2 aggregate claims and ケヤキ source scope hold; eight independent Sayabane rows preserved. No biological absence asserted or taxon transfer.",
+  "archive": [
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-d35f1394bcd150",
+        "insect_id": "species-23008",
+        "plant_name": "カキノキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-d35f1394bcd150,species-23008,カキノキ,カキノキ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19918
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-c5538f3ba24342",
+        "insect_id": "species-23008",
+        "plant_name": "シオジ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-c5538f3ba24342,species-23008,シオジ,モクセイ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19919
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-2fd1e63d232b03",
+        "insect_id": "species-23008",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-2fd1e63d232b03,species-23008,ウメ,バラ科,,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19920
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-e0fbe77d8ff841",
+        "insect_id": "species-23008",
+        "plant_name": "オオシラビソ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-e0fbe77d8ff841,species-23008,オオシラビソ,マツ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19921
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-aa5942b16800c9",
+        "insect_id": "species-23008",
+        "plant_name": "シラビソ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-aa5942b16800c9,species-23008,シラビソ,マツ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19922
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-21d79d631777b1",
+        "insect_id": "species-23008",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-21d79d631777b1,species-23008,カラマツ,マツ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19923
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-88b7c26fb0a0d7",
+        "insect_id": "species-23008",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-88b7c26fb0a0d7,species-23008,ツガ,マツ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19924
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-c88b33cfdd502d",
+        "insect_id": "species-23008",
+        "plant_name": "サワグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-c88b33cfdd502d,species-23008,サワグルミ,クルミ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19925
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-45b4e5b4f20a70",
+        "insect_id": "species-23008",
+        "plant_name": "アカシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-45b4e5b4f20a70,species-23008,アカシデ,カバノキ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19926
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-929be55c12ce2e",
+        "insect_id": "species-23008",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-929be55c12ce2e,species-23008,クリ,ブナ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19927
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-2f310aad65addd",
+        "insect_id": "species-23008",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-2f310aad65addd,species-23008,クヌギ,ブナ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19928
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-e60fc4d6c06d17",
+        "insect_id": "species-23008",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-e60fc4d6c06d17,species-23008,ミズナラ,ブナ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19929
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-9dc431d8c4aca8",
+        "insect_id": "species-23008",
+        "plant_name": "カナクギノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-9dc431d8c4aca8,species-23008,カナクギノキ,クスノキ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19931
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-c4c7e0827bad3e",
+        "insect_id": "species-23008",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-c4c7e0827bad3e,species-23008,タブノキ,クスノキ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19932
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-1e0722c46ee10d",
+        "insect_id": "species-23008",
+        "plant_name": "フサザクラ",
+        "plant_family": "フサザクラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-1e0722c46ee10d,species-23008,フサザクラ,フサザクラ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19933
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-ebd97fa39b1f6d",
+        "insect_id": "species-23008",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-ebd97fa39b1f6d,species-23008,ウワミズザクラ,バラ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19934
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-4735febc9d933a",
+        "insect_id": "species-23008",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-4735febc9d933a,species-23008,ヤマザクラ,バラ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19935
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-539b7dc68d6bb8",
+        "insect_id": "species-23008",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-539b7dc68d6bb8,species-23008,アズキナシ,バラ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19936
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-d272b8c8e8a2ef",
+        "insect_id": "species-23008",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-d272b8c8e8a2ef,species-23008,ナナカマド,バラ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19937
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-6f08f01a19ef75",
+        "insect_id": "species-23008",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-6f08f01a19ef75,species-23008,アカメガシワ,トウダイグサ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19938
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-c2a9a527061556",
+        "insect_id": "species-23008",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-c2a9a527061556,species-23008,ヌルデ,ウルシ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19939
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-84d805c0829166",
+        "insect_id": "species-23008",
+        "plant_name": "テツカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-84d805c0829166,species-23008,テツカエデ,ムクロジ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19940
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-comprehensive-9547cb7f71d1e4",
+        "insect_id": "species-23008",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-comprehensive-9547cb7f71d1e4,species-23008,カエデ類,ムクロジ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19941
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "hostplant-909001",
+      "insect_id": "species-23007",
+      "plant_name": "カキノキ",
+      "plant_family": "カキノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909002",
+      "insect_id": "species-23007",
+      "plant_name": "シオジ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909853",
+      "insect_id": "species-23008",
+      "plant_name": "タマアジサイ",
+      "plant_family": "アジサイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉・葉柄・若枝",
+      "life_stage": "成虫",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+    },
+    {
+      "record_id": "hostplant-909854",
+      "insect_id": "species-23008",
+      "plant_name": "ラセイタソウ",
+      "plant_family": "イラクサ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 著者は両種が後食した可能性が強いとしたが、後食中の個体は未確認（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909855",
+      "insect_id": "species-23008",
+      "plant_name": "ハチジョウイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 後食中の個体は未確認で種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909856",
+      "insect_id": "species-23008",
+      "plant_name": "オオムラサキシキブ",
+      "plant_family": "シソ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年7月5日、御蔵島でシラホシカミキリ属2種の成虫を葉上に確認し、少数の後食痕を認めた / 観察例が少なく種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909857",
+      "insect_id": "species-23008",
+      "plant_name": "オオシマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年7月4日、御蔵島の下生え2箇所でシラホシカミキリ属の後食痕を確認 / 成虫の種別摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909858",
+      "insect_id": "species-23008",
+      "plant_name": "ゴトウヅル",
+      "plant_family": "ユキノシタ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年、御蔵島の1株からわずかなシラホシカミキリ属の後食痕を確認 / 2種ともに後食するかは不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909878",
+      "insect_id": "species-23008",
+      "plant_name": "ハクサンボク",
+      "plant_family": "ガマズミ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-5-takakuwa-2012-glenea",
+      "notes": "2011年4月19日、御蔵島のハクサンボク低木に前年のものと思われるシラホシカミキリ属の後食痕を確認 / 同年8月5〜6日にも多数の後食痕を認めたが、種別の摂食は未確認（高桑2012 pp. 53–54）"
+    },
+    {
+      "record_id": "hostplant-909879",
+      "insect_id": "species-23008",
+      "plant_name": "ハチジョウイボタ",
+      "plant_family": "モクセイ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-5-takakuwa-2012-glenea",
+      "notes": "2011年8月5〜6日、御蔵島でハチジョウイボタに痕跡的な食痕を認めたが、シラホシカミキリ属によるかは未確認（高桑2012 p.53）"
+    },
+    {
+      "record_id": "hostplant-910182",
+      "insect_id": "species-23007",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0009",
+      "insect_id": "species-23007",
+      "plant_name": "オオシラビソ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0015",
+      "insect_id": "species-23007",
+      "plant_name": "シラビソ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0023",
+      "insect_id": "species-23007",
+      "plant_name": "カラマツ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0052",
+      "insect_id": "species-23007",
+      "plant_name": "ツガ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0090",
+      "insect_id": "species-23007",
+      "plant_name": "サワグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0023",
+      "insect_id": "species-23007",
+      "plant_name": "アカシデ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0036",
+      "insect_id": "species-23007",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0086",
+      "insect_id": "species-23007",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0106",
+      "insect_id": "species-23007",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0164",
+      "insect_id": "species-23007",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0063",
+      "insect_id": "species-23007",
+      "plant_name": "カナクギノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0081",
+      "insect_id": "species-23007",
+      "plant_name": "タブノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0088",
+      "insect_id": "species-23007",
+      "plant_name": "フサザクラ",
+      "plant_family": "フサザクラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0124",
+      "insect_id": "species-23007",
+      "plant_name": "ウワミズザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0127",
+      "insect_id": "species-23007",
+      "plant_name": "ヤマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0148",
+      "insect_id": "species-23007",
+      "plant_name": "アズキナシ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0152",
+      "insect_id": "species-23007",
+      "plant_name": "ナナカマド",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0199",
+      "insect_id": "species-23007",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0223",
+      "insect_id": "species-23007",
+      "plant_name": "ヌルデ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0237",
+      "insect_id": "species-23007",
+      "plant_name": "テツカエデ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0250",
+      "insect_id": "species-23007",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-7a064d0c26c62c",
+      "insect_id": "species-23007",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-6330032243832c",
+      "insect_id": "species-23007",
+      "plant_name": "針葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-939dcfe4855a58",
+      "insect_id": "species-23008",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-bdff66250e2cfd",
+      "insect_id": "species-23008",
+      "plant_name": "針葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-a3740f07a2ef92",
+      "insect_id": "species-23008",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-ndl-literature-20261125-025",
+      "insect_id": "species-23007",
+      "plant_name": "ツシマナナカマド",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "枯枝",
+      "life_stage": "幼虫",
+      "reference": "kiberihamushi-45-1-konishi-2022 p. 66",
+      "notes": "兎和野の野外由来の枯枝群から成虫1頭が羽脱 / 原報では和名と個体数を記録（該当頁 66）"
+    }
+  ],
+  "changes": [],
+  "source_evidence": [
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-939dcfe4855a58",
+        "insect_id": "species-23008",
+        "plant_name": "広葉樹",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-comprehensive-7a064d0c26c62c",
+          "insect_id": "species-23007",
+          "plant_name": "広葉樹",
+          "plant_family": "",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/saper-336.jpg",
+      "sha256": "4173813ae7afacb5b0110b7dd28bfe23b72918672b17992c1016e3b4d7345422",
+      "status": "aggregate_scope_hold",
+      "source_page": 662,
+      "literal": "species-level 広葉樹・マツ科針葉樹"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-bdff66250e2cfd",
+        "insect_id": "species-23008",
+        "plant_name": "針葉樹",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-comprehensive-6330032243832c",
+          "insect_id": "species-23007",
+          "plant_name": "針葉樹",
+          "plant_family": "",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/saper-336.jpg",
+      "sha256": "4173813ae7afacb5b0110b7dd28bfe23b72918672b17992c1016e3b4d7345422",
+      "status": "aggregate_scope_hold",
+      "source_page": 662,
+      "literal": "species-level 広葉樹・マツ科針葉樹"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-d35f1394bcd150",
+        "insect_id": "species-23008",
+        "plant_name": "カキノキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "hostplant-909001",
+          "insect_id": "species-23007",
+          "plant_name": "カキノキ",
+          "plant_family": "カキノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-385.jpg",
+      "sha256": "945d620323bf852ef374c9700e8e70df44eafe70b025acb2f527385c05b3d4ed",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "760–761",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-c5538f3ba24342",
+        "insect_id": "species-23008",
+        "plant_name": "シオジ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "hostplant-909002",
+          "insect_id": "species-23007",
+          "plant_name": "シオジ",
+          "plant_family": "モクセイ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-387.jpg",
+      "sha256": "fb5b9a5923171ea1114223488a1a49d80a16de13e100257dfc42bd8c62f174a2",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "764–765",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-2fd1e63d232b03",
+        "insect_id": "species-23008",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "hostplant-910182",
+          "insect_id": "species-23007",
+          "plant_name": "ウメ",
+          "plant_family": "バラ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-372.jpg",
+      "sha256": "5cf13a4e5a63451faf518a66e515397944ce3afa55800efe7b8049c160c7c98f",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "734–735",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-e0fbe77d8ff841",
+        "insect_id": "species-23008",
+        "plant_name": "オオシラビソ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB175183-0009",
+          "insect_id": "species-23007",
+          "plant_name": "オオシラビソ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-347.jpg",
+      "sha256": "36f77f45bd24937e81aa373c22eef67495a105b0b439e3f4dd49a3a72576f84c",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "684–685",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-aa5942b16800c9",
+        "insect_id": "species-23008",
+        "plant_name": "シラビソ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB175183-0015",
+          "insect_id": "species-23007",
+          "plant_name": "シラビソ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-347.jpg",
+      "sha256": "36f77f45bd24937e81aa373c22eef67495a105b0b439e3f4dd49a3a72576f84c",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "684–685",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-21d79d631777b1",
+        "insect_id": "species-23008",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB175183-0023",
+          "insect_id": "species-23007",
+          "plant_name": "カラマツ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-348.jpg",
+      "sha256": "83b6f4ef48fb008fb5094422e18bc06bc08c3db4c903f6ca25efb73ef8812a88",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "686–687",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-88b7c26fb0a0d7",
+        "insect_id": "species-23008",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB175183-0052",
+          "insect_id": "species-23007",
+          "plant_name": "ツガ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-350.jpg",
+      "sha256": "6f828aac89d16320a51396cb5b3bcafd4fb0b137ccc994a8a0d5333cb69859d5",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "690–691",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-c88b33cfdd502d",
+        "insect_id": "species-23008",
+        "plant_name": "サワグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB175183-0090",
+          "insect_id": "species-23007",
+          "plant_name": "サワグルミ",
+          "plant_family": "クルミ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-352.jpg",
+      "sha256": "29f6f48a272baf0aa04f80162fcbe7231e68c664f6b62d952279525516f87f4f",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "694–695",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-45b4e5b4f20a70",
+        "insect_id": "species-23008",
+        "plant_name": "アカシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB-0023",
+          "insect_id": "species-23007",
+          "plant_name": "アカシデ",
+          "plant_family": "カバノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-356.jpg",
+      "sha256": "bee9230d4b1f69a20f6bb10895a1cf672da431ed5a5d0745e25c8909556394e5",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "702–703",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-929be55c12ce2e",
+        "insect_id": "species-23008",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB-0036",
+          "insect_id": "species-23007",
+          "plant_name": "クリ",
+          "plant_family": "ブナ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-357.jpg",
+      "sha256": "f216ab7c260f3eec4c5df53d29e4c0fd5d55f5371364c0836ad7b5f13561cd16",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "704–705",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-2f310aad65addd",
+        "insect_id": "species-23008",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB-0086",
+          "insect_id": "species-23007",
+          "plant_name": "クヌギ",
+          "plant_family": "ブナ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-359.jpg",
+      "sha256": "e49450cdb7af3190a45befc1035493cb46d65902d8c606015b243da3c8dd36ad",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "708–709",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-e60fc4d6c06d17",
+        "insect_id": "species-23008",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB-0106",
+          "insect_id": "species-23007",
+          "plant_name": "ミズナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-360.jpg",
+      "sha256": "e8bd86843651653dab81d4aed527eb149c6244ba46120a3b5f25d24437a83587",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "710–711",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-a3740f07a2ef92",
+        "insect_id": "species-23008",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-KDB-0164",
+          "insect_id": "species-23007",
+          "plant_name": "ケヤキ",
+          "plant_family": "ニレ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-362.jpg",
+      "sha256": "745119ed2db3ec3148250e3fa4d7064cc1d701a40c5c4a2b1041de675a58aeec",
+      "status": "adjacency_hold",
+      "source_page": "714–715",
+      "literal": "ケヤキ no Glenea; next ニレ類 lists G. relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-9dc431d8c4aca8",
+        "insect_id": "species-23008",
+        "plant_name": "カナクギノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0063",
+          "insect_id": "species-23007",
+          "plant_name": "カナクギノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-367.jpg",
+      "sha256": "fa78b7e6506a55a48f532215f5c6c8af9fb74f276d606f39652e9a5c418bbfdd",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "724–725",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-c4c7e0827bad3e",
+        "insect_id": "species-23008",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0081",
+          "insect_id": "species-23007",
+          "plant_name": "タブノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-367.jpg",
+      "sha256": "fa78b7e6506a55a48f532215f5c6c8af9fb74f276d606f39652e9a5c418bbfdd",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "724–725",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-1e0722c46ee10d",
+        "insect_id": "species-23008",
+        "plant_name": "フサザクラ",
+        "plant_family": "フサザクラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0088",
+          "insect_id": "species-23007",
+          "plant_name": "フサザクラ",
+          "plant_family": "フサザクラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-368.jpg",
+      "sha256": "7463b9f76662a3a78b91f7ebcb88375cd122a4ff36ccebe4897307822ff5efab",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "726–727",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-ebd97fa39b1f6d",
+        "insect_id": "species-23008",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0124",
+          "insect_id": "species-23007",
+          "plant_name": "ウワミズザクラ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-371.jpg",
+      "sha256": "549b4179a0fe65836168576b5be60ed494cca17dda67df63c69f84d2f680a901",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "732–733",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-4735febc9d933a",
+        "insect_id": "species-23008",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0127",
+          "insect_id": "species-23007",
+          "plant_name": "ヤマザクラ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-371.jpg",
+      "sha256": "549b4179a0fe65836168576b5be60ed494cca17dda67df63c69f84d2f680a901",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "732–733",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-539b7dc68d6bb8",
+        "insect_id": "species-23008",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0148",
+          "insect_id": "species-23007",
+          "plant_name": "アズキナシ",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-373.jpg",
+      "sha256": "3930e35925867e59515fc171b205e19d60fe6978b31e822d9cf435a35a2f1ba5",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "736–737",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-d272b8c8e8a2ef",
+        "insect_id": "species-23008",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0152",
+          "insect_id": "species-23007",
+          "plant_name": "ナナカマド",
+          "plant_family": "バラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-373.jpg",
+      "sha256": "3930e35925867e59515fc171b205e19d60fe6978b31e822d9cf435a35a2f1ba5",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "736–737",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-6f08f01a19ef75",
+        "insect_id": "species-23008",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0199",
+          "insect_id": "species-23007",
+          "plant_name": "アカメガシワ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-375.jpg",
+      "sha256": "63fe61f38a770cc03341a17d4d4c5e84b782bc14108f2062e190e6010df8ee2a",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "740–741",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-c2a9a527061556",
+        "insect_id": "species-23008",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0223",
+          "insect_id": "species-23007",
+          "plant_name": "ヌルデ",
+          "plant_family": "ウルシ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-377.jpg",
+      "sha256": "d0426f83658773abd65dfa63f963e1f6372312936892f55ce148f4dcdd6b824a",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "744–745",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-84d805c0829166",
+        "insect_id": "species-23008",
+        "plant_name": "テツカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0237",
+          "insect_id": "species-23007",
+          "plant_name": "テツカエデ",
+          "plant_family": "ムクロジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-378.jpg",
+      "sha256": "cc44b5ed5ea5d361c9f206d2e107f04be8bf5e8b27161b3d1219fb7a17e36a29",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "746–747",
+      "literal": "Glenea relicta relicta"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-comprehensive-9547cb7f71d1e4",
+        "insect_id": "species-23008",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominate": [
+        {
+          "record_id": "host-kamikiri-derived-base-192-220-0250",
+          "insect_id": "species-23007",
+          "plant_name": "カエデ類",
+          "plant_family": "ムクロジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "source_image": "/tmp/atlas_a_longhorn/index-379.jpg",
+      "sha256": "debeafafe6cf64d377e3d68a321d9e299825997385202399e89316a0919c42c1",
+      "status": "exact_nominate_index_not_izuinsulana",
+      "source_page": "748–749",
+      "literal": "Glenea relicta relicta"
+    }
+  ],
+  "original_source_visual": "Independently inspected all 21 original spreads at full resolution, matching exact source hashes and every cited plant heading; 23 exact nominate, 3 holds.",
+  "historical_guard_sha256": {
+    "japanese-longhorn-beetles-2007-comprehensive-integrity-2026-07-12.json": "e17b1b84824b4381a5bc95afbe8b759247a34931f768e26974f502d2bff70e34",
+    "host-role13-original-2026-12-24.json": "54d5d3f9a51070d2b087277a18d9641a141394413440f033a95be5cb1feab305"
+  },
+  "historical_rows": [
+    {
+      "action_id": "KCI-3b1efe68f322da",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-d35f1394bcd150",
+        "insect_id": "species-23008",
+        "plant_name": "カキノキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-5a8752ede3bbaa",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-c5538f3ba24342",
+        "insect_id": "species-23008",
+        "plant_name": "シオジ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-9019227972aae3",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-2fd1e63d232b03",
+        "insect_id": "species-23008",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-5768b2b06baa79",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-e0fbe77d8ff841",
+        "insect_id": "species-23008",
+        "plant_name": "オオシラビソ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-b2b24520f8269f",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-aa5942b16800c9",
+        "insect_id": "species-23008",
+        "plant_name": "シラビソ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-20e32551807c9b",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-21d79d631777b1",
+        "insect_id": "species-23008",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-f85ed32afd0e58",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-88b7c26fb0a0d7",
+        "insect_id": "species-23008",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-ae99e012ebeb5b",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-c88b33cfdd502d",
+        "insect_id": "species-23008",
+        "plant_name": "サワグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-87fc5b1cf45ad9",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-45b4e5b4f20a70",
+        "insect_id": "species-23008",
+        "plant_name": "アカシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-fef5dde9830942",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-929be55c12ce2e",
+        "insect_id": "species-23008",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-56facbd382fe5a",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-2f310aad65addd",
+        "insect_id": "species-23008",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-96433cde0c3dbb",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-e60fc4d6c06d17",
+        "insect_id": "species-23008",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-644e73f4c427bd",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-9dc431d8c4aca8",
+        "insect_id": "species-23008",
+        "plant_name": "カナクギノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-5a033fafe46153",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-c4c7e0827bad3e",
+        "insect_id": "species-23008",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-c514951d53efb2",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-1e0722c46ee10d",
+        "insect_id": "species-23008",
+        "plant_name": "フサザクラ",
+        "plant_family": "フサザクラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-f7ae489e1f45d1",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-ebd97fa39b1f6d",
+        "insect_id": "species-23008",
+        "plant_name": "ウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-fef44f58761a27",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-4735febc9d933a",
+        "insect_id": "species-23008",
+        "plant_name": "ヤマザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-32505c58e37e2c",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-539b7dc68d6bb8",
+        "insect_id": "species-23008",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-17fe3296aad6e7",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-d272b8c8e8a2ef",
+        "insect_id": "species-23008",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-4a2a55596fa2be",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-6f08f01a19ef75",
+        "insect_id": "species-23008",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-d0f126e3349e13",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-c2a9a527061556",
+        "insect_id": "species-23008",
+        "plant_name": "ヌルデ",
+        "plant_family": "ウルシ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-fe388978ba3290",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-84d805c0829166",
+        "insect_id": "species-23008",
+        "plant_name": "テツカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    },
+    {
+      "action_id": "KCI-95ac5b8b0664f1",
+      "op": "add_host",
+      "insect_id": "species-23008",
+      "current_japanese_name": "シラホシカミキリ 伊豆諸島亜種",
+      "current_scientific_name": "Glenea (Glenea) relicta izuinsulana Fujita, 1980",
+      "before": null,
+      "after": {
+        "record_id": "host-kamikiri-comprehensive-9547cb7f71d1e4",
+        "insect_id": "species-23008",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "evidence": {
+        "pdf_file": "日本産カミキリムシ_compressed.pdf",
+        "source_pdf_sha256": "52299895c14c1fd1c74279dca00f6fd9ba64d36d69e3bf3dd9c3a29a92802e77",
+        "pdf_page": "165",
+        "printed_page": "662-663",
+        "source_scope": "Glenea relicta 種レベル寄主索引",
+        "basis": "original_pdf_visually_verified",
+        "reason": "亜種を限定しない24件を共有"
+      }
+    }
+  ],
+  "protected_notes": [
+    {
+      "record_id": "note-1005176",
+      "insect_id": "species-23008",
+      "note_type": "生態情報",
+      "content": "御蔵島で2010年6〜7月に成虫が観察された。同属のリュウキュウルリボシカミキリと合わせてタマアジサイに後食痕が多く、ガクアジサイでは見つからなかった。ラセイタソウとハチジョウイチゴの葉上では両種が確認されたが、それぞれの後食の有無は確定していない。",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "page": "18-21",
+      "year": "2011"
+    },
+    {
+      "record_id": "note-1005184",
+      "insect_id": "species-23008",
+      "note_type": "生態情報",
+      "content": "御蔵島では2011年8月上旬に活動末期の成虫が確認された。シラホシカミキリ属2種の後食痕はタマアジサイに最も多く、次いでハクサンボクに多かった。4月の食痕は前年のものとみられ、三宅島のカラムシの食痕は種まで特定されていない。",
+      "reference": "sayabane-5-takakuwa-2012-glenea",
+      "page": "53-54",
+      "year": "2012"
+    },
+    {
+      "record_id": "note-kamikiri-comprehensive-1f47c28ce2f827",
+      "insect_id": "species-23007",
+      "note_type": "出現時期",
+      "content": "5〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "662-663",
+      "year": "2007"
+    },
+    {
+      "record_id": "note-kamikiri-comprehensive-e1db6109b92e5a",
+      "insect_id": "species-23007",
+      "note_type": "生態情報",
+      "content": "成虫は広葉樹の伐採木にも集まる。幼虫は各種広葉樹やマツ科の針葉樹の樹皮下を食べ、辺材に浅く入って蛹室をつくる。",
+      "reference": "日本産カミキリムシ",
+      "page": "662",
+      "year": "2007"
+    },
+    {
+      "record_id": "note-kamikiri-comprehensive-bb3c5e94c7414b",
+      "insect_id": "species-23008",
+      "note_type": "出現時期",
+      "content": "5〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "662-663",
+      "year": "2007"
+    },
+    {
+      "record_id": "note-kamikiri-comprehensive-4dfd0bc6508320",
+      "insect_id": "species-23008",
+      "note_type": "生態情報",
+      "content": "成虫は広葉樹の伐採木にも集まる。幼虫は各種広葉樹やマツ科の針葉樹の樹皮下を食べ、辺材に浅く入って蛹室をつくる。",
+      "reference": "日本産カミキリムシ",
+      "page": "662",
+      "year": "2007"
+    }
+  ],
+  "before_sha256": "16c08ef9b7e795c005a90e2b8fd94158ae346ede3326417f98a3733330a83bd7",
+  "after_sha256": "a561443500c6f78125700abe42979ba5cf75a49a216ea86b1e3336264acbf9ca",
+  "before_count": 21979,
+  "after_count": 21956,
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-909001",
+      "insect_id": "species-23007",
+      "plant_name": "カキノキ",
+      "plant_family": "カキノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909002",
+      "insect_id": "species-23007",
+      "plant_name": "シオジ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909853",
+      "insect_id": "species-23008",
+      "plant_name": "タマアジサイ",
+      "plant_family": "アジサイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉・葉柄・若枝",
+      "life_stage": "成虫",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+    },
+    {
+      "record_id": "hostplant-909854",
+      "insect_id": "species-23008",
+      "plant_name": "ラセイタソウ",
+      "plant_family": "イラクサ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 著者は両種が後食した可能性が強いとしたが、後食中の個体は未確認（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909855",
+      "insect_id": "species-23008",
+      "plant_name": "ハチジョウイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 後食中の個体は未確認で種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909856",
+      "insect_id": "species-23008",
+      "plant_name": "オオムラサキシキブ",
+      "plant_family": "シソ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年7月5日、御蔵島でシラホシカミキリ属2種の成虫を葉上に確認し、少数の後食痕を認めた / 観察例が少なく種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909857",
+      "insect_id": "species-23008",
+      "plant_name": "オオシマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年7月4日、御蔵島の下生え2箇所でシラホシカミキリ属の後食痕を確認 / 成虫の種別摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909858",
+      "insect_id": "species-23008",
+      "plant_name": "ゴトウヅル",
+      "plant_family": "ユキノシタ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年、御蔵島の1株からわずかなシラホシカミキリ属の後食痕を確認 / 2種ともに後食するかは不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909878",
+      "insect_id": "species-23008",
+      "plant_name": "ハクサンボク",
+      "plant_family": "ガマズミ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-5-takakuwa-2012-glenea",
+      "notes": "2011年4月19日、御蔵島のハクサンボク低木に前年のものと思われるシラホシカミキリ属の後食痕を確認 / 同年8月5〜6日にも多数の後食痕を認めたが、種別の摂食は未確認（高桑2012 pp. 53–54）"
+    },
+    {
+      "record_id": "hostplant-909879",
+      "insect_id": "species-23008",
+      "plant_name": "ハチジョウイボタ",
+      "plant_family": "モクセイ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-5-takakuwa-2012-glenea",
+      "notes": "2011年8月5〜6日、御蔵島でハチジョウイボタに痕跡的な食痕を認めたが、シラホシカミキリ属によるかは未確認（高桑2012 p.53）"
+    },
+    {
+      "record_id": "hostplant-910182",
+      "insect_id": "species-23007",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0009",
+      "insect_id": "species-23007",
+      "plant_name": "オオシラビソ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0015",
+      "insect_id": "species-23007",
+      "plant_name": "シラビソ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0023",
+      "insect_id": "species-23007",
+      "plant_name": "カラマツ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0052",
+      "insect_id": "species-23007",
+      "plant_name": "ツガ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB175183-0090",
+      "insect_id": "species-23007",
+      "plant_name": "サワグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0023",
+      "insect_id": "species-23007",
+      "plant_name": "アカシデ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0036",
+      "insect_id": "species-23007",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0086",
+      "insect_id": "species-23007",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0106",
+      "insect_id": "species-23007",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-KDB-0164",
+      "insect_id": "species-23007",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0063",
+      "insect_id": "species-23007",
+      "plant_name": "カナクギノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0081",
+      "insect_id": "species-23007",
+      "plant_name": "タブノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0088",
+      "insect_id": "species-23007",
+      "plant_name": "フサザクラ",
+      "plant_family": "フサザクラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0124",
+      "insect_id": "species-23007",
+      "plant_name": "ウワミズザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0127",
+      "insect_id": "species-23007",
+      "plant_name": "ヤマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0148",
+      "insect_id": "species-23007",
+      "plant_name": "アズキナシ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0152",
+      "insect_id": "species-23007",
+      "plant_name": "ナナカマド",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0199",
+      "insect_id": "species-23007",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0223",
+      "insect_id": "species-23007",
+      "plant_name": "ヌルデ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0237",
+      "insect_id": "species-23007",
+      "plant_name": "テツカエデ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-derived-base-192-220-0250",
+      "insect_id": "species-23007",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-7a064d0c26c62c",
+      "insect_id": "species-23007",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-6330032243832c",
+      "insect_id": "species-23007",
+      "plant_name": "針葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-939dcfe4855a58",
+      "insect_id": "species-23008",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-bdff66250e2cfd",
+      "insect_id": "species-23008",
+      "plant_name": "針葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-a3740f07a2ef92",
+      "insect_id": "species-23008",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-ndl-literature-20261125-025",
+      "insect_id": "species-23007",
+      "plant_name": "ツシマナナカマド",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "枯枝",
+      "life_stage": "幼虫",
+      "reference": "kiberihamushi-45-1-konishi-2022 p. 66",
+      "notes": "兎和野の野外由来の枯枝群から成虫1頭が羽脱 / 原報では和名と個体数を記録（該当頁 66）"
+    }
+  ]
+}
