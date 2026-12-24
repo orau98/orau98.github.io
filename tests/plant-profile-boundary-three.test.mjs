@@ -1,3 +1,4 @@
+import {projectBlank40ToPriorCsv} from './helpers/plantBlank40History.mjs';
 import {projectBoundary3ToPriorCsv} from './helpers/plantBoundary3History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -28,7 +29,7 @@ test('three cross-page original botanical fields and exact source pages, not inv
 
 test('strict boundary CSV projection reproduces the old complete byte seal and rejects target rollback',()=>{
  const raw=read('../normalized_data/plant_profiles.csv');
- const projected=projectBoundary3ToPriorCsv(raw);
+ const projected=projectBoundary3ToPriorCsv(projectBlank40ToPriorCsv(raw));
  const previousSeal=JSON.parse(read('../data/source_audits/cerambycidae-original-name-fields13-2026-12-24.json')).non_target_raw_sha256['normalized_data/plant_profiles.csv'];
  assert.equal(createHash('sha256').update(projected).digest('hex'),previousSeal);
  assert.throws(()=>projectBoundary3ToPriorCsv(projected));
