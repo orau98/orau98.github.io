@@ -1,0 +1,1360 @@
+{
+  "scope": "Original image-verified adjacent attributions, no transfer, source-locked exact counterpart retained",
+  "before_count": 22045,
+  "before_sha256": "2d2e4740648ef7e2c44fd07289883a500566ffd1ce7f49b8dc982b1d40c82505",
+  "candidates": [
+    {
+      "before": {
+        "record_id": "hostplant-907749",
+        "insect_id": "species-0901",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-912754",
+          "insect_id": "species-0899",
+          "plant_name": "ツガ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "211–212",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/ela-106.jpg",
+          "sha256": "6f1d8140e04964bd8068383d7dfe9395a470f5a49a980ee2e1cea94014174c01"
+        },
+        {
+          "path": "/tmp/atlas07_c/scyth-107.jpg",
+          "sha256": "292b3c4db4427722dfc93a4646038171e8b10184e6fe8094c9d948a5300c6d1c"
+        }
+      ],
+      "evidence": "ヨツモンキヌバコガ Scythris sinensis p212 own host アカザ、シロザ。他科ツガヒロバキバガ preceding p211–212 explicitly ツガ, retained correct.",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0901",
+        "family": "Scythrididae",
+        "family_jp": "キヌバコガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Scythris",
+        "subgenus": "",
+        "species": "sinensis",
+        "subspecies": "",
+        "author": "(Felder & Rogenhofer)",
+        "year": "1875",
+        "japanese_name": "ヨツモンキヌバコガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Scythris sinensis (Felder & Rogenhofer, 1875)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0899",
+          "family": "Xyloryctidae",
+          "family_jp": "ヒロバキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Metathrinca",
+          "subgenus": "",
+          "species": "tsugensis",
+          "subspecies": "",
+          "author": "(Kearfott)",
+          "year": "1910",
+          "japanese_name": "ツガヒロバキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Metathrinca tsugensis (Kearfott, 1910)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-907749,species-0901,ツガ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11199
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907750",
+        "insect_id": "species-0900",
+        "plant_name": "トウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-912752",
+          "insect_id": "species-0899",
+          "plant_name": "トウヒ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "211–212",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/ela-106.jpg",
+          "sha256": "6f1d8140e04964bd8068383d7dfe9395a470f5a49a980ee2e1cea94014174c01"
+        },
+        {
+          "path": "/tmp/atlas07_c/scyth-107.jpg",
+          "sha256": "292b3c4db4427722dfc93a4646038171e8b10184e6fe8094c9d948a5300c6d1c"
+        }
+      ],
+      "evidence": "ツガヒロバキバガ Metathrinca tsugensis p211 headingからp212冒頭の寄主トウヒ、ヒマラヤスギ、ツガ、モミ。直後トガリヒロバキバガ Pantelamprus staudingeri は幼虫期・寄主植物など不明、寄主植物不明。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0900",
+        "family": "Xyloryctidae",
+        "family_jp": "ヒロバキバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pantelamprus",
+        "subgenus": "",
+        "species": "staudingeri",
+        "subspecies": "",
+        "author": "Christoph",
+        "year": "1882",
+        "japanese_name": "トガリヒロバキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pantelamprus staudingeri Christoph, 1882",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0899",
+          "family": "Xyloryctidae",
+          "family_jp": "ヒロバキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Metathrinca",
+          "subgenus": "",
+          "species": "tsugensis",
+          "subspecies": "",
+          "author": "(Kearfott)",
+          "year": "1910",
+          "japanese_name": "ツガヒロバキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Metathrinca tsugensis (Kearfott, 1910)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-907750,species-0900,トウヒ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11200
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907751",
+        "insect_id": "species-0900",
+        "plant_name": "ヒマラヤスギ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-912753",
+          "insect_id": "species-0899",
+          "plant_name": "ヒマラヤスギ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "211–212",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/ela-106.jpg",
+          "sha256": "6f1d8140e04964bd8068383d7dfe9395a470f5a49a980ee2e1cea94014174c01"
+        },
+        {
+          "path": "/tmp/atlas07_c/scyth-107.jpg",
+          "sha256": "292b3c4db4427722dfc93a4646038171e8b10184e6fe8094c9d948a5300c6d1c"
+        }
+      ],
+      "evidence": "ツガヒロバキバガ Metathrinca tsugensis p211 headingからp212冒頭の寄主トウヒ、ヒマラヤスギ、ツガ、モミ。直後トガリヒロバキバガ Pantelamprus staudingeri は幼虫期・寄主植物など不明、寄主植物不明。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0900",
+        "family": "Xyloryctidae",
+        "family_jp": "ヒロバキバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pantelamprus",
+        "subgenus": "",
+        "species": "staudingeri",
+        "subspecies": "",
+        "author": "Christoph",
+        "year": "1882",
+        "japanese_name": "トガリヒロバキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pantelamprus staudingeri Christoph, 1882",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0899",
+          "family": "Xyloryctidae",
+          "family_jp": "ヒロバキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Metathrinca",
+          "subgenus": "",
+          "species": "tsugensis",
+          "subspecies": "",
+          "author": "(Kearfott)",
+          "year": "1910",
+          "japanese_name": "ツガヒロバキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Metathrinca tsugensis (Kearfott, 1910)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-907751,species-0900,ヒマラヤスギ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11201
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907752",
+        "insect_id": "species-0900",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-912754",
+          "insect_id": "species-0899",
+          "plant_name": "ツガ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "211–212",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/ela-106.jpg",
+          "sha256": "6f1d8140e04964bd8068383d7dfe9395a470f5a49a980ee2e1cea94014174c01"
+        },
+        {
+          "path": "/tmp/atlas07_c/scyth-107.jpg",
+          "sha256": "292b3c4db4427722dfc93a4646038171e8b10184e6fe8094c9d948a5300c6d1c"
+        }
+      ],
+      "evidence": "ツガヒロバキバガ Metathrinca tsugensis p211 headingからp212冒頭の寄主トウヒ、ヒマラヤスギ、ツガ、モミ。直後トガリヒロバキバガ Pantelamprus staudingeri は幼虫期・寄主植物など不明、寄主植物不明。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0900",
+        "family": "Xyloryctidae",
+        "family_jp": "ヒロバキバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pantelamprus",
+        "subgenus": "",
+        "species": "staudingeri",
+        "subspecies": "",
+        "author": "Christoph",
+        "year": "1882",
+        "japanese_name": "トガリヒロバキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pantelamprus staudingeri Christoph, 1882",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0899",
+          "family": "Xyloryctidae",
+          "family_jp": "ヒロバキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Metathrinca",
+          "subgenus": "",
+          "species": "tsugensis",
+          "subspecies": "",
+          "author": "(Kearfott)",
+          "year": "1910",
+          "japanese_name": "ツガヒロバキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Metathrinca tsugensis (Kearfott, 1910)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-907752,species-0900,ツガ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11202
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907753",
+        "insect_id": "species-0900",
+        "plant_name": "モミ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-912755",
+          "insect_id": "species-0899",
+          "plant_name": "モミ",
+          "plant_family": "マツ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "211–212",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/ela-106.jpg",
+          "sha256": "6f1d8140e04964bd8068383d7dfe9395a470f5a49a980ee2e1cea94014174c01"
+        },
+        {
+          "path": "/tmp/atlas07_c/scyth-107.jpg",
+          "sha256": "292b3c4db4427722dfc93a4646038171e8b10184e6fe8094c9d948a5300c6d1c"
+        }
+      ],
+      "evidence": "ツガヒロバキバガ Metathrinca tsugensis p211 headingからp212冒頭の寄主トウヒ、ヒマラヤスギ、ツガ、モミ。直後トガリヒロバキバガ Pantelamprus staudingeri は幼虫期・寄主植物など不明、寄主植物不明。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0900",
+        "family": "Xyloryctidae",
+        "family_jp": "ヒロバキバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pantelamprus",
+        "subgenus": "",
+        "species": "staudingeri",
+        "subspecies": "",
+        "author": "Christoph",
+        "year": "1882",
+        "japanese_name": "トガリヒロバキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pantelamprus staudingeri Christoph, 1882",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0899",
+          "family": "Xyloryctidae",
+          "family_jp": "ヒロバキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Metathrinca",
+          "subgenus": "",
+          "species": "tsugensis",
+          "subspecies": "",
+          "author": "(Kearfott)",
+          "year": "1910",
+          "japanese_name": "ツガヒロバキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Metathrinca tsugensis (Kearfott, 1910)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-907753,species-0900,モミ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11203
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907812",
+        "insect_id": "species-0986",
+        "plant_name": "シュロ",
+        "plant_family": "ヤシ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-907814",
+          "insect_id": "species-0987",
+          "plant_name": "シュロ",
+          "plant_family": "ヤシ科",
+          "observation_type": "文献",
+          "plant_part": "果実",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "226",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/stath-114.jpg",
+          "sha256": "fabeb987337f7b4985527868f534e39f306a716c9e12745f04f0d3f6d75a8453"
+        }
+      ],
+      "evidence": "キスジホソキバガ Batrachedra flavilineata p226 寄主不明。直後ヤシノホソキバガ Batrachedra sp.1 寄主シュロ、カナリーヤシ、幼虫果実穿孔。シュロ正しい行の果実保持。オキナヤシ誤行はカナリーヤシと異なるため別hold。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0986",
+        "family": "Batrachedridae",
+        "family_jp": "ホソキバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Batrachedra",
+        "subgenus": "",
+        "species": "flavilineata",
+        "subspecies": "",
+        "author": "Sugisima",
+        "year": "2006",
+        "japanese_name": "キスジホソキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Batrachedra flavilineata Sugisima, 2006",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0987",
+          "family": "Batrachedridae",
+          "family_jp": "ホソキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Batrachedra",
+          "subgenus": "",
+          "species": "sp. 1",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "ヤシノホソキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "ヤシトガリホソガ",
+          "other_names": "",
+          "scientific_name": "Batrachedra sp. 1",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": "文献での暫定表記は「Batrachedra sp. 1 of Sugisima, 2013」。"
+        }
+      ],
+      "original_text": "hostplant-907812,species-0986,シュロ,ヤシ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 11217
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912682",
+        "insect_id": "species-0826",
+        "plant_name": "サンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-908021",
+          "insect_id": "species-0825",
+          "plant_name": "サンショウ",
+          "plant_family": "ミカン科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0212",
+          "insect_id": "species-0827",
+          "plant_name": "サンショウ",
+          "plant_family": "ミカン科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "193–194",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/depr-097.jpg",
+          "sha256": "1dfa12934a3b231dbd02d9df98be5ba95563066e1d4097e319f2c00df1da41f8"
+        },
+        {
+          "path": "/tmp/atlas07_c/depr-098.jpg",
+          "sha256": "0391a6b6b80b0f290eaec6772daf6a934dc68257b19a0efb7fa97693bde0e996"
+        }
+      ],
+      "evidence": "ウスマダラヒラタマルハキバガ original A. japonica、現在A. anticella (同和名) p193–194 寄主不明。直前サンショウヒラタマルハキバガ A. chaetosoma のサンショウ、直後A. l-nigrum のサンショウは独立保持。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0826",
+        "family": "Depressariidae",
+        "family_jp": "ヒラタマルハキバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Agonopterix",
+        "subgenus": "",
+        "species": "anticella",
+        "subspecies": "",
+        "author": "(Erschoff)",
+        "year": "1877",
+        "japanese_name": "ウスマダラヒラタマルハキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Agonopterix anticella (Erschoff, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "名前変更",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0825",
+          "family": "Depressariidae",
+          "family_jp": "ヒラタマルハキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Agonopterix",
+          "subgenus": "",
+          "species": "chaetosoma",
+          "subspecies": "",
+          "author": "Clarke",
+          "year": "1962",
+          "japanese_name": "サンショウヒラタマルハキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "サンショウヒラタキバガ",
+          "other_names": "",
+          "scientific_name": "Agonopterix chaetosoma Clarke, 1962",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        {
+          "insect_id": "species-0827",
+          "family": "Depressariidae",
+          "family_jp": "ヒラタマルハキバガ科",
+          "subfamily": "",
+          "subfamily_jp": "",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Agonopterix",
+          "subgenus": "",
+          "species": "l-nigrum",
+          "subspecies": "",
+          "author": "(Matsumura)",
+          "year": "1931",
+          "japanese_name": "クロカギヒラタマルハキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "クロカギヒラタキバガ",
+          "other_names": "",
+          "scientific_name": "Agonopterix l-nigrum (Matsumura, 1931)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-912682,species-0826,サンショウ,ミカン科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 13927,
+      "taxon_bridge": {
+        "source": "Lvovsky 2018 Entomological Review 98(3):357–362 publisher original abstract",
+        "url": "https://journals.rcsi.science/0013-8738/issue/view/9365",
+        "evidence": "Agonopterix anticella = A. japonica Saito, 1980, syn. n. expressly established."
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912767",
+        "insect_id": "species-0947",
+        "plant_name": "広葉樹の枯れ葉",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901836",
+          "insect_id": "species-0952",
+          "plant_name": "広葉樹",
+          "plant_family": "",
+          "observation_type": "",
+          "plant_part": "枯れ葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "217–218",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/oeco-109.jpg",
+          "sha256": "06e7537c453cc87b6b6db48fe7a4784284a3ef7e03e3dc94791f9f136d9ab48c"
+        },
+        {
+          "path": "/tmp/atlas07_c/oeco-110.jpg",
+          "sha256": "5cb06089dc5fd82c3c29d8a07b8cf2ad712cd83e48969442278c15c154c67d4c"
+        }
+      ],
+      "evidence": "ホングウギンモンマルハキバガ Promalactis kumanoensis p217 寄主未知。p217–218 カレハチビマルハキバガ Tyrolimnas anthraconesa 幼虫は広葉樹の枯れ葉をつづって食する、寄主広葉樹の枯れ葉。現広葉樹／枯れ葉の正しい関係保持。誤行はsubstrate分類、植物routeなし。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-0947",
+        "family": "Oecophoridae",
+        "family_jp": "マルハキバガ科",
+        "subfamily": "Oecophorinae",
+        "subfamily_jp": "マルハキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Promalactis",
+        "subgenus": "",
+        "species": "kumanoensis",
+        "subspecies": "",
+        "author": "Fujisawa",
+        "year": "2002",
+        "japanese_name": "ホングウギンモンマルハキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Promalactis kumanoensis Fujisawa, 2002",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-0952",
+          "family": "Oecophoridae",
+          "family_jp": "マルハキバガ科",
+          "subfamily": "Oecophorinae",
+          "subfamily_jp": "マルハキバガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Tyrolimnas",
+          "subgenus": "",
+          "species": "anthraconesa",
+          "subspecies": "",
+          "author": "Meyrick",
+          "year": "1934",
+          "japanese_name": "カレハチビマルハキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Tyrolimnas anthraconesa Meyrick, 1934",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-912767,species-0947,広葉樹の枯れ葉,,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 14006
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912903",
+        "insect_id": "species-1232",
+        "plant_name": "ナツグミ",
+        "plant_family": "グミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-907649",
+          "insect_id": "species-1235",
+          "plant_name": "ナツグミ",
+          "plant_family": "グミ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "261–262",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/cosmo-131.jpg",
+          "sha256": "361876595d1e53cc534d75c920c07dea4f39e9eba38ed29e08e3db08c6c5182d"
+        },
+        {
+          "path": "/tmp/atlas07_c/gele-132.jpg",
+          "sha256": "6345a4b27b37cc025a9fdc1569564d77bc0b8d5d5b3cd98025c417cf1879533b"
+        }
+      ],
+      "evidence": "ズグロコブカザリバ Ascalenia sp. p261 taxon unconfirmed, host not stated. p262 グミハモグリキバガ Apatetris elaeagnella 寄主ナツグミ、アキグミ、トウグミ、マルバグミ。他種・他科の誤帰属、正しい関係保持。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-1232",
+        "family": "Chrysopeleiidae",
+        "family_jp": "コブカザリバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Gisilia",
+        "subgenus": "",
+        "species": "melanobasis",
+        "subspecies": "",
+        "author": "Sohn & Park",
+        "year": "2018",
+        "japanese_name": "ズグロコブカザリバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Gisilia melanobasis Sohn & Park, 2018",
+        "synonyms": "",
+        "changes_since_standard": "学名決定",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-1235",
+          "family": "Gelechiidae",
+          "family_jp": "キバガ科",
+          "subfamily": "Apatetrinae",
+          "subfamily_jp": "ハモグリキバガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Apatetris",
+          "subgenus": "",
+          "species": "elaeagnella",
+          "subspecies": "",
+          "author": "Sakamaki",
+          "year": "2000",
+          "japanese_name": "グミハモグリキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Apatetris elaeagnella Sakamaki, 2000",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-912903,species-1232,ナツグミ,グミ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 14122,
+      "taxon_bridge": {
+        "source": "Hirano 2020, Japan Heterocerists’ J. 294:486–491, printed p487",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=15",
+        "image": "/tmp/atlas07d/StdIIIAdjacent12/gisilia-15.jpg",
+        "image_sha256": "cabea6e81fa7ca2fd313e83393975bed8103123b1da0fb748c601f572ed3c510",
+        "pdf_sha256": "b6b85c93ee995dcc620084648b8ae3b7359cccb479a095bd8f9101946c24d8bd",
+        "evidence": "Species heading Gisilia melanobasis Sohn & Park, 2018 ズグロコブカザリバ expressly lists Ascalenia sp. Kuroko, 2013:261, pl.33 figs3-33-41–42 under the same species. Original specimen series and genitalia documented."
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912904",
+        "insect_id": "species-1232",
+        "plant_name": "アキグミ",
+        "plant_family": "グミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-907650",
+          "insect_id": "species-1235",
+          "plant_name": "アキグミ",
+          "plant_family": "グミ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "261–262",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/cosmo-131.jpg",
+          "sha256": "361876595d1e53cc534d75c920c07dea4f39e9eba38ed29e08e3db08c6c5182d"
+        },
+        {
+          "path": "/tmp/atlas07_c/gele-132.jpg",
+          "sha256": "6345a4b27b37cc025a9fdc1569564d77bc0b8d5d5b3cd98025c417cf1879533b"
+        }
+      ],
+      "evidence": "ズグロコブカザリバ Ascalenia sp. p261 taxon unconfirmed, host not stated. p262 グミハモグリキバガ Apatetris elaeagnella 寄主ナツグミ、アキグミ、トウグミ、マルバグミ。他種・他科の誤帰属、正しい関係保持。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-1232",
+        "family": "Chrysopeleiidae",
+        "family_jp": "コブカザリバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Gisilia",
+        "subgenus": "",
+        "species": "melanobasis",
+        "subspecies": "",
+        "author": "Sohn & Park",
+        "year": "2018",
+        "japanese_name": "ズグロコブカザリバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Gisilia melanobasis Sohn & Park, 2018",
+        "synonyms": "",
+        "changes_since_standard": "学名決定",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-1235",
+          "family": "Gelechiidae",
+          "family_jp": "キバガ科",
+          "subfamily": "Apatetrinae",
+          "subfamily_jp": "ハモグリキバガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Apatetris",
+          "subgenus": "",
+          "species": "elaeagnella",
+          "subspecies": "",
+          "author": "Sakamaki",
+          "year": "2000",
+          "japanese_name": "グミハモグリキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Apatetris elaeagnella Sakamaki, 2000",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-912904,species-1232,アキグミ,グミ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 14123,
+      "taxon_bridge": {
+        "source": "Hirano 2020, Japan Heterocerists’ J. 294:486–491, printed p487",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=15",
+        "image": "/tmp/atlas07d/StdIIIAdjacent12/gisilia-15.jpg",
+        "image_sha256": "cabea6e81fa7ca2fd313e83393975bed8103123b1da0fb748c601f572ed3c510",
+        "pdf_sha256": "b6b85c93ee995dcc620084648b8ae3b7359cccb479a095bd8f9101946c24d8bd",
+        "evidence": "Species heading Gisilia melanobasis Sohn & Park, 2018 ズグロコブカザリバ expressly lists Ascalenia sp. Kuroko, 2013:261, pl.33 figs3-33-41–42 under the same species. Original specimen series and genitalia documented."
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912905",
+        "insect_id": "species-1232",
+        "plant_name": "トウグミ",
+        "plant_family": "グミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0193",
+          "insect_id": "species-1235",
+          "plant_name": "トウグミ",
+          "plant_family": "グミ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "261–262",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/cosmo-131.jpg",
+          "sha256": "361876595d1e53cc534d75c920c07dea4f39e9eba38ed29e08e3db08c6c5182d"
+        },
+        {
+          "path": "/tmp/atlas07_c/gele-132.jpg",
+          "sha256": "6345a4b27b37cc025a9fdc1569564d77bc0b8d5d5b3cd98025c417cf1879533b"
+        }
+      ],
+      "evidence": "ズグロコブカザリバ Ascalenia sp. p261 taxon unconfirmed, host not stated. p262 グミハモグリキバガ Apatetris elaeagnella 寄主ナツグミ、アキグミ、トウグミ、マルバグミ。他種・他科の誤帰属、正しい関係保持。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-1232",
+        "family": "Chrysopeleiidae",
+        "family_jp": "コブカザリバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Gisilia",
+        "subgenus": "",
+        "species": "melanobasis",
+        "subspecies": "",
+        "author": "Sohn & Park",
+        "year": "2018",
+        "japanese_name": "ズグロコブカザリバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Gisilia melanobasis Sohn & Park, 2018",
+        "synonyms": "",
+        "changes_since_standard": "学名決定",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-1235",
+          "family": "Gelechiidae",
+          "family_jp": "キバガ科",
+          "subfamily": "Apatetrinae",
+          "subfamily_jp": "ハモグリキバガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Apatetris",
+          "subgenus": "",
+          "species": "elaeagnella",
+          "subspecies": "",
+          "author": "Sakamaki",
+          "year": "2000",
+          "japanese_name": "グミハモグリキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Apatetris elaeagnella Sakamaki, 2000",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-912905,species-1232,トウグミ,グミ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 14124,
+      "taxon_bridge": {
+        "source": "Hirano 2020, Japan Heterocerists’ J. 294:486–491, printed p487",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=15",
+        "image": "/tmp/atlas07d/StdIIIAdjacent12/gisilia-15.jpg",
+        "image_sha256": "cabea6e81fa7ca2fd313e83393975bed8103123b1da0fb748c601f572ed3c510",
+        "pdf_sha256": "b6b85c93ee995dcc620084648b8ae3b7359cccb479a095bd8f9101946c24d8bd",
+        "evidence": "Species heading Gisilia melanobasis Sohn & Park, 2018 ズグロコブカザリバ expressly lists Ascalenia sp. Kuroko, 2013:261, pl.33 figs3-33-41–42 under the same species. Original specimen series and genitalia documented."
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-912906",
+        "insect_id": "species-1232",
+        "plant_name": "マルバグミ",
+        "plant_family": "グミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-PDFAUDIT-20260710-0194",
+          "insect_id": "species-1235",
+          "plant_name": "マルバグミ",
+          "plant_family": "グミ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑3",
+          "notes": ""
+        }
+      ],
+      "pages": "261–262",
+      "original_images": [
+        {
+          "path": "/tmp/atlas07_c/cosmo-131.jpg",
+          "sha256": "361876595d1e53cc534d75c920c07dea4f39e9eba38ed29e08e3db08c6c5182d"
+        },
+        {
+          "path": "/tmp/atlas07_c/gele-132.jpg",
+          "sha256": "6345a4b27b37cc025a9fdc1569564d77bc0b8d5d5b3cd98025c417cf1879533b"
+        }
+      ],
+      "evidence": "ズグロコブカザリバ Ascalenia sp. p261 taxon unconfirmed, host not stated. p262 グミハモグリキバガ Apatetris elaeagnella 寄主ナツグミ、アキグミ、トウグミ、マルバグミ。他種・他科の誤帰属、正しい関係保持。",
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-1232",
+        "family": "Chrysopeleiidae",
+        "family_jp": "コブカザリバガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Gisilia",
+        "subgenus": "",
+        "species": "melanobasis",
+        "subspecies": "",
+        "author": "Sohn & Park",
+        "year": "2018",
+        "japanese_name": "ズグロコブカザリバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Gisilia melanobasis Sohn & Park, 2018",
+        "synonyms": "",
+        "changes_since_standard": "学名決定",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-1235",
+          "family": "Gelechiidae",
+          "family_jp": "キバガ科",
+          "subfamily": "Apatetrinae",
+          "subfamily_jp": "ハモグリキバガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Apatetris",
+          "subgenus": "",
+          "species": "elaeagnella",
+          "subspecies": "",
+          "author": "Sakamaki",
+          "year": "2000",
+          "japanese_name": "グミハモグリキバガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Apatetris elaeagnella Sakamaki, 2000",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "original_text": "hostplant-912906,species-1232,マルバグミ,グミ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "original_line_index": 14125,
+      "taxon_bridge": {
+        "source": "Hirano 2020, Japan Heterocerists’ J. 294:486–491, printed p487",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=15",
+        "image": "/tmp/atlas07d/StdIIIAdjacent12/gisilia-15.jpg",
+        "image_sha256": "cabea6e81fa7ca2fd313e83393975bed8103123b1da0fb748c601f572ed3c510",
+        "pdf_sha256": "b6b85c93ee995dcc620084648b8ae3b7359cccb479a095bd8f9101946c24d8bd",
+        "evidence": "Species heading Gisilia melanobasis Sohn & Park, 2018 ズグロコブカザリバ expressly lists Ascalenia sp. Kuroko, 2013:261, pl.33 figs3-33-41–42 under the same species. Original specimen series and genitalia documented."
+      }
+    }
+  ],
+  "hold": [
+    "907813 distinct palm name",
+    "907663 source genus rank not adjacent",
+    "907625 already absent in current staged dataset"
+  ],
+  "retained_target_records": [
+    {
+      "record_id": "hostplant-901768",
+      "insect_id": "species-0987",
+      "plant_name": "樹皮",
+      "plant_family": "",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901799",
+      "insect_id": "species-0901",
+      "plant_name": "アカザ",
+      "plant_family": "ヒユ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901800",
+      "insect_id": "species-0901",
+      "plant_name": "シロザ",
+      "plant_family": "ヒユ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901836",
+      "insect_id": "species-0952",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "",
+      "plant_part": "枯れ葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-907649",
+      "insect_id": "species-1235",
+      "plant_name": "ナツグミ",
+      "plant_family": "グミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-907650",
+      "insect_id": "species-1235",
+      "plant_name": "アキグミ",
+      "plant_family": "グミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-907813",
+      "insect_id": "species-0986",
+      "plant_name": "オキナヤシ",
+      "plant_family": "ヤシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-907814",
+      "insect_id": "species-0987",
+      "plant_name": "シュロ",
+      "plant_family": "ヤシ科",
+      "observation_type": "文献",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-907815",
+      "insect_id": "species-0987",
+      "plant_name": "オキナヤシ",
+      "plant_family": "ヤシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908021",
+      "insect_id": "species-0825",
+      "plant_name": "サンショウ",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908022",
+      "insect_id": "species-0825",
+      "plant_name": "イヌザンショウ",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912752",
+      "insect_id": "species-0899",
+      "plant_name": "トウヒ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912753",
+      "insect_id": "species-0899",
+      "plant_name": "ヒマラヤスギ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912754",
+      "insect_id": "species-0899",
+      "plant_name": "ツガ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912755",
+      "insect_id": "species-0899",
+      "plant_name": "モミ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912797",
+      "insect_id": "species-0987",
+      "plant_name": "カナリーヤシ",
+      "plant_family": "ヤシ科",
+      "observation_type": "文献",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0193",
+      "insect_id": "species-1235",
+      "plant_name": "トウグミ",
+      "plant_family": "グミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0194",
+      "insect_id": "species-1235",
+      "plant_name": "マルバグミ",
+      "plant_family": "グミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0212",
+      "insect_id": "species-0827",
+      "plant_name": "サンショウ",
+      "plant_family": "ミカン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    }
+  ],
+  "after_count": 22033,
+  "after_sha256": "6fe1917aabe301a81e2afc507520fcbe2eca21a8f871eae33c1859ba44c67502"
+}

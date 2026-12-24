@@ -1,3 +1,4 @@
+import {projectStdIIIAdjacent12PriorCsv} from './helpers/stdIII-adjacent12-successor.mjs';
 import fs from 'node:fs';import test from 'node:test';import assert from 'node:assert/strict';
 import{parseCsv,toObjects}from '../scripts/lib/csvQuality.mjs';
 import{hostRole13Fixture as f,projectHostRole13PriorCsv}from './helpers/host-role13-successor.mjs';
@@ -6,7 +7,7 @@ import{getReferenceMetaList}from '../src/utils/sourceLinks.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 test('thirteen original source roles/parts/stages: exact whole-CSV predecessor; direct evidence retained alongside existing records',()=>{
  const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
- const live=rows(raw),prior=rows(projectHostRole13PriorCsv(raw)),changes=new Map(f.changes.map(z=>[z.before.record_id,z.after]));
+ const live=rows(projectStdIIIAdjacent12PriorCsv(raw)),prior=rows(projectHostRole13PriorCsv(raw)),changes=new Map(f.changes.map(z=>[z.before.record_id,z.after]));
  assert.equal(f.changes.length,13);assert.equal(live.length,prior.length);assert.deepEqual(live,prior.map(z=>changes.get(z.record_id)||z));
  const m=new Map(live.map(z=>[z.record_id,z]));for(const z of f.changes){
   assert.deepEqual(m.get(z.after.record_id),z.after);assert.deepEqual(Object.keys(z.before).filter(k=>z.before[k]!==z.after[k]),z.changedFields);
