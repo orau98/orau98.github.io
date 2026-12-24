@@ -3,7 +3,8 @@
 export const globalJapaneseToScientificMapping = new Map([
   ['シナカミキリ 基亜種', 'シナカミキリ'],
   ['シロモンアカガネヨトウ', 'Valeria_dilutiapicana'],
-  ['Olenecamptus bilobus nipponensis', 'イツホシシロカミキリ_nipponensis'],
+  ['アトモンチビカミキリ 基亜種', 'アトモンチビカミキリ'],
+  ['フタオビミドリトラカミキリ 基亜種', 'フタオビミドリトラカミキリ'],
   ['アオアツバ', 'アオアツバ'],
   ['ウスムラサキケンモン', 'Acronicta_subpurpurea'],
   ['ウスクモエダシャク', 'ウスクモエダシャク'],

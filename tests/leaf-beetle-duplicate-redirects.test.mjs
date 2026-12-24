@@ -79,8 +79,11 @@ test('the generic redirect inventory preserves all canonical taxon merges', () =
     leafBeetlePath: LEAF_AUDIT_PATH,
     butterflyPath: BUTTERFLY_AUDIT_PATH,
   });
-  assert.equal(all.length, 127);
-  assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'longhornbeetle').length, 97);
+  assert.equal(all.length, 128);
+  assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'longhornbeetle').length, 98);
+  const olenecamptus = all.find(({ duplicateId }) => duplicateId === 'species-22707');
+  assert.equal(olenecamptus?.canonicalId, 'species-22706');
+  assert.equal(olenecamptus?.legacyDisplayName, 'Olenecamptus bilobus nipponensis');
   assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'leafbeetle').length, 13);
   assert.equal(all.filter(({ taxonGroup }) => taxonGroup === 'butterfly').length, 3);
   const aphids = all.filter(({ taxonGroup }) => taxonGroup === 'aphid');
