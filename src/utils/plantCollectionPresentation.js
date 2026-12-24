@@ -11,11 +11,25 @@ export function getCollectionRecordLabel(record, locale = 'ja') {
   const labels = {
     採集植物: ['採集', 'Collection'],
     産卵植物: ['産卵', 'Oviposition'],
+    摂食未確認: ['摂食未確認', 'Feeding unconfirmed'],
   };
   return labels[type]?.[isEnglishLocale(locale) ? 1 : 0] || '';
 }
 
 export function getCollectionPresentation(locale = 'ja', records = []) {
+  if (records.some(record => getNonFeedingPlantType(record) === '摂食未確認')) {
+    return isEnglishLocale(locale) ? {
+      insectHeading: 'Plant associations without confirmed feeding',
+      plantHeading: 'Insects associated with this plant without confirmed feeding',
+      qualifier: 'These records do not establish feeding by the named species.',
+      summaryLabel: 'Other records',
+    } : {
+      insectHeading: '摂食未確認の植物との関係',
+      plantHeading: 'この植物で摂食未確認の記録がある昆虫',
+      qualifier: 'これらは当該種の摂食を確認した記録ではありません。',
+      summaryLabel: '摂食未確認',
+    };
+  }
   const extended = records.some((record) => {
     const type = getNonFeedingPlantType(record);
     return type && type !== '採集植物';

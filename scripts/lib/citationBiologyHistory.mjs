@@ -1,3 +1,4 @@
+import { projectGleneaPredecessor } from './gleneaUnconfirmedHistory.mjs';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
@@ -11,6 +12,7 @@ assert.deepEqual(new Set(biology4.map(x=>x.id)),ids);
 const byId=new Map(biology4.map(x=>[x.id,x]));
 export function projectExactBiologyPredecessor(row){
  if(!row) return row;
+ row=projectGleneaPredecessor(row);
  const c=byId.get(row.record_id);
  if(!c) return row;
  const {__recordIndex,...plain}=row;
