@@ -1,3 +1,4 @@
+import {projectKiriga16PriorCsv} from './helpers/kiriga16-successor.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -8,7 +9,7 @@ import {projectOpogona6PriorCsv,opogona6Fixture as f} from './helpers/opogona6-s
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('six exact wrong-species source associations corrected: three exact duplicates archived and three reassigned',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const prior=projectOpogona6PriorCsv(raw),old=rows(prior),all=rows(raw),oldBy=new Map(old.map(z=>[z.record_id,z])),by=new Map(all.map(z=>[z.record_id,z]));
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const prior=projectOpogona6PriorCsv(raw),old=rows(prior),all=rows(projectKiriga16PriorCsv(raw)),oldBy=new Map(old.map(z=>[z.record_id,z])),by=new Map(all.map(z=>[z.record_id,z]));
  assert.equal(f.archived.length,3);assert.equal(f.reassigned.length,3);assert.equal(all.length,old.length-3);
  const retired=new Set(f.archived.map(z=>z.retired.record_id)),reassign=new Map(f.reassigned.map(z=>[z.before.record_id,z]));
  for(const z of f.archived){assert.deepEqual(oldBy.get(z.retired.record_id),z.retired);assert(!by.has(z.retired.record_id));assert.deepEqual(by.get(z.retained.record_id),z.retained);assert.deepEqual({...z.retained,record_id:z.corrected_equivalent.record_id},z.corrected_equivalent);assert.equal(z.retained.reference,z.retired.reference);}

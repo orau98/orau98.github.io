@@ -1,3 +1,4 @@
+import {projectKiriga16PriorCsv} from './kiriga16-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ assert.equal(createHash('sha256').update(bytes).digest('hex'),'60830eea5415f2490
 export const opogona6Fixture=JSON.parse(bytes);
 const digest=s=>createHash('sha256').update(s).digest('hex');
 export function projectOpogona6PriorCsv(raw){
+ raw=projectKiriga16PriorCsv(raw);
  assert.equal(digest(raw),opogona6Fixture.after_host_csv_sha256);
  const parsed=parseCsv(raw),all=toObjects(parsed),byId=new Map(all.map(z=>[z.record_id,z])),edits=[];
  assert.equal(all.length,opogona6Fixture.final_count);assert.equal(byId.size,all.length);
