@@ -103,7 +103,7 @@ export const isPlantHostRecord = (record) =>
 // 採集先が植物であることは、摂食・訪花を意味しない。出典の明示区分だけを
 // 認識し、備考に「採集」があるだけの別区分は変更しない。
 // Explicit source roles for plant associations that do not demonstrate feeding.
-const NON_FEEDING_PLANT_TYPES = new Set(['採集植物', '産卵植物']);
+const NON_FEEDING_PLANT_TYPES = new Set(['採集植物', '産卵植物', '摂食未確認']);
 export const getNonFeedingPlantType = (record) => {
   const type = String(typeof record === 'string' ? record : record?.observationType || record?.observation_type || '')
     .normalize('NFKC').trim();

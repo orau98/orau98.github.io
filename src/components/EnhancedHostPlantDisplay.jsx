@@ -185,6 +185,7 @@ const getUsageLabel = (record, isEnglish) => {
   const usage = {
     後食: isEnglish ? 'Adult feeding' : '後食',
     採集植物: isEnglish ? 'Collection plant' : '採集植物',
+    摂食未確認: isEnglish ? 'Feeding unconfirmed' : '摂食未確認',
   }[record.observationType];
   const stage = record.lifeStage === '幼虫' ? '' : getLifeStageLabel(record.lifeStage, isEnglish);
   return [stage, usage]

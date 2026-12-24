@@ -127,6 +127,20 @@ test('all retained normalized host records preserve source metadata instead of f
   }
   assert.deepEqual(condition4BlankIds,new Set(['hostplant-913383','hostplant-905897','hostplant-907311']));
   assert.ok(corrected.size<=112,'bounded prior plus three exact original-evidence rearing categories');
+  const glenea = JSON.parse(fs.readFileSync(new URL('../data/source_audits/glenea-adult-traces-unconfirmed16-2026-12-23.json',import.meta.url),'utf8'));
+  const gleneaBlankIds=new Set();
+  for (const c of glenea.changes) {
+    const {__recordIndex,...actual}=hosts.find(row=>row.record_id===c.id);
+    assert.deepEqual(actual,c.after,c.id);
+    assert.equal(c.before.observation_type,'',c.id);
+    assert.equal(c.after.observation_type,'摂食未確認',c.id);
+    assert.ok(records.has(c.id)&&!corrected.has(c.id),c.id);
+    gleneaBlankIds.add(c.id);
+    corrected.add(c.id);
+  }
+  assert.equal(gleneaBlankIds.size,16);
+  assert.ok(corrected.size<=128,'bounded prior plus sixteen exact unconfirmed feeding categories');
+
 
   assert.ok(blanks + corrected.size > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections`);
   const adeku = records.get('hostplant-004439');

@@ -1,3 +1,4 @@
+import {glenea16,projectGleneaPredecessor} from '../scripts/lib/gleneaUnconfirmedHistory.mjs';
 import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import assert from 'node:assert/strict';
@@ -138,7 +139,10 @@ test('four real release records retain raw evidence and plant names, lose only t
   // This historical fixture describes the four original collection records.
   // Restore only the exact, independently audited successor rows; the
   // dedicated nonfeeding-role regression checks their current representation.
-  const currentRows=projectToPriorPrey11(csv('hostplants.csv').map(projectPage104Predecessor));
+  const live=csv('hostplants.csv');
+  const liveById=new Map(live.map(r=>[r.record_id,r]));
+  for(const c of glenea16)assert.deepEqual(liveById.get(c.id),c.after,c.id);
+  const currentRows=projectToPriorPrey11(live.map(projectGleneaPredecessor).map(projectPage104Predecessor));
   const later=JSON.parse(readFileSync(new URL('../data/source_audits/nonfeeding-roles-direct-2026-12-23.json',import.meta.url),'utf8'));
   const byId=new Map(currentRows.map(row=>[row.record_id,row]));
   const successor=new Map(later.changes.map(row=>[row.id,row]));
