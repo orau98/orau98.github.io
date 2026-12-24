@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {projectText5Map} from '../helpers/standard-moth-note-text5-successor.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import Papa from 'papaparse';
@@ -25,7 +26,7 @@ const population = notes => sha([...notes.keys()].sort().map(key => encode(notes
 
 export function notesBeforeDecemberRecheck(current, raw = ledger) {
   assert.equal(sha(raw), LEDGER_SHA, 'December source ledger changed');
-  const notes = notesBeforeSupplement(notesBeforeSugi(notesBeforeSourceRoleCorrections(current)));
+  const notes = notesBeforeSupplement(notesBeforeSugi(notesBeforeSourceRoleCorrections(projectText5Map(current))));
   const parsed = Papa.parse(raw.toString('utf8'), { header: true, skipEmptyLines: true });
   assert.deepEqual(parsed.errors, []);
   assert.equal(parsed.data.length, 4664);
