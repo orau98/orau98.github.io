@@ -1,0 +1,3983 @@
+{
+  "scope": "108 original image verified longhorn pages (batch 1/3; independent 323 safe of 357, holds excluded).",
+  "before_sha256": "00c9c0ee25ce2f9e2f0dafc10c91c8aa182e8144f08a4019db5af6089f422eae",
+  "after_sha256": "bd270cbf7b990245b720e2db237d81cbe437b50b7f16eecf31640fdc016af541",
+  "rows": [
+    {
+      "before": {
+        "record_id": "note-1000828",
+        "insect_id": "6",
+        "note_type": "出現時期",
+        "content": "6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000828",
+        "insect_id": "6",
+        "note_type": "出現時期",
+        "content": "6月",
+        "reference": "日本産カミキリムシ",
+        "page": "338",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000828,6,出現時期,6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000828,6,出現時期,6月,日本産カミキリムシ,338,\r\n",
+      "sourceImageSHA256": "a04981427423cafeed7d097abe9480854addd1bdee65fe25a236905e18d2ce23",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-174.jpg",
+          "sha256": "a04981427423cafeed7d097abe9480854addd1bdee65fe25a236905e18d2ce23"
+        }
+      ],
+      "printedPage": "338",
+      "basis": "Eurypoda (Eurypoda) boninensis Hayashi & Kusama, 1973, original 日本産カミキリムシ printed p338; source account and exact existing body independently matched. Status exact; original proposed page 338."
+    },
+    {
+      "before": {
+        "record_id": "note-1000829",
+        "insect_id": "8",
+        "note_type": "出現時期",
+        "content": "6〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000829",
+        "insect_id": "8",
+        "note_type": "出現時期",
+        "content": "6〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "338",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000829,8,出現時期,6〜9月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000829,8,出現時期,6〜9月,日本産カミキリムシ,338,\r\n",
+      "sourceImageSHA256": "a04981427423cafeed7d097abe9480854addd1bdee65fe25a236905e18d2ce23",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-174.jpg",
+          "sha256": "a04981427423cafeed7d097abe9480854addd1bdee65fe25a236905e18d2ce23"
+        }
+      ],
+      "printedPage": "338",
+      "basis": "Eurypoda (Neoprion) batesi Gahan, 1894, original 日本産カミキリムシ printed p338; source account and exact existing body independently matched. Status exact; original proposed page 338."
+    },
+    {
+      "before": {
+        "record_id": "note-1000830",
+        "insect_id": "9",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000830",
+        "insect_id": "9",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "339",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000830,9,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000830,9,出現時期,7〜8月,日本産カミキリムシ,339,\r\n",
+      "sourceImageSHA256": "a04981427423cafeed7d097abe9480854addd1bdee65fe25a236905e18d2ce23",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-174.jpg",
+          "sha256": "a04981427423cafeed7d097abe9480854addd1bdee65fe25a236905e18d2ce23"
+        }
+      ],
+      "printedPage": "339",
+      "basis": "Bandar pascoei formosae (Gressitt, 1938), original 日本産カミキリムシ printed p339; source account and exact existing body independently matched. Status exact; original proposed page 339."
+    },
+    {
+      "before": {
+        "record_id": "note-1000836",
+        "insect_id": "13-1",
+        "note_type": "出現時期",
+        "content": "5〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000836",
+        "insect_id": "13-1",
+        "note_type": "出現時期",
+        "content": "5〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "342",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000836,13-1,出現時期,5〜9月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000836,13-1,出現時期,5〜9月,日本産カミキリムシ,342,\r\n",
+      "sourceImageSHA256": "6f9966254214020d27bf2b26d2f5e165f3ead0eac349a15ac0505966c8c1bc5a",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-176.jpg",
+          "sha256": "6f9966254214020d27bf2b26d2f5e165f3ead0eac349a15ac0505966c8c1bc5a"
+        }
+      ],
+      "printedPage": "342",
+      "basis": "Prionus insularis insularis Motschulsky, 1858, original 日本産カミキリムシ printed p342; source account and exact existing body independently matched. Status exact; original proposed page 342."
+    },
+    {
+      "before": {
+        "record_id": "note-1000837",
+        "insect_id": "14",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000837",
+        "insect_id": "14",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "343",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000837,14,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000837,14,出現時期,6〜8月,日本産カミキリムシ,343,\r\n",
+      "sourceImageSHA256": "6f9966254214020d27bf2b26d2f5e165f3ead0eac349a15ac0505966c8c1bc5a",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-176.jpg",
+          "sha256": "6f9966254214020d27bf2b26d2f5e165f3ead0eac349a15ac0505966c8c1bc5a"
+        }
+      ],
+      "printedPage": "343",
+      "basis": "Prionus sejunctus Hayashi, 1959, original 日本産カミキリムシ printed p343; source account and exact existing body independently matched. Status exact; original proposed page 343."
+    },
+    {
+      "before": {
+        "record_id": "note-1000839",
+        "insect_id": "4-1",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000839",
+        "insect_id": "4-1",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "344",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000839,4-1,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000839,4-1,出現時期,6〜8月,日本産カミキリムシ,344,\r\n",
+      "sourceImageSHA256": "4723906a7ca19fb5e93f9eb4ad525dc93eb1574890981bdb7f5952dd4414f851",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-177.jpg",
+          "sha256": "4723906a7ca19fb5e93f9eb4ad525dc93eb1574890981bdb7f5952dd4414f851"
+        }
+      ],
+      "printedPage": "344",
+      "basis": "Psephactus remiger remiger Harold, 1879, original 日本産カミキリムシ printed p344; source account and exact existing body independently matched. Status exact; original proposed page 344."
+    },
+    {
+      "before": {
+        "record_id": "note-1000840",
+        "insect_id": "5-1",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000840",
+        "insect_id": "5-1",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "344",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000840,5-1,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000840,5-1,出現時期,5〜6月,日本産カミキリムシ,344,\r\n",
+      "sourceImageSHA256": "4723906a7ca19fb5e93f9eb4ad525dc93eb1574890981bdb7f5952dd4414f851",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-177.jpg",
+          "sha256": "4723906a7ca19fb5e93f9eb4ad525dc93eb1574890981bdb7f5952dd4414f851"
+        }
+      ],
+      "printedPage": "344",
+      "basis": "Psephactus scabripennis scabripennis Kusama, 1973, original 日本産カミキリムシ printed p344; source account and exact existing body independently matched. Status exact; original proposed page 344."
+    },
+    {
+      "before": {
+        "record_id": "note-1005489",
+        "insect_id": "4-2",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005489",
+        "insect_id": "4-2",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "344",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005489,4-2,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005489,4-2,出現時期,6〜8月,日本産カミキリムシ,344,\r\n",
+      "sourceImageSHA256": "4723906a7ca19fb5e93f9eb4ad525dc93eb1574890981bdb7f5952dd4414f851",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-177.jpg",
+          "sha256": "4723906a7ca19fb5e93f9eb4ad525dc93eb1574890981bdb7f5952dd4414f851"
+        }
+      ],
+      "printedPage": "344",
+      "basis": "Psephactus remiger insularis Hayashi, 1961, original 日本産カミキリムシ printed p344; source account and exact existing body independently matched. Status exact; original proposed page 344."
+    },
+    {
+      "before": {
+        "record_id": "note-1000842",
+        "insect_id": "species-22463",
+        "note_type": "出現時期",
+        "content": "6〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000842",
+        "insect_id": "species-22463",
+        "note_type": "出現時期",
+        "content": "6〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "346",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000842,species-22463,出現時期,6〜9月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000842,species-22463,出現時期,6〜9月,日本産カミキリムシ,346,\r\n",
+      "sourceImageSHA256": "892bc98ff4348c6afc88edab28ba164c8b09c6d86eda7e221b0b7f5c3758af7e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-178.jpg",
+          "sha256": "892bc98ff4348c6afc88edab28ba164c8b09c6d86eda7e221b0b7f5c3758af7e"
+        }
+      ],
+      "printedPage": "346",
+      "basis": "Arhopalus coreanus (Sharp, 1905), original 日本産カミキリムシ printed p346; source account and exact existing body independently matched. Status exact; original proposed page 346."
+    },
+    {
+      "before": {
+        "record_id": "note-1000841",
+        "insect_id": "species-22472",
+        "note_type": "出現時期",
+        "content": "8〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000841",
+        "insect_id": "species-22472",
+        "note_type": "出現時期",
+        "content": "8〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "346",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000841,species-22472,出現時期,8〜9月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000841,species-22472,出現時期,8〜9月,日本産カミキリムシ,346,\r\n",
+      "sourceImageSHA256": "892bc98ff4348c6afc88edab28ba164c8b09c6d86eda7e221b0b7f5c3758af7e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-178.jpg",
+          "sha256": "892bc98ff4348c6afc88edab28ba164c8b09c6d86eda7e221b0b7f5c3758af7e"
+        }
+      ],
+      "printedPage": "346",
+      "basis": "Nothorhina muricata (Dalman, 1817), original 日本産カミキリムシ printed p346; source account and exact existing body independently matched. Status exact; original proposed page 346."
+    },
+    {
+      "before": {
+        "record_id": "note-1000843",
+        "insect_id": "species-22465",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000843",
+        "insect_id": "species-22465",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "347",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000843,species-22465,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000843,species-22465,出現時期,7〜8月,日本産カミキリムシ,347,\r\n",
+      "sourceImageSHA256": "892bc98ff4348c6afc88edab28ba164c8b09c6d86eda7e221b0b7f5c3758af7e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-178.jpg",
+          "sha256": "892bc98ff4348c6afc88edab28ba164c8b09c6d86eda7e221b0b7f5c3758af7e"
+        }
+      ],
+      "printedPage": "347",
+      "basis": "Arhopalus tobirensis Hayashi, 1968, original 日本産カミキリムシ printed p347; source account and exact existing body independently matched. Status exact; original proposed page 347."
+    },
+    {
+      "before": {
+        "record_id": "note-1000845",
+        "insect_id": "species-22466",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000845",
+        "insect_id": "species-22466",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "348-349",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000845,species-22466,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000845,species-22466,出現時期,5〜8月,日本産カミキリムシ,348-349,\r\n",
+      "sourceImageSHA256": "1072a2f8eb898deefe683ec032fb9088ea57b27cedfedd50cdbf165e288bae38",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-179.jpg",
+          "sha256": "1072a2f8eb898deefe683ec032fb9088ea57b27cedfedd50cdbf165e288bae38"
+        }
+      ],
+      "printedPage": "348-349",
+      "basis": "Asemum punctulatum Blessig, 1872, original 日本産カミキリムシ printed p348-349; source account and exact existing body independently matched. Status exact; original proposed page 348-349."
+    },
+    {
+      "before": {
+        "record_id": "note-1000844",
+        "insect_id": "species-22471",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000844",
+        "insect_id": "species-22471",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "348",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000844,species-22471,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000844,species-22471,出現時期,7〜8月,日本産カミキリムシ,348,\r\n",
+      "sourceImageSHA256": "1072a2f8eb898deefe683ec032fb9088ea57b27cedfedd50cdbf165e288bae38",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-179.jpg",
+          "sha256": "1072a2f8eb898deefe683ec032fb9088ea57b27cedfedd50cdbf165e288bae38"
+        }
+      ],
+      "printedPage": "348",
+      "basis": "Megasemum quadricostulatum Kraatz, 1879, original 日本産カミキリムシ printed p348; source account and exact existing body independently matched. Status exact; original proposed page 348."
+    },
+    {
+      "before": {
+        "record_id": "note-1000847",
+        "insect_id": "species-22456",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000847",
+        "insect_id": "species-22456",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "352-353",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000847,species-22456,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000847,species-22456,出現時期,4〜7月,日本産カミキリムシ,352-353,\r\n",
+      "sourceImageSHA256": "e928bfa2ef3f518a0250f7dab1367d0fbc5324f7f281d06932ae0cf48431549c",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-181.jpg",
+          "sha256": "e928bfa2ef3f518a0250f7dab1367d0fbc5324f7f281d06932ae0cf48431549c"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-181.jpg",
+          "sha256": "404c9eab67268ce651e0e54735c426ad90631cd60d5315927b34d2872fb395c7"
+        }
+      ],
+      "printedPage": "352-353",
+      "basis": "Rhagium (Rhagium) japonicum Bates, 1884, original 日本産カミキリムシ printed p352-353; source account and exact existing body independently matched. Status exact; original proposed page 352-353."
+    },
+    {
+      "before": {
+        "record_id": "note-1000849",
+        "insect_id": "species-22453",
+        "note_type": "出現時期",
+        "content": "3〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000849",
+        "insect_id": "species-22453",
+        "note_type": "出現時期",
+        "content": "3〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "353",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000849,species-22453,出現時期,3〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000849,species-22453,出現時期,3〜7月,日本産カミキリムシ,353,\r\n",
+      "sourceImageSHA256": "e928bfa2ef3f518a0250f7dab1367d0fbc5324f7f281d06932ae0cf48431549c",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-181.jpg",
+          "sha256": "e928bfa2ef3f518a0250f7dab1367d0fbc5324f7f281d06932ae0cf48431549c"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-181.jpg",
+          "sha256": "404c9eab67268ce651e0e54735c426ad90631cd60d5315927b34d2872fb395c7"
+        }
+      ],
+      "printedPage": "353",
+      "basis": "Rhagium (Rhagium) femorale N. Ohbayashi, 1994, original 日本産カミキリムシ printed p353; source account and exact existing body independently matched. Status exact; original proposed page 353."
+    },
+    {
+      "before": {
+        "record_id": "note-1000848",
+        "insect_id": "species-22454",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000848",
+        "insect_id": "species-22454",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "353",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000848,species-22454,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000848,species-22454,出現時期,4〜7月,日本産カミキリムシ,353,\r\n",
+      "sourceImageSHA256": "e928bfa2ef3f518a0250f7dab1367d0fbc5324f7f281d06932ae0cf48431549c",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-181.jpg",
+          "sha256": "e928bfa2ef3f518a0250f7dab1367d0fbc5324f7f281d06932ae0cf48431549c"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-181.jpg",
+          "sha256": "404c9eab67268ce651e0e54735c426ad90631cd60d5315927b34d2872fb395c7"
+        }
+      ],
+      "printedPage": "353",
+      "basis": "Rhagium (Rhagium) heyrovskyi heyrovskyi Podaný, 1964, original 日本産カミキリムシ printed p353; source account and exact existing body independently matched. Status exact; original proposed page 353."
+    },
+    {
+      "before": {
+        "record_id": "note-1000850",
+        "insect_id": "species-22460",
+        "note_type": "出現時期",
+        "content": "5〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000850",
+        "insect_id": "species-22460",
+        "note_type": "出現時期",
+        "content": "5〜9月",
+        "reference": "日本産カミキリムシ",
+        "page": "354",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000850,species-22460,出現時期,5〜9月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000850,species-22460,出現時期,5〜9月,日本産カミキリムシ,354,\r\n",
+      "sourceImageSHA256": "0fd8b74a484a2e2bbdf85b79f13d7588bad392ab71fd1f2fde67e4cd654a531b",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-182.jpg",
+          "sha256": "0fd8b74a484a2e2bbdf85b79f13d7588bad392ab71fd1f2fde67e4cd654a531b"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-182.jpg",
+          "sha256": "d33bf6862152e4aeb4647a323c851262cffd8b1feb6817d5ff7876983abda646"
+        }
+      ],
+      "printedPage": "354",
+      "basis": "Sachalinobia koltzei (Heyden, 1887), original 日本産カミキリムシ printed p354; source account and exact existing body independently matched. Status exact; original proposed page 354."
+    },
+    {
+      "before": {
+        "record_id": "note-1000852",
+        "insect_id": "species-22312",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000852",
+        "insect_id": "species-22312",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "355",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000852,species-22312,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000852,species-22312,出現時期,4〜7月,日本産カミキリムシ,355,\r\n",
+      "sourceImageSHA256": "0fd8b74a484a2e2bbdf85b79f13d7588bad392ab71fd1f2fde67e4cd654a531b",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-182.jpg",
+          "sha256": "0fd8b74a484a2e2bbdf85b79f13d7588bad392ab71fd1f2fde67e4cd654a531b"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-182.jpg",
+          "sha256": "d33bf6862152e4aeb4647a323c851262cffd8b1feb6817d5ff7876983abda646"
+        }
+      ],
+      "printedPage": "355",
+      "basis": "Xenophyrama purpureum Bates, 1884, original 日本産カミキリムシ printed p355; source account and exact existing body independently matched. Status exact; original proposed page 355."
+    },
+    {
+      "before": {
+        "record_id": "note-1000851",
+        "insect_id": "species-22459",
+        "note_type": "出現時期",
+        "content": "4〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000851",
+        "insect_id": "species-22459",
+        "note_type": "出現時期",
+        "content": "4〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "355",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000851,species-22459,出現時期,4〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000851,species-22459,出現時期,4〜6月,日本産カミキリムシ,355,\r\n",
+      "sourceImageSHA256": "0fd8b74a484a2e2bbdf85b79f13d7588bad392ab71fd1f2fde67e4cd654a531b",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-182.jpg",
+          "sha256": "0fd8b74a484a2e2bbdf85b79f13d7588bad392ab71fd1f2fde67e4cd654a531b"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-182.jpg",
+          "sha256": "d33bf6862152e4aeb4647a323c851262cffd8b1feb6817d5ff7876983abda646"
+        }
+      ],
+      "printedPage": "355",
+      "basis": "Enoploderes (Pyrenoploderes) bicolor Ohbayashi, 1941, original 日本産カミキリムシ printed p355; source account and exact existing body independently matched. Status exact; original proposed page 355."
+    },
+    {
+      "before": {
+        "record_id": "note-1000853",
+        "insect_id": "species-22186",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000853",
+        "insect_id": "species-22186",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "356-357",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000853,species-22186,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000853,species-22186,出現時期,5〜7月,日本産カミキリムシ,356-357,\r\n",
+      "sourceImageSHA256": "b3d0e83f6f8428af4931a95d925015c8c5ceac106b29f28227c1652b5b6a44a8",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-183.jpg",
+          "sha256": "b3d0e83f6f8428af4931a95d925015c8c5ceac106b29f28227c1652b5b6a44a8"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-183.jpg",
+          "sha256": "65e9be6424edd9565a3a4d4e13c2c0c52c2f2591c9b0336c33d207a6d309e1bb"
+        }
+      ],
+      "printedPage": "356-357",
+      "basis": "Encyclops olivacea Bates, 1884, original 日本産カミキリムシ printed p356-357; source account and exact existing body independently matched. Status exact; original proposed page 356-357."
+    },
+    {
+      "before": {
+        "record_id": "note-1000854",
+        "insect_id": "species-22187",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000854",
+        "insect_id": "species-22187",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "358-359",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000854,species-22187,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000854,species-22187,出現時期,4〜7月,日本産カミキリムシ,358-359,\r\n",
+      "sourceImageSHA256": "5302ba4f10d86f778c836c9e798d85717b326d71e5bca04007f323855a293b1b",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-184.jpg",
+          "sha256": "5302ba4f10d86f778c836c9e798d85717b326d71e5bca04007f323855a293b1b"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-184.jpg",
+          "sha256": "e92384e4fbd752e22ef48c50bcdea3dc18ad20a1140daec415b4f53e0775e2e3"
+        }
+      ],
+      "printedPage": "358-359",
+      "basis": "Brachyta bifasciata japonica (Matsushita, 1933), original 日本産カミキリムシ printed p358-359; source account and exact existing body independently matched. Status exact; original proposed page 358-359."
+    },
+    {
+      "before": {
+        "record_id": "note-1000855",
+        "insect_id": "species-22192",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000855",
+        "insect_id": "species-22192",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "360",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000855,species-22192,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000855,species-22192,出現時期,6〜8月,日本産カミキリムシ,360,\r\n",
+      "sourceImageSHA256": "094dc41edcfeb8d0bc29993d83018286eaf8b6dd21d867336be1e77208e3a766",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-185.jpg",
+          "sha256": "094dc41edcfeb8d0bc29993d83018286eaf8b6dd21d867336be1e77208e3a766"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-185.jpg",
+          "sha256": "22dc575689255563d80da353ded4a129be65f53279ee9e9a33983f5853d80992"
+        }
+      ],
+      "printedPage": "360",
+      "basis": "Evodinus borealis (Gyllenhal, 1827), original 日本産カミキリムシ printed p360; source account and exact existing body independently matched. Status exact; original proposed page 360."
+    },
+    {
+      "before": {
+        "record_id": "note-1000858",
+        "insect_id": "species-22440",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000858",
+        "insect_id": "species-22440",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "362",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000858,species-22440,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000858,species-22440,出現時期,4〜7月,日本産カミキリムシ,362,\r\n",
+      "sourceImageSHA256": "b9e65f825cfbf3e7dd9d00c28e1ac524e5118b2a478bb92ef9e1e1f52fc5ccc4",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-186.jpg",
+          "sha256": "b9e65f825cfbf3e7dd9d00c28e1ac524e5118b2a478bb92ef9e1e1f52fc5ccc4"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-186.jpg",
+          "sha256": "be551d2405655274b44f8060c17b7861bcbfd69cd5395180bb8c51fe693331e3"
+        }
+      ],
+      "printedPage": "362",
+      "basis": "Lemula decipiens Bates, 1884, original 日本産カミキリムシ printed p362; source account and exact existing body independently matched. Status exact; original proposed page 362."
+    },
+    {
+      "before": {
+        "record_id": "note-1000857",
+        "insect_id": "species-22441",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000857",
+        "insect_id": "species-22441",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "362",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000857,species-22441,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000857,species-22441,出現時期,6〜8月,日本産カミキリムシ,362,\r\n",
+      "sourceImageSHA256": "b9e65f825cfbf3e7dd9d00c28e1ac524e5118b2a478bb92ef9e1e1f52fc5ccc4",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-186.jpg",
+          "sha256": "b9e65f825cfbf3e7dd9d00c28e1ac524e5118b2a478bb92ef9e1e1f52fc5ccc4"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-186.jpg",
+          "sha256": "be551d2405655274b44f8060c17b7861bcbfd69cd5395180bb8c51fe693331e3"
+        }
+      ],
+      "printedPage": "362",
+      "basis": "Lemula japonica Tamanuki, 1938, original 日本産カミキリムシ printed p362; source account and exact existing body independently matched. Status exact; original proposed page 362."
+    },
+    {
+      "before": {
+        "record_id": "note-1000863",
+        "insect_id": "species-22428",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000863",
+        "insect_id": "species-22428",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "369",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000863,species-22428,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000863,species-22428,出現時期,5〜6月,日本産カミキリムシ,369,\r\n",
+      "sourceImageSHA256": "86d5880c5a7602b3333615f0e772aa67cce8601cfea08a7997edaf8b9453193c",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-189.jpg",
+          "sha256": "86d5880c5a7602b3333615f0e772aa67cce8601cfea08a7997edaf8b9453193c"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-189.jpg",
+          "sha256": "5b34f9f44d9205e3fd0fc9dd250bb4f09c0653f2a7d599d434253cec6483414a"
+        }
+      ],
+      "printedPage": "369",
+      "basis": "Pseudopidonia jasha (S. Saito & A. Saito, 1989), original 日本産カミキリムシ printed p369; source account and exact existing body independently matched. Status exact; original proposed page 369."
+    },
+    {
+      "before": {
+        "record_id": "note-1000866",
+        "insect_id": "species-22388",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000866",
+        "insect_id": "species-22388",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "371",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000866,species-22388,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000866,species-22388,出現時期,6〜8月,日本産カミキリムシ,371,\r\n",
+      "sourceImageSHA256": "f610f2417f5b9f83581de2fe41fe916b097a49dbdb7ee39ca01de2de19998106",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-190.jpg",
+          "sha256": "f610f2417f5b9f83581de2fe41fe916b097a49dbdb7ee39ca01de2de19998106"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-190.jpg",
+          "sha256": "2f2951f66942b6b560ef2a3095e1f0f0ab1263bcccb75955d784b2cf7acc8d7e"
+        }
+      ],
+      "printedPage": "371",
+      "basis": "Pseudopidonia limbaticollis limbaticollis (Pic, 1902), original 日本産カミキリムシ printed p371; source account and exact existing body independently matched. Status exact; original proposed page 371."
+    },
+    {
+      "before": {
+        "record_id": "note-1000865",
+        "insect_id": "species-22429",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000865",
+        "insect_id": "species-22429",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "371",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000865,species-22429,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000865,species-22429,出現時期,7〜8月,日本産カミキリムシ,371,\r\n",
+      "sourceImageSHA256": "f610f2417f5b9f83581de2fe41fe916b097a49dbdb7ee39ca01de2de19998106",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-190.jpg",
+          "sha256": "f610f2417f5b9f83581de2fe41fe916b097a49dbdb7ee39ca01de2de19998106"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-190.jpg",
+          "sha256": "2f2951f66942b6b560ef2a3095e1f0f0ab1263bcccb75955d784b2cf7acc8d7e"
+        }
+      ],
+      "printedPage": "371",
+      "basis": "Pseudopidonia suzukii (Kuboki, 1982), original 日本産カミキリムシ printed p371; source account and exact existing body independently matched. Status exact; original proposed page 371."
+    },
+    {
+      "before": {
+        "record_id": "note-1000868",
+        "insect_id": "species-22386",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000868",
+        "insect_id": "species-22386",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "372",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000868,species-22386,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000868,species-22386,出現時期,6〜7月,日本産カミキリムシ,372,\r\n",
+      "sourceImageSHA256": "a2c03780f2f9eb14f9b7b174b25d328ca830aff8c03825fca88d2775f987cd62",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-191.jpg",
+          "sha256": "a2c03780f2f9eb14f9b7b174b25d328ca830aff8c03825fca88d2775f987cd62"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-191.jpg",
+          "sha256": "32b880630559e7f227163740949807d8b501c72c57cb1dcea16e530d0a022a05"
+        }
+      ],
+      "printedPage": "372",
+      "basis": "Pseudopidonia leucanthophila (Kuboki, 1978), original 日本産カミキリムシ printed p372; source account and exact existing body independently matched. Status exact; original proposed page 372."
+    },
+    {
+      "before": {
+        "record_id": "note-1000869",
+        "insect_id": "species-22405",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000869",
+        "insect_id": "species-22405",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "375",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000869,species-22405,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000869,species-22405,出現時期,5〜7月,日本産カミキリムシ,375,\r\n",
+      "sourceImageSHA256": "7039e7031fcfd9ee9e0b81af87fa99928e86d153d6a5989b4331408414413081",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-192.jpg",
+          "sha256": "7039e7031fcfd9ee9e0b81af87fa99928e86d153d6a5989b4331408414413081"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-192.jpg",
+          "sha256": "a739dafc32eeecbd8dbdf13704438b0ace75cbc3c7e2538ae8f12734024e06da"
+        }
+      ],
+      "printedPage": "375",
+      "basis": "Pseudopidonia modesta (Kuboki, 1997), original 日本産カミキリムシ printed p375; source account and exact existing body independently matched. Status exact; original proposed page 375."
+    },
+    {
+      "before": {
+        "record_id": "note-1000870",
+        "insect_id": "species-22431",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000870",
+        "insect_id": "species-22431",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "376",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000870,species-22431,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000870,species-22431,出現時期,6〜8月,日本産カミキリムシ,376,\r\n",
+      "sourceImageSHA256": "caac9489aaf6552be8b194ab2cc044fe1f6b46925ecba078cafce97c403bb631",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-193.jpg",
+          "sha256": "caac9489aaf6552be8b194ab2cc044fe1f6b46925ecba078cafce97c403bb631"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-193.jpg",
+          "sha256": "428f0e69de58eb75d461560ec1e4eee6bb61386276570929bf0073d135541115"
+        }
+      ],
+      "printedPage": "376",
+      "basis": "Pseudopidonia sylvicola (Kuboki, 1977), original 日本産カミキリムシ printed p376; source account and exact existing body independently matched. Status exact; original proposed page 376."
+    },
+    {
+      "before": {
+        "record_id": "note-1000872",
+        "insect_id": "species-22395",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000872",
+        "insect_id": "species-22395",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "377",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000872,species-22395,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000872,species-22395,出現時期,6〜7月,日本産カミキリムシ,377,\r\n",
+      "sourceImageSHA256": "caac9489aaf6552be8b194ab2cc044fe1f6b46925ecba078cafce97c403bb631",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-193.jpg",
+          "sha256": "caac9489aaf6552be8b194ab2cc044fe1f6b46925ecba078cafce97c403bb631"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-193.jpg",
+          "sha256": "428f0e69de58eb75d461560ec1e4eee6bb61386276570929bf0073d135541115"
+        }
+      ],
+      "printedPage": "377",
+      "basis": "Pseudopidonia maculithorax (Pic, 1901), original 日本産カミキリムシ printed p377; source account and exact existing body independently matched. Status exact; original proposed page 377."
+    },
+    {
+      "before": {
+        "record_id": "note-1000873",
+        "insect_id": "species-22404",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000873",
+        "insect_id": "species-22404",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "377-378",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000873,species-22404,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000873,species-22404,出現時期,6〜7月,日本産カミキリムシ,377-378,\r\n",
+      "sourceImageSHA256": "caac9489aaf6552be8b194ab2cc044fe1f6b46925ecba078cafce97c403bb631",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-193.jpg",
+          "sha256": "caac9489aaf6552be8b194ab2cc044fe1f6b46925ecba078cafce97c403bb631"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-193.jpg",
+          "sha256": "428f0e69de58eb75d461560ec1e4eee6bb61386276570929bf0073d135541115"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-194.jpg",
+          "sha256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-194.jpg",
+          "sha256": "9b212eca7bc567928d49984e1756b4ec72a648c23cf891c9b1883b85cb94e711"
+        }
+      ],
+      "printedPage": "377-378",
+      "basis": "Pseudopidonia misenina (S. Saito & A. Saito, 1992), original 日本産カミキリムシ printed p377-378; source account and exact existing body independently matched. Status exact; original proposed page 377-378."
+    },
+    {
+      "before": {
+        "record_id": "note-1000874",
+        "insect_id": "species-22380",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000874",
+        "insect_id": "species-22380",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "378",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000874,species-22380,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000874,species-22380,出現時期,6〜8月,日本産カミキリムシ,378,\r\n",
+      "sourceImageSHA256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-194.jpg",
+          "sha256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-194.jpg",
+          "sha256": "9b212eca7bc567928d49984e1756b4ec72a648c23cf891c9b1883b85cb94e711"
+        }
+      ],
+      "printedPage": "378",
+      "basis": "Pseudopidonia grallatrix (Bates, 1884), original 日本産カミキリムシ printed p378; source account and exact existing body independently matched. Status exact; original proposed page 378."
+    },
+    {
+      "before": {
+        "record_id": "note-1000875",
+        "insect_id": "species-22434",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000875",
+        "insect_id": "species-22434",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "378",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000875,species-22434,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000875,species-22434,出現時期,7〜8月,日本産カミキリムシ,378,\r\n",
+      "sourceImageSHA256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-194.jpg",
+          "sha256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-194.jpg",
+          "sha256": "9b212eca7bc567928d49984e1756b4ec72a648c23cf891c9b1883b85cb94e711"
+        }
+      ],
+      "printedPage": "378",
+      "basis": "Pseudopidonia tsukamotoi (Mizuno, 1978), original 日本産カミキリムシ printed p378; source account and exact existing body independently matched. Status exact; original proposed page 378."
+    },
+    {
+      "before": {
+        "record_id": "note-1000876",
+        "insect_id": "species-22437",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000876",
+        "insect_id": "species-22437",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "379",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000876,species-22437,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000876,species-22437,出現時期,5〜7月,日本産カミキリムシ,379,\r\n",
+      "sourceImageSHA256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-194.jpg",
+          "sha256": "8dddce17199051f2a3d66c6715afee87ae59fdb40d65c2c718b3d6be22e87945"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-194.jpg",
+          "sha256": "9b212eca7bc567928d49984e1756b4ec72a648c23cf891c9b1883b85cb94e711"
+        }
+      ],
+      "printedPage": "379",
+      "basis": "Pseudopidonia tsuyukii (Kuboki, 1994), original 日本産カミキリムシ printed p379; source account and exact existing body independently matched. Status exact; original proposed page 379."
+    },
+    {
+      "before": {
+        "record_id": "note-1000877",
+        "insect_id": "species-22354",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000877",
+        "insect_id": "species-22354",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "380",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000877,species-22354,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000877,species-22354,出現時期,5〜8月,日本産カミキリムシ,380,\r\n",
+      "sourceImageSHA256": "0dd27d5b3f7b426e186174b54296eb3275ace499198fc21aeb7a51f1f66d3bf2",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-195.jpg",
+          "sha256": "0dd27d5b3f7b426e186174b54296eb3275ace499198fc21aeb7a51f1f66d3bf2"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-195.jpg",
+          "sha256": "c3c9f9dc8f1f8abddd3857956de33031c34cf17aa0a99f9b1cd6e1031a4689a7"
+        }
+      ],
+      "printedPage": "380",
+      "basis": "Mumon aegrota aegrota (Bates, 1884), original 日本産カミキリムシ printed p380; source account and exact existing body independently matched. Status exact; original proposed page 380."
+    },
+    {
+      "before": {
+        "record_id": "note-1000879",
+        "insect_id": "species-22370",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000879",
+        "insect_id": "species-22370",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "383",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000879,species-22370,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000879,species-22370,出現時期,6〜7月,日本産カミキリムシ,383,\r\n",
+      "sourceImageSHA256": "2a25fdd65632fda4eb1d005c2a65d29cfc78f9e372b73e7004ee7036f8567590",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-196.jpg",
+          "sha256": "2a25fdd65632fda4eb1d005c2a65d29cfc78f9e372b73e7004ee7036f8567590"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-196.jpg",
+          "sha256": "946e472141b4573351f207a1bbf4ed48ea330e7de1bf73bb53d0fc7c644fa9ae"
+        }
+      ],
+      "printedPage": "383",
+      "basis": "Paleopidonia fujisana (Obika & Kusama, 1971), original 日本産カミキリムシ printed p383; source account and exact existing body independently matched. Status exact; original proposed page 383."
+    },
+    {
+      "before": {
+        "record_id": "note-1000880",
+        "insect_id": "species-22334",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000880",
+        "insect_id": "species-22334",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "384-385",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000880,species-22334,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000880,species-22334,出現時期,5〜6月,日本産カミキリムシ,384-385,\r\n",
+      "sourceImageSHA256": "4acb6435f36abe73e17040a53081fa50d11ae1756e8e32a90df30a508f0df90c",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-197.jpg",
+          "sha256": "4acb6435f36abe73e17040a53081fa50d11ae1756e8e32a90df30a508f0df90c"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-197.jpg",
+          "sha256": "251da707b5ebfec11cae25660d132a32e2586b49d950a574902b0a3b16bb4202"
+        }
+      ],
+      "printedPage": "384-385",
+      "basis": "Cryptopidonia approximata (Kuboki, 1977), original 日本産カミキリムシ printed p384-385; source account and exact existing body independently matched. Status exact; original proposed page 384-385."
+    },
+    {
+      "before": {
+        "record_id": "note-1000882",
+        "insect_id": "species-22340",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000882",
+        "insect_id": "species-22340",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "386",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000882,species-22340,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000882,species-22340,出現時期,6〜8月,日本産カミキリムシ,386,\r\n",
+      "sourceImageSHA256": "e6c2d792299c56389c4712684a6a68f5ff47bb57f4d55c4026b4bd6c79d25d50",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-198.jpg",
+          "sha256": "e6c2d792299c56389c4712684a6a68f5ff47bb57f4d55c4026b4bd6c79d25d50"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-198.jpg",
+          "sha256": "c2d94101645ae67b8967e4b1fe5f64ebe5627592e1b5440b3c7af011cbf3c495"
+        }
+      ],
+      "printedPage": "386",
+      "basis": "Cryptopidonia hylophila hylophila (Kuboki, 1977), original 日本産カミキリムシ printed p386; source account and exact existing body independently matched. Status exact; original proposed page 386."
+    },
+    {
+      "before": {
+        "record_id": "note-1000883",
+        "insect_id": "species-22336",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000883",
+        "insect_id": "species-22336",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "387",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000883,species-22336,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000883,species-22336,出現時期,7〜8月,日本産カミキリムシ,387,\r\n",
+      "sourceImageSHA256": "e6c2d792299c56389c4712684a6a68f5ff47bb57f4d55c4026b4bd6c79d25d50",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-198.jpg",
+          "sha256": "e6c2d792299c56389c4712684a6a68f5ff47bb57f4d55c4026b4bd6c79d25d50"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-198.jpg",
+          "sha256": "c2d94101645ae67b8967e4b1fe5f64ebe5627592e1b5440b3c7af011cbf3c495"
+        }
+      ],
+      "printedPage": "387",
+      "basis": "Cryptopidonia hamadryas (Kuboki, 1977), original 日本産カミキリムシ printed p387; source account and exact existing body independently matched. Status exact; original proposed page 387."
+    },
+    {
+      "before": {
+        "record_id": "note-1000885",
+        "insect_id": "species-22329",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000885",
+        "insect_id": "species-22329",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "388",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000885,species-22329,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000885,species-22329,出現時期,5〜6月,日本産カミキリムシ,388,\r\n",
+      "sourceImageSHA256": "485605cfd2cda27a8622fbda28e301b79a39b8f254872b7dbde86d2eb5952e19",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-199.jpg",
+          "sha256": "485605cfd2cda27a8622fbda28e301b79a39b8f254872b7dbde86d2eb5952e19"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-199.jpg",
+          "sha256": "b2a47ff66c9802cba9eeb589d650b81f82eee591eb0044ec0abf640def2d9e46"
+        }
+      ],
+      "printedPage": "388",
+      "basis": "Cryptopidonia amentata amentata (Bates, 1884), original 日本産カミキリムシ printed p388; source account and exact existing body independently matched. Status exact; original proposed page 388."
+    },
+    {
+      "before": {
+        "record_id": "note-1000886",
+        "insect_id": "species-22207",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000886",
+        "insect_id": "species-22207",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "389",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000886,species-22207,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000886,species-22207,出現時期,5〜8月,日本産カミキリムシ,389,\r\n",
+      "sourceImageSHA256": "485605cfd2cda27a8622fbda28e301b79a39b8f254872b7dbde86d2eb5952e19",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-199.jpg",
+          "sha256": "485605cfd2cda27a8622fbda28e301b79a39b8f254872b7dbde86d2eb5952e19"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-199.jpg",
+          "sha256": "b2a47ff66c9802cba9eeb589d650b81f82eee591eb0044ec0abf640def2d9e46"
+        }
+      ],
+      "printedPage": "389",
+      "basis": "Caraphia lepturoides lepturoides (Matsushita, 1933), original 日本産カミキリムシ printed p389; source account and exact existing body independently matched. Status exact; original proposed page 389."
+    },
+    {
+      "before": {
+        "record_id": "note-1000889",
+        "insect_id": "species-22232",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000889",
+        "insect_id": "species-22232",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "391-392",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000889,species-22232,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000889,species-22232,出現時期,4〜7月,日本産カミキリムシ,391-392,\r\n",
+      "sourceImageSHA256": "c62071ee1dff8c0bb4aba4be93996c0dd78b363ea34ba931876a3a994ce017b3",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-200.jpg",
+          "sha256": "c62071ee1dff8c0bb4aba4be93996c0dd78b363ea34ba931876a3a994ce017b3"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-200.jpg",
+          "sha256": "3f0574e1ec4142dbd36be2c3c64db5040049c4e63ccc591caf372d01745ec336"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-201.jpg",
+          "sha256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-201.jpg",
+          "sha256": "f1036e39e5bdac6cc3d59d2d1a8d29a53597de399530ca2469ccd48d26339b31"
+        }
+      ],
+      "printedPage": "391-392",
+      "basis": "Kanekoa azumensis (Matsushita & Tamanuki, 1942), original 日本産カミキリムシ printed p391-392; source account and exact existing body independently matched. Status exact; original proposed page 391-392."
+    },
+    {
+      "before": {
+        "record_id": "note-1000888",
+        "insect_id": "species-22288",
+        "note_type": "出現時期",
+        "content": "3〜5月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000888",
+        "insect_id": "species-22288",
+        "note_type": "出現時期",
+        "content": "3〜5月",
+        "reference": "日本産カミキリムシ",
+        "page": "391",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000888,species-22288,出現時期,3〜5月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000888,species-22288,出現時期,3〜5月,日本産カミキリムシ,391,\r\n",
+      "sourceImageSHA256": "c62071ee1dff8c0bb4aba4be93996c0dd78b363ea34ba931876a3a994ce017b3",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-200.jpg",
+          "sha256": "c62071ee1dff8c0bb4aba4be93996c0dd78b363ea34ba931876a3a994ce017b3"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-200.jpg",
+          "sha256": "3f0574e1ec4142dbd36be2c3c64db5040049c4e63ccc591caf372d01745ec336"
+        }
+      ],
+      "printedPage": "391",
+      "basis": "Pseudalosterna aritai K. Ohbayashi & N. Ohbayashi, 1965, original 日本産カミキリムシ printed p391; source account and exact existing body independently matched. Status exact; original proposed page 391."
+    },
+    {
+      "before": {
+        "record_id": "note-1000887",
+        "insect_id": "species-22289",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000887",
+        "insect_id": "species-22289",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "391",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000887,species-22289,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000887,species-22289,出現時期,6〜8月,日本産カミキリムシ,391,\r\n",
+      "sourceImageSHA256": "c62071ee1dff8c0bb4aba4be93996c0dd78b363ea34ba931876a3a994ce017b3",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-200.jpg",
+          "sha256": "c62071ee1dff8c0bb4aba4be93996c0dd78b363ea34ba931876a3a994ce017b3"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-200.jpg",
+          "sha256": "3f0574e1ec4142dbd36be2c3c64db5040049c4e63ccc591caf372d01745ec336"
+        }
+      ],
+      "printedPage": "391",
+      "basis": "Pseudalosterna misella (Bates, 1884), original 日本産カミキリムシ printed p391; source account and exact existing body independently matched. Status exact; original proposed page 391."
+    },
+    {
+      "before": {
+        "record_id": "note-1000890",
+        "insect_id": "species-22205",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000890",
+        "insect_id": "species-22205",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "392",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000890,species-22205,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000890,species-22205,出現時期,7〜8月,日本産カミキリムシ,392,\r\n",
+      "sourceImageSHA256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-201.jpg",
+          "sha256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-201.jpg",
+          "sha256": "f1036e39e5bdac6cc3d59d2d1a8d29a53597de399530ca2469ccd48d26339b31"
+        }
+      ],
+      "printedPage": "392",
+      "basis": "Anoplodera (Anoploderomorpha) monticola (Nakane, 1955), original 日本産カミキリムシ printed p392; source account and exact existing body independently matched. Status exact; original proposed page 392."
+    },
+    {
+      "before": {
+        "record_id": "note-1000891",
+        "insect_id": "species-22272",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000891",
+        "insect_id": "species-22272",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "393",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000891,species-22272,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000891,species-22272,出現時期,5〜6月,日本産カミキリムシ,393,\r\n",
+      "sourceImageSHA256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-201.jpg",
+          "sha256": "2233ef57182b104f3e5f45b36f86ee8ad896897e7af988097018a5244eda9534"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-201.jpg",
+          "sha256": "f1036e39e5bdac6cc3d59d2d1a8d29a53597de399530ca2469ccd48d26339b31"
+        }
+      ],
+      "printedPage": "393",
+      "basis": "Ohbayashia nigromarginata nigromarginata (Hayashi, 1953), original 日本産カミキリムシ printed p393; source account and exact existing body independently matched. Status exact; original proposed page 393."
+    },
+    {
+      "before": {
+        "record_id": "note-1000893",
+        "insect_id": "species-22220",
+        "note_type": "出現時期",
+        "content": "3〜4月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000893",
+        "insect_id": "species-22220",
+        "note_type": "出現時期",
+        "content": "3〜4月",
+        "reference": "日本産カミキリムシ",
+        "page": "394",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000893,species-22220,出現時期,3〜4月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000893,species-22220,出現時期,3〜4月,日本産カミキリムシ,394,\r\n",
+      "sourceImageSHA256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-202.jpg",
+          "sha256": "7ae1144bf4e426095afb78141126800b189d3d4abf67f9ff85f0f791c0fc3a0b"
+        }
+      ],
+      "printedPage": "394",
+      "basis": "Formosopyrrhona satoi (Hayashi, 1957), original 日本産カミキリムシ printed p394; source account and exact existing body independently matched. Status exact; original proposed page 394."
+    },
+    {
+      "before": {
+        "record_id": "note-1000892",
+        "insect_id": "species-22296",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000892",
+        "insect_id": "species-22296",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "394",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000892,species-22296,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000892,species-22296,出現時期,5〜6月,日本産カミキリムシ,394,\r\n",
+      "sourceImageSHA256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-202.jpg",
+          "sha256": "7ae1144bf4e426095afb78141126800b189d3d4abf67f9ff85f0f791c0fc3a0b"
+        }
+      ],
+      "printedPage": "394",
+      "basis": "Pyrrhona laeticolor laeticolor Bates, 1884, original 日本産カミキリムシ printed p394; source account and exact existing body independently matched. Status exact; original proposed page 394."
+    },
+    {
+      "before": {
+        "record_id": "note-1005546",
+        "insect_id": "species-22297",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005546",
+        "insect_id": "species-22297",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "394",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005546,species-22297,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005546,species-22297,出現時期,5〜6月,日本産カミキリムシ,394,\r\n",
+      "sourceImageSHA256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-202.jpg",
+          "sha256": "7ae1144bf4e426095afb78141126800b189d3d4abf67f9ff85f0f791c0fc3a0b"
+        }
+      ],
+      "printedPage": "394",
+      "basis": "Pyrrhona laeticolor takakuwai Kusama, 1971, original 日本産カミキリムシ printed p394; source account and exact existing body independently matched. Status exact; original proposed page 394."
+    },
+    {
+      "before": {
+        "record_id": "note-1000894",
+        "insect_id": "species-22274",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000894",
+        "insect_id": "species-22274",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "394-395",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000894,species-22274,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000894,species-22274,出現時期,7〜8月,日本産カミキリムシ,394-395,\r\n",
+      "sourceImageSHA256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-202.jpg",
+          "sha256": "7ae1144bf4e426095afb78141126800b189d3d4abf67f9ff85f0f791c0fc3a0b"
+        }
+      ],
+      "printedPage": "394-395",
+      "basis": "Pachypidonia bodemeyeri (Pic, 1934), original 日本産カミキリムシ printed p394-395; source account and exact existing body independently matched. Status exact; original proposed page 394-395."
+    },
+    {
+      "before": {
+        "record_id": "note-1000895",
+        "insect_id": "species-22211",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000895",
+        "insect_id": "species-22211",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "395",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000895,species-22211,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000895,species-22211,出現時期,7〜8月,日本産カミキリムシ,395,\r\n",
+      "sourceImageSHA256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-202.jpg",
+          "sha256": "7ae1144bf4e426095afb78141126800b189d3d4abf67f9ff85f0f791c0fc3a0b"
+        }
+      ],
+      "printedPage": "395",
+      "basis": "Corennys sericata Bates, 1884, original 日本産カミキリムシ printed p395; source account and exact existing body independently matched. Status exact; original proposed page 395."
+    },
+    {
+      "before": {
+        "record_id": "note-1000896",
+        "insect_id": "species-22269",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000896",
+        "insect_id": "species-22269",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "395",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000896,species-22269,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000896,species-22269,出現時期,6〜8月,日本産カミキリムシ,395,\r\n",
+      "sourceImageSHA256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-202.jpg",
+          "sha256": "2cfd4124a5792b4d47a53bc395e4f50b0daf8aaf685aace0c4c8df45e4b4bb4e"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-202.jpg",
+          "sha256": "7ae1144bf4e426095afb78141126800b189d3d4abf67f9ff85f0f791c0fc3a0b"
+        }
+      ],
+      "printedPage": "395",
+      "basis": "Nivellia (Nivellia) sanguinosa (Gyllenhal, 1827), original 日本産カミキリムシ printed p395; source account and exact existing body independently matched. Status exact; original proposed page 395."
+    },
+    {
+      "before": {
+        "record_id": "note-1000898",
+        "insect_id": "species-22265",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000898",
+        "insect_id": "species-22265",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "396",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000898,species-22265,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000898,species-22265,出現時期,7〜8月,日本産カミキリムシ,396,\r\n",
+      "sourceImageSHA256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+          "sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-203.jpg",
+          "sha256": "c657b2dde930cfd89f220b5641bd831ea3eb9869336f9e6ec08ee2a81295b413"
+        }
+      ],
+      "printedPage": "396",
+      "basis": "Munamizoa maculata (Matsushita & Tamanuki, 1935), original 日本産カミキリムシ printed p396; source account and exact existing body independently matched. Status exact; original proposed page 396."
+    },
+    {
+      "before": {
+        "record_id": "note-1000897",
+        "insect_id": "species-22267",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000897",
+        "insect_id": "species-22267",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "396",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000897,species-22267,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000897,species-22267,出現時期,7〜8月,日本産カミキリムシ,396,\r\n",
+      "sourceImageSHA256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+          "sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-203.jpg",
+          "sha256": "c657b2dde930cfd89f220b5641bd831ea3eb9869336f9e6ec08ee2a81295b413"
+        }
+      ],
+      "printedPage": "396",
+      "basis": "Nivellia (Nivellia) extensa umbratilis Shimomura & Toyoshima, 1988, original 日本産カミキリムシ printed p396; source account and exact existing body independently matched. Status exact; original proposed page 396."
+    },
+    {
+      "before": {
+        "record_id": "note-1000899",
+        "insect_id": "species-22226",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000899",
+        "insect_id": "species-22226",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "397",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000899,species-22226,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000899,species-22226,出現時期,6〜7月,日本産カミキリムシ,397,\r\n",
+      "sourceImageSHA256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+          "sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-203.jpg",
+          "sha256": "c657b2dde930cfd89f220b5641bd831ea3eb9869336f9e6ec08ee2a81295b413"
+        }
+      ],
+      "printedPage": "397",
+      "basis": "Judolia japonica (Tamanuki, 1942), original 日本産カミキリムシ printed p397; source account and exact existing body independently matched. Status exact; original proposed page 397."
+    },
+    {
+      "before": {
+        "record_id": "note-1000900",
+        "insect_id": "species-22276",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000900",
+        "insect_id": "species-22276",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "397",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000900,species-22276,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000900,species-22276,出現時期,6〜8月,日本産カミキリムシ,397,\r\n",
+      "sourceImageSHA256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+          "sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-203.jpg",
+          "sha256": "c657b2dde930cfd89f220b5641bd831ea3eb9869336f9e6ec08ee2a81295b413"
+        }
+      ],
+      "printedPage": "397",
+      "basis": "Pachytodes cometes (Bates, 1884), original 日本産カミキリムシ printed p397; source account and exact existing body independently matched. Status exact; original proposed page 397."
+    },
+    {
+      "before": {
+        "record_id": "note-1000902",
+        "insect_id": "species-22201",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000902",
+        "insect_id": "species-22201",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "398",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000902,species-22201,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000902,species-22201,出現時期,6〜8月,日本産カミキリムシ,398,\r\n",
+      "sourceImageSHA256": "c120522b13deeef8897a2cc0ecc5538a614c5f9240e61854fd4584963fc727e2",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-204.jpg",
+          "sha256": "c120522b13deeef8897a2cc0ecc5538a614c5f9240e61854fd4584963fc727e2"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-204.jpg",
+          "sha256": "94a695497859ba15db4a54a2733faccb0bf3535c42979985731a73c36f5c5d8f"
+        }
+      ],
+      "printedPage": "398",
+      "basis": "Anastrangalia sequensi (Reitter, 1898), original 日本産カミキリムシ printed p398; source account and exact existing body independently matched. Status exact; original proposed page 398."
+    },
+    {
+      "before": {
+        "record_id": "note-1000903",
+        "insect_id": "species-22279",
+        "note_type": "出現時期",
+        "content": "4月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000903",
+        "insect_id": "species-22279",
+        "note_type": "出現時期",
+        "content": "4月",
+        "reference": "日本産カミキリムシ",
+        "page": "402",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000903,species-22279,出現時期,4月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000903,species-22279,出現時期,4月,日本産カミキリムシ,402,\r\n",
+      "sourceImageSHA256": "c477d0f7b824eddc266265915dd1ef119a2e59999cf9eb0f5debce4327cdcba5",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-206.jpg",
+          "sha256": "c477d0f7b824eddc266265915dd1ef119a2e59999cf9eb0f5debce4327cdcba5"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-206.jpg",
+          "sha256": "b95856f53a3640fcf537eb6adaf37abacc695051ab282d528fb4caa7948dc833"
+        }
+      ],
+      "printedPage": "402",
+      "basis": "Paranaspia inadai Ohbayashi, 2001, original 日本産カミキリムシ printed p402; source account and exact existing body independently matched. Status exact; original proposed page 402."
+    },
+    {
+      "before": {
+        "record_id": "note-1000904",
+        "insect_id": "species-22245",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000904",
+        "insect_id": "species-22245",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "404",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000904,species-22245,出現時期,4〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000904,species-22245,出現時期,4〜8月,日本産カミキリムシ,404,\r\n",
+      "sourceImageSHA256": "4cb9034d31b4def31760fe284c5f148d53294bcc56f9ceca302ec5b2bb8bc77a",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-207.jpg",
+          "sha256": "4cb9034d31b4def31760fe284c5f148d53294bcc56f9ceca302ec5b2bb8bc77a"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-207.jpg",
+          "sha256": "ae036c85becf60d62153c8967a0f919d6553403b18f98c271180a3423674e950"
+        }
+      ],
+      "printedPage": "404",
+      "basis": "Leptura dimorpha Bates, 1873, original 日本産カミキリムシ printed p404; source account and exact existing body independently matched. Status exact; original proposed page 404."
+    },
+    {
+      "before": {
+        "record_id": "note-1000905",
+        "insect_id": "species-22247",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000905",
+        "insect_id": "species-22247",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "404",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000905,species-22247,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000905,species-22247,出現時期,5〜8月,日本産カミキリムシ,404,\r\n",
+      "sourceImageSHA256": "4cb9034d31b4def31760fe284c5f148d53294bcc56f9ceca302ec5b2bb8bc77a",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-207.jpg",
+          "sha256": "4cb9034d31b4def31760fe284c5f148d53294bcc56f9ceca302ec5b2bb8bc77a"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-207.jpg",
+          "sha256": "ae036c85becf60d62153c8967a0f919d6553403b18f98c271180a3423674e950"
+        }
+      ],
+      "printedPage": "404",
+      "basis": "Leptura duodecimguttata Fabricius, 1801, original 日本産カミキリムシ printed p404; source account and exact existing body independently matched. Status exact; original proposed page 404."
+    },
+    {
+      "before": {
+        "record_id": "note-1000906",
+        "insect_id": "species-22251",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000906",
+        "insect_id": "species-22251",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "406",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000906,species-22251,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000906,species-22251,出現時期,6〜8月,日本産カミキリムシ,406,\r\n",
+      "sourceImageSHA256": "734d56b0c69914ba34a8a98b2f97c0238b8433932b9e13ec7142ba919cf90f27",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-208.jpg",
+          "sha256": "734d56b0c69914ba34a8a98b2f97c0238b8433932b9e13ec7142ba919cf90f27"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-208.jpg",
+          "sha256": "248498d3bddfb8a9d5effe77be1e17db1f274169e3cf9f87ace63224a0a26c7e"
+        }
+      ],
+      "printedPage": "406",
+      "basis": "Leptura ochraceofasciata ochraceofasciata (Motschulsky, 1861), original 日本産カミキリムシ printed p406; source account and exact existing body independently matched. Status exact; original proposed page 406."
+    },
+    {
+      "before": {
+        "record_id": "note-1005544",
+        "insect_id": "species-22254",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005544",
+        "insect_id": "species-22254",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "406",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005544,species-22254,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005544,species-22254,出現時期,6〜8月,日本産カミキリムシ,406,\r\n",
+      "sourceImageSHA256": "734d56b0c69914ba34a8a98b2f97c0238b8433932b9e13ec7142ba919cf90f27",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-208.jpg",
+          "sha256": "734d56b0c69914ba34a8a98b2f97c0238b8433932b9e13ec7142ba919cf90f27"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-208.jpg",
+          "sha256": "248498d3bddfb8a9d5effe77be1e17db1f274169e3cf9f87ace63224a0a26c7e"
+        }
+      ],
+      "printedPage": "406",
+      "basis": "Leptura ochraceofasciata ochrotela Bates, 1873, original 日本産カミキリムシ printed p406; source account and exact existing body independently matched. Status exact; original proposed page 406."
+    },
+    {
+      "before": {
+        "record_id": "note-1000907",
+        "insect_id": "species-22248",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000907",
+        "insect_id": "species-22248",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "407",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000907,species-22248,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000907,species-22248,出現時期,6〜8月,日本産カミキリムシ,407,\r\n",
+      "sourceImageSHA256": "734d56b0c69914ba34a8a98b2f97c0238b8433932b9e13ec7142ba919cf90f27",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/master-208.jpg",
+          "sha256": "734d56b0c69914ba34a8a98b2f97c0238b8433932b9e13ec7142ba919cf90f27"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-208.jpg",
+          "sha256": "248498d3bddfb8a9d5effe77be1e17db1f274169e3cf9f87ace63224a0a26c7e"
+        }
+      ],
+      "printedPage": "407",
+      "basis": "Leptura kusamai kusamai Ohbayashi & Nakane, 1955, original 日本産カミキリムシ printed p407; source account and exact existing body independently matched. Status exact; original proposed page 407."
+    },
+    {
+      "before": {
+        "record_id": "note-1000910",
+        "insect_id": "species-22218",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000910",
+        "insect_id": "species-22218",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "412",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000910,species-22218,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000910,species-22218,出現時期,6〜7月,日本産カミキリムシ,412,\r\n",
+      "sourceImageSHA256": "a60e8e6d9ea13f189f0d3ab66c0fd68f0051650dae6b75afebf7834d772af57f",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-211.jpg",
+          "sha256": "a60e8e6d9ea13f189f0d3ab66c0fd68f0051650dae6b75afebf7834d772af57f"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-211.jpg",
+          "sha256": "9be7fde0b10415764fe8fe66cabc3275f3e9b14fb4d7eb4f0ab157999e3f3a7d"
+        }
+      ],
+      "printedPage": "412",
+      "basis": "Eustrangalis (Eustrangalis) anticereductus Hayashi, 1958, original 日本産カミキリムシ printed p412; source account and exact existing body independently matched. Status exact; original proposed page 412."
+    },
+    {
+      "before": {
+        "record_id": "note-1000911",
+        "insect_id": "species-22225",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000911",
+        "insect_id": "species-22225",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "412-413",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000911,species-22225,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000911,species-22225,出現時期,6〜8月,日本産カミキリムシ,412-413,\r\n",
+      "sourceImageSHA256": "a60e8e6d9ea13f189f0d3ab66c0fd68f0051650dae6b75afebf7834d772af57f",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-211.jpg",
+          "sha256": "a60e8e6d9ea13f189f0d3ab66c0fd68f0051650dae6b75afebf7834d772af57f"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-211.jpg",
+          "sha256": "9be7fde0b10415764fe8fe66cabc3275f3e9b14fb4d7eb4f0ab157999e3f3a7d"
+        }
+      ],
+      "printedPage": "412-413",
+      "basis": "Japanostrangalia dentatipennis (Pic, 1901), original 日本産カミキリムシ printed p412-413; source account and exact existing body independently matched. Status exact; original proposed page 412-413."
+    },
+    {
+      "before": {
+        "record_id": "note-1000912",
+        "insect_id": "species-22310",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000912",
+        "insect_id": "species-22310",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "413",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000912,species-22310,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000912,species-22310,出現時期,5〜7月,日本産カミキリムシ,413,\r\n",
+      "sourceImageSHA256": "a60e8e6d9ea13f189f0d3ab66c0fd68f0051650dae6b75afebf7834d772af57f",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-211.jpg",
+          "sha256": "a60e8e6d9ea13f189f0d3ab66c0fd68f0051650dae6b75afebf7834d772af57f"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-211.jpg",
+          "sha256": "9be7fde0b10415764fe8fe66cabc3275f3e9b14fb4d7eb4f0ab157999e3f3a7d"
+        }
+      ],
+      "printedPage": "413",
+      "basis": "Strangalomorpha tenuis tenuis Solsky, 1873, original 日本産カミキリムシ printed p413; source account and exact existing body independently matched. Status exact; original proposed page 413."
+    },
+    {
+      "before": {
+        "record_id": "note-1000913",
+        "insect_id": "species-22305",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000913",
+        "insect_id": "species-22305",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "414",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000913,species-22305,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000913,species-22305,出現時期,6〜8月,日本産カミキリムシ,414,\r\n",
+      "sourceImageSHA256": "1262c360ac1ba05b8c5d09384b24f032a6ce62274f60c3f620d027bc87e605ee",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-212.jpg",
+          "sha256": "1262c360ac1ba05b8c5d09384b24f032a6ce62274f60c3f620d027bc87e605ee"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-212.jpg",
+          "sha256": "86cc709243b51e1b43dec43edfd33f2160f9b056643204574ab4681bcca17371"
+        }
+      ],
+      "printedPage": "414",
+      "basis": "Strangalia attenuata (Linnaeus, 1758), original 日本産カミキリムシ printed p414; source account and exact existing body independently matched. Status exact; original proposed page 414."
+    },
+    {
+      "before": {
+        "record_id": "note-1000914",
+        "insect_id": "species-22293",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000914",
+        "insect_id": "species-22293",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "415",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000914,species-22293,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000914,species-22293,出現時期,7〜8月,日本産カミキリムシ,415,\r\n",
+      "sourceImageSHA256": "1262c360ac1ba05b8c5d09384b24f032a6ce62274f60c3f620d027bc87e605ee",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-212.jpg",
+          "sha256": "1262c360ac1ba05b8c5d09384b24f032a6ce62274f60c3f620d027bc87e605ee"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/master-212.jpg",
+          "sha256": "86cc709243b51e1b43dec43edfd33f2160f9b056643204574ab4681bcca17371"
+        }
+      ],
+      "printedPage": "415",
+      "basis": "Pygostrangalia kurosonensis (Ohbayashi, 1936), original 日本産カミキリムシ printed p415; source account and exact existing body independently matched. Status exact; original proposed page 415."
+    },
+    {
+      "before": {
+        "record_id": "note-1000918",
+        "insect_id": "species-22223",
+        "note_type": "出現時期",
+        "content": "3〜5月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000918",
+        "insect_id": "species-22223",
+        "note_type": "出現時期",
+        "content": "3〜5月",
+        "reference": "日本産カミキリムシ",
+        "page": "419",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000918,species-22223,出現時期,3〜5月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000918,species-22223,出現時期,3〜5月,日本産カミキリムシ,419,\r\n",
+      "sourceImageSHA256": "103ef60d6fc31c3229972ab730ab8d54205b63329a590fa47db054fa685932a8",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-214.jpg",
+          "sha256": "103ef60d6fc31c3229972ab730ab8d54205b63329a590fa47db054fa685932a8"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/nec-214.jpg",
+          "sha256": "103ef60d6fc31c3229972ab730ab8d54205b63329a590fa47db054fa685932a8"
+        }
+      ],
+      "printedPage": "419",
+      "basis": "Idiostrangalia maruokai (Hayashi, 1963), original 日本産カミキリムシ printed p419; source account and exact existing body independently matched. Status exact; original proposed page 419."
+    },
+    {
+      "before": {
+        "record_id": "note-1005547",
+        "insect_id": "species-22316",
+        "note_type": "出現時期",
+        "content": "7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005547",
+        "insect_id": "species-22316",
+        "note_type": "出現時期",
+        "content": "7月",
+        "reference": "日本産カミキリムシ",
+        "page": "421",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005547,species-22316,出現時期,7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005547,species-22316,出現時期,7月,日本産カミキリムシ,421,\r\n",
+      "sourceImageSHA256": "fa0a287cc802c30c35a75d7a24182f0e379798e1886576ddac6a74a0eb4b8010",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-215.jpg",
+          "sha256": "fa0a287cc802c30c35a75d7a24182f0e379798e1886576ddac6a74a0eb4b8010"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/nec-215.jpg",
+          "sha256": "fa0a287cc802c30c35a75d7a24182f0e379798e1886576ddac6a74a0eb4b8010"
+        }
+      ],
+      "printedPage": "421",
+      "basis": "Necydalis (Necydalis) gigantea akiyamai Hayashi, 1978, original 日本産カミキリムシ printed p421; source account and exact existing body independently matched. Status exact; original proposed page 421."
+    },
+    {
+      "before": {
+        "record_id": "note-1000922",
+        "insect_id": "species-22323",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000922",
+        "insect_id": "species-22323",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "423",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000922,species-22323,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000922,species-22323,出現時期,7〜8月,日本産カミキリムシ,423,\r\n",
+      "sourceImageSHA256": "e2ca4b6f1e1212ae0a4f21de3b048fa5a8cfb7ba2fe610ecac3b1694b89eaafc",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-216.jpg",
+          "sha256": "e2ca4b6f1e1212ae0a4f21de3b048fa5a8cfb7ba2fe610ecac3b1694b89eaafc"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/nec-216.jpg",
+          "sha256": "e2ca4b6f1e1212ae0a4f21de3b048fa5a8cfb7ba2fe610ecac3b1694b89eaafc"
+        }
+      ],
+      "printedPage": "423",
+      "basis": "Necydalis (Necydalisca) odai Hayashi, 1951, original 日本産カミキリムシ printed p423; source account and exact existing body independently matched. Status exact; original proposed page 423."
+    },
+    {
+      "before": {
+        "record_id": "note-1000925",
+        "insect_id": "species-21932",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000925",
+        "insect_id": "species-21932",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "425-426",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000925,species-21932,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000925,species-21932,出現時期,6〜7月,日本産カミキリムシ,425-426,\r\n",
+      "sourceImageSHA256": "8172235c018da1a673876b67755bdf3a9ef3661e8230e444ab76baf9950e2007",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-217.jpg",
+          "sha256": "8172235c018da1a673876b67755bdf3a9ef3661e8230e444ab76baf9950e2007"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-218.jpg",
+          "sha256": "61ab4fccad1a1ed1b2f19328f6316b236f033f6516514fa0fb474a308b3bba97"
+        }
+      ],
+      "printedPage": "425-426",
+      "basis": "Nadezhdiella japonica Hayashi, 1972, original 日本産カミキリムシ printed p425-426; source account and exact existing body independently matched. Status exact; original proposed page 425-426."
+    },
+    {
+      "before": {
+        "record_id": "note-1000924",
+        "insect_id": "species-21933",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000924",
+        "insect_id": "species-21933",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "425",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000924,species-21933,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000924,species-21933,出現時期,5〜8月,日本産カミキリムシ,425,\r\n",
+      "sourceImageSHA256": "8172235c018da1a673876b67755bdf3a9ef3661e8230e444ab76baf9950e2007",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-217.jpg",
+          "sha256": "8172235c018da1a673876b67755bdf3a9ef3661e8230e444ab76baf9950e2007"
+        }
+      ],
+      "printedPage": "425",
+      "basis": "Neocerambyx raddei Blessig, 1872, original 日本産カミキリムシ printed p425; source account and exact existing body independently matched. Status exact; original proposed page 425."
+    },
+    {
+      "before": {
+        "record_id": "note-1000926",
+        "insect_id": "species-21935",
+        "note_type": "出現時期",
+        "content": "8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000926",
+        "insect_id": "species-21935",
+        "note_type": "出現時期",
+        "content": "8月",
+        "reference": "日本産カミキリムシ",
+        "page": "426",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000926,species-21935,出現時期,8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000926,species-21935,出現時期,8月,日本産カミキリムシ,426,\r\n",
+      "sourceImageSHA256": "61ab4fccad1a1ed1b2f19328f6316b236f033f6516514fa0fb474a308b3bba97",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-218.jpg",
+          "sha256": "61ab4fccad1a1ed1b2f19328f6316b236f033f6516514fa0fb474a308b3bba97"
+        }
+      ],
+      "printedPage": "426",
+      "basis": "Trirachys orientalis Hope, 1843, original 日本産カミキリムシ printed p426; source account and exact existing body independently matched. Status exact; original proposed page 426."
+    },
+    {
+      "before": {
+        "record_id": "note-1000927",
+        "insect_id": "species-21930",
+        "note_type": "出現時期",
+        "content": "3〜4月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000927",
+        "insect_id": "species-21930",
+        "note_type": "出現時期",
+        "content": "3〜4月",
+        "reference": "日本産カミキリムシ",
+        "page": "427-428",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000927,species-21930,出現時期,3〜4月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000927,species-21930,出現時期,3〜4月,日本産カミキリムシ,427-428,\r\n",
+      "sourceImageSHA256": "61ab4fccad1a1ed1b2f19328f6316b236f033f6516514fa0fb474a308b3bba97",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-218.jpg",
+          "sha256": "61ab4fccad1a1ed1b2f19328f6316b236f033f6516514fa0fb474a308b3bba97"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-219.jpg",
+          "sha256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77"
+        }
+      ],
+      "printedPage": "427-428",
+      "basis": "Dymasius (Elydnus) hirayamai Matsushita, 1941, original 日本産カミキリムシ printed p427-428; source account and exact existing body independently matched. Status exact; original proposed page 427-428."
+    },
+    {
+      "before": {
+        "record_id": "note-1000928",
+        "insect_id": "species-21931",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000928",
+        "insect_id": "species-21931",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "428",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000928,species-21931,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000928,species-21931,出現時期,4〜7月,日本産カミキリムシ,428,\r\n",
+      "sourceImageSHA256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-219.jpg",
+          "sha256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77"
+        }
+      ],
+      "printedPage": "428",
+      "basis": "Margites (Margites) fulvidus (Pascoe, 1858), original 日本産カミキリムシ printed p428; source account and exact existing body independently matched. Status exact; original proposed page 428."
+    },
+    {
+      "before": {
+        "record_id": "note-1000930",
+        "insect_id": "species-22178",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000930",
+        "insect_id": "species-22178",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "429",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000930,species-22178,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000930,species-22178,出現時期,5〜6月,日本産カミキリムシ,429,\r\n",
+      "sourceImageSHA256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-219.jpg",
+          "sha256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77"
+        }
+      ],
+      "printedPage": "429",
+      "basis": "Leptoxenus ibidiiformis Bates, 1877, original 日本産カミキリムシ printed p429; source account and exact existing body independently matched. Status exact; original proposed page 429."
+    },
+    {
+      "before": {
+        "record_id": "note-1000929",
+        "insect_id": "species-22179",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000929",
+        "insect_id": "species-22179",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "429",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000929,species-22179,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000929,species-22179,出現時期,6〜8月,日本産カミキリムシ,429,\r\n",
+      "sourceImageSHA256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-219.jpg",
+          "sha256": "9c9c53ae6e00fd4a4b732abdb618c49e72b67ba317baff6d787bdb15afd4dd77"
+        }
+      ],
+      "printedPage": "429",
+      "basis": "Xystrocera globosa (Olivier, 1795), original 日本産カミキリムシ printed p429; source account and exact existing body independently matched. Status exact; original proposed page 429."
+    },
+    {
+      "before": {
+        "record_id": "note-1000931",
+        "insect_id": "species-22062",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000931",
+        "insect_id": "species-22062",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "431-432",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000931,species-22062,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000931,species-22062,出現時期,5〜6月,日本産カミキリムシ,431-432,\r\n",
+      "sourceImageSHA256": "14504ea3c62ba4db88cbd64bbf6e986709a531c1a5e1d29cfaa299ae4efb92e3",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-220.jpg",
+          "sha256": "14504ea3c62ba4db88cbd64bbf6e986709a531c1a5e1d29cfaa299ae4efb92e3"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-221.jpg",
+          "sha256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc"
+        }
+      ],
+      "printedPage": "431-432",
+      "basis": "Gnatholea biseburata Mitono, 1939, original 日本産カミキリムシ printed p431-432; source account and exact existing body independently matched. Status exact; original proposed page 431-432."
+    },
+    {
+      "before": {
+        "record_id": "note-1000932",
+        "insect_id": "species-22067",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000932",
+        "insect_id": "species-22067",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "432",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000932,species-22067,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000932,species-22067,出現時期,7〜8月,日本産カミキリムシ,432,\r\n",
+      "sourceImageSHA256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-221.jpg",
+          "sha256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc"
+        }
+      ],
+      "printedPage": "432",
+      "basis": "Zoodes japonicus Hayashi, 1963, original 日本産カミキリムシ printed p432; source account and exact existing body independently matched. Status exact; original proposed page 432."
+    },
+    {
+      "before": {
+        "record_id": "note-1000935",
+        "insect_id": "species-21850",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000935",
+        "insect_id": "species-21850",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "433",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000935,species-21850,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000935,species-21850,出現時期,7〜8月,日本産カミキリムシ,433,\r\n",
+      "sourceImageSHA256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-221.jpg",
+          "sha256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc"
+        }
+      ],
+      "printedPage": "433",
+      "basis": "Nortia geniculata satsumana Niisato & N. Ohbayashi, 2005, original 日本産カミキリムシ printed p433; source account and exact existing body independently matched. Status exact; original proposed page 433."
+    },
+    {
+      "before": {
+        "record_id": "note-1000934",
+        "insect_id": "species-21851",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000934",
+        "insect_id": "species-21851",
+        "note_type": "出現時期",
+        "content": "5〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "433",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000934,species-21851,出現時期,5〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000934,species-21851,出現時期,5〜6月,日本産カミキリムシ,433,\r\n",
+      "sourceImageSHA256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-221.jpg",
+          "sha256": "a1475786924aa6edfe440f50b7e012cd2c40e9872fd19886f35bc94451432fdc"
+        }
+      ],
+      "printedPage": "433",
+      "basis": "Nortia kusuii Kusama & Nara, 1973, original 日本産カミキリムシ printed p433; source account and exact existing body independently matched. Status exact; original proposed page 433."
+    },
+    {
+      "before": {
+        "record_id": "note-1000936",
+        "insect_id": "species-22140",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000936",
+        "insect_id": "species-22140",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "434",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000936,species-22140,出現時期,4〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000936,species-22140,出現時期,4〜8月,日本産カミキリムシ,434,\r\n",
+      "sourceImageSHA256": "24e5b8f3062f48ee5ab0f2b9c55e92ccc4985aba369fe42d6fa5eca83b887e80",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-222.jpg",
+          "sha256": "24e5b8f3062f48ee5ab0f2b9c55e92ccc4985aba369fe42d6fa5eca83b887e80"
+        }
+      ],
+      "printedPage": "434",
+      "basis": "Allotraeus (Allotraeus) sphaerioninus Bates, 1877, original 日本産カミキリムシ printed p434; source account and exact existing body independently matched. Status exact; original proposed page 434."
+    },
+    {
+      "before": {
+        "record_id": "note-1000937",
+        "insect_id": "species-22146",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000937",
+        "insect_id": "species-22146",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "434",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000937,species-22146,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000937,species-22146,出現時期,6〜8月,日本産カミキリムシ,434,\r\n",
+      "sourceImageSHA256": "24e5b8f3062f48ee5ab0f2b9c55e92ccc4985aba369fe42d6fa5eca83b887e80",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-222.jpg",
+          "sha256": "24e5b8f3062f48ee5ab0f2b9c55e92ccc4985aba369fe42d6fa5eca83b887e80"
+        }
+      ],
+      "printedPage": "434",
+      "basis": "Nysina rufescens (Pic, 1923), original 日本産カミキリムシ printed p434; source account and exact existing body independently matched. Status exact; original proposed page 434."
+    },
+    {
+      "before": {
+        "record_id": "note-1000938",
+        "insect_id": "species-22142",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000938",
+        "insect_id": "species-22142",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "435",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000938,species-22142,出現時期,4〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000938,species-22142,出現時期,4〜8月,日本産カミキリムシ,435,\r\n",
+      "sourceImageSHA256": "24e5b8f3062f48ee5ab0f2b9c55e92ccc4985aba369fe42d6fa5eca83b887e80",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-222.jpg",
+          "sha256": "24e5b8f3062f48ee5ab0f2b9c55e92ccc4985aba369fe42d6fa5eca83b887e80"
+        }
+      ],
+      "printedPage": "435",
+      "basis": "Nysina insularis insularis (Mitono, 1947), original 日本産カミキリムシ printed p435; source account and exact existing body independently matched. Status exact; original proposed page 435."
+    },
+    {
+      "before": {
+        "record_id": "note-1000941",
+        "insect_id": "species-21921",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000941",
+        "insect_id": "species-21921",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "436",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000941,species-21921,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000941,species-21921,出現時期,5〜7月,日本産カミキリムシ,436,\r\n",
+      "sourceImageSHA256": "400bfa40b89d61db32242afb435b120115ae91d76fbbef9e568523cebb998c43",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-223.jpg",
+          "sha256": "400bfa40b89d61db32242afb435b120115ae91d76fbbef9e568523cebb998c43"
+        }
+      ],
+      "printedPage": "436",
+      "basis": "Stenodryas clavigera clavigera Bates, 1873, original 日本産カミキリムシ printed p436; source account and exact existing body independently matched. Status exact; original proposed page 436."
+    },
+    {
+      "before": {
+        "record_id": "note-1000940",
+        "insect_id": "species-21923",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000940",
+        "insect_id": "species-21923",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "436",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000940,species-21923,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000940,species-21923,出現時期,5〜8月,日本産カミキリムシ,436,\r\n",
+      "sourceImageSHA256": "400bfa40b89d61db32242afb435b120115ae91d76fbbef9e568523cebb998c43",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-223.jpg",
+          "sha256": "400bfa40b89d61db32242afb435b120115ae91d76fbbef9e568523cebb998c43"
+        }
+      ],
+      "printedPage": "436",
+      "basis": "Stenygrinum quadrinotatum Bates, 1873, original 日本産カミキリムシ printed p436; source account and exact existing body independently matched. Status exact; original proposed page 436."
+    },
+    {
+      "before": {
+        "record_id": "note-1005500",
+        "insect_id": "species-21918",
+        "note_type": "出現時期",
+        "content": "6〜11月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005500",
+        "insect_id": "species-21918",
+        "note_type": "出現時期",
+        "content": "6〜11月",
+        "reference": "日本産カミキリムシ",
+        "page": "437",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005500,species-21918,出現時期,6〜11月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005500,species-21918,出現時期,6〜11月,日本産カミキリムシ,437,\r\n",
+      "sourceImageSHA256": "400bfa40b89d61db32242afb435b120115ae91d76fbbef9e568523cebb998c43",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-223.jpg",
+          "sha256": "400bfa40b89d61db32242afb435b120115ae91d76fbbef9e568523cebb998c43"
+        }
+      ],
+      "printedPage": "437",
+      "basis": "Ceresium unicolor pseudounicolor Kusama & Komiya, 1972, original 日本産カミキリムシ printed p437; source account and exact existing body independently matched. Status exact; original proposed page 437."
+    },
+    {
+      "before": {
+        "record_id": "note-1000944",
+        "insect_id": "species-21908",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000944",
+        "insect_id": "species-21908",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "438",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000944,species-21908,出現時期,4〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000944,species-21908,出現時期,4〜8月,日本産カミキリムシ,438,\r\n",
+      "sourceImageSHA256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-224.jpg",
+          "sha256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151"
+        }
+      ],
+      "printedPage": "438",
+      "basis": "Ceresium holophaeum Bates, 1873, original 日本産カミキリムシ printed p438; source account and exact existing body independently matched. Status exact; original proposed page 438."
+    },
+    {
+      "before": {
+        "record_id": "note-1000943",
+        "insect_id": "species-21913",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000943",
+        "insect_id": "species-21913",
+        "note_type": "出現時期",
+        "content": "5〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "438",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000943,species-21913,出現時期,5〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000943,species-21913,出現時期,5〜8月,日本産カミキリムシ,438,\r\n",
+      "sourceImageSHA256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-224.jpg",
+          "sha256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151"
+        }
+      ],
+      "printedPage": "438",
+      "basis": "Ceresium simile simile Gahan, 1890, original 日本産カミキリムシ printed p438; source account and exact existing body independently matched. Status exact; original proposed page 438."
+    },
+    {
+      "before": {
+        "record_id": "note-1000945",
+        "insect_id": "species-21916",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000945",
+        "insect_id": "species-21916",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "438-439",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000945,species-21916,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000945,species-21916,出現時期,5〜7月,日本産カミキリムシ,438-439,\r\n",
+      "sourceImageSHA256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-224.jpg",
+          "sha256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151"
+        }
+      ],
+      "printedPage": "438-439",
+      "basis": "Ceresium sinicum A. White, 1855, original 日本産カミキリムシ printed p438-439; source account and exact existing body independently matched. Status exact; original proposed page 438-439."
+    },
+    {
+      "before": {
+        "record_id": "note-1000947",
+        "insect_id": "species-21912",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000947",
+        "insect_id": "species-21912",
+        "note_type": "出現時期",
+        "content": "5〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "439-440",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000947,species-21912,出現時期,5〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000947,species-21912,出現時期,5〜7月,日本産カミキリムシ,439-440,\r\n",
+      "sourceImageSHA256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-224.jpg",
+          "sha256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-225.jpg",
+          "sha256": "4cb668b69072ac32e130c8358b14f3a148c82a2f0cb2e736d19f0a2b35e7af77"
+        }
+      ],
+      "printedPage": "439-440",
+      "basis": "Ceresium signaticolle Matsumura & Matsushita, 1932, original 日本産カミキリムシ printed p439-440; source account and exact existing body independently matched. Status exact; original proposed page 439-440."
+    },
+    {
+      "before": {
+        "record_id": "note-1005499",
+        "insect_id": "species-21907",
+        "note_type": "出現時期",
+        "content": "3〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005499",
+        "insect_id": "species-21907",
+        "note_type": "出現時期",
+        "content": "3〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "439",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005499,species-21907,出現時期,3〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005499,species-21907,出現時期,3〜8月,日本産カミキリムシ,439,\r\n",
+      "sourceImageSHA256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-224.jpg",
+          "sha256": "f7a590bf542ec73fccd24e5e130062b9588c3200a0c9c445ce93d2de1e32b151"
+        }
+      ],
+      "printedPage": "439",
+      "basis": "Ceresium fuscum shirakii Hayashi, 1963, original 日本産カミキリムシ printed p439; source account and exact existing body independently matched. Status exact; original proposed page 439."
+    },
+    {
+      "before": {
+        "record_id": "note-1000948",
+        "insect_id": "species-21920",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000948",
+        "insect_id": "species-21920",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "441-442",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000948,species-21920,出現時期,4〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000948,species-21920,出現時期,4〜8月,日本産カミキリムシ,441-442,\r\n",
+      "sourceImageSHA256": "4cb668b69072ac32e130c8358b14f3a148c82a2f0cb2e736d19f0a2b35e7af77",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-225.jpg",
+          "sha256": "4cb668b69072ac32e130c8358b14f3a148c82a2f0cb2e736d19f0a2b35e7af77"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-226.jpg",
+          "sha256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0"
+        }
+      ],
+      "printedPage": "441-442",
+      "basis": "Parasalpinia kojimai Hayashi, 1962, original 日本産カミキリムシ printed p441-442; source account and exact existing body independently matched. Status exact; original proposed page 441-442."
+    },
+    {
+      "before": {
+        "record_id": "note-1000949",
+        "insect_id": "species-22108",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000949",
+        "insect_id": "species-22108",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "442-443",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000949,species-22108,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000949,species-22108,出現時期,6〜8月,日本産カミキリムシ,442-443,\r\n",
+      "sourceImageSHA256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-226.jpg",
+          "sha256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0"
+        }
+      ],
+      "printedPage": "442-443",
+      "basis": "Comusia testacea (Gressitt, 1937), original 日本産カミキリムシ printed p442-443; source account and exact existing body independently matched. Status exact; original proposed page 442-443."
+    },
+    {
+      "before": {
+        "record_id": "note-1000950",
+        "insect_id": "species-22129",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000950",
+        "insect_id": "species-22129",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "443",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000950,species-22129,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000950,species-22129,出現時期,4〜7月,日本産カミキリムシ,443,\r\n",
+      "sourceImageSHA256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-226.jpg",
+          "sha256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0"
+        }
+      ],
+      "printedPage": "443",
+      "basis": "Stenhomalus (Stenhomalus) cleroides Bates, 1873, original 日本産カミキリムシ printed p443; source account and exact existing body independently matched. Status exact; original proposed page 443."
+    },
+    {
+      "before": {
+        "record_id": "note-1000952",
+        "insect_id": "species-22134",
+        "note_type": "出現時期",
+        "content": "6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000952",
+        "insect_id": "species-22134",
+        "note_type": "出現時期",
+        "content": "6月",
+        "reference": "日本産カミキリムシ",
+        "page": "443-444",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000952,species-22134,出現時期,6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000952,species-22134,出現時期,6月,日本産カミキリムシ,443-444,\r\n",
+      "sourceImageSHA256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-226.jpg",
+          "sha256": "76af323f57764a778b13d97f77982a6b7d2dd17fcf14c1fd7523764ac09017b0"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-227.jpg",
+          "sha256": "b7c612816c5a811851a9b4ba945fce57ec27471c712877a89d36524a524a663b"
+        }
+      ],
+      "printedPage": "443-444",
+      "basis": "Stenhomalus (Stenhomalus) kumaso Niisato & Makihara, 1991, original 日本産カミキリムシ printed p443-444; source account and exact existing body independently matched. Status exact; original proposed page 443-444."
+    },
+    {
+      "before": {
+        "record_id": "note-1000955",
+        "insect_id": "species-22130",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000955",
+        "insect_id": "species-22130",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "444",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000955,species-22130,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000955,species-22130,出現時期,6〜7月,日本産カミキリムシ,444,\r\n",
+      "sourceImageSHA256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-227.jpg",
+          "sha256": "b7c612816c5a811851a9b4ba945fce57ec27471c712877a89d36524a524a663b"
+        }
+      ],
+      "printedPage": "444",
+      "basis": "Stenhomalus (Stenhomalus) incongruus muneaka Hayashi, 1981, original 日本産カミキリムシ printed p444; source account and exact existing body independently matched. Status exact; original proposed page 444."
+    },
+    {
+      "before": {
+        "record_id": "note-1000953",
+        "insect_id": "species-22132",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000953",
+        "insect_id": "species-22132",
+        "note_type": "出現時期",
+        "content": "4〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "444",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000953,species-22132,出現時期,4〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000953,species-22132,出現時期,4〜7月,日本産カミキリムシ,444,\r\n",
+      "sourceImageSHA256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-227.jpg",
+          "sha256": "b7c612816c5a811851a9b4ba945fce57ec27471c712877a89d36524a524a663b"
+        }
+      ],
+      "printedPage": "444",
+      "basis": "Stenhomalus (Stenhomalus) japonicus (Pic, 1904), original 日本産カミキリムシ printed p444; source account and exact existing body independently matched. Status exact; original proposed page 444."
+    },
+    {
+      "before": {
+        "record_id": "note-1005532",
+        "insect_id": "species-22131",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005532",
+        "insect_id": "species-22131",
+        "note_type": "出現時期",
+        "content": "6〜7月",
+        "reference": "日本産カミキリムシ",
+        "page": "444-445",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1005532,species-22131,出現時期,6〜7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1005532,species-22131,出現時期,6〜7月,日本産カミキリムシ,444-445,\r\n",
+      "sourceImageSHA256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-227.jpg",
+          "sha256": "b7c612816c5a811851a9b4ba945fce57ec27471c712877a89d36524a524a663b"
+        }
+      ],
+      "printedPage": "444-445",
+      "basis": "Stenhomalus (Stenhomalus) incongruus parallelus Niisato, 1988, original 日本産カミキリムシ printed p444-445; source account and exact existing body independently matched. Status exact; original proposed page 444-445."
+    },
+    {
+      "before": {
+        "record_id": "note-1000956",
+        "insect_id": "species-22136",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000956",
+        "insect_id": "species-22136",
+        "note_type": "出現時期",
+        "content": "6〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "445",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000956,species-22136,出現時期,6〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000956,species-22136,出現時期,6〜8月,日本産カミキリムシ,445,\r\n",
+      "sourceImageSHA256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-227.jpg",
+          "sha256": "fdf6a60799e0986c91525efceca59fe39f5dc0670b0edf19658d7995b9bee843"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-227.jpg",
+          "sha256": "b7c612816c5a811851a9b4ba945fce57ec27471c712877a89d36524a524a663b"
+        }
+      ],
+      "printedPage": "445",
+      "basis": "Stenhomalus (Stenhomalus) nagaoi Hayashi, 1960, original 日本産カミキリムシ printed p445; source account and exact existing body independently matched. Status exact; original proposed page 445."
+    },
+    {
+      "before": {
+        "record_id": "note-1000958",
+        "insect_id": "species-22113",
+        "note_type": "出現時期",
+        "content": "7月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000958",
+        "insect_id": "species-22113",
+        "note_type": "出現時期",
+        "content": "7月",
+        "reference": "日本産カミキリムシ",
+        "page": "446",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000958,species-22113,出現時期,7月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000958,species-22113,出現時期,7月,日本産カミキリムシ,446,\r\n",
+      "sourceImageSHA256": "ddc17c14505c563305803526d3a3a7a2c76872ad700a4204df68a70711adede9",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-228.jpg",
+          "sha256": "ddc17c14505c563305803526d3a3a7a2c76872ad700a4204df68a70711adede9"
+        }
+      ],
+      "printedPage": "446",
+      "basis": "Obrium cantharinum shimomurai Takakuwa, 1984, original 日本産カミキリムシ printed p446; source account and exact existing body independently matched. Status exact; original proposed page 446."
+    },
+    {
+      "before": {
+        "record_id": "note-1000960",
+        "insect_id": "species-22114",
+        "note_type": "出現時期",
+        "content": "4〜5月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000960",
+        "insect_id": "species-22114",
+        "note_type": "出現時期",
+        "content": "4〜5月",
+        "reference": "日本産カミキリムシ",
+        "page": "448",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000960,species-22114,出現時期,4〜5月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000960,species-22114,出現時期,4〜5月,日本産カミキリムシ,448,\r\n",
+      "sourceImageSHA256": "2e31d5e8eb4cdcacdfbac22bba33ed51ed22d8eb9c183074387b4e75843058d0",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-229.jpg",
+          "sha256": "2e31d5e8eb4cdcacdfbac22bba33ed51ed22d8eb9c183074387b4e75843058d0"
+        }
+      ],
+      "printedPage": "448",
+      "basis": "Obrium hattai K. Ohbayashi & N. Ohbayashi, 1965, original 日本産カミキリムシ printed p448; source account and exact existing body independently matched. Status exact; original proposed page 448."
+    },
+    {
+      "before": {
+        "record_id": "note-1000961",
+        "insect_id": "species-22120",
+        "note_type": "出現時期",
+        "content": "6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000961",
+        "insect_id": "species-22120",
+        "note_type": "出現時期",
+        "content": "6月",
+        "reference": "日本産カミキリムシ",
+        "page": "448",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000961,species-22120,出現時期,6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000961,species-22120,出現時期,6月,日本産カミキリムシ,448,\r\n",
+      "sourceImageSHA256": "2e31d5e8eb4cdcacdfbac22bba33ed51ed22d8eb9c183074387b4e75843058d0",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-229.jpg",
+          "sha256": "2e31d5e8eb4cdcacdfbac22bba33ed51ed22d8eb9c183074387b4e75843058d0"
+        }
+      ],
+      "printedPage": "448",
+      "basis": "Obrium semiformosanum abirui Niisato & Takakuwa, 1996, original 日本産カミキリムシ printed p448; source account and exact existing body independently matched. Status exact; original proposed page 448."
+    },
+    {
+      "before": {
+        "record_id": "note-1000964",
+        "insect_id": "species-22110",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000964",
+        "insect_id": "species-22110",
+        "note_type": "出現時期",
+        "content": "4〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "450",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000964,species-22110,出現時期,4〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000964,species-22110,出現時期,4〜8月,日本産カミキリムシ,450,\r\n",
+      "sourceImageSHA256": "0c314b432b0a6a6d7e8ad022cd2d229834eaaf40515edf147f39218e7ce9cf68",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-230.jpg",
+          "sha256": "0c314b432b0a6a6d7e8ad022cd2d229834eaaf40515edf147f39218e7ce9cf68"
+        }
+      ],
+      "printedPage": "450",
+      "basis": "Longipalpus dilatipennis (Gressitt, 1935), original 日本産カミキリムシ printed p450; source account and exact existing body independently matched. Status exact; original proposed page 450."
+    },
+    {
+      "before": {
+        "record_id": "note-1000965",
+        "insect_id": "species-22162",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000965",
+        "insect_id": "species-22162",
+        "note_type": "出現時期",
+        "content": "7〜8月",
+        "reference": "日本産カミキリムシ",
+        "page": "451",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000965,species-22162,出現時期,7〜8月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000965,species-22162,出現時期,7〜8月,日本産カミキリムシ,451,\r\n",
+      "sourceImageSHA256": "0c314b432b0a6a6d7e8ad022cd2d229834eaaf40515edf147f39218e7ce9cf68",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-230.jpg",
+          "sha256": "0c314b432b0a6a6d7e8ad022cd2d229834eaaf40515edf147f39218e7ce9cf68"
+        }
+      ],
+      "printedPage": "451",
+      "basis": "Merionoeda (Ocytasia) formosana septentrionalis Tamu & Tsukamoto, 1952, original 日本産カミキリムシ printed p451; source account and exact existing body independently matched. Status exact; original proposed page 451."
+    },
+    {
+      "before": {
+        "record_id": "note-1000966",
+        "insect_id": "species-22163",
+        "note_type": "出現時期",
+        "content": "4〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1000966",
+        "insect_id": "species-22163",
+        "note_type": "出現時期",
+        "content": "4〜6月",
+        "reference": "日本産カミキリムシ",
+        "page": "452",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1000966,species-22163,出現時期,4〜6月,日本産カミキリムシ,,\r\n",
+      "afterRaw": "note-1000966,species-22163,出現時期,4〜6月,日本産カミキリムシ,452,\r\n",
+      "sourceImageSHA256": "b5e8a4e991d9eee5fece4c817412c3693d359e0be5c44409f63f779d0445923c",
+      "sourceImages": [
+        {
+          "path": "/tmp/atlas_a_longhorn/book-231.jpg",
+          "sha256": "b5e8a4e991d9eee5fece4c817412c3693d359e0be5c44409f63f779d0445923c"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/body-231.jpg",
+          "sha256": "21f5ddc1a521f0fc1632f9b51de3d00ffe633a8073a97bda42027769c6e4bf1f"
+        },
+        {
+          "path": "/tmp/atlas_a_longhorn/molbody-231.jpg",
+          "sha256": "81b6e6ca2b6a5bc445cf38fcea3dd42715592f514f0eaf04a33848f9beadb845"
+        }
+      ],
+      "printedPage": "452",
+      "basis": "Merionoeda (Ocytasia) tosawai Kobayashi, 1932, original 日本産カミキリムシ printed p452; source account and exact existing body independently matched. Status exact; original proposed page 452."
+    }
+  ]
+}
