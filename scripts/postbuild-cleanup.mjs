@@ -14,7 +14,7 @@ import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
 import { createProfileMarkupCompactor } from './lib/compactProfileMarkup.mjs';
 import { compactLegacyProfileHead, compactSocialCards } from './lib/compactLegacyProfileHead.mjs';
 import { isIndexablePlantProfile } from './lib/dataLiteBuilders.mjs';
-import { retainedPlantMetaRoutes } from './lib/retainedPlantMetaRoutes.mjs';
+import { retainedPlantMetaRoutes, retainedPlantCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 
 // Keep a small margin below GitHub Pages' 1 GiB published-site limit.
 const MAX_PAGES_DIST_BYTES = 980 * 1024 * 1024;
@@ -1224,6 +1224,18 @@ const ensurePlantProfileRouteShells = () => {
         }
         fs.writeFileSync(path.join(targetDir, 'index.html'), shellHtml, 'utf8');
         recordPlantSeoRoute(locale, plantName, shellHtml);
+      }
+      // Exact existing crop alias, independent of the now-archived insect row.
+      for (const [previousName,targetPath] of retainedPlantCleanRoutes(plantDetails,locale)) {
+        if (Object.hasOwn(searchablePlants,previousName)) throw new Error(`Separate record conflicts with retained alias: ${previousName}`);
+        const cleanHtml=readTextIfExists(cleanRouteShellFile(targetPath));
+        if (!cleanHtml || extractCanonicalPath(cleanHtml)!==targetPath) throw new Error(`Missing exact retained plant canonical: ${targetPath}`);
+        const sourcePath=buildPlantPath(previousName,locale);
+        const shell=buildLegacyMetaCompatibilityShell({cleanHtml,sourceHtml:'<meta name="robots" content="noindex, follow">',sourcePath,targetPath}).replace('</head>', '    <script>window.__PLANT_SEARCH_ALIAS__ = true;</script>\n  </head>');
+        const dir=path.join(baseDir,previousName);
+        fs.mkdirSync(dir,{recursive:true});
+        fs.writeFileSync(path.join(dir,'index.html'),shell,'utf8');
+        recordPlantSeoRoute(locale,previousName,shell);
       }
       // Previously published URLs remain entrances; they must never become separate plant records.
       for (const previousName of FORMER_PLANT_ROUTES.keys()) {

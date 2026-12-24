@@ -1,3 +1,4 @@
+import { retainedPlantCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 import fs from 'fs';
 import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
@@ -1160,6 +1161,8 @@ for (const segment of insectProfileSegments.filter((segment) => segment !== 'but
 }
 
 for (const localePrefix of ['', 'en']) {
+  const locale=localePrefix?'en':'ja';
+  const exactRetainedEntrances=new Map(retainedPlantCleanRoutes(readDistJson('assets/data-lite/plant-details.json'),locale));
   const routeRoot = path.join(DIST_DIR, ...(localePrefix ? [localePrefix, 'plant'] : ['plant']));
   for (const entry of fs.readdirSync(routeRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
@@ -1171,7 +1174,17 @@ for (const localePrefix of ['', 'en']) {
     const canonicalHtml = readDistText(canonicalRelativePath);
     const routeNoindex = /name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(routeHtml);
     const canonicalNoindex = /name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(canonicalHtml);
-    assert(
+    const retainedTarget=exactRetainedEntrances.get(entry.name);
+    if (retainedTarget) {
+      // A verified botanical legacy entrance is deliberately noindex even
+      // when the surviving canonical plant is indexable. Authenticate both.
+      assert(routeNoindex && canonicalHref===`https://orau98.github.io${retainedTarget}`
+        && routeHtml.includes(`window.__LEGACY_META_TARGET_PATH__ = "${retainedTarget}"`)
+        && plantSeoRoutes[locale]?.[entry.name]?.indexable===false
+        && plantSeoRoutes[locale]?.[entry.name]?.canonicalName===decodeURIComponent(retainedTarget.split('/').filter(Boolean).at(-1))
+        && !readDistText(locale==='en'?'sitemap-en-plant.xml':'sitemap-plant.xml').includes(buildPlantPath(entry.name,locale)),
+        `${routeRelativePath} must be the exact retained noindex canonical entrance`);
+    } else assert(
       routeNoindex === canonicalNoindex,
       `${routeRelativePath} robots must match canonical target indexability`,
     );

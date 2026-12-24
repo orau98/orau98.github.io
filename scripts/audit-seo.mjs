@@ -2,7 +2,7 @@ import fs from 'fs';
 import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { retainedPlantMetaRoutes } from './lib/retainedPlantMetaRoutes.mjs';
+import { retainedPlantMetaRoutes, retainedPlantCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -697,6 +697,17 @@ for (const locale of ['ja', 'en']) {
 // Previously published exact plant aliases may outlive a disproved host relation.
 // Include them only for the same surviving plant identity, and test their target.
 const retainedPlantDetails = JSON.parse(readFile(path.join(DIST_DIR, 'assets', 'data-lite', 'plant-details.json')));
+for (const locale of ['ja','en']) for (const [name,target] of retainedPlantCleanRoutes(retainedPlantDetails,locale)) {
+  const file=path.join(DIST_DIR,locale==='en'?'en':'','plant',name,'index.html');
+  ensure(fs.existsSync(file),`Missing retained clean plant entrance: ${name}`);
+  if (fs.existsSync(file)) {
+    const html=readFile(file);
+    ensure(getLinkHref(html,'canonical')===SITE_ORIGIN+target
+      && getMetaContent(html,'name','robots').includes('noindex')
+      && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+      `Retained clean plant entrance must open exact crop canonical: ${name}`);
+  }
+}
 for (const [file, target] of retainedPlantMetaRoutes(retainedPlantDetails)) {
   sourceLegacyPaths.add(file);
   const fullPath = path.join(DIST_DIR, file);

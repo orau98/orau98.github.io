@@ -1,3 +1,4 @@
+import {bButterfly12Fixture,projectBButterfly12PriorCsv} from './helpers/b-butterfly12-successor.mjs';
 import {hirano2014Leaf6Fixture} from './helpers/hirano2014-leaf6-successor.mjs';
 import {hostRole13Fixture} from './helpers/host-role13-successor.mjs';
 import {butterflyPlant6Fixture} from './helpers/butterfly-plant6-successor.mjs';
@@ -302,7 +303,19 @@ test('all retained normalized host records preserve source metadata instead of f
     corrected.add(id);hiranoBlankIds.add(id);
   }
   assert.deepEqual(hiranoBlankIds,new Set(['hostplant-907293','hostplant-907294','hostplant-907295','hostplant-907296','hostplant-907297','hostplant-907620']));
-  const archivedBlankCount=archived.changes.length+2+aliasBlankIds.size;
+  // Exact source-adjacency archives preserve historical unknown-observation coverage.
+  const butterflyPrior = projectBButterfly12PriorCsv(fs.readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url)));
+  const butterflyPriorRows = new Map(Papa.parse(butterflyPrior,{header:true,skipEmptyLines:true}).data.map(row=>[row.record_id,row]));
+  const butterflySourceBlankIds = new Set();
+  for (const z of bButterfly12Fixture.archive) {
+    const id=z.before.record_id;
+    assert.deepEqual(butterflyPriorRows.get(id),z.before,id);
+    assert.equal(z.before.observation_type,'',id);
+    assert.ok(!records.has(id)&&!byId.has(id)&&!corrected.has(id)&&!aliasBlankIds.has(id),id);
+    butterflySourceBlankIds.add(id);
+  }
+  assert.equal(butterflySourceBlankIds.size,12);
+  const archivedBlankCount=archived.changes.length+2+aliasBlankIds.size+butterflySourceBlankIds.size;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
