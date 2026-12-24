@@ -1,3 +1,4 @@
+import {chuho156Fixture} from './helpers/chuho156-h685-successor.mjs';
 import {jhj154MyricaFixture} from './helpers/jhj154-myrica-successor.mjs';
 import {jhj154Fixture} from './helpers/jhj154-erratum-successor.mjs';
 import {butterfly27Fixture} from './helpers/butterfly27-single-successor.mjs';
@@ -229,6 +230,18 @@ test('all retained normalized host records preserve source metadata instead of f
   corrected.add(erratumChanged.after.record_id);
   const myricaArchived=jhj154MyricaFixture.archived[0].retired;const myricaChanged=jhj154MyricaFixture.changed[0];
   assert.equal(myricaArchived.observation_type,'');assert.ok(!records.has(myricaArchived.record_id)&&!byId.has(myricaArchived.record_id));assert.deepEqual(byId.get(myricaChanged.after.record_id),myricaChanged.after);assert.ok(records.has(myricaChanged.after.record_id));
+  // Two exact Chuho156 source reattributions preserve the historical blank
+  // coverage while replacing unknown citation scope with literature evidence.
+  const chuhoBlankIds=new Set();
+  for(const z of chuho156Fixture.changed){
+    assert.deepEqual(currentRows.get(z.after.record_id),z.after);
+    if(!z.before.observation_type&&z.after.observation_type){
+      assert.equal(z.after.observation_type,'文献');
+      assert.ok(records.has(z.after.record_id)&&!corrected.has(z.after.record_id));
+      corrected.add(z.after.record_id);chuhoBlankIds.add(z.after.record_id);
+    }
+  }
+  assert.deepEqual(chuhoBlankIds,new Set(['hostplant-007267','hostplant-007268']));
   const archivedBlankCount=archived.changes.length+2;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');

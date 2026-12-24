@@ -1,3 +1,4 @@
+import {projectChuho156PriorCsv} from './chuho156-h685-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/aphid-ichigo-adjac
 export const aphidIchigoFixture=JSON.parse(bytes);
 const f=aphidIchigoFixture,plain=({__recordIndex,...r})=>r;
 export function projectAphidIchigoPriorCsv(raw){
+ raw=projectChuho156PriorCsv(raw);
  assert.equal(digest(raw),f.after_host_csv_sha256);
  const arr=toObjects(parseCsv(raw)).map(plain),m=new Map(arr.map(z=>[z.record_id,z]));
  assert.equal(m.size,arr.length);assert.equal(arr.length,f.after_count);

@@ -1,3 +1,4 @@
+import {chuho156Fixture} from './helpers/chuho156-h685-successor.mjs';
 import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -60,6 +61,19 @@ function makePendingFixture() {
       path.join(normalizedDir, fileName),
     );
   }
+  // Restore only the fifteen source-verified downstream corrections to the
+  // historical unresolved HHB provenance rows before replaying July.
+  const hostFile = path.join(normalizedDir, 'hostplants.csv');
+  const hostState = readRows(hostFile);
+  const laterRows = new Map(chuho156Fixture.changed.map(z=>[z.after.record_id,z]));
+  assert.equal(laterRows.size,15);
+  const found = new Set();
+  const historicalHosts = hostState.rows.map(({__recordIndex,...row})=>{
+    const z=laterRows.get(row.record_id);if(!z)return row;
+    assert.deepEqual(row,z.after);found.add(row.record_id);return z.before;
+  });
+  assert.equal(found.size,15);
+  writeRows(hostFile,hostState.parsed.header,historicalHosts,Boolean(hostState.parsed.bom));
   // The July actions did not address the unresolved provenance rows.
   // Restore the authenticated predecessor for the historical 249-note count.
   const file = path.join(normalizedDir, 'general_notes.csv');
