@@ -1,0 +1,1609 @@
+{
+  "scope": "Sixteen independently verified historical geographic boundary time qualifiers, nine exact previously blank printed pages filled with root approval; pre-existing page values preserved.",
+  "rows": [
+    {
+      "id": "note-tamamushi-10014-ecology-c1d241a57725",
+      "before": {
+        "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+        "insect_id": "species-10014",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。分布の北限は山形県小国町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+        "insect_id": "species-10014",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。同図鑑刊行時点の分布の北限は山形県小国町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "115",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-04.jpg",
+          "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68"
+        }
+      ],
+      "source_page": "115",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+        "current": {
+          "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+          "insect_id": "species-10014",
+          "note_type": "生態情報",
+          "content": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。分布の北限は山形県小国町。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-04.jpg",
+        "page": "115",
+        "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68",
+        "disposition": "time_qualification_candidate",
+        "after": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。同図鑑刊行時点の分布の北限は山形県小国町。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10015-ecology-51ce38adff3e",
+      "before": {
+        "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+        "insect_id": "species-10015",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、茨城県水戸市が東限。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+        "insect_id": "species-10015",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、同図鑑刊行時点では茨城県水戸市が東限。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "115",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-04.jpg",
+          "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68"
+        }
+      ],
+      "source_page": "115",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+        "current": {
+          "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+          "insect_id": "species-10015",
+          "note_type": "生態情報",
+          "content": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、茨城県水戸市が東限。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-04.jpg",
+        "page": "115",
+        "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68",
+        "disposition": "time_qualification_candidate",
+        "after": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、同図鑑刊行時点では茨城県水戸市が東限。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10050-ecology-1bedec49ca41",
+      "before": {
+        "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+        "insect_id": "species-10050",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+        "insect_id": "species-10050",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。同図鑑刊行時点では福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "127",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-10.jpg",
+          "sha256": "ce70300f421f72957d569c1f1026ff7a350341242ae8c938da5a15ad9b5dbcc4"
+        }
+      ],
+      "source_page": "127",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+        "current": {
+          "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+          "insect_id": "species-10050",
+          "note_type": "生態情報",
+          "content": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-10.jpg",
+        "page": "127",
+        "sha256": "ce70300f421f72957d569c1f1026ff7a350341242ae8c938da5a15ad9b5dbcc4",
+        "disposition": "time_qualification_candidate",
+        "after": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。同図鑑刊行時点では福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10075-ecology-14d32f7293c2",
+      "before": {
+        "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+        "insect_id": "species-10075",
+        "note_type": "生態情報",
+        "content": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、日本はその東北限となる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "136",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+        "insect_id": "species-10075",
+        "note_type": "生態情報",
+        "content": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、同図鑑では日本が分布の東北限とされる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "136",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-15.jpg",
+          "sha256": "1e1f9394004d25007f9c89ce161d69f234ff74d67491c75d522d06ec416cd011"
+        }
+      ],
+      "source_page": "136",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+        "current": {
+          "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+          "insect_id": "species-10075",
+          "note_type": "生態情報",
+          "content": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、日本はその東北限となる。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "136",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-15.jpg"
+        ],
+        "page": "136",
+        "sha256": [
+          "1e1f9394004d25007f9c89ce161d69f234ff74d67491c75d522d06ec416cd011"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、同図鑑では日本が分布の東北限とされる。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10132-ecology-181513dbc146",
+      "before": {
+        "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+        "insect_id": "species-10132",
+        "note_type": "生態情報",
+        "content": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。分布の北限は秋田県。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+        "insect_id": "species-10132",
+        "note_type": "生態情報",
+        "content": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。同図鑑刊行時点の分布の北限は秋田県。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "161–162",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-27.jpg",
+          "sha256": "d275fd593903be2a87d0feca2824185cf74a350b5bf6ef5d0ea24f35dd1b533b"
+        },
+        {
+          "path": "/tmp/atlas07_c/tama-28.jpg",
+          "sha256": "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        }
+      ],
+      "source_page": "161–162",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+        "current": {
+          "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+          "insect_id": "species-10132",
+          "note_type": "生態情報",
+          "content": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。分布の北限は秋田県。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-27.jpg",
+          "/tmp/atlas07_c/tama-28.jpg"
+        ],
+        "page": "161–162",
+        "sha256": [
+          "d275fd593903be2a87d0feca2824185cf74a350b5bf6ef5d0ea24f35dd1b533b",
+          "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。同図鑑刊行時点の分布の北限は秋田県。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10140-ecology-cd731b76dd93",
+      "before": {
+        "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+        "insect_id": "species-10140",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、福島県福島市が北限の産地。ウメやアンズの葉上に見られる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "166",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+        "insect_id": "species-10140",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、同図鑑刊行時点では福島県福島市が北限の産地。ウメやアンズの葉上に見られる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "166",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-30.jpg",
+          "sha256": "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        }
+      ],
+      "source_page": "166",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+        "current": {
+          "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+          "insect_id": "species-10140",
+          "note_type": "生態情報",
+          "content": "西南暖地に多く、福島県福島市が北限の産地。ウメやアンズの葉上に見られる。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "166",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-30.jpg"
+        ],
+        "page": "166",
+        "sha256": [
+          "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "西南暖地に多く、同図鑑刊行時点では福島県福島市が北限の産地。ウメやアンズの葉上に見られる。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10149-ecology-615fc0faf370",
+      "before": {
+        "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+        "insect_id": "species-10149",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、北限は茨城県土浦市。ムクノキの葉上に発見される。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+        "insect_id": "species-10149",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、同図鑑刊行時点の北限は茨城県土浦市。ムクノキの葉上に発見される。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "167",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-30.jpg",
+          "sha256": "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        }
+      ],
+      "source_page": "167",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+        "current": {
+          "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+          "insect_id": "species-10149",
+          "note_type": "生態情報",
+          "content": "西南暖地に多く、北限は茨城県土浦市。ムクノキの葉上に発見される。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-30.jpg"
+        ],
+        "page": "167",
+        "sha256": [
+          "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "西南暖地に多く、同図鑑刊行時点の北限は茨城県土浦市。ムクノキの葉上に発見される。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10151-ecology-9644616a98e0",
+      "before": {
+        "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+        "insect_id": "species-10151",
+        "note_type": "生態情報",
+        "content": "分布はおおむねスダジイのそれに一致し、太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "168",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+        "insect_id": "species-10151",
+        "note_type": "生態情報",
+        "content": "分布はおおむねスダジイのそれに一致し、同図鑑刊行時点では太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "168",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-31.jpg",
+          "sha256": "e530309604e8eeacfbff71c125821cfac02e3e0869b9759e83afc999eb254602"
+        }
+      ],
+      "source_page": "168",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+        "current": {
+          "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+          "insect_id": "species-10151",
+          "note_type": "生態情報",
+          "content": "分布はおおむねスダジイのそれに一致し、太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "168",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-31.jpg"
+        ],
+        "page": "168",
+        "sha256": [
+          "e530309604e8eeacfbff71c125821cfac02e3e0869b9759e83afc999eb254602"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "分布はおおむねスダジイのそれに一致し、同図鑑刊行時点では太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10157-ecology-083b6d389eb1",
+      "before": {
+        "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+        "insect_id": "species-10157",
+        "note_type": "生態情報",
+        "content": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。東限は房総半島先端部。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+        "insect_id": "species-10157",
+        "note_type": "生態情報",
+        "content": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。同図鑑刊行時点の東限は房総半島先端部。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "170",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-32.jpg",
+          "sha256": "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        }
+      ],
+      "source_page": "170",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+        "current": {
+          "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+          "insect_id": "species-10157",
+          "note_type": "生態情報",
+          "content": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。東限は房総半島先端部。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-32.jpg"
+        ],
+        "page": "170",
+        "sha256": [
+          "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。同図鑑刊行時点の東限は房総半島先端部。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10160-ecology-07d2055a5da1",
+      "before": {
+        "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+        "insect_id": "species-10160",
+        "note_type": "生態情報",
+        "content": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、宮城県奥新川（作並温泉）が北限の産地。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+        "insect_id": "species-10160",
+        "note_type": "生態情報",
+        "content": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、同図鑑刊行時点では宮城県奥新川（作並温泉）が北限の産地。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "171",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-32.jpg",
+          "sha256": "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        }
+      ],
+      "source_page": "171",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+        "current": {
+          "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+          "insect_id": "species-10160",
+          "note_type": "生態情報",
+          "content": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、宮城県奥新川（作並温泉）が北限の産地。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-32.jpg"
+        ],
+        "page": "171",
+        "sha256": [
+          "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、同図鑑刊行時点では宮城県奥新川（作並温泉）が北限の産地。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10136-ecology-c10d39fa353e",
+      "before": {
+        "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+        "insect_id": "species-10136",
+        "note_type": "生態情報",
+        "content": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、北限の福島県ではノキシノブの葉上から採集された。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "162-163",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+        "insect_id": "species-10136",
+        "note_type": "生態情報",
+        "content": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、同図鑑刊行時点の北限である福島県ではノキシノブの葉上から採集された。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "162-163",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-28.jpg",
+          "sha256": "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        }
+      ],
+      "source_page": "163",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+        "current": {
+          "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+          "insect_id": "species-10136",
+          "note_type": "生態情報",
+          "content": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、北限の福島県ではノキシノブの葉上から採集された。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "162-163",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-28.jpg"
+        ],
+        "page": "163",
+        "sha256": [
+          "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、同図鑑刊行時点の北限である福島県ではノキシノブの葉上から採集された。"
+      }
+    },
+    {
+      "id": "note-1001321",
+      "before": {
+        "record_id": "note-1001321",
+        "insect_id": "species-4141",
+        "note_type": "生態情報",
+        "content": "本州で知られている北限は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "257",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001321",
+        "insect_id": "species-4141",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点で本州の北限とされる産地は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "257",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-074.jpg",
+          "sha256": "bf5a50a370c528ca423627c675bc227b2516b70d3a29b5538e97022538643fb0"
+        }
+      ],
+      "source_page": "257",
+      "source_evidence": {
+        "record_id": "note-1001321",
+        "current": {
+          "record_id": "note-1001321",
+          "insect_id": "species-4141",
+          "note_type": "生態情報",
+          "content": "本州で知られている北限は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "257",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-074.jpg",
+        "page": "257",
+        "sha256": "bf5a50a370c528ca423627c675bc227b2516b70d3a29b5538e97022538643fb0",
+        "disposition": "time_qualification_candidate",
+        "after": "同図鑑刊行時点で本州の北限とされる産地は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。"
+      }
+    },
+    {
+      "id": "note-1003666",
+      "before": {
+        "record_id": "note-1003666",
+        "insect_id": "species-4249",
+        "note_type": "生態情報",
+        "content": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。本州では西吾妻山が北限、白山が西限。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "278",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003666",
+        "insect_id": "species-4249",
+        "note_type": "生態情報",
+        "content": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。同図鑑刊行時点では、本州では西吾妻山が北限、白山が西限。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "278",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-085.jpg",
+          "sha256": "b03d31b2002c9541f12caaf05468e39c75b29e9247dc6f3e50a55c6bd164c801"
+        }
+      ],
+      "source_page": "278",
+      "source_evidence": {
+        "record_id": "note-1003666",
+        "current": {
+          "record_id": "note-1003666",
+          "insect_id": "species-4249",
+          "note_type": "生態情報",
+          "content": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。本州では西吾妻山が北限、白山が西限。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "278",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-085.jpg",
+        "page": "278",
+        "sha256": "b03d31b2002c9541f12caaf05468e39c75b29e9247dc6f3e50a55c6bd164c801",
+        "disposition": "time_qualification_candidate",
+        "after": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。同図鑑刊行時点では、本州では西吾妻山が北限、白山が西限。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10052-ecology-a55be7db4113",
+      "before": {
+        "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+        "insect_id": "species-10052",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。分布の北限は福島県いわき市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+        "insect_id": "species-10052",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。同図鑑刊行時点の分布の北限は福島県いわき市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "128",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-11.jpg",
+          "sha256": "79d92c6028f06c4f1f873eeaa8633a0352104a611adc24482389e6612c38b7de"
+        }
+      ],
+      "source_page": "128",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+        "current": {
+          "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+          "insect_id": "species-10052",
+          "note_type": "生態情報",
+          "content": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。分布の北限は福島県いわき市。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-11.jpg",
+        "page": "128",
+        "sha256": "79d92c6028f06c4f1f873eeaa8633a0352104a611adc24482389e6612c38b7de",
+        "disposition": "time_qualification_candidate",
+        "after": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。同図鑑刊行時点の分布の北限は福島県いわき市。"
+      }
+    },
+    {
+      "id": "note-tamamushi-21794-ecology-8afb2549470c",
+      "before": {
+        "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+        "insect_id": "species-21794",
+        "note_type": "生態情報",
+        "content": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、北限は栃木県茂木町木戸。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+        "insect_id": "species-21794",
+        "note_type": "生態情報",
+        "content": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、同図鑑刊行時点の北限は栃木県茂木町木戸。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "154",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-24.jpg",
+          "sha256": "87dfec3d93900921be694c0234591984d5721be63982d74f00681ee41a98c387"
+        }
+      ],
+      "source_page": "154",
+      "source_evidence": {
+        "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+        "current": {
+          "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+          "insect_id": "species-21794",
+          "note_type": "生態情報",
+          "content": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、北限は栃木県茂木町木戸。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-24.jpg",
+        "page": "154",
+        "sha256": "87dfec3d93900921be694c0234591984d5721be63982d74f00681ee41a98c387",
+        "disposition": "time_qualification_candidate",
+        "after": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、同図鑑刊行時点の北限は栃木県茂木町木戸。"
+      }
+    },
+    {
+      "id": "note-1005405",
+      "before": {
+        "record_id": "note-1005405",
+        "insect_id": "species-3910",
+        "note_type": "出現時期",
+        "content": "本州では北限は宮城県で、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "208",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005405",
+        "insect_id": "species-3910",
+        "note_type": "出現時期",
+        "content": "同図鑑刊行時点で本州の北限は宮城県とされ、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "208",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-050.jpg",
+          "sha256": "77653ff23ddc57e5b0724c9b58adc68255e4f41299e51fd293c2287f742f9395"
+        }
+      ],
+      "source_page": "208",
+      "source_evidence": {
+        "record_id": "note-1005405",
+        "current": {
+          "record_id": "note-1005405",
+          "insect_id": "species-3910",
+          "note_type": "出現時期",
+          "content": "本州では北限は宮城県で、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "208",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-050.jpg",
+        "page": "208",
+        "sha256": "77653ff23ddc57e5b0724c9b58adc68255e4f41299e51fd293c2287f742f9395",
+        "disposition": "time_qualification_candidate",
+        "after": "同図鑑刊行時点で本州の北限は宮城県とされ、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。"
+      }
+    }
+  ],
+  "note_sha": "b6dc01f7715ae42dffb1ed138d1f07d7e5b83e1c337c4c3087622edb15547d28",
+  "before_sha256": "b6dc01f7715ae42dffb1ed138d1f07d7e5b83e1c337c4c3087622edb15547d28",
+  "after_sha256": "34e048a2c192c44346bb5def6d08187fa41270f758d9d74a87792255313bc43d",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "id": "note-tamamushi-10014-ecology-c1d241a57725",
+      "before": {
+        "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+        "insect_id": "species-10014",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。分布の北限は山形県小国町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+        "insect_id": "species-10014",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。同図鑑刊行時点の分布の北限は山形県小国町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "115",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-04.jpg",
+          "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68"
+        }
+      ],
+      "source_page": "115",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+        "current": {
+          "record_id": "note-tamamushi-10014-ecology-c1d241a57725",
+          "insect_id": "species-10014",
+          "note_type": "生態情報",
+          "content": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。分布の北限は山形県小国町。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-04.jpg",
+        "page": "115",
+        "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68",
+        "disposition": "time_qualification_candidate",
+        "after": "成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。同図鑑刊行時点の分布の北限は山形県小国町。"
+      },
+      "beforeRaw": "note-tamamushi-10014-ecology-c1d241a57725,species-10014,生態情報,成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。分布の北限は山形県小国町。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10014-ecology-c1d241a57725,species-10014,生態情報,成虫は5月中旬〜8月上旬に現れ、アオハダ、クロガネモチ、ソヨゴ、ツゲ、ソメイヨシノなどに集まる。同図鑑刊行時点の分布の北限は山形県小国町。,日本産タマムシ大図鑑,115,\r\n",
+      "original_line_index": 150
+    },
+    {
+      "id": "note-tamamushi-10015-ecology-51ce38adff3e",
+      "before": {
+        "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+        "insect_id": "species-10015",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、茨城県水戸市が東限。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+        "insect_id": "species-10015",
+        "note_type": "生態情報",
+        "content": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、同図鑑刊行時点では茨城県水戸市が東限。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "115",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-04.jpg",
+          "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68"
+        }
+      ],
+      "source_page": "115",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+        "current": {
+          "record_id": "note-tamamushi-10015-ecology-51ce38adff3e",
+          "insect_id": "species-10015",
+          "note_type": "生態情報",
+          "content": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、茨城県水戸市が東限。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-04.jpg",
+        "page": "115",
+        "sha256": "878c461c2c1b8ef0b5a9c5e67ca5cb6389fff1899fbc0daf70960f649a6b5a68",
+        "disposition": "time_qualification_candidate",
+        "after": "成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、同図鑑刊行時点では茨城県水戸市が東限。"
+      },
+      "beforeRaw": "note-tamamushi-10015-ecology-51ce38adff3e,species-10015,生態情報,成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、茨城県水戸市が東限。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10015-ecology-51ce38adff3e,species-10015,生態情報,成虫は5月中旬〜7月に現れ、エノキの太い枯れ枝やウロに飛来するが、前種アオマダラタマムシよりはるかに少ない。分布の中心は西南日本で、同図鑑刊行時点では茨城県水戸市が東限。,日本産タマムシ大図鑑,115,\r\n",
+      "original_line_index": 152
+    },
+    {
+      "id": "note-tamamushi-10050-ecology-1bedec49ca41",
+      "before": {
+        "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+        "insect_id": "species-10050",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+        "insect_id": "species-10050",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。同図鑑刊行時点では福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "127",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-10.jpg",
+          "sha256": "ce70300f421f72957d569c1f1026ff7a350341242ae8c938da5a15ad9b5dbcc4"
+        }
+      ],
+      "source_page": "127",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+        "current": {
+          "record_id": "note-tamamushi-10050-ecology-1bedec49ca41",
+          "insect_id": "species-10050",
+          "note_type": "生態情報",
+          "content": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-10.jpg",
+        "page": "127",
+        "sha256": "ce70300f421f72957d569c1f1026ff7a350341242ae8c938da5a15ad9b5dbcc4",
+        "disposition": "time_qualification_candidate",
+        "after": "5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。同図鑑刊行時点では福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。"
+      },
+      "beforeRaw": "note-tamamushi-10050-ecology-1bedec49ca41,species-10050,生態情報,5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10050-ecology-1bedec49ca41,species-10050,生態情報,5〜9月に現れ、クヌギやアカガシなどの伐採木や枯れ木に集まるが少なく、東日本では非常に稀。同図鑑刊行時点では福島県北会津（飯豊山麓）が北限の記録。原産地は京都市花見町。,日本産タマムシ大図鑑,127,\r\n",
+      "original_line_index": 203
+    },
+    {
+      "id": "note-tamamushi-10075-ecology-14d32f7293c2",
+      "before": {
+        "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+        "insect_id": "species-10075",
+        "note_type": "生態情報",
+        "content": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、日本はその東北限となる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "136",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+        "insect_id": "species-10075",
+        "note_type": "生態情報",
+        "content": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、同図鑑では日本が分布の東北限とされる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "136",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-15.jpg",
+          "sha256": "1e1f9394004d25007f9c89ce161d69f234ff74d67491c75d522d06ec416cd011"
+        }
+      ],
+      "source_page": "136",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+        "current": {
+          "record_id": "note-tamamushi-10075-ecology-14d32f7293c2",
+          "insect_id": "species-10075",
+          "note_type": "生態情報",
+          "content": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、日本はその東北限となる。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "136",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-15.jpg"
+        ],
+        "page": "136",
+        "sha256": [
+          "1e1f9394004d25007f9c89ce161d69f234ff74d67491c75d522d06ec416cd011"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、同図鑑では日本が分布の東北限とされる。"
+      },
+      "beforeRaw": "note-tamamushi-10075-ecology-14d32f7293c2,species-10075,生態情報,3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、日本はその東北限となる。,日本産タマムシ大図鑑,136,\r\n",
+      "afterRaw": "note-tamamushi-10075-ecology-14d32f7293c2,species-10075,生態情報,3〜8月に現れ、アカメガシワを食害し、その生葉上でよく見かける。インドから東南アジアを経て琉球まで広く分布し、同図鑑では日本が分布の東北限とされる。,日本産タマムシ大図鑑,136,\r\n",
+      "original_line_index": 233
+    },
+    {
+      "id": "note-tamamushi-10132-ecology-181513dbc146",
+      "before": {
+        "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+        "insect_id": "species-10132",
+        "note_type": "生態情報",
+        "content": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。分布の北限は秋田県。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+        "insect_id": "species-10132",
+        "note_type": "生態情報",
+        "content": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。同図鑑刊行時点の分布の北限は秋田県。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "161–162",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-27.jpg",
+          "sha256": "d275fd593903be2a87d0feca2824185cf74a350b5bf6ef5d0ea24f35dd1b533b"
+        },
+        {
+          "path": "/tmp/atlas07_c/tama-28.jpg",
+          "sha256": "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        }
+      ],
+      "source_page": "161–162",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+        "current": {
+          "record_id": "note-tamamushi-10132-ecology-181513dbc146",
+          "insect_id": "species-10132",
+          "note_type": "生態情報",
+          "content": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。分布の北限は秋田県。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-27.jpg",
+          "/tmp/atlas07_c/tama-28.jpg"
+        ],
+        "page": "161–162",
+        "sha256": [
+          "d275fd593903be2a87d0feca2824185cf74a350b5bf6ef5d0ea24f35dd1b533b",
+          "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。同図鑑刊行時点の分布の北限は秋田県。"
+      },
+      "beforeRaw": "note-tamamushi-10132-ecology-181513dbc146,species-10132,生態情報,初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。分布の北限は秋田県。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10132-ecology-181513dbc146,species-10132,生態情報,初秋に現れ、成虫越冬後の4〜5月頃に再活動し、谷沿いの木漏れ日の射すカンスゲの葉上などに見られる。幼虫はカンスゲの葉の潜葉虫で、九州では決して少なくない。同図鑑刊行時点の分布の北限は秋田県。,日本産タマムシ大図鑑,161–162,\r\n",
+      "original_line_index": 322
+    },
+    {
+      "id": "note-tamamushi-10140-ecology-cd731b76dd93",
+      "before": {
+        "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+        "insect_id": "species-10140",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、福島県福島市が北限の産地。ウメやアンズの葉上に見られる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "166",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+        "insect_id": "species-10140",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、同図鑑刊行時点では福島県福島市が北限の産地。ウメやアンズの葉上に見られる。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "166",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-30.jpg",
+          "sha256": "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        }
+      ],
+      "source_page": "166",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+        "current": {
+          "record_id": "note-tamamushi-10140-ecology-cd731b76dd93",
+          "insect_id": "species-10140",
+          "note_type": "生態情報",
+          "content": "西南暖地に多く、福島県福島市が北限の産地。ウメやアンズの葉上に見られる。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "166",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-30.jpg"
+        ],
+        "page": "166",
+        "sha256": [
+          "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "西南暖地に多く、同図鑑刊行時点では福島県福島市が北限の産地。ウメやアンズの葉上に見られる。"
+      },
+      "beforeRaw": "note-tamamushi-10140-ecology-cd731b76dd93,species-10140,生態情報,西南暖地に多く、福島県福島市が北限の産地。ウメやアンズの葉上に見られる。,日本産タマムシ大図鑑,166,\r\n",
+      "afterRaw": "note-tamamushi-10140-ecology-cd731b76dd93,species-10140,生態情報,西南暖地に多く、同図鑑刊行時点では福島県福島市が北限の産地。ウメやアンズの葉上に見られる。,日本産タマムシ大図鑑,166,\r\n",
+      "original_line_index": 333
+    },
+    {
+      "id": "note-tamamushi-10149-ecology-615fc0faf370",
+      "before": {
+        "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+        "insect_id": "species-10149",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、北限は茨城県土浦市。ムクノキの葉上に発見される。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+        "insect_id": "species-10149",
+        "note_type": "生態情報",
+        "content": "西南暖地に多く、同図鑑刊行時点の北限は茨城県土浦市。ムクノキの葉上に発見される。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "167",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-30.jpg",
+          "sha256": "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        }
+      ],
+      "source_page": "167",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+        "current": {
+          "record_id": "note-tamamushi-10149-ecology-615fc0faf370",
+          "insect_id": "species-10149",
+          "note_type": "生態情報",
+          "content": "西南暖地に多く、北限は茨城県土浦市。ムクノキの葉上に発見される。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-30.jpg"
+        ],
+        "page": "167",
+        "sha256": [
+          "4caf6d161c3f7e1021fd8ccc0190fd80592f7458bce15e43d97defa48f5a0aae"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "西南暖地に多く、同図鑑刊行時点の北限は茨城県土浦市。ムクノキの葉上に発見される。"
+      },
+      "beforeRaw": "note-tamamushi-10149-ecology-615fc0faf370,species-10149,生態情報,西南暖地に多く、北限は茨城県土浦市。ムクノキの葉上に発見される。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10149-ecology-615fc0faf370,species-10149,生態情報,西南暖地に多く、同図鑑刊行時点の北限は茨城県土浦市。ムクノキの葉上に発見される。,日本産タマムシ大図鑑,167,\r\n",
+      "original_line_index": 342
+    },
+    {
+      "id": "note-tamamushi-10151-ecology-9644616a98e0",
+      "before": {
+        "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+        "insect_id": "species-10151",
+        "note_type": "生態情報",
+        "content": "分布はおおむねスダジイのそれに一致し、太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "168",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+        "insect_id": "species-10151",
+        "note_type": "生態情報",
+        "content": "分布はおおむねスダジイのそれに一致し、同図鑑刊行時点では太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "168",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-31.jpg",
+          "sha256": "e530309604e8eeacfbff71c125821cfac02e3e0869b9759e83afc999eb254602"
+        }
+      ],
+      "source_page": "168",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+        "current": {
+          "record_id": "note-tamamushi-10151-ecology-9644616a98e0",
+          "insect_id": "species-10151",
+          "note_type": "生態情報",
+          "content": "分布はおおむねスダジイのそれに一致し、太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "168",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-31.jpg"
+        ],
+        "page": "168",
+        "sha256": [
+          "e530309604e8eeacfbff71c125821cfac02e3e0869b9759e83afc999eb254602"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "分布はおおむねスダジイのそれに一致し、同図鑑刊行時点では太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。"
+      },
+      "beforeRaw": "note-tamamushi-10151-ecology-9644616a98e0,species-10151,生態情報,分布はおおむねスダジイのそれに一致し、太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。,日本産タマムシ大図鑑,168,\r\n",
+      "afterRaw": "note-tamamushi-10151-ecology-9644616a98e0,species-10151,生態情報,分布はおおむねスダジイのそれに一致し、同図鑑刊行時点では太平洋岸は茨城県北部、日本海岸は石川県がそれぞれ分布の北限で、黒潮の流れる地域と重なる。原産地は長崎市。,日本産タマムシ大図鑑,168,\r\n",
+      "original_line_index": 344
+    },
+    {
+      "id": "note-tamamushi-10157-ecology-083b6d389eb1",
+      "before": {
+        "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+        "insect_id": "species-10157",
+        "note_type": "生態情報",
+        "content": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。東限は房総半島先端部。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+        "insect_id": "species-10157",
+        "note_type": "生態情報",
+        "content": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。同図鑑刊行時点の東限は房総半島先端部。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "170",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-32.jpg",
+          "sha256": "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        }
+      ],
+      "source_page": "170",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+        "current": {
+          "record_id": "note-tamamushi-10157-ecology-083b6d389eb1",
+          "insect_id": "species-10157",
+          "note_type": "生態情報",
+          "content": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。東限は房総半島先端部。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-32.jpg"
+        ],
+        "page": "170",
+        "sha256": [
+          "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。同図鑑刊行時点の東限は房総半島先端部。"
+      },
+      "beforeRaw": "note-tamamushi-10157-ecology-083b6d389eb1,species-10157,生態情報,ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。東限は房総半島先端部。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10157-ecology-083b6d389eb1,species-10157,生態情報,ノイバラの葉上に見られる。日本産本属の種としては例外的に上翅が青藍色を呈する。同図鑑刊行時点の東限は房総半島先端部。,日本産タマムシ大図鑑,170,\r\n",
+      "original_line_index": 350
+    },
+    {
+      "id": "note-tamamushi-10160-ecology-07d2055a5da1",
+      "before": {
+        "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+        "insect_id": "species-10160",
+        "note_type": "生態情報",
+        "content": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、宮城県奥新川（作並温泉）が北限の産地。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+        "insect_id": "species-10160",
+        "note_type": "生態情報",
+        "content": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、同図鑑刊行時点では宮城県奥新川（作並温泉）が北限の産地。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "171",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-32.jpg",
+          "sha256": "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        }
+      ],
+      "source_page": "171",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+        "current": {
+          "record_id": "note-tamamushi-10160-ecology-07d2055a5da1",
+          "insect_id": "species-10160",
+          "note_type": "生態情報",
+          "content": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、宮城県奥新川（作並温泉）が北限の産地。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-32.jpg"
+        ],
+        "page": "171",
+        "sha256": [
+          "e37197b7e96d60e51aeb6d7640df31f950394b51aa8974a0dd900a5d18691ca8"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、同図鑑刊行時点では宮城県奥新川（作並温泉）が北限の産地。"
+      },
+      "beforeRaw": "note-tamamushi-10160-ecology-07d2055a5da1,species-10160,生態情報,平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、宮城県奥新川（作並温泉）が北限の産地。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10160-ecology-07d2055a5da1,species-10160,生態情報,平野部から中山間地域のアカガシやクヌギなどの枝先を掬って採集されるが多くない。原産地は長崎市で、同図鑑刊行時点では宮城県奥新川（作並温泉）が北限の産地。,日本産タマムシ大図鑑,171,\r\n",
+      "original_line_index": 352
+    },
+    {
+      "id": "note-tamamushi-10136-ecology-c10d39fa353e",
+      "before": {
+        "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+        "insect_id": "species-10136",
+        "note_type": "生態情報",
+        "content": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、北限の福島県ではノキシノブの葉上から採集された。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "162-163",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+        "insect_id": "species-10136",
+        "note_type": "生態情報",
+        "content": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、同図鑑刊行時点の北限である福島県ではノキシノブの葉上から採集された。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "162-163",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-28.jpg",
+          "sha256": "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        }
+      ],
+      "source_page": "163",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+        "current": {
+          "record_id": "note-tamamushi-10136-ecology-c10d39fa353e",
+          "insect_id": "species-10136",
+          "note_type": "生態情報",
+          "content": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、北限の福島県ではノキシノブの葉上から採集された。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "162-163",
+          "year": ""
+        },
+        "source_images": [
+          "/tmp/atlas07_c/tama-28.jpg"
+        ],
+        "page": "163",
+        "sha256": [
+          "cdd00d5abf0278abea335a7f48d146fb4be9f34bffe8f8c0dcf4647420f37b96"
+        ],
+        "disposition": "time_qualification_candidate",
+        "after": "新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、同図鑑刊行時点の北限である福島県ではノキシノブの葉上から採集された。"
+      },
+      "beforeRaw": "note-tamamushi-10136-ecology-c10d39fa353e,species-10136,生態情報,新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、北限の福島県ではノキシノブの葉上から採集された。,日本産タマムシ大図鑑,162-163,\r\n",
+      "afterRaw": "note-tamamushi-10136-ecology-c10d39fa353e,species-10136,生態情報,新成虫は8月下旬頃からヒトツバの葉上で見つかる。原名亜種は成虫で越冬し、3〜5月頃に再活動する。奄美亜種では8〜10月に成虫が確認されたが、同じ場所の2〜6月の調査では確認されなかった。産地は局所的で、同図鑑刊行時点の北限である福島県ではノキシノブの葉上から採集された。,日本産タマムシ大図鑑,162-163,\r\n",
+      "original_line_index": 5617
+    },
+    {
+      "id": "note-1001321",
+      "before": {
+        "record_id": "note-1001321",
+        "insect_id": "species-4141",
+        "note_type": "生態情報",
+        "content": "本州で知られている北限は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "257",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001321",
+        "insect_id": "species-4141",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点で本州の北限とされる産地は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "257",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-074.jpg",
+          "sha256": "bf5a50a370c528ca423627c675bc227b2516b70d3a29b5538e97022538643fb0"
+        }
+      ],
+      "source_page": "257",
+      "source_evidence": {
+        "record_id": "note-1001321",
+        "current": {
+          "record_id": "note-1001321",
+          "insect_id": "species-4141",
+          "note_type": "生態情報",
+          "content": "本州で知られている北限は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "257",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-074.jpg",
+        "page": "257",
+        "sha256": "bf5a50a370c528ca423627c675bc227b2516b70d3a29b5538e97022538643fb0",
+        "disposition": "time_qualification_candidate",
+        "after": "同図鑑刊行時点で本州の北限とされる産地は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。"
+      },
+      "beforeRaw": "note-1001321,species-4141,生態情報,本州で知られている北限は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。,日本産蛾類標準図鑑1,257,\r\n",
+      "afterRaw": "note-1001321,species-4141,生態情報,同図鑑刊行時点で本州の北限とされる産地は千葉県の清澄山。各地で個体数が少なく、本州の採集例は7～8月にある。原著は九州南部と南西諸島では出現回数が多い可能性を挙げている。,日本産蛾類標準図鑑1,257,\r\n",
+      "original_line_index": 2268
+    },
+    {
+      "id": "note-1003666",
+      "before": {
+        "record_id": "note-1003666",
+        "insect_id": "species-4249",
+        "note_type": "生態情報",
+        "content": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。本州では西吾妻山が北限、白山が西限。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "278",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003666",
+        "insect_id": "species-4249",
+        "note_type": "生態情報",
+        "content": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。同図鑑刊行時点では、本州では西吾妻山が北限、白山が西限。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "278",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-085.jpg",
+          "sha256": "b03d31b2002c9541f12caaf05468e39c75b29e9247dc6f3e50a55c6bd164c801"
+        }
+      ],
+      "source_page": "278",
+      "source_evidence": {
+        "record_id": "note-1003666",
+        "current": {
+          "record_id": "note-1003666",
+          "insect_id": "species-4249",
+          "note_type": "生態情報",
+          "content": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。本州では西吾妻山が北限、白山が西限。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "278",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-085.jpg",
+        "page": "278",
+        "sha256": "b03d31b2002c9541f12caaf05468e39c75b29e9247dc6f3e50a55c6bd164c801",
+        "disposition": "time_qualification_candidate",
+        "after": "北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。同図鑑刊行時点では、本州では西吾妻山が北限、白山が西限。"
+      },
+      "beforeRaw": "note-1003666,species-4249,生態情報,北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。本州では西吾妻山が北限、白山が西限。,日本産蛾類標準図鑑1,278,\r\n",
+      "afterRaw": "note-1003666,species-4249,生態情報,北海道では利尻島、知床半島の斜里岳、大雪山、芦別岳、夕張岳に分布する。同図鑑刊行時点では、本州では西吾妻山が北限、白山が西限。,日本産蛾類標準図鑑1,278,\r\n",
+      "original_line_index": 2434
+    },
+    {
+      "id": "note-tamamushi-10052-ecology-a55be7db4113",
+      "before": {
+        "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+        "insect_id": "species-10052",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。分布の北限は福島県いわき市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+        "insect_id": "species-10052",
+        "note_type": "生態情報",
+        "content": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。同図鑑刊行時点の分布の北限は福島県いわき市。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "128",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-11.jpg",
+          "sha256": "79d92c6028f06c4f1f873eeaa8633a0352104a611adc24482389e6612c38b7de"
+        }
+      ],
+      "source_page": "128",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+        "current": {
+          "record_id": "note-tamamushi-10052-ecology-a55be7db4113",
+          "insect_id": "species-10052",
+          "note_type": "生態情報",
+          "content": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。分布の北限は福島県いわき市。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-11.jpg",
+        "page": "128",
+        "sha256": "79d92c6028f06c4f1f873eeaa8633a0352104a611adc24482389e6612c38b7de",
+        "disposition": "time_qualification_candidate",
+        "after": "5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。同図鑑刊行時点の分布の北限は福島県いわき市。"
+      },
+      "beforeRaw": "note-tamamushi-10052-ecology-a55be7db4113,species-10052,生態情報,5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。分布の北限は福島県いわき市。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10052-ecology-a55be7db4113,species-10052,生態情報,5〜9月に現れ、アカメガシワを食害し、その生葉をスウィーピングすることによって採集される。同図鑑刊行時点の分布の北限は福島県いわき市。,日本産タマムシ大図鑑,128,\r\n",
+      "original_line_index": 5498
+    },
+    {
+      "id": "note-tamamushi-21794-ecology-8afb2549470c",
+      "before": {
+        "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+        "insect_id": "species-21794",
+        "note_type": "生態情報",
+        "content": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、北限は栃木県茂木町木戸。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+        "insect_id": "species-21794",
+        "note_type": "生態情報",
+        "content": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、同図鑑刊行時点の北限は栃木県茂木町木戸。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "154",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-24.jpg",
+          "sha256": "87dfec3d93900921be694c0234591984d5721be63982d74f00681ee41a98c387"
+        }
+      ],
+      "source_page": "154",
+      "source_evidence": {
+        "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+        "current": {
+          "record_id": "note-tamamushi-21794-ecology-8afb2549470c",
+          "insect_id": "species-21794",
+          "note_type": "生態情報",
+          "content": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、北限は栃木県茂木町木戸。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-24.jpg",
+        "page": "154",
+        "sha256": "87dfec3d93900921be694c0234591984d5721be63982d74f00681ee41a98c387",
+        "disposition": "time_qualification_candidate",
+        "after": "平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、同図鑑刊行時点の北限は栃木県茂木町木戸。"
+      },
+      "beforeRaw": "note-tamamushi-21794-ecology-8afb2549470c,species-21794,生態情報,平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、北限は栃木県茂木町木戸。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-21794-ecology-8afb2549470c,species-21794,生態情報,平野部から中山間部に現れ、カシ類のそだや伐採木に集まる。西南日本に多い種で、同図鑑刊行時点の北限は栃木県茂木町木戸。,日本産タマムシ大図鑑,154,\r\n",
+      "original_line_index": 5562
+    },
+    {
+      "id": "note-1005405",
+      "before": {
+        "record_id": "note-1005405",
+        "insect_id": "species-3910",
+        "note_type": "出現時期",
+        "content": "本州では北限は宮城県で、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "208",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005405",
+        "insect_id": "species-3910",
+        "note_type": "出現時期",
+        "content": "同図鑑刊行時点で本州の北限は宮城県とされ、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "208",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-050.jpg",
+          "sha256": "77653ff23ddc57e5b0724c9b58adc68255e4f41299e51fd293c2287f742f9395"
+        }
+      ],
+      "source_page": "208",
+      "source_evidence": {
+        "record_id": "note-1005405",
+        "current": {
+          "record_id": "note-1005405",
+          "insect_id": "species-3910",
+          "note_type": "出現時期",
+          "content": "本州では北限は宮城県で、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "208",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-050.jpg",
+        "page": "208",
+        "sha256": "77653ff23ddc57e5b0724c9b58adc68255e4f41299e51fd293c2287f742f9395",
+        "disposition": "time_qualification_candidate",
+        "after": "同図鑑刊行時点で本州の北限は宮城県とされ、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。"
+      },
+      "beforeRaw": "note-1005405,species-3910,出現時期,本州では北限は宮城県で、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。,日本産蛾類標準図鑑1,208,\r\n",
+      "afterRaw": "note-1005405,species-3910,出現時期,同図鑑刊行時点で本州の北限は宮城県とされ、関東地方以西の平地から低山地に多く見られる。関東地方周辺では5～10月に出現するが、南西諸島では年間を通して連続的に出現している。,日本産蛾類標準図鑑1,208,\r\n",
+      "original_line_index": 6100
+    }
+  ],
+  "retained": []
+}
