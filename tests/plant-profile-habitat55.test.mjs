@@ -1,3 +1,4 @@
+import {projectLateantennaPriorCsv} from './helpers/lateantenna1138-successor.mjs';
 import {projectText5Raw} from './helpers/standard-moth-note-text5-successor.mjs';
 import {projectH30140PriorCsv} from './helpers/hamaki3-sucker-successor.mjs';
 import test from 'node:test';
@@ -30,5 +31,5 @@ test('55 direct original habitat records only, eight independently rejected orig
  const previous=projectHabitat55ToPriorCsv(current);
  assert.equal(createHash('sha256').update(previous).digest('hex'),f.preceding_plant_sha256);
  assert.throws(()=>projectHabitat55ToPriorCsv(previous));
- for(const [p,sha] of Object.entries(f.other_csv_sha256)){const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');const prior=['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p)?projectH30140PriorCsv(raw):p.endsWith('/general_notes.csv')?projectText5Raw(raw):raw;assert.equal(createHash('sha256').update(prior).digest('hex'),sha,p);}
+ for(const [p,sha] of Object.entries(f.other_csv_sha256)){const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');const prior=['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p)?projectH30140PriorCsv(raw):p.endsWith('/general_notes.csv')?projectText5Raw(raw):p.endsWith('/insects.csv')?projectLateantennaPriorCsv(raw):raw;assert.equal(createHash('sha256').update(prior).digest('hex'),sha,p);}
 });

@@ -213,6 +213,8 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Source-confirmed former generic combination; retain published scientific routes.
+  'species-1138': { names: ["Neoblastobasis spiniharpella Kuznetzov & Sinev, 1985", "Neoblastobasis spiniharpella"], metaSlug: "neoblastobasis-spiniharpella-kuznetzov-sinev-1985" },
   // Original species spelling correction: technical historical routes, not biological synonyms.
   'species-2988': { names: ["Parapediasia teterella (Zincken, 1821)", "Parapediasia teterella"], metaSlug: "parapediasia-teterella" },
   // Original nomenclatural authorship/date corrections: technical historical routes, not biological synonyms.
