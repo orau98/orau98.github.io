@@ -1224,6 +1224,39 @@ const ensurePlantProfileRouteShells = () => {
         fs.writeFileSync(path.join(targetDir, 'index.html'), shellHtml, 'utf8');
         recordPlantSeoRoute(locale, plantName, shellHtml);
       }
+      // The English generator groups these verified source spellings under the
+      // accepted English-route name; Japanese source URLs remain independent.
+      // Do not blanket-map the YList alias dictionary: some names have rank/scope
+      // conflicts. Add only independently verified pairs and current matching data.
+      if (locale === 'en') {
+        // Authoritative alias evidence: FFPRI Acer palmatum (タカオカエデ、イロハカエデ),
+        // FFPRI Machilus japonica (ホソバタブ), Tokyo Park Causonis/Cayratia japonica
+        // spelling confirmation, and Kahaku Celtis boninensis (リュウキュウエノキ).
+        const sourceAliasPairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ']];
+        const ylistAliases = readPlantData('ylist-lite').aliasToCanonical || {};
+        for (const [sourceName, acceptedName] of sourceAliasPairs) {
+          const currentFile = path.join(baseDir, sourceName, 'index.html');
+          if (plantSeoRoutes.en[sourceName]) continue;
+          const target = plantSeoRoutes.en[acceptedName];
+          const valid = plantSeoRoutes.ja[sourceName] &&
+            ylistAliases[sourceName] === acceptedName &&
+            plantDetails[acceptedName]?.aliases?.includes(sourceName) &&
+            target?.canonicalName === acceptedName;
+          if (!valid) {
+            if (readTextIfExists(currentFile)?.includes('__EN_SOURCE_PLANT_ALIAS__')) fs.rmSync(currentFile);
+            continue;
+          }
+          const sourcePath = buildPlantPath(sourceName, 'en');
+          const targetPath = buildPlantPath(acceptedName, 'en');
+          const cleanHtml = readTextIfExists(path.join(baseDir, acceptedName, 'index.html'));
+          const shell = buildLegacyMetaCompatibilityShell({ cleanHtml, sourceHtml: '', sourcePath, targetPath })
+            .replace('</head>', '    <script>window.__PLANT_SEARCH_ALIAS__ = true; window.__EN_SOURCE_PLANT_ALIAS__ = true;</script>\n  </head>');
+          fs.mkdirSync(path.dirname(currentFile), { recursive: true });
+          fs.writeFileSync(currentFile, shell, 'utf8');
+          recordPlantSeoRoute(locale, sourceName, shell);
+          aliasCount++;
+        }
+      }
       // Previously published URLs remain entrances; they must never become separate plant records.
       for (const previousName of FORMER_PLANT_ROUTES.keys()) {
         const currentName = getFormerPlantTarget(previousName, locale);
