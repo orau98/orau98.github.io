@@ -211,3 +211,47 @@ test('OCR redirects retain the historical URLs for one verified plant', async ()
     assert.equal(FORMER_PLANT_ROUTES.get(name), undefined);
   }
 });
+
+test('verified English source-spelling links use existing accepted English routes without changing Japanese routes', (t) => {
+  const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'en-source-plant-alias-'));
+  t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
+  write(fixture, 'dist/index.html', indexHtml);
+  writePlantRenderFixture(fixture);
+  const pairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ']];
+  const hostPlants = {}, plantDetails = {}, aliasToCanonical = {};
+  for (const [alias, accepted] of [...pairs, ['未確認別名', '別種']]) {
+    hostPlants[accepted] = ['蛾A', '蛾B'];
+    plantDetails[accepted] = { name: accepted, aliases: [...new Set([...(plantDetails[accepted]?.aliases || []), alias, accepted])] };
+    aliasToCanonical[alias] = accepted;
+    for (const locale of ['', 'en/']) {
+      for (const name of locale ? [accepted] : [alias, accepted]) {
+        const canonical = `https://orau98.github.io/${locale}plant/${encodeURIComponent(name)}/`;
+        const profile = `<!doctype html><html><head><title>${name}</title><meta name="robots" content="index, follow"><link rel="canonical" href="${canonical}"></head><body><header class="meta-header"><h1>${name}</h1></header><main><p>昆虫2種の利用記録</p></main></body></html>`;
+        write(fixture, `dist/${locale}meta/plant/${name}.html`, profile);
+        write(fixture, `dist/${locale}plant/${name}/index.html`, profile);
+      }
+    }
+  }
+  writeJson(fixture, 'dist/assets/data-lite/hostplants.json', hostPlants);
+  writeJson(fixture, 'dist/assets/data-lite/plant-details.json', plantDetails);
+  writeJson(fixture, 'dist/assets/data-lite/ylist-lite.json', { plants: {}, aliasToCanonical });
+  const run = () => spawnSync(process.execPath, [path.join(ROOT, 'scripts/postbuild-cleanup.mjs')], { cwd: fixture, encoding: 'utf8' });
+  const first = run();
+  assert.equal(first.status, 0, first.stdout + first.stderr);
+  const routeMap = JSON.parse(read(fixture, 'dist/assets/data-lite/plant-seo-routes.json'));
+  for (const [alias, accepted] of pairs) {
+    const en = read(fixture, `dist/en/plant/${alias}/index.html`);
+    const target = `/en/plant/${encodeURIComponent(accepted)}/`;
+    assert.ok(en.includes(`rel="canonical" href="https://orau98.github.io${target}"`));
+    assert.ok(en.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`));
+    assert.match(en, /__EN_SOURCE_PLANT_ALIAS__/);
+    assert.deepEqual(routeMap.en[alias], { canonicalName: accepted, indexable: true });
+    assert.deepEqual(routeMap.ja[alias], { canonicalName: alias, indexable: true });
+    assert.ok(read(fixture, `dist/plant/${alias}/index.html`).includes(`rel="canonical" href="https://orau98.github.io/plant/${encodeURIComponent(alias)}/"`));
+  }
+  assert.equal(fs.existsSync(path.join(fixture, 'dist/en/plant/未確認別名/index.html')), false);
+  const second = run();
+  assert.equal(second.status, 0, second.stdout + second.stderr);
+  const repeatedMap = JSON.parse(read(fixture, 'dist/assets/data-lite/plant-seo-routes.json'));
+  assert.deepEqual(repeatedMap, routeMap);
+});
