@@ -35,6 +35,10 @@ const diagnosticBytes=fs.readFileSync(new URL('../../data/source_audits/plant-pr
 if (crypto.createHash('sha256').update(diagnosticBytes).digest('hex')!=='c455703c589571f025924c0d3d15d83591854467f8b3c3c1f6d29cf90d089463') throw new Error('Plant diagnostic successor ledger SHA-256 mismatch');
 const diagnosticEntries=JSON.parse(diagnosticBytes).changes;
 const strictDiagnosticIds=new Set(diagnosticEntries.map(c=>c.id));
+const habitat55Bytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-habitat55-2026-12-24.json',import.meta.url));
+if (crypto.createHash('sha256').update(habitat55Bytes).digest('hex')!=='f8e7bd9b162ddad2c3d63fe9d1f20e04234326fee8bf387f089368ec6df1fd85') throw new Error('Plant habitat55 successor ledger SHA-256 mismatch');
+const habitat55Entries=JSON.parse(habitat55Bytes).changes;
+const habitat55ById=new Map(habitat55Entries.map(c=>[c.id,c]));
 const blankLedger=JSON.parse(blankBytes);
 const blankEntries=blankLedger.changes;
 const strictBlankIds=new Set(blankEntries.map(c=>c.id));
@@ -45,7 +49,20 @@ const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
 const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
 const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries,...blank40Entries,...blank60Entries,...nonblank97Entries,...diagnosticEntries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
-const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && ((strictBoundaryIds.has(c.id)||strictBlank40Ids.has(c.id)||strictBlank60Ids.has(c.id)||strictBlank97Ids.has(c.id)||strictDiagnosticIds.has(c.id))?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
+function habitat55Predecessor(row) {
+ const c=habitat55ById.get(row.profile_id);
+ if (!c) return row;
+ if (exactRow(row,c.before)||exactRow(row,c.after)) return {...c.before};
+ // Keep the earlier rank guard's diagnostic for its overlapping row.
+ if (strictRankIds.has(row.profile_id)) throw new Error('Rank successor row changed: '+row.profile_id);
+ throw new Error('Habitat55 successor row changed: '+row.profile_id);
+}
+const lookup = (input, field, useLatest=true) => {
+ const c=habitat55ById.get(input.profile_id);
+ if (useLatest&&field==='habitat'&&c&&(exactRow(input,c.after)||exactRow(input,c.before))) return c;
+ const row=useLatest?habitat55Predecessor(input):input;
+ return entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && ((strictBoundaryIds.has(c.id)||strictBlank40Ids.has(c.id)||strictBlank60Ids.has(c.id)||strictBlank97Ids.has(c.id)||strictDiagnosticIds.has(c.id))?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
+};
 export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
 export const originalSuccessorExpected = (row, field, expected) => {
  const entry = lookup(row, field);
@@ -55,7 +72,8 @@ export const originalSuccessorExpected = (row, field, expected) => {
 };
 // For each reviewed row, reverse only exact new values. All legacy checks operate unchanged.
 export function restorePriorOriginalValues(rows) {
- return rows.map(row => {
+ return rows.map(input => {
+   const row=habitat55Predecessor(input);
    const entry = entries.find(c => c.id === row.profile_id);
    if (!entry) return row;
    if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)||strictBlank60Ids.has(entry.id)||strictBlank97Ids.has(entry.id)||strictDiagnosticIds.has(entry.id)) {
@@ -69,7 +87,7 @@ export function restorePriorOriginalValues(rows) {
    if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Blank identity successor row changed: '+entry.id);
    const out = {...row};
    for (const field of fields(entry)) {
-      if (!lookup(row, field) || ![entry.before[field], entry.after[field]].includes(row[field])) throw new Error('Original-image plant successor source value changed: ' + entry.id + ':' + field);
+      if (!lookup(row, field, false) || ![entry.before[field], entry.after[field]].includes(row[field])) throw new Error('Original-image plant successor source value changed: ' + entry.id + ':' + field);
       out[field] = entry.before[field];
    }
    return out;
@@ -88,9 +106,16 @@ export function applyOriginalSuccessors(rows) {
    if (strictRankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Rank predecessor row changed: '+entry.id);
    if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Blank identity predecessor row changed: '+entry.id);
    for (const field of fields(entry)) {
-      if (!lookup(row, field) || row[field] !== entry.before[field]) throw new Error('Original-image plant successor prior value changed: ' + entry.id + ':' + field);
+      if (!lookup(row, field, false) || row[field] !== entry.before[field]) throw new Error('Original-image plant successor prior value changed: ' + entry.id + ':' + field);
       row[field] = entry.after[field];
    }
+ }
+ // Apply this exact successor only after all disjoint/overlapping older changes.
+ for(const c of habitat55Entries) {
+  const matches=rows.filter(row=>row.profile_id===c.id);
+  if(matches.length!==1) throw new Error('Habitat55 successor missing or repeated: '+c.id);
+  if(!exactRow(matches[0],c.before)) throw new Error('Habitat55 predecessor row changed: '+c.id);
+  Object.assign(matches[0],c.after);
  }
 }
 
@@ -99,6 +124,7 @@ export function applyOriginalSuccessors(rows) {
 // infraspecific pairs on the same original page. Permit only these two
 // fully sealed distinct pairs, not any general rank or name exception.
 export function isOriginalDistinctPlantPair(first,second) {
+ try {first=habitat55Predecessor(first);second=habitat55Predecessor(second);} catch {return false;}
  return blankLedger.distinctPairs.some(({first:a,second:b})=>
   (exactRow(first,a)&&exactRow(second,b))||(exactRow(first,b)&&exactRow(second,a)));
 }

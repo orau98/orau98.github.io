@@ -23,7 +23,16 @@ const exact=(row,value)=>row&&Object.keys(row).filter(k=>k!=='__recordIndex').le
 const page8bRaw=fs.readFileSync(path.join(ROOT,'data/source_audits/dec23-original-page8b-exact-2026-12-23.json'));
 assert.equal(crypto.createHash('sha256').update(page8bRaw).digest('hex'),'f4a3080c6977948dc67d2b9eb79e392aea02037f8641f9b41ee45dd5e62d708c');
 const page8bSuccessor=JSON.parse(page8bRaw).find(r=>r.after.record_id==='host-literature2-20261201-023');
+const habitat55Raw=fs.readFileSync(path.join(ROOT,'data/source_audits/plant-profile-habitat55-2026-12-24.json'));
+assert.equal(crypto.createHash('sha256').update(habitat55Raw).digest('hex'),'f8e7bd9b162ddad2c3d63fe9d1f20e04234326fee8bf387f089368ec6df1fd85');
+const habitat55Successor=JSON.parse(habitat55Raw).changes.find(c=>c.id==='plant-profile-003842');
 function historicalRow(table,c,row){
+ if(table==='plant_profiles'&&c.id==='plant-profile-003842'){
+  assert.deepEqual(habitat55Successor.before,c.after,c.id);
+  assert.ok(exact(row,habitat55Successor.after),c.id);
+  return habitat55Successor.before;
+ }
+
  if(table!=='hostplants'||c.id!=='host-literature2-20261201-023')return row;
  assert.deepEqual({...page8bSuccessor.after,reference:page8bSuccessor.beforeReference},c.after);
  assert.ok(exact(row,page8bSuccessor.after),c.id);

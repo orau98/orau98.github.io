@@ -1,3 +1,4 @@
+import {projectHabitat55ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import {projectNonblank97ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import {projectBoundary3ToPriorCsv} from './helpers/plantBoundary3History.mjs';
 import {projectBlank40ToPriorCsv} from './helpers/plantBlank40History.mjs';
@@ -13,7 +14,7 @@ const bytes=read('../data/source_audits/plant-profile-blank60-2026-12-24.json'),
 const rows=()=>toObjects(parseCsv(read('../normalized_data/plant_profiles.csv'))).map(({__recordIndex,...r})=>r);
 test('sixty exact original botanical blank-field completions and explicit source pages, not invented height or rank',()=>{
  assert.equal(createHash('sha256').update(bytes).digest('hex'),'3b2fdb3e43a47d13adfd021ffc62a22824336fef3041ee36d709689c9bc15d84');
- assert.equal(fixture.changes.length,60);const all=rows(),by=new Map(all.map(r=>[r.profile_id,r]));
+ assert.equal(fixture.changes.length,60);const all=rows(),by=new Map(toObjects(parseCsv(projectHabitat55ToPriorCsv(read('../normalized_data/plant_profiles.csv')))).map(({__recordIndex,...r})=>[r.profile_id,r]));
  assert.equal(by.size,4884);
  for(const c of fixture.changes){
   assert.deepEqual(by.get(c.id),c.after,c.id);assert.equal(Object.keys(c.after).length,18);

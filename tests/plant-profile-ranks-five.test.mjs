@@ -1,3 +1,4 @@
+import {projectHabitat55ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,7 +26,8 @@ test('five independent original-image cultivar and infraspecific name rank corre
   assert.deepEqual(fixture.counts,{modified:5});
   assert.deepEqual(fixture.changes.map(c=>c.id),["plant-profile-000246", "plant-profile-000584", "plant-profile-000597", "plant-profile-000593", "plant-profile-000598"]);
   assert.equal(rows.length,4884);
-  exact(rows);
+  const priorHabitat=toObjects(parseCsv(projectHabitat55ToPriorCsv(fs.readFileSync(new URL('../normalized_data/plant_profiles.csv',import.meta.url),'utf8')))).map(({__recordIndex,...row})=>row);
+  exact(priorHabitat);
   const predecessor=restorePriorOriginalValues(rows);
   for(const {id,before} of fixture.changes) assert.deepEqual(predecessor.find(r=>r.profile_id===id),before);
   applyOriginalSuccessors(predecessor);
