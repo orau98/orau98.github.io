@@ -1,0 +1,459 @@
+{
+  "scope": "Three independently original-image verified Standard I wrong source associations explicitly not obtained from Lonicera genus in target account; exact counterpart rows preserved. No new host claim or change of resource role.",
+  "before_count": 21997,
+  "before_sha256": "682887d52f72286d64f8a537a58a5a820153c26ee7534345de0fdbbb4ba9f496",
+  "after_count": 21994,
+  "after_sha256": "12a146a42f1ab98e3e6b0c57e1ede5d821c0b8a54341996e35a8eb2a528c09b7",
+  "candidates": [
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0772",
+        "insect_id": "species-3855",
+        "plant_name": "キンギンボク",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-B1B6-0776",
+          "insect_id": "species-3857",
+          "plant_name": "キンギンボク",
+          "plant_family": "スイカズラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産蛾類標準図鑑1",
+          "notes": ""
+        }
+      ],
+      "pages": "196",
+      "original_images": [
+        {
+          "path": "/tmp/cI/p-044.jpg",
+          "sha256": "ded03da59b7b160c0fecf9a4093a39e4564dc75b09e416f5822afe7fc70e8045"
+        }
+      ],
+      "evidence": "ベニスジエダシャク Heterolocha stulta はタニウツギ、ツクバネウツギが寄主。同科のスイカズラ属（スイカズラなど）からは得られていないと明記。ウラベニエダシャク H. aristonaria はキンギンボク・スイカズラ・ツキヌキニンドウ・ハマニンドウを寄主とし、スイカズラ属に固有。旧誤帰属3行のみ原文保持でarchive。真正3同源行、真正ツクバネウツギ、他独立訪花保持。タニウツギ追加と#0778のOCRは別監査。",
+      "original_text": "hostplant-B1B6-0772,species-3855,キンギンボク,スイカズラ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 11936,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-3855",
+        "family": "Geometridae",
+        "family_jp": "シャクガ科",
+        "subfamily": "Ennominae",
+        "subfamily_jp": "エダシャク亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Heterolocha",
+        "subgenus": "",
+        "species": "stulta",
+        "subspecies": "",
+        "author": "(Butler)",
+        "year": "1879",
+        "japanese_name": "ベニスジエダシャク",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Heterolocha stulta (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-3857",
+          "family": "Geometridae",
+          "family_jp": "シャクガ科",
+          "subfamily": "Ennominae",
+          "subfamily_jp": "エダシャク亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Heterolocha",
+          "subgenus": "",
+          "species": "aristonaria",
+          "subspecies": "",
+          "author": "(Walker)",
+          "year": "1860",
+          "japanese_name": "ウラベニエダシャク",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Heterolocha aristonaria (Walker, 1860)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0773",
+        "insect_id": "species-3855",
+        "plant_name": "スイカズラ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-B1B6-0777",
+          "insect_id": "species-3857",
+          "plant_name": "スイカズラ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産蛾類標準図鑑1",
+          "notes": ""
+        }
+      ],
+      "pages": "196",
+      "original_images": [
+        {
+          "path": "/tmp/cI/p-044.jpg",
+          "sha256": "ded03da59b7b160c0fecf9a4093a39e4564dc75b09e416f5822afe7fc70e8045"
+        }
+      ],
+      "evidence": "ベニスジエダシャク Heterolocha stulta はタニウツギ、ツクバネウツギが寄主。同科のスイカズラ属（スイカズラなど）からは得られていないと明記。ウラベニエダシャク H. aristonaria はキンギンボク・スイカズラ・ツキヌキニンドウ・ハマニンドウを寄主とし、スイカズラ属に固有。旧誤帰属3行のみ原文保持でarchive。真正3同源行、真正ツクバネウツギ、他独立訪花保持。タニウツギ追加と#0778のOCRは別監査。",
+      "original_text": "hostplant-B1B6-0773,species-3855,スイカズラ,スイカズラ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 11937,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-3855",
+        "family": "Geometridae",
+        "family_jp": "シャクガ科",
+        "subfamily": "Ennominae",
+        "subfamily_jp": "エダシャク亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Heterolocha",
+        "subgenus": "",
+        "species": "stulta",
+        "subspecies": "",
+        "author": "(Butler)",
+        "year": "1879",
+        "japanese_name": "ベニスジエダシャク",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Heterolocha stulta (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-3857",
+          "family": "Geometridae",
+          "family_jp": "シャクガ科",
+          "subfamily": "Ennominae",
+          "subfamily_jp": "エダシャク亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Heterolocha",
+          "subgenus": "",
+          "species": "aristonaria",
+          "subspecies": "",
+          "author": "(Walker)",
+          "year": "1860",
+          "japanese_name": "ウラベニエダシャク",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Heterolocha aristonaria (Walker, 1860)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0775",
+        "insect_id": "species-3855",
+        "plant_name": "ハマニンドウ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-B1B6-0779",
+          "insect_id": "species-3857",
+          "plant_name": "ハマニンドウ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産蛾類標準図鑑1",
+          "notes": ""
+        }
+      ],
+      "pages": "196",
+      "original_images": [
+        {
+          "path": "/tmp/cI/p-044.jpg",
+          "sha256": "ded03da59b7b160c0fecf9a4093a39e4564dc75b09e416f5822afe7fc70e8045"
+        }
+      ],
+      "evidence": "ベニスジエダシャク Heterolocha stulta はタニウツギ、ツクバネウツギが寄主。同科のスイカズラ属（スイカズラなど）からは得られていないと明記。ウラベニエダシャク H. aristonaria はキンギンボク・スイカズラ・ツキヌキニンドウ・ハマニンドウを寄主とし、スイカズラ属に固有。旧誤帰属3行のみ原文保持でarchive。真正3同源行、真正ツクバネウツギ、他独立訪花保持。タニウツギ追加と#0778のOCRは別監査。",
+      "original_text": "hostplant-B1B6-0775,species-3855,ハマニンドウ,スイカズラ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 11939,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-3855",
+        "family": "Geometridae",
+        "family_jp": "シャクガ科",
+        "subfamily": "Ennominae",
+        "subfamily_jp": "エダシャク亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Heterolocha",
+        "subgenus": "",
+        "species": "stulta",
+        "subspecies": "",
+        "author": "(Butler)",
+        "year": "1879",
+        "japanese_name": "ベニスジエダシャク",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Heterolocha stulta (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-3857",
+          "family": "Geometridae",
+          "family_jp": "シャクガ科",
+          "subfamily": "Ennominae",
+          "subfamily_jp": "エダシャク亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Heterolocha",
+          "subgenus": "",
+          "species": "aristonaria",
+          "subspecies": "",
+          "author": "(Walker)",
+          "year": "1860",
+          "japanese_name": "ウラベニエダシャク",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Heterolocha aristonaria (Walker, 1860)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "retained_target_records": [
+    {
+      "record_id": "hostplant-904150",
+      "insect_id": "species-3857",
+      "plant_name": "クサギ",
+      "plant_family": "シソ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904151",
+      "insect_id": "species-3857",
+      "plant_name": "リョウブ",
+      "plant_family": "リョウブ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904152",
+      "insect_id": "species-3857",
+      "plant_name": "フジ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904153",
+      "insect_id": "species-3857",
+      "plant_name": "セイヨウリンゴ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904154",
+      "insect_id": "species-3857",
+      "plant_name": "サザンカ",
+      "plant_family": "ツバキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0774",
+      "insect_id": "species-3855",
+      "plant_name": "ツクバネウツギ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0776",
+      "insect_id": "species-3857",
+      "plant_name": "キンギンボク",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0777",
+      "insect_id": "species-3857",
+      "plant_name": "スイカズラ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0778",
+      "insect_id": "species-3857",
+      "plant_name": "ツクバネウツギ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0779",
+      "insect_id": "species-3857",
+      "plant_name": "ハマニンドウ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    }
+  ],
+  "prior_pr176": {
+    "url": "https://github.com/orau98/orau98.github.io/pull/176",
+    "merged_commit": "6b52f64",
+    "absent_ids": [
+      "hostplant-003143",
+      "hostplant-003146",
+      "hostplant-003147",
+      "hostplant-003148",
+      "hostplant-003149",
+      "hostplant-003150"
+    ],
+    "retained_records": [
+      {
+        "record_id": "hostplant-901397",
+        "insect_id": "species-5393",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901398",
+        "insect_id": "species-5393",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901399",
+        "insect_id": "species-5393",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901400",
+        "insect_id": "species-5393",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901401",
+        "insect_id": "species-5393",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901402",
+        "insect_id": "species-5396",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      }
+    ]
+  },
+  "hold": [
+    "Missing タニウツギ and wrong literal #0778 separate future audit; no blanket inference of absence beyond source."
+  ]
+}

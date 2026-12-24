@@ -1,3 +1,4 @@
+import {projectStdIHeterolocha3PriorCsv} from './helpers/stdI-heterolocha3-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const HOST=path.join(ROOT,'normalized_data/hostplants.csv');
 const LEDGER=path.join(ROOT,'data/source_audits/zukan1-nonnumeric-direct-original-2026-12-23.json');
 const SOURCE='日本産蛾類標準図鑑1';
-const rows=()=>toObjects(parseCsv(fs.readFileSync(HOST,'utf8')));
+const rows=()=>toObjects(parseCsv(projectStdIHeterolocha3PriorCsv(fs.readFileSync(HOST,'utf8'))));
 const key=r=>[r.insect_id,r.plant_name,r.life_stage,r.plant_part,r.reference].join('\0');
 const counts=rs=>{let m=new Map();for(const r of rs)m.set(key(r),(m.get(key(r))||0)+1);return m;};
 const exact=(r,shape)=>shape===null?r===undefined:r!==undefined&&Object.keys(r).filter(k=>k!=='__recordIndex').length===Object.keys(shape).length&&Object.entries(shape).every(([k,v])=>r[k]===v);
