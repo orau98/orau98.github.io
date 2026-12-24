@@ -166,6 +166,18 @@ export function checkSugi(write = false) {
       assert.deepEqual(actual, entry.after, row.source_id);
       assert.equal(entry.before.scientific_name, row.current_scientific_name, row.source_id);
       assert.equal(entry.after.scientific_name, approvedSuccessorNames[row.insect_id], row.source_id);
+    } else if (row.insect_id === 'species-3468') {
+      // Preserve the sealed 1987 transcription and require the entire later
+      // independently verified neuter-agreement successor, not a loose alias.
+      const successorRaw = fs.readFileSync(new URL('../../data/source_audits/moth-scientific7-original-2026-12-24.json', import.meta.url));
+      assert.equal(sha(successorRaw), '69d32537d489606ef4ba6246f6e04de10f68260f7adace767d535ecb02f08369');
+      const entries = JSON.parse(successorRaw).changes.filter(c => c.id === row.insect_id);
+      assert.equal(entries.length, 1);
+      const [entry] = entries;
+      const { __recordIndex: _index, ...actual } = insect;
+      assert.deepEqual(actual, entry.after, row.source_id);
+      assert.equal(entry.before.scientific_name, row.current_scientific_name, row.source_id);
+      assert.equal(entry.after.scientific_name, 'Euparyphasma maximum (Leech, 1889)', row.source_id);
     } else {
       assert.equal(insect.scientific_name, row.current_scientific_name, row.source_id);
     }

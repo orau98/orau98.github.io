@@ -213,6 +213,13 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Source-verified moth former labels are technical route/search aliases, not synonyms.
+  'species-5357': { names: ["Oraesia argyrosticta (Moore, 1884)", "Oraesia argyrosticta"], metaSlug: "oraesia-argyrosticta" },
+  'species-0125': { names: ["Opostegoides albellus Sinev, 1990", "Opostegoides albellus"], metaSlug: "opostegoides-albellus-sinev-1990" },
+  'species-3468': { names: ["Euparyphasma maxima (Leech, 1889)", "Euparyphasma maxima"], metaSlug: "euparyphasma-maxima" },
+  'species-4756': { names: ["Tigrioides pallens (Inoue, 1980)", "Tigrioides pallens"], metaSlug: "tigrioides-pallens" },
+  'species-4757': { names: ["Tigrioides immaculatus (Butler, 1880)", "Tigrioides immaculatus"], metaSlug: "tigrioides-immaculatus" },
+  'species-5794': { names: ["Diphtherocome autumnalis (Chang, 1991)", "Diphtherocome autumnalis"], metaSlug: "diphtherocome-autumnalis" },
   // Source-verified bark beetle former labels are technical route/search aliases, not synonyms.
   'species-SC021': { names: ["Cryphalus jehorensis Murayama, 1939", "Cryphalus jehorensis"], metaSlug: "cryphalus-jehorensis-murayama-1939" },
   'species-SC128': { names: ["Hylurgops longipillus Reitter, 1895"], metaSlug: "hylurgops-longipillus-reitter-1895" },
@@ -482,5 +489,5 @@ export const getInsectIdByPreviousRouteName = (name) => previousRouteIds.get(nam
 export const getPreviousInsectRouteNames = (id) => previousTaxonRoutes[id]?.names || [];
 export const getPreviousInsectMetaSlug = (id) => previousTaxonRoutes[id]?.metaSlug || '';
 
-const sourceVerifiedFormerSearchIds = new Set(["species-SC021", "species-SC128", "species-SC174", "species-SC259", "species-SC274", "species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
+const sourceVerifiedFormerSearchIds = new Set(["species-5357", "species-0125", "species-3468", "species-4756", "species-4757", "species-5794", "species-SC021", "species-SC128", "species-SC174", "species-SC259", "species-SC274", "species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
 export const getVerifiedFormerTaxonSearchAliases = id => sourceVerifiedFormerSearchIds.has(id) ? getPreviousInsectRouteNames(id) : [];

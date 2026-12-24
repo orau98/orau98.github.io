@@ -1,6 +1,8 @@
 // Shared mapping between Japanese common names and the actual insect image basenames.
 // Values intentionally match keys in public/image_extensions.json so downstream lookup works.
 export const globalJapaneseToScientificMapping = new Map([
+  // Exact existing image from the former scientific filename, not a taxonomic synonym.
+  ['ナンカイミドリキリガ', 'Diphtherocome_autumnalis'],
   ['アオアツバ', 'アオアツバ'],
   ['ウスムラサキケンモン', 'Acronicta_subpurpurea'],
   ['ウスクモエダシャク', 'ウスクモエダシャク'],
