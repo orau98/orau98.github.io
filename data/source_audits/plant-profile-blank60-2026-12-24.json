@@ -1,0 +1,3466 @@
+{
+  "status": "independent original image recheck exact blank60",
+  "predecessor_tree": "15d18a1961bb082099a7e38a20a675040093aa93",
+  "changes": [
+    {
+      "id": "plant-profile-003367",
+      "printed": "273",
+      "pdf": "137",
+      "fields": [
+        "flower_period"
+      ],
+      "status": "direct_supported",
+      "evidence": "p268/PDF135 species-specific identification key plus existing individual account",
+      "before": {
+        "profile_id": "plant-profile-003367",
+        "plant_name": "アマギツツジ",
+        "scientific_name": "Rhododendron amagianum",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木から小高木",
+        "height": "3～6m",
+        "flower_period": "",
+        "distribution": "伊豆半島の天城山周辺および熱海市日金山に分布する",
+        "habitat": "伊豆半島の天城山周辺および熱海市日金山の林内に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "273",
+        "source": "日本の野生植物 第2巻",
+        "page": "137",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003367",
+        "plant_name": "アマギツツジ",
+        "scientific_name": "Rhododendron amagianum",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木から小高木",
+        "height": "3～6m",
+        "flower_period": "6月下旬～7月中旬",
+        "distribution": "伊豆半島の天城山周辺および熱海市日金山に分布する",
+        "habitat": "伊豆半島の天城山周辺および熱海市日金山の林内に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "268;273",
+        "source": "日本の野生植物 第2巻",
+        "page": "135;137",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "ledger": "FH1521_1600",
+      "changed_fields": [
+        "flower_period",
+        "printed_page",
+        "page"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-135.jpg",
+          "sha256": "af7524c2fb2f6a1c96fcfc724919ea58bb31c838b0959748e78fa5e20f6a5b5c"
+        },
+        {
+          "path": "/tmp/atlas_a_plants/t2-137.jpg",
+          "sha256": "3d84f859a8d30268e10162a981d0f33351176191ac3c157540b889a4c57c55d6"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "id": "plant-profile-003378",
+      "printed": "274",
+      "pdf": "138",
+      "fields": [
+        "flower_period"
+      ],
+      "status": "direct_supported",
+      "evidence": "p268/PDF135 species-specific identification key plus existing individual account",
+      "before": {
+        "profile_id": "plant-profile-003378",
+        "plant_name": "アマクサミツバツツジ",
+        "scientific_name": "Rhododendron amakusaense",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木",
+        "height": "1.5～2 m",
+        "flower_period": "",
+        "distribution": "熊本県（天草）に分布する",
+        "habitat": "熊本県（天草）の山地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "274",
+        "source": "日本の野生植物 第2巻",
+        "page": "138",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003378",
+        "plant_name": "アマクサミツバツツジ",
+        "scientific_name": "Rhododendron amakusaense",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木",
+        "height": "1.5～2 m",
+        "flower_period": "4月下旬～5月上旬",
+        "distribution": "熊本県（天草）に分布する",
+        "habitat": "熊本県（天草）の山地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "268;274",
+        "source": "日本の野生植物 第2巻",
+        "page": "135;138",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "ledger": "FH1521_1600",
+      "changed_fields": [
+        "flower_period",
+        "printed_page",
+        "page"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-135.jpg",
+          "sha256": "af7524c2fb2f6a1c96fcfc724919ea58bb31c838b0959748e78fa5e20f6a5b5c"
+        },
+        {
+          "path": "/tmp/atlas_a_plants/t2-138.jpg",
+          "sha256": "97702c731069717c2453babd88c7c09158ef1f2da733038f5a00946438ecca4b"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "id": "plant-profile-003385",
+      "printed": "274",
+      "pdf": "138",
+      "fields": [
+        "flower_period"
+      ],
+      "status": "direct_supported",
+      "evidence": "p268/PDF135 species-specific identification key plus existing individual account",
+      "before": {
+        "profile_id": "plant-profile-003385",
+        "plant_name": "タカクマミツバツツジ",
+        "scientific_name": "Rhododendron viscistylum",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木",
+        "height": "1.5～2m",
+        "flower_period": "",
+        "distribution": "九州南部（霧島山・高隈山）の高所に生える",
+        "habitat": "九州南部（霧島山・高隈山）の高所に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "274",
+        "source": "日本の野生植物 第2巻",
+        "page": "138",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003385",
+        "plant_name": "タカクマミツバツツジ",
+        "scientific_name": "Rhododendron viscistylum",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木",
+        "height": "1.5～2m",
+        "flower_period": "5月中旬～下旬",
+        "distribution": "九州南部（霧島山・高隈山）の高所に生える",
+        "habitat": "九州南部（霧島山・高隈山）の高所に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "268;274",
+        "source": "日本の野生植物 第2巻",
+        "page": "135;138",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "ledger": "FH1521_1600",
+      "changed_fields": [
+        "flower_period",
+        "printed_page",
+        "page"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-135.jpg",
+          "sha256": "af7524c2fb2f6a1c96fcfc724919ea58bb31c838b0959748e78fa5e20f6a5b5c"
+        },
+        {
+          "path": "/tmp/atlas_a_plants/t2-138.jpg",
+          "sha256": "97702c731069717c2453babd88c7c09158ef1f2da733038f5a00946438ecca4b"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "id": "plant-profile-003388",
+      "printed": "274",
+      "pdf": "138",
+      "fields": [
+        "flower_period"
+      ],
+      "status": "direct_supported",
+      "evidence": "p268/PDF135 species-specific identification key plus existing individual account",
+      "before": {
+        "profile_id": "plant-profile-003388",
+        "plant_name": "ヒュウガミツバツツジ",
+        "scientific_name": "Rhododendron hyugaense",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木",
+        "height": "1～2m",
+        "flower_period": "",
+        "distribution": "宮崎県中部・熊本県東部・鹿児島県北部の九州中部山地に分布する",
+        "habitat": "九州中部山地の標高400～700 mの疎林内に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "274",
+        "source": "日本の野生植物 第2巻",
+        "page": "138",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003388",
+        "plant_name": "ヒュウガミツバツツジ",
+        "scientific_name": "Rhododendron hyugaense",
+        "family": "ツツジ科",
+        "family_latin": "ERICACEAE",
+        "genus_jp": "ツツジ属",
+        "genus_scientific": "Rhododendron",
+        "habit": "落葉低木",
+        "height": "1～2m",
+        "flower_period": "3月下旬～4月上旬",
+        "distribution": "宮崎県中部・熊本県東部・鹿児島県北部の九州中部山地に分布する",
+        "habitat": "九州中部山地の標高400～700 mの疎林内に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "268;274",
+        "source": "日本の野生植物 第2巻",
+        "page": "135;138",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "ledger": "FH1521_1600",
+      "changed_fields": [
+        "flower_period",
+        "printed_page",
+        "page"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-135.jpg",
+          "sha256": "af7524c2fb2f6a1c96fcfc724919ea58bb31c838b0959748e78fa5e20f6a5b5c"
+        },
+        {
+          "path": "/tmp/atlas_a_plants/t2-138.jpg",
+          "sha256": "97702c731069717c2453babd88c7c09158ef1f2da733038f5a00946438ecca4b"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "id": "plant-profile-004751",
+      "printed": "603",
+      "pdf": "302",
+      "fields": [
+        "habit"
+      ],
+      "status": "direct_supported",
+      "evidence": "p603 explicitly 大型の多年草",
+      "before": {
+        "profile_id": "plant-profile-004751",
+        "plant_name": "オオバセンキュウ",
+        "scientific_name": "Angelica genuflexa",
+        "family": "セリ科",
+        "family_latin": "APIACEAE",
+        "genus_jp": "シシウド属",
+        "genus_scientific": "Angelica",
+        "habit": "",
+        "height": "60-180cm",
+        "flower_period": "7～9月",
+        "distribution": "北海道・本州中部以北、千島列島・サハリン・カムチャツカ半島・アリューシャン列島・アラスカ・北アメリカに分布する",
+        "habitat": "山地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "603",
+        "source": "日本の野生植物 第2巻",
+        "page": "302",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-004751",
+        "plant_name": "オオバセンキュウ",
+        "scientific_name": "Angelica genuflexa",
+        "family": "セリ科",
+        "family_latin": "APIACEAE",
+        "genus_jp": "シシウド属",
+        "genus_scientific": "Angelica",
+        "habit": "多年草",
+        "height": "60-180cm",
+        "flower_period": "7～9月",
+        "distribution": "北海道・本州中部以北、千島列島・サハリン・カムチャツカ半島・アリューシャン列島・アラスカ・北アメリカに分布する",
+        "habitat": "山地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "603",
+        "source": "日本の野生植物 第2巻",
+        "page": "302",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "ledger": "FH1681_1761",
+      "changed_fields": [
+        "habit"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-302.jpg",
+          "sha256": "9bf8d4fc16e36dcbd25f6eeee58496a69a7fdebec2b03528897b2b5a26730d1b"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000144",
+        "plant_name": "シロモジ",
+        "scientific_name": "Lindera triloba",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "クロモジ属",
+        "genus_scientific": "Lindera",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "本州（中部地方以西）・四国・九州の山地、朝鮮半島南部に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "72",
+        "source": "日本の野生植物 第1巻",
+        "page": "37",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000144",
+        "plant_name": "シロモジ",
+        "scientific_name": "Lindera triloba",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "クロモジ属",
+        "genus_scientific": "Lindera",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "4月",
+        "distribution": "本州（中部地方以西）・四国・九州の山地、朝鮮半島南部に生育する",
+        "habitat": "本州（中部地方以西）・四国・九州の山地、朝鮮半島南部に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "72",
+        "source": "日本の野生植物 第1巻",
+        "page": "37",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 72",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000144",
+      "changed_fields": [
+        "flower_period",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-037.jpg",
+          "sha256": "e61ec422e4ce5c9c43e9b66daa3709079c7e9249c026678c4e0a4405f8196a76"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000146",
+        "plant_name": "テンダイウヤク",
+        "scientific_name": "Lindera aggregata",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "クロモジ属",
+        "genus_scientific": "Lindera",
+        "habit": "常緑低木",
+        "height": "",
+        "flower_period": "4月",
+        "distribution": "",
+        "habitat": "中国の原産で、日本には享保年間（18世紀前半）に渡来し、薬用のため栽培され、暖地には野生化したものもある",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "73",
+        "source": "日本の野生植物 第1巻",
+        "page": "37",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000146",
+        "plant_name": "テンダイウヤク",
+        "scientific_name": "Lindera aggregata",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "クロモジ属",
+        "genus_scientific": "Lindera",
+        "habit": "常緑低木",
+        "height": "",
+        "flower_period": "4月",
+        "distribution": "中国原産。日本には享保年間（18世紀前半）に渡来し、暖地には野生化したものもある。",
+        "habitat": "中国の原産で、日本には享保年間（18世紀前半）に渡来し、薬用のため栽培され、暖地には野生化したものもある",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "73",
+        "source": "日本の野生植物 第1巻",
+        "page": "37",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 73",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000146",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-037.jpg",
+          "sha256": "e61ec422e4ce5c9c43e9b66daa3709079c7e9249c026678c4e0a4405f8196a76"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000155",
+        "plant_name": "オガサワラシロダモ",
+        "scientific_name": "Neolitsea boninensis",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "シロダモ属",
+        "genus_scientific": "Neolitsea",
+        "habit": "常緑中高木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "75",
+        "source": "日本の野生植物 第1巻",
+        "page": "38",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000155",
+        "plant_name": "オガサワラシロダモ",
+        "scientific_name": "Neolitsea boninensis",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "シロダモ属",
+        "genus_scientific": "Neolitsea",
+        "habit": "常緑中高木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "小笠原（父島列島・母島列島・聟島列島）に産する",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "75",
+        "source": "日本の野生植物 第1巻",
+        "page": "38",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 75",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000155",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-038.jpg",
+          "sha256": "ff7dffc5a15a9c02c1621c6132270b7149b549777b182776120f56c41f6f6d24"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000156",
+        "plant_name": "コブガシ",
+        "scientific_name": "Machilus kobu",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "タブノキ属",
+        "genus_scientific": "Machilus",
+        "habit": "常緑高木",
+        "height": "",
+        "flower_period": "2-3月",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "74",
+        "source": "日本の野生植物 第1巻",
+        "page": "38",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000156",
+        "plant_name": "コブガシ",
+        "scientific_name": "Machilus kobu",
+        "family": "クスノキ科",
+        "family_latin": "LAURACEAE",
+        "genus_jp": "タブノキ属",
+        "genus_scientific": "Machilus",
+        "habit": "常緑高木",
+        "height": "",
+        "flower_period": "2-3月",
+        "distribution": "小笠原産",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "74",
+        "source": "日本の野生植物 第1巻",
+        "page": "38",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 74",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000156",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-038.jpg",
+          "sha256": "ff7dffc5a15a9c02c1621c6132270b7149b549777b182776120f56c41f6f6d24"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000157",
+        "plant_name": "ショウブ",
+        "scientific_name": "Acorus calamus",
+        "family": "ショウブ科",
+        "family_latin": "ACORACEAE",
+        "genus_jp": "ショウブ属",
+        "genus_scientific": "Acorus",
+        "habit": "",
+        "height": "",
+        "flower_period": "5～7月",
+        "distribution": "",
+        "habitat": "水辺に群生する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "75",
+        "source": "日本の野生植物 第1巻",
+        "page": "38",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000157",
+        "plant_name": "ショウブ",
+        "scientific_name": "Acorus calamus",
+        "family": "ショウブ科",
+        "family_latin": "ACORACEAE",
+        "genus_jp": "ショウブ属",
+        "genus_scientific": "Acorus",
+        "habit": "",
+        "height": "",
+        "flower_period": "5～7月",
+        "distribution": "北海道～九州、朝鮮半島・中国・モンゴル・ロシア（極東、シベリア）・マレーシア・インドシナ・インド・スリランカ・ヒマラヤ・北アメリカに自生する。その他北半球の暖帯～温帯に広く帰化している。",
+        "habitat": "水辺に群生する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "75",
+        "source": "日本の野生植物 第1巻",
+        "page": "38",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 75",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000157",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-038.jpg",
+          "sha256": "ff7dffc5a15a9c02c1621c6132270b7149b549777b182776120f56c41f6f6d24"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000159",
+        "plant_name": "クワズイモ",
+        "scientific_name": "Alocasia odora",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "クワズイモ属",
+        "genus_scientific": "Alocasia",
+        "habit": "多年草",
+        "height": "1 m以上",
+        "flower_period": "5～8月",
+        "distribution": "",
+        "habitat": "低地の常緑樹林下に生え、全体の高さが1 m以上になる多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "77",
+        "source": "日本の野生植物 第1巻",
+        "page": "39",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000159",
+        "plant_name": "クワズイモ",
+        "scientific_name": "Alocasia odora",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "クワズイモ属",
+        "genus_scientific": "Alocasia",
+        "habit": "多年草",
+        "height": "1 m以上",
+        "flower_period": "5～8月",
+        "distribution": "四国南部・九州南部～琉球、中国（南部）・台湾・インドシナ・インドの暖帯～亜熱帯に生育する",
+        "habitat": "低地の常緑樹林下に生え、全体の高さが1 m以上になる多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "77",
+        "source": "日本の野生植物 第1巻",
+        "page": "39",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 77",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000159",
+      "upstream_after": {
+        "profile_id": "plant-profile-000159",
+        "plant_name": "クワズイモ",
+        "scientific_name": "Alocasia odora",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "クワズイモ属",
+        "genus_scientific": "Alocasia",
+        "habit": "多年草",
+        "height": "1 m以上",
+        "flower_period": "5～8月",
+        "distribution": "四国南部・九州南部～琉球、中国（南部）・台湾・インドシナ・インドの暖温帯～亜熱帯に分布する",
+        "habitat": "低地の常緑樹林下に生え、全体の高さが1 m以上になる多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "77",
+        "source": "日本の野生植物 第1巻",
+        "page": "39",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "additional_original_evidence": "Original printed p77 PDF39 明文「暖帯～亜熱帯に生育する」; root approved exact wording. Crop 159crop.jpg.",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-039.jpg",
+          "sha256": "4d786b3b36bf78540b207eb0616a6f0e2e28bfd9976bbcb1463005a2fc0ed62e"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000170",
+        "plant_name": "ハチジョウテンナンショウ",
+        "scientific_name": "Arisaema hatizyoense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "100cm",
+        "flower_period": "3～4月",
+        "distribution": "",
+        "habitat": "林縁や周辺の草地に生え、高さ100 cmに達する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "83",
+        "source": "日本の野生植物 第1巻",
+        "page": "42",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000170",
+        "plant_name": "ハチジョウテンナンショウ",
+        "scientific_name": "Arisaema hatizyoense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "100cm",
+        "flower_period": "3～4月",
+        "distribution": "八丈島に分布する",
+        "habitat": "林縁や周辺の草地に生え、高さ100 cmに達する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "83",
+        "source": "日本の野生植物 第1巻",
+        "page": "42",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 83",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000170",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-042.jpg",
+          "sha256": "ec33df17ea892bfcefad9886359c3efe2ca07581bc4b1da53809b5c68efbd1bb"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000177",
+        "plant_name": "イシヅチテンナンショウ",
+        "scientific_name": "Arisaema ishizuchiense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "5月",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "83",
+        "source": "日本の野生植物 第1巻",
+        "page": "42",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000177",
+        "plant_name": "イシヅチテンナンショウ",
+        "scientific_name": "Arisaema ishizuchiense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "5月",
+        "distribution": "四国の石鎚山付近の山地に産する",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "83",
+        "source": "日本の野生植物 第1巻",
+        "page": "42",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 83",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000177",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-042.jpg",
+          "sha256": "ec33df17ea892bfcefad9886359c3efe2ca07581bc4b1da53809b5c68efbd1bb"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000178",
+        "plant_name": "オガタテンナンショウ",
+        "scientific_name": "Arisaema ogatae",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "4～6月",
+        "distribution": "",
+        "habitat": "山地の林下、特に谷筋の斜面に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "83",
+        "source": "日本の野生植物 第1巻",
+        "page": "42",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000178",
+        "plant_name": "オガタテンナンショウ",
+        "scientific_name": "Arisaema ogatae",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "4～6月",
+        "distribution": "大分県・宮崎県・熊本県に分布する",
+        "habitat": "山地の林下、特に谷筋の斜面に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "83",
+        "source": "日本の野生植物 第1巻",
+        "page": "42",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 83",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000178",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-042.jpg",
+          "sha256": "ec33df17ea892bfcefad9886359c3efe2ca07581bc4b1da53809b5c68efbd1bb"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000192",
+        "plant_name": "ヤマグチテンナンショウ",
+        "scientific_name": "Arisaema suwoense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "40 cm足らず",
+        "flower_period": "5月",
+        "distribution": "",
+        "habitat": "湿った草原や疎林の林下・林縁に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000192",
+        "plant_name": "ヤマグチテンナンショウ",
+        "scientific_name": "Arisaema suwoense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "40 cm足らず",
+        "flower_period": "5月",
+        "distribution": "山口県および静岡県（伊豆半島）に分布する",
+        "habitat": "湿った草原や疎林の林下・林縁に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84;85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 84–85 PDF43",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000192",
+      "changed_fields": [
+        "distribution",
+        "printed_page"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000194",
+        "plant_name": "ウンゼンマムシグサ",
+        "scientific_name": "Arisaema unzenense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "70cm",
+        "flower_period": "4～5月",
+        "distribution": "",
+        "habitat": "山地の林縁などに生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000194",
+        "plant_name": "ウンゼンマムシグサ",
+        "scientific_name": "Arisaema unzenense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "70cm",
+        "flower_period": "4～5月",
+        "distribution": "長崎県雲仙岳に分布する",
+        "habitat": "山地の林縁などに生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 85",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000194",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000198",
+        "plant_name": "ホソバテンナンショウ",
+        "scientific_name": "Arisaema angustatum",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "100cm",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "低山地～山地の林下・林縁に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000198",
+        "plant_name": "ホソバテンナンショウ",
+        "scientific_name": "Arisaema angustatum",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "100cm",
+        "flower_period": "4～5月",
+        "distribution": "関東から中部地方南部・近畿地方に分布する",
+        "habitat": "低山地～山地の林下・林縁に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 85",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000198",
+      "changed_fields": [
+        "flower_period",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000202",
+        "plant_name": "アマギテンナンショウ",
+        "scientific_name": "Arisaema kuratae",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "山地の林下の斜面に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000202",
+        "plant_name": "アマギテンナンショウ",
+        "scientific_name": "Arisaema kuratae",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "",
+        "distribution": "静岡県伊豆半島に分布する",
+        "habitat": "山地の林下の斜面に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 84",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000202",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000205",
+        "plant_name": "セッピコテンナンショウ",
+        "scientific_name": "Arisaema seppikoense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "5月",
+        "distribution": "",
+        "habitat": "山中の林下や湿った岩場などに生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000205",
+        "plant_name": "セッピコテンナンショウ",
+        "scientific_name": "Arisaema seppikoense",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "5月",
+        "distribution": "兵庫県の雪彦山およびその付近にまれに産する",
+        "habitat": "山中の林下や湿った岩場などに生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 84",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000205",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000206",
+        "plant_name": "トクノシマテンナンショウ",
+        "scientific_name": "Arisaema kawashimae",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "50cm",
+        "flower_period": "2月ごろ",
+        "distribution": "",
+        "habitat": "湿って岩の多い林下に生える多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000206",
+        "plant_name": "トクノシマテンナンショウ",
+        "scientific_name": "Arisaema kawashimae",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "多年草",
+        "height": "50cm",
+        "flower_period": "2月ごろ",
+        "distribution": "琉球（徳之島）に特産する",
+        "habitat": "湿って岩の多い林下に生える多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 84",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000206",
+      "changed_fields": [
+        "habit",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original printed species description or explicitly numbered source key directly re-read; missing fields only and original source page scope exact."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000208",
+        "plant_name": "ホロテンナンショウ",
+        "scientific_name": "Arisaema cucullatum",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "5～6月",
+        "distribution": "",
+        "habitat": "山地の林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000208",
+        "plant_name": "ホロテンナンショウ",
+        "scientific_name": "Arisaema cucullatum",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "",
+        "flower_period": "5～6月",
+        "distribution": "奈良県・三重県に分布する",
+        "habitat": "山地の林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "84",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 84",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000208",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000210",
+        "plant_name": "ヤマザトマムシグサ",
+        "scientific_name": "Arisaema galeiforme",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "70cm",
+        "flower_period": "5月",
+        "distribution": "",
+        "habitat": "内陸地の山地の林下に生え、高さ70cm に達する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000210",
+        "plant_name": "ヤマザトマムシグサ",
+        "scientific_name": "Arisaema galeiforme",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "70cm",
+        "flower_period": "5月",
+        "distribution": "群馬県から愛知県にかけての内陸部に分布する",
+        "habitat": "内陸地の山地の林下に生え、高さ70cm に達する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 85",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000210",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000211",
+        "plant_name": "ヤマジノテンナンショウ",
+        "scientific_name": "Arisaema solenochlamys",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "70cm",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "山地の林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000211",
+        "plant_name": "ヤマジノテンナンショウ",
+        "scientific_name": "Arisaema solenochlamys",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "テンナンショウ属",
+        "genus_scientific": "Arisaema",
+        "habit": "",
+        "height": "70cm",
+        "flower_period": "5～6月",
+        "distribution": "栃木県から長野県にかけての内陸地に点々と分布する",
+        "habitat": "山地の林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "85",
+        "source": "日本の野生植物 第1巻",
+        "page": "43",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 85",
+      "scope": "Only direct original species field. Unstated habit/flowering retained.",
+      "ledger": "D1_18_final",
+      "id": "plant-profile-000211",
+      "changed_fields": [
+        "flower_period",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-043.jpg",
+          "sha256": "82a5de3cc0abb35373391a30bce886da196effd153dca6ac33359374e1504467"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000221",
+        "plant_name": "ヒメウキクサ",
+        "scientific_name": "Landoltia punctata",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "ヒメウキクサ属",
+        "genus_scientific": "Landoltia",
+        "habit": "",
+        "height": "",
+        "flower_period": "5～8月",
+        "distribution": "",
+        "habitat": "平地の池や溝に生育",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "86",
+        "source": "日本の野生植物 第1巻",
+        "page": "44",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000221",
+        "plant_name": "ヒメウキクサ",
+        "scientific_name": "Landoltia punctata",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "ヒメウキクサ属",
+        "genus_scientific": "Landoltia",
+        "habit": "",
+        "height": "",
+        "flower_period": "5～8月",
+        "distribution": "本州（関東以西）～九州に点在（熱帯アジア原産の帰化品とも）。アジア・オーストラリアの熱帯、アフリカ、南アメリカにも分布するが、人為的に広がったらしく自然の分布は不明。",
+        "habitat": "平地の池や溝に生育",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "86",
+        "source": "日本の野生植物 第1巻",
+        "page": "44",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 86",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000221",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-044.jpg",
+          "sha256": "7eef5c0b20c9d75a213eaa68b5c6d770d28c3af7672ea18a61eaa9d2d51d23db"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000228",
+        "plant_name": "ミジンコウキクサ",
+        "scientific_name": "Wolffia globosa",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "ミジンコウキクサ属",
+        "genus_scientific": "Wolffia",
+        "habit": "",
+        "height": "0.2～0.6mm",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "平地の池や溝に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "89",
+        "source": "日本の野生植物 第1巻",
+        "page": "45",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000228",
+        "plant_name": "ミジンコウキクサ",
+        "scientific_name": "Wolffia globosa",
+        "family": "サトイモ科",
+        "family_latin": "ARACEAE",
+        "genus_jp": "ミジンコウキクサ属",
+        "genus_scientific": "Wolffia",
+        "habit": "",
+        "height": "0.2～0.6mm",
+        "flower_period": "9月",
+        "distribution": "本州（関東以西）・九州・琉球、東アジア～東南アジア・オーストラリアおよびアフリカの熱帯～温帯",
+        "habitat": "平地の池や溝に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "89",
+        "source": "日本の野生植物 第1巻",
+        "page": "45",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 89",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000228",
+      "changed_fields": [
+        "flower_period",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-045.jpg",
+          "sha256": "a1f2d38d0c8e8f6362c17c21b759d0230dce3152547cc9daa66c1d79fc477c23"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000236",
+        "plant_name": "イワショウブ",
+        "scientific_name": "Triantha japonica",
+        "family": "チシマゼキショウ科",
+        "family_latin": "TOFIELDIACEAE",
+        "genus_jp": "イワショウブ属",
+        "genus_scientific": "Triantha",
+        "habit": "",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "亜高山帯の湿原に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "91",
+        "source": "日本の野生植物 第1巻",
+        "page": "46",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000236",
+        "plant_name": "イワショウブ",
+        "scientific_name": "Triantha japonica",
+        "family": "チシマゼキショウ科",
+        "family_latin": "TOFIELDIACEAE",
+        "genus_jp": "イワショウブ属",
+        "genus_scientific": "Triantha",
+        "habit": "",
+        "height": "",
+        "flower_period": "7月下旬～10月上旬",
+        "distribution": "北海道（？）・本州（西限は広島県北東部）",
+        "habitat": "亜高山帯の湿原に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "91",
+        "source": "日本の野生植物 第1巻",
+        "page": "46",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 91",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000236",
+      "changed_fields": [
+        "flower_period",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-046.jpg",
+          "sha256": "94337fec5728576f565f08f3027cf3a3890ea0cbc7650c2e99fb0db8dd4260f0"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000262",
+        "plant_name": "ヒメイバラモ",
+        "scientific_name": "Najas tenuicaulis",
+        "family": "トチカガミ科",
+        "family_latin": "HYDROCHARITACEAE",
+        "genus_jp": "イバラモ属",
+        "genus_scientific": "Najas",
+        "habit": "一年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "湖沼やため池に生育する一年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "98",
+        "source": "日本の野生植物 第1巻",
+        "page": "50",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000262",
+        "plant_name": "ヒメイバラモ",
+        "scientific_name": "Najas tenuicaulis",
+        "family": "トチカガミ科",
+        "family_latin": "HYDROCHARITACEAE",
+        "genus_jp": "イバラモ属",
+        "genus_scientific": "Najas",
+        "habit": "一年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "本州に分布するが、実体は不明。",
+        "habitat": "湖沼やため池に生育する一年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "98",
+        "source": "日本の野生植物 第1巻",
+        "page": "50",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 98",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000262",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-050.jpg",
+          "sha256": "e63458a89edc570d577c7c4fa2bd6b528e3813777b6aaa8b9ec000ff691bbb1a"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000274",
+        "plant_name": "ムサシモ",
+        "scientific_name": "Najas ancistrocarpa",
+        "family": "トチカガミ科",
+        "family_latin": "HYDROCHARITACEAE",
+        "genus_jp": "イバラモ属",
+        "genus_scientific": "Najas",
+        "habit": "一年草",
+        "height": "",
+        "flower_period": "7～9月",
+        "distribution": "",
+        "habitat": "湖沼やため池、水田に生える一年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "98",
+        "source": "日本の野生植物 第1巻",
+        "page": "50",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000274",
+        "plant_name": "ムサシモ",
+        "scientific_name": "Najas ancistrocarpa",
+        "family": "トチカガミ科",
+        "family_latin": "HYDROCHARITACEAE",
+        "genus_jp": "イバラモ属",
+        "genus_scientific": "Najas",
+        "habit": "一年草",
+        "height": "",
+        "flower_period": "7～9月",
+        "distribution": "本州・四国にまれに産する。",
+        "habitat": "湖沼やため池、水田に生える一年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "98",
+        "source": "日本の野生植物 第1巻",
+        "page": "50",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 98",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000274",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-050.jpg",
+          "sha256": "e63458a89edc570d577c7c4fa2bd6b528e3813777b6aaa8b9ec000ff691bbb1a"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000282",
+        "plant_name": "コアマモ",
+        "scientific_name": "Zostera japonica",
+        "family": "アマモ科",
+        "family_latin": "ZOSTERACEAE",
+        "genus_jp": "アマモ属",
+        "genus_scientific": "Zostera",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "水深0以下ー1mの内湾や河口、珊瑚礁のラグーンなどの汽水～海水の砂～砂泥に生える多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "102",
+        "source": "日本の野生植物 第1巻",
+        "page": "52",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000282",
+        "plant_name": "コアマモ",
+        "scientific_name": "Zostera japonica",
+        "family": "アマモ科",
+        "family_latin": "ZOSTERACEAE",
+        "genus_jp": "アマモ属",
+        "genus_scientific": "Zostera",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "北海道～琉球、東アジア（ロシア極東部・サハリン・中国・朝鮮半島・ベトナム北部）",
+        "habitat": "水深0以下ー1mの内湾や河口、珊瑚礁のラグーンなどの汽水～海水の砂～砂泥に生える多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "102",
+        "source": "日本の野生植物 第1巻",
+        "page": "52",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 102",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000282",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-052.jpg",
+          "sha256": "34040ac6ec3f3d0195570d9c04500b8ff73e9a55e788b367da9fbfaa7cd17d8c"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000290",
+        "plant_name": "エゾヤナギモ",
+        "scientific_name": "Potamogeton compressus",
+        "family": "ヒルムシロ科",
+        "family_latin": "POTAMOGETONACEAE",
+        "genus_jp": "ヒルムシロ属",
+        "genus_scientific": "Potamogeton",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "8～9月",
+        "distribution": "",
+        "habitat": "淡水の湖沼に生える沈水性の多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "105",
+        "source": "日本の野生植物 第1巻",
+        "page": "53",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000290",
+        "plant_name": "エゾヤナギモ",
+        "scientific_name": "Potamogeton compressus",
+        "family": "ヒルムシロ科",
+        "family_latin": "POTAMOGETONACEAE",
+        "genus_jp": "ヒルムシロ属",
+        "genus_scientific": "Potamogeton",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "8～9月",
+        "distribution": "北海道・本州中部以北、北半球に広く分布",
+        "habitat": "淡水の湖沼に生える沈水性の多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "105",
+        "source": "日本の野生植物 第1巻",
+        "page": "53",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 105",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000290",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-053.jpg",
+          "sha256": "5b8fa171e94215e6a31019c16204eb73bc3e6188870d312255ee06c0d8b2bb19"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000307",
+        "plant_name": "ネジリカワツルモ",
+        "scientific_name": "Ruppia megacarpa",
+        "family": "カワツルモ科",
+        "family_latin": "RUPPIACEAE",
+        "genus_jp": "カワツルモ属",
+        "genus_scientific": "Ruppia",
+        "habit": "",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "海岸近くの汽水域に生える沈水性の多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "107",
+        "source": "日本の野生植物 第1巻",
+        "page": "54",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-000307",
+        "plant_name": "ネジリカワツルモ",
+        "scientific_name": "Ruppia megacarpa",
+        "family": "カワツルモ科",
+        "family_latin": "RUPPIACEAE",
+        "genus_jp": "カワツルモ属",
+        "genus_scientific": "Ruppia",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "6月",
+        "distribution": "国内では新潟にのみ分布し、国外では極東ロシアやオーストラリア南部、ニュージーランドに分布する。",
+        "habitat": "海岸近くの汽水域に生える沈水性の多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "107",
+        "source": "日本の野生植物 第1巻",
+        "page": "54",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 107",
+      "evidence": "species description directly visible, blank fields lacking explicit species text remain blank",
+      "ledger": "D19_27_final",
+      "id": "plant-profile-000307",
+      "changed_fields": [
+        "habit",
+        "flower_period",
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-054.jpg",
+          "sha256": "b108d090be8ae5335655f71054dac11fda785c1c3a83b797eb088eda28a7eb70"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000343",
+        "plant_name": "ナガイモ",
+        "scientific_name": "Dioscorea polystachya",
+        "family": "ヤマノイモ科",
+        "family_latin": "DIOSCOREACEAE",
+        "genus_jp": "ヤマノイモ属",
+        "genus_scientific": "Dioscorea",
+        "habit": "つる性多年草",
+        "height": "",
+        "flower_period": "8～9月",
+        "distribution": "",
+        "habitat": "畑で栽培される中国原産のつる性多年草で、山野に野生化したものもある",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "116",
+        "source": "日本の野生植物 第1巻",
+        "page": "59",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000343",
+        "plant_name": "ナガイモ",
+        "scientific_name": "Dioscorea polystachya",
+        "family": "ヤマノイモ科",
+        "family_latin": "DIOSCOREACEAE",
+        "genus_jp": "ヤマノイモ属",
+        "genus_scientific": "Dioscorea",
+        "habit": "つる性多年草",
+        "height": "",
+        "flower_period": "8～9月",
+        "distribution": "中国原産。山野に野生化したものもある。",
+        "habitat": "畑で栽培される中国原産のつる性多年草で、山野に野生化したものもある",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "116",
+        "source": "日本の野生植物 第1巻",
+        "page": "59",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 116",
+      "evidence": "原産・野生化は既存habitatに記載済み",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-000343",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-059.jpg",
+          "sha256": "f725aa0bf544c6fc2ad357f4d2e8f5ce1de855aa78f8d873b333216fa4f85d47"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000626",
+        "plant_name": "ヒメヒオウギズイセン",
+        "scientific_name": "Crocosmia ×crocosmiiflora",
+        "family": "アヤメ科",
+        "family_latin": "IRIDACEAE",
+        "genus_jp": "ヒオウギズイセン属",
+        "genus_scientific": "Crocosmia",
+        "habit": "多年草",
+        "height": "草丈0.5～1 m",
+        "flower_period": "6～8月",
+        "distribution": "",
+        "habitat": "日当りのよい各地の道路沿い、人家周辺などに野生化する南アフリカが原産の多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "180",
+        "source": "日本の野生植物 第1巻",
+        "page": "91",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000626",
+        "plant_name": "ヒメヒオウギズイセン",
+        "scientific_name": "Crocosmia ×crocosmiiflora",
+        "family": "アヤメ科",
+        "family_latin": "IRIDACEAE",
+        "genus_jp": "ヒオウギズイセン属",
+        "genus_scientific": "Crocosmia",
+        "habit": "多年草",
+        "height": "草丈0.5～1 m",
+        "flower_period": "6～8月",
+        "distribution": "南アフリカ原産。各地に野生化。",
+        "habitat": "日当りのよい各地の道路沿い、人家周辺などに野生化する南アフリカが原産の多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "180",
+        "source": "日本の野生植物 第1巻",
+        "page": "91",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 180",
+      "evidence": "原産・野生化は既存habitatに記載済み",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-000626",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-091.jpg",
+          "sha256": "e89474092045aa279ebc79d6272433e320214b372b196170adae91741d5f1e44"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-000642",
+        "plant_name": "ニラ",
+        "scientific_name": "Allium tuberosum",
+        "family": "ヒガンバナ科",
+        "family_latin": "AMARYLLIDACEAE",
+        "genus_jp": "ネギ属",
+        "genus_scientific": "Allium",
+        "habit": "多年草",
+        "height": "花茎30～50 cm",
+        "flower_period": "8～10月",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "186",
+        "source": "日本の野生植物 第1巻",
+        "page": "94",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-000642",
+        "plant_name": "ニラ",
+        "scientific_name": "Allium tuberosum",
+        "family": "ヒガンバナ科",
+        "family_latin": "AMARYLLIDACEAE",
+        "genus_jp": "ネギ属",
+        "genus_scientific": "Allium",
+        "habit": "多年草",
+        "height": "花茎30～50 cm",
+        "flower_period": "8～10月",
+        "distribution": "パキスタン・インド・中国、日本（本州～九州）に分布するといわれるが、日本では真の自生かどうか疑わしい。",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "186",
+        "source": "日本の野生植物 第1巻",
+        "page": "94",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 186",
+      "evidence": "species description directly visible",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-000642",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-094.jpg",
+          "sha256": "9b893f7a6cf0c413512aaaac7d7f35c092be6d358d276f2120433941e246b447"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-001319",
+        "plant_name": "ムカゴツヅリ",
+        "scientific_name": "Poa tuberifera",
+        "family": "イネ科",
+        "family_latin": "POACEAE",
+        "genus_jp": "イチゴツナギ属",
+        "genus_scientific": "Poa",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "本州～九州の山地の林床にややまれに生える",
+        "similar_taxa": "スズメノカタビラ",
+        "distinguishing_features": "スズメノカタビラにやや似る多年草。茎の基部の1～2個の節間は肥厚し、黒くなる。",
+        "printed_page": "312",
+        "source": "日本の野生植物 第1巻",
+        "page": "157",
+        "extraction_method": "識別欄は原PDF画像目視確認＋手動要約；macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-001319",
+        "plant_name": "ムカゴツヅリ",
+        "scientific_name": "Poa tuberifera",
+        "family": "イネ科",
+        "family_latin": "POACEAE",
+        "genus_jp": "イチゴツナギ属",
+        "genus_scientific": "Poa",
+        "habit": "多年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "本州～九州",
+        "habitat": "本州～九州の山地の林床にややまれに生える",
+        "similar_taxa": "スズメノカタビラ",
+        "distinguishing_features": "スズメノカタビラにやや似る多年草。茎の基部の1～2個の節間は肥厚し、黒くなる。",
+        "printed_page": "312",
+        "source": "日本の野生植物 第1巻",
+        "page": "157",
+        "extraction_method": "識別欄は原PDF画像目視確認＋手動要約；macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 312",
+      "evidence": "既存habitatに同じ情報あり。花期原文なし",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-001319",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-157.jpg",
+          "sha256": "a4407e36be076f2a72e57de3db7db89a31742905e72831c437efe515be9aca91"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-001448",
+        "plant_name": "トウモロコシ",
+        "scientific_name": "Zea mays",
+        "family": "イネ科",
+        "family_latin": "POACEAE",
+        "genus_jp": "トウモロコシ属",
+        "genus_scientific": "Zea",
+        "habit": "一年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "347",
+        "source": "日本の野生植物 第1巻",
+        "page": "174",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-001448",
+        "plant_name": "トウモロコシ",
+        "scientific_name": "Zea mays",
+        "family": "イネ科",
+        "family_latin": "POACEAE",
+        "genus_jp": "トウモロコシ属",
+        "genus_scientific": "Zea",
+        "habit": "一年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "メキシコを中心とする中米一帯が原産と考えられる。",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "347",
+        "source": "日本の野生植物 第1巻",
+        "page": "174",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 347",
+      "evidence": "原産推定の限定維持。花期なし",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-001448",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-174.jpg",
+          "sha256": "043b2d605f6375953584154a34fc8285ead9a8af9dea420e61dcae3fe2267fd3"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-001647",
+        "plant_name": "ツクシカラマツ",
+        "scientific_name": "Thalictrum kiusianum",
+        "family": "キンポウゲ科",
+        "family_latin": "RANUNCULACEAE",
+        "genus_jp": "カラマツソウ属",
+        "genus_scientific": "Thalictrum",
+        "habit": "多年草",
+        "height": "10～25cm",
+        "flower_period": "5-9月",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "389",
+        "source": "日本の野生植物 第1巻",
+        "page": "195",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-001647",
+        "plant_name": "ツクシカラマツ",
+        "scientific_name": "Thalictrum kiusianum",
+        "family": "キンポウゲ科",
+        "family_latin": "RANUNCULACEAE",
+        "genus_jp": "カラマツソウ属",
+        "genus_scientific": "Thalictrum",
+        "habit": "多年草",
+        "height": "10～25cm",
+        "flower_period": "5-9月",
+        "distribution": "栽培植物。原産地は九州と推定されるが、よくわかっていない。",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "389",
+        "source": "日本の野生植物 第1巻",
+        "page": "195",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 389",
+      "evidence": "原産不確か",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-001647",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-195.jpg",
+          "sha256": "10e1571fa3f02fa0633087fda1726cf7930cbf95c7d2fb4b28358bb7dcef4fad"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002227",
+        "plant_name": "ソメイヨシノ",
+        "scientific_name": "Cerasus ×yedoensis",
+        "family": "バラ科",
+        "family_latin": "ROSACEAE",
+        "genus_jp": "サクラ属",
+        "genus_scientific": "Cerasus",
+        "habit": "落葉小高木",
+        "height": "12m",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "栽培品種の染井吉野は観賞用に全国で栽培される",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "543",
+        "source": "日本の野生植物 第1巻",
+        "page": "272",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002227",
+        "plant_name": "ソメイヨシノ",
+        "scientific_name": "Cerasus ×yedoensis",
+        "family": "バラ科",
+        "family_latin": "ROSACEAE",
+        "genus_jp": "サクラ属",
+        "genus_scientific": "Cerasus",
+        "habit": "落葉小高木",
+        "height": "12m",
+        "flower_period": "",
+        "distribution": "栽培品種の染井吉野は観賞用に全国で栽培される。",
+        "habitat": "栽培品種の染井吉野は観賞用に全国で栽培される",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "543",
+        "source": "日本の野生植物 第1巻",
+        "page": "272",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第1巻 printed 543",
+      "evidence": "既存habitatに同じ情報あり。花期なし",
+      "ledger": "D28_39_final",
+      "id": "plant-profile-002227",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/prior1-272.jpg",
+          "sha256": "26175211b62ff42cc07be40cd3594a65c0d1b61b9345ea1b00c4d531f6bc8301"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002517",
+        "plant_name": "コリヤナギ",
+        "scientific_name": "Salix koriyanagi",
+        "family": "ヤナギ科",
+        "family_latin": "SALICACEAE",
+        "genus_jp": "ヤナギ属",
+        "genus_scientific": "Salix",
+        "habit": "低木",
+        "height": "2～3m",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "46",
+        "source": "日本の野生植物 第2巻",
+        "page": "24",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002517",
+        "plant_name": "コリヤナギ",
+        "scientific_name": "Salix koriyanagi",
+        "family": "ヤナギ科",
+        "family_latin": "SALICACEAE",
+        "genus_jp": "ヤナギ属",
+        "genus_scientific": "Salix",
+        "habit": "低木",
+        "height": "2～3m",
+        "flower_period": "",
+        "distribution": "古く朝鮮半島から渡来したものと推定される。中国北部・サハリン南部・千島列島南部にも分布するという。",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "46",
+        "source": "日本の野生植物 第2巻",
+        "page": "24",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 46",
+      "evidence": "花期なし",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002517",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-024.jpg",
+          "sha256": "62027616c05401dc3ac46fbd4b60036a3c614886cfbcee0a2edcf55cfefa2c3e"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002806",
+        "plant_name": "フヨウ",
+        "scientific_name": "Hibiscus mutabilis",
+        "family": "アオイ科",
+        "family_latin": "MALVACEAE",
+        "genus_jp": "フヨウ属",
+        "genus_scientific": "Hibiscus",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "古くから日本各地で栽培され、本州（伊豆・紀伊半島など）・九州の一部で野生状態で生えている",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "122",
+        "source": "日本の野生植物 第2巻",
+        "page": "62",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-002806",
+        "plant_name": "フヨウ",
+        "scientific_name": "Hibiscus mutabilis",
+        "family": "アオイ科",
+        "family_latin": "MALVACEAE",
+        "genus_jp": "フヨウ属",
+        "genus_scientific": "Hibiscus",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "中国中部原産と推定される。古くから日本各地で栽培、本州（伊豆・紀伊半島など）・九州の一部で野生状態。",
+        "habitat": "古くから日本各地で栽培され、本州（伊豆・紀伊半島など）・九州の一部で野生状態で生えている",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "122",
+        "source": "日本の野生植物 第2巻",
+        "page": "62",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 122",
+      "evidence": "一部既存habitatと重複",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002806",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-062.jpg",
+          "sha256": "5ad41f295b040292754ba3a4b964c8914c4f1017ab5f56f99909bde46e91ff11"
+        }
+      ],
+      "independent_visual": "Original species text directly read. Uncertain original range, cultivated/introduced status, and native-status qualifiers retained; only missing field."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002813",
+        "plant_name": "モンテンボク",
+        "scientific_name": "Hibiscus glaber",
+        "family": "アオイ科",
+        "family_latin": "MALVACEAE",
+        "genus_jp": "フヨウ属",
+        "genus_scientific": "Hibiscus",
+        "habit": "常緑高木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "小笠原諸島に特産し、中腹の斜面に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "123",
+        "source": "日本の野生植物 第2巻",
+        "page": "62",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002813",
+        "plant_name": "モンテンボク",
+        "scientific_name": "Hibiscus glaber",
+        "family": "アオイ科",
+        "family_latin": "MALVACEAE",
+        "genus_jp": "フヨウ属",
+        "genus_scientific": "Hibiscus",
+        "habit": "常緑高木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "小笠原諸島に特産",
+        "habitat": "小笠原諸島に特産し、中腹の斜面に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "123",
+        "source": "日本の野生植物 第2巻",
+        "page": "62",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 123",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002813",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-062.jpg",
+          "sha256": "5ad41f295b040292754ba3a4b964c8914c4f1017ab5f56f99909bde46e91ff11"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002814",
+        "plant_name": "ヘラノキ",
+        "scientific_name": "Tilia kiusiana",
+        "family": "アオイ科",
+        "family_latin": "MALVACEAE",
+        "genus_jp": "シナノキ属",
+        "genus_scientific": "Tilia",
+        "habit": "落葉高木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "本州（紀伊半島・中国地方）・四国・九州の山地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "125",
+        "source": "日本の野生植物 第2巻",
+        "page": "63",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-002814",
+        "plant_name": "ヘラノキ",
+        "scientific_name": "Tilia kiusiana",
+        "family": "アオイ科",
+        "family_latin": "MALVACEAE",
+        "genus_jp": "シナノキ属",
+        "genus_scientific": "Tilia",
+        "habit": "落葉高木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "本州（紀伊半島・中国地方）・四国・九州",
+        "habitat": "本州（紀伊半島・中国地方）・四国・九州の山地に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "125",
+        "source": "日本の野生植物 第2巻",
+        "page": "63",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 125",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002814",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-063.jpg",
+          "sha256": "03e88fe24ba3e71cf26bcc665629709c79c444509351322f751d71dc0efd9725"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002831",
+        "plant_name": "ツチビノキ",
+        "scientific_name": "Daphnimorpha capitellata",
+        "family": "ジンチョウゲ科",
+        "family_latin": "THYMELAEACEAE",
+        "genus_jp": "シャクナンガンピ属",
+        "genus_scientific": "Daphnimorpha",
+        "habit": "落葉低木",
+        "height": "0.5～1m",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "宮崎県北部（大崩山・鬼ノ目山）の山林中に自生する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "129",
+        "source": "日本の野生植物 第2巻",
+        "page": "65",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002831",
+        "plant_name": "ツチビノキ",
+        "scientific_name": "Daphnimorpha capitellata",
+        "family": "ジンチョウゲ科",
+        "family_latin": "THYMELAEACEAE",
+        "genus_jp": "シャクナンガンピ属",
+        "genus_scientific": "Daphnimorpha",
+        "habit": "落葉低木",
+        "height": "0.5～1m",
+        "flower_period": "",
+        "distribution": "宮崎県北部（大崩山・鬼ノ目山）",
+        "habitat": "宮崎県北部（大崩山・鬼ノ目山）の山林中に自生する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "129",
+        "source": "日本の野生植物 第2巻",
+        "page": "65",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 129",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002831",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-065.jpg",
+          "sha256": "1301ac8fca984cca3dff088f594ee8675cba08ced46606c31631b41252de8336"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002879",
+        "plant_name": "オオユリワサビ",
+        "scientific_name": "Eutrema okinosimense",
+        "family": "アブラナ科",
+        "family_latin": "BRASSICACEAE",
+        "genus_jp": "ワサビ属",
+        "genus_scientific": "Eutrema",
+        "habit": "",
+        "height": "",
+        "flower_period": "4～5月",
+        "distribution": "",
+        "habitat": "北海道（南西部）・本州（島根県隠岐諸島および兵庫県以東のおもに日本海側）・四国（徳島県）・九州（福岡県沖ノ島）の落葉樹林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "148;149",
+        "source": "日本の野生植物 第2巻",
+        "page": "75",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002879",
+        "plant_name": "オオユリワサビ",
+        "scientific_name": "Eutrema okinosimense",
+        "family": "アブラナ科",
+        "family_latin": "BRASSICACEAE",
+        "genus_jp": "ワサビ属",
+        "genus_scientific": "Eutrema",
+        "habit": "",
+        "height": "",
+        "flower_period": "4～5月",
+        "distribution": "北海道（南西部）・本州（島根県隠岐諸島および兵庫県以東のおもに日本海側）・四国（徳島県）・九州（福岡県沖ノ島）",
+        "habitat": "北海道（南西部）・本州（島根県隠岐諸島および兵庫県以東のおもに日本海側）・四国（徳島県）・九州（福岡県沖ノ島）の落葉樹林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "148;149",
+        "source": "日本の野生植物 第2巻",
+        "page": "75",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 148;149",
+      "evidence": "既存habitatに同じ。生活形原文なし",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002879",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-075.jpg",
+          "sha256": "32adaf836c2830f7ca38b34f16fc2699f9272bf31b5f1e52f320fb34c028306e"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-002880",
+        "plant_name": "シリベシナズナ",
+        "scientific_name": "Draba igarashii",
+        "family": "アブラナ科",
+        "family_latin": "BRASSICACEAE",
+        "genus_jp": "イヌナズナ属",
+        "genus_scientific": "Draba",
+        "habit": "多年草",
+        "height": "果期に18～24 cm",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "北海道・後志地方の大平山の石灰岩地に生える、果期には高さ18-24cmとなる多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "148",
+        "source": "日本の野生植物 第2巻",
+        "page": "75",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002880",
+        "plant_name": "シリベシナズナ",
+        "scientific_name": "Draba igarashii",
+        "family": "アブラナ科",
+        "family_latin": "BRASSICACEAE",
+        "genus_jp": "イヌナズナ属",
+        "genus_scientific": "Draba",
+        "habit": "多年草",
+        "height": "果期に18～24 cm",
+        "flower_period": "",
+        "distribution": "北海道・後志地方の大平山",
+        "habitat": "北海道・後志地方の大平山の石灰岩地に生える、果期には高さ18-24cmとなる多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "148",
+        "source": "日本の野生植物 第2巻",
+        "page": "75",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 148",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-002880",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-075.jpg",
+          "sha256": "32adaf836c2830f7ca38b34f16fc2699f9272bf31b5f1e52f320fb34c028306e"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003010",
+        "plant_name": "コバノミミナグサ",
+        "scientific_name": "Cerastium ibukiense",
+        "family": "ナデシコ科",
+        "family_latin": "CARYOPHYLLACEAE",
+        "genus_jp": "ミミナグサ属",
+        "genus_scientific": "Cerastium",
+        "habit": "多年草",
+        "height": "10-40cm",
+        "flower_period": "5～7月",
+        "distribution": "",
+        "habitat": "滋賀・岐阜県境の伊吹山に生育する高さ10-40cmの多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "183",
+        "source": "日本の野生植物 第2巻",
+        "page": "92",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003010",
+        "plant_name": "コバノミミナグサ",
+        "scientific_name": "Cerastium ibukiense",
+        "family": "ナデシコ科",
+        "family_latin": "CARYOPHYLLACEAE",
+        "genus_jp": "ミミナグサ属",
+        "genus_scientific": "Cerastium",
+        "habit": "多年草",
+        "height": "10-40cm",
+        "flower_period": "5～7月",
+        "distribution": "滋賀・岐阜県境の伊吹山",
+        "habitat": "滋賀・岐阜県境の伊吹山に生育する高さ10-40cmの多年草",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "183",
+        "source": "日本の野生植物 第2巻",
+        "page": "92",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 183",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003010",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-092.jpg",
+          "sha256": "58a59ff402e8f6106685d552925d780c1ae5a9ae07119d4349b4bbd8248780c8"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003146",
+        "plant_name": "コウツギ",
+        "scientific_name": "Deutzia floribunda",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "ウツギ属",
+        "genus_scientific": "Deutzia",
+        "habit": "",
+        "height": "",
+        "flower_period": "6～8月",
+        "distribution": "",
+        "habitat": "本州（紀伊半島以西）・四国・九州の標高の高い山地に生え、石灰岩や蛇紋岩地にも生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "219",
+        "source": "日本の野生植物 第2巻",
+        "page": "110",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-003146",
+        "plant_name": "コウツギ",
+        "scientific_name": "Deutzia floribunda",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "ウツギ属",
+        "genus_scientific": "Deutzia",
+        "habit": "",
+        "height": "",
+        "flower_period": "6～8月",
+        "distribution": "本州（紀伊半島以西）・四国・九州",
+        "habitat": "本州（紀伊半島以西）・四国・九州の標高の高い山地に生え、石灰岩や蛇紋岩地にも生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "219",
+        "source": "日本の野生植物 第2巻",
+        "page": "110",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 219",
+      "evidence": "既存habitatに同じ。生活形は種本文明示なし",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003146",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-110.jpg",
+          "sha256": "b48d974d00b733857a7949c66b7e1aa309da7b1cc84a889cd80c36cadbd5c0ed"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003149",
+        "plant_name": "ウメウツギ",
+        "scientific_name": "Deutzia uniflora",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "ウツギ属",
+        "genus_scientific": "Deutzia",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "本州（関東地方西部および静岡県・山梨県） にまれに自生し、石灰岩の岩場などに生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "218",
+        "source": "日本の野生植物 第2巻",
+        "page": "110",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003149",
+        "plant_name": "ウメウツギ",
+        "scientific_name": "Deutzia uniflora",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "ウツギ属",
+        "genus_scientific": "Deutzia",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "本州（関東地方西部および静岡県・山梨県）にまれに自生",
+        "habitat": "本州（関東地方西部および静岡県・山梨県） にまれに自生し、石灰岩の岩場などに生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "218",
+        "source": "日本の野生植物 第2巻",
+        "page": "110",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 218",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003149",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-110.jpg",
+          "sha256": "b48d974d00b733857a7949c66b7e1aa309da7b1cc84a889cd80c36cadbd5c0ed"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003153",
+        "plant_name": "ヤエヤマウツギ",
+        "scientific_name": "Deutzia yaeyamensis",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "ウツギ属",
+        "genus_scientific": "Deutzia",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "琉球（西表島） に固有な稀産種で、断崖にまれに生えるが、まだその正体がよくわかっていない",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "219",
+        "source": "日本の野生植物 第2巻",
+        "page": "110",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003153",
+        "plant_name": "ヤエヤマウツギ",
+        "scientific_name": "Deutzia yaeyamensis",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "ウツギ属",
+        "genus_scientific": "Deutzia",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "琉球（西表島）に固有な稀産種。まだその正体がよくわかっていない。",
+        "habitat": "琉球（西表島） に固有な稀産種で、断崖にまれに生えるが、まだその正体がよくわかっていない",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "219",
+        "source": "日本の野生植物 第2巻",
+        "page": "110",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 219",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003153",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-110.jpg",
+          "sha256": "b48d974d00b733857a7949c66b7e1aa309da7b1cc84a889cd80c36cadbd5c0ed"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003158",
+        "plant_name": "ガクウツギ",
+        "scientific_name": "Hortensia scandens",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "落葉小低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "本州（関東南部・東海・近畿地方）・四国・九州に自生し、山地の斜面や林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003158",
+        "plant_name": "ガクウツギ",
+        "scientific_name": "Hortensia scandens",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "落葉小低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "本州（関東南部・東海・近畿地方）・四国・九州",
+        "habitat": "本州（関東南部・東海・近畿地方）・四国・九州に自生し、山地の斜面や林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 222",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003158",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-112.jpg",
+          "sha256": "a4e04731e6629efcda705c829a3818087c2a85d614dd233c68e20ce9a8a4cf43"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003162",
+        "plant_name": "リュウキュウコンテリギ",
+        "scientific_name": "Hortensia liukiuensis",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "落葉、ときに半常緑となる小低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "沖縄島のみに自生し、常緑広葉樹林の林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003162",
+        "plant_name": "リュウキュウコンテリギ",
+        "scientific_name": "Hortensia liukiuensis",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "落葉、ときに半常緑となる小低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "沖縄島のみに自生",
+        "habitat": "沖縄島のみに自生し、常緑広葉樹林の林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 222",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003162",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-112.jpg",
+          "sha256": "a4e04731e6629efcda705c829a3818087c2a85d614dd233c68e20ce9a8a4cf43"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003167",
+        "plant_name": "ベニガクアジサイ",
+        "scientific_name": "Hortensia japonica",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "古くから観賞用に栽培される",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003167",
+        "plant_name": "ベニガクアジサイ",
+        "scientific_name": "Hortensia japonica",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "落葉低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "野生集団は知られていない。古くから観賞用に栽培。",
+        "habitat": "古くから観賞用に栽培される",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 222",
+      "evidence": "野生の有無を原文通り限定",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003167",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-112.jpg",
+          "sha256": "a4e04731e6629efcda705c829a3818087c2a85d614dd233c68e20ce9a8a4cf43"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003168",
+        "plant_name": "ヤエヤマコンテリギ",
+        "scientific_name": "Hortensia chinensis var. yayeyamensis",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "常緑低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "八重山列島（石垣島・西表島）に産し、林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-003168",
+        "plant_name": "ヤエヤマコンテリギ",
+        "scientific_name": "Hortensia chinensis var. yayeyamensis",
+        "family": "アジサイ科",
+        "family_latin": "HYDRANGEACEAE",
+        "genus_jp": "アジサイ属",
+        "genus_scientific": "Hortensia",
+        "habit": "常緑低木",
+        "height": "",
+        "flower_period": "",
+        "distribution": "八重山列島（石垣島・西表島）",
+        "habitat": "八重山列島（石垣島・西表島）に産し、林下に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "222",
+        "source": "日本の野生植物 第2巻",
+        "page": "112",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 222",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D40_54_final",
+      "id": "plant-profile-003168",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-112.jpg",
+          "sha256": "a4e04731e6629efcda705c829a3818087c2a85d614dd233c68e20ce9a8a4cf43"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003629",
+        "plant_name": "アサガオ",
+        "scientific_name": "Ipomoea nil",
+        "family": "ヒルガオ科",
+        "family_latin": "CONVOLVULACEAE",
+        "genus_jp": "サツマイモ属",
+        "genus_scientific": "Ipomoea",
+        "habit": "つる性の一年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "ふつう観賞用に栽培される",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "333",
+        "source": "日本の野生植物 第2巻",
+        "page": "167",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003629",
+        "plant_name": "アサガオ",
+        "scientific_name": "Ipomoea nil",
+        "family": "ヒルガオ科",
+        "family_latin": "CONVOLVULACEAE",
+        "genus_jp": "サツマイモ属",
+        "genus_scientific": "Ipomoea",
+        "habit": "つる性の一年草",
+        "height": "",
+        "flower_period": "",
+        "distribution": "日本には平安時代に薬用として中国より輸入された。ヒマラヤ地方の原産と考えられている。",
+        "habitat": "ふつう観賞用に栽培される",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "333",
+        "source": "日本の野生植物 第2巻",
+        "page": "167",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 333",
+      "evidence": "花期なし、原産推定維持",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-003629",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-167.jpg",
+          "sha256": "65b80f08bcc275c44020c99a137bd8a0d5c93c7e2976e61b7e65dd21d61104ba"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003757",
+        "plant_name": "ヤエヤマヒイラギ",
+        "scientific_name": "Osmanthus iriomotensis",
+        "family": "モクセイ科",
+        "family_latin": "OLEACEAE",
+        "genus_jp": "キンモクセイ属",
+        "genus_scientific": "Osmanthus",
+        "habit": "常緑低木",
+        "height": "2～3m",
+        "flower_period": "12月頃",
+        "distribution": "",
+        "habitat": "琉球（西表島）の山頂部に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "362",
+        "source": "日本の野生植物 第2巻",
+        "page": "182",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003757",
+        "plant_name": "ヤエヤマヒイラギ",
+        "scientific_name": "Osmanthus iriomotensis",
+        "family": "モクセイ科",
+        "family_latin": "OLEACEAE",
+        "genus_jp": "キンモクセイ属",
+        "genus_scientific": "Osmanthus",
+        "habit": "常緑低木",
+        "height": "2～3m",
+        "flower_period": "12月頃",
+        "distribution": "琉球（西表島）",
+        "habitat": "琉球（西表島）の山頂部に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "362",
+        "source": "日本の野生植物 第2巻",
+        "page": "182",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 362",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-003757",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-182.jpg",
+          "sha256": "066103b95f3221434c0a1ae43774548db1308c9d8b84b7b0b908192061b915aa"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-003759",
+        "plant_name": "ウスギモクセイ",
+        "scientific_name": "Osmanthus fragrans var. aurantiacus f. thunbergii",
+        "family": "モクセイ科",
+        "family_latin": "OLEACEAE",
+        "genus_jp": "キンモクセイ属",
+        "genus_scientific": "Osmanthus",
+        "habit": "常緑樹",
+        "height": "4～10mほど",
+        "flower_period": "9～10月",
+        "distribution": "",
+        "habitat": "九州南部（熊本県・鹿児島県）の暖帯林に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "362",
+        "source": "日本の野生植物 第2巻",
+        "page": "182",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-003759",
+        "plant_name": "ウスギモクセイ",
+        "scientific_name": "Osmanthus fragrans var. aurantiacus f. thunbergii",
+        "family": "モクセイ科",
+        "family_latin": "OLEACEAE",
+        "genus_jp": "キンモクセイ属",
+        "genus_scientific": "Osmanthus",
+        "habit": "常緑樹",
+        "height": "4～10mほど",
+        "flower_period": "9～10月",
+        "distribution": "九州南部（熊本県・鹿児島県）",
+        "habitat": "九州南部（熊本県・鹿児島県）の暖帯林に生育する",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "362",
+        "source": "日本の野生植物 第2巻",
+        "page": "182",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 362",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-003759",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-182.jpg",
+          "sha256": "066103b95f3221434c0a1ae43774548db1308c9d8b84b7b0b908192061b915aa"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-004005",
+        "plant_name": "キリ",
+        "scientific_name": "Paulownia tomentosa",
+        "family": "キリ科",
+        "family_latin": "PAULOWNIACEAE",
+        "genus_jp": "キリ属",
+        "genus_scientific": "Paulownia",
+        "habit": "落葉高木",
+        "height": "約10m",
+        "flower_period": "5～6月",
+        "distribution": "",
+        "habitat": "一般に広く栽植され、東北・関東地方北部などでよく生育し、しばしば野生化している",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "429",
+        "source": "日本の野生植物 第2巻",
+        "page": "215",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-004005",
+        "plant_name": "キリ",
+        "scientific_name": "Paulownia tomentosa",
+        "family": "キリ科",
+        "family_latin": "PAULOWNIACEAE",
+        "genus_jp": "キリ属",
+        "genus_scientific": "Paulownia",
+        "habit": "落葉高木",
+        "height": "約10m",
+        "flower_period": "5～6月",
+        "distribution": "韓国の鬱陵島や九州原産との説もあるが、中国中部原産と考えられる。一般に広く栽植され、東北・関東地方北部などでよく生育し、しばしば野生化している。",
+        "habitat": "一般に広く栽植され、東北・関東地方北部などでよく生育し、しばしば野生化している",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "429",
+        "source": "日本の野生植物 第2巻",
+        "page": "215",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 429",
+      "evidence": "原産不確実性保持、一部既存habitat",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-004005",
+      "upstream_after": {
+        "profile_id": "plant-profile-004005",
+        "plant_name": "キリ",
+        "scientific_name": "Paulownia tomentosa",
+        "family": "キリ科",
+        "family_latin": "PAULOWNIACEAE",
+        "genus_jp": "キリ属",
+        "genus_scientific": "Paulownia",
+        "habit": "落葉高木",
+        "height": "約10m",
+        "flower_period": "5～6月",
+        "distribution": "朝鮮の鬱陵島や九州原産との説もあるが、中国中部原産と考えられる。一般に広く栽植され、東北・関東地方北部などでよく生育し、しばしば野生化している。",
+        "habitat": "一般に広く栽植され、東北・関東地方北部などでよく生育し、しばしば野生化している",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "429",
+        "source": "日本の野生植物 第2巻",
+        "page": "215",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "additional_original_evidence": "Original printed p429 PDF215 text explicitly 韓国の鬱陵島や九州原産との説もあるが、中国中部原産と考えられる。 Root approved preserving source exact geopolitical wording.",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-215.jpg",
+          "sha256": "be2fcd153ee7c3102f846f48b04875483b1ae285f2e636615d053f61bce0167e"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-004706",
+        "plant_name": "シロトベラ",
+        "scientific_name": "Pittosporum boninense",
+        "family": "トベラ科",
+        "family_latin": "PITTOSPORACEAE",
+        "genus_jp": "トベラ属",
+        "genus_scientific": "Pittosporum",
+        "habit": "常緑小高木",
+        "height": "3～5m",
+        "flower_period": "4-5月",
+        "distribution": "",
+        "habitat": "小笠原諸島（父島・母島・兄島・弟島）に産し、向陽の疎林や林縁に生育する",
+        "similar_taxa": "トベラ",
+        "distinguishing_features": "シロトベラは高さ3–5mの常緑小高木で、花弁は乳白色から黄変し長さ12–14mm。トベラは高さ2–4mで、花弁は乳白色から黄変し長さ8–13mm。",
+        "printed_page": "589",
+        "source": "日本の野生植物 第2巻",
+        "page": "295",
+        "extraction_method": "macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-004706",
+        "plant_name": "シロトベラ",
+        "scientific_name": "Pittosporum boninense",
+        "family": "トベラ科",
+        "family_latin": "PITTOSPORACEAE",
+        "genus_jp": "トベラ属",
+        "genus_scientific": "Pittosporum",
+        "habit": "常緑小高木",
+        "height": "3～5m",
+        "flower_period": "4-5月",
+        "distribution": "小笠原諸島（父島・母島・兄島・弟島）",
+        "habitat": "小笠原諸島（父島・母島・兄島・弟島）に産し、向陽の疎林や林縁に生育する",
+        "similar_taxa": "トベラ",
+        "distinguishing_features": "シロトベラは高さ3–5mの常緑小高木で、花弁は乳白色から黄変し長さ12–14mm。トベラは高さ2–4mで、花弁は乳白色から黄変し長さ8–13mm。",
+        "printed_page": "589",
+        "source": "日本の野生植物 第2巻",
+        "page": "295",
+        "extraction_method": "macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 589",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-004706",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-295.jpg",
+          "sha256": "48be243c7a7f50325f6b7c51e1a21539685c82692ec529b48e76cd8648c5e8c9"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-004724",
+        "plant_name": "ヒゴウコギ",
+        "scientific_name": "Eleutherococcus higoensis",
+        "family": "ウコギ科",
+        "family_latin": "ARALIACEAE",
+        "genus_jp": "ウコギ属",
+        "genus_scientific": "Eleutherococcus",
+        "habit": "落葉低木",
+        "height": "3m",
+        "flower_period": "",
+        "distribution": "",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "593",
+        "source": "日本の野生植物 第2巻",
+        "page": "297",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "after": {
+        "profile_id": "plant-profile-004724",
+        "plant_name": "ヒゴウコギ",
+        "scientific_name": "Eleutherococcus higoensis",
+        "family": "ウコギ科",
+        "family_latin": "ARALIACEAE",
+        "genus_jp": "ウコギ属",
+        "genus_scientific": "Eleutherococcus",
+        "habit": "落葉低木",
+        "height": "3m",
+        "flower_period": "",
+        "distribution": "九州（熊本県）で見いだされ、2か所で記録されたものの、その後の記録はない。",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "593",
+        "source": "日本の野生植物 第2巻",
+        "page": "297",
+        "extraction_method": "macOS Vision OCR + rule parser"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 593",
+      "evidence": "花期なし",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-004724",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-297.jpg",
+          "sha256": "076eeb0c16b436fba3132e4c35999f70edcd6e8a28a20a5e9472e1cc34036c6b"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    },
+    {
+      "before": {
+        "profile_id": "plant-profile-004725",
+        "plant_name": "ミヤマウコギ",
+        "scientific_name": "Eleutherococcus trichodon",
+        "family": "ウコギ科",
+        "family_latin": "ARALIACEAE",
+        "genus_jp": "ウコギ属",
+        "genus_scientific": "Eleutherococcus",
+        "habit": "落葉低木",
+        "height": "1mほど",
+        "flower_period": "6月",
+        "distribution": "",
+        "habitat": "本州（関東西部・東海地方・紀伊半島）・四国（徳島県・愛媛県）・九州（大分県）の山地の林中に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "593",
+        "source": "日本の野生植物 第2巻",
+        "page": "297",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-004725",
+        "plant_name": "ミヤマウコギ",
+        "scientific_name": "Eleutherococcus trichodon",
+        "family": "ウコギ科",
+        "family_latin": "ARALIACEAE",
+        "genus_jp": "ウコギ属",
+        "genus_scientific": "Eleutherococcus",
+        "habit": "落葉低木",
+        "height": "1mほど",
+        "flower_period": "6月",
+        "distribution": "本州（関東西部・東海地方・紀伊半島）・四国（徳島県・愛媛県）・九州（大分県）",
+        "habitat": "本州（関東西部・東海地方・紀伊半島）・四国（徳島県・愛媛県）・九州（大分県）の山地の林中に生える",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "593",
+        "source": "日本の野生植物 第2巻",
+        "page": "297",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "source_image": "日本の野生植物 第2巻 printed 593",
+      "evidence": "既存habitatに同じ",
+      "ledger": "D55_63_final",
+      "id": "plant-profile-004725",
+      "changed_fields": [
+        "distribution"
+      ],
+      "images": [
+        {
+          "path": "/tmp/atlas_a_plants/t2-297.jpg",
+          "sha256": "076eeb0c16b436fba3132e4c35999f70edcd6e8a28a20a5e9472e1cc34036c6b"
+        }
+      ],
+      "independent_visual": "Original species accounts directly read. Uncertainty, restricted distribution, introduced/cultivated claims preserved."
+    }
+  ]
+}
