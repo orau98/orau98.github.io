@@ -213,6 +213,16 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Original nomenclatural authorship/date corrections: technical historical routes, not biological synonyms.
+  'species-1931': { names: ["Aterpia flavipunctana (Christoph, 1881)"] },
+  'species-1966': { names: ["Pseudohedya gradana (Christoph, 1881)"] },
+  'species-2073': { names: ["Ancylis partitana (Christoph, 1881)"] },
+  'species-2254': { names: ["Epiblema rimosana (Christoph, 1881)"] },
+  'species-2358': { names: ["Grapholita scintillana Christoph, 1881"], metaSlug: "grapholita-scintillana-christoph-1881" },
+  'species-2397': { names: ["Parapammene selectana (Christoph, 1881)"] },
+  'species-2495': { names: ["Alucita spilodesma (Meyrick, 1907)"] },
+  'species-2283': { names: ["Eucosma striatulana Walsingham, 1900"], metaSlug: "eucosma-striatulana-walsingham-1900" },
+  'species-1830': { names: ["Aphelia christophi Obraztsov, 1968"], metaSlug: "aphelia-christophi-obraztsov-1968" },
   // Technical history for original-source longhorn name component corrections, not biological synonyms.
   'species-22182': { metaSlug: "gaurotes-atripennis" },
   'species-22364': { metaSlug: "omphalodera-testacea-testacea" },
