@@ -11027,11 +11027,11 @@ hostplant-907286,species-5359,イソヤマアオキ,ツヅラフジ科,飼育,,�
 hostplant-907287,species-4950,リュウキュウガキ,カキノキ科,野外（国内）,葉,幼虫,"Kishida, Y. (2010); ga-tsushin-250-tominaga-2008 p. 445",富永（2008）が2007年10月11日に石垣島嵩田林道の若葉のあるリュウキュウガキから幼虫2頭を採集 / 飼育中の終齢幼虫の葉の摂食（Fig.2）と10月26日・27日の羽化を記録（蛾類通信250:444–446） / 岸田（2010 p.66）は旧Labanda sp.を本種として記載し、この食草記録を引用している
 hostplant-907291,species-3807,クスドイゲ,ヤナギ科,野外（国内）,,幼虫,"Sato, Fu & Kawakami (2011)",クスドイゲ Xylosma congesta（ヤナギ科）を食草
 hostplant-907292,species-1597,エビヅル,ブドウ科,,,,"Kishida, Kudo & Kudo (2014)",エビヅル Vitis ficifolia、ノブドウ Ampelopsis glandulosa を食草
-hostplant-907293,species-0057,クマシデ,カバノキ科,,,,Hirano (2014),クマシデ Carpinus japonica（カバノキ科）を食草
-hostplant-907294,species-0079,マンサク,マンサク科,,,,Hirano (2014),マンサク Hamamelis japonica（マンサク科）を食草
-hostplant-907295,species-0080,カマツカ,バラ科,,,,Hirano (2014),カマツカ Pourthiaea villosa（バラ科）を食草
-hostplant-907296,species-0078,アズキナシ,バラ科,,,,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草
-hostplant-907297,species-0063,シバヤナギ,ヤナギ科,,,,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草
+hostplant-907293,species-0057,クマシデ,カバノキ科,野外（国内）,葉,幼虫,Hirano (2014),クマシデ Carpinus japonica（カバノキ科）を食草 / 長野県安曇村大白川で1993年10月16日に幼虫採集、1994年5月30日に羽化したホロタイプ / 葉潜孔（Fig.29）
+hostplant-907294,species-0079,マンサク,マンサク科,野外（国内）,葉,幼虫,Hirano (2014),マンサク Hamamelis japonica（マンサク科）を食草 / 長野県波田町水沢で1995年7月23日に幼虫採集、同年8月7日に羽化したホロタイプ / 葉潜孔（Fig.30）
+hostplant-907295,species-0080,カマツカ,バラ科,野外（国内）,葉,幼虫,Hirano (2014),カマツカ Pourthiaea villosa（バラ科）を食草 / 長野県山形村唐沢で2012年10月20日に幼虫採集、2013年4月29日に羽化したホロタイプ / 葉潜孔（Fig.32）
+hostplant-907296,species-0078,アズキナシ,バラ科,野外（国内）,葉,幼虫,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草 / 長野県梓川村上野で1995年6月10日に幼虫採集、同年6月29日に羽化したホロタイプ / 葉潜孔（Fig.33）
+hostplant-907297,species-0063,シバヤナギ,ヤナギ科,野外（国内）,葉,幼虫,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草 / 長野県阿南町富草で2009年10月11日に幼虫採集、2010年5月19日に羽化したホロタイプ / 葉潜孔（Fig.34）
 hostplant-907298,species-0051,シナノキ,アオイ科,,,,Hirano (2014),シナノキ Tilia japonica（シナノキ科）を食草 / 日本初記録
 hostplant-907299,species-1973,リュウキュウマメガキ,カキノキ科,,,,Nasu (2012),リュウキュウマメガキ Diospyros japonica（カキノキ科）を食草
 hostplant-907301,species-4137,ムニンイヌグス,クスノキ科,文献,葉,幼虫,Hashimoto (2019),"ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 父島のムニンイヌグス（Machilus boninensis）を寄主として記録（Komai 未発表資料、幼虫・蛹の図36・41） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65"
@@ -11078,7 +11078,7 @@ hostplant-907487,species-0039,クサソテツ,コウヤワラビ科,,,,ga-tsushi
 hostplant-907493,species-4539,サトイモ,サトイモ科,,,,ga-tsushin-199-tanahara-1998 p. 408,クワズイモ Alocasia odora（サトイモ科）から幼虫 / サトイモ等も食べる
 hostplant-907618,species-3807,ヤナギ,ヤナギ科,,,,"Sato, Fu & Kawakami (2011)",クスドイゲ Xylosma congesta（ヤナギ科）を食草
 hostplant-907619,species-1597,ノブドウ,ブドウ科,,,,"Kishida, Kudo & Kudo (2014)",エビヅル Vitis ficifolia、ノブドウ Ampelopsis glandulosa を食草
-hostplant-907620,species-0078,ウラジロノキ,バラ科,,,,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草
+hostplant-907620,species-0078,ウラジロノキ,バラ科,野外（国内）,葉,幼虫,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草 / 長野県安曇村大白川のウラジロノキ由来で1991年7月1日および1991年7月3日羽化のパラタイプ / 葉表産卵・潜孔の記載（pp.25–26）
 hostplant-907621,species-0063,ヤナギ,ヤナギ科,,,,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草
 hostplant-907622,species-4137,ヤブニッケイ,クスノキ科,文献,葉,幼虫,Hashimoto (2019),"ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 沖縄島のヤブニッケイ（Cinnamomum yabunikkei）を寄主として記録（Tominaga 未発表資料、幼虫の図37） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65"
 hostplant-907623,species-4139,フトモモ,フトモモ科,野外（国内）,,幼虫,Hashimoto (2019),"ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / フトモモ（Syzygium jambos）から幼虫を採集（Tominaga 未発表資料） / 植物別の摂食部位・野外摂食の直接観察は明記されない / 原報 pp. 63, 65"

@@ -1,0 +1,383 @@
+{
+  "before_sha256": "96774182dc013f43f9cefe6cd9ee368667432ffefaae0c234d097656138103c2",
+  "after_sha256": "69124833b71f736b423443988ad587ab6797c8164cc557c1c9584e03aaf2e3ee",
+  "before_count": 21999,
+  "after_count": 21999,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-907293",
+        "insect_id": "species-0057",
+        "plant_name": "クマシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "クマシデ Carpinus japonica（カバノキ科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-907293",
+        "insect_id": "species-0057",
+        "plant_name": "クマシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Hirano (2014)",
+        "notes": "クマシデ Carpinus japonica（カバノキ科）を食草 / 長野県安曇村大白川で1993年10月16日に幼虫採集、1994年5月30日に羽化したホロタイプ / 葉潜孔（Fig.29）"
+      },
+      "beforeRaw": "hostplant-907293,species-0057,クマシデ,カバノキ科,,,,Hirano (2014),クマシデ Carpinus japonica（カバノキ科）を食草\r\n",
+      "afterRaw": "hostplant-907293,species-0057,クマシデ,カバノキ科,野外（国内）,葉,幼虫,Hirano (2014),クマシデ Carpinus japonica（カバノキ科）を食草 / 長野県安曇村大白川で1993年10月16日に幼虫採集、1994年5月30日に羽化したホロタイプ / 葉潜孔（Fig.29）\r\n",
+      "taxon": {
+        "insect_id": "species-0057",
+        "family": "Nepticulidae",
+        "family_jp": "モグリチビガ科",
+        "subfamily": "Nepticulinae",
+        "subfamily_jp": "モグリチビガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Stigmella",
+        "subgenus": "",
+        "species": "kumashidei",
+        "subspecies": "",
+        "author": "Hirano",
+        "year": "2014",
+        "japanese_name": "クマシデモグリチビガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Stigmella kumashidei Hirano, 2014",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "sourcePage": "19–20,27",
+      "sourceImages": {
+        "/tmp/prey-hirano-res-21.jpg": "d88e36f2ab4117c8d434ac4c9c7b27e75fb03500c71ca3ece90451188cc2672e",
+        "/tmp/prey-tinea23-1-22.png": "38ab068859c256cb41a23e8ea0041797e3ebe777c2b9171f5e19381bf4048f8c",
+        "/tmp/prey-tinea23-1-29.png": "e08ffd3f4a460b06b392eff74303b086e4e025ea7d363c580d21de31f2dad49c"
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907294",
+        "insect_id": "species-0079",
+        "plant_name": "マンサク",
+        "plant_family": "マンサク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "マンサク Hamamelis japonica（マンサク科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-907294",
+        "insect_id": "species-0079",
+        "plant_name": "マンサク",
+        "plant_family": "マンサク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Hirano (2014)",
+        "notes": "マンサク Hamamelis japonica（マンサク科）を食草 / 長野県波田町水沢で1995年7月23日に幼虫採集、同年8月7日に羽化したホロタイプ / 葉潜孔（Fig.30）"
+      },
+      "beforeRaw": "hostplant-907294,species-0079,マンサク,マンサク科,,,,Hirano (2014),マンサク Hamamelis japonica（マンサク科）を食草\r\n",
+      "afterRaw": "hostplant-907294,species-0079,マンサク,マンサク科,野外（国内）,葉,幼虫,Hirano (2014),マンサク Hamamelis japonica（マンサク科）を食草 / 長野県波田町水沢で1995年7月23日に幼虫採集、同年8月7日に羽化したホロタイプ / 葉潜孔（Fig.30）\r\n",
+      "taxon": {
+        "insect_id": "species-0079",
+        "family": "Nepticulidae",
+        "family_jp": "モグリチビガ科",
+        "subfamily": "Nepticulinae",
+        "subfamily_jp": "モグリチビガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Stigmella",
+        "subgenus": "",
+        "species": "hamamelella",
+        "subspecies": "",
+        "author": "Hirano",
+        "year": "2014",
+        "japanese_name": "マンサクモグリチビガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Stigmella hamamelella Hirano, 2014",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "sourcePage": "22,27",
+      "sourceImages": {
+        "/tmp/prey-tinea23-1-24.png": "56dc201d1af804e5e8468b4cbea474d159a2c741effac17ddf48d6c72a17d024",
+        "/tmp/prey-tinea23-1-29.png": "e08ffd3f4a460b06b392eff74303b086e4e025ea7d363c580d21de31f2dad49c"
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907295",
+        "insect_id": "species-0080",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "カマツカ Pourthiaea villosa（バラ科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-907295",
+        "insect_id": "species-0080",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Hirano (2014)",
+        "notes": "カマツカ Pourthiaea villosa（バラ科）を食草 / 長野県山形村唐沢で2012年10月20日に幼虫採集、2013年4月29日に羽化したホロタイプ / 葉潜孔（Fig.32）"
+      },
+      "beforeRaw": "hostplant-907295,species-0080,カマツカ,バラ科,,,,Hirano (2014),カマツカ Pourthiaea villosa（バラ科）を食草\r\n",
+      "afterRaw": "hostplant-907295,species-0080,カマツカ,バラ科,野外（国内）,葉,幼虫,Hirano (2014),カマツカ Pourthiaea villosa（バラ科）を食草 / 長野県山形村唐沢で2012年10月20日に幼虫採集、2013年4月29日に羽化したホロタイプ / 葉潜孔（Fig.32）\r\n",
+      "taxon": {
+        "insect_id": "species-0080",
+        "family": "Nepticulidae",
+        "family_jp": "モグリチビガ科",
+        "subfamily": "Nepticulinae",
+        "subfamily_jp": "モグリチビガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Stigmella",
+        "subgenus": "",
+        "species": "pourthiaeella",
+        "subspecies": "",
+        "author": "Hirano",
+        "year": "2014",
+        "japanese_name": "カマツカモグリチビガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Stigmella pourthiaeella Hirano, 2014",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "sourcePage": "24–25,27",
+      "sourceImages": {
+        "/tmp/prey-tinea23-1-26.png": "37164075fcc2deba9b68f1f33afae4002f99385b34d54362d77898d24e3a7c32",
+        "/tmp/prey-tinea23-1-27.png": "b9e4b4b143e5db67adb63aa90afd75259a04da96e851be0bbff374238d68744b",
+        "/tmp/prey-tinea23-1-29.png": "e08ffd3f4a460b06b392eff74303b086e4e025ea7d363c580d21de31f2dad49c"
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907296",
+        "insect_id": "species-0078",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-907296",
+        "insect_id": "species-0078",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Hirano (2014)",
+        "notes": "アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草 / 長野県梓川村上野で1995年6月10日に幼虫採集、同年6月29日に羽化したホロタイプ / 葉潜孔（Fig.33）"
+      },
+      "beforeRaw": "hostplant-907296,species-0078,アズキナシ,バラ科,,,,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草\r\n",
+      "afterRaw": "hostplant-907296,species-0078,アズキナシ,バラ科,野外（国内）,葉,幼虫,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草 / 長野県梓川村上野で1995年6月10日に幼虫採集、同年6月29日に羽化したホロタイプ / 葉潜孔（Fig.33）\r\n",
+      "taxon": {
+        "insect_id": "species-0078",
+        "family": "Nepticulidae",
+        "family_jp": "モグリチビガ科",
+        "subfamily": "Nepticulinae",
+        "subfamily_jp": "モグリチビガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Stigmella",
+        "subgenus": "",
+        "species": "azukinashii",
+        "subspecies": "",
+        "author": "Hirano",
+        "year": "2014",
+        "japanese_name": "アズキナシモグリチビガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Stigmella azukinashii Hirano, 2014",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "sourcePage": "25–26,27",
+      "sourceImages": {
+        "/tmp/prey-tinea23-1-27.png": "b9e4b4b143e5db67adb63aa90afd75259a04da96e851be0bbff374238d68744b",
+        "/tmp/prey-tinea23-1-28.png": "0d679204300d9c030da44a86c3a84442d2b1fde914a8a1f684bdbe6554559388",
+        "/tmp/prey-tinea23-1-29.png": "e08ffd3f4a460b06b392eff74303b086e4e025ea7d363c580d21de31f2dad49c"
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907297",
+        "insect_id": "species-0063",
+        "plant_name": "シバヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "シバヤナギ Salix japonica（ヤナギ科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-907297",
+        "insect_id": "species-0063",
+        "plant_name": "シバヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Hirano (2014)",
+        "notes": "シバヤナギ Salix japonica（ヤナギ科）を食草 / 長野県阿南町富草で2009年10月11日に幼虫採集、2010年5月19日に羽化したホロタイプ / 葉潜孔（Fig.34）"
+      },
+      "beforeRaw": "hostplant-907297,species-0063,シバヤナギ,ヤナギ科,,,,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草\r\n",
+      "afterRaw": "hostplant-907297,species-0063,シバヤナギ,ヤナギ科,野外（国内）,葉,幼虫,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草 / 長野県阿南町富草で2009年10月11日に幼虫採集、2010年5月19日に羽化したホロタイプ / 葉潜孔（Fig.34）\r\n",
+      "taxon": {
+        "insect_id": "species-0063",
+        "family": "Nepticulidae",
+        "family_jp": "モグリチビガ科",
+        "subfamily": "Nepticulinae",
+        "subfamily_jp": "モグリチビガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Stigmella",
+        "subgenus": "",
+        "species": "tenryuensis",
+        "subspecies": "",
+        "author": "Hirano",
+        "year": "2014",
+        "japanese_name": "テンリュウモグリチビガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Stigmella tenryuensis Hirano, 2014",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "sourcePage": "26–27",
+      "sourceImages": {
+        "/tmp/prey-tinea23-1-28.png": "0d679204300d9c030da44a86c3a84442d2b1fde914a8a1f684bdbe6554559388",
+        "/tmp/prey-tinea23-1-29.png": "e08ffd3f4a460b06b392eff74303b086e4e025ea7d363c580d21de31f2dad49c"
+      }
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907620",
+        "insect_id": "species-0078",
+        "plant_name": "ウラジロノキ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Hirano (2014)",
+        "notes": "アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-907620",
+        "insect_id": "species-0078",
+        "plant_name": "ウラジロノキ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Hirano (2014)",
+        "notes": "アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草 / 長野県安曇村大白川のウラジロノキ由来で1991年7月1日および1991年7月3日羽化のパラタイプ / 葉表産卵・潜孔の記載（pp.25–26）"
+      },
+      "beforeRaw": "hostplant-907620,species-0078,ウラジロノキ,バラ科,,,,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草\r\n",
+      "afterRaw": "hostplant-907620,species-0078,ウラジロノキ,バラ科,野外（国内）,葉,幼虫,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草 / 長野県安曇村大白川のウラジロノキ由来で1991年7月1日および1991年7月3日羽化のパラタイプ / 葉表産卵・潜孔の記載（pp.25–26）\r\n",
+      "taxon": {
+        "insect_id": "species-0078",
+        "family": "Nepticulidae",
+        "family_jp": "モグリチビガ科",
+        "subfamily": "Nepticulinae",
+        "subfamily_jp": "モグリチビガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Stigmella",
+        "subgenus": "",
+        "species": "azukinashii",
+        "subspecies": "",
+        "author": "Hirano",
+        "year": "2014",
+        "japanese_name": "アズキナシモグリチビガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Stigmella azukinashii Hirano, 2014",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": ""
+      },
+      "sourcePage": "25–26",
+      "sourceImages": {
+        "/tmp/prey-tinea23-1-27.png": "b9e4b4b143e5db67adb63aa90afd75259a04da96e851be0bbff374238d68744b",
+        "/tmp/prey-tinea23-1-28.png": "0d679204300d9c030da44a86c3a84442d2b1fde914a8a1f684bdbe6554559388"
+      }
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-907298",
+      "insect_id": "species-0051",
+      "plant_name": "シナノキ",
+      "plant_family": "アオイ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "Hirano (2014)",
+      "notes": "シナノキ Tilia japonica（シナノキ科）を食草 / 日本初記録"
+    },
+    {
+      "record_id": "hostplant-907621",
+      "insect_id": "species-0063",
+      "plant_name": "ヤナギ",
+      "plant_family": "ヤナギ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "Hirano (2014)",
+      "notes": "シバヤナギ Salix japonica（ヤナギ科）を食草"
+    },
+    {
+      "record_id": "host-regional-yagi-2017-kyushu-leafminers-0078-field",
+      "insect_id": "species-0078",
+      "plant_name": "ウラジロノキ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yagi-2017-kyushu-leafminers p. 727",
+      "notes": "大分県日田市の釈迦岳 / 2015年8月22日に幼樹から幼虫を採集し、翌年4月11日に雄1頭と雌1頭が羽化した / 寄主の学名は Aria japonica"
+    },
+    {
+      "record_id": "host-regional-yagi-2017-kyushu-leafminers-0080-field",
+      "insect_id": "species-0080",
+      "plant_name": "カマツカ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yagi-2017-kyushu-leafminers pp. 727-728",
+      "notes": "福岡県添田町英彦山 / 2014年10月23日に採集した幼虫から、翌年3月25日に雌1頭が羽化した"
+    }
+  ],
+  "source": "Hirano 2014 Tinea 23(1):19–32, Japanese voucher rearing/leaf mines, source original printed pages 19–28",
+  "historical_citation_sha256": "e697ecda5efe9b8c40745e889108640fd07f0aec14e9c0a5da361478b8ae4ded"
+}

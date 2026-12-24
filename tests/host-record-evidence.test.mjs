@@ -1,3 +1,4 @@
+import {hirano2014Leaf6Fixture} from './helpers/hirano2014-leaf6-successor.mjs';
 import {hostRole13Fixture} from './helpers/host-role13-successor.mjs';
 import {butterflyPlant6Fixture} from './helpers/butterfly-plant6-successor.mjs';
 import {sugiSauris5Fixture} from './helpers/sugi-sauris5-successor.mjs';
@@ -290,6 +291,17 @@ test('all retained normalized host records preserve source metadata instead of f
     corrected.add(id);coleoRole9BlankIds.add(id);
   }
   assert.deepEqual(coleoRole9BlankIds,new Set(['hostplant-901903','hostplant-901904','hostplant-901905','hostplant-901906','hostplant-901915','hostplant-901916','hostplant-901917','hostplant-901948','hostplant-901949']));
+  const hiranoBlankIds=new Set();
+  for(const z of hirano2014Leaf6Fixture.changes){
+    const id=z.before.record_id;
+    const {__recordIndex,...actual}=currentRows.get(id);
+    assert.deepEqual(actual,z.after,id);
+    assert.equal(z.before.observation_type,'',id);
+    assert.equal(z.after.observation_type,'野外（国内）',id);
+    assert.ok(records.has(id)&&!corrected.has(id),id);
+    corrected.add(id);hiranoBlankIds.add(id);
+  }
+  assert.deepEqual(hiranoBlankIds,new Set(['hostplant-907293','hostplant-907294','hostplant-907295','hostplant-907296','hostplant-907297','hostplant-907620']));
   const archivedBlankCount=archived.changes.length+2+aliasBlankIds.size;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');
