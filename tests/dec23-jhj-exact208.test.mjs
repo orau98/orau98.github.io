@@ -1,3 +1,4 @@
+import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {projectCondition4} from './helpers/condition4-successor.mjs';
 import {projectPreyResidual9} from './helpers/prey-residual9-successor.mjs';
 import {projectPages126Rows} from './helpers/pages126-successor.mjs';
@@ -15,7 +16,7 @@ const sha='2a556dfeacbaccfb78b8a2c26e479a79637c726740ec71bbd60fabeeefd6b7b5';
 const read=name=>toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
 const atoms=v=>String(v||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean);
 function verify(rows,getLink=getSourceLink){
-  rows=projectCondition4(rows,'jhj208');
+  rows=projectCondition4(rows.map(r=>r.record_id==='hostplant-905950'?r:projectJhj22Predecessor(r)),'jhj208');
   rows=projectPages126Rows(rows,getLink);
   rows=projectToPriorJhj208(projectCondition8(rows,'jhj208'));
   const byId=new Map(rows.map(r=>[r.record_id,r]));

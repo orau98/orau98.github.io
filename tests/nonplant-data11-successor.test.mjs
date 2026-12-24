@@ -1,3 +1,4 @@
+import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 // tests/nonplant-data11-successor.test.mjs (draft; no repo writes)
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -19,7 +20,7 @@ test('all 11 independent corrections remain exact; public normalized mirror and 
  assert.equal(fixture.rows.length,11);
  assert.equal(fixture.hold.length,1);
  for(const {before,after,changedFields} of fixture.rows){
-   assert.deepEqual(byId.get(after.record_id),after);
+   assert.deepEqual(after.record_id==='hostplant-905950'?projectJhj22Predecessor(byId.get(after.record_id)):byId.get(after.record_id),after);
    assert.deepEqual(Object.keys(before),Object.keys(after));
    assert.deepEqual(Object.keys(before).filter(k=>before[k]!==after[k]),changedFields);
    for(const field of ['record_id','insect_id','plant_name','plant_family','reference']) assert.equal(after[field],before[field]);
