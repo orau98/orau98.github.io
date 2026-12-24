@@ -673,6 +673,18 @@ export function butterflyNoteHistory(rows) {
 }
 
 
+function sourceScope2H072() {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/c-sourcescope2-original-2026-12-25.json',import.meta.url));
+  assert.equal(sha(raw),'d6b60af727099711577aa071b6d2adf92bcbf0bdcd4c9270bd55a59d720460ff','SourceScope2 exact ledger changed');
+  const {changes,retained}=JSON.parse(raw);
+  assert.equal(changes.length,2);
+  assert.equal(retained.length,1);
+  const c=changes.find(z=>z.id==='note-20260508-hostecology-024');
+  assert.ok(c&&c.before.record_id===c.after.record_id&&c.after.insect_id==='species-H072');
+  assert.deepEqual(Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]),['content']);
+  return c;
+}
+
 // The 198 source-6 records are a full July transaction. A canonical host
 // merge alone does not prove that their notes are an intact successor.
 export function assertSource6NotePopulation(rows) {
@@ -680,7 +692,10 @@ export function assertSource6NotePopulation(rows) {
   assert.equal(notes.size, 198, 'Source6 duplicate or missing note');
   const fingerprint = population(notes);
   if (fingerprint === '8b9e2d8bf3da44e7d2af7601f661b225a0dcc7447b88a070b7c7130b5ce7d98c') return;
-  assert.equal(fingerprint, '59c6c94b239c03201bfde9886dd9a076f84256ad849120717a1b5fff16d07cf4',
+  const c=sourceScope2H072();
+  assert.deepEqual(notes.get(c.id),c.after,'Source6 notes drifted or exact future original-evidence row rolled back');
+  notes.set(c.id,c.before);
+  assert.equal(population(notes), '59c6c94b239c03201bfde9886dd9a076f84256ad849120717a1b5fff16d07cf4',
     'Source6 notes drifted or mix July and December rows');
 }
 
@@ -694,6 +709,12 @@ export function kanagawaNoteHistory(rows) {
     assert.ok(!notes.has(record_id), 'Duplicate Kanagawa note ' + record_id);
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
+  const c=sourceScope2H072();
+  assert.ok(selected.has(c.id));
+  const applied=encode(notes.get(c.id)||{})===encode(c.after);
+  if(applied) notes.set(c.id,c.before);
   const scope=sourceScope24History(notes,selected,1,'Kanagawa');
-  return scope.publish(verifyBatch('kh281', entries, beforeKanagawaClarifications(scope.previous, true)));
+  const stage=scope.publish(verifyBatch('kh281', entries, beforeKanagawaClarifications(scope.previous, true)));
+  if(applied){assert.deepEqual(stage.approved.get(c.id),c.before,c.id);stage.approved.set(c.id,c.after);}
+  return stage;
 }
