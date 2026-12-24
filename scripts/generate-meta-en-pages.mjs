@@ -1,3 +1,4 @@
+import { getRetainedPlantMetaSlug } from './lib/plantMetaSlugHistory.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { formatInsectScientificNameHTML, getPreviousInsectMetaSlug, getPreviousInsectRouteNames, getReservedInsectRouteOwner, insectHeadingName, splitInsectScientificName } from '../src/utils/insectScientificName.js';
@@ -527,8 +528,10 @@ function buildPlantRecordMap(hostPlantsMap, plantDetails, ylistLite, additionalP
       const canonical = aliasToCanonical[plantName] || aliasToCanonical[normalized] || normalized;
       const detail = normalizePlantDetail(canonical, plantDetails);
       const scientificSlug = slugifyScientificLabel(detail?.scientificName || canonical);
-      const fileBase = scientificSlug || createSafeFileName(canonical);
+      const retainedSlug = getRetainedPlantMetaSlug(canonical);
+      const fileBase = retainedSlug || scientificSlug || createSafeFileName(canonical);
       const slug = createUniqueSlug(fileBase, usedSlugs, `plant-${usedSlugs.size + 1}`);
+      if (retainedSlug && slug !== retainedSlug) throw new Error(`[meta-en] retained plant metadata filename conflicts: ${canonical} -> ${retainedSlug}`);
       plantRecords.set(canonical, {
         canonicalName: canonical,
         detail,
