@@ -238,7 +238,7 @@ plant-profile-000236,イワショウブ,Triantha japonica,チシマゼキショ�
 plant-profile-000237,チシマゼキショウ,Tofieldia coccinea,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,5～12cm,,南千島・北海道（北部～中部）、朝鮮半島（北部）・中国（北部）・モンゴル・シベリア・サハリン・千島・カムチャツカ・アリューシャン・アラスカ・カナダ・グリーンランドに広く分布,高山帯や寒地に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser
 plant-profile-000238,ヒメイワショウブ,Tofieldia okuboi,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,6～17cm,7～8月,南千島・北海道・本州（北部～中部）に分布する,亜高山帯に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000239,ヤシュウハナゼキショウ,Tofieldia furusei,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,13.5-34.5cm,,日本特産で、本州（栃木県・愛知県東部・和歌山県南部）に分布する,渓流沿いや山中の岩に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser
-plant-profile-000240,カラフトグワイ,Sagittaria natans,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,,,湖沼や河川に生育する浮葉性の多年草,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000240,カラフトグワイ,Sagittaria natans,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,7～8月,北海道、ユーラシアの亜寒帯に分布する,湖沼や河川に生育する浮葉性の多年草,,,93;94,日本の野生植物 第1巻,47;48,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000241,ヘラオモダカ,Alisma canaliculatum,オモダカ科,ALISMATACEAE,サジオモダカ属,Alisma,多年草,,,北海道～琉球、朝鮮半島・中国に分布する,水田、湿地、湖沼やため池の浅水域に生える抽水性の多年草,ホソバヘラオモダカ,ホソバヘラオモダカはヘラオモダカに比べ、葉身が長さ8～20 cm、幅3～10 mmと細く、葯が紫褐色である。,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-000242,ウリカワ,Sagittaria pygmaea,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,7～9月,本州～琉球、東アジアの温帯～亜熱帯に分布する,水田や湿地に生える抽水性～沈水性の多年草,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser
 plant-profile-000243,サジオモダカ,Alisma plantago-aquatica,オモダカ科,ALISMATACEAE,サジオモダカ属,Alisma,多年草,,7～9月,北海道～本州中部、東アジアに分布する,湖沼やため池の浅水域、水田、水路に生える抽水性の多年草,,,92;93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -246,7 +246,7 @@ plant-profile-000244,トウゴクヘラオモダカ,Alisma rariflorum,オモダ�
 plant-profile-000245,マルバオモダカ,Caldesia parnassiifolia,オモダカ科,ALISMATACEAE,マルバオモダカ属,Caldesia,,,7～9月,北海道南部～九州、ユーラシア・アフリカ・オーストラリアの温帯～熱帯に分布する,,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser
 plant-profile-000246,クワイ,Sagittaria trifolia 'Caerulea',オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,,,,オモダカ,クワイはオモダカに似るが、走出枝の先端に大型の塊茎ができる。,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-000247,アギナシ,Sagittaria aginashi,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,,北海道～九州、朝鮮半島に分布する,水田、ため池、湿地に生える抽水性の多年草,,,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
-plant-profile-000248,オオカナダモ,Egeria densa,トチカガミ科,HYDROCHARITACEAE,オオカナダモ属,Egeria,多年草,,,,湖沼や河川、ため池、水路に生える沈水性の多年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
+plant-profile-000248,オオカナダモ,Egeria densa,トチカガミ科,HYDROCHARITACEAE,オオカナダモ属,Egeria,多年草,,6～10月,ブラジル南部からアルゼンチン北部の原産で、北アメリカ・ヨーロッパ・アジア・アフリカ・オセアニアに広く移入している。雄株のみが本州～沖縄に生育している,湖沼や河川、ため池、水路に生える沈水性の多年草,,,95;96,日本の野生植物 第1巻,48;49,macOS Vision OCR + rule parser
 plant-profile-000249,オモダカ,Sagittaria trifolia,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,20-80cm,,北海道～琉球、アジア～東ヨーロッパの温帯～熱帯に分布する,水田や水路、ため池、湿地に生える抽水性の多年草,,,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
 plant-profile-000250,スブタ,Blyxa echinosperma,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,,本州～琉球、アジア・オーストラリアに分布する,ため池や水田、水路に生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
 plant-profile-000251,セトヤナギスブタ,Blyxa alternifolia,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,,,ため池や水田、水路に生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
@@ -271,7 +271,7 @@ plant-profile-000269,イバラモ,Najas marina,トチカガミ科,HYDROCHARITACE
 plant-profile-000270,コウガイモ,Vallisneria denseserrulata,トチカガミ科,HYDROCHARITACEAE,セキショウモ属,Vallisneria,,,,本州～九州、中国に分布する,,,,99,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser
 plant-profile-000271,セキショウモ,Vallisneria natans,トチカガミ科,HYDROCHARITACEAE,セキショウモ属,Vallisneria,多年草,,,,,,,99,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser
 plant-profile-000272,ホッスモ,Najas graminea,トチカガミ科,HYDROCHARITACEAE,イバラモ属,Najas,一年草,,7～9月,北海道～琉球、アジア・オーストラリア・ヨーロッパ・アフリカの温帯～熱帯に分布、北アメリカに移入分布する,湖沼やため池、水田に生える一年草,,,98,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000273,ホロムイソウ,Scheuchzeria palustris,ホロムイソウ科,SCHEUCHZERIACEAE,ホロムイソウ属,Scheuchzeria,,,,,湿原、特にミズゴケの発達する高層湿原に生える多年草,,,99;100,日本の野生植物 第1巻,50;51,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000273,ホロムイソウ,Scheuchzeria palustris,ホロムイソウ科,SCHEUCHZERIACEAE,ホロムイソウ属,Scheuchzeria,多年草,,,北海道～本州中部（南限は京都府深泥池）、北半球の高層湿原に広く分布する,湿原、特にミズゴケの発達する高層湿原に生える多年草,,,99;100,日本の野生植物 第1巻,50;51,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000274,ムサシモ,Najas ancistrocarpa,トチカガミ科,HYDROCHARITACEAE,イバラモ属,Najas,一年草,,7～9月,,湖沼やため池、水田に生える一年草,,,98,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000275,リュウキュウスガモ,Thalassia hemprichii,トチカガミ科,HYDROCHARITACEAE,リュウキュウスガモ属,Thalassia,多年草,,8～12月,奄美・琉球、インド洋～西太平洋の熱帯～亜熱帯に分布する,浅い海底の砂利～砂に生える多年草,,,99,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser
 plant-profile-000276,シバナ,Triglochin asiatica,シバナ科,JUNCAGINACEAE,シバナ属,Triglochin,多年草,15～50cm,5～10月,北海道～九州、および北半球の温帯域に広く分布する,河口や干潟の縁にある塩分を含む湿地に生える,,,100,日本の野生植物 第1巻,51,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正

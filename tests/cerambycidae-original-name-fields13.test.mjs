@@ -1,3 +1,4 @@
+import {projectBoundary3ToPriorCsv} from './helpers/plantBoundary3History.mjs';
 import {projectAceram13Predecessor} from '../scripts/lib/aceram13History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -27,7 +28,11 @@ test('13 original longhorn name-component corrections keep all raw linked rows, 
  // The sealed evidence fixture describes the original isolated audit tree; the current verified base has independently released source edits.
  const currentVerifiedNonTargetSha256 = {"normalized_data/hostplants.csv": "edc914fb5e8e211fa5574e62a1a56366c336551acded6971fc538820800d689c", "public/hostplants.csv": "edc914fb5e8e211fa5574e62a1a56366c336551acded6971fc538820800d689c", "normalized_data/general_notes.csv": "243040b642d1a27620078dac1141398c34c57d5b9c07a4d1cb31c7cbab640025", "public/general_notes.csv": "243040b642d1a27620078dac1141398c34c57d5b9c07a4d1cb31c7cbab640025", "normalized_data/plant_profiles.csv": "57f4c1e5ad9c36e4e4e27d18dde5aee489db941a72b098a3ec8f46248c399d2c"};
  assert.deepEqual(Object.keys(currentVerifiedNonTargetSha256).sort(),Object.keys(fixture.non_target_raw_sha256).sort());
- for(const [path,hex] of Object.entries(currentVerifiedNonTargetSha256))assert.equal(createHash('sha256').update(read('../'+path)).digest('hex'),hex,path);
+ for(const [path,hex] of Object.entries(currentVerifiedNonTargetSha256)){
+  const raw=read('../'+path);
+  const prior=path==='normalized_data/plant_profiles.csv'?projectBoundary3ToPriorCsv(raw):raw;
+  assert.equal(createHash('sha256').update(prior).digest('hex'),hex,path);
+ }
  const jezo=by.get('species-23070');assert.equal(jezo.species,'nubilis');assert.equal(jezo.author,'Matsushita');
  assert.equal(by.get('species-21976').author,'(Bates)');
  assert.equal(by.get('species-21892').scientific_name,'Poecilium albicinctum (Bates, 1873)');
