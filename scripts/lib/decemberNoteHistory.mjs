@@ -437,6 +437,7 @@ export function notesBeforeSupplement(notes) {
 const longhornPageLedgers = [
   ['longhorn-page-batch1-original-2026-12-24.json', 'af990d9f2b055e7ee40b78dfeff8c0d6dfa22d225ddb5bca84ea78ee2f8faa78', 108],
   ['longhorn-page-batch2-original-2026-12-24.json', 'b2087e6964cf9beadc72d7bc36278580f114d91ea423181613c9fe6bc056eb1c', 108],
+  ['longhorn-page-batch3-original-2026-12-24.json', '2bfa2915736e9bea1e491cbe5b7a114d1b2d995ce68bbff19f6d58a20927898c', 107],
 ];
 function restoreLonghornPageHistory(notes) {
   const approved = [];
