@@ -87,6 +87,12 @@ export const buildNormalizedEntriesCached = (imageNames, imageExtensions) => {
   return cachedEntries;
 };
 
+// 同一の種ページに掲載する、亜種まで確認した別カット。
+const additionalPhotos = new Map([
+  ['コヨツメアオシャク', 'コヨツメアオシャク_nympha'],
+  ['クロスジキリガ', 'クロスジキリガ_amamiensis'],
+]);
+
 export const buildInsectImageBaseCandidates = (insect, mappedFilename) => {
   if (!insect) return [];
   const nameJp = insect.name || insect.japaneseName || '';
@@ -100,13 +106,17 @@ export const buildInsectImageBaseCandidates = (insect, mappedFilename) => {
     insect.other_names,
     insect.synonyms,
   ]);
+  // 亜種の旧和名が種名だけの場合、別亜種の画像を前方一致で拾わない。
+  const speciesName = nameJp.match(/^(.+?)\s+\S+亜種$/u)?.[1];
   return uniqueNonEmpty([
     insect.scientificFilename,
     mappedFilename,
     safeFromSci,
     safeWithSpaces,
     nameJp,
-    ...aliasCandidates.flatMap((alias) => [alias, ...buildScientificFilenameAliases(alias)]),
+    additionalPhotos.get(nameJp),
+    ...aliasCandidates.filter((alias) => alias !== speciesName)
+      .flatMap((alias) => [alias, ...buildScientificFilenameAliases(alias)]),
   ]);
 };
 
@@ -164,7 +174,14 @@ const getEntryLookup = (normalizedEntries) => {
 const findByPrefix = (sorted, prefix) => {
   if (!prefix) return null;
   const idx = lowerBound(sorted, prefix);
-  if (idx < sorted.length && sorted[idx].key.startsWith(prefix)) return sorted[idx].name;
+  const japanese = /[ァ-ヺ一-龠]/u.test(prefix);
+  for (let i = idx; i < sorted.length && sorted[i].key.startsWith(prefix); i++) {
+    // カバマダラとカバマダラヨトウなど、別種の和名を前方一致で拾わない。
+    const suffix = sorted[i].key.slice(prefix.length);
+    if (!japanese || /^(?:\d+|[一-龠々ヶぁ-んァ-ヺ・]+亜種(?:_?\d+)?)$/u.test(suffix)) {
+      return sorted[i].name;
+    }
+  }
   return null;
 };
 

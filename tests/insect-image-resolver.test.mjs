@@ -82,6 +82,24 @@ test('resolveImageBaseCandidates resolves Japanese image names with subspecies s
   );
 });
 
+test('Japanese prefixes exclude other species while keeping numbered images', () => {
+  const imageNames = new Set(['カバマダラヨトウ', 'イガブチヒゲハナカミキリ', 'ホシミスジエダシャク', 'オビガ_2']);
+  const normalizedEntries = buildNormalizedEntries(imageNames);
+  const options = { imageNames, normalizedEntries, includeUnresolved: false };
+  assert.deepEqual(resolveImageBaseCandidates(['カバマダラ', 'イガ', 'ホシミスジ'], options), []);
+  assert.deepEqual(resolveImageBaseCandidates(['オビガ'], options), ['オビガ_2']);
+});
+
+test('a species alias cannot give another subspecies the Okinawa photo', () => {
+  const imageNames = new Set(['アヤモンチビカミキリ沖縄亜種']);
+  const options = { imageNames, normalizedEntries: buildNormalizedEntries(imageNames), includeUnresolved: false };
+  const resolve = (name) => resolveImageBaseCandidates(buildInsectImageBaseCandidates({
+    name, oldJapaneseName: 'アヤモンチビカミキリ',
+  }), options);
+  assert.deepEqual(resolve('アヤモンチビカミキリ 基亜種'), []);
+  assert.deepEqual(resolve('アヤモンチビカミキリ 沖縄亜種'), [...imageNames]);
+});
+
 test('resolveImageBaseCandidates prefers exact matches over prefix-extended entries', () => {
   // 索引順に依存せず、完全一致（アゲハ）が接頭辞一致（アゲハ_2）より優先されること
   const imageNames = new Set(['アゲハ_2', 'アゲハ']);
