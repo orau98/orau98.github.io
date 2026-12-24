@@ -1,6 +1,22 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "takizawa-2005-psylliodes",
+    "title": "A revision of the genus Psylliodes Latreille in Japan (Chrysomelidae: Alticinae)",
+    "authors": [
+      "Haruo Takizawa"
+    ],
+    "year": "2005",
+    "journal": "Insecta Matsumurana, New Series",
+    "volume": "62",
+    "pages": "175-185",
+    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/10529/11/Takizawa-1.pdf#page=2",
+    "pageLinks": {
+      "p. 182": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/10529/11/Takizawa-1.pdf#page=9"
+    },
+    "type": "article"
+  },
+  {
     "key": "takei-1916-galerucella-lineatipes",
     "type": "article",
     "title": "余の採集に係る新種に就きて（承前）",

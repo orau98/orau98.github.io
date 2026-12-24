@@ -1,0 +1,95 @@
+{
+  "before_sha256": "91020c0f953d1f5fbe83cb937ab8eb61ad6d881186c59f2d57f6877216c1d913",
+  "after_sha256": "5c0913a562d0a4f6a44a6f7f7ad86c703f4eca16a65c096c58844b9cbf7a443d",
+  "before_count": 21998,
+  "after_count": 21999,
+  "additions": [
+    {
+      "candidate": {
+        "record_id": "host-takizawa2005-chujoe-001",
+        "insect_id": "species-H202",
+        "plant_name": "ミツバコンロンソウ",
+        "plant_family": "アブラナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "成虫",
+        "reference": "takizawa-2005-psylliodes p. 182",
+        "notes": "岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし"
+      },
+      "candidateRaw": "host-takizawa2005-chujoe-001,species-H202,ミツバコンロンソウ,アブラナ科,野外（国内）,,成虫,takizawa-2005-psylliodes p. 182,岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし\r\n",
+      "retainedSameTaxon": [],
+      "source_pages": {
+        "p175/pdf2": "70b083dd8f0ee977d76748108382679a2e5f5312137ec9929fc8a3e7dda4322a",
+        "p181/pdf8": "7bc37195a010cc1b541b9318ba17d58d6b03a1d36e8670fd6732b1d4190faf9a",
+        "p182/pdf9": "1d40920274fddb1dbf59b85a8735323385f737c34864fc968c4e90cc3ed1fd27"
+      }
+    }
+  ],
+  "bibliography": {
+    "key": "takizawa-2005-psylliodes",
+    "title": "A revision of the genus Psylliodes Latreille in Japan (Chrysomelidae: Alticinae)",
+    "authors": [
+      "Haruo Takizawa"
+    ],
+    "year": "2005",
+    "journal": "Insecta Matsumurana, New Series",
+    "volume": "62",
+    "pages": "175-185",
+    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/10529/11/Takizawa-1.pdf#page=2",
+    "pageLinks": {
+      "p. 182": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/10529/11/Takizawa-1.pdf#page=9"
+    },
+    "type": "article"
+  },
+  "bib_before_sha256": "0b1ec76456ac1fbce4016aea958aed948fb1d0513ce805685a448d910087279b",
+  "bib_after_sha256": "c825bd7d96c9e10094857d6b268784d667ea87f81eb31fea21bad854408e3329",
+  "protected_taxa": [
+    {
+      "insect_id": "species-H202",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Psylliodes",
+      "subgenus": "Psylliodes",
+      "species": "chujoe",
+      "subspecies": "",
+      "author": "Madar",
+      "year": "1960",
+      "japanese_name": "チュウジョウナガスネトビハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Psylliodes (Psylliodes) chujoe Madar, 1960",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    }
+  ],
+  "protected_profiles": [
+    {
+      "profile_id": "plant-profile-002859",
+      "plant_name": "ミツバコンロンソウ",
+      "scientific_name": "Cardamine anemonoides",
+      "family": "アブラナ科",
+      "family_latin": "BRASSICACEAE",
+      "genus_jp": "タネツケバナ属",
+      "genus_scientific": "Cardamine",
+      "habit": "多年草",
+      "height": "5～25cm",
+      "flower_period": "4～5月",
+      "distribution": "本州（関東地方以西）～九州に分布する",
+      "habitat": "山地の林下に生える多年草",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "145",
+      "source": "日本の野生植物 第2巻",
+      "page": "73",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    }
+  ],
+  "source_scope": "Original p181/182, exact heading and adult feeding at Kagamino-mati, no organ; Family + D independent visuals. Current zero existing H202 associations and zero current same plant associations. Parent approval pending.",
+  "approval": "Root independent page images and exact production zero associations, approved separate addition after Nothomiza official pin."
+}
