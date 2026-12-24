@@ -1,9 +1,10 @@
+import {projectStdIHeterolochaOcr1PriorCsv} from './stdI-heterolocha-ocr1-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';import {parseCsv,toObjects} from '../../scripts/lib/csvQuality.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const bytes=fs.readFileSync(new URL('../../data/source_audits/standard-I-heterolocha3-original-2026-12-24.json',import.meta.url));assert.equal(sha(bytes),'271a8a76395515ec8c1ff602b1ff7ab35dd79628467ac652238832157637f46d');
 export const stdIHeterolocha3Fixture=JSON.parse(bytes);const f=stdIHeterolocha3Fixture;
 export function projectStdIHeterolocha3PriorCsv(input){
- let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;assert.equal(sha(raw),f.after_sha256);
+ let raw=projectStdIHeterolochaOcr1PriorCsv(input);assert.equal(sha(raw),f.after_sha256);
  const rr=toObjects(parseCsv(raw)).map(({__recordIndex,...x})=>x),m=new Map(rr.map(z=>[z.record_id,z]));assert.equal(rr.length,m.size);assert.equal(rr.length,f.after_count);
  const chunks=raw.match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);
  for(const z of f.candidates){

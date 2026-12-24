@@ -1,0 +1,142 @@
+{
+  "before_count": 21994,
+  "after_count": 21994,
+  "before_sha256": "12a146a42f1ab98e3e6b0c57e1ede5d821c0b8a54341996e35a8eb2a528c09b7",
+  "after_sha256": "48df0fa201eabe4bb696bc473b9695c1343d58ccb6556b15d31da6ada23b2e26",
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0778",
+        "insect_id": "species-3857",
+        "plant_name": "ツクバネウツギ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-B1B6-0778",
+        "insect_id": "species-3857",
+        "plant_name": "ツキヌキニンドウ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0778,species-3857,ツクバネウツギ,スイカズラ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "afterRaw": "hostplant-B1B6-0778,species-3857,ツキヌキニンドウ,スイカズラ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "page": 196,
+      "image": {
+        "path": "/tmp/cI/p-044.jpg",
+        "sha256": "ded03da59b7b160c0fecf9a4093a39e4564dc75b09e416f5822afe7fc70e8045"
+      },
+      "evidence": "ウラベニエダシャク Heterolocha aristonaria の寄主植物欄 キンギンボク、スイカズラ、ツキヌキニンドウ、ハマニンドウ（以上スイカズラ科）。現行ツクバネウツギはベニスジエダシャクの真正寄主で、#0774を保持。"
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-904150",
+      "insect_id": "species-3857",
+      "plant_name": "クサギ",
+      "plant_family": "シソ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904151",
+      "insect_id": "species-3857",
+      "plant_name": "リョウブ",
+      "plant_family": "リョウブ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904152",
+      "insect_id": "species-3857",
+      "plant_name": "フジ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904153",
+      "insect_id": "species-3857",
+      "plant_name": "セイヨウリンゴ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904154",
+      "insect_id": "species-3857",
+      "plant_name": "サザンカ",
+      "plant_family": "ツバキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0774",
+      "insect_id": "species-3855",
+      "plant_name": "ツクバネウツギ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0776",
+      "insect_id": "species-3857",
+      "plant_name": "キンギンボク",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0777",
+      "insect_id": "species-3857",
+      "plant_name": "スイカズラ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0779",
+      "insect_id": "species-3857",
+      "plant_name": "ハマニンドウ",
+      "plant_family": "スイカズラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    }
+  ],
+  "scope": "Single exact source OCR repair. Existing plant profiles and all independent records retained. No inferred part/role/stage."
+}
