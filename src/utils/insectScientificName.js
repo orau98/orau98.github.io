@@ -216,6 +216,8 @@ const previousTaxonRoutes = {
   'species-21569': { names: ['キイロフタスジノメイガ'] },
   // Original-image nomenclature corrections: preserve technical publication URLs,
   // not additional taxonomic synonyms or changed species identities.
+  'species-0228': { metaSlug: 'dryadaula-trapezoides-meyrick-1935-comb-nov' },
+  'species-0305': { metaSlug: 'autochthonus-namhaensis-ponomarenko-park-1996-comb-nov' },
   'species-0055': { metaSlug: 'stigmella-sakhalinella' },
   'species-1629': { metaSlug: 'cossus-insularis-staudinger-1892' },
   'species-2936': { metaSlug: 'calamotropha-atkinsoni-zeeler-1863' },

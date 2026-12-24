@@ -1,0 +1,81 @@
+{
+  "changes": [
+    {
+      "id": "hostplant-912052",
+      "before": {
+        "record_id": "hostplant-912052",
+        "insect_id": "species-22684",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(ドイカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-912052",
+        "insect_id": "species-22684",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "日本産カミキリムシ p. 625 の当該亜種の寄主植物欄および p. 744 の寄主植物一覧に記載 / 個別記録の発育段階・部位・観察条件は未記載"
+      },
+      "source_note_proposal": "日本産カミキリムシ p. 625 の当該亜種の寄主植物欄および p. 744 の寄主植物一覧に記載。個別記録の発育段階・部位・観察条件は未記載。",
+      "evidence": {
+        "source": "日本産カミキリムシ",
+        "pages": [
+          "625",
+          "744"
+        ],
+        "image_sha256": [
+          "c1dce84a1e8609fd851c0418e70ff4ff0f832eb2e238142b33978e50957e6f68",
+          "171e5f66549a52d8e60784995a8a45bd389df8dabcce05fae36949fa88ab060e"
+        ],
+        "scope": "Named subspecies specifically listed in original source, not copied nominal-subspecies evidence. Existing stage field is retained separately; individual source stage not specified."
+      }
+    },
+    {
+      "id": "hostplant-912062",
+      "before": {
+        "record_id": "hostplant-912062",
+        "insect_id": "species-22686",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "基亜種(ドイカミキリ)のデータに基づく"
+      },
+      "after": {
+        "record_id": "hostplant-912062",
+        "insect_id": "species-22686",
+        "plant_name": "カラスザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": "日本産カミキリムシ p. 625 の当該亜種の寄主植物欄および p. 744 の寄主植物一覧に記載 / 個別記録の発育段階・部位・観察条件は未記載"
+      },
+      "source_note_proposal": "日本産カミキリムシ p. 625 の当該亜種の寄主植物欄および p. 744 の寄主植物一覧に記載。個別記録の発育段階・部位・観察条件は未記載。",
+      "evidence": {
+        "source": "日本産カミキリムシ",
+        "pages": [
+          "625",
+          "744"
+        ],
+        "image_sha256": [
+          "c1dce84a1e8609fd851c0418e70ff4ff0f832eb2e238142b33978e50957e6f68",
+          "171e5f66549a52d8e60784995a8a45bd389df8dabcce05fae36949fa88ab060e"
+        ],
+        "scope": "Named subspecies specifically listed in original source, not copied nominal-subspecies evidence. Existing stage field is retained separately; individual source stage not specified."
+      }
+    }
+  ],
+  "scope": "Two note-only original-source corrections; role and existing stage/plant/reference fields unchanged."
+}
