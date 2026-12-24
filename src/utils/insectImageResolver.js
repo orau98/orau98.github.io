@@ -87,12 +87,6 @@ export const buildNormalizedEntriesCached = (imageNames, imageExtensions) => {
   return cachedEntries;
 };
 
-// 同一の種ページに掲載する、亜種まで確認した別カット。
-const additionalPhotos = new Map([
-  ['コヨツメアオシャク', 'コヨツメアオシャク_nympha'],
-  ['クロスジキリガ', 'クロスジキリガ_amamiensis'],
-]);
-
 export const buildInsectImageBaseCandidates = (insect, mappedFilename) => {
   if (!insect) return [];
   const nameJp = insect.name || insect.japaneseName || '';
@@ -114,7 +108,6 @@ export const buildInsectImageBaseCandidates = (insect, mappedFilename) => {
     safeFromSci,
     safeWithSpaces,
     nameJp,
-    additionalPhotos.get(nameJp),
     ...aliasCandidates.filter((alias) => alias !== speciesName)
       .flatMap((alias) => [alias, ...buildScientificFilenameAliases(alias)]),
   ]);
