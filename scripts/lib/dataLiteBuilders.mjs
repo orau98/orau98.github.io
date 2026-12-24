@@ -426,6 +426,20 @@ const reviewedStandardNameCollisions = [
   ['グミモドキ', 'Croton cascarilloides', 'カラサイカチモドキ', 'Prinsepia sinensis'],
 ];
 
+// The host-only YList snapshot contains seven historical homonyms that
+// conflict with substantive, independently verified standard flora headings.
+// Exact scientific name, family, printed and physical page must all match;
+// do not generalize this to unresolved taxonomic rank/synonym collisions.
+const reviewedProfileAliasCollisions = [
+  ["タマボウキ", "Asparagus oligoclonos", "タムラソウ", "Serratula insularis", "日本の野生植物 第1巻", "191", "96", "クサスギカズラ科"],
+  ["スズメノヒエ", "Paspalum thunbergii", "スズメノヤリ", "Luzula capitata", "日本の野生植物 第1巻", "341", "171", "イネ科"],
+  ["ツルソバ", "Persicaria chinensis", "ソバカズラ", "Fallopia convolvulus", "日本の野生植物 第2巻", "172", "87", "タデ科"],
+  ["タチガシワ", "Vincetoxicum magnificum", "カシワ", "Quercus dentata", "日本の野生植物 第2巻", "323", "162", "キョウチクトウ科"],
+  ["ヤグルマソウ", "Rodgersia podophylla", "ヤグルマギク", "Cyanus segetum", "日本の野生植物 第1巻", "416", "209", "ユキノシタ科"],
+  ["ハマガラシ", "Lepidium englerianum", "カキネガラシ", "Sisymbrium officinale", "日本の野生植物 第2巻", "150", "76", "アブラナ科"],
+  ["モクタチバナ", "Ardisia sieboldii", "モンタチバナ", "Skimmia japonica f. ovata", "日本の野生植物 第2巻", "237", "119", "サクラソウ科"],
+];
+
 const resolveProfileAliases = (lite, profiles) => {
   // Require two substantive, independently named profiles in the same
   // source and two matching species-level YList names. Do not generalize
@@ -461,6 +475,22 @@ const resolveProfileAliases = (lite, profiles) => {
     const oldTarget = lite.plants?.[target];
     // Do not apply a name-only override to a changed or incomplete input.
     if (raw?.scientificName !== nameScientific || oldTarget?.scientificName !== targetScientific
+      || lite.aliasToCanonical?.[name] !== target || !oldTarget.aliases?.includes(name)) continue;
+    delete aliasToCanonical[name];
+    const targetDetail = plants[target];
+    plants[target] = {
+      ...targetDetail,
+      aliases: (targetDetail.aliases || []).filter((alias) => alias !== name),
+      ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
+    };
+  }
+  for (const [name, scientific, target, targetScientific, source, printedPage, page, family] of reviewedProfileAliasCollisions) {
+    const profile = profiles.find((p) => p.name === name && p.scientificName === scientific
+      && p.source === source && p.printedPage === printedPage && p.page === page && p.family === family
+      && plantProfileFactScore(p) > 0);
+    const raw = lite.plants?.[name];
+    const oldTarget = lite.plants?.[target];
+    if (!profile || (raw && raw.scientificName !== scientific) || oldTarget?.scientificName !== targetScientific
       || lite.aliasToCanonical?.[name] !== target || !oldTarget.aliases?.includes(name)) continue;
     delete aliasToCanonical[name];
     const targetDetail = plants[target];
