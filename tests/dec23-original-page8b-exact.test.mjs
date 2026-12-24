@@ -8,7 +8,7 @@ const fixture=JSON.parse(fs.readFileSync(new URL('../data/source_audits/dec23-or
 const read=name=>toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
 // A later original-image leaf-part correction retains this earlier page-only seal.
 const laterRaw=fs.readFileSync(new URL('../data/source_audits/prey-residual9-original-2026-12-23.json',import.meta.url));
-assert.equal(createHash('sha256').update(laterRaw).digest('hex'),'7827f8cbbf3e28ded691c31926fc0e131548b3fbd6a6ebe6176ba80bf2c573b8');
+assert.equal(createHash('sha256').update(laterRaw).digest('hex'),'c8ec877ee1ea025311e125e1d2789258a192034b96365d67510a1272e7bd983f');
 const later=JSON.parse(laterRaw).changes.find(c=>c.id==='host-literature2-20261201-022');
 function check(f,row,link=getSourceLink){
  if(f.after.record_id==='host-literature2-20261201-022'){
