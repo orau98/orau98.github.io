@@ -1,3 +1,4 @@
+import {projectPage140Map,projectPage140Raw} from './standard-moth-note-page140-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,12 +7,12 @@ const sha=x=>createHash('sha256').update(x).digest('hex');
 const fixed=new Map(fixture.rows.map(z=>[z.before.record_id,z]));
 assert.equal(fixed.size,60);
 export function projectPage60Map(input){
- const out=new Map(input);
+ const out=projectPage140Map(input);
  for(const [id,z] of fixed){assert.deepEqual(out.get(id),z.after,id);assert.deepEqual(Object.keys(z.before).filter(k=>z.before[k]!==z.after[k]),z.changedFields,id);out.set(id,{...z.before})}
  return out;
 }
 export function projectPage60Raw(input){
- const raw=Buffer.isBuffer(input)?input:Buffer.from(input);const text=raw.toString('utf8');
+ const raw=projectPage140Raw(input);const text=raw.toString('utf8');
  assert.equal(sha(raw),fixture.after_sha256);
  let out=text;
  for(const z of fixed.values()){

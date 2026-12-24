@@ -1,0 +1,3927 @@
+{
+  "scope": "140 exact page-only entries of Standard Moths II printed pp148–243 directly reread original images. One body candidate and one extra explanatory hold excluded.",
+  "before_sha256": "8e93166b98573c9b1beda58b54dde7752fd0129e67f264aaae7ca2356abcacaf",
+  "after_sha256": "a0dd053d0a7e50d7e871ebe2e0fd9dd553acaea6c2a01fb7f60396eb1fa58e6d",
+  "rows": [
+    {
+      "before": {
+        "record_id": "note-1002691",
+        "insect_id": "species-4738",
+        "note_type": "生態情報",
+        "content": "個体数は多い",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002691",
+        "insect_id": "species-4738",
+        "note_type": "生態情報",
+        "content": "個体数は多い",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "148",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002691,species-4738,生態情報,個体数は多い,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002691,species-4738,生態情報,個体数は多い,日本産蛾類標準図鑑2,148,\r\n",
+      "sourceImageSHA256": "b8f90f3e834cfffee5254bc287c7a0bc1925ed4d42c42d73600c75b44cfe529e",
+      "printedPage": "148",
+      "basis": "トカラホソバ species account, Standard Moths II printed p148; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002693",
+        "insect_id": "species-4755",
+        "note_type": "出現時期",
+        "content": "2～9月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002693",
+        "insect_id": "species-4755",
+        "note_type": "出現時期",
+        "content": "2～9月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "152",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002693,species-4755,出現時期,2～9月に得られている,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002693,species-4755,出現時期,2～9月に得られている,日本産蛾類標準図鑑2,152,\r\n",
+      "sourceImageSHA256": "9345c2fe70a57ceebc97f327e8d3589ab217d3e9372bd874ae0825a8560efb81",
+      "printedPage": "152",
+      "basis": "アマミキホソバ species account, Standard Moths II printed p152; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003803",
+        "insect_id": "species-4763",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003803",
+        "insect_id": "species-4763",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "153",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003803,species-4763,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003803,species-4763,生態情報,年1化,日本産蛾類標準図鑑2,153,\r\n",
+      "sourceImageSHA256": "9345c2fe70a57ceebc97f327e8d3589ab217d3e9372bd874ae0825a8560efb81",
+      "printedPage": "153",
+      "basis": "キマエクロホソバ species account, Standard Moths II printed p153; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003804-adult-season",
+        "insect_id": "species-4769",
+        "note_type": "出現時期",
+        "content": "7月、8月、11月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003804-adult-season",
+        "insect_id": "species-4769",
+        "note_type": "出現時期",
+        "content": "7月、8月、11月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "154",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003804-adult-season,species-4769,出現時期,7月、8月、11月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003804-adult-season,species-4769,出現時期,7月、8月、11月に得られている。,日本産蛾類標準図鑑2,154,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "154",
+      "basis": "ヒトテンアカスジコケガ species account, Standard Moths II printed p154; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002696",
+        "insect_id": "species-4774",
+        "note_type": "生態情報",
+        "content": "平地で採集されるが少ない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002696",
+        "insect_id": "species-4774",
+        "note_type": "生態情報",
+        "content": "平地で採集されるが少ない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "154",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002696,species-4774,生態情報,平地で採集されるが少ない,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002696,species-4774,生態情報,平地で採集されるが少ない,日本産蛾類標準図鑑2,154,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "154",
+      "basis": "シロオビクロコケガ species account, Standard Moths II printed p154; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002696-adult-season",
+        "insect_id": "species-4774",
+        "note_type": "出現時期",
+        "content": "6～8月に採集されている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002696-adult-season",
+        "insect_id": "species-4774",
+        "note_type": "出現時期",
+        "content": "6～8月に採集されている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "154",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002696-adult-season,species-4774,出現時期,6～8月に採集されている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002696-adult-season,species-4774,出現時期,6～8月に採集されている。,日本産蛾類標準図鑑2,154,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "154",
+      "basis": "シロオビクロコケガ species account, Standard Moths II printed p154; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002697",
+        "insect_id": "species-4778",
+        "note_type": "出現時期",
+        "content": "5月に得られた、わずかな個体しか知られていない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002697",
+        "insect_id": "species-4778",
+        "note_type": "出現時期",
+        "content": "5月に得られた、わずかな個体しか知られていない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002697,species-4778,出現時期,5月に得られた、わずかな個体しか知られていない,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002697,species-4778,出現時期,5月に得られた、わずかな個体しか知られていない,日本産蛾類標準図鑑2,155,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "155",
+      "basis": "バイバラホシコケガ species account, Standard Moths II printed p155; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002698",
+        "insect_id": "species-4779",
+        "note_type": "生態情報",
+        "content": "産地は局地的で、まれな種である",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002698",
+        "insect_id": "species-4779",
+        "note_type": "生態情報",
+        "content": "産地は局地的で、まれな種である",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002698,species-4779,生態情報,産地は局地的で、まれな種である,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002698,species-4779,生態情報,産地は局地的で、まれな種である,日本産蛾類標準図鑑2,155,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "155",
+      "basis": "クロテンシロコケガ species account, Standard Moths II printed p155; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002698-adult-season",
+        "insect_id": "species-4779",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002698-adult-season",
+        "insect_id": "species-4779",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002698-adult-season,species-4779,出現時期,7～8月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002698-adult-season,species-4779,出現時期,7～8月に出現する。,日本産蛾類標準図鑑2,155,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "155",
+      "basis": "クロテンシロコケガ species account, Standard Moths II printed p155; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002700",
+        "insect_id": "species-4783",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002700",
+        "insect_id": "species-4783",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "155",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002700,species-4783,出現時期,7～8月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002700,species-4783,出現時期,7～8月に出現する,日本産蛾類標準図鑑2,155,\r\n",
+      "sourceImageSHA256": "241cadcbbcc1e1b80a5c6ab5870de8d5fe949ee5dd9c4fe28961e722095c2db0",
+      "printedPage": "155",
+      "basis": "クシヒゲコケガ species account, Standard Moths II printed p155; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002701",
+        "insect_id": "species-4788",
+        "note_type": "出現時期",
+        "content": "6～10月に得られているが、くわしい化性など不明である。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002701",
+        "insect_id": "species-4788",
+        "note_type": "出現時期",
+        "content": "6～10月に得られているが、くわしい化性など不明である。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "156",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002701,species-4788,出現時期,6～10月に得られているが、くわしい化性など不明である。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002701,species-4788,出現時期,6～10月に得られているが、くわしい化性など不明である。,日本産蛾類標準図鑑2,156,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "156",
+      "basis": "チャオビチビコケガ species account, Standard Moths II printed p156; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002703",
+        "insect_id": "species-4789",
+        "note_type": "出現時期",
+        "content": "3～9月に得られているが、くわしい化性などは不明。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002703",
+        "insect_id": "species-4789",
+        "note_type": "出現時期",
+        "content": "3～9月に得られているが、くわしい化性などは不明。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "156",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002703,species-4789,出現時期,3～9月に得られているが、くわしい化性などは不明。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002703,species-4789,出現時期,3～9月に得られているが、くわしい化性などは不明。,日本産蛾類標準図鑑2,156,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "156",
+      "basis": "キベリチビコケガ species account, Standard Moths II printed p156; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003806",
+        "insect_id": "species-4791",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003806",
+        "insect_id": "species-4791",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "156",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003806,species-4791,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003806,species-4791,生態情報,年2化,日本産蛾類標準図鑑2,156,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "156",
+      "basis": "クロテンハイイロコケガ species account, Standard Moths II printed p156; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003807",
+        "insect_id": "species-4793",
+        "note_type": "生態情報",
+        "content": "ほぼ1年中得られるが、くわしい化性など不明である",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003807",
+        "insect_id": "species-4793",
+        "note_type": "生態情報",
+        "content": "ほぼ1年中得られるが、くわしい化性など不明である",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "156",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003807,species-4793,生態情報,ほぼ1年中得られるが、くわしい化性など不明である,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003807,species-4793,生態情報,ほぼ1年中得られるが、くわしい化性など不明である,日本産蛾類標準図鑑2,156,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "156",
+      "basis": "ウスバチビコケガ species account, Standard Moths II printed p156; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001385",
+        "insect_id": "species-4794",
+        "note_type": "出現時期",
+        "content": "7～10月に得られているが、くわしい化性など不明である。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001385",
+        "insect_id": "species-4794",
+        "note_type": "出現時期",
+        "content": "7～10月に得られているが、くわしい化性など不明である。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "157",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001385,species-4794,出現時期,7～10月に得られているが、くわしい化性など不明である。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001385,species-4794,出現時期,7～10月に得られているが、くわしい化性など不明である。,日本産蛾類標準図鑑2,157,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "157",
+      "basis": "スカシコケガ species account, Standard Moths II printed p157; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003808",
+        "insect_id": "species-4797",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003808",
+        "insect_id": "species-4797",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "157",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003808,species-4797,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003808,species-4797,生態情報,年2化,日本産蛾類標準図鑑2,157,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "157",
+      "basis": "モンクロベニコケガ species account, Standard Moths II printed p157; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002705",
+        "insect_id": "species-4798",
+        "note_type": "出現時期",
+        "content": "6～7月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002705",
+        "insect_id": "species-4798",
+        "note_type": "出現時期",
+        "content": "6～7月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "157",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002705,species-4798,出現時期,6～7月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002705,species-4798,出現時期,6～7月に出現する,日本産蛾類標準図鑑2,157,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "157",
+      "basis": "フタホシキコケガ species account, Standard Moths II printed p157; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001852",
+        "insect_id": "species-4800",
+        "note_type": "生態情報",
+        "content": "数回発生すると考えられる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001852",
+        "insect_id": "species-4800",
+        "note_type": "生態情報",
+        "content": "数回発生すると考えられる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "157",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001852,species-4800,生態情報,数回発生すると考えられる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001852,species-4800,生態情報,数回発生すると考えられる,日本産蛾類標準図鑑2,157,\r\n",
+      "sourceImageSHA256": "3ea2c7d9c30aa4b8074030f1478dd88a655d7c776a58efc46f12560873cc8fc4",
+      "printedPage": "157",
+      "basis": "スジベニコケガ species account, Standard Moths II printed p157; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001855",
+        "insect_id": "species-4802",
+        "note_type": "生態情報",
+        "content": "3月、7月、10月に得られている。ほぼ1年中発生していると考えられる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001855",
+        "insect_id": "species-4802",
+        "note_type": "生態情報",
+        "content": "3月、7月、10月に得られている。ほぼ1年中発生していると考えられる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "158",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001855,species-4802,生態情報,3月、7月、10月に得られている。ほぼ1年中発生していると考えられる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001855,species-4802,生態情報,3月、7月、10月に得られている。ほぼ1年中発生していると考えられる,日本産蛾類標準図鑑2,158,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "158",
+      "basis": "サキシマベニコケガ species account, Standard Moths II printed p158; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002707",
+        "insect_id": "species-4804",
+        "note_type": "生態情報",
+        "content": "平地、山地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002707",
+        "insect_id": "species-4804",
+        "note_type": "生態情報",
+        "content": "平地、山地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "158",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002707,species-4804,生態情報,平地、山地に普通に産する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002707,species-4804,生態情報,平地、山地に普通に産する,日本産蛾類標準図鑑2,158,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "158",
+      "basis": "ハガタキコケガ species account, Standard Moths II printed p158; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002707-adult-season",
+        "insect_id": "species-4804",
+        "note_type": "出現時期",
+        "content": "5～9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002707-adult-season",
+        "insect_id": "species-4804",
+        "note_type": "出現時期",
+        "content": "5～9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "158",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002707-adult-season,species-4804,出現時期,5～9月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002707-adult-season,species-4804,出現時期,5～9月に得られている。,日本産蛾類標準図鑑2,158,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "158",
+      "basis": "ハガタキコケガ species account, Standard Moths II printed p158; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002708",
+        "insect_id": "species-4805",
+        "note_type": "出現時期",
+        "content": "年2～3化、5～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002708",
+        "insect_id": "species-4805",
+        "note_type": "出現時期",
+        "content": "年2～3化、5～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "158",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002708,species-4805,出現時期,年2～3化、5～9月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002708,species-4805,出現時期,年2～3化、5～9月に出現する,日本産蛾類標準図鑑2,158,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "158",
+      "basis": "ベニヘリコケガ species account, Standard Moths II printed p158; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002710",
+        "insect_id": "species-4809",
+        "note_type": "生態情報",
+        "content": "昼行性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002710",
+        "insect_id": "species-4809",
+        "note_type": "生態情報",
+        "content": "昼行性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "159",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002710,species-4809,生態情報,昼行性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002710,species-4809,生態情報,昼行性,日本産蛾類標準図鑑2,159,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "159",
+      "basis": "トラガモドキ species account, Standard Moths II printed p159; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002711",
+        "insect_id": "species-4810",
+        "note_type": "生態情報",
+        "content": "年2化。灯火にも飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002711",
+        "insect_id": "species-4810",
+        "note_type": "生態情報",
+        "content": "年2化。灯火にも飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "159",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002711,species-4810,生態情報,年2化。灯火にも飛来する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002711,species-4810,生態情報,年2化。灯火にも飛来する,日本産蛾類標準図鑑2,159,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "159",
+      "basis": "トラフヒトリ species account, Standard Moths II printed p159; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002713",
+        "insect_id": "species-4811",
+        "note_type": "生態情報",
+        "content": "灯火にもよく飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002713",
+        "insect_id": "species-4811",
+        "note_type": "生態情報",
+        "content": "灯火にもよく飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "159",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002713,species-4811,生態情報,灯火にもよく飛来する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002713,species-4811,生態情報,灯火にもよく飛来する,日本産蛾類標準図鑑2,159,\r\n",
+      "sourceImageSHA256": "cdcf2dfedf154923955253eb248fe3a06025cbb528d3d99c7e44975629d2e325",
+      "printedPage": "159",
+      "basis": "モンシロモドキ species account, Standard Moths II printed p159; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002715-adult-season",
+        "insect_id": "species-4820",
+        "note_type": "出現時期",
+        "content": "5～9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002715-adult-season",
+        "insect_id": "species-4820",
+        "note_type": "出現時期",
+        "content": "5～9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "160",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002715-adult-season,species-4820,出現時期,5～9月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002715-adult-season,species-4820,出現時期,5～9月に得られている。,日本産蛾類標準図鑑2,160,\r\n",
+      "sourceImageSHA256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+      "printedPage": "160",
+      "basis": "ベニゴマダラヒトリ species account, Standard Moths II printed p160; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003810",
+        "insect_id": "species-4824",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003810",
+        "insect_id": "species-4824",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "161",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003810,species-4824,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003810,species-4824,生態情報,年1化,日本産蛾類標準図鑑2,161,\r\n",
+      "sourceImageSHA256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+      "printedPage": "161",
+      "basis": "リシリヒトリ species account, Standard Moths II printed p161; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003811",
+        "insect_id": "species-4825",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003811",
+        "insect_id": "species-4825",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "161",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003811,species-4825,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003811,species-4825,生態情報,年1化,日本産蛾類標準図鑑2,161,\r\n",
+      "sourceImageSHA256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+      "printedPage": "161",
+      "basis": "ダイセツヒトリ species account, Standard Moths II printed p161; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003812",
+        "insect_id": "species-4826",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003812",
+        "insect_id": "species-4826",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "162",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003812,species-4826,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003812,species-4826,生態情報,年1化,日本産蛾類標準図鑑2,162,\r\n",
+      "sourceImageSHA256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+      "printedPage": "162",
+      "basis": "モンヘリアカヒトリ species account, Standard Moths II printed p162; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002721",
+        "insect_id": "species-4828",
+        "note_type": "生態情報",
+        "content": "灯火によく飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002721",
+        "insect_id": "species-4828",
+        "note_type": "生態情報",
+        "content": "灯火によく飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "162",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002721,species-4828,生態情報,灯火によく飛来する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002721,species-4828,生態情報,灯火によく飛来する,日本産蛾類標準図鑑2,162,\r\n",
+      "sourceImageSHA256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+      "printedPage": "162",
+      "basis": "ジョウザンヒトリ species account, Standard Moths II printed p162; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003813",
+        "insect_id": "species-4832",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003813",
+        "insect_id": "species-4832",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "163",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003813,species-4832,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003813,species-4832,生態情報,年1化,日本産蛾類標準図鑑2,163,\r\n",
+      "sourceImageSHA256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+      "printedPage": "163",
+      "basis": "ホシベニシタヒトリ species account, Standard Moths II printed p163; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001856",
+        "insect_id": "species-4816",
+        "note_type": "出現時期",
+        "content": "6月、7月、8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001856",
+        "insect_id": "species-4816",
+        "note_type": "出現時期",
+        "content": "6月、7月、8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "160",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001856,species-4816,出現時期,6月、7月、8月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001856,species-4816,出現時期,6月、7月、8月に得られている。,日本産蛾類標準図鑑2,160,\r\n",
+      "sourceImageSHA256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+      "printedPage": "160",
+      "basis": "キハラモンシロモドキ species account, Standard Moths II printed p160; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002725",
+        "insect_id": "species-4836",
+        "note_type": "生態情報",
+        "content": "ほぼ1年中見られるが、くわしい化性などは不明、きわめて普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002725",
+        "insect_id": "species-4836",
+        "note_type": "生態情報",
+        "content": "ほぼ1年中見られるが、くわしい化性などは不明、きわめて普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "164",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002725,species-4836,生態情報,ほぼ1年中見られるが、くわしい化性などは不明、きわめて普通に産する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002725,species-4836,生態情報,ほぼ1年中見られるが、くわしい化性などは不明、きわめて普通に産する,日本産蛾類標準図鑑2,164,\r\n",
+      "sourceImageSHA256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c",
+      "printedPage": "164",
+      "basis": "ハイイロヒトリ species account, Standard Moths II printed p164; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003814",
+        "insect_id": "species-4845",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003814",
+        "insect_id": "species-4845",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "165",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003814,species-4845,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003814,species-4845,生態情報,年1化,日本産蛾類標準図鑑2,165,\r\n",
+      "sourceImageSHA256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c",
+      "printedPage": "165",
+      "basis": "キバネモンヒトリ species account, Standard Moths II printed p165; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003815",
+        "insect_id": "species-4846",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003815",
+        "insect_id": "species-4846",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "165",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003815,species-4846,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003815,species-4846,生態情報,年2化,日本産蛾類標準図鑑2,165,\r\n",
+      "sourceImageSHA256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c",
+      "printedPage": "165",
+      "basis": "フトスジモンヒトリ species account, Standard Moths II printed p165; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002732",
+        "insect_id": "species-4847",
+        "note_type": "生態情報",
+        "content": "年1化。灯火に飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002732",
+        "insect_id": "species-4847",
+        "note_type": "生態情報",
+        "content": "年1化。灯火に飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "165",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002732,species-4847,生態情報,年1化。灯火に飛来する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002732,species-4847,生態情報,年1化。灯火に飛来する,日本産蛾類標準図鑑2,165,\r\n",
+      "sourceImageSHA256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c",
+      "printedPage": "165",
+      "basis": "フタスジヒトリ species account, Standard Moths II printed p165; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003816",
+        "insect_id": "species-4849",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003816",
+        "insect_id": "species-4849",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "165",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003816,species-4849,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003816,species-4849,生態情報,年2化,日本産蛾類標準図鑑2,165,\r\n",
+      "sourceImageSHA256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c",
+      "printedPage": "165",
+      "basis": "セスジヒトリ species account, Standard Moths II printed p165; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003817",
+        "insect_id": "species-4851",
+        "note_type": "出現時期",
+        "content": "年1化で5～7月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003817",
+        "insect_id": "species-4851",
+        "note_type": "出現時期",
+        "content": "年1化で5～7月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "166",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003817,species-4851,出現時期,年1化で5～7月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003817,species-4851,出現時期,年1化で5～7月に出現する,日本産蛾類標準図鑑2,166,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "166",
+      "basis": "クロフシロヒトリ species account, Standard Moths II printed p166; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003818",
+        "insect_id": "species-4853",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003818",
+        "insect_id": "species-4853",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "166",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003818,species-4853,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003818,species-4853,生態情報,年2化,日本産蛾類標準図鑑2,166,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "166",
+      "basis": "アカヒトリ species account, Standard Moths II printed p166; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002734",
+        "insect_id": "species-4854",
+        "note_type": "生態情報",
+        "content": "灯火に飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002734",
+        "insect_id": "species-4854",
+        "note_type": "生態情報",
+        "content": "灯火に飛来する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "166",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002734,species-4854,生態情報,灯火に飛来する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002734,species-4854,生態情報,灯火に飛来する,日本産蛾類標準図鑑2,166,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "166",
+      "basis": "クロバネヒトリ species account, Standard Moths II printed p166; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002737",
+        "insect_id": "species-4858",
+        "note_type": "生態情報",
+        "content": "昼に活動する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002737",
+        "insect_id": "species-4858",
+        "note_type": "生態情報",
+        "content": "昼に活動する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "167",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002737,species-4858,生態情報,昼に活動する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002737,species-4858,生態情報,昼に活動する,日本産蛾類標準図鑑2,167,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "167",
+      "basis": "ツマキカノコ species account, Standard Moths II printed p167; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002737-adult-season",
+        "insect_id": "species-4858",
+        "note_type": "出現時期",
+        "content": "5月と10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002737-adult-season",
+        "insect_id": "species-4858",
+        "note_type": "出現時期",
+        "content": "5月と10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "167",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002737-adult-season,species-4858,出現時期,5月と10月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002737-adult-season,species-4858,出現時期,5月と10月に得られている。,日本産蛾類標準図鑑2,167,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "167",
+      "basis": "ツマキカノコ species account, Standard Moths II printed p167; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002738",
+        "insect_id": "species-4859",
+        "note_type": "生態情報",
+        "content": "昼に活動し、各種の花に吸蜜に訪れる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002738",
+        "insect_id": "species-4859",
+        "note_type": "生態情報",
+        "content": "昼に活動し、各種の花に吸蜜に訪れる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "167",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002738,species-4859,生態情報,昼に活動し、各種の花に吸蜜に訪れる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002738,species-4859,生態情報,昼に活動し、各種の花に吸蜜に訪れる,日本産蛾類標準図鑑2,167,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "167",
+      "basis": "キハダカノコ species account, Standard Moths II printed p167; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002738-adult-season",
+        "insect_id": "species-4859",
+        "note_type": "出現時期",
+        "content": "7～9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002738-adult-season",
+        "insect_id": "species-4859",
+        "note_type": "出現時期",
+        "content": "7～9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "167",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002738-adult-season,species-4859,出現時期,7～9月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002738-adult-season,species-4859,出現時期,7～9月に出現する。,日本産蛾類標準図鑑2,167,\r\n",
+      "sourceImageSHA256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+      "printedPage": "167",
+      "basis": "キハダカノコ species account, Standard Moths II printed p167; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002740",
+        "insect_id": "species-4862",
+        "note_type": "生態情報",
+        "content": "くわしい化性などは不明",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002740",
+        "insect_id": "species-4862",
+        "note_type": "生態情報",
+        "content": "くわしい化性などは不明",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "168",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002740,species-4862,生態情報,くわしい化性などは不明,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002740,species-4862,生態情報,くわしい化性などは不明,日本産蛾類標準図鑑2,168,\r\n",
+      "sourceImageSHA256": "6ace05c5b5d23769a62ab487585f40c2ded48be1efe750a89c127d56b4e199b6",
+      "printedPage": "168",
+      "basis": "キイロヒトリモドキ species account, Standard Moths II printed p168; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002740-adult-season",
+        "insect_id": "species-4862",
+        "note_type": "出現時期",
+        "content": "低温期をのぞいてほぼ1年中出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002740-adult-season",
+        "insect_id": "species-4862",
+        "note_type": "出現時期",
+        "content": "低温期をのぞいてほぼ1年中出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "168",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002740-adult-season,species-4862,出現時期,低温期をのぞいてほぼ1年中出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002740-adult-season,species-4862,出現時期,低温期をのぞいてほぼ1年中出現する。,日本産蛾類標準図鑑2,168,\r\n",
+      "sourceImageSHA256": "6ace05c5b5d23769a62ab487585f40c2ded48be1efe750a89c127d56b4e199b6",
+      "printedPage": "168",
+      "basis": "キイロヒトリモドキ species account, Standard Moths II printed p168; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002745",
+        "insect_id": "species-4879",
+        "note_type": "出現時期",
+        "content": "成虫は5～8月に出現、この間に2化しているかも知れない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002745",
+        "insect_id": "species-4879",
+        "note_type": "出現時期",
+        "content": "成虫は5～8月に出現、この間に2化しているかも知れない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "171",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002745,species-4879,出現時期,成虫は5～8月に出現、この間に2化しているかも知れない,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002745,species-4879,出現時期,成虫は5～8月に出現、この間に2化しているかも知れない,日本産蛾類標準図鑑2,171,\r\n",
+      "sourceImageSHA256": "f46cecfb96446ab04674df08d4b85705ac60e5342de65071e87d205c2c5fb095",
+      "printedPage": "171",
+      "basis": "マエモンコブガ species account, Standard Moths II printed p171; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002749",
+        "insect_id": "species-4883",
+        "note_type": "出現時期",
+        "content": "年1回の発生で、北海道では6月、本州北部では5月ころに出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002749",
+        "insect_id": "species-4883",
+        "note_type": "出現時期",
+        "content": "年1回の発生で、北海道では6月、本州北部では5月ころに出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "172",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002749,species-4883,出現時期,年1回の発生で、北海道では6月、本州北部では5月ころに出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002749,species-4883,出現時期,年1回の発生で、北海道では6月、本州北部では5月ころに出現する,日本産蛾類標準図鑑2,172,\r\n",
+      "sourceImageSHA256": "48f8d6441eaed93d6045104aa2126796c683822f3a8987b20b7196de06a1434a",
+      "printedPage": "172",
+      "basis": "ヒメコブガ species account, Standard Moths II printed p172; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002760",
+        "insect_id": "species-4894",
+        "note_type": "出現時期",
+        "content": "本州では5～8月に発生するが、八重山諸島では3月や12月にも出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002760",
+        "insect_id": "species-4894",
+        "note_type": "出現時期",
+        "content": "本州では5～8月に発生するが、八重山諸島では3月や12月にも出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "175",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002760,species-4894,出現時期,本州では5～8月に発生するが、八重山諸島では3月や12月にも出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002760,species-4894,出現時期,本州では5～8月に発生するが、八重山諸島では3月や12月にも出現する,日本産蛾類標準図鑑2,175,\r\n",
+      "sourceImageSHA256": "2e51169794e502c85acf82d44c4cec000737b90e74a7194d3ebc122de166e341",
+      "printedPage": "175",
+      "basis": "フタモンコブガ species account, Standard Moths II printed p175; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001866",
+        "insect_id": "species-4897",
+        "note_type": "生態情報",
+        "content": "幼虫はフユイチゴ、ホウロクイチゴ（以上バラ科） から見出されている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001866",
+        "insect_id": "species-4897",
+        "note_type": "生態情報",
+        "content": "幼虫はフユイチゴ、ホウロクイチゴ（以上バラ科） から見出されている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "175",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001866,species-4897,生態情報,幼虫はフユイチゴ、ホウロクイチゴ（以上バラ科） から見出されている,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001866,species-4897,生態情報,幼虫はフユイチゴ、ホウロクイチゴ（以上バラ科） から見出されている,日本産蛾類標準図鑑2,175,\r\n",
+      "sourceImageSHA256": "2e51169794e502c85acf82d44c4cec000737b90e74a7194d3ebc122de166e341",
+      "printedPage": "175",
+      "basis": "ミスジコブガ species account, Standard Moths II printed p175; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001869",
+        "insect_id": "species-4908",
+        "note_type": "出現時期",
+        "content": "6～7月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001869",
+        "insect_id": "species-4908",
+        "note_type": "出現時期",
+        "content": "6～7月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "178",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001869,species-4908,出現時期,6～7月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001869,species-4908,出現時期,6～7月,日本産蛾類標準図鑑2,178,\r\n",
+      "sourceImageSHA256": "bdb7129f8d8eae5cc8d32e38c222b494a95f11fdce0958995282412c1d7c33b0",
+      "printedPage": "178",
+      "basis": "シロフチビコブガ species account, Standard Moths II printed p178; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003833",
+        "insect_id": "species-4910",
+        "note_type": "出現時期",
+        "content": "成虫は3～5月、7～8月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003833",
+        "insect_id": "species-4910",
+        "note_type": "出現時期",
+        "content": "成虫は3～5月、7～8月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "178",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003833,species-4910,出現時期,成虫は3～5月、7～8月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003833,species-4910,出現時期,成虫は3～5月、7～8月に出現する,日本産蛾類標準図鑑2,178,\r\n",
+      "sourceImageSHA256": "bdb7129f8d8eae5cc8d32e38c222b494a95f11fdce0958995282412c1d7c33b0",
+      "printedPage": "178",
+      "basis": "トビモンコブガ species account, Standard Moths II printed p178; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002768",
+        "insect_id": "species-4936",
+        "note_type": "出現時期",
+        "content": "3～10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002768",
+        "insect_id": "species-4936",
+        "note_type": "出現時期",
+        "content": "3～10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "182",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002768,species-4936,出現時期,3～10月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002768,species-4936,出現時期,3～10月に得られている。,日本産蛾類標準図鑑2,182,\r\n",
+      "sourceImageSHA256": "a5dca146e0df82b5c0c8104cbe6f7c058d4249d7d03707e234c5f675c249457f",
+      "printedPage": "182",
+      "basis": "ウズモンキノカワガ species account, Standard Moths II printed p182; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001394-adult-season",
+        "insect_id": "species-4938",
+        "note_type": "出現時期",
+        "content": "年2化で5～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001394-adult-season",
+        "insect_id": "species-4938",
+        "note_type": "出現時期",
+        "content": "年2化で5～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "183",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001394-adult-season,species-4938,出現時期,年2化で5～8月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001394-adult-season,species-4938,出現時期,年2化で5～8月に出現する。,日本産蛾類標準図鑑2,183,\r\n",
+      "sourceImageSHA256": "a5dca146e0df82b5c0c8104cbe6f7c058d4249d7d03707e234c5f675c249457f",
+      "printedPage": "183",
+      "basis": "ツマジロキノカワガ species account, Standard Moths II printed p183; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001877",
+        "insect_id": "species-4940",
+        "note_type": "出現時期",
+        "content": "3〜11月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001877",
+        "insect_id": "species-4940",
+        "note_type": "出現時期",
+        "content": "3〜11月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "183",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001877,species-4940,出現時期,3〜11月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001877,species-4940,出現時期,3〜11月,日本産蛾類標準図鑑2,183,\r\n",
+      "sourceImageSHA256": "a5dca146e0df82b5c0c8104cbe6f7c058d4249d7d03707e234c5f675c249457f",
+      "printedPage": "183",
+      "basis": "ネスジキノカワガ species account, Standard Moths II printed p183; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002770-adult-season",
+        "insect_id": "species-4941",
+        "note_type": "出現時期",
+        "content": "4～9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002770-adult-season",
+        "insect_id": "species-4941",
+        "note_type": "出現時期",
+        "content": "4～9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "183",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002770-adult-season,species-4941,出現時期,4～9月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002770-adult-season,species-4941,出現時期,4～9月に出現する。,日本産蛾類標準図鑑2,183,\r\n",
+      "sourceImageSHA256": "a5dca146e0df82b5c0c8104cbe6f7c058d4249d7d03707e234c5f675c249457f",
+      "printedPage": "183",
+      "basis": "ミヤマクロスジキノカワガ species account, Standard Moths II printed p183; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002771",
+        "insect_id": "species-4943",
+        "note_type": "出現時期",
+        "content": "3〜11月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002771",
+        "insect_id": "species-4943",
+        "note_type": "出現時期",
+        "content": "3〜11月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "183",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002771,species-4943,出現時期,3〜11月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002771,species-4943,出現時期,3〜11月,日本産蛾類標準図鑑2,183,\r\n",
+      "sourceImageSHA256": "a5dca146e0df82b5c0c8104cbe6f7c058d4249d7d03707e234c5f675c249457f",
+      "printedPage": "183",
+      "basis": "マエシロモンキノカワガ species account, Standard Moths II printed p183; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001395",
+        "insect_id": "species-4944",
+        "note_type": "出現時期",
+        "content": "3〜11月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001395",
+        "insect_id": "species-4944",
+        "note_type": "出現時期",
+        "content": "3〜11月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "183",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001395,species-4944,出現時期,3〜11月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001395,species-4944,出現時期,3〜11月,日本産蛾類標準図鑑2,183,\r\n",
+      "sourceImageSHA256": "a5dca146e0df82b5c0c8104cbe6f7c058d4249d7d03707e234c5f675c249457f",
+      "printedPage": "183",
+      "basis": "クロテンキノカワガ species account, Standard Moths II printed p183; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003840",
+        "insect_id": "species-4947",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003840",
+        "insect_id": "species-4947",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "184",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003840,species-4947,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003840,species-4947,生態情報,年2化,日本産蛾類標準図鑑2,184,\r\n",
+      "sourceImageSHA256": "5674901df65dc327b203dd4064e7c32cc41e761fa72811000ad44f1bc4935050",
+      "printedPage": "184",
+      "basis": "カバイロリンガ species account, Standard Moths II printed p184; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003841",
+        "insect_id": "species-4948",
+        "note_type": "生態情報",
+        "content": "小笠原諸島では3月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003841",
+        "insect_id": "species-4948",
+        "note_type": "生態情報",
+        "content": "小笠原諸島では3月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "184",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003841,species-4948,生態情報,小笠原諸島では3月に得られている,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003841,species-4948,生態情報,小笠原諸島では3月に得られている,日本産蛾類標準図鑑2,184,\r\n",
+      "sourceImageSHA256": "5674901df65dc327b203dd4064e7c32cc41e761fa72811000ad44f1bc4935050",
+      "printedPage": "184",
+      "basis": "チャオビリンガ species account, Standard Moths II printed p184; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002774",
+        "insect_id": "species-4951",
+        "note_type": "出現時期",
+        "content": "年2化で5～6月と7～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002774",
+        "insect_id": "species-4951",
+        "note_type": "出現時期",
+        "content": "年2化で5～6月と7～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "184",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002774,species-4951,出現時期,年2化で5～6月と7～9月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002774,species-4951,出現時期,年2化で5～6月と7～9月に出現する,日本産蛾類標準図鑑2,184,\r\n",
+      "sourceImageSHA256": "5674901df65dc327b203dd4064e7c32cc41e761fa72811000ad44f1bc4935050",
+      "printedPage": "184",
+      "basis": "クロオビリンガ species account, Standard Moths II printed p184; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001397",
+        "insect_id": "species-4956",
+        "note_type": "出現時期",
+        "content": "年2化で5～9月に出現する。12月に得られたこともある。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001397",
+        "insect_id": "species-4956",
+        "note_type": "出現時期",
+        "content": "年2化で5～9月に出現する。12月に得られたこともある。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "185",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001397,species-4956,出現時期,年2化で5～9月に出現する。12月に得られたこともある。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001397,species-4956,出現時期,年2化で5～9月に出現する。12月に得られたこともある。,日本産蛾類標準図鑑2,185,\r\n",
+      "sourceImageSHA256": "5674901df65dc327b203dd4064e7c32cc41e761fa72811000ad44f1bc4935050",
+      "printedPage": "185",
+      "basis": "ウスアオリンガ species account, Standard Moths II printed p185; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002775",
+        "insect_id": "species-4957",
+        "note_type": "生態情報",
+        "content": "年2化。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002775",
+        "insect_id": "species-4957",
+        "note_type": "生態情報",
+        "content": "年2化。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "185",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002775,species-4957,生態情報,年2化。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002775,species-4957,生態情報,年2化。,日本産蛾類標準図鑑2,185,\r\n",
+      "sourceImageSHA256": "5674901df65dc327b203dd4064e7c32cc41e761fa72811000ad44f1bc4935050",
+      "printedPage": "185",
+      "basis": "トビイロリンガ species account, Standard Moths II printed p185; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002776",
+        "insect_id": "species-4959",
+        "note_type": "生態情報",
+        "content": "年2化。平地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002776",
+        "insect_id": "species-4959",
+        "note_type": "生態情報",
+        "content": "年2化。平地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "185",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002776,species-4959,生態情報,年2化。平地に普通に産する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002776,species-4959,生態情報,年2化。平地に普通に産する,日本産蛾類標準図鑑2,185,\r\n",
+      "sourceImageSHA256": "5674901df65dc327b203dd4064e7c32cc41e761fa72811000ad44f1bc4935050",
+      "printedPage": "185",
+      "basis": "ハイイロリンガ species account, Standard Moths II printed p185; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003842",
+        "insect_id": "species-4960",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003842",
+        "insect_id": "species-4960",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "186",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003842,species-4960,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003842,species-4960,生態情報,年2化,日本産蛾類標準図鑑2,186,\r\n",
+      "sourceImageSHA256": "6f08fec96583edd396f6da60edae5d5848804f13271f94e11512266576cb9b34",
+      "printedPage": "186",
+      "basis": "アミメリンガ species account, Standard Moths II printed p186; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003834",
+        "insect_id": "species-4964",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003834",
+        "insect_id": "species-4964",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "181",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003834,species-4964,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003834,species-4964,生態情報,年2化,日本産蛾類標準図鑑2,181,\r\n",
+      "sourceImageSHA256": "72522b7dc48cca79edaa0ec5308d3b19953fbfb0247e279c156acad0c2df3652",
+      "printedPage": "181",
+      "basis": "マエキリンガ species account, Standard Moths II printed p181; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002779",
+        "insect_id": "species-4967",
+        "note_type": "出現時期",
+        "content": "4～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002779",
+        "insect_id": "species-4967",
+        "note_type": "出現時期",
+        "content": "4～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "186",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002779,species-4967,出現時期,4～9月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002779,species-4967,出現時期,4～9月に出現する,日本産蛾類標準図鑑2,186,\r\n",
+      "sourceImageSHA256": "6f08fec96583edd396f6da60edae5d5848804f13271f94e11512266576cb9b34",
+      "printedPage": "186",
+      "basis": "アカマエアオリンガ species account, Standard Moths II printed p186; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003843",
+        "insect_id": "species-4968",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003843",
+        "insect_id": "species-4968",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "187",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003843,species-4968,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003843,species-4968,生態情報,年2化,日本産蛾類標準図鑑2,187,\r\n",
+      "sourceImageSHA256": "6f08fec96583edd396f6da60edae5d5848804f13271f94e11512266576cb9b34",
+      "printedPage": "187",
+      "basis": "ベニモンアオリンガ species account, Standard Moths II printed p187; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003844",
+        "insect_id": "species-4970",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003844",
+        "insect_id": "species-4970",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "187",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003844,species-4970,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003844,species-4970,生態情報,年2化,日本産蛾類標準図鑑2,187,\r\n",
+      "sourceImageSHA256": "6f08fec96583edd396f6da60edae5d5848804f13271f94e11512266576cb9b34",
+      "printedPage": "187",
+      "basis": "ウスベニアオリンガ species account, Standard Moths II printed p187; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002782",
+        "insect_id": "species-4971",
+        "note_type": "生態情報",
+        "content": "5月に得られている。佐賀県では8月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002782",
+        "insect_id": "species-4971",
+        "note_type": "生態情報",
+        "content": "5月に得られている。佐賀県では8月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "187",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002782,species-4971,生態情報,5月に得られている。佐賀県では8月に得られている,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002782,species-4971,生態情報,5月に得られている。佐賀県では8月に得られている,日本産蛾類標準図鑑2,187,\r\n",
+      "sourceImageSHA256": "6f08fec96583edd396f6da60edae5d5848804f13271f94e11512266576cb9b34",
+      "printedPage": "187",
+      "basis": "ワタリンガ species account, Standard Moths II printed p187; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002785",
+        "insect_id": "species-4980",
+        "note_type": "出現時期",
+        "content": "10月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002785",
+        "insect_id": "species-4980",
+        "note_type": "出現時期",
+        "content": "10月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "188",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002785,species-4980,出現時期,10月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002785,species-4980,出現時期,10月,日本産蛾類標準図鑑2,188,\r\n",
+      "sourceImageSHA256": "75bfffa8e370c62dda4d86ba73224b38be54446c8337242a6f4a5bb5c8065f02",
+      "printedPage": "188",
+      "basis": "ヤエヤマキノカワガ species account, Standard Moths II printed p188; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003848",
+        "insect_id": "species-4988",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003848",
+        "insect_id": "species-4988",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "190",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003848,species-4988,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003848,species-4988,生態情報,年1化,日本産蛾類標準図鑑2,190,\r\n",
+      "sourceImageSHA256": "bae28bf1af5ceaebef8e6d06f8fe0cf8bdcf574c6e0997cda0342264bcaa9822",
+      "printedPage": "190",
+      "basis": "キクビムモンアツバ species account, Standard Moths II printed p190; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003849",
+        "insect_id": "species-4989",
+        "note_type": "生態情報",
+        "content": "年5化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003849",
+        "insect_id": "species-4989",
+        "note_type": "生態情報",
+        "content": "年5化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "190",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003849,species-4989,生態情報,年5化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003849,species-4989,生態情報,年5化,日本産蛾類標準図鑑2,190,\r\n",
+      "sourceImageSHA256": "bae28bf1af5ceaebef8e6d06f8fe0cf8bdcf574c6e0997cda0342264bcaa9822",
+      "printedPage": "190",
+      "basis": "タケアツバ species account, Standard Moths II printed p190; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002788-adult-season",
+        "insect_id": "species-4990",
+        "note_type": "出現時期",
+        "content": "6～7月と9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002788-adult-season",
+        "insect_id": "species-4990",
+        "note_type": "出現時期",
+        "content": "6～7月と9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "190",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002788-adult-season,species-4990,出現時期,6～7月と9月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002788-adult-season,species-4990,出現時期,6～7月と9月に出現する。,日本産蛾類標準図鑑2,190,\r\n",
+      "sourceImageSHA256": "bae28bf1af5ceaebef8e6d06f8fe0cf8bdcf574c6e0997cda0342264bcaa9822",
+      "printedPage": "190",
+      "basis": "マエシロモンアツバ species account, Standard Moths II printed p190; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001408",
+        "insect_id": "species-4996",
+        "note_type": "出現時期",
+        "content": "3～11月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001408",
+        "insect_id": "species-4996",
+        "note_type": "出現時期",
+        "content": "3～11月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "191",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001408,species-4996,出現時期,3～11月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001408,species-4996,出現時期,3～11月に出現する。,日本産蛾類標準図鑑2,191,\r\n",
+      "sourceImageSHA256": "bae28bf1af5ceaebef8e6d06f8fe0cf8bdcf574c6e0997cda0342264bcaa9822",
+      "printedPage": "191",
+      "basis": "アトキリアツバ species account, Standard Moths II printed p191; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001888-adult-season",
+        "insect_id": "species-4998",
+        "note_type": "出現時期",
+        "content": "5～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001888-adult-season",
+        "insect_id": "species-4998",
+        "note_type": "出現時期",
+        "content": "5～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "191",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001888-adult-season,species-4998,出現時期,5～8月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001888-adult-season,species-4998,出現時期,5～8月に出現する。,日本産蛾類標準図鑑2,191,\r\n",
+      "sourceImageSHA256": "bae28bf1af5ceaebef8e6d06f8fe0cf8bdcf574c6e0997cda0342264bcaa9822",
+      "printedPage": "191",
+      "basis": "ナミグルマアツバ species account, Standard Moths II printed p191; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001889",
+        "insect_id": "species-5003",
+        "note_type": "出現時期",
+        "content": "8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001889",
+        "insect_id": "species-5003",
+        "note_type": "出現時期",
+        "content": "8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "192",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001889,species-5003,出現時期,8月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001889,species-5003,出現時期,8月に得られている。,日本産蛾類標準図鑑2,192,\r\n",
+      "sourceImageSHA256": "41f9ede69d5a9a98d6c7755f04874bec36b0b784d21b9bd9c18c95b524669680",
+      "printedPage": "192",
+      "basis": "ナカオビムラサキアツバ species account, Standard Moths II printed p192; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002791-adult-season",
+        "insect_id": "species-5013",
+        "note_type": "出現時期",
+        "content": "7～9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002791-adult-season",
+        "insect_id": "species-5013",
+        "note_type": "出現時期",
+        "content": "7～9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "193",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002791-adult-season,species-5013,出現時期,7～9月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002791-adult-season,species-5013,出現時期,7～9月に出現する。,日本産蛾類標準図鑑2,193,\r\n",
+      "sourceImageSHA256": "41f9ede69d5a9a98d6c7755f04874bec36b0b784d21b9bd9c18c95b524669680",
+      "printedPage": "193",
+      "basis": "ソトキイロアツバ species account, Standard Moths II printed p193; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003851",
+        "insect_id": "species-5020",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003851",
+        "insect_id": "species-5020",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "194",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003851,species-5020,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003851,species-5020,生態情報,年2化,日本産蛾類標準図鑑2,194,\r\n",
+      "sourceImageSHA256": "5204463d97a3bb03911691b28209c0bb6760f97c49e0a7287c1d8f100e46159b",
+      "printedPage": "194",
+      "basis": "シマアツバ species account, Standard Moths II printed p194; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002795",
+        "insect_id": "species-5046",
+        "note_type": "出現時期",
+        "content": "4～10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002795",
+        "insect_id": "species-5046",
+        "note_type": "出現時期",
+        "content": "4～10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "197",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002795,species-5046,出現時期,4～10月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002795,species-5046,出現時期,4～10月に得られている。,日本産蛾類標準図鑑2,197,\r\n",
+      "sourceImageSHA256": "7598f4c79adceedd6b396435753921bd56044acbb80465163fcf912cf3e8abf4",
+      "printedPage": "197",
+      "basis": "クロスジヒメアツバ species account, Standard Moths II printed p197; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002797",
+        "insect_id": "species-5051",
+        "note_type": "生態情報",
+        "content": "温暖地に生息するが少ない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002797",
+        "insect_id": "species-5051",
+        "note_type": "生態情報",
+        "content": "温暖地に生息するが少ない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "198",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002797,species-5051,生態情報,温暖地に生息するが少ない,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002797,species-5051,生態情報,温暖地に生息するが少ない,日本産蛾類標準図鑑2,198,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "198",
+      "basis": "メスグロヒメアツバ species account, Standard Moths II printed p198; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002797-adult-season",
+        "insect_id": "species-5051",
+        "note_type": "出現時期",
+        "content": "4～7月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002797-adult-season",
+        "insect_id": "species-5051",
+        "note_type": "出現時期",
+        "content": "4～7月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "198",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002797-adult-season,species-5051,出現時期,4～7月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002797-adult-season,species-5051,出現時期,4～7月に得られている。,日本産蛾類標準図鑑2,198,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "198",
+      "basis": "メスグロヒメアツバ species account, Standard Moths II printed p198; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002798",
+        "insect_id": "species-5052",
+        "note_type": "生態情報",
+        "content": "湿地に生息する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002798",
+        "insect_id": "species-5052",
+        "note_type": "生態情報",
+        "content": "湿地に生息する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "198",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002798,species-5052,生態情報,湿地に生息する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002798,species-5052,生態情報,湿地に生息する,日本産蛾類標準図鑑2,198,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "198",
+      "basis": "ハスジミジンアツバ species account, Standard Moths II printed p198; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002798-adult-season",
+        "insect_id": "species-5052",
+        "note_type": "出現時期",
+        "content": "8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002798-adult-season",
+        "insect_id": "species-5052",
+        "note_type": "出現時期",
+        "content": "8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "198",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002798-adult-season,species-5052,出現時期,8月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002798-adult-season,species-5052,出現時期,8月に出現する。,日本産蛾類標準図鑑2,198,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "198",
+      "basis": "ハスジミジンアツバ species account, Standard Moths II printed p198; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002799-adult-season",
+        "insect_id": "species-5056",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002799-adult-season",
+        "insect_id": "species-5056",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "198",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002799-adult-season,species-5056,出現時期,7～8月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002799-adult-season,species-5056,出現時期,7～8月に出現する。,日本産蛾類標準図鑑2,198,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "198",
+      "basis": "キマダラチビアツバ species account, Standard Moths II printed p198; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001414",
+        "insect_id": "species-5061",
+        "note_type": "出現時期",
+        "content": "5～8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001414",
+        "insect_id": "species-5061",
+        "note_type": "出現時期",
+        "content": "5～8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "199",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001414,species-5061,出現時期,5～8月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001414,species-5061,出現時期,5～8月に得られている。,日本産蛾類標準図鑑2,199,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "199",
+      "basis": "シロホソコヤガ species account, Standard Moths II printed p199; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001415",
+        "insect_id": "species-5062",
+        "note_type": "出現時期",
+        "content": "5～7月と9～10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001415",
+        "insect_id": "species-5062",
+        "note_type": "出現時期",
+        "content": "5～7月と9～10月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "199",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001415,species-5062,出現時期,5～7月と9～10月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001415,species-5062,出現時期,5～7月と9～10月に得られている。,日本産蛾類標準図鑑2,199,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "199",
+      "basis": "クロモンホソコヤガ species account, Standard Moths II printed p199; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001897",
+        "insect_id": "species-5064",
+        "note_type": "出現時期",
+        "content": "5～6月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001897",
+        "insect_id": "species-5064",
+        "note_type": "出現時期",
+        "content": "5～6月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "199",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001897,species-5064,出現時期,5～6月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001897,species-5064,出現時期,5～6月に得られている。,日本産蛾類標準図鑑2,199,\r\n",
+      "sourceImageSHA256": "7d51c8e259979a588636d953c064f49b70f7225cff1893ab9049665a72019fe0",
+      "printedPage": "199",
+      "basis": "ウスグロホソコヤガ species account, Standard Moths II printed p199; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003853",
+        "insect_id": "species-5065",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003853",
+        "insect_id": "species-5065",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "200",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003853,species-5065,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003853,species-5065,生態情報,年1化,日本産蛾類標準図鑑2,200,\r\n",
+      "sourceImageSHA256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b",
+      "printedPage": "200",
+      "basis": "キスジコヤガ species account, Standard Moths II printed p200; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003854",
+        "insect_id": "species-5066",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003854",
+        "insect_id": "species-5066",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "200",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003854,species-5066,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003854,species-5066,生態情報,年1化,日本産蛾類標準図鑑2,200,\r\n",
+      "sourceImageSHA256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b",
+      "printedPage": "200",
+      "basis": "シラホシコヤガ species account, Standard Moths II printed p200; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003855",
+        "insect_id": "species-5072",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003855",
+        "insect_id": "species-5072",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "200",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003855,species-5072,生態情報,年1化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003855,species-5072,生態情報,年1化,日本産蛾類標準図鑑2,200,\r\n",
+      "sourceImageSHA256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b",
+      "printedPage": "200",
+      "basis": "クロハナコヤガ species account, Standard Moths II printed p200; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002804",
+        "insect_id": "species-5074",
+        "note_type": "出現時期",
+        "content": "5～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002804",
+        "insect_id": "species-5074",
+        "note_type": "出現時期",
+        "content": "5～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "201",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002804,species-5074,出現時期,5～10月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002804,species-5074,出現時期,5～10月に出現する。,日本産蛾類標準図鑑2,201,\r\n",
+      "sourceImageSHA256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b",
+      "printedPage": "201",
+      "basis": "シマフコヤガ species account, Standard Moths II printed p201; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002805",
+        "insect_id": "species-5074",
+        "note_type": "生態情報",
+        "content": "暖地の平地に多い",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002805",
+        "insect_id": "species-5074",
+        "note_type": "生態情報",
+        "content": "暖地の平地に多い",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "201",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002805,species-5074,生態情報,暖地の平地に多い,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002805,species-5074,生態情報,暖地の平地に多い,日本産蛾類標準図鑑2,201,\r\n",
+      "sourceImageSHA256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b",
+      "printedPage": "201",
+      "basis": "シマフコヤガ species account, Standard Moths II printed p201; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002807",
+        "insect_id": "species-5086",
+        "note_type": "出現時期",
+        "content": "5～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002807",
+        "insect_id": "species-5086",
+        "note_type": "出現時期",
+        "content": "5～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "202",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002807,species-5086,出現時期,5～9月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002807,species-5086,出現時期,5～9月,日本産蛾類標準図鑑2,202,\r\n",
+      "sourceImageSHA256": "8c5c93a60e27cdde822d38c42ffac206caa99f52879a7b379f3733e01f59e309",
+      "printedPage": "202",
+      "basis": "ミイロコヤガ species account, Standard Moths II printed p202; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003858",
+        "insect_id": "species-5101",
+        "note_type": "生態情報",
+        "content": "年3化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003858",
+        "insect_id": "species-5101",
+        "note_type": "生態情報",
+        "content": "年3化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "204",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003858,species-5101,生態情報,年3化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003858,species-5101,生態情報,年3化,日本産蛾類標準図鑑2,204,\r\n",
+      "sourceImageSHA256": "0687f95b61649ebf9675fd4e421e87a0ca1b7fa2ac919535eb1984553ab00b23",
+      "printedPage": "204",
+      "basis": "ベニスジコヤガ species account, Standard Moths II printed p204; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002813",
+        "insect_id": "species-5106",
+        "note_type": "出現時期",
+        "content": "3月と7～11月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002813",
+        "insect_id": "species-5106",
+        "note_type": "出現時期",
+        "content": "3月と7～11月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "204",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002813,species-5106,出現時期,3月と7～11月に得られている,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002813,species-5106,出現時期,3月と7～11月に得られている,日本産蛾類標準図鑑2,204,\r\n",
+      "sourceImageSHA256": "0687f95b61649ebf9675fd4e421e87a0ca1b7fa2ac919535eb1984553ab00b23",
+      "printedPage": "204",
+      "basis": "チャイロコヤガ species account, Standard Moths II printed p204; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002817",
+        "insect_id": "species-5111",
+        "note_type": "出現時期",
+        "content": "9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002817",
+        "insect_id": "species-5111",
+        "note_type": "出現時期",
+        "content": "9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "205",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002817,species-5111,出現時期,9月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002817,species-5111,出現時期,9月に得られている。,日本産蛾類標準図鑑2,205,\r\n",
+      "sourceImageSHA256": "0687f95b61649ebf9675fd4e421e87a0ca1b7fa2ac919535eb1984553ab00b23",
+      "printedPage": "205",
+      "basis": "マダラクルマコヤガ species account, Standard Moths II printed p205; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003859",
+        "insect_id": "species-5115",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003859",
+        "insect_id": "species-5115",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "205",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003859,species-5115,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003859,species-5115,生態情報,年2化,日本産蛾類標準図鑑2,205,\r\n",
+      "sourceImageSHA256": "0687f95b61649ebf9675fd4e421e87a0ca1b7fa2ac919535eb1984553ab00b23",
+      "printedPage": "205",
+      "basis": "アトテンクルマコヤガ species account, Standard Moths II printed p205; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001907",
+        "insect_id": "species-5174",
+        "note_type": "出現時期",
+        "content": "5～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001907",
+        "insect_id": "species-5174",
+        "note_type": "出現時期",
+        "content": "5～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "213",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001907,species-5174,出現時期,5～8月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001907,species-5174,出現時期,5～8月,日本産蛾類標準図鑑2,213,\r\n",
+      "sourceImageSHA256": "16801b1cc79ba338610aea940169edfa00327b7e461f40a1589b0067ca0142bf",
+      "printedPage": "213",
+      "basis": "ハングロアツバ species account, Standard Moths II printed p213; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003866",
+        "insect_id": "species-5175",
+        "note_type": "出現時期",
+        "content": "5～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003866",
+        "insect_id": "species-5175",
+        "note_type": "出現時期",
+        "content": "5～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "213",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003866,species-5175,出現時期,5～9月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003866,species-5175,出現時期,5～9月に出現する,日本産蛾類標準図鑑2,213,\r\n",
+      "sourceImageSHA256": "16801b1cc79ba338610aea940169edfa00327b7e461f40a1589b0067ca0142bf",
+      "printedPage": "213",
+      "basis": "ミヤマソトジロアツバ species account, Standard Moths II printed p213; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003867",
+        "insect_id": "species-5179",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003867",
+        "insect_id": "species-5179",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "213",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003867,species-5179,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003867,species-5179,生態情報,年2化,日本産蛾類標準図鑑2,213,\r\n",
+      "sourceImageSHA256": "16801b1cc79ba338610aea940169edfa00327b7e461f40a1589b0067ca0142bf",
+      "printedPage": "213",
+      "basis": "シモフリヤマガタアツバ species account, Standard Moths II printed p213; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002845",
+        "insect_id": "species-5186",
+        "note_type": "出現時期",
+        "content": "6～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002845",
+        "insect_id": "species-5186",
+        "note_type": "出現時期",
+        "content": "6～9月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "214",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002845,species-5186,出現時期,6～9月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002845,species-5186,出現時期,6～9月に出現する,日本産蛾類標準図鑑2,214,\r\n",
+      "sourceImageSHA256": "316a2f3ab599fc5e694d93f80198a87f478aacd3956b21de3694041b35bd16b3",
+      "printedPage": "214",
+      "basis": "ベニスジアツバ species account, Standard Moths II printed p214; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003868",
+        "insect_id": "species-5189",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003868",
+        "insect_id": "species-5189",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "215",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003868,species-5189,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003868,species-5189,生態情報,年2化,日本産蛾類標準図鑑2,215,\r\n",
+      "sourceImageSHA256": "316a2f3ab599fc5e694d93f80198a87f478aacd3956b21de3694041b35bd16b3",
+      "printedPage": "215",
+      "basis": "チャイロアツバ species account, Standard Moths II printed p215; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003869",
+        "insect_id": "species-5190",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003869",
+        "insect_id": "species-5190",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "215",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003869,species-5190,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003869,species-5190,生態情報,年2化,日本産蛾類標準図鑑2,215,\r\n",
+      "sourceImageSHA256": "316a2f3ab599fc5e694d93f80198a87f478aacd3956b21de3694041b35bd16b3",
+      "printedPage": "215",
+      "basis": "キンスジアツバ species account, Standard Moths II printed p215; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002848",
+        "insect_id": "species-5192",
+        "note_type": "生態情報",
+        "content": "年2化。平地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002848",
+        "insect_id": "species-5192",
+        "note_type": "生態情報",
+        "content": "年2化。平地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "215",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002848,species-5192,生態情報,年2化。平地に普通に産する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002848,species-5192,生態情報,年2化。平地に普通に産する,日本産蛾類標準図鑑2,215,\r\n",
+      "sourceImageSHA256": "316a2f3ab599fc5e694d93f80198a87f478aacd3956b21de3694041b35bd16b3",
+      "printedPage": "215",
+      "basis": "ウスベニコヤガ species account, Standard Moths II printed p215; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003871",
+        "insect_id": "species-5193",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003871",
+        "insect_id": "species-5193",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "215",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003871,species-5193,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003871,species-5193,生態情報,年2化,日本産蛾類標準図鑑2,215,\r\n",
+      "sourceImageSHA256": "316a2f3ab599fc5e694d93f80198a87f478aacd3956b21de3694041b35bd16b3",
+      "printedPage": "215",
+      "basis": "テンモンシマコヤガ species account, Standard Moths II printed p215; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002853",
+        "insect_id": "species-5199",
+        "note_type": "出現時期",
+        "content": "5～8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002853",
+        "insect_id": "species-5199",
+        "note_type": "出現時期",
+        "content": "5～8月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "216",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002853,species-5199,出現時期,5～8月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002853,species-5199,出現時期,5～8月に得られている。,日本産蛾類標準図鑑2,216,\r\n",
+      "sourceImageSHA256": "901b11f2acf5460083408e637f2073ef875d88b8a015439edd817f179d8e9069",
+      "printedPage": "216",
+      "basis": "マエホシツマキリアツバ species account, Standard Moths II printed p216; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002854",
+        "insect_id": "species-5201",
+        "note_type": "出現時期",
+        "content": "3～11月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002854",
+        "insect_id": "species-5201",
+        "note_type": "出現時期",
+        "content": "3～11月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "216",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002854,species-5201,出現時期,3～11月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002854,species-5201,出現時期,3～11月に得られている。,日本産蛾類標準図鑑2,216,\r\n",
+      "sourceImageSHA256": "901b11f2acf5460083408e637f2073ef875d88b8a015439edd817f179d8e9069",
+      "printedPage": "216",
+      "basis": "ソトハガタアツバ species account, Standard Moths II printed p216; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002856-adult-season",
+        "insect_id": "species-5203",
+        "note_type": "出現時期",
+        "content": "6～9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002856-adult-season",
+        "insect_id": "species-5203",
+        "note_type": "出現時期",
+        "content": "6～9月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "217",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002856-adult-season,species-5203,出現時期,6～9月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002856-adult-season,species-5203,出現時期,6～9月に得られている。,日本産蛾類標準図鑑2,217,\r\n",
+      "sourceImageSHA256": "901b11f2acf5460083408e637f2073ef875d88b8a015439edd817f179d8e9069",
+      "printedPage": "217",
+      "basis": "ツマムラサキアツバ species account, Standard Moths II printed p217; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002857",
+        "insect_id": "species-5204",
+        "note_type": "出現時期",
+        "content": "年2化で6～7月と9～10月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002857",
+        "insect_id": "species-5204",
+        "note_type": "出現時期",
+        "content": "年2化で6～7月と9～10月に出現する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "217",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002857,species-5204,出現時期,年2化で6～7月と9～10月に出現する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002857,species-5204,出現時期,年2化で6～7月と9～10月に出現する,日本産蛾類標準図鑑2,217,\r\n",
+      "sourceImageSHA256": "901b11f2acf5460083408e637f2073ef875d88b8a015439edd817f179d8e9069",
+      "printedPage": "217",
+      "basis": "ウスモモイロアツバ species account, Standard Moths II printed p217; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003872",
+        "insect_id": "species-5213",
+        "note_type": "出現時期",
+        "content": "4～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003872",
+        "insect_id": "species-5213",
+        "note_type": "出現時期",
+        "content": "4～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "218",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003872,species-5213,出現時期,4～10月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003872,species-5213,出現時期,4～10月に出現する。,日本産蛾類標準図鑑2,218,\r\n",
+      "sourceImageSHA256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445",
+      "printedPage": "218",
+      "basis": "ウスグロセニジモンアツバ species account, Standard Moths II printed p218; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003874",
+        "insect_id": "species-5220",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003874",
+        "insect_id": "species-5220",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "219",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003874,species-5220,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003874,species-5220,生態情報,年2化,日本産蛾類標準図鑑2,219,\r\n",
+      "sourceImageSHA256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445",
+      "printedPage": "219",
+      "basis": "ミカドアツバ species account, Standard Moths II printed p219; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001432-adult-season",
+        "insect_id": "species-5226",
+        "note_type": "出現時期",
+        "content": "4～5月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001432-adult-season",
+        "insect_id": "species-5226",
+        "note_type": "出現時期",
+        "content": "4～5月に得られている。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "219",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001432-adult-season,species-5226,出現時期,4～5月に得られている。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001432-adult-season,species-5226,出現時期,4～5月に得られている。,日本産蛾類標準図鑑2,219,\r\n",
+      "sourceImageSHA256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445",
+      "printedPage": "219",
+      "basis": "トビフタスジアツバ species account, Standard Moths II printed p219; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003873",
+        "insect_id": "species-5213",
+        "note_type": "生態情報",
+        "content": "暖地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003873",
+        "insect_id": "species-5213",
+        "note_type": "生態情報",
+        "content": "暖地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "218",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003873,species-5213,生態情報,暖地に普通に産する,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003873,species-5213,生態情報,暖地に普通に産する,日本産蛾類標準図鑑2,218,\r\n",
+      "sourceImageSHA256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445",
+      "printedPage": "218",
+      "basis": "ウスグロセニジモンアツバ species account, Standard Moths II printed p218; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002864",
+        "insect_id": "species-5243",
+        "note_type": "出現時期",
+        "content": "6～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002864",
+        "insect_id": "species-5243",
+        "note_type": "出現時期",
+        "content": "6～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "222",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002864,species-5243,出現時期,6～8月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002864,species-5243,出現時期,6～8月,日本産蛾類標準図鑑2,222,\r\n",
+      "sourceImageSHA256": "ebaca0300765e77d72e3cc84d581edcc936525b40edbfdc9f6100b9c4df01a23",
+      "printedPage": "222",
+      "basis": "フジロアツバ species account, Standard Moths II printed p222; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002865",
+        "insect_id": "species-5243",
+        "note_type": "出現時期",
+        "content": "年2回発生し、6～8月に見られる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002865",
+        "insect_id": "species-5243",
+        "note_type": "出現時期",
+        "content": "年2回発生し、6～8月に見られる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "222",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002865,species-5243,出現時期,年2回発生し、6～8月に見られる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002865,species-5243,出現時期,年2回発生し、6～8月に見られる,日本産蛾類標準図鑑2,222,\r\n",
+      "sourceImageSHA256": "ebaca0300765e77d72e3cc84d581edcc936525b40edbfdc9f6100b9c4df01a23",
+      "printedPage": "222",
+      "basis": "フジロアツバ species account, Standard Moths II printed p222; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003878",
+        "insect_id": "species-5251",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003878",
+        "insect_id": "species-5251",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "223",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003878,species-5251,生態情報,多化性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003878,species-5251,生態情報,多化性,日本産蛾類標準図鑑2,223,\r\n",
+      "sourceImageSHA256": "ebaca0300765e77d72e3cc84d581edcc936525b40edbfdc9f6100b9c4df01a23",
+      "printedPage": "223",
+      "basis": "ヒメハナマガリアツバ species account, Standard Moths II printed p223; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002869",
+        "insect_id": "species-5258",
+        "note_type": "出現時期",
+        "content": "6～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002869",
+        "insect_id": "species-5258",
+        "note_type": "出現時期",
+        "content": "6～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "224",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002869,species-5258,出現時期,6～8月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002869,species-5258,出現時期,6～8月,日本産蛾類標準図鑑2,224,\r\n",
+      "sourceImageSHA256": "90364e467ceaef6f7fecbe71e8dee22885cde81fac96b0913a29182b923cc9ab",
+      "printedPage": "224",
+      "basis": "ウスキモンアツバ species account, Standard Moths II printed p224; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002871",
+        "insect_id": "species-5259",
+        "note_type": "生態情報",
+        "content": "対馬では6～8月に採集されており、年2回程度発生するものと思われる.",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002871",
+        "insect_id": "species-5259",
+        "note_type": "生態情報",
+        "content": "対馬では6～8月に採集されており、年2回程度発生するものと思われる.",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "224",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002871,species-5259,生態情報,対馬では6～8月に採集されており、年2回程度発生するものと思われる.,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002871,species-5259,生態情報,対馬では6～8月に採集されており、年2回程度発生するものと思われる.,日本産蛾類標準図鑑2,224,\r\n",
+      "sourceImageSHA256": "90364e467ceaef6f7fecbe71e8dee22885cde81fac96b0913a29182b923cc9ab",
+      "printedPage": "224",
+      "basis": "ホソキモンアツバ species account, Standard Moths II printed p224; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003882",
+        "insect_id": "species-5263",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003882",
+        "insect_id": "species-5263",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "224",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003882,species-5263,生態情報,多化性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003882,species-5263,生態情報,多化性,日本産蛾類標準図鑑2,224,\r\n",
+      "sourceImageSHA256": "90364e467ceaef6f7fecbe71e8dee22885cde81fac96b0913a29182b923cc9ab",
+      "printedPage": "224",
+      "basis": "ニセミスジアツバ species account, Standard Moths II printed p224; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003883",
+        "insect_id": "species-5264",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003883",
+        "insect_id": "species-5264",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "224",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003883,species-5264,生態情報,多化性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003883,species-5264,生態情報,多化性,日本産蛾類標準図鑑2,224,\r\n",
+      "sourceImageSHA256": "90364e467ceaef6f7fecbe71e8dee22885cde81fac96b0913a29182b923cc9ab",
+      "printedPage": "224",
+      "basis": "シロテンムラサキアツバ species account, Standard Moths II printed p224; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002874",
+        "insect_id": "species-5266",
+        "note_type": "出現時期",
+        "content": "6～7月に採集されているが、きわめてまれ。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002874",
+        "insect_id": "species-5266",
+        "note_type": "出現時期",
+        "content": "6～7月に採集されているが、きわめてまれ。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "225",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002874,species-5266,出現時期,6～7月に採集されているが、きわめてまれ。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002874,species-5266,出現時期,6～7月に採集されているが、きわめてまれ。,日本産蛾類標準図鑑2,225,\r\n",
+      "sourceImageSHA256": "90364e467ceaef6f7fecbe71e8dee22885cde81fac96b0913a29182b923cc9ab",
+      "printedPage": "225",
+      "basis": "ハグルマアツバ species account, Standard Moths II printed p225; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003885",
+        "insect_id": "species-5272",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003885",
+        "insect_id": "species-5272",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "225",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003885,species-5272,生態情報,多化性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003885,species-5272,生態情報,多化性,日本産蛾類標準図鑑2,225,\r\n",
+      "sourceImageSHA256": "90364e467ceaef6f7fecbe71e8dee22885cde81fac96b0913a29182b923cc9ab",
+      "printedPage": "225",
+      "basis": "ヒロオビウスグロアツバ species account, Standard Moths II printed p225; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002878",
+        "insect_id": "species-5276",
+        "note_type": "生態情報",
+        "content": "幼虫はシダ類のコバノイシカグマ（コバノイシカグマ科）の生葉を食べる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002878",
+        "insect_id": "species-5276",
+        "note_type": "生態情報",
+        "content": "幼虫はシダ類のコバノイシカグマ（コバノイシカグマ科）の生葉を食べる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "226",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002878,species-5276,生態情報,幼虫はシダ類のコバノイシカグマ（コバノイシカグマ科）の生葉を食べる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002878,species-5276,生態情報,幼虫はシダ類のコバノイシカグマ（コバノイシカグマ科）の生葉を食べる,日本産蛾類標準図鑑2,226,\r\n",
+      "sourceImageSHA256": "4c4b654366b63ff7fe1c22b14fdbe0ccda3a88e02773ec41e61110acd111b660",
+      "printedPage": "226",
+      "basis": "フタスジアツバ species account, Standard Moths II printed p226; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002892-adult-season",
+        "insect_id": "species-5311",
+        "note_type": "出現時期",
+        "content": "暖地では4～9月に成虫が見られ、年2化以上しているものと思われる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002892-adult-season",
+        "insect_id": "species-5311",
+        "note_type": "出現時期",
+        "content": "暖地では4～9月に成虫が見られ、年2化以上しているものと思われる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "232",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002892-adult-season,species-5311,出現時期,暖地では4～9月に成虫が見られ、年2化以上しているものと思われる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002892-adult-season,species-5311,出現時期,暖地では4～9月に成虫が見られ、年2化以上しているものと思われる,日本産蛾類標準図鑑2,232,\r\n",
+      "sourceImageSHA256": "137532c3ed45fde7dd3a79f0a605044aedd67226a65f9425f98a07eebe17a251",
+      "printedPage": "232",
+      "basis": "クロスジアツバ species account, Standard Moths II printed p232; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002894",
+        "insect_id": "species-5313",
+        "note_type": "出現時期",
+        "content": "6～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002894",
+        "insect_id": "species-5313",
+        "note_type": "出現時期",
+        "content": "6～8月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "232",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002894,species-5313,出現時期,6～8月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002894,species-5313,出現時期,6～8月,日本産蛾類標準図鑑2,232,\r\n",
+      "sourceImageSHA256": "137532c3ed45fde7dd3a79f0a605044aedd67226a65f9425f98a07eebe17a251",
+      "printedPage": "232",
+      "basis": "ヨスジカバイロアツバ species account, Standard Moths II printed p232; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002895",
+        "insect_id": "species-5313",
+        "note_type": "生態情報",
+        "content": "沼沢地に生息し、6～8月に成虫が見られる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002895",
+        "insect_id": "species-5313",
+        "note_type": "生態情報",
+        "content": "沼沢地に生息し、6～8月に成虫が見られる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "232",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002895,species-5313,生態情報,沼沢地に生息し、6～8月に成虫が見られる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002895,species-5313,生態情報,沼沢地に生息し、6～8月に成虫が見られる,日本産蛾類標準図鑑2,232,\r\n",
+      "sourceImageSHA256": "137532c3ed45fde7dd3a79f0a605044aedd67226a65f9425f98a07eebe17a251",
+      "printedPage": "232",
+      "basis": "ヨスジカバイロアツバ species account, Standard Moths II printed p232; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002899",
+        "insect_id": "species-5317",
+        "note_type": "生態情報",
+        "content": "関東・中部地方の平地では4～9月に、山地では5～8月に得られており、年2～3回の発生があるものと思われる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002899",
+        "insect_id": "species-5317",
+        "note_type": "生態情報",
+        "content": "関東・中部地方の平地では4～9月に、山地では5～8月に得られており、年2～3回の発生があるものと思われる",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "233",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002899,species-5317,生態情報,関東・中部地方の平地では4～9月に、山地では5～8月に得られており、年2～3回の発生があるものと思われる,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002899,species-5317,生態情報,関東・中部地方の平地では4～9月に、山地では5～8月に得られており、年2～3回の発生があるものと思われる,日本産蛾類標準図鑑2,233,\r\n",
+      "sourceImageSHA256": "137532c3ed45fde7dd3a79f0a605044aedd67226a65f9425f98a07eebe17a251",
+      "printedPage": "233",
+      "basis": "ウスキミスジアツバ species account, Standard Moths II printed p233; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002900",
+        "insect_id": "species-5320",
+        "note_type": "出現時期",
+        "content": "3月から10月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002900",
+        "insect_id": "species-5320",
+        "note_type": "出現時期",
+        "content": "3月から10月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "233",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002900,species-5320,出現時期,3月から10月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002900,species-5320,出現時期,3月から10月,日本産蛾類標準図鑑2,233,\r\n",
+      "sourceImageSHA256": "137532c3ed45fde7dd3a79f0a605044aedd67226a65f9425f98a07eebe17a251",
+      "printedPage": "233",
+      "basis": "フサハラアツバ species account, Standard Moths II printed p233; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003893",
+        "insect_id": "species-5320",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003893",
+        "insect_id": "species-5320",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "233",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003893,species-5320,生態情報,多化性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003893,species-5320,生態情報,多化性,日本産蛾類標準図鑑2,233,\r\n",
+      "sourceImageSHA256": "137532c3ed45fde7dd3a79f0a605044aedd67226a65f9425f98a07eebe17a251",
+      "printedPage": "233",
+      "basis": "フサハラアツバ species account, Standard Moths II printed p233; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002905",
+        "insect_id": "species-5325",
+        "note_type": "出現時期",
+        "content": "成虫は、5～8月に採集されているので、年2回の発生があるだろう",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002905",
+        "insect_id": "species-5325",
+        "note_type": "出現時期",
+        "content": "成虫は、5～8月に採集されているので、年2回の発生があるだろう",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "234",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002905,species-5325,出現時期,成虫は、5～8月に採集されているので、年2回の発生があるだろう,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002905,species-5325,出現時期,成虫は、5～8月に採集されているので、年2回の発生があるだろう,日本産蛾類標準図鑑2,234,\r\n",
+      "sourceImageSHA256": "151225145c2260d9d78bba3b3e03546c97df432d982454c1690552cb35d003f3",
+      "printedPage": "234",
+      "basis": "ネグロアツバ species account, Standard Moths II printed p234; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002906",
+        "insect_id": "species-5327",
+        "note_type": "出現時期",
+        "content": "7～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002906",
+        "insect_id": "species-5327",
+        "note_type": "出現時期",
+        "content": "7～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "234",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002906,species-5327,出現時期,7～9月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002906,species-5327,出現時期,7～9月,日本産蛾類標準図鑑2,234,\r\n",
+      "sourceImageSHA256": "151225145c2260d9d78bba3b3e03546c97df432d982454c1690552cb35d003f3",
+      "printedPage": "234",
+      "basis": "クロミツボシアツバ species account, Standard Moths II printed p234; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002908",
+        "insect_id": "species-5328",
+        "note_type": "出現時期",
+        "content": "6～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002908",
+        "insect_id": "species-5328",
+        "note_type": "出現時期",
+        "content": "6～9月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "235",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002908,species-5328,出現時期,6～9月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002908,species-5328,出現時期,6～9月,日本産蛾類標準図鑑2,235,\r\n",
+      "sourceImageSHA256": "151225145c2260d9d78bba3b3e03546c97df432d982454c1690552cb35d003f3",
+      "printedPage": "235",
+      "basis": "ヒメクロアツバ species account, Standard Moths II printed p235; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001917",
+        "insect_id": "species-5330",
+        "note_type": "出現時期",
+        "content": "6～7月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001917",
+        "insect_id": "species-5330",
+        "note_type": "出現時期",
+        "content": "6～7月",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "235",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001917,species-5330,出現時期,6～7月,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001917,species-5330,出現時期,6～7月,日本産蛾類標準図鑑2,235,\r\n",
+      "sourceImageSHA256": "151225145c2260d9d78bba3b3e03546c97df432d982454c1690552cb35d003f3",
+      "printedPage": "235",
+      "basis": "クロテンナミアツバ species account, Standard Moths II printed p235; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003896",
+        "insect_id": "species-5332",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003896",
+        "insect_id": "species-5332",
+        "note_type": "生態情報",
+        "content": "多化性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "235",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003896,species-5332,生態情報,多化性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003896,species-5332,生態情報,多化性,日本産蛾類標準図鑑2,235,\r\n",
+      "sourceImageSHA256": "151225145c2260d9d78bba3b3e03546c97df432d982454c1690552cb35d003f3",
+      "printedPage": "235",
+      "basis": "オスグロナミアツバ species account, Standard Moths II printed p235; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003897",
+        "insect_id": "species-5339",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003897",
+        "insect_id": "species-5339",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "237",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1003897,species-5339,生態情報,年2化,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1003897,species-5339,生態情報,年2化,日本産蛾類標準図鑑2,237,\r\n",
+      "sourceImageSHA256": "708ee149f3979e20434ce03ca3c9a1b6cf5409824a54dc8cd053ef8ab33c1070",
+      "printedPage": "237",
+      "basis": "シロスジトモエ species account, Standard Moths II printed p237; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002911",
+        "insect_id": "species-5345",
+        "note_type": "出現時期",
+        "content": "日本では5月、8月、10～11月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002911",
+        "insect_id": "species-5345",
+        "note_type": "出現時期",
+        "content": "日本では5月、8月、10～11月に得られている",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "238",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002911,species-5345,出現時期,日本では5月、8月、10～11月に得られている,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002911,species-5345,出現時期,日本では5月、8月、10～11月に得られている,日本産蛾類標準図鑑2,238,\r\n",
+      "sourceImageSHA256": "1f89dd336738faabeddc9ed4f4997e6ba75153690b7cbaa47440359cde32c51a",
+      "printedPage": "238",
+      "basis": "ヤエナミクチバ species account, Standard Moths II printed p238; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001924",
+        "insect_id": "species-5375",
+        "note_type": "生態情報",
+        "content": "幼虫は黒い肉質の長い刺毛をもつ",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001924",
+        "insect_id": "species-5375",
+        "note_type": "生態情報",
+        "content": "幼虫は黒い肉質の長い刺毛をもつ",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "242",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1001924,species-5375,生態情報,幼虫は黒い肉質の長い刺毛をもつ,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001924,species-5375,生態情報,幼虫は黒い肉質の長い刺毛をもつ,日本産蛾類標準図鑑2,242,\r\n",
+      "sourceImageSHA256": "737dfc2924eeba2b443796e3218361abdeedb15fb30d334f0cf4fa8dc6007b36",
+      "printedPage": "242",
+      "basis": "ニジオビベニアツバ species account, Standard Moths II printed p242; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002931-adult-season",
+        "insect_id": "species-5382",
+        "note_type": "出現時期",
+        "content": "3～12月の長期に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002931-adult-season",
+        "insect_id": "species-5382",
+        "note_type": "出現時期",
+        "content": "3～12月の長期に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "243",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002931-adult-season,species-5382,出現時期,3～12月の長期に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002931-adult-season,species-5382,出現時期,3～12月の長期に出現する。,日本産蛾類標準図鑑2,243,\r\n",
+      "sourceImageSHA256": "737dfc2924eeba2b443796e3218361abdeedb15fb30d334f0cf4fa8dc6007b36",
+      "printedPage": "243",
+      "basis": "オキナワオオアカキリバ species account, Standard Moths II printed p243; independent original image confirms cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002932",
+        "insect_id": "species-5384",
+        "note_type": "出現時期",
+        "content": "3～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002932",
+        "insect_id": "species-5384",
+        "note_type": "出現時期",
+        "content": "3～10月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "243",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "beforeRaw": "note-1002932,species-5384,出現時期,3～10月に出現する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002932,species-5384,出現時期,3～10月に出現する。,日本産蛾類標準図鑑2,243,\r\n",
+      "sourceImageSHA256": "737dfc2924eeba2b443796e3218361abdeedb15fb30d334f0cf4fa8dc6007b36",
+      "printedPage": "243",
+      "basis": "カバイロオオアカキリバ species account, Standard Moths II printed p243; independent original image confirms cited page and existing text."
+    }
+  ]
+}
