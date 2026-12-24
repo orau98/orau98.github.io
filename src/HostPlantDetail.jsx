@@ -5,7 +5,7 @@ import { getCollectionPresentation, getCollectionRecordLabel } from './utils/pla
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import Papa from 'papaparse';
 import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
-import { formatInsectScientificNameReact, formatScientificNameReact } from './utils/scientificNameFormatter.jsx';
+import { formatInsectScientificNameReact, formatPlantScientificNameReact } from './utils/scientificNameFormatter.jsx';
 import { PlantStructuredData } from './components/StructuredData';
 import ImageModal from './components/ImageModal';
 import logger from './utils/logger';
@@ -2130,7 +2130,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                   </dt>
                   <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
                     {item.isScientificName
-                      ? formatScientificNameReact(item.value)
+                      ? formatPlantScientificNameReact(item.value)
                       : item.value}
                   </dd>
                 </div>
@@ -2161,7 +2161,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             { label: isEnglish ? 'Plants' : '植物', path: localizePath('/?tab=plants', locale) },
             {
               label: isEnglish && !isFamily && !isOrder && /[A-Za-z]/.test(primaryPlantName)
-                ? <span className="whitespace-nowrap break-keep">{formatScientificNameReact(primaryPlantName)}</span>
+                ? <span className="whitespace-nowrap break-keep">{formatPlantScientificNameReact(primaryPlantName)}</span>
                 : primaryPlantName,
             },
           ]}
@@ -2213,10 +2213,10 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           {/* 学名は単語間で自然に折り返す（nowrapだと長い亜種名でモバイル幅からはみ出す） */}
           <h1 className="text-3xl font-bold text-slate-800 dark:text-slate-100 text-left [overflow-wrap:anywhere]">
             {isEnglish
-              ? formatScientificNameReact(primaryPlantName, { allowWrap: true })
+              ? formatPlantScientificNameReact(primaryPlantName, { allowWrap: true })
               : /^[\u3040-\u30ff\u3400-\u9fff]/.test(decodedPlantName)
                 ? decodedPlantName
-                : formatScientificNameReact(displayLatin, { allowWrap: true })}
+                : formatPlantScientificNameReact(displayLatin, { allowWrap: true })}
           </h1>
           {/* h1が和名フォールバックのときは「Japanese name: 同じ和名」の重複表示を避ける */}
           {isEnglish && japaneseReference && primaryPlantName !== decodedPlantName && (
@@ -2231,7 +2231,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           )}
           {!isEnglish && plantScientificName && (
             <div className="mt-1 text-left text-slate-600 dark:text-slate-300 text-lg [overflow-wrap:anywhere]">
-              {formatScientificNameReact(plantScientificName, { allowWrap: true })}
+              {formatPlantScientificNameReact(plantScientificName, { allowWrap: true })}
             </div>
           )}
           </div>
@@ -2248,7 +2248,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
               ? (
                   <>
                     {(!isFamily && !isOrder && /[A-Za-z]/.test(primaryPlantName))
-                      ? formatScientificNameReact(primaryPlantName)
+                      ? formatPlantScientificNameReact(primaryPlantName)
                       : primaryPlantName}
                     {` group plants (${classificationMembers.length})`}
                   </>

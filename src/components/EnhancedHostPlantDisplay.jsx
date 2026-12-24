@@ -10,7 +10,7 @@ import { makeDetailLinkState } from '../utils/navState';
 import { buildPlantPath } from '../utils/siteTaxonomy';
 import { isEnglishLocale } from '../utils/locale';
 import { buildJapaneseReferenceLabel, getPrimaryEnglishName } from '../utils/englishNaming';
-import { formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatPlantScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 import { isPlantHostRecord } from '../utils/hostResource';
 import { HOST_STYLE, FLOWER_STYLE, buildShowMoreLabel } from '../utils/hostVisitStyle';
 import { getPublicHostPlantEvidenceNotes } from '../utils/publicHostPlantNotes';
@@ -322,7 +322,7 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {},
     const detail = plantDetails?.[canonical || name] || {};
     if (!isEnglish) return name;
     const primary = getPrimaryEnglishName({ scientificName: detail.scientificName, japaneseName: name, fallback: name });
-    return detail.scientificName ? formatScientificNameReact(primary, { allowWrap: true }) : primary;
+    return detail.scientificName ? formatPlantScientificNameReact(primary, { allowWrap: true }) : primary;
   };
 
   const items = summary.families.flatMap((family) => family.hasFamilyRecord
@@ -454,7 +454,7 @@ const HostPlantDetailCard = React.memo(({ plantGroup, locale = 'ja', plantDetail
               title={isEnglish ? `${primaryPlantName}${japaneseReference ? ` (${displayPlantName})` : ''}` : `${displayPlantName} の詳細へ`}
             >
               {isEnglish && plantDetail.scientificName
-                ? formatScientificNameReact(primaryPlantName, { allowWrap: true })
+                ? formatPlantScientificNameReact(primaryPlantName, { allowWrap: true })
                 : primaryPlantName}
             </Link>
           )}

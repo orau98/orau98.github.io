@@ -1,4 +1,5 @@
 import React from 'react';
+import { splitPlantScientificTypography } from './plantScientificTypography.js';
 import { splitInsectScientificName } from './insectScientificName.js';
 import { isEnglishLocale } from './locale.js';
 
@@ -370,6 +371,18 @@ export const formatScientificNameReact = (scientificName, options = {}) => {
   // それ以外の場合は全体をイタリック体にする
   return <em>{trimmed}</em>;
 };
+
+export function formatPlantScientificNameReact(value, options = {}) {
+  const parts = splitPlantScientificTypography(value);
+  if (!parts) return formatScientificNameReact(value, options);
+  return <>{parts.map((part, index) => (
+    part.italic
+      ? <em key={index} className={index === 0 && !options?.allowWrap && part.text.includes(' ') ? 'whitespace-nowrap' : undefined}>
+          {index === 0 && !options?.allowWrap ? part.text.replace(/ /g, '\u00A0') : part.text}
+        </em>
+      : <React.Fragment key={index}>{part.text}</React.Fragment>
+  ))}</>;
+}
 
 export function formatInsectScientificNameReact(value, options = {}) {
   const allowWrap = options?.allowWrap === true;

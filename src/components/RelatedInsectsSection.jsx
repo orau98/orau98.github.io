@@ -6,7 +6,7 @@ import { isEnglishLocale } from '../utils/locale';
 import { makeDetailLinkState } from '../utils/navState';
 import { RecordPlantLink, RecordRow, RecordToggle } from './ui/RecordRow';
 import { buildJapaneseReferenceLabel, getPrimaryEnglishName } from '../utils/englishNaming';
-import { formatInsectScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatInsectScientificNameReact, formatPlantScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 import ImageWithFallback from './ImageWithFallback';
 import { resolvePlaceholderSubject } from '../utils/placeholderSubject';
 import useInsectImageCandidates from '../hooks/useInsectImageCandidates';
@@ -242,7 +242,7 @@ const RelatedInsectsSection = ({ relatedMothsByPlant, allInsects, locale = 'ja',
                 </RecordToggle>
               )}>
                 <RecordPlantLink name={plant} locale={locale}>
-                  {isEnglish && plantScientificName ? formatScientificNameReact(plantLabel) : plantLabel}
+                  {isEnglish && plantScientificName ? formatPlantScientificNameReact(plantLabel) : plantLabel}
                 </RecordPlantLink>
               </RecordRow>
 

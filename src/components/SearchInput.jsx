@@ -1,7 +1,7 @@
 import React, { useEffect, useId, useMemo, useRef, useState, useCallback } from 'react';
 import { getSearchTypeLabel } from '../utils/siteTaxonomy';
 import { isEnglishLocale } from '../utils/locale';
-import { formatInsectScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatInsectScientificNameReact, formatPlantScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 
 const assignRef = (ref, value) => {
   if (!ref) return;
@@ -131,7 +131,7 @@ const getSuggestionBadgeClass = (type) => {
 const renderSuggestionScientificText = (text, isScientific, type) => {
   if (!text) return null;
   if (!isScientific) return text;
-  return type && type !== 'plant' ? formatInsectScientificNameReact(text) : formatScientificNameReact(text);
+  return type === 'plant' ? formatPlantScientificNameReact(text) : type ? formatInsectScientificNameReact(text) : formatScientificNameReact(text);
 };
 
 const useSearchHistory = (scope = 'default') => {
