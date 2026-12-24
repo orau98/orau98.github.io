@@ -1,0 +1,36 @@
+{
+  "base_tree": "f3bc810dd94cc67387f898850234bcf2034a3294",
+  "insect_id": "species-1138",
+  "scientific_name": "Lateantenna spiniharpella (Kuznetzov & Sinev, 1985)",
+  "source": {
+    "reference": "日本産蛾類標準図鑑3",
+    "page": "249",
+    "original_name": "Neoblastobasis spiniharpella Kuznetzov & Sinev, 1985",
+    "image": "/tmp/atlas_a_insects/coleo2-091.jpg",
+    "sha256": "19c33c5d5ea3772086d47e1649c4b5120fcc2c4f79ef6d8caed0e8b64d0c3847",
+    "reading": "Original p249 explicitly larvae eat fallen leaves and fallen fruit of Quercus; host list コナラ、ミズナラ (落ち葉、落下果実), ニンニク (球根), warehouse stored garlic bulb emergence. Do not generalize to live vegetation, or infer active garlic feeding."
+  },
+  "before_notes": [],
+  "new_note": {
+    "record_id": "note-lateantenna1138-original-20261224-01",
+    "insect_id": "species-1138",
+    "note_type": "生態情報",
+    "content": "幼虫はコナラやミズナラの落ち葉や落下果実を食べる。倉庫に貯蔵されていたニンニクの球根からも発生した記録がある。",
+    "reference": "日本産蛾類標準図鑑3",
+    "page": "249",
+    "year": ""
+  },
+  "host_scope": "No new plant host relation; ecology only. Original former combination confirmed by separate taxonomy evidence.",
+  "before_count": 9421,
+  "after_count": 9422,
+  "before_sha256": "6ff8cc724ab6799e381c698502fcaadfe49584cda31c6b91a07c4d11b3b51f5e",
+  "after_sha256": "876a1188b0ff0e0465f67afc7d7ab57a1e47088ae9020d8af210bee705b26933",
+  "new_raw": "note-lateantenna1138-original-20261224-01,species-1138,生態情報,幼虫はコナラやミズナラの落ち葉や落下果実を食べる。倉庫に貯蔵されていたニンニクの球根からも発生した記録がある。,日本産蛾類標準図鑑3,249,\r\n",
+  "unchanged_sha256": {
+    "normalized_data/insects.csv": "8c80abc878008afcc37fd21ecb03a265dfad2d08692e313c36f82d79ae6bf851",
+    "public/insects.csv": "8c80abc878008afcc37fd21ecb03a265dfad2d08692e313c36f82d79ae6bf851",
+    "normalized_data/hostplants.csv": "bc57a255d320c4c1c58d587153b6f151bcd8343401d6157791b9157965b3284b",
+    "public/hostplants.csv": "bc57a255d320c4c1c58d587153b6f151bcd8343401d6157791b9157965b3284b",
+    "normalized_data/plant_profiles.csv": "8c59fcc5ea559a3c2036ebee8cff88a406aab1e858db9d68aa8d984887a372c1"
+  }
+}
