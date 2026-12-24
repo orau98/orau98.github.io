@@ -1,3 +1,4 @@
+import {projectAphidIchigoPriorCsv} from './helpers/aphid-ichigo-successor.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -8,7 +9,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('original p61 Myrica gale exact source, one false relationship archived with complete predecessor and same-source note retained',()=>{
  const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
- const prior=projectJhj154MyricaPriorCsv(raw),old=rows(prior),all=rows(raw),m=new Map(old.map(z=>[z.record_id,z])),n=new Map(all.map(z=>[z.record_id,z]));
+ const prior=projectJhj154MyricaPriorCsv(raw),old=rows(prior),all=rows(projectAphidIchigoPriorCsv(raw)),m=new Map(old.map(z=>[z.record_id,z])),n=new Map(all.map(z=>[z.record_id,z]));
  assert.equal(f.archived.length,1);assert.equal(f.changed.length,1);assert.equal(all.length,old.length-1);
  const retired=f.archived[0].retired,c=f.changed[0];assert.deepEqual(m.get(retired.record_id),retired);assert(!n.has(retired.record_id));assert.deepEqual(m.get(c.before.record_id),c.before);assert.deepEqual(n.get(c.after.record_id),c.after);
  assert.deepEqual(c.changedFields,['reference']);assert.equal(c.after.plant_name,'ヤチヤナギ');assert.equal(retired.plant_name,'ヤマモモ');assert.equal(c.after.notes,retired.notes);

@@ -1,0 +1,108 @@
+{
+  "scope": "Two false adjacent source relationships archived and correct same-source evidence preserved; one exact source quote correction, standard name unchanged.",
+  "before_host_csv_sha256": "442f4bbc0a87cc95671afc2ecb37dfed9cfbdc57782d3081beacdbac05f8c721",
+  "after_host_csv_sha256": "23a8994a9611c8b9c0de8ed14c0e9735dccd046859793a1f499b1f85e27d1255",
+  "before_count": 22051,
+  "after_count": 22049,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-902566",
+        "insect_id": "species-21287",
+        "plant_name": "カダイチゴ",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "コロニーは大きい"
+      },
+      "original_text": "hostplant-902566,species-21287,カダイチゴ,,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは大きい\r\n",
+      "original_line_index": 8090,
+      "successor_id": "hostplant-aburamushi-ocr-audit-20260705-0009",
+      "reason": "Wrong adjacent taxon; keep correct same-source row and full historical audit."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-902567",
+        "insect_id": "species-21287",
+        "plant_name": "クマイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "コロニーは大きい"
+      },
+      "original_text": "hostplant-902567,species-21287,クマイチゴ,バラ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは大きい\r\n",
+      "original_line_index": 8091,
+      "successor_id": "hostplant-aburamushi-ocr-audit-20260705-0010",
+      "reason": "Wrong adjacent taxon; keep correct same-source row and full historical audit."
+    }
+  ],
+  "changed": [
+    {
+      "before": {
+        "record_id": "hostplant-aburamushi-ocr-audit-20260705-0009",
+        "insect_id": "species-21249",
+        "plant_name": "カジイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "原文「カチイチゴ」をカジイチゴとして補正 / コロニーは大きい"
+      },
+      "after": {
+        "record_id": "hostplant-aburamushi-ocr-audit-20260705-0009",
+        "insect_id": "species-21249",
+        "plant_name": "カジイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "原文「カヂイチゴ」をカジイチゴとして補正 / コロニーは大きい"
+      },
+      "beforeRaw": "hostplant-aburamushi-ocr-audit-20260705-0009,species-21249,カジイチゴ,バラ科,文献,新梢の茎,,日本原色アブラムシ図鑑,原文「カチイチゴ」をカジイチゴとして補正 / コロニーは大きい\r\n",
+      "afterRaw": "hostplant-aburamushi-ocr-audit-20260705-0009,species-21249,カジイチゴ,バラ科,文献,新梢の茎,,日本原色アブラムシ図鑑,原文「カヂイチゴ」をカジイチゴとして補正 / コロニーは大きい\r\n",
+      "changedFields": [
+        "notes"
+      ],
+      "reason": "Direct enlarged original p396 explicitly カヂイチゴ; preserve former incorrect quoted カチイチゴ in full fixture, standard plant name カジイチゴ unchanged."
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "hostplant-902568",
+      "insect_id": "species-21287",
+      "plant_name": "ナワシロイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "生長点および葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "葉は巻縮する"
+    },
+    {
+      "record_id": "hostplant-aburamushi-ocr-audit-20260705-0010",
+      "insect_id": "species-21249",
+      "plant_name": "クマイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "新梢の茎",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きい"
+    }
+  ],
+  "source_images": [
+    {
+      "image": "/tmp/prey-aphid511/p-087.jpg",
+      "sha256": "d92cdb8f2307b61fe535ec03bb5fb17c41063d3dba18a66388c39d652d029c3b",
+      "reference": "日本原色アブラムシ図鑑",
+      "pages": "396–397",
+      "reading": "No170 left Aphis ichigo カヂイチゴアブラムシ lists カヂイチゴ、クマイチゴ and new-shoot stems large colonies. No171 right A. ichigocola sole host ナワシロイチゴ, growing point and leaf reverse. Two false adjacent records unsupported; proper target rows already preserve evidence."
+    }
+  ]
+}
