@@ -1,0 +1,251 @@
+{
+  "scope": "independent direct original p60 and full before prior erratum retained row; no additional host, source-specific field leaf collection then rearing, no feeding organ inferred",
+  "before": {
+    "record_id": "hostplant-913359",
+    "insect_id": "species-6021",
+    "plant_name": "ホロムイイチゴ",
+    "plant_family": "バラ科",
+    "observation_type": "",
+    "plant_part": "",
+    "life_stage": "",
+    "reference": "ga-tsushin-154-ogi-lithomoia-1989",
+    "notes": "ホロムイイチゴ（Rubus chamaemorus、バラ科）を食草として確認"
+  },
+  "after": {
+    "record_id": "hostplant-913359",
+    "insect_id": "species-6021",
+    "plant_name": "ホロムイイチゴ",
+    "plant_family": "バラ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "",
+    "life_stage": "幼虫",
+    "reference": "ga-tsushin-154-ogi-lithomoia-1989 p. 60",
+    "notes": "1988年6月11日、北海道猿払村浅茅野でホロムイイチゴの葉上から12〜20 mmの亜終齢幼虫8頭を採集 / 飼育では6月25日に土中に潜り、8月25日に雌2頭が羽化した / 摂食部位は原報では明記されていない"
+  },
+  "protected_erratum_retained": [
+    {
+      "record_id": "record-007776",
+      "insect_id": "species-6021",
+      "plant_name": "ホザキシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "国内",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": "ヨーロッパでは各種の樹種を食す"
+    },
+    {
+      "record_id": "hostplant-913359",
+      "insect_id": "species-6021",
+      "plant_name": "ホロムイイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "ga-tsushin-154-ogi-lithomoia-1989",
+      "notes": "ホロムイイチゴ（Rubus chamaemorus、バラ科）を食草として確認"
+    }
+  ],
+  "protected_current_successor": {
+    "record_id": "hostplant-913308",
+    "insect_id": "species-6021",
+    "plant_name": "ホザキシモツケ",
+    "plant_family": "バラ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "",
+    "life_stage": "幼虫",
+    "reference": "ga-tsushin-131-ogi-1985a p. 83; ga-tsushin-154-ogi-lithomoia-1989 p. 60",
+    "notes": "1984年6月18日、北海道苫小牧市柏原でホザキシモツケの枝上・葉上から幼虫8頭を採集し、飼育により9月10〜15日に雄4頭・雌1頭が羽化した / 1985年（蛾類通信131:83）の学名 Sanguisorba tenuifolia は誤記で、著者が1989年（蛾類通信154:60）に Spiraea pinnatifidum（原典綴り）と訂正 / 食草名はホザキシモツケ"
+  },
+  "source": {
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=12",
+    "printed_page": "60",
+    "pdf_sha256": "85b9dabb9f3f285076c055e525a3e9266913ced3b4b2a48b81ac8e3826229d3c",
+    "raster_png_sha256": "d6e5fef74b71487d2c6f50dc75fbf596d698b71f40c797267e340f3042ebba28",
+    "source_tier": "D independent visual original verified actual PDF p60",
+    "source_fact": "Rubus chamaemorus L. food plant, 1988-06-11 eight penultimate-instar larvae 12–20 mm collected from leaves 猿払村浅茅野, June25 entered soil, August25 two females emerged. No precise ingestion organ specified."
+  },
+  "before_sha256": "0fecb6f7ac246ff6c8e210eda58373f13f6fc2964bc577cc22d5a9adacb2dc4a",
+  "after_sha256": "30ca201dc371df6f6258d671899e750bd68261bbadd1d9985afa313a320fdc35",
+  "before_count": 21909,
+  "after_count": 21909,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-913359",
+        "insect_id": "species-6021",
+        "plant_name": "ホロムイイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-154-ogi-lithomoia-1989",
+        "notes": "ホロムイイチゴ（Rubus chamaemorus、バラ科）を食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-913359",
+        "insect_id": "species-6021",
+        "plant_name": "ホロムイイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-154-ogi-lithomoia-1989 p. 60",
+        "notes": "1988年6月11日、北海道猿払村浅茅野でホロムイイチゴの葉上から12〜20 mmの亜終齢幼虫8頭を採集 / 飼育では6月25日に土中に潜り、8月25日に雌2頭が羽化した / 摂食部位は原報では明記されていない"
+      },
+      "beforeRaw": "hostplant-913359,species-6021,ホロムイイチゴ,バラ科,,,,ga-tsushin-154-ogi-lithomoia-1989,ホロムイイチゴ（Rubus chamaemorus、バラ科）を食草として確認\r\n",
+      "afterRaw": "hostplant-913359,species-6021,ホロムイイチゴ,バラ科,野外（国内）,,幼虫,ga-tsushin-154-ogi-lithomoia-1989 p. 60,1988年6月11日、北海道猿払村浅茅野でホロムイイチゴの葉上から12〜20 mmの亜終齢幼虫8頭を採集 / 飼育では6月25日に土中に潜り、8月25日に雌2頭が羽化した / 摂食部位は原報では明記されていない\r\n",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "reference",
+        "notes"
+      ]
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-004125",
+      "insect_id": "species-6021",
+      "plant_name": "ヤチイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "北海道"
+    },
+    {
+      "record_id": "hostplant-004127",
+      "insect_id": "species-6021",
+      "plant_name": "スイカズラ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "多くの樹種を食す"
+    },
+    {
+      "record_id": "hostplant-004128",
+      "insect_id": "species-6021",
+      "plant_name": "コケモモ",
+      "plant_family": "ツツジ科",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "特に利用する"
+    },
+    {
+      "record_id": "hostplant-091000",
+      "insect_id": "species-6021",
+      "plant_name": "バラ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-091001",
+      "insect_id": "species-6021",
+      "plant_name": "カバノキ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-091002",
+      "insect_id": "species-6021",
+      "plant_name": "クロウメモドキ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-091003",
+      "insect_id": "species-6021",
+      "plant_name": "ヤナギ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-091004",
+      "insect_id": "species-6021",
+      "plant_name": "ユキノシタ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-091005",
+      "insect_id": "species-6021",
+      "plant_name": "ツツジ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-091006",
+      "insect_id": "species-6021",
+      "plant_name": "ヤマモモ科",
+      "plant_family": "",
+      "observation_type": "国外",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007775",
+      "insect_id": "species-6021",
+      "plant_name": "ホロムイイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "国内",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": "ヨーロッパでは各種の樹種を食す"
+    },
+    {
+      "record_id": "record-007776",
+      "insect_id": "species-6021",
+      "plant_name": "ホザキシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "国内",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": "ヨーロッパでは各種の樹種を食す"
+    },
+    {
+      "record_id": "hostplant-913308",
+      "insect_id": "species-6021",
+      "plant_name": "ホザキシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "ga-tsushin-131-ogi-1985a p. 83; ga-tsushin-154-ogi-lithomoia-1989 p. 60",
+      "notes": "1984年6月18日、北海道苫小牧市柏原でホザキシモツケの枝上・葉上から幼虫8頭を採集し、飼育により9月10〜15日に雄4頭・雌1頭が羽化した / 1985年（蛾類通信131:83）の学名 Sanguisorba tenuifolia は誤記で、著者が1989年（蛾類通信154:60）に Spiraea pinnatifidum（原典綴り）と訂正 / 食草名はホザキシモツケ"
+    }
+  ]
+}
