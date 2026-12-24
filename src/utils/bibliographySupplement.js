@@ -1,6 +1,21 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "ga-tsushin-165-sugi-1991-aptalis-pupa",
+    "type": "article",
+    "title": "ナカキノメイガの蛹をガガイモから採集",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1991",
+    "journal": "蛾類通信",
+    "issue": "165",
+    "pages": "262",
+    "pageLinks": {
+      "p. 262": "https://publ.moth.jp/tsushin/151-200/jhj165.pdf#page=6"
+    }
+  },
+  {
     "key": "matsui-2024-pingasa",
     "type": "article",
     "title": "タイワンアヤシャク幼虫をフカノキの花序から採集",

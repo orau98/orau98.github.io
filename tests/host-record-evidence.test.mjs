@@ -140,6 +140,16 @@ test('all retained normalized host records preserve source metadata instead of f
   }
   assert.equal(gleneaBlankIds.size,16);
   assert.ok(corrected.size<=128,'bounded prior plus sixteen exact unconfirmed feeding categories');
+  const sugi165=JSON.parse(fs.readFileSync(new URL('../data/source_audits/sugi165-pupa-original-2026-12-23.json',import.meta.url),'utf8'));
+  const sugiLive=hosts.find(row=>row.record_id===sugi165.id);
+  const {__recordIndex,...sugiRow}=sugiLive;
+  assert.deepEqual(sugiRow,sugi165.after);
+  assert.equal(sugi165.before.observation_type,'');
+  assert.equal(sugi165.id,'hostplant-906664');
+  assert.ok(records.has(sugi165.id)&&!corrected.has(sugi165.id));
+  assert.equal(sugiRow.observation_type,'採集植物');
+  corrected.add(sugi165.id);
+  assert.ok(corrected.size<=129,'bounded prior plus one exact original pupal collection');
 
 
   // These two original blank-observation rows were archived because their

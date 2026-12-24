@@ -142,7 +142,10 @@ test('four real release records retain raw evidence and plant names, lose only t
   const live=csv('hostplants.csv');
   const liveById=new Map(live.map(r=>[r.record_id,r]));
   for(const c of glenea16)assert.deepEqual(liveById.get(c.id),c.after,c.id);
-  const currentRows=projectToPriorPrey11(live.map(projectGleneaPredecessor).map(projectPage104Predecessor));
+  const sugi165=JSON.parse(readFileSync(new URL('../data/source_audits/sugi165-pupa-original-2026-12-23.json',import.meta.url),'utf8'));
+  assert.equal(sugi165.id,'hostplant-906664');
+  assert.deepEqual(liveById.get(sugi165.id),sugi165.after,sugi165.id);
+  const currentRows=projectToPriorPrey11(live.map(row=>row.record_id===sugi165.id?sugi165.before:row).map(projectGleneaPredecessor).map(projectPage104Predecessor));
   const later=JSON.parse(readFileSync(new URL('../data/source_audits/nonfeeding-roles-direct-2026-12-23.json',import.meta.url),'utf8'));
   const byId=new Map(currentRows.map(row=>[row.record_id,row]));
   const successor=new Map(later.changes.map(row=>[row.id,row]));
