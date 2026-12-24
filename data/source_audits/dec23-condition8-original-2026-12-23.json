@@ -1,0 +1,328 @@
+{
+  "base_tree": "6f0bc439b7760448c5bcab3938d220f9908b01c8",
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-907287",
+        "insect_id": "species-4950",
+        "plant_name": "リュウキュウガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "リュウキュウガキ Diospyros maritima（カキノキ科）から幼虫を採取・飼育"
+      },
+      "after": {
+        "record_id": "hostplant-907287",
+        "insect_id": "species-4950",
+        "plant_name": "リュウキュウガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "富永（2008）が石垣島のリュウキュウガキから幼虫2頭を採集し、飼育羽化を確認（蛾類通信250:444–446）"
+      },
+      "status": "exact_candidate",
+      "source": "Tinea21(2) p66 PDF24 + JHJ250 pp444–446 PDF2–4",
+      "evidence": "Kishida引用はTominaga2008。石垣リュウキュウガキ幼虫2頭採集、Fig2摂食中、飼育羽化、葉関連明記。",
+      "changedFields": [
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913423",
+        "insect_id": "species-5164",
+        "plant_name": "シマツユクサ",
+        "plant_family": "ツユクサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "シマツユクサ Commelina diffusa（ツユクサ科）を食草"
+      },
+      "after": {
+        "record_id": "hostplant-913423",
+        "insect_id": "species-5164",
+        "plant_name": "シマツユクサ",
+        "plant_family": "ツユクサ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "沖縄島でシマツユクサ Commelina diffusa から飼育羽化したタイプ標本に基づく記録"
+      },
+      "status": "exact_candidate",
+      "source": "Tinea21(2) p64 PDF22",
+      "evidence": "シマツユクサから飼育羽化したタイプ標本。引用富永2010。JHJ219のH.masurialisは本種に引用不可。",
+      "limitation": "Kishida p64 states reared from Commelina and host plant; direct Tominaga2010 誘蛾燈 source unavailable, no explicit larval stage. Retain blank stage.",
+      "changedFields": [
+        "observation_type",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913424",
+        "insect_id": "species-5169",
+        "plant_name": "キダチハマグルマ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "キダチハマグルマ Wadalia biflora（キク科）から飼育羽化"
+      },
+      "after": {
+        "record_id": "hostplant-913424",
+        "insect_id": "species-5169",
+        "plant_name": "キダチハマグルマ",
+        "plant_family": "キク科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "沖縄島具志頭村でキダチハマグルマから飼育羽化したタイプ標本に基づく記録"
+      },
+      "status": "exact_candidate",
+      "source": "Tinea21(2) p64 PDF22 + JHJ219 p372 PDF14",
+      "evidence": "キダチハマグルマ葉裏幼虫を野外発見、飼育羽化。タイプ標本の飼育記録。",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913425",
+        "insect_id": "species-5170",
+        "plant_name": "ケタデ",
+        "plant_family": "タデ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "ケタデ Polygonum barbatum（タデ科）から飼育羽化"
+      },
+      "after": {
+        "record_id": "hostplant-913425",
+        "insect_id": "species-5170",
+        "plant_name": "ケタデ",
+        "plant_family": "タデ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "沖縄島でケタデ Polygonum barbatum から飼育羽化したタイプ標本に基づく記録"
+      },
+      "status": "exact_candidate",
+      "source": "Tinea21(2) p65 PDF23 + JHJ237 pp211–212 PDF5–6",
+      "evidence": "ケタデから飼育羽化した標本。同原報で野外ケタデ摂食幼虫、飼育羽化。237の発行年2006（岸田参考文献は2007）。",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907326",
+        "insect_id": "species-5608",
+        "plant_name": "クロマメノキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "保田信紀,渡辺康之 (1985)",
+        "notes": "幼虫はガンコウラン、クロマメノキ、コケモモを摂食するが、特にガンコウランを好む"
+      },
+      "after": {
+        "record_id": "hostplant-907326",
+        "insect_id": "species-5608",
+        "plant_name": "クロマメノキ",
+        "plant_family": "ツツジ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "保田信紀,渡辺康之 (1985)",
+        "notes": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食"
+      },
+      "status": "exact_candidate",
+      "source": "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=8",
+      "evidence": "p120 Syngrapha nyiwonis. 飼育下で3植物を与え、成長、ガンコウランを好食。ハイマツは前蛹営繭場所の別記録、野外食草としては追加しない。部位、羽化未記載。",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913310",
+        "insect_id": "species-5608",
+        "plant_name": "ガンコウラン",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "保田信紀,渡辺康之 (1985)",
+        "notes": "幼虫はガンコウラン、クロマメノキ、コケモモを摂食するが、特にガンコウランを好む"
+      },
+      "after": {
+        "record_id": "hostplant-913310",
+        "insect_id": "species-5608",
+        "plant_name": "ガンコウラン",
+        "plant_family": "ツツジ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "保田信紀,渡辺康之 (1985)",
+        "notes": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食"
+      },
+      "status": "exact_candidate",
+      "source": "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=8",
+      "evidence": "p120 Syngrapha nyiwonis. 飼育下で3植物を与え、成長、ガンコウランを好食。ハイマツは前蛹営繭場所の別記録、野外食草としては追加しない。部位、羽化未記載。",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913311",
+        "insect_id": "species-5608",
+        "plant_name": "コケモモ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "保田信紀,渡辺康之 (1985)",
+        "notes": "幼虫はガンコウラン、クロマメノキ、コケモモを摂食するが、特にガンコウランを好む"
+      },
+      "after": {
+        "record_id": "hostplant-913311",
+        "insect_id": "species-5608",
+        "plant_name": "コケモモ",
+        "plant_family": "ツツジ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "保田信紀,渡辺康之 (1985)",
+        "notes": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食"
+      },
+      "status": "exact_candidate",
+      "source": "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=8",
+      "evidence": "p120 Syngrapha nyiwonis. 飼育下で3植物を与え、成長、ガンコウランを好食。ハイマツは前蛹営繭場所の別記録、野外食草としては追加しない。部位、羽化未記載。",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "host-literature-20261201-019",
+        "insect_id": "species-1726",
+        "plant_name": "リンドウ",
+        "plant_family": "リンドウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "suzuki-2023-gynnidomorpha",
+        "notes": "国内で幼虫によるリンドウ Gentiana scabra var. buergeri の食害が報告された"
+      },
+      "after": {
+        "record_id": "host-literature-20261201-019",
+        "insect_id": "species-1726",
+        "plant_name": "リンドウ",
+        "plant_family": "リンドウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "suzuki-2023-gynnidomorpha",
+        "notes": "岩手県で栽培リンドウ Gentiana scabra var. buergeri から著者が幼虫を採集し、茎の食害を図示した / 幼虫による茎内部の摂食が記載されている / 野生リンドウでの幼虫記録は本報では確認されていない"
+      },
+      "status": "candidate",
+      "evidence": "p106 author collected numerous larvae and adults from G. scabra var. buergeri growing in Iwate and photographed stem damage; p108 Fig4B labeled larval damage to stem; p110 stem boring/coring described with references; p111 states larvae commonly feed on cultivated gentian in Hokkaido and Honshu but no wild gentian larval records. Field category means nonexperimental collection on planted host, not wild plant.",
+      "source": "Suzuki et al.2023 Applied Entomology and Zoology 58:105–112, DOI10.1007/s13355-022-00811-8 p106,108 Fig4B,110,111 https://link.springer.com/content/pdf/10.1007/s13355-022-00811-8.pdf#page=4",
+      "changedFields": [
+        "observation_type",
+        "plant_part",
+        "notes"
+      ]
+    }
+  ],
+  "retain": [
+    {
+      "before": {
+        "record_id": "hostplant-907286",
+        "insect_id": "species-5359",
+        "plant_name": "イソヤマアオキ",
+        "plant_family": "ツヅラフジ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "沖縄島でイソヤマアオキから飼育羽化した個体に基づく記録 / 原報の和名は「コウシュウヤク」"
+      },
+      "after": {
+        "record_id": "hostplant-907286",
+        "insect_id": "species-5359",
+        "plant_name": "イソヤマアオキ",
+        "plant_family": "ツヅラフジ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "沖縄島でイソヤマアオキから飼育羽化した個体に基づく記録 / 原報の和名は「コウシュウヤク」"
+      },
+      "status": "retain",
+      "source": "Tinea21(2) p63 PDF21",
+      "evidence": "タイプ標本Cocculus laurifolius飼育羽化。原報コウシュウヤク、現行正規名イソヤマアオキ。"
+    }
+  ],
+  "source_image_hashes": {
+    "kishida2010-22.jpg": "29449ba6fcb191d276ed8d48ee2cb060d39252322ed9328ee25407dc482a9032",
+    "kishida2010-23.jpg": "d35094481c636f17ddf55bbb8eb532177c7cf23bb1b76f6245876f6c6d2bdcbf",
+    "kishida2010-24.jpg": "b5ea5ca8456ea91692fbb3d5436cc99ca1f51633c64d3f2c74e09df00ade169f",
+    "jhj133-yasuda-08.jpg": "4da95727bf3b117f7ed40483cfc09d65d96d91f716e86044a3f03a0de04aefc4",
+    "jhj250-review-02.jpg": "58a8e87828f4e67e26ff5bf8e3221d16b3c163112f78f6c12f653e975b633f06",
+    "jhj250-review-03.jpg": "2959001ea736cfbd39b5a3671c6d9926d78f3b982eb8141b3e302bcfd11226ef",
+    "jhj250-review-04.jpg": "660d13c3599ebc48f1ca65d702fc9c888b159db26173f4d0880308179ba88ecd",
+    "jhj219-review-14.jpg": "d1efbb548ffc455f4fc21335eed6050ff5eea689345da8ea919d6cfa306384e0",
+    "jhj237-review-05.jpg": "a51abd346f32c561e506308d81e8d25ddaaa5b8878d7c7704b4e46a82735a450",
+    "jhj237-review-06.jpg": "193ea1e474ea984b9e7ed983b1ce5e1336af8e1b30706516069c3f14e5bded3c",
+    "suzuki23-gyn-2.jpg": "2484a6bea6366853740f969ac7a49c84300923330d050313afc5f1582381452e",
+    "suzuki23-gyn-4.jpg": "a7daeff836912e0ec2a6f6997a42f312627004d5e48b215c59094ec353780068",
+    "suzuki23-gyn-6.jpg": "286b1f870e5a6d2fdaa09d0c244e6a8e751e91c2291184bd74e426879f726533",
+    "suzuki23-gyn-7.jpg": "b40d3af70b85193f6b0e85c3fcc35a73f3d559ee73ae0e10258c92c7a672b9e6"
+  },
+  "hold": "Eustoma grandiflorum formerly cited, identity explicitly uncertain in current original, not added.",
+  "noteDelimiterNormalization": [
+    {
+      "id": "hostplant-907326",
+      "before": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育。ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食",
+      "after": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食"
+    },
+    {
+      "id": "hostplant-913310",
+      "before": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育。ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食",
+      "after": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食"
+    },
+    {
+      "id": "hostplant-913311",
+      "before": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育。ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食",
+      "after": "大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食"
+    },
+    {
+      "id": "host-literature-20261201-019",
+      "before": "岩手県で栽培リンドウ Gentiana scabra var. buergeri から著者が幼虫を採集し、茎の食害を図示した。幼虫による茎内部の摂食が記載されている。野生リンドウでの幼虫記録は本報では確認されていない。",
+      "after": "岩手県で栽培リンドウ Gentiana scabra var. buergeri から著者が幼虫を採集し、茎の食害を図示した / 幼虫による茎内部の摂食が記載されている / 野生リンドウでの幼虫記録は本報では確認されていない"
+    }
+  ]
+}

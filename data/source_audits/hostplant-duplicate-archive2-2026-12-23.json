@@ -1,0 +1,71 @@
+{
+  "scope": "Exact duplicate erroneous botanical relation. Both original rows remain fully preserved here, with their original citations and the independently confirmed retained correct source records. There is no independently documented relation for the old generalized plant label in the two current species records. Not a negative claim about potential host use elsewhere.",
+  "source_before_sha256": "0ceb036a9718002661c4cc63217a00229dd1695827ca28c8132042e42a1d53bb",
+  "changes": [
+    {
+      "retired": {
+        "record_id": "hostplant-905931",
+        "insect_id": "species-3300",
+        "plant_name": "ヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "富永智 (1998)",
+        "notes": "ヒルガオ科のグンバイヒルガオ Ipomoea pescaprae (L.) Sweet ssp. brasiliensis (L.) Ooststr.を食草として確認"
+      },
+      "retired_line_index": 10970,
+      "retired_raw_line": "hostplant-905931,species-3300,ヒルガオ,ヒルガオ科,,,,富永智 (1998),ヒルガオ科のグンバイヒルガオ Ipomoea pescaprae (L.) Sweet ssp. brasiliensis (L.) Ooststr.を食草として確認\r\n",
+      "retained": {
+        "record_id": "hostplant-913271",
+        "insect_id": "species-3300",
+        "plant_name": "グンバイヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-201-tominaga-1998-thyridid-pyralid p. 7",
+        "notes": "ヒルガオ科のグンバイヒルガオ Ipomoea pescaprae (L.) Sweet ssp. brasiliensis (L.) Ooststr.を食草として確認"
+      },
+      "source_url": "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=7",
+      "reason": "Tominaga 1998, JHJ 201, pp.7–8, p.7 and p.8 Figures 4–5. 原著は海岸のグンバイヒルガオ Ipomoea pescaprae ssp. brasiliensis の中脈で二つ折りにされた葉中の幼虫、持ち帰り蛹化後約2週間で羽化。ヒルガオを別種食草とは記録していない。",
+      "pdf_sha256": "a5d2e56f1a7df5447e92b0b8e6d127630b2656ed8046cd7b42a41d74e6515c34",
+      "image_sha256": {
+        "jhj201-p7.jpg": "36c04386d985d8d24f1eff6d10aefe15630683fe108c2636d68788ade19d4f1b",
+        "jhj201-p8.jpg": "2bafa67df322f98d14dd35873a44fa6dea40bd147c7b7179d3f7eb903028dab3"
+      }
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-905936",
+        "insect_id": "species-2795",
+        "plant_name": "ツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "村瀬ますみ (1999)",
+        "notes": "モチツツジ（ツツジ科 Rhododendron macrosepalum）での寄生を確認"
+      },
+      "retired_line_index": 10973,
+      "retired_raw_line": "hostplant-905936,species-2795,ツツジ,ツツジ科,,,,村瀬ますみ (1999),モチツツジ（ツツジ科 Rhododendron macrosepalum）での寄生を確認\r\n",
+      "retained": {
+        "record_id": "hostplant-913275",
+        "insect_id": "species-2795",
+        "plant_name": "モチツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-204-murase-1999-phycitinae p. 61",
+        "notes": "モチツツジ（ツツジ科 Rhododendron macrosepalum）での寄生を確認"
+      },
+      "source_url": "https://publ.moth.jp/tsushin/201-250/jhj204.pdf#page=5",
+      "reason": "Murase 1999, JHJ 204, p.61. 原著は和歌山市東部の里山でモチツツジ Rhododendron macrosepalum の葉を糸で綴った幼虫の巣、糸に糞、採集1998-08-24、その後羽化。別出典の長崎県アザレア記録にも言及するが、著者自身の採集・飼育記録はモチツツジ。旧行のツツジは原典植物の不正確な一般化。",
+      "pdf_sha256": "00396a0e4f955e87f90737747985dff635fea4361aeeb658edcda0b3f429534d",
+      "image_sha256": {
+        "jhj204-p5.jpg": "8a541e60d0b2e5bf5c23b33e4ca1d59b3fae9ec70bfeab383985d417a860e1d5"
+      }
+    }
+  ]
+}

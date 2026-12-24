@@ -1,25 +1,34 @@
 plant_name,kind,count,sample_insect_id,reference
 枯れ葉,substrate/resource,17,species-0262,日本産蛾類標準図鑑3
-朽ち木,substrate/resource,6,species-0288,日本産蛾類標準図鑑3
+朽ち木,substrate/resource,7,species-0288,日本産蛾類標準図鑑3
+昆虫の死骸,substrate/resource,4,species-0260,日本産蛾類標準図鑑3
+毛織物,substrate/resource,3,species-0270,日本産蛾類標準図鑑3
 枯れ木,substrate/resource,3,species-0288,日本産蛾類標準図鑑3
+カワラタケ,substrate/resource,3,species-5001,日本産蛾類標準図鑑2
 枯葉,substrate/resource,3,species-2063,日本のハマキガ2
-魚粉などの動物質,suspicious/ambiguous,2,species-0271,日本産蛾類標準図鑑3
+動物の毛皮,substrate/resource,2,species-0271,日本産蛾類標準図鑑3
+魚粉,substrate/resource,2,species-0271,日本産蛾類標準図鑑3
 菌類に侵された枯れ木,substrate/resource,2,species-0910,日本産蛾類標準図鑑3
 樹皮,substrate/resource,2,species-3711,日本産蛾類標準図鑑1
-カワラタケ,substrate/resource,2,species-5001,日本産蛾類標準図鑑2
-カワラタケ  などの菌,substrate/resource,2,species-5006,日本産蛾類標準図鑑2
 落ち葉,substrate/resource,2,species-0966,日本産蛾類標準図鑑3
-カワラタケ  などの菌類,substrate/resource,2,species-5006,日本産蛾類標準図鑑2
-シリアル食品や豆類などの植物性のもの,suspicious/ambiguous,1,species-0271,日本産蛾類標準図鑑3
+タマチョレイタケ科の菌類（種不明）,substrate/resource,2,species-23266,park-et-al-2025-morophaga
+羽毛,substrate/resource,2,species-0271,日本産蛾類標準図鑑3
+アリの巣,substrate/resource,1,species-0260,日本産蛾類標準図鑑3
+動物の毛や鳥の羽,substrate/resource,1,species-0270,日本産蛾類標準図鑑3
+ハトの巣,substrate/resource,1,species-0270,日本産蛾類標準図鑑3
+モグラの巣,substrate/resource,1,species-0270,日本産蛾類標準図鑑3
+シリアル食品,substrate/resource,1,species-0271,日本産蛾類標準図鑑3
 朽ち木・枯れ木の樹皮,substrate/resource,1,species-0294,日本産蛾類標準図鑑3
 キノコ,substrate/resource,1,species-0322,日本産蛾類標準図鑑3
-トウゴマ枯れ果,substrate/resource,1,species-3946,日本産蛾類標準図鑑1
-菌類の生葉,substrate/resource,1,species-5255,日本産蛾類標準図鑑2
-アブラナ科その他の草本など多種の植物,suspicious/ambiguous,1,species-5732,日本産蛾類標準図鑑2
+卵塊,substrate/resource,1,species-5898,日本産蛾類標準図鑑2
+ヤマアリ類の巣材の一部,substrate/resource,1,species-H564,ハムシハンドブック
+ヌルデの枯れ葉,substrate/resource,1,species-5114,日本産蛾類標準図鑑2
 菌類のカワラタケ,substrate/resource,1,species-5321,日本産蛾類標準図鑑2
+カツラマルカイガラムシ,substrate/resource,1,species-0988,日本産蛾類標準図鑑3
 多種の植物,suspicious/ambiguous,1,species-21331,日本原色アブラムシ図鑑
 菌類のカワラタケ類,substrate/resource,1,species-5321,日本産蛾類標準図鑑2
 朽ち木の樹皮下,substrate/resource,1,species-20824,日本産蛾類標準図鑑3
 各種の枯れ葉・朽ち葉,substrate/resource,1,species-0914,日本産蛾類標準図鑑3
 広葉樹の枯れ葉,substrate/resource,1,species-0947,日本産蛾類標準図鑑3
 枯ススキ,substrate/resource,1,species-6006,工藤 (1988)
+食用の豆類,substrate/resource,1,species-0271,日本産蛾類標準図鑑3

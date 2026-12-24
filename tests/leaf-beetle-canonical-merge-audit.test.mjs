@@ -299,3 +299,35 @@ test('canonical duplicate checks still protect the merged hosts and repeated evi
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
 });
+
+test('H032: preserve the exact post-merge Sayabane note; reject even a one-character change', () => {
+  const dataRoot = makePendingFixture();
+  try {
+    assert.equal(runApply(dataRoot).status, 0);
+    const target = path.join(dataRoot, 'normalized_data/general_notes.csv');
+    const { parsed, rows } = readRows(target);
+    const row = rows.find(r => r.record_id === 'note-1005195');
+    assert.equal(row.insect_id, 'species-H032');
+    assert.match(row.content, /円形/);
+    const verified = readRows(path.join(ROOT, 'normalized_data/general_notes.csv')).rows.find(
+      r => r.record_id === row.record_id,
+    );
+    assert.doesNotMatch(verified.content, /円形/);
+    row.content = verified.content;
+    writeRows(target, parsed.header, rows, Boolean(parsed.bom));
+    const before = dataHashes(dataRoot);
+    const result = runApply(dataRoot);
+    assert.equal(result.status, 0, result.stderr || result.stdout);
+    assert.equal(JSON.parse(result.stdout).changed, 0);
+    assert.deepEqual(dataHashes(dataRoot), before);
+    row.content += '改';
+    writeRows(target, parsed.header, rows, Boolean(parsed.bom));
+    const changed = dataHashes(dataRoot);
+    const invalid = runApply(dataRoot);
+    assert.notEqual(invalid.status, 0);
+    assert.match(invalid.stderr, /drifted/);
+    assert.deepEqual(dataHashes(dataRoot), changed);
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});

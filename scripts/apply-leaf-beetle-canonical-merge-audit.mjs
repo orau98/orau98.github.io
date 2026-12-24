@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -211,7 +212,7 @@ function classifyAction(action, table) {
   const compatiblePredecessorBefore = action.compatible_predecessor_before
     ? plainRow(action.compatible_predecessor_before, table.parsed.header)
     : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
+  const actual = current ? projectExactCitationPredecessor(plainRow(current, table.parsed.header)) : null;
   if (!after) {
     if (equal(actual, before)) return { action, state: 'pending' };
     if (!current) return { action, state: 'applied' };
@@ -222,6 +223,25 @@ function classifyAction(action, table) {
     return { action, state: 'pending', compatiblePredecessor: true };
   }
   if (equal(actual, after)) return { action, state: 'applied' };
+  // The original July H808 -> H032 transfer is unchanged. Only accept the
+  // complete later note rechecked against Sayabane N.S. 17:22-23.
+  if (
+    actual && action.action_id === 'LBCM-NOTE-MOVE-note-1005195'
+    && equal({ ...actual, content: after.content }, after)
+    && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === '97c542ad4f6e772ecc14d64e74917a482cf552fd9d4ddb5f9c589e9c107eec3d'
+  ) return { action, state: 'applied' };
+  // The ID transfer remains sealed. Accept only the exact later original-photo
+  // corrections to adult leaf feeding / unspecified-stage field damage
+  // (Sayabane N.S. 17 p.22).
+  if (
+    actual && ['LBCM-HOST-UPDATE-hostplant-909961','LBCM-HOST-UPDATE-hostplant-909964'].includes(action.action_id)
+    && equal({ ...actual, observation_type: after.observation_type, plant_part: after.plant_part,
+      life_stage: after.life_stage, notes: after.notes }, after)
+    && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === ({
+      'LBCM-HOST-UPDATE-hostplant-909961': '5319dd97f732f67d7593bf6bfba50fe026c36efafdad67c3c2f74326ea84f8dc',
+      'LBCM-HOST-UPDATE-hostplant-909964': '5ceb326c7ca0c07e5b398751c3d360db677b71d426de492beb7e74599e446d7f',
+    })[action.action_id]
+  ) return { action, state: 'applied' };
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 
@@ -303,7 +323,7 @@ function validateResult(outputs, actionGroups) {
   }
   const h808Reference = 'さやばね ニューシリーズ (さやばね ニューシリーズ No.17)';
   const h032TransferredHosts = tables.hosts.rows.filter((row) => (
-    row.insect_id === 'species-H032' && row.reference.split(';').map((value) => value.trim()).includes(h808Reference)
+    row.insect_id === 'species-H032' && projectExactCitationPredecessor(row).reference.split(';').map((value) => value.trim()).includes(h808Reference)
   ));
   if (h032TransferredHosts.length !== 7 || new Set(h032TransferredHosts.map(({ plant_name }) => plant_name)).size !== 7) {
     throw new Error(`H808 host payload was not preserved exactly: ${h032TransferredHosts.length}`);

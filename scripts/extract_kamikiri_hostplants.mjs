@@ -197,7 +197,10 @@ if (fs.existsSync(HOST_INDEX_AUDIT_CSV)) {
 // 2. OCRテキスト読み込み
 // ===================================================================
 const ocrText  = fs.readFileSync(OCR_FILE, 'utf8');
-const allLines = ocrText.split('\n');
+// 最初の科名より前のページ見出しも、本文中の見出しと同じ条件で読む。
+// CRLF を 2 行に数えない。source_ocr_line は原本の行番号を指す。
+const allLines = ocrText.replace(/^\uFEFF/, '').split(/\r\n?|\n/);
+const PAGE_HEADING_RE = /^---\s*ページ\s+(\d+)\s*---$/u;
 let headingIndex = allLines.findIndex((line) => HOSTPLANT_SECTION_START_RE.test(line.trim()));
 if (headingIndex === -1) {
   headingIndex = allLines.findIndex((line) => HOSTPLANT_LIST_HEADING_RE.test(line.trim()));
@@ -221,7 +224,7 @@ const endIndex = Number.isFinite(configuredEndLine)
   ? Math.min(configuredEndLine, allLines.length)
   : (nextIndexHeading >= 0 ? nextIndexHeading : allLines.length);
 const rawLines = allLines.slice(startIndex, endIndex).map((line, offset) => ({
-  text: line.replace(/\r$/, ''),
+  text: line.trim(),
   lineNumber: startIndex + offset + 1,
 }));
 console.log(`OCR対象行数: ${rawLines.length} (${startIndex + 1}〜${endIndex}行、見出し=${headingIndex + 1}行)`);
@@ -252,7 +255,7 @@ const headingCorrectionsByLine = new Map();
 let block = [];
 let currentPdfPage = null;
 for (let index = 0; index < startIndex; index += 1) {
-  const pageMatch = allLines[index].match(/^---\s*ページ\s+(\d+)\s*---$/);
+  const pageMatch = allLines[index].trim().match(PAGE_HEADING_RE);
   if (pageMatch) currentPdfPage = Number.parseInt(pageMatch[1], 10);
 }
 const pushBlock = () => {
@@ -266,9 +269,8 @@ const pushBlock = () => {
   }
 };
 
-for (const { text: rawLine, lineNumber } of rawLines) {
-  const ocrLine = rawLine.trim();
-  const pageMatch = ocrLine.match(/^---\s*ページ\s+(\d+)\s*---$/);
+for (const { text: ocrLine, lineNumber } of rawLines) {
+  const pageMatch = ocrLine.match(PAGE_HEADING_RE);
   if (pageMatch) {
     pushBlock();
     currentPdfPage = Number.parseInt(pageMatch[1], 10);

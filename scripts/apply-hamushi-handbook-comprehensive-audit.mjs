@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -29,7 +30,7 @@ const unknownArguments = process.argv.slice(2).filter((argument) => argument !==
 if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArguments.join(', ')}`);
 
 const SOURCE = 'ハムシハンドブック';
-const AUDIT_SHA256 = '54a9150178ce632cf8e3422ca6009c17f23168e0eb4eb82cc0d3c84a78e7d5e8';
+const AUDIT_SHA256 = '22e6fbca2462eee16f76de4e3df301277ba43152e286f43e36ba9f566abbaa68';
 const CANONICAL_MERGE_SHA256 = '54640b5efb70df438e1629871e36f5dfb8d57a4c2bea8536c149b3e1f25898a6';
 const DOWNSTREAM_HOST_ACTION_IDS = Object.freeze([
   'LBCM-HOST-UPDATE-hostplant-hhb-audit-20260712-0100',
@@ -208,7 +209,7 @@ function classifyAction(action, table, downstreamAfterByRecord) {
   const current = table.byId.get(id);
   const before = action.before ? plainRow(action.before, table.parsed.header) : null;
   const after = action.after ? plainRow(action.after, table.parsed.header) : null;
-  const actual = current ? plainRow(current, table.parsed.header) : null;
+  const actual = current ? projectExactCitationPredecessor(plainRow(current, table.parsed.header)) : null;
   const downstreamAfter = downstreamAfterByRecord.get(id);
   if (downstreamAfter && equal(actual, plainRow(downstreamAfter, table.parsed.header))) {
     return { action, state: 'applied_downstream' };
@@ -334,7 +335,8 @@ if (!pending.length) {
     state: hasDownstreamRows ? 'applied_downstream' : 'applied',
     changed: 0,
     ...(hasDownstreamRows ? {
-      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH].map((file) => path.relative(ROOT, file)),
+      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH]
+        .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),
   }, null, 2));

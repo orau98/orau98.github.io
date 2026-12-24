@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 
 import crypto from 'node:crypto';
+import { kamikiriNoteHistory } from './lib/decemberNoteHistory.mjs';
 import fs from 'node:fs';
+import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
+import { priorEutetraphaAdultPartRows } from './lib/eutetraphaAdultPartSuccessors.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -138,6 +141,16 @@ function comprehensiveAuditState() {
     ]),
     insect: readCsv(INSECTS_PATH, ['insect_id', 'japanese_name', 'scientific_name', 'notes']),
   };
+  const stage = kamikiriNoteHistory(collections.note);
+  if (stage) {
+    const projected = new Map(collections.note.map(row => [row.record_id,row]));
+    for(const [id,row] of stage.prior) projected.set(id,row);
+    collections.note=[...projected.values()];
+  }
+  // No writes: reconstruct the historical identity only if the entire new
+  // row matches the pinned source correction ledger.
+  collections.insect=collections.insect.map(priorNextInsect);
+  collections.host=priorEutetraphaAdultPartRows(collections.host,Boolean(stage));
   const byKind = Object.fromEntries(Object.entries(collections).map(([kind, rows]) => [
     kind,
     new Map(rows.map((row) => [kind === 'insect' ? clean(row.insect_id) : clean(row.record_id), row])),
@@ -160,6 +173,15 @@ function comprehensiveAuditState() {
     const idColumn = kind === 'insect' ? 'insect_id' : 'record_id';
     const id = clean(action.before?.[idColumn] || action.after?.[idColumn]);
     const current = byKind[kind].get(id);
+    // The four older host assertions were superseded by page-specific rechecks.
+    if (!current && action.after?.insect_id === 'species-22707' && !byKind.insect.has('species-22707')
+      && byKind.insect.get('species-22706')?.synonyms.includes('Olenecamptus bilobus nipponensis')
+      && collections.note.filter(row => row.insect_id === 'species-22707').length === 2) {
+      if (kind === 'insect') return 'applied';
+      if (kind === 'host' && collections.host.some(row => row.insect_id === 'species-22706'
+        && row.record_id.startsWith('host-recheck-22706-') && row.reference === '日本産カミキリムシ p. 610'
+        && row.plant_name === action.after.plant_name && row.plant_family === action.after.plant_family)) return 'applied';
+    }
     if (action.op.startsWith('delete_')) {
       if (!current) return 'applied';
       if (same(current, action.before, kind)) return 'pending';
@@ -171,7 +193,7 @@ function comprehensiveAuditState() {
     return 'conflict';
   });
   if (states.every((state) => state === 'applied')) return 'applied';
-  if (states.every((state) => state === 'pending')) return 'pending';
+  if (!stage && states.every((state) => state === 'pending')) return 'pending';
   throw new Error('Comprehensive audit is in a conflicting or partially applied state');
 }
 
@@ -712,7 +734,7 @@ const insects = readCsv(INSECTS_PATH, [
   'species',
   'scientific_name',
 ]);
-const insectsById = new Map(insects.map((row) => [clean(row.insect_id), row]));
+const insectsById = new Map(insects.map((row) => [clean(row.insect_id), priorNextInsect(row)]));
 for (const audit of auditsByInsectId.values()) {
   const insect = insectsById.get(audit.insect_id);
   if (!insect && audit.decision === MERGED_DUPLICATE_DECISION) continue;
@@ -902,9 +924,143 @@ function correctReviewedHostHeadings(source, requireAllRecords = true) {
   return corrected;
 }
 
+// The legacy ledger remains source history. This page-specific, image-reviewed
+// boundary overlay is applied both to the current CSV and to regenerated rows.
+function applyVerifiedChestnutBoundary(source) {
+  const configPath = path.join(
+    ROOT, 'data', 'source_audits',
+    'japanese-longhorn-beetles-2007-host-index-boundary-2026-12-15.json',
+  );
+  const rule = JSON.parse(fs.readFileSync(configPath, 'utf8'));
+  if (rule.source_sha256 !== '452839944d1918e64525c36468b118494af0e3f0414531def453e446521923c4' ||
+      rule.printed_page !== 705 || rule.pdf_page !== 357 ||
+      rule.from_plant !== 'クリ類' || rule.to_plant !== 'スダジイ' ||
+      !/^[a-f0-9]{64}$/u.test(rule.proof_panel_sha256) ||
+      !Array.isArray(rule.records) || rule.records.length !== 21) {
+    throw new Error('Unexpected p.705 chestnut boundary evidence manifest');
+  }
+  const bridgePath = path.join(
+    ROOT, 'data', 'source_audits',
+    'japanese-longhorn-beetles-2007-host-index-name-bridges-2026-12-15.json',
+  );
+  const bridges = JSON.parse(fs.readFileSync(bridgePath, 'utf8'));
+  const allowedBridges = new Map([
+    ['host-kamikiri-host-index-184-191-0194',
+      ['species-21933', 'Massicus raddei', 'Neocerambyx raddei']],
+    ['host-kamikiri-host-index-184-191-0180',
+      ['species-21988', 'Chlorophorus japonicus', 'Humeromaculatus japonicus']],
+  ]);
+  const protectedIds = new Set([
+    'host-kamikiri-host-index-184-191-0138', 'host-kamikiri-host-index-184-191-0167',
+    'host-kamikiri-host-index-184-191-0173', 'host-kamikiri-2007-batch-f-0005-01',
+  ]);
+  const holdIds = new Set([
+    'host-kamikiri-host-index-184-191-0187', 'host-kamikiri-host-index-184-191-0181',
+  ]);
+  if (bridges.version !== 1 || bridges.mode !== 'nominal-name-bridges' ||
+      ['source', 'source_sha256', 'printed_page', 'pdf_page', 'from_plant',
+        'to_plant', 'proof_panel_sha256'].some((field) => bridges[field] !== rule[field]) ||
+      !Array.isArray(bridges.records) || bridges.records.length !== allowedBridges.size ||
+      !Array.isArray(bridges.protected_existing_records) ||
+      new Set(bridges.protected_existing_records.map((item) => item.record_id)).size !== protectedIds.size ||
+      bridges.protected_existing_records.length !== protectedIds.size ||
+      !Array.isArray(bridges.held_records) ||
+      new Set(bridges.held_records.map((item) => item.record_id)).size !== holdIds.size ||
+      bridges.held_records.length !== holdIds.size) {
+    throw new Error('Unexpected p.705 nominal-name bridge evidence manifest');
+  }
+  for (const record of bridges.records) {
+    const expected = allowedBridges.get(record.record_id);
+    const legacy = hostIndexAuditsById.get(record.record_id.replace(/^host-/u, ''));
+    if (!expected || record.insect_id !== expected[0] || record.printed_name !== expected[1] ||
+        record.scientific_name !== expected[2] || record.assessment !== 'bridge_verified' ||
+        !/^https:\/\//u.test(record.supporting_urls?.[0] || '') ||
+        !record.justification || !/^[a-f0-9]{64}$/u.test(record.before_row_sha256) ||
+        !/^[a-f0-9]{64}$/u.test(record.after_row_sha256) ||
+        legacy?.decision !== HOST_INDEX_INCLUDED_DECISION || legacy.insect_id !== record.insect_id ||
+        legacy.canonical_reference !== REFERENCE || legacy.plant_name !== rule.from_plant) {
+      throw new Error(`${record.record_id}: unreviewed p.705 source-name bridge`);
+    }
+  }
+  const rowsToCorrect = [...rule.records, ...bridges.records];
+  const byId = new Map(rowsToCorrect.map((row) => [row.record_id, row]));
+  if (byId.size !== rowsToCorrect.length || byId.has(rule.retain_record_id)) {
+    throw new Error('Unexpected IDs in p.705 chestnut boundary evidence manifest');
+  }
+  for (const row of rowsToCorrect) {
+    const insect = insectsById.get(row.insect_id);
+    const name = insect && [insect.genus, insect.species, insect.subspecies].filter(Boolean).join(' ');
+    if (name !== row.scientific_name) {
+      throw new Error(`${row.record_id}: original scientific-name guard failed`);
+    }
+  }
+  const columns = ['record_id', 'insect_id', 'plant_name', 'plant_family',
+    'observation_type', 'plant_part', 'life_stage', 'reference', 'notes'];
+  const stableHash = (values, indexes) => crypto.createHash('sha256')
+    .update(JSON.stringify(Object.fromEntries([...columns].sort()
+      .map((key) => [key, values[indexes[key]]]))))
+    .digest('hex');
+  const parsed = Papa.parse(source.replace(/^\ufeff/, ''), { header: true, skipEmptyLines: true });
+  if (parsed.errors.length > 0) {
+    throw new Error(`Cannot verify p.705 source CSV: ${parsed.errors[0].message}`);
+  }
+  const canonicalAliases = new Set(['スダジイ', 'イタジイ', 'スダジイ（イタジイ）',
+    'Castanopsis sieboldii', 'Castanopsis sieboldii var. sieboldii']);
+  const parsedById = new Map(parsed.data.map((row) => [row.record_id, row]));
+  for (const record of [...bridges.protected_existing_records, ...bridges.held_records]) {
+    const expectedProtected = protectedIds.has(record.record_id);
+    const csvRow = parsedById.get(record.record_id);
+    const currentHash = csvRow && crypto.createHash('sha256')
+      .update(JSON.stringify(Object.fromEntries([...columns].sort().map((key) => [key, csvRow[key]]))))
+      .digest('hex');
+    if (!csvRow || byId.has(record.record_id) ||
+        (!expectedProtected && !holdIds.has(record.record_id)) ||
+        csvRow.insect_id !== record.insect_id || currentHash !== record.row_sha256 ||
+        (expectedProtected && csvRow.plant_name !== record.plant_name) ||
+        (!expectedProtected && csvRow.plant_name !== rule.from_plant)) {
+      throw new Error(`${record.record_id}: preserved or unresolved p.705 relation changed`);
+    }
+  }
+  const affectedInsectIds = new Set(rowsToCorrect.map((row) => row.insect_id));
+  const duplicate = parsed.data.find((row) => affectedInsectIds.has(row.insect_id) &&
+    canonicalAliases.has(row.plant_name) && !byId.has(row.record_id));
+  if (duplicate) {
+    throw new Error(`${duplicate.record_id}: p.705 overlay would duplicate an existing スダジイ relation`);
+  }
+  const retain = parsed.data.find((row) => row.record_id === rule.retain_record_id);
+  const retainInsect = retain && insectsById.get(retain.insect_id);
+  if (retain?.plant_name !== rule.from_plant || retain?.reference !== REFERENCE ||
+      !retainInsect || `${retainInsect.genus} ${retainInsect.species}` !== 'Batocera lineolata') {
+    throw new Error('p.705 true chestnut record for Batocera lineolata is missing or changed');
+  }
+  const fixed = buildRewrittenCsv(HOSTPLANTS_PATH, columns, (values, indexes) => {
+    const id = values[indexes.record_id];
+    const candidate = byId.get(id);
+    if (!candidate) return values;
+    const h = stableHash(values, indexes);
+    if (h === candidate.after_row_sha256) return values;
+    if (h !== candidate.before_row_sha256) {
+      throw new Error(`${id}: p.705 overlay no longer matches verified row snapshot`);
+    }
+    const replacement = [...values];
+    replacement[indexes.plant_name] = rule.to_plant;
+    // A host index supplies a plant association, not a larval observation.
+    replacement[indexes.life_stage] = '';
+    if (stableHash(replacement, indexes) !== candidate.after_row_sha256) {
+      throw new Error(`${id}: unexpected verified p.705 target-row hash`);
+    }
+    return replacement;
+  }, [], source);
+  assertExpectedRecordIds(fixed, HOSTPLANTS_PATH, [...byId.keys(), rule.retain_record_id]);
+  return fixed;
+}
+
 const comprehensiveState = comprehensiveAuditState();
 const currentHostsCsv = fs.readFileSync(HOSTPLANTS_PATH, 'utf8');
-const correctedHostsCsv = correctReviewedHostHeadings(currentHostsCsv, comprehensiveState === 'applied');
+const reviewedHostHeadingsCsv = correctReviewedHostHeadings(currentHostsCsv, comprehensiveState === 'applied');
+const correctedHostsCsv = comprehensiveState === 'applied'
+  ? applyVerifiedChestnutBoundary(reviewedHostHeadingsCsv)
+  : reviewedHostHeadingsCsv;
 if (comprehensiveState === 'applied') {
   if (correctedHostsCsv !== currentHostsCsv) writeOutputsAtomically([[HOSTPLANTS_PATH, correctedHostsCsv]]);
   console.log('Comprehensive 2026-07-12 audit is already applied; rechecked host headings are current.');
@@ -1032,7 +1188,7 @@ const auditedHostplants = buildRewrittenCsv(
   correctedHostsCsv,
 );
 
-const rewrittenHostplants = correctReviewedHostHeadings(auditedHostplants);
+const rewrittenHostplants = applyVerifiedChestnutBoundary(correctReviewedHostHeadings(auditedHostplants));
 
 const noteRows = [];
 for (const audit of includedAudits) {

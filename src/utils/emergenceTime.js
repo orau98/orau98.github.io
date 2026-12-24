@@ -75,6 +75,8 @@ const collectFuzzyEmergenceHints = (primaryText, supplementalTexts = []) => {
       }
       return ' ';
     }).replace(DORMANT_SEASON, '').replace(/越冬|越夏|冬眠|夏眠/g, '').replace(ABSENT_SEASON, '');
+    // An explicitly quoted migrant-form name is not itself an observation date.
+    cueText = cueText.replace(/「[春夏秋冬]の移住虫」と呼ばれ/g, ' ');
     if (hasCalendarMonth(text)) cueText = cueText.replace(/[春夏秋冬]型/g, '');
     for (const { pattern, months } of FUZZY_SEASON_CUES) {
       if (!pattern.test(cueText)) continue;
@@ -113,8 +115,11 @@ const SEASON_RANGES = [
   new RegExp(String.raw`${DATE_PREFIX}(${DATE})\s*${RANGE_MARK}\s*${SEASON_END}`, 'g'),
   new RegExp(String.raw`${DATE_PREFIX}(${DATE})(?:\s*(?:から|より)\s*|${AFTER_APPEARANCE_DATE})${SEASON_END}\s*(?:まで|にかけて)`, 'g'),
 ];
+// A lower endpoint and a qualified maximum define one range only when
+// the prose explicitly says the later date is its endpoint (…まで).
+const ALTITUDE_UPPER_LIMIT = String.raw`(?:標高の高い(?:場所|所|地域)(?:で|では)\s*)?`;
 const CONTINUOUS_APPEARANCE = new RegExp(
-  String.raw`${DATE_PREFIX}(?<start>${DATE})${AFTER_APPEARANCE_DATE}${NEXT_YEAR}\s*(?<end>${DATE})(?=\s*(?:まで|にかけて))`,
+  String.raw`${DATE_PREFIX}(?<start>${DATE})${AFTER_APPEARANCE_DATE}${ALTITUDE_UPPER_LIMIT}${NEXT_YEAR}\s*(?<end>${DATE})(?=\s*(?:まで|にかけて))`,
   'g',
 );
 const DATE_PARTS = new RegExp(
@@ -136,6 +141,8 @@ const KANJI_MONTHS = ['一', '二', '三', '四', '五', '六', '七', '八', '�
 
 function normalizeCalendarText(value) {
   return String(value ?? '').normalize('NFKC')
+    // 暦の解析時だけ地名の「秋」を伏せる。地名と同じ文の初秋・晩秋や日付は残す。
+    .replace(/秋(?=吉台|[ヶケが]瀬公園|田[県市])|(?<![早初晩盛翌])秋(?=田では)/g, '○')
     .replace(/(?<![一二三四五六七八九十])(?:十[一二]?|[一二三四五六七八九])(?=\s*月)/g,
       (word) => String(KANJI_MONTHS.indexOf(word) + 1))
     // 末尾だけに「月」が付く列挙では、各項目に単位を補う。

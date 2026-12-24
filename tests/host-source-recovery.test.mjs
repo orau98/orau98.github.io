@@ -16,15 +16,51 @@ const followup = JSON.parse(read('../data/source_audits/host-record-followup.jso
 test('原典で再確認した食草データと公開CSVが一致する', () => {
   assert.deepEqual(parsed.errors, []);
   assert.equal(read('../public/hostplants.csv'), csv);
+  for (const recordId of ['hostplant-902724', 'hostplant-902725']) {
+    assert.equal(verification.records.filter(item => item.recordId === recordId).length, 1, recordId);
+  }
   for (const item of verification.records) {
     if (item.after === null) {
       assert.equal(records.has(item.recordId), false, item.recordId);
       continue;
     }
     const fields = Papa.parse(item.after).data[0];
-    assert.deepEqual(records.get(item.recordId), Object.fromEntries(
+    const historical = Object.fromEntries(
       parsed.meta.fields.map((field, index) => [field, fields[index]]),
-    ), item.recordId);
+    );
+    // The November fixture is preserved verbatim. On p. 464 the original
+    // aphid guide limits the small colony statement to grass hosts, not elms.
+    // This exact successor changes only the two erroneous notes, never the
+    // historical row or any other field.
+    const laterElmNotes = {
+      'hostplant-902724': '初夏に葉に赤みをおびた虫癭を形成する',
+      'hostplant-902725': '',
+    };
+    if (['host-nov26-source-H595-momi','host-nov26-source-0832-ooyomogi'].includes(item.recordId)) {
+      const ledger=JSON.parse(read('../data/source_audits/short-source-host-original-2026-12-23.json'));
+      const entries=ledger.changes.filter(x=>x.id===item.recordId);
+      assert.equal(entries.length,1);
+      const [entry]=entries;
+      assert.deepEqual(entry.before,historical);
+      assert.deepEqual(records.get(item.recordId),entry.after);
+      if (item.recordId==='host-nov26-source-H595-momi') {
+        assert.equal(entry.after.reference,'鈴木邦雄・南雅之 (2018) p. 18');
+      } else {
+        assert.equal(entry.after.observation_type,'文献（海外・明記）');
+        assert.equal(entry.after.plant_part,'');
+      }
+    } else if (Object.hasOwn(laterElmNotes, item.recordId)) {
+      assert.equal(historical.insect_id, 'species-21065');
+      assert.equal(historical.reference, '日本原色アブラムシ図鑑');
+      assert.equal(historical.plant_name, item.recordId === 'hostplant-902724' ? 'ハルニレ' : 'アキニレ');
+      assert.equal(historical.notes, 'コロニーは小さい');
+      assert.deepEqual(records.get(item.recordId), {
+        ...historical,
+        notes: laterElmNotes[item.recordId],
+      }, item.recordId);
+    } else {
+      assert.deepEqual(records.get(item.recordId), historical, item.recordId);
+    }
   }
 });
 
@@ -35,7 +71,14 @@ test('チャマダラキリガの文献上の食樹と成虫の訪花を区別�
   const visits = plantUse.filter((record) => record.isFlowerVisit);
   const feeds = plantUse.filter((record) => !record.isFlowerVisit);
   assert.deepEqual(feeds.map((record) => record.name).sort(), ['アカガシ', 'アラカシ']);
-  assert.equal(visits.length, 5);
+  // The original illustrated account (No. 416, pp. 165–166) lists exactly
+  // these seven plants. Kaki is not in its flower list; the independent
+  // literature-only oak records above remain distinct.
+  assert.deepEqual(visits.map((record) => record.name).sort(),
+    ['アオキ', 'アセビ', 'サザンカ', 'ツバキ', 'ツワブキ', 'ヒサカキ', 'ヤツデ'].sort());
+  assert.ok(visits.every((record) => record.lifeStage === '成虫'
+    && record.plantPart === '花'
+    && record.reference === '花を訪れる蛾たち　知られざる姿を求めて'));
   for (const host of feeds) {
     assert.equal(host.observationType, '文献');
     assert.equal(host.lifeStage, '');
@@ -148,11 +191,20 @@ test('ワタムシの寄主を標本の同定・部位に基づいて表示す�
   ]);
   const citation = getCompactReferenceMeta(hosts[1].reference);
   assert.equal(citation.location, 'p. 52');
-  assert.match(citation.link, /\/9821\/27_p37-106\.pdf$/);
+  assert.equal(citation.link, 'https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=17');
   assert.ok(!parsed.data.some((row) => row.insect_id === 'species-23149' && row.plant_family === 'ニレ科'));
   const notes = read('../normalized_data/general_notes.csv');
   assert.equal(read('../public/general_notes.csv'), notes);
-  assert.match(notes, /note-aphid-guide-a231-species-21047-ecology[^\r\n]+同図鑑では夏寄主を不明としている/);
+  // 日本原色アブラムシ図鑑 p. 457: leaf-margin gall and undersurface
+  // parasitism are distinct. Unknown summer host refers to this source only.
+  const note = Papa.parse(notes, { header: true, skipEmptyLines: true }).data
+    .find((row) => row.record_id === 'note-aphid-guide-a231-species-21047-ecology');
+  assert.equal(note?.insect_id, 'species-21047');
+  assert.equal(note.reference, '日本原色アブラムシ図鑑');
+  assert.equal(note.page, '457');
+  assert.match(note.content, /葉縁を巻いた偽虫癭をつくる。葉裏に寄生/);
+  assert.match(note.content, /その後の世代の有翅形は夏寄主へ移住する/);
+  assert.match(note.content, /秋にニレに戻って両性世代となる。図鑑では夏寄主を不明としている。$/);
 });
 
 test('西原の食樹記録をハネナガとヒロバに分けて保持する', () => {

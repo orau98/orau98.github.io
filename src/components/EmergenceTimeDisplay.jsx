@@ -22,7 +22,7 @@ const MONTHS = [
 
 // Date parsing is shared with list cards and independently tested.
 
-const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = false, className, seasonRecords, locale = 'ja' }) => {
+const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = false, className, seasonRecords, locale = 'ja', isStatic = false }) => {
   const isEnglish = isEnglishLocale(locale);
   const getPeriodLabel = (periodNum) => {
     if (!isEnglish) return periodNum === 1 ? '上旬' : periodNum === 2 ? '中旬' : '下旬';
@@ -59,6 +59,16 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
     // dense（一覧カード）は見出しをバーの左に置いて1段にまとめ、カードの高さを抑える
     return (
       <div className={className}>
+        {isStatic ? (
+          // 植物の初期HTMLでは、空の月別グラフの代わりに時期を示す。見出し・帯・月の行は同じ高さに保つ。
+          <div className="space-y-2 text-xs text-slate-600 dark:text-slate-300">
+            <div className="mb-1 flex h-5 items-center font-bold">{isEnglish ? 'Adult season' : '成虫の時期'}</div>
+            <div>
+              <div className="h-4 truncate">{displayText}</div>
+              <div className="mt-1.5 h-4" />
+            </div>
+          </div>
+        ) : (
         <div className={dense ? 'flex items-start gap-2' : 'space-y-2'}>
         {dense && (
           <span className="mt-px flex-shrink-0 text-[11px] font-bold leading-4 text-orange-800 dark:text-orange-300">
@@ -108,9 +118,9 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
           </div>
           
           {/* 月のラベル */}
-          <div className={`flex justify-between px-0.5 ${dense ? 'mt-0.5' : 'mt-1.5'}`}>
+          <div className={`grid grid-cols-12 px-px ${dense ? 'mt-0.5' : 'mt-1.5'}`}>
             {[1, 3, 6, 9, 12].map(monthNum => (
-              <span key={monthNum} className={`${dense ? 'text-[10px] leading-3' : 'text-xs'} text-slate-500 dark:text-slate-400 font-medium`}>
+              <span key={monthNum} style={{ gridColumnStart: monthNum }} className={`justify-self-center whitespace-nowrap ${dense ? 'text-[10px] leading-3' : 'text-xs'} text-slate-500 dark:text-slate-400 font-medium`}>
                 {getMonthLabel(MONTHS[monthNum - 1], 'header')}
               </span>
             ))}
@@ -118,6 +128,7 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
         </div>
         
         </div>
+        )}
         {/* 出典情報 */}
         {source && (
           <div className="mt-4 pt-4 border-t border-line">

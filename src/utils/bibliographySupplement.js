@@ -1,6 +1,290 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "isai-et-al-1969-rice-rootworm",
+    "type": "article",
+    "title": "レンコンおよびイネを加害するイネネクイハムシの発生と防除",
+    "authors": [
+      "以西信夫",
+      "柏木彌太郎",
+      "谷幸泰"
+    ],
+    "year": "1969",
+    "journal": "四国植物防疫研究",
+    "issue": "4",
+    "pages": "79-86",
+    "url": "https://shikoku-shokubo.org/shikoku-shokubo/images/file/backnumber/4/4-3.pdf",
+    "pageLinks": {
+      "p. 79": "https://shikoku-shokubo.org/shikoku-shokubo/images/file/backnumber/4/4-3.pdf#page=1"
+    }
+  },
+  {
+    "key": "ga-tsushin-165-sugi-1991-aptalis-pupa",
+    "type": "article",
+    "title": "ナカキノメイガの蛹をガガイモから採集",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1991",
+    "journal": "蛾類通信",
+    "issue": "165",
+    "pages": "262",
+    "pageLinks": {
+      "p. 262": "https://publ.moth.jp/tsushin/151-200/jhj165.pdf#page=6"
+    }
+  },
+  {
+    "key": "matsui-2024-pingasa",
+    "type": "article",
+    "title": "タイワンアヤシャク幼虫をフカノキの花序から採集",
+    "authors": [
+      "松井悠樹"
+    ],
+    "year": "2024",
+    "journal": "Pulex",
+    "issue": "103",
+    "pages": "1056-1057",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=46"
+  },
+  {
+    "key": "yagi-2024-lithosia",
+    "type": "article",
+    "title": "ウンナンヨツボシホソバ幼虫の蘚類への摂食例",
+    "authors": [
+      "屋宜禎央"
+    ],
+    "year": "2024",
+    "journal": "Pulex",
+    "issue": "103",
+    "pages": "1030-1031",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=20"
+  },
+  {
+    "key": "hamaguchi-yagi-2024-calicotis",
+    "type": "article",
+    "title": "クロガネシダマイコガの九州初記録と寄主の追加記録",
+    "authors": [
+      "浜口純平",
+      "屋宜禎央"
+    ],
+    "year": "2024",
+    "journal": "Pulex",
+    "issue": "103",
+    "pages": "1062-1063",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=52"
+  },
+  {
+    key: "sohn-2018-limacodidae",
+    type: "article",
+    title: "Three species of Limacodidae (Lepidoptera, Zygaenoidea), new to Korea",
+    authors: [
+      "Jae-Cheon Sohn",
+      "Sung-Soo Kim",
+      "Sei-Woong Choi"
+    ],
+    year: "2018",
+    journal: "Journal of Asia-Pacific Biodiversity",
+    volume: "11",
+    issue: "3",
+    pages: "391–394",
+    doi: "10.1016/j.japb.2018.07.006",
+    references: [
+      "Sohn et al. (2018) 3種のイラガ科"
+    ],
+    url: "https://doi.org/10.1016/j.japb.2018.07.006"
+  },
+  {
+    key: "ohbayashi-2020-natada",
+    type: "article",
+    title: "東京都青ヶ島・八丈島におけるクロスジイラガの大発生と食害植物",
+    authors: [
+      "大林隆司",
+      "加藤綾奈",
+      "野口貴",
+      "下野大輝",
+      "小林和郎",
+      "山内佑紀",
+      "山口修平",
+      "小野剛",
+      "竹内浩二"
+    ],
+    year: "2020",
+    journal: "蛾類通信",
+    issue: "296",
+    pages: "554–557",
+    references: [
+      "大林隆司ほか (2020) クロスジイラガの食害植物"
+    ],
+    url: "https://publ.moth.jp/tsushin/251-300/jhj296.pdf#page=23"
+  },
+  {
+    key: "takahashi-1980-tea-geometrids",
+    type: "article",
+    title: "茶園で多発しているヨモギエダシャクの生態と防除",
+    authors: [
+      "高橋浅夫"
+    ],
+    year: "1980",
+    journal: "植物防疫",
+    volume: "34",
+    issue: "6",
+    pages: "263-267",
+    references: [
+      "高橋浅夫 (1980) チャの葉を食害するシャクトリムシ類"
+    ],
+    url: "https://www.jppa.or.jp/archive/pdf/34_06.pdf#page=35"
+  },
+  {
+    key: "odokon-cleora-insolita",
+    type: "web",
+    title: "農林有害動物・昆虫名鑑 ルリモンエダシャク",
+    authors: [
+      "日本応用動物昆虫学会"
+    ],
+    references: [
+      "農林有害動物・昆虫名鑑 ルリモンエダシャク"
+    ],
+    url: "https://odokon.org/pest-detail/?p_name=%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%B3%E3%82%A8%E3%83%80%E3%82%B7%E3%83%A3%E3%82%AF&p_type=pest"
+  },
+  {
+    key: "sohn-yen-2005-epipleminae",
+    type: "article",
+    title: "A Taxonomic Revision of the Korean Epipleminae (Lepidoptera: Uraniidae), with Phylogenetic Comments on the Involved Genera",
+    authors: [
+      "Jae-Cheon Sohn",
+      "Shen-Horn Yen"
+    ],
+    year: "2005",
+    journal: "Zoological Studies",
+    volume: "44",
+    issue: "1",
+    pages: "44–70",
+    references: [
+      "Sohn & Yen (2005) Epipleminae"
+    ],
+    url: "https://zoolstud.sinica.edu.tw/JournalsO/44/44-01-10.pdf#page=22"
+  },
+  {
+    key: "hara-hokkaido-kususan",
+    type: "report",
+    title: "クスサン",
+    authors: [
+      "原秀穂"
+    ],
+    publisher: "北海道立林業試験場",
+    references: [
+      "北海道立林業試験場 クスサン"
+    ],
+    url: "https://www.hro.or.jp/forest/research/fri/kanko/fukyu/jumoku/konchu/data/cho-ga/yamamayu/kususan/kaisetu.pdf#page=2"
+  },
+  {
+    key: "kinki-odaigahara-monitoring-1-4",
+    type: "report",
+    title: "動物モニタリング調査結果のとりまとめについて",
+    authors: [
+      "近畿地方環境事務所"
+    ],
+    references: [
+      "近畿地方環境事務所 大台ヶ原の動物モニタリング資料1-4"
+    ],
+    url: "https://kinki.env.go.jp/nature/odaigahara/saisei/pdf/hyoukaiinkai/h24sn2/h24_sn2_08.pdf#page=115"
+  },
+  {
+    key: "chiba-muse-20211015-clanis",
+    type: "web",
+    title: "生態園の自然　トビイロスズメ幼虫",
+    authors: [
+      "斉藤明子"
+    ],
+    year: "2021",
+    publisher: "千葉県立中央博物館",
+    references: [
+      "斉藤明子 (2021) トビイロスズメ幼虫"
+    ],
+    url: "https://www.chiba-muse.or.jp/NATURAL/special/ecoparkwitness/2021/20211015_04.htm"
+  },
+  {
+    key: "nara-edu-marumba",
+    type: "web",
+    title: "クチバスズメ",
+    authors: [
+      "奈良教育大学"
+    ],
+    references: [
+      "奈良教育大学 クチバスズメ"
+    ],
+    url: "https://www.nara-edu.ac.jp/cnee/Narakyou-InsectAndSoil_folder/Narakyou-InsectAndSoil/INSECT%20PAGES/Kuchibasuzume.html"
+  },
+  {
+    key: "yokota-2024-kawasaki-notodontidae",
+    type: "article",
+    title: "川崎市におけるヤナギ科 Salicaceae を寄主植物とするシャチホコガ科 Notodontidae の記録",
+    authors: [
+      "横田光邦",
+      "三田村瞬",
+      "平野敦士"
+    ],
+    year: "2024",
+    journal: "川崎市青少年科学館紀要",
+    issue: "34",
+    pages: "15–16",
+    references: [
+      "横田光邦ほか (2024) 川崎市のシャチホコガ科"
+    ],
+    url: "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2024/05/kiyou-34-3.pdf#page=2"
+  },
+  {
+    key: "ffpri-hkd-lymantria-dispar",
+    type: "web",
+    title: "マイマイガ",
+    authors: [
+      "森林総合研究所北海道支所"
+    ],
+    references: [
+      "森林総合研究所北海道支所 マイマイガ"
+    ],
+    url: "https://www.ffpri.go.jp/hkd/kenkyushokai/tree_pests/lepi_dokuga.html"
+  },
+  {
+    key: "pogue-schaefer-2007-lymantria",
+    type: "report",
+    title: "A review of selected species of Lymantria Hübner [1819] including three new species (Lepidoptera: Noctuidae: Lymantriinae) from subtropical and temperate regions of Asia, some potentially invasive to North America",
+    authors: [
+      "Michael G. Pogue",
+      "Paul W. Schaefer"
+    ],
+    year: "2007",
+    publisher: "USDA Forest Service, FHTET-2006-07",
+    references: [
+      "Pogue & Schaefer (2007) Lymantria"
+    ],
+    url: "https://web.archive.org/web/20220817142432/https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113"
+  },
+  {
+    key: "hro-nonnemaimai",
+    type: "web",
+    title: "ノンネマイマイ",
+    authors: [
+      "北海道立総合研究機構 林業試験場"
+    ],
+    references: [
+      "北海道立総合研究機構 ノンネマイマイ"
+    ],
+    url: "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/cho-ga/dokuga/nonnema/note.html"
+  },
+  {
+    key: "sugi-1987-moths",
+    type: "book",
+    title: "日本産蛾類生態図鑑",
+    editors: ["杉繁郎"],
+    year: "1987",
+    publisher: "講談社",
+    pages: "453p",
+    size: "27cm",
+    isbn10: "406201209X",
+    url: "https://ndlsearch.ndl.go.jp/books/R100000002-I000002033399",
+  },
+  {
     key: "shinoda-et-al-1991-wild-hosts",
     type: "article",
     title: "Two Wild Leguminous Host Plants of the Azuki Bean Weevil, Callosobruchus chinensis (L.) (Coleoptera: Bruchidae)",
@@ -14,6 +298,8 @@ export const additionalBibliography = [
     url: "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_article",
     pageLinks: {
       "p. 94": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=4",
+      "pp. 92-93": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=3",
+      "pp. 92-95": "https://www.jstage.jst.go.jp/article/aez1966/26/1/26_1_91/_pdf/-char/en#page=4",
     },
   },
   {
@@ -210,6 +496,7 @@ export const additionalBibliography = [
     pages: "37-44",
     doi: "10.3897/zookeys.417.7167",
     url: "https://doi.org/10.3897/zookeys.417.7167",
+    pageLinks: {"pp. 39-41": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56697/7167-G-3-layout.pdf#page=4", "p. 41": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56697/7167-G-3-layout.pdf#page=6"},
   },
   {
     key: "sasaki-sato-2017-megoura",
@@ -223,6 +510,7 @@ export const additionalBibliography = [
     pages: "60-62",
     doi: "10.20848/kontyu.20.2_60",
     url: "https://doi.org/10.20848/kontyu.20.2_60",
+    pageLinks: {"pp. 60-61": "https://www.jstage.jst.go.jp/article/kontyu/20/2/20_60/_pdf#page=1"},
   },
   {
     key: "funakoshi-2024-miyako-dead-leaves",
@@ -236,6 +524,7 @@ export const additionalBibliography = [
     pages: "15-17",
     doi: "10.18984/lepid.75.1_15",
     url: "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+    pageLinks: {"p. 15": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1", "pp. 15-16": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"},
     references: ["船越進太郎 (2024)"],
   },
   {
@@ -250,6 +539,7 @@ export const additionalBibliography = [
     pages: "101-105",
     doi: "10.1016/j.aspen.2008.12.004",
     url: "https://doi.org/10.1016/j.aspen.2008.12.004",
+    pageLinks: {"p. 104": "https://www.researchgate.net/profile/Soowon-Cho/publication/257507821_A_taxonomic_review_of_the_genus_Batrachedra_Lepidoptera_Gelechioidea_Batrachedridae_in_Korea/links/62bbfc6b056dae24e8ec3141/A-taxonomic-review-of-the-genus-Batrachedra-Lepidoptera-Gelechioidea-Batrachedridae-in-Korea.pdf#page=4"},
     references: ["Sohn et al. (2009)"],
   },
   {
@@ -264,6 +554,7 @@ export const additionalBibliography = [
     doi: "10.3897/zookeys.1085.76853",
     url: "https://zookeys.pensoft.net/article/76853/",
     references: ["Berggren et al. (2022)"],
+    pageLinks: {"p. 177": "https://archive.org/download/integrativetaxo1085berg/integrativetaxo1085berg.pdf#page=13"},
   },
   {
     key: "niisato-han-2011-amamiclytus",
@@ -277,6 +568,7 @@ export const additionalBibliography = [
     doi: "10.3897/zookeys.118.1165",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175110/",
     references: ["Niisato & Han (2011)"],
+    pageLinks: {"p. 31": "https://archive.org/download/revisiongenusam118chan/revisiongenusam118chan.pdf#page=13"},
   },
   {
     key: "gifu-red-list-xylotrechus-chinensis",
@@ -298,6 +590,7 @@ export const additionalBibliography = [
     pages: "99-104",
     doi: "10.18984/lepid.61.2_99",
     url: "https://www.jstage.jst.go.jp/article/lepid/61/2/61_KJ00006537869/_article/-char/ja",
+    pageLinks: {"p. 100": "https://www.jstage.jst.go.jp/article/lepid/61/2/61_KJ00006537869/_pdf/-char/ja#page=2"},
     references: ["船越・宮野 (2010)"],
   },
   {
@@ -310,7 +603,7 @@ export const additionalBibliography = [
     volume: "70",
     issue: "276",
     pages: "57",
-    url: "https://nagoyakondo.com/kakocho-zenntai61-90.html",
+    url: "https://drive.google.com/file/d/1aGh46pBPqnXDPMSPFEhb-zDNo-PXrqiD/view",
     references: ["大熊・間野 (2018)"],
   },
   {
@@ -333,6 +626,7 @@ export const additionalBibliography = [
     pages: "37-106",
     url: "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf",
     references: ["秋元信一 (1983)"],
+    pageLinks: {"p. 89": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=54", "p. 64": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=29", "p. 56": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=21", "p. 52": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=17", "p. 76": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=41", "p. 69": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=34", "p. 61": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=26", "p. 48": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=13", "p. 43": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=8", "p. 84": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=49", "p. 93": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9821/27_p37-106.pdf#page=58"},
   },
   {
     key: "akimoto-1985-gall-aphids",
@@ -345,6 +639,7 @@ export const additionalBibliography = [
     pages: "1-79",
     url: "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf",
     references: ["秋元信一 (1985)"],
+    pageLinks: {"p. 40": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=41", "p. 30": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=31", "p. 39": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=40", "p. 34": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9827/1/31_p1-79.pdf#page=35"},
   },
   {
     key: "aoki-1977-colophina-arma",
@@ -358,6 +653,7 @@ export const additionalBibliography = [
     pages: "333-337",
     url: "https://dl.ndl.go.jp/pid/10652027",
     references: ["青木重幸 (1977)"],
+    pageLinks: {"p. 336": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10652027#page=4"},
   },
   {
     key: "turner-et-al-2010-yponomeuta",
@@ -370,7 +666,7 @@ export const additionalBibliography = [
     issue: "3",
     pages: "e9933",
     doi: "10.1371/journal.pone.0009933",
-    url: "https://pure.uva.nl/ws/files/948165/89153_332269.pdf#page=4",
+    url: "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009933&type=printable#page=3",
     references: ["Turner et al. (2010)"],
   },
   {
@@ -439,7 +735,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "189",
     pages: "217-221",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj189.pdf#page=3",
     references: ["井上 (1996)"],
   },
   {
@@ -451,7 +747,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "204",
     pages: "57-59",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj204.pdf#page=1",
     references: ["井上寛,山中浩 (1999)"],
   },
   {
@@ -463,7 +759,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "201",
     pages: "5-6",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=5",
     references: ["越野誠一郎, 村瀬ますみ (1998)"],
   },
   {
@@ -475,7 +771,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "162",
     pages: "201",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj162.pdf#page=9",
     references: ["吉安裕 (1991)"],
   },
   {
@@ -487,7 +783,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "150",
     pages: "392-394",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj150.pdf#page=8",
     references: ["工藤 (1988)"],
   },
   {
@@ -499,7 +795,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "203",
     pages: "43-46",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=3",
     references: ["高橋滋 (1999)"],
   },
   {
@@ -511,7 +807,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "156",
     pages: "92",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=12",
     references: ["佐々木明夫 (1989)"],
   },
   {
@@ -523,7 +819,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "160",
     pages: "174-175",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj160.pdf#page=14",
     references: ["佐々木明夫 (1990)"],
   },
   {
@@ -535,7 +831,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "133",
     pages: "122",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=10",
     references: ["山本義丸 (1985)"],
   },
   {
@@ -547,7 +843,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "199",
     pages: "397-398",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=1",
     references: ["山本光人 (1998)"],
   },
   {
@@ -559,7 +855,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "127",
     pages: "17-22",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj127.pdf#page=1",
     references: ["寺本憲之 (1984)"],
   },
   {
@@ -571,7 +867,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "163",
     pages: "215",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj163.pdf#page=7",
     references: ["小木広行 (1991)"],
   },
   {
@@ -583,7 +879,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "330",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=10",
     references: ["松浦 (1997)"],
   },
   {
@@ -595,7 +891,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "176",
     pages: "1-2",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj176.pdf#page=1",
     references: ["杉繁郎 (1994)"],
   },
   {
@@ -607,7 +903,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "157",
     pages: "122-123",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj157.pdf#page=26",
     references: ["杉繁郎, 山本光人 (1990)"],
   },
   {
@@ -619,7 +915,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "143",
     pages: "275-276",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=3",
     references: ["西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」"],
   },
   {
@@ -631,7 +927,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "323-324",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=3",
     references: ["村瀬 (1997)"],
   },
   {
@@ -643,7 +939,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "191",
     pages: "255-256",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj191.pdf#page=1",
     references: ["村瀬ますみ (1996)"],
   },
   {
@@ -655,7 +951,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "198",
     pages: "381-382",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=5",
     references: ["村瀬ますみ (1998)"],
   },
   {
@@ -667,7 +963,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "327-329",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=7",
     references: ["大林, 竹内 (1997)"],
   },
   {
@@ -679,7 +975,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "202",
     pages: "21-22",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=5",
     references: ["棚原功・棚原恵 (1999)"],
   },
   {
@@ -691,7 +987,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "192",
     pages: "275-279",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj192.pdf#page=3",
     references: ["中村正直・工藤広悦 (1997)"],
   },
   {
@@ -703,7 +999,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "131",
     pages: "87-88",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=7",
     references: ["鳥倉英徳 (1985) 蛾類通信131号「湿原のヤガ科 borer の幼生期覚え書」"],
   },
   {
@@ -715,7 +1011,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "183",
     pages: "128-129",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=14",
     references: ["富樫一次 (1995)"],
   },
   {
@@ -727,7 +1023,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "178",
     pages: "44",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj178.pdf#page=12",
     references: ["木村正明 (1994)"],
   },
   {
@@ -739,7 +1035,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "130",
     pages: "72-74",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj130.pdf#page=8",
     references: ["矢崎克己 (1985)"],
   },
   {
@@ -751,7 +1047,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "180",
     pages: "76-81",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj180.pdf#page=12",
     references: ["裵良燮 (1994)"],
   },
   {
@@ -763,7 +1059,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "114",
     pages: "217-220",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj114.pdf#page=5",
     references: ["増井武彦 (1982)"],
   },
   {
@@ -775,7 +1071,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "106",
     pages: "90-92",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj106.pdf#page=8",
     references: ["井上寛 (1980)"],
   },
   {
@@ -787,7 +1083,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "150",
     pages: "397",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj150.pdf#page=13",
     references: ["吉安, 金野 (1988)"],
   },
   {
@@ -799,7 +1095,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "148",
     pages: "355",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj148.pdf#page=3",
     references: ["吉安裕 (1988)"],
   },
   {
@@ -811,7 +1107,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "156",
     pages: "91",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=11",
     references: ["吉安裕 (1989)"],
   },
   {
@@ -823,7 +1119,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "151",
     pages: "15",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj151.pdf#page=15",
     references: ["工藤広悦 (1989)"],
   },
   {
@@ -835,7 +1131,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "118",
     pages: "290-291",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=10",
     references: ["行徳直己 (1982)"],
   },
   {
@@ -847,7 +1143,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "140",
     pages: "231",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7",
     references: ["行徳直己 (1987)"],
   },
   {
@@ -859,7 +1155,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "117",
     pages: "262",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj117.pdf#page=2",
     references: ["行徳直巳 (1982)"],
   },
   {
@@ -871,7 +1167,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "133",
     pages: "121",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=9",
     references: ["佐々木明夫 (1985)"],
   },
   {
@@ -883,7 +1179,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "137",
     pages: "185",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=9",
     references: ["佐々木明夫 (1986)"],
   },
   {
@@ -895,7 +1191,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "143",
     pages: "287",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=15",
     references: ["坂部元宏 (1987)"],
   },
   {
@@ -907,7 +1203,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "148",
     pages: "365",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj148.pdf#page=13",
     references: ["坂部元宏 (1988)"],
   },
   {
@@ -919,7 +1215,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "152",
     pages: "26",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj152.pdf#page=10",
     references: ["山崎 (1989)"],
   },
   {
@@ -931,7 +1227,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "107",
     pages: "99-100",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj107.pdf#page=1",
     references: ["小木広行 (1980)"],
   },
   {
@@ -943,7 +1239,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "205",
     pages: "84",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=4",
     references: ["小木広行 (1999)"],
   },
   {
@@ -955,7 +1251,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "188",
     pages: "211",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj188.pdf#page=13",
     references: ["森展二 (1996)"],
   },
   {
@@ -967,7 +1263,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "129",
     pages: "52",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=4",
     references: ["杉繁郎 (1984)"],
   },
   {
@@ -979,7 +1275,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "206",
     pages: "110-111",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj206.pdf#page=14",
     references: ["杉繁郎 (1999)"],
   },
   {
@@ -991,7 +1287,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "203",
     pages: "51-52",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=11",
     references: ["杉繁郎・川原進 (1999)"],
   },
   {
@@ -1003,7 +1299,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "140",
     pages: "231",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=7",
     references: ["西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」"],
   },
   {
@@ -1015,7 +1311,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "128",
     pages: "46",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=14",
     references: ["船越進太郎 (1984)"],
   },
   {
@@ -1027,7 +1323,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "131",
     pages: "86",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=6",
     references: ["大野正男 (1985)"],
   },
   {
@@ -1039,7 +1335,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "132",
     pages: "107",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj132.pdf#page=11",
     references: ["大和田守 (1985)"],
   },
   {
@@ -1051,7 +1347,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "205",
     pages: "89",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=9",
     references: ["棚原功 (1999)"],
   },
   {
@@ -1063,7 +1359,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "118",
     pages: "290",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=10",
     references: ["中村正直 (1982)"],
   },
   {
@@ -1075,7 +1371,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "122",
     pages: "352",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj122.pdf#page=8",
     references: ["中村正直 (1983)"],
   },
   {
@@ -1087,7 +1383,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "186",
     pages: "178",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj186.pdf#page=12",
     references: ["中村正直 (1995)"],
   },
   {
@@ -1099,7 +1395,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "135",
     pages: "155-157",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj135.pdf#page=11",
     references: ["中村正直, 中本英一 (1986)"],
   },
   {
@@ -1111,7 +1407,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "143",
     pages: "276-277",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=4",
     references: ["中島秀雄 (1987)"],
   },
   {
@@ -1123,7 +1419,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "123",
     pages: "363",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj123.pdf#page=3",
     references: ["町島佳幸 (1983)"],
   },
   {
@@ -1135,7 +1431,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "131",
     pages: "88",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=8",
     references: ["鳥倉英徳 (1985) 蛾類通信131号「ビロードコヤガの追加食草」"],
   },
   {
@@ -1147,7 +1443,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "110",
     pages: "161",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj110.pdf#page=15",
     references: ["藤原麒一郎 (1981) 蛾類通信110号「ハラナガキマダラメイガの食草」"],
   },
   {
@@ -1159,7 +1455,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "111",
     pages: "176",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12",
     references: ["藤原麒一郎 (1981) 蛾類通信111号「ネグロケンモンの食草追加」"],
   },
   {
@@ -1171,7 +1467,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "111",
     pages: "176",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=12",
     references: ["藤原麒一郎 (1981) 蛾類通信111号「2種の蛾の食草確認」"],
   },
   {
@@ -1183,7 +1479,10 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "141",
     pages: "245-252",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj141.pdf#page=5",
+    pageLinks: {
+      "p. 248": "https://publ.moth.jp/tsushin/101-150/jhj141.pdf#page=8",
+    },
     references: ["楠祐一 (1987)"],
   },
   {
@@ -1195,7 +1494,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "195",
     pages: "326",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=6",
     references: ["富永 (1997)"],
   },
   {
@@ -1219,7 +1518,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "151",
     pages: "14-15",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj151.pdf#page=14",
     references: ["福田彰 (1989)"],
   },
   {
@@ -1231,7 +1530,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "103",
     pages: "35-36",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj103.pdf#page=1",
     references: ["矢崎克己 (1979)"],
   },
   {
@@ -1243,7 +1542,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "183",
     pages: "117-125",
-    url: "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10",
     pageLinks: {
       "p. 120": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=6",
     },
@@ -1258,7 +1557,7 @@ export const additionalBibliography = [
     journal: "蛾類同志会通信",
     issue: "12",
     pages: "96-99",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/1-99/jhs12.pdf#page=6",
     references: ["中村正直 (1958)"],
   },
   {
@@ -1282,7 +1581,7 @@ export const additionalBibliography = [
     journal: "蛾類同志会通信",
     issue: "18",
     pages: "177",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/1-99/jhs18.pdf#page=11",
     references: ["竹中英雄 (1959)"],
   },
   {
@@ -1294,7 +1593,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     issue: "66",
     pages: "97",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/1-99/jhs66.pdf#page=15",
     references: ["蛾類通信 66 (1971)"],
   },
   {
@@ -1307,6 +1606,13 @@ export const additionalBibliography = [
     issue: "171",
     pages: "129-134, pls. 1-2",
     url: "https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf",
+    pageLinks: {
+      "p. 130": "https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf#page=2",
+      "pp. 130–131": "https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf#page=2",
+      "p. 131": "https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf#page=3",
+      "p. 132": "https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf#page=4",
+      "p. 133": "https://www.ffpri.go.jp/pubs/bulletin/151/documents/171-3.pdf#page=5",
+    },
     references: ["Nobuchi (1964) Studies on Scolytidae III"],
   },
   {
@@ -1319,6 +1625,13 @@ export const additionalBibliography = [
     issue: "258",
     pages: "13-27",
     url: "https://www.ffpri.go.jp/pubs/bulletin/251/documents/258-2.pdf",
+    pageLinks: {
+      "p. 17": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/258-2.pdf#page=5",
+      "p. 19": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/258-2.pdf#page=7",
+      "p. 20": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/258-2.pdf#page=8",
+      "p. 22": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/258-2.pdf#page=10",
+      "p. 23": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/258-2.pdf#page=11",
+    },
     references: ["Nobuchi (1973) Studies on Scolytidae XI"],
   },
   {
@@ -1331,6 +1644,22 @@ export const additionalBibliography = [
     issue: "266",
     pages: "33-60",
     url: "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf",
+    pageLinks: {
+      "p. 37": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=5",
+      "p. 38": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=6",
+      "p. 39": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=7",
+      "p. 40": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=8",
+      "p. 41": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=9",
+      "p. 44": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=12",
+      "p. 45": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=13",
+      "p. 46": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=14",
+      "p. 47": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=15",
+      "p. 48": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=16",
+      "p. 50": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=18",
+      "p. 52": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=20",
+      "p. 53": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=21",
+      "p. 54": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/266-4.pdf#page=22",
+    },
     references: ["Nobuchi (1974) Studies on Scolytidae XII"],
   },
   {
@@ -1343,6 +1672,18 @@ export const additionalBibliography = [
     issue: "277",
     pages: "41-60, 2 pls.",
     url: "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf",
+    pageLinks: {
+      "p. 42": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=2",
+      "p. 44": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=4",
+      "p. 45": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=5",
+      "p. 46": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=6",
+      "p. 51": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=11",
+      "p. 52": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=12",
+      "p. 55": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=15",
+      "p. 57": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=17",
+      "p. 58": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=18",
+      "p. 59": "https://www.ffpri.go.jp/pubs/bulletin/251/documents/277-3.pdf#page=19",
+    },
     references: ["Nobuchi (1975) Studies on Scolytidae XIII"],
   },
   {
@@ -1355,6 +1696,17 @@ export const additionalBibliography = [
     issue: "308",
     pages: "1-16, 2 pls.",
     url: "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf",
+    pageLinks: {
+      "p. 4": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=4",
+      "p. 5": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=5",
+      "p. 6": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=6",
+      "p. 7": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=7",
+      "p. 8": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=8",
+      "p. 10": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=10",
+      "p. 11": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=11",
+      "p. 12": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=12",
+      "p. 13": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/308-1.pdf#page=13",
+    },
     references: ["Nobuchi (1979) Studies on Scolytidae XVIII"],
   },
   {
@@ -1367,6 +1719,12 @@ export const additionalBibliography = [
     issue: "314",
     pages: "27-37",
     url: "https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf",
+    pageLinks: {
+      "p. 29": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf#page=3",
+      "p. 31": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf#page=5",
+      "p. 32": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf#page=6",
+      "p. 34": "https://www.ffpri.go.jp/pubs/bulletin/301/documents/314-4.pdf#page=8",
+    },
     references: ["Nobuchi (1981) Revision of the genus Xylosandrus from Japan"],
   },
   {
@@ -1379,7 +1737,7 @@ export const additionalBibliography = [
     volume: "24",
     issue: "3",
     pages: "198-213",
-    url: "https://www.moth.jp/pubs/tinea",
+    url: "https://publ.moth.jp/tinea/tinea24-3.pdf#page=64",
     references: ["Oku & Kusunoki (2018)"],
   },
   {
@@ -1392,7 +1750,7 @@ export const additionalBibliography = [
     volume: "24",
     issue: "1",
     pages: "27-40",
-    url: "https://www.moth.jp/pubs/tinea",
+    url: "https://publ.moth.jp/tinea/tinea24-1.pdf#page=29",
     references: ["Owada (2017)"],
   },
   {
@@ -1405,7 +1763,7 @@ export const additionalBibliography = [
     volume: "24",
     issue: "4",
     pages: "233-237",
-    url: "https://www.moth.jp/pubs/tinea",
+    url: "https://publ.moth.jp/tinea/tinea24-4.pdf#page=15",
     references: ["Watabiki et al. (2019)"],
   },
   {
@@ -1469,13 +1827,13 @@ export const additionalBibliography = [
   {
     key: "yadoriga-nakatomi-1997",
     type: "article",
-    title: "ノコバフサヤガはカジカエデに固有（講演要旨）",
+    title: "ノコバフサヤガはカジカエデ1種に固有（講演要旨）",
     authors: ["中臣謙太郎"],
     year: "1997",
     journal: "やどりが",
     issue: "171",
     pages: "43",
-    url: "https://www.jstage.jst.go.jp/browse/yadoriga/1997/171/_contents/-char/ja",
+    url: "https://www.jstage.jst.go.jp/article/yadoriga/1997/171/1997_KJ00006422084/_pdf/-char/ja",
     references: ["中臣謙太郎 (1997)"],
   },
   {
@@ -1487,7 +1845,7 @@ export const additionalBibliography = [
     journal: "やどりが",
     issue: "168",
     pages: "49",
-    url: "https://www.jstage.jst.go.jp/browse/yadoriga/1996/168/_contents/-char/ja",
+    url: "https://www.jstage.jst.go.jp/article/yadoriga/1996/168/1996_KJ00006420519/_pdf/-char/ja",
     references: ["中臣謙太郎・大橋拓也 (1996)", "中臣謙太郎・大橋拓也 (1998)"],
   },
   {
@@ -1518,12 +1876,12 @@ export const additionalBibliography = [
     key: "gekkan-mushi-nozaki-miyata-1990",
     type: "article",
     title: "ヒメスズメの幼虫",
-    authors: ["野崎敦士", "宮田税"],
+    authors: ["野崎敦士", "宮田彬"],
     year: "1990",
     journal: "月刊むし",
     issue: "232",
     pages: "10-12, pl. 1",
-    references: ["野崎敦士,宮田税 (1990)"],
+    references: ["野崎敦士,宮田彬 (1990)"],
   },
   {
     key: "kabe-1959",
@@ -1545,7 +1903,7 @@ export const additionalBibliography = [
     references: ["杉繁郎 (1983) 蛾類通信121:329-331"],
     type: "article",
     journal: "蛾類通信",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=1",
   },
   {
     key: "ga-tsushin-194-p307-yanagita-iizuka",
@@ -1557,7 +1915,7 @@ export const additionalBibliography = [
     references: ["柳田慶浩・飯塚新真 (1997) 蛾類通信194:307-310"],
     type: "article",
     journal: "蛾類通信",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj194.pdf#page=3",
   },
   {
     key: "ga-tsushin-195-p325-jinbo",
@@ -1569,7 +1927,7 @@ export const additionalBibliography = [
     references: ["神保一義 (1997) 蛾類通信195:325-326"],
     type: "article",
     journal: "蛾類通信",
-    url: "https://www.moth.jp/pubs/jhj",
+    url: "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=5",
   },
   {
     key: "tentomushi-okamoto-foodplants-1995",
@@ -1580,6 +1938,11 @@ export const additionalBibliography = [
     journal: "てんとうむし",
     issue: "特別号「遊蟲千年」",
     pages: "19-21",
+    pageLinks: {
+      "p. 19": "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf#page=1",
+      "p. 20": "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf#page=2",
+      "p. 21": "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf#page=3",
+    },
     url: "https://www.konchukan.net/pdf/tentomushi/specialnumber/tentomushi_specialnumber_19-21.pdf",
     references: ["岡本清 (1995) 「メイガ幼虫の食草について」"],
   },
@@ -1593,7 +1956,7 @@ export const additionalBibliography = [
     volume: "25",
     issue: "2",
     pages: "59",
-    url: "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf",
+    url: "https://www.konchukan.net/pdf/kiberihamushi/Vol25_2/kiberihamushi_25_2.pdf#page=60",
     references: ["近藤伸一 (1997) 「ヒメアカタテハの食草・ゼニバアオイ」"],
   },
   {
@@ -1606,7 +1969,7 @@ export const additionalBibliography = [
     volume: "18",
     issue: "1",
     pages: "7",
-    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf",
+    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/18%281%29.pdf#page=9",
     references: ["近藤光宏 (1969) 「ニイジマチビカミキリ岡山県に産す」"],
   },
   {
@@ -1618,7 +1981,7 @@ export const additionalBibliography = [
     journal: "すずむし",
     issue: "140",
     pages: "95",
-    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf",
+    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf#page=95",
     references: ["中村具見 (2005) 「高梁市玉川町でメスアカミドリシジミを採集」"],
   },
   {
@@ -1630,7 +1993,7 @@ export const additionalBibliography = [
     journal: "すずむし",
     issue: "140",
     pages: "95-96",
-    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf",
+    url: "https://www.shigei.or.jp/kurakon/suzumushi-PDF/PDF/%28140%29.pdf#page=95",
     references: ["中村具見 (2005) 「美星町中央部におけるメスアカミドリシジミの記録」"],
   },
   {
@@ -1642,7 +2005,7 @@ export const additionalBibliography = [
     journal: "ひろおび",
     issue: "4",
     pages: "20",
-    url: "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf",
+    url: "https://konchukan.net/pdf/hiroobi/Vol4/hiroobi_4.pdf#page=22",
     references: ["佐々木薫 (1979) 「ヤナギを食べたモンキアゲハ」"],
   },
   {
@@ -1654,6 +2017,10 @@ export const additionalBibliography = [
     journal: "PARNASSIUS",
     issue: "40",
     pages: "7-10",
+    pageLinks: {
+      "pp. 8-10": "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_7-10.pdf#page=2",
+      "p. 8": "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_7-10.pdf#page=2",
+    },
     url: "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_7-10.pdf",
     references: ["谷川大海 (1993) 「クロコノマチョウの飼育」"],
   },
@@ -1666,6 +2033,10 @@ export const additionalBibliography = [
     journal: "PARNASSIUS",
     issue: "42",
     pages: "15-17",
+    pageLinks: {
+      "pp. 16-17": "https://www.konchukan.net/pdf/parnassius/Vol42/parnassius_42_15-17.pdf#page=2",
+      "pp. 15-16": "https://www.konchukan.net/pdf/parnassius/Vol42/parnassius_42_15-17.pdf#page=1",
+    },
     url: "https://www.konchukan.net/pdf/parnassius/Vol42/parnassius_42_15-17.pdf",
     references: ["谷川大海 (1995) 「クロコノマチョウについて」"],
   },
@@ -1678,6 +2049,9 @@ export const additionalBibliography = [
     journal: "PARNASSIUS",
     issue: "40",
     pages: "10-13",
+    pageLinks: {
+      "p. 12": "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_10-13.pdf#page=3",
+    },
     url: "https://www.konchukan.net/pdf/parnassius/Vol40/parnassius_40_10-13.pdf",
     references: ["谷川大海 (1993) 「コムラサキの飼育」"],
   },
@@ -1689,6 +2063,9 @@ export const additionalBibliography = [
     year: "2018",
     journal: "きべりはむし",
     volume: "41",
+    pageLinks: {
+      "p. 13": "https://www.konchukan.net/pdf/kiberihamushi/Vol41_1/kiberihamushi_41_1_12-14.pdf#page=2",
+    },
     issue: "1",
     pages: "12-14",
     url: "https://www.konchukan.net/pdf/kiberihamushi/Vol41_1/kiberihamushi_41_1_12-14.pdf",
@@ -1701,9 +2078,13 @@ export const additionalBibliography = [
     year: "1962",
     journal: "昆蟲",
     volume: "30",
+    pageLinks: {
+      "p. 222": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163#page=2",
+      "p. 227": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163#page=7",
+    },
     issue: "4",
     pages: "221-229",
-    url: "https://dl.ndl.go.jp/pid/10650163",
+    url: "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10650163",
   },
   {
     key: "kontyu-30-1-sorin-1962",
@@ -1724,20 +2105,27 @@ export const additionalBibliography = [
     authors: ["関照信"],
     year: "1969",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 21": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=22",
+      "p. 22": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=23",
+    },
     issue: "4",
     pages: "19-23",
-    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=20",
   },
   {
     key: "tatehamodoki-4-yoshikawa-1969",
     type: "article",
     title: "タテハモドキの幼虫の食性（2），日南海岸におけるタテハモドキの分布および生態 第4報",
-    authors: ["吉川正"],
+    authors: ["吉川正一"],
     year: "1969",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 2": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=3",
+    },
     issue: "4",
     pages: "1-6",
-    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo04.pdf#page=2",
   },
   {
     key: "tatehamodoki-43-iwasaki-2007",
@@ -1748,7 +2136,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "43",
     pages: "72-73",
-    url: "https://miyakon.com/books/tatehamo/tatemo43.pdf",
+    url: "https://miyakon.com/books/tatehamo/tatemo43.pdf#page=74",
   },
   {
     key: "iratsume-8-9-adachi-1985",
@@ -1769,6 +2157,10 @@ export const additionalBibliography = [
     year: "2022",
     journal: "きべりはむし",
     volume: "45",
+    pageLinks: {
+      "p. 66": "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_66-72.pdf#page=1",
+      "p. 68": "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_66-72.pdf#page=3",
+    },
     issue: "1",
     pages: "66-72",
     url: "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_66-72.pdf",
@@ -1781,6 +2173,9 @@ export const additionalBibliography = [
     year: "2021",
     journal: "きべりはむし",
     volume: "44",
+    pageLinks: {
+      "p. 73": "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_71-77.pdf#page=3",
+    },
     issue: "1",
     pages: "71-77",
     url: "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_71-77.pdf",
@@ -1804,6 +2199,12 @@ export const additionalBibliography = [
     year: "1995",
     journal: "蝶と蛾",
     volume: "45",
+    pageLinks: {
+      "p. 263": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=1",
+      "p. 264": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=2",
+      "p. 265": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=3",
+      "p. 266": "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja#page=4",
+    },
     issue: "4",
     pages: "263-268",
     url: "https://www.jstage.jst.go.jp/article/lepid/45/4/45_KJ00006598530/_pdf/-char/ja",
@@ -1863,7 +2264,7 @@ export const additionalBibliography = [
   {
     key: "nasu-tominaga-2005-rhopobota",
     type: "article",
-    title: "日本新記録種ハリギリミドリヒメハマキの記録および幼生期の記載",
+    title: "日本新記録種ハリギリミドリヒメハマキ(新称)Rhopobota grypodes (Meyrick)(鱗翅目, ハマキガ科, ヒメハマキガ亜科)の記録および幼生期の記載",
     authors: ["那須 義次", "富永 智"],
     year: "2005",
     journal: "蝶と蛾",
@@ -1882,7 +2283,7 @@ export const additionalBibliography = [
     journal: "北海道立農業試験場集報",
     issue: "16",
     pages: "44-62",
-    url: "https://www.hro.or.jp/agricultural/center/publication/syuhou/60/16_5.html",
+    url: "https://www.hro.or.jp/upload/15848/16-5.pdf",
     references: ["奥 俊夫 (1967)"],
   },
   {
@@ -1907,6 +2308,17 @@ export const additionalBibliography = [
     volume: "301",
     pages: "1-3",
     url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf#page=1",
+  },
+  {
+    key: "sohn-2022-paralypusa-chinensis",
+    type: "article",
+    title: "Paralypusa chinensis (Lvovsky, 2010) (Gelechioidea: Lypusidae) new to Japan",
+    authors: ["Jae-Cheon Sohn"],
+    year: "2022",
+    journal: "蛾類通信",
+    issue: "301",
+    pages: "13-14",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf#page=13",
   },
   {
     key: "sakagami-et-al-2026-thecobathra",
@@ -2351,6 +2763,14 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     volume: "601",
     pages: "127–151",
+    pageLinks: {
+      "p. 135": "https://zookeys.pensoft.net/article/7782/download/pdf/#page=9",
+      "p. 136": "https://zookeys.pensoft.net/article/7782/download/pdf/#page=10",
+      "p. 131": "https://zookeys.pensoft.net/article/7782/download/pdf/#page=5",
+      "p. 132": "https://zookeys.pensoft.net/article/7782/download/pdf/#page=6",
+      "p. 138": "https://zookeys.pensoft.net/article/7782/download/pdf/#page=12",
+      "p. 139": "https://zookeys.pensoft.net/article/7782/download/pdf/#page=13",
+    },
     url: "https://doi.org/10.3897/zookeys.601.7782",
     doi: "10.3897/zookeys.601.7782",
   },
@@ -2365,6 +2785,13 @@ export const additionalBibliography = [
     pages: "201–230",
     url: "https://doi.org/10.11646/zootaxa.4706.2.1",
     doi: "10.11646/zootaxa.4706.2.1",
+    pageLinks: {
+      "p. 224": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=24",
+      "p. 207": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=7",
+      "p. 226": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=26",
+      "p. 227": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=27",
+      "p. 223": "https://mapress.com/zt/article/download/zootaxa.4706.2.1/37969#page=23",
+    },
     issue: "2",
   },
   {
@@ -2482,6 +2909,9 @@ export const additionalBibliography = [
     pages: "283–287",
     url: "https://doi.org/10.1303/jjaez.34.283",
     doi: "10.1303/jjaez.34.283",
+    pageLinks: {
+      "pp. 284–287": "https://www.jstage.jst.go.jp/article/jjaez1957/34/4/34_4_283/_pdf#page=2",
+    },
     issue: "4",
   },
   {
@@ -2494,6 +2924,18 @@ export const additionalBibliography = [
     volume: "568",
     pages: "87-118",
     doi: "10.3897/zookeys.568.6721",
+    pageLinks: {
+      "p. 93": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=7",
+      "p. 95": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=9",
+      "pp. 97-98": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=11",
+      "p. 101": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=15",
+      "p. 103": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=17",
+      "pp. 105-107": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=19",
+      "pp. 106-107": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=20",
+      "p. 108": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=22",
+      "pp. 110-111": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=24",
+      "p. 113": "https://zookeys.pensoft.net/article/6721/download/pdf/#page=27",
+    },
     url: "https://doi.org/10.3897/zookeys.568.6721",
   },
   {
@@ -2520,6 +2962,9 @@ export const additionalBibliography = [
     pages: "260-266",
     doi: "10.1016/j.japb.2022.02.001",
     url: "https://doi.org/10.1016/j.japb.2022.02.001",
+    pageLinks: {
+      "p. 261": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7161001/7161001.pdf#page=3",
+    },
     issue: "2",
   },
   {
@@ -2545,6 +2990,9 @@ export const additionalBibliography = [
     volume: "73",
     pages: "135-146",
     doi: "10.18984/lepid.73.3-4_135",
+    pageLinks: {
+      "pp. 141-142": "https://www.jstage.jst.go.jp/article/lepid/73/3-4/73_135/_pdf/-char/en#page=7",
+    },
     url: "https://doi.org/10.18984/lepid.73.3-4_135",
     issue: "3-4",
   },
@@ -2586,6 +3034,17 @@ export const additionalBibliography = [
     doi: "10.1071/IS25049",
   },
   {
+    key: "matsui-oka-2024-nycteola",
+    type: "article",
+    title: "マエシロモンキノカワガをウバメガシから採集",
+    authors: ["松井悠樹", "岡太陽"],
+    year: "2024",
+    journal: "Pulex",
+    volume: "103",
+    pages: "1061-1062",
+    url: "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No103.pdf#page=51",
+  },
+  {
     key: "matsui-yagi-2024-pyraloidea",
     type: "article",
     title: "メイガ上科3種の新寄主記録",
@@ -2614,6 +3073,10 @@ export const additionalBibliography = [
     authors: ["岩田靖"],
     year: "1993",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 42": "https://miyakon.com/books/tatehamo/tatemo29.pdf#page=44",
+      "p. 43": "https://miyakon.com/books/tatehamo/tatemo29.pdf#page=45",
+    },
     issue: "29",
     pages: "41-45",
     url: "https://miyakon.com/books/tatehamo/tatemo29.pdf#page=43",
@@ -2636,6 +3099,9 @@ export const additionalBibliography = [
     authors: ["島崎正美"],
     year: "2011",
     journal: "やどりが",
+    pageLinks: {
+      "p. 32": "https://www.jstage.jst.go.jp/article/yadoriga/2011/229/2011_KJ00007331082/_pdf/-char/ja#page=1",
+    },
     issue: "229",
     pages: "32-39",
     doi: "10.18984/yadoriga.2011.229_32",
@@ -2688,6 +3154,24 @@ export const additionalBibliography = [
     year: "2025",
     journal: "ZooKeys",
     pages: "209-268",
+    pageLinks: {
+      "p. 218": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=10",
+      "pp. 221-222": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=13",
+      "pp. 223-224": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=15",
+      "p. 225": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=17",
+      "p. 227": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=19",
+      "p. 232": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=24",
+      "p. 233": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=25",
+      "p. 234": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=26",
+      "p. 235": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=27",
+      "p. 241": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=33",
+      "p. 245": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=37",
+      "pp. 245-246": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=37",
+      "p. 246": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=38",
+      "p. 247": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=39",
+      "p. 254": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=46",
+      "p. 240": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=32",
+    },
     url: "https://doi.org/10.3897/zookeys.1238.124514",
     volume: "1238",
     doi: "10.3897/zookeys.1238.124514",
@@ -2702,6 +3186,9 @@ export const additionalBibliography = [
     pages: "457-474",
     url: "https://doi.org/10.37520/aemnp.2022.025",
     volume: "62",
+    pageLinks: {
+      "p. 467": "https://www.aemnp.eu/data/article-1930/1971-62_2_457.pdf#page=11",
+    },
     issue: "2",
     doi: "10.37520/aemnp.2022.025",
   },
@@ -2762,7 +3249,7 @@ export const additionalBibliography = [
     year: "1993",
     journal: "甲虫ニュース",
     pages: "7",
-    url: "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf",
+    url: "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews104.pdf#page=7",
     issue: "104",
   },
   {
@@ -2810,6 +3297,22 @@ export const additionalBibliography = [
     journal: "Insecta Matsumurana, New Series",
     volume: "80",
     pages: "23–72",
+    pageLinks: {
+      "p. 32": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=11",
+      "p. 38": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=17",
+      "p. 47": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=26",
+      "pp. 53-54": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=32",
+      "p. 34": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=13",
+      "pp. 27-28": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=6",
+      "pp. 41-42": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=20",
+      "p. 41": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=20",
+      "p. 49": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=28",
+      "pp. 49-50": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=28",
+      "p. 56": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=35",
+      "p. 59": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=38",
+      "p. 63": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=42",
+      "pp. 64-65": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93440/02_Sugimoto1.pdf#page=43",
+    },
     url: "https://hdl.handle.net/2115/93440",
   },
   {
@@ -2821,6 +3324,10 @@ export const additionalBibliography = [
     journal: "Insecta Matsumurana, New Series",
     volume: "80",
     pages: "73–81",
+    pageLinks: {
+      "p. 78": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93439/03_Sugimoto2.pdf#page=7",
+      "p. 79": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/93439/03_Sugimoto2.pdf#page=8",
+    },
     url: "https://hdl.handle.net/2115/93439",
   },
   {
@@ -2867,7 +3374,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "307",
     pages: "216-217",
-    url: "https://publ.moth.jp/tsushin/301-350/jhj307.pdf",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj307.pdf#page=16",
   },
   {
     key: "tokumasu-eda-2022-hulodes",
@@ -2878,7 +3385,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "301",
     pages: "7-8",
-    url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj301.pdf#page=7",
   },
   {
     key: "tanida-yoshiyasu-2022-haritalodes",
@@ -2889,7 +3396,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "302",
     pages: "53-54",
-    url: "https://publ.moth.jp/tsushin/301-350/jhj302.pdf",
+    url: "https://publ.moth.jp/tsushin/301-350/jhj302.pdf#page=9",
   },
   {
     key: "kimura-eda-2021-eublemma",
@@ -2911,7 +3418,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "300",
     pages: "689-690",
-    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf",
+    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=17",
   },
   {
     key: "iwashita-matsui-2022-eumorphobotys",
@@ -2922,7 +3429,7 @@ export const additionalBibliography = [
     journal: "蛾類通信",
     volume: "300",
     pages: "683-684",
-    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf",
+    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=11",
   },
   {
     key: "kyoto-2024-eumorphobotys",
@@ -2970,6 +3477,13 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     volume: "1023",
     pages: "171-192",
+    pageLinks: {
+      "p. 179": "https://zookeys.pensoft.net/article/60934/download/pdf/#page=9",
+      "p. 187": "https://zookeys.pensoft.net/article/60934/download/pdf/#page=17",
+      "p. 189": "https://zookeys.pensoft.net/article/60934/download/pdf/#page=19",
+      "p. 185": "https://zookeys.pensoft.net/article/60934/download/pdf/#page=15",
+      "pp. 185-186": "https://zookeys.pensoft.net/article/60934/download/pdf/#page=15",
+    },
     url: "https://doi.org/10.3897/zookeys.1023.60934",
     doi: "10.3897/zookeys.1023.60934",
   },
@@ -2982,6 +3496,10 @@ export const additionalBibliography = [
     journal: "川崎市青少年科学館紀要",
     volume: "35",
     pages: "20-22",
+    pageLinks: {
+      "p. 21": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2025/05/kiyou-35-5.pdf#page=2",
+      "pp. 21-22": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2025/05/kiyou-35-5.pdf#page=2",
+    },
     url: "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2025/05/kiyou-35-5.pdf",
   },
   {
@@ -2993,6 +3511,11 @@ export const additionalBibliography = [
     journal: "川崎市青少年科学館紀要",
     volume: "33",
     pages: "22-25",
+    pageLinks: {
+      "p. 22": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf#page=1",
+      "p. 23": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf#page=2",
+      "p. 24": "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf#page=3",
+    },
     url: "https://www.nature-kawasaki.jp/wp/wp-content/uploads/2023/04/kiyou-33-3.pdf",
   },
   {
@@ -3015,6 +3538,10 @@ export const additionalBibliography = [
     journal: "Applied Entomology and Zoology",
     volume: "61",
     pages: "233-246",
+    pageLinks: {
+      "p. 238": "https://link.springer.com/content/pdf/10.1007/s13355-026-00963-x.pdf#page=6",
+      "p. 241": "https://link.springer.com/content/pdf/10.1007/s13355-026-00963-x.pdf#page=9",
+    },
     url: "https://doi.org/10.1007/s13355-026-00963-x",
     issue: "2",
     doi: "10.1007/s13355-026-00963-x",
@@ -3041,6 +3568,9 @@ export const additionalBibliography = [
     journal: "蝶と蛾",
     volume: "72",
     pages: "49-58",
+    pageLinks: {
+      "pp. 49-52": "https://www.jstage.jst.go.jp/article/lepid/72/3-4/72_49/_pdf/-char/en#page=1",
+    },
     url: "https://doi.org/10.18984/lepid.72.3-4_49",
     issue: "3-4",
     doi: "10.18984/lepid.72.3-4_49",
@@ -3049,7 +3579,7 @@ export const additionalBibliography = [
     key: "takahashi-tsubota-2025-crambidae",
     type: "article",
     title: "兵庫県で報告の少ないツトガ科の蛾類について",
-    authors: ["高橋輝男", "坪田瑛"],
+    authors: ["髙橋輝男", "坪田瑛"],
     year: "2025",
     journal: "きべりはむし",
     volume: "48",
@@ -3158,6 +3688,10 @@ export const additionalBibliography = [
     volume: "73",
     issue: "3-4",
     pages: "111-121",
+    pageLinks: {
+      "p. 117": "https://www.jstage.jst.go.jp/article/lepid/73/3-4/73_111/_pdf/-char/en#page=7",
+      "p. 115": "https://www.jstage.jst.go.jp/article/lepid/73/3-4/73_111/_pdf/-char/en#page=5",
+    },
     url: "https://doi.org/10.18984/lepid.73.3-4_111",
     doi: "10.18984/lepid.73.3-4_111",
   },
@@ -3197,6 +3731,9 @@ export const additionalBibliography = [
     volume: "65",
     issue: "4",
     pages: "142-149",
+    pageLinks: {
+      "pp. 146-147": "https://www.jstage.jst.go.jp/article/lepid/65/4/65_KJ00009650063/_pdf/-char/ja#page=5",
+    },
     url: "https://doi.org/10.18984/lepid.65.4_142",
     doi: "10.18984/lepid.65.4_142",
   },
@@ -3210,6 +3747,9 @@ export const additionalBibliography = [
     volume: "66",
     issue: "2",
     pages: "77-81",
+    pageLinks: {
+      "pp. 77-79": "https://www.jstage.jst.go.jp/article/lepid/66/2/66_KJ00010078506/_pdf/-char/ja#page=1",
+    },
     url: "https://doi.org/10.18984/lepid.66.2_77",
     doi: "10.18984/lepid.66.2_77",
   },
@@ -3223,6 +3763,9 @@ export const additionalBibliography = [
     volume: "75",
     issue: "1",
     pages: "11-13",
+    pageLinks: {
+      "p. 11": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_11/_pdf/-char/ja#page=1",
+    },
     url: "https://doi.org/10.18984/lepid.75.1_11",
     doi: "10.18984/lepid.75.1_11",
   },
@@ -3274,6 +3817,9 @@ export const additionalBibliography = [
     journal: "European Journal of Taxonomy",
     volume: "443",
     pages: "1-32",
+    pageLinks: {
+      "pp. 18-19": "https://www.zobodat.at/pdf/EJT_0443_0001-0032.pdf#page=18",
+    },
     url: "https://doi.org/10.5852/ejt.2018.443",
     doi: "10.5852/ejt.2018.443",
   },
@@ -3293,13 +3839,14 @@ export const additionalBibliography = [
   {
     key: "suzuki-2022-yubariana",
     type: "article",
-    title: "Eupoecilia yubariana Razowski, 2005 キタホソハマキ（新称）の日本からの追加記録",
+    title: "Eupoecilia yubariana Razowski キタホソハマキ（和名新称）の日本からの追加記録について",
+    references: ["Eupoecilia yubariana Razowski, 2005 キタホソハマキ（新称）の日本からの追加記録"],
     authors: ["鈴木信也", "神保宇嗣"],
     year: "2022",
     journal: "蛾類通信",
     volume: "300",
     pages: "698-699",
-    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf",
+    url: "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=26",
   },
   {
     key: "ueda-2024-kobayashii",
@@ -3337,6 +3884,14 @@ export const additionalBibliography = [
     volume: "3619",
     pages: "101–129",
     url: "https://doi.org/10.11646/zootaxa.3619.2.1",
+    pageLinks: {
+      "p. 112": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=12",
+      "p. 114": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=14",
+      "p. 121": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=21",
+      "p. 122": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=22",
+      "p. 123": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=23",
+      "p. 110": "https://mapress.com/zootaxa/2013/f/zt03619p129.pdf#page=10",
+    },
     issue: "2",
     doi: "10.11646/zootaxa.3619.2.1",
   },
@@ -3349,6 +3904,11 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     volume: "736",
     pages: "79–118",
+    pageLinks: {
+      "p. 108": "https://elib.sfu-kras.ru/bitstream/handle/2311/110836/2-kirichenko_2018_zookeys.pdf?isAllowed=y&sequence=1#page=30",
+      "p. 88": "https://elib.sfu-kras.ru/bitstream/handle/2311/110836/2-kirichenko_2018_zookeys.pdf?isAllowed=y&sequence=1#page=10",
+      "p. 91": "https://elib.sfu-kras.ru/bitstream/handle/2311/110836/2-kirichenko_2018_zookeys.pdf?isAllowed=y&sequence=1#page=13",
+    },
     url: "https://doi.org/10.3897/zookeys.736.20739",
     doi: "10.3897/zookeys.736.20739",
   },
@@ -3359,6 +3919,10 @@ export const additionalBibliography = [
     authors: ["神保 宇嗣", "大和田 守", "有田 豊"],
     year: "2019",
     journal: "自然教育園報告",
+    pageLinks: {
+      "p. 79": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=7",
+      "p. 80": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=8",
+    },
     volume: "51",
     pages: "73–108",
     url: "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf",
@@ -3372,6 +3936,9 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     volume: "628",
     pages: "65–246",
+    pageLinks: {
+      "pp. 183-184": "https://www.vliz.be/imisdocs/publications/310303.pdf#page=119",
+    },
     url: "https://doi.org/10.3897/zookeys.628.9799",
     doi: "10.3897/zookeys.628.9799",
   },
@@ -3411,6 +3978,12 @@ export const additionalBibliography = [
     volume: "4927",
     pages: "209–233",
     url: "https://doi.org/10.11646/zootaxa.4927.2.3",
+    pageLinks: {
+      "p. 217": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=9",
+      "p. 212": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=4",
+      "p. 213": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=5",
+      "pp. 212-213": "https://mapress.com/zt/article/download/zootaxa.4927.2.3/42769#page=4",
+    },
     issue: "2",
     doi: "10.11646/zootaxa.4927.2.3",
   },
@@ -3424,6 +3997,10 @@ export const additionalBibliography = [
     volume: "48",
     pages: "215-228",
     doi: "10.3897/nl.48.143817",
+    pageLinks: {
+      "pp. 219-222": "https://nl.pensoft.net/article/143817/download/pdf/#page=5",
+      "p. 225": "https://nl.pensoft.net/article/143817/download/pdf/#page=11",
+    },
     url: "https://doi.org/10.3897/nl.48.143817",
   },
   {
@@ -3437,6 +4014,9 @@ export const additionalBibliography = [
     pages: "138-144",
     doi: "10.1303/jjaez.2017.138",
     url: "https://doi.org/10.1303/jjaez.2017.138",
+    pageLinks: {
+      "p. 139": "https://www.jstage.jst.go.jp/article/jjaez/61/2/61_JT16016/_pdf/-char/ja#page=2",
+    },
     issue: "2",
   },
   {
@@ -3462,6 +4042,9 @@ export const additionalBibliography = [
     volume: "67",
     pages: "115-118",
     doi: "10.18984/lepid.67.3-4_115",
+    pageLinks: {
+      "p. 116": "https://www.jstage.jst.go.jp/article/lepid/67/3-4/67_115/_pdf#page=2",
+    },
     url: "https://doi.org/10.18984/lepid.67.3-4_115",
     issue: "3-4",
   },
@@ -3475,6 +4058,9 @@ export const additionalBibliography = [
     volume: "67",
     pages: "7-11",
     doi: "10.18984/lepid.67.1_7",
+    pageLinks: {
+      "p. 9": "https://www.jstage.jst.go.jp/article/lepid/67/1/67_7/_pdf/-char/ja#page=3",
+    },
     url: "https://doi.org/10.18984/lepid.67.1_7",
     issue: "1",
   },
@@ -3566,6 +4152,9 @@ export const additionalBibliography = [
     volume: "27",
     pages: "93-96",
     doi: "10.11257/jjeez.27.93",
+    pageLinks: {
+      "p. 94": "https://www.jstage.jst.go.jp/article/jjeez/27/3/27_93/_pdf#page=2",
+    },
     url: "https://doi.org/10.11257/jjeez.27.93",
     issue: "3",
   },
@@ -3615,6 +4204,9 @@ export const additionalBibliography = [
     authors: ["湯川淳一", "馬田英隆"],
     year: "1988",
     journal: "蝶と蛾",
+    pageLinks: {
+      "p. 202": "https://www.jstage.jst.go.jp/article/lepid/39/3/39_KJ00006597926/_pdf/-char/ja#page=4",
+    },
     issue: "3",
     pages: "199-205",
     url: "https://doi.org/10.18984/lepid.39.3_199",
@@ -3628,6 +4220,9 @@ export const additionalBibliography = [
     authors: ["飛詰峻", "神保宇嗣", "横井智之", "藏滿司夢", "廣田充"],
     year: "2026",
     journal: "昆蟲．ニューシリーズ",
+    pageLinks: {
+      "p. 97": "https://www.jstage.jst.go.jp/article/kontyu/29/2/29_04-25-047/_pdf/-char/ja#page=2",
+    },
     issue: "2",
     pages: "96-98",
     url: "https://doi.org/10.20848/kontyu.29.2_96",
@@ -3652,6 +4247,9 @@ export const additionalBibliography = [
     authors: ["江田慧子", "尾崎絵理", "中村寛志"],
     year: "2012",
     journal: "蝶と蛾",
+    pageLinks: {
+      "p. 180": "https://www.jstage.jst.go.jp/article/lepid/63/4/63_KJ00008520622/_pdf/-char/ja#page=3",
+    },
     issue: "4",
     pages: "178-185",
     url: "https://doi.org/10.18984/lepid.63.4_178",
@@ -3665,6 +4263,9 @@ export const additionalBibliography = [
     authors: ["山元正雄", "吉田政弘"],
     year: "1986",
     journal: "makoto",
+    pageLinks: {
+      "p. 7": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/86011/makoto_056_007.pdf#page=2",
+    },
     issue: "56",
     pages: "7-9",
     url: "https://doi.org/10.18910/86011",
@@ -3677,9 +4278,12 @@ export const additionalBibliography = [
     authors: ["高崎浩一朗"],
     year: "2001",
     journal: "タテハモドキ",
+    pageLinks: {
+      "p. 30": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=32",
+    },
     issue: "37",
     pages: "29-30",
-    url: "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=31",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=31",
   },
   {
     key: "takasaki2001foods",
@@ -3690,7 +4294,7 @@ export const additionalBibliography = [
     journal: "タテハモドキ",
     issue: "37",
     pages: "34-39",
-    url: "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=36",
+    url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=37",
   },
   {
     key: "takasaki2002foods",
@@ -3711,7 +4315,14 @@ export const additionalBibliography = [
     year: "1981",
     journal: "自然教育園報告",
     pages: "3-19",
-    url: "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+    url: "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf",
+    pageLinks: {
+      "p. 6": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=4",
+      "p. 7": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=5",
+      "p. 8": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=6",
+      "p. 9": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=7",
+      "p. 16": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf#page=14",
+    },
     issue: "12",
   },
   {
@@ -3769,6 +4380,9 @@ export const additionalBibliography = [
     journal: "さやばねニューシリーズ",
     pages: "50-51",
     url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%2813%29-50-51.pdf",
+    pageLinks: {
+      "p. 51": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS%2813%29-50-51.pdf#page=2",
+    },
     issue: "13",
   },
   {
@@ -3792,6 +4406,9 @@ export const additionalBibliography = [
     journal: "関西病虫害研究会報",
     pages: "28-34",
     url: "https://www.jstage.jst.go.jp/article/kapps1958/10/0/10_28/_pdf",
+    pageLinks: {
+      "p. 29": "https://www.jstage.jst.go.jp/article/kapps1958/10/0/10_28/_pdf#page=2",
+    },
     volume: "10",
   },
   {
@@ -3824,6 +4441,7 @@ export const additionalBibliography = [
     year: "2011",
     journal: "東京都小笠原支庁亜熱帯農業センター 平成23年度試験研究成果概要",
     pages: "1-2",
+    issue: "39-1",
     url: "https://www.tokyo-aff.or.jp/uploaded/attachment/6310.pdf",
   },
   {
@@ -3860,6 +4478,9 @@ export const additionalBibliography = [
     journal: "Fauna Ryukyuana",
     pages: "47-56",
     url: "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf",
+    pageLinks: {
+      "p. 51": "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf#page=6",
+    },
     volume: "58",
   },
   {
@@ -3881,7 +4502,7 @@ export const additionalBibliography = [
     authors: ["安藤徒樹", "平井幸成", "重藤裕彬"],
     year: "2025",
     journal: "さやばねニューシリーズ",
-    pages: "1-4",
+    pages: "1-3",
     url: "https://coleoptera.sakura.ne.jp/publication/sayabane/SayabaneNS%2859%29.html",
     issue: "59",
   },
@@ -3906,6 +4527,12 @@ export const additionalBibliography = [
     journal: "千葉中央博研究報告特別号",
     pages: "121–130",
     url: "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf",
+    pageLinks: {
+      "p. 122": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=2",
+      "p. 123": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=3",
+      "p. 124": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=4",
+      "p. 125": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=5",
+    },
     issue: "12",
   },
   {
@@ -3915,6 +4542,9 @@ export const additionalBibliography = [
     year: "2023",
     title: "A new species of Cinara (Hemiptera: Aphididae) from Japan, and concomitant specimen data publication",
     journal: "The Canadian Entomologist",
+    pageLinks: {
+      "p. 3": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/09BA0D5BDDEFF82B38F564CC8B6D402E/S0008347X23000160a.pdf/div-class-title-a-new-species-of-span-class-italic-cinara-span-hemiptera-aphididae-from-japan-and-concomitant-specimen-data-publication-div.pdf#page=3",
+    },
     volume: "155",
     pages: "e27",
     url: "https://doi.org/10.4039/tce.2023.16",
@@ -3927,6 +4557,14 @@ export const additionalBibliography = [
     year: "2017",
     title: "Revision of the genus Yamatocallis Matsumura in Japan (Hemiptera: Aphididae)",
     journal: "Insecta Matsumurana, New Series",
+    pageLinks: {
+      "p. 47": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=10",
+      "p. 57": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=20",
+      "p. 55": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=18",
+      "p. 54": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=17",
+      "p. 51": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=14",
+      "p. 60": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=23",
+    },
     volume: "73",
     pages: "39–63",
     url: "https://hdl.handle.net/2115/67682",
@@ -3942,6 +4580,9 @@ export const additionalBibliography = [
     pages: "66–75",
     url: "https://doi.org/10.20848/kontyu.26.2_66",
     doi: "10.20848/kontyu.26.2_66",
+    pageLinks: {
+      "p. 67": "https://www.jstage.jst.go.jp/article/kontyu/26/2/26_23-0006/_pdf#page=2",
+    },
     issue: "2",
   },
   {
@@ -3955,6 +4596,9 @@ export const additionalBibliography = [
     pages: "64–68",
     url: "https://doi.org/10.69343/jjsystent.31.1_64",
     doi: "10.69343/jjsystent.31.1_64",
+    pageLinks: {
+      "p. 65": "https://www.jstage.jst.go.jp/article/jjsystent/31/1/31_64/_pdf#page=2",
+    },
     issue: "1",
   },
   {
@@ -3971,6 +4615,7 @@ export const additionalBibliography = [
   },
   {
     key: "yoshitomi-2013-izu-aphids",
+    references: ["吉富博之 (2013) 伊豆諸島のアブラムシ相（予報）. Mikurensis 2,"],
     type: "article",
     authors: ["吉富博之"],
     year: "2013",
@@ -4035,6 +4680,7 @@ export const additionalBibliography = [
   },
   {
     key: "yoshitomi-2014-izu-aphids",
+    references: ["吉富博之 (2014) 伊豆諸島のアブラムシ. Rostria 56,"],
     type: "article",
     authors: ["吉富博之"],
     year: "2014",
@@ -4042,15 +4688,18 @@ export const additionalBibliography = [
     journal: "Rostria",
     issue: "56",
     pages: "9–15",
-    url: "https://dl.ndl.go.jp/pid/13776888/1/5",
+    url: "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf",
     pageLinks: {
-      "p. 9": "https://dl.ndl.go.jp/pid/13776888/1/5",
-      "p. 10": "https://dl.ndl.go.jp/pid/13776888/1/6",
-      "p. 11": "https://dl.ndl.go.jp/pid/13776888/1/6",
-      "p. 12": "https://dl.ndl.go.jp/pid/13776888/1/7",
-      "p. 13": "https://dl.ndl.go.jp/pid/13776888/1/7",
-      "p. 14": "https://dl.ndl.go.jp/pid/13776888/1/8",
-      "p. 15": "https://dl.ndl.go.jp/pid/13776888/1/8",
+      "p. 9": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=1",
+      "p. 10": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=2",
+      "p. 11": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=3",
+      "p. 12": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=4",
+      "p. 13": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=5",
+      "p. 14": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=6",
+      "p. 15": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=7",
+      "p. 9–10": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=1",
+      "p. 10–11": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=2",
+      "p. 14–15": "https://researchmap.jp/maruhananomi/misc/19993548/attachment_file.pdf#page=6",
     },
   },
   {
@@ -4075,6 +4724,9 @@ export const additionalBibliography = [
     pages: "29–33",
     url: "https://doi.org/10.20848/kontyu.24.2_29",
     doi: "10.20848/kontyu.24.2_29",
+    pageLinks: {
+      "p. 30": "https://www.jstage.jst.go.jp/article/kontyu/24/2/24_240208/_pdf/-char/en#page=2",
+    },
     issue: "2",
   },
   {
@@ -4086,6 +4738,11 @@ export const additionalBibliography = [
     journal: "Insects",
     volume: "15",
     pages: "203",
+    pageLinks: {
+      "pp. 14-15": "https://mdpi-res.com/d_attachment/insects/insects-15-00203/article_deploy/insects-15-00203-v2.pdf?version=1710825412#page=14",
+      "p. 15": "https://mdpi-res.com/d_attachment/insects/insects-15-00203/article_deploy/insects-15-00203-v2.pdf?version=1710825412#page=15",
+      "p. 8": "https://mdpi-res.com/d_attachment/insects/insects-15-00203/article_deploy/insects-15-00203-v2.pdf?version=1710825412#page=8",
+    },
     url: "https://doi.org/10.3390/insects15030203",
     doi: "10.3390/insects15030203",
     issue: "3",
@@ -4100,6 +4757,11 @@ export const additionalBibliography = [
     volume: "15",
     issue: "3",
     pages: "182",
+    pageLinks: {
+      "p. 35": "https://mdpi-res.com/d_attachment/insects/insects-15-00182/article_deploy/insects-15-00182.pdf?version=1709891840#page=35",
+      "pp. 34-35": "https://mdpi-res.com/d_attachment/insects/insects-15-00182/article_deploy/insects-15-00182.pdf?version=1709891840#page=34",
+      "p. 38": "https://mdpi-res.com/d_attachment/insects/insects-15-00182/article_deploy/insects-15-00182.pdf?version=1709891840#page=38",
+    },
     url: "https://doi.org/10.3390/insects15030182",
     doi: "10.3390/insects15030182",
   },
@@ -4113,6 +4775,9 @@ export const additionalBibliography = [
     volume: "47",
     pages: "29-42",
     doi: "10.3897/nl.47.107485",
+    pageLinks: {
+      "p. 33": "https://nl.pensoft.net/article/107485/download/pdf/#page=5",
+    },
     url: "https://doi.org/10.3897/nl.47.107485",
   },
   {
@@ -4125,6 +4790,12 @@ export const additionalBibliography = [
     volume: "1165",
     pages: "61-99",
     doi: "10.3897/zookeys.1165.101983",
+    pageLinks: {
+      "p. 68": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=8",
+      "pp. 64-68": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=4",
+      "p. 73": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=13",
+      "p. 82": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=22",
+    },
     url: "https://doi.org/10.3897/zookeys.1165.101983",
   },
   {
@@ -4137,6 +4808,12 @@ export const additionalBibliography = [
     volume: "897",
     pages: "67-99",
     doi: "10.3897/zookeys.897.38529",
+    pageLinks: {
+      "p. 80": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=14",
+      "p. 81": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=15",
+      "pp. 81-85": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=15",
+      "p. 75": "https://zookeys.pensoft.net/article/38529/download/pdf/#page=9",
+    },
     url: "https://doi.org/10.3897/zookeys.897.38529",
   },
   {
@@ -4152,4 +4829,464 @@ export const additionalBibliography = [
     url: "https://doi.org/10.11646/zootaxa.4980.2.5",
     issue: "2",
   },
+  {
+    "key": "morimoto-shibao-1993-bamboo-aphid",
+    "type": "article",
+    "title": "Predators of the Bamboo Aphid Pseudoregma bambucicola (Homoptera: Pemphigidae) in Kagoshima, Southern Japan",
+    "authors": [
+      "Masahiro Morimoto",
+      "Harunobu Shibao"
+    ],
+    "year": "1993",
+    "journal": "Applied Entomology and Zoology",
+    "volume": "28",
+    "issue": "2",
+    "pages": "246–248",
+    "doi": "10.1303/aez.28.246",
+    "references": [
+      "Morimoto & Shibao (1993) Applied Entomology and Zoology 28:246–248"
+    ],
+    "url": "https://doi.org/10.1303/aez.28.246",
+    "pageLinks": {
+      "p. 247": "https://www.jstage.jst.go.jp/article/aez1966/28/2/28_2_246/_pdf/-char/en#page=2"
+    }
+  },
+  {
+    "key": "hattori-et-al-2022-aphid-predators",
+    "type": "article",
+    "title": "Positive geographic correlation between soldiers’ weapon size and defensive prowess in a eusocial aphid, Ceratovacuna japonica",
+    "authors": [
+      "Mitsuru Hattori",
+      "Masato Ono",
+      "Takao Itino"
+    ],
+    "year": "2022",
+    "journal": "Scientific Reports",
+    "volume": "12",
+    "pages": "15874",
+    "doi": "10.1038/s41598-022-20389-z",
+    "references": [
+      "Hattori et al. (2022) Scientific Reports 12:15874"
+    ],
+    "url": "https://doi.org/10.1038/s41598-022-20389-z",
+    "pageLinks": {
+      "p. 2–3": "https://d-nb.info/1275233821/34#page=2"
+    }
+  },
+  {
+    "key": "meguro-butterflies-moths-2020-third-print",
+    "type": "report",
+    "title": "目黒区の蝶と蛾",
+    "subtitle": "めぐろグリーンデータブック2015（2020年3月第三刷）",
+    "authors": [
+      "目黒区"
+    ],
+    "year": "2020",
+    "publisher": "目黒区",
+    "pages": "32p",
+    "references": [
+      "目黒区 (2020) 目黒区の蝶と蛾"
+    ],
+    "url": "https://www.city.meguro.tokyo.jp/midori/kurashi/kankyou/ikimono_daicho.html",
+    "pageLinks": {
+      "p. 20": "https://www.city.meguro.tokyo.jp/documents/2020/choutoga3.pdf#page=8"
+    }
+  },
+  {
+    "key": "hirohata-kondo-2001-hyogo-butterfly-foodplants",
+    "type": "article",
+    "title": "兵庫県の蝶観察記録－食餌植物－",
+    "authors": [
+      "広畑政巳",
+      "近藤伸一"
+    ],
+    "year": "2001",
+    "journal": "きべりはむし",
+    "volume": "29",
+    "issue": "1",
+    "pages": "5–9",
+    "references": [
+      "広畑政巳・近藤伸一 (2001)"
+    ],
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1_5-9.pdf",
+    "pageLinks": {
+      "p. 9": "https://www.konchukan.net/pdf/kiberihamushi/Vol29_1/kiberihamushi_29_1.pdf#page=10"
+    }
+  },
+  {
+    key: "terada-2012-stathmopoda",
+    type: "article",
+    references: [
+      "Terada (2012) doi:10.18984/lepid.63.1_47"
+    ],
+    title: "Four new species of the genus Stathmopoda (Lepidoptera, Stathmopodidae) closely related to S. flavescens from Japan",
+    authors: [
+      "Takeshi Terada"
+    ],
+    year: "2012",
+    journal: "Lepidoptera Science",
+    volume: "63",
+    issue: "1",
+    pages: "47–59",
+    doi: "10.18984/lepid.63.1_47",
+    url: "https://doi.org/10.18984/lepid.63.1_47"
+  },
+  {
+    key: "arita-gorbunov-1995-synanthedon",
+    type: "article",
+    references: [
+      "Arita & Gorbunov (1995) doi:10.18984/lepid.46.3_137"
+    ],
+    title: "A new host plant for Synanthedon tenue (Butler) in Japan (Lepidoptera, Sesiidae)",
+    authors: [
+      "Yutaka Arita",
+      "Oleg G. Gorbunov"
+    ],
+    year: "1995",
+    journal: "Lepidoptera Science",
+    volume: "46",
+    issue: "3",
+    pages: "137–140",
+    doi: "10.18984/lepid.46.3_137",
+    url: "https://doi.org/10.18984/lepid.46.3_137"
+  },
+  {
+    key: "yamazaki-sugiura-2008-wisteria",
+    type: "article",
+    references: [
+      "Yamazaki & Sugiura (2008) doi:10.1303/aez.2008.191"
+    ],
+    title: "Arthropods associated with bacterium galls on wisteria",
+    authors: [
+      "Kazuo Yamazaki",
+      "Shinji Sugiura"
+    ],
+    year: "2008",
+    journal: "Applied Entomology and Zoology",
+    volume: "43",
+    issue: "2",
+    pages: "191–196",
+    doi: "10.1303/aez.2008.191",
+    url: "https://doi.org/10.1303/aez.2008.191"
+  },
+  {
+    key: "arita-et-al-1997-synanthedon",
+    type: "article",
+    references: [
+      "Arita et al. (1997) doi:10.18984/lepid.48.4_199"
+    ],
+    title: "Four new host plants of Synanthedon tenue (Butler) (Lepidoptera, Sesiidae) in Japan",
+    authors: [
+      "Yutaka Arita",
+      "Oleg G. Gorbunov",
+      "Masumi Ikeda",
+      "Kazuo Hirao"
+    ],
+    year: "1997",
+    journal: "Lepidoptera Science",
+    volume: "48",
+    issue: "4",
+    pages: "199–202",
+    doi: "10.18984/lepid.48.4_199",
+    url: "https://doi.org/10.18984/lepid.48.4_199"
+  },
+  {
+    key: "yamazaki-sugiura-2003-mugwort",
+    type: "article",
+    references: [
+      "Yamazaki & Sugiura (2003) doi:10.18984/lepid.54.3_143"
+    ],
+    title: "Gall-feeding habits in Lepidoptera of Japan. II : A cecidophagous stathmopodid moth attacking the gall of a tortricid moth on the Japanese mugwort",
+    authors: [
+      "Kazuo Yamazaki",
+      "Shinji Sugiura"
+    ],
+    year: "2003",
+    journal: "Lepidoptera Science",
+    volume: "54",
+    issue: "3",
+    pages: "143–146",
+    doi: "10.18984/lepid.54.3_143",
+    url: "https://doi.org/10.18984/lepid.54.3_143"
+  },
+  {
+    key: "matsumoto-2001-nature-study-aphids",
+    type: "article",
+    references: [
+      "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号"
+    ],
+    title: "自然教育園のアブラムシ類",
+    authors: [
+      "松本嘉幸"
+    ],
+    year: "2001",
+    journal: "自然教育園報告",
+    issue: "33",
+    pages: "331–340",
+    url: "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf",
+    pageLinks: {
+      "p. 332": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf#page=2",
+      "p. 333": "https://www.kahaku.go.jp/albums/abm.php?d=3069&f=abm00004497.pdf&n=ns-r-33_28.pdf#page=3"
+    }
+  },
+  {
+    key: "nakanishi-et-al-2009-cossus",
+    type: "article",
+    references: [
+      "中西ほか (2009)"
+    ],
+    title: "ナシ園におけるヒメボクトウの寄生状況に関する調査",
+    authors: [
+      "中西友章",
+      "兼田武典",
+      "服部弘明"
+    ],
+    year: "2009",
+    journal: "徳島県立農林水産総合技術支援センター果樹研究所研究報告",
+    issue: "5",
+    pages: "7–15",
+    url: "https://www.pref.tokushima.lg.jp/file/attachment/430690.pdf",
+    pageLinks: {
+      "PDF pp.3・5": "https://www.pref.tokushima.lg.jp/file/attachment/430690.pdf#page=3"
+    }
+  },
+  {
+    key: "konishi-2016-eriborus",
+    type: "article",
+    references: [
+      "Konishi (2016)"
+    ],
+    title: "A New Record of Eriborus applicitus Sheng & Sun, 2006 (Hymenoptera: Ichneumonidae) Parasitic on Cossus insularis (Staudinger, 1892) (Lepidoptera: Cossidae) from Japan",
+    authors: [
+      "Kazuhiko Konishi"
+    ],
+    year: "2016",
+    journal: "Japanese Journal of Systematic Entomology",
+    volume: "22",
+    issue: "2",
+    pages: "155–157",
+    doi: "10.69343/jjsystent.22.2_155",
+    url: "https://doi.org/10.69343/jjsystent.22.2_155",
+    pageLinks: {
+      "p.156": "https://www.jstage.jst.go.jp/article/jjsystent/22/2/22_155/_pdf/-char/en#page=2"
+    }
+  },
+  {
+    key: "takahashi-1992-kiwifruit",
+    type: "article",
+    references: [
+      "高橋 (1992)"
+    ],
+    title: "キイロマイコガのキウイフルーツにおける生態と防除",
+    authors: [
+      "高橋浅夫"
+    ],
+    year: "1992",
+    journal: "植物防疫",
+    volume: "46",
+    issue: "8",
+    pages: "291–294",
+    url: "https://jppa.or.jp/archive/pdf/46_07.pdf#page=23",
+    pageLinks: {
+      "p.291": "https://jppa.or.jp/archive/pdf/46_07.pdf#page=23"
+    }
+  },
+  {
+    key: "tsueda-et-al-2014-persimmon",
+    type: "article",
+    references: [
+      "杖田・妙楽・鈴木 (2014) 岐阜県農業技術センター研究報告14:16–21"
+    ],
+    title: "樹幹害虫フタモンマダラメイガとヒメコスカシバによるカキの被害実態とジアミド系殺虫剤の高濃度少量散布による被害抑制効果について",
+    authors: [
+      "杖田浩二",
+      "妙楽崇",
+      "鈴木俊郎"
+    ],
+    year: "2014",
+    journal: "岐阜県農業技術センター研究報告",
+    issue: "14",
+    pages: "16–21",
+    url: "https://www.g-agri.rd.pref.gifu.lg.jp/pdf/research/houkoku/h25r/14hou03.pdf",
+    pageLinks: {
+      "pp.17–18 第2図": "https://www.g-agri.rd.pref.gifu.lg.jp/pdf/research/houkoku/h25r/14hou03.pdf#page=2"
+    }
+  },
+
+  {
+    "key": "miyazaki-1971-macrosiphini",
+    "type": "article",
+    "title": "A revision of the tribe Macrosiphini of Japan (Homoptera: Aphididae, Aphidinae)",
+    "authors": [
+      "Masahisa Miyazaki"
+    ],
+    "year": "1971",
+    "journal": "Insecta matsumurana",
+    "volume": "34",
+    "issue": "1",
+    "pages": "1–247",
+    "url": "https://hdl.handle.net/2115/9767",
+    "pageLinks": {
+      "p.146": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=147",
+      "p.75": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=76",
+      "p.170": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=171",
+      "p.42": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=43",
+      "pp.202–203": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9767/34%281%29_p1-247.pdf#page=203"
+    }
+  },
+  {
+    "key": "aoki-2024-tuberaphis-coreana",
+    "type": "article",
+    "title": "Galls of the Aphid Tuberaphis coreana (Hemiptera) Found on Styrax japonicus in Japan",
+    "authors": [
+      "Shigeyuki Aoki",
+      "Utako Kurosu",
+      "Keigo Uematsu",
+      "Takema Fukatsu",
+      "Haruo Ogawa",
+      "Makoto Tokuda",
+      "Mayako Kutsukake"
+    ],
+    "year": "2024",
+    "journal": "Japanese Journal of Systematic Entomology",
+    "volume": "30",
+    "issue": "1",
+    "pages": "89–98",
+    "doi": "10.69343/jjsystent.30.1_89",
+    "url": "https://doi.org/10.69343/jjsystent.30.1_89",
+    "pageLinks": {
+      "p.90": "https://www.jstage.jst.go.jp/article/jjsystent/30/1/30_89/_pdf/-char/ja#page=2",
+      "pp.90–91": "https://www.jstage.jst.go.jp/article/jjsystent/30/1/30_89/_pdf/-char/ja#page=2"
+    }
+  },
+  {
+    "key": "nakamura-2010-tuberaphis-takenouchii",
+    "type": "article",
+    "title": "日本初記録のタケノウチエゴアブラムシの二次寄生世代とその虫こぶについて",
+    "authors": [
+      "中村静男",
+      "飯田佳津子",
+      "出川洋介"
+    ],
+    "year": "2010",
+    "journal": "神奈川自然誌資料",
+    "issue": "31",
+    "pages": "51–54",
+    "url": "https://nh.kanagawa-museum.jp/assets/icp/pdf/nhr31_51-54_nakamura.pdf",
+    "pageLinks": {
+      "pp.51–52": "https://nh.kanagawa-museum.jp/assets/icp/pdf/nhr31_51-54_nakamura.pdf#page=1",
+      "pp.53–54": "https://nh.kanagawa-museum.jp/assets/icp/pdf/nhr31_51-54_nakamura.pdf#page=3"
+    }
+  },
+  {
+    "key": "kagawa-inaizumi-takahashi-2000-aphis-indigoferae",
+    "type": "article",
+    "title": "コマツナギアブラムシの生活環と未記載モルフの記載",
+    "authors": [
+      "香川清彦",
+      "稲泉三丸",
+      "高橋滋"
+    ],
+    "year": "2000",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "44",
+    "issue": "3",
+    "pages": "183–187",
+    "doi": "10.1303/jjaez.2000.183",
+    "url": "https://doi.org/10.1303/jjaez.2000.183",
+    "pageLinks": {
+      "pp.183–184": "https://www.jstage.jst.go.jp/article/jjaez/44/3/44_3_183/_pdf#page=1"
+    }
+  },
+  {
+    "key": "sugimoto-seino-2004-aphis-neospiraeae",
+    "type": "article",
+    "title": "ホザキシモツケを寄主とするアブラムシAphis neospiraeae Takahashiの個体変異と生活環",
+    "authors": [
+      "杉本俊一郎",
+      "清野芳典"
+    ],
+    "year": "2004",
+    "journal": "昆蟲ニューシリーズ",
+    "volume": "7",
+    "issue": "3",
+    "pages": "97–104",
+    "doi": "10.20848/kontyu.7.3_97",
+    "url": "https://doi.org/10.20848/kontyu.7.3_97",
+    "pageLinks": {
+      "pp.98,102–103": "https://www.jstage.jst.go.jp/article/kontyu/7/3/7_KJ00005496442/_pdf/-char/ja#page=2"
+    }
+  },
+  {
+    "key": "akimoto-1999-tetraneura",
+    "type": "article",
+    "title": "Host preference and galling success in closely related aphids, Tetraneura yezoensis and T. radicicola (Pemphigidae: Aphidoidea), associated with the Japanese elm",
+    "authors": [
+      "Shin-ichi Akimoto"
+    ],
+    "year": "1999",
+    "journal": "Applied Entomology and Zoology",
+    "volume": "34",
+    "issue": "1",
+    "pages": "31–38",
+    "doi": "10.1303/aez.34.31",
+    "url": "https://doi.org/10.1303/aez.34.31",
+    "pageLinks": {
+      "pp.31–33": "https://www.jstage.jst.go.jp/article/aez1966/34/1/34_1_31/_pdf#page=1"
+    }
+  },
+  {
+    "key": "sugimoto-2011-eutrichosiphum",
+    "type": "article",
+    "title": "Two new species of the genus Eutrichosiphum Essig et Kuwana (Hemiptera: Aphididae: Greenideinae) on Lithocarpus edulis (Fagaceae) from Japan",
+    "authors": [
+      "Shun'ichiro Sugimoto"
+    ],
+    "year": "2011",
+    "journal": "Insecta Matsumurana, New Series",
+    "volume": "67",
+    "pages": "23–32",
+    "url": "https://hdl.handle.net/2115/47451",
+    "pageLinks": {
+      "pp.23–24,31": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/47451/1/02%20Sugimoto1.pdf#page=10",
+      "pp.23–24,27,31": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/47451/1/02%20Sugimoto1.pdf#page=6"
+    }
+  },
+  {
+    "key": "miyazaki-1988-schizaphis",
+    "type": "article",
+    "title": "Schizaphis (Homoptera, Aphididae) of Japan with Descriptions of Two New Species",
+    "authors": [
+      "Masahisa Miyazaki"
+    ],
+    "year": "1988",
+    "journal": "昆蟲",
+    "volume": "56",
+    "issue": "1",
+    "pages": "21–34",
+    "url": "https://dl.ndl.go.jp/pid/10653578",
+    "pageLinks": {
+      "p.23": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10653578#page=3"
+    }
+  },
+  {
+    "key": "inouye-1939-conifer-aphids",
+    "type": "article",
+    "title": "On eight Conifer Aphids occurring in Hokkaido",
+    "authors": [
+      "Motonori Inouye"
+    ],
+    "year": "1939",
+    "journal": "Insecta matsumurana",
+    "volume": "13",
+    "issue": "4",
+    "pages": "132–142",
+    "url": "https://hdl.handle.net/2115/9421",
+    "pageLinks": {
+      "pp.135–137": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9421/13%284%29_p132-142.pdf#page=5"
+    }
+  },
+  {"key": "ga-tsushin-161-p180-sugi-1991", "type": "article", "title": "日本未記録のヤガ4種", "authors": ["杉繁郎"], "year": "1991", "journal": "蛾類通信", "issue": "161", "pages": "180-181", "url": "https://publ.moth.jp/tsushin/151-200/jhj161.pdf#page=4"},
+  {"key": "ga-tsushin-203-p48-takeuchi-ohbayashi-1999", "type": "article", "title": "オガサワラミドリノメイガの幼虫と食草について", "authors": ["竹内浩二", "大林隆司"], "year": "1999", "journal": "蛾類通信", "issue": "203", "pages": "48", "url": "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=8"},
+  {"key": "ga-tsushin-199-p409-sugi-1998", "type": "article", "title": "ナンカイカラスヨトウの羽化", "authors": ["杉繁郎"], "year": "1998", "journal": "蛾類通信", "issue": "199", "pages": "409", "url": "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=13"},
 ];

@@ -204,7 +204,6 @@ test("1975 type records and 1981 Xylosandrus hosts keep their evidence scope", (
 test("published Japanese host names disambiguate Nobuchi's species records", () => {
   const ylist = JSON.parse(fs.readFileSync("normalized_data/ylist-lite.json", "utf8"));
   for (const [sourceId, name, original, accepted] of [
-    ["N75-ELON-03", "ヤマブドウ", "grape-vine", "Vitis coignetiae"],
     ["N75-ALNI-01", "ヤマハンノキ", "Alnus hirsuta", "Alnus hirsuta var. sibirica"],
     ["N81-GERM-62", "ナガバモミジイチゴ", "Rubus palmatus", "Rubus palmatus var. palmatus"],
   ]) {
@@ -214,7 +213,12 @@ test("published Japanese host names disambiguate Nobuchi's species records", () 
     assert.equal(source.plant_scientific_name_original, original);
     assert.equal(source.plant_scientific_name_accepted, accepted);
     assert.equal(published?.plant_name, name);
-    assert.equal(published.notes, source.notes);
+    if (sourceId === 'N75-ALNI-01') {
+      assert.equal(source.notes, '和文摘要（60頁）の寄主名はヤマハンノキ');
+      assert.equal(published.notes, '和文摘要（59頁）の寄主名はヤマハンノキ');
+    } else {
+      assert.equal(published.notes, source.notes);
+    }
     assert.equal(ylist.plants[name].scientificName, accepted);
   }
   assert.equal(ylist.plants["モミジイチゴ"].scientificName, "Rubus palmatus var. coptophyllus");
@@ -251,4 +255,30 @@ test("ambiguous taxonomy and source-flagged host errors stay excluded", () => {
       (row) => row.source_record_id === "N64-OLEI-01",
     ),
   );
+});
+
+
+test("1975年原文のブドウは属レベルの採集植物で、ヤマブドウと種へ狭めない", () => {
+  const evidence = JSON.parse(fs.readFileSync(
+    "data/source_audits/nobuchi-1975-elongatus-host-scope-2026-12-15.json", "utf8",
+  ));
+  const source = sourceRecords.get("N75-ELON-03");
+  const hosts = importedHostplants.filter((row) => row.insect_id === "species-SC055");
+  const grape = hosts.find((row) => row.record_id === evidence.record_id);
+  const ylist = JSON.parse(fs.readFileSync("normalized_data/ylist-lite.json", "utf8"));
+  assert.equal(evidence.record_id, "hostplant-SC-N75-ELON-03");
+  assert.equal(evidence.source_pdf_sha256, "cea2a8be77d05a25a0fce2c3dc321223878a9a1484eb47bf4868ecd87baa1206");
+  assert.deepEqual([evidence.english.print_page, evidence.english.pdf_page, evidence.english.plant_name], [42, 2, "grape-vine"]);
+  assert.deepEqual([evidence.japanese.print_page, evidence.japanese.pdf_page, evidence.japanese.plant_name], [59, 19, "ブドウ"]);
+  assert.deepEqual([source.plant_name, source.plant_scientific_name_original, source.plant_scientific_name_accepted],
+    ["ブドウ類", "grape-vine", "Vitis sp."]);
+  assert.deepEqual([grape.plant_name, grape.life_stage, grape.observation_type, grape.notes],
+    ["ブドウ類", "成虫", "文献（国内・明記）", source.notes]);
+  assert.match(grape.notes, /59頁/);
+  assert.ok(!hosts.some((row) => row.plant_name === "ヤマブドウ"));
+  assert.equal(ylist.aliasToCanonical["ブドウ類"], undefined);
+  const converted = convertNormalizedDataToStandardFormat(insects, hostplants, []);
+  const taxon = converted.barkbeetles.find((row) => row.id === "species-SC055");
+  const record = taxon.hostPlantsDetailed.find((row) => row.recordId === evidence.record_id);
+  assert.deepEqual([record.name, record.lifeStage, record.isFlowerVisit], ["ブドウ類", "成虫", false]);
 });

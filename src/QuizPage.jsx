@@ -172,6 +172,9 @@ const modeLabels = {
 
 const optionNumbers = ['1', '2', '3', '4'];
 
+// キーボードの操作説明はPCだけに出す（スマホ幅と、指で操作するタブレットでは出さない）
+const KEYBOARD_HINT_CLASS = 'hidden sm:[@media(pointer:fine)]:block';
+
 const labelsFor = (isEnglish) => ({
   title: isEnglish ? 'Four-Choice Host Plant Quiz' : '昆虫と食草の4択図鑑',
   subtitle: isEnglish
@@ -235,8 +238,8 @@ const labelsFor = (isEnglish) => ({
   session: isEnglish ? 'Session' : 'セッション',
   insectPrompt: isEnglish ? 'Choose the larval host plant.' : 'この昆虫の幼虫食草を選んでください。',
   plantPrompt: isEnglish ? 'Choose the insect linked to this host plant.' : 'この植物を食草にする昆虫を選んでください。',
-  openInsect: isEnglish ? 'Open insect page' : '昆虫ページへ',
-  openPlant: isEnglish ? 'Open plant page' : '植物ページへ',
+  openInsect: isEnglish ? 'Open insect page (new tab)' : '昆虫ページへ（別タブ）',
+  openPlant: isEnglish ? 'Open plant page (new tab)' : '植物ページへ（別タブ）',
   home: isEnglish ? 'Back to explorer' : '図鑑へ戻る',
   focused: isEnglish ? 'Focused from detail page' : '詳細ページから優先出題',
 });
@@ -542,6 +545,8 @@ const QuizPage = ({
   const [selectedOptionId, setSelectedOptionId] = useState('');
   // 回答すると選択肢がdisabledになりフォーカスがbodyへ落ちるため、「次へ」ボタンへ移す
   const nextButtonRef = useRef(null);
+  const questionHeadingRef = useRef(null);
+  const resultHeadingRef = useRef(null);
   useEffect(() => {
     if (selectedOptionId && nextButtonRef.current) {
       nextButtonRef.current.focus({ preventScroll: true });
@@ -620,6 +625,12 @@ const QuizPage = ({
   const hasData = (moths?.length || 0) + (butterflies?.length || 0) > 0;
   const isResult = questions.length > 0 && currentIndex >= questions.length;
   const currentQuestion = questions[currentIndex] || null;
+  const currentQuestionId = currentQuestion?.id;
+  // 開始・次問・結果表示時に消えた操作ボタンから新しい見出しへ移す。
+  useEffect(() => {
+    const heading = isResult ? resultHeadingRef.current : questionHeadingRef.current;
+    heading?.focus();
+  }, [currentQuestionId, currentIndex, isResult]);
   const currentAnswer = answers[currentIndex] || null;
   const answeredCount = answers.filter(Boolean).length;
   const currentScore = answers.filter((answer) => answer.isCorrect).length;
@@ -844,7 +855,7 @@ const QuizPage = ({
   useEffect(() => {
     const handleKeyDown = (event) => {
       if (!currentQuestion || isResult) return;
-      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
       const targetTag = event.target?.tagName;
       if (targetTag === 'INPUT' || targetTag === 'TEXTAREA' || event.target?.isContentEditable) return;
       if (!selectedOptionId && /^[1-4]$/.test(event.key)) {
@@ -855,6 +866,8 @@ const QuizPage = ({
         }
       }
       if (selectedOptionId && event.key === 'Enter') {
+        // ネイティブなリンク・ボタンのEnter操作を横取りしない。
+        if (event.target?.closest?.('a[href], button, select, summary, [role="button"], [role="link"]')) return;
         event.preventDefault();
         nextQuestion();
       }
@@ -875,6 +888,8 @@ const QuizPage = ({
       {question.detailLinks?.insect && (
         <Link
           to={buildInsectPath(question.detailLinks.insect, locale)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-emerald-300"
         >
           {labels.openInsect}
@@ -883,6 +898,8 @@ const QuizPage = ({
       {question.detailLinks?.plantName && (
         <Link
           to={buildPlantPath(question.detailLinks.plantName, locale)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-500 hover:text-blue-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-blue-300"
         >
           {labels.openPlant}
@@ -948,7 +965,7 @@ const QuizPage = ({
               {labels.startFailed}
             </p>
           )}
-          <p className="mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400">{labels.keyboard}</p>
+          <p className={`mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
         </div>
 
         <div className="mt-5 border-t border-slate-200 pt-5 dark:border-slate-800">
@@ -1056,7 +1073,7 @@ const QuizPage = ({
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700 dark:text-emerald-300">
               {promptInstruction}
             </p>
-            <h2 className="mt-1.5 text-xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:mt-3 sm:text-3xl">
+            <h2 ref={questionHeadingRef} tabIndex={-1} className="mt-1.5 text-xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:mt-3 sm:text-3xl">
               {currentQuestion.prompt.title}
             </h2>
             {currentQuestion.prompt.subtitle && (
@@ -1124,7 +1141,7 @@ const QuizPage = ({
             <p className="sr-only" role="status">
               {currentAnswer && (currentAnswer.isCorrect ? labels.correct : incorrectFeedback)}
             </p>
-            <p className="mt-3 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">{labels.keyboard}</p>
+            <p className={`mt-3 text-xs text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
 
             {selectedOptionId && (
               <div className="mt-5 border-t border-slate-200 pt-4 dark:border-slate-700">
@@ -1182,7 +1199,7 @@ const QuizPage = ({
         <div className="overflow-hidden rounded-card border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
           <div className="bg-slate-950 p-5 text-white sm:p-7">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">{labels.result}</p>
-            <h1 className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
+            <h1 ref={resultHeadingRef} tabIndex={-1} className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
             <div className="mt-5">
               <ProgressDots total={questions.length} answered={questions.length} currentIndex={questions.length - 1} />
             </div>

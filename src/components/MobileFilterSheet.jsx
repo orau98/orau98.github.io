@@ -22,15 +22,46 @@ export default function MobileFilterSheet({
   const [open, setOpen] = useState(false);
   const triggerRef = useRef(null);
   const sheetRef = useRef(null);
+  const lastSearchRef = useRef(null);
   const titleId = useId();
 
   useEffect(() => {
     if (!open || typeof document === 'undefined') return undefined;
+    const media = window.matchMedia('(min-width: 640px)');
+    if (media.matches) {
+      setOpen(false);
+      return undefined;
+    }
+    const onViewportChange = (event) => {
+      if (event.matches) setOpen(false);
+    };
+    if (media.addEventListener) media.addEventListener('change', onViewportChange);
+    else media.addListener(onViewportChange);
     const { body } = document;
     const previousOverflow = body.style.overflow;
     body.style.overflow = 'hidden';
     const onKeyDown = (event) => {
-      if (event.key === 'Escape') setOpen(false);
+      if (event.key === 'Escape') {
+        setOpen(false);
+        return;
+      }
+      if (event.key !== 'Tab' || !sheetRef.current) return;
+      const sheet = sheetRef.current;
+      const controls = [...sheet.querySelectorAll('a[href],button,input,select,textarea,[tabindex]')]
+        .filter((element) => element.tabIndex >= 0 && !element.matches(':disabled')
+          && element.getClientRects().length > 0
+          && getComputedStyle(element).visibility !== 'hidden');
+      const first = controls[0];
+      const last = controls.at(-1);
+      const active = document.activeElement;
+      if (!first) {
+        event.preventDefault();
+        sheet.focus({ preventScroll: true });
+      } else if (active === sheet || !controls.includes(active) ||
+          (event.shiftKey ? active === first : active === last)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus({ preventScroll: true });
+      }
     };
     document.addEventListener('keydown', onKeyDown);
     // 開いたらシートの中へフォーカスを移す（読み上げでもシートが開いたことが分かる）
@@ -39,7 +70,10 @@ export default function MobileFilterSheet({
     return () => {
       body.style.overflow = previousOverflow;
       document.removeEventListener('keydown', onKeyDown);
-      trigger?.focus({ preventScroll: true });
+      if (media.removeEventListener) media.removeEventListener('change', onViewportChange);
+      else media.removeListener(onViewportChange);
+      // The mobile trigger is hidden once the desktop layout takes over.
+      if (trigger?.getClientRects().length) trigger.focus({ preventScroll: true });
     };
   }, [open]);
 
@@ -80,6 +114,9 @@ export default function MobileFilterSheet({
           />
           <div
             ref={sheetRef}
+            onFocusCapture={(event) => {
+              if (event.target.matches?.('input[role="combobox"]')) lastSearchRef.current = event.target;
+            }}
             role="dialog"
             aria-modal="true"
             aria-labelledby={titleId}
@@ -107,7 +144,13 @@ export default function MobileFilterSheet({
             <div className="border-t border-slate-200 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 dark:border-slate-700">
               <button
                 type="button"
-                onClick={() => setOpen(false)}
+                onClick={() => {
+                  const input = lastSearchRef.current;
+                  if (input && sheetRef.current?.contains(input)) {
+                    input.dispatchEvent(new Event('searchable-select:apply'));
+                  }
+                  setOpen(false);
+                }}
                 className="flex min-h-[48px] w-full items-center justify-center rounded-xl bg-emerald-700 text-sm font-bold text-white shadow-sm hover:bg-emerald-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2"
               >
                 {showLabel}

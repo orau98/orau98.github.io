@@ -1,0 +1,940 @@
+{
+  "base": "1451cd8247d90fcd2b24821b81eb21962bc777e0",
+  "direct": [
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004101",
+        "insect_id": "species-6019",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 西原かよ子 (1995)",
+        "notes": ""
+      },
+      "atom": "西原かよ子 (1995)",
+      "before": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004102",
+        "insect_id": "species-6019",
+        "plant_name": "ミミズバイ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 西原かよ子 (1995)",
+        "notes": ""
+      },
+      "atom": "西原かよ子 (1995)",
+      "before": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004103",
+        "insect_id": "species-6019",
+        "plant_name": "サカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾; 西原かよ子 (1995)",
+        "notes": ""
+      },
+      "atom": "西原かよ子 (1995)",
+      "before": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004104",
+        "insect_id": "species-6019",
+        "plant_name": "ツバキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾; 西原かよ子 (1995)",
+        "notes": ""
+      },
+      "atom": "西原かよ子 (1995)",
+      "before": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-004105",
+        "insect_id": "species-6019",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾; 西原かよ子 (1995)",
+        "notes": ""
+      },
+      "atom": "西原かよ子 (1995)",
+      "before": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=3",
+      "after": "https://publ.moth.jp/tsushin/151-200/jhj183.pdf#page=10"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-913386",
+        "insect_id": "species-5531",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "寺本憲之 (1993)",
+        "notes": "幼虫がクヌギにつくことが確認"
+      },
+      "atom": "寺本憲之 (1993)",
+      "before": "https://dl.ndl.go.jp/pid/10654502",
+      "after": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10654502#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-GA-AUDIT-20260712-0887",
+        "insect_id": "species-4477",
+        "plant_name": "ヨグソミネバリ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "富樫一次 (1984) 蛾類通信129:59-62",
+        "notes": "1982年7月4日、福井県勝山市喜市郎坂上部で Betula grossa の葉を食害中の幼虫を直接観察"
+      },
+      "atom": "富樫一次 (1984) 蛾類通信129:59-62",
+      "before": "https://www.moth.jp/pubs/jhj",
+      "after": "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=12"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-recheck-20261125-009",
+        "insect_id": "species-1764",
+        "plant_name": "アマ",
+        "plant_family": "アマ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "奥 俊夫 (1967)",
+        "notes": "北海道空知地方で多発"
+      },
+      "atom": "奥 俊夫 (1967)",
+      "before": "https://www.hro.or.jp/agricultural/center/publication/syuhou/60/16_5.html",
+      "after": "https://www.hro.or.jp/upload/15848/16-5.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-recheck-20261125-010",
+        "insect_id": "species-1764",
+        "plant_name": "イチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "奥 俊夫 (1967)",
+        "notes": "北海道後志地方で発生"
+      },
+      "atom": "奥 俊夫 (1967)",
+      "before": "https://www.hro.or.jp/agricultural/center/publication/syuhou/60/16_5.html",
+      "after": "https://www.hro.or.jp/upload/15848/16-5.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature-recheck-20261125-011",
+        "insect_id": "species-1697",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "奥 俊夫 (1967)",
+        "notes": "北海道でまれに老齢幼虫を確認"
+      },
+      "atom": "奥 俊夫 (1967)",
+      "before": "https://www.hro.or.jp/agricultural/center/publication/syuhou/60/16_5.html",
+      "after": "https://www.hro.or.jp/upload/15848/16-5.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-0628-mayumi",
+        "insect_id": "species-0628",
+        "plant_name": "マユミ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Turner et al. (2010) p. 3",
+        "notes": "日本産標本 ZMA.INS.LEPI.10 の食餌植物として記載 / 観察条件は未記載"
+      },
+      "atom": "Turner et al. (2010) p. 3",
+      "before": "https://pure.uva.nl/ws/files/948165/89153_332269.pdf#page=4",
+      "after": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009933&type=printable#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-0616-nishikigi",
+        "insect_id": "species-0616",
+        "plant_name": "ニシキギ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Turner et al. (2010) p. 3",
+        "notes": "日本産標本 ZMA.INS.LEPI.40 の食餌植物として記載 / 観察条件は未記載"
+      },
+      "atom": "Turner et al. (2010) p. 3",
+      "before": "https://pure.uva.nl/ws/files/948165/89153_332269.pdf#page=4",
+      "after": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009933&type=printable#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-0619-mayumi",
+        "insect_id": "species-0619",
+        "plant_name": "マユミ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Turner et al. (2010) p. 3",
+        "notes": "日本産標本 ZMA.INS.LEPI.34 の食餌植物として記載 / 観察条件は未記載"
+      },
+      "atom": "Turner et al. (2010) p. 3",
+      "before": "https://pure.uva.nl/ws/files/948165/89153_332269.pdf#page=4",
+      "after": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009933&type=printable#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-0636-tsurumasaki",
+        "insect_id": "species-0636",
+        "plant_name": "ツルマサキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "Turner et al. (2010) p. 3",
+        "notes": "日本産標本 ZMA.INS.LEPI.1 の食餌植物として記載 / 観察条件は未記載"
+      },
+      "atom": "Turner et al. (2010) p. 3",
+      "before": "https://pure.uva.nl/ws/files/948165/89153_332269.pdf#page=4",
+      "after": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009933&type=printable#page=3"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-nov26-source-21042-kusabotan",
+        "insect_id": "species-21042",
+        "plant_name": "クサボタン",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎・花柄",
+        "life_stage": "",
+        "reference": "青木重幸 (1977) p. 336",
+        "notes": "茎や花柄に形成されたコロニーを観察"
+      },
+      "atom": "青木重幸 (1977) p. 336",
+      "before": "https://dl.ndl.go.jp/pid/10652027",
+      "after": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10652027#page=4"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-1837-shimaguwa",
+        "insect_id": "species-1837",
+        "plant_name": "シマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "飼育",
+        "plant_part": "枯れ葉",
+        "life_stage": "幼虫",
+        "reference": "船越進太郎 (2024) p. 15",
+        "notes": "宮古島の枯れ葉から3頭を採集し飼育 / 1頭が羽化し、2頭は寄生されていた"
+      },
+      "atom": "船越進太郎 (2024) p. 15",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-1837-adan",
+        "insect_id": "species-1837",
+        "plant_name": "アダン",
+        "plant_family": "タコノキ科",
+        "observation_type": "飼育",
+        "plant_part": "枯れ葉",
+        "life_stage": "幼虫",
+        "reference": "船越進太郎 (2024) p. 15",
+        "notes": "宮古島のアダンの枯れ葉から1頭を採集 / 飼育下で蛹化したが羽化せず、蛹の形態に基づく同定"
+      },
+      "atom": "船越進太郎 (2024) p. 15",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-5287-shimaguwa",
+        "insect_id": "species-5287",
+        "plant_name": "シマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "飼育",
+        "plant_part": "枯れ葉",
+        "life_stage": "幼虫",
+        "reference": "船越進太郎 (2024) p. 15",
+        "notes": "宮古島で2頭を採集し飼育 / 2頭とも羽化"
+      },
+      "atom": "船越進太郎 (2024) p. 15",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-5331-shimaguwa",
+        "insect_id": "species-5331",
+        "plant_name": "シマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "飼育",
+        "plant_part": "枯れ葉",
+        "life_stage": "幼虫",
+        "reference": "船越進太郎 (2024) pp. 15-16",
+        "notes": "宮古島で3種の植物の枯れ葉から計4頭を採集し飼育 / 3頭が羽化し、植物別の羽化成否は未記載"
+      },
+      "atom": "船越進太郎 (2024) pp. 15-16",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-5331-adan",
+        "insect_id": "species-5331",
+        "plant_name": "アダン",
+        "plant_family": "タコノキ科",
+        "observation_type": "飼育",
+        "plant_part": "枯れ葉",
+        "life_stage": "幼虫",
+        "reference": "船越進太郎 (2024) pp. 15-16",
+        "notes": "宮古島で3種の植物の枯れ葉から計4頭を採集し飼育 / 3頭が羽化し、植物別の羽化成否は未記載"
+      },
+      "atom": "船越進太郎 (2024) pp. 15-16",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-5331-tabunoki",
+        "insect_id": "species-5331",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "飼育",
+        "plant_part": "枯れ葉",
+        "life_stage": "幼虫",
+        "reference": "船越進太郎 (2024) pp. 15-16",
+        "notes": "宮古島で3種の植物の枯れ葉から計4頭を採集し飼育 / 3頭が羽化し、植物別の羽化成否は未記載"
+      },
+      "atom": "船越進太郎 (2024) pp. 15-16",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/75/1/75_15/_pdf/-char/ja#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-0983-pinus",
+        "insect_id": "species-0983",
+        "plant_name": "マツ属",
+        "plant_family": "マツ科",
+        "observation_type": "国外",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Sohn et al. (2009) p. 104",
+        "notes": "ロシア極東で幼虫が針葉の基部を食べる記録 / Sinev（1986）からの引用"
+      },
+      "atom": "Sohn et al. (2009) p. 104",
+      "before": "https://doi.org/10.1016/j.aspen.2008.12.004",
+      "after": "https://www.researchgate.net/profile/Soowon-Cho/publication/257507821_A_taxonomic_review_of_the_genus_Batrachedra_Lepidoptera_Gelechioidea_Batrachedridae_in_Korea/links/62bbfc6b056dae24e8ec3141/A-taxonomic-review-of-the-genus-Batrachedra-Lepidoptera-Gelechioidea-Batrachedridae-in-Korea.pdf#page=4"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-0983-cedrus",
+        "insect_id": "species-0983",
+        "plant_name": "ヒマラヤスギ",
+        "plant_family": "マツ科",
+        "observation_type": "国外",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Sohn et al. (2009) p. 104",
+        "notes": "ロシア極東で幼虫が針葉の基部を食べる記録 / Sinev（1986）からの引用 / ヒマラヤスギは矮化木"
+      },
+      "atom": "Sohn et al. (2009) p. 104",
+      "before": "https://doi.org/10.1016/j.aspen.2008.12.004",
+      "after": "https://www.researchgate.net/profile/Soowon-Cho/publication/257507821_A_taxonomic_review_of_the_genus_Batrachedra_Lepidoptera_Gelechioidea_Batrachedridae_in_Korea/links/62bbfc6b056dae24e8ec3141/A-taxonomic-review-of-the-genus-Batrachedra-Lepidoptera-Gelechioidea-Batrachedridae-in-Korea.pdf#page=4"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-0985-picea",
+        "insect_id": "species-0985",
+        "plant_name": "ドイツトウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "国外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Berggren et al. (2022) p. 177",
+        "notes": "フィンランドのラウマの幼虫由来標本を交尾器で確認"
+      },
+      "atom": "Berggren et al. (2022) p. 177",
+      "before": "https://zookeys.pensoft.net/article/76853/",
+      "after": "https://archive.org/download/integrativetaxo1085berg/integrativetaxo1085berg.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-21943-tabunoki",
+        "insect_id": "species-21943",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "枯れた細枝",
+        "life_stage": "幼虫",
+        "reference": "Niisato & Han (2011) p. 31",
+        "notes": "奄美大島の基亜種の記述 / 幼虫が枯れて間もない細枝に穿孔"
+      },
+      "atom": "Niisato & Han (2011) p. 31",
+      "before": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175110/",
+      "after": "https://archive.org/download/revisiongenusam118chan/revisiongenusam118chan.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-21943-sharinbai",
+        "insect_id": "species-21943",
+        "plant_name": "シャリンバイ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "枯れた細枝",
+        "life_stage": "幼虫",
+        "reference": "Niisato & Han (2011) p. 31",
+        "notes": "奄美大島の基亜種の記述 / 幼虫が枯れて間もない細枝に穿孔"
+      },
+      "atom": "Niisato & Han (2011) p. 31",
+      "before": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175110/",
+      "after": "https://archive.org/download/revisiongenusam118chan/revisiongenusam118chan.pdf#page=13"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-recheck-3760-maguwa",
+        "insect_id": "species-3760",
+        "plant_name": "マグワ",
+        "plant_family": "クワ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "船越・宮野 (2010) p. 100",
+        "notes": "岐阜県各務原市の河川敷でマグワの葉や枝から幼虫を確認 / 同じマグワを与えて飼育"
+      },
+      "atom": "船越・宮野 (2010) p. 100",
+      "before": "https://www.jstage.jst.go.jp/article/lepid/61/2/61_KJ00006537869/_article/-char/ja",
+      "after": "https://www.jstage.jst.go.jp/article/lepid/61/2/61_KJ00006537869/_pdf/-char/ja#page=2"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-114",
+        "insect_id": "species-20369",
+        "plant_name": "スズメノカタビラ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "takasaki2001masakii",
+        "notes": "2000年3月に孵化した累代飼育の第3世代にスズメノカタビラを与え、同年5月に成虫の羽化を確認した"
+      },
+      "atom": "takasaki2001masakii",
+      "before": "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=31",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=31"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-115",
+        "insect_id": "species-20369",
+        "plant_name": "オオアブラススキ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "takasaki2001masakii",
+        "notes": "2000年5月に孵化した累代飼育の第4世代に全幼虫期を通してオオアブラススキを与えた / 成虫が羽化し、交尾と次世代の孵化も記録された"
+      },
+      "atom": "takasaki2001masakii",
+      "before": "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=31",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=31"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-116",
+        "insect_id": "species-20367",
+        "plant_name": "オオアブラススキ",
+        "plant_family": "イネ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "takasaki2001foods",
+        "notes": "著者はリュウキュウウラナミジャノメの幼虫にオオアブラススキを与えて飼育し、正常な成虫を得たと報告した / 飼育個体の採集地は記されていない"
+      },
+      "atom": "takasaki2001foods",
+      "before": "https://www.miyakon.com/books/tatehamo/tatemo37.pdf#page=36",
+      "after": "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo37.pdf#page=37"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-118",
+        "insect_id": "species-H491",
+        "plant_name": "スダジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園正門近くのシイ林で、成虫によるスダジイの葉の食害を記録した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-119",
+        "insect_id": "species-H510",
+        "plant_name": "アレチマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で採食する個体を1例観察し、給餌試験でも摂食を確認した / この植物で生活環を完結できるかは未確認"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-120",
+        "insect_id": "species-H659",
+        "plant_name": "タチヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で生息を確認し、幼虫と成虫がタチヤナギの葉を食害すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-121",
+        "insect_id": "species-H659",
+        "plant_name": "イヌコリヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で生息を確認し、幼虫と成虫がイヌコリヤナギの葉を食害すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-122",
+        "insect_id": "species-H259",
+        "plant_name": "ワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園でワレモコウを食草として記録し、幼虫と成虫の葉の食害を報告した / 原報名 Galerucella vittaticollis"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-123",
+        "insect_id": "species-H259",
+        "plant_name": "ナガボノワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園でナガボノシロワレモコウを食草として記録し、幼虫と成虫の葉の食害を報告した / 原報名 Galerucella vittaticollis"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-124",
+        "insect_id": "species-H288",
+        "plant_name": "ミズヒキ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園の調査でミズヒキを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-125",
+        "insect_id": "species-H288",
+        "plant_name": "ノダイオウ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園の調査でノダイオウを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-126",
+        "insect_id": "species-H288",
+        "plant_name": "ツルドクダミ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園の調査でツルドクダミを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-127",
+        "insect_id": "species-H341",
+        "plant_name": "シラヤマギク",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園・武蔵野植物教材園で成虫の加害を確認した / 著者は通常の食草アマチャヅルと区別し、園内で見つかった例外的な摂食として報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-128",
+        "insect_id": "species-H007",
+        "plant_name": "ミソハギ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園・水生植物教材園でミソハギを食草として記録し、幼虫と成虫による葉の食害を報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-129",
+        "insect_id": "species-H007",
+        "plant_name": "ミズタマソウ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園・水生植物教材園で、少数ながらミズタマソウを利用する個体を確認した / 幼虫と成虫が葉を食害する"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-130",
+        "insect_id": "species-H014",
+        "plant_name": "アレチマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園でアレチマツヨイグサを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-131",
+        "insect_id": "species-H014",
+        "plant_name": "ミズタマソウ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園でミズタマソウを食草として記録し、幼虫と成虫が食草の葉面で生活すると報告した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-132",
+        "insect_id": "species-H113",
+        "plant_name": "オオバギボウシ",
+        "plant_family": "キジカクシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園・武蔵野植物教材園で成虫の生息を確認し、オオバギボウシを成虫の食草として挙げた"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-133",
+        "insect_id": "species-H113",
+        "plant_name": "コバギボウシ",
+        "plant_family": "キジカクシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園・武蔵野植物教材園で成虫の生息を確認し、コバギボウシを成虫の食草として挙げた"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-134",
+        "insect_id": "species-H129",
+        "plant_name": "コヒルガオ",
+        "plant_family": "ヒルガオ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園正門東側の荒地で、コヒルガオを成虫の食草として記録した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-135",
+        "insect_id": "species-H176",
+        "plant_name": "イヌヌマトラノオ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で成虫によるイヌヌマトラノオの花の食害を確認した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-136",
+        "insect_id": "species-H176",
+        "plant_name": "チダケサシ",
+        "plant_family": "ユキノシタ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で成虫によるチダケサシの花の食害を確認した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-137",
+        "insect_id": "species-H176",
+        "plant_name": "ミソハギ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で成虫によるミソハギの花の食害を確認した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-literature2-20261201-138",
+        "insect_id": "species-H176",
+        "plant_name": "カワラナデシコ",
+        "plant_family": "ナデシコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ohno-1981-nature-study",
+        "notes": "東京都の自然教育園で成虫によるカワラナデシコの花の食害を確認した"
+      },
+      "atom": "ohno-1981-nature-study",
+      "before": "https://www.kahaku.go.jp/research/publication/meguro/download/12/ns-r-12_2.pdf",
+      "after": "https://www.kahaku.go.jp/albums/abm.php?d=3090&f=abm00004643.pdf&n=ns-r-12_2.pdf"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-regional-lee-et-al-2014-megoura-21455-field",
+        "insect_id": "species-21455",
+        "plant_name": "ハマエンドウ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎・若葉",
+        "life_stage": "成虫",
+        "reference": "lee-et-al-2014-megoura pp. 39-41",
+        "notes": "北海道室蘭で2012年6月5日に正基準標本を含む12頭、長崎で同年3月9日に副基準標本5頭を採集 / 北海道大学所蔵"
+      },
+      "atom": "lee-et-al-2014-megoura pp. 39-41",
+      "before": "https://doi.org/10.3897/zookeys.417.7167",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56697/7167-G-3-layout.pdf#page=4"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-regional-lee-et-al-2014-megoura-21455-rearing",
+        "insect_id": "species-21455",
+        "plant_name": "ソラマメ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "実生",
+        "life_stage": "",
+        "reference": "lee-et-al-2014-megoura p. 41",
+        "notes": "長崎で採集した系統を北海道大学で室内飼育し、ソラマメの実生で増殖を確認した"
+      },
+      "atom": "lee-et-al-2014-megoura p. 41",
+      "before": "https://doi.org/10.3897/zookeys.417.7167",
+      "after": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56697/7167-G-3-layout.pdf#page=6"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-regional-sasaki-sato-2017-megoura-21455-field",
+        "insect_id": "species-21455",
+        "plant_name": "ハマエンドウ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "成虫",
+        "reference": "sasaki-sato-2017-megoura pp. 60-61",
+        "notes": "山形県鶴岡市湯野浜で2015年11月17日に2頭、静岡県浜松市中田島で同年12月26日に1頭を採集 / いずれも無翅の胎生雌で、標本は山形大学附属博物館に収蔵"
+      },
+      "atom": "sasaki-sato-2017-megoura pp. 60-61",
+      "before": "https://doi.org/10.20848/kontyu.20.2_60",
+      "after": "https://www.jstage.jst.go.jp/article/kontyu/20/2/20_60/_pdf#page=1"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-refcheck-sohn-yen-2005-epipleminae-1",
+        "insect_id": "species-3524",
+        "plant_name": "オオカメノキ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Sohn & Yen (2005) Epipleminae",
+        "notes": "日本産の寄主として文献に記載"
+      },
+      "atom": "Sohn & Yen (2005) Epipleminae",
+      "before": "https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=22",
+      "after": "https://zoolstud.sinica.edu.tw/JournalsO/44/44-01-10.pdf#page=22"
+    }
+  ]
+}

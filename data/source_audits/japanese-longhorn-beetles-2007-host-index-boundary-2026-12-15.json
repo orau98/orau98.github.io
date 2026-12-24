@@ -1,0 +1,159 @@
+{
+  "source": "日本産カミキリムシ（2007）",
+  "source_sha256": "452839944d1918e64525c36468b118494af0e3f0414531def453e446521923c4",
+  "printed_page": 705,
+  "pdf_page": 357,
+  "from_plant": "クリ類",
+  "to_plant": "スダジイ",
+  "retain_record_id": "host-kamikiri-host-index-184-191-0186",
+  "proof_panel_sha256": "c99deb515fa359e6e532338c29c35816e2ab0c5a4f9006be07a5a6424ba21991",
+  "records": [
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0192",
+      "insect_id": "8",
+      "scientific_name": "Eurypoda batesi",
+      "before_row_sha256": "81fd5e36cd1d54706531e94afb0a3c0017655da2f17085e1bb9578581dad0397",
+      "after_row_sha256": "4f786a10733c9859cca6374faad6a58b54482cbe5c9b4e740ef2de5365307a7c"
+    },
+    {
+      "record_id": "host-KDB-0043",
+      "insect_id": "species-21855",
+      "scientific_name": "Anaglyptus arakawae arakawae",
+      "before_row_sha256": "5e4360a15613dcda3feb820e3b3c898ba0db660b0e023a2d36fa1092dca06742",
+      "after_row_sha256": "25beab5e59419083e72a40089df9523aa587d1de15d1eed90913efb3382b45a2"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0193",
+      "insect_id": "species-21877",
+      "scientific_name": "Chloridolum viride",
+      "before_row_sha256": "323dca33ce3eab7802535c74b4aa49a07fa6dd4e1aecaa73d679b3b7fc4a85f0",
+      "after_row_sha256": "fd6b1aa19ada2c4c07b6152a3ea1f954062e0c7554f432d6fc4a0c47c3bf6e51"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0183",
+      "insect_id": "species-21924",
+      "scientific_name": "Aeolesthes chrysothrix chrysothrix",
+      "before_row_sha256": "1582213b3496d9de3c589e7e5a028f137959086a6b58d5f4743688b0c9bf6e33",
+      "after_row_sha256": "a68e5d7f8674eb872ba1e3d31f4473b2441ca31458cc6df24704201a152fa050"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0182",
+      "insect_id": "species-21931",
+      "scientific_name": "Margites fulvidus",
+      "before_row_sha256": "af9a16c56a9f544cf409b42dfeac30b2724cddc0582d358df9132d86374c143e",
+      "after_row_sha256": "55109d55775368f756ee6edaaa9bd0d32a2aea4d307b3ff28d6918b002da751d"
+    },
+    {
+      "record_id": "host-KDB-0040",
+      "insect_id": "species-22008",
+      "scientific_name": "Perissus kiusiuensis kiusiuensis",
+      "before_row_sha256": "57a10f806fcdc77d2c2956bd6c1cf9db17d09c0c7c91c568270d9691c3acc65e",
+      "after_row_sha256": "cc2e92820a22c002129f648d50ef0886c6f7e6952ec04d3e97d1dbc3768ad873"
+    },
+    {
+      "record_id": "host-KDB-0042",
+      "insect_id": "species-22022",
+      "scientific_name": "Rhaphuma diminuta diminuta",
+      "before_row_sha256": "d3ad4827ec6d0eba2ba8d3f0cbb8a6f4e90135dd2e026bb37b43e9460e9baf46",
+      "after_row_sha256": "a42c975c6302e7ac6229daa74206aaf44adb7e13fc3c91431335352a517eceb3"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0176",
+      "insect_id": "species-22040",
+      "scientific_name": "Xylotrechus atronotatus angulithorax",
+      "before_row_sha256": "b1e8a0cfc07281b576925802020d877904f455da01b1ee6747b18c99d13a0737",
+      "after_row_sha256": "c98dc2acc98d248d281bd6a7a9ae08b46314718abe2cef9d6fccc11236a4e9a0"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0189",
+      "insect_id": "species-22153",
+      "scientific_name": "Rosalia ferriei",
+      "before_row_sha256": "50a3b5b5153b83fd434ba518c1fdffb87d434e4ab0f88452f86512ff8472ae7a",
+      "after_row_sha256": "fa5464ce24b8661c1587c92a5ee3e4debb07cd9fe6db2044a18df0691e416748"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0190",
+      "insect_id": "species-22602",
+      "scientific_name": "Ropica honesta",
+      "before_row_sha256": "7208cac1c2c5cf9ccf3906d9337ca30ce3ecd58dc94c453950c3ac1cc3f85ac7",
+      "after_row_sha256": "6c40f9d922c4d0dcde992b5ba750950d4423f990b0e2c3934fe1eecb404c309b"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0178",
+      "insect_id": "species-22821",
+      "scientific_name": "Peblephaeus ishigakianus",
+      "before_row_sha256": "ecf447c6c1c025a9eaaa6c26189bb57459cd731ccab3c31cf916abd0f8137b32",
+      "after_row_sha256": "c70c40f377cd66539ea689e3e63e1fae0e6fa3331048e65377fd04053faf9e6e"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0188",
+      "insect_id": "species-22823",
+      "scientific_name": "Peblephaeus nobuoi",
+      "before_row_sha256": "9b319d134480714f8de6fedcefc0a6ee895da69b78d22a80ccacd14b4442ada1",
+      "after_row_sha256": "cf8b93be0705af9396b3160c38a63b37b4b2cb83c2d76b58be0a51635526e281"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0195",
+      "insect_id": "species-22828",
+      "scientific_name": "Peblephaeus yayeyamai",
+      "before_row_sha256": "e57ab3c82e9745812d44337723d0dcf2408094071d29bba80dd49926bd5b04d0",
+      "after_row_sha256": "813871edbe6f6a3b9c150a3bd595a006c08a31da6c5d75a9ae3858ba2e270f4f"
+    },
+    {
+      "record_id": "host-KDB-0046",
+      "insect_id": "species-22843",
+      "scientific_name": "Rhodopina lewisii lewisii",
+      "before_row_sha256": "0dd38928fc3f3595a430525209e13aa309267e5a6cb17b17abc5f68efe589906",
+      "after_row_sha256": "f846926dadf3760fabf49eb09e25b67078853f027038107f06e64ff0400db487"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0175",
+      "insect_id": "species-22847",
+      "scientific_name": "Rhodopina modica",
+      "before_row_sha256": "19c503f14f17d27323521817c0eeeaede51cceefedd096bdd85a8bc2f3ebcdc2",
+      "after_row_sha256": "5d79654634faafec5b2870fe46f1e2b98304d461920cc0f013806157950ccc50"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0185",
+      "insect_id": "species-22851",
+      "scientific_name": "Rhodopina sakishimana",
+      "before_row_sha256": "92bf091575c6315be83f6d28ba611a9b3f352a1815730a995932968aed6e3a30",
+      "after_row_sha256": "60dd55fea063a1f0980ed5de71750807952966ba495834c187120b9591e04345"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0184",
+      "insect_id": "species-22871",
+      "scientific_name": "Mesosa japonica",
+      "before_row_sha256": "6a11f3e90aa0cd1f8529638a77e055cd1f35948ad3482bfe60538a4a330653e8",
+      "after_row_sha256": "3cdf5cb50f4c3c07caa88f272fa1135bc4d653439bcd4500d0c0c4245449b675"
+    },
+    {
+      "record_id": "host-KDB-0044",
+      "insect_id": "species-22890",
+      "scientific_name": "Mesosa hirsuta hirsuta",
+      "before_row_sha256": "0f7e596bc6f024a1bdca9644a436a24e8023a136cff284fc5c1b3d0ebd385355",
+      "after_row_sha256": "2addd01f135b59ac6d9c87ddb366c5040bee28601fa6df8db299511c665032b3"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0196",
+      "insect_id": "species-22943",
+      "scientific_name": "Niphona yanoi yanoi",
+      "before_row_sha256": "91e4ef7d0f643050369652c16bb38385d7968865d9f272a2d351ad736fd45739",
+      "after_row_sha256": "b2eda7ef1c13c2ab7d57fd1140ff938ce273d52f365b26dfb3061c8c7ec24d24"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0174",
+      "insect_id": "species-22965",
+      "scientific_name": "Pterolophia granulata",
+      "before_row_sha256": "e1971d63d26b92bf5a7bf52c5b927d2400077c00d301ccaeb8214124590cd9c5",
+      "after_row_sha256": "84433840fcadd1a3325ecce5d7afa196d8af278208b4b1eeb9f24a94fa73d007"
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0177",
+      "insect_id": "species-22966",
+      "scientific_name": "Pterolophia kaleea kaleea",
+      "before_row_sha256": "271893c18852dfa38841b07cc2392500fd134133949d40159805a3671d42b71a",
+      "after_row_sha256": "fa1baaf2d567308e6e02f9098cb1907213bc44abd2cc919988fc6ddf4489b7b9"
+    }
+  ]
+}

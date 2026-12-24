@@ -1,7 +1,7 @@
 import React, { useEffect, useId, useMemo, useRef, useState, useCallback } from 'react';
 import { getSearchTypeLabel } from '../utils/siteTaxonomy';
 import { isEnglishLocale } from '../utils/locale';
-import { formatInsectScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatInsectScientificNameReact, formatPlantScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 
 const assignRef = (ref, value) => {
   if (!ref) return;
@@ -102,6 +102,7 @@ const useIsMobile = () => {
 
 // 検索履歴管理フック
 const SEARCH_HISTORY_KEY = 'ihpe-search-history';
+const SEARCH_HISTORY_CHANGE_EVENT = 'ihpe-search-history-change';
 const MAX_HISTORY_ITEMS = 5;
 const getHistoryStorageKey = (scope = 'default') =>
   `${SEARCH_HISTORY_KEY}:${scope || 'default'}`;
@@ -130,64 +131,77 @@ const getSuggestionBadgeClass = (type) => {
 const renderSuggestionScientificText = (text, isScientific, type) => {
   if (!text) return null;
   if (!isScientific) return text;
-  return type && type !== 'plant' ? formatInsectScientificNameReact(text) : formatScientificNameReact(text);
+  return type === 'plant' ? formatPlantScientificNameReact(text) : type ? formatInsectScientificNameReact(text) : formatScientificNameReact(text);
 };
 
 const useSearchHistory = (scope = 'default') => {
   const [history, setHistory] = useState([]);
+  const historyRef = useRef([]);
   const storageKey = useMemo(() => getHistoryStorageKey(scope), [scope]);
 
+  const acceptHistory = useCallback((items) => {
+    historyRef.current = items;
+    setHistory(items);
+  }, []);
+
   useEffect(() => {
-    try {
-      // 履歴が配列以外や文字列以外を含んで壊れていても表示を巻き込まないよう検証する
-      const sanitizeHistory = (raw) => {
-        const parsed = JSON.parse(raw);
-        return Array.isArray(parsed) ? parsed.filter((x) => typeof x === 'string') : [];
-      };
-      const saved = localStorage.getItem(storageKey);
-      if (saved) {
-        setHistory(sanitizeHistory(saved));
-        return;
+    // Both the hero and sticky inputs use this scope in the same document.
+    const readHistory = () => {
+      let items = [];
+      try {
+        const saved = localStorage.getItem(storageKey) ??
+          (scope === 'default' ? localStorage.getItem(SEARCH_HISTORY_KEY) : null);
+        const parsed = saved ? JSON.parse(saved) : [];
+        if (Array.isArray(parsed)) items = parsed.filter((x) => typeof x === 'string');
+      } catch {}
+      // An empty or corrupt scope must not retain the previous scope's items.
+      acceptHistory(items);
+    };
+    const syncLocal = (event) => {
+      if (event.detail?.key === storageKey && Array.isArray(event.detail.items)) {
+        acceptHistory(event.detail.items.filter((item) => typeof item === 'string'));
       }
-      if (scope === 'default') {
-        const legacy = localStorage.getItem(SEARCH_HISTORY_KEY);
-        if (legacy) {
-          setHistory(sanitizeHistory(legacy));
-        }
+    };
+    const syncStorage = (event) => {
+      if (event.key === storageKey || event.key === null ||
+          (scope === 'default' && event.key === SEARCH_HISTORY_KEY)) readHistory();
+    };
+    readHistory();
+    window.addEventListener(SEARCH_HISTORY_CHANGE_EVENT, syncLocal);
+    window.addEventListener('storage', syncStorage);
+    return () => {
+      window.removeEventListener(SEARCH_HISTORY_CHANGE_EVENT, syncLocal);
+      window.removeEventListener('storage', syncStorage);
+    };
+  }, [scope, storageKey, acceptHistory]);
+
+  const commitHistory = useCallback((updated, clear = false) => {
+    acceptHistory(updated);
+    try {
+      if (clear) {
+        localStorage.removeItem(storageKey);
+        if (scope === 'default') localStorage.removeItem(SEARCH_HISTORY_KEY);
+      } else {
+        localStorage.setItem(storageKey, JSON.stringify(updated));
       }
     } catch {}
-  }, [scope, storageKey]);
+    window.dispatchEvent(new CustomEvent(SEARCH_HISTORY_CHANGE_EVENT, {
+      detail: { key: storageKey, items: updated },
+    }));
+  }, [scope, storageKey, acceptHistory]);
 
   const addToHistory = useCallback((term) => {
     if (!term || term.trim().length < 2) return;
     const trimmed = term.trim();
-
-    setHistory((prev) => {
-      const filtered = prev.filter((item) => item !== trimmed);
-      const updated = [trimmed, ...filtered].slice(0, MAX_HISTORY_ITEMS);
-      try {
-        localStorage.setItem(storageKey, JSON.stringify(updated));
-      } catch {}
-      return updated;
-    });
-  }, [storageKey]);
+    const filtered = historyRef.current.filter((item) => item !== trimmed);
+    commitHistory([trimmed, ...filtered].slice(0, MAX_HISTORY_ITEMS));
+  }, [commitHistory]);
 
   const removeFromHistory = useCallback((term) => {
-    setHistory((prev) => {
-      const updated = prev.filter((item) => item !== term);
-      try {
-        localStorage.setItem(storageKey, JSON.stringify(updated));
-      } catch {}
-      return updated;
-    });
-  }, [storageKey]);
+    commitHistory(historyRef.current.filter((item) => item !== term));
+  }, [commitHistory]);
 
-  const clearHistory = useCallback(() => {
-    setHistory([]);
-    try {
-      localStorage.removeItem(storageKey);
-    } catch {}
-  }, [storageKey]);
+  const clearHistory = useCallback(() => commitHistory([], true), [commitHistory]);
 
   return { history, addToHistory, removeFromHistory, clearHistory };
 };
@@ -310,12 +324,28 @@ const SearchInput = React.forwardRef(({
     setShowSuggestions(true);
   };
 
-  const handleBlur = () => {
+  const handleBlur = (event) => {
+    // Tabbing to history controls stays inside this search widget.
+    if (event.relatedTarget && event.currentTarget.contains(event.relatedTarget)) return;
     if (blurTimeoutRef.current) clearTimeout(blurTimeoutRef.current);
     blurTimeoutRef.current = setTimeout(() => {
       setShowSuggestions(false);
       setActiveIndex(-1);
     }, 120);
+  };
+
+  const handleClearHistory = () => {
+    inputRef.current?.focus();
+    setActiveIndex(-1);
+    activeByKeyboardRef.current = false;
+    clearHistory();
+  };
+
+  const handleRemoveHistory = (term) => {
+    inputRef.current?.focus();
+    setActiveIndex(-1);
+    activeByKeyboardRef.current = false;
+    removeFromHistory(term);
   };
 
   const handleSelect = (suggestion) => {
@@ -350,11 +380,11 @@ const SearchInput = React.forwardRef(({
   };
 
   const handleKeyDown = (e) => {
+    // IMEの確定・候補移動キーは検索サジェスト側で奪わない。
+    if (isComposingRef.current || e.isComposing || e.nativeEvent?.isComposing) return;
     // Escapeは候補の開閉状態に依らず処理する（!expandedの早期returnより前に
     // 置かないと「候補を閉じた後に続けてEscで入力クリア」が到達不能になる）
     if (e.key === "Escape") {
-      // IME変換中のEscは変換取り消し操作なので奪わない
-      if (e.isComposing || e.nativeEvent?.isComposing) return;
       if (expanded) {
         e.preventDefault();
         setShowSuggestions(false);
@@ -434,6 +464,20 @@ const SearchInput = React.forwardRef(({
     });
   }, [expanded, activeItemsLength]);
 
+  // Keep the keyboard-highlighted suggestion inside its own scrolling panel.
+  // scrollIntoView also moves the page, so adjust only the listbox scrollTop.
+  useEffect(() => {
+    if (!activeByKeyboardRef.current || !activeDescendantId) return;
+    const listbox = document.getElementById(listboxId);
+    const option = document.getElementById(activeDescendantId);
+    if (!listbox || !option || !listbox.contains(option)) return;
+    const top = listbox.getBoundingClientRect().top + listbox.clientTop;
+    const bottom = top + listbox.clientHeight;
+    const rect = option.getBoundingClientRect();
+    if (rect.top < top) listbox.scrollTop += Math.floor(rect.top - top);
+    else if (rect.bottom > bottom) listbox.scrollTop += Math.ceil(rect.bottom - bottom);
+  }, [activeDescendantId, listboxId, displayedSuggestions, showHistory]);
+
   useEffect(() => {
     return () => {
       if (blurTimeoutRef.current) {
@@ -444,7 +488,7 @@ const SearchInput = React.forwardRef(({
   }, []);
 
   return (
-    <div className="relative group">
+    <div className="relative group" onBlur={handleBlur}>
       <div className={`relative z-30 border border-slate-200/60 bg-white/90 shadow-sm backdrop-blur-sm transition-all duration-200 dark:border-slate-600/60 dark:bg-slate-800/90 ${shellClass}`}>
         <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 sm:pl-4">
           <svg className="h-[18px] w-[18px] text-slate-400 sm:h-5 sm:w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -465,7 +509,6 @@ const SearchInput = React.forwardRef(({
           onCompositionStart={handleCompositionStart}
           onCompositionEnd={handleCompositionEnd}
           onFocus={handleFocus}
-          onBlur={handleBlur}
           onKeyDown={handleKeyDown}
           role="combobox"
           aria-label={ariaLabel || placeholder || labels.search}
@@ -503,7 +546,7 @@ const SearchInput = React.forwardRef(({
                   <span className="text-xs font-medium text-slate-500 dark:text-slate-400">{labels.recentSearches}</span>
                   <button
                     type="button"
-                    onMouseDown={clearHistory}
+                    onClick={handleClearHistory}
                     className="-my-2 min-h-[44px] rounded-md px-2 text-xs text-slate-500 transition-colors hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-300"
                   >
                     {labels.clearHistory}
@@ -536,7 +579,7 @@ const SearchInput = React.forwardRef(({
                         </button>
                         <button
                           type="button"
-                          onMouseDown={(e) => { e.preventDefault(); removeFromHistory(term); }}
+                          onClick={() => handleRemoveHistory(term)}
                           onMouseEnter={() => { activeByKeyboardRef.current = false; setActiveIndex(index); }}
                           className="flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-300"
                           aria-label={labels.removeHistory(term)}

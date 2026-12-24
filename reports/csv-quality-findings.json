@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-07-12T17:53:45.805Z",
+  "generatedAt": "2026-12-19T16:22:43.549Z",
   "files": {
     "hostplants": {
-      "path": "public/hostplants.csv",
-      "rows": 21239
+      "path": "public\\hostplants.csv",
+      "rows": 21996
     },
     "insects": {
-      "path": "public/insects.csv",
-      "rows": 9952
+      "path": "public\\insects.csv",
+      "rows": 10079
     },
     "general_notes": {
-      "path": "public/general_notes.csv",
-      "rows": 8244
+      "path": "public\\general_notes.csv",
+      "rows": 9448
     },
     "plant_profiles": {
-      "path": "normalized_data/plant_profiles.csv",
+      "path": "normalized_data\\plant_profiles.csv",
       "rows": 4884
     }
   },
   "summary": {
-    "hostplant_rows": 21239,
+    "hostplant_rows": 21996,
     "variant_buckets": 2,
     "exact_duplicate_groups": 0,
-    "insect_plant_pair_dups": 667,
+    "insect_plant_pair_dups": 777,
     "duplicate_record_ids": 0,
     "duplicate_insect_ids": 0,
-    "duplicate_notes": 26,
+    "duplicate_notes": 25,
     "duplicate_profiles": 0,
-    "invalid_plant_names": 48,
+    "invalid_plant_names": 19,
     "family_conflicts": 0,
     "family_conflicts_ylist_resolvable": 0,
     "family_conflicts_verified_override": 0,
     "family_conflicts_typo": 0,
     "family_conflicts_ambiguous": 0,
-    "non_standard_families": 48,
-    "non_plant_keys": 24,
+    "non_standard_families": 46,
+    "non_plant_keys": 33,
     "orphan_hostplants": 0,
     "orphan_notes": 0,
     "malformed_rows": 0
@@ -44,9 +44,9 @@
       {
         "key": "タカノツメ",
         "distinct": 2,
-        "total": 5,
-        "variants": "タカノツメ (4) | タカノツメ（樹木） (1)",
-        "ylist_canonical": "オノマンネングサ"
+        "total": 6,
+        "variants": "タカノツメ (5) | タカノツメ（樹木） (1)",
+        "ylist_canonical": ""
       },
       {
         "key": "マルメロ",
@@ -59,6 +59,20 @@
     "duplicates": {
       "exact_rows": [],
       "insect_plant_pairs": [
+        {
+          "insect_id": "species-H373",
+          "normalized_plant": "エンジュ",
+          "count": 5,
+          "plant_names": "エンジュ",
+          "record_ids": "hostplant-006858 | host-tuda-morimoto-2004-sophorae-h373-enju | host-tuda-morimoto-2004-sophorae-h373-enju-azuma | host-tuda-morimoto-2004-sophorae-h373-enju-kasuga | host-tuda-morimoto-2004-sophorae-h373-enju-sakai"
+        },
+        {
+          "insect_id": "species-21297",
+          "normalized_plant": "カマツカ",
+          "count": 4,
+          "plant_names": "カマツカ",
+          "record_ids": "hostplant-902591 | host-ndl-literature-20261125-003 | host-literature2-20261201-222 | host-matsumoto2001-ins-4"
+        },
         {
           "insect_id": "species-3749",
           "normalized_plant": "ブナ",
@@ -214,6 +228,13 @@
           "record_ids": "hostplant-004158 | hostplant-909503 | hostplant-913303"
         },
         {
+          "insect_id": "species-6048",
+          "normalized_plant": "ツバキ",
+          "count": 3,
+          "plant_names": "ツバキ",
+          "record_ids": "hostplant-004174 | hostplant-909522 | host-nov26-source-6048"
+        },
+        {
           "insect_id": "species-6050",
           "normalized_plant": "ツゲ",
           "count": 3,
@@ -270,6 +291,104 @@
           "record_ids": "hostplant-004432 | hostplant-913332 | hostplant-913420"
         },
         {
+          "insect_id": "species-20235",
+          "normalized_plant": "ウラジロガシ",
+          "count": 3,
+          "plant_names": "ウラジロガシ",
+          "record_ids": "hostplant-005345 | host-ndl-literature-20261125-027 | host-ndl-literature-20261125-028"
+        },
+        {
+          "insect_id": "species-20249",
+          "normalized_plant": "ヤマザクラ",
+          "count": 3,
+          "plant_names": "ヤマザクラ",
+          "record_ids": "hostplant-005413 | host-society-journals-20261124-023 | host-society-journals-20261124-024"
+        },
+        {
+          "insect_id": "species-20262",
+          "normalized_plant": "ミヤコグサ",
+          "count": 3,
+          "plant_names": "ミヤコグサ",
+          "record_ids": "hostplant-005534 | host-ndl-literature-20261125-008 | host-ndl-literature-20261125-009"
+        },
+        {
+          "insect_id": "species-20262",
+          "normalized_plant": "ヤハズソウ",
+          "count": 3,
+          "plant_names": "ヤハズソウ",
+          "record_ids": "hostplant-005539 | host-ndl-literature-20261125-006 | host-ndl-literature-20261125-007"
+        },
+        {
+          "insect_id": "species-20317",
+          "normalized_plant": "スズムシバナ",
+          "count": 3,
+          "plant_names": "スズムシバナ",
+          "record_ids": "hostplant-006018 | host-ndl-literature-20261125-010 | host-ndl-literature-20261125-011"
+        },
+        {
+          "insect_id": "species-20379",
+          "normalized_plant": "ジュズダマ",
+          "count": 3,
+          "plant_names": "ジュズダマ",
+          "record_ids": "hostplant-006211 | host-society-journals-20261124-030 | host-society-journals-20261124-031"
+        },
+        {
+          "insect_id": "species-20379",
+          "normalized_plant": "ススキ",
+          "count": 3,
+          "plant_names": "ススキ",
+          "record_ids": "hostplant-006212 | host-society-journals-20261124-028 | host-society-journals-20261124-029"
+        },
+        {
+          "insect_id": "species-H369",
+          "normalized_plant": "アズキ",
+          "count": 3,
+          "plant_names": "アズキ",
+          "record_ids": "hostplant-006852 | host-watanabe-1986-seed-beetles-h369-azuki | host-iwasaki-2013-h369-azuki"
+        },
+        {
+          "insect_id": "species-21565",
+          "normalized_plant": "クロマツ",
+          "count": 3,
+          "plant_names": "クロマツ",
+          "record_ids": "hostplant-902179 | host-literature2-20261201-200 | host-matsumoto2001-ins-1"
+        },
+        {
+          "insect_id": "species-23271",
+          "normalized_plant": "シャリンバイ",
+          "count": 3,
+          "plant_names": "シャリンバイ",
+          "record_ids": "hostplant-902184 | host-literature2-20261201-191 | host-literature2-20261201-275"
+        },
+        {
+          "insect_id": "species-21560",
+          "normalized_plant": "エノキ",
+          "count": 3,
+          "plant_names": "エノキ",
+          "record_ids": "hostplant-902237 | host-literature2-20261201-194 | host-matsumoto2001-ins-2"
+        },
+        {
+          "insect_id": "species-21498",
+          "normalized_plant": "ノイバラ",
+          "count": 3,
+          "plant_names": "ノイバラ",
+          "record_ids": "hostplant-902257 | host-literature2-20261201-238 | host-matsumoto2001-ins-16"
+        },
+        {
+          "insect_id": "species-21493",
+          "normalized_plant": "クスノキ",
+          "count": 3,
+          "plant_names": "クスノキ",
+          "record_ids": "hostplant-902307 | host-literature2-20261201-237 | host-matsumoto2001-ins-14"
+        },
+        {
+          "insect_id": "species-21410",
+          "normalized_plant": "サルトリイバラ",
+          "count": 3,
+          "plant_names": "サルトリイバラ",
+          "record_ids": "hostplant-902352 | host-literature2-20261201-230 | host-matsumoto2001-ins-11"
+        },
+        {
           "insect_id": "species-20438",
           "normalized_plant": "シロバナエンレイソウ",
           "count": 3,
@@ -305,11 +424,74 @@
           "record_ids": "hostplant-907312 | record-008036 | hostplant-909846"
         },
         {
+          "insect_id": "species-6047",
+          "normalized_plant": "サザンカ",
+          "count": 3,
+          "plant_names": "サザンカ",
+          "record_ids": "record-007830 | hostplant-909523 | host-nov26-source-6047"
+        },
+        {
+          "insect_id": "species-23280",
+          "normalized_plant": "ウバメガシ",
+          "count": 3,
+          "plant_names": "ウバメガシ",
+          "record_ids": "host-literature2-20261201-169 | host-literature2-20261201-170 | host-literature2-20261201-172"
+        },
+        {
+          "insect_id": "species-21455",
+          "normalized_plant": "ハマエンドウ",
+          "count": 3,
+          "plant_names": "ハマエンドウ",
+          "record_ids": "host-regional-lee-et-al-2014-megoura-21455-field | host-regional-sasaki-sato-2017-megoura-21455-field | host-rostria58-a785"
+        },
+        {
+          "insect_id": "species-21236",
+          "normalized_plant": "イヌホオズキ",
+          "count": 2,
+          "plant_names": "イヌホオズキ",
+          "record_ids": "host-izu2013-a804 | host-rostria56-a900"
+        },
+        {
+          "insect_id": "species-21254",
+          "normalized_plant": "ヨモギ",
+          "count": 2,
+          "plant_names": "ヨモギ",
+          "record_ids": "host-izu2013-a800 | host-rostria56-a939"
+        },
+        {
+          "insect_id": "species-23301",
+          "normalized_plant": "ヨモギ",
+          "count": 2,
+          "plant_names": "ヨモギ",
+          "record_ids": "host-izu2013-a760 | host-rostria56-a950"
+        },
+        {
+          "insect_id": "species-23302",
+          "normalized_plant": "スダジイ",
+          "count": 2,
+          "plant_names": "スダジイ",
+          "record_ids": "host-izu2013-a779 | host-rostria56-a931"
+        },
+        {
           "insect_id": "species-4442",
           "normalized_plant": "クヌギ",
           "count": 2,
           "plant_names": "クヌギ",
           "record_ids": "host-B1B7-20251121002628-0278 | hostplant-001816"
+        },
+        {
+          "insect_id": "species-4465",
+          "normalized_plant": "キールンカンコノキ",
+          "count": 2,
+          "plant_names": "キールンカンコノキ",
+          "record_ids": "host-B1B7-20251121002628-0347 | hostplant-906034"
+        },
+        {
+          "insect_id": "species-4483",
+          "normalized_plant": "クサギ",
+          "count": 2,
+          "plant_names": "クサギ",
+          "record_ids": "host-B1B7-20251121002628-0402 | host-flower-moths-audit-301-002"
         },
         {
           "insect_id": "species-0024",
@@ -389,6 +571,20 @@
           "record_ids": "hostplant-000062 | hostplant-912584"
         },
         {
+          "insect_id": "species-0060",
+          "normalized_plant": "クロウメモドキ",
+          "count": 2,
+          "plant_names": "クロウメモドキ",
+          "record_ids": "hostplant-000063 | host-regional-yagi-2017-kyushu-leafminers-0060-field"
+        },
+        {
+          "insect_id": "species-0061",
+          "normalized_plant": "コアカソ",
+          "count": 2,
+          "plant_names": "コアカソ",
+          "record_ids": "hostplant-000064 | host-regional-yagi-et-al-2018-osumi-0061-field"
+        },
+        {
           "insect_id": "species-0073",
           "normalized_plant": "ヤマツツジ",
           "count": 2,
@@ -396,11 +592,32 @@
           "record_ids": "hostplant-000077 | hostplant-912585"
         },
         {
+          "insect_id": "species-0116",
+          "normalized_plant": "イタヤカエデ",
+          "count": 2,
+          "plant_names": "イタヤカエデ",
+          "record_ids": "hostplant-000119 | host-regional-yagi-2017-kyushu-leafminers-0116-field"
+        },
+        {
           "insect_id": "species-0119",
           "normalized_plant": "シラカンバ",
           "count": 2,
           "plant_names": "シラカンバ",
           "record_ids": "hostplant-000122 | hostplant-912586"
+        },
+        {
+          "insect_id": "species-0126",
+          "normalized_plant": "シラカンバ",
+          "count": 2,
+          "plant_names": "シラカンバ",
+          "record_ids": "hostplant-000124 | host-literature-20261201-055"
+        },
+        {
+          "insect_id": "species-0135",
+          "normalized_plant": "ヤマモモ",
+          "count": 2,
+          "plant_names": "ヤマモモ",
+          "record_ids": "hostplant-000126 | host-regional-yagi-et-al-2018-osumi-0135-field"
         },
         {
           "insect_id": "species-0141",
@@ -432,10 +649,24 @@
         },
         {
           "insect_id": "species-0151",
+          "normalized_plant": "ヤマアジサイ",
+          "count": 2,
+          "plant_names": "ヤマアジサイ",
+          "record_ids": "hostplant-000143 | host-regional-yagi-et-al-2018-hikosan-0151-field"
+        },
+        {
+          "insect_id": "species-0151",
           "normalized_plant": "ツルアジサイ",
           "count": 2,
           "plant_names": "ツルアジサイ",
           "record_ids": "hostplant-000144 | hostplant-912591"
+        },
+        {
+          "insect_id": "species-0199",
+          "normalized_plant": "コナラ",
+          "count": 2,
+          "plant_names": "コナラ",
+          "record_ids": "hostplant-000158 | host-literature2-20261201-065"
         },
         {
           "insect_id": "species-0204",
@@ -480,53 +711,18 @@
           "record_ids": "hostplant-000195 | hostplant-912598"
         },
         {
+          "insect_id": "species-0220",
+          "normalized_plant": "ヒサカキ",
+          "count": 2,
+          "plant_names": "ヒサカキ",
+          "record_ids": "hostplant-000198 | host-regional-yagi-et-al-2018-hikosan-0220-field"
+        },
+        {
           "insect_id": "species-0335",
           "normalized_plant": "シマイズセンリョウ",
           "count": 2,
           "plant_names": "シマイズセンリョウ",
           "record_ids": "hostplant-000312 | hostplant-912601"
-        },
-        {
-          "insect_id": "species-0609",
-          "normalized_plant": "ツブラジイ",
-          "count": 2,
-          "plant_names": "ツブラジイ",
-          "record_ids": "hostplant-000327 | hostplant-912602"
-        },
-        {
-          "insect_id": "species-0614",
-          "normalized_plant": "エゾノコリンゴ",
-          "count": 2,
-          "plant_names": "エゾノコリンゴ",
-          "record_ids": "hostplant-000334 | hostplant-912603"
-        },
-        {
-          "insect_id": "species-0614",
-          "normalized_plant": "ヒメリンゴ",
-          "count": 2,
-          "plant_names": "ヒメリンゴ",
-          "record_ids": "hostplant-000335 | hostplant-913205"
-        },
-        {
-          "insect_id": "species-0614",
-          "normalized_plant": "ハナカイドウ",
-          "count": 2,
-          "plant_names": "ハナカイドウ",
-          "record_ids": "hostplant-000336 | hostplant-913206"
-        },
-        {
-          "insect_id": "species-0622",
-          "normalized_plant": "ツリバナ",
-          "count": 2,
-          "plant_names": "ツリバナ",
-          "record_ids": "hostplant-000348 | hostplant-912604"
-        },
-        {
-          "insect_id": "species-0622",
-          "normalized_plant": "ヒロハツリバナ",
-          "count": 2,
-          "plant_names": "ヒロハツリバナ",
-          "record_ids": "hostplant-000349 | hostplant-912605"
         },
         {
           "insect_id": "species-0625",
@@ -641,34 +837,6 @@
           "record_ids": "hostplant-000411 | hostplant-912624"
         },
         {
-          "insect_id": "species-0704",
-          "normalized_plant": "ブナ",
-          "count": 2,
-          "plant_names": "ブナ",
-          "record_ids": "hostplant-000414 | hostplant-912625"
-        },
-        {
-          "insect_id": "species-0705",
-          "normalized_plant": "ヤマノイモ",
-          "count": 2,
-          "plant_names": "ヤマノイモ",
-          "record_ids": "hostplant-000415 | hostplant-907897"
-        },
-        {
-          "insect_id": "species-0705",
-          "normalized_plant": "タチドコロ",
-          "count": 2,
-          "plant_names": "タチドコロ",
-          "record_ids": "hostplant-000416 | hostplant-907895"
-        },
-        {
-          "insect_id": "species-0705",
-          "normalized_plant": "オニドコロ",
-          "count": 2,
-          "plant_names": "オニドコロ",
-          "record_ids": "hostplant-000417 | hostplant-907896"
-        },
-        {
           "insect_id": "species-0707",
           "normalized_plant": "ウラジロガシ",
           "count": 2,
@@ -711,97 +879,6 @@
           "record_ids": "hostplant-000431 | hostplant-907906"
         },
         {
-          "insect_id": "species-0722",
-          "normalized_plant": "ムラサキマユミ",
-          "count": 2,
-          "plant_names": "ムラサキマユミ",
-          "record_ids": "hostplant-000438 | hostplant-907907"
-        },
-        {
-          "insect_id": "species-0722",
-          "normalized_plant": "サワダツ",
-          "count": 2,
-          "plant_names": "サワダツ",
-          "record_ids": "hostplant-000439 | hostplant-907908"
-        },
-        {
-          "insect_id": "species-0722",
-          "normalized_plant": "クロヅル",
-          "count": 2,
-          "plant_names": "クロヅル",
-          "record_ids": "hostplant-000440 | hostplant-907909"
-        },
-        {
-          "insect_id": "species-0722",
-          "normalized_plant": "ウグイスカグラ",
-          "count": 2,
-          "plant_names": "ウグイスカグラ",
-          "record_ids": "hostplant-000441 | hostplant-907910"
-        },
-        {
-          "insect_id": "species-0723",
-          "normalized_plant": "キャベツ",
-          "count": 2,
-          "plant_names": "キャベツ",
-          "record_ids": "hostplant-000442 | hostplant-912628"
-        },
-        {
-          "insect_id": "species-0723",
-          "normalized_plant": "ハナキャベツ",
-          "count": 2,
-          "plant_names": "ハナキャベツ",
-          "record_ids": "hostplant-000443 | hostplant-912629"
-        },
-        {
-          "insect_id": "species-0723",
-          "normalized_plant": "ブロッコリー",
-          "count": 2,
-          "plant_names": "ブロッコリー",
-          "record_ids": "hostplant-000444 | hostplant-912630"
-        },
-        {
-          "insect_id": "species-0723",
-          "normalized_plant": "ダイコン",
-          "count": 2,
-          "plant_names": "ダイコン",
-          "record_ids": "hostplant-000445 | hostplant-912631"
-        },
-        {
-          "insect_id": "species-0723",
-          "normalized_plant": "タネツケバナ",
-          "count": 2,
-          "plant_names": "タネツケバナ",
-          "record_ids": "hostplant-000446 | hostplant-913200"
-        },
-        {
-          "insect_id": "species-0723",
-          "normalized_plant": "アブラナ",
-          "count": 2,
-          "plant_names": "アブラナ",
-          "record_ids": "hostplant-000448 | hostplant-912632"
-        },
-        {
-          "insect_id": "species-0725",
-          "normalized_plant": "タカナ",
-          "count": 2,
-          "plant_names": "タカナ",
-          "record_ids": "hostplant-000450 | hostplant-907917"
-        },
-        {
-          "insect_id": "species-0725",
-          "normalized_plant": "ダイコン",
-          "count": 2,
-          "plant_names": "ダイコン",
-          "record_ids": "hostplant-000451 | hostplant-907919"
-        },
-        {
-          "insect_id": "species-0725",
-          "normalized_plant": "ハナヤサイ",
-          "count": 2,
-          "plant_names": "ハナヤサイ",
-          "record_ids": "hostplant-000452 | hostplant-907918"
-        },
-        {
           "insect_id": "species-3434",
           "normalized_plant": "ホウビカンジュ",
           "count": 2,
@@ -814,6 +891,13 @@
           "count": 2,
           "plant_names": "ノイバラ",
           "record_ids": "hostplant-000737 | hostplant-913383"
+        },
+        {
+          "insect_id": "species-3510",
+          "normalized_plant": "リョウブ",
+          "count": 2,
+          "plant_names": "リョウブ",
+          "record_ids": "hostplant-000801 | host-flower-moths-audit-297-005"
         },
         {
           "insect_id": "species-3518",
@@ -835,6 +919,13 @@
           "count": 2,
           "plant_names": "ガガイモ",
           "record_ids": "hostplant-000829 | hostplant-913245"
+        },
+        {
+          "insect_id": "species-3720",
+          "normalized_plant": "カマツカ",
+          "count": 2,
+          "plant_names": "カマツカ",
+          "record_ids": "hostplant-001084 | host-flower-moths-audit-245-002"
         },
         {
           "insect_id": "species-3741",
@@ -912,6 +1003,20 @@
           "count": 2,
           "plant_names": "カラマツ",
           "record_ids": "hostplant-001137 | hostplant-909350"
+        },
+        {
+          "insect_id": "species-3809",
+          "normalized_plant": "モチノキ",
+          "count": 2,
+          "plant_names": "モチノキ",
+          "record_ids": "hostplant-001169 | hostplant-904026"
+        },
+        {
+          "insect_id": "species-3846",
+          "normalized_plant": "ヤマツツジ",
+          "count": 2,
+          "plant_names": "ヤマツツジ",
+          "record_ids": "hostplant-001220 | hostplant-904146"
         },
         {
           "insect_id": "species-3875",
@@ -1215,13 +1320,6 @@
           "record_ids": "hostplant-001772 | hostplant-913270"
         },
         {
-          "insect_id": "species-4485",
-          "normalized_plant": "ツツジ",
-          "count": 2,
-          "plant_names": "ツツジ",
-          "record_ids": "hostplant-002035 | hostplant-913375"
-        },
-        {
           "insect_id": "species-4495",
           "normalized_plant": "ヌルデ",
           "count": 2,
@@ -1257,6 +1355,13 @@
           "record_ids": "hostplant-002165 | hostplant-913411"
         },
         {
+          "insect_id": "species-4537",
+          "normalized_plant": "オオマツヨイグサ",
+          "count": 2,
+          "plant_names": "オオマツヨイグサ",
+          "record_ids": "hostplant-002185 | host-flower-moths-audit-312-001"
+        },
+        {
           "insect_id": "species-4538",
           "normalized_plant": "キバナカワラマツバ",
           "count": 2,
@@ -1269,6 +1374,20 @@
           "count": 2,
           "plant_names": "クワズイモ",
           "record_ids": "hostplant-002189 | hostplant-913408"
+        },
+        {
+          "insect_id": "species-4548",
+          "normalized_plant": "オオマツヨイグサ",
+          "count": 2,
+          "plant_names": "オオマツヨイグサ",
+          "record_ids": "hostplant-002220 | host-flower-moths-audit-314-003"
+        },
+        {
+          "insect_id": "species-4552",
+          "normalized_plant": "オオマツヨイグサ",
+          "count": 2,
+          "plant_names": "オオマツヨイグサ",
+          "record_ids": "hostplant-002240 | host-flower-moths-audit-316-001"
         },
         {
           "insect_id": "species-4610",
@@ -1502,13 +1621,6 @@
           "record_ids": "hostplant-002999 | hostplant-913338"
         },
         {
-          "insect_id": "species-5359",
-          "normalized_plant": "コウシュウウヤク",
-          "count": 2,
-          "plant_names": "コウシュウウヤク",
-          "record_ids": "hostplant-003075 | hostplant-909852"
-        },
-        {
           "insect_id": "species-5376",
           "normalized_plant": "ムクゲ",
           "count": 2,
@@ -1600,6 +1712,13 @@
           "record_ids": "hostplant-003195 | hostplant-913345"
         },
         {
+          "insect_id": "species-5426",
+          "normalized_plant": "イワオウギ",
+          "count": 2,
+          "plant_names": "イワオウギ",
+          "record_ids": "hostplant-003199 | hostplant-913350"
+        },
+        {
           "insect_id": "species-5427",
           "normalized_plant": "クサフジ",
           "count": 2,
@@ -1654,6 +1773,20 @@
           "count": 2,
           "plant_names": "コミカンソウ",
           "record_ids": "hostplant-003222 | hostplant-913392"
+        },
+        {
+          "insect_id": "species-5470",
+          "normalized_plant": "フジ",
+          "count": 2,
+          "plant_names": "フジ",
+          "record_ids": "hostplant-003235 | hostplant-905111"
+        },
+        {
+          "insect_id": "species-5477",
+          "normalized_plant": "シリブカガシ",
+          "count": 2,
+          "plant_names": "シリブカガシ",
+          "record_ids": "hostplant-003249 | hostplant-913340"
         },
         {
           "insect_id": "species-5504",
@@ -1719,18 +1852,18 @@
           "record_ids": "hostplant-003465 | hostplant-905989"
         },
         {
-          "insect_id": "species-5587",
-          "normalized_plant": "ヒメカンアオイ",
-          "count": 2,
-          "plant_names": "ヒメカンアオイ",
-          "record_ids": "hostplant-003466 | hostplant-913367"
-        },
-        {
           "insect_id": "species-5595",
           "normalized_plant": "ホザキシモツケ",
           "count": 2,
           "plant_names": "ホザキシモツケ",
           "record_ids": "hostplant-003481 | hostplant-913323"
+        },
+        {
+          "insect_id": "species-5595",
+          "normalized_plant": "ナガボノシロワレモコウ",
+          "count": 2,
+          "plant_names": "ナガボノシロワレモコウ",
+          "record_ids": "hostplant-003482 | hostplant-913324"
         },
         {
           "insect_id": "species-5608",
@@ -1895,31 +2028,17 @@
         },
         {
           "insect_id": "species-5786",
-          "normalized_plant": "ハルニレ",
+          "normalized_plant": "ヤナギ類",
           "count": 2,
-          "plant_names": "ハルニレ",
-          "record_ids": "hostplant-003777 | hostplant-909413"
+          "plant_names": "ヤナギ類",
+          "record_ids": "hostplant-003780 | hostplant-905437"
         },
         {
           "insect_id": "species-5786",
-          "normalized_plant": "ミズナラ",
+          "normalized_plant": "サクラ類",
           "count": 2,
-          "plant_names": "ミズナラ",
-          "record_ids": "hostplant-003778 | hostplant-909415"
-        },
-        {
-          "insect_id": "species-5786",
-          "normalized_plant": "ブナ",
-          "count": 2,
-          "plant_names": "ブナ",
-          "record_ids": "hostplant-003779 | hostplant-909414"
-        },
-        {
-          "insect_id": "species-5788",
-          "normalized_plant": "カラマツ",
-          "count": 2,
-          "plant_names": "カラマツ",
-          "record_ids": "hostplant-003783 | hostplant-909408"
+          "plant_names": "サクラ類",
+          "record_ids": "hostplant-003781 | hostplant-905438"
         },
         {
           "insect_id": "species-5789",
@@ -1997,6 +2116,13 @@
           "count": 2,
           "plant_names": "チチコグサモドキ",
           "record_ids": "hostplant-003842 | hostplant-913262"
+        },
+        {
+          "insect_id": "species-5819",
+          "normalized_plant": "カッコウアザミ",
+          "count": 2,
+          "plant_names": "カッコウアザミ",
+          "record_ids": "hostplant-003843 | hostplant-913263"
         },
         {
           "insect_id": "species-5834",
@@ -2174,32 +2300,18 @@
           "record_ids": "hostplant-004133 | hostplant-909484"
         },
         {
+          "insect_id": "species-6025",
+          "normalized_plant": "ハンノキ",
+          "count": 2,
+          "plant_names": "ハンノキ",
+          "record_ids": "hostplant-004135 | host-nov26-source-6025-hannoki-reared"
+        },
+        {
           "insect_id": "species-6026",
           "normalized_plant": "シナノキ",
           "count": 2,
           "plant_names": "シナノキ",
           "record_ids": "hostplant-004136 | hostplant-909467"
-        },
-        {
-          "insect_id": "species-6028",
-          "normalized_plant": "クヌギ",
-          "count": 2,
-          "plant_names": "クヌギ",
-          "record_ids": "hostplant-004142 | hostplant-909493"
-        },
-        {
-          "insect_id": "species-6028",
-          "normalized_plant": "エノキ",
-          "count": 2,
-          "plant_names": "エノキ",
-          "record_ids": "hostplant-004143 | hostplant-909490"
-        },
-        {
-          "insect_id": "species-6028",
-          "normalized_plant": "カキノキ",
-          "count": 2,
-          "plant_names": "カキノキ",
-          "record_ids": "hostplant-004144 | hostplant-909492"
         },
         {
           "insect_id": "species-6033",
@@ -2314,18 +2426,18 @@
           "record_ids": "hostplant-004171 | hostplant-909515"
         },
         {
+          "insect_id": "species-6046",
+          "normalized_plant": "ツバキ",
+          "count": 2,
+          "plant_names": "ツバキ",
+          "record_ids": "hostplant-004172 | host-nov26-source-6046-tsubaki-oshima"
+        },
+        {
           "insect_id": "species-6047",
           "normalized_plant": "ブナ",
           "count": 2,
           "plant_names": "ブナ",
           "record_ids": "hostplant-004173 | hostplant-909524"
-        },
-        {
-          "insect_id": "species-6048",
-          "normalized_plant": "ツバキ",
-          "count": 2,
-          "plant_names": "ツバキ",
-          "record_ids": "hostplant-004174 | hostplant-909522"
         },
         {
           "insect_id": "species-6051",
@@ -2480,6 +2592,13 @@
           "count": 2,
           "plant_names": "ツバキ",
           "record_ids": "hostplant-004221 | hostplant-909626"
+        },
+        {
+          "insect_id": "species-6066",
+          "normalized_plant": "サクラ類",
+          "count": 2,
+          "plant_names": "サクラ類",
+          "record_ids": "hostplant-004222 | hostplant-909625"
         },
         {
           "insect_id": "species-6069",
@@ -2965,6 +3084,34 @@
           "record_ids": "hostplant-004410 | hostplant-913295"
         },
         {
+          "insect_id": "species-6147",
+          "normalized_plant": "コナラ",
+          "count": 2,
+          "plant_names": "コナラ",
+          "record_ids": "hostplant-004411 | host-citation-1987-140-004411"
+        },
+        {
+          "insect_id": "species-6147",
+          "normalized_plant": "サクラ",
+          "count": 2,
+          "plant_names": "サクラ",
+          "record_ids": "hostplant-004412 | host-citation-1987-140-004412"
+        },
+        {
+          "insect_id": "species-6147",
+          "normalized_plant": "ウメ",
+          "count": 2,
+          "plant_names": "ウメ",
+          "record_ids": "hostplant-004413 | host-citation-1987-140-004413"
+        },
+        {
+          "insect_id": "species-6147",
+          "normalized_plant": "ヤナギ",
+          "count": 2,
+          "plant_names": "ヤナギ",
+          "record_ids": "hostplant-004414 | host-citation-1987-140-004414"
+        },
+        {
           "insect_id": "species-6148",
           "normalized_plant": "オオイタドリ",
           "count": 2,
@@ -2987,10 +3134,45 @@
         },
         {
           "insect_id": "species-6148",
+          "normalized_plant": "ナガボノシロワレモコウ",
+          "count": 2,
+          "plant_names": "ナガボノシロワレモコウ",
+          "record_ids": "hostplant-004418 | hostplant-913299"
+        },
+        {
+          "insect_id": "species-6148",
           "normalized_plant": "キンミズヒキ",
           "count": 2,
           "plant_names": "キンミズヒキ",
           "record_ids": "hostplant-004419 | hostplant-913300"
+        },
+        {
+          "insect_id": "species-20170",
+          "normalized_plant": "ムラサキケマン",
+          "count": 2,
+          "plant_names": "ムラサキケマン",
+          "record_ids": "hostplant-004755 | host-ndl-literature-20261125-015"
+        },
+        {
+          "insect_id": "species-20170",
+          "normalized_plant": "ヤマエンゴサク",
+          "count": 2,
+          "plant_names": "ヤマエンゴサク",
+          "record_ids": "hostplant-004757 | host-ndl-literature-20261125-016"
+        },
+        {
+          "insect_id": "species-20183",
+          "normalized_plant": "カラスザンショウ",
+          "count": 2,
+          "plant_names": "カラスザンショウ",
+          "record_ids": "hostplant-004923 | host-society-journals-20261124-025"
+        },
+        {
+          "insect_id": "species-20190",
+          "normalized_plant": "コクサギ",
+          "count": 2,
+          "plant_names": "コクサギ",
+          "record_ids": "hostplant-005008 | host-shirouzu-audit-20261125-010"
         },
         {
           "insect_id": "species-20215",
@@ -3000,11 +3182,123 @@
           "record_ids": "hostplant-005215 | hostplant-913438"
         },
         {
+          "insect_id": "species-20248",
+          "normalized_plant": "アベマキ",
+          "count": 2,
+          "plant_names": "アベマキ",
+          "record_ids": "hostplant-005407 | host-shirouzu-audit-20261125-103"
+        },
+        {
+          "insect_id": "species-20248",
+          "normalized_plant": "アラカシ",
+          "count": 2,
+          "plant_names": "アラカシ",
+          "record_ids": "hostplant-005408 | host-shirouzu-audit-20261125-104"
+        },
+        {
+          "insect_id": "species-20283",
+          "normalized_plant": "モクタチバナ",
+          "count": 2,
+          "plant_names": "モクタチバナ",
+          "record_ids": "hostplant-005739 | host-ndl-literature-20261125-013"
+        },
+        {
+          "insect_id": "species-20283",
+          "normalized_plant": "シマイズセンリョウ",
+          "count": 2,
+          "plant_names": "シマイズセンリョウ",
+          "record_ids": "hostplant-005743 | host-ndl-literature-20261125-014"
+        },
+        {
+          "insect_id": "species-20317",
+          "normalized_plant": "イワダレソウ",
+          "count": 2,
+          "plant_names": "イワダレソウ",
+          "record_ids": "hostplant-006013 | host-ndl-literature-20261125-012"
+        },
+        {
+          "insect_id": "species-20379",
+          "normalized_plant": "アシ",
+          "count": 2,
+          "plant_names": "アシ",
+          "record_ids": "hostplant-006214 | host-society-journals-20261124-033"
+        },
+        {
           "insect_id": "species-20393",
           "normalized_plant": "トウワタ",
           "count": 2,
           "plant_names": "トウワタ",
           "record_ids": "hostplant-006254 | hostplant-913483"
+        },
+        {
+          "insect_id": "species-H036",
+          "normalized_plant": "ボタンヅル",
+          "count": 2,
+          "plant_names": "ボタンヅル",
+          "record_ids": "hostplant-006419 | hostplant-900256"
+        },
+        {
+          "insect_id": "species-H354",
+          "normalized_plant": "クズ",
+          "count": 2,
+          "plant_names": "クズ",
+          "record_ids": "hostplant-006824 | host-literature2-20261201-164"
+        },
+        {
+          "insect_id": "species-H359",
+          "normalized_plant": "インゲンマメ",
+          "count": 2,
+          "plant_names": "インゲンマメ",
+          "record_ids": "hostplant-006841 | host-watanabe-1986-seed-beetles-h359-ingenmame"
+        },
+        {
+          "insect_id": "species-H360",
+          "normalized_plant": "イタチハギ",
+          "count": 2,
+          "plant_names": "イタチハギ",
+          "record_ids": "hostplant-006842 | host-tuda-et-al-2001-amorpha-h360-itachihagi"
+        },
+        {
+          "insect_id": "species-H363",
+          "normalized_plant": "ヤマハギ",
+          "count": 2,
+          "plant_names": "ヤマハギ",
+          "record_ids": "hostplant-006845 | host-watanabe-1986-seed-beetles-h363-yamahagi"
+        },
+        {
+          "insect_id": "species-H369",
+          "normalized_plant": "ヤブツルアズキ",
+          "count": 2,
+          "plant_names": "ヤブツルアズキ",
+          "record_ids": "hostplant-006853 | host-shinoda-1991-h369-yabutsuruazuki"
+        },
+        {
+          "insect_id": "species-H369",
+          "normalized_plant": "ノアズキ",
+          "count": 2,
+          "plant_names": "ノアズキ",
+          "record_ids": "hostplant-006854 | host-shinoda-1991-h369-noazuki"
+        },
+        {
+          "insect_id": "species-H372",
+          "normalized_plant": "サイカチ",
+          "count": 2,
+          "plant_names": "サイカチ",
+          "record_ids": "hostplant-006857 | host-watanabe-1986-seed-beetles-h372-saikachi"
+        },
+        {
+          "insect_id": "species-H377",
+          "normalized_plant": "エンドウ",
+          "count": 2,
+          "plant_names": "エンドウ",
+          "record_ids": "hostplant-006864 | host-watanabe-1986-seed-beetles-h377-endo"
+        },
+        {
+          "insect_id": "species-H378",
+          "normalized_plant": "ソラマメ",
+          "count": 2,
+          "plant_names": "ソラマメ",
+          "record_ids": "hostplant-006865 | host-watanabe-1986-seed-beetles-h378-soramame"
         },
         {
           "insect_id": "species-H445",
@@ -3019,6 +3313,13 @@
           "count": 2,
           "plant_names": "ケイトウ",
           "record_ids": "hostplant-006918 | hostplant-900155"
+        },
+        {
+          "insect_id": "species-H461",
+          "normalized_plant": "ボタンヅル",
+          "count": 2,
+          "plant_names": "ボタンヅル",
+          "record_ids": "hostplant-006926 | hostplant-900171"
         },
         {
           "insect_id": "species-H467",
@@ -3084,6 +3385,41 @@
           "record_ids": "hostplant-007243 | hostplant-hhb-audit-20260712-0002"
         },
         {
+          "insect_id": "species-H628",
+          "normalized_plant": "クロヅル",
+          "count": 2,
+          "plant_names": "クロヅル",
+          "record_ids": "hostplant-007248 | hostplant-hhb-audit-20260712-0003"
+        },
+        {
+          "insect_id": "species-H630",
+          "normalized_plant": "マサキ",
+          "count": 2,
+          "plant_names": "マサキ",
+          "record_ids": "hostplant-007251 | host-hasegawa-kino-1997-zeugophora-h630-masaki"
+        },
+        {
+          "insect_id": "species-H303",
+          "normalized_plant": "ウリ類",
+          "count": 2,
+          "plant_names": "ウリ類",
+          "record_ids": "hostplant-007334 | hostplant-hhb-audit-20260712-0125"
+        },
+        {
+          "insect_id": "species-H304",
+          "normalized_plant": "ウリ類",
+          "count": 2,
+          "plant_names": "ウリ類",
+          "record_ids": "hostplant-007336 | hostplant-hhb-audit-20260712-0126"
+        },
+        {
+          "insect_id": "species-H305",
+          "normalized_plant": "ウリ類",
+          "count": 2,
+          "plant_names": "ウリ類",
+          "record_ids": "hostplant-007338 | hostplant-hhb-audit-20260712-0127"
+        },
+        {
           "insect_id": "species-3926",
           "normalized_plant": "カツラ",
           "count": 2,
@@ -3112,6 +3448,13 @@
           "record_ids": "hostplant-900004 | hostplant-hhb-audit-20260712-0009"
         },
         {
+          "insect_id": "species-2066",
+          "normalized_plant": "チマキザサ",
+          "count": 2,
+          "plant_names": "チマキザサ",
+          "record_ids": "hostplant-900066 | host-ndl-literature-20261125-037"
+        },
+        {
           "insect_id": "species-H470",
           "normalized_plant": "メダケ",
           "count": 2,
@@ -3131,6 +3474,13 @@
           "count": 2,
           "plant_names": "ヨメナ",
           "record_ids": "hostplant-900116 | hostplant-hhb-audit-20260712-0108"
+        },
+        {
+          "insect_id": "species-H040",
+          "normalized_plant": "アザミ類",
+          "count": 2,
+          "plant_names": "アザミ類",
+          "record_ids": "hostplant-900261 | hostplant-hhb-audit-20260712-0104"
         },
         {
           "insect_id": "species-H074",
@@ -3159,6 +3509,13 @@
           "count": 2,
           "plant_names": "コバノトネリコ",
           "record_ids": "hostplant-900319 | hostplant-hhb-audit-20260712-0099"
+        },
+        {
+          "insect_id": "species-H113",
+          "normalized_plant": "ギボウシ類",
+          "count": 2,
+          "plant_names": "ギボウシ類",
+          "record_ids": "hostplant-900336 | hostplant-hhb-audit-20260712-0094"
         },
         {
           "insect_id": "species-H113",
@@ -3343,13 +3700,6 @@
           "record_ids": "hostplant-900883 | hostplant-hhb-audit-20260712-0022"
         },
         {
-          "insect_id": "species-H530",
-          "normalized_plant": "ヒルガオ",
-          "count": 2,
-          "plant_names": "ヒルガオ",
-          "record_ids": "hostplant-900884 | hostplant-hhb-audit-20260712-0023"
-        },
-        {
           "insect_id": "species-H492",
           "normalized_plant": "ツバキ",
           "count": 2,
@@ -3488,27 +3838,6 @@
           "count": 2,
           "plant_names": "ヤブニッケイ",
           "record_ids": "hostplant-901773 | hostplant-912800"
-        },
-        {
-          "insect_id": "species-1001",
-          "normalized_plant": "オオムラサキシキブ",
-          "count": 2,
-          "plant_names": "オオムラサキシキブ",
-          "record_ids": "hostplant-901782 | hostplant-912804"
-        },
-        {
-          "insect_id": "species-1012",
-          "normalized_plant": "ブドウ",
-          "count": 2,
-          "plant_names": "ブドウ",
-          "record_ids": "hostplant-901787 | hostplant-912806"
-        },
-        {
-          "insect_id": "species-1012",
-          "normalized_plant": "ヨモギ",
-          "count": 2,
-          "plant_names": "ヨモギ",
-          "record_ids": "hostplant-901789 | hostplant-912807"
         },
         {
           "insect_id": "species-0906",
@@ -3910,6 +4239,209 @@
           "record_ids": "hostplant-902166 | hostplant-913123"
         },
         {
+          "insect_id": "species-23092",
+          "normalized_plant": "モミ",
+          "count": 2,
+          "plant_names": "モミ",
+          "record_ids": "hostplant-902172 | host-literature2-20261201-197"
+        },
+        {
+          "insect_id": "species-21565",
+          "normalized_plant": "アカマツ",
+          "count": 2,
+          "plant_names": "アカマツ",
+          "record_ids": "hostplant-902178 | host-literature2-20261201-199"
+        },
+        {
+          "insect_id": "species-21541",
+          "normalized_plant": "ビワ",
+          "count": 2,
+          "plant_names": "ビワ",
+          "record_ids": "hostplant-902185 | host-literature2-20261201-276"
+        },
+        {
+          "insect_id": "species-21098",
+          "normalized_plant": "イヌシデ",
+          "count": 2,
+          "plant_names": "イヌシデ",
+          "record_ids": "hostplant-902195 | host-literature2-20261201-248"
+        },
+        {
+          "insect_id": "species-21100",
+          "normalized_plant": "イヌマキ",
+          "count": 2,
+          "plant_names": "イヌマキ",
+          "record_ids": "hostplant-902233 | host-literature2-20261201-249"
+        },
+        {
+          "insect_id": "species-21551",
+          "normalized_plant": "クヌギ",
+          "count": 2,
+          "plant_names": "クヌギ",
+          "record_ids": "hostplant-902236 | host-literature2-20261201-193"
+        },
+        {
+          "insect_id": "species-23100",
+          "normalized_plant": "オニノゲシ",
+          "count": 2,
+          "plant_names": "オニノゲシ",
+          "record_ids": "hostplant-902278 | host-literature2-20261201-242"
+        },
+        {
+          "insect_id": "species-23100",
+          "normalized_plant": "ノゲシ",
+          "count": 2,
+          "plant_names": "ノゲシ",
+          "record_ids": "hostplant-902281 | host-literature2-20261201-243"
+        },
+        {
+          "insect_id": "species-23106",
+          "normalized_plant": "コウゾリナ",
+          "count": 2,
+          "plant_names": "コウゾリナ",
+          "record_ids": "hostplant-902294 | host-literature2-20261201-245"
+        },
+        {
+          "insect_id": "species-21411",
+          "normalized_plant": "ゴンズイ",
+          "count": 2,
+          "plant_names": "ゴンズイ",
+          "record_ids": "hostplant-902298 | host-literature2-20261201-231"
+        },
+        {
+          "insect_id": "species-21411",
+          "normalized_plant": "ミツバウツギ",
+          "count": 2,
+          "plant_names": "ミツバウツギ",
+          "record_ids": "hostplant-902299 | host-literature2-20261201-232"
+        },
+        {
+          "insect_id": "species-21326",
+          "normalized_plant": "アオキ",
+          "count": 2,
+          "plant_names": "アオキ",
+          "record_ids": "hostplant-902324 | host-literature2-20261201-224"
+        },
+        {
+          "insect_id": "species-21410",
+          "normalized_plant": "ツリフネソウ",
+          "count": 2,
+          "plant_names": "ツリフネソウ",
+          "record_ids": "hostplant-902353 | host-matsumoto2001-ins-10"
+        },
+        {
+          "insect_id": "species-21401",
+          "normalized_plant": "ツリフネソウ",
+          "count": 2,
+          "plant_names": "ツリフネソウ",
+          "record_ids": "hostplant-902361 | host-matsumoto2001-ins-9"
+        },
+        {
+          "insect_id": "species-21492",
+          "normalized_plant": "ワラビ",
+          "count": 2,
+          "plant_names": "ワラビ",
+          "record_ids": "hostplant-902442 | host-ndl-literature-20261125-005"
+        },
+        {
+          "insect_id": "species-21492",
+          "normalized_plant": "ガマズミ",
+          "count": 2,
+          "plant_names": "ガマズミ",
+          "record_ids": "hostplant-902443 | host-ndl-literature-20261125-004"
+        },
+        {
+          "insect_id": "species-21363",
+          "normalized_plant": "カクレミノ",
+          "count": 2,
+          "plant_names": "カクレミノ",
+          "record_ids": "hostplant-902456 | host-literature2-20261201-227"
+        },
+        {
+          "insect_id": "species-23132",
+          "normalized_plant": "スイカズラ",
+          "count": 2,
+          "plant_names": "スイカズラ",
+          "record_ids": "hostplant-902474 | host-literature2-20261201-239"
+        },
+        {
+          "insect_id": "species-21490",
+          "normalized_plant": "ヤブジラミ",
+          "count": 2,
+          "plant_names": "ヤブジラミ",
+          "record_ids": "hostplant-902520 | host-literature2-20261201-235"
+        },
+        {
+          "insect_id": "species-21295",
+          "normalized_plant": "ヨシ",
+          "count": 2,
+          "plant_names": "ヨシ",
+          "record_ids": "hostplant-902589 | host-literature2-20261201-220"
+        },
+        {
+          "insect_id": "species-21263",
+          "normalized_plant": "トベラ",
+          "count": 2,
+          "plant_names": "トベラ",
+          "record_ids": "hostplant-902616 | host-literature2-20261201-214"
+        },
+        {
+          "insect_id": "species-21263",
+          "normalized_plant": "ヌルデ",
+          "count": 2,
+          "plant_names": "ヌルデ",
+          "record_ids": "hostplant-902617 | host-literature2-20261201-211"
+        },
+        {
+          "insect_id": "species-21263",
+          "normalized_plant": "タラノキ",
+          "count": 2,
+          "plant_names": "タラノキ",
+          "record_ids": "hostplant-902618 | host-literature2-20261201-213"
+        },
+        {
+          "insect_id": "species-21200",
+          "normalized_plant": "クヌギ",
+          "count": 2,
+          "plant_names": "クヌギ",
+          "record_ids": "hostplant-902647 | host-literature2-20261201-266"
+        },
+        {
+          "insect_id": "species-23140",
+          "normalized_plant": "ヤブタバコ",
+          "count": 2,
+          "plant_names": "ヤブタバコ",
+          "record_ids": "hostplant-902660 | host-literature2-20261201-256"
+        },
+        {
+          "insect_id": "species-20982",
+          "normalized_plant": "エゴノキ",
+          "count": 2,
+          "plant_names": "エゴノキ",
+          "record_ids": "hostplant-902669 | host-literature2-20261201-258"
+        },
+        {
+          "insect_id": "species-21011",
+          "normalized_plant": "タブノキ",
+          "count": 2,
+          "plant_names": "タブノキ",
+          "record_ids": "hostplant-902679 | host-literature2-20261201-263"
+        },
+        {
+          "insect_id": "species-21007",
+          "normalized_plant": "コナラ",
+          "count": 2,
+          "plant_names": "コナラ",
+          "record_ids": "hostplant-902684 | host-literature2-20261201-260"
+        },
+        {
+          "insect_id": "species-21007",
+          "normalized_plant": "ミズナラ",
+          "count": 2,
+          "plant_names": "ミズナラ",
+          "record_ids": "hostplant-902685 | host-literature2-20261201-259"
+        },
+        {
           "insect_id": "species-3979",
           "normalized_plant": "フジ",
           "count": 2,
@@ -3917,11 +4449,11 @@
           "record_ids": "hostplant-903473 | hostplant-SMGHOSTAUDIT-20260712-Z1-0010"
         },
         {
-          "insect_id": "species-21591",
-          "normalized_plant": "モチノキ",
+          "insect_id": "species-3781",
+          "normalized_plant": "ヒサカキ",
           "count": 2,
-          "plant_names": "モチノキ",
-          "record_ids": "hostplant-904026 | hostplant-PDFAUDIT-20260710-0031"
+          "plant_names": "ヒサカキ",
+          "record_ids": "hostplant-903919 | host-literature2-20261201-091"
         },
         {
           "insect_id": "species-6111",
@@ -3959,18 +4491,18 @@
           "record_ids": "hostplant-905436 | hostplant-909510-split"
         },
         {
-          "insect_id": "species-5786",
-          "normalized_plant": "ヤナギ類",
+          "insect_id": "species-3207",
+          "normalized_plant": "ネザサ類",
           "count": 2,
-          "plant_names": "ヤナギ類",
-          "record_ids": "hostplant-905437 | hostplant-909416"
+          "plant_names": "ネザサ類",
+          "record_ids": "hostplant-905866 | host-literature-20261124-006"
         },
         {
-          "insect_id": "species-5786",
-          "normalized_plant": "サクラ類",
+          "insect_id": "species-23073",
+          "normalized_plant": "ハリエンジュ",
           "count": 2,
-          "plant_names": "サクラ類",
-          "record_ids": "hostplant-905438 | hostplant-909412"
+          "plant_names": "ハリエンジュ",
+          "record_ids": "hostplant-905867 | host-literature-20261201-046"
         },
         {
           "insect_id": "species-3505",
@@ -3999,6 +4531,13 @@
           "count": 2,
           "plant_names": "コナラ",
           "record_ids": "hostplant-905979 | hostplant-912696"
+        },
+        {
+          "insect_id": "species-3790",
+          "normalized_plant": "フジマメ",
+          "count": 2,
+          "plant_names": "フジマメ",
+          "record_ids": "hostplant-905982 | host-guide-audit-20261204-z1-bizia-lablab"
         },
         {
           "insect_id": "species-1568",
@@ -4050,13 +4589,6 @@
           "record_ids": "hostplant-906041 | hostplant-912688"
         },
         {
-          "insect_id": "species-0833",
-          "normalized_plant": "タムラソウ",
-          "count": 2,
-          "plant_names": "タムラソウ",
-          "record_ids": "hostplant-906043 | hostplant-912686"
-        },
-        {
           "insect_id": "species-4967",
           "normalized_plant": "ヤマハギ",
           "count": 2,
@@ -4085,11 +4617,25 @@
           "record_ids": "hostplant-906698 | hostplant-H3-0070"
         },
         {
+          "insect_id": "species-4527",
+          "normalized_plant": "ナガミボチョウジ",
+          "count": 2,
+          "plant_names": "ナガミボチョウジ",
+          "record_ids": "hostplant-906716 | host-literature-20261124-018"
+        },
+        {
           "insect_id": "species-1541",
           "normalized_plant": "タチスズメノヒエ",
           "count": 2,
           "plant_names": "タチスズメノヒエ",
           "record_ids": "hostplant-906727 | hostplant-913126"
+        },
+        {
+          "insect_id": "species-0080",
+          "normalized_plant": "カマツカ",
+          "count": 2,
+          "plant_names": "カマツカ",
+          "record_ids": "hostplant-907295 | host-regional-yagi-2017-kyushu-leafminers-0080-field"
         },
         {
           "insect_id": "species-0852",
@@ -4141,11 +4687,32 @@
           "record_ids": "hostplant-907487 | hostplant-912577"
         },
         {
+          "insect_id": "species-0078",
+          "normalized_plant": "ウラジロノキ",
+          "count": 2,
+          "plant_names": "ウラジロノキ",
+          "record_ids": "hostplant-907620 | host-regional-yagi-2017-kyushu-leafminers-0078-field"
+        },
+        {
+          "insect_id": "species-1393",
+          "normalized_plant": "ヤマモモ",
+          "count": 2,
+          "plant_names": "ヤマモモ",
+          "record_ids": "hostplant-907723 | host-regional-yagi-et-al-2018-osumi-1393-field"
+        },
+        {
           "insect_id": "species-0774",
           "normalized_plant": "マルバアサガオ",
           "count": 2,
           "plant_names": "マルバアサガオ",
           "record_ids": "hostplant-907963 | hostplant-912648"
+        },
+        {
+          "insect_id": "species-0788",
+          "normalized_plant": "サルトリイバラ",
+          "count": 2,
+          "plant_names": "サルトリイバラ",
+          "record_ids": "hostplant-907989 | host-regional-yagi-et-al-2018-osumi-0788-field"
         },
         {
           "insect_id": "species-0814",
@@ -4183,6 +4750,48 @@
           "record_ids": "hostplant-908399 | hostplant-913427"
         },
         {
+          "insect_id": "species-2310",
+          "normalized_plant": "リュウキュウハリギリ",
+          "count": 2,
+          "plant_names": "リュウキュウハリギリ",
+          "record_ids": "hostplant-908462 | host-literature-recheck-20261125-008"
+        },
+        {
+          "insect_id": "species-3592",
+          "normalized_plant": "イスノキ",
+          "count": 2,
+          "plant_names": "イスノキ",
+          "record_ids": "hostplant-B1B6-0236 | hostplant-PDFAUDIT-20260710-0023"
+        },
+        {
+          "insect_id": "species-3674",
+          "normalized_plant": "キブシ",
+          "count": 2,
+          "plant_names": "キブシ",
+          "record_ids": "hostplant-B1B6-0344 | host-flower-moths-audit-234-002"
+        },
+        {
+          "insect_id": "species-3708",
+          "normalized_plant": "マユミ",
+          "count": 2,
+          "plant_names": "マユミ",
+          "record_ids": "hostplant-B1B6-0435 | host-flower-moths-audit-248-007"
+        },
+        {
+          "insect_id": "species-3708",
+          "normalized_plant": "フジ",
+          "count": 2,
+          "plant_names": "フジ",
+          "record_ids": "hostplant-B1B6-0436 | host-flower-moths-audit-248-008"
+        },
+        {
+          "insect_id": "species-3809",
+          "normalized_plant": "クロガネモチ",
+          "count": 2,
+          "plant_names": "クロガネモチ",
+          "record_ids": "hostplant-B1B6-0696 | hostplant-PDFAUDIT-20260710-0032"
+        },
+        {
           "insect_id": "species-3874",
           "normalized_plant": "ブナ",
           "count": 2,
@@ -4218,13 +4827,6 @@
           "record_ids": "record-007776 | hostplant-913308"
         },
         {
-          "insect_id": "species-6028",
-          "normalized_plant": "トチノキ",
-          "count": 2,
-          "plant_names": "トチノキ",
-          "record_ids": "record-007795 | hostplant-909495"
-        },
-        {
           "insect_id": "species-6033",
           "normalized_plant": "広葉樹",
           "count": 2,
@@ -4244,13 +4846,6 @@
           "count": 2,
           "plant_names": "ポプラ",
           "record_ids": "record-007812 | hostplant-909510"
-        },
-        {
-          "insect_id": "species-6047",
-          "normalized_plant": "サザンカ",
-          "count": 2,
-          "plant_names": "サザンカ",
-          "record_ids": "record-007830 | hostplant-909523"
         },
         {
           "insect_id": "species-6057",
@@ -4687,6 +5282,76 @@
           "record_ids": "hostplant-913341 | hostplant-PDFAUDIT-20260710-0052"
         },
         {
+          "insect_id": "species-1907",
+          "normalized_plant": "ヤマモモ",
+          "count": 2,
+          "plant_names": "ヤマモモ",
+          "record_ids": "hostplant-H3-0028 | host-regional-yagi-et-al-2018-osumi-1907-field"
+        },
+        {
+          "insect_id": "species-2009",
+          "normalized_plant": "アズキナシ",
+          "count": 2,
+          "plant_names": "アズキナシ",
+          "record_ids": "hostplant-H3-0221 | host-ndl-literature-20261125-032"
+        },
+        {
+          "insect_id": "species-2030",
+          "normalized_plant": "シナノキ",
+          "count": 2,
+          "plant_names": "シナノキ",
+          "record_ids": "hostplant-H3-0274 | host-ndl-literature-20261125-031"
+        },
+        {
+          "insect_id": "species-2004",
+          "normalized_plant": "エゾノシロバナシモツケ",
+          "count": 2,
+          "plant_names": "エゾノシロバナシモツケ",
+          "record_ids": "hostplant-H3-0286 | host-ndl-literature-20261125-030"
+        },
+        {
+          "insect_id": "species-2050",
+          "normalized_plant": "ハンゴンソウ",
+          "count": 2,
+          "plant_names": "ハンゴンソウ",
+          "record_ids": "hostplant-H3-0323 | host-ndl-literature-20261125-033"
+        },
+        {
+          "insect_id": "species-2050",
+          "normalized_plant": "ヨブスマソウ",
+          "count": 2,
+          "plant_names": "ヨブスマソウ",
+          "record_ids": "hostplant-H3-0324 | host-ndl-literature-20261125-034"
+        },
+        {
+          "insect_id": "species-2050",
+          "normalized_plant": "ゴボウ",
+          "count": 2,
+          "plant_names": "ゴボウ",
+          "record_ids": "hostplant-H3-0325 | host-ndl-literature-20261125-035"
+        },
+        {
+          "insect_id": "species-2053",
+          "normalized_plant": "ナガボノシロワレモコウ",
+          "count": 2,
+          "plant_names": "ナガボノシロワレモコウ",
+          "record_ids": "hostplant-H3-0334 | host-ndl-literature-20261125-036"
+        },
+        {
+          "insect_id": "species-22712",
+          "normalized_plant": "ヒメリンゴ",
+          "count": 2,
+          "plant_names": "ヒメリンゴ",
+          "record_ids": "hostplant-kamikiri-audit-20260625-0105 | host-ndl-literature-20261125-019"
+        },
+        {
+          "insect_id": "species-20654",
+          "normalized_plant": "ヌマガヤ",
+          "count": 2,
+          "plant_names": "ヌマガヤ",
+          "record_ids": "hostplant-PDFAUDIT-20260710-0059 | host-jhj188-20654-numagaya"
+        },
+        {
           "insect_id": "species-SC306",
           "normalized_plant": "モリシマアカシア",
           "count": 2,
@@ -4699,6 +5364,41 @@
           "count": 2,
           "plant_names": "ヌマミズキ",
           "record_ids": "hostplant-SC-N64-COMP-02 | hostplant-SC-N81-COMP-17"
+        },
+        {
+          "insect_id": "species-0351",
+          "normalized_plant": "ヨモギ",
+          "count": 2,
+          "plant_names": "ヨモギ",
+          "record_ids": "hostplant-ZUKAN4-P086155-0011 | host-regional-yagi-et-al-2018-osumi-0351-field"
+        },
+        {
+          "insect_id": "species-0375",
+          "normalized_plant": "ゴンズイ",
+          "count": 2,
+          "plant_names": "ゴンズイ",
+          "record_ids": "hostplant-ZUKAN4-P086155-0049 | host-regional-yagi-2017-kyushu-leafminers-0375-field"
+        },
+        {
+          "insect_id": "species-0465",
+          "normalized_plant": "アカガシ",
+          "count": 2,
+          "plant_names": "アカガシ",
+          "record_ids": "hostplant-ZUKAN4-P086155-0209 | host-literature2-20261201-053"
+        },
+        {
+          "insect_id": "species-0465",
+          "normalized_plant": "アラカシ",
+          "count": 2,
+          "plant_names": "アラカシ",
+          "record_ids": "hostplant-ZUKAN4-P086155-0210 | host-literature2-20261201-054"
+        },
+        {
+          "insect_id": "species-0590",
+          "normalized_plant": "ネズミモチ",
+          "count": 2,
+          "plant_names": "ネズミモチ",
+          "record_ids": "hostplant-ZUKAN4-P086155-0405 | host-literature2-20261201-041"
         },
         {
           "insect_id": "species-22988",
@@ -4727,6 +5427,76 @@
           "count": 2,
           "plant_names": "トチノキ",
           "record_ids": "host-kamikiri-comprehensive-774fe2641261cb | host-kamikiri-comprehensive-86e07cd6544fdb"
+        },
+        {
+          "insect_id": "species-20307",
+          "normalized_plant": "ゼニバアオイ",
+          "count": 2,
+          "plant_names": "ゼニバアオイ",
+          "record_ids": "host-society-journals-20261124-019 | host-society-journals-20261124-020"
+        },
+        {
+          "insect_id": "species-20183",
+          "normalized_plant": "ヤナギ属",
+          "count": 2,
+          "plant_names": "ヤナギ属",
+          "record_ids": "host-society-journals-20261124-026 | host-society-journals-20261124-027"
+        },
+        {
+          "insect_id": "species-20357",
+          "normalized_plant": "ヤナギ属",
+          "count": 2,
+          "plant_names": "ヤナギ属",
+          "record_ids": "host-society-journals-20261124-034 | host-society-journals-20261124-035"
+        },
+        {
+          "insect_id": "species-20307",
+          "normalized_plant": "オオオナモミ",
+          "count": 2,
+          "plant_names": "オオオナモミ",
+          "record_ids": "host-literature-recheck-20261125-005 | host-literature-recheck-20261125-006"
+        },
+        {
+          "insect_id": "species-10095",
+          "normalized_plant": "クスノハカエデ",
+          "count": 2,
+          "plant_names": "クスノハカエデ",
+          "record_ids": "host-literature2-20261201-139 | host-literature2-20261201-140"
+        },
+        {
+          "insect_id": "species-23279",
+          "normalized_plant": "クヌギ",
+          "count": 2,
+          "plant_names": "クヌギ",
+          "record_ids": "host-literature2-20261201-173 | host-literature2-20261201-271"
+        },
+        {
+          "insect_id": "species-23274",
+          "normalized_plant": "ブタナ",
+          "count": 2,
+          "plant_names": "ブタナ",
+          "record_ids": "host-literature2-20261201-179 | host-literature2-20261201-210"
+        },
+        {
+          "insect_id": "species-23277",
+          "normalized_plant": "マダケ",
+          "count": 2,
+          "plant_names": "マダケ",
+          "record_ids": "host-literature2-20261201-180 | host-literature2-20261201-250"
+        },
+        {
+          "insect_id": "species-21297",
+          "normalized_plant": "アズマネザサ",
+          "count": 2,
+          "plant_names": "アズマネザサ",
+          "record_ids": "host-literature2-20261201-221 | host-matsumoto2001-ins-3"
+        },
+        {
+          "insect_id": "species-H032",
+          "normalized_plant": "トウネズミモチ",
+          "count": 2,
+          "plant_names": "トウネズミモチ",
+          "record_ids": "host-inoue-shinkaji-1989-hosts-h032-tonezumimochi | host-inoue-shinkaji-1989-hosts-h032-tonezumimochi-field"
         }
       ],
       "duplicate_record_ids": [],
@@ -4745,13 +5515,6 @@
           "content": "8月下旬〜9月",
           "count": 2,
           "record_ids": "note-1002083 | note-KIRIGA-EMERGENCE-018"
-        },
-        {
-          "insect_id": "species-6032",
-          "note_type": "出現時期",
-          "content": "11〜12月",
-          "count": 2,
-          "record_ids": "note-1002090 | note-KIRIGA-EMERGENCE-029"
         },
         {
           "insect_id": "species-H001",
@@ -4919,51 +5682,6 @@
     },
     "invalid_plant_names": [
       {
-        "plant_name": "Molinia japonica",
-        "normalized": "Molinia japonica",
-        "normalized_would_show": "no",
-        "count": 3,
-        "sample_record_id": "hostplant-905913",
-        "sample_insect_id": "species-1544",
-        "reference": "中村正直 (1993)"
-      },
-      {
-        "plant_name": "Spiraea nipponica",
-        "normalized": "Spiraea nipponica",
-        "normalized_would_show": "no",
-        "count": 3,
-        "sample_record_id": "hostplant-905946",
-        "sample_insect_id": "species-5397",
-        "reference": "杉繁郎 (1982)"
-      },
-      {
-        "plant_name": "Astragalus",
-        "normalized": "Astragalus",
-        "normalized_would_show": "no",
-        "count": 2,
-        "sample_record_id": "hostplant-901346",
-        "sample_insect_id": "species-5427",
-        "reference": "日本産蛾類標準図鑑2"
-      },
-      {
-        "plant_name": "Vicia",
-        "normalized": "Vicia",
-        "normalized_would_show": "no",
-        "count": 2,
-        "sample_record_id": "hostplant-901424",
-        "sample_insect_id": "species-5425",
-        "reference": "日本産蛾類標準図鑑2"
-      },
-      {
-        "plant_name": "Pasania glabra",
-        "normalized": "Pasania glabra",
-        "normalized_would_show": "no",
-        "count": 2,
-        "sample_record_id": "hostplant-906016",
-        "sample_insect_id": "species-6147",
-        "reference": "西尾規孝 (1987)"
-      },
-      {
         "plant_name": "綿",
         "normalized": "綿",
         "normalized_would_show": "no",
@@ -5018,256 +5736,31 @@
         "reference": "日本産蛾類標準図鑑2"
       },
       {
-        "plant_name": "Larix leptolepis",
-        "normalized": "Larix leptolepis",
+        "plant_name": "Vicia",
+        "normalized": "Vicia",
         "normalized_would_show": "no",
         "count": 1,
-        "sample_record_id": "hostplant-905909",
-        "sample_insect_id": "species-5795",
-        "reference": "中村正直 (1984)"
+        "sample_record_id": "hostplant-901424",
+        "sample_insect_id": "species-5425",
+        "reference": "日本産蛾類標準図鑑2"
       },
       {
-        "plant_name": "Boehmeria nipononivea",
-        "normalized": "Boehmeria nipononivea",
+        "plant_name": "Astragalus",
+        "normalized": "Astragalus",
         "normalized_would_show": "no",
         "count": 1,
-        "sample_record_id": "hostplant-905919",
-        "sample_insect_id": "species-5552",
-        "reference": "村瀬 (1997)"
+        "sample_record_id": "hostplant-901425",
+        "sample_insect_id": "species-5425",
+        "reference": "日本産蛾類標準図鑑2"
       },
       {
-        "plant_name": "Actinidia arguta",
-        "normalized": "Actinidia arguta",
+        "plant_name": "Spiraea nipponica",
+        "normalized": "Spiraea nipponica",
         "normalized_would_show": "no",
         "count": 1,
-        "sample_record_id": "hostplant-905925",
-        "sample_insect_id": "species-5749",
-        "reference": "松浦 (1997)"
-      },
-      {
-        "plant_name": "Scaevola taccata",
-        "normalized": "Scaevola taccata",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905927",
-        "sample_insect_id": "species-3391",
-        "reference": "富永智, 杉繁郎 (1998)"
-      },
-      {
-        "plant_name": "Cayratia japonica",
-        "normalized": "Cayratia japonica",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905935",
-        "sample_insect_id": "species-3364",
-        "reference": "井上寛,山中浩 (1999)"
-      },
-      {
-        "plant_name": "Nerium indicum",
-        "normalized": "Nerium indicum",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905948",
-        "sample_insect_id": "species-3346",
-        "reference": "中村正直 (1982)"
-      },
-      {
-        "plant_name": "Desmodium oryphyllum",
-        "normalized": "Desmodium oryphyllum",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905971",
-        "sample_insect_id": "species-5211",
-        "reference": "中村正直 (1984)"
-      },
-      {
-        "plant_name": "Symplocos paniculata",
-        "normalized": "Symplocos paniculata",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905977",
-        "sample_insect_id": "species-1566",
-        "reference": "渡辺一雄 (1984)"
-      },
-      {
-        "plant_name": "Meliosma tenuis",
-        "normalized": "Meliosma tenuis",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905992",
-        "sample_insect_id": "species-5217",
-        "reference": "山本義丸 (1985)"
-      },
-      {
-        "plant_name": "Agrostis alba",
-        "normalized": "Agrostis alba",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905993",
-        "sample_insect_id": "species-20763",
-        "reference": "小木広行 (1986)"
-      },
-      {
-        "plant_name": "Hypericum erectus",
-        "normalized": "Hypericum erectus",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-905996",
-        "sample_insect_id": "species-5920",
-        "reference": "小木広行 (1986)"
-      },
-      {
-        "plant_name": "Carex sp",
-        "normalized": "Carex sp",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906012",
-        "sample_insect_id": "species-4694",
-        "reference": "工藤広悦 (1986)"
-      },
-      {
-        "plant_name": "Salix serissaefolia",
-        "normalized": "Salix serissaefolia",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906013",
-        "sample_insect_id": "species-4928",
-        "reference": "西尾規孝 (1986)"
-      },
-      {
-        "plant_name": "Abelia grandiflora",
-        "normalized": "Abelia grandiflora",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906014",
-        "sample_insect_id": "species-4485",
-        "reference": "野崎敦士, 宮田彬 (1986)"
-      },
-      {
-        "plant_name": "Villebrunea frutescens",
-        "normalized": "Villebrunea frutescens",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906015",
-        "sample_insect_id": "species-5171",
-        "reference": "野崎敦士 (1987)"
-      },
-      {
-        "plant_name": "Astragalus adsuergens",
-        "normalized": "Astragalus adsuergens",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906018",
-        "sample_insect_id": "species-20642",
-        "reference": "中村正直, 山本光人 (1987)"
-      },
-      {
-        "plant_name": "Albizzia julibrissin",
-        "normalized": "Albizzia julibrissin",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906020",
-        "sample_insect_id": "species-5442",
-        "reference": "中村正直 (1987)"
-      },
-      {
-        "plant_name": "Cephaloziella spinicaulis",
-        "normalized": "Cephaloziella spinicaulis",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906021",
-        "sample_insect_id": "species-2619",
-        "reference": "坂部元宏 (1987)"
-      },
-      {
-        "plant_name": "Hedysarum esculentum",
-        "normalized": "Hedysarum esculentum",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906025",
-        "sample_insect_id": "species-5426",
-        "reference": "中村正直, 山本光人 (1988)"
-      },
-      {
-        "plant_name": "Spiraea pinnatifida",
-        "normalized": "Spiraea pinnatifida",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906029",
-        "sample_insect_id": "species-6117",
-        "reference": "小木 (1988)"
-      },
-      {
-        "plant_name": "Microlepia marginata",
-        "normalized": "Microlepia marginata",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906031",
-        "sample_insect_id": "species-3389",
-        "reference": "吉安, 金野 (1988)"
-      },
-      {
-        "plant_name": "Anthriscus sylvestris",
-        "normalized": "Anthriscus sylvestris",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906037",
-        "sample_insect_id": "species-0841",
-        "reference": "藤沢勝利 (1989)"
-      },
-      {
-        "plant_name": "Asarum takanoi",
-        "normalized": "Asarum takanoi",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-906058",
-        "sample_insect_id": "species-5587",
-        "reference": "渡辺一雄 (1990)"
-      },
-      {
-        "plant_name": "Panicum crus",
-        "normalized": "Panicum crus",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-907315",
-        "sample_insect_id": "species-1544",
-        "reference": "中村正直 (1993)"
-      },
-      {
-        "plant_name": "Maesa montana",
-        "normalized": "Maesa montana",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-907316",
-        "sample_insect_id": "species-4419",
-        "reference": "富永智 (1998)"
-      },
-      {
-        "plant_name": "Typha angustifolia",
-        "normalized": "Typha angustifolia",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-907332",
-        "sample_insect_id": "species-4694",
-        "reference": "工藤広悦 (1986)"
-      },
-      {
-        "plant_name": "Scirpus mitsukurianum",
-        "normalized": "Scirpus mitsukurianum",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-907333",
-        "sample_insect_id": "species-4694",
-        "reference": "工藤広悦 (1986)"
-      },
-      {
-        "plant_name": "Lejeunea pallide",
-        "normalized": "Lejeunea pallide",
-        "normalized_would_show": "no",
-        "count": 1,
-        "sample_record_id": "hostplant-907335",
-        "sample_insect_id": "species-2619",
-        "reference": "坂部元宏 (1987)"
+        "sample_record_id": "hostplant-905964",
+        "sample_insect_id": "species-5404",
+        "reference": "大和田守,山本光人 (1983)"
       },
       {
         "plant_name": "Viburnum",
@@ -5349,6 +5842,15 @@
         "sample_record_id": "hostplant-hamakiga1-foreign-20260712-215-01",
         "sample_insect_id": "species-23154",
         "reference": "日本のハマキガ1"
+      },
+      {
+        "plant_name": "Cardamine pratensis",
+        "normalized": "Cardamine pratensis",
+        "normalized_would_show": "no",
+        "count": 1,
+        "sample_record_id": "host-guide-audit-20261125-007",
+        "sample_insect_id": "species-0728",
+        "reference": "日本産蛾類標準図鑑3"
       }
     ],
     "family_conflicts": [],
@@ -5362,20 +5864,36 @@
         "sample_record_id": "hostplant-902809"
       },
       {
-        "plant_family": "カエデ科",
-        "ends_with_ka": "yes",
-        "count": 9,
-        "sample_plant": "ヒナウチワ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-907745"
-      },
-      {
         "plant_family": "アオキ科",
         "ends_with_ka": "yes",
-        "count": 8,
+        "count": 10,
         "sample_plant": "アオキ",
         "sample_ylist_family": "",
         "sample_record_id": "hostplant-902324"
+      },
+      {
+        "plant_family": "多孔菌科",
+        "ends_with_ka": "yes",
+        "count": 8,
+        "sample_plant": "ツリガネタケ",
+        "sample_ylist_family": "",
+        "sample_record_id": "hostplant-000205"
+      },
+      {
+        "plant_family": "キシメジ科",
+        "ends_with_ka": "yes",
+        "count": 7,
+        "sample_plant": "シイタケ",
+        "sample_ylist_family": "",
+        "sample_record_id": "hostplant-000211"
+      },
+      {
+        "plant_family": "タマチョレイタケ科",
+        "ends_with_ka": "yes",
+        "count": 7,
+        "sample_plant": "カワラタケ",
+        "sample_ylist_family": "",
+        "sample_record_id": "hostplant-002971"
       },
       {
         "plant_family": "ワスレグサ科",
@@ -5386,12 +5904,20 @@
         "sample_record_id": "hostplant-903048"
       },
       {
-        "plant_family": "サルノコシカケ科",
+        "plant_family": "タコノキ科",
+        "ends_with_ka": "yes",
+        "count": 7,
+        "sample_plant": "タコノキ",
+        "sample_ylist_family": "",
+        "sample_record_id": "hostplant-907638"
+      },
+      {
+        "plant_family": "キジカクシ科",
         "ends_with_ka": "yes",
         "count": 6,
-        "sample_plant": "カワラタケ",
+        "sample_plant": "ジャノヒゲ",
         "sample_ylist_family": "",
-        "sample_record_id": "hostplant-002971"
+        "sample_record_id": "hostplant-902363"
       },
       {
         "plant_family": "セミ科",
@@ -5402,28 +5928,20 @@
         "sample_record_id": "hostplant-908161"
       },
       {
-        "plant_family": "多孔菌科",
+        "plant_family": "オオバヤドリギ科",
         "ends_with_ka": "yes",
-        "count": 4,
-        "sample_plant": "ツリガネタケ",
+        "count": 6,
+        "sample_plant": "マツグミ",
         "sample_ylist_family": "",
-        "sample_record_id": "hostplant-000205"
+        "sample_record_id": "hostplant-H3-0342"
       },
       {
-        "plant_family": "キシメジ科",
+        "plant_family": "ツゲモドキ科",
         "ends_with_ka": "yes",
         "count": 4,
-        "sample_plant": "シイタケ",
+        "sample_plant": "ツゲモドキ",
         "sample_ylist_family": "",
-        "sample_record_id": "hostplant-000211"
-      },
-      {
-        "plant_family": "キジカクシ科",
-        "ends_with_ka": "yes",
-        "count": 4,
-        "sample_plant": "ジャノヒゲ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-902363"
+        "sample_record_id": "hostplant-butterfly-audit-20260704-0001"
       },
       {
         "plant_family": "ショウブ科",
@@ -5434,30 +5952,6 @@
         "sample_record_id": "hostplant-SCHIZAPHIS-20260710-0001"
       },
       {
-        "plant_family": "キンボウゲ科",
-        "ends_with_ka": "yes",
-        "count": 4,
-        "sample_plant": "ヤエヤマセンニンソウ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-kamikiri-audit-20260625-0008"
-      },
-      {
-        "plant_family": "ツゲモドキ科",
-        "ends_with_ka": "yes",
-        "count": 3,
-        "sample_plant": "ツゲモドキ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-butterfly-audit-20260704-0001"
-      },
-      {
-        "plant_family": "キントラノオ科",
-        "ends_with_ka": "yes",
-        "count": 3,
-        "sample_plant": "コウシュンカズラ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-butterfly-audit-20260704-0011"
-      },
-      {
         "plant_family": "ヤマゴボウ科",
         "ends_with_ka": "yes",
         "count": 3,
@@ -5466,12 +5960,12 @@
         "sample_record_id": "hostplant-902782"
       },
       {
-        "plant_family": "タコノキ科",
+        "plant_family": "カエデ科",
         "ends_with_ka": "yes",
         "count": 3,
-        "sample_plant": "タコノキ",
+        "sample_plant": "ウラゲエンコウカエデ",
         "sample_ylist_family": "",
-        "sample_record_id": "hostplant-907638"
+        "sample_record_id": "hostplant-kamikiri-audit-20260625-0494"
       },
       {
         "plant_family": "センリョウ科",
@@ -5490,6 +5984,14 @@
         "sample_record_id": "host-kamikiri-shared-9cc92cad021d"
       },
       {
+        "plant_family": "キントラノオ科",
+        "ends_with_ka": "yes",
+        "count": 3,
+        "sample_plant": "コウシュンカズラ",
+        "sample_ylist_family": "",
+        "sample_record_id": "host-shirouzu-audit-20261125-078"
+      },
+      {
         "plant_family": "シナノキ科",
         "ends_with_ka": "yes",
         "count": 2,
@@ -5498,20 +6000,12 @@
         "sample_record_id": "hostplant-908521"
       },
       {
-        "plant_family": "，ナス科",
+        "plant_family": "ヘゴ科",
         "ends_with_ka": "yes",
         "count": 2,
-        "sample_plant": "タパコ",
+        "sample_plant": "ヒカゲヘゴ",
         "sample_ylist_family": "",
-        "sample_record_id": "hostplant-912945"
-      },
-      {
-        "plant_family": "ウロコゴケ綱",
-        "ends_with_ka": "no",
-        "count": 2,
-        "sample_plant": "ウニヤバネゴケ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-913347"
+        "sample_record_id": "hostplant-H3-0222"
       },
       {
         "plant_family": "ヤマグルマ科",
@@ -5530,20 +6024,20 @@
         "sample_record_id": "hostplant-SC-N64-COMP-02"
       },
       {
+        "plant_family": "ツルボラン科",
+        "ends_with_ka": "yes",
+        "count": 1,
+        "sample_plant": "ハマカンゾウ",
+        "sample_ylist_family": "",
+        "sample_record_id": "host-rostria56-a914"
+      },
+      {
         "plant_family": "ミズオアイ科",
         "ends_with_ka": "yes",
         "count": 1,
         "sample_plant": "ミズオアイ属",
         "sample_ylist_family": "",
         "sample_record_id": "host-B1B7-20251121002628-0489"
-      },
-      {
-        "plant_family": "イチャクソウ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "ベニバナイチャクソウ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-000159"
       },
       {
         "plant_family": "サルオガセ科",
@@ -5560,14 +6054,6 @@
         "sample_plant": "ムカデゴケ",
         "sample_ylist_family": "",
         "sample_record_id": "hostplant-003883"
-      },
-      {
-        "plant_family": "パンレイシ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "イヌパンレイシ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-004793"
       },
       {
         "plant_family": "ダイコンなどアブラナ科",
@@ -5594,6 +6080,14 @@
         "sample_record_id": "hostplant-901283"
       },
       {
+        "plant_family": "サルノコシカケ科",
+        "ends_with_ka": "yes",
+        "count": 1,
+        "sample_plant": "菌類のカワラタケ類",
+        "sample_ylist_family": "",
+        "sample_record_id": "hostplant-905543"
+      },
+      {
         "plant_family": "ハナゴケ科",
         "ends_with_ka": "yes",
         "count": 1,
@@ -5618,36 +6112,12 @@
         "sample_record_id": "hostplant-908513"
       },
       {
-        "plant_family": "サカキ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "ササキ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-B1B6-0464"
-      },
-      {
-        "plant_family": "アオギリ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "サキシマスオウノキ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-908705"
-      },
-      {
         "plant_family": "ガガイモ科",
         "ends_with_ka": "yes",
         "count": 1,
         "sample_plant": "カモメヅル類",
         "sample_ylist_family": "",
         "sample_record_id": "hostplant-909019"
-      },
-      {
-        "plant_family": "ウメパチソウ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "ウメパチソウ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-912668"
       },
       {
         "plant_family": "キゴケ科",
@@ -5664,22 +6134,6 @@
         "sample_plant": "ソメモノコメツブノボタン",
         "sample_ylist_family": "",
         "sample_record_id": "hostplant-H3-0082"
-      },
-      {
-        "plant_family": "ヘゴ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "ヒカゲヘゴ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-H3-0222"
-      },
-      {
-        "plant_family": "オオバヤドリギ科",
-        "ends_with_ka": "yes",
-        "count": 1,
-        "sample_plant": "マツグミ",
-        "sample_ylist_family": "",
-        "sample_record_id": "hostplant-H3-0342"
       },
       {
         "plant_family": "フタバガキ科",
@@ -5736,6 +6190,38 @@
         "sample_plant": "シュウカイドウ",
         "sample_ylist_family": "",
         "sample_record_id": "hostplant-SMGHOSTAUDIT-20260712-Z1-0005"
+      },
+      {
+        "plant_family": "ビャクブ科",
+        "ends_with_ka": "yes",
+        "count": 1,
+        "sample_plant": "ナベワリ",
+        "sample_ylist_family": "",
+        "sample_record_id": "host-literature-20261201-118"
+      },
+      {
+        "plant_family": "サカキ科",
+        "ends_with_ka": "yes",
+        "count": 1,
+        "sample_plant": "リュウキュウナガエサカキ",
+        "sample_ylist_family": "",
+        "sample_record_id": "host-literature-20261201-136"
+      },
+      {
+        "plant_family": "サンショウモ科",
+        "ends_with_ka": "yes",
+        "count": 1,
+        "sample_plant": "アカウキクサ",
+        "sample_ylist_family": "",
+        "sample_record_id": "host-literature2-20261201-023"
+      },
+      {
+        "plant_family": "マンネンタケ科",
+        "ends_with_ka": "yes",
+        "count": 1,
+        "sample_plant": "エビタケ",
+        "sample_ylist_family": "",
+        "sample_record_id": "host-literature2-20261201-079"
       }
     ],
     "non_plant_keys": [
@@ -5749,8 +6235,22 @@
       {
         "plant_name": "朽ち木",
         "kind": "substrate/resource",
-        "count": 6,
+        "count": 7,
         "sample_insect_id": "species-0288",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "昆虫の死骸",
+        "kind": "substrate/resource",
+        "count": 4,
+        "sample_insect_id": "species-0260",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "毛織物",
+        "kind": "substrate/resource",
+        "count": 3,
+        "sample_insect_id": "species-0270",
         "reference": "日本産蛾類標準図鑑3"
       },
       {
@@ -5761,6 +6261,13 @@
         "reference": "日本産蛾類標準図鑑3"
       },
       {
+        "plant_name": "カワラタケ",
+        "kind": "substrate/resource",
+        "count": 3,
+        "sample_insect_id": "species-5001",
+        "reference": "日本産蛾類標準図鑑2"
+      },
+      {
         "plant_name": "枯葉",
         "kind": "substrate/resource",
         "count": 3,
@@ -5768,8 +6275,15 @@
         "reference": "日本のハマキガ2"
       },
       {
-        "plant_name": "魚粉などの動物質",
-        "kind": "suspicious/ambiguous",
+        "plant_name": "動物の毛皮",
+        "kind": "substrate/resource",
+        "count": 2,
+        "sample_insect_id": "species-0271",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "魚粉",
+        "kind": "substrate/resource",
         "count": 2,
         "sample_insect_id": "species-0271",
         "reference": "日本産蛾類標準図鑑3"
@@ -5789,20 +6303,6 @@
         "reference": "日本産蛾類標準図鑑1"
       },
       {
-        "plant_name": "カワラタケ",
-        "kind": "substrate/resource",
-        "count": 2,
-        "sample_insect_id": "species-5001",
-        "reference": "日本産蛾類標準図鑑2"
-      },
-      {
-        "plant_name": "カワラタケ  などの菌",
-        "kind": "substrate/resource",
-        "count": 2,
-        "sample_insect_id": "species-5006",
-        "reference": "日本産蛾類標準図鑑2"
-      },
-      {
         "plant_name": "落ち葉",
         "kind": "substrate/resource",
         "count": 2,
@@ -5810,15 +6310,50 @@
         "reference": "日本産蛾類標準図鑑3"
       },
       {
-        "plant_name": "カワラタケ  などの菌類",
+        "plant_name": "タマチョレイタケ科の菌類（種不明）",
         "kind": "substrate/resource",
         "count": 2,
-        "sample_insect_id": "species-5006",
-        "reference": "日本産蛾類標準図鑑2"
+        "sample_insect_id": "species-23266",
+        "reference": "park-et-al-2025-morophaga"
       },
       {
-        "plant_name": "シリアル食品や豆類などの植物性のもの",
-        "kind": "suspicious/ambiguous",
+        "plant_name": "羽毛",
+        "kind": "substrate/resource",
+        "count": 2,
+        "sample_insect_id": "species-0271",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "アリの巣",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-0260",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "動物の毛や鳥の羽",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-0270",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "ハトの巣",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-0270",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "モグラの巣",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-0270",
+        "reference": "日本産蛾類標準図鑑3"
+      },
+      {
+        "plant_name": "シリアル食品",
+        "kind": "substrate/resource",
         "count": 1,
         "sample_insect_id": "species-0271",
         "reference": "日本産蛾類標準図鑑3"
@@ -5838,24 +6373,24 @@
         "reference": "日本産蛾類標準図鑑3"
       },
       {
-        "plant_name": "トウゴマ枯れ果",
+        "plant_name": "卵塊",
         "kind": "substrate/resource",
         "count": 1,
-        "sample_insect_id": "species-3946",
-        "reference": "日本産蛾類標準図鑑1"
-      },
-      {
-        "plant_name": "菌類の生葉",
-        "kind": "substrate/resource",
-        "count": 1,
-        "sample_insect_id": "species-5255",
+        "sample_insect_id": "species-5898",
         "reference": "日本産蛾類標準図鑑2"
       },
       {
-        "plant_name": "アブラナ科その他の草本など多種の植物",
-        "kind": "suspicious/ambiguous",
+        "plant_name": "ヤマアリ類の巣材の一部",
+        "kind": "substrate/resource",
         "count": 1,
-        "sample_insect_id": "species-5732",
+        "sample_insect_id": "species-H564",
+        "reference": "ハムシハンドブック"
+      },
+      {
+        "plant_name": "ヌルデの枯れ葉",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-5114",
         "reference": "日本産蛾類標準図鑑2"
       },
       {
@@ -5864,6 +6399,13 @@
         "count": 1,
         "sample_insect_id": "species-5321",
         "reference": "日本産蛾類標準図鑑2"
+      },
+      {
+        "plant_name": "カツラマルカイガラムシ",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-0988",
+        "reference": "日本産蛾類標準図鑑3"
       },
       {
         "plant_name": "多種の植物",
@@ -5906,6 +6448,13 @@
         "count": 1,
         "sample_insect_id": "species-6006",
         "reference": "工藤 (1988)"
+      },
+      {
+        "plant_name": "食用の豆類",
+        "kind": "substrate/resource",
+        "count": 1,
+        "sample_insect_id": "species-0271",
+        "reference": "日本産蛾類標準図鑑3"
       }
     ],
     "referential": {

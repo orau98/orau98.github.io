@@ -354,3 +354,32 @@ test('same-count tampered ledger is rejected in production mode', () => {
   assert.match(result.stderr, /Production audit SHA-256 mismatch/);
   assert.deepEqual(fs.readFileSync(notesPath), before);
 });
+
+test('adult-season split replays read-only; mixed, missing and edited records are rejected', (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hamakiga2-recheck-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const target = path.join(dir, 'general_notes.csv');
+  const production = fs.readFileSync(path.join(ROOT, 'normalized_data', 'general_notes.csv'), 'utf8');
+  const rows = Papa.parse(production, { header: true, skipEmptyLines: true }).data
+    .filter(row => row.reference === SOURCE);
+  const serialize = data => Papa.unparse(data, { newline: '\r\n' });
+  assert.equal(rows.length, 129);
+  const child = rows.find(row => row.record_id === 'note-hamakiga2-1883-ecology-e2c4d0c808d2-adult-season');
+  assert.ok(child);
+  fs.writeFileSync(target, serialize(rows));
+  const pass = runApply(target);
+  assert.equal(pass.status, 0, pass.stderr);
+  assert.equal(JSON.parse(pass.stdout).source_rows_after, 129);
+  assert.equal(fs.readFileSync(target, 'utf8'), serialize(rows));
+  for (const variant of [
+    rows.filter(row => row !== child),
+    rows.map(row => (row === child ? { ...row, content: '6月に出現する。' } : row)),
+    rows.map(row => (row === child ? { ...row, page: '1' } : row)),
+  ]) {
+    fs.writeFileSync(target, serialize(variant));
+    const denied = runApply(target);
+    assert.notEqual(denied.status, 0);
+    assert.match(denied.stderr, /partial Hamakiga2 adult-season split/);
+    assert.equal(fs.readFileSync(target, 'utf8'), serialize(variant));
+  }
+});

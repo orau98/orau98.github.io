@@ -16,6 +16,12 @@ const write = (root, file, content) => {
 };
 const writeJson = (root, file, data) => write(root, file, JSON.stringify(data));
 const read = (root, file) => fs.readFileSync(path.join(root, file), 'utf8');
+// Generator modules are also imported by focused render probes. Use their actual CLI entry rather than Node stdin.
+function runBundledGenerator(fixture, generatorPath, bundle) {
+  writeJson(fixture, 'package.json', { type: 'module' });
+  write(fixture, path.relative(fixture, generatorPath), bundle.outputFiles[0].text);
+  return spawnSync(process.execPath, [generatorPath], { cwd: fixture, encoding: 'utf8' });
+}
 const indexHtml = `<!doctype html><html lang="ja"><head>
 <title>Home</title><meta name="description" content="Home"><meta name="robots" content="index, follow">
 <link rel="canonical" href="https://orau98.github.io/"><link rel="icon" href="/favicon.ico">
@@ -149,7 +155,7 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
       }));
     } }],
   });
-  const run = spawnSync(process.execPath, ['--input-type=module'], { cwd: fixture, input: bundle.outputFiles[0].text, encoding: 'utf8' });
+  const run = runBundledGenerator(fixture, fakeGenerator, bundle);
   assert.equal(run.status, 0, run.stdout + run.stderr);
   const map = JSON.parse(read(fixture, 'public/seo-route-map.plants.json'));
   assert.ok(map.チシャノキ, '昆虫2種の通常ページがindex対象として生成される');
@@ -184,7 +190,7 @@ test('日本語メタ生成も写真のある短いプロフィールには本�
       }));
     } }],
   });
-  const run = spawnSync(process.execPath, ['--input-type=module'], { cwd: fixture, input: bundle.outputFiles[0].text, encoding: 'utf8' });
+  const run = runBundledGenerator(fixture, fakeGenerator, bundle);
   assert.equal(run.status, 0, run.stdout + run.stderr);
   const html = read(fixture, 'public/meta/plant/写真のみ.html');
   assert.match(html, /name="robots" content="index, follow/);

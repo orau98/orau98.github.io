@@ -18,7 +18,7 @@ const ReportIssueLinks = ({ isEnglish = false, className = '' }) => (
       {isEnglish ? 'Report an error on this page' : 'このページの誤りを報告'}
     </a>
     <a
-      href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}`}
+      href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}${isEnglish ? '#english' : ''}`}
       className="inline-flex min-h-[40px] items-center text-slate-600 underline decoration-slate-300 underline-offset-4 hover:text-emerald-700 dark:text-slate-300 dark:decoration-slate-600 dark:hover:text-emerald-300"
     >
       {isEnglish ? 'About this site' : 'サイトについて'}

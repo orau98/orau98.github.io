@@ -30,3 +30,14 @@ export const hasExplorerResultQuery = (query = '') => {
     : new URLSearchParams(String(query || '').replace(/^\?/, ''));
   return EXPLORER_RESULT_QUERY_KEYS.some((key) => params.has(key));
 };
+
+// 一覧の入力・検索確定・タブ移動で共通のURL更新。
+// 検索語の空白処理と履歴の push / replace は呼び出し側に任せる。
+export const buildExplorerSearchParams = (current, tab, query) => {
+  const params = new URLSearchParams(current);
+  if (tab) params.set('tab', tab);
+  else params.delete('tab');
+  if (query) params.set('q', query);
+  else params.delete('q');
+  return params;
+};

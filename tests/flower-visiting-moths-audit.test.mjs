@@ -1,3 +1,4 @@
+import { restoreFlowerCompletenessPreimage } from '../scripts/lib/flowerCompletenessSuccessor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -8,6 +9,8 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
+import { restoreFlowerImagePreimage } from '../scripts/lib/flowerOriginalImageSuccessor.mjs';
+import { restoreLaterFlowerImagePreimage } from '../scripts/lib/flowerLaterImageSuccessor.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const AUDIT_PATH = path.join(
@@ -45,6 +48,10 @@ function makeDataRoot() {
       path.join(dataRoot, 'normalized_data', fileName),
     );
   }
+  // Restore only the exact sealed successor for the isolated historical replay.
+  // The signed July ledger and its original count assertions remain unchanged.
+  const hostPath = path.join(dataRoot, 'normalized_data/hostplants.csv');
+  fs.writeFileSync(hostPath, serializeRows(restoreFlowerImagePreimage(restoreLaterFlowerImagePreimage(restoreFlowerCompletenessPreimage(readRows(hostPath))))), 'utf8');
   return dataRoot;
 }
 

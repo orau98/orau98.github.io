@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 
 import Papa from 'papaparse';
+import { projectKamikiriIndexConditionSuccessor } from './helpers/kamikiri-residual10-successor.mjs';
 
 const readCsv = (filePath) => {
   const parsed = Papa.parse(fs.readFileSync(filePath, 'utf8').replace(/^\ufeff/, ''), {
@@ -16,6 +18,23 @@ const readCsv = (filePath) => {
 const auditRows = readCsv('data/source_audits/japanese-longhorn-beetles-2007-host-index.csv');
 const insectRows = readCsv('normalized_data/insects.csv');
 const hostRows = readCsv('normalized_data/hostplants.csv');
+const boundary = JSON.parse(fs.readFileSync(
+  'data/source_audits/japanese-longhorn-beetles-2007-host-index-boundary-2026-12-15.json',
+  'utf8',
+));
+const boundaryByRecordId = new Map(
+  boundary.records.map((row) => [row.record_id, row]),
+);
+const bridges = JSON.parse(fs.readFileSync(
+  'data/source_audits/japanese-longhorn-beetles-2007-host-index-name-bridges-2026-12-15.json',
+  'utf8',
+));
+const correctableByRecordId = new Map(
+  [...boundary.records, ...bridges.records].map((row) => [row.record_id, row]),
+);
+const stableRowHash = (row) => crypto.createHash('sha256')
+  .update(JSON.stringify(Object.fromEntries(Object.entries(row).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0))))
+  .digest('hex');
 const noteRows = readCsv('normalized_data/general_notes.csv');
 const report = JSON.parse(fs.readFileSync('reports/kamikiri_hostplant_list.json', 'utf8'));
 const insectsById = new Map(insectRows.map((row) => [row.insect_id, row]));
@@ -73,17 +92,23 @@ test('元索引台帳では採用1650組だけを元record_idで反映し、別�
       continue;
     }
     assert.ok(host, `${row.audit_id} should be published`);
+    const sourceBoundary = correctableByRecordId.get(recordId);
+    if (sourceBoundary) {
+      assert.equal(row.plant_name, boundary.from_plant);
+      assert.equal(host.life_stage, '', `${row.audit_id}:寄主索引では発育段階不明`);
+    }
+    const originalHost=projectKamikiriIndexConditionSuccessor(host,recordId);
     assert.deepEqual(
       {
-        insect_id: host.insect_id,
-        plant_name: host.plant_name,
-        plant_family: host.plant_family,
-        plant_part: host.plant_part,
-        reference: host.reference,
+        insect_id: originalHost.insect_id,
+        plant_name: originalHost.plant_name,
+        plant_family: originalHost.plant_family,
+        plant_part: originalHost.plant_part,
+        reference: originalHost.reference,
       },
       {
         insect_id: row.insect_id,
-        plant_name: row.plant_name,
+        plant_name: sourceBoundary ? boundary.to_plant : row.plant_name,
         plant_family: row.plant_family,
         plant_part: '',
         reference: '日本産カミキリムシ',
@@ -104,4 +129,79 @@ test('文献データがあるカミキリムシに未入力表示を残さな�
     /食草・生態情報は未入力/u.test(row.notes || '')
   );
   assert.deepEqual(staleRows, []);
+});
+
+test('p.705の植物見出し訂正は原台帳を保持し、原典学名一致と重複なしの21行だけに適用する', () => {
+  assert.equal(boundary.source, '日本産カミキリムシ（2007）');
+  assert.equal(boundary.source_sha256, '452839944d1918e64525c36468b118494af0e3f0414531def453e446521923c4');
+  assert.equal(boundary.printed_page, 705);
+  assert.equal(boundary.pdf_page, 357);
+  assert.equal(boundary.from_plant, 'クリ類');
+  assert.equal(boundary.to_plant, 'スダジイ');
+  assert.match(boundary.proof_panel_sha256, /^[a-f0-9]{64}$/u);
+  assert.equal(boundary.records.length, 21);
+  assert.equal(boundaryByRecordId.size, boundary.records.length);
+  const originalById = new Map(auditRows.map((row) => [`host-${row.audit_id}`, row]));
+  const canonicalAliases = new Set(['スダジイ', 'イタジイ', 'スダジイ（イタジイ）', 'Castanopsis sieboldii', 'Castanopsis sieboldii var. sieboldii']);
+  for (const correction of boundary.records) {
+    const { record_id: id, insect_id: insectId, scientific_name: scientificName } = correction;
+    const old = originalById.get(id);
+    const row = hostsByRecordId.get(id);
+    const insect = insectsById.get(insectId);
+    assert.equal(old?.decision, 'include', id);
+    assert.equal(old.insect_id, insectId, id);
+    assert.equal(old.plant_name, 'クリ類', id);
+    assert.equal(insect && [insect.genus, insect.species, insect.subspecies].filter(Boolean).join(' '), scientificName, id);
+    assert.equal(row?.plant_name, 'スダジイ', id);
+    assert.equal(row.insect_id, insectId, id);
+    assert.equal(row.life_stage, '', id);
+    assert.equal(row.observation_type, '文献', id);
+    assert.equal(row.plant_part, '', id);
+    assert.equal(stableRowHash(row), correction.after_row_sha256, id);
+    assert.equal(stableRowHash({ ...row, plant_name: 'クリ類', life_stage: '幼虫' }), correction.before_row_sha256, id);
+    assert.deepEqual(hostRows.filter((host) =>
+      host.insect_id === insectId && canonicalAliases.has(host.plant_name)
+    ).map((host) => host.record_id), [id]);
+  }
+  const longhorn = hostsByRecordId.get(boundary.retain_record_id);
+  assert.equal(longhorn?.plant_name, 'クリ類');
+  assert.equal(longhorn?.reference, '日本産カミキリムシ');
+  const taxon = insectsById.get(longhorn.insect_id);
+  assert.equal([taxon.genus, taxon.species].join(' '), 'Batocera lineolata');
+});
+
+test('p.705の追加2組のみ名義種の典拠を持ち、別のクリや保留行を変えない', () => {
+  const expected = new Map([
+    ['host-kamikiri-host-index-184-191-0194', ['species-21933', 'Massicus raddei', 'Neocerambyx raddei']],
+    ['host-kamikiri-host-index-184-191-0180', ['species-21988', 'Chlorophorus japonicus', 'Humeromaculatus japonicus']],
+  ]);
+  assert.equal(bridges.mode, 'nominal-name-bridges');
+  assert.equal(bridges.printed_page, 705);
+  assert.equal(bridges.pdf_page, 357);
+  assert.equal(bridges.proof_panel_sha256, boundary.proof_panel_sha256);
+  assert.equal(bridges.records.length, expected.size);
+  assert.equal(correctableByRecordId.size, boundary.records.length + expected.size);
+  assert.equal(bridges.protected_existing_records.length, 4);
+  assert.equal(bridges.held_records.length, 2);
+  const legacyById = new Map(auditRows.map((row) => [`host-${row.audit_id}`, row]));
+  const canonicalAliases = new Set(['スダジイ', 'イタジイ', 'スダジイ（イタジイ）',
+    'Castanopsis sieboldii', 'Castanopsis sieboldii var. sieboldii']);
+  for (const { record_id: id, ...record } of bridges.records) {
+    assert.deepEqual([record.insect_id, record.printed_name, record.scientific_name], expected.get(id), id);
+    assert.equal(legacyById.get(id)?.plant_name, 'クリ類', id);
+    const host = hostsByRecordId.get(id);
+    assert.equal(host?.plant_name, 'スダジイ', id);
+    assert.equal(host.life_stage, '', id);
+    assert.equal(stableRowHash(host), record.after_row_sha256, id);
+    assert.equal(stableRowHash({ ...host, plant_name: 'クリ類', life_stage: '幼虫' }), record.before_row_sha256, id);
+    assert.deepEqual(hostRows.filter((row) => row.insect_id === record.insect_id &&
+      canonicalAliases.has(row.plant_name)).map((row) => row.record_id), [id], id);
+  }
+  for (const record of [...bridges.protected_existing_records, ...bridges.held_records]) {
+    const host = hostsByRecordId.get(record.record_id);
+    assert.equal(host.insect_id, record.insect_id);
+    assert.equal(stableRowHash(host), record.row_sha256, record.record_id);
+    assert.ok(!correctableByRecordId.has(record.record_id), record.record_id);
+  }
+  assert.deepEqual(fs.readFileSync('normalized_data/hostplants.csv'), fs.readFileSync('public/hostplants.csv'));
 });

@@ -211,3 +211,41 @@ test('optional original PDF verification rejects a hash mismatch', (t) => {
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /Source PDF SHA-256 mismatch/);
 });
+
+test('December recheck is source-linked and never silently rolls back', (t) => {
+  const fixture = makeFixture();
+  t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
+  const notes = path.join(fixture, 'general_notes.csv');
+  const file = path.join(path.dirname(AUDIT), 'japanese-tortricid-moths-3-recheck-2026-12-15.json');
+  const revision = JSON.parse(fs.readFileSync(file, 'utf8'));
+  assert.equal(revision.previous_ledger_sha256, sha256(AUDIT));
+  assert.equal(revision.rows.length, 25);
+  const rows = readCsv(notes);
+  const byId = new Map(rows.map((row) => [row.record_id, row]));
+  for (const row of revision.rows) {
+    assert.equal(byId.get(row.record_id).content, row.approved_content);
+    assert.equal(byId.get(row.record_id).page, row.printed_page);
+  }
+  assert.match(byId.get('note-H3-0141').content, /Alnus japonica/);
+  assert.match(byId.get('note-H3-0114').content, /11月中旬/);
+  const hash = sha256(notes);
+  const applied = runApply(fixture);
+  assert.equal(applied.status, 0, applied.stderr);
+  assert.equal(sha256(notes), hash);
+
+  const first = revision.rows[0];
+  byId.get(first.record_id).content = first.old_content;
+  fs.writeFileSync(notes, Papa.unparse(rows, { newline: '\r\n' }), 'utf8');
+  const partial = sha256(notes);
+  const rejected = runApply(fixture);
+  assert.notEqual(rejected.status, 0);
+  assert.match(rejected.stderr, /unsupported partial state/);
+  assert.equal(sha256(notes), partial);
+
+  for (const row of revision.rows) byId.get(row.record_id).content = row.old_content;
+  fs.writeFileSync(notes, Papa.unparse(rows, { newline: '\r\n' }), 'utf8');
+  const historical = sha256(notes);
+  const july = runApply(fixture, ['--check']);
+  assert.equal(july.status, 0, july.stderr);
+  assert.equal(sha256(notes), historical);
+});

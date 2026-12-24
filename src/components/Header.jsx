@@ -8,7 +8,7 @@ import {
   stripLocalePrefix,
 } from '../utils/locale';
 import { getSectionConfigByRouteSegment } from '../utils/siteTaxonomy';
-import { formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
+import { formatPlantScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 import LocaleSwitcher from './LocaleSwitcher';
 import { SITE_LOGO_SRC } from '../utils/siteBrand';
 
@@ -118,9 +118,9 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
   // 白いタイトル文字が読みにくくなっていた）
   return (
     <header ref={headerRef} className="bg-gradient-to-r from-slate-900 via-[#0c3b31] to-slate-900 dark:from-slate-950 dark:via-[#06241e] dark:to-slate-950 border-b border-emerald-600/20 dark:border-emerald-500/20 shadow-2xl relative z-40">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 max-[359px]:px-2 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-2.5 py-3 sm:min-h-20 sm:py-2">
-          <Link to={homePath} className="group flex min-w-0 flex-1 items-center gap-2.5 transition-transform duration-200 sm:gap-3 sm:hover:scale-105">
+          <Link to={homePath} className="group flex min-w-0 flex-1 items-center gap-2.5 max-[359px]:gap-1.5 transition-transform duration-200 sm:gap-3 sm:hover:scale-105">
             <img
               src={SITE_LOGO_SRC}
               width="48"
@@ -158,7 +158,7 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
             </div>
           </Link>
           
-          <div className="flex flex-shrink-0 items-center gap-2 sm:gap-4">
+          <div className="flex flex-shrink-0 items-center gap-2 max-[359px]:gap-1 sm:gap-4">
             {/* Dynamic species classification info */}
             {speciesInfo && (
               <div className="hidden min-w-0 max-w-[16rem] lg:flex items-center space-x-3 bg-gradient-to-r from-emerald-500/10 to-blue-500/10 backdrop-blur-sm rounded-2xl px-5 py-2.5 border border-emerald-400/20 shadow-lg xl:max-w-xs">
@@ -167,7 +167,7 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
                     <div className="text-sm">
                       <span className="text-white font-medium">
                         {isEnglish && speciesInfo.scientificName
-                          ? formatScientificNameReact(speciesInfo.name)
+                          ? formatPlantScientificNameReact(speciesInfo.name)
                           : speciesInfo.name}
                       </span>
                     </div>

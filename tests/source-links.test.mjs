@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { bibliography } from '../src/utils/bibliography.js';
+import { bibliography, getBibliographyEntry, formatCitationContributors } from '../src/utils/bibliography.js';
 import {
   AMAZON_ASSOCIATE_TAG,
   buildAmazonBookUrl,
@@ -116,7 +116,11 @@ test('bibliography book URLs preserve Amazon Associate attribution', () => {
 test('books without a current Amazon product page keep their publisher or society links', () => {
   assert.match(getSourceLink('日本の冬夜蛾') || '', /mushi-sha\.co\.jp/);
   assert.match(getSourceLink('日本の冬尺蛾') || '', /mushi-sha\.co\.jp/);
-  assert.equal(getSourceLink('日本のハマキガ3'), 'https://www.moth.jp/pubs/special');
+  for (const [volume, supplement] of [[1, '26sup1'], [2, '26sup2'], [3, '27sup1']]) {
+    const pdf = 'https://publ.moth.jp/special/vol' + supplement + '.pdf';
+    assert.equal(getSourceLink('日本のハマキガ' + volume), pdf);
+    assert.equal(getSourceLink('日本のハマキガ ' + volume + ' p. 22'), pdf);
+  }
 });
 
 test('getSourceLink resolves the primary Scolytinae papers', () => {
@@ -171,4 +175,42 @@ test('different articles in the same issue remain distinct in the source list', 
   assert.equal(metas[0].link, metas[1].link);
   assert.match(metas[0].displayLabel, /高梁市玉川町.*すずむし 第140号 pp\. 95$/);
   assert.match(metas[1].displayLabel, /美星町中央部.*すずむし 第140号 pp\. 95-96$/);
+});
+
+test('edited volumes credit the editors named on their title pages', () => {
+  const format = (key) => formatCitationContributors(getBibliographyEntry(key));
+  for (const volume of [1, 2]) {
+    assert.equal(format('nihonsan-garui-hyojun-' + volume), '岸田泰則（編）');
+  }
+  assert.equal(format('nihonsan-garui-hyojun-3'), '広渡 俊哉・那須 義次・坂巻 祥孝・岸田 泰則（編）');
+  assert.equal(format('nihonsan-garui-hyojun-4'), '那須 義次・広渡 俊哉・岸田 泰則（編）');
+  assert.equal(format('sugi-1987-moths'), '杉繁郎（編）');
+  assert.equal(format('nihonsan-kamikiri'), '大林 延夫・新里 達也（編著）');
+  assert.match(formatCitationContributors(getBibliographyEntry('nihonsan-garui-hyojun-3'), {
+    english: true,
+  }), /岸田 泰則 \(eds\.\)$/);
+});
+
+test('all configured page locators resolve identically for links and citation labels', () => {
+  let pages = 0;
+  for (const entry of bibliography) {
+    assert.equal(getBibliographyEntry(entry.key), entry);
+    assert.equal(getSourceLink(entry.key), getReferenceMeta(entry.key).link, entry.key);
+    if (entry.url) assert.equal(getSourceLink(entry.key), entry.url, entry.key);
+    for (const [location, link] of Object.entries(entry.pageLinks || {})) {
+      const source = entry.key + ' ' + location;
+      assert.equal(getSourceLink(source), link, source);
+      assert.equal(getReferenceMeta(source).link, link, source);
+      assert.equal(getCompactReferenceMeta(source).link, link, source);
+      pages++;
+    }
+  }
+  assert.ok(pages > 0);
+});
+
+test('unknown source labels never resolve through inherited object properties', () => {
+  for (const raw of ['constructor', 'toString', '__proto__', null, 42]) {
+    assert.equal(getSourceLink(raw), null);
+    assert.equal(getReferenceMeta(raw).link, null);
+  }
 });

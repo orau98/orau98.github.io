@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
 
+import { aphidNoteHistory } from './lib/decemberNoteHistory.mjs';
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
 import { collectGeneralNoteIssues } from './lib/generalNoteQuality.mjs';
 
@@ -241,9 +242,20 @@ const actualSourceNotes = canonicalRows(
   NOTE_COLUMNS,
 );
 let noteState;
+let rechecked = null;
 if (equal(actualSourceNotes, expectedSourceNotes)) noteState = 'pending';
 else if (equal(actualSourceNotes, approvedSourceNotes)) noteState = 'applied';
-else throw new Error('Unexpected or partial source-note profile');
+else if (actualSourceNotes.length === 242 &&
+    sha256(rawAudit) === AUDIT_SHA256 && sha256(rawCoverage) === COVERAGE_SHA256) {
+  rechecked = aphidNoteHistory(actualSourceNotes, approvedSourceNotes);
+  noteState = 'applied';
+} else throw new Error('Unexpected or partial source-note profile');
+
+// The post-July name-author normalization is valid only next to the exact
+// later source profile. Do not accept arbitrary changes to any insect field.
+const expectedInsect = action => rechecked && action.record_id === 'species-21350'
+  ? { ...action.approved, author: '(Walker)', year: '1852', scientific_name: 'Capitophorus hippophaes (Walker, 1852)' }
+  : action.approved;
 
 const actionIds = new Set();
 const componentStates = [{ id: 'source-note-profile', state: noteState }];
@@ -260,6 +272,12 @@ const validateAction = (action, csv, columns, allowedAction) => {
   if (action.action.startsWith('patch_')) {
     if (!action.expected || !action.approved || !item) throw new Error(`Incomplete patch ${action.audit_id}`);
     const actual = fullRow(item.object, columns);
+    if (rechecked && action.action === 'patch_insect') {
+      if (!equal(actual, fullRow(expectedInsect(action), columns))) {
+        throw new Error('Unexpected post-July aphid insect profile');
+      }
+      return { action, item, state: 'applied' };
+    }
     if (equal(actual, fullRow(action.expected, columns))) return { action, item, state: 'pending' };
     if (equal(actual, fullRow(action.approved, columns))) return { action, item, state: 'applied' };
     throw new Error(`Unexpected patch state for ${action.audit_id}`);
@@ -377,7 +395,10 @@ for (const [label, rows, idColumn] of [
   }
 }
 const finalSourceNotes = canonicalRows(finalNotes.filter(row => row.reference === SOURCE), NOTE_COLUMNS);
-if (!equal(finalSourceNotes, approvedSourceNotes)) throw new Error('Prospective source-note profile is incomplete');
+const approvedFinalNotes = rechecked
+  ? canonicalRows([...rechecked.approved.values()], NOTE_COLUMNS)
+  : approvedSourceNotes;
+if (!equal(finalSourceNotes, approvedFinalNotes)) throw new Error('Prospective source-note profile is incomplete');
 const finalInsectsById = new Map(finalInsects.map(row => [row.insect_id, row]));
 for (const note of finalSourceNotes) {
   if (finalInsectsById.get(note.insect_id)?.family !== 'Aphididae') {
@@ -397,7 +418,7 @@ for (const action of audit.host_actions) {
 }
 const finalInsectsByRecordId = new Map(finalInsects.map(row => [row.insect_id, row]));
 for (const action of audit.insect_actions) {
-  if (!equal(fullRow(finalInsectsByRecordId.get(action.record_id), insectColumns), fullRow(action.approved, insectColumns))) {
+  if (!equal(fullRow(finalInsectsByRecordId.get(action.record_id), insectColumns), fullRow(expectedInsect(action), insectColumns))) {
     throw new Error(`Prospective insect action failed: ${action.audit_id}`);
   }
 }

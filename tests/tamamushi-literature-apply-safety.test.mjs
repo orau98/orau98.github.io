@@ -271,3 +271,52 @@ test('production actions are idempotent after content-based note-ID repair', () 
     assert.deepEqual(fs.readFileSync(filePath), before[index]);
   });
 });
+
+test('Tamamushi replay rejects partially changed revisions, including old add_note actions', (t) => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'tamamushi-reviewed-'));
+  t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+  const hostPath = path.join(tmp, 'hostplants.csv');
+  const notesPath = path.join(tmp, 'general_notes.csv');
+  const auditPath = path.join(tmp, 'audit.csv');
+  fs.copyFileSync(path.join(ROOT, 'normalized_data/hostplants.csv'), hostPath);
+  fs.copyFileSync(path.join(
+    ROOT,
+    'data/source_audits/japanese-jewel-beetles-grand-atlas-integrity-2026-07-11.csv',
+  ), auditPath);
+  const notes = parse(path.join(ROOT, 'normalized_data/general_notes.csv'));
+  const find = (id) => notes.find((row) => (
+    row.insect_id === id && row.note_type === '生態情報' && row.reference === '日本産タマムシ大図鑑'
+  ));
+  const added = find('species-10094');
+  const replaced = find('species-10029');
+  assert.equal(added.page, '141-142');
+  assert.equal(replaced.page, '120-121');
+  const trial = (rows) => {
+    fs.writeFileSync(notesPath, Papa.unparse(rows));
+    const before = [hostPath, notesPath].map((p) => fs.readFileSync(p));
+    const result = runApply({ hostPath, notesPath, auditPath });
+    [hostPath, notesPath].forEach((p, i) => assert.deepEqual(fs.readFileSync(p), before[i]));
+    return result;
+  };
+  for (const changed of [
+    notes.map((row) => (row === added ? { ...row, content: '不明な内容' } : row)),
+    notes.map((row) => (row === replaced ? { ...row, page: '121-122' } : row)),
+    notes.filter((row) => row !== added),
+    [...notes, { ...replaced, record_id: 'duplicated' }],
+  ]) {
+    const result = trial(changed);
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /Incomplete or unexpected Tamamushi ecology revision/);
+  }
+  // A replay of the unmodified July approvals is still a no-op.
+  const july = parse(auditPath);
+  const restored = notes.map((row) => {
+    if (row.reference !== '日本産タマムシ大図鑑' || row.note_type !== '生態情報' || !row.page) return row;
+    const old = july.find((item) => item.insect_id === row.insect_id && item.note_type === row.note_type
+      && ['replace_note_content', 'add_note'].includes(item.action));
+    return old ? { ...row, content: old.approved_value, page: old.note_page } : row;
+  });
+  const result = trial(restored);
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /files_changed=0/);
+});

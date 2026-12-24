@@ -6,6 +6,7 @@ import {
   getRequiredFullCollectionKeys,
   shouldLoadInsectPartitionsImmediately,
   shouldLoadPlantPartitionsImmediately,
+  hasPlantScientificSearch,
 } from './insectDataLoading.js';
 import {
   INSECT_COLLECTION_KEYS,
@@ -164,6 +165,7 @@ export const planInitialDataLoad = ({
 
   return {
     loadPlantsImmediately,
+    loadPlantProfilesImmediately: !loadPlantsImmediately && hasPlantScientificSearch(params.get('q')),
     loadTypesImmediately,
     cacheVersionMismatch,
     immediateCollectionKeys,

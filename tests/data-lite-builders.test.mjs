@@ -258,6 +258,25 @@ test('plant indexes exclude non-plant larval resources', () => {
   assert.equal(isNonPlantResourceName('カワラタケ'), true);
 });
 
+test('食草・枯れ葉・訪花の逆引きごとに別名を統合し、昆虫名を重複なく和名順に並べる', () => {
+  const ylist = { aliasToCanonical: { ヤナギ類: 'ヤナギ' } };
+  const leaf = { name: 'ヤナギ類', lifeStage: '幼虫', plantPart: '葉' };
+  const dead = { name: 'ヤナギ', lifeStage: '幼虫', plantPart: '枯れ葉' };
+  const flower = { name: 'ヤナギ類', lifeStage: '成虫', plantPart: '花' };
+  const insects = [
+    { name: 'ルリガ', hostPlantsDetailed: [leaf, dead, flower, { ...leaf, name: 'ヤナギ' }] },
+    { name: 'アオガ', hostPlantsDetailed: [leaf, flower] },
+    { name: 'キガ', hostPlantsDetailed: [dead] },
+    { name: 'シロガ', hostPlantsDetailed: [flower] },
+    { japaneseName: 'ルリガ', hostPlantsDetailed: [leaf, dead, { ...flower, name: 'ヤナギ' }] },
+  ];
+
+  const { hostPlantsMap, deadLeafPlants } = buildHostPlantDataset(insects, ylist);
+  assert.deepEqual(hostPlantsMap, { ヤナギ: ['アオガ', 'ルリガ'] });
+  assert.deepEqual(deadLeafPlants, { ヤナギ: ['キガ', 'ルリガ'] });
+  assert.deepEqual(buildFlowerVisitPlantDataset(insects, ylist), { ヤナギ: ['アオガ', 'シロガ', 'ルリガ'] });
+});
+
 test('特定できた植物の枯れ葉は食草と独立した植物逆引きへ残す', () => {
   const part = (plant_name, plant_part) => normalizeHostRecord({ plant_name, plant_part, life_stage: '幼虫' });
   const { hostPlantsMap, deadLeafPlants, plantDetails } = buildHostPlantDataset([
@@ -643,4 +662,13 @@ test('植物相調査は同じ島・年の標本を区別し、未収録種も�
   assert.deepEqual(mergePlantEntries({ hostPlants: hostPlantsMap, plantDetails }).ヒメクラマゴケ, []);
   assert.equal(plantDetails.未登録植物, undefined);
   assert.deepEqual(hostPlantsMap, {});
+});
+
+test('卵塊や巣は植物以外の利用資源として分類し、同音の植物名を除外しない', () => {
+  for (const name of ['卵塊', 'アリの巣', '昆虫の死骸', '動物の毛や鳥の羽', 'ハトの巣', 'モグラの巣', 'カツラマルカイガラムシ']) {
+    assert.equal(isNonPlantResourceName(name), true, name);
+  }
+  for (const name of ['アリノトウグサ', 'ハトムギ', 'フジ']) {
+    assert.equal(isNonPlantResourceName(name), false, name);
+  }
 });

@@ -1,0 +1,488 @@
+{
+  "base_commit": "b75ff230b32b0fd8bc2f5ca95ecc214bd2789846",
+  "base_table_sha256": "aeb59b31622e1b5bd097282f763b9828f2ed64202cea51f81bd524de9a339e30",
+  "counts": {
+    "modified": 9,
+    "removed": 20
+  },
+  "changes": [
+    {
+      "id": "note-200788",
+      "before": {
+        "record_id": "note-200788",
+        "insect_id": "species-3572",
+        "note_type": "出現時期",
+        "content": "6月～9月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200788",
+        "insect_id": "species-3572",
+        "note_type": "出現時期",
+        "content": "4月〜6月に出現する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "139",
+        "year": ""
+      },
+      "evidence": "I p139 4–6月、年1化推定。1003437保持。"
+    },
+    {
+      "id": "note-1003463",
+      "before": {
+        "record_id": "note-1003463",
+        "insect_id": "species-3652",
+        "note_type": "出現時期",
+        "content": "蛹で越冬する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "154",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003463",
+        "insect_id": "species-3652",
+        "note_type": "生態情報",
+        "content": "蛹で越冬する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "154",
+        "year": ""
+      },
+      "evidence": "I p154 蛹越冬は成虫出現期ではない。"
+    },
+    {
+      "id": "note-200786",
+      "before": {
+        "record_id": "note-200786",
+        "insect_id": "species-3719",
+        "note_type": "出現時期",
+        "content": "4月～11月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-200786",
+        "insect_id": "species-3719",
+        "note_type": "出現時期",
+        "content": "5月〜6月と7月〜8月に出現する。北海道では6〜7月に出現する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "169",
+        "year": ""
+      },
+      "evidence": "I p169 5–6/7–8、北海道6–7推定年1化、1003498保持。"
+    },
+    {
+      "id": "note-1003546",
+      "before": {
+        "record_id": "note-1003546",
+        "insect_id": "species-3835",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003546",
+        "insect_id": "species-3835",
+        "note_type": "生態情報",
+        "content": "おそらく年2化。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "192",
+        "year": ""
+      },
+      "evidence": "I p192 推定を維持。"
+    },
+    {
+      "id": "note-1001677",
+      "before": {
+        "record_id": "note-1001677",
+        "insect_id": "species-4099",
+        "note_type": "生態情報",
+        "content": "本州では東北地方から関東地方・中部地方の山地に産し、少なくない",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001677",
+        "insect_id": "species-4099",
+        "note_type": "生態情報",
+        "content": "本州では東北地方から関東地方・中部地方の山地に産し、少ない。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "249–250",
+        "year": ""
+      },
+      "evidence": "I pp249–250 少ない、否定逆転。"
+    },
+    {
+      "id": "note-1001422",
+      "before": {
+        "record_id": "note-1001422",
+        "insect_id": "species-5117",
+        "note_type": "生態情報",
+        "content": "暖地に普通に産する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "205",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001422",
+        "insect_id": "species-5117",
+        "note_type": "生態情報",
+        "content": "湿地に普通に産する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "205",
+        "year": ""
+      },
+      "evidence": "II p205 湿地、暖地はOCR誤り。"
+    },
+    {
+      "id": "note-999448",
+      "before": {
+        "record_id": "note-999448",
+        "insect_id": "species-20962",
+        "note_type": "出現時期",
+        "content": "6月上旬から7月上旬",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999448",
+        "insect_id": "species-20962",
+        "note_type": "出現時期",
+        "content": "6月中旬～下旬に成虫が羽化する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "340",
+        "year": ""
+      },
+      "evidence": "III p340 スグリコスカシバ、6月中下旬羽化、産卵期と区別、1000084保持。"
+    },
+    {
+      "id": "note-999457",
+      "before": {
+        "record_id": "note-999457",
+        "insect_id": "species-1631",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する。2年間で1世代を経るとされる",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999457",
+        "insect_id": "species-1631",
+        "note_type": "出現時期",
+        "content": "7～8月に出現する。2年間で1世代を経るとされる",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "343",
+        "year": ""
+      },
+      "evidence": "III p343 ゴマフボクトウの正しい7–8月、2年1世代。"
+    },
+    {
+      "id": "note-999568",
+      "before": {
+        "record_id": "note-999568",
+        "insect_id": "species-1568",
+        "note_type": "出現時期",
+        "content": "多化性と思われる。成虫は昼飛性で、花を訪れる。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "330",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999568",
+        "insect_id": "species-1568",
+        "note_type": "生態情報",
+        "content": "多化性と思われる。成虫は昼飛性で、花を訪れる。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "330",
+        "year": ""
+      },
+      "evidence": "III p330 多化性推定・昼飛・訪花で年月なし。"
+    },
+    {
+      "id": "note-200478",
+      "before": {
+        "record_id": "note-200478",
+        "insect_id": "species-3456",
+        "note_type": "出現時期",
+        "content": "5月、7月～8月、9月中旬～10月上旬",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p118 関東低山地4～10月3回。900198/200479保持。"
+    },
+    {
+      "id": "note-200488",
+      "before": {
+        "record_id": "note-200488",
+        "insect_id": "species-3461",
+        "note_type": "出現時期",
+        "content": "5月～6月と8月～9月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p119 月の断定なし、前種とほぼ同じと推定。900208保持。"
+    },
+    {
+      "id": "note-200517",
+      "before": {
+        "record_id": "note-200517",
+        "insect_id": "species-3476",
+        "note_type": "出現時期",
+        "content": "5月～6月と9月～10月（本州）、3月～12月上旬（奄美～八重山）",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p121 関東5–6・9–10、沖縄1月採集と通年推定。奄美–八重山3–12は別種p119。900236/900237保持。"
+    },
+    {
+      "id": "note-900292",
+      "before": {
+        "record_id": "note-900292",
+        "insect_id": "species-3507",
+        "note_type": "出現時期",
+        "content": "6月と8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p126 関東6・8は日本本土亜種の記述で対馬亜種にはない。"
+    },
+    {
+      "id": "note-200659",
+      "before": {
+        "record_id": "note-200659",
+        "insect_id": "species-3547",
+        "note_type": "出現時期",
+        "content": "5月～6月と7月～9月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p134 年少なくとも2化、地域で3、蛹越冬。月は前種クロマダラ。200660保持。"
+    },
+    {
+      "id": "note-200793",
+      "before": {
+        "record_id": "note-200793",
+        "insect_id": "species-3572",
+        "note_type": "出現時期",
+        "content": "9月～10月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p139 9–10月不支持、200788正しい4–6に統合。"
+    },
+    {
+      "id": "note-200646",
+      "before": {
+        "record_id": "note-200646",
+        "insect_id": "species-3651",
+        "note_type": "出現時期",
+        "content": "5月～6月と8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p154 地域により4–6月1化。1003462保持。"
+    },
+    {
+      "id": "note-1002303",
+      "before": {
+        "record_id": "note-1002303",
+        "insect_id": "species-3826",
+        "note_type": "出現時期",
+        "content": "1月、11月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p190 1–11月は幼虫、成虫月でない。1002304保持。"
+    },
+    {
+      "id": "note-200697",
+      "before": {
+        "record_id": "note-200697",
+        "insect_id": "species-4143",
+        "note_type": "出現時期",
+        "content": "5月～9月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p257 本州7下–8中、大雪山7下–8上、1003609と枝番保持。"
+    },
+    {
+      "id": "note-200699",
+      "before": {
+        "record_id": "note-200699",
+        "insect_id": "species-4144",
+        "note_type": "出現時期",
+        "content": "7月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p257 6下–7下、1003610-adult-season保持。"
+    },
+    {
+      "id": "note-200790",
+      "before": {
+        "record_id": "note-200790",
+        "insect_id": "species-4144",
+        "note_type": "出現時期",
+        "content": "6月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p257 6下–7下、1003610-adult-season保持。"
+    },
+    {
+      "id": "note-200709",
+      "before": {
+        "record_id": "note-200709",
+        "insect_id": "species-4162",
+        "note_type": "出現時期",
+        "content": "5月と8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p261 関東4上–9下年2–3回。1003621-adult-season保持。"
+    },
+    {
+      "id": "note-200705",
+      "before": {
+        "record_id": "note-200705",
+        "insect_id": "species-4175",
+        "note_type": "出現時期",
+        "content": "6月～7月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p263 北海道5下–6、本州5上、1003627-adult-season保持。"
+    },
+    {
+      "id": "note-200715",
+      "before": {
+        "record_id": "note-200715",
+        "insect_id": "species-4194",
+        "note_type": "出現時期",
+        "content": "7月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p267 年1化昼飛性のみ、月明記なし。"
+    },
+    {
+      "id": "note-200743",
+      "before": {
+        "record_id": "note-200743",
+        "insect_id": "species-4202",
+        "note_type": "出現時期",
+        "content": "5月と7月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p269 関東6–7、北海道7中–8上、1003639-adult-season保持。"
+    },
+    {
+      "id": "note-200737",
+      "before": {
+        "record_id": "note-200737",
+        "insect_id": "species-4210",
+        "note_type": "出現時期",
+        "content": "6月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p270 本州記録地2か所のみ月明記なし、1003644保持。"
+    },
+    {
+      "id": "note-200735",
+      "before": {
+        "record_id": "note-200735",
+        "insect_id": "species-4211",
+        "note_type": "出現時期",
+        "content": "7月～8月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p270 道東8–9月、1003645保持。"
+    },
+    {
+      "id": "note-200791",
+      "before": {
+        "record_id": "note-200791",
+        "insect_id": "species-4211",
+        "note_type": "出現時期",
+        "content": "5月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "I p270 道東8–9月、1003645保持。"
+    },
+    {
+      "id": "note-1006101",
+      "before": {
+        "record_id": "note-1006101",
+        "insect_id": "species-1568",
+        "note_type": "出現時期",
+        "content": "8〜9月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "III p330 クロツバメの8–9月は後続別種。999568保持。"
+    },
+    {
+      "id": "note-1006113",
+      "before": {
+        "record_id": "note-1006113",
+        "insect_id": "species-1631",
+        "note_type": "出現時期",
+        "content": "7月",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": null,
+      "evidence": "III p343 ゴマフボクトウ7–8月、999457保持。"
+    }
+  ]
+}

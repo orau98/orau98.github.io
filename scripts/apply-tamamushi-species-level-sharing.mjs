@@ -231,6 +231,29 @@ function transform(kind, actions) {
 
   let changed = 0;
   for (const action of approved) {
+    // July 2026 ledger stays immutable; the December original-image correction
+    // established アズキナシ, not アメリカナシ, and did not identify the stage.
+    // The full source and target must both match the exact later record.
+    if (kind === 'host' && action.action_id === 'BUP-SHARE-002') {
+      const correctedSource = {"record_id":"hostplant-909201","insect_id":"species-21788","plant_name":"アズキナシ","plant_family":"バラ科","observation_type":"文献","plant_part":"","life_stage":"","reference":"日本産タマムシ大図鑑","notes":"原典の種本文の寄主欄に記載 / 亜種別の利用と摂食段階は明示されていない"};
+      const correctedTarget = {"record_id":"host-tamamushi-scope-21789-amerikanashi","insect_id":"species-21789","plant_name":"アズキナシ","plant_family":"バラ科","observation_type":"文献","plant_part":"","life_stage":"","reference":"日本産タマムシ大図鑑","notes":"原典の種本文の寄主欄に記載 / 亜種別の利用と摂食段階は明示されていない"};
+      const source = byRecordId.get(correctedSource.record_id);
+      const target = byRecordId.get(correctedTarget.record_id);
+      const exact = (values, row) => values && header.every((key, i) => values[i] === row[key]);
+      if (exact(source, correctedSource) && exact(target, correctedTarget)) {
+        if (sourceRows.some(values =>
+          [correctedSource.insect_id, correctedTarget.insect_id].includes(clean(values[indexes.insect_id]))
+          && clean(values[indexes.reference]) === REFERENCE && clean(values[indexes.plant_name]) === action.plant_name
+        )) throw new Error(`${action.action_id}: erroneous old host remains`);
+        for (const row of [correctedSource, correctedTarget]) {
+          const key = `${row.insect_id}\u0000${row.plant_name}`;
+          if ((semanticKeys.get(key) || []).length !== 1) {
+            throw new Error(`${action.action_id}: corrected source pair is duplicated`);
+          }
+        }
+        continue;
+      }
+    }
     const desired = desiredValues(action, kind);
     const sourceMatches = sourceRows.filter((values) => (
       clean(values[indexes.insect_id]) === action.source_insect_id

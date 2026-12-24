@@ -1,4 +1,5 @@
 import React from 'react';
+import { splitPlantScientificTypography } from './plantScientificTypography.js';
 import { splitInsectScientificName } from './insectScientificName.js';
 import { isEnglishLocale } from './locale.js';
 
@@ -208,7 +209,8 @@ export const formatScientificNameHTML = (scientificName) => {
  * @param {string} scientificName - 学名（著者名・年含む）
  * @returns {JSX.Element} - フォーマットされたReact要素
  */
-export const formatScientificNameReact = (scientificName) => {
+export const formatScientificNameReact = (scientificName, options = {}) => {
+  const allowWrap = options?.allowWrap === true;
   if (!scientificName || scientificName.trim() === '') {
     return null;
   }
@@ -261,7 +263,7 @@ export const formatScientificNameReact = (scientificName) => {
       
       return (
         <>
-          <em className="whitespace-nowrap">{genus}{'\u00A0'}{species}</em>
+          <em className={allowWrap ? undefined : "whitespace-nowrap"}>{genus}{allowWrap ? " " : '\u00A0'}{species}</em>
           {extraInfo && ` ${extraInfo}`}
           {' '}
           <span className="sci-author">{bracketInfo}</span>
@@ -280,7 +282,7 @@ export const formatScientificNameReact = (scientificName) => {
     
     return (
       <>
-        <em className="whitespace-nowrap">{genus}{'\u00A0'}{species}</em>
+        <em className={allowWrap ? undefined : "whitespace-nowrap"}>{genus}{allowWrap ? " " : '\u00A0'}{species}</em>
         {' '}
         <span className="sci-author">{authorYear}</span>
       </>
@@ -297,7 +299,7 @@ export const formatScientificNameReact = (scientificName) => {
     
     return (
       <>
-        <em className="whitespace-nowrap">{genus}{'\u00A0'}{species}</em>
+        <em className={allowWrap ? undefined : "whitespace-nowrap"}>{genus}{allowWrap ? " " : '\u00A0'}{species}</em>
         {extraInfo}
       </>
     );
@@ -356,7 +358,7 @@ export const formatScientificNameReact = (scientificName) => {
     
     return (
       <>
-        <em className="whitespace-nowrap">{genus}{'\u00A0'}{species}</em>
+        <em className={allowWrap ? undefined : "whitespace-nowrap"}>{genus}{allowWrap ? " " : '\u00A0'}{species}</em>
         {remaining && ` ${remaining}`}
       </>
     );
@@ -370,15 +372,28 @@ export const formatScientificNameReact = (scientificName) => {
   return <em>{trimmed}</em>;
 };
 
-export function formatInsectScientificNameReact(value) {
+export function formatPlantScientificNameReact(value, options = {}) {
+  const parts = splitPlantScientificTypography(value);
+  if (!parts) return formatScientificNameReact(value, options);
+  return <>{parts.map((part, index) => (
+    part.italic
+      ? <em key={index} className={index === 0 && !options?.allowWrap && part.text.includes(' ') ? 'whitespace-nowrap' : undefined}>
+          {index === 0 && !options?.allowWrap ? part.text.replace(/ /g, '\u00A0') : part.text}
+        </em>
+      : <React.Fragment key={index}>{part.text}</React.Fragment>
+  ))}</>;
+}
+
+export function formatInsectScientificNameReact(value, options = {}) {
+  const allowWrap = options?.allowWrap === true;
   const { parts, authority, remainder } = splitInsectScientificName(value);
-  if (!parts.length) return formatScientificNameReact(value);
+  if (!parts.length) return formatScientificNameReact(value, options);
   const [genus, subgenus, species, subspecies] = parts;
   return (
     <>
       {subgenus
         ? <><em>{genus}</em> ({subgenus === '?' ? subgenus : <em>{subgenus}</em>}) <em>{species}</em></>
-        : <em className="whitespace-nowrap">{genus}{'\u00a0'}{species}</em>}
+        : <em className={allowWrap ? undefined : "whitespace-nowrap"}>{genus}{allowWrap ? " " : '\u00a0'}{species}</em>}
       {subspecies && <> <em>{subspecies}</em></>}
       {authority && <> <span className="sci-author">{authority}</span></>}
       {remainder && ' ' + remainder}

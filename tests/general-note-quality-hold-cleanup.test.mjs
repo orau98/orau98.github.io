@@ -1,3 +1,4 @@
+import { winterNoteRecheck } from '../scripts/lib/winterNoteRecheck.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -163,6 +164,16 @@ test('production hold ledger keeps unverified OCR out without pretending PDF rev
     'data/source_audits/japanese-tortricid-moths-3-general-note-all-rows-2026-07-12.json',
   ), 'utf8'));
   const laterById = new Map(laterHamakiga3Audit.rows.map((row) => [row.record_id, row]));
+  const july = JSON.parse(fs.readFileSync(path.join(
+    ROOT, 'data/source_audits/japanese-winter-geometrid-all-notes-audit-2026-07-12.json',
+  ), 'utf8'));
+  const revised = winterNoteRecheck(ROOT, 'geometrid', july.rows);
+  const gnq = audit.find((row) => row.audit_id === 'GNQ-005');
+  const corrected = revised.find((row) => row.record_id === gnq.record_id);
+  assert.match(gnq.approved_content, /♀は緑色/);
+  assert.match(corrected.approved_content, /雌の翅は青緑色/);
+  assert.equal(liveById.get(gnq.record_id).page, corrected.approved_page);
+  laterById.set(gnq.record_id, corrected);
   for (const row of audit) {
     const later = laterById.get(row.record_id);
     const finalAction = later?.action || row.action;
@@ -187,6 +198,6 @@ test('production hold ledger keeps unverified OCR out without pretending PDF rev
     'data/source_audits/general-note-quality-hold-cleanup-2026-07-12.csv',
   ));
   assert.equal(result.status, 0, result.stderr || result.stdout);
-  assert.match(result.stdout, /"superseded": 1/);
+  assert.match(result.stdout, /"superseded": 2/);
   assert.deepEqual(fs.readFileSync(notesPath), before);
 });

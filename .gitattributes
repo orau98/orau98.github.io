@@ -1,0 +1,8 @@
+# 台帳や公開 CSV の SHA-256 は、改行も含めて検証する。
+# 出典ごとに LF と CRLF が異なる CSV は、記録済みのバイト列を保つ。
+*.csv -text
+*.json text eol=lf
+
+# ワークフローの行単位の検査とシェルの実行を Windows でも再現する。
+*.yml text eol=lf
+*.sh text eol=lf

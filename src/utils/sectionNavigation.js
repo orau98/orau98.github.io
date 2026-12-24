@@ -18,6 +18,9 @@ export const isVisibleSectionTarget = (element) => {
   );
 };
 
+// 目次などからページ内の欄へ移る合図。閉じている欄（地図・関係図）はこれを受けて開く
+export const SECTION_JUMP_EVENT = 'section-jump';
+
 export const findSectionTarget = (id) => {
   const candidates = getSectionCandidates(id);
   return candidates.find(isVisibleSectionTarget) || candidates[0] || null;
@@ -26,12 +29,15 @@ export const findSectionTarget = (id) => {
 // 高さ0の空アンカーしか無いセクションは目次に載せない
 // （ジャンプしても中身の無い位置へスクロールするだけになるため）
 export const collectAvailableSectionItems = (items = []) =>
-  items.filter(
-    (item) =>
-      item?.id &&
-      item?.label &&
-      getSectionCandidates(item.id).some(isVisibleSectionTarget),
-  );
+  items
+    .map((item) => ({
+      item,
+      target: item?.id && item?.label ? getSectionCandidates(item.id).find(isVisibleSectionTarget) : null,
+    }))
+    .filter(({ target }) => target)
+    // ページ上の順に並べる（植物の解説は、関連昆虫があるときだけその後ろに来る）
+    .sort((a, b) => (a.target.compareDocumentPosition(b.target) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1))
+    .map(({ item }) => item);
 
 export const getSectionHeaderOffset = ({ extraOffset = 16 } = {}) => {
   if (typeof window === 'undefined' || typeof document === 'undefined') return 0;
@@ -78,6 +84,7 @@ export const scrollToSection = (
 ) => {
   const target = findSectionTarget(id);
   if (!target) return false;
+  window.dispatchEvent(new CustomEvent(SECTION_JUMP_EVENT, { detail: id }));
   return scrollElementWithOffset(target, {
     behavior,
     extraOffset,

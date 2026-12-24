@@ -1,4 +1,4 @@
-import { getInsectIdByPreviousRouteName, splitInsectScientificName } from './insectScientificName.js';
+import { getInsectIdByPreviousRouteName, getReservedInsectRouteOwner, splitInsectScientificName } from './insectScientificName.js';
 import { getCurrentLocale } from './locale.js';
 import { getLocalizedInsectRouteBase } from './siteTaxonomy.js';
 import { decodeRouteParam } from './urlEncoding.js';
@@ -19,6 +19,8 @@ export function findInsectByRouteName(insects, decodedName, type) {
   if (!key) return null;
   const matches = (value) => typeof value === 'string' && value.trim().normalize('NFC') === key;
   const inSection = (insect) => !type || !insect.type || insect.type === type;
+  const reservedId = getReservedInsectRouteOwner(type,key);
+  if (reservedId) return insects.find(insect => inSection(insect) && insect.id === reservedId) || null;
   const byName = insects.find((insect) => inSection(insect) && matches(insect.routeName)) ||
     insects.find((insect) => inSection(insect) && matches(insect.name));
   if (byName) return byName;

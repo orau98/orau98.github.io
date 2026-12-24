@@ -1,0 +1,133 @@
+{
+  "base_commit": "bbb20000780fcd0f1e3e3f0ff8aeec35c2264d34",
+  "counts": {
+    "host_modified": 2,
+    "host_added": 0,
+    "host_removed": 0,
+    "bibliography_modified": 2
+  },
+  "host_changes": [
+    {
+      "id": "hostplant-906022",
+      "before": {
+        "record_id": "hostplant-906022",
+        "insect_id": "species-3121",
+        "plant_name": "マコモ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "吉安裕 (1988)",
+        "notes": "マコモ(Zizania latifolia)での越冬態と蛹化習性を報告 / 稈内で越冬し、翌春蛹化・羽化 / 従来はヨシの葉を食すとされていたが、マコモでも生活環を完結することが確認された"
+      },
+      "after": {
+        "record_id": "hostplant-906022",
+        "insect_id": "species-3121",
+        "plant_name": "マコモ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "吉安裕 (1988)",
+        "notes": "京都市向島で1988年4月17日にマコモの茎（稈）内から幼虫5匹と蛹1個体を採集し、室温で幼虫3匹と蛹1個体が羽化した / 秋季のマコモ・ヨシの茎内摂食と越冬は著者の推定で、マコモでの全生活環完結は実証されていない"
+      },
+      "evidence": {
+        "type": "original_image_verified",
+        "source": "吉安裕 (1988) 蛾類通信148 p.355",
+        "source_key": "ga-tsushin-148-p355-1",
+        "rendered_page_sha256": "12f264397dbb70593cece684ba5a9a57c23faf2492f29a42af96f066fbe3ae08",
+        "reason": "Overwintered larvae and pupa collected from Zizania culm; adults emerged from 3 larvae and 1 pupa. Autumn feeding/overwintering hypothesis is author inference, not completed life cycle. Other columns unchanged."
+      }
+    },
+    {
+      "id": "hostplant-906062",
+      "before": {
+        "record_id": "hostplant-906062",
+        "insect_id": "species-4538",
+        "plant_name": "キバナカワラマツバ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "野崎敦士,宮田税 (1990)",
+        "notes": "キバナカワラマツバ（Galium verum var. asiaticum）を食草として確認 / 熊本県での幼虫採集・羽化成功"
+      },
+      "after": {
+        "record_id": "hostplant-906062",
+        "insect_id": "species-4538",
+        "plant_name": "キバナカワラマツバ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "野崎敦士,宮田彬 (1990)",
+        "notes": "キバナカワラマツバ（Galium verum var. asiaticum）を食草として確認 / 熊本県での幼虫採集・羽化成功"
+      },
+      "evidence": {
+        "type": "printed_contemporary_notice_image_verified",
+        "source": "蛾類通信160 p.168, 1990, 紹介/New Paper",
+        "primary_cited": "月刊むし232:10–12, pl.1",
+        "rendered_page_sha256": "6af41ecb2621387f6a62cd020466f5ce562432488d43aa0dce137c5b8a403739",
+        "reason": "Printed notice gives 野崎敦士・宮田彬. Original Gekkan Mushi full text not acquired; author correction only."
+      }
+    }
+  ],
+  "bibliography_changes": [
+    {
+      "key": "gekkan-mushi-nozaki-miyata-1990",
+      "before": {
+        "authors": [
+          "野崎敦士",
+          "宮田税"
+        ],
+        "references": [
+          "野崎敦士,宮田税 (1990)"
+        ]
+      },
+      "after": {
+        "authors": [
+          "野崎敦士",
+          "宮田彬"
+        ],
+        "references": [
+          "野崎敦士,宮田彬 (1990)"
+        ]
+      },
+      "evidence_host_id": "hostplant-906062"
+    },
+    {
+      "key": "ando-2025-sagra",
+      "before": {
+        "pages": "1-4"
+      },
+      "after": {
+        "pages": "1-3"
+      },
+      "evidence": {
+        "type": "official_issue_toc_and_author_university_bibliography",
+        "issue_url": "https://coleoptera.sakura.ne.jp/publication/sayabane/SayabaneNS%2859%29.html",
+        "author_institution_url": "https://www.nodai.ac.jp/agri/original/konken/shigen/zisseki/zisseki.html",
+        "reason": "Article starts p1 and next starts p4; author institution lists pp1–3."
+      },
+      "host_record_unchanged": {
+        "record_id": "host-literature2-20261201-164",
+        "insect_id": "species-H354",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "茎の虫こぶ",
+        "life_stage": "幼虫",
+        "reference": "ando-2025-sagra",
+        "notes": "千葉県でクズの茎にできた虫こぶから幼虫と蛹を採集し、羽化を確認した"
+      },
+      "historical_ledger": {
+        "file": "data/source_audits/japanese-insect-literature-2026-12-01-part2.csv",
+        "record_id": "host-literature2-20261201-164",
+        "source_pages_before": "1–4",
+        "source_pages_after": "1–3",
+        "file_sha256_preserved": "4196bf6f63b7b7a80d102ac43e9fd734b72844bc280c4204ea54df49391ed4ef",
+        "policy": "Historical ledger remains byte-identical; this successor records corrected interpretation."
+      }
+    }
+  ]
+}

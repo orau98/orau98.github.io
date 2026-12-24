@@ -47,6 +47,10 @@ export function formatInsectScientificNameHTML(value) {
 
 // Retain published URLs for records whose source name was repaired.
 const LEGACY_ROUTES = {
+  // Same Japanese label, separate nominal species and described subspecies.
+  // Preserve the pre-existing parent species URL; the subspecies uses its ID.
+  'species-3142': 'キイロフチグロノメイガ',
+  'species-21569': 'species-21569',
   // The plain-name URL predates the identically named Calaphis similis record.
   "species-21073": "カバヒゲナガマダラアブラムシ",
   // The published path used combining dakuten. Keep it alongside the NFC display name.
@@ -200,8 +204,86 @@ const LEGACY_ROUTES = {
 
 export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 
+// Explicit ownership preserves this published nominal-species route when the
+// independently verified subspecies Japanese name becomes identical. This
+// is route history only; neither record is a synonym or merged taxon.
+export const getReservedInsectRouteOwner = (type,name) =>
+  (!type || type === 'moth') && String(name || '').trim().normalize('NFC') === 'キイロフチグロノメイガ'
+    ? 'species-3142' : '';
+
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Technical history for original-source longhorn name component corrections, not biological synonyms.
+  'species-22182': { metaSlug: "gaurotes-atripennis" },
+  'species-22364': { metaSlug: "omphalodera-testacea-testacea" },
+  'species-22391': { metaSlug: "pseudopidonia-limbaticollis-ohbayashii" },
+  'species-22415': { names: ["Pseudopidonia oculata (Matsushita, 1933)"], metaSlug: "pseudopidonia-oculata" },
+  'species-22484': { metaSlug: "acanthocinus-sachalinensis" },
+  'species-22538': { metaSlug: "hyllisia-hyllisia-taihokensis-matsushita-1933" },
+  'species-23070': { names: ["Jezohammus nubilis Matsushimta, 1933"], metaSlug: "jezohammus-nubilis-matsushimta-1933" },
+  'species-22242': { names: ["Leptura mimica Panzer, 1884"], metaSlug: "leptura-mimica-panzer-1884" },
+  'species-22030': { names: ["Xylotrechus (Igneotrechus) rufilius rufilus Bates, 1884", "Xylotrechus (Igneotrechus) rufilius rufilus"], metaSlug: "xylotrechus-igneotrechus-rufilius-rufilus-bates-1884" },
+  '1-1': { metaSlug: "aegosoma-sinicum-sinicum" },
+  'species-21893': { metaSlug: "phymatodes-paraphymatodes-albicinctus-kraatz-1873" },
+  'species-22244': { metaSlug: "leptura-modicenotata" },
+  // Technical history of original-evidence name component corrections; no biological synonym change.
+  'species-SC044': { metaSlug: 'eidophelus-alniphagus-nobuchi-1975' },
+  'species-SC207': { metaSlug: 'scolytus-aomoriense-nobuchi-1973' },
+  'species-SC032': { metaSlug: 'cryphalus-niponensis-inolue-nobuchi-1957' },
+  'species-SC072': { metaSlug: 'hypothenemus-sapporensis' },
+  'species-SC033': { metaSlug: 'cryphalus-oblongus' },
+  'species-SC224': { names: ["Amasa schlichii (Stebbing, 1907)", "Amasa schlichii"] },
+  'species-21569': { names: ['キイロフタスジノメイガ'] },
+  // Original-image nomenclature corrections: preserve technical publication URLs,
+  // not additional taxonomic synonyms or changed species identities.
+  'species-0228': { metaSlug: 'dryadaula-trapezoides-meyrick-1935-comb-nov' },
+  'species-0305': { metaSlug: 'autochthonus-namhaensis-ponomarenko-park-1996-comb-nov' },
+  'species-0055': { metaSlug: 'stigmella-sakhalinella' },
+  'species-1629': { metaSlug: 'cossus-insularis-staudinger-1892' },
+  'species-2936': { metaSlug: 'calamotropha-atkinsoni-zeeler-1863' },
+  'species-23155': { metaSlug: 'tinthia-cuprealis-moore-1877' },
+  'species-2020': { metaSlug: 'olethreutes-komaii-bae-2005' },
+  'species-2022': { metaSlug: 'olethreutes-moderata' },
+  'species-2026': { metaSlug: 'olethreutes-tephrea' },
+  'species-21040': { metaSlug: 'aphidounguis-mali' },
+  'species-21097': { metaSlug: 'neocalaphis-magnolicolens-takahashi-1921' },
+  'species-21513': { names: ['Tuberocephalus higansakurae Monzen, 1927'], metaSlug: 'tuberocephalus-higansakurae-monzen-1927' },
+  'species-23130': { names: ['タデヨソオヒゲナガアブラムシ'] },
+  "species-H779": {"names":["Paropsides soriculata Swartz, 1808","Paropsides soriculata"],"metaSlug":"paropsides-soriculata-swartz-1808"},
+  "species-H794": {"names":["Prasocuris phelloandrii (Linnaeus, 1758)","Prasocuris phelloandrii"],"metaSlug":"prasocuris-phelloandrii"},
+  "species-H900": {"names":["Calmicrus akkoae Chûjô, 1954","Calmicrus akkoae"],"metaSlug":"calmicrus-akkoae-chujo-1954"},
+  "species-H941": {"names":["Colasposoma auripenne (Motschulsky, 1860)","Colasposoma auripenne"],"metaSlug":"colasposoma-auripenne"},
+  "species-H971": {"names":["Cryptocephalus pumilo Suffrian, 1854","Cryptocephalus pumilo"],"metaSlug":"cryptocephalus-pumilo-suffrian-1854"},
+  "species-21733": {"names":["Scintillatrix pretiosa bellula (Lewis, 1892)","Scintillatrix pretiosa bellula"],"metaSlug":"scintillatrix-pretiosa-bellula"},
+  "species-21757": {"names":["Agrilus tibialis Lewis, 1892","Agrilus tibialis"],"metaSlug":"agrilus-tibialis-lewis-1892"},
+  "species-10137": {"names":["Paracylindromorphus japanensis E. Saunders, 1873","Paracylindromorphus japanensis"],"metaSlug":"paracylindromorphus-japanensis-e-saunders-1873"},
+  "species-21747": {"names":["Agrilus betuleti (Retzburg, 1867)","Agrilus betuleti"],"metaSlug":"agrilus-betuleti"},
+  "species-H478": {"names": ["Rhadinosa nigrocyanea (Motschulsky, 1861)"], "metaSlug": "rhadinosa-nigrocyanea"},
+  "species-H504": {"names": ["Fidia atra (Motschulsky, 1861)"], "metaSlug": "fidia-atra"},
+  "species-H513": {"names": ["Trichochrysea japana (Motschulsky, 1858)"], "metaSlug": "trichochrysea-japana"},
+  "species-H518": {"names": ["Abirus fortunei (Baly, 1864)"], "metaSlug": "abirus-fortunei"},
+  "species-H530": {"names": ["Colasposoma dauricum Mannerheim, 1849"], "metaSlug": "colasposoma-dauricum-mannerheim-1849"},
+  "species-H824": { names: ["Schenklingia sauteri (Chen, 1933)"], metaSlug: "schenklingia-sauteri" },
+  "species-H885": { names: ["Pyrrhalta nigricornis Ohno, 1961"], metaSlug: "pyrrhalta-nigricornis-ohno-1961" },
+  "species-H711": { names: ["Oulema (Oulema) erichsoni (Suffrian, 1841)","Oulema (Oulema) erichsoni"], metaSlug: "oulema-oulema-erichsoni" },
+  "species-H638": { names: ["Plateumaris sericea sibirica (Solsky, 1872)"], metaSlug: "plateumaris-sericea-sibirica" },
+  "species-H789": { names: ["Plagiosterna adamsi (Baly, 1884)","Plagiosterna adamsi"], metaSlug: "plagiosterna-adamsi" },
+  "species-H869": { names: ["Stenoluperus moori (Baly, 1874)","Stenoluperus moori"], metaSlug: "stenoluperus-moori" },
+  "species-H950": { names: ["Cryptocephalus semenovi Weise,1889"], metaSlug: "cryptocephalus-semenovi-weise-1889" },
+  'species-H374': { names: ["Sennius lebasi Fåhraeus, 1839", "Sennius lebasi"], metaSlug: 'sennius-lebasi-fahraeus-1839' },
+  'species-H290': { names: ["Gallerucida lewisi (Jacoby, 1885)"], metaSlug: 'gallerucida-lewisi' },
+  'species-H289': { names: ["Gallerucida flavipennis (Solsky, 1872)"], metaSlug: 'gallerucida-flavipennis' },
+  'species-H286': { names: ["Arthrotus niger Motschulsky, 1858"], metaSlug: 'arthrotus-niger-motschulsky-1858' },
+  'species-H257': { names: ["Galeruca (Galeruca) tanaceti incisicollis Motschulsky, 1969"], metaSlug: 'galeruca-galeruca-tanaceti-incisicollis-motschulsky-1969' },
+  'species-H191': { names: ["Podontia quatordecimpunctata (Linnaeus, 1767)", "Podontia quatordecimpunctata"], metaSlug: 'podontia-quatordecimpunctata' },
+  'species-H153': { names: ["Manobia aoshimense (Nakane, 1985)", "Manobia aoshimense"], metaSlug: 'manobia-aoshimense' },
+  'species-H092': { names: ["Hermaeophaga (Orthocrepis) adamsii (Baly, 1874)"], metaSlug: 'hermaeophaga-orthocrepis-adamsii' },
+  'species-H073': { names: ["Disonycha politula Horn, 1839"], metaSlug: 'disonycha-politula-horn-1839' },
+  'species-21120': { names: ["Therioaphis tiliicola Shinji, 1933", "Therioaphis tiliicola"], metaSlug: 'therioaphis-tiliicola-shinji-1933' },
+  'species-21440': { names: ["Macrosiphum rubifoliae Shinji, 1922", "Macrosiphum rubifoliae"], metaSlug: 'macrosiphum-rubifoliae-shinji-1922' },
+  'species-21466': { names: ["Neorhcpalomyzus lonicericola (Takahashi, 1921)", "Neorhcpalomyzus lonicericola"], metaSlug: 'neorhcpalomyzus-lonicericola' },
+  'species-21556': { names: ["Stomaphis pini takaensis Sorin, 2012", "Stomaphis pini takaensis"], metaSlug: 'stomaphis-pini-takaensis-sorin-2012' },
+  'species-21531': { names: ["Viburnaphis viburnicola (Sorin, 1983)", "Viburnaphis viburnicola"], metaSlug: 'viburnaphis-viburnicola' },
   'species-0268': { metaSlug: 'niditinea-tugurialis-meyrick-1932' },
   'species-0506': { metaSlug: 'epicephala-vitisidaea-li-wang-hu-2012' },
   'species-0915': { names: ['リュウキュウコハルハキバガ'] },
@@ -226,7 +308,7 @@ const previousTaxonRoutes = {
   'species-21002': { names: ['ウネビシノムネアブラムシ'], metaSlug: 'dinipponaphis-unebiensis-sorin-2006' },
   'species-21005': { names: ['シラカシツブネアブラムシ (新称) (シラカシコムネアブラムシ, アカガシコムネアブラムシ)', 'シラカシツブネアブラムシ (新称)'] },
   'species-21006': { names: ['アラカシツブネアブラムシ (新称) (サラマオコムネアブラムシ, アラカシコムネアブラムシ)', 'アラカシツブネアブラムシ (新称)'] },
-  'species-21008': { names: ['イスオオムネアブラムシ (イスノキオオムネアブラムシ, シロダモムネアブラムシ)'] },
+  'species-21008': { names: ['イスオオムネアブラムシ (イスノキオオムネアブラムシ, シロダモムネアブラムシ)'], metaSlug: 'nipponaphis-distychii-pergande-1909' },
   'species-21010': { names: ['リュウキュウイスアブラムシ (新称) (イスノオオフシアブラムシ)', 'リュウキュウイスアブラムシ (新称)'] },
   'species-21011': { names: ['タブノキオオムネアブラムシ (新称) (タブノキコムネアブラムシ)', 'タブノキオオムネアブラムシ (新称)'] },
   'species-21012': { names: ['カシノキコムネアブラムシ (新称) (シラカシムネアブラムシ)', 'カシノキコムネアブラムシ (新称)'] },
@@ -328,8 +410,8 @@ const previousTaxonRoutes = {
   'species-21452': { names: ['タイセツトゲアブラムシ (新称)'] },
   'species-21454': { names: ['ソラマメフクレアブラムシ (ソラマメヒゲナガアブラムシ)'] },
   'species-21456': { names: ['ハギフクレアブラムシ (ハギオナガヒゲナガアブラムシ)'] },
-  'species-21457': { names: ['ツルニンジンヒゲナガアブラムシ (新称)'] },
-  'species-21458': { names: ['オニゼンマイコブアブラムシ (新称)'] },
+  'species-21457': { names: ["ツルニンジンヒゲナガアブラムシ (新称)", "Megouroleum codonopsicola Miyazaki, 1971", "Megouroleum codonopsicola"], metaSlug: 'megouroleum-codonopsicola-miyazaki-1971' },
+  'species-21458': { names: ["オニゼンマイコブアブラムシ (新称)", "Megouroleum osmundae Takahashi, 1963", "Megouroleum osmundae"], metaSlug: 'megouroleum-osmundae-takahashi-1963' },
   'species-21460': { names: ['キンポウゲマルアブラムシ (新称)'] },
   'species-21462': { names: ['キンバイヒトコブアブラムシ (新称)'] },
   'species-21464': { names: ['キンギョソウコブアブラムシ (新称)'] },

@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { butterflyNoteHistory } from './lib/decemberNoteHistory.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -185,6 +186,20 @@ function readTable(filePath, idColumn) {
   };
 }
 
+// The current source-backed authorship correction is an exact successor of
+// these two already-applied July name actions. Preserve the sealed July
+// values; only accept the fully authenticated successor row as applied.
+function additionalInsectSuccessors() {
+  const raw=fs.readFileSync(path.join(ROOT,'data/source_audits/additional-original-insects-2026-12-23.json'));
+  if (sha256(raw) !== '78e587a621c7502c3ce681d5a54ae1ec5d0aa3dabf8b89c3ef5a0b2b7ee05c9c') throw new Error('Additional insect ledger changed');
+  const ledger=JSON.parse(raw);
+  if (ledger.base_commit !== '06c02e8e0961b0534809b9a7434b231c58c8a457' || ledger.changes.length !== 47 || new Set(ledger.changes.map(c=>c.id)).size !== 47) throw new Error('Invalid additional insect ledger');
+  const ids=new Set(['species-20329','species-20434']);
+  const selected=ledger.changes.filter(c=>ids.has(c.id));
+  if(selected.length !== ids.size || selected.some(c=>!c.evidence || c.id!==c.before.insect_id || c.id!==c.after.insect_id)) throw new Error('Invalid butterfly name successor');
+  return new Map(selected.map(c=>[c.id,c]));
+}
+const additionalInsects=additionalInsectSuccessors();
 function classifyAction(action, table) {
   const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
   const current = table.byId.get(id);
@@ -203,6 +218,10 @@ function classifyAction(action, table) {
   }
   if (equal(actual, before)) return { action, state: 'pending' };
   if (equal(actual, after)) return { action, state: 'applied' };
+  if (table.idColumn==='insect_id' && additionalInsects.has(id)) {
+    const successor=additionalInsects.get(id);
+    if (equal(after,successor.before) && equal(actual,successor.after)) return { action, state: 'applied' };
+  }
   const review = reviewedPhenology.get(id);
   if (review && review.insect_id === after.insect_id && review.source === after.reference
     && review.before === after.content && review.old_type === after.note_type && review.old_page === after.page) {
@@ -214,9 +233,16 @@ function classifyAction(action, table) {
 
 function classifyAll(actionGroups, tables) {
   const result = [];
+  const history = butterflyNoteHistory(tables.notes.rows);
   for (const tableName of Object.keys(actionGroups)) {
+    const table = tables[tableName];
+    // Classify July actions against the authenticated snapshot only. Neither
+    // the current data nor the prospective output is populated from this map.
+    const view = tableName === 'notes' && history
+      ? { ...table, byId: new Map([...table.byId, ...history.prior]) }
+      : table;
     for (const action of actionGroups[tableName]) {
-      result.push({ tableName, ...classifyAction(action, tables[tableName]) });
+      result.push({ tableName, ...classifyAction(action, view) });
     }
   }
   return result;

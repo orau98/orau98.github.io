@@ -1,5 +1,6 @@
 import { isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
-import React, { useMemo, useRef, useEffect, useCallback, useState } from 'react';
+import { getFoodWebPlantRole } from '../utils/foodWebRelations.js';
+import React, { useMemo, useRef, useEffect, useCallback, useState, useId } from 'react';
 import { createPortal } from 'react-dom';
 import { useNavigate, useLocation } from 'react-router-dom';
 import ForceGraph2D from 'react-force-graph-2d';
@@ -15,7 +16,6 @@ import {
 } from '../utils/insectImageResolver';
 import { buildInsectPath } from '../utils/insectSlug';
 import { makeDetailLinkState } from '../utils/navState';
-import { isNonPlantResourceName, isPlantHostRecord } from '../utils/hostResource';
 import { isEnglishLocale } from '../utils/locale';
 import { buildPlantPath } from '../utils/siteTaxonomy';
 import InfoPopover from './InfoPopover';
@@ -192,8 +192,7 @@ const normalizePlantName = (name = '') =>
 
 
 
-const isGraphPlantRecord = (record, rawName = '') =>
-  isPlantHostRecord(record) && !isNonPlantResourceName(rawName);
+const isGraphPlantRecord = (record, rawName = '') => Boolean(getFoodWebPlantRole(record, rawName));
 
 const getRelationType = (hasHost, hasFlowerVisit) => {
   if (hasHost && hasFlowerVisit) return 'both';
@@ -274,6 +273,18 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
   const searchInputRef = useRef(null);
   const selectionPanelRef = useRef(null);
   const listButtonRef = useRef(null);
+  const settingsButtonRef = useRef(null);
+  const settingsPanelId = useId();
+  const closeSettings = () => {
+    setDesktopControlsOpen(false);
+    settingsButtonRef.current?.focus({ preventScroll: true });
+  };
+  const handleSettingsEscape = (event) => {
+    if (!desktopControlsOpen || event.key !== 'Escape') return;
+    event.preventDefault();
+    event.stopPropagation();
+    closeSettings();
+  };
   const pendingKeyboardFocusRef = useRef(false);
   const pendingSettledSelectionRef = useRef(null);
   const labelBoxesRef = useRef([]);
@@ -591,13 +602,10 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
     if (Array.isArray(insect.hostPlantsDetailed) && insect.hostPlantsDetailed.length > 0) {
       for (const p of insect.hostPlantsDetailed) {
         const raw = p?.name || p?.plant || p?.displayName || p?.hostPlant || p?.hostPlantName || '';
-        if (!isGraphPlantRecord(p, raw)) continue;
+        const role = getFoodWebPlantRole(p, raw);
+        if (!role) continue;
         const part = String(p?.part || p?.organ || p?.site || p?.parasiticPart || p?.plantPart || '').trim();
-        if (isFlowerVisitRecord(p)) {
-          addPlant(raw, 'flower', part);
-        } else {
-          addPlant(raw, 'host', part);
-        }
+        addPlant(raw, role, part);
       }
     } else if (Array.isArray(insect.hostPlants) && insect.hostPlants.length > 0) {
       insect.hostPlants.forEach((raw) => addPlant(raw, 'host'));
@@ -2459,14 +2467,14 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
             <input ref={searchInputRef} type="search" value={searchQuery} onChange={event => { setSearchQuery(event.target.value); setNodeListOpen(true); }} onFocus={() => setNodeListOpen(true)} onKeyDown={event => { if (event.key === 'Escape') { setNodeListOpen(false); listButtonRef.current?.focus(); } }} placeholder={isEnglish ? 'Search species or family' : '種名・科名で探す'} className="h-9 w-full rounded-lg border border-slate-300 bg-slate-50 px-3 text-sm focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/25 dark:border-slate-600 dark:bg-slate-950" />
           </label>
           <button ref={listButtonRef} type="button" className={controlClass} aria-expanded={nodeListOpen} onClick={() => setNodeListOpen(previous => !previous)}>{isEnglish ? 'Species list' : '種の一覧'}</button>
-          <button type="button" className={controlClass} aria-expanded={desktopControlsOpen} onClick={() => setDesktopControlsOpen(previous => !previous)}>{isEnglish ? 'Settings' : '表示設定'}</button>
+          <button ref={settingsButtonRef} type="button" className={controlClass} aria-expanded={desktopControlsOpen} aria-controls={desktopControlsOpen ? settingsPanelId : undefined} onKeyDown={handleSettingsEscape} onClick={() => setDesktopControlsOpen(previous => !previous)}>{isEnglish ? 'Settings' : '表示設定'}</button>
           <InfoPopover title={isEnglish ? 'How to read the network' : 'ネットワーク図の見方'} buttonAriaLabel={isEnglish ? 'Show how to use the network diagram' : 'ネットワーク図の使い方を表示'} buttonClassName={controlClass} panelClassName="w-[min(24rem,calc(100vw-2rem))]" buttonContent={<span>?</span>}>{graphHelpPopoverContent}</InfoPopover>
         </div>
         {/* 食草／訪花の切り替えは、訪花の記録がある図でだけ意味があるので、そのときだけ出す */}
         {(hasFlowerRelations || relationFilter !== 'all') && <div className="flex flex-wrap items-center gap-2">{relationFilterButtons}</div>}
         {/* 凡例はスマホでも1行（横スクロール）で常に表示する */}
         <div className="-mx-3 overflow-x-auto px-3 scrollbar-none sm:mx-0 sm:overflow-visible sm:px-0">{legendStrip}</div>
-        {desktopControlsOpen && <div className="absolute inset-x-3 top-full z-30 mt-1 max-h-72 overflow-y-auto rounded-xl border border-slate-300 bg-white p-3 shadow-lg dark:border-slate-600 dark:bg-slate-900">
+        {desktopControlsOpen && <div id={settingsPanelId} onKeyDown={handleSettingsEscape} className="absolute inset-x-3 top-full z-30 mt-1 max-h-72 overflow-y-auto rounded-xl border border-slate-300 bg-white p-3 shadow-lg dark:border-slate-600 dark:bg-slate-900">
           <div className="flex flex-wrap items-center gap-2">
             <label className="flex min-h-9 items-center gap-1 rounded-lg border border-slate-200 px-2 text-xs dark:border-slate-600">
               <span>{isEnglish ? 'Photos' : '写真'}</span>
@@ -2484,7 +2492,7 @@ const FoodWebGraph = React.memo(function FoodWebGraph({
           {pinnedNodeCount > 0 && <div className="mt-2"><button type="button" className={controlClass} onClick={clearPinnedNodes}>{isEnglish ? 'Unpin all' : '全固定解除'}</button></div>}
           <p className="mt-2 text-xs text-slate-500 dark:text-slate-300" data-network-counts>{statsChips.join(' · ')}</p>
           <p className="mt-1 text-xs">{interactionHint}</p>
-          <div className="mt-2 flex justify-end"><button type="button" className={controlClass} onClick={() => setDesktopControlsOpen(false)}>{isEnglish ? 'Close settings' : '設定を閉じる'}</button></div>
+          <div className="mt-2 flex justify-end"><button type="button" className={controlClass} onClick={closeSettings}>{isEnglish ? 'Close settings' : '設定を閉じる'}</button></div>
         </div>}
       </div>
       <div className={`flex min-h-0 flex-1 ${isCompactPanel ? 'flex-col' : 'flex-row'}`}>

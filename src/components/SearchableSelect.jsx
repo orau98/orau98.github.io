@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { normalizeForSearch } from '../utils/text';
 
 // メイン検索と同じかな正規化を通し、「ぶな」でも「ブナ」候補が出るようにする
@@ -22,6 +22,8 @@ export default function SearchableSelect({
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const blurTimerRef = useRef(null);
+  const inputRef = useRef(null);
+  const listboxRef = useRef(null);
 
   useEffect(() => {
     setQuery(value || '');
@@ -55,15 +57,31 @@ export default function SearchableSelect({
     };
   }, [options, query]);
 
+  // Keep the keyboard-highlighted option in view without scrolling the page or filter sheet.
+  useEffect(() => {
+    if (!open) return;
+    const listbox = listboxRef.current;
+    const option = document.getElementById(`${listboxId}-${activeIndex}`);
+    if (!listbox || !option || !listbox.contains(option)) return;
+    const listTop = listbox.getBoundingClientRect().top + listbox.clientTop;
+    const listBottom = listTop + listbox.clientHeight;
+    const optionRect = option.getBoundingClientRect();
+    if (optionRect.top < listTop) {
+      listbox.scrollTop += optionRect.top - listTop;
+    } else if (optionRect.bottom > listBottom) {
+      listbox.scrollTop += optionRect.bottom - listBottom;
+    }
+  }, [open, activeIndex, listboxId, filteredOptions.length]);
+
   const selectedLabel = value || '';
   const hasValue = !!selectedLabel;
 
-  const selectOption = (option) => {
+  const selectOption = useCallback((option) => {
     setQuery(option || '');
     setOpen(false);
     setActiveIndex(0);
     onChange?.(option || '');
-  };
+  }, [onChange]);
 
   const clearValue = () => {
     setQuery('');
@@ -71,6 +89,37 @@ export default function SearchableSelect({
     setActiveIndex(0);
     onChange?.('');
   };
+
+  // Both the existing blur behavior and the sheet's explicit apply action use
+  // exactly the same unambiguous-selection rule.
+  const commitPendingOption = useCallback(() => {
+    const typed = normalize(query);
+    if (!typed || query === (value || '')) return false;
+    const exact = (options || []).find((option) => normalize(option) === typed);
+    if (exact) {
+      selectOption(exact);
+      return true;
+    }
+    if (filteredOptions.length === 1) {
+      selectOption(filteredOptions[0]);
+      return true;
+    }
+    return false;
+  }, [query, value, options, filteredOptions, selectOption]);
+
+  useEffect(() => {
+    const input = inputRef.current;
+    if (!input) return undefined;
+    // Explicit Show results can unmount the input before its 120ms blur timer
+    // runs. Flush only the pending input that was last focused in the sheet.
+    const apply = () => {
+      if (blurTimerRef.current) clearTimeout(blurTimerRef.current);
+      blurTimerRef.current = null;
+      commitPendingOption();
+    };
+    input.addEventListener('searchable-select:apply', apply);
+    return () => input.removeEventListener('searchable-select:apply', apply);
+  }, [commitPendingOption]);
 
   const handleBlur = () => {
     blurTimerRef.current = setTimeout(() => {
@@ -80,23 +129,16 @@ export default function SearchableSelect({
       // 自動確定する（従来は入力を破棄して何も適用されず、取りこぼしが起きていた）。
       // 「完全一致」または「絞り込み結果が1件だけ」のときのみ確定し、
       // 曖昧な場合は従来どおり元の値に戻す。
-      const typed = normalize(query);
-      if (typed && query !== (value || '')) {
-        const exact = (options || []).find((option) => normalize(option) === typed);
-        if (exact) {
-          selectOption(exact);
-          return;
-        }
-        if (filteredOptions.length === 1) {
-          selectOption(filteredOptions[0]);
-          return;
-        }
-      }
-      setQuery(value || '');
+      if (!commitPendingOption()) setQuery(value || '');
     }, 120);
   };
 
   const handleKeyDown = (event) => {
+    // IMEの変換確定・候補移動・取消は分類フィルタや親のダイアログへ伝えない。
+    if (event.nativeEvent?.isComposing || event.nativeEvent?.keyCode === 229) {
+      event.stopPropagation();
+      return;
+    }
     if (event.key === 'ArrowDown') {
       event.preventDefault();
       setOpen(true);
@@ -117,6 +159,8 @@ export default function SearchableSelect({
     }
     if (event.key === 'Escape') {
       event.preventDefault();
+      // 閉じる対象はまず開いている分類候補。親のモバイル絞り込みは維持する。
+      if (open) event.stopPropagation();
       setOpen(false);
       setQuery(value || '');
     }
@@ -129,6 +173,7 @@ export default function SearchableSelect({
       </label>
       <div className="relative">
         <input
+          ref={inputRef}
           id={inputId}
           type="search"
           role="combobox"
@@ -144,7 +189,12 @@ export default function SearchableSelect({
             setActiveIndex(0);
             if (!event.target.value) onChange?.('');
           }}
-          onFocus={() => setOpen(true)}
+          onFocus={() => {
+            // 直前のblurによる自動確定を取り消し、再入力中は候補を維持する。
+            if (blurTimerRef.current) clearTimeout(blurTimerRef.current);
+            blurTimerRef.current = null;
+            setOpen(true);
+          }}
           onBlur={handleBlur}
           onKeyDown={handleKeyDown}
           className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 pr-16 text-sm text-slate-700 focus:border-transparent focus:ring-2 focus:ring-blue-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200"
@@ -171,6 +221,7 @@ export default function SearchableSelect({
         {open && (
           <div
             id={listboxId}
+            ref={listboxRef}
             role="listbox"
             className="absolute z-50 mt-1 max-h-64 w-full overflow-y-auto rounded-lg border border-slate-200 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900"
           >

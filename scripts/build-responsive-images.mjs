@@ -37,6 +37,8 @@ const TARGETS = [
 ];
 
 const WIDTHS = RESIZED_WIDTHS;
+// Keep all three display widths. Version cached insect WebPs by their encoding settings.
+const INSECT_WEBP_QUALITY = 80;
 const FORMATS = [
   {
     ext: 'jpg',
@@ -44,7 +46,7 @@ const FORMATS = [
   },
   {
     ext: 'webp',
-    transform: (pipeline) => pipeline.webp({ quality: 86, effort: 5 }),
+    transform: (pipeline, isInsect) => pipeline.webp({ quality: isInsect ? INSECT_WEBP_QUALITY : 86, effort: 5 }),
   },
   {
     ext: 'avif',
@@ -117,7 +119,9 @@ async function processImage(srcPath, outBase, fingerprintKey, widths = WIDTHS) {
         const cachedPath = cachePathFor(outPath);
         let outStat = statOrNull(outPath);
         // 保管場所に同じ元画像から作った縮小版があれば、作り直さずに使う
-        if (!outStat && cachedPath && !sourceReplaced && !FORCE_REBUILD && statOrNull(cachedPath)) {
+        const compatible = !isInsect || format.ext !== 'webp' ||
+          previous?.webpQuality === INSECT_WEBP_QUALITY;
+        if (!outStat && cachedPath && compatible && !sourceReplaced && !FORCE_REBUILD && statOrNull(cachedPath)) {
           await fs.promises.mkdir(path.dirname(outPath), { recursive: true });
           fs.copyFileSync(cachedPath, outPath);
           stats.restored += 1;
@@ -125,7 +129,7 @@ async function processImage(srcPath, outBase, fingerprintKey, widths = WIDTHS) {
         }
         if (!FORCE_REBUILD && outStat && !sourceReplaced) {
           if (GENERATE_MISSING_ONLY || outStat.mtimeMs >= srcStat.mtimeMs) {
-            if (cachedPath && !statOrNull(cachedPath)) {
+            if (cachedPath && (!compatible || !statOrNull(cachedPath))) {
               await fs.promises.mkdir(path.dirname(cachedPath), { recursive: true });
               fs.copyFileSync(outPath, cachedPath);
             }
@@ -139,6 +143,7 @@ async function processImage(srcPath, outBase, fingerprintKey, widths = WIDTHS) {
             withoutEnlargement: true,
             fit: 'inside',
           }),
+          isInsect,
         ).toFile(outPath);
         console.log('[responsive]', path.relative(PUBLIC_DIR, outPath));
         stats.generated += 1;
@@ -148,7 +153,9 @@ async function processImage(srcPath, outBase, fingerprintKey, widths = WIDTHS) {
         }
       }
     }
-    nextFingerprints[fingerprintKey] = fingerprint;
+    nextFingerprints[fingerprintKey] = isInsect
+      ? { ...fingerprint, webpQuality: INSECT_WEBP_QUALITY }
+      : fingerprint;
   } catch (e) {
     console.warn('[responsive] skip', srcPath, e.message);
   }

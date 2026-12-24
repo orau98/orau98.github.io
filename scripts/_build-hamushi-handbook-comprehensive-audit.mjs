@@ -867,7 +867,7 @@ const result = {
   source: {
     reference: SOURCE,
     title: SOURCE,
-    author: '尾園曁',
+    author: '尾園暁',
     publisher: '文一総合出版',
     year: Number(SOURCE_YEAR),
     original_files: originalFiles,

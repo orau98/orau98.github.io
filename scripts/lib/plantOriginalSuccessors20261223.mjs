@@ -1,0 +1,88 @@
+// Original-image reviewed successors; old sealed ledger remains unchanged.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+
+const ledgerFile = new URL('../../data/source_audits/plant-profile-original-rock-distribution-2026-12-23.json', import.meta.url);
+const ledgerBytes = fs.readFileSync(ledgerFile);
+if (crypto.createHash('sha256').update(ledgerBytes).digest('hex') !== 'bbe1bb095a5680721f29f891ffd751b6b9d40ab01d08b6044907bcb56ccd1b3a') throw new Error('Original-image plant successor ledger SHA-256 mismatch');
+const laterBytes=fs.readFileSync(new URL('../../data/source_audits/continuing-original-plant_profiles-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(laterBytes).digest('hex') !== '37dd42e8bcdc6b7cafc0c45946439f0f8f3ab25953ebff6579f81111c41ceecc') throw new Error('Continuing plant ledger SHA-256 mismatch');
+const nextBytes=fs.readFileSync(new URL('../../data/source_audits/next-original-plant_profiles-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(nextBytes).digest('hex') !== '3ebc169ee4c2a9ed37545c2eddaff8e9d638c54538c8cc46011bc06017dd8f79') throw new Error('Next plant ledger SHA-256 mismatch');
+const habitatBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-habitat-two-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(habitatBytes).digest('hex') !== 'b4c295719bc8f165313ba051356945d023b8bdf5a2f4142e0cdb9f1587c5a046') throw new Error('Habitat two successor ledger SHA-256 mismatch');
+const rankBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-name-ranks-five-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(rankBytes).digest('hex') !== '79cadda69beddbe3d8fa64b917c785bbf705f778d6d864a8edcd1ad83fff6d9f') throw new Error('Plant original rank successor ledger SHA-256 mismatch');
+const blankBytes=fs.readFileSync(new URL('../../data/source_audits/plant-blank-identity52-original-2026-12-23.json',import.meta.url));
+if (crypto.createHash('sha256').update(blankBytes).digest('hex') !== 'c9cc8e54709dd1bdb088d5d07e1f38a994e49bc9aa1de04fdf903b5088e973f7') throw new Error('Plant original blank identity ledger SHA-256 mismatch');
+const boundaryBytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-boundary-three-2026-12-24.json',import.meta.url));
+if (crypto.createHash('sha256').update(boundaryBytes).digest('hex')!=='6ac880a86ec2988eaea986edcf249a40d31fdb19cfb3479840d5c3d57a69d9a7') throw new Error('Plant boundary successor ledger SHA-256 mismatch');
+const boundaryEntries=JSON.parse(boundaryBytes).changes;
+const strictBoundaryIds=new Set(boundaryEntries.map(c=>c.id));
+const blankLedger=JSON.parse(blankBytes);
+const blankEntries=blankLedger.changes;
+const strictBlankIds=new Set(blankEntries.map(c=>c.id));
+const rankEntries=JSON.parse(rankBytes).changes;
+const strictRankIds=new Set(rankEntries.map(c=>c.id));
+const habitatEntries=JSON.parse(habitatBytes).changes;
+const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
+const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
+const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries];
+const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
+const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && (strictBoundaryIds.has(c.id)?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
+export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
+export const originalSuccessorExpected = (row, field, expected) => {
+ const entry = lookup(row, field);
+ if (!entry) return expected;
+ if (entry.before[field] !== expected) throw new Error('Original-image plant successor disagrees with prior ledger: ' + entry.id + ':' + field);
+ return entry.after[field];
+};
+// For each reviewed row, reverse only exact new values. All legacy checks operate unchanged.
+export function restorePriorOriginalValues(rows) {
+ return rows.map(row => {
+   const entry = entries.find(c => c.id === row.profile_id);
+   if (!entry) return row;
+   if (strictBoundaryIds.has(entry.id)) {
+      if (!exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Boundary successor row changed: '+entry.id);
+      return {...entry.before};
+   }
+   // For these two new habitat corrections, only the full audited predecessor
+   // or successor may be replayed; the production --check requires successor.
+   if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Habitat successor row changed: '+entry.id);
+   if (strictRankIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Rank successor row changed: '+entry.id);
+   if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Blank identity successor row changed: '+entry.id);
+   const out = {...row};
+   for (const field of fields(entry)) {
+      if (!lookup(row, field) || ![entry.before[field], entry.after[field]].includes(row[field])) throw new Error('Original-image plant successor source value changed: ' + entry.id + ':' + field);
+      out[field] = entry.before[field];
+   }
+   return out;
+ });
+}
+export function applyOriginalSuccessors(rows) {
+ for (const entry of entries) {
+   const matches = rows.filter(row => row.profile_id === entry.id);
+   if (matches.length !== 1) throw new Error('Original-image plant successor missing or repeated: ' + entry.id);
+   const row = matches[0];
+   if (strictBoundaryIds.has(entry.id)) {
+      if (!exactRow(row,entry.before)) throw new Error('Boundary predecessor row changed: '+entry.id);
+      Object.assign(row,entry.after);continue;
+   }
+   if (strictHabitatIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Habitat predecessor row changed: '+entry.id);
+   if (strictRankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Rank predecessor row changed: '+entry.id);
+   if (strictBlankIds.has(entry.id) && !exactRow(row,entry.before)) throw new Error('Blank identity predecessor row changed: '+entry.id);
+   for (const field of fields(entry)) {
+      if (!lookup(row, field) || row[field] !== entry.before[field]) throw new Error('Original-image plant successor prior value changed: ' + entry.id + ':' + field);
+      row[field] = entry.after[field];
+   }
+ }
+}
+
+
+// The historical edit-distance OCR heuristic cannot distinguish two real
+// infraspecific pairs on the same original page. Permit only these two
+// fully sealed distinct pairs, not any general rank or name exception.
+export function isOriginalDistinctPlantPair(first,second) {
+ return blankLedger.distinctPairs.some(({first:a,second:b})=>
+  (exactRow(first,a)&&exactRow(second,b))||(exactRow(first,b)&&exactRow(second,a)));
+}

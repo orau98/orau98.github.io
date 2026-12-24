@@ -1,0 +1,357 @@
+{
+  "base_stage": "sayabane-adult-feeding-original-2026-12-23",
+  "counts": {
+    "modified": 9,
+    "removed": 7,
+    "added": 0
+  },
+  "changes": [
+    {
+      "id": "hostplant-901387",
+      "before": {
+        "record_id": "hostplant-901387",
+        "insect_id": "species-5383",
+        "plant_name": "フヨウ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.243 ムラサキオオアカキリバ：ムクゲ、フヨウはまったく食さないと明記。独立同一組合せなし。"
+    },
+    {
+      "id": "hostplant-901388",
+      "before": {
+        "record_id": "hostplant-901388",
+        "insect_id": "species-5383",
+        "plant_name": "ムクゲ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.243 ムラサキオオアカキリバ：ムクゲ、フヨウはまったく食さないと明記。独立同一組合せなし。"
+    },
+    {
+      "id": "hostplant-901390",
+      "before": {
+        "record_id": "hostplant-901390",
+        "insect_id": "species-5384",
+        "plant_name": "チリハマボウ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.243 カバイロオオアカキリバ：テリハハマボウ（既存901389）とテリハボク（既存003127）。チリハマボウの誤記は重複を作らず除去。"
+    },
+    {
+      "id": "hostplant-901439",
+      "before": {
+        "record_id": "hostplant-901439",
+        "insect_id": "species-5452",
+        "plant_name": "カキノキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.254 オオシラホシアシブトクチバ：ハマビワ、アカテツ、オオバアカテツ、国外でトウゴマ等。カキノキ、サツマイモの記載なし。独立同一組合せなし。"
+    },
+    {
+      "id": "hostplant-901440",
+      "before": {
+        "record_id": "hostplant-901440",
+        "insect_id": "species-5452",
+        "plant_name": "サツマイモ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.254 オオシラホシアシブトクチバ：ハマビワ、アカテツ、オオバアカテツ、国外でトウゴマ等。カキノキ、サツマイモの記載なし。独立同一組合せなし。"
+    },
+    {
+      "id": "hostplant-913207",
+      "before": {
+        "record_id": "hostplant-913207",
+        "insect_id": "species-0806",
+        "plant_name": "サンザシ属",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.190 ユミモンマルハキバガ幼虫不明。サンザシ属・ナナカマド属はヨーロッパの同属別種の記述。独立同一組合せなし。"
+    },
+    {
+      "id": "hostplant-913208",
+      "before": {
+        "record_id": "hostplant-913208",
+        "insect_id": "species-0806",
+        "plant_name": "ナナカマド属",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": null,
+      "evidence": "p.190 ユミモンマルハキバガ幼虫不明。サンザシ属・ナナカマド属はヨーロッパの同属別種の記述。独立同一組合せなし。"
+    },
+    {
+      "id": "hostplant-901385",
+      "before": {
+        "record_id": "hostplant-901385",
+        "insect_id": "species-5383",
+        "plant_name": "オオバボダイジュ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901385",
+        "insect_id": "species-5383",
+        "plant_name": "オオバボダイジュ",
+        "plant_family": "アオイ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "飼育下で好んで摂食するとの記載 / 野外での利用は明記されていない"
+      },
+      "evidence": "p.243 飼育ではオオバボダイジュ、ヘラノキも好んで食す。"
+    },
+    {
+      "id": "hostplant-901386",
+      "before": {
+        "record_id": "hostplant-901386",
+        "insect_id": "species-5383",
+        "plant_name": "ヘラノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901386",
+        "insect_id": "species-5383",
+        "plant_name": "ヘラノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "飼育下で好んで摂食するとの記載 / 野外での利用は明記されていない"
+      },
+      "evidence": "p.243 飼育ではオオバボダイジュ、ヘラノキも好んで食す。"
+    },
+    {
+      "id": "hostplant-901449",
+      "before": {
+        "record_id": "hostplant-901449",
+        "insect_id": "species-5456",
+        "plant_name": "サルスベリ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901449",
+        "insect_id": "species-5456",
+        "plant_name": "サルスベリ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "evidence": "p.255 ホソオビアシブトクチバ寄主欄にサルスベリ（ミソハギ科）。"
+    },
+    {
+      "id": "hostplant-909180",
+      "before": {
+        "record_id": "hostplant-909180",
+        "insect_id": "species-10065",
+        "plant_name": "キイチゴ類",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909180",
+        "insect_id": "species-10065",
+        "plant_name": "キイチゴ類",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "根",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "幼虫がクマイチゴなどのキイチゴ類の根部を加害するとの記載"
+      },
+      "evidence": "p.133 シロオビナカボソタマムシ No.65 幼虫はキイチゴ類の根部を加害。"
+    },
+    {
+      "id": "hostplant-909201",
+      "before": {
+        "record_id": "hostplant-909201",
+        "insect_id": "species-21788",
+        "plant_name": "アメリカナシ",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909201",
+        "insect_id": "species-21788",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "原典の種本文の寄主欄に記載 / 亜種別の利用と摂食段階は明示されていない"
+      },
+      "evidence": "p.149 アカバナガタマムシ No.131 寄主植物ナナカマド、アズキナシ（アメリカナシではない）。"
+    },
+    {
+      "id": "host-tamamushi-scope-21789-amerikanashi",
+      "before": {
+        "record_id": "host-tamamushi-scope-21789-amerikanashi",
+        "insect_id": "species-21789",
+        "plant_name": "アメリカナシ",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "host-tamamushi-scope-21789-amerikanashi",
+        "insect_id": "species-21789",
+        "plant_name": "アズキナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "原典の種本文の寄主欄に記載 / 亜種別の利用と摂食段階は明示されていない"
+      },
+      "evidence": "p.149 アカバナガタマムシ No.131 寄主植物ナナカマド、アズキナシ（アメリカナシではない）。"
+    },
+    {
+      "id": "hostplant-909211",
+      "before": {
+        "record_id": "hostplant-909211",
+        "insect_id": "species-21745",
+        "plant_name": "エゾヒョウタンポク",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909211",
+        "insect_id": "species-21745",
+        "plant_name": "エゾヒョウタンボク",
+        "plant_family": "スイカズラ科",
+        "observation_type": "",
+        "plant_part": "材・枝",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "北海道で本植物の材から羽化脱出した標本の記載 / 生葉に飛来した成虫も確認"
+      },
+      "evidence": "p.151 アサヒナルリナガタマムシ No.139 正しい植物名エゾヒョウタンボク、2011年6月12日材採、6月16–20日羽化脱出。"
+    },
+    {
+      "id": "hostplant-909227",
+      "before": {
+        "record_id": "hostplant-909227",
+        "insect_id": "species-21793",
+        "plant_name": "シイ類",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909227",
+        "insect_id": "species-21793",
+        "plant_name": "シデ類",
+        "plant_family": "カバノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "シデ類を食害するとの記載 / 摂食段階は原典で明示されていない"
+      },
+      "evidence": "p.154 ニセウグイスナガタマムシ No.148 シデ類、ケヤキ。シイ類ではない。"
+    },
+    {
+      "id": "hostplant-909199",
+      "before": {
+        "record_id": "hostplant-909199",
+        "insect_id": "species-21795",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909199",
+        "insect_id": "species-21795",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "材・枝",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "ケヤキの枯れ枝から羽脱した個体の記載 / 野外での採集個体は未確認"
+      },
+      "evidence": "pp.148–149 ツツミウチナガタマムシ No.130 ケヤキ枯れ枝羽脱確認、野外採集未確認。"
+    }
+  ],
+  "base_commit": "d4eb748dc680c4fc6500131b88deb1d3cbf00c2f"
+}

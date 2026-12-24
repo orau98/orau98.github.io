@@ -8,6 +8,10 @@ import {
 
 // 文献名とリンクのマッピング（書籍はAmazonアソシエイト、非売品・論文等は一次情報）
 export const sourceLinks = {
+  "村瀬ますみ (2002) 蛾類通信220:383": "https://publ.moth.jp/tsushin/201-250/jhj220.pdf#page=9",
+  "村瀬ますみ (2006) 蛾類通信238:232": "https://publ.moth.jp/tsushin/201-250/jhj238.pdf#page=2",
+  "村瀬 (2011) 蛾類通信260:232–234, pp.232–234 Figs. 4–6": "https://publ.moth.jp/tsushin/251-300/jhj260.pdf#page=4",
+
   "日本産蛾類標準図鑑1": buildAmazonBookUrl('405403845X'),
   "日本産蛾類標準図鑑2": buildAmazonBookUrl('4054038468'),
   "日本産蛾類標準図鑑3": buildAmazonBookUrl('405405109X'),
@@ -25,7 +29,7 @@ export const sourceLinks = {
   "松井英子 (1984)": "https://www.moth.jp/pubs/jhj",
   "大林隆司・竹内浩二 (1996)": "https://www.moth.jp/pubs/jhj",
   "富永智 (1998) 蛾類通信198号": "https://www.moth.jp/pubs/jhj",
-  "越野誠一郎 (1999) 蛾類通信202号": "https://www.moth.jp/pubs/jhj",
+  "越野誠一郎 (1999) 蛾類通信202号": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=15",
   "蛾類通信": "https://www.moth.jp/pubs/jhj",
   "日本産カミキリムシ": buildAmazonBookUrl('4486017412'),
   "日本産蝶類標準図鑑": buildAmazonBookUrl('4052022963'),
@@ -37,9 +41,9 @@ export const sourceLinks = {
   "Blackman & Eastop, Aphids on the World's Plants": "https://aphidsonworldsplants.info/d_aphids_s/",
   "Aphid Species File": "https://aphid.archive.speciesfile.org/Common/basic/Taxa.aspx?TaxonNameID=1166104",
   "日本のキリガ": "https://www.mushi-sha.co.jp/shopdetail/000000000506/",
-  "日本のハマキガ1": "https://www.moth.jp/pubs/special",
-  "日本のハマキガ2": "https://www.moth.jp/pubs/special",
-  "日本のハマキガ3": "https://www.moth.jp/pubs/special",
+  "日本のハマキガ1": getBibliographyEntry("nihon-no-hamakiga-1").url,
+  "日本のハマキガ2": getBibliographyEntry("nihon-no-hamakiga-2").url,
+  "日本のハマキガ3": getBibliographyEntry("nihon-no-hamakiga-3").url,
   "Arita et al. (2016)": "https://www.moth.jp/pubs/tinea",
   "Nasu (2021)": "https://www.moth.jp/pubs/tinea",
   "Yata et al. (2023)": "https://www.moth.jp/pubs/tinea",
@@ -55,39 +59,29 @@ export const sourceLinks = {
 
 const referenceAliases = {
   "日本のキリガ": "日本の冬夜蛾",
+  "さやばね ニューシリーズ": "さやばね",
+  "さやばねニューシリーズ": "さやばね",
+  "蛾類同志会通信": "蛾類通信",
 };
+
+// 長い書名や論文名を、含まれる短い誌名より先に調べる。
+const knownReferenceKeys = Object.keys(sourceLinks).sort((a, b) => b.length - a.length);
 
 const findKnownReferenceKey = (source = "") => {
   if (!source) return "";
-  for (const key of Object.keys(sourceLinks)) {
+  for (const key of knownReferenceKeys) {
     if (source.includes(key)) return key;
   }
   return "";
 };
 
-const canonicalizeReferenceKey = (key = "") => referenceAliases[key] || key;
+const canonicalizeReferenceKey = (key = "") =>
+  Object.hasOwn(referenceAliases, key) ? referenceAliases[key] : key;
 
 const getLinkByReferenceKey = (key = "") => {
   if (!key) return null;
   const canonicalKey = canonicalizeReferenceKey(key);
-  return sourceLinks[canonicalKey] || sourceLinks[key] || null;
-};
-
-// 出典から参考リンクを取得する関数
-export const getSourceLink = (source) => {
-  if (!source) return null;
-  const bibliographyEntry = getBibliographyEntry(source);
-  if (bibliographyEntry?.url) return bibliographyEntry.url;
-  const journalLink = getLinkByReferenceKey(bibliographyEntry?.journal);
-  if (journalLink) return journalLink;
-
-  const matchedKey = findKnownReferenceKey(String(source));
-  if (matchedKey) {
-    return getLinkByReferenceKey(matchedKey);
-  }
-
-  const normalized = normalizeReference(source);
-  return getLinkByReferenceKey(normalized);
+  return Object.hasOwn(sourceLinks, canonicalKey) ? sourceLinks[canonicalKey] : null;
 };
 
 // 出典表記を正規化（余計な書誌情報を除去して短縮名に）
@@ -132,12 +126,22 @@ const resolveReference = (source) => {
   return { raw, entry, location: entry ? pageSuffix[2] : '' };
 };
 
-const formatReferenceMeta = ({ raw, entry, location }) => {
+// 一覧・詳細・静的ページで、同じ出典に対して同じ掲載箇所を開く。
+const linkForReference = ({ raw, entry, location }) =>
+  entry?.pageLinks?.[location] ||
+  entry?.url ||
+  getLinkByReferenceKey(entry?.journal) ||
+  getLinkByReferenceKey(normalizeReference(raw));
+
+export const getSourceLink = (source) => linkForReference(resolveReference(source));
+
+const formatReferenceMeta = (reference) => {
+  const { raw, entry, location } = reference;
   const citation = entry ? formatBibliographyCitation(entry) : raw;
 
   return {
     displayLabel: [citation, location].filter(Boolean).join(' '),
-    link: entry?.pageLinks?.[location] || entry?.url || getSourceLink(raw),
+    link: linkForReference(reference),
     key: entry ? [entry.key, location].filter(Boolean).join(' ') : raw,
   };
 };

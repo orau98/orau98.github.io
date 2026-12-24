@@ -285,6 +285,38 @@ const assertIdentity = (auditRow, csvRow) => {
   }
 };
 
+// The 2026-07-12 ledger predates seven adult-season splits. Five of these
+// split a ledger update into two rows. Accept only complete, byte-equivalent
+// semantic snapshots; rejoin the five pairs solely for the historical checks.
+const splitRows = csvRows.filter(row => row.values[indexes.reference] === SOURCE);
+const isSplit = splitRows.some(row => row.values[indexes.record_id].endsWith('-adult-season'));
+if (isSplit) {
+  const fields = ['record_id', 'insect_id', 'note_type', 'content', 'reference', 'page', 'year'];
+  const entries = splitRows.map(row => fields.map(field => row.values[indexes[field]]));
+  entries.sort(([left], [right]) => (left < right ? -1 : left > right ? 1 : 0));
+  const digest = crypto.createHash('sha256').update(JSON.stringify(entries)).digest('hex');
+  const allowed = new Set([
+    '41b086e72f91591c82f0ecebd610fb87f28a007e059c5a6ac039be232939b7ca', // post-split snapshot
+    'a6e379ecf9e1359a577abe64776f687455429cde9dbddd6db466d82921e716bc', // 2026-12-15 recheck
+  ]);
+  if (splitRows.length !== 129 || !allowed.has(digest)
+    || splitRows.some(row => row.values.length !== fields.length)) {
+    throw new Error('Unexpected or partial Hamakiga2 adult-season split');
+  }
+}
+const getLedgerContent = (item, id, content) => {
+  if (!isSplit || item.note_type !== '生態情報') return content;
+  const child = byRecordId.get(id + '-adult-season');
+  if (!child) return content;
+  if (
+    child.values[indexes.insect_id] !== item.insect_id
+    || child.values[indexes.reference] !== SOURCE
+    || child.values[indexes.page] !== item.approved_page
+    || child.values[indexes.note_type] !== '出現時期'
+  ) throw new Error('Invalid Hamakiga2 split child for ' + id);
+  return child.values[indexes.content] + content;
+};
+
 const states = [];
 for (const auditRow of audit.rows) {
   const csvRow = byRecordId.get(auditRow.record_id);
@@ -295,7 +327,8 @@ for (const auditRow of audit.rows) {
       if (recalculatedRow) {
         assertIdentity(auditRow, recalculatedRow);
         if (
-          recalculatedRow.values[indexes.content] !== auditRow.approved_content
+          getLedgerContent(auditRow, recalculatedId, recalculatedRow.values[indexes.content])
+            !== auditRow.approved_content
           || recalculatedRow.values[indexes.page] !== auditRow.approved_page
           || (recalculatedRow.values[indexes.year] || '') !== ''
         ) {
@@ -347,8 +380,11 @@ const currentTypeCounts = currentSourceRows.reduce((counts, row) => {
   counts.set(type, (counts.get(type) || 0) + 1);
   return counts;
 }, new Map());
-const expectedCurrentRows = pendingCount > 0 ? 127 : 122;
-const expectedEmergence = pendingCount > 0 ? 78 : 76;
+if (isSplit && pendingCount > 0) throw new Error('Cannot replay pending updates over split rows');
+const appliedRows = isSplit ? 129 : 122;
+const appliedEmergence = isSplit ? 83 : 76;
+const expectedCurrentRows = pendingCount > 0 ? 127 : appliedRows;
+const expectedEmergence = pendingCount > 0 ? 78 : appliedEmergence;
 const expectedEcology = pendingCount > 0 ? 49 : 46;
 if (
   currentSourceRows.length !== expectedCurrentRows
@@ -422,7 +458,7 @@ for (const auditRow of audit.rows) {
     || row.insect_id !== auditRow.insect_id
     || row.note_type !== auditRow.note_type
     || row.reference !== SOURCE
-    || row.content !== auditRow.approved_content
+    || getLedgerContent(auditRow, row.record_id, row.content) !== auditRow.approved_content
     || row.page !== auditRow.approved_page
   ) {
     throw new Error('Approved note is not exact after transformation: ' + auditRow.record_id);
@@ -443,8 +479,8 @@ const outputTypeCounts = outputSourceRows.reduce((counts, row) => {
 const residualInference = outputSourceRows.filter(row => TARGET_INFERENCE_PATTERN.test(row.content));
 const residualEditorial = outputSourceRows.filter(row => EDITORIAL_PATTERN.test(row.content));
 if (
-  outputSourceRows.length !== 122
-  || (outputTypeCounts.get('出現時期') || 0) !== 76
+  outputSourceRows.length !== appliedRows
+  || (outputTypeCounts.get('出現時期') || 0) !== appliedEmergence
   || (outputTypeCounts.get('生態情報') || 0) !== 46
   || residualInference.length !== 0
   || residualEditorial.length !== 0

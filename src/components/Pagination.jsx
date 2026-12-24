@@ -3,6 +3,13 @@ import { isEnglishLocale } from '../utils/locale';
 import { buildPageItems } from '../utils/pagination';
 
 const MOBILE_QUERY = '(max-width: 639px)';
+const COMPACT_QUERY = '(max-width: 374px)';
+
+const getPageWindow = () => {
+  if (typeof window === 'undefined' || !window.matchMedia) return 5;
+  if (window.matchMedia(COMPACT_QUERY).matches) return 1;
+  return window.matchMedia(MOBILE_QUERY).matches ? 3 : 5;
+};
 
 const baseButton =
   'inline-flex min-h-[44px] items-center justify-center rounded-lg text-xs font-medium transition-all duration-200 sm:text-sm';
@@ -12,28 +19,29 @@ const idleButton =
 const Pagination = ({ currentPage, totalPages, onPageChange, locale = 'ja' }) => {
   const isEnglish = isEnglishLocale(locale);
 
-  // スマホでは現在のページの前後を減らし、「前へ・番号・次へ」を1行に収める
-  // （以前は「次へ」だけが2行目に落ち、最後のページへ直接行く手段も無かった）
-  const [isMobile, setIsMobile] = useState(() => {
-    if (typeof window === 'undefined' || !window.matchMedia) return false;
-    return window.matchMedia(MOBILE_QUERY).matches;
-  });
+  // 374px以下では前後の番号を省き、現在・最初・最後・前へ・次へを
+  // 切れずに表示する。それより広い画面では従来のページ番号を保持する。
+  const [pageWindow, setPageWindow] = useState(getPageWindow);
 
   useEffect(() => {
     if (typeof window === 'undefined' || !window.matchMedia) return undefined;
-    const media = window.matchMedia(MOBILE_QUERY);
-    const update = () => setIsMobile(media.matches);
+    const media = [window.matchMedia(MOBILE_QUERY), window.matchMedia(COMPACT_QUERY)];
+    const update = () => setPageWindow(getPageWindow());
     update();
-    if (media.addEventListener) {
-      media.addEventListener('change', update);
-      return () => media.removeEventListener('change', update);
+    for (const query of media) {
+      if (query.addEventListener) query.addEventListener('change', update);
+      else query.addListener(update);
     }
-    media.addListener(update);
-    return () => media.removeListener(update);
+    return () => {
+      for (const query of media) {
+        if (query.removeEventListener) query.removeEventListener('change', update);
+        else query.removeListener(update);
+      }
+    };
   }, []);
 
   const [jumpPage, setJumpPage] = useState('');
-  const items = buildPageItems(currentPage, totalPages, isMobile ? 3 : 5);
+  const items = buildPageItems(currentPage, totalPages, pageWindow);
 
   const handleJumpSubmit = (event) => {
     event.preventDefault();

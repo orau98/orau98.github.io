@@ -4,9 +4,836 @@ import { buildAmazonBookUrl } from './amazonAssociates.js';
 // サイトに掲載した記録の書誌情報。
 export const bibliography = [
   {
+    "key": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+    "type": "article",
+    "title": "御蔵島におけるシラホシカミキリ属2種の後食植物",
+    "authors": [
+      "高桑正敏",
+      "岸本年郎",
+      "岸田泰則",
+      "須田真一"
+    ],
+    "year": "2011",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "1",
+    "pages": "18-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-18-21.pdf"
+  },
+  {
+    "key": "sayabane-1-kurihara-fukutomi-2011-cupes",
+    "type": "article",
+    "title": "ツヤナガタマムシの寄主植物の記録",
+    "authors": [
+      "栗原隆",
+      "福富宏和"
+    ],
+    "year": "2011",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "1",
+    "pages": "26-27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-26-27.pdf"
+  },
+  {
+    "key": "sayabane-1-fukutomi-kurihara-2011-auroapicalis",
+    "type": "article",
+    "title": "日本におけるツマキナガタマムシの寄主植物および西表島からの記録",
+    "authors": [
+      "福富宏和",
+      "栗原隆"
+    ],
+    "year": "2011",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "1",
+    "pages": "27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-27.pdf"
+  },
+  {
+    "key": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus",
+    "title": "サクラサルハムシ（ハムシ科，サルハムシ亜科）の寄主植物選好性－富山県射水市の県民公園‘太閤山ランド’における大発生をめぐって－",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之",
+      "増岡裕大"
+    ],
+    "type": "article",
+    "year": "2013",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "12",
+    "pages": "38-55",
+    "pageLinks": {
+      "p. 41": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=4",
+    },
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf"
+  },
+  {
+    "key": "sayabane-12-suzuki-2013-lypesthes",
+    "title": "ニホンケブカサルハムシの新寄主植物",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2013",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "12",
+    "pages": "55",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(12)-38-55.pdf#page=18"
+  },
+  {
+    "key": "sayabane-17-suzuki-2015-basilepta",
+    "title": "アオバネサルハムシ（ハムシ科，サルハムシ亜科）の寄主植物選好性（予報）",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "17",
+    "pages": "17-21",
+    "pageLinks": {
+      "p. 18": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=2",
+      "p. 19": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=3",
+    },
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf"
+  },
+  {
+    "key": "sayabane-17-suzuki-2015-lypesthes",
+    "title": "ニホンケブカサルハムシ（ハムシ科，サルハムシ亜科）の新寄主植物（追加）",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "17",
+    "pages": "21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-17-21.pdf#page=5"
+  },
+  {
+    "key": "sayabane-17-suzuki-2015-argopistes",
+    "title": "富山県におけるヘリグロテントウトビハムシ（ハムシ科，トビハムシ亜科）の寄主植物",
+    "authors": [
+      "鈴木邦雄"
+    ],
+    "type": "article",
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "17",
+    "pages": "22-23",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(17)-22-23.pdf"
+  },
+  {
+    "key": "sayabane-5-imasaka-ishizeki-2012",
+    "title": "サツマイモヒサゴトビハムシのエンサイへの加害，および国内における分布と単為生殖個体群の存在について",
+    "authors": [
+      "今坂正一",
+      "石関博"
+    ],
+    "type": "article",
+    "year": "2012",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "5",
+    "pages": "18-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-18-21.pdf"
+  },
+  {
+    "key": "sayabane-5-kusakabe-2012",
+    "title": "シカの採食に伴う林床植生の単純化がハムシ科甲虫数種の食性に及ぼす影響",
+    "authors": [
+      "日下部良康"
+    ],
+    "type": "article",
+    "year": "2012",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "5",
+    "pages": "22-27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-22-27.pdf"
+  },
+  {
+    "key": "sayabane-10-suenaga-hori-2013",
+    "title": "北海道におけるアシナガトビハムシ属Longitarsus4種の分布記録と生態に関する知見",
+    "authors": [
+      "末長晴輝",
+      "堀繁久"
+    ],
+    "type": "article",
+    "year": "2013",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "10",
+    "pages": "20-22",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(10)-20-22.pdf"
+  },
+  {
+    "key": "sayabane-30-suzuki-minami-2018",
+    "title": "キボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布と寄主植物",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之"
+    ],
+    "type": "article",
+    "year": "2018",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "30",
+    "pages": "10-21",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf"
+  },
+  {
+    "key": "sayabane-5-takakuwa-2012-glenea",
+    "type": "article",
+    "title": "御蔵島および三宅島におけるシラホシカミキリ属の後食植物の追加知見",
+    "authors": [
+      "高桑正敏"
+    ],
+    "year": "2012",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "5",
+    "pages": "53-54",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(5)-53-54.pdf"
+  },
+  {
+    "key": "ga-tsushin-175-sugi-yamamoto-protomiselia-1993",
+    "title": "針葉樹につくフタスジヨトウ",
+    "authors": [
+      "杉繁郎",
+      "山本光人"
+    ],
+    "year": "1993",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "175",
+    "pages": "433-435",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj175.pdf#page=1"
+  },
+  {
+    "key": "ga-tsushin-195-matsuura-ueda-paracrama-1997",
+    "title": "ウスアオリンガの食草",
+    "authors": [
+      "松浦邦昭",
+      "上田明良"
+    ],
+    "year": "1997",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "195",
+    "pages": "333",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj195.pdf#page=13"
+  },
+  {
+    "key": "ga-tsushin-201-tominaga-sugi-herpetogramma-1998",
+    "title": "ヘリグロキイロノメイガの食草はクサトベラ",
+    "authors": [
+      "富永智",
+      "杉繁郎"
+    ],
+    "year": "1998",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "201",
+    "pages": "3",
+    "url": "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=3"
+  },
+  {
+    "key": "ga-tsushin-154-sugi-fluki-1989",
+    "title": "フキにつくクロフキマダラノメイガの幼虫",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1989",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "154",
+    "pages": "59-60",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=11"
+  },
+  {
+    "key": "ga-tsushin-154-ogi-lithomoia-1989",
+    "title": "シロスジキリガの食草追加",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1989",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "154",
+    "pages": "60",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=12"
+  },
+  {
+    "key": "ga-tsushin-154-ogi-lithophane-1989",
+    "title": "クモガタキリガの食草と幼虫",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1989",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "154",
+    "pages": "61",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=13"
+  },
+  {
+    "key": "ga-tsushin-156-iwasaki-herminia-1989",
+    "title": "キタミスジアツバの幼虫飼育の1例",
+    "authors": [
+      "岩崎史郎"
+    ],
+    "year": "1989",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "156",
+    "pages": "81-82",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=1"
+  },
+  {
+    "key": "ga-tsushin-156-iwasaki-meganephria-1989",
+    "title": "ミドリハガタヨトウの幼虫と食樹",
+    "authors": [
+      "岩崎史郎"
+    ],
+    "year": "1989",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "156",
+    "pages": "82",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=2"
+  },
+  {
+    "key": "ga-tsushin-156-nakamura-sugi-quadricalcarifera-1989",
+    "title": "プライヤアオシャチホコの新食樹",
+    "authors": [
+      "中村正直",
+      "杉繁郎"
+    ],
+    "year": "1989",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "156",
+    "pages": "86",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=6"
+  },
+  {
+    "key": "ga-tsushin-158-ogi-euclidia-1990",
+    "title": "ツメクサキシタバの食草と幼虫",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1990",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "158",
+    "pages": "129",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj158.pdf#page=1"
+  },
+  {
+    "key": "ga-tsushin-158-ogi-xestia-1990",
+    "title": "クロフトビイロヤガの幼虫と食草",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1990",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "158",
+    "pages": "132",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj158.pdf#page=4"
+  },
+  {
+    "key": "ga-tsushin-159-ogi-erythroplusia-1990",
+    "title": "ギンスジキンウワバおよびセアカキンウワバの食草",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1990",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "159",
+    "pages": "146",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj159.pdf#page=2"
+  },
+  {
+    "key": "ga-tsushin-157-nakamura-rivula-1990",
+    "title": "クリイロアツバの幼生期",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1990",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "157",
+    "pages": "101-106",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj157.pdf#page=5"
+  },
+  {
+    "key": "ga-tsushin-160-nakamura-funakoshi-conistra-1990",
+    "title": "イセキリガの幼生期：ツゲを食する6番目の蛾の発見",
+    "authors": [
+      "中村正直",
+      "船越進太郎"
+    ],
+    "year": "1990",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "160",
+    "pages": "162-168",
+    "url": "https://publ.moth.jp/tsushin/151-200/jhj160.pdf#page=2"
+  },
+  {
+    "key": "ga-tsushin-129-p62-watanabe",
+    "title": "シロシタホタルガの一食樹",
+    "authors": [
+      "渡辺一雄"
+    ],
+    "year": "1984",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "129",
+    "pages": "62",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=14"
+  },
+  {
+    "key": "ga-tsushin-131-p93-sugi",
+    "title": "ウスマダラアツバの食樹はハクウンボク",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1985",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "131",
+    "pages": "93",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=13"
+  },
+  {
+    "key": "ga-tsushin-132-p103-sugi",
+    "title": "奄美大島でクロツバメの大発生",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1985",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "132",
+    "pages": "103",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj132.pdf#page=7"
+  },
+  {
+    "key": "ga-tsushin-137-p183-togashi-exact",
+    "title": "石川県産ガ類の食草5",
+    "authors": [
+      "富樫一次"
+    ],
+    "year": "1986",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "137",
+    "pages": "183-185",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7"
+  },
+  {
+    "key": "ga-tsushin-142-p267-nakamura-yamamoto",
+    "title": "フジシロミャクヨトウの幼虫と蛹（富士山亜高山帯砂礫地帯の蛾I）",
+    "authors": [
+      "中村正直",
+      "山本光人"
+    ],
+    "year": "1987",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "142",
+    "pages": "267-270",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj142.pdf#page=11"
+  },
+  {
+    "key": "ga-tsushin-143-p281-nakamura",
+    "title": "モンムラサキクチバの食草",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1987",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "143",
+    "pages": "281",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj143.pdf#page=9"
+  },
+  {
+    "key": "ga-tsushin-103-p37-miyata",
+    "title": "リュウキュウキノカワガの幼期について",
+    "authors": [
+      "宮田保"
+    ],
+    "year": "1979",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "103",
+    "pages": "37-39",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj103.pdf#page=3"
+  },
+  {
+    "key": "ga-tsushin-103-p39-sugi",
+    "title": "シメキクロコブガ幼虫をクヌギでとる",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1979",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "103",
+    "pages": "39",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj103.pdf#page=5"
+  },
+  {
+    "key": "ga-tsushin-109-iijima-1980-list-v",
+    "title": "北海道東部の蛾類目録（V）",
+    "authors": [
+      "飯島一雄"
+    ],
+    "year": "1980",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "109",
+    "pages": "131-141",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj109.pdf#page=1"
+  },
+  {
+    "key": "ga-tsushin-114-p221-kogi",
+    "title": "Eucarta 属（ヤガ科）2種の幼虫",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1982",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "114",
+    "pages": "221-222",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj114.pdf#page=9"
+  },
+  {
+    "key": "ga-tsushin-114-p222-kogi",
+    "title": "オビウスイロヨトウの幼虫",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1982",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "114",
+    "pages": "222",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj114.pdf#page=10"
+  },
+  {
+    "key": "ga-tsushin-116-p247-kogi",
+    "title": "Lygephila 属4種の食草と幼虫",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1982",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "116",
+    "pages": "247-249",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj116.pdf#page=3"
+  },
+  {
+    "key": "ga-tsushin-118-p286-sugi",
+    "title": "イワシモツケにつくアズミキシタバ幼虫の発見",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1982",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "118",
+    "pages": "286-288",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=6"
+  },
+  {
+    "key": "ga-tsushin-118-p291-sugi",
+    "title": "ナシについていたノコメキシタバ幼虫",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1982",
+    "journal": "蛾類通信",
+    "type": "article",
+    "issue": "118",
+    "pages": "291",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=11"
+  },
+  {
+    "key": "ga-tsushin-165-sugi-1991-artemisia",
+    "type": "article",
+    "title": "アサギリヨトウの食草はヨモギ",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1991",
+    "journal": "蛾類通信",
+    "issue": "165",
+    "pages": "270",
+    "pageLinks": {
+      "p. 270": "https://publ.moth.jp/tsushin/151-200/jhj165.pdf#page=14"
+    }
+  },
+  {
+    "key": "ga-tsushin-201-tominaga-1998-thyridid-pyralid",
+    "type": "article",
+    "title": "沖縄本島におけるマドガ1種とノメイガ2種の食草",
+    "authors": [
+      "富永智"
+    ],
+    "year": "1998",
+    "journal": "蛾類通信",
+    "issue": "201",
+    "pages": "7-8",
+    "pageLinks": {
+      "p. 7": "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=7"
+    }
+  },
+  {
+    "key": "ga-tsushin-204-murase-1999-phycitinae",
+    "type": "article",
+    "title": "マダラメイガ2種の幼虫",
+    "authors": [
+      "村瀬ますみ"
+    ],
+    "year": "1999",
+    "journal": "蛾類通信",
+    "issue": "204",
+    "pages": "61-62",
+    "pageLinks": {
+      "p. 61": "https://publ.moth.jp/tsushin/201-250/jhj204.pdf#page=5"
+    }
+  },
+  {
+    "key": "ga-tsushin-204-murase-1999-moca",
+    "type": "article",
+    "title": "カザリニセハマキの幼虫をイボタノキから採集",
+    "authors": [
+      "村瀬ますみ"
+    ],
+    "year": "1999",
+    "journal": "蛾類通信",
+    "issue": "204",
+    "pages": "62",
+    "pageLinks": {
+      "p. 62": "https://publ.moth.jp/tsushin/201-250/jhj204.pdf#page=6"
+    }
+  },
+  {
+    "key": "ga-tsushin-168-nakamura-1992",
+    "type": "article",
+    "title": "アカマエアオリンガの新食草",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1992",
+    "journal": "蛾類通信",
+    "issue": "168",
+    "pages": "317",
+    "pageLinks": {
+      "p. 317": "https://publ.moth.jp/tsushin/151-200/jhj168.pdf#page=13"
+    }
+  },
+  {
+    "key": "ga-tsushin-168-nishihara-1992-tamba",
+    "type": "article",
+    "title": "チョウセンツマキリアツバの追加食草について",
+    "authors": [
+      "西原かよ子"
+    ],
+    "year": "1992",
+    "journal": "蛾類通信",
+    "issue": "168",
+    "pages": "317",
+    "pageLinks": {
+      "p. 317": "https://publ.moth.jp/tsushin/151-200/jhj168.pdf#page=13"
+    }
+  },
+  {
+    "key": "ga-tsushin-168-nishihara-1992-eterusia",
+    "type": "article",
+    "title": "オキナワルリチラシの幼生期について",
+    "authors": [
+      "西原かよ子"
+    ],
+    "year": "1992",
+    "journal": "蛾類通信",
+    "issue": "168",
+    "pages": "307-317",
+    "pageLinks": {
+      "p. 309": "https://publ.moth.jp/tsushin/151-200/jhj168.pdf#page=5",
+      "p. 315": "https://publ.moth.jp/tsushin/151-200/jhj168.pdf#page=11"
+    }
+  },
+  {
+    "key": "ga-tsushin-136-ogi-1986-hydraecia",
+    "type": "article",
+    "title": "フキヨトウの幼虫と食草",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1986",
+    "journal": "蛾類通信",
+    "issue": "136",
+    "pages": "168",
+    "pageLinks": {
+      "p. 168": "https://publ.moth.jp/tsushin/101-150/jhj136.pdf#page=8"
+    }
+  },
+  {
+    "key": "ga-tsushin-121-ogi-1983-jodia",
+    "type": "article",
+    "title": "ミスジキリガの食草追加",
+    "authors": [
+      "小木広行"
+    ],
+    "year": "1983",
+    "journal": "蛾類通信",
+    "issue": "121",
+    "pages": "331",
+    "pageLinks": {
+      "p. 331": "https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=3"
+    }
+  },
+  {
+    "key": "ga-tsushin-163-sugi-1991-sphinx",
+    "type": "article",
+    "title": "東京都内でツツジにつくコエビガラスズメ",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1991",
+    "journal": "蛾類通信",
+    "issue": "163",
+    "pages": "219",
+    "pageLinks": {
+      "p. 219": "https://publ.moth.jp/tsushin/151-200/jhj163.pdf#page=11"
+    }
+  },
+  {
+    "key": "ga-tsushin-166-sugi-1992-narangodes",
+    "type": "article",
+    "title": "リュウキュウマツを食樹とするリュウキュウコリンガの幼生期",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1992",
+    "journal": "蛾類通信",
+    "issue": "166",
+    "pages": "273-275",
+    "pageLinks": {
+      "p. 274": "https://publ.moth.jp/tsushin/151-200/jhj166.pdf#page=2"
+    }
+  },
+  {
+    "key": "ga-tsushin-170-sugi-1992-anacronicta",
+    "type": "article",
+    "title": "ナマリケンモンの飼育",
+    "authors": [
+      "杉繁郎"
+    ],
+    "year": "1992",
+    "journal": "蛾類通信",
+    "issue": "170",
+    "pages": "366",
+    "pageLinks": {
+      "p. 366": "https://publ.moth.jp/tsushin/151-200/jhj170.pdf#page=14"
+    }
+  },
+  {
+    "key": "ga-tsushin-172-nakamura-1993-balataea",
+    "type": "article",
+    "title": "ヤホシホソマダラの幼虫",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1993",
+    "journal": "蛾類通信",
+    "issue": "172",
+    "pages": "385-388",
+    "pageLinks": {
+      "p. 385": "https://publ.moth.jp/tsushin/151-200/jhj172.pdf#page=1"
+    }
+  },
+  {
+    "key": "ga-tsushin-202-tominaga-1999-hyposidra",
+    "type": "article",
+    "title": "ミカンコエダシャクの食草としてのサルスベリ",
+    "authors": [
+      "富永智"
+    ],
+    "year": "1999",
+    "journal": "蛾類通信",
+    "issue": "202",
+    "pages": "20",
+    "pageLinks": {
+      "p. 20": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=4"
+    }
+  },
+  {
+    "key": "ga-tsushin-124-nakamura-1984-spodoptera",
+    "type": "article",
+    "title": "日本でのシロイチモジヨトウの飼育例",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1984",
+    "journal": "蛾類通信",
+    "issue": "124",
+    "pages": "382",
+    "pageLinks": {
+      "p. 382": "https://publ.moth.jp/tsushin/101-150/jhj124.pdf#page=6"
+    }
+  },
+  {
+    "key": "ga-tsushin-128-nakamura-1984-fallax-flavomacula",
+    "type": "article",
+    "title": "アトヘリヒトホシアツバとキボシアツバの食草",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1984",
+    "journal": "蛾類通信",
+    "issue": "128",
+    "pages": "46",
+    "pageLinks": {
+      "p. 46": "https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=14"
+    }
+  },
+  {
+    "key": "ga-tsushin-194-murase-1997-vitex",
+    "type": "article",
+    "title": "ハマゴウに寄生する蛾3種",
+    "authors": [
+      "村瀬ますみ"
+    ],
+    "year": "1997",
+    "journal": "蛾類通信",
+    "issue": "194",
+    "pages": "312-313",
+    "pageLinks": {
+      "p. 312": "https://publ.moth.jp/tsushin/151-200/jhj194.pdf#page=8"
+    }
+  },
+  {
+    "key": "ga-tsushin-181-nakamura-1994-peridroma",
+    "type": "article",
+    "title": "ニセタマナヤガ幼虫の奇妙な食性について",
+    "authors": [
+      "中村正直"
+    ],
+    "year": "1994",
+    "journal": "蛾類通信",
+    "issue": "181",
+    "pages": "85-86",
+    "pageLinks": {
+      "p. 85": "https://publ.moth.jp/tsushin/151-200/jhj181.pdf#page=3"
+    }
+  },
+  {
     key: 'nihonsan-garui-hyojun-1',
     title: '日本産蛾類標準図鑑 1',
-    authors: ['岸田泰則'],
+    editors: ['岸田泰則'],
     year: '2011',
     publisher: '学研教育出版',
     pages: '352p',
@@ -18,6 +845,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-1',
+    url: 'https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view',
     references: ['神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)'],
     type: 'article',
     title: '日本産ハムシ科生態覚書 (1)',
@@ -25,10 +853,16 @@ export const bibliography = [
     year: '2006',
     journal: '神奈川虫報',
     issue: '156',
-    pages: '1-8'
+    pages: '1-8',
+    pageLinks: {
+      "pp. 5–6": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
+      "p. 4": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
+      "p. 5": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view"
+    },
   },
   {
     key: 'hamushi-notes-2',
+    url: 'https://drive.google.com/file/d/1adj-t2WBb_2HaWcvay7Gi7xLvLUlGOyu/view',
     references: ['神奈川虫報 (157): 日本産ハムシ科生態覚書 (2)'],
     type: 'article',
     title: '日本産ハムシ科生態覚書 (2)',
@@ -50,6 +884,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-4',
+    url: 'https://drive.google.com/file/d/1X_SIRZWD7p9eXdgErxMt-n66GhPptVH/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (4)',
     authors: ['滝沢 春雄'],
@@ -60,6 +895,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-5',
+    url: 'https://drive.google.com/file/d/1spCNwXgiP5OYw-GBRZvVRWC-NCNGESOY/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (5)',
     authors: ['滝沢 春雄'],
@@ -71,7 +907,7 @@ export const bibliography = [
   {
     key: 'nihonsan-garui-hyojun-2',
     title: '日本産蛾類標準図鑑 2',
-    authors: ['岸田泰則'],
+    editors: ['岸田泰則'],
     year: '2011',
     publisher: '学研教育出版',
     pages: '416p',
@@ -84,7 +920,7 @@ export const bibliography = [
   {
     key: 'nihonsan-garui-hyojun-3',
     title: '日本産蛾類標準図鑑 3',
-    authors: ['広渡 俊哉', '那須 義次', '坂巻 祥孝'],
+    editors: ['広渡 俊哉', '那須 義次', '坂巻 祥孝', '岸田 泰則'],
     year: '2013',
     publisher: '学研教育出版',
     pages: '359p',
@@ -131,6 +967,8 @@ export const bibliography = [
     editors: ['大橋広好', '門田裕一', '邑田仁', '米倉浩司', '木原浩'],
     year: '2021',
     publisher: '平凡社',
+    pages: '717p、図版668p',
+    size: '18cm',
     isbn13: '978-4-582-53538-9',
     url: 'https://ndlsearch.ndl.go.jp/books/R100000002-I031508900',
   },
@@ -141,6 +979,8 @@ export const bibliography = [
     editors: ['大橋広好', '門田裕一', '邑田仁', '米倉浩司', '木原浩'],
     year: '2021',
     publisher: '平凡社',
+    pages: '741p、図版664p',
+    size: '18cm',
     isbn13: '978-4-582-53539-6',
     url: 'https://ndlsearch.ndl.go.jp/books/R100000002-I031508901',
   },
@@ -150,6 +990,8 @@ export const bibliography = [
     authors: ['中島 秀雄', '小林 秀紀'],
     year: '2017',
     publisher: 'むし社',
+    pages: '152p',
+    size: '31cm',
     isbn13: '978-4-943955-51-1',
     url: 'https://www.mushi-sha.co.jp/shopdetail/000000000509/ct6/page1/recommend/'
   },
@@ -168,32 +1010,38 @@ export const bibliography = [
   {
     key: 'nihon-no-hamakiga-1',
     title: '日本のハマキガ 1',
+    subtitle: 'モグリヒメハマキガ族（鱗翅目，ハマキガ科，ヒメハマキガ亜科）',
+    note: 'Tinea 26 (Supplement 1)',
     authors: ['那須 義次'],
     year: '2021',
     publisher: '日本蛾類学会',
     place: 'つくば',
     pages: '171p',
-    url: 'https://www.moth.jp/pubs/special'
+    url: 'https://publ.moth.jp/special/vol26sup1.pdf'
   },
   {
     key: 'nihon-no-hamakiga-2',
     title: '日本のハマキガ 2',
+    subtitle: 'ハラブトヒメハマキガ族，クラークヒメハマキガ族，トガリバヒメハマキガ族およびカギバヒメハマキガ族（鱗翅目，ハマキガ科，ヒメハマキガ亜科）',
+    note: 'Tinea 26 (Supplement 2)',
     authors: ['那須 義次'],
     year: '2022',
     publisher: '日本蛾類学会',
     place: 'つくば',
     pages: '88p',
-    url: 'https://www.moth.jp/pubs/special'
+    url: 'https://publ.moth.jp/special/vol26sup2.pdf'
   },
   {
     key: 'nihon-no-hamakiga-3',
     title: '日本のハマキガ 3',
+    subtitle: 'ヒメハマキガ族およびカギバヒメハマキガ族とモグリヒメハマキガ族の補遺（鱗翅目，ハマキガ科，ヒメハマキガ亜科）',
+    note: 'Tinea 27 (Supplement 1)',
     authors: ['那須 義次'],
     year: '2024',
     publisher: '日本蛾類学会',
     place: 'つくば',
     pages: '155p',
-    url: 'https://www.moth.jp/pubs/special'
+    url: 'https://publ.moth.jp/special/vol27sup1.pdf'
   },
   {
     key: 'nihonsan-tamamushi-daizukan',
@@ -221,6 +1069,7 @@ export const bibliography = [
   },
   {
     key: 'nihonsan-hamushi-seitai-obogaki',
+    url: 'https://drive.google.com/file/d/1MEtH7_TKIue3ZlE4wsr5GIBRnCUso_Y7/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (6)',
     authors: ['滝沢 春雄'],
@@ -241,6 +1090,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-8',
+    url: 'https://drive.google.com/file/d/15E5qi-gbM3k0hHROwfNAjOgMrq5kwHAH/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (8)',
     authors: ['滝沢 春雄'],
@@ -251,6 +1101,7 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-303-eda-2022a',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj303.pdf#page=1',
     type: 'article',
     title: '利尻島で採集された日本未記録のMetaxmeste phrygialis (Hübner) リシリノクルマメイガ（新称）について',
     authors: ['枝恵太郎'],
@@ -438,7 +1289,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '149-151'
+    pages: '149-151',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=1'
   },
   {
     key: 'ga-tsushin-305-yagi-2023',
@@ -469,7 +1321,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '154-158'
+    pages: '154-158',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=6'
   },
   {
     key: 'ga-tsushin-305-kohno-2023',
@@ -480,7 +1333,8 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '161-162'
+    pages: '161-162',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=13'
   },
   {
     key: 'ga-tsushin-305-matsui-2023',
@@ -491,12 +1345,14 @@ export const bibliography = [
     year: '2023',
     journal: '蛾類通信',
     issue: '305',
-    pages: '164-166'
+    pages: '164-166',
+    url: 'https://publ.moth.jp/tsushin/301-350/jhj305.pdf#page=16'
   },
   {
     key: 'nihonsan-kamikiri',
     title: '日本産カミキリムシ',
-    authors: ['大林 延夫', '新里 達也'],
+    editors: ['大林 延夫', '新里 達也'],
+    editorRole: '編著',
     year: '2007',
     publisher: '東海大学出版会',
     pages: '818p',
@@ -523,6 +1379,7 @@ export const bibliography = [
     year: '1983',
     publisher: '全国農村教育協会',
     pages: '545p',
+    size: '22cm',
     isbn10: '4881370170',
     isbn13: '978-4-88137-017-9',
     url: buildAmazonBookUrl('4881370170')
@@ -549,7 +1406,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '21',
     issue: '2',
-    pages: '57-69'
+    pages: '57-69',
+    url: 'https://publ.moth.jp/tinea/tinea21-2.pdf#page=15'
   },
   {
     key: 'tinea-21-5-sato-2011',
@@ -561,7 +1419,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '21',
     issue: '5',
-    pages: '259-267'
+    pages: '259-267',
+    url: 'https://publ.moth.jp/tinea/tinea21-5.pdf#page=23'
   },
   {
     key: 'tinea-22-1-nasu-2012',
@@ -573,7 +1432,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '22',
     issue: '1',
-    pages: '12-24'
+    pages: '12-24',
+    url: 'https://publ.moth.jp/tinea/tinea22-1.pdf#page=14'
   },
   {
     key: 'tinea-22-3-gielis-2013',
@@ -585,7 +1445,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '22',
     issue: '3',
-    pages: '149-155'
+    pages: '149-155',
+    url: 'https://publ.moth.jp/tinea/tinea22-3.pdf#page=3'
   },
   {
     key: 'tinea-23-1-kishida-2014',
@@ -597,7 +1458,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '1',
-    pages: '4-9'
+    pages: '4-9',
+    url: 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=6'
   },
   {
     key: 'tinea-23-1-hirano-2014',
@@ -609,7 +1471,9 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '1',
-    pages: '19-32'
+    pages: '19-32',
+    pageLinks: { 'p. 24': 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=26' },
+    url: 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=21'
   },
   {
     key: 'tinea-23-4-arita-2016',
@@ -621,7 +1485,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '4',
-    pages: '184-198'
+    pages: '184-198',
+    url: 'https://publ.moth.jp/tinea/tinea23-4.pdf#page=10'
   },
   {
     key: 'tinea-23-4-nakao-2016',
@@ -644,7 +1509,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '23',
     issue: '4',
-    pages: '216-219'
+    pages: '216-219',
+    url: 'https://publ.moth.jp/tinea/tinea23-4.pdf#page=42'
   },
   {
     key: 'tinea-25-1-hashimoto-2019',
@@ -656,7 +1522,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '25',
     issue: '1',
-    pages: '45-65'
+    pages: '45-65',
+    url: 'https://publ.moth.jp/tinea/tinea25-1.pdf#page=47'
   },
   {
     key: 'tinea-26-1-nasu-2021',
@@ -668,7 +1535,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '26',
     issue: '1',
-    pages: '66-78'
+    pages: '66-78',
+    url: 'https://publ.moth.jp/tinea/tinea26-1.pdf#page=68'
   },
   {
     key: 'tinea-26-4-yata-2023',
@@ -680,7 +1548,8 @@ export const bibliography = [
     journal: 'Tinea',
     volume: '26',
     issue: '4',
-    pages: '392-399'
+    pages: '392-399',
+    url: 'https://publ.moth.jp/tinea/tinea26-4.pdf#page=94'
   }
 ,
   {
@@ -694,7 +1563,7 @@ export const bibliography = [
     volume: '61',
     issue: '2',
     pages: '197-202',
-    url: 'https://dl.ndl.go.jp/pid/10654502'
+    url: 'https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10654502#page=1'
   },
   {
     key: 'ga-tsushin-103-yamamoto-1979',
@@ -705,7 +1574,8 @@ export const bibliography = [
     year: '1979',
     journal: '蛾類通信',
     issue: '103',
-    pages: '48'
+    pages: '48',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj103.pdf#page=14",
   },
   {
     key: 'ga-tsushin-103-sugi-1979',
@@ -738,7 +1608,8 @@ export const bibliography = [
     year: '1981',
     journal: '蛾類通信',
     issue: '111',
-    pages: '173-176'
+    pages: '173-176',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj111.pdf#page=9",
   },
   {
     key: 'ga-tsushin-114-sugi-1982a',
@@ -753,10 +1624,10 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-114-togashi-1982',
-    references: ["富樫一次 (1983) 蛾類通信120:315-316"],
+    references: ["富樫一次 (1983) 蛾類通信120:315-316", "石川県産蛾類の食草 1"],
     url: 'https://publ.moth.jp/tsushin/101-150/jhj120.pdf#page=3',
     type: 'article',
-    title: '石川県産蛾類の食草 1',
+    title: '石川県産ガ類の食草 1',
     authors: ['富樫一次'],
     year: '1983',
     journal: '蛾類通信',
@@ -783,7 +1654,8 @@ export const bibliography = [
     year: '1982',
     journal: '蛾類通信',
     issue: '116',
-    pages: '250-255'
+    pages: '250-255',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj116.pdf#page=6",
   },
   {
     key: 'ga-tsushin-118-ohwada-1982b',
@@ -794,7 +1666,8 @@ export const bibliography = [
     year: '1982',
     journal: '蛾類通信',
     issue: '118',
-    pages: '288'
+    pages: '288',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj118.pdf#page=8",
   },
   {
     key: 'ga-tsushin-119-yamamoto-1982',
@@ -805,7 +1678,8 @@ export const bibliography = [
     year: '1982',
     journal: '蛾類通信',
     issue: '119',
-    pages: '297'
+    pages: '297',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj119.pdf#page=1",
   },
   {
     key: 'ga-tsushin-120-ogi-1983',
@@ -815,7 +1689,10 @@ export const bibliography = [
     year: '1983',
     journal: '蛾類通信',
     issue: '120',
-    pages: '319'
+    pages: '319',
+    pageLinks: {
+      "p. 319": "https://publ.moth.jp/tsushin/101-150/jhj120.pdf#page=7"
+    },
   },
   {
     key: 'ga-tsushin-121-togashi-1983',
@@ -837,7 +1714,8 @@ export const bibliography = [
     year: '1983',
     journal: '蛾類通信',
     issue: '121',
-    pages: '335'
+    pages: '335',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=7'
   },
   {
     key: 'ga-tsushin-122-ohwada-yamamoto-1983',
@@ -848,7 +1726,8 @@ export const bibliography = [
     year: '1983',
     journal: '蛾類通信',
     issue: '122',
-    pages: '345-352'
+    pages: '345-352',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj122.pdf#page=1",
   },
   {
     key: 'ga-tsushin-123-kita-1983',
@@ -859,7 +1738,8 @@ export const bibliography = [
     year: '1983',
     journal: '蛾類通信',
     issue: '123',
-    pages: '371'
+    pages: '371',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj123.pdf#page=11",
   },
   {
     key: 'ga-tsushin-124-watanabe-1984',
@@ -873,26 +1753,88 @@ export const bibliography = [
     pages: '389'
   },
   {
+    key: 'ga-tsushin-125-kogi-1984-p393',
+    references: ["小木広行 (1984) 蛾類通信125:393-394"],
+    type: 'article',
+    title: 'ウスアオヨトウの幼虫と食草',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '125',
+    pages: '393-394',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=1'
+  },
+  {
+    key: 'ga-tsushin-125-kogi-1984-p399',
+    references: ["小木広行 (1984) 蛾類通信125:399"],
+    type: 'article',
+    title: 'カギモンヤガの食草と幼虫',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '125',
+    pages: '399',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=7'
+  },
+  {
+    key: 'ga-tsushin-125-kogi-1984-p406',
+    references: ["小木広行 (1984) 蛾類通信125:406"],
+    type: 'article',
+    title: 'ビロードコヤガの幼虫と食草',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '125',
+    pages: '406',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=14'
+  },
+  {
     key: 'ga-tsushin-126-ogi-1984',
-    references: ["小木広行 (1984)"],
+    references: ["小木広行 (1984) 蛾類通信126:1"],
     type: 'article',
     title: 'シラクモアツバの食草と幼虫',
     authors: ['小木広行'],
     year: '1984',
     journal: '蛾類通信',
     issue: '126',
-    pages: '1'
+    pages: '1',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=1'
   },
   {
-    key: 'ga-tsushin-126-gyotoku-1984',
-    references: ["行徳直巳 (1984)"],
+    key: 'ga-tsushin-126-gyotoku-1984-p2',
+    references: ["行徳直己 (1984) 蛾類通信126:2-3"],
     type: 'article',
-    title: 'クロモンシタバ幼虫の食樹と採集資料',
-    authors: ['行徳直巳'],
+    title: 'マルバネキシタケンモンの食樹と採集資料',
+    authors: ['行徳直己'],
     year: '1984',
     journal: '蛾類通信',
     issue: '126',
-    pages: '7-9'
+    pages: '2-3',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=2'
+  },
+  {
+    key: 'ga-tsushin-126-gyotoku-1984',
+    references: ["行徳直己 (1984) 蛾類通信126:7-8"],
+    type: 'article',
+    title: 'クロモンシタバ幼虫の食樹と採集資料',
+    authors: ['行徳直己'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '126',
+    pages: '7-8',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=7'
+  },
+  {
+    key: 'ga-tsushin-128-kogi-1984-p44',
+    references: ["小木広行 (1984) 蛾類通信128:44-45"],
+    type: 'article',
+    title: 'オオシラホシヨトウおよびオオチャイロヨトウの幼虫と食草',
+    authors: ['小木広行'],
+    year: '1984',
+    journal: '蛾類通信',
+    issue: '128',
+    pages: '44-45',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=12'
   },
   {
     key: 'ga-tsushin-126-togashi-1984',
@@ -902,7 +1844,10 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '126',
-    pages: '9-11'
+    pages: '9-10',
+    pageLinks: {
+      "p. 9": "https://publ.moth.jp/tsushin/101-150/jhj126.pdf#page=9"
+    },
   },
   {
     key: 'ga-tsushin-127-nakamura-1984',
@@ -912,7 +1857,10 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '127',
-    pages: '27-29'
+    pages: '27-29',
+    pageLinks: {
+      "p. 27": "https://publ.moth.jp/tsushin/101-150/jhj127.pdf#page=11"
+    },
   },
   {
     key: 'ga-tsushin-128-nakamura-1984',
@@ -923,7 +1871,8 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '128',
-    pages: '34'
+    pages: '34',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj128.pdf#page=2'
   },
   {
     key: 'ga-tsushin-129-ito-1984',
@@ -934,7 +1883,8 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '129',
-    pages: '51-52'
+    pages: '51-52',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=3",
   },
   {
     key: 'ga-tsushin-129-togashi-1984',
@@ -945,7 +1895,12 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '129',
-    pages: '59-62'
+    pages: '59-62',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=12",
+    pageLinks: {
+      "p. 59": "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=11",
+      "p. 61": "https://publ.moth.jp/tsushin/101-150/jhj129.pdf#page=13"
+    },
   },
   {
     key: 'ga-tsushin-130-fujisawa-1985a',
@@ -956,7 +1911,8 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '130',
-    pages: '65-67'
+    pages: '65-67',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj130.pdf#page=1",
   },
   {
     key: 'ga-tsushin-130-ogi-1985a',
@@ -966,7 +1922,10 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '130',
-    pages: '68'
+    pages: '68',
+    pageLinks: {
+      "p. 68": "https://publ.moth.jp/tsushin/101-150/jhj130.pdf#page=4"
+    },
   },
   {
     key: 'ga-tsushin-131-ogi-1985a',
@@ -976,7 +1935,10 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '131',
-    pages: '83'
+    pages: '83',
+    pageLinks: {
+      "p. 83": "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=3"
+    },
   },
   {
     key: 'ga-tsushin-131-sugi-1985',
@@ -997,7 +1959,11 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '132',
-    pages: '97-98'
+    pages: '97-98',
+    pageLinks: {
+      "p. 97": "https://publ.moth.jp/tsushin/101-150/jhj132.pdf#page=1",
+      "p. 98": "https://publ.moth.jp/tsushin/101-150/jhj132.pdf#page=2"
+    },
   },
   {
     key: 'ga-tsushin-132-togashi-1985',
@@ -1008,7 +1974,8 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '132',
-    pages: '109-111'
+    pages: '109-111',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj132.pdf#page=13",
   },
   {
     key: 'ga-tsushin-133-yasuda-watanabe-1985',
@@ -1019,7 +1986,8 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '133',
-    pages: '118-121'
+    pages: '118-121',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=6",
   },
   {
     key: 'ga-tsushin-133-ogi-1985',
@@ -1029,7 +1997,11 @@ export const bibliography = [
     year: '1985',
     journal: '蛾類通信',
     issue: '133',
-    pages: '123-124'
+    pages: '123-124',
+    pageLinks: {
+      "p. 123": "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=11",
+      "p. 124": "https://publ.moth.jp/tsushin/101-150/jhj133.pdf#page=12"
+    },
   },
   {
     key: 'ga-tsushin-134-ogi-1986a',
@@ -1039,7 +2011,11 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '134',
-    pages: '142-143'
+    pages: '142-143',
+    pageLinks: {
+      "p. 142": "https://publ.moth.jp/tsushin/101-150/jhj134.pdf#page=14",
+      "pp. 142–143": "https://publ.moth.jp/tsushin/101-150/jhj134.pdf#page=14"
+    },
   },
   {
     key: 'ga-tsushin-134-ogi-1986b',
@@ -1049,7 +2025,10 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '134',
-    pages: '143'
+    pages: '143',
+    pageLinks: {
+      "p. 143": "https://publ.moth.jp/tsushin/101-150/jhj134.pdf#page=15"
+    },
   },
   {
     key: 'ga-tsushin-135-ogi-1986',
@@ -1059,7 +2038,12 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '135',
-    pages: '145-146'
+    pages: '145-146',
+    pageLinks: {
+      "p. 145": "https://publ.moth.jp/tsushin/101-150/jhj135.pdf#page=1",
+      "pp. 145–146": "https://publ.moth.jp/tsushin/101-150/jhj135.pdf#page=1",
+      "p. 146": "https://publ.moth.jp/tsushin/101-150/jhj135.pdf#page=2"
+    },
   },
   {
     key: 'ga-tsushin-135-sato-1986',
@@ -1069,7 +2053,10 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '135',
-    pages: '147-154'
+    pages: '147-154',
+    pageLinks: {
+      "p. 154": "https://publ.moth.jp/tsushin/101-150/jhj135.pdf#page=10"
+    },
   },
   {
     key: 'ga-tsushin-137-togashi-1986',
@@ -1080,7 +2067,8 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '137',
-    pages: '183-185'
+    pages: '183-185',
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7'
   },
   {
     key: 'ga-tsushin-137-sato-1986',
@@ -1101,13 +2089,15 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '139',
-    pages: '209-210'
+    pages: '209-210',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj139.pdf#page=1",
   },
   {
     key: 'ga-tsushin-139-nishio-1986',
-    references: ["西尾規孝 (1986)"],
+    references: ["西尾規孝 (1986)", "西尾規孝 (1986) 蛾類通信139号", "オレクギリンガの営巣"],
+    url: 'https://publ.moth.jp/tsushin/101-150/jhj139.pdf#page=8',
     type: 'article',
-    title: 'オレクギリンガの営巣',
+    title: 'オレクギリンガの営繭',
     authors: ['西尾規孝'],
     year: '1986',
     journal: '蛾類通信',
@@ -1123,7 +2113,8 @@ export const bibliography = [
     year: '1986',
     journal: '蛾類通信',
     issue: '139',
-    pages: '216'
+    pages: '216',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj139.pdf#page=8",
   },
   {
     key: 'ga-tsushin-140-nozaki-1987',
@@ -1134,7 +2125,8 @@ export const bibliography = [
     year: '1987',
     journal: '蛾類通信',
     issue: '140',
-    pages: '225-227'
+    pages: '225-227',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj140.pdf#page=1",
   },
   {
     key: 'ga-tsushin-140-ogi-1987a',
@@ -1154,7 +2146,10 @@ export const bibliography = [
     year: '1987',
     journal: '蛾類通信',
     issue: '141',
-    pages: '244'
+    pages: '244',
+    pageLinks: {
+      "p. 244": "https://publ.moth.jp/tsushin/101-150/jhj141.pdf#page=4"
+    },
   },
   {
     key: 'ga-tsushin-142-nakamura-1987',
@@ -1175,7 +2170,10 @@ export const bibliography = [
     year: '1988',
     journal: '蛾類通信',
     issue: '148',
-    pages: '362'
+    pages: '362',
+    pageLinks: {
+      "p. 362": "https://publ.moth.jp/tsushin/101-150/jhj148.pdf#page=10"
+    },
   },
   {
     key: 'ga-tsushin-149-nakamura-yamamoto-1988',
@@ -1186,7 +2184,8 @@ export const bibliography = [
     year: '1988',
     journal: '蛾類通信',
     issue: '149',
-    pages: '369-372'
+    pages: '369-372',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj149.pdf#page=1",
   },
   {
     key: 'ga-tsushin-149-togashi-1988',
@@ -1197,7 +2196,8 @@ export const bibliography = [
     year: '1988',
     journal: '蛾類通信',
     issue: '149',
-    pages: '382-383'
+    pages: '382-383',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj149.pdf#page=14",
   },
   {
     key: 'ga-tsushin-150-ogi-1988',
@@ -1208,7 +2208,8 @@ export const bibliography = [
     year: '1988',
     journal: '蛾類通信',
     issue: '150',
-    pages: '390-391'
+    pages: '390-391',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj150.pdf#page=6",
   },
   {
     key: 'ga-tsushin-152-funakoshi-1989',
@@ -1219,7 +2220,8 @@ export const bibliography = [
     year: '1989',
     journal: '蛾類通信',
     issue: '152',
-    pages: '17-18'
+    pages: '17-18',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj152.pdf#page=1",
   },
   {
     key: 'ga-tsushin-153-fujisawa-1989',
@@ -1229,7 +2231,13 @@ export const bibliography = [
     year: '1989',
     journal: '蛾類通信',
     issue: '153',
-    pages: '34-47'
+    pages: '34-47',
+    pageLinks: {
+      "p. 41": "https://publ.moth.jp/tsushin/151-200/jhj153.pdf#page=9",
+      "p. 45": "https://publ.moth.jp/tsushin/151-200/jhj153.pdf#page=13",
+      "p. 46": "https://publ.moth.jp/tsushin/151-200/jhj153.pdf#page=14",
+      "p. 39": "https://publ.moth.jp/tsushin/151-200/jhj153.pdf#page=7"
+    },
   },
   {
     key: 'ga-tsushin-154-ogi-1989',
@@ -1240,7 +2248,8 @@ export const bibliography = [
     year: '1989',
     journal: '蛾類通信',
     issue: '154',
-    pages: '61'
+    pages: '61',
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=13'
   },
   {
     key: 'ga-tsushin-155-fujisawa-1989',
@@ -1282,7 +2291,10 @@ export const bibliography = [
     year: '1989',
     journal: '蛾類通信',
     issue: '156',
-    pages: '87-89'
+    pages: '87-89',
+    pageLinks: {
+      "p. 87": "https://publ.moth.jp/tsushin/151-200/jhj156.pdf#page=7"
+    },
   },
   {
     key: 'ga-tsushin-158-ogi-1990',
@@ -1297,7 +2309,8 @@ export const bibliography = [
   },
   {
     key: 'ga-tsushin-158-watanabe-1990',
-    references: ["渡辺一雄 (1990)"],
+    references: ["渡辺一雄 (1990)", "渡辺一雄 (1990) 蛾類通信158号"],
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj158.pdf#page=11',
     type: 'article',
     title: 'ヒメカンアオイについていたワイギンモンウワバとビロードハマキの幼虫',
     authors: ['渡辺一雄'],
@@ -1336,7 +2349,10 @@ export const bibliography = [
     year: '1991',
     journal: '蛾類通信',
     issue: '163',
-    pages: '216-219'
+    pages: '216-219',
+    pageLinks: {
+      "p. 217": "https://publ.moth.jp/tsushin/151-200/jhj163.pdf#page=9"
+    },
   },
   {
     key: 'ga-tsushin-165-sugi-1991',
@@ -1346,7 +2362,10 @@ export const bibliography = [
     year: '1991',
     journal: '蛾類通信',
     issue: '165',
-    pages: '269-270'
+    pages: '269-270',
+    pageLinks: {
+      "p. 269": "https://publ.moth.jp/tsushin/151-200/jhj165.pdf#page=13"
+    },
   },
   {
     key: 'ga-tsushin-166-nakamura-1992',
@@ -1362,11 +2381,14 @@ export const bibliography = [
     key: 'ga-tsushin-167-nakamura-1992',
     type: 'article',
     title: 'スズキドクガの飼育と幼虫・蛹の記載',
-    authors: ['中村正直'],
+    authors: ['中村正直', '松浦寛子'],
     year: '1992',
     journal: '蛾類通信',
     issue: '167',
-    pages: '289-293'
+    pages: '289-293',
+    pageLinks: {
+      "p. 289": "https://publ.moth.jp/tsushin/151-200/jhj167.pdf#page=1"
+    },
   },
   {
     key: 'ga-tsushin-169-nishihara-1992a',
@@ -1376,7 +2398,10 @@ export const bibliography = [
     year: '1992',
     journal: '蛾類通信',
     issue: '169',
-    pages: '331-333'
+    pages: '331-333',
+    pageLinks: {
+      "p. 331": "https://publ.moth.jp/tsushin/151-200/jhj169.pdf#page=11"
+    },
   },
   {
     key: 'ga-tsushin-169-sugi-1992a',
@@ -1396,7 +2421,10 @@ export const bibliography = [
     year: '1992',
     journal: '蛾類通信',
     issue: '170',
-    pages: '353-355'
+    pages: '353-355',
+    pageLinks: {
+      "p. 353": "https://publ.moth.jp/tsushin/151-200/jhj170.pdf#page=1"
+    },
   },
   {
     key: 'ga-tsushin-170-sugi-1992',
@@ -1416,7 +2444,10 @@ export const bibliography = [
     year: '1992',
     journal: '蛾類通信',
     issue: '171',
-    pages: '375-376'
+    pages: '375-376',
+    pageLinks: {
+      "p. 375": "https://publ.moth.jp/tsushin/151-200/jhj171.pdf#page=7"
+    },
   },
   {
     key: 'ga-tsushin-171-nakamura-1992',
@@ -1426,7 +2457,10 @@ export const bibliography = [
     year: '1992',
     journal: '蛾類通信',
     issue: '171',
-    pages: '377-380'
+    pages: '377-380',
+    pageLinks: {
+      "p. 377": "https://publ.moth.jp/tsushin/151-200/jhj171.pdf#page=9"
+    },
   },
   {
     key: 'ga-tsushin-171-sugi-1992',
@@ -1487,7 +2521,10 @@ export const bibliography = [
     year: '1994',
     journal: '蛾類通信',
     issue: '177',
-    pages: '24-25'
+    pages: '24-25',
+    pageLinks: {
+      "p. 24": "https://publ.moth.jp/tsushin/151-200/jhj177.pdf#page=8"
+    },
   },
   {
     key: 'ga-tsushin-178-torikura-1994a',
@@ -1497,7 +2534,10 @@ export const bibliography = [
     year: '1994',
     journal: '蛾類通信',
     issue: '178',
-    pages: '35'
+    pages: '35',
+    pageLinks: {
+      "p. 35": "https://publ.moth.jp/tsushin/151-200/jhj178.pdf#page=3"
+    },
   },
   {
     key: 'ga-tsushin-178-torikura-1994b',
@@ -1518,7 +2558,8 @@ export const bibliography = [
     year: '1994',
     journal: '蛾類通信',
     issue: '179',
-    pages: '50-55'
+    pages: '50-55',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj179.pdf#page=2",
   },
   {
     key: 'ga-tsushin-179-torikura-1994',
@@ -1539,7 +2580,8 @@ export const bibliography = [
     year: '1994',
     journal: '蛾類通信',
     issue: '179',
-    pages: '60'
+    pages: '60',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj179.pdf#page=12",
   },
   {
     key: 'ga-tsushin-181-yano-1994',
@@ -1550,7 +2592,8 @@ export const bibliography = [
     year: '1994',
     journal: '蛾類通信',
     issue: '181',
-    pages: '83-84'
+    pages: '83-84',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj181.pdf#page=1",
   },
   {
     key: 'ga-tsushin-188-nakamura-kudo-naito-1996',
@@ -1573,7 +2616,8 @@ export const bibliography = [
     year: '1996',
     journal: '蛾類通信',
     issue: '190',
-    pages: '239-241'
+    pages: '239-241',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj190.pdf#page=1",
   },
   {
     key: 'ga-tsushin-191-nakamura-kudo-1996',
@@ -1596,7 +2640,8 @@ export const bibliography = [
     year: '1996',
     journal: '蛾類通信',
     issue: '191',
-    pages: '260-261'
+    pages: '260-261',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj191.pdf#page=6",
   },
   {
     key: 'ga-tsushin-192-mitamura-1997',
@@ -1607,7 +2652,8 @@ export const bibliography = [
     year: '1997',
     journal: '蛾類通信',
     issue: '192',
-    pages: '279'
+    pages: '279',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj192.pdf#page=7",
   },
   {
     key: 'ga-tsushin-193-tominaga-1997',
@@ -1628,7 +2674,8 @@ export const bibliography = [
     year: '1997',
     journal: '蛾類通信',
     issue: '193',
-    pages: '289-290'
+    pages: '289-290',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj193.pdf#page=1",
   },
   {
     key: 'ga-tsushin-195-murase-1997a',
@@ -1659,7 +2706,10 @@ export const bibliography = [
     year: '1997',
     journal: '蛾類通信',
     issue: '196',
-    pages: '349-350'
+    pages: '349-350',
+    pageLinks: {
+      "p. 349": "https://publ.moth.jp/tsushin/151-200/jhj196.pdf#page=13"
+    },
   },
   {
     key: 'ga-tsushin-197-tominaga-1998',
@@ -1669,7 +2719,10 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '197',
-    pages: '353-354'
+    pages: '353-354',
+    pageLinks: {
+      "p. 353": "https://publ.moth.jp/tsushin/151-200/jhj197.pdf#page=1"
+    },
   },
   {
     key: 'ga-tsushin-197-sasaki-1998',
@@ -1680,7 +2733,8 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '200',
-    pages: '417-423'
+    pages: '417-423',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj200.pdf#page=3",
   },
   {
     key: 'ga-tsushin-198-tanahara-1998a',
@@ -1690,7 +2744,10 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '198',
-    pages: '377-378'
+    pages: '377-378',
+    pageLinks: {
+      "p. 377": "https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=1"
+    },
   },
   {
     key: 'ga-tsushin-125-matsui-1984',
@@ -1701,7 +2758,8 @@ export const bibliography = [
     year: '1984',
     journal: '蛾類通信',
     issue: '125',
-    pages: '401'
+    pages: '401',
+    url: "https://publ.moth.jp/tsushin/101-150/jhj125.pdf#page=9",
   },
   {
     key: 'ga-tsushin-187-ohbayashi-takeuchi-1996',
@@ -1712,7 +2770,8 @@ export const bibliography = [
     year: '1996',
     journal: '蛾類通信',
     issue: '187',
-    pages: '195-196'
+    pages: '195-196',
+    url: "https://publ.moth.jp/tsushin/151-200/jhj187.pdf#page=13",
   },
   {
     key: 'ga-tsushin-198-tominaga-1998',
@@ -1723,7 +2782,8 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '198',
-    pages: '379'
+    pages: '379',
+    url: 'https://publ.moth.jp/tsushin/151-200/jhj198.pdf#page=3'
   },
   {
     key: 'ga-tsushin-199-tanahara-1998',
@@ -1733,7 +2793,10 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '199',
-    pages: '408-409'
+    pages: '408-409',
+    pageLinks: {
+      "p. 408": "https://publ.moth.jp/tsushin/151-200/jhj199.pdf#page=12"
+    },
   },
   {
     key: 'ga-tsushin-200-tanahara-e-1998',
@@ -1774,7 +2837,10 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '201',
-    pages: '4'
+    pages: '4',
+    pageLinks: {
+      "p. 4": "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=4"
+    },
   },
   {
     key: 'ga-tsushin-201b-tominaga-1998',
@@ -1784,7 +2850,10 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '201',
-    pages: '9-10'
+    pages: '9-10',
+    pageLinks: {
+      "p. 9": "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=9"
+    },
   },
   {
     key: 'ga-tsushin-201-tanahara-e-1998',
@@ -1794,7 +2863,10 @@ export const bibliography = [
     year: '1998',
     journal: '蛾類通信',
     issue: '201',
-    pages: '12'
+    pages: '12',
+    pageLinks: {
+      "p. 12": "https://publ.moth.jp/tsushin/201-250/jhj201.pdf#page=12"
+    },
   },
   {
     key: 'ga-tsushin-202-koshino-1999',
@@ -1814,7 +2886,10 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '202',
-    pages: '17-18'
+    pages: '17-18',
+    pageLinks: {
+      "p. 18": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=2"
+    },
   },
   {
     key: 'ga-tsushin-202a-tominaga-1999',
@@ -1834,7 +2909,10 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '202',
-    pages: '36'
+    pages: '36',
+    pageLinks: {
+      "p. 36": "https://publ.moth.jp/tsushin/201-250/jhj202.pdf#page=20"
+    },
   },
   {
     key: 'ga-tsushin-203-tominaga-1999',
@@ -1844,7 +2922,10 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '203',
-    pages: '41-42'
+    pages: '41-42',
+    pageLinks: {
+      "p. 41": "https://publ.moth.jp/tsushin/201-250/jhj203.pdf#page=1"
+    },
   },
   {
     key: 'ga-tsushin-203-murase-1999a',
@@ -1875,7 +2956,10 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '204',
-    pages: '76'
+    pages: '76',
+    pageLinks: {
+      "p. 76": "https://publ.moth.jp/tsushin/201-250/jhj204.pdf#page=20"
+    },
   },
   {
     key: 'ga-tsushin-205-takeuchi-1999',
@@ -1886,7 +2970,8 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '205',
-    pages: '92'
+    pages: '92',
+    url: 'https://publ.moth.jp/tsushin/201-250/jhj205.pdf#page=12'
   },
   {
     key: 'ga-tsushin-206-sasaki-1999',
@@ -1896,7 +2981,10 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '206',
-    pages: '100'
+    pages: '100',
+    pageLinks: {
+      "p. 100": "https://publ.moth.jp/tsushin/201-250/jhj206.pdf#page=4"
+    },
   },
   {
     key: 'ga-tsushin-206-murase-1999',
@@ -1906,7 +2994,10 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '206',
-    pages: '101-102'
+    pages: '101-102',
+    pageLinks: {
+      "p. 101": "https://publ.moth.jp/tsushin/201-250/jhj206.pdf#page=5"
+    },
   },
   {
     key: 'ga-tsushin-206-miyata-1999',
@@ -1917,7 +3008,8 @@ export const bibliography = [
     year: '1999',
     journal: '蛾類通信',
     issue: '206',
-    pages: '116-118'
+    pages: '116-118',
+    url: "https://publ.moth.jp/tsushin/201-250/jhj206.pdf#page=20",
   }
 ,
   {
@@ -1999,7 +3091,8 @@ export const bibliography = [
     year: '2012',
     journal: 'さやばね ニューシリーズ',
     issue: '6',
-    pages: '35'
+    pages: '35',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS(6)-35.pdf",
   },
   {
     key: 'sayabane-8-森正人-2012',
@@ -2010,7 +3103,8 @@ export const bibliography = [
     year: '2012',
     journal: 'さやばね ニューシリーズ',
     issue: '8',
-    pages: '50-51'
+    pages: '50-51',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(8)-50-51.pdf",
   },
   {
     key: 'sayabane-10-末長晴輝-2013',
@@ -2096,12 +3190,13 @@ export const bibliography = [
     key: 'sayabane-23-naotada-2016',
     references: ["さやばね ニューシリーズ (23)"],
     type: 'article',
-    title: 'Life cycle of an endangered beetle, Agapanthia (Epotes) japonica Kano, especially on the relation of open burning of grassland and pupation (Coleoptera, Cerambycidae, Lamiinae)',
+    title: 'Life cycle of an endangered beetle, Agapanthia (Epoptes) japonica Kano, especially on the relation of open burning of grassland and pupation (Coleoptera, Cerambycidae, Lamiinae)',
     authors: ['Naotada Kako, Michihiro Ogawa, Hiroshi Wakimoto, Takeshi Kishimoto, Takashi Nishimoto'],
     year: '2016',
     journal: 'さやばね ニューシリーズ',
     issue: '23',
-    pages: '8-14'
+    pages: '8-14',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(23)-08-14.pdf",
   },
   {
     key: 'sayabane-24-yutaka-2016',
@@ -2122,28 +3217,33 @@ export const bibliography = [
     year: '2017',
     journal: 'さやばね ニューシリーズ',
     issue: '25',
-    pages: '23'
+    pages: '23-24',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(25).pdf#page=23",
   },
   {
     key: 'sayabane-28-kunio-2017',
     references: ["さやばね ニューシリーズ (28)"],
     type: 'article',
     title: 'Chrysochus chinensis Baly, 1859 (Chrysomelidae, Eumolpinae) in Toyama Prefecture, Chubu District, Japan, with Some Notes on Its Host Plants',
-    authors: ['Kunio Suzuki, Taku Iwata, Masayuki Minami'],
+    authors: ['Kunio Suzuki, Tomofumi Iwata, Masayuki Minami'],
     year: '2017',
     journal: 'さやばね ニューシリーズ',
     issue: '28',
-    pages: '43-45'
+    pages: '43-45',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(28)_43-45.pdf",
   },
   {
     key: 'sayabane-30-kunio-2017',
+    references: ['鈴木邦雄・南雅之 (2018)'],
     type: 'article',
     title: 'Geographical Distribution and Host Plants of Cryptocephalus perelegans Baly, 1873 and C. ohnoi Kimoto, 1983 (Chrysomelidae, Cryptocephalinae) in Japan',
     authors: ['Kunio Suzuki, Masayuki Minami'],
-    year: '2017',
+    year: '2018',
     journal: 'さやばね ニューシリーズ',
     issue: '30',
-    pages: '10-21'
+    pages: '10-21',
+    url: 'https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2830%29_10-21.pdf',
+    pageLinks: { 'p. 18': 'https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2830%29_10-21.pdf#page=9' }
   },
   {
     key: 'sayabane-30-hiroshi-2017',
@@ -2174,7 +3274,8 @@ export const bibliography = [
     year: '2018',
     journal: 'さやばね ニューシリーズ',
     issue: '32',
-    pages: '20'
+    pages: '20-22',
+    url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf",
   },
   ...additionalBibliography,
 ];
@@ -2202,13 +3303,17 @@ for (const entry of bibliography) {
 export const getBibliographyEntry = (reference) =>
   bibliographyByReference.get(normalizeCitationMatchKey(reference)) || null;
 
-const formatCitationNames = (names) => Array.isArray(names) ? names.join('・') : '';
-
-export const formatCitationContributors = (entry) => {
-  const authors = formatCitationNames(entry.authors);
-  if (authors) return authors;
-  const editors = formatCitationNames(entry.editors);
-  return editors ? `${editors}（編）` : '';
+export const formatCitationContributors = (entry, { english = false } = {}) => {
+  const separator = english ? ', ' : '・';
+  if (entry.authors?.length) return entry.authors.join(separator);
+  if (!entry.editors?.length) return '';
+  const editors = entry.editors.join(separator);
+  if (!english) return editors + '（' + (entry.editorRole || '編') + '）';
+  const plural = entry.editors.length > 1;
+  const role = entry.editorRole === '編著'
+    ? (plural ? 'authors and editors' : 'author and editor')
+    : (plural ? 'eds.' : 'ed.');
+  return editors + ' (' + role + ')';
 };
 
 export const formatCitationAuthorYear = (entry) => [
