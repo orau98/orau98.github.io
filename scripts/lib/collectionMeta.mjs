@@ -65,15 +65,16 @@ export function collectionMetaPlantKeys(plantName, detail, normalize) {
 // Both the plant profile and its directory use the same relationship rule.
 // A collection/oviposition-only association is related but not plant use.
 // A separate host/flower/dead-leaf record on the same plant is retained.
-export function getStaticPlantRelation(insect, plantName, detail = {}, normalize = value => value) {
+export function getStaticPlantRelation(insect, plantName, detail = {}, normalize = value => value, reviewedNames = []) {
   const canonical = normalize(plantName);
-  const aliases = new Set(collectionMetaPlantKeys(plantName, detail, normalize));
+  const aliases = new Set([...collectionMetaPlantKeys(plantName, detail, normalize),...reviewedNames.map(normalize)]);
   const normalizeUsageName = (name) => {
     const key = normalize(name);
     return aliases.has(key) ? canonical : key;
   };
   const usage = getPlantInsectUsage(insect, plantName, normalizeUsageName);
-  const records = collectionMetaRecordsForPlant(insect, plantName, detail, normalize);
+  const records = collectionMetaRecordsForPlant(insect, plantName, reviewedNames.length
+    ? {...detail,aliases:[...(detail.aliases||[]),...reviewedNames]} : detail, normalize);
   return { usage, records, isUse: !records.length || usage.host || usage.flower || usage.deadLeaf };
 }
 

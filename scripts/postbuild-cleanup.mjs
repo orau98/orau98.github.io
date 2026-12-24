@@ -1225,7 +1225,7 @@ const ensurePlantProfileRouteShells = () => {
         fs.writeFileSync(path.join(targetDir, 'index.html'), shellHtml, 'utf8');
         recordPlantSeoRoute(locale, plantName, shellHtml);
       }
-      // Exact existing crop alias, independent of the now-archived insect row.
+      // Exact reviewed botanical entrances, independent of obsolete or misrouted host relations.
       for (const [previousName,targetPath] of retainedPlantCleanRoutes(plantDetails,locale)) {
         if (Object.hasOwn(searchablePlants,previousName)) throw new Error(`Separate record conflicts with retained alias: ${previousName}`);
         const cleanHtml=readTextIfExists(cleanRouteShellFile(targetPath));
@@ -1395,7 +1395,8 @@ const ensureLegacyMetaCompatibilityShells = () => {
   // now-disproved insect association. The independent plant profile remains;
   // preserve navigation without restoring that false relation or indexing aliases.
   const plantDetails = JSON.parse(readTextIfExists(path.join('dist', 'assets', 'data-lite', 'plant-details.json')) || '{}');
-  for (const [file, targetPath] of retainedPlantMetaRoutes(plantDetails)) {
+  const retainedHostPlants=JSON.parse(readTextIfExists(path.join('dist','assets','data-lite','hostplants.json'))||'{}');
+  for (const [file, targetPath] of retainedPlantMetaRoutes(plantDetails,retainedHostPlants)) {
     const sourceFile = path.join('dist', file);
     const cleanHtml = readTextIfExists(cleanRouteShellFile(targetPath));
     if (!cleanHtml || extractCanonicalPath(cleanHtml) !== targetPath) {

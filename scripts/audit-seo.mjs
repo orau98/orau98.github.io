@@ -708,7 +708,8 @@ for (const locale of ['ja','en']) for (const [name,target] of retainedPlantClean
       `Retained clean plant entrance must open exact crop canonical: ${name}`);
   }
 }
-for (const [file, target] of retainedPlantMetaRoutes(retainedPlantDetails)) {
+const retainedHostPlants=JSON.parse(readFile(path.join(DIST_DIR,'assets','data-lite','hostplants.json')));
+for (const [file, target] of retainedPlantMetaRoutes(retainedPlantDetails,retainedHostPlants)) {
   sourceLegacyPaths.add(file);
   const fullPath = path.join(DIST_DIR, file);
   if (!fs.existsSync(fullPath)) continue;

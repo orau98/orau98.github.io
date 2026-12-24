@@ -1,0 +1,468 @@
+{
+  "scope": "Route-only remediation, no raw/profile mutation, no biological record promotion. Host raw latest main8d9700d… blob72741762f9c9a184d7017435396e62d8366cb585 confirmed unchanged by root PR270–272. Exact raw records read D isolated current, 22 total; compare with actual main before edits.",
+  "hostplants": [
+    {
+      "record_id": "hostplant-000496",
+      "insect_id": "species-2152",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本のハマキガ1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001517",
+      "insect_id": "species-4150",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003349",
+      "insect_id": "species-5558",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003831",
+      "insect_id": "species-5812",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004087",
+      "insect_id": "species-6017",
+      "plant_name": "ヤハズエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004852",
+      "insect_id": "species-20180",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005014",
+      "insect_id": "species-20191",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005230",
+      "insect_id": "species-20216",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005581",
+      "insect_id": "species-20267",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005656",
+      "insect_id": "species-20276",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "",
+      "plant_part": "花蕾",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902303",
+      "insect_id": "species-21454",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "茎、葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きく、活動的である"
+    },
+    {
+      "record_id": "hostplant-902519",
+      "insect_id": "species-21490",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "文献",
+      "plant_part": "生長部の茎",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "葉裏にも寄生する / コロニーは寄主植物によりことなる"
+    },
+    {
+      "record_id": "hostplant-B1B6-0252",
+      "insect_id": "species-3611",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-B1B6-0269",
+      "insect_id": "species-3624",
+      "plant_name": "ヤハズエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "record-7552",
+      "insect_id": "species-3757",
+      "plant_name": "カラスノエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬尺蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "host-shirouzu-audit-20261125-006",
+      "insect_id": "species-20180",
+      "plant_name": "ノラニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "該当頁 31"
+    },
+    {
+      "record_id": "host-literature2-20261201-202",
+      "insect_id": "species-21228",
+      "plant_name": "ヤハズエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 122",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22406(2)）"
+    },
+    {
+      "record_id": "host-literature2-20261201-223",
+      "insect_id": "species-23111",
+      "plant_name": "ヤハズエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22505(2)）"
+    },
+    {
+      "record_id": "host-literature2-20261201-233",
+      "insect_id": "species-21454",
+      "plant_name": "ヤハズエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22406(1)）"
+    },
+    {
+      "record_id": "host-rostria51-23305-muroran-20020801",
+      "insect_id": "species-23305",
+      "plant_name": "ノラニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "地際部",
+      "life_stage": "",
+      "reference": "sugimoto-2003-dysaphis p. 65",
+      "notes": "北海道室蘭市海岸町（2002年8月1日）、東京都江東区青海（2001年6月8日）、東京都江東区青海（2001年6月22日）で採集"
+    },
+    {
+      "record_id": "host-rostria51-23305-izumi-20010620",
+      "insect_id": "species-23305",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "地際部",
+      "life_stage": "",
+      "reference": "sugimoto-2003-dysaphis p. 65",
+      "notes": "大阪府和泉市春木町（2001年6月20日）で採集"
+    },
+    {
+      "record_id": "host-sugi1987-p090-03-4",
+      "insect_id": "species-3682",
+      "plant_name": "ニンジン",
+      "plant_family": "セリ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 90",
+      "notes": ""
+    }
+  ],
+  "plant_profiles": [
+    {
+      "profile_id": "plant-profile-001961",
+      "plant_name": "イブキノエンドウ",
+      "scientific_name": "Vicia sepium",
+      "family": "マメ科",
+      "family_latin": "FABACEAE",
+      "genus_jp": "ソラマメ属",
+      "genus_scientific": "Vicia",
+      "habit": "つる状の多年草",
+      "height": "長さ30～100 cm",
+      "flower_period": "5～7月",
+      "distribution": "ヨーロッパ原産で、北海道・本州（滋賀県伊吹山）・四国（石鎚山）に帰化している",
+      "habitat": "草地に見られる",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "481;482",
+      "source": "日本の野生植物 第1巻",
+      "page": "241;242",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-001962",
+      "plant_name": "ヤハズエンドウ",
+      "scientific_name": "Vicia sativa subsp. nigra",
+      "family": "マメ科",
+      "family_latin": "FABACEAE",
+      "genus_jp": "ソラマメ属",
+      "genus_scientific": "Vicia",
+      "habit": "つる状の一年草～越年草",
+      "height": "茎長は最大150 cm",
+      "flower_period": "3～6月",
+      "distribution": "本州～琉球（ヨーロッパから帰化）；ユーラシアの暖温帯",
+      "habitat": "道端や野原などの日当たりのよい場所",
+      "similar_taxa": "オオヤハズエンドウ",
+      "distinguishing_features": "ヤハズエンドウは茎が無毛で、花は長さ12～18 mm、萼裂片は萼筒より短く、豆果は無毛で長さ3～5 cmである。オオヤハズエンドウは茎が有毛で、花は長さ18～30 mm、萼裂片は萼筒と同長かそれより長く、豆果に軟毛があり長さ5～8 cmである。",
+      "printed_page": "481",
+      "source": "日本の野生植物 第1巻",
+      "page": "241",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；識別欄は原PDF画像目視確認＋手動要約"
+    }
+  ],
+  "original_source_9": [
+    [
+      "hostplant-005014",
+      "butter-027.jpg p51",
+      "Leptidea amurensis explicitly カラスノエンドウ in larval food; 北海道 local restriction ツルフジバカマ; not narrow geography inference"
+    ],
+    [
+      "hostplant-005230",
+      "butter-040.jpg p77",
+      "Colias erate explicitly カラスノエンドウ in diet list 国内食草"
+    ],
+    [
+      "hostplant-005581",
+      "butter-075.jpg p146",
+      "Everes argiades explicitly カラスノエンドウ; Fabaceae 新芽・花蕾・実 list, not single part inference"
+    ],
+    [
+      "hostplant-005656",
+      "butter-078.jpg p152",
+      "Celastrina argiolus explicitly カラスノエンドウ 花蕾"
+    ],
+    [
+      "hostplant-902303",
+      "/tmp/prey-aphid511/p-032.jpg p287",
+      "Megoura crassicauda No63 exact カラスノエンドウ 寄主 茎・葉裏; independent Sugimoto2003 MAFF plant #56 / insect #82 Vicia angustifolia with same insect"
+    ],
+    [
+      "hostplant-B1B6-0252",
+      "/tmp/cI/p-019.jpg p147",
+      "Chiasmia clathrata source does NOT name カラス: Europe シロツメクサ・ウマゴヤシ, captive シロツメクサ・クサフジ, field unconfirmed; source attribution remains hold/earlier D queue, no raw change"
+    ],
+    [
+      "record-7552",
+      "/tmp/prey_fuyu-4.jpg p60",
+      "Nyssiodes lefuarius explicitly カラスノエンドウ in broad host list; many herbs, captive Fabaceae liked"
+    ],
+    [
+      "host-shirouzu-audit-20261125-006",
+      "butter-017.jpg p31",
+      "Papilio machaon exact ノラニンジン in 北海道 list; separately ニンジン in general larval diet, source distinguishes both"
+    ],
+    [
+      "host-rostria51-23305-muroran-20020801",
+      "Rostria51 p65 not directly recovered, original legitimate access hold",
+      "Current raw labels distinct wild versus Osaka cultivated; independent Sugimoto2003 MAFF Table1/2 species #71, Daucus carrota [sic] ノラニンジン exact Tokyo separate evidence, not same event."
+    ]
+  ],
+  "source_path_prefix": "/tmp/atlas07_c/ for butterfly source images. All seven available originals visually re-read (six supported カラス name, one unsupported), plus butterfly ノラ. Rostria not recovered.",
+  "authority": [
+    [
+      "Vicia sativa subsp. nigra (L.) Ehrh.",
+      "https://www.ffpri.go.jp/tmk/kengakuannai/midokoro/shokubutsu/yahazuendo.html",
+      "official Japanese forest research institute exact カラス=ヤハズ"
+    ],
+    [
+      "Vicia angustifolia",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30108541-2",
+      "Kew synonym of V.sativa subsp.nigra"
+    ],
+    [
+      "Vicia sepium",
+      "https://powo.science.kew.org/taxon/525130-1",
+      "distinct accepted species; historical old Japanese alias may have applied, not current route; preserve profile historical text"
+    ],
+    [
+      "Japanese historical explanation",
+      "https://www.shigei.or.jp/herbgarden/album/karasunoendou/album_karasunoendou.html",
+      "old name カラスノエンドウ historically V.sepium, modern usage distinct"
+    ],
+    [
+      "Daucus carota",
+      "https://www.naro.go.jp/laboratory/nilgs/weedlist/w0100/w0116/066549.html",
+      "official NARO wild ノラニンジン"
+    ],
+    [
+      "Daucus carota vs cultivated",
+      "https://hosho.ees.hokudai.ac.jp/tsuyu/top/plt/parsley/daucus/car.html",
+      "Hokkaido Univ distinction wild and cultivated subsp.sativus"
+    ],
+    [
+      "Daucus carota",
+      "https://gd.eppo.int/taxon/DAUCA",
+      "EPPO broad binomial, do not infer narrower rank"
+    ]
+  ],
+  "before": {
+    "ylist": "カラス alias→イブキ V.sepium, despite both profiles containing alias; ノラ alias→ニンジン D.carota subsp.sativus. ヤハズ correctly V.sativa subsp.nigra; V.sepium existing profile independent. The additional alias コモンベッチ is out of scope, hold.",
+    "routes": [
+      [
+        "カラス",
+        "JA self200 indexable displayed V.sativa subsp.nigra, SEO 7 raw species",
+        "EN404"
+      ],
+      [
+        "イブキ",
+        "JA200 wrong canonical/title カラス",
+        "EN200 self canonical V.sepium wrongly SEO7 insects; raw0"
+      ],
+      [
+        "ヤハズ",
+        "JA200 self",
+        "EN200 self"
+      ],
+      [
+        "ノラ",
+        "JA200 self D.carota raw2",
+        "EN404"
+      ],
+      [
+        "ニンジン",
+        "JA200 self raw8",
+        "EN200 self crop"
+      ]
+    ]
+  },
+  "proposed": "Route-only: prevent modern raw カラス (7) from aliasing to イブキ, establish EN raw カラス alias route to the existing EN ヤハズ with correct canonical/nonindexability as existing alias policy; preserve old JA カラス self and JA ヤハズ behavior. Restore イブキ independent own route (profile exists, zero raw records; zero false insect IDs), no false canonical or meta data. Add distinct EN ノラ source-literal Daucus carota route (2 raw, 2 insect IDs) separate from cultivated ニンジン (8 raw, 8 IDs), retain prior JA/EN crop canonical behavior. No fake profile. Japanese/English route semantic parity; avoid blanket alias map mutation or unrelated route behavior. The six supported カラス source rows and one unsupported remain exact raw and untouched; unsupported separate biological hold.",
+  "qa": "D verify isolated build exact current raw 22, profile2 untouched, all 5 old JA/EN URL actual browser tests and canonical/robots/sitemap; EN カラス safe alias canonical, EN ノラ new indexable separate wild taxon path; distinct V.sepium 0 raw, Vicia sativa subsp.nigra 12 associations/11 unique IDs across カラス and ヤハズ; ensure alias/route SEO counts consistent with displayed counts by existing semantics, no fabricated links. EN crop eight records unchanged, no cross-route mixing. No unrelated route/sitemap diffs.",
+  "independent_visual": [
+    {
+      "record_id": "hostplant-005014",
+      "image": "/tmp/atlas07_c/butter-027.jpg",
+      "sha256": "a02ec20cf45cd62c51400241d00cdefa16092b853e1ac6119197fa74a43614a7",
+      "evidence": "Leptidea amurensis explicitly カラスノエンドウ in larval food; 北海道 local restriction ツルフジバカマ; not narrow geography inference"
+    },
+    {
+      "record_id": "hostplant-005230",
+      "image": "/tmp/atlas07_c/butter-040.jpg",
+      "sha256": "7fdeaa6d4024e533e09f8bf43d46c1aa480dd05514aae3fa01e567ec7acdcec7",
+      "evidence": "Colias erate explicitly カラスノエンドウ in diet list 国内食草"
+    },
+    {
+      "record_id": "hostplant-005581",
+      "image": "/tmp/atlas07_c/butter-075.jpg",
+      "sha256": "8c1df257f87dc519baa7ce2cacdfc852a34d55e0479b140ac7088b30bfdf1d41",
+      "evidence": "Everes argiades explicitly カラスノエンドウ; Fabaceae 新芽・花蕾・実 list, not single part inference"
+    },
+    {
+      "record_id": "hostplant-005656",
+      "image": "/tmp/atlas07_c/butter-078.jpg",
+      "sha256": "d3b195c5f65cca324884b6497f859266a26e963db76ef7f61e0e9f8da8694cea",
+      "evidence": "Celastrina argiolus explicitly カラスノエンドウ 花蕾"
+    },
+    {
+      "record_id": "hostplant-902303",
+      "image": "/tmp/prey-aphid511/p-032.jpg",
+      "sha256": "cc20a1caf91ccf23aa72e565fe8c461ded9be58b8ed1b97e6163b328402f5f54",
+      "evidence": "Megoura crassicauda No63 exact カラスノエンドウ 寄主 茎・葉裏; independent Sugimoto2003 MAFF plant #56 / insect #82 Vicia angustifolia with same insect"
+    },
+    {
+      "record_id": "hostplant-B1B6-0252",
+      "image": "/tmp/cI/p-019.jpg",
+      "sha256": "0933950f21fc95f935fc027de2b3d8d498f24967eb3c1916c98b171b30b2d6f1",
+      "evidence": "Chiasmia clathrata source does NOT name カラス: Europe シロツメクサ・ウマゴヤシ, captive シロツメクサ・クサフジ, field unconfirmed; source attribution remains hold/earlier D queue, no raw change"
+    },
+    {
+      "record_id": "record-7552",
+      "image": "/tmp/prey_fuyu-4.jpg",
+      "sha256": "b2dc7ac404d6c610c332f38e3fe8482b1ae6a09733a2b2730d50ca0eb622d60f",
+      "evidence": "Nyssiodes lefuarius explicitly カラスノエンドウ in broad host list; many herbs, captive Fabaceae liked"
+    },
+    {
+      "record_id": "host-shirouzu-audit-20261125-006",
+      "image": "/tmp/atlas07_c/butter-017.jpg",
+      "sha256": "3fe63913d729b60cf33638fdaa33b5821996b2410ed0937fd4f4c54fe36affbd",
+      "evidence": "Papilio machaon exact ノラニンジン in 北海道 list; separately ニンジン in general larval diet, source distinguishes both"
+    }
+  ],
+  "independent_raw22_profiles2": "exact current raw all matched, protected no change",
+  "hold": "Rostria51 p65 direct image unavailable; no source inference, no raw change. B1B6-0252 confirmed source unsupported; hold separate lane, not route mutation.",
+  "sourceGuard": {
+    "hostSha256": "32f2505634efdc487ed4cb939d01e97c3203dcd4d3e5bd7435c39958c98b0b97",
+    "profileSha256": "8c59fcc5ea559a3c2036ebee8cff88a406aab1e858db9d68aa8d984887a372c1",
+    "ylistSha256": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "rawCount": 21900,
+    "profileCount": 4884,
+    "exactScopedRaw": 22,
+    "exactScopedProfiles": 2,
+    "routeOnly": true
+  }
+}

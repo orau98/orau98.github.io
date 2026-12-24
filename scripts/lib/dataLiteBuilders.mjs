@@ -500,6 +500,42 @@ const resolveProfileAliases = (lite, profiles) => {
       ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
     };
   }
+  // Modern Japanese usage: カラスノエンドウ = Vicia sativa subsp. nigra.
+  // Source: FFPRI https://www.ffpri.go.jp/tmk/kengakuannai/midokoro/shokubutsu/yahazuendo.html .
+  // The old V. sepium alias is a historical name, not a current host relation.
+  // Require both independent original-flora profiles and their exact source/YList identities.
+  const viciaTarget=lite.plants?.ヤハズエンドウ, viciaWrong=lite.plants?.イブキノエンドウ;
+  const exactViciaProfile=(name,scientific,page,printedPage)=>profiles.some(p=>
+    p.name===name && p.scientificName===scientific && p.family==='マメ科'
+    && p.source==='日本の野生植物 第1巻' && p.page===page && p.printedPage===printedPage
+    && plantProfileFactScore(p)>0);
+  if (viciaTarget?.scientificName==='Vicia sativa subsp. nigra'
+      && viciaWrong?.scientificName==='Vicia sepium'
+      && viciaTarget.familyJp==='マメ科' && viciaWrong.familyJp==='マメ科'
+      && viciaTarget.aliases?.includes('カラスノエンドウ')
+      && viciaWrong.aliases?.includes('カラスノエンドウ')
+      && lite.aliasToCanonical?.カラスノエンドウ==='イブキノエンドウ'
+      && !lite.plants?.カラスノエンドウ
+      && exactViciaProfile('ヤハズエンドウ','Vicia sativa subsp. nigra','241','481')
+      && exactViciaProfile('イブキノエンドウ','Vicia sepium','241;242','481;482')) {
+    aliasToCanonical.カラスノエンドウ='ヤハズエンドウ';
+    const independent=plants.イブキノエンドウ;
+    plants.イブキノエンドウ={...independent,aliases:independent.aliases.filter(a=>a!=='カラスノエンドウ'),
+      ambiguousAliases:[...new Set([...(independent.ambiguousAliases||[]),'カラスノエンドウ'])]};
+  }
+  // Wild ノラニンジン is Daucus carota, not the cultivated subspecies.
+  // NARO https://www.naro.go.jp/laboratory/nilgs/weedlist/w0100/w0116/066549.html .
+  // No fabricated plant profile: this only fixes resolver identity and rank.
+  const crop=lite.plants?.ニンジン;
+  if (crop?.scientificName==='Daucus carota subsp. sativus' && crop.familyJp==='セリ科'
+      && crop.familyEn==='Apiaceae' && crop.orderJp==='セリ目' && crop.orderEn==='APIALES'
+      && crop.aliases?.includes('ノラニンジン') && lite.aliasToCanonical?.ノラニンジン==='ニンジン'
+      && !lite.plants?.ノラニンジン) {
+    delete aliasToCanonical.ノラニンジン;
+    plants.ニンジン={...plants.ニンジン,aliases:plants.ニンジン.aliases.filter(a=>a!=='ノラニンジン')};
+    plants.ノラニンジン={familyJp:'セリ科',familyEn:'Apiaceae',orderJp:'セリ目',orderEn:'APIALES',
+      scientificName:'Daucus carota',aliases:[]};
+  }
   return { ...lite, plants, aliasToCanonical };
 };
 

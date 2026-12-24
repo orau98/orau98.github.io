@@ -1,3 +1,4 @@
+import { reviewedViciaJaStaticNames } from './lib/retainedPlantMetaRoutes.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
@@ -339,9 +340,9 @@ function buildInsectCitationEntries(insect) {
   return buildCitationEntriesFromReferences(references);
 }
 
-function buildPlantCitationEntries(relatedInsects = [], dataPlantName = '', displayPlantName = '') {
+function buildPlantCitationEntries(relatedInsects = [], dataPlantName = '', displayPlantName = '', reviewedNames = []) {
   const targetPlantNames = new Set(
-    [dataPlantName, displayPlantName, normalizePlantName(dataPlantName), normalizePlantName(displayPlantName)]
+    [dataPlantName, displayPlantName, normalizePlantName(dataPlantName), normalizePlantName(displayPlantName), ...reviewedNames, ...reviewedNames.map(normalizePlantName)]
       .map((value) => String(value || '').trim())
       .filter(Boolean),
   );
@@ -365,7 +366,7 @@ function buildPlantCitationEntries(relatedInsects = [], dataPlantName = '', disp
         }
       });
     }
-    if (!foundSpecificHostReference && insect.source && !isInternalSourceLabel(insect.source)) {
+    if (!foundSpecificHostReference && !reviewedNames.length && insect.source && !isInternalSourceLabel(insect.source)) {
       references.push(insect.source);
     }
   });
@@ -1914,8 +1915,9 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const dataPlantName = originalPlantName || plantName;
   relatedInsects = uniqueInsects(relatedInsects);
   const plantDetail = getPlantDetailForMeta(dataPlantName);
+  const reviewedNames=reviewedViciaJaStaticNames(plantDetailIndex,dataPlantName);
   const relationById = new Map(relatedInsects.map((insect) => [
-    insect.id, getStaticPlantRelation(insect, dataPlantName, plantDetail, plantPageKey),
+    insect.id, getStaticPlantRelation(insect, dataPlantName, plantDetail, plantPageKey,reviewedNames),
   ]));
   const usageById = new Map([...relationById].map(([id, relation]) => [id, relation.usage]));
   const collectionEntries = relatedInsects.flatMap((insect) => {
@@ -2006,7 +2008,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
     leafbeetle: 'ハムシ',
     aphid: 'アブラムシ'
   };
-  const citationEntries = buildPlantCitationEntries(relatedInsects, dataPlantName, displayPlantName);
+  const citationEntries = buildPlantCitationEntries(relatedInsects, dataPlantName, displayPlantName,reviewedNames);
   const citationListHtml = renderCitationListHtml(citationEntries);
 
   // 『日本の野生植物』由来の形態・分布データを本文に描画（薄コンテンツ回避）
@@ -3061,8 +3063,10 @@ async function generateMetaPages() {
     plantPageNames.forEach((plantName) => {
       // 古い和名キーを消さず、植物詳細が付く正規名側にも同じ採集証拠を加える。
       const detail = getPlantDetailForMeta(plantName);
+      const reviewedNames=reviewedViciaJaStaticNames(plantDetailIndex,plantName);
+      const keys=new Set([...collectionMetaPlantKeys(plantName,detail,plantPageKey),...reviewedNames.map(plantPageKey)]);
       const insects = uniqueInsects([
-        ...collectionMetaPlantKeys(plantName, detail, plantPageKey).flatMap((key) => hostPlantsMap.get(key) || []),
+        ...[...keys].flatMap((key) => hostPlantsMap.get(key) || []),
         ...collectionInsectsForDetail(detail),
       ]);
       if (!isValidPlantName(plantName)) {

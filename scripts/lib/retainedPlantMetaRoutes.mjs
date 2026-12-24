@@ -3,7 +3,7 @@ import { buildPlantPath } from '../../src/utils/siteTaxonomy.js';
 // Exact previously published plant meta entrances independent of a host relation.
 // Only preserve routes while the underlying, independently sourced plant profile
 // still confirms the same scientific identity.
-export function retainedPlantMetaRoutes(plantDetails) {
+export function retainedPlantMetaRoutes(plantDetails,hostPlantsMap) {
   const plant = plantDetails?.['カワラサイコ'];
   const routes = [];
   if (plant?.scientificName === 'Potentilla chinensis' && plant?.familyName === 'バラ科' && plant.profile) routes.push(
@@ -38,6 +38,12 @@ export function retainedPlantMetaRoutes(plantDetails) {
     ['meta/plant/カンショ.html',buildPlantPath('サツマイモ','ja')],
     ['meta/plant/カンショ(ヒルガオ科).html',buildPlantPath('サツマイモ','ja')],
   );
+  // Keep the already-published English V. sepium metadata entrance if its
+  // independent original-flora profile remains but the false host links are gone.
+  if (reviewedViciaRoute2Identity(plantDetails) && hostPlantsMap
+      && !(hostPlantsMap.イブキノエンドウ||[]).length) routes.push(
+    ['en/meta/plant/vicia-sepium.html',buildPlantPath('イブキノエンドウ','en')],
+  );
   return routes;
 }
 
@@ -46,7 +52,26 @@ const retainedKanshoIdentity = plantDetails => {
   return crop?.scientificName==='Ipomoea batatas' && crop?.familyName==='ヒルガオ科'
     && crop.aliases?.includes('カンショ') && !plantDetails?.['カンショ'];
 };
+const reviewedViciaRoute2Identity = details => {
+  const modern=details?.ヤハズエンドウ, historical=details?.イブキノエンドウ;
+  return modern?.scientificName==='Vicia sativa subsp. nigra' && modern?.familyName==='マメ科'
+    && modern.profile?.source==='日本の野生植物 第1巻'&&modern.profile?.printedPage==='481'&&modern.profile?.page==='241'
+    && historical?.scientificName==='Vicia sepium'&&historical?.familyName==='マメ科'
+    && historical.profile?.source==='日本の野生植物 第1巻'&&historical.profile?.printedPage==='481;482'&&historical.profile?.page==='241;242'
+    && modern.aliases?.includes('カラスノエンドウ')&&!historical.aliases?.includes('カラスノエンドウ')
+    && historical.ambiguousAliases?.includes('カラスノエンドウ')&&!details?.カラスノエンドウ;
+};
 export function retainedPlantCleanRoutes(plantDetails,locale) {
-  return locale==='ja' && retainedKanshoIdentity(plantDetails)
-    ? [['カンショ',buildPlantPath('サツマイモ','ja')]] : [];
+  const routes=[];
+  if(locale==='ja' && retainedKanshoIdentity(plantDetails)) routes.push(['カンショ',buildPlantPath('サツマイモ','ja')]);
+  // English modern vernacular entrance (no independent biological relation).
+  if(locale==='en' && reviewedViciaRoute2Identity(plantDetails)) routes.push(['カラスノエンドウ',buildPlantPath('ヤハズエンドウ','en')]);
+  return routes;
+}
+
+// Only the two exact modern Japanese vernacular entrances share relation and
+// citation aggregation. The verified V. sepium profile remains independent.
+export function reviewedViciaJaStaticNames(plantDetails,name) {
+  return ['カラスノエンドウ','ヤハズエンドウ'].includes(name)&&reviewedViciaRoute2Identity(plantDetails)
+    ? ['カラスノエンドウ','ヤハズエンドウ'] : [];
 }
