@@ -1,0 +1,376 @@
+{
+  "before_sha256": "99952cfd37f2d5d348fbf5cf1c9bbd44e66c167174aa46a9381de9b5b931c31c",
+  "after_sha256": "24120cac31e9617e82fa71020f51b50d09342dd2ad2efe97abe097a9cd38f97b",
+  "count": 10079,
+  "changes": [
+    {
+      "id": "species-SC021",
+      "before": {
+        "insect_id": "species-SC021",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Cryphalini",
+        "tribe_jp": "",
+        "genus": "Cryphalus",
+        "subgenus": "",
+        "species": "jehorensis",
+        "subspecies": "",
+        "author": "Murayama",
+        "year": "1939",
+        "japanese_name": "ネッカコキクイムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cryphalus jehorensis Murayama, 1939",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.21（2026-07-10参照）。国内分布: HOK, HON, Sad, SHI。国外分布: Korea, China"
+      },
+      "after": {
+        "insect_id": "species-SC021",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Cryphalini",
+        "tribe_jp": "",
+        "genus": "Cryphalus",
+        "subgenus": "",
+        "species": "jeholensis",
+        "subspecies": "",
+        "author": "Murayama",
+        "year": "1939",
+        "japanese_name": "ネッカコキクイムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cryphalus jeholensis Murayama, 1939",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.21（2026-07-10参照）。国内分布: HOK, HON, Sad, SHI。国外分布: Korea, China"
+      },
+      "beforeRaw": "species-SC021,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Cryphalini,,Cryphalus,,jehorensis,,Murayama,1939,ネッカコキクイムシ,,,,\"Cryphalus jehorensis Murayama, 1939\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.21（2026-07-10参照）。国内分布: HOK, HON, Sad, SHI。国外分布: Korea, China\"\r\n",
+      "afterRaw": "species-SC021,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Cryphalini,,Cryphalus,,jeholensis,,Murayama,1939,ネッカコキクイムシ,,,,\"Cryphalus jeholensis Murayama, 1939\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.21（2026-07-10参照）。国内分布: HOK, HON, Sad, SHI。国外分布: Korea, China\"\r\n",
+      "changedFields": [
+        "species",
+        "scientific_name"
+      ],
+      "source": "Murayama1939 p143 PDF7 Cryphalus jeholensis n.sp.",
+      "url": "https://zdw.zoology.or.jp/PDF/14796/9494.pdf/",
+      "sha256": "7ecbb2a5e43b36a958f8ceb3f6317083e94fd47b9e6e42fa90f84a7ce4881ba0",
+      "route": {
+        "names": [
+          "Cryphalus jehorensis Murayama, 1939",
+          "Cryphalus jehorensis"
+        ],
+        "metaSlug": "cryphalus-jehorensis-murayama-1939",
+        "newSlug": "cryphalus-jeholensis-murayama-1939",
+        "beforeCanonical": "ネッカコキクイムシ",
+        "afterCanonical": "ネッカコキクイムシ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      }
+    },
+    {
+      "id": "species-SC128",
+      "before": {
+        "insect_id": "species-SC128",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Hylastini",
+        "tribe_jp": "",
+        "genus": "Hylurgops",
+        "subgenus": "",
+        "species": "longipillus",
+        "subspecies": "",
+        "author": "Reitter",
+        "year": "1895",
+        "japanese_name": "ケナガエゾキクイムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hylurgops longipillus Reitter, 1895",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.128（2026-07-10参照）。国内分布: HOK, HON。国外分布: Sakhalin, Russian Far East, Korea, China。目録備考: Hylurgops longipilus Reitter, 1894"
+      },
+      "after": {
+        "insect_id": "species-SC128",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Hylastini",
+        "tribe_jp": "",
+        "genus": "Hylurgops",
+        "subgenus": "",
+        "species": "longipillus",
+        "subspecies": "",
+        "author": "(Reitter)",
+        "year": "1895",
+        "japanese_name": "ケナガエゾキクイムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hylurgops longipillus (Reitter, 1895)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.128（2026-07-10参照）。国内分布: HOK, HON。国外分布: Sakhalin, Russian Far East, Korea, China。目録備考: Hylurgops longipilus Reitter, 1894"
+      },
+      "beforeRaw": "species-SC128,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Hylastini,,Hylurgops,,longipillus,,Reitter,1895,ケナガエゾキクイムシ,,,,\"Hylurgops longipillus Reitter, 1895\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.128（2026-07-10参照）。国内分布: HOK, HON。国外分布: Sakhalin, Russian Far East, Korea, China。目録備考: Hylurgops longipilus Reitter, 1894\"\r\n",
+      "afterRaw": "species-SC128,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Hylastini,,Hylurgops,,longipillus,,(Reitter),1895,ケナガエゾキクイムシ,,,,\"Hylurgops longipillus (Reitter, 1895)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.128（2026-07-10参照）。国内分布: HOK, HON。国外分布: Sakhalin, Russian Far East, Korea, China。目録備考: Hylurgops longipilus Reitter, 1894\"\r\n",
+      "changedFields": [
+        "author",
+        "scientific_name"
+      ],
+      "source": "Reitter1895 pp60–63 PDF25/27/28 genus Hylastes, subgenus Hylurgops, longipillus n.sp. Recombined Hylurgops",
+      "url": "https://www.zobodat.at/pdf/Verh-naturf-Ver-Bruenn_33_0036-0097.pdf",
+      "sha256": "8e2bf78bcf906f350ea2462682fee068f298569ba55bfcfe5998fc8ba7fdbe51",
+      "route": {
+        "names": [
+          "Hylurgops longipillus Reitter, 1895"
+        ],
+        "metaSlug": "hylurgops-longipillus-reitter-1895",
+        "newSlug": "hylurgops-longipillus",
+        "beforeCanonical": "ケナガエゾキクイムシ",
+        "afterCanonical": "ケナガエゾキクイムシ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-SC-N64-LONG-01",
+            "insect_id": "species-SC128",
+            "plant_name": "トウヒ",
+            "plant_family": "マツ科",
+            "observation_type": "文献（国内・明記）",
+            "plant_part": "材（詳細不明）",
+            "life_stage": "成虫",
+            "reference": "Nobuchi (1964) Studies on Scolytidae III p. 132",
+            "notes": "原著の印刷はHylurops longipilis Reitter, 1894 / 著者・原記載年と2026年目録の異名欄を照合し、現行名Hylurgops longipillusへ対応"
+          }
+        ],
+        "general_notes": []
+      }
+    },
+    {
+      "id": "species-SC174",
+      "before": {
+        "insect_id": "species-SC174",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Ipini",
+        "tribe_jp": "",
+        "genus": "Pityogenes",
+        "subgenus": "",
+        "species": "conjunctus",
+        "subspecies": "",
+        "author": "Reitter",
+        "year": "1887",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pityogenes conjunctus Reitter, 1887",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.174（2026-07-10参照）。国内分布: Japan。国外分布: Russian Far East, China, Siberia, Mongolia, Turkey, Europe"
+      },
+      "after": {
+        "insect_id": "species-SC174",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Ipini",
+        "tribe_jp": "",
+        "genus": "Pityogenes",
+        "subgenus": "",
+        "species": "conjunctus",
+        "subspecies": "",
+        "author": "(Reitter)",
+        "year": "1887",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pityogenes conjunctus (Reitter, 1887)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.174（2026-07-10参照）。国内分布: Japan。国外分布: Russian Far East, China, Siberia, Mongolia, Turkey, Europe"
+      },
+      "beforeRaw": "species-SC174,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Ipini,,Pityogenes,,conjunctus,,Reitter,1887,,,,,\"Pityogenes conjunctus Reitter, 1887\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.174（2026-07-10参照）。国内分布: Japan。国外分布: Russian Far East, China, Siberia, Mongolia, Turkey, Europe\"\r\n",
+      "afterRaw": "species-SC174,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Ipini,,Pityogenes,,conjunctus,,(Reitter),1887,,,,,\"Pityogenes conjunctus (Reitter, 1887)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.174（2026-07-10参照）。国内分布: Japan。国外分布: Russian Far East, China, Siberia, Mongolia, Turkey, Europe\"\r\n",
+      "changedFields": [
+        "author",
+        "scientific_name"
+      ],
+      "source": "Reitter1887 p196 PDF218 Tomicus bistridentatus Eichh. var. nov. conjunctus",
+      "url": "https://archive.org/download/wienerentomologi61887wien/wienerentomologi61887wien.pdf",
+      "sha256": "",
+      "route": {
+        "names": [
+          "Pityogenes conjunctus Reitter, 1887"
+        ],
+        "metaSlug": "pityogenes-conjunctus-reitter-1887",
+        "newSlug": "pityogenes-conjunctus",
+        "beforeCanonical": "Pityogenes conjunctus Reitter, 1887",
+        "afterCanonical": "Pityogenes conjunctus (Reitter, 1887)"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      }
+    },
+    {
+      "id": "species-SC259",
+      "before": {
+        "insect_id": "species-SC259",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Xyleborini",
+        "tribe_jp": "",
+        "genus": "Euwallacea",
+        "subgenus": "",
+        "species": "funereus",
+        "subspecies": "",
+        "author": "Lea",
+        "year": "1910",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Euwallacea funereus Lea, 1910",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.259（2026-07-10参照）。国内分布: Ish。国外分布: Taiwan, Oriental region, Australian region。目録備考: Takashina, K., I. Chuma, H. Kajimura, N. Kameyama, C. Goto & K. Kuroda, 2020. Pathogenicity and distribution of Fusarium solani isolates / associated with Erythrine decline in Japan. Plant Disease, 104: 731-742. で日本初記録"
+      },
+      "after": {
+        "insect_id": "species-SC259",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Xyleborini",
+        "tribe_jp": "",
+        "genus": "Euwallacea",
+        "subgenus": "",
+        "species": "funereus",
+        "subspecies": "",
+        "author": "(Lea)",
+        "year": "1910",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Euwallacea funereus (Lea, 1910)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.259（2026-07-10参照）。国内分布: Ish。国外分布: Taiwan, Oriental region, Australian region。目録備考: Takashina, K., I. Chuma, H. Kajimura, N. Kameyama, C. Goto & K. Kuroda, 2020. Pathogenicity and distribution of Fusarium solani isolates / associated with Erythrine decline in Japan. Plant Disease, 104: 731-742. で日本初記録"
+      },
+      "beforeRaw": "species-SC259,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Euwallacea,,funereus,,Lea,1910,,,,,\"Euwallacea funereus Lea, 1910\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.259（2026-07-10参照）。国内分布: Ish。国外分布: Taiwan, Oriental region, Australian region。目録備考: Takashina, K., I. Chuma, H. Kajimura, N. Kameyama, C. Goto & K. Kuroda, 2020. Pathogenicity and distribution of Fusarium solani isolates / associated with Erythrine decline in Japan. Plant Disease, 104: 731-742. で日本初記録\"\r\n",
+      "afterRaw": "species-SC259,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Euwallacea,,funereus,,(Lea),1910,,,,,\"Euwallacea funereus (Lea, 1910)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.259（2026-07-10参照）。国内分布: Ish。国外分布: Taiwan, Oriental region, Australian region。目録備考: Takashina, K., I. Chuma, H. Kajimura, N. Kameyama, C. Goto & K. Kuroda, 2020. Pathogenicity and distribution of Fusarium solani isolates / associated with Erythrine decline in Japan. Plant Disease, 104: 731-742. で日本初記録\"\r\n",
+      "changedFields": [
+        "author",
+        "scientific_name"
+      ],
+      "source": "Lea original p139 PDF27 Xyleborus funereus n.sp., direct image. Retain existing 1910 publication year; 1909 read date not equated with issue date",
+      "url": "https://www.vliz.be/imisdocs/publications/ocrd/242228.pdf#page=27",
+      "sha256": "",
+      "route": {
+        "names": [
+          "Euwallacea funereus Lea, 1910"
+        ],
+        "metaSlug": "euwallacea-funereus-lea-1910",
+        "newSlug": "euwallacea-funereus",
+        "beforeCanonical": "Euwallacea funereus Lea, 1910",
+        "afterCanonical": "Euwallacea funereus (Lea, 1910)"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      }
+    },
+    {
+      "id": "species-SC274",
+      "before": {
+        "insect_id": "species-SC274",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Xyleborini",
+        "tribe_jp": "",
+        "genus": "Microperus",
+        "subgenus": "",
+        "species": "kadoyamaensis",
+        "subspecies": "",
+        "author": "Murayama",
+        "year": "1956",
+        "japanese_name": "カドヤマキクイムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Microperus kadoyamaensis (Murayama, 1956)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.274（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: Korea, Taiwan, China, Vietnam。目録備考: Xyleborus kadoyamensis Murayama, 1934"
+      },
+      "after": {
+        "insect_id": "species-SC274",
+        "family": "Curculionidae",
+        "family_jp": "ゾウムシ科",
+        "subfamily": "Scolytinae",
+        "subfamily_jp": "キクイムシ亜科",
+        "tribe": "Xyleborini",
+        "tribe_jp": "",
+        "genus": "Microperus",
+        "subgenus": "",
+        "species": "kadoyamaensis",
+        "subspecies": "",
+        "author": "Murayama",
+        "year": "1934",
+        "japanese_name": "カドヤマキクイムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Microperus kadoyamaensis (Murayama, 1934)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.274（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: Korea, Taiwan, China, Vietnam。目録備考: Xyleborus kadoyamensis Murayama, 1934"
+      },
+      "beforeRaw": "species-SC274,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,kadoyamaensis,,Murayama,1956,カドヤマキクイムシ,,,,\"Microperus kadoyamaensis (Murayama, 1956)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.274（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: Korea, Taiwan, China, Vietnam。目録備考: Xyleborus kadoyamensis Murayama, 1934\"\r\n",
+      "afterRaw": "species-SC274,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,kadoyamaensis,,Murayama,1934,カドヤマキクイムシ,,,,\"Microperus kadoyamaensis (Murayama, 1934)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.274（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: Korea, Taiwan, China, Vietnam。目録備考: Xyleborus kadoyamensis Murayama, 1934\"\r\n",
+      "changedFields": [
+        "year",
+        "scientific_name"
+      ],
+      "source": "Murayama1934 p290 PDF4 Xyleborus kadoyamaensis n.sp., original volume 14(3), 1934. Current accepted Microperus kadoyamaensis (Murayama, 1934), Johnson2026. Year only; existing raw author formatting retained; official original journal 14(3):287–300 April 1934, p287 received Jan 4 1934 (not a publication date), modern Johnson2026 accepted name Microperus kadoyamaensis (Murayama, 1934).",
+      "url": "https://zdw.zoology.or.jp/PDF/14228/8926.pdf/",
+      "sha256": "f771666f6b5dd126a3c17aeab06ae8115cdc12f7b36f07c4b10c2173bee37384",
+      "route": {
+        "names": [
+          "Microperus kadoyamaensis (Murayama, 1956)"
+        ],
+        "metaSlug": "microperus-kadoyamaensis",
+        "newSlug": "microperus-kadoyamaensis",
+        "beforeCanonical": "カドヤマキクイムシ",
+        "afterCanonical": "カドヤマキクイムシ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      }
+    }
+  ],
+  "scope": "Five exact original nomenclatural corrections. Historical incorrect technical labels are route/search aliases only, not biological synonyms; every other field and all linked host/notes retained."
+}

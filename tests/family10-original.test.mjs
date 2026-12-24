@@ -1,3 +1,4 @@
+import {projectScolytinaeSafe5PriorCsv} from './helpers/scolytinaeSafe5-successor.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,getInsectIdByPreviousRouteName} from '../src/utils/insectScientificName.js';
@@ -17,7 +18,7 @@ test('ten exact original name-component corrections preserve all other fields, s
   for(const[k,v]of Object.entries(c.after))assert.ok(!exact({...c.after,[k]:v+'tamper'},c.after),c.id+' '+k);
  }
  for(const h of f.holds)assert.ok(exact(by.get(h.id),h.before),h.id);
- const sc=all.filter(r=>/^species-SC\d{3}$/.test(r.insect_id));assert.equal(sc.length,322);assert.deepEqual(sc.filter(r=>r.author.startsWith('(')).map(r=>r.insect_id),['species-SC287']);
+ const sc=toObjects(parseCsv(projectScolytinaeSafe5PriorCsv(read('../normalized_data/insects.csv')))).filter(r=>/^species-SC\d{3}$/.test(r.insect_id));assert.equal(sc.length,322);assert.deepEqual(sc.filter(r=>r.author.startsWith('(')).map(r=>r.insect_id),['species-SC287']);
  for(const [name,expected]of [['hostplants',f.host_rows],['general_notes',f.note_rows]]){
   assert.equal(read('../normalized_data/'+name+'.csv'),read('../public/'+name+'.csv'));assert.deepEqual(rows('../normalized_data/'+name+'.csv').filter(r=>ids.has(r.insect_id)),expected);
  }
