@@ -1,0 +1,385 @@
+{
+  "before_sha256": "69124833b71f736b423443988ad587ab6797c8164cc557c1c9584e03aaf2e3ee",
+  "after_sha256": "91020c0f953d1f5fbe83cb937ab8eb61ad6d881186c59f2d57f6877216c1d913",
+  "before_count": 21999,
+  "after_count": 21998,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-001168",
+        "insect_id": "species-3809",
+        "plant_name": "ナナミノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "after": {
+        "record_id": "hostplant-001168",
+        "insect_id": "species-3809",
+        "plant_name": "ナナミノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "タラヨウは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "beforeRaw": "hostplant-001168,species-3809,ナナミノキ,モチノキ科,文献,葉,幼虫,日本産蛾類標準図鑑1,クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録\r\n",
+      "afterRaw": "hostplant-001168,species-3809,ナナミノキ,モチノキ科,文献,葉,幼虫,日本産蛾類標準図鑑1,タラヨウは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-001169",
+        "insect_id": "species-3809",
+        "plant_name": "モチノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "after": {
+        "record_id": "hostplant-001169",
+        "insect_id": "species-3809",
+        "plant_name": "モチノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "タラヨウは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "beforeRaw": "hostplant-001169,species-3809,モチノキ,モチノキ科,文献,葉,幼虫,日本産蛾類標準図鑑1,クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録\r\n",
+      "afterRaw": "hostplant-001169,species-3809,モチノキ,モチノキ科,文献,葉,幼虫,日本産蛾類標準図鑑1,タラヨウは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録\r\n"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0032",
+        "insect_id": "species-3809",
+        "plant_name": "クロガネモチ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "after": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0032",
+        "insect_id": "species-3809",
+        "plant_name": "タラヨウ",
+        "plant_family": "モチノキ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "同属のタラヨウを与えれば食べる / アラカシ由来の幼虫記録は再確認が必要"
+      },
+      "beforeRaw": "hostplant-PDFAUDIT-20260710-0032,species-3809,クロガネモチ,モチノキ科,文献,,幼虫,日本産蛾類標準図鑑1,クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録\r\n",
+      "afterRaw": "hostplant-PDFAUDIT-20260710-0032,species-3809,タラヨウ,モチノキ科,飼育,,幼虫,日本産蛾類標準図鑑1,同属のタラヨウを与えれば食べる / アラカシ由来の幼虫記録は再確認が必要\r\n"
+    }
+  ],
+  "archive": [
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0696",
+        "insect_id": "species-3809",
+        "plant_name": "クロガネモチ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0696,species-3809,クロガネモチ,モチノキ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 11882
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-904022",
+      "insect_id": "species-3809",
+      "plant_name": "ツワブキ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904023",
+      "insect_id": "species-3809",
+      "plant_name": "セイタカアワダチソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904024",
+      "insect_id": "species-3809",
+      "plant_name": "シャシャンボ",
+      "plant_family": "ツツジ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904025",
+      "insect_id": "species-3809",
+      "plant_name": "ゴンズイ",
+      "plant_family": "ミツバウツギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904026",
+      "insect_id": "species-3809",
+      "plant_name": "モチノキ",
+      "plant_family": "モチノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904027",
+      "insect_id": "species-3809",
+      "plant_name": "オオシマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904028",
+      "insect_id": "species-3809",
+      "plant_name": "ヒサカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904029",
+      "insect_id": "species-3809",
+      "plant_name": "シリブカガシ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    }
+  ],
+  "source": "日本産蛾類標準図鑑I p187 Nothomiza oxygoniodes Wehrli, 1939",
+  "source_image_sha256": "31302e417bc542bc82bb56227b85dda441b68f13ea2007d613bad776fa96b36a",
+  "resolution": "Original p187 actual right column solely ナナミノキ・モチノキ; 与えれば同属のタラヨウ（モチノキ科）も食べる; アラカシ記録は再確認 necessary. Two unsupported クロガネモチ same source; preserve former raw, corrected source plant existing profile Ilex latifolia, not infer individual part.",
+  "historical_guard_sha256": {
+    "japanese-standard-moth-guides-hostplant-integrity-2026-07-12.json": "627bc2a7d2c939fffc60fb442b6e0f8e4e8c0b63d09aa522f698fd082d2ab6f9",
+    "moth-canonical-taxonomy-merge-2026-11-27.json": "969414ee2d2e606f714c57a7da2f4318f361d95c4809bbfc1d29593057c83da9"
+  },
+  "historical_rows": [
+    {
+      "coverage": {
+        "record_id": "hostplant-001168",
+        "insect_id": "species-3809",
+        "plant_name": "ナナミノキ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "14203043fc3d381c537006971118032f11344d48a007bc36b6f3e79e5b4fa5dd",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      },
+      "row": {
+        "record_id": "hostplant-001168",
+        "insect_id": "species-3809",
+        "plant_name": "ナナミノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      }
+    },
+    {
+      "coverage": {
+        "record_id": "hostplant-001169",
+        "insect_id": "species-3809",
+        "plant_name": "モチノキ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "b79fdb743056bfb6bda47066bb6cd1102fc5d5548000b721fc5f4f65d4aa6034",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      },
+      "row": {
+        "record_id": "hostplant-001169",
+        "insect_id": "species-3809",
+        "plant_name": "モチノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      }
+    },
+    {
+      "coverage": {
+        "record_id": "hostplant-B1B6-0696",
+        "insect_id": "species-3809",
+        "plant_name": "クロガネモチ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "aea2767e09dea12316a1af183a5347103b0fd617b3caa7f9c158b06a25fc3845",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      },
+      "row": {
+        "record_id": "hostplant-B1B6-0696",
+        "insect_id": "species-3809",
+        "plant_name": "クロガネモチ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      }
+    },
+    {
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0032",
+        "insect_id": "species-21591",
+        "plant_name": "クロガネモチ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "fb709f6acc376a75faba364df421d82c2f2569e73203cbff1a036a86d8620464",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      },
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0032",
+        "insect_id": "species-21591",
+        "plant_name": "クロガネモチ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      }
+    },
+    {
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0030",
+        "insect_id": "species-21591",
+        "plant_name": "ナナミノキ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "908f6325719373d11ba8b188f4a5dcf7bd11d87124fcdd624e7169b3a6998fef",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      },
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0030",
+        "insect_id": "species-21591",
+        "plant_name": "ナナミノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "merged_to": "hostplant-001168"
+    },
+    {
+      "coverage": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0031",
+        "insect_id": "species-21591",
+        "plant_name": "モチノキ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "7c42143721a06a2f15bf998833b2650dcd85bdb87445210f1c2864712970dc5a",
+        "review_decision": "retain_prior_original_pdf_verified",
+        "evidence_level": "original_pdf_image_verified_prior_audit",
+        "action_audit_id": ""
+      },
+      "row": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0031",
+        "insect_id": "species-21591",
+        "plant_name": "モチノキ",
+        "plant_family": "モチノキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "クロガネモチは給餌飼育 / アラカシの古い記録は再確認が必要なため未収録"
+      },
+      "merged_to": "hostplant-001169"
+    }
+  ],
+  "taxon": {
+    "insect_id": "species-3809",
+    "family": "Geometridae",
+    "family_jp": "シャクガ科",
+    "subfamily": "Ennominae",
+    "subfamily_jp": "エダシャク亜科",
+    "tribe": "",
+    "tribe_jp": "",
+    "genus": "Nothomiza",
+    "subgenus": "",
+    "species": "oxygoniodes",
+    "subspecies": "",
+    "author": "Wehrli",
+    "year": "1939",
+    "japanese_name": "オオマエキトビエダシャク",
+    "old_japanese_name": "",
+    "alternative_name": "",
+    "other_names": "",
+    "scientific_name": "Nothomiza oxygoniodes Wehrli, 1939",
+    "synonyms": "",
+    "changes_since_standard": "",
+    "notes": ""
+  },
+  "plant_profile": {
+    "profile_id": "plant-profile-004108",
+    "plant_name": "タラヨウ",
+    "scientific_name": "Ilex latifolia",
+    "family": "モチノキ科",
+    "family_latin": "AQUIFOLIACEAE",
+    "genus_jp": "モチノキ属",
+    "genus_scientific": "Ilex",
+    "habit": "常緑高木",
+    "height": "7～10m、大きいものは20mにもなる",
+    "flower_period": "5～6月",
+    "distribution": "本州（静岡県以西）・四国・九州の常緑樹林内に生え、中国中部にも分布する",
+    "habitat": "本州（静岡県以西）・四国・九州の常緑樹林内に生え",
+    "similar_taxa": "",
+    "distinguishing_features": "",
+    "printed_page": "456",
+    "source": "日本の野生植物 第2巻",
+    "page": "229",
+    "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+  }
+}
