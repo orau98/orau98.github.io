@@ -1,3 +1,4 @@
+import {projectWalkerButlerSc35HistoricalTaxon} from '../scripts/lib/aWalkerButlerSc35History.mjs';
 import { restoreFlowerCompletenessPreimage } from '../scripts/lib/flowerCompletenessSuccessor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -196,8 +197,9 @@ test('all verified flower relationships apply atomically and remain idempotent',
         .map((row) => [row.insect_id, row]),
     );
     for (const taxon of ledger.source_taxa_recovered) {
-      assert.equal(insects.get(taxon.insect_id)?.japanese_name, taxon.current_japanese_name);
-      assert.equal(insects.get(taxon.insect_id)?.scientific_name, taxon.current_scientific_name);
+      const historical=projectWalkerButlerSc35HistoricalTaxon(insects.get(taxon.insect_id),'flower');
+      assert.equal(historical?.japanese_name, taxon.current_japanese_name);
+      assert.equal(historical?.scientific_name, taxon.current_scientific_name);
     }
 
     const check = runApply(dataRoot, '--check');

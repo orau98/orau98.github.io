@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { parseCsv, toObjects, serializeField } from './csvQuality.mjs';
+import { projectWalkerButlerSc35HistoricalTaxon } from './aWalkerButlerSc35History.mjs';
 import { priorNextInsect } from './nextOriginalInsectSuccessors.mjs';
 
 const title = '日本産蛾類生態図鑑';
@@ -162,7 +163,7 @@ export function checkSugi(write = false) {
   const pairs = new Set();
   for (const row of [...ledger.records, ...followup.records]) {
     if (row.decision !== 'include') continue;
-    const insect = priorNextInsect(insects.get(row.insect_id));
+    const insect = projectWalkerButlerSc35HistoricalTaxon(priorNextInsect(insects.get(row.insect_id)),'sugi');
     assert.equal(insect?.japanese_name, row.current_name, row.source_id);
     // Later primary taxonomic revision: only the exact audited successor may
     // stand in for the sealed 1987 ledger's historical name.

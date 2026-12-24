@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import crypto from 'node:crypto';
+import { projectWalkerButlerSc35HistoricalTaxon } from './lib/aWalkerButlerSc35History.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -170,7 +171,7 @@ function validateTaxa(ledger) {
     if (targetId && !byId.has(targetId)) throw new Error(`${action.action_id}: missing insect ${targetId}`);
   }
   for (const taxon of ledger.source_taxa_recovered) {
-    const current = byId.get(taxon.insect_id);
+    const current = projectWalkerButlerSc35HistoricalTaxon(byId.get(taxon.insect_id),'flower');
     if (!current) throw new Error(`Recovered source taxon is missing: ${taxon.insect_id}`);
     if (
       clean(current.japanese_name) !== clean(taxon.current_japanese_name)

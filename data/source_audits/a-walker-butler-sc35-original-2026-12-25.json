@@ -1,0 +1,4709 @@
+{
+  "before_sha256": "cd23d6c0ff1bfe0dc0c61948e007fbbc598207baffca23b56a0f6d1f45c79b75",
+  "after_sha256": "26ec6e790630b0bcd450c3dbc2ae7005b3fbb082814ac74ccfd66bc993a4b77f",
+  "count": 10079,
+  "changes": [
+    {
+      "id": "species-5158",
+      "before": {
+        "insect_id": "species-5158",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Hypeninae",
+        "subfamily_jp": "アツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Hypena",
+        "subgenus": "",
+        "species": "lignealis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1866] 1865",
+        "japanese_name": "オスグロホソバアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hypena lignealis (Walker, 1866)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5158",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Hypeninae",
+        "subfamily_jp": "アツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Hypena",
+        "subgenus": "",
+        "species": "lignealis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1866] 1865",
+        "japanese_name": "オスグロホソバアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hypena lignealis Walker, 1866",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1138",
+      "source_url": "https://archive.org/download/listofspecimenso3334brit/page/n443.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso3334brit-443.jpg",
+          "sha256": "0c24aca2da3cd6b3da1dddf6f9f97220a9637ffdf775f5d94ae4b5630befdbf6"
+        }
+      ],
+      "source_evidence": "Original printed species heading Hypena lignealis verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5158,Noctuidae,ヤガ科,Hypeninae,アツバ亜科,,,Hypena,,lignealis,,Walker,[1866] 1865,オスグロホソバアツバ,,,,\"Hypena lignealis (Walker, 1866)\",,,\r\n",
+      "afterRaw": "species-5158,Noctuidae,ヤガ科,Hypeninae,アツバ亜科,,,Hypena,,lignealis,,Walker,[1866] 1865,オスグロホソバアツバ,,,,\"Hypena lignealis Walker, 1866\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Hypena lignealis (Walker, 1866)"
+        ],
+        "metaSlug": "hypena-lignealis",
+        "newSlug": "hypena-lignealis-walker-1866",
+        "beforeCanonical": "オスグロホソバアツバ",
+        "afterCanonical": "オスグロホソバアツバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002990",
+            "insect_id": "species-5158",
+            "plant_name": "アオミズ",
+            "plant_family": "イラクサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002991",
+            "insect_id": "species-5158",
+            "plant_name": "ミヤマミズ",
+            "plant_family": "イラクサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002992",
+            "insect_id": "species-5158",
+            "plant_name": "シマミズ",
+            "plant_family": "イラクサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004353",
+            "insect_id": "species-5158",
+            "note_type": "出現時期",
+            "content": "11月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "211",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5162",
+      "before": {
+        "insect_id": "species-5162",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Hypeninae",
+        "subfamily_jp": "アツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Hypena",
+        "subgenus": "",
+        "species": "narratalis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1859] 1858",
+        "japanese_name": "ムラサキミツボシアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hypena narratalis (Walker, 1859)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5162",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Hypeninae",
+        "subfamily_jp": "アツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Hypena",
+        "subgenus": "",
+        "species": "narratalis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1859] 1858",
+        "japanese_name": "ムラサキミツボシアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hypena narratalis Walker, 1859",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "57",
+      "source_url": "https://archive.org/download/listofspecimenso1618brit/page/n68.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso1618brit-68.jpg",
+          "sha256": "9acb9de88ff26674fd5b0a9aedfc4f22f54f37f153efb1c0e670d09aa38e4626"
+        }
+      ],
+      "source_evidence": "Original printed species heading Hypena narratalis verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5162,Noctuidae,ヤガ科,Hypeninae,アツバ亜科,,,Hypena,,narratalis,,Walker,[1859] 1858,ムラサキミツボシアツバ,,,,\"Hypena narratalis (Walker, 1859)\",,,\r\n",
+      "afterRaw": "species-5162,Noctuidae,ヤガ科,Hypeninae,アツバ亜科,,,Hypena,,narratalis,,Walker,[1859] 1858,ムラサキミツボシアツバ,,,,\"Hypena narratalis Walker, 1859\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Hypena narratalis (Walker, 1859)"
+        ],
+        "metaSlug": "hypena-narratalis",
+        "newSlug": "hypena-narratalis-walker-1859",
+        "beforeCanonical": "ムラサキミツボシアツバ",
+        "afterCanonical": "ムラサキミツボシアツバ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": [
+          {
+            "record_id": "note-season-recheck-5162-timing",
+            "insect_id": "species-5162",
+            "note_type": "出現時期",
+            "content": "8月に出現し、翌春にも得られる。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "211",
+            "year": ""
+          },
+          {
+            "record_id": "note-season-recheck-5162-ecology",
+            "insect_id": "species-5162",
+            "note_type": "生態情報",
+            "content": "年2化。成虫で越冬する。冬期に石灰岩洞窟内で越冬中の個体が発見されている。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "211",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5371",
+      "before": {
+        "insect_id": "species-5371",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Hypocalini",
+        "tribe_jp": "キシタクチバ族",
+        "genus": "Hypocala",
+        "subgenus": "",
+        "species": "biarcuata",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "ヒロオビキシタクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hypocala biarcuata (Walker, 1858)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5371",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Hypocalini",
+        "tribe_jp": "キシタクチバ族",
+        "genus": "Hypocala",
+        "subgenus": "",
+        "species": "biarcuata",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "ヒロオビキシタクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hypocala biarcuata Walker, 1858",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1816",
+      "source_url": "https://archive.org/download/listofspecimenso1315brit/page/n859.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/walker1315-859.jpg",
+          "sha256": "0a305230635a40dc6719127d6421fe10cc01a076fdffa6c8f1ba7fdffe9f5bf2"
+        }
+      ],
+      "source_evidence": "Original printed species heading Hypocala biarcuata verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5371,Noctuidae,ヤガ科,Calpinae,エグリバ亜科,Hypocalini,キシタクチバ族,Hypocala,,biarcuata,,Walker,1858,ヒロオビキシタクチバ,,,,\"Hypocala biarcuata (Walker, 1858)\",,,\r\n",
+      "afterRaw": "species-5371,Noctuidae,ヤガ科,Calpinae,エグリバ亜科,Hypocalini,キシタクチバ族,Hypocala,,biarcuata,,Walker,1858,ヒロオビキシタクチバ,,,,\"Hypocala biarcuata Walker, 1858\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Hypocala biarcuata (Walker, 1858)"
+        ],
+        "metaSlug": "hypocala-biarcuata",
+        "newSlug": "hypocala-biarcuata-walker-1858",
+        "beforeCanonical": "ヒロオビキシタクチバ",
+        "afterCanonical": "ヒロオビキシタクチバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003099",
+            "insect_id": "species-5371",
+            "plant_name": "リュウキュウガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004380",
+            "insect_id": "species-5371",
+            "note_type": "出現時期",
+            "content": "5～10月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "241",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5387",
+      "before": {
+        "insect_id": "species-5387",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Scoliopterygini",
+        "tribe_jp": "キリバ族",
+        "genus": "Dinumma",
+        "subgenus": "",
+        "species": "placens",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "ヒメウスヅマクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dinumma placens (Walker, 1858)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5387",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Scoliopterygini",
+        "tribe_jp": "キリバ族",
+        "genus": "Dinumma",
+        "subgenus": "",
+        "species": "placens",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "ヒメウスヅマクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dinumma placens Walker, 1858",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1806",
+      "source_url": "https://archive.org/download/listofspecimenso1315brit/page/n849.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/walker1315-849.jpg",
+          "sha256": "82f63dbd3ab5e5a41af4b202ed0d264da9367872344669918119701fac636803"
+        }
+      ],
+      "source_evidence": "Original printed species heading Dinumma placens verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5387,Noctuidae,ヤガ科,Calpinae,エグリバ亜科,Scoliopterygini,キリバ族,Dinumma,,placens,,Walker,1858,ヒメウスヅマクチバ,,,,\"Dinumma placens (Walker, 1858)\",,,\r\n",
+      "afterRaw": "species-5387,Noctuidae,ヤガ科,Calpinae,エグリバ亜科,Scoliopterygini,キリバ族,Dinumma,,placens,,Walker,1858,ヒメウスヅマクチバ,,,,\"Dinumma placens Walker, 1858\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Dinumma placens (Walker, 1858)"
+        ],
+        "metaSlug": "dinumma-placens",
+        "newSlug": "dinumma-placens-walker-1858",
+        "beforeCanonical": "ヒメウスヅマクチバ",
+        "afterCanonical": "ヒメウスヅマクチバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003137",
+            "insect_id": "species-5387",
+            "plant_name": "アカハダノキ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1002934",
+            "insect_id": "species-5387",
+            "note_type": "出現時期",
+            "content": "年2化。5月、10月、12月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "244",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002935",
+            "insect_id": "species-5387",
+            "note_type": "出現時期",
+            "content": "年2化、5月と10、12月に出現する",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "244",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5388",
+      "before": {
+        "insect_id": "species-5388",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Scoliopterygini",
+        "tribe_jp": "キリバ族",
+        "genus": "Dinumma",
+        "subgenus": "",
+        "species": "deponens",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "ウスヅマクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dinumma deponens (Walker, 1858)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5388",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Scoliopterygini",
+        "tribe_jp": "キリバ族",
+        "genus": "Dinumma",
+        "subgenus": "",
+        "species": "deponens",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "ウスヅマクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dinumma deponens Walker, 1858",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1806",
+      "source_url": "https://archive.org/download/listofspecimenso1315brit/page/n849.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/walker1315-849.jpg",
+          "sha256": "82f63dbd3ab5e5a41af4b202ed0d264da9367872344669918119701fac636803"
+        }
+      ],
+      "source_evidence": "Original printed species heading Dinumma deponens verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5388,Noctuidae,ヤガ科,Calpinae,エグリバ亜科,Scoliopterygini,キリバ族,Dinumma,,deponens,,Walker,1858,ウスヅマクチバ,,,,\"Dinumma deponens (Walker, 1858)\",,,\r\n",
+      "afterRaw": "species-5388,Noctuidae,ヤガ科,Calpinae,エグリバ亜科,Scoliopterygini,キリバ族,Dinumma,,deponens,,Walker,1858,ウスヅマクチバ,,,,\"Dinumma deponens Walker, 1858\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Dinumma deponens (Walker, 1858)"
+        ],
+        "metaSlug": "dinumma-deponens",
+        "newSlug": "dinumma-deponens-walker-1858",
+        "beforeCanonical": "ウスヅマクチバ",
+        "afterCanonical": "ウスヅマクチバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003138",
+            "insect_id": "species-5388",
+            "plant_name": "ネムノキ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905238",
+            "insect_id": "species-5388",
+            "plant_name": "セイタカアワダチソウ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905239",
+            "insect_id": "species-5388",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905240",
+            "insect_id": "species-5388",
+            "plant_name": "オオシマザクラ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004387",
+            "insect_id": "species-5388",
+            "note_type": "出現時期",
+            "content": "7～8月頃に発生し、成虫で越冬後、翌春4～5月に再び活動する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "244",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5417",
+      "before": {
+        "insect_id": "species-5417",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "praegnax",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1858]",
+        "japanese_name": "コガタキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala praegnax (Walker, 1858)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5417",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "praegnax",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1858]",
+        "japanese_name": "コガタキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala praegnax Walker, 1858",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1213",
+      "source_url": "https://archive.org/download/listofspecimenso1315brit/page/n240.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/walker1315-240.jpg",
+          "sha256": "5c8aa910f9012236d2ffd5aec0f9851a8abe58fc754b64bf244bd2ca11fd0e83"
+        }
+      ],
+      "source_evidence": "Original printed species heading Catocala praegnax verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5417,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,praegnax,,Walker,[1858],コガタキシタバ,,,,\"Catocala praegnax (Walker, 1858)\",,,\r\n",
+      "afterRaw": "species-5417,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,praegnax,,Walker,[1858],コガタキシタバ,,,,\"Catocala praegnax Walker, 1858\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Catocala praegnax (Walker, 1858)"
+        ],
+        "metaSlug": "catocala-praegnax",
+        "newSlug": "catocala-praegnax-walker-1858",
+        "beforeCanonical": "コガタキシタバ",
+        "afterCanonical": "コガタキシタバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003186",
+            "insect_id": "species-5417",
+            "plant_name": "ハギ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905552",
+            "insect_id": "species-5417",
+            "plant_name": "ハギ類",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001945",
+            "insect_id": "species-5417",
+            "note_type": "出現時期",
+            "content": "6月中旬～9月上旬",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "249",
+            "year": ""
+          },
+          {
+            "record_id": "note-1001946",
+            "insect_id": "species-5417",
+            "note_type": "出現時期",
+            "content": "年1化で、6月中旬から出現し、9月上旬まで見られる",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "249",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p228-05",
+            "insect_id": "species-5417",
+            "note_type": "生態情報",
+            "content": "幼虫はハギ類につき、背中には幅広い暗色の帯があり、側面は明るい灰黄色をしている。ミズナラやナラガシワでも見つかることがある。",
+            "reference": "日本産蛾類生態図鑑 p. 228",
+            "page": "228",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4581",
+      "before": {
+        "insect_id": "species-4581",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Spataliinae",
+        "subfamily_jp": "ギンモンシャチホコ亜科",
+        "tribe": "Ceirini",
+        "tribe_jp": "キシャチホコ族",
+        "genus": "Ramesa",
+        "subgenus": "",
+        "species": "tosta",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1855",
+        "japanese_name": "カバイロシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ramesa tosta (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4581",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Spataliinae",
+        "subfamily_jp": "ギンモンシャチホコ亜科",
+        "tribe": "Ceirini",
+        "tribe_jp": "キシャチホコ族",
+        "genus": "Ramesa",
+        "subgenus": "",
+        "species": "tosta",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1855",
+        "japanese_name": "カバイロシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ramesa tosta Walker, 1855",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1017",
+      "source_url": "https://archive.org/download/listofspecimenso46brit/page/n268.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso46brit-268.jpg",
+          "sha256": "a971c4d7b0e73464a0d3f33cfa1b9335a3362a37182c8de1cc6dec1ea9c6c846"
+        }
+      ],
+      "source_evidence": "Original printed species heading Ramesa tosta verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-4581,Notodontidae,シャチホコガ科,Spataliinae,ギンモンシャチホコ亜科,Ceirini,キシャチホコ族,Ramesa,,tosta,,Walker,1855,カバイロシャチホコ,,,,\"Ramesa tosta (Walker, 1855)\",,,\r\n",
+      "afterRaw": "species-4581,Notodontidae,シャチホコガ科,Spataliinae,ギンモンシャチホコ亜科,Ceirini,キシャチホコ族,Ramesa,,tosta,,Walker,1855,カバイロシャチホコ,,,,\"Ramesa tosta Walker, 1855\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Ramesa tosta (Walker, 1855)"
+        ],
+        "metaSlug": "ramesa-tosta",
+        "newSlug": "ramesa-tosta-walker-1855",
+        "beforeCanonical": "カバイロシャチホコ",
+        "afterCanonical": "カバイロシャチホコ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002296",
+            "insect_id": "species-4581",
+            "plant_name": "メヒシバ",
+            "plant_family": "イネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004215",
+            "insect_id": "species-4581",
+            "note_type": "出現時期",
+            "content": "5月と8月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "132",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003774",
+            "insect_id": "species-4581",
+            "note_type": "生態情報",
+            "content": "年2化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "132",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p167-01",
+            "insect_id": "species-4581",
+            "note_type": "生態情報",
+            "content": "飼育下で孵化直後の幼虫にイネとメヒシバを与えると、どちらも摂食して成長した。",
+            "reference": "日本産蛾類生態図鑑 p. 167",
+            "page": "167",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4688",
+      "before": {
+        "insect_id": "species-4688",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Cifuna",
+        "subgenus": "",
+        "species": "locuples",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1855",
+        "japanese_name": "マメドクガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cifuna locuples (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4688",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Cifuna",
+        "subgenus": "",
+        "species": "locuples",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1855",
+        "japanese_name": "マメドクガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cifuna locuples Walker, 1855",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1173",
+      "source_url": "https://archive.org/download/listofspecimenso46brit/page/n424.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso46brit-424.jpg",
+          "sha256": "7eebb97b359fbc177753fbc5b5afee61fdd0d4694048df48a663ece6ebcb9bee"
+        }
+      ],
+      "source_evidence": "Original printed species heading Cifuna locuples verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-4688,Lymantriidae,ドクガ科,,,,,Cifuna,,locuples,,Walker,1855,マメドクガ,,,,\"Cifuna locuples (Walker, 1855)\",,,\r\n",
+      "afterRaw": "species-4688,Lymantriidae,ドクガ科,,,,,Cifuna,,locuples,,Walker,1855,マメドクガ,,,,\"Cifuna locuples Walker, 1855\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Cifuna locuples (Walker, 1855)"
+        ],
+        "metaSlug": "cifuna-locuples",
+        "newSlug": "cifuna-locuples-walker-1855",
+        "beforeCanonical": "マメドクガ",
+        "afterCanonical": "マメドクガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002544",
+            "insect_id": "species-4688",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002545",
+            "insect_id": "species-4688",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002546",
+            "insect_id": "species-4688",
+            "plant_name": "ミカイドウ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002548",
+            "insect_id": "species-4688",
+            "plant_name": "ケヤキ",
+            "plant_family": "ニレ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002549",
+            "insect_id": "species-4688",
+            "plant_name": "エノキ",
+            "plant_family": "アサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002550",
+            "insect_id": "species-4688",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002551",
+            "insect_id": "species-4688",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002552",
+            "insect_id": "species-4688",
+            "plant_name": "ウツギ",
+            "plant_family": "アジサイ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901073",
+            "insect_id": "species-4688",
+            "plant_name": "バラ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901074",
+            "insect_id": "species-4688",
+            "plant_name": "クズ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1003793",
+            "insect_id": "species-4688",
+            "note_type": "生態情報",
+            "content": "平地、山地にきわめて普通。若齢幼虫で越冬する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "140",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003793-adult-season",
+            "insect_id": "species-4688",
+            "note_type": "出現時期",
+            "content": "年3回程度の発生で6〜9月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "140",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p173-02",
+            "insect_id": "species-4688",
+            "note_type": "生態情報",
+            "content": "若齢幼虫は頭をそろえて葉裏から葉肉を食べ、中齢になると分散する。年3回発生し、秋の幼虫は若齢で越冬する。",
+            "reference": "日本産蛾類生態図鑑 p. 173",
+            "page": "173",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5014",
+      "before": {
+        "insect_id": "species-5014",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Boletobiinae",
+        "subfamily_jp": "ムラサキアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Rhesala",
+        "subgenus": "",
+        "species": "imparata",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "マエテンアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Rhesala imparata (Walker, 1858)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5014",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Boletobiinae",
+        "subfamily_jp": "ムラサキアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Rhesala",
+        "subgenus": "",
+        "species": "imparata",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1858",
+        "japanese_name": "マエテンアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Rhesala imparata Walker, 1858",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "1777",
+      "source_url": "https://archive.org/download/listofspecimenso1315brit/page/n820.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso1315brit-820.jpg",
+          "sha256": "48b289d9cb47f0721ba3266230911012cc3280fc74192e0e980a1f46ae7d6201"
+        }
+      ],
+      "source_evidence": "Original printed species heading Rhesala imparata verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5014,Noctuidae,ヤガ科,Boletobiinae,ムラサキアツバ亜科,,,Rhesala,,imparata,,Walker,1858,マエテンアツバ,,,,\"Rhesala imparata (Walker, 1858)\",,,\r\n",
+      "afterRaw": "species-5014,Noctuidae,ヤガ科,Boletobiinae,ムラサキアツバ亜科,,,Rhesala,,imparata,,Walker,1858,マエテンアツバ,,,,\"Rhesala imparata Walker, 1858\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Rhesala imparata (Walker, 1858)"
+        ],
+        "metaSlug": "rhesala-imparata",
+        "newSlug": "rhesala-imparata-walker-1858",
+        "beforeCanonical": "マエテンアツバ",
+        "afterCanonical": "マエテンアツバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002977",
+            "insect_id": "species-5014",
+            "plant_name": "ネムノキ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905262",
+            "insect_id": "species-5014",
+            "plant_name": "ヤクシソウ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905263",
+            "insect_id": "species-5014",
+            "plant_name": "ツワブキ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905264",
+            "insect_id": "species-5014",
+            "plant_name": "ノジギク",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905265",
+            "insect_id": "species-5014",
+            "plant_name": "コセンダングサ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905266",
+            "insect_id": "species-5014",
+            "plant_name": "ノコンギク",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905267",
+            "insect_id": "species-5014",
+            "plant_name": "シロヨメナ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905268",
+            "insect_id": "species-5014",
+            "plant_name": "セイタカアワダチソウ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905269",
+            "insect_id": "species-5014",
+            "plant_name": "ヒヨドリバナ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905270",
+            "insect_id": "species-5014",
+            "plant_name": "オトコエシ",
+            "plant_family": "スイカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905271",
+            "insect_id": "species-5014",
+            "plant_name": "ヘクソカズラ",
+            "plant_family": "アカネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905272",
+            "insect_id": "species-5014",
+            "plant_name": "ヤマハギ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905273",
+            "insect_id": "species-5014",
+            "plant_name": "イタドリ",
+            "plant_family": "タデ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905274",
+            "insect_id": "species-5014",
+            "plant_name": "リョウブ",
+            "plant_family": "リョウブ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905275",
+            "insect_id": "species-5014",
+            "plant_name": "ヤツデ",
+            "plant_family": "ウコギ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905276",
+            "insect_id": "species-5014",
+            "plant_name": "ツバキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905277",
+            "insect_id": "species-5014",
+            "plant_name": "サザンカ",
+            "plant_family": "ツバキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001890",
+            "insect_id": "species-5014",
+            "note_type": "出現時期",
+            "content": "6〜11月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "194",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003850",
+            "insect_id": "species-5014",
+            "note_type": "出現時期",
+            "content": "暖地に多い。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "194",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5016",
+      "before": {
+        "insect_id": "species-5016",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Boletobiinae",
+        "subfamily_jp": "ムラサキアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Gesonia",
+        "subgenus": "",
+        "species": "obeditalis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1859",
+        "japanese_name": "コハイイロアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Gesonia obeditalis (Walker, 1859)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5016",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Boletobiinae",
+        "subfamily_jp": "ムラサキアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Gesonia",
+        "subgenus": "",
+        "species": "obeditalis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "1859",
+        "japanese_name": "コハイイロアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Gesonia obeditalis Walker, 1859",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "75",
+      "source_url": "https://archive.org/download/listofspecimenso1618brit/page/n86.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso1618brit-86.jpg",
+          "sha256": "9790c5f10e16af60951d888d5ca9f16e0bfc8fc1aa6d6d2a09275a113a3d1829"
+        }
+      ],
+      "source_evidence": "Original printed species heading Gesonia obeditalis verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5016,Noctuidae,ヤガ科,Boletobiinae,ムラサキアツバ亜科,,,Gesonia,,obeditalis,,Walker,1859,コハイイロアツバ,,,,\"Gesonia obeditalis (Walker, 1859)\",,,\r\n",
+      "afterRaw": "species-5016,Noctuidae,ヤガ科,Boletobiinae,ムラサキアツバ亜科,,,Gesonia,,obeditalis,,Walker,1859,コハイイロアツバ,,,,\"Gesonia obeditalis Walker, 1859\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Gesonia obeditalis (Walker, 1859)"
+        ],
+        "metaSlug": "gesonia-obeditalis",
+        "newSlug": "gesonia-obeditalis-walker-1859",
+        "beforeCanonical": "コハイイロアツバ",
+        "afterCanonical": "コハイイロアツバ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      }
+    },
+    {
+      "id": "species-5247",
+      "before": {
+        "insect_id": "species-5247",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Herminiinae",
+        "subfamily_jp": "クルマアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Edessena",
+        "subgenus": "",
+        "species": "gentiusalis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1859]",
+        "japanese_name": "マルシラホシアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Edessena gentiusalis (Walker, 1859)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5247",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Herminiinae",
+        "subfamily_jp": "クルマアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Edessena",
+        "subgenus": "",
+        "species": "gentiusalis",
+        "subspecies": "",
+        "author": "Walker",
+        "year": "[1859]",
+        "japanese_name": "マルシラホシアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Edessena gentiusalis Walker, 1859",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "162",
+      "source_url": "https://archive.org/download/listofspecimenso1618brit/page/n173.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/listofspecimenso1618brit-173.jpg",
+          "sha256": "0e49eaa44046a3e84c8f17d756e11e3de7989a0b45ff35aa8f69493145c2f1b6"
+        }
+      ],
+      "source_evidence": "Original printed species heading Edessena gentiusalis verified by direct visual reading; same genus. Preserve scalar author and exact year (including unresolved nominal vs actual formatting).",
+      "beforeRaw": "species-5247,Noctuidae,ヤガ科,Herminiinae,クルマアツバ亜科,,,Edessena,,gentiusalis,,Walker,[1859],マルシラホシアツバ,,,,\"Edessena gentiusalis (Walker, 1859)\",,,\r\n",
+      "afterRaw": "species-5247,Noctuidae,ヤガ科,Herminiinae,クルマアツバ亜科,,,Edessena,,gentiusalis,,Walker,[1859],マルシラホシアツバ,,,,\"Edessena gentiusalis Walker, 1859\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Edessena gentiusalis (Walker, 1859)"
+        ],
+        "metaSlug": "edessena-gentiusalis",
+        "newSlug": "edessena-gentiusalis-walker-1859",
+        "beforeCanonical": "マルシラホシアツバ",
+        "afterCanonical": "マルシラホシアツバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003019",
+            "insect_id": "species-5247",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004363",
+            "insect_id": "species-5247",
+            "note_type": "出現時期",
+            "content": "5～7月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "222",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5405",
+      "before": {
+        "insect_id": "species-5405",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "duplicata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "マメキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala duplicata (Butler, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5405",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "duplicata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "マメキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala duplicata Butler, 1885",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "135",
+      "source_url": "https://archive.org/download/cistulaentomolog3188285lond/page/n178.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/cistulaentomolog3188285lond-178.jpg",
+          "sha256": "256612fdc790933362869bc094a28838a63dc7d7044fbb12cd36e3242cab85ea"
+        }
+      ],
+      "source_evidence": "Original printed species heading Catocala duplicata new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-5405,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,duplicata,,Butler,1885,マメキシタバ,,,,\"Catocala duplicata (Butler, 1885)\",,,\r\n",
+      "afterRaw": "species-5405,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,duplicata,,Butler,1885,マメキシタバ,,,,\"Catocala duplicata Butler, 1885\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Catocala duplicata (Butler, 1885)"
+        ],
+        "metaSlug": "catocala-duplicata",
+        "newSlug": "catocala-duplicata-butler-1885",
+        "beforeCanonical": "マメキシタバ",
+        "afterCanonical": "マメキシタバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003161",
+            "insect_id": "species-5405",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003162",
+            "insect_id": "species-5405",
+            "plant_name": "アベマキ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003163",
+            "insect_id": "species-5405",
+            "plant_name": "ナラガシワ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003164",
+            "insect_id": "species-5405",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003165",
+            "insect_id": "species-5405",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003166",
+            "insect_id": "species-5405",
+            "plant_name": "カシワ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003167",
+            "insect_id": "species-5405",
+            "plant_name": "アラカシ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001439",
+            "insect_id": "species-5405",
+            "note_type": "出現時期",
+            "content": "6月中旬～10月下旬",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "247",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003911",
+            "insect_id": "species-5405",
+            "note_type": "生態情報",
+            "content": "年1化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "248",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p227-02",
+            "insect_id": "species-5405",
+            "note_type": "生態情報",
+            "content": "山間部や内陸の盆地にある人里近くの二次林に多い。幼虫は主にクヌギとコナラにつき、高地ではミズナラ、滋賀県八日市市ではアラカシでも見つかっている。",
+            "reference": "日本産蛾類生態図鑑 p. 227",
+            "page": "227",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5410",
+      "before": {
+        "insect_id": "species-5410",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nubila",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ゴマシオキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nubila (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5410",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nubila",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ゴマシオキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nubila Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "196",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n225.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-225.jpg",
+          "sha256": "cb0ba82e72f6e8118f05b140d1ef894086c969fe051f6edf6e7a759d00dfadda"
+        }
+      ],
+      "source_evidence": "Original printed species heading Catocala nubila new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-5410,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,nubila,,Butler,1881,ゴマシオキシタバ,,,,\"Catocala nubila (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-5410,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,nubila,,Butler,1881,ゴマシオキシタバ,,,,\"Catocala nubila Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Catocala nubila (Butler, 1881)"
+        ],
+        "metaSlug": "catocala-nubila",
+        "newSlug": "catocala-nubila-butler-1881",
+        "beforeCanonical": "ゴマシオキシタバ",
+        "afterCanonical": "ゴマシオキシタバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003178",
+            "insect_id": "species-5410",
+            "plant_name": "ブナ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003179",
+            "insect_id": "species-5410",
+            "plant_name": "イヌブナ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004389",
+            "insect_id": "species-5410",
+            "note_type": "出現時期",
+            "content": "7月上旬〜11月上旬",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "248",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p228-03",
+            "insect_id": "species-5410",
+            "note_type": "生態情報",
+            "content": "幼虫はブナやイヌブナにつく。野外でイヌブナの高い位置にある葉の裏に終齢幼虫が止まっていた例がある。",
+            "reference": "日本産蛾類生態図鑑 p. 228",
+            "page": "228",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5413",
+      "before": {
+        "insect_id": "species-5413",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "connexa",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ヨシノキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala connexa (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5413",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "connexa",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ヨシノキシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala connexa Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "196",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n225.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-225.jpg",
+          "sha256": "cb0ba82e72f6e8118f05b140d1ef894086c969fe051f6edf6e7a759d00dfadda"
+        }
+      ],
+      "source_evidence": "Original printed species heading Catocala connexa new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-5413,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,connexa,,Butler,1881,ヨシノキシタバ,,,,\"Catocala connexa (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-5413,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Catocalini,シタバガ族,Catocala,,connexa,,Butler,1881,ヨシノキシタバ,,,,\"Catocala connexa Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Catocala connexa (Butler, 1881)"
+        ],
+        "metaSlug": "catocala-connexa",
+        "newSlug": "catocala-connexa-butler-1881",
+        "beforeCanonical": "ヨシノキシタバ",
+        "afterCanonical": "ヨシノキシタバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003183",
+            "insect_id": "species-5413",
+            "plant_name": "ブナ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1002948",
+            "insect_id": "species-5413",
+            "note_type": "出現時期",
+            "content": "夏季～10月中旬",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "248",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003917",
+            "insect_id": "species-5413",
+            "note_type": "生態情報",
+            "content": "年1化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "248",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p229-01",
+            "insect_id": "species-5413",
+            "note_type": "生態情報",
+            "content": "幼虫は暗い色の樹皮に似た模様を持ち、ブナの枝で見つかることが多い。",
+            "reference": "日本産蛾類生態図鑑 p. 229",
+            "page": "229",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4763",
+      "before": {
+        "insect_id": "species-4763",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Ghoria",
+        "subgenus": "",
+        "species": "collitoides",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "キマエクロホソバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ghoria collitoides (Butler, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4763",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Ghoria",
+        "subgenus": "",
+        "species": "collitoides",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "キマエクロホソバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ghoria collitoides Butler, 1885",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "115",
+      "source_url": "https://archive.org/download/cistulaentomolog3188285lond/page/n158.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/cistulaentomolog3188285lond-158.jpg",
+          "sha256": "d4b3892f04f554ad8f4d01f83b6d2dd67b18a5bd79a372903d8ab966ddb51e1f"
+        }
+      ],
+      "source_evidence": "Original printed species heading Ghoria collitoides new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4763,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Ghoria,,collitoides,,Butler,1885,キマエクロホソバ,,,,\"Ghoria collitoides (Butler, 1885)\",,,\r\n",
+      "afterRaw": "species-4763,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Ghoria,,collitoides,,Butler,1885,キマエクロホソバ,,,,\"Ghoria collitoides Butler, 1885\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Ghoria collitoides (Butler, 1885)"
+        ],
+        "metaSlug": "ghoria-collitoides",
+        "newSlug": "ghoria-collitoides-butler-1885",
+        "beforeCanonical": "キマエクロホソバ",
+        "afterCanonical": "キマエクロホソバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "host-flower-moths-audit-320-001",
+            "insect_id": "species-4763",
+            "plant_name": "エゴノキ",
+            "plant_family": "エゴノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "host-flower-moths-audit-320-002",
+            "insect_id": "species-4763",
+            "plant_name": "ネジキ",
+            "plant_family": "ツツジ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "host-flower-moths-audit-320-003",
+            "insect_id": "species-4763",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1003803",
+            "insect_id": "species-4763",
+            "note_type": "生態情報",
+            "content": "年1化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "153",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4681",
+      "before": {
+        "insect_id": "species-4681",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Calliteara",
+        "subgenus": "",
+        "species": "pseudabietis",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "リンゴドクガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Calliteara pseudabietis (Butler, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4681",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Calliteara",
+        "subgenus": "",
+        "species": "pseudabietis",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "リンゴドクガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Calliteara pseudabietis Butler, 1885",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "118",
+      "source_url": "https://archive.org/download/cistulaentomolog3188285lond/page/n161.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/cistulaentomolog3188285lond-161.jpg",
+          "sha256": "31012f43ff520bec2a1ee5c6c5fcc8ac99eea26b3e41927f3a9f355196adcfb7"
+        }
+      ],
+      "source_evidence": "Original printed species heading Calliteara pseudabietis new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4681,Lymantriidae,ドクガ科,,,,,Calliteara,,pseudabietis,,Butler,1885,リンゴドクガ,,,,\"Calliteara pseudabietis (Butler, 1885)\",,,\r\n",
+      "afterRaw": "species-4681,Lymantriidae,ドクガ科,,,,,Calliteara,,pseudabietis,,Butler,1885,リンゴドクガ,,,,\"Calliteara pseudabietis Butler, 1885\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Calliteara pseudabietis (Butler, 1885)"
+        ],
+        "metaSlug": "calliteara-pseudabietis",
+        "newSlug": "calliteara-pseudabietis-butler-1885",
+        "beforeCanonical": "リンゴドクガ",
+        "afterCanonical": "リンゴドクガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002511",
+            "insect_id": "species-4681",
+            "plant_name": "リンゴ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002512",
+            "insect_id": "species-4681",
+            "plant_name": "ナシ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002513",
+            "insect_id": "species-4681",
+            "plant_name": "サクラ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002514",
+            "insect_id": "species-4681",
+            "plant_name": "ヤナギ",
+            "plant_family": "ヤナギ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002515",
+            "insect_id": "species-4681",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002516",
+            "insect_id": "species-4681",
+            "plant_name": "アベマキ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002517",
+            "insect_id": "species-4681",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002518",
+            "insect_id": "species-4681",
+            "plant_name": "イタドリ",
+            "plant_family": "タデ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002519",
+            "insect_id": "species-4681",
+            "plant_name": "カキノキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002520",
+            "insect_id": "species-4681",
+            "plant_name": "サンゴジュ",
+            "plant_family": "ガマズミ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002521",
+            "insect_id": "species-4681",
+            "plant_name": "ハリエンジュ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002522",
+            "insect_id": "species-4681",
+            "plant_name": "オニグルミ",
+            "plant_family": "クルミ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905470",
+            "insect_id": "species-4681",
+            "plant_name": "サクラ類",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905471",
+            "insect_id": "species-4681",
+            "plant_name": "ヤナギ類",
+            "plant_family": "ヤナギ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004258",
+            "insect_id": "species-4681",
+            "note_type": "出現時期",
+            "content": "4～5月と7～8月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "139",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p172-03",
+            "insect_id": "species-4681",
+            "note_type": "生態情報",
+            "content": "幼虫は刺激を受けると体を丸め、腹部前方の背面に黒い横帯が現れる。室内飼育では卵期が12〜15日、幼虫期が45〜55日、蛹期が8〜12日だった。",
+            "reference": "日本産蛾類生態図鑑 p. 172",
+            "page": "172",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4632",
+      "before": {
+        "insect_id": "species-4632",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Nerice",
+        "subgenus": "",
+        "species": "bipartita",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "ナカスジシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nerice bipartita (Butler, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4632",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Nerice",
+        "subgenus": "",
+        "species": "bipartita",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "ナカスジシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nerice bipartita Butler, 1885",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "119",
+      "source_url": "https://archive.org/download/cistulaentomolog3188285lond/page/n162.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/cistulaentomolog3188285lond-162.jpg",
+          "sha256": "06b991546d557354b23a172a6e51e6374d08fa687819fee54fa7999b154a242d"
+        }
+      ],
+      "source_evidence": "Original printed species heading Nerice bipartita new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4632,Notodontidae,シャチホコガ科,Notodontinae,ウチキシャチホコ亜科,Notodontini,ウチキシャチホコ族,Nerice,,bipartita,,Butler,1885,ナカスジシャチホコ,,,,\"Nerice bipartita (Butler, 1885)\",,,\r\n",
+      "afterRaw": "species-4632,Notodontidae,シャチホコガ科,Notodontinae,ウチキシャチホコ亜科,Notodontini,ウチキシャチホコ族,Nerice,,bipartita,,Butler,1885,ナカスジシャチホコ,,,,\"Nerice bipartita Butler, 1885\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Nerice bipartita (Butler, 1885)"
+        ],
+        "metaSlug": "nerice-bipartita",
+        "newSlug": "nerice-bipartita-butler-1885",
+        "beforeCanonical": "ナカスジシャチホコ",
+        "afterCanonical": "ナカスジシャチホコ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002392",
+            "insect_id": "species-4632",
+            "plant_name": "ナナカマド",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002393",
+            "insect_id": "species-4632",
+            "plant_name": "マメザクラ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1002621",
+            "insect_id": "species-4632",
+            "note_type": "生態情報",
+            "content": "幼虫は緑色で、背面に歯状突起が2列並ぶ。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "125",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002621-adult-season",
+            "insect_id": "species-4632",
+            "note_type": "出現時期",
+            "content": "年2化。成虫は5〜6月と7〜8月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "125",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p156-03",
+            "insect_id": "species-4632",
+            "note_type": "生態情報",
+            "content": "日光の湯ノ湖畔ではナナカマドで、北海道の阿寒湖畔ではマメザクラで幼虫が見つかった。阿寒湖畔では葉裏に1個の卵殻も確認された。",
+            "reference": "日本産蛾類生態図鑑 p. 156",
+            "page": "156",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4660",
+      "before": {
+        "insect_id": "species-4660",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Microphalera",
+        "subgenus": "",
+        "species": "grisea",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "ハイイロシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Microphalera grisea (Butler, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4660",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Microphalera",
+        "subgenus": "",
+        "species": "grisea",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "ハイイロシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Microphalera grisea Butler, 1885",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "120",
+      "source_url": "https://archive.org/download/cistulaentomolog3188285lond/page/n163.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/cistulaentomolog3188285lond-163.jpg",
+          "sha256": "85839c0af022a8a6010dfa1910a0a0881cbfac145b3a10677d20ec0a1c94c6fa"
+        }
+      ],
+      "source_evidence": "Original printed species heading Microphalera grisea new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4660,Notodontidae,シャチホコガ科,Notodontinae,ウチキシャチホコ亜科,Notodontini,ウチキシャチホコ族,Microphalera,,grisea,,Butler,1885,ハイイロシャチホコ,,,,\"Microphalera grisea (Butler, 1885)\",,,\r\n",
+      "afterRaw": "species-4660,Notodontidae,シャチホコガ科,Notodontinae,ウチキシャチホコ亜科,Notodontini,ウチキシャチホコ族,Microphalera,,grisea,,Butler,1885,ハイイロシャチホコ,,,,\"Microphalera grisea Butler, 1885\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Microphalera grisea (Butler, 1885)"
+        ],
+        "metaSlug": "microphalera-grisea",
+        "newSlug": "microphalera-grisea-butler-1885",
+        "beforeCanonical": "ハイイロシャチホコ",
+        "afterCanonical": "ハイイロシャチホコ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002461",
+            "insect_id": "species-4660",
+            "plant_name": "カエデ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905467",
+            "insect_id": "species-4660",
+            "plant_name": "カエデ属",
+            "plant_family": "ムクロジ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "host-sugi1987-p158-03-1",
+            "insect_id": "species-4660",
+            "plant_name": "ミネカエデ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類生態図鑑 p. 158",
+            "notes": ""
+          },
+          {
+            "record_id": "host-sugi1987-p158-03-2",
+            "insect_id": "species-4660",
+            "plant_name": "カジカエデ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類生態図鑑 p. 158",
+            "notes": ""
+          },
+          {
+            "record_id": "host-sugi1987-p158-03-3",
+            "insect_id": "species-4660",
+            "plant_name": "イロハモミジ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類生態図鑑 p. 158",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001826",
+            "insect_id": "species-4660",
+            "note_type": "出現時期",
+            "content": "九州では4月から、北海道では5月から、寒地では6月から見られる。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "136",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003786",
+            "insect_id": "species-4660",
+            "note_type": "生態情報",
+            "content": "年2化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "136",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p158-03",
+            "insect_id": "species-4660",
+            "note_type": "生態情報",
+            "content": "年に2回発生し、7月下旬と9月下旬に終齢幼虫が見られる。土中で蛹化し、蛹で冬を越す。",
+            "reference": "日本産蛾類生態図鑑 p. 158",
+            "page": "158",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4464",
+      "before": {
+        "insect_id": "species-4464",
+        "family": "Bombycidae",
+        "family_jp": "カイコガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Prismosticta",
+        "subgenus": "",
+        "species": "hyalinata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "スカシサン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Prismosticta hyalinata (Butler, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4464",
+        "family": "Bombycidae",
+        "family_jp": "カイコガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Prismosticta",
+        "subgenus": "",
+        "species": "hyalinata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1885",
+        "japanese_name": "スカシサン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Prismosticta hyalinata Butler, 1885",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "125",
+      "source_url": "https://archive.org/download/cistulaentomolog3188285lond/page/n168.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/cistulaentomolog3188285lond-168.jpg",
+          "sha256": "6a038614660e919f3bf2160c752191ba20f48dccbba718aeffce39a1d7066112"
+        }
+      ],
+      "source_evidence": "Original printed species heading Prismosticta hyalinata new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4464,Bombycidae,カイコガ科,,,,,Prismosticta,,hyalinata,,Butler,1885,スカシサン,,,,\"Prismosticta hyalinata (Butler, 1885)\",,,\r\n",
+      "afterRaw": "species-4464,Bombycidae,カイコガ科,,,,,Prismosticta,,hyalinata,,Butler,1885,スカシサン,,,,\"Prismosticta hyalinata Butler, 1885\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Prismosticta hyalinata (Butler, 1885)"
+        ],
+        "metaSlug": "prismosticta-hyalinata",
+        "newSlug": "prismosticta-hyalinata-butler-1885",
+        "beforeCanonical": "スカシサン",
+        "afterCanonical": "スカシサン"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-001900",
+            "insect_id": "species-4464",
+            "plant_name": "サワフタギ",
+            "plant_family": "ハイノキ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑1",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-001901",
+            "insect_id": "species-4464",
+            "plant_name": "タンナサワフタギ",
+            "plant_family": "ハイノキ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑1",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001360",
+            "insect_id": "species-4464",
+            "note_type": "出現時期",
+            "content": "7〜8月、5月にも記録あり。",
+            "reference": "日本産蛾類標準図鑑1",
+            "page": "323",
+            "year": ""
+          },
+          {
+            "record_id": "note-1001361",
+            "insect_id": "species-4464",
+            "note_type": "生態情報",
+            "content": "雄は昼に飛ぶことが観察されているが、夜間の灯火採集でも採れる。",
+            "reference": "日本産蛾類標準図鑑1",
+            "page": "323",
+            "year": ""
+          },
+          {
+            "record_id": "note-1001361-adult-season",
+            "insect_id": "species-4464",
+            "note_type": "出現時期",
+            "content": "成虫は年1化で7〜8月に得られており、5月に得られた記録もある。",
+            "reference": "日本産蛾類標準図鑑1",
+            "page": "323",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4826",
+      "before": {
+        "insect_id": "species-4826",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Diacrisia",
+        "subgenus": "",
+        "species": "irene",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "モンヘリアカヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Diacrisia irene (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4826",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Diacrisia",
+        "subgenus": "",
+        "species": "irene",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "モンヘリアカヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Diacrisia irene Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "6",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n35.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-35.jpg",
+          "sha256": "3a5c67284ecb86b055870fba40ad861cdd37bf2622ae8964397db1babc767672"
+        }
+      ],
+      "source_evidence": "Original printed species heading Diacrisia irene new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4826,Arctiidae,ヒトリガ科,Arctiinae,ヒトリガ亜科,,,Diacrisia,,irene,,Butler,1881,モンヘリアカヒトリ,,,,\"Diacrisia irene (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-4826,Arctiidae,ヒトリガ科,Arctiinae,ヒトリガ亜科,,,Diacrisia,,irene,,Butler,1881,モンヘリアカヒトリ,,,,\"Diacrisia irene Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Diacrisia irene (Butler, 1881)"
+        ],
+        "metaSlug": "diacrisia-irene",
+        "newSlug": "diacrisia-irene-butler-1881",
+        "beforeCanonical": "モンヘリアカヒトリ",
+        "afterCanonical": "モンヘリアカヒトリ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002787",
+            "insect_id": "species-4826",
+            "plant_name": "オオバコ",
+            "plant_family": "オオバコ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002788",
+            "insect_id": "species-4826",
+            "plant_name": "タンポポ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905487",
+            "insect_id": "species-4826",
+            "plant_name": "タンポポ類",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004310",
+            "insect_id": "species-4826",
+            "note_type": "出現時期",
+            "content": "6～7月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "162",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003812",
+            "insect_id": "species-4826",
+            "note_type": "生態情報",
+            "content": "年1化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "162",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4847",
+      "before": {
+        "insect_id": "species-4847",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Spilarctia",
+        "subgenus": "",
+        "species": "bifasciata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "フタスジヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Spilarctia bifasciata (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4847",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Spilarctia",
+        "subgenus": "",
+        "species": "bifasciata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "フタスジヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Spilarctia bifasciata Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "7",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n36.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-36.jpg",
+          "sha256": "8ec2a85f8f6d4d6b7d2df6df104ecb3dcbb8a94824976022c4bcae29a7bd56a6"
+        }
+      ],
+      "source_evidence": "Original printed species heading Spilarctia bifasciata new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4847,Arctiidae,ヒトリガ科,Arctiinae,ヒトリガ亜科,,,Spilarctia,,bifasciata,,Butler,1881,フタスジヒトリ,,,,\"Spilarctia bifasciata (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-4847,Arctiidae,ヒトリガ科,Arctiinae,ヒトリガ亜科,,,Spilarctia,,bifasciata,,Butler,1881,フタスジヒトリ,,,,\"Spilarctia bifasciata Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Spilarctia bifasciata (Butler, 1881)"
+        ],
+        "metaSlug": "spilarctia-bifasciata",
+        "newSlug": "spilarctia-bifasciata-butler-1881",
+        "beforeCanonical": "フタスジヒトリ",
+        "afterCanonical": "フタスジヒトリ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-901206",
+            "insect_id": "species-4847",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004582",
+            "insect_id": "species-4847",
+            "note_type": "出現時期",
+            "content": "6～7月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "165",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002732",
+            "insect_id": "species-4847",
+            "note_type": "生態情報",
+            "content": "年1化。灯火に飛来する",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "165",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4691",
+      "before": {
+        "insect_id": "species-4691",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Orgyia",
+        "subgenus": "",
+        "species": "thyellina",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ヒメシロモンドクガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Orgyia thyellina (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4691",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Orgyia",
+        "subgenus": "",
+        "species": "thyellina",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ヒメシロモンドクガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Orgyia thyellina Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "10",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n39.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-39.jpg",
+          "sha256": "fd78be4302cec66ca280f6f4c6481ad811dba8eeda8bf333db71f691ad93284d"
+        }
+      ],
+      "source_evidence": "Original printed species heading Orgyia thyellina new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4691,Lymantriidae,ドクガ科,,,,,Orgyia,,thyellina,,Butler,1881,ヒメシロモンドクガ,,,,\"Orgyia thyellina (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-4691,Lymantriidae,ドクガ科,,,,,Orgyia,,thyellina,,Butler,1881,ヒメシロモンドクガ,,,,\"Orgyia thyellina Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Orgyia thyellina (Butler, 1881)"
+        ],
+        "metaSlug": "orgyia-thyellina",
+        "newSlug": "orgyia-thyellina-butler-1881",
+        "beforeCanonical": "ヒメシロモンドクガ",
+        "afterCanonical": "ヒメシロモンドクガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-901078",
+            "insect_id": "species-4691",
+            "plant_name": "バラ科",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901079",
+            "insect_id": "species-4691",
+            "plant_name": "クワ科",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901080",
+            "insect_id": "species-4691",
+            "plant_name": "ブナ科",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901081",
+            "insect_id": "species-4691",
+            "plant_name": "ヤナギ科",
+            "plant_family": "ヤナギ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901082",
+            "insect_id": "species-4691",
+            "plant_name": "カバノキ科",
+            "plant_family": "カバノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901083",
+            "insect_id": "species-4691",
+            "plant_name": "マメ科",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901084",
+            "insect_id": "species-4691",
+            "plant_name": "アサ科",
+            "plant_family": "アサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-901085",
+            "insect_id": "species-4691",
+            "plant_name": "アオイ科",
+            "plant_family": "アオイ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "host-sugi1987-p174-02-1",
+            "insect_id": "species-4691",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類生態図鑑 p. 174",
+            "notes": ""
+          },
+          {
+            "record_id": "host-sugi1987-p174-02-2",
+            "insect_id": "species-4691",
+            "plant_name": "ハンノキ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類生態図鑑 p. 174",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001375",
+            "insect_id": "species-4691",
+            "note_type": "出現時期",
+            "content": "6〜8月と10〜11月に出現。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "141",
+            "year": ""
+          },
+          {
+            "record_id": "note-1001376",
+            "insect_id": "species-4691",
+            "note_type": "生態情報",
+            "content": "年2〜3化。初齢幼虫で越冬。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "141",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p174-02",
+            "insect_id": "species-4691",
+            "note_type": "生態情報",
+            "content": "老熟した幼虫は葉の間などに体毛を織り込んだ薄い繭を作り、蛹期は15〜17日続く。秋の雌は羽化後も翅が伸びない。",
+            "reference": "日本産蛾類生態図鑑 p. 174",
+            "page": "174",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5442",
+      "before": {
+        "insect_id": "species-5442",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Erecheini",
+        "tribe_jp": "シラホシモクメクチバ族",
+        "genus": "Ercheia",
+        "subgenus": "",
+        "species": "umbrosa",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "モンムラサキクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ercheia umbrosa (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5442",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Erecheini",
+        "tribe_jp": "シラホシモクメクチバ族",
+        "genus": "Ercheia",
+        "subgenus": "",
+        "species": "umbrosa",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "モンムラサキクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ercheia umbrosa Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "194",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n223.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-223.jpg",
+          "sha256": "6590b750bd5d840bf75441de952315d5e8abebdcba0b1f0644d40ce562da521b"
+        }
+      ],
+      "source_evidence": "Original printed species heading Ercheia umbrosa new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-5442,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Erecheini,シラホシモクメクチバ族,Ercheia,,umbrosa,,Butler,1881,モンムラサキクチバ,,,,\"Ercheia umbrosa (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-5442,Noctuidae,ヤガ科,Catocalinae,シタバガ亜科,Erecheini,シラホシモクメクチバ族,Ercheia,,umbrosa,,Butler,1881,モンムラサキクチバ,,,,\"Ercheia umbrosa Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Ercheia umbrosa (Butler, 1881)"
+        ],
+        "metaSlug": "ercheia-umbrosa",
+        "newSlug": "ercheia-umbrosa-butler-1881",
+        "beforeCanonical": "モンムラサキクチバ",
+        "afterCanonical": "モンムラサキクチバ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-003209",
+            "insect_id": "species-5442",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-003210",
+            "insect_id": "species-5442",
+            "plant_name": "ネムノキ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905115",
+            "insect_id": "species-5442",
+            "plant_name": "オオマツヨイグサ",
+            "plant_family": "アカバナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905116",
+            "insect_id": "species-5442",
+            "plant_name": "アサガラ",
+            "plant_family": "エゴノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-913346",
+            "insect_id": "species-5442",
+            "plant_name": "ネムノキ",
+            "plant_family": "マメ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ga-tsushin-143-p281-nakamura",
+            "notes": "ネムノキ Albizzia julibrissin から終齢幼虫を野外で確認 / 自然状態の食草として初記録"
+          },
+          {
+            "record_id": "host-flower-2008-later-no536-001",
+            "insect_id": "species-5442",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004400",
+            "insect_id": "species-5442",
+            "note_type": "出現時期",
+            "content": "5～6月と7～9月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "253",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4555",
+      "before": {
+        "insect_id": "species-4555",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Platychasmatinae",
+        "subfamily_jp": "ハネブサシャチホコ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Platychasma",
+        "subgenus": "",
+        "species": "virgo",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ハネブサシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Platychasma virgo (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4555",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Platychasmatinae",
+        "subfamily_jp": "ハネブサシャチホコ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Platychasma",
+        "subgenus": "",
+        "species": "virgo",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "ハネブサシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Platychasma virgo Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "596",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n625.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-625.jpg",
+          "sha256": "fb205a065507a385609dd4781dd5a55b37c81ec33a008b566b9b64dc432168e1"
+        }
+      ],
+      "source_evidence": "Original printed species heading Platychasma virgo new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4555,Notodontidae,シャチホコガ科,Platychasmatinae,ハネブサシャチホコ亜科,,,Platychasma,,virgo,,Butler,1881,ハネブサシャチホコ,,,,\"Platychasma virgo (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-4555,Notodontidae,シャチホコガ科,Platychasmatinae,ハネブサシャチホコ亜科,,,Platychasma,,virgo,,Butler,1881,ハネブサシャチホコ,,,,\"Platychasma virgo Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Platychasma virgo (Butler, 1881)"
+        ],
+        "metaSlug": "platychasma-virgo",
+        "newSlug": "platychasma-virgo-butler-1881",
+        "beforeCanonical": "ハネブサシャチホコ",
+        "afterCanonical": "ハネブサシャチホコ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002246",
+            "insect_id": "species-4555",
+            "plant_name": "カジカエデ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1002668",
+            "insect_id": "species-4555",
+            "note_type": "出現時期",
+            "content": "6月、8月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "138",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003789",
+            "insect_id": "species-4555",
+            "note_type": "生態情報",
+            "content": "年2化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "138",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p163-02",
+            "insect_id": "species-4555",
+            "note_type": "生態情報",
+            "content": "カジカエデの葉の表や裏に数個の卵をまとめて産み、40卵に及ぶ卵塊も記録されている。孵化した幼虫は群れを作らない。",
+            "reference": "日本産蛾類生態図鑑 p. 163",
+            "page": "163",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4930",
+      "before": {
+        "insect_id": "species-4930",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Chloephorinae",
+        "subfamily_jp": "リンガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Macrochthonia",
+        "subgenus": "",
+        "species": "fervens",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "カマフリンガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Macrochthonia fervens (Butler, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4930",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Chloephorinae",
+        "subfamily_jp": "リンガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Macrochthonia",
+        "subgenus": "",
+        "species": "fervens",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1881",
+        "japanese_name": "カマフリンガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Macrochthonia fervens Butler, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "599",
+      "source_url": "https://archive.org/download/transactionsofen1881roya/page/n628.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1881roya-628.jpg",
+          "sha256": "4a604d32daddff420c8184a5edfa0fba3697a3b15c561c2733050195ecc4e763"
+        }
+      ],
+      "source_evidence": "Original printed species heading Macrochthonia fervens new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4930,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Macrochthonia,,fervens,,Butler,1881,カマフリンガ,,,,\"Macrochthonia fervens (Butler, 1881)\",,,\r\n",
+      "afterRaw": "species-4930,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Macrochthonia,,fervens,,Butler,1881,カマフリンガ,,,,\"Macrochthonia fervens Butler, 1881\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Macrochthonia fervens (Butler, 1881)"
+        ],
+        "metaSlug": "macrochthonia-fervens",
+        "newSlug": "macrochthonia-fervens-butler-1881",
+        "beforeCanonical": "カマフリンガ",
+        "afterCanonical": "カマフリンガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002926",
+            "insect_id": "species-4930",
+            "plant_name": "ハルニレ",
+            "plant_family": "ニレ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002927",
+            "insect_id": "species-4930",
+            "plant_name": "ケヤキ",
+            "plant_family": "ニレ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001874",
+            "insect_id": "species-4930",
+            "note_type": "生態情報",
+            "content": "平地、山地に普通に産する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "181",
+            "year": ""
+          },
+          {
+            "record_id": "note-1001874-adult-season",
+            "insect_id": "species-4930",
+            "note_type": "出現時期",
+            "content": "6〜8月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "181",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p218-01",
+            "insect_id": "species-4930",
+            "note_type": "生態情報",
+            "content": "幼虫はハルニレやケヤキにつき、背面中央が盛り上がった黄色い舟形の繭を作る。8月の幼虫は8〜9月中に羽化する。",
+            "reference": "日本産蛾類生態図鑑 p. 218",
+            "page": "218",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4833",
+      "before": {
+        "insect_id": "species-4833",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Rhyparioides",
+        "subgenus": "",
+        "species": "nebulosa",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ベニシタヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Rhyparioides nebulosa (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4833",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Rhyparioides",
+        "subgenus": "",
+        "species": "nebulosa",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ベニシタヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Rhyparioides nebulosa Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "396",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n409.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-409.jpg",
+          "sha256": "e4c57919fdcc8137bd3ee412264094c26be0e96be78ad893c3b1d230fd30d0bd"
+        }
+      ],
+      "source_evidence": "Original printed species heading Rhyparioides nebulosa new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4833,Arctiidae,ヒトリガ科,Arctiinae,ヒトリガ亜科,,,Rhyparioides,,nebulosa,,Butler,1877,ベニシタヒトリ,,,,\"Rhyparioides nebulosa (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4833,Arctiidae,ヒトリガ科,Arctiinae,ヒトリガ亜科,,,Rhyparioides,,nebulosa,,Butler,1877,ベニシタヒトリ,,,,\"Rhyparioides nebulosa Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Rhyparioides nebulosa (Butler, 1877)"
+        ],
+        "metaSlug": "rhyparioides-nebulosa",
+        "newSlug": "rhyparioides-nebulosa-butler-1877",
+        "beforeCanonical": "ベニシタヒトリ",
+        "afterCanonical": "ベニシタヒトリ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002803",
+            "insect_id": "species-4833",
+            "plant_name": "オオバコ",
+            "plant_family": "オオバコ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002804",
+            "insect_id": "species-4833",
+            "plant_name": "タンポポ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905490",
+            "insect_id": "species-4833",
+            "plant_name": "タンポポ類",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004651",
+            "insect_id": "species-4833",
+            "note_type": "出現時期",
+            "content": "6～7月と8～9月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "163",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4804",
+      "before": {
+        "insect_id": "species-4804",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Miltochrista",
+        "subgenus": "",
+        "species": "calamina",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ハガタキコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Miltochrista calamina (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4804",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Miltochrista",
+        "subgenus": "",
+        "species": "calamina",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ハガタキコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Miltochrista calamina Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "396",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n409.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-409.jpg",
+          "sha256": "e4c57919fdcc8137bd3ee412264094c26be0e96be78ad893c3b1d230fd30d0bd"
+        }
+      ],
+      "source_evidence": "Original printed species heading Miltochrista calamina new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4804,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Miltochrista,,calamina,,Butler,1877,ハガタキコケガ,,,,\"Miltochrista calamina (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4804,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Miltochrista,,calamina,,Butler,1877,ハガタキコケガ,,,,\"Miltochrista calamina Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Miltochrista calamina (Butler, 1877)"
+        ],
+        "metaSlug": "miltochrista-calamina",
+        "newSlug": "miltochrista-calamina-butler-1877",
+        "beforeCanonical": "ハガタキコケガ",
+        "afterCanonical": "ハガタキコケガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002758",
+            "insect_id": "species-4804",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002759",
+            "insect_id": "species-4804",
+            "plant_name": "地衣類",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004301",
+            "insect_id": "species-4804",
+            "note_type": "出現時期",
+            "content": "5～9月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "158",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002707",
+            "insect_id": "species-4804",
+            "note_type": "生態情報",
+            "content": "平地、山地に普通に産する",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "158",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002707-adult-season",
+            "insect_id": "species-4804",
+            "note_type": "出現時期",
+            "content": "5～9月に得られている。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "158",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4782",
+      "before": {
+        "insect_id": "species-4782",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Melanaema",
+        "subgenus": "",
+        "species": "venata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "オオベニヘリコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Melanaema venata (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4782",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Melanaema",
+        "subgenus": "",
+        "species": "venata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "オオベニヘリコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Melanaema venata Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "397",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n410.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-410.jpg",
+          "sha256": "89019af169a260c20deb28f4ceeb53bba0e5f7ef8349ed0b30f5ed4dbdc9ccaa"
+        }
+      ],
+      "source_evidence": "Original printed species heading Melanaema venata new species verified by direct visual reading; same genus. Preserve scalar author and year. Original ligature Melanæma expanded to Melanaema.",
+      "beforeRaw": "species-4782,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Melanaema,,venata,,Butler,1877,オオベニヘリコケガ,,,,\"Melanaema venata (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4782,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Melanaema,,venata,,Butler,1877,オオベニヘリコケガ,,,,\"Melanaema venata Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Melanaema venata (Butler, 1877)"
+        ],
+        "metaSlug": "melanaema-venata",
+        "newSlug": "melanaema-venata-butler-1877",
+        "beforeCanonical": "オオベニヘリコケガ",
+        "afterCanonical": "オオベニヘリコケガ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": [
+          {
+            "record_id": "note-1002699",
+            "insect_id": "species-4782",
+            "note_type": "生態情報",
+            "content": "年2〜3化。平地、山地に普通。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "155",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002699-adult-season",
+            "insect_id": "species-4782",
+            "note_type": "出現時期",
+            "content": "6月と8〜9月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "155",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4791",
+      "before": {
+        "insect_id": "species-4791",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Eugoa",
+        "subgenus": "",
+        "species": "grisea",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "クロテンハイイロコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Eugoa grisea (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4791",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Eugoa",
+        "subgenus": "",
+        "species": "grisea",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "クロテンハイイロコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Eugoa grisea Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "399",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n412.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-412.jpg",
+          "sha256": "6c2dfac7fc50e193deb893e168389300c3afddc85461d84fb16da7fa329afda5"
+        }
+      ],
+      "source_evidence": "Original printed species heading Eugoa grisea new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4791,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Eugoa,,grisea,,Butler,1877,クロテンハイイロコケガ,,,,\"Eugoa grisea (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4791,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Eugoa,,grisea,,Butler,1877,クロテンハイイロコケガ,,,,\"Eugoa grisea Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Eugoa grisea (Butler, 1877)"
+        ],
+        "metaSlug": "eugoa-grisea",
+        "newSlug": "eugoa-grisea-butler-1877",
+        "beforeCanonical": "クロテンハイイロコケガ",
+        "afterCanonical": "クロテンハイイロコケガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002747",
+            "insect_id": "species-4791",
+            "plant_name": "地衣類",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "host-flower-moths-audit-325-001",
+            "insect_id": "species-4791",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004296",
+            "insect_id": "species-4791",
+            "note_type": "出現時期",
+            "content": "6月と8〜9月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "156",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003806",
+            "insect_id": "species-4791",
+            "note_type": "生態情報",
+            "content": "年2化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "156",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4720",
+      "before": {
+        "insect_id": "species-4720",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Lymantria",
+        "subgenus": "Collenetria",
+        "species": "fumida",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ハラアカマイマイ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Lymantria fumida (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4720",
+        "family": "Lymantriidae",
+        "family_jp": "ドクガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Lymantria",
+        "subgenus": "Collenetria",
+        "species": "fumida",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ハラアカマイマイ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Lymantria fumida Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "402",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n415.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-415.jpg",
+          "sha256": "1ac70154f344d810b9b4246c1a8f9d00e3d71226470367133ff04c7d11cbd298"
+        }
+      ],
+      "source_evidence": "Original printed species heading Lymantria fumida new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4720,Lymantriidae,ドクガ科,,,,,Lymantria,Collenetria,fumida,,Butler,1877,ハラアカマイマイ,,,,\"Lymantria fumida (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4720,Lymantriidae,ドクガ科,,,,,Lymantria,Collenetria,fumida,,Butler,1877,ハラアカマイマイ,,,,\"Lymantria fumida Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Lymantria fumida (Butler, 1877)"
+        ],
+        "metaSlug": "lymantria-fumida",
+        "newSlug": "lymantria-fumida-butler-1877",
+        "beforeCanonical": "ハラアカマイマイ",
+        "afterCanonical": "ハラアカマイマイ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002652",
+            "insect_id": "species-4720",
+            "plant_name": "モミ",
+            "plant_family": "マツ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002653",
+            "insect_id": "species-4720",
+            "plant_name": "カラマツ",
+            "plant_family": "マツ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1003799",
+            "insect_id": "species-4720",
+            "note_type": "生態情報",
+            "content": "樹皮の隙間に卵塊で産卵し、卵で越冬する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "145",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003799-adult-season",
+            "insect_id": "species-4720",
+            "note_type": "出現時期",
+            "content": "年1化で7～8月に出現する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "145",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4570",
+      "before": {
+        "insect_id": "species-4570",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Periergosinae",
+        "subfamily_jp": "オオキシャチホコ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Hupodonta",
+        "subgenus": "",
+        "species": "corticalis",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "カバイロモクメシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hupodonta corticalis (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4570",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Periergosinae",
+        "subfamily_jp": "オオキシャチホコ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Hupodonta",
+        "subgenus": "",
+        "species": "corticalis",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "カバイロモクメシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Hupodonta corticalis Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "475",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n488.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-488.jpg",
+          "sha256": "de1f3803b8c4ff393351a226405586a2d60f1e65a012e6c34ec8480ddd685a1e"
+        }
+      ],
+      "source_evidence": "Original printed species heading Hupodonta corticalis new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4570,Notodontidae,シャチホコガ科,Periergosinae,オオキシャチホコ亜科,,,Hupodonta,,corticalis,,Butler,1877,カバイロモクメシャチホコ,,,,\"Hupodonta corticalis (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4570,Notodontidae,シャチホコガ科,Periergosinae,オオキシャチホコ亜科,,,Hupodonta,,corticalis,,Butler,1877,カバイロモクメシャチホコ,,,,\"Hupodonta corticalis Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Hupodonta corticalis (Butler, 1877)"
+        ],
+        "metaSlug": "hupodonta-corticalis",
+        "newSlug": "hupodonta-corticalis-butler-1877",
+        "beforeCanonical": "カバイロモクメシャチホコ",
+        "afterCanonical": "カバイロモクメシャチホコ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002270",
+            "insect_id": "species-4570",
+            "plant_name": "サクラ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002271",
+            "insect_id": "species-4570",
+            "plant_name": "ズミ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-905456",
+            "insect_id": "species-4570",
+            "plant_name": "サクラ類",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1002619",
+            "insect_id": "species-4570",
+            "note_type": "出現時期",
+            "content": "6月下旬～8月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "124",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002620",
+            "insect_id": "species-4570",
+            "note_type": "生態情報",
+            "content": "年1化。卵越冬",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "124",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p164-02",
+            "insect_id": "species-4570",
+            "note_type": "生態情報",
+            "content": "終齢幼虫は平地では5月下旬、山地では6月下旬から7月中旬に見られる。サクラ類の幹に生えたコケの中に卵が点々と産み付けられた例がある。",
+            "reference": "日本産蛾類生態図鑑 p. 164",
+            "page": "164",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4778",
+      "before": {
+        "insect_id": "species-4778",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Aemene",
+        "subgenus": "",
+        "species": "sordida",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "バイバラホシコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Aemene sordida (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4778",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Aemene",
+        "subgenus": "",
+        "species": "sordida",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "バイバラホシコケガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Aemene sordida Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "372",
+      "source_url": "https://archive.org/download/transactionsofen1877roya/page/n399.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/transactionsofen1877roya-399.jpg",
+          "sha256": "de59c3416962765a8ce5f2c6f560aa45cd116df7344016454589562c422cdd8a"
+        }
+      ],
+      "source_evidence": "Original printed species heading Aemene sordida new species verified by direct visual reading; same genus. Preserve scalar author and year. Original ligature Æmene expanded to Aemene; original type locality South India, not Japan (no distribution change).",
+      "beforeRaw": "species-4778,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Aemene,,sordida,,Butler,1877,バイバラホシコケガ,,,,\"Aemene sordida (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4778,Arctiidae,ヒトリガ科,Lithosiinae,コケガ亜科,,,Aemene,,sordida,,Butler,1877,バイバラホシコケガ,,,,\"Aemene sordida Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Aemene sordida (Butler, 1877)"
+        ],
+        "metaSlug": "aemene-sordida",
+        "newSlug": "aemene-sordida-butler-1877",
+        "beforeCanonical": "バイバラホシコケガ",
+        "afterCanonical": "バイバラホシコケガ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": [
+          {
+            "record_id": "note-1002697",
+            "insect_id": "species-4778",
+            "note_type": "出現時期",
+            "content": "同図鑑刊行時点では、5月に得られたわずかな個体しか知られていない",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "155",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-5254",
+      "before": {
+        "insect_id": "species-5254",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Herminiinae",
+        "subfamily_jp": "クルマアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Cidariplura",
+        "subgenus": "",
+        "species": "gladiata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1879",
+        "japanese_name": "ハナオイアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cidariplura gladiata (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5254",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Herminiinae",
+        "subfamily_jp": "クルマアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Cidariplura",
+        "subgenus": "",
+        "species": "gladiata",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1879",
+        "japanese_name": "ハナオイアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cidariplura gladiata Butler, 1879",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "449",
+      "source_url": "https://archive.org/download/annalsmagazineof541879lond/page/n462.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof541879lond-462.jpg",
+          "sha256": "75d4e018e2fa94e495005292dfb5728dab837152227f08693a3dda205a62e726"
+        }
+      ],
+      "source_evidence": "Original printed species heading Cidariplura gladiata new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-5254,Noctuidae,ヤガ科,Herminiinae,クルマアツバ亜科,,,Cidariplura,,gladiata,,Butler,1879,ハナオイアツバ,,,,\"Cidariplura gladiata (Butler, 1879)\",,,\r\n",
+      "afterRaw": "species-5254,Noctuidae,ヤガ科,Herminiinae,クルマアツバ亜科,,,Cidariplura,,gladiata,,Butler,1879,ハナオイアツバ,,,,\"Cidariplura gladiata Butler, 1879\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Cidariplura gladiata (Butler, 1879)"
+        ],
+        "metaSlug": "cidariplura-gladiata",
+        "newSlug": "cidariplura-gladiata-butler-1879",
+        "beforeCanonical": "ハナオイアツバ",
+        "afterCanonical": "ハナオイアツバ"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": [
+          {
+            "record_id": "note-1003880",
+            "insect_id": "species-5254",
+            "note_type": "生態情報",
+            "content": "本州中部では年1化で、まれに2化目とみられる個体も得られる。南西諸島では多化性。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "223",
+            "year": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4880",
+      "before": {
+        "insect_id": "species-4880",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "innocua",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1880",
+        "japanese_name": "クロフマエモンコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola innocua (Butler, 1880)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4880",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "innocua",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1880",
+        "japanese_name": "クロフマエモンコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola innocua Butler, 1880",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "same_genus_original_confirmed",
+      "source_page": "671",
+      "source_url": "https://archive.org/download/proceedingsofgen80zool/page/n828.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/proceedingsofgen80zool-828.jpg",
+          "sha256": "6b6531ab238b05b954348ab4f83c5257c985adbafea243231b934c5cd013c12d"
+        }
+      ],
+      "source_evidence": "Original printed species heading Nola innocua new species verified by direct visual reading; same genus. Preserve scalar author and year.",
+      "beforeRaw": "species-4880,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,innocua,,Butler,1880,クロフマエモンコブガ,,,,\"Nola innocua (Butler, 1880)\",,,\r\n",
+      "afterRaw": "species-4880,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,innocua,,Butler,1880,クロフマエモンコブガ,,,,\"Nola innocua Butler, 1880\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Nola innocua (Butler, 1880)"
+        ],
+        "metaSlug": "nola-innocua",
+        "newSlug": "nola-innocua-butler-1880",
+        "beforeCanonical": "クロフマエモンコブガ",
+        "afterCanonical": "クロフマエモンコブガ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002900",
+            "insect_id": "species-4880",
+            "plant_name": "イスノキ",
+            "plant_family": "マンサク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1004328",
+            "insect_id": "species-4880",
+            "note_type": "出現時期",
+            "content": "5～6月、10月、12～3月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "171",
+            "year": ""
+          },
+          {
+            "record_id": "note-1002746",
+            "insect_id": "species-4880",
+            "note_type": "出現時期",
+            "content": "成虫は5〜6月、10月、12〜3月に採集されている。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "171",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p182-01",
+            "insect_id": "species-4880",
+            "note_type": "生態情報",
+            "content": "幼虫はイスノキの葉に複数種のアブラムシが作る虫こぶに食い込み、その内部の組織を食べる。",
+            "reference": "日本産蛾類生態図鑑 p. 182",
+            "page": "182",
+            "year": "1987"
+          }
+        ]
+      }
+    },
+    {
+      "id": "species-4646",
+      "before": {
+        "insect_id": "species-4646",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Peridea",
+        "subgenus": "",
+        "species": "gigantea",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ナカキシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Peridea gigantea (Butler, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4646",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Peridea",
+        "subgenus": "",
+        "species": "gigantea",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1877",
+        "japanese_name": "ナカキシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Peridea gigantea Butler, 1877",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "status": "incorrect_generic_spelling_art51_3_1_confirmed",
+      "source_page": "474",
+      "source_url": "https://archive.org/download/annalsmagazineof4201877lond/page/n487.jpg",
+      "images": [
+        {
+          "path": "/tmp/atlas-A-auth-aph/annalsmagazineof4201877lond-487.jpg",
+          "sha256": "4c572c92f0ecc8ea1e8ba3696a0ad810a3282cf5b6de8b995344ff3c56b776ee"
+        }
+      ],
+      "source_evidence": "Original printed Peridia gigantea n.sp. p474. NHM LepIndex https://www.nhm.ac.uk/our-science/data/lepindex/detail?taxonno=60559 explicitly Peridia incorrect subsequent spelling of Peridea Stephens1828; ICZN Art51.3.1 https://code.iczn.org/authorship/article-51-citation-of-names-of-authors/?frame=0 excludes parentheses when original generic spelling erroneous. Cornell 2020 collection list matches unparenthesized Butler1877. Exact SC punctuation only; genus and all other fields retained.",
+      "beforeRaw": "species-4646,Notodontidae,シャチホコガ科,Notodontinae,ウチキシャチホコ亜科,Notodontini,ウチキシャチホコ族,Peridea,,gigantea,,Butler,1877,ナカキシャチホコ,,,,\"Peridea gigantea (Butler, 1877)\",,,\r\n",
+      "afterRaw": "species-4646,Notodontidae,シャチホコガ科,Notodontinae,ウチキシャチホコ亜科,Notodontini,ウチキシャチホコ族,Peridea,,gigantea,,Butler,1877,ナカキシャチホコ,,,,\"Peridea gigantea Butler, 1877\",,,\r\n",
+      "changedFields": [
+        "scientific_name"
+      ],
+      "route": {
+        "names": [
+          "Peridea gigantea (Butler, 1877)"
+        ],
+        "metaSlug": "peridea-gigantea",
+        "newSlug": "peridea-gigantea-butler-1877",
+        "beforeCanonical": "ナカキシャチホコ",
+        "afterCanonical": "ナカキシャチホコ"
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-002414",
+            "insect_id": "species-4646",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002415",
+            "insect_id": "species-4646",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002416",
+            "insect_id": "species-4646",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-002417",
+            "insect_id": "species-4646",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1001817",
+            "insect_id": "species-4646",
+            "note_type": "出現時期",
+            "content": "6月から8月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "134",
+            "year": ""
+          },
+          {
+            "record_id": "note-1003782",
+            "insect_id": "species-4646",
+            "note_type": "生態情報",
+            "content": "年2化",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "134",
+            "year": ""
+          },
+          {
+            "record_id": "note-sugi1987-p150-01",
+            "insect_id": "species-4646",
+            "note_type": "生態情報",
+            "content": "終齢幼虫は7月下旬と9〜10月に見られる。土中で蛹化し、蛹で越冬する。",
+            "reference": "日本産蛾類生態図鑑 p. 150",
+            "page": "150",
+            "year": "1987"
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Walker11 and Butler24 independently visually verified direct original source SC parentheses-only. #4646 Peridea spelling verified as subsequent incorrect spelling ICZN 51.3.1. Maintain scalar authority and year even where nominal/actual date ambiguous; only SC display parentheses removed. Old route/search aliases technical, not taxonomic synonyms; all linked host and ecology rows preserved."
+}

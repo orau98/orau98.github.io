@@ -213,6 +213,42 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Source-verified Walker/Butler parentheses-only former labels are technical route/search aliases, not synonyms.
+  'species-5158': { names: ["Hypena lignealis (Walker, 1866)"], metaSlug: "hypena-lignealis" },
+  'species-5162': { names: ["Hypena narratalis (Walker, 1859)"], metaSlug: "hypena-narratalis" },
+  'species-5371': { names: ["Hypocala biarcuata (Walker, 1858)"], metaSlug: "hypocala-biarcuata" },
+  'species-5387': { names: ["Dinumma placens (Walker, 1858)"], metaSlug: "dinumma-placens" },
+  'species-5388': { names: ["Dinumma deponens (Walker, 1858)"], metaSlug: "dinumma-deponens" },
+  'species-5417': { names: ["Catocala praegnax (Walker, 1858)"], metaSlug: "catocala-praegnax" },
+  'species-4581': { names: ["Ramesa tosta (Walker, 1855)"], metaSlug: "ramesa-tosta" },
+  'species-4688': { names: ["Cifuna locuples (Walker, 1855)"], metaSlug: "cifuna-locuples" },
+  'species-5014': { names: ["Rhesala imparata (Walker, 1858)"], metaSlug: "rhesala-imparata" },
+  'species-5016': { names: ["Gesonia obeditalis (Walker, 1859)"], metaSlug: "gesonia-obeditalis" },
+  'species-5247': { names: ["Edessena gentiusalis (Walker, 1859)"], metaSlug: "edessena-gentiusalis" },
+  'species-5405': { names: ["Catocala duplicata (Butler, 1885)"], metaSlug: "catocala-duplicata" },
+  'species-5410': { names: ["Catocala nubila (Butler, 1881)"], metaSlug: "catocala-nubila" },
+  'species-5413': { names: ["Catocala connexa (Butler, 1881)"], metaSlug: "catocala-connexa" },
+  'species-4763': { names: ["Ghoria collitoides (Butler, 1885)"], metaSlug: "ghoria-collitoides" },
+  'species-4681': { names: ["Calliteara pseudabietis (Butler, 1885)"], metaSlug: "calliteara-pseudabietis" },
+  'species-4632': { names: ["Nerice bipartita (Butler, 1885)"], metaSlug: "nerice-bipartita" },
+  'species-4660': { names: ["Microphalera grisea (Butler, 1885)"], metaSlug: "microphalera-grisea" },
+  'species-4464': { names: ["Prismosticta hyalinata (Butler, 1885)"], metaSlug: "prismosticta-hyalinata" },
+  'species-4826': { names: ["Diacrisia irene (Butler, 1881)"], metaSlug: "diacrisia-irene" },
+  'species-4847': { names: ["Spilarctia bifasciata (Butler, 1881)"], metaSlug: "spilarctia-bifasciata" },
+  'species-4691': { names: ["Orgyia thyellina (Butler, 1881)"], metaSlug: "orgyia-thyellina" },
+  'species-5442': { names: ["Ercheia umbrosa (Butler, 1881)"], metaSlug: "ercheia-umbrosa" },
+  'species-4555': { names: ["Platychasma virgo (Butler, 1881)"], metaSlug: "platychasma-virgo" },
+  'species-4930': { names: ["Macrochthonia fervens (Butler, 1881)"], metaSlug: "macrochthonia-fervens" },
+  'species-4833': { names: ["Rhyparioides nebulosa (Butler, 1877)"], metaSlug: "rhyparioides-nebulosa" },
+  'species-4804': { names: ["Miltochrista calamina (Butler, 1877)"], metaSlug: "miltochrista-calamina" },
+  'species-4782': { names: ["Melanaema venata (Butler, 1877)"], metaSlug: "melanaema-venata" },
+  'species-4791': { names: ["Eugoa grisea (Butler, 1877)"], metaSlug: "eugoa-grisea" },
+  'species-4720': { names: ["Lymantria fumida (Butler, 1877)"], metaSlug: "lymantria-fumida" },
+  'species-4570': { names: ["Hupodonta corticalis (Butler, 1877)"], metaSlug: "hupodonta-corticalis" },
+  'species-4778': { names: ["Aemene sordida (Butler, 1877)"], metaSlug: "aemene-sordida" },
+  'species-5254': { names: ["Cidariplura gladiata (Butler, 1879)"], metaSlug: "cidariplura-gladiata" },
+  'species-4880': { names: ["Nola innocua (Butler, 1880)"], metaSlug: "nola-innocua" },
+  'species-4646': { names: ["Peridea gigantea (Butler, 1877)"], metaSlug: "peridea-gigantea" },
   // Source-verified moth former labels are technical route/search aliases, not synonyms.
   'species-5357': { names: ["Oraesia argyrosticta (Moore, 1884)", "Oraesia argyrosticta"], metaSlug: "oraesia-argyrosticta" },
   'species-0125': { names: ["Opostegoides albellus Sinev, 1990", "Opostegoides albellus"], metaSlug: "opostegoides-albellus-sinev-1990" },
@@ -489,5 +525,5 @@ export const getInsectIdByPreviousRouteName = (name) => previousRouteIds.get(nam
 export const getPreviousInsectRouteNames = (id) => previousTaxonRoutes[id]?.names || [];
 export const getPreviousInsectMetaSlug = (id) => previousTaxonRoutes[id]?.metaSlug || '';
 
-const sourceVerifiedFormerSearchIds = new Set(["species-5357", "species-0125", "species-3468", "species-4756", "species-4757", "species-5794", "species-SC021", "species-SC128", "species-SC174", "species-SC259", "species-SC274", "species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
+const sourceVerifiedFormerSearchIds = new Set(["species-5158", "species-5162", "species-5371", "species-5387", "species-5388", "species-5417", "species-4581", "species-4688", "species-5014", "species-5016", "species-5247", "species-5405", "species-5410", "species-5413", "species-4763", "species-4681", "species-4632", "species-4660", "species-4464", "species-4826", "species-4847", "species-4691", "species-5442", "species-4555", "species-4930", "species-4833", "species-4804", "species-4782", "species-4791", "species-4720", "species-4570", "species-4778", "species-5254", "species-4880", "species-4646", "species-5357", "species-0125", "species-3468", "species-4756", "species-4757", "species-5794", "species-SC021", "species-SC128", "species-SC174", "species-SC259", "species-SC274", "species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
 export const getVerifiedFormerTaxonSearchAliases = id => sourceVerifiedFormerSearchIds.has(id) ? getPreviousInsectRouteNames(id) : [];
