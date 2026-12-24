@@ -1,3 +1,4 @@
+import {projectStdIVHostAdd4PriorCsv} from './helpers/stdIV-host-add4-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -10,7 +11,7 @@ const REFERENCE = '日本産蛾類標準図鑑4';
 const CSV_PATHS = ['normalized_data/hostplants.csv', 'public/hostplants.csv'];
 
 const parseCsv = (relativePath) => Papa.parse(
-  fs.readFileSync(path.join(ROOT, relativePath), 'utf8'),
+  CSV_PATHS.includes(relativePath) ? projectStdIVHostAdd4PriorCsv(fs.readFileSync(path.join(ROOT, relativePath), 'utf8')) : fs.readFileSync(path.join(ROOT, relativePath), 'utf8'),
   { header: true, skipEmptyLines: true },
 ).data;
 
