@@ -1,0 +1,130 @@
+{
+  "scope": "Original printed p224/PDF114, Comostola subtiliaria (コヨツメアオシャク): 3 flower-bud records; only OCR plant part 花盤→花蕾; original historical ledger is unchanged.",
+  "original_image_sha256": "9170f57d31814a0566f3491da0dac81887f6b1b40f8a5adc72ffba4ec0fca853",
+  "old_fixture_sha256": "627bc2a7d2c939fffc60fb442b6e0f8e4e8c0b63d09aa522f698fd082d2ab6f9",
+  "changes": [
+    {
+      "id": "hostplant-001375",
+      "old_evidence": "old_row_page_or_range_modality_unspecified",
+      "evidence": "direct original book image",
+      "page": 224,
+      "pdf_page": 114,
+      "fixed": {
+        "record_id": "hostplant-001375",
+        "insect_id": "species-3974",
+        "plant_name": "タラノキ",
+        "plant_family": "ウコギ科",
+        "observation_type": "文献",
+        "plant_part": "花盤",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "before": {
+        "record_id": "hostplant-001375",
+        "insect_id": "species-3974",
+        "plant_name": "タラノキ",
+        "plant_family": "ウコギ科",
+        "observation_type": "文献",
+        "plant_part": "花盤",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-001375",
+        "insect_id": "species-3974",
+        "plant_name": "タラノキ",
+        "plant_family": "ウコギ科",
+        "observation_type": "文献",
+        "plant_part": "花蕾",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "decision": "exact OCR correction, source p224 explicit 花蕾; vocabulary already present in 46 host rows; only plant_part changes; pinned 976 not latest"
+    },
+    {
+      "id": "hostplant-001376",
+      "old_evidence": "old_row_page_or_range_modality_unspecified",
+      "evidence": "direct original book image",
+      "page": 224,
+      "pdf_page": 114,
+      "fixed": {
+        "record_id": "hostplant-001376",
+        "insect_id": "species-3974",
+        "plant_name": "サンゴジュ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "花盤",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "before": {
+        "record_id": "hostplant-001376",
+        "insect_id": "species-3974",
+        "plant_name": "サンゴジュ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "花盤",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-001376",
+        "insect_id": "species-3974",
+        "plant_name": "サンゴジュ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "花蕾",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "decision": "exact OCR correction, source p224 explicit 花蕾; vocabulary already present in 46 host rows; only plant_part changes; pinned 976 not latest"
+    },
+    {
+      "id": "hostplant-001378",
+      "old_evidence": "old_row_page_or_range_modality_unspecified",
+      "evidence": "direct original book image",
+      "page": 224,
+      "pdf_page": 114,
+      "fixed": {
+        "record_id": "hostplant-001378",
+        "insect_id": "species-3974",
+        "plant_name": "オミナエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "花盤",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "before": {
+        "record_id": "hostplant-001378",
+        "insect_id": "species-3974",
+        "plant_name": "オミナエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "花盤",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-001378",
+        "insect_id": "species-3974",
+        "plant_name": "オミナエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "文献",
+        "plant_part": "花蕾",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "decision": "exact OCR correction, source p224 explicit 花蕾; vocabulary already present in 46 host rows; only plant_part changes; pinned 976 not latest"
+    }
+  ]
+}
