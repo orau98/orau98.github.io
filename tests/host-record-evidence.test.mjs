@@ -1,3 +1,4 @@
+import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import {preyResidual9} from './helpers/prey-residual9-successor.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import { projectExactCitationPredecessor } from '../scripts/lib/sayabaneSourceHistory.mjs';
@@ -62,7 +63,7 @@ test('all retained normalized host records preserve source metadata instead of f
   // Count source-verified records whose observation class was originally unknown
   // but is now explicit. Retain the historical coverage floor without penalizing
   // original-evidence corrections, or accepting unrelated invented categories.
-  const byId = new Map(hosts.map(row => [row.record_id, projectExactCitationPredecessor(row)]));
+  const byId = new Map(hosts.map(row => [row.record_id, projectExactCitationPredecessor(projectPage104Predecessor(row))]));
   const corrected = new Set();
   for (const name of [
     'jinbo-yanagita-1982-direct-2026-12-23.json',

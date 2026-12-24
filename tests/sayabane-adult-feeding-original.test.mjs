@@ -1,3 +1,4 @@
+import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import { projectExactCitationPredecessor } from '../scripts/lib/sayabaneSourceHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -20,7 +21,7 @@ function audit(){
 }
 function validate(rs,j){
  const by=new Map(rs.map(r=>[r.record_id,r]));assert.equal(by.size,rs.length);
- for(const c of j.changes)assert.ok(exact(projectExactCitationPredecessor(by.get(c.id)),c.after),c.id);
+ for(const c of j.changes)assert.ok(exact(projectExactCitationPredecessor(projectPage104Predecessor(by.get(c.id))),c.after),c.id);
 }
 test('correct life stage only on direct Sayabane adult feeding or literature evidence',()=>{
  const j=audit(),r=rows();validate(r,j);assert.deepEqual(fs.readFileSync(HOST),fs.readFileSync(path.join(ROOT,'public/hostplants.csv')));

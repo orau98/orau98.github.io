@@ -1,3 +1,4 @@
+import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -48,12 +49,12 @@ test('exact 18 successor rows and independent feeding guards are immutable and m
   assert.equal(rows.length,byId.size);
   assert.equal(read('normalized_data/hostplants.csv'),read('public/hostplants.csv'));
   for(const c of changes){
-    assert.deepEqual(byId.get(c.id),c.after,c.id);
+    assert.deepEqual(projectPage104Predecessor(byId.get(c.id)),c.after,c.id);
     assert.equal(c.before.record_id,c.after.record_id,c.id);
     for(const field of ['insect_id','plant_name','plant_family','plant_part','reference'])assert.equal(c.before[field],c.after[field],c.id+':'+field);
     if(c.source_proposed_after)assert.equal(getHostPlantNoteCleanup(c.source_proposed_after.notes).note,c.after.notes,c.id);
     assert.equal(getHostPlantNoteCleanup(c.after.notes).note,c.after.notes,c.id);
-    for(const p of c.independent_host_records||[])assert.deepEqual(byId.get(p.record_id),p,p.record_id);
+    for(const p of c.independent_host_records||[])assert.deepEqual(projectPage104Predecessor(byId.get(p.record_id)),p,p.record_id);
   }
 });
 

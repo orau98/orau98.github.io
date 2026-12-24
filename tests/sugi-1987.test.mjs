@@ -74,6 +74,12 @@ test('原図鑑と別出典を区別し、未同定の個体や未確認の食�
       assert.equal(entry.reference, 'Sohn & Yen (2005) Epipleminae');
       assert.equal(entry.url, 'https://zoolstud.sinica.edu.tw/Journals/44.1/44.pdf#page=22');
       assert.equal(citation.link, 'https://zoolstud.sinica.edu.tw/JournalsO/44/44-01-10.pdf#page=22');
+    } else if (entry.origin_id === 'p176-02') {
+      assert.equal(entry.source_key,'pogue-schaefer-2007-lymantria');
+      assert.equal(entry.reference,'Pogue & Schaefer (2007) Lymantria');
+      assert.equal(entry.url,'https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113');
+      assert.equal(entry.locator,'p.102 Lymantria lucescens, Food Plants（PDF 113頁）');
+      assert.equal(citation.link,'https://web.archive.org/web/20220817142432/https://www.fs.usda.gov/foresthealth/technology/pdfs/Pogue_Lymantria_web.pdf#page=113');
     } else {
       assert.equal(citation.link, entry.url);
     }
