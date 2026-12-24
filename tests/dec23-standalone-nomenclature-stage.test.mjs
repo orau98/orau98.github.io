@@ -1,3 +1,4 @@
+import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -32,7 +33,7 @@ test('exact 16 independent name corrections and three explicit adult stage recor
   for(const c of ledger.insect_changes){
     const hr=hosts.filter(r=>r.insect_id===c.id),nr=notes.filter(r=>r.insect_id===c.id);
     if(c.linked){
-      assert.deepEqual(hr,c.linked.hostplants);
+      assert.deepEqual(hr.map(projectGuard30Predecessor),c.linked.hostplants);
       assert.deepEqual(nr,c.linked.general_notes);
     }else{
       assert.equal(hr.length,c.hosts);

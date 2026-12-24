@@ -302,3 +302,25 @@ test('canonical host merges cannot mask a mixed successor or a one-cell source6 
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
 });
+
+test('the later exact source6 plant stage and note cannot be rolled back or tampered in the canonical checkout', () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'source6-guard30-'));
+  try {
+    const dir=path.join(dataRoot,'normalized_data');fs.mkdirSync(dir);
+    for(const file of ['insects.csv','hostplants.csv','general_notes.csv'])fs.copyFileSync(path.join(ROOT,'normalized_data',file),path.join(dir,file));
+    const file=path.join(dir,'hostplants.csv'),{parsed,rows}=readRows(file);
+    const index=rows.findIndex(r=>r.record_id==='hostplant-900386'),after=rows[index];
+    assert.equal(after.observation_type,'飼育');
+    assert.match(after.notes,/孵化幼虫/);
+    for(const changed of [{...after,observation_type:'野外（国内）',notes:''},{...after,notes:after.notes+'tamper'},{...after,plant_part:'葉'}]){
+      rows[index]=changed;writeRows(file,parsed.header,rows,Boolean(parsed.bom));
+      const before=dataHashes(dataRoot),run=runApply(dataRoot);
+      assert.notEqual(run.status,0);
+      assert.match(run.stderr,/hostplant-900386/);
+      assert.deepEqual(dataHashes(dataRoot),before);
+    }
+    rows[index]=after;writeRows(file,parsed.header,rows,Boolean(parsed.bom));
+    const before=dataHashes(dataRoot),run=runApply(dataRoot);
+    assert.equal(run.status,0,run.stderr);assert.deepEqual(dataHashes(dataRoot),before);
+  }finally{fs.rmSync(dataRoot,{recursive:true,force:true});}
+});

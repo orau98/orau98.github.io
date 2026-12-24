@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {projectGuard30Predecessor} from './lib/guard30History.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -263,7 +264,8 @@ function validateSourceData(tables, insectTable) {
     }
   }
   for (const row of sourceHosts) {
-    if (row.notes && row.reference === SOURCE && row.notes !== reviewedHostNotes.get(row.record_id)) {
+    const evidence = row.record_id==='hostplant-900386' && row.notes ? projectGuard30Predecessor(row) : row;
+    if (evidence.notes && evidence.reference === SOURCE && evidence.notes !== reviewedHostNotes.get(evidence.record_id)) {
       throw new Error(`Source6-only host has public editorial residue: ${row.record_id}`);
     }
   }
@@ -334,6 +336,9 @@ const states = classifyAll(actionGroups, tables);
 const conflict = states.find(({ state }) => state === 'conflict');
 if (conflict) {
   if (canonicalMergeIsApplied(insectTable, tables)) {
+    const successor = tables.hosts.byId.get('hostplant-900386');
+    if (!successor) throw new Error('Missing source6 exact later original-evidence row hostplant-900386');
+    projectGuard30Predecessor(successor);
     validateSourceData(tables, insectTable);
     console.log(JSON.stringify({
       mode: CHECK_ONLY ? 'check' : 'apply',
