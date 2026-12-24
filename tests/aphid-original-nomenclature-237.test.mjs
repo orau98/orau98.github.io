@@ -1,3 +1,4 @@
+import {projectAphidAuthor31Successor} from './helpers/aphid-author31-successor.mjs';
 import {projectOriginalAuthorSuccessor} from './helpers/original-author-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -20,7 +21,7 @@ test('237 aphid original-image nomenclature corrections hold in both mirrors and
   assert.deepEqual(Object.keys(row.before).sort(),Object.keys(row.after).sort());
   const changed=Object.keys(row.before).filter(k=>row.before[k]!==row.after[k]).sort();
   assert.deepEqual(changed,[...row.fields].sort(),row.id);
-  assert.ok(exactAphidRow(projectOriginalAuthorSuccessor(byId.get(row.id),row.after,'aphid237'),row.after),row.id);
+  assert.ok(exactAphidRow(projectOriginalAuthorSuccessor(projectAphidAuthor31Successor(byId.get(row.id),row.after),row.after,'aphid237'),row.after),row.id);
   assert.equal(exactAphidRow(row.before,row.after),false,row.id+' rollback');
   for(const field of changed) assert.equal(exactAphidRow({...row.after,[field]:row.before[field]},row.after),false,row.id+' partial rollback '+field);
  }
