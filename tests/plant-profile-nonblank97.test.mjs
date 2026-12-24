@@ -1,0 +1,39 @@
+import {projectBoundary3ToPriorCsv} from './helpers/plantBoundary3History.mjs';
+import {projectBlank40ToPriorCsv} from './helpers/plantBlank40History.mjs';
+import {projectBlank60ToPriorCsv} from './helpers/plantBlank60History.mjs';
+import {projectNonblank97ToPriorCsv} from './helpers/plantNonblank97History.mjs';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
+import {restorePriorOriginalValues,applyOriginalSuccessors} from '../scripts/lib/plantOriginalSuccessors20261223.mjs';
+const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const bytes=read('../data/source_audits/plant-profile-nonblank97-2026-12-24.json'),fixture=JSON.parse(bytes);
+const rows=()=>toObjects(parseCsv(read('../normalized_data/plant_profiles.csv'))).map(({__recordIndex,...r})=>r);
+test('ninety-seven exact original botanical nonblank-field corrections with original caveats and height scope',()=>{
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),'8fcbed17b96746c03109f0cd5fd72a06cdedd952f89434b070e7ddf874d7bc42');
+ assert.equal(fixture.changes.length,97);const all=rows(),by=new Map(all.map(r=>[r.profile_id,r]));
+ assert.equal(by.size,4884);
+ for(const c of fixture.changes){
+  assert.deepEqual(by.get(c.id),c.after,c.id);assert.equal(Object.keys(c.after).length,18);
+  assert.deepEqual(restorePriorOriginalValues([c.after]),[c.before]);
+  const fields=Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]);
+  assert.ok(fields.every(k=>['distribution','habit','height'].includes(k)));
+  for(const field of fields)assert.ok(c.before[field],c.id+' '+field);
+  assert.equal(c.after.flower_period,c.before.flower_period);assert.equal(c.after.scientific_name,c.before.scientific_name);
+  assert.ok(c.images.length>=1&&c.images.every(i=>/^[0-9a-f]{64}$/.test(i.sha256)));
+  for(const k of Object.keys(c.after).filter(k=>k!=='profile_id'))assert.throws(()=>restorePriorOriginalValues([{...c.after,[k]:c.after[k]+'tamper'}]));
+ }
+ const prior=restorePriorOriginalValues(all);
+ applyOriginalSuccessors(prior);
+ assert.deepEqual(prior,all);
+});
+
+test('strict nonblank97 CSV projection reproduces the old complete byte seal and rejects target rollback',()=>{
+ const raw=read('../normalized_data/plant_profiles.csv');
+ const predecessor=projectNonblank97ToPriorCsv(raw);const projected=projectBoundary3ToPriorCsv(projectBlank40ToPriorCsv(projectBlank60ToPriorCsv(predecessor)));
+ const previousSeal=JSON.parse(read('../data/source_audits/cerambycidae-original-name-fields13-2026-12-24.json')).non_target_raw_sha256['normalized_data/plant_profiles.csv'];
+ assert.equal(createHash('sha256').update(projected).digest('hex'),previousSeal);
+ assert.throws(()=>projectNonblank97ToPriorCsv(projected));
+});
