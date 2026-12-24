@@ -1,3 +1,4 @@
+import {projectTaxonomy10PriorCsv} from './helpers/taxonomy10-successor.mjs';
 import {projectCossusEcoRaw} from './helpers/cossus1628-ecology-successor.mjs';
 import {projectOku1075PriorCsv} from './helpers/baldizzone-oku1990-1075-successor.mjs';
 import fs from 'node:fs';
@@ -14,7 +15,7 @@ test('direct original p249 detrital ecology and stored bulb emergence, no live-h
  const arr=rows(projectCossusEcoRaw(current)),prior=rows(projectLateantennaEcoRaw(current));const map=new Map(rows(current).map(r=>[r.record_id,r]));assert.equal(arr.length,f.after_count);assert.equal(prior.length,f.before_count);
  assert.deepEqual(arr.filter(r=>r.insect_id==='species-1138'),[f.new_note]);assert.deepEqual(prior.filter(r=>r.insect_id==='species-1138'),[]);
  assert.deepEqual([...projectLateantennaEcoMap(map).values()],prior);
- for(const [path,h] of Object.entries(f.unchanged_sha256))assert.equal(sha(path.endsWith("/hostplants.csv")?projectOku1075PriorCsv(raw(path).toString("utf8")):raw(path)),h,path);
+ for(const [path,h] of Object.entries(f.unchanged_sha256))assert.equal(sha(path.endsWith("/hostplants.csv")?projectOku1075PriorCsv(raw(path).toString("utf8")):path.endsWith("/insects.csv")?projectTaxonomy10PriorCsv(raw(path)):raw(path)),h,path);
  assert.throws(()=>projectLateantennaEcoRaw(projectLateantennaEcoRaw(current)));
  for(const k of Object.keys(f.new_note)){const mutated=new Map(map);mutated.set(f.new_note.record_id,{...f.new_note,[k]:f.new_note[k]+'tamper'});assert.throws(()=>projectLateantennaEcoMap(mutated));}
 });

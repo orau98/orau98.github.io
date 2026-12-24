@@ -17,6 +17,7 @@ import { getInsectSeasonMonths } from '../utils/insectDetailNotes.js';
 import { hiraganaToKatakana, normalizeNFKC } from '../utils/text';
 import { getSearchMatchTier, splitNameList } from '../utils/searchRelevance';
 import { filterBySearchQuery, parseSearchQuery, INSECT_PLANT_QUERY_ALIASES } from '../utils/searchQuery';
+import {getVerifiedFormerTaxonSearchAliases} from '../utils/insectScientificName';
 import SearchableSelect from './SearchableSelect';
 import { ListDisplayControls, PresetFilterChips } from './ListToolbar';
 import ManualAdSlot from './ManualAdSlot';
@@ -684,6 +685,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", baseRoute = "/moth", embedd
       moth.name,
       moth.alternativeNames,
       moth.scientificName,
+      ...getVerifiedFormerTaxonSearchAliases(moth.id),
       moth.classification?.familyJapanese,
       moth.classification?.subfamilyJapanese,
       moth.classification?.tribeJapanese,

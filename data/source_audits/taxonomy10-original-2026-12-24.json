@@ -1,0 +1,1043 @@
+{
+  "scope": "10 independent exact taxonomy primary-source corrections; stable species IDs, Japanese labels and previous routes; old invalid spellings/provisional labels technical aliases only, true junior synonym separately.",
+  "before_sha256": "8c80abc878008afcc37fd21ecb03a265dfad2d08692e313c36f82d79ae6bf851",
+  "after_sha256": "c97625842e0f8d7ac257b0b3ea8f74bed6d614dff247a5b3928905660059846c",
+  "count": 10079,
+  "changes": [
+    {
+      "id": "species-H494",
+      "before": {
+        "insect_id": "species-H494",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Eumolpinae",
+        "subfamily_jp": "サルハムシ亜科",
+        "tribe": "Bromiini",
+        "tribe_jp": "",
+        "genus": "Demotina",
+        "subgenus": "",
+        "species": "fasciata",
+        "subspecies": "",
+        "author": "(Baly)",
+        "year": "1874",
+        "japanese_name": "クロオビカサハラハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Demotina fasciata (Baly, 1874)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H494",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Eumolpinae",
+        "subfamily_jp": "サルハムシ亜科",
+        "tribe": "Bromiini",
+        "tribe_jp": "",
+        "genus": "Demotina",
+        "subgenus": "",
+        "species": "fasciata",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1874",
+        "japanese_name": "クロオビカサハラハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Demotina fasciata Baly, 1874",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-900904",
+            "insect_id": "species-H494",
+            "plant_name": "カシワ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "根",
+            "life_stage": "幼虫・成虫・卵",
+            "reference": "日本産ハムシ科生態覚書 (4)",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-900905",
+            "insect_id": "species-H494",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "根",
+            "life_stage": "幼虫・成虫・卵",
+            "reference": "日本産ハムシ科生態覚書 (4)",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-900906",
+            "insect_id": "species-H494",
+            "plant_name": "コジイ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "根",
+            "life_stage": "幼虫・成虫・卵",
+            "reference": "日本産ハムシ科生態覚書 (4)",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-900907",
+            "insect_id": "species-H494",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "根",
+            "life_stage": "幼虫・成虫・卵",
+            "reference": "日本産ハムシ科生態覚書 (4)",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0034",
+            "insect_id": "species-H494",
+            "plant_name": "カシワ類",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-000428",
+            "insect_id": "species-H494",
+            "note_type": "出現時期",
+            "content": "3〜10月",
+            "reference": "ハムシハンドブック",
+            "page": "35",
+            "year": "2014"
+          },
+          {
+            "record_id": "note-20260508-hostecology-090",
+            "insect_id": "species-H494",
+            "note_type": "生態情報",
+            "content": "成虫は卵を固めて土中に産みつけ、幼虫は土中で根を加害する。",
+            "reference": "日本産ハムシ科生態覚書 (4)",
+            "page": "",
+            "year": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "/tmp/family-H-Baly1874-02.jpg",
+          "sha256": "b7fbeb312e7c7a4e29e9eb262d9ec02369517d37b1022089185a3bec702847e0"
+        }
+      ],
+      "basis": "Original p162 same genus, remove parentheses, H654 duplicate structure held.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Demotina fasciata (Baly, 1874)",
+          "Demotina fasciata"
+        ],
+        "metaSlug": "demotina-fasciata",
+        "newSlug": "demotina-fasciata-baly-1874"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H494,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,fasciata,,(Baly),1874,クロオビカサハラハムシ,,,,\"Demotina fasciata (Baly, 1874)\",,,\r\n",
+      "afterRaw": "species-H494,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,fasciata,,Baly,1874,クロオビカサハラハムシ,,,,\"Demotina fasciata Baly, 1874\",,,\r\n",
+      "changedFields": [
+        "author",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-H946",
+      "before": {
+        "insect_id": "species-H946",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Lamprosomatinae",
+        "subfamily_jp": "ツヤハムシ亜科",
+        "tribe": "Lamprosomatini",
+        "tribe_jp": "",
+        "genus": "Lamprosoma",
+        "subgenus": "",
+        "species": "cupraetum",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1873",
+        "japanese_name": "タラノキツヤハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Lamprosoma cupraetum Baly, 1873",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+      },
+      "after": {
+        "insect_id": "species-H946",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Lamprosomatinae",
+        "subfamily_jp": "ツヤハムシ亜科",
+        "tribe": "Lamprosomatini",
+        "tribe_jp": "",
+        "genus": "Lamprosoma",
+        "subgenus": "",
+        "species": "cupreatum",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1873",
+        "japanese_name": "タラノキツヤハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Lamprosoma cupreatum Baly, 1873",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      },
+      "sources": [
+        {
+          "path": "/tmp/family-H-Baly1873-14.jpg",
+          "sha256": "c040886ddc6423528329fe0b78c9e1c95e80fbfdfc6ce60d1a68c2343ec3e583"
+        }
+      ],
+      "basis": "Original p82 cupreatum, not cupraetum.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Lamprosoma cupraetum Baly, 1873",
+          "Lamprosoma cupraetum"
+        ],
+        "metaSlug": "lamprosoma-cupraetum-baly-1873",
+        "newSlug": "lamprosoma-cupreatum-baly-1873"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H946,Chrysomelidae,ハムシ科,Lamprosomatinae,ツヤハムシ亜科,Lamprosomatini,,Lamprosoma,,cupraetum,,Baly,1873,タラノキツヤハムシ,,,,\"Lamprosoma cupraetum Baly, 1873\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+      "afterRaw": "species-H946,Chrysomelidae,ハムシ科,Lamprosomatinae,ツヤハムシ亜科,Lamprosomatini,,Lamprosoma,,cupreatum,,Baly,1873,タラノキツヤハムシ,,,,\"Lamprosoma cupreatum Baly, 1873\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+      "changedFields": [
+        "species",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-H366",
+      "before": {
+        "insect_id": "species-H366",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Bruchinae",
+        "subfamily_jp": "マメゾウムシ亜科",
+        "tribe": "Bruchini",
+        "tribe_jp": "",
+        "genus": "Bruchidius",
+        "subgenus": "",
+        "species": "terreus",
+        "subspecies": "",
+        "author": "(Sharp)",
+        "year": "1886",
+        "japanese_name": "ネムノキマメゾウムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Bruchidius terreus (Sharp, 1886)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H366",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Bruchinae",
+        "subfamily_jp": "マメゾウムシ亜科",
+        "tribe": "Bruchini",
+        "tribe_jp": "",
+        "genus": "Bruchidius",
+        "subgenus": "",
+        "species": "terrenus",
+        "subspecies": "",
+        "author": "(Sharp)",
+        "year": "1886",
+        "japanese_name": "ネムノキマメゾウムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Bruchidius terrenus (Sharp, 1886)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      },
+      "sources": [
+        {
+          "path": "/tmp/family-sharp1886p35.jpg",
+          "sha256": "1c8a7bcbe4c42fa484d7473f707c15ca03a761022c7914ac18bfbaa7301e6380"
+        }
+      ],
+      "basis": "Original Bruchus terrenus p35, current genus Bruchidius preserved.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Bruchidius terreus (Sharp, 1886)",
+          "Bruchidius terreus"
+        ],
+        "metaSlug": "bruchidius-terreus",
+        "newSlug": "bruchidius-terrenus"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H366,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,terreus,,(Sharp),1886,ネムノキマメゾウムシ,,,,\"Bruchidius terreus (Sharp, 1886)\",,,\r\n",
+      "afterRaw": "species-H366,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,terrenus,,(Sharp),1886,ネムノキマメゾウムシ,,,,\"Bruchidius terrenus (Sharp, 1886)\",,,\r\n",
+      "changedFields": [
+        "species",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-H019",
+      "before": {
+        "insect_id": "species-H019",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "",
+        "genus": "Aphthona",
+        "subgenus": "",
+        "species": "albescens",
+        "subspecies": "",
+        "author": "Motschulsky",
+        "year": "1866",
+        "japanese_name": "オキナワアシナガトビハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Aphthona albescens Motschulsky, 1866",
+        "synonyms": "Longitarsus (Longitarsus) ihai Chûjô, 1958; Aphthona opaca Allard, 1889",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H019",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "",
+        "genus": "Aphthona",
+        "subgenus": "",
+        "species": "albescens",
+        "subspecies": "",
+        "author": "(Motschulsky)",
+        "year": "1866",
+        "japanese_name": "オキナワアシナガトビハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Aphthona albescens (Motschulsky, 1866)",
+        "synonyms": "Longitarsus (Longitarsus) ihai Chûjô, 1958; Aphthona opaca Allard, 1889",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": [
+          {
+            "record_id": "note-hamushi6-audit-20260712-0024",
+            "insect_id": "species-H019",
+            "note_type": "出現時期",
+            "content": "7月に採集記録",
+            "reference": "日本産ハムシ科生態覚書 (6)",
+            "page": "37",
+            "year": "2012"
+          },
+          {
+            "record_id": "note-hamushi6-audit-20260712-0025",
+            "insect_id": "species-H019",
+            "note_type": "生態情報",
+            "content": "生息地：低地；広葉樹林林縁。",
+            "reference": "日本産ハムシ科生態覚書 (6)",
+            "page": "37",
+            "year": "2012"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "/tmp/family-mots1866-417.jpg",
+          "sha256": "05eafbcd0887243c19e78ea2b122e16ec4b3231976e63bb1988d2d4fef73c04d"
+        }
+      ],
+      "basis": "Original Teinod. albescens p417, current different genus Aphthona; authority parentheses required.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Aphthona albescens Motschulsky, 1866",
+          "Aphthona albescens"
+        ],
+        "metaSlug": "aphthona-albescens-motschulsky-1866",
+        "newSlug": "aphthona-albescens"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H019,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,albescens,,Motschulsky,1866,オキナワアシナガトビハムシ,,,,\"Aphthona albescens Motschulsky, 1866\",\"Longitarsus (Longitarsus) ihai Chûjô, 1958; Aphthona opaca Allard, 1889\",,\r\n",
+      "afterRaw": "species-H019,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,albescens,,(Motschulsky),1866,オキナワアシナガトビハムシ,,,,\"Aphthona albescens (Motschulsky, 1866)\",\"Longitarsus (Longitarsus) ihai Chûjô, 1958; Aphthona opaca Allard, 1889\",,\r\n",
+      "changedFields": [
+        "author",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-H192",
+      "before": {
+        "insect_id": "species-H192",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "",
+        "genus": "Pseudodera",
+        "subgenus": "",
+        "species": "xanthospila",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1862",
+        "japanese_name": "フタホシオオノミハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pseudodera xanthospila Baly, 1862",
+        "synonyms": "Pseudodera xanthospila Baly, 1862; Pseudodera xanthospila Baly, 1861",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H192",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "",
+        "genus": "Pseudodera",
+        "subgenus": "",
+        "species": "xanthospila",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1861",
+        "japanese_name": "フタホシオオノミハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pseudodera xanthospila Baly, 1861",
+        "synonyms": "Pseudodera xanthospila Baly, 1862; Pseudodera xanthospila Baly, 1861",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-006604",
+            "insect_id": "species-H192",
+            "plant_name": "サルトリイバラ",
+            "plant_family": "サルトリイバラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-000318",
+            "insect_id": "species-H192",
+            "note_type": "出現時期",
+            "content": "4〜7月",
+            "reference": "ハムシハンドブック",
+            "page": "67",
+            "year": "2014"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "/tmp/atlas09-baly61-206.jpg",
+          "sha256": "3b714cb3d007fbd2503448e9544fdcf0ef7952fbb9a071e2836e735a1f17776a"
+        },
+        {
+          "path": "/tmp/atlas09-baly61-139.jpg",
+          "sha256": "0e101a61f46627bac1d0d0946384c6045076a19ac6230868eda5f27d1eaf8b2e"
+        }
+      ],
+      "basis": "Original p200, actual No.III February1861 issue wrapper.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Pseudodera xanthospila Baly, 1862",
+          "Pseudodera xanthospila"
+        ],
+        "metaSlug": "pseudodera-xanthospila-baly-1862",
+        "newSlug": "pseudodera-xanthospila-baly-1861"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H192,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudodera,,xanthospila,,Baly,1862,フタホシオオノミハムシ,,,,\"Pseudodera xanthospila Baly, 1862\",\"Pseudodera xanthospila Baly, 1862; Pseudodera xanthospila Baly, 1861\",,\r\n",
+      "afterRaw": "species-H192,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudodera,,xanthospila,,Baly,1861,フタホシオオノミハムシ,,,,\"Pseudodera xanthospila Baly, 1861\",\"Pseudodera xanthospila Baly, 1862; Pseudodera xanthospila Baly, 1861\",,\r\n",
+      "changedFields": [
+        "year",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-H113",
+      "before": {
+        "insect_id": "species-H113",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "",
+        "genus": "Liprus",
+        "subgenus": "",
+        "species": "punctatostriatus",
+        "subspecies": "",
+        "author": "Motschulsky",
+        "year": "1860",
+        "japanese_name": "ナガトビハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Liprus punctatostriatus Motschulsky, 1860",
+        "synonyms": "Liprus punctatostriatus Motschulsky, 1860; Liprus punctatostriatus Motschulsky, 1861",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H113",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "",
+        "genus": "Liprus",
+        "subgenus": "",
+        "species": "punctatostriatus",
+        "subspecies": "",
+        "author": "Motschulsky",
+        "year": "1861",
+        "japanese_name": "ナガトビハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Liprus punctatostriatus Motschulsky, 1861",
+        "synonyms": "Liprus punctatostriatus Motschulsky, 1860; Liprus punctatostriatus Motschulsky, 1861",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-900336",
+            "insect_id": "species-H113",
+            "plant_name": "ギボウシ類",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "根",
+            "life_stage": "幼虫",
+            "reference": "日本産ハムシ科生態覚書 (6)",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-900337",
+            "insect_id": "species-H113",
+            "plant_name": "キチジョウソウ",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (6)",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0094",
+            "insect_id": "species-H113",
+            "plant_name": "ギボウシ類",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0095",
+            "insect_id": "species-H113",
+            "plant_name": "キチジョウソウ",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          {
+            "record_id": "host-literature2-20261201-132",
+            "insect_id": "species-H113",
+            "plant_name": "オオバギボウシ",
+            "plant_family": "キジカクシ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ohno-1981-nature-study p. 9",
+            "notes": "東京都の自然教育園・武蔵野植物教材園で成虫の生息を確認し、オオバギボウシを成虫の食草として挙げた"
+          },
+          {
+            "record_id": "host-literature2-20261201-133",
+            "insect_id": "species-H113",
+            "plant_name": "コバギボウシ",
+            "plant_family": "キジカクシ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ohno-1981-nature-study p. 9",
+            "notes": "東京都の自然教育園・武蔵野植物教材園で成虫の生息を確認し、コバギボウシを成虫の食草として挙げた"
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-000274",
+            "insect_id": "species-H113",
+            "note_type": "出現時期",
+            "content": "4〜7月",
+            "reference": "ハムシハンドブック",
+            "page": "67",
+            "year": "2014"
+          },
+          {
+            "record_id": "note-20260508-hostecology-034",
+            "insect_id": "species-H113",
+            "note_type": "生態情報",
+            "content": "生息地：低地〜低山地；広葉樹林、林床、林縁、草地、湿地、庭など。幼生期：5月にギボウシ類の根部に地中性の幼虫がみられた。",
+            "reference": "日本産ハムシ科生態覚書 (6)",
+            "page": "46",
+            "year": "2012"
+          },
+          {
+            "record_id": "note-hamushi6-audit-20260712-0124",
+            "insect_id": "species-H113",
+            "note_type": "出現時期",
+            "content": "4〜7月",
+            "reference": "日本産ハムシ科生態覚書 (6)",
+            "page": "46",
+            "year": "2012"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "/tmp/family-H-Motsch-915.jpg",
+          "sha256": "c79e0e4e357bd6591d17323423618bfc53beec21b28da31e2bb38ec5cf1f2d1a"
+        },
+        {
+          "path": "/tmp/family-H-Motsch-890.jpg",
+          "sha256": "df0c885bd72b8b80608f7e54b48880b37ae788b8976cf1d3f900c775668b80ef"
+        },
+        {
+          "path": "/tmp/atlas07d/Hauthority/vanmeer-26.jpg",
+          "sha256": "e7b31d5594cbdd759b2e0e19ea312a1a43d2c57de9dab467b8c128384c6b1e0d"
+        }
+      ],
+      "basis": "Original vol9 title printed1860 and p26 Liprus punctato-striatus; Van Meer & Cocquempot2013 p88 explicit whole vol9 actual 12 Oct1861 after Griffin1936. Preserve normalized hyphen.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Liprus punctatostriatus Motschulsky, 1860",
+          "Liprus punctatostriatus"
+        ],
+        "metaSlug": "liprus-punctatostriatus-motschulsky-1860",
+        "newSlug": "liprus-punctatostriatus-motschulsky-1861"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H113,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Liprus,,punctatostriatus,,Motschulsky,1860,ナガトビハムシ,,,,\"Liprus punctatostriatus Motschulsky, 1860\",\"Liprus punctatostriatus Motschulsky, 1860; Liprus punctatostriatus Motschulsky, 1861\",,\r\n",
+      "afterRaw": "species-H113,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Liprus,,punctatostriatus,,Motschulsky,1861,ナガトビハムシ,,,,\"Liprus punctatostriatus Motschulsky, 1861\",\"Liprus punctatostriatus Motschulsky, 1860; Liprus punctatostriatus Motschulsky, 1861\",,\r\n",
+      "changedFields": [
+        "year",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-H705",
+      "before": {
+        "insect_id": "species-H705",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Criocerinae",
+        "subfamily_jp": "クビボソハムシ亜科",
+        "tribe": "Lemini",
+        "tribe_jp": "",
+        "genus": "Lema",
+        "subgenus": "Petauristes",
+        "species": "fortunei",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1859",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Lema (Petauristes) fortunei Baly, 1859",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H705",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Criocerinae",
+        "subfamily_jp": "クビボソハムシ亜科",
+        "tribe": "Lemini",
+        "tribe_jp": "",
+        "genus": "Lema",
+        "subgenus": "Petauristes",
+        "species": "fortunei",
+        "subspecies": "",
+        "author": "Baly",
+        "year": "1860",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Lema (Petauristes) fortunei Baly, 1860",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      },
+      "sources": [
+        {
+          "path": "/tmp/atlas09-baly1859-trans-3.jpg",
+          "sha256": "e2db8fc2a30ed9934e81121eed1c589ed373882cc95276a68c229c8a1114381c"
+        },
+        {
+          "path": "/tmp/atlas09-trans-v5-237.jpg",
+          "sha256": "c6787e7a28cd0476f39b1fcfee28dcd010307900b79252843eb3d1505407c405"
+        },
+        {
+          "path": "/tmp/wheeler-page-06.jpg",
+          "sha256": "c1b1552dca4442350a31a8e0993d1d692cece51a9392b5c4ab2b5e0bc3f0cfb3"
+        },
+        {
+          "path": "/tmp/wheeler-page-01.jpg",
+          "sha256": "314569721e8baaedf5de42845955b186a23c3e64f81355d91223ca7c0634e9df"
+        },
+        {
+          "path": "/tmp/wheeler-page-02.jpg",
+          "sha256": "2c9ce2fdbd69340025854754edbcfd96c366a49185f9a8f44dbdfcc64f1af85b"
+        }
+      ],
+      "basis": "Original p148 Lema Fortunei Baly; footer original p145 Vol V N.S. Part IV Nov 1859; Wheeler primary date reconstruction p755 distinguishes Jan 4 1860 printer delivery to Society and Jan 12 1860 bookseller Longmans receipt. No actual 1859 distribution established; both independently recorded dates in 1860. Year only.",
+      "direct_independent": true,
+      "route": {
+        "names": [
+          "Lema (Petauristes) fortunei Baly, 1859",
+          "Lema (Petauristes) fortunei"
+        ],
+        "metaSlug": "lema-petauristes-fortunei-baly-1859",
+        "newSlug": "lema-petauristes-fortunei-baly-1860"
+      },
+      "source_lane": "Hauthority",
+      "beforeRaw": "species-H705,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,fortunei,,Baly,1859,,,,,\"Lema (Petauristes) fortunei Baly, 1859\",,,\r\n",
+      "afterRaw": "species-H705,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,fortunei,,Baly,1860,,,,,\"Lema (Petauristes) fortunei Baly, 1860\",,,\r\n",
+      "changedFields": [
+        "year",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-2330",
+      "before": {
+        "insect_id": "species-2330",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Grapholitini",
+        "tribe_jp": "シンクイヒメハマキガ族",
+        "genus": "Dichrorampha",
+        "subgenus": "",
+        "species": "canimaculana",
+        "subspecies": "",
+        "author": "Komai",
+        "year": "1979",
+        "japanese_name": "ハイヘリホシヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dichrorampha canimaculana Komai, 1979",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-2330",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Grapholitini",
+        "tribe_jp": "シンクイヒメハマキガ族",
+        "genus": "Dichrorampha",
+        "subgenus": "",
+        "species": "canimaculata",
+        "subspecies": "",
+        "author": "Komai",
+        "year": "1979",
+        "japanese_name": "ハイヘリホシヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dichrorampha canimaculata Komai, 1979",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      },
+      "sources": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/t10-28.jpg",
+          "sha256": "1d93b2588052ffce2c486a5bd5d75c5f58703f4bc6bf35fa089913c83518c13b"
+        }
+      ],
+      "old_route_names": [
+        "Dichrorampha canimaculana Komai, 1979",
+        "Dichrorampha canimaculana"
+      ],
+      "old_meta_slug": "dichrorampha-canimaculana-komai-1979",
+      "direct_independent": true,
+      "source_lane": "A2312_2330",
+      "route": {
+        "names": [
+          "Dichrorampha canimaculana Komai, 1979",
+          "Dichrorampha canimaculana"
+        ],
+        "metaSlug": "dichrorampha-canimaculana-komai-1979",
+        "newSlug": "dichrorampha-canimaculata-komai-1979"
+      },
+      "beforeRaw": "species-2330,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,canimaculana,,Komai,1979,ハイヘリホシヒメハマキ,,,,\"Dichrorampha canimaculana Komai, 1979\",,,\r\n",
+      "afterRaw": "species-2330,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,canimaculata,,Komai,1979,ハイヘリホシヒメハマキ,,,,\"Dichrorampha canimaculata Komai, 1979\",,,\r\n",
+      "changedFields": [
+        "species",
+        "scientific_name"
+      ]
+    },
+    {
+      "id": "species-2312",
+      "before": {
+        "insect_id": "species-2312",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Eucosmini",
+        "tribe_jp": "モグリヒメハマキガ族",
+        "genus": "Rhopobota",
+        "subgenus": "",
+        "species": "sp. 1",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "コクテンヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Rhopobota sp. 1",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": "日本のハマキガ1では学名未定"
+      },
+      "after": {
+        "insect_id": "species-2312",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Eucosmini",
+        "tribe_jp": "モグリヒメハマキガ族",
+        "genus": "Rhopobota",
+        "subgenus": "",
+        "species": "melanomaculata",
+        "subspecies": "",
+        "author": "Nasu",
+        "year": "2022",
+        "japanese_name": "コクテンヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Rhopobota melanomaculata Nasu, 2022",
+        "synonyms": "",
+        "changes_since_standard": "新記録・再分類等",
+        "notes": "日本のハマキガ1では学名未定"
+      },
+      "links": {
+        "hostplants": [],
+        "general_notes": [
+          {
+            "record_id": "note-1000730",
+            "insect_id": "species-2312",
+            "note_type": "出現時期",
+            "content": "3月",
+            "reference": "日本のハマキガ1",
+            "page": "",
+            "year": ""
+          },
+          {
+            "record_id": "note-H3-0283",
+            "insect_id": "species-2312",
+            "note_type": "出現時期",
+            "content": "3月",
+            "reference": "日本のハマキガ3",
+            "page": "76",
+            "year": "2024"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/t26-25.jpg",
+          "sha256": "14793dee119a48e3ff2da8ff106577d95fce031a7222e4a283bda1ae1a657552"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/t26-29.jpg",
+          "sha256": "76f35d9345b3d7cfa623e3fd2f20056de533068c5dcee2e4b933d8c96eb41b9d"
+        }
+      ],
+      "old_route_names": [
+        "Rhopobota sp. 1"
+      ],
+      "old_meta_slug": "rhopobota-sp-1",
+      "direct_independent": true,
+      "source_lane": "A2312_2330",
+      "route": {
+        "names": [
+          "Rhopobota sp. 1"
+        ],
+        "metaSlug": "rhopobota-sp-1",
+        "newSlug": "rhopobota-melanomaculata-nasu-2022"
+      },
+      "beforeRaw": "species-2312,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,sp. 1,,,,コクテンヒメハマキ,,,,Rhopobota sp. 1,,新記録・再分類等,日本のハマキガ1では学名未定\r\n",
+      "afterRaw": "species-2312,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,melanomaculata,,Nasu,2022,コクテンヒメハマキ,,,,\"Rhopobota melanomaculata Nasu, 2022\",,新記録・再分類等,日本のハマキガ1では学名未定\r\n",
+      "changedFields": [
+        "species",
+        "author",
+        "year",
+        "scientific_name"
+      ]
+    },
+    {
+      "before": {
+        "insect_id": "species-2586",
+        "family": "Thyrididae",
+        "family_jp": "マドガ科",
+        "subfamily": "Striglininae",
+        "subfamily_jp": "アカジママドガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Striglina",
+        "subgenus": "",
+        "species": "oceanica",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1982",
+        "japanese_name": "オオアカジママドガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Striglina oceanica Inoue, 1982",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-2586",
+        "family": "Thyrididae",
+        "family_jp": "マドガ科",
+        "subfamily": "Striglininae",
+        "subfamily_jp": "アカジママドガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Striglina",
+        "subgenus": "",
+        "species": "buergersi",
+        "subspecies": "",
+        "author": "Gaede",
+        "year": "1922",
+        "japanese_name": "オオアカジママドガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Striglina buergersi Gaede, 1922",
+        "synonyms": "Striglina oceanica Inoue, 1982",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "source_images": [
+        {
+          "image": "/tmp/atlas_A_grapholitini/ow19-28.jpg",
+          "sha256": "f0757297efe14ede412f1b5599ba0ffddd73c9ce090ee5afae33f302491e4298",
+          "page": 26
+        }
+      ],
+      "basis": "Owada 2019 Tinea25(1):26, formal syn. nov. Striglina oceanica Inoue1982 junior synonym of S. buergersi Gaede1922. Distinguishing male uncus intraspecific variability and genitalia comparison. No host additions from secondary literature.",
+      "current_host_rows": [],
+      "current_note_rows": [],
+      "route": {
+        "names": [
+          "Striglina oceanica Inoue, 1982",
+          "Striglina oceanica"
+        ],
+        "metaSlug": "striglina-oceanica-inoue-1982",
+        "oldSlug": "striglina-oceanica-inoue-1982",
+        "newSlug": "striglina-buergersi-gaede-1922"
+      },
+      "preserve_noindex_history": [
+        "species-2586"
+      ],
+      "id": "species-2586",
+      "source_lane": "Striglina2586",
+      "beforeRaw": "species-2586,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,oceanica,,Inoue,1982,オオアカジママドガ,,,,\"Striglina oceanica Inoue, 1982\",,,\r\n",
+      "afterRaw": "species-2586,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,buergersi,,Gaede,1922,オオアカジママドガ,,,,\"Striglina buergersi Gaede, 1922\",\"Striglina oceanica Inoue, 1982\",,\r\n",
+      "changedFields": [
+        "species",
+        "author",
+        "year",
+        "scientific_name",
+        "synonyms"
+      ]
+    }
+  ]
+}

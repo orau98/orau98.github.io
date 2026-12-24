@@ -331,3 +331,32 @@ test('H032: preserve the exact post-merge Sayabane note; reject even a one-chara
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
 });
+
+test('H019 exact December authority successor preserves July sealed merge and rejects arbitrary drift', () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'leaf-beetle-h019-successor-'));
+  const dir = path.join(dataRoot, 'normalized_data');
+  fs.mkdirSync(dir);
+  try {
+    for (const { fileName } of Object.values(TABLES)) fs.copyFileSync(path.join(ROOT, 'normalized_data', fileName), path.join(dir, fileName));
+    const before = dataHashes(dataRoot);
+    const valid = runApply(dataRoot, '--check');
+    assert.equal(valid.status, 0, valid.stderr || valid.stdout);
+    assert.deepEqual(dataHashes(dataRoot), before);
+    const filePath = path.join(dir, 'insects.csv');
+    const raw = fs.readFileSync(filePath);
+    for (const [key, value] of [['author', '(Unverified)'], ['scientific_name', 'Aphthona albescens (Motschulsky, 1867)']]) {
+      fs.writeFileSync(filePath, raw);
+      const { parsed, rows } = readRows(filePath);
+      const row = rows.find((entry) => entry.insect_id === 'species-H019');
+      row[key] = value;
+      writeRows(filePath, parsed.header, rows, Boolean(parsed.bom));
+      const changed = dataHashes(dataRoot);
+      const rejected = runApply(dataRoot, '--check');
+      assert.notEqual(rejected.status, 0);
+      assert.match(rejected.stderr, /patch target species-H019 drifted/);
+      assert.deepEqual(dataHashes(dataRoot), changed);
+    }
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});

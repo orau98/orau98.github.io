@@ -1,0 +1,83 @@
+[
+  {
+    "before": {
+      "insect_id": "species-2586",
+      "family": "Thyrididae",
+      "family_jp": "マドガ科",
+      "subfamily": "Striglininae",
+      "subfamily_jp": "アカジママドガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Striglina",
+      "subgenus": "",
+      "species": "oceanica",
+      "subspecies": "",
+      "author": "Inoue",
+      "year": "1982",
+      "japanese_name": "オオアカジママドガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Striglina oceanica Inoue, 1982",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-2586",
+      "family": "Thyrididae",
+      "family_jp": "マドガ科",
+      "subfamily": "Striglininae",
+      "subfamily_jp": "アカジママドガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Striglina",
+      "subgenus": "",
+      "species": "buergersi",
+      "subspecies": "",
+      "author": "Gaede",
+      "year": "1922",
+      "japanese_name": "オオアカジママドガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Striglina buergersi Gaede, 1922",
+      "synonyms": "Striglina oceanica Inoue, 1982",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "source_images": [
+      {
+        "image": "/tmp/atlas_A_grapholitini/ow19-28.jpg",
+        "sha256": "f0757297efe14ede412f1b5599ba0ffddd73c9ce090ee5afae33f302491e4298",
+        "page": 26
+      }
+    ],
+    "basis": "Owada 2019 Tinea25(1):26, formal syn. nov. Striglina oceanica Inoue1982 junior synonym of S. buergersi Gaede1922. Distinguishing male uncus intraspecific variability and genitalia comparison. No host additions from secondary literature.",
+    "current_host_rows": [],
+    "current_note_rows": [],
+    "route": {
+      "names": [
+        "Striglina oceanica Inoue, 1982",
+        "Striglina oceanica"
+      ],
+      "metaSlug": "striglina-oceanica-inoue-1982",
+      "oldSlug": "striglina-oceanica-inoue-1982",
+      "newSlug": "striglina-buergersi-gaede-1922"
+    },
+    "preserve_noindex_history": [
+      "species-2586"
+    ],
+    "id": "species-2586",
+    "source_lane": "Striglina2586",
+    "beforeRaw": "species-2586,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,oceanica,,Inoue,1982,オオアカジママドガ,,,,\"Striglina oceanica Inoue, 1982\",,,\r\n",
+    "afterRaw": "species-2586,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,buergersi,,Gaede,1922,オオアカジママドガ,,,,\"Striglina buergersi Gaede, 1922\",\"Striglina oceanica Inoue, 1982\",,\r\n",
+    "changedFields": [
+      "species",
+      "author",
+      "year",
+      "scientific_name",
+      "synonyms"
+    ]
+  }
+]

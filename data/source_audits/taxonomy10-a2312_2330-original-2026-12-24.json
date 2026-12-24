@@ -1,0 +1,185 @@
+[
+  {
+    "id": "species-2330",
+    "before": {
+      "insect_id": "species-2330",
+      "family": "Tortricidae",
+      "family_jp": "ハマキガ科",
+      "subfamily": "Olethreutinae",
+      "subfamily_jp": "ヒメハマキガ亜科",
+      "tribe": "Grapholitini",
+      "tribe_jp": "シンクイヒメハマキガ族",
+      "genus": "Dichrorampha",
+      "subgenus": "",
+      "species": "canimaculana",
+      "subspecies": "",
+      "author": "Komai",
+      "year": "1979",
+      "japanese_name": "ハイヘリホシヒメハマキ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Dichrorampha canimaculana Komai, 1979",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "after": {
+      "insect_id": "species-2330",
+      "family": "Tortricidae",
+      "family_jp": "ハマキガ科",
+      "subfamily": "Olethreutinae",
+      "subfamily_jp": "ヒメハマキガ亜科",
+      "tribe": "Grapholitini",
+      "tribe_jp": "シンクイヒメハマキガ族",
+      "genus": "Dichrorampha",
+      "subgenus": "",
+      "species": "canimaculata",
+      "subspecies": "",
+      "author": "Komai",
+      "year": "1979",
+      "japanese_name": "ハイヘリホシヒメハマキ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Dichrorampha canimaculata Komai, 1979",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "links": {
+      "hostplants": [],
+      "general_notes": []
+    },
+    "sources": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/t10-28.jpg",
+        "sha256": "1d93b2588052ffce2c486a5bd5d75c5f58703f4bc6bf35fa089913c83518c13b"
+      }
+    ],
+    "old_route_names": [
+      "Dichrorampha canimaculana Komai, 1979",
+      "Dichrorampha canimaculana"
+    ],
+    "old_meta_slug": "dichrorampha-canimaculana-komai-1979",
+    "direct_independent": true,
+    "source_lane": "A2312_2330",
+    "route": {
+      "names": [
+        "Dichrorampha canimaculana Komai, 1979",
+        "Dichrorampha canimaculana"
+      ],
+      "metaSlug": "dichrorampha-canimaculana-komai-1979",
+      "newSlug": "dichrorampha-canimaculata-komai-1979"
+    },
+    "beforeRaw": "species-2330,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,canimaculana,,Komai,1979,ハイヘリホシヒメハマキ,,,,\"Dichrorampha canimaculana Komai, 1979\",,,\r\n",
+    "afterRaw": "species-2330,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,canimaculata,,Komai,1979,ハイヘリホシヒメハマキ,,,,\"Dichrorampha canimaculata Komai, 1979\",,,\r\n",
+    "changedFields": [
+      "species",
+      "scientific_name"
+    ]
+  },
+  {
+    "id": "species-2312",
+    "before": {
+      "insect_id": "species-2312",
+      "family": "Tortricidae",
+      "family_jp": "ハマキガ科",
+      "subfamily": "Olethreutinae",
+      "subfamily_jp": "ヒメハマキガ亜科",
+      "tribe": "Eucosmini",
+      "tribe_jp": "モグリヒメハマキガ族",
+      "genus": "Rhopobota",
+      "subgenus": "",
+      "species": "sp. 1",
+      "subspecies": "",
+      "author": "",
+      "year": "",
+      "japanese_name": "コクテンヒメハマキ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Rhopobota sp. 1",
+      "synonyms": "",
+      "changes_since_standard": "新記録・再分類等",
+      "notes": "日本のハマキガ1では学名未定"
+    },
+    "after": {
+      "insect_id": "species-2312",
+      "family": "Tortricidae",
+      "family_jp": "ハマキガ科",
+      "subfamily": "Olethreutinae",
+      "subfamily_jp": "ヒメハマキガ亜科",
+      "tribe": "Eucosmini",
+      "tribe_jp": "モグリヒメハマキガ族",
+      "genus": "Rhopobota",
+      "subgenus": "",
+      "species": "melanomaculata",
+      "subspecies": "",
+      "author": "Nasu",
+      "year": "2022",
+      "japanese_name": "コクテンヒメハマキ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Rhopobota melanomaculata Nasu, 2022",
+      "synonyms": "",
+      "changes_since_standard": "新記録・再分類等",
+      "notes": "日本のハマキガ1では学名未定"
+    },
+    "links": {
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-1000730",
+          "insect_id": "species-2312",
+          "note_type": "出現時期",
+          "content": "3月",
+          "reference": "日本のハマキガ1",
+          "page": "",
+          "year": ""
+        },
+        {
+          "record_id": "note-H3-0283",
+          "insect_id": "species-2312",
+          "note_type": "出現時期",
+          "content": "3月",
+          "reference": "日本のハマキガ3",
+          "page": "76",
+          "year": "2024"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/t26-25.jpg",
+        "sha256": "14793dee119a48e3ff2da8ff106577d95fce031a7222e4a283bda1ae1a657552"
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/t26-29.jpg",
+        "sha256": "76f35d9345b3d7cfa623e3fd2f20056de533068c5dcee2e4b933d8c96eb41b9d"
+      }
+    ],
+    "old_route_names": [
+      "Rhopobota sp. 1"
+    ],
+    "old_meta_slug": "rhopobota-sp-1",
+    "direct_independent": true,
+    "source_lane": "A2312_2330",
+    "route": {
+      "names": [
+        "Rhopobota sp. 1"
+      ],
+      "metaSlug": "rhopobota-sp-1",
+      "newSlug": "rhopobota-melanomaculata-nasu-2022"
+    },
+    "beforeRaw": "species-2312,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,sp. 1,,,,コクテンヒメハマキ,,,,Rhopobota sp. 1,,新記録・再分類等,日本のハマキガ1では学名未定\r\n",
+    "afterRaw": "species-2312,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,melanomaculata,,Nasu,2022,コクテンヒメハマキ,,,,\"Rhopobota melanomaculata Nasu, 2022\",,新記録・再分類等,日本のハマキガ1では学名未定\r\n",
+    "changedFields": [
+      "species",
+      "author",
+      "year",
+      "scientific_name"
+    ]
+  }
+]

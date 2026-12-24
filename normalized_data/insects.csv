@@ -4807,7 +4807,7 @@ species-23116,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macro
 species-23117,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Myzus,Nectarosiphon,hemerocallis,,Takahashi,1921,カンゾウコブアブラムシ,,,,"Myzus hemerocallis Takahashi, 1921",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.96）。
 species-23118,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Myzus,Nectarosiphon,lactucicola,,Takahashi,1934,ワダンコブアブラムシ,,,,"Myzus lactucicola Takahashi, 1934",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.97）。
 species-23119,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Myzus,Nectarosiphon,mumecola,,(Matsumura),1917,ウメコブアブラムシ,,,,"Myzus mumecola (Matsumura, 1917)",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.99）。
-species-2312,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,sp. 1,,,,コクテンヒメハマキ,,,,Rhopobota sp. 1,,新記録・再分類等,日本のハマキガ1では学名未定
+species-2312,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Rhopobota,,melanomaculata,,Nasu,2022,コクテンヒメハマキ,,,,"Rhopobota melanomaculata Nasu, 2022",,新記録・再分類等,日本のハマキガ1では学名未定
 species-23120,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Myzus,Nectarosiphon,mushaensis,,Takahashi,1931,ムシャコブアブラムシ,,,,"Myzus mushaensis Takahashi, 1931",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.100）。
 species-23121,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Myzus,Nectarosiphon,persicae,,(Sulzer),1776,モモアカアブラムシ,,,,"Myzus persicae (Sulzer, 1776)",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.101）。
 species-23122,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Myzus,Nectarosiphon,siegesbeckiae,,Takahashi,1965,ヒキオコシコブアブラムシ,,,,"Myzus siegesbeckiae Takahashi, 1965",,,日本原色アブラムシ図鑑由来 hostplants 復旧のため暫定追加（No.103）。
@@ -4860,7 +4860,7 @@ species-2326,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-2327,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,cancellatana,,Kennel,1901,ヘリホシヒメハマキ,,,,"Dichrorampha cancellatana Kennel, 1901",,,
 species-2328,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,okui,,Komai,1979,オクヘリホシヒメハマキ,,,,"Dichrorampha okui Komai, 1979",,,
 species-2329,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,albistriana,,Komai,1979,シロスジヘリホシヒメハマキ,,,,"Dichrorampha albistriana Komai, 1979",,,
-species-2330,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,canimaculana,,Komai,1979,ハイヘリホシヒメハマキ,,,,"Dichrorampha canimaculana Komai, 1979",,,
+species-2330,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,canimaculata,,Komai,1979,ハイヘリホシヒメハマキ,,,,"Dichrorampha canimaculata Komai, 1979",,,
 species-2331,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,impuncta,,Komai,1979,ムモンヘリホシヒメハマキ,,,,"Dichrorampha impuncta Komai, 1979",,,
 species-2332,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,testacea,,Komai,1979,ウスキヘリホシヒメハマキ,,,,"Dichrorampha testacea Komai, 1979",,,
 species-2333,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Grapholitini,シンクイヒメハマキガ族,Dichrorampha,,interponana,,(Danilevsky),1960,アカムラサキヘリホシヒメハマキ,,,,"Dichrorampha interponana (Danilevsky, 1960)",,,
@@ -5116,7 +5116,7 @@ species-2582,Carposinidae,シンクイガ科,,,,,Heterogymna,,sp.,,,,ツマグ�
 species-2583,Hyblaeidae,セセリモドキガ科,,,,,Hyblaea,,puera,,(Cramer),1777,キオビセセリモドキ,,,,"Hyblaea puera (Cramer, 1777)",,,
 species-2584,Hyblaeidae,セセリモドキガ科,,,,,Hyblaea,,constellata,,Guenée,1852,ヨツボシセセリモドキ,,,,"Hyblaea constellata Guenée, 1852",,,
 species-2585,Hyblaeidae,セセリモドキガ科,,,,,Hyblaea,,fortissima,,Butler,1881,ニホンセセリモドキ,,,,"Hyblaea fortissima Butler, 1881",,,
-species-2586,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,oceanica,,Inoue,1982,オオアカジママドガ,,,,"Striglina oceanica Inoue, 1982",,,
+species-2586,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,buergersi,,Gaede,1922,オオアカジママドガ,,,,"Striglina buergersi Gaede, 1922","Striglina oceanica Inoue, 1982",,
 species-2587,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,cancellata,,(Christoph),1881,アカジママドガ,,,,"Striglina cancellata (Christoph, 1881)",,,
 species-2588,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,paravenia,,Inoue,1982,ヤエヤマアカジママドガ,,チビアカジママドガ,,"Striglina paravenia Inoue, 1982",,,
 species-2589,Thyrididae,マドガ科,Striglininae,アカジママドガ亜科,,,Striglina,,okinawa,,Owada,2017,オキナワアカジママドガ,,,,"Striglina okinawa Owada, 2017",,,
@@ -8728,7 +8728,7 @@ species-H015,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H016,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Altica,,viridicyanea,,(Baly),1874,コカミナリハムシ,,,,"Altica viridicyanea (Baly, 1874)",,,
 species-H017,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Amphimela,,metallica,,(S. -H. Chen),1933,レモントビハムシ,,,,"Amphimela metallica (S. -H. Chen, 1933)","Clitea metallica Chen, 1933; Clitea citri Chûjô, 1958",,
 species-H018,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,abdominalis,,(Duftschmid),1825,キイロツブノミハムシ,,,,"Aphthona abdominalis (Duftschmid, 1825)",,,
-species-H019,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,albescens,,Motschulsky,1866,オキナワアシナガトビハムシ,,,,"Aphthona albescens Motschulsky, 1866","Longitarsus (Longitarsus) ihai Chûjô, 1958; Aphthona opaca Allard, 1889",,
+species-H019,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,albescens,,(Motschulsky),1866,オキナワアシナガトビハムシ,,,,"Aphthona albescens (Motschulsky, 1866)","Longitarsus (Longitarsus) ihai Chûjô, 1958; Aphthona opaca Allard, 1889",,
 species-H020,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,amamiana,,Ohno,1962,アマミツブノミハムシ,,,,"Aphthona amamiana Ohno, 1962",,,
 species-H021,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,erichsoni,,(Zetterstedt),1838,キアシツブノミハムシ,キアシツブノミハムシ1,,,"Aphthona erichsoni (Zetterstedt, 1838)",,,
 species-H022,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,formosana,,S. -H. Chen,1934,タイワンツブノミハムシ,,,,"Aphthona formosana S. -H. Chen, 1934",,日本列島の甲虫全種目録(2026)では「シワハダツブノミハムシ」に細分。食草・生態情報の再配分は未実施。,
@@ -8821,7 +8821,7 @@ species-H109,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H110,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Lipromorpha,,inexpectata,,Y. Komiya,2006,オキノエラブクビボソトビハムシ,,,,"Lipromorpha inexpectata Y. Komiya, 2006",,,
 species-H111,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Lipromorpha,,loochooana,,Chûjô,1961,リュウキュウクビボソトビハムシ,,,,"Lipromorpha loochooana Chûjô, 1961",,,
 species-H112,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Lipromorpha,,sakishimana,,Y. Komiya,2006,サキシマクビボソトビハムシ,,,,"Lipromorpha sakishimana Y. Komiya, 2006",,,
-species-H113,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Liprus,,punctatostriatus,,Motschulsky,1860,ナガトビハムシ,,,,"Liprus punctatostriatus Motschulsky, 1860","Liprus punctatostriatus Motschulsky, 1860; Liprus punctatostriatus Motschulsky, 1861",,
+species-H113,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Liprus,,punctatostriatus,,Motschulsky,1861,ナガトビハムシ,,,,"Liprus punctatostriatus Motschulsky, 1861","Liprus punctatostriatus Motschulsky, 1860; Liprus punctatostriatus Motschulsky, 1861",,
 species-H114,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Longitarsus,Longitarsus,adamsii,,(Baly),1874,ヒルガオトビハムシ,,,,"Longitarsus (Longitarsus) adamsii (Baly, 1874)",,,
 species-H115,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Longitarsus,Longitarsus,bimaculatus,,(Baly),1874,クロボシトビハムシ,,,,"Longitarsus (Longitarsus) bimaculatus (Baly, 1874)",,,
 species-H116,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Longitarsus,Longitarsus,boharti,,Kimoto,1965,ミスジアシナガトビハムシ,,,,"Longitarsus (Longitarsus) boharti Kimoto, 1965",,,
@@ -8900,7 +8900,7 @@ species-H188,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H189,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Phyllotreta,,striolata,,(Fabricius),1803,キスジノミハムシ,,,,"Phyllotreta striolata (Fabricius, 1803)","Phyllotreta striolata (Fabricius, 1803); Crioceris vittata Fabricius 1801; Phyllotreta striolata (Illiger, 1803); Phyllotreta striolata (Fabricius, 1803); Crioceris vittata Fabricius 1801",Crioceris vittata Fabricius 1801,
 species-H190,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Podagricomela,,weisei,,Heikertinger,1924,カラタチトビハムシ,,,,"Podagricomela weisei Heikertinger, 1924",,,
 species-H191,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Podontia,,quatuordecimpunctata,,(Linnaeus),1767,ジュウシホシキイロオオハムシ,,,,"Podontia quatuordecimpunctata (Linnaeus, 1767)",,,
-species-H192,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudodera,,xanthospila,,Baly,1862,フタホシオオノミハムシ,,,,"Pseudodera xanthospila Baly, 1862","Pseudodera xanthospila Baly, 1862; Pseudodera xanthospila Baly, 1861",,
+species-H192,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudodera,,xanthospila,,Baly,1861,フタホシオオノミハムシ,,,,"Pseudodera xanthospila Baly, 1861","Pseudodera xanthospila Baly, 1862; Pseudodera xanthospila Baly, 1861",,
 species-H193,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudoliprus,,hirtus,,(Baly),1874,クビボソトビハムシ,,,,"Pseudoliprus hirtus (Baly, 1874)",,,
 species-H194,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudoliprus,,komiyai,,Ohno,1966,コミヤクビボソトビハムシ,,,,"Pseudoliprus komiyai Ohno, 1966",,,
 species-H195,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Pseudoliprus,,kurosawai,,(Nakane),1958,クロサワクビボソトビハムシ,,,,"Pseudoliprus kurosawai (Nakane, 1958)",,,
@@ -9074,7 +9074,7 @@ species-H362,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruch
 species-H363,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,japonicus,,(Harold),1878,サムライマメゾウムシ,,,,"Bruchidius japonicus (Harold, 1878)",,,
 species-H364,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,lautus,,(Sharp),1886,ヒゲナガマメゾウムシ,,,,"Bruchidius lautus (Sharp, 1886)",,,
 species-H365,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,serricollis,,Morimoto,1990,シリグロマメゾウムシ,,,,"Bruchidius serricollis Morimoto, 1990",,,
-species-H366,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,terreus,,(Sharp),1886,ネムノキマメゾウムシ,,,,"Bruchidius terreus (Sharp, 1886)",,,
+species-H366,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,terrenus,,(Sharp),1886,ネムノキマメゾウムシ,,,,"Bruchidius terrenus (Sharp, 1886)",,,
 species-H367,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,urbanus,,(Sharp),1886,シリアカマメゾウムシ,,,,"Bruchidius urbanus (Sharp, 1886)",,,
 species-H368,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,analis,,(Fabricius),1781,ワモンマメゾウムシ,,,,"Callosobruchus analis (Fabricius, 1781)",,,
 species-H369,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Callosobruchus,,chinensis,,(Linnaeus),1758,アズキマメゾウムシ,,アズキゾウムシ,,"Callosobruchus chinensis (Linnaeus, 1758)",,,
@@ -9159,7 +9159,7 @@ species-H490,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiin
 species-H491,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,bipunctata,,Jacoby,1885,フタモンアラゲサルハムシ,,,,"Demotina bipunctata Jacoby, 1885",,,
 species-H492,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,decorata,,Baly,1874,チビカサハラハムシ,,,,"Demotina decorata Baly, 1874",,,
 species-H493,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,elegans,,Chûjô & Shirôzu,1955,ヤクカサハラハムシ,,,,"Demotina elegans Chûjô & Shirôzu, 1955",,,
-species-H494,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,fasciata,,(Baly),1874,クロオビカサハラハムシ,,,,"Demotina fasciata (Baly, 1874)",,,
+species-H494,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,fasciata,,Baly,1874,クロオビカサハラハムシ,,,,"Demotina fasciata Baly, 1874",,,
 species-H495,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,fasciculata,,Baly,1874,マダラアラゲサルハムシ,,,,"Demotina fasciculata Baly, 1874",,,
 species-H496,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,imasakai,,Isono,1990,イマサカアラゲサルハムシ,,,,"Demotina imasakai Isono, 1990",,,
 species-H497,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Bromiini,,Demotina,,major,,Chûjô,1958,オオアラゲサルハムシ,,,,"Demotina major Chûjô, 1958",,,
@@ -9359,7 +9359,7 @@ species-H701,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,
 species-H702,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Lema,minutissima,,Pic,1923,,,,,"Lema (Lema) minutissima Pic, 1923",,,
 species-H703,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Lema,scutellaris,,(Kraatz),1879,セアカクビボソハムシ,,,セアカツユクサハムシ,"Lema (Lema) scutellaris (Kraatz, 1879)",,,
 species-H704,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,adamsii,,Baly,1865,キベリクビボソハムシ,,,,"Lema (Petauristes) adamsii Baly, 1865",,,
-species-H705,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,fortunei,,Baly,1859,,,,,"Lema (Petauristes) fortunei Baly, 1859",,,
+species-H705,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,fortunei,,Baly,1860,,,,,"Lema (Petauristes) fortunei Baly, 1860",,,
 species-H706,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,honorata,,Baly,1873,ヤマイモハムシ,,,,"Lema (Petauristes) honorata Baly, 1873",,,
 species-H707,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,,pectoralis,,Clark,1991,オオクビボソハムシ,,,,"Lema pectoralis Clark, 1991",,日本列島の甲虫全種目録(2026)では「オオクビボソハムシ」に細分。食草・生態情報の再配分は未実施。,
 species-H708,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Lemini,,Lema,Petauristes,trivittata,,Say,1824,ナスクビボソハムシ,,,ミスジクビボソハムシ,"Lema (Petauristes) trivittata Say, 1824",,,
@@ -9585,7 +9585,7 @@ species-H942,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typopho
 species-H943,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Cleoporus,,variabilis,,(Baly),1874,ヒトミヒメサルハムシ,ヒトミヒメサルハムシ; サクラサルハムシ,,,"Cleoporus variabilis (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。
 species-H944,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Cleorina,,aeneomicans,,(Baly),1867,イクビルリハムシ,,,,"Cleorina aeneomicans (Baly, 1867)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H945,Chrysomelidae,ハムシ科,Eumolpinae,サルハムシ亜科,Typophorini,,Nodina,,issikii,,Chûjô,1956,,,,,"Nodina issikii Chûjô, 1956",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H946,Chrysomelidae,ハムシ科,Lamprosomatinae,ツヤハムシ亜科,Lamprosomatini,,Lamprosoma,,cupraetum,,Baly,1873,タラノキツヤハムシ,,,,"Lamprosoma cupraetum Baly, 1873",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-H946,Chrysomelidae,ハムシ科,Lamprosomatinae,ツヤハムシ亜科,Lamprosomatini,,Lamprosoma,,cupreatum,,Baly,1873,タラノキツヤハムシ,,,,"Lamprosoma cupreatum Baly, 1873",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H947,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,,Smaragdina,,aurita,,(Linnaeus),1766,キボシナガツツハムシ,,,,"Smaragdina aurita (Linnaeus, 1766)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H948,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,,Smaragdina,,golda,,(Jacobson),1925,,,,,"Smaragdina golda (Jacobson, 1925)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H949,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Clytrini,,Smaragdina,,garretai,,(Achard),1921,キムネナガツツハムシ,,,,"Smaragdina garretai (Achard, 1921)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。

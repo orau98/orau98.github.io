@@ -213,6 +213,17 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Source-verified previous labels; invalid spellings and temporary labels are route/search aliases, not biological synonyms.
+  'species-H494': { names: ["Demotina fasciata (Baly, 1874)", "Demotina fasciata"], metaSlug: "demotina-fasciata" },
+  'species-H946': { names: ["Lamprosoma cupraetum Baly, 1873", "Lamprosoma cupraetum"], metaSlug: "lamprosoma-cupraetum-baly-1873" },
+  'species-H366': { names: ["Bruchidius terreus (Sharp, 1886)", "Bruchidius terreus"], metaSlug: "bruchidius-terreus" },
+  'species-H019': { names: ["Aphthona albescens Motschulsky, 1866", "Aphthona albescens"], metaSlug: "aphthona-albescens-motschulsky-1866" },
+  'species-H192': { names: ["Pseudodera xanthospila Baly, 1862", "Pseudodera xanthospila"], metaSlug: "pseudodera-xanthospila-baly-1862" },
+  'species-H113': { names: ["Liprus punctatostriatus Motschulsky, 1860", "Liprus punctatostriatus"], metaSlug: "liprus-punctatostriatus-motschulsky-1860" },
+  'species-H705': { names: ["Lema (Petauristes) fortunei Baly, 1859", "Lema (Petauristes) fortunei"], metaSlug: "lema-petauristes-fortunei-baly-1859" },
+  'species-2330': { names: ["Dichrorampha canimaculana Komai, 1979", "Dichrorampha canimaculana"], metaSlug: "dichrorampha-canimaculana-komai-1979" },
+  'species-2312': { names: ["Rhopobota sp. 1"], metaSlug: "rhopobota-sp-1" },
+  'species-2586': { names: ["Striglina oceanica Inoue, 1982", "Striglina oceanica"], metaSlug: "striglina-oceanica-inoue-1982" },
   // Source-confirmed former generic combination; retain published scientific routes.
   'species-1138': { names: ["Neoblastobasis spiniharpella Kuznetzov & Sinev, 1985", "Neoblastobasis spiniharpella"], metaSlug: "neoblastobasis-spiniharpella-kuznetzov-sinev-1985" },
   // Original species spelling correction: technical historical routes, not biological synonyms.
@@ -464,3 +475,6 @@ for (const [id, route] of Object.entries(previousTaxonRoutes)) {
 export const getInsectIdByPreviousRouteName = (name) => previousRouteIds.get(name);
 export const getPreviousInsectRouteNames = (id) => previousTaxonRoutes[id]?.names || [];
 export const getPreviousInsectMetaSlug = (id) => previousTaxonRoutes[id]?.metaSlug || '';
+
+const sourceVerifiedFormerSearchIds = new Set(["species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
+export const getVerifiedFormerTaxonSearchAliases = id => sourceVerifiedFormerSearchIds.has(id) ? getPreviousInsectRouteNames(id) : [];

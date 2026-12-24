@@ -223,6 +223,13 @@ function classifyAction(action, table) {
     return { action, state: 'pending', compatiblePredecessor: true };
   }
   if (equal(actual, after)) return { action, state: 'applied' };
+  // H019's July identity/merge stays sealed. Accept only the complete, independently
+  // verified December nomenclatural successor (original genus requires parentheses).
+  if (
+    actual && action.action_id === 'LBCM-INSECT-UPDATE-species-H019'
+    && equal({ ...actual, author: after.author, scientific_name: after.scientific_name }, after)
+    && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === 'b725cef1236e29e7e2abdd80493458b2ad669d5be88d76d91d01fa6e0ecf6118'
+  ) return { action, state: 'applied' };
   // The original July H808 -> H032 transfer is unchanged. Only accept the
   // complete later note rechecked against Sayabane N.S. 17:22-23.
   if (
