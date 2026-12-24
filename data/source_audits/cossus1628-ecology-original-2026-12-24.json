@@ -1,0 +1,41 @@
+{
+  "before_notes": [
+    {
+      "record_id": "note-999454",
+      "insect_id": "species-1628",
+      "note_type": "出現時期",
+      "content": "成虫は6〜8月に出現する。",
+      "reference": "日本産蛾類標準図鑑3",
+      "page": "342",
+      "year": ""
+    }
+  ],
+  "new_note": {
+    "record_id": "note-cossus1628-p342-original-20261224-01",
+    "insect_id": "species-1628",
+    "note_type": "生態情報",
+    "content": "幼虫は樹皮下を食害するだけでなく、しみ出た樹液に誘引された昆虫を捕獲して食べることも知られている。",
+    "reference": "日本産蛾類標準図鑑3",
+    "page": "342",
+    "year": ""
+  },
+  "source": {
+    "image": "/tmp/atlas_a_insects/gelech-138.jpg",
+    "sha256": "781ae01013307244424b3cea5120233ef0f198b9fc393794265b32ad99b14468",
+    "scope": "Original p342 exact Cossus jezoensis heading; generic predatory ecology explicit, no named prey. Existing phenology unchanged; no host changes in this batch."
+  },
+  "base_tree": "c28aa76747fbe6049b230eb26598952c0fff6cf6",
+  "insect_id": "species-1628",
+  "new_raw": "note-cossus1628-p342-original-20261224-01,species-1628,生態情報,幼虫は樹皮下を食害するだけでなく、しみ出た樹液に誘引された昆虫を捕獲して食べることも知られている。,日本産蛾類標準図鑑3,342,\r\n",
+  "before_count": 9422,
+  "after_count": 9423,
+  "before_sha256": "876a1188b0ff0e0465f67afc7d7ab57a1e47088ae9020d8af210bee705b26933",
+  "after_sha256": "00c9c0ee25ce2f9e2f0dafc10c91c8aa182e8144f08a4019db5af6089f422eae",
+  "unchanged_sha256": {
+    "normalized_data/insects.csv": "8c80abc878008afcc37fd21ecb03a265dfad2d08692e313c36f82d79ae6bf851",
+    "public/insects.csv": "8c80abc878008afcc37fd21ecb03a265dfad2d08692e313c36f82d79ae6bf851",
+    "normalized_data/hostplants.csv": "a13be8c63660d1f0f144329265e5b80a62d4924fe474e11d321b0c25041aade0",
+    "public/hostplants.csv": "a13be8c63660d1f0f144329265e5b80a62d4924fe474e11d321b0c25041aade0",
+    "normalized_data/plant_profiles.csv": "8c59fcc5ea559a3c2036ebee8cff88a406aab1e858db9d68aa8d984887a372c1"
+  }
+}
