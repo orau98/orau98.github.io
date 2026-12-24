@@ -434,6 +434,40 @@ const matchesReviewedRevision = () => {
 };
 const hasReviewedRevision = matchesReviewedRevision();
 
+// The later source qualification for the original BUP-054A entry changes
+// its exact wording, not its biological or bibliographic identity. Never
+// re-add the historical wording alongside the authenticated successor.
+const noveltySuccessors = new Set();
+if (auditSha256 === EXPECTED_PRODUCTION_AUDIT_SHA256) {
+  const raw = fs.readFileSync(path.join(ROOT, 'data/source_audits/c-novelty3-original-2026-12-25.json'));
+  if (crypto.createHash('sha256').update(raw).digest('hex') !== '2c2304888d77e542178a6ad21d2254dbe1fe2695c084508931c29f1fa832c980') throw new Error('Historical novelty ledger changed');
+  const candidates = JSON.parse(raw).changes.filter(z => z.id === 'note-tamamushi-10064-ecology-bcc136d132ec');
+  if (candidates.length !== 1) throw new Error('Historical novelty ledger count mismatch');
+  const {before, after, id} = candidates[0];
+  const action = auditRows.find(a => a.audit_id === 'BUP-054A');
+  if (!action || action.action !== 'add_note' || action.insect_id !== before.insect_id ||
+      action.note_type !== before.note_type || action.reference !== before.reference ||
+      action.approved_value !== before.content || action.note_page !== before.page ||
+      action.note_year !== before.year) throw new Error('Historical novelty predecessor mismatch');
+  const found = notesCsv.rows.filter(({row}) => row[noteIndex.record_id] === id);
+  const exact = (row, record) => notesCsv.header.length === Object.keys(record).length &&
+    notesCsv.header.every((key,i) => row[i] === record[key]);
+  if (found.length > 1) throw new Error('Duplicate historical novelty successor');
+  if (found.length === 0 && notesCsv.rows.some(({row}) => row[noteIndex.insect_id] === after.insect_id && row[noteIndex.note_type] === after.note_type && row[noteIndex.reference] === after.reference && row[noteIndex.content] === after.content)) throw new Error('Incomplete or unexpected historical novelty successor');
+  if (found.length === 1) {
+    if (exact(found[0].row, after)) {
+      const sameSource = notesCsv.rows.filter(({row}) =>
+        row[noteIndex.insect_id] === after.insect_id &&
+        row[noteIndex.note_type] === after.note_type &&
+        row[noteIndex.reference] === after.reference &&
+        [before.content,after.content].includes(row[noteIndex.content]));
+      if (sameSource.length !== 1) throw new Error('Duplicate historical novelty successor');
+      noveltySuccessors.add(action.audit_id);
+    } else if (!exact(found[0].row,before)) throw new Error('Incomplete or unexpected historical novelty successor');
+  }
+}
+
+
 for (const audit of auditRows.filter((row) => row.entity === 'general_note')) {
   const action = audit.action.trim();
   const insectId = audit.insect_id || '';
@@ -441,6 +475,8 @@ for (const audit of auditRows.filter((row) => row.entity === 'general_note')) {
   const reference = audit.reference || '';
   const before = audit.match_content || '';
   const after = audit.approved_value || '';
+
+  if (noveltySuccessors.has(audit.audit_id)) continue;
 
   if (hasReviewedRevision && revisedEcologyIds.has(insectId) && noteType === '生態情報'
     && (action === 'replace_note_content' || action === 'add_note')) continue;

@@ -1,0 +1,298 @@
+{
+  "scope": "Original source historical novelty limited to publication time: three exact, independent images p135,133,138; existing pages retained.",
+  "rows": [
+    {
+      "id": "note-tamamushi-10078-ecology-aa68a35af209",
+      "before": {
+        "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+        "insect_id": "species-10078",
+        "note_type": "生態情報",
+        "content": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。日本産ナガタマムシ属では唯一の特異的な生態が知られている。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "138",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+        "insect_id": "species-10078",
+        "note_type": "生態情報",
+        "content": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。同図鑑刊行時点では、日本産ナガタマムシ属で唯一の特異的な生態とされている。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "138",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-16.jpg",
+          "sha256": "05b671326f07914a4e3d9801764ad952a6c2001e2a3db049ba11502e63ac3068"
+        }
+      ],
+      "source_page": "138",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+        "current": {
+          "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+          "insect_id": "species-10078",
+          "note_type": "生態情報",
+          "content": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。日本産ナガタマムシ属では唯一の特異的な生態が知られている。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "138",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-16.jpg",
+        "page": "138",
+        "sha256": "05b671326f07914a4e3d9801764ad952a6c2001e2a3db049ba11502e63ac3068",
+        "disposition": "時点限定候補",
+        "after": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。同図鑑刊行時点では、日本産ナガタマムシ属で唯一の特異的な生態とされている。"
+      }
+    },
+    {
+      "id": "note-900343",
+      "before": {
+        "record_id": "note-900343",
+        "insect_id": "species-3549",
+        "note_type": "生態情報",
+        "content": "西表島で1980年10月14日に得られた1♂が国内唯一の記録。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "135",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900343",
+        "insect_id": "species-3549",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では、西表島で1980年10月14日に得られた1♂が国内唯一の記録。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "135",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-013.jpg",
+          "sha256": "702e014612c4ea5d1f0626e547582b961fb022096c36095327f1f8be1523435c"
+        }
+      ],
+      "source_page": "135",
+      "source_evidence": {
+        "record_id": "note-900343",
+        "current": {
+          "record_id": "note-900343",
+          "insect_id": "species-3549",
+          "note_type": "生態情報",
+          "content": "西表島で1980年10月14日に得られた1♂が国内唯一の記録。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "135",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-013.jpg",
+        "page": "135",
+        "sha256": "702e014612c4ea5d1f0626e547582b961fb022096c36095327f1f8be1523435c",
+        "disposition": "時点限定候補",
+        "after": "同図鑑刊行時点では、西表島で1980年10月14日に得られた1♂が国内唯一の記録。"
+      }
+    },
+    {
+      "id": "note-tamamushi-10064-ecology-bcc136d132ec",
+      "before": {
+        "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+        "insect_id": "species-10064",
+        "note_type": "生態情報",
+        "content": "原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+        "insect_id": "species-10064",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では、原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "133",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-13.jpg",
+          "sha256": "4889f745ca933047ee6abae8d1d3693474f43d951c6fade61376453d37aff8b8"
+        }
+      ],
+      "source_page": "133",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+        "current": {
+          "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+          "insect_id": "species-10064",
+          "note_type": "生態情報",
+          "content": "原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-13.jpg",
+        "page": "133",
+        "sha256": "4889f745ca933047ee6abae8d1d3693474f43d951c6fade61376453d37aff8b8",
+        "disposition": "時点限定候補",
+        "after": "同図鑑刊行時点では、原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。"
+      }
+    }
+  ],
+  "note_sha": "8e54f90fe3f8f8a13050ade420819e2311090e9c1f02165101f019eb25baeb07",
+  "before_sha256": "8e54f90fe3f8f8a13050ade420819e2311090e9c1f02165101f019eb25baeb07",
+  "after_sha256": "b6dc01f7715ae42dffb1ed138d1f07d7e5b83e1c337c4c3087622edb15547d28",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "id": "note-tamamushi-10078-ecology-aa68a35af209",
+      "before": {
+        "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+        "insect_id": "species-10078",
+        "note_type": "生態情報",
+        "content": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。日本産ナガタマムシ属では唯一の特異的な生態が知られている。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "138",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+        "insect_id": "species-10078",
+        "note_type": "生態情報",
+        "content": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。同図鑑刊行時点では、日本産ナガタマムシ属で唯一の特異的な生態とされている。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "138",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-16.jpg",
+          "sha256": "05b671326f07914a4e3d9801764ad952a6c2001e2a3db049ba11502e63ac3068"
+        }
+      ],
+      "source_page": "138",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+        "current": {
+          "record_id": "note-tamamushi-10078-ecology-aa68a35af209",
+          "insect_id": "species-10078",
+          "note_type": "生態情報",
+          "content": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。日本産ナガタマムシ属では唯一の特異的な生態が知られている。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "138",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-16.jpg",
+        "page": "138",
+        "sha256": "05b671326f07914a4e3d9801764ad952a6c2001e2a3db049ba11502e63ac3068",
+        "disposition": "時点限定候補",
+        "after": "新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。同図鑑刊行時点では、日本産ナガタマムシ属で唯一の特異的な生態とされている。"
+      },
+      "beforeRaw": "note-tamamushi-10078-ecology-aa68a35af209,species-10078,生態情報,新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。日本産ナガタマムシ属では唯一の特異的な生態が知られている。,日本産タマムシ大図鑑,138,\r\n",
+      "afterRaw": "note-tamamushi-10078-ecology-aa68a35af209,species-10078,生態情報,新成虫は秋に羽化脱出してエノキの生葉を後食し、樹皮下などで野外越冬をする。越冬後、4〜5月にエノキやケヤキなどのひこばえやそだに集まる。同図鑑刊行時点では、日本産ナガタマムシ属で唯一の特異的な生態とされている。,日本産タマムシ大図鑑,138,\r\n",
+      "original_line_index": 235
+    },
+    {
+      "id": "note-900343",
+      "before": {
+        "record_id": "note-900343",
+        "insect_id": "species-3549",
+        "note_type": "生態情報",
+        "content": "西表島で1980年10月14日に得られた1♂が国内唯一の記録。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "135",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900343",
+        "insect_id": "species-3549",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では、西表島で1980年10月14日に得られた1♂が国内唯一の記録。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "135",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/cI/p-013.jpg",
+          "sha256": "702e014612c4ea5d1f0626e547582b961fb022096c36095327f1f8be1523435c"
+        }
+      ],
+      "source_page": "135",
+      "source_evidence": {
+        "record_id": "note-900343",
+        "current": {
+          "record_id": "note-900343",
+          "insect_id": "species-3549",
+          "note_type": "生態情報",
+          "content": "西表島で1980年10月14日に得られた1♂が国内唯一の記録。",
+          "reference": "日本産蛾類標準図鑑1",
+          "page": "135",
+          "year": ""
+        },
+        "source_image": "/tmp/cI/p-013.jpg",
+        "page": "135",
+        "sha256": "702e014612c4ea5d1f0626e547582b961fb022096c36095327f1f8be1523435c",
+        "disposition": "時点限定候補",
+        "after": "同図鑑刊行時点では、西表島で1980年10月14日に得られた1♂が国内唯一の記録。"
+      },
+      "beforeRaw": "note-900343,species-3549,生態情報,西表島で1980年10月14日に得られた1♂が国内唯一の記録。,日本産蛾類標準図鑑1,135,\r\n",
+      "afterRaw": "note-900343,species-3549,生態情報,同図鑑刊行時点では、西表島で1980年10月14日に得られた1♂が国内唯一の記録。,日本産蛾類標準図鑑1,135,\r\n",
+      "original_line_index": 1617
+    },
+    {
+      "id": "note-tamamushi-10064-ecology-bcc136d132ec",
+      "before": {
+        "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+        "insect_id": "species-10064",
+        "note_type": "生態情報",
+        "content": "原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+        "insect_id": "species-10064",
+        "note_type": "生態情報",
+        "content": "同図鑑刊行時点では、原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "133",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/tama-13.jpg",
+          "sha256": "4889f745ca933047ee6abae8d1d3693474f43d951c6fade61376453d37aff8b8"
+        }
+      ],
+      "source_page": "133",
+      "source_evidence": {
+        "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+        "current": {
+          "record_id": "note-tamamushi-10064-ecology-bcc136d132ec",
+          "insect_id": "species-10064",
+          "note_type": "生態情報",
+          "content": "原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "source_image": "/tmp/atlas07_c/tama-13.jpg",
+        "page": "133",
+        "sha256": "4889f745ca933047ee6abae8d1d3693474f43d951c6fade61376453d37aff8b8",
+        "disposition": "時点限定候補",
+        "after": "同図鑑刊行時点では、原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。"
+      },
+      "beforeRaw": "note-tamamushi-10064-ecology-bcc136d132ec,species-10064,生態情報,原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-10064-ecology-bcc136d132ec,species-10064,生態情報,同図鑑刊行時点では、原産地の石垣島オモト岳で5月に採集された1雄個体が唯一の記録である。,日本産タマムシ大図鑑,133,\r\n",
+      "original_line_index": 7258
+    }
+  ],
+  "retained": []
+}

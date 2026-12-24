@@ -308,6 +308,20 @@ test('Tamamushi replay rejects partially changed revisions, including old add_no
     assert.notEqual(result.status, 0);
     assert.match(result.stderr, /Incomplete or unexpected Tamamushi ecology revision/);
   }
+  // The later historical scope successor has its exact source wording and
+  // page; reject all field changes and duplicate historical content without writes.
+  const novelty = notes.find(r => r.record_id === 'note-tamamushi-10064-ecology-bcc136d132ec');
+  assert.ok(novelty);
+  const noveltyFixture = JSON.parse(fs.readFileSync(path.join(ROOT,'data/source_audits/c-novelty3-original-2026-12-25.json')));
+  const noveltyChange = noveltyFixture.changes.find(c=>c.id===novelty.record_id);
+  assert.deepEqual(novelty,noveltyChange.after);
+  for (const key of Object.keys(novelty)) {
+    const result = trial(notes.map(r => r===novelty ? {...r,[key]:r[key]+'-tamper'} : r));
+    assert.notEqual(result.status,0);
+    assert.match(result.stderr,/Incomplete or unexpected historical novelty successor/);
+  }
+  const duplicate = trial([...notes,{...noveltyChange.before,record_id:'historic-novelty-duplicate'}]);
+  assert.notEqual(duplicate.status,0);assert.match(duplicate.stderr,/Duplicate historical novelty successor/);
   // A replay of the unmodified July approvals is still a no-op.
   const july = parse(auditPath);
   const restored = notes.map((row) => {
