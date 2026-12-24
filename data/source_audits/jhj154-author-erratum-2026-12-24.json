@@ -1,0 +1,95 @@
+{
+  "scope": "One false host link archived after direct author correction; one correct same-event host updated, both source pages and original raw verified. Distinct other-source relationship retained.",
+  "before_host_csv_sha256": "a62d09d27b9a75c1b498225fd453ffc3137f0ee17f2861813fb4fc11ba98bb4f",
+  "after_host_csv_sha256": "bc57a255d320c4c1c58d587153b6f151bcd8343401d6157791b9157965b3284b",
+  "before_count": 22052,
+  "after_count": 22051,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-905981",
+        "insect_id": "species-6021",
+        "plant_name": "ナガボノワレモコウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-131-ogi-1985a p. 83",
+        "notes": "ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認"
+      },
+      "original_text": "hostplant-905981,species-6021,ナガボノワレモコウ,バラ科,,,,ga-tsushin-131-ogi-1985a p. 83,ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認\r\n",
+      "original_line_index": 10993,
+      "successor_id": "hostplant-913308"
+    }
+  ],
+  "changed": [
+    {
+      "before": {
+        "record_id": "hostplant-913308",
+        "insect_id": "species-6021",
+        "plant_name": "ホザキシモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-131-ogi-1985a p. 83",
+        "notes": "ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認"
+      },
+      "after": {
+        "record_id": "hostplant-913308",
+        "insect_id": "species-6021",
+        "plant_name": "ホザキシモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-131-ogi-1985a p. 83; ga-tsushin-154-ogi-lithomoia-1989 p. 60",
+        "notes": "1984年6月18日、北海道苫小牧市柏原でホザキシモツケの枝上・葉上から幼虫8頭を採集し、飼育により9月10〜15日に雄4頭・雌1頭が羽化した / 1985年（蛾類通信131:83）の学名 Sanguisorba tenuifolia は誤記で、著者が1989年（蛾類通信154:60）に Spiraea pinnatifidum（原典綴り）と訂正 / 食草名はホザキシモツケ"
+      },
+      "beforeRaw": "hostplant-913308,species-6021,ホザキシモツケ,バラ科,,,,ga-tsushin-131-ogi-1985a p. 83,ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認\r\n",
+      "afterRaw": "hostplant-913308,species-6021,ホザキシモツケ,バラ科,野外（国内）,,幼虫,ga-tsushin-131-ogi-1985a p. 83; ga-tsushin-154-ogi-lithomoia-1989 p. 60,1984年6月18日、北海道苫小牧市柏原でホザキシモツケの枝上・葉上から幼虫8頭を採集し、飼育により9月10〜15日に雄4頭・雌1頭が羽化した / 1985年（蛾類通信131:83）の学名 Sanguisorba tenuifolia は誤記で、著者が1989年（蛾類通信154:60）に Spiraea pinnatifidum（原典綴り）と訂正 / 食草名はホザキシモツケ\r\n",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "reference",
+        "notes"
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "record-007776",
+      "insect_id": "species-6021",
+      "plant_name": "ホザキシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "国内",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": "ヨーロッパでは各種の樹種を食す"
+    },
+    {
+      "record_id": "hostplant-913359",
+      "insect_id": "species-6021",
+      "plant_name": "ホロムイイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "ga-tsushin-154-ogi-lithomoia-1989",
+      "notes": "ホロムイイチゴ（Rubus chamaemorus、バラ科）を食草として確認"
+    }
+  ],
+  "source_images": [
+    {
+      "page": "1985:83",
+      "url": "https://publ.moth.jp/tsushin/101-150/jhj131.pdf#page=3",
+      "sha256": "2d3eb23a93d09b807010d6c4a15abd58ccc5ef611cccb178f7ac2d9e8238967e"
+    },
+    {
+      "page": "1989:60",
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=12",
+      "sha256": "e9f5dc2b3064240cb5bc42407ffc7b0e01c5385f68089d4e7107f7792ffc9ab9"
+    }
+  ]
+}

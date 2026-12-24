@@ -1,3 +1,4 @@
+import {jhj154Fixture} from './helpers/jhj154-erratum-successor.mjs';
 import {projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {projectCondition4Row} from './helpers/condition4-successor.mjs';
@@ -63,6 +64,18 @@ const actinotiaSuccessor = {
 };
 const actinotiaSuccessorFields = ['observation_type','life_stage','notes'];
 function projectSuccessor(actual, predecessorAfter) {
+  const erratumArchived=jhj154Fixture.archived[0].retired;
+  const erratumChanged=jhj154Fixture.changed[0];
+  if(predecessorAfter.record_id===erratumArchived.record_id){
+    assert.equal(actual,undefined,'false original host must not return');
+    assert.deepEqual(predecessorAfter,erratumArchived);
+    return erratumArchived;
+  }
+  if(predecessorAfter.record_id===erratumChanged.before.record_id){
+    assert.deepEqual(actual,erratumChanged.after);
+    assert.deepEqual(predecessorAfter,erratumChanged.before);
+    return erratumChanged.before;
+  }
   actual=projectCondition4Row(actual,predecessorAfter,'citation127');
   actual=projectPreyResidual9(actual,predecessorAfter,'citation127');
   if (predecessorAfter.record_id === actinotiaSuccessor.before.record_id) {
@@ -118,6 +131,13 @@ test('each single reverted citation is rejected',()=>{
   const indices=new Map(rows.map((row,i)=>[row.record_id,i]));
   for(const {before,after} of changes){
     const i=indices.get(after.record_id), saved=rows[i];
+    if(i===undefined){
+      assert.equal(after.record_id,jhj154Fixture.archived[0].retired.record_id);
+      rows.push(before);
+      assert.throws(()=>verify(rows),undefined,after.record_id);
+      rows.pop();
+      continue;
+    }
     rows[i]=before;
     assert.throws(()=>verify(rows),undefined,after.record_id);
     rows[i]=saved;

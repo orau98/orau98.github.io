@@ -1,3 +1,4 @@
+import {jhj154Fixture} from './helpers/jhj154-erratum-successor.mjs';
 import {butterfly27Fixture} from './helpers/butterfly27-single-successor.mjs';
 import {projectJhj40Predecessor,jhj40Fixture} from './helpers/jhj40-successor.mjs';
 import {jhj16Fixture,projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
@@ -216,7 +217,16 @@ test('all retained normalized host records preserve source metadata instead of f
     assert.ok(records.has(c.retained.record_id));
     assert.equal(c.retired.notes,c.retained.notes);
   }
-  const archivedBlankCount=archived.changes.length;
+  const erratumArchived=jhj154Fixture.archived[0].retired;
+  const erratumChanged=jhj154Fixture.changed[0];
+  assert.equal(erratumArchived.observation_type,'');
+  assert.equal(erratumChanged.before.observation_type,'');
+  assert.ok(!records.has(erratumArchived.record_id)&&!byId.has(erratumArchived.record_id));
+  assert.equal(erratumChanged.after.observation_type,'野外（国内）');
+  assert.deepEqual(byId.get(erratumChanged.after.record_id),erratumChanged.after);
+  assert.ok(records.has(erratumChanged.after.record_id)&&!corrected.has(erratumChanged.after.record_id));
+  corrected.add(erratumChanged.after.record_id);
+  const archivedBlankCount=archived.changes.length+1;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');

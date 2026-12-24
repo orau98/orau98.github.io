@@ -10991,7 +10991,6 @@ hostplant-905972,species-5782,ツゲ,ツゲ科,,,,船越進太郎 (1984),食草�
 hostplant-905973,species-5398,アベマキ,ブナ科,,,,伊藤国彦 (1984),アベマキ（Quercus variabilis）を食草として確認、羽化成功
 hostplant-905975,species-1679,ブナ,ブナ科,,,,ga-tsushin-129-togashi-1984 p. 59,ブナ（Fagus crenata）を食草として確認 / これまで本種の食草記録はなかった
 hostplant-905979,species-0852,コナラ,ブナ科,,,,藤沢勝利 (1985),コナラ（Quercus serrata）、ミズナラ（Quercus mongolica）を食草として確認
-hostplant-905981,species-6021,ナガボノワレモコウ,バラ科,,,,ga-tsushin-131-ogi-1985a p. 83,ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認
 hostplant-905982,species-3790,フジマメ,マメ科,野外（国内）,葉,幼虫,大野正男 (1985),フジマメ（Dolichos lablab、マメ科）を食草として確認
 hostplant-905983,species-5224,ハクウンボク,エゴノキ科,,,,ga-tsushin-131-p93-sugi,ハクウンボク（Styrax obassia、エゴノキ科）を食草として確認
 hostplant-905984,species-5298,オニウシノケグサ,イネ科,,,,ga-tsushin-132-ogi-1985b p. 97,オニウシノケグサ（イネ科）、カワラスゲ（カヤツリグサ科）を食草として確認
@@ -14501,7 +14500,7 @@ hostplant-913304,species-5783,ブナ,ブナ科,,,,ga-tsushin-129-togashi-1984 p.
 hostplant-913305,species-1566,クロミノニシゴリ,ハイノキ科,,,,ga-tsushin-129-p62-watanabe,クロミノニシゴリ（Symplocos paniculata、ハイノキ科）を食草として確認
 hostplant-913306,species-5905,オオイタドリ,タデ科,,,,ga-tsushin-130-ogi-1985a p. 68,オオイタドリ（Polygonum weyrichii Fr. Schmidt）を食草として確認
 hostplant-913307,species-4274,イタヤカエデ,ムクロジ科,,,,矢崎克己 (1985),イタヤカエデ（Acer Mono Maxim.）を食草として確認（従来チビヒメナミシャクの食草とされていた記録を訂正）
-hostplant-913308,species-6021,ホザキシモツケ,バラ科,,,,ga-tsushin-131-ogi-1985a p. 83,ホザキシモツケ（バラ科Sanguisorba tenuifolia）を食草として確認
+hostplant-913308,species-6021,ホザキシモツケ,バラ科,野外（国内）,,幼虫,ga-tsushin-131-ogi-1985a p. 83; ga-tsushin-154-ogi-lithomoia-1989 p. 60,1984年6月18日、北海道苫小牧市柏原でホザキシモツケの枝上・葉上から幼虫8頭を採集し、飼育により9月10〜15日に雄4頭・雌1頭が羽化した / 1985年（蛾類通信131:83）の学名 Sanguisorba tenuifolia は誤記で、著者が1989年（蛾類通信154:60）に Spiraea pinnatifidum（原典綴り）と訂正 / 食草名はホザキシモツケ
 hostplant-913309,species-5299,ビロードスゲ,カヤツリグサ科,,,,ga-tsushin-132-ogi-1985b p. 98,ビロードスゲ、アゼスゲ（カヤツリグサ科）、オニウシノケグサ（イネ科）を食草として確認
 hostplant-913310,species-5608,ガンコウラン,ツツジ科,飼育（国内）,,幼虫,"保田信紀,渡辺康之 (1985)",大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食
 hostplant-913311,species-5608,コケモモ,ツツジ科,飼育（国内）,,幼虫,"保田信紀,渡辺康之 (1985)",大雪山から持ち帰った雌の卵から孵化した幼虫を飼育 / ガンコウラン、クロマメノキ、コケモモを摂食して成長し、特にガンコウランを好食
