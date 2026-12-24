@@ -1,0 +1,168 @@
+{
+  "before_sha256": "4ea3d10a620e407711da1c2b9f508f46f04a03c4ee494addf96203dc633002ba",
+  "after_sha256": "96774182dc013f43f9cefe6cd9ee368667432ffefaae0c234d097656138103c2",
+  "before_count": 21998,
+  "after_count": 21999,
+  "additions": [
+    {
+      "candidate": {
+        "record_id": "host-takei1916-lineatipes-001",
+        "insect_id": "species-H275",
+        "plant_name": "オトコヨウゾメ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫・成虫",
+        "reference": "takei-1916-galerucella-lineatipes pp. 255-256",
+        "notes": "原記載の表記 Galerucella lineatipes Mats. (n. sp.)、クロスヂアシハムシ（新稱）、オトコヨウヅメ Viburnum phlebotrichum / 幼虫は4月下旬頃孵化後に葉を食害し、成虫も7～8月に現れて同植物の葉を食害すると記載（武井1916 pp.255–256）"
+      },
+      "candidateRaw": "host-takei1916-lineatipes-001,species-H275,オトコヨウゾメ,ガマズミ科,文献,葉,幼虫・成虫,takei-1916-galerucella-lineatipes pp. 255-256,原記載の表記 Galerucella lineatipes Mats. (n. sp.)、クロスヂアシハムシ（新稱）、オトコヨウヅメ Viburnum phlebotrichum / 幼虫は4月下旬頃孵化後に葉を食害し、成虫も7～8月に現れて同植物の葉を食害すると記載（武井1916 pp.255–256）\r\n",
+      "retainedSameTaxon": [
+        {
+          "record_id": "hostplant-006705",
+          "insect_id": "species-H275",
+          "plant_name": "サンゴジュ",
+          "plant_family": "ガマズミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫・成虫",
+          "reference": "ハムシハンドブック",
+          "notes": "真梶ら（1987，応動昆31:395–397）は野外サンゴジュ新葉の幼虫による食害を調査した / 成虫の成熟葉摂食は真梶ら（1978，応動昆22:281–283）の飼育試験でも確認されている / 旧学名Pyrrhalta humeralis"
+        },
+        {
+          "record_id": "hostplant-006706",
+          "insect_id": "species-H275",
+          "plant_name": "ガマズミ類",
+          "plant_family": "ガマズミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006707",
+          "insect_id": "species-H275",
+          "plant_name": "ゴマギ",
+          "plant_family": "ガマズミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "成虫",
+          "reference": "ハムシハンドブック",
+          "notes": ""
+        }
+      ],
+      "source_images": [
+        {
+          "page": 254,
+          "url": "https://archive.org/download/insectworld201916gifu/page/n323.jpg",
+          "sha256": "34c773f1e5fef5840481a44a486a93eff834beb956392bc07de52ee1d85838d5"
+        },
+        {
+          "page": 255,
+          "url": "https://archive.org/download/insectworld201916gifu/page/n324.jpg",
+          "sha256": "e2c3a32666e22ecefc61eea38ee6d936d9df689750953f8ac7e635ec2a55c64d"
+        },
+        {
+          "page": 256,
+          "url": "https://archive.org/download/insectworld201916gifu/page/n325.jpg",
+          "sha256": "4d1a04aad5b9467a09d6cf4a12ce60f7cf87d575b5e8f966b50082f34105e7d1"
+        }
+      ]
+    }
+  ],
+  "protected_taxa": [
+    {
+      "insect_id": "species-H275",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Galerucini",
+      "tribe_jp": "",
+      "genus": "Pyrrhalta",
+      "subgenus": "",
+      "species": "lineatipes",
+      "subspecies": "",
+      "author": "(Takei)",
+      "year": "1916",
+      "japanese_name": "サンゴジュハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Pyrrhalta lineatipes (Takei, 1916)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    {
+      "insect_id": "species-H887",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Galerucini",
+      "tribe_jp": "",
+      "genus": "Pyrrhalta",
+      "subgenus": "",
+      "species": "humeralis",
+      "subspecies": "",
+      "author": "(Chen)",
+      "year": "1942",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Pyrrhalta humeralis (Chen, 1942)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+    }
+  ],
+  "protected_profiles": [
+    {
+      "profile_id": "plant-profile-004831",
+      "plant_name": "オトコヨウゾメ",
+      "scientific_name": "Viburnum phlebotrichum",
+      "family": "ガマズミ科",
+      "family_latin": "VIBURNACEAE",
+      "genus_jp": "ガマズミ属",
+      "genus_scientific": "Viburnum",
+      "habit": "落葉低木",
+      "height": "1-3m",
+      "flower_period": "4月下旬～6月",
+      "distribution": "本州・四国・九州。日本海側には分布しない",
+      "habitat": "本州・四国・九州の温帯林や林縁に生える",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "618",
+      "source": "日本の野生植物 第2巻",
+      "page": "310",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    }
+  ],
+  "bibliography": {
+    "key": "takei-1916-galerucella-lineatipes",
+    "type": "article",
+    "title": "余の採集に係る新種に就きて（承前）",
+    "authors": [
+      "武井武一"
+    ],
+    "year": "1916",
+    "journal": "昆蟲世界",
+    "volume": "20",
+    "issue": "226",
+    "pages": "254-256",
+    "url": "https://archive.org/download/insectworld201916gifu/page/n323.jpg",
+    "pageLinks": {
+      "p. 254": "https://archive.org/download/insectworld201916gifu/page/n323.jpg",
+      "p. 255": "https://archive.org/download/insectworld201916gifu/page/n324.jpg",
+      "p. 256": "https://archive.org/download/insectworld201916gifu/page/n325.jpg",
+      "pp. 255-256": "https://archive.org/download/insectworld201916gifu/page/n324.jpg"
+    }
+  },
+  "bib_before_sha256": "818cf66406702add31614c58669b333fd7153458956c4ec1f06fcc7b3a20e0da",
+  "bib_after_sha256": "0b1ec76456ac1fbce4016aea958aed948fb1d0513ce805685a448d910087279b",
+  "scope": "One new source association only. Current canonical H275 (Takei,1916) retained despite original printed Mats. and Japanese クロスヂアシハムシ, modern primary type revision DOI10.3897/zookeys.1039.64740 supplies exact concept bridge. Preserve historical original name spelling オトコヨウヅメ in note. No assumption of locality or field category, no species rank/name edits. Source pageLinks and exact bibliographic fields need repository schema verification before implementation.",
+  "source_verified": "Family and root independently direct-original visual p254–256; matching SHA confirmed. D exact current row/plant profile duplicate anti-join and schema/URL resolution guards. Awaiting official Bamboo13 parent pin, no mutation."
+}

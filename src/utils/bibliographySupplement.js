@@ -1,6 +1,26 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "takei-1916-galerucella-lineatipes",
+    "type": "article",
+    "title": "余の採集に係る新種に就きて（承前）",
+    "authors": [
+      "武井武一"
+    ],
+    "year": "1916",
+    "journal": "昆蟲世界",
+    "volume": "20",
+    "issue": "226",
+    "pages": "254-256",
+    "url": "https://archive.org/download/insectworld201916gifu/page/n323.jpg",
+    "pageLinks": {
+      "p. 254": "https://archive.org/download/insectworld201916gifu/page/n323.jpg",
+      "p. 255": "https://archive.org/download/insectworld201916gifu/page/n324.jpg",
+      "p. 256": "https://archive.org/download/insectworld201916gifu/page/n325.jpg",
+      "pp. 255-256": "https://archive.org/download/insectworld201916gifu/page/n324.jpg"
+    }
+  },
+  {
     "key": "tomura-2026-tokushima-moths-1",
     "type": "article",
     "title": "徳島県で採集された蛾類 I",
