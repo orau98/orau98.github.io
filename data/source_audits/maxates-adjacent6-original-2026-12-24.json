@@ -1,0 +1,560 @@
+{
+  "source": "日本産蛾類標準図鑑I pp214,216",
+  "source_images": {
+    "/tmp/cI/p-053.jpg": "d7cdab6ce8d6d967cce805f90d4717844cd24c0093703e41c598165b1776f2b2",
+    "/tmp/cI/p-054.jpg": "c648e358f59d4058aa37b885233425ef6fa8aea1a56d122bc763b5bdfaa816a0"
+  },
+  "archive": [
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0936",
+        "insect_id": "species-3935",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0936,species-3935,クリ,ブナ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 12038
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0937",
+        "insect_id": "species-3935",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0937,species-3935,アラカシ,ブナ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 12039
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0938",
+        "insect_id": "species-3935",
+        "plant_name": "シラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0938,species-3935,シラカシ,ブナ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 12040
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0939",
+        "insect_id": "species-3935",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0939,species-3935,ウバメガシ,ブナ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 12041
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0940",
+        "insect_id": "species-3935",
+        "plant_name": "ウンシュウミカン",
+        "plant_family": "ミカン科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0940,species-3935,ウンシュウミカン,ミカン科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 12042
+    },
+    {
+      "before": {
+        "record_id": "hostplant-B1B6-0941",
+        "insect_id": "species-3940",
+        "plant_name": "イタジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-B1B6-0941,species-3940,イタジイ,ブナ科,文献,,,日本産蛾類標準図鑑1,\r\n",
+      "original_line_index": 12043
+    }
+  ],
+  "changes": [],
+  "retained": [
+    {
+      "record_id": "hostplant-001312",
+      "insect_id": "species-3935",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001313",
+      "insect_id": "species-3935",
+      "plant_name": "ナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001317",
+      "insect_id": "species-3939",
+      "plant_name": "イタジイ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001318",
+      "insect_id": "species-3940",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001319",
+      "insect_id": "species-3940",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001320",
+      "insect_id": "species-3940",
+      "plant_name": "シラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001321",
+      "insect_id": "species-3940",
+      "plant_name": "ウバメガシ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903455",
+      "insect_id": "species-3940",
+      "plant_name": "ツワブキ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903456",
+      "insect_id": "species-3940",
+      "plant_name": "セイタカアワダチソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903457",
+      "insect_id": "species-3940",
+      "plant_name": "ヒヨドリバナ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903458",
+      "insect_id": "species-3940",
+      "plant_name": "ネズミモチ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903459",
+      "insect_id": "species-3940",
+      "plant_name": "シャシャンボ",
+      "plant_family": "ツツジ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903460",
+      "insect_id": "species-3940",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-905895",
+      "insect_id": "species-3940",
+      "plant_name": "ウンシュウミカン",
+      "plant_family": "ミカン科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "行徳直巳 (1982)",
+      "notes": "新寄主植物として記録"
+    }
+  ],
+  "historical_guard_sha256": {
+    "japanese-standard-moth-guides-hostplant-integrity-2026-07-12.json": "627bc2a7d2c939fffc60fb442b6e0f8e4e8c0b63d09aa522f698fd082d2ab6f9"
+  },
+  "historical_rows": [
+    {
+      "row": {
+        "record_id": "hostplant-B1B6-0936",
+        "insect_id": "species-3935",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-B1B6-0936",
+        "insect_id": "species-3935",
+        "plant_name": "クリ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "ab444499acce85c248ae2bf565a17350f095d2972ca95ea4c868966db86868e6",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-B1B6-0937",
+        "insect_id": "species-3935",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-B1B6-0937",
+        "insect_id": "species-3935",
+        "plant_name": "アラカシ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "5984e46190d0ee87dcb7ea5fd6ab0ed3e218d04e2eb28bca10f468e2bd999c6f",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-B1B6-0938",
+        "insect_id": "species-3935",
+        "plant_name": "シラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-B1B6-0938",
+        "insect_id": "species-3935",
+        "plant_name": "シラカシ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "abfbcdc42c10eade0c3d8c3512efc8039b7a3dded7097647c5051c756428aa10",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-B1B6-0939",
+        "insect_id": "species-3935",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-B1B6-0939",
+        "insect_id": "species-3935",
+        "plant_name": "ウバメガシ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "4a155a4e72768ded87542ec2c1dab9c7e1954edd0571205c48eee716b56727ec",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-B1B6-0940",
+        "insect_id": "species-3935",
+        "plant_name": "ウンシュウミカン",
+        "plant_family": "ミカン科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-B1B6-0940",
+        "insect_id": "species-3935",
+        "plant_name": "ウンシュウミカン",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "5a505643dd7f9322334e0a9db93c0366bc9fafdb7603cf5eaae14efa506b6e00",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    },
+    {
+      "row": {
+        "record_id": "hostplant-B1B6-0941",
+        "insect_id": "species-3940",
+        "plant_name": "イタジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "coverage": {
+        "record_id": "hostplant-B1B6-0941",
+        "insect_id": "species-3940",
+        "plant_name": "イタジイ",
+        "reference": "日本産蛾類標準図鑑1",
+        "row_sha256": "7237d4337676f38dd22fa13e372a0c94e524da396f42254212cb10313ce451d9",
+        "review_decision": "screened_no_high_risk_flag",
+        "evidence_level": "structural_and_name_screen_only",
+        "action_audit_id": ""
+      }
+    }
+  ],
+  "resolution": "Source p214 M.albistrigata host クヌギ、ナラ類（以上ブナ科） only. p216 M.protrusa heading continues next column and explicitly lists クリ、アラカシ、シラカシ、ウバメガシ、ウンシュウミカン; these are not M.albistrigata. Previous M.versicauda explicitly イタジイ（ブナ科） at top left p216, not M.protrusa. Six sole exact source-false rows archived without transfer. Correct M.protrusa four same-book records and independent citrus source 行徳1982 retained; M.versicauda イタジイ retained; six adult flower records unchanged. M.albistrigata ナラ vs source ナラ類 separate scope hold. B and D direct image independent.",
+  "before_sha256": "0cfbb4e9b61cc688c7497b48b5a99eb5bcae39beef3d6a0ecfffa114cca5c558",
+  "after_sha256": "24cf5d84da9d18334fcf1c8d132d6bf01182b00d6378cf619fc3f743579f36c0",
+  "before_count": 21992,
+  "after_count": 21986,
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-001312",
+      "insect_id": "species-3935",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001313",
+      "insect_id": "species-3935",
+      "plant_name": "ナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001317",
+      "insect_id": "species-3939",
+      "plant_name": "イタジイ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001318",
+      "insect_id": "species-3940",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001319",
+      "insect_id": "species-3940",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001320",
+      "insect_id": "species-3940",
+      "plant_name": "シラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-001321",
+      "insect_id": "species-3940",
+      "plant_name": "ウバメガシ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903455",
+      "insect_id": "species-3940",
+      "plant_name": "ツワブキ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903456",
+      "insect_id": "species-3940",
+      "plant_name": "セイタカアワダチソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903457",
+      "insect_id": "species-3940",
+      "plant_name": "ヒヨドリバナ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903458",
+      "insect_id": "species-3940",
+      "plant_name": "ネズミモチ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903459",
+      "insect_id": "species-3940",
+      "plant_name": "シャシャンボ",
+      "plant_family": "ツツジ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-903460",
+      "insect_id": "species-3940",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-905895",
+      "insect_id": "species-3940",
+      "plant_name": "ウンシュウミカン",
+      "plant_family": "ミカン科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "行徳直巳 (1982)",
+      "notes": "新寄主植物として記録"
+    }
+  ]
+}
