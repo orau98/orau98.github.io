@@ -1,0 +1,95 @@
+{
+  "before_sha256": "149dc9d73fc0aa833c4d86d99ecedbacf62b9337813dd08b1df71e27a31613b4",
+  "after_sha256": "99952cfd37f2d5d348fbf5cf1c9bbd44e66c167174aa46a9381de9b5b931c31c",
+  "count": 10079,
+  "changes": [
+    {
+      "before": {
+        "insect_id": "species-20471",
+        "family": "Sphingidae",
+        "family_jp": "スズメガ科",
+        "subfamily": "Smerinthinae",
+        "subfamily_jp": "コスズメガ亜科",
+        "tribe": "Ambulycini",
+        "tribe_jp": "",
+        "genus": "Ambulyx",
+        "subgenus": "",
+        "species": "sericeipennis",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1875",
+        "japanese_name": "アジアホソバスズメ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ambulyx sericeipennis Butler, 1875",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-20471",
+        "family": "Sphingidae",
+        "family_jp": "スズメガ科",
+        "subfamily": "Smerinthinae",
+        "subfamily_jp": "ウチスズメ亜科",
+        "tribe": "Ambulycini",
+        "tribe_jp": "",
+        "genus": "Ambulyx",
+        "subgenus": "",
+        "species": "sericeipennis",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1875",
+        "japanese_name": "アジアホソバスズメ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Ambulyx sericeipennis Butler, 1875",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-20471,Sphingidae,スズメガ科,Smerinthinae,コスズメガ亜科,Ambulycini,,Ambulyx,,sericeipennis,,Butler,1875,アジアホソバスズメ,,,,\"Ambulyx sericeipennis Butler, 1875\",,,\r\n",
+      "afterRaw": "species-20471,Sphingidae,スズメガ科,Smerinthinae,ウチスズメ亜科,Ambulycini,,Ambulyx,,sericeipennis,,Butler,1875,アジアホソバスズメ,,,,\"Ambulyx sericeipennis Butler, 1875\",,,\r\n"
+    }
+  ],
+  "protected_links": {
+    "hostplants": [
+      {
+        "record_id": "host-B1B7-20251121002628-0423",
+        "insect_id": "species-20471",
+        "plant_name": "オニグルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      }
+    ],
+    "general_notes": [
+      {
+        "record_id": "note-1001784",
+        "insect_id": "species-20471",
+        "note_type": "出現時期",
+        "content": "3～9月",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      {
+        "record_id": "note-1003736",
+        "insect_id": "species-20471",
+        "note_type": "生態情報",
+        "content": "年2化と思われるが、北海道では年1化。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "329",
+        "year": ""
+      }
+    ]
+  },
+  "source": "Ikeda & Sakagami 2020 Kiberihamushi 43(2): Appendix p6. Original screenshot directly checked Smerinthinae ウチスズメ亜科 heading, Ambulycini tribe, no.12 Ambulyx sericeipennis Butler,1875",
+  "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol43_2/kiberihamushi_43_2_app.pdf#page=6",
+  "scope": "Japanese subfamily label only, no taxonomic status change. Other 19 Smerinthinae records exactly match source Japanese label."
+}
