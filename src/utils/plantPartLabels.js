@@ -2,6 +2,7 @@ export const getPlantPartLabel = (plantPart, isEnglish = false) => {
   if (!isEnglish) return plantPart;
   return ({
     葉: 'Leaf',
+    '葉柄・葉脈': 'Petiole and leaf veins',
     花: 'Flower',
     花蕾: 'Flower bud',
     実: 'Fruit',

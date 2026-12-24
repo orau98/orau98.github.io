@@ -19811,12 +19811,12 @@ hostplant-aphid-guide-a163-species-21230-02,species-21230,ソラマメ,マメ科
 hostplant-aphid-guide-a163-species-21230-03,species-21230,エンドウ,マメ科,文献,茎、種実の莢など,,日本原色アブラムシ図鑑,コロニーは大きい
 hostplant-aphid-guide-a163-species-21230-04,species-21230,ゲンゲ,マメ科,文献,茎、種実の莢など,,日本原色アブラムシ図鑑,コロニーは大きい
 hostplant-aphid-guide-a163-species-21230-05,species-21230,スズメノエンドウ,マメ科,文献,茎、種実の莢など,,日本原色アブラムシ図鑑,コロニーは大きい
-host-kamikiri-comprehensive-59f39131cf2e47,species-22988,オヒョウ,ニレ科,後食,葉・若枝,成虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-2c894b1caba82e,species-22988,シナノキ,アオイ科,後食,葉・若枝,成虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-90810160d5b0d3,species-22988,トチノキ,ムクロジ科,後食,葉・若枝,成虫,日本産カミキリムシ,
+host-kamikiri-comprehensive-59f39131cf2e47,species-22988,オヒョウ,ニレ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
+host-kamikiri-comprehensive-2c894b1caba82e,species-22988,シナノキ,アオイ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
+host-kamikiri-comprehensive-90810160d5b0d3,species-22988,トチノキ,ムクロジ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
 host-kamikiri-comprehensive-c6b5899098973a,species-22989,オヒョウ,ニレ科,後食,葉・若枝,成虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-9f6b199fbc1775,species-22989,シナノキ,アオイ科,後食,葉・若枝,成虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-774fe2641261cb,species-22989,トチノキ,ムクロジ科,後食,葉・若枝,成虫,日本産カミキリムシ,
+host-kamikiri-comprehensive-9f6b199fbc1775,species-22989,シナノキ,アオイ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
+host-kamikiri-comprehensive-774fe2641261cb,species-22989,トチノキ,ムクロジ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
 host-kamikiri-comprehensive-55e38d2496790e,species-22989,カラマツ,マツ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-5a1fd8b299d5d6,species-22989,オニグルミ,クルミ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-04fc4f7ad74505,species-22989,サワグルミ,クルミ科,文献,,幼虫,日本産カミキリムシ,

@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { kamikiriNoteHistory } from './lib/decemberNoteHistory.mjs';
 import fs from 'node:fs';
 import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
+import { priorEutetraphaAdultPartRows } from './lib/eutetraphaAdultPartSuccessors.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -149,6 +150,7 @@ function comprehensiveAuditState() {
   // No writes: reconstruct the historical identity only if the entire new
   // row matches the pinned source correction ledger.
   collections.insect=collections.insect.map(priorNextInsect);
+  collections.host=priorEutetraphaAdultPartRows(collections.host,Boolean(stage));
   const byKind = Object.fromEntries(Object.entries(collections).map(([kind, rows]) => [
     kind,
     new Map(rows.map((row) => [kind === 'insect' ? clean(row.insect_id) : clean(row.record_id), row])),
