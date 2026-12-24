@@ -44,7 +44,7 @@ import { splitJapaneseNameAliases } from './utils/insectNameAliases';
 import { buildPlantPath, getInsectSectionConfig } from './utils/siteTaxonomy';
 import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
 import ObservationMapSection from './components/ObservationMapSection';
-import { hostMapOptions } from './utils/inaturalist';
+import { hostMapOptions } from './utils/observationMapSubjects';
 import EnhancedHostPlantDisplay from './components/EnhancedHostPlantDisplay';
 import { isCollectionPlantRecord } from './utils/hostResource.js';
 import RelatedInsectsSection from './components/RelatedInsectsSection';

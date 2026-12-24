@@ -16,7 +16,7 @@ import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
 import SectionToggle from './components/SectionToggle';
 import useSectionDisclosure from './hooks/useSectionDisclosure';
-import { plantMapSubject } from './utils/inaturalist';
+import { plantMapSubject } from './utils/observationMapSubjects';
 import ReportIssueLinks from './components/ReportIssueLinks';
 import {
   EN_SITE_NAME,
