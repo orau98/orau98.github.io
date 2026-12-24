@@ -1,0 +1,459 @@
+{
+  "scope": "Six originally image-verified corrections in butterfly foodplant guide: three distinct plant name corrections, three same-source exact synonym duplicates archived. Existing distinct plant profiles and canonical routes retained. Technical formerly published typo イスビユ redirects only, not a botanical alias. Carex source exact ダイセツイワスゲ retained as existing canonical; current authoritative listed name タイセツイワスゲ noted, no profile/rank conflation.",
+  "source_images": [
+    {
+      "image": "/tmp/atlas07_c/butter-071.jpg",
+      "sha256": "83e3a529a569931358eb66552ebf41efbaa49f47f3f343cbdd060633c4ce56e4",
+      "evidence": "p139 ハマヤマトシジミ 幼虫食草イヌビユ"
+    },
+    {
+      "image": "/tmp/atlas07_c/butter-108.jpg",
+      "sha256": "cb2a43962782049b2dd10950981bce3e96e4cf1f952c68cf2da750df77e7259f",
+      "evidence": "p213 ヒョウモンチョウ 北海道南西部主食草エゾノシモツケソウ"
+    },
+    {
+      "image": "/tmp/atlas07_c/butter-120.jpg",
+      "sha256": "90f3eda61de9216b7309c2465ec61e87b2d8bc92b5aab9bd82dfccdd763c0cd9",
+      "evidence": "p237 イチモンジチョウ スイカズラ（別名ニンドウ）"
+    },
+    {
+      "image": "/tmp/atlas07_c/butter-137.jpg",
+      "sha256": "291ba8556f0edc5cb0338e192ed1148939677c670366de5138baa019fe21adbd",
+      "evidence": "p271 ウスイロコノマチョウ アシ"
+    },
+    {
+      "image": "/tmp/atlas07_c/butter-164.jpg",
+      "sha256": "7cf784c1a55c540e6305eba6afb0ef719c1ece1e59dfe0b76b53b669e1ce7437",
+      "evidence": "p324 イチモンジセセリ アシ（ヨシ）"
+    },
+    {
+      "image": "/tmp/atlas07_c/butter-127.jpg",
+      "sha256": "05cb89adc945d0ecc8c9f76c32341994780f04bff9dffb9738afa97503c112d9",
+      "evidence": "p250 ダイセツタカネヒカゲ ダイセツイワスゲ"
+    },
+    {
+      "image": "/tmp/atlas07d/Butter6/carex-env-7.jpg",
+      "sha256": "c031fc92cf408f043ce00a6ee9687ae2e7818c42a33083e2581aba71d849f70a",
+      "evidence": "環境省 知床国立公園指定植物リスト p7 #301 タイセツイワスゲ Carex stenantha var. taisetsuensis"
+    }
+  ],
+  "carex_source": {
+    "url": "https://www.env.go.jp/park/content/000127372.pdf#page=7",
+    "designation": "知床国立公園 指定植物リスト（336種）",
+    "printed_page": 7,
+    "row": 301,
+    "taxon": "Carex stenantha var. taisetsuensis",
+    "name": "タイセツイワスゲ"
+  },
+  "before_sha256": "f45749225994a204448ffc962e86fd5ea8e3885081f4f62dabfbadc7d0e4ead7",
+  "after_sha256": "e66133cbd9905627c626444dd9a481ce6835bc7f5ab95ecd07c372a8d9d8cf18",
+  "before_count": 22048,
+  "after_count": 22045,
+  "changed": [
+    {
+      "before": {
+        "record_id": "hostplant-005547",
+        "insect_id": "species-20263",
+        "plant_name": "イスビユ",
+        "plant_family": "ヒユ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005547",
+        "insect_id": "species-20263",
+        "plant_name": "イヌビユ",
+        "plant_family": "ヒユ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-005547,species-20263,イスビユ,ヒユ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "afterRaw": "hostplant-005547,species-20263,イヌビユ,ヒユ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "printed_page": 139,
+      "changedFields": [
+        "plant_name"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006057",
+        "insect_id": "species-20330",
+        "plant_name": "エゾノシロバナシモツケ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006057",
+        "insect_id": "species-20330",
+        "plant_name": "エゾノシモツケソウ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "beforeRaw": "hostplant-006057,species-20330,エゾノシロバナシモツケ,バラ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "afterRaw": "hostplant-006057,species-20330,エゾノシモツケソウ,バラ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "printed_page": 213,
+      "changedFields": [
+        "plant_name"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006160",
+        "insect_id": "species-20362",
+        "plant_name": "イワスゲ",
+        "plant_family": "カヤツリグサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006160",
+        "insect_id": "species-20362",
+        "plant_name": "ダイセツイワスゲ",
+        "plant_family": "カヤツリグサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "環境省「知床国立公園 指定植物リスト」7頁ではタイセツイワスゲ（Carex stenantha var. taisetsuensis）と表記"
+      },
+      "beforeRaw": "hostplant-006160,species-20362,イワスゲ,カヤツリグサ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "afterRaw": "hostplant-006160,species-20362,ダイセツイワスゲ,カヤツリグサ科,,,幼虫,日本産蝶類標準図鑑,環境省「知床国立公園 指定植物リスト」7頁ではタイセツイワスゲ（Carex stenantha var. taisetsuensis）と表記\r\n",
+      "printed_page": 250,
+      "changedFields": [
+        "plant_name",
+        "notes"
+      ]
+    }
+  ],
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-006139",
+        "insect_id": "species-20351",
+        "plant_name": "ニンドウ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "original_text": "hostplant-006139,species-20351,ニンドウ,スイカズラ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "original_line_index": 5824,
+      "retained": {
+        "record_id": "hostplant-006138",
+        "insect_id": "species-20351",
+        "plant_name": "スイカズラ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "printed_page": 237,
+      "reason": "同一原典の別名／表記ゆれによる重複。原典の主表記を保持し、既存canonicalに誘導するルートは変更しない。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-006209",
+        "insect_id": "species-20378",
+        "plant_name": "ヨシ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "original_text": "hostplant-006209,species-20378,ヨシ,イネ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "original_line_index": 5892,
+      "retained": {
+        "record_id": "hostplant-006205",
+        "insect_id": "species-20378",
+        "plant_name": "アシ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "printed_page": 271,
+      "reason": "同一原典の別名／表記ゆれによる重複。原典の主表記を保持し、既存canonicalに誘導するルートは変更しない。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909156",
+        "insect_id": "species-20432",
+        "plant_name": "ヨシ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "original_text": "hostplant-909156,species-20432,ヨシ,イネ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+      "original_line_index": 13081,
+      "retained": {
+        "record_id": "hostplant-909155",
+        "insect_id": "species-20432",
+        "plant_name": "アシ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "printed_page": 324,
+      "reason": "同一原典の別名／表記ゆれによる重複。原典の主表記を保持し、既存canonicalに誘導するルートは変更しない。"
+    }
+  ],
+  "retained_profiles": [
+    {
+      "profile_id": "plant-profile-003078",
+      "plant_name": "イヌビユ",
+      "scientific_name": "Amaranthus blitum",
+      "family": "ヒユ科",
+      "family_latin": "AMARANTHACEAE",
+      "genus_jp": "ヒユ属",
+      "genus_scientific": "Amaranthus",
+      "habit": "一年草",
+      "height": "",
+      "flower_period": "7～9月",
+      "distribution": "ユーラシア・北アフリカ・南北アメリカの各地に広がり、日本では北海道～琉球に見られる",
+      "habitat": "畑地や市街地に多い",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "199",
+      "source": "日本の野生植物 第2巻",
+      "page": "100",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-002288",
+      "plant_name": "エゾノシロバナシモツケ",
+      "scientific_name": "Spiraea miyabei",
+      "family": "バラ科",
+      "family_latin": "ROSACEAE",
+      "genus_jp": "シモツケ属",
+      "genus_scientific": "Spiraea",
+      "habit": "落葉低木",
+      "height": "1～2m",
+      "flower_period": "",
+      "distribution": "北海道・本州（北部）、朝鮮半島・中国（中央部）に分布する",
+      "habitat": "山地に生える",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "556",
+      "source": "日本の野生植物 第1巻",
+      "page": "279",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-002115",
+      "plant_name": "エゾノシモツケソウ",
+      "scientific_name": "Filipendula yezoensis",
+      "family": "バラ科",
+      "family_latin": "ROSACEAE",
+      "genus_jp": "シモツケソウ属",
+      "genus_scientific": "Filipendula",
+      "habit": "多年草",
+      "height": "60-100cm",
+      "flower_period": "6～7月",
+      "distribution": "南千島・北海道・本州（岩手県）、極東ロシア・北朝鮮・中国東北部に分布する",
+      "habitat": "湿った草地や林縁に生える",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "523",
+      "source": "日本の野生植物 第1巻",
+      "page": "262",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-000989",
+      "plant_name": "イワスゲ",
+      "scientific_name": "Carex stenantha var. stenantha",
+      "family": "カヤツリグサ科",
+      "family_latin": "CYPERACEAE",
+      "genus_jp": "スゲ属",
+      "genus_scientific": "Carex",
+      "habit": "多年草",
+      "height": "15-40cm",
+      "flower_period": "",
+      "distribution": "本州中北部に分布する",
+      "habitat": "高山の岩礫地の草原に生える多年草",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "247;248",
+      "source": "日本の野生植物 第1巻",
+      "page": "124;125",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-004839",
+      "plant_name": "スイカズラ",
+      "scientific_name": "Lonicera japonica var. japonica",
+      "family": "スイカズラ科",
+      "family_latin": "CAPRIFOLIACEAE",
+      "genus_jp": "スイカズラ属",
+      "genus_scientific": "Lonicera",
+      "habit": "木質つる性植物",
+      "height": "",
+      "flower_period": "5～7月",
+      "distribution": "北海道（渡島半島南端）・本州・四国・九州・琉球、台湾・朝鮮半島・中国に分布し、ヨーロッパ・北アメリカ・マレーシアに帰化",
+      "habitat": "",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "623",
+      "source": "日本の野生植物 第2巻",
+      "page": "312",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    },
+    {
+      "profile_id": "plant-profile-001371",
+      "plant_name": "ヨシ",
+      "scientific_name": "Phragmites australis",
+      "family": "イネ科",
+      "family_latin": "POACEAE",
+      "genus_jp": "ヨシ属",
+      "genus_scientific": "Phragmites",
+      "habit": "多年草",
+      "height": "",
+      "flower_period": "8～10月",
+      "distribution": "北海道～琉球、世界の暖帯～亜寒帯に分布する",
+      "habitat": "湿地に群生する",
+      "similar_taxa": "ツルヨシ",
+      "distinguishing_features": "ヨシはツルヨシに似るが、地上に匐枝がない。",
+      "printed_page": "324",
+      "source": "日本の野生植物 第1巻",
+      "page": "163",
+      "extraction_method": "macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+    }
+  ],
+  "retained_same_plant_rows": [
+    {
+      "record_id": "hostplant-002563",
+      "insect_id": "species-4689",
+      "plant_name": "ダイセツイワスゲ",
+      "plant_family": "カヤツリグサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005489",
+      "insect_id": "species-20256",
+      "plant_name": "エゾノシロバナシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006917",
+      "insect_id": "species-H455",
+      "plant_name": "イヌビユ",
+      "plant_family": "ヒユ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "ハムシハンドブック",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006921",
+      "insect_id": "species-H456",
+      "plant_name": "イヌビユ",
+      "plant_family": "ヒユ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "ハムシハンドブック",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901961",
+      "insect_id": "species-1103",
+      "plant_name": "イヌビユ",
+      "plant_family": "ヒユ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912836",
+      "insect_id": "species-1103",
+      "plant_name": "イヌビユ",
+      "plant_family": "ヒユ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-H3-0286",
+      "insect_id": "species-2004",
+      "plant_name": "エゾノシロバナシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本のハマキガ3",
+      "notes": ""
+    },
+    {
+      "record_id": "host-ndl-literature-20261125-030",
+      "insect_id": "species-2004",
+      "plant_name": "エゾノシロバナシモツケ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "lepid-45-4-bae-sakamaki-1995 p. 264",
+      "notes": "札幌市簾舞 / この植物から飼育した成虫3頭が1992年6月9～11日に羽化（該当頁 264、267）"
+    }
+  ],
+  "old_technical_route": {
+    "former": "イスビユ",
+    "target": "イヌビユ",
+    "formerFamily": "ヒユ科",
+    "oldPaths": [
+      "plant/イスビユ/index.html",
+      "en/plant/イスビユ/index.html",
+      "meta/plant/イスビユ.html",
+      "meta/plant/イスビユ(ヒユ科).html",
+      "en/meta/plant/イスビユ.html"
+    ]
+  },
+  "overlap_checked": {
+    "NS5_adult_already": 9,
+    "C_909087_already": 1
+  }
+}

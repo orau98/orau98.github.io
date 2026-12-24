@@ -1,3 +1,4 @@
+import {projectButterflyPlant6PriorCsv} from './butterfly-plant6-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,7 +8,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/sugi-negative-saur
 export const sugiSauris5Fixture=JSON.parse(bytes);
 const f=sugiSauris5Fixture;
 export function projectSugiSaurisPriorHostCsv(input){
- let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;const h=f.hostplants;assert.equal(sha(raw),h.after_sha256);
+ let raw=projectButterflyPlant6PriorCsv(input);const h=f.hostplants;assert.equal(sha(raw),h.after_sha256);
  const arr=toObjects(parseCsv(raw)).map(({__recordIndex,...x})=>x),m=new Map(arr.map(z=>[z.record_id,z]));assert.equal(arr.length,m.size);assert.equal(arr.length,h.after_count);
  for(const z of h.retained_monochamus.concat(h.retained_sauris))assert.deepEqual(m.get(z.record_id),z);
  for(const z of h.changes){assert.deepEqual(m.get(z.after.record_id),z.after);assert.equal(raw.split(z.afterRaw).length,2);raw=raw.replace(z.afterRaw,z.beforeRaw);}
