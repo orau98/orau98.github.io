@@ -2,6 +2,7 @@
 // Remove non-public/development artifacts from the built output to keep Pages lean
 import fs from 'fs';
 import path from 'path';
+import { getReservedInsectRouteOwner } from '../src/utils/insectScientificName.js';
 import { stripPrerenderedAds } from '../src/utils/prerenderedSnapshot.js';
 import { RETAINED_INSECT_JPEGS as RETAINED_INSECT_JPEG_LIST } from './lib/imageAssetConstants.mjs';
 import { ROUTE_PRELOAD_ATTRIBUTE, stripHomeOnlyPreloads } from './lib/earlyRouteResources.mjs';
@@ -819,6 +820,8 @@ const ensureInsectProfileRouteShells = () => {
       for (const insect of routeInventory) {
         for (const candidate of [insect.routeName, insect.name, insect.id]) {
           const key = String(candidate || '').trim();
+          const reservedId = getReservedInsectRouteOwner(routeSegment,key);
+          if (reservedId && insect.id !== reservedId) continue;
           if (key && !routeToId.has(key)) routeToId.set(key, insect.id);
         }
       }

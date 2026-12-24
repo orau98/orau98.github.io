@@ -6,6 +6,7 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import { splitYListAliases } from '../src/utils/ylistAliases.js';
 import { isNamedDeadLeafRecord } from '../src/utils/hostResource.js';
 import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
+import { getReservedInsectRouteOwner } from '../src/utils/insectScientificName.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
@@ -396,6 +397,8 @@ const slim = (arr) => (arr || []).map(i => ({
     records.forEach((record) => {
       new Set([record.id, record.routeName, record.name].map(normalizeRecordKey).filter(Boolean))
         .forEach((routeKey) => {
+          const reservedId = getReservedInsectRouteOwner(record.type,routeKey);
+          if (reservedId && record.id !== reservedId && byId.has(reservedId)) return;
           if (!owners.has(routeKey)) owners.set(routeKey, record.id);
           else if (owners.get(routeKey) !== record.id) owners.set(routeKey, null);
         });
