@@ -1,0 +1,779 @@
+{
+  "scope": "Ten erroneous adjacent Orthosia source associations archived in full, ten exact correct same-source plant relations retained. No changes to any other record. One precise サクラ類 source attribution held, since correct species only has broad サクラ from a different cited publication. Existing retained rows observation limitations are outside this correction scope.",
+  "source_identity": {
+    "title": "日本の冬夜蛾",
+    "editor": "小林秀紀",
+    "date": "2016-02-03",
+    "isbn": "978-4-943955-48-1",
+    "source_alias": "日本のキリガ",
+    "alias_evidence": "Existing bibliography maps 日本のキリガ and 日本の冬夜蛾 to the same book. Original colophon visually confirmed."
+  },
+  "source_images": [
+    {
+      "image": "/tmp/prey_kiriga-21.jpg",
+      "sha256": "826362a6910c6b230de9a79c1cfea142d4505d08684f2c2f5732622dfa14aebb",
+      "evidence": "pp94–95, No.85/86 distinct host accounts, latter continued at top of p95 right column."
+    },
+    {
+      "image": "/tmp/prey_kiriga-23.jpg",
+      "sha256": "5baaf8d94c6e2fa52f9ff0281a9ff0e63cdd919001d61ac5c8b332fb24caab1e",
+      "evidence": "pp98–99 No.91 and 92 separate host accounts, 92 includes シダレヤナギ（飼育）."
+    },
+    {
+      "image": "/tmp/prey_kiriga-26.jpg",
+      "sha256": "2c1b25bf8998fce55254d228faba41aab0c479be81ae6c941e63c53c916ebe71",
+      "evidence": "p112 colophon: 日本の冬夜蛾, 2016-02-03, 小林秀紀編, むし社 ISBN978-4-943955-48-1."
+    }
+  ],
+  "original_account_summaries": {
+    "p95_No85": "Orthosia aoyamensis (Matsumura, 1926): クヌギ、エドヒガン、シダレヤナギ、クリ、ケヤキ、エノキ、ミズキ、サクラ類で飼育。",
+    "p95_No86": "Orthosia evanida (Butler, 1879): コナラ、クヌギ、アベマキ、カシワ、サクラ類、リンゴ。",
+    "p98_No91": "Orthosia ella (Butler, 1878): ヨモギ、クワ、ハマエンドウ、イタドリ、ギシギシ。",
+    "p99_No92": "Orthosia limbata (Butler, 1879): リンゴ、サクラ類、クヌギ、コナラ、アラカシ、カシワ、ナワシログミ、シダレヤナギ（飼育）。"
+  },
+  "before_host_csv_sha256": "e83251c028b318b4b264f80401c67245c20e613e33e1fcaa53f9a9e4ff49731d",
+  "after_host_csv_sha256": "e6168e845c43114561d54bc35f3e766c1d2ba30ef950a27ad1727fbe2b6243a9",
+  "before_count": 22059,
+  "after_count": 22049,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-909743",
+        "insect_id": "species-6123",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909743,species-6123,アベマキ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13372,
+      "successor_id": "hostplant-004331",
+      "page": 95,
+      "reason": "誤帰属：同一原典の隣接種No.86 カバキリガ（Orthosia evanida）の寄主一覧、No.85 アオヤマキリガ（O. aoyamensis）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909745",
+        "insect_id": "species-6123",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909745,species-6123,カシワ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13373,
+      "successor_id": "hostplant-004332",
+      "page": 95,
+      "reason": "誤帰属：同一原典の隣接種No.86 カバキリガ（Orthosia evanida）の寄主一覧、No.85 アオヤマキリガ（O. aoyamensis）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909747",
+        "insect_id": "species-6123",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909747,species-6123,コナラ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13375,
+      "successor_id": "hostplant-004329",
+      "page": 95,
+      "reason": "誤帰属：同一原典の隣接種No.86 カバキリガ（Orthosia evanida）の寄主一覧、No.85 アオヤマキリガ（O. aoyamensis）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909778",
+        "insect_id": "species-6129",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909778,species-6129,アラカシ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13396,
+      "successor_id": "hostplant-004362",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909779",
+        "insect_id": "species-6129",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909779,species-6129,カシワ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13397,
+      "successor_id": "record-007991",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909780",
+        "insect_id": "species-6129",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909780,species-6129,クヌギ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13398,
+      "successor_id": "hostplant-004360",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909781",
+        "insect_id": "species-6129",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909781,species-6129,コナラ,ブナ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13399,
+      "successor_id": "hostplant-004361",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909783",
+        "insect_id": "species-6129",
+        "plant_name": "シダレヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": "飼"
+      },
+      "original_text": "hostplant-909783,species-6129,シダレヤナギ,ヤナギ科,文献,,,日本のキリガ,飼\r\n",
+      "original_line_index": 13401,
+      "successor_id": "record-007993",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909784",
+        "insect_id": "species-6129",
+        "plant_name": "ナワシログミ",
+        "plant_family": "グミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909784,species-6129,ナワシログミ,グミ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13402,
+      "successor_id": "record-007992",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-909785",
+        "insect_id": "species-6129",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "original_text": "hostplant-909785,species-6129,リンゴ,バラ科,文献,,,日本のキリガ,\r\n",
+      "original_line_index": 13403,
+      "successor_id": "hostplant-004358",
+      "page": 99,
+      "reason": "誤帰属：同一原典の隣接種No.92 シロヘリキリガ（Orthosia limbata）の寄主一覧、No.91 ヨモギキリガ（O. ella）の寄主一覧とは別。正しい原典由来の既存行を保持。"
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "hostplant-004331",
+      "insect_id": "species-6122",
+      "plant_name": "アベマキ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004332",
+      "insect_id": "species-6122",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004329",
+      "insect_id": "species-6122",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004362",
+      "insect_id": "species-6130",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007991",
+      "insect_id": "species-6130",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004360",
+      "insect_id": "species-6130",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004361",
+      "insect_id": "species-6130",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007993",
+      "insect_id": "species-6130",
+      "plant_name": "シダレヤナギ",
+      "plant_family": "ヤナギ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007992",
+      "insect_id": "species-6130",
+      "plant_name": "ナワシログミ",
+      "plant_family": "グミ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004358",
+      "insect_id": "species-6130",
+      "plant_name": "リンゴ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    }
+  ],
+  "held": [
+    {
+      "record": {
+        "record_id": "hostplant-909782",
+        "insect_id": "species-6129",
+        "plant_name": "サクラ類",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本のキリガ",
+        "notes": ""
+      },
+      "possible_correct_record": {
+        "record_id": "hostplant-004359",
+        "insect_id": "species-6130",
+        "plant_name": "サクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "reason": "誤帰属原典確認済みだが、正しい種への同一原典・同粒度のサクラ類レコード不在。既存サクラは標準図鑑2のみ。無断転記せず保留。"
+    }
+  ],
+  "retained_target_records": [
+    {
+      "record_id": "hostplant-004329",
+      "insect_id": "species-6122",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004330",
+      "insect_id": "species-6122",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004331",
+      "insect_id": "species-6122",
+      "plant_name": "アベマキ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004332",
+      "insect_id": "species-6122",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004333",
+      "insect_id": "species-6122",
+      "plant_name": "リンゴ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004334",
+      "insect_id": "species-6123",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004354",
+      "insect_id": "species-6129",
+      "plant_name": "ヨモギ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004355",
+      "insect_id": "species-6129",
+      "plant_name": "イタドリ",
+      "plant_family": "タデ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004356",
+      "insect_id": "species-6129",
+      "plant_name": "ギシギシ",
+      "plant_family": "タデ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004357",
+      "insect_id": "species-6129",
+      "plant_name": "ハマエンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004358",
+      "insect_id": "species-6130",
+      "plant_name": "リンゴ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004359",
+      "insect_id": "species-6130",
+      "plant_name": "サクラ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004360",
+      "insect_id": "species-6130",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004361",
+      "insect_id": "species-6130",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004362",
+      "insect_id": "species-6130",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904503",
+      "insect_id": "species-6122",
+      "plant_name": "アセビ",
+      "plant_family": "ツツジ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904504",
+      "insect_id": "species-6122",
+      "plant_name": "キブシ",
+      "plant_family": "キブシ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904505",
+      "insect_id": "species-6122",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904507",
+      "insect_id": "species-6122",
+      "plant_name": "ヒサカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904508",
+      "insect_id": "species-6123",
+      "plant_name": "キブシ",
+      "plant_family": "キブシ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904526",
+      "insect_id": "species-6130",
+      "plant_name": "アセビ",
+      "plant_family": "ツツジ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904527",
+      "insect_id": "species-6130",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904528",
+      "insect_id": "species-6130",
+      "plant_name": "ヒサカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007948",
+      "insect_id": "species-6123",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007949",
+      "insect_id": "species-6123",
+      "plant_name": "エドヒガン",
+      "plant_family": "バラ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007950",
+      "insect_id": "species-6123",
+      "plant_name": "シダレヤナギ",
+      "plant_family": "ヤナギ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007951",
+      "insect_id": "species-6123",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007952",
+      "insect_id": "species-6123",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007953",
+      "insect_id": "species-6123",
+      "plant_name": "エノキ",
+      "plant_family": "アサ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007954",
+      "insect_id": "species-6123",
+      "plant_name": "ミズキ",
+      "plant_family": "ミズキ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007955",
+      "insect_id": "species-6123",
+      "plant_name": "サクラ",
+      "plant_family": "バラ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007960",
+      "insect_id": "species-6122",
+      "plant_name": "サクラ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007991",
+      "insect_id": "species-6130",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007992",
+      "insect_id": "species-6130",
+      "plant_name": "ナワシログミ",
+      "plant_family": "グミ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "record-007993",
+      "insect_id": "species-6130",
+      "plant_name": "シダレヤナギ",
+      "plant_family": "ヤナギ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909746",
+      "insect_id": "species-6123",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本のキリガ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909782",
+      "insect_id": "species-6129",
+      "plant_name": "サクラ類",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本のキリガ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-flower-2008-later-no386-001",
+      "insect_id": "species-6130",
+      "plant_name": "キブシ",
+      "plant_family": "キブシ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    }
+  ]
+}

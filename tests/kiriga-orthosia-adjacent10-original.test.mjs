@@ -1,0 +1,12 @@
+import fs from 'node:fs';import test from 'node:test';import assert from 'node:assert/strict';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import{kirigaOrthosia10Fixture as f,projectKirigaOrthosia10PriorCsv}from './helpers/kiriga-orthosia10-successor.mjs';import{getBibliographyEntry}from '../src/utils/bibliography.js';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
+test('ten adjacent Orthosia misattributions in the same Japan winter noctuid book are archived with originals; corresponding source records and one hold unchanged',()=>{
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const all=rows(raw),prior=rows(projectKirigaOrthosia10PriorCsv(raw)),M=new Map(all.map(z=>[z.record_id,z])),P=new Map(prior.map(z=>[z.record_id,z]));
+ assert.equal(all.length,f.after_count);assert.equal(prior.length,f.before_count);assert.equal(f.archived.length,10);const removed=new Set(f.archived.map(z=>z.retired.record_id));assert.deepEqual(all,prior.filter(z=>!removed.has(z.record_id)));
+ const species=new Set(['species-6122','species-6123','species-6129','species-6130']);assert.deepEqual(all.filter(z=>species.has(z.insect_id)),f.retained_target_records);
+ assert.equal(f.source_identity.isbn,'978-4-943955-48-1');
+ for(const z of f.archived){assert(!M.has(z.retired.record_id));assert.deepEqual(P.get(z.retired.record_id),z.retired);const right=M.get(z.successor_id);assert.deepEqual(right,f.retained.find(x=>x.record_id===z.successor_id));assert.equal(z.retired.insect_id,z.page===95?'species-6123':'species-6129');assert.equal(right.insect_id,z.page===95?'species-6122':'species-6130');for(const k of ['plant_name','plant_family'])assert.equal(right[k],z.retired[k]);assert.match(right.reference,/日本の冬夜蛾/);assert.equal(z.retired.reference,'日本のキリガ');assert.throws(()=>projectKirigaOrthosia10PriorCsv(raw+z.original_text));}
+ assert.equal(M.get('record-007993').observation_type,'飼育');assert.equal(f.archived.find(z=>z.retired.record_id==='hostplant-909783').retired.notes,'飼');
+ assert.deepEqual(M.get('hostplant-909782'),f.held[0].record);assert.deepEqual(M.get('hostplant-004359'),f.held[0].possible_correct_record);assert.equal(f.held[0].possible_correct_record.reference,'日本産蛾類標準図鑑2');
+ const s=getBibliographyEntry('日本の冬夜蛾'),alias=getBibliographyEntry('日本のキリガ');assert.deepEqual(s,alias);assert.equal(s.isbn13,'978-4-943955-48-1');
+});
