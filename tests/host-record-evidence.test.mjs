@@ -1,3 +1,4 @@
+import {sugiSauris5Fixture} from './helpers/sugi-sauris5-successor.mjs';
 import {chuho156Fixture} from './helpers/chuho156-h685-successor.mjs';
 import {jhj154MyricaFixture} from './helpers/jhj154-myrica-successor.mjs';
 import {jhj154Fixture} from './helpers/jhj154-erratum-successor.mjs';
@@ -242,6 +243,16 @@ test('all retained normalized host records preserve source metadata instead of f
     }
   }
   assert.deepEqual(chuhoBlankIds,new Set(['hostplant-007267','hostplant-007268']));
+  const saurisBlankIds=new Set();
+  for(const z of sugiSauris5Fixture.hostplants.changes){
+    const id=z.before.record_id;
+    const {__recordIndex,...actual}=currentRows.get(id);
+    assert.deepEqual(actual,z.after,id);
+    assert.equal(z.before.observation_type,'',id);
+    assert.ok(z.after.observation_type&&records.has(id)&&!corrected.has(id),id);
+    corrected.add(id);saurisBlankIds.add(id);
+  }
+  assert.deepEqual(saurisBlankIds,new Set(['hostplant-907301','hostplant-907622','hostplant-907302','hostplant-907623']));
   const archivedBlankCount=archived.changes.length+2;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');

@@ -1,7 +1,8 @@
+import {projectSugiSaurisPriorHostCsv} from './helpers/sugi-sauris5-successor.mjs';
 import fs from 'node:fs';import test from 'node:test';import assert from 'node:assert/strict';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import{kirigaOrthosia10Fixture as f,projectKirigaOrthosia10PriorCsv}from './helpers/kiriga-orthosia10-successor.mjs';import{getBibliographyEntry}from '../src/utils/bibliography.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 test('ten adjacent Orthosia misattributions in the same Japan winter noctuid book are archived with originals; corresponding source records and one hold unchanged',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const all=rows(raw),prior=rows(projectKirigaOrthosia10PriorCsv(raw)),M=new Map(all.map(z=>[z.record_id,z])),P=new Map(prior.map(z=>[z.record_id,z]));
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const all=rows(projectSugiSaurisPriorHostCsv(raw)),prior=rows(projectKirigaOrthosia10PriorCsv(raw)),M=new Map(all.map(z=>[z.record_id,z])),P=new Map(prior.map(z=>[z.record_id,z]));
  assert.equal(all.length,f.after_count);assert.equal(prior.length,f.before_count);assert.equal(f.archived.length,10);const removed=new Set(f.archived.map(z=>z.retired.record_id));assert.deepEqual(all,prior.filter(z=>!removed.has(z.record_id)));
  const species=new Set(['species-6122','species-6123','species-6129','species-6130']);assert.deepEqual(all.filter(z=>species.has(z.insect_id)),f.retained_target_records);
  assert.equal(f.source_identity.isbn,'978-4-943955-48-1');

@@ -11072,8 +11072,8 @@ hostplant-907296,species-0078,アズキナシ,バラ科,,,,Hirano (2014),アズ�
 hostplant-907297,species-0063,シバヤナギ,ヤナギ科,,,,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草
 hostplant-907298,species-0051,シナノキ,アオイ科,,,,Hirano (2014),シナノキ Tilia japonica（シナノキ科）を食草 / 日本初記録
 hostplant-907299,species-1973,リュウキュウマメガキ,カキノキ科,,,,Nasu (2012),リュウキュウマメガキ Diospyros japonica（カキノキ科）を食草
-hostplant-907301,species-4137,ムニンイヌグス,クスノキ科,,,,Hashimoto (2019),ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草
-hostplant-907302,species-4139,ヤマモモ,ヤマモモ科,,,,Hashimoto (2019),ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集
+hostplant-907301,species-4137,ムニンイヌグス,クスノキ科,文献,葉,幼虫,Hashimoto (2019),"ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 父島のムニンイヌグス（Machilus boninensis）を寄主として記録（Komai 未発表資料、幼虫・蛹の図36・41） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65"
+hostplant-907302,species-4139,ヤマモモ,ヤマモモ科,野外（国内）,,幼虫,Hashimoto (2019),"ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / ヤマモモ（Morella rubra）から幼虫を採集（Tominaga 未発表資料、沖縄島の幼虫図40） / 採集の記録であり、野外での摂食を直接観察したかは明記されない / 原報 pp. 60, 63, 65"
 hostplant-907303,species-6053,ノバラ,バラ科,,,,山本光人 (1979),幼虫の飼育により、クヌギ、ノバラ、コナラ、ソメイヨシノ、ボケを食草として確認
 hostplant-907305,species-6053,ソメイヨシノ,バラ科,,,,山本光人 (1979),幼虫の飼育により、クヌギ、ノバラ、コナラ、ソメイヨシノ、ボケを食草として確認
 hostplant-907306,species-6053,ボケ,バラ科,,,,山本光人 (1979),幼虫の飼育により、クヌギ、ノバラ、コナラ、ソメイヨシノ、ボケを食草として確認
@@ -11118,8 +11118,8 @@ hostplant-907618,species-3807,ヤナギ,ヤナギ科,,,,"Sato, Fu & Kawakami (20
 hostplant-907619,species-1597,ノブドウ,ブドウ科,,,,"Kishida, Kudo & Kudo (2014)",エビヅル Vitis ficifolia、ノブドウ Ampelopsis glandulosa を食草
 hostplant-907620,species-0078,ウラジロノキ,バラ科,,,,Hirano (2014),アズキナシ Aria alnifolia、ウラジロノキ Aria japonica（バラ科）を食草
 hostplant-907621,species-0063,ヤナギ,ヤナギ科,,,,Hirano (2014),シバヤナギ Salix japonica（ヤナギ科）を食草
-hostplant-907622,species-4137,ヤブニッケイ,クスノキ科,,,,Hashimoto (2019),ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草
-hostplant-907623,species-4139,フトモモ,フトモモ科,,,,Hashimoto (2019),ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集
+hostplant-907622,species-4137,ヤブニッケイ,クスノキ科,文献,葉,幼虫,Hashimoto (2019),"ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 沖縄島のヤブニッケイ（Cinnamomum yabunikkei）を寄主として記録（Tominaga 未発表資料、幼虫の図37） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65"
+hostplant-907623,species-4139,フトモモ,フトモモ科,野外（国内）,,幼虫,Hashimoto (2019),"ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / フトモモ（Syzygium jambos）から幼虫を採集（Tominaga 未発表資料） / 植物別の摂食部位・野外摂食の直接観察は明記されない / 原報 pp. 63, 65"
 hostplant-907626,species-1153,ウメ,バラ科,文献,,幼虫,日本産蛾類標準図鑑3,
 hostplant-907633,species-1166,エンジュ,マメ科,文献,,幼虫,日本産蛾類標準図鑑3,
 hostplant-907634,species-1175,トウモロコシ,イネ科,文献,,幼虫,日本産蛾類標準図鑑3,
@@ -17955,7 +17955,6 @@ host-kamikiri-host-index-p179-l16414-species-22459,species-22459,スギ,ヒノ�
 host-kamikiri-host-index-p179-l16414-species-22463,species-22463,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-p179-l16414-species-22467,species-22467,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-p179-l16414-species-22764,species-22764,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-host-index-p179-l16414-species-22777,species-22777,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-p179-l16414-species-22842,species-22842,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-host-index-p179-l16414-species-22965,species-22965,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,
 host-KDB175183-0062,species-21900,ローソンヒノキ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,

@@ -1,3 +1,4 @@
+import {projectSugiSaurisPriorHostCsv} from './helpers/sugi-sauris5-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -17,7 +18,7 @@ const readCsv = (filePath) => {
 
 const auditRows = readCsv('data/source_audits/japanese-longhorn-beetles-2007-host-index.csv');
 const insectRows = readCsv('normalized_data/insects.csv');
-const hostRows = readCsv('normalized_data/hostplants.csv');
+const hostRows = Papa.parse(projectSugiSaurisPriorHostCsv(fs.readFileSync('normalized_data/hostplants.csv','utf8')).replace(/^\ufeff/,''),{header:true,skipEmptyLines:true}).data;
 const boundary = JSON.parse(fs.readFileSync(
   'data/source_audits/japanese-longhorn-beetles-2007-host-index-boundary-2026-12-15.json',
   'utf8',

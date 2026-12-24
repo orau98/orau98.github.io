@@ -1,3 +1,4 @@
+import {projectSugiSaurisPriorHostCsv} from './helpers/sugi-sauris5-successor.mjs';
 import test from 'node:test';import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {indexConditionSuccessorIds,projectKamikiriIndexConditionSuccessor} from './helpers/kamikiri-residual10-successor.mjs';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
@@ -10,7 +11,7 @@ test('ten original longhorn record condition corrections preserve all parties an
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'94d0f22eca59afb83824be5e1b9ce14db6d600025c96312b85f79a7a1baf2b0b');
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
  assert.equal(f.changes.length,10);assert.equal(f.holds.length,4);assert.equal(new Set([...f.changes,...f.holds].map(c=>c.id)).size,14);
- const all=rows('../normalized_data/hostplants.csv'),by=new Map(all.map(r=>[r.record_id,r]));assert.equal(by.size,all.length);
+ const all=toObjects(parseCsv(projectSugiSaurisPriorHostCsv(read('../normalized_data/hostplants.csv')))).map(({__recordIndex,...r})=>r),by=new Map(all.map(r=>[r.record_id,r]));assert.equal(by.size,all.length);
  for(const c of f.changes){
   assert.ok(exact(by.get(c.id),c.after),c.id);
   const fields=Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]);

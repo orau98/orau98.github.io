@@ -1,3 +1,4 @@
+import {projectSugiSaurisPriorNotesCsv} from './sugi-sauris5-successor.mjs';
 import {projectHagapteryx10PriorCsv} from './hagapteryx10-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -20,6 +21,6 @@ function projectRaw(input,table){
  assert.equal(sha(text),f.before_sha256);return Buffer.from(text);
 }
 export const projectBiologyHostRaw=input=>projectRaw(projectHagapteryx10PriorCsv(input),'hostplants').toString('utf8');
-export const projectBiologyNotesRaw=input=>projectRaw(input,'general_notes');
+export const projectBiologyNotesRaw=input=>projectRaw(projectSugiSaurisPriorNotesCsv(input),'general_notes');
 export const projectBiologyHostMap=input=>projectMap(input,'hostplants');
 export const projectBiologyNotesMap=input=>projectMap(input,'general_notes');

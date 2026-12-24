@@ -1,0 +1,569 @@
+{
+  "scope": "A source-explicit negative removes the sole unsupported positive Cryptomeria–Monochamus alternatus endai edge, while preserving the exact source and contradictory index record as a qualified ecology note. Four existing Sauris records corrected only in stage/observation and source-supported scope; citation preserved. No names, plant profiles, or independent records changed.",
+  "source_images": [
+    {
+      "image": "/tmp/atlas_a_longhorn/lami-294.jpg",
+      "sha256": "bd4d5632bd03171352ba9ce3b61d2771f75cb373085f2ea83602ce7a087941e0",
+      "evidence": "日本産カミキリムシ p579 species heading, explicit negative"
+    },
+    {
+      "image": "/tmp/atlas_a_longhorn/index-350.jpg",
+      "sha256": "6f828aac89d16320a51396cb5b3bcafd4fb0b137ccc994a8a0d5333cb69859d5",
+      "evidence": "same book p691 conflicting index"
+    },
+    {
+      "image": "/tmp/atlas_A_grapholitini/saur-51.jpg",
+      "sha256": "41d7e9f798f9d37921b85e120f0c636155ff1d53173985bdb44370bda5a2e8f5",
+      "evidence": "Hashimoto p49 collected larval specimens, Okinawa and Chichijima"
+    },
+    {
+      "image": "/tmp/atlas_A_grapholitini/saur-52.jpg",
+      "sha256": "5dbfdf5b85ef2fefa3cd6a6e9284b949af6d84d4adeb28f09dc2f334d9738fd4",
+      "evidence": "p50 host list and sources, species-general younger leaf feeding"
+    },
+    {
+      "image": "/tmp/atlas_A_grapholitini/saur-55.jpg",
+      "sha256": "60443039c2d25ea38bce13d081db618641c358bc214e19aee2bd8d906bab073e",
+      "evidence": "p53 Zanthoxylum ailanthoides contrasted with Japanese summary"
+    },
+    {
+      "image": "/tmp/atlas_A_grapholitini/saur-62.jpg",
+      "sha256": "c165668baa5a3aa5cf158dfc4dd664a02e23c08401ce8aee6026ab246c2c6f51",
+      "evidence": "p60 fig36-42 species and plant labels, larvae on plants"
+    },
+    {
+      "image": "/tmp/atlas_A_grapholitini/saur-65.jpg",
+      "sha256": "18a570240e85fed9da2fc4e31c010711bd8d62a7c9257db8e47606fd9470f73b",
+      "evidence": "p63 host list, Tominaga unpublished; species-general biology"
+    },
+    {
+      "image": "/tmp/atlas_A_grapholitini/saur-67.jpg",
+      "sha256": "1aec737c38c075682b3d10cb42afcf9033f88f646fc77b461f9021209d11443f",
+      "evidence": "p65 Japanese host summaries and Zanthoxylum contradictory name"
+    }
+  ],
+  "hostplants": {
+    "before_sha256": "e6168e845c43114561d54bc35f3e766c1d2ba30ef950a27ad1727fbe2b6243a9",
+    "after_sha256": "f45749225994a204448ffc962e86fd5ea8e3885081f4f62dabfbadc7d0e4ead7",
+    "before_count": 22049,
+    "after_count": 22048,
+    "archived": [
+      {
+        "before": {
+          "record_id": "host-kamikiri-host-index-p179-l16414-species-22777",
+          "insect_id": "species-22777",
+          "plant_name": "スギ",
+          "plant_family": "ヒノキ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        },
+        "original_text": "host-kamikiri-host-index-p179-l16414-species-22777,species-22777,スギ,ヒノキ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+        "original_line_index": 17957,
+        "prior_hold": {
+          "id": "host-kamikiri-host-index-p179-l16414-species-22777",
+          "before": {
+            "record_id": "host-kamikiri-host-index-p179-l16414-species-22777",
+            "insect_id": "species-22777",
+            "plant_name": "スギ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産カミキリムシ",
+            "notes": ""
+          },
+          "after": null,
+          "proof": "原典 p579 はスギ食樹説を誤りと明記。索引 p691 と矛盾。削除不可、別候補。 本文p579はスギ食樹説を明示否定。食草確定表示から外すrole設計が必要だが削除禁止。",
+          "decision": "hold_explicit_negative_role_policy",
+          "qualifier_proposal": null,
+          "evidence": [
+            {
+              "sha256": "ee4b1916b5d197e6bc039c911137a42e2e63a56c9b667625a87665a5203fa129",
+              "printed_page": "579"
+            }
+          ],
+          "reason": "原典p579明示否定と索引矛盾、公開関係変更は別gate"
+        },
+        "reason": "日本産カミキリムシ本文 p579（種見出し Monochamus alternatus endai）でスギを食樹とする説を明示的に否定。対照 p691 索引に同種がスギの項に掲載される矛盾。本文を優先し陽性関係のみ除外、旧rawと双方の原典を監査保存。別出典の陽性行は当該種・植物で存在しない。"
+      }
+    ],
+    "changes": [
+      {
+        "before": {
+          "record_id": "hostplant-907301",
+          "insect_id": "species-4137",
+          "plant_name": "ムニンイヌグス",
+          "plant_family": "クスノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "Hashimoto (2019)",
+          "notes": "ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草"
+        },
+        "after": {
+          "record_id": "hostplant-907301",
+          "insect_id": "species-4137",
+          "plant_name": "ムニンイヌグス",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "Hashimoto (2019)",
+          "notes": "ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 父島のムニンイヌグス（Machilus boninensis）を寄主として記録（Komai 未発表資料、幼虫・蛹の図36・41） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65"
+        },
+        "beforeRaw": "hostplant-907301,species-4137,ムニンイヌグス,クスノキ科,,,,Hashimoto (2019),ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草\r\n",
+        "afterRaw": "hostplant-907301,species-4137,ムニンイヌグス,クスノキ科,文献,葉,幼虫,Hashimoto (2019),\"ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 父島のムニンイヌグス（Machilus boninensis）を寄主として記録（Komai 未発表資料、幼虫・蛹の図36・41） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65\"\r\n",
+        "changedFields": [
+          "observation_type",
+          "plant_part",
+          "life_stage",
+          "notes"
+        ]
+      },
+      {
+        "before": {
+          "record_id": "hostplant-907622",
+          "insect_id": "species-4137",
+          "plant_name": "ヤブニッケイ",
+          "plant_family": "クスノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "Hashimoto (2019)",
+          "notes": "ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草"
+        },
+        "after": {
+          "record_id": "hostplant-907622",
+          "insect_id": "species-4137",
+          "plant_name": "ヤブニッケイ",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "Hashimoto (2019)",
+          "notes": "ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 沖縄島のヤブニッケイ（Cinnamomum yabunikkei）を寄主として記録（Tominaga 未発表資料、幼虫の図37） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65"
+        },
+        "beforeRaw": "hostplant-907622,species-4137,ヤブニッケイ,クスノキ科,,,,Hashimoto (2019),ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草\r\n",
+        "afterRaw": "hostplant-907622,species-4137,ヤブニッケイ,クスノキ科,文献,葉,幼虫,Hashimoto (2019),\"ムニンイヌグス（クスノキ科）、ヤブニッケイ（クスノキ科）を食草 / 沖縄島のヤブニッケイ（Cinnamomum yabunikkei）を寄主として記録（Tominaga 未発表資料、幼虫の図37） / 幼虫は若葉縁を摂食する（種一般の記載） / 植物別の野外観察方法は明記されない / 原報 pp. 49–50, 60, 65\"\r\n",
+        "changedFields": [
+          "observation_type",
+          "plant_part",
+          "life_stage",
+          "notes"
+        ]
+      },
+      {
+        "before": {
+          "record_id": "hostplant-907302",
+          "insect_id": "species-4139",
+          "plant_name": "ヤマモモ",
+          "plant_family": "ヤマモモ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "Hashimoto (2019)",
+          "notes": "ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集"
+        },
+        "after": {
+          "record_id": "hostplant-907302",
+          "insect_id": "species-4139",
+          "plant_name": "ヤマモモ",
+          "plant_family": "ヤマモモ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "Hashimoto (2019)",
+          "notes": "ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / ヤマモモ（Morella rubra）から幼虫を採集（Tominaga 未発表資料、沖縄島の幼虫図40） / 採集の記録であり、野外での摂食を直接観察したかは明記されない / 原報 pp. 60, 63, 65"
+        },
+        "beforeRaw": "hostplant-907302,species-4139,ヤマモモ,ヤマモモ科,,,,Hashimoto (2019),ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集\r\n",
+        "afterRaw": "hostplant-907302,species-4139,ヤマモモ,ヤマモモ科,野外（国内）,,幼虫,Hashimoto (2019),\"ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / ヤマモモ（Morella rubra）から幼虫を採集（Tominaga 未発表資料、沖縄島の幼虫図40） / 採集の記録であり、野外での摂食を直接観察したかは明記されない / 原報 pp. 60, 63, 65\"\r\n",
+        "changedFields": [
+          "observation_type",
+          "life_stage",
+          "notes"
+        ]
+      },
+      {
+        "before": {
+          "record_id": "hostplant-907623",
+          "insect_id": "species-4139",
+          "plant_name": "フトモモ",
+          "plant_family": "フトモモ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "Hashimoto (2019)",
+          "notes": "ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集"
+        },
+        "after": {
+          "record_id": "hostplant-907623",
+          "insect_id": "species-4139",
+          "plant_name": "フトモモ",
+          "plant_family": "フトモモ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "Hashimoto (2019)",
+          "notes": "ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / フトモモ（Syzygium jambos）から幼虫を採集（Tominaga 未発表資料） / 植物別の摂食部位・野外摂食の直接観察は明記されない / 原報 pp. 63, 65"
+        },
+        "beforeRaw": "hostplant-907623,species-4139,フトモモ,フトモモ科,,,,Hashimoto (2019),ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集\r\n",
+        "afterRaw": "hostplant-907623,species-4139,フトモモ,フトモモ科,野外（国内）,,幼虫,Hashimoto (2019),\"ヤマモモ（ヤマモモ科）、フトモモ（フトモモ科）から幼虫が採集 / フトモモ（Syzygium jambos）から幼虫を採集（Tominaga 未発表資料） / 植物別の摂食部位・野外摂食の直接観察は明記されない / 原報 pp. 63, 65\"\r\n",
+        "changedFields": [
+          "observation_type",
+          "life_stage",
+          "notes"
+        ]
+      }
+    ],
+    "retained_monochamus": [
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0005",
+        "insect_id": "species-22777",
+        "plant_name": "アカマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0006",
+        "insect_id": "species-22777",
+        "plant_name": "クロマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0007",
+        "insect_id": "species-22777",
+        "plant_name": "リュウキュウマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0008",
+        "insect_id": "species-22777",
+        "plant_name": "マツ属",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0009",
+        "insect_id": "species-22777",
+        "plant_name": "モミ属",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0010",
+        "insect_id": "species-22777",
+        "plant_name": "トウヒ属",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-kamikiri-lamiini-20260705-0011",
+        "insect_id": "species-22777",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p176-l16031-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "モミ類",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p177-l16110-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "ドイツトウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p177-l16161-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "トウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p178-l16203-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "モリンダトウヒ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p178-l16206-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "トウヒ類",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p178-l16217-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "ヤクタネゴヨウ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p178-l16223-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "シロマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p178-l16278-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "スラッシュマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p179-l16318-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "ストローブマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p179-l16321-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "テーダマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      {
+        "record_id": "host-kamikiri-host-index-p179-l16391-species-22777",
+        "insect_id": "species-22777",
+        "plant_name": "マツ類",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      }
+    ],
+    "retained_sauris": [
+      {
+        "record_id": "hostplant-001490",
+        "insect_id": "species-4139",
+        "plant_name": "タブノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001491",
+        "insect_id": "species-4139",
+        "plant_name": "イスノキ",
+        "plant_family": "マンサク科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001492",
+        "insect_id": "species-4139",
+        "plant_name": "サルスベリ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001493",
+        "insect_id": "species-4139",
+        "plant_name": "レンブ",
+        "plant_family": "フトモモ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001494",
+        "insect_id": "species-4139",
+        "plant_name": "バクチノキ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001495",
+        "insect_id": "species-4139",
+        "plant_name": "レイシ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001496",
+        "insect_id": "species-4139",
+        "plant_name": "クスノハカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001497",
+        "insect_id": "species-4139",
+        "plant_name": "イジュ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-001498",
+        "insect_id": "species-4139",
+        "plant_name": "ネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      }
+    ]
+  },
+  "general_notes": {
+    "before_sha256": "c1e35f4e5014c7f1e75c128fd2f0db53497c4ccf5a9727e2f77c9dd3ef871392",
+    "after_sha256": "8cdb2b4deddd1ba38a96d680bd77abb95e903160b091306aac1ae372a8517f7b",
+    "before_count": 9426,
+    "after_count": 9427,
+    "inserted": [
+      {
+        "record": {
+          "record_id": "note-kamikiri-sugi-negative-22777-20261224",
+          "insect_id": "species-22777",
+          "note_type": "生態情報",
+          "content": "『日本産カミキリムシ』本文では、スギを食樹とする説は誤りと明記されている（p. 579）。同書の寄主植物索引（p. 691）には本種がスギの項に掲載されるが、本文の明示否定と矛盾する。",
+          "reference": "日本産カミキリムシ",
+          "page": "579,691",
+          "year": "2007"
+        },
+        "raw": "note-kamikiri-sugi-negative-22777-20261224,species-22777,生態情報,『日本産カミキリムシ』本文では、スギを食樹とする説は誤りと明記されている（p. 579）。同書の寄主植物索引（p. 691）には本種がスギの項に掲載されるが、本文の明示否定と矛盾する。,日本産カミキリムシ,\"579,691\",2007\r\n"
+      }
+    ],
+    "retained_monochamus": [
+      {
+        "record_id": "note-kamikiri-comprehensive-512a6c4b12aae6",
+        "insect_id": "species-22777",
+        "note_type": "出現時期",
+        "content": "5〜10月",
+        "reference": "日本産カミキリムシ",
+        "page": "578-579",
+        "year": "2007"
+      },
+      {
+        "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "insect_id": "species-22777",
+        "note_type": "生態情報",
+        "content": "幼虫はマツ類の衰弱木・枯死木を食べ、成虫は夕方に活動する。",
+        "reference": "日本産カミキリムシ",
+        "page": "578-579",
+        "year": "2007"
+      }
+    ]
+  },
+  "held": [
+    {
+      "species": "species-4138",
+      "reason": "Hashimoto2019 p53 and p60 fig38 Latin Zanthoxylum ailanthoides, p65 Japanese イヌザンショウ. Conflict, no plant assertion or new host."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import {projectSugiSaurisPriorNotesCsv} from './helpers/sugi-sauris5-successor.mjs';
 import {projectHagapteryx10PriorCsv} from './helpers/hagapteryx10-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -12,7 +13,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>t
 test('21 independently verified source actions preserve every unaffected row, reject every rollback and distinguish plant-food/association roles',()=>{
  let total=0;
  for(const [table,rawProject,mapProject] of [['hostplants',projectBiologyHostRaw,projectBiologyHostMap],['general_notes',projectBiologyNotesRaw,projectBiologyNotesMap]]){
-  const raw=read('normalized_data/'+table+'.csv');assert.equal(raw,read('public/'+table+'.csv'));const live=rows(table==="hostplants"?projectHagapteryx10PriorCsv(raw):raw),prior=rows(rawProject(raw));const m=new Map(live.map(z=>[z.record_id,z])),b=new Map(prior.map(z=>[z.record_id,z]));assert.equal(m.size,live.length);const t=f.tables[table];assert.equal(live.length,t.after_count);assert.equal(prior.length,t.before_count);assert.deepEqual(mapProject(m),b);assert.equal(live.length-prior.length,t.inserted.length);total+=t.changed.length+t.inserted.length;
+  const raw=read('normalized_data/'+table+'.csv');assert.equal(raw,read('public/'+table+'.csv'));const live=rows(table==="hostplants"?projectHagapteryx10PriorCsv(raw):projectSugiSaurisPriorNotesCsv(raw)),prior=rows(rawProject(raw));const m=new Map(live.map(z=>[z.record_id,z])),b=new Map(prior.map(z=>[z.record_id,z]));assert.equal(m.size,live.length);const t=f.tables[table];assert.equal(live.length,t.after_count);assert.equal(prior.length,t.before_count);assert.deepEqual(mapProject(m),b);assert.equal(live.length-prior.length,t.inserted.length);total+=t.changed.length+t.inserted.length;
   const changed=new Map(t.changed.map(v=>[v.before.record_id,v.after]));assert.deepEqual(live,[...prior.map(z=>changed.get(z.record_id)||z),...t.inserted.map(z=>z.record)]);
   for(const z of t.changed){assert.deepEqual(m.get(z.after.record_id),z.after);assert.deepEqual(b.get(z.before.record_id),z.before);const rb=new Map(m);rb.set(z.before.record_id,z.before);assert.throws(()=>mapProject(rb));for(const [k,v] of Object.entries(z.after)){const bad=new Map(m);bad.set(z.after.record_id,{...z.after,[k]:v+'tamper'});assert.throws(()=>mapProject(bad));}}
   for(const z of t.inserted){assert.deepEqual(m.get(z.record.record_id),z.record);assert.ok(!b.has(z.record.record_id));const bad=new Map(m);bad.delete(z.record.record_id);assert.throws(()=>mapProject(bad));for(const [k,v] of Object.entries(z.record)){const bad=new Map(m);bad.set(z.record.record_id,{...z.record,[k]:v+'tamper'});assert.throws(()=>mapProject(bad));}}
