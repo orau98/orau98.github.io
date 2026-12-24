@@ -1,0 +1,8 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import {stdIICaptive8Fixture as f,projectStdIICaptive8PriorCsv} from './helpers/stdII-captive8-successor.mjs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z);
+test('eight exact Standard II explicit captive conditions; prior raw rows, host identity, and all independent records preserved',()=>{
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const prev=projectStdIICaptive8PriorCsv(raw),live=rows(raw),prior=rows(prev),changes=new Map(f.changes.map(z=>[z.before.record_id,z])),after=new Map(live.map(z=>[z.record_id,z]));
+ assert.equal(changes.size,8);assert.equal(prior.length,21998);assert.equal(live.length,21998);assert.deepEqual(live,prior.map(z=>changes.get(z.record_id)?.after||z));
+ for(const z of f.changes){assert.equal(z.before.observation_type,'野外（国内）');assert.equal(z.before.plant_part,'葉');assert.equal(z.after.observation_type,'飼育');assert.equal(z.after.plant_part,'');assert.equal(z.after.life_stage,'幼虫');assert.equal(z.after.reference,'日本産蛾類標準図鑑2');assert.deepEqual(z.after,{...z.before,observation_type:'飼育',plant_part:z.after.plant_part,notes:z.after.notes});assert.deepEqual(after.get(z.after.record_id),z.after);assert.equal(live.filter(x=>x.insect_id===z.after.insect_id&&x.plant_name===z.after.plant_name).length,z.after.record_id.endsWith('-002528')?2:1);assert.throws(()=>projectStdIICaptive8PriorCsv(raw.replace(z.afterRaw,z.beforeRaw)));}
+ for(const z of f.retained_same_insect_rows)assert.deepEqual(after.get(z.record_id),z);
+});
