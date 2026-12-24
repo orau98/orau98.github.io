@@ -213,6 +213,39 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Source-verified additional parentheses-only former labels are technical route/search aliases, not synonyms.
+  'species-4569': { names: ["Hupodonta lignea (Matsumura, 1919)"], metaSlug: "hupodonta-lignea" },
+  'species-4654': { names: ["Epinotodonta fumosa (Matsumura, 1919)"], metaSlug: "epinotodonta-fumosa" },
+  'species-4586': { names: ["Phalera angustipennis (Matsumura, 1919)"], metaSlug: "phalera-angustipennis" },
+  'species-4585': { names: ["Phalera takasagoensis (Matsumura, 1919)"], metaSlug: "phalera-takasagoensis" },
+  'species-4595': { names: ["Neodrymonia coreana (Matsumura, 1922)"], metaSlug: "neodrymonia-coreana" },
+  'species-4656': { names: ["Takadonta takamukui (Matsumura, 1920)"], metaSlug: "takadonta-takamukui" },
+  'species-4624': { names: ["Hiradonta takaonis (Matsumura, 1924)"], metaSlug: "hiradonta-takaonis" },
+  'species-4794': { names: ["Nudaria ranruna (Matsumura, 1927)"], metaSlug: "nudaria-ranruna" },
+  'species-4715': { names: ["Lymantria minomonis (Matsumura, 1933)"], metaSlug: "lymantria-minomonis" },
+  'species-4604': { names: ["Stauropus teikichiana (Matsumura, 1929)"], metaSlug: "stauropus-teikichiana" },
+  'species-4671': { names: ["Notodonta stigmatica (Matsumura, 1920)"], metaSlug: "notodonta-stigmatica" },
+  'species-4554': { names: ["Phycidopsis albovittata (Hampson, 1893)"], metaSlug: "phycidopsis-albovittata" },
+  'species-4997': { names: ["Rivula basalis (Hampson, 1891)"], metaSlug: "rivula-basalis" },
+  'species-5033': { names: ["Prolophota trigonifera (Hampson, 1896)"], metaSlug: "prolophota-trigonifera" },
+  'species-4936': { names: ["Selepa molybdea (Hampson, 1912)"], metaSlug: "selepa-molybdea" },
+  'species-4995': { names: ["Rivula plumipes (Hampson, 1907)"], metaSlug: "rivula-plumipes" },
+  'species-4996': { names: ["Rivula cognata (Hampson, 1912)"], metaSlug: "rivula-cognata" },
+  'species-4820': { names: ["Utetheisa pulchelloides (Hampson, 1907)"], metaSlug: "utetheisa-pulchelloides" },
+  'species-5012': { names: ["Raparna roseata (Wileman & South, 1917)"], metaSlug: "raparna-roseata" },
+  'species-4638': { names: ["Drymonia basalis (Wileman & South, 1917)"], metaSlug: "drymonia-basalis" },
+  'species-4563': { names: ["Tarsolepis japonica (Wileman & South, 1917)"], metaSlug: "tarsolepis-japonica" },
+  'species-4577': { names: ["Spatalia jezoensis (Wileman & South, 1916)"], metaSlug: "spatalia-jezoensis" },
+  'species-4891': { names: ["Nola furumii (Sasaki & Jinbo, 2010)"], metaSlug: "nola-furumii" },
+  'species-4993': { names: ["Rivula albipunctata (Yoshimoto, 1996)"], metaSlug: "rivula-albipunctata" },
+  'species-4775': { names: ["Siccia shikatai (Kishida, 2010)"], metaSlug: "siccia-shikatai" },
+  'species-4776': { names: ["Siccia kimurai (Kishida, 2010)"], metaSlug: "siccia-kimurai" },
+  'species-4987': { names: ["Rivula sugii (Kishida, 2010)"], metaSlug: "rivula-sugii" },
+  'species-4992': { names: ["Rivula yoshimotoi (Kishida, 2010)"], metaSlug: "rivula-yoshimotoi" },
+  'species-5404': { names: ["Catocala columbina (Leech, 1900)"], metaSlug: "catocala-columbina" },
+  'species-5009': { names: ["Panilla costipunctata (Leech, 1900)"], metaSlug: "panilla-costipunctata" },
+  'species-5416': { names: ["Catocala intacta (Leech, 1889)"], metaSlug: "catocala-intacta" },
+  'species-5398': { names: ["Catocala separans (Leech, 1889)"], metaSlug: "catocala-separans" },
   // Source-verified Walker/Butler parentheses-only former labels are technical route/search aliases, not synonyms.
   'species-5158': { names: ["Hypena lignealis (Walker, 1866)"], metaSlug: "hypena-lignealis" },
   'species-5162': { names: ["Hypena narratalis (Walker, 1859)"], metaSlug: "hypena-narratalis" },
@@ -525,5 +558,5 @@ export const getInsectIdByPreviousRouteName = (name) => previousRouteIds.get(nam
 export const getPreviousInsectRouteNames = (id) => previousTaxonRoutes[id]?.names || [];
 export const getPreviousInsectMetaSlug = (id) => previousTaxonRoutes[id]?.metaSlug || '';
 
-const sourceVerifiedFormerSearchIds = new Set(["species-5158", "species-5162", "species-5371", "species-5387", "species-5388", "species-5417", "species-4581", "species-4688", "species-5014", "species-5016", "species-5247", "species-5405", "species-5410", "species-5413", "species-4763", "species-4681", "species-4632", "species-4660", "species-4464", "species-4826", "species-4847", "species-4691", "species-5442", "species-4555", "species-4930", "species-4833", "species-4804", "species-4782", "species-4791", "species-4720", "species-4570", "species-4778", "species-5254", "species-4880", "species-4646", "species-5357", "species-0125", "species-3468", "species-4756", "species-4757", "species-5794", "species-SC021", "species-SC128", "species-SC174", "species-SC259", "species-SC274", "species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
+const sourceVerifiedFormerSearchIds = new Set(["species-4569", "species-4654", "species-4586", "species-4585", "species-4595", "species-4656", "species-4624", "species-4794", "species-4715", "species-4604", "species-4671", "species-4554", "species-4997", "species-5033", "species-4936", "species-4995", "species-4996", "species-4820", "species-5012", "species-4638", "species-4563", "species-4577", "species-4891", "species-4993", "species-4775", "species-4776", "species-4987", "species-4992", "species-5404", "species-5009", "species-5416", "species-5398", "species-5158", "species-5162", "species-5371", "species-5387", "species-5388", "species-5417", "species-4581", "species-4688", "species-5014", "species-5016", "species-5247", "species-5405", "species-5410", "species-5413", "species-4763", "species-4681", "species-4632", "species-4660", "species-4464", "species-4826", "species-4847", "species-4691", "species-5442", "species-4555", "species-4930", "species-4833", "species-4804", "species-4782", "species-4791", "species-4720", "species-4570", "species-4778", "species-5254", "species-4880", "species-4646", "species-5357", "species-0125", "species-3468", "species-4756", "species-4757", "species-5794", "species-SC021", "species-SC128", "species-SC174", "species-SC259", "species-SC274", "species-H494", "species-H946", "species-H366", "species-H019", "species-H192", "species-H113", "species-H705", "species-2330", "species-2312", "species-2586"]);
 export const getVerifiedFormerTaxonSearchAliases = id => sourceVerifiedFormerSearchIds.has(id) ? getPreviousInsectRouteNames(id) : [];

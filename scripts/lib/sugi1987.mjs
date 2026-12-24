@@ -1,3 +1,4 @@
+import { projectASc32SugiHistoricalTaxon } from './aSc32History.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -163,7 +164,7 @@ export function checkSugi(write = false) {
   const pairs = new Set();
   for (const row of [...ledger.records, ...followup.records]) {
     if (row.decision !== 'include') continue;
-    const insect = projectWalkerButlerSc35HistoricalTaxon(priorNextInsect(insects.get(row.insect_id)),'sugi');
+    const insect = projectASc32SugiHistoricalTaxon(projectWalkerButlerSc35HistoricalTaxon(priorNextInsect(insects.get(row.insect_id)),'sugi'));
     assert.equal(insect?.japanese_name, row.current_name, row.source_id);
     // Later primary taxonomic revision: only the exact audited successor may
     // stand in for the sealed 1987 ledger's historical name.
