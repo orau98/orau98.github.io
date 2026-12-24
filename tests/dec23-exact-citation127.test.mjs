@@ -1,3 +1,4 @@
+import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {projectCondition4Row} from './helpers/condition4-successor.mjs';
 import {projectPreyResidual9} from './helpers/prey-residual9-successor.mjs';
 import test from 'node:test';
@@ -92,7 +93,7 @@ function verify(rows){
   const byId=new Map(rows.map(row=>[row.record_id,row]));
   assert.equal(byId.size,rows.length);
   for(const {before,after,url} of changes){
-    assert.deepEqual(projectSuccessor(byId.get(after.record_id),after),after,after.record_id);
+    assert.deepEqual(projectSuccessor(projectJhj22Predecessor(byId.get(after.record_id)),after),after,after.record_id);
     assert.deepEqual({...before,reference:after.reference},after,after.record_id);
     const oldAtoms=before.reference.split(/[;；]/).map(x=>x.trim()).filter(Boolean);
     const newAtoms=after.reference.split(/[;；]/).map(x=>x.trim()).filter(Boolean);

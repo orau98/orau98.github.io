@@ -1,3 +1,4 @@
+import {jhj22Fixture,projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {condition4Fixture} from './helpers/condition4-successor.mjs';
 import {projectNominal2Successor} from './helpers/nominal2-successor.mjs';
 import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
@@ -151,6 +152,19 @@ test('all retained normalized host records preserve source metadata instead of f
   corrected.add(sugi165.id);
   assert.ok(corrected.size<=129,'bounded prior plus one exact original pupal collection');
 
+
+  const jhj22BlankIds=new Set();
+  const currentRows=new Map(hosts.map(r=>[r.record_id,r]));
+  for(const c of jhj22Fixture.changes){
+    assert.deepEqual(projectJhj22Predecessor(currentRows.get(c.id)),c.before,c.id);
+    if(!c.before.observation_type && c.after.observation_type){
+      assert.ok(records.has(c.id)&&!corrected.has(c.id),c.id);
+      corrected.add(c.id);
+      jhj22BlankIds.add(c.id);
+    }
+  }
+  assert.deepEqual(jhj22BlankIds,new Set(['hostplant-905896','hostplant-905905','hostplant-905910','hostplant-913243','hostplant-905939','hostplant-906052','hostplant-906053','hostplant-906709','hostplant-913418','hostplant-905949','hostplant-905982','hostplant-913281','hostplant-905950','hostplant-913280','hostplant-905988','hostplant-905989','hostplant-905999','hostplant-907336','hostplant-913327','hostplant-913354']));
+  assert.ok(corrected.size<=149,'bounded prior plus twenty exact JHJ original observations');
 
   // These two original blank-observation rows were archived because their
   // plant names duplicate different, incorrectly generalized taxon relations.
