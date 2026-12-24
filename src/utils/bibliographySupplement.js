@@ -1,6 +1,25 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "takizawa-2015-chrysomelidae-iii",
+    "title": "Notes on Japanese Chrysomelidae (Coleoptera), III",
+    "authors": [
+      "Haruo Takizawa"
+    ],
+    "year": "2015",
+    "journal": "Elytra, Tokyo, New Series",
+    "volume": "5",
+    "issue": "1",
+    "pages": "233-250",
+    "url": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=1",
+    "pageLinks": {
+      "p. 242": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=10",
+      "p. 243": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=11",
+      "pp. 242-243": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=10"
+    },
+    "type": "article"
+  },
+  {
     "key": "takizawa-2005-psylliodes",
     "title": "A revision of the genus Psylliodes Latreille in Japan (Chrysomelidae: Alticinae)",
     "authors": [

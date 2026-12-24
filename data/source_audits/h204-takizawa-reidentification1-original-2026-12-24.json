@@ -1,0 +1,147 @@
+{
+  "before": {
+    "record_id": "host-takizawa2005-chujoe-001",
+    "insect_id": "species-H202",
+    "plant_name": "ミツバコンロンソウ",
+    "plant_family": "アブラナ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "",
+    "life_stage": "成虫",
+    "reference": "takizawa-2005-psylliodes p. 182",
+    "notes": "岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし"
+  },
+  "after": {
+    "record_id": "host-takizawa2005-chujoe-001",
+    "insect_id": "species-H204",
+    "plant_name": "ミツバコンロンソウ",
+    "plant_family": "アブラナ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "",
+    "life_stage": "成虫",
+    "reference": "takizawa-2005-psylliodes p. 182; takizawa-2015-chrysomelidae-iii pp. 242-243",
+    "notes": "岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし / 2005年の原報はP. chujoeと同定したが、Takizawa（2015）pp. 242–243でP. sasakiiとして訂正された / 2015年の成虫のCardamine属植物の葉上記録は、2005年の摂食部位を示さない"
+  },
+  "prior_bibliography": {
+    "key": "takizawa-2005-psylliodes",
+    "title": "A revision of the genus Psylliodes Latreille in Japan (Chrysomelidae: Alticinae)",
+    "authors": [
+      "Haruo Takizawa"
+    ],
+    "year": "2005",
+    "journal": "Insecta Matsumurana, New Series",
+    "volume": "62",
+    "pages": "175-185",
+    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/10529/11/Takizawa-1.pdf#page=2",
+    "pageLinks": {
+      "p. 182": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/10529/11/Takizawa-1.pdf#page=9"
+    },
+    "type": "article"
+  },
+  "bibliography": {
+    "key": "takizawa-2015-chrysomelidae-iii",
+    "title": "Notes on Japanese Chrysomelidae (Coleoptera), III",
+    "authors": [
+      "Haruo Takizawa"
+    ],
+    "year": "2015",
+    "journal": "Elytra, Tokyo, New Series",
+    "volume": "5",
+    "issue": "1",
+    "pages": "233-250",
+    "url": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=1",
+    "pageLinks": {
+      "p. 242": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=10",
+      "p. 243": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=11",
+      "pp. 242-243": "https://coleoptera.sakura.ne.jp/ElytraNS/5-1_233.pdf#page=10"
+    },
+    "type": "article"
+  },
+  "taxa": [
+    {
+      "insect_id": "species-H202",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Psylliodes",
+      "subgenus": "Psylliodes",
+      "species": "chujoe",
+      "subspecies": "",
+      "author": "Madar",
+      "year": "1960",
+      "japanese_name": "チュウジョウナガスネトビハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Psylliodes (Psylliodes) chujoe Madar, 1960",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    {
+      "insect_id": "species-H204",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Alticini",
+      "tribe_jp": "",
+      "genus": "Psylliodes",
+      "subgenus": "Psylliodes",
+      "species": "sasakii",
+      "subspecies": "",
+      "author": "Takizawa",
+      "year": "2015",
+      "japanese_name": "ヒロアシナガスネトビハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Psylliodes (Psylliodes) sasakii Takizawa, 2015",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    }
+  ],
+  "plant_profile": {
+    "profile_id": "plant-profile-002859",
+    "plant_name": "ミツバコンロンソウ",
+    "scientific_name": "Cardamine anemonoides",
+    "family": "アブラナ科",
+    "family_latin": "BRASSICACEAE",
+    "genus_jp": "タネツケバナ属",
+    "genus_scientific": "Cardamine",
+    "habit": "多年草",
+    "height": "5～25cm",
+    "flower_period": "4～5月",
+    "distribution": "本州（関東地方以西）～九州に分布する",
+    "habitat": "山地の林下に生える多年草",
+    "similar_taxa": "",
+    "distinguishing_features": "",
+    "printed_page": "145",
+    "source": "日本の野生植物 第2巻",
+    "page": "73",
+    "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+  },
+  "source_evidence": {
+    "2005": {
+      "p175/pdf2": "70b083dd8f0ee977d76748108382679a2e5f5312137ec9929fc8a3e7dda4322a",
+      "p181/pdf8": "7bc37195a010cc1b541b9318ba17d58d6b03a1d36e8670fd6732b1d4190faf9a",
+      "p182/pdf9": "1d40920274fddb1dbf59b85a8735323385f737c34864fc968c4e90cc3ed1fd27"
+    },
+    "2015_pdf_sha256": "a555fb4beb7a29804e6f4679f0502d4660ce0844383cbb5d985d12f7cf313820",
+    "2015_p242_pdf10_sha256": "03f2f018a7666453d2d3e05ab0d9c6ae1a24a610fce469aed25a84ca66b15074",
+    "2015_p243_pdf11_sha256": "f4e800897ef4b9bbf433a5b8c5addb51087359e7873d8935509f271dd60301e09",
+    "scope": "Original 2015 p242 P. sasakii n.sp. explicitly cites P. chujoe: Takizawa2005:181; p243 original prior species erroneous as P.chujoe, Cardamine anemonoides host and adults found on Cardamine leaves, not a 2005 feeding tissue. Root and Family independent original image verification. Preserve original 2005 observed adult feeding at Kagamino; canonical H204 re-identification exact."
+  },
+  "root_approval": "Exact same-row successor, H202 never published, H204 only production safe. No new count, preserve 2005 source and add 2015 source.",
+  "before_sha256": "5c0913a562d0a4f6a44a6f7f7ad86c703f4eca16a65c096c58844b9cbf7a443d",
+  "after_sha256": "2d79bcdaf9c61fe086dec88d113f66ddf71852e57ffa7928176370158ce63403",
+  "before_count": 21999,
+  "after_count": 21999,
+  "beforeRaw": "host-takizawa2005-chujoe-001,species-H202,ミツバコンロンソウ,アブラナ科,野外（国内）,,成虫,takizawa-2005-psylliodes p. 182,岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし\r\n",
+  "afterRaw": "host-takizawa2005-chujoe-001,species-H204,ミツバコンロンソウ,アブラナ科,野外（国内）,,成虫,takizawa-2005-psylliodes p. 182; takizawa-2015-chrysomelidae-iii pp. 242-243,岡山県鏡野町で多数の成虫がミツバコンロンソウ Cardamine anemonoides を摂食するのを観察 / 摂食部位は明記なし / 2005年の原報はP. chujoeと同定したが、Takizawa（2015）pp. 242–243でP. sasakiiとして訂正された / 2015年の成虫のCardamine属植物の葉上記録は、2005年の摂食部位を示さない\r\n",
+  "bib_before_sha256": "c825bd7d96c9e10094857d6b268784d667ea87f81eb31fea21bad854408e3329",
+  "bib_after_sha256": "6612cf47ae83a7547387289052b5b78e3ec4951fe21106612936f6ff561e199a"
+}
