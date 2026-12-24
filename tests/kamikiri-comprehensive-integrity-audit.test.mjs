@@ -72,6 +72,11 @@ function restorePendingState(root) {
   const insectsPath = path.join(root, 'normalized_data', 'insects.csv');
   const insects = readCsv(insectsPath);
   for (const action of ledger.metadata_cleanup_actions) {
+    // The original July fixture predates the later synonym merge.
+    if (action.insect_id === 'species-22707' && !insects.some(row => row.insect_id === action.insect_id)) {
+      assert.ok(insects.find(row => row.insect_id === 'species-22706')?.synonyms.includes('Olenecamptus bilobus nipponensis'));
+      insects.push(action.before);
+    }
     const index = insects.findIndex((row) => row.insect_id === action.insect_id);
     assert.notEqual(index, -1);
     insects[index] = action.before;

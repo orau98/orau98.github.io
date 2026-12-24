@@ -12,7 +12,7 @@ const rows=toObjects(parseCsv(normalized));
 const byId=new Map(rows.map(x=>[x.insect_id,x]));
 test('237 aphid original-image nomenclature corrections hold in both mirrors and preserve the complete taxon ID set',()=>{
  assert.equal(normalized,publicCopy);
- assert.equal(rows.length,10079);
+ assert.equal(rows.length,10078);
  assert.equal(rows.length,byId.size);
  for(const row of aphidLedger.changes) {
   assert.equal(row.before.insect_id,row.id);

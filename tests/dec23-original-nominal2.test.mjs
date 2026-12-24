@@ -15,8 +15,8 @@ const insects=toObjects(parseCsv(read('../normalized_data/insects.csv'))).map(({
 test('two exact primary-image spelling and authority-punctuation corrections preserve all other insect fields and IDs',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'bc3015e4396df773030227a5ff921bfc953974e73f005cec35c20f87b4ed382b');
  assert.equal(read('../normalized_data/insects.csv'),read('../public/insects.csv'));
- assert.equal(insects.length,10079);
- assert.equal(new Set(insects.map(r=>r.insect_id)).size,10079);
+ assert.equal(insects.length,10078);
+ assert.equal(new Set(insects.map(r=>r.insect_id)).size,10078);
  assert.deepEqual(f.changes.map(c=>c.id),['species-2936','species-23155']);
  for(const c of f.changes){
   assert.deepEqual(Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]).sort(),c.fields);

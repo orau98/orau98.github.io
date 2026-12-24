@@ -171,6 +171,15 @@ function comprehensiveAuditState() {
     const idColumn = kind === 'insect' ? 'insect_id' : 'record_id';
     const id = clean(action.before?.[idColumn] || action.after?.[idColumn]);
     const current = byKind[kind].get(id);
+    // The four older host assertions were superseded by page-specific rechecks.
+    if (!current && action.after?.insect_id === 'species-22707' && !byKind.insect.has('species-22707')
+      && byKind.insect.get('species-22706')?.synonyms.includes('Olenecamptus bilobus nipponensis')
+      && collections.note.filter(row => row.insect_id === 'species-22707').length === 2) {
+      if (kind === 'insect') return 'applied';
+      if (kind === 'host' && collections.host.some(row => row.insect_id === 'species-22706'
+        && row.record_id.startsWith('host-recheck-22706-') && row.reference === '日本産カミキリムシ p. 610'
+        && row.plant_name === action.after.plant_name && row.plant_family === action.after.plant_family)) return 'applied';
+    }
     if (action.op.startsWith('delete_')) {
       if (!current) return 'applied';
       if (same(current, action.before, kind)) return 'pending';
