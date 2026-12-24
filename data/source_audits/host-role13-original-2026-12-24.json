@@ -1,0 +1,1160 @@
+{
+  "scope": "Original-page verified conditions on 13 existing records only: wild larval leaf/flower-bud associations, specific plant part and previously blank stage precision, uncertain Glenea feeding trace. All existing source records, taxon names and plant identities preserved. Kishida existing citation retained alongside directly examined original Tominaga article; no inferred wild ingestion.",
+  "before_sha256": "e66133cbd9905627c626444dd9a481ce6835bc7f5ab95ecd07c372a8d9d8cf18",
+  "after_sha256": "2d2e4740648ef7e2c44fd07289883a500566ffd1ce7f49b8dc982b1d40c82505",
+  "before_count": 22045,
+  "after_count": 22045,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-913379",
+        "insect_id": "species-4794",
+        "plant_name": "ミミズバイ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-169-nishihara-1992a p. 331",
+        "notes": "ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認"
+      },
+      "after": {
+        "record_id": "hostplant-913379",
+        "insect_id": "species-4794",
+        "plant_name": "ミミズバイ",
+        "plant_family": "ハイノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-169-nishihara-1992a p. 331",
+        "notes": "ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認 / 中齢から終齢の幼虫が野外と飼育下で葉を摂食したことを確認（西原1992 pp.331–333）"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-11.jpg",
+          "sha256": "61998429fb253ced46e57da355bb452ee0c318f652f13793dfc0809d4d024d23"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-12.jpg",
+          "sha256": "e543f12ec626cfee2dfecc7fbaecaff4828ca254899cfaf1bea9faa276c9b6b9"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-13.jpg",
+          "sha256": "cb10da0e77ded9742c885cc4e3e6ffa745a0de13a90953364ffec89bdf29b951"
+        }
+      ],
+      "evidence": "Summary on p333 explicitly all three plant leaves eaten by middle to mature larvae in field and captivity; p331–332 data; existing three Standard II records distinct sources retained.",
+      "beforeRaw": "hostplant-913379,species-4794,ミミズバイ,ハイノキ科,,,,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認\r\n",
+      "afterRaw": "hostplant-913379,species-4794,ミミズバイ,ハイノキ科,野外（国内）,葉,幼虫,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認 / 中齢から終齢の幼虫が野外と飼育下で葉を摂食したことを確認（西原1992 pp.331–333）\r\n",
+      "changedFields": [
+        "observation_type",
+        "plant_part",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913380",
+        "insect_id": "species-4794",
+        "plant_name": "ヒサカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-169-nishihara-1992a p. 331",
+        "notes": "ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認"
+      },
+      "after": {
+        "record_id": "hostplant-913380",
+        "insect_id": "species-4794",
+        "plant_name": "ヒサカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-169-nishihara-1992a p. 331",
+        "notes": "ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認 / 中齢から終齢の幼虫が野外と飼育下で葉を摂食したことを確認（西原1992 pp.331–333）"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-11.jpg",
+          "sha256": "61998429fb253ced46e57da355bb452ee0c318f652f13793dfc0809d4d024d23"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-12.jpg",
+          "sha256": "e543f12ec626cfee2dfecc7fbaecaff4828ca254899cfaf1bea9faa276c9b6b9"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-13.jpg",
+          "sha256": "cb10da0e77ded9742c885cc4e3e6ffa745a0de13a90953364ffec89bdf29b951"
+        }
+      ],
+      "evidence": "Summary on p333 explicitly all three plant leaves eaten by middle to mature larvae in field and captivity; p331–332 data; existing three Standard II records distinct sources retained.",
+      "beforeRaw": "hostplant-913380,species-4794,ヒサカキ,モッコク科,,,,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認\r\n",
+      "afterRaw": "hostplant-913380,species-4794,ヒサカキ,モッコク科,野外（国内）,葉,幼虫,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認 / 中齢から終齢の幼虫が野外と飼育下で葉を摂食したことを確認（西原1992 pp.331–333）\r\n",
+      "changedFields": [
+        "observation_type",
+        "plant_part",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913381",
+        "insect_id": "species-4794",
+        "plant_name": "サカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-169-nishihara-1992a p. 331",
+        "notes": "ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認"
+      },
+      "after": {
+        "record_id": "hostplant-913381",
+        "insect_id": "species-4794",
+        "plant_name": "サカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-169-nishihara-1992a p. 331",
+        "notes": "ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認 / 中齢から終齢の幼虫が野外と飼育下で葉を摂食したことを確認（西原1992 pp.331–333）"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-11.jpg",
+          "sha256": "61998429fb253ced46e57da355bb452ee0c318f652f13793dfc0809d4d024d23"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-12.jpg",
+          "sha256": "e543f12ec626cfee2dfecc7fbaecaff4828ca254899cfaf1bea9faa276c9b6b9"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj169-13.jpg",
+          "sha256": "cb10da0e77ded9742c885cc4e3e6ffa745a0de13a90953364ffec89bdf29b951"
+        }
+      ],
+      "evidence": "Summary on p333 explicitly all three plant leaves eaten by middle to mature larvae in field and captivity; p331–332 data; existing three Standard II records distinct sources retained.",
+      "beforeRaw": "hostplant-913381,species-4794,サカキ,モッコク科,,,,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認\r\n",
+      "afterRaw": "hostplant-913381,species-4794,サカキ,モッコク科,野外（国内）,葉,幼虫,ga-tsushin-169-nishihara-1992a p. 331,ミミズバイ・ヒサカキ・サカキの生葉を食草として確認 / コケガ亜科の食葉性を確認 / 中齢から終齢の幼虫が野外と飼育下で葉を摂食したことを確認（西原1992 pp.331–333）\r\n",
+      "changedFields": [
+        "observation_type",
+        "plant_part",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-906713",
+        "insect_id": "species-4812",
+        "plant_name": "ウスベニニガナ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-197-tominaga-1998 p. 353",
+        "notes": "ウスベニニガナ Emilia sonchifolia（キク科）を食草と確認"
+      },
+      "after": {
+        "record_id": "hostplant-906713",
+        "insect_id": "species-4812",
+        "plant_name": "ウスベニニガナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉・花蕾",
+        "life_stage": "幼虫",
+        "reference": "ga-tsushin-197-tominaga-1998 p. 353",
+        "notes": "ウスベニニガナ Emilia sonchifolia（キク科）を食草と確認 / 1997年8月に飼育で摂食を確認し、9月に沖縄県東風平町の自宅庭で幼虫の自然発生を確認 / 若齢幼虫が葉裏と蕾を食べていた（富永1998 p.353）"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj197-01.jpg",
+          "sha256": "dbbe8a4da003834ac1cc38518d2bb24ee2bf0f4d3532b1c46cf5d7e18e5c7d9e"
+        }
+      ],
+      "evidence": "Original p353 Fig1,2 and text: both wild garden occurrence September and August feeding test; no adult nectar claim.",
+      "beforeRaw": "hostplant-906713,species-4812,ウスベニニガナ,キク科,,,,ga-tsushin-197-tominaga-1998 p. 353,ウスベニニガナ Emilia sonchifolia（キク科）を食草と確認\r\n",
+      "afterRaw": "hostplant-906713,species-4812,ウスベニニガナ,キク科,野外（国内）,葉・花蕾,幼虫,ga-tsushin-197-tominaga-1998 p. 353,ウスベニニガナ Emilia sonchifolia（キク科）を食草と確認 / 1997年8月に飼育で摂食を確認し、9月に沖縄県東風平町の自宅庭で幼虫の自然発生を確認 / 若齢幼虫が葉裏と蕾を食べていた（富永1998 p.353）\r\n",
+      "changedFields": [
+        "observation_type",
+        "plant_part",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-907287",
+        "insect_id": "species-4950",
+        "plant_name": "リュウキュウガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010)",
+        "notes": "富永（2008）が石垣島のリュウキュウガキから幼虫2頭を採集し、飼育羽化を確認（蛾類通信250:444–446）"
+      },
+      "after": {
+        "record_id": "hostplant-907287",
+        "insect_id": "species-4950",
+        "plant_name": "リュウキュウガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "Kishida, Y. (2010); ga-tsushin-250-tominaga-2008 p. 445",
+        "notes": "富永（2008）が2007年10月11日に石垣島嵩田林道の若葉のあるリュウキュウガキから幼虫2頭を採集 / 飼育中の終齢幼虫の葉の摂食（Fig.2）と10月26日・27日の羽化を記録（蛾類通信250:444–446） / 岸田（2010 p.66）は旧Labanda sp.を本種として記載し、この食草記録を引用している"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj250-02.jpg",
+          "sha256": "4ff98b1d2df2c2be2dd27b81cc06833d3a55dea4622a510b3519378d6f717492"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj250-03.jpg",
+          "sha256": "f8e1ee8512e543bca5e8548e0764fb7e87f7e217f58c9a89b746078ee77bd770"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj250-04.jpg",
+          "sha256": "e28a8f62287ee8aaa8305654db77dee51342cd83672afc690cb93cfe457b5612"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/kishida-24.jpg",
+          "sha256": "27771690b9ff7cb382111cb51528d32594573bf47a184d3f96fb089d4925bfe4"
+        }
+      ],
+      "evidence": "Taxon bridge exact p66, field larvae collected, Fig2 feeding within rearing context, separate direct field association versus captive feeding. Retain Kishida citation and exact primary source. Prior Condition8 before projection required.",
+      "beforeRaw": "hostplant-907287,species-4950,リュウキュウガキ,カキノキ科,,,幼虫,\"Kishida, Y. (2010)\",富永（2008）が石垣島のリュウキュウガキから幼虫2頭を採集し、飼育羽化を確認（蛾類通信250:444–446）\r\n",
+      "afterRaw": "hostplant-907287,species-4950,リュウキュウガキ,カキノキ科,野外（国内）,葉,幼虫,\"Kishida, Y. (2010); ga-tsushin-250-tominaga-2008 p. 445\",富永（2008）が2007年10月11日に石垣島嵩田林道の若葉のあるリュウキュウガキから幼虫2頭を採集 / 飼育中の終齢幼虫の葉の摂食（Fig.2）と10月26日・27日の羽化を記録（蛾類通信250:444–446） / 岸田（2010 p.66）は旧Labanda sp.を本種として記載し、この食草記録を引用している\r\n",
+      "changedFields": [
+        "observation_type",
+        "plant_part",
+        "reference",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-909879",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-909879",
+        "insect_id": "species-23008",
+        "plant_name": "ハチジョウイボタ",
+        "plant_family": "モクセイ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "sayabane-5-takakuwa-2012-glenea",
+        "notes": "2011年8月5〜6日、御蔵島でハチジョウイボタに痕跡的な食痕を認めたが、シラホシカミキリ属によるかは未確認（高桑2012 p.53）"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/glenea-1.jpg",
+          "sha256": "a1d9a8c0cdbc145685cb96a184948d9f5a2958c884d267df9346c3092e2f85fe"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/glenea-2.jpg",
+          "sha256": "bf2203999518cdb4bb41abd6c21e7bcdaabaac401c7f1c0207ea5805c23c20e6"
+        }
+      ],
+      "evidence": "Source explicitly cannot determine even genus; match 909878/80/81 convention. No positive feeding/stage claim.",
+      "beforeRaw": "hostplant-909879,species-23008,ハチジョウイボタ,モクセイ科,,,幼虫,sayabane-5-takakuwa-2012-glenea,\r\n",
+      "afterRaw": "hostplant-909879,species-23008,ハチジョウイボタ,モクセイ科,摂食未確認,,,sayabane-5-takakuwa-2012-glenea,2011年8月5〜6日、御蔵島でハチジョウイボタに痕跡的な食痕を認めたが、シラホシカミキリ属によるかは未確認（高桑2012 p.53）\r\n",
+      "changedFields": [
+        "observation_type",
+        "life_stage",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "host-citation-1987-140-004411",
+        "insect_id": "species-6147",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+        "notes": "長野県上田市山口でコナラの新芽を食べていた終齢幼虫を観察"
+      },
+      "after": {
+        "record_id": "host-citation-1987-140-004411",
+        "insect_id": "species-6147",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+        "notes": "長野県上田市山口でコナラの新芽を食べていた終齢幼虫を観察"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj140-07.jpg",
+          "sha256": "2e1e16f391cb15370e76aaf14578ddd420328ec30f0ad0c3be568273dc435c8a"
+        }
+      ],
+      "evidence": "Nishio p231 direct last instar eating Quercus serrata new shoots in Ueda 1986-04-30 23h.",
+      "beforeRaw": "host-citation-1987-140-004411,species-6147,コナラ,ブナ科,野外（国内）,葉,幼虫,西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」,長野県上田市山口でコナラの新芽を食べていた終齢幼虫を観察\r\n",
+      "afterRaw": "host-citation-1987-140-004411,species-6147,コナラ,ブナ科,野外（国内）,新芽,幼虫,西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」,長野県上田市山口でコナラの新芽を食べていた終齢幼虫を観察\r\n",
+      "changedFields": [
+        "plant_part"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913342",
+        "insect_id": "species-5424",
+        "plant_name": "マルバハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "after": {
+        "record_id": "hostplant-913342",
+        "insect_id": "species-5424",
+        "plant_name": "マルバハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-03.jpg",
+          "sha256": "378e1a969c915d09266095af5f77f148582bb9c034cfacf2aa79a588e70f38cd"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-04.jpg",
+          "sha256": "05d70a12b51e3fce9edc278d55c374e1ae15979b022b45094a2a363099c9c252"
+        }
+      ],
+      "evidence": "Nishio p275 field larvae from these four plants; p276 English summary last instar feeding; Fig1 leaves for marubahagi only.",
+      "beforeRaw": "hostplant-913342,species-5424,マルバハギ,マメ科,野外（国内）,,,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "afterRaw": "hostplant-913342,species-5424,マルバハギ,マメ科,野外（国内）,葉,幼虫,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "changedFields": [
+        "plant_part",
+        "life_stage"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913343",
+        "insect_id": "species-5424",
+        "plant_name": "キハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "after": {
+        "record_id": "hostplant-913343",
+        "insect_id": "species-5424",
+        "plant_name": "キハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-03.jpg",
+          "sha256": "378e1a969c915d09266095af5f77f148582bb9c034cfacf2aa79a588e70f38cd"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-04.jpg",
+          "sha256": "05d70a12b51e3fce9edc278d55c374e1ae15979b022b45094a2a363099c9c252"
+        }
+      ],
+      "evidence": "Nishio p275 field larvae from these four plants; p276 English summary last instar feeding; Fig1 leaves for marubahagi only.",
+      "beforeRaw": "hostplant-913343,species-5424,キハギ,マメ科,野外（国内）,,,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "afterRaw": "hostplant-913343,species-5424,キハギ,マメ科,野外（国内）,,幼虫,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "changedFields": [
+        "life_stage"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913344",
+        "insect_id": "species-5424",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "after": {
+        "record_id": "hostplant-913344",
+        "insect_id": "species-5424",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-03.jpg",
+          "sha256": "378e1a969c915d09266095af5f77f148582bb9c034cfacf2aa79a588e70f38cd"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-04.jpg",
+          "sha256": "05d70a12b51e3fce9edc278d55c374e1ae15979b022b45094a2a363099c9c252"
+        }
+      ],
+      "evidence": "Nishio p275 field larvae from these four plants; p276 English summary last instar feeding; Fig1 leaves for marubahagi only.",
+      "beforeRaw": "hostplant-913344,species-5424,ヤマハギ,マメ科,野外（国内）,,,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "afterRaw": "hostplant-913344,species-5424,ヤマハギ,マメ科,野外（国内）,,幼虫,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "changedFields": [
+        "life_stage"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-913345",
+        "insect_id": "species-5424",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "after": {
+        "record_id": "hostplant-913345",
+        "insect_id": "species-5424",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」",
+        "notes": "マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-03.jpg",
+          "sha256": "378e1a969c915d09266095af5f77f148582bb9c034cfacf2aa79a588e70f38cd"
+        },
+        {
+          "path": "/tmp/atlas07d/NextRoles/jhj143-04.jpg",
+          "sha256": "05d70a12b51e3fce9edc278d55c374e1ae15979b022b45094a2a363099c9c252"
+        }
+      ],
+      "evidence": "Nishio p275 field larvae from these four plants; p276 English summary last instar feeding; Fig1 leaves for marubahagi only.",
+      "beforeRaw": "hostplant-913345,species-5424,フジ,マメ科,野外（国内）,,,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "afterRaw": "hostplant-913345,species-5424,フジ,マメ科,野外（国内）,,幼虫,西尾規孝 (1987) 蛾類通信143号「アサマクビグロクチバの生活史」,マルバハギ Lespedeza cyrtobotrya、キハギ L. buergeri、ヤマハギ L. bicolor、フジ Wisteria floribunda から幼虫を確認 / これまでのカシワに加えてマメ科植物が主たる食草であることが判明\r\n",
+      "changedFields": [
+        "life_stage"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002911",
+        "insect_id": "species-4891",
+        "plant_name": "メヒルギ",
+        "plant_family": "ヒルギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002911",
+        "insect_id": "species-4891",
+        "plant_name": "メヒルギ",
+        "plant_family": "ヒルギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": "幼虫がメヒルギから採集され、飼育羽化した / 摂食部位は原典に明記されていない"
+      },
+      "images": [
+        {
+          "path": "/tmp/cII/029.jpg",
+          "sha256": "2e51169794e502c85acf82d44c4cec000737b90e74a7194d3ebc122de166e341"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/jhj256-03.jpg",
+          "sha256": "a3c396c55ae456068c835f0a31c076077b9af995e2345eac76cef06cc9c68f1a"
+        }
+      ],
+      "evidence": "Standard II p174 and original p123, no part; exact Nola furumii.",
+      "beforeRaw": "hostplant-002911,species-4891,メヒルギ,ヒルギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002911,species-4891,メヒルギ,ヒルギ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2,幼虫がメヒルギから採集され、飼育羽化した / 摂食部位は原典に明記されていない\r\n",
+      "changedFields": [
+        "plant_part",
+        "notes"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-002912",
+        "insect_id": "species-4892",
+        "plant_name": "オヒルギ",
+        "plant_family": "ヒルギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-002912",
+        "insect_id": "species-4892",
+        "plant_name": "オヒルギ",
+        "plant_family": "ヒルギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cII/029.jpg",
+          "sha256": "2e51169794e502c85acf82d44c4cec000737b90e74a7194d3ebc122de166e341"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/jhj256-02.jpg",
+          "sha256": "d4a7649269ea4ecedb5b91959a3ca9c0d739a0989cc7707ebb257aed08de5c7c"
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/jhj256-03.jpg",
+          "sha256": "a3c396c55ae456068c835f0a31c076077b9af995e2345eac76cef06cc9c68f1a"
+        }
+      ],
+      "evidence": "Standard II p175 and original pp122–123 explicitly flowers of Bruguiera gymnorrhiza, not leaves.",
+      "beforeRaw": "hostplant-002912,species-4892,オヒルギ,ヒルギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "afterRaw": "hostplant-002912,species-4892,オヒルギ,ヒルギ科,野外（国内）,花,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "changedFields": [
+        "plant_part"
+      ]
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-002748",
+      "insect_id": "species-4794",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002749",
+      "insect_id": "species-4794",
+      "plant_name": "ミミズバイ",
+      "plant_family": "ハイノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002750",
+      "insect_id": "species-4794",
+      "plant_name": "ヒサカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002751",
+      "insect_id": "species-4794",
+      "plant_name": "サカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002769",
+      "insect_id": "species-4812",
+      "plant_name": "ヨブスマソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003192",
+      "insect_id": "species-5424",
+      "plant_name": "マルバハギ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003193",
+      "insect_id": "species-5424",
+      "plant_name": "キハギ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003194",
+      "insect_id": "species-5424",
+      "plant_name": "ヤマハギ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003195",
+      "insect_id": "species-5424",
+      "plant_name": "フジ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003196",
+      "insect_id": "species-5424",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003197",
+      "insect_id": "species-5424",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004411",
+      "insect_id": "species-6147",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "不明（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004412",
+      "insect_id": "species-6147",
+      "plant_name": "サクラ",
+      "plant_family": "バラ科",
+      "observation_type": "不明（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "host-citation-1987-140-004412",
+      "insect_id": "species-6147",
+      "plant_name": "サクラ",
+      "plant_family": "バラ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "notes": "コナラで採集した終齢幼虫に飼育下で与え、摂食を確認"
+    },
+    {
+      "record_id": "hostplant-004413",
+      "insect_id": "species-6147",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "不明（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "host-citation-1987-140-004413",
+      "insect_id": "species-6147",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "notes": "コナラで採集した終齢幼虫に飼育下で与え、摂食を確認"
+    },
+    {
+      "record_id": "hostplant-004414",
+      "insect_id": "species-6147",
+      "plant_name": "ヤナギ",
+      "plant_family": "ヤナギ科",
+      "observation_type": "不明（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "host-citation-1987-140-004414",
+      "insect_id": "species-6147",
+      "plant_name": "ヤナギ",
+      "plant_family": "ヤナギ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "西尾規孝 (1987) 蛾類通信140号「オオシモフリヨトウの幼虫」",
+      "notes": "コナラで採集した終齢幼虫に飼育下で与え、摂食を確認"
+    },
+    {
+      "record_id": "hostplant-904223",
+      "insect_id": "species-4794",
+      "plant_name": "セイタカアワダチソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904224",
+      "insect_id": "species-4794",
+      "plant_name": "ヒヨドリバナ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909853",
+      "insect_id": "species-23008",
+      "plant_name": "タマアジサイ",
+      "plant_family": "アジサイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉・葉柄・若枝",
+      "life_stage": "成虫",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "御蔵島で成虫と後食痕を確認 / 葉・葉柄、ときに若枝"
+    },
+    {
+      "record_id": "hostplant-909854",
+      "insect_id": "species-23008",
+      "plant_name": "ラセイタソウ",
+      "plant_family": "イラクサ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 著者は両種が後食した可能性が強いとしたが、後食中の個体は未確認（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909855",
+      "insect_id": "species-23008",
+      "plant_name": "ハチジョウイチゴ",
+      "plant_family": "バラ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年6〜7月、御蔵島の葉上でシラホシカミキリ属2種の成虫と後食痕を確認 / 後食中の個体は未確認で種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909856",
+      "insect_id": "species-23008",
+      "plant_name": "オオムラサキシキブ",
+      "plant_family": "シソ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年7月5日、御蔵島でシラホシカミキリ属2種の成虫を葉上に確認し、少数の後食痕を認めた / 観察例が少なく種別の摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909857",
+      "insect_id": "species-23008",
+      "plant_name": "オオシマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年7月4日、御蔵島の下生え2箇所でシラホシカミキリ属の後食痕を確認 / 成虫の種別摂食は不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909858",
+      "insect_id": "species-23008",
+      "plant_name": "ゴトウヅル",
+      "plant_family": "ユキノシタ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-1-takakuwa-et-al-2011-mikurajima",
+      "notes": "2010年、御蔵島の1株からわずかなシラホシカミキリ属の後食痕を確認 / 2種ともに後食するかは不明（高桑ほか2011 pp. 18–21）"
+    },
+    {
+      "record_id": "hostplant-909878",
+      "insect_id": "species-23008",
+      "plant_name": "ハクサンボク",
+      "plant_family": "ガマズミ科",
+      "observation_type": "摂食未確認",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "sayabane-5-takakuwa-2012-glenea",
+      "notes": "2011年4月19日、御蔵島のハクサンボク低木に前年のものと思われるシラホシカミキリ属の後食痕を確認 / 同年8月5〜6日にも多数の後食痕を認めたが、種別の摂食は未確認（高桑2012 pp. 53–54）"
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-939dcfe4855a58",
+      "insect_id": "species-23008",
+      "plant_name": "広葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-bdff66250e2cfd",
+      "insect_id": "species-23008",
+      "plant_name": "針葉樹",
+      "plant_family": "",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-d35f1394bcd150",
+      "insect_id": "species-23008",
+      "plant_name": "カキノキ",
+      "plant_family": "カキノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-c5538f3ba24342",
+      "insect_id": "species-23008",
+      "plant_name": "シオジ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-2fd1e63d232b03",
+      "insect_id": "species-23008",
+      "plant_name": "ウメ",
+      "plant_family": "バラ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-e0fbe77d8ff841",
+      "insect_id": "species-23008",
+      "plant_name": "オオシラビソ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-aa5942b16800c9",
+      "insect_id": "species-23008",
+      "plant_name": "シラビソ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-21d79d631777b1",
+      "insect_id": "species-23008",
+      "plant_name": "カラマツ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-88b7c26fb0a0d7",
+      "insect_id": "species-23008",
+      "plant_name": "ツガ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-c88b33cfdd502d",
+      "insect_id": "species-23008",
+      "plant_name": "サワグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-45b4e5b4f20a70",
+      "insect_id": "species-23008",
+      "plant_name": "アカシデ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-929be55c12ce2e",
+      "insect_id": "species-23008",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-2f310aad65addd",
+      "insect_id": "species-23008",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-e60fc4d6c06d17",
+      "insect_id": "species-23008",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-a3740f07a2ef92",
+      "insect_id": "species-23008",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-9dc431d8c4aca8",
+      "insect_id": "species-23008",
+      "plant_name": "カナクギノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-c4c7e0827bad3e",
+      "insect_id": "species-23008",
+      "plant_name": "タブノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-1e0722c46ee10d",
+      "insect_id": "species-23008",
+      "plant_name": "フサザクラ",
+      "plant_family": "フサザクラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-ebd97fa39b1f6d",
+      "insect_id": "species-23008",
+      "plant_name": "ウワミズザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-4735febc9d933a",
+      "insect_id": "species-23008",
+      "plant_name": "ヤマザクラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-539b7dc68d6bb8",
+      "insect_id": "species-23008",
+      "plant_name": "アズキナシ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-d272b8c8e8a2ef",
+      "insect_id": "species-23008",
+      "plant_name": "ナナカマド",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-6f08f01a19ef75",
+      "insect_id": "species-23008",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-c2a9a527061556",
+      "insect_id": "species-23008",
+      "plant_name": "ヌルデ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-84d805c0829166",
+      "insect_id": "species-23008",
+      "plant_name": "テツカエデ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-comprehensive-9547cb7f71d1e4",
+      "insect_id": "species-23008",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-flower-2008-later-no332-001",
+      "insect_id": "species-4794",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    }
+  ]
+}

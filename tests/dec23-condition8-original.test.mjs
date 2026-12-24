@@ -1,3 +1,4 @@
+import {projectHostRole13PriorCsv} from './helpers/host-role13-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -8,7 +9,7 @@ import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getSourceLink,getReferenceMetaList} from '../src/utils/sourceLinks.js';
 import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const rows=toObjects(parseCsv(read('normalized_data/hostplants.csv'))).map(({__recordIndex,...r})=>r);
+const rows=toObjects(parseCsv(projectHostRole13PriorCsv(read('normalized_data/hostplants.csv')))).map(({__recordIndex,...r})=>r);
 test('eight original-image host condition corrections preserve identity, source, roles, and both mirrors',()=>{
  assert.equal(read('normalized_data/hostplants.csv'),read('public/hostplants.csv'));
  assertCondition8Current(rows);

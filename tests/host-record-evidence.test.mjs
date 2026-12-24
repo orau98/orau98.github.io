@@ -1,3 +1,4 @@
+import {hostRole13Fixture} from './helpers/host-role13-successor.mjs';
 import {butterflyPlant6Fixture} from './helpers/butterfly-plant6-successor.mjs';
 import {sugiSauris5Fixture} from './helpers/sugi-sauris5-successor.mjs';
 import {chuho156Fixture} from './helpers/chuho156-h685-successor.mjs';
@@ -254,6 +255,17 @@ test('all retained normalized host records preserve source metadata instead of f
     corrected.add(id);saurisBlankIds.add(id);
   }
   assert.deepEqual(saurisBlankIds,new Set(['hostplant-907301','hostplant-907622','hostplant-907302','hostplant-907623']));
+  const role13BlankIds=new Set();
+  for(const z of hostRole13Fixture.changes){
+    const id=z.before.record_id;
+    const {__recordIndex,...actual}=currentRows.get(id);
+    assert.deepEqual(actual,z.after,id);
+    if(!z.before.observation_type&&z.after.observation_type){
+      assert.ok(records.has(id)&&!corrected.has(id),id);
+      corrected.add(id);role13BlankIds.add(id);
+    }
+  }
+  assert.deepEqual(role13BlankIds,new Set(['hostplant-913379','hostplant-913380','hostplant-913381','hostplant-906713','hostplant-907287','hostplant-909879']));
   const aliasBlankIds=new Set();
   for(const z of butterflyPlant6Fixture.archived){
     assert.equal(z.retired.observation_type,'');

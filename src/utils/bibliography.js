@@ -3277,6 +3277,20 @@ export const bibliography = [
     pages: '20-22',
     url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf",
   },
+  {
+    key: 'ga-tsushin-250-tominaga-2008',
+    type: 'article',
+    title: 'アオフクロキノカワガ幼虫を石垣島でリュウキュウガキから採取',
+    authors: ['富永智'],
+    year: '2008',
+    journal: '蛾類通信',
+    issue: '250',
+    pages: '444-446',
+    url: 'https://publ.moth.jp/tsushin/201-250/jhj250.pdf#page=2',
+    pageLinks: {
+      'p. 445': 'https://publ.moth.jp/tsushin/201-250/jhj250.pdf#page=3',
+    },
+  },
   ...additionalBibliography,
 ];
 

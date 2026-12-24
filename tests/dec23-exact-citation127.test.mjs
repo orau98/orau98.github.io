@@ -1,3 +1,4 @@
+import {projectHostRole13Row} from './helpers/host-role13-successor.mjs';
 import {jhj154Fixture} from './helpers/jhj154-erratum-successor.mjs';
 import {projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
@@ -107,7 +108,7 @@ function verify(rows){
   const byId=new Map(rows.map(row=>[row.record_id,row]));
   assert.equal(byId.size,rows.length);
   for(const {before,after,url} of changes){
-    assert.deepEqual(projectSuccessor(projectJhj22Predecessor(projectJhj16Predecessor(byId.get(after.record_id))),after),after,after.record_id);
+    assert.deepEqual(projectSuccessor(projectJhj22Predecessor(projectJhj16Predecessor(projectHostRole13Row(byId.get(after.record_id)))),after),after,after.record_id);
     assert.deepEqual({...before,reference:after.reference},after,after.record_id);
     const oldAtoms=before.reference.split(/[;；]/).map(x=>x.trim()).filter(Boolean);
     const newAtoms=after.reference.split(/[;；]/).map(x=>x.trim()).filter(Boolean);
