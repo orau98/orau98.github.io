@@ -317,6 +317,19 @@ export function notesBeforeCitation188(current) {
   }
   return prior;
 }
+// Reconstruct the December evidence under its original ID without changing live rows.
+const bilobusNotes = ['note-kamikiri-comprehensive-65f1477e55b13e', 'note-kamikiri-comprehensive-765de70253343d'];
+function beforeBilobusMerge(current) {
+  if (!bilobusNotes.some(id => current.get(id)?.insect_id === 'species-22706')) return current;
+  const prior = new Map(current);
+  for (const id of bilobusNotes) {
+    const row = current.get(id);
+    assert.equal(row?.insect_id, 'species-22706', 'Incomplete bilobus merge: ' + id);
+    prior.set(id, { ...row, insect_id: 'species-22707' });
+  }
+  return prior;
+}
+
 // The integrated original-page audit supersedes only note016's citation.
 // All seven fields must match its sealed successor before projecting the old row.
 export function notesBeforeIntegrated117(current) {
@@ -336,7 +349,7 @@ export function notesBeforeIntegrated117(current) {
   return prior;
 }
 export function notesBeforeContinuingOriginal(current) {
-  current = notesBeforeCitation188(notesBeforeKamikiriThree(notesBeforeIntegrated117(current)));
+  current = notesBeforeCitation188(notesBeforeKamikiriThree(notesBeforeIntegrated117(beforeBilobusMerge(current))));
   const additional=restoreExactNextNotes(current,additionalOriginalNoteLedger());
   const notes=restoreExactNextNotes(restoreExactNextNotes(additional,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
@@ -437,6 +450,8 @@ export function kamikiriNoteHistory(rows) {
   const target = rows.filter(row => ids.has(row.record_id));
   let notes = new Map(target.map(row => [row.record_id, row]));
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
+  const liveNotes = notes;
+  notes = beforeBilobusMerge(notes);
   const threeChanges = kamikiriThreeLedger();
   // Preserve genuinely historical July pending inputs, but a partial
   // later successor (one or two updated rows) must fail closed.
@@ -456,6 +471,7 @@ export function kamikiriNoteHistory(rows) {
     assert.equal(population(stage.prior),'0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
     for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
     if (hasThreeSuccessor) for (const { after } of threeChanges) stage.approved.set(after.record_id, after);
+    for (const id of bilobusNotes) stage.approved.set(id, liveNotes.get(id));
     return stage;
   }
   if (notes.size < entries.length) {

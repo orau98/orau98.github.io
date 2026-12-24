@@ -16,7 +16,7 @@ const exact=(row,expected)=>assert.deepEqual(row,expected);
 test('Buprestidae original classification 34 exact successor rows, 21 tribe-only and 13 subfamily and tribe; hold unchanged',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'8065529177d0b45daea88d123e9086286fd11f2402f02fca441d431c5327b0bc');
  assert.equal(read('../normalized_data/insects.csv'),read('../public/insects.csv'));
- assert.equal(rows.length,10079);
+ assert.equal(rows.length,10078);
  assert.equal(byId.size,rows.length);
  assert.equal(approved.size,34);
  assert.equal(fixture.changes.filter(x=>x.fields.length===2).length,21);

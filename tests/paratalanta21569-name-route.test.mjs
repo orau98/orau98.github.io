@@ -16,7 +16,9 @@ const hosts=toObjects(parseCsv(read('../normalized_data/hostplants.csv'))).map((
 const [change]=f.changes;
 test('original-image correction preserves the independently identified nominal species and subspecies, no relationship migration',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'ee955cb22006c644f90a01b372721483c1385ad1d0be1bbaa92030b57d1af0da');
- assert.equal(insects.length,10079);
+ assert.equal(insects.length,10078);
+ assert.equal(insects.some(x=>x.insect_id==='species-22707'),false);
+ assert.match(insects.find(x=>x.insect_id==='species-22706').synonyms,/Olenecamptus bilobus nipponensis Dillon & Dillon, 1948/);
  assert.equal(read('../normalized_data/insects.csv'),read('../public/insects.csv'));
  assert.deepEqual(insects.find(x=>x.insect_id===change.id),change.after);
  assert.deepEqual(insects.find(x=>x.insect_id===f.parent.insect_id),f.parent);

@@ -443,3 +443,15 @@ test('Kanagawa 156: isolate overseas subspecies and restore the Oulema account c
     assert.deepEqual(current.get(id), prior.get(id));
   }
 });
+
+test('イツホシシロカミキリの統合後も原典の2記録を旧IDで再現できる', () => {
+  const ids = ['note-kamikiri-comprehensive-65f1477e55b13e', 'note-kamikiri-comprehensive-765de70253343d'];
+  const history = kamikiriNoteHistory(allRows);
+  for (const id of ids) {
+    assert.equal(allNotes.get(id).insect_id, 'species-22706');
+    assert.deepEqual(history.approved.get(id), allNotes.get(id));
+    assert.equal(current.get(id).insect_id, 'species-22707');
+  }
+  const partial = allRows.map(row => row.record_id === ids[0] ? { ...row, insect_id: 'species-22707' } : row);
+  assert.throws(() => kamikiriNoteHistory(partial), /Incomplete bilobus merge/);
+});

@@ -33,10 +33,10 @@ test('insects CSV parses every mixed-source row independently', () => {
       const number = /^species-(\d+)$/.exec(insect_id);
       return !number || Number(number[1]) <= 23159;
     });
-    assert.equal(catalogRows.length, 9941, `${csvPath} should retain every original non-synonymized row`);
+    assert.equal(catalogRows.length, 9940, `${csvPath} should retain every original non-synonymized row`);
     assert.equal(
       catalogRows.filter((row) => row.family === 'Cerambycidae').length,
-      1166,
+      1165,
       `${csvPath} should retain every canonical Cerambycidae row`,
     );
     if (normalizedIds === null) normalizedIds = ids;
@@ -52,6 +52,9 @@ test('insects CSV parses every mixed-source row independently', () => {
       assert.equal(byId.get(insectId)?.japanese_name, japaneseName, `${csvPath}: ${insectId}`);
       assert.equal(byId.get(insectId)?.__parsed_extra, undefined, `${csvPath}: ${insectId} should not absorb adjacent rows`);
     }
+    assert.equal(byId.has('species-22707'), false);
+    assert.equal(byId.get('species-22706')?.japanese_name, 'イツホシシロカミキリ');
+    assert.match(byId.get('species-22706')?.synonyms || '', /Olenecamptus bilobus nipponensis Dillon & Dillon, 1948/);
     assert.equal(byId.has('species-22772'), false, `${csvPath}: old-combination duplicate should be merged`);
     assert.equal(byId.has('species-21184'), false, `${csvPath}: P. tokyoensis should be merged`);
     assert.match(byId.get('species-21182')?.synonyms || '', /Periphyllus tokyoensis Sorin, 1990/);

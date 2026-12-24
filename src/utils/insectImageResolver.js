@@ -164,6 +164,13 @@ const getEntryLookup = (normalizedEntries) => {
   return lookup;
 };
 
+// Only these species-level pages use a subspecies-labelled file.
+// A shorter Japanese name (including a shared alias) cannot identify a subspecies.
+const speciesPhotoAliases = new Map([
+  ['オナガミズアオ', 'オナガミズアオ本州・九州亜種'],
+  ['オオミドリサルハムシ', 'オオミドリサルハムシ基亜種'],
+].map(([name, file]) => [normalizeCompactImageBase(name), normalizeCompactImageBase(file)]));
+
 const findByPrefix = (sorted, prefix) => {
   if (!prefix) return null;
   const idx = lowerBound(sorted, prefix);
@@ -171,7 +178,8 @@ const findByPrefix = (sorted, prefix) => {
   for (let i = idx; i < sorted.length && sorted[i].key.startsWith(prefix); i++) {
     // カバマダラとカバマダラヨトウなど、別種の和名を前方一致で拾わない。
     const suffix = sorted[i].key.slice(prefix.length);
-    if (!japanese || /^(?:\d+|[一-龠々ヶぁ-んァ-ヺ・]+亜種(?:_?\d+)?)$/u.test(suffix)) {
+    if (!japanese || /^\d+$/u.test(suffix) ||
+      speciesPhotoAliases.get(prefix) === sorted[i].key) {
       return sorted[i].name;
     }
   }

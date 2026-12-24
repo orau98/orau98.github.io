@@ -181,6 +181,16 @@ export function loadMergedTaxonRedirects({ kamikiriPath, leafBeetlePath, butterf
     ...loadLeafBeetleMergedTaxonRedirects(leafBeetlePath),
     ...(butterflyPath ? loadButterflyMergedTaxonRedirects(butterflyPath) : []),
     ...loadMothMergedTaxonRedirects(),
+    // 日本列島の甲虫全種目録 131.5, no. 139 lists nipponensis under bilobus.
+    {
+      duplicateId: 'species-22707',
+      canonicalId: 'species-22706',
+      legacyDisplayName: 'Olenecamptus bilobus nipponensis',
+      legacyRouteName: 'species-22707',
+      legacyScientificName: 'Olenecamptus bilobus nipponensis Dillon & Dillon, 1948',
+      taxonGroup: 'longhornbeetle',
+      englishTypeLabel: 'Longhorn Beetle',
+    },
     // Sugimoto (2024: 54–56) synonymized P. tokyoensis with P. kuwanaii.
     {
       duplicateId: 'species-21184',

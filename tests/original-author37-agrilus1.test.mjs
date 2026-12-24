@@ -13,7 +13,7 @@ const byId=new Map(rows.map(r=>[r.insect_id,r]));
 const bup=JSON.parse(read('../data/source_audits/buprestidae-original-structure-34-2026-12-23.json'));
 test('37 authors and one provisional Agrilus epithet exactly match the new original evidence, and only those fields',()=>{
  assert.equal(normalized,read('../public/insects.csv'));
- assert.equal(rows.length,10079);
+ assert.equal(rows.length,10078);
  assert.equal(byId.size,rows.length);
  assert.equal(authorExact.size,38);
  assert.equal(authorLedger.changes.filter(r=>r.field==='author').length,37);

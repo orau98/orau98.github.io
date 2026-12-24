@@ -296,3 +296,15 @@ test('誤同定だったアカマダラの写真を表示しない', () => {
     [],
   );
 });
+
+test('亜種の写真を別種の短い和名や別亜種の旧和名で取得しない', () => {
+  const imageNames = new Set(['アゲハモドキ本土亜種', 'キボシツツハムシ琉球亜種']);
+  const options = { imageNames, normalizedEntries: buildNormalizedEntries(imageNames), includeUnresolved: false };
+  const resolve = (name, oldJapaneseName) =>
+    resolveImageBaseCandidates(buildInsectImageBaseCandidates({ name, oldJapaneseName }), options);
+  assert.deepEqual(resolve('アゲハ'), []);
+  assert.deepEqual(resolve('アゲハモドキ対馬亜種', 'アゲハモドキ'), []);
+  assert.deepEqual(resolve('アゲハモドキ本土亜種'), ['アゲハモドキ本土亜種']);
+  assert.deepEqual(resolve('キボシツツハムシ'), []);
+  assert.deepEqual(resolve('キボシツツハムシ　琉球亜種'), ['キボシツツハムシ琉球亜種']);
+});

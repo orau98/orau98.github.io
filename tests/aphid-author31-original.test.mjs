@@ -12,7 +12,7 @@ const rows=toObjects(parseCsv(raw));
 const byId=new Map(rows.map(r=>[r.insect_id,r]));
 test('31 exact primary-image authority-only corrections preserve full names and all other fields',()=>{
  assert.equal(raw,read('../public/insects.csv'));
- assert.equal(byId.size,10079);
+ assert.equal(byId.size,10078);
  assert.equal(aphidAuthor31Exact.size,31);
  const c=aphidAuthor31Ledger.changes;
  assert.equal(c.filter(r=>r.after.author==='('+r.before.author+')').length,29);
