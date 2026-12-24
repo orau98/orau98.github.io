@@ -1,3 +1,4 @@
+import {butterfly27Fixture} from './helpers/butterfly27-single-successor.mjs';
 import {projectJhj40Predecessor,jhj40Fixture} from './helpers/jhj40-successor.mjs';
 import {jhj16Fixture,projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {jhj22Fixture,projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
@@ -190,6 +191,19 @@ test('all retained normalized host records preserve source metadata instead of f
   }
   assert.deepEqual(jhj40BlankIds,new Set(['hostplant-906686','hostplant-906737','hostplant-913219','hostplant-913245','hostplant-913337','hostplant-913353','hostplant-913397','hostplant-913405','hostplant-907291','hostplant-913312','hostplant-913332','hostplant-913338','hostplant-913351','hostplant-913362','hostplant-913370','hostplant-913396','hostplant-913403','hostplant-913407','hostplant-913421']));
   assert.ok(corrected.size<=175,'bounded prior plus nineteen exact JHJ and original observations');
+  const butterfly27BlankIds=new Set();
+  for(const z of butterfly27Fixture.rows){
+    const id=z.before.record_id;
+    if(z.independent_status==='hold'){assert.deepEqual(currentRows.get(id),z.before,id);continue}
+    assert.deepEqual(currentRows.get(id),z.after,id);
+    if(z.changedFields.includes('observation_type')){
+      assert.equal(z.before.observation_type,'',id);assert.equal(z.after.observation_type,'野外（国内）',id);
+      assert.ok(records.has(id)&&!corrected.has(id),id);corrected.add(id);butterfly27BlankIds.add(id);
+    }
+  }
+  assert.deepEqual(butterfly27BlankIds,new Set(['hostplant-005324','hostplant-005332','hostplant-005360','hostplant-005361','hostplant-006290','hostplant-006335','hostplant-005421','hostplant-006211','hostplant-006212','hostplant-006214','hostplant-006215','hostplant-005165']));
+  assert.ok(corrected.size<=187,'bounded prior plus twelve individually verified butterfly observations');
+
 
   // These two original blank-observation rows were archived because their
   // plant names duplicate different, incorrectly generalized taxon relations.

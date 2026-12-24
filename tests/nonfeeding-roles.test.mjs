@@ -1,3 +1,4 @@
+import {projectButterfly27Predecessor} from './helpers/butterfly27-single-successor.mjs';
 import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -54,7 +55,7 @@ test('exact 18 successor rows and independent feeding guards are immutable and m
     for(const field of ['insect_id','plant_name','plant_family','plant_part','reference'])assert.equal(c.before[field],c.after[field],c.id+':'+field);
     if(c.source_proposed_after)assert.equal(getHostPlantNoteCleanup(c.source_proposed_after.notes).note,c.after.notes,c.id);
     assert.equal(getHostPlantNoteCleanup(c.after.notes).note,c.after.notes,c.id);
-    for(const p of c.independent_host_records||[])assert.deepEqual(projectPage104Predecessor(byId.get(p.record_id)),p,p.record_id);
+    for(const p of c.independent_host_records||[])assert.deepEqual(projectPage104Predecessor(projectButterfly27Predecessor(byId.get(p.record_id))),p,p.record_id);
   }
 });
 

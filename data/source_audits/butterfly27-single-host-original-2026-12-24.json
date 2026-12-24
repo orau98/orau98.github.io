@@ -1,0 +1,997 @@
+{
+  "scope": "日本産蝶類標準図鑑の単独対象候補29行を独立直接確認。27採用、2保留。集合候補24は未変更。",
+  "rows": [
+    {
+      "before": {
+        "record_id": "hostplant-005558",
+        "insect_id": "species-20266",
+        "plant_name": "シバハギ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005558",
+        "insect_id": "species-20266",
+        "plant_name": "シバハギ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "花蕾・実",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 146,
+      "image": "butter-075.jpg",
+      "basis": "本土食草シバハギ主に花蕾・実食、沖縄タチシバハギのみ別地域明記、部位は別不明",
+      "status": "candidate",
+      "image_sha256": "8c1df257f87dc519baa7ce2cacdfc852a34d55e0479b140ac7088b30bfdf1d41",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005324",
+        "insect_id": "species-20232",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005324",
+        "insect_id": "species-20232",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 98,
+      "image": "butter-051.jpg",
+      "basis": "野外での食草はカシワと明記",
+      "status": "candidate",
+      "image_sha256": "5c5ad5b8dee46ad7d1d9f95af166f5911298f174d858d3917de4c7206243e51f",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005332",
+        "insect_id": "species-20233",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005332",
+        "insect_id": "species-20233",
+        "plant_name": "ウバメガシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 99,
+      "image": "butter-051.jpg",
+      "basis": "ブナ科食樹、紀伊半島南部自然状態はウバメガシのみ、クヌギ飼育とは区別",
+      "status": "candidate",
+      "image_sha256": "5c5ad5b8dee46ad7d1d9f95af166f5911298f174d858d3917de4c7206243e51f",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005360",
+        "insect_id": "species-20239",
+        "plant_name": "ブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005360",
+        "insect_id": "species-20239",
+        "plant_name": "ブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 107,
+      "image": "butter-055.jpg",
+      "basis": "自然状態における幼虫食樹はブナ・イヌブナと明記",
+      "status": "candidate",
+      "image_sha256": "ac79cad398d20573f7030a8e1b9758187d091923f0c9ece0b87777e5e2b413f7",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005361",
+        "insect_id": "species-20239",
+        "plant_name": "イヌブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005361",
+        "insect_id": "species-20239",
+        "plant_name": "イヌブナ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 107,
+      "image": "butter-055.jpg",
+      "basis": "自然状態における幼虫食樹はブナ・イヌブナと明記",
+      "status": "candidate",
+      "image_sha256": "ac79cad398d20573f7030a8e1b9758187d091923f0c9ece0b87777e5e2b413f7",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006290",
+        "insect_id": "species-20409",
+        "plant_name": "キジムシロ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006290",
+        "insect_id": "species-20409",
+        "plant_name": "キジムシロ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 301,
+      "image": "butter-152.jpg",
+      "basis": "p301 アポイ岳で観察された幼虫の食草キジムシロ明記。",
+      "status": "candidate",
+      "image_sha256": "f7375c33d7484e3b1da960dc41aa994cb31bc1383c0b09c5cfa8235d68ed15d5",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006305",
+        "insect_id": "species-20416",
+        "plant_name": "ササ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006305",
+        "insect_id": "species-20416",
+        "plant_name": "ササ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 307,
+      "image": "butter-155.jpg",
+      "basis": "p307 食草となるタケ・ササ類の葉を巻き巣作り、中央の主脈だけ残し葉基部から先端に向けて食べる明記。",
+      "status": "candidate",
+      "image_sha256": "d0d7f162ab8e7d70d1922eea03560125cfeddae8fc53e6bebb50f3bc87e1426a",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006306",
+        "insect_id": "species-20416",
+        "plant_name": "ミヤコザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006306",
+        "insect_id": "species-20416",
+        "plant_name": "ミヤコザサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 307,
+      "image": "butter-155.jpg",
+      "basis": "p307 食草となるタケ・ササ類の葉を巻き巣作り、中央の主脈だけ残し葉基部から先端に向けて食べる明記。",
+      "status": "candidate",
+      "image_sha256": "d0d7f162ab8e7d70d1922eea03560125cfeddae8fc53e6bebb50f3bc87e1426a",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006335",
+        "insect_id": "species-20425",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006335",
+        "insect_id": "species-20425",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 315,
+      "image": "butter-159.jpg",
+      "basis": "p315 八重山諸島で調べられた幼虫の食草はススキ・アシボソの1種と明記。",
+      "status": "candidate",
+      "image_sha256": "7e411fb5527bc76a5c667aa15a451756814141d1505765e17abb5946fb9312f9",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005421",
+        "insect_id": "species-20249",
+        "plant_name": "イスザクラ",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005421",
+        "insect_id": "species-20249",
+        "plant_name": "イスザクラ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 122,
+      "image": "butter-063.jpg",
+      "basis": "サクラ類14種を自然状態の食樹として列記、部位なし",
+      "status": "candidate",
+      "image_sha256": "def4ca62c7d513b1db7a407ed51bdedd6501649b2ebae2d6acffaaae0bd0f195",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006211",
+        "insect_id": "species-20379",
+        "plant_name": "ジュズダマ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006211",
+        "insect_id": "species-20379",
+        "plant_name": "ジュズダマ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 272,
+      "image": "butter-138.jpg",
+      "basis": "p272 幼虫の野外におけるおもな食草として明記、部位は補完なし。",
+      "status": "candidate",
+      "image_sha256": "a1b5565dcfcb952b6fc67363d01fd308a5a52f64cb2c68e735718f25e082d5c1",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006212",
+        "insect_id": "species-20379",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006212",
+        "insect_id": "species-20379",
+        "plant_name": "ススキ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 272,
+      "image": "butter-138.jpg",
+      "basis": "p272 幼虫の野外におけるおもな食草として明記、部位は補完なし。",
+      "status": "candidate",
+      "image_sha256": "a1b5565dcfcb952b6fc67363d01fd308a5a52f64cb2c68e735718f25e082d5c1",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006214",
+        "insect_id": "species-20379",
+        "plant_name": "アシ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006214",
+        "insect_id": "species-20379",
+        "plant_name": "アシ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 272,
+      "image": "butter-138.jpg",
+      "basis": "p272 幼虫の野外におけるおもな食草として明記、部位は補完なし。",
+      "status": "candidate",
+      "image_sha256": "a1b5565dcfcb952b6fc67363d01fd308a5a52f64cb2c68e735718f25e082d5c1",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006215",
+        "insect_id": "species-20379",
+        "plant_name": "オギ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006215",
+        "insect_id": "species-20379",
+        "plant_name": "オギ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 272,
+      "image": "butter-138.jpg",
+      "basis": "p272 幼虫の野外におけるおもな食草として明記、部位は補完なし。",
+      "status": "candidate",
+      "image_sha256": "a1b5565dcfcb952b6fc67363d01fd308a5a52f64cb2c68e735718f25e082d5c1",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005248",
+        "insect_id": "species-20218",
+        "plant_name": "ハネセンナ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005248",
+        "insect_id": "species-20218",
+        "plant_name": "ハネセンナ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "若葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 78,
+      "image": "butter-041.jpg",
+      "basis": "食草4種列記、ハネセンナ・ナンバンサイカチは幼木か低い枝の若葉利用傾向",
+      "status": "candidate",
+      "image_sha256": "5f154a02041648c9664418c3fbc2d1203dadeb36fca18c29bc8dd307aeffe422",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005249",
+        "insect_id": "species-20218",
+        "plant_name": "ナンバンサイカチ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005249",
+        "insect_id": "species-20218",
+        "plant_name": "ナンバンサイカチ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "若葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 78,
+      "image": "butter-041.jpg",
+      "basis": "食草4種列記、ハネセンナ・ナンバンサイカチは幼木か低い枝の若葉利用傾向",
+      "status": "candidate",
+      "image_sha256": "5f154a02041648c9664418c3fbc2d1203dadeb36fca18c29bc8dd307aeffe422",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-006116",
+        "insect_id": "species-20342",
+        "plant_name": "ヒマ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006116",
+        "insect_id": "species-20342",
+        "plant_name": "ヒマ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 221,
+      "image": "butter-112.jpg",
+      "basis": "p221 八重山の食草ヒマ、幼虫はその葉を食べると明記。",
+      "status": "candidate",
+      "image_sha256": "a972cdf65b0a9172986951f6a7294c98edf0e34936506edf6bdab80ab354461f",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005522",
+        "insect_id": "species-20258",
+        "plant_name": "クチナシ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005522",
+        "insect_id": "species-20258",
+        "plant_name": "クチナシ",
+        "plant_family": "アカネ科",
+        "observation_type": "",
+        "plant_part": "果実内部・蕾・花",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 134,
+      "image": "butter-069.jpg",
+      "basis": "幼虫クチナシ果実内部摂食、果実のない時期には蕾・花を食べる明記",
+      "status": "candidate",
+      "image_sha256": "e023ec0fa01174d392c22f16f5d4cac8629f72365b48d2d64d3ef7c4ce5ab17d",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "page": 34,
+      "image": "butter-019.jpg",
+      "basis": "p34「一般的に葉のかたいウンシュウミカンより、やわらかいブンタンの方を好み」。両植物葉の嗜好の明示、観察条件明記なし。",
+      "decision": "part_candidate",
+      "after": {
+        "record_id": "hostplant-004907",
+        "insect_id": "species-20182",
+        "plant_name": "ブンタン",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "before": {
+        "record_id": "hostplant-004907",
+        "insect_id": "species-20182",
+        "plant_name": "ブンタン",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "image_sha256": "9832b9df90102c5b3f99fe1ed3654d741ce89a34e6c79a414e06eaa2478b4898",
+      "independent_status": "hold",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "p.34 identifies leaf hardness and preference; the sentence continues directly to preferred oviposition site, does not explicitly state leaf ingestion or identify the subject of preference. Retain exact full before row."
+    },
+    {
+      "page": 34,
+      "image": "butter-019.jpg",
+      "basis": "p34「一般的に葉のかたいウンシュウミカンより、やわらかいブンタンの方を好み」。両植物葉の嗜好の明示、観察条件明記なし。",
+      "decision": "part_candidate",
+      "after": {
+        "record_id": "hostplant-004909",
+        "insect_id": "species-20182",
+        "plant_name": "ウンシュウミカン",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "before": {
+        "record_id": "hostplant-004909",
+        "insect_id": "species-20182",
+        "plant_name": "ウンシュウミカン",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "image_sha256": "9832b9df90102c5b3f99fe1ed3654d741ce89a34e6c79a414e06eaa2478b4898",
+      "independent_status": "hold",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "p.34 identifies leaf hardness and preference; the sentence continues directly to preferred oviposition site, does not explicitly state leaf ingestion or identify the subject of preference. Retain exact full before row."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005689",
+        "insect_id": "species-20277",
+        "plant_name": "オオバシマムラサキ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005689",
+        "insect_id": "species-20277",
+        "plant_name": "オオバシマムラサキ",
+        "plant_family": "シソ科",
+        "observation_type": "",
+        "plant_part": "花",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 153,
+      "image": "butter-078.jpg",
+      "basis": "食草4種、オオバシマムラサキのみ花明記",
+      "status": "candidate",
+      "image_sha256": "d3b195c5f65cca324884b6497f859266a26e963db76ef7f61e0e9f8da8694cea",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005691",
+        "insect_id": "species-20278",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005691",
+        "insect_id": "species-20278",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "",
+        "plant_part": "花蕾",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 153,
+      "image": "butter-078.jpg",
+      "basis": "トチノキ・ミズキ・キハダの花蕾を食草と明記、別植物の否定・飼育例は別",
+      "status": "candidate",
+      "image_sha256": "d3b195c5f65cca324884b6497f859266a26e963db76ef7f61e0e9f8da8694cea",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005692",
+        "insect_id": "species-20278",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005692",
+        "insect_id": "species-20278",
+        "plant_name": "ミズキ",
+        "plant_family": "ミズキ科",
+        "observation_type": "",
+        "plant_part": "花蕾",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 153,
+      "image": "butter-078.jpg",
+      "basis": "トチノキ・ミズキ・キハダの花蕾を食草と明記、別植物の否定・飼育例は別",
+      "status": "candidate",
+      "image_sha256": "d3b195c5f65cca324884b6497f859266a26e963db76ef7f61e0e9f8da8694cea",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005693",
+        "insect_id": "species-20278",
+        "plant_name": "キハダ",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005693",
+        "insect_id": "species-20278",
+        "plant_name": "キハダ",
+        "plant_family": "ミカン科",
+        "observation_type": "",
+        "plant_part": "花蕾",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 153,
+      "image": "butter-078.jpg",
+      "basis": "トチノキ・ミズキ・キハダの花蕾を食草と明記、別植物の否定・飼育例は別",
+      "status": "candidate",
+      "image_sha256": "d3b195c5f65cca324884b6497f859266a26e963db76ef7f61e0e9f8da8694cea",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005461",
+        "insect_id": "species-20255",
+        "plant_name": "エゾノウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005461",
+        "insect_id": "species-20255",
+        "plant_name": "エゾノウワミズザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "新芽・若葉・花蕾・花弁",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 132,
+      "image": "butter-068.jpg",
+      "basis": "食樹5種、帯広エゾノウワミズザクラ新芽に初齢潜入、3齢から若葉、花蕾花弁食と明記",
+      "status": "candidate",
+      "image_sha256": "f41f361728e7164e2c9b8183f277f01e4bf20ca89c23f4ec0430b73ab15cb27e",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "page": 69,
+      "image": "butter-036.jpg",
+      "basis": "p69「まれに野外でクロツバラ・クロウメモドキ（コバノクロウメモドキで幼虫採集・飼育）の葉を食べることも知られている」明記。",
+      "decision": "part_candidate",
+      "after": {
+        "record_id": "hostplant-005165",
+        "insect_id": "species-20210",
+        "plant_name": "クロウメモドキ",
+        "plant_family": "クロウメモドキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "before": {
+        "record_id": "hostplant-005165",
+        "insect_id": "species-20210",
+        "plant_name": "クロウメモドキ",
+        "plant_family": "クロウメモドキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "image_sha256": "f2054753ee5d772fec4c4a0e7bd0fc75f4251bea31c542e361ca71c70b5f58d7",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "observation_type",
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "page": 69,
+      "image": "butter-036.jpg",
+      "basis": "p69「まれに野外でクロツバラ・クロウメモドキ（コバノクロウメモドキで幼虫採集・飼育）の葉を食べることも知られている」明記。",
+      "decision": "part_candidate",
+      "after": {
+        "record_id": "host-shirouzu-audit-20261125-022",
+        "insect_id": "species-20210",
+        "plant_name": "クロツバラ",
+        "plant_family": "クロウメモドキ科",
+        "observation_type": "野外",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 69"
+      },
+      "before": {
+        "record_id": "host-shirouzu-audit-20261125-022",
+        "insect_id": "species-20210",
+        "plant_name": "クロツバラ",
+        "plant_family": "クロウメモドキ科",
+        "observation_type": "野外",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": "該当頁 69"
+      },
+      "image_sha256": "f2054753ee5d772fec4c4a0e7bd0fc75f4251bea31c542e361ca71c70b5f58d7",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005784",
+        "insect_id": "species-20289",
+        "plant_name": "ソテツ",
+        "plant_family": "ソテツ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005784",
+        "insect_id": "species-20289",
+        "plant_name": "ソテツ",
+        "plant_family": "ソテツ科",
+        "observation_type": "",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 164,
+      "image": "butter-084.jpg",
+      "basis": "食草はソテツの新芽と明記",
+      "status": "candidate",
+      "image_sha256": "57fb28e61fae9eba73e5772ae63a6b53a0aba336dac0112d0ad3dfb8c7ce76b7",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    },
+    {
+      "before": {
+        "record_id": "hostplant-005785",
+        "insect_id": "species-20290",
+        "plant_name": "ソテツ",
+        "plant_family": "ソテツ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-005785",
+        "insect_id": "species-20290",
+        "plant_name": "ソテツ",
+        "plant_family": "ソテツ科",
+        "observation_type": "",
+        "plant_part": "若葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "page": 164,
+      "image": "butter-084.jpg",
+      "basis": "発生地食草ソテツ若葉明記、若齢葉肉穿入",
+      "status": "candidate",
+      "image_sha256": "57fb28e61fae9eba73e5772ae63a6b53a0aba336dac0112d0ad3dfb8c7ce76b7",
+      "independent_status": "confirmed",
+      "changedFields": [
+        "plant_part"
+      ],
+      "independent_reason": "Directly read the printed page, source-specific field supported; no extrapolation of condition or other plant parts."
+    }
+  ],
+  "before_host_csv_sha256": "05aa9443fa2a0974fa0925a8f9a018eefd82123200dcabe62823e8fd06ea71a6",
+  "after_host_csv_sha256": "3f577fdf89d430e33fe82d4e99f698a1015abcb618062027c1c59df54440a993",
+  "row_count": 22085,
+  "changed_row_count": 27,
+  "changed_field_count": 28
+}

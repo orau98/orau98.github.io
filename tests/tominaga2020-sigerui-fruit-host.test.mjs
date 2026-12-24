@@ -1,3 +1,4 @@
+import {projectButterfly27PriorCsv} from './helpers/butterfly27-single-successor.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -11,8 +12,8 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const sha=s=>createHash('sha256').update(s).digest('hex');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('one source-confirmed fruit-feeding larva association is inserted with precise direct original citation, no old record rewritten',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));assert.equal(sha(raw),f.after_host_csv_sha256);
- const all=rows(raw),prior=projectSigeruiPriorCsv(raw),old=rows(prior);assert.equal(old.length,f.preceding_count);assert.equal(all.length,old.length+1);assert.deepEqual(all,[...old,f.insert]);assert.equal(sha(prior),f.before_host_csv_sha256);
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));assert.equal(sha(projectButterfly27PriorCsv(raw)),f.after_host_csv_sha256);
+ const all=rows(projectButterfly27PriorCsv(raw)),prior=projectSigeruiPriorCsv(raw),old=rows(prior);assert.equal(old.length,f.preceding_count);assert.equal(all.length,old.length+1);assert.deepEqual(all,[...old,f.insert]);assert.equal(sha(prior),f.before_host_csv_sha256);
  assert.throws(()=>projectSigeruiPriorCsv(prior));assert.equal(new Set(all.map(r=>r.record_id)).size,all.length);
  const parsed=parseCsv(raw),entry=toObjects(parsed).find(r=>r.record_id===f.insert.record_id);
  for(const [k,v]of Object.entries(f.insert))assert.throws(()=>projectSigeruiPriorCsv(applyEdits(raw,parsed.records,[{recordIndex:entry.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));
