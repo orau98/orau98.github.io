@@ -1,3 +1,4 @@
+import {jhj16Fixture,projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {jhj22Fixture,projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {condition4Fixture} from './helpers/condition4-successor.mjs';
 import {projectNominal2Successor} from './helpers/nominal2-successor.mjs';
@@ -165,6 +166,18 @@ test('all retained normalized host records preserve source metadata instead of f
   }
   assert.deepEqual(jhj22BlankIds,new Set(['hostplant-905896','hostplant-905905','hostplant-905910','hostplant-913243','hostplant-905939','hostplant-906052','hostplant-906053','hostplant-906709','hostplant-913418','hostplant-905949','hostplant-905982','hostplant-913281','hostplant-905950','hostplant-913280','hostplant-905988','hostplant-905989','hostplant-905999','hostplant-907336','hostplant-913327','hostplant-913354']));
   assert.ok(corrected.size<=149,'bounded prior plus twenty exact JHJ original observations');
+
+  const jhj16BlankIds=new Set();
+  for(const c of jhj16Fixture.changes){
+    assert.deepEqual(projectJhj16Predecessor(currentRows.get(c.id)),c.before,c.id);
+    if(!c.before.observation_type && c.after.observation_type){
+      assert.ok(records.has(c.id)&&!corrected.has(c.id),c.id);
+      corrected.add(c.id);
+      jhj16BlankIds.add(c.id);
+    }
+  }
+  assert.deepEqual(jhj16BlankIds,new Set(['hostplant-913382','hostplant-906670','hostplant-913368','hostplant-913369','hostplant-905966','hostplant-905898','hostplant-906049']));
+  assert.ok(corrected.size<=156,'bounded prior plus seven exact JHJ original observations');
 
   // These two original blank-observation rows were archived because their
   // plant names duplicate different, incorrectly generalized taxon relations.
