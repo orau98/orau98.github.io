@@ -1,3 +1,4 @@
+import {projectEutetraphaNominate15PriorCsv} from './helpers/eutetrapha-nominate15-successor.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getHostPlantNoteCleanup,getPublicHostPlantEvidenceNotes} from '../src/utils/publicHostPlantNotes.js';
@@ -10,7 +11,7 @@ const exact=(r,e)=>Boolean(r)&&Object.keys(r).length===Object.keys(e).length&&Ob
 test('p654 adult petiole/vein feeding is species-level, five index-supported subspecies pairs only',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'c45f5bda22c7732714712c09fe5e94c3c66b048092431d875bbba4440d8c2f40');
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
- const rows=toObjects(parseCsv(read('../normalized_data/hostplants.csv'))).map(({__recordIndex,...r})=>r),by=new Map(rows.map(r=>[r.record_id,r]));assert.equal(by.size,rows.length);
+ const rows=toObjects(parseCsv(projectEutetraphaNominate15PriorCsv(read('../normalized_data/hostplants.csv')))).map(({__recordIndex,...r})=>r),by=new Map(rows.map(r=>[r.record_id,r]));assert.equal(by.size,rows.length);
  assert.equal(f.changes.length,5);assert.equal(f.holds.length,1);assert.equal(f.independent_preserved.length,6);
  for(const c of f.changes){
   assert.ok(exact(by.get(c.id),c.after),c.id);assert.equal(c.before.plant_part,'葉・若枝');assert.equal(c.after.plant_part,'葉柄・葉脈');

@@ -13770,7 +13770,6 @@ hostplant-912504,species-22948,ハイノキ,ハイノキ科,文献,,幼虫,日�
 hostplant-912518,species-22964,ムクゲ,アオイ科,文献,,幼虫,日本産カミキリムシ,基亜種(トガリシロオビサビカミキリ)のデータに基づく
 hostplant-912519,species-22964,シオジ,モクセイ科,文献,,幼虫,日本産カミキリムシ,基亜種(トガリシロオビサビカミキリ)のデータに基づく
 hostplant-912531,species-22989,シナノキ,アオイ科,文献,,幼虫,日本産カミキリムシ,基亜種(ハンノアオカミキリ)のデータに基づく
-hostplant-912532,species-22989,シオジ,モクセイ科,文献,,幼虫,日本産カミキリムシ,基亜種(ハンノアオカミキリ)のデータに基づく
 hostplant-912542,species-22992,シナノキ,アオイ科,文献,,幼虫,日本産カミキリムシ,基亜種(シナカミキリ)のデータに基づく
 hostplant-912555,species-23015,シナノキ,アオイ科,文献,,幼虫,日本産カミキリムシ,基亜種(チチブニセリンゴカミキリ)のデータに基づく
 hostplant-912557,species-23015,シオジ,モクセイ科,文献,,幼虫,日本産カミキリムシ,基亜種(チチブニセリンゴカミキリ)のデータに基づく
@@ -19684,25 +19683,11 @@ host-kamikiri-comprehensive-90810160d5b0d3,species-22988,トチノキ,ムクロ�
 host-kamikiri-comprehensive-c6b5899098973a,species-22989,オヒョウ,ニレ科,後食,葉・若枝,成虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-9f6b199fbc1775,species-22989,シナノキ,アオイ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
 host-kamikiri-comprehensive-774fe2641261cb,species-22989,トチノキ,ムクロジ科,後食,葉柄・葉脈,成虫,日本産カミキリムシ,原典 p654 の種総論に生葉の葉柄・葉脈部の成虫後食を記載 / 亜種別の観察条件は特定されていない
-host-kamikiri-comprehensive-55e38d2496790e,species-22989,カラマツ,マツ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-5a1fd8b299d5d6,species-22989,オニグルミ,クルミ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-04fc4f7ad74505,species-22989,サワグルミ,クルミ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-84d8e4c5796895,species-22989,クルミ類,クルミ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-32493b64db6fd2,species-22989,バッコヤナギ,ヤナギ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-9af9a2469f4b82,species-22989,ネコヤナギ,ヤナギ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-62d716cc74e064,species-22989,オオバヤナギ,ヤナギ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-b6a12a302190ed,species-22989,ヤナギ類,ヤナギ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-1579d39f45bb3f,species-22989,ヤシャブシ,カバノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-af2fae26af76c1,species-22989,ミズナラ,ブナ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-9e53e763f5a8f5,species-22989,ツクバネガシ,ブナ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-6db33e89bec5ac,species-22989,ハルニレ,ニレ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-9690e0bb55c5af,species-22989,オヒョウ,ニレ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-96c6777dee4128,species-22989,フサザクラ,フサザクラ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-5773ee10fce34a,species-22989,カツラ,カツラ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-0906c9bd949a80,species-22989,ウワミズザクラ,バラ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-57822b4d8b754c,species-22989,ナシ,バラ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-20cce12c459c10,species-22989,ヌルデ,ウルシ科,文献,,幼虫,日本産カミキリムシ,
-host-kamikiri-comprehensive-89295c8f8a9112,species-22989,イタヤカエデ,ムクロジ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-86e07cd6544fdb,species-22989,トチノキ,ムクロジ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-006e4f040c74dc,species-21847,バリバリノキ,クスノキ科,文献,,幼虫,日本産カミキリムシ,
 host-kamikiri-comprehensive-5d31b7bb7f32bc,species-21847,ヤブニッケイ,クスノキ科,文献,,幼虫,日本産カミキリムシ,

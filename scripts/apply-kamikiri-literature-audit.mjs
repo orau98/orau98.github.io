@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import { priorNextInsect } from './lib/nextOriginalInsectSuccessors.mjs';
 import { priorEutetraphaAdultPartRows } from './lib/eutetraphaAdultPartSuccessors.mjs';
 import { priorGleneaNominateArchiveRows } from './lib/gleneaNominateArchiveSuccessors.mjs';
+import { priorEutetraphaNominateArchiveRows } from './lib/eutetraphaNominateArchiveSuccessors.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -151,6 +152,7 @@ function comprehensiveAuditState() {
   // No writes: reconstruct the historical identity only if the entire new
   // row matches the pinned source correction ledger.
   collections.insect=collections.insect.map(priorNextInsect);
+  collections.host=priorEutetraphaNominateArchiveRows(collections.host,Boolean(stage));
   collections.host=priorEutetraphaAdultPartRows(collections.host,Boolean(stage));
   collections.host=priorGleneaNominateArchiveRows(collections.host,Boolean(stage));
   const byKind = Object.fromEntries(Object.entries(collections).map(([kind, rows]) => [
