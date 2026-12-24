@@ -19,6 +19,10 @@ const boundaryBytes=fs.readFileSync(new URL('../../data/source_audits/plant-prof
 if (crypto.createHash('sha256').update(boundaryBytes).digest('hex')!=='6ac880a86ec2988eaea986edcf249a40d31fdb19cfb3479840d5c3d57a69d9a7') throw new Error('Plant boundary successor ledger SHA-256 mismatch');
 const boundaryEntries=JSON.parse(boundaryBytes).changes;
 const strictBoundaryIds=new Set(boundaryEntries.map(c=>c.id));
+const blank40Bytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-blank40-2026-12-24.json',import.meta.url));
+if (crypto.createHash('sha256').update(blank40Bytes).digest('hex')!=='f33800ce67908d980191eecc754ba139fa3d6b4bcf2e8c12a50d481b1e398dba') throw new Error('Plant blank40 successor ledger SHA-256 mismatch');
+const blank40Entries=JSON.parse(blank40Bytes).changes;
+const strictBlank40Ids=new Set(blank40Entries.map(c=>c.id));
 const blankLedger=JSON.parse(blankBytes);
 const blankEntries=blankLedger.changes;
 const strictBlankIds=new Set(blankEntries.map(c=>c.id));
@@ -27,9 +31,9 @@ const strictRankIds=new Set(rankEntries.map(c=>c.id));
 const habitatEntries=JSON.parse(habitatBytes).changes;
 const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
 const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
-const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries];
+const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries,...blank40Entries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
-const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && (strictBoundaryIds.has(c.id)?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
+const lookup = (row, field) => entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && ((strictBoundaryIds.has(c.id)||strictBlank40Ids.has(c.id))?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
 export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
 export const originalSuccessorExpected = (row, field, expected) => {
  const entry = lookup(row, field);
@@ -42,7 +46,7 @@ export function restorePriorOriginalValues(rows) {
  return rows.map(row => {
    const entry = entries.find(c => c.id === row.profile_id);
    if (!entry) return row;
-   if (strictBoundaryIds.has(entry.id)) {
+   if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)) {
       if (!exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Boundary successor row changed: '+entry.id);
       return {...entry.before};
    }
@@ -64,7 +68,7 @@ export function applyOriginalSuccessors(rows) {
    const matches = rows.filter(row => row.profile_id === entry.id);
    if (matches.length !== 1) throw new Error('Original-image plant successor missing or repeated: ' + entry.id);
    const row = matches[0];
-   if (strictBoundaryIds.has(entry.id)) {
+   if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)) {
       if (!exactRow(row,entry.before)) throw new Error('Boundary predecessor row changed: '+entry.id);
       Object.assign(row,entry.after);continue;
    }

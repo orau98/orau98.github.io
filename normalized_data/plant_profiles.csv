@@ -125,8 +125,8 @@ plant-profile-000123,クロボウモドキ,Monoon liukiuense,バンレイシ科,
 plant-profile-000124,タイサンボク,Magnolia grandiflora,モクレン科,MAGNOLIACEAE,モクレン属,Magnolia,常緑高木,20 mを超える,6月,北アメリカ南東部原産,庭園や公園に植栽,,,66,日本の野生植物 第1巻,34,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000125,テングノハナ,Illigera luzonensis,ハスノハギリ科,HERNANDIACEAE,テングノハナ属,Illigera,藤本,,7～8月,琉球（石垣島）・台湾南部・フィリピン,,,,67;68,日本の野生植物 第1巻,34;35,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000126,ハスノハギリ,Hernandia nymphaeifolia,ハスノハギリ科,HERNANDIACEAE,ハスノハギリ属,Hernandia,常緑高木,7～20m,7～8月,小笠原・琉球（沖永良部島以南）の海近くに生え、台湾・南中国（海南島）・東南アジア・スリランカ・アフリカ東部・ポリネシア・ミクロネシアの熱帯に広く分布,小笠原・琉球（沖永良部島以南）の海近くに生え,,,67,日本の野生植物 第1巻,34,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000127,アカハダクスノキ,Beilschmiedia erythrophloia,クスノキ科,LAURACEAE,アカハダクスノキ属,Beilschmiedia,常緑高木,,,吐噶喇列島悪石島および喜界島・奄美大島以南西表島までの琉球、台湾に分布する,,,,69,日本の野生植物 第1巻,35,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000128,スナヅル,Cassytha filiformis var. filiformis,クスノキ科,LAURACEAE,スナヅル属,Cassytha,つる草,,,世界中の熱帯に広く分布し、日本では琉球から屋久島・九州の佐多岬まで北上し、また小笠原にも見られる,海岸の砂地に生える寄生性のつる草,,,69,日本の野生植物 第1巻,35,macOS Vision OCR + rule parser
+plant-profile-000127,アカハダクスノキ,Beilschmiedia erythrophloia,クスノキ科,LAURACEAE,アカハダクスノキ属,Beilschmiedia,常緑高木,,夏,吐噶喇列島悪石島および喜界島・奄美大島以南西表島までの琉球、台湾に分布する,,,,69,日本の野生植物 第1巻,35,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000128,スナヅル,Cassytha filiformis var. filiformis,クスノキ科,LAURACEAE,スナヅル属,Cassytha,つる草,,一年中,世界中の熱帯に広く分布し、日本では琉球から屋久島・九州の佐多岬まで北上し、また小笠原にも見られる,海岸の砂地に生える寄生性のつる草,,,69,日本の野生植物 第1巻,35,macOS Vision OCR + rule parser
 plant-profile-000129,バリバリノキ,Actinodaphne acuminata,クスノキ科,LAURACEAE,バリバリノキ属,Actinodaphne,常緑高木,,8月,本州（千葉県以西）・四国・九州・琉球,,,,69,日本の野生植物 第1巻,35,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-000130,クスノキ,Cinnamomum camphora,クスノキ科,LAURACEAE,クスノキ属,Cinnamomum,常緑高木,,5～6月,日本では本州・四国・九州・琉球の暖地に見られる,,,,70,日本の野生植物 第1巻,36,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000131,シバニッケイ,Cinnamomum doederleinii var. doederleinii,クスノキ科,LAURACEAE,クスノキ属,Cinnamomum,常緑小高木,,5～6月,奄美大島・徳之島・沖永良部島・沖縄諸島・石垣島・西表島に分布する。,,,,70,日本の野生植物 第1巻,36,原PDF画像照合 + 全見出し監査
@@ -135,24 +135,24 @@ plant-profile-000133,ヤブニッケイ,Cinnamomum yabunikkei,クスノキ科,LA
 plant-profile-000134,ゲッケイジュ,Laurus nobilis,クスノキ科,LAURACEAE,ゲッケイジュ属,Laurus,常緑中高木,,4月,地中海沿岸原産,日本では庭園樹として栽培,,,71,日本の野生植物 第1巻,36,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-000135,シナクスモドキ,Cryptocarya chinensis,クスノキ科,LAURACEAE,シナクスモドキ属,Cryptocarya,常緑高木,,5月,九州（宮崎県・鹿児島県種子島）、台湾・中国南部に分布する,,,,71,日本の野生植物 第1巻,36,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000136,ニッケイ,Cinnamomum sieboldii,クスノキ科,LAURACEAE,クスノキ属,Cinnamomum,常緑高木,,5～6月,沖縄島北部のほか、久米島・徳之島などに分布する,,,,70,日本の野生植物 第1巻,36,macOS Vision OCR + rule parser
-plant-profile-000137,カナクギノキ,Lindera erythrocarpa,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉高木,,,本州（神奈川県以西）・四国・九州、朝鮮半島・中国・台湾に分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
+plant-profile-000137,カナクギノキ,Lindera erythrocarpa,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉高木,,4月,本州（神奈川県以西）・四国・九州、朝鮮半島・中国・台湾に分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000138,ケクロモジ,Lindera sericea,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,,本州（中国地方の一部）・四国・九州、朝鮮半島南部に分布する,山地、渓間に多い,ウスゲクロモジ、ミヤマクロモジ、ヒメクロモジ,ウスゲクロモジ（ミヤマクロモジ）はケクロモジと異なり、葉表に短い絨毛がない。ヒメクロモジは花序柄の毛が鮮やかな赤褐色で、ウスゲクロモジの黄褐色と異なり、1花序の花が少なく、花期も早い。,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000139,カゴノキ,Litsea coreana,クスノキ科,LAURACEAE,ハマビワ属,Litsea,常緑高木,,,本州（関東・福井県以西）・四国・九州・琉球、朝鮮半島南部・台湾に分布する,,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
-plant-profile-000140,アオモジ,Litsea cubeba,クスノキ科,LAURACEAE,ハマビワ属,Litsea,落葉小高木,,,九州（西部・南部）・琉球、台湾・中国・ヒマラヤに産し、本州（愛知県以西）にも都市部周辺を中心に近年分布を拡大してきている,,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000140,アオモジ,Litsea cubeba,クスノキ科,LAURACEAE,ハマビワ属,Litsea,落葉小高木,,3～4月,九州（西部・南部）・琉球、台湾・中国・ヒマラヤに産し、本州（愛知県以西）にも都市部周辺を中心に近年分布を拡大してきている,,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000141,アブラチャン,Lindera praecox,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,,本州・四国・九州にふつうに見られ、中国東部にも分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000142,オキナワコウバシ,Lindera communis,クスノキ科,LAURACEAE,クロモジ属,Lindera,常緑小高木,,,,,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000143,クロモジ,Lindera umbellata,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,,本州（東北地方南部の太平洋側以西）に分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000144,シロモジ,Lindera triloba,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,,,本州（中部地方以西）・四国・九州の山地、朝鮮半島南部に生育する,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
-plant-profile-000145,ダンコウバイ,Lindera obtusiloba,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,,本州（関東地方・新潟県以西）・四国・九州、朝鮮半島・中国（中部・東北）に分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
+plant-profile-000145,ダンコウバイ,Lindera obtusiloba,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,3～4月,本州（関東地方・新潟県以西）・四国・九州、朝鮮半島・中国（中部・東北）に分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000146,テンダイウヤク,Lindera aggregata,クスノキ科,LAURACEAE,クロモジ属,Lindera,常緑低木,,4月,,中国の原産で、日本には享保年間（18世紀前半）に渡来し、薬用のため栽培され、暖地には野生化したものもある,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
-plant-profile-000147,ハマビワ,Litsea japonica,クスノキ科,LAURACEAE,ハマビワ属,Litsea,常緑高木,,,本州（山口県・島根県）・四国・九州・琉球、朝鮮半島南部に分布する,沿海地に生育する,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
+plant-profile-000147,ハマビワ,Litsea japonica,クスノキ科,LAURACEAE,ハマビワ属,Litsea,常緑高木,,10月ごろ,本州（山口県・島根県）・四国・九州・琉球、朝鮮半島南部に分布する,沿海地に生育する,,,73,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000148,ヤマコウバシ,Lindera glauca,クスノキ科,LAURACEAE,クロモジ属,Lindera,落葉低木,,4月,本州（宮城県以南）・四国・九州、朝鮮半島・中国に分布する,,,,72,日本の野生植物 第1巻,37,macOS Vision OCR + rule parser
 plant-profile-000149,アオガシ,Machilus japonica,クスノキ科,LAURACEAE,タブノキ属,Machilus,常緑高木,,4～5月,本州（関東・中部地方以西）・四国・九州・琉球、台湾・朝鮮半島南部・中国南部,,,,74,日本の野生植物 第1巻,38,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-000150,オガサワラアオグス,Machilus boninensis,クスノキ科,LAURACEAE,タブノキ属,Machilus,常緑低木～高木,,3～5月,小笠原諸島,,,,74,日本の野生植物 第1巻,38,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-000151,タブガシ,Machilus pseudokobu,クスノキ科,LAURACEAE,タブノキ属,Machilus,常緑高木,,3～5月,小笠原諸島（父島列島）に産する。,,,,74,日本の野生植物 第1巻,38,原PDF画像照合 + 全見出し監査
 plant-profile-000152,タブノキ,Machilus thunbergii,クスノキ科,LAURACEAE,タブノキ属,Machilus,常緑大高木,,4～5月,本州・四国・九州・琉球、朝鮮半島南部・台湾・中国に分布する,沿海地に多い,,,74,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000153,シロダモ,Neolitsea sericea,クスノキ科,LAURACEAE,シロダモ属,Neolitsea,常緑中高木,,,本州・四国・九州・琉球、朝鮮半島南部・中国東部に分布する,,キンショクダモ,キンショクダモはシロダモと異なり、葉裏の黄褐色の毛が遅くまで残り、春に開花する。,75,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000154,イヌガシ,Neolitsea aciculata,クスノキ科,LAURACEAE,シロダモ属,Neolitsea,常緑高木,,,本州（関東南部以西）・四国・九州・琉球、朝鮮半島南部・台湾に分布する,,,,75,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser
+plant-profile-000154,イヌガシ,Neolitsea aciculata,クスノキ科,LAURACEAE,シロダモ属,Neolitsea,常緑高木,,3～4月,本州（関東南部以西）・四国・九州・琉球、朝鮮半島南部・台湾に分布する,,,,75,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser
 plant-profile-000155,オガサワラシロダモ,Neolitsea boninensis,クスノキ科,LAURACEAE,シロダモ属,Neolitsea,常緑中高木,,,,,,,75,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000156,コブガシ,Machilus kobu,クスノキ科,LAURACEAE,タブノキ属,Machilus,常緑高木,,2-3月,,,,,74,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser
 plant-profile-000157,ショウブ,Acorus calamus,ショウブ科,ACORACEAE,ショウブ属,Acorus,,,5～7月,,水辺に群生する,,,75,日本の野生植物 第1巻,38,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -163,7 +163,7 @@ plant-profile-000161,ヤマコンニャク,Amorphophallus kiusianus,サトイモ
 plant-profile-000162,イナヒロハテンナンショウ,Arisaema inaense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,25-50cm,5～6月,本州（長野県）に分布する,山地のブナ帯の林縁などに生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000163,ウラシマソウ,Arisaema thunbergii,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,4～5月,北海道（日高・渡島）・本州・四国・九州（佐賀県）に分布する,平地～低山地の野原・林縁・林中にややふつうに生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000164,シマテンナンショウ,Arisaema negishii,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,多年草,,1～2月,伊豆諸島（八丈島・三宅島・御蔵島）,林縁または林下,,,82,日本の野生植物 第1巻,42,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
-plant-profile-000165,ミツバテンナンショウ,Arisaema ternatipartitum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,,本州（静岡県）・四国・九州に分布する,おもに山地ブナ帯の林下で岩の多い斜面などに生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000165,ミツバテンナンショウ,Arisaema ternatipartitum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,4～5月,本州（静岡県）・四国・九州に分布する,おもに山地ブナ帯の林下で岩の多い斜面などに生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000166,カラフトヒロハテンナンショウ,Arisaema sachalinense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,17-50cm,5～6月ごろ,北海道東北部（利尻島・礼文島）、海馬島（サハリン）に分布する,林縁の笹原などに生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000167,タカハシテンナンショウ,Arisaema nambae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,15～50cm,5月ごろ,本州（岡山県・広島県）に分布する,低山地の林下・林縁に生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000168,ナガバマムシグサ,Arisaema undulatifolium,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,10～35cm,3～5月,本州（伊豆半島）に分布,山地の林下に生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -171,7 +171,7 @@ plant-profile-000169,ナギヒロハテンナンショウ,Arisaema nagiense,サ�
 plant-profile-000170,ハチジョウテンナンショウ,Arisaema hatizyoense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,100cm,3～4月,,林縁や周辺の草地に生え、高さ100 cmに達する,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000171,ハリママムシグサ,Arisaema minus,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,多年草,15～30cm,3-4月,本州（兵庫県）に分布する,低山地の林下・林縁に生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000172,ヒガンマムシグサ,Arisaema aequinoctiale,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,多年草,最大90 cm,3～4月,本州（関東・中部地方・広島県・山口県）・四国,海岸近くの照葉樹林下など,,,83,日本の野生植物 第1巻,42,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
-plant-profile-000173,マムシグサ,Arisaema japonicum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,120cm,,四国・九州（吐噶喇列島まで）、韓国（鬱陵島）に分布する,,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000173,マムシグサ,Arisaema japonicum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,120cm,3～4月,四国・九州（吐噶喇列島まで）、韓国（鬱陵島）に分布する,,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000174,ミミガタテンナンショウ,Arisaema limbatum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,多年草,70cm,暖地では3月から、東北地方では5月ごろ,本州（東北地方から中部地方東部の太平洋側・兵庫県）・四国（高知県沖の島）・九州（大分県）に分布する,落葉樹林下、林縁に生える多年草,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000175,ユモトマムシグサ,Arisaema nikoense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,5～7月,東北地方南部～中部地方に分布する,山地のブナ帯から亜高山帯にかけての林下に生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000176,アマミテンナンショウ,Arisaema heterocephalum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,20-50cm,1～3月,奄美大島・徳之島に分布する,山地の常緑樹林下に生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser
@@ -180,7 +180,7 @@ plant-profile-000178,オガタテンナンショウ,Arisaema ogatae,サトイモ
 plant-profile-000179,オドリコテンナンショウ,Arisaema aprile,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,15～30（～40）cm,4-5月,本州（静岡県・山梨県・神奈川県）に分布する,ブナ帯林下に生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000180,シコクヒロハテンナンショウ,Arisaema longipedunculatum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,6月,本州（静岡県・山梨県）・四国・九州（宮崎県・屋久島）に分布する,山地のブナ林中に生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000181,ヒトヨシテンナンショウ,Arisaema mayebarae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,4～5月,九州（おもに熊本県）に分布する,火山堆積物をおおう明るい林の林床などに生える,,,83,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser
-plant-profile-000182,ヒメウラシマソウ,Arisaema kiushianum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,,本州（山口県）・九州に分布する,低山地の暗い林下に生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser
+plant-profile-000182,ヒメウラシマソウ,Arisaema kiushianum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,4～5月,本州（山口県）・九州に分布する,低山地の暗い林下に生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser
 plant-profile-000183,ヒロハテンナンショウ,Arisaema ovale,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,5～6月,北海道・本州（福井県以北の日本海側の地域に多い）・九州北部に分布する,山地の林下、おもにブナ帯に生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000184,マイヅルテンナンショウ,Arisaema heterophyllum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,5～6月,本州（岩手県より岡山県まで点在）～九州、朝鮮半島南部・中国・台湾に分布する,低地の草原や湿地に生える,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000185,ムサシアブミ,Arisaema ringens,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,3～5月,本州（関東以西）～琉球、朝鮮半島南部・中国・台湾に分布する,やや湿った林下に生え、特に海岸近くの林で見られることが多い,,,82,日本の野生植物 第1巻,42,macOS Vision OCR + rule parser
@@ -194,14 +194,14 @@ plant-profile-000192,ヤマグチテンナンショウ,Arisaema suwoense,サト�
 plant-profile-000193,ウメガシマテンナンショウ,Arisaema maekawae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,80cm,4～5月,本州（山梨県・静岡県・長野県・岐阜県・兵庫県および中国地方）に分布する,山地の林下に生え、高さ80cmに達する,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000194,ウンゼンマムシグサ,Arisaema unzenense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,70cm,4～5月,,山地の林縁などに生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000195,カントウマムシグサ,Arisaema serratum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,4～6月,北海道～九州、韓国（済州島）に分布する,平地～山地の野原・林縁・林下などに生育する,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000196,コウライテンナンショウ,Arisaema peninsulae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,100cm,,北海道・本州・九州、朝鮮半島・中国・ロシアに分布する,主に山地や多雪地の林縁・湿った草地などに生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000196,コウライテンナンショウ,Arisaema peninsulae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,100cm,5～6月,北海道・本州・九州、朝鮮半島・中国・ロシアに分布する,主に山地や多雪地の林縁・湿った草地などに生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000197,ツルギテンナンショウ,Arisaema abei,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,90cm,5～6月,四国の山地に分布する,ブナ帯の林下に生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000198,ホソバテンナンショウ,Arisaema angustatum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,100cm,,,低山地～山地の林下・林縁に生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000199,ミクニテンナンショウ,Arisaema planilaminum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,70cm,,本州（関東山地および茨城県・愛知県）に分布する,落葉樹林下に生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000199,ミクニテンナンショウ,Arisaema planilaminum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,70cm,4～5月,本州（関東山地および茨城県・愛知県）に分布する,落葉樹林下に生える,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000200,ヤマトテンナンショウ,Arisaema longilaminum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,多年草,最大70 cm,6月頃,奈良県・中部地方,落葉樹林下や半湿地,,,85,日本の野生植物 第1巻,43,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-000201,アオテンナンショウ,Arisaema tosaense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,5～6月,本州（岡山県）・瀬戸内海（淡路島・厳島・周防大島）・四国・九州（大分県）に分布する,山地の林下に生え、全体が緑色,,,84,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000202,アマギテンナンショウ,Arisaema kuratae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,,,山地の林下の斜面に生える,,,84,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser
-plant-profile-000203,オオマムシグサ,Arisaema takedae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,70cm,,北海道南部・本州に分布する,湿った草原や明るい疎林下に生え、高さ 70cmに達する,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser
+plant-profile-000203,オオマムシグサ,Arisaema takedae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,70cm,5～6月,北海道南部・本州に分布する,湿った草原や明るい疎林下に生え、高さ 70cmに達する,,,85,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser
 plant-profile-000204,オモゴウテンナンショウ,Arisaema iyoanum,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,5月,,山地の林下に生える,,,84,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser
 plant-profile-000205,セッピコテンナンショウ,Arisaema seppikoense,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,,5月,,山中の林下や湿った岩場などに生える,,,84,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser
 plant-profile-000206,トクノシマテンナンショウ,Arisaema kawashimae,サトイモ科,ARACEAE,テンナンショウ属,Arisaema,,50cm,2月ごろ,,湿って岩の多い林下に生える多年草,,,84,日本の野生植物 第1巻,43,macOS Vision OCR + rule parser
@@ -217,38 +217,38 @@ plant-profile-000215,カラスビシャク,Pinellia ternata,サトイモ科,ARAC
 plant-profile-000216,キタグニコウキクサ,Lemna turionifera,サトイモ科,ARACEAE,アオウキクサ属,Lemna,,,,北海道、北米・ユーラシア大陸部・サハリンに分布する,,コウキクサ,キタグニコウキクサはコウキクサに似るが、葉状体が通常紫色を帯びる。,87,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-000217,コウキクサ,Lemna minor,サトイモ科,ARACEAE,アオウキクサ属,Lemna,,,夏,北海道～四国、北半球の温帯に広く分布する,池や溝に生育する,,,87,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000218,ムラサキコウキクサ,Lemna japonica,サトイモ科,ARACEAE,アオウキクサ属,Lemna,,,,,,コウキクサ,ムラサキコウキクサはコウキクサに似るが、葉状体が通常紫色を帯び、下面が膨らむ。,87,日本の野生植物 第1巻,44,識別欄は原PDF画像目視確認＋手動要約
-plant-profile-000219,ナンゴクアオウキクサ,Lemna aequinoctialis,サトイモ科,ARACEAE,アオウキクサ属,Lemna,,,,近畿地方以西、世界の熱帯・亜熱帯に広く分布する,,,,87,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser
-plant-profile-000220,ハブカズラ,Epipremnum pinnatum,サトイモ科,ARACEAE,ハブカズラ属,Epipremnum,,,,琉球（沖縄諸島・八重山列島）で、森林中に生育し、台湾・中国大陸南部・東南アジアに分布する,琉球（沖縄諸島・八重山列島）で、森林中に生育,,,86,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser
+plant-profile-000219,ナンゴクアオウキクサ,Lemna aequinoctialis,サトイモ科,ARACEAE,アオウキクサ属,Lemna,常緑の浮遊性植物,,,近畿地方以西、世界の熱帯・亜熱帯に広く分布する,,,,87,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser
+plant-profile-000220,ハブカズラ,Epipremnum pinnatum,サトイモ科,ARACEAE,ハブカズラ属,Epipremnum,常緑のつる植物,,5～6月,琉球（沖縄諸島・八重山列島）で、森林中に生育し、台湾・中国大陸南部・東南アジアに分布する,琉球（沖縄諸島・八重山列島）で、森林中に生育,,,86,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser
 plant-profile-000221,ヒメウキクサ,Landoltia punctata,サトイモ科,ARACEAE,ヒメウキクサ属,Landoltia,,,5～8月,,平地の池や溝に生育,,,86,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser
 plant-profile-000222,ヒメカイウ,Calla palustris,サトイモ科,ARACEAE,ヒメカイウ属,Calla,,花茎15～30 cm,6-7月,北海道・本州中北部に分布する,低地から山地の水湿地に生える,,,86,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000223,ヒンジモ,Lemna trisulca,サトイモ科,ARACEAE,アオウキクサ属,Lemna,,,,北海道・本州・四国に見られ、南アメリカを除く世界に広く分布する,水中に浮き、多数の個体が集まって群体をつくる,,,87,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000224,ミズバショウ,Lysichiton camtschatcensis,サトイモ科,ARACEAE,ミズバショウ属,Lysichiton,,花茎10～30 cm,5～7月,本州（兵庫県および中部以北の日本海側）・北海道、千島・カムチャツカ・サハリン・ウスリーに分布する,,,,87,日本の野生植物 第1巻,44,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000225,ウキクサ,Spirodela polyrhiza,サトイモ科,ARACEAE,ウキクサ属,Spirodela,,,,日本全土にあり、南アメリカを除いた世界中のほとんどに分布する,,,,88,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000225,ウキクサ,Spirodela polyrhiza,サトイモ科,ARACEAE,ウキクサ属,Spirodela,,,5～8月,日本全土にあり、南アメリカを除いた世界中のほとんどに分布する,,,,88,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000226,ナベクラザゼンソウ,Symplocarpus nabekuraensis,サトイモ科,ARACEAE,ザゼンソウ属,Symplocarpus,,,,本州（福井県から岩手県にかけての多雪地）に分布する,,,,89,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000227,ヒメザゼンソウ,Symplocarpus nipponicus,サトイモ科,ARACEAE,ザゼンソウ属,Symplocarpus,,,6月,北海道・本州、朝鮮半島に分布する,林縁や湿地などに生える,ザゼンソウ,ヒメザゼンソウはザゼンソウより小型。,89,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000228,ミジンコウキクサ,Wolffia globosa,サトイモ科,ARACEAE,ミジンコウキクサ属,Wolffia,,0.2～0.6mm,,,平地の池や溝に生育する,,,89,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000229,リュウキュウハンゲ,Typhonium blumei,サトイモ科,ARACEAE,リュウキュウハンゲ属,Typhonium,,花茎4～12 cm,5～9月,九州（鹿児島県）～琉球・小笠原、中国南西部・台湾・東南アジア・インドに分布する。,,,,89,日本の野生植物 第1巻,45,原PDF画像照合 + 全見出し監査
 plant-profile-000230,サキシマハブカズラ,Rhaphidophora korthalsii,サトイモ科,ARACEAE,ヒメハブカズラ属,Rhaphidophora,,,,石垣島・西表島にまれに生育し、フィリピンから東南アジアの熱帯域に広く分布する,石垣島・西表島にまれに生育,,,88,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser
-plant-profile-000231,ザゼンソウ,Symplocarpus renifolius,サトイモ科,ARACEAE,ザゼンソウ属,Symplocarpus,,,3～5月,北海道・本州、朝鮮半島・アムール・ウスリー・サハリンに分布する,水湿地に生える悪臭のある大型の多年草,,,89,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000231,ザゼンソウ,Symplocarpus renifolius,サトイモ科,ARACEAE,ザゼンソウ属,Symplocarpus,多年草,,3～5月,北海道・本州、朝鮮半島・アムール・ウスリー・サハリンに分布する,水湿地に生える悪臭のある大型の多年草,,,89,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000232,ヒメハブカズラ,Rhaphidophora liukiuensis,サトイモ科,ARACEAE,ヒメハブカズラ属,Rhaphidophora,,,,石垣島・西表島のマングローブにまれに生育し、台湾（蘭嶼）・フィリピンにも分布する,石垣島・西表島のマングローブにまれに生育,,,88,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000233,ユズノハカズラ,Pothos chinensis,サトイモ科,ARACEAE,ユズノハカズラ属,Pothos,,,,大東島、台湾から中国南部・インドシナ半島・インド北部にかけて広く分布する,,,,88,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser
+plant-profile-000233,ユズノハカズラ,Pothos chinensis,サトイモ科,ARACEAE,ユズノハカズラ属,Pothos,常緑藤本,,,大東島、台湾から中国南部・インドシナ半島・インド北部にかけて広く分布する,,,,88,日本の野生植物 第1巻,45,macOS Vision OCR + rule parser
 plant-profile-000234,ハナゼキショウ,Tofieldia nuda,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,多年草,8～34.3 cm,6～8月,本州（近畿地方北部）・九州（佐賀県・長崎県）の日本固有種,山中の岩上,,,91,日本の野生植物 第1巻,46,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-000235,ヤクシマチャボゼキショウ,Tofieldia yoshiiana,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,5.3～18cm,,,山中の岩に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000236,イワショウブ,Triantha japonica,チシマゼキショウ科,TOFIELDIACEAE,イワショウブ属,Triantha,,,,,亜高山帯の湿原に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser
 plant-profile-000237,チシマゼキショウ,Tofieldia coccinea,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,5～12cm,,南千島・北海道（北部～中部）、朝鮮半島（北部）・中国（北部）・モンゴル・シベリア・サハリン・千島・カムチャツカ・アリューシャン・アラスカ・カナダ・グリーンランドに広く分布,高山帯や寒地に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser
 plant-profile-000238,ヒメイワショウブ,Tofieldia okuboi,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,6～17cm,7～8月,南千島・北海道・本州（北部～中部）に分布する,亜高山帯に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000239,ヤシュウハナゼキショウ,Tofieldia furusei,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,13.5-34.5cm,,日本特産で、本州（栃木県・愛知県東部・和歌山県南部）に分布する,渓流沿いや山中の岩に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser
+plant-profile-000239,ヤシュウハナゼキショウ,Tofieldia furusei,チシマゼキショウ科,TOFIELDIACEAE,チシマゼキショウ属,Tofieldia,,13.5-34.5cm,7～9月上旬,日本特産で、本州（栃木県・愛知県東部・和歌山県南部）に分布する,渓流沿いや山中の岩に生える,,,91,日本の野生植物 第1巻,46,macOS Vision OCR + rule parser
 plant-profile-000240,カラフトグワイ,Sagittaria natans,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,7～8月,北海道、ユーラシアの亜寒帯に分布する,湖沼や河川に生育する浮葉性の多年草,,,93;94,日本の野生植物 第1巻,47;48,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000241,ヘラオモダカ,Alisma canaliculatum,オモダカ科,ALISMATACEAE,サジオモダカ属,Alisma,多年草,,,北海道～琉球、朝鮮半島・中国に分布する,水田、湿地、湖沼やため池の浅水域に生える抽水性の多年草,ホソバヘラオモダカ,ホソバヘラオモダカはヘラオモダカに比べ、葉身が長さ8～20 cm、幅3～10 mmと細く、葯が紫褐色である。,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-000242,ウリカワ,Sagittaria pygmaea,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,7～9月,本州～琉球、東アジアの温帯～亜熱帯に分布する,水田や湿地に生える抽水性～沈水性の多年草,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser
 plant-profile-000243,サジオモダカ,Alisma plantago-aquatica,オモダカ科,ALISMATACEAE,サジオモダカ属,Alisma,多年草,,7～9月,北海道～本州中部、東アジアに分布する,湖沼やため池の浅水域、水田、水路に生える抽水性の多年草,,,92;93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000244,トウゴクヘラオモダカ,Alisma rariflorum,オモダカ科,ALISMATACEAE,サジオモダカ属,Alisma,多年草,,,本州～九州の一部に分布する,水田、湿地、湖沼の浅水域に生える抽水性の多年草,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser
-plant-profile-000245,マルバオモダカ,Caldesia parnassiifolia,オモダカ科,ALISMATACEAE,マルバオモダカ属,Caldesia,,,7～9月,北海道南部～九州、ユーラシア・アフリカ・オーストラリアの温帯～熱帯に分布する,,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser
+plant-profile-000245,マルバオモダカ,Caldesia parnassiifolia,オモダカ科,ALISMATACEAE,マルバオモダカ属,Caldesia,浮葉性～抽水性の一年草,,7～9月,北海道南部～九州、ユーラシア・アフリカ・オーストラリアの温帯～熱帯に分布する,,,,93,日本の野生植物 第1巻,47,macOS Vision OCR + rule parser
 plant-profile-000246,クワイ,Sagittaria trifolia 'Caerulea',オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,,,,オモダカ,クワイはオモダカに似るが、走出枝の先端に大型の塊茎ができる。,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-000247,アギナシ,Sagittaria aginashi,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,,,北海道～九州、朝鮮半島に分布する,水田、ため池、湿地に生える抽水性の多年草,,,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
 plant-profile-000248,オオカナダモ,Egeria densa,トチカガミ科,HYDROCHARITACEAE,オオカナダモ属,Egeria,多年草,,6～10月,ブラジル南部からアルゼンチン北部の原産で、北アメリカ・ヨーロッパ・アジア・アフリカ・オセアニアに広く移入している。雄株のみが本州～沖縄に生育している,湖沼や河川、ため池、水路に生える沈水性の多年草,,,95;96,日本の野生植物 第1巻,48;49,macOS Vision OCR + rule parser
-plant-profile-000249,オモダカ,Sagittaria trifolia,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,20-80cm,,北海道～琉球、アジア～東ヨーロッパの温帯～熱帯に分布する,水田や水路、ため池、湿地に生える抽水性の多年草,,,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
-plant-profile-000250,スブタ,Blyxa echinosperma,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,,本州～琉球、アジア・オーストラリアに分布する,ため池や水田、水路に生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
+plant-profile-000249,オモダカ,Sagittaria trifolia,オモダカ科,ALISMATACEAE,オモダカ属,Sagittaria,多年草,20-80cm,7～10月,北海道～琉球、アジア～東ヨーロッパの温帯～熱帯に分布する,水田や水路、ため池、湿地に生える抽水性の多年草,,,94,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
+plant-profile-000250,スブタ,Blyxa echinosperma,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,8～10月,本州～琉球、アジア・オーストラリアに分布する,ため池や水田、水路に生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
 plant-profile-000251,セトヤナギスブタ,Blyxa alternifolia,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,,,ため池や水田、水路に生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
 plant-profile-000252,マルミスブタ,Blyxa aubertii,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,,本州～琉球、アジア・マダガスカルに分布し、北アメリカとアフリカに移入と推測される分布がある,ため池や水田、水路に生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
 plant-profile-000253,ミカワスブタ,Blyxa leiosperma,トチカガミ科,HYDROCHARITACEAE,スブタ属,Blyxa,一年草,,,本州にまれに見られ、国外では中国に分布する,水田などに生える一年草,,,95,日本の野生植物 第1巻,48,macOS Vision OCR + rule parser
@@ -256,7 +256,7 @@ plant-profile-000254,ヤナギスブタ,Blyxa japonica,トチカガミ科,HYDROC
 plant-profile-000255,ウミショウブ,Enhalus acoroides,トチカガミ科,HYDROCHARITACEAE,ウミショウブ属,Enhalus,多年草,,6～10月,八重山諸島、インド洋～西太平洋の熱帯・亜熱帯域に分布する,珊瑚礁のラグーンなどの波浪の弱い浅い海底の砂～砂泥に生える沈水性の多年草,,,96,日本の野生植物 第1巻,49,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000256,ウミヒルモ,Halophila ovalis,トチカガミ科,HYDROCHARITACEAE,ウミヒルモ属,Halophila,多年草,,,本州北部～琉球、インド洋～西太平洋の沿岸に分布する,海底の砂～砂泥に生える多年草,,,96,日本の野生植物 第1巻,49,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000257,クロモ,Hydrilla verticillata,トチカガミ科,HYDROCHARITACEAE,クロモ属,Hydrilla,多年草,,8～10月,北海道～琉球、アジア、オーストラリアの温帯～熱帯に分布,湖沼やため池、水路などに生える沈水性の多年草,,,97,日本の野生植物 第1巻,49,macOS Vision OCR + rule parser
-plant-profile-000258,コカナダモ,Elodea nuttallii,トチカガミ科,HYDROCHARITACEAE,コカナダモ属,Elodea,多年草,,,現在、北海道～九州、ヨーロッパ・アジアに移入分布,湖沼や河川、ため池、水路に生える沈水性の多年草,,,96,日本の野生植物 第1巻,49,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000258,コカナダモ,Elodea nuttallii,トチカガミ科,HYDROCHARITACEAE,コカナダモ属,Elodea,多年草,,5～6月,現在、北海道～九州、ヨーロッパ・アジアに移入分布,湖沼や河川、ため池、水路に生える沈水性の多年草,,,96,日本の野生植物 第1巻,49,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000259,トチカガミ,Hydrocharis dubia,トチカガミ科,HYDROCHARITACEAE,トチカガミ属,Hydrocharis,,,8～10月,本州～九州、アジア・オーストラリアの温帯～熱帯に分布する,栄養塩類の多い湖沼やため池、水田、水路などに生育する,,,97,日本の野生植物 第1巻,49,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000260,オオトリゲモ,Najas oguraensis,トチカガミ科,HYDROCHARITACEAE,イバラモ属,Najas,一年草,,7～9月,本州～琉球、中国に分布する,湖沼やため池に生える一年草,,,98,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000261,トリゲモ,Najas minor,トチカガミ科,HYDROCHARITACEAE,イバラモ属,Najas,一年草,,7～9月,本州～琉球、アジア・北アフリカ・ヨーロッパの温帯～熱帯に分布し、北アメリカに移入分布する,湖沼やため池に生える一年草,,,98,日本の野生植物 第1巻,50,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -283,27 +283,27 @@ plant-profile-000281,オオアマモ,Zostera asiatica,アマモ科,ZOSTERACEAE,�
 plant-profile-000282,コアマモ,Zostera japonica,アマモ科,ZOSTERACEAE,アマモ属,Zostera,多年草,,,,水深0以下ー1mの内湾や河口、珊瑚礁のラグーンなどの汽水～海水の砂～砂泥に生える多年草,,,102,日本の野生植物 第1巻,52,macOS Vision OCR + rule parser
 plant-profile-000283,スゲアマモ,Zostera caespitosa,アマモ科,ZOSTERACEAE,アマモ属,Zostera,多年草,,2～5月,北海道～本州（太平洋岸は宮城県以北、日本海岸は島根県以北）、朝鮮半島・中国北部に分布する,水深1～20mの内湾の海底の砂泥に生える多年草,,,102,日本の野生植物 第1巻,52,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000284,タチアマモ,Zostera caulescens,アマモ科,ZOSTERACEAE,アマモ属,Zostera,多年草,,4～6月,北海道～本州（太平洋岸は神奈川県以北、日本海岸は島根県以北）、朝鮮半島に分布する,水深3～17mの内湾の海底の砂泥に生える多年草,,,102,日本の野生植物 第1巻,52,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000285,エゾノヒルムシロ,Potamogeton gramineus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,,,7～9月,北海道・本州（中部以北）、北半球の温帯～亜寒帯に広く分布する,淡水の湖沼やため池に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000285,エゾノヒルムシロ,Potamogeton gramineus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,沈水性～浮葉性の多年草,,7～9月,北海道・本州（中部以北）、北半球の温帯～亜寒帯に広く分布する,淡水の湖沼やため池に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000286,ナガバエビモ,Potamogeton praelongus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,,北海道にまれに分布し、北半球に広く分布する,淡水の湖沼に生える沈水性の多年草,ヒロハノエビモ,ナガバエビモはヒロハノエビモに似るが、葉は長さ10～20 cmである。,104,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000287,ヒロハノエビモ,Potamogeton perfoliatus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,,北海道～九州、世界の温帯～亜熱帯に広く分布する,淡水～汽水の湖沼に生える,,,104,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000287,ヒロハノエビモ,Potamogeton perfoliatus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,6～9月,北海道～九州、世界の温帯～亜熱帯に広く分布する,淡水～汽水の湖沼に生える,,,104,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000288,イトモ,Potamogeton berchtoldii,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,6～8月,北海道～琉球、世界の温帯～熱帯に広く分布する,淡水の湖沼やため池、水路に生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000289,イヌイトモ,Potamogeton obtusifolius,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,8-9月,北海道にまれに分布し、北半球の冷温帯に広く分布する,淡水の湖沼、水路に生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000290,エゾヤナギモ,Potamogeton compressus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,8～9月,,淡水の湖沼に生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000291,コバノヒルムシロ,Potamogeton cristatus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,5～8月,北海道～琉球、朝鮮半島・ウスリー・台湾・中国に分布する,淡水の湖沼やため池に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000292,ササバモ,Potamogeton wrightii,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,,,7～9月,本州（関東以西）～琉球、朝鮮半島・中国・東南アジアに分布する,淡水の湖沼、河川、水路に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000292,ササバモ,Potamogeton wrightii,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,沈水性～浮葉性の多年草,,7～9月,本州（関東以西）～琉球、朝鮮半島・中国・東南アジアに分布する,淡水の湖沼、河川、水路に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000293,ツツイトモ,Potamogeton pusillus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,,北海道～九州、世界に広く分布する,淡水の湖沼、水路に生える沈水性の多年草,イトモ,ツツイトモはイトモに似るが、花が2段に分かれてつく。,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約
-plant-profile-000294,ヒルムシロ,Potamogeton distinctus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,,北海道～琉球、朝鮮半島・中国に分布する,,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
+plant-profile-000294,ヒルムシロ,Potamogeton distinctus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,6～10月,北海道～琉球、朝鮮半島・中国に分布する,,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
 plant-profile-000295,ヤナギモ,Potamogeton oxyphyllus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,6-9月,北海道～九州、朝鮮半島・中国に分布する,淡水の湖沼・河川・水路に生える,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000296,エビモ,Potamogeton crispus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,6～9月,北海道～琉球、世界に広く分布する,淡水の湖沼やため池、河川、水路にふつうに生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000297,オヒルムシロ,Potamogeton natans,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,5～8月,北海道～九州、北半球の冷温帯に広く分布する,淡水の湖沼、ため池に生える浮葉性の多年草,,,104,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
 plant-profile-000298,ガシャモク,Potamogeton lucens,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,6～10月,関東と九州の一部にまれに分布し、世界ではユーラシア大陸の冷温帯に広く分布する,淡水の湖沼やため池に生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
 plant-profile-000299,センニンモ,Potamogeton maackianus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,7～8月,北海道～九州、朝鮮半島・中国・東南アジアに分布する,淡水の湖沼、河川、水路に生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000300,フトヒルムシロ,Potamogeton fryeri,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,4～8月,北海道～九州、朝鮮半島・千島に分布する,淡水の湖沼やため池、湿原内の池塘に生える浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000301,ホソバヒルムシロ,Potamogeton alpinus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,,,,北海道・本州（東北）、北半球の高緯度地域に広く分布する,淡水の湖沼に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
+plant-profile-000301,ホソバヒルムシロ,Potamogeton alpinus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,沈水性～浮葉性の多年草,,6～8月,北海道・本州（東北）、北半球の高緯度地域に広く分布する,淡水の湖沼に生える沈水性～浮葉性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
 plant-profile-000302,ホソバミズヒキモ,Potamogeton octandrus,ヒルムシロ科,POTAMOGETONACEAE,ヒルムシロ属,Potamogeton,多年草,,,北海道～琉球、朝鮮半島・中国・東南アジア・豪州北部に分布する,淡水の河川、水路、ため池に生える沈水性の多年草,,,105,日本の野生植物 第1巻,53,macOS Vision OCR + rule parser
-plant-profile-000303,ナガバカワツルモ,Ruppia occidentalis,カワツルモ科,RUPPIACEAE,カワツルモ属,Ruppia,多年草,,,国内では北海道にのみ分布し、国外では北米内陸部からアラスカ、極東ロシアに分布する,海岸近くの汽水域に生える沈水性の多年草,,,107,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000303,ナガバカワツルモ,Ruppia occidentalis,カワツルモ科,RUPPIACEAE,カワツルモ属,Ruppia,多年草,,7～9月,国内では北海道にのみ分布し、国外では北米内陸部からアラスカ、極東ロシアに分布する,海岸近くの汽水域に生える沈水性の多年草,,,107,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000304,イトクズモ,Zannichellia palustris,ヒルムシロ科,POTAMOGETONACEAE,イトクズモ属,Zannichellia,一年草または多年草,,6～9月,北海道～琉球、世界に広く分布する,淡水～汽水の湖沼やため池、水路などに生える沈水性の一年草または多年草,,,106,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000305,カワツルモ,Ruppia maritima,カワツルモ科,RUPPIACEAE,カワツルモ属,Ruppia,多年草,,,北海道～琉球・小笠原にあり、世界に広く分布する,河口や海岸近くの汽水域に生える沈水性の多年草,,,107,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000305,カワツルモ,Ruppia maritima,カワツルモ科,RUPPIACEAE,カワツルモ属,Ruppia,多年草,,6～8月,北海道～琉球・小笠原にあり、世界に広く分布する,河口や海岸近くの汽水域に生える沈水性の多年草,,,107,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000306,ナンゴクカワツルモ,Ruppia rostellata,カワツルモ科,RUPPIACEAE,カワツルモ属,Ruppia,,,,国内では島根と沖縄（石垣島）にのみ分布し、国外では中国や東南アジア・太平洋諸島・北米・欧州に広く分布する,,,,107,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000307,ネジリカワツルモ,Ruppia megacarpa,カワツルモ科,RUPPIACEAE,カワツルモ属,Ruppia,,,,,海岸近くの汽水域に生える沈水性の多年草,,,107,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser
 plant-profile-000308,リュウノヒゲモ,Stuckenia pectinata,ヒルムシロ科,POTAMOGETONACEAE,リュウノヒゲモ属,Stuckenia,多年草,,6-9月,北海道～琉球、世界に広く分布する,淡水～汽水の湖沼や水路に生える沈水性の多年草,,,106,日本の野生植物 第1巻,54,macOS Vision OCR + rule parser
@@ -377,8 +377,8 @@ plant-profile-000375,カラスキバサンキライ,Heterosmilax japonica,サル
 plant-profile-000376,ササバサンキライ,Smilax nervomarginata,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,つる性半低木,,,奄美大島・琉球、中国に分布する,常緑の林縁ややぶに生えるやや小型のつる性半低木,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000377,サツマサンキライ,Smilax bracteata,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,つる性半低木,,12～2月,九州（長崎県以南の西側海岸）～琉球、台湾・インドシナ・フィリピン・ミクロネシアに分布,山地に生えるつる性半低木,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000378,サルトリイバラ,Smilax china,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,つる性半低木,,4～5月,北海道～琉球・伊豆諸島～小笠原諸島、朝鮮半島・中国・台湾・インドシナ・フィリピンに分布する。,山野・丘陵地に生える。,,,127,日本の野生植物 第1巻,64,原PDF画像照合 + 全見出し監査
-plant-profile-000379,シオデ,Smilax riparia,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,多年草,,,北海道～九州、朝鮮半島・中国・ウスリーに分布する,山野に生える多年草,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000380,タチシオデ,Smilax nipponica,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,多年草,,,本州～九州、朝鮮半島・中国に分布する,山野に生える多年草,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000379,シオデ,Smilax riparia,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,多年草,,7～8月,北海道～九州、朝鮮半島・中国・ウスリーに分布する,山野に生える多年草,,,126;127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000380,タチシオデ,Smilax nipponica,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,多年草,,5～6月,本州～九州、朝鮮半島・中国に分布する,山野に生える多年草,,,126;127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000381,ヒメカカラ,Smilax biflora,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,小型の半低木,20-30cm,4月,屋久島に分布する,山地に生える小型の半低木,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000382,サルマメ,Smilax trinervula,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,小型の半低木,30-50cm,5～6月,本州（関東以西）、中国に分布する,山地に生える小型の半低木,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000383,ハマサルトリイバラ,Smilax sebeana,サルトリイバラ科,SMILACACEAE,サルトリイバラ属,Smilax,つる性半低木,,3～4月,九州（鹿児島県、長崎県男女群島）～琉球、台湾に分布する,海岸近くに生えるつる性半低木,,,127,日本の野生植物 第1巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -467,7 +467,7 @@ plant-profile-000465,トクサラン,Cephalantheropsis obcordata,ラン科,ORCHI
 plant-profile-000466,リュウキュウカイロラン,Cheirostylis liukiuensis,ラン科,ORCHIDACEAE,カイロラン属,Cheirostylis,多年草,開花時の茎10～15 cm,,九州南部・種子島・屋久島・琉球、台湾に分布する,亜熱帯の常緑樹林下に生える,,,146,日本の野生植物 第1巻,74,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000467,サイハイラン,Cremastra variabilis,ラン科,ORCHIDACEAE,サイハイラン属,Cremastra,,花茎30～50 cm,5～6月,南千島・北海道～九州、サハリン南部・朝鮮半島南部・台湾・中国～ヒマラヤに分布する,亜寒帯～暖温帯の林床に生える,モイワラン,モイワランは根茎がサンゴ状に分枝し、葉が退化し、花色が赤く、蕊柱の下部がふくらまないなどの点でサイハイランと異なる。,147,日本の野生植物 第1巻,74,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000468,トケンラン,Cremastra unguiculata,ラン科,ORCHIDACEAE,サイハイラン属,Cremastra,多年草,花茎30～40 cm,5～6月,北海道・本州・四国・九州、韓国（済州島）・中国に分布,亜寒帯～冷温帯の落葉樹林下に生える,,,147,日本の野生植物 第1巻,74,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-000469,アキザキナギラン,Cymbidium aspidistrifolium,ラン科,ORCHIDACEAE,シュンラン属,Cymbidium,,,,本州（紀伊半島）・四国・九州・琉球、韓国（済州島）・台湾に分布する,暖温帯の常緑広葉樹林下に生える,,,148,日本の野生植物 第1巻,75,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-000469,アキザキナギラン,Cymbidium aspidistrifolium,ラン科,ORCHIDACEAE,シュンラン属,Cymbidium,,,10～11月,本州（紀伊半島）・四国・九州・琉球、韓国（済州島）・台湾に分布する,暖温帯の常緑広葉樹林下に生える,,,148,日本の野生植物 第1巻,75,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000470,カンラン,Cymbidium kanran,ラン科,ORCHIDACEAE,シュンラン属,Cymbidium,,花茎25～60 cm,11～1月,本州（東海地方以西）～琉球、韓国（済州島）・台湾・中国南部に分布する,暖温帯～亜熱帯の常緑広葉樹林下に生える,,,148,日本の野生植物 第1巻,75,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-000471,スルガラン,Cymbidium ensifolium,ラン科,ORCHIDACEAE,シュンラン属,Cymbidium,,,6～10月,九州、亜熱帯～熱帯アジア・ニューギニアに分布する。,暖温帯～亜熱帯の林下に生える。,,,148,日本の野生植物 第1巻,75,原PDF画像照合 + 全見出し監査
 plant-profile-000472,ナギラン,Cymbidium nagifolium,ラン科,ORCHIDACEAE,シュンラン属,Cymbidium,,花茎10～15 cm,6～7月,本州（関東南部以西）～琉球、韓国（済州島）に分布する,暖温帯の常緑広葉樹林の林床に生える,,,148,日本の野生植物 第1巻,75,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -1319,7 +1319,7 @@ plant-profile-001317,タチイチゴツナギ,Poa nemoralis,イネ科,POACEAE,�
 plant-profile-001318,ツクシスズメノカタビラ,Poa crassinervis,イネ科,POACEAE,イチゴツナギ属,Poa,,,,本州（近畿以西）・四国・九州に生える。,,スズメノカタビラ,ツクシスズメノカタビラはスズメノカタビラに似るが、花序の枝がやや斜上する。,312,日本の野生植物 第1巻,157,原PDF画像照合 + 全見出し監査；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-001319,ムカゴツヅリ,Poa tuberifera,イネ科,POACEAE,イチゴツナギ属,Poa,多年草,,,,本州～九州の山地の林床にややまれに生える,スズメノカタビラ,スズメノカタビラにやや似る多年草。茎の基部の1～2個の節間は肥厚し、黒くなる。,312,日本の野生植物 第1巻,157,識別欄は原PDF画像目視確認＋手動要約；macOS Vision OCR + rule parser
 plant-profile-001320,アオイチゴツナギ,Poa alta,イネ科,POACEAE,イチゴツナギ属,Poa,,,,南千島・北海道・本州（近畿以東）、サハリン・朝鮮半島・中国に分布する,山地に生える,イチゴツナギ,イチゴツナギにやや似るが、全体に緑色で、葉舌は短い。,313,日本の野生植物 第1巻,157,macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-001321,イトイチゴツナギ,Poa matsumurae,イネ科,POACEAE,イチゴツナギ属,Poa,,,,本州中北部の山地に生え、朝鮮半島にも分布する。,本州中北部の山地に生える。,,,313,日本の野生植物 第1巻,157,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-001321,イトイチゴツナギ,Poa matsumurae,イネ科,POACEAE,イチゴツナギ属,Poa,多年草,,5～7月,本州中北部の山地に生え、朝鮮半島にも分布する。,本州中北部の山地に生える。,,,313,日本の野生植物 第1巻,157,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-001322,オオスズメノカタビラ,Poa trivialis subsp. trivialis,イネ科,POACEAE,イチゴツナギ属,Poa,,,,ヨーロッパ・西アジア原産で、日本各地と北アメリカに帰化している。,,イチゴツナギ,オオスズメノカタビラはイチゴツナギに似るが、やや大型で、葉鞘や稈がざらつき、葉舌は三角形である。,313,日本の野生植物 第1巻,157,原PDF画像照合 + 全見出し監査；識別欄は原PDF画像目視確認＋手動要約
 plant-profile-001323,オガタチイチゴツナギ,Poa ogamontana,イネ科,POACEAE,イチゴツナギ属,Poa,,,,,,ハクサンイチゴツナギ、ナンブソモソモ,オガタチイチゴツナギは花序の枝や小穂の柄のざらつきが少ない点でハクサンイチゴツナギに似るが、葯は長さ1.4～1.8 mmと長い。根茎が長い点ではナンブソモソモに似るが、綴毛がある。,313,日本の野生植物 第1巻,157,原PDF画像照合 + 全見出し監査
 plant-profile-001324,ナンブソモソモ,Poa hayachinensis,イネ科,POACEAE,イチゴツナギ属,Poa,,,,岩手県早池峰山・北海道の中央高地などに分布する,高山帯に生える,,,313,日本の野生植物 第1巻,157,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -2002,7 +2002,7 @@ plant-profile-002000,マメグミ,Elaeagnus montana,グミ科,ELAEAGNACEAE,グ�
 plant-profile-002001,アキグミ,Elaeagnus umbellata,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉低木,,,北海道（渡島半島）・本州・四国・九州・奄美諸島（徳之島まで）、朝鮮半島・中国（東北から中部）・ヒマラヤ・インド・アフガニスタンに分布する,低地から山地の日当りのよいところや河原に生育する,,,490;491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002002,アリマグミ,Elaeagnus murakamiana,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉小高木,,,本州（静岡県～兵庫県東部・和歌山県）・四国（香川県・徳島県）に分布する,丘陵～低山に生える,,,491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002003,コウヤグミ,Elaeagnus numajiriana,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉低木または小高木,,,紀伊半島を中心に東は三重県、西は四国まで分布する,山地に生える,,,491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-002004,タンゴグミ,Elaeagnus arakiana,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉低木,,,京都府大江山に分布する,蛇紋岩地に生える,,,491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-002004,タンゴグミ,Elaeagnus arakiana,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉低木,,5～6月,京都府大江山に分布する,蛇紋岩地に生える,,,490;491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002005,ナワシログミ,Elaeagnus pungens,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,常緑つる性低木,,,本州（静岡県以西）・四国・九州（大隅諸島まで）、中国東部・南部にも分布する,海辺から内陸部の林縁にふつうで、標高1000 m近い山地にも見られる,,,491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002006,ハコネグミ,Elaeagnus matsunoana,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉小高木,,,山梨・静岡・神奈川の3県（天子ヶ岳・御坂山地・丹沢山地・箱根山・富士山・愛鷹山・天城山）に分布する,山地に生育する,,,491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002007,ヤクシマグミ,Elaeagnus yakusimensis,グミ科,ELAEAGNACEAE,グミ属,Elaeagnus,落葉小高木,,,屋久島高地の特産,,,,491,日本の野生植物 第1巻,246,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -2026,7 +2026,7 @@ plant-profile-002024,クロカンバ,Rhamnus costata,クロウメモドキ科,RH
 plant-profile-002025,ネコノチチ,Rhamnella franguloides,クロウメモドキ科,RHAMNACEAE,ネコノチチ属,Rhamnella,落葉小高木,,,本州（岐阜県以西）・四国・九州、朝鮮半島南部に分布し、神奈川県保土ヶ谷にも例外的な野生地がある,,,,496,日本の野生植物 第1巻,249,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002026,ヒメクロウメモドキ,Rhamnus kanagusukui,クロウメモドキ科,RHAMNACEAE,クロウメモドキ属,Rhamnus,落葉低木,約3 m,,沖縄島万座毛に産する,海岸の断崖に生える,,,497,日本の野生植物 第1巻,249,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002027,ミヤマハンモドキ,Rhamnus ishidae,クロウメモドキ科,RHAMNACEAE,クロウメモドキ属,Rhamnus,匍匐性の落葉低木,10～30 cm,,北海道の夕張岳・アポイ岳など夕張・日高山系に分布する,高山帯に生育するまれな種,,,496,日本の野生植物 第1巻,249,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-002028,アキニレ,Ulmus parvifolia,ニレ科,ULMACEAE,ニレ属,Ulmus,落葉高木,,,本州（中部地方以西）・四国・九州・琉球に産し、国外では朝鮮半島・台湾・中国に分布する,本州中部以西の荒れ地や川岸などにふつうに生える,,,499,日本の野生植物 第1巻,250,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-002028,アキニレ,Ulmus parvifolia,ニレ科,ULMACEAE,ニレ属,Ulmus,落葉高木,,秋,本州（中部地方以西）・四国・九州・琉球に産し、国外では朝鮮半島・台湾・中国に分布する,本州中部以西の荒れ地や川岸などにふつうに生える,,,499,日本の野生植物 第1巻,250,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002029,オヒョウ,Ulmus laciniata,ニレ科,ULMACEAE,ニレ属,Ulmus,落葉高木,,,南千島・北海道・本州・四国・九州、朝鮮半島・中国東北部・東シベリア・カムチャツカ半島に分布し、国内では北海道に多い,山地,,,499,日本の野生植物 第1巻,250,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-002030,ケヤキ,Zelkova serrata,ニレ科,ULMACEAE,ケヤキ属,Zelkova,落葉大高木,,,本州・四国・九州、朝鮮半島・台湾・中国に分布する,温暖な地域の肥沃地や渓畔によく生える,,,499,日本の野生植物 第1巻,250,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002031,ナツメ,Ziziphus jujuba,クロウメモドキ科,RHAMNACEAE,ナツメ属,Ziziphus,落葉高木,,,中国北部原産で、日本では古くから栽培されている,,,,498,日本の野生植物 第1巻,250,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -2182,7 +2182,7 @@ plant-profile-002180,シマバライチゴ,Rubus lambertianus,バラ科,ROSACEAE
 plant-profile-002181,ニガイチゴ,Rubus microphyllus,バラ科,ROSACEAE,キイチゴ属,Rubus,小低木,,,本州～九州、中国に分布,明るい林縁などに生える,,,534,日本の野生植物 第1巻,268,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002182,ハチジョウイチゴ,Rubus ribisoideus,バラ科,ROSACEAE,キイチゴ属,Rubus,小低木,,,本州（伊豆諸島以西）・四国・九州・朝鮮半島南部,海岸近くの明るい林縁,,,534,日本の野生植物 第1巻,268,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-002183,フユイチゴ,Rubus buergeri,バラ科,ROSACEAE,キイチゴ属,Rubus,常緑のつる状小低木,,,本州～琉球（南限は吐噶喇列島の悪石島）、朝鮮半島南部・台湾・中国に分布する,低山帯の林縁などに生える,,,534,日本の野生植物 第1巻,268,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-002184,ホウロクイチゴ,Rubus sieboldii,バラ科,ROSACEAE,キイチゴ属,Rubus,常緑のつる状小低木,,,本州（東限は東京都新島）・四国・九州・琉球に分布する,林縁または林床に生える,,,534,日本の野生植物 第1巻,268,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-002184,ホウロクイチゴ,Rubus sieboldii,バラ科,ROSACEAE,キイチゴ属,Rubus,常緑のつる状小低木,,4～5月,本州（東限は東京都新島）・四国・九州・琉球に分布する,林縁または林床に生える,,,531;534,日本の野生植物 第1巻,266;268,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002185,ミヤマニガイチゴ,Rubus subcrataegifolius,バラ科,ROSACEAE,キイチゴ属,Rubus,小低木,,,本州・朝鮮半島に分布する,日当たりのよい草地や林縁に生える,,,534,日本の野生植物 第1巻,268,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002186,ミヤマモミジイチゴ,Rubus pseudoacer,バラ科,ROSACEAE,キイチゴ属,Rubus,小低木,,,本州（関東地方西南部～近畿地方の太平洋側）と四国に分布する,亜高山帯の明るい林縁またはやや日陰に生える,,,534,日本の野生植物 第1巻,268,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002187,モミジイチゴ,Rubus palmatus,バラ科,ROSACEAE,キイチゴ属,Rubus,小低木,,,北海道（札幌以南）～九州、朝鮮半島南部,明るい林縁や林内,,,534,日本の野生植物 第1巻,268,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
@@ -2431,7 +2431,7 @@ plant-profile-002429,トウダイグサ,Euphorbia helioscopia,トウダイグサ
 plant-profile-002430,ノウルシ,Euphorbia adenochlora,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,夏緑の多年草,茎長22～65 cm,3～6月,日本固有。北海道～九州に分布する,河川敷や湿地、田のあぜなど低地の湿った明るい場所に生える,,,597,日本の野生植物 第1巻,299,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002431,センダイタイゲキ,Euphorbia sendaica,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,夏緑の多年草,茎長30～60 cm,4～6月,日本固有。本州の太平洋側（岩手県～千葉県・山梨県）に分布する,丘陵地や山地の林床・林縁のやや湿った場所に生える,,,598,日本の野生植物 第1巻,300,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002432,ハマタイゲキ,Euphorbia atoto,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,根が木化する常緑の多年草,茎長10～50 cm,周年,琉球、太平洋諸島・オーストラリア・東南アジア・南アジア・中国南部・台湾,海岸砂浜,,,598,日本の野生植物 第1巻,300,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
-plant-profile-002433,ボロジノニシキソウ,Euphorbia sparrmanii,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,根が木化する常緑の多年草,茎長20～100 cm,,大東島（琉球）・ポリネシア・ミクロネシアに分布する,国内では海岸の隆起石灰岩地の数か所に限られる,,,598,日本の野生植物 第1巻,300,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-002433,ボロジノニシキソウ,Euphorbia sparrmanii,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,根が木化する常緑の多年草,茎長20～100 cm,おそらく1年中,大東島（琉球）・ポリネシア・ミクロネシアに分布する,国内では海岸の隆起石灰岩地の数か所に限られる,,,598,日本の野生植物 第1巻,300,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002434,リュウキュウタイゲキ,Euphorbia liukiuensis,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,根が木化する常緑の多年草,茎長5～30 cm,周年,琉球の日本固有種,海岸の隆起石灰岩地,,,598,日本の野生植物 第1巻,300,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-002435,シマシラキ,Excoecaria agallocha,トウダイグサ科,EUPHORBIACEAE,シマシラキ属,Excoecaria,雌雄異株の常緑高木,4～20 m,,南西諸島（奄美大島・沖縄島・宮古島・石垣島・西表島）、東アジア・東南アジア・南アジア・ポリネシアの熱帯・亜熱帯に分布する,ふつうマングローブに生える,,,599,日本の野生植物 第1巻,300,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-002436,セイタカオオニシキソウ,Euphorbia hyssopifolia,トウダイグサ科,EUPHORBIACEAE,トウダイグサ属,Euphorbia,一年草,茎長29～68 cm,3～10月,アメリカ大陸の亜熱帯・熱帯原産で、琉球・小笠原諸島に帰化,路傍や荒地,,,599,日本の野生植物 第1巻,300,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
@@ -2826,7 +2826,7 @@ plant-profile-002824,コンペイトウグサ,Triumfetta repens,アオイ科,MAL
 plant-profile-002825,ラセンソウ,Triumfetta japonica,アオイ科,MALVACEAE,ラセンソウ属,Triumfetta,一年草,60-120cm,,本州（関東以西）～琉球（奄美大島以北）、朝鮮半島・フィリピンに分布する,道ばたや畑に多い,,,126,日本の野生植物 第2巻,64,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002826,シャクナンガンピ,Daphnimorpha kudoi,ジンチョウゲ科,THYMELAEACEAE,シャクナンガンピ属,Daphnimorpha,落葉低木,約1.5 m,,屋久島固有,花之江河より上部の標高1400～1900 mの風衝地などの低い茂み。ときにスギなどの樹上に着生,,,129,日本の野生植物 第2巻,65,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-002827,オニシバリ,Daphne pseudomezereum,ジンチョウゲ科,THYMELAEACEAE,ジンチョウゲ属,Daphne,落葉小低木,0.5～1.5 m,,本州（宮城県～中部地方の太平洋岸と近畿地方）・四国・九州および韓国済州島に分布,,,,128,日本の野生植物 第2巻,65,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-002828,カラスシキミ,Daphne miyabeana,ジンチョウゲ科,THYMELAEACEAE,ジンチョウゲ属,Daphne,常緑小低木,0.3～1m,,日本固有,北海道・本州（隠岐島および鳥取県大山以東の日本海側）のやや高地の山林中に生育する,,,128,日本の野生植物 第2巻,65,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
+plant-profile-002828,カラスシキミ,Daphne miyabeana,ジンチョウゲ科,THYMELAEACEAE,ジンチョウゲ属,Daphne,常緑小低木,0.3～1m,6月,日本固有,北海道・本州（隠岐島および鳥取県大山以東の日本海側）のやや高地の山林中に生育する,,,128,日本の野生植物 第2巻,65,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002829,コショウノキ,Daphne kiusiana,ジンチョウゲ科,THYMELAEACEAE,ジンチョウゲ属,Daphne,常緑小低木,約1 m,,本州（関東南部および京都府以西）・四国・九州・琉球の暖温帯と、朝鮮半島南部の諸島に分布,,,,128,日本の野生植物 第2巻,65,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-002830,ジンチョウゲ,Daphne odora,ジンチョウゲ科,THYMELAEACEAE,ジンチョウゲ属,Daphne,常緑低木,,,中国でも栽培されるが自然分布域は明らかでない,,,,128,日本の野生植物 第2巻,65,macOS Vision OCR + rule parser
 plant-profile-002831,ツチビノキ,Daphnimorpha capitellata,ジンチョウゲ科,THYMELAEACEAE,シャクナンガンピ属,Daphnimorpha,落葉低木,0.5～1m,,,宮崎県北部（大崩山・鬼ノ目山）の山林中に自生する,,,129,日本の野生植物 第2巻,65,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
@@ -3357,7 +3357,7 @@ plant-profile-003355,タイワンヤマツツジ,Rhododendron simsii Planch.,ツ
 plant-profile-003356,マルバサツキ,Rhododendron eriocarpum,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,半常緑低木,0.5-1m,,九州本土南端・屋久島・吐噶喇列島に分布する,九州本土南端・屋久島・吐噶喇列島の海岸近くの岩場に生える,,,272,日本の野生植物 第2巻,137,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-003357,モチツツジ,Rhododendron macrosepalum,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,半常緑低木,1～2m,,本州（山梨県・福井県以西、岡山県まで）・四国（高知県東部・徳島県・香川県）に分布する,本州（山梨県・福井県以西、岡山県まで）・四国（高知県東部・徳島県・香川県）の低山の疎林に生える,,,272,日本の野生植物 第2巻,137,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
 plant-profile-003358,ヤクシマヤマツツジ,Rhododendron yakuinsulare,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,常緑低木,2-4m,,屋久島の山地に生える,屋久島の山地の川岸などの林縁に生える,,,272,日本の野生植物 第2巻,137,macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正
-plant-profile-003359,オンツツジ,Rhododendron weyrichii,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,落葉低木または小高木,3～6 m,,紀伊半島・四国・九州,低山の林縁。ときに標高約1000 mの山地の岩地,タンナアカツツジ,タンナアカツツジは葉がより厚く幅広で丸みが強く、下部が急に狭まって基部は円形,273,日本の野生植物 第2巻,137,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
+plant-profile-003359,オンツツジ,Rhododendron weyrichii,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,落葉低木または小高木,3～6 m,4月中旬～5月中旬,紀伊半島・四国・九州,低山の林縁。ときに標高約1000 mの山地の岩地,タンナアカツツジ,タンナアカツツジは葉がより厚く幅広で丸みが強く、下部が急に狭まって基部は円形,268;273,日本の野生植物 第2巻,135;137,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-003360,サイカイツツジ,Rhododendron kaempferi var. saikaiense,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,,,,,,キリシマツツジ,キリシマツツジより春葉と花がやや大きい。,273,日本の野生植物 第2巻,137,識別欄は原PDF画像目視確認＋手動要約
 plant-profile-003361,サクラツツジ,Rhododendron tashiroi Maxim. var. tashiroi,ツツジ科,ERICACEAE,ツツジ属,Rhododendron,常緑低木,1～2 m,,四国（高知県）・九州（佐賀県・鹿児島県）・琉球（沖縄島以北）,林縁,,,273,日本の野生植物 第2巻,137,原PDF画像目視確認＋macOS Vision OCR補助＋手動要約
 plant-profile-003362,タンナアカツツジ,,,,,,,,,,,オンツツジ,オンツツジと比べ、葉がやや厚く、幅広く円みが強く、下部が急に狭くなって基部が円形になる。,273,日本の野生植物 第2巻,137,識別欄は原PDF画像目視確認＋手動要約
