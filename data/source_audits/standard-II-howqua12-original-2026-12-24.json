@@ -1,0 +1,1426 @@
+{
+  "scope": "Twelve independently original-image verified Standard II wrong source associations; exact counterpart rows preserved. No new host claim or change of resource role.",
+  "before_count": 22009,
+  "before_sha256": "90f3064878aa61d57575eecf2a5643b23e868c2d7db3826bd978a8cf3082a7d6",
+  "after_count": 21997,
+  "after_sha256": "b1b2ede38749353b020dc988f4798d6931c56447e0d3d85fd005f055c9555c02",
+  "candidates": [
+    {
+      "before": {
+        "record_id": "hostplant-901149",
+        "insect_id": "species-4836",
+        "plant_name": "クワ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901208",
+          "insect_id": "species-4849",
+          "plant_name": "クワ",
+          "plant_family": "クワ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901149,species-4836,クワ,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7056,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901150",
+        "insect_id": "species-4836",
+        "plant_name": "イチジク",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002840",
+          "insect_id": "species-4849",
+          "plant_name": "イチジク",
+          "plant_family": "クワ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901150,species-4836,イチジク,クワ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7057,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901151",
+        "insect_id": "species-4836",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002841",
+          "insect_id": "species-4849",
+          "plant_name": "ギシギシ",
+          "plant_family": "タデ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901151,species-4836,ギシギシ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7058,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901152",
+        "insect_id": "species-4836",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002842",
+          "insect_id": "species-4849",
+          "plant_name": "イタドリ",
+          "plant_family": "タデ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901152,species-4836,イタドリ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7059,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901153",
+        "insect_id": "species-4836",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002843",
+          "insect_id": "species-4849",
+          "plant_name": "クズ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901153,species-4836,クズ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7060,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901154",
+        "insect_id": "species-4836",
+        "plant_name": "シロツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002844",
+          "insect_id": "species-4849",
+          "plant_name": "シロツメクサ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901154,species-4836,シロツメクサ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7061,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901155",
+        "insect_id": "species-4836",
+        "plant_name": "オオバコ",
+        "plant_family": "オオバコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002845",
+          "insect_id": "species-4849",
+          "plant_name": "オオバコ",
+          "plant_family": "オオバコ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901155,species-4836,オオバコ,オオバコ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7062,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901156",
+        "insect_id": "species-4836",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002846",
+          "insect_id": "species-4849",
+          "plant_name": "ヨモギ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901156,species-4836,ヨモギ,キク科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7063,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901157",
+        "insect_id": "species-4836",
+        "plant_name": "タンポポ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002847",
+          "insect_id": "species-4849",
+          "plant_name": "タンポポ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901157,species-4836,タンポポ,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7064,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901158",
+        "insect_id": "species-4836",
+        "plant_name": "ノゲシ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002848",
+          "insect_id": "species-4849",
+          "plant_name": "ノゲシ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901158,species-4836,ノゲシ,キク科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7065,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901159",
+        "insect_id": "species-4836",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002849",
+          "insect_id": "species-4849",
+          "plant_name": "キャベツ",
+          "plant_family": "アブラナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-901159,species-4836,キャベツ,アブラナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7066,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-905479",
+        "insect_id": "species-4836",
+        "plant_name": "タンポポ類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-905496",
+          "insect_id": "species-4849",
+          "plant_name": "タンポポ類",
+          "plant_family": "",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "163–165",
+      "original_images": [
+        {
+          "path": "/tmp/cII/023.jpg",
+          "sha256": "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "ハイイロヒトリ Creatonotos transiens の寄主欄はヤマノイモ・ヤブカラシのみ。セスジヒトリ Spilarctia howqua p165 はクワ・イチジク・ギシギシ・イタドリ・クズ・シロツメクサ・オオバコ・ヨモギ・タンポポ類・ノゲシ・キャベツで飼育可能。旧誤帰属12件のみ除外し、真正の同源12件（タンポポとタンポポ類の粒度差・飼育条件は別batch）と独立寺本1984飼育記録10件を全件保持。",
+      "original_text": "hostplant-905479,species-4836,タンポポ類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 10848,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4836",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Creatonotos",
+        "subgenus": "",
+        "species": "transiens",
+        "subspecies": "",
+        "author": "(Walker)",
+        "year": "1855",
+        "japanese_name": "ハイイロヒトリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Creatonotos transiens (Walker, 1855)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4849",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Spilarctia",
+          "subgenus": "",
+          "species": "howqua",
+          "subspecies": "",
+          "author": "(Moore)",
+          "year": "1877",
+          "japanese_name": "セスジヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Spilarctia howqua (Moore, 1877)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "retained_target_records": [
+    {
+      "record_id": "hostplant-002810",
+      "insect_id": "species-4836",
+      "plant_name": "ヤマノイモ",
+      "plant_family": "ヤマノイモ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002811",
+      "insect_id": "species-4836",
+      "plant_name": "ヤブカラシ",
+      "plant_family": "ブドウ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002840",
+      "insect_id": "species-4849",
+      "plant_name": "イチジク",
+      "plant_family": "クワ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002841",
+      "insect_id": "species-4849",
+      "plant_name": "ギシギシ",
+      "plant_family": "タデ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002842",
+      "insect_id": "species-4849",
+      "plant_name": "イタドリ",
+      "plant_family": "タデ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002843",
+      "insect_id": "species-4849",
+      "plant_name": "クズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002844",
+      "insect_id": "species-4849",
+      "plant_name": "シロツメクサ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002845",
+      "insect_id": "species-4849",
+      "plant_name": "オオバコ",
+      "plant_family": "オオバコ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002846",
+      "insect_id": "species-4849",
+      "plant_name": "ヨモギ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002847",
+      "insect_id": "species-4849",
+      "plant_name": "タンポポ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002848",
+      "insect_id": "species-4849",
+      "plant_name": "ノゲシ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002849",
+      "insect_id": "species-4849",
+      "plant_name": "キャベツ",
+      "plant_family": "アブラナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901208",
+      "insect_id": "species-4849",
+      "plant_name": "クワ",
+      "plant_family": "クワ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-905496",
+      "insect_id": "species-4849",
+      "plant_name": "タンポポ類",
+      "plant_family": "",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-913232",
+      "insect_id": "species-4849",
+      "plant_name": "クワ",
+      "plant_family": "クワ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913233",
+      "insect_id": "species-4849",
+      "plant_name": "イチジク",
+      "plant_family": "クワ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913234",
+      "insect_id": "species-4849",
+      "plant_name": "ギシギシ",
+      "plant_family": "タデ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913235",
+      "insect_id": "species-4849",
+      "plant_name": "イタドリ",
+      "plant_family": "タデ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913236",
+      "insect_id": "species-4849",
+      "plant_name": "クズ",
+      "plant_family": "マメ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913237",
+      "insect_id": "species-4849",
+      "plant_name": "シロツメクサ",
+      "plant_family": "マメ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913238",
+      "insect_id": "species-4849",
+      "plant_name": "オオバコ",
+      "plant_family": "オオバコ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913239",
+      "insect_id": "species-4849",
+      "plant_name": "ヨモギ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913240",
+      "insect_id": "species-4849",
+      "plant_name": "セイヨウタンポポ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    },
+    {
+      "record_id": "hostplant-913241",
+      "insect_id": "species-4849",
+      "plant_name": "ノゲシ",
+      "plant_family": "キク科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "寺本憲之 (1984)",
+      "notes": "クワ、イチジク、ギシギシ、イタドリ、クズ、シロツメクサ、オオバコ、ヨモギ、セイヨウタンポポ、ノゲシで幼虫の飼育に成功 / 本種はきわめて強い多食性を示す"
+    }
+  ],
+  "prior_pr176": {
+    "url": "https://github.com/orau98/orau98.github.io/pull/176",
+    "merged_commit": "6b52f64",
+    "absent_ids": [
+      "hostplant-003143",
+      "hostplant-003146",
+      "hostplant-003147",
+      "hostplant-003148",
+      "hostplant-003149",
+      "hostplant-003150"
+    ],
+    "retained_records": [
+      {
+        "record_id": "hostplant-901397",
+        "insect_id": "species-5393",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901398",
+        "insect_id": "species-5393",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901399",
+        "insect_id": "species-5393",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901400",
+        "insect_id": "species-5393",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901401",
+        "insect_id": "species-5393",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901402",
+        "insect_id": "species-5396",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      }
+    ]
+  },
+  "hold": [
+    "Retained original Standard II records currently overclaim wild; correct rearing in separate authorized batch, retain historical narrower タンポポ pending exact duplicate policy."
+  ]
+}
