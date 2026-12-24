@@ -1,0 +1,1383 @@
+{
+  "scope": "Twelve independently original-image verified Standard II wrong source associations; exact counterpart rows preserved; prior PR176 disjoint original Catocala correction guarded. No new host claim.",
+  "before_count": 22033,
+  "before_sha256": "6fe1917aabe301a81e2afc507520fcbe2eca21a8f871eae33c1859ba44c67502",
+  "after_count": 22021,
+  "after_sha256": "faa89d5a54ecb96ee43df1d843042077d3cd8c53ef310e4c72b153fed84e4928",
+  "candidates": [
+    {
+      "before": {
+        "record_id": "hostplant-901169",
+        "insect_id": "species-4815",
+        "plant_name": "ネギ",
+        "plant_family": "ヒガンバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002812",
+          "insect_id": "species-4837",
+          "plant_name": "ネギ",
+          "plant_family": "ヒガンバナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "160, 164",
+      "original_images": [
+        {
+          "path": "/tmp/cII/022.jpg",
+          "sha256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "原典p160 デバリモンシロモドキ Nyctemera carissima 寄主未知。p164 マエアカヒトリ Aloa lactinea 寄主ネギ、ダイズ、トウモロコシ、ミソハギ。該当4植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901169,species-4815,ネギ,ヒガンバナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7078,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4815",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nyctemera",
+        "subgenus": "",
+        "species": "carissima",
+        "subspecies": "",
+        "author": "(Swinhoe)",
+        "year": "1891",
+        "japanese_name": "デバリモンシロモドキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nyctemera carissima (Swinhoe, 1891)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4837",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Aloa",
+          "subgenus": "",
+          "species": "lactinea",
+          "subspecies": "",
+          "author": "(Cramer)",
+          "year": "1777",
+          "japanese_name": "マエアカヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Aloa lactinea (Cramer, 1777)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901170",
+        "insect_id": "species-4815",
+        "plant_name": "ダイズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002813",
+          "insect_id": "species-4837",
+          "plant_name": "ダイズ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "160, 164",
+      "original_images": [
+        {
+          "path": "/tmp/cII/022.jpg",
+          "sha256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "原典p160 デバリモンシロモドキ Nyctemera carissima 寄主未知。p164 マエアカヒトリ Aloa lactinea 寄主ネギ、ダイズ、トウモロコシ、ミソハギ。該当4植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901170,species-4815,ダイズ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7079,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4815",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nyctemera",
+        "subgenus": "",
+        "species": "carissima",
+        "subspecies": "",
+        "author": "(Swinhoe)",
+        "year": "1891",
+        "japanese_name": "デバリモンシロモドキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nyctemera carissima (Swinhoe, 1891)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4837",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Aloa",
+          "subgenus": "",
+          "species": "lactinea",
+          "subspecies": "",
+          "author": "(Cramer)",
+          "year": "1777",
+          "japanese_name": "マエアカヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Aloa lactinea (Cramer, 1777)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901171",
+        "insect_id": "species-4815",
+        "plant_name": "トウモロコシ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002814",
+          "insect_id": "species-4837",
+          "plant_name": "トウモロコシ",
+          "plant_family": "イネ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "160, 164",
+      "original_images": [
+        {
+          "path": "/tmp/cII/022.jpg",
+          "sha256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "原典p160 デバリモンシロモドキ Nyctemera carissima 寄主未知。p164 マエアカヒトリ Aloa lactinea 寄主ネギ、ダイズ、トウモロコシ、ミソハギ。該当4植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901171,species-4815,トウモロコシ,イネ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7080,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4815",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nyctemera",
+        "subgenus": "",
+        "species": "carissima",
+        "subspecies": "",
+        "author": "(Swinhoe)",
+        "year": "1891",
+        "japanese_name": "デバリモンシロモドキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nyctemera carissima (Swinhoe, 1891)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4837",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Aloa",
+          "subgenus": "",
+          "species": "lactinea",
+          "subspecies": "",
+          "author": "(Cramer)",
+          "year": "1777",
+          "japanese_name": "マエアカヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Aloa lactinea (Cramer, 1777)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901172",
+        "insect_id": "species-4815",
+        "plant_name": "ミソハギ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002815",
+          "insect_id": "species-4837",
+          "plant_name": "ミソハギ",
+          "plant_family": "ミソハギ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "160, 164",
+      "original_images": [
+        {
+          "path": "/tmp/cII/022.jpg",
+          "sha256": "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985"
+        },
+        {
+          "path": "/tmp/cII/024.jpg",
+          "sha256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        }
+      ],
+      "evidence": "原典p160 デバリモンシロモドキ Nyctemera carissima 寄主未知。p164 マエアカヒトリ Aloa lactinea 寄主ネギ、ダイズ、トウモロコシ、ミソハギ。該当4植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901172,species-4815,ミソハギ,ミソハギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7081,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4815",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Arctiinae",
+        "subfamily_jp": "ヒトリガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nyctemera",
+        "subgenus": "",
+        "species": "carissima",
+        "subspecies": "",
+        "author": "(Swinhoe)",
+        "year": "1891",
+        "japanese_name": "デバリモンシロモドキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nyctemera carissima (Swinhoe, 1891)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4837",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Arctiinae",
+          "subfamily_jp": "ヒトリガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Aloa",
+          "subgenus": "",
+          "species": "lactinea",
+          "subspecies": "",
+          "author": "(Cramer)",
+          "year": "1777",
+          "japanese_name": "マエアカヒトリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Aloa lactinea (Cramer, 1777)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901410",
+        "insect_id": "species-5408",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003161",
+          "insect_id": "species-5405",
+          "plant_name": "クヌギ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "247–248",
+      "original_images": [
+        {
+          "path": "/tmp/cII/065.jpg",
+          "sha256": "5ac6a6433bc1419cceafa1d4fd42041b713a19c26390b6243ed52681b6750c81"
+        },
+        {
+          "path": "/tmp/cII/066.jpg",
+          "sha256": "7dd99ca9d2e97e567a667aa394c3f9cc6fefd485cc95588a3eb800d5e75c6f5b"
+        }
+      ],
+      "evidence": "原典p247–248 ヒメシロシタバ Catocala nagioides 寄主カシワのみ（#003176保持）。前p247 マメキシタバ C. duplicata 寄主クヌギ、アベマキ、ナラガシワ、コナラ、ミズナラ、カシワ、アラカシなど。該当6植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901410,species-5408,クヌギ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7263,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5408",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nagioides",
+        "subspecies": "",
+        "author": "Wileman",
+        "year": "1924",
+        "japanese_name": "ヒメシロシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nagioides (Wileman, 1924)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5405",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Catocalini",
+          "tribe_jp": "シタバガ族",
+          "genus": "Catocala",
+          "subgenus": "",
+          "species": "duplicata",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1885",
+          "japanese_name": "マメキシタバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Catocala duplicata (Butler, 1885)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901411",
+        "insect_id": "species-5408",
+        "plant_name": "アベマキ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003162",
+          "insect_id": "species-5405",
+          "plant_name": "アベマキ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "247–248",
+      "original_images": [
+        {
+          "path": "/tmp/cII/065.jpg",
+          "sha256": "5ac6a6433bc1419cceafa1d4fd42041b713a19c26390b6243ed52681b6750c81"
+        },
+        {
+          "path": "/tmp/cII/066.jpg",
+          "sha256": "7dd99ca9d2e97e567a667aa394c3f9cc6fefd485cc95588a3eb800d5e75c6f5b"
+        }
+      ],
+      "evidence": "原典p247–248 ヒメシロシタバ Catocala nagioides 寄主カシワのみ（#003176保持）。前p247 マメキシタバ C. duplicata 寄主クヌギ、アベマキ、ナラガシワ、コナラ、ミズナラ、カシワ、アラカシなど。該当6植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901411,species-5408,アベマキ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7264,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5408",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nagioides",
+        "subspecies": "",
+        "author": "Wileman",
+        "year": "1924",
+        "japanese_name": "ヒメシロシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nagioides (Wileman, 1924)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5405",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Catocalini",
+          "tribe_jp": "シタバガ族",
+          "genus": "Catocala",
+          "subgenus": "",
+          "species": "duplicata",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1885",
+          "japanese_name": "マメキシタバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Catocala duplicata (Butler, 1885)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901412",
+        "insect_id": "species-5408",
+        "plant_name": "ナラガシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003163",
+          "insect_id": "species-5405",
+          "plant_name": "ナラガシワ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "247–248",
+      "original_images": [
+        {
+          "path": "/tmp/cII/065.jpg",
+          "sha256": "5ac6a6433bc1419cceafa1d4fd42041b713a19c26390b6243ed52681b6750c81"
+        },
+        {
+          "path": "/tmp/cII/066.jpg",
+          "sha256": "7dd99ca9d2e97e567a667aa394c3f9cc6fefd485cc95588a3eb800d5e75c6f5b"
+        }
+      ],
+      "evidence": "原典p247–248 ヒメシロシタバ Catocala nagioides 寄主カシワのみ（#003176保持）。前p247 マメキシタバ C. duplicata 寄主クヌギ、アベマキ、ナラガシワ、コナラ、ミズナラ、カシワ、アラカシなど。該当6植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901412,species-5408,ナラガシワ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7265,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5408",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nagioides",
+        "subspecies": "",
+        "author": "Wileman",
+        "year": "1924",
+        "japanese_name": "ヒメシロシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nagioides (Wileman, 1924)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5405",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Catocalini",
+          "tribe_jp": "シタバガ族",
+          "genus": "Catocala",
+          "subgenus": "",
+          "species": "duplicata",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1885",
+          "japanese_name": "マメキシタバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Catocala duplicata (Butler, 1885)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901413",
+        "insect_id": "species-5408",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003164",
+          "insect_id": "species-5405",
+          "plant_name": "コナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "247–248",
+      "original_images": [
+        {
+          "path": "/tmp/cII/065.jpg",
+          "sha256": "5ac6a6433bc1419cceafa1d4fd42041b713a19c26390b6243ed52681b6750c81"
+        },
+        {
+          "path": "/tmp/cII/066.jpg",
+          "sha256": "7dd99ca9d2e97e567a667aa394c3f9cc6fefd485cc95588a3eb800d5e75c6f5b"
+        }
+      ],
+      "evidence": "原典p247–248 ヒメシロシタバ Catocala nagioides 寄主カシワのみ（#003176保持）。前p247 マメキシタバ C. duplicata 寄主クヌギ、アベマキ、ナラガシワ、コナラ、ミズナラ、カシワ、アラカシなど。該当6植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901413,species-5408,コナラ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7266,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5408",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nagioides",
+        "subspecies": "",
+        "author": "Wileman",
+        "year": "1924",
+        "japanese_name": "ヒメシロシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nagioides (Wileman, 1924)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5405",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Catocalini",
+          "tribe_jp": "シタバガ族",
+          "genus": "Catocala",
+          "subgenus": "",
+          "species": "duplicata",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1885",
+          "japanese_name": "マメキシタバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Catocala duplicata (Butler, 1885)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901414",
+        "insect_id": "species-5408",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003165",
+          "insect_id": "species-5405",
+          "plant_name": "ミズナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "247–248",
+      "original_images": [
+        {
+          "path": "/tmp/cII/065.jpg",
+          "sha256": "5ac6a6433bc1419cceafa1d4fd42041b713a19c26390b6243ed52681b6750c81"
+        },
+        {
+          "path": "/tmp/cII/066.jpg",
+          "sha256": "7dd99ca9d2e97e567a667aa394c3f9cc6fefd485cc95588a3eb800d5e75c6f5b"
+        }
+      ],
+      "evidence": "原典p247–248 ヒメシロシタバ Catocala nagioides 寄主カシワのみ（#003176保持）。前p247 マメキシタバ C. duplicata 寄主クヌギ、アベマキ、ナラガシワ、コナラ、ミズナラ、カシワ、アラカシなど。該当6植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901414,species-5408,ミズナラ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7267,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5408",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nagioides",
+        "subspecies": "",
+        "author": "Wileman",
+        "year": "1924",
+        "japanese_name": "ヒメシロシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nagioides (Wileman, 1924)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5405",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Catocalini",
+          "tribe_jp": "シタバガ族",
+          "genus": "Catocala",
+          "subgenus": "",
+          "species": "duplicata",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1885",
+          "japanese_name": "マメキシタバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Catocala duplicata (Butler, 1885)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901415",
+        "insect_id": "species-5408",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003167",
+          "insect_id": "species-5405",
+          "plant_name": "アラカシ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "247–248",
+      "original_images": [
+        {
+          "path": "/tmp/cII/065.jpg",
+          "sha256": "5ac6a6433bc1419cceafa1d4fd42041b713a19c26390b6243ed52681b6750c81"
+        },
+        {
+          "path": "/tmp/cII/066.jpg",
+          "sha256": "7dd99ca9d2e97e567a667aa394c3f9cc6fefd485cc95588a3eb800d5e75c6f5b"
+        }
+      ],
+      "evidence": "原典p247–248 ヒメシロシタバ Catocala nagioides 寄主カシワのみ（#003176保持）。前p247 マメキシタバ C. duplicata 寄主クヌギ、アベマキ、ナラガシワ、コナラ、ミズナラ、カシワ、アラカシなど。該当6植物の同源別種既存行を保持。",
+      "original_text": "hostplant-901415,species-5408,アラカシ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7268,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5408",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Catocalini",
+        "tribe_jp": "シタバガ族",
+        "genus": "Catocala",
+        "subgenus": "",
+        "species": "nagioides",
+        "subspecies": "",
+        "author": "Wileman",
+        "year": "1924",
+        "japanese_name": "ヒメシロシタバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Catocala nagioides (Wileman, 1924)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5405",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Catocalini",
+          "tribe_jp": "シタバガ族",
+          "genus": "Catocala",
+          "subgenus": "",
+          "species": "duplicata",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1885",
+          "japanese_name": "マメキシタバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Catocala duplicata (Butler, 1885)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901456",
+        "insect_id": "species-5458",
+        "plant_name": "カキバカンコノキ",
+        "plant_family": "コミカンソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901459",
+          "insect_id": "species-5462",
+          "plant_name": "カキバカンコノキ",
+          "plant_family": "コミカンソウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "255",
+      "original_images": [
+        {
+          "path": "/tmp/cII/069.jpg",
+          "sha256": "c717ad101bab167bd0833b5422ab5354c09abcd50d72e43eb06b60b7affc52e0"
+        }
+      ],
+      "evidence": "原典p255 オキナワアシブトクチバ Bastilla arcuata 国内寄主未知、印度トウダイグサ科の1種。キオビアシブトクチバ B. fulvotaenia はカキバカンコノキ、キールンカンコノキ明記。該当2植物同源別種既存行を保持。",
+      "original_text": "hostplant-901456,species-5458,カキバカンコノキ,コミカンソウ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7295,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5458",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Ophiusini",
+        "tribe_jp": "クチバ族",
+        "genus": "Bastilla",
+        "subgenus": "",
+        "species": "arcuata",
+        "subspecies": "",
+        "author": "(Moore)",
+        "year": "1877",
+        "japanese_name": "オキナワアシブトクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Bastilla arcuata (Moore, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5462",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Ophiusini",
+          "tribe_jp": "クチバ族",
+          "genus": "Bastilla",
+          "subgenus": "",
+          "species": "fulvotaenia",
+          "subspecies": "",
+          "author": "(Guenée)",
+          "year": "1852",
+          "japanese_name": "キオビアシブトクチバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Bastilla fulvotaenia (Guenée, 1852)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901457",
+        "insect_id": "species-5458",
+        "plant_name": "キールンカンコノキ",
+        "plant_family": "コミカンソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901460",
+          "insect_id": "species-5462",
+          "plant_name": "キールンカンコノキ",
+          "plant_family": "コミカンソウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "255",
+      "original_images": [
+        {
+          "path": "/tmp/cII/069.jpg",
+          "sha256": "c717ad101bab167bd0833b5422ab5354c09abcd50d72e43eb06b60b7affc52e0"
+        }
+      ],
+      "evidence": "原典p255 オキナワアシブトクチバ Bastilla arcuata 国内寄主未知、印度トウダイグサ科の1種。キオビアシブトクチバ B. fulvotaenia はカキバカンコノキ、キールンカンコノキ明記。該当2植物同源別種既存行を保持。",
+      "original_text": "hostplant-901457,species-5458,キールンカンコノキ,コミカンソウ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7296,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5458",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Catocalinae",
+        "subfamily_jp": "シタバガ亜科",
+        "tribe": "Ophiusini",
+        "tribe_jp": "クチバ族",
+        "genus": "Bastilla",
+        "subgenus": "",
+        "species": "arcuata",
+        "subspecies": "",
+        "author": "(Moore)",
+        "year": "1877",
+        "japanese_name": "オキナワアシブトクチバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Bastilla arcuata (Moore, 1877)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5462",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Catocalinae",
+          "subfamily_jp": "シタバガ亜科",
+          "tribe": "Ophiusini",
+          "tribe_jp": "クチバ族",
+          "genus": "Bastilla",
+          "subgenus": "",
+          "species": "fulvotaenia",
+          "subspecies": "",
+          "author": "(Guenée)",
+          "year": "1852",
+          "japanese_name": "キオビアシブトクチバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Bastilla fulvotaenia (Guenée, 1852)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "retained_target_records": [
+    {
+      "record_id": "hostplant-002812",
+      "insect_id": "species-4837",
+      "plant_name": "ネギ",
+      "plant_family": "ヒガンバナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002813",
+      "insect_id": "species-4837",
+      "plant_name": "ダイズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002814",
+      "insect_id": "species-4837",
+      "plant_name": "トウモロコシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002815",
+      "insect_id": "species-4837",
+      "plant_name": "ミソハギ",
+      "plant_family": "ミソハギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003161",
+      "insect_id": "species-5405",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003162",
+      "insect_id": "species-5405",
+      "plant_name": "アベマキ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003163",
+      "insect_id": "species-5405",
+      "plant_name": "ナラガシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003164",
+      "insect_id": "species-5405",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003165",
+      "insect_id": "species-5405",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003166",
+      "insect_id": "species-5405",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003167",
+      "insect_id": "species-5405",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003176",
+      "insect_id": "species-5408",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901459",
+      "insect_id": "species-5462",
+      "plant_name": "カキバカンコノキ",
+      "plant_family": "コミカンソウ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901460",
+      "insect_id": "species-5462",
+      "plant_name": "キールンカンコノキ",
+      "plant_family": "コミカンソウ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-905097",
+      "insect_id": "species-5458",
+      "plant_name": "イタドリ",
+      "plant_family": "タデ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901397",
+      "insect_id": "species-5393",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901398",
+      "insect_id": "species-5393",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901399",
+      "insect_id": "species-5393",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901400",
+      "insect_id": "species-5393",
+      "plant_name": "カシワ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901401",
+      "insect_id": "species-5393",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901402",
+      "insect_id": "species-5396",
+      "plant_name": "カマツカ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    }
+  ],
+  "prior_pr176": {
+    "url": "https://github.com/orau98/orau98.github.io/pull/176",
+    "merged_commit": "6b52f64",
+    "absent_ids": [
+      "hostplant-003143",
+      "hostplant-003146",
+      "hostplant-003147",
+      "hostplant-003148",
+      "hostplant-003149",
+      "hostplant-003150"
+    ],
+    "retained_records": [
+      {
+        "record_id": "hostplant-901397",
+        "insect_id": "species-5393",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901398",
+        "insect_id": "species-5393",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901399",
+        "insect_id": "species-5393",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901400",
+        "insect_id": "species-5393",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901401",
+        "insect_id": "species-5393",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901402",
+        "insect_id": "species-5396",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      }
+    ]
+  },
+  "hold": []
+}

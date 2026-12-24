@@ -1,9 +1,10 @@
+import {projectStdIIAdjacent12PriorCsv} from './stdII-adjacent12-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';import {parseCsv,toObjects} from '../../scripts/lib/csvQuality.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const bytes=fs.readFileSync(new URL('../../data/source_audits/standard-III-adjacent12-original-2026-12-24.json',import.meta.url));assert.equal(sha(bytes),'59ca646ac1227c42811c636d254243a7983b1ada9781136c80dca07dcb53db18');
 export const stdIIIAdjacent12Fixture=JSON.parse(bytes);const f=stdIIIAdjacent12Fixture;
 export function projectStdIIIAdjacent12PriorCsv(input){
- let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;assert.equal(sha(raw),f.after_sha256);
+ let raw=projectStdIIAdjacent12PriorCsv(input);assert.equal(sha(raw),f.after_sha256);
  const rr=toObjects(parseCsv(raw)).map(({__recordIndex,...x})=>x),m=new Map(rr.map(z=>[z.record_id,z]));assert.equal(rr.length,m.size);assert.equal(rr.length,f.after_count);
  const chunks=raw.match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);
  for(const z of f.candidates){
