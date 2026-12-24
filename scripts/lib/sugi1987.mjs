@@ -132,13 +132,33 @@ export function notesBeforeSugi(current) {
 }
 
 // 既存の別文献・改行・引用符を保存し、監査済みの不足行だけを補う。
+
+// Preserve the sealed historical Sugi ledger; four later original-image
+// organ clarifications are exact, whole-row successors to its host records.
+const leaf4Raw = fs.readFileSync(new URL('../../data/source_audits/sugi1987-leaf4-original-2026-12-24.json', import.meta.url));
+assert.equal(sha(leaf4Raw), 'fa62a05acd2acf1112800618892c8c27412ed2acb8a43bd338e4979c14c0e869', 'Sugi leaf4 exact ledger changed');
+const leaf4 = JSON.parse(leaf4Raw).changes;
+assert.deepEqual(leaf4.map(z=>z.before.record_id), [
+  'host-sugi1987-p017-04-1', 'host-sugi1987-p037-03-1',
+  'host-sugi1987-p136-03-1', 'host-sugi1987-p157-01-2'
+]);
+export function applySugiHostLeaf4Successors(hosts) {
+  const out = new Map(hosts);
+  for (const z of leaf4) {
+    assert.deepEqual(out.get(z.before.record_id), z.before, z.before.record_id);
+    assert.deepEqual(z.after, {...z.before, plant_part:'葉', notes:z.after.notes});
+    out.set(z.after.record_id, z.after);
+  }
+  return out;
+}
+
 export function checkSugi(write = false) {
   const { hosts, notes } = projectSugi();
   const insects = new Map(rows('insects.csv').map(r => [r.insect_id, r]));
   const { plants } = JSON.parse(read('ylist-lite.json'));
   const profiles = new Map(rows('plant_profiles.csv').map(row => [row.profile_id, row]));
   const followupHosts = projectFollowupHosts();
-  const approvedHosts = new Map([...hosts, ...followupHosts]);
+  const approvedHosts = new Map([...applySugiHostLeaf4Successors(hosts), ...followupHosts]);
   const pairs = new Set();
   for (const row of [...ledger.records, ...followup.records]) {
     if (row.decision !== 'include') continue;
