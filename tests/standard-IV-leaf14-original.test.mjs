@@ -1,0 +1,8 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import {stdIVLeaf14Fixture as f,projectStdIVLeaf14PriorCsv} from './helpers/stdIV-leaf14-successor.mjs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z);
+test('fourteen direct recovered Standard IV leaf organ fields; prior raw rows, host identity, and all independent records preserved',()=>{
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const prev=projectStdIVLeaf14PriorCsv(raw),live=rows(raw),prior=rows(prev),changes=new Map(f.changes.map(z=>[z.before.record_id,z])),after=new Map(live.map(z=>[z.record_id,z]));
+ assert.equal(changes.size,14);assert.equal(prior.length,21994);assert.equal(live.length,21994);assert.deepEqual(live,prior.map(z=>changes.get(z.record_id)?.after||z));
+ for(const z of f.changes){assert.equal(z.before.observation_type,'文献');assert.equal(z.before.plant_part,'');assert.equal(z.after.observation_type,'文献');assert.notEqual(z.after.plant_part,'');assert.equal(z.after.life_stage,'幼虫');assert.equal(z.after.reference,'日本産蛾類標準図鑑4');assert.deepEqual(z.after,{...z.before,observation_type:'文献',plant_part:z.after.plant_part,notes:z.after.notes});assert.deepEqual(after.get(z.after.record_id),z.after);assert.equal(live.filter(x=>x.insect_id===z.after.insect_id&&x.plant_name===z.after.plant_name).length,z.after.record_id.endsWith('-0405')?2:1);assert.throws(()=>projectStdIVLeaf14PriorCsv(raw.replace(z.afterRaw,z.beforeRaw)));}
+ for(const z of f.retained_same_insect_rows)assert.deepEqual(after.get(z.record_id),z);
+});
