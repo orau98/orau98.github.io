@@ -48,6 +48,17 @@ const groups = [
       'note-999851': [ecology, 'ヨーロッパでは幼虫は5～6月に寄主植物上で見られ、そこで蛹室をつくるという。'],
     },
   },
+  {
+    insect: 'species-1204', volume: 3, page: '260', // カザリバ: same original account, no duplicated adult season
+    input: {
+      'note-999255': [season, '5～6月と8月'],
+      'note-999804': [ecology, 'アズマネザサ・ネザサの潜葉性。年2回発生し、1化目は8月、2化目は翌年5〜6月に成虫になる。'],
+    },
+    display: {
+      'note-999255': [season, '年2回発生し、1化目は8月、2化目は翌年5〜6月に成虫になる。'],
+      'note-999804': [ecology, 'アズマネザサ・ネザサの潜葉性。'],
+    },
+  },
 ];
 const ids = new Set(groups.flatMap(group => Object.keys(group.input)));
 

@@ -1,3 +1,4 @@
+import {projectText5Map} from './helpers/standard-moth-note-text5-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -14,7 +15,7 @@ const read = file => {
 const allRows = read('normalized_data/general_notes.csv');
 const allNotes = new Map(allRows.map(row => [row.record_id, row]));
 assert.equal(allNotes.size, allRows.length);
-const current = notesBeforeSugi(notesBeforeSourceRoleCorrections(allNotes));
+const current = notesBeforeSugi(notesBeforeSourceRoleCorrections(projectText5Map(allNotes)));
 const rows = [...current.values()];
 const prior = notesBeforeSupplement(current);
 

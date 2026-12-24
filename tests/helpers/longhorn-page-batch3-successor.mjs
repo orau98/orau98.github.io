@@ -1,3 +1,4 @@
+import {projectText5Map,projectText5Raw} from './standard-moth-note-text5-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,12 +7,12 @@ const sha=x=>createHash('sha256').update(x).digest('hex');
 const fixed=new Map(fixture.rows.map(z=>[z.before.record_id,z]));
 assert.equal(fixed.size,107);
 export function projectLonghornPage3Map(input){
- const out=new Map(input);
+ const out=projectText5Map(input);
  for(const [id,z] of fixed){assert.deepEqual(out.get(id),z.after,id);assert.deepEqual(Object.keys(z.before).filter(k=>z.before[k]!==z.after[k]),z.changedFields,id);out.set(id,{...z.before})}
  return out;
 }
 export function projectLonghornPage3Raw(input){
- const raw=Buffer.isBuffer(input)?input:Buffer.from(input);const text=raw.toString('utf8');
+ const raw=projectText5Raw(input);const text=raw.toString('utf8');
  assert.equal(sha(raw),'8cd7ac4eccb5b3892f34723143c0f293cd2a0ca892a24d606a3b878e2665801e');
  let out=text;
  for(const z of fixed.values()){
