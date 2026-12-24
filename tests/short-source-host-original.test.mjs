@@ -1,3 +1,4 @@
+import {projectJhj40Predecessor} from './helpers/jhj40-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -26,7 +27,7 @@ assert.deepEqual(citation.after,{...citationPredecessor,reference:'日本産蛾�
 assert.equal(citation.url,'https://publ.moth.jp/tsushin/151-200/jhj161.pdf#page=4');
 const exact=(r,v)=>r&&Object.keys(r).filter(k=>k!=='__recordIndex').length===Object.keys(v).length&&Object.entries(v).every(([k,x])=>r[k]===x);
 function validate(rows) {
- const m=new Map(rows.map(r=>[r.record_id,r]));assert.equal(m.size,rows.length);
+ const m=new Map(rows.map(r=>[r.record_id,projectJhj40Predecessor(r)]));assert.equal(m.size,rows.length);
  for(const c of j.changes) {assert.ok(c.evidence);if(c.after){assert.ok(exact(m.get(c.id),c.id===successor.id?successor.after:c.id===citation.after.record_id?citation.after:c.after),c.id);for(const key of ['record_id','insect_id',...(c.id==='host-nov26-source-H595-momi'?[]:['reference'])])assert.equal(c.before[key],c.after[key]);}else assert.ok(!m.has(c.id),c.id);}
  for(const id of ['hostplant-007021','hostplant-007193','hostplant-004070','hostplant-913332','hostplant-004867'])assert.ok(m.has(id),id);
 }
