@@ -1,0 +1,374 @@
+{
+  "before_sha256": "329bf55e33ba10c2b8b565d71394d720f772ca833754f9d6fff033b7c6f3e546",
+  "after_sha256": "f017197044862adb63e0a3ea23310d54d64fd0be112eac523c52e3cb0d3b886a",
+  "before_count": 21994,
+  "after_count": 21994,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-000378",
+        "insect_id": "species-0658",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000378",
+        "insect_id": "species-0658",
+        "plant_name": "カラマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "枝梢",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫がカラマツの枝梢に潜入して越冬し、落葉・枯死を起こすと記載される"
+      },
+      "beforeRaw": "hostplant-000378,species-0658,カラマツ,マツ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000378,species-0658,カラマツ,マツ科,文献,枝梢,幼虫,日本産蛾類標準図鑑3,幼虫がカラマツの枝梢に潜入して越冬し、落葉・枯死を起こすと記載される\r\n",
+      "page": 165,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "e27ff3d8dadff80266f00044fb1793761d63c0192e6d58a8117e9de1d75c527b",
+      "sourceImageName": "ypono-083.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000381",
+        "insect_id": "species-0663",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000381",
+        "insect_id": "species-0663",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "リンゴの害虫で、幼虫が果実内部を食害すると記載される / 個別の野外観察地は示されていない"
+      },
+      "beforeRaw": "hostplant-000381,species-0663,リンゴ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000381,species-0663,リンゴ,バラ科,文献,果実,幼虫,日本産蛾類標準図鑑3,リンゴの害虫で、幼虫が果実内部を食害すると記載される / 個別の野外観察地は示されていない\r\n",
+      "page": 165,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "e27ff3d8dadff80266f00044fb1793761d63c0192e6d58a8117e9de1d75c527b",
+      "sourceImageName": "ypono-083.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000382",
+        "insect_id": "species-0663",
+        "plant_name": "ズミ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000382",
+        "insect_id": "species-0663",
+        "plant_name": "ズミ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は果実内部を食害する / 国内ではズミの実にもつくと記載される"
+      },
+      "beforeRaw": "hostplant-000382,species-0663,ズミ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000382,species-0663,ズミ,バラ科,文献,果実,幼虫,日本産蛾類標準図鑑3,幼虫は果実内部を食害する / 国内ではズミの実にもつくと記載される\r\n",
+      "page": 165,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "e27ff3d8dadff80266f00044fb1793761d63c0192e6d58a8117e9de1d75c527b",
+      "sourceImageName": "ypono-083.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000383",
+        "insect_id": "species-0663",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000383",
+        "insect_id": "species-0663",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "寄主植物欄にナナカマドが挙げられ、本種の幼虫は果実内部を食害すると記載される / 個別の野外観察地は示されていない"
+      },
+      "beforeRaw": "hostplant-000383,species-0663,ナナカマド,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000383,species-0663,ナナカマド,バラ科,文献,果実,幼虫,日本産蛾類標準図鑑3,寄主植物欄にナナカマドが挙げられ、本種の幼虫は果実内部を食害すると記載される / 個別の野外観察地は示されていない\r\n",
+      "page": 165,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "e27ff3d8dadff80266f00044fb1793761d63c0192e6d58a8117e9de1d75c527b",
+      "sourceImageName": "ypono-083.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000384",
+        "insect_id": "species-0666",
+        "plant_name": "ネズミサシ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000384",
+        "insect_id": "species-0666",
+        "plant_name": "ネズミサシ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫はネズミサシの実に潜ると記載される"
+      },
+      "beforeRaw": "hostplant-000384,species-0666,ネズミサシ,ヒノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000384,species-0666,ネズミサシ,ヒノキ科,文献,果実,幼虫,日本産蛾類標準図鑑3,幼虫はネズミサシの実に潜ると記載される\r\n",
+      "page": 166,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "3795a42212637936d0aa0d3edeb5b81aad2a4f978cceaba8316127cb9669664c",
+      "sourceImageName": "ypono-084.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000387",
+        "insect_id": "species-0671",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000387",
+        "insect_id": "species-0671",
+        "plant_name": "ナナカマド",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫はナナカマドの新芽を綴って中に潜むと記載される / 摂食の直接観察条件は記載されていない"
+      },
+      "beforeRaw": "hostplant-000387,species-0671,ナナカマド,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000387,species-0671,ナナカマド,バラ科,文献,新芽,幼虫,日本産蛾類標準図鑑3,幼虫はナナカマドの新芽を綴って中に潜むと記載される / 摂食の直接観察条件は記載されていない\r\n",
+      "page": 167,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "3795a42212637936d0aa0d3edeb5b81aad2a4f978cceaba8316127cb9669664c",
+      "sourceImageName": "ypono-084.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000396",
+        "insect_id": "species-0682",
+        "plant_name": "スギ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000396",
+        "insect_id": "species-0682",
+        "plant_name": "スギ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "文献",
+        "plant_part": "梢頭芽、球果",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫は梢頭芽に潜入して枯死させ、球果も加害すると記載される / 葉間の繭は蛹化に関する記述"
+      },
+      "beforeRaw": "hostplant-000396,species-0682,スギ,ヒノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000396,species-0682,スギ,ヒノキ科,文献,梢頭芽、球果,幼虫,日本産蛾類標準図鑑3,幼虫は梢頭芽に潜入して枯死させ、球果も加害すると記載される / 葉間の繭は蛹化に関する記述\r\n",
+      "page": 168,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "2646e395dfa70ca7e4d908f23df826c851922fb9693ecb6afb620c3b0d5bd1f9",
+      "sourceImageName": "ypono-085.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000398",
+        "insect_id": "species-0685",
+        "plant_name": "クルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000398",
+        "insect_id": "species-0685",
+        "plant_name": "クルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "文献",
+        "plant_part": "頂芽",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫がクルミの頂芽に潜ると記載される"
+      },
+      "beforeRaw": "hostplant-000398,species-0685,クルミ,クルミ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000398,species-0685,クルミ,クルミ科,文献,頂芽,幼虫,日本産蛾類標準図鑑3,幼虫がクルミの頂芽に潜ると記載される\r\n",
+      "page": 169,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "2646e395dfa70ca7e4d908f23df826c851922fb9693ecb6afb620c3b0d5bd1f9",
+      "sourceImageName": "ypono-085.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000399",
+        "insect_id": "species-0685",
+        "plant_name": "ヤチダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000399",
+        "insect_id": "species-0685",
+        "plant_name": "ヤチダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "頂芽、葉柄",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫がヤチダモの頂芽および葉柄に潜ると記載される"
+      },
+      "beforeRaw": "hostplant-000399,species-0685,ヤチダモ,モクセイ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000399,species-0685,ヤチダモ,モクセイ科,文献,頂芽、葉柄,幼虫,日本産蛾類標準図鑑3,幼虫がヤチダモの頂芽および葉柄に潜ると記載される\r\n",
+      "page": 169,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "2646e395dfa70ca7e4d908f23df826c851922fb9693ecb6afb620c3b0d5bd1f9",
+      "sourceImageName": "ypono-085.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000402",
+        "insect_id": "species-0690",
+        "plant_name": "ミヤマガマズミ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000402",
+        "insect_id": "species-0690",
+        "plant_name": "ミヤマガマズミ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "新梢",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が6～7月にミヤマガマズミなどの新梢に潜ると記載される"
+      },
+      "beforeRaw": "hostplant-000402,species-0690,ミヤマガマズミ,ガマズミ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000402,species-0690,ミヤマガマズミ,ガマズミ科,文献,新梢,幼虫,日本産蛾類標準図鑑3,幼虫が6～7月にミヤマガマズミなどの新梢に潜ると記載される\r\n",
+      "page": 170,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "b21dec1718d6e7b61424912dce971ec5f7ffe76bfbde6279b4654f84dbef9111",
+      "sourceImageName": "cpage85.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-000403",
+        "insect_id": "species-0690",
+        "plant_name": "オオカメノキ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-000403",
+        "insect_id": "species-0690",
+        "plant_name": "オオカメノキ",
+        "plant_family": "ガマズミ科",
+        "observation_type": "文献",
+        "plant_part": "新梢",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "寄主植物欄にオオカメノキ（ムシカリ）が挙げられ、本種の幼虫はミヤマガマズミなどの新梢に潜ると記載される"
+      },
+      "beforeRaw": "hostplant-000403,species-0690,オオカメノキ,ガマズミ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-000403,species-0690,オオカメノキ,ガマズミ科,文献,新梢,幼虫,日本産蛾類標準図鑑3,寄主植物欄にオオカメノキ（ムシカリ）が挙げられ、本種の幼虫はミヤマガマズミなどの新梢に潜ると記載される\r\n",
+      "page": 170,
+      "source": "日本産蛾類標準図鑑3",
+      "sourceImageSha256": "b21dec1718d6e7b61424912dce971ec5f7ffe76bfbde6279b4654f84dbef9111",
+      "sourceImageName": "cpage85.jpg",
+      "scope": "直接原画像の生態本文に基づく部位の訂正。個別の野外観察条件は確認できないため文献。"
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "hostplant-907884",
+      "insect_id": "species-0685",
+      "plant_name": "サワグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    }
+  ],
+  "hold": {
+    "record_id": "hostplant-000379",
+    "insect_id": "species-0659",
+    "plant_name": "カラマツ",
+    "plant_family": "マツ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "日本産蛾類標準図鑑3",
+    "notes": ""
+  },
+  "scope": "Eleven exact organ/role corrections, original pp165–170. No record removal, plant/taxon/citation identity changes or unverified wild observations. Explicit proposed/duplicate cases held separately."
+}
