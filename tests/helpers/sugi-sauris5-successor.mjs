@@ -1,3 +1,4 @@
+import {projectGeneralNote11PriorMap,projectGeneralNote11PriorCsv} from './general-note11-successor.mjs';
 import {projectButterflyPlant6PriorCsv} from './butterfly-plant6-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -17,12 +18,12 @@ export function projectSugiSaurisPriorHostCsv(input){
  const prior=chunks.join('');assert.equal(sha(prior),h.before_sha256);return prior;
 }
 export function projectSugiSaurisPriorNotesCsv(input){
- let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;const n=f.general_notes;assert.equal(sha(raw),n.after_sha256);
+ let raw=projectGeneralNote11PriorCsv(input);const n=f.general_notes;assert.equal(sha(raw),n.after_sha256);
  for(const z of n.inserted){assert.equal(raw.split(z.raw).length,2);raw=raw.replace(z.raw,'')}
  assert.equal(sha(raw),n.before_sha256);return raw;
 }
 export function projectSugiSaurisPriorNotesMap(input){
- const out=new Map(input);for(const z of f.general_notes.inserted){assert.deepEqual(out.get(z.record.record_id),z.record);out.delete(z.record.record_id);}return out;
+ const out=projectGeneralNote11PriorMap(input);for(const z of f.general_notes.inserted){assert.deepEqual(out.get(z.record.record_id),z.record);out.delete(z.record.record_id);}return out;
 }
 export function projectSaurisRow(row){
  const z=f.hostplants.changes.find(z=>z.after.record_id===row.record_id);if(!z)return row;assert.deepEqual(row,z.after);return z.before;

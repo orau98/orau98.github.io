@@ -34,7 +34,12 @@ function replaceBlock(text,key,transform){
  return text.slice(0,start)+transform(text.slice(start,end))+text.slice(end);
 }
 function predecessor(current){
- let prior=current;
+ let prior=replaceBlock(current,'matsumoto-2024-chiba-aphids',block=>{
+  const later='      // The compound locator cites the collection (first relevant page), the descriptive text and Fig. 1 in the same article.\n'
+   +'      "p. 122, 127, 130": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=2",\n';
+  assert.equal(block.split(later).length,2,'Exact later compound page locator');
+  return block.replace(later,'');
+ });
  for(const [key,group] of Object.entries(fixture.ledger)){
   const links='    pageLinks: {\n'+Object.entries(group.pageLinks).map(([k,v])=>'      '+JSON.stringify(k)+': '+JSON.stringify(v)+',').join('\n')+'\n    },\n';
   prior=replaceBlock(prior,key,block=>{

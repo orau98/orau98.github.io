@@ -1,0 +1,514 @@
+{
+  "scope": "Ten independent visually corroborated ecology note fixes and one redundant wrong-volume note archive; preserve 9426 surviving note IDs and types, exact correct original source row retained. One already-corrected season row excluded.",
+  "before_sha256": "8cdb2b4deddd1ba38a96d680bd77abb95e903160b091306aac1ae372a8517f7b",
+  "after_sha256": "148c8dbebdedfd69e9c437d9205b310d48574d7a545f1dbefe58ef40b76c1405",
+  "before_count": 9427,
+  "after_count": 9426,
+  "changes": [
+    {
+      "before": {
+        "record_id": "note-1005187",
+        "insect_id": "species-10080",
+        "note_type": "生態情報",
+        "content": "兵庫県宍粟市の氷ノ山で2012年7月下旬〜8月中旬にシオジの衰弱木から成虫が多数採集された。気温が上がる午前11時頃から飛来し、産卵管で樹皮を探る行動と交尾が観察された。日当たりが悪くても条件がよければ午後4時頃にも飛来し、8月中旬まで羽化が続くと考えられた。北米では外来種としてトネリコ属の街路樹などを加害する。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.8)",
+        "page": "50-51",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-1005187",
+        "insect_id": "species-10080",
+        "note_type": "生態情報",
+        "content": "兵庫県宍粟市の氷ノ山で2012年7月下旬〜8月中旬に1本のシオジの衰弱木の樹幹部とその周辺の葉上から成虫が多数採集された。気温が上がる午前11時頃から飛来し、産卵管で樹皮を探る行動と交尾が観察された。日当たりが悪くても条件がよければ午後4時頃にも飛来し、8月中旬まで羽化が続くと考えられた。北米では外来種としてトネリコ属の街路樹などを加害する。",
+        "reference": "さやばね ニューシリーズ (さやばね ニューシリーズ No.8)",
+        "page": "50-51",
+        "year": "2012"
+      },
+      "images": [
+        {
+          "path": "/tmp/csaya/s8-50-1.jpg",
+          "sha256": "a93166271a419a865e5f23ae7aa73ea14cbe435d808d3a1b3ea1af17d2646900"
+        }
+      ],
+      "evidence": "p50 all captures comprised one tree trunk and surrounding leaves, not necessarily emergence.",
+      "beforeRaw": "note-1005187,species-10080,生態情報,兵庫県宍粟市の氷ノ山で2012年7月下旬〜8月中旬にシオジの衰弱木から成虫が多数採集された。気温が上がる午前11時頃から飛来し、産卵管で樹皮を探る行動と交尾が観察された。日当たりが悪くても条件がよければ午後4時頃にも飛来し、8月中旬まで羽化が続くと考えられた。北米では外来種としてトネリコ属の街路樹などを加害する。,さやばね ニューシリーズ (さやばね ニューシリーズ No.8),50-51,2012\r\n",
+      "afterRaw": "note-1005187,species-10080,生態情報,兵庫県宍粟市の氷ノ山で2012年7月下旬〜8月中旬に1本のシオジの衰弱木の樹幹部とその周辺の葉上から成虫が多数採集された。気温が上がる午前11時頃から飛来し、産卵管で樹皮を探る行動と交尾が観察された。日当たりが悪くても条件がよければ午後4時頃にも飛来し、8月中旬まで羽化が続くと考えられた。北米では外来種としてトネリコ属の街路樹などを加害する。,さやばね ニューシリーズ (さやばね ニューシリーズ No.8),50-51,2012\r\n",
+      "changedFields": [
+        "content"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-1005202",
+        "insect_id": "species-H743",
+        "note_type": "生態情報",
+        "content": "富山県では2015年に氷見市でシロネに発生する個体群が見つかり、2018年6月に射水市でヒメシロネを食べる個体群が県内2例目として発見された。両地点とも耕作放棄後に湿地化した水田跡で、射水市の個体には背面に緑青色と赤褐色の変異が見られた。",
+        "reference": "さやばね ニューシリーズ (32)",
+        "page": "20-22",
+        "year": "2018"
+      },
+      "after": {
+        "record_id": "note-1005202",
+        "insect_id": "species-H743",
+        "note_type": "生態情報",
+        "content": "富山県では2015年に氷見市でシロネに発生する個体群が見つかり、2018年6月に射水市でヒメシロネを食べる個体群が県内2例目として発見された。両地点ともかつての水田で、氷見市では放棄後、射水市では休耕後に湿地化しており、射水市の個体には背面に緑青色と赤褐色の変異が見られた。",
+        "reference": "さやばね ニューシリーズ (32)",
+        "page": "20-22",
+        "year": "2018"
+      },
+      "images": [
+        {
+          "path": "/tmp/csaya/sayabane(32)_20-1.jpg",
+          "sha256": "5d9379c29b63d02fb291bb287010abcd8bf20e9ff3a8d04b96e7b238a9d0b5cb"
+        },
+        {
+          "path": "/tmp/csaya/sayabane(32)_20-2.jpg",
+          "sha256": "0ab1107eecb08326ca854b4d34d72ed0e8833987a5746a0b80cbf21f3ef580dd"
+        }
+      ],
+      "evidence": "p20 distinguishes 放棄田 from 休耕田.",
+      "beforeRaw": "note-1005202,species-H743,生態情報,富山県では2015年に氷見市でシロネに発生する個体群が見つかり、2018年6月に射水市でヒメシロネを食べる個体群が県内2例目として発見された。両地点とも耕作放棄後に湿地化した水田跡で、射水市の個体には背面に緑青色と赤褐色の変異が見られた。,さやばね ニューシリーズ (32),20-22,2018\r\n",
+      "afterRaw": "note-1005202,species-H743,生態情報,富山県では2015年に氷見市でシロネに発生する個体群が見つかり、2018年6月に射水市でヒメシロネを食べる個体群が県内2例目として発見された。両地点ともかつての水田で、氷見市では放棄後、射水市では休耕後に湿地化しており、射水市の個体には背面に緑青色と赤褐色の変異が見られた。,さやばね ニューシリーズ (32),20-22,2018\r\n",
+      "changedFields": [
+        "content"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-literature-20261201-010",
+        "insect_id": "species-23169",
+        "note_type": "生態情報",
+        "content": "2022年に秋田県から国内初記録が報告されました。その後、福岡県と兵庫県の標本も形態とDNAバーコードで同定されました。",
+        "reference": "goto-et-al-2024-eretmocera",
+        "page": "119-124",
+        "year": "2024"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-010",
+        "insect_id": "species-23169",
+        "note_type": "生態情報",
+        "content": "2022年に秋田県から国内初記録が報告されました。2024年の原著では、2021年に福岡県、2015年に兵庫県で得られた標本も形態とDNAバーコードで検討されました。",
+        "reference": "goto-et-al-2024-eretmocera",
+        "page": "119-124",
+        "year": "2024"
+      },
+      "images": [
+        {
+          "path": "/tmp/csaya/eret2024-1.jpg",
+          "sha256": "98140aad89bc5351465cda3729d81294dbe63a01720f8961c418626db0733d84"
+        }
+      ],
+      "evidence": "p119 collection dates precede original first-record publication, avoid implying post-2022 dispersal.",
+      "beforeRaw": "note-literature-20261201-010,species-23169,生態情報,2022年に秋田県から国内初記録が報告されました。その後、福岡県と兵庫県の標本も形態とDNAバーコードで同定されました。,goto-et-al-2024-eretmocera,119-124,2024\r\n",
+      "afterRaw": "note-literature-20261201-010,species-23169,生態情報,2022年に秋田県から国内初記録が報告されました。2024年の原著では、2021年に福岡県、2015年に兵庫県で得られた標本も形態とDNAバーコードで検討されました。,goto-et-al-2024-eretmocera,119-124,2024\r\n",
+      "changedFields": [
+        "content"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-literature2-20261201-059",
+        "insect_id": "species-23270",
+        "note_type": "生態情報",
+        "content": "千葉県立中央博物館生態園のアカガシで採集され、背面の隆起が図示された。",
+        "reference": "matsumoto-2024-chiba-aphids",
+        "page": "122",
+        "year": "2024"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-059",
+        "insect_id": "species-23270",
+        "note_type": "生態情報",
+        "content": "千葉県立中央博物館生態園のアカガシで採集され、背面の隆起が図示された。",
+        "reference": "matsumoto-2024-chiba-aphids",
+        "page": "122, 127, 130",
+        "year": "2024"
+      },
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/matsu-fixed-02.jpg",
+          "sha256": "4388b09f6654c5c06e8b80aabb5cecb5efd08bdb22067f5203ed6a4cde71f588"
+        },
+        {
+          "path": "/tmp/atlas07_c/matsu-fixed-07.jpg",
+          "sha256": "36a594762037b77f0a118292ff2ff14d7758931fddbc4711cc61b5a07bd59237"
+        },
+        {
+          "path": "/tmp/atlas07_c/matsu-fixed-10.jpg",
+          "sha256": "b1b57d28298b2c01533aa5c131528fa6b9d56b4d71fd980c9450ff22f64f7727"
+        }
+      ],
+      "evidence": "Collection p122; dorsal bump explicitly p127 and Fig1 p130.",
+      "beforeRaw": "note-literature2-20261201-059,species-23270,生態情報,千葉県立中央博物館生態園のアカガシで採集され、背面の隆起が図示された。,matsumoto-2024-chiba-aphids,122,2024\r\n",
+      "afterRaw": "note-literature2-20261201-059,species-23270,生態情報,千葉県立中央博物館生態園のアカガシで採集され、背面の隆起が図示された。,matsumoto-2024-chiba-aphids,\"122, 127, 130\",2024\r\n",
+      "changedFields": [
+        "page"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-1002569",
+        "insect_id": "species-4466",
+        "note_type": "生態情報",
+        "content": "蛹化の際は食樹の葉を繭に巻いて硬い繭を作り、蛹で越冬する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "323",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002569",
+        "insect_id": "species-4466",
+        "note_type": "生態情報",
+        "content": "蛹化の際は食樹の葉を縦に巻いて硬い繭を作り、蛹で越冬する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "323",
+        "year": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cI/p-107.jpg",
+          "sha256": "ec7264912bc5b7fb4e814850665890d451ddb82f82579b0dbd156aa56163e1ed"
+        }
+      ],
+      "evidence": "Standard I p323 縦, not 繭.",
+      "beforeRaw": "note-1002569,species-4466,生態情報,蛹化の際は食樹の葉を繭に巻いて硬い繭を作り、蛹で越冬する。,日本産蛾類標準図鑑1,323,\r\n",
+      "afterRaw": "note-1002569,species-4466,生態情報,蛹化の際は食樹の葉を縦に巻いて硬い繭を作り、蛹で越冬する。,日本産蛾類標準図鑑1,323,\r\n",
+      "changedFields": [
+        "content"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-999109",
+        "insect_id": "species-4473",
+        "note_type": "生態情報",
+        "content": "年1化。卵で越冬する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999109",
+        "insect_id": "species-4473",
+        "note_type": "生態情報",
+        "content": "年1化。卵で越冬する。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "325",
+        "year": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cIsat-108.jpg",
+          "sha256": "d4c0340d66748d659b435970010a1e063d8949ec1467259dbe9bd79ea2f69072"
+        }
+      ],
+      "evidence": "p325 annual and egg overwinter confirmed.",
+      "beforeRaw": "note-999109,species-4473,生態情報,年1化。卵で越冬する。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-999109,species-4473,生態情報,年1化。卵で越冬する。,日本産蛾類標準図鑑1,325,\r\n",
+      "changedFields": [
+        "reference",
+        "page"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-1001374",
+        "insect_id": "species-4608",
+        "note_type": "生態情報",
+        "content": "年2化。幼虫はアオシャチホコと同型で緑色ナマコ型",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001374",
+        "insect_id": "species-4608",
+        "note_type": "生態情報",
+        "content": "年2化。屋久島では3〜10月に見られ、多化すると考えられている。幼虫はアオシャチホコと同型で緑色ナマコ型。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "137",
+        "year": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cII/010.jpg",
+          "sha256": "51d5630972c8684cecb180c8773e5a7f3f28e87994347043d85aed035cd956fc"
+        }
+      ],
+      "evidence": "p137 Syntypistis cyanea Yakushima multivoltine inferred.",
+      "beforeRaw": "note-1001374,species-4608,生態情報,年2化。幼虫はアオシャチホコと同型で緑色ナマコ型,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001374,species-4608,生態情報,年2化。屋久島では3〜10月に見られ、多化すると考えられている。幼虫はアオシャチホコと同型で緑色ナマコ型。,日本産蛾類標準図鑑2,137,\r\n",
+      "changedFields": [
+        "content",
+        "page"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-1001840",
+        "insect_id": "species-4706",
+        "note_type": "生態情報",
+        "content": "昼行性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001840",
+        "insect_id": "species-4706",
+        "note_type": "生態情報",
+        "content": "昼行性で食樹のまわりを蝶のように飛翔するが、夜間は灯火にも飛来する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "143",
+        "year": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cII/013.jpg",
+          "sha256": "69ef2b000bf7c32e87c77144868fa14341960d3b5239802368b784f44a2b4b16"
+        }
+      ],
+      "evidence": "p143 Ivela auripes both day and night.",
+      "beforeRaw": "note-1001840,species-4706,生態情報,昼行性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1001840,species-4706,生態情報,昼行性で食樹のまわりを蝶のように飛翔するが、夜間は灯火にも飛来する。,日本産蛾類標準図鑑2,143,\r\n",
+      "changedFields": [
+        "content",
+        "page"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-1002735",
+        "insect_id": "species-4856",
+        "note_type": "生態情報",
+        "content": "昼行性",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002735",
+        "insect_id": "species-4856",
+        "note_type": "生態情報",
+        "content": "昼行性だが、夜間灯火にもよく飛来する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "167",
+        "year": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cII/025.jpg",
+          "sha256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93"
+        }
+      ],
+      "evidence": "p167 Syntomoides imaon both day and night.",
+      "beforeRaw": "note-1002735,species-4856,生態情報,昼行性,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-1002735,species-4856,生態情報,昼行性だが、夜間灯火にもよく飛来する。,日本産蛾類標準図鑑2,167,\r\n",
+      "changedFields": [
+        "content",
+        "page"
+      ]
+    },
+    {
+      "before": {
+        "record_id": "note-999015",
+        "insect_id": "species-5532",
+        "note_type": "生態情報",
+        "content": "1981年6月7日に採集された1♂しか知られていない。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999015",
+        "insect_id": "species-5532",
+        "note_type": "生態情報",
+        "content": "原典によれば、国内では1981年6月7日に長崎県大村市で採集された雄1個体のみが知られ、偶産蛾とされる。国外にも分布する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "265",
+        "year": ""
+      },
+      "images": [
+        {
+          "path": "/tmp/cII/074.jpg",
+          "sha256": "07cd653ca2f41e8c4778725bd025b55b9cbb75971ed0980104047fef723b3a44"
+        }
+      ],
+      "evidence": "p265 explicitly domestic one specimen historical, foreign occurrence.",
+      "beforeRaw": "note-999015,species-5532,生態情報,1981年6月7日に採集された1♂しか知られていない。,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-999015,species-5532,生態情報,原典によれば、国内では1981年6月7日に長崎県大村市で採集された雄1個体のみが知られ、偶産蛾とされる。国外にも分布する。,日本産蛾類標準図鑑2,265,\r\n",
+      "changedFields": [
+        "content",
+        "page"
+      ]
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "note-tamamushi-10080-ecology-45f7a3b73cc3",
+      "insect_id": "species-10080",
+      "note_type": "生態情報",
+      "content": "6〜8月に山間部に現れ、サワグルミ、ハルニレ、シオジ、ヤチダモなどの衰弱木に集まる。図鑑では、トネリコ類からの羽化脱出記録がある一方、サワグルミからの羽化脱出記録は確認されていない。近年、アメリカ大陸に移入し、街路樹であるトネリコの仲間を食害し枯死させ、害虫としてさまざまな研究がなされている。",
+      "reference": "日本産タマムシ大図鑑",
+      "page": "138",
+      "year": ""
+    },
+    {
+      "record_id": "note-tamamushi-10080-emergence-fc74649caf59",
+      "insect_id": "species-10080",
+      "note_type": "出現時期",
+      "content": "6~8月",
+      "reference": "日本産タマムシ大図鑑",
+      "page": "",
+      "year": ""
+    },
+    {
+      "record_id": "note-1002569-adult-season",
+      "insect_id": "species-4466",
+      "note_type": "出現時期",
+      "content": "温暖地では年2化で5〜6月と8〜9月、寒冷地では年1化で7〜8月に出現する。",
+      "reference": "日本産蛾類標準図鑑1",
+      "page": "323",
+      "year": ""
+    },
+    {
+      "record_id": "note-1002572",
+      "insect_id": "species-4473",
+      "note_type": "生態情報",
+      "content": "卵はよく繭に1〜2個産みつけられ、卵で越冬する。",
+      "reference": "日本産蛾類標準図鑑1",
+      "page": "325",
+      "year": ""
+    },
+    {
+      "record_id": "note-1002572-adult-season",
+      "insect_id": "species-4473",
+      "note_type": "出現時期",
+      "content": "年1化で秋に出現し、平地では12月になっても得られることがある。",
+      "reference": "日本産蛾類標準図鑑1",
+      "page": "325",
+      "year": ""
+    },
+    {
+      "record_id": "note-1004233",
+      "insect_id": "species-4608",
+      "note_type": "出現時期",
+      "content": "成虫は4〜6月、7〜9月に出現する。屋久島では3〜10月に見られ、多化と考えられる。",
+      "reference": "日本産蛾類標準図鑑2",
+      "page": "137",
+      "year": ""
+    },
+    {
+      "record_id": "note-1001839",
+      "insect_id": "species-4706",
+      "note_type": "出現時期",
+      "content": "6月",
+      "reference": "日本産蛾類標準図鑑2",
+      "page": "143",
+      "year": ""
+    },
+    {
+      "record_id": "note-1004326",
+      "insect_id": "species-4856",
+      "note_type": "出現時期",
+      "content": "6～7月",
+      "reference": "日本産蛾類標準図鑑2",
+      "page": "167",
+      "year": ""
+    },
+    {
+      "record_id": "note-999014",
+      "insect_id": "species-5532",
+      "note_type": "出現時期",
+      "content": "6月",
+      "reference": "日本産蛾類標準図鑑2",
+      "page": "",
+      "year": ""
+    },
+    {
+      "record_id": "note-hhb-audit-20260712-0022",
+      "insect_id": "species-H743",
+      "note_type": "出現時期",
+      "content": "4〜10月",
+      "reference": "ハムシハンドブック",
+      "page": "43",
+      "year": "2014"
+    },
+    {
+      "record_id": "note-sugi1987-p123-01",
+      "insect_id": "species-4466",
+      "note_type": "生態情報",
+      "content": "関東地方では9月上旬〜中旬に幼虫が老熟する。葉を縦に巻いて作った硬い繭の中で蛹化する。",
+      "reference": "日本産蛾類生態図鑑 p. 123",
+      "page": "123",
+      "year": "1987"
+    },
+    {
+      "record_id": "note-sugi1987-p124-02",
+      "insect_id": "species-4473",
+      "note_type": "生態情報",
+      "content": "年1回発生し、幼虫は触れると音を出す。成虫は幹や枝のほか、繭の表面にも産卵し、卵で越冬する。",
+      "reference": "日本産蛾類生態図鑑 p. 124",
+      "page": "124",
+      "year": "1987"
+    },
+    {
+      "record_id": "note-sugi1987-p149-01",
+      "insect_id": "species-4608",
+      "note_type": "生態情報",
+      "content": "群馬県の土合口でハクウンボクから得た幼虫は10月上旬に蛹化し、翌年4月中旬に羽化した。飼育下では2齢まで強い集合性があり、3齢で分散した。",
+      "reference": "日本産蛾類生態図鑑 p. 149",
+      "page": "149",
+      "year": "1987"
+    },
+    {
+      "record_id": "note-sugi1987-p175-01",
+      "insect_id": "species-4706",
+      "note_type": "生態情報",
+      "content": "4月ごろに孵化した幼虫はミズキやクマノミズキの若葉を食べる。繭を作らず樹皮や小枝などに尾端を固定して蛹化し、約1週間で羽化する。",
+      "reference": "日本産蛾類生態図鑑 p. 175",
+      "page": "175",
+      "year": "1987"
+    }
+  ],
+  "already_corrected_retained": {
+    "record_id": "note-1002726-adult-season",
+    "insect_id": "species-4838",
+    "note_type": "出現時期",
+    "content": "6〜7月と8〜9月に出現する。",
+    "reference": "日本産蛾類標準図鑑2",
+    "page": "164",
+    "year": ""
+  },
+  "archive": {
+    "before": {
+      "record_id": "note-999108",
+      "insect_id": "species-4473",
+      "note_type": "出現時期",
+      "content": "10月～11月",
+      "reference": "日本産蛾類標準図鑑2",
+      "page": "",
+      "year": ""
+    },
+    "beforeRaw": "note-999108,species-4473,出現時期,10月～11月,日本産蛾類標準図鑑2,,\r\n",
+    "images": [
+      {
+        "path": "/tmp/cIsat-108.jpg",
+        "sha256": "d4c0340d66748d659b435970010a1e063d8949ec1467259dbe9bd79ea2f69072"
+      }
+    ],
+    "evidence": "Original p325 Rhodinia fugax states annual, autumn, even December on plains; old Standard II October–November citation misassigned. Correct same page already retained; remove only redundant wrong record, no lost observation.",
+    "retained": {
+      "record_id": "note-1002572-adult-season",
+      "insect_id": "species-4473",
+      "note_type": "出現時期",
+      "content": "年1化で秋に出現し、平地では12月になっても得られることがある。",
+      "reference": "日本産蛾類標準図鑑1",
+      "page": "325",
+      "year": ""
+    },
+    "retainedRaw": "note-1002572-adult-season,species-4473,出現時期,年1化で秋に出現し、平地では12月になっても得られることがある。,日本産蛾類標準図鑑1,325,\r\n",
+    "nextRaw": "note-1002572,species-4473,生態情報,卵はよく繭に1〜2個産みつけられ、卵で越冬する。,日本産蛾類標準図鑑1,325,\r\n",
+    "after": null
+  }
+}

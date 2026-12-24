@@ -1,3 +1,4 @@
+import {projectGeneralNote11PriorRow} from './helpers/general-note11-successor.mjs';
 import {projectHostRole13Row} from './helpers/host-role13-successor.mjs';
 import {projectJhj40Predecessor} from './helpers/jhj40-successor.mjs';
 import {projectPages126Record} from './helpers/pages126-successor.mjs';
@@ -35,7 +36,7 @@ function expectedRekeyUrl(d){
  return 'https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(1)-26-27.pdf';
 }
 function check(rows,getLink=getSourceLink){
- const maps=Object.fromEntries(Object.entries(rows).map(([t,rs])=>[t,new Map(rs.map(r=>[r.record_id,t==='hostplants'?projectJhj40Predecessor(projectHostRole13Row(r)):r]))]));
+ const maps=Object.fromEntries(Object.entries(rows).map(([t,rs])=>[t,new Map(rs.map(r=>[r.record_id,t==='hostplants'?projectJhj40Predecessor(projectHostRole13Row(r)):projectGeneralNote11PriorRow(r)]))]));
  for(const [t,rs] of Object.entries(rows))assert.equal(maps[t].size,rs.length);
  for(const d of direct){const r=projectPages126Record(maps[d.table].get(d.row.record_id),getLink);assert.deepEqual(projectExactBiologyPredecessor(r),d.row,d.row.record_id);assert.ok(split(r.reference).includes(d.atom));assert.equal(getLink(d.atom),d.after,d.row.record_id);assert.ok(getReferenceMetaList(r.reference).some(x=>x.link===d.after));}
  for(const d of rekeys){const r=projectSayabanePages(maps[d.table].get(d.after.record_id),d,getLink);assert.deepEqual(projectExactBiologyPredecessor(r),d.after,d.after.record_id);assert.deepEqual({...d.before,reference:d.after.reference},d.after);const a=split(d.before.reference),b=split(d.after.reference);assert.equal(a.length,b.length);const added=b.filter(x=>!a.includes(x));assert.equal(added.length,1);const expectedUrl=expectedRekeyUrl(d);assert.equal(getLink(added[0]),expectedUrl,d.after.record_id);assert.ok(getReferenceMetaList(r.reference).some(x=>x.link===expectedUrl));}

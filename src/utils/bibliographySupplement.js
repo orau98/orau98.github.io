@@ -4791,6 +4791,8 @@ export const additionalBibliography = [
     url: "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf",
     pageLinks: {
       "p. 122": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=2",
+      // The compound locator cites the collection (first relevant page), the descriptive text and Fig. 1 in the same article.
+      "p. 122, 127, 130": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=2",
       "p. 123": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=3",
       "p. 124": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=4",
       "p. 125": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_10matsumoto.pdf#page=5",
