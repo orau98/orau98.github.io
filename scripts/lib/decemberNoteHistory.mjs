@@ -467,12 +467,32 @@ function restoreLonghornPageHistory(notes) {
   }
   return {restored, approved};
 }
+// Source-scope successors may be projected solely for historical replay
+// after checking the complete, independent source fixture and exact old/new rows.
+function sourceScope24History(notes, ids, count, label) {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/c-sourcescope24-original-2026-12-25.json',import.meta.url));
+  assert.equal(sha(raw),'558102fa0d10b5ef1e6d0d3d32bd30f18ece3fa634a6b277240d9a8f798ddc3a','SourceScope24 ledger changed');
+  const changes=JSON.parse(raw).changes.filter(c=>ids.has(c.id));
+  assert.equal(changes.length,count,label);
+  assert.equal(new Set(changes.map(c=>c.id)).size,count,label);
+  const applied=changes.some(c=>encode(notes.get(c.id)||{})===encode(c.after));
+  const previous=new Map(notes);
+  if(applied)for(const c of changes){
+    assert.deepEqual(notes.get(c.id),c.after,label+' exact source-scope successor mismatch: '+c.id);
+    previous.set(c.id,{...c.before});
+  }
+  return {previous,publish:stage=>{
+    if(applied)for(const c of changes){assert.deepEqual(stage.approved.get(c.id),c.before,label+' predecessor mismatch: '+c.id);stage.approved.set(c.id,c.after);}
+    return stage;
+  }};
+}
 export function kamikiriNoteHistory(rows) {
   const entries = loadBatch('kam-1066');
   const ids = new Set(entries.map(row => row.row_id));
   const target = rows.filter(row => ids.has(row.record_id));
   let notes = new Map(target.map(row => [row.record_id, row]));
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
+  const sourceScope=sourceScope24History(notes,ids,9,'Kamikiri');notes=sourceScope.previous;
   // Recognize only the authenticated, exact successor within this historical batch.
   const scopeRaw=fs.readFileSync(new URL('../../data/source_audits/c-negative-scope8-original-2026-12-25.json',import.meta.url));
   assert.equal(sha(scopeRaw),'bef3a1f4e76ce2649ac6c91b20ce03a5c3d8afa0f646ee31dfe127bb82e94e5a','Negative scope ledger changed');
@@ -505,7 +525,7 @@ export function kamikiriNoteHistory(rows) {
     assert.equal(population(stage.prior),'0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
     for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
     if (hasThreeSuccessor) for (const { after } of threeChanges) stage.approved.set(after.record_id, after);
-    return publishScopeSuccessors(publishPageSuccessors(stage));
+    return sourceScope.publish(publishScopeSuccessors(publishPageSuccessors(stage)));
   }
   if (notes.size < entries.length) {
     const revised = entries.some(entry => {
@@ -519,7 +539,7 @@ export function kamikiriNoteHistory(rows) {
     'December kamikiri population mismatch');
   const stage = verifyBatch('kam-1066', entries, notes);
   assert.equal(population(stage.prior), '0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
-  return publishScopeSuccessors(publishPageSuccessors(stage));
+  return sourceScope.publish(publishScopeSuccessors(publishPageSuccessors(stage)));
 }
 
 // A fresh July reconstruction still produces the independently reviewed July
@@ -528,9 +548,10 @@ export function kamikiriNoteHistory(rows) {
 export function kabeNoteHistory(rows, legacy = null) {
   const entries = loadBatch('kiku25');
   const ids = new Set(entries.map(entry => entry.row_id));
-  const notes = new Map(rows.map(row => [row.record_id, row]));
+  let notes = new Map(rows.map(row => [row.record_id, row]));
   assert.equal(notes.size, rows.length, 'Duplicate Kabe note');
   for (const id of notes.keys()) assert.ok(ids.has(id), 'Unexpected Kabe note ' + id);
+  const scope=sourceScope24History(notes,ids,3,'Kabe');notes=scope.previous;
   if (legacy) {
     assert.equal(legacy.length, entries.length, 'Kabe July population size');
     const approved = new Map(legacy.map(row => [row.record_id, row]));
@@ -546,7 +567,7 @@ export function kabeNoteHistory(rows, legacy = null) {
   });
   if (historical) return null;
   assert.equal(notes.size, entries.length, 'Incomplete December Kabe notes');
-  return verifyBatch('kiku25', entries, notes);
+  return scope.publish(verifyBatch('kiku25', entries, notes));
 }
 
 // The guide had 235 ecology records in July. Subsequent edits separated
@@ -673,5 +694,6 @@ export function kanagawaNoteHistory(rows) {
     assert.ok(!notes.has(record_id), 'Duplicate Kanagawa note ' + record_id);
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
-  return verifyBatch('kh281', entries, beforeKanagawaClarifications(notes, true));
+  const scope=sourceScope24History(notes,selected,1,'Kanagawa');
+  return scope.publish(verifyBatch('kh281', entries, beforeKanagawaClarifications(scope.previous, true)));
 }

@@ -274,7 +274,7 @@ const currentKabe = () => parseCsv(path.join(ROOT, 'normalized_data', 'general_n
 test('Kabe recheck: distinguishing galeried damage, life stage, upper bound and heartwood', () => {
   const history = kabeNoteHistory(currentKabe());
   const revised = [...history.approved].filter(([id, row]) => history.prior.get(id).content !== row.content);
-  assert.deepEqual(revised.map(([id]) => id), [15, 37, 54, 67, 123, 143, 199].map(expectedNoteId));
+  assert.deepEqual(revised.map(([id]) => id), [15, 37, 40, 54, 62, 67, 123, 143, 172, 199].map(expectedNoteId));
   for (const account of readAudit().accounts.filter(item => item.ecology_note)) {
     const key = expectedNoteId(account.account_no);
     assert.equal(history.prior.get(key).page, '');

@@ -1,0 +1,2361 @@
+{
+  "scope": "24 original source note-only exact changes, external citation/qualifications, printed page completions and longhorn/Kabe behavior/statements. No hosts, taxa, or source context beyond actual evidence.",
+  "note_sha": "b6e36aedb7eb2a95c2d161f37c6fc02b62905a6c41e744f507c290291dc788ec",
+  "rows": [
+    {
+      "id": "note-literature-20261201-068",
+      "before": {
+        "record_id": "note-literature-20261201-068",
+        "insect_id": "species-H864",
+        "note_type": "生態情報",
+        "content": "西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。",
+        "reference": "doi-10-3897-zookeys-1238-124514",
+        "page": "242–244",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-068",
+        "insect_id": "species-H864",
+        "note_type": "生態情報",
+        "content": "西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。",
+        "reference": "doi-10-3897-zookeys-1238-124514",
+        "page": "241–242",
+        "year": "2025"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "241–242",
+      "images": [
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-33.jpg",
+          "sha256": "c0806fb4af813df365f700a6d2359f6f5cb52519ac7601f24df8ae1c1500b5a7"
+        },
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-34.jpg",
+          "sha256": "a6c18a0d7ffb0dd1434ec8a7691e7faf07423b0537089439c7e8f5c633d562de"
+        },
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-35.jpg",
+          "sha256": "85a64e3fdbd88e2e13fd97b82d4a8c8a2cee7ac7c9cffabff175f533c55121cb"
+        },
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-36.jpg",
+          "sha256": "101d4c9a553a6aeab264095e04788077b30cf2295b98e1d0e62cd691ee73f4a2"
+        }
+      ],
+      "source_evidence": "Type locality, larval type material on p241; JP name p242; p243 morphology comparison, p244 different genus."
+    },
+    {
+      "id": "note-literature-20261201-013",
+      "before": {
+        "record_id": "note-literature-20261201-013",
+        "insect_id": "species-23172",
+        "note_type": "生態情報",
+        "content": "父島のコペペ海岸で採集された雄を正模式標本として新種記載されました。西島ではオナガミズナギドリの巣から成虫が羽化しています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "13-48",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-013",
+        "insect_id": "species-23172",
+        "note_type": "生態情報",
+        "content": "父島のコペペ海岸で採集された雄を正模式標本として新種記載されました。西島ではオナガミズナギドリの巣から成虫が羽化しています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "26,30",
+        "year": "2025"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "26,30",
+      "images": [
+        {
+          "path": "/tmp/csaya/park-erech-14.jpg",
+          "sha256": "319ff7187d0817c547606b3e170ff8f01d29ebb979fb38c45d8daa716e4d8874"
+        },
+        {
+          "path": "/tmp/csaya/park-erech-18.jpg",
+          "sha256": "8be53bce65a84bef428a15a4aca6883c1ca603e74a1b8d0583bb601173b824e8"
+        }
+      ],
+      "source_evidence": "Direct heading, type material & nest voucher p26; biology p30."
+    },
+    {
+      "id": "note-literature-20261201-004",
+      "before": {
+        "record_id": "note-literature-20261201-004",
+        "insect_id": "species-23163",
+        "note_type": "生態情報",
+        "content": "小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察しましたが、幼虫の餌は特定できていません。",
+        "reference": "tomura-et-al-2026-elaeonoma",
+        "page": "137-156",
+        "year": "2026"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-004",
+        "insect_id": "species-23163",
+        "note_type": "生態情報",
+        "content": "小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察し、孵化幼虫は粗い巣を作った。少量の糞が確認されたことからコケや樹皮を食べる可能性が示されたが、幼虫の餌は特定されていない。",
+        "reference": "tomura-et-al-2026-elaeonoma",
+        "page": "137-156",
+        "year": "2026"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "145,147",
+      "images": [
+        {
+          "path": "/tmp/csaya/life27-p195224-9.jpg",
+          "sha256": "106e00e09867316636256780bc0795649d93db3ef067a2aa48291d4430a63800"
+        },
+        {
+          "path": "/tmp/csaya/life27-p195224-11.jpg",
+          "sha256": "4a9c790212df021e4e1b1310b625dc0cef0c57c3737ea1bf2f075d92980ccdc4"
+        }
+      ],
+      "source_evidence": "p145 biology explicitly roughly silk nest and small feces suggesting moss/bark; p147 Fig7 egg/hatched larva, no dietary proof."
+    },
+    {
+      "id": "note-literature-20261201-064",
+      "before": {
+        "record_id": "note-literature-20261201-064",
+        "insect_id": "species-4943",
+        "note_type": "生態情報",
+        "content": "松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬で採集して羽化させた雌雄成虫の記録がある。",
+        "reference": "matsui-oka-2024-nycteola",
+        "page": "1061-1062",
+        "year": "2024"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-064",
+        "insect_id": "species-4943",
+        "note_type": "生態情報",
+        "content": "松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬でウバメガシの新芽を摂食していた幼虫を採集し、雌雄成虫の羽化を確認した記録がある。",
+        "reference": "matsui-oka-2024-nycteola",
+        "page": "1061-1062",
+        "year": "2024"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "1061–1062",
+      "images": [
+        {
+          "path": "/tmp/csaya/life27-pulex103-51.jpg",
+          "sha256": "2c2a57aee656015913ab77c29738d0be893712936c802c66c1b532aa7d9603e3"
+        },
+        {
+          "path": "/tmp/csaya/life27-pulex103-52.jpg",
+          "sha256": "34859e6279943a967a642eab92c520efc20f446b413fe799b9dacd002f041f36"
+        }
+      ],
+      "source_evidence": "p1061 observed new shoot feeding; p1062 date/location/voucher emergence and actual figure."
+    },
+    {
+      "id": "note-literature2-20261201-047",
+      "before": {
+        "record_id": "note-literature2-20261201-047",
+        "insect_id": "species-0263",
+        "note_type": "生態情報",
+        "content": "宮古島のリュウキュウコノハズクの巣箱とリュウキュウアカショウビンの自然巣から成虫が羽化した。南大東島の鳥の巣から記録されていた同属の未同定種も本種と同定された。巣内での具体的な摂食物は推定にとどまる。",
+        "reference": "nasu-et-al-2019-setomorpha",
+        "page": "25-28",
+        "year": "2019"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-047",
+        "insect_id": "species-0263",
+        "note_type": "生態情報",
+        "content": "宮古島のリュウキュウコノハズクの巣箱とリュウキュウアカショウビンの自然巣から成虫が羽化した。南大東島の鳥の巣から記録されていた同属の未同定種も本種と同定された。巣内では朽ち木や糞など動植物由来のデトリタスを幼虫が摂食すると推定されるが、具体的な摂食物は確認されていない。",
+        "reference": "nasu-et-al-2019-setomorpha",
+        "page": "25-28",
+        "year": "2019"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "26–27",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/notes39/seto-2.jpg",
+          "sha256": "b652be38ac99c2553d92f3e00c23137b88ca2e6d789d09de267af4341bdadbd2"
+        },
+        {
+          "path": "/tmp/atlas07_c/notes39/seto-3.jpg",
+          "sha256": "57718a9afb2b909d8dbcb79260173fc79da10464a6eb0f36b0af780c3e19b720"
+        }
+      ],
+      "source_evidence": "Fig1–2 nest origin; p27 authors explicitly presume detritus of plants/animals including decayed wood and feces; no direct ingestion confirmed."
+    },
+    {
+      "id": "note-literature2-20261201-045",
+      "before": {
+        "record_id": "note-literature2-20261201-045",
+        "insect_id": "species-23265",
+        "note_type": "生態情報",
+        "content": "沖縄本島与那覇岳産の雌を正基準標本として記載された。奄美大島でも幼虫が採集されている。",
+        "reference": "hirowatari-et-al-2021-vespina",
+        "page": "215–218",
+        "year": "2021"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-045",
+        "insect_id": "species-23265",
+        "note_type": "生態情報",
+        "content": "沖縄本島与那覇岳産の雌を正基準標本として記載された。奄美大島では1996年3月にヤマモモ（Morella rubra）上で幼虫の携帯巣が見つかっている。",
+        "reference": "hirowatari-et-al-2021-vespina",
+        "page": "215–218",
+        "year": "2021"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "217",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/gen-vespina-09.jpg",
+          "sha256": "879db19248ff7c5bd7f1e2a16f773aa59afd619b26e3ab2530cdbcb335c1d04e"
+        }
+      ],
+      "source_evidence": "Vespina meridiana p217 barcode holotype Yonahadake female; Remarks explicitly portable larval cases on Morella rubra on Amami-Oshima March 1996."
+    },
+    {
+      "id": "note-literature-20261201-015",
+      "before": {
+        "record_id": "note-literature-20261201-015",
+        "insect_id": "species-23174",
+        "note_type": "生態情報",
+        "content": "父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "13-48",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-015",
+        "insect_id": "species-23174",
+        "note_type": "生態情報",
+        "content": "父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "32",
+        "year": "2025"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "32",
+      "images": [
+        {
+          "path": "/tmp/csaya/park-erech-20.jpg",
+          "sha256": "cd8daa5b76d83a5bc6c2400554d3f550701b057c0256695ca265f3b5f7159c69"
+        }
+      ],
+      "source_evidence": "Erechthias flavimacula original holotype and paratypes p32."
+    },
+    {
+      "id": "note-literature2-20261201-077",
+      "before": {
+        "record_id": "note-literature2-20261201-077",
+        "insect_id": "species-0231",
+        "note_type": "生態情報",
+        "content": "幼虫はヒトクチタケ Cryptoporus volvatus の子実体に潜り、子実体の内部や隙間に繭を作って蛹化する。",
+        "reference": "osada-et-al-2015-amorophaga",
+        "page": "120-128",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-077",
+        "insect_id": "species-0231",
+        "note_type": "生態情報",
+        "content": "幼虫はヒトクチタケ Cryptoporus volvatus の子実体に潜り、子実体の内部や隙間に繭を作って蛹化する。",
+        "reference": "osada-et-al-2015-amorophaga",
+        "page": "127",
+        "year": "2015"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "127",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/notes39/amoro-8.jpg",
+          "sha256": "c6ebb3b3177e39c66f40359666a89affac9f5c704ef53e69d99804317b3af503"
+        }
+      ],
+      "source_evidence": "Amorophaga japonica actual biological notes p127."
+    },
+    {
+      "id": "note-nov26-source-0265-dead-cycas",
+      "before": {
+        "record_id": "note-nov26-source-0265-dead-cycas",
+        "insect_id": "species-0265",
+        "note_type": "生態情報",
+        "content": "沖縄で立ち枯れのソテツの幹から幼虫が得られている。",
+        "reference": "日本産蛾類標準図鑑3 p. 124",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-nov26-source-0265-dead-cycas",
+        "insect_id": "species-0265",
+        "note_type": "生態情報",
+        "content": "沖縄で立ち枯れのソテツの幹から幼虫が得られている。",
+        "reference": "日本産蛾類標準図鑑3 p. 124",
+        "page": "124",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "124",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-029.jpg",
+          "sha256": "672a30b79160cb19aefb5b378ad736330201eb326c453cf8a36f522f0a7a58ac"
+        }
+      ],
+      "source_evidence": "Dasyes rugosella p124 explicit old dead Cycas trunk emergence Okinawa."
+    },
+    {
+      "id": "note-1005460",
+      "before": {
+        "record_id": "note-1005460",
+        "insect_id": "species-4461",
+        "note_type": "出現時期",
+        "content": "成虫は、台湾で4月から11月に採集されており、ほぼ周年見られるようであるが、石垣島で12月に採集されたということは興味深い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005460",
+        "insect_id": "species-4461",
+        "note_type": "出現時期",
+        "content": "成虫は、台湾で4月から11月に採集されており、ほぼ周年見られるようであるが、石垣島で12月に採集されたということは興味深い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "322",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "322",
+      "images": [
+        {
+          "path": "/tmp/cI/p-107.jpg",
+          "sha256": "ec7264912bc5b7fb4e814850665890d451ddb82f82579b0dbd156aa56163e1ed"
+        }
+      ],
+      "source_evidence": "Same heading has conflicting July and December Ishigaki month statements. Only page confirmed, no month correction."
+    },
+    {
+      "id": "note-900189",
+      "before": {
+        "record_id": "note-900189",
+        "insect_id": "species-3451",
+        "note_type": "生態情報",
+        "content": "年2化。夏生は小型。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900189",
+        "insect_id": "species-3451",
+        "note_type": "生態情報",
+        "content": "年2化。夏生は小型。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "117",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "117",
+      "images": [
+        {
+          "path": "/tmp/cI/p-003.jpg",
+          "sha256": "2c8c6842134e2c3eecfb87755b9eda5fc903d6a38f22ea334147cac354afbad7"
+        }
+      ],
+      "source_evidence": "ヨスジシロカギバ heading, year2 generations, summer form small."
+    },
+    {
+      "id": "note-20260508-hostecology-092",
+      "before": {
+        "record_id": "note-20260508-hostecology-092",
+        "insect_id": "species-H556",
+        "note_type": "生態情報",
+        "content": "年1化。生態的な知見は少ない。",
+        "reference": "日本産ハムシ科生態覚書 (4)",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-20260508-hostecology-092",
+        "insect_id": "species-H556",
+        "note_type": "生態情報",
+        "content": "年1化。生態的な知見は少ない。",
+        "reference": "日本産ハムシ科生態覚書 (4)",
+        "page": "9–10",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "9–10",
+      "images": [
+        {
+          "path": "/tmp/prey-ham4-11.jpg",
+          "sha256": "0a55f456179d12fd54b74bd2b3cf6a27cbaac8c1078a997732c595cf601fdef2"
+        },
+        {
+          "path": "/tmp/prey-ham4-12.jpg",
+          "sha256": "2f9bc90e1c77e56a5b1f4e809f89b09255fd6d2fed68573b23ef39acf5a6944b"
+        }
+      ],
+      "source_evidence": "Title Rhyparida sakishimensis old spelling, current H556 R. sakisimensis Yuasa1930 same nominal and vernacular, p10 continuation age 1 generation and limited ecology."
+    },
+    {
+      "id": "note-kamikiri-a-004-ecology",
+      "before": {
+        "record_id": "note-kamikiri-a-004-ecology",
+        "insect_id": "species-22458",
+        "note_type": "生態情報",
+        "content": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "356",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-a-004-ecology",
+        "insect_id": "species-22458",
+        "note_type": "生態情報",
+        "content": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。原典の寄主植物欄は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "356",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-183.jpg",
+          "sha256": "b3d0e83f6f8428af4931a95d925015c8c5ceac106b29f28227c1652b5b6a44a8"
+        }
+      ],
+      "source_page": "356",
+      "source_evidence": {
+        "record_id": "note-kamikiri-a-004-ecology",
+        "current": {
+          "record_id": "note-kamikiri-a-004-ecology",
+          "insect_id": "species-22458",
+          "note_type": "生態情報",
+          "content": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "356",
+          "year": "2007"
+        },
+        "source_images": [
+          "/tmp/atlas_a_longhorn/body-183.jpg"
+        ],
+        "page": "356",
+        "sha256": [
+          "b3d0e83f6f8428af4931a95d925015c8c5ceac106b29f28227c1652b5b6a44a8"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。原典の寄主植物欄は未知とされる。"
+      },
+      "source_ledger_sha256": "c3cbc17af8269d50e6dc09869e738e70a1c942734e78e304b3fca6f8279683b5"
+    },
+    {
+      "id": "note-kamikiri-a-011-ecology",
+      "before": {
+        "record_id": "note-kamikiri-a-011-ecology",
+        "insect_id": "species-22227",
+        "note_type": "生態情報",
+        "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "397",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-a-011-ecology",
+        "insect_id": "species-22227",
+        "note_type": "生態情報",
+        "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。原典の寄主植物欄は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "397",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+          "sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4"
+        }
+      ],
+      "source_page": "397",
+      "source_evidence": {
+        "id": "note-kamikiri-a-011-ecology",
+        "before": {
+          "record_id": "note-kamikiri-a-011-ecology",
+          "insect_id": "species-22227",
+          "note_type": "生態情報",
+          "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "397",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-a-011-ecology",
+          "insect_id": "species-22227",
+          "note_type": "生態情報",
+          "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。原典の寄主植物欄は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "397",
+          "year": "2007"
+        },
+        "source_image": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+        "image_sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4",
+        "source_page": "397",
+        "disposition": "candidate",
+        "reason": "シララカハナカミキリ、極東ロシア針葉樹の産卵記述、別の寄主植物欄が未知であると明確に限定。"
+      },
+      "source_ledger_sha256": "1fce4019e71e8db79bb2243154817438a502df270dc9f2812a92c11e25d49642"
+    },
+    {
+      "id": "note-batch-b-012-ecology",
+      "before": {
+        "record_id": "note-batch-b-012-ecology",
+        "insect_id": "species-21965",
+        "note_type": "生態情報",
+        "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。国内の確実な記録は石垣島のみとされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "501",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-batch-b-012-ecology",
+        "insect_id": "species-21965",
+        "note_type": "生態情報",
+        "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。同書では琉球の確実な記録は石垣島のみと思われるとしている。",
+        "reference": "日本産カミキリムシ",
+        "page": "501",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/clyt-255.jpg",
+          "sha256": "9f4ea4bc54013c61de4254d7450331cdc84d1d89eaca992563033ed7ce70096a"
+        }
+      ],
+      "source_page": "501",
+      "source_evidence": {
+        "id": "note-batch-b-012-ecology",
+        "before": {
+          "record_id": "note-batch-b-012-ecology",
+          "insect_id": "species-21965",
+          "note_type": "生態情報",
+          "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。国内の確実な記録は石垣島のみとされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "501",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-batch-b-012-ecology",
+          "insect_id": "species-21965",
+          "note_type": "生態情報",
+          "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。同書では琉球の確実な記録は石垣島のみと思われるとしている。",
+          "reference": "日本産カミキリムシ",
+          "page": "501",
+          "year": "2007"
+        },
+        "source_image": [
+          "/tmp/atlas_a_longhorn/clyt-255.jpg"
+        ],
+        "image_sha256": [
+          "9f4ea4bc54013c61de4254d7450331cdc84d1d89eaca992563033ed7ce70096a"
+        ],
+        "source_page": "501",
+        "disposition": "candidate",
+        "reason": "国内寄主未知、台湾広葉樹・花上伐採木上、原典の石垣島のみとの記載は推定であって断定でない。"
+      },
+      "source_ledger_sha256": "cd45eec9cbe54cc018b72b37284ea212561c7bf481b87c8be990a8ff87df3d24"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-0220be4f0cef59",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+        "insect_id": "species-22411",
+        "note_type": "生態情報",
+        "content": "成虫は高標高地の花上に見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "364-367",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+        "insect_id": "species-22411",
+        "note_type": "生態情報",
+        "content": "針葉樹林帯に現れ、上部に針葉樹林帯がある地域ではブナ帯上部でも見られる。成虫は渓流沿いのオニシモツケ、ヤグルマソウ、シラネセンキュウなどの花上で普通に見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "364-367",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-188.jpg",
+          "sha256": "e104a6b32c986e1e9266cea300fce0e3e31d6ec46d15cb2e62ae70a6c36734bc"
+        }
+      ],
+      "source_page": "364-367",
+      "source_evidence": {
+        "id": "note-kamikiri-comprehensive-0220be4f0cef59",
+        "before": {
+          "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+          "insect_id": "species-22411",
+          "note_type": "生態情報",
+          "content": "成虫は高標高地の花上に見られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "364-367",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+          "insect_id": "species-22411",
+          "note_type": "生態情報",
+          "content": "針葉樹林帯に現れ、上部に針葉樹林帯がある地域ではブナ帯上部でも見られる。成虫は渓流沿いのオニシモツケ、ヤグルマソウ、シラネセンキュウなどの花上で普通に見られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "364-367",
+          "year": "2007"
+        },
+        "source_image": [
+          "/tmp/atlas_a_longhorn/leptn-188.jpg"
+        ],
+        "image_sha256": [
+          "e104a6b32c986e1e9266cea300fce0e3e31d6ec46d15cb2e62ae70a6c36734bc"
+        ],
+        "source_page": "364-367",
+        "disposition": "candidate",
+        "reason": "現行#22411基亜種 Pseudopidonia obscurior obscurior (A exact PR267確認)。原典p367同亜種見出しで針葉樹林帯および上部に針葉樹林帯ある地域のブナ帯上部、渓流沿いオニシモツケ等の花。数値/高標高一般化は原典にはなし。"
+      },
+      "source_ledger_sha256": "2a1c8c923e5cff7c87672625b1079bd0c78382059f62c893382ac6a398f7de9f"
+    },
+    {
+      "id": "note-kamikiri-e-015-ecology",
+      "before": {
+        "record_id": "note-kamikiri-e-015-ecology",
+        "insect_id": "species-22074",
+        "note_type": "生態情報",
+        "content": "寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "460-461",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-e-015-ecology",
+        "insect_id": "species-22074",
+        "note_type": "生態情報",
+        "content": "寄主植物は未知。同書の刊行時点では、西表島カンピラの滝付近で採集された雄1個体が知られていた。",
+        "reference": "日本産カミキリムシ",
+        "page": "460-461",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-235.jpg",
+          "sha256": "6210450fe4f2203c8fe2bdfc265cc3c1e50030a75339a4efe9728765b0eacfc1"
+        }
+      ],
+      "source_page": "460–461",
+      "source_evidence": {
+        "id": "note-kamikiri-e-015-ecology",
+        "before": {
+          "record_id": "note-kamikiri-e-015-ecology",
+          "insect_id": "species-22074",
+          "note_type": "生態情報",
+          "content": "寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "460-461",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-e-015-ecology",
+          "insect_id": "species-22074",
+          "note_type": "生態情報",
+          "content": "寄主植物は未知。同書の刊行時点では、西表島カンピラの滝付近で採集された雄1個体が知られていた。",
+          "reference": "日本産カミキリムシ",
+          "page": "460-461",
+          "year": "2007"
+        },
+        "pinned_raw": {
+          "record_id": "note-kamikiri-e-015-ecology",
+          "insect_id": "species-22074",
+          "note_type": "生態情報",
+          "content": "寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "460-461",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_image": "/tmp/atlas_a_longhorn/body-235.jpg",
+        "image_sha256": "6210450fe4f2203c8fe2bdfc265cc3c1e50030a75339a4efe9728765b0eacfc1",
+        "source_page": "460–461",
+        "disposition": "candidate",
+        "reason": "ノコギリヒメコバネカミキリ、原典当時の雄1個体であり現在までを主張しない。"
+      },
+      "source_ledger_sha256": "3a9af65ca9c37cd4b4dde2447316a93c59298d12f00f9e475ac222e1a35c0b42"
+    },
+    {
+      "id": "note-SCOLYT-KABE-1959-172",
+      "before": {
+        "record_id": "note-SCOLYT-KABE-1959-172",
+        "insect_id": "species-SC295",
+        "note_type": "生態情報",
+        "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "194",
+        "year": "1959"
+      },
+      "after": {
+        "record_id": "note-SCOLYT-KABE-1959-172",
+        "insect_id": "species-SC295",
+        "note_type": "生態情報",
+        "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は母孔壁を多少食害するが、主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、共同孔内で蛹化し、成虫も共同孔内で越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "194",
+        "year": "1959"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-kabe52/left-p-109.jpg",
+          "sha256": "a8f931790a06cd91a2963e75cdabc799f82f68ce1f42e48c7b9ae753115572ca"
+        }
+      ],
+      "source_page": "194",
+      "source_evidence": {
+        "id": "note-SCOLYT-KABE-1959-172",
+        "before": {
+          "record_id": "note-SCOLYT-KABE-1959-172",
+          "insect_id": "species-SC295",
+          "note_type": "生態情報",
+          "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "194",
+          "year": "1959"
+        },
+        "after": {
+          "record_id": "note-SCOLYT-KABE-1959-172",
+          "insect_id": "species-SC295",
+          "note_type": "生態情報",
+          "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は母孔壁を多少食害するが、主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、共同孔内で蛹化し、成虫も共同孔内で越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "194",
+          "year": "1959"
+        },
+        "pinned_raw": {
+          "record_id": "note-SCOLYT-KABE-1959-172",
+          "insect_id": "species-SC295",
+          "note_type": "生態情報",
+          "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "194",
+          "year": "1959"
+        },
+        "pinned_equal": true,
+        "source_page": "194",
+        "source_image": [
+          "/tmp/prey-kabe52/left-p-109.jpg"
+        ],
+        "image_sha256": [
+          "a8f931790a06cd91a2963e75cdabc799f82f68ce1f42e48c7b9ae753115572ca"
+        ],
+        "disposition": "candidate",
+        "reason": "原典母孔壁を多少食害するが主食アンブロシア菌、共同孔内で蛹化。木質摂食の明示と実際の蛹化部位を復元"
+      },
+      "source_ledger_sha256": "d1288c463dd0eeb428f1a459819fbdd94fe01cce927067b039de9e1fb0fd66fd"
+    },
+    {
+      "id": "note-SCOLYT-KABE-1959-040",
+      "before": {
+        "record_id": "note-SCOLYT-KABE-1959-040",
+        "insect_id": "species-SC189",
+        "note_type": "生態情報",
+        "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "98",
+        "year": "1959"
+      },
+      "after": {
+        "record_id": "note-SCOLYT-KABE-1959-040",
+        "insect_id": "species-SC189",
+        "note_type": "生態情報",
+        "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は母孔壁から左右へ約1〜2 cm伸びた後、枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "98",
+        "year": "1959"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-kabe52/left-p-061.jpg",
+          "sha256": "f6b8f2fc1de197237131ef3b2be8cebc644d4b62a551f38fce91aeb8bb1693b3"
+        }
+      ],
+      "source_page": "98",
+      "source_evidence": {
+        "id": "note-SCOLYT-KABE-1959-040",
+        "before": {
+          "record_id": "note-SCOLYT-KABE-1959-040",
+          "insect_id": "species-SC189",
+          "note_type": "生態情報",
+          "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "98",
+          "year": "1959"
+        },
+        "after": {
+          "record_id": "note-SCOLYT-KABE-1959-040",
+          "insect_id": "species-SC189",
+          "note_type": "生態情報",
+          "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は母孔壁から左右へ約1〜2 cm伸びた後、枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "98",
+          "year": "1959"
+        },
+        "pinned_equal": true,
+        "pinned_raw": {
+          "record_id": "note-SCOLYT-KABE-1959-040",
+          "insect_id": "species-SC189",
+          "note_type": "生態情報",
+          "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "98",
+          "year": "1959"
+        },
+        "source_page": "98",
+        "source_image": [
+          "/tmp/prey-kabe52/left-p-061.jpg"
+        ],
+        "image_sha256": [
+          "f6b8f2fc1de197237131ef3b2be8cebc644d4b62a551f38fce91aeb8bb1693b3"
+        ],
+        "disposition": "candidate",
+        "reason": "原典幼虫孔は母孔壁左右に1–2cm伸びた後長軸方向に伸長。初期方向復元"
+      },
+      "source_ledger_sha256": "d8c77b5775c16ccc792ab66d586dae59ebe6c72405537c78aaf84501c715df61"
+    },
+    {
+      "id": "note-SCOLYT-KABE-1959-062",
+      "before": {
+        "record_id": "note-SCOLYT-KABE-1959-062",
+        "insect_id": "species-SC029",
+        "note_type": "生態情報",
+        "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "108",
+        "year": "1959"
+      },
+      "after": {
+        "record_id": "note-SCOLYT-KABE-1959-062",
+        "insect_id": "species-SC029",
+        "note_type": "生態情報",
+        "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。幼虫孔は基部で密着するが、約0.5 cm伸びると間隔が広がり、やや屈曲して放射状になるのが普通である。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "108",
+        "year": "1959"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-kabe52/left-p-066.jpg",
+          "sha256": "2ff5f9a390ead0782440b692c2da0932c5e2444c079b8d7e2bac258053194e54"
+        }
+      ],
+      "source_page": "108",
+      "source_evidence": {
+        "id": "note-SCOLYT-KABE-1959-062",
+        "before": {
+          "record_id": "note-SCOLYT-KABE-1959-062",
+          "insect_id": "species-SC029",
+          "note_type": "生態情報",
+          "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "108",
+          "year": "1959"
+        },
+        "after": {
+          "record_id": "note-SCOLYT-KABE-1959-062",
+          "insect_id": "species-SC029",
+          "note_type": "生態情報",
+          "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。幼虫孔は基部で密着するが、約0.5 cm伸びると間隔が広がり、やや屈曲して放射状になるのが普通である。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "108",
+          "year": "1959"
+        },
+        "pinned_equal": true,
+        "pinned_raw": {
+          "record_id": "note-SCOLYT-KABE-1959-062",
+          "insect_id": "species-SC029",
+          "note_type": "生態情報",
+          "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "108",
+          "year": "1959"
+        },
+        "source_page": "108",
+        "source_image": [
+          "/tmp/prey-kabe52/left-p-066.jpg"
+        ],
+        "image_sha256": [
+          "2ff5f9a390ead0782440b692c2da0932c5e2444c079b8d7e2bac258053194e54"
+        ],
+        "disposition": "candidate",
+        "reason": "原典は枝長軸へ幼虫孔形成後、0.5cm伸長すると間隔粗・屈曲放射が普通。食痕同定形態を復元"
+      },
+      "source_ledger_sha256": "d8c77b5775c16ccc792ab66d586dae59ebe6c72405537c78aaf84501c715df61"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+        "insect_id": "species-22612",
+        "note_type": "生態情報",
+        "content": "細い枯枝や立木上部の枝の枯れた部分に見られる。寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "542",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+        "insect_id": "species-22612",
+        "note_type": "生態情報",
+        "content": "種全体の生態として、細い枯枝や立木上部の枝の枯れた部分に見られる。原典では基亜種の寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "542",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/apom-276.jpg",
+          "sha256": "7d16a212091e2b744d9aac9c80ece520d761483b6f06b389ed5045cbbded3853"
+        }
+      ],
+      "source_page": "542",
+      "source_evidence": {
+        "id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+        "before": {
+          "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+          "insect_id": "species-22612",
+          "note_type": "生態情報",
+          "content": "細い枯枝や立木上部の枝の枯れた部分に見られる。寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "542",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+          "insect_id": "species-22612",
+          "note_type": "生態情報",
+          "content": "種全体の生態として、細い枯枝や立木上部の枝の枯れた部分に見られる。原典では基亜種の寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "542",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_page": "542",
+        "source_image": [
+          "/tmp/atlas_a_longhorn/apom-276.jpg"
+        ],
+        "image_sha256": [
+          "7d16a212091e2b744d9aac9c80ece520d761483b6f06b389ed5045cbbded3853"
+        ],
+        "disposition": "candidate",
+        "reason": "p542 細枝記述はSybra uenoi aggregate、基亜種は寄主未知と5–6月のみ。"
+      },
+      "source_ledger_sha256": "145dee2bb85584d8ff0494aece9d1dc00d4c829c0260495142d2f8a24379aaff"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-dec50feb56344c",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "insect_id": "species-22777",
+        "note_type": "生態情報",
+        "content": "幼虫はマツ類の衰弱木・枯死木を食べ、成虫は夕方に活動する。",
+        "reference": "日本産カミキリムシ",
+        "page": "578-579",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "insect_id": "species-22777",
+        "note_type": "生態情報",
+        "content": "幼虫はマツ類の衰弱木や新鮮な枯死木の幹や太い枝を食べる。幼虫の穿孔だけではマツ類を枯死させないが、マツノザイセンチュウを媒介する。成虫は日中も活動するが、夕刻から夜間に動きが活発になる。",
+        "reference": "日本産カミキリムシ",
+        "page": "578-579",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/lamin-294.jpg",
+          "sha256": "81b38ff338b484ac95d29d6d8653ba3d913e21c8f036d6dfbd2fd14a3372eb08"
+        }
+      ],
+      "source_page": "578–579",
+      "source_evidence": {
+        "id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "before": {
+          "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+          "insect_id": "species-22777",
+          "note_type": "生態情報",
+          "content": "幼虫はマツ類の衰弱木・枯死木を食べ、成虫は夕方に活動する。",
+          "reference": "日本産カミキリムシ",
+          "page": "578-579",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+          "insect_id": "species-22777",
+          "note_type": "生態情報",
+          "content": "幼虫はマツ類の衰弱木や新鮮な枯死木の幹や太い枝を食べる。幼虫の穿孔だけではマツ類を枯死させないが、マツノザイセンチュウを媒介する。成虫は日中も活動するが、夕刻から夜間に動きが活発になる。",
+          "reference": "日本産カミキリムシ",
+          "page": "578-579",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_page": "578–579",
+        "source_image": [
+          "/tmp/atlas_a_longhorn/lamin-294.jpg"
+        ],
+        "image_sha256": [
+          "81b38ff338b484ac95d29d6d8653ba3d913e21c8f036d6dfbd2fd14a3372eb08"
+        ],
+        "disposition": "candidate",
+        "reason": "p579 M. alternatus endai 原典種別寄主部位・二次性穿孔と線虫媒介の区別、昼間活動を復元。"
+      },
+      "source_ledger_sha256": "145dee2bb85584d8ff0494aece9d1dc00d4c829c0260495142d2f8a24379aaff"
+    },
+    {
+      "id": "note-kamikiri-unresolved-062",
+      "before": {
+        "record_id": "note-kamikiri-unresolved-062",
+        "insect_id": "species-22554",
+        "note_type": "生態情報",
+        "content": "山地に局所的に分布する傾向があるが、産地では少なくない。",
+        "reference": "日本産カミキリムシ",
+        "page": "554-555",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-unresolved-062",
+        "insect_id": "species-22554",
+        "note_type": "生態情報",
+        "content": "山地に分布し、関東地方の一部地域では低標高地にも見られる。分布は局所的な傾向があるが、産地では少なくない。",
+        "reference": "日本産カミキリムシ",
+        "page": "554-555",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-282.jpg",
+          "sha256": "693f91e4912dead35938e4486271796a6cf21446c1125cfbcca19be5e8713c51"
+        }
+      ],
+      "source_page": "554",
+      "source_evidence": {
+        "id": "note-kamikiri-unresolved-062",
+        "before": {
+          "record_id": "note-kamikiri-unresolved-062",
+          "insect_id": "species-22554",
+          "note_type": "生態情報",
+          "content": "山地に局所的に分布する傾向があるが、産地では少なくない。",
+          "reference": "日本産カミキリムシ",
+          "page": "554-555",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-unresolved-062",
+          "insect_id": "species-22554",
+          "note_type": "生態情報",
+          "content": "山地に分布し、関東地方の一部地域では低標高地にも見られる。分布は局所的な傾向があるが、産地では少なくない。",
+          "reference": "日本産カミキリムシ",
+          "page": "554-555",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_page": "554",
+        "source_image": [
+          "/tmp/atlas_a_longhorn/body-282.jpg"
+        ],
+        "image_sha256": [
+          "693f91e4912dead35938e4486271796a6cf21446c1125cfbcca19be5e8713c51"
+        ],
+        "disposition": "candidate",
+        "reason": "同一種原画像分布・成虫出現時期・訪花・寄主未知を確認。unresolved062は低標高地例外明示。"
+      },
+      "source_ledger_sha256": "55df75a9b3b4305db0522e4463fc15281e6fd6504f12a0297e3c72b529f0c27d"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+        "insect_id": "species-22767",
+        "note_type": "生態情報",
+        "content": "成虫はミカン畑で後食しているものが多い。",
+        "reference": "日本産カミキリムシ",
+        "page": "584",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+        "insect_id": "species-22767",
+        "note_type": "生態情報",
+        "content": "成虫はミカン畑で後食しているものが多いが、原典ではミカンに羽化脱出孔は認められず、生け垣のイスノキで加害例が確認されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "584",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/lamin-297.jpg",
+          "sha256": "3e09bd80e01fb555368bb76fe80faf7001720c17e1f42cabf818d1aad3ef1001"
+        }
+      ],
+      "source_page": "584",
+      "source_evidence": {
+        "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+        "baseline": {
+          "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+          "insect_id": "species-22767",
+          "note_type": "生態情報",
+          "content": "成虫はミカン畑で後食しているものが多い。",
+          "reference": "日本産カミキリムシ",
+          "page": "584",
+          "year": "2007"
+        },
+        "latest_pinned": {
+          "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+          "insect_id": "species-22767",
+          "note_type": "生態情報",
+          "content": "成虫はミカン畑で後食しているものが多い。",
+          "reference": "日本産カミキリムシ",
+          "page": "584",
+          "year": "2007"
+        },
+        "source_images": [
+          "/tmp/atlas_a_longhorn/lamin-297.jpg"
+        ],
+        "page": "584",
+        "sha256": [
+          "3e09bd80e01fb555368bb76fe80faf7001720c17e1f42cabf818d1aad3ef1001"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "成虫はミカン畑で後食しているものが多いが、原典ではミカンに羽化脱出孔は認められず、生け垣のイスノキで加害例が確認されている。"
+      },
+      "source_ledger_sha256": "3f625b75a62f271340c82c6cbbc20db7e81e7fafea4eb98fe3aa2fda4773501f"
+    }
+  ],
+  "before_sha256": "b6e36aedb7eb2a95c2d161f37c6fc02b62905a6c41e744f507c290291dc788ec",
+  "after_sha256": "efc1dcb6eb829f08b15f2a8d9eebf50c00ca99145adf83d96af4a0852a77acb4",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "id": "note-literature-20261201-068",
+      "before": {
+        "record_id": "note-literature-20261201-068",
+        "insect_id": "species-H864",
+        "note_type": "生態情報",
+        "content": "西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。",
+        "reference": "doi-10-3897-zookeys-1238-124514",
+        "page": "242–244",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-068",
+        "insect_id": "species-H864",
+        "note_type": "生態情報",
+        "content": "西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。",
+        "reference": "doi-10-3897-zookeys-1238-124514",
+        "page": "241–242",
+        "year": "2025"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "241–242",
+      "images": [
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-33.jpg",
+          "sha256": "c0806fb4af813df365f700a6d2359f6f5cb52519ac7601f24df8ae1c1500b5a7"
+        },
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-34.jpg",
+          "sha256": "a6c18a0d7ffb0dd1434ec8a7691e7faf07423b0537089439c7e8f5c633d562de"
+        },
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-35.jpg",
+          "sha256": "85a64e3fdbd88e2e13fd97b82d4a8c8a2cee7ac7c9cffabff175f533c55121cb"
+        },
+        {
+          "path": "/tmp/csaya/zk124514-leafmine-36.jpg",
+          "sha256": "101d4c9a553a6aeab264095e04788077b30cf2295b98e1d0e62cd691ee73f4a2"
+        }
+      ],
+      "source_evidence": "Type locality, larval type material on p241; JP name p242; p243 morphology comparison, p244 different genus.",
+      "beforeRaw": "note-literature-20261201-068,species-H864,生態情報,西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。,doi-10-3897-zookeys-1238-124514,242–244,2025\r\n",
+      "afterRaw": "note-literature-20261201-068,species-H864,生態情報,西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。,doi-10-3897-zookeys-1238-124514,241–242,2025\r\n",
+      "original_line_index": 8316
+    },
+    {
+      "id": "note-literature-20261201-013",
+      "before": {
+        "record_id": "note-literature-20261201-013",
+        "insect_id": "species-23172",
+        "note_type": "生態情報",
+        "content": "父島のコペペ海岸で採集された雄を正模式標本として新種記載されました。西島ではオナガミズナギドリの巣から成虫が羽化しています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "13-48",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-013",
+        "insect_id": "species-23172",
+        "note_type": "生態情報",
+        "content": "父島のコペペ海岸で採集された雄を正模式標本として新種記載されました。西島ではオナガミズナギドリの巣から成虫が羽化しています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "26,30",
+        "year": "2025"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "26,30",
+      "images": [
+        {
+          "path": "/tmp/csaya/park-erech-14.jpg",
+          "sha256": "319ff7187d0817c547606b3e170ff8f01d29ebb979fb38c45d8daa716e4d8874"
+        },
+        {
+          "path": "/tmp/csaya/park-erech-18.jpg",
+          "sha256": "8be53bce65a84bef428a15a4aca6883c1ca603e74a1b8d0583bb601173b824e8"
+        }
+      ],
+      "source_evidence": "Direct heading, type material & nest voucher p26; biology p30.",
+      "beforeRaw": "note-literature-20261201-013,species-23172,生態情報,父島のコペペ海岸で採集された雄を正模式標本として新種記載されました。西島ではオナガミズナギドリの巣から成虫が羽化しています。,park-et-al-2025-erechthias-ogasawara,13-48,2025\r\n",
+      "afterRaw": "note-literature-20261201-013,species-23172,生態情報,父島のコペペ海岸で採集された雄を正模式標本として新種記載されました。西島ではオナガミズナギドリの巣から成虫が羽化しています。,park-et-al-2025-erechthias-ogasawara,\"26,30\",2025\r\n",
+      "original_line_index": 8261
+    },
+    {
+      "id": "note-literature-20261201-004",
+      "before": {
+        "record_id": "note-literature-20261201-004",
+        "insect_id": "species-23163",
+        "note_type": "生態情報",
+        "content": "小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察しましたが、幼虫の餌は特定できていません。",
+        "reference": "tomura-et-al-2026-elaeonoma",
+        "page": "137-156",
+        "year": "2026"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-004",
+        "insect_id": "species-23163",
+        "note_type": "生態情報",
+        "content": "小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察し、孵化幼虫は粗い巣を作った。少量の糞が確認されたことからコケや樹皮を食べる可能性が示されたが、幼虫の餌は特定されていない。",
+        "reference": "tomura-et-al-2026-elaeonoma",
+        "page": "137-156",
+        "year": "2026"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "145,147",
+      "images": [
+        {
+          "path": "/tmp/csaya/life27-p195224-9.jpg",
+          "sha256": "106e00e09867316636256780bc0795649d93db3ef067a2aa48291d4430a63800"
+        },
+        {
+          "path": "/tmp/csaya/life27-p195224-11.jpg",
+          "sha256": "4a9c790212df021e4e1b1310b625dc0cef0c57c3737ea1bf2f075d92980ccdc4"
+        }
+      ],
+      "source_evidence": "p145 biology explicitly roughly silk nest and small feces suggesting moss/bark; p147 Fig7 egg/hatched larva, no dietary proof.",
+      "beforeRaw": "note-literature-20261201-004,species-23163,生態情報,小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察しましたが、幼虫の餌は特定できていません。,tomura-et-al-2026-elaeonoma,137-156,2026\r\n",
+      "afterRaw": "note-literature-20261201-004,species-23163,生態情報,小笠原諸島の父島と母島で採集された標本に基づいて新種記載されました。原著では産卵と孵化幼虫の行動を観察し、孵化幼虫は粗い巣を作った。少量の糞が確認されたことからコケや樹皮を食べる可能性が示されたが、幼虫の餌は特定されていない。,tomura-et-al-2026-elaeonoma,137-156,2026\r\n",
+      "original_line_index": 8252
+    },
+    {
+      "id": "note-literature-20261201-064",
+      "before": {
+        "record_id": "note-literature-20261201-064",
+        "insect_id": "species-4943",
+        "note_type": "生態情報",
+        "content": "松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬で採集して羽化させた雌雄成虫の記録がある。",
+        "reference": "matsui-oka-2024-nycteola",
+        "page": "1061-1062",
+        "year": "2024"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-064",
+        "insect_id": "species-4943",
+        "note_type": "生態情報",
+        "content": "松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬でウバメガシの新芽を摂食していた幼虫を採集し、雌雄成虫の羽化を確認した記録がある。",
+        "reference": "matsui-oka-2024-nycteola",
+        "page": "1061-1062",
+        "year": "2024"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "1061–1062",
+      "images": [
+        {
+          "path": "/tmp/csaya/life27-pulex103-51.jpg",
+          "sha256": "2c2a57aee656015913ab77c29738d0be893712936c802c66c1b532aa7d9603e3"
+        },
+        {
+          "path": "/tmp/csaya/life27-pulex103-52.jpg",
+          "sha256": "34859e6279943a967a642eab92c520efc20f446b413fe799b9dacd002f041f36"
+        }
+      ],
+      "source_evidence": "p1061 observed new shoot feeding; p1062 date/location/voucher emergence and actual figure.",
+      "beforeRaw": "note-literature-20261201-064,species-4943,生態情報,\"松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬で採集して羽化させた雌雄成虫の記録がある。\",matsui-oka-2024-nycteola,1061-1062,2024\r\n",
+      "afterRaw": "note-literature-20261201-064,species-4943,生態情報,\"松井・岡（2024）は、日本で使われてきたNycteola costalis Sugi, 1959を本種の新参異名として扱った。対馬でウバメガシの新芽を摂食していた幼虫を採集し、雌雄成虫の羽化を確認した記録がある。\",matsui-oka-2024-nycteola,1061-1062,2024\r\n",
+      "original_line_index": 8312
+    },
+    {
+      "id": "note-literature2-20261201-047",
+      "before": {
+        "record_id": "note-literature2-20261201-047",
+        "insect_id": "species-0263",
+        "note_type": "生態情報",
+        "content": "宮古島のリュウキュウコノハズクの巣箱とリュウキュウアカショウビンの自然巣から成虫が羽化した。南大東島の鳥の巣から記録されていた同属の未同定種も本種と同定された。巣内での具体的な摂食物は推定にとどまる。",
+        "reference": "nasu-et-al-2019-setomorpha",
+        "page": "25-28",
+        "year": "2019"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-047",
+        "insect_id": "species-0263",
+        "note_type": "生態情報",
+        "content": "宮古島のリュウキュウコノハズクの巣箱とリュウキュウアカショウビンの自然巣から成虫が羽化した。南大東島の鳥の巣から記録されていた同属の未同定種も本種と同定された。巣内では朽ち木や糞など動植物由来のデトリタスを幼虫が摂食すると推定されるが、具体的な摂食物は確認されていない。",
+        "reference": "nasu-et-al-2019-setomorpha",
+        "page": "25-28",
+        "year": "2019"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "26–27",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/notes39/seto-2.jpg",
+          "sha256": "b652be38ac99c2553d92f3e00c23137b88ca2e6d789d09de267af4341bdadbd2"
+        },
+        {
+          "path": "/tmp/atlas07_c/notes39/seto-3.jpg",
+          "sha256": "57718a9afb2b909d8dbcb79260173fc79da10464a6eb0f36b0af780c3e19b720"
+        }
+      ],
+      "source_evidence": "Fig1–2 nest origin; p27 authors explicitly presume detritus of plants/animals including decayed wood and feces; no direct ingestion confirmed.",
+      "beforeRaw": "note-literature2-20261201-047,species-0263,生態情報,宮古島のリュウキュウコノハズクの巣箱とリュウキュウアカショウビンの自然巣から成虫が羽化した。南大東島の鳥の巣から記録されていた同属の未同定種も本種と同定された。巣内での具体的な摂食物は推定にとどまる。,nasu-et-al-2019-setomorpha,25-28,2019\r\n",
+      "afterRaw": "note-literature2-20261201-047,species-0263,生態情報,宮古島のリュウキュウコノハズクの巣箱とリュウキュウアカショウビンの自然巣から成虫が羽化した。南大東島の鳥の巣から記録されていた同属の未同定種も本種と同定された。巣内では朽ち木や糞など動植物由来のデトリタスを幼虫が摂食すると推定されるが、具体的な摂食物は確認されていない。,nasu-et-al-2019-setomorpha,25-28,2019\r\n",
+      "original_line_index": 8379
+    },
+    {
+      "id": "note-literature2-20261201-045",
+      "before": {
+        "record_id": "note-literature2-20261201-045",
+        "insect_id": "species-23265",
+        "note_type": "生態情報",
+        "content": "沖縄本島与那覇岳産の雌を正基準標本として記載された。奄美大島でも幼虫が採集されている。",
+        "reference": "hirowatari-et-al-2021-vespina",
+        "page": "215–218",
+        "year": "2021"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-045",
+        "insect_id": "species-23265",
+        "note_type": "生態情報",
+        "content": "沖縄本島与那覇岳産の雌を正基準標本として記載された。奄美大島では1996年3月にヤマモモ（Morella rubra）上で幼虫の携帯巣が見つかっている。",
+        "reference": "hirowatari-et-al-2021-vespina",
+        "page": "215–218",
+        "year": "2021"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "217",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/gen-vespina-09.jpg",
+          "sha256": "879db19248ff7c5bd7f1e2a16f773aa59afd619b26e3ab2530cdbcb335c1d04e"
+        }
+      ],
+      "source_evidence": "Vespina meridiana p217 barcode holotype Yonahadake female; Remarks explicitly portable larval cases on Morella rubra on Amami-Oshima March 1996.",
+      "beforeRaw": "note-literature2-20261201-045,species-23265,生態情報,沖縄本島与那覇岳産の雌を正基準標本として記載された。奄美大島でも幼虫が採集されている。,hirowatari-et-al-2021-vespina,215–218,2021\r\n",
+      "afterRaw": "note-literature2-20261201-045,species-23265,生態情報,沖縄本島与那覇岳産の雌を正基準標本として記載された。奄美大島では1996年3月にヤマモモ（Morella rubra）上で幼虫の携帯巣が見つかっている。,hirowatari-et-al-2021-vespina,215–218,2021\r\n",
+      "original_line_index": 8377
+    },
+    {
+      "id": "note-literature-20261201-015",
+      "before": {
+        "record_id": "note-literature-20261201-015",
+        "insect_id": "species-23174",
+        "note_type": "生態情報",
+        "content": "父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "13-48",
+        "year": "2025"
+      },
+      "after": {
+        "record_id": "note-literature-20261201-015",
+        "insect_id": "species-23174",
+        "note_type": "生態情報",
+        "content": "父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。",
+        "reference": "park-et-al-2025-erechthias-ogasawara",
+        "page": "32",
+        "year": "2025"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "32",
+      "images": [
+        {
+          "path": "/tmp/csaya/park-erech-20.jpg",
+          "sha256": "cd8daa5b76d83a5bc6c2400554d3f550701b057c0256695ca265f3b5f7159c69"
+        }
+      ],
+      "source_evidence": "Erechthias flavimacula original holotype and paratypes p32.",
+      "beforeRaw": "note-literature-20261201-015,species-23174,生態情報,父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。,park-et-al-2025-erechthias-ogasawara,13-48,2025\r\n",
+      "afterRaw": "note-literature-20261201-015,species-23174,生態情報,父島の旭山で採った枯れ木から羽化した個体が正模式標本です。伊豆諸島の八丈島からも記録されています。,park-et-al-2025-erechthias-ogasawara,32,2025\r\n",
+      "original_line_index": 8263
+    },
+    {
+      "id": "note-literature2-20261201-077",
+      "before": {
+        "record_id": "note-literature2-20261201-077",
+        "insect_id": "species-0231",
+        "note_type": "生態情報",
+        "content": "幼虫はヒトクチタケ Cryptoporus volvatus の子実体に潜り、子実体の内部や隙間に繭を作って蛹化する。",
+        "reference": "osada-et-al-2015-amorophaga",
+        "page": "120-128",
+        "year": "2015"
+      },
+      "after": {
+        "record_id": "note-literature2-20261201-077",
+        "insect_id": "species-0231",
+        "note_type": "生態情報",
+        "content": "幼虫はヒトクチタケ Cryptoporus volvatus の子実体に潜り、子実体の内部や隙間に繭を作って蛹化する。",
+        "reference": "osada-et-al-2015-amorophaga",
+        "page": "127",
+        "year": "2015"
+      },
+      "status": "source_scope_candidate",
+      "source_page": "127",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/notes39/amoro-8.jpg",
+          "sha256": "c6ebb3b3177e39c66f40359666a89affac9f5c704ef53e69d99804317b3af503"
+        }
+      ],
+      "source_evidence": "Amorophaga japonica actual biological notes p127.",
+      "beforeRaw": "note-literature2-20261201-077,species-0231,生態情報,幼虫はヒトクチタケ Cryptoporus volvatus の子実体に潜り、子実体の内部や隙間に繭を作って蛹化する。,osada-et-al-2015-amorophaga,120-128,2015\r\n",
+      "afterRaw": "note-literature2-20261201-077,species-0231,生態情報,幼虫はヒトクチタケ Cryptoporus volvatus の子実体に潜り、子実体の内部や隙間に繭を作って蛹化する。,osada-et-al-2015-amorophaga,127,2015\r\n",
+      "original_line_index": 8409
+    },
+    {
+      "id": "note-nov26-source-0265-dead-cycas",
+      "before": {
+        "record_id": "note-nov26-source-0265-dead-cycas",
+        "insect_id": "species-0265",
+        "note_type": "生態情報",
+        "content": "沖縄で立ち枯れのソテツの幹から幼虫が得られている。",
+        "reference": "日本産蛾類標準図鑑3 p. 124",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-nov26-source-0265-dead-cycas",
+        "insect_id": "species-0265",
+        "note_type": "生態情報",
+        "content": "沖縄で立ち枯れのソテツの幹から幼虫が得られている。",
+        "reference": "日本産蛾類標準図鑑3 p. 124",
+        "page": "124",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "124",
+      "images": [
+        {
+          "path": "/tmp/atlas07_c/qa-std3cmp-029.jpg",
+          "sha256": "672a30b79160cb19aefb5b378ad736330201eb326c453cf8a36f522f0a7a58ac"
+        }
+      ],
+      "source_evidence": "Dasyes rugosella p124 explicit old dead Cycas trunk emergence Okinawa.",
+      "beforeRaw": "note-nov26-source-0265-dead-cycas,species-0265,生態情報,沖縄で立ち枯れのソテツの幹から幼虫が得られている。,日本産蛾類標準図鑑3 p. 124,,\r\n",
+      "afterRaw": "note-nov26-source-0265-dead-cycas,species-0265,生態情報,沖縄で立ち枯れのソテツの幹から幼虫が得られている。,日本産蛾類標準図鑑3 p. 124,124,\r\n",
+      "original_line_index": 8233
+    },
+    {
+      "id": "note-1005460",
+      "before": {
+        "record_id": "note-1005460",
+        "insect_id": "species-4461",
+        "note_type": "出現時期",
+        "content": "成虫は、台湾で4月から11月に採集されており、ほぼ周年見られるようであるが、石垣島で12月に採集されたということは興味深い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1005460",
+        "insect_id": "species-4461",
+        "note_type": "出現時期",
+        "content": "成虫は、台湾で4月から11月に採集されており、ほぼ周年見られるようであるが、石垣島で12月に採集されたということは興味深い。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "322",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "322",
+      "images": [
+        {
+          "path": "/tmp/cI/p-107.jpg",
+          "sha256": "ec7264912bc5b7fb4e814850665890d451ddb82f82579b0dbd156aa56163e1ed"
+        }
+      ],
+      "source_evidence": "Same heading has conflicting July and December Ishigaki month statements. Only page confirmed, no month correction.",
+      "beforeRaw": "note-1005460,species-4461,出現時期,成虫は、台湾で4月から11月に採集されており、ほぼ周年見られるようであるが、石垣島で12月に採集されたということは興味深い。,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-1005460,species-4461,出現時期,成虫は、台湾で4月から11月に採集されており、ほぼ周年見られるようであるが、石垣島で12月に採集されたということは興味深い。,日本産蛾類標準図鑑1,322,\r\n",
+      "original_line_index": 6155
+    },
+    {
+      "id": "note-900189",
+      "before": {
+        "record_id": "note-900189",
+        "insect_id": "species-3451",
+        "note_type": "生態情報",
+        "content": "年2化。夏生は小型。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-900189",
+        "insect_id": "species-3451",
+        "note_type": "生態情報",
+        "content": "年2化。夏生は小型。",
+        "reference": "日本産蛾類標準図鑑1",
+        "page": "117",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "117",
+      "images": [
+        {
+          "path": "/tmp/cI/p-003.jpg",
+          "sha256": "2c8c6842134e2c3eecfb87755b9eda5fc903d6a38f22ea334147cac354afbad7"
+        }
+      ],
+      "source_evidence": "ヨスジシロカギバ heading, year2 generations, summer form small.",
+      "beforeRaw": "note-900189,species-3451,生態情報,年2化。夏生は小型。,日本産蛾類標準図鑑1,,\r\n",
+      "afterRaw": "note-900189,species-3451,生態情報,年2化。夏生は小型。,日本産蛾類標準図鑑1,117,\r\n",
+      "original_line_index": 1416
+    },
+    {
+      "id": "note-20260508-hostecology-092",
+      "before": {
+        "record_id": "note-20260508-hostecology-092",
+        "insect_id": "species-H556",
+        "note_type": "生態情報",
+        "content": "年1化。生態的な知見は少ない。",
+        "reference": "日本産ハムシ科生態覚書 (4)",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-20260508-hostecology-092",
+        "insect_id": "species-H556",
+        "note_type": "生態情報",
+        "content": "年1化。生態的な知見は少ない。",
+        "reference": "日本産ハムシ科生態覚書 (4)",
+        "page": "9–10",
+        "year": ""
+      },
+      "status": "source_scope_candidate",
+      "source_page": "9–10",
+      "images": [
+        {
+          "path": "/tmp/prey-ham4-11.jpg",
+          "sha256": "0a55f456179d12fd54b74bd2b3cf6a27cbaac8c1078a997732c595cf601fdef2"
+        },
+        {
+          "path": "/tmp/prey-ham4-12.jpg",
+          "sha256": "2f9bc90e1c77e56a5b1f4e809f89b09255fd6d2fed68573b23ef39acf5a6944b"
+        }
+      ],
+      "source_evidence": "Title Rhyparida sakishimensis old spelling, current H556 R. sakisimensis Yuasa1930 same nominal and vernacular, p10 continuation age 1 generation and limited ecology.",
+      "beforeRaw": "note-20260508-hostecology-092,species-H556,生態情報,年1化。生態的な知見は少ない。,日本産ハムシ科生態覚書 (4),,\r\n",
+      "afterRaw": "note-20260508-hostecology-092,species-H556,生態情報,年1化。生態的な知見は少ない。,日本産ハムシ科生態覚書 (4),9–10,\r\n",
+      "original_line_index": 6846
+    },
+    {
+      "id": "note-kamikiri-a-004-ecology",
+      "before": {
+        "record_id": "note-kamikiri-a-004-ecology",
+        "insect_id": "species-22458",
+        "note_type": "生態情報",
+        "content": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "356",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-a-004-ecology",
+        "insect_id": "species-22458",
+        "note_type": "生態情報",
+        "content": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。原典の寄主植物欄は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "356",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-183.jpg",
+          "sha256": "b3d0e83f6f8428af4931a95d925015c8c5ceac106b29f28227c1652b5b6a44a8"
+        }
+      ],
+      "source_page": "356",
+      "source_evidence": {
+        "record_id": "note-kamikiri-a-004-ecology",
+        "current": {
+          "record_id": "note-kamikiri-a-004-ecology",
+          "insect_id": "species-22458",
+          "note_type": "生態情報",
+          "content": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "356",
+          "year": "2007"
+        },
+        "source_images": [
+          "/tmp/atlas_a_longhorn/body-183.jpg"
+        ],
+        "page": "356",
+        "sha256": [
+          "b3d0e83f6f8428af4931a95d925015c8c5ceac106b29f28227c1652b5b6a44a8"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。原典の寄主植物欄は未知とされる。"
+      },
+      "source_ledger_sha256": "c3cbc17af8269d50e6dc09869e738e70a1c942734e78e304b3fca6f8279683b5",
+      "beforeRaw": "note-kamikiri-a-004-ecology,species-22458,生態情報,花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。寄主植物は未知とされる。,日本産カミキリムシ,356,2007\r\n",
+      "afterRaw": "note-kamikiri-a-004-ecology,species-22458,生態情報,花を訪れることもあるが、葉上に止まることが多い。蛹が土中から採集された例がある。室内ではユキノシタ科アスチルベ属のトリアシショウマや園芸種の葉裏への産卵と、孵化幼虫による根際から根茎中への食入が確認されている。原典の寄主植物欄は未知とされる。,日本産カミキリムシ,356,2007\r\n",
+      "original_line_index": 7355
+    },
+    {
+      "id": "note-kamikiri-a-011-ecology",
+      "before": {
+        "record_id": "note-kamikiri-a-011-ecology",
+        "insect_id": "species-22227",
+        "note_type": "生態情報",
+        "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "397",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-a-011-ecology",
+        "insect_id": "species-22227",
+        "note_type": "生態情報",
+        "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。原典の寄主植物欄は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "397",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+          "sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4"
+        }
+      ],
+      "source_page": "397",
+      "source_evidence": {
+        "id": "note-kamikiri-a-011-ecology",
+        "before": {
+          "record_id": "note-kamikiri-a-011-ecology",
+          "insect_id": "species-22227",
+          "note_type": "生態情報",
+          "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "397",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-a-011-ecology",
+          "insect_id": "species-22227",
+          "note_type": "生態情報",
+          "content": "ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。原典の寄主植物欄は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "397",
+          "year": "2007"
+        },
+        "source_image": "/tmp/atlas_a_longhorn/leptn-203.jpg",
+        "image_sha256": "98bfea9a8a341152b680b9db40d096120a4d8cfbe879116fc995b5b61bc644b4",
+        "source_page": "397",
+        "disposition": "candidate",
+        "reason": "シララカハナカミキリ、極東ロシア針葉樹の産卵記述、別の寄主植物欄が未知であると明確に限定。"
+      },
+      "source_ledger_sha256": "1fce4019e71e8db79bb2243154817438a502df270dc9f2812a92c11e25d49642",
+      "beforeRaw": "note-kamikiri-a-011-ecology,species-22227,生態情報,ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。寄主植物は未知とされる。,日本産カミキリムシ,397,2007\r\n",
+      "afterRaw": "note-kamikiri-a-011-ecology,species-22227,生態情報,ウド類やショウマ類の花に集まる。極東ロシアでは各種針葉樹に寄生し、雌はその枯死木や切り株の根や地際近くの幹に産卵する。原典の寄主植物欄は未知とされる。,日本産カミキリムシ,397,2007\r\n",
+      "original_line_index": 7369
+    },
+    {
+      "id": "note-batch-b-012-ecology",
+      "before": {
+        "record_id": "note-batch-b-012-ecology",
+        "insect_id": "species-21965",
+        "note_type": "生態情報",
+        "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。国内の確実な記録は石垣島のみとされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "501",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-batch-b-012-ecology",
+        "insect_id": "species-21965",
+        "note_type": "生態情報",
+        "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。同書では琉球の確実な記録は石垣島のみと思われるとしている。",
+        "reference": "日本産カミキリムシ",
+        "page": "501",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/clyt-255.jpg",
+          "sha256": "9f4ea4bc54013c61de4254d7450331cdc84d1d89eaca992563033ed7ce70096a"
+        }
+      ],
+      "source_page": "501",
+      "source_evidence": {
+        "id": "note-batch-b-012-ecology",
+        "before": {
+          "record_id": "note-batch-b-012-ecology",
+          "insect_id": "species-21965",
+          "note_type": "生態情報",
+          "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。国内の確実な記録は石垣島のみとされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "501",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-batch-b-012-ecology",
+          "insect_id": "species-21965",
+          "note_type": "生態情報",
+          "content": "国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。同書では琉球の確実な記録は石垣島のみと思われるとしている。",
+          "reference": "日本産カミキリムシ",
+          "page": "501",
+          "year": "2007"
+        },
+        "source_image": [
+          "/tmp/atlas_a_longhorn/clyt-255.jpg"
+        ],
+        "image_sha256": [
+          "9f4ea4bc54013c61de4254d7450331cdc84d1d89eaca992563033ed7ce70096a"
+        ],
+        "source_page": "501",
+        "disposition": "candidate",
+        "reason": "国内寄主未知、台湾広葉樹・花上伐採木上、原典の石垣島のみとの記載は推定であって断定でない。"
+      },
+      "source_ledger_sha256": "cd45eec9cbe54cc018b72b37284ea212561c7bf481b87c8be990a8ff87df3d24",
+      "beforeRaw": "note-batch-b-012-ecology,species-21965,生態情報,国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。国内の確実な記録は石垣島のみとされる。,日本産カミキリムシ,501,2007\r\n",
+      "afterRaw": "note-batch-b-012-ecology,species-21965,生態情報,国内の寄主植物は未知とされる。台湾では各種広葉樹を利用し、花上や伐採木上に多い。同書では琉球の確実な記録は石垣島のみと思われるとしている。,日本産カミキリムシ,501,2007\r\n",
+      "original_line_index": 7396
+    },
+    {
+      "id": "note-kamikiri-comprehensive-0220be4f0cef59",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+        "insect_id": "species-22411",
+        "note_type": "生態情報",
+        "content": "成虫は高標高地の花上に見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "364-367",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+        "insect_id": "species-22411",
+        "note_type": "生態情報",
+        "content": "針葉樹林帯に現れ、上部に針葉樹林帯がある地域ではブナ帯上部でも見られる。成虫は渓流沿いのオニシモツケ、ヤグルマソウ、シラネセンキュウなどの花上で普通に見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "364-367",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/leptn-188.jpg",
+          "sha256": "e104a6b32c986e1e9266cea300fce0e3e31d6ec46d15cb2e62ae70a6c36734bc"
+        }
+      ],
+      "source_page": "364-367",
+      "source_evidence": {
+        "id": "note-kamikiri-comprehensive-0220be4f0cef59",
+        "before": {
+          "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+          "insect_id": "species-22411",
+          "note_type": "生態情報",
+          "content": "成虫は高標高地の花上に見られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "364-367",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-comprehensive-0220be4f0cef59",
+          "insect_id": "species-22411",
+          "note_type": "生態情報",
+          "content": "針葉樹林帯に現れ、上部に針葉樹林帯がある地域ではブナ帯上部でも見られる。成虫は渓流沿いのオニシモツケ、ヤグルマソウ、シラネセンキュウなどの花上で普通に見られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "364-367",
+          "year": "2007"
+        },
+        "source_image": [
+          "/tmp/atlas_a_longhorn/leptn-188.jpg"
+        ],
+        "image_sha256": [
+          "e104a6b32c986e1e9266cea300fce0e3e31d6ec46d15cb2e62ae70a6c36734bc"
+        ],
+        "source_page": "364-367",
+        "disposition": "candidate",
+        "reason": "現行#22411基亜種 Pseudopidonia obscurior obscurior (A exact PR267確認)。原典p367同亜種見出しで針葉樹林帯および上部に針葉樹林帯ある地域のブナ帯上部、渓流沿いオニシモツケ等の花。数値/高標高一般化は原典にはなし。"
+      },
+      "source_ledger_sha256": "2a1c8c923e5cff7c87672625b1079bd0c78382059f62c893382ac6a398f7de9f",
+      "beforeRaw": "note-kamikiri-comprehensive-0220be4f0cef59,species-22411,生態情報,成虫は高標高地の花上に見られる。,日本産カミキリムシ,364-367,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-0220be4f0cef59,species-22411,生態情報,針葉樹林帯に現れ、上部に針葉樹林帯がある地域ではブナ帯上部でも見られる。成虫は渓流沿いのオニシモツケ、ヤグルマソウ、シラネセンキュウなどの花上で普通に見られる。,日本産カミキリムシ,364-367,2007\r\n",
+      "original_line_index": 7958
+    },
+    {
+      "id": "note-kamikiri-e-015-ecology",
+      "before": {
+        "record_id": "note-kamikiri-e-015-ecology",
+        "insect_id": "species-22074",
+        "note_type": "生態情報",
+        "content": "寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "460-461",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-e-015-ecology",
+        "insect_id": "species-22074",
+        "note_type": "生態情報",
+        "content": "寄主植物は未知。同書の刊行時点では、西表島カンピラの滝付近で採集された雄1個体が知られていた。",
+        "reference": "日本産カミキリムシ",
+        "page": "460-461",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-235.jpg",
+          "sha256": "6210450fe4f2203c8fe2bdfc265cc3c1e50030a75339a4efe9728765b0eacfc1"
+        }
+      ],
+      "source_page": "460–461",
+      "source_evidence": {
+        "id": "note-kamikiri-e-015-ecology",
+        "before": {
+          "record_id": "note-kamikiri-e-015-ecology",
+          "insect_id": "species-22074",
+          "note_type": "生態情報",
+          "content": "寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "460-461",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-e-015-ecology",
+          "insect_id": "species-22074",
+          "note_type": "生態情報",
+          "content": "寄主植物は未知。同書の刊行時点では、西表島カンピラの滝付近で採集された雄1個体が知られていた。",
+          "reference": "日本産カミキリムシ",
+          "page": "460-461",
+          "year": "2007"
+        },
+        "pinned_raw": {
+          "record_id": "note-kamikiri-e-015-ecology",
+          "insect_id": "species-22074",
+          "note_type": "生態情報",
+          "content": "寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。",
+          "reference": "日本産カミキリムシ",
+          "page": "460-461",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_image": "/tmp/atlas_a_longhorn/body-235.jpg",
+        "image_sha256": "6210450fe4f2203c8fe2bdfc265cc3c1e50030a75339a4efe9728765b0eacfc1",
+        "source_page": "460–461",
+        "disposition": "candidate",
+        "reason": "ノコギリヒメコバネカミキリ、原典当時の雄1個体であり現在までを主張しない。"
+      },
+      "source_ledger_sha256": "3a9af65ca9c37cd4b4dde2447316a93c59298d12f00f9e475ac222e1a35c0b42",
+      "beforeRaw": "note-kamikiri-e-015-ecology,species-22074,生態情報,寄主植物は未知。西表島カンピラの滝付近で採集された雄1個体のみが知られる。,日本産カミキリムシ,460-461,2007\r\n",
+      "afterRaw": "note-kamikiri-e-015-ecology,species-22074,生態情報,寄主植物は未知。同書の刊行時点では、西表島カンピラの滝付近で採集された雄1個体が知られていた。,日本産カミキリムシ,460-461,2007\r\n",
+      "original_line_index": 7511
+    },
+    {
+      "id": "note-SCOLYT-KABE-1959-172",
+      "before": {
+        "record_id": "note-SCOLYT-KABE-1959-172",
+        "insect_id": "species-SC295",
+        "note_type": "生態情報",
+        "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "194",
+        "year": "1959"
+      },
+      "after": {
+        "record_id": "note-SCOLYT-KABE-1959-172",
+        "insect_id": "species-SC295",
+        "note_type": "生態情報",
+        "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は母孔壁を多少食害するが、主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、共同孔内で蛹化し、成虫も共同孔内で越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "194",
+        "year": "1959"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-kabe52/left-p-109.jpg",
+          "sha256": "a8f931790a06cd91a2963e75cdabc799f82f68ce1f42e48c7b9ae753115572ca"
+        }
+      ],
+      "source_page": "194",
+      "source_evidence": {
+        "id": "note-SCOLYT-KABE-1959-172",
+        "before": {
+          "record_id": "note-SCOLYT-KABE-1959-172",
+          "insect_id": "species-SC295",
+          "note_type": "生態情報",
+          "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "194",
+          "year": "1959"
+        },
+        "after": {
+          "record_id": "note-SCOLYT-KABE-1959-172",
+          "insect_id": "species-SC295",
+          "note_type": "生態情報",
+          "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は母孔壁を多少食害するが、主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、共同孔内で蛹化し、成虫も共同孔内で越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "194",
+          "year": "1959"
+        },
+        "pinned_raw": {
+          "record_id": "note-SCOLYT-KABE-1959-172",
+          "insect_id": "species-SC295",
+          "note_type": "生態情報",
+          "content": "樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "194",
+          "year": "1959"
+        },
+        "pinned_equal": true,
+        "source_page": "194",
+        "source_image": [
+          "/tmp/prey-kabe52/left-p-109.jpg"
+        ],
+        "image_sha256": [
+          "a8f931790a06cd91a2963e75cdabc799f82f68ce1f42e48c7b9ae753115572ca"
+        ],
+        "disposition": "candidate",
+        "reason": "原典母孔壁を多少食害するが主食アンブロシア菌、共同孔内で蛹化。木質摂食の明示と実際の蛹化部位を復元"
+      },
+      "source_ledger_sha256": "d1288c463dd0eeb428f1a459819fbdd94fe01cce927067b039de9e1fb0fd66fd",
+      "beforeRaw": "note-SCOLYT-KABE-1959-172,species-SC295,生態情報,樹皮下と辺材表面に浅い共同孔を作り、幼虫は主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、成虫が共同孔内で越冬する。,加辺正明 (1959) 日本産キクイムシ類食痕図説,194,1959\r\n",
+      "afterRaw": "note-SCOLYT-KABE-1959-172,species-SC295,生態情報,樹皮下と辺材表面に浅い共同孔を作り、幼虫は母孔壁を多少食害するが、主に共同孔内のアンブロシア菌を摂食する。幼虫孔と蛹室を作らず、共同孔内で蛹化し、成虫も共同孔内で越冬する。,加辺正明 (1959) 日本産キクイムシ類食痕図説,194,1959\r\n",
+      "original_line_index": 7292
+    },
+    {
+      "id": "note-SCOLYT-KABE-1959-040",
+      "before": {
+        "record_id": "note-SCOLYT-KABE-1959-040",
+        "insect_id": "species-SC189",
+        "note_type": "生態情報",
+        "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "98",
+        "year": "1959"
+      },
+      "after": {
+        "record_id": "note-SCOLYT-KABE-1959-040",
+        "insect_id": "species-SC189",
+        "note_type": "生態情報",
+        "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は母孔壁から左右へ約1〜2 cm伸びた後、枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "98",
+        "year": "1959"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-kabe52/left-p-061.jpg",
+          "sha256": "f6b8f2fc1de197237131ef3b2be8cebc644d4b62a551f38fce91aeb8bb1693b3"
+        }
+      ],
+      "source_page": "98",
+      "source_evidence": {
+        "id": "note-SCOLYT-KABE-1959-040",
+        "before": {
+          "record_id": "note-SCOLYT-KABE-1959-040",
+          "insect_id": "species-SC189",
+          "note_type": "生態情報",
+          "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "98",
+          "year": "1959"
+        },
+        "after": {
+          "record_id": "note-SCOLYT-KABE-1959-040",
+          "insect_id": "species-SC189",
+          "note_type": "生態情報",
+          "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は母孔壁から左右へ約1〜2 cm伸びた後、枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "98",
+          "year": "1959"
+        },
+        "pinned_equal": true,
+        "pinned_raw": {
+          "record_id": "note-SCOLYT-KABE-1959-040",
+          "insect_id": "species-SC189",
+          "note_type": "生態情報",
+          "content": "枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "98",
+          "year": "1959"
+        },
+        "source_page": "98",
+        "source_image": [
+          "/tmp/prey-kabe52/left-p-061.jpg"
+        ],
+        "image_sha256": [
+          "f6b8f2fc1de197237131ef3b2be8cebc644d4b62a551f38fce91aeb8bb1693b3"
+        ],
+        "disposition": "candidate",
+        "reason": "原典幼虫孔は母孔壁左右に1–2cm伸びた後長軸方向に伸長。初期方向復元"
+      },
+      "source_ledger_sha256": "d8c77b5775c16ccc792ab66d586dae59ebe6c72405537c78aaf84501c715df61",
+      "beforeRaw": "note-SCOLYT-KABE-1959-040,species-SC189,生態情報,枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。,加辺正明 (1959) 日本産キクイムシ類食痕図説,98,1959\r\n",
+      "afterRaw": "note-SCOLYT-KABE-1959-040,species-SC189,生態情報,枝条部の樹皮下と辺材表面に複縦母孔を作り、幼虫孔は母孔壁から左右へ約1〜2 cm伸びた後、枝の長軸方向へ伸びる。成虫が樹皮下と辺材表面の短孔に集団して越冬する。,加辺正明 (1959) 日本産キクイムシ類食痕図説,98,1959\r\n",
+      "original_line_index": 7283
+    },
+    {
+      "id": "note-SCOLYT-KABE-1959-062",
+      "before": {
+        "record_id": "note-SCOLYT-KABE-1959-062",
+        "insect_id": "species-SC029",
+        "note_type": "生態情報",
+        "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "108",
+        "year": "1959"
+      },
+      "after": {
+        "record_id": "note-SCOLYT-KABE-1959-062",
+        "insect_id": "species-SC029",
+        "note_type": "生態情報",
+        "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。幼虫孔は基部で密着するが、約0.5 cm伸びると間隔が広がり、やや屈曲して放射状になるのが普通である。",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "page": "108",
+        "year": "1959"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/prey-kabe52/left-p-066.jpg",
+          "sha256": "2ff5f9a390ead0782440b692c2da0932c5e2444c079b8d7e2bac258053194e54"
+        }
+      ],
+      "source_page": "108",
+      "source_evidence": {
+        "id": "note-SCOLYT-KABE-1959-062",
+        "before": {
+          "record_id": "note-SCOLYT-KABE-1959-062",
+          "insect_id": "species-SC029",
+          "note_type": "生態情報",
+          "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "108",
+          "year": "1959"
+        },
+        "after": {
+          "record_id": "note-SCOLYT-KABE-1959-062",
+          "insect_id": "species-SC029",
+          "note_type": "生態情報",
+          "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。幼虫孔は基部で密着するが、約0.5 cm伸びると間隔が広がり、やや屈曲して放射状になるのが普通である。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "108",
+          "year": "1959"
+        },
+        "pinned_equal": true,
+        "pinned_raw": {
+          "record_id": "note-SCOLYT-KABE-1959-062",
+          "insect_id": "species-SC029",
+          "note_type": "生態情報",
+          "content": "枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。",
+          "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+          "page": "108",
+          "year": "1959"
+        },
+        "source_page": "108",
+        "source_image": [
+          "/tmp/prey-kabe52/left-p-066.jpg"
+        ],
+        "image_sha256": [
+          "2ff5f9a390ead0782440b692c2da0932c5e2444c079b8d7e2bac258053194e54"
+        ],
+        "disposition": "candidate",
+        "reason": "原典は枝長軸へ幼虫孔形成後、0.5cm伸長すると間隔粗・屈曲放射が普通。食痕同定形態を復元"
+      },
+      "source_ledger_sha256": "d8c77b5775c16ccc792ab66d586dae59ebe6c72405537c78aaf84501c715df61",
+      "beforeRaw": "note-SCOLYT-KABE-1959-062,species-SC029,生態情報,枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。,加辺正明 (1959) 日本産キクイムシ類食痕図説,108,1959\r\n",
+      "afterRaw": "note-SCOLYT-KABE-1959-062,species-SC029,生態情報,枝条の樹皮下に縦平母孔を作り、約16本の幼虫孔が枝の長軸方向へ伸びる。幼虫孔は基部で密着するが、約0.5 cm伸びると間隔が広がり、やや屈曲して放射状になるのが普通である。,加辺正明 (1959) 日本産キクイムシ類食痕図説,108,1959\r\n",
+      "original_line_index": 7286
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+        "insect_id": "species-22612",
+        "note_type": "生態情報",
+        "content": "細い枯枝や立木上部の枝の枯れた部分に見られる。寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "542",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+        "insect_id": "species-22612",
+        "note_type": "生態情報",
+        "content": "種全体の生態として、細い枯枝や立木上部の枝の枯れた部分に見られる。原典では基亜種の寄主植物は未知とされる。",
+        "reference": "日本産カミキリムシ",
+        "page": "542",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/apom-276.jpg",
+          "sha256": "7d16a212091e2b744d9aac9c80ece520d761483b6f06b389ed5045cbbded3853"
+        }
+      ],
+      "source_page": "542",
+      "source_evidence": {
+        "id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+        "before": {
+          "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+          "insect_id": "species-22612",
+          "note_type": "生態情報",
+          "content": "細い枯枝や立木上部の枝の枯れた部分に見られる。寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "542",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology",
+          "insect_id": "species-22612",
+          "note_type": "生態情報",
+          "content": "種全体の生態として、細い枯枝や立木上部の枝の枯れた部分に見られる。原典では基亜種の寄主植物は未知とされる。",
+          "reference": "日本産カミキリムシ",
+          "page": "542",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_page": "542",
+        "source_image": [
+          "/tmp/atlas_a_longhorn/apom-276.jpg"
+        ],
+        "image_sha256": [
+          "7d16a212091e2b744d9aac9c80ece520d761483b6f06b389ed5045cbbded3853"
+        ],
+        "disposition": "candidate",
+        "reason": "p542 細枝記述はSybra uenoi aggregate、基亜種は寄主未知と5–6月のみ。"
+      },
+      "source_ledger_sha256": "145dee2bb85584d8ff0494aece9d1dc00d4c829c0260495142d2f8a24379aaff",
+      "beforeRaw": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology,species-22612,生態情報,細い枯枝や立木上部の枝の枯れた部分に見られる。寄主植物は未知とされる。,日本産カミキリムシ,542,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-uenoi-uenoi-ecology,species-22612,生態情報,種全体の生態として、細い枯枝や立木上部の枝の枯れた部分に見られる。原典では基亜種の寄主植物は未知とされる。,日本産カミキリムシ,542,2007\r\n",
+      "original_line_index": 7435
+    },
+    {
+      "id": "note-kamikiri-comprehensive-dec50feb56344c",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "insect_id": "species-22777",
+        "note_type": "生態情報",
+        "content": "幼虫はマツ類の衰弱木・枯死木を食べ、成虫は夕方に活動する。",
+        "reference": "日本産カミキリムシ",
+        "page": "578-579",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "insect_id": "species-22777",
+        "note_type": "生態情報",
+        "content": "幼虫はマツ類の衰弱木や新鮮な枯死木の幹や太い枝を食べる。幼虫の穿孔だけではマツ類を枯死させないが、マツノザイセンチュウを媒介する。成虫は日中も活動するが、夕刻から夜間に動きが活発になる。",
+        "reference": "日本産カミキリムシ",
+        "page": "578-579",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/lamin-294.jpg",
+          "sha256": "81b38ff338b484ac95d29d6d8653ba3d913e21c8f036d6dfbd2fd14a3372eb08"
+        }
+      ],
+      "source_page": "578–579",
+      "source_evidence": {
+        "id": "note-kamikiri-comprehensive-dec50feb56344c",
+        "before": {
+          "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+          "insect_id": "species-22777",
+          "note_type": "生態情報",
+          "content": "幼虫はマツ類の衰弱木・枯死木を食べ、成虫は夕方に活動する。",
+          "reference": "日本産カミキリムシ",
+          "page": "578-579",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-comprehensive-dec50feb56344c",
+          "insect_id": "species-22777",
+          "note_type": "生態情報",
+          "content": "幼虫はマツ類の衰弱木や新鮮な枯死木の幹や太い枝を食べる。幼虫の穿孔だけではマツ類を枯死させないが、マツノザイセンチュウを媒介する。成虫は日中も活動するが、夕刻から夜間に動きが活発になる。",
+          "reference": "日本産カミキリムシ",
+          "page": "578-579",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_page": "578–579",
+        "source_image": [
+          "/tmp/atlas_a_longhorn/lamin-294.jpg"
+        ],
+        "image_sha256": [
+          "81b38ff338b484ac95d29d6d8653ba3d913e21c8f036d6dfbd2fd14a3372eb08"
+        ],
+        "disposition": "candidate",
+        "reason": "p579 M. alternatus endai 原典種別寄主部位・二次性穿孔と線虫媒介の区別、昼間活動を復元。"
+      },
+      "source_ledger_sha256": "145dee2bb85584d8ff0494aece9d1dc00d4c829c0260495142d2f8a24379aaff",
+      "beforeRaw": "note-kamikiri-comprehensive-dec50feb56344c,species-22777,生態情報,幼虫はマツ類の衰弱木・枯死木を食べ、成虫は夕方に活動する。,日本産カミキリムシ,578-579,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-dec50feb56344c,species-22777,生態情報,幼虫はマツ類の衰弱木や新鮮な枯死木の幹や太い枝を食べる。幼虫の穿孔だけではマツ類を枯死させないが、マツノザイセンチュウを媒介する。成虫は日中も活動するが、夕刻から夜間に動きが活発になる。,日本産カミキリムシ,578-579,2007\r\n",
+      "original_line_index": 8006
+    },
+    {
+      "id": "note-kamikiri-unresolved-062",
+      "before": {
+        "record_id": "note-kamikiri-unresolved-062",
+        "insect_id": "species-22554",
+        "note_type": "生態情報",
+        "content": "山地に局所的に分布する傾向があるが、産地では少なくない。",
+        "reference": "日本産カミキリムシ",
+        "page": "554-555",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-unresolved-062",
+        "insect_id": "species-22554",
+        "note_type": "生態情報",
+        "content": "山地に分布し、関東地方の一部地域では低標高地にも見られる。分布は局所的な傾向があるが、産地では少なくない。",
+        "reference": "日本産カミキリムシ",
+        "page": "554-555",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/body-282.jpg",
+          "sha256": "693f91e4912dead35938e4486271796a6cf21446c1125cfbcca19be5e8713c51"
+        }
+      ],
+      "source_page": "554",
+      "source_evidence": {
+        "id": "note-kamikiri-unresolved-062",
+        "before": {
+          "record_id": "note-kamikiri-unresolved-062",
+          "insect_id": "species-22554",
+          "note_type": "生態情報",
+          "content": "山地に局所的に分布する傾向があるが、産地では少なくない。",
+          "reference": "日本産カミキリムシ",
+          "page": "554-555",
+          "year": "2007"
+        },
+        "after": {
+          "record_id": "note-kamikiri-unresolved-062",
+          "insect_id": "species-22554",
+          "note_type": "生態情報",
+          "content": "山地に分布し、関東地方の一部地域では低標高地にも見られる。分布は局所的な傾向があるが、産地では少なくない。",
+          "reference": "日本産カミキリムシ",
+          "page": "554-555",
+          "year": "2007"
+        },
+        "pinned_equal": true,
+        "source_page": "554",
+        "source_image": [
+          "/tmp/atlas_a_longhorn/body-282.jpg"
+        ],
+        "image_sha256": [
+          "693f91e4912dead35938e4486271796a6cf21446c1125cfbcca19be5e8713c51"
+        ],
+        "disposition": "candidate",
+        "reason": "同一種原画像分布・成虫出現時期・訪花・寄主未知を確認。unresolved062は低標高地例外明示。"
+      },
+      "source_ledger_sha256": "55df75a9b3b4305db0522e4463fc15281e6fd6504f12a0297e3c72b529f0c27d",
+      "beforeRaw": "note-kamikiri-unresolved-062,species-22554,生態情報,山地に局所的に分布する傾向があるが、産地では少なくない。,日本産カミキリムシ,554-555,2007\r\n",
+      "afterRaw": "note-kamikiri-unresolved-062,species-22554,生態情報,山地に分布し、関東地方の一部地域では低標高地にも見られる。分布は局所的な傾向があるが、産地では少なくない。,日本産カミキリムシ,554-555,2007\r\n",
+      "original_line_index": 7324
+    },
+    {
+      "id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+        "insect_id": "species-22767",
+        "note_type": "生態情報",
+        "content": "成虫はミカン畑で後食しているものが多い。",
+        "reference": "日本産カミキリムシ",
+        "page": "584",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+        "insect_id": "species-22767",
+        "note_type": "生態情報",
+        "content": "成虫はミカン畑で後食しているものが多いが、原典ではミカンに羽化脱出孔は認められず、生け垣のイスノキで加害例が確認されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "584",
+        "year": "2007"
+      },
+      "status": "source_scope_candidate",
+      "images": [
+        {
+          "path": "/tmp/atlas_a_longhorn/lamin-297.jpg",
+          "sha256": "3e09bd80e01fb555368bb76fe80faf7001720c17e1f42cabf818d1aad3ef1001"
+        }
+      ],
+      "source_page": "584",
+      "source_evidence": {
+        "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+        "baseline": {
+          "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+          "insect_id": "species-22767",
+          "note_type": "生態情報",
+          "content": "成虫はミカン畑で後食しているものが多い。",
+          "reference": "日本産カミキリムシ",
+          "page": "584",
+          "year": "2007"
+        },
+        "latest_pinned": {
+          "record_id": "note-kamikiri-comprehensive-7d8a4f2019f194",
+          "insect_id": "species-22767",
+          "note_type": "生態情報",
+          "content": "成虫はミカン畑で後食しているものが多い。",
+          "reference": "日本産カミキリムシ",
+          "page": "584",
+          "year": "2007"
+        },
+        "source_images": [
+          "/tmp/atlas_a_longhorn/lamin-297.jpg"
+        ],
+        "page": "584",
+        "sha256": [
+          "3e09bd80e01fb555368bb76fe80faf7001720c17e1f42cabf818d1aad3ef1001"
+        ],
+        "disposition": "source_scope_candidate",
+        "after": "成虫はミカン畑で後食しているものが多いが、原典ではミカンに羽化脱出孔は認められず、生け垣のイスノキで加害例が確認されている。"
+      },
+      "source_ledger_sha256": "3f625b75a62f271340c82c6cbbc20db7e81e7fafea4eb98fe3aa2fda4773501f",
+      "beforeRaw": "note-kamikiri-comprehensive-7d8a4f2019f194,species-22767,生態情報,成虫はミカン畑で後食しているものが多い。,日本産カミキリムシ,584,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-7d8a4f2019f194,species-22767,生態情報,成虫はミカン畑で後食しているものが多いが、原典ではミカンに羽化脱出孔は認められず、生け垣のイスノキで加害例が確認されている。,日本産カミキリムシ,584,2007\r\n",
+      "original_line_index": 8002
+    }
+  ],
+  "retained": []
+}
