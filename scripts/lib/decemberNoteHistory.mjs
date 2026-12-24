@@ -436,17 +436,23 @@ export function notesBeforeSupplement(notes) {
 // may be mistaken for an old replayable snapshot.
 const longhornPageLedgers = [
   ['longhorn-page-batch1-original-2026-12-24.json', 'af990d9f2b055e7ee40b78dfeff8c0d6dfa22d225ddb5bca84ea78ee2f8faa78', 108],
+  ['longhorn-page-batch2-original-2026-12-24.json', 'b2087e6964cf9beadc72d7bc36278580f114d91ea423181613c9fe6bc056eb1c', 108],
 ];
 function restoreLonghornPageHistory(notes) {
   const approved = [];
   let restored = new Map(notes);
+  let laterPublication = false;
   for (const [name, digest, count] of [...longhornPageLedgers].reverse()) {
     const raw = fs.readFileSync(new URL('../../data/source_audits/' + name, import.meta.url));
     assert.equal(sha(raw), digest, 'Longhorn page ledger changed');
     const { rows: changes } = JSON.parse(raw);
     assert.equal(changes.length, count);
     assert.equal(new Set(changes.map(x=>x.before.record_id)).size,count);
-    if (!changes.some(({after}) => encode(restored.get(after.record_id) || {}) === encode(after))) continue;
+    if (!changes.some(({after}) => encode(restored.get(after.record_id) || {}) === encode(after))) {
+      assert.ok(!laterPublication, 'Longhorn page successor sequence mismatch: ' + name);
+      continue;
+    }
+    laterPublication = true;
     for (const {before, after, changedFields} of changes) {
       const id = before.record_id;
       assert.deepEqual(changedFields, ['page'], id);
