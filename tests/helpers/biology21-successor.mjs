@@ -1,3 +1,4 @@
+import {projectHagapteryx10PriorCsv} from './hagapteryx10-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -18,7 +19,7 @@ function projectRaw(input,table){
  for(const v of f.inserted){assert.equal(text.split(v.raw).length,2);text=text.replace(v.raw,'')}
  assert.equal(sha(text),f.before_sha256);return Buffer.from(text);
 }
-export const projectBiologyHostRaw=input=>projectRaw(input,'hostplants').toString('utf8');
+export const projectBiologyHostRaw=input=>projectRaw(projectHagapteryx10PriorCsv(input),'hostplants').toString('utf8');
 export const projectBiologyNotesRaw=input=>projectRaw(input,'general_notes');
 export const projectBiologyHostMap=input=>projectMap(input,'hostplants');
 export const projectBiologyNotesMap=input=>projectMap(input,'general_notes');

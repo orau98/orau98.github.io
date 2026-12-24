@@ -1,0 +1,304 @@
+{
+  "scope": "Ten exact false adjacent H.kishidai source rows archived; correct H.admirabilis same-source raw retained, no unique evidence lost.",
+  "before_host_csv_sha256": "b5c3334cb798c68cbf7f65e5395829f2aad4d2ae9e0106707774476d7b07836c",
+  "after_host_csv_sha256": "ba016b944215575ffca99342bddaded711d7e36b09868683801836a3a69165f9",
+  "before_count": 22057,
+  "after_count": 22047,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-900986",
+        "insect_id": "species-4662",
+        "plant_name": "ヤシャブシ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900986,species-4662,ヤシャブシ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6987,
+      "successor_id": "hostplant-002462",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900987",
+        "insect_id": "species-4662",
+        "plant_name": "ハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900987,species-4662,ハンノキ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6988,
+      "successor_id": "hostplant-002463",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900988",
+        "insect_id": "species-4662",
+        "plant_name": "ヤマハンノキ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900988,species-4662,ヤマハンノキ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6989,
+      "successor_id": "hostplant-002464",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900989",
+        "insect_id": "species-4662",
+        "plant_name": "クマシデ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900989,species-4662,クマシデ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6990,
+      "successor_id": "hostplant-002465",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900990",
+        "insect_id": "species-4662",
+        "plant_name": "サワシバ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900990,species-4662,サワシバ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6991,
+      "successor_id": "hostplant-002466",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900991",
+        "insect_id": "species-4662",
+        "plant_name": "ミズメ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900991,species-4662,ミズメ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6992,
+      "successor_id": "hostplant-002467",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900992",
+        "insect_id": "species-4662",
+        "plant_name": "ハシバミ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900992,species-4662,ハシバミ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6993,
+      "successor_id": "hostplant-002468",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900993",
+        "insect_id": "species-4662",
+        "plant_name": "ツノハシバミ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900993,species-4662,ツノハシバミ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6994,
+      "successor_id": "hostplant-002469",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900994",
+        "insect_id": "species-4662",
+        "plant_name": "アサダ",
+        "plant_family": "カバノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900994,species-4662,アサダ,カバノキ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6995,
+      "successor_id": "hostplant-002470",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    },
+    {
+      "retired": {
+        "record_id": "hostplant-900995",
+        "insect_id": "species-4662",
+        "plant_name": "シナノキ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "original_text": "hostplant-900995,species-4662,シナノキ,アオイ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 6996,
+      "successor_id": "hostplant-002474",
+      "reason": "Standard II printed p123 explicitly lists this host in Hagapteryx admirabilis before the H. kishidai heading; printed p124 H. kishidai explicitly host unknown. Existing correct same-source raw row has all non-identity fields exactly identical."
+    }
+  ],
+  "changed": [],
+  "retained": [
+    {
+      "record_id": "hostplant-002462",
+      "insect_id": "species-4661",
+      "plant_name": "ヤシャブシ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002463",
+      "insect_id": "species-4661",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002464",
+      "insect_id": "species-4661",
+      "plant_name": "ヤマハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002465",
+      "insect_id": "species-4661",
+      "plant_name": "クマシデ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002466",
+      "insect_id": "species-4661",
+      "plant_name": "サワシバ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002467",
+      "insect_id": "species-4661",
+      "plant_name": "ミズメ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002468",
+      "insect_id": "species-4661",
+      "plant_name": "ハシバミ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002469",
+      "insect_id": "species-4661",
+      "plant_name": "ツノハシバミ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002470",
+      "insect_id": "species-4661",
+      "plant_name": "アサダ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002474",
+      "insect_id": "species-4661",
+      "plant_name": "シナノキ",
+      "plant_family": "アオイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    }
+  ],
+  "source_images": [
+    {
+      "image": "/tmp/cII/003.jpg",
+      "sha256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "page": 123
+    },
+    {
+      "image": "/tmp/cII/004.jpg",
+      "sha256": "abbd74d02a95e13109496a53d98caa17250fbb3e9a50b071c6e0f0a4c70792af",
+      "page": 124
+    }
+  ]
+}

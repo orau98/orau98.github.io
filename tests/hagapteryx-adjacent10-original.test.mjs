@@ -1,0 +1,8 @@
+import fs from 'node:fs';import test from 'node:test';import assert from 'node:assert/strict';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import{hagapteryx10Fixture as f,projectHagapteryx10PriorCsv}from './helpers/hagapteryx10-successor.mjs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
+test('ten false adjacent host links from standard II pp123–124 are archived, exact correct species source rows retained',()=>{
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const all=rows(raw),prior=rows(projectHagapteryx10PriorCsv(raw)),M=new Map(all.map(z=>[z.record_id,z])),P=new Map(prior.map(z=>[z.record_id,z]));
+ assert.equal(all.length,f.after_count);assert.equal(prior.length,f.before_count);assert.equal(f.archived.length,10);const removed=new Set(f.archived.map(z=>z.retired.record_id));assert.deepEqual(all,prior.filter(z=>!removed.has(z.record_id)));
+ for(const z of f.archived){assert(!M.has(z.retired.record_id));assert.deepEqual(P.get(z.retired.record_id),z.retired);assert.deepEqual(M.get(z.successor_id),f.retained.find(x=>x.record_id===z.successor_id));assert.equal(z.retired.insect_id,'species-4662');assert.equal(M.get(z.successor_id).insect_id,'species-4661');for(const [k,v]of Object.entries(z.retired))if(!['record_id','insect_id'].includes(k))assert.equal(M.get(z.successor_id)[k],v);assert.throws(()=>projectHagapteryx10PriorCsv(raw+z.original_text));}
+ assert.equal(all.filter(z=>z.insect_id==='species-4662').length,0);assert.equal(all.filter(z=>z.insect_id==='species-4661').length,15); // no deletion of other source or independently held rows
+});
