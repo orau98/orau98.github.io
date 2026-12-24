@@ -1,0 +1,71 @@
+{
+  "original": {
+    "new_note": {
+      "record_id": "note-arakaki-yoshiyasu1988-dipha2753-20261224",
+      "insect_id": "species-2753",
+      "note_type": "生態情報",
+      "content": "1986年7月、沖縄県那覇市首里のサトウキビ葉上で Ceratovacuna lanigera を摂食する幼虫が多数採集され、同年11月には同地のホウライチク上で Pseudoregma bambucicola を摂食する幼虫も確認された。著者らは両型を飼育し、交配・形態・生物学的検討から同種と判断した。サトウキビとホウライチクはアブラムシの寄主植物であり、このガの食草を示す記録ではない。",
+      "reference": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+      "page": "234-235",
+      "year": "1988"
+    },
+    "source": {
+      "key": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+      "type": "article",
+      "title": "Notes on Biology, Taxonomy and Distribution of the Aphidophagous Pyralid, Dipha aphidivora (MEYRICK) comb. nov. (Lepidoptera: Pyralidae)",
+      "authors": [
+        "Norio Arakaki",
+        "Yutaka Yoshiyasu"
+      ],
+      "year": "1988",
+      "journal": "Applied Entomology and Zoology",
+      "volume": "23",
+      "issue": "3",
+      "pages": "234-244",
+      "doi": "10.1303/aez.23.234",
+      "url": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_article",
+      "pageLinks": {
+        "pp. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1",
+        "p. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1"
+      }
+    },
+    "source_images": [
+      {
+        "path": "/tmp/atlas07d/Dipha2753/p-01.jpg",
+        "sha256": "cdbe2de89add8a6b487104aed2ddcd3352ce617ddec6a0c88e6757007642938c",
+        "page": 234
+      },
+      {
+        "path": "/tmp/atlas07d/Dipha2753/p-02.jpg",
+        "sha256": "af815e0f0c48b66d05b031bd7d29c68249b627b3d213a67b9ff1b8ed9189374a",
+        "page": 235
+      }
+    ],
+    "existing_hosts": [],
+    "existing_notes": []
+  },
+  "tables": {
+    "hostplants": {
+      "changed": [],
+      "inserted": []
+    },
+    "general_notes": {
+      "changed": [],
+      "inserted": [
+        {
+          "source": "Dipha2753",
+          "record": {
+            "record_id": "note-arakaki-yoshiyasu1988-dipha2753-20261224",
+            "insect_id": "species-2753",
+            "note_type": "生態情報",
+            "content": "1986年7月、沖縄県那覇市首里のサトウキビ葉上で Ceratovacuna lanigera を摂食する幼虫が多数採集され、同年11月には同地のホウライチク上で Pseudoregma bambucicola を摂食する幼虫も確認された。著者らは両型を飼育し、交配・形態・生物学的検討から同種と判断した。サトウキビとホウライチクはアブラムシの寄主植物であり、このガの食草を示す記録ではない。",
+            "reference": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+            "page": "234-235",
+            "year": "1988"
+          },
+          "raw": "note-arakaki-yoshiyasu1988-dipha2753-20261224,species-2753,生態情報,1986年7月、沖縄県那覇市首里のサトウキビ葉上で Ceratovacuna lanigera を摂食する幼虫が多数採集され、同年11月には同地のホウライチク上で Pseudoregma bambucicola を摂食する幼虫も確認された。著者らは両型を飼育し、交配・形態・生物学的検討から同種と判断した。サトウキビとホウライチクはアブラムシの寄主植物であり、このガの食草を示す記録ではない。,arakaki-yoshiyasu-1988-dipha-aphidivora,234-235,1988\r\n"
+        }
+      ]
+    }
+  }
+}

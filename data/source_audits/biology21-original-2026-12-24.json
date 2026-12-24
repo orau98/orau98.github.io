@@ -1,0 +1,1872 @@
+{
+  "scope": "21 exact individually sourced biology row actions; all old records preserved, no unsupported role or taxon inference.",
+  "individual_sources": {
+    "Bup119": {
+      "scope": "Dicerca tibialis Lewis 1893 p119; exact explicit larval feeding モミ・スギ・ツガ 枯れ木, adult overwinter beneath スギ・ヒノキ・モミ bark; generic host list モミ・ヒノキ・ツガ; retain generic source role ヒノキ, clarify stage and evidence limitation, new スギ explicit larval food without inferred collection condition.",
+      "before": [
+        {
+          "record_id": "hostplant-004495",
+          "insect_id": "species-10024",
+          "plant_name": "モミ",
+          "plant_family": "マツ科",
+          "observation_type": "",
+          "plant_part": "枯れ木",
+          "life_stage": "幼虫",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+        },
+        {
+          "record_id": "hostplant-004496",
+          "insect_id": "species-10024",
+          "plant_name": "ヒノキ",
+          "plant_family": "ヒノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-004497",
+          "insect_id": "species-10024",
+          "plant_name": "ツガ",
+          "plant_family": "マツ科",
+          "observation_type": "",
+          "plant_part": "枯れ木",
+          "life_stage": "幼虫",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+        }
+      ],
+      "changed": [
+        {
+          "before": {
+            "record_id": "hostplant-004496",
+            "insect_id": "species-10024",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-004496",
+            "insect_id": "species-10024",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑 p. 119",
+            "notes": "原典の寄主植物欄にヒノキとあるが、幼虫食害の記述はモミ・スギ・ツガの枯れ木 / ヒノキ樹皮下は成虫の越冬場所と明記される / ヒノキの幼虫摂食は原典から確認できない"
+          }
+        }
+      ],
+      "insert": {
+        "record_id": "host-bup119-dicerca-sugi-20261224",
+        "insect_id": "species-10024",
+        "plant_name": "スギ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "",
+        "plant_part": "枯れ木",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑 p. 119",
+        "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+      },
+      "source": {
+        "path": "/tmp/atlas07_c/tama-06.jpg",
+        "sha256": "53acf19f5717d21a897cf042812fd61fc5aa7be99a745567b850a232dc7eddb0",
+        "page": "119"
+      },
+      "plant_profile_id": "plant-profile-000031",
+      "plant_profile_sci": "Cryptomeria japonica var. japonica",
+      "note_changes": [
+        {
+          "before": {
+            "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "insect_id": "species-10024",
+            "note_type": "生態情報",
+            "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "insect_id": "species-10024",
+            "note_type": "生態情報",
+            "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "119",
+            "year": ""
+          }
+        },
+        {
+          "before": {
+            "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+            "insect_id": "species-10024",
+            "note_type": "出現時期",
+            "content": "晩夏に羽化、越冬後再活動",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+            "insect_id": "species-10024",
+            "note_type": "出現時期",
+            "content": "晩夏に羽化、越冬後再活動",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "119",
+            "year": ""
+          }
+        }
+      ]
+    },
+    "Bup142": {
+      "scope": "Agrilus nipponigena Obenberger, 1935 p142 Plate 34 no.97, female voucher emergence from トキワガキ in Mie, exact original; not direct feeding stage or plant part or rearing method. Preserve general カキ and マメガキ same source rows.",
+      "before": [
+        {
+          "record_id": "hostplant-004625",
+          "insect_id": "species-10096",
+          "plant_name": "カキ",
+          "plant_family": "カキノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-004626",
+          "insect_id": "species-10096",
+          "plant_name": "マメガキ",
+          "plant_family": "カキノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": ""
+        }
+      ],
+      "insert": {
+        "record_id": "host-bup142-agrilus-nipponigena-tokiwagaki-20261224",
+        "insect_id": "species-10096",
+        "plant_name": "トキワガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑 p. 142",
+        "notes": "三重県紀和町木津呂で2002年5月20〜28日にトキワガキから羽化脱出した雌標本（秋田勝己採集）の記録"
+      },
+      "source": {
+        "path": "/tmp/atlas07_c/tama-18.jpg",
+        "sha256": "75cd8c0ed91a1568ffea0510d29f7d54e88bdc68b0cdbd9a8c093b580c2002fa",
+        "page": "142"
+      },
+      "plant_profile_id": "plant-profile-003197",
+      "plant_profile_sci": "Diospyros morrisiana"
+    },
+    "Primary2368_2411": {
+      "records": [
+        {
+          "record_id": "host-komai1979-2368-prunus-salicina-20261224",
+          "insect_id": "species-2368",
+          "plant_name": "スモモ",
+          "plant_family": "バラ科",
+          "observation_type": "文献（国内・明記）",
+          "plant_part": "果実",
+          "life_stage": "幼虫",
+          "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+          "notes": "岩手県区界産のスモモ果実から1974年8月17日にホロタイプ雄が羽化。幼虫は摂食した果実の表面直下で営繭するとの観察。"
+        },
+        {
+          "record_id": "host-komai1979-2368-chaenomeles-speciosa-20261224",
+          "insect_id": "species-2368",
+          "plant_name": "ボケ",
+          "plant_family": "バラ科",
+          "observation_type": "文献（国内・明記）",
+          "plant_part": "果実",
+          "life_stage": "幼虫",
+          "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+          "notes": "福島県会津田島産のボケ果実から1976年4月18日、21日にパラタイプ雌2頭が羽化。幼虫は摂食した果実の表面直下で営繭するとの観察。"
+        },
+        {
+          "record_id": "host-fujimura-oku1985-2411-sophora-flavescens-20261224",
+          "insect_id": "species-2411",
+          "plant_name": "クララ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "種子（莢内）",
+          "life_stage": "幼虫",
+          "reference": "fujimura-oku-1985-sophora-podborer p. 80-82",
+          "notes": "青森県鰺ヶ沢町および岩手県盛岡市でクララの莢内に幼虫を確認。1980年9月13日に青森県鰺ヶ沢町で被害莢採集。幼虫は莢内の子実を次々と貫通して摂食する。著者らが確認した被害は莢のみ。"
+        }
+      ],
+      "sources": [
+        {
+          "key": "komai-1979-grapholita-dimorpha",
+          "type": "article",
+          "title": "A New Species of the Genus Grapholita TREITSCHKE from Japan Allied to the Oriental Fruit Moth, Grapholita molesta (BUSCK) (Lepidoptera : Tortricidae)",
+          "authors": [
+            "Fumio Komai"
+          ],
+          "year": "1979",
+          "journal": "Applied Entomology and Zoology",
+          "volume": "14",
+          "issue": "2",
+          "pages": "133-136",
+          "doi": "10.1303/aez.14.133",
+          "url": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_article",
+          "pageLinks": {
+            "p. 134-135": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_pdf#page=2"
+          }
+        },
+        {
+          "key": "fujimura-oku-1985-sophora-podborer",
+          "type": "article",
+          "title": "クララのシンクイガについて",
+          "authors": [
+            "藤村 建彦",
+            "奥 俊夫"
+          ],
+          "year": "1985",
+          "journal": "日本応用動物昆虫学会誌",
+          "volume": "29",
+          "issue": "1",
+          "pages": "80-82",
+          "doi": "10.1303/jjaez.29.80",
+          "url": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_article/-char/ja",
+          "pageLinks": {
+            "p. 80-82": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_pdf#page=1"
+          }
+        }
+      ],
+      "source_images": [
+        {
+          "path": "/tmp/atlas_A_grapholitini/dim-1.jpg",
+          "sha256": "4eee88a2eafff340599fc1144398df432f6d1417416338169938c7102ba84608",
+          "page": 133
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/dim-2.jpg",
+          "sha256": "75785cf81d4ce882340cf9e9bddb17aa48e0a01572b2ae3c0c6a04ba902414a4",
+          "page": 134
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/dim-3.jpg",
+          "sha256": "c0d210de77d359baf50931055d43f63a41814ffc4e4871bb310668697aab889c",
+          "page": 135
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/ful80-1.jpg",
+          "sha256": "ebadc2bffacc3be2e126193963d2ec7d4518d7f827c571a6920fcfcb664cc80c",
+          "page": 80
+        },
+        {
+          "path": "/tmp/atlas_A_grapholitini/ful80-3.jpg",
+          "sha256": "07b45f05ec54b96dfd13e2b885ab3a1c7d4ff482c413264faa1791d7ac1b1f2d",
+          "page": 82
+        }
+      ],
+      "profiles": [
+        "plant-profile-002264",
+        "plant-profile-002238",
+        "plant-profile-001949"
+      ],
+      "current_host_rows": [],
+      "current_general_notes": []
+    },
+    "FVM4": {
+      "existing_hosts": [
+        {
+          "record_id": "hostplant-902899",
+          "insect_id": "species-3234",
+          "plant_name": "ツワブキ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-902900",
+          "insect_id": "species-3234",
+          "plant_name": "アメリカセンダングサ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903249",
+          "insect_id": "species-3400",
+          "plant_name": "ヒメジョオン",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903250",
+          "insect_id": "species-3400",
+          "plant_name": "コスモス",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903251",
+          "insect_id": "species-3400",
+          "plant_name": "ヒヨドリバナ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903252",
+          "insect_id": "species-3400",
+          "plant_name": "オトコエシ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903253",
+          "insect_id": "species-3400",
+          "plant_name": "ヘクソカズラ",
+          "plant_family": "アカネ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903254",
+          "insect_id": "species-3400",
+          "plant_name": "オカトラノオ",
+          "plant_family": "サクラソウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903255",
+          "insect_id": "species-3400",
+          "plant_name": "オオマツヨイグサ",
+          "plant_family": "アカバナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903256",
+          "insect_id": "species-3400",
+          "plant_name": "クララ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903257",
+          "insect_id": "species-3400",
+          "plant_name": "クズ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903258",
+          "insect_id": "species-3400",
+          "plant_name": "イタドリ",
+          "plant_family": "タデ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903259",
+          "insect_id": "species-3400",
+          "plant_name": "クサギ",
+          "plant_family": "シソ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903260",
+          "insect_id": "species-3400",
+          "plant_name": "トウネズミモチ",
+          "plant_family": "モクセイ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903261",
+          "insect_id": "species-3400",
+          "plant_name": "リョウブ",
+          "plant_family": "リョウブ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903262",
+          "insect_id": "species-3400",
+          "plant_name": "イヌザンショウ",
+          "plant_family": "ミカン科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903263",
+          "insect_id": "species-3400",
+          "plant_name": "アカメガシワ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903264",
+          "insect_id": "species-3400",
+          "plant_name": "フジ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903265",
+          "insect_id": "species-3400",
+          "plant_name": "ネムノキ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903266",
+          "insect_id": "species-3400",
+          "plant_name": "ウツギ",
+          "plant_family": "アジサイ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903267",
+          "insect_id": "species-3400",
+          "plant_name": "クリ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903282",
+          "insect_id": "species-3122",
+          "plant_name": "ガガイモ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903283",
+          "insect_id": "species-3122",
+          "plant_name": "イボタノキ",
+          "plant_family": "モクセイ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903284",
+          "insect_id": "species-3122",
+          "plant_name": "エゴノキ",
+          "plant_family": "エゴノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903285",
+          "insect_id": "species-3122",
+          "plant_name": "リョウブ",
+          "plant_family": "リョウブ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903286",
+          "insect_id": "species-3122",
+          "plant_name": "フジ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903347",
+          "insect_id": "species-3062",
+          "plant_name": "リョウブ",
+          "plant_family": "リョウブ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-903348",
+          "insect_id": "species-3062",
+          "plant_name": "クリ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-society-journals-20261124-010",
+          "insect_id": "species-3400",
+          "plant_name": "ノブドウ",
+          "plant_family": "ブドウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "tentomushi-okamoto-foodplants-1995 p. 20",
+          "notes": "兵庫県高砂で採集 / 飼育した成虫は1963年7月27日に羽化"
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-017",
+          "insect_id": "species-3234",
+          "plant_name": "アカメガシワ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-015",
+          "insect_id": "species-3234",
+          "plant_name": "イタドリ",
+          "plant_family": "タデ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-011",
+          "insect_id": "species-3234",
+          "plant_name": "オオマツヨイグサ",
+          "plant_family": "アカバナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-008",
+          "insect_id": "species-3234",
+          "plant_name": "オトコエシ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-002",
+          "insect_id": "species-3234",
+          "plant_name": "カントウヨメナ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-010",
+          "insect_id": "species-3234",
+          "plant_name": "ガガイモ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-003",
+          "insect_id": "species-3234",
+          "plant_name": "コスモス",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-005",
+          "insect_id": "species-3234",
+          "plant_name": "サワヒヨドリ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-004",
+          "insect_id": "species-3234",
+          "plant_name": "セイタカアワダチソウ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-014",
+          "insect_id": "species-3234",
+          "plant_name": "センニンソウ",
+          "plant_family": "キンポウゲ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-007",
+          "insect_id": "species-3234",
+          "plant_name": "ツリガネニンジン",
+          "plant_family": "キキョウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-001",
+          "insect_id": "species-3234",
+          "plant_name": "ヒメジョオン",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-006",
+          "insect_id": "species-3234",
+          "plant_name": "ヒヨドリバナ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-009",
+          "insect_id": "species-3234",
+          "plant_name": "ヘクソカズラ",
+          "plant_family": "アカネ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-013",
+          "insect_id": "species-3234",
+          "plant_name": "ボタンヅル",
+          "plant_family": "キンポウゲ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-012",
+          "insect_id": "species-3234",
+          "plant_name": "マルバハギ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "host-flower-2008-no049-auditD-016",
+          "insect_id": "species-3234",
+          "plant_name": "リョウブ",
+          "plant_family": "リョウブ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        }
+      ],
+      "existing_notes": [],
+      "new_hosts": [
+        {
+          "record_id": "host-fvm2008-3234-inubiwa-fruit-20261224",
+          "insect_id": "species-3234",
+          "plant_name": "イヌビワ",
+          "plant_family": "クワ科",
+          "observation_type": "文献",
+          "plant_part": "果実",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 89",
+          "notes": "熟したイヌビワなどの果実で吸汁することもあると記載されている。訪花とは別の成虫の摂食。"
+        },
+        {
+          "record_id": "host-fvm2008-3400-inubiwa-fruit-20261224",
+          "insect_id": "species-3400",
+          "plant_name": "イヌビワ",
+          "plant_family": "クワ科",
+          "observation_type": "文献",
+          "plant_part": "果実",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 100",
+          "notes": "原典の Herpetogramma luctuosale zelleri として、腐ったイヌビワの果実を訪れて吸汁することもあると記載されている。訪花とは別の成虫の摂食。"
+        }
+      ],
+      "new_notes": [
+        {
+          "record_id": "note-fvm2008-3122-sap-20261224",
+          "insect_id": "species-3122",
+          "note_type": "生態情報",
+          "content": "成虫がクヌギなどの樹液に飛来することもある。摂食の有無は記載されていない。",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "page": "101",
+          "year": "2008"
+        },
+        {
+          "record_id": "note-fvm2008-3062-aquatic-moss-20261224",
+          "insect_id": "species-3062",
+          "note_type": "生態情報",
+          "content": "幼虫は流水中のコケ類を摂食することが知られているとの記載がある。コケの種や具体的な摂食部位は記載されていない。",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "page": "103",
+          "year": "2008"
+        }
+      ],
+      "source_images": [
+        {
+          "path": "/tmp/prey-fvm-method-05.jpg",
+          "sha256": "ff6c51764eeac1366a0e82be62dc69da2b7b5d4fb091dfc6c3a72769471ed5a0",
+          "page": 89
+        },
+        {
+          "path": "/tmp/prey-fvm-method-11.jpg",
+          "sha256": "ff769e469453ca44420cfb262d17200aea2b74a851e1da8e1ca410b2e661b6f1",
+          "page": "100–101"
+        },
+        {
+          "path": "/tmp/prey-fvm-method-12.jpg",
+          "sha256": "09597283a18518ea5f1a95a6b065e50be7881d7782fa2b427dacbb68b1fe76cf",
+          "page": 103
+        }
+      ]
+    },
+    "Dipha2753": {
+      "new_note": {
+        "record_id": "note-arakaki-yoshiyasu1988-dipha2753-20261224",
+        "insect_id": "species-2753",
+        "note_type": "生態情報",
+        "content": "1986年7月、沖縄県那覇市首里のサトウキビ葉上で Ceratovacuna lanigera を摂食する幼虫が多数採集され、同年11月には同地のホウライチク上で Pseudoregma bambucicola を摂食する幼虫も確認された。著者らは両型を飼育し、交配・形態・生物学的検討から同種と判断した。サトウキビとホウライチクはアブラムシの寄主植物であり、このガの食草を示す記録ではない。",
+        "reference": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+        "page": "234-235",
+        "year": "1988"
+      },
+      "source": {
+        "key": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+        "type": "article",
+        "title": "Notes on Biology, Taxonomy and Distribution of the Aphidophagous Pyralid, Dipha aphidivora (MEYRICK) comb. nov. (Lepidoptera: Pyralidae)",
+        "authors": [
+          "Norio Arakaki",
+          "Yutaka Yoshiyasu"
+        ],
+        "year": "1988",
+        "journal": "Applied Entomology and Zoology",
+        "volume": "23",
+        "issue": "3",
+        "pages": "234-244",
+        "doi": "10.1303/aez.23.234",
+        "url": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_article",
+        "pageLinks": {
+          "pp. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1",
+          "p. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1"
+        }
+      },
+      "source_images": [
+        {
+          "path": "/tmp/atlas07d/Dipha2753/p-01.jpg",
+          "sha256": "cdbe2de89add8a6b487104aed2ddcd3352ce617ddec6a0c88e6757007642938c",
+          "page": 234
+        },
+        {
+          "path": "/tmp/atlas07d/Dipha2753/p-02.jpg",
+          "sha256": "af815e0f0c48b66d05b031bd7d29c68249b627b3d213a67b9ff1b8ed9189374a",
+          "page": 235
+        }
+      ],
+      "existing_hosts": [],
+      "existing_notes": []
+    },
+    "Aphid21493": {
+      "existing_hosts": [
+        {
+          "record_id": "hostplant-902307",
+          "insect_id": "species-21493",
+          "plant_name": "クスノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        {
+          "record_id": "hostplant-902308",
+          "insect_id": "species-21493",
+          "plant_name": "アセビ",
+          "plant_family": "ツツジ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        {
+          "record_id": "hostplant-902309",
+          "insect_id": "species-21493",
+          "plant_name": "クチナシ",
+          "plant_family": "アカネ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        {
+          "record_id": "hostplant-902310",
+          "insect_id": "species-21493",
+          "plant_name": "チャノキ",
+          "plant_family": "ツバキ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        {
+          "record_id": "hostplant-902311",
+          "insect_id": "species-21493",
+          "plant_name": "ミカン類",
+          "plant_family": "ミカン科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        {
+          "record_id": "host-literature2-20261201-236",
+          "insect_id": "species-21493",
+          "plant_name": "ヤブニッケイ",
+          "plant_family": "クスノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "成虫",
+          "reference": "matsumoto-2024-chiba-aphids p. 124",
+          "notes": "千葉県立中央博物館生態園で採集（標本番号 22523）"
+        },
+        {
+          "record_id": "host-literature2-20261201-237",
+          "insect_id": "species-21493",
+          "plant_name": "クスノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "成虫",
+          "reference": "matsumoto-2024-chiba-aphids p. 124",
+          "notes": "千葉県立中央博物館生態園で採集（標本番号 23407）"
+        },
+        {
+          "record_id": "host-matsumoto2001-ins-14",
+          "insect_id": "species-21493",
+          "plant_name": "クスノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "新梢",
+          "life_stage": "成虫",
+          "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+          "notes": "東京都・自然教育園（2000-04-19・00406）"
+        }
+      ],
+      "existing_notes": [
+        {
+          "record_id": "note-aphid-guide-a065-species-21493-ecology",
+          "insect_id": "species-21493",
+          "note_type": "生態情報",
+          "content": "クスノキなど多くの植物に寄生し、新梢の茎に小さなコロニーを形成することが多い。",
+          "reference": "日本原色アブラムシ図鑑",
+          "page": "289",
+          "year": ""
+        }
+      ],
+      "changes": [
+        {
+          "before": {
+            "record_id": "hostplant-902307",
+            "insect_id": "species-21493",
+            "plant_name": "クスノキ",
+            "plant_family": "クスノキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902307",
+            "insect_id": "species-21493",
+            "plant_name": "クスノキ",
+            "plant_family": "クスノキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          }
+        },
+        {
+          "before": {
+            "record_id": "hostplant-902308",
+            "insect_id": "species-21493",
+            "plant_name": "アセビ",
+            "plant_family": "ツツジ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902308",
+            "insect_id": "species-21493",
+            "plant_name": "アセビ",
+            "plant_family": "ツツジ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          }
+        },
+        {
+          "before": {
+            "record_id": "hostplant-902309",
+            "insect_id": "species-21493",
+            "plant_name": "クチナシ",
+            "plant_family": "アカネ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902309",
+            "insect_id": "species-21493",
+            "plant_name": "クチナシ",
+            "plant_family": "アカネ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          }
+        },
+        {
+          "before": {
+            "record_id": "hostplant-902310",
+            "insect_id": "species-21493",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902310",
+            "insect_id": "species-21493",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          }
+        },
+        {
+          "before": {
+            "record_id": "hostplant-902311",
+            "insect_id": "species-21493",
+            "plant_name": "ミカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902311",
+            "insect_id": "species-21493",
+            "plant_name": "ミカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          }
+        }
+      ],
+      "new_host": {
+        "record_id": "host-aphid-guide-a065-21493-shuro-20261224",
+        "insect_id": "species-21493",
+        "plant_name": "シュロ",
+        "plant_family": "ヤシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑 p. 289",
+        "notes": "広島文理大構内のシュロの花に寄生するコロニーを著者が確認した。"
+      },
+      "source_images": [
+        {
+          "path": "/tmp/prey-aphid511/p-033.jpg",
+          "sha256": "34b5fd3dbb2bf8b2b9541ebdc1e4929a9f86c8005be002f2f176ab3345539e60",
+          "page": 289
+        }
+      ],
+      "plant_profile": {
+        "profile_id": "plant-profile-000719",
+        "plant_name": "シュロ",
+        "scientific_name": "Trachycarpus fortunei",
+        "family": "ヤシ科",
+        "family_latin": "ARECACEAE",
+        "genus_jp": "シュロ属",
+        "genus_scientific": "Trachycarpus",
+        "habit": "常緑高木",
+        "height": "3～7 m",
+        "flower_period": "5～6月",
+        "distribution": "九州南部のものは自生と推定される。暖地では広く栽培される。中国にも分布する。",
+        "habitat": "暖地で広く栽培される",
+        "similar_taxa": "トウジュロ",
+        "distinguishing_features": "トウジュロは葉が剛直で青みが強く、葉先が折れて垂れず、葉柄は1 m以下でシュロより短い。花序には花を密生する",
+        "printed_page": "202",
+        "source": "日本の野生植物 第1巻",
+        "page": "102",
+        "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+      }
+    },
+    "Aphid21397": {
+      "existing_hosts": [
+        {
+          "record_id": "hostplant-902445",
+          "insect_id": "species-21397",
+          "plant_name": "ツリフネソウ",
+          "plant_family": "ツリフネソウ科",
+          "observation_type": "文献",
+          "plant_part": "葉裏",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "巻縮して虫癭を形成する"
+        },
+        {
+          "record_id": "hostplant-902446",
+          "insect_id": "species-21397",
+          "plant_name": "キツリフネ",
+          "plant_family": "ツリフネソウ科",
+          "observation_type": "文献",
+          "plant_part": "葉裏",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "巻縮して虫癭を形成する"
+        }
+      ],
+      "changes": [
+        {
+          "before": {
+            "record_id": "hostplant-902445",
+            "insect_id": "species-21397",
+            "plant_name": "ツリフネソウ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉裏",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          },
+          "after": {
+            "record_id": "hostplant-902445",
+            "insect_id": "species-21397",
+            "plant_name": "ツリフネソウ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉表",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          }
+        },
+        {
+          "before": {
+            "record_id": "hostplant-902446",
+            "insect_id": "species-21397",
+            "plant_name": "キツリフネ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉裏",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          },
+          "after": {
+            "record_id": "hostplant-902446",
+            "insect_id": "species-21397",
+            "plant_name": "キツリフネ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉表",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          }
+        }
+      ],
+      "source_images": [
+        {
+          "path": "/tmp/prey-aphid511/p-065.jpg",
+          "sha256": "3af620914702e4c1ffe2e2e5dcb4f0aeb5a19446d82eddac68dc2519b801c66a",
+          "page": 352
+        }
+      ]
+    }
+  },
+  "bibliography": [
+    {
+      "key": "komai-1979-grapholita-dimorpha",
+      "type": "article",
+      "title": "A New Species of the Genus Grapholita TREITSCHKE from Japan Allied to the Oriental Fruit Moth, Grapholita molesta (BUSCK) (Lepidoptera : Tortricidae)",
+      "authors": [
+        "Fumio Komai"
+      ],
+      "year": "1979",
+      "journal": "Applied Entomology and Zoology",
+      "volume": "14",
+      "issue": "2",
+      "pages": "133-136",
+      "doi": "10.1303/aez.14.133",
+      "url": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_article",
+      "pageLinks": {
+        "p. 134-135": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_pdf#page=2"
+      }
+    },
+    {
+      "key": "fujimura-oku-1985-sophora-podborer",
+      "type": "article",
+      "title": "クララのシンクイガについて",
+      "authors": [
+        "藤村 建彦",
+        "奥 俊夫"
+      ],
+      "year": "1985",
+      "journal": "日本応用動物昆虫学会誌",
+      "volume": "29",
+      "issue": "1",
+      "pages": "80-82",
+      "doi": "10.1303/jjaez.29.80",
+      "url": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_article/-char/ja",
+      "pageLinks": {
+        "p. 80-82": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_pdf#page=1"
+      }
+    },
+    {
+      "key": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+      "type": "article",
+      "title": "Notes on Biology, Taxonomy and Distribution of the Aphidophagous Pyralid, Dipha aphidivora (MEYRICK) comb. nov. (Lepidoptera: Pyralidae)",
+      "authors": [
+        "Norio Arakaki",
+        "Yutaka Yoshiyasu"
+      ],
+      "year": "1988",
+      "journal": "Applied Entomology and Zoology",
+      "volume": "23",
+      "issue": "3",
+      "pages": "234-244",
+      "doi": "10.1303/aez.23.234",
+      "url": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_article",
+      "pageLinks": {
+        "pp. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1",
+        "p. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1"
+      }
+    }
+  ],
+  "tables": {
+    "hostplants": {
+      "before_sha256": "150c00303d564f9e2639887cc12d83bce9230ff57f4f7b3f006f4dd359c8b735",
+      "after_sha256": "b5c3334cb798c68cbf7f65e5395829f2aad4d2ae9e0106707774476d7b07836c",
+      "before_count": 22049,
+      "after_count": 22057,
+      "changed": [
+        {
+          "source": "Bup119",
+          "before": {
+            "record_id": "hostplant-004496",
+            "insect_id": "species-10024",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-004496",
+            "insect_id": "species-10024",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑 p. 119",
+            "notes": "原典の寄主植物欄にヒノキとあるが、幼虫食害の記述はモミ・スギ・ツガの枯れ木 / ヒノキ樹皮下は成虫の越冬場所と明記される / ヒノキの幼虫摂食は原典から確認できない"
+          },
+          "beforeRaw": "hostplant-004496,species-10024,ヒノキ,ヒノキ科,,,,日本産タマムシ大図鑑,\r\n",
+          "afterRaw": "hostplant-004496,species-10024,ヒノキ,ヒノキ科,,,,日本産タマムシ大図鑑 p. 119,原典の寄主植物欄にヒノキとあるが、幼虫食害の記述はモミ・スギ・ツガの枯れ木 / ヒノキ樹皮下は成虫の越冬場所と明記される / ヒノキの幼虫摂食は原典から確認できない\r\n",
+          "changedFields": [
+            "reference",
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902307",
+            "insect_id": "species-21493",
+            "plant_name": "クスノキ",
+            "plant_family": "クスノキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902307",
+            "insect_id": "species-21493",
+            "plant_name": "クスノキ",
+            "plant_family": "クスノキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902307,species-21493,クスノキ,クスノキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902307,species-21493,クスノキ,クスノキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902308",
+            "insect_id": "species-21493",
+            "plant_name": "アセビ",
+            "plant_family": "ツツジ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902308",
+            "insect_id": "species-21493",
+            "plant_name": "アセビ",
+            "plant_family": "ツツジ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902308,species-21493,アセビ,ツツジ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902308,species-21493,アセビ,ツツジ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902309",
+            "insect_id": "species-21493",
+            "plant_name": "クチナシ",
+            "plant_family": "アカネ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902309",
+            "insect_id": "species-21493",
+            "plant_name": "クチナシ",
+            "plant_family": "アカネ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902309,species-21493,クチナシ,アカネ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902309,species-21493,クチナシ,アカネ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902310",
+            "insect_id": "species-21493",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902310",
+            "insect_id": "species-21493",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902310,species-21493,チャノキ,ツバキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902310,species-21493,チャノキ,ツバキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902311",
+            "insect_id": "species-21493",
+            "plant_name": "ミカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902311",
+            "insect_id": "species-21493",
+            "plant_name": "ミカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902311,species-21493,ミカン類,ミカン科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902311,species-21493,ミカン類,ミカン科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21397",
+          "before": {
+            "record_id": "hostplant-902445",
+            "insect_id": "species-21397",
+            "plant_name": "ツリフネソウ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉裏",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          },
+          "after": {
+            "record_id": "hostplant-902445",
+            "insect_id": "species-21397",
+            "plant_name": "ツリフネソウ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉表",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          },
+          "beforeRaw": "hostplant-902445,species-21397,ツリフネソウ,ツリフネソウ科,文献,葉裏,,日本原色アブラムシ図鑑,巻縮して虫癭を形成する\r\n",
+          "afterRaw": "hostplant-902445,species-21397,ツリフネソウ,ツリフネソウ科,文献,葉表,,日本原色アブラムシ図鑑,巻縮して虫癭を形成する\r\n",
+          "changedFields": [
+            "plant_part"
+          ]
+        },
+        {
+          "source": "Aphid21397",
+          "before": {
+            "record_id": "hostplant-902446",
+            "insect_id": "species-21397",
+            "plant_name": "キツリフネ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉裏",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          },
+          "after": {
+            "record_id": "hostplant-902446",
+            "insect_id": "species-21397",
+            "plant_name": "キツリフネ",
+            "plant_family": "ツリフネソウ科",
+            "observation_type": "文献",
+            "plant_part": "葉表",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "巻縮して虫癭を形成する"
+          },
+          "beforeRaw": "hostplant-902446,species-21397,キツリフネ,ツリフネソウ科,文献,葉裏,,日本原色アブラムシ図鑑,巻縮して虫癭を形成する\r\n",
+          "afterRaw": "hostplant-902446,species-21397,キツリフネ,ツリフネソウ科,文献,葉表,,日本原色アブラムシ図鑑,巻縮して虫癭を形成する\r\n",
+          "changedFields": [
+            "plant_part"
+          ]
+        }
+      ],
+      "inserted": [
+        {
+          "source": "Bup119",
+          "record": {
+            "record_id": "host-bup119-dicerca-sugi-20261224",
+            "insect_id": "species-10024",
+            "plant_name": "スギ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "枯れ木",
+            "life_stage": "幼虫",
+            "reference": "日本産タマムシ大図鑑 p. 119",
+            "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+          },
+          "raw": "host-bup119-dicerca-sugi-20261224,species-10024,スギ,ヒノキ科,,枯れ木,幼虫,日本産タマムシ大図鑑 p. 119,幼虫が枯れ木を食害する / 採集条件は特定されていない\r\n"
+        },
+        {
+          "source": "Bup142",
+          "record": {
+            "record_id": "host-bup142-agrilus-nipponigena-tokiwagaki-20261224",
+            "insect_id": "species-10096",
+            "plant_name": "トキワガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑 p. 142",
+            "notes": "三重県紀和町木津呂で2002年5月20〜28日にトキワガキから羽化脱出した雌標本（秋田勝己採集）の記録"
+          },
+          "raw": "host-bup142-agrilus-nipponigena-tokiwagaki-20261224,species-10096,トキワガキ,カキノキ科,,,,日本産タマムシ大図鑑 p. 142,三重県紀和町木津呂で2002年5月20〜28日にトキワガキから羽化脱出した雌標本（秋田勝己採集）の記録\r\n"
+        },
+        {
+          "source": "Primary2368_2411",
+          "record": {
+            "record_id": "host-komai1979-2368-prunus-salicina-20261224",
+            "insect_id": "species-2368",
+            "plant_name": "スモモ",
+            "plant_family": "バラ科",
+            "observation_type": "文献（国内・明記）",
+            "plant_part": "果実",
+            "life_stage": "幼虫",
+            "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+            "notes": "岩手県区界産のスモモ果実から1974年8月17日にホロタイプ雄が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察"
+          },
+          "raw": "host-komai1979-2368-prunus-salicina-20261224,species-2368,スモモ,バラ科,文献（国内・明記）,果実,幼虫,komai-1979-grapholita-dimorpha p. 134-135,岩手県区界産のスモモ果実から1974年8月17日にホロタイプ雄が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察\r\n"
+        },
+        {
+          "source": "Primary2368_2411",
+          "record": {
+            "record_id": "host-komai1979-2368-chaenomeles-speciosa-20261224",
+            "insect_id": "species-2368",
+            "plant_name": "ボケ",
+            "plant_family": "バラ科",
+            "observation_type": "文献（国内・明記）",
+            "plant_part": "果実",
+            "life_stage": "幼虫",
+            "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+            "notes": "福島県会津田島産のボケ果実から1976年4月18日、21日にパラタイプ雌2頭が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察"
+          },
+          "raw": "host-komai1979-2368-chaenomeles-speciosa-20261224,species-2368,ボケ,バラ科,文献（国内・明記）,果実,幼虫,komai-1979-grapholita-dimorpha p. 134-135,福島県会津田島産のボケ果実から1976年4月18日、21日にパラタイプ雌2頭が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察\r\n"
+        },
+        {
+          "source": "Primary2368_2411",
+          "record": {
+            "record_id": "host-fujimura-oku1985-2411-sophora-flavescens-20261224",
+            "insect_id": "species-2411",
+            "plant_name": "クララ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "種子（莢内）",
+            "life_stage": "幼虫",
+            "reference": "fujimura-oku-1985-sophora-podborer p. 80-82",
+            "notes": "青森県鰺ヶ沢町および岩手県盛岡市でクララの莢内に幼虫を確認 / 1980年9月13日に青森県鰺ヶ沢町で被害莢採集 / 幼虫は莢内の子実を次々と貫通して摂食する / 著者らが確認した被害は莢のみ"
+          },
+          "raw": "host-fujimura-oku1985-2411-sophora-flavescens-20261224,species-2411,クララ,マメ科,野外（国内）,種子（莢内）,幼虫,fujimura-oku-1985-sophora-podborer p. 80-82,青森県鰺ヶ沢町および岩手県盛岡市でクララの莢内に幼虫を確認 / 1980年9月13日に青森県鰺ヶ沢町で被害莢採集 / 幼虫は莢内の子実を次々と貫通して摂食する / 著者らが確認した被害は莢のみ\r\n"
+        },
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "host-fvm2008-3234-inubiwa-fruit-20261224",
+            "insect_id": "species-3234",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "果実",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 89",
+            "notes": "熟したイヌビワなどの果実で吸汁することもあると記載されている / 訪花とは別の成虫の摂食"
+          },
+          "raw": "host-fvm2008-3234-inubiwa-fruit-20261224,species-3234,イヌビワ,クワ科,文献,果実,成虫,花を訪れる蛾たち　知られざる姿を求めて p. 89,熟したイヌビワなどの果実で吸汁することもあると記載されている / 訪花とは別の成虫の摂食\r\n"
+        },
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "host-fvm2008-3400-inubiwa-fruit-20261224",
+            "insect_id": "species-3400",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "果実",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 100",
+            "notes": "原典の Herpetogramma luctuosale zelleri として、腐ったイヌビワの果実を訪れて吸汁することもあると記載されている / 訪花とは別の成虫の摂食"
+          },
+          "raw": "host-fvm2008-3400-inubiwa-fruit-20261224,species-3400,イヌビワ,クワ科,文献,果実,成虫,花を訪れる蛾たち　知られざる姿を求めて p. 100,原典の Herpetogramma luctuosale zelleri として、腐ったイヌビワの果実を訪れて吸汁することもあると記載されている / 訪花とは別の成虫の摂食\r\n"
+        },
+        {
+          "source": "Aphid21493",
+          "record": {
+            "record_id": "host-aphid-guide-a065-21493-shuro-20261224",
+            "insect_id": "species-21493",
+            "plant_name": "シュロ",
+            "plant_family": "ヤシ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑 p. 289",
+            "notes": "広島文理大構内のシュロの花に寄生するコロニーを著者が確認した"
+          },
+          "raw": "host-aphid-guide-a065-21493-shuro-20261224,species-21493,シュロ,ヤシ科,野外（国内）,花,,日本原色アブラムシ図鑑 p. 289,広島文理大構内のシュロの花に寄生するコロニーを著者が確認した\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "8b0a32f8b43a769f1eedfcfa1ffbc5186b8d00a45e73aa4a7d8becd0b792f9d4",
+      "after_sha256": "c1e35f4e5014c7f1e75c128fd2f0db53497c4ccf5a9727e2f77c9dd3ef871392",
+      "before_count": 9423,
+      "after_count": 9426,
+      "changed": [
+        {
+          "source": "Bup119",
+          "before": {
+            "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "insect_id": "species-10024",
+            "note_type": "生態情報",
+            "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "insect_id": "species-10024",
+            "note_type": "生態情報",
+            "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "119",
+            "year": ""
+          },
+          "beforeRaw": "note-tamamushi-10024-ecology-6e2d8954d8ce,species-10024,生態情報,幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。,日本産タマムシ大図鑑,,\r\n",
+          "afterRaw": "note-tamamushi-10024-ecology-6e2d8954d8ce,species-10024,生態情報,幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。,日本産タマムシ大図鑑,119,\r\n",
+          "changedFields": [
+            "page"
+          ]
+        },
+        {
+          "source": "Bup119",
+          "before": {
+            "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+            "insect_id": "species-10024",
+            "note_type": "出現時期",
+            "content": "晩夏に羽化、越冬後再活動",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+            "insect_id": "species-10024",
+            "note_type": "出現時期",
+            "content": "晩夏に羽化、越冬後再活動",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "119",
+            "year": ""
+          },
+          "beforeRaw": "note-tamamushi-10024-emergence-34fae341eb55,species-10024,出現時期,晩夏に羽化、越冬後再活動,日本産タマムシ大図鑑,,\r\n",
+          "afterRaw": "note-tamamushi-10024-emergence-34fae341eb55,species-10024,出現時期,晩夏に羽化、越冬後再活動,日本産タマムシ大図鑑,119,\r\n",
+          "changedFields": [
+            "page"
+          ]
+        }
+      ],
+      "inserted": [
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "note-fvm2008-3122-sap-20261224",
+            "insect_id": "species-3122",
+            "note_type": "生態情報",
+            "content": "成虫がクヌギなどの樹液に飛来することもある。摂食の有無は記載されていない。",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "page": "101",
+            "year": "2008"
+          },
+          "raw": "note-fvm2008-3122-sap-20261224,species-3122,生態情報,成虫がクヌギなどの樹液に飛来することもある。摂食の有無は記載されていない。,花を訪れる蛾たち　知られざる姿を求めて,101,2008\r\n"
+        },
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "note-fvm2008-3062-aquatic-moss-20261224",
+            "insect_id": "species-3062",
+            "note_type": "生態情報",
+            "content": "幼虫は流水中のコケ類を摂食することが知られているとの記載がある。コケの種や具体的な摂食部位は記載されていない。",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "page": "103",
+            "year": "2008"
+          },
+          "raw": "note-fvm2008-3062-aquatic-moss-20261224,species-3062,生態情報,幼虫は流水中のコケ類を摂食することが知られているとの記載がある。コケの種や具体的な摂食部位は記載されていない。,花を訪れる蛾たち　知られざる姿を求めて,103,2008\r\n"
+        },
+        {
+          "source": "Dipha2753",
+          "record": {
+            "record_id": "note-arakaki-yoshiyasu1988-dipha2753-20261224",
+            "insect_id": "species-2753",
+            "note_type": "生態情報",
+            "content": "1986年7月、沖縄県那覇市首里のサトウキビ葉上で Ceratovacuna lanigera を摂食する幼虫が多数採集され、同年11月には同地のホウライチク上で Pseudoregma bambucicola を摂食する幼虫も確認された。著者らは両型を飼育し、交配・形態・生物学的検討から同種と判断した。サトウキビとホウライチクはアブラムシの寄主植物であり、このガの食草を示す記録ではない。",
+            "reference": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+            "page": "234-235",
+            "year": "1988"
+          },
+          "raw": "note-arakaki-yoshiyasu1988-dipha2753-20261224,species-2753,生態情報,1986年7月、沖縄県那覇市首里のサトウキビ葉上で Ceratovacuna lanigera を摂食する幼虫が多数採集され、同年11月には同地のホウライチク上で Pseudoregma bambucicola を摂食する幼虫も確認された。著者らは両型を飼育し、交配・形態・生物学的検討から同種と判断した。サトウキビとホウライチクはアブラムシの寄主植物であり、このガの食草を示す記録ではない。,arakaki-yoshiyasu-1988-dipha-aphidivora,234-235,1988\r\n"
+        }
+      ]
+    }
+  },
+  "display_revision_compatibility": [
+    {
+      "id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+      "before": [
+        [
+          "species-10024",
+          "生態情報",
+          "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+          "日本産タマムシ大図鑑",
+          "",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "species-10024",
+            "生態情報",
+            "幼虫はモミ、スギ、ツガの枯れ木を食害する。成虫はスギ、ヒノキ、モミの樹皮下で越冬する。原産地は奈良県柏木。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ],
+      "after": [
+        [
+          "species-10024",
+          "生態情報",
+          "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+          "日本産タマムシ大図鑑",
+          "119",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "species-10024",
+            "生態情報",
+            "幼虫はモミ、スギ、ツガの枯れ木を食害する。成虫はスギ、ヒノキ、モミの樹皮下で越冬する。原産地は奈良県柏木。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "note-tamamushi-10024-emergence-34fae341eb55",
+      "before": [
+        [
+          "species-10024",
+          "出現時期",
+          "晩夏に羽化、越冬後再活動",
+          "日本産タマムシ大図鑑",
+          "",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-emergence-34fae341eb55",
+            "species-10024",
+            "出現時期",
+            "成虫は晩夏に羽化脱出し、越冬後に翌年再活動する。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ],
+      "after": [
+        [
+          "species-10024",
+          "出現時期",
+          "晩夏に羽化、越冬後再活動",
+          "日本産タマムシ大図鑑",
+          "119",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-emergence-34fae341eb55",
+            "species-10024",
+            "出現時期",
+            "成虫は晩夏に羽化脱出し、越冬後に翌年再活動する。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,6 +1,63 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "komai-1979-grapholita-dimorpha",
+    "type": "article",
+    "title": "A New Species of the Genus Grapholita TREITSCHKE from Japan Allied to the Oriental Fruit Moth, Grapholita molesta (BUSCK) (Lepidoptera : Tortricidae)",
+    "authors": [
+      "Fumio Komai"
+    ],
+    "year": "1979",
+    "journal": "Applied Entomology and Zoology",
+    "volume": "14",
+    "issue": "2",
+    "pages": "133-136",
+    "doi": "10.1303/aez.14.133",
+    "url": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_article",
+    "pageLinks": {
+      "p. 134-135": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_pdf#page=2"
+    }
+  },
+  {
+    "key": "fujimura-oku-1985-sophora-podborer",
+    "type": "article",
+    "title": "クララのシンクイガについて",
+    "authors": [
+      "藤村 建彦",
+      "奥 俊夫"
+    ],
+    "year": "1985",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "29",
+    "issue": "1",
+    "pages": "80-82",
+    "doi": "10.1303/jjaez.29.80",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_article/-char/ja",
+    "pageLinks": {
+      "p. 80-82": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_pdf#page=1"
+    }
+  },
+  {
+    "key": "arakaki-yoshiyasu-1988-dipha-aphidivora",
+    "type": "article",
+    "title": "Notes on Biology, Taxonomy and Distribution of the Aphidophagous Pyralid, Dipha aphidivora (MEYRICK) comb. nov. (Lepidoptera: Pyralidae)",
+    "authors": [
+      "Norio Arakaki",
+      "Yutaka Yoshiyasu"
+    ],
+    "year": "1988",
+    "journal": "Applied Entomology and Zoology",
+    "volume": "23",
+    "issue": "3",
+    "pages": "234-244",
+    "doi": "10.1303/aez.23.234",
+    "url": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_article",
+    "pageLinks": {
+      "pp. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1",
+      "p. 234-235": "https://www.jstage.jst.go.jp/article/aez1966/23/3/23_3_234/_pdf/-char/ja#page=1"
+    }
+  },
+  {
     "key": "baldizzone-oku-1990-coleophoridae-iii",
     "type": "article",
     "title": "Descriptions of Japanese Coleophoridae III",

@@ -1,0 +1,168 @@
+{
+  "original": {
+    "records": [
+      {
+        "record_id": "host-komai1979-2368-prunus-salicina-20261224",
+        "insect_id": "species-2368",
+        "plant_name": "スモモ",
+        "plant_family": "バラ科",
+        "observation_type": "文献（国内・明記）",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+        "notes": "岩手県区界産のスモモ果実から1974年8月17日にホロタイプ雄が羽化。幼虫は摂食した果実の表面直下で営繭するとの観察。"
+      },
+      {
+        "record_id": "host-komai1979-2368-chaenomeles-speciosa-20261224",
+        "insect_id": "species-2368",
+        "plant_name": "ボケ",
+        "plant_family": "バラ科",
+        "observation_type": "文献（国内・明記）",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+        "notes": "福島県会津田島産のボケ果実から1976年4月18日、21日にパラタイプ雌2頭が羽化。幼虫は摂食した果実の表面直下で営繭するとの観察。"
+      },
+      {
+        "record_id": "host-fujimura-oku1985-2411-sophora-flavescens-20261224",
+        "insect_id": "species-2411",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "種子（莢内）",
+        "life_stage": "幼虫",
+        "reference": "fujimura-oku-1985-sophora-podborer p. 80-82",
+        "notes": "青森県鰺ヶ沢町および岩手県盛岡市でクララの莢内に幼虫を確認。1980年9月13日に青森県鰺ヶ沢町で被害莢採集。幼虫は莢内の子実を次々と貫通して摂食する。著者らが確認した被害は莢のみ。"
+      }
+    ],
+    "sources": [
+      {
+        "key": "komai-1979-grapholita-dimorpha",
+        "type": "article",
+        "title": "A New Species of the Genus Grapholita TREITSCHKE from Japan Allied to the Oriental Fruit Moth, Grapholita molesta (BUSCK) (Lepidoptera : Tortricidae)",
+        "authors": [
+          "Fumio Komai"
+        ],
+        "year": "1979",
+        "journal": "Applied Entomology and Zoology",
+        "volume": "14",
+        "issue": "2",
+        "pages": "133-136",
+        "doi": "10.1303/aez.14.133",
+        "url": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_article",
+        "pageLinks": {
+          "p. 134-135": "https://www.jstage.jst.go.jp/article/aez1966/14/2/14_2_133/_pdf#page=2"
+        }
+      },
+      {
+        "key": "fujimura-oku-1985-sophora-podborer",
+        "type": "article",
+        "title": "クララのシンクイガについて",
+        "authors": [
+          "藤村 建彦",
+          "奥 俊夫"
+        ],
+        "year": "1985",
+        "journal": "日本応用動物昆虫学会誌",
+        "volume": "29",
+        "issue": "1",
+        "pages": "80-82",
+        "doi": "10.1303/jjaez.29.80",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_article/-char/ja",
+        "pageLinks": {
+          "p. 80-82": "https://www.jstage.jst.go.jp/article/jjaez1957/29/1/29_1_80/_pdf#page=1"
+        }
+      }
+    ],
+    "source_images": [
+      {
+        "path": "/tmp/atlas_A_grapholitini/dim-1.jpg",
+        "sha256": "4eee88a2eafff340599fc1144398df432f6d1417416338169938c7102ba84608",
+        "page": 133
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/dim-2.jpg",
+        "sha256": "75785cf81d4ce882340cf9e9bddb17aa48e0a01572b2ae3c0c6a04ba902414a4",
+        "page": 134
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/dim-3.jpg",
+        "sha256": "c0d210de77d359baf50931055d43f63a41814ffc4e4871bb310668697aab889c",
+        "page": 135
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ful80-1.jpg",
+        "sha256": "ebadc2bffacc3be2e126193963d2ec7d4518d7f827c571a6920fcfcb664cc80c",
+        "page": 80
+      },
+      {
+        "path": "/tmp/atlas_A_grapholitini/ful80-3.jpg",
+        "sha256": "07b45f05ec54b96dfd13e2b885ab3a1c7d4ff482c413264faa1791d7ac1b1f2d",
+        "page": 82
+      }
+    ],
+    "profiles": [
+      "plant-profile-002264",
+      "plant-profile-002238",
+      "plant-profile-001949"
+    ],
+    "current_host_rows": [],
+    "current_general_notes": []
+  },
+  "tables": {
+    "hostplants": {
+      "changed": [],
+      "inserted": [
+        {
+          "source": "Primary2368_2411",
+          "record": {
+            "record_id": "host-komai1979-2368-prunus-salicina-20261224",
+            "insect_id": "species-2368",
+            "plant_name": "スモモ",
+            "plant_family": "バラ科",
+            "observation_type": "文献（国内・明記）",
+            "plant_part": "果実",
+            "life_stage": "幼虫",
+            "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+            "notes": "岩手県区界産のスモモ果実から1974年8月17日にホロタイプ雄が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察"
+          },
+          "raw": "host-komai1979-2368-prunus-salicina-20261224,species-2368,スモモ,バラ科,文献（国内・明記）,果実,幼虫,komai-1979-grapholita-dimorpha p. 134-135,岩手県区界産のスモモ果実から1974年8月17日にホロタイプ雄が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察\r\n"
+        },
+        {
+          "source": "Primary2368_2411",
+          "record": {
+            "record_id": "host-komai1979-2368-chaenomeles-speciosa-20261224",
+            "insect_id": "species-2368",
+            "plant_name": "ボケ",
+            "plant_family": "バラ科",
+            "observation_type": "文献（国内・明記）",
+            "plant_part": "果実",
+            "life_stage": "幼虫",
+            "reference": "komai-1979-grapholita-dimorpha p. 134-135",
+            "notes": "福島県会津田島産のボケ果実から1976年4月18日、21日にパラタイプ雌2頭が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察"
+          },
+          "raw": "host-komai1979-2368-chaenomeles-speciosa-20261224,species-2368,ボケ,バラ科,文献（国内・明記）,果実,幼虫,komai-1979-grapholita-dimorpha p. 134-135,福島県会津田島産のボケ果実から1976年4月18日、21日にパラタイプ雌2頭が羽化 / 幼虫は摂食した果実の表面直下で営繭するとの観察\r\n"
+        },
+        {
+          "source": "Primary2368_2411",
+          "record": {
+            "record_id": "host-fujimura-oku1985-2411-sophora-flavescens-20261224",
+            "insect_id": "species-2411",
+            "plant_name": "クララ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "種子（莢内）",
+            "life_stage": "幼虫",
+            "reference": "fujimura-oku-1985-sophora-podborer p. 80-82",
+            "notes": "青森県鰺ヶ沢町および岩手県盛岡市でクララの莢内に幼虫を確認 / 1980年9月13日に青森県鰺ヶ沢町で被害莢採集 / 幼虫は莢内の子実を次々と貫通して摂食する / 著者らが確認した被害は莢のみ"
+          },
+          "raw": "host-fujimura-oku1985-2411-sophora-flavescens-20261224,species-2411,クララ,マメ科,野外（国内）,種子（莢内）,幼虫,fujimura-oku-1985-sophora-podborer p. 80-82,青森県鰺ヶ沢町および岩手県盛岡市でクララの莢内に幼虫を確認 / 1980年9月13日に青森県鰺ヶ沢町で被害莢採集 / 幼虫は莢内の子実を次々と貫通して摂食する / 著者らが確認した被害は莢のみ\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "changed": [],
+      "inserted": []
+    }
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "original": {
+    "existing_hosts": [
+      {
+        "record_id": "hostplant-902899",
+        "insect_id": "species-3234",
+        "plant_name": "ツワブキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-902900",
+        "insect_id": "species-3234",
+        "plant_name": "アメリカセンダングサ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903249",
+        "insect_id": "species-3400",
+        "plant_name": "ヒメジョオン",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903250",
+        "insect_id": "species-3400",
+        "plant_name": "コスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903251",
+        "insect_id": "species-3400",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903252",
+        "insect_id": "species-3400",
+        "plant_name": "オトコエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903253",
+        "insect_id": "species-3400",
+        "plant_name": "ヘクソカズラ",
+        "plant_family": "アカネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903254",
+        "insect_id": "species-3400",
+        "plant_name": "オカトラノオ",
+        "plant_family": "サクラソウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903255",
+        "insect_id": "species-3400",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903256",
+        "insect_id": "species-3400",
+        "plant_name": "クララ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903257",
+        "insect_id": "species-3400",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903258",
+        "insect_id": "species-3400",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903259",
+        "insect_id": "species-3400",
+        "plant_name": "クサギ",
+        "plant_family": "シソ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903260",
+        "insect_id": "species-3400",
+        "plant_name": "トウネズミモチ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903261",
+        "insect_id": "species-3400",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903262",
+        "insect_id": "species-3400",
+        "plant_name": "イヌザンショウ",
+        "plant_family": "ミカン科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903263",
+        "insect_id": "species-3400",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903264",
+        "insect_id": "species-3400",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903265",
+        "insect_id": "species-3400",
+        "plant_name": "ネムノキ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903266",
+        "insect_id": "species-3400",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903267",
+        "insect_id": "species-3400",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903282",
+        "insect_id": "species-3122",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903283",
+        "insect_id": "species-3122",
+        "plant_name": "イボタノキ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903284",
+        "insect_id": "species-3122",
+        "plant_name": "エゴノキ",
+        "plant_family": "エゴノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903285",
+        "insect_id": "species-3122",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903286",
+        "insect_id": "species-3122",
+        "plant_name": "フジ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903347",
+        "insect_id": "species-3062",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-903348",
+        "insect_id": "species-3062",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-society-journals-20261124-010",
+        "insect_id": "species-3400",
+        "plant_name": "ノブドウ",
+        "plant_family": "ブドウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "tentomushi-okamoto-foodplants-1995 p. 20",
+        "notes": "兵庫県高砂で採集 / 飼育した成虫は1963年7月27日に羽化"
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-017",
+        "insect_id": "species-3234",
+        "plant_name": "アカメガシワ",
+        "plant_family": "トウダイグサ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-015",
+        "insect_id": "species-3234",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-011",
+        "insect_id": "species-3234",
+        "plant_name": "オオマツヨイグサ",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-008",
+        "insect_id": "species-3234",
+        "plant_name": "オトコエシ",
+        "plant_family": "スイカズラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-002",
+        "insect_id": "species-3234",
+        "plant_name": "カントウヨメナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-010",
+        "insect_id": "species-3234",
+        "plant_name": "ガガイモ",
+        "plant_family": "キョウチクトウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-003",
+        "insect_id": "species-3234",
+        "plant_name": "コスモス",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-005",
+        "insect_id": "species-3234",
+        "plant_name": "サワヒヨドリ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-004",
+        "insect_id": "species-3234",
+        "plant_name": "セイタカアワダチソウ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-014",
+        "insect_id": "species-3234",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-007",
+        "insect_id": "species-3234",
+        "plant_name": "ツリガネニンジン",
+        "plant_family": "キキョウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-001",
+        "insect_id": "species-3234",
+        "plant_name": "ヒメジョオン",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-006",
+        "insect_id": "species-3234",
+        "plant_name": "ヒヨドリバナ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-009",
+        "insect_id": "species-3234",
+        "plant_name": "ヘクソカズラ",
+        "plant_family": "アカネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-013",
+        "insect_id": "species-3234",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-012",
+        "insect_id": "species-3234",
+        "plant_name": "マルバハギ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      },
+      {
+        "record_id": "host-flower-2008-no049-auditD-016",
+        "insect_id": "species-3234",
+        "plant_name": "リョウブ",
+        "plant_family": "リョウブ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "notes": ""
+      }
+    ],
+    "existing_notes": [],
+    "new_hosts": [
+      {
+        "record_id": "host-fvm2008-3234-inubiwa-fruit-20261224",
+        "insect_id": "species-3234",
+        "plant_name": "イヌビワ",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 89",
+        "notes": "熟したイヌビワなどの果実で吸汁することもあると記載されている。訪花とは別の成虫の摂食。"
+      },
+      {
+        "record_id": "host-fvm2008-3400-inubiwa-fruit-20261224",
+        "insect_id": "species-3400",
+        "plant_name": "イヌビワ",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "成虫",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 100",
+        "notes": "原典の Herpetogramma luctuosale zelleri として、腐ったイヌビワの果実を訪れて吸汁することもあると記載されている。訪花とは別の成虫の摂食。"
+      }
+    ],
+    "new_notes": [
+      {
+        "record_id": "note-fvm2008-3122-sap-20261224",
+        "insect_id": "species-3122",
+        "note_type": "生態情報",
+        "content": "成虫がクヌギなどの樹液に飛来することもある。摂食の有無は記載されていない。",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "page": "101",
+        "year": "2008"
+      },
+      {
+        "record_id": "note-fvm2008-3062-aquatic-moss-20261224",
+        "insect_id": "species-3062",
+        "note_type": "生態情報",
+        "content": "幼虫は流水中のコケ類を摂食することが知られているとの記載がある。コケの種や具体的な摂食部位は記載されていない。",
+        "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+        "page": "103",
+        "year": "2008"
+      }
+    ],
+    "source_images": [
+      {
+        "path": "/tmp/prey-fvm-method-05.jpg",
+        "sha256": "ff6c51764eeac1366a0e82be62dc69da2b7b5d4fb091dfc6c3a72769471ed5a0",
+        "page": 89
+      },
+      {
+        "path": "/tmp/prey-fvm-method-11.jpg",
+        "sha256": "ff769e469453ca44420cfb262d17200aea2b74a851e1da8e1ca410b2e661b6f1",
+        "page": "100–101"
+      },
+      {
+        "path": "/tmp/prey-fvm-method-12.jpg",
+        "sha256": "09597283a18518ea5f1a95a6b065e50be7881d7782fa2b427dacbb68b1fe76cf",
+        "page": 103
+      }
+    ]
+  },
+  "tables": {
+    "hostplants": {
+      "changed": [],
+      "inserted": [
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "host-fvm2008-3234-inubiwa-fruit-20261224",
+            "insect_id": "species-3234",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "果実",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 89",
+            "notes": "熟したイヌビワなどの果実で吸汁することもあると記載されている / 訪花とは別の成虫の摂食"
+          },
+          "raw": "host-fvm2008-3234-inubiwa-fruit-20261224,species-3234,イヌビワ,クワ科,文献,果実,成虫,花を訪れる蛾たち　知られざる姿を求めて p. 89,熟したイヌビワなどの果実で吸汁することもあると記載されている / 訪花とは別の成虫の摂食\r\n"
+        },
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "host-fvm2008-3400-inubiwa-fruit-20261224",
+            "insect_id": "species-3400",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "果実",
+            "life_stage": "成虫",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて p. 100",
+            "notes": "原典の Herpetogramma luctuosale zelleri として、腐ったイヌビワの果実を訪れて吸汁することもあると記載されている / 訪花とは別の成虫の摂食"
+          },
+          "raw": "host-fvm2008-3400-inubiwa-fruit-20261224,species-3400,イヌビワ,クワ科,文献,果実,成虫,花を訪れる蛾たち　知られざる姿を求めて p. 100,原典の Herpetogramma luctuosale zelleri として、腐ったイヌビワの果実を訪れて吸汁することもあると記載されている / 訪花とは別の成虫の摂食\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "changed": [],
+      "inserted": [
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "note-fvm2008-3122-sap-20261224",
+            "insect_id": "species-3122",
+            "note_type": "生態情報",
+            "content": "成虫がクヌギなどの樹液に飛来することもある。摂食の有無は記載されていない。",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "page": "101",
+            "year": "2008"
+          },
+          "raw": "note-fvm2008-3122-sap-20261224,species-3122,生態情報,成虫がクヌギなどの樹液に飛来することもある。摂食の有無は記載されていない。,花を訪れる蛾たち　知られざる姿を求めて,101,2008\r\n"
+        },
+        {
+          "source": "FVM4",
+          "record": {
+            "record_id": "note-fvm2008-3062-aquatic-moss-20261224",
+            "insect_id": "species-3062",
+            "note_type": "生態情報",
+            "content": "幼虫は流水中のコケ類を摂食することが知られているとの記載がある。コケの種や具体的な摂食部位は記載されていない。",
+            "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+            "page": "103",
+            "year": "2008"
+          },
+          "raw": "note-fvm2008-3062-aquatic-moss-20261224,species-3062,生態情報,幼虫は流水中のコケ類を摂食することが知られているとの記載がある。コケの種や具体的な摂食部位は記載されていない。,花を訪れる蛾たち　知られざる姿を求めて,103,2008\r\n"
+        }
+      ]
+    }
+  }
+}

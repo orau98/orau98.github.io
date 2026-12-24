@@ -1,3 +1,4 @@
+import {projectBiologyHostRaw} from './biology21-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/chuho156-h685-sour
 export const chuho156Fixture=JSON.parse(bytes);
 const f=chuho156Fixture,plain=({__recordIndex,...r})=>r;
 export function projectChuho156PriorCsv(raw){
+ raw=projectBiologyHostRaw(raw);
  assert.equal(digest(raw),f.after_host_csv_sha256);
  const arr=toObjects(parseCsv(raw)).map(plain),m=new Map(arr.map(z=>[z.record_id,z]));
  assert.equal(m.size,arr.length);assert.equal(arr.length,f.after_count);

@@ -1,0 +1,73 @@
+{
+  "original": {
+    "scope": "Agrilus nipponigena Obenberger, 1935 p142 Plate 34 no.97, female voucher emergence from トキワガキ in Mie, exact original; not direct feeding stage or plant part or rearing method. Preserve general カキ and マメガキ same source rows.",
+    "before": [
+      {
+        "record_id": "hostplant-004625",
+        "insect_id": "species-10096",
+        "plant_name": "カキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-004626",
+        "insect_id": "species-10096",
+        "plant_name": "マメガキ",
+        "plant_family": "カキノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      }
+    ],
+    "insert": {
+      "record_id": "host-bup142-agrilus-nipponigena-tokiwagaki-20261224",
+      "insect_id": "species-10096",
+      "plant_name": "トキワガキ",
+      "plant_family": "カキノキ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産タマムシ大図鑑 p. 142",
+      "notes": "三重県紀和町木津呂で2002年5月20〜28日にトキワガキから羽化脱出した雌標本（秋田勝己採集）の記録"
+    },
+    "source": {
+      "path": "/tmp/atlas07_c/tama-18.jpg",
+      "sha256": "75cd8c0ed91a1568ffea0510d29f7d54e88bdc68b0cdbd9a8c093b580c2002fa",
+      "page": "142"
+    },
+    "plant_profile_id": "plant-profile-003197",
+    "plant_profile_sci": "Diospyros morrisiana"
+  },
+  "tables": {
+    "hostplants": {
+      "changed": [],
+      "inserted": [
+        {
+          "source": "Bup142",
+          "record": {
+            "record_id": "host-bup142-agrilus-nipponigena-tokiwagaki-20261224",
+            "insect_id": "species-10096",
+            "plant_name": "トキワガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑 p. 142",
+            "notes": "三重県紀和町木津呂で2002年5月20〜28日にトキワガキから羽化脱出した雌標本（秋田勝己採集）の記録"
+          },
+          "raw": "host-bup142-agrilus-nipponigena-tokiwagaki-20261224,species-10096,トキワガキ,カキノキ科,,,,日本産タマムシ大図鑑 p. 142,三重県紀和町木津呂で2002年5月20〜28日にトキワガキから羽化脱出した雌標本（秋田勝己採集）の記録\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "changed": [],
+      "inserted": []
+    }
+  }
+}

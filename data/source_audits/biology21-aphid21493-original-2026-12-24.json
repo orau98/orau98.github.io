@@ -1,0 +1,442 @@
+{
+  "original": {
+    "existing_hosts": [
+      {
+        "record_id": "hostplant-902307",
+        "insect_id": "species-21493",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "葉裏にも寄生し、コロニーは小さい"
+      },
+      {
+        "record_id": "hostplant-902308",
+        "insect_id": "species-21493",
+        "plant_name": "アセビ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "葉裏にも寄生し、コロニーは小さい"
+      },
+      {
+        "record_id": "hostplant-902309",
+        "insect_id": "species-21493",
+        "plant_name": "クチナシ",
+        "plant_family": "アカネ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "葉裏にも寄生し、コロニーは小さい"
+      },
+      {
+        "record_id": "hostplant-902310",
+        "insect_id": "species-21493",
+        "plant_name": "チャノキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "葉裏にも寄生し、コロニーは小さい"
+      },
+      {
+        "record_id": "hostplant-902311",
+        "insect_id": "species-21493",
+        "plant_name": "ミカン類",
+        "plant_family": "ミカン科",
+        "observation_type": "文献",
+        "plant_part": "新梢の茎",
+        "life_stage": "",
+        "reference": "日本原色アブラムシ図鑑",
+        "notes": "葉裏にも寄生し、コロニーは小さい"
+      },
+      {
+        "record_id": "host-literature2-20261201-236",
+        "insect_id": "species-21493",
+        "plant_name": "ヤブニッケイ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "成虫",
+        "reference": "matsumoto-2024-chiba-aphids p. 124",
+        "notes": "千葉県立中央博物館生態園で採集（標本番号 22523）"
+      },
+      {
+        "record_id": "host-literature2-20261201-237",
+        "insect_id": "species-21493",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "成虫",
+        "reference": "matsumoto-2024-chiba-aphids p. 124",
+        "notes": "千葉県立中央博物館生態園で採集（標本番号 23407）"
+      },
+      {
+        "record_id": "host-matsumoto2001-ins-14",
+        "insect_id": "species-21493",
+        "plant_name": "クスノキ",
+        "plant_family": "クスノキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "新梢",
+        "life_stage": "成虫",
+        "reference": "松本嘉幸 (2001) 自然教育園のアブラムシ類. 自然教育園報告33号 p. 333",
+        "notes": "東京都・自然教育園（2000-04-19・00406）"
+      }
+    ],
+    "existing_notes": [
+      {
+        "record_id": "note-aphid-guide-a065-species-21493-ecology",
+        "insect_id": "species-21493",
+        "note_type": "生態情報",
+        "content": "クスノキなど多くの植物に寄生し、新梢の茎に小さなコロニーを形成することが多い。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "289",
+        "year": ""
+      }
+    ],
+    "changes": [
+      {
+        "before": {
+          "record_id": "hostplant-902307",
+          "insect_id": "species-21493",
+          "plant_name": "クスノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        "after": {
+          "record_id": "hostplant-902307",
+          "insect_id": "species-21493",
+          "plant_name": "クスノキ",
+          "plant_family": "クスノキ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "コロニーは小さい"
+        }
+      },
+      {
+        "before": {
+          "record_id": "hostplant-902308",
+          "insect_id": "species-21493",
+          "plant_name": "アセビ",
+          "plant_family": "ツツジ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        "after": {
+          "record_id": "hostplant-902308",
+          "insect_id": "species-21493",
+          "plant_name": "アセビ",
+          "plant_family": "ツツジ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "コロニーは小さい"
+        }
+      },
+      {
+        "before": {
+          "record_id": "hostplant-902309",
+          "insect_id": "species-21493",
+          "plant_name": "クチナシ",
+          "plant_family": "アカネ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        "after": {
+          "record_id": "hostplant-902309",
+          "insect_id": "species-21493",
+          "plant_name": "クチナシ",
+          "plant_family": "アカネ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "コロニーは小さい"
+        }
+      },
+      {
+        "before": {
+          "record_id": "hostplant-902310",
+          "insect_id": "species-21493",
+          "plant_name": "チャノキ",
+          "plant_family": "ツバキ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        "after": {
+          "record_id": "hostplant-902310",
+          "insect_id": "species-21493",
+          "plant_name": "チャノキ",
+          "plant_family": "ツバキ科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "コロニーは小さい"
+        }
+      },
+      {
+        "before": {
+          "record_id": "hostplant-902311",
+          "insect_id": "species-21493",
+          "plant_name": "ミカン類",
+          "plant_family": "ミカン科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "葉裏にも寄生し、コロニーは小さい"
+        },
+        "after": {
+          "record_id": "hostplant-902311",
+          "insect_id": "species-21493",
+          "plant_name": "ミカン類",
+          "plant_family": "ミカン科",
+          "observation_type": "文献",
+          "plant_part": "新梢の茎",
+          "life_stage": "",
+          "reference": "日本原色アブラムシ図鑑",
+          "notes": "コロニーは小さい"
+        }
+      }
+    ],
+    "new_host": {
+      "record_id": "host-aphid-guide-a065-21493-shuro-20261224",
+      "insect_id": "species-21493",
+      "plant_name": "シュロ",
+      "plant_family": "ヤシ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑 p. 289",
+      "notes": "広島文理大構内のシュロの花に寄生するコロニーを著者が確認した。"
+    },
+    "source_images": [
+      {
+        "path": "/tmp/prey-aphid511/p-033.jpg",
+        "sha256": "34b5fd3dbb2bf8b2b9541ebdc1e4929a9f86c8005be002f2f176ab3345539e60",
+        "page": 289
+      }
+    ],
+    "plant_profile": {
+      "profile_id": "plant-profile-000719",
+      "plant_name": "シュロ",
+      "scientific_name": "Trachycarpus fortunei",
+      "family": "ヤシ科",
+      "family_latin": "ARECACEAE",
+      "genus_jp": "シュロ属",
+      "genus_scientific": "Trachycarpus",
+      "habit": "常緑高木",
+      "height": "3～7 m",
+      "flower_period": "5～6月",
+      "distribution": "九州南部のものは自生と推定される。暖地では広く栽培される。中国にも分布する。",
+      "habitat": "暖地で広く栽培される",
+      "similar_taxa": "トウジュロ",
+      "distinguishing_features": "トウジュロは葉が剛直で青みが強く、葉先が折れて垂れず、葉柄は1 m以下でシュロより短い。花序には花を密生する",
+      "printed_page": "202",
+      "source": "日本の野生植物 第1巻",
+      "page": "102",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    }
+  },
+  "tables": {
+    "hostplants": {
+      "changed": [
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902307",
+            "insect_id": "species-21493",
+            "plant_name": "クスノキ",
+            "plant_family": "クスノキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902307",
+            "insect_id": "species-21493",
+            "plant_name": "クスノキ",
+            "plant_family": "クスノキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902307,species-21493,クスノキ,クスノキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902307,species-21493,クスノキ,クスノキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902308",
+            "insect_id": "species-21493",
+            "plant_name": "アセビ",
+            "plant_family": "ツツジ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902308",
+            "insect_id": "species-21493",
+            "plant_name": "アセビ",
+            "plant_family": "ツツジ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902308,species-21493,アセビ,ツツジ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902308,species-21493,アセビ,ツツジ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902309",
+            "insect_id": "species-21493",
+            "plant_name": "クチナシ",
+            "plant_family": "アカネ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902309",
+            "insect_id": "species-21493",
+            "plant_name": "クチナシ",
+            "plant_family": "アカネ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902309,species-21493,クチナシ,アカネ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902309,species-21493,クチナシ,アカネ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902310",
+            "insect_id": "species-21493",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902310",
+            "insect_id": "species-21493",
+            "plant_name": "チャノキ",
+            "plant_family": "ツバキ科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902310,species-21493,チャノキ,ツバキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902310,species-21493,チャノキ,ツバキ科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "source": "Aphid21493",
+          "before": {
+            "record_id": "hostplant-902311",
+            "insect_id": "species-21493",
+            "plant_name": "ミカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "葉裏にも寄生し、コロニーは小さい"
+          },
+          "after": {
+            "record_id": "hostplant-902311",
+            "insect_id": "species-21493",
+            "plant_name": "ミカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "新梢の茎",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑",
+            "notes": "コロニーは小さい"
+          },
+          "beforeRaw": "hostplant-902311,species-21493,ミカン類,ミカン科,文献,新梢の茎,,日本原色アブラムシ図鑑,葉裏にも寄生し、コロニーは小さい\r\n",
+          "afterRaw": "hostplant-902311,species-21493,ミカン類,ミカン科,文献,新梢の茎,,日本原色アブラムシ図鑑,コロニーは小さい\r\n",
+          "changedFields": [
+            "notes"
+          ]
+        }
+      ],
+      "inserted": [
+        {
+          "source": "Aphid21493",
+          "record": {
+            "record_id": "host-aphid-guide-a065-21493-shuro-20261224",
+            "insect_id": "species-21493",
+            "plant_name": "シュロ",
+            "plant_family": "ヤシ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花",
+            "life_stage": "",
+            "reference": "日本原色アブラムシ図鑑 p. 289",
+            "notes": "広島文理大構内のシュロの花に寄生するコロニーを著者が確認した"
+          },
+          "raw": "host-aphid-guide-a065-21493-shuro-20261224,species-21493,シュロ,ヤシ科,野外（国内）,花,,日本原色アブラムシ図鑑 p. 289,広島文理大構内のシュロの花に寄生するコロニーを著者が確認した\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "changed": [],
+      "inserted": []
+    }
+  }
+}

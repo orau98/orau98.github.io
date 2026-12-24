@@ -1,0 +1,329 @@
+{
+  "original": {
+    "scope": "Dicerca tibialis Lewis 1893 p119; exact explicit larval feeding モミ・スギ・ツガ 枯れ木, adult overwinter beneath スギ・ヒノキ・モミ bark; generic host list モミ・ヒノキ・ツガ; retain generic source role ヒノキ, clarify stage and evidence limitation, new スギ explicit larval food without inferred collection condition.",
+    "before": [
+      {
+        "record_id": "hostplant-004495",
+        "insect_id": "species-10024",
+        "plant_name": "モミ",
+        "plant_family": "マツ科",
+        "observation_type": "",
+        "plant_part": "枯れ木",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+      },
+      {
+        "record_id": "hostplant-004496",
+        "insect_id": "species-10024",
+        "plant_name": "ヒノキ",
+        "plant_family": "ヒノキ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-004497",
+        "insect_id": "species-10024",
+        "plant_name": "ツガ",
+        "plant_family": "マツ科",
+        "observation_type": "",
+        "plant_part": "枯れ木",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+      }
+    ],
+    "changed": [
+      {
+        "before": {
+          "record_id": "hostplant-004496",
+          "insect_id": "species-10024",
+          "plant_name": "ヒノキ",
+          "plant_family": "ヒノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": ""
+        },
+        "after": {
+          "record_id": "hostplant-004496",
+          "insect_id": "species-10024",
+          "plant_name": "ヒノキ",
+          "plant_family": "ヒノキ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑 p. 119",
+          "notes": "原典の寄主植物欄にヒノキとあるが、幼虫食害の記述はモミ・スギ・ツガの枯れ木 / ヒノキ樹皮下は成虫の越冬場所と明記される / ヒノキの幼虫摂食は原典から確認できない"
+        }
+      }
+    ],
+    "insert": {
+      "record_id": "host-bup119-dicerca-sugi-20261224",
+      "insect_id": "species-10024",
+      "plant_name": "スギ",
+      "plant_family": "ヒノキ科",
+      "observation_type": "",
+      "plant_part": "枯れ木",
+      "life_stage": "幼虫",
+      "reference": "日本産タマムシ大図鑑 p. 119",
+      "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+    },
+    "source": {
+      "path": "/tmp/atlas07_c/tama-06.jpg",
+      "sha256": "53acf19f5717d21a897cf042812fd61fc5aa7be99a745567b850a232dc7eddb0",
+      "page": "119"
+    },
+    "plant_profile_id": "plant-profile-000031",
+    "plant_profile_sci": "Cryptomeria japonica var. japonica",
+    "note_changes": [
+      {
+        "before": {
+          "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+          "insect_id": "species-10024",
+          "note_type": "生態情報",
+          "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+          "insect_id": "species-10024",
+          "note_type": "生態情報",
+          "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "119",
+          "year": ""
+        }
+      },
+      {
+        "before": {
+          "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+          "insect_id": "species-10024",
+          "note_type": "出現時期",
+          "content": "晩夏に羽化、越冬後再活動",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "",
+          "year": ""
+        },
+        "after": {
+          "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+          "insect_id": "species-10024",
+          "note_type": "出現時期",
+          "content": "晩夏に羽化、越冬後再活動",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "119",
+          "year": ""
+        }
+      }
+    ]
+  },
+  "tables": {
+    "hostplants": {
+      "changed": [
+        {
+          "source": "Bup119",
+          "before": {
+            "record_id": "hostplant-004496",
+            "insect_id": "species-10024",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-004496",
+            "insect_id": "species-10024",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産タマムシ大図鑑 p. 119",
+            "notes": "原典の寄主植物欄にヒノキとあるが、幼虫食害の記述はモミ・スギ・ツガの枯れ木 / ヒノキ樹皮下は成虫の越冬場所と明記される / ヒノキの幼虫摂食は原典から確認できない"
+          },
+          "beforeRaw": "hostplant-004496,species-10024,ヒノキ,ヒノキ科,,,,日本産タマムシ大図鑑,\r\n",
+          "afterRaw": "hostplant-004496,species-10024,ヒノキ,ヒノキ科,,,,日本産タマムシ大図鑑 p. 119,原典の寄主植物欄にヒノキとあるが、幼虫食害の記述はモミ・スギ・ツガの枯れ木 / ヒノキ樹皮下は成虫の越冬場所と明記される / ヒノキの幼虫摂食は原典から確認できない\r\n",
+          "changedFields": [
+            "reference",
+            "notes"
+          ]
+        }
+      ],
+      "inserted": [
+        {
+          "source": "Bup119",
+          "record": {
+            "record_id": "host-bup119-dicerca-sugi-20261224",
+            "insect_id": "species-10024",
+            "plant_name": "スギ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "",
+            "plant_part": "枯れ木",
+            "life_stage": "幼虫",
+            "reference": "日本産タマムシ大図鑑 p. 119",
+            "notes": "幼虫が枯れ木を食害する / 採集条件は特定されていない"
+          },
+          "raw": "host-bup119-dicerca-sugi-20261224,species-10024,スギ,ヒノキ科,,枯れ木,幼虫,日本産タマムシ大図鑑 p. 119,幼虫が枯れ木を食害する / 採集条件は特定されていない\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "changed": [
+        {
+          "source": "Bup119",
+          "before": {
+            "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "insect_id": "species-10024",
+            "note_type": "生態情報",
+            "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "insect_id": "species-10024",
+            "note_type": "生態情報",
+            "content": "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "119",
+            "year": ""
+          },
+          "beforeRaw": "note-tamamushi-10024-ecology-6e2d8954d8ce,species-10024,生態情報,幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。,日本産タマムシ大図鑑,,\r\n",
+          "afterRaw": "note-tamamushi-10024-ecology-6e2d8954d8ce,species-10024,生態情報,幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。,日本産タマムシ大図鑑,119,\r\n",
+          "changedFields": [
+            "page"
+          ]
+        },
+        {
+          "source": "Bup119",
+          "before": {
+            "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+            "insect_id": "species-10024",
+            "note_type": "出現時期",
+            "content": "晩夏に羽化、越冬後再活動",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-tamamushi-10024-emergence-34fae341eb55",
+            "insect_id": "species-10024",
+            "note_type": "出現時期",
+            "content": "晩夏に羽化、越冬後再活動",
+            "reference": "日本産タマムシ大図鑑",
+            "page": "119",
+            "year": ""
+          },
+          "beforeRaw": "note-tamamushi-10024-emergence-34fae341eb55,species-10024,出現時期,晩夏に羽化、越冬後再活動,日本産タマムシ大図鑑,,\r\n",
+          "afterRaw": "note-tamamushi-10024-emergence-34fae341eb55,species-10024,出現時期,晩夏に羽化、越冬後再活動,日本産タマムシ大図鑑,119,\r\n",
+          "changedFields": [
+            "page"
+          ]
+        }
+      ],
+      "inserted": []
+    }
+  },
+  "display_revision_compatibility": [
+    {
+      "id": "note-tamamushi-10024-ecology-6e2d8954d8ce",
+      "before": [
+        [
+          "species-10024",
+          "生態情報",
+          "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+          "日本産タマムシ大図鑑",
+          "",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "species-10024",
+            "生態情報",
+            "幼虫はモミ、スギ、ツガの枯れ木を食害する。成虫はスギ、ヒノキ、モミの樹皮下で越冬する。原産地は奈良県柏木。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ],
+      "after": [
+        [
+          "species-10024",
+          "生態情報",
+          "幼虫はモミ、スギ、ツガの枯れ木を食害し、成虫は晩夏に羽化脱出する。羽化した成虫は、スギやヒノキ、モミの樹皮下で越冬し、翌年に活動する。原産地は奈良県柏木。",
+          "日本産タマムシ大図鑑",
+          "119",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-ecology-6e2d8954d8ce",
+            "species-10024",
+            "生態情報",
+            "幼虫はモミ、スギ、ツガの枯れ木を食害する。成虫はスギ、ヒノキ、モミの樹皮下で越冬する。原産地は奈良県柏木。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "note-tamamushi-10024-emergence-34fae341eb55",
+      "before": [
+        [
+          "species-10024",
+          "出現時期",
+          "晩夏に羽化、越冬後再活動",
+          "日本産タマムシ大図鑑",
+          "",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-emergence-34fae341eb55",
+            "species-10024",
+            "出現時期",
+            "成虫は晩夏に羽化脱出し、越冬後に翌年再活動する。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ],
+      "after": [
+        [
+          "species-10024",
+          "出現時期",
+          "晩夏に羽化、越冬後再活動",
+          "日本産タマムシ大図鑑",
+          "119",
+          ""
+        ],
+        [
+          [
+            "note-tamamushi-10024-emergence-34fae341eb55",
+            "species-10024",
+            "出現時期",
+            "成虫は晩夏に羽化脱出し、越冬後に翌年再活動する。",
+            "日本産タマムシ大図鑑",
+            "119",
+            "2013"
+          ]
+        ]
+      ]
+    }
+  ]
+}
