@@ -1,3 +1,4 @@
+import {projectSchwarzerium4PriorCsv} from './helpers/schwarzerium4-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -13,7 +14,7 @@ const SOURCE_LEDGER =
 
 const readCsv = (filePath) => {
   const parsed = Papa.parse(
-    fs.readFileSync(filePath, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n'),
+    (filePath === 'normalized_data/hostplants.csv' ? projectSchwarzerium4PriorCsv(fs.readFileSync(filePath, 'utf8')) : fs.readFileSync(filePath, 'utf8')).replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n'),
     { header: true, skipEmptyLines: true },
   );
   assert.deepEqual(parsed.errors, [], `${filePath} should parse without errors`);

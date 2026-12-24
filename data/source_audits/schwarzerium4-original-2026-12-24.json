@@ -1,0 +1,573 @@
+{
+  "scope": "5 narrowed viridicyaneum rows + nominal matches, source p472 body-241 treats viridicyaneum distinct (only イロハモミジ). p728 index369 サカキ, pp746–747 index378 イタヤカエデ/メグスリノキ, p748 index379 カエデ類 only quadricollis. p730 index370 マルバマンサク only Oberea infranigrescens; adjacent フウ quadricollis. Both subspecies current マルバマンサク unsupported; no global negative or automatic correction. Preserve イロハモミジ because both original index names.",
+  "source_evidence": [
+    {
+      "current": {
+        "record_id": "host-kamikiri-shared-c23105a751fe",
+        "insect_id": "species-21881",
+        "plant_name": "サカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominal_matches": [
+        {
+          "record_id": "host-kamikiri-shared-b64993cacbdd",
+          "insect_id": "species-21880",
+          "plant_name": "サカキ",
+          "plant_family": "モッコク科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "status": "old quadricollis only (not viridicyaneum)",
+      "source_image": "/tmp/atlas_a_longhorn/index-369.jpg",
+      "sha256": "77ce766704dd2c326639323ae11bea407d9d75fdffd68b18d832392a46d8f275",
+      "printed_page": "728"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-shared-371150b108c5",
+        "insect_id": "species-21881",
+        "plant_name": "イタヤカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominal_matches": [
+        {
+          "record_id": "host-kamikiri-shared-e1d46a21d94a",
+          "insect_id": "species-21880",
+          "plant_name": "イタヤカエデ",
+          "plant_family": "ムクロジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "status": "old quadricollis only (not viridicyaneum)",
+      "source_image": "/tmp/atlas_a_longhorn/index-378.jpg",
+      "sha256": "cc44b5ed5ea5d361c9f206d2e107f04be8bf5e8b27161b3d1219fb7a17e36a29",
+      "printed_page": "746–747"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-shared-17dbb677dcab",
+        "insect_id": "species-21881",
+        "plant_name": "メグスリノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominal_matches": [
+        {
+          "record_id": "host-kamikiri-shared-ed97686dec38",
+          "insect_id": "species-21880",
+          "plant_name": "メグスリノキ",
+          "plant_family": "ムクロジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "status": "old quadricollis only (not viridicyaneum)",
+      "source_image": "/tmp/atlas_a_longhorn/index-378.jpg",
+      "sha256": "cc44b5ed5ea5d361c9f206d2e107f04be8bf5e8b27161b3d1219fb7a17e36a29",
+      "printed_page": "747"
+    },
+    {
+      "current": {
+        "record_id": "host-kamikiri-shared-b299cf2d5436",
+        "insect_id": "species-21881",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "nominal_matches": [
+        {
+          "record_id": "host-kamikiri-shared-13f38fac0f53",
+          "insect_id": "species-21880",
+          "plant_name": "カエデ類",
+          "plant_family": "ムクロジ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産カミキリムシ",
+          "notes": ""
+        }
+      ],
+      "status": "old quadricollis only (not viridicyaneum)",
+      "source_image": "/tmp/atlas_a_longhorn/index-379.jpg",
+      "sha256": "debeafafe6cf64d377e3d68a321d9e299825997385202399e89316a0919c42c1",
+      "printed_page": "748"
+    }
+  ],
+  "held_source_absence": {
+    "current": {
+      "record_id": "host-kamikiri-shared-c05be88882b7",
+      "insect_id": "species-21881",
+      "plant_name": "マルバマンサク",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    "nominal_matches": [
+      {
+        "record_id": "host-kamikiri-shared-5292f50556be",
+        "insect_id": "species-21880",
+        "plant_name": "マルバマンサク",
+        "plant_family": "マンサク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      }
+    ],
+    "status": "both source absent",
+    "source_image": "/tmp/atlas_a_longhorn/index-370.jpg",
+    "sha256": "abe42da0aeee54e54ebccdacf4aa97333fa781c63684cc19e178a7588ceb1bbe",
+    "printed_page": "730"
+  },
+  "archive": [
+    {
+      "before": {
+        "record_id": "host-kamikiri-shared-c23105a751fe",
+        "insect_id": "species-21881",
+        "plant_name": "サカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-shared-c23105a751fe,species-21881,サカキ,モッコク科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19472
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-shared-371150b108c5",
+        "insect_id": "species-21881",
+        "plant_name": "イタヤカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-shared-371150b108c5,species-21881,イタヤカエデ,ムクロジ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19579
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-shared-17dbb677dcab",
+        "insect_id": "species-21881",
+        "plant_name": "メグスリノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-shared-17dbb677dcab,species-21881,メグスリノキ,ムクロジ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19581
+    },
+    {
+      "before": {
+        "record_id": "host-kamikiri-shared-b299cf2d5436",
+        "insect_id": "species-21881",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産カミキリムシ",
+        "notes": ""
+      },
+      "beforeRaw": "host-kamikiri-shared-b299cf2d5436,species-21881,カエデ類,ムクロジ科,文献,,幼虫,日本産カミキリムシ,\r\n",
+      "original_line_index": 19588
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "host-KDB175183-0122",
+      "insect_id": "species-21880",
+      "plant_name": "ヤシャブシ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-b64993cacbdd",
+      "insect_id": "species-21880",
+      "plant_name": "サカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-5292f50556be",
+      "insect_id": "species-21880",
+      "plant_name": "マルバマンサク",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-c05be88882b7",
+      "insect_id": "species-21881",
+      "plant_name": "マルバマンサク",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-e1d46a21d94a",
+      "insect_id": "species-21880",
+      "plant_name": "イタヤカエデ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-ed97686dec38",
+      "insect_id": "species-21880",
+      "plant_name": "メグスリノキ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-f9239cbcade4",
+      "insect_id": "species-21880",
+      "plant_name": "イロハモミジ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-e63db6d57f98",
+      "insect_id": "species-21881",
+      "plant_name": "イロハモミジ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-13f38fac0f53",
+      "insect_id": "species-21880",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "protected_notes": [
+    {
+      "record_id": "note-1000991",
+      "insect_id": "species-21880",
+      "note_type": "出現時期",
+      "content": "6〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "",
+      "year": ""
+    },
+    {
+      "record_id": "note-1005496",
+      "insect_id": "species-21881",
+      "note_type": "出現時期",
+      "content": "7〜8月",
+      "reference": "日本産カミキリムシ",
+      "page": "472",
+      "year": ""
+    }
+  ],
+  "protected_positive_rows": [
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0183",
+      "insect_id": "species-21894",
+      "plant_name": "ヤマイバラ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0001",
+      "insect_id": "species-21885",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0547",
+      "insect_id": "species-22970",
+      "plant_name": "ケヤキ",
+      "plant_family": "ニレ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p179-l16414-species-21859",
+      "insect_id": "species-21859",
+      "plant_name": "スギ",
+      "plant_family": "ヒノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0540",
+      "insect_id": "species-21868",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-184-191-0011",
+      "insect_id": "species-21868",
+      "plant_name": "ハンノキ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-host-index-p183-l16812-species-21870",
+      "insect_id": "species-21870",
+      "plant_name": "カワヤナギ類",
+      "plant_family": "ヤナギ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0440",
+      "insect_id": "species-21939",
+      "plant_name": "ハゼノキ",
+      "plant_family": "ウルシ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0075",
+      "insect_id": "species-22650",
+      "plant_name": "サンザシ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0328",
+      "insect_id": "species-22110",
+      "plant_name": "アカメガシワ",
+      "plant_family": "トウダイグサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0054",
+      "insect_id": "species-22655",
+      "plant_name": "アコウ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "body_source": {
+    "path": "/tmp/atlas_a_longhorn/body-241.jpg",
+    "sha256": "394e6deea6da5084bef9d1f0e08eee9462e0034613512223f453d28e4c1a5019",
+    "printed_page": "472",
+    "evidence": "S. quadricollis separate species; S. viridicyaneum only イロハモミジ in actual host paragraph; p747 explicitly both under イロハモミジ."
+  },
+  "before_sha256": "53f18966df55bf837b0cc32ac8d8fb8ced9ff954469b01aa74a39048b094237f",
+  "after_sha256": "9bf41c0766ce3751ba2088ac9677f8312d71c7e68a763eda1981d4a09510864d",
+  "before_count": 21917,
+  "after_count": 21913,
+  "retained_same_insect_rows": [
+    {
+      "record_id": "host-KDB175183-0122",
+      "insect_id": "species-21880",
+      "plant_name": "ヤシャブシ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-b64993cacbdd",
+      "insect_id": "species-21880",
+      "plant_name": "サカキ",
+      "plant_family": "モッコク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-5292f50556be",
+      "insect_id": "species-21880",
+      "plant_name": "マルバマンサク",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-c05be88882b7",
+      "insect_id": "species-21881",
+      "plant_name": "マルバマンサク",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-e1d46a21d94a",
+      "insect_id": "species-21880",
+      "plant_name": "イタヤカエデ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-ed97686dec38",
+      "insect_id": "species-21880",
+      "plant_name": "メグスリノキ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-f9239cbcade4",
+      "insect_id": "species-21880",
+      "plant_name": "イロハモミジ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-e63db6d57f98",
+      "insect_id": "species-21881",
+      "plant_name": "イロハモミジ",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-shared-13f38fac0f53",
+      "insect_id": "species-21880",
+      "plant_name": "カエデ類",
+      "plant_family": "ムクロジ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "changes": []
+}
