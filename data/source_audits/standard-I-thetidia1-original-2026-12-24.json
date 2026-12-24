@@ -1,0 +1,42 @@
+{
+  "before_count": 21994,
+  "after_count": 21994,
+  "before_sha256": "48df0fa201eabe4bb696bc473b9695c1343d58ccb6556b15d31da6ada23b2e26",
+  "after_sha256": "329bf55e33ba10c2b8b565d71394d720f772ca833754f9d6fff033b7c6f3e546",
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-001362",
+        "insect_id": "species-3968",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-001362",
+        "insect_id": "species-3968",
+        "plant_name": "ヨモギ属",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "ヨモギ属の一種（種未同定）の記録 / 幼虫は葉裏の綿毛を体に密に付けている / 綿毛の少ない普通のヨモギは食べないとされる"
+      },
+      "beforeRaw": "hostplant-001362,species-3968,ヨモギ,キク科,文献,葉,幼虫,日本産蛾類標準図鑑1,\r\n",
+      "afterRaw": "hostplant-001362,species-3968,ヨモギ属,キク科,文献,,幼虫,日本産蛾類標準図鑑1,ヨモギ属の一種（種未同定）の記録 / 幼虫は葉裏の綿毛を体に密に付けている / 綿毛の少ない普通のヨモギは食べないとされる\r\n",
+      "page": 223,
+      "image": {
+        "path": "/tmp/cI/p-057.jpg",
+        "sha256": "40db4dc4012a965f6a2ae455b7a2e29d05fe9548ee3843455ccd658d4b829675"
+      },
+      "evidence": "ナミガタフタスジアオシャク Thetidia smaragdaria 寄主植物 ヨモギ（キク科）の一種が記録される。幼虫は葉裏の綿毛を体に密に着け、綿毛の少ない普通のヨモギは食べない。葉毛付着の記載は摂食部位の確証でない。"
+    }
+  ],
+  "retained_same_insect_rows": [],
+  "scope": "Single exact source rank/negative feeding correction, existing genus canonical ヨモギ属, no species inference. Correctly remove unsupported leaf feeding part."
+}
