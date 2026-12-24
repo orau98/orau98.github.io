@@ -317,8 +317,6 @@ export function notesBeforeCitation188(current) {
   }
   return prior;
 }
-// The integrated original-page audit supersedes only note016's citation.
-// All seven fields must match its sealed successor before projecting the old row.
 // Reconstruct the December evidence under its original ID without changing live rows.
 const bilobusNotes = ['note-kamikiri-comprehensive-65f1477e55b13e', 'note-kamikiri-comprehensive-765de70253343d'];
 function beforeBilobusMerge(current) {
@@ -332,8 +330,9 @@ function beforeBilobusMerge(current) {
   return prior;
 }
 
+// The integrated original-page audit supersedes only note016's citation.
+// All seven fields must match its sealed successor before projecting the old row.
 export function notesBeforeIntegrated117(current) {
-  current = beforeBilobusMerge(current);
   const raw = fs.readFileSync(new URL('../../data/source_audits/dec23-integrated117-2026-12-23.json', import.meta.url));
   assert.equal(sha(raw), '67ea15da3ac308aa16b7d1851417e24872160832de17369d68155b1c904e8d25',
     'Integrated117 successor ledger changed');
@@ -350,7 +349,7 @@ export function notesBeforeIntegrated117(current) {
   return prior;
 }
 export function notesBeforeContinuingOriginal(current) {
-  current = notesBeforeCitation188(notesBeforeKamikiriThree(notesBeforeIntegrated117(current)));
+  current = notesBeforeCitation188(notesBeforeKamikiriThree(notesBeforeIntegrated117(beforeBilobusMerge(current))));
   const additional=restoreExactNextNotes(current,additionalOriginalNoteLedger());
   const notes=restoreExactNextNotes(restoreExactNextNotes(additional,followingOriginalNoteLedger()),nextOriginalNoteLedger());
   const raw=fs.readFileSync(new URL('../../data/source_audits/continuing-original-general_notes-2026-12-23.json',import.meta.url));
