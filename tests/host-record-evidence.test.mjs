@@ -276,6 +276,20 @@ test('all retained normalized host records preserve source metadata instead of f
     aliasBlankIds.add(z.retired.record_id);
   }
   assert.deepEqual(aliasBlankIds,new Set(['hostplant-006139','hostplant-006209','hostplant-909156']));
+  // Nine exact original-image Coleophora records resolve blank observation
+  // categories as literature reports, not inferred wild feeding events.
+  const coleoRole9=JSON.parse(fs.readFileSync(new URL('../data/source_audits/standard-III-coleo-role9-original-2026-12-24.json',import.meta.url),'utf8'));
+  const coleoRole9BlankIds=new Set();
+  for(const z of coleoRole9.changes){
+    const id=z.before.record_id;
+    const {__recordIndex,...actual}=currentRows.get(id);
+    assert.deepEqual(actual,z.after,id);
+    assert.equal(z.before.observation_type,'',id);
+    assert.equal(z.after.observation_type,'文献',id);
+    assert.ok(records.has(id)&&!corrected.has(id),id);
+    corrected.add(id);coleoRole9BlankIds.add(id);
+  }
+  assert.deepEqual(coleoRole9BlankIds,new Set(['hostplant-901903','hostplant-901904','hostplant-901905','hostplant-901906','hostplant-901915','hostplant-901916','hostplant-901917','hostplant-901948','hostplant-901949']));
   const archivedBlankCount=archived.changes.length+2+aliasBlankIds.size;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');

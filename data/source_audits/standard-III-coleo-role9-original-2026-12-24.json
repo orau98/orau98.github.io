@@ -1,0 +1,292 @@
+{
+  "before_sha256": "8a15eb25644b874fb67d3822699bdcd7767dfc0c1d0df2f79ff4a274c5a12c76",
+  "after_sha256": "bd5e45d255a69346784ace2a7492469524e7791b944dde782a8c25b1d807cb10",
+  "before_count": 21994,
+  "after_count": 21994,
+  "changes": [
+    {
+      "before": {
+        "record_id": "hostplant-901903",
+        "insect_id": "species-1064",
+        "plant_name": "アカザ",
+        "plant_family": "ヒユ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901903",
+        "insect_id": "species-1064",
+        "plant_name": "アカザ",
+        "plant_family": "ヒユ科",
+        "observation_type": "文献",
+        "plant_part": "茎（虫こぶ）",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が茎に食入し、被害部が肥厚して虫こぶになると記載される"
+      },
+      "beforeRaw": "hostplant-901903,species-1064,アカザ,ヒユ科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901903,species-1064,アカザ,ヒユ科,文献,茎（虫こぶ）,幼虫,日本産蛾類標準図鑑3,幼虫が茎に食入し、被害部が肥厚して虫こぶになると記載される\r\n",
+      "page": 236,
+      "sourceImageName": "cole-119.jpg",
+      "sourceImageSha256": "8effe1804a343d3cf1350de22d1f4fe1628e65172e8fe2cb7dfd05ea7f48bdd9",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901904",
+        "insect_id": "species-1064",
+        "plant_name": "ハマアカザ",
+        "plant_family": "ヒユ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901904",
+        "insect_id": "species-1064",
+        "plant_name": "ハマアカザ",
+        "plant_family": "ヒユ科",
+        "observation_type": "文献",
+        "plant_part": "茎（虫こぶ）",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が茎に食入し、被害部が肥厚して虫こぶになると記載される"
+      },
+      "beforeRaw": "hostplant-901904,species-1064,ハマアカザ,ヒユ科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901904,species-1064,ハマアカザ,ヒユ科,文献,茎（虫こぶ）,幼虫,日本産蛾類標準図鑑3,幼虫が茎に食入し、被害部が肥厚して虫こぶになると記載される\r\n",
+      "page": 236,
+      "sourceImageName": "cole-119.jpg",
+      "sourceImageSha256": "8effe1804a343d3cf1350de22d1f4fe1628e65172e8fe2cb7dfd05ea7f48bdd9",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901905",
+        "insect_id": "species-1065",
+        "plant_name": "シロツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901905",
+        "insect_id": "species-1065",
+        "plant_name": "シロツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が実を食べ、シロツメクサに多いと記載される"
+      },
+      "beforeRaw": "hostplant-901905,species-1065,シロツメクサ,マメ科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901905,species-1065,シロツメクサ,マメ科,文献,果実,幼虫,日本産蛾類標準図鑑3,幼虫が実を食べ、シロツメクサに多いと記載される\r\n",
+      "page": 236,
+      "sourceImageName": "cole-119.jpg",
+      "sourceImageSha256": "8effe1804a343d3cf1350de22d1f4fe1628e65172e8fe2cb7dfd05ea7f48bdd9",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901906",
+        "insect_id": "species-1065",
+        "plant_name": "ムラサキツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901906",
+        "insect_id": "species-1065",
+        "plant_name": "ムラサキツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "果実",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が実を食べ、ムラサキツメクサには少ないと記載される"
+      },
+      "beforeRaw": "hostplant-901906,species-1065,ムラサキツメクサ,マメ科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901906,species-1065,ムラサキツメクサ,マメ科,文献,果実,幼虫,日本産蛾類標準図鑑3,幼虫が実を食べ、ムラサキツメクサには少ないと記載される\r\n",
+      "page": 236,
+      "sourceImageName": "cole-119.jpg",
+      "sourceImageSha256": "8effe1804a343d3cf1350de22d1f4fe1628e65172e8fe2cb7dfd05ea7f48bdd9",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901915",
+        "insect_id": "species-1072",
+        "plant_name": "ズミ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901915",
+        "insect_id": "species-1072",
+        "plant_name": "ズミ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "新芽、花",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "越冬後の幼虫は葉に潜らず、最初から新芽や花をかじって食べると記載される"
+      },
+      "beforeRaw": "hostplant-901915,species-1072,ズミ,バラ科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901915,species-1072,ズミ,バラ科,文献,新芽、花,幼虫,日本産蛾類標準図鑑3,越冬後の幼虫は葉に潜らず、最初から新芽や花をかじって食べると記載される\r\n",
+      "page": 238,
+      "sourceImageName": "cole-120.jpg",
+      "sourceImageSha256": "b31ee51ab906307f9c4cd58b116ef95f1da3b9dfb4f1d248e2b3263388d31abe",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901916",
+        "insect_id": "species-1072",
+        "plant_name": "エゾノコリンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901916",
+        "insect_id": "species-1072",
+        "plant_name": "エゾノコリンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "新芽、花",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "越冬後の幼虫は葉に潜らず、最初から新芽や花をかじって食べると記載される"
+      },
+      "beforeRaw": "hostplant-901916,species-1072,エゾノコリンゴ,バラ科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901916,species-1072,エゾノコリンゴ,バラ科,文献,新芽、花,幼虫,日本産蛾類標準図鑑3,越冬後の幼虫は葉に潜らず、最初から新芽や花をかじって食べると記載される\r\n",
+      "page": 238,
+      "sourceImageName": "cole-120.jpg",
+      "sourceImageSha256": "b31ee51ab906307f9c4cd58b116ef95f1da3b9dfb4f1d248e2b3263388d31abe",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901917",
+        "insect_id": "species-1072",
+        "plant_name": "リンゴ",
+        "plant_family": "",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901917",
+        "insect_id": "species-1072",
+        "plant_name": "リンゴ",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "新芽、花",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "寄主植物欄は栽培リンゴ / 越冬後の幼虫は葉に潜らず、最初から新芽や花をかじって食べると記載される"
+      },
+      "beforeRaw": "hostplant-901917,species-1072,リンゴ,,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901917,species-1072,リンゴ,,文献,新芽、花,幼虫,日本産蛾類標準図鑑3,寄主植物欄は栽培リンゴ / 越冬後の幼虫は葉に潜らず、最初から新芽や花をかじって食べると記載される\r\n",
+      "page": 238,
+      "sourceImageName": "cole-120.jpg",
+      "sourceImageSha256": "b31ee51ab906307f9c4cd58b116ef95f1da3b9dfb4f1d248e2b3263388d31abe",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901948",
+        "insect_id": "species-1094",
+        "plant_name": "ノコギリソウ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901948",
+        "insect_id": "species-1094",
+        "plant_name": "ノコギリソウ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "頭花",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が頭花に食入し、その後に筒巣をつくると記載される"
+      },
+      "beforeRaw": "hostplant-901948,species-1094,ノコギリソウ,キク科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901948,species-1094,ノコギリソウ,キク科,文献,頭花,幼虫,日本産蛾類標準図鑑3,幼虫が頭花に食入し、その後に筒巣をつくると記載される\r\n",
+      "page": 241,
+      "sourceImageName": "cole-121.jpg",
+      "sourceImageSha256": "3c3667c5114b79dbcec009d62a36417c97b1e3ddd9fd02b0590f9268fbe82ede",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901949",
+        "insect_id": "species-1094",
+        "plant_name": "セイヨウノコギリソウ",
+        "plant_family": "キク科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-901949",
+        "insect_id": "species-1094",
+        "plant_name": "セイヨウノコギリソウ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "頭花",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が頭花に食入し、その後に筒巣をつくると記載される"
+      },
+      "beforeRaw": "hostplant-901949,species-1094,セイヨウノコギリソウ,キク科,,,幼虫,日本産蛾類標準図鑑3,\r\n",
+      "afterRaw": "hostplant-901949,species-1094,セイヨウノコギリソウ,キク科,文献,頭花,幼虫,日本産蛾類標準図鑑3,幼虫が頭花に食入し、その後に筒巣をつくると記載される\r\n",
+      "page": 241,
+      "sourceImageName": "cole-121.jpg",
+      "sourceImageSha256": "3c3667c5114b79dbcec009d62a36417c97b1e3ddd9fd02b0590f9268fbe82ede",
+      "scope": "原画像に明記される部位のみ。個別野外観察の推定なし。寄主名・科・昆虫ID・出典・幼虫不変。"
+    }
+  ],
+  "retained_same_insect_rows": [
+    {
+      "record_id": "host-literature2-20261201-029",
+      "insect_id": "species-1064",
+      "plant_name": "ホソバハマアカザ",
+      "plant_family": "ヒユ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "茎",
+      "life_stage": "幼虫",
+      "reference": "yoshida-2024-atriplex",
+      "notes": "有明海沿岸の干潟で、幼虫がホソバハマアカザ Atriplex patens の茎に虫えいを形成することを確認した"
+    }
+  ],
+  "scope": "Nine exact Standard III Coleophora roles/parts. Original diagnosis stem gall, fruit, new buds/flowers post-overwinter and head flowers, no direct event locality inferred. Literature instead of unrecorded observation, retain all host and insect identities and existing larval stage/reference. Independent Yoshida Atriplex record strictly protected."
+}
