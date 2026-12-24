@@ -335,8 +335,8 @@ species-0305,Tineidae,ヒロズコガ科,Siloscinae,ホソミヒロズコガ亜�
 species-0306,Tineidae,ヒロズコガ科,Euplocaminae,クシヒゲヒロズコガ亜科,,,Psecadioides,,aspersus,,Butler,1881,クロクモヒロズコガ,,,,"Psecadioides aspersus Butler, 1881",,,
 species-0307,Tineidae,ヒロズコガ科,Euplocaminae,クシヒゲヒロズコガ亜科,,,Psecadioides,,tanylopha,,(Meyrick),1932,チャイロクシヒゲヒロズコガ,,,,"Psecadioides tanylopha (Meyrick, 1932)",,,
 species-0308,Tineidae,ヒロズコガ科,incertae sedis,ヒロズコガ科 亜科所属不明,,,Pelecystola,,strigosa,,(Moore),1888,クシヒゲキヒロズコガ,,,,"Pelecystola strigosa (Moore, 1888)",,,
-species-0309,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。"
-species-0310,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,キノコヒモミノガ,,,,Gen. sp.,,,"文献での暫定表記は「Gen. sp. of Nakamura, 1977」。"
+species-0309,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。"
+species-0310,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,キノコヒモミノガ,,,,Gen. sp.,,,"文献での暫定表記は「Gen. sp. of Nakamura, 1977」。"
 species-0311,Psychidae,ミノガ科,,,,,Ceratosticha,,leptodeta,,Meyrick,1935,ヒロズミノガ,,,,"Ceratosticha leptodeta Meyrick, 1935",,,
 species-0312,Psychidae,ミノガ科,,,,,Ceratosticha,,sp.,,,,オオヒロズミノガ,,,,Ceratosticha sp.,,,"文献での暫定表記は「Ceratosticha sp. of Saigusa, 2013」。"
 species-0313,Psychidae,ミノガ科,,,,,Eumasia,,viridilichenella,,Saigusa & Sugimoto,2005,ミドリチイヒロズミノガ,ミドリチィヒロズミノガ,,,"Eumasia viridilichenella Saigusa & Sugimoto, 2005",,,
@@ -370,7 +370,7 @@ species-0340,Psychidae,ミノガ科,,,,,Nipponopsyche,,fuscescens,,Yazaki,1926,�
 species-0341,Psychidae,ミノガ科,,,,,Canephora,,pungelerii,,(Heylaerts),1900,キタクロミノガ,,,,"Canephora pungelerii (Heylaerts, 1900)",,,
 species-0342,Psychidae,ミノガ科,,,,,Canephora,,hirsuta,,(Poda),1761,オオキタクロミノガ,,,,"Canephora hirsuta (Poda, 1761)",,,
 species-0343,Psychidae,ミノガ科,,,,,Sterrhopterix,,fusca,,(Haworth),1809,ヒメカラフトミノガ,,,,"Sterrhopterix fusca (Haworth, 1809)",,,
-species-0344,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,"文献での暫定表記は「Gen. sp. of Doi, 2005」。"
+species-0344,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,"文献での暫定表記は「Gen. sp. of Doi, 2005」。"
 species-0345,Roeslerstammiidae,ヒカリバコガ科,,,,,Roeslerstammia,,pronubella,,(Denis & Schiffermüller),1775,ムジヒカリバコガ,,,,"Roeslerstammia pronubella (Denis & Schiffermüller, 1775)",,,
 species-0346,Roeslerstammiidae,ヒカリバコガ科,,,,,Roeslerstammia,,erxlebella,,(Fabricius),1787,アトキヒカリバコガ,,,,"Roeslerstammia erxlebella (Fabricius, 1787)",,,
 species-0347,Roeslerstammiidae,ヒカリバコガ科,,,,,Telethera,,blepharacma,,Meyrick,1913,ヨツメナガヒゲガ,,,,"Telethera blepharacma Meyrick, 1913",,,
@@ -5007,7 +5007,7 @@ species-2473,Urodidae,メスハリオガ科,,,,,Wockia,,magna,,Sohn,2014,イッ�
 species-2474,Urodidae,メスハリオガ科,,,,,Wockia,,koreana,,Sohn,2008,チャオビメスハリオガ,,,,"Wockia koreana Sohn, 2008",,新記録・再分類等,
 species-2475,Schreckensteiniidae,ホソマイコガ科,,,,,Schreckensteinia,,festaliella,,(Hübner),[1819],タテジマホソマイコガ,,,,"Schreckensteinia festaliella (Hübner, [1819])",,,
 species-2476,Schreckensteiniidae,ホソマイコガ科,,,,,Corsocasis,,coronias,,Meyrick,1912,クロホソマイコガ,,クロマイコガ,,"Corsocasis coronias Meyrick, 1912",,,
-species-2477,Schreckensteiniidae,ホソマイコガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,シダシロコガ,,,,Gen. sp.,,未同定種の追加,"文献での暫定表記は「Gen. sp, of Suzuki, et al., 2018」。"
+species-2477,Schreckensteiniidae,ホソマイコガ科,,,,,Gen.,,sp.,,,,シダシロコガ,,,,Gen. sp.,,未同定種の追加,"文献での暫定表記は「Gen. sp, of Suzuki, et al., 2018」。"
 species-2478,Epermeniidae,ササベリガ科,Epermeniinae,ササベリガ亜科,,,Epermenia,,fulviguttella,,(Zeller),1839,キモンクロササベリガ,,,,"Epermenia fulviguttella (Zeller, 1839)",,,
 species-2479,Epermeniidae,ササベリガ科,Epermeniinae,ササベリガ亜科,,,Epermenia,,pulchra,,(Gaedike),1993,トサカササベリガ,,,,"Epermenia pulchra (Gaedike, 1993)",,,
 species-2480,Epermeniidae,ササベリガ科,Epermeniinae,ササベリガ亜科,,,Epermenia,,chasanica,,Gaedike,1993,サビイロササベリガ,,ウスグロヒメササベリガ,,"Epermenia chasanica Gaedike, 1993",,,
