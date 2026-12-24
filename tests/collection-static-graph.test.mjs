@@ -35,7 +35,11 @@ test('no graph edge for any of the four original and three source-audited collec
   const added=source.changes.filter(c=>c.after.observation_type==='採集植物'&&c.before.observation_type!=='採集植物');
   assert.deepEqual(added.map(c=>c.id).sort(),['host-society-journals-20261124-023','host-society-journals-20261124-024','hostplant-005325'].sort());
   for(const c of added) assert.deepEqual(all.find(r=>r.record_id===c.id),c.after,c.id);
-  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707',...added.map(c=>c.id),...addedPrey.map(c=>c.record_id)].sort());
+  const sugi165=JSON.parse(readFileSync(new URL('../data/source_audits/sugi165-pupa-original-2026-12-23.json',import.meta.url),'utf8'));
+  assert.equal(sugi165.id,'hostplant-906664');
+  assert.equal(sugi165.after.observation_type,'採集植物');
+  assert.deepEqual(all.find(r=>r.record_id===sugi165.id),sugi165.after);
+  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707',...added.map(c=>c.id),...addedPrey.map(c=>c.record_id),sugi165.id].sort());
   assert.equal(rows.map(normalizeHostRecord).filter(r=>getFoodWebPlantRole(r,r.name)).length,0);
 });
 test('static collection evidence filters by role and alias and escapes untrusted record text',()=>{
