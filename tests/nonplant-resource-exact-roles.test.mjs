@@ -1,3 +1,4 @@
+import {projectStdIIAdjacentNext12PriorCsv,stdIIAdjacentNext12Fixture} from './helpers/stdII-adjacentnext12-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -184,9 +185,17 @@ test('only verified exact resource names leave host classification; full-data ro
       assert(!getPlantUsage(info).hostPlants.includes(b.name),row.record_id);
     }else assert.deepEqual(a,b,row.record_id);
   });
-  assert.deepEqual(changed.sort(),expected);
-  assert.equal(rolePairs.get('host→other'), expected.length);
-  assert.equal([...rolePairs].filter(([key])=>{const [a,b]=key.split('→');return a===b;}).reduce((sum,[,n])=>sum+n,0), rows.length-expected.length);
+  // Keep the historical full-resource guard and require the one exact source-proven retirement.
+  const priorRows=Papa.parse(projectStdIIAdjacentNext12PriorCsv(read('normalized_data/hostplants.csv')),{header:true,skipEmptyLines:true}).data;
+  const retiredResources=stdIIAdjacentNext12Fixture.candidates.filter(z=>expected.includes(z.before.record_id));
+  assert.deepEqual(retiredResources.map(z=>z.before.record_id),['hostplant-901143']);
+  assert.deepEqual(priorRows.find(z=>z.record_id==='hostplant-901143'),retiredResources[0].before);
+  assert.equal(rows.some(z=>z.record_id==='hostplant-901143'),false);
+  const liveExpected=expected.filter(id=>id!=='hostplant-901143');
+  assert.deepEqual([...changed,'hostplant-901143'].sort(),expected);
+  assert.deepEqual(changed.sort(),liveExpected);
+  assert.equal(rolePairs.get('host→other'), liveExpected.length);
+  assert.equal([...rolePairs].filter(([key])=>{const [a,b]=key.split('→');return a===b;}).reduce((sum,[,n])=>sum+n,0), rows.length-liveExpected.length);
   for(const [id,name] of [['species-4737','苔類'],['species-2031','蘚苔類']]) {
     assert(getPlantUsage(grouped(after,id)).hostPlants.includes(name),name);
   }

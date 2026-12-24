@@ -1,0 +1,1387 @@
+{
+  "scope": "Twelve independently original-image verified Standard II wrong source associations; exact counterpart rows preserved. No new host claim or change of resource role.",
+  "before_count": 22021,
+  "before_sha256": "faa89d5a54ecb96ee43df1d843042077d3cd8c53ef310e4c72b153fed84e4928",
+  "after_count": 22009,
+  "after_sha256": "90f3064878aa61d57575eecf2a5643b23e868c2d7db3826bd978a8cf3082a7d6",
+  "candidates": [
+    {
+      "before": {
+        "record_id": "hostplant-002412",
+        "insect_id": "species-4644",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002413",
+          "insect_id": "species-4645",
+          "plant_name": "ミズナラ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "135",
+      "original_images": [
+        {
+          "path": "/tmp/cII/009.jpg",
+          "sha256": "e6976dad942a42b329a8d3d7c534ed738dc8b08d34e2337ccc61ae81f97f762d"
+        }
+      ],
+      "evidence": "ニトベシャチホコ Peridea aliena はカマツカとズミのみ、アカネシャチホコ P. lativitta の寄主欄にミズナラが掲載される。",
+      "original_text": "hostplant-002412,species-4644,ミズナラ,ブナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 2322,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4644",
+        "family": "Notodontidae",
+        "family_jp": "シャチホコガ科",
+        "subfamily": "Notodontinae",
+        "subfamily_jp": "ウチキシャチホコ亜科",
+        "tribe": "Notodontini",
+        "tribe_jp": "ウチキシャチホコ族",
+        "genus": "Peridea",
+        "subgenus": "",
+        "species": "aliena",
+        "subspecies": "",
+        "author": "(Staudinger)",
+        "year": "1892",
+        "japanese_name": "ニトベシャチホコ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Peridea aliena (Staudinger, 1892)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4645",
+          "family": "Notodontidae",
+          "family_jp": "シャチホコガ科",
+          "subfamily": "Notodontinae",
+          "subfamily_jp": "ウチキシャチホコ亜科",
+          "tribe": "Notodontini",
+          "tribe_jp": "ウチキシャチホコ族",
+          "genus": "Peridea",
+          "subgenus": "",
+          "species": "lativitta",
+          "subspecies": "",
+          "author": "(Wileman)",
+          "year": "1911",
+          "japanese_name": "アカネシャチホコ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Peridea lativitta (Wileman, 1911)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-003866",
+        "insect_id": "species-5837",
+        "plant_name": "ホシダ",
+        "plant_family": "ヒメシダ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003871",
+          "insect_id": "species-5838",
+          "plant_name": "ホシダ",
+          "plant_family": "ヒメシダ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "318",
+      "original_images": [
+        {
+          "path": "/tmp/cII/101.jpg",
+          "sha256": "614406d867f6bd372f1f1f0ef2ddab24e2d1923e1c0c5d5a89131aa6ccba9e9b"
+        }
+      ],
+      "evidence": "ナカウスツマキリヨトウ Callopistria maillardi にホシダは掲載されない。直後のアミメツマキリヨトウ C. aethiops に掲載される。",
+      "original_text": "hostplant-003866,species-5837,ホシダ,ヒメシダ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 3678,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5837",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Eriopinae",
+        "subfamily_jp": "ツマキリヨトウ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Callopistria",
+        "subgenus": "",
+        "species": "maillardi",
+        "subspecies": "",
+        "author": "(Guenée)",
+        "year": "1862",
+        "japanese_name": "ナカウスツマキリヨトウ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Callopistria maillardi (Guenée, 1862)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5838",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Eriopinae",
+          "subfamily_jp": "ツマキリヨトウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Callopistria",
+          "subgenus": "",
+          "species": "aethiops",
+          "subspecies": "",
+          "author": "Butler",
+          "year": "1878",
+          "japanese_name": "アミメツマキリヨトウ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Callopistria aethiops Butler, 1878",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901143",
+        "insect_id": "species-4754",
+        "plant_name": "地衣類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-002733",
+          "insect_id": "species-4749",
+          "plant_name": "地衣類",
+          "plant_family": "",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "150–152",
+      "original_images": [
+        {
+          "path": "/tmp/cII/017.jpg",
+          "sha256": "27cd06c1020e5ec7325ca82765e7641c906ac1293b91d83b31ae3856eccd4cdf"
+        },
+        {
+          "path": "/tmp/cII/018.jpg",
+          "sha256": "9345c2fe70a57ceebc97f327e8d3589ab217d3e9372bd874ae0825a8560efb81"
+        }
+      ],
+      "evidence": "ヒメキホソバ Dolgoma cribrata の寄主欄は未知。ヤネホソバ Eilema fuscodorsalis p150 に地衣類・苔類が掲載される。既存の資源・訪花扱いを他種で保存。",
+      "original_text": "hostplant-901143,species-4754,地衣類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7054,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4754",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Dolgoma",
+        "subgenus": "",
+        "species": "cribrata",
+        "subspecies": "",
+        "author": "(Staudinger)",
+        "year": "1887",
+        "japanese_name": "ヒメキホソバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dolgoma cribrata (Staudinger, 1887)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4749",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Lithosiinae",
+          "subfamily_jp": "コケガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Eilema",
+          "subgenus": "",
+          "species": "fuscodorsalis",
+          "subspecies": "",
+          "author": "(Matsumura)",
+          "year": "1930",
+          "japanese_name": "ヤネホソバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Eilema fuscodorsalis (Matsumura, 1930)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901144",
+        "insect_id": "species-4754",
+        "plant_name": "苔類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901142",
+          "insect_id": "species-4749",
+          "plant_name": "苔類",
+          "plant_family": "",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "150–152",
+      "original_images": [
+        {
+          "path": "/tmp/cII/017.jpg",
+          "sha256": "27cd06c1020e5ec7325ca82765e7641c906ac1293b91d83b31ae3856eccd4cdf"
+        },
+        {
+          "path": "/tmp/cII/018.jpg",
+          "sha256": "9345c2fe70a57ceebc97f327e8d3589ab217d3e9372bd874ae0825a8560efb81"
+        }
+      ],
+      "evidence": "ヒメキホソバ Dolgoma cribrata の寄主欄は未知。ヤネホソバ Eilema fuscodorsalis p150 に地衣類・苔類が掲載される。既存の資源・訪花扱いを他種で保存。",
+      "original_text": "hostplant-901144,species-4754,苔類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7055,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-4754",
+        "family": "Arctiidae",
+        "family_jp": "ヒトリガ科",
+        "subfamily": "Lithosiinae",
+        "subfamily_jp": "コケガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Dolgoma",
+        "subgenus": "",
+        "species": "cribrata",
+        "subspecies": "",
+        "author": "(Staudinger)",
+        "year": "1887",
+        "japanese_name": "ヒメキホソバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Dolgoma cribrata (Staudinger, 1887)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-4749",
+          "family": "Arctiidae",
+          "family_jp": "ヒトリガ科",
+          "subfamily": "Lithosiinae",
+          "subfamily_jp": "コケガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Eilema",
+          "subgenus": "",
+          "species": "fuscodorsalis",
+          "subspecies": "",
+          "author": "(Matsumura)",
+          "year": "1930",
+          "japanese_name": "ヤネホソバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Eilema fuscodorsalis (Matsumura, 1930)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901243",
+        "insect_id": "species-5074",
+        "plant_name": "ミツバウツギ",
+        "plant_family": "ミツバウツギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901302",
+          "insect_id": "species-5218",
+          "plant_name": "ミツバウツギ",
+          "plant_family": "ミツバウツギ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "200–201, 218",
+      "original_images": [
+        {
+          "path": "/tmp/cII/042.jpg",
+          "sha256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b"
+        },
+        {
+          "path": "/tmp/cII/051.jpg",
+          "sha256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445"
+        }
+      ],
+      "evidence": "シマフコヤガ Corgatha nitens の寄主欄は地衣類。シロテンツマキリアツバ Amphitrogia amphidecta p218 にミツバウツギ・ゴンズイ・キブシが掲載される。既存の独立した訪花記録は保持。",
+      "original_text": "hostplant-901243,species-5074,ミツバウツギ,ミツバウツギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7122,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5074",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Eublemminae",
+        "subfamily_jp": "ベニコヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Corgatha",
+        "subgenus": "",
+        "species": "nitens",
+        "subspecies": "",
+        "author": "(Butler)",
+        "year": "1879",
+        "japanese_name": "シマフコヤガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Corgatha nitens (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5218",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Aventiinae",
+          "subfamily_jp": "カギアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Amphitrogia",
+          "subgenus": "",
+          "species": "amphidecta",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "シロテンツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Amphitrogia amphidecta (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901244",
+        "insect_id": "species-5074",
+        "plant_name": "ゴンズイ",
+        "plant_family": "ミツバウツギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901303",
+          "insect_id": "species-5218",
+          "plant_name": "ゴンズイ",
+          "plant_family": "ミツバウツギ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "200–201, 218",
+      "original_images": [
+        {
+          "path": "/tmp/cII/042.jpg",
+          "sha256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b"
+        },
+        {
+          "path": "/tmp/cII/051.jpg",
+          "sha256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445"
+        }
+      ],
+      "evidence": "シマフコヤガ Corgatha nitens の寄主欄は地衣類。シロテンツマキリアツバ Amphitrogia amphidecta p218 にミツバウツギ・ゴンズイ・キブシが掲載される。既存の独立した訪花記録は保持。",
+      "original_text": "hostplant-901244,species-5074,ゴンズイ,ミツバウツギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7123,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5074",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Eublemminae",
+        "subfamily_jp": "ベニコヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Corgatha",
+        "subgenus": "",
+        "species": "nitens",
+        "subspecies": "",
+        "author": "(Butler)",
+        "year": "1879",
+        "japanese_name": "シマフコヤガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Corgatha nitens (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5218",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Aventiinae",
+          "subfamily_jp": "カギアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Amphitrogia",
+          "subgenus": "",
+          "species": "amphidecta",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "シロテンツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Amphitrogia amphidecta (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901245",
+        "insect_id": "species-5074",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901304",
+          "insect_id": "species-5218",
+          "plant_name": "キブシ",
+          "plant_family": "キブシ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "200–201, 218",
+      "original_images": [
+        {
+          "path": "/tmp/cII/042.jpg",
+          "sha256": "02a77d0d3ed593a1e20a5ace3accace55842a3d3eb057c47373577acfa4a305b"
+        },
+        {
+          "path": "/tmp/cII/051.jpg",
+          "sha256": "d34d046bb435574dabb1e4a652630d486d27cda360728213a87fa41744b28445"
+        }
+      ],
+      "evidence": "シマフコヤガ Corgatha nitens の寄主欄は地衣類。シロテンツマキリアツバ Amphitrogia amphidecta p218 にミツバウツギ・ゴンズイ・キブシが掲載される。既存の独立した訪花記録は保持。",
+      "original_text": "hostplant-901245,species-5074,キブシ,キブシ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7124,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5074",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Eublemminae",
+        "subfamily_jp": "ベニコヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Corgatha",
+        "subgenus": "",
+        "species": "nitens",
+        "subspecies": "",
+        "author": "(Butler)",
+        "year": "1879",
+        "japanese_name": "シマフコヤガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Corgatha nitens (Butler, 1879)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5218",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Aventiinae",
+          "subfamily_jp": "カギアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Amphitrogia",
+          "subgenus": "",
+          "species": "amphidecta",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "シロテンツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Amphitrogia amphidecta (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901312",
+        "insect_id": "species-5236",
+        "plant_name": "ナシ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901317",
+          "insect_id": "species-5240",
+          "plant_name": "ナシ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "221",
+      "original_images": [
+        {
+          "path": "/tmp/cII/052.jpg",
+          "sha256": "0cfc5fa7150f768a527bf59d1bbb22519724526e477c2de10850b23372e4b4a5"
+        }
+      ],
+      "evidence": "ヨシノツマキリアツバ Pangrapta yoshinensis の寄主欄は未知。リンゴツマキリアツバ P. obscurata にリンゴ・ナシ・サクラ類・ズミが掲載される。サクラとサクラ類の既存の粒度差は別監査として保持。原典の1928と現行1929の年次差は別監査。",
+      "original_text": "hostplant-901312,species-5236,ナシ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7186,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5236",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Pangraptinae",
+        "subfamily_jp": "ツマキリアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pangrapta",
+        "subgenus": "",
+        "species": "yoshinensis",
+        "subspecies": "",
+        "author": "Wileman & West",
+        "year": "1929",
+        "japanese_name": "ヨシノツマキリアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pangrapta yoshinensis Wileman & West, 1929",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5240",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Pangraptinae",
+          "subfamily_jp": "ツマキリアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Pangrapta",
+          "subgenus": "",
+          "species": "obscurata",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "リンゴツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Pangrapta obscurata (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901313",
+        "insect_id": "species-5236",
+        "plant_name": "サクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901318",
+          "insect_id": "species-5240",
+          "plant_name": "サクラ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "221",
+      "original_images": [
+        {
+          "path": "/tmp/cII/052.jpg",
+          "sha256": "0cfc5fa7150f768a527bf59d1bbb22519724526e477c2de10850b23372e4b4a5"
+        }
+      ],
+      "evidence": "ヨシノツマキリアツバ Pangrapta yoshinensis の寄主欄は未知。リンゴツマキリアツバ P. obscurata にリンゴ・ナシ・サクラ類・ズミが掲載される。サクラとサクラ類の既存の粒度差は別監査として保持。原典の1928と現行1929の年次差は別監査。",
+      "original_text": "hostplant-901313,species-5236,サクラ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7187,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5236",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Pangraptinae",
+        "subfamily_jp": "ツマキリアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pangrapta",
+        "subgenus": "",
+        "species": "yoshinensis",
+        "subspecies": "",
+        "author": "Wileman & West",
+        "year": "1929",
+        "japanese_name": "ヨシノツマキリアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pangrapta yoshinensis Wileman & West, 1929",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5240",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Pangraptinae",
+          "subfamily_jp": "ツマキリアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Pangrapta",
+          "subgenus": "",
+          "species": "obscurata",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "リンゴツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Pangrapta obscurata (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901314",
+        "insect_id": "species-5236",
+        "plant_name": "ズミ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-901319",
+          "insect_id": "species-5240",
+          "plant_name": "ズミ",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "221",
+      "original_images": [
+        {
+          "path": "/tmp/cII/052.jpg",
+          "sha256": "0cfc5fa7150f768a527bf59d1bbb22519724526e477c2de10850b23372e4b4a5"
+        }
+      ],
+      "evidence": "ヨシノツマキリアツバ Pangrapta yoshinensis の寄主欄は未知。リンゴツマキリアツバ P. obscurata にリンゴ・ナシ・サクラ類・ズミが掲載される。サクラとサクラ類の既存の粒度差は別監査として保持。原典の1928と現行1929の年次差は別監査。",
+      "original_text": "hostplant-901314,species-5236,ズミ,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7188,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5236",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Pangraptinae",
+        "subfamily_jp": "ツマキリアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pangrapta",
+        "subgenus": "",
+        "species": "yoshinensis",
+        "subspecies": "",
+        "author": "Wileman & West",
+        "year": "1929",
+        "japanese_name": "ヨシノツマキリアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pangrapta yoshinensis Wileman & West, 1929",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5240",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Pangraptinae",
+          "subfamily_jp": "ツマキリアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Pangrapta",
+          "subgenus": "",
+          "species": "obscurata",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "リンゴツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Pangrapta obscurata (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-901384",
+        "insect_id": "species-5380",
+        "plant_name": "キンゴジカ",
+        "plant_family": "アオイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-003108",
+          "insect_id": "species-5377",
+          "plant_name": "キンゴジカ",
+          "plant_family": "アオイ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "242–243",
+      "original_images": [
+        {
+          "path": "/tmp/cII/063.jpg",
+          "sha256": "737dfc2924eeba2b443796e3218361abdeedb15fb30d334f0cf4fa8dc6007b36"
+        }
+      ],
+      "evidence": "ウスイロアカキリバ Anomis figlina の寄主欄はインドの Grewia tiliaefolia。キンゴジカはコアカキリバ Cosmophila lyona の幼虫から羽化した原典記録。",
+      "original_text": "hostplant-901384,species-5380,キンゴジカ,アオイ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 7241,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5380",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Calpinae",
+        "subfamily_jp": "エグリバ亜科",
+        "tribe": "Scoliopterygini",
+        "tribe_jp": "キリバ族",
+        "genus": "Anomis",
+        "subgenus": "",
+        "species": "figlina",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1889",
+        "japanese_name": "ウスイロアカキリバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Anomis figlina Butler, 1889",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5377",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Calpinae",
+          "subfamily_jp": "エグリバ亜科",
+          "tribe": "Scoliopterygini",
+          "tribe_jp": "キリバ族",
+          "genus": "Cosmophila",
+          "subgenus": "",
+          "species": "lyona",
+          "subspecies": "",
+          "author": "(Swinhoe)",
+          "year": "1919",
+          "japanese_name": "コアカキリバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Cosmophila lyona (Swinhoe, 1919)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "before": {
+        "record_id": "hostplant-905516",
+        "insect_id": "species-5236",
+        "plant_name": "サクラ類",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "retained": [
+        {
+          "record_id": "hostplant-905518",
+          "insect_id": "species-5240",
+          "plant_name": "サクラ類",
+          "plant_family": "バラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "pages": "221",
+      "original_images": [
+        {
+          "path": "/tmp/cII/052.jpg",
+          "sha256": "0cfc5fa7150f768a527bf59d1bbb22519724526e477c2de10850b23372e4b4a5"
+        }
+      ],
+      "evidence": "ヨシノツマキリアツバ Pangrapta yoshinensis の寄主欄は未知。リンゴツマキリアツバ P. obscurata にリンゴ・ナシ・サクラ類・ズミが掲載される。サクラとサクラ類の既存の粒度差は別監査として保持。原典の1928と現行1929の年次差は別監査。",
+      "original_text": "hostplant-905516,species-5236,サクラ類,バラ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "original_line_index": 10893,
+      "same_name_other_sources": [],
+      "target_taxon": {
+        "insect_id": "species-5236",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Pangraptinae",
+        "subfamily_jp": "ツマキリアツバ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Pangrapta",
+        "subgenus": "",
+        "species": "yoshinensis",
+        "subspecies": "",
+        "author": "Wileman & West",
+        "year": "1929",
+        "japanese_name": "ヨシノツマキリアツバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pangrapta yoshinensis Wileman & West, 1929",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "retained_taxa": [
+        {
+          "insect_id": "species-5240",
+          "family": "Noctuidae",
+          "family_jp": "ヤガ科",
+          "subfamily": "Pangraptinae",
+          "subfamily_jp": "ツマキリアツバ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Pangrapta",
+          "subgenus": "",
+          "species": "obscurata",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1879",
+          "japanese_name": "リンゴツマキリアツバ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Pangrapta obscurata (Butler, 1879)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "retained_target_records": [
+    {
+      "record_id": "hostplant-002413",
+      "insect_id": "species-4645",
+      "plant_name": "ミズナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002733",
+      "insect_id": "species-4749",
+      "plant_name": "地衣類",
+      "plant_family": "",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003108",
+      "insect_id": "species-5377",
+      "plant_name": "キンゴジカ",
+      "plant_family": "アオイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003867",
+      "insect_id": "species-5837",
+      "plant_name": "イシカグマ",
+      "plant_family": "コバノイシカグマ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003868",
+      "insect_id": "species-5837",
+      "plant_name": "ヒリュウシダ",
+      "plant_family": "シシガシラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003869",
+      "insect_id": "species-5837",
+      "plant_name": "ハチジョウカグマ",
+      "plant_family": "シシガシラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003870",
+      "insect_id": "species-5837",
+      "plant_name": "ホウビカンジュ",
+      "plant_family": "タマシダ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-003871",
+      "insect_id": "species-5838",
+      "plant_name": "ホシダ",
+      "plant_family": "ヒメシダ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901042",
+      "insect_id": "species-4644",
+      "plant_name": "カマツカ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901043",
+      "insect_id": "species-4644",
+      "plant_name": "ズミ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901142",
+      "insect_id": "species-4749",
+      "plant_name": "苔類",
+      "plant_family": "",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901302",
+      "insect_id": "species-5218",
+      "plant_name": "ミツバウツギ",
+      "plant_family": "ミツバウツギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901303",
+      "insect_id": "species-5218",
+      "plant_name": "ゴンズイ",
+      "plant_family": "ミツバウツギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901304",
+      "insect_id": "species-5218",
+      "plant_name": "キブシ",
+      "plant_family": "キブシ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901317",
+      "insect_id": "species-5240",
+      "plant_name": "ナシ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901318",
+      "insect_id": "species-5240",
+      "plant_name": "サクラ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901319",
+      "insect_id": "species-5240",
+      "plant_name": "ズミ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904900",
+      "insect_id": "species-5074",
+      "plant_name": "セイタカアワダチソウ",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-905518",
+      "insect_id": "species-5240",
+      "plant_name": "サクラ類",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "host-flower-moths-audit-319-001",
+      "insect_id": "species-4754",
+      "plant_name": "オオマツヨイグサ",
+      "plant_family": "アカバナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "host-flower-moths-audit-319-002",
+      "insect_id": "species-4754",
+      "plant_name": "フジ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "host-sugi1987-p235-06-1",
+      "insect_id": "species-5240",
+      "plant_name": "リンゴ",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 235",
+      "notes": ""
+    },
+    {
+      "record_id": "host-sugi1987-p235-06-2",
+      "insect_id": "species-5240",
+      "plant_name": "ナナカマド",
+      "plant_family": "バラ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 235",
+      "notes": ""
+    }
+  ],
+  "prior_pr176": {
+    "url": "https://github.com/orau98/orau98.github.io/pull/176",
+    "merged_commit": "6b52f64",
+    "absent_ids": [
+      "hostplant-003143",
+      "hostplant-003146",
+      "hostplant-003147",
+      "hostplant-003148",
+      "hostplant-003149",
+      "hostplant-003150"
+    ],
+    "retained_records": [
+      {
+        "record_id": "hostplant-901397",
+        "insect_id": "species-5393",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901398",
+        "insect_id": "species-5393",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901399",
+        "insect_id": "species-5393",
+        "plant_name": "ミズナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901400",
+        "insect_id": "species-5393",
+        "plant_name": "カシワ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901401",
+        "insect_id": "species-5393",
+        "plant_name": "アラカシ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      {
+        "record_id": "hostplant-901402",
+        "insect_id": "species-5396",
+        "plant_name": "カマツカ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      }
+    ]
+  },
+  "hold": [
+    "Pangrapta yoshinensis year discrepancy; source plant granularity and retained resource-specific role are separate audits."
+  ]
+}
