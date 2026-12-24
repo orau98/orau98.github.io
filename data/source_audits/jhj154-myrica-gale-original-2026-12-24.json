@@ -1,0 +1,89 @@
+{
+  "scope": "One false host link from original author p61, no unique evidence lost; retained same-source record now carries exact printed page.",
+  "before_host_csv_sha256": "a13be8c63660d1f0f144329265e5b80a62d4924fe474e11d321b0c25041aade0",
+  "after_host_csv_sha256": "442f4bbc0a87cc95671afc2ecb37dfed9cfbdc57782d3081beacdbac05f8c721",
+  "before_count": 22052,
+  "after_count": 22051,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-906046",
+        "insect_id": "species-6024",
+        "plant_name": "ヤマモモ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1989)",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "original_text": "hostplant-906046,species-6024,ヤマモモ,ヤマモモ科,,,,小木広行 (1989),ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布\r\n",
+      "original_line_index": 11024,
+      "successor_id": "hostplant-913360",
+      "reason": "JHJ154 p61 original is exclusively Myrica gale ヤチヤナギ; wrong ヤマモモ appears from family confusion. Duplicate legacy note identical, correct source record retains all information."
+    }
+  ],
+  "changed": [
+    {
+      "before": {
+        "record_id": "hostplant-913360",
+        "insect_id": "species-6024",
+        "plant_name": "ヤチヤナギ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-154-ogi-lithophane-1989",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "after": {
+        "record_id": "hostplant-913360",
+        "insect_id": "species-6024",
+        "plant_name": "ヤチヤナギ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-154-ogi-lithophane-1989 p. 61",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "beforeRaw": "hostplant-913360,species-6024,ヤチヤナギ,ヤマモモ科,,,,ga-tsushin-154-ogi-lithophane-1989,ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布\r\n",
+      "afterRaw": "hostplant-913360,species-6024,ヤチヤナギ,ヤマモモ科,,,,ga-tsushin-154-ogi-lithophane-1989 p. 61,ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布\r\n",
+      "changedFields": [
+        "reference"
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "hostplant-004134",
+      "insect_id": "species-6024",
+      "plant_name": "ヤチヤナギ",
+      "plant_family": "ヤマモモ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909455",
+      "insect_id": "species-6024",
+      "plant_name": "ヤチヤナギ",
+      "plant_family": "ヤマモモ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本のキリガ",
+      "notes": ""
+    }
+  ],
+  "source_images": [
+    {
+      "image": "/tmp/atlas07d/Acoleo/jhj154-13.jpg",
+      "sha256": "05a3400af1d8452f2ae2b6c3f9d114dfd2fe34f6c41fdb8b195060a57db688bb",
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=13",
+      "reading": "1988 July26 10 subfinal/final instar larvae collected from Myrica gale at Sarufutsu village Asajino; 3 males 2 females emerged October15–20. No independent support for wrong Yanamomo entry."
+    }
+  ]
+}

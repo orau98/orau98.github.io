@@ -1,3 +1,4 @@
+import {projectJhj154MyricaPriorCsv} from './jhj154-myrica-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -6,6 +7,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/baldizzone-oku1990
 assert.equal(createHash('sha256').update(bytes).digest('hex'),'27546da298286bbf47d42448946aad303190df390104e5e8594b394a6e461fdf');
 export const oku1075Fixture=JSON.parse(bytes);
 export function projectOku1075PriorCsv(raw){
+ raw=projectJhj154MyricaPriorCsv(raw);
  const parsed=parseCsv(raw),found=toObjects(parsed).filter(row=>row.record_id===oku1075Fixture.insert.record_id);
  assert.equal(found.length,1);
  const {__recordIndex,...row}=found[0];assert.deepEqual(row,oku1075Fixture.insert);

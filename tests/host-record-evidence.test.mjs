@@ -1,3 +1,4 @@
+import {jhj154MyricaFixture} from './helpers/jhj154-myrica-successor.mjs';
 import {jhj154Fixture} from './helpers/jhj154-erratum-successor.mjs';
 import {butterfly27Fixture} from './helpers/butterfly27-single-successor.mjs';
 import {projectJhj40Predecessor,jhj40Fixture} from './helpers/jhj40-successor.mjs';
@@ -226,7 +227,9 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.deepEqual(byId.get(erratumChanged.after.record_id),erratumChanged.after);
   assert.ok(records.has(erratumChanged.after.record_id)&&!corrected.has(erratumChanged.after.record_id));
   corrected.add(erratumChanged.after.record_id);
-  const archivedBlankCount=archived.changes.length+1;
+  const myricaArchived=jhj154MyricaFixture.archived[0].retired;const myricaChanged=jhj154MyricaFixture.changed[0];
+  assert.equal(myricaArchived.observation_type,'');assert.ok(!records.has(myricaArchived.record_id)&&!byId.has(myricaArchived.record_id));assert.deepEqual(byId.get(myricaChanged.after.record_id),myricaChanged.after);assert.ok(records.has(myricaChanged.after.record_id));
+  const archivedBlankCount=archived.changes.length+2;
   assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');

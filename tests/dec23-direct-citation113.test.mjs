@@ -1,3 +1,4 @@
+import {projectJhj154MyricaPriorRows} from './helpers/jhj154-myrica-successor.mjs';
 import {projectJhj40Predecessor} from './helpers/jhj40-successor.mjs';
 import {projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
@@ -40,8 +41,8 @@ test('113 original-source references are sealed, exact and reference-only',()=>{
  for(const t of ['hostplants','general_notes']){
  const rows=read('../normalized_data/'+t+'.csv');
  assert.deepEqual(rows,read('../public/'+t+'.csv'));
- const prior=t==='hostplants'?projectCondition8(rows.map(projectJhj40Predecessor).map(projectJhj16Predecessor).map(projectJhj22Predecessor),'citation113'):rows;
- maps[t]=new Map(prior.map(r=>[r.record_id,r]));assert.equal(maps[t].size,rows.length);
+ const prior=t==='hostplants'?projectCondition8(projectJhj154MyricaPriorRows(rows).map(projectJhj40Predecessor).map(projectJhj16Predecessor).map(projectJhj22Predecessor),'citation113'):rows;
+ maps[t]=new Map(prior.map(r=>[r.record_id,r]));assert.equal(maps[t].size,rows.length+(t==='hostplants'?1:0));
  }
  for(const d of direct){const row=maps[d.table].get(d.row.record_id);checkDirect(d,row);assert.throws(()=>checkDirect(d,row,a=>a===d.atom?d.before:getSourceLink(a)));assert.throws(()=>checkDirect(d,{...row,[Object.hasOwn(row,'notes')?'notes':'content']:(row.notes||row.content||'')+'altered'}));}
  for(const d of rekeys){const row=maps[d.table].get(d.after.record_id);checkRekey(d,row);assert.throws(()=>checkRekey(d,d.before));const added=split(d.after.reference).find(a=>!split(d.before.reference).includes(a));assert.throws(()=>checkRekey(d,row,a=>a===added?null:getSourceLink(a)));}
