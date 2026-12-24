@@ -1,3 +1,4 @@
+import {projectNominal2Successor} from './helpers/nominal2-successor.mjs';
 import {projectPage104Predecessor} from './helpers/page104-successor.mjs';
 import {preyResidual9} from './helpers/prey-residual9-successor.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
@@ -169,7 +170,10 @@ test('November literature records match the approved page evidence and stay dist
     const insect = insectsById.get(entry.insect_id);
     assert.equal(insect.japanese_name, entry.insect_name, entry.record_id);
     const provisional = /^(.+?\s+sp\.\s+\d+) of .+, \d{4}$/.exec(entry.scientific_name);
-    assert.equal(insect.scientific_name, provisional?.[1] || entry.scientific_name, entry.record_id);
+    const scientificName=entry.insect_id==='species-23155'
+      ? projectNominal2Successor(insect,entry.insect_id,entry.scientific_name)
+      : insect.scientific_name;
+    assert.equal(scientificName, provisional?.[1] || entry.scientific_name, entry.record_id);
     if (provisional) {
       assert.ok(insect.notes.includes('文献での暫定表記は「' + entry.scientific_name + '」。'), entry.record_id);
     }

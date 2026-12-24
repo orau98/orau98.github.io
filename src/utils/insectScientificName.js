@@ -205,6 +205,8 @@ const previousTaxonRoutes = {
   // Original-image nomenclature corrections: preserve technical publication URLs,
   // not additional taxonomic synonyms or changed species identities.
   'species-1629': { metaSlug: 'cossus-insularis-staudinger-1892' },
+  'species-2936': { metaSlug: 'calamotropha-atkinsoni-zeeler-1863' },
+  'species-23155': { metaSlug: 'tinthia-cuprealis-moore-1877' },
   'species-2020': { metaSlug: 'olethreutes-komaii-bae-2005' },
   'species-2022': { metaSlug: 'olethreutes-moderata' },
   'species-2026': { metaSlug: 'olethreutes-tephrea' },
