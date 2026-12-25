@@ -1,0 +1,794 @@
+{
+  "scope": "Exact current predecessor projection of C2 and C32 immutable original source evidence; 34 unique rows, no unrelated change",
+  "before_sha256": "7e56da6c74f1a7d2ebc13fa702e42af0cee0a9ff8735bdbbe6f3ee0bbb32560d",
+  "after_sha256": "c4b90bc7986494c5038449719f6c2f8eb6bb06dc556923066c48d1351c07f57a",
+  "count": 9421,
+  "changes": [
+    {
+      "id": "note-000006",
+      "before": {
+        "record_id": "note-000006",
+        "insect_id": "species-5376",
+        "note_type": "生態情報",
+        "content": "世界的にはワタの害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼルなどの植栽種を食している。ハイビスカスはアオイ科フヨウ属 (Hibiscus) の植物で、フヨウやローゼルと同属である",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-000006",
+        "insect_id": "species-5376",
+        "note_type": "生態情報",
+        "content": "世界的にはワタ（アオイ科）の害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼル（以上アオイ科）などの植栽種を食している。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "242",
+        "year": ""
+      },
+      "beforeRaw": "note-000006,species-5376,生態情報,世界的にはワタの害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼルなどの植栽種を食している。ハイビスカスはアオイ科フヨウ属 (Hibiscus) の植物で、フヨウやローゼルと同属である,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-000006,species-5376,生態情報,世界的にはワタ（アオイ科）の害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼル（以上アオイ科）などの植栽種を食している。,日本産蛾類標準図鑑2,242,\r\n"
+    },
+    {
+      "id": "note-20260508-hostecology-024",
+      "before": {
+        "record_id": "note-20260508-hostecology-024",
+        "insect_id": "species-H072",
+        "note_type": "生態情報",
+        "content": "生息地：低地〜山地；草地、河川敷、庭地。幼生期：潜葉性である。河川敷や庭先などで多数みられることがある。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "43",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-20260508-hostecology-024",
+        "insect_id": "species-H072",
+        "note_type": "生態情報",
+        "content": "生息地：低地〜山地；草地、河川敷、庭地。幼生期：詳細は不明だが、潜葉性である。河川敷や庭先などで多数みられることがある。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "43",
+        "year": "2012"
+      },
+      "beforeRaw": "note-20260508-hostecology-024,species-H072,生態情報,生息地：低地〜山地；草地、河川敷、庭地。幼生期：潜葉性である。河川敷や庭先などで多数みられることがある。,日本産ハムシ科生態覚書 (6),43,2012\r\n",
+      "afterRaw": "note-20260508-hostecology-024,species-H072,生態情報,生息地：低地〜山地；草地、河川敷、庭地。幼生期：詳細は不明だが、潜葉性である。河川敷や庭先などで多数みられることがある。,日本産ハムシ科生態覚書 (6),43,2012\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-e1db6109b92e5a",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-e1db6109b92e5a",
+        "insect_id": "species-23007",
+        "note_type": "生態情報",
+        "content": "成虫は広葉樹の伐採木にも集まる。幼虫は各種広葉樹やマツ科の針葉樹の樹皮下を食べ、辺材に浅く入って蛹室をつくる。",
+        "reference": "日本産カミキリムシ",
+        "page": "662",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-e1db6109b92e5a",
+        "insect_id": "species-23007",
+        "note_type": "生態情報",
+        "content": "原典ではシラホシカミキリ（種全体）の生態として、成虫は広葉樹の伐採木にも集まること、幼虫は寄主植物の樹皮下を食べ、辺材に浅く入って蛹室をつくること、寄主植物には各種広葉樹およびマツ科の針葉樹が含まれることが記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "662",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-e1db6109b92e5a,species-23007,生態情報,成虫は広葉樹の伐採木にも集まる。幼虫は各種広葉樹やマツ科の針葉樹の樹皮下を食べ、辺材に浅く入って蛹室をつくる。,日本産カミキリムシ,662,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-e1db6109b92e5a,species-23007,生態情報,原典ではシラホシカミキリ（種全体）の生態として、成虫は広葉樹の伐採木にも集まること、幼虫は寄主植物の樹皮下を食べ、辺材に浅く入って蛹室をつくること、寄主植物には各種広葉樹およびマツ科の針葉樹が含まれることが記載されている。,日本産カミキリムシ,662,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-4dfd0bc6508320",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-4dfd0bc6508320",
+        "insect_id": "species-23008",
+        "note_type": "生態情報",
+        "content": "成虫は広葉樹の伐採木にも集まる。幼虫は各種広葉樹やマツ科の針葉樹の樹皮下を食べ、辺材に浅く入って蛹室をつくる。",
+        "reference": "日本産カミキリムシ",
+        "page": "662",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-4dfd0bc6508320",
+        "insect_id": "species-23008",
+        "note_type": "生態情報",
+        "content": "原典ではシラホシカミキリ（種全体）の生態として、成虫は広葉樹の伐採木にも集まること、幼虫は寄主植物の樹皮下を食べ、辺材に浅く入って蛹室をつくること、寄主植物には各種広葉樹およびマツ科の針葉樹が含まれることが記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "662",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-4dfd0bc6508320,species-23008,生態情報,成虫は広葉樹の伐採木にも集まる。幼虫は各種広葉樹やマツ科の針葉樹の樹皮下を食べ、辺材に浅く入って蛹室をつくる。,日本産カミキリムシ,662,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-4dfd0bc6508320,species-23008,生態情報,原典ではシラホシカミキリ（種全体）の生態として、成虫は広葉樹の伐採木にも集まること、幼虫は寄主植物の樹皮下を食べ、辺材に浅く入って蛹室をつくること、寄主植物には各種広葉樹およびマツ科の針葉樹が含まれることが記載されている。,日本産カミキリムシ,662,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-h2-004-ecology",
+      "before": {
+        "record_id": "note-kamikiri-h2-004-ecology",
+        "insect_id": "species-21924",
+        "note_type": "生態情報",
+        "content": "成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "426-427",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-h2-004-ecology",
+        "insect_id": "species-21924",
+        "note_type": "生態情報",
+        "content": "原典ではキマダラミヤマカミキリ（種全体）の生態として、成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "426-427",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-h2-004-ecology,species-21924,生態情報,成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。,日本産カミキリムシ,426-427,2007\r\n",
+      "afterRaw": "note-kamikiri-h2-004-ecology,species-21924,生態情報,原典ではキマダラミヤマカミキリ（種全体）の生態として、成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。,日本産カミキリムシ,426-427,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-d2b3201f2834f4",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-d2b3201f2834f4",
+        "insect_id": "species-21927",
+        "note_type": "生態情報",
+        "content": "成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "426",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-d2b3201f2834f4",
+        "insect_id": "species-21927",
+        "note_type": "生態情報",
+        "content": "原典ではキマダラミヤマカミキリ（種全体）の生態として、成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "426",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-d2b3201f2834f4,species-21927,生態情報,成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。,日本産カミキリムシ,426,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-d2b3201f2834f4,species-21927,生態情報,原典ではキマダラミヤマカミキリ（種全体）の生態として、成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。,日本産カミキリムシ,426,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-2998ec935e261e",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-2998ec935e261e",
+        "insect_id": "species-21928",
+        "note_type": "生態情報",
+        "content": "成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "426",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-2998ec935e261e",
+        "insect_id": "species-21928",
+        "note_type": "生態情報",
+        "content": "原典ではキマダラミヤマカミキリ（種全体）の生態として、成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "426",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-2998ec935e261e,species-21928,生態情報,成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。,日本産カミキリムシ,426,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-2998ec935e261e,species-21928,生態情報,原典ではキマダラミヤマカミキリ（種全体）の生態として、成虫はおもに夜間活動し、寄主植物の樹幹や各種広葉樹の樹液・花に集まり、灯火にもよく飛来する。,日本産カミキリムシ,426,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-spinimegopis-ishigakiana-ecology",
+      "before": {
+        "record_id": "note-kamikiri-spinimegopis-ishigakiana-ecology",
+        "insect_id": "2",
+        "note_type": "生態情報",
+        "content": "夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-spinimegopis-ishigakiana-ecology",
+        "insect_id": "2",
+        "note_type": "生態情報",
+        "content": "原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-spinimegopis-ishigakiana-ecology,2,生態情報,夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。,日本産カミキリムシ,340-341,2007\r\n",
+      "afterRaw": "note-kamikiri-spinimegopis-ishigakiana-ecology,2,生態情報,原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。,日本産カミキリムシ,340-341,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-spinimegopis-nipponica-ecology",
+      "before": {
+        "record_id": "note-kamikiri-spinimegopis-nipponica-ecology",
+        "insect_id": "3-1",
+        "note_type": "生態情報",
+        "content": "夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-spinimegopis-nipponica-ecology",
+        "insect_id": "3-1",
+        "note_type": "生態情報",
+        "content": "原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-spinimegopis-nipponica-ecology,3-1,生態情報,夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。,日本産カミキリムシ,340-341,2007\r\n",
+      "afterRaw": "note-kamikiri-spinimegopis-nipponica-ecology,3-1,生態情報,原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。,日本産カミキリムシ,340-341,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-spinimegopis-hachijoana-ecology",
+      "before": {
+        "record_id": "note-kamikiri-spinimegopis-hachijoana-ecology",
+        "insect_id": "3-2",
+        "note_type": "生態情報",
+        "content": "夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-spinimegopis-hachijoana-ecology",
+        "insect_id": "3-2",
+        "note_type": "生態情報",
+        "content": "原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-spinimegopis-hachijoana-ecology,3-2,生態情報,夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。,日本産カミキリムシ,340-341,2007\r\n",
+      "afterRaw": "note-kamikiri-spinimegopis-hachijoana-ecology,3-2,生態情報,原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。,日本産カミキリムシ,340-341,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-spinimegopis-kawazoei-ecology",
+      "before": {
+        "record_id": "note-kamikiri-spinimegopis-kawazoei-ecology",
+        "insect_id": "3-3",
+        "note_type": "生態情報",
+        "content": "夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-spinimegopis-kawazoei-ecology",
+        "insect_id": "3-3",
+        "note_type": "生態情報",
+        "content": "原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-spinimegopis-kawazoei-ecology,3-3,生態情報,夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。,日本産カミキリムシ,340-341,2007\r\n",
+      "afterRaw": "note-kamikiri-spinimegopis-kawazoei-ecology,3-3,生態情報,原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。,日本産カミキリムシ,340-341,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-spinimegopis-okinawana-ecology",
+      "before": {
+        "record_id": "note-kamikiri-spinimegopis-okinawana-ecology",
+        "insect_id": "3-4",
+        "note_type": "生態情報",
+        "content": "夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-spinimegopis-okinawana-ecology",
+        "insect_id": "3-4",
+        "note_type": "生態情報",
+        "content": "原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-spinimegopis-okinawana-ecology,3-4,生態情報,夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。,日本産カミキリムシ,340-341,2007\r\n",
+      "afterRaw": "note-kamikiri-spinimegopis-okinawana-ecology,3-4,生態情報,原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。,日本産カミキリムシ,340-341,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-spinimegopis-yakushimana-ecology",
+      "before": {
+        "record_id": "note-kamikiri-spinimegopis-yakushimana-ecology",
+        "insect_id": "3-5",
+        "note_type": "生態情報",
+        "content": "夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-spinimegopis-yakushimana-ecology",
+        "insect_id": "3-5",
+        "note_type": "生態情報",
+        "content": "原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。",
+        "reference": "日本産カミキリムシ",
+        "page": "340-341",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-spinimegopis-yakushimana-ecology,3-5,生態情報,夜行性で灯火に集まる。生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用する。,日本産カミキリムシ,340-341,2007\r\n",
+      "afterRaw": "note-kamikiri-spinimegopis-yakushimana-ecology,3-5,生態情報,原典ではトゲウスバカミキリ（Megopis formosana の当時の分類範囲。国内の6亜種を含む）について、各亜種はいずれも夜行性で灯火に集まるとされる。寄主植物の利用状況として、生木の枯死部から衰弱部を好むが、腐朽の進んだ枯死木まで幅広く利用すると記載されている。,日本産カミキリムシ,340-341,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-1a6556921802d3",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-1a6556921802d3",
+        "insect_id": "species-22016",
+        "note_type": "生態情報",
+        "content": "成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "504-505",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-1a6556921802d3",
+        "insect_id": "species-22016",
+        "note_type": "生態情報",
+        "content": "原典ではカンボウトラカミキリ（種全体）の生態として、成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "504-505",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-1a6556921802d3,species-22016,生態情報,成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。,日本産カミキリムシ,504-505,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-1a6556921802d3,species-22016,生態情報,原典ではカンボウトラカミキリ（種全体）の生態として、成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。,日本産カミキリムシ,504-505,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-6035a340ff8132",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-6035a340ff8132",
+        "insect_id": "species-22018",
+        "note_type": "生態情報",
+        "content": "成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "504-505",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-6035a340ff8132",
+        "insect_id": "species-22018",
+        "note_type": "生態情報",
+        "content": "原典ではカンボウトラカミキリ（種全体）の生態として、成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "504-505",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-6035a340ff8132,species-22018,生態情報,成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。,日本産カミキリムシ,504-505,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-6035a340ff8132,species-22018,生態情報,原典ではカンボウトラカミキリ（種全体）の生態として、成虫はブナなどの立ち枯れや、やや古い伐採木に集まり、ミズキなどの花上でも得られる。,日本産カミキリムシ,504-505,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-ordinata-ordinata-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-ordinata-ecology",
+        "insect_id": "species-22625",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-ordinata-ecology",
+        "insect_id": "species-22625",
+        "note_type": "生態情報",
+        "content": "原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-ordinata-ordinata-ecology,species-22625,生態情報,成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-ordinata-ordinata-ecology,species-22625,生態情報,原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-ordinata-tokara-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-tokara-ecology",
+        "insect_id": "species-22632",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-tokara-ecology",
+        "insect_id": "species-22632",
+        "note_type": "生態情報",
+        "content": "原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-ordinata-tokara-ecology,species-22632,生態情報,成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-ordinata-tokara-ecology,species-22632,生態情報,原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-ordinata-subtesselata-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-subtesselata-ecology",
+        "insect_id": "species-22631",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539-540",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-subtesselata-ecology",
+        "insect_id": "species-22631",
+        "note_type": "生態情報",
+        "content": "原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539-540",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-ordinata-subtesselata-ecology,species-22631,生態情報,成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539-540,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-ordinata-subtesselata-ecology,species-22631,生態情報,原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539-540,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-ordinata-okinoerabuensis-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-okinoerabuensis-ecology",
+        "insect_id": "species-22630",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-okinoerabuensis-ecology",
+        "insect_id": "species-22630",
+        "note_type": "生態情報",
+        "content": "原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-ordinata-okinoerabuensis-ecology,species-22630,生態情報,成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-ordinata-okinoerabuensis-ecology,species-22630,生態情報,原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-ordinata-loochooana-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-loochooana-ecology",
+        "insect_id": "species-22628",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-ordinata-loochooana-ecology",
+        "insect_id": "species-22628",
+        "note_type": "生態情報",
+        "content": "原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。",
+        "reference": "日本産カミキリムシ",
+        "page": "539",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-ordinata-loochooana-ecology,species-22628,生態情報,成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-ordinata-loochooana-ecology,species-22628,生態情報,原典のアヤモンチビカミキリ（Sybra ordinata、当時の5亜種を含む種全体）の生態として、成虫はクワ科植物の枯枝に多く見られる。,日本産カミキリムシ,539,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-flavostriata-flavostriata-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-flavostriata-flavostriata-ecology",
+        "insect_id": "species-22626",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。",
+        "reference": "日本産カミキリムシ",
+        "page": "540",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-flavostriata-flavostriata-ecology",
+        "insect_id": "species-22626",
+        "note_type": "生態情報",
+        "content": "原典のヤエヤマアヤモンチビカミキリ（Sybra flavostriata、当時の2亜種を含む分類範囲）の生態として、成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。",
+        "reference": "日本産カミキリムシ",
+        "page": "540",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-flavostriata-flavostriata-ecology,species-22626,生態情報,成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。,日本産カミキリムシ,540,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-flavostriata-flavostriata-ecology,species-22626,生態情報,原典のヤエヤマアヤモンチビカミキリ（Sybra flavostriata、当時の2亜種を含む分類範囲）の生態として、成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。,日本産カミキリムシ,540,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-2007-sybra-flavostriata-miyakojimana-ecology",
+      "before": {
+        "record_id": "note-kamikiri-2007-sybra-flavostriata-miyakojimana-ecology",
+        "insect_id": "species-22629",
+        "note_type": "生態情報",
+        "content": "成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。",
+        "reference": "日本産カミキリムシ",
+        "page": "540-541",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-2007-sybra-flavostriata-miyakojimana-ecology",
+        "insect_id": "species-22629",
+        "note_type": "生態情報",
+        "content": "原典のヤエヤマアヤモンチビカミキリ（Sybra flavostriata、当時の2亜種を含む分類範囲）の生態として、成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。",
+        "reference": "日本産カミキリムシ",
+        "page": "540-541",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-2007-sybra-flavostriata-miyakojimana-ecology,species-22629,生態情報,成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。,日本産カミキリムシ,540-541,2007\r\n",
+      "afterRaw": "note-kamikiri-2007-sybra-flavostriata-miyakojimana-ecology,species-22629,生態情報,原典のヤエヤマアヤモンチビカミキリ（Sybra flavostriata、当時の2亜種を含む分類範囲）の生態として、成虫はクワ科植物の枯枝に多く見られ、一年を通して確認できる。,日本産カミキリムシ,540-541,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-3c1c38c9472354",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-3c1c38c9472354",
+        "insect_id": "species-21913",
+        "note_type": "生態情報",
+        "content": "成虫は花や伐採枝に集まり、灯火にも飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "438",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-3c1c38c9472354",
+        "insect_id": "species-21913",
+        "note_type": "生態情報",
+        "content": "原典のチャイロヒメカミキリ（Ceresium simile、当時の2亜種を含む種全体）の生態として、成虫は伐採枝に集まり、夜間にはハマユウなどの花上にも集まり、灯火にもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "438",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-3c1c38c9472354,species-21913,生態情報,成虫は花や伐採枝に集まり、灯火にも飛来する。,日本産カミキリムシ,438,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-3c1c38c9472354,species-21913,生態情報,原典のチャイロヒメカミキリ（Ceresium simile、当時の2亜種を含む種全体）の生態として、成虫は伐採枝に集まり、夜間にはハマユウなどの花上にも集まり、灯火にもよく飛来する。,日本産カミキリムシ,438,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-b8bf1d51e789b7",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-b8bf1d51e789b7",
+        "insect_id": "species-22746",
+        "note_type": "生態情報",
+        "content": "幼虫はウコギ科植物の生木を食べ、成虫は葉や若枝を後食する。",
+        "reference": "日本産カミキリムシ",
+        "page": "586-587",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-b8bf1d51e789b7",
+        "insect_id": "species-22746",
+        "note_type": "生態情報",
+        "content": "原典のセンノキカミキリ（Acalolepta luxuriosa、種全体）の生態として、幼虫はウコギ科植物の生木を食べ、成虫は同科の生葉や若い枝を後食する。",
+        "reference": "日本産カミキリムシ",
+        "page": "586-587",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-b8bf1d51e789b7,species-22746,生態情報,幼虫はウコギ科植物の生木を食べ、成虫は葉や若枝を後食する。,日本産カミキリムシ,586-587,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-b8bf1d51e789b7,species-22746,生態情報,原典のセンノキカミキリ（Acalolepta luxuriosa、種全体）の生態として、幼虫はウコギ科植物の生木を食べ、成虫は同科の生葉や若い枝を後食する。,日本産カミキリムシ,586-587,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-unresolved-032",
+      "before": {
+        "record_id": "note-kamikiri-unresolved-032",
+        "insect_id": "species-22164",
+        "note_type": "生態情報",
+        "content": "成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。",
+        "reference": "日本産カミキリムシ",
+        "page": "464-465",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-unresolved-032",
+        "insect_id": "species-22164",
+        "note_type": "生態情報",
+        "content": "原典のヤエヤマホソバネカミキリ（Thranius multinotatus、国内2亜種を含む種全体）の生態として、成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。",
+        "reference": "日本産カミキリムシ",
+        "page": "464-465",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-unresolved-032,species-22164,生態情報,成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。,日本産カミキリムシ,464-465,2007\r\n",
+      "afterRaw": "note-kamikiri-unresolved-032,species-22164,生態情報,原典のヤエヤマホソバネカミキリ（Thranius multinotatus、国内2亜種を含む種全体）の生態として、成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。,日本産カミキリムシ,464-465,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-unresolved-035",
+      "before": {
+        "record_id": "note-kamikiri-unresolved-035",
+        "insect_id": "species-22165",
+        "note_type": "生態情報",
+        "content": "成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。",
+        "reference": "日本産カミキリムシ",
+        "page": "464-465",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-unresolved-035",
+        "insect_id": "species-22165",
+        "note_type": "生態情報",
+        "content": "原典のヤエヤマホソバネカミキリ（Thranius multinotatus、国内2亜種を含む種全体）の生態として、成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。",
+        "reference": "日本産カミキリムシ",
+        "page": "464-465",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-unresolved-035,species-22165,生態情報,成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。,日本産カミキリムシ,464-465,2007\r\n",
+      "afterRaw": "note-kamikiri-unresolved-035,species-22165,生態情報,原典のヤエヤマホソバネカミキリ（Thranius multinotatus、国内2亜種を含む種全体）の生態として、成虫はアカメガシワなどの葉上にいることが多く、夕刻は活発に飛翔する。,日本産カミキリムシ,464-465,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-5da8388e611597",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-5da8388e611597",
+        "insect_id": "species-21874",
+        "note_type": "生態情報",
+        "content": "成虫は伐採木に集まり、夕方に飛翔する。吹き上げで得られることもある。",
+        "reference": "日本産カミキリムシ",
+        "page": "468-470",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-5da8388e611597",
+        "insect_id": "species-21874",
+        "note_type": "生態情報",
+        "content": "原典のオオシマミドリカミキリ（Chloridolum loochooanum、2亜種を含む種全体）の生態として、成虫は伐採木上に見られ、特に夕刻に活発に飛翔し、吹き上げにもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "468-470",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-5da8388e611597,species-21874,生態情報,成虫は伐採木に集まり、夕方に飛翔する。吹き上げで得られることもある。,日本産カミキリムシ,468-470,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-5da8388e611597,species-21874,生態情報,原典のオオシマミドリカミキリ（Chloridolum loochooanum、2亜種を含む種全体）の生態として、成虫は伐採木上に見られ、特に夕刻に活発に飛翔し、吹き上げにもよく飛来する。,日本産カミキリムシ,468-470,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-cd3f3ef235c23b",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-cd3f3ef235c23b",
+        "insect_id": "species-21875",
+        "note_type": "生態情報",
+        "content": "成虫は伐採木に集まり、夕方に飛翔する。吹き上げで得られることもある。",
+        "reference": "日本産カミキリムシ",
+        "page": "468-470",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-cd3f3ef235c23b",
+        "insect_id": "species-21875",
+        "note_type": "生態情報",
+        "content": "原典のオオシマミドリカミキリ（Chloridolum loochooanum、2亜種を含む種全体）の生態として、成虫は伐採木上に見られ、特に夕刻に活発に飛翔し、吹き上げにもよく飛来する。",
+        "reference": "日本産カミキリムシ",
+        "page": "468-470",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-cd3f3ef235c23b,species-21875,生態情報,成虫は伐採木に集まり、夕方に飛翔する。吹き上げで得られることもある。,日本産カミキリムシ,468-470,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-cd3f3ef235c23b,species-21875,生態情報,原典のオオシマミドリカミキリ（Chloridolum loochooanum、2亜種を含む種全体）の生態として、成虫は伐採木上に見られ、特に夕刻に活発に飛翔し、吹き上げにもよく飛来する。,日本産カミキリムシ,468-470,2007\r\n"
+    },
+    {
+      "id": "note-kamikiri-comprehensive-2936ed1c2545c4",
+      "before": {
+        "record_id": "note-kamikiri-comprehensive-2936ed1c2545c4",
+        "insect_id": "species-22975",
+        "note_type": "生態情報",
+        "content": "幼虫は生木を食べ、成虫は葉を後食する。",
+        "reference": "日本産カミキリムシ",
+        "page": "656-657",
+        "year": "2007"
+      },
+      "after": {
+        "record_id": "note-kamikiri-comprehensive-2936ed1c2545c4",
+        "insect_id": "species-22975",
+        "note_type": "生態情報",
+        "content": "原典のハンノキカミキリ（Cagosima sanguinolenta、oshimaensis を同種に含む扱い）の生態として、幼虫は寄主植物の生木に穿孔し、成虫はハンノキ類やヤシャブシ類の生葉の葉脈部を後食する。ハンノキの樹皮も後食することが知られている。",
+        "reference": "日本産カミキリムシ",
+        "page": "656-657",
+        "year": "2007"
+      },
+      "beforeRaw": "note-kamikiri-comprehensive-2936ed1c2545c4,species-22975,生態情報,幼虫は生木を食べ、成虫は葉を後食する。,日本産カミキリムシ,656-657,2007\r\n",
+      "afterRaw": "note-kamikiri-comprehensive-2936ed1c2545c4,species-22975,生態情報,原典のハンノキカミキリ（Cagosima sanguinolenta、oshimaensis を同種に含む扱い）の生態として、幼虫は寄主植物の生木に穿孔し、成虫はハンノキ類やヤシャブシ類の生葉の葉脈部を後食する。ハンノキの樹皮も後食することが知られている。,日本産カミキリムシ,656-657,2007\r\n"
+    },
+    {
+      "id": "note-aphid-guide-a113-species-21351-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a113-species-21351-ecology",
+        "insect_id": "species-21351",
+        "note_type": "生態情報",
+        "content": "春から夏はタデ類の葉裏に点在して小さなコロニーを形成し、秋にグミへ移住して卵態越冬し、春にグミの新芽・新葉で大繁殖する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "337",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a113-species-21351-ecology",
+        "insect_id": "species-21351",
+        "note_type": "生態情報",
+        "content": "原典ではタデクギケアブラムシ（Capitophorus hippophaes）を世界共通種として扱い、javanicus の名が用いられることにも触れている。以下は原典の種全体の生態であり、当該亜種を個別に観察した記述ではない。春から夏はタデ類の葉裏に点在して小さなコロニーを形成し、秋にグミへ移住して卵態越冬し、春にグミの新芽・新葉で大繁殖する。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "337",
+        "year": ""
+      },
+      "beforeRaw": "note-aphid-guide-a113-species-21351-ecology,species-21351,生態情報,春から夏はタデ類の葉裏に点在して小さなコロニーを形成し、秋にグミへ移住して卵態越冬し、春にグミの新芽・新葉で大繁殖する。,日本原色アブラムシ図鑑,337,\r\n",
+      "afterRaw": "note-aphid-guide-a113-species-21351-ecology,species-21351,生態情報,原典ではタデクギケアブラムシ（Capitophorus hippophaes）を世界共通種として扱い、javanicus の名が用いられることにも触れている。以下は原典の種全体の生態であり、当該亜種を個別に観察した記述ではない。春から夏はタデ類の葉裏に点在して小さなコロニーを形成し、秋にグミへ移住して卵態越冬し、春にグミの新芽・新葉で大繁殖する。,日本原色アブラムシ図鑑,337,\r\n"
+    },
+    {
+      "id": "note-aphid-guide-a161-species-21225-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a161-species-21225-ecology",
+        "insect_id": "species-21225",
+        "note_type": "生態情報",
+        "content": "春の個体は大型、夏の個体は小型である。新葉の裏面に多く寄生する。コロニーは春に大きく夏は小さい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "386",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a161-species-21225-ecology",
+        "insect_id": "species-21225",
+        "note_type": "生態情報",
+        "content": "原典のクサギアブラムシ（Aphis clerodendri、種名で記載）の生態であり、当該亜種を個別に観察した記述ではない。春の個体は大型、夏の個体は小型である。新葉の裏面に多く寄生する。コロニーは春に大きく夏は小さい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "386",
+        "year": ""
+      },
+      "beforeRaw": "note-aphid-guide-a161-species-21225-ecology,species-21225,生態情報,春の個体は大型、夏の個体は小型である。新葉の裏面に多く寄生する。コロニーは春に大きく夏は小さい。,日本原色アブラムシ図鑑,386,\r\n",
+      "afterRaw": "note-aphid-guide-a161-species-21225-ecology,species-21225,生態情報,原典のクサギアブラムシ（Aphis clerodendri、種名で記載）の生態であり、当該亜種を個別に観察した記述ではない。春の個体は大型、夏の個体は小型である。新葉の裏面に多く寄生する。コロニーは春に大きく夏は小さい。,日本原色アブラムシ図鑑,386,\r\n"
+    },
+    {
+      "id": "note-aphid-guide-a161-species-21225-ecology-adult-season",
+      "before": {
+        "record_id": "note-aphid-guide-a161-species-21225-ecology-adult-season",
+        "insect_id": "species-21225",
+        "note_type": "出現時期",
+        "content": "春から初夏に多く現れ、クサギの葉を顕著に巻縮させて下方へ巻く。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "386",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a161-species-21225-ecology-adult-season",
+        "insect_id": "species-21225",
+        "note_type": "出現時期",
+        "content": "原典のクサギアブラムシ（Aphis clerodendri、種名で記載）の生態であり、当該亜種を個別に観察した記述ではない。春から初夏に多く現れ、クサギの葉を顕著に巻縮させて下方へ巻く。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "386",
+        "year": ""
+      },
+      "beforeRaw": "note-aphid-guide-a161-species-21225-ecology-adult-season,species-21225,出現時期,春から初夏に多く現れ、クサギの葉を顕著に巻縮させて下方へ巻く。,日本原色アブラムシ図鑑,386,\r\n",
+      "afterRaw": "note-aphid-guide-a161-species-21225-ecology-adult-season,species-21225,出現時期,原典のクサギアブラムシ（Aphis clerodendri、種名で記載）の生態であり、当該亜種を個別に観察した記述ではない。春から初夏に多く現れ、クサギの葉を顕著に巻縮させて下方へ巻く。,日本原色アブラムシ図鑑,386,\r\n"
+    },
+    {
+      "id": "note-aphid-guide-a163-species-21230-ecology",
+      "before": {
+        "record_id": "note-aphid-guide-a163-species-21230-ecology",
+        "insect_id": "species-21230",
+        "note_type": "生態情報",
+        "content": "世界各地に分布するマメ科作物害虫で、日本でもアズキ・ソラマメ・インゲンなどで大発生することがある。 茎、種実の莢などに多く寄生し、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "388",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-aphid-guide-a163-species-21230-ecology",
+        "insect_id": "species-21230",
+        "note_type": "生態情報",
+        "content": "原典ではマメアブラムシ（Aphis craccivora、種名で記載）のシノニムとして var. pseudacaciae を挙げている。以下は原典の種全体の生態であり、当該亜種を個別に観察した記述ではない。世界各地に分布するマメ科作物害虫で、日本でもアズキ・ソラマメ・インゲンなどで大発生することがある。 茎、種実の莢などに多く寄生し、コロニーは大きい。",
+        "reference": "日本原色アブラムシ図鑑",
+        "page": "388",
+        "year": ""
+      },
+      "beforeRaw": "note-aphid-guide-a163-species-21230-ecology,species-21230,生態情報,世界各地に分布するマメ科作物害虫で、日本でもアズキ・ソラマメ・インゲンなどで大発生することがある。 茎、種実の莢などに多く寄生し、コロニーは大きい。,日本原色アブラムシ図鑑,388,\r\n",
+      "afterRaw": "note-aphid-guide-a163-species-21230-ecology,species-21230,生態情報,原典ではマメアブラムシ（Aphis craccivora、種名で記載）のシノニムとして var. pseudacaciae を挙げている。以下は原典の種全体の生態であり、当該亜種を個別に観察した記述ではない。世界各地に分布するマメ科作物害虫で、日本でもアズキ・ソラマメ・インゲンなどで大発生することがある。 茎、種実の莢などに多く寄生し、コロニーは大きい。,日本原色アブラムシ図鑑,388,\r\n"
+    },
+    {
+      "id": "note-hamushi6-audit-20260712-0098",
+      "before": {
+        "record_id": "note-hamushi6-audit-20260712-0098",
+        "insect_id": "species-H084",
+        "note_type": "生態情報",
+        "content": "生息地：低地〜低山地；林縁、路傍、草地など。幼生期：葉面に産卵し、幼虫は葉を食べる。野外で幼虫が確認されることは少ない。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "44",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-hamushi6-audit-20260712-0098",
+        "insect_id": "species-H084",
+        "note_type": "生態情報",
+        "content": "原典のキベリヒラタノミハムシ（Hemipyxis cinctipennis）の本文における生態で、沖縄本島亜種については上翅の黒色部の拡大のみが備考に記載されており、以下の生態を個別に確認したとは記載されていない。生息地：低地〜低山地；林縁、路傍、草地など。幼生期：葉面に産卵し、幼虫は葉を食べる。野外で幼虫が確認されることは少ない。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "44",
+        "year": "2012"
+      },
+      "beforeRaw": "note-hamushi6-audit-20260712-0098,species-H084,生態情報,生息地：低地〜低山地；林縁、路傍、草地など。幼生期：葉面に産卵し、幼虫は葉を食べる。野外で幼虫が確認されることは少ない。,日本産ハムシ科生態覚書 (6),44,2012\r\n",
+      "afterRaw": "note-hamushi6-audit-20260712-0098,species-H084,生態情報,原典のキベリヒラタノミハムシ（Hemipyxis cinctipennis）の本文における生態で、沖縄本島亜種については上翅の黒色部の拡大のみが備考に記載されており、以下の生態を個別に確認したとは記載されていない。生息地：低地〜低山地；林縁、路傍、草地など。幼生期：葉面に産卵し、幼虫は葉を食べる。野外で幼虫が確認されることは少ない。,日本産ハムシ科生態覚書 (6),44,2012\r\n"
+    }
+  ],
+  "fixtures": {
+    "c-sourcescope2-original-2026-12-25.json": "d6b60af727099711577aa071b6d2adf92bcbf0bdcd4c9270bd55a59d720460ff",
+    "c-scope32-original-2026-12-25.json": "d35ef256be7cdccd89bd291b52e56e51534e86fb7a3370d571f8f126db0a352b"
+  }
+}
