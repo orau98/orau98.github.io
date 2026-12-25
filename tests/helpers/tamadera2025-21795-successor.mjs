@@ -1,3 +1,4 @@
+import {projectEightPriorBib} from './eight-hosts-primary-successor.mjs';
 import {projectMyricaPriorRaw,projectMyricaPriorHostRows} from './jhj154-myrica-gale-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -37,7 +38,7 @@ export function projectTamaderaPriorNoteMap(input){
  return m;
 }
 export function projectTamaderaPriorBib(input,{strict=false}={}){
- const raw=input.toString('utf8'),b=tamadera21795.bib,hash=sha(raw);
+ const raw=projectEightPriorBib(input),b=tamadera21795.bib,hash=sha(raw);
  if(hash!==b.after_sha256){if(strict||raw.includes(tamadera21795.source.key))assert.equal(hash,b.after_sha256,'exact bibliography successor');return raw;}
  assert(raw.endsWith(b.addedLine+'];\n'));const out=raw.slice(0,-(b.addedLine.length+3))+'];\n';assert.equal(sha(out),b.before_sha256);return out;
 }

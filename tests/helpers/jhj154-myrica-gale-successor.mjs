@@ -1,3 +1,4 @@
+import {projectEightPriorRaw,projectEightPriorHostRows} from './eight-hosts-primary-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,7 +8,7 @@ assert.equal(sha(bytes),'cc0e00418b3c3a674c9afa87bc6e483f871dd3014a15d6dfdf5dc0b
 export const myrica6024=JSON.parse(bytes);
 const a=myrica6024.archived[0],c=myrica6024.changed[0];
 export function projectMyricaPriorRaw(input,{strict=false}={}){
- const raw=input.toString('utf8'),hash=sha(raw);
+ const raw=projectEightPriorRaw(input),hash=sha(raw);
  if(hash!==myrica6024.after_host_csv_sha256){
   if(strict||raw.includes(c.after.reference))assert.equal(hash,myrica6024.after_host_csv_sha256,'exact Myrica successor');
   return raw;
@@ -24,6 +25,7 @@ export function projectMyricaPriorRow(row){
  assert.deepEqual(row,c.after);return {...c.before};
 }
 export function projectMyricaPriorHostRows(input){
+ input=projectEightPriorHostRows(input);
  const found=input.filter(x=>x.record_id===c.after.record_id);
  if(!found.some(x=>x.reference===c.after.reference))return input;
  assert.equal(input.length,myrica6024.after_count);assert.deepEqual(found,[c.after]);

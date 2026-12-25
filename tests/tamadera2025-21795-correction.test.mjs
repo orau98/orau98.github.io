@@ -1,3 +1,4 @@
+import {projectEightPriorBib} from './helpers/eight-hosts-primary-successor.mjs';
 import {projectMyricaPriorRaw} from './helpers/jhj154-myrica-gale-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,7 +26,7 @@ test('exact historical host archive and corrected note, no unrelated raw mutatio
   assert.throws(()=>projectTamaderaPriorRaw(old,p,{strict:true}));
  }
  for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
- const bib=read('src/utils/bibliographySupplement.js');assert.equal(sha(bib),f.bib.after_sha256);assert.equal(sha(projectTamaderaPriorBib(bib,{strict:true})),f.bib.before_sha256);
+ const bib=projectEightPriorBib(read('src/utils/bibliographySupplement.js'),{strict:true});assert.equal(sha(bib),f.bib.after_sha256);assert.equal(sha(projectTamaderaPriorBib(bib,{strict:true})),f.bib.before_sha256);
  assert.throws(()=>projectTamaderaPriorBib(bib.replace(f.source.key,f.source.key+'-tamper'),{strict:true}));
 });
 test('corrected adult Asada leaf record, old keyaki doubt retained as history, no larval Asada or flower visit claim',()=>{
