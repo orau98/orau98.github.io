@@ -546,6 +546,26 @@ const resolveProfileAliases = (lite, profiles) => {
       aliases:ke.aliases.filter(a=>a!=='アオダモ'),
       ambiguousAliases:[...new Set([...(ke.ambiguousAliases||[]),'アオダモ'])]};
   }
+  // Flora I p502 separates the cultivated nominal var. lupulus (ホップ)
+  // from the wild var. cordifolius (カラハナソウ). The thirteen original
+  // literal rows have independent source scopes; never merge the relations.
+  const hop=lite.plants?.ホップ, wildHop=lite.plants?.カラハナソウ;
+  const exactHumulus=(p,scientific)=>p?.scientificName===scientific
+    && p.familyJp==='アサ科' && p.familyEn==='Cannabaceae'
+    && p.orderJp==='バラ目' && p.orderEn==='ROSALES';
+  if (exactHumulus(hop,'Humulus lupulus var. lupulus')
+      && exactHumulus(wildHop,'Humulus lupulus var. cordifolius')
+      && hop.aliases?.includes('セイヨウカラハナソウ')
+      && wildHop.aliases?.includes('ホップ') && wildHop.aliases?.includes('セイヨウカラハナソウ')
+      && lite.aliasToCanonical?.ホップ==='カラハナソウ'
+      && lite.aliasToCanonical?.セイヨウカラハナソウ==='ホップ'
+      && !lite.plants?.セイヨウカラハナソウ
+      && profiles.some(p=>p.name==='カラハナソウ' && p.scientificName==='Humulus lupulus var. cordifolius'
+        && p.family==='アサ科' && p.source==='日本の野生植物 第1巻'
+        && p.printedPage==='502' && p.page==='252' && plantProfileFactScore(p)>0)) {
+    delete aliasToCanonical.ホップ;
+    plants.カラハナソウ={...wildHop,aliases:wildHop.aliases.filter(a=>!['ホップ','セイヨウカラハナソウ'].includes(a))};
+  }
   // Modern Japanese usage: カラスノエンドウ = Vicia sativa subsp. nigra.
   // Source: FFPRI https://www.ffpri.go.jp/tmk/kengakuannai/midokoro/shokubutsu/yahazuendo.html .
   // The old V. sepium alias is a historical name, not a current host relation.

@@ -1,0 +1,454 @@
+{
+  "parent": "fafb37ea27870e1b3de5a6329a6b6c1a1c7e904b",
+  "base_tree": "a4c7d4e56b6d94c9489d105d4331057f32821791",
+  "scope": "Route-only 13 literal source rows, crop 6 and wild 7, four overlapping insect IDs preserved; no source geography, observation, role or stage edits. Two explicitly foreign records held for separate source-role corrections.",
+  "raw": [
+    {
+      "record_id": "hostplant-003824",
+      "insect_id": "species-5808",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005928",
+      "insect_id": "species-20308",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005930",
+      "insect_id": "species-20308",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005935",
+      "insect_id": "species-20309",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005937",
+      "insect_id": "species-20310",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005944",
+      "insect_id": "species-20310",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005980",
+      "insect_id": "species-20315",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005987",
+      "insect_id": "species-20315",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901276",
+      "insect_id": "species-5138",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902421",
+      "insect_id": "species-23128",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "スモモの場合、葉は巻縮する"
+    },
+    {
+      "record_id": "hostplant-912875",
+      "insect_id": "species-1179",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912876",
+      "insect_id": "species-1179",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0137",
+      "insect_id": "species-5551",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    }
+  ],
+  "sources": [
+    {
+      "record_id": "hostplant-003824",
+      "insect_id": "species-5808",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "",
+      "original": {
+        "printed_page": 314,
+        "image": "/tmp/cII/099.jpg",
+        "sha256": "2512c0598b3ffd82ddcefc6df671da46e15a8c97a4c8a2dfb344df3295732fb7",
+        "literal": "カラハナソウ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005928",
+      "insect_id": "species-20308",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 187,
+        "image": "/tmp/atlas07_c/butter-095.jpg",
+        "sha256": "e37d24f6c7fbef25aabeab177fc80ae2f157cb11b2e22216fcca94763bb93d8f",
+        "literal": "カラハナソウ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005930",
+      "insect_id": "species-20308",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 187,
+        "image": "/tmp/atlas07_c/butter-095.jpg",
+        "sha256": "e37d24f6c7fbef25aabeab177fc80ae2f157cb11b2e22216fcca94763bb93d8f",
+        "literal": "ホップ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005935",
+      "insect_id": "species-20309",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 187,
+        "image": "/tmp/atlas07_c/butter-095.jpg",
+        "sha256": "e37d24f6c7fbef25aabeab177fc80ae2f157cb11b2e22216fcca94763bb93d8f",
+        "literal": "カラハナソウ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005937",
+      "insect_id": "species-20310",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 188,
+        "image": "/tmp/atlas07_c/butter-096.jpg",
+        "sha256": "6e71a2118a273c298347cab433d99084f36aa7e336113c3ff760186826b063bd",
+        "literal": "ホップ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005944",
+      "insect_id": "species-20310",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 188,
+        "image": "/tmp/atlas07_c/butter-096.jpg",
+        "sha256": "6e71a2118a273c298347cab433d99084f36aa7e336113c3ff760186826b063bd",
+        "literal": "カラハナソウ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005980",
+      "insect_id": "species-20315",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 191,
+        "image": "/tmp/atlas07_c/butter-097.jpg",
+        "sha256": "15205f7cb61c7cf3f9158660a26437563f52329b5577cae3fefb2ac3fa06c40c",
+        "literal": "カラハナソウ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-005987",
+      "insect_id": "species-20315",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "",
+      "original": {
+        "printed_page": 191,
+        "image": "/tmp/atlas07_c/butter-097.jpg",
+        "sha256": "15205f7cb61c7cf3f9158660a26437563f52329b5577cae3fefb2ac3fa06c40c",
+        "literal": "ホップ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-901276",
+      "insect_id": "species-5138",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "",
+      "original": {
+        "printed_page": 208,
+        "image": "/tmp/cII/046.jpg",
+        "sha256": "85867048eae1ec1f7420102b6c613f08c4495b97c046694cfb3f6e09aa7c26ed",
+        "literal": "カラハナソウ",
+        "scope": "Foreign only, Japanese host unknown"
+      }
+    },
+    {
+      "record_id": "hostplant-902421",
+      "insect_id": "species-23128",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "スモモの場合、葉は巻縮する",
+      "original": {
+        "printed_page": 340,
+        "image": "/tmp/prey-aphid511/p-059.jpg",
+        "sha256": "5f45fa20445b067c99bcfc8099839222c392e73ebfebf85eeed6a0c101fd2674",
+        "literal": "ホップ",
+        "scope": "Named summer host, leaf undersides"
+      }
+    },
+    {
+      "record_id": "hostplant-912875",
+      "insect_id": "species-1179",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": "",
+      "original": {
+        "printed_page": 257,
+        "image": "/tmp/atlas07_c/cosmo-129.jpg",
+        "sha256": "50cb1bea15fe171e57f37796eff392d06eabd7122761886ea2482dbd3ceb5a5e",
+        "literal": "ホップ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-912876",
+      "insect_id": "species-1179",
+      "plant_name": "カラハナソウ",
+      "plant_family": "アサ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": "",
+      "original": {
+        "printed_page": 257,
+        "image": "/tmp/atlas07_c/cosmo-129.jpg",
+        "sha256": "50cb1bea15fe171e57f37796eff392d06eabd7122761886ea2482dbd3ceb5a5e",
+        "literal": "カラハナソウ",
+        "scope": "Explicit host list; no additional inference"
+      }
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0137",
+      "insect_id": "species-5551",
+      "plant_name": "ホップ",
+      "plant_family": "アサ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "",
+      "original": {
+        "printed_page": 268,
+        "image": "/tmp/cII/076.jpg",
+        "sha256": "38306bc4b6fa7758459a510d97ded48e4ff708a27f431c0d7340a1cfa697fd87",
+        "literal": "ホップ",
+        "scope": "Foreign only"
+      }
+    }
+  ],
+  "flora_original": {
+    "image": "/tmp/atlas_a_plants/t1-252.jpg",
+    "printed_page": 502,
+    "literal": "Humulus lupulus var. cordifolius; basic var. lupulus is cultivated hop, European origin",
+    "image_sha256": "3489b0301dbefa25bb69e944a8c0cbe96422df678de4d2087ec4278f57978e40"
+  },
+  "authority": "https://www.naro.go.jp/event/files/naroautumn2021-nire2-1tsujo01.pdf#page=8",
+  "profiles": [
+    {
+      "profile_id": "plant-profile-002043",
+      "plant_name": "カラハナソウ",
+      "scientific_name": "Humulus lupulus var. cordifolius",
+      "family": "アサ科",
+      "family_latin": "CANNABACEAE",
+      "genus_jp": "カラハナソウ属",
+      "genus_scientific": "Humulus",
+      "habit": "多年生のつる草",
+      "height": "",
+      "flower_period": "8～9月",
+      "distribution": "南千島・北海道・本州中部以北、中国（北部）に分布",
+      "habitat": "山地に生える",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "502",
+      "source": "日本の野生植物 第1巻",
+      "page": "252",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    }
+  ],
+  "ylist_before": {
+    "ホップ": {
+      "familyJp": "アサ科",
+      "familyEn": "Cannabaceae",
+      "orderJp": "バラ目",
+      "orderEn": "ROSALES",
+      "scientificName": "Humulus lupulus var. lupulus",
+      "aliases": [
+        "セイヨウカラハナソウ"
+      ]
+    },
+    "カラハナソウ": {
+      "familyJp": "アサ科",
+      "familyEn": "Cannabaceae",
+      "orderJp": "バラ目",
+      "orderEn": "ROSALES",
+      "scientificName": "Humulus lupulus var. cordifolius",
+      "aliases": [
+        "ホップ",
+        "セイヨウカラハナソウ"
+      ]
+    },
+    "セイヨウカラハナソウ": null
+  },
+  "alias_before": {
+    "ホップ": "カラハナソウ",
+    "カラハナソウ": null,
+    "セイヨウカラハナソウ": "ホップ"
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "normalized_data/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "normalized_data/general_notes.csv": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "public/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "public/general_notes.csv": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f"
+  }
+}
