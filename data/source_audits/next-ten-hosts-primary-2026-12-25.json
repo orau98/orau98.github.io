@@ -1,0 +1,326 @@
+{
+  "scope": "未適用原典候補10件。PR293公開確認後に最新H/I/N・別名・出典・現行分類と再照合し、全テスト後に公開。D独立実画像とA/B/C元候補、原典の植分類・食性範囲を保持。",
+  "sources": [
+    {
+      "key": "gaedike-kuroko-2000-epermenia-muraseae",
+      "type": "article",
+      "title": "A new species of the genus Epermenia (Lepidoptera: Epermeniidae) from Japan",
+      "authors": [
+        "R. Gaedike",
+        "H. Kuroko"
+      ],
+      "year": "2000",
+      "journal": "Tinea",
+      "volume": "16",
+      "issue": "4",
+      "pages": "218–221",
+      "url": "https://publ.moth.jp/tinea/tinea16-4.pdf",
+      "pageLinks": {
+        "p. 221": "https://publ.moth.jp/tinea/tinea16-4.pdf#page=11"
+      },
+      "evidence_sha256": "e9825a100aee8f458a1b81abd0c2f9a3d91b119ae9a82c83c71c75a214313bfe"
+    },
+    {
+      "key": "gielis-2000-asiaephorus",
+      "type": "article",
+      "title": "Asiaephorus gen. nov., a review and description of a new species (Lepidoptera: Pterophoridae)",
+      "authors": [
+        "C. Gielis"
+      ],
+      "year": "2000",
+      "journal": "Zoologische Mededelingen Leiden",
+      "volume": "74",
+      "issue": "22",
+      "pages": "367–374",
+      "url": "https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf",
+      "pageLinks": {
+        "pp. 371, 373–374": "https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf#page=5",
+        "p. 374": "https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf#page=8"
+      },
+      "evidence_sha256": "6d96d86fa8c75bc84cedfc7ad0d1a52c32982d08c2603bdbf48b1a2f8030e682"
+    },
+    {
+      "key": "nakatomi-1975-ptilodon-jezoensis",
+      "type": "article",
+      "title": "ナガエグリシャチホコの新食樹、ズミとシラカバ",
+      "authors": [
+        "中臣謙太郎"
+      ],
+      "year": "1975",
+      "journal": "蛾類通信",
+      "issue": "84",
+      "pages": "401",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf",
+      "pageLinks": {
+        "p. 401": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=59"
+      },
+      "evidence_sha256": "162ebef133c224e7cde49c680069ba18bf3b26049b3961d1d66b6420c4d0cd27"
+    },
+    {
+      "key": "sada-1975-moth-larval-hosts",
+      "type": "article",
+      "title": "蛾類幼虫数種の食性について",
+      "authors": [
+        "佐田禎之助"
+      ],
+      "year": "1975",
+      "journal": "蛾類通信",
+      "issue": "82",
+      "pages": "365",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf",
+      "pageLinks": {
+        "p. 365": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=23"
+      },
+      "evidence_sha256": "162ebef133c224e7cde49c680069ba18bf3b26049b3961d1d66b6420c4d0cd27"
+    },
+    {
+      "key": "yamamoto-1975-ezomitsuboshi",
+      "type": "article",
+      "title": "エゾミツボシキリガの幼虫について",
+      "authors": [
+        "山本光人"
+      ],
+      "year": "1975",
+      "journal": "蛾類通信",
+      "issue": "83",
+      "pages": "383",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf",
+      "pageLinks": {
+        "p. 383": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=41"
+      },
+      "evidence_sha256": "162ebef133c224e7cde49c680069ba18bf3b26049b3961d1d66b6420c4d0cd27"
+    }
+  ],
+  "existing_bibliography_augment": {
+    "yano-1963-pterophoridae": {
+      "p. 141": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=77",
+      "pp. 132–133": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=68"
+    }
+  },
+  "yano_evidence_sha256": "845c42eb4b1655f452d77598de365e24061aa8587cbe3cfac927c6e544e60c95",
+  "initial_parent": "b26cbf36bb4b30cb3a1ae1e42a30808efe07e4ff",
+  "before_sha256": "ce4caceccd1c7d002a82700c11d3fc239fffc39a9f73232b3450a2d50d8cca23",
+  "after_sha256": "c6490c15859d6bcadb39d33cfb243a0aec1c646dd1f689bfcf30f5581a90f027",
+  "before_count": 22107,
+  "after_count": 22117,
+  "records": [
+    {
+      "record_id": "hostplant-gaedike2000-2487-tobera",
+      "insect_id": "species-2487",
+      "plant_name": "トベラ",
+      "plant_family": "トベラ科",
+      "observation_type": "文献",
+      "plant_part": "葉・果実・種子",
+      "life_stage": "幼虫",
+      "reference": "gaedike-kuroko-2000-epermenia-muraseae p. 221",
+      "notes": "和歌山県南部町の海岸林における村瀬ますみ氏の観察、寄主は Pittosporum tobira / 1齢は葉肉を潜食し、2齢から果実内部に入り内容物と種子を摂食 / 適した果実がない場合は花芽・葉芽に穿入することもある / 終齢幼虫は果実から出て葉裏で繭を作る"
+    },
+    {
+      "record_id": "hostplant-yano1963-2524-yabukarashi",
+      "insect_id": "species-2524",
+      "plant_name": "ヤブカラシ",
+      "plant_family": "ブドウ科",
+      "observation_type": "文献",
+      "plant_part": "花・葉",
+      "life_stage": "幼虫",
+      "reference": "yano-1963-pterophoridae p. 141",
+      "notes": "著者が幼虫による花および葉裏の摂食を確認 / 原報の植物名は Cayratia japonica / 個別観察日時・場所・野外か飼育かは記載なし"
+    },
+    {
+      "record_id": "hostplant-yano1963-2524-nobudou",
+      "insect_id": "species-2524",
+      "plant_name": "ノブドウ",
+      "plant_family": "ブドウ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yano-1963-pterophoridae p. 141",
+      "notes": "著者が幼虫による葉の摂食を確認 / 原報の植物名は Ampelopsis brevipedunculata / 個別観察日時・場所・野外か飼育かは記載なし"
+    },
+    {
+      "record_id": "hostplant-yano1963-2530-akinotamurasou",
+      "insect_id": "species-2530",
+      "plant_name": "アキノタムラソウ",
+      "plant_family": "シソ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "花・葉",
+      "life_stage": "幼虫",
+      "reference": "yano-1963-pterophoridae pp. 132–133; gielis-2000-asiaephorus pp. 371, 373–374",
+      "notes": "原報の旧誤同定 Platyptilia sythoffi の飼育記録は Gielis (2000) により Asiaephorus longicucullus の記録とされた / 幼虫は通常アキノタムラソウ（原報 Salvia japonica Thunb.）の花、まれに葉を食べる / 個別摂食日時は未記載"
+    },
+    {
+      "record_id": "hostplant-yano1963-2530-tatsunami",
+      "insect_id": "species-2530",
+      "plant_name": "タツナミソウ",
+      "plant_family": "シソ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "yano-1963-pterophoridae pp. 132–133; gielis-2000-asiaephorus pp. 371, 373–374",
+      "notes": "原報の旧誤同定 Platyptilia sythoffi の飼育記録は Gielis (2000) により Asiaephorus longicucullus の記録とされた / Scutellaria indica から飼育した記録は明記、花を食べるという記述は推定 / 植物変種と個別摂食日時は未記載"
+    },
+    {
+      "record_id": "hostplant-nakatomi1975-4675-zumi",
+      "insect_id": "species-4675",
+      "plant_name": "ズミ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "nakatomi-1975-ptilodon-jezoensis p. 401",
+      "notes": "1975年7月19日、静岡県龍爪峠でズミを摂食していた4齢幼虫1頭を確認 / 原報の植物表記はズミ、利用部位は明記されていない"
+    },
+    {
+      "record_id": "hostplant-nakatomi1975-4675-shirakanba",
+      "insect_id": "species-4675",
+      "plant_name": "シラカンバ",
+      "plant_family": "カバノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "nakatomi-1975-ptilodon-jezoensis p. 401",
+      "notes": "1975年7月23日、栃木県日光赤沼でシラカバを摂食していた3齢幼虫1頭を確認 / 原報の和名はシラカバ、利用部位は明記されていない"
+    },
+    {
+      "record_id": "hostplant-sada1975-3548-nishikigi",
+      "insect_id": "species-3548",
+      "plant_name": "ニシキギ",
+      "plant_family": "ニシキギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "sada-1975-moth-larval-hosts p. 365",
+      "notes": "1974年6月27日、福岡県大牟田市馬込町の生垣でニシキギを食害していた本種幼虫を著者が観察 / 利用部位は未記載、マサキからの移動は家人談で産卵は未確認"
+    },
+    {
+      "record_id": "hostplant-yamamoto1975-6033-kuri",
+      "insect_id": "species-6033",
+      "plant_name": "クリ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "yamamoto-1975-ezomitsuboshi p. 383",
+      "notes": "1974年4月9日の群馬県土合口の成虫由来卵をサクラ中心に飼育 / 途中でクリを与えるとよく摂食した / 4月22日孵化、6月21日潜土、10月6日1雄羽化、前蛹死亡個体もあり / クリのみでの全齢飼育成功や部位は未記載"
+    },
+    {
+      "record_id": "hostplant-yamamoto1975-6033-kunugi",
+      "insect_id": "species-6033",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "yamamoto-1975-ezomitsuboshi p. 383",
+      "notes": "1974年4月9日の群馬県土合口の成虫由来卵をサクラ中心に飼育 / 途中でクヌギを与えるとよく摂食した / 4月22日孵化、6月21日潜土、10月6日1雄羽化、前蛹死亡個体もあり / クヌギのみでの全齢飼育成功や部位は未記載"
+    }
+  ],
+  "added_raw": "hostplant-gaedike2000-2487-tobera,species-2487,トベラ,トベラ科,文献,葉・果実・種子,幼虫,gaedike-kuroko-2000-epermenia-muraseae p. 221,和歌山県南部町の海岸林における村瀬ますみ氏の観察、寄主は Pittosporum tobira / 1齢は葉肉を潜食し、2齢から果実内部に入り内容物と種子を摂食 / 適した果実がない場合は花芽・葉芽に穿入することもある / 終齢幼虫は果実から出て葉裏で繭を作る\r\nhostplant-yano1963-2524-yabukarashi,species-2524,ヤブカラシ,ブドウ科,文献,花・葉,幼虫,yano-1963-pterophoridae p. 141,著者が幼虫による花および葉裏の摂食を確認 / 原報の植物名は Cayratia japonica / 個別観察日時・場所・野外か飼育かは記載なし\r\nhostplant-yano1963-2524-nobudou,species-2524,ノブドウ,ブドウ科,文献,葉,幼虫,yano-1963-pterophoridae p. 141,著者が幼虫による葉の摂食を確認 / 原報の植物名は Ampelopsis brevipedunculata / 個別観察日時・場所・野外か飼育かは記載なし\r\nhostplant-yano1963-2530-akinotamurasou,species-2530,アキノタムラソウ,シソ科,飼育（国内）,花・葉,幼虫,\"yano-1963-pterophoridae pp. 132–133; gielis-2000-asiaephorus pp. 371, 373–374\",原報の旧誤同定 Platyptilia sythoffi の飼育記録は Gielis (2000) により Asiaephorus longicucullus の記録とされた / 幼虫は通常アキノタムラソウ（原報 Salvia japonica Thunb.）の花、まれに葉を食べる / 個別摂食日時は未記載\r\nhostplant-yano1963-2530-tatsunami,species-2530,タツナミソウ,シソ科,飼育（国内）,,幼虫,\"yano-1963-pterophoridae pp. 132–133; gielis-2000-asiaephorus pp. 371, 373–374\",原報の旧誤同定 Platyptilia sythoffi の飼育記録は Gielis (2000) により Asiaephorus longicucullus の記録とされた / Scutellaria indica から飼育した記録は明記、花を食べるという記述は推定 / 植物変種と個別摂食日時は未記載\r\nhostplant-nakatomi1975-4675-zumi,species-4675,ズミ,バラ科,野外（国内）,,幼虫,nakatomi-1975-ptilodon-jezoensis p. 401,1975年7月19日、静岡県龍爪峠でズミを摂食していた4齢幼虫1頭を確認 / 原報の植物表記はズミ、利用部位は明記されていない\r\nhostplant-nakatomi1975-4675-shirakanba,species-4675,シラカンバ,カバノキ科,野外（国内）,,幼虫,nakatomi-1975-ptilodon-jezoensis p. 401,1975年7月23日、栃木県日光赤沼でシラカバを摂食していた3齢幼虫1頭を確認 / 原報の和名はシラカバ、利用部位は明記されていない\r\nhostplant-sada1975-3548-nishikigi,species-3548,ニシキギ,ニシキギ科,野外（国内）,,幼虫,sada-1975-moth-larval-hosts p. 365,1974年6月27日、福岡県大牟田市馬込町の生垣でニシキギを食害していた本種幼虫を著者が観察 / 利用部位は未記載、マサキからの移動は家人談で産卵は未確認\r\nhostplant-yamamoto1975-6033-kuri,species-6033,クリ,ブナ科,飼育（国内）,,幼虫,yamamoto-1975-ezomitsuboshi p. 383,1974年4月9日の群馬県土合口の成虫由来卵をサクラ中心に飼育 / 途中でクリを与えるとよく摂食した / 4月22日孵化、6月21日潜土、10月6日1雄羽化、前蛹死亡個体もあり / クリのみでの全齢飼育成功や部位は未記載\r\nhostplant-yamamoto1975-6033-kunugi,species-6033,クヌギ,ブナ科,飼育（国内）,,幼虫,yamamoto-1975-ezomitsuboshi p. 383,1974年4月9日の群馬県土合口の成虫由来卵をサクラ中心に飼育 / 途中でクヌギを与えるとよく摂食した / 4月22日孵化、6月21日潜土、10月6日1雄羽化、前蛹死亡個体もあり / クヌギのみでの全齢飼育成功や部位は未記載\r\n",
+  "protected_sha256": {
+    "normalized_data/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "public/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831"
+  },
+  "bibliography": {
+    "before_sha256": "a259fc5d9352a67966d7084371df50080ef4908833708b7f2fcb9f7431196e89",
+    "after_sha256": "25691b21fd744c23ca016c78c096ff713addc4fe7d0061bb486f2bacf846461d",
+    "entries": [
+      {
+        "key": "gaedike-kuroko-2000-epermenia-muraseae",
+        "type": "article",
+        "title": "A new species of the genus Epermenia (Lepidoptera: Epermeniidae) from Japan",
+        "authors": [
+          "R. Gaedike",
+          "H. Kuroko"
+        ],
+        "year": "2000",
+        "journal": "Tinea",
+        "volume": "16",
+        "issue": "4",
+        "pages": "218–221",
+        "url": "https://publ.moth.jp/tinea/tinea16-4.pdf",
+        "pageLinks": {
+          "p. 221": "https://publ.moth.jp/tinea/tinea16-4.pdf#page=11"
+        }
+      },
+      {
+        "key": "gielis-2000-asiaephorus",
+        "type": "article",
+        "title": "Asiaephorus gen. nov., a review and description of a new species (Lepidoptera: Pterophoridae)",
+        "authors": [
+          "C. Gielis"
+        ],
+        "year": "2000",
+        "journal": "Zoologische Mededelingen Leiden",
+        "volume": "74",
+        "issue": "22",
+        "pages": "367–374",
+        "url": "https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf",
+        "pageLinks": {
+          "pp. 371, 373–374": "https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf#page=5",
+          "p. 374": "https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf#page=8"
+        }
+      },
+      {
+        "key": "nakatomi-1975-ptilodon-jezoensis",
+        "type": "article",
+        "title": "ナガエグリシャチホコの新食樹、ズミとシラカバ",
+        "authors": [
+          "中臣謙太郎"
+        ],
+        "year": "1975",
+        "journal": "蛾類通信",
+        "issue": "84",
+        "pages": "401",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf",
+        "pageLinks": {
+          "p. 401": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=59"
+        }
+      },
+      {
+        "key": "sada-1975-moth-larval-hosts",
+        "type": "article",
+        "title": "蛾類幼虫数種の食性について",
+        "authors": [
+          "佐田禎之助"
+        ],
+        "year": "1975",
+        "journal": "蛾類通信",
+        "issue": "82",
+        "pages": "365",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf",
+        "pageLinks": {
+          "p. 365": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=23"
+        }
+      },
+      {
+        "key": "yamamoto-1975-ezomitsuboshi",
+        "type": "article",
+        "title": "エゾミツボシキリガの幼虫について",
+        "authors": [
+          "山本光人"
+        ],
+        "year": "1975",
+        "journal": "蛾類通信",
+        "issue": "83",
+        "pages": "383",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf",
+        "pageLinks": {
+          "p. 383": "https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=41"
+        }
+      }
+    ],
+    "added_raw": "  {\"key\": \"gaedike-kuroko-2000-epermenia-muraseae\", \"type\": \"article\", \"title\": \"A new species of the genus Epermenia (Lepidoptera: Epermeniidae) from Japan\", \"authors\": [\"R. Gaedike\", \"H. Kuroko\"], \"year\": \"2000\", \"journal\": \"Tinea\", \"volume\": \"16\", \"issue\": \"4\", \"pages\": \"218–221\", \"url\": \"https://publ.moth.jp/tinea/tinea16-4.pdf\", \"pageLinks\": {\"p. 221\": \"https://publ.moth.jp/tinea/tinea16-4.pdf#page=11\"}},\n  {\"key\": \"gielis-2000-asiaephorus\", \"type\": \"article\", \"title\": \"Asiaephorus gen. nov., a review and description of a new species (Lepidoptera: Pterophoridae)\", \"authors\": [\"C. Gielis\"], \"year\": \"2000\", \"journal\": \"Zoologische Mededelingen Leiden\", \"volume\": \"74\", \"issue\": \"22\", \"pages\": \"367–374\", \"url\": \"https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf\", \"pageLinks\": {\"pp. 371, 373–374\": \"https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf#page=5\", \"p. 374\": \"https://repository.naturalis.nl/pub/216037/ZM74_367-374.pdf#page=8\"}},\n  {\"key\": \"nakatomi-1975-ptilodon-jezoensis\", \"type\": \"article\", \"title\": \"ナガエグリシャチホコの新食樹、ズミとシラカバ\", \"authors\": [\"中臣謙太郎\"], \"year\": \"1975\", \"journal\": \"蛾類通信\", \"issue\": \"84\", \"pages\": \"401\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf\", \"pageLinks\": {\"p. 401\": \"https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=59\"}},\n  {\"key\": \"sada-1975-moth-larval-hosts\", \"type\": \"article\", \"title\": \"蛾類幼虫数種の食性について\", \"authors\": [\"佐田禎之助\"], \"year\": \"1975\", \"journal\": \"蛾類通信\", \"issue\": \"82\", \"pages\": \"365\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf\", \"pageLinks\": {\"p. 365\": \"https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=23\"}},\n  {\"key\": \"yamamoto-1975-ezomitsuboshi\", \"type\": \"article\", \"title\": \"エゾミツボシキリガの幼虫について\", \"authors\": [\"山本光人\"], \"year\": \"1975\", \"journal\": \"蛾類通信\", \"issue\": \"83\", \"pages\": \"383\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf\", \"pageLinks\": {\"p. 383\": \"https://publ.moth.jp/tsushin/1-99/jhs81-85.pdf#page=41\"}},\n",
+    "replaced_old": "  {\"key\": \"yano-1963-pterophoridae\", \"type\": \"article\", \"title\": \"Taxonomic and Biological Studies of Pterophoridae of Japan (Lepidoptera)\", \"authors\": [\"Koji Yano\"], \"year\": \"1963\", \"journal\": \"Pacific Insects\", \"volume\": \"5\", \"issue\": \"1\", \"pages\": \"65–209\", \"url\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf\", \"pageLinks\": {\"p. 158\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=94\"}},\n",
+    "replaced_new": "  {\"key\": \"yano-1963-pterophoridae\", \"type\": \"article\", \"title\": \"Taxonomic and Biological Studies of Pterophoridae of Japan (Lepidoptera)\", \"authors\": [\"Koji Yano\"], \"year\": \"1963\", \"journal\": \"Pacific Insects\", \"volume\": \"5\", \"issue\": \"1\", \"pages\": \"65–209\", \"url\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf\", \"pageLinks\": {\"p. 158\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=94\", \"p. 141\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=77\", \"pp. 132–133\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=68\"}},\n",
+    "augmented_key": "yano-1963-pterophoridae",
+    "augmented_links": {
+      "p. 141": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=77",
+      "pp. 132–133": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=68"
+    }
+  }
+}
