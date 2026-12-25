@@ -22136,3 +22136,20 @@ hostplant-teramoto1990-2703-kunugi,species-2703,クヌギ,ブナ科,野外（国
 hostplant-teramoto1990-2703-abemaki,species-2703,アベマキ,ブナ科,野外（国内）,葉,幼虫,"teramoto-1990-quercus-lepidoptera pp. 80, 83",1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載
 hostplant-teramoto1990-2703-konara,species-2703,コナラ,ブナ科,野外（国内）,葉,幼虫,"teramoto-1990-quercus-lepidoptera pp. 80, 83",1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載
 hostplant-sasaki2004-2838-kiiretsuchitorimochi,species-2838,キイレツチトリモチ,ツチトリモチ科,野外（国内）,花序,幼虫,sasaki-tanaka-2004-assara-balanophorae pp. 85–86,長崎県の1997～2001年の植物分布・生態調査中に花序食入幼虫を発見し、飼育羽化 / 2002年以降も飼育観察を継続 / 花序内部を加害する若齢幼虫と花序内の繭・越冬を確認 / 初期食入時期は不明
+hostplant-primary-2839-fukugi,species-2839,フクギ,フクギ科,野外（国内）,果実,幼虫,yamanaka-2008-assara pp. 170–172,沖縄で村瀬ますみが採集した落下果実を摂食する幼虫を飼育し、羽化成虫を新種記載に使用 / 原報の植物名 Garcinia subelliptica
+hostplant-primary-2841-nashi,species-2841,ナシ,バラ科,野外（国内）,材・枝,幼虫,mie-1999-futamon p. 1; kanagawa-2006-futamon pp. 1–2,三重県久居市のナシ幸水（1999年4月）で樹皮下の形成層の食害・虫糞と幼虫を確認 / 神奈川県のナシ園でも2006年3月8日に幼虫・蛹を採集し飼育羽化で同定 / 果実食の記録ではない
+hostplant-primary-2841-kakinoki,species-2841,カキノキ,カキノキ科,野外（国内）,材・枝,幼虫,arai-inoue-2019-kaki p. 13,カキ園の富有・早秋の幹・枝で食害および虫糞を確認し、採集幼虫を人工飼料で飼育して羽化成虫を同定 / 同論文の果実害虫カキノヘタムシガとは区別
+hostplant-primary-2821-haritsurumasaki,species-2821,ハリツルマサキ,ニシキギ科,飼育（国内）,葉,幼虫,yamanaka-2004-phycitinae p. 188,原報 Maytenus diversifolia の葉を摂食した幼虫を飼育、羽化成虫を確認 / 原報の植物名は現行 Gymnosporia diversifolia に対応 / 詳細な野外採集条件は未記載
+hostplant-primary-2779-daizu,species-2779,ダイズ,マメ科,野外（国内）,果実,幼虫,"naito-1961-etiella pp. 1, 4–6",1955～1959年の関東地方の調査において栽培ダイズで卵・幼虫と莢被害を記録 / 継代飼育でも幼虫の莢への食入を確認
+hostplant-primary-2779-endou,species-2779,エンドウ,マメ科,野外（国内）,果実,幼虫,naito-1961-etiella pp. 4–6,1955～1959年の関東地方の調査で栽培エンドウの莢被害、第1世代幼虫の採集、飼育羽化を記録
+hostplant-primary-2781-daizu,species-2781,ダイズ,マメ科,野外（国外）,果実,幼虫,hattori-et-al-2001-etiella pp. 19–20,インドネシア東ジャワのMalang・Mojosariで1997～1998年に栽培ダイズの莢から幼虫を採集して種を鑑別 / 国内の記録ではない
+hostplant-primary-2823-karamatsu,species-2823,カラマツ,マツ科,野外（国内）,葉,幼虫,hara-2012-karamatsu p. 1,北海道芽室・帯広で2010年秋に針葉の被害と集団の幼虫を確認 / 飼育羽化した成虫を吉安裕が同定
+hostplant-primary-2832-kuromatsu,species-2832,クロマツ,マツ科,野外（国内）,球果,幼虫,ezaki-2023-kuromatsu p. 31,石川県志賀町採種園の2020年10～11月の被害球果から、2021年6月6日～7月21日に本種成虫62個体と別種2個体が羽化 / 球果の被害率全体を本種単独に帰属させない
+hostplant-primary-3375-kuroyona,species-3375,クロヨナ,マメ科,野外（国内）,葉,幼虫,yoshiyasu-2023-yaeyama p. 6,2023年1月11日西表島で葉2～3枚を糸で綴り摂食する集団の幼虫を確認し、飼育により2月8・10・16日に成虫3個体が羽化
+hostplant-primary-3508-akinire,species-3508,アキニレ,ニレ科,飼育,葉,幼虫,yen-mu-jean-1995-epicopeiidae p. 175,台湾で1992年5月に野外の卵・幼虫を採集し、アキニレ葉で飼育 / 野外での発見と飼育摂食を区別し、対馬など日本での利用は確認されていない
+hostplant-primary-3406-kurara,species-3406,クララ,マメ科,野外（国外）,葉,幼虫,sun-chen-2016-sophora p. 212,中国吉林の薬用植物園で2011年にクララの被害を確認し、室内で幼虫の葉裏・葉肉および成長後の葉縁摂食を観察 / 国内記録ではない
+hostplant-primary-2747-tobera,species-2747,トベラ,トベラ科,野外（国内）,果実,幼虫,yamanaka-2001-phycitinae p. 279,和歌山県日高郡南部町西岩代で村瀬ますみがトベラ果実に食入する幼虫を採集し、1999年10月18日に雌成虫1個体が羽化 / 果実内部の利用部位は未記載
+hostplant-primary-2923-yoshi,species-2923,ヨシ,イネ科,野外（国内）,茎,幼虫,hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53,1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない
+hostplant-primary-2923-susuki,species-2923,ススキ,イネ科,野外（国内）,茎,幼虫,hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53,1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない
+hostplant-primary-2923-ogi,species-2923,オギ,イネ科,野外（国内）,茎,幼虫,hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53,1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない
+hostplant-primary-2770-haritsurumasaki,species-2770,ハリツルマサキ,ニシキギ科,野外（国内）,葉,幼虫,yamanaka-2003-okinawa-phycitinae p. 461,沖縄県島尻郡東風平町で富永智がハリツルマサキ Maytenus diversifolia の葉を摂食中の幼虫を採集し飼育、2002年5月28日～8月30日に成虫12個体（雄7・雌5）が羽化 / 現行の植物名 Gymnosporia diversifolia
