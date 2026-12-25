@@ -794,7 +794,7 @@ test('the normalized plant profiles exactly reflect approved facts and contain n
     const actual = byKey.get(nameAuditPublishedKey(audit));
     assert.ok(actual, audit.audit_id);
     if (clean(audit.corrected_scientific_name)) {
-      assert.equal(actual.scientific_name, audit.corrected_scientific_name, audit.audit_id);
+      assert.equal(actual.scientific_name, originalSuccessorExpected(actual, 'scientific_name', audit.corrected_scientific_name), audit.audit_id);
     }
     // The ledger preserves pairs (44;44 → 86;87); the profile deduplicates PDF pages.
     const pdfPages = pageReferences(audit.pdf_page);
