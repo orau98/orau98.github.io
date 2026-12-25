@@ -1,0 +1,36 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';
+import {createHash} from 'node:crypto';
+import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
+import {teradaFigFixture as f,projectTeradaFigPriorHostCsv,projectTeradaFigPriorBib} from './helpers/terada-2015-fig-successor.mjs';
+import {buildHostPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
+import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
+import {getSourceLink,getCompactReferenceMeta} from '../src/utils/sourceLinks.js';
+import {additionalBibliography} from '../src/utils/bibliographySupplement.js';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
+const normalized=r=>({name:r.plant_name,family:r.plant_family,observationType:r.observation_type,plantPart:r.plant_part,lifeStage:r.life_stage,reference:r.reference,notes:r.notes});
+test('one explicitly nonfeeding specimen-label association appended; full old host data and all six current feeding records preserved',()=>{
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
+ const old=rows(projectTeradaFigPriorHostCsv(raw)),live=rows(raw),z=f.host.addition;
+ assert.deepEqual(live,[...old,z.after]);assert.equal(old.length,21899);assert.equal(live.length,21900);
+ assert.equal(z.after.insect_id,'species-1011');assert.equal(z.after.plant_part,'花嚢');assert.equal(z.after.life_stage,'');assert.equal(z.after.observation_type,'摂食未確認');
+ assert.ok(old.every(r=>r.insect_id!=='species-1011'));assert.deepEqual(old.filter(r=>r.plant_name==='オオバイヌビワ'),f.existing_plant_rows);
+ assert.equal(getPlantRecordRole(normalized(z.after)),'collection');assert.ok(f.existing_plant_rows.every(r=>getPlantRecordRole(normalized(r))==='host'));
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ assert.deepEqual(rows(read('normalized_data/insects.csv')).filter(r=>r.insect_id==='species-1011'),[f.insect]);
+ assert.deepEqual(rows(read('normalized_data/plant_profiles.csv')).filter(r=>r.profile_id==='plant-profile-002053'),[f.profile]);
+ assert.throws(()=>projectTeradaFigPriorHostCsv(raw.replace(z.afterRaw,'')));
+ const parsed=parseCsv(raw),r=toObjects(parsed).find(r=>r.record_id===z.after.record_id);
+ for(const [k,v] of Object.entries(z.after))assert.throws(()=>projectTeradaFigPriorHostCsv(applyEdits(raw,parsed.records,[{recordIndex:r.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));
+});
+test('exact Ficus septica source link, no host inverse or collection transfer, bibliography guard',()=>{
+ const a=f.host.addition.after, p=JSON.parse(read('normalized_data/ylist-lite.json')), profiles=rows(read('normalized_data/plant_profiles.csv'));
+ const records=f.existing_plant_rows.map(r=>({name:r.insect_id,hostPlantsDetailed:[normalized(r)]}));
+ const before=buildHostPlantDataset(records,p,profiles),after=buildHostPlantDataset([...records,{name:a.insect_id,hostPlantsDetailed:[normalized(a)]}],p,profiles);
+ assert.deepEqual(after.hostPlantsMap,before.hostPlantsMap);assert.equal(after.hostPlantsMap[a.plant_name].length,6);
+ assert.equal(after.aliasToCanonical[a.plant_name],a.plant_name);assert.equal(after.plantDetails[a.plant_name].scientificName,'Ficus septica');
+ assert.deepEqual(after.plantDetails[a.plant_name].collectionInsects,[a.insect_id]);assert.deepEqual(after.plantDetails[a.plant_name].collectionObservationTypes,['摂食未確認']);
+ assert.equal(sha(projectTeradaFigPriorBib(read('src/utils/bibliographySupplement.js'))),f.bib.before_sha256);
+ assert.throws(()=>projectTeradaFigPriorBib(read('src/utils/bibliographySupplement.js').replace('terada-2015-stathmopodidae','tamper')));
+ assert.deepEqual(additionalBibliography.filter(e=>e.key===f.bib.entry.key),[f.bib.entry]);assert.equal(getSourceLink(a.reference),f.source.url);
+ assert.match(getCompactReferenceMeta(a.reference).label,/Takeshi Terada.*2015/);assert.equal(getCompactReferenceMeta(a.reference).location,'p. 108');
+});

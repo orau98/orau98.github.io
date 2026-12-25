@@ -1,0 +1,170 @@
+{
+  "parent": "a7cdabd1f18118806e2928dc205729515e3882da",
+  "base_tree": "a43d27954d8410bec3444147aa7c2f53c521bca1",
+  "scope": "One specimen-label nonfeeding association; no existing row change, no direct food plant assertion. Historical p109 three host plants and feeding information explicitly cited Sugiura and Yamazaki 2004; hold other two species and feeding scope.",
+  "source": {
+    "sha256": "48579e79ed5359dde48eb504847d975991bad172239d24a8a2816655da58b5f5",
+    "url": "https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf#page=114",
+    "printed_pages": "105,108–109",
+    "pdf_pages": "111,114–115",
+    "literal": "5♂8♀, Mt. Omoto, Ishigaki Is., em. 9, 12-13, 15-16. xi. 1979, ex Fig of Ficus septica, Y. Arita (1♂ 1♀ Gen. sl. no. KY-24, KY-25)"
+  },
+  "insect": {
+    "insect_id": "species-1011",
+    "family": "Stathmopodidae",
+    "family_jp": "ニセマイコガ科",
+    "subfamily": "",
+    "subfamily_jp": "",
+    "tribe": "",
+    "tribe_jp": "",
+    "genus": "Stathmopoda",
+    "subgenus": "",
+    "species": "fusciumeraris",
+    "subspecies": "",
+    "author": "Terada",
+    "year": "2013",
+    "japanese_name": "イヌビワマイコガ",
+    "old_japanese_name": "",
+    "alternative_name": "",
+    "other_names": "",
+    "scientific_name": "Stathmopoda fusciumeraris Terada, 2013",
+    "synonyms": "",
+    "changes_since_standard": "新記録・再分類等",
+    "notes": ""
+  },
+  "profile": {
+    "profile_id": "plant-profile-002053",
+    "plant_name": "オオバイヌビワ",
+    "scientific_name": "Ficus septica",
+    "family": "クワ科",
+    "family_latin": "MORACEAE",
+    "genus_jp": "イチジク属",
+    "genus_scientific": "Ficus",
+    "habit": "常緑高木",
+    "height": "",
+    "flower_period": "",
+    "distribution": "奄美大島以南の琉球、台湾・フィリピン・マレーシア・インドネシア・ニューギニア・オーストラリア・ポリネシアに広く分布する",
+    "habitat": "低地の林内に生える",
+    "similar_taxa": "",
+    "distinguishing_features": "",
+    "printed_page": "506",
+    "source": "日本の野生植物 第1巻",
+    "page": "254",
+    "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+  },
+  "existing_plant_rows": [
+    {
+      "record_id": "hostplant-002882",
+      "insect_id": "species-4860",
+      "plant_name": "オオバイヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002894",
+      "insect_id": "species-4864",
+      "plant_name": "オオバイヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006044",
+      "insect_id": "species-20325",
+      "plant_name": "オオバイヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006264",
+      "insect_id": "species-20397",
+      "plant_name": "オオバイヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006269",
+      "insect_id": "species-20400",
+      "plant_name": "オオバイヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-early-20260704-0046",
+      "insect_id": "species-22714",
+      "plant_name": "オオバイヌビワ",
+      "plant_family": "クワ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    }
+  ],
+  "host": {
+    "before_count": 21899,
+    "after_count": 21900,
+    "before_sha256": "365f5a62b9b9bf43904afcb8e1392fb5e207d7edd7998c7740d985e5b8122f88",
+    "after_sha256": "d123f552835edb99e027683629d5a0362e29aa4329facdd8ae19087429567080",
+    "addition": {
+      "after": {
+        "record_id": "host-terada2015-1011-01",
+        "insect_id": "species-1011",
+        "plant_name": "オオバイヌビワ",
+        "plant_family": "クワ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "花嚢",
+        "life_stage": "",
+        "reference": "terada-2015-stathmopodidae p. 108",
+        "notes": "原報の検討標本記録に石垣島於茂登岳産5雄8雌、1979年11月9日・12～13日・15～16日羽化、Y. Arita と記載 / ex Fig of Ficus septica（花嚢から羽化） / この標本記録では幼虫の直接摂食は明記されていない"
+      },
+      "afterRaw": "host-terada2015-1011-01,species-1011,オオバイヌビワ,クワ科,摂食未確認,花嚢,,terada-2015-stathmopodidae p. 108,原報の検討標本記録に石垣島於茂登岳産5雄8雌、1979年11月9日・12～13日・15～16日羽化、Y. Arita と記載 / ex Fig of Ficus septica（花嚢から羽化） / この標本記録では幼虫の直接摂食は明記されていない\r\n"
+    }
+  },
+  "bib": {
+    "before_sha256": "bf4b36b4deea57055a081e7f7040ba6ada3c96393e468cb0d3a6d533408cfcb4",
+    "after_sha256": "4de90ad9bb59315bfeb331673ab874b5680d7f8667ea05c02855292b6a64e29d",
+    "afterRaw": "\n  {\"key\": \"terada-2015-stathmopodidae\", \"type\": \"thesis\", \"title\": \"Systematic study on the family Stathmopodidae (Lepidoptera)\", \"authors\": [\"Takeshi Terada\"], \"year\": \"2015\", \"publisher\": \"The United Graduate School of Agricultural Sciences, Kagoshima University\", \"url\": \"https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf\", \"pageLinks\": {\"p. 108\": \"https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf#page=114\"}},\n",
+    "entry": {
+      "key": "terada-2015-stathmopodidae",
+      "type": "thesis",
+      "title": "Systematic study on the family Stathmopodidae (Lepidoptera)",
+      "authors": [
+        "Takeshi Terada"
+      ],
+      "year": "2015",
+      "publisher": "The United Graduate School of Agricultural Sciences, Kagoshima University",
+      "url": "https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf",
+      "pageLinks": {
+        "p. 108": "https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf#page=114"
+      }
+    }
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "public/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "normalized_data/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "public/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a"
+  }
+}

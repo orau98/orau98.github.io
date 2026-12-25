@@ -1,3 +1,4 @@
+import {projectTeradaFigPriorHostCsv} from './helpers/terada-2015-fig-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';
 import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
@@ -7,7 +8,7 @@ import {additionalBibliography} from '../src/utils/bibliographySupplement.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
 test('only three independently verified direct leaf-feeding records and one nonfeeding gall note added; no prior raw change',()=>{
  for(const [kind,path,project] of [['host','hostplants.csv',projectManoTeradaPriorHostCsv],['note','general_notes.csv',projectManoTeradaPriorNoteCsv]]){
-  const raw=read('normalized_data/'+path);assert.equal(raw,read('public/'+path));const prior=rows(project(raw)),live=rows(raw);assert.deepEqual(live,[...prior,...f[kind].additions.map(z=>z.after)]);
+  const current=read('normalized_data/'+path);assert.equal(current,read('public/'+path));const raw=kind==='host'?projectTeradaFigPriorHostCsv(current):current;const prior=rows(project(raw)),live=rows(raw);assert.deepEqual(live,[...prior,...f[kind].additions.map(z=>z.after)]);
   assert.equal(prior.length,f[kind].before_count);assert.equal(live.length,f[kind].after_count);
   assert.ok(prior.every(z=>!f.insects.some(i=>i.insect_id===z.insect_id)));
   for(const e of f[kind].additions){assert.throws(()=>project(raw.replace(e.afterRaw,'')));const parsed=parseCsv(raw),r=toObjects(parsed).find(z=>z.record_id===e.after.record_id);for(const [k,v] of Object.entries(e.after))assert.throws(()=>project(applyEdits(raw,parsed.records,[{recordIndex:r.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));}

@@ -1,3 +1,4 @@
+import {projectTeradaFigHostInput,projectTeradaFigBibInput} from './terada-2015-fig-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -12,7 +13,7 @@ function project(input,kind){
  for(const z of f.additions){assert.deepEqual(m.get(z.after.record_id),z.after,z.after.record_id);assert.equal(raw.split(z.afterRaw).length,2);raw=raw.replace(z.afterRaw,'');}
  assert.equal(sha(raw),f.before_sha256);return raw;
 }
-export const projectManoTeradaPriorHostCsv=input=>project(input,'host');
+export const projectManoTeradaPriorHostCsv=input=>project(projectTeradaFigHostInput(input),'host');
 export const projectManoTeradaPriorNoteCsv=input=>project(input,'note');
 export function projectManoTeradaPriorNoteMap(input){
  const out=new Map(input);
@@ -25,7 +26,7 @@ export function projectManoTeradaProtectedCsv(path,raw){
  return path.endsWith('/hostplants.csv')?projectManoTeradaPriorHostCsv(raw):path.endsWith('/general_notes.csv')?projectManoTeradaPriorNoteCsv(raw):raw;
 }
 export function projectManoTeradaPriorBib(input){
- let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
+ let raw=projectTeradaFigBibInput(input);
  const f=manoTeradaFixture.bibliography;assert.equal(sha(raw),f.after_sha256);
  assert.equal(raw.split(f.afterRaw).length,2);raw=raw.replace(f.afterRaw,'');
  assert.equal(sha(raw),f.before_sha256);return raw;
