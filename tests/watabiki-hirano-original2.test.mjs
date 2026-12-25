@@ -1,3 +1,4 @@
+import {projectBJHJPriorHost} from './helpers/b-jhj-original3-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {watabikiHiranoFixture as f,projectWatabikiHiranoPriorHost,projectWatabikiHiranoPriorBib} from './helpers/watabiki-hirano-original2-successor.mjs';
@@ -7,7 +8,7 @@ import {getSourceLink} from '../src/utils/sourceLinks.js';
 import {additionalBibliography} from '../src/utils/bibliographySupplement.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');const normalized=r=>({name:r.plant_name,family:r.plant_family,observationType:r.observation_type,plantPart:r.plant_part,lifeStage:r.life_stage,reference:r.reference,notes:r.notes});
 test('exact two primary-source confirmed larval food records appended only; full existing raw, old source roles and alias rows preserved',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const prior=rows(projectWatabikiHiranoPriorHost(raw)),live=rows(raw),added=f.host.additions.map(z=>z.after);assert.deepEqual(live,[...prior,...added]);assert.equal(prior.length,21900);assert.equal(live.length,21902);
+ const current=read('normalized_data/hostplants.csv');assert.equal(current,read('public/hostplants.csv'));const raw=projectBJHJPriorHost(current);const prior=rows(projectWatabikiHiranoPriorHost(raw)),live=rows(raw),added=f.host.additions.map(z=>z.after);assert.deepEqual(live,[...prior,...added]);assert.equal(prior.length,21900);assert.equal(live.length,21902);
  assert.equal(added.length,2);assert.ok(prior.every(r=>!f.insects.some(i=>i.insect_id===r.insect_id)));assert.ok(added.every(r=>r.life_stage==='幼虫'&&getPlantRecordRole(normalized(r))==='host'));
  assert.equal(added.find(r=>r.insect_id==='species-5185').plant_part,'');assert.equal(added.find(r=>r.insect_id==='species-1173').plant_part,'枯れた茎内部');assert.match(added.find(r=>r.insect_id==='species-1173').notes,/生葉の摂食を示す記録ではない/);
  const names=new Set(Object.values(f.existing_route_groups).flatMap(z=>z.aliases));assert.deepEqual(prior.filter(x=>names.has(x.plant_name)),f.existing_alias_rows);
