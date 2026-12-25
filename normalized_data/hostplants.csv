@@ -22106,3 +22106,13 @@ hostplant-miyagawayano1999-23046-tannasawafutagi,species-23046,タンナサワ�
 hostplant-miyagawayano1999-23046-natsutsubaki,species-23046,ナツツバキ,ツバキ科,文献,葉,成虫,miyagawa-yano-1999-geihoku-longicorn p. 45,広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明
 hostplant-imura1994-22986-katsura,species-22986,カツラ,カツラ科,文献,葉,成虫,imura-1994-ishikawa-cerambycidae-15 p. 9,石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明
 hostplant-imura1994-23014-katsura,species-23014,カツラ,カツラ科,文献,葉,成虫,imura-1994-ishikawa-cerambycidae-15 p. 9,石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明
+hostplant-gaedike2000-2487-tobera,species-2487,トベラ,トベラ科,文献,葉・果実・種子,幼虫,gaedike-kuroko-2000-epermenia-muraseae p. 221,和歌山県南部町の海岸林における村瀬ますみ氏の観察、寄主は Pittosporum tobira / 1齢は葉肉を潜食し、2齢から果実内部に入り内容物と種子を摂食 / 適した果実がない場合は花芽・葉芽に穿入することもある / 終齢幼虫は果実から出て葉裏で繭を作る
+hostplant-yano1963-2524-yabukarashi,species-2524,ヤブカラシ,ブドウ科,文献,花・葉,幼虫,yano-1963-pterophoridae p. 141,著者が幼虫による花および葉裏の摂食を確認 / 原報の植物名は Cayratia japonica / 個別観察日時・場所・野外か飼育かは記載なし
+hostplant-yano1963-2524-nobudou,species-2524,ノブドウ,ブドウ科,文献,葉,幼虫,yano-1963-pterophoridae p. 141,著者が幼虫による葉の摂食を確認 / 原報の植物名は Ampelopsis brevipedunculata / 個別観察日時・場所・野外か飼育かは記載なし
+hostplant-yano1963-2530-akinotamurasou,species-2530,アキノタムラソウ,シソ科,飼育（国内）,花・葉,幼虫,"yano-1963-pterophoridae pp. 132–133; gielis-2000-asiaephorus pp. 371, 373–374",原報の旧誤同定 Platyptilia sythoffi の飼育記録は Gielis (2000) により Asiaephorus longicucullus の記録とされた / 幼虫は通常アキノタムラソウ（原報 Salvia japonica Thunb.）の花、まれに葉を食べる / 個別摂食日時は未記載
+hostplant-yano1963-2530-tatsunami,species-2530,タツナミソウ,シソ科,飼育（国内）,,幼虫,"yano-1963-pterophoridae pp. 132–133; gielis-2000-asiaephorus pp. 371, 373–374",原報の旧誤同定 Platyptilia sythoffi の飼育記録は Gielis (2000) により Asiaephorus longicucullus の記録とされた / Scutellaria indica から飼育した記録は明記、花を食べるという記述は推定 / 植物変種と個別摂食日時は未記載
+hostplant-nakatomi1975-4675-zumi,species-4675,ズミ,バラ科,野外（国内）,,幼虫,nakatomi-1975-ptilodon-jezoensis p. 401,1975年7月19日、静岡県龍爪峠でズミを摂食していた4齢幼虫1頭を確認 / 原報の植物表記はズミ、利用部位は明記されていない
+hostplant-nakatomi1975-4675-shirakanba,species-4675,シラカンバ,カバノキ科,野外（国内）,,幼虫,nakatomi-1975-ptilodon-jezoensis p. 401,1975年7月23日、栃木県日光赤沼でシラカバを摂食していた3齢幼虫1頭を確認 / 原報の和名はシラカバ、利用部位は明記されていない
+hostplant-sada1975-3548-nishikigi,species-3548,ニシキギ,ニシキギ科,野外（国内）,,幼虫,sada-1975-moth-larval-hosts p. 365,1974年6月27日、福岡県大牟田市馬込町の生垣でニシキギを食害していた本種幼虫を著者が観察 / 利用部位は未記載、マサキからの移動は家人談で産卵は未確認
+hostplant-yamamoto1975-6033-kuri,species-6033,クリ,ブナ科,飼育（国内）,,幼虫,yamamoto-1975-ezomitsuboshi p. 383,1974年4月9日の群馬県土合口の成虫由来卵をサクラ中心に飼育 / 途中でクリを与えるとよく摂食した / 4月22日孵化、6月21日潜土、10月6日1雄羽化、前蛹死亡個体もあり / クリのみでの全齢飼育成功や部位は未記載
+hostplant-yamamoto1975-6033-kunugi,species-6033,クヌギ,ブナ科,飼育（国内）,,幼虫,yamamoto-1975-ezomitsuboshi p. 383,1974年4月9日の群馬県土合口の成虫由来卵をサクラ中心に飼育 / 途中でクヌギを与えるとよく摂食した / 4月22日孵化、6月21日潜土、10月6日1雄羽化、前蛹死亡個体もあり / クヌギのみでの全齢飼育成功や部位は未記載
