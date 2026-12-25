@@ -1,9 +1,10 @@
+import {projectButterfly3PriorCsv} from './helpers/a-butterfly3-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {aButterfly4Fixture as f,projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {buildInsectPath,findInsectByRouteName} from '../src/utils/insectSlug.js';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>{const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');return p.endsWith('/insects.csv')?projectButterfly3PriorCsv(raw):raw},rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
 test('four previously omitted White guide taxa append only fresh IDs; all historical bytes, relationships and source ledgers unchanged',()=>{
  const raw=read('normalized_data/insects.csv');assert.equal(raw,read('public/insects.csv'));const prior=rows(projectButterfly4PriorCsv(raw)),live=rows(raw);
  assert.equal(prior.length,10079);assert.equal(live.length,10083);assert.equal(new Set(live.map(r=>r.insect_id)).size,10083);
