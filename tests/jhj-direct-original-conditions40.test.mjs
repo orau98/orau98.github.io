@@ -1,3 +1,4 @@
+import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import {jhj40Fixture as f,projectJhj40Predecessor,projectJhj40PriorCsv} from './helpers/jhj40-successor.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);const adapt=r=>({...r,name:r.plant_name,plantPart:r.plant_part,lifeStage:r.life_stage});
@@ -25,7 +26,7 @@ test('40 independently checked original conditions are exact and preserve indepe
 });
 
 test('exact raw projection restores prior historical source hash and rejects any targeted rollback',()=>{
- const live=Buffer.from(read('../normalized_data/hostplants.csv'),'utf8');
+ const live=Buffer.from(projectSigeruiPriorCsv(read('../normalized_data/hostplants.csv')),'utf8');
  const before=projectJhj40PriorCsv(live);
  assert.notDeepEqual(before,live);
  for(const c of f.changes){assert.throws(()=>projectJhj40PriorCsv(Buffer.from(live.toString('utf8').replace(c.raw_after,c.raw_before),'utf8')));}

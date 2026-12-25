@@ -1,3 +1,4 @@
+import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -10,6 +11,7 @@ import {glenea16,projectGleneaPredecessor} from '../scripts/lib/gleneaUnconfirme
 const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
 const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);
 const hosts=rows('../normalized_data/hostplants.csv');
+const rowsFromPriorHost=toObjects(parseCsv(projectSigeruiPriorCsv(read('../normalized_data/hostplants.csv'))));
 const insects=rows('../normalized_data/insects.csv');
 const map=new Map(hosts.map(r=>[r.record_id,r]));
 const fixture=JSON.parse(read('../data/source_audits/glenea-adult-traces-unconfirmed16-2026-12-23.json'));
@@ -44,7 +46,7 @@ test('only 16 record roles change and 15 distinct feeding pairs leave host/netwo
  const archive=JSON.parse(read('../data/source_audits/hostplant-duplicate-archive2-2026-12-23.json'));
  assert.deepEqual(archive.changes.map(c=>c.retired.record_id),['hostplant-905931','hostplant-905936']);
  for(const c of archive.changes)assert.ok(!map.has(c.retired.record_id));
- assert.equal(hosts.length+archive.changes.length,22082);
+ assert.equal(rowsFromPriorHost.length+archive.changes.length,22082);
  assert.equal(hosts.filter(r=>r.insect_id==="species-22707").length,0);
  for (const id of ["host-kamikiri-comprehensive-0a08e797a5f700", "host-kamikiri-comprehensive-1c46f119a1ee41", "host-kamikiri-comprehensive-2d4794d085e776", "host-kamikiri-comprehensive-3f64e65ba4bd14"]) assert.equal(hosts.find(r=>r.record_id===id),undefined);
  const roles=hosts.filter((r,i)=>getPlantRecordRole(normalized(r))!==getPlantRecordRole(normalized(old[i]))).map(r=>r.record_id);

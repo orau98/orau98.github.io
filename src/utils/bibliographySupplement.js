@@ -1,6 +1,24 @@
 // 原誌の見出しと印刷ページ、または発行元の書誌情報で照合した補足文献。
 export const additionalBibliography = [
   {
+    "key": "tominaga-2020-cryptophlebia-sigerui",
+    "type": "article",
+    "title": "沖縄島，西表島から得られた日本未記録種ミナミアシブトヒメハマキ（新称）の報告",
+    "authors": [
+      "冨永智"
+    ],
+    "year": "2020",
+    "journal": "蛾類通信",
+    "issue": "294",
+    "pages": "497-499",
+    "url": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf",
+    "pageLinks": {
+      "p. 497": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=25",
+      "p. 498": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=26",
+      "p. 499": "https://publ.moth.jp/tsushin/251-300/jhj294.pdf#page=27"
+    }
+  },
+  {
     "key": "isai-et-al-1969-rice-rootworm",
     "type": "article",
     "title": "レンコンおよびイネを加害するイネネクイハムシの発生と防除",
