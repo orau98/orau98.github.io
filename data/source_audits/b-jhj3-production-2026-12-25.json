@@ -1,0 +1,94 @@
+{
+  "scope": "Three independently audited JHJ feeding records; exact append only. No inferred food organ or wild feeding; #3087 held plant identity.",
+  "base": "0c343315d582ef35ae78dea731bf46c55497beac",
+  "isolated": "5c7868f9b3bd89e7c0163665be0fd43de6a82603",
+  "original_fixture_sha256": "564b66fc6e643a1bb69de28b709a8b7f4704b7b2dc12e98256e10920e741197e",
+  "sources": [
+    {
+      "id": "species-1853",
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj158.pdf#page=11",
+      "sha256": "889ffb181ed6a684d82ca0738c83bb6db544fb3f57a15064b944fa3bd8a1796b",
+      "printed_pages": "139",
+      "pdf_pages": "11",
+      "plant_authority": "https://powo.science.kew.org/taxon/93577-1"
+    },
+    {
+      "id": "species-2827",
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj209.pdf#page=13",
+      "sha256": "7bb61f9d34af846f89654e4175b2eeb675841b0be91013aa2ed2c5649fb3584f",
+      "printed_pages": "169–170",
+      "pdf_pages": "13–14"
+    },
+    {
+      "id": "species-4947",
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj209.pdf#page=1",
+      "sha256": "7bb61f9d34af846f89654e4175b2eeb675841b0be91013aa2ed2c5649fb3584f",
+      "printed_pages": "157–158",
+      "pdf_pages": "1–2"
+    },
+    {
+      "id": "species-3087",
+      "sha256": "3c30f6d785837ab475358473bbddcc9a0376e3d5c58cee0b364e3ae04b6ab1c1",
+      "printed_pages": "114–116",
+      "pdf_pages": "20–22",
+      "hold": "Original JP ギョボク, Latin Crataeva religiosa Forster. Current profile Crateva formosensis distinct accepted, no forced route."
+    }
+  ],
+  "records": [
+    {
+      "record_id": "host-watanabe1990-1853-01",
+      "insect_id": "species-1853",
+      "plant_name": "ヒメカンアオイ",
+      "plant_family": "ウマノスズクサ科",
+      "observation_type": "飼育",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "ga-tsushin-158-watanabe-1990 p. 139",
+      "notes": "1989年5月下旬、天竜市根堅でヒメカンアオイ葉上の糸を張った窪みにいた幼虫を葉とともに採集 / 帰宅後に食草を与えるとよく食べ、再び繭を作って5月29日蛹、6月3日雌羽化 / 葉は採集部位、飼育給餌の部位は個別に明記されていない / 原報 Asarum takanoi Maekawa（表記原文）、ヒメカンアオイ"
+    },
+    {
+      "record_id": "host-murase2000-2827-01",
+      "insect_id": "species-2827",
+      "plant_name": "モモ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "ga-tsushin-209-murase-2000-psorosa pp.169–170",
+      "notes": "原報の Prunus persica / 1999年7月29日和歌山市直川の庭木で数枚の葉を糸でつづり、糞を付けた巣で集団生活する幼虫を採集し飼育、8月14日・17日に2個体羽化 / 英文要約では葉を加害し、従来の記述のような葉巻きではないと記す / 原報見出しの欧文引用頁171–172は実際の印刷頁169–170と異なる"
+    },
+    {
+      "record_id": "host-inoko-sugi2000-4947-01",
+      "insect_id": "species-4947",
+      "plant_name": "ブナ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "ga-tsushin-209-inoko-sugi-2000-hypocarea pp.157–158",
+      "notes": "原報の Fagus crenata / 北海道南部の2地点で3月下旬、葉が展開する前に枝上で静止した幼虫を採集 / 飼育下でブナの葉を摂食し、脱皮して緑色となった終齢幼虫を図示（Fig.1）、5月19日雌・5月28日雄羽化 / 枝は野外採集部位で、葉は飼育摂食部位"
+    }
+  ],
+  "before_sha256": "84e0e4f5ba5826881795587e8d5d41add7367228163a4d0883182e5803410207",
+  "after_sha256": "837bdf7d824ff7d03a8327a171d0b4ee1d08b4fb594449bc9b084c92679a6165",
+  "bib_before_sha256": "df363d0475091222a2c31bebc1b00f8cfe9a22c8b8ff14e4fc22d9ee5870ed06",
+  "bib_after_sha256": "5d5a81c9651ae27225d90006cc3070e577dc65ffda0a786a35de871905fc6b29",
+  "bib_keys": [
+    "ga-tsushin-209-murase-2000-psorosa",
+    "ga-tsushin-209-inoko-sugi-2000-hypocarea"
+  ],
+  "bib_lines": [
+    "  {\"key\": \"ga-tsushin-209-murase-2000-psorosa\", \"type\": \"article\", \"title\": \"モモノハマキマダラメイガの生態に関する新知見\", \"authors\": [\"村瀬ますみ\"], \"year\": \"2000\", \"journal\": \"蛾類通信\", \"issue\": \"209\", \"pages\": \"169–170\", \"url\": \"https://publ.moth.jp/tsushin/151-200/jhj209.pdf\", \"pageLinks\": {\"pp.169–170\": \"https://publ.moth.jp/tsushin/151-200/jhj209.pdf#page=13\"}},",
+    "  {\"key\": \"ga-tsushin-209-inoko-sugi-2000-hypocarea\", \"type\": \"article\", \"title\": \"ブナより発見されたカバイロリンガの幼虫とその繭\", \"authors\": [\"猪子龍夫\", \"杉繁郎\"], \"year\": \"2000\", \"journal\": \"蛾類通信\", \"issue\": \"209\", \"pages\": \"157–158\", \"url\": \"https://publ.moth.jp/tsushin/151-200/jhj209.pdf\", \"pageLinks\": {\"pp.157–158\": \"https://publ.moth.jp/tsushin/151-200/jhj209.pdf#page=1\"}},"
+  ],
+  "protected_sha256": {
+    "normalized_data/insects.csv": "da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/general_notes.csv": "462a32b2ffdb90c83b520f2bc723a2ec35ac4803c4264ba800ced47803de121d",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/insects.csv": "da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44",
+    "public/general_notes.csv": "462a32b2ffdb90c83b520f2bc723a2ec35ac4803c4264ba800ced47803de121d",
+    "public/instagram_posts.json": "5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df",
+    "src/utils/bibliography.js": "59b700e35cb87351ee78338dd6b01ab45c71455705a504671814b7710e97e842"
+  }
+}
