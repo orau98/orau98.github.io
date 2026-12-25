@@ -1,3 +1,4 @@
+import {projectManoTeradaPriorHostCsv} from './helpers/mano-terada2013-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {bStdIFamily36Fixture as f,projectBStdIFamily36PriorCsv} from './helpers/b-stdI-family36-successor.mjs';
@@ -5,7 +6,7 @@ import {buildHostPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),sha=s=>createHash('sha256').update(s).digest('hex');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('36 exact family literal scope corrections and 4 reversible unsupported source-only archives, no other changes',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const before=rows(projectBStdIFamily36PriorCsv(raw)),after=rows(raw);assert.equal(before.length,21900);assert.equal(after.length,21896);
+ const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const before=rows(projectBStdIFamily36PriorCsv(raw)),after=rows(projectManoTeradaPriorHostCsv(raw));assert.equal(before.length,21900);assert.equal(after.length,21896);
  assert.deepEqual(f.counts,{modified:36,archived:4,additions:0});const edits=new Map(f.changes.map(x=>[x.before.record_id,x.after])),arch=new Set(f.archive.map(x=>x.before.record_id));
  assert.equal(edits.size,36);assert.equal(arch.size,4);
  assert.deepEqual(after,before.filter(r=>!arch.has(r.record_id)).map(r=>edits.get(r.record_id)||r));

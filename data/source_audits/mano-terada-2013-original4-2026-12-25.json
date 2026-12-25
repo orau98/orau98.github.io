@@ -1,0 +1,257 @@
+{
+  "parent": "1d11afc5239aa9a185eca680a4e48fa0a2452a22",
+  "base_tree": "c4db488e2d3b34d0d4221ff2213cb641fe48af64",
+  "scope": "Three independently visually confirmed original-source field leaf-feeding host records of #2557, all three distinct source plant labels. One #1007 source-specific nonfeeding gall/emergence observation note only. #1011 held out separately. No previous raw cell or record change.",
+  "insects": [
+    {
+      "insect_id": "species-1007",
+      "family": "Stathmopodidae",
+      "family_jp": "ニセマイコガ科",
+      "subfamily": "",
+      "subfamily_jp": "",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Stathmopoda",
+      "subgenus": "",
+      "species": "albiornata",
+      "subspecies": "",
+      "author": "Terada",
+      "year": "2013",
+      "japanese_name": "シロオビマイコガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Stathmopoda albiornata Terada, 2013",
+      "synonyms": "",
+      "changes_since_standard": "新記録・再分類等",
+      "notes": ""
+    },
+    {
+      "insect_id": "species-1011",
+      "family": "Stathmopodidae",
+      "family_jp": "ニセマイコガ科",
+      "subfamily": "",
+      "subfamily_jp": "",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Stathmopoda",
+      "subgenus": "",
+      "species": "fusciumeraris",
+      "subspecies": "",
+      "author": "Terada",
+      "year": "2013",
+      "japanese_name": "イヌビワマイコガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Stathmopoda fusciumeraris Terada, 2013",
+      "synonyms": "",
+      "changes_since_standard": "新記録・再分類等",
+      "notes": ""
+    },
+    {
+      "insect_id": "species-2557",
+      "family": "Pterophoridae",
+      "family_jp": "トリバガ科",
+      "subfamily": "Pterophorinae",
+      "subfamily_jp": "カマトリバガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Hellinsia",
+      "subgenus": "",
+      "species": "muraseae",
+      "subspecies": "",
+      "author": "Mano & Yoshiyasu",
+      "year": "2013",
+      "japanese_name": "ネコノシタトリバ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Hellinsia muraseae Mano & Yoshiyasu, 2013",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "species-1007",
+      "sha256": "9b4679daa50d6f477bbccabb4d745e4a9cf1f3be5c0554c2356f6e5b1a850607",
+      "pages": "141",
+      "pdf_page": "2",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/64/4/64_KJ00009001524/_pdf/-char/en#page=2",
+      "scope": "Actual original visually verified; gall association, not plant tissue feeding; note only."
+    },
+    {
+      "id": "species-2557",
+      "sha256": "23ef75be2e50cc86fd7adfb99de046b93d93cc166aeeaef8735374f7220f0717",
+      "pages": "37,39–40",
+      "pdf_pages": "2,4–5",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/64/1/64_KJ00008636247/_pdf/-char/en#page=4",
+      "scope": "Actual original visually verified; 3 source names and direct field leaf feeding. No narrower rank, modern synonym treatment or individual date inference."
+    }
+  ],
+  "plant_profiles": [
+    {
+      "profile_id": "plant-profile-002302",
+      "plant_name": "クヌギ",
+      "scientific_name": "Quercus acutissima",
+      "family": "ブナ科",
+      "family_latin": "FAGACEAE",
+      "genus_jp": "コナラ属",
+      "genus_scientific": "Quercus",
+      "habit": "落葉高木",
+      "height": "幹の高さ15 mに達する",
+      "flower_period": "",
+      "distribution": "本州（岩手県・山形県以南）・四国・九州・琉球、朝鮮半島・中国・台湾とインドシナ半島～ヒマラヤに広く分布する",
+      "habitat": "山地・丘陵地に普通に見られる",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "561",
+      "source": "日本の野生植物 第1巻",
+      "page": "281",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-004667",
+      "plant_name": "キダチハマグルマ",
+      "scientific_name": "Melanthera biflora",
+      "family": "キク科",
+      "family_latin": "ASTERACEAE",
+      "genus_jp": "キダチハマグルマ属",
+      "genus_scientific": "Melanthera",
+      "habit": "つる性の亜低木または多年草",
+      "height": "",
+      "flower_period": "5～10月、熱帯では年中咲く",
+      "distribution": "亜熱帯～熱帯に生育し、九州南部～琉球・小笠原諸島、台湾・中国（南部）・太平洋諸島・マレーシア・インド・オーストラリア・アフリカに分布する",
+      "habitat": "海岸に生育する",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "580",
+      "source": "日本の野生植物 第2巻",
+      "page": "291",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-004668",
+      "plant_name": "ネコノシタ",
+      "scientific_name": "Melanthera prostrata",
+      "family": "キク科",
+      "family_latin": "ASTERACEAE",
+      "genus_jp": "キダチハマグルマ属",
+      "genus_scientific": "Melanthera",
+      "habit": "多年草",
+      "height": "",
+      "flower_period": "7～10月",
+      "distribution": "暖帯～熱帯に生育し、本州（関東および北陸地方以西）～琉球・小笠原諸島、済州島（韓国）・台湾・中国・ベトナムに分布する",
+      "habitat": "海岸の砂地に生育する多年草",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "580",
+      "source": "日本の野生植物 第2巻",
+      "page": "291",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-004672",
+      "plant_name": "オオハマグルマ",
+      "scientific_name": "Melanthera robusta",
+      "family": "キク科",
+      "family_latin": "ASTERACEAE",
+      "genus_jp": "キダチハマグルマ属",
+      "genus_scientific": "Melanthera",
+      "habit": "多年草",
+      "height": "",
+      "flower_period": "4～9月",
+      "distribution": "暖帯南部に生育し、本州（紀伊半島）～琉球、台湾に分布する",
+      "habitat": "海岸の砂地に生育する多年草",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "580",
+      "source": "日本の野生植物 第2巻",
+      "page": "291",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    }
+  ],
+  "host": {
+    "before_sha256": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "after_sha256": "365f5a62b9b9bf43904afcb8e1392fb5e207d7edd7998c7740d985e5b8122f88",
+    "before_count": 21896,
+    "after_count": 21899,
+    "additions": [
+      {
+        "after": {
+          "record_id": "host-mano2013-2557-01",
+          "insect_id": "species-2557",
+          "plant_name": "ネコノシタ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "mano-yoshiyasu-2013-hellinsia pp.37,39–40",
+          "notes": "原報の Melanthera prostrata / 和歌山県の摂食写真（図8）および幼虫の葉の摂食観察"
+        },
+        "afterRaw": "host-mano2013-2557-01,species-2557,ネコノシタ,キク科,野外（国内）,葉,幼虫,\"mano-yoshiyasu-2013-hellinsia pp.37,39–40\",原報の Melanthera prostrata / 和歌山県の摂食写真（図8）および幼虫の葉の摂食観察\r\n"
+      },
+      {
+        "after": {
+          "record_id": "host-mano2013-2557-02",
+          "insect_id": "species-2557",
+          "plant_name": "オオハマグルマ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "mano-yoshiyasu-2013-hellinsia p.40",
+          "notes": "原報の Melanthera robusta / 野外で幼虫を確認し、先端の葉2～3枚を弱く綴って内部で摂食することがあったと記載"
+        },
+        "afterRaw": "host-mano2013-2557-02,species-2557,オオハマグルマ,キク科,野外（国内）,葉,幼虫,mano-yoshiyasu-2013-hellinsia p.40,原報の Melanthera robusta / 野外で幼虫を確認し、先端の葉2～3枚を弱く綴って内部で摂食することがあったと記載\r\n"
+      },
+      {
+        "after": {
+          "record_id": "host-mano2013-2557-03",
+          "insect_id": "species-2557",
+          "plant_name": "キダチハマグルマ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "mano-yoshiyasu-2013-hellinsia pp.39–40",
+          "notes": "原報の Melanthera biflora / 徳之島の幼虫摂食写真（図9）と葉の摂食観察"
+        },
+        "afterRaw": "host-mano2013-2557-03,species-2557,キダチハマグルマ,キク科,野外（国内）,葉,幼虫,mano-yoshiyasu-2013-hellinsia pp.39–40,原報の Melanthera biflora / 徳之島の幼虫摂食写真（図9）と葉の摂食観察\r\n"
+      }
+    ]
+  },
+  "note": {
+    "before_sha256": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f",
+    "after_sha256": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "before_count": 9426,
+    "after_count": 9427,
+    "additions": [
+      {
+        "after": {
+          "record_id": "note-terada2013-1007-01",
+          "insect_id": "species-1007",
+          "note_type": "生態情報",
+          "content": "原報では冬の終わりにクヌギの堅果・虫こぶ・殻斗に老熟幼虫が見つかったと記載されている。鹿児島市喜入町のクヌギ上の Trichagalma serratae の虫こぶから2012年3月21日に正基準標本の雄が羽化した。原報では生態はほとんど不明とされ、具体的な摂食物は明示されていない。",
+          "reference": "terada-2013-albiornata",
+          "page": "141",
+          "year": "2013"
+        },
+        "afterRaw": "note-terada2013-1007-01,species-1007,生態情報,原報では冬の終わりにクヌギの堅果・虫こぶ・殻斗に老熟幼虫が見つかったと記載されている。鹿児島市喜入町のクヌギ上の Trichagalma serratae の虫こぶから2012年3月21日に正基準標本の雄が羽化した。原報では生態はほとんど不明とされ、具体的な摂食物は明示されていない。,terada-2013-albiornata,141,2013\r\n"
+      }
+    ]
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670"
+  },
+  "bibliography": {
+    "before_sha256": "6612cf47ae83a7547387289052b5b78e3ec4951fe21106612936f6ff561e199a",
+    "after_sha256": "bf4b36b4deea57055a081e7f7040ba6ada3c96393e468cb0d3a6d533408cfcb4",
+    "afterRaw": "\n  {\"key\": \"terada-2013-albiornata\", \"type\": \"article\", \"title\": \"Two new species of the genus Stathmopoda (Lepidoptera: Stathmopodidae) closely related to S. opticaspis from Japan\", \"authors\": [\"Takeshi Terada\"], \"year\": \"2013\", \"journal\": \"Lepidoptera Science\", \"volume\": \"64\", \"issue\": \"4\", \"pages\": \"140-149\", \"doi\": \"10.18984/lepid.64.4_140\", \"url\": \"https://doi.org/10.18984/lepid.64.4_140\", \"pageLinks\": {\"p. 141\": \"https://www.jstage.jst.go.jp/article/lepid/64/4/64_KJ00009001524/_pdf/-char/en#page=2\"}},\n  {\"key\": \"mano-yoshiyasu-2013-hellinsia\", \"type\": \"article\", \"title\": \"キク科ハマグルマ属植物を寄主とするHellinsia属の1新種(トリバガ科)の記載と生活史\", \"authors\": [\"間野隆裕\", \"吉安裕\"], \"year\": \"2013\", \"journal\": \"蝶と蛾\", \"volume\": \"64\", \"issue\": \"1\", \"pages\": \"36-41\", \"doi\": \"10.18984/lepid.64.1_36\", \"url\": \"https://doi.org/10.18984/lepid.64.1_36\", \"pageLinks\": {\"pp.37,39–40\": \"https://www.jstage.jst.go.jp/article/lepid/64/1/64_KJ00008636247/_pdf/-char/en#page=2\", \"p.40\": \"https://www.jstage.jst.go.jp/article/lepid/64/1/64_KJ00008636247/_pdf/-char/en#page=5\", \"pp.39–40\": \"https://www.jstage.jst.go.jp/article/lepid/64/1/64_KJ00008636247/_pdf/-char/en#page=4\"}},\n"
+  }
+}

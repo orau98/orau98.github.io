@@ -1,3 +1,4 @@
+import {projectManoTeradaProtectedCsv} from './helpers/mano-terada2013-successor.mjs';
 import {projectCScope32PriorCsv} from './helpers/c-scope32-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -13,7 +14,7 @@ test('four source verified stable-ID taxa correct only exact fields and retain e
  const live=rows(raw),prior=rows(projectAStruct4PriorCsv(raw));assert.equal(live.length,f.count);assert.equal(prior.length,f.count);
  const m=new Map(live.map(z=>[z.insect_id,z])),b=new Map(prior.map(z=>[z.insect_id,z])),c=new Map(f.changes.map(z=>[z.id,z]));assert.equal(c.size,4);
  assert.deepEqual(live,prior.map(z=>c.get(z.insect_id)?.after||z));
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(p.endsWith('/general_notes.csv')?projectCScope32PriorCsv(read(p)):read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(p.endsWith('/general_notes.csv')?projectCScope32PriorCsv(read(p)):projectManoTeradaProtectedCsv(p,read(p))),h,p);
  const h=rows(read('normalized_data/hostplants.csv')),n=rows(read('normalized_data/general_notes.csv'));
  assert.equal(f.changes.reduce((s,z)=>s+z.links.hostplants.length+z.links.general_notes.length,0),8);
  for(const z of f.changes){
