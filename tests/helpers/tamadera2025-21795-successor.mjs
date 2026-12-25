@@ -1,3 +1,4 @@
+import {projectMyricaPriorRaw,projectMyricaPriorHostRows} from './jhj154-myrica-gale-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -17,13 +18,14 @@ function invert(raw,c){
  return before;
 }
 export function projectTamaderaPriorRaw(input,name,{strict=false}={}){
- const raw=input.toString('utf8'),c=tamadera21795.changes[name];assert.ok(c,name);
+ const raw=name==='hostplants.csv'?projectMyricaPriorRaw(input):input.toString('utf8'),c=tamadera21795.changes[name];assert.ok(c,name);
  const hash=sha(raw);
  if(hash===c.after_sha256)return invert(raw,c);
  if(strict||raw.includes(tamadera21795.source.key)||raw.includes(tamadera21795.changes['hostplants.csv'].after.record_id))assert.equal(hash,c.after_sha256,'successor tamper');
  return raw;
 }
 export function projectTamaderaPriorHostRows(input){
+ input=projectMyricaPriorHostRows(input);
  const c=tamadera21795.changes['hostplants.csv'],found=input.filter(x=>x.record_id===c.after.record_id);
  if(!found.length)return input;
  assert.equal(input.length,22090);assert.deepEqual(found,[c.after]);assert.deepEqual(input[c.line-1],c.after);assert(!input.some(x=>x.record_id===c.before.record_id));

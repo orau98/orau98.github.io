@@ -1,3 +1,4 @@
+import {myrica6024} from './helpers/jhj154-myrica-gale-successor.mjs';
 import {tamadera21795} from './helpers/tamadera2025-21795-successor.mjs';
 import {projectJhj40Predecessor,jhj40Fixture} from './helpers/jhj40-successor.mjs';
 import {jhj16Fixture,projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
@@ -203,7 +204,14 @@ test('all retained normalized host records preserve source metadata instead of f
     assert.ok(records.has(c.retained.record_id));
     assert.equal(c.retired.notes,c.retained.notes);
   }
-  const archivedBlankCount=archived.changes.length;
+  const myricaArchive=myrica6024.archived[0],myricaChange=myrica6024.changed[0];
+  assert.equal(myricaArchive.retired.record_id,'hostplant-906046');
+  assert.equal(myricaArchive.retired.observation_type,'');
+  assert(!records.has(myricaArchive.retired.record_id)&&!byId.has(myricaArchive.retired.record_id));
+  assert.deepEqual(byId.get(myricaChange.after.record_id),myricaChange.after);
+  assert.ok(records.has(myricaChange.after.record_id));
+  assert.equal(myricaArchive.retired.notes,myricaChange.after.notes);
+  const archivedBlankCount=archived.changes.length+1;
   // One historically blank observation was verified against the atlas on Dec 23,
   // then superseded by the original collector's later correction. Keep it in
   // historical coverage only, not as a live or duplicate observation.
