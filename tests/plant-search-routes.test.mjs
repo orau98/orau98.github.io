@@ -255,3 +255,53 @@ test('verified English source-spelling links use existing accepted English route
   const repeatedMap = JSON.parse(read(fixture, 'dist/assets/data-lite/plant-seo-routes.json'));
   assert.deepEqual(repeatedMap, routeMap);
 });
+
+test('reviewed Fraxinus form preserves Japanese source URL and canonicalizes only the English alias after postbuild', (t) => {
+  for (const valid of [true, false]) {
+    const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'reviewed-aodamo-route-'));
+    t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
+    write(fixture, 'dist/index.html', indexHtml);
+    writePlantRenderFixture(fixture);
+    const flora = { source: '日本の野生植物 第2巻', printedPage: '359', page: '180' };
+    const plantDetails = {
+      アオダモ: { name:'アオダモ', scientificName: valid ? 'Fraxinus lanuginosa f. serrata' : 'Fraxinus other', familyName:'モクセイ科', aliases:['アオダモ','コバノトネリコ'] },
+      ケアオダモ: { name:'ケアオダモ', scientificName:'Fraxinus lanuginosa f. lanuginosa', familyName:'モクセイ科', profile:flora, aliases:['ケアオダモ'], ambiguousAliases:['アオダモ'] },
+      マルバアオダモ: { name:'マルバアオダモ', scientificName:'Fraxinus sieboldiana', familyName:'モクセイ科', profile:flora, aliases:['マルバアオダモ'] },
+    };
+    writeJson(fixture, 'dist/assets/data-lite/hostplants.json', { アオダモ:['蛾A','蛾B'], マルバアオダモ:['蛾C','蛾D'] });
+    writeJson(fixture, 'dist/assets/data-lite/plant-details.json', plantDetails);
+    writeJson(fixture, 'dist/assets/data-lite/ylist-lite.json', { plants:{}, aliasToCanonical:{ コバノトネリコ:'アオダモ' } });
+    for (const locale of ['', 'en/']) {
+      for (const name of [...Object.keys(plantDetails), ...(!locale ? ['コバノトネリコ'] : [])]) {
+        const canonical = `https://orau98.github.io/${locale}plant/${encodeURIComponent(name)}/`;
+        const robots = name === 'ケアオダモ' ? 'noindex, follow' : 'index, follow';
+        const profile = `<!doctype html><html><head><title>${name}</title><meta name="robots" content="${robots}"><link rel="canonical" href="${canonical}"></head><body><header class="meta-header"><h1>${name}</h1></header><main><p>植物関係の資料</p></main></body></html>`;
+        write(fixture, `dist/${locale}meta/plant/${name}.html`, profile);
+        write(fixture, `dist/${locale}plant/${name}/index.html`, profile);
+      }
+    }
+    // The pre-existing Japanese and accepted English entries are generated first.
+    // The guarded EN alias must be created by postbuild, not treated as an independent profile.
+    const run = () => spawnSync(process.execPath, [path.join(ROOT,'scripts/postbuild-cleanup.mjs')],{cwd:fixture,encoding:'utf8'});
+    const first=run(); assert.equal(first.status,0,first.stdout+first.stderr);
+    const seo=JSON.parse(read(fixture,'dist/assets/data-lite/plant-seo-routes.json'));
+    assert.deepEqual(seo.ja.コバノトネリコ,{canonicalName:'コバノトネリコ',indexable:true});
+    assert.deepEqual(seo.en.アオダモ,{canonicalName:'アオダモ',indexable:true});
+    assert.deepEqual(seo.en.ケアオダモ,{canonicalName:'ケアオダモ',indexable:false});
+    assert.deepEqual(seo.en.マルバアオダモ,{canonicalName:'マルバアオダモ',indexable:true});
+    const aliasFile='dist/en/plant/コバノトネリコ/index.html';
+    if (valid) {
+      const target='/en/plant/'+encodeURIComponent('アオダモ')+'/';
+      const alias=read(fixture,aliasFile);
+      assert.deepEqual(seo.en.コバノトネリコ,{canonicalName:'アオダモ',indexable:true});
+      assert.ok(alias.includes(`rel="canonical" href="https://orau98.github.io${target}"`));
+      assert.ok(alias.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`));
+      assert.match(alias,/__EN_SOURCE_PLANT_ALIAS__/);
+    } else {
+      assert.equal(seo.en.コバノトネリコ,undefined);
+      assert.equal(fs.existsSync(path.join(fixture,aliasFile)),false);
+    }
+    const second=run(); assert.equal(second.status,0,second.stdout+second.stderr);
+    assert.deepEqual(JSON.parse(read(fixture,'dist/assets/data-lite/plant-seo-routes.json')),seo);
+  }
+});
