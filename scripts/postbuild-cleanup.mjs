@@ -14,6 +14,7 @@ import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
 import { createProfileMarkupCompactor } from './lib/compactProfileMarkup.mjs';
 import { compactLegacyProfileHead, compactSocialCards } from './lib/compactLegacyProfileHead.mjs';
 import { isIndexablePlantProfile } from './lib/dataLiteBuilders.mjs';
+import { hasReviewedAodamoIdentity } from './lib/aodamoReviewedRoutes.mjs';
 
 // Keep a small margin below GitHub Pages' 1 GiB published-site limit.
 const MAX_PAGES_DIST_BYTES = 980 * 1024 * 1024;
@@ -1233,6 +1234,10 @@ const ensurePlantProfileRouteShells = () => {
         // FFPRI Machilus japonica (ホソバタブ), Tokyo Park Causonis/Cayratia japonica
         // spelling confirmation, and Kahaku Celtis boninensis (リュウキュウエノキ).
         const sourceAliasPairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ']];
+        // Build the reviewed Fraxinus source alias here, not in the English
+        // meta generator: preexisting bare redirect files are otherwise
+        // normalized into independently canonical SPA profile shells.
+        if (hasReviewedAodamoIdentity(plantDetails)) sourceAliasPairs.push(['コバノトネリコ', 'アオダモ']);
         const ylistAliases = readPlantData('ylist-lite').aliasToCanonical || {};
         for (const [sourceName, acceptedName] of sourceAliasPairs) {
           const currentFile = path.join(baseDir, sourceName, 'index.html');
