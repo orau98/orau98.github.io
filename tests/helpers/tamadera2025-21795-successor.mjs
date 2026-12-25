@@ -1,3 +1,4 @@
+import {projectSeventhPriorRaw,projectSeventhPriorNoteMap} from './seventh-six-source-successor.mjs';
 import {projectHistoricalInstagramRead} from './instagram-refresh-successor.mjs';
 import {projectEightPriorBib} from './eight-hosts-primary-successor.mjs';
 import {projectMyricaPriorRaw,projectMyricaPriorHostRows} from './jhj154-myrica-gale-successor.mjs';
@@ -20,7 +21,7 @@ function invert(raw,c){
  return before;
 }
 export function projectTamaderaPriorRaw(input,name,{strict=false}={}){
- const raw=name==='hostplants.csv'?projectMyricaPriorRaw(input):input.toString('utf8'),c=tamadera21795.changes[name];assert.ok(c,name);
+ const raw=name==='hostplants.csv'?projectMyricaPriorRaw(input):projectSeventhPriorRaw(input,'general_notes').toString('utf8'),c=tamadera21795.changes[name];assert.ok(c,name);
  const hash=sha(raw);
  if(hash===c.after_sha256)return invert(raw,c);
  if(strict||raw.includes(tamadera21795.source.key)||raw.includes(tamadera21795.changes['hostplants.csv'].after.record_id))assert.equal(hash,c.after_sha256,'successor tamper');
@@ -34,7 +35,7 @@ export function projectTamaderaPriorHostRows(input){
  const copy=[...input];copy[c.line-1]=c.before;return copy;
 }
 export function projectTamaderaPriorNoteMap(input){
- const c=tamadera21795.changes['general_notes.csv'],m=new Map(input),v=m.get(c.after.record_id);
+ const c=tamadera21795.changes['general_notes.csv'],m=projectSeventhPriorNoteMap(input),v=m.get(c.after.record_id);
  if(v?.reference?.includes(tamadera21795.source.key)){assert.deepEqual(v,c.after);m.set(c.before.record_id,c.before);}
  return m;
 }

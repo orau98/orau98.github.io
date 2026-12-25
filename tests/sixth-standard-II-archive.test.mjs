@@ -1,3 +1,4 @@
+import {projectSeventhHistoricRead} from './helpers/seventh-six-source-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -5,7 +6,7 @@ import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {buildHostPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLiteBuilders.mjs';
 import {sixthArchive as f,projectSixthPriorRaw,projectSixthPriorHostRows} from './helpers/sixth-archive-primary-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>projectSeventhHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const records=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 const ids=new Set(f.archived.map(a=>a.record_id));

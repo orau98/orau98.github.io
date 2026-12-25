@@ -1,0 +1,344 @@
+{
+  "parent": "d5ce140167240ce7adfe39170b5f5001f3d1f3fa",
+  "scope": "Exact source-backed corrections only; archive false source, retain independent records. No transfer or unsupported inference.",
+  "tables": {
+    "hostplants": {
+      "before_sha256": "89bb005c7f186b3508d81a57b777a4122e4184380fb3b8c2d41d22dbc21c1097",
+      "after_sha256": "771af70eaf92af9d8f7e054c661328a00b9cb384d11a4e55e81f199996fed3d5",
+      "before_count": 22131,
+      "after_count": 22130,
+      "changes": [
+        {
+          "id": "hostplant-003874",
+          "before_sha": "7daa7f82a2f9461dfbced3c67865ea7b394c6240aeaaba66c66ce5cf0cbaccec",
+          "before": {
+            "record_id": "hostplant-003874",
+            "insect_id": "species-5841",
+            "plant_name": "イシカグマ",
+            "plant_family": "コバノイシカグマ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑3",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-003874",
+            "insect_id": "species-5841",
+            "plant_name": "イシカグマ",
+            "plant_family": "コバノイシカグマ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑2",
+            "notes": ""
+          },
+          "changed_fields": [
+            "reference"
+          ],
+          "after_sha": "ee900746a273f6c9759daeee14ad8f15c3f65035dee35d55a3f7f68c6c3dd06e",
+          "proof": {
+            "page": "StdII p319",
+            "raster": "614406d867f6bd372f1f1f0ef2ddab24e2d1923e1c0c5d5a89131aa6ccba9e9b",
+            "pdf": "5969d1c01b4ad40b458dd0c2ed63daef9a416f932f34ebb403bbcdb1d4fb1862",
+            "scope": "Callopistria rivularis クロキスジツマキリヨトウ own host field イシカグマ（コバノイシカグマ科）. Exact source volume correction only; host part and domestic observation are not explicit, remain open."
+          },
+          "original_index": 3686,
+          "original_text": "hostplant-003874,species-5841,イシカグマ,コバノイシカグマ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑3,\r\n",
+          "corrected_text": "hostplant-003874,species-5841,イシカグマ,コバノイシカグマ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+          "after_index": 3686
+        },
+        {
+          "id": "hostplant-912614",
+          "before_sha": "fe5fdf00c2b2edf7ab2bdd4c1c4b64b50b701b222003500ed34432fd1700f658",
+          "before": {
+            "record_id": "hostplant-912614",
+            "insect_id": "species-2166",
+            "plant_name": "トドマツ",
+            "plant_family": "マツ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蛾類標準図鑑3",
+            "notes": ""
+          },
+          "after": null,
+          "changed_fields": [
+            "archive_only"
+          ],
+          "after_sha": null,
+          "proof": {
+            "page": "StdIII p165; Hama1 p19",
+            "raster": [
+              "3a7820af0ebb7adf6d165806820b319856c66520727d9fc65eb22b7b03cece59",
+              "6bf627d155c470138dd312efd1617772fc669c80674304e1731dac231bb18b68"
+            ],
+            "scope": "StdIII own heading トドマツメムシガ Argyresthia nemorivaga, #0660; Hama1 own heading Epinotia aciculana トドマツヒメハマキ, トドマツ/エゾマツ and larvae initially bore bud, later spin 2–3 needles. Archive only false source #2166 row; no transfer, retain authentic independent Hama rows and #0660."
+          },
+          "original_index": 13918,
+          "original_text": "hostplant-912614,species-2166,トドマツ,マツ科,文献,,幼虫,日本産蛾類標準図鑑3,\r\n",
+          "after_index": null,
+          "corrected_text": null
+        }
+      ]
+    },
+    "insects": {
+      "before_sha256": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+      "after_sha256": "bffff9a5e77c3655008b7b3470a55cc90534279f32ba517a20e1bc99edb2d1ec",
+      "before_count": 10085,
+      "after_count": 10085,
+      "changes": [
+        {
+          "id": "species-2166",
+          "before_sha": "3f27ae3549416151630d60d3a425539a48edb1c5c268ee3006827e5ab98dd0bf",
+          "before": {
+            "insect_id": "species-2166",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Eucosmini",
+            "tribe_jp": "モグリヒメハマキガ族",
+            "genus": "Epinotia",
+            "subgenus": "",
+            "species": "aciculana",
+            "subspecies": "",
+            "author": "Falkovitsh",
+            "year": "1965",
+            "japanese_name": "トドマツヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "アカトドマツヒメハマキ",
+            "other_names": "トドマツメムシガ",
+            "scientific_name": "Epinotia aciculana Falkovitsh, 1965",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "after": {
+            "insect_id": "species-2166",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Eucosmini",
+            "tribe_jp": "モグリヒメハマキガ族",
+            "genus": "Epinotia",
+            "subgenus": "",
+            "species": "aciculana",
+            "subspecies": "",
+            "author": "Falkovitsh",
+            "year": "1965",
+            "japanese_name": "トドマツヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "アカトドマツヒメハマキ",
+            "other_names": "",
+            "scientific_name": "Epinotia aciculana Falkovitsh, 1965",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "changed_fields": [
+            "other_names"
+          ],
+          "after_sha": "563a19869de342f8787ca52b0652bf3258640a33d852b8ff796199c6f8dc53bc",
+          "proof": {
+            "page": "StdIII p165; Hama1 p19",
+            "raster": [
+              "3a7820af0ebb7adf6d165806820b319856c66520727d9fc65eb22b7b03cece59",
+              "6bf627d155c470138dd312efd1617772fc669c80674304e1731dac231bb18b68"
+            ],
+            "scope": "Remove exact alias other_names only; preserve アカトドマツヒメハマキ and true #0660 route. No merge."
+          },
+          "original_index": 3367,
+          "original_text": "species-2166,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,aciculana,,Falkovitsh,1965,トドマツヒメハマキ,,アカトドマツヒメハマキ,トドマツメムシガ,\"Epinotia aciculana Falkovitsh, 1965\",,,\r\n",
+          "corrected_text": "species-2166,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,aciculana,,Falkovitsh,1965,トドマツヒメハマキ,,アカトドマツヒメハマキ,,\"Epinotia aciculana Falkovitsh, 1965\",,,\r\n",
+          "after_index": 3367
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+      "after_sha256": "dd1389fdcc3e683a5e83d6ea7af3a0583a1683b318923e08f906a2e3d41800a3",
+      "before_count": 9422,
+      "after_count": 9422,
+      "changes": [
+        {
+          "id": "note-999108",
+          "before_sha": "00d7c2382f9cd8be3cc3b1464b9890f3d19c2dcfe8bc94f9d39815f030f1c7b9",
+          "before": {
+            "record_id": "note-999108",
+            "insect_id": "species-4473",
+            "note_type": "出現時期",
+            "content": "10月～11月",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-999108",
+            "insect_id": "species-4473",
+            "note_type": "出現時期",
+            "content": "秋に出現し、平地では12月にも得られることがある。",
+            "reference": "日本産蛾類標準図鑑1",
+            "page": "325",
+            "year": ""
+          },
+          "changed_fields": [
+            "content",
+            "reference",
+            "page"
+          ],
+          "after_sha": "df6be1c864b028e00efe88cae6a0479f93a67d70208988532d49a3a10ce17174",
+          "proof": {
+            "page": "StdI p325",
+            "raster": "5f96566e421f7d78bfb76f6312e7b367b046f1279bcf7cbf2ec38b3ba20eb02a",
+            "pdf": "c95cdfc6341bc86956ed095f8eb8b7d1204a7a73ce20dbbc246d994723f5017c",
+            "scope": "ウスタビガ Rhodinia fugax own account p325 autumn, later than preceding species, lowland December occasional; exact months October–November not source."
+          },
+          "original_index": 2671,
+          "original_text": "note-999108,species-4473,出現時期,10月～11月,日本産蛾類標準図鑑2,,\r\n",
+          "corrected_text": "note-999108,species-4473,出現時期,秋に出現し、平地では12月にも得られることがある。,日本産蛾類標準図鑑1,325,\r\n",
+          "after_index": 2671
+        },
+        {
+          "id": "note-999109",
+          "before_sha": "8f5fc2f3c989d246818b7d4571c5dfb28fb2547986c397bf1f21405a7083586f",
+          "before": {
+            "record_id": "note-999109",
+            "insect_id": "species-4473",
+            "note_type": "生態情報",
+            "content": "年1化。卵で越冬する。",
+            "reference": "日本産蛾類標準図鑑2",
+            "page": "",
+            "year": ""
+          },
+          "after": {
+            "record_id": "note-999109",
+            "insect_id": "species-4473",
+            "note_type": "生態情報",
+            "content": "年1化。卵で越冬する。",
+            "reference": "日本産蛾類標準図鑑1",
+            "page": "325",
+            "year": ""
+          },
+          "changed_fields": [
+            "reference",
+            "page"
+          ],
+          "after_sha": "afef79ea8b370a05c17d66a87f9136742a121b59a55a6bfb29336878098ffcac",
+          "proof": {
+            "page": "StdI pp325",
+            "raster": "5f96566e421f7d78bfb76f6312e7b367b046f1279bcf7cbf2ec38b3ba20eb02a",
+            "pdf": "c95cdfc6341bc86956ed095f8eb8b7d1204a7a73ce20dbbc246d994723f5017c",
+            "scope": "Own heading annual generation and egg overwinter statement spans p325 columns; correct citation only."
+          },
+          "original_index": 2674,
+          "original_text": "note-999109,species-4473,生態情報,年1化。卵で越冬する。,日本産蛾類標準図鑑2,,\r\n",
+          "corrected_text": "note-999109,species-4473,生態情報,年1化。卵で越冬する。,日本産蛾類標準図鑑1,325,\r\n",
+          "after_index": 2674
+        },
+        {
+          "id": "note-literature-20261201-068",
+          "before_sha": "df0fdbf0af3d35c4b9066603c5cdb49f5d21d650b653709ad17fa83ffa14c528",
+          "before": {
+            "record_id": "note-literature-20261201-068",
+            "insect_id": "species-H864",
+            "note_type": "生態情報",
+            "content": "西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。",
+            "reference": "doi-10-3897-zookeys-1238-124514",
+            "page": "242–244",
+            "year": "2025"
+          },
+          "after": {
+            "record_id": "note-literature-20261201-068",
+            "insect_id": "species-H864",
+            "note_type": "生態情報",
+            "content": "西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。",
+            "reference": "doi-10-3897-zookeys-1238-124514",
+            "page": "241–242",
+            "year": "2025"
+          },
+          "after_sha": "7b48558f825cd02ff6f637d629007975b1f627345a41ca40399a219592263a64",
+          "changed_fields": [
+            "page"
+          ],
+          "proof": {
+            "page": "Kato & Imada2025 pp241–242",
+            "raster": [
+              "f76f9ce525cfd5836fe98f24a3123122a8acd13d0eaf3ca1371d7dde289b2035",
+              "daa2c04726fa14c620d4a3db48040213e1ed6ba8292f93dec81fd4f1c9251b50"
+            ],
+            "pdf": "f27673607b420bb73f886fe6077cc3291e704d9006c8892746a1f2680b50d900",
+            "scope": "Source note content supported but exact page correction 242–244→241–242; no other fields altered"
+          },
+          "original_index": 8317,
+          "original_text": "note-literature-20261201-068,species-H864,生態情報,西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。,doi-10-3897-zookeys-1238-124514,242–244,2025\r\n",
+          "corrected_text": "note-literature-20261201-068,species-H864,生態情報,西表島古見から記載。古見と白浜で採集した潜葉幼虫から模式標本を得た。原記載の和名はKomi-tamanomi-hamushi。,doi-10-3897-zookeys-1238-124514,241–242,2025\r\n",
+          "after_index": 8317
+        }
+      ]
+    }
+  },
+  "protected": [
+    {
+      "record_id": "hostplant-000380",
+      "insect_id": "species-0660",
+      "plant_name": "トドマツ",
+      "plant_family": "マツ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": "",
+      "row_sha256": "90e2bfcb848e9785453bd46bd7be7a79878d878ac5c2a7692e9671839e4d9f1a"
+    },
+    {
+      "record_id": "hostplant-908315",
+      "insect_id": "species-2166",
+      "plant_name": "トドマツ",
+      "plant_family": "マツ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本のハマキガ1",
+      "notes": "",
+      "row_sha256": "486a05c366000f86d4684c515988858b40f245e8e3dc9b6a885bbf35536aa4d4"
+    },
+    {
+      "record_id": "hostplant-908316",
+      "insect_id": "species-2166",
+      "plant_name": "エゾマツ",
+      "plant_family": "マツ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本のハマキガ1",
+      "notes": "",
+      "row_sha256": "5b72ec30ac911f8d186c15b54aa2130c608cc88ca46e50d8d59a2bbed4bb1294"
+    },
+    {
+      "insect_id": "species-0660",
+      "family": "Yponomeutidae",
+      "family_jp": "スガ科",
+      "subfamily": "Argyresthiinae",
+      "subfamily_jp": "メムシガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Argyresthia",
+      "subgenus": "Blastotere",
+      "species": "nemorivaga",
+      "subspecies": "",
+      "author": "Moriuti",
+      "year": "1969",
+      "japanese_name": "トドマツメムシガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Argyresthia nemorivaga Moriuti, 1969",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "",
+      "row_sha256": "af61dd65ca5aa4dfd193471cf7bf3205c33f8e9bf17f80d237f52ff793663408"
+    }
+  ]
+}

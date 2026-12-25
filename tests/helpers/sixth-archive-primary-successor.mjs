@@ -1,3 +1,4 @@
+import {projectSeventhPriorRaw,projectSeventhPriorHostRows} from './seventh-six-source-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -10,7 +11,7 @@ const fix=sixthArchive.family_fix;
 const ids=new Set(archive.map(x=>x.record_id));
 const latestMarker='hostplant-primary-2770-haritsurumasaki';
 export function projectSixthPriorRaw(input,{strict=false}={}){
- const raw=input.toString('utf8'),hash=sha(raw);
+ const raw=projectSeventhPriorRaw(input,'hostplants').toString('utf8'),hash=sha(raw);
  if(hash!==sixthArchive.after_sha256){
   if(strict||(raw.includes(latestMarker)&&archive.some(x=>!raw.includes(x.record_id))))assert.equal(hash,sixthArchive.after_sha256,'exact reversible archive and family restoration');
   return raw;
@@ -22,6 +23,7 @@ export function projectSixthPriorRaw(input,{strict=false}={}){
  const prior=lines.join('');assert.equal(sha(prior),sixthArchive.before_sha256);return prior;
 }
 export function projectSixthPriorHostRows(input){
+ input=projectSeventhPriorHostRows(input);
  const latest=input.some(x=>x.record_id===latestMarker),found=input.filter(x=>ids.has(x.record_id));
  if(!latest||found.length===archive.length)return input;
  assert.equal(found.length,0);assert.equal(input.length,sixthArchive.after_count);

@@ -1,3 +1,4 @@
+import {projectSeventhHistoricRead} from './helpers/seventh-six-source-successor.mjs';
 import {projectSixthPriorRaw} from './helpers/sixth-archive-primary-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {buildHostPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLiteBuilders.mjs';
 import {fifthHosts as f,projectFifthPriorRaw,projectFifthPriorHostRows,projectFifthPriorBib} from './helpers/fifth-hosts-primary-successor.mjs';
-const read=p=>{const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>{const raw=projectSeventhHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
  if(['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p))return projectSixthPriorRaw(raw);return raw;};
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const records=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
