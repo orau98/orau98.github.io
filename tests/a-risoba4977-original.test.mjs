@@ -1,3 +1,4 @@
+import {projectANolaMoore9PriorRoutes} from './helpers/a-nolamoore9-successor.mjs';
 import {projectAStath0993PriorCsv} from './helpers/a-stath0993-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
@@ -16,7 +17,7 @@ test('exact single stable-ID taxon source-verified four scalar fields, not a syn
  const parsed=parseCsv(raw),r=toObjects(parsed).find(x=>x.insect_id===f.id);for(const [k,v] of Object.entries(f.after))assert.throws(()=>projectARisoba4977PriorCsv(applyEdits(raw,parsed.records,[{recordIndex:r.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));
 });
 test('old full and bare technical URL/search aliases only, original metadata route retained, no broad species-name alias',()=>{
- assert.equal(sha(read('src/utils/insectScientificName.js')),f.route_after_sha256);
+ assert.equal(sha(projectANolaMoore9PriorRoutes(read('src/utils/insectScientificName.js'))),f.route_after_sha256);
  assert.equal(getPreviousInsectMetaSlug(f.id),f.route.metaSlug);
  assert.deepEqual(getPreviousInsectRouteNames(f.id),f.route.names);assert.deepEqual(getVerifiedFormerTaxonSearchAliases(f.id),f.route.names);
  for(const n of f.route.names){assert.equal(getInsectIdByPreviousRouteName(n),f.id);assert(!f.after.synonyms.includes(n));}

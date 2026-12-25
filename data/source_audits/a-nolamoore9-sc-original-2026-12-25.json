@@ -1,0 +1,954 @@
+{
+  "parent": "c77adbd89f1fb5c85f67c07af2dcb4397c8214f5",
+  "base_tree": "3956fe98925d2043ee5468d971b15986daf9a697",
+  "scope": "Nine same-original-genus scientific name parentheses corrections, no accepted species/author/year or links changed. Old exact formatted labels and existing bare metadata paths technical only, not taxonomic synonyms.",
+  "changes": [
+    {
+      "id": "species-4878",
+      "before": {
+        "insect_id": "species-4878",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "miyanoi",
+        "subspecies": "",
+        "author": "Sasaki",
+        "year": "2009",
+        "japanese_name": "ミヤノシロコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola miyanoi (Sasaki, 2009)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4878",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "miyanoi",
+        "subspecies": "",
+        "author": "Sasaki",
+        "year": "2009",
+        "japanese_name": "ミヤノシロコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola miyanoi Sasaki, 2009",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-1003823",
+          "insect_id": "species-4878",
+          "note_type": "生態情報",
+          "content": "おそらく年2化。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "171",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "title": "Sasaki2009 蛾類通信251:1–3",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj251.pdf#page=2",
+        "sha256": "ee29d484c688993acb1fba509e3f5c2cef285528e9c29e7727a741ed057f2fca",
+        "directImage": "p1 date 20.III.2009, author Akio Sasaki and new species photographs; p2/PDF2 exact Nola miyanoi sp.n. ミヤノシロコブガ（新称）."
+      },
+      "guards": "SC-only remove parentheses, scalar current Sasaki2009 and existing JP/ID/link all retained; no new ecology, note uncertainty assessed separately C; D exact anti-join and old route compatibility.",
+      "route": {
+        "names": [
+          "Nola miyanoi (Sasaki, 2009)"
+        ],
+        "metaSlug": "nola-miyanoi",
+        "newSlug": "nola-miyanoi-sasaki-2009"
+      },
+      "beforeRaw": "species-4878,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,miyanoi,,Sasaki,2009,ミヤノシロコブガ,,,,\"Nola miyanoi (Sasaki, 2009)\",,,\r\n",
+      "afterRaw": "species-4878,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,miyanoi,,Sasaki,2009,ミヤノシロコブガ,,,,\"Nola miyanoi Sasaki, 2009\",,,\r\n"
+    },
+    {
+      "id": "species-4885",
+      "before": {
+        "insect_id": "species-4885",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "neglecta",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1991",
+        "japanese_name": "シロバネコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola neglecta (Inoue, 1991)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4885",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "neglecta",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1991",
+        "japanese_name": "シロバネコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola neglecta Inoue, 1991",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-1003826",
+          "insect_id": "species-4885",
+          "note_type": "生態情報",
+          "content": "おそらく年2化。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "173",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "doi": "10.18984/lepid.42.2_63",
+        "url": "https://www.jstage.jst.go.jp/article/lepid/42/2/42_KJ00006598248/_pdf/-char/ja#page=1",
+        "sha256": "2fd8d58d4f823ba33f3182189cec340e46a28cd9dcc9d9df6202c130f6f71b22",
+        "directImage": "Inoue 1991 actual printed p63 PDF1 Nola neglecta sp. nov. Same original genus; title/author and journal p63."
+      },
+      "guard": "SC parentheses only, scalar author/year unchanged, no rank/links/JP or location change, D isolated anti-join and old route compatibility; no original fixed denominator increment.",
+      "route": {
+        "names": [
+          "Nola neglecta (Inoue, 1991)"
+        ],
+        "metaSlug": "nola-neglecta",
+        "newSlug": "nola-neglecta-inoue-1991"
+      },
+      "beforeRaw": "species-4885,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,neglecta,,Inoue,1991,シロバネコブガ,,,,\"Nola neglecta (Inoue, 1991)\",,,\r\n",
+      "afterRaw": "species-4885,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,neglecta,,Inoue,1991,シロバネコブガ,,,,\"Nola neglecta Inoue, 1991\",,,\r\n"
+    },
+    {
+      "id": "species-4889",
+      "before": {
+        "insect_id": "species-4889",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "funesta",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1991",
+        "japanese_name": "クロバネコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola funesta (Inoue, 1991)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4889",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "funesta",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1991",
+        "japanese_name": "クロバネコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola funesta Inoue, 1991",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-1002754",
+          "insect_id": "species-4889",
+          "note_type": "出現時期",
+          "content": "成虫は4～5月に得られており、春の蛾と思われる。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "174",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "doi": "10.18984/lepid.42.2_63",
+        "url": "https://www.jstage.jst.go.jp/article/lepid/42/2/42_KJ00006598248/_pdf/-char/ja#page=2",
+        "sha256": "2fd8d58d4f823ba33f3182189cec340e46a28cd9dcc9d9df6202c130f6f71b22",
+        "directImage": "Inoue 1991 actual printed p64 PDF2 Nola funesta sp. nov. Same original genus; title/author and journal p63."
+      },
+      "guard": "SC parentheses only, scalar author/year unchanged, no rank/links/JP or location change, D isolated anti-join and old route compatibility; no original fixed denominator increment.",
+      "route": {
+        "names": [
+          "Nola funesta (Inoue, 1991)"
+        ],
+        "metaSlug": "nola-funesta",
+        "newSlug": "nola-funesta-inoue-1991"
+      },
+      "beforeRaw": "species-4889,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,funesta,,Inoue,1991,クロバネコブガ,,,,\"Nola funesta (Inoue, 1991)\",,,\r\n",
+      "afterRaw": "species-4889,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,funesta,,Inoue,1991,クロバネコブガ,,,,\"Nola funesta Inoue, 1991\",,,\r\n"
+    },
+    {
+      "id": "species-4890",
+      "before": {
+        "insect_id": "species-4890",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "umetsui",
+        "subspecies": "",
+        "author": "Sasaki",
+        "year": "1993",
+        "japanese_name": "チョウカイシロコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola umetsui (Sasaki, 1993)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4890",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "umetsui",
+        "subspecies": "",
+        "author": "Sasaki",
+        "year": "1993",
+        "japanese_name": "チョウカイシロコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola umetsui Sasaki, 1993",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-1003827",
+          "insect_id": "species-4890",
+          "note_type": "生態情報",
+          "content": "年1化と推定される。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "174",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "title": "Sasaki1993 JHJ172:389–390",
+        "url": "https://publ.moth.jp/tsushin/151-200/jhj172.pdf#page=5",
+        "sha256": "f3d48799b5351c1f093185b06a8ca46e8dbdf848366a686b52b6c7f84df4f796",
+        "directImage": "p389 PDF5 Nola umetsui sp.n., date April1993 and author Akio Sasaki; p390 PDF6 Japanese name チョウカイシロコブガ, habitat grassland on Mt Chokai. Habitat plants only, no host. Source recovered through Post-MJ2 p122 reference, not inferred."
+      },
+      "guards": "SC parentheses only; scalar/year/rank/links unchanged; D prior stage anti-join, old route technical compatibility.",
+      "route": {
+        "names": [
+          "Nola umetsui (Sasaki, 1993)"
+        ],
+        "metaSlug": "nola-umetsui",
+        "newSlug": "nola-umetsui-sasaki-1993"
+      },
+      "beforeRaw": "species-4890,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,umetsui,,Sasaki,1993,チョウカイシロコブガ,,,,\"Nola umetsui (Sasaki, 1993)\",,,\r\n",
+      "afterRaw": "species-4890,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,umetsui,,Sasaki,1993,チョウカイシロコブガ,,,,\"Nola umetsui Sasaki, 1993\",,,\r\n"
+    },
+    {
+      "id": "species-4893",
+      "before": {
+        "insect_id": "species-4893",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "hiranoi",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1991",
+        "japanese_name": "ヒラノコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola hiranoi (Inoue, 1991)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4893",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Nolinae",
+        "subfamily_jp": "コブガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nola",
+        "subgenus": "",
+        "species": "hiranoi",
+        "subspecies": "",
+        "author": "Inoue",
+        "year": "1991",
+        "japanese_name": "ヒラノコブガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nola hiranoi Inoue, 1991",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [
+        {
+          "record_id": "hostplant-002913",
+          "insect_id": "species-4893",
+          "plant_name": "カシワ",
+          "plant_family": "ブナ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1004331",
+          "insect_id": "species-4893",
+          "note_type": "出現時期",
+          "content": "6～8月",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "175",
+          "year": ""
+        },
+        {
+          "record_id": "note-1003828",
+          "insect_id": "species-4893",
+          "note_type": "生態情報",
+          "content": "年1化と推定される。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "175",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "doi": "10.18984/lepid.42.2_63",
+        "url": "https://www.jstage.jst.go.jp/article/lepid/42/2/42_KJ00006598248/_pdf/-char/ja#page=4",
+        "sha256": "2fd8d58d4f823ba33f3182189cec340e46a28cd9dcc9d9df6202c130f6f71b22",
+        "directImage": "Inoue 1991 actual printed p66 PDF4 Nola hiranoi sp. nov. Same original genus; title/author and journal p63."
+      },
+      "guard": "SC parentheses only, scalar author/year unchanged, no rank/links/JP or location change, D isolated anti-join and old route compatibility; no original fixed denominator increment.",
+      "route": {
+        "names": [
+          "Nola hiranoi (Inoue, 1991)"
+        ],
+        "metaSlug": "nola-hiranoi",
+        "newSlug": "nola-hiranoi-inoue-1991"
+      },
+      "beforeRaw": "species-4893,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,hiranoi,,Inoue,1991,ヒラノコブガ,,,,\"Nola hiranoi (Inoue, 1991)\",,,\r\n",
+      "afterRaw": "species-4893,Nolidae,コブガ科,Nolinae,コブガ亜科,,,Nola,,hiranoi,,Inoue,1991,ヒラノコブガ,,,,\"Nola hiranoi Inoue, 1991\",,,\r\n"
+    },
+    {
+      "id": "species-4935",
+      "before": {
+        "insect_id": "species-4935",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Chloephorinae",
+        "subfamily_jp": "リンガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Selepa",
+        "subgenus": "",
+        "species": "celtis",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1860",
+        "japanese_name": "マルバネキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Selepa celtis (Moore, 1860)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4935",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Chloephorinae",
+        "subfamily_jp": "リンガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Selepa",
+        "subgenus": "",
+        "species": "celtis",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1860",
+        "japanese_name": "マルバネキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Selepa celtis Moore, 1860",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [
+        {
+          "record_id": "hostplant-002934",
+          "insect_id": "species-4935",
+          "plant_name": "アカギ",
+          "plant_family": "コミカンソウ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-002935",
+          "insect_id": "species-4935",
+          "plant_name": "アカメガシワ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-002936",
+          "insect_id": "species-4935",
+          "plant_name": "トウゴマ",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-002937",
+          "insect_id": "species-4935",
+          "plant_name": "ホルトノキ",
+          "plant_family": "ホルトノキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-913272",
+          "insect_id": "species-4935",
+          "plant_name": "ビスコフィア",
+          "plant_family": "トウダイグサ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "ga-tsushin-201b-tominaga-1998 p. 9",
+          "notes": "トウダイグサ科のビスコフィア Bischofia javanicaを食草として確認、沖縄本島と石垣島で飼育"
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1004341",
+          "insect_id": "species-4935",
+          "note_type": "出現時期",
+          "content": "7～8月",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "182",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "url": "https://archive.org/download/catalogueoflepid02east/catalogueoflepid02east.pdf#page=95",
+        "sha256": "8963226c6288b8e4de71e83f7bfa26e2bf6ed5a0a409fec084d4ff947c8b1c5d",
+        "directImage": "Printed p353 PDF95 heading Genus SELEPA Moore; 852 SELEPA CELTIS Moore and Selepa Celtis n.sp. exact. Footer July1858 printing; preserve current established 1860 publication year, chronology separate."
+      },
+      "guards": "SC bracket-only, genus scalar and author/year unchanged, D independent anti-join. Preserve all host/note and old scientific route; original Java/India host records separate source only, no new ecology.",
+      "route": {
+        "names": [
+          "Selepa celtis (Moore, 1860)"
+        ],
+        "metaSlug": "selepa-celtis",
+        "newSlug": "selepa-celtis-moore-1860"
+      },
+      "beforeRaw": "species-4935,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Selepa,,celtis,,Moore,1860,マルバネキノカワガ,,,,\"Selepa celtis (Moore, 1860)\",,,\r\n",
+      "afterRaw": "species-4935,Nolidae,コブガ科,Chloephorinae,リンガ亜科,,,Selepa,,celtis,,Moore,1860,マルバネキノカワガ,,,,\"Selepa celtis Moore, 1860\",,,\r\n"
+    },
+    {
+      "id": "species-4974",
+      "before": {
+        "insect_id": "species-4974",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Bleninae",
+        "subfamily_jp": "キノカワガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Blenina",
+        "subgenus": "",
+        "species": "quinaria",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1882",
+        "japanese_name": "アジアキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Blenina quinaria (Moore, 1882)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4974",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Bleninae",
+        "subfamily_jp": "キノカワガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Blenina",
+        "subgenus": "",
+        "species": "quinaria",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1882",
+        "japanese_name": "アジアキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Blenina quinaria Moore, 1882",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [],
+      "general_notes": [
+        {
+          "record_id": "note-1001885",
+          "insect_id": "species-4974",
+          "note_type": "出現時期",
+          "content": "7月に得られている。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "187",
+          "year": ""
+        }
+      ],
+      "reference": {
+        "url": "https://archive.org/download/descriptionsofne00hewi/descriptionsofne00hewi.pdf#page=176",
+        "sha256": "591eadffed54e6bd7986b6fa4ee1d1bd461c8024f2df2c133dced38b6d2b42f0",
+        "directImage": "Printed p158 PDF176 Blenina quinaria n.sp. (Plate V fig5), Darjiling original locality. Same current genus, no parenthesis. Date 1882 preserved, different 1881/1882 interpretation not addressed."
+      },
+      "guards": "Current exact scalar/year, old route/search and stable ID; no inferred locality or transfer. D anti-join prior stage, all linked records preserved. Hreblay 2022 primary type examination notes confusion in some older Yoshimoto records; no taxon/host change proposed.",
+      "route": {
+        "names": [
+          "Blenina quinaria (Moore, 1882)"
+        ],
+        "metaSlug": "blenina-quinaria",
+        "newSlug": "blenina-quinaria-moore-1882"
+      },
+      "beforeRaw": "species-4974,Nolidae,コブガ科,Bleninae,キノカワガ亜科,,,Blenina,,quinaria,,Moore,1882,アジアキノカワガ,,,,\"Blenina quinaria (Moore, 1882)\",,,\r\n",
+      "afterRaw": "species-4974,Nolidae,コブガ科,Bleninae,キノカワガ亜科,,,Blenina,,quinaria,,Moore,1882,アジアキノカワガ,,,,\"Blenina quinaria Moore, 1882\",,,\r\n"
+    },
+    {
+      "id": "species-4976",
+      "before": {
+        "insect_id": "species-4976",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Risobinae",
+        "subfamily_jp": "リュウキュウキノカワガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Risoba",
+        "subgenus": "",
+        "species": "prominens",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1881",
+        "japanese_name": "リュウキュウキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Risoba prominens (Moore, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4976",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Risobinae",
+        "subfamily_jp": "リュウキュウキノカワガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Risoba",
+        "subgenus": "",
+        "species": "prominens",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1881",
+        "japanese_name": "リュウキュウキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Risoba prominens Moore, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [
+        {
+          "record_id": "hostplant-002955",
+          "insect_id": "species-4976",
+          "plant_name": "ヤマモモ",
+          "plant_family": "ヤマモモ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "葉",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類標準図鑑2",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904864",
+          "insect_id": "species-4976",
+          "plant_name": "セイタカアワダチソウ",
+          "plant_family": "キク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904865",
+          "insect_id": "species-4976",
+          "plant_name": "ヘクソカズラ",
+          "plant_family": "アカネ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904866",
+          "insect_id": "species-4976",
+          "plant_name": "ヤマハギ",
+          "plant_family": "マメ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904867",
+          "insect_id": "species-4976",
+          "plant_name": "ハコネウツギ",
+          "plant_family": "スイカズラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904868",
+          "insect_id": "species-4976",
+          "plant_name": "クサギ",
+          "plant_family": "シソ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904869",
+          "insect_id": "species-4976",
+          "plant_name": "シャシャンボ",
+          "plant_family": "ツツジ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904870",
+          "insect_id": "species-4976",
+          "plant_name": "コバノミツバツツジ",
+          "plant_family": "ツツジ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904871",
+          "insect_id": "species-4976",
+          "plant_name": "オオムラサキ",
+          "plant_family": "ツツジ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904872",
+          "insect_id": "species-4976",
+          "plant_name": "アキグミ",
+          "plant_family": "グミ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904873",
+          "insect_id": "species-4976",
+          "plant_name": "ウンシュウミカン",
+          "plant_family": "ミカン科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904874",
+          "insect_id": "species-4976",
+          "plant_name": "トベラ",
+          "plant_family": "トベラ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-904875",
+          "insect_id": "species-4976",
+          "plant_name": "サザンカ",
+          "plant_family": "ツバキ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "花",
+          "life_stage": "成虫",
+          "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-913211",
+          "insect_id": "species-4976",
+          "plant_name": "ヤマモモ",
+          "plant_family": "ヤマモモ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "ga-tsushin-103-p37-miyata",
+          "notes": "ヤマモモ（Myrica rubra）を食草として確認"
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1002783",
+          "insect_id": "species-4976",
+          "note_type": "出現時期",
+          "content": "6～10月",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "188",
+          "year": ""
+        },
+        {
+          "record_id": "note-1003846",
+          "insect_id": "species-4976",
+          "note_type": "生態情報",
+          "content": "年2化と考えられる。",
+          "reference": "日本産蛾類標準図鑑2",
+          "page": "188",
+          "year": ""
+        },
+        {
+          "record_id": "note-sugi1987-p216-02",
+          "insect_id": "species-4976",
+          "note_type": "生態情報",
+          "content": "ヤマモモにつく幼虫は老熟すると赤褐色を帯び、かじり取った樹皮片で幹に細長い繭を作る。繭の内側に発音装置はない。",
+          "reference": "日本産蛾類生態図鑑 p. 216",
+          "page": "216",
+          "year": "1987"
+        }
+      ],
+      "reference": {
+        "url": "https://archive.org/download/biostor-60666/biostor-60666.pdf#page=4",
+        "sha256": "3c0078771f7c08cc2e8c28ce70fa175c5303172c81326069e690fe5faa8e53ff",
+        "directImage": "Moore 1881 p329 PDF4 Risoba prominens n.sp.; p328 genus Risoba n.g."
+      },
+      "sourcePin": "f1fc9aa30ca3ba1f6ba5df0f94164d8cf9f5f617 / SHA256 da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44",
+      "guards": "Exact current raw row, all linked records byte-preserved, no genus/rank/JP/date/other changes. No duplicate target accepted name globally. Prior staged anti-join D and route ownership required; preserve canonical scientific/Japanese/ID and legacy old formatted scientific route/search. No generic route alias.",
+      "route": {
+        "names": [
+          "Risoba prominens (Moore, 1881)"
+        ],
+        "metaSlug": "risoba-prominens",
+        "newSlug": "risoba-prominens-moore-1881"
+      },
+      "beforeRaw": "species-4976,Nolidae,コブガ科,Risobinae,リュウキュウキノカワガ亜科,,,Risoba,,prominens,,Moore,1881,リュウキュウキノカワガ,,,,\"Risoba prominens (Moore, 1881)\",,,\r\n",
+      "afterRaw": "species-4976,Nolidae,コブガ科,Risobinae,リュウキュウキノカワガ亜科,,,Risoba,,prominens,,Moore,1881,リュウキュウキノカワガ,,,,\"Risoba prominens Moore, 1881\",,,\r\n"
+    },
+    {
+      "id": "species-4978",
+      "before": {
+        "insect_id": "species-4978",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Risobinae",
+        "subfamily_jp": "リュウキュウキノカワガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Risoba",
+        "subgenus": "",
+        "species": "basalis",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1881",
+        "japanese_name": "ミナミキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Risoba basalis (Moore, 1881)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4978",
+        "family": "Nolidae",
+        "family_jp": "コブガ科",
+        "subfamily": "Risobinae",
+        "subfamily_jp": "リュウキュウキノカワガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Risoba",
+        "subgenus": "",
+        "species": "basalis",
+        "subspecies": "",
+        "author": "Moore",
+        "year": "1881",
+        "japanese_name": "ミナミキノカワガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Risoba basalis Moore, 1881",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "hostplants": [],
+      "general_notes": [],
+      "reference": {
+        "url": "https://archive.org/download/descriptionsofne00hewi/descriptionsofne00hewi.pdf#page=109",
+        "sha256": "591eadffed54e6bd7986b6fa4ee1d1bd461c8024f2df2c133dced38b6d2b42f0",
+        "directImage": "Moore Atkinson p91 PDF109 Risoba basalis n.sp.; current 1881/possible 1882 actual part date unresolved and NOT changed."
+      },
+      "sourcePin": "f1fc9aa30ca3ba1f6ba5df0f94164d8cf9f5f617 / SHA256 da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44",
+      "guards": "Exact current raw row, all linked records byte-preserved, no genus/rank/JP/date/other changes. No duplicate target accepted name globally. Prior staged anti-join D and route ownership required; preserve canonical scientific/Japanese/ID and legacy old formatted scientific route/search. No generic route alias.",
+      "route": {
+        "names": [
+          "Risoba basalis (Moore, 1881)"
+        ],
+        "metaSlug": "risoba-basalis",
+        "newSlug": "risoba-basalis-moore-1881"
+      },
+      "beforeRaw": "species-4978,Nolidae,コブガ科,Risobinae,リュウキュウキノカワガ亜科,,,Risoba,,basalis,,Moore,1881,ミナミキノカワガ,,,,\"Risoba basalis (Moore, 1881)\",,,\r\n",
+      "afterRaw": "species-4978,Nolidae,コブガ科,Risobinae,リュウキュウキノカワガ亜科,,,Risoba,,basalis,,Moore,1881,ミナミキノカワガ,,,,\"Risoba basalis Moore, 1881\",,,\r\n"
+    }
+  ],
+  "count": 10079,
+  "before_sha256": "340efa245ff95026e89663c28896d23073b21f219d6132eead878660c75ac015",
+  "after_sha256": "3f8e1c1caa62e80209dadb2b6fc2e9a9c5cdff0d726be438a5585d8e5c7587bd",
+  "route_before_sha256": "a97c401249e092a4d4b4687ed97f09b2e8cf0e98b7323e47348a2e0bc9d94458",
+  "route_after_sha256": "e78184d9e71e76e05526eb1334ec9aecfaf6bdd6fbf793743860ea9044cdaf0f",
+  "route_marker": "const previousTaxonRoutes = {\n",
+  "route_insert": "  // Source-verified original-genus parentheses corrections; previous formatted labels are technical route/search aliases, not synonyms.\n  \"species-4878\": { names: [\"Nola miyanoi (Sasaki, 2009)\"], metaSlug: \"nola-miyanoi\" },\n  \"species-4885\": { names: [\"Nola neglecta (Inoue, 1991)\"], metaSlug: \"nola-neglecta\" },\n  \"species-4889\": { names: [\"Nola funesta (Inoue, 1991)\"], metaSlug: \"nola-funesta\" },\n  \"species-4890\": { names: [\"Nola umetsui (Sasaki, 1993)\"], metaSlug: \"nola-umetsui\" },\n  \"species-4893\": { names: [\"Nola hiranoi (Inoue, 1991)\"], metaSlug: \"nola-hiranoi\" },\n  \"species-4935\": { names: [\"Selepa celtis (Moore, 1860)\"], metaSlug: \"selepa-celtis\" },\n  \"species-4974\": { names: [\"Blenina quinaria (Moore, 1882)\"], metaSlug: \"blenina-quinaria\" },\n  \"species-4976\": { names: [\"Risoba prominens (Moore, 1881)\"], metaSlug: \"risoba-prominens\" },\n  \"species-4978\": { names: [\"Risoba basalis (Moore, 1881)\"], metaSlug: \"risoba-basalis\" },\n",
+  "search_marker": "const sourceVerifiedFormerSearchIds = new Set([",
+  "search_replace": "const sourceVerifiedFormerSearchIds = new Set([\"species-4878\", \"species-4885\", \"species-4889\", \"species-4890\", \"species-4893\", \"species-4935\", \"species-4974\", \"species-4976\", \"species-4978\", ",
+  "protected_sha256": {
+    "normalized_data/hostplants.csv": "fbacaf00cb01b1d3f02d2ce78bace4db8cbbf4399e024b54dc9d96d0845e6c17",
+    "public/hostplants.csv": "fbacaf00cb01b1d3f02d2ce78bace4db8cbbf4399e024b54dc9d96d0845e6c17",
+    "normalized_data/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "public/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734"
+  }
+}

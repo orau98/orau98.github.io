@@ -188,6 +188,20 @@ export function checkSugi(write = false) {
       assert.deepEqual(actual, entry.after, row.source_id);
       assert.equal(entry.before.scientific_name, row.current_scientific_name, row.source_id);
       assert.equal(entry.after.scientific_name, approvedSuccessorNames[row.insect_id], row.source_id);
+    } else if (row.insect_id === 'species-4976') {
+      // Exact original-genus successor for the sealed p216-02 Sugi record.
+      const successorRaw = fs.readFileSync(new URL('../../data/source_audits/a-nolamoore9-sc-original-2026-12-25.json', import.meta.url));
+      assert.equal(sha(successorRaw), 'f0a43499307fc4301efe0f1477c5572459acb3bede3c25e4e65e1e06243463f2');
+      const entries = JSON.parse(successorRaw).changes.filter(c => c.id === row.insect_id);
+      assert.equal(entries.length, 1);
+      const [entry] = entries;
+      const { __recordIndex: _index, ...actual } = insect;
+      assert.equal(row.source_id, 'p216-02');
+      assert.deepEqual(actual, entry.after, row.source_id);
+      assert.deepEqual(Object.keys(entry.before).filter(k => entry.before[k] !== entry.after[k]), ['scientific_name']);
+      assert.equal(entry.before.scientific_name, row.current_scientific_name, row.source_id);
+      assert.equal(entry.before.scientific_name, 'Risoba prominens (Moore, 1881)', row.source_id);
+      assert.equal(entry.after.scientific_name, 'Risoba prominens Moore, 1881', row.source_id);
     } else if (row.insect_id === 'species-3468') {
       // Preserve the sealed 1987 transcription and require the entire later
       // independently verified neuter-agreement successor, not a loose alias.
