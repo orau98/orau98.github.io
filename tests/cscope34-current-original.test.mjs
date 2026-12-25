@@ -1,3 +1,4 @@
+import {projectSource7PriorRaw} from "./helpers/source7-production-successor.mjs";
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
@@ -7,9 +8,9 @@ import {cscope34 as f,projectCScope34PriorRaw,projectCScope34PriorMap} from './h
 import {kamikiriNoteHistory,aphidNoteHistory,kanagawaNoteHistory,assertSource6NotePopulation} from '../scripts/lib/decemberNoteHistory.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x.toString('utf8'))).map(({__recordIndex,...z})=>z);
 test('34 original-confirmed exact source qualifiers only; 9387 other notes and both CSV mirrors unchanged',()=>{
- const raw=read('normalized_data/general_notes.csv');assert.equal(raw,read('public/general_notes.csv'));
+ assert.equal(read('normalized_data/general_notes.csv'),read('public/general_notes.csv'));const raw=projectSource7PriorRaw(read('normalized_data/general_notes.csv'),'general_notes.csv');
  const protectedHashes={'normalized_data/insects.csv':'da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44','public/insects.csv':'da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44','normalized_data/hostplants.csv':'c94b37149dae2cfdfa25ef17b56fe5511f8ac4a1e752dadf2e348fbc24be64f0','public/hostplants.csv':'c94b37149dae2cfdfa25ef17b56fe5511f8ac4a1e752dadf2e348fbc24be64f0','normalized_data/plant_profiles.csv':'c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734','public/instagram_posts.json':'5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df'};
- for(const [path,hash] of Object.entries(protectedHashes))assert.equal(createHash('sha256').update(read(path)).digest('hex'),hash,path);
+ for(const [path,hash] of Object.entries(protectedHashes))assert.equal(createHash('sha256').update(path.endsWith('/hostplants.csv')?projectSource7PriorRaw(read(path),'hostplants.csv'):read(path)).digest('hex'),hash,path);
  const before=rows(projectCScope34PriorRaw(raw)),after=rows(raw),changes=new Map(f.changes.map(x=>[x.id,x]));
  assert.equal(before.length,9421);assert.equal(after.length,9421);assert.equal(changes.size,34);assert.deepEqual(after,before.map(x=>changes.get(x.record_id)?.after||x));
  assert.deepEqual(projectCScope34PriorMap(new Map(after.map(x=>[x.record_id,x]))),new Map(before.map(x=>[x.record_id,x])));

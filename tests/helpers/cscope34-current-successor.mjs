@@ -1,3 +1,4 @@
+import {projectSource7PriorRaw,projectSource7PriorMap} from "./source7-production-successor.mjs";
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -11,10 +12,10 @@ const source=Object.entries(cscope34.fixtures).flatMap(([name,digest])=>{const v
 assert.deepEqual(source,cscope34.changes);assert.equal(source.length,34);assert.equal(new Set(source.map(x=>x.id)).size,34);
 const rows=x=>toObjects(parseCsv(x.toString('utf8'))).map(({__recordIndex,...z})=>z);
 export function projectCScope34PriorMap(input){
- const m=new Map(input);for(const c of source){assert.deepEqual(m.get(c.id),c.after,c.id);m.set(c.id,{...c.before});}return m;
+ const m=projectSource7PriorMap(input);for(const c of source){assert.deepEqual(m.get(c.id),c.after,c.id);m.set(c.id,{...c.before});}return m;
 }
 export function projectCScope34PriorRaw(input){
- const text=Buffer.isBuffer(input)?input.toString('utf8'):input;assert.equal(sha(text),cscope34.after_sha256);
+ const text=projectSource7PriorRaw(input,'general_notes.csv');assert.equal(sha(text),cscope34.after_sha256);
  const list=rows(text),m=new Map(list.map(x=>[x.record_id,x]));assert.equal(m.size,list.length);assert.equal(m.size,cscope34.count);
  const expected=projectCScope34PriorMap(m);let raw=text;
  for(const c of source){assert.equal(raw.split(c.afterRaw).length,2,c.id);raw=raw.replace(c.afterRaw,c.beforeRaw);}
