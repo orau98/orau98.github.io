@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import test from 'node:test';
+import {createHash} from 'node:crypto';
+import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
+import {restorePriorOriginalValues,applyOriginalSuccessors} from '../scripts/lib/plantOriginalSuccessors20261223.mjs';
+import {projectSpelling2355ToPriorCsv} from './helpers/plantNonblank97History.mjs';
+const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const sha=s=>createHash('sha256').update(s).digest('hex');
+const f=JSON.parse(read('../data/source_audits/plant-profile-spelling2355-2026-12-24.json'));
+test('original Vol1 p577 corrects omitted l in Thladiantha genus and species only',()=>{
+ const raw=read('../normalized_data/plant_profiles.csv'),all=toObjects(parseCsv(raw)).map(({__recordIndex,...r})=>r);
+ assert.equal(all.length,4884);assert.equal(f.changes.length,1);
+ const [c]=f.changes;assert.equal(Object.keys(c.before).length,18);assert.equal(c.id,'plant-profile-002355');
+ assert.deepEqual(c.after,{...c.before,scientific_name:'Thladiantha dubia',genus_scientific:'Thladiantha'});
+ assert.equal(c.before.scientific_name,'Thadiantha dubia');assert.equal(c.before.genus_scientific,'Thadiantha');
+ assert.deepEqual(all.filter(r=>r.profile_id===c.id),[c.after]);
+ assert.equal(all.filter(r=>[r.scientific_name,r.genus_scientific].some(v=>v.includes('Thadiantha'))).length,0);
+ assert.equal(sha(raw),f.after_plant_sha256);
+ const prev=projectSpelling2355ToPriorCsv(raw);assert.equal(sha(prev),f.preceding_plant_sha256);assert.throws(()=>projectSpelling2355ToPriorCsv(prev));
+ for(const [k,v] of Object.entries(c.after))if(k!=='profile_id')assert.throws(()=>restorePriorOriginalValues([{...c.after,[k]:v+'tamper'}]));
+ const prior=restorePriorOriginalValues(all);applyOriginalSuccessors(prior);assert.deepEqual(prior,all);
+});
