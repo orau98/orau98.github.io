@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import test from 'node:test';
+import {createHash} from 'node:crypto';
+import Papa from 'papaparse';
+import {buildInsectPath} from '../src/utils/insectSlug.js';
+import {eleventh,projectEleventhPriorRaw} from './helpers/eleventh-author-parentheses-successor.mjs';
+const sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
+const rows=raw=>{const {data,errors}=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(errors,[]);return data;};
+test('Pyrausta tithonialis uses parentheses for the original authorship (ICZN 51.3)',()=>{
+ const raw=read('normalized_data/insects.csv');assert.deepEqual(raw,read('public/insects.csv'));assert.equal(sha(raw),eleventh.after_sha256);
+ const priorRaw=projectEleventhPriorRaw(raw,'insects',{strict:true});assert.equal(sha(priorRaw),eleventh.before_sha256);
+ const live=rows(raw),prior=rows(priorRaw);assert.equal(live.length,eleventh.row_count);assert.equal(prior.length,live.length);
+ const id=eleventh.before.insect_id;assert.deepEqual(live,prior.map(r=>r.insect_id===id?eleventh.after:r));assert.deepEqual(prior.find(r=>r.insect_id===id),eleventh.before);
+ assert.deepEqual(Object.keys(eleventh.before).filter(k=>eleventh.before[k]!==eleventh.after[k]),eleventh.changed_fields);
+ assert.equal(live.filter(r=>r.genus==='Pyrausta'&&r.species==='tithonialis').length,1);assert.equal(live.filter(r=>r.japanese_name===eleventh.after.japanese_name).length,1);
+ for(const path of ['normalized_data/hostplants.csv','normalized_data/general_notes.csv'])assert(!rows(read(path)).some(r=>r.insect_id===id));
+ const toRoute=r=>({id:r.insect_id,type:'moth',name:r.japanese_name,scientificName:r.scientific_name,genus:r.genus,species:r.species});
+ for(const locale of ['ja','en'])assert.equal(buildInsectPath(toRoute(eleventh.before),locale),buildInsectPath(toRoute(eleventh.after),locale));
+ assert.throws(()=>projectEleventhPriorRaw(priorRaw,'insects',{strict:true}));assert.throws(()=>projectEleventhPriorRaw(Buffer.concat([raw,Buffer.from('\n')]),'insects',{strict:true}));
+});
