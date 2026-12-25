@@ -1,3 +1,4 @@
+import {projectFourteenthPriorRaw,projectFourteenthPriorBibliography} from './helpers/fourteenth-hhb17-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -9,7 +10,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=raw=>toObjects(parseCsv(raw)).map(({__recordIndex,...r})=>r);
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('three corrected provenance rows preserve exact insect–plant associations, validated captive role and independent handbook record',()=>{
- const current=read('normalized_data/hostplants.csv');assert.equal(current,read('public/hostplants.csv'));
+ const latest=read('normalized_data/hostplants.csv');assert.equal(latest,read('public/hostplants.csv'));const current=projectFourteenthPriorRaw(latest,'hostplants');
  assert.equal(shaNinth(current),ninth.after_sha256);
  const raw=projectNinthPriorRaw(current,'hostplants',{strict:true});assert.equal(shaNinth(raw),ninth.before_sha256);
  const prior=rows(raw),actual=rows(current);assert.equal(prior.length,ninth.row_count);assert.equal(actual.length,prior.length);
@@ -35,7 +36,7 @@ test('three corrected provenance rows preserve exact insect–plant associations
 });
 test('new precise source entries restore the exact prior bibliography without changing other links',()=>{
  for(const [path,f] of Object.entries(ninth.bibliography)){
-  const raw=read(path);assert.equal(shaNinth(raw),f.after_sha256);
+  const raw=projectFourteenthPriorBibliography(path,read(path));assert.equal(shaNinth(raw),f.after_sha256);
   const prior=projectNinthPriorBibliography(path,raw,{strict:true});assert.equal(shaNinth(prior),f.before_sha256);
   assert.throws(()=>projectNinthPriorBibliography(path,prior,{strict:true}));
   assert.throws(()=>projectNinthPriorBibliography(path,raw+'\n',{strict:true}));
