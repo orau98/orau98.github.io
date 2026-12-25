@@ -1,3 +1,4 @@
+import {projectSeventhHistoricRead} from './helpers/seventh-six-source-successor.mjs';
 import {projectElevenMothNomenclaturePriorCsv} from './helpers/eleven-moth-nomenclature-successor.mjs';
 import {projectHistoricalInstagramRead} from './helpers/instagram-refresh-successor.mjs';
 import {projectEightPriorRaw,projectEightPriorBib} from './helpers/eight-hosts-primary-successor.mjs';
@@ -10,7 +11,7 @@ import {getSourceLink,getReferenceMeta,getCompactReferenceMeta} from '../src/uti
 import {buildHostPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
 import {myrica6024 as f,projectMyricaPriorRaw,projectMyricaPriorHostRows} from './helpers/jhj154-myrica-gale-successor.mjs';
 const read=p=>{
- const raw=projectHistoricalInstagramRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+ const raw=projectHistoricalInstagramRead(p,projectSeventhHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')));
  return ['normalized_data/insects.csv','public/insects.csv'].includes(p)?projectElevenMothNomenclaturePriorCsv(raw):raw;
 };
 const sha=x=>createHash('sha256').update(x).digest('hex');
