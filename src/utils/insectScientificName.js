@@ -207,9 +207,11 @@ export const getLegacyInsectRoute = (id) => LEGACY_ROUTES[id] || '';
 // Explicit ownership preserves this published nominal-species route when the
 // independently verified subspecies Japanese name becomes identical. This
 // is route history only; neither record is a synonym or merged taxon.
-export const getReservedInsectRouteOwner = (type,name) =>
-  (!type || type === 'moth') && String(name || '').trim().normalize('NFC') === 'キイロフチグロノメイガ'
-    ? 'species-3142' : '';
+export const getReservedInsectRouteOwner = (type,name) => {
+  const key = String(name || '').trim().normalize('NFC');
+  if ((!type || type === 'butterfly') && key === 'ミヤマチャバネセセリ') return 'species-20434';
+  return (!type || type === 'moth') && key === 'キイロフチグロノメイガ' ? 'species-3142' : '';
+};
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {

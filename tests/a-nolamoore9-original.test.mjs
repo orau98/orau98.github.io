@@ -1,3 +1,4 @@
+import {projectButterflyJPRoutePrior} from './helpers/a-butterfly-jp-route-successor.mjs';
 import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
@@ -12,6 +13,6 @@ test('nine original-genus parentheses corrections only, every other taxon and al
  assert.equal(f.changes.reduce((n,z)=>n+z.hostplants.length,0),20);assert.equal(f.changes.reduce((n,z)=>n+z.general_notes.length,0),11);for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
 });
 test('nine exact old formatted scientific labels and existing metadata routes preserved as technical compatibility, not new synonyms',()=>{
- const raw=read('src/utils/insectScientificName.js');assert.equal(sha(raw),f.route_after_sha256);assert.equal(sha(projectANolaMoore9PriorRoutes(raw)),f.route_before_sha256);
+ const raw=projectButterflyJPRoutePrior(read('src/utils/insectScientificName.js'));assert.equal(sha(raw),f.route_after_sha256);assert.equal(sha(projectANolaMoore9PriorRoutes(raw)),f.route_before_sha256);
  for(const z of f.changes){assert.equal(getPreviousInsectMetaSlug(z.id),z.route.metaSlug);assert.deepEqual(getPreviousInsectRouteNames(z.id),z.route.names);assert.deepEqual(getVerifiedFormerTaxonSearchAliases(z.id),z.route.names);for(const n of z.route.names){assert.equal(getInsectIdByPreviousRouteName(n),z.id);assert(!z.after.synonyms.includes(n));}}
 });

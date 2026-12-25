@@ -1,0 +1,819 @@
+{
+  "parent_commit": "1a0c477ab7e64d88f1278e6a345e93873ac8bef3",
+  "parent_tree": "899c4c169c7a252f7dabf390b7ab12efb74487d0",
+  "route_before_sha256": "e78184d9e71e76e05526eb1334ec9aecfaf6bdd6fbf793743860ea9044cdaf0f",
+  "route_after_sha256": "996186d9a718c06945d148b2488b26d098641baeb620ec6817d6bb27b3ddbf26",
+  "route_before": "export const getReservedInsectRouteOwner = (type,name) =>\n  (!type || type === 'moth') && String(name || '').trim().normalize('NFC') === 'キイロフチグロノメイガ'\n    ? 'species-3142' : '';",
+  "route_after": "export const getReservedInsectRouteOwner = (type,name) => {\n  const key = String(name || '').trim().normalize('NFC');\n  if ((!type || type === 'butterfly') && key === 'ミヤマチャバネセセリ') return 'species-20434';\n  return (!type || type === 'moth') && key === 'キイロフチグロノメイガ' ? 'species-3142' : '';\n};",
+  "priority": {
+    "shared_japanese_name": "ミヤマチャバネセセリ",
+    "before_owner": "species-20430",
+    "after_owner": "species-20434",
+    "source": {
+      "bibliography": "白水隆 (2006) 日本産蝶類標準図鑑. 学習研究社.",
+      "published_bibliography_url": "https://ci.nii.ac.jp/ncid/BA78166082",
+      "printed_page": 321,
+      "heading": "Pelopidas jansonis (Butler, 1878)",
+      "public_source_account": "BTG-0268",
+      "japan_vouchers": [
+        "MCZ:Ent:209833 Yokohama",
+        "KATM-Rh-066-43 Nerima 1938"
+      ],
+      "independent_actual_visual": true
+    }
+  },
+  "pairs": [
+    {
+      "correct_owner": "species-20373",
+      "other": "species-20374",
+      "japanese_name": "ツマジロウラジャノメ",
+      "insects": [
+        {
+          "insect_id": "species-20373",
+          "family": "Nymphalidae",
+          "family_jp": "タテハチョウ科",
+          "subfamily": "Satyrinae",
+          "subfamily_jp": "ジャノメチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Lasiommata",
+          "subgenus": "",
+          "species": "deidamia",
+          "subspecies": "",
+          "author": "Eversmann",
+          "year": "1851",
+          "japanese_name": "ツマジロウラジャノメ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Lasiommata deidamia Eversmann, 1851",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        {
+          "insect_id": "species-20374",
+          "family": "Nymphalidae",
+          "family_jp": "タテハチョウ科",
+          "subfamily": "Satyrinae",
+          "subfamily_jp": "ジャノメチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Lasiommata",
+          "subgenus": "",
+          "species": "epimenides",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "ツマジロウラジャノメ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Lasiommata epimenides",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "hostplants": [
+        {
+          "record_id": "hostplant-006196",
+          "insect_id": "species-20373",
+          "plant_name": "チヂミザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006197",
+          "insect_id": "species-20373",
+          "plant_name": "ノガリヤス",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006198",
+          "insect_id": "species-20374",
+          "plant_name": "チヂミザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006199",
+          "insect_id": "species-20373",
+          "plant_name": "イワノガリヤス",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006200",
+          "insect_id": "species-20373",
+          "plant_name": "ヒメノガリヤス",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-034",
+          "insect_id": "species-20373",
+          "plant_name": "タカネノガリヤス",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "食草として記載 / 観察方法・部位の詳細は原典に明記なし（白水2006 p.263）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-036",
+          "insect_id": "species-20373",
+          "plant_name": "ヤマカモジグサ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "食草として記載 / 観察方法・部位の詳細は原典に明記なし（白水2006 p.263）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-037",
+          "insect_id": "species-20373",
+          "plant_name": "アオカモジグサ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "食草として記載 / 観察方法・部位の詳細は原典に明記なし（白水2006 p.263）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-039",
+          "insect_id": "species-20373",
+          "plant_name": "コメガヤ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "食草として記載 / 観察方法・部位の詳細は原典に明記なし（白水2006 p.263）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-040",
+          "insect_id": "species-20373",
+          "plant_name": "アポイタヌキラン",
+          "plant_family": "カヤツリグサ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "食草として記載 / 観察方法・部位の詳細は原典に明記なし（白水2006 p.263）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-043",
+          "insect_id": "species-20373",
+          "plant_name": "ヒメカンスゲ",
+          "plant_family": "カヤツリグサ科",
+          "observation_type": "飼育",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "代用食として飼育可能 / 枯れないため室内で一年中飼育可能とされる（白水2006 p.263）"
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1005004",
+          "insect_id": "species-20374",
+          "note_type": "出現時期",
+          "content": "7～8月",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "133",
+          "year": ""
+        }
+      ]
+    },
+    {
+      "correct_owner": "species-20382",
+      "other": "species-20383",
+      "japanese_name": "クロヒカゲモドキ",
+      "insects": [
+        {
+          "insect_id": "species-20382",
+          "family": "Nymphalidae",
+          "family_jp": "タテハチョウ科",
+          "subfamily": "Satyrinae",
+          "subfamily_jp": "ジャノメチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Lethe",
+          "subgenus": "",
+          "species": "marginalis",
+          "subspecies": "",
+          "author": "Motschulsky",
+          "year": "1861",
+          "japanese_name": "クロヒカゲモドキ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Lethe marginalis Motschulsky, 1861",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        {
+          "insect_id": "species-20383",
+          "family": "Nymphalidae",
+          "family_jp": "タテハチョウ科",
+          "subfamily": "Satyrinae",
+          "subfamily_jp": "ジャノメチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Lethe",
+          "subgenus": "",
+          "species": "kansa",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "クロヒカゲモドキ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Lethe kansa",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "hostplants": [
+        {
+          "record_id": "hostplant-006225",
+          "insect_id": "species-20382",
+          "plant_name": "アズマザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006226",
+          "insect_id": "species-20382",
+          "plant_name": "ミヤコザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006227",
+          "insect_id": "species-20383",
+          "plant_name": "ミヤコザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006228",
+          "insect_id": "species-20383",
+          "plant_name": "アズマザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006229",
+          "insect_id": "species-20383",
+          "plant_name": "チマキザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-122",
+          "insect_id": "species-20382",
+          "plant_name": "ミヤマザサ",
+          "plant_family": "イネ科",
+          "observation_type": "飼育",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "飼育時に与えると食べる（白水2006 p.275）"
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1005010",
+          "insect_id": "species-20383",
+          "note_type": "出現時期",
+          "content": "7月上旬、6月下旬、7月",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "139",
+          "year": ""
+        }
+      ]
+    },
+    {
+      "correct_owner": "species-20397",
+      "other": "species-20398",
+      "japanese_name": "ツマムラサキマダラ",
+      "insects": [
+        {
+          "insect_id": "species-20397",
+          "family": "Nymphalidae",
+          "family_jp": "タテハチョウ科",
+          "subfamily": "Danainae",
+          "subfamily_jp": "マダラチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Euploea",
+          "subgenus": "",
+          "species": "mulciber",
+          "subspecies": "",
+          "author": "Cramer",
+          "year": "1777",
+          "japanese_name": "ツマムラサキマダラ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Euploea mulciber Cramer, 1777",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        {
+          "insect_id": "species-20398",
+          "family": "Nymphalidae",
+          "family_jp": "タテハチョウ科",
+          "subfamily": "Danainae",
+          "subfamily_jp": "マダラチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Euploea",
+          "subgenus": "",
+          "species": "tulliolus",
+          "subspecies": "",
+          "author": "Fabricius",
+          "year": "1793",
+          "japanese_name": "ツマムラサキマダラ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Euploea tulliolus Fabricius, 1793",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "hostplants": [
+        {
+          "record_id": "hostplant-006264",
+          "insect_id": "species-20397",
+          "plant_name": "オオバイヌビワ",
+          "plant_family": "クワ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006265",
+          "insect_id": "species-20397",
+          "plant_name": "ホソバイヌビワ",
+          "plant_family": "クワ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006266",
+          "insect_id": "species-20397",
+          "plant_name": "ホウライカガミ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006267",
+          "insect_id": "species-20397",
+          "plant_name": "ガジュマル",
+          "plant_family": "クワ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-126",
+          "insect_id": "species-20397",
+          "plant_name": "サカキカズラ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "国内の食草として記載 / 観察条件・部位は原典に明記なし（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-128",
+          "insect_id": "species-20397",
+          "plant_name": "キョウチクトウ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "日本で食草として記載され、昆虫園内で産卵し幼虫が成育することも観察された（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-132",
+          "insect_id": "species-20397",
+          "plant_name": "ギランイヌビワ",
+          "plant_family": "クワ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "国内の食草として記載 / 観察条件・部位は原典に明記なし（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-135",
+          "insect_id": "species-20397",
+          "plant_name": "イタビカズラ",
+          "plant_family": "クワ科",
+          "observation_type": "飼育",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "昆虫園内で産卵し幼虫が成育することが観察された（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-136",
+          "insect_id": "species-20397",
+          "plant_name": "オオイタビ",
+          "plant_family": "クワ科",
+          "observation_type": "飼育",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "昆虫園内で産卵し幼虫が成育することが観察された（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-139",
+          "insect_id": "species-20397",
+          "plant_name": "アコウ",
+          "plant_family": "クワ科",
+          "observation_type": "飼育",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "幼虫に与えると成育する（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-127",
+          "insect_id": "species-20397",
+          "plant_name": "オキナワテイカカズラ",
+          "plant_family": "キョウチクトウ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "原典のリュウキュウテイカカズラ（オキナワテイカカズラ）は日本で食草として記録 / 沖縄島で卵・幼虫発見（白水2006 p.289）"
+        },
+        {
+          "record_id": "host-shirouzu-atlas-20261223-130",
+          "insect_id": "species-20397",
+          "plant_name": "ベンジャミン",
+          "plant_family": "クワ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "国内で記録された食草 / 幼虫に与えると成育する / 原典別名シダレガジュマル（白水2006 p.289）"
+        }
+      ],
+      "general_notes": []
+    },
+    {
+      "correct_owner": "species-20419",
+      "other": "species-20420",
+      "japanese_name": "ヒメキマダラセセリ",
+      "insects": [
+        {
+          "insect_id": "species-20419",
+          "family": "Hesperiidae",
+          "family_jp": "セセリチョウ科",
+          "subfamily": "Hesperiinae",
+          "subfamily_jp": "セセリチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Ochlodes",
+          "subgenus": "",
+          "species": "ochraceus",
+          "subspecies": "",
+          "author": "Bremer",
+          "year": "1861",
+          "japanese_name": "ヒメキマダラセセリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Ochlodes ochraceus Bremer, 1861",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        {
+          "insect_id": "species-20420",
+          "family": "Hesperiidae",
+          "family_jp": "セセリチョウ科",
+          "subfamily": "Hesperiinae",
+          "subfamily_jp": "セセリチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Ochlodes",
+          "subgenus": "",
+          "species": "sylvanus",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "ヒメキマダラセセリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Ochlodes sylvanus",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "hostplants": [
+        {
+          "record_id": "hostplant-006312",
+          "insect_id": "species-20419",
+          "plant_name": "チヂミザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006313",
+          "insect_id": "species-20419",
+          "plant_name": "ヌカキビ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006314",
+          "insect_id": "species-20419",
+          "plant_name": "アズマネザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006315",
+          "insect_id": "species-20420",
+          "plant_name": "チヂミザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006316",
+          "insect_id": "species-20420",
+          "plant_name": "チゴザサ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-006317",
+          "insect_id": "species-20420",
+          "plant_name": "スズメガヤ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1005022",
+          "insect_id": "species-20419",
+          "note_type": "出現時期",
+          "content": "寒冷地では6〜8月の年1回。暖地では5〜6月に春型、8〜9月に夏型が現れる。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "312",
+          "year": ""
+        },
+        {
+          "record_id": "note-1005132",
+          "insect_id": "species-20420",
+          "note_type": "出現時期",
+          "content": "6～8月、5～6月、8～9月",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "158",
+          "year": ""
+        }
+      ]
+    },
+    {
+      "correct_owner": "species-20434",
+      "other": "species-20430",
+      "japanese_name": "ミヤマチャバネセセリ",
+      "insects": [
+        {
+          "insect_id": "species-20434",
+          "family": "Hesperiidae",
+          "family_jp": "セセリチョウ科",
+          "subfamily": "Hesperiinae",
+          "subfamily_jp": "セセリチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Pelopidas",
+          "subgenus": "",
+          "species": "jansonis",
+          "subspecies": "",
+          "author": "(Butler)",
+          "year": "1878",
+          "japanese_name": "ミヤマチャバネセセリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Pelopidas jansonis (Butler, 1878)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        {
+          "insect_id": "species-20430",
+          "family": "Hesperiidae",
+          "family_jp": "セセリチョウ科",
+          "subfamily": "Hesperiinae",
+          "subfamily_jp": "セセリチョウ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Polytremis",
+          "subgenus": "",
+          "species": "mori",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "ミヤマチャバネセセリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Polytremis mori",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        }
+      ],
+      "hostplants": [
+        {
+          "record_id": "hostplant-006365",
+          "insect_id": "species-20434",
+          "plant_name": "ススキ",
+          "plant_family": "イネ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-btg-full-audit-20260712-0013",
+          "insect_id": "species-20434",
+          "plant_name": "オオアブラススキ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-btg-full-audit-20260712-0014",
+          "insect_id": "species-20434",
+          "plant_name": "チガヤ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-btg-full-audit-20260712-0015",
+          "insect_id": "species-20434",
+          "plant_name": "アシ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": "原文：アシ（ヨシ）"
+        },
+        {
+          "record_id": "hostplant-btg-full-audit-20260712-0016",
+          "insect_id": "species-20434",
+          "plant_name": "ヒメノガリヤス",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        },
+        {
+          "record_id": "hostplant-btg-full-audit-20260712-0017",
+          "insect_id": "species-20434",
+          "plant_name": "トダシバ",
+          "plant_family": "イネ科",
+          "observation_type": "文献",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "日本産蝶類標準図鑑",
+          "notes": ""
+        }
+      ],
+      "general_notes": [
+        {
+          "record_id": "note-1005174",
+          "insect_id": "species-20434",
+          "note_type": "出現時期",
+          "content": "年2回発生するのが普通で、第1化は4～6月（九州南部付近の暖地では3月下旬から発生する場合もある）、第2化は7～8月に出現する。飼育下では秋季に第3化を生ずることがある。分布北限の青森県でも年2回の発生が認められ、第1化は5月に発生する。",
+          "reference": "日本産蝶類標準図鑑",
+          "page": "321",
+          "year": ""
+        }
+      ]
+    }
+  ],
+  "protected_sha256": {
+    "normalized_data/insects.csv": "ba7fbebb0aad7708895dccb12a9af614b82de883557da552c7debeeaa7cd3d17",
+    "public/insects.csv": "ba7fbebb0aad7708895dccb12a9af614b82de883557da552c7debeeaa7cd3d17",
+    "normalized_data/hostplants.csv": "fbacaf00cb01b1d3f02d2ce78bace4db8cbbf4399e024b54dc9d96d0845e6c17",
+    "public/hostplants.csv": "fbacaf00cb01b1d3f02d2ce78bace4db8cbbf4399e024b54dc9d96d0845e6c17",
+    "normalized_data/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "public/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "data/source_audits/japanese-butterfly-guide-all-accounts-2026-07-12.csv": "221982217ff46d8198621578585614618acc6caef5abfc4d74346c56e1641b47",
+    "data/source_audits/a-butterfly4-struct-original-2026-12-25.json": "4ca340c5e367db8ce552cd762faf6e1a3c3f319fc5ad0a26bec7680b3a94a4ee",
+    "data/source_audits/a-butterfly3-struct-original-2026-12-25.json": "f4b78092f1463a745f8d9c0a2265a57ab01c5ceab0f67ed68c597359b68cb9fd"
+  }
+}

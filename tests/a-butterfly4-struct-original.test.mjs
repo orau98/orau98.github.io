@@ -1,3 +1,4 @@
+import {projectButterflyJPRoutePrior} from './helpers/a-butterfly-jp-route-successor.mjs';
 import {projectButterfly3PriorCsv} from './helpers/a-butterfly3-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
@@ -11,7 +12,7 @@ test('four previously omitted White guide taxa append only fresh IDs; all histor
  assert.deepEqual(live,[...prior,...f.changes.map(z=>z.after)]);assert.deepEqual(f.changes.map(z=>z.id),['species-23306','species-23307','species-23308','species-23309']);
  const hosts=rows(read('normalized_data/hostplants.csv')),notes=rows(read('normalized_data/general_notes.csv')),parsed=parseCsv(raw);
  for(const z of f.changes){assert.equal(Object.keys(z.after).length,21);assert.equal(live.filter(x=>x.japanese_name===z.after.japanese_name).length,1);assert.equal(live.filter(x=>x.scientific_name===z.after.scientific_name).length,1);assert.deepEqual(hosts.filter(x=>x.insect_id===z.id),[]);assert.deepEqual(notes.filter(x=>x.insect_id===z.id),[]);assert.equal(z.after.synonyms,'');assert.equal(z.after.notes,'');assert.equal(z.after.alternative_name,'');const rr=toObjects(parsed).find(x=>x.insect_id===z.id);for(const [k,v] of Object.entries(z.after))assert.throws(()=>projectButterfly4PriorCsv(applyEdits(raw,parsed.records,[{recordIndex:rr.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));}
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(p==='src/utils/insectScientificName.js'?projectButterflyJPRoutePrior(read(p)):read(p)),h,p);
 });
 test('all four fresh butterfly Japanese and stable ID routes are distinct from all historical taxa',()=>{
  const insects=rows(read('normalized_data/insects.csv'));
