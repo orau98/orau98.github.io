@@ -1,3 +1,4 @@
+import {projectHistoricalInstagramRead} from './helpers/instagram-refresh-successor.mjs';
 import {projectEightPriorBib} from './helpers/eight-hosts-primary-successor.mjs';
 import {projectMyricaPriorRaw} from './helpers/jhj154-myrica-gale-successor.mjs';
 import assert from 'node:assert/strict';
@@ -9,7 +10,7 @@ import {getSourceLink,getReferenceMeta,getCompactReferenceMeta} from '../src/uti
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {buildHostPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
 import {tamadera21795 as f,projectTamaderaPriorRaw,projectTamaderaPriorHostRows,projectTamaderaPriorNoteMap,projectTamaderaPriorBib} from './helpers/tamadera2025-21795-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>projectHistoricalInstagramRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const records=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 test('exact historical host archive and corrected note, no unrelated raw mutation',()=>{

@@ -1,3 +1,4 @@
+import {projectHistoricalInstagramRead} from './instagram-refresh-successor.mjs';
 import {projectEightPriorBib} from './eight-hosts-primary-successor.mjs';
 import {projectMyricaPriorRaw,projectMyricaPriorHostRows} from './jhj154-myrica-gale-successor.mjs';
 import fs from 'node:fs';
@@ -47,6 +48,6 @@ export function projectTamaderaHistoricRead(path,input){
  if(/(^|\/)hostplants\.csv$/.test(path))out=projectTamaderaPriorRaw(input,'hostplants.csv');
  else if(/(^|\/)general_notes\.csv$/.test(path))out=projectTamaderaPriorRaw(input,'general_notes.csv');
  else if(/(^|\/)bibliographySupplement\.js$/.test(path))out=projectTamaderaPriorBib(input);
- else return input;
+ else return projectHistoricalInstagramRead(path,input);
  return Buffer.isBuffer(input)?Buffer.from(out):out;
 }

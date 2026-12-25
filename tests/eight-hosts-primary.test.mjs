@@ -1,3 +1,4 @@
+import {projectHistoricalInstagramRead} from './helpers/instagram-refresh-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -8,7 +9,7 @@ import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {buildHostPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLiteBuilders.mjs';
 import {eightHosts as f,projectEightPriorRaw,projectEightPriorHostRows,projectEightPriorBib} from './helpers/eight-hosts-primary-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>projectHistoricalInstagramRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const records=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 const pairs=new Set(f.records.map(r=>r.insect_id+'\0'+r.plant_name));
