@@ -212,7 +212,7 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.equal(tamaderaEarlier.before.observation_type,'');
   assert.deepEqual(tamaderaEarlier.after,tamaderaHost.before);
   assert.ok(!records.has(tamaderaHost.before.record_id)&&!byId.has(tamaderaHost.before.record_id)&&!corrected.has(tamaderaHost.before.record_id));
-  const {__recordIndex:tamaderaIndex,...tamaderaLive}=hosts.find(r=>r.record_id===tamaderaHost.after.record_id);
+  const {__recordIndex:_tamaderaIndex,...tamaderaLive}=hosts.find(r=>r.record_id===tamaderaHost.after.record_id);
   assert.deepEqual(tamaderaLive,tamaderaHost.after);
   assert.ok(records.has(tamaderaHost.after.record_id));
   const supersededHistoricCorrectionCount=1;
