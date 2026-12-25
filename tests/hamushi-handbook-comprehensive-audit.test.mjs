@@ -1,3 +1,4 @@
+import {projectFourteenthPriorRaw} from './helpers/fourteenth-hhb17-successor.mjs';
 import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -60,6 +61,9 @@ function makePendingFixture() {
       path.join(normalizedDir, fileName),
     );
   }
+  // Reconstruct the exact pre-HHB17 source snapshot before replaying July migrations.
+  const hostFile = path.join(normalizedDir, 'hostplants.csv');
+  fs.writeFileSync(hostFile, projectFourteenthPriorRaw(fs.readFileSync(hostFile),'hostplants',{strict:true}));
   // The July actions did not address the unresolved provenance rows.
   // Restore the authenticated predecessor for the historical 249-note count.
   const file = path.join(normalizedDir, 'general_notes.csv');

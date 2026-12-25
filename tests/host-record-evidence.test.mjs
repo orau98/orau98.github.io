@@ -1,3 +1,4 @@
+import {hhb17,projectFourteenthPriorRaw} from './helpers/fourteenth-hhb17-successor.mjs';
 import {myrica6024} from './helpers/jhj154-myrica-gale-successor.mjs';
 import {tamadera21795} from './helpers/tamadera2025-21795-successor.mjs';
 import {projectJhj40Predecessor,jhj40Fixture} from './helpers/jhj40-successor.mjs';
@@ -224,7 +225,30 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.deepEqual(tamaderaLive,tamaderaHost.after);
   assert.ok(records.has(tamaderaHost.after.record_id));
   const supersededHistoricCorrectionCount=1;
-  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction`);
+  // The HHB17 correction is source-specific: two formerly unknown classes now
+  // have literal literature evidence, and two formerly unknown records were
+  // archived because their cited source did not support the attribution.
+  // Verify the exact authenticated predecessor, not a relaxed coverage floor.
+  const hhbPriorRaw=projectFourteenthPriorRaw(fs.readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url)), 'hostplants', {strict:true});
+  const hhbPrior=Papa.parse(hhbPriorRaw.toString('utf8'),{header:true,skipEmptyLines:true});
+  assert.deepEqual(hhbPrior.errors,[]);
+  const hhbPriorMap=new Map(hhbPrior.data.map(r=>[r.record_id,r]));
+  const hhbPriorModel=convertNormalizedDataToStandardFormat(readCsv('../normalized_data/insects.csv'),hhbPrior.data,[]);
+  const hhbPriorDisplay=new Set(Object.values(hhbPriorModel).flat().flatMap(i=>i.hostPlantsDetailed||[]).map(r=>r.recordId));
+  const hhbExplicit=new Set(),hhbArchived=new Set();
+  for(const c of hhb17.rows){
+    assert.deepEqual(hhbPriorMap.get(c.id),c.before,c.id);
+    if(c.after===null){assert.ok(!currentRows.has(c.id)&&!records.has(c.id),c.id);}
+    else {assert.deepEqual(currentRows.get(c.id),c.after,c.id);assert.ok(records.has(c.id),c.id);}
+    if(c.before.observation_type!=='')continue;
+    assert.ok(hhbPriorDisplay.has(c.id)&&!corrected.has(c.id),c.id);
+    if(c.after===null)hhbArchived.add(c.id);
+    else {assert.equal(c.after.observation_type,'文献',c.id);hhbExplicit.add(c.id);}
+  }
+  assert.deepEqual(hhbExplicit,new Set(['hostplant-007267','hostplant-007268']));
+  assert.deepEqual(hhbArchived,new Set(['hostplant-007277','hostplant-007278']));
+  const hhbHistoricalCoverage=hhbExplicit.size+hhbArchived.size;
+  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount + hhbHistoricalCoverage > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction + ${hhbHistoricalCoverage} exact HHB17 historical observations`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');
