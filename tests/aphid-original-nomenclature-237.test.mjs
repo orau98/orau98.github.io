@@ -1,3 +1,4 @@
+import {projectAStruct4PriorCsv,aStruct4Fixture} from './helpers/a-struct4-successor.mjs';
 import {projectAphidAuthor6Successor} from './helpers/aphid-author6-successor.mjs';
 import {projectAphidAuthor31Successor} from './helpers/aphid-author31-successor.mjs';
 import {projectOriginalAuthorSuccessor} from './helpers/original-author-successor.mjs';
@@ -9,7 +10,7 @@ import {aphidExact,aphidLedger,exactAphidRow,p0AphidSuccessors,additionalAphidSu
 const load=relative=>fs.readFileSync(new URL(relative,import.meta.url),'utf8');
 const normalized=load('../normalized_data/insects.csv');
 const publicCopy=load('../public/insects.csv');
-const rows=toObjects(parseCsv(normalized));
+const rows=toObjects(parseCsv(projectAStruct4PriorCsv(normalized)));
 const byId=new Map(rows.map(x=>[x.insect_id,x]));
 test('237 aphid original-image nomenclature corrections hold in both mirrors and preserve the complete taxon ID set',()=>{
  assert.equal(normalized,publicCopy);
@@ -46,7 +47,11 @@ test('historical Japanese and English aphid routes are preserved without changin
  const old=convertNormalizedDataToStandardFormat(rows.map(x=>aphidExact.get(x.insect_id)?.before||x),[],[]).aphids;
  const current=convertNormalizedDataToStandardFormat(rows,[],[]).aphids;
  const afterById=new Map(current.map(x=>[x.id,x]));
- const meta=x=>previousInsectMetaSlugs[x.id]||slugifyScientificLabel(x.scientificName);
+ const successor=aStruct4Fixture.changes.find(x=>x.id==='species-21371');
+ assert.equal(getPreviousInsectMetaSlug(successor.id),successor.route.metaSlug);
+ assert.equal(previousInsectMetaSlugs[successor.id],undefined);
+ const historicalMetaSlugs={...previousInsectMetaSlugs,[successor.id]:successor.route.metaSlug};
+ const meta=x=>historicalMetaSlugs[x.id]||slugifyScientificLabel(x.scientificName);
  const oldChangedRoutes=[],oldChangedMeta=[];
  for(const before of old){
   const after=afterById.get(before.id);

@@ -1,0 +1,460 @@
+{
+  "base": "c5f65757ba710743fc17cbbabd73e4626865c3c0",
+  "count": 10079,
+  "before_sha256": "1f1106083ea880c0cef257b3434cc466fe825acd74c0e313cf7fbdf6c13e241f",
+  "after_sha256": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+  "protected_sha256": {
+    "normalized_data/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "normalized_data/general_notes.csv": "b5826f1ddab4732863e782eff2981fe83d1db753fb9c0a5ff19d984cdebe2028",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "public/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "public/general_notes.csv": "b5826f1ddab4732863e782eff2981fe83d1db753fb9c0a5ff19d984cdebe2028"
+  },
+  "changes": [
+    {
+      "id": "species-1973",
+      "type": "moth",
+      "before": {
+        "insect_id": "species-1973",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Eucosmini",
+        "tribe_jp": "モグリヒメハマキガ族",
+        "genus": "Epinotia",
+        "subgenus": "",
+        "species": "chalsiphalla",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "アカガネヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Epinotia chalsiphalla",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-1973",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Olethreutini",
+        "tribe_jp": "ヒメハマキガ族",
+        "genus": "Pseudohedya",
+        "subgenus": "",
+        "species": "rubellana",
+        "subspecies": "",
+        "author": "Nasu",
+        "year": "2012",
+        "japanese_name": "アカガネヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pseudohedya rubellana Nasu, 2012",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-1973,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,chalsiphalla,,,,アカガネヒメハマキ,,,,Epinotia chalsiphalla,,,\r\n",
+      "afterRaw": "species-1973,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Pseudohedya,,rubellana,,Nasu,2012,アカガネヒメハマキ,,,,\"Pseudohedya rubellana Nasu, 2012\",,,\r\n",
+      "changedFields": [
+        "tribe",
+        "tribe_jp",
+        "genus",
+        "species",
+        "author",
+        "year",
+        "scientific_name"
+      ],
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-907299",
+            "insect_id": "species-1973",
+            "plant_name": "リュウキュウマメガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "Nasu (2012)",
+            "notes": "リュウキュウマメガキ Diospyros japonica（カキノキ科）を食草"
+          },
+          {
+            "record_id": "hostplant-H3-0165",
+            "insect_id": "species-1973",
+            "plant_name": "トキワガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本のハマキガ3",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-H3-0134",
+            "insect_id": "species-1973",
+            "note_type": "出現時期",
+            "content": "本州では5月と8月",
+            "reference": "日本のハマキガ3",
+            "page": "43",
+            "year": "2024"
+          },
+          {
+            "record_id": "note-H3-0135",
+            "insect_id": "species-1973",
+            "note_type": "生態情報",
+            "content": "幼虫は寄主の葉を綴る",
+            "reference": "日本のハマキガ3",
+            "page": "43",
+            "year": "2024"
+          }
+        ]
+      },
+      "evidence": {
+        "original": "Nasu 2012 Tinea 22(1):12–24; official https://publ.moth.jp/tinea/tinea22-1.pdf; p12 exact Olethreutini, p16 exact Pseudohedya rubellana Nasu sp.nov. Japanese holotype and Okinawajima adult ex Diospyros japonica; p24 explicit Japanese new common name アカガネヒメハマキ, larva ties D. japonica leaves",
+        "original_images": [
+          "/tmp/prey-nasu12-14.jpg ec087e9c51b21a10d1201e5365308948842944bd79ead7d4094097782bb1af40",
+          "/tmp/prey-nasu12-18.jpg f5a4584cd84280758a1eac5bb032c2320db7a5c22f5a27d0877fe34f3f650cca",
+          "/tmp/prey-nasu12-26.jpg e3afff55f8c2e7a6c38a7db12ae561ddc96be727a38db0b3f7470ac9153f7dda"
+        ],
+        "guide": "Nasu 2024 H3 p43 no83 exact P. rubellana Nasu, 2012 アカガネヒメハマキ, type illustration, domestic トキワガキ Diospyros morrisiana, May/Aug Honshu, larva ties host leaves; /tmp/atlas_B_nasu3/p-044.jpg SHA ed9addba99f1978d9eb0b6c6ad05055015d9d614ffd50469184af2f501d0b763",
+        "links": "907299 Nasu2012 p16,24; H3-0165 p43; note-H3-0134 p43; note-H3-0135 p43. All exact same source species. No link field modifications.",
+        "rank": "Existing site Pseudohedya species1966–1971 all Olethreutini/ヒメハマキガ族; original p12/24 exact tribe and Japanese. No global P.rubellana or rubellana (including synonym/alias) match. Current chalsiphalla never source usage. Preserve old malformed route/search alias as data error, not nomenclatural synonym.",
+        "approval": "Root separate structural review, no mutation until approved."
+      },
+      "route": {
+        "names": [
+          "Epinotia chalsiphalla"
+        ],
+        "metaSlug": "epinotia-chalsiphalla"
+      }
+    },
+    {
+      "id": "species-20340",
+      "type": "butterfly",
+      "before": {
+        "insect_id": "species-20340",
+        "family": "Nymphalidae",
+        "family_jp": "タテハチョウ科",
+        "subfamily": "Heliconiinae",
+        "subfamily_jp": "ドクチョウ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Argyreus",
+        "subgenus": "",
+        "species": "childreni",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "ウラベニヒョウモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Argyreus childreni",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-20340",
+        "family": "Nymphalidae",
+        "family_jp": "タテハチョウ科",
+        "subfamily": "Heliconiinae",
+        "subfamily_jp": "ドクチョウ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Phalanta",
+        "subgenus": "",
+        "species": "phalantha",
+        "subspecies": "",
+        "author": "(Drury)",
+        "year": "1773",
+        "japanese_name": "ウラベニヒョウモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Phalanta phalantha (Drury, 1773)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-20340,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Argyreus,,childreni,,,,ウラベニヒョウモン,,,,Argyreus childreni,,,\r\n",
+      "afterRaw": "species-20340,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Phalanta,,phalantha,,(Drury),1773,ウラベニヒョウモン,,,,\"Phalanta phalantha (Drury, 1773)\",,,\r\n",
+      "changedFields": [
+        "genus",
+        "species",
+        "author",
+        "year",
+        "scientific_name"
+      ],
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-butterfly-audit-20260704-0003",
+            "insect_id": "species-20340",
+            "plant_name": "シダレヤナギ",
+            "plant_family": "ヤナギ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産蝶類標準図鑑",
+            "notes": "石垣島で観察"
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1005101",
+            "insect_id": "species-20340",
+            "note_type": "生態情報",
+            "content": "年に複数回発生し、八重山諸島では定着の傾向がみられる。",
+            "reference": "日本産蝶類標準図鑑",
+            "page": "220-221",
+            "year": ""
+          }
+        ]
+      },
+      "evidence": {
+        "original": "Drury first volume index plateXXI figs1–2 Phalantha, https://archive.org/download/illustrationsofn11770drur/page/n268/mode/1up SHA f3e500bf9c3ecd3b2749002b5979f1f37f66d68a76965bfab2d1518d3ca6cca4; ICZN Opinion474 date 1773",
+        "guide": "Std Butterfly pp220–221 /tmp/cButterHi/p-112.jpg Phalanta phalantha (Drury,1773) ウラベニヒョウモン. Actual 石垣島幼虫シダレヤナギ and 多化性・八重山定着の様相",
+        "scope": "Both links exact source; no target duplicate; retain malformed Argyreus childreni historical route alias (not synonym), no taxon merge or link modification."
+      },
+      "route": {
+        "names": [
+          "Argyreus childreni"
+        ],
+        "metaSlug": "argyreus-childreni"
+      }
+    },
+    {
+      "id": "species-20399",
+      "type": "butterfly",
+      "before": {
+        "insect_id": "species-20399",
+        "family": "Nymphalidae",
+        "family_jp": "タテハチョウ科",
+        "subfamily": "Danainae",
+        "subfamily_jp": "マダラチョウ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Euploea",
+        "subgenus": "",
+        "species": "leucostictos",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "シロオビマダラ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Euploea leucostictos",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-20399",
+        "family": "Nymphalidae",
+        "family_jp": "タテハチョウ科",
+        "subfamily": "Danainae",
+        "subfamily_jp": "マダラチョウ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Euploea",
+        "subgenus": "",
+        "species": "camaralzeman",
+        "subspecies": "",
+        "author": "Butler",
+        "year": "1866",
+        "japanese_name": "シロオビマダラ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Euploea camaralzeman Butler, 1866",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-20399,Nymphalidae,タテハチョウ科,Danainae,マダラチョウ亜科,,,Euploea,,leucostictos,,,,シロオビマダラ,,,,Euploea leucostictos,,,\r\n",
+      "afterRaw": "species-20399,Nymphalidae,タテハチョウ科,Danainae,マダラチョウ亜科,,,Euploea,,camaralzeman,,Butler,1866,シロオビマダラ,,,,\"Euploea camaralzeman Butler, 1866\",,,\r\n",
+      "changedFields": [
+        "species",
+        "author",
+        "year",
+        "scientific_name"
+      ],
+      "links": {
+        "hostplants": [
+          {
+            "record_id": "hostplant-006268",
+            "insect_id": "species-20399",
+            "plant_name": "ガジュマル",
+            "plant_family": "クワ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産蝶類標準図鑑",
+            "notes": ""
+          }
+        ],
+        "general_notes": [
+          {
+            "record_id": "note-1005168",
+            "insect_id": "species-20399",
+            "note_type": "出現時期",
+            "content": "7月、12月、1月、3月、4月",
+            "reference": "日本産蝶類標準図鑑",
+            "page": "146",
+            "year": ""
+          }
+        ]
+      },
+      "evidence": {
+        "original": "Butler1866 PZSL p271 PDF8 actual Euploea camaralzeman sp.n. https://archive.org/download/biostor-60681/biostor-60681.pdf#page=8 SHA84f79e5848c25da5bcf4e9baea636dbe372cd6bf03686f746a008be570ce3d56; p297 PDF34 exact original cratis, separate nominal taxon",
+        "guide": "Std Butterfly p289 /tmp/cButterHi/p-146.jpg exact Euploea camaralzeman Butler1866 シロオビマダラ; 与那国ガジュマル産卵・孵化幼虫摂食 and reported 5–7 and autumn/12/1/3/4; existing date note subset; modern Taiwan original treatment p72 confirms E.camaralzeman cratis.",
+        "scope": "Both links exact source; no target duplicate. Current broad parent no subspecies; no rank/locality transfer, preserve prior wrong Euploea leucostictos historical route alias not synonym."
+      },
+      "route": {
+        "names": [
+          "Euploea leucostictos"
+        ],
+        "metaSlug": "euploea-leucostictos"
+      }
+    },
+    {
+      "id": "species-21371",
+      "type": "aphid",
+      "before": {
+        "insect_id": "species-21371",
+        "family": "Aphididae",
+        "family_jp": "アブラムシ科",
+        "subfamily": "Aphidinae",
+        "subfamily_jp": "アブラムシ亜科",
+        "tribe": "Macrosiphini",
+        "tribe_jp": "ヒゲナガアブラムシ族",
+        "genus": "Cavariella",
+        "subgenus": "Cavariellinepicauda",
+        "species": "hidaensis",
+        "subspecies": "",
+        "author": "Takahashi",
+        "year": "1961",
+        "japanese_name": "ヒダフタオアブラムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Cavariella (Cavariellinepicauda) hidaensis Takahashi, 1961",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-21371",
+        "family": "Aphididae",
+        "family_jp": "アブラムシ科",
+        "subfamily": "Aphidinae",
+        "subfamily_jp": "アブラムシ亜科",
+        "tribe": "Macrosiphini",
+        "tribe_jp": "ヒゲナガアブラムシ族",
+        "genus": "Elatobium",
+        "subgenus": "",
+        "species": "hidaensis",
+        "subspecies": "",
+        "author": "(Takahashi)",
+        "year": "1961",
+        "japanese_name": "ヒダフタオアブラムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Elatobium hidaensis (Takahashi, 1961)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-21371,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Cavariella,Cavariellinepicauda,hidaensis,,Takahashi,1961,ヒダフタオアブラムシ,,,,\"Cavariella (Cavariellinepicauda) hidaensis Takahashi, 1961\",,,\r\n",
+      "afterRaw": "species-21371,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Elatobium,,hidaensis,,(Takahashi),1961,ヒダフタオアブラムシ,,,,\"Elatobium hidaensis (Takahashi, 1961)\",,,\r\n",
+      "changedFields": [
+        "genus",
+        "subgenus",
+        "author",
+        "scientific_name"
+      ],
+      "links": {
+        "hostplants": [],
+        "general_notes": []
+      },
+      "evidence": {
+        "id": "species-21371",
+        "before": {
+          "insect_id": "species-21371",
+          "family": "Aphididae",
+          "family_jp": "アブラムシ科",
+          "subfamily": "Aphidinae",
+          "subfamily_jp": "アブラムシ亜科",
+          "tribe": "Macrosiphini",
+          "tribe_jp": "ヒゲナガアブラムシ族",
+          "genus": "Cavariella",
+          "subgenus": "Cavariellinepicauda",
+          "species": "hidaensis",
+          "subspecies": "",
+          "author": "Takahashi",
+          "year": "1961",
+          "japanese_name": "ヒダフタオアブラムシ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Cavariella (Cavariellinepicauda) hidaensis Takahashi, 1961",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "after": {
+          "insect_id": "species-21371",
+          "family": "Aphididae",
+          "family_jp": "アブラムシ科",
+          "subfamily": "Aphidinae",
+          "subfamily_jp": "アブラムシ亜科",
+          "tribe": "Macrosiphini",
+          "tribe_jp": "ヒゲナガアブラムシ族",
+          "genus": "Elatobium",
+          "subgenus": "",
+          "species": "hidaensis",
+          "subspecies": "",
+          "author": "(Takahashi)",
+          "year": "1961",
+          "japanese_name": "ヒダフタオアブラムシ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Elatobium hidaensis (Takahashi, 1961)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "current_snapshot": "PR272; revalidate actual current before staging",
+        "hostplants": [],
+        "general_notes": [],
+        "exact_target_duplicate": false,
+        "source": "Xu et al. 2023 ZooKeys 1169:289, PDF55 DOI10.3897/zookeys.1169.98552",
+        "source_url": "https://zookeys.pensoft.net/article/98552/download/pdf/880491#page=55",
+        "sha256": "d277b99bd775ca072b577482c5dd321b61473984d5f1afe6d42a669fdd4f55ff",
+        "image": "/tmp/atlas-A-auth-aph/xu2023-cavar-55.jpg",
+        "source_scope": "Actual original recombination with morphology/DNA; historical 1971 author recombination confirmed. No host or Japanese locality change. Preserve old historical combination as route/search alias, no false synonym."
+      },
+      "route": {
+        "names": [
+          "Cavariella (Cavariellinepicauda) hidaensis Takahashi, 1961",
+          "Cavariella (Cavariellinepicauda) hidaensis",
+          "Cavariella hidaensis Takahashi, 1961",
+          "Cavariella hidaensis"
+        ],
+        "metaSlug": "cavariella-hidaensis-cavariella-cavariellinepicauda-hidaensis-takahashi-1961"
+      }
+    }
+  ]
+}
