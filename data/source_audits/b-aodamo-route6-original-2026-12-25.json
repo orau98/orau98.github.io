@@ -1,0 +1,471 @@
+{
+  "parent": "83f63c064473b36386bf26e9225bd9ba163101ce",
+  "base_tree": "b25904742f397e2ce021108b9203a9a2878f6c23",
+  "scope": "Route-only, direct six original source rows, 12 preexisting explicit synonymous vernacular rows (11 unique species), independent three + one existing alias of F. sieboldiana. No host, role, name or rank raw change. Source forms remain separate in historical source usage.",
+  "raw": [
+    {
+      "record_id": "hostplant-001413",
+      "insect_id": "species-4003",
+      "plant_name": "アオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005308",
+      "insect_id": "species-20229",
+      "plant_name": "アオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005311",
+      "insect_id": "species-20230",
+      "plant_name": "アオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-005312",
+      "insect_id": "species-20230",
+      "plant_name": "ホソバアオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-007238",
+      "insect_id": "species-H626",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "",
+      "reference": "ハムシハンドブック",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-900189",
+      "insect_id": "species-H466",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産ハムシ科生態覚書 (8)",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-900319",
+      "insect_id": "species-H086",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産ハムシ科生態覚書 (6)",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908458",
+      "insect_id": "species-2305",
+      "plant_name": "アオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本のハマキガ1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908544",
+      "insect_id": "species-22867",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908597",
+      "insect_id": "species-22682",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908620",
+      "insect_id": "species-22515",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908630",
+      "insect_id": "species-22927",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-908930",
+      "insect_id": "species-22169",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909901",
+      "insect_id": "species-H943",
+      "plant_name": "マルバアオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "sayabane-12-suzuki-minami-masuoka-2013-cleoporus p. 41",
+      "notes": "富山県射水市太閤山ランドで2011～2013年に自然状態の成虫の葉摂食を観察"
+    },
+    {
+      "record_id": "hostplant-909939",
+      "insect_id": "species-H536",
+      "plant_name": "マルバアオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "sayabane-17-suzuki-2015-basilepta p. 19",
+      "notes": "著者の新寄主記録 / 野外での摂食観察または葉上活動後の室内給餌で判定し、植物ごとの方法は区別されていない"
+    },
+    {
+      "record_id": "hostplant-kamikiri-curated-20260625-0015",
+      "insect_id": "species-22311",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-curated-20260625-0016",
+      "insect_id": "species-22047",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-SC-N81-GERM-137",
+      "insect_id": "species-SC310",
+      "plant_name": "アオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献（国内・明記）",
+      "plant_part": "材・枝",
+      "life_stage": "記載なし",
+      "reference": "Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32",
+      "notes": "本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用"
+    },
+    {
+      "record_id": "hostplant-ZUKAN4-P086155-0406",
+      "insect_id": "species-0590",
+      "plant_name": "マルバアオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑4",
+      "notes": "幼虫は葉の表面を線状に潜り、内部で摂食する"
+    },
+    {
+      "record_id": "hostplant-SCOLYT-KABE-1959-021-02",
+      "insect_id": "species-SC134",
+      "plant_name": "アオダモ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+      "notes": ""
+    },
+    {
+      "record_id": "host-kamikiri-h2-005-03",
+      "insect_id": "species-22118",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-hhb-audit-20260712-0099",
+      "insect_id": "species-H086",
+      "plant_name": "コバノトネリコ",
+      "plant_family": "モクセイ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "ハムシハンドブック",
+      "notes": ""
+    }
+  ],
+  "source_six": [
+    {
+      "current": {
+        "record_id": "hostplant-001413",
+        "insect_id": "species-4003",
+        "plant_name": "アオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": ""
+      },
+      "source_image": "/tmp/cI/p-060.jpg",
+      "source_sha256": "2fa05bce742f96fa4a0946b31cc5feca33a40702bf62c5df4af6a8cd3cf1fbc1",
+      "printed_page": "229",
+      "source_plant_literal": "アオダモ",
+      "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-005308",
+        "insect_id": "species-20229",
+        "plant_name": "アオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "source_image": "/tmp/atlas07_c/butter-049.jpg",
+      "source_sha256": "a99d7a0f5ceef6e3ed3d4a11142031a7a3021809640d66768addf334f15aacc6",
+      "printed_page": "95",
+      "source_plant_literal": "アオダモ（別名コバノトネリコ）",
+      "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-005311",
+        "insect_id": "species-20230",
+        "plant_name": "アオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蝶類標準図鑑",
+        "notes": ""
+      },
+      "source_image": "/tmp/atlas07_c/butter-049.jpg",
+      "source_sha256": "a99d7a0f5ceef6e3ed3d4a11142031a7a3021809640d66768addf334f15aacc6",
+      "printed_page": "95",
+      "source_plant_literal": "アオダモ（別名コバノトネリコ）",
+      "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-908458",
+        "insect_id": "species-2305",
+        "plant_name": "アオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本のハマキガ1",
+        "notes": ""
+      },
+      "source_image": "/tmp/atlas_B_nasu1/p-066.jpg",
+      "source_sha256": "7c6c6d4919dee52ac1b86687db9b473fadedf3decff303920f8d40e315e4a8e3",
+      "printed_page": "65",
+      "source_plant_literal": "アオダモ Fraxinus lanuginosa f. serrata",
+      "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-SC-N81-GERM-137",
+        "insect_id": "species-SC310",
+        "plant_name": "アオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "文献（国内・明記）",
+        "plant_part": "材・枝",
+        "life_stage": "記載なし",
+        "reference": "Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32",
+        "notes": "本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用"
+      },
+      "source_image": "/tmp/atlas07_c/scolyt/N81-06.jpg",
+      "source_sha256": "969c11ac44165c0e012c2c92fbf64f5eddc808668a993663cd6ac0a5243576c3",
+      "printed_page": "32",
+      "source_plant_literal": "F. lanuginosa Koidzumi var. serrata Nakai",
+      "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
+    },
+    {
+      "current": {
+        "record_id": "hostplant-SCOLYT-KABE-1959-021-02",
+        "insect_id": "species-SC134",
+        "plant_name": "アオダモ",
+        "plant_family": "モクセイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
+        "notes": ""
+      },
+      "source_image": "/tmp/prey-kabe52/left-p-050.jpg",
+      "source_sha256": "75ec40874eb34058035554804bfbc69224eb53cdeb1e0c32e1d2627a16e35984",
+      "printed_page": "76",
+      "source_plant_literal": "アオダモ（十和田湖）",
+      "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
+    }
+  ],
+  "flora_original": {
+    "source": "日本の野生植物 第2巻",
+    "page": "180",
+    "printed_page": "359",
+    "image_sha256": "8fe0a213177f24ac11c3b4ad0976404dc65069d1fe893663a9484f820f4b50b0",
+    "literal": "ケアオダモ Fraxinus lanuginosa f. lanuginosa / アオダモ（コバノトネリコ）f. serrata / マルバアオダモ（ホソバアオダモ，トサトネリコ，コガネアオダモなど） Fraxinus sieboldiana"
+  },
+  "profiles": [
+    {
+      "profile_id": "plant-profile-003735",
+      "plant_name": "ケアオダモ",
+      "scientific_name": "Fraxinus lanuginosa f. lanuginosa",
+      "family": "モクセイ科",
+      "family_latin": "OLEACEAE",
+      "genus_jp": "トネリコ属",
+      "genus_scientific": "Fraxinus",
+      "habit": "落葉高木",
+      "height": "",
+      "flower_period": "",
+      "distribution": "南千島・北海道・本州・四国・九州、朝鮮半島",
+      "habitat": "山地",
+      "similar_taxa": "アオダモ",
+      "distinguishing_features": "本種は葉裏の中肋や脈に沿って毛があり、アオダモは枝・花序・芽などがほとんど無毛",
+      "printed_page": "359",
+      "source": "日本の野生植物 第2巻",
+      "page": "180",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    },
+    {
+      "profile_id": "plant-profile-003738",
+      "plant_name": "マルバアオダモ",
+      "scientific_name": "Fraxinus sieboldiana",
+      "family": "モクセイ科",
+      "family_latin": "OLEACEAE",
+      "genus_jp": "トネリコ属",
+      "genus_scientific": "Fraxinus",
+      "habit": "落葉高木",
+      "height": "",
+      "flower_period": "4～5月",
+      "distribution": "北海道・本州・四国・九州、朝鮮半島",
+      "habitat": "低山",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "359",
+      "source": "日本の野生植物 第2巻",
+      "page": "180",
+      "extraction_method": "原PDF画像目視確認＋macOS Vision OCR補助＋手動要約"
+    }
+  ],
+  "ylist_before": {
+    "アオダモ": {
+      "familyJp": "モクセイ科",
+      "familyEn": "Oleaceae",
+      "orderJp": "シソ目",
+      "orderEn": "LAMIALES",
+      "scientificName": "Fraxinus lanuginosa f. serrata",
+      "aliases": [
+        "コバノトネリコ"
+      ]
+    },
+    "コバノトネリコ": null,
+    "ケアオダモ": {
+      "familyJp": "モクセイ科",
+      "familyEn": "Oleaceae",
+      "orderJp": "シソ目",
+      "orderEn": "LAMIALES",
+      "scientificName": "Fraxinus sieboldiana",
+      "aliases": [
+        "アラゲアオダモ",
+        "アオダモ"
+      ]
+    },
+    "アラゲアオダモ": null,
+    "マルバアオダモ": {
+      "familyJp": "モクセイ科",
+      "familyEn": "Oleaceae",
+      "orderJp": "シソ目",
+      "orderEn": "LAMIALES",
+      "scientificName": "Fraxinus sieboldiana",
+      "aliases": [
+        "ホソバアオダモ",
+        "トサトネリコ",
+        "コガネアオダモ",
+        "コガネヤチダモ"
+      ]
+    },
+    "ホソバアオダモ": null,
+    "トサトネリコ": null,
+    "コガネアオダモ": null,
+    "コガネヤチダモ": null
+  },
+  "alias_before": {
+    "アオダモ": "ケアオダモ",
+    "コバノトネリコ": "アオダモ",
+    "ケアオダモ": null,
+    "アラゲアオダモ": "ケアオダモ",
+    "マルバアオダモ": null,
+    "ホソバアオダモ": "マルバアオダモ",
+    "トサトネリコ": "マルバアオダモ",
+    "コガネアオダモ": "マルバアオダモ",
+    "コガネヤチダモ": "マルバアオダモ"
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "normalized_data/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "normalized_data/general_notes.csv": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "public/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "public/general_notes.csv": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f"
+  }
+}

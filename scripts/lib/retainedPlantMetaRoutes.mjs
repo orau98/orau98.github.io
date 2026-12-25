@@ -66,7 +66,22 @@ export function retainedPlantCleanRoutes(plantDetails,locale) {
   if(locale==='ja' && retainedKanshoIdentity(plantDetails)) routes.push(['カンショ',buildPlantPath('サツマイモ','ja')]);
   // English modern vernacular entrance (no independent biological relation).
   if(locale==='en' && reviewedViciaRoute2Identity(plantDetails)) routes.push(['カラスノエンドウ',buildPlantPath('ヤハズエンドウ','en')]);
+  if(locale==='en' && reviewedAodamoIdentity(plantDetails)) routes.push(['コバノトネリコ',buildPlantPath('アオダモ','en')]);
   return routes;
+}
+const reviewedAodamoIdentity=details=>{
+  const ao=details?.アオダモ,ke=details?.ケアオダモ,maru=details?.マルバアオダモ;
+  return ao?.scientificName==='Fraxinus lanuginosa f. serrata' && ao.familyName==='モクセイ科'
+    && ao.aliases?.includes('コバノトネリコ') && !details?.コバノトネリコ
+    && ke?.scientificName==='Fraxinus lanuginosa f. lanuginosa' && ke.familyName==='モクセイ科'
+    && ke.profile?.source==='日本の野生植物 第2巻' && ke.profile?.printedPage==='359' && ke.profile?.page==='180'
+    && ke.ambiguousAliases?.includes('アオダモ') && !ke.aliases?.includes('アオダモ')
+    && maru?.scientificName==='Fraxinus sieboldiana' && maru.familyName==='モクセイ科'
+    && maru.profile?.source==='日本の野生植物 第2巻' && maru.profile?.printedPage==='359' && maru.profile?.page==='180';
+};
+export function reviewedAodamoJaStaticNames(details,name) {
+  return ['アオダモ','コバノトネリコ'].includes(name)&&reviewedAodamoIdentity(details)
+    ? ['アオダモ','コバノトネリコ'] : [];
 }
 
 // Only the two exact modern Japanese vernacular entrances share relation and

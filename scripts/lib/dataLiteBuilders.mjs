@@ -518,6 +518,34 @@ const resolveProfileAliases = (lite, profiles) => {
     plants.シラタエヤグルマギク={...centaurea,aliases:centaurea.aliases.filter(a=>a!=='シロタエギク'),
       ambiguousAliases:[...new Set([...(centaurea.ambiguousAliases||[]),'シロタエギク'])]};
   }
+  // Flora II p359 distinguishes the two forms of F. lanuginosa and the
+  // independent F. sieboldiana. Protect the literal アオダモ / コバノトネリコ
+  // relation, without assigning any records to the nominate ケアオダモ.
+  const ao=lite.plants?.アオダモ, ke=lite.plants?.ケアオダモ, maru=lite.plants?.マルバアオダモ;
+  const fraxinusIdentity=(p,scientific)=>p?.scientificName===scientific
+    && p.familyJp==='モクセイ科' && p.familyEn==='Oleaceae'
+    && p.orderJp==='シソ目' && p.orderEn==='LAMIALES';
+  const exactAshProfile=(name,scientific)=>profiles.some(p=>p.name===name
+    && p.scientificName===scientific && p.family==='モクセイ科'
+    && p.source==='日本の野生植物 第2巻' && p.printedPage==='359' && p.page==='180'
+    && plantProfileFactScore(p)>0);
+  if (fraxinusIdentity(ao,'Fraxinus lanuginosa f. serrata')
+      && fraxinusIdentity(ke,'Fraxinus sieboldiana')
+      && fraxinusIdentity(maru,'Fraxinus sieboldiana')
+      && ao.aliases?.includes('コバノトネリコ')
+      && ke.aliases?.includes('アラゲアオダモ') && ke.aliases?.includes('アオダモ')
+      && maru.aliases?.includes('ホソバアオダモ')
+      && lite.aliasToCanonical?.アオダモ==='ケアオダモ'
+      && lite.aliasToCanonical?.コバノトネリコ==='アオダモ'
+      && lite.aliasToCanonical?.アラゲアオダモ==='ケアオダモ'
+      && lite.aliasToCanonical?.ホソバアオダモ==='マルバアオダモ'
+      && exactAshProfile('ケアオダモ','Fraxinus lanuginosa f. lanuginosa')
+      && exactAshProfile('マルバアオダモ','Fraxinus sieboldiana')) {
+    delete aliasToCanonical.アオダモ;
+    plants.ケアオダモ={...ke,scientificName:'Fraxinus lanuginosa f. lanuginosa',
+      aliases:ke.aliases.filter(a=>a!=='アオダモ'),
+      ambiguousAliases:[...new Set([...(ke.ambiguousAliases||[]),'アオダモ'])]};
+  }
   // Modern Japanese usage: カラスノエンドウ = Vicia sativa subsp. nigra.
   // Source: FFPRI https://www.ffpri.go.jp/tmk/kengakuannai/midokoro/shokubutsu/yahazuendo.html .
   // The old V. sepium alias is a historical name, not a current host relation.

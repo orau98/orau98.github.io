@@ -3,6 +3,11 @@
 // English metadata filename or the distinct omodaka profile's filename.
 const retainedPlantMetaSlugs = new Map([
   ['クワイ', 'sagittaria-trifolia-2'],
+  // The three already-published ash filenames are historical technical
+  // URLs. Preserve their distinct owners after correcting botanical scope.
+  ['アオダモ', 'fraxinus-sieboldiana'],
+  ['ケアオダモ', 'fraxinus-sieboldiana-2'],
+  ['マルバアオダモ', 'fraxinus-sieboldiana-3'],
 ]);
 export const getRetainedPlantMetaSlug = canonicalName => retainedPlantMetaSlugs.get(canonicalName) || '';
 
