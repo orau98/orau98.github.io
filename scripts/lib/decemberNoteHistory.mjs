@@ -648,6 +648,22 @@ export function butterflyNoteHistory(rows) {
     assert.ok(record_id && !notes.has(record_id), 'Duplicate butterfly note ID');
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
+  let archivedDuplicate = false;
+  // The later audit archives the mistaken adjacent-species season only.
+  // Restore it only inside the exact authenticated historical population;
+  // never add it to live data or accept a mixed partial successor.
+  if (population(notes) === '5f958f926c0749d7b1ba847f28cbd22b1437149903d17a0d914c1b0e99c332f9') {
+    const bytes = fs.readFileSync(new URL('../../data/source_audits/tenth-butterfly-season-archive-2026-12-26.json', import.meta.url));
+    assert.equal(sha(bytes), 'ddf8eab330eb230b76710a2ee932b2d6fd66b8fd8510dc748c91fd2cfaf5fa5c');
+    const archived = JSON.parse(bytes);
+    assert.equal(archived.before.record_id, 'note-1005113');
+    assert.equal(archived.after, null);
+    assert(!notes.has(archived.before.record_id));
+    for (const retained of archived.retained) assert.deepEqual(notes.get(retained.record_id), retained);
+    notes.set(archived.before.record_id, archived.before);
+    archivedDuplicate = true;
+    assert.equal(population(notes), 'f33be1eb3e0ef882b3ea0a551bc946a886bb1b09a5873b2b7555db9b7d1f8778');
+  }
   const fingerprint = population(notes);
   const historic = new Set([
     '61f57c1784a3057a96c760f9536c35f875a1911ea547694542c41083b69acaec', // pending_ovip (264)
@@ -671,7 +687,7 @@ export function butterflyNoteHistory(rows) {
     'Butterfly guide population drifted or mixes historical and current records');
   const stage = verifyBatch('bt250', loadBatch('bt250'), prior);
   assert.equal(population(stage.prior), '3ab5bfb2c2fb17b7099874410efbbd0004dd8689bb5fa237cd6364260ac2d5c0');
-  return stage;
+  return { ...stage, archivedDuplicate };
 }
 
 

@@ -61,6 +61,13 @@ function makePendingFixture() {
     // not 38 historical mutations mixed with the rest of a December successor.
     const stage = fileName === 'general_notes.csv' ? butterflyNoteHistory(originalRows) : null;
     let rows = originalRows.map((row) => ({ ...(stage?.prior.get(row.record_id) ?? row) }));
+    // A later archive exists only in the authenticated historic map. Restore
+    // that predecessor in this temporary July fixture, never in production.
+    if (stage && !rows.some(row => row.record_id === 'note-1005113')) {
+      const archived = stage.prior.get('note-1005113');
+      assert(archived);
+      rows.push({ ...archived });
+    }
     let byId = new Map(rows.map((row) => [row[idColumn], row]));
     for (const action of actions) {
       const id = action.before?.[idColumn] ?? action.after?.[idColumn];
