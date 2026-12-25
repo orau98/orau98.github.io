@@ -1,0 +1,203 @@
+{
+  "before_sha256": "a78638c492edcff904c625f4d98cc6b21898dbf6dc16328ca43173b499044b17",
+  "row_count": 10085,
+  "changes": [
+    {
+      "before": {
+        "insect_id": "species-1323",
+        "family": "Gelechiidae",
+        "family_jp": "キバガ科",
+        "subfamily": "Teleiodinae",
+        "subfamily_jp": "モンキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Teleiodes",
+        "subgenus": "",
+        "species": "sp.",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "ヒメキボシキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Teleiodes sp.",
+        "synonyms": "",
+        "changes_since_standard": "未同定種の追加",
+        "notes": "文献での暫定表記は「Teleiodes sp. of Funakoshi et al., 2015」。"
+      },
+      "before_sha": "e67ed6062916252fe24ba4185ff77583358c56233b5e775b6f7547ee7f3b85d4",
+      "after": {
+        "insect_id": "species-1323",
+        "family": "Gelechiidae",
+        "family_jp": "キバガ科",
+        "subfamily": "Teleiodinae",
+        "subfamily_jp": "モンキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Teleiodes",
+        "subgenus": "",
+        "species": "cylindiata",
+        "subspecies": "",
+        "author": "Park",
+        "year": "2016",
+        "japanese_name": "ヒメキボシキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Teleiodes cylindiata Park, 2016",
+        "synonyms": "",
+        "changes_since_standard": "未同定種の学名確定",
+        "notes": "Funakoshi et al.（2015）の暫定表記 Teleiodes sp. は Miyano（2022, pp. 686–687）により Teleiodes cylindiata Park, 2016 と同定された。原記載は Park et al.（2016, p. 584）。"
+      },
+      "after_sha": "fef638e3d5e4eed87545c072e95dcaee01693f216c4a879d68d0c848383252d0",
+      "changed": [
+        "species",
+        "author",
+        "year",
+        "scientific_name",
+        "changes_since_standard",
+        "notes"
+      ],
+      "source": {
+        "Park2016": "https://shilap.org/revista/article/download/710/1930/6663#page=2",
+        "Park2016_raster_sha": "68868b96da54febe8d7077c05b3039fb71a8b61bb1f5647b2379e76de225ebbb",
+        "Miyano2022": "https://publ.moth.jp/tsushin/251-300/jhj300.pdf#page=14",
+        "scope": "Park original p584 actual D; Miyano bridge B actual, root independent reread pending. No H/N raw current references to this ID; no other raw cylindiata or Japanese name; route generator and release tests still required. Do not stage automatically."
+      },
+      "index": 1514,
+      "before_raw": "species-1323,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,sp.,,,,ヒメキボシキバガ,,,,Teleiodes sp.,,未同定種の追加,\"文献での暫定表記は「Teleiodes sp. of Funakoshi et al., 2015」。\"\r\n",
+      "after_raw": "species-1323,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,cylindiata,,Park,2016,ヒメキボシキバガ,,,,\"Teleiodes cylindiata Park, 2016\",,未同定種の学名確定,\"Funakoshi et al.（2015）の暫定表記 Teleiodes sp. は Miyano（2022, pp. 686–687）により Teleiodes cylindiata Park, 2016 と同定された。原記載は Park et al.（2016, p. 584）。\"\r\n"
+    },
+    {
+      "before": {
+        "insect_id": "species-1973",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Eucosmini",
+        "tribe_jp": "モグリヒメハマキガ族",
+        "genus": "Epinotia",
+        "subgenus": "",
+        "species": "chalsiphalla",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "アカガネヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Epinotia chalsiphalla",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha": "766bc8c436de85f0db334faac26dbc0ffa5d37c4036f541d8a9f48ea585d3c44",
+      "after": {
+        "insect_id": "species-1973",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Olethreutini",
+        "tribe_jp": "ヒメハマキガ族",
+        "genus": "Pseudohedya",
+        "subgenus": "",
+        "species": "rubellana",
+        "subspecies": "",
+        "author": "Nasu",
+        "year": "2012",
+        "japanese_name": "アカガネヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Pseudohedya rubellana Nasu, 2012",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after_sha": "5967f69df176ac49843433077bc2df9c14cd1b006eee108f7e88ffff303b45ac",
+      "changed": [
+        "tribe",
+        "tribe_jp",
+        "genus",
+        "species",
+        "author",
+        "year",
+        "scientific_name"
+      ],
+      "linked_rows": [
+        [
+          "hostplant-907299",
+          "f8951920106a04c2a138041c48a8fa0a9cd7f11d4b7bd8eadf232078a5037dfd",
+          {
+            "record_id": "hostplant-907299",
+            "insect_id": "species-1973",
+            "plant_name": "リュウキュウマメガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "Nasu (2012)",
+            "notes": "リュウキュウマメガキ Diospyros japonica（カキノキ科）を食草"
+          }
+        ],
+        [
+          "hostplant-H3-0165",
+          "e586ae06f74da757c77db7278e74a70b63455a518998a5ea8ece06ead4205872",
+          {
+            "record_id": "hostplant-H3-0165",
+            "insect_id": "species-1973",
+            "plant_name": "トキワガキ",
+            "plant_family": "カキノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本のハマキガ3",
+            "notes": ""
+          }
+        ],
+        [
+          "note-H3-0134",
+          "ea7aa70ad5597b40580d8ea76288bb658efc2edd664594089b5f87252303b6ca",
+          {
+            "record_id": "note-H3-0134",
+            "insect_id": "species-1973",
+            "note_type": "出現時期",
+            "content": "本州では5月と8月",
+            "reference": "日本のハマキガ3",
+            "page": "43",
+            "year": "2024"
+          }
+        ],
+        [
+          "note-H3-0135",
+          "49e13e85c6b36836ce7875f6e67392e2f6a38e2c1ddd6216b23342cec3965177",
+          {
+            "record_id": "note-H3-0135",
+            "insect_id": "species-1973",
+            "note_type": "生態情報",
+            "content": "幼虫は寄主の葉を綴る",
+            "reference": "日本のハマキガ3",
+            "page": "43",
+            "year": "2024"
+          }
+        ]
+      ],
+      "source": {
+        "Nasu2012_pdf_sha": "93b3cef0cfb89f1fe4d70a098b0d5293249a16191ad00cc3c0077db9f29e2b8c",
+        "p13_Olethreutini_sha": "7a46a08042b7a3f49ce80a35ed117ffbd86b5d2fd0bce9254b47a5cc24ce7ebe",
+        "p16_raster_sha": "ff96138a3761332e7f151d0f92481b9492328a8460d55a8fff1db0f742a81445",
+        "p17_raster_sha": "240582d7f42266dd49e8ca204b1a59a0e2ad014841f1a6d1bbdb097e3c907b95",
+        "Nasu2024_pdf_sha": "9e45ec8f4936e0aa74e63515246b3537ed30b434638004c107a3634a8d101853",
+        "p43_raster_sha": "cea2e0e51e2fc299c06cc100532bee7a48a798a4cf73218ff00b6fb5b44337a1",
+        "scope": "Exact all four linked current host/note records directly correspond to Pseudohedya rubellana Nasu, 2012 same Japanese name as before; no competing identity or duplicate raw species name. Existing wrong scientific-name label and tribe only correction, no synonym or transfer asserted. All linked H/N remain byte-exact; preserve public routes and run independent semantic tests; original H3 field role may be separately audited."
+      },
+      "index": 2160,
+      "before_raw": "species-1973,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,chalsiphalla,,,,アカガネヒメハマキ,,,,Epinotia chalsiphalla,,,\r\n",
+      "after_raw": "species-1973,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Pseudohedya,,rubellana,,Nasu,2012,アカガネヒメハマキ,,,,\"Pseudohedya rubellana Nasu, 2012\",,,\r\n"
+    }
+  ],
+  "after_sha256": "867856eeec33e7ac6b98175beee61bf1d0ea1d27fe304972d682d46be0e37ebd"
+}

@@ -1,3 +1,4 @@
+import {projectTwelfthPriorRaw} from './helpers/twelfth-taxonomy-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -9,7 +10,7 @@ const sha=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const rows=raw=>{const {data,errors}=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(errors,[]);return data;};
 test('Pyrausta tithonialis uses parentheses for the original authorship (ICZN 51.3)',()=>{
- const raw=read('normalized_data/insects.csv');assert.deepEqual(raw,read('public/insects.csv'));assert.equal(sha(raw),eleventh.after_sha256);
+ const current=read('normalized_data/insects.csv');assert.deepEqual(current,read('public/insects.csv'));const raw=projectTwelfthPriorRaw(current,'insects');assert.equal(sha(raw),eleventh.after_sha256);
  const priorRaw=projectEleventhPriorRaw(raw,'insects',{strict:true});assert.equal(sha(priorRaw),eleventh.before_sha256);
  const live=rows(raw),prior=rows(priorRaw);assert.equal(live.length,eleventh.row_count);assert.equal(prior.length,live.length);
  const id=eleventh.before.insect_id;assert.deepEqual(live,prior.map(r=>r.insect_id===id?eleventh.after:r));assert.deepEqual(prior.find(r=>r.insect_id===id),eleventh.before);
