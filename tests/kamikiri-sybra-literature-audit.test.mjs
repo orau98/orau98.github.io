@@ -1,3 +1,4 @@
+import {cScope32Fixture} from './helpers/c-scope32-successor.mjs';
 import test from 'node:test';
 import { kamikiriNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 import { priorNextInsect } from '../scripts/lib/nextOriginalInsectSuccessors.mjs';
@@ -152,7 +153,9 @@ test('沖縄亜種は6寄主・3〜12月と客観的な枯枝生態を持つ', (
   ]));
   const sourceNotes = sourceNotesFor(insectId);
   assert.equal(sourceNotes.some((row) => row.note_type === '出現時期' && row.content === '3〜12月'), true);
-  assert.equal(sourceNotes.some((row) => row.content === '成虫はクワ科植物の枯枝に多く見られる。'), true);
+  const scope=cScope32Fixture.changes.find(z=>z.id==='note-kamikiri-2007-sybra-ordinata-loochooana-ecology');
+  assert.equal(scope.before.content,'成虫はクワ科植物の枯枝に多く見られる。');
+  assert.deepEqual(sourceNotes.find(row=>row.record_id===scope.id),scope.after);
   assert.equal(sourceNotes.some((row) => row.content.includes('成虫越冬すると考えられている')), false);
   assert.equal(sourceNotes.some((row) => row.content === '3〜11月'), false);
   assert.equal(

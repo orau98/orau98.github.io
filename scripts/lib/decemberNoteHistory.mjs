@@ -486,12 +486,34 @@ function sourceScope24History(notes, ids, count, label) {
     return stage;
   }};
 }
+// Scope-only successors preserve entire historic source populations. Authenticate
+// every changed row before reversing it solely for historical replay; publish
+// only the exact approved scope qualifiers on the current stage.
+function scope32History(notes, ids, count, label) {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/c-scope32-original-2026-12-25.json',import.meta.url));
+  assert.equal(sha(raw),'d35ef256be7cdccd89bd291b52e56e51534e86fb7a3370d571f8f126db0a352b','Source scope32 ledger changed');
+  const changes=JSON.parse(raw).changes.filter(c=>ids.has(c.id));
+  assert.equal(changes.length,count,label);
+  assert.equal(new Set(changes.map(c=>c.id)).size,count,label);
+  for(const c of changes)assert.deepEqual(Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]),['content'],c.id);
+  const applied=changes.some(c=>encode(notes.get(c.id)||{})===encode(c.after));
+  const previous=new Map(notes);
+  if(applied)for(const c of changes){
+    assert.deepEqual(notes.get(c.id),c.after,label+' exact scope32 successor mismatch: '+c.id);
+    previous.set(c.id,{...c.before});
+  }
+  return {previous,publish:stage=>{
+    if(applied)for(const c of changes){assert.deepEqual(stage.approved.get(c.id),c.before,label+' predecessor mismatch: '+c.id);stage.approved.set(c.id,{...c.after});}
+    return stage;
+  }};
+}
 export function kamikiriNoteHistory(rows) {
   const entries = loadBatch('kam-1066');
   const ids = new Set(entries.map(row => row.row_id));
   const target = rows.filter(row => ids.has(row.record_id));
   let notes = new Map(target.map(row => [row.record_id, row]));
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
+  const scope32=scope32History(notes,ids,27,'Kamikiri');notes=scope32.previous;
   const sourceScope=sourceScope24History(notes,ids,9,'Kamikiri');notes=sourceScope.previous;
   // Recognize only the authenticated, exact successor within this historical batch.
   const scopeRaw=fs.readFileSync(new URL('../../data/source_audits/c-negative-scope8-original-2026-12-25.json',import.meta.url));
@@ -525,7 +547,7 @@ export function kamikiriNoteHistory(rows) {
     assert.equal(population(stage.prior),'0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
     for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
     if (hasThreeSuccessor) for (const { after } of threeChanges) stage.approved.set(after.record_id, after);
-    return sourceScope.publish(publishScopeSuccessors(publishPageSuccessors(stage)));
+    return scope32.publish(sourceScope.publish(publishScopeSuccessors(publishPageSuccessors(stage))));
   }
   if (notes.size < entries.length) {
     const revised = entries.some(entry => {
@@ -539,7 +561,7 @@ export function kamikiriNoteHistory(rows) {
     'December kamikiri population mismatch');
   const stage = verifyBatch('kam-1066', entries, notes);
   assert.equal(population(stage.prior), '0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
-  return sourceScope.publish(publishScopeSuccessors(publishPageSuccessors(stage)));
+  return scope32.publish(sourceScope.publish(publishScopeSuccessors(publishPageSuccessors(stage))));
 }
 
 // A fresh July reconstruction still produces the independently reviewed July
@@ -575,9 +597,10 @@ export function kabeNoteHistory(rows, legacy = null) {
 // Require the entire original approval and the entire later profile.
 export function aphidNoteHistory(rows, legacy) {
   const entries = loadBatch('aph242');
-  const notes = new Map(rows.map(row => [row.record_id, row]));
+  let notes = new Map(rows.map(row => [row.record_id, row]));
   const july = new Map(legacy.map(row => [row.record_id, row]));
   assert.deepEqual([notes.size, rows.length, july.size, legacy.length], [242, 242, 235, 235]);
+  const scope32=scope32History(notes,new Set(entries.map(e=>e.row_id)),4,'Aphid');notes=scope32.previous;
   const methodRaw=fs.readFileSync(new URL('../../data/source_audits/c-methodscope21-original-2026-12-25.json',import.meta.url));
   assert.equal(sha(methodRaw),'7f0e4d13ae3c20a5a4daef718185edebe0804a1b2ba2c7a4e709b47a17276370','Aphid method scope ledger changed');
   const method=JSON.parse(methodRaw).changes.filter(c=>c.after.reference==='日本原色アブラムシ図鑑');
@@ -622,7 +645,7 @@ export function aphidNoteHistory(rows, legacy) {
   }
   assert.deepEqual([same, split, revised], [227, 7, 8]);
   if(hasMethod)for(const c of method)stage.approved.set(c.id,{...c.after});
-  return stage;
+  return scope32.publish(stage);
 }
 
 
@@ -688,8 +711,9 @@ function sourceScope2H072() {
 // The 198 source-6 records are a full July transaction. A canonical host
 // merge alone does not prove that their notes are an intact successor.
 export function assertSource6NotePopulation(rows) {
-  const notes = new Map(rows.map(row => [row.record_id, row]));
+  let notes = new Map(rows.map(row => [row.record_id, row]));
   assert.equal(notes.size, 198, 'Source6 duplicate or missing note');
+  notes=scope32History(notes,new Set(['note-hamushi6-audit-20260712-0098']),1,'Source6').previous;
   const fingerprint = population(notes);
   if (fingerprint === '8b9e2d8bf3da44e7d2af7601f661b225a0dcc7447b88a070b7c7130b5ce7d98c') return;
   const c=sourceScope2H072();
@@ -703,12 +727,13 @@ export function assertSource6NotePopulation(rows) {
 export function kanagawaNoteHistory(rows) {
   const entries = loadBatch('kh281');
   const selected = new Set(entries.map(e => e.row_id));
-  const notes = new Map();
+  let notes = new Map();
   for (const { record_id, insect_id, note_type, content, reference, page, year } of rows) {
     if (!selected.has(record_id)) continue;
     assert.ok(!notes.has(record_id), 'Duplicate Kanagawa note ' + record_id);
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
+  const scope32=scope32History(notes,selected,1,'Kanagawa');notes=scope32.previous;
   const c=sourceScope2H072();
   assert.ok(selected.has(c.id));
   const applied=encode(notes.get(c.id)||{})===encode(c.after);
@@ -716,5 +741,5 @@ export function kanagawaNoteHistory(rows) {
   const scope=sourceScope24History(notes,selected,1,'Kanagawa');
   const stage=scope.publish(verifyBatch('kh281', entries, beforeKanagawaClarifications(scope.previous, true)));
   if(applied){assert.deepEqual(stage.approved.get(c.id),c.before,c.id);stage.approved.set(c.id,c.after);}
-  return stage;
+  return scope32.publish(stage);
 }
