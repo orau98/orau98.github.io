@@ -58,7 +58,7 @@ export async function checkMobileResults(browser, origin) {
         throw new DOMException('Unavailable', 'NotAllowedError');
       } });
     });
-    for (const [group, name, graph] of [['moth', 'コナラキバガ', '#food-web'], ['plant', 'ドクダミ', '#plant-network']]) {
+    for (const [group, name, graph] of [['moth', 'コナラキバガ', '#food-web'], ['plant', 'ミカワスブタ', '#plant-network']]) {
       await page.goto(origin + '/' + group + '/' + encodeURIComponent(name) + '/');
       const body = page.locator('main [data-route-page]');
       await body.getByText('このページを共有', { exact: true }).first().waitFor();

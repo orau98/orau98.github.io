@@ -1,0 +1,225 @@
+{
+  "initial_parent": "c98a091a98783b8df314f5ac74b975eaf6c7f577",
+  "scope": "Eight new source-specific host records; unknown fields remain blank, no changes to other records.",
+  "before_sha256": "b30e9a87e766846248dbf99282470d6b41a411b24f2d329417c168992b27f335",
+  "after_sha256": "30b3fa2d04690ffe2aebc2bf619964ebcadd2cc3b88a769741e6192498b286d3",
+  "before_count": 22089,
+  "after_count": 22097,
+  "records": [
+    {
+      "record_id": "hostplant-yasuda1975-1787-chigoyuri",
+      "insect_id": "species-1787",
+      "plant_name": "チゴユリ",
+      "plant_family": "イヌサフラン科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "yasuda-1975-tortricinae-part2 p. 107",
+      "notes": "大阪で5月に摂食しているのが見つかったとの記述 / 虫態・利用部位は明記されていない"
+    },
+    {
+      "record_id": "hostplant-yasuda1975-1787-fuki",
+      "insect_id": "species-1787",
+      "plant_name": "フキ",
+      "plant_family": "キク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "yasuda-1975-tortricinae-part2 p. 107",
+      "notes": "大阪で5月に摂食しているのが見つかったとの記述 / 虫態・利用部位は明記されていない"
+    },
+    {
+      "record_id": "hostplant-yasuda1975-1787-dokudami",
+      "insect_id": "species-1787",
+      "plant_name": "ドクダミ",
+      "plant_family": "ドクダミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "yasuda-1975-tortricinae-part2 p. 107",
+      "notes": "大阪で5月に摂食しているのが見つかったとの記述 / 虫態・利用部位は明記されていない"
+    },
+    {
+      "record_id": "hostplant-yasuda1975-1637-momi",
+      "insect_id": "species-1637",
+      "plant_name": "モミ",
+      "plant_family": "マツ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yasuda-1975-tortricinae-part2 pp. 156–157",
+      "notes": "幼虫は針葉の先端から基部に向けて潜食し、針葉3～4本を綴るとの生活史記述 / 大阪府池田のモミ由来標本の記載あり"
+    },
+    {
+      "record_id": "hostplant-mori1995-5690-buna",
+      "insect_id": "species-5690",
+      "plant_name": "ブナ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "ga-tsushin-182-mori-champa-1995 p. 105",
+      "notes": "1994年7月17日、脊振山付近で3～4齢幼虫2頭がブナの葉を摂食 / 採集後の飼育では羽化に至らなかった"
+    },
+    {
+      "record_id": "hostplant-nakamura1995-2051-inumaki",
+      "insect_id": "species-2051",
+      "plant_name": "イヌマキ",
+      "plant_family": "マキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "ga-tsushin-186-p178-1 p. 178",
+      "notes": "1995年7月末、静岡県雄踏の庭でイヌマキを摂食していた幼虫1頭を発見し、飼育して羽化を確認"
+    },
+    {
+      "record_id": "hostplant-kohama2013-H684-hamasarutoriibara",
+      "insect_id": "species-H684",
+      "plant_name": "ハマサルトリイバラ",
+      "plant_family": "サルトリイバラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "若葉",
+      "life_stage": "成虫",
+      "reference": "kohama-2013-pulex92-lilioceris pp. 614–615",
+      "notes": "2012年5月16日、久米島大原で成虫1頭がハマサルトリイバラの若葉を摂食しているのを観察"
+    },
+    {
+      "record_id": "hostplant-kosugi2000-1812-chanoki",
+      "insect_id": "species-1812",
+      "plant_name": "チャノキ",
+      "plant_family": "ツバキ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "成熟葉",
+      "life_stage": "幼虫",
+      "reference": "kosugi-2000-homona-bt-leaf p. 157",
+      "notes": "1998年島田初倉・1999年清水伊佐布の茶園由来の2系統を人工飼料で累代飼育 / 25℃・16L8Dの室内実験で3齢幼虫にチャの成熟葉を供試し、摂食を調べた"
+    }
+  ],
+  "protected_sha256": {
+    "normalized_data/insects.csv": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+    "public/insects.csv": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df",
+    "data/source_audits/jhj154-myrica-gale-production.json": "cc0e00418b3c3a674c9afa87bc6e483f871dd3014a15d6dfdf5dc0b0430d3c1c"
+  },
+  "bibliography": {
+    "before_sha256": "5109a61e75ffc4792bd6dd6f03997279bd5c34e5dc6389787dec9075d77f263e",
+    "after_sha256": "e399df17f45ba30356714b1e49a8716a83e431797e7d6d78a366f7fd812855f3",
+    "entries": [
+      {
+        "key": "yasuda-1975-tortricinae-part2",
+        "type": "article",
+        "title": "The Tortricinae and Sparganothinae of Japan (Lepidoptera: Tortricidae) (Part II)",
+        "authors": [
+          "Tosiro Yasuda"
+        ],
+        "year": "1975",
+        "journal": "Bulletin of the University of Osaka Prefecture, Series B",
+        "volume": "27",
+        "pages": "79–251",
+        "doi": "10.24729/00009431",
+        "url": "https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf",
+        "pageLinks": {
+          "p. 107": "https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf#page=30",
+          "pp. 106–107": "https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf#page=29",
+          "pp. 156–157": "https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf#page=79"
+        }
+      },
+      {
+        "key": "ga-tsushin-182-mori-champa-1995",
+        "type": "article",
+        "title": "ブナについたキバラケンモンの幼虫",
+        "authors": [
+          "森展一"
+        ],
+        "year": "1995",
+        "journal": "蛾類通信",
+        "issue": "182",
+        "pages": "105",
+        "url": "https://publ.moth.jp/tsushin/151-200/jhj182.pdf",
+        "pageLinks": {
+          "p. 105": "https://publ.moth.jp/tsushin/151-200/jhj182.pdf#page=7"
+        }
+      },
+      {
+        "key": "kohama-2013-pulex92-lilioceris",
+        "type": "article",
+        "title": "オキナワクビナガハムシの久米島と渡名喜島からの記録と新食草の記録",
+        "authors": [
+          "小浜継雄"
+        ],
+        "year": "2013",
+        "journal": "Pulex",
+        "issue": "92",
+        "pages": "614–615",
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No92.pdf",
+        "pageLinks": {
+          "pp. 614–615": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No92.pdf#page=14"
+        }
+      },
+      {
+        "key": "kosugi-2000-homona-bt-leaf",
+        "type": "article",
+        "title": "チャハマキ幼虫に対するBT剤処理葉の摂食期間と殺虫効果との関係",
+        "authors": [
+          "小杉由紀夫"
+        ],
+        "year": "2000",
+        "journal": "関東東山病害虫研究会報",
+        "issue": "47",
+        "pages": "157–159",
+        "url": "https://www.jstage.jst.go.jp/article/ktpps1999/2000/47/2000_47_157/_pdf/-char/ja",
+        "pageLinks": {
+          "p. 157": "https://www.jstage.jst.go.jp/article/ktpps1999/2000/47/2000_47_157/_pdf/-char/ja#page=1"
+        }
+      }
+    ],
+    "reused": "ga-tsushin-186-p178-1 p. 178",
+    "added_raw": "  {\"key\": \"yasuda-1975-tortricinae-part2\", \"type\": \"article\", \"title\": \"The Tortricinae and Sparganothinae of Japan (Lepidoptera: Tortricidae) (Part II)\", \"authors\": [\"Tosiro Yasuda\"], \"year\": \"1975\", \"journal\": \"Bulletin of the University of Osaka Prefecture, Series B\", \"volume\": \"27\", \"pages\": \"79–251\", \"doi\": \"10.24729/00009431\", \"url\": \"https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf\", \"pageLinks\": {\"p. 107\": \"https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf#page=30\", \"pp. 106–107\": \"https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf#page=29\", \"pp. 156–157\": \"https://omu.repo.nii.ac.jp/record/9438/files/KJ00004360951.pdf#page=79\"}},\n  {\"key\": \"ga-tsushin-182-mori-champa-1995\", \"type\": \"article\", \"title\": \"ブナについたキバラケンモンの幼虫\", \"authors\": [\"森展一\"], \"year\": \"1995\", \"journal\": \"蛾類通信\", \"issue\": \"182\", \"pages\": \"105\", \"url\": \"https://publ.moth.jp/tsushin/151-200/jhj182.pdf\", \"pageLinks\": {\"p. 105\": \"https://publ.moth.jp/tsushin/151-200/jhj182.pdf#page=7\"}},\n  {\"key\": \"kohama-2013-pulex92-lilioceris\", \"type\": \"article\", \"title\": \"オキナワクビナガハムシの久米島と渡名喜島からの記録と新食草の記録\", \"authors\": [\"小浜継雄\"], \"year\": \"2013\", \"journal\": \"Pulex\", \"issue\": \"92\", \"pages\": \"614–615\", \"url\": \"https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No92.pdf\", \"pageLinks\": {\"pp. 614–615\": \"https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No92.pdf#page=14\"}},\n  {\"key\": \"kosugi-2000-homona-bt-leaf\", \"type\": \"article\", \"title\": \"チャハマキ幼虫に対するBT剤処理葉の摂食期間と殺虫効果との関係\", \"authors\": [\"小杉由紀夫\"], \"year\": \"2000\", \"journal\": \"関東東山病害虫研究会報\", \"issue\": \"47\", \"pages\": \"157–159\", \"url\": \"https://www.jstage.jst.go.jp/article/ktpps1999/2000/47/2000_47_157/_pdf/-char/ja\", \"pageLinks\": {\"p. 157\": \"https://www.jstage.jst.go.jp/article/ktpps1999/2000/47/2000_47_157/_pdf/-char/ja#page=1\"}},\n"
+  },
+  "source_evidence": [
+    {
+      "key": "yasuda-1975-tortricinae-part2",
+      "pdf_sha256": "f3ff2457016203f94277084d4d528edf26d7e8c0401a865da8afb3edb44f0528",
+      "printed_pages": [
+        106,
+        107,
+        156,
+        157
+      ]
+    },
+    {
+      "key": "ga-tsushin-182-mori-champa-1995",
+      "pdf_sha256": "8b650f1a1acf4392720138510052e2a21effaae8133ccfa0412d7137bea6feae",
+      "printed_pages": [
+        105
+      ]
+    },
+    {
+      "key": "ga-tsushin-186-p178-1",
+      "pdf_sha256": "ca4ec92c1170753924ea539e217765443602168f3d50eb3a337e506c8c9bce02",
+      "printed_pages": [
+        178
+      ]
+    },
+    {
+      "key": "kohama-2013-pulex92-lilioceris",
+      "pdf_sha256": "d5eb4690d207b1f2663b70a376b6d2069d1149bb6aaae31c9a8e78f42badd7e1",
+      "printed_pages": [
+        614,
+        615
+      ]
+    },
+    {
+      "key": "kosugi-2000-homona-bt-leaf",
+      "pdf_sha256": "71b2786ab6236a77b045ef5c5f2382163ad405f877499a06f1f5b37b53bf0d94",
+      "printed_pages": [
+        157
+      ]
+    }
+  ],
+  "added_raw": "hostplant-yasuda1975-1787-chigoyuri,species-1787,チゴユリ,イヌサフラン科,文献,,,yasuda-1975-tortricinae-part2 p. 107,大阪で5月に摂食しているのが見つかったとの記述 / 虫態・利用部位は明記されていない\r\nhostplant-yasuda1975-1787-fuki,species-1787,フキ,キク科,文献,,,yasuda-1975-tortricinae-part2 p. 107,大阪で5月に摂食しているのが見つかったとの記述 / 虫態・利用部位は明記されていない\r\nhostplant-yasuda1975-1787-dokudami,species-1787,ドクダミ,ドクダミ科,文献,,,yasuda-1975-tortricinae-part2 p. 107,大阪で5月に摂食しているのが見つかったとの記述 / 虫態・利用部位は明記されていない\r\nhostplant-yasuda1975-1637-momi,species-1637,モミ,マツ科,文献,葉,幼虫,yasuda-1975-tortricinae-part2 pp. 156–157,幼虫は針葉の先端から基部に向けて潜食し、針葉3～4本を綴るとの生活史記述 / 大阪府池田のモミ由来標本の記載あり\r\nhostplant-mori1995-5690-buna,species-5690,ブナ,ブナ科,野外（国内）,葉,幼虫,ga-tsushin-182-mori-champa-1995 p. 105,1994年7月17日、脊振山付近で3～4齢幼虫2頭がブナの葉を摂食 / 採集後の飼育では羽化に至らなかった\r\nhostplant-nakamura1995-2051-inumaki,species-2051,イヌマキ,マキ科,野外（国内）,葉,幼虫,ga-tsushin-186-p178-1 p. 178,1995年7月末、静岡県雄踏の庭でイヌマキを摂食していた幼虫1頭を発見し、飼育して羽化を確認\r\nhostplant-kohama2013-H684-hamasarutoriibara,species-H684,ハマサルトリイバラ,サルトリイバラ科,野外（国内）,若葉,成虫,kohama-2013-pulex92-lilioceris pp. 614–615,2012年5月16日、久米島大原で成虫1頭がハマサルトリイバラの若葉を摂食しているのを観察\r\nhostplant-kosugi2000-1812-chanoki,species-1812,チャノキ,ツバキ科,飼育（国内）,成熟葉,幼虫,kosugi-2000-homona-bt-leaf p. 157,1998年島田初倉・1999年清水伊佐布の茶園由来の2系統を人工飼料で累代飼育 / 25℃・16L8Dの室内実験で3齢幼虫にチャの成熟葉を供試し、摂食を調べた\r\n"
+}

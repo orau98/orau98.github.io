@@ -1,3 +1,5 @@
+import {projectHistoricalInstagramRead} from './helpers/instagram-refresh-successor.mjs';
+import {projectEightPriorRaw,projectEightPriorBib} from './helpers/eight-hosts-primary-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -6,12 +8,12 @@ import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {getSourceLink,getReferenceMeta,getCompactReferenceMeta} from '../src/utils/sourceLinks.js';
 import {buildHostPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
 import {myrica6024 as f,projectMyricaPriorRaw,projectMyricaPriorHostRows} from './helpers/jhj154-myrica-gale-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>projectHistoricalInstagramRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const records=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 const a=f.archived[0],c=f.changed[0];
 test('exact archived false Myrica host and source-page correction preserve every other raw row',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));assert.equal(sha(raw),f.after_host_csv_sha256);
+ const current=read('normalized_data/hostplants.csv');assert.equal(current,read('public/hostplants.csv'));const raw=projectEightPriorRaw(current,{strict:true});assert.equal(sha(raw),f.after_host_csv_sha256);
  const old=projectMyricaPriorRaw(raw,{strict:true}),before=records(old),now=records(raw);
  assert.equal(sha(old),f.before_host_csv_sha256);assert.equal(now.length,f.after_count);assert.equal(before.length,f.before_count);
  assert.deepEqual(now,before.filter(r=>r.record_id!==a.retired.record_id).map(r=>r.record_id===c.before.record_id?c.after:r));
@@ -21,7 +23,7 @@ test('exact archived false Myrica host and source-page correction preserve every
  const parsed=parseCsv(raw),r=toObjects(parsed).find(x=>x.record_id===c.after.record_id);
  for(const [k,v] of Object.entries(c.after))assert.throws(()=>projectMyricaPriorRaw(applyEdits(raw,parsed.records,[{recordIndex:r.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'-tamper'}]),{strict:true}),k);
  assert.throws(()=>projectMyricaPriorRaw(old,{strict:true}));
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(p==='src/utils/bibliographySupplement.js'?projectEightPriorBib(read(p),{strict:true}):read(p)),h,p);
 });
 test('exact original citation and reciprocal plant maps retain other species',()=>{
  assert.equal(getSourceLink(c.after.reference),f.source_images[0].url);
