@@ -1,0 +1,776 @@
+{
+  "base": "ec7d32a085e119cee8f6817d5b832eb613434722",
+  "scope": "Entire H685 current 17 raw records verified exact; 14 replacements, 3 archival candidates approved by root for isolated testing only. No public mutation. Preserve all unrelated raw bytes.",
+  "raw_delta": {
+    "before_sha256": "9aa6ef6d159d7a74666eb97977f35deaebad5af56943079e3d0e180800d6241f",
+    "after_sha256": "11bdcfa392530dd4786cc64e3c41859e5f7078987eb8d3c3e46798cf4ad247ab",
+    "before_count": 22130,
+    "after_count": 22127,
+    "total_before": 46520,
+    "total_after": 46517,
+    "replacement_count": 14,
+    "archive_count": 3,
+    "exact_changed_ids": [
+      "hostplant-007258",
+      "hostplant-007259",
+      "hostplant-007260",
+      "hostplant-007263",
+      "hostplant-007264",
+      "hostplant-007265",
+      "hostplant-007266",
+      "hostplant-007267",
+      "hostplant-007268",
+      "hostplant-007270",
+      "hostplant-007272",
+      "hostplant-007273",
+      "hostplant-007274",
+      "hostplant-007275",
+      "hostplant-007276",
+      "hostplant-007277",
+      "hostplant-007278"
+    ]
+  },
+  "sources": [
+    {
+      "key": "hamushi-notes-1",
+      "title": "日本産ハムシ科生態覚書 (1)",
+      "authors": [
+        "滝沢 春雄"
+      ],
+      "year": "2006",
+      "journal": "神奈川虫報",
+      "issue": "156",
+      "pages": "1-8",
+      "url": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
+      "pdf_sha256": "887228e02c5334f903c707eba09c071bc91993a18b3e7093abd7c073f60f0807",
+      "pageLinks": {
+        "p. 6": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
+        "p. 7": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view"
+      },
+      "source_pages": [
+        {
+          "printed": 6,
+          "pdf": 8,
+          "independent_rasters": [
+            "ee173fef88a07fe6e73e939756c271e1a83c8cd7b9f1a83841c27bd76aa222e5",
+            "214cde5110f54750b272642518701e643dc1c4b2c7d12125c998cc4669f4a683"
+          ],
+          "scope": "H685 オニユリ、テッポウユリ、カノコユリなど、サルトリイバラ; general leaf food. Same page H716 source クロバネ L.ruficollis 朝鮮半島ではヤマノイモ類; taxon and plant scope unbridged, not narrow Japanese H685."
+        },
+        {
+          "printed": 7,
+          "pdf": 9,
+          "independent_rasters": [
+            "36610dc129a0bc2627b138d6ff8de78166c5d108199fe1208dc3608b0fbb923d",
+            "dda90735d468db5e617c2ecc61e533947b18b45edf07bb3b30179e21690a613f"
+          ],
+          "scope": "H709 メヒシバ・オイシバ (source literal)・エノコログサ; H711 source O.erichsoni コムギ・カモジグサ; H710 エノコログサ・アワ; H713 イネ・キタヨシ・カモガヤ・チガヤ・マコモ. General leaf food, no individual direct event/stage."
+        }
+      ]
+    },
+    {
+      "key": "hamushi-notes-2",
+      "title": "日本産ハムシ科生態覚書 (2)",
+      "authors": [
+        "滝沢 春雄"
+      ],
+      "year": "2007",
+      "journal": "神奈川虫報",
+      "issue": "157",
+      "pages": "17-26",
+      "url": "https://drive.google.com/file/d/1adj-t2WBb_2HaWcvay7Gi7xLvLUlGOyu/view",
+      "pdf_sha256": "07ed5bcae141bd305a7a60b4a7560a769119ac9196e5bd0dfa6c163205d6ae3f",
+      "source_pages": [
+        {
+          "printed": 17,
+          "pdf": 19,
+          "independent_rasters": [
+            "1114b78e3c0a51ca1ce364b4aedd4c955ad1b1d1efd2b3763fd91ed890e4b768",
+            "d9a81914e33c4b8fb496e7788bc34019a6728252362f61b0b86ff527651d1626"
+          ],
+          "scope": "第2報ではハムシ亜科を扱う. Whole text pp17–26 no Lilioceris/ギョウジャニンニク/ヤマラッキョウ; exact citation cannot support two rows. No claim actual plant never eaten."
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "hostplant-007258",
+      "before_sha": "3f760e5d3198190bca78ec9b8db52519ce71e0130a9e2e02a505d2492b4573dc",
+      "after_sha": "d0fb9ddb0e35245f042c199d2c6ddaa602800f0da2291687fae85c9250cca64a",
+      "before": {
+        "record_id": "hostplant-007258",
+        "insect_id": "species-H685",
+        "plant_name": "オニユリ",
+        "plant_family": "ユリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007258",
+        "insect_id": "species-H685",
+        "plant_name": "オニユリ",
+        "plant_family": "ユリ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 6",
+        "notes": ""
+      },
+      "changed": [
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6403,
+      "original_text": "hostplant-007258,species-H685,オニユリ,ユリ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6403,
+      "corrected_text": "hostplant-007258,species-H685,オニユリ,ユリ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 6,\r\n"
+    },
+    {
+      "id": "hostplant-007259",
+      "before_sha": "3db11fa7fff15313a1d489c68fa158565e47785e7491189b7f7b704f344b84ee",
+      "after_sha": "de92966c77e58d0346b026cf86d29bf08746413216062a8c5b8c97f9f3feb830",
+      "before": {
+        "record_id": "hostplant-007259",
+        "insect_id": "species-H685",
+        "plant_name": "テッポウユリ",
+        "plant_family": "ユリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007259",
+        "insect_id": "species-H685",
+        "plant_name": "テッポウユリ",
+        "plant_family": "ユリ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 6",
+        "notes": ""
+      },
+      "changed": [
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6404,
+      "original_text": "hostplant-007259,species-H685,テッポウユリ,ユリ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6404,
+      "corrected_text": "hostplant-007259,species-H685,テッポウユリ,ユリ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 6,\r\n"
+    },
+    {
+      "id": "hostplant-007260",
+      "before_sha": "dd9b2decbd904d80cf7494e524582fa1eec8b5a3b65278d5be4c791c6fd81a57",
+      "after_sha": "ad48264f4820d64a8ac31d17835523d30e8d5d8b299c8194b0dd527456538d9b",
+      "before": {
+        "record_id": "hostplant-007260",
+        "insect_id": "species-H685",
+        "plant_name": "カノコユリ",
+        "plant_family": "ユリ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007260",
+        "insect_id": "species-H685",
+        "plant_name": "カノコユリ",
+        "plant_family": "ユリ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 6",
+        "notes": ""
+      },
+      "changed": [
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6405,
+      "original_text": "hostplant-007260,species-H685,カノコユリ,ユリ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6405,
+      "corrected_text": "hostplant-007260,species-H685,カノコユリ,ユリ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 6,\r\n"
+    },
+    {
+      "id": "hostplant-007263",
+      "before_sha": "b407fefc021b93e47838e4521474d747dfda550a0b134c563f29bb567f6cd389",
+      "before": {
+        "record_id": "hostplant-007263",
+        "insect_id": "species-H685",
+        "plant_name": "ヤマノイモ",
+        "plant_family": "ヤマノイモ科",
+        "observation_type": "国外",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+        "notes": ""
+      },
+      "after_sha": null,
+      "after": null,
+      "other_correct_relation_rows": [],
+      "strict_prior": true,
+      "original_index": 6406,
+      "original_text": "hostplant-007263,species-H685,ヤマノイモ,ヤマノイモ科,国外,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+      "after_index": null,
+      "corrected_text": null
+    },
+    {
+      "id": "hostplant-007264",
+      "before_sha": "81ea7faf6617d5441f18aa8b07f7c7d3bbbe178057b03fcd626be303500ae49b",
+      "after_sha": "e936387d944f12a72565668a2741b9273a951e770f2e7403bd9f8a1cae45416a",
+      "before": {
+        "record_id": "hostplant-007264",
+        "insect_id": "species-H685",
+        "plant_name": "メヒシバ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007264",
+        "insect_id": "species-H709",
+        "plant_name": "メヒシバ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6407,
+      "original_text": "hostplant-007264,species-H685,メヒシバ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6406,
+      "corrected_text": "hostplant-007264,species-H709,メヒシバ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007265",
+      "before_sha": "1ced7e41978a873679e01536e413b5242bd0fa180b311e1071dd49fb76964738",
+      "after_sha": "3b9b930a8023e66e048253c8ce62b7f7a900a72a30c11ee7bff2b888534cfbb1",
+      "before": {
+        "record_id": "hostplant-007265",
+        "insect_id": "species-H685",
+        "plant_name": "オイシバ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007265",
+        "insect_id": "species-H709",
+        "plant_name": "オイシバ",
+        "plant_family": "",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6408,
+      "original_text": "hostplant-007265,species-H685,オイシバ,,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6407,
+      "corrected_text": "hostplant-007265,species-H709,オイシバ,,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007266",
+      "before_sha": "1300c999b650854d77c8d608b453160ab7f1df4502e83c18f6717d9e249c5490",
+      "after_sha": "91070f4c4d6ae18075892de6702bdf8f1811f1583508183ab60b3247d1c8dc85",
+      "before": {
+        "record_id": "hostplant-007266",
+        "insect_id": "species-H685",
+        "plant_name": "エノコログサ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007266",
+        "insect_id": "species-H709",
+        "plant_name": "エノコログサ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6409,
+      "original_text": "hostplant-007266,species-H685,エノコログサ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6408,
+      "corrected_text": "hostplant-007266,species-H709,エノコログサ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007267",
+      "before_sha": "e3aecf7f2f52cb8061d344cac8059063af44f63e2061b896ca1f960f3c0085ad",
+      "before": {
+        "record_id": "hostplant-007267",
+        "insect_id": "species-H685",
+        "plant_name": "コムギ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+        "notes": ""
+      },
+      "after_sha": "6ce6e59811917266ba8ca45cb1c45e112123fe78d93c989b1818dec941ad7a70",
+      "after": {
+        "record_id": "hostplant-007267",
+        "insect_id": "species-H711",
+        "plant_name": "コムギ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "other_correct_relation_rows": [],
+      "strict_prior": true,
+      "original_index": 6410,
+      "original_text": "hostplant-007267,species-H685,コムギ,イネ科,,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+      "after_index": 6409,
+      "corrected_text": "hostplant-007267,species-H711,コムギ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007268",
+      "before_sha": "e3aea7079877db93c958eeab09256eafbf32a9ab49f1c5c76442fea05ef3ed16",
+      "before": {
+        "record_id": "hostplant-007268",
+        "insect_id": "species-H685",
+        "plant_name": "カモジグサ",
+        "plant_family": "イネ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+        "notes": ""
+      },
+      "after_sha": "ba3860c9fe0e162d313289e5f68e32e9c8356a0a53e4693b9156bb4ead7ffeaa",
+      "after": {
+        "record_id": "hostplant-007268",
+        "insect_id": "species-H711",
+        "plant_name": "カモジグサ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "other_correct_relation_rows": [],
+      "strict_prior": true,
+      "original_index": 6411,
+      "original_text": "hostplant-007268,species-H685,カモジグサ,イネ科,,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+      "after_index": 6410,
+      "corrected_text": "hostplant-007268,species-H711,カモジグサ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007270",
+      "before_sha": "1eb2838345d4ca0dcdcfe2d993a1ee96b86266e6874c4738b66e08a02665babe",
+      "after_sha": "743202c8a90ebaa4c1381a93a71224ef534cad84931d39922c6736898333d34c",
+      "before": {
+        "record_id": "hostplant-007270",
+        "insect_id": "species-H685",
+        "plant_name": "アワ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007270",
+        "insect_id": "species-H710",
+        "plant_name": "アワ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [
+        [
+          "hostplant-hhb-audit-20260712-0014",
+          "85523b71d05cf3f204c1b2f5a6492be96765ea27984328dc1295271ca48ce6f6",
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0014",
+            "insect_id": "species-H710",
+            "plant_name": "アワ",
+            "plant_family": "イネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          }
+        ]
+      ],
+      "before_matches_prior": true,
+      "original_index": 6412,
+      "original_text": "hostplant-007270,species-H685,アワ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6411,
+      "corrected_text": "hostplant-007270,species-H710,アワ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007272",
+      "before_sha": "edb28c5d0d72c2a1aae2c3950f5d858ab72ab5d27992d855c34e9ca11a1d8f0f",
+      "after_sha": "4a6b8fd2a1a3f92ab19194781e06bbc8df727680cac13b7089a49c183e176cc8",
+      "before": {
+        "record_id": "hostplant-007272",
+        "insect_id": "species-H685",
+        "plant_name": "イネ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007272",
+        "insect_id": "species-H713",
+        "plant_name": "イネ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [
+        [
+          "hostplant-hhb-audit-20260712-0011",
+          "ad9369cbb576a46d832d43624032f107fbb7404f8e1840b62444eab52ad48bc8",
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0011",
+            "insect_id": "species-H713",
+            "plant_name": "イネ",
+            "plant_family": "イネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          }
+        ]
+      ],
+      "before_matches_prior": true,
+      "original_index": 6413,
+      "original_text": "hostplant-007272,species-H685,イネ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6412,
+      "corrected_text": "hostplant-007272,species-H713,イネ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007273",
+      "before_sha": "1c63a375c052b480d1d9a693170d7d45ed4a2eb89c6f20f99f543000f8a8fdca",
+      "after_sha": "ec9566134f7da1ad0c49b7c8766e73aa4101778e3cfa47977aa479d4cf558c9b",
+      "before": {
+        "record_id": "hostplant-007273",
+        "insect_id": "species-H685",
+        "plant_name": "キタヨシ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007273",
+        "insect_id": "species-H713",
+        "plant_name": "キタヨシ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6414,
+      "original_text": "hostplant-007273,species-H685,キタヨシ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6413,
+      "corrected_text": "hostplant-007273,species-H713,キタヨシ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007274",
+      "before_sha": "874a37b7218ce650e1146c581ed70944f4f21746eb2b7c0779530f1e538aee57",
+      "after_sha": "1b89902ddb9219ecff55964706d0bb6ac6e282ae8e14a349d5fe95a2b397a1b8",
+      "before": {
+        "record_id": "hostplant-007274",
+        "insect_id": "species-H685",
+        "plant_name": "カモガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007274",
+        "insect_id": "species-H713",
+        "plant_name": "カモガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [
+        [
+          "hostplant-hhb-audit-20260712-0012",
+          "f095ca2fad74b4813fb525d9b0f1fe4dd2c3829e73a55a437ac1e81df05e852d",
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0012",
+            "insect_id": "species-H713",
+            "plant_name": "カモガヤ",
+            "plant_family": "イネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          }
+        ]
+      ],
+      "before_matches_prior": true,
+      "original_index": 6415,
+      "original_text": "hostplant-007274,species-H685,カモガヤ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6414,
+      "corrected_text": "hostplant-007274,species-H713,カモガヤ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007275",
+      "before_sha": "1d20ddf5035c0468094a9da61dc199ea46fd3894c56af77f414f5a862db7f342",
+      "after_sha": "b66d464193e1c81efc053fcbb0cc7de040661712713262a16bb1b58a74a6ca1e",
+      "before": {
+        "record_id": "hostplant-007275",
+        "insect_id": "species-H685",
+        "plant_name": "チガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007275",
+        "insect_id": "species-H713",
+        "plant_name": "チガヤ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [],
+      "before_matches_prior": true,
+      "original_index": 6416,
+      "original_text": "hostplant-007275,species-H685,チガヤ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6415,
+      "corrected_text": "hostplant-007275,species-H713,チガヤ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007276",
+      "before_sha": "662d29c5aceb3fae895b2d1e0a16f546da0a6fb822a15cc3798be97031aa1221",
+      "after_sha": "4ea520e74992fa57d716ba6a11abaaae67ea5dc4089f21dd8e237e32538295c6",
+      "before": {
+        "record_id": "hostplant-007276",
+        "insect_id": "species-H685",
+        "plant_name": "マコモ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007276",
+        "insect_id": "species-H713",
+        "plant_name": "マコモ",
+        "plant_family": "イネ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+        "notes": ""
+      },
+      "changed": [
+        "insect_id",
+        "observation_type",
+        "reference"
+      ],
+      "other_correct_relation_rows": [
+        [
+          "hostplant-hhb-audit-20260712-0013",
+          "7a963315313491b39d6240ba3428e757c7d6f86fad5fb518f1552c246873a95a",
+          {
+            "record_id": "hostplant-hhb-audit-20260712-0013",
+            "insect_id": "species-H713",
+            "plant_name": "マコモ",
+            "plant_family": "イネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          }
+        ]
+      ],
+      "before_matches_prior": true,
+      "original_index": 6417,
+      "original_text": "hostplant-007276,species-H685,マコモ,イネ科,野外（国内）,葉,,ハムシハンドブック,\r\n",
+      "after_index": 6416,
+      "corrected_text": "hostplant-007276,species-H713,マコモ,イネ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7,\r\n"
+    },
+    {
+      "id": "hostplant-007277",
+      "before_sha": "b47df31b97b26e6a85f48fdb6225706359805b7a2e0957d105499fe690e648d9",
+      "before": {
+        "record_id": "hostplant-007277",
+        "insect_id": "species-H685",
+        "plant_name": "ギョウジャニンニク",
+        "plant_family": "ヒガンバナ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (157): 日本産ハムシ科生態覚書 (2)",
+        "notes": ""
+      },
+      "after_sha": null,
+      "after": null,
+      "other_correct_relation_rows": [],
+      "strict_prior": true,
+      "original_index": 6418,
+      "original_text": "hostplant-007277,species-H685,ギョウジャニンニク,ヒガンバナ科,,葉,,神奈川虫報 (157): 日本産ハムシ科生態覚書 (2),\r\n",
+      "after_index": null,
+      "corrected_text": null
+    },
+    {
+      "id": "hostplant-007278",
+      "before_sha": "45b61c8cb4e209a25958ac37c73a8b7944cae4bc546dbbc7a0362559573a4cd5",
+      "before": {
+        "record_id": "hostplant-007278",
+        "insect_id": "species-H685",
+        "plant_name": "ヤマラッキョウ",
+        "plant_family": "ヒガンバナ科",
+        "observation_type": "",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "神奈川虫報 (157): 日本産ハムシ科生態覚書 (2)",
+        "notes": ""
+      },
+      "after_sha": null,
+      "after": null,
+      "other_correct_relation_rows": [],
+      "strict_prior": true,
+      "original_index": 6419,
+      "original_text": "hostplant-007278,species-H685,ヤマラッキョウ,ヒガンバナ科,,葉,,神奈川虫報 (157): 日本産ハムシ科生態覚書 (2),\r\n",
+      "after_index": null,
+      "corrected_text": null
+    }
+  ],
+  "bibliography": {
+    "src/utils/bibliography.js": {
+      "before_sha256": "211547ed47ee60f24b9cbae960fcf537692fd2ed1c23f975c038330a0faf023c",
+      "after_sha256": "213187bc7df60fbc08cf2dcf5670d90fc83b91b31a3be6d7da991d6395dd6480",
+      "changes": [
+        {
+          "before_index": 863,
+          "after_index": 863,
+          "before_lines": [
+            "      \"p. 5\": \"https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view\"\n"
+          ],
+          "after_lines": [
+            "      \"p. 5\": \"https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view\",\n",
+            "      \"p. 6\": \"https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view\",\n",
+            "      \"p. 7\": \"https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view\"\n"
+          ]
+        }
+      ]
+    }
+  },
+  "reverse_alias_evidence": {
+    "raw": "キタヨシ",
+    "canonical": "ヨシ",
+    "source": "https://www.kahaku.go.jp/research/activities/project/hotspot_japan/ryukyus/db/S576.html",
+    "scope": "Official museum plant DB lists キタヨシ as other Japanese name for ヨシ, Phragmites australis. Literal source name preserved in raw, existing alias unchanged."
+  }
+}
