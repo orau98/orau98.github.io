@@ -22096,3 +22096,13 @@ hostplant-mori1995-5690-buna,species-5690,ブナ,ブナ科,野外（国内）,�
 hostplant-nakamura1995-2051-inumaki,species-2051,イヌマキ,マキ科,野外（国内）,葉,幼虫,ga-tsushin-186-p178-1 p. 178,1995年7月末、静岡県雄踏の庭でイヌマキを摂食していた幼虫1頭を発見し、飼育して羽化を確認
 hostplant-kohama2013-H684-hamasarutoriibara,species-H684,ハマサルトリイバラ,サルトリイバラ科,野外（国内）,若葉,成虫,kohama-2013-pulex92-lilioceris pp. 614–615,2012年5月16日、久米島大原で成虫1頭がハマサルトリイバラの若葉を摂食しているのを観察
 hostplant-kosugi2000-1812-chanoki,species-1812,チャノキ,ツバキ科,飼育（国内）,成熟葉,幼虫,kosugi-2000-homona-bt-leaf p. 157,1998年島田初倉・1999年清水伊佐布の茶園由来の2系統を人工飼料で累代飼育 / 25℃・16L8Dの室内実験で3齢幼虫にチャの成熟葉を供試し、摂食を調べた
+hostplant-matsumoto1958-2410-kuzu,species-2410,クズ,マメ科,野外（国内）,果実,幼虫,matsumoto-kurosawa-1958-soybean-pod-borer p. 189,北海道札幌郡手稲町西野の野生クズから1955年9月に老熟幼虫を採集し、約30頭が生き残り、翌年7月上旬に羽化 / 1956年9月下旬に同地点のクズの莢で卵と若齢幼虫を確認（図1） / 原報は野生寄主として同定 / 原報表記は Pueraria lobata、亜種は未指定
+hostplant-matsumoto1958-2410-daizu,species-2410,ダイズ,マメ科,野外（国内）,果実,幼虫,matsumoto-kurosawa-1958-soybean-pod-borer p. 190,1957年、北海道西野のクズ自生地に接する実験栽培ダイズで9月5日に莢内幼虫、10月5日に被害莢・被害粒を確認 / 別の室内試験ではクズ由来1齢幼虫10頭をダイズ莢に接種し、2頭が老熟、そのうち1頭が羽化
+hostplant-matsumoto1958-2410-ingen,species-2410,インゲンマメ,マメ科,飼育（国内）,果実,幼虫,matsumoto-kurosawa-1958-soybean-pod-borer p. 191,室内試験で卵をインゲンマメの莢に接種し、孵化幼虫が莢を貫通 / 孵化当初からインゲンマメで飼育し羽化成虫を得た / 野外利用は未記載
+hostplant-yano1963-2538-tatsunami,species-2538,タツナミソウ,シソ科,飼育（国内）,葉,幼虫,yano-1963-pterophoridae p. 158,原報の幼生期記載は Scutellaria indica L. から飼育した材料に基づく / 幼虫は通常葉裏を食べる / 植物の変種と個別の摂食日は記載されていない
+hostplant-kita1978-5411-urajirogashi,species-5411,ウラジロガシ,ブナ科,飼育（国内）,,幼虫,kita-1978-catocala-hyperconnexa p. 610,アラカシから採集した幼虫の飼育中、終齢幼虫に試みにウラジロガシを与えるとよく摂食した / 利用部位、ウラジロガシでの全齢飼育・野外利用は明記されていない
+hostplant-okurayuma1974-22960-oobayashabushi,species-22960,オオバヤシャブシ,カバノキ科,文献,,幼虫,okura-yuma-1974-rokko-cerambycidae p. 18,東六甲周辺の調査報文に、幼虫がオオバヤシャブシを食べるとの記述 / 利用部位・個別観察日時・直接咬食を目撃した方法は記載されていない
+hostplant-miyagawayano1999-23046-tannasawafutagi,species-23046,タンナサワフタギ,ハイノキ科,文献,葉,成虫,miyagawa-yano-1999-geihoku-longicorn p. 45,広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明
+hostplant-miyagawayano1999-23046-natsutsubaki,species-23046,ナツツバキ,ツバキ科,文献,葉,成虫,miyagawa-yano-1999-geihoku-longicorn p. 45,広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明
+hostplant-imura1994-22986-katsura,species-22986,カツラ,カツラ科,文献,葉,成虫,imura-1994-ishikawa-cerambycidae-15 p. 9,石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明
+hostplant-imura1994-23014-katsura,species-23014,カツラ,カツラ科,文献,葉,成虫,imura-1994-ishikawa-cerambycidae-15 p. 9,石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明

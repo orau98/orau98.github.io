@@ -1,3 +1,4 @@
+import {projectTenPriorRaw,projectTenPriorBib} from './helpers/ten-hosts-primary-successor.mjs';
 import {projectElevenMothNomenclaturePriorCsv} from './helpers/eleven-moth-nomenclature-successor.mjs';
 import {projectHistoricalInstagramRead} from './helpers/instagram-refresh-successor.mjs';
 import assert from 'node:assert/strict';
@@ -12,6 +13,8 @@ import {buildHostPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLi
 import {eightHosts as f,projectEightPriorRaw,projectEightPriorHostRows,projectEightPriorBib} from './helpers/eight-hosts-primary-successor.mjs';
 const read=p=>{
  const raw=projectHistoricalInstagramRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+ if(['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p))return projectTenPriorRaw(raw);
+ if(p==='src/utils/bibliographySupplement.js')return projectTenPriorBib(raw);
  return ['normalized_data/insects.csv','public/insects.csv'].includes(p)?projectElevenMothNomenclaturePriorCsv(raw):raw;
 };
 const sha=x=>createHash('sha256').update(x).digest('hex');

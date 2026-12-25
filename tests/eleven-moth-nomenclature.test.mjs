@@ -1,3 +1,4 @@
+import {projectTenPriorRaw,projectTenPriorBib} from './helpers/ten-hosts-primary-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -7,7 +8,11 @@ import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,splitInsectScienti
 import {findInsectByRouteName,buildInsectPath} from '../src/utils/insectSlug.js';
 import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
 import {elevenMothNomenclature as f,projectElevenMothNomenclaturePriorCsv,projectElevenRouteHistoryPrior} from './helpers/eleven-moth-nomenclature-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>{const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+ if(['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p))return projectTenPriorRaw(raw);
+ if(p==='src/utils/bibliographySupplement.js')return projectTenPriorBib(raw);
+ return raw;
+};
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const rows=raw=>toObjects(parseCsv(raw)).map(({__recordIndex,...r})=>r);
 test('eleven exact source-backed names preserve all other raw rows and protected data',()=>{

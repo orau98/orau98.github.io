@@ -1,0 +1,366 @@
+{
+  "scope": "次バッチ用の10寄主候補。現在の公開H22097との照合済みだが、PR292の公開完了後に最新H/I/N・植物辞書を再照合し、出典URL・役割・前値・差分・CIを検証するまで一切公開しない。",
+  "base_host_sha256": "30b3fa2d04690ffe2aebc2bf619964ebcadd2cc3b88a769741e6192498b286d3",
+  "sources": [
+    {
+      "key": "matsumoto-kurosawa-1958-soybean-pod-borer",
+      "type": "article",
+      "title": "マメシンクイガ (Grapholitha glycinivorella MATSUMURA) の新寄主植物について",
+      "authors": [
+        "松本 蕃",
+        "黒沢 強"
+      ],
+      "year": "1958",
+      "journal": "日本応用動物昆虫学会誌",
+      "volume": "2",
+      "issue": "3",
+      "pages": "189–191",
+      "doi": "10.1303/jjaez.2.189",
+      "url": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja",
+      "pageLinks": {
+        "p. 189": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=1",
+        "p. 190": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=2",
+        "p. 191": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=3"
+      },
+      "evidence_sha256": "86b9155bda14cb41abf0b543a6a6d578fac8494f5ac6098804a19dc2d6b80fcd",
+      "evidence": "C/D/root actual PDF pp189–191. Root p189 Fig1 wild kudzu pod eggs and young larva; p190 source field trial and inoculation, p191 common bean oviposition inoculation, entry into pods and captive adult. Crossref DOI metadata independently verified English title, Shigeru Matsumoto, Tsuyoshi Kurosawa, pages 189–191."
+    },
+    {
+      "key": "yano-1963-pterophoridae",
+      "type": "article",
+      "title": "Taxonomic and Biological Studies of Pterophoridae of Japan (Lepidoptera)",
+      "authors": [
+        "Koji Yano"
+      ],
+      "year": "1963",
+      "journal": "Pacific Insects",
+      "volume": "5",
+      "issue": "1",
+      "pages": "65–209",
+      "url": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf",
+      "pageLinks": {
+        "p. 158": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=94"
+      },
+      "evidence_sha256": "845c42eb4b1655f452d77598de365e24061aa8587cbe3cfac927c6e544e60c95",
+      "evidence": "Prey/D/root actual p158: description based on specimens reared from Scutellaria indica, larvae usually eat leaf underside, pupation separate; source Scutellaria discolor is earlier cited material not included."
+    },
+    {
+      "key": "kita-1978-catocala-hyperconnexa",
+      "type": "article",
+      "title": "ふたたびアラカシよりアミメキシタバ幼虫を採集",
+      "authors": [
+        "喜多 斉"
+      ],
+      "year": "1978",
+      "journal": "蛾類通信",
+      "volume": "97",
+      "pages": "610",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs95-98.pdf",
+      "pageLinks": {
+        "p. 610": "https://publ.moth.jp/tsushin/1-99/jhs95-98.pdf#page=40"
+      },
+      "evidence_sha256": "0d3add6ac47417ea1c66ab454cbfaae56beb3f3deb637193d028e88cc3cf0ae40",
+      "evidence": "B/D actual PDF40. Original expressly terminal larva accepted ウラジロガシ in captive supply; アラカシ main rearing, no claim 全齢/野外. Plant part not explicit in alternative supply."
+    },
+    {
+      "key": "okura-yuma-1974-rokko-cerambycidae",
+      "type": "article",
+      "title": "東六甲付近のカミキリムシ",
+      "authors": [
+        "大倉 幸彦",
+        "遊磨 正秀"
+      ],
+      "year": "1974",
+      "journal": "きべりはむし",
+      "volume": "2",
+      "issue": "2",
+      "pages": "15–20",
+      "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol2_2/kiberihamushi_2_2.pdf",
+      "pageLinks": {
+        "p. 18": "https://www.konchukan.net/pdf/kiberihamushi/Vol2_2/kiberihamushi_2_2.pdf#page=20"
+      },
+      "evidence_sha256": "e03bbef6b259a4ddcf95dec1c1d9a00dafe5344c95e010909ea5907572155029",
+      "evidence": "Family/D original p18 item40, title page p15 author corrected to 大倉・遊磨 official index. Author reports larvae eat オオバヤシャブシ; part, direct individual feeding event date not specified."
+    },
+    {
+      "key": "miyagawa-yano-1999-geihoku-longicorn",
+      "type": "article",
+      "title": "広島県芸北町のカミキリムシ",
+      "authors": [
+        "宮川 和夫",
+        "矢野 立志"
+      ],
+      "year": "1999",
+      "journal": "高原の自然史",
+      "volume": "4",
+      "pages": "27–59",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12073.pdf",
+      "pageLinks": {
+        "p. 45": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12073.pdf#page=47"
+      },
+      "evidence_sha256": "1dcfed536d4b2b474876ad81ed3536ce2ab0c6eba38045b9a5d43c26a447796d",
+      "evidence": "root/Family/D actual p45 source author statement adult P. simulans feeds leaves タンナサワフタギ/サワフタギ/ナツツバキ line-shaped; separate nearby specimen dates unlinked; existing サワフタギ preserved."
+    },
+    {
+      "key": "imura-1994-ishikawa-cerambycidae-15",
+      "type": "article",
+      "title": "石川県のカミキリムシ科（その15）",
+      "authors": [
+        "井村 正行"
+      ],
+      "year": "1994",
+      "journal": "翔",
+      "volume": "108",
+      "pages": "9–11",
+      "url": "https://100man.merl.jp/tobu/pdf/Tobu_108.pdf",
+      "pageLinks": {
+        "p. 9": "https://100man.merl.jp/tobu/pdf/Tobu_108.pdf#page=10"
+      },
+      "evidence_sha256": "7e095e3174fe472a0e4361201aa3ecbe77b2358e0d205e7f634917b7d5fa43c4",
+      "evidence": "Family/D actual p9 items245 and246 author confirms adults post-feed on live leaves of シナノキ/カツラ; below specimen records not necessarily same feeding event; both existing シナノキ links preserved."
+    }
+  ],
+  "botanical_scope": {
+    "タツナミソウ": "Public plant-details map scientificName Scutellaria indica (species level exactly), although underlying Japanese wild-plant profile var.indica; source species written verbatim in notes.",
+    "クズ": "Original explicitly Japanese クズ, Pueraria lobata; public Japanese standard Ylist scientificName Pueraria lobata subsp. lobata; source rank in notes, no taxonomic claim of source subspecies."
+  },
+  "initial_parent": "50fcc9a6f51e87a5bf8f65b9d37fbb0b866841d2",
+  "before_sha256": "30b3fa2d04690ffe2aebc2bf619964ebcadd2cc3b88a769741e6192498b286d3",
+  "after_sha256": "ce4caceccd1c7d002a82700c11d3fc239fffc39a9f73232b3450a2d50d8cca23",
+  "before_count": 22097,
+  "after_count": 22107,
+  "records": [
+    {
+      "record_id": "hostplant-matsumoto1958-2410-kuzu",
+      "insect_id": "species-2410",
+      "plant_name": "クズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "matsumoto-kurosawa-1958-soybean-pod-borer p. 189",
+      "notes": "北海道札幌郡手稲町西野の野生クズから1955年9月に老熟幼虫を採集し、約30頭が生き残り、翌年7月上旬に羽化 / 1956年9月下旬に同地点のクズの莢で卵と若齢幼虫を確認（図1） / 原報は野生寄主として同定 / 原報表記は Pueraria lobata、亜種は未指定"
+    },
+    {
+      "record_id": "hostplant-matsumoto1958-2410-daizu",
+      "insect_id": "species-2410",
+      "plant_name": "ダイズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "matsumoto-kurosawa-1958-soybean-pod-borer p. 190",
+      "notes": "1957年、北海道西野のクズ自生地に接する実験栽培ダイズで9月5日に莢内幼虫、10月5日に被害莢・被害粒を確認 / 別の室内試験ではクズ由来1齢幼虫10頭をダイズ莢に接種し、2頭が老熟、そのうち1頭が羽化"
+    },
+    {
+      "record_id": "hostplant-matsumoto1958-2410-ingen",
+      "insect_id": "species-2410",
+      "plant_name": "インゲンマメ",
+      "plant_family": "マメ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "matsumoto-kurosawa-1958-soybean-pod-borer p. 191",
+      "notes": "室内試験で卵をインゲンマメの莢に接種し、孵化幼虫が莢を貫通 / 孵化当初からインゲンマメで飼育し羽化成虫を得た / 野外利用は未記載"
+    },
+    {
+      "record_id": "hostplant-yano1963-2538-tatsunami",
+      "insect_id": "species-2538",
+      "plant_name": "タツナミソウ",
+      "plant_family": "シソ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yano-1963-pterophoridae p. 158",
+      "notes": "原報の幼生期記載は Scutellaria indica L. から飼育した材料に基づく / 幼虫は通常葉裏を食べる / 植物の変種と個別の摂食日は記載されていない"
+    },
+    {
+      "record_id": "hostplant-kita1978-5411-urajirogashi",
+      "insect_id": "species-5411",
+      "plant_name": "ウラジロガシ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "kita-1978-catocala-hyperconnexa p. 610",
+      "notes": "アラカシから採集した幼虫の飼育中、終齢幼虫に試みにウラジロガシを与えるとよく摂食した / 利用部位、ウラジロガシでの全齢飼育・野外利用は明記されていない"
+    },
+    {
+      "record_id": "hostplant-okurayuma1974-22960-oobayashabushi",
+      "insect_id": "species-22960",
+      "plant_name": "オオバヤシャブシ",
+      "plant_family": "カバノキ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "okura-yuma-1974-rokko-cerambycidae p. 18",
+      "notes": "東六甲周辺の調査報文に、幼虫がオオバヤシャブシを食べるとの記述 / 利用部位・個別観察日時・直接咬食を目撃した方法は記載されていない"
+    },
+    {
+      "record_id": "hostplant-miyagawayano1999-23046-tannasawafutagi",
+      "insect_id": "species-23046",
+      "plant_name": "タンナサワフタギ",
+      "plant_family": "ハイノキ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "miyagawa-yano-1999-geihoku-longicorn p. 45",
+      "notes": "広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明"
+    },
+    {
+      "record_id": "hostplant-miyagawayano1999-23046-natsutsubaki",
+      "insect_id": "species-23046",
+      "plant_name": "ナツツバキ",
+      "plant_family": "ツバキ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "miyagawa-yano-1999-geihoku-longicorn p. 45",
+      "notes": "広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明"
+    },
+    {
+      "record_id": "hostplant-imura1994-22986-katsura",
+      "insect_id": "species-22986",
+      "plant_name": "カツラ",
+      "plant_family": "カツラ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "imura-1994-ishikawa-cerambycidae-15 p. 9",
+      "notes": "石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明"
+    },
+    {
+      "record_id": "hostplant-imura1994-23014-katsura",
+      "insect_id": "species-23014",
+      "plant_name": "カツラ",
+      "plant_family": "カツラ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "imura-1994-ishikawa-cerambycidae-15 p. 9",
+      "notes": "石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明"
+    }
+  ],
+  "added_raw": "hostplant-matsumoto1958-2410-kuzu,species-2410,クズ,マメ科,野外（国内）,果実,幼虫,matsumoto-kurosawa-1958-soybean-pod-borer p. 189,北海道札幌郡手稲町西野の野生クズから1955年9月に老熟幼虫を採集し、約30頭が生き残り、翌年7月上旬に羽化 / 1956年9月下旬に同地点のクズの莢で卵と若齢幼虫を確認（図1） / 原報は野生寄主として同定 / 原報表記は Pueraria lobata、亜種は未指定\r\nhostplant-matsumoto1958-2410-daizu,species-2410,ダイズ,マメ科,野外（国内）,果実,幼虫,matsumoto-kurosawa-1958-soybean-pod-borer p. 190,1957年、北海道西野のクズ自生地に接する実験栽培ダイズで9月5日に莢内幼虫、10月5日に被害莢・被害粒を確認 / 別の室内試験ではクズ由来1齢幼虫10頭をダイズ莢に接種し、2頭が老熟、そのうち1頭が羽化\r\nhostplant-matsumoto1958-2410-ingen,species-2410,インゲンマメ,マメ科,飼育（国内）,果実,幼虫,matsumoto-kurosawa-1958-soybean-pod-borer p. 191,室内試験で卵をインゲンマメの莢に接種し、孵化幼虫が莢を貫通 / 孵化当初からインゲンマメで飼育し羽化成虫を得た / 野外利用は未記載\r\nhostplant-yano1963-2538-tatsunami,species-2538,タツナミソウ,シソ科,飼育（国内）,葉,幼虫,yano-1963-pterophoridae p. 158,原報の幼生期記載は Scutellaria indica L. から飼育した材料に基づく / 幼虫は通常葉裏を食べる / 植物の変種と個別の摂食日は記載されていない\r\nhostplant-kita1978-5411-urajirogashi,species-5411,ウラジロガシ,ブナ科,飼育（国内）,,幼虫,kita-1978-catocala-hyperconnexa p. 610,アラカシから採集した幼虫の飼育中、終齢幼虫に試みにウラジロガシを与えるとよく摂食した / 利用部位、ウラジロガシでの全齢飼育・野外利用は明記されていない\r\nhostplant-okurayuma1974-22960-oobayashabushi,species-22960,オオバヤシャブシ,カバノキ科,文献,,幼虫,okura-yuma-1974-rokko-cerambycidae p. 18,東六甲周辺の調査報文に、幼虫がオオバヤシャブシを食べるとの記述 / 利用部位・個別観察日時・直接咬食を目撃した方法は記載されていない\r\nhostplant-miyagawayano1999-23046-tannasawafutagi,species-23046,タンナサワフタギ,ハイノキ科,文献,葉,成虫,miyagawa-yano-1999-geihoku-longicorn p. 45,広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明\r\nhostplant-miyagawayano1999-23046-natsutsubaki,species-23046,ナツツバキ,ツバキ科,文献,葉,成虫,miyagawa-yano-1999-geihoku-longicorn p. 45,広島県芸北町の報文で、成虫がタンナサワフタギ・サワフタギ・ナツツバキなどの葉を線状に食べると記載 / 個別の摂食日時は不明\r\nhostplant-imura1994-22986-katsura,species-22986,カツラ,カツラ科,文献,葉,成虫,imura-1994-ishikawa-cerambycidae-15 p. 9,石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明\r\nhostplant-imura1994-23014-katsura,species-23014,カツラ,カツラ科,文献,葉,成虫,imura-1994-ishikawa-cerambycidae-15 p. 9,石川県の報文で成虫がシナノキやカツラの生葉を後食しているのを著者が確認 / 後続の標本記録と摂食日時の対応は不明\r\n",
+  "protected_sha256": {
+    "normalized_data/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "public/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831"
+  },
+  "bibliography": {
+    "before_sha256": "e399df17f45ba30356714b1e49a8716a83e431797e7d6d78a366f7fd812855f3",
+    "after_sha256": "a259fc5d9352a67966d7084371df50080ef4908833708b7f2fcb9f7431196e89",
+    "entries": [
+      {
+        "key": "matsumoto-kurosawa-1958-soybean-pod-borer",
+        "type": "article",
+        "title": "マメシンクイガ (Grapholitha glycinivorella MATSUMURA) の新寄主植物について",
+        "authors": [
+          "松本 蕃",
+          "黒沢 強"
+        ],
+        "year": "1958",
+        "journal": "日本応用動物昆虫学会誌",
+        "volume": "2",
+        "issue": "3",
+        "pages": "189–191",
+        "doi": "10.1303/jjaez.2.189",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja",
+        "pageLinks": {
+          "p. 189": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=1",
+          "p. 190": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=2",
+          "p. 191": "https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=3"
+        }
+      },
+      {
+        "key": "yano-1963-pterophoridae",
+        "type": "article",
+        "title": "Taxonomic and Biological Studies of Pterophoridae of Japan (Lepidoptera)",
+        "authors": [
+          "Koji Yano"
+        ],
+        "year": "1963",
+        "journal": "Pacific Insects",
+        "volume": "5",
+        "issue": "1",
+        "pages": "65–209",
+        "url": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf",
+        "pageLinks": {
+          "p. 158": "https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=94"
+        }
+      },
+      {
+        "key": "kita-1978-catocala-hyperconnexa",
+        "type": "article",
+        "title": "ふたたびアラカシよりアミメキシタバ幼虫を採集",
+        "authors": [
+          "喜多 斉"
+        ],
+        "year": "1978",
+        "journal": "蛾類通信",
+        "volume": "97",
+        "pages": "610",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs95-98.pdf",
+        "pageLinks": {
+          "p. 610": "https://publ.moth.jp/tsushin/1-99/jhs95-98.pdf#page=40"
+        }
+      },
+      {
+        "key": "okura-yuma-1974-rokko-cerambycidae",
+        "type": "article",
+        "title": "東六甲付近のカミキリムシ",
+        "authors": [
+          "大倉 幸彦",
+          "遊磨 正秀"
+        ],
+        "year": "1974",
+        "journal": "きべりはむし",
+        "volume": "2",
+        "issue": "2",
+        "pages": "15–20",
+        "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol2_2/kiberihamushi_2_2.pdf",
+        "pageLinks": {
+          "p. 18": "https://www.konchukan.net/pdf/kiberihamushi/Vol2_2/kiberihamushi_2_2.pdf#page=20"
+        }
+      },
+      {
+        "key": "miyagawa-yano-1999-geihoku-longicorn",
+        "type": "article",
+        "title": "広島県芸北町のカミキリムシ",
+        "authors": [
+          "宮川 和夫",
+          "矢野 立志"
+        ],
+        "year": "1999",
+        "journal": "高原の自然史",
+        "volume": "4",
+        "pages": "27–59",
+        "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12073.pdf",
+        "pageLinks": {
+          "p. 45": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12073.pdf#page=47"
+        }
+      },
+      {
+        "key": "imura-1994-ishikawa-cerambycidae-15",
+        "type": "article",
+        "title": "石川県のカミキリムシ科（その15）",
+        "authors": [
+          "井村 正行"
+        ],
+        "year": "1994",
+        "journal": "翔",
+        "volume": "108",
+        "pages": "9–11",
+        "url": "https://100man.merl.jp/tobu/pdf/Tobu_108.pdf",
+        "pageLinks": {
+          "p. 9": "https://100man.merl.jp/tobu/pdf/Tobu_108.pdf#page=10"
+        }
+      }
+    ],
+    "added_raw": "  {\"key\": \"matsumoto-kurosawa-1958-soybean-pod-borer\", \"type\": \"article\", \"title\": \"マメシンクイガ (Grapholitha glycinivorella MATSUMURA) の新寄主植物について\", \"authors\": [\"松本 蕃\", \"黒沢 強\"], \"year\": \"1958\", \"journal\": \"日本応用動物昆虫学会誌\", \"volume\": \"2\", \"issue\": \"3\", \"pages\": \"189–191\", \"doi\": \"10.1303/jjaez.2.189\", \"url\": \"https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja\", \"pageLinks\": {\"p. 189\": \"https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=1\", \"p. 190\": \"https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=2\", \"p. 191\": \"https://www.jstage.jst.go.jp/article/jjaez1957/2/3/2_3_189/_pdf/-char/ja#page=3\"}},\n  {\"key\": \"yano-1963-pterophoridae\", \"type\": \"article\", \"title\": \"Taxonomic and Biological Studies of Pterophoridae of Japan (Lepidoptera)\", \"authors\": [\"Koji Yano\"], \"year\": \"1963\", \"journal\": \"Pacific Insects\", \"volume\": \"5\", \"issue\": \"1\", \"pages\": \"65–209\", \"url\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf\", \"pageLinks\": {\"p. 158\": \"https://hbs.bishopmuseum.org/pi/pdf/5%281%29-65.pdf#page=94\"}},\n  {\"key\": \"kita-1978-catocala-hyperconnexa\", \"type\": \"article\", \"title\": \"ふたたびアラカシよりアミメキシタバ幼虫を採集\", \"authors\": [\"喜多 斉\"], \"year\": \"1978\", \"journal\": \"蛾類通信\", \"volume\": \"97\", \"pages\": \"610\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs95-98.pdf\", \"pageLinks\": {\"p. 610\": \"https://publ.moth.jp/tsushin/1-99/jhs95-98.pdf#page=40\"}},\n  {\"key\": \"okura-yuma-1974-rokko-cerambycidae\", \"type\": \"article\", \"title\": \"東六甲付近のカミキリムシ\", \"authors\": [\"大倉 幸彦\", \"遊磨 正秀\"], \"year\": \"1974\", \"journal\": \"きべりはむし\", \"volume\": \"2\", \"issue\": \"2\", \"pages\": \"15–20\", \"url\": \"https://www.konchukan.net/pdf/kiberihamushi/Vol2_2/kiberihamushi_2_2.pdf\", \"pageLinks\": {\"p. 18\": \"https://www.konchukan.net/pdf/kiberihamushi/Vol2_2/kiberihamushi_2_2.pdf#page=20\"}},\n  {\"key\": \"miyagawa-yano-1999-geihoku-longicorn\", \"type\": \"article\", \"title\": \"広島県芸北町のカミキリムシ\", \"authors\": [\"宮川 和夫\", \"矢野 立志\"], \"year\": \"1999\", \"journal\": \"高原の自然史\", \"volume\": \"4\", \"pages\": \"27–59\", \"url\": \"https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12073.pdf\", \"pageLinks\": {\"p. 45\": \"https://www.town.kitahiroshima.lg.jp/uploaded/attachment/12073.pdf#page=47\"}},\n  {\"key\": \"imura-1994-ishikawa-cerambycidae-15\", \"type\": \"article\", \"title\": \"石川県のカミキリムシ科（その15）\", \"authors\": [\"井村 正行\"], \"year\": \"1994\", \"journal\": \"翔\", \"volume\": \"108\", \"pages\": \"9–11\", \"url\": \"https://100man.merl.jp/tobu/pdf/Tobu_108.pdf\", \"pageLinks\": {\"p. 9\": \"https://100man.merl.jp/tobu/pdf/Tobu_108.pdf#page=10\"}},\n"
+  }
+}
