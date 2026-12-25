@@ -17,7 +17,7 @@ const byId=new Map();
 for(const r of f.raw){if(!byId.has(r.insect_id))byId.set(r.insect_id,{id:r.insect_id,name:r.insect_id,hostPlantsDetailed:[]});byId.get(r.insect_id).hostPlantsDetailed.push({name:r.plant_name,family:r.plant_family,observationType:r.observation_type,plantPart:r.plant_part,lifeStage:r.life_stage,notes:r.notes});}
 const inputs=[...byId.values()],ids=(...names)=>[...new Set(f.raw.filter(r=>names.includes(r.plant_name)).map(r=>r.insect_id))].sort();
 test('exact current 23 raw rows protected and source identity guarded, no host data change',()=>{
- assert.equal(sha(bytes),'ba25ce2ce15689fd1628997600ce0c4be566f041b50be9ea72e9f1119aa38539');for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ assert.equal(sha(bytes),'fe46cc20ac376b5bbd96ac975ce37d6fc5b59b8d22b0ade5cd63d1b9c34efa64');for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
  assert.deepEqual(hosts.filter(r=>labels.includes(r.plant_name)),f.raw);assert.deepEqual(profiles.filter(r=>labels.includes(r.plant_name)),f.profiles);
  assert.deepEqual(Object.fromEntries(labels.map(n=>[n,source.plants[n]||null])),f.ylist_before);assert.deepEqual(Object.fromEntries(labels.map(n=>[n,source.aliasToCanonical[n]||null])),f.alias_before);
  const prior=structuredClone(source),ds=buildHostPlantDataset(inputs,source,profiles),d=ds.plantDetails;

@@ -1,123 +1,54 @@
 {
   "scope": "Producer route-only correction, direct six original rows but current actual production 23 related raw rows preserved. Legacy technical filenames retained, no new or edited raw records.",
   "base": "a57afd6bf3083642704acba5b26bddbba7363a11",
-  "isolated_source_sha256": "d120ddef34890d16af5fc15820ba30f90e6ab13a75ddb97864ade7b1799dbe7f",
   "source_six": [
     {
-      "current": {
-        "record_id": "hostplant-001413",
-        "insect_id": "species-4003",
-        "plant_name": "アオダモ",
-        "plant_family": "モクセイ科",
-        "observation_type": "文献",
-        "plant_part": "葉",
-        "life_stage": "幼虫",
-        "reference": "日本産蛾類標準図鑑1",
-        "notes": ""
-      },
-      "source_image": "/tmp/cI/p-060.jpg",
-      "source_sha256": "2fa05bce742f96fa4a0946b31cc5feca33a40702bf62c5df4af6a8cd3cf1fbc1",
+      "record_id": "hostplant-001413",
+      "reference": "日本産蛾類標準図鑑1",
       "printed_page": "229",
-      "source_plant_literal": "アオダモ",
+      "plant_name": "アオダモ",
       "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
     },
     {
-      "current": {
-        "record_id": "hostplant-005308",
-        "insect_id": "species-20229",
-        "plant_name": "アオダモ",
-        "plant_family": "モクセイ科",
-        "observation_type": "",
-        "plant_part": "",
-        "life_stage": "幼虫",
-        "reference": "日本産蝶類標準図鑑",
-        "notes": ""
-      },
-      "source_image": "/tmp/atlas07_c/butter-049.jpg",
-      "source_sha256": "a99d7a0f5ceef6e3ed3d4a11142031a7a3021809640d66768addf334f15aacc6",
+      "record_id": "hostplant-005308",
+      "reference": "日本産蝶類標準図鑑",
       "printed_page": "95",
-      "source_plant_literal": "アオダモ（別名コバノトネリコ）",
+      "plant_name": "アオダモ（別名コバノトネリコ）",
       "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
     },
     {
-      "current": {
-        "record_id": "hostplant-005311",
-        "insect_id": "species-20230",
-        "plant_name": "アオダモ",
-        "plant_family": "モクセイ科",
-        "observation_type": "",
-        "plant_part": "",
-        "life_stage": "幼虫",
-        "reference": "日本産蝶類標準図鑑",
-        "notes": ""
-      },
-      "source_image": "/tmp/atlas07_c/butter-049.jpg",
-      "source_sha256": "a99d7a0f5ceef6e3ed3d4a11142031a7a3021809640d66768addf334f15aacc6",
+      "record_id": "hostplant-005311",
+      "reference": "日本産蝶類標準図鑑",
       "printed_page": "95",
-      "source_plant_literal": "アオダモ（別名コバノトネリコ）",
+      "plant_name": "アオダモ（別名コバノトネリコ）",
       "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
     },
     {
-      "current": {
-        "record_id": "hostplant-908458",
-        "insect_id": "species-2305",
-        "plant_name": "アオダモ",
-        "plant_family": "モクセイ科",
-        "observation_type": "野外（国内）",
-        "plant_part": "葉",
-        "life_stage": "幼虫",
-        "reference": "日本のハマキガ1",
-        "notes": ""
-      },
-      "source_image": "/tmp/atlas_B_nasu1/p-066.jpg",
-      "source_sha256": "7c6c6d4919dee52ac1b86687db9b473fadedf3decff303920f8d40e315e4a8e3",
+      "record_id": "hostplant-908458",
+      "reference": "日本のハマキガ1",
       "printed_page": "65",
-      "source_plant_literal": "アオダモ Fraxinus lanuginosa f. serrata",
+      "plant_name": "アオダモ Fraxinus lanuginosa f. serrata",
       "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
     },
     {
-      "current": {
-        "record_id": "hostplant-SC-N81-GERM-137",
-        "insect_id": "species-SC310",
-        "plant_name": "アオダモ",
-        "plant_family": "モクセイ科",
-        "observation_type": "文献（国内・明記）",
-        "plant_part": "材・枝",
-        "life_stage": "記載なし",
-        "reference": "Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32",
-        "notes": "本文の156と列挙146の差は解消できないため、実際に列挙された146件だけを採用"
-      },
-      "source_image": "/tmp/atlas07_c/scolyt/N81-06.jpg",
-      "source_sha256": "969c11ac44165c0e012c2c92fbf64f5eddc808668a993663cd6ac0a5243576c3",
+      "record_id": "hostplant-SC-N81-GERM-137",
+      "reference": "Nobuchi (1981) Revision of the genus Xylosandrus from Japan p. 32",
       "printed_page": "32",
-      "source_plant_literal": "F. lanuginosa Koidzumi var. serrata Nakai",
+      "plant_name": "F. lanuginosa Koidzumi var. serrata Nakai",
       "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
     },
     {
-      "current": {
-        "record_id": "hostplant-SCOLYT-KABE-1959-021-02",
-        "insect_id": "species-SC134",
-        "plant_name": "アオダモ",
-        "plant_family": "モクセイ科",
-        "observation_type": "野外（国内）",
-        "plant_part": "",
-        "life_stage": "",
-        "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
-        "notes": ""
-      },
-      "source_image": "/tmp/prey-kabe52/left-p-050.jpg",
-      "source_sha256": "75ec40874eb34058035554804bfbc69224eb53cdeb1e0c32e1d2627a16e35984",
+      "record_id": "hostplant-SCOLYT-KABE-1959-021-02",
+      "reference": "加辺正明 (1959) 日本産キクイムシ類食痕図説",
       "printed_page": "76",
-      "source_plant_literal": "アオダモ（十和田湖）",
+      "plant_name": "アオダモ（十和田湖）",
       "scope": "source literal only; no reassignment of plant, insect rank, stage or role"
     }
   ],
   "flora_original": {
     "source": "日本の野生植物 第2巻",
-    "page": "180",
     "printed_page": "359",
-    "image_sha256": "8fe0a213177f24ac11c3b4ad0976404dc65069d1fe893663a9484f820f4b50b0",
-    "literal": "ケアオダモ Fraxinus lanuginosa f. lanuginosa / アオダモ（コバノトネリコ）f. serrata / マルバアオダモ（ホソバアオダモ，トサトネリコ，コガネアオダモなど） Fraxinus sieboldiana"
+    "scope": "Distinct source names for the two forms of Fraxinus lanuginosa and the independent Fraxinus sieboldiana; no new host assertion."
   },
   "raw": [
     {
