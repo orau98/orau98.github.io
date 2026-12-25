@@ -1,3 +1,4 @@
+import {projectNinthPriorRaw,projectNinthPriorBibliography} from './helpers/ninth-three-host-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -8,7 +9,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=raw=>toObjects(parseCsv(raw)).map(({__recordIndex,...r})=>r);
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('nine verified printed page refinements preserve every independent host field and map to correct PDF page',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
+ const current=read('normalized_data/hostplants.csv');assert.equal(current,read('public/hostplants.csv'));const raw=projectNinthPriorRaw(current,'hostplants');
  assert.equal(shaEighth(raw),eighth.after_sha256);const before=projectEighthPriorRaw(raw,'hostplants',{strict:true});
  const prior=rows(before),actual=rows(raw);assert.equal(prior.length,eighth.row_count);assert.equal(actual.length,prior.length);
  const map=new Map(eighth.changes.map(c=>[c.id,c]));assert.equal(map.size,9);
@@ -31,7 +32,7 @@ test('nine verified printed page refinements preserve every independent host fie
 
 test('exact six page-link entries preserve all prior bibliography bytes',()=>{
  for(const [path,f] of Object.entries(eighth.bibliography)){
-  const raw=read(path);assert.equal(shaEighth(raw),f.after_sha256);
+  const raw=projectNinthPriorBibliography(path,read(path));assert.equal(shaEighth(raw),f.after_sha256);
   const prior=projectEighthPriorBibliography(path,raw,{strict:true});
   assert.equal(shaEighth(prior),f.before_sha256);
   assert.throws(()=>projectEighthPriorBibliography(path,prior,{strict:true}));

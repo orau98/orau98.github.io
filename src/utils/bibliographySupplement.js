@@ -3083,6 +3083,7 @@ export const additionalBibliography = [
     issue: "27",
     pages: "8-12",
     url: "https://miyakon.sakura.ne.jp/books/tatehamo/tatemo27.pdf#page=10",
+    pageLinks: { "pp. 8–9": "https://www.miyakon.com/books/tatehamo/tatemo27.pdf#page=10" },
   },
   {
     key: "iwata-1993-acelytolepis-fagaceae",
@@ -5361,4 +5362,38 @@ export const additionalBibliography = [
   {"key": "hattori-1969-sujimeiga", "type": "article", "title": "スジメイガの寄主植物", "authors": ["服部伊楚子"], "year": "1969", "journal": "日本応用動物昆虫学会誌", "pages": "93–94", "url": "https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf", "pageLinks": {"p. 93": "https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf#page=1"}, "volume": "13", "issue": "2", "doi": "10.1303/jjaez.13.93"},
   {"key": "uesumi-1972-sujimeiga", "type": "article", "title": "スジメイガの生態に関する二,三の知見", "authors": ["上住泰"], "year": "1972", "journal": "日本応用動物昆虫学会誌", "pages": "53–55", "url": "https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf", "pageLinks": {"p. 53": "https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf#page=1"}, "volume": "16", "issue": "1", "doi": "10.1303/jjaez.16.53"},
   {"key": "yamanaka-2003-okinawa-phycitinae", "type": "article", "title": "沖縄本島で発見された日本未記録のマダラメイガ", "authors": ["山中浩"], "year": "2003", "journal": "蛾類通信", "pages": "461–463", "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf", "pageLinks": {"p. 461": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"}, "issue": "224"},
+  {
+    "key": "kingsolver-2004-bruchidae-vol1",
+    "type": "book",
+    "title": "Handbook of the Bruchidae of the United States and Canada (Insecta, Coleoptera), Volume I",
+    "authors": [
+      "John M. Kingsolver"
+    ],
+    "year": "2004",
+    "publisher": "United States Department of Agriculture, Agricultural Research Service",
+    "volume": "1",
+    "pages": "1–324",
+    "url": "https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf",
+    "pageLinks": {
+      "p. 81": "https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf#page=97"
+    }
+  },
+  {
+    "key": "utida-1970-callosobruchus",
+    "type": "article",
+    "title": "ヨツモンマメゾウムシの飛ぶ型の出現率の経代的変化",
+    "authors": [
+      "内田俊郎"
+    ],
+    "year": "1970",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "14",
+    "issue": "2",
+    "pages": "71–78",
+    "doi": "10.1303/jjaez.14.71",
+    "url": "https://doi.org/10.1303/jjaez.14.71",
+    "pageLinks": {
+      "p. 72": "https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2"
+    }
+  },
 ];

@@ -1,0 +1,273 @@
+{
+  "base_commit": "5660f92b9402cc0ed2e31c032006a2e2032c04c7",
+  "before_sha256": "135f12578fef12dcca1f93f10781f7a898327ecfe783b5408972c78403c1f070",
+  "after_sha256": "6f56492fdb6b286e7f7a853ad49fc9cd2f413d1d522d93ee9c3e5bf6887560ab",
+  "row_count": 22130,
+  "changes": [
+    {
+      "table": "hostplants",
+      "id": "host-watanabe-1986-seed-beetles-h369-soramame",
+      "before": {
+        "record_id": "host-watanabe-1986-seed-beetles-h369-soramame",
+        "insect_id": "species-H369",
+        "plant_name": "ソラマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "watanabe-1986-seed-beetles p. 2",
+        "notes": "原表の和名はアズキゾウムシ"
+      },
+      "before_sha256": "ef41d492e4a62442fa3747911e5f89d171f4900370888010df79ec40d0c27b5b",
+      "after": {
+        "record_id": "host-watanabe-1986-seed-beetles-h369-soramame",
+        "insect_id": "species-H369",
+        "plant_name": "ソラマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "kingsolver-2004-bruchidae-vol1 p. 81",
+        "notes": "Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している。個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない。"
+      },
+      "after_sha256": "43c3775accc783330ef65fcbdbf888d48141f3c50281407fd7d7d87b2448261b",
+      "exact_fields": [
+        "reference",
+        "notes"
+      ],
+      "line_index": 21468,
+      "original_text": "host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,原表の和名はアズキゾウムシ\r\n",
+      "corrected_text": "host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,kingsolver-2004-bruchidae-vol1 p. 81,Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している。個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない。\r\n"
+    },
+    {
+      "table": "hostplants",
+      "id": "host-watanabe-1986-seed-beetles-h370-azuki",
+      "before": {
+        "record_id": "host-watanabe-1986-seed-beetles-h370-azuki",
+        "insect_id": "species-H370",
+        "plant_name": "アズキ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "watanabe-1986-seed-beetles p. 2",
+        "notes": "第1表に寄主として掲載"
+      },
+      "before_sha": "6fe5b3d034861d54b8a98b04a56d8b344b52adb972c9a298bb0b445fd1dc44b8",
+      "after": {
+        "record_id": "host-watanabe-1986-seed-beetles-h370-azuki",
+        "insect_id": "species-H370",
+        "plant_name": "アズキ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "utida-1970-callosobruchus p. 72",
+        "notes": "原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育。30°C・相対湿度60–70%の条件で成虫の羽化等を調査。"
+      },
+      "after_sha": "f149829a9f8f7645f5df78b41e9ad944c6a693f7ce46520f938ac3203369998d",
+      "exact_fields": [
+        "observation_type",
+        "plant_part",
+        "life_stage",
+        "reference",
+        "notes"
+      ],
+      "source": {
+        "reference_key": "utida-1970-callosobruchus",
+        "authors": "内田俊郎",
+        "year": 1970,
+        "title": "ヨツモンマメゾウムシの飛ぶ型の出現率の経代的変化",
+        "journal": "日本応用動物昆虫学会誌",
+        "volume": "14",
+        "issue": "2",
+        "pages": "71–78",
+        "doi": "10.1303/jjaez.14.71",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2",
+        "printed_page": 72,
+        "pdf_page": 2,
+        "pdf_sha256": "cd8eb1df1ba0a2f187a106f64c799a2d8bbbb6a454a52d1466f5ed9cd0ef9231",
+        "raster_sha256": "0f3be1ffb91a8213ca1b71c168c0a2240bc5358662f704c60fda56875128b370"
+      },
+      "protected": "H006855 independent handbook broad アズキ類 row, preserve unchanged. No relation deletion; citation replacement only with documented role enrichment.",
+      "audit_note": "旧引用の渡辺（1986）第1表には本種のアズキ記載なし。",
+      "before_sha256": "6fe5b3d034861d54b8a98b04a56d8b344b52adb972c9a298bb0b445fd1dc44b8",
+      "after_sha256": "f149829a9f8f7645f5df78b41e9ad944c6a693f7ce46520f938ac3203369998d",
+      "line_index": 21469,
+      "original_text": "host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載\r\n",
+      "corrected_text": "host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,飼育,種子,幼虫,utida-1970-callosobruchus p. 72,原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育。30°C・相対湿度60–70%の条件で成虫の羽化等を調査。\r\n"
+    },
+    {
+      "table": "hostplants",
+      "id": "host-literature-20261201-079",
+      "before": {
+        "record_id": "host-literature-20261201-079",
+        "insect_id": "species-20273",
+        "plant_name": "セイヨウミザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "iwata-1991-acelytolepis",
+        "notes": "宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した / 植物名は原報の表記"
+      },
+      "before_sha256": "a5a2fd36927c2ba0e7bfb6b515102638b46814358735324f2829c918340b7a95",
+      "after": {
+        "record_id": "host-literature-20261201-079",
+        "insect_id": "species-20273",
+        "plant_name": "セイヨウミザクラ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "iwata-1991-acelytolepis pp. 8–9",
+        "notes": "宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した。原報の植物名は「オウトウ」（記録例1件）。YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない。"
+      },
+      "after_sha256": "ab46944f4ee5ac75f8318aa07373eee1babae16be9805abf21788f8230955661",
+      "exact_fields": [
+        "notes",
+        "reference"
+      ],
+      "line_index": 20996,
+      "original_text": "host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した / 植物名は原報の表記\r\n",
+      "corrected_text": "host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis pp. 8–9,宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した。原報の植物名は「オウトウ」（記録例1件）。YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない。\r\n"
+    }
+  ],
+  "sources": {
+    "watanabe": {
+      "url": "https://www.maff.go.jp/pps/j/guidance/r_bulletin/pdf/rb022-001.pdf",
+      "pdf_sha256": "08baca728edc203fb04c4629f26a6855f61eb54adf7f46480b8fc6d7fe8d4cfa",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "raster_sha256": "dd68552ec600ba2c2769b81447953cdf391a7f43477d4d9874eae71ba0079ac4",
+      "independent_A_raster_sha256": "8d6417214afabdbf91c4b97a6c396ace4770a955ab34a1d69a97caa02e0dbd55",
+      "scope": "D directly reread p2 Table1. Callosobruchus chinensis listed Vigna radiata, V. angularis, V. unguiculata; Vicia faba belongs Bruchus rufimanus. C. maculatus listed Vigna unguiculata only. Do not conclude these plants are impossible hosts or transfer to adjacent species. Remove only falsely attributed sole-source rows; protect independent close-rank plant records. H355 compound reference HOLD Borowiec identity."
+    },
+    "kingsolver": {
+      "title": "Handbook of the Bruchidae of the United States and Canada (Insecta, Coleoptera), Volume I",
+      "author": "John M. Kingsolver",
+      "year": 2004,
+      "series": "USDA Technical Bulletin 1912",
+      "url": "https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf",
+      "pageLink": "https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf#page=97",
+      "printed_page": 81,
+      "pdf_page": 97,
+      "pdf_sha256": "55558ffea3ca775cb597d71a739f66b1a7739564b788312ff3f872a087b82357",
+      "raster_sha256": "6f7045d62a05e788ec873545d8d46ad3f9e72dee02b9b3e6e732c60a83d0ca83",
+      "scope": "Independent authoritative host compilation exact host Vicia faba. No record-level observation or locality, no role enhancement. Watanabe source false."
+    },
+    "utida": {
+      "reference_key": "utida-1970-callosobruchus",
+      "authors": "内田俊郎",
+      "year": 1970,
+      "title": "ヨツモンマメゾウムシの飛ぶ型の出現率の経代的変化",
+      "journal": "日本応用動物昆虫学会誌",
+      "volume": "14",
+      "issue": "2",
+      "pages": "71–78",
+      "doi": "10.1303/jjaez.14.71",
+      "url": "https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2",
+      "printed_page": 72,
+      "pdf_page": 2,
+      "pdf_sha256": "cd8eb1df1ba0a2f187a106f64c799a2d8bbbb6a454a52d1466f5ed9cd0ef9231",
+      "raster_sha256": "0f3be1ffb91a8213ca1b71c168c0a2240bc5358662f704c60fda56875128b370"
+    },
+    "iwata": {
+      "pdf": "https://www.miyakon.com/books/tatehamo/tatemo27.pdf",
+      "pdf_sha256": "565eb46993c88978465a47c97d9f4a0d4b435118a1d6dac9245137d377db3c45",
+      "printed_pages": [
+        8,
+        9
+      ],
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "raster_sha256": [
+        "f8664f8217dccba5a18b6863d959399586719baf730d4fe762134a089aff9472",
+        "b0e0abe74e019dd6befe3186e27b8391124650563de13c6d25aefc1cc7e9830f"
+      ],
+      "scope": "D reread actual original pp8–9, source literal オウトウ, single observation. Author says all food plants except マンサク larvae obtained in wild, pupation/emergence possible. No botanical species determination. Only literal note and page clarification; no new plant role/rank change. Current normalized YList aliasToCanonical['オウトウ']='セイヨウミザクラ' confirmed root from normalized_data/ylist-lite.json; preserve established mapping but explicitly distinguish source literal and lack of scientific name/cultivar. MAFF https://www.maff.go.jp/j/heya/annai/tusin/pdf/index-113.pdf#page=5 calls 甘果オウトウ Cerasus avium, and NARO 1989 official https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/042/042-249.pdf#page=1 distinguishes 甘果/酸果オウトウ. Do not claim species personally identified by source."
+    }
+  },
+  "protected": [
+    [
+      "hostplant-006855",
+      "9df52fe08cceaf02bc55954903a0781564f67ab59d169a42b0da91fb5b9c585d",
+      {
+        "record_id": "hostplant-006855",
+        "insect_id": "species-H370",
+        "plant_name": "アズキ類",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "種子",
+        "life_stage": "幼虫",
+        "reference": "ハムシハンドブック",
+        "notes": "アズキ類などマメ類の害虫として掲載 / 大納言アズキの種子で幼虫を飼育（内田1970 p.72）"
+      }
+    ]
+  ],
+  "normalized_alias": "Existing YList snapshot: オウトウ→セイヨウミザクラ (Cerasus avium); source Iwata original literal オウトウ, scientific name/cultivar not stated.",
+  "bibliography": {
+    "src/utils/bibliographySupplement.js": {
+      "before_sha256": "bfc6479119c40075ed0dbbfa9b952a121b0d3ba39d3c1e7784b0463b9eb3a9f8",
+      "after_sha256": "e92cc5dd27240ba783cdf7bde27c451d10972fd4fa462017403627fab9112072",
+      "changes": [
+        {
+          "before_index": 3085,
+          "after_index": 3085,
+          "before_lines": [],
+          "after_lines": [
+            "    pageLinks: { \"pp. 8–9\": \"https://www.miyakon.com/books/tatehamo/tatemo27.pdf#page=10\" },\n"
+          ]
+        },
+        {
+          "before_index": 5363,
+          "after_index": 5364,
+          "before_lines": [],
+          "after_lines": [
+            "  {\n",
+            "    \"key\": \"kingsolver-2004-bruchidae-vol1\",\n",
+            "    \"type\": \"book\",\n",
+            "    \"title\": \"Handbook of the Bruchidae of the United States and Canada (Insecta, Coleoptera), Volume I\",\n",
+            "    \"authors\": [\n",
+            "      \"John M. Kingsolver\"\n",
+            "    ],\n",
+            "    \"year\": \"2004\",\n",
+            "    \"publisher\": \"United States Department of Agriculture, Agricultural Research Service\",\n",
+            "    \"volume\": \"1\",\n",
+            "    \"pages\": \"1–324\",\n",
+            "    \"url\": \"https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf\",\n",
+            "    \"pageLinks\": {\n",
+            "      \"p. 81\": \"https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf#page=97\"\n",
+            "    }\n",
+            "  },\n",
+            "  {\n",
+            "    \"key\": \"utida-1970-callosobruchus\",\n",
+            "    \"type\": \"article\",\n",
+            "    \"title\": \"ヨツモンマメゾウムシの飛ぶ型の出現率の経代的変化\",\n",
+            "    \"authors\": [\n",
+            "      \"内田俊郎\"\n",
+            "    ],\n",
+            "    \"year\": \"1970\",\n",
+            "    \"journal\": \"日本応用動物昆虫学会誌\",\n",
+            "    \"volume\": \"14\",\n",
+            "    \"issue\": \"2\",\n",
+            "    \"pages\": \"71–78\",\n",
+            "    \"doi\": \"10.1303/jjaez.14.71\",\n",
+            "    \"url\": \"https://doi.org/10.1303/jjaez.14.71\",\n",
+            "    \"pageLinks\": {\n",
+            "      \"p. 72\": \"https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2\"\n",
+            "    }\n",
+            "  },\n"
+          ]
+        }
+      ]
+    }
+  },
+  "resolved_urls": {
+    "host-watanabe-1986-seed-beetles-h369-soramame": "https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf#page=97",
+    "host-watanabe-1986-seed-beetles-h370-azuki": "https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2",
+    "host-literature-20261201-079": "https://www.miyakon.com/books/tatehamo/tatemo27.pdf#page=10"
+  }
+}
