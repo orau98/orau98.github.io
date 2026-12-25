@@ -1,3 +1,4 @@
+import {projectTamaderaPriorRaw,projectTamaderaPriorNoteMap} from './tamadera2025-21795-successor.mjs';
 import {projectB3PriorRaw,projectB3PriorHostRows} from './b-jhj3-production-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -14,7 +15,7 @@ const expected=Object.freeze({
 // Rewind only the exact appended records in historical tests; do not edit live data.
 // Callers that replay older hypothetical states still apply their own earlier hashes.
 export function projectSource7PriorRaw(input,name,{strict=false}={}){
- const raw=name==='hostplants.csv'?projectB3PriorRaw(input):input.toString('utf8'),hash=sha(raw),records=f.records[name],h=expected[name];
+ const raw=name==='hostplants.csv'?projectB3PriorRaw(input):projectTamaderaPriorRaw(input,'general_notes.csv'),hash=sha(raw),records=f.records[name],h=expected[name];
  assert.ok(records&&h,name);
  if(hash===h.before&&!strict)return raw;
  const parsed=parseCsv(raw),all=toObjects(parsed),ids=new Set(records.map(r=>r.record_id)),found=all.filter(r=>ids.has(r.record_id));
@@ -28,7 +29,7 @@ export function projectSource7PriorRaw(input,name,{strict=false}={}){
  return prior;
 }
 export function projectSource7PriorMap(input){
- const m=new Map(input);for(const row of f.records['general_notes.csv'])if(m.has(row.record_id)){assert.deepEqual(m.get(row.record_id),row);m.delete(row.record_id);}
+ const m=projectTamaderaPriorNoteMap(input);for(const row of f.records['general_notes.csv'])if(m.has(row.record_id)){assert.deepEqual(m.get(row.record_id),row);m.delete(row.record_id);}
  return m;
 }
 export function projectSource7PriorHostRows(input){

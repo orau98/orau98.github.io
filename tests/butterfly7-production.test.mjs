@@ -3,8 +3,9 @@ import fs from 'node:fs';
 import test from 'node:test';
 import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
+import {projectTamaderaHistoricRead} from './helpers/tamadera2025-21795-successor.mjs';
 import {butterfly7 as f,projectButterfly7PriorCsv,projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>projectTamaderaHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')),sha=x=>createHash('sha256').update(x).digest('hex');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('seven independently original-verified butterfly species are exact append-only additions; every previously known row and other raw record is untouched',()=>{
  const raw=read('normalized_data/insects.csv');assert.equal(raw,read('public/insects.csv'));

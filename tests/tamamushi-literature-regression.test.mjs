@@ -1,3 +1,4 @@
+import {projectTamaderaHistoricRead} from './helpers/tamadera2025-21795-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -14,7 +15,7 @@ const PDF_SHA256 = '7893e51f670e7a42e6d3df3bb5b224f7ef547112e6e7cdb1954b1f254a67
 const AUDIT_SHA256 = 'eed4c28862703b48c0f28fb8f5e21a11f3c037e4a86c0f69185d9aea3d19ef9a';
 
 const readCsv = (relativePath) => Papa.parse(
-  fs.readFileSync(path.join(ROOT, relativePath), 'utf-8'),
+  projectTamaderaHistoricRead(relativePath,fs.readFileSync(path.join(ROOT, relativePath), 'utf-8')),
   { header: true, skipEmptyLines: true },
 ).data;
 

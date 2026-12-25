@@ -1,3 +1,4 @@
+import {tamadera21795} from './helpers/tamadera2025-21795-successor.mjs';
 import {projectJhj40Predecessor,jhj40Fixture} from './helpers/jhj40-successor.mjs';
 import {jhj16Fixture,projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {jhj22Fixture,projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
@@ -203,7 +204,19 @@ test('all retained normalized host records preserve source metadata instead of f
     assert.equal(c.retired.notes,c.retained.notes);
   }
   const archivedBlankCount=archived.changes.length;
-  assert.ok(blanks + corrected.size + archivedBlankCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates`);
+  // One historically blank observation was verified against the atlas on Dec 23,
+  // then superseded by the original collector's later correction. Keep it in
+  // historical coverage only, not as a live or duplicate observation.
+  const tamaderaHost=tamadera21795.changes['hostplants.csv'];
+  const tamaderaEarlier=JSON.parse(fs.readFileSync(new URL('../data/source_audits/zukan2-zukan3-tamamushi-direct-2026-12-23.json',import.meta.url),'utf8')).changes.find(c=>c.id==='hostplant-909199');
+  assert.equal(tamaderaEarlier.before.observation_type,'');
+  assert.deepEqual(tamaderaEarlier.after,tamaderaHost.before);
+  assert.ok(!records.has(tamaderaHost.before.record_id)&&!byId.has(tamaderaHost.before.record_id)&&!corrected.has(tamaderaHost.before.record_id));
+  const {__recordIndex:_tamaderaIndex,...tamaderaLive}=hosts.find(r=>r.record_id===tamaderaHost.after.record_id);
+  assert.deepEqual(tamaderaLive,tamaderaHost.after);
+  assert.ok(records.has(tamaderaHost.after.record_id));
+  const supersededHistoricCorrectionCount=1;
+  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');
