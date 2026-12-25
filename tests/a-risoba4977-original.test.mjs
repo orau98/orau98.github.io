@@ -1,10 +1,11 @@
+import {projectAStath0993PriorCsv} from './helpers/a-stath0993-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {aRisoba4977Fixture as f,projectARisoba4977PriorCsv} from './helpers/a-risoba4977-successor.mjs';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,getVerifiedFormerTaxonSearchAliases,getInsectIdByPreviousRouteName} from '../src/utils/insectScientificName.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
 test('exact single stable-ID taxon source-verified four scalar fields, not a synonym or merged taxon, no ecological links',()=>{
- const raw=read('normalized_data/insects.csv');assert.equal(raw,read('public/insects.csv'));const prior=rows(projectARisoba4977PriorCsv(raw)),live=rows(raw);
+ const current=read('normalized_data/insects.csv');assert.equal(current,read('public/insects.csv'));const raw=projectAStath0993PriorCsv(current);const prior=rows(projectARisoba4977PriorCsv(raw)),live=rows(raw);
  assert.equal(prior.length,f.count);assert.equal(live.length,f.count);assert.deepEqual(live,prior.map(x=>x.insect_id===f.id?f.after:x));assert.deepEqual(prior.find(x=>x.insect_id===f.id),f.before);
  assert.deepEqual(Object.keys(f.before).filter(k=>f.before[k]!==f.after[k]),['species','author','year','scientific_name']);
  assert.equal(f.after.synonyms,'');assert.equal(f.before.synonyms,'');assert.equal(f.after.japanese_name,f.before.japanese_name);
