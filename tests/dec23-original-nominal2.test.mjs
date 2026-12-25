@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import {projectNominal2Successor} from './helpers/nominal2-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -8,7 +9,7 @@ import {buildInsectPath} from '../src/utils/insectSlug.js';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames} from '../src/utils/insectScientificName.js';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {slugifyScientificLabel} from '../scripts/lib/englishNaming.mjs';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const raw=read('../data/source_audits/dec23-original-nominal2-2026-12-23.json');
 const f=JSON.parse(raw);
 const insects=toObjects(parseCsv(read('../normalized_data/insects.csv'))).map(({__recordIndex,...r})=>r);

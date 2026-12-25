@@ -1,7 +1,8 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,getInsectIdByPreviousRouteName} from '../src/utils/insectScientificName.js';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');const raw=read('../data/source_audits/family10-original-name-fields-2026-12-24.json'),f=JSON.parse(raw);
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL(p,import.meta.url),'utf8'));const raw=read('../data/source_audits/family10-original-name-fields-2026-12-24.json'),f=JSON.parse(raw);
 const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);
 const exact=(r,e)=>Boolean(r)&&Object.keys(r).length===Object.keys(e).length&&Object.entries(e).every(([k,v])=>r[k]===v);
 test('ten exact original name-component corrections preserve all other fields, stable IDs, SC format and linked evidence',()=>{

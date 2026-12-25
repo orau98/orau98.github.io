@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import {projectOriginalAuthorSuccessor} from './helpers/original-author-successor.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -6,7 +7,7 @@ import test from 'node:test';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {buildInsectPath} from '../src/utils/insectSlug.js';
-const read=relative=>fs.readFileSync(new URL(relative,import.meta.url),'utf8');
+const read=relative=>projectButterfly7HistoricRead(relative,fs.readFileSync(new URL(relative,import.meta.url),'utf8'));
 const raw=read('../data/source_audits/buprestidae-original-structure-34-2026-12-23.json');
 const fixture=JSON.parse(raw);
 const rows=toObjects(parseCsv(read('../normalized_data/insects.csv'))).map(row=>{const copy={...row};delete copy.__recordIndex;return copy;});

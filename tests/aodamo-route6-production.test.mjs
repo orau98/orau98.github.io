@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -8,7 +9,7 @@ import {buildPlantCanonicalMaps,mergePlantEntries} from '../src/utils/plantListM
 import {hasReviewedAodamoIdentity,reviewedAodamoJaNames} from '../scripts/lib/aodamoReviewedRoutes.mjs';
 import {collectionMetaPlantKeys,getStaticPlantRelation} from '../scripts/lib/collectionMeta.mjs';
 import {getRetainedPlantMetaSlug} from '../scripts/lib/plantMetaSlugHistory.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')),sha=x=>createHash('sha256').update(x).digest('hex');
 const csv=p=>Papa.parse(read('normalized_data/'+p),{header:true,skipEmptyLines:true}).data;
 const bytes=read('data/source_audits/aodamo-route6-production-2026-12-25.json'),f=JSON.parse(bytes),source=JSON.parse(read('normalized_data/ylist-lite.json')),labels=Object.keys(f.ylist_before);
 const [ao,koba,ke,ara,maru,hoso]=labels;

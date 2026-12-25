@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import {projectLonghornPage1Raw} from './helpers/longhorn-page-batch1-successor.mjs';
 import {projectJhj40PriorCsv} from './helpers/jhj40-successor.mjs';
@@ -14,7 +15,7 @@ import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,splitInsectScientificName} from '../src/utils/insectScientificName.js';
 import {findInsectByRouteName} from '../src/utils/insectSlug.js';
 import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const bytes=read('../data/source_audits/cerambycidae-original-name-fields13-2026-12-24.json'),fixture=JSON.parse(bytes);
 const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);
 test('13 original longhorn name-component corrections keep all raw linked rows, IDs, nomenclatural rank and names exact',()=>{
