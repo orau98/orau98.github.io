@@ -5613,4 +5613,7 @@ export const additionalBibliography = [
 
   {"key": "terada-2015-stathmopodidae", "type": "thesis", "title": "Systematic study on the family Stathmopodidae (Lepidoptera)", "authors": ["Takeshi Terada"], "year": "2015", "publisher": "The United Graduate School of Agricultural Sciences, Kagoshima University", "url": "https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf", "pageLinks": {"p. 108": "https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf#page=114"}},
 
+  {"key": "watabiki-et-al-2017-acidon", "type": "article", "title": "Description of a new species, Acidon sugii from Ogasawara (Bonin) Islands, Japan with its standard DNA barcode information (Erebidae, Hypeninae)", "authors": ["Daisuke Watabiki", "Shin-ichi Yoshimatsu", "Koji Takeuchi", "Takashi Ohbayashi", "Hiroshi Nagano"], "year": "2017", "journal": "Lepidoptera Science", "volume": "68", "issue": "2", "pages": "53–60", "doi": "10.18984/lepid.68.2_53", "url": "https://doi.org/10.18984/lepid.68.2_53", "pageLinks": {"pp.53,57": "https://www.jstage.jst.go.jp/article/lepid/68/2/68_53/_pdf/-char/en#page=5"}},
+  {"key": "hirano-kudo-2018-dead-reed", "type": "article", "title": "枯れたヨシ茎内に寄生する日本未記録種 Pyroderces bifurcata Zhang & Li, 2009 を含む小蛾類3種", "authors": ["平野長男", "工藤広悦"], "year": "2018", "journal": "蛾類通信", "issue": "286", "pages": "268–271", "url": "https://publ.moth.jp/tsushin/251-300/jhj286.pdf", "pageLinks": {"pp.268–269": "https://publ.moth.jp/tsushin/251-300/jhj286.pdf#page=13"}},
+
 ];

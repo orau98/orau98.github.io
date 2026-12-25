@@ -1,3 +1,4 @@
+import {projectWatabikiHiranoPriorHost} from './helpers/watabiki-hirano-original2-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';
 import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
@@ -9,7 +10,7 @@ import {additionalBibliography} from '../src/utils/bibliographySupplement.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
 const normalized=r=>({name:r.plant_name,family:r.plant_family,observationType:r.observation_type,plantPart:r.plant_part,lifeStage:r.life_stage,reference:r.reference,notes:r.notes});
 test('one explicitly nonfeeding specimen-label association appended; full old host data and all six current feeding records preserved',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));
+ const current=read('normalized_data/hostplants.csv');assert.equal(current,read('public/hostplants.csv'));const raw=projectWatabikiHiranoPriorHost(current);
  const old=rows(projectTeradaFigPriorHostCsv(raw)),live=rows(raw),z=f.host.addition;
  assert.deepEqual(live,[...old,z.after]);assert.equal(old.length,21899);assert.equal(live.length,21900);
  assert.equal(z.after.insect_id,'species-1011');assert.equal(z.after.plant_part,'花嚢');assert.equal(z.after.life_stage,'');assert.equal(z.after.observation_type,'摂食未確認');

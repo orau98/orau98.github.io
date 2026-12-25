@@ -1,0 +1,698 @@
+{
+  "parent": "52ca50f59db19c4ea697b3da43aab20cb04e926c",
+  "base_tree": "497d3e2517d1c1f400f4bbe427542fbf846e4a6c",
+  "scope": "Two source-specific direct larval feeding positive records, no other rows changed. Acidon source exact field larvae feeding; part not stated. Pyroderces dead reed stem interior, not living leaf. All old raw host/notes and taxon/profile protected. No historical gate count.",
+  "sources": [
+    {
+      "id": "species-5185",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/68/2/68_53/_pdf/-char/en#page=5",
+      "sha256": "cf618a7e32ce07a405a9439686f30dbd654c818e14a6bc3be3c2d54b76983928",
+      "printed_pages": "53,57",
+      "pdf_pages": "1,5"
+    },
+    {
+      "id": "species-1173",
+      "url": "https://publ.moth.jp/tsushin/251-300/jhj286.pdf#page=13",
+      "sha256": "f4284b63b4dc503aae335c6ce992f602cfe0bdfa0fb650f70918563b32c7081f",
+      "printed_pages": "268,269",
+      "pdf_pages": "12,13"
+    }
+  ],
+  "insects": [
+    {
+      "insect_id": "species-1173",
+      "family": "Cosmopterigidae",
+      "family_jp": "カザリバガ科",
+      "subfamily": "Cosmopteriginae",
+      "subfamily_jp": "カザリバガ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Pyroderces",
+      "subgenus": "",
+      "species": "bifurcata",
+      "subspecies": "",
+      "author": "Zhang & Li",
+      "year": "2009",
+      "japanese_name": "ヨシタテスジトガリホソガ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Pyroderces bifurcata Zhang & Li, 2009",
+      "synonyms": "",
+      "changes_since_standard": "新記録・再分類等",
+      "notes": ""
+    },
+    {
+      "insect_id": "species-5185",
+      "family": "Noctuidae",
+      "family_jp": "ヤガ科",
+      "subfamily": "Hypeninae",
+      "subfamily_jp": "アツバ亜科",
+      "tribe": "",
+      "tribe_jp": "",
+      "genus": "Acidon",
+      "subgenus": "",
+      "species": "sugii",
+      "subspecies": "",
+      "author": "Watabiki & Yoshimatsu",
+      "year": "2017",
+      "japanese_name": "シマイスノキアツバ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Acidon sugii Watabiki & Yoshimatsu, 2017",
+      "synonyms": "",
+      "changes_since_standard": "新記録・再分類等",
+      "notes": ""
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "plant-profile-001371",
+      "plant_name": "ヨシ",
+      "scientific_name": "Phragmites australis",
+      "family": "イネ科",
+      "family_latin": "POACEAE",
+      "genus_jp": "ヨシ属",
+      "genus_scientific": "Phragmites",
+      "habit": "多年草",
+      "height": "",
+      "flower_period": "8～10月",
+      "distribution": "北海道～琉球、世界の暖帯～亜寒帯に分布する",
+      "habitat": "湿地に群生する",
+      "similar_taxa": "ツルヨシ",
+      "distinguishing_features": "ヨシはツルヨシに似るが、地上に匐枝がない。",
+      "printed_page": "324",
+      "source": "日本の野生植物 第1巻",
+      "page": "163",
+      "extraction_method": "macOS Vision OCR + rule parser；識別欄は原PDF画像目視確認＋手動要約；本文欄は原PDF画像目視確認＋手動修正"
+    },
+    {
+      "profile_id": "plant-profile-001696",
+      "plant_name": "シマイスノキ",
+      "scientific_name": "Distylium lepidotum",
+      "family": "マンサク科",
+      "family_latin": "HAMAMELIDACEAE",
+      "genus_jp": "イスノキ属",
+      "genus_scientific": "Distylium",
+      "habit": "常緑低木または小高木",
+      "height": "",
+      "flower_period": "",
+      "distribution": "小笠原諸島（父島列島・母島列島）の固有種",
+      "habitat": "乾性低木林に生える",
+      "similar_taxa": "",
+      "distinguishing_features": "",
+      "printed_page": "402",
+      "source": "日本の野生植物 第1巻",
+      "page": "202",
+      "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+    }
+  ],
+  "existing_plant_rows": [
+    {
+      "record_id": "host-B1B7-20251121002628-0272",
+      "insect_id": "species-4437",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "host-B1B7-20251121002628-0273",
+      "insect_id": "species-4438",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-000478",
+      "insect_id": "species-1634",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004057",
+      "insect_id": "species-5995",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006299",
+      "insect_id": "species-20412",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006320",
+      "insect_id": "species-20422",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-090104",
+      "insect_id": "species-20696",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901090",
+      "insect_id": "species-4694",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902099",
+      "insect_id": "species-1504",
+      "plant_name": "シマイスノキ",
+      "plant_family": "マンサク科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902589",
+      "insect_id": "species-21295",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "生長部の茎、葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きい"
+    },
+    {
+      "record_id": "hostplant-907644",
+      "insect_id": "species-1197",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912886",
+      "insect_id": "species-1196",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-913031",
+      "insect_id": "species-1403",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0053",
+      "insect_id": "6",
+      "plant_name": "シマイスノキ",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0065",
+      "insect_id": "species-20677",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0122",
+      "insect_id": "species-5996",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "ヨシから蛹が得られた記録"
+    },
+    {
+      "record_id": "host-literature2-20261201-220",
+      "insect_id": "species-21295",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22610）"
+    }
+  ],
+  "host": {
+    "before_count": 21900,
+    "after_count": 21902,
+    "before_sha256": "d123f552835edb99e027683629d5a0362e29aa4329facdd8ae19087429567080",
+    "after_sha256": "1872928afe3b7cec2fda52079ec95ab010614a728654fa145931a6112458b033",
+    "additions": [
+      {
+        "after": {
+          "record_id": "host-watabiki2017-5185-01",
+          "insect_id": "species-5185",
+          "plant_name": "シマイスノキ",
+          "plant_family": "マンサク科",
+          "observation_type": "野外（国内）",
+          "plant_part": "",
+          "life_stage": "幼虫",
+          "reference": "watabiki-et-al-2017-acidon pp.53,57",
+          "notes": "原報の Distylium lepidotum（標本記録の一箇所に Dystilium と表記） / 1996年1月に父島で成熟幼虫が見つかり、同植物を摂食した後に蛹化・羽化 / 原報では飼育羽化した標本はいずれも同植物を摂食中の幼虫を採集したと明記 / 摂食部位は明記されていない"
+        },
+        "afterRaw": "host-watabiki2017-5185-01,species-5185,シマイスノキ,マンサク科,野外（国内）,,幼虫,\"watabiki-et-al-2017-acidon pp.53,57\",原報の Distylium lepidotum（標本記録の一箇所に Dystilium と表記） / 1996年1月に父島で成熟幼虫が見つかり、同植物を摂食した後に蛹化・羽化 / 原報では飼育羽化した標本はいずれも同植物を摂食中の幼虫を採集したと明記 / 摂食部位は明記されていない\r\n"
+      },
+      {
+        "after": {
+          "record_id": "host-hirano-kudo2018-1173-01",
+          "insect_id": "species-1173",
+          "plant_name": "ヨシ",
+          "plant_family": "イネ科",
+          "observation_type": "野外（国内）",
+          "plant_part": "枯れた茎内部",
+          "life_stage": "幼虫",
+          "reference": "hirano-kudo-2018-dead-reed pp.268–269",
+          "notes": "原報の Phragmites australis / 千葉県木更津市の枯れたヨシの先端部茎内に幼虫、2017年5月21日に幼虫・蛹採集、飼育羽化 / 幼虫は枯れた茎内部を摂食し、糞で覆った繭を茎内に作ると明記 / 生葉の摂食を示す記録ではない"
+        },
+        "afterRaw": "host-hirano-kudo2018-1173-01,species-1173,ヨシ,イネ科,野外（国内）,枯れた茎内部,幼虫,hirano-kudo-2018-dead-reed pp.268–269,原報の Phragmites australis / 千葉県木更津市の枯れたヨシの先端部茎内に幼虫、2017年5月21日に幼虫・蛹採集、飼育羽化 / 幼虫は枯れた茎内部を摂食し、糞で覆った繭を茎内に作ると明記 / 生葉の摂食を示す記録ではない\r\n"
+      }
+    ]
+  },
+  "bib": {
+    "before_sha256": "4de90ad9bb59315bfeb331673ab874b5680d7f8667ea05c02855292b6a64e29d",
+    "after_sha256": "3c0f9c5855726893fd12f06b151e48a00a0540440b83d4df4539da51580752c9",
+    "afterRaw": "\n  {\"key\": \"watabiki-et-al-2017-acidon\", \"type\": \"article\", \"title\": \"Description of a new species, Acidon sugii from Ogasawara (Bonin) Islands, Japan with its standard DNA barcode information (Erebidae, Hypeninae)\", \"authors\": [\"Daisuke Watabiki\", \"Shin-ichi Yoshimatsu\", \"Koji Takeuchi\", \"Takashi Ohbayashi\", \"Hiroshi Nagano\"], \"year\": \"2017\", \"journal\": \"Lepidoptera Science\", \"volume\": \"68\", \"issue\": \"2\", \"pages\": \"53–60\", \"doi\": \"10.18984/lepid.68.2_53\", \"url\": \"https://doi.org/10.18984/lepid.68.2_53\", \"pageLinks\": {\"pp.53,57\": \"https://www.jstage.jst.go.jp/article/lepid/68/2/68_53/_pdf/-char/en#page=5\"}},\n  {\"key\": \"hirano-kudo-2018-dead-reed\", \"type\": \"article\", \"title\": \"枯れたヨシ茎内に寄生する日本未記録種 Pyroderces bifurcata Zhang & Li, 2009 を含む小蛾類3種\", \"authors\": [\"平野長男\", \"工藤広悦\"], \"year\": \"2018\", \"journal\": \"蛾類通信\", \"issue\": \"286\", \"pages\": \"268–271\", \"url\": \"https://publ.moth.jp/tsushin/251-300/jhj286.pdf\", \"pageLinks\": {\"pp.268–269\": \"https://publ.moth.jp/tsushin/251-300/jhj286.pdf#page=13\"}},\n",
+    "entries": [
+      {
+        "key": "watabiki-et-al-2017-acidon",
+        "type": "article",
+        "title": "Description of a new species, Acidon sugii from Ogasawara (Bonin) Islands, Japan with its standard DNA barcode information (Erebidae, Hypeninae)",
+        "authors": [
+          "Daisuke Watabiki",
+          "Shin-ichi Yoshimatsu",
+          "Koji Takeuchi",
+          "Takashi Ohbayashi",
+          "Hiroshi Nagano"
+        ],
+        "year": "2017",
+        "journal": "Lepidoptera Science",
+        "volume": "68",
+        "issue": "2",
+        "pages": "53–60",
+        "doi": "10.18984/lepid.68.2_53",
+        "url": "https://doi.org/10.18984/lepid.68.2_53",
+        "pageLinks": {
+          "pp.53,57": "https://www.jstage.jst.go.jp/article/lepid/68/2/68_53/_pdf/-char/en#page=5"
+        }
+      },
+      {
+        "key": "hirano-kudo-2018-dead-reed",
+        "type": "article",
+        "title": "枯れたヨシ茎内に寄生する日本未記録種 Pyroderces bifurcata Zhang & Li, 2009 を含む小蛾類3種",
+        "authors": [
+          "平野長男",
+          "工藤広悦"
+        ],
+        "year": "2018",
+        "journal": "蛾類通信",
+        "issue": "286",
+        "pages": "268–271",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj286.pdf",
+        "pageLinks": {
+          "pp.268–269": "https://publ.moth.jp/tsushin/251-300/jhj286.pdf#page=13"
+        }
+      }
+    ]
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "public/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "normalized_data/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a",
+    "public/general_notes.csv": "38c52ecdd63bc3044df9ffd45cf1fe63cfa94419c55f55f91406e2dcdc2f2d5a"
+  },
+  "existing_route_groups": {
+    "シマイスノキ": {
+      "aliases": [
+        "シマイス",
+        "シマイスノキ"
+      ],
+      "host_inverse": [
+        "オガサワライラガ",
+        "オガサワラヒラタカミキリ"
+      ]
+    },
+    "ヨシ": {
+      "aliases": [
+        "アシ",
+        "キタヨシ",
+        "キタヨシ (Makino 1894)",
+        "ヨシ"
+      ],
+      "host_inverse": [
+        "アカスジキヨトウ",
+        "イチモンジセセリ",
+        "イネクビボソハムシ",
+        "ウスイロコノマチョウ",
+        "キマダラセセリ",
+        "クロコノマチョウ",
+        "コキマダラセセリ",
+        "スゲドクガ",
+        "タケカレハ",
+        "タテジマキバガ",
+        "ノヒラキヨトウ",
+        "ハイイロボクトウ",
+        "ハガタウスキヨトウ",
+        "ホソバセセリ",
+        "ミヤマチャバネセセリ",
+        "モモコフキアブラムシ",
+        "ヨシウスオビカザリバ",
+        "ヨシカザリバ",
+        "ヨシカレハ",
+        "ヨシヨトウ"
+      ]
+    }
+  },
+  "existing_alias_rows": [
+    {
+      "record_id": "host-B1B7-20251121002628-0272",
+      "insect_id": "species-4437",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "host-B1B7-20251121002628-0273",
+      "insect_id": "species-4438",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本産蛾類標準図鑑1",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-000478",
+      "insect_id": "species-1634",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-004057",
+      "insect_id": "species-5995",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006205",
+      "insect_id": "species-20378",
+      "plant_name": "アシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006214",
+      "insect_id": "species-20379",
+      "plant_name": "アシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006299",
+      "insect_id": "species-20412",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006320",
+      "insect_id": "species-20422",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-006330",
+      "insect_id": "species-20424",
+      "plant_name": "アシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-007273",
+      "insect_id": "species-H713",
+      "plant_name": "キタヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "葉",
+      "life_stage": "",
+      "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 7",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-090104",
+      "insect_id": "species-20696",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-901090",
+      "insect_id": "species-4694",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902099",
+      "insect_id": "species-1504",
+      "plant_name": "シマイスノキ",
+      "plant_family": "マンサク科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-902589",
+      "insect_id": "species-21295",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "生長部の茎、葉裏",
+      "life_stage": "",
+      "reference": "日本原色アブラムシ図鑑",
+      "notes": "コロニーは大きい"
+    },
+    {
+      "record_id": "hostplant-907644",
+      "insect_id": "species-1197",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909155",
+      "insect_id": "species-20432",
+      "plant_name": "アシ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-912886",
+      "insect_id": "species-1196",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-913031",
+      "insect_id": "species-1403",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑3",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-kamikiri-audit-20260625-0053",
+      "insect_id": "6",
+      "plant_name": "シマイスノキ",
+      "plant_family": "マンサク科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産カミキリムシ",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0065",
+      "insect_id": "species-20677",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0122",
+      "insect_id": "species-5996",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": "ヨシから蛹が得られた記録"
+    },
+    {
+      "record_id": "hostplant-btg-full-audit-20260712-0015",
+      "insect_id": "species-20434",
+      "plant_name": "アシ",
+      "plant_family": "イネ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": "原文：アシ（ヨシ）"
+    },
+    {
+      "record_id": "host-society-journals-20261124-033",
+      "insect_id": "species-20379",
+      "plant_name": "アシ",
+      "plant_family": "イネ科",
+      "observation_type": "不明（国内）",
+      "plant_part": "葉",
+      "life_stage": "卵・幼虫",
+      "reference": "parnassius-42-tanigawa-1995-p15 pp. 15-16",
+      "notes": "原文の植物名はヨシ / 兵庫県洲本市で利用を報告 / 自然産卵・放蝶後の産卵・袋がけ飼育を含み、この植物の観察条件は特定できない"
+    },
+    {
+      "record_id": "host-literature2-20261201-220",
+      "insect_id": "species-21295",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "成虫",
+      "reference": "matsumoto-2024-chiba-aphids p. 123",
+      "notes": "千葉県立中央博物館生態園で採集（標本番号 22610）"
+    }
+  ]
+}
