@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -5,7 +6,7 @@ import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
 import {buildHostPlantDataset,buildFlowerVisitPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
 import {buildPlantCanonicalMaps,mergePlantEntries} from '../src/utils/plantListMerge.js';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 const csv=p=>Papa.parse(read('normalized_data/'+p),{header:true,skipEmptyLines:true}).data;
 const bytes=read('data/source_audits/hop-route13-production-2026-12-25.json'),f=JSON.parse(bytes),source=JSON.parse(read('normalized_data/ylist-lite.json')),labels=Object.keys(f.ylist_before),[crop,wild,alias]=labels;
 const hosts=csv('hostplants.csv'),profiles=csv('plant_profiles.csv');

@@ -1,10 +1,11 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import test from 'node:test';import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {buildInsectPath} from '../src/utils/insectSlug.js';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames} from '../src/utils/insectScientificName.js';
 import {slugifyScientificLabel} from '../scripts/lib/englishNaming.mjs';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const raw=read('../data/source_audits/moth-source-name-markers-and-year-three-2026-12-23.json'),f=JSON.parse(raw);
 const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);
 const exact=(row,expected)=>Boolean(row)&&Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);

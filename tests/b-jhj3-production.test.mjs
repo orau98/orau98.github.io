@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -7,7 +8,7 @@ import {buildHostPlantDataset} from '../scripts/lib/dataLiteBuilders.mjs';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getSourceLink} from '../src/utils/sourceLinks.js';
 import {b3,projectB3PriorRaw,projectB3PriorBib} from './helpers/b-jhj3-production-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r),sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r),sha=x=>createHash('sha256').update(x).digest('hex');
 const norm=r=>({name:r.plant_name,family:r.plant_family,observationType:r.observation_type,plantPart:r.plant_part,lifeStage:r.life_stage,reference:r.reference,notes:r.notes});
 test('exact three independent source records appended; full predecessor hash and tampering guard',()=>{
  const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));const prior=projectB3PriorRaw(raw,{strict:true});const old=rows(prior),live=rows(raw);

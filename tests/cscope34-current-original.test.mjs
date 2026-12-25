@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import {projectSource7PriorRaw} from "./helpers/source7-production-successor.mjs";
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -6,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {cscope34 as f,projectCScope34PriorRaw,projectCScope34PriorMap} from './helpers/cscope34-current-successor.mjs';
 import {kamikiriNoteHistory,aphidNoteHistory,kanagawaNoteHistory,assertSource6NotePopulation} from '../scripts/lib/decemberNoteHistory.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x.toString('utf8'))).map(({__recordIndex,...z})=>z);
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')),rows=x=>toObjects(parseCsv(x.toString('utf8'))).map(({__recordIndex,...z})=>z);
 test('34 original-confirmed exact source qualifiers only; 9387 other notes and both CSV mirrors unchanged',()=>{
  assert.equal(read('normalized_data/general_notes.csv'),read('public/general_notes.csv'));const raw=projectSource7PriorRaw(read('normalized_data/general_notes.csv'),'general_notes.csv');
  const protectedHashes={'normalized_data/insects.csv':'da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44','public/insects.csv':'da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44','normalized_data/hostplants.csv':'c94b37149dae2cfdfa25ef17b56fe5511f8ac4a1e752dadf2e348fbc24be64f0','public/hostplants.csv':'c94b37149dae2cfdfa25ef17b56fe5511f8ac4a1e752dadf2e348fbc24be64f0','normalized_data/plant_profiles.csv':'c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734','public/instagram_posts.json':'5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df'};

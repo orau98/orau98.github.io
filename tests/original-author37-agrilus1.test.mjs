@@ -1,3 +1,4 @@
+import {projectButterfly7HistoricRead} from './helpers/butterfly7-production-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
@@ -6,7 +7,7 @@ import {authorLedger,authorExact,exactAuthorRow,projectOriginalAuthorSuccessor} 
 import {aphidLedger} from './helpers/aphidNomenclatureSuccessor.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {buildInsectPath} from '../src/utils/insectSlug.js';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const read=p=>projectButterfly7HistoricRead(p,fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const normalized=read('../normalized_data/insects.csv');
 const rows=toObjects(parseCsv(normalized));
 const byId=new Map(rows.map(r=>[r.insect_id,r]));
