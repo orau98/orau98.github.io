@@ -500,6 +500,24 @@ const resolveProfileAliases = (lite, profiles) => {
       ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
     };
   }
+  // The original Std II p167 records シロタエギク, not the distinct
+  // シラタエヤグルマギク. Keep the source-literal record and both existing
+  // scientific identities; historical Japanese homonym is not a host alias.
+  // 川西2024 鹿児島大学教育学部研究紀要自然科学編75:32
+  // https://ir.kagoshima-u.ac.jp/record/2000232/files/24359807_v75_p1-33.pdf#page=32
+  const jacobaea=lite.plants?.シロタエギク, centaurea=lite.plants?.シラタエヤグルマギク;
+  if (jacobaea?.scientificName==='Jacobaea maritima'
+      && centaurea?.scientificName==='Centaurea cineraria'
+      && jacobaea.familyJp==='キク科' && centaurea.familyJp==='キク科'
+      && jacobaea.familyEn==='Asteraceae' && centaurea.familyEn==='Asteraceae'
+      && jacobaea.orderJp==='キク目' && centaurea.orderJp==='キク目'
+      && jacobaea.orderEn==='ASTERALES' && centaurea.orderEn==='ASTERALES'
+      && centaurea.aliases?.includes('シロタエギク')
+      && lite.aliasToCanonical?.シロタエギク==='シラタエヤグルマギク') {
+    delete aliasToCanonical.シロタエギク;
+    plants.シラタエヤグルマギク={...centaurea,aliases:centaurea.aliases.filter(a=>a!=='シロタエギク'),
+      ambiguousAliases:[...new Set([...(centaurea.ambiguousAliases||[]),'シロタエギク'])]};
+  }
   // Modern Japanese usage: カラスノエンドウ = Vicia sativa subsp. nigra.
   // Source: FFPRI https://www.ffpri.go.jp/tmk/kengakuannai/midokoro/shokubutsu/yahazuendo.html .
   // The old V. sepium alias is a historical name, not a current host relation.
@@ -796,6 +814,13 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
   if (context.plantDetailsRaw.チゴザサ
     && context.ylistPlants.シマダケ?.ambiguousAliases?.includes('チゴザサ')) {
     context.ensureDetail('シマダケ');
+  }
+  // シラタエヤグルマギク is a published independent zero-record profile
+  // entrance, not an implicit host of the original Japanese literal.
+  if (context.plantDetailsRaw.シロタエギク
+    && context.ylistPlants.シラタエヤグルマギク?.ambiguousAliases?.includes('シロタエギク')
+    && context.ylistPlants.シラタエヤグルマギク?.scientificName==='Centaurea cineraria') {
+    context.ensureDetail('シラタエヤグルマギク');
   }
   applyYListTaxonomy(context);
 
