@@ -1,0 +1,93 @@
+{
+  "scope": "Two independent exact original source ecology corrections, one page fill, one protected H027 hold; same record count, no host or taxonomy change.",
+  "before_sha256": "efc1dcb6eb829f08b15f2a8d9eebf50c00ca99145adf83d96af4a0852a77acb4",
+  "after_sha256": "b5826f1ddab4732863e782eff2981fe83d1db753fb9c0a5ff19d984cdebe2028",
+  "before_count": 9426,
+  "after_count": 9426,
+  "changes": [
+    {
+      "before": {
+        "record_id": "note-000006",
+        "insect_id": "species-5376",
+        "note_type": "生態情報",
+        "content": "世界的にはワタの害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼルなどの植栽種を食している。ハイビスカスはアオイ科フヨウ属 (Hibiscus) の植物で、フヨウやローゼルと同属である",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-000006",
+        "insect_id": "species-5376",
+        "note_type": "生態情報",
+        "content": "世界的にはワタ（アオイ科）の害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼル（以上アオイ科）などの植栽種を食している。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "242",
+        "year": ""
+      },
+      "source_page": "242",
+      "source_image": "/tmp/cII/063.jpg",
+      "source_sha256": "737dfc2924eeba2b443796e3218361abdeedb15fb30d334f0cf4fa8dc6007b36",
+      "evidence": "Actual p242 ワタアカキリバ Cosmophila flava 寄主植物 original full paragraph including note family, not the appended current genus claim, no host mutation.",
+      "id": "note-000006",
+      "beforeRaw": "note-000006,species-5376,生態情報,世界的にはワタの害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼルなどの植栽種を食している。ハイビスカスはアオイ科フヨウ属 (Hibiscus) の植物で、フヨウやローゼルと同属である,日本産蛾類標準図鑑2,,\r\n",
+      "afterRaw": "note-000006,species-5376,生態情報,世界的にはワタ（アオイ科）の害虫として著名だが、日本ではワタの害虫として注目されることはなく、ムクゲ、オクラ、ハイビスカス、フヨウ、ローゼル（以上アオイ科）などの植栽種を食している。,日本産蛾類標準図鑑2,242,\r\n",
+      "original_line_index": 130
+    },
+    {
+      "before": {
+        "record_id": "note-20260508-hostecology-024",
+        "insect_id": "species-H072",
+        "note_type": "生態情報",
+        "content": "生息地：低地〜山地；草地、河川敷、庭地。幼生期：潜葉性である。河川敷や庭先などで多数みられることがある。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "43",
+        "year": "2012"
+      },
+      "after": {
+        "record_id": "note-20260508-hostecology-024",
+        "insect_id": "species-H072",
+        "note_type": "生態情報",
+        "content": "生息地：低地〜山地；草地、河川敷、庭地。幼生期：詳細は不明だが、潜葉性である。河川敷や庭先などで多数みられることがある。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "43",
+        "year": "2012"
+      },
+      "source_page": "43",
+      "source_image": "/tmp/prey-ham6-045.jpg",
+      "source_sha256": "dc04ad438d1609e2d6cd09c8715a97718de49872b7276c2999e96d1eb334eb24",
+      "evidence": "Actual p43 ヤハズトビハムシ Dibolia japonica Chen heading; explicitly 幼生期：不明であるが，潜葉性である。",
+      "id": "note-20260508-hostecology-024",
+      "beforeRaw": "note-20260508-hostecology-024,species-H072,生態情報,生息地：低地〜山地；草地、河川敷、庭地。幼生期：潜葉性である。河川敷や庭先などで多数みられることがある。,日本産ハムシ科生態覚書 (6),43,2012\r\n",
+      "afterRaw": "note-20260508-hostecology-024,species-H072,生態情報,生息地：低地〜山地；草地、河川敷、庭地。幼生期：詳細は不明だが、潜葉性である。河川敷や庭先などで多数みられることがある。,日本産ハムシ科生態覚書 (6),43,2012\r\n",
+      "original_line_index": 6781
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "note-hamushi6-audit-20260712-0041",
+      "insect_id": "species-H027",
+      "note_type": "生態情報",
+      "content": "生息地：低地から山地；広葉樹林、林縁、路傍。",
+      "reference": "日本産ハムシ科生態覚書 (6)",
+      "page": "37",
+      "year": "2012"
+    }
+  ],
+  "holds": [
+    {
+      "before": {
+        "record_id": "note-hamushi6-audit-20260712-0041",
+        "insect_id": "species-H027",
+        "note_type": "生態情報",
+        "content": "生息地：低地から山地；広葉樹林、林縁、路傍。",
+        "reference": "日本産ハムシ科生態覚書 (6)",
+        "page": "37",
+        "year": "2012"
+      },
+      "source_page": "37",
+      "source_image": "/tmp/prey-ham6-039.jpg",
+      "source_sha256": "7a45d6c29f05be5a7ba91b43550aede22becfe3a5f091825919feb63fcd91054",
+      "evidence": "Independent actual original H027 A.semiviridis heading own habitat explicitly 広葉樹林、林縁、路傍。 Keep current; proposed deletion wrong. No mutation."
+    }
+  ]
+}

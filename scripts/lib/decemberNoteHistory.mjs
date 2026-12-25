@@ -349,6 +349,7 @@ export function notesBeforeIntegrated117(current) {
   return prior;
 }
 export function notesBeforeContinuingOriginal(current) {
+  current = currentScope34History(current,new Set(current.keys()),34,'Entire current notes').previous;
   // The exact source-page successors are projected solely for older sealed population checks.
   current = restoreLonghornPageHistory(current).restored;
   current = notesBeforeCitation188(notesBeforeKamikiriThree(notesBeforeIntegrated117(beforeBilobusMerge(current))));
@@ -482,12 +483,43 @@ function restoreLonghornPageHistory(notes) {
   }
   return {restored, approved};
 }
+
+// Current release's 34 source-only clarifications are authenticated against
+// both immutable source ledgers. Reverse only complete exact later scopes
+// for historical population checks; preserve their exact new rows on replay.
+function currentScope34History(notes, ids, count, label) {
+  const raw=fs.readFileSync(new URL('../../data/source_audits/cscope34-current-projection-2026-12-25.json',import.meta.url));
+  assert.equal(sha(raw),'99fe067cff39012e559d560790728f3eb4ba8f7fdfb00cbe46e9c3a76ae8d248','Current source scope34 ledger changed');
+  const release=JSON.parse(raw);
+  const source=Object.entries(release.fixtures).flatMap(([name,digest])=>{
+    const b=fs.readFileSync(new URL('../../data/source_audits/'+name,import.meta.url));
+    assert.equal(sha(b),digest,'Original scope evidence changed');
+    return JSON.parse(b).changes.map(({id,before,after,beforeRaw,afterRaw})=>({id,before,after,beforeRaw,afterRaw}));
+  });
+  assert.deepEqual(source,release.changes);
+  assert.equal(source.length,34);assert.equal(new Set(source.map(c=>c.id)).size,34);
+  const changes=source.filter(c=>ids.has(c.id));
+  assert.equal(changes.length,count,label);
+  for(const c of changes)assert.deepEqual(Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]),c.id==='note-000006'?['content','page']:['content'],c.id);
+  const applied=changes.some(c=>encode(notes.get(c.id)||{})===encode(c.after));
+  const previous=new Map(notes);
+  if(applied)for(const c of changes){
+    assert.deepEqual(notes.get(c.id),c.after,label+' exact scope34 successor mismatch: '+c.id);
+    previous.set(c.id,{...c.before});
+  }
+  return {previous,publish:stage=>{
+    if(applied)for(const c of changes){assert.deepEqual(stage.approved.get(c.id),c.before,label+' predecessor mismatch: '+c.id);stage.approved.set(c.id,{...c.after});}
+    return stage;
+  }};
+}
+
 export function kamikiriNoteHistory(rows) {
   const entries = loadBatch('kam-1066');
   const ids = new Set(entries.map(row => row.row_id));
   const target = rows.filter(row => ids.has(row.record_id));
   let notes = new Map(target.map(row => [row.record_id, row]));
   assert.equal(notes.size, target.length, 'Duplicate kamikiri note ID');
+  const scope34=currentScope34History(notes,ids,27,'Kamikiri');notes=scope34.previous;
   const liveNotes = notes;
   notes = beforeBilobusMerge(notes);
   const pageSuccessors = restoreLonghornPageHistory(notes);
@@ -513,7 +545,7 @@ export function kamikiriNoteHistory(rows) {
     for(const c of nextChanges){if(c.after===null)stage.approved.delete(c.id);else stage.approved.set(c.id,c.after);}
     if (hasThreeSuccessor) for (const { after } of threeChanges) stage.approved.set(after.record_id, after);
     for (const id of bilobusNotes) stage.approved.set(id, liveNotes.get(id));
-    return publishPageSuccessors(stage);
+    return scope34.publish(publishPageSuccessors(stage));
   }
   if (notes.size < entries.length) {
     const revised = entries.some(entry => {
@@ -527,7 +559,7 @@ export function kamikiriNoteHistory(rows) {
     'December kamikiri population mismatch');
   const stage = verifyBatch('kam-1066', entries, notes);
   assert.equal(population(stage.prior), '0386f57cd375eba8445ca84b372bb4a6188ef93542c4c2d50c49be2188cf49cf');
-  return publishPageSuccessors(stage);
+  return scope34.publish(publishPageSuccessors(stage));
 }
 
 // A fresh July reconstruction still produces the independently reviewed July
@@ -562,9 +594,10 @@ export function kabeNoteHistory(rows, legacy = null) {
 // Require the entire original approval and the entire later profile.
 export function aphidNoteHistory(rows, legacy) {
   const entries = loadBatch('aph242');
-  const notes = new Map(rows.map(row => [row.record_id, row]));
+  let notes = new Map(rows.map(row => [row.record_id, row]));
   const july = new Map(legacy.map(row => [row.record_id, row]));
   assert.deepEqual([notes.size, rows.length, july.size, legacy.length], [242, 242, 235, 235]);
+  const scope34=currentScope34History(notes,new Set(entries.map(e=>e.row_id)),4,'Aphid');notes=scope34.previous;
   const stage = verifyBatch('aph242', entries, notes);
   let same = 0;
   let split = 0;
@@ -599,7 +632,7 @@ export function aphidNoteHistory(rows, legacy) {
     revised += 1;
   }
   assert.deepEqual([same, split, revised], [227, 7, 8]);
-  return stage;
+  return scope34.publish(stage);
 }
 
 
@@ -645,8 +678,9 @@ export function butterflyNoteHistory(rows) {
 // The 198 source-6 records are a full July transaction. A canonical host
 // merge alone does not prove that their notes are an intact successor.
 export function assertSource6NotePopulation(rows) {
-  const notes = new Map(rows.map(row => [row.record_id, row]));
+  let notes = new Map(rows.map(row => [row.record_id, row]));
   assert.equal(notes.size, 198, 'Source6 duplicate or missing note');
+  notes=currentScope34History(notes,new Set(['note-20260508-hostecology-024','note-hamushi6-audit-20260712-0098']),2,'Source6').previous;
   const fingerprint = population(notes);
   if (fingerprint === '8b9e2d8bf3da44e7d2af7601f661b225a0dcc7447b88a070b7c7130b5ce7d98c') return;
   assert.equal(fingerprint, '59c6c94b239c03201bfde9886dd9a076f84256ad849120717a1b5fff16d07cf4',
@@ -657,11 +691,12 @@ export function assertSource6NotePopulation(rows) {
 export function kanagawaNoteHistory(rows) {
   const entries = loadBatch('kh281');
   const selected = new Set(entries.map(e => e.row_id));
-  const notes = new Map();
+  let notes = new Map();
   for (const { record_id, insect_id, note_type, content, reference, page, year } of rows) {
     if (!selected.has(record_id)) continue;
     assert.ok(!notes.has(record_id), 'Duplicate Kanagawa note ' + record_id);
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
-  return verifyBatch('kh281', entries, beforeKanagawaClarifications(notes, true));
+  const scope34=currentScope34History(notes,selected,2,'Kanagawa');notes=scope34.previous;
+  return scope34.publish(verifyBatch('kh281', entries, beforeKanagawaClarifications(notes, true)));
 }
