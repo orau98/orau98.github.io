@@ -1,3 +1,4 @@
+import {projectEighthPriorHostRows} from './helpers/eighth-nine-page-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -28,8 +29,9 @@ test('126 precise original-page references, exact row seal, mirror and individua
  assert.equal(createHash('sha256').update(JSON.stringify(fixture)).digest('hex'),'758525b8067b369b479577efbffb7819a65d4c071127663053dcccf1958195ea');
  assert.equal(fixture.length,126);
  assert.equal(new Set(fixture.map(f=>f.after.record_id)).size,126);
- const rows=read('../normalized_data/hostplants.csv');
- assert.deepEqual(rows,read('../public/hostplants.csv'));
+ const current=read('../normalized_data/hostplants.csv');
+ const rows=projectEighthPriorHostRows(current);
+ assert.deepEqual(current,read('../public/hostplants.csv'));
  const map=new Map(rows.map(r=>[r.record_id,r]));assert.equal(map.size,rows.length);
  for(const f of fixture){const row=map.get(f.after.record_id);check(f,row);
  if(f.after.record_id==='host-literature2-20261201-061')assert.throws(()=>check(f,f.after),undefined,row.record_id+' page-range rollback');

@@ -426,7 +426,11 @@ export const bibliography = [
     "type": "article",
     "issue": "137",
     "pages": "183-185",
-    "url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7"
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7",
+    "pageLinks": {
+      "p. 184": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=8",
+      "p. 185": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=9"
+    }
   },
   {
     "key": "ga-tsushin-142-p267-nakamura-yamamoto",

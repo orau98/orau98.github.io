@@ -4582,6 +4582,9 @@ export const additionalBibliography = [
       "p. 54": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=17",
       "p. 51": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=14",
       "p. 60": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=23",
+      "pp. 57–58": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=20",
+      "pp. 54–55": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=17",
+      "pp. 60–61": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=23",
     },
     volume: "73",
     pages: "39–63",
@@ -4744,6 +4747,7 @@ export const additionalBibliography = [
     doi: "10.20848/kontyu.24.2_29",
     pageLinks: {
       "p. 30": "https://www.jstage.jst.go.jp/article/kontyu/24/2/24_240208/_pdf/-char/en#page=2",
+      "pp. 29–30": "https://www.jstage.jst.go.jp/article/kontyu/24/2/24_240208/_pdf/-char/en#page=1",
     },
     issue: "2",
   },

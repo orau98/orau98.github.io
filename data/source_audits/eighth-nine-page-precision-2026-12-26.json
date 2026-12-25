@@ -1,0 +1,487 @@
+{
+  "base_commit": "2113ec9127bd1c4236342c81a21804752422cf7b",
+  "table": "hostplants",
+  "row_count": 22130,
+  "before_sha256": "771af70eaf92af9d8f7e054c661328a00b9cb384d11a4e55e81f199996fed3d5",
+  "after_sha256": "135f12578fef12dcca1f93f10781f7a898327ecfe783b5408972c78403c1f070",
+  "changes": [
+    {
+      "table": "hostplants",
+      "id": "host-literature2-20261201-168",
+      "before": {
+        "record_id": "host-literature2-20261201-168",
+        "insect_id": "species-21068",
+        "plant_name": "チドリノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sugimoto-2017-yamatocallis p. 57",
+        "notes": "栃木県日光や東京都高尾山などで採集され、葉の表側で成虫を確認"
+      },
+      "before_sha": "a3c62ab80f25ba052bfead245676f81f112bb5708dd043af8d72fe35341b9c7a",
+      "after": {
+        "record_id": "host-literature2-20261201-168",
+        "insect_id": "species-21068",
+        "plant_name": "チドリノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sugimoto-2017-yamatocallis pp. 57–58",
+        "notes": "栃木県日光や東京都高尾山などで採集され、葉の表側で成虫を確認"
+      },
+      "after_sha": "4445d61d0b2248d14d5ec14091f9e5f88e0fa463f3f18aceeb0f23e1867fa03e",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        57,
+        58
+      ],
+      "actual_raster_sha": [
+        [
+          "yama-20.jpg",
+          "cb7bd17a3bd684eb11a86e4f74e115487d9156e9158d669636c7e34b607ad884"
+        ],
+        [
+          "yama-21.jpg",
+          "0b7aeef19b68c593c0f7497b73c0c0c10990368567d0e22eca57b216ac641557"
+        ]
+      ],
+      "source_fact": "栃木県日光や東京都高尾山などで採集され、葉の表側で成虫を確認",
+      "pdf_page": null,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 21258,
+      "original_text": "host-literature2-20261201-168,species-21068,チドリノキ,ムクロジ科,野外（国内）,葉,成虫,sugimoto-2017-yamatocallis p. 57,栃木県日光や東京都高尾山などで採集され、葉の表側で成虫を確認\r\n",
+      "corrected_text": "host-literature2-20261201-168,species-21068,チドリノキ,ムクロジ科,野外（国内）,葉,成虫,sugimoto-2017-yamatocallis pp. 57–58,栃木県日光や東京都高尾山などで採集され、葉の表側で成虫を確認\r\n",
+      "resolved_url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=20"
+    },
+    {
+      "table": "hostplants",
+      "id": "host-literature2-20261201-187",
+      "before": {
+        "record_id": "host-literature2-20261201-187",
+        "insect_id": "species-21071",
+        "plant_name": "広義のオオモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実",
+        "life_stage": "成虫",
+        "reference": "sugimoto-2017-yamatocallis p. 54",
+        "notes": "島根県安来市で2015年9月14日に Acer amoenum から有翅胎生雌2頭を採集 / 原著のオオモミジは広義で、寄主の変種は特定されていない"
+      },
+      "before_sha": "8ccba5ffd832f9b3acf00c3cb51361fc63ce6406b003c76a586a22eea91060be",
+      "after": {
+        "record_id": "host-literature2-20261201-187",
+        "insect_id": "species-21071",
+        "plant_name": "広義のオオモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "果実",
+        "life_stage": "成虫",
+        "reference": "sugimoto-2017-yamatocallis pp. 54–55",
+        "notes": "島根県安来市で2015年9月14日に Acer amoenum から有翅胎生雌2頭を採集 / 原著のオオモミジは広義で、寄主の変種は特定されていない"
+      },
+      "after_sha": "6a471d3a10060586e3aa07262de437ceae154cdd9612196b484582bbe9bca60d",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        54,
+        55
+      ],
+      "actual_raster_sha": [
+        [
+          "yama-17.jpg",
+          "4a5b71a430b8cfa06e656ab75274e07ba4d98c00dd4c7ca27a898c924677e31a"
+        ],
+        [
+          "yama-18.jpg",
+          "edbbc83d461f732c3a02a837557087a7ab1d9419d8392d9f655dddc8da024bc8"
+        ]
+      ],
+      "source_fact": "島根県安来市で2015年9月14日に Acer amoenum から有翅胎生雌2頭を採集 / 原著のオオモミジは広義で、寄主の変種は特定されていない",
+      "pdf_page": null,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 21277,
+      "original_text": "host-literature2-20261201-187,species-21071,広義のオオモミジ,ムクロジ科,野外（国内）,果実,成虫,sugimoto-2017-yamatocallis p. 54,島根県安来市で2015年9月14日に Acer amoenum から有翅胎生雌2頭を採集 / 原著のオオモミジは広義で、寄主の変種は特定されていない\r\n",
+      "corrected_text": "host-literature2-20261201-187,species-21071,広義のオオモミジ,ムクロジ科,野外（国内）,果実,成虫,sugimoto-2017-yamatocallis pp. 54–55,島根県安来市で2015年9月14日に Acer amoenum から有翅胎生雌2頭を採集 / 原著のオオモミジは広義で、寄主の変種は特定されていない\r\n",
+      "resolved_url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=17"
+    },
+    {
+      "table": "hostplants",
+      "id": "host-literature2-20261201-189",
+      "before": {
+        "record_id": "host-literature2-20261201-189",
+        "insect_id": "species-21070",
+        "plant_name": "イタヤカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枝・幹・葉",
+        "life_stage": "成虫",
+        "reference": "sugimoto-2017-yamatocallis p. 60",
+        "notes": "高尾山で Acer pictum subsp. pictum に寄生する有翅胎生雌を採集 / 枝や幹、葉裏を利用する / 原著は寄主の品種を区別していない"
+      },
+      "before_sha": "0de0b2d29342440f4e7d4b079d3f7b1aba41cdff8622a6ee86758d0cfeda7fb7",
+      "after": {
+        "record_id": "host-literature2-20261201-189",
+        "insect_id": "species-21070",
+        "plant_name": "イタヤカエデ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枝・幹・葉",
+        "life_stage": "成虫",
+        "reference": "sugimoto-2017-yamatocallis pp. 60–61",
+        "notes": "高尾山で Acer pictum subsp. pictum に寄生する有翅胎生雌を採集 / 枝や幹、葉裏を利用する / 原著は寄主の品種を区別していない"
+      },
+      "after_sha": "0bff137d5d88922d8b90009bad99268188329469445a143174cfb9186d992883",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        60,
+        61
+      ],
+      "actual_raster_sha": [
+        [
+          "yama-23.jpg",
+          "2178265ccdcc50451d0e2c6343c412bcb0f17fc84e2005f3128d037493ebfac2"
+        ],
+        [
+          "yama-24.jpg",
+          "5dacf74598dc2411cab0c236dcecc68ba74b03b52566332d892296b515c03a55"
+        ]
+      ],
+      "source_fact": "高尾山で Acer pictum subsp. pictum に寄生する有翅胎生雌を採集 / 枝や幹、葉裏を利用する / 原著は寄主の品種を区別していない",
+      "pdf_page": null,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 21279,
+      "original_text": "host-literature2-20261201-189,species-21070,イタヤカエデ,ムクロジ科,野外（国内）,枝・幹・葉,成虫,sugimoto-2017-yamatocallis p. 60,高尾山で Acer pictum subsp. pictum に寄生する有翅胎生雌を採集 / 枝や幹、葉裏を利用する / 原著は寄主の品種を区別していない\r\n",
+      "corrected_text": "host-literature2-20261201-189,species-21070,イタヤカエデ,ムクロジ科,野外（国内）,枝・幹・葉,成虫,sugimoto-2017-yamatocallis pp. 60–61,高尾山で Acer pictum subsp. pictum に寄生する有翅胎生雌を採集 / 枝や幹、葉裏を利用する / 原著は寄主の品種を区別していない\r\n",
+      "resolved_url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=23"
+    },
+    {
+      "table": "hostplants",
+      "id": "host-literature2-20261201-176",
+      "before": {
+        "record_id": "host-literature2-20261201-176",
+        "insect_id": "species-23281",
+        "plant_name": "イソツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sasaki-et-al-2021-neoamphorophora p. 30",
+        "notes": "北海道遠軽町で Rhododendron diversipilosum の若葉表面から無翅の胎生雌10頭を採集"
+      },
+      "before_sha": "0fcca04d6f73e222571ad52c9fdfaeda43d9e150f82722996e6853cfd6db85ae",
+      "after": {
+        "record_id": "host-literature2-20261201-176",
+        "insect_id": "species-23281",
+        "plant_name": "イソツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "sasaki-et-al-2021-neoamphorophora pp. 29–30",
+        "notes": "北海道遠軽町で Rhododendron diversipilosum の若葉表面から無翅の胎生雌10頭を採集"
+      },
+      "after_sha": "20cef244252def868fc90a6a2fc3932c516863945b041577c2efff90556ad617",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        29,
+        30
+      ],
+      "actual_raster_sha": [
+        [
+          "neo2021.pdf",
+          "531d316f009bef10ede3b9aa2e287d738223da4151494514522cdd07ad1eb97e"
+        ],
+        [
+          "im-neo2021-1.jpg",
+          "24ad8c76115f8f9feb8e3a5565cb67a1a204b363a91a80928b4e2b83527daf92"
+        ],
+        [
+          "im-neo2021-2.jpg",
+          "16b67d2f12a9ade2e4b89ccecea5f67c0529b870315c03fc646088c092a078e8"
+        ]
+      ],
+      "source_fact": "北海道遠軽町で Rhododendron diversipilosum の若葉表面から無翅の胎生雌10頭を採集",
+      "pdf_page": null,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 21266,
+      "original_text": "host-literature2-20261201-176,species-23281,イソツツジ,ツツジ科,野外（国内）,葉,成虫,sasaki-et-al-2021-neoamphorophora p. 30,北海道遠軽町で Rhododendron diversipilosum の若葉表面から無翅の胎生雌10頭を採集\r\n",
+      "corrected_text": "host-literature2-20261201-176,species-23281,イソツツジ,ツツジ科,野外（国内）,葉,成虫,sasaki-et-al-2021-neoamphorophora pp. 29–30,北海道遠軽町で Rhododendron diversipilosum の若葉表面から無翅の胎生雌10頭を採集\r\n",
+      "resolved_url": "https://www.jstage.jst.go.jp/article/kontyu/24/2/24_240208/_pdf/-char/en#page=1"
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-906006",
+      "before": {
+        "record_id": "hostplant-906006",
+        "insect_id": "species-1354",
+        "plant_name": "ヤマブキショウマ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact",
+        "notes": "初記録"
+      },
+      "before_sha": "283b9a5828e4fca4d300b34c13cdf035b8c62b6d258170396bcc27139591ea47",
+      "after": {
+        "record_id": "hostplant-906006",
+        "insect_id": "species-1354",
+        "plant_name": "ヤマブキショウマ",
+        "plant_family": "バラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact p. 184",
+        "notes": "初記録"
+      },
+      "after_sha": "ec8dba92af90ca953d708c5b38cfad6559b6da32c8d0c722c5e6e08e75cc9c72",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        184
+      ],
+      "actual_raster_sha": {
+        "8": "35fe3bd0057e008418b90e7b2e045828b41075d960285cb80ca9caffaf899f57"
+      },
+      "source_fact": "富樫1986 石川県の当該食草と羽化記録。個別摂食部位は不記。 既存C原典台帳の再確認、追加変更候補なし。",
+      "pdf_page": 8,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 10996,
+      "original_text": "hostplant-906006,species-1354,ヤマブキショウマ,バラ科,,,,ga-tsushin-137-p183-togashi-exact,初記録\r\n",
+      "corrected_text": "hostplant-906006,species-1354,ヤマブキショウマ,バラ科,,,,ga-tsushin-137-p183-togashi-exact p. 184,初記録\r\n",
+      "resolved_url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=8"
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-906007",
+      "before": {
+        "record_id": "hostplant-906007",
+        "insect_id": "species-3333",
+        "plant_name": "キュウリ",
+        "plant_family": "ウリ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact",
+        "notes": "既知：ワタ、アオイ、ヘチマ"
+      },
+      "before_sha": "c8519aa8d963e1c687b1c0ff23d4d080c9ceefb8801d1a09f63198592d269539",
+      "after": {
+        "record_id": "hostplant-906007",
+        "insect_id": "species-3333",
+        "plant_name": "キュウリ",
+        "plant_family": "ウリ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact p. 184",
+        "notes": "既知：ワタ、アオイ、ヘチマ"
+      },
+      "after_sha": "fb4bbbb6bbce295301f4205ef79aedc820539f86e41c33dbd0ea3301da4e1385",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        184
+      ],
+      "actual_raster_sha": {
+        "8": "35fe3bd0057e008418b90e7b2e045828b41075d960285cb80ca9caffaf899f57"
+      },
+      "source_fact": "pp183–184 著者の果実加害幼虫飼育、Fig5。",
+      "pdf_page": 8,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 10997,
+      "original_text": "hostplant-906007,species-3333,キュウリ,ウリ科,,,,ga-tsushin-137-p183-togashi-exact,既知：ワタ、アオイ、ヘチマ\r\n",
+      "corrected_text": "hostplant-906007,species-3333,キュウリ,ウリ科,,,,ga-tsushin-137-p183-togashi-exact p. 184,既知：ワタ、アオイ、ヘチマ\r\n",
+      "resolved_url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=8"
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-906009",
+      "before": {
+        "record_id": "hostplant-906009",
+        "insect_id": "species-3786",
+        "plant_name": "ヤマモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact",
+        "notes": ""
+      },
+      "before_sha": "772f3a522b8000dd4cc2aeda31a6a9f5b5e9a4871d2a955dac2a2cb8f67c3d43",
+      "after": {
+        "record_id": "hostplant-906009",
+        "insect_id": "species-3786",
+        "plant_name": "ヤマモミジ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact p. 185",
+        "notes": ""
+      },
+      "after_sha": "9fcf324748e725b07209aba2e736e0d40b6f74290fd6e130ab48fbbb4cee48a8",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        185
+      ],
+      "actual_raster_sha": {
+        "9": "327b035f8c0a9c5ed4ac516f727bd40880a9c826c0a8bdc82ea5f1188689a1d8"
+      },
+      "source_fact": "富樫1986 石川県の当該食草と羽化記録。個別摂食部位は不記。",
+      "pdf_page": 9,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 10998,
+      "original_text": "hostplant-906009,species-3786,ヤマモミジ,ムクロジ科,,,,ga-tsushin-137-p183-togashi-exact,\r\n",
+      "corrected_text": "hostplant-906009,species-3786,ヤマモミジ,ムクロジ科,,,,ga-tsushin-137-p183-togashi-exact p. 185,\r\n",
+      "resolved_url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=9"
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-913330",
+      "before": {
+        "record_id": "hostplant-913330",
+        "insect_id": "species-3926",
+        "plant_name": "カツラ",
+        "plant_family": "カツラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact",
+        "notes": ""
+      },
+      "before_sha": "ccf6c84e565ac07e73d6b386661386f5d16a825f7c49baf9f27a8c8e881f85df",
+      "after": {
+        "record_id": "hostplant-913330",
+        "insect_id": "species-3926",
+        "plant_name": "カツラ",
+        "plant_family": "カツラ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact p. 184",
+        "notes": ""
+      },
+      "after_sha": "713f6a6d5e0cb951a4b9eaf23c304a76616545d8e71897c0e89b2aa096064da9",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        184
+      ],
+      "actual_raster_sha": {
+        "8": "35fe3bd0057e008418b90e7b2e045828b41075d960285cb80ca9caffaf899f57"
+      },
+      "source_fact": "富樫1986 石川県の当該食草と羽化記録。個別摂食部位は不記。",
+      "pdf_page": 8,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 14540,
+      "original_text": "hostplant-913330,species-3926,カツラ,カツラ科,,,,ga-tsushin-137-p183-togashi-exact,\r\n",
+      "corrected_text": "hostplant-913330,species-3926,カツラ,カツラ科,,,,ga-tsushin-137-p183-togashi-exact p. 184,\r\n",
+      "resolved_url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=8"
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-913331",
+      "before": {
+        "record_id": "hostplant-913331",
+        "insect_id": "species-5806",
+        "plant_name": "キリ",
+        "plant_family": "キリ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact",
+        "notes": ""
+      },
+      "before_sha": "65cf14604238f18ca79b7017d603bfed3082a9e0109975b52a5f21daf6340d84",
+      "after": {
+        "record_id": "hostplant-913331",
+        "insect_id": "species-5806",
+        "plant_name": "キリ",
+        "plant_family": "キリ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-137-p183-togashi-exact p. 185",
+        "notes": ""
+      },
+      "after_sha": "e3592bd4313858efae9c6595b73bf2e696fd13593a4ce132669a3569d13da8a2",
+      "exact_fields": [
+        "reference"
+      ],
+      "source_printed_pages": [
+        185
+      ],
+      "actual_raster_sha": {
+        "9": "327b035f8c0a9c5ed4ac516f727bd40880a9c826c0a8bdc82ea5f1188689a1d8"
+      },
+      "source_fact": "富樫1986 石川県の当該食草と羽化記録。個別摂食部位は不記。",
+      "pdf_page": 9,
+      "decision": "Page-only citation precision, no role/plant/taxon change; no independent source row modified.",
+      "line_index": 14541,
+      "original_text": "hostplant-913331,species-5806,キリ,キリ科,,,,ga-tsushin-137-p183-togashi-exact,\r\n",
+      "corrected_text": "hostplant-913331,species-5806,キリ,キリ科,,,,ga-tsushin-137-p183-togashi-exact p. 185,\r\n",
+      "resolved_url": "https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=9"
+    }
+  ],
+  "bibliography": {
+    "src/utils/bibliography.js": {
+      "before_sha256": "59b700e35cb87351ee78338dd6b01ab45c71455705a504671814b7710e97e842",
+      "after_sha256": "211547ed47ee60f24b9cbae960fcf537692fd2ed1c23f975c038330a0faf023c",
+      "changes": [
+        {
+          "before_index": 428,
+          "after_index": 428,
+          "before_lines": [
+            "    \"url\": \"https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7\"\n"
+          ],
+          "after_lines": [
+            "    \"url\": \"https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=7\",\n",
+            "    \"pageLinks\": {\n",
+            "      \"p. 184\": \"https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=8\",\n",
+            "      \"p. 185\": \"https://publ.moth.jp/tsushin/101-150/jhj137.pdf#page=9\"\n",
+            "    }\n"
+          ]
+        }
+      ]
+    },
+    "src/utils/bibliographySupplement.js": {
+      "before_sha256": "7a10dfbbc2997568edf0acabd0e0fba3ebfd89ce574df12375179d625f6fe1b4",
+      "after_sha256": "bfc6479119c40075ed0dbbfa9b952a121b0d3ba39d3c1e7784b0463b9eb3a9f8",
+      "changes": [
+        {
+          "before_index": 4584,
+          "after_index": 4584,
+          "before_lines": [],
+          "after_lines": [
+            "      \"pp. 57–58\": \"https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=20\",\n",
+            "      \"pp. 54–55\": \"https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=17\",\n",
+            "      \"pp. 60–61\": \"https://eprints.lib.hokudai.ac.jp/repo/huscap/all/67682/2%20Sugimoto1.pdf#page=23\",\n"
+          ]
+        },
+        {
+          "before_index": 4746,
+          "after_index": 4749,
+          "before_lines": [],
+          "after_lines": [
+            "      \"pp. 29–30\": \"https://www.jstage.jst.go.jp/article/kontyu/24/2/24_240208/_pdf/-char/en#page=1\",\n"
+          ]
+        }
+      ]
+    }
+  }
+}
