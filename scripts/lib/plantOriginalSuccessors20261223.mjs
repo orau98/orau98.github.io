@@ -39,6 +39,10 @@ const habitat55Bytes=fs.readFileSync(new URL('../../data/source_audits/plant-pro
 if (crypto.createHash('sha256').update(habitat55Bytes).digest('hex')!=='f8e7bd9b162ddad2c3d63fe9d1f20e04234326fee8bf387f089368ec6df1fd85') throw new Error('Plant habitat55 successor ledger SHA-256 mismatch');
 const habitat55Entries=JSON.parse(habitat55Bytes).changes;
 const habitat55ById=new Map(habitat55Entries.map(c=>[c.id,c]));
+const spelling2355Bytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-spelling2355-2026-12-24.json',import.meta.url));
+if (crypto.createHash('sha256').update(spelling2355Bytes).digest('hex')!=='ecd86b8a70802f67da64a6f37621fb9001789c6448f911733711056b98ad88bd') throw new Error('Plant spelling2355 successor ledger SHA-256 mismatch');
+const spelling2355Entries=JSON.parse(spelling2355Bytes).changes;
+const strictSpelling2355Ids=new Set(spelling2355Entries.map(c=>c.id));
 const blankLedger=JSON.parse(blankBytes);
 const blankEntries=blankLedger.changes;
 const strictBlankIds=new Set(blankEntries.map(c=>c.id));
@@ -47,7 +51,7 @@ const strictRankIds=new Set(rankEntries.map(c=>c.id));
 const habitatEntries=JSON.parse(habitatBytes).changes;
 const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
 const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
-const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries,...blank40Entries,...blank60Entries,...nonblank97Entries,...diagnosticEntries];
+const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries,...blank40Entries,...blank60Entries,...nonblank97Entries,...diagnosticEntries,...spelling2355Entries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
 function habitat55Predecessor(row) {
  const c=habitat55ById.get(row.profile_id);
@@ -61,7 +65,7 @@ const lookup = (input, field, useLatest=true) => {
  const c=habitat55ById.get(input.profile_id);
  if (useLatest&&field==='habitat'&&c&&(exactRow(input,c.after)||exactRow(input,c.before))) return c;
  const row=useLatest?habitat55Predecessor(input):input;
- return entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && ((strictBoundaryIds.has(c.id)||strictBlank40Ids.has(c.id)||strictBlank60Ids.has(c.id)||strictBlank97Ids.has(c.id)||strictDiagnosticIds.has(c.id))?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
+ return entries.find(c => c.id === row.profile_id && c.before.source === row.source && c.before.plant_name === row.plant_name && ((strictBoundaryIds.has(c.id)||strictBlank40Ids.has(c.id)||strictBlank60Ids.has(c.id)||strictBlank97Ids.has(c.id)||strictDiagnosticIds.has(c.id)||strictSpelling2355Ids.has(c.id))?(exactRow(row,c.before)||exactRow(row,c.after)):(c.before.page === row.page && c.before.printed_page === row.printed_page)) && fields(c).includes(field));
 };
 export const isOriginalSuccessorValue = (row, field, value) => lookup(row, field)?.after[field] === value;
 export const originalSuccessorExpected = (row, field, expected) => {
@@ -76,7 +80,7 @@ export function restorePriorOriginalValues(rows) {
    const row=habitat55Predecessor(input);
    const entry = entries.find(c => c.id === row.profile_id);
    if (!entry) return row;
-   if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)||strictBlank60Ids.has(entry.id)||strictBlank97Ids.has(entry.id)||strictDiagnosticIds.has(entry.id)) {
+   if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)||strictBlank60Ids.has(entry.id)||strictBlank97Ids.has(entry.id)||strictDiagnosticIds.has(entry.id)||strictSpelling2355Ids.has(entry.id)) {
       if (!exactRow(row,entry.before) && !exactRow(row,entry.after)) throw new Error('Boundary successor row changed: '+entry.id);
       return {...entry.before};
    }
@@ -98,7 +102,7 @@ export function applyOriginalSuccessors(rows) {
    const matches = rows.filter(row => row.profile_id === entry.id);
    if (matches.length !== 1) throw new Error('Original-image plant successor missing or repeated: ' + entry.id);
    const row = matches[0];
-   if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)||strictBlank60Ids.has(entry.id)||strictBlank97Ids.has(entry.id)||strictDiagnosticIds.has(entry.id)) {
+   if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)||strictBlank60Ids.has(entry.id)||strictBlank97Ids.has(entry.id)||strictDiagnosticIds.has(entry.id)||strictSpelling2355Ids.has(entry.id)) {
       if (!exactRow(row,entry.before)) throw new Error('Boundary predecessor row changed: '+entry.id);
       Object.assign(row,entry.after);continue;
    }

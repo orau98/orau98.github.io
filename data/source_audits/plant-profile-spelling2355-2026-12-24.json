@@ -1,0 +1,53 @@
+{
+  "changes": [
+    {
+      "before": {
+        "profile_id": "plant-profile-002355",
+        "plant_name": "オオスズメウリ",
+        "scientific_name": "Thadiantha dubia",
+        "family": "ウリ科",
+        "family_latin": "CUCURBITACEAE",
+        "genus_jp": "オオスズメウリ属",
+        "genus_scientific": "Thadiantha",
+        "habit": "多年生のつる性草本",
+        "height": "",
+        "flower_period": "",
+        "distribution": "中国・朝鮮半島に野生する。日本では長野県・群馬県・福島県に帰化の記録があり、北海道でも栽培品の野生化の記録がある",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "577",
+        "source": "日本の野生植物 第1巻",
+        "page": "289",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "after": {
+        "profile_id": "plant-profile-002355",
+        "plant_name": "オオスズメウリ",
+        "scientific_name": "Thladiantha dubia",
+        "family": "ウリ科",
+        "family_latin": "CUCURBITACEAE",
+        "genus_jp": "オオスズメウリ属",
+        "genus_scientific": "Thladiantha",
+        "habit": "多年生のつる性草本",
+        "height": "",
+        "flower_period": "",
+        "distribution": "中国・朝鮮半島に野生する。日本では長野県・群馬県・福島県に帰化の記録があり、北海道でも栽培品の野生化の記録がある",
+        "habitat": "",
+        "similar_taxa": "",
+        "distinguishing_features": "",
+        "printed_page": "577",
+        "source": "日本の野生植物 第1巻",
+        "page": "289",
+        "extraction_method": "macOS Vision OCR + rule parser；本文欄は原PDF画像目視確認＋手動修正"
+      },
+      "original": "Vol1 p577 PDF289; genus heading Thladiantha Bunge and species heading Thladiantha dubia Bunge visually confirmed",
+      "source_image_sha256": "19474c938110f7a8170c42497e904d11bd906d11b9d78d35797a513f6b47f455",
+      "crop_sha256": "0cc9db9efd35a3cc5dc450909c1b82cbf54b1ece6ca2e6a2a62ada32e6930734",
+      "other_names": [],
+      "id": "plant-profile-002355"
+    }
+  ],
+  "preceding_plant_sha256": "bf3ef82902b898ec3c15444a6b4368bcbac3c58e69c88ba9026eedc254507f52",
+  "after_plant_sha256": "8c59fcc5ea559a3c2036ebee8cff88a406aab1e858db9d68aa8d984887a372c1"
+}
