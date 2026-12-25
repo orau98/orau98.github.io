@@ -185,7 +185,9 @@ export function buildInsectDetailNotes(insect) {
     for (let sentence of mixed.ecology) {
       if (period.has(seasonKey(sentence))) {
         addSentence(period, sentence, source, note);
-        continue;
+        // A source's explicit taxon-scope disclaimer qualifies both separately
+        // displayed records; it is not redundant phenology or an independent claim.
+        if (!/当該亜種を個別に観察した記述ではない[。]?$/.test(sentence)) continue;
       }
       // 開始時期を別に記録済みなら、昼飛性の説明から季節の修飾だけを除く。
       if ([...period.values()].some((record) => record.sources.has(source) && MONTH.test(record.text))) {
