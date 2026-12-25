@@ -1,0 +1,158 @@
+{
+  "scope": "Production projection of three independently sealed original-source stages; exact records, no other row changes or false host role.",
+  "base": "368078efb3782b9ca36114f7ba18d218ba07aed8",
+  "independent_commits": [
+    {
+      "commit": "a7cdabd1f18118806e2928dc205729515e3882da",
+      "fixture": "data/source_audits/mano-terada-2013-original4-2026-12-25.json",
+      "sha256": "e5aa07127b72f4e05345298139275cd4bf0f8ea63f6175ae469d723a0fde009d",
+      "scope": "Three independently visually confirmed original-source field leaf-feeding host records of #2557, all three distinct source plant labels. One #1007 source-specific nonfeeding gall/emergence observation note only. #1011 held out separately. No previous raw cell or record change."
+    },
+    {
+      "commit": "52ca50f59db19c4ea697b3da43aab20cb04e926c",
+      "fixture": "data/source_audits/terada-2015-fig-association1-2026-12-25.json",
+      "sha256": "1ff2b7249226ae0ec3a87b8f2506d6e28d470ac6f2455c41f37eaf0a9555d5f3",
+      "scope": "One specimen-label nonfeeding association; no existing row change, no direct food plant assertion. Historical p109 three host plants and feeding information explicitly cited Sugiura and Yamazaki 2004; hold other two species and feeding scope."
+    },
+    {
+      "commit": "10c20c5ad41cb49883a36d9c4304433c704c7a78",
+      "fixture": "data/source_audits/watabiki-hirano-original2-2026-12-25.json",
+      "sha256": "4bae75fb2ab1049a44e2873168cc8778f7b6e2c865f5dd6b65a76143082b3d68",
+      "scope": "Two source-specific direct larval feeding positive records, no other rows changed. Acidon source exact field larvae feeding; part not stated. Pyroderces dead reed stem interior, not living leaf. All old raw host/notes and taxon/profile protected. No historical gate count."
+    }
+  ],
+  "sources": [
+    {
+      "id": "species-1007",
+      "sha256": "9b4679daa50d6f477bbccabb4d745e4a9cf1f3be5c0554c2356f6e5b1a850607",
+      "pages": "141",
+      "pdf_page": "2",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/64/4/64_KJ00009001524/_pdf/-char/en#page=2",
+      "scope": "Actual original visually verified; gall association, not plant tissue feeding; note only."
+    },
+    {
+      "id": "species-2557",
+      "sha256": "23ef75be2e50cc86fd7adfb99de046b93d93cc166aeeaef8735374f7220f0717",
+      "pages": "37,39–40",
+      "pdf_pages": "2,4–5",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/64/1/64_KJ00008636247/_pdf/-char/en#page=4",
+      "scope": "Actual original visually verified; 3 source names and direct field leaf feeding. No narrower rank, modern synonym treatment or individual date inference."
+    },
+    {
+      "sha256": "48579e79ed5359dde48eb504847d975991bad172239d24a8a2816655da58b5f5",
+      "url": "https://ir.kagoshima-u.ac.jp/record/2971/files/Diss_%E5%AF%BA%E7%94%B0_%E5%89%9B_RNK830_2015.pdf.pdf#page=114",
+      "printed_pages": "105,108–109",
+      "pdf_pages": "111,114–115",
+      "literal": "5♂8♀, Mt. Omoto, Ishigaki Is., em. 9, 12-13, 15-16. xi. 1979, ex Fig of Ficus septica, Y. Arita (1♂ 1♀ Gen. sl. no. KY-24, KY-25)"
+    },
+    {
+      "id": "species-5185",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/68/2/68_53/_pdf/-char/en#page=5",
+      "sha256": "cf618a7e32ce07a405a9439686f30dbd654c818e14a6bc3be3c2d54b76983928",
+      "printed_pages": "53,57",
+      "pdf_pages": "1,5"
+    },
+    {
+      "id": "species-1173",
+      "url": "https://publ.moth.jp/tsushin/251-300/jhj286.pdf#page=13",
+      "sha256": "f4284b63b4dc503aae335c6ce992f602cfe0bdfa0fb650f70918563b32c7081f",
+      "printed_pages": "268,269",
+      "pdf_pages": "12,13"
+    }
+  ],
+  "records": {
+    "hostplants.csv": [
+      {
+        "record_id": "host-mano2013-2557-01",
+        "insect_id": "species-2557",
+        "plant_name": "ネコノシタ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "mano-yoshiyasu-2013-hellinsia pp.37,39–40",
+        "notes": "原報の Melanthera prostrata / 和歌山県の摂食写真（図8）および幼虫の葉の摂食観察"
+      },
+      {
+        "record_id": "host-mano2013-2557-02",
+        "insect_id": "species-2557",
+        "plant_name": "オオハマグルマ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "mano-yoshiyasu-2013-hellinsia p.40",
+        "notes": "原報の Melanthera robusta / 野外で幼虫を確認し、先端の葉2～3枚を弱く綴って内部で摂食することがあったと記載"
+      },
+      {
+        "record_id": "host-mano2013-2557-03",
+        "insect_id": "species-2557",
+        "plant_name": "キダチハマグルマ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "mano-yoshiyasu-2013-hellinsia pp.39–40",
+        "notes": "原報の Melanthera biflora / 徳之島の幼虫摂食写真（図9）と葉の摂食観察"
+      },
+      {
+        "record_id": "host-terada2015-1011-01",
+        "insect_id": "species-1011",
+        "plant_name": "オオバイヌビワ",
+        "plant_family": "クワ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "花嚢",
+        "life_stage": "",
+        "reference": "terada-2015-stathmopodidae p. 108",
+        "notes": "原報の検討標本記録に石垣島於茂登岳産5雄8雌、1979年11月9日・12～13日・15～16日羽化、Y. Arita と記載 / ex Fig of Ficus septica（花嚢から羽化） / この標本記録では幼虫の直接摂食は明記されていない"
+      },
+      {
+        "record_id": "host-watabiki2017-5185-01",
+        "insect_id": "species-5185",
+        "plant_name": "シマイスノキ",
+        "plant_family": "マンサク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "watabiki-et-al-2017-acidon pp.53,57",
+        "notes": "原報の Distylium lepidotum（標本記録の一箇所に Dystilium と表記） / 1996年1月に父島で成熟幼虫が見つかり、同植物を摂食した後に蛹化・羽化 / 原報では飼育羽化した標本はいずれも同植物を摂食中の幼虫を採集したと明記 / 摂食部位は明記されていない"
+      },
+      {
+        "record_id": "host-hirano-kudo2018-1173-01",
+        "insect_id": "species-1173",
+        "plant_name": "ヨシ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "枯れた茎内部",
+        "life_stage": "幼虫",
+        "reference": "hirano-kudo-2018-dead-reed pp.268–269",
+        "notes": "原報の Phragmites australis / 千葉県木更津市の枯れたヨシの先端部茎内に幼虫、2017年5月21日に幼虫・蛹採集、飼育羽化 / 幼虫は枯れた茎内部を摂食し、糞で覆った繭を茎内に作ると明記 / 生葉の摂食を示す記録ではない"
+      }
+    ],
+    "general_notes.csv": [
+      {
+        "record_id": "note-terada2013-1007-01",
+        "insect_id": "species-1007",
+        "note_type": "生態情報",
+        "content": "原報では冬の終わりにクヌギの堅果・虫こぶ・殻斗に老熟幼虫が見つかったと記載されている。鹿児島市喜入町のクヌギ上の Trichagalma serratae の虫こぶから2012年3月21日に正基準標本の雄が羽化した。原報では生態はほとんど不明とされ、具体的な摂食物は明示されていない。",
+        "reference": "terada-2013-albiornata",
+        "page": "141",
+        "year": "2013"
+      }
+    ]
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/insects.csv": "da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44",
+    "public/instagram_posts.json": "5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df"
+  },
+  "bib_keys": [
+    "terada-2013-albiornata",
+    "mano-yoshiyasu-2013-hellinsia",
+    "terada-2015-stathmopodidae",
+    "watabiki-et-al-2017-acidon",
+    "hirano-kudo-2018-dead-reed"
+  ]
+}
