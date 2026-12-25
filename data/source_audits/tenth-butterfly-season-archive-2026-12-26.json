@@ -1,0 +1,46 @@
+{
+  "source": "白水隆 (2006) 日本産蝶類標準図鑑",
+  "printed_pages": [
+    256,
+    257
+  ],
+  "pdf_spread": 130,
+  "raster_sha256": "06d63697619a81e09e1e4da06bb862a442684f008a418e5cb606013276a773a0",
+  "source_scope": "Ypthima riukiuana own account p256 records late May–June, Aug–Sep, Oct–Nov, probably about three generations. Adjacent Y. masakii p257 has Feb–Nov. Existing note-1004999 already accurately reports p256; erroneous duplicate note-1005113 archived, not rewritten into another duplicate. Adjacent note-1005114 remains intact.",
+  "before_sha256": "dd1389fdcc3e683a5e83d6ea7af3a0583a1683b318923e08f906a2e3d41800a3",
+  "after_sha256": "047bfba1004ae9462b8f266ab1b39a4c3bdd08444b04e186b056c8559e60e57d",
+  "before_count": 9422,
+  "after_count": 9421,
+  "archive_index": 5962,
+  "before": {
+    "record_id": "note-1005113",
+    "insect_id": "species-20367",
+    "note_type": "出現時期",
+    "content": "2月～11月",
+    "reference": "日本産蝶類標準図鑑",
+    "page": "130",
+    "year": ""
+  },
+  "after": null,
+  "archive_raw": "note-1005113,species-20367,出現時期,2月～11月,日本産蝶類標準図鑑,130,\r\n",
+  "retained": [
+    {
+      "record_id": "note-1004999",
+      "insect_id": "species-20367",
+      "note_type": "出現時期",
+      "content": "5月下旬〜6月、8〜9月、10〜11月に採集記録があり、年3回程度の発生と推定される。",
+      "reference": "日本産蝶類標準図鑑",
+      "page": "256",
+      "year": ""
+    },
+    {
+      "record_id": "note-1005114",
+      "insect_id": "species-20369",
+      "note_type": "出現時期",
+      "content": "2〜11月に採集記録があるが、発生の詳細は分かっていない。",
+      "reference": "日本産蝶類標準図鑑",
+      "page": "257",
+      "year": ""
+    }
+  ]
+}

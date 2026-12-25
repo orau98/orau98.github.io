@@ -1,3 +1,4 @@
+import {projectTenthPriorRaw} from './helpers/tenth-butterfly-note-successor.mjs';
 import {projectEighthPriorRaw} from './helpers/eighth-nine-page-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -10,7 +11,7 @@ const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('six source corrections match complete exact predecessor, protect independent rows and fail closed',()=>{
  const all={};
  for(const [name,f] of Object.entries(seventh.tables)){
-  const current=read('normalized_data/'+name+'.csv');assert.equal(current,read('public/'+name+'.csv'));const raw=projectEighthPriorRaw(current,name);
+  const current=read('normalized_data/'+name+'.csv');assert.equal(current,read('public/'+name+'.csv'));const raw=projectEighthPriorRaw(projectTenthPriorRaw(current,name),name);
   assert.equal(shaSeventh(raw),f.after_sha256);
   const before=projectSeventhPriorRaw(raw,name,{strict:true});assert.equal(shaSeventh(before),f.before_sha256);
   const prior=rows(before),actual=rows(raw);const key=name==='insects'?'insect_id':'record_id';

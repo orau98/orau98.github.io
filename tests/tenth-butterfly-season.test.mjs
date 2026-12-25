@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import test from 'node:test';
+import {createHash} from 'node:crypto';
+import Papa from 'papaparse';
+import {tenth,projectTenthPriorRaw,projectTenthPriorNoteMap} from './helpers/tenth-butterfly-note-successor.mjs';
+const sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
+const parse=raw=>{const {data,errors}=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(errors,[]);return new Map(data.map(r=>[r.record_id,r]));};
+test('Ypthima riukiuana: archive erroneous adjacent species season and retain exact original supported note',()=>{
+ const raw=read('normalized_data/general_notes.csv');assert.deepEqual(raw,read('public/general_notes.csv'));assert.equal(sha(raw),tenth.after_sha256);
+ const before=projectTenthPriorRaw(raw,'general_notes',{strict:true});assert.equal(sha(before),tenth.before_sha256);
+ const live=parse(raw),prior=parse(before);assert.equal(live.size,tenth.after_count);assert.equal(prior.size,tenth.before_count);assert.deepEqual([...projectTenthPriorNoteMap(live)],[...prior]);
+ const id=tenth.before.record_id;assert.deepEqual(prior.get(id),tenth.before);assert(!live.has(id));assert.equal(tenth.after,null);
+ for(const [key,value] of live)assert.deepEqual(value,prior.get(key));
+ for(const row of tenth.retained)assert.deepEqual(live.get(row.record_id),row);
+ assert.equal([...live.values()].filter(r=>r.insect_id==='species-20367'&&r.note_type==='出現時期').length,1);
+ assert.equal(live.get('note-1004999').page,'256');assert.equal(live.get('note-1005114').page,'257');
+ assert.throws(()=>projectTenthPriorRaw(before,'general_notes',{strict:true}));assert.throws(()=>projectTenthPriorRaw(Buffer.concat([raw,Buffer.from('\n')]),'general_notes',{strict:true}));
+});

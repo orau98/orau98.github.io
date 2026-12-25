@@ -345,6 +345,9 @@ function validateResult(outputs, actionGroups, expectedSourceHostCount) {
     }
     expectedSourceNotes += 1;
   }
+  // Only an authenticated later archive changes the approved source count.
+  // This does not permit arbitrary missing records or restore the record.
+  if (butterflyNoteHistory(tables.notes.rows)?.archivedDuplicate) expectedSourceNotes -= 1;
   if (sourceNotes.length !== expectedSourceNotes) {
     throw new Error(`unexpected approved note count: ${sourceNotes.length}`);
   }
