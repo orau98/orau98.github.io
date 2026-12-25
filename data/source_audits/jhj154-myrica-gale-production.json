@@ -1,0 +1,101 @@
+{
+  "scope": "One false host link from original author p61, no unique evidence lost; retained same-source record now carries exact printed page.",
+  "before_host_csv_sha256": "b6345e3eb35dece7c576ed4d48a7ff8a456ac799b9fd48aabcb6a51dbc833ed1",
+  "after_host_csv_sha256": "b30e9a87e766846248dbf99282470d6b41a411b24f2d329417c168992b27f335",
+  "before_count": 22090,
+  "after_count": 22089,
+  "archived": [
+    {
+      "retired": {
+        "record_id": "hostplant-906046",
+        "insect_id": "species-6024",
+        "plant_name": "ヤマモモ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "小木広行 (1989)",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "original_text": "hostplant-906046,species-6024,ヤマモモ,ヤマモモ科,,,,小木広行 (1989),ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布\r\n",
+      "original_line_index": 11028,
+      "successor_id": "hostplant-913360",
+      "reason": "JHJ154 p61 original is exclusively Myrica gale ヤチヤナギ; wrong ヤマモモ appears from family confusion. Duplicate legacy note identical, correct source record retains all information."
+    }
+  ],
+  "changed": [
+    {
+      "before": {
+        "record_id": "hostplant-913360",
+        "insect_id": "species-6024",
+        "plant_name": "ヤチヤナギ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-154-ogi-lithophane-1989",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "after": {
+        "record_id": "hostplant-913360",
+        "insect_id": "species-6024",
+        "plant_name": "ヤチヤナギ",
+        "plant_family": "ヤマモモ科",
+        "observation_type": "",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ga-tsushin-154-ogi-lithophane-1989 p. 61",
+        "notes": "ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布"
+      },
+      "beforeRaw": "hostplant-913360,species-6024,ヤチヤナギ,ヤマモモ科,,,,ga-tsushin-154-ogi-lithophane-1989,ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布\r\n",
+      "afterRaw": "hostplant-913360,species-6024,ヤチヤナギ,ヤマモモ科,,,,ga-tsushin-154-ogi-lithophane-1989 p. 61,ヤチヤナギ（Myrica gale、ヤマモモ科）を食草として確認、高層湿原に分布\r\n",
+      "changedFields": [
+        "reference"
+      ],
+      "original_line_index": 14584
+    }
+  ],
+  "retained": [
+    {
+      "record_id": "hostplant-004134",
+      "insect_id": "species-6024",
+      "plant_name": "ヤチヤナギ",
+      "plant_family": "ヤマモモ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-909455",
+      "insect_id": "species-6024",
+      "plant_name": "ヤチヤナギ",
+      "plant_family": "ヤマモモ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "日本のキリガ",
+      "notes": ""
+    }
+  ],
+  "source_images": [
+    {
+      "sha256": "05a3400af1d8452f2ae2b6c3f9d114dfd2fe34f6c41fdb8b195060a57db688bb",
+      "url": "https://publ.moth.jp/tsushin/151-200/jhj154.pdf#page=13",
+      "reading": "1988-07-26 Sarufutsu village Asajino, 10 subfinal/final larvae collected on Myrica gale (ヤチヤナギ); 3 males and 2 females emerged October 15–20. The source does not support ヤマモモ."
+    }
+  ],
+  "initial_parent": "d67555fbb00b9cf3c7c04fc15105b6b35f3d9ce1",
+  "prior_isolated_archive_sha256": "1db74ac1067ca3a812d5c5cbaba58c14012702ef04711a74ba4b8de74618a116",
+  "protected_sha256": {
+    "normalized_data/insects.csv": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+    "public/insects.csv": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df",
+    "src/utils/bibliographySupplement.js": "5109a61e75ffc4792bd6dd6f03997279bd5c34e5dc6389787dec9075d77f263e"
+  }
+}

@@ -1,3 +1,4 @@
+import {projectMyricaPriorRaw} from './helpers/jhj154-myrica-gale-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -12,7 +13,8 @@ const sha=x=>createHash('sha256').update(x).digest('hex');
 const records=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 test('exact historical host archive and corrected note, no unrelated raw mutation',()=>{
  for(const [p,c] of Object.entries(f.changes)){
-  const raw=read('normalized_data/'+p);assert.equal(raw,read('public/'+p));assert.equal(sha(raw),c.after_sha256);
+  const current=read('normalized_data/'+p);assert.equal(current,read('public/'+p));
+  const raw=p==='hostplants.csv'?projectMyricaPriorRaw(current,{strict:true}):current;assert.equal(sha(raw),c.after_sha256);
   const old=projectTamaderaPriorRaw(raw,p,{strict:true}),before=records(old),now=records(raw);
   assert.equal(sha(old),c.before_sha256);assert.equal(now.length,before.length);
   assert.deepEqual(now,[...before.slice(0,c.line-1),c.after,...before.slice(c.line)]);
