@@ -1,3 +1,4 @@
+import {projectThirteenthPriorRaw} from './thirteenth-taxonomy-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ assert.equal(sha(bytes),'8edc2ea1f8c0d2495ef27d4b1939bff4ed1b9da7e198cffffceae8f
 export const twelfth=JSON.parse(bytes);
 export function projectTwelfthPriorRaw(input,table,{strict=false}={}){
  if(table!=='insects')return input;
+ if(!strict)input=projectThirteenthPriorRaw(input,table);
  const text=input.toString('utf8'),h=sha(input);
  if(h!==twelfth.after_sha256){if(strict||twelfth.changes.some(c=>text.includes(c.after_raw)))assert.equal(h,twelfth.after_sha256,'exact twelfth successor');return input;}
  const lines=text.match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);
