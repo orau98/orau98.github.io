@@ -37,12 +37,12 @@
         "plant_part": "葉",
         "life_stage": "成虫",
         "reference": "tamadera-2025-agrilus-tsutsumiuchii pp. 49–50",
-        "notes": "2022年7月30日、北海道岩見沢市緑が丘利根別自然公園でアサダ生葉のスウィーピングにより雌2頭を採集。枝付き生葉を入れた袋で3日間飼育し、3日間とも葉身側縁の摂食を観察した。野外摂食は未確認。"
+        "notes": "2022年7月30日、北海道岩見沢市緑が丘利根別自然公園でアサダ生葉のスウィーピングにより雌2頭を採集 / 枝付き生葉を入れた袋で3日間飼育し、3日間とも葉身側縁の摂食を観察した / 野外摂食は未確認"
       },
       "beforeRaw": "hostplant-909199,species-21795,ケヤキ,ニレ科,飼育（国内）,材・枝,幼虫,日本産タマムシ大図鑑,ケヤキの枯れ枝から羽脱した個体の記載 / 野外での採集個体は未確認\r\n",
-      "afterRaw": "hostplant-tamadera2025-21795-asada,species-21795,アサダ,カバノキ科,飼育（国内）,葉,成虫,tamadera-2025-agrilus-tsutsumiuchii pp. 49–50,2022年7月30日、北海道岩見沢市緑が丘利根別自然公園でアサダ生葉のスウィーピングにより雌2頭を採集。枝付き生葉を入れた袋で3日間飼育し、3日間とも葉身側縁の摂食を観察した。野外摂食は未確認。\r\n",
+      "afterRaw": "hostplant-tamadera2025-21795-asada,species-21795,アサダ,カバノキ科,飼育（国内）,葉,成虫,tamadera-2025-agrilus-tsutsumiuchii pp. 49–50,2022年7月30日、北海道岩見沢市緑が丘利根別自然公園でアサダ生葉のスウィーピングにより雌2頭を採集 / 枝付き生葉を入れた袋で3日間飼育し、3日間とも葉身側縁の摂食を観察した / 野外摂食は未確認\r\n",
       "before_sha256": "837bdf7d824ff7d03a8327a171d0b4ee1d08b4fb594449bc9b084c92679a6165",
-      "after_sha256": "420d790ca0ef120db5ffeabaed9b56f353f3ea921418e1264d1dc1835bc8c92d"
+      "after_sha256": "b6345e3eb35dece7c576ed4d48a7ff8a456ac799b9fd48aabcb6a51dbc833ed1"
     },
     "general_notes.csv": {
       "line": 5528,
