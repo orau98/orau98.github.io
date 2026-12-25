@@ -1512,7 +1512,7 @@ species-1319,Gelechiidae,キバガ科,Gelechiinae,キバガ亜科,,,Microcrasped
 species-1320,Gelechiidae,キバガ科,Gelechiinae,キバガ亜科,,,Ephysteris,,promptella,,(Staudinger),1859,シマクロスジコキバガ,,,,"Ephysteris promptella (Staudinger, 1859)",,新記録・再分類等,
 species-1321,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Recurvaria,,comprobata,,(Meyrick),1935,シロクロキバガ,,,,"Recurvaria comprobata (Meyrick, 1935)",,,
 species-1322,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,orientalis,,Park,1992,キボシキバガ,,,,"Teleiodes orientalis Park, 1992",,,
-species-1323,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,sp.,,,,ヒメキボシキバガ,,,,Teleiodes sp.,,未同定種の追加,"文献での暫定表記は「Teleiodes sp. of Funakoshi et al., 2015」。"
+species-1323,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,cylindiata,,Park,2016,ヒメキボシキバガ,,,,"Teleiodes cylindiata Park, 2016",,未同定種の学名確定,"Funakoshi et al.（2015）の暫定表記 Teleiodes sp. は Miyano（2022, pp. 686–687）により Teleiodes cylindiata Park, 2016 と同定された。原記載は Park et al.（2016, p. 584）。"
 species-1324,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,gangwonensis,,Park & Ponomarenko,2007,コキボシキバガ,,,,"Teleiodes gangwonensis Park & Ponomarenko, 2007",,,
 species-1325,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,yangyangensis,,(Park),1992,キボシクロキバガ,,,,"Teleiodes yangyangensis (Park, 1992)",,,
 species-1326,Gelechiidae,キバガ科,Teleiodinae,モンキバガ亜科,,,Teleiodes,,flavipunctatella,,(Park),1992,ニセキボシクロキバガ,,,,"Teleiodes flavipunctatella (Park, 1992)",,,
@@ -2158,7 +2158,7 @@ species-1968,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-1969,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Pseudohedya,,dentata,,Oku,2005,ハイナミスジキヒメハマキ,,,,"Pseudohedya dentata Oku, 2005",,,
 species-1970,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Pseudohedya,,satoi,,Kawabe,1978,サトウヒメハマキ,,,,"Pseudohedya satoi Kawabe, 1978",,,
 species-1971,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Pseudohedya,,plumbosana,,(Kawabe),1972,ニセギンボシモトキヒメハマキ,,,,"Pseudohedya plumbosana (Kawabe, 1972)",,,
-species-1973,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Epinotia,,chalsiphalla,,,,アカガネヒメハマキ,,,,Epinotia chalsiphalla,,,
+species-1973,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Pseudohedya,,rubellana,,Nasu,2012,アカガネヒメハマキ,,,,"Pseudohedya rubellana Nasu, 2012",,,
 species-1974,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Zeiraphera,,luciferana,,Kawabe,1980,アサヒヒメハマキ,,,,"Zeiraphera luciferana Kawabe, 1980",,,
 species-1975,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Metendothenia,,ogasawarensis,,Kawabe & Kusui,1978,オガサワラヒメハマキ,,,,"Metendothenia ogasawarensis Kawabe & Kusui, 1978",,,
 species-1976,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Metendothenia,,mesarotra,,(Meyrick),1911,ツゲモドキヒメハマキ,,,,"Metendothenia mesarotra (Meyrick, 1911)",,,

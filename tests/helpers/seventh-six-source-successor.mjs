@@ -1,3 +1,4 @@
+import {projectTwelfthPriorRaw} from './twelfth-taxonomy-successor.mjs';
 import {projectEleventhPriorRaw} from './eleventh-author-parentheses-successor.mjs';
 import {projectTenthPriorRaw,projectTenthPriorNoteMap} from './tenth-butterfly-note-successor.mjs';
 import {projectEighthPriorRaw,projectEighthPriorHostRows,projectEighthPriorBibliography} from './eighth-nine-page-successor.mjs';
@@ -9,7 +10,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/seventh-six-source
 assert.equal(shaSeventh(bytes),'724070e4755fa9ba244d2c559bb8ac484600c20f25efa9e7944dfe31d2f60b51');
 export const seventh=JSON.parse(bytes);
 export function projectSeventhPriorRaw(input,table,{strict=false}={}){
- input=projectEighthPriorRaw(projectTenthPriorRaw(projectEleventhPriorRaw(input,table),table),table);
+ input=projectEighthPriorRaw(projectTenthPriorRaw(projectEleventhPriorRaw(projectTwelfthPriorRaw(input,table),table),table),table);
  const f=seventh.tables[table];assert(f,table);
  const raw=input.toString('utf8'),hash=shaSeventh(raw);
  if(hash!==f.after_sha256){
