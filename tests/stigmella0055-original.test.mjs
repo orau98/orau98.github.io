@@ -1,9 +1,10 @@
+import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import test from 'node:test';import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames} from '../src/utils/insectScientificName.js';
 import {buildInsectPath} from '../src/utils/insectSlug.js';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const read=p=>{const raw=fs.readFileSync(new URL(p,import.meta.url),'utf8');return p.endsWith('/insects.csv')?projectButterfly4PriorCsv(raw):raw};
 const raw=read('../data/source_audits/stigmella-sakhalinella-0055-original-2026-12-23.json'),f=JSON.parse(raw);
 const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);
 test('Stigmella sakhalinella original heading and later nomenclatural revision correct only three authority fields, through stable ID and existing routes',()=>{

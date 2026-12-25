@@ -1,3 +1,4 @@
+import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -8,7 +9,7 @@ import {buildInsectPath,findInsectByRouteName} from '../src/utils/insectSlug.js'
 import {getPreviousInsectRouteNames,getReservedInsectRouteOwner} from '../src/utils/insectScientificName.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getPlantInsectUsage} from '../scripts/lib/plantUsage.mjs';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
+const read=p=>{const raw=fs.readFileSync(new URL(p,import.meta.url),'utf8');return p.endsWith('/insects.csv')?projectButterfly4PriorCsv(raw):raw};
 const raw=read('../data/source_audits/paratalanta21569-name-route-2026-12-23.json');
 const f=JSON.parse(raw);
 const insects=toObjects(parseCsv(read('../normalized_data/insects.csv'))).map(({__recordIndex,...r})=>r);

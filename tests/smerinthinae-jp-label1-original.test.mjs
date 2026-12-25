@@ -1,9 +1,10 @@
+import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import {projectRankZero5ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import {projectCRelativePointer12PriorCsv} from './helpers/c-relative-pointer12-successor.mjs';
 import {projectStdIIIYponoRole11PriorCsv} from './helpers/stdIII-ypono-role11-successor.mjs';
 import {projectScolytinaeSafe5PriorCsv} from './helpers/scolytinaeSafe5-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import{createHash}from'node:crypto';import{parseCsv,toObjects}from'../scripts/lib/csvQuality.mjs';import{smerinthinaeJP1Fixture as f,projectSmerinthinaeJP1PriorCsv}from'./helpers/smerinthinaeJP1-successor.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
+const read=p=>{const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');return p.endsWith('/insects.csv')?projectButterfly4PriorCsv(raw):raw},rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...z})=>z),sha=x=>createHash('sha256').update(x).digest('hex');
 test('Smerinthinae Japanese subfamily label only corrected in source-confirmed Ambulyx sericeipennis; all other data retained',()=>{
  const raw=read('normalized_data/insects.csv');assert.equal(raw,read('public/insects.csv'));const prior=rows(projectSmerinthinaeJP1PriorCsv(raw)),live=rows(projectScolytinaeSafe5PriorCsv(raw));assert.equal(prior.length,10079);assert.equal(live.length,10079);const c=new Map(f.changes.map(z=>[z.before.insect_id,z]));assert.equal(c.size,1);assert.deepEqual(live,prior.map(z=>c.get(z.insect_id)?.after||z));
  const h=rows(read('normalized_data/hostplants.csv')),n=rows(read('normalized_data/general_notes.csv'));assert.deepEqual(h.filter(r=>c.has(r.insect_id)),f.protected_links.hostplants);assert.deepEqual(n.filter(r=>c.has(r.insect_id)),f.protected_links.general_notes);

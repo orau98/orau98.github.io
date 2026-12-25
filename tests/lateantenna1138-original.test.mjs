@@ -1,9 +1,10 @@
+import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import {projectRankZero5ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import {projectOku1075PriorCsv} from './helpers/baldizzone-oku1990-1075-successor.mjs';
 import {projectLateantennaEcoRaw,projectLateantennaEcoMap} from './helpers/lateantenna1138-ecology-successor.mjs';
 import {projectLateantennaPriorCsv} from './helpers/lateantenna1138-successor.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,splitInsectScientificName} from '../src/utils/insectScientificName.js';import {findInsectByRouteName} from '../src/utils/insectSlug.js';import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');const raw=read('../data/source_audits/lateantenna1138-original-2026-12-24.json'),f=JSON.parse(raw);const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);const by=new Map(f.changes.map(c=>[c.id,c]));function prior(row){const c=by.get(row?.insect_id);if(!c)return row;assert.deepEqual(row,c.after,c.id);return c.before;}
+const read=p=>{const raw=fs.readFileSync(new URL(p,import.meta.url),'utf8');return p.endsWith('/insects.csv')?projectButterfly4PriorCsv(raw):raw};const raw=read('../data/source_audits/lateantenna1138-original-2026-12-24.json'),f=JSON.parse(raw);const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);const by=new Map(f.changes.map(c=>[c.id,c]));function prior(row){const c=by.get(row?.insect_id);if(!c)return row;assert.deepEqual(row,c.after,c.id);return c.before;}
 test('One source-confirmed generic combination correction preserve exact species identity, links and non-target data',()=>{
  assert.equal(createHash('sha256').update(raw).digest('hex'),'914e1d166d462bcf6598bc668a75c7f2358369b56c9c3cd99b001a8a85cc8e47');
  assert.equal(read('../normalized_data/insects.csv'),read('../public/insects.csv'));assert.throws(()=>projectLateantennaPriorCsv(projectLateantennaPriorCsv(read('../normalized_data/insects.csv'))));

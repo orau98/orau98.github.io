@@ -1,8 +1,9 @@
+import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import {projectText5Raw} from './helpers/standard-moth-note-text5-successor.mjs';
 import {projectH30140PriorCsv} from './helpers/hamaki3-sucker-successor.mjs';
 import {projectHabitat55ToPriorCsv} from './helpers/plantNonblank97History.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,splitInsectScientificName} from '../src/utils/insectScientificName.js';import {findInsectByRouteName} from '../src/utils/insectSlug.js';import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
-const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');const raw=read('../data/source_audits/moth-original-spelling2988-2026-12-24.json'),f=JSON.parse(raw);const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);const by=new Map(f.changes.map(c=>[c.id,c]));function prior(row){const c=by.get(row?.insect_id);if(!c)return row;assert.deepEqual(row,c.after,c.id);return c.before;}
+const read=p=>{const raw=fs.readFileSync(new URL(p,import.meta.url),'utf8');return p.endsWith('/insects.csv')?projectButterfly4PriorCsv(raw):raw};const raw=read('../data/source_audits/moth-original-spelling2988-2026-12-24.json'),f=JSON.parse(raw);const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);const by=new Map(f.changes.map(c=>[c.id,c]));function prior(row){const c=by.get(row?.insect_id);if(!c)return row;assert.deepEqual(row,c.after,c.id);return c.before;}
 test('One primary original spelling correction preserve exact species identity, links and non-target data',()=>{
  assert.equal(createHash('sha256').update(raw).digest('hex'),'b4e71a90ddca25a128d39c40839db8af7498fa2ac84fcb673a209a1037299504');
  assert.equal(read('../normalized_data/insects.csv'),read('../public/insects.csv'));

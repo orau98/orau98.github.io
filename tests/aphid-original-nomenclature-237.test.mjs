@@ -1,3 +1,4 @@
+import {projectButterfly4PriorCsv} from './helpers/a-butterfly4-successor.mjs';
 import {projectAStruct4PriorCsv,aStruct4Fixture} from './helpers/a-struct4-successor.mjs';
 import {projectAphidAuthor6Successor} from './helpers/aphid-author6-successor.mjs';
 import {projectAphidAuthor31Successor} from './helpers/aphid-author31-successor.mjs';
@@ -7,7 +8,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {aphidExact,aphidLedger,exactAphidRow,p0AphidSuccessors,additionalAphidSuccessor,standaloneAphidSuccessors,followingAphidSuccessor,projectAphidSuccessor} from './helpers/aphidNomenclatureSuccessor.mjs';
-const load=relative=>fs.readFileSync(new URL(relative,import.meta.url),'utf8');
+const load=relative=>{const raw=fs.readFileSync(new URL(relative,import.meta.url),'utf8');return relative.endsWith('/insects.csv')?projectButterfly4PriorCsv(raw):raw};
 const normalized=load('../normalized_data/insects.csv');
 const publicCopy=load('../public/insects.csv');
 const rows=toObjects(parseCsv(projectAStruct4PriorCsv(normalized)));
