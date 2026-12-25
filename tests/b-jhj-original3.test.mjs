@@ -1,3 +1,4 @@
+import {projectARisoba4977ProtectedCsv} from './helpers/a-risoba4977-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
 import {bjhjFixture as f,projectBJHJPriorHost,projectBJHJPriorBib} from './helpers/b-jhj-original3-successor.mjs';
@@ -13,7 +14,7 @@ test('three exact positive source records appended, all other raw unchanged, hel
  const b=added.find(r=>r.insect_id==='species-2827');assert.equal(b.observation_type,'野外（国内）');assert.equal(b.plant_part,'葉');assert.match(b.notes,/169–170/);
  const c=added.find(r=>r.insect_id==='species-4947');assert.equal(c.observation_type,'飼育');assert.equal(c.plant_part,'葉');assert.match(c.notes,/枝は野外採集部位/);
  const names=new Set(Object.values(f.existing_route_groups).flatMap(z=>z.aliases));assert.deepEqual(prior.filter(x=>names.has(x.plant_name)),f.existing_alias_rows);
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(projectARisoba4977ProtectedCsv(p,read(p))),h,p);
  assert.deepEqual(rows(read('normalized_data/insects.csv')).filter(r=>f.insects.some(x=>x.insect_id===r.insect_id)),f.insects);
  assert.deepEqual(rows(read('normalized_data/plant_profiles.csv')).filter(r=>f.profiles.some(x=>x.profile_id===r.profile_id)),f.profiles);
  assert.deepEqual(rows(read('normalized_data/general_notes.csv')).filter(r=>f.insects.some(x=>x.insect_id===r.insect_id)),f.existing_target_notes);

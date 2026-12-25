@@ -1,3 +1,4 @@
+import {projectARisoba4977ProtectedCsv} from './helpers/a-risoba4977-successor.mjs';
 import {projectWatabikiHiranoPriorHost} from './helpers/watabiki-hirano-original2-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';
 import {createHash} from 'node:crypto';
@@ -16,7 +17,7 @@ test('one explicitly nonfeeding specimen-label association appended; full old ho
  assert.equal(z.after.insect_id,'species-1011');assert.equal(z.after.plant_part,'花嚢');assert.equal(z.after.life_stage,'');assert.equal(z.after.observation_type,'摂食未確認');
  assert.ok(old.every(r=>r.insect_id!=='species-1011'));assert.deepEqual(old.filter(r=>r.plant_name==='オオバイヌビワ'),f.existing_plant_rows);
  assert.equal(getPlantRecordRole(normalized(z.after)),'collection');assert.ok(f.existing_plant_rows.every(r=>getPlantRecordRole(normalized(r))==='host'));
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(projectARisoba4977ProtectedCsv(p,read(p))),h,p);
  assert.deepEqual(rows(read('normalized_data/insects.csv')).filter(r=>r.insect_id==='species-1011'),[f.insect]);
  assert.deepEqual(rows(read('normalized_data/plant_profiles.csv')).filter(r=>r.profile_id==='plant-profile-002053'),[f.profile]);
  assert.throws(()=>projectTeradaFigPriorHostCsv(raw.replace(z.afterRaw,'')));

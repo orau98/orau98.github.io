@@ -1,3 +1,4 @@
+import {projectARisoba4977PriorCsv} from './helpers/a-risoba4977-successor.mjs';
 import {projectManoTeradaProtectedCsv} from './helpers/mano-terada2013-successor.mjs';
 import {projectCScope32PriorCsv} from './helpers/c-scope32-successor.mjs';
 import fs from 'node:fs';
@@ -10,7 +11,7 @@ import{getPreviousInsectMetaSlug,getPreviousInsectRouteNames,getVerifiedFormerTa
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),rows=x=>toObjects(parseCsv(x)).map(({__recordIndex,...r})=>r);
 const sha=x=>createHash('sha256').update(x).digest('hex');
 test('four source verified stable-ID taxa correct only exact fields and retain every linked record',()=>{
- const raw=read('normalized_data/insects.csv');assert.equal(raw,read('public/insects.csv'));
+ const current=read('normalized_data/insects.csv');assert.equal(current,read('public/insects.csv'));const raw=projectARisoba4977PriorCsv(current);
  const live=rows(raw),prior=rows(projectAStruct4PriorCsv(raw));assert.equal(live.length,f.count);assert.equal(prior.length,f.count);
  const m=new Map(live.map(z=>[z.insect_id,z])),b=new Map(prior.map(z=>[z.insect_id,z])),c=new Map(f.changes.map(z=>[z.id,z]));assert.equal(c.size,4);
  assert.deepEqual(live,prior.map(z=>c.get(z.insect_id)?.after||z));

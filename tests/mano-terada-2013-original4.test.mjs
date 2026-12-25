@@ -1,3 +1,4 @@
+import {projectARisoba4977ProtectedCsv} from './helpers/a-risoba4977-successor.mjs';
 import {projectTeradaFigPriorHostCsv} from './helpers/terada-2015-fig-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';
 import {createHash} from 'node:crypto';
@@ -13,7 +14,7 @@ test('only three independently verified direct leaf-feeding records and one nonf
   assert.ok(prior.every(z=>!f.insects.some(i=>i.insect_id===z.insect_id)));
   for(const e of f[kind].additions){assert.throws(()=>project(raw.replace(e.afterRaw,'')));const parsed=parseCsv(raw),r=toObjects(parsed).find(z=>z.record_id===e.after.record_id);for(const [k,v] of Object.entries(e.after))assert.throws(()=>project(applyEdits(raw,parsed.records,[{recordIndex:r.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));}
  }
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(projectARisoba4977ProtectedCsv(p,read(p))),h,p);
  assert.deepEqual(rows(read('normalized_data/insects.csv')).filter(z=>f.insects.some(i=>i.insect_id===z.insect_id)),f.insects);
  assert.equal(f.host.additions.length,3);assert.equal(f.note.additions.length,1);
  assert.ok(f.host.additions.every(z=>z.after.insect_id==='species-2557'&&z.after.life_stage==='幼虫'&&z.after.plant_part==='葉'&&z.after.observation_type==='野外（国内）'));

@@ -1,3 +1,4 @@
+import {projectARisoba4977ProtectedCsv} from './helpers/a-risoba4977-successor.mjs';
 import {projectBJHJPriorHost} from './helpers/b-jhj-original3-successor.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import test from 'node:test';import {createHash} from 'node:crypto';
 import {parseCsv,toObjects,applyEdits} from '../scripts/lib/csvQuality.mjs';
@@ -12,7 +13,7 @@ test('exact two primary-source confirmed larval food records appended only; full
  assert.equal(added.length,2);assert.ok(prior.every(r=>!f.insects.some(i=>i.insect_id===r.insect_id)));assert.ok(added.every(r=>r.life_stage==='幼虫'&&getPlantRecordRole(normalized(r))==='host'));
  assert.equal(added.find(r=>r.insect_id==='species-5185').plant_part,'');assert.equal(added.find(r=>r.insect_id==='species-1173').plant_part,'枯れた茎内部');assert.match(added.find(r=>r.insect_id==='species-1173').notes,/生葉の摂食を示す記録ではない/);
  const names=new Set(Object.values(f.existing_route_groups).flatMap(z=>z.aliases));assert.deepEqual(prior.filter(x=>names.has(x.plant_name)),f.existing_alias_rows);
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(projectARisoba4977ProtectedCsv(p,read(p))),h,p);
  assert.deepEqual(rows(read('normalized_data/insects.csv')).filter(r=>f.insects.some(x=>x.insect_id===r.insect_id)),f.insects);
  assert.deepEqual(rows(read('normalized_data/plant_profiles.csv')).filter(r=>f.profiles.some(x=>x.profile_id===r.profile_id)),f.profiles);
  for(const z of f.host.additions){assert.throws(()=>projectWatabikiHiranoPriorHost(raw.replace(z.afterRaw,'')));const parsed=parseCsv(raw),r=toObjects(parsed).find(x=>x.record_id===z.after.record_id);for(const [k,v] of Object.entries(z.after))assert.throws(()=>projectWatabikiHiranoPriorHost(applyEdits(raw,parsed.records,[{recordIndex:r.__recordIndex,fieldIndex:parsed.header.indexOf(k),newValue:v+'tamper'}])));}

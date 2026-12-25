@@ -1,3 +1,4 @@
+import {projectARisoba4977ProtectedCsv} from './a-risoba4977-successor.mjs';
 import {projectTeradaFigHostInput,projectTeradaFigBibInput} from './terada-2015-fig-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -23,7 +24,7 @@ export function projectManoTeradaPriorNoteMap(input){
  return out;
 }
 export function projectManoTeradaProtectedCsv(path,raw){
- return path.endsWith('/hostplants.csv')?projectManoTeradaPriorHostCsv(raw):path.endsWith('/general_notes.csv')?projectManoTeradaPriorNoteCsv(raw):raw;
+ return path.endsWith('/hostplants.csv')?projectManoTeradaPriorHostCsv(raw):path.endsWith('/general_notes.csv')?projectManoTeradaPriorNoteCsv(raw):projectARisoba4977ProtectedCsv(path,raw);
 }
 export function projectManoTeradaPriorBib(input){
  let raw=projectTeradaFigBibInput(input);
