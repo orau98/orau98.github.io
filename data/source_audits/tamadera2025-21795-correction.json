@@ -1,0 +1,104 @@
+{
+  "initial_parent": "1b913714327253a4c97f1259e2b632061d238252",
+  "source": {
+    "citation": "瑤寺裕（2025）さやばねニューシリーズ 59: 48–50",
+    "primary_url": "https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf",
+    "printed_pages": [
+      49,
+      50
+    ],
+    "field_collection_date": "2022-07-30",
+    "field_collection_site": "北海道岩見沢市緑が丘利根別自然公園",
+    "direct_captive_feeding": true,
+    "field_feeding_confirmed": false,
+    "larval_asada_primary_unconfirmed": true,
+    "key": "tamadera-2025-agrilus-tsutsumiuchii"
+  },
+  "changes": {
+    "hostplants.csv": {
+      "line": 13132,
+      "before": {
+        "record_id": "hostplant-909199",
+        "insect_id": "species-21795",
+        "plant_name": "ケヤキ",
+        "plant_family": "ニレ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "材・枝",
+        "life_stage": "幼虫",
+        "reference": "日本産タマムシ大図鑑",
+        "notes": "ケヤキの枯れ枝から羽脱した個体の記載 / 野外での採集個体は未確認"
+      },
+      "after": {
+        "record_id": "hostplant-tamadera2025-21795-asada",
+        "insect_id": "species-21795",
+        "plant_name": "アサダ",
+        "plant_family": "カバノキ科",
+        "observation_type": "飼育（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "tamadera-2025-agrilus-tsutsumiuchii pp. 49–50",
+        "notes": "2022年7月30日、北海道岩見沢市緑が丘利根別自然公園でアサダ生葉のスウィーピングにより雌2頭を採集。枝付き生葉を入れた袋で3日間飼育し、3日間とも葉身側縁の摂食を観察した。野外摂食は未確認。"
+      },
+      "beforeRaw": "hostplant-909199,species-21795,ケヤキ,ニレ科,飼育（国内）,材・枝,幼虫,日本産タマムシ大図鑑,ケヤキの枯れ枝から羽脱した個体の記載 / 野外での採集個体は未確認\r\n",
+      "afterRaw": "hostplant-tamadera2025-21795-asada,species-21795,アサダ,カバノキ科,飼育（国内）,葉,成虫,tamadera-2025-agrilus-tsutsumiuchii pp. 49–50,2022年7月30日、北海道岩見沢市緑が丘利根別自然公園でアサダ生葉のスウィーピングにより雌2頭を採集。枝付き生葉を入れた袋で3日間飼育し、3日間とも葉身側縁の摂食を観察した。野外摂食は未確認。\r\n",
+      "before_sha256": "837bdf7d824ff7d03a8327a171d0b4ee1d08b4fb594449bc9b084c92679a6165",
+      "after_sha256": "420d790ca0ef120db5ffeabaed9b56f353f3ea921418e1264d1dc1835bc8c92d"
+    },
+    "general_notes.csv": {
+      "line": 5528,
+      "before": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "insect_id": "species-21795",
+        "note_type": "生態情報",
+        "content": "ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。",
+        "reference": "日本産タマムシ大図鑑",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-tamamushi-21795-ecology-3d5979e32fe8",
+        "insect_id": "species-21795",
+        "note_type": "生態情報",
+        "content": "ケヤキの枯れ枝から羽化した個体が報告されていたが、採集者は採集材がアサダであった可能性を否定できず、瑤寺（2025）は再確認されるまでケヤキを本種の寄主植物から除外すべきとした。",
+        "reference": "tamadera-2025-agrilus-tsutsumiuchii p. 50",
+        "page": "50",
+        "year": "2025"
+      },
+      "beforeRaw": "note-tamamushi-21795-ecology-3d5979e32fe8,species-21795,生態情報,ケヤキの枯れ枝から脱出した個体が確認されているだけで、野外での採集個体は確認されていない。,日本産タマムシ大図鑑,,\r\n",
+      "afterRaw": "note-tamamushi-21795-ecology-3d5979e32fe8,species-21795,生態情報,ケヤキの枯れ枝から羽化した個体が報告されていたが、採集者は採集材がアサダであった可能性を否定できず、瑤寺（2025）は再確認されるまでケヤキを本種の寄主植物から除外すべきとした。,tamadera-2025-agrilus-tsutsumiuchii p. 50,50,2025\r\n",
+      "before_sha256": "462a32b2ffdb90c83b520f2bc723a2ec35ac4803c4264ba800ced47803de121d",
+      "after_sha256": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642"
+    }
+  },
+  "bib": {
+    "before_sha256": "5d5a81c9651ae27225d90006cc3070e577dc65ffda0a786a35de871905fc6b29",
+    "after_sha256": "5109a61e75ffc4792bd6dd6f03997279bd5c34e5dc6389787dec9075d77f263e",
+    "addedLine": "  {\"key\": \"tamadera-2025-agrilus-tsutsumiuchii\", \"type\": \"article\", \"title\": \"ツツミウチナガタマムシ成虫の食樹（北海道）と幼虫の寄主記録について\", \"authors\": [\"瑤寺裕\"], \"year\": \"2025\", \"journal\": \"さやばねニューシリーズ\", \"issue\": \"59\", \"pages\": \"48–50\", \"url\": \"https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf\", \"pageLinks\": {\"pp. 49–50\": \"https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf#page=2\", \"p. 50\": \"https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf#page=3\"}},\n",
+    "entry": {
+      "key": "tamadera-2025-agrilus-tsutsumiuchii",
+      "type": "article",
+      "title": "ツツミウチナガタマムシ成虫の食樹（北海道）と幼虫の寄主記録について",
+      "authors": [
+        "瑤寺裕"
+      ],
+      "year": "2025",
+      "journal": "さやばねニューシリーズ",
+      "issue": "59",
+      "pages": "48–50",
+      "url": "https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf",
+      "pageLinks": {
+        "pp. 49–50": "https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf#page=2",
+        "p. 50": "https://www.researchgate.net/profile/Yutaka-Tamadera-2/publication/398474885_tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite_The_adult_host_of_Agrilus_tsutsumiuchii_Hokkaido_Japan_with_a_note_on_known_records_of_its_larval_hosts/links/6937a5dca1fd0179890643b7/tsutsumiuchinagatamamushinochengchongnoshishubeihaidaotoyouchongnojizhijilunitsuite-The-adult-host-of-Agrilus-tsutsumiuchii-Hokkaido-Japan-with-a-note-on-known-records-of-its-larval-hosts.pdf#page=3"
+      }
+    }
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+    "public/insects.csv": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "5403b09c48fbd712dec201b75a6adaa71dd8f1c241507c8ac10c7d0dd73bc2df",
+    "data/source_audits/december-2026-12-15-tama404.csv": "6ccf968a68afb75ed17a8cd7e888dbb1f1969c2fdd62b589f0b527af28e602b6",
+    "data/source_audits/zukan2-zukan3-tamamushi-direct-2026-12-23.json": "65a2fafbf43cc24f0497dc7df63bb5fa90be9a71255a10d4231056a57f948ad1"
+  }
+}
