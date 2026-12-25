@@ -1,0 +1,834 @@
+{
+  "scope": "原典の別種への明白な誤帰属23行のみ撤回。元行と出典根拠、復元位置を保存し、他種への自動移管や寄主不存在の断定はしない。正しい独立記録の植物科の明示1件を補充。",
+  "parent": "c2ecb68c3192d09a08bd6d0e663a77fa1c666caf",
+  "before_sha256": "a7a6f9cf6396448e2be788dbd0cc5d20060334ac493e3ffdd4a9674c64b5dd30",
+  "after_sha256": "89bb005c7f186b3508d81a57b777a4122e4184380fb3b8c2d41d22dbc21c1097",
+  "before_count": 22154,
+  "after_count": 22131,
+  "source_proof_sha256": {
+    "independent_B": "120f77dc8d552a8d8dae528b586bcc4511024d65d1489648bc8f04397fe079e6",
+    "independent_D": "2168f8c583c250c761fab51d7b6a0c86c82519ce8f19188dc2e87bb099414631"
+  },
+  "archived": [
+    {
+      "record_id": "hostplant-901149",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901149",
+        "insect_id": "species-4836",
+        "plant_name": "クワ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "276493ea3b4f3ec59d1fc4ed1f65e40b2aac813ba2287b37343f5dffc2d7a195",
+      "original_line_index": 7075,
+      "original_text": "hostplant-901149,species-4836,クワ,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901150",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901150",
+        "insect_id": "species-4836",
+        "plant_name": "イチジク",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "9c7dcf655a71f4d89b71655de5f48c35bd03105567b436f56dfece96c8cf339b",
+      "original_line_index": 7076,
+      "original_text": "hostplant-901150,species-4836,イチジク,クワ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901151",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901151",
+        "insect_id": "species-4836",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "f18001b8ed06c57572673a7bcf4c7727b7e1e6deacc2cd122be2509dddf35dda",
+      "original_line_index": 7077,
+      "original_text": "hostplant-901151,species-4836,ギシギシ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901152",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901152",
+        "insect_id": "species-4836",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "43ac0fab69ca5851260ea2753c7c2115b91ce682775165add4269d22878a68eb",
+      "original_line_index": 7078,
+      "original_text": "hostplant-901152,species-4836,イタドリ,タデ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901153",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901153",
+        "insect_id": "species-4836",
+        "plant_name": "クズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "c14f31631a8bc4c435278bbad11126b1b3d9ab3b437102bffd24fc6745cd61d1",
+      "original_line_index": 7079,
+      "original_text": "hostplant-901153,species-4836,クズ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901154",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901154",
+        "insect_id": "species-4836",
+        "plant_name": "シロツメクサ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "269a6bcaeaf7f3f6e167bcf353ba199a3666c5f3cc5d62d770b6e020aefd6ad7",
+      "original_line_index": 7080,
+      "original_text": "hostplant-901154,species-4836,シロツメクサ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901155",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901155",
+        "insect_id": "species-4836",
+        "plant_name": "オオバコ",
+        "plant_family": "オオバコ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "028db9cd5762b33b980e593562a93ec151468b73ab894d02a2f87d78b7b4d703",
+      "original_line_index": 7081,
+      "original_text": "hostplant-901155,species-4836,オオバコ,オオバコ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901156",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901156",
+        "insect_id": "species-4836",
+        "plant_name": "ヨモギ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "7cec9383a3c3a2d63727f2145ca96ee477ccfeb509bd03227b414a991345382f",
+      "original_line_index": 7082,
+      "original_text": "hostplant-901156,species-4836,ヨモギ,キク科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901157",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901157",
+        "insect_id": "species-4836",
+        "plant_name": "タンポポ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "a6d0ddec27ee5e02ce78206874fbba28fb37fce95ba6eac3e11b160073f635c1",
+      "original_line_index": 7083,
+      "original_text": "hostplant-901157,species-4836,タンポポ,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901158",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901158",
+        "insect_id": "species-4836",
+        "plant_name": "ノゲシ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "b44c09c321f3a1485d9467db31b76e185996ebef5ae2493e0876287e0dbe9659",
+      "original_line_index": 7084,
+      "original_text": "hostplant-901158,species-4836,ノゲシ,キク科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901159",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-901159",
+        "insect_id": "species-4836",
+        "plant_name": "キャベツ",
+        "plant_family": "アブラナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "643afa5116c4bb5a8c9445cd1dca4095fe0de76021bccb504ea182190ceb2c34",
+      "original_line_index": 7085,
+      "original_text": "hostplant-901159,species-4836,キャベツ,アブラナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901169",
+      "insect_id": "species-4815",
+      "before": {
+        "record_id": "hostplant-901169",
+        "insect_id": "species-4815",
+        "plant_name": "ネギ",
+        "plant_family": "ヒガンバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "7d381a63c381161c8046c7390c80a0f4a591949323abce58fc2d373cca1289ec",
+      "original_line_index": 7093,
+      "original_text": "hostplant-901169,species-4815,ネギ,ヒガンバナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p160 デバリモンシロモドキ Nyctemera carissima (Swinhoe,1908); 寄主未知. Distinct next キハラモンシロモドキ N.cenis also unknown.",
+        "wrong": "II p164 separate Aloa lactinea マエアカヒトリ named ネギ、ダイズ、トウモロコシ、ミソハギ. No explicit own host or field feeding transfer.",
+        "raster_sha256": [
+          "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901170",
+      "insect_id": "species-4815",
+      "before": {
+        "record_id": "hostplant-901170",
+        "insect_id": "species-4815",
+        "plant_name": "ダイズ",
+        "plant_family": "マメ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "e1dc4d98cc82844c5e214a6c1668381d9f5f21e907aa04747c81d0fecdc4d8b1",
+      "original_line_index": 7094,
+      "original_text": "hostplant-901170,species-4815,ダイズ,マメ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p160 デバリモンシロモドキ Nyctemera carissima (Swinhoe,1908); 寄主未知. Distinct next キハラモンシロモドキ N.cenis also unknown.",
+        "wrong": "II p164 separate Aloa lactinea マエアカヒトリ named ネギ、ダイズ、トウモロコシ、ミソハギ. No explicit own host or field feeding transfer.",
+        "raster_sha256": [
+          "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901171",
+      "insect_id": "species-4815",
+      "before": {
+        "record_id": "hostplant-901171",
+        "insect_id": "species-4815",
+        "plant_name": "トウモロコシ",
+        "plant_family": "イネ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "baf5c8408f7e88b65a38f71808a12581cccf12620a0e6890a7f67c8bf989a8d8",
+      "original_line_index": 7095,
+      "original_text": "hostplant-901171,species-4815,トウモロコシ,イネ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p160 デバリモンシロモドキ Nyctemera carissima (Swinhoe,1908); 寄主未知. Distinct next キハラモンシロモドキ N.cenis also unknown.",
+        "wrong": "II p164 separate Aloa lactinea マエアカヒトリ named ネギ、ダイズ、トウモロコシ、ミソハギ. No explicit own host or field feeding transfer.",
+        "raster_sha256": [
+          "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-901172",
+      "insect_id": "species-4815",
+      "before": {
+        "record_id": "hostplant-901172",
+        "insect_id": "species-4815",
+        "plant_name": "ミソハギ",
+        "plant_family": "ミソハギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "6569bca4157ca9b46ef53ad91362094936740f904baf2bc28d89a43d06127a84",
+      "original_line_index": 7096,
+      "original_text": "hostplant-901172,species-4815,ミソハギ,ミソハギ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p160 デバリモンシロモドキ Nyctemera carissima (Swinhoe,1908); 寄主未知. Distinct next キハラモンシロモドキ N.cenis also unknown.",
+        "wrong": "II p164 separate Aloa lactinea マエアカヒトリ named ネギ、ダイズ、トウモロコシ、ミソハギ. No explicit own host or field feeding transfer.",
+        "raster_sha256": [
+          "f64de505fc4e4320a6b224ce4ddc9bde11e385f7b65ba2d0808640d461a59985",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-905479",
+      "insect_id": "species-4836",
+      "before": {
+        "record_id": "hostplant-905479",
+        "insect_id": "species-4836",
+        "plant_name": "タンポポ類",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "16ff1197dca07074fa36a65fea437edb01f251dbe9f6a9ec0c0faeb703caa0c5",
+      "original_line_index": 10888,
+      "original_text": "hostplant-905479,species-4836,タンポポ類,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p163–164 Creatonotos transiens / ハイイロヒトリ; named ヤマノイモ and ヤブカラシ",
+        "wrong": "II p165 separate Spilarctia howqua セスジヒトリ printed all12 listed plants, captive rearing possible, not wild.",
+        "raster_sha256": [
+          "47d962f3defddcd4ed7c22da33cea34404511ed86b90331509d541b8f071bb36",
+          "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0143",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0143",
+        "insect_id": "species-5806",
+        "plant_name": "ソバ",
+        "plant_family": "タデ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "9ed8986894f59c0f67d8fbb5e658d61a1bfc7e650d50571f46bd41d2712d85bf",
+      "original_line_index": 16238,
+      "original_text": "hostplant-PDFAUDIT-20260710-0143,species-5806,ソバ,タデ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0144",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0144",
+        "insect_id": "species-5806",
+        "plant_name": "ダイズ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "6f367c7559a6821fcec58055d8f92bac7ed78bd7eec0e1328e7bee89cd4cc45b",
+      "original_line_index": 16239,
+      "original_text": "hostplant-PDFAUDIT-20260710-0144,species-5806,ダイズ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0145",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0145",
+        "insect_id": "species-5806",
+        "plant_name": "インゲンマメ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "654d44ccdb7b3af754e6b873bd4b1895f57fa860efd025e56393f1093a01e462",
+      "original_line_index": 16240,
+      "original_text": "hostplant-PDFAUDIT-20260710-0145,species-5806,インゲンマメ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0146",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0146",
+        "insect_id": "species-5806",
+        "plant_name": "アズキ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "c13ba7595ac59c70aee77ced2d03a6065559c40ebe65bbaa2f899de1dded7b14",
+      "original_line_index": 16241,
+      "original_text": "hostplant-PDFAUDIT-20260710-0146,species-5806,アズキ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0147",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0147",
+        "insect_id": "species-5806",
+        "plant_name": "ササゲ",
+        "plant_family": "マメ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "792a3c6805d51e6d4b08e3377ebeba60c58a35ccff486b0046d82c2585d56bd9",
+      "original_line_index": 16242,
+      "original_text": "hostplant-PDFAUDIT-20260710-0147,species-5806,ササゲ,マメ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0148",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0148",
+        "insect_id": "species-5806",
+        "plant_name": "アブラナ科野菜",
+        "plant_family": "アブラナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "853e1b6d2fbc1b90cc820da1e1c3d5f8d772ad91811842497f2a2ae260391302",
+      "original_line_index": 16243,
+      "original_text": "hostplant-PDFAUDIT-20260710-0148,species-5806,アブラナ科野菜,アブラナ科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    },
+    {
+      "record_id": "hostplant-PDFAUDIT-20260710-0149",
+      "insect_id": "species-5806",
+      "before": {
+        "record_id": "hostplant-PDFAUDIT-20260710-0149",
+        "insect_id": "species-5806",
+        "plant_name": "タバコ",
+        "plant_family": "ナス科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha256": "7bca037007d1802c1216ddbdfca8234298b03960bf8f90c994bcbb4fd009e57b",
+      "original_line_index": 16244,
+      "original_text": "hostplant-PDFAUDIT-20260710-0149,species-5806,タバコ,ナス科,文献,,幼虫,日本産蛾類標準図鑑2,\r\n",
+      "source": {
+        "title": "日本産蛾類標準図鑑 第2巻",
+        "own": "II p313 right Pyrrhia bifasciata ウスオビヤガ named オニグルミ、サワグルミ、キリ",
+        "wrong": "II p313 left bottom Pyrrhia umbra キタバコガ named seven crops; source-only wrong attribution.",
+        "raster_sha256": [
+          "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2"
+        ]
+      },
+      "independent_exact_pair_outside": 0,
+      "independent_recheck": "two independent visual source audits at exact current pin",
+      "action": "archive_false_source_attribution"
+    }
+  ],
+  "family_fix": {
+    "pin": "c2ecb68",
+    "record_id": "hostplant-003815",
+    "before": {
+      "record_id": "hostplant-003815",
+      "insect_id": "species-5805",
+      "plant_name": "アブラナ科野菜",
+      "plant_family": "",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    "after": {
+      "record_id": "hostplant-003815",
+      "insect_id": "species-5805",
+      "plant_name": "アブラナ科野菜",
+      "plant_family": "アブラナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    "before_sha256": "1cad8320243e73e76493ef4116feaed3a9494b06a464678c1d0ef858f69d9b4c",
+    "after_sha256": "b1334efff3c68bc8837cf926bc3ded0d1f96b9d46cc3b8f77c2f0bcfb383cd47",
+    "source_printed_page": 313,
+    "source_raster_sha256": "14732b4a44e3a12a5e4519b69852549e06827088770de8133c4bbeed02062bb2",
+    "source_heading": "キタバコガ Pyrrhia umbra (Hufnagel,1766)",
+    "literal": "【寄主植物】ソバ（タデ科），ダイズ，インゲンマメ，アズキ，ササゲ（以上マメ科），アブラナ科野菜，タバコ（ナス科）など。",
+    "scope": "Only plant_family blank to アブラナ科. Existing observation/part/stage HOLD unchanged. No transfer to neighboring Pyrrhia bifasciata.",
+    "after_line_index": 3630,
+    "original_text": "hostplant-003815,species-5805,アブラナ科野菜,,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n",
+    "corrected_text": "hostplant-003815,species-5805,アブラナ科野菜,アブラナ科,野外（国内）,葉,幼虫,日本産蛾類標準図鑑2,\r\n"
+  },
+  "retained": [
+    {
+      "record_id": "hostplant-002810",
+      "insect_id": "species-4836",
+      "plant_name": "ヤマノイモ",
+      "plant_family": "ヤマノイモ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-002811",
+      "insect_id": "species-4836",
+      "plant_name": "ヤブカラシ",
+      "plant_family": "ブドウ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-904240",
+      "insect_id": "species-5806",
+      "plant_name": "クララ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花",
+      "life_stage": "成虫",
+      "reference": "花を訪れる蛾たち　知られざる姿を求めて",
+      "notes": ""
+    },
+    {
+      "record_id": "hostplant-913331",
+      "insect_id": "species-5806",
+      "plant_name": "キリ",
+      "plant_family": "キリ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "",
+      "reference": "ga-tsushin-137-p183-togashi-exact",
+      "notes": ""
+    },
+    {
+      "record_id": "host-sugi1987-p192-02-1",
+      "insect_id": "species-5806",
+      "plant_name": "サワグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 192",
+      "notes": ""
+    },
+    {
+      "record_id": "host-sugi1987-p192-02-2",
+      "insect_id": "species-5806",
+      "plant_name": "オニグルミ",
+      "plant_family": "クルミ科",
+      "observation_type": "文献",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類生態図鑑 p. 192",
+      "notes": ""
+    }
+  ],
+  "protected_sha256": {
+    "normalized_data/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "public/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831",
+    "src/utils/bibliographySupplement.js": "7a10dfbbc2997568edf0acabd0e0fba3ebfd89ce574df12375179d625f6fe1b4"
+  }
+}

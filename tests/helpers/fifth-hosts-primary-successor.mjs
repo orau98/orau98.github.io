@@ -1,3 +1,4 @@
+import {projectSixthPriorRaw,projectSixthPriorHostRows} from './sixth-archive-primary-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,7 +8,7 @@ assert.equal(sha(bytes),'f3fabf842ba1772383a63137190f205eea9c7dd3f33853e48c371aa
 export const fifthHosts=JSON.parse(bytes);
 const ids=new Set(fifthHosts.records.map(r=>r.record_id));
 export function projectFifthPriorRaw(input,{strict=false}={}){
- const raw=input.toString('utf8');
+ const raw=projectSixthPriorRaw(input);
  if(sha(raw)!==fifthHosts.after_sha256){
   if(strict||[...ids].some(id=>raw.includes(id)))assert.equal(sha(raw),fifthHosts.after_sha256,'exact fifth-host successor');
   return raw;
@@ -15,6 +16,7 @@ export function projectFifthPriorRaw(input,{strict=false}={}){
  assert(raw.endsWith(fifthHosts.added_raw));const prior=raw.slice(0,-fifthHosts.added_raw.length);assert.equal(sha(prior),fifthHosts.before_sha256);return prior;
 }
 export function projectFifthPriorHostRows(input){
+ input=projectSixthPriorHostRows(input);
  const found=input.filter(r=>ids.has(r.record_id));if(!found.length)return input;
  assert.equal(input.length,fifthHosts.after_count);assert.deepEqual(found,fifthHosts.records);
  assert.deepEqual(input.slice(-fifthHosts.records.length),fifthHosts.records);
