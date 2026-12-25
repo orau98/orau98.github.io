@@ -1,0 +1,140 @@
+{
+  "scope": "Exact five note textual source corrections, three previously blank printed pages; no other fields changed. C page-only batch must exclude three filled pages.",
+  "before_sha256": "55fcf3ed76c9c04c1026052515db7c8a08e007556ab8c81d55c7cc6f8057ccd0",
+  "after_sha256": "80734e05117bc8cdda38bc4119b8cb3012d710e3a5e78ac1322c17a2f541561c",
+  "rows": [
+    {
+      "before": {
+        "record_id": "note-999442",
+        "insect_id": "species-1608",
+        "note_type": "出現時期",
+        "content": "9月30日",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999442",
+        "insect_id": "species-1608",
+        "note_type": "出現時期",
+        "content": "ホロタイプの雌1個体が9月30日に採集されている。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "339",
+        "year": ""
+      },
+      "changedFields": [
+        "content",
+        "page"
+      ],
+      "sourceImageSHA256": "6a19dacf406259785ca5168dd01b6cbea75724510250824d84ad9f609d4bc8ea",
+      "printedPage": "339",
+      "basis": "標準III p339 左下 ヤマコスカシバ 原典は雌ホロタイプ1個体のみ、成虫・幼虫の生態未知。"
+    },
+    {
+      "before": {
+        "record_id": "note-999804",
+        "insect_id": "species-1204",
+        "note_type": "生態情報",
+        "content": "アズマネザサ・ネザサの潜葉性。5〜6月に成虫になる",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999804",
+        "insect_id": "species-1204",
+        "note_type": "生態情報",
+        "content": "アズマネザサ・ネザサの潜葉性。年2回発生し、1化目は8月、2化目は翌年5〜6月に成虫になる。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "260",
+        "year": ""
+      },
+      "changedFields": [
+        "content",
+        "page"
+      ],
+      "sourceImageSHA256": "a0241bf3af3bb0d18c55d249625e83760681409b5de425bf67473e5922eda704",
+      "printedPage": "260",
+      "basis": "標準III p260 カザリバ 年2回発生。1化目幼虫7月→8月成虫、2化目幼虫10月→翌年5〜6月成虫。"
+    },
+    {
+      "before": {
+        "record_id": "note-999968",
+        "insect_id": "species-0937",
+        "note_type": "生態情報",
+        "content": "成虫は5〜8月に出現し、幼虫は各種植物の枯れ枝や朽ち木の樹皮下に潜入して糞を糸でつづる。やや乾いた環境を好む。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999968",
+        "insect_id": "species-0937",
+        "note_type": "生態情報",
+        "content": "成虫は5〜8月に出現し、幼虫は各種植物の菌に侵されている枯れ枝や朽ち木の樹皮下に潜入して糞を糸でつづる。やや乾いた環境を好む。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "216",
+        "year": ""
+      },
+      "changedFields": [
+        "content",
+        "page"
+      ],
+      "sourceImageSHA256": "6e7fe6ec13b47dcb59e90d6479724d1d36ce843f6c438c848871491b232f267d",
+      "printedPage": "216",
+      "basis": "標準III p216 幼虫は各種植物の菌に侵されている枯れ枝や朽ち木の樹皮下に潜入。"
+    },
+    {
+      "before": {
+        "record_id": "note-1002726-adult-season",
+        "insect_id": "species-4838",
+        "note_type": "出現時期",
+        "content": "5〜6月と8〜9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "164",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002726-adult-season",
+        "insect_id": "species-4838",
+        "note_type": "出現時期",
+        "content": "6〜7月と8〜9月に出現する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "164",
+        "year": ""
+      },
+      "changedFields": [
+        "content"
+      ],
+      "sourceImageSHA256": "24d2e80dddad83e5e28fe200d928b0120a8ab305208007bf96466d229f25658c",
+      "printedPage": "164",
+      "basis": "標準II p164 左下 アメリカシロヒトリ 年2化、まれに3化。6〜7月と8〜9月に出現。"
+    },
+    {
+      "before": {
+        "record_id": "note-999456",
+        "insect_id": "species-1634",
+        "note_type": "出現時期",
+        "content": "6～7月に出現する。灯火に飛来する",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "343",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999456",
+        "insect_id": "species-1634",
+        "note_type": "出現時期",
+        "content": "6～7月に出現する。湿地に生息する。",
+        "reference": "日本産蛾類標準図鑑3",
+        "page": "343",
+        "year": ""
+      },
+      "changedFields": [
+        "content"
+      ],
+      "sourceImageSHA256": "2bc5eb76b60cf3406f00849c610b86164bbd7b34ba65294c23ceac155297812f",
+      "printedPage": "343",
+      "basis": "標準III p343 右上 ハイイロボクトウ、6～7月に出現する。湿地に生息する。灯火飛来は記載されない。"
+    }
+  ]
+}

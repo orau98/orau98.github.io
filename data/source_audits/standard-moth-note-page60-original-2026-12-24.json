@@ -1,0 +1,1567 @@
+{
+  "scope": "60 exact page-only entries of Standard Moths II printed pages116–147, directly reread original images. Two body candidates excluded.",
+  "before_sha256": "80734e05117bc8cdda38bc4119b8cb3012d710e3a5e78ac1322c17a2f541561c",
+  "after_sha256": "8e93166b98573c9b1beda58b54dde7752fd0129e67f264aaae7ca2356abcacaf",
+  "rows": [
+    {
+      "before": {
+        "record_id": "note-999155",
+        "insect_id": "species-4558",
+        "note_type": "生態情報",
+        "content": "北海道では年2化。暖地では多化、蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999155",
+        "insect_id": "species-4558",
+        "note_type": "生態情報",
+        "content": "北海道では年2化。暖地では多化、蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "116",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e8ce9ce63a4e28c841218810226f939ab5e28c90e7a5c7befc67b52b01af95d",
+      "printedPage": "116",
+      "basis": "ツマアカシャチホコ species account biology, Standard Moths II printed p116; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999157",
+        "insect_id": "species-4559",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999157",
+        "insect_id": "species-4559",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "116",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e8ce9ce63a4e28c841218810226f939ab5e28c90e7a5c7befc67b52b01af95d",
+      "printedPage": "116",
+      "basis": "ニセツマアカシャチホコ species account biology, Standard Moths II printed p116; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999159",
+        "insect_id": "species-4560",
+        "note_type": "生態情報",
+        "content": "暖地では多化する。幼虫越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999159",
+        "insect_id": "species-4560",
+        "note_type": "生態情報",
+        "content": "暖地では多化する。幼虫越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "117",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e8ce9ce63a4e28c841218810226f939ab5e28c90e7a5c7befc67b52b01af95d",
+      "printedPage": "117",
+      "basis": "セグロシャチホコ species account biology, Standard Moths II printed p117; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999163",
+        "insect_id": "species-4561",
+        "note_type": "生態情報",
+        "content": "暖地では年3化し、北海道では年2化である。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999163",
+        "insect_id": "species-4561",
+        "note_type": "生態情報",
+        "content": "暖地では年3化し、北海道では年2化である。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "117",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e8ce9ce63a4e28c841218810226f939ab5e28c90e7a5c7befc67b52b01af95d",
+      "printedPage": "117",
+      "basis": "クワゴモドキシャチホコ species account biology, Standard Moths II printed p117; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003749",
+        "insect_id": "species-4562",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003749",
+        "insect_id": "species-4562",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "118",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "118",
+      "basis": "コフタオビシャチホコ species account biology, Standard Moths II printed p118; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999221",
+        "insect_id": "species-4576",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999221",
+        "insect_id": "species-4576",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "122",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "printedPage": "122",
+      "basis": "ウスイロギンモンシャチホコ species account biology, Standard Moths II printed p122; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003757",
+        "insect_id": "species-4578",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003757",
+        "insect_id": "species-4578",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "122",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "printedPage": "122",
+      "basis": "ギンモンシャチホコ species account biology, Standard Moths II printed p122; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999213",
+        "insect_id": "species-4601",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999213",
+        "insect_id": "species-4601",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "122",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "printedPage": "122",
+      "basis": "アオバシャチホコ species account biology, Standard Moths II printed p122; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003748",
+        "insect_id": "species-4616",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003748",
+        "insect_id": "species-4616",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "118",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "118",
+      "basis": "ギンシャチホコ species account biology, Standard Moths II printed p118; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999165",
+        "insect_id": "species-4619",
+        "note_type": "生態情報",
+        "content": "年2化。蛹で越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999165",
+        "insect_id": "species-4619",
+        "note_type": "生態情報",
+        "content": "年2化。蛹で越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "117",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e8ce9ce63a4e28c841218810226f939ab5e28c90e7a5c7befc67b52b01af95d",
+      "printedPage": "117",
+      "basis": "ホシナカグロモクメシャチホコ species account biology, Standard Moths II printed p117; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999167",
+        "insect_id": "species-4620",
+        "note_type": "生態情報",
+        "content": "北海道では年2化。暖地では年3化以上。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999167",
+        "insect_id": "species-4620",
+        "note_type": "生態情報",
+        "content": "北海道では年2化。暖地では年3化以上。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "117",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e8ce9ce63a4e28c841218810226f939ab5e28c90e7a5c7befc67b52b01af95d",
+      "printedPage": "117",
+      "basis": "ナカグロモクメシャチホコ species account biology, Standard Moths II printed p117; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999171",
+        "insect_id": "species-4622",
+        "note_type": "生態情報",
+        "content": "本州以南では年2化、北海道では年1化。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999171",
+        "insect_id": "species-4622",
+        "note_type": "生態情報",
+        "content": "本州以南では年2化、北海道では年1化。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "118",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "118",
+      "basis": "オオモクメシャチホコ species account biology, Standard Moths II printed p118; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999173",
+        "insect_id": "species-4623",
+        "note_type": "生態情報",
+        "content": "繭をつくり越冬する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999173",
+        "insect_id": "species-4623",
+        "note_type": "生態情報",
+        "content": "繭をつくり越冬する。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "118",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "118",
+      "basis": "タッタカモクメシャチホコ species account biology, Standard Moths II printed p118; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999195",
+        "insect_id": "species-4630",
+        "note_type": "生態情報",
+        "content": "年2化。土中で蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999195",
+        "insect_id": "species-4630",
+        "note_type": "生態情報",
+        "content": "年2化。土中で蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "120",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "b6da344e7a15899706661a570bcd8dd71916dfa53b9c934c5cffda659f8407b7",
+      "printedPage": "120",
+      "basis": "クロスジシャチホコ species account biology, Standard Moths II printed p120; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999197",
+        "insect_id": "species-4631",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999197",
+        "insect_id": "species-4631",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "120",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "b6da344e7a15899706661a570bcd8dd71916dfa53b9c934c5cffda659f8407b7",
+      "printedPage": "120",
+      "basis": "アカシャチホコ species account biology, Standard Moths II printed p120; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999215",
+        "insect_id": "species-4650",
+        "note_type": "生態情報",
+        "content": "年1化、晩秋の蛾。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999215",
+        "insect_id": "species-4650",
+        "note_type": "生態情報",
+        "content": "年1化、晩秋の蛾。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "122",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "printedPage": "122",
+      "basis": "オオトビモンシャチホコ species account biology, Standard Moths II printed p122; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999205",
+        "insect_id": "species-4653",
+        "note_type": "生態情報",
+        "content": "年1化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999205",
+        "insect_id": "species-4653",
+        "note_type": "生態情報",
+        "content": "年1化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "121",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "b6da344e7a15899706661a570bcd8dd71916dfa53b9c934c5cffda659f8407b7",
+      "printedPage": "121",
+      "basis": "モンキシロシャチホコ species account biology, Standard Moths II printed p121; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999207",
+        "insect_id": "species-4657",
+        "note_type": "生態情報",
+        "content": "卵越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999207",
+        "insect_id": "species-4657",
+        "note_type": "生態情報",
+        "content": "卵越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "121",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "b6da344e7a15899706661a570bcd8dd71916dfa53b9c934c5cffda659f8407b7",
+      "printedPage": "121",
+      "basis": "キエグリシャチホコ species account biology, Standard Moths II printed p121; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999225",
+        "insect_id": "species-4661",
+        "note_type": "生態情報",
+        "content": "年1化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999225",
+        "insect_id": "species-4661",
+        "note_type": "生態情報",
+        "content": "年1化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "123",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "printedPage": "123",
+      "basis": "ハガタエグリシャチホコ species account biology, Standard Moths II printed p123; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003755",
+        "insect_id": "species-4666",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003755",
+        "insect_id": "species-4666",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "120",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "b6da344e7a15899706661a570bcd8dd71916dfa53b9c934c5cffda659f8407b7",
+      "printedPage": "120",
+      "basis": "ホッカイエグリシャチホコ species account biology, Standard Moths II printed p120; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999211",
+        "insect_id": "species-4668",
+        "note_type": "生態情報",
+        "content": "年1化。卵越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999211",
+        "insect_id": "species-4668",
+        "note_type": "生態情報",
+        "content": "年1化。卵越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "122",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "957ab05397a09766e976669c567ac5189899e9d7f8c6e2e35397a323eb64dd67",
+      "printedPage": "122",
+      "basis": "クシヒゲシャチホコ species account biology, Standard Moths II printed p122; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003752",
+        "insect_id": "species-4673",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003752",
+        "insect_id": "species-4673",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "119",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "119",
+      "basis": "ウスヅマシャチホコ species account biology, Standard Moths II printed p119; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003753",
+        "insect_id": "species-4674",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003753",
+        "insect_id": "species-4674",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "120",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "b6da344e7a15899706661a570bcd8dd71916dfa53b9c934c5cffda659f8407b7",
+      "printedPage": "120",
+      "basis": "プライヤエグリシャチホコ species account biology, Standard Moths II printed p120; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999187",
+        "insect_id": "species-4676",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999187",
+        "insect_id": "species-4676",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "119",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "119",
+      "basis": "スジエグリシャチホコ species account biology, Standard Moths II printed p119; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-999189",
+        "insect_id": "species-4677",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-999189",
+        "insect_id": "species-4677",
+        "note_type": "生態情報",
+        "content": "年2化。蛹越冬。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "119",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "119",
+      "basis": "クロエグリシャチホコ species account biology, Standard Moths II printed p119; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003751",
+        "insect_id": "species-4678",
+        "note_type": "生態情報",
+        "content": "幼虫は分散し単独生活をする",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003751",
+        "insect_id": "species-4678",
+        "note_type": "生態情報",
+        "content": "幼虫は分散し単独生活をする",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "119",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "cd92528b1a1353e0d2059d95358d1717c034f61c6bcc85af79b5e05ddbe1cc0e",
+      "printedPage": "119",
+      "basis": "クワヤマエグリシャチホコ species account biology, Standard Moths II printed p119; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001805",
+        "insect_id": "species-4564",
+        "note_type": "生態情報",
+        "content": "幼虫は派手で全身オレンジ色",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001805",
+        "insect_id": "species-4564",
+        "note_type": "生態情報",
+        "content": "幼虫は派手で全身オレンジ色",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "128",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "08c3dab67f849e117f0344a1db356140b8ef1e683d464c79b2359c19875296f6",
+      "printedPage": "128",
+      "basis": "フサオシャチホコ species account biology, Standard Moths II printed p128; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003759",
+        "insect_id": "species-4565",
+        "note_type": "生態情報",
+        "content": "台湾では、産卵後約40日で新成虫が出るという記録がある",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003759",
+        "insect_id": "species-4565",
+        "note_type": "生態情報",
+        "content": "台湾では、産卵後約40日で新成虫が出るという記録がある",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "124",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "abbd74d02a95e13109496a53d98caa17250fbb3e9a50b071c6e0f0a4c70792af",
+      "printedPage": "124",
+      "basis": "ネウスシャチホコ species account biology, Standard Moths II printed p124; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002620",
+        "insect_id": "species-4570",
+        "note_type": "生態情報",
+        "content": "年1化。卵越冬",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002620",
+        "insect_id": "species-4570",
+        "note_type": "生態情報",
+        "content": "年1化。卵越冬",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "124",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "abbd74d02a95e13109496a53d98caa17250fbb3e9a50b071c6e0f0a4c70792af",
+      "printedPage": "124",
+      "basis": "カバイロモクメシャチホコ species account biology, Standard Moths II printed p124; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003771",
+        "insect_id": "species-4572",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003771",
+        "insect_id": "species-4572",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "131",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "939789240494893151436f9a01fd3218a6b82862ff7c80332a0e64bc3fc836da",
+      "printedPage": "131",
+      "basis": "ヘリスジシャチホコ species account biology, Standard Moths II printed p131; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003770",
+        "insect_id": "species-4573",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003770",
+        "insect_id": "species-4573",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "130",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "939789240494893151436f9a01fd3218a6b82862ff7c80332a0e64bc3fc836da",
+      "printedPage": "130",
+      "basis": "ホソバシャチホコ species account biology, Standard Moths II printed p130; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003773",
+        "insect_id": "species-4583",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003773",
+        "insect_id": "species-4583",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "131",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "939789240494893151436f9a01fd3218a6b82862ff7c80332a0e64bc3fc836da",
+      "printedPage": "131",
+      "basis": "トリゲキシャチホコ species account biology, Standard Moths II printed p131; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001809",
+        "insect_id": "species-4588",
+        "note_type": "生態情報",
+        "content": "幼虫は若齢期にのみ群生する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001809",
+        "insect_id": "species-4588",
+        "note_type": "生態情報",
+        "content": "幼虫は若齢期にのみ群生する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "129",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "08c3dab67f849e117f0344a1db356140b8ef1e683d464c79b2359c19875296f6",
+      "printedPage": "129",
+      "basis": "クロツマキシャチホコ species account biology, Standard Moths II printed p129; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003769",
+        "insect_id": "species-4591",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003769",
+        "insect_id": "species-4591",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "130",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "939789240494893151436f9a01fd3218a6b82862ff7c80332a0e64bc3fc836da",
+      "printedPage": "130",
+      "basis": "クロシタシャチホコ species account biology, Standard Moths II printed p130; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002637",
+        "insect_id": "species-4592",
+        "note_type": "生態情報",
+        "content": "個体数は多い。くわしい周年経過は不明。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002637",
+        "insect_id": "species-4592",
+        "note_type": "生態情報",
+        "content": "個体数は多い。くわしい周年経過は不明。",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "129",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "08c3dab67f849e117f0344a1db356140b8ef1e683d464c79b2359c19875296f6",
+      "printedPage": "129",
+      "basis": "ヤクシマネグロシャチホコ species account biology, Standard Moths II printed p129; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003766",
+        "insect_id": "species-4594",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003766",
+        "insect_id": "species-4594",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "129",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "08c3dab67f849e117f0344a1db356140b8ef1e683d464c79b2359c19875296f6",
+      "printedPage": "129",
+      "basis": "フタジマネグロシャチホコ species account biology, Standard Moths II printed p129; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003767",
+        "insect_id": "species-4595",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003767",
+        "insect_id": "species-4595",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "129",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "08c3dab67f849e117f0344a1db356140b8ef1e683d464c79b2359c19875296f6",
+      "printedPage": "129",
+      "basis": "チョウセンネグロシャチホコ species account biology, Standard Moths II printed p129; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003768",
+        "insect_id": "species-4596",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003768",
+        "insect_id": "species-4596",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "130",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "939789240494893151436f9a01fd3218a6b82862ff7c80332a0e64bc3fc836da",
+      "printedPage": "130",
+      "basis": "オオネグロシャチホコ species account biology, Standard Moths II printed p130; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003763",
+        "insect_id": "species-4602",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003763",
+        "insect_id": "species-4602",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "127",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "2e1a4ceda8acc8d37ad39ac591b514ec676b30edb53f7e7221ea5ccf35204069",
+      "printedPage": "127",
+      "basis": "ヒメシャチホコ species account biology, Standard Moths II printed p127; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003762",
+        "insect_id": "species-4603",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003762",
+        "insect_id": "species-4603",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "127",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "2e1a4ceda8acc8d37ad39ac591b514ec676b30edb53f7e7221ea5ccf35204069",
+      "printedPage": "127",
+      "basis": "シャチホコガ species account biology, Standard Moths II printed p127; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003761",
+        "insect_id": "species-4671",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003761",
+        "insect_id": "species-4671",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "125",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "abbd74d02a95e13109496a53d98caa17250fbb3e9a50b071c6e0f0a4c70792af",
+      "printedPage": "125",
+      "basis": "トビスジシャチホコ species account biology, Standard Moths II printed p125; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003789",
+        "insect_id": "species-4555",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003789",
+        "insect_id": "species-4555",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "138",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "4da0290edd8934610778c09ab948ca780c45d9d39759501d623603e167e2f96b",
+      "printedPage": "138",
+      "basis": "ハネブサシャチホコ species account biology, Standard Moths II printed p138; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003781",
+        "insect_id": "species-4579",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003781",
+        "insect_id": "species-4579",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "134",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "e6976dad942a42b329a8d3d7c534ed738dc8b08d34e2337ccc61ae81f97f762d",
+      "printedPage": "134",
+      "basis": "オオエグリシャチホコ species account biology, Standard Moths II printed p134; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003774",
+        "insect_id": "species-4581",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003774",
+        "insect_id": "species-4581",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "132",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e146f8e7347a83def9f1d34ae0e60d32cea2233c2665637ba9616feca2e3916",
+      "printedPage": "132",
+      "basis": "カバイロシャチホコ species account biology, Standard Moths II printed p132; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003787",
+        "insect_id": "species-4609",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003787",
+        "insect_id": "species-4609",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "137",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "51d5630972c8684cecb180c8773e5a7f3f28e87994347043d85aed035cd956fc",
+      "printedPage": "137",
+      "basis": "ブナアオシャチホコ species account biology, Standard Moths II printed p137; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003775",
+        "insect_id": "species-4636",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003775",
+        "insect_id": "species-4636",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "132",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e146f8e7347a83def9f1d34ae0e60d32cea2233c2665637ba9616feca2e3916",
+      "printedPage": "132",
+      "basis": "トビモンシャチホコ species account biology, Standard Moths II printed p132; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003776",
+        "insect_id": "species-4637",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003776",
+        "insect_id": "species-4637",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "132",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e146f8e7347a83def9f1d34ae0e60d32cea2233c2665637ba9616feca2e3916",
+      "printedPage": "132",
+      "basis": "コトビモンシャチホコ species account biology, Standard Moths II printed p132; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003778",
+        "insect_id": "species-4640",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003778",
+        "insect_id": "species-4640",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "133",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "1e146f8e7347a83def9f1d34ae0e60d32cea2233c2665637ba9616feca2e3916",
+      "printedPage": "133",
+      "basis": "ウグイスシャチホコ species account biology, Standard Moths II printed p133; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003784",
+        "insect_id": "species-4644",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003784",
+        "insect_id": "species-4644",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "135",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "e6976dad942a42b329a8d3d7c534ed738dc8b08d34e2337ccc61ae81f97f762d",
+      "printedPage": "135",
+      "basis": "ニトベシャチホコ species account biology, Standard Moths II printed p135; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003782",
+        "insect_id": "species-4646",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003782",
+        "insect_id": "species-4646",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "134",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "e6976dad942a42b329a8d3d7c534ed738dc8b08d34e2337ccc61ae81f97f762d",
+      "printedPage": "134",
+      "basis": "ナカキシャチホコ species account biology, Standard Moths II printed p134; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003783",
+        "insect_id": "species-4647",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003783",
+        "insect_id": "species-4647",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "135",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "e6976dad942a42b329a8d3d7c534ed738dc8b08d34e2337ccc61ae81f97f762d",
+      "printedPage": "135",
+      "basis": "ルリモンシャチホコ species account biology, Standard Moths II printed p135; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1001825",
+        "insect_id": "species-4651",
+        "note_type": "生態情報",
+        "content": "幼虫は芋虫型で、突起はない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1001825",
+        "insect_id": "species-4651",
+        "note_type": "生態情報",
+        "content": "幼虫は芋虫型で、突起はない",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "136",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "51d5630972c8684cecb180c8773e5a7f3f28e87994347043d85aed035cd956fc",
+      "printedPage": "136",
+      "basis": "アマギシャチホコ species account biology, Standard Moths II printed p136; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003786",
+        "insect_id": "species-4660",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003786",
+        "insect_id": "species-4660",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "136",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "51d5630972c8684cecb180c8773e5a7f3f28e87994347043d85aed035cd956fc",
+      "printedPage": "136",
+      "basis": "ハイイロシャチホコ species account biology, Standard Moths II printed p136; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002670",
+        "insect_id": "species-4680",
+        "note_type": "生態情報",
+        "content": "若齢幼虫で越冬する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002670",
+        "insect_id": "species-4680",
+        "note_type": "生態情報",
+        "content": "若齢幼虫で越冬する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "139",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "4da0290edd8934610778c09ab948ca780c45d9d39759501d623603e167e2f96b",
+      "printedPage": "139",
+      "basis": "スギドクガ species account biology, Standard Moths II printed p139; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003791",
+        "insect_id": "species-4683",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003791",
+        "insect_id": "species-4683",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "139",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "4da0290edd8934610778c09ab948ca780c45d9d39759501d623603e167e2f96b",
+      "printedPage": "139",
+      "basis": "ウスジロドクガ species account biology, Standard Moths II printed p139; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003792",
+        "insect_id": "species-4684",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003792",
+        "insect_id": "species-4684",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "139",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "4da0290edd8934610778c09ab948ca780c45d9d39759501d623603e167e2f96b",
+      "printedPage": "139",
+      "basis": "スズキドクガ species account biology, Standard Moths II printed p139; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003796",
+        "insect_id": "species-4700",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003796",
+        "insect_id": "species-4700",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "142",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "69ef2b000bf7c32e87c77144868fa14341960d3b5239802368b784f44a2b4b16",
+      "printedPage": "142",
+      "basis": "ヒメシロドクガ species account biology, Standard Moths II printed p142; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1002682",
+        "insect_id": "species-4725",
+        "note_type": "生態情報",
+        "content": "若齢幼虫で越冬する。平地や山地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1002682",
+        "insect_id": "species-4725",
+        "note_type": "生態情報",
+        "content": "若齢幼虫で越冬する。平地や山地に普通に産する",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "146",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "5f9d914296b403ee8eb9b19b7bfc51067dc00926adb3c1b8b6316cf64873d985",
+      "printedPage": "146",
+      "basis": "ドクガ species account biology, Standard Moths II printed p146; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003801",
+        "insect_id": "species-4728",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003801",
+        "insect_id": "species-4728",
+        "note_type": "生態情報",
+        "content": "年1化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "146",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "5f9d914296b403ee8eb9b19b7bfc51067dc00926adb3c1b8b6316cf64873d985",
+      "printedPage": "146",
+      "basis": "キドクガ species account biology, Standard Moths II printed p146; independent original image confirms exact cited page and existing text."
+    },
+    {
+      "before": {
+        "record_id": "note-1003802",
+        "insect_id": "species-4733",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "",
+        "year": ""
+      },
+      "after": {
+        "record_id": "note-1003802",
+        "insect_id": "species-4733",
+        "note_type": "生態情報",
+        "content": "年2化",
+        "reference": "日本産蛾類標準図鑑2",
+        "page": "147",
+        "year": ""
+      },
+      "changedFields": [
+        "page"
+      ],
+      "sourceImageSHA256": "5f9d914296b403ee8eb9b19b7bfc51067dc00926adb3c1b8b6316cf64873d985",
+      "printedPage": "147",
+      "basis": "チャドクガ species account biology, Standard Moths II printed p147; independent original image confirms exact cited page and existing text."
+    }
+  ]
+}
