@@ -1,0 +1,755 @@
+{
+  "scope": "Eleven source-verified nomenclatural corrections; no record merges, host/note or identity reassignment. Exact current merged Git parent fac00ed with Pages verification pending at staging.",
+  "initial_parent": "fac00edac31f9c3712bddfe8c1c0eb793bb3d15f",
+  "before_sha256": "3d812aa9d08d0d2a538eac3b0a71b295e0efeececfed2ce63e4abccc71137e47",
+  "after_sha256": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+  "changes": [
+    {
+      "id": "species-0914",
+      "before": {
+        "insect_id": "species-0914",
+        "family": "Oecophoridae",
+        "family_jp": "マルハキバガ科",
+        "subfamily": "Oecophorinae",
+        "subfamily_jp": "マルハキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Meleonoma",
+        "subgenus": "",
+        "species": "malacobyrsa",
+        "subspecies": "",
+        "author": "(Meyrick)",
+        "year": "1921",
+        "japanese_name": "ホソオビコマルハキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "ホソオビキマルハキバガ",
+        "other_names": "",
+        "scientific_name": "Meleonoma malacobyrsa (Meyrick, 1921)",
+        "synonyms": "",
+        "changes_since_standard": "名前変更",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-0914",
+        "family": "Oecophoridae",
+        "family_jp": "マルハキバガ科",
+        "subfamily": "Oecophorinae",
+        "subfamily_jp": "マルハキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Meleonoma",
+        "subgenus": "",
+        "species": "malacobyrsa",
+        "subspecies": "",
+        "author": "(Meyrick)",
+        "year": "1921",
+        "japanese_name": "ホソオビコマルハキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "ホソオビキマルハキバガ",
+        "other_names": "",
+        "scientific_name": "Meleonoma malacobyrsa (Meyrick, 1921)",
+        "synonyms": "Depressaria bicinctella Matsumura, 1931",
+        "changes_since_standard": "名前変更",
+        "notes": ""
+      },
+      "beforeRaw": "species-0914,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,malacobyrsa,,(Meyrick),1921,ホソオビコマルハキバガ,,ホソオビキマルハキバガ,,\"Meleonoma malacobyrsa (Meyrick, 1921)\",,名前変更,\r\n",
+      "afterRaw": "species-0914,Oecophoridae,マルハキバガ科,Oecophorinae,マルハキバガ亜科,,,Meleonoma,,malacobyrsa,,(Meyrick),1921,ホソオビコマルハキバガ,,ホソオビキマルハキバガ,,\"Meleonoma malacobyrsa (Meyrick, 1921)\",\"Depressaria bicinctella Matsumura, 1931\",名前変更,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9816/1/24_p29-47.pdf#page=8"
+        ],
+        "original_pdf_sha256": "aeda5369cb810e519912d60aa512d4e80d0f081a3ad51229c285234decb1811d",
+        "summary": "Ridout1981 p35 confirms Kuroko1959 p34 synonym through holotype/lectotype comparison. Accepted current Meleonoma malacobyrsa unchanged.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [],
+        "metaSlug": null
+      }
+    },
+    {
+      "id": "species-1393",
+      "before": {
+        "insect_id": "species-1393",
+        "family": "Gelechiidae",
+        "family_jp": "キバガ科",
+        "subfamily": "Aristoteliinae",
+        "subfamily_jp": "カザリキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Thiotricha",
+        "subgenus": "",
+        "species": "pancratiastis",
+        "subspecies": "",
+        "author": "(Meyrick)",
+        "year": "1921",
+        "japanese_name": "ヤマモモキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Thiotricha pancratiastis (Meyrick, 1921)",
+        "synonyms": "",
+        "changes_since_standard": "名前変更",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-1393",
+        "family": "Gelechiidae",
+        "family_jp": "キバガ科",
+        "subfamily": "Aristoteliinae",
+        "subfamily_jp": "カザリキバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Thiotricha",
+        "subgenus": "",
+        "species": "pancratiastis",
+        "subspecies": "",
+        "author": "Meyrick",
+        "year": "1921",
+        "japanese_name": "ヤマモモキバガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Thiotricha pancratiastis Meyrick, 1921",
+        "synonyms": "",
+        "changes_since_standard": "名前変更",
+        "notes": ""
+      },
+      "beforeRaw": "species-1393,Gelechiidae,キバガ科,Aristoteliinae,カザリキバガ亜科,,,Thiotricha,,pancratiastis,,(Meyrick),1921,ヤマモモキバガ,,,,\"Thiotricha pancratiastis (Meyrick, 1921)\",,名前変更,\r\n",
+      "afterRaw": "species-1393,Gelechiidae,キバガ科,Aristoteliinae,カザリキバガ亜科,,,Thiotricha,,pancratiastis,,Meyrick,1921,ヤマモモキバガ,,,,\"Thiotricha pancratiastis Meyrick, 1921\",,名前変更,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://archive.org/download/exoticmicrolepid02meyr/exoticmicrolepid02meyr.pdf#page=490"
+        ],
+        "original_pdf_sha256": "30de2bb91181299988f6d0b5f25e4cf0474150bdcdb635bdab676a342b2174f9",
+        "summary": "Original p426 Thiotricha pancratiastis n.sp., same genus; author parentheses corrected, species and year unchanged.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [
+          "Thiotricha pancratiastis (Meyrick, 1921)"
+        ],
+        "metaSlug": "thiotricha-pancratiastis"
+      }
+    },
+    {
+      "id": "species-1500",
+      "before": {
+        "insect_id": "species-1500",
+        "family": "Galacticidae",
+        "family_jp": "ネムスガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Homadaula",
+        "subgenus": "",
+        "species": "anisocentra",
+        "subspecies": "",
+        "author": "Meyrick",
+        "year": "1922",
+        "japanese_name": "ネムスガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Homadaula anisocentra Meyrick, 1922",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-1500",
+        "family": "Galacticidae",
+        "family_jp": "ネムスガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Homadaula",
+        "subgenus": "",
+        "species": "anisocentra",
+        "subspecies": "",
+        "author": "Meyrick",
+        "year": "1922",
+        "japanese_name": "ネムスガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Homadaula anisocentra Meyrick, 1922",
+        "synonyms": "Hyponomeuta usuguronis Matsumura, 1931",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-1500,Galacticidae,ネムスガ科,,,,,Homadaula,,anisocentra,,Meyrick,1922,ネムスガ,,,,\"Homadaula anisocentra Meyrick, 1922\",,,\r\n",
+      "afterRaw": "species-1500,Galacticidae,ネムスガ科,,,,,Homadaula,,anisocentra,,Meyrick,1922,ネムスガ,,,,\"Homadaula anisocentra Meyrick, 1922\",\"Hyponomeuta usuguronis Matsumura, 1931\",,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://www.zobodat.at/pdf/Beitraege-zur-Entomologie_12_0299-0331.pdf#page=4"
+        ],
+        "original_pdf_sha256": "bcebcbe047924c664f8c146052b4d5ddd1d4fd9978d8d8295caddcfe51841a86",
+        "summary": "Friese1962 p302 actual type/genitalia and Japanese Moriuti material comparison supports synonym. Original 1922 description inaccessible; later synonym act explicit. Accepted Homadaula anisocentra unchanged; no albizziae addition.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [],
+        "metaSlug": null
+      }
+    },
+    {
+      "id": "species-1535",
+      "before": {
+        "insect_id": "species-1535",
+        "family": "Limacodidae",
+        "family_jp": "イラガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Negodopsis",
+        "subgenus": "",
+        "species": "shirakiana",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1931",
+        "japanese_name": "ミカンイラガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Negodopsis shirakiana Matsumura, 1931",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-1535",
+        "family": "Limacodidae",
+        "family_jp": "イラガ科",
+        "subfamily": "",
+        "subfamily_jp": "",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Nagodopsis",
+        "subgenus": "",
+        "species": "shirakiana",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1931",
+        "japanese_name": "ミカンイラガ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Nagodopsis shirakiana Matsumura, 1931",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-1535,Limacodidae,イラガ科,,,,,Negodopsis,,shirakiana,,Matsumura,1931,ミカンイラガ,,,,\"Negodopsis shirakiana Matsumura, 1931\",,,\r\n",
+      "afterRaw": "species-1535,Limacodidae,イラガ科,,,,,Nagodopsis,,shirakiana,,Matsumura,1931,ミカンイラガ,,,,\"Nagodopsis shirakiana Matsumura, 1931\",,,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9212/5%283%29_p101-116.pdf#page=4",
+          "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9212/5%283%29_p101-116.pdf#page=5",
+          "https://www.zobodat.at/pdf/ENTS_S16_0001-0331.pdf#page=74"
+        ],
+        "original_pdf_sha256": "e517524b11a673f2ce37e875c518dc92b55b9ccda044f1df4e26c3322b65e4ad",
+        "summary": "Original Nagodopsis (n.g.) shirakiana n.sp. pp103–104. Only original genus spelling restored. Solovyev & Witt 2009 p74 corroboration.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [
+          "Negodopsis shirakiana Matsumura, 1931",
+          "Negodopsis shirakiana"
+        ],
+        "metaSlug": "negodopsis-shirakiana-matsumura-1931"
+      }
+    },
+    {
+      "id": "species-1874",
+      "before": {
+        "insect_id": "species-1874",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Bactrini",
+        "tribe_jp": "トガリバヒメハマキガ族",
+        "genus": "Bactra",
+        "subgenus": "Nannobactra",
+        "species": "hostilis",
+        "subspecies": "",
+        "author": "Diakonoff",
+        "year": "1956",
+        "japanese_name": "フタモントガリバヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Bactra hostilis Diakonoff, 1956",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-1874",
+        "family": "Tortricidae",
+        "family_jp": "ハマキガ科",
+        "subfamily": "Olethreutinae",
+        "subfamily_jp": "ヒメハマキガ亜科",
+        "tribe": "Bactrini",
+        "tribe_jp": "トガリバヒメハマキガ族",
+        "genus": "Bactra",
+        "subgenus": "Nannobactra",
+        "species": "hostilis",
+        "subspecies": "",
+        "author": "Diakonoff",
+        "year": "1956",
+        "japanese_name": "フタモントガリバヒメハマキ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Bactra hostilis Diakonoff, 1956",
+        "synonyms": "Bactra leonina Diakonoff, 1959",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-1874,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Bactrini,トガリバヒメハマキガ族,Bactra,Nannobactra,hostilis,,Diakonoff,1956,フタモントガリバヒメハマキ,,,,\"Bactra hostilis Diakonoff, 1956\",,,\r\n",
+      "afterRaw": "species-1874,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Bactrini,トガリバヒメハマキガ族,Bactra,Nannobactra,hostilis,,Diakonoff,1956,フタモントガリバヒメハマキ,,,,\"Bactra hostilis Diakonoff, 1956\",\"Bactra leonina Diakonoff, 1959\",,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://repository.naturalis.nl/pub/317658/ZV1964070001.pdf#page=73"
+        ],
+        "original_pdf_sha256": "03fc5481bc3fd10cf9c114e46d124bbe13d1eae97187a8cdec54409cb682d764",
+        "summary": "Diakonoff1964 p75 explicit Bactra (Nannobactra) leonina syn.nov.; binomial omits optional subgenus, preserve accepted Bactra hostilis and Nannobactra field. Other Diachrysia leonina not affected.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [],
+        "metaSlug": null
+      }
+    },
+    {
+      "id": "species-3449",
+      "before": {
+        "insect_id": "species-3449",
+        "family": "Drepanidae",
+        "family_jp": "カギバガ科",
+        "subfamily": "Drepaninae",
+        "subfamily_jp": "カギバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Callidrepana",
+        "subgenus": "",
+        "species": "hirayamai",
+        "subspecies": "",
+        "author": "Nagano",
+        "year": "1918",
+        "japanese_name": "オオギンモンカギバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Callidrepana hirayamai Nagano, 1918",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-3449",
+        "family": "Drepanidae",
+        "family_jp": "カギバガ科",
+        "subfamily": "Drepaninae",
+        "subfamily_jp": "カギバガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Callidrepana",
+        "subgenus": "",
+        "species": "hirayamai",
+        "subspecies": "",
+        "author": "Nagano",
+        "year": "1918",
+        "japanese_name": "オオギンモンカギバ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Callidrepana hirayamai Nagano, 1918",
+        "synonyms": "Callidrepana yakushimalis Yamamoto, 1960",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-3449,Drepanidae,カギバガ科,Drepaninae,カギバガ亜科,,,Callidrepana,,hirayamai,,Nagano,1918,オオギンモンカギバ,,,,\"Callidrepana hirayamai Nagano, 1918\",,,\r\n",
+      "afterRaw": "species-3449,Drepanidae,カギバガ科,Drepaninae,カギバガ亜科,,,Callidrepana,,hirayamai,,Nagano,1918,オオギンモンカギバ,,,,\"Callidrepana hirayamai Nagano, 1918\",\"Callidrepana yakushimalis Yamamoto, 1960\",,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://www.jstage.jst.go.jp/article/lepid/12/1/12_KJ00006596354/_pdf#page=1",
+          "https://www.jstage.jst.go.jp/article/lepid/12/1/12_KJ00006596354/_pdf#page=5"
+        ],
+        "original_pdf_sha256": "f46d065bfe04802bd8509883d63f1c8dc5846769036d5e05549b9a89cb156599",
+        "summary": "Inoue1961 p9 explicitly syn.nov. and p13 Japanese summary. Current C. hirayamai unchanged; no synonym of Watson subspecies inferred. Original 1918 description not retrieved independently.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [],
+        "metaSlug": null
+      }
+    },
+    {
+      "id": "species-4325",
+      "before": {
+        "insect_id": "species-4325",
+        "family": "Geometridae",
+        "family_jp": "シャクガ科",
+        "subfamily": "Larentiinae",
+        "subfamily_jp": "ナミシャク亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Eupithecia",
+        "subgenus": "",
+        "species": "jezonica",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1927",
+        "japanese_name": "エゾチビナミシャク",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Eupithecia jezonica Matsumura, 1927",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-4325",
+        "family": "Geometridae",
+        "family_jp": "シャクガ科",
+        "subfamily": "Larentiinae",
+        "subfamily_jp": "ナミシャク亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Eupithecia",
+        "subgenus": "",
+        "species": "jezonica",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1927",
+        "japanese_name": "エゾチビナミシャク",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Eupithecia jezonica Matsumura, 1927",
+        "synonyms": "Eupithecia viidaleppi Vojnits, 1981; Eupithecia catosophia Inoue, 1988",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-4325,Geometridae,シャクガ科,Larentiinae,ナミシャク亜科,,,Eupithecia,,jezonica,,Matsumura,1927,エゾチビナミシャク,,,,\"Eupithecia jezonica Matsumura, 1927\",,,\r\n",
+      "afterRaw": "species-4325,Geometridae,シャクガ科,Larentiinae,ナミシャク亜科,,,Eupithecia,,jezonica,,Matsumura,1927,エゾチビナミシャク,,,,\"Eupithecia jezonica Matsumura, 1927\",\"Eupithecia viidaleppi Vojnits, 1981; Eupithecia catosophia Inoue, 1988\",,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9123/1/1%284%29_p182-187.pdf#page=4",
+          "https://www.jstage.jst.go.jp/article/lepid/58/3/58_KJ00005153110/_pdf/-char/en#page=21"
+        ],
+        "original_pdf_sha256": "e8d61758681cd7c593af040c6bf956c067ef6bc4823b8b6af2d2456fbbf85d63",
+        "summary": "Original p184; Mironov & Galsworthy 2007 p361 formal two syn.nov. based on type reanalysis; SHA81e1e1ffa6a814b55377462b9ee8ad623a285d12859fdf2d3638693a0274c429. E. sophia distinct.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [],
+        "metaSlug": null
+      }
+    },
+    {
+      "id": "species-5714",
+      "before": {
+        "insect_id": "species-5714",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Acronictinae",
+        "subfamily_jp": "ケンモンヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Acronicta",
+        "subgenus": "Hyboma",
+        "species": "jozana",
+        "subspecies": "",
+        "author": "(Matsumura)",
+        "year": "1926",
+        "japanese_name": "ジョウザンケンモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acronicta jozana (Matsumura, 1926)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5714",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Acronictinae",
+        "subfamily_jp": "ケンモンヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Acronicta",
+        "subgenus": "Hyboma",
+        "species": "jozana",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1926",
+        "japanese_name": "ジョウザンケンモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acronicta jozana Matsumura, 1926",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-5714,Noctuidae,ヤガ科,Acronictinae,ケンモンヤガ亜科,,,Acronicta,Hyboma,jozana,,(Matsumura),1926,ジョウザンケンモン,,,,\"Acronicta jozana (Matsumura, 1926)\",,,\r\n",
+      "afterRaw": "species-5714,Noctuidae,ヤガ科,Acronictinae,ケンモンヤガ亜科,,,Acronicta,Hyboma,jozana,,Matsumura,1926,ジョウザンケンモン,,,,\"Acronicta jozana Matsumura, 1926\",,,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9103/1/1%281%29_p1-17.pdf#page=2",
+          "https://nfi.org.za/lepidoptera/acronicta.htm",
+          "https://code.iczn.org/authorship/article-51-citation-of-names-of-authors/?frame=0"
+        ],
+        "original_pdf_sha256": "c131f6246380adab4d4690cf90a4df08dc99864451203e91e067605f8b1c21dc",
+        "summary": "Original Acronycta jozana n.sp., p1. Acronycta unjustified emendation of Acronicta; ICZN Art. 51.3.1 excludes parentheses. Existing subgenus, species rank, year unchanged.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [
+          "Acronicta jozana (Matsumura, 1926)"
+        ],
+        "metaSlug": "acronicta-jozana"
+      }
+    },
+    {
+      "id": "species-5715",
+      "before": {
+        "insect_id": "species-5715",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Acronictinae",
+        "subfamily_jp": "ケンモンヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Acronicta",
+        "subgenus": "Molybdonycta",
+        "species": "omorii",
+        "subspecies": "",
+        "author": "(Matsumura)",
+        "year": "1926",
+        "japanese_name": "オオモリケンモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acronicta omorii (Matsumura, 1926)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5715",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Acronictinae",
+        "subfamily_jp": "ケンモンヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Acronicta",
+        "subgenus": "Molybdonycta",
+        "species": "omorii",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1926",
+        "japanese_name": "オオモリケンモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acronicta omorii Matsumura, 1926",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-5715,Noctuidae,ヤガ科,Acronictinae,ケンモンヤガ亜科,,,Acronicta,Molybdonycta,omorii,,(Matsumura),1926,オオモリケンモン,,,,\"Acronicta omorii (Matsumura, 1926)\",,,\r\n",
+      "afterRaw": "species-5715,Noctuidae,ヤガ科,Acronictinae,ケンモンヤガ亜科,,,Acronicta,Molybdonycta,omorii,,Matsumura,1926,オオモリケンモン,,,,\"Acronicta omorii Matsumura, 1926\",,,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9103/1/1%281%29_p1-17.pdf#page=4",
+          "https://nfi.org.za/lepidoptera/acronicta.htm",
+          "https://code.iczn.org/authorship/article-51-citation-of-names-of-authors/?frame=0"
+        ],
+        "original_pdf_sha256": "c131f6246380adab4d4690cf90a4df08dc99864451203e91e067605f8b1c21dc",
+        "summary": "Original Acronycta omorii n.sp., p3. Acronycta unjustified emendation of Acronicta; ICZN Art. 51.3.1 excludes parentheses. Existing subgenus, species rank, year unchanged.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [
+          "Acronicta omorii (Matsumura, 1926)"
+        ],
+        "metaSlug": "acronicta-omorii"
+      }
+    },
+    {
+      "id": "species-5721",
+      "before": {
+        "insect_id": "species-5721",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Acronictinae",
+        "subfamily_jp": "ケンモンヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Acronicta",
+        "subgenus": "Triaena",
+        "species": "subpurpurea",
+        "subspecies": "",
+        "author": "(Matsumura)",
+        "year": "1926",
+        "japanese_name": "ウスムラサキケンモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acronicta subpurpurea (Matsumura, 1926)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5721",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Acronictinae",
+        "subfamily_jp": "ケンモンヤガ亜科",
+        "tribe": "",
+        "tribe_jp": "",
+        "genus": "Acronicta",
+        "subgenus": "Triaena",
+        "species": "subpurpurea",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1926",
+        "japanese_name": "ウスムラサキケンモン",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Acronicta subpurpurea Matsumura, 1926",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-5721,Noctuidae,ヤガ科,Acronictinae,ケンモンヤガ亜科,,,Acronicta,Triaena,subpurpurea,,(Matsumura),1926,ウスムラサキケンモン,,,,\"Acronicta subpurpurea (Matsumura, 1926)\",,,\r\n",
+      "afterRaw": "species-5721,Noctuidae,ヤガ科,Acronictinae,ケンモンヤガ亜科,,,Acronicta,Triaena,subpurpurea,,Matsumura,1926,ウスムラサキケンモン,,,,\"Acronicta subpurpurea Matsumura, 1926\",,,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9103/1/1%281%29_p1-17.pdf#page=3",
+          "https://nfi.org.za/lepidoptera/acronicta.htm",
+          "https://code.iczn.org/authorship/article-51-citation-of-names-of-authors/?frame=0"
+        ],
+        "original_pdf_sha256": "c131f6246380adab4d4690cf90a4df08dc99864451203e91e067605f8b1c21dc",
+        "summary": "Original Acronycta subpurpurea n.sp., p2. Acronycta unjustified emendation of Acronicta; ICZN Art. 51.3.1 excludes parentheses. Existing subgenus, species rank, year unchanged.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [
+          "Acronicta subpurpurea (Matsumura, 1926)"
+        ],
+        "metaSlug": "acronicta-subpurpurea"
+      }
+    },
+    {
+      "id": "species-5907",
+      "before": {
+        "insect_id": "species-5907",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Xyleninae",
+        "subfamily_jp": "キリガ亜科",
+        "tribe": "Dypterygiini",
+        "tribe_jp": "クロモクメヨトウ族",
+        "genus": "Trachea",
+        "subgenus": "",
+        "species": "punkikonis",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1927",
+        "japanese_name": "オオシロテンアオヨトウ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Trachea punkikonis Matsumura, 1927",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-5907",
+        "family": "Noctuidae",
+        "family_jp": "ヤガ科",
+        "subfamily": "Xyleninae",
+        "subfamily_jp": "キリガ亜科",
+        "tribe": "Dypterygiini",
+        "tribe_jp": "クロモクメヨトウ族",
+        "genus": "Trachea",
+        "subgenus": "",
+        "species": "punkikonis",
+        "subspecies": "",
+        "author": "Matsumura",
+        "year": "1929",
+        "japanese_name": "オオシロテンアオヨトウ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Trachea punkikonis Matsumura, 1929",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "beforeRaw": "species-5907,Noctuidae,ヤガ科,Xyleninae,キリガ亜科,Dypterygiini,クロモクメヨトウ族,Trachea,,punkikonis,,Matsumura,1927,オオシロテンアオヨトウ,,,,\"Trachea punkikonis Matsumura, 1927\",,,\r\n",
+      "afterRaw": "species-5907,Noctuidae,ヤガ科,Xyleninae,キリガ亜科,Dypterygiini,クロモクメヨトウ族,Trachea,,punkikonis,,Matsumura,1929,オオシロテンアオヨトウ,,,,\"Trachea punkikonis Matsumura, 1929\",,,\r\n",
+      "evidence": {
+        "primary_urls": [
+          "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9171/3%282-3%29_p114-119.pdf#page=4"
+        ],
+        "original_pdf_sha256": "e6a25635fae6d6d5dd0b57e43b13f3c5b2e63424ea1f4dd91054c9ea36d1a817",
+        "summary": "Original p116, issue wrapper p114 February 1929, repository March 1929; both 1929; no rank change.",
+        "direct_independent": true
+      },
+      "route": {
+        "names": [
+          "Trachea punkikonis Matsumura, 1927"
+        ],
+        "metaSlug": "trachea-punkikonis-matsumura-1927"
+      }
+    }
+  ],
+  "protected_sha256": {
+    "normalized_data/hostplants.csv": "30b3fa2d04690ffe2aebc2bf619964ebcadd2cc3b88a769741e6192498b286d3",
+    "public/hostplants.csv": "30b3fa2d04690ffe2aebc2bf619964ebcadd2cc3b88a769741e6192498b286d3",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831",
+    "src/utils/bibliographySupplement.js": "e399df17f45ba30356714b1e49a8716a83e431797e7d6d78a366f7fd812855f3"
+  },
+  "expected_old_route_status": "All prior live canonical routes and legacy scientific meta slugs preserved; source-only synonym names do not change accepted routes.",
+  "route_history": {
+    "src/utils/insectScientificName.js": {
+      "before_sha256": "4d345b2f63dc51209ae8183737d2928d755ea86c083ff2f67538468ae761de5f",
+      "after_sha256": "82fe39cbabcc2f32d5317d683a9294951b1fb9a75c4b8570f1355e6d72d73d89",
+      "insertion_after": "const previousTaxonRoutes = {\n",
+      "added_raw": "  // Original-source nomenclatural corrections: route history only, not biological synonyms.\n  'species-1393': { names: [\"Thiotricha pancratiastis (Meyrick, 1921)\"], metaSlug: \"thiotricha-pancratiastis\" },\n  'species-1535': { names: [\"Negodopsis shirakiana Matsumura, 1931\", \"Negodopsis shirakiana\"], metaSlug: \"negodopsis-shirakiana-matsumura-1931\" },\n  'species-5714': { names: [\"Acronicta jozana (Matsumura, 1926)\"], metaSlug: \"acronicta-jozana\" },\n  'species-5715': { names: [\"Acronicta omorii (Matsumura, 1926)\"], metaSlug: \"acronicta-omorii\" },\n  'species-5721': { names: [\"Acronicta subpurpurea (Matsumura, 1926)\"], metaSlug: \"acronicta-subpurpurea\" },\n  'species-5907': { names: [\"Trachea punkikonis Matsumura, 1927\"], metaSlug: \"trachea-punkikonis-matsumura-1927\" },\n"
+    }
+  },
+  "meta_pin_sha256": {
+    "before": "250c6ac83292bfe195f6a74903723851719fcdf65faad4b50f7e4a72e52058e9",
+    "after": "5ecf434ccb0544a225623300eb42bff457040b9825b01514f54bf7be454063ff",
+    "added": {
+      "species-1393": "thiotricha-pancratiastis",
+      "species-1535": "negodopsis-shirakiana-matsumura-1931",
+      "species-5714": "acronicta-jozana",
+      "species-5715": "acronicta-omorii",
+      "species-5721": "acronicta-subpurpurea",
+      "species-5907": "trachea-punkikonis-matsumura-1927"
+    }
+  }
+}

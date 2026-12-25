@@ -1,3 +1,4 @@
+import {projectElevenMothNomenclaturePriorCsv,elevenMothNomenclature} from './eleven-moth-nomenclature-successor.mjs';
 import {projectTamaderaHistoricRead} from './tamadera2025-21795-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -20,7 +21,8 @@ export function projectButterfly7PriorCsv(input){
 }
 export function projectButterfly7HistoricRead(path,input){
  if(!/(^|\/)insects\.csv$/.test(path))return projectTamaderaHistoricRead(path,input);
- const raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
+ let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
+ if(sha(raw)===elevenMothNomenclature.after_sha256)raw=projectElevenMothNomenclaturePriorCsv(raw);
  const out=sha(raw)===butterfly7.before_sha256?raw:projectButterfly7PriorCsv(raw);
  return Buffer.isBuffer(input)?Buffer.from(out):out;
 }

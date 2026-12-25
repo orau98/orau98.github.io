@@ -213,6 +213,13 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Original-source nomenclatural corrections: route history only, not biological synonyms.
+  'species-1393': { names: ["Thiotricha pancratiastis (Meyrick, 1921)"], metaSlug: "thiotricha-pancratiastis" },
+  'species-1535': { names: ["Negodopsis shirakiana Matsumura, 1931", "Negodopsis shirakiana"], metaSlug: "negodopsis-shirakiana-matsumura-1931" },
+  'species-5714': { names: ["Acronicta jozana (Matsumura, 1926)"], metaSlug: "acronicta-jozana" },
+  'species-5715': { names: ["Acronicta omorii (Matsumura, 1926)"], metaSlug: "acronicta-omorii" },
+  'species-5721': { names: ["Acronicta subpurpurea (Matsumura, 1926)"], metaSlug: "acronicta-subpurpurea" },
+  'species-5907': { names: ["Trachea punkikonis Matsumura, 1927"], metaSlug: "trachea-punkikonis-matsumura-1927" },
   // Original species spelling correction: technical historical routes, not biological synonyms.
   'species-2988': { names: ["Parapediasia teterella (Zincken, 1821)", "Parapediasia teterella"], metaSlug: "parapediasia-teterella" },
   // Original nomenclatural authorship/date corrections: technical historical routes, not biological synonyms.

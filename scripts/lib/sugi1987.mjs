@@ -156,7 +156,21 @@ export function checkSugi(write = false) {
       'species-5403': 'Catocala bella Butler, 1877',
       'species-5419': 'Catocala jonasii Butler, 1877',
     };
-    if (Object.hasOwn(approvedSuccessorNames, row.insect_id)) {
+    if (row.insect_id === 'species-5907') {
+      // The independently verified 1929 original description supersedes
+      // the sealed historical 1927 ledger spelling, and no other fields.
+      const exactRaw = fs.readFileSync(new URL('../../data/source_audits/eleven-moth-nomenclature-2026-12-25.json', import.meta.url));
+      assert.equal(sha(exactRaw), '719600c661707c63c77fa8d94b1120be89b4a5aebe7ca9348687e7aa94be51b8', 'Later nomenclature ledger changed');
+      const entries = JSON.parse(exactRaw).changes.filter(c => c.id === row.insect_id);
+      assert.equal(entries.length, 1);
+      const [entry] = entries;
+      const { __recordIndex: _index, ...actual } = insect;
+      assert.equal(row.source_id, 'p208-07');
+      assert.deepEqual(actual, entry.after, row.source_id);
+      assert.equal(entry.before.scientific_name, row.current_scientific_name, row.source_id);
+      assert.equal(entry.before.year, '1927');
+      assert.deepEqual({...entry.before, year:'1929', scientific_name:'Trachea punkikonis Matsumura, 1929'}, entry.after, row.source_id);
+    } else if (Object.hasOwn(approvedSuccessorNames, row.insect_id)) {
       const successorRaw = fs.readFileSync(new URL('../../data/source_audits/continuing-original-insects-2026-12-23.json', import.meta.url));
       assert.equal(sha(successorRaw), '6b60847db397dbd7e899e542ba29a7d33872bfbc73559271aa73658950331c53', 'Later nomenclature ledger changed');
       const successors = JSON.parse(successorRaw).changes.filter(c => c.id === row.insect_id);
