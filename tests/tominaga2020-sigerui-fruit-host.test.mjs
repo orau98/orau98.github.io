@@ -1,3 +1,4 @@
+import {projectSource7PriorRaw} from "./helpers/source7-production-successor.mjs";
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -11,7 +12,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const sha=s=>createHash('sha256').update(s).digest('hex');
 const rows=s=>toObjects(parseCsv(s)).map(({__recordIndex,...r})=>r);
 test('one source-confirmed fruit-feeding larva association is inserted with precise direct original citation, no old record rewritten',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.equal(raw,read('public/hostplants.csv'));assert.equal(sha(raw),current.after);
+ assert.equal(read('normalized_data/hostplants.csv'),read('public/hostplants.csv'));const raw=projectSource7PriorRaw(read('normalized_data/hostplants.csv'),'hostplants.csv');assert.equal(sha(raw),current.after);
  const all=rows(raw),prior=projectSigeruiPriorCsv(raw),old=rows(prior);assert.equal(old.length,current.count);assert.equal(all.length,old.length+1);assert.deepEqual(all,[...old,f.insert]);assert.equal(sha(prior),current.before);
  assert.throws(()=>projectSigeruiPriorCsv(prior));assert.equal(new Set(all.map(r=>r.record_id)).size,all.length);
  const parsed=parseCsv(raw),entry=toObjects(parsed).find(r=>r.record_id===f.insert.record_id);

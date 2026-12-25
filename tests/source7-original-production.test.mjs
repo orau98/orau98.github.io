@@ -1,3 +1,4 @@
+import {projectSource7PriorRaw} from "./helpers/source7-production-successor.mjs";
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -12,6 +13,8 @@ test('verified seven original-source records and unique source entries are retai
  for(const [p,records] of Object.entries(f.records)){
   const a=rows(p);assert.deepEqual(a.filter(x=>records.some(r=>r.record_id===x.record_id)),records);
   assert.equal(read('normalized_data/'+p),read('public/'+p));
+  const live=read('normalized_data/'+p);const prior=projectSource7PriorRaw(live,p,{strict:true});assert.throws(()=>projectSource7PriorRaw(prior,p,{strict:true}));
+  for(const record of records)assert.throws(()=>projectSource7PriorRaw(live.replace(record.record_id,record.record_id+'-tamper'),p,{strict:true}));
  }
  assert.equal(f.records['hostplants.csv'].length,6);assert.equal(f.records['general_notes.csv'].length,1);
  for(const k of f.bib_keys)assert.equal(additionalBibliography.filter(v=>v.key===k).length,1,k);
