@@ -26,7 +26,10 @@ export const PAGES = [
   { name: 'ユキヤナギアブラムシの関係図', path: '/aphid/' + E('ユキヤナギアブラムシ') + '/', waitFor: '食草ネットワーク', network: { section: '#food-web', neighbor: 'ホトケノザ' } },
   { name: '訪花だけの昆虫（ホソオビヒゲナガ）', path: '/moth/' + E('ホソオビヒゲナガ') + '/', waitFor: '食草・食樹 / 訪花', network: { section: '#food-web', neighbor: 'ハナウド' }, unpictured: true },
   { name: '植物の記録がない昆虫（コナラキバガ）', path: '/moth/' + E('コナラキバガ') + '/', waitFor: '食草情報なし', unpictured: true, noNetwork: true },
-  { name: '昆虫の記録がない植物（ドクダミ）', path: '/plant/' + E('ドクダミ') + '/', waitFor: '関連する昆虫', unpictured: true, noNetwork: true },
+  // ドクダミは原典で食草が確認されたため、空の植物の検証対象を実データのミカワスブタへ移す。
+  { name: '昆虫の記録がない植物（ミカワスブタ）', path: '/plant/' + E('ミカワスブタ') + '/', waitFor: '関連する昆虫', unpictured: true, noNetwork: true },
+  { name: '原典で新規食草が確認された植物（ドクダミ）', path: '/plant/' + E('ドクダミ') + '/', waitFor: '食草・寄主として利用する昆虫', network: { section: '#plant-network', neighbor: 'オオアトキハマキ' }, unpictured: true },
+  { name: '原典で新規食草が確認された植物（チゴユリ）', path: '/plant/' + E('チゴユリ') + '/', waitFor: '食草・寄主として利用する昆虫', network: { section: '#plant-network', neighbor: 'オオアトキハマキ' }, unpictured: true },
   { name: 'トップ（昆虫一覧）', path: '/', waitFor: '件が見つかりました', expectCards: true, seo: true },
   { name: '植物一覧', path: '/?tab=plants', waitFor: '件が見つかりました' },
   { name: '昆虫一覧ページ（/moth/）', path: '/moth/', waitFor: '件が見つかりました', seo: true, noContents: true },
