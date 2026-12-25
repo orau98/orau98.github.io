@@ -1,3 +1,4 @@
+import {projectSeventhPriorRaw} from './seventh-six-source-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,7 +7,7 @@ const fixtureBytes=fs.readFileSync(new URL('../../data/source_audits/eleven-moth
 assert.equal(sha(fixtureBytes),'719600c661707c63c77fa8d94b1120be89b4a5aebe7ca9348687e7aa94be51b8');
 export const elevenMothNomenclature=JSON.parse(fixtureBytes);
 export function projectElevenMothNomenclaturePriorCsv(input) {
- const f=elevenMothNomenclature,raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
+ const f=elevenMothNomenclature,raw=projectSeventhPriorRaw(input,'insects').toString('utf8');
  assert.equal(sha(raw),f.after_sha256,'entire current eleven-name insect CSV');
  assert.equal(f.changes.length,11);
  let out=raw;

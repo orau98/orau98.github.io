@@ -1,3 +1,4 @@
+import {projectSeventhHistoricRead} from './helpers/seventh-six-source-successor.mjs';
 import {projectThirdTenPriorRaw,projectThirdTenPriorBib} from './helpers/third-ten-hosts-primary-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {buildHostPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLiteBuilders.mjs';
 import {nextTenHosts as f,projectNextTenPriorRaw,projectNextTenPriorHostRows,projectNextTenPriorBib} from './helpers/next-ten-hosts-primary-successor.mjs';
-const read=p=>{const raw=fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const read=p=>{const raw=projectSeventhHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
  if(['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p))return projectThirdTenPriorRaw(raw);
  if(p==='src/utils/bibliographySupplement.js')return projectThirdTenPriorBib(raw);
  return raw;

@@ -1,3 +1,4 @@
+import {projectSeventhHistoricRead,projectSeventhPriorRaw} from './seventh-six-source-successor.mjs';
 import {projectElevenMothNomenclaturePriorCsv,elevenMothNomenclature} from './eleven-moth-nomenclature-successor.mjs';
 import {projectTamaderaHistoricRead} from './tamadera2025-21795-successor.mjs';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ assert.equal(sha(bytes),'e4e21031ecd32d737cd3cbb079832dcd7ac35d555b82dda9c010fc6
 export const butterfly7=JSON.parse(bytes);
 // Reverse only the exact, independently verified seven-row suffix for historic regression tests.
 export function projectButterfly7PriorCsv(input){
- const f=butterfly7,raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
+ const f=butterfly7,raw=projectSeventhPriorRaw(input,'insects').toString('utf8');
  assert.equal(sha(raw),f.after_sha256,'entire current insect CSV');
  assert.equal(f.changes.length,7);
  assert.equal(f.added_suffix,f.changes.map(z=>z.afterRaw).join(''));
@@ -20,6 +21,7 @@ export function projectButterfly7PriorCsv(input){
  return out;
 }
 export function projectButterfly7HistoricRead(path,input){
+ input=projectSeventhHistoricRead(path,input);
  if(!/(^|\/)insects\.csv$/.test(path))return projectTamaderaHistoricRead(path,input);
  let raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
  if(sha(raw)===elevenMothNomenclature.after_sha256)raw=projectElevenMothNomenclaturePriorCsv(raw);
