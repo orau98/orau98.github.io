@@ -1,7 +1,7 @@
 {
   "base_commit": "5660f92b9402cc0ed2e31c032006a2e2032c04c7",
   "before_sha256": "135f12578fef12dcca1f93f10781f7a898327ecfe783b5408972c78403c1f070",
-  "after_sha256": "6f56492fdb6b286e7f7a853ad49fc9cd2f413d1d522d93ee9c3e5bf6887560ab",
+  "after_sha256": "9aa6ef6d159d7a74666eb97977f35deaebad5af56943079e3d0e180800d6241f",
   "row_count": 22130,
   "changes": [
     {
@@ -28,16 +28,17 @@
         "plant_part": "",
         "life_stage": "",
         "reference": "kingsolver-2004-bruchidae-vol1 p. 81",
-        "notes": "Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している。個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない。"
+        "notes": "Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している / 個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない"
       },
-      "after_sha256": "43c3775accc783330ef65fcbdbf888d48141f3c50281407fd7d7d87b2448261b",
+      "after_sha256": "d65405ee5cf31c6c7fe6a2dbedc1814edcb91c8b21f9413a86aba74d7442111f",
       "exact_fields": [
         "reference",
         "notes"
       ],
       "line_index": 21468,
       "original_text": "host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,原表の和名はアズキゾウムシ\r\n",
-      "corrected_text": "host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,kingsolver-2004-bruchidae-vol1 p. 81,Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している。個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない。\r\n"
+      "corrected_text": "host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,kingsolver-2004-bruchidae-vol1 p. 81,Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している / 個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない\r\n",
+      "source_review_postimage_sha256": "43c3775accc783330ef65fcbdbf888d48141f3c50281407fd7d7d87b2448261b"
     },
     {
       "table": "hostplants",
@@ -63,9 +64,9 @@
         "plant_part": "種子",
         "life_stage": "幼虫",
         "reference": "utida-1970-callosobruchus p. 72",
-        "notes": "原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育。30°C・相対湿度60–70%の条件で成虫の羽化等を調査。"
+        "notes": "原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育 / 30°C・相対湿度60–70%の条件で成虫の羽化等を調査"
       },
-      "after_sha": "f149829a9f8f7645f5df78b41e9ad944c6a693f7ce46520f938ac3203369998d",
+      "after_sha": "22d86b302320698b3f285d3f748e5fee4c1dc38b6ccfe03d1f667658a5295e39",
       "exact_fields": [
         "observation_type",
         "plant_part",
@@ -92,10 +93,11 @@
       "protected": "H006855 independent handbook broad アズキ類 row, preserve unchanged. No relation deletion; citation replacement only with documented role enrichment.",
       "audit_note": "旧引用の渡辺（1986）第1表には本種のアズキ記載なし。",
       "before_sha256": "6fe5b3d034861d54b8a98b04a56d8b344b52adb972c9a298bb0b445fd1dc44b8",
-      "after_sha256": "f149829a9f8f7645f5df78b41e9ad944c6a693f7ce46520f938ac3203369998d",
+      "after_sha256": "22d86b302320698b3f285d3f748e5fee4c1dc38b6ccfe03d1f667658a5295e39",
       "line_index": 21469,
       "original_text": "host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載\r\n",
-      "corrected_text": "host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,飼育,種子,幼虫,utida-1970-callosobruchus p. 72,原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育。30°C・相対湿度60–70%の条件で成虫の羽化等を調査。\r\n"
+      "corrected_text": "host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,飼育,種子,幼虫,utida-1970-callosobruchus p. 72,原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育 / 30°C・相対湿度60–70%の条件で成虫の羽化等を調査\r\n",
+      "source_review_postimage_sha256": "f149829a9f8f7645f5df78b41e9ad944c6a693f7ce46520f938ac3203369998d"
     },
     {
       "table": "hostplants",
@@ -121,16 +123,17 @@
         "plant_part": "",
         "life_stage": "幼虫",
         "reference": "iwata-1991-acelytolepis pp. 8–9",
-        "notes": "宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した。原報の植物名は「オウトウ」（記録例1件）。YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない。"
+        "notes": "宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した / 原報の植物名は「オウトウ」（記録例1件） / YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない"
       },
-      "after_sha256": "ab46944f4ee5ac75f8318aa07373eee1babae16be9805abf21788f8230955661",
+      "after_sha256": "e731f03233a7985362e1dec2f10ead640cceb215d525f694225d7e335b138d34",
       "exact_fields": [
         "notes",
         "reference"
       ],
       "line_index": 20996,
       "original_text": "host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した / 植物名は原報の表記\r\n",
-      "corrected_text": "host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis pp. 8–9,宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した。原報の植物名は「オウトウ」（記録例1件）。YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない。\r\n"
+      "corrected_text": "host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis pp. 8–9,宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した / 原報の植物名は「オウトウ」（記録例1件） / YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない\r\n",
+      "source_review_postimage_sha256": "ab46944f4ee5ac75f8318aa07373eee1babae16be9805abf21788f8230955661"
     }
   ],
   "sources": {
@@ -269,5 +272,6 @@
     "host-watanabe-1986-seed-beetles-h369-soramame": "https://www.ars.usda.gov/is/np/Bruchidae/BruchidaeVol1.pdf#page=97",
     "host-watanabe-1986-seed-beetles-h370-azuki": "https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2",
     "host-literature-20261201-079": "https://www.miyakon.com/books/tatehamo/tatemo27.pdf#page=10"
-  }
+  },
+  "public_notes_format": "Existing site convention: separate source-grounded observations with space-slash-space; no content removed or changed."
 }

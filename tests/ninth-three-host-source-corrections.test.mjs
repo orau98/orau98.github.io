@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getReferenceMeta,getSourceLink} from '../src/utils/sourceLinks.js';
+import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
 import {projectNinthPriorRaw,projectNinthPriorBibliography,ninth,shaNinth} from './helpers/ninth-three-host-successor.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=raw=>toObjects(parseCsv(raw)).map(({__recordIndex,...r})=>r);
@@ -19,6 +20,7 @@ test('three corrected provenance rows preserve exact insect–plant associations
   assert.deepEqual(b.get(c.id),c.before);assert.equal(shaNinth(canon(c.before)),c.before_sha256);assert.deepEqual(a.get(c.id),c.after);assert.equal(shaNinth(canon(c.after)),c.after_sha256);
   assert.deepEqual(Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]).sort(),[...c.exact_fields].sort());
   for(const k of ['record_id','insect_id','plant_name','plant_family'])assert.equal(c.after[k],c.before[k]);
+  assert.equal(getHostPlantNoteCleanup(c.after.notes).note,c.after.notes);
   assert.equal(getSourceLink(c.after.reference),ninth.resolved_urls[c.id]);assert.equal(getReferenceMeta(c.after.reference).key,c.after.reference);
   assert.throws(()=>projectNinthPriorRaw(current.replace(c.corrected_text,c.original_text),'hostplants',{strict:true}));
  }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 export const shaNinth=x=>createHash('sha256').update(x).digest('hex');
 const bytes=fs.readFileSync(new URL('../../data/source_audits/ninth-three-host-source-corrections-2026-12-26.json',import.meta.url));
-assert.equal(shaNinth(bytes),'7906f4fb14b1370b50220c7239412051cbebe86be2fa3f79dc4c65e51c697445');
+assert.equal(shaNinth(bytes),'a80dca3d52595dc7b562846eec5ca04aab44ca978c33bf371f72b6957802a8c1');
 export const ninth=JSON.parse(bytes);
 export function projectNinthPriorRaw(input,table,{strict=false}={}){
  if(table!=='hostplants')return input;

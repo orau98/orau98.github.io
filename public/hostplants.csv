@@ -20994,7 +20994,7 @@ host-literature-20261201-075,species-4766,蘚類,,野外（国内）,,幼虫,yag
 host-literature-20261201-076,species-1032,ナチシダ,イノモトソウ科,野外（国内）,胞子,幼虫,hamaguchi-yagi-2024-calicotis,福岡県嘉麻市でナチシダ（Pteris wallichiana）の胞子を食べる幼虫を2024年10月に採集し、11月に成虫の羽化を確認
 host-literature-20261201-077,species-20273,イスノキ,マンサク科,野外（国内）,,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した
 host-literature-20261201-078,species-20273,ソメイヨシノ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した
-host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis pp. 8–9,宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した。原報の植物名は「オウトウ」（記録例1件）。YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない。
+host-literature-20261201-079,species-20273,セイヨウミザクラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis pp. 8–9,宮崎県内で著者が幼虫を採集し、蛹化・羽化可能であることを確認した / 原報の植物名は「オウトウ」（記録例1件） / YListではセイヨウミザクラの別名とされるが、原報は学名・品種を明記していない
 host-literature-20261201-080,species-20273,ノイバラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した
 host-literature-20261201-081,species-20273,テリハノイバラ,バラ科,野外（国内）,,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した
 host-literature-20261201-082,species-20273,セイヨウバラ,バラ科,野外（国内）,若葉・花蕾,幼虫,iwata-1991-acelytolepis,宮崎県内で著者が幼虫を採集し、この植物で蛹化・羽化できることを確認した / 植物名は原報の表記
@@ -21466,8 +21466,8 @@ host-watanabe-1986-seed-beetles-h375-jaketsuibara,species-H375,ジャケツイ�
 host-watanabe-1986-seed-beetles-h377-endo,species-H377,エンドウ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
 host-watanabe-1986-seed-beetles-h378-soramame,species-H378,ソラマメ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
 host-watanabe-1986-seed-beetles-h369-azuki,species-H369,アズキ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,原表の和名はアズキゾウムシ
-host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,kingsolver-2004-bruchidae-vol1 p. 81,Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している。個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない。
-host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,飼育,種子,幼虫,utida-1970-callosobruchus p. 72,原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育。30°C・相対湿度60–70%の条件で成虫の羽化等を調査。
+host-watanabe-1986-seed-beetles-h369-soramame,species-H369,ソラマメ,マメ科,文献,,,kingsolver-2004-bruchidae-vol1 p. 81,Kingsolver（2004）は旧世界・新世界の寄主植物一覧にソラマメ（Vicia faba）を掲載している / 個別の記録地、発育段階、摂食部位、観察条件はこの一覧では特定されていない
+host-watanabe-1986-seed-beetles-h370-azuki,species-H370,アズキ,マメ科,飼育,種子,幼虫,utida-1970-callosobruchus p. 72,原報では1946年からの実験室系統を使用し、幼虫を大納言アズキ（水分11–12%）で飼育 / 30°C・相対湿度60–70%の条件で成虫の羽化等を調査
 host-watanabe-1986-seed-beetles-h359-ingenmame,species-H359,インゲンマメ,マメ科,文献,,,watanabe-1986-seed-beetles p. 2,第1表に寄主として掲載
 host-inoue-shinkaji-1989-seasonal-h032-murasakihashidoi,species-H032,ムラサキハシドイ,モクセイ科,野外（国内）,葉,幼虫,inoue-shinkaji-1989-seasonal p. 221,野外で少数の幼虫が終齢まで発育
 host-inoue-shinkaji-1989-seasonal-h032-hashidoi,species-H032,ハシドイ,モクセイ科,野外（国内）,葉,幼虫,inoue-shinkaji-1989-seasonal p. 221,野外で少数の幼虫が終齢まで発育
