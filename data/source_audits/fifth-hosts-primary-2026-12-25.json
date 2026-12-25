@@ -1,0 +1,792 @@
+{
+  "scope": "原著実画像の直接証拠に限定、現行正本と重複照合する追加候補。",
+  "sources": [
+    {
+      "key": "yamanaka-2008-assara",
+      "type": "article",
+      "title": "A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2008",
+      "journal": "Tinea",
+      "pages": "170–172",
+      "url": "https://publ.moth.jp/tinea/tinea20-3.pdf",
+      "pageLinks": {
+        "pp. 170–172": "https://publ.moth.jp/tinea/tinea20-3.pdf#page=38"
+      },
+      "evidence_sha256": "5724491891c85d4d4b97e98cdaad226995bc97c6d59ca5678b8174c833dcf160",
+      "volume": "20",
+      "issue": "3"
+    },
+    {
+      "key": "mie-1999-futamon",
+      "type": "article",
+      "title": "病害虫発生予察特殊報第２号",
+      "authors": [
+        "三重県病害虫防除所"
+      ],
+      "year": "1999",
+      "journal": "病害虫発生予察特殊報",
+      "pages": "1",
+      "url": "https://www.pref.mie.lg.jp/common/content/000393208.pdf",
+      "pageLinks": {
+        "p. 1": "https://www.pref.mie.lg.jp/common/content/000393208.pdf#page=1"
+      },
+      "evidence_sha256": "d7d0fea097d55e6c5102993cfec37685ac3933877e00b99891d1c92a812b0715",
+      "issue": "2"
+    },
+    {
+      "key": "kanagawa-2006-futamon",
+      "type": "article",
+      "title": "平成18年度 病害虫発生予察特殊報（第1号）",
+      "authors": [
+        "神奈川県病害虫防除所"
+      ],
+      "year": "2006",
+      "journal": "病害虫発生予察特殊報",
+      "pages": "1–2",
+      "url": "https://www.pref.kanagawa.jp/documents/8687/t18-1.pdf",
+      "pageLinks": {
+        "pp. 1–2": "https://www.pref.kanagawa.jp/documents/8687/t18-1.pdf#page=1"
+      },
+      "evidence_sha256": "4d338a17cd3c56219c6388e8b184629f8127b50c4c80e7082c63e1b982b2b1de",
+      "issue": "1"
+    },
+    {
+      "key": "arai-inoue-2019-kaki",
+      "type": "article",
+      "title": "ジアミド剤散布による2 種カキ害虫フタモンマダラメイガおよびカキノヘタムシガの同時防除",
+      "authors": [
+        "新井朋徳",
+        "井上広光"
+      ],
+      "year": "2019",
+      "journal": "農研機構研究報告",
+      "pages": "11–20",
+      "url": "https://www.jstage.jst.go.jp/article/naroj/2019/2/2019_11/_pdf/-char/en",
+      "pageLinks": {
+        "p. 13": "https://www.jstage.jst.go.jp/article/naroj/2019/2/2019_11/_pdf/-char/en#page=3"
+      },
+      "evidence_sha256": "ae57d12d0bae7170a65a81a5e1652f885a6f3731ccd6009ce677a278d77c7657",
+      "issue": "2",
+      "doi": "10.34503/naroj.2019.2_11"
+    },
+    {
+      "key": "yamanaka-2004-phycitinae",
+      "type": "article",
+      "title": "Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)",
+      "authors": [
+        "Hiroshi Yamanaka"
+      ],
+      "year": "2004",
+      "journal": "Tinea",
+      "pages": "184–191",
+      "url": "https://publ.moth.jp/tinea/tinea18-3.pdf",
+      "pageLinks": {
+        "p. 188": "https://publ.moth.jp/tinea/tinea18-3.pdf#page=30"
+      },
+      "evidence_sha256": "1e04848ca228308f6ff0e88d390773c7d317283f79822746e9914882b20b7f60",
+      "volume": "18",
+      "issue": "3"
+    },
+    {
+      "key": "naito-1961-etiella",
+      "type": "article",
+      "title": "関東地方におけるシロイチモジマダラメイガの生態と被害",
+      "authors": [
+        "内藤篤"
+      ],
+      "year": "1961",
+      "journal": "日本応用動物昆虫学会誌",
+      "pages": "1–7",
+      "url": "https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf",
+      "pageLinks": {
+        "pp. 1, 4–6": "https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf#page=1",
+        "pp. 4–6": "https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf#page=4"
+      },
+      "evidence_sha256": "1aaf3500219f7fee2a57de33937d554c6bfcafde98f27982f83b0af04970fadb",
+      "volume": "5",
+      "issue": "1",
+      "doi": "10.1303/jjaez.5.1"
+    },
+    {
+      "key": "hattori-et-al-2001-etiella",
+      "type": "article",
+      "title": "Comparison of the Characteristics and Sex Pheromone of Etiella behrii (Zeller), a Newly Identified Pod Borer of Soybean in Indonesia, with E. zinckenella (Treit.)",
+      "authors": [
+        "Makoto Hattori",
+        "Sadao Wakamura",
+        "Kazunori Igita",
+        "Koji Yasuda",
+        "Tridjaka"
+      ],
+      "year": "2001",
+      "journal": "JARQ",
+      "pages": "19–24",
+      "url": "https://www.jstage.jst.go.jp/article/jarq/35/1/35_19/_pdf",
+      "pageLinks": {
+        "pp. 19–20": "https://www.jstage.jst.go.jp/article/jarq/35/1/35_19/_pdf#page=1"
+      },
+      "evidence_sha256": "63d91c520a0db2ee700806937f57ca1681f1e775b313ef91ab60b53ec90dc483",
+      "volume": "35",
+      "issue": "1",
+      "doi": "10.6090/jarq.35.19"
+    },
+    {
+      "key": "hara-2012-karamatsu",
+      "type": "article",
+      "title": "カラマツマダラメイガの被害が北海道で発生",
+      "authors": [
+        "原秀穂"
+      ],
+      "year": "2012",
+      "journal": "光珠内季報",
+      "pages": "1–2",
+      "url": "https://www.hro.or.jp/upload/4187/kiho166-1.pdf",
+      "pageLinks": {
+        "p. 1": "https://www.hro.or.jp/upload/4187/kiho166-1.pdf#page=1"
+      },
+      "evidence_sha256": "8c38911ef8bac5739075fc2d853798e4bcd3cc9854923e1b2f200add35340314",
+      "issue": "166"
+    },
+    {
+      "key": "ezaki-2023-kuromatsu",
+      "type": "article",
+      "title": "抵抗性クロマツ採種園において球果を加害するマエジロクロマダラメイガの出現",
+      "authors": [
+        "江崎功二郎"
+      ],
+      "year": "2023",
+      "journal": "石川県林試研報",
+      "pages": "31–32",
+      "url": "https://www.pref.ishikawa.lg.jp/ringyo/publish/kenkyuuhoukoku/documents/54-7_shortcommunications.pdf",
+      "pageLinks": {
+        "p. 31": "https://www.pref.ishikawa.lg.jp/ringyo/publish/kenkyuuhoukoku/documents/54-7_shortcommunications.pdf#page=1"
+      },
+      "evidence_sha256": "626cf793ab2381369f1316bbdec0f6ad959509ea6fa7529b5a464ee2c1d6febd",
+      "volume": "54"
+    },
+    {
+      "key": "yoshiyasu-2023-yaeyama",
+      "type": "article",
+      "title": "冬の八重山で活動する5種の蛾の幼虫およびマドガ科に寄生するヤドリバエ",
+      "authors": [
+        "吉安裕"
+      ],
+      "year": "2023",
+      "journal": "やどりが",
+      "pages": "2–10",
+      "url": "https://www.jstage.jst.go.jp/article/yadoriga/2023/277/2023_2/_pdf/-char/ja",
+      "pageLinks": {
+        "p. 6": "https://www.jstage.jst.go.jp/article/yadoriga/2023/277/2023_2/_pdf/-char/ja#page=5"
+      },
+      "evidence_sha256": "75008594bfd8e5a81c2b134102c42807c6647997ff23170e998836f8957d1992",
+      "issue": "277",
+      "doi": "10.18984/yadoriga.2023.277_2"
+    },
+    {
+      "key": "yen-mu-jean-1995-epicopeiidae",
+      "type": "article",
+      "title": "The life histories and biology of Epicopeiidae of Taiwan",
+      "authors": [
+        "Shen-Horn Yen",
+        "Jia-Horn Mu",
+        "Jia-Lurng Jean"
+      ],
+      "year": "1995",
+      "journal": "蝶と蛾",
+      "pages": "175–184",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/46/4/46_KJ00006419572/_pdf/-char/en",
+      "pageLinks": {
+        "p. 175": "https://www.jstage.jst.go.jp/article/lepid/46/4/46_KJ00006419572/_pdf/-char/en#page=1"
+      },
+      "evidence_sha256": "4fcba2c56fa9e1645530526514407196af6247b13fdbd5137c74ba8600852381",
+      "volume": "46",
+      "issue": "4",
+      "doi": "10.18984/lepid.46.4_175"
+    },
+    {
+      "key": "sun-chen-2016-sophora",
+      "type": "article",
+      "title": "苦参野螟的形态特征和生物学特性",
+      "authors": [
+        "孙艳梅",
+        "陈殿元"
+      ],
+      "year": "2016",
+      "journal": "植物保护",
+      "pages": "210–213",
+      "url": "https://zwbh.ijournals.cn/zwbh/article/pdf/20160537",
+      "pageLinks": {
+        "p. 212": "https://zwbh.ijournals.cn/zwbh/article/pdf/20160537#page=3"
+      },
+      "evidence_sha256": "3ed6e6e1dcb82aaa34397deeb459fa8269eff31ef3de18ac71f90468ba9906d0",
+      "volume": "42",
+      "issue": "5"
+    },
+    {
+      "key": "yamanaka-2001-phycitinae",
+      "type": "article",
+      "title": "マダラメイガ亜科（メイガ科）の3日本未記録種と2既知種について",
+      "authors": [
+        "山中浩"
+      ],
+      "year": "2001",
+      "journal": "蛾類通信",
+      "pages": "275–282",
+      "url": "https://publ.moth.jp/tsushin/201-250/jhj215.pdf",
+      "pageLinks": {
+        "p. 279": "https://publ.moth.jp/tsushin/201-250/jhj215.pdf#page=7"
+      },
+      "evidence_sha256": "5b02b5586d121b94aa2685f252f5dfd4c54b26644915822fd7bcaeb814ee637d",
+      "issue": "215"
+    },
+    {
+      "key": "hattori-1969-sujimeiga",
+      "type": "article",
+      "title": "スジメイガの寄主植物",
+      "authors": [
+        "服部伊楚子"
+      ],
+      "year": "1969",
+      "journal": "日本応用動物昆虫学会誌",
+      "pages": "93–94",
+      "url": "https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf",
+      "pageLinks": {
+        "p. 93": "https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf#page=1"
+      },
+      "evidence_sha256": "9a26d623bb31db4d9858ccd71184adfef311abe1f5be033c352d825ae997e447",
+      "volume": "13",
+      "issue": "2",
+      "doi": "10.1303/jjaez.13.93"
+    },
+    {
+      "key": "uesumi-1972-sujimeiga",
+      "type": "article",
+      "title": "スジメイガの生態に関する二,三の知見",
+      "authors": [
+        "上住泰"
+      ],
+      "year": "1972",
+      "journal": "日本応用動物昆虫学会誌",
+      "pages": "53–55",
+      "url": "https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf",
+      "pageLinks": {
+        "p. 53": "https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf#page=1"
+      },
+      "evidence_sha256": "f3a368cde612a4456240c8c49a44c0ad6f781e0610c70cc9a38696ffec0f7926",
+      "volume": "16",
+      "issue": "1",
+      "doi": "10.1303/jjaez.16.53"
+    },
+    {
+      "key": "yamanaka-2003-okinawa-phycitinae",
+      "type": "article",
+      "title": "沖縄本島で発見された日本未記録のマダラメイガ",
+      "authors": [
+        "山中浩"
+      ],
+      "year": "2003",
+      "journal": "蛾類通信",
+      "pages": "461–463",
+      "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf",
+      "pageLinks": {
+        "p. 461": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"
+      },
+      "evidence_sha256": "6e10d094b691d31c763c1e208df170129faeb431af3e78c2b12dc53e4b925fdd",
+      "issue": "224"
+    }
+  ],
+  "initial_parent": "5d44f006",
+  "before_sha256": "c1b2e5079837d37f45bdf3ae5c419a7b54e338bb2856ee39f1dd53ea58045074",
+  "after_sha256": "a7a6f9cf6396448e2be788dbd0cc5d20060334ac493e3ffdd4a9674c64b5dd30",
+  "before_count": 22137,
+  "after_count": 22154,
+  "records": [
+    {
+      "record_id": "hostplant-primary-2839-fukugi",
+      "insect_id": "species-2839",
+      "plant_name": "フクギ",
+      "plant_family": "フクギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "yamanaka-2008-assara pp. 170–172",
+      "notes": "沖縄で村瀬ますみが採集した落下果実を摂食する幼虫を飼育し、羽化成虫を新種記載に使用 / 原報の植物名 Garcinia subelliptica"
+    },
+    {
+      "record_id": "hostplant-primary-2841-nashi",
+      "insect_id": "species-2841",
+      "plant_name": "ナシ",
+      "plant_family": "バラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "材・枝",
+      "life_stage": "幼虫",
+      "reference": "mie-1999-futamon p. 1; kanagawa-2006-futamon pp. 1–2",
+      "notes": "三重県久居市のナシ幸水（1999年4月）で樹皮下の形成層の食害・虫糞と幼虫を確認 / 神奈川県のナシ園でも2006年3月8日に幼虫・蛹を採集し飼育羽化で同定 / 果実食の記録ではない"
+    },
+    {
+      "record_id": "hostplant-primary-2841-kakinoki",
+      "insect_id": "species-2841",
+      "plant_name": "カキノキ",
+      "plant_family": "カキノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "材・枝",
+      "life_stage": "幼虫",
+      "reference": "arai-inoue-2019-kaki p. 13",
+      "notes": "カキ園の富有・早秋の幹・枝で食害および虫糞を確認し、採集幼虫を人工飼料で飼育して羽化成虫を同定 / 同論文の果実害虫カキノヘタムシガとは区別"
+    },
+    {
+      "record_id": "hostplant-primary-2821-haritsurumasaki",
+      "insect_id": "species-2821",
+      "plant_name": "ハリツルマサキ",
+      "plant_family": "ニシキギ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yamanaka-2004-phycitinae p. 188",
+      "notes": "原報 Maytenus diversifolia の葉を摂食した幼虫を飼育、羽化成虫を確認 / 原報の植物名は現行 Gymnosporia diversifolia に対応 / 詳細な野外採集条件は未記載"
+    },
+    {
+      "record_id": "hostplant-primary-2779-daizu",
+      "insect_id": "species-2779",
+      "plant_name": "ダイズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "naito-1961-etiella pp. 1, 4–6",
+      "notes": "1955～1959年の関東地方の調査において栽培ダイズで卵・幼虫と莢被害を記録 / 継代飼育でも幼虫の莢への食入を確認"
+    },
+    {
+      "record_id": "hostplant-primary-2779-endou",
+      "insect_id": "species-2779",
+      "plant_name": "エンドウ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "naito-1961-etiella pp. 4–6",
+      "notes": "1955～1959年の関東地方の調査で栽培エンドウの莢被害、第1世代幼虫の採集、飼育羽化を記録"
+    },
+    {
+      "record_id": "hostplant-primary-2781-daizu",
+      "insect_id": "species-2781",
+      "plant_name": "ダイズ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "hattori-et-al-2001-etiella pp. 19–20",
+      "notes": "インドネシア東ジャワのMalang・Mojosariで1997～1998年に栽培ダイズの莢から幼虫を採集して種を鑑別 / 国内の記録ではない"
+    },
+    {
+      "record_id": "hostplant-primary-2823-karamatsu",
+      "insect_id": "species-2823",
+      "plant_name": "カラマツ",
+      "plant_family": "マツ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "hara-2012-karamatsu p. 1",
+      "notes": "北海道芽室・帯広で2010年秋に針葉の被害と集団の幼虫を確認 / 飼育羽化した成虫を吉安裕が同定"
+    },
+    {
+      "record_id": "hostplant-primary-2832-kuromatsu",
+      "insect_id": "species-2832",
+      "plant_name": "クロマツ",
+      "plant_family": "マツ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "球果",
+      "life_stage": "幼虫",
+      "reference": "ezaki-2023-kuromatsu p. 31",
+      "notes": "石川県志賀町採種園の2020年10～11月の被害球果から、2021年6月6日～7月21日に本種成虫62個体と別種2個体が羽化 / 球果の被害率全体を本種単独に帰属させない"
+    },
+    {
+      "record_id": "hostplant-primary-3375-kuroyona",
+      "insect_id": "species-3375",
+      "plant_name": "クロヨナ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yoshiyasu-2023-yaeyama p. 6",
+      "notes": "2023年1月11日西表島で葉2～3枚を糸で綴り摂食する集団の幼虫を確認し、飼育により2月8・10・16日に成虫3個体が羽化"
+    },
+    {
+      "record_id": "hostplant-primary-3508-akinire",
+      "insect_id": "species-3508",
+      "plant_name": "アキニレ",
+      "plant_family": "ニレ科",
+      "observation_type": "飼育",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yen-mu-jean-1995-epicopeiidae p. 175",
+      "notes": "台湾で1992年5月に野外の卵・幼虫を採集し、アキニレ葉で飼育 / 野外での発見と飼育摂食を区別し、対馬など日本での利用は確認されていない"
+    },
+    {
+      "record_id": "hostplant-primary-3406-kurara",
+      "insect_id": "species-3406",
+      "plant_name": "クララ",
+      "plant_family": "マメ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "sun-chen-2016-sophora p. 212",
+      "notes": "中国吉林の薬用植物園で2011年にクララの被害を確認し、室内で幼虫の葉裏・葉肉および成長後の葉縁摂食を観察 / 国内記録ではない"
+    },
+    {
+      "record_id": "hostplant-primary-2747-tobera",
+      "insect_id": "species-2747",
+      "plant_name": "トベラ",
+      "plant_family": "トベラ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "果実",
+      "life_stage": "幼虫",
+      "reference": "yamanaka-2001-phycitinae p. 279",
+      "notes": "和歌山県日高郡南部町西岩代で村瀬ますみがトベラ果実に食入する幼虫を採集し、1999年10月18日に雌成虫1個体が羽化 / 果実内部の利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-primary-2923-yoshi",
+      "insect_id": "species-2923",
+      "plant_name": "ヨシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "茎",
+      "life_stage": "幼虫",
+      "reference": "hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53",
+      "notes": "1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない"
+    },
+    {
+      "record_id": "hostplant-primary-2923-susuki",
+      "insect_id": "species-2923",
+      "plant_name": "ススキ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "茎",
+      "life_stage": "幼虫",
+      "reference": "hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53",
+      "notes": "1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない"
+    },
+    {
+      "record_id": "hostplant-primary-2923-ogi",
+      "insect_id": "species-2923",
+      "plant_name": "オギ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "茎",
+      "life_stage": "幼虫",
+      "reference": "hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53",
+      "notes": "1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない"
+    },
+    {
+      "record_id": "hostplant-primary-2770-haritsurumasaki",
+      "insect_id": "species-2770",
+      "plant_name": "ハリツルマサキ",
+      "plant_family": "ニシキギ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yamanaka-2003-okinawa-phycitinae p. 461",
+      "notes": "沖縄県島尻郡東風平町で富永智がハリツルマサキ Maytenus diversifolia の葉を摂食中の幼虫を採集し飼育、2002年5月28日～8月30日に成虫12個体（雄7・雌5）が羽化 / 現行の植物名 Gymnosporia diversifolia"
+    }
+  ],
+  "added_raw": "hostplant-primary-2839-fukugi,species-2839,フクギ,フクギ科,野外（国内）,果実,幼虫,yamanaka-2008-assara pp. 170–172,沖縄で村瀬ますみが採集した落下果実を摂食する幼虫を飼育し、羽化成虫を新種記載に使用 / 原報の植物名 Garcinia subelliptica\r\nhostplant-primary-2841-nashi,species-2841,ナシ,バラ科,野外（国内）,材・枝,幼虫,mie-1999-futamon p. 1; kanagawa-2006-futamon pp. 1–2,三重県久居市のナシ幸水（1999年4月）で樹皮下の形成層の食害・虫糞と幼虫を確認 / 神奈川県のナシ園でも2006年3月8日に幼虫・蛹を採集し飼育羽化で同定 / 果実食の記録ではない\r\nhostplant-primary-2841-kakinoki,species-2841,カキノキ,カキノキ科,野外（国内）,材・枝,幼虫,arai-inoue-2019-kaki p. 13,カキ園の富有・早秋の幹・枝で食害および虫糞を確認し、採集幼虫を人工飼料で飼育して羽化成虫を同定 / 同論文の果実害虫カキノヘタムシガとは区別\r\nhostplant-primary-2821-haritsurumasaki,species-2821,ハリツルマサキ,ニシキギ科,飼育（国内）,葉,幼虫,yamanaka-2004-phycitinae p. 188,原報 Maytenus diversifolia の葉を摂食した幼虫を飼育、羽化成虫を確認 / 原報の植物名は現行 Gymnosporia diversifolia に対応 / 詳細な野外採集条件は未記載\r\nhostplant-primary-2779-daizu,species-2779,ダイズ,マメ科,野外（国内）,果実,幼虫,\"naito-1961-etiella pp. 1, 4–6\",1955～1959年の関東地方の調査において栽培ダイズで卵・幼虫と莢被害を記録 / 継代飼育でも幼虫の莢への食入を確認\r\nhostplant-primary-2779-endou,species-2779,エンドウ,マメ科,野外（国内）,果実,幼虫,naito-1961-etiella pp. 4–6,1955～1959年の関東地方の調査で栽培エンドウの莢被害、第1世代幼虫の採集、飼育羽化を記録\r\nhostplant-primary-2781-daizu,species-2781,ダイズ,マメ科,野外（国外）,果実,幼虫,hattori-et-al-2001-etiella pp. 19–20,インドネシア東ジャワのMalang・Mojosariで1997～1998年に栽培ダイズの莢から幼虫を採集して種を鑑別 / 国内の記録ではない\r\nhostplant-primary-2823-karamatsu,species-2823,カラマツ,マツ科,野外（国内）,葉,幼虫,hara-2012-karamatsu p. 1,北海道芽室・帯広で2010年秋に針葉の被害と集団の幼虫を確認 / 飼育羽化した成虫を吉安裕が同定\r\nhostplant-primary-2832-kuromatsu,species-2832,クロマツ,マツ科,野外（国内）,球果,幼虫,ezaki-2023-kuromatsu p. 31,石川県志賀町採種園の2020年10～11月の被害球果から、2021年6月6日～7月21日に本種成虫62個体と別種2個体が羽化 / 球果の被害率全体を本種単独に帰属させない\r\nhostplant-primary-3375-kuroyona,species-3375,クロヨナ,マメ科,野外（国内）,葉,幼虫,yoshiyasu-2023-yaeyama p. 6,2023年1月11日西表島で葉2～3枚を糸で綴り摂食する集団の幼虫を確認し、飼育により2月8・10・16日に成虫3個体が羽化\r\nhostplant-primary-3508-akinire,species-3508,アキニレ,ニレ科,飼育,葉,幼虫,yen-mu-jean-1995-epicopeiidae p. 175,台湾で1992年5月に野外の卵・幼虫を採集し、アキニレ葉で飼育 / 野外での発見と飼育摂食を区別し、対馬など日本での利用は確認されていない\r\nhostplant-primary-3406-kurara,species-3406,クララ,マメ科,野外（国外）,葉,幼虫,sun-chen-2016-sophora p. 212,中国吉林の薬用植物園で2011年にクララの被害を確認し、室内で幼虫の葉裏・葉肉および成長後の葉縁摂食を観察 / 国内記録ではない\r\nhostplant-primary-2747-tobera,species-2747,トベラ,トベラ科,野外（国内）,果実,幼虫,yamanaka-2001-phycitinae p. 279,和歌山県日高郡南部町西岩代で村瀬ますみがトベラ果実に食入する幼虫を採集し、1999年10月18日に雌成虫1個体が羽化 / 果実内部の利用部位は未記載\r\nhostplant-primary-2923-yoshi,species-2923,ヨシ,イネ科,野外（国内）,茎,幼虫,hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53,1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない\r\nhostplant-primary-2923-susuki,species-2923,ススキ,イネ科,野外（国内）,茎,幼虫,hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53,1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない\r\nhostplant-primary-2923-ogi,species-2923,オギ,イネ科,野外（国内）,茎,幼虫,hattori-1969-sujimeiga p. 93; uesumi-1972-sujimeiga p. 53,1969年4月23～25日福岡・佐賀のクリークで茎内部の老熟幼虫・食害の痕跡・繭を確認し飼育羽化 / 服部の Proceras venosatus は上住の Chilo sacchariphagus stramineellus としての扱いを照合 / 原報の亜種表記を保持し、他地域・亜種へ転用しない\r\nhostplant-primary-2770-haritsurumasaki,species-2770,ハリツルマサキ,ニシキギ科,野外（国内）,葉,幼虫,yamanaka-2003-okinawa-phycitinae p. 461,沖縄県島尻郡東風平町で富永智がハリツルマサキ Maytenus diversifolia の葉を摂食中の幼虫を採集し飼育、2002年5月28日～8月30日に成虫12個体（雄7・雌5）が羽化 / 現行の植物名 Gymnosporia diversifolia\r\n",
+  "protected_sha256": {
+    "normalized_data/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "public/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831"
+  },
+  "bibliography": {
+    "before_sha256": "57096b1cf8fe51c0fcbfc8e2c2a69ee84fc8b7788c48ade2d0eba85a2c9c1f71",
+    "after_sha256": "7a10dfbbc2997568edf0acabd0e0fba3ebfd89ce574df12375179d625f6fe1b4",
+    "entries": [
+      {
+        "key": "yamanaka-2008-assara",
+        "type": "article",
+        "title": "A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2008",
+        "journal": "Tinea",
+        "pages": "170–172",
+        "url": "https://publ.moth.jp/tinea/tinea20-3.pdf",
+        "pageLinks": {
+          "pp. 170–172": "https://publ.moth.jp/tinea/tinea20-3.pdf#page=38"
+        },
+        "volume": "20",
+        "issue": "3"
+      },
+      {
+        "key": "mie-1999-futamon",
+        "type": "article",
+        "title": "病害虫発生予察特殊報第２号",
+        "authors": [
+          "三重県病害虫防除所"
+        ],
+        "year": "1999",
+        "journal": "病害虫発生予察特殊報",
+        "pages": "1",
+        "url": "https://www.pref.mie.lg.jp/common/content/000393208.pdf",
+        "pageLinks": {
+          "p. 1": "https://www.pref.mie.lg.jp/common/content/000393208.pdf#page=1"
+        },
+        "issue": "2"
+      },
+      {
+        "key": "kanagawa-2006-futamon",
+        "type": "article",
+        "title": "平成18年度 病害虫発生予察特殊報（第1号）",
+        "authors": [
+          "神奈川県病害虫防除所"
+        ],
+        "year": "2006",
+        "journal": "病害虫発生予察特殊報",
+        "pages": "1–2",
+        "url": "https://www.pref.kanagawa.jp/documents/8687/t18-1.pdf",
+        "pageLinks": {
+          "pp. 1–2": "https://www.pref.kanagawa.jp/documents/8687/t18-1.pdf#page=1"
+        },
+        "issue": "1"
+      },
+      {
+        "key": "arai-inoue-2019-kaki",
+        "type": "article",
+        "title": "ジアミド剤散布による2 種カキ害虫フタモンマダラメイガおよびカキノヘタムシガの同時防除",
+        "authors": [
+          "新井朋徳",
+          "井上広光"
+        ],
+        "year": "2019",
+        "journal": "農研機構研究報告",
+        "pages": "11–20",
+        "url": "https://www.jstage.jst.go.jp/article/naroj/2019/2/2019_11/_pdf/-char/en",
+        "pageLinks": {
+          "p. 13": "https://www.jstage.jst.go.jp/article/naroj/2019/2/2019_11/_pdf/-char/en#page=3"
+        },
+        "issue": "2",
+        "doi": "10.34503/naroj.2019.2_11"
+      },
+      {
+        "key": "yamanaka-2004-phycitinae",
+        "type": "article",
+        "title": "Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)",
+        "authors": [
+          "Hiroshi Yamanaka"
+        ],
+        "year": "2004",
+        "journal": "Tinea",
+        "pages": "184–191",
+        "url": "https://publ.moth.jp/tinea/tinea18-3.pdf",
+        "pageLinks": {
+          "p. 188": "https://publ.moth.jp/tinea/tinea18-3.pdf#page=30"
+        },
+        "volume": "18",
+        "issue": "3"
+      },
+      {
+        "key": "naito-1961-etiella",
+        "type": "article",
+        "title": "関東地方におけるシロイチモジマダラメイガの生態と被害",
+        "authors": [
+          "内藤篤"
+        ],
+        "year": "1961",
+        "journal": "日本応用動物昆虫学会誌",
+        "pages": "1–7",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf",
+        "pageLinks": {
+          "pp. 1, 4–6": "https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf#page=1",
+          "pp. 4–6": "https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf#page=4"
+        },
+        "volume": "5",
+        "issue": "1",
+        "doi": "10.1303/jjaez.5.1"
+      },
+      {
+        "key": "hattori-et-al-2001-etiella",
+        "type": "article",
+        "title": "Comparison of the Characteristics and Sex Pheromone of Etiella behrii (Zeller), a Newly Identified Pod Borer of Soybean in Indonesia, with E. zinckenella (Treit.)",
+        "authors": [
+          "Makoto Hattori",
+          "Sadao Wakamura",
+          "Kazunori Igita",
+          "Koji Yasuda",
+          "Tridjaka"
+        ],
+        "year": "2001",
+        "journal": "JARQ",
+        "pages": "19–24",
+        "url": "https://www.jstage.jst.go.jp/article/jarq/35/1/35_19/_pdf",
+        "pageLinks": {
+          "pp. 19–20": "https://www.jstage.jst.go.jp/article/jarq/35/1/35_19/_pdf#page=1"
+        },
+        "volume": "35",
+        "issue": "1",
+        "doi": "10.6090/jarq.35.19"
+      },
+      {
+        "key": "hara-2012-karamatsu",
+        "type": "article",
+        "title": "カラマツマダラメイガの被害が北海道で発生",
+        "authors": [
+          "原秀穂"
+        ],
+        "year": "2012",
+        "journal": "光珠内季報",
+        "pages": "1–2",
+        "url": "https://www.hro.or.jp/upload/4187/kiho166-1.pdf",
+        "pageLinks": {
+          "p. 1": "https://www.hro.or.jp/upload/4187/kiho166-1.pdf#page=1"
+        },
+        "issue": "166"
+      },
+      {
+        "key": "ezaki-2023-kuromatsu",
+        "type": "article",
+        "title": "抵抗性クロマツ採種園において球果を加害するマエジロクロマダラメイガの出現",
+        "authors": [
+          "江崎功二郎"
+        ],
+        "year": "2023",
+        "journal": "石川県林試研報",
+        "pages": "31–32",
+        "url": "https://www.pref.ishikawa.lg.jp/ringyo/publish/kenkyuuhoukoku/documents/54-7_shortcommunications.pdf",
+        "pageLinks": {
+          "p. 31": "https://www.pref.ishikawa.lg.jp/ringyo/publish/kenkyuuhoukoku/documents/54-7_shortcommunications.pdf#page=1"
+        },
+        "volume": "54"
+      },
+      {
+        "key": "yoshiyasu-2023-yaeyama",
+        "type": "article",
+        "title": "冬の八重山で活動する5種の蛾の幼虫およびマドガ科に寄生するヤドリバエ",
+        "authors": [
+          "吉安裕"
+        ],
+        "year": "2023",
+        "journal": "やどりが",
+        "pages": "2–10",
+        "url": "https://www.jstage.jst.go.jp/article/yadoriga/2023/277/2023_2/_pdf/-char/ja",
+        "pageLinks": {
+          "p. 6": "https://www.jstage.jst.go.jp/article/yadoriga/2023/277/2023_2/_pdf/-char/ja#page=5"
+        },
+        "issue": "277",
+        "doi": "10.18984/yadoriga.2023.277_2"
+      },
+      {
+        "key": "yen-mu-jean-1995-epicopeiidae",
+        "type": "article",
+        "title": "The life histories and biology of Epicopeiidae of Taiwan",
+        "authors": [
+          "Shen-Horn Yen",
+          "Jia-Horn Mu",
+          "Jia-Lurng Jean"
+        ],
+        "year": "1995",
+        "journal": "蝶と蛾",
+        "pages": "175–184",
+        "url": "https://www.jstage.jst.go.jp/article/lepid/46/4/46_KJ00006419572/_pdf/-char/en",
+        "pageLinks": {
+          "p. 175": "https://www.jstage.jst.go.jp/article/lepid/46/4/46_KJ00006419572/_pdf/-char/en#page=1"
+        },
+        "volume": "46",
+        "issue": "4",
+        "doi": "10.18984/lepid.46.4_175"
+      },
+      {
+        "key": "sun-chen-2016-sophora",
+        "type": "article",
+        "title": "苦参野螟的形态特征和生物学特性",
+        "authors": [
+          "孙艳梅",
+          "陈殿元"
+        ],
+        "year": "2016",
+        "journal": "植物保护",
+        "pages": "210–213",
+        "url": "https://zwbh.ijournals.cn/zwbh/article/pdf/20160537",
+        "pageLinks": {
+          "p. 212": "https://zwbh.ijournals.cn/zwbh/article/pdf/20160537#page=3"
+        },
+        "volume": "42",
+        "issue": "5"
+      },
+      {
+        "key": "yamanaka-2001-phycitinae",
+        "type": "article",
+        "title": "マダラメイガ亜科（メイガ科）の3日本未記録種と2既知種について",
+        "authors": [
+          "山中浩"
+        ],
+        "year": "2001",
+        "journal": "蛾類通信",
+        "pages": "275–282",
+        "url": "https://publ.moth.jp/tsushin/201-250/jhj215.pdf",
+        "pageLinks": {
+          "p. 279": "https://publ.moth.jp/tsushin/201-250/jhj215.pdf#page=7"
+        },
+        "issue": "215"
+      },
+      {
+        "key": "hattori-1969-sujimeiga",
+        "type": "article",
+        "title": "スジメイガの寄主植物",
+        "authors": [
+          "服部伊楚子"
+        ],
+        "year": "1969",
+        "journal": "日本応用動物昆虫学会誌",
+        "pages": "93–94",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf",
+        "pageLinks": {
+          "p. 93": "https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf#page=1"
+        },
+        "volume": "13",
+        "issue": "2",
+        "doi": "10.1303/jjaez.13.93"
+      },
+      {
+        "key": "uesumi-1972-sujimeiga",
+        "type": "article",
+        "title": "スジメイガの生態に関する二,三の知見",
+        "authors": [
+          "上住泰"
+        ],
+        "year": "1972",
+        "journal": "日本応用動物昆虫学会誌",
+        "pages": "53–55",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf",
+        "pageLinks": {
+          "p. 53": "https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf#page=1"
+        },
+        "volume": "16",
+        "issue": "1",
+        "doi": "10.1303/jjaez.16.53"
+      },
+      {
+        "key": "yamanaka-2003-okinawa-phycitinae",
+        "type": "article",
+        "title": "沖縄本島で発見された日本未記録のマダラメイガ",
+        "authors": [
+          "山中浩"
+        ],
+        "year": "2003",
+        "journal": "蛾類通信",
+        "pages": "461–463",
+        "url": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf",
+        "pageLinks": {
+          "p. 461": "https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11"
+        },
+        "issue": "224"
+      }
+    ],
+    "added_raw": "  {\"key\": \"yamanaka-2008-assara\", \"type\": \"article\", \"title\": \"A new species of the genus Assara Walker from Japan (Pyralidae, Phycitinae)\", \"authors\": [\"Hiroshi Yamanaka\"], \"year\": \"2008\", \"journal\": \"Tinea\", \"pages\": \"170–172\", \"url\": \"https://publ.moth.jp/tinea/tinea20-3.pdf\", \"pageLinks\": {\"pp. 170–172\": \"https://publ.moth.jp/tinea/tinea20-3.pdf#page=38\"}, \"volume\": \"20\", \"issue\": \"3\"},\n  {\"key\": \"mie-1999-futamon\", \"type\": \"article\", \"title\": \"病害虫発生予察特殊報第２号\", \"authors\": [\"三重県病害虫防除所\"], \"year\": \"1999\", \"journal\": \"病害虫発生予察特殊報\", \"pages\": \"1\", \"url\": \"https://www.pref.mie.lg.jp/common/content/000393208.pdf\", \"pageLinks\": {\"p. 1\": \"https://www.pref.mie.lg.jp/common/content/000393208.pdf#page=1\"}, \"issue\": \"2\"},\n  {\"key\": \"kanagawa-2006-futamon\", \"type\": \"article\", \"title\": \"平成18年度 病害虫発生予察特殊報（第1号）\", \"authors\": [\"神奈川県病害虫防除所\"], \"year\": \"2006\", \"journal\": \"病害虫発生予察特殊報\", \"pages\": \"1–2\", \"url\": \"https://www.pref.kanagawa.jp/documents/8687/t18-1.pdf\", \"pageLinks\": {\"pp. 1–2\": \"https://www.pref.kanagawa.jp/documents/8687/t18-1.pdf#page=1\"}, \"issue\": \"1\"},\n  {\"key\": \"arai-inoue-2019-kaki\", \"type\": \"article\", \"title\": \"ジアミド剤散布による2 種カキ害虫フタモンマダラメイガおよびカキノヘタムシガの同時防除\", \"authors\": [\"新井朋徳\", \"井上広光\"], \"year\": \"2019\", \"journal\": \"農研機構研究報告\", \"pages\": \"11–20\", \"url\": \"https://www.jstage.jst.go.jp/article/naroj/2019/2/2019_11/_pdf/-char/en\", \"pageLinks\": {\"p. 13\": \"https://www.jstage.jst.go.jp/article/naroj/2019/2/2019_11/_pdf/-char/en#page=3\"}, \"issue\": \"2\", \"doi\": \"10.34503/naroj.2019.2_11\"},\n  {\"key\": \"yamanaka-2004-phycitinae\", \"type\": \"article\", \"title\": \"Two new species, three unrecorded species, and three new synonyms of the Phycitinae from Japan (Pyralidae)\", \"authors\": [\"Hiroshi Yamanaka\"], \"year\": \"2004\", \"journal\": \"Tinea\", \"pages\": \"184–191\", \"url\": \"https://publ.moth.jp/tinea/tinea18-3.pdf\", \"pageLinks\": {\"p. 188\": \"https://publ.moth.jp/tinea/tinea18-3.pdf#page=30\"}, \"volume\": \"18\", \"issue\": \"3\"},\n  {\"key\": \"naito-1961-etiella\", \"type\": \"article\", \"title\": \"関東地方におけるシロイチモジマダラメイガの生態と被害\", \"authors\": [\"内藤篤\"], \"year\": \"1961\", \"journal\": \"日本応用動物昆虫学会誌\", \"pages\": \"1–7\", \"url\": \"https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf\", \"pageLinks\": {\"pp. 1, 4–6\": \"https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf#page=1\", \"pp. 4–6\": \"https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_1/_pdf#page=4\"}, \"volume\": \"5\", \"issue\": \"1\", \"doi\": \"10.1303/jjaez.5.1\"},\n  {\"key\": \"hattori-et-al-2001-etiella\", \"type\": \"article\", \"title\": \"Comparison of the Characteristics and Sex Pheromone of Etiella behrii (Zeller), a Newly Identified Pod Borer of Soybean in Indonesia, with E. zinckenella (Treit.)\", \"authors\": [\"Makoto Hattori\", \"Sadao Wakamura\", \"Kazunori Igita\", \"Koji Yasuda\", \"Tridjaka\"], \"year\": \"2001\", \"journal\": \"JARQ\", \"pages\": \"19–24\", \"url\": \"https://www.jstage.jst.go.jp/article/jarq/35/1/35_19/_pdf\", \"pageLinks\": {\"pp. 19–20\": \"https://www.jstage.jst.go.jp/article/jarq/35/1/35_19/_pdf#page=1\"}, \"volume\": \"35\", \"issue\": \"1\", \"doi\": \"10.6090/jarq.35.19\"},\n  {\"key\": \"hara-2012-karamatsu\", \"type\": \"article\", \"title\": \"カラマツマダラメイガの被害が北海道で発生\", \"authors\": [\"原秀穂\"], \"year\": \"2012\", \"journal\": \"光珠内季報\", \"pages\": \"1–2\", \"url\": \"https://www.hro.or.jp/upload/4187/kiho166-1.pdf\", \"pageLinks\": {\"p. 1\": \"https://www.hro.or.jp/upload/4187/kiho166-1.pdf#page=1\"}, \"issue\": \"166\"},\n  {\"key\": \"ezaki-2023-kuromatsu\", \"type\": \"article\", \"title\": \"抵抗性クロマツ採種園において球果を加害するマエジロクロマダラメイガの出現\", \"authors\": [\"江崎功二郎\"], \"year\": \"2023\", \"journal\": \"石川県林試研報\", \"pages\": \"31–32\", \"url\": \"https://www.pref.ishikawa.lg.jp/ringyo/publish/kenkyuuhoukoku/documents/54-7_shortcommunications.pdf\", \"pageLinks\": {\"p. 31\": \"https://www.pref.ishikawa.lg.jp/ringyo/publish/kenkyuuhoukoku/documents/54-7_shortcommunications.pdf#page=1\"}, \"volume\": \"54\"},\n  {\"key\": \"yoshiyasu-2023-yaeyama\", \"type\": \"article\", \"title\": \"冬の八重山で活動する5種の蛾の幼虫およびマドガ科に寄生するヤドリバエ\", \"authors\": [\"吉安裕\"], \"year\": \"2023\", \"journal\": \"やどりが\", \"pages\": \"2–10\", \"url\": \"https://www.jstage.jst.go.jp/article/yadoriga/2023/277/2023_2/_pdf/-char/ja\", \"pageLinks\": {\"p. 6\": \"https://www.jstage.jst.go.jp/article/yadoriga/2023/277/2023_2/_pdf/-char/ja#page=5\"}, \"issue\": \"277\", \"doi\": \"10.18984/yadoriga.2023.277_2\"},\n  {\"key\": \"yen-mu-jean-1995-epicopeiidae\", \"type\": \"article\", \"title\": \"The life histories and biology of Epicopeiidae of Taiwan\", \"authors\": [\"Shen-Horn Yen\", \"Jia-Horn Mu\", \"Jia-Lurng Jean\"], \"year\": \"1995\", \"journal\": \"蝶と蛾\", \"pages\": \"175–184\", \"url\": \"https://www.jstage.jst.go.jp/article/lepid/46/4/46_KJ00006419572/_pdf/-char/en\", \"pageLinks\": {\"p. 175\": \"https://www.jstage.jst.go.jp/article/lepid/46/4/46_KJ00006419572/_pdf/-char/en#page=1\"}, \"volume\": \"46\", \"issue\": \"4\", \"doi\": \"10.18984/lepid.46.4_175\"},\n  {\"key\": \"sun-chen-2016-sophora\", \"type\": \"article\", \"title\": \"苦参野螟的形态特征和生物学特性\", \"authors\": [\"孙艳梅\", \"陈殿元\"], \"year\": \"2016\", \"journal\": \"植物保护\", \"pages\": \"210–213\", \"url\": \"https://zwbh.ijournals.cn/zwbh/article/pdf/20160537\", \"pageLinks\": {\"p. 212\": \"https://zwbh.ijournals.cn/zwbh/article/pdf/20160537#page=3\"}, \"volume\": \"42\", \"issue\": \"5\"},\n  {\"key\": \"yamanaka-2001-phycitinae\", \"type\": \"article\", \"title\": \"マダラメイガ亜科（メイガ科）の3日本未記録種と2既知種について\", \"authors\": [\"山中浩\"], \"year\": \"2001\", \"journal\": \"蛾類通信\", \"pages\": \"275–282\", \"url\": \"https://publ.moth.jp/tsushin/201-250/jhj215.pdf\", \"pageLinks\": {\"p. 279\": \"https://publ.moth.jp/tsushin/201-250/jhj215.pdf#page=7\"}, \"issue\": \"215\"},\n  {\"key\": \"hattori-1969-sujimeiga\", \"type\": \"article\", \"title\": \"スジメイガの寄主植物\", \"authors\": [\"服部伊楚子\"], \"year\": \"1969\", \"journal\": \"日本応用動物昆虫学会誌\", \"pages\": \"93–94\", \"url\": \"https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf\", \"pageLinks\": {\"p. 93\": \"https://www.jstage.jst.go.jp/article/jjaez1957/13/2/13_2_93/_pdf#page=1\"}, \"volume\": \"13\", \"issue\": \"2\", \"doi\": \"10.1303/jjaez.13.93\"},\n  {\"key\": \"uesumi-1972-sujimeiga\", \"type\": \"article\", \"title\": \"スジメイガの生態に関する二,三の知見\", \"authors\": [\"上住泰\"], \"year\": \"1972\", \"journal\": \"日本応用動物昆虫学会誌\", \"pages\": \"53–55\", \"url\": \"https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf\", \"pageLinks\": {\"p. 53\": \"https://www.jstage.jst.go.jp/article/jjaez1957/16/1/16_1_53/_pdf#page=1\"}, \"volume\": \"16\", \"issue\": \"1\", \"doi\": \"10.1303/jjaez.16.53\"},\n  {\"key\": \"yamanaka-2003-okinawa-phycitinae\", \"type\": \"article\", \"title\": \"沖縄本島で発見された日本未記録のマダラメイガ\", \"authors\": [\"山中浩\"], \"year\": \"2003\", \"journal\": \"蛾類通信\", \"pages\": \"461–463\", \"url\": \"https://publ.moth.jp/tsushin/201-250/jhj224.pdf\", \"pageLinks\": {\"p. 461\": \"https://publ.moth.jp/tsushin/201-250/jhj224.pdf#page=11\"}, \"issue\": \"224\"},\n"
+  }
+}
