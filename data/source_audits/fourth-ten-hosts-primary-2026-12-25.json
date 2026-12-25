@@ -1,0 +1,213 @@
+{
+  "scope": "PR295公開検証後、最新正本との重複照合を行い反映する候補のみ。原著実画像と独立再確認済み。",
+  "sources": [
+    {
+      "key": "teramoto-1990-quercus-lepidoptera",
+      "type": "article",
+      "title": "天蚕(ヤママユ)食樹,落葉カシ類の鱗翅目害虫相",
+      "authors": [
+        "寺本憲之"
+      ],
+      "year": "1990",
+      "journal": "蝶と蛾",
+      "volume": "41",
+      "issue": "2",
+      "pages": "79–96",
+      "doi": "10.18984/lepid.41.2_79",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf",
+      "pageLinks": {
+        "p. 83": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf#page=5",
+        "pp. 80, 83": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf#page=5"
+      },
+      "evidence_sha256": "7681b047d4d83018fdcac422cf72efcc1b4377e66e4a656839e3178a61a55786"
+    },
+    {
+      "key": "sasaki-tanaka-2004-assara-balanophorae",
+      "type": "article",
+      "title": "キイレツチトリモチの花序に食入するマダラメイガの１新種とその幼期",
+      "authors": [
+        "佐々木明夫",
+        "田中清"
+      ],
+      "year": "2004",
+      "journal": "蛾類通信",
+      "issue": "230",
+      "pages": "85–88",
+      "url": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf",
+      "pageLinks": {
+        "pp. 85–86": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=8"
+      },
+      "evidence_sha256": "57486f682be3de1531478d3f6d742e8c7c0d1bec2d5a7ed11f06f3cc201cca49"
+    }
+  ],
+  "initial_parent": "52fd829b7fc7771d3f709395bb4afac7ffc31c39",
+  "before_sha256": "40e89e1ab25f74e3a4e43998b2c3529855a51284178286d7c0ae448c6a13f1aa",
+  "after_sha256": "c1b2e5079837d37f45bdf3ae5c419a7b54e338bb2856ee39f1dd53ea58045074",
+  "before_count": 22127,
+  "after_count": 22137,
+  "records": [
+    {
+      "record_id": "hostplant-teramoto1990-2698-kunugi",
+      "insect_id": "species-2698",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera p. 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行52） / 原報表記 Teliphasa elegans / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2698-abemaki",
+      "insect_id": "species-2698",
+      "plant_name": "アベマキ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera p. 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行52） / 原報表記 Teliphasa elegans / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2692-kunugi",
+      "insect_id": "species-2692",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera p. 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行53） / 原報表記 Termioptycha nigrescens / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2693-kunugi",
+      "insect_id": "species-2693",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera p. 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行54） / 原報表記 Termioptycha inimica / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2693-abemaki",
+      "insect_id": "species-2693",
+      "plant_name": "アベマキ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera p. 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行54） / 原報表記 Termioptycha inimica / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2693-konara",
+      "insect_id": "species-2693",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera p. 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行54） / 原報表記 Termioptycha inimica / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2703-kunugi",
+      "insect_id": "species-2703",
+      "plant_name": "クヌギ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera pp. 80, 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2703-abemaki",
+      "insect_id": "species-2703",
+      "plant_name": "アベマキ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera pp. 80, 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載"
+    },
+    {
+      "record_id": "hostplant-teramoto1990-2703-konara",
+      "insect_id": "species-2703",
+      "plant_name": "コナラ",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "teramoto-1990-quercus-lepidoptera pp. 80, 83",
+      "notes": "1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載"
+    },
+    {
+      "record_id": "hostplant-sasaki2004-2838-kiiretsuchitorimochi",
+      "insect_id": "species-2838",
+      "plant_name": "キイレツチトリモチ",
+      "plant_family": "ツチトリモチ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "花序",
+      "life_stage": "幼虫",
+      "reference": "sasaki-tanaka-2004-assara-balanophorae pp. 85–86",
+      "notes": "長崎県の1997～2001年の植物分布・生態調査中に花序食入幼虫を発見し、飼育羽化 / 2002年以降も飼育観察を継続 / 花序内部を加害する若齢幼虫と花序内の繭・越冬を確認 / 初期食入時期は不明"
+    }
+  ],
+  "added_raw": "hostplant-teramoto1990-2698-kunugi,species-2698,クヌギ,ブナ科,野外（国内）,,幼虫,teramoto-1990-quercus-lepidoptera p. 83,1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行52） / 原報表記 Teliphasa elegans / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載\r\nhostplant-teramoto1990-2698-abemaki,species-2698,アベマキ,ブナ科,野外（国内）,,幼虫,teramoto-1990-quercus-lepidoptera p. 83,1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行52） / 原報表記 Teliphasa elegans / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載\r\nhostplant-teramoto1990-2692-kunugi,species-2692,クヌギ,ブナ科,野外（国内）,,幼虫,teramoto-1990-quercus-lepidoptera p. 83,1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行53） / 原報表記 Termioptycha nigrescens / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載\r\nhostplant-teramoto1990-2693-kunugi,species-2693,クヌギ,ブナ科,野外（国内）,,幼虫,teramoto-1990-quercus-lepidoptera p. 83,1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行54） / 原報表記 Termioptycha inimica / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載\r\nhostplant-teramoto1990-2693-abemaki,species-2693,アベマキ,ブナ科,野外（国内）,,幼虫,teramoto-1990-quercus-lepidoptera p. 83,1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行54） / 原報表記 Termioptycha inimica / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載\r\nhostplant-teramoto1990-2693-konara,species-2693,コナラ,ブナ科,野外（国内）,,幼虫,teramoto-1990-quercus-lepidoptera p. 83,1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行54） / 原報表記 Termioptycha inimica / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 当該組み合わせの利用部位は未記載\r\nhostplant-teramoto1990-2703-kunugi,species-2703,クヌギ,ブナ科,野外（国内）,葉,幼虫,\"teramoto-1990-quercus-lepidoptera pp. 80, 83\",1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載\r\nhostplant-teramoto1990-2703-abemaki,species-2703,アベマキ,ブナ科,野外（国内）,葉,幼虫,\"teramoto-1990-quercus-lepidoptera pp. 80, 83\",1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載\r\nhostplant-teramoto1990-2703-konara,species-2703,コナラ,ブナ科,野外（国内）,葉,幼虫,\"teramoto-1990-quercus-lepidoptera pp. 80, 83\",1982～1989年の滋賀県の調査で、野外から当該樹種を摂食する幼虫を採集し、羽化成虫で同定した新食樹記録（表1、行55） / 原報表記 Orthaga achatia / 採集日と発育日は種単位の記録で、樹種別の採集日・個体数は割り当てられない / 原報p. 80で葉の食害を記載\r\nhostplant-sasaki2004-2838-kiiretsuchitorimochi,species-2838,キイレツチトリモチ,ツチトリモチ科,野外（国内）,花序,幼虫,sasaki-tanaka-2004-assara-balanophorae pp. 85–86,長崎県の1997～2001年の植物分布・生態調査中に花序食入幼虫を発見し、飼育羽化 / 2002年以降も飼育観察を継続 / 花序内部を加害する若齢幼虫と花序内の繭・越冬を確認 / 初期食入時期は不明\r\n",
+  "protected_sha256": {
+    "normalized_data/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "public/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831"
+  },
+  "bibliography": {
+    "before_sha256": "fa2066bcc7bb77becd61e225fda805a36479db549f39af03f58d02125d2bc836",
+    "after_sha256": "57096b1cf8fe51c0fcbfc8e2c2a69ee84fc8b7788c48ade2d0eba85a2c9c1f71",
+    "entries": [
+      {
+        "key": "teramoto-1990-quercus-lepidoptera",
+        "type": "article",
+        "title": "天蚕(ヤママユ)食樹,落葉カシ類の鱗翅目害虫相",
+        "authors": [
+          "寺本憲之"
+        ],
+        "year": "1990",
+        "journal": "蝶と蛾",
+        "volume": "41",
+        "issue": "2",
+        "pages": "79–96",
+        "doi": "10.18984/lepid.41.2_79",
+        "url": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf",
+        "pageLinks": {
+          "p. 83": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf#page=5",
+          "pp. 80, 83": "https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf#page=5"
+        }
+      },
+      {
+        "key": "sasaki-tanaka-2004-assara-balanophorae",
+        "type": "article",
+        "title": "キイレツチトリモチの花序に食入するマダラメイガの１新種とその幼期",
+        "authors": [
+          "佐々木明夫",
+          "田中清"
+        ],
+        "year": "2004",
+        "journal": "蛾類通信",
+        "issue": "230",
+        "pages": "85–88",
+        "url": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf",
+        "pageLinks": {
+          "pp. 85–86": "https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=8"
+        }
+      }
+    ],
+    "added_raw": "  {\"key\": \"teramoto-1990-quercus-lepidoptera\", \"type\": \"article\", \"title\": \"天蚕(ヤママユ)食樹,落葉カシ類の鱗翅目害虫相\", \"authors\": [\"寺本憲之\"], \"year\": \"1990\", \"journal\": \"蝶と蛾\", \"volume\": \"41\", \"issue\": \"2\", \"pages\": \"79–96\", \"doi\": \"10.18984/lepid.41.2_79\", \"url\": \"https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf\", \"pageLinks\": {\"p. 83\": \"https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf#page=5\", \"pp. 80, 83\": \"https://www.jstage.jst.go.jp/article/lepid/41/2/41_KJ00006598165/_pdf#page=5\"}},\n  {\"key\": \"sasaki-tanaka-2004-assara-balanophorae\", \"type\": \"article\", \"title\": \"キイレツチトリモチの花序に食入するマダラメイガの１新種とその幼期\", \"authors\": [\"佐々木明夫\", \"田中清\"], \"year\": \"2004\", \"journal\": \"蛾類通信\", \"issue\": \"230\", \"pages\": \"85–88\", \"url\": \"https://publ.moth.jp/tsushin/201-250/jhj230.pdf\", \"pageLinks\": {\"pp. 85–86\": \"https://publ.moth.jp/tsushin/201-250/jhj230.pdf#page=8\"}},\n"
+  }
+}
