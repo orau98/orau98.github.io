@@ -1,0 +1,472 @@
+{
+  "scope": "PR294公開検証後に候補を再照合して正本への反映を検討する、原著の独立画像確認済み10件。既存原典・観察条件保持、今回未適用。",
+  "sources": [
+    {
+      "key": "yamashita-takasu-2010-brontispa",
+      "type": "article",
+      "title": "Suitability of Potential Host Plants in Japan for Immature Development of the Coconut Hispine Beetle, Brontispa longissima (Gestro) (Coleoptera: Chrysomelidae)",
+      "authors": [
+        "Ai Yamashita",
+        "Keiji Takasu"
+      ],
+      "year": "2010",
+      "journal": "JARQ",
+      "pages": "143–149",
+      "url": "https://www.jircas.go.jp/sites/default/files/publication/jarq/44-02-06_0.pdf",
+      "pageLinks": {
+        "pp. 145–146": "https://www.jircas.go.jp/sites/default/files/publication/jarq/44-02-06_0.pdf#page=4"
+      },
+      "evidence_sha256": "25d73982c9fee5b3c19883a6f2150489ac320c47d12c0e773dd99c7d367248cc",
+      "volume": "44",
+      "issue": "2",
+      "doi": "10.6090/jarq.44.143"
+    },
+    {
+      "key": "takasu-et-al-2010-yaeyama",
+      "type": "article",
+      "title": "An invasive pest Brontispa longissima (Gestro) (Coleoptera: Chrysomelidae) attacks an endemic palm in the Yaeyama Islands, Japan",
+      "authors": [
+        "Keiji Takasu",
+        "Shin-ichi Takano",
+        "K. Konishi",
+        "S. Nakamura"
+      ],
+      "year": "2010",
+      "journal": "Applied Entomology and Zoology",
+      "pages": "137–144",
+      "url": "https://www.jstage.jst.go.jp/article/aez/45/1/45_1_137/_pdf",
+      "pageLinks": {
+        "p. 141": "https://www.jstage.jst.go.jp/article/aez/45/1/45_1_137/_pdf#page=5"
+      },
+      "evidence_sha256": "f285cb6828f5d17753c2599ac525e23032a1fec9ab3712b3e8cd4b9d4fdb763a",
+      "volume": "45",
+      "issue": "1",
+      "doi": "10.1303/aez.2010.137"
+    },
+    {
+      "key": "chen-et-al-2024-paralipsa",
+      "type": "article",
+      "title": "Toxic Effects of Bt-(Cry1Ab+Vip3Aa) Maize on Storage Pest Paralipsa gularis (Zeller)",
+      "authors": [
+        "Shuang Chen",
+        "Wenhui Wang",
+        "Guodong Kang",
+        "Xianming Yang",
+        "Kongming Wu"
+      ],
+      "year": "2024",
+      "journal": "Toxins",
+      "pages": "92",
+      "url": "https://pdfs.semanticscholar.org/241c/174b1e7d5533fb30aa6fb787695c23a526f9.pdf",
+      "pageLinks": {
+        "pp. 6, 10": "https://pdfs.semanticscholar.org/241c/174b1e7d5533fb30aa6fb787695c23a526f9.pdf#page=10"
+      },
+      "evidence_sha256": "947a9fa5924c494fa26d6785292f6d8bca2a690487a55a5fde7cac439845ba04",
+      "volume": "16",
+      "issue": "2",
+      "doi": "10.3390/toxins16020092"
+    },
+    {
+      "key": "funakoshi-1987-herculia",
+      "type": "article",
+      "title": "A Description of the Immature Stages of Herculia pelasgalis (WALKER) (Lepidoptera, Pyralidae)",
+      "authors": [
+        "船越進太郎"
+      ],
+      "year": "1987",
+      "journal": "蝶と蛾",
+      "pages": "111–114",
+      "url": "https://www.jstage.jst.go.jp/article/lepid/38/2/38_KJ00006597822/_pdf/-char/ja",
+      "pageLinks": {
+        "pp. 113–114": "https://www.jstage.jst.go.jp/article/lepid/38/2/38_KJ00006597822/_pdf/-char/ja#page=3"
+      },
+      "evidence_sha256": "ad2dd2eac2c2c69dd5c3c02b97882a68e7cf244729619bcf7871ab4e7f8f5d4b",
+      "volume": "38",
+      "issue": "2",
+      "doi": "10.18984/lepid.38.2_111"
+    },
+    {
+      "key": "yazaki-1972-geometrid-larvae",
+      "type": "article",
+      "title": "シャクガ科3種の幼虫について",
+      "authors": [
+        "矢崎克巳"
+      ],
+      "year": "1972",
+      "journal": "蛾類通信",
+      "pages": "206–207",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+      "pageLinks": {
+        "pp. 206–207": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=102"
+      },
+      "evidence_sha256": "c2555a782d84ea727ae96732de29ba57ac3a129908158d57395073184d4661af97",
+      "issue": "72"
+    },
+    {
+      "key": "kita-1972-orthosia",
+      "type": "article",
+      "title": "三陸船越大島に大発生したOrthosia幼虫",
+      "authors": [
+        "喜多斉"
+      ],
+      "year": "1972",
+      "journal": "蛾類通信",
+      "pages": "196",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+      "pageLinks": {
+        "p. 196": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=92"
+      },
+      "evidence_sha256": "c2555a782d84ea727ae96732de29ba57ac3a129908158d57395073184d4661af97",
+      "issue": "72"
+    },
+    {
+      "key": "sugi-1974-orthosia-fausta",
+      "type": "article",
+      "title": "岩手県船越大島に大発生したOrthosia幼虫はクロテンキリガ",
+      "authors": [
+        "杉繁郎"
+      ],
+      "year": "1974",
+      "journal": "蛾類通信",
+      "pages": "287",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs73-80.pdf",
+      "pageLinks": {
+        "p. 287": "https://publ.moth.jp/tsushin/1-99/jhs73-80.pdf#page=75"
+      },
+      "evidence_sha256": "88badedce94109a5c8d989290955e146da340da196c9c12506c2657c0a010533",
+      "issue": "77"
+    },
+    {
+      "key": "sato-seino-1972-yakushima",
+      "type": "article",
+      "title": "屋久島3月の蛾",
+      "authors": [
+        "佐藤力夫",
+        "清野昭夫"
+      ],
+      "year": "1972",
+      "journal": "蛾類通信",
+      "pages": "165–175",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+      "pageLinks": {
+        "p. 174": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=74"
+      },
+      "evidence_sha256": "c2555a782d84ea727ae96732de29ba57ac3a129908158d57395073184d4661af97",
+      "issue": "71"
+    },
+    {
+      "key": "suzuki-saito-1972-cuculliinae",
+      "type": "article",
+      "title": "盛岡市およびその周辺の寒冷期のCuculliinaeの採集記録",
+      "authors": [
+        "鈴木一生",
+        "斉藤修"
+      ],
+      "year": "1972",
+      "journal": "蛾類通信",
+      "pages": "158–162",
+      "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+      "pageLinks": {
+        "p. 159": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=59"
+      },
+      "evidence_sha256": "c2555a782d84ea727ae96732de29ba57ac3a129908158d57395073184d4661af97",
+      "issue": "70"
+    }
+  ],
+  "initial_parent": "4475af2d3225e2746bc37c3909ff25279b6aff21",
+  "before_sha256": "c6490c15859d6bcadb39d33cfb243a0aec1c646dd1f689bfcf30f5581a90f027",
+  "after_sha256": "40e89e1ab25f74e3a4e43998b2c3529855a51284178286d7c0ae448c6a13f1aa",
+  "before_count": 22117,
+  "after_count": 22127,
+  "records": [
+    {
+      "record_id": "hostplant-yamashita2010-H467-gama",
+      "insect_id": "species-H467",
+      "plant_name": "ガマ",
+      "plant_family": "ガマ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "yamashita-takasu-2010-brontispa pp. 145–146",
+      "notes": "九州大学でガマ（Typha latifolia）の成熟葉を1齢幼虫50頭に給餌 / 原報は45%が成虫まで発育したと報告 / 野外寄主としての確認ではない"
+    },
+    {
+      "record_id": "hostplant-takasu2010-H467-yaeyamayashi",
+      "insect_id": "species-H467",
+      "plant_name": "ヤエヤマヤシ",
+      "plant_family": "ヤシ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "takasu-et-al-2010-yaeyama p. 141",
+      "notes": "2007～2009年、八重山諸島の植栽ヤエヤマヤシの若木で葉の加害を確認 / 2007年石垣島では未展開葉から採集した幼虫118頭・蛹41頭を同植物で飼育し、幼虫110頭・蛹41頭が羽化 / 自生の成熟木に重大な被害は確認されなかった"
+    },
+    {
+      "record_id": "hostplant-chen2024-2630-toumorokoshi",
+      "insect_id": "species-2630",
+      "plant_name": "トウモロコシ",
+      "plant_family": "イネ科",
+      "observation_type": "野外（国外）",
+      "plant_part": "穂・茎",
+      "life_stage": "幼虫",
+      "reference": "chen-et-al-2024-paralipsa pp. 6, 10",
+      "notes": "中国雲南省の栽培圃場で2022～2023年、登熟期に穂および茎の幼虫による加害を記録 / 2022年慣行品種R6では100株当たり422.10頭、被害株率94.40% / 幼虫の確認または典型的食害を判定基準とした調査で、野生株や日本の記録ではない"
+    },
+    {
+      "record_id": "hostplant-funakoshi1987-2640-shirotsumekusa",
+      "insect_id": "species-2640",
+      "plant_name": "シロツメクサ",
+      "plant_family": "マメ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "funakoshi-1987-herculia pp. 113–114",
+      "notes": "1986年7月9日、愛知県で採集した雌由来の幼虫を室内でシロツメクサ（Trifolium repens）により飼育 / 1幼虫は11月に摂食を停止し越冬 / 野外での年2化・終齢越冬は著者の推定、利用部位と植物別の羽化成功は明記なし"
+    },
+    {
+      "record_id": "hostplant-yazaki1972-4108-arakashi",
+      "insect_id": "species-4108",
+      "plant_name": "アラカシ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "yazaki-1972-geometrid-larvae pp. 206–207",
+      "notes": "4月8～10日採卵、4月16日孵化 / アラカシおよびイヌブナで中齢までよく摂食し、その後は主にアラカシを食べた / 5月8日潜土したが蛹化せず死亡、利用部位未記載"
+    },
+    {
+      "record_id": "hostplant-yazaki1972-4108-inubuna",
+      "insect_id": "species-4108",
+      "plant_name": "イヌブナ",
+      "plant_family": "ブナ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "yazaki-1972-geometrid-larvae pp. 206–207",
+      "notes": "4月8～10日採卵、4月16日孵化 / アラカシおよびイヌブナで中齢までよく摂食し、その後は主にアラカシを食べた / 5月8日潜土したが蛹化せず死亡、利用部位未記載"
+    },
+    {
+      "record_id": "hostplant-kita1972-6128-tabunoki",
+      "insect_id": "species-6128",
+      "plant_name": "タブノキ",
+      "plant_family": "クスノキ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "新葉",
+      "life_stage": "幼虫",
+      "reference": "kita-1972-orthosia p. 196; sugi-1974-orthosia-fausta p. 287",
+      "notes": "1972年6月17日、岩手県沿岸でタブノキ新葉の大発生による食害を観察 / 初報の種同定は推定、同じ発生に由来する蛹3個（雄2、雌1）の交尾器を後報で検討してクロテンキリガ Orthosia fausta と同定 / 初報および同定訂正の後報を併記"
+    },
+    {
+      "record_id": "hostplant-sato1972-4075-suiba",
+      "insect_id": "species-4075",
+      "plant_name": "スイバ",
+      "plant_family": "タデ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "sato-seino-1972-yakushima p. 174",
+      "notes": "屋久島で採集した雌由来の孵化幼虫にスイバを与えて飼育することができたとの記録 / 原報名は Sterrha invalida invalida / 利用部位および成虫羽化の記載なし"
+    },
+    {
+      "record_id": "hostplant-sato1972-3676-noibara",
+      "insect_id": "species-3676",
+      "plant_name": "ノイバラ",
+      "plant_family": "バラ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "sato-seino-1972-yakushima p. 174",
+      "notes": "屋久島志戸子産雌1頭から採卵、孵化幼虫にノイバラを与えて飼育 / 野外で広食性という記述は著者の推定 / 利用部位および成虫羽化の記載なし"
+    },
+    {
+      "record_id": "hostplant-suzuki1972-6033-someiyoshino",
+      "insect_id": "species-6033",
+      "plant_name": "ソメイヨシノ",
+      "plant_family": "バラ科",
+      "observation_type": "飼育（国内）",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "suzuki-saito-1972-cuculliinae p. 159",
+      "notes": "斉藤修が1970年春に強制採卵しソメイヨシノを給餌して多数羽化、羽化は7～9月 / 利用部位は未記載、野外の食草や自然発生期を示す記録ではない"
+    }
+  ],
+  "added_raw": "hostplant-yamashita2010-H467-gama,species-H467,ガマ,ガマ科,飼育（国内）,葉,幼虫,yamashita-takasu-2010-brontispa pp. 145–146,九州大学でガマ（Typha latifolia）の成熟葉を1齢幼虫50頭に給餌 / 原報は45%が成虫まで発育したと報告 / 野外寄主としての確認ではない\r\nhostplant-takasu2010-H467-yaeyamayashi,species-H467,ヤエヤマヤシ,ヤシ科,野外（国内）,葉,幼虫,takasu-et-al-2010-yaeyama p. 141,2007～2009年、八重山諸島の植栽ヤエヤマヤシの若木で葉の加害を確認 / 2007年石垣島では未展開葉から採集した幼虫118頭・蛹41頭を同植物で飼育し、幼虫110頭・蛹41頭が羽化 / 自生の成熟木に重大な被害は確認されなかった\r\nhostplant-chen2024-2630-toumorokoshi,species-2630,トウモロコシ,イネ科,野外（国外）,穂・茎,幼虫,\"chen-et-al-2024-paralipsa pp. 6, 10\",中国雲南省の栽培圃場で2022～2023年、登熟期に穂および茎の幼虫による加害を記録 / 2022年慣行品種R6では100株当たり422.10頭、被害株率94.40% / 幼虫の確認または典型的食害を判定基準とした調査で、野生株や日本の記録ではない\r\nhostplant-funakoshi1987-2640-shirotsumekusa,species-2640,シロツメクサ,マメ科,飼育（国内）,,幼虫,funakoshi-1987-herculia pp. 113–114,1986年7月9日、愛知県で採集した雌由来の幼虫を室内でシロツメクサ（Trifolium repens）により飼育 / 1幼虫は11月に摂食を停止し越冬 / 野外での年2化・終齢越冬は著者の推定、利用部位と植物別の羽化成功は明記なし\r\nhostplant-yazaki1972-4108-arakashi,species-4108,アラカシ,ブナ科,飼育（国内）,,幼虫,yazaki-1972-geometrid-larvae pp. 206–207,4月8～10日採卵、4月16日孵化 / アラカシおよびイヌブナで中齢までよく摂食し、その後は主にアラカシを食べた / 5月8日潜土したが蛹化せず死亡、利用部位未記載\r\nhostplant-yazaki1972-4108-inubuna,species-4108,イヌブナ,ブナ科,飼育（国内）,,幼虫,yazaki-1972-geometrid-larvae pp. 206–207,4月8～10日採卵、4月16日孵化 / アラカシおよびイヌブナで中齢までよく摂食し、その後は主にアラカシを食べた / 5月8日潜土したが蛹化せず死亡、利用部位未記載\r\nhostplant-kita1972-6128-tabunoki,species-6128,タブノキ,クスノキ科,野外（国内）,新葉,幼虫,kita-1972-orthosia p. 196; sugi-1974-orthosia-fausta p. 287,1972年6月17日、岩手県沿岸でタブノキ新葉の大発生による食害を観察 / 初報の種同定は推定、同じ発生に由来する蛹3個（雄2、雌1）の交尾器を後報で検討してクロテンキリガ Orthosia fausta と同定 / 初報および同定訂正の後報を併記\r\nhostplant-sato1972-4075-suiba,species-4075,スイバ,タデ科,飼育（国内）,,幼虫,sato-seino-1972-yakushima p. 174,屋久島で採集した雌由来の孵化幼虫にスイバを与えて飼育することができたとの記録 / 原報名は Sterrha invalida invalida / 利用部位および成虫羽化の記載なし\r\nhostplant-sato1972-3676-noibara,species-3676,ノイバラ,バラ科,飼育（国内）,,幼虫,sato-seino-1972-yakushima p. 174,屋久島志戸子産雌1頭から採卵、孵化幼虫にノイバラを与えて飼育 / 野外で広食性という記述は著者の推定 / 利用部位および成虫羽化の記載なし\r\nhostplant-suzuki1972-6033-someiyoshino,species-6033,ソメイヨシノ,バラ科,飼育（国内）,,幼虫,suzuki-saito-1972-cuculliinae p. 159,斉藤修が1970年春に強制採卵しソメイヨシノを給餌して多数羽化、羽化は7～9月 / 利用部位は未記載、野外の食草や自然発生期を示す記録ではない\r\n",
+  "protected_sha256": {
+    "normalized_data/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "public/insects.csv": "17a3ce73e6dcd7610d09593ce77a73fc7d97b25f3953627b7262b212636331da",
+    "normalized_data/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "public/general_notes.csv": "0402afc6a5d94cad2ff5838c57fa79d27bd9087287b55a3393283d09e254e642",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/instagram_posts.json": "78a21a15d4574bdb1f9fd169b98e6524046dcdd3766f9e7a750073ec96b34831"
+  },
+  "bibliography": {
+    "before_sha256": "25691b21fd744c23ca016c78c096ff713addc4fe7d0061bb486f2bacf846461d",
+    "after_sha256": "fa2066bcc7bb77becd61e225fda805a36479db549f39af03f58d02125d2bc836",
+    "entries": [
+      {
+        "key": "yamashita-takasu-2010-brontispa",
+        "type": "article",
+        "title": "Suitability of Potential Host Plants in Japan for Immature Development of the Coconut Hispine Beetle, Brontispa longissima (Gestro) (Coleoptera: Chrysomelidae)",
+        "authors": [
+          "Ai Yamashita",
+          "Keiji Takasu"
+        ],
+        "year": "2010",
+        "journal": "JARQ",
+        "pages": "143–149",
+        "url": "https://www.jircas.go.jp/sites/default/files/publication/jarq/44-02-06_0.pdf",
+        "pageLinks": {
+          "pp. 145–146": "https://www.jircas.go.jp/sites/default/files/publication/jarq/44-02-06_0.pdf#page=4"
+        },
+        "volume": "44",
+        "issue": "2",
+        "doi": "10.6090/jarq.44.143"
+      },
+      {
+        "key": "takasu-et-al-2010-yaeyama",
+        "type": "article",
+        "title": "An invasive pest Brontispa longissima (Gestro) (Coleoptera: Chrysomelidae) attacks an endemic palm in the Yaeyama Islands, Japan",
+        "authors": [
+          "Keiji Takasu",
+          "Shin-ichi Takano",
+          "K. Konishi",
+          "S. Nakamura"
+        ],
+        "year": "2010",
+        "journal": "Applied Entomology and Zoology",
+        "pages": "137–144",
+        "url": "https://www.jstage.jst.go.jp/article/aez/45/1/45_1_137/_pdf",
+        "pageLinks": {
+          "p. 141": "https://www.jstage.jst.go.jp/article/aez/45/1/45_1_137/_pdf#page=5"
+        },
+        "volume": "45",
+        "issue": "1",
+        "doi": "10.1303/aez.2010.137"
+      },
+      {
+        "key": "chen-et-al-2024-paralipsa",
+        "type": "article",
+        "title": "Toxic Effects of Bt-(Cry1Ab+Vip3Aa) Maize on Storage Pest Paralipsa gularis (Zeller)",
+        "authors": [
+          "Shuang Chen",
+          "Wenhui Wang",
+          "Guodong Kang",
+          "Xianming Yang",
+          "Kongming Wu"
+        ],
+        "year": "2024",
+        "journal": "Toxins",
+        "pages": "92",
+        "url": "https://pdfs.semanticscholar.org/241c/174b1e7d5533fb30aa6fb787695c23a526f9.pdf",
+        "pageLinks": {
+          "pp. 6, 10": "https://pdfs.semanticscholar.org/241c/174b1e7d5533fb30aa6fb787695c23a526f9.pdf#page=10"
+        },
+        "volume": "16",
+        "issue": "2",
+        "doi": "10.3390/toxins16020092"
+      },
+      {
+        "key": "funakoshi-1987-herculia",
+        "type": "article",
+        "title": "A Description of the Immature Stages of Herculia pelasgalis (WALKER) (Lepidoptera, Pyralidae)",
+        "authors": [
+          "船越進太郎"
+        ],
+        "year": "1987",
+        "journal": "蝶と蛾",
+        "pages": "111–114",
+        "url": "https://www.jstage.jst.go.jp/article/lepid/38/2/38_KJ00006597822/_pdf/-char/ja",
+        "pageLinks": {
+          "pp. 113–114": "https://www.jstage.jst.go.jp/article/lepid/38/2/38_KJ00006597822/_pdf/-char/ja#page=3"
+        },
+        "volume": "38",
+        "issue": "2",
+        "doi": "10.18984/lepid.38.2_111"
+      },
+      {
+        "key": "yazaki-1972-geometrid-larvae",
+        "type": "article",
+        "title": "シャクガ科3種の幼虫について",
+        "authors": [
+          "矢崎克巳"
+        ],
+        "year": "1972",
+        "journal": "蛾類通信",
+        "pages": "206–207",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+        "pageLinks": {
+          "pp. 206–207": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=102"
+        },
+        "issue": "72"
+      },
+      {
+        "key": "kita-1972-orthosia",
+        "type": "article",
+        "title": "三陸船越大島に大発生したOrthosia幼虫",
+        "authors": [
+          "喜多斉"
+        ],
+        "year": "1972",
+        "journal": "蛾類通信",
+        "pages": "196",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+        "pageLinks": {
+          "p. 196": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=92"
+        },
+        "issue": "72"
+      },
+      {
+        "key": "sugi-1974-orthosia-fausta",
+        "type": "article",
+        "title": "岩手県船越大島に大発生したOrthosia幼虫はクロテンキリガ",
+        "authors": [
+          "杉繁郎"
+        ],
+        "year": "1974",
+        "journal": "蛾類通信",
+        "pages": "287",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs73-80.pdf",
+        "pageLinks": {
+          "p. 287": "https://publ.moth.jp/tsushin/1-99/jhs73-80.pdf#page=75"
+        },
+        "issue": "77"
+      },
+      {
+        "key": "sato-seino-1972-yakushima",
+        "type": "article",
+        "title": "屋久島3月の蛾",
+        "authors": [
+          "佐藤力夫",
+          "清野昭夫"
+        ],
+        "year": "1972",
+        "journal": "蛾類通信",
+        "pages": "165–175",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+        "pageLinks": {
+          "p. 174": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=74"
+        },
+        "issue": "71"
+      },
+      {
+        "key": "suzuki-saito-1972-cuculliinae",
+        "type": "article",
+        "title": "盛岡市およびその周辺の寒冷期のCuculliinaeの採集記録",
+        "authors": [
+          "鈴木一生",
+          "斉藤修"
+        ],
+        "year": "1972",
+        "journal": "蛾類通信",
+        "pages": "158–162",
+        "url": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf",
+        "pageLinks": {
+          "p. 159": "https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=59"
+        },
+        "issue": "70"
+      }
+    ],
+    "added_raw": "  {\"key\": \"yamashita-takasu-2010-brontispa\", \"type\": \"article\", \"title\": \"Suitability of Potential Host Plants in Japan for Immature Development of the Coconut Hispine Beetle, Brontispa longissima (Gestro) (Coleoptera: Chrysomelidae)\", \"authors\": [\"Ai Yamashita\", \"Keiji Takasu\"], \"year\": \"2010\", \"journal\": \"JARQ\", \"pages\": \"143–149\", \"url\": \"https://www.jircas.go.jp/sites/default/files/publication/jarq/44-02-06_0.pdf\", \"pageLinks\": {\"pp. 145–146\": \"https://www.jircas.go.jp/sites/default/files/publication/jarq/44-02-06_0.pdf#page=4\"}, \"volume\": \"44\", \"issue\": \"2\", \"doi\": \"10.6090/jarq.44.143\"},\n  {\"key\": \"takasu-et-al-2010-yaeyama\", \"type\": \"article\", \"title\": \"An invasive pest Brontispa longissima (Gestro) (Coleoptera: Chrysomelidae) attacks an endemic palm in the Yaeyama Islands, Japan\", \"authors\": [\"Keiji Takasu\", \"Shin-ichi Takano\", \"K. Konishi\", \"S. Nakamura\"], \"year\": \"2010\", \"journal\": \"Applied Entomology and Zoology\", \"pages\": \"137–144\", \"url\": \"https://www.jstage.jst.go.jp/article/aez/45/1/45_1_137/_pdf\", \"pageLinks\": {\"p. 141\": \"https://www.jstage.jst.go.jp/article/aez/45/1/45_1_137/_pdf#page=5\"}, \"volume\": \"45\", \"issue\": \"1\", \"doi\": \"10.1303/aez.2010.137\"},\n  {\"key\": \"chen-et-al-2024-paralipsa\", \"type\": \"article\", \"title\": \"Toxic Effects of Bt-(Cry1Ab+Vip3Aa) Maize on Storage Pest Paralipsa gularis (Zeller)\", \"authors\": [\"Shuang Chen\", \"Wenhui Wang\", \"Guodong Kang\", \"Xianming Yang\", \"Kongming Wu\"], \"year\": \"2024\", \"journal\": \"Toxins\", \"pages\": \"92\", \"url\": \"https://pdfs.semanticscholar.org/241c/174b1e7d5533fb30aa6fb787695c23a526f9.pdf\", \"pageLinks\": {\"pp. 6, 10\": \"https://pdfs.semanticscholar.org/241c/174b1e7d5533fb30aa6fb787695c23a526f9.pdf#page=10\"}, \"volume\": \"16\", \"issue\": \"2\", \"doi\": \"10.3390/toxins16020092\"},\n  {\"key\": \"funakoshi-1987-herculia\", \"type\": \"article\", \"title\": \"A Description of the Immature Stages of Herculia pelasgalis (WALKER) (Lepidoptera, Pyralidae)\", \"authors\": [\"船越進太郎\"], \"year\": \"1987\", \"journal\": \"蝶と蛾\", \"pages\": \"111–114\", \"url\": \"https://www.jstage.jst.go.jp/article/lepid/38/2/38_KJ00006597822/_pdf/-char/ja\", \"pageLinks\": {\"pp. 113–114\": \"https://www.jstage.jst.go.jp/article/lepid/38/2/38_KJ00006597822/_pdf/-char/ja#page=3\"}, \"volume\": \"38\", \"issue\": \"2\", \"doi\": \"10.18984/lepid.38.2_111\"},\n  {\"key\": \"yazaki-1972-geometrid-larvae\", \"type\": \"article\", \"title\": \"シャクガ科3種の幼虫について\", \"authors\": [\"矢崎克巳\"], \"year\": \"1972\", \"journal\": \"蛾類通信\", \"pages\": \"206–207\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf\", \"pageLinks\": {\"pp. 206–207\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=102\"}, \"issue\": \"72\"},\n  {\"key\": \"kita-1972-orthosia\", \"type\": \"article\", \"title\": \"三陸船越大島に大発生したOrthosia幼虫\", \"authors\": [\"喜多斉\"], \"year\": \"1972\", \"journal\": \"蛾類通信\", \"pages\": \"196\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf\", \"pageLinks\": {\"p. 196\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=92\"}, \"issue\": \"72\"},\n  {\"key\": \"sugi-1974-orthosia-fausta\", \"type\": \"article\", \"title\": \"岩手県船越大島に大発生したOrthosia幼虫はクロテンキリガ\", \"authors\": [\"杉繁郎\"], \"year\": \"1974\", \"journal\": \"蛾類通信\", \"pages\": \"287\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs73-80.pdf\", \"pageLinks\": {\"p. 287\": \"https://publ.moth.jp/tsushin/1-99/jhs73-80.pdf#page=75\"}, \"issue\": \"77\"},\n  {\"key\": \"sato-seino-1972-yakushima\", \"type\": \"article\", \"title\": \"屋久島3月の蛾\", \"authors\": [\"佐藤力夫\", \"清野昭夫\"], \"year\": \"1972\", \"journal\": \"蛾類通信\", \"pages\": \"165–175\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf\", \"pageLinks\": {\"p. 174\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=74\"}, \"issue\": \"71\"},\n  {\"key\": \"suzuki-saito-1972-cuculliinae\", \"type\": \"article\", \"title\": \"盛岡市およびその周辺の寒冷期のCuculliinaeの採集記録\", \"authors\": [\"鈴木一生\", \"斉藤修\"], \"year\": \"1972\", \"journal\": \"蛾類通信\", \"pages\": \"158–162\", \"url\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf\", \"pageLinks\": {\"p. 159\": \"https://publ.moth.jp/tsushin/1-99/jhs67-72.pdf#page=59\"}, \"issue\": \"70\"},\n"
+  }
+}
