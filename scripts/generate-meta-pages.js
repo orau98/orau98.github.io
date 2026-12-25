@@ -1,3 +1,4 @@
+import { hasReviewedAodamoIdentity, reviewedAodamoJaNames } from './lib/aodamoReviewedRoutes.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
@@ -1049,6 +1050,7 @@ function normalizePlantImageCandidateBase(value = '') {
 
 function getPlantDetailForMeta(plantName) {
   const basePlantName = String(plantName || '').split(/[（(]/)[0].trim();
+  if (basePlantName === 'コバノトネリコ' && hasReviewedAodamoIdentity(plantDetailIndex)) return plantDetailIndex.アオダモ;
   return plantDetailIndex[plantName] || plantDetailIndex[basePlantName] || {};
 }
 
@@ -1915,7 +1917,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   relatedInsects = uniqueInsects(relatedInsects);
   const plantDetail = getPlantDetailForMeta(dataPlantName);
   const relationById = new Map(relatedInsects.map((insect) => [
-    insect.id, getStaticPlantRelation(insect, dataPlantName, plantDetail, plantPageKey),
+    insect.id, getStaticPlantRelation(insect, dataPlantName, plantDetail, plantPageKey, reviewedAodamoJaNames(plantDetailIndex, dataPlantName)),
   ]));
   const usageById = new Map([...relationById].map(([id, relation]) => [id, relation.usage]));
   const collectionEntries = relatedInsects.flatMap((insect) => {
@@ -3062,7 +3064,7 @@ async function generateMetaPages() {
       // 古い和名キーを消さず、植物詳細が付く正規名側にも同じ採集証拠を加える。
       const detail = getPlantDetailForMeta(plantName);
       const insects = uniqueInsects([
-        ...collectionMetaPlantKeys(plantName, detail, plantPageKey).flatMap((key) => hostPlantsMap.get(key) || []),
+        ...collectionMetaPlantKeys(plantName, detail, plantPageKey, reviewedAodamoJaNames(plantDetailIndex, plantName)).flatMap((key) => hostPlantsMap.get(key) || []),
         ...collectionInsectsForDetail(detail),
       ]);
       if (!isValidPlantName(plantName)) {
@@ -3399,7 +3401,7 @@ function generateMetaIndexes(indexData) {
       const butterflyIds = new Set(
         insects
           .filter((insect) => insect?.type === 'butterfly' && insect?.id
-            && getStaticPlantRelation(insect, plantName, detail, plantPageKey).isUse)
+            && getStaticPlantRelation(insect, plantName, detail, plantPageKey, reviewedAodamoJaNames(plantDetailIndex, plantName)).isUse)
           .map((insect) => insect.id)
           .filter(isIndexableButterfly),
       );

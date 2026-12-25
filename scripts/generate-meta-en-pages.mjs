@@ -1,3 +1,4 @@
+import { hasReviewedAodamoIdentity } from './lib/aodamoReviewedRoutes.mjs';
 import { splitPlantScientificTypography } from '../src/utils/plantScientificTypography.js';
 import { getPreviousPlantMetaSlug, getRetainedPlantMetaSlug } from './lib/plantMetaSlugHistory.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
@@ -1590,6 +1591,14 @@ async function generateEnglishMetaPages() {
       }
     });
 
+  if (hasReviewedAodamoIdentity(plantDetails) && plantRecords.has('アオダモ') && !plantRecords.has('コバノトネリコ')) {
+    queueLegacyRedirect(
+      '/en/plant/' + encodeURIComponent('コバノトネリコ') + '/index.html',
+      buildPlantPath('アオダモ', 'en'),
+      'Fraxinus lanuginosa f. serrata | Plant profile from Japan',
+      'taxonomy-merge',
+    );
+  }
   const indexableInsectEntriesByType = new Map();
   SECTION_CONFIGS.forEach((section) => {
     const indexableEntries = (insectEntriesByType.get(section.type) || []).filter((entry) =>

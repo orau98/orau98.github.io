@@ -52,22 +52,22 @@ export function collectionMetaRecordsForPlant(insect, plantName, detail = {}, no
   );
 }
 
-export function collectionMetaPlantKeys(plantName, detail, normalize) {
+export function collectionMetaPlantKeys(plantName, detail, normalize, reviewedNames = []) {
   const canonical = normalize(plantName);
   // 現行の和名別名ページは残す。出典を保持した正規名ページのときだけ、
   // その植物に属する別名キーも読む（同形異義語は対象外）。
   const aliases = detail?.collectionInsects?.length && Array.isArray(detail.aliases) ? detail.aliases : [];
   return [...new Set([
-    canonical, ...aliases.filter(isUnambiguousPlantAlias).map(normalize),
+    canonical, ...aliases.filter(isUnambiguousPlantAlias).map(normalize), ...reviewedNames.map(normalize),
   ].filter(Boolean))];
 }
 
 // Both the plant profile and its directory use the same relationship rule.
 // A collection/oviposition-only association is related but not plant use.
 // A separate host/flower/dead-leaf record on the same plant is retained.
-export function getStaticPlantRelation(insect, plantName, detail = {}, normalize = value => value) {
+export function getStaticPlantRelation(insect, plantName, detail = {}, normalize = value => value, reviewedNames = []) {
   const canonical = normalize(plantName);
-  const aliases = new Set(collectionMetaPlantKeys(plantName, detail, normalize));
+  const aliases = new Set(collectionMetaPlantKeys(plantName, detail, normalize, reviewedNames));
   const normalizeUsageName = (name) => {
     const key = normalize(name);
     return aliases.has(key) ? canonical : key;
