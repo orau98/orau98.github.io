@@ -1,3 +1,4 @@
+import {projectThirteenthPriorRaw} from './helpers/thirteenth-taxonomy-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -10,7 +11,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const rows=raw=>{const {data,errors}=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(errors,[]);return data;};
 const toRoute=r=>({id:r.insect_id,type:'moth',name:r.japanese_name,scientificName:r.scientific_name,genus:r.genus,species:r.species});
 test('two exact species identity repairs preserve raw IDs, existing relations and canonical paths',()=>{
- const raw=read('normalized_data/insects.csv');assert.deepEqual(raw,read('public/insects.csv'));assert.equal(sha(raw),twelfth.after_sha256);
+ const current=read('normalized_data/insects.csv');assert.deepEqual(current,read('public/insects.csv'));const raw=projectThirteenthPriorRaw(current,'insects');assert.equal(sha(raw),twelfth.after_sha256);
  const priorRaw=projectTwelfthPriorRaw(raw,'insects',{strict:true});assert.equal(sha(priorRaw),twelfth.before_sha256);
  const live=rows(raw),prior=rows(priorRaw);assert.equal(live.length,twelfth.row_count);
  const changes=new Map(twelfth.changes.map(c=>[c.before.insect_id,c]));

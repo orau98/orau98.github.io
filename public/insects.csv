@@ -669,7 +669,7 @@ species-0639,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Zelleria,,japo
 species-0640,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Zelleria,,silvicolella,,Moriuti,1977,ハシドイコスガ,,,,"Zelleria silvicolella Moriuti, 1977",,,
 species-0641,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,lichneuta,,Meyrick,1918,ホソバコスガ,,,,"Xyrosaris lichneuta Meyrick, 1918",,,
 species-0642,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,sp. 1,,,,ウスモンホソバコスガ,,,,Xyrosaris sp. 1,,,"文献での暫定表記は「Xyrosaris sp. 1 of Oku, 2003」。"
-species-0643,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,sp. 2,,,,ヒメホソバコスガ,,,,Xyrosaris sp. 2,,,"文献での暫定表記は「Xyrosaris sp. 2 of Oku, 2003」。"
+species-0643,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,insularis,,Ponomarenko & Beljaev,2023,ヒメホソバコスガ,,,,"Xyrosaris insularis Ponomarenko & Beljaev, 2023",,,"文献での暫定表記は「Xyrosaris sp. 2 of Oku, 2003」。"
 species-0644,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Klausius,,minor,,Moriuti,1977,ヒメシロジスガ,,,,"Klausius minor Moriuti, 1977",,,
 species-0645,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Klausius,,major,,Moriuti,1977,オオシロジスガ,,,,"Klausius major Moriuti, 1977",,,
 species-0646,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Lampresthia,,lucella,,Moriuti,1977,キエリヒメスガ,,,,"Lampresthia lucella Moriuti, 1977",,,
@@ -761,7 +761,7 @@ species-0731,Tonzidae,カイハネガ科,,,,,Tonza,,citrorrhoa,,Meyrick,1905,エ
 species-0732,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,artemisiella,,Moriuti,1972,ヨモギハモグリコガ,,,,"Digitivalva artemisiella Moriuti, 1972",,,
 species-0733,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,hemiglypha,,Diakonoff & Arita,1976,チビカザリコガ,,,,"Digitivalva hemiglypha Diakonoff & Arita, 1976",,,
 species-0734,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,sibirica,,(Toll),1958,ダンダラコガ,,,,"Digitivalva sibirica (Toll, 1958)",,,
-species-0735,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,sp.,,,,ヒイロギンスジコガ,,,,Digitivalva sp.,,未同定種の追加,"文献での暫定表記は「Digitivalva sp. of Suzuki et al., 2018」。"
+species-0735,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalva,,bella,,"Zhang, Yagi & Hirowatari",2024,ヒイロギンスジコガ,,,,"Digitivalva bella Zhang, Yagi & Hirowatari, 2024",,未同定種の学名確定,"文献での暫定表記は「Digitivalva sp. of Suzuki et al., 2018」。"
 species-0736,Acrolepiidae,アトヒゲコガ科,,,,,Digitivalvopsis,,paradoxa,,(Moriuti),1982,アトシロモンコガ,,,,"Digitivalvopsis paradoxa (Moriuti, 1982)",,,
 species-0737,Acrolepiidae,アトヒゲコガ科,,,,,Acrolepiopsis,,clavivalvatella,,Moriuti,1972,キマダラコガ,,,,"Acrolepiopsis clavivalvatella Moriuti, 1972",,,
 species-0738,Acrolepiidae,アトヒゲコガ科,,,,,Acrolepiopsis,,orchidophaga,,Moriuti,1982,ウチョウランハモグリコガ,,,,"Acrolepiopsis orchidophaga Moriuti, 1982",,,
