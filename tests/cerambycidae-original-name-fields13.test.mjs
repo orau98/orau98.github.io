@@ -1,3 +1,4 @@
+import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import {projectLonghornPage1Raw} from './helpers/longhorn-page-batch1-successor.mjs';
 import {projectJhj40PriorCsv} from './helpers/jhj40-successor.mjs';
 import {projectNonblank97ToPriorCsv} from './helpers/plantNonblank97History.mjs';
@@ -35,7 +36,7 @@ test('13 original longhorn name-component corrections keep all raw linked rows, 
  assert.deepEqual(Object.keys(currentVerifiedNonTargetSha256).sort(),Object.keys(fixture.non_target_raw_sha256).sort());
  for(const [path,hex] of Object.entries(currentVerifiedNonTargetSha256)){
   const raw=read('../'+path);
-  const prior=path==='normalized_data/plant_profiles.csv'?projectBoundary3ToPriorCsv(projectBlank40ToPriorCsv(projectBlank60ToPriorCsv(projectNonblank97ToPriorCsv(raw)))):['normalized_data/hostplants.csv','public/hostplants.csv'].includes(path)?projectJhj40PriorCsv(Buffer.from(raw,'utf8')):path.endsWith('/general_notes.csv')?projectLonghornPage1Raw(raw):raw;
+  const prior=path==='normalized_data/plant_profiles.csv'?projectBoundary3ToPriorCsv(projectBlank40ToPriorCsv(projectBlank60ToPriorCsv(projectNonblank97ToPriorCsv(raw)))):['normalized_data/hostplants.csv','public/hostplants.csv'].includes(path)?projectJhj40PriorCsv(Buffer.from(projectSigeruiPriorCsv(raw),'utf8')):path.endsWith('/general_notes.csv')?projectLonghornPage1Raw(raw):raw;
   assert.equal(createHash('sha256').update(prior).digest('hex'),hex,path);
  }
  const jezo=by.get('species-23070');assert.equal(jezo.species,'nubilis');assert.equal(jezo.author,'Matsushita');

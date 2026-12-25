@@ -1,3 +1,4 @@
+import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import {projectLonghornPage1Raw} from './helpers/longhorn-page-batch1-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -31,5 +32,5 @@ test('55 direct original habitat records only, eight independently rejected orig
  assert.throws(()=>projectHabitat55ToPriorCsv(previous));
  const currentVerifiedNonTargetSha256={"normalized_data/insects.csv":"da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44","public/insects.csv":"da8d9032c407d44174142b745e00af53c3def7915d44eb6d391084cd6d233e44","normalized_data/hostplants.csv":"ba3ecec789a89024d47b35b1d3908c5d16540125458c087d9ac40b3bc61d1ddd","public/hostplants.csv":"ba3ecec789a89024d47b35b1d3908c5d16540125458c087d9ac40b3bc61d1ddd","normalized_data/general_notes.csv":"243040b642d1a27620078dac1141398c34c57d5b9c07a4d1cb31c7cbab640025"};
  assert.deepEqual(Object.keys(currentVerifiedNonTargetSha256).sort(),Object.keys(f.other_csv_sha256).sort());
- for(const [p,sha] of Object.entries(currentVerifiedNonTargetSha256)){const raw=fs.readFileSync(new URL('../'+p,import.meta.url));assert.equal(createHash('sha256').update(p.endsWith('/general_notes.csv')?projectLonghornPage1Raw(raw):raw).digest('hex'),sha,p);}
+ for(const [p,sha] of Object.entries(currentVerifiedNonTargetSha256)){const raw=fs.readFileSync(new URL('../'+p,import.meta.url));assert.equal(createHash('sha256').update(p.endsWith('/general_notes.csv')?projectLonghornPage1Raw(raw):p.endsWith('/hostplants.csv')?projectSigeruiPriorCsv(raw.toString()):raw).digest('hex'),sha,p);}
 });
