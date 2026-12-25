@@ -1,0 +1,63 @@
+{
+  "parent": "24f9d8c40dd0a32659c2678bd5672adb38b37057",
+  "base_tree": "c2b6bb805200e95d8e7cbebd8eb91dad05d0b863",
+  "raw": [
+    {
+      "record_id": "hostplant-002880",
+      "insect_id": "species-4859",
+      "plant_name": "シロタエギク",
+      "plant_family": "キク科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "幼虫",
+      "reference": "日本産蛾類標準図鑑2",
+      "notes": ""
+    }
+  ],
+  "profile_rows": [],
+  "source": {
+    "printed_page": 167,
+    "literal": "シロタエギク（キク科）",
+    "local_raster_sha256": "7f7020e2619774c570eb1f9f360a37af36a8a54ce9ca6d06645ca38903314a93",
+    "scope": "Japanese source name only; no original scientific plant identification or direct feeding inference",
+    "botanical_authority": [
+      "https://ir.kagoshima-u.ac.jp/record/2000232/files/24359807_v75_p1-33.pdf#page=32",
+      "https://powo.science.kew.org/taxon/77075194-1",
+      "https://powo.science.kew.org/taxon/190217-1"
+    ]
+  },
+  "ylist_before": {
+    "シロタエギク": {
+      "familyJp": "キク科",
+      "familyEn": "Asteraceae",
+      "orderJp": "キク目",
+      "orderEn": "ASTERALES",
+      "scientificName": "Jacobaea maritima",
+      "aliases": []
+    },
+    "シラタエヤグルマギク": {
+      "familyJp": "キク科",
+      "familyEn": "Asteraceae",
+      "orderJp": "キク目",
+      "orderEn": "ASTERALES",
+      "scientificName": "Centaurea cineraria",
+      "aliases": [
+        "シロタエギク"
+      ]
+    }
+  },
+  "alias_before": {
+    "シロタエギク": "シラタエヤグルマギク",
+    "シラタエヤグルマギク": null
+  },
+  "protected_sha256": {
+    "normalized_data/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "normalized_data/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "normalized_data/general_notes.csv": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f",
+    "normalized_data/plant_profiles.csv": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "public/insects.csv": "c535375d5d1758c1f9c5719e6630b12eef44ac149eeeaa4a02865937b8681670",
+    "public/hostplants.csv": "f0b48ad18d29c24c3724fbfd2d47a61da83b950bc04cdbecd4cd3407ffb8491c",
+    "public/general_notes.csv": "d026a68686009d24b33eace45f75ecdf0c442fe9d18d2082eb23ac1d1f42c03f"
+  }
+}
