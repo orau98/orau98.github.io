@@ -1,3 +1,4 @@
+import {projectEighthPriorRaw,projectEighthPriorHostRows,projectEighthPriorBibliography} from './eighth-nine-page-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,6 +7,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/seventh-six-source
 assert.equal(shaSeventh(bytes),'724070e4755fa9ba244d2c559bb8ac484600c20f25efa9e7944dfe31d2f60b51');
 export const seventh=JSON.parse(bytes);
 export function projectSeventhPriorRaw(input,table,{strict=false}={}){
+ input=projectEighthPriorRaw(input,table);
  const f=seventh.tables[table];assert(f,table);
  const raw=input.toString('utf8'),hash=shaSeventh(raw);
  if(hash!==f.after_sha256){
@@ -25,9 +27,10 @@ export function projectSeventhPriorRaw(input,table,{strict=false}={}){
 }
 export function projectSeventhHistoricRead(path,input){
  const m=path.match(/(?:^|\/)(insects|hostplants|general_notes)\.csv$/);
- return m?projectSeventhPriorRaw(input,m[1]):input;
+ return m?projectSeventhPriorRaw(input,m[1]):projectEighthPriorBibliography(path,input);
 }
 export function projectSeventhPriorHostRows(input){
+ input=projectEighthPriorHostRows(input);
  const f=seventh.tables.hostplants,update=f.changes.find(c=>c.after!==null),archive=f.changes.find(c=>c.after===null);
  const i=input.findIndex(r=>r.record_id===update.id),a=input.findIndex(r=>r.record_id===archive.id);
  if(i<0||a>=0)return input;
