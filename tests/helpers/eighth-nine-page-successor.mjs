@@ -1,3 +1,4 @@
+import {projectNinthPriorRaw,projectNinthPriorHostRows,projectNinthPriorBibliography} from './ninth-three-host-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ assert.equal(shaEighth(bytes),'2410d6135c4c79f0ce77398efa310271ba85847c6114da394
 export const eighth=JSON.parse(bytes);
 export function projectEighthPriorRaw(input,table,{strict=false}={}){
  if(table!=='hostplants')return input;
+ input=projectNinthPriorRaw(input,table);
  const f=eighth,raw=input.toString('utf8'),hash=shaEighth(raw);
  if(hash!==f.after_sha256){
   if(strict)assert.equal(hash,f.after_sha256,'exact eighth successor');
@@ -19,6 +21,7 @@ export function projectEighthPriorRaw(input,table,{strict=false}={}){
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectEighthPriorHostRows(input){
+ input=projectNinthPriorHostRows(input);
  if(input.length!==eighth.row_count)return input;
  const m=new Map(input.map(r=>[r.record_id,r]));
  if(!eighth.changes.every(c=>JSON.stringify(m.get(c.id))===JSON.stringify(c.after)))return input;
@@ -28,6 +31,7 @@ export function projectEighthPriorHostRows(input){
 }
 
 export function projectEighthPriorBibliography(path,input,{strict=false}={}){
+ input=projectNinthPriorBibliography(path,input);
  const f=eighth.bibliography[path];if(!f)return input;
  const raw=input.toString('utf8'),hash=shaEighth(raw);
  if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact eighth bibliography successor');return input;}
