@@ -14,7 +14,7 @@ import { createProfileIconSprite } from './lib/profileIconSprite.mjs';
 import { createProfileMarkupCompactor } from './lib/compactProfileMarkup.mjs';
 import { compactLegacyProfileHead, compactSocialCards } from './lib/compactLegacyProfileHead.mjs';
 import { isIndexablePlantProfile } from './lib/dataLiteBuilders.mjs';
-import { retainedPlantMetaRoutes, retainedPlantCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
+import { retainedPlantMetaRoutes, retainedPlantCleanRoutes, reviewedFamilyAliasCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 
 // Keep a small margin below GitHub Pages' 1 GiB published-site limit.
 const MAX_PAGES_DIST_BYTES = 980 * 1024 * 1024;
@@ -1226,7 +1226,7 @@ const ensurePlantProfileRouteShells = () => {
         recordPlantSeoRoute(locale, plantName, shellHtml);
       }
       // Exact reviewed botanical entrances, independent of obsolete or misrouted host relations.
-      for (const [previousName,targetPath] of retainedPlantCleanRoutes(plantDetails,locale)) {
+      for (const [previousName,targetPath] of [...retainedPlantCleanRoutes(plantDetails,locale),...reviewedFamilyAliasCleanRoutes(plantDetails,locale)]) {
         if (Object.hasOwn(searchablePlants,previousName)) throw new Error(`Separate record conflicts with retained alias: ${previousName}`);
         const cleanHtml=readTextIfExists(cleanRouteShellFile(targetPath));
         if (!cleanHtml || extractCanonicalPath(cleanHtml)!==targetPath) throw new Error(`Missing exact retained plant canonical: ${targetPath}`);

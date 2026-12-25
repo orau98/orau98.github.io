@@ -1,4 +1,4 @@
-import { retainedPlantCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
+import { retainedPlantCleanRoutes, reviewedFamilyAliasCleanRoutes } from './lib/retainedPlantMetaRoutes.mjs';
 import fs from 'fs';
 import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
@@ -1162,7 +1162,7 @@ for (const segment of insectProfileSegments.filter((segment) => segment !== 'but
 
 for (const localePrefix of ['', 'en']) {
   const locale=localePrefix?'en':'ja';
-  const exactRetainedEntrances=new Map(retainedPlantCleanRoutes(readDistJson('assets/data-lite/plant-details.json'),locale));
+  const exactRetainedEntrances=new Map([...retainedPlantCleanRoutes(readDistJson('assets/data-lite/plant-details.json'),locale),...reviewedFamilyAliasCleanRoutes(readDistJson('assets/data-lite/plant-details.json'),locale)]);
   const routeRoot = path.join(DIST_DIR, ...(localePrefix ? [localePrefix, 'plant'] : ['plant']));
   for (const entry of fs.readdirSync(routeRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;

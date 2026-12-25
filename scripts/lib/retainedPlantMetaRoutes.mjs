@@ -75,3 +75,27 @@ export function reviewedViciaJaStaticNames(plantDetails,name) {
   return ['カラスノエンドウ','ヤハズエンドウ'].includes(name)&&reviewedViciaRoute2Identity(plantDetails)
     ? ['カラスノエンドウ','ヤハズエンドウ'] : [];
 }
+
+// Two independently authenticated species-level vernacular pairs. The alias
+// must already be unambiguous in the exact canonical flora detail; neither
+// relation nor raw evidence is created here.
+const REVIEWED_FAMILY_ALIAS2 = [
+  ['アカメヤナギ','マルバヤナギ','Salix chaenomeloides','ヤナギ科','日本の野生植物 第2巻','44','23'],
+  ['ニセアカシア','ハリエンジュ','Robinia pseudoacacia','マメ科','日本の野生植物 第1巻','476','239'],
+];
+function verifiedFamilyAlias2(details) {
+  return REVIEWED_FAMILY_ALIAS2.filter(([alias,canonical,scientific,family,source,printed,page])=>{
+    const p=details?.[canonical];
+    return p?.scientificName===scientific && p?.familyName===family
+      && p.profile?.source===source && p.profile?.printedPage===printed && p.profile?.page===page
+      && p.aliases?.includes(alias) && !p.ambiguousAliases?.includes(alias) && !details?.[alias]
+      && !Object.entries(details||{}).some(([name,detail])=>name!==canonical&&detail.aliases?.includes(alias));
+  });
+}
+export function reviewedFamilyAliasCleanRoutes(details,locale) {
+  return locale==='en'?verifiedFamilyAlias2(details).map(([alias,canonical])=>[alias,buildPlantPath(canonical,'en')]):[];
+}
+export function reviewedFamilyAliasJaStaticNames(details,name) {
+  if(!REVIEWED_FAMILY_ALIAS2.some(([alias,canonical])=>name===alias||name===canonical))return [];
+  return verifiedFamilyAlias2(details).find(([alias,canonical])=>name===alias||name===canonical)?.slice(0,2)||[];
+}

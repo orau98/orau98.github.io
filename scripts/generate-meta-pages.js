@@ -1,4 +1,4 @@
-import { reviewedViciaJaStaticNames } from './lib/retainedPlantMetaRoutes.mjs';
+import { reviewedViciaJaStaticNames, reviewedFamilyAliasJaStaticNames } from './lib/retainedPlantMetaRoutes.mjs';
 import { formatFloraOccurrence } from '../src/utils/floraOccurrences.js';
 import { getInsectSeasonText } from '../src/utils/insectDetailNotes.js';
 import { getPlantUsage, getSubstrateLabels, getPlantInsectUsage, uniqueInsects } from './lib/plantUsage.mjs';
@@ -1915,7 +1915,7 @@ function generatePlantHTML(plantName, relatedInsects, plantImages, originalPlant
   const dataPlantName = originalPlantName || plantName;
   relatedInsects = uniqueInsects(relatedInsects);
   const plantDetail = getPlantDetailForMeta(dataPlantName);
-  const reviewedNames=reviewedViciaJaStaticNames(plantDetailIndex,dataPlantName);
+  const reviewedNames=[...reviewedViciaJaStaticNames(plantDetailIndex,dataPlantName),...reviewedFamilyAliasJaStaticNames(plantDetailIndex,dataPlantName)];
   const relationById = new Map(relatedInsects.map((insect) => [
     insect.id, getStaticPlantRelation(insect, dataPlantName, plantDetail, plantPageKey,reviewedNames),
   ]));
@@ -3063,7 +3063,7 @@ async function generateMetaPages() {
     plantPageNames.forEach((plantName) => {
       // 古い和名キーを消さず、植物詳細が付く正規名側にも同じ採集証拠を加える。
       const detail = getPlantDetailForMeta(plantName);
-      const reviewedNames=reviewedViciaJaStaticNames(plantDetailIndex,plantName);
+      const reviewedNames=[...reviewedViciaJaStaticNames(plantDetailIndex,plantName),...reviewedFamilyAliasJaStaticNames(plantDetailIndex,plantName)];
       const keys=new Set([...collectionMetaPlantKeys(plantName,detail,plantPageKey),...reviewedNames.map(plantPageKey)]);
       const insects = uniqueInsects([
         ...[...keys].flatMap((key) => hostPlantsMap.get(key) || []),
