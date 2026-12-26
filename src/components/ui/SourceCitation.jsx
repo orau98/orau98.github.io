@@ -54,6 +54,7 @@ export default function SourceCitation({
   resolveLinks = true,
   collapsible = false,
   renderRow,
+  renderDetails,
   describedBy,
   className = '',
 }) {
@@ -83,7 +84,7 @@ export default function SourceCitation({
     );
     const panel = (
       <div id={panelId} hidden={!expanded} className={renderRow ? 'mt-1' : undefined}>
-        {expanded && <SourceReferenceList items={items} label={countLabel} isEnglish={isEnglish} />}
+        {expanded && <SourceReferenceList items={items} label={countLabel} isEnglish={isEnglish} renderDetails={renderDetails} />}
       </div>
     );
 

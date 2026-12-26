@@ -522,10 +522,18 @@ for (const [plant, part, insect] of [
 
 const identificationProfileHtml = readPublicText('meta/plant/グスクカンアオイ.html');
 assert(
-  identificationProfileHtml.includes('類似種との見分け方') &&
-    identificationProfileHtml.includes('比較対象') &&
+  identificationProfileHtml.includes('トリガミネカンアオイは花形が似る') &&
+    !identificationProfileHtml.includes('<dt>比較対象</dt>') &&
     identificationProfileHtml.includes('日本の野生植物'),
   'a profile-only plant with audited identification traits must get a source-backed static page',
+);
+
+const akagashi = readPublicText('meta/plant/アカガシ.html');
+assert(
+  /葉は長い楕円形[^<]+<\/p><p>ハナガガシ[^<]+<\/p>\s*<dl>\s*<dt>分布/.test(akagashi) &&
+    akagashi.includes('葉の見分け方　560頁（コナラ属の検索表）') &&
+    akagashi.includes('分布　562頁（アカガシの種別解説）'),
+  'Akagashi must present leaf traits before distribution, with the right pages',
 );
 
 const indexableProfileName = 'アカミノルイヨウショウマ';

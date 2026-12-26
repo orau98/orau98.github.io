@@ -1,3 +1,4 @@
+import {projectPlantSpecimenRead} from './helpers/plantNonblank97History.mjs';
 import {projectElevenMothNomenclaturePriorCsv,projectElevenRouteHistoryPrior} from './helpers/eleven-moth-nomenclature-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -21,7 +22,7 @@ test('seven independently original-verified butterfly species are exact append-o
   assert(!before.some(r=>r.insect_id===c.id||r.japanese_name===c.after.japanese_name||(r.genus===c.after.genus&&r.species===c.after.species)));
   assert.equal(c.after.notes,'');assert.equal(c.after.subspecies,'');
  }
- for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected_sha256))assert.equal(sha(projectPlantSpecimenRead(p,read(p))),h,p);
  for(const p of ['public/hostplants.csv','public/general_notes.csv'])assert(rows(read(p)).every(r=>!ids.has(r.insect_id)));
  assert.throws(()=>projectButterfly7PriorCsv(prior));
  const parsed=parseCsv(raw);

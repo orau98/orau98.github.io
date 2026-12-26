@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { renderPlantProfileSections } from '../scripts/lib/meta/ja/plantProfile.mjs';
-import { buildAdditionalPlantProfileEntries, buildPlantProfileFacts } from '../src/utils/plantProfileFacts.js';
+import { buildAdditionalPlantProfileEntries, buildPlantProfileFacts, plantProfilePresentation } from '../src/utils/plantProfileFacts.js';
 
 const read = (facts) => facts.map(({ label, value }) => `${label}: ${value}`);
 
@@ -19,7 +19,18 @@ test('生活型・高さだけでは欄を作らず、静的ページでも分�
   assert.equal(renderPlantProfileSections('アカガシ', { profile }), '');
   const html = renderPlantProfileSections('アカガシ', { profile: { ...profile, distribution: '本州・四国・九州' } });
   assert.doesNotMatch(html, /常緑高木|幹の高さ/);
-  assert.match(html, /<dt>分布<\/dt>\s*<dd>本州・四国・九州<\/dd>\s*<\/dl>\s*<p class="profile-source">.*日本の野生植物 第1巻 p\.562/);
+  assert.match(html, /<h3>分布<\/h3>\s*<p>本州・四国・九州<\/p>\s*<p class="profile-source">.*日本の野生植物 第1巻 p\.562/);
+  assert.doesNotMatch(html, /<dt>|特徴/);
+  const fields = buildPlantProfileFacts({ flowerPeriod: '4月' }, false);
+  assert.deepEqual(plantProfilePresentation(fields, false), { heading: '花期', paragraphs: ['4月'], fields: [] });
+});
+
+test('比較名は本文に独立して現れたときだけ重複を省く', () => {
+  const present = text => plantProfilePresentation(buildPlantProfileFacts({
+    similarTaxa: 'ツガ', distinguishingFeatures: text, distribution: '本州',
+  }, false), false);
+  assert.deepEqual(present('ツガより高所に生える').fields.map(fact => fact.key), ['distribution']);
+  assert.deepEqual(present('コメツガの葉は短い').fields.map(fact => fact.key), ['distribution', 'similarTaxa']);
 });
 
 test('別の名前のプロフィールは、出典上の名前・学名・科名を先頭に置き、記載がなければそう示す', () => {

@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { createHash } from 'crypto';
 import Papa from 'papaparse';
+import { attachPlantIdentificationKeys } from './lib/plantIdentificationKeys.mjs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
@@ -112,7 +113,7 @@ async function build() {
     path.join(ROOT, 'normalized_data', 'plant_profiles.csv'),
     path.join(PUBLIC_DIR, 'plant_profiles.csv'),
   ]);
-  const plantProfiles = plantProfilesCsv ? parseCsv(plantProfilesCsv) : [];
+  const plantProfiles = attachPlantIdentificationKeys(parseCsv(plantProfilesCsv));
   const floraCsv = readText(path.join(ROOT, 'data/source_audits/ndl-flora-occurrences-2026-12-05.csv'));
   const floraOccurrences = floraCsv ? parseCsv(floraCsv) : [];
 

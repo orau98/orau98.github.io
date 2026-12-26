@@ -1,3 +1,4 @@
+import { specimenReview } from '../../scripts/lib/plantOriginalSuccessors20261223.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -17,7 +18,27 @@ const [spelling2355]=JSON.parse(spelling2355Bytes).changes;
 const rankZero5Bytes=fs.readFileSync(new URL('../../data/source_audits/plant-profile-rank-zero5-2026-12-25.json',import.meta.url));
 assert.equal(createHash('sha256').update(rankZero5Bytes).digest('hex'),'035d89e13f8436b43be18f107202a4a48d9b314c49978a3c681161ca55dbf4e1');
 const rankZero5=JSON.parse(rankZero5Bytes);
+export function projectSpecimenToPriorCsv(raw) {
+ const { id, before, after, prior_sha256, after_sha256 } = specimenReview;
+ assert.equal(createHash('sha256').update(raw).digest('hex'), after_sha256);
+ const parsed = parseCsv(raw);
+ const { __recordIndex, ...row } = toObjects(parsed).find(r => r.profile_id === id);
+ assert.deepEqual(row, after);
+ assert.deepEqual(after, { ...before, distribution: '熊本県五家荘で1957年に採集された標本に基づく記録' });
+ const prior = applyEdits(raw, parsed.records, [
+   { recordIndex: __recordIndex, fieldIndex: parsed.header.indexOf('distribution'), newValue: before.distribution },
+ ]);
+ assert.equal(createHash('sha256').update(prior).digest('hex'), prior_sha256);
+ return prior;
+}
+// Unrelated audit snapshots use the exact pre-specimen bytes. Keep the caller's input type.
+export function projectPlantSpecimenRead(path, input) {
+ if (path !== 'normalized_data/plant_profiles.csv') return input;
+ const prior = projectSpecimenToPriorCsv(input.toString('utf8'));
+ return Buffer.isBuffer(input) ? Buffer.from(prior) : prior;
+}
 export function projectRankZero5ToPriorCsv(raw) {
+ raw = projectSpecimenToPriorCsv(raw);
  assert.equal(createHash('sha256').update(raw).digest('hex'),rankZero5.after_plant_sha256);
  const parsed=parseCsv(raw),by=new Map(toObjects(parsed).map(({__recordIndex,...row})=>[row.profile_id,{row,index:__recordIndex}]));
  assert.equal(by.size,4884);assert.equal(rankZero5.changes.length,5);
