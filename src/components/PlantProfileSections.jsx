@@ -15,7 +15,7 @@ const ProfileFactList = ({ facts, compact = false }) => (
         <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
           {fact.label}
         </dt>
-        <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
+        <dd className="mt-1 text-pretty text-sm leading-6 text-slate-800 [word-break:auto-phrase] dark:text-slate-100">
           {fact.isScientificName ? formatPlantScientificNameReact(fact.value) : fact.value}
         </dd>
       </div>
