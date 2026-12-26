@@ -7,10 +7,47 @@ import {
   buildHostPlantDataset,
 } from '../scripts/lib/dataLiteBuilders.mjs';
 import { buildPlantCanonicalMaps, mergePlantEntries } from '../src/utils/plantListMerge.js';
+import { classifyPlantInsects, collectPlantRelationMembers } from '../src/utils/plantInsectRelations.js';
 
 const read = (name) => fs.readFileSync(new URL('../normalized_data/' + name, import.meta.url), 'utf8');
 const ylist = JSON.parse(read('ylist-lite.json'));
 const rows = Papa.parse(read('plant_profiles.csv'), { header: true, skipEmptyLines: true }).data;
+
+test('アオバセセリの本土と沖縄の食草を区別し、ヤンバルアワブキの甲虫をサクノキに載せない', () => {
+  const hosts = Papa.parse(read('hostplants.csv'), { header: true, skipEmptyLines: true }).data;
+  const plants = ['サクノキ', 'ヤンバルアワブキ'];
+  const records = hosts.filter(row => plants.includes(row.plant_name));
+  const insects = Papa.parse(read('insects.csv'), { header: true, skipEmptyLines: true }).data
+    .filter(row => records.some(host => host.insect_id === row.insect_id))
+    .map(({ insect_id: id, japanese_name: name }) => ({
+      id, name,
+      hostPlantsDetailed: records.filter(row => row.insect_id === id).map(row => ({
+        name: row.plant_name, family: row.plant_family, lifeStage: row.life_stage,
+      })),
+    }));
+  const expected = plant => insects.filter(i => i.hostPlantsDetailed.some(h => h.name === plant))
+    .map(i => i.name).sort();
+  assert.deepEqual(expected('サクノキ'), ['アオバセセリ']);
+  assert.ok(expected('ヤンバルアワブキ').includes('アオバセセリ'));
+  assert.ok(expected('ヤンバルアワブキ').includes('コゲチャフタモンヒゲナガカミキリ'));
+  const snapshot = structuredClone(ylist);
+  for (const ordered of [insects, insects.toReversed()]) {
+    const { plantDetails, resolvedYList, hostPlantsMap } = buildHostPlantDataset(ordered, ylist, rows);
+    assert.equal(resolvedYList.aliasToCanonical.ヤンバルアワブキ, 'フシノハアワブキ');
+    assert.equal(buildPlantCanonicalMaps(plantDetails).aliasToCanonical.get('ヤンバルアワブキ'), 'フシノハアワブキ');
+    assert.ok(!resolvedYList.plants.サクノキ.aliases.includes('ヤンバルアワブキ'));
+    assert.ok(plantDetails.サクノキ.ambiguousAliases.includes('ヤンバルアワブキ'));
+    for (const [key, sourceName] of [['サクノキ', 'サクノキ'], ['フシノハアワブキ', 'ヤンバルアワブキ']]) {
+      const targetNames = plantDetails[key].aliases;
+      const normalizedTargets = new Set(targetNames);
+      const relationMembers = collectPlantRelationMembers({ allInsects: ordered, hostPlants: hostPlantsMap, normalizedTargets });
+      const shown = classifyPlantInsects(ordered, { targetNames, normalizedTargets, relationMembers, locale: 'ja' });
+      assert.deepEqual(shown.filter(i => i.hasHost).map(i => i.name).sort(), expected(sourceName));
+    }
+  }
+  assert.deepEqual(ylist, snapshot);
+});
+
 // Separate headings in 日本の野生植物 第2巻, irrespective of the treatment used by other floras.
 const cases = [
   ['オオバコケモモ', 'Vaccinium emarginatum', 'コケモモ', 'Vaccinium vitis-idaea'], // p.282 nos.4,5

@@ -223,7 +223,15 @@ test('コジマヒゲナガコバネカミキリの写真をアヤモンチビ�
 
   assert.equal(imageExtensions['コジマヒゲナガコバネカミキリ'], '.jpg');
   assert.equal(imageExtensions['アヤモンチビカミキリ基亜種'], undefined);
-  assert.equal(imageExtensions['アヤモンチビカミキリ沖縄亜種'], undefined);
+  // ビルドで索引を再生成すると、後から追加された沖縄亜種自身の写真も載る。
+  // 既存索引でも再生成後でも、コジマヒゲナガコバネカミキリの写真は使わない。
+  const okinawaPhoto = 'アヤモンチビカミキリ沖縄亜種';
+  const indexed = imageNames.has(okinawaPhoto);
+  if (indexed) {
+    assert.equal(imageExtensions[okinawaPhoto], '.jpg');
+    const photo = name => fs.readFileSync(new URL('../public/images/insects/' + name + '.jpg', import.meta.url));
+    assert.ok(!photo(okinawaPhoto).equals(photo('コジマヒゲナガコバネカミキリ')));
+  }
 
   const kojima = {
     name: 'コジマヒゲナガコバネカミキリ',
@@ -269,7 +277,7 @@ test('コジマヒゲナガコバネカミキリの写真をアヤモンチビ�
       normalizedEntries,
       includeUnresolved: false,
     }),
-    [],
+    indexed ? [okinawaPhoto] : [],
   );
 });
 
