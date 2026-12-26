@@ -5,6 +5,7 @@ import * as esbuild from 'esbuild';
 import { matchPath } from 'react-router-dom';
 import { INSECT_COLLECTION_KEYS } from '../../src/utils/siteTaxonomy.js';
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
+const HOOKS_DIR = path.join(ROOT, 'src/hooks') + path.sep;
 export const fixtureData = {
   ...Object.fromEntries(INSECT_COLLECTION_KEYS.map((key) => [key, [{ id: key, name: key }]])),
   hostPlants: { テスト植物: [...INSECT_COLLECTION_KEYS] },
@@ -100,12 +101,12 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
     },
   };
   const exact = {
-    react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef,useSyncExternalStore}=R;',
+    react: 'const R=globalThis.PROBE.React; export default R; export const {useState,useEffect,useRef,useCallback,useSyncExternalStore}=R;',
     'react-router-dom': 'export const Routes="Routes", Route="Route", Navigate="Navigate"; export const matchPath=globalThis.PROBE.matchPath; export const useLocation=()=>globalThis.PROBE.location; export const useNavigationType=()=>"POP";',
     './utils/logger': 'export default {debug(){},warn(){},error(){}};',
     './utils/lazyWithRetry': 'export default function lazy(){return "LazyComponent"}',
     './services/datasetCache': 'export const loadDatasetFromCache=async()=>globalThis.PROBE.cache; export const saveDatasetToCache=async()=>{};',
-    './utils/plantMetadata': 'export const shouldDeferHeavyWork=()=>true;',
+    './utils/deviceConstraints': 'export const shouldDeferHeavyWork=()=>true;',
     './services/imageIndex': 'export const loadInsectImageIndexes=async()=>{};',
     './utils/fetchWithRetry': 'export default (...args)=>globalThis.PROBE.fetch(...args);',
     './utils/robotsMeta': 'export const INDEX_FOLLOW_ROBOTS="index",NOINDEX_FOLLOW_ROBOTS="noindex";export const setRobotsMetaContent=()=>{};',
@@ -119,7 +120,9 @@ export async function createAppHarness(initialPath, { failedFiles = [], cache = 
     define: {'import.meta.env.DEV':'false','import.meta.env.PROD':'true','import.meta.env.BASE_URL':'"/"','__APP_BUILD_ID__':'"probe"'},
     plugins: [{name:'probe-boundaries', setup(build) {
       build.onResolve({filter: /.*/}, args => {
-        if (exact[args.path]) return {path: args.path, namespace:'stub'};
+        // src/hooks からの '../utils/…' も、App.jsx の './utils/…' と同じ差し替えを使う
+        const key = args.importer.startsWith(HOOKS_DIR) ? args.path.replace(/^\.\.\//, './') : args.path;
+        if (exact[key]) return {path: key, namespace:'stub'};
         if (args.importer === path.join(ROOT,'src/App.jsx') && (args.path.includes('/components/') || args.kind === 'dynamic-import')) {
           return {path:args.path,namespace:'stub'};
         }

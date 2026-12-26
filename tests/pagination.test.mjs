@@ -1,6 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPageItems } from '../src/utils/pagination.js';
+import { buildPageItems, getPageRange } from '../src/utils/pagination.js';
+
+test('範囲外のページ番号は最終ページへ丸め、0件のときは1ページ目にする', () => {
+  assert.deepEqual(getPageRange({ total: 50, itemsPerPage: 24, currentPage: 2 }), { totalPages: 3, effectivePage: 2 });
+  assert.deepEqual(getPageRange({ total: 50, itemsPerPage: 24, currentPage: 9 }), { totalPages: 3, effectivePage: 3 });
+  assert.deepEqual(getPageRange({ total: 0, itemsPerPage: 24, currentPage: 9 }), { totalPages: 0, effectivePage: 1 });
+});
 
 test('最初と最後のページは常に出し、離れた所だけ「…」にする', () => {
   assert.deepEqual(buildPageItems(1, 415, 3), [1, 2, 3, 'gap-end', 415]);

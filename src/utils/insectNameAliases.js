@@ -34,6 +34,9 @@ const hasJapanese = (text = '') => /[ぁ-んァ-ヶ一-龠]/.test(text);
 
 const JAPANESE_NAME_PLACEHOLDER = /[（(]?\s*和名(?:未記載|なし|不明|未登録)\s*[）)]?/g;
 
+// 名前の欄に年号だけが入っているか（例: "1758)"・"[1799])"・"1978"）
+export const isYearOnly = (value) => /^[\[(（]?\s*\d{3,4}\s*[\])）)]*\s*$/.test(String(value || '').trim());
+
 export const normalizeJapaneseInsectName = (rawName = '') =>
   String(rawName || '')
     .replace(JAPANESE_NAME_PLACEHOLDER, '')

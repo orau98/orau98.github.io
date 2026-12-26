@@ -1,58 +1,35 @@
-import { buildInsectNameIndex } from "./utils/insectNameIndex.js";
-import { Suspense, memo, useEffect, useRef, useState, useMemo, useCallback } from "react";
-import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
-import InstagramIcon from "./components/InstagramIcon";
-import InstagramGallery from "./components/InstagramGallery";
-import InstagramTimeline from "./components/InstagramTimeline";
+import { Suspense, memo, useEffect, useState, useMemo } from "react";
+import { useLocation } from "react-router-dom";
 import ExplorerHero from "./components/ExplorerHero";
+import SiteInfoSection from "./components/SiteInfoSection";
 import StickyHeader from "./components/StickyHeader";
 import { ExplorerStructuredData } from "./components/StructuredData";
 import logger from "./utils/logger";
-import BibliographyList from "./components/BibliographyList";
 import useSeoMeta from "./hooks/useSeoMeta";
-import useDebounce from "./hooks/useDebounce";
+import useExplorerSearch from "./hooks/useExplorerSearch";
 import useInsectImageIndex from "./hooks/useInsectImageIndex";
 import usePlantImageFilenames from "./hooks/usePlantImageFilenames";
+import useSearchFocusShortcut from "./hooks/useSearchFocusShortcut";
 import lazyWithRetry from "./utils/lazyWithRetry";
-import { hiraganaToKatakana, normalizeNFKC } from "./utils/text";
-import { normalizePlantKey } from "./utils/plantNameUtils";
-import { isNamedDeadLeafRecord, isPlantHostRecord } from "./utils/hostResource";
-import {
-  comparePlantImageDisplayPriority,
-  createSafePlantFilename,
-  createSafeScientificPlantFilename,
-  splitFilenameBase,
-} from "./utils/filename";
-import { buildResizedImageUrl } from "./utils/imageSrcset";
-import { globalJapaneseToScientificMapping } from "./utils/insectImageMappings";
-import {
-  buildInsectImageBaseCandidates,
-  resolveImageBaseCandidates,
-} from "./utils/insectImageResolver";
-import { getAssetBase } from "./utils/assetPaths";
 import { absUrl } from "./utils/origin";
-import { buildPlantPath, isKnownDetailPath, isExplorerRoutePath } from "./utils/siteTaxonomy";
-import { buildInsectPath } from "./utils/insectSlug";
-import {
-  EN_SITE_NAME,
-  buildJapaneseReferenceLabel,
-  getPrimaryEnglishName,
-} from "./utils/englishNaming";
+import { EN_SITE_NAME } from "./utils/englishNaming";
 import {
   isEnglishLocale,
   localizeDirectoryPath,
   stripLocalePrefix,
 } from "./utils/locale";
 import { isPrerenderedHeadFor } from "./utils/prerenderedHead";
-import { buildExplorerSearchParams } from "./utils/explorerQueryParams";
-import { buildExplorerDetailContext } from "./utils/navState";
-import { countInsectLinkedPlants, mergePlantEntries } from "./utils/plantListMerge";
-import { SITE_POLICY_PATH } from "./utils/siteContact";
 import {
-  trackCrossSearch,
-  trackDetailSelection,
-  trackSearch,
-} from "./utils/analytics";
+  buildAdultFlowerRecordMap,
+  buildInsectDisplayNameMap,
+  mergeFlowerVisitPlants,
+  pickFeaturedPlants,
+} from "./utils/explorerCatalog";
+import { buildExplorerListSeo } from "./utils/explorerSeo";
+import { buildExplorerSuggestions } from "./utils/explorerSuggestions";
+import { groupPlantImageFilesByBase } from "./utils/filename";
+import { buildPlantInsectStats } from "./utils/plantInsectStats";
+import { countInsectLinkedPlants, mergePlantEntries } from "./utils/plantListMerge";
 
 const MothList = lazyWithRetry(() => import("./components/MothList"));
 const HostPlantList = lazyWithRetry(() => import("./components/HostPlantList"));
@@ -74,268 +51,6 @@ const combineInsectsStable = (parts) => {
   lastCombinedInsects = parts.flat();
   return lastCombinedInsects;
 };
-
-const buildInstagramWidgetSrcDoc = (html, baseHref = "/") => {
-  const trimmed = String(html || "").trim();
-  if (!trimmed) return "";
-  const normalizedBase = baseHref.endsWith("/") ? baseHref : `${baseHref}/`;
-  const safeBase = normalizedBase.replace(/"/g, "&quot;");
-  return [
-    "<!doctype html>",
-    "<html>",
-    "<head>",
-    "<meta charset=\"utf-8\">",
-    "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
-    `<base href=\"${safeBase}\">`,
-    "</head>",
-    "<body style=\"margin:0\">",
-    trimmed,
-    "</body>",
-    "</html>",
-  ].join("");
-};
-
-const isEditableElement = (element) => {
-  if (!element) return false;
-  if (typeof HTMLElement !== "undefined" && !(element instanceof HTMLElement)) {
-    return false;
-  }
-  const tagName = element.tagName || "";
-  return (
-    element.isContentEditable ||
-    tagName === "INPUT" ||
-    tagName === "TEXTAREA" ||
-    tagName === "SELECT"
-  );
-};
-
-const parseInstagramTimestampValue = (value) => {
-  if (value == null) return 0;
-  if (typeof value === "number" && Number.isFinite(value)) {
-    if (value > 1e12) return Math.trunc(value);
-    if (value > 1e9) return Math.trunc(value * 1000);
-    return 0;
-  }
-  const text = String(value).trim();
-  if (!text) return 0;
-  if (/^\d+$/.test(text)) {
-    const numeric = Number(text);
-    if (Number.isFinite(numeric)) {
-      if (numeric > 1e12) return Math.trunc(numeric);
-      if (numeric > 1e9) return Math.trunc(numeric * 1000);
-    }
-    return 0;
-  }
-  const parsed = Date.parse(text);
-  return Number.isFinite(parsed) ? parsed : 0;
-};
-
-const toIsoFromTimestamp = (value) => {
-  const ms = parseInstagramTimestampValue(value);
-  if (!ms) return "";
-  try {
-    return new Date(ms).toISOString();
-  } catch {
-    return "";
-  }
-};
-
-const getInstagramTimestampValue = (post) => {
-  if (!post) return 0;
-  return (
-    parseInstagramTimestampValue(post.timestamp) ||
-    parseInstagramTimestampValue(post.taken_at) ||
-    parseInstagramTimestampValue(post.takenAt) ||
-    parseInstagramTimestampValue(post.taken_at_timestamp) ||
-    parseInstagramTimestampValue(post.takenAtTimestamp) ||
-    0
-  );
-};
-
-const normalizeInstagramPostCard = (post) => {
-  if (!post || typeof post !== "object") return null;
-  const permalink = typeof post.permalink === "string" ? post.permalink.trim() : "";
-  if (!/^https?:\/\/(www\.)?instagram\.com\/(p|reel|tv)\//.test(permalink)) {
-    return null;
-  }
-  const normalizedTimestamp =
-    toIsoFromTimestamp(post.timestamp) ||
-    toIsoFromTimestamp(post.taken_at) ||
-    toIsoFromTimestamp(post.takenAt) ||
-    toIsoFromTimestamp(post.taken_at_timestamp) ||
-    toIsoFromTimestamp(post.takenAtTimestamp);
-  return {
-    ...post,
-    permalink,
-    media_type: post.media_type || post.mediaType || null,
-    media_url: post.media_url || post.mediaUrl || null,
-    thumbnail_url: post.thumbnail_url || post.thumbnailUrl || null,
-    local_url: post.local_url || post.localUrl || null,
-    timestamp: normalizedTimestamp || post.timestamp || null,
-  };
-};
-
-const dedupeInstagramPostsByPermalink = (posts = []) => {
-  const map = new Map();
-  posts.forEach((post) => {
-    if (!post?.permalink) return;
-    if (!map.has(post.permalink)) {
-      map.set(post.permalink, post);
-      return;
-    }
-    const existing = map.get(post.permalink);
-    if (getInstagramTimestampValue(post) > getInstagramTimestampValue(existing)) {
-      map.set(post.permalink, post);
-    }
-  });
-  return Array.from(map.values());
-};
-
-const sortInstagramPostsByLatest = (posts = []) =>
-  dedupeInstagramPostsByPermalink(posts)
-    .slice()
-    .sort((a, b) => getInstagramTimestampValue(b) - getInstagramTimestampValue(a));
-
-// 投稿リストの更新頻度は低いため、定期リフェッチは30分間隔で十分
-// （タブ復帰時は focus/visibilitychange で即時再取得される）
-const DEFAULT_INSTAGRAM_REFRESH_INTERVAL_MS = 30 * 60 * 1000;
-const MIN_INSTAGRAM_REFRESH_INTERVAL_MS = 60 * 1000;
-
-const buildPlantInsectStats = (
-  insects = [],
-  plantDetails = {},
-  hostPlantsMap = {},
-  flowerVisitPlantsMap = {},
-  deadLeafPlants = {},
-) => {
-  if (!Array.isArray(insects) || insects.length === 0) {
-    return { countsByPlant: {}, namesByPlant: {} };
-  }
-  const { uniqueIdByName, nameById: insectIdToName } = buildInsectNameIndex(insects);
-
-  const idsByNormalizedPlant = new Map();
-  const addIdsToPlant = (rawPlant, ids = []) => {
-    const raw = String(rawPlant || "").trim();
-    if (!raw || raw === "不明") return;
-    const cleaned = raw.replace(/[(（][^)）]*[)）]/g, "").trim();
-    const normalizedRaw = normalizePlantKey(raw);
-    const normalizedClean = normalizePlantKey(cleaned);
-    const normalizedPlants = [normalizedRaw, normalizedClean].filter(
-      (name) => name && name !== "不明",
-    );
-    normalizedPlants.forEach((plantName) => {
-      if (!idsByNormalizedPlant.has(plantName)) {
-        idsByNormalizedPlant.set(plantName, new Set());
-      }
-      const set = idsByNormalizedPlant.get(plantName);
-      ids.forEach((id) => {
-        if (id) set.add(id);
-      });
-    });
-  };
-  const addPlantByInsectName = (plantName, insectName) => {
-    const id = uniqueIdByName.get(String(insectName || "").trim());
-    if (id) addIdsToPlant(plantName, [id]);
-  };
-  const addPlantByInsectId = (plantName, insectId) => {
-    if (!insectId) return;
-    addIdsToPlant(plantName, [insectId]);
-  };
-
-  for (const map of [hostPlantsMap, flowerVisitPlantsMap, deadLeafPlants]) {
-    for (const [plantName, insectNames] of Object.entries(map || {})) {
-      if (Array.isArray(insectNames)) {
-        insectNames.forEach((name) => addPlantByInsectName(plantName, name));
-      }
-    }
-  }
-
-  for (const [plantName, detail] of Object.entries(plantDetails || {})) {
-    if (Array.isArray(detail?.collectionInsects)) {
-      detail.collectionInsects.forEach((name) => addPlantByInsectName(plantName, name));
-    }
-  }
-
-  insects.forEach((insect) => {
-    if (!insect) return;
-    const insectId = String(
-      insect.id || insect.name || insect.japaneseName || "",
-    ).trim();
-    if (!insectId) return;
-    const records = insect.hostPlantsDetailed;
-    if (Array.isArray(records) && records.length > 0) {
-      records.forEach((record) => {
-        if (!isPlantHostRecord(record) && !isNamedDeadLeafRecord(record)) return;
-        const plantName =
-          record?.name || record?.displayName || record?.plant || "";
-        addPlantByInsectId(plantName, insectId);
-      });
-      return;
-    }
-    const hostPlantsRaw = insect.hostPlants;
-    if (Array.isArray(hostPlantsRaw)) {
-      hostPlantsRaw.forEach((plant) =>
-        addPlantByInsectId(plant, insectId),
-      );
-      return;
-    }
-    if (typeof hostPlantsRaw === "string") {
-      hostPlantsRaw
-        .split(/[;；、，,]/)
-        .forEach((plant) => addPlantByInsectId(plant, insectId));
-      return;
-    }
-    if (hostPlantsRaw) {
-      addPlantByInsectId(String(hostPlantsRaw), insectId);
-    }
-  });
-
-  const candidatePlants = new Set([
-    ...Object.keys(plantDetails || {}),
-    ...Object.keys(hostPlantsMap || {}),
-    ...Object.keys(flowerVisitPlantsMap || {}),
-    ...Object.keys(deadLeafPlants || {}),
-  ]);
-
-  const countsByPlant = {};
-  const namesByPlantObj = {};
-  candidatePlants.forEach((plantName) => {
-    const canonical = String(plantName || "").trim();
-    if (!canonical || canonical === "不明") return;
-    const detail = plantDetails?.[canonical] || {};
-    const aliasesRaw = detail.aliases || detail.aliasNames;
-    const aliases = Array.isArray(aliasesRaw)
-      ? aliasesRaw
-      : aliasesRaw instanceof Set
-        ? Array.from(aliasesRaw)
-        : [];
-    const targetNames = [canonical, ...aliases].filter(Boolean);
-    const relatedIds = new Set();
-    targetNames.forEach((targetName) => {
-      const normalized = normalizePlantKey(targetName);
-      if (!normalized || normalized === "不明") return;
-      const ids = idsByNormalizedPlant.get(normalized);
-      if (!ids) return;
-      ids.forEach((id) => relatedIds.add(id));
-    });
-    countsByPlant[canonical] = relatedIds.size;
-    if (relatedIds.size === 0) {
-      namesByPlantObj[canonical] = [];
-      return;
-    }
-    const relatedNames = new Set();
-    relatedIds.forEach((id) => {
-      const name = insectIdToName.get(id);
-      if (name) relatedNames.add(name);
-    });
-    namesByPlantObj[canonical] = Array.from(relatedNames).sort((a, b) =>
-      a.localeCompare(b, "ja"),
-    );
-  });
-  return { countsByPlant, namesByPlant: namesByPlantObj };
-};
-
-
 
 const InsectsHostPlantExplorer = memo(
   ({
@@ -362,77 +77,29 @@ const InsectsHostPlantExplorer = memo(
     insectPreview = null,
     insectDataComplete = true,
   }) => {
-    const [searchParams, setSearchParams] = useSearchParams();
     const location = useLocation();
-    const navigate = useNavigate();
     const isEnglish = isEnglishLocale(locale);
     const strippedPathname = stripLocalePrefix(location.pathname || "/");
     // 一覧ハブ（"/moth"・"/plant"・トップ "/"）の判定。実際のURLは /moth/ のように
     // 末尾スラッシュ付きなので、比較の前に外す
     const explorerHubPath = strippedPathname.replace(/\/+$/, "") || "/";
-    const countLabel = useCallback(
-      (value) =>
-        isEnglish
-          ? `${Number(value || 0).toLocaleString("en-US")} species`
-          : `${value}種`,
-      [isEnglish],
-    );
-    const getCurrentParams = useCallback(() => {
-      try {
-        if (typeof window !== "undefined" && window.location?.search != null) {
-          return new URLSearchParams(window.location.search);
-        }
-      } catch {}
-      return new URLSearchParams(searchParams);
-    }, [searchParams]);
-    const normalizeTab = (value, fallback) => {
-      if (value === "plants" || value === "insects") return value;
-      return fallback;
-    };
-    const initialTabFromParams = normalizeTab(searchParams.get("tab"), initialTab);
-    const initialQuery = searchParams.get("q") || "";
-    const [activeTab, setActiveTab] = useState(() => initialTabFromParams);
-    const [instagramUrl, setInstagramUrl] = useState("");
-    const [instagramPosts, setInstagramPosts] = useState([]);
-    const [instagramPostCards, setInstagramPostCards] = useState([]);
-    const [instagramWidgetHtml, setInstagramWidgetHtml] = useState("");
-    const [instagramGalleryFailed, setInstagramGalleryFailed] = useState(false);
-    const normalizedBaseUrl = getAssetBase();
-    const instagramWidgetSrcDoc = useMemo(
-      () => buildInstagramWidgetSrcDoc(instagramWidgetHtml, normalizedBaseUrl),
-      [instagramWidgetHtml, normalizedBaseUrl],
-    );
-    const [showBibliography, setShowBibliography] = useState(false);
     // 画像インデックスは共有フックから取得（再マウント時も同期初期化される）
     const plantImageFilenames = usePlantImageFilenames();
+    const { imageNames, imageExtensions, normalizedEntries } = useInsectImageIndex();
+    // 検索語・タブ・URL（?tab= と ?q=）、詳細ページから戻ったときのスクロール位置の復元
     const {
-      imageNames: insectImageFilenames,
-      imageExtensions: insectImageExtensions,
-      normalizedEntries: normalizedInsectImageEntries,
-    } = useInsectImageIndex();
-    const [searchByTab, setSearchByTab] = useState(() => ({
-      insects: initialTabFromParams === "insects" ? initialQuery : "",
-      plants: initialTabFromParams === "plants" ? initialQuery : "",
-    }));
-    const activeSearchTerm = searchByTab[activeTab] || "";
-    // サジェスト計算は毎打鍵ではなくdebounce後に行う（IME入力中のカクつき防止）
-    const debouncedSuggestionTerm = useDebounce(activeSearchTerm, 150);
+      activeTab,
+      activeSearchTerm,
+      debouncedSuggestionTerm,
+      handleGlobalSearch,
+      commitSearchValue,
+      setActiveTabWithUrl,
+      crossSearchOtherTab,
+      handleSelectSuggestion,
+    } = useExplorerSearch(initialTab);
     const [isStickyHeaderVisible, setIsStickyHeaderVisible] = useState(false);
-    const [isDesktopLayout, setIsDesktopLayout] = useState(() => {
-      if (typeof window === "undefined") return false;
-      return window.matchMedia("(min-width: 1024px)").matches;
-    });
-    const [isInstagramExpanded, setIsInstagramExpanded] = useState(() => {
-      return true;
-    });
-    const searchTimeoutRef = useRef(null);
-    const heroSearchInputRef = useRef(null);
-    const stickySearchInputRef = useRef(null);
     const ui = useMemo(
       () => ({
-        siteTitle: isEnglish
-          ? "Insects and Host Plants of Japan"
-          : "昆虫植物図鑑",
         searchPlaceholder:
           activeTab === "plants"
             ? isEnglish
@@ -449,172 +116,12 @@ const InsectsHostPlantExplorer = memo(
             : isEnglish
               ? "Insects"
               : "昆虫",
-        searchHelpTitle: isEnglish ? "Search tips" : "検索の使い方",
-        searchHelpAria: isEnglish ? "Show search tips" : "検索の使い方を表示",
-        searchShortcut1: isEnglish
-          ? 'Press "/" or Ctrl/Cmd + K to focus the search box.'
-          : "「/」または Ctrl/Cmd + K で検索欄にフォーカスします。",
-        searchShortcut2: isEnglish
-          ? "Try a scientific name, family, genus, or host plant first."
-          : "Esc を 1 回押すと候補を閉じ、続けて押すと入力をクリアします。",
-        searchShortcut3: isEnglish
-          ? "Use the Insects / Plants switch next to the search box to change what you search."
-          : "検索対象は検索窓の横の「昆虫／植物」で切り替えできます。",
-        themeAria: isEnglish ? "Toggle theme" : "テーマを切り替え",
         insectsTab: isEnglish ? "Insects" : "昆虫",
-        plantsTab: isEnglish ? "Plants" : "植物",
         loadingInsects: isEnglish ? "Loading insect data..." : "昆虫データを読み込んでいます…",
         loadingPlants: isEnglish ? "Loading plant data..." : "植物データを読み込んでいます…",
       }),
       [activeTab, isEnglish],
     );
-    const infoUi = useMemo(
-      () => ({
-        sectionTitle: isEnglish ? "Site information" : "サイトについて",
-        policyTitle: isEnglish ? "Site policy" : "サイトポリシー",
-        policySummary: isEnglish
-          ? "This site publishes curated insect-plant relationship data compiled from field guides and academic literature. Please verify the original references for academic use."
-          : "図鑑・文献ベースで整理した「昆虫と植物の関係データ」を公開しています。学術利用時は必ず原典をご確認ください。",
-        // 免責事項・写真の利用・お問い合わせの本文は privacy.html（英語は #english）に一本化している
-        policyLink: isEnglish ? "About this site / Privacy policy" : "サイトについて・プライバシーポリシー",
-        referencesTitle: isEnglish ? "Bibliography" : "出典一覧",
-        bibliographyToggle: (open) => (isEnglish
-          ? (open ? "Hide bibliography" : "Show bibliography")
-          : (open ? "引用文献一覧を閉じる" : "引用文献一覧を表示")),
-        instagramTagline: isEnglish ? "Field notes and wildlife observation posts" : "野生生物の観察記録を投稿しています",
-        instagramToggle: (open) => (isEnglish ? (open ? "Close Instagram" : "Open Instagram") : (open ? "Instagramを閉じる" : "Instagramを開く")),
-        instagramUnavailable: isEnglish ? "Instagram posts are unavailable right now" : "Instagramの投稿を表示できません",
-        instagramProfile: isEnglish ? "Open profile" : "プロフィールへ移動",
-        instagramIconAlt: isEnglish ? "Instagram icon" : "Instagramアイコン",
-      }),
-      [isEnglish],
-    );
-
-    // Sync search term with URL (active tab only)
-    useEffect(() => {
-      const tabParam = normalizeTab(searchParams.get("tab"), activeTab);
-      const q = searchParams.get("q") || "";
-      setSearchByTab((prev) => {
-        if ((prev[tabParam] || "") === q) return prev;
-        return { ...prev, [tabParam]: q };
-      });
-    }, [searchParams, activeTab]);
-
-    const handleGlobalSearch = (e) => {
-      const val = e.target.value;
-      setSearchByTab((prev) => ({ ...prev, [activeTab]: val }));
-
-      if (searchTimeoutRef.current) {
-        clearTimeout(searchTimeoutRef.current);
-      }
-
-      searchTimeoutRef.current = setTimeout(() => {
-        // 入力から300ms以内に候補クリック等で別ページへ遷移した場合、
-        // このタイマーが遅れて発火すると詳細ページのURLをreplaceで上書きして
-        // 一覧へ引き戻してしまう。Explorerルートを離れていたら何もしない
-        if (
-          typeof window !== "undefined" &&
-          !isExplorerRoutePath(window.location.pathname)
-        ) {
-          return;
-        }
-        const newParams = buildExplorerSearchParams(getCurrentParams(), activeTab, val);
-        setSearchParams(newParams, { replace: true });
-      }, 300);
-    };
-
-    const commitSearchValue = useCallback((value, { source = "submit" } = {}) => {
-      const nextValue = String(value || "");
-      setSearchByTab((prev) => ({ ...prev, [activeTab]: nextValue }));
-      trackSearch({ query: nextValue, scope: activeTab, source });
-      if (searchTimeoutRef.current) {
-        clearTimeout(searchTimeoutRef.current);
-      }
-      const current = getCurrentParams();
-      const newParams = buildExplorerSearchParams(current, activeTab, nextValue);
-      // 明示的な検索確定は履歴に残し、戻るで1つ前の状態に戻れるようにする。
-      // ただしデバウンスのreplace反映後などURLが既に同一の場合は、重複エントリを
-      // 積むと「戻る」1回が無反応になるためスキップする
-      if (newParams.toString() === current.toString()) return;
-      setSearchParams(newParams);
-    }, [activeTab, getCurrentParams, setSearchParams]);
-
-    const setActiveTabWithUrl = (tab) => {
-      setActiveTab(tab);
-      if (searchTimeoutRef.current) {
-        clearTimeout(searchTimeoutRef.current);
-      }
-      const current = getCurrentParams();
-      const nextSearch = (searchByTab[tab] || "").trim();
-      const newParams = buildExplorerSearchParams(current, tab, nextSearch);
-      // タブ切替は履歴に残す（戻るでタブごと離脱しないように）。
-      // 既に同じURLなら重複pushしない（同じタブの再クリック等）
-      if (newParams.toString() === current.toString()) return;
-      setSearchParams(newParams);
-    };
-
-    // 逆引き動線: 現在の検索語を保持したまま反対のタブ（昆虫⇄植物）へ切り替える
-    const crossSearchOtherTab = useCallback(() => {
-      const term = (searchByTab[activeTab] || "").trim();
-      const otherTab = activeTab === "insects" ? "plants" : "insects";
-      trackCrossSearch({
-        query: term,
-        fromScope: activeTab,
-        toScope: otherTab,
-      });
-      setSearchByTab((prev) => ({ ...prev, [otherTab]: term }));
-      setActiveTab(otherTab);
-      if (searchTimeoutRef.current) {
-        clearTimeout(searchTimeoutRef.current);
-      }
-      const newParams = buildExplorerSearchParams(getCurrentParams(), otherTab, term);
-      setSearchParams(newParams);
-      const resultsEl = typeof document !== "undefined" && document.getElementById("explorer-results");
-      if (resultsEl) resultsEl.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, [activeTab, searchByTab, setActiveTab, getCurrentParams, setSearchParams]);
-
-    // Cleanup timeout
-    useEffect(() => {
-      return () => {
-        if (searchTimeoutRef.current) {
-          clearTimeout(searchTimeoutRef.current);
-        }
-      };
-    }, []);
-
-    useEffect(() => {
-      if (typeof window === "undefined" || !window.matchMedia) return undefined;
-      const mediaQuery = window.matchMedia("(min-width: 1024px)");
-      const updateLayout = (event) => {
-        const desktop = Boolean(event?.matches);
-        setIsDesktopLayout(desktop);
-        if (desktop) {
-          setIsInstagramExpanded(true);
-        }
-      };
-      updateLayout(mediaQuery);
-      if (typeof mediaQuery.addEventListener === "function") {
-        mediaQuery.addEventListener("change", updateLayout);
-        return () => mediaQuery.removeEventListener("change", updateLayout);
-      }
-      mediaQuery.addListener(updateLayout);
-      return () => mediaQuery.removeListener(updateLayout);
-    }, []);
-
-    // Helper: detect profile URL (not a single post permalink)
-    const isInstagramProfileUrl = (url) => {
-      if (!url) return false;
-      return (
-        /^https?:\/\/(www\.)?instagram\.com\//.test(url) &&
-        !/\/(p|reel|tv)\//.test(url)
-      );
-    };
-    const isInstagramPostUrl = useCallback(
-      (url) => /^https?:\/\/(www\.)?instagram\.com\/(p|reel|tv)\//.test(url || ""),
-      [],
-    );
-    const didRestoreScrollRef = useRef(false);
-    const SCROLL_RESTORE_KEY = "explorerScrollRestore";
 
     // DEBUG: Log the actual data received (dev only)
     if (import.meta && import.meta.env && import.meta.env.DEV)
@@ -636,195 +143,6 @@ const InsectsHostPlantExplorer = memo(
           aphids.length,
       });
 
-    const safeSessionGet = (key) => {
-      try {
-        return sessionStorage.getItem(key);
-      } catch {
-        return null;
-      }
-    };
-
-    const safeSessionSet = (key, value) => {
-      try {
-        sessionStorage.setItem(key, value);
-      } catch {}
-    };
-
-    const safeSessionRemove = (key) => {
-      try {
-        sessionStorage.removeItem(key);
-      } catch {}
-    };
-
-    // 一覧を表示している間は、ブラウザのスクロールアンカー（内容の高さが変わっても見ていた要素の
-    // 位置を保つ機能）を止める。詳細から戻ったとき、位置を戻した直後に骨組み→カード、写真の
-    // 読み込み表示への切り替えで高さが変わり、アンカーに引っ張られて先頭付近や下の方へ飛んでいた
-    // （分類チップで絞った一覧で 943px → 125px、検索結果で 1078px → 2308px）。位置は下の復元処理が戻す
-    useEffect(() => {
-      if (typeof document === 'undefined') return undefined;
-      const root = document.documentElement;
-      const previous = root.style.overflowAnchor;
-      root.style.overflowAnchor = 'none';
-      return () => {
-        root.style.overflowAnchor = previous;
-      };
-    }, []);
-
-    // Save scroll position before navigating away (single source of truth)
-    useEffect(() => {
-      // Save scroll position on click of any link that navigates to detail page
-      const handleClick = (e) => {
-        const target = e.target.closest("a");
-        if (!target) return;
-        if (e.defaultPrevented) return;
-        if (e.button !== 0) return;
-        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-        if (target.target === "_blank") return;
-        if (target.hasAttribute("download")) return;
-
-        let url;
-        try {
-          url = new URL(target.href, window.location.origin);
-        } catch {
-          return;
-        }
-        if (url.origin !== window.location.origin) return;
-        if (!isKnownDetailPath(url.pathname)) return;
-
-        safeSessionSet(
-          SCROLL_RESTORE_KEY,
-          JSON.stringify({
-            y: window.scrollY,
-            tab: activeTab,
-            from: window.location.pathname + window.location.search,
-            to: url.pathname + url.search,
-            ts: Date.now(),
-          }),
-        );
-      };
-
-      document.addEventListener("click", handleClick, true);
-
-      return () => {
-        document.removeEventListener("click", handleClick, true);
-      };
-    }, [activeTab, SCROLL_RESTORE_KEY]);
-
-    // Restore scroll position when returning to the page (retry until layout is ready)
-    useEffect(() => {
-      if (didRestoreScrollRef.current) return;
-
-      let timeoutId = null;
-      let cancelled = false;
-      const schedule = (fn, delay) => {
-        if (cancelled) return;
-        if (timeoutId) clearTimeout(timeoutId);
-        timeoutId = setTimeout(fn, delay);
-      };
-
-      let saved = null;
-      const raw = safeSessionGet(SCROLL_RESTORE_KEY);
-      if (raw) {
-        try {
-          saved = JSON.parse(raw);
-        } catch {
-          saved = null;
-        }
-      } else {
-        // Backward-compat fallback
-        const legacy = safeSessionGet("insectExplorerScrollPosition");
-        if (legacy) saved = { y: parseInt(legacy, 10), legacy: true };
-      }
-
-      const currentPath = window.location.pathname + window.location.search;
-      if (saved?.from && saved.from !== currentPath) {
-        safeSessionRemove(SCROLL_RESTORE_KEY);
-        safeSessionRemove("insectExplorerScrollPosition");
-        return;
-      }
-
-      const y = Number(saved?.y);
-      if (!Number.isFinite(y)) {
-        safeSessionRemove(SCROLL_RESTORE_KEY);
-        safeSessionRemove("insectExplorerScrollPosition");
-        return;
-      }
-
-      const startedAt = Date.now();
-      const maxWaitMs = 4000;
-
-      const finish = () => {
-        didRestoreScrollRef.current = true;
-        safeSessionRemove(SCROLL_RESTORE_KEY);
-        safeSessionRemove("insectExplorerScrollPosition");
-        removeUserScrollListeners();
-      };
-
-      // ユーザーが自分でスクロールし始めたら復元で奪い合わない
-      const onUserScroll = () => {
-        cancelled = true;
-        if (timeoutId) clearTimeout(timeoutId);
-        finish();
-      };
-      const removeUserScrollListeners = () => {
-        window.removeEventListener("wheel", onUserScroll);
-        window.removeEventListener("touchmove", onUserScroll);
-      };
-      window.addEventListener("wheel", onUserScroll, { passive: true });
-      window.addEventListener("touchmove", onUserScroll, { passive: true });
-
-      const tryRestore = () => {
-        if (cancelled) return;
-        const resultsEl = document.getElementById("explorer-results");
-        const maxScroll =
-          Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-        const targetY = Math.min(y, maxScroll);
-
-        if (resultsEl) {
-          window.scrollTo(0, targetY);
-        }
-
-        // 注意: 「クランプ後のtargetYに到達した」だけで完了にしない。
-        // カード・ページネーションの描画途中はページがまだ低く、そこで
-        // 打ち切ると本来の位置より手前で復元が終わってしまう。
-        // 保存した本来のyに到達するまで(またはタイムアウトまで)待つ
-        const reachedSavedY = resultsEl && Math.abs(window.scrollY - y) < 2;
-        if (reachedSavedY || Date.now() - startedAt > maxWaitMs) {
-          finish();
-          return;
-        }
-
-        schedule(tryRestore, 60);
-      };
-
-      schedule(tryRestore, 0);
-      return () => {
-        cancelled = true;
-        if (timeoutId) clearTimeout(timeoutId);
-        removeUserScrollListeners();
-      };
-    }, [SCROLL_RESTORE_KEY, activeTab]);
-
-    // Initialize tab from URL, fallback to current tab (or prop) when absent
-    useEffect(() => {
-      const tabParam = searchParams.get("tab");
-      const normalizedTab = normalizeTab(tabParam, "");
-      if (normalizedTab) {
-        if (normalizedTab !== activeTab) {
-          setActiveTab(normalizedTab);
-        }
-        return;
-      }
-      // Ensure URL reflects current tab so戻る/共有で維持される
-      const fallbackTab = normalizeTab(activeTab, "") || normalizeTab(initialTab, "") || "insects";
-      const initSearch = (searchByTab[fallbackTab] || "").trim();
-      const newParams = buildExplorerSearchParams(searchParams, fallbackTab, initSearch);
-      setSearchParams(newParams, { replace: true });
-      if (fallbackTab !== activeTab) {
-        setActiveTab(fallbackTab);
-      }
-    }, [searchParams, initialTab, setSearchParams, activeTab, searchByTab]);
-
     useEffect(() => {
       if (activeTab === "insects" && typeof onNeedInsectsData === "function") {
         onNeedInsectsData();
@@ -834,69 +152,33 @@ const InsectsHostPlantExplorer = memo(
       }
     }, [activeTab, onNeedInsectsData, onNeedPlantsData]);
 
-    const computedFlowerVisitPlants = useMemo(() => {
-      const map = {};
-      const allInsects = [
-        ...moths,
-        ...butterflies,
-        ...beetles,
-        ...longhornbeetles,
-        ...barkbeetles,
-        ...leafbeetles,
-        ...aphids,
-      ];
-      const normalizePlant = (value) => {
-        if (!value || typeof value !== "string") return "";
-        return value
-          .replace(/[（(][^）)]*科[^）)]*[）)]/g, "")
-          .replace(/[（(][^）)]*[）)]/g, "")
-          .trim();
-      };
-      allInsects.forEach((insect) => {
-        const insectName = (insect?.name || insect?.japaneseName || "").trim();
-        if (!insectName) return;
-        const records = insect?.hostPlantsDetailed;
-        if (!Array.isArray(records) || records.length === 0) return;
-        records.forEach((record) => {
-          if (!isPlantHostRecord(record)) return;
-          const lifeStage = (record?.lifeStage || "").trim();
-          const plantPart = (record?.plantPart || "").trim();
-          if (lifeStage !== "成虫" || plantPart !== "花") return;
-          const rawPlant = record?.name || record?.displayName || record?.plant || "";
-          const plantName = normalizePlant(String(rawPlant || "").trim());
-          if (!plantName || plantName === "不明") return;
-          if (!map[plantName]) map[plantName] = [];
-          if (!map[plantName].includes(insectName)) {
-            map[plantName].push(insectName);
-          }
-        });
-      });
-      return map;
-    }, [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids]);
-    const flowerVisitPlants = useMemo(() => {
-      const merged = { ...(flowerVisitPlantsProp || {}) };
-      Object.entries(computedFlowerVisitPlants || {}).forEach(([plant, insects]) => {
-        if (!plant) return;
-        const existing = Array.isArray(merged[plant]) ? new Set(merged[plant]) : new Set();
-        if (Array.isArray(insects)) {
-          insects.forEach((name) => {
-            if (name) existing.add(name);
-          });
-        }
-        merged[plant] = Array.from(existing);
-      });
-      return merged;
-    }, [flowerVisitPlantsProp, computedFlowerVisitPlants]);
+    // 全昆虫の結合配列。inline spreadだと毎レンダーで参照が変わり、
+    // MothList側のフィルタ再計算やサジェスト計算が毎打鍵で走ってしまう。
+    // さらにモジュールレベルのキャッシュを併用し、詳細ページから戻った
+    // 再マウントでも同一データなら同一参照を返す（画像解決キャッシュが効く）
+    const allInsects = useMemo(
+      () =>
+        combineInsectsStable([
+          moths,
+          butterflies,
+          beetles,
+          longhornbeetles,
+          barkbeetles,
+          leafbeetles,
+          aphids,
+        ]),
+      [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids],
+    );
+
+    const recordedFlowerPlants = useMemo(
+      () => buildAdultFlowerRecordMap(allInsects),
+      [allInsects],
+    );
+    const flowerVisitPlants = useMemo(
+      () => mergeFlowerVisitPlants(flowerVisitPlantsProp, recordedFlowerPlants),
+      [flowerVisitPlantsProp, recordedFlowerPlants],
+    );
     const plantInsectStats = useMemo(() => {
-      const allInsects = [
-        ...moths,
-        ...butterflies,
-        ...beetles,
-        ...longhornbeetles,
-        ...barkbeetles,
-        ...leafbeetles,
-        ...aphids,
-      ];
       if (allInsects.length === 0) return null;
       return buildPlantInsectStats(
         allInsects,
@@ -905,19 +187,7 @@ const InsectsHostPlantExplorer = memo(
         flowerVisitPlants,
         deadLeafPlants,
       );
-    }, [
-      moths,
-      butterflies,
-      beetles,
-      longhornbeetles,
-      barkbeetles,
-      leafbeetles,
-      aphids,
-      plantDetails,
-      hostPlants,
-      flowerVisitPlants,
-      deadLeafPlants,
-    ]);
+    }, [allInsects, plantDetails, hostPlants, flowerVisitPlants, deadLeafPlants]);
     // 植物の件数は植物一覧と同じ規則（別名・表記ゆれを正規名へ統合し、昆虫の記録がある植物だけ数える）で
     // 数える。データ読み込み前はビルド時に同じ規則で数えた件数（manifest）を使う。
     const mergedHostPlantCount = useMemo(() => {
@@ -970,147 +240,23 @@ const InsectsHostPlantExplorer = memo(
         mergedHostPlantCount,
       ],
     );
-    const insectDisplayNameMap = useMemo(() => {
-      const map = new Map();
-      [
-        ...moths,
-        ...butterflies,
-        ...beetles,
-        ...longhornbeetles,
-        ...barkbeetles,
-        ...leafbeetles,
-        ...aphids,
-      ].forEach((insect) => {
-        const japaneseName = String(insect?.name || "").trim();
-        if (!japaneseName) return;
-        map.set(
-          japaneseName,
-          getPrimaryEnglishName({
-            scientificName: insect?.scientificName,
-            japaneseName,
-            fallback: japaneseName,
-          }),
-        );
-      });
-      return map;
-    }, [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids]);
-    const featuredInsects = useMemo(
-      () =>
-        [
-          ...moths,
-          ...butterflies,
-          ...beetles,
-          ...longhornbeetles,
-          ...barkbeetles,
-          ...leafbeetles,
-          ...aphids,
-        ]
-          .filter(Boolean)
-          .slice(0, 10),
-      [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids],
+    const insectDisplayNameMap = useMemo(
+      () => buildInsectDisplayNameMap(allInsects),
+      [allInsects],
     );
-    const featuredPlants = useMemo(() => {
-      const merged = new Map();
-      Object.entries(hostPlants || {}).forEach(([name, relatedInsects]) => {
-        if (!name) return;
-        const count =
-          plantInsectStats?.countsByPlant?.[name] ??
-          (Array.isArray(relatedInsects) ? relatedInsects.length : 0);
-        merged.set(name, count);
-      });
-      [...Object.entries(flowerVisitPlants || {}), ...Object.entries(deadLeafPlants)].forEach(([name, relatedInsects]) => {
-        if (!name) return;
-        const fallbackCount = Array.isArray(relatedInsects) ? relatedInsects.length : 0;
-        const count = plantInsectStats?.countsByPlant?.[name] ?? fallbackCount;
-        merged.set(name, Math.max(merged.get(name) || 0, count));
-      });
-      return Array.from(merged.entries())
-        .map(([name, count]) => ({ name, count }))
-        .sort((a, b) => {
-          if (b.count !== a.count) return b.count - a.count;
-          return a.name.localeCompare(b.name, "ja");
-        })
-        .slice(0, 10);
-    }, [hostPlants, flowerVisitPlants, deadLeafPlants, plantInsectStats]);
+    const featuredInsects = useMemo(
+      () => allInsects.filter(Boolean).slice(0, 10),
+      [allInsects],
+    );
+    const featuredPlants = useMemo(
+      () => pickFeaturedPlants({ hostPlants, flowerVisitPlants, deadLeafPlants, plantInsectStats }),
+      [hostPlants, flowerVisitPlants, deadLeafPlants, plantInsectStats],
+    );
 
-    const listSeo = useMemo(() => {
-      if (explorerHubPath === "/moth") {
-        return {
-          title: isEnglish
-            ? "Insect index | Insects and Host Plants of Japan"
-            : "昆虫一覧（蛾・蝶・甲虫・アブラムシ）| 昆虫植物図鑑",
-          description: isEnglish
-            ? `Browse insects from Japan. Search ${countLabel(
-                counts.moths + counts.butterflies,
-              )} of butterflies and moths, ${countLabel(
-                counts.beetles,
-              )} of jewel beetles, ${countLabel(
-                counts.longhornbeetles,
-              )} of longhorn beetles, ${countLabel(
-                counts.barkbeetles,
-              )} of bark beetles, ${countLabel(
-                counts.leafbeetles,
-              )} of leaf beetles, and ${countLabel(
-                counts.aphids,
-              )} of aphids by Japanese name, scientific name, or taxonomy.`
-            : `昆虫一覧ページ。蛾・蝶 ${counts.moths + counts.butterflies}種、タマムシ ${counts.beetles}種、カミキリムシ ${counts.longhornbeetles}種、キクイムシ ${counts.barkbeetles}種、ハムシ ${counts.leafbeetles}種、アブラムシ ${counts.aphids}種を和名/学名/分類で検索できます。`,
-          canonical: absUrl(localizeDirectoryPath("/moth", locale)),
-          breadcrumbItems: [
-            { name: isEnglish ? EN_SITE_NAME : "昆虫植物図鑑", url: absUrl(localizeDirectoryPath("/", locale)) },
-            {
-              name: isEnglish ? "Insects" : "昆虫",
-              url: absUrl(localizeDirectoryPath("/moth", locale)),
-            },
-          ],
-        };
-      }
-      if (explorerHubPath === "/plant") {
-        return {
-          title: isEnglish
-            ? "Plant index | Insects and Host Plants of Japan"
-            : "植物一覧（食草・訪花）| 昆虫植物図鑑",
-          description: isEnglish
-            ? `Browse ${countLabel(
-                counts.hostPlants,
-              )} of host plants and flower-visit plants recorded in Japan, then review the related insects for each plant.`
-            : `植物一覧ページ。食草・訪花植物 ${counts.hostPlants}種を和名/学名/分類で検索し、関連昆虫を確認できます。`,
-          canonical: absUrl(localizeDirectoryPath("/plant", locale)),
-          breadcrumbItems: [
-            { name: isEnglish ? EN_SITE_NAME : "昆虫植物図鑑", url: absUrl(localizeDirectoryPath("/", locale)) },
-            {
-              name: isEnglish ? "Plants" : "植物",
-              url: absUrl(localizeDirectoryPath("/plant", locale)),
-            },
-          ],
-        };
-      }
-      return {
-        title: isEnglish
-          ? "Insects and Host Plants of Japan"
-          : "昆虫植物図鑑｜日本産昆虫と食草を検索",
-        description: isEnglish
-          ? `Explore insects and host plants recorded in Japan. Includes ${countLabel(
-              counts.moths + counts.butterflies,
-            )} of butterflies and moths, ${countLabel(
-              counts.beetles,
-            )} of jewel beetles, ${countLabel(
-              counts.longhornbeetles,
-            )} of longhorn beetles, ${countLabel(
-              counts.barkbeetles,
-            )} of bark beetles, ${countLabel(
-              counts.leafbeetles,
-            )} of leaf beetles, ${countLabel(
-              counts.aphids,
-            )} of aphids, and ${countLabel(
-              counts.hostPlants,
-            )} of plants.`
-          : `蛾・蝶 ${counts.moths + counts.butterflies}種、タマムシ ${counts.beetles}種、カミキリムシ ${counts.longhornbeetles}種、キクイムシ ${counts.barkbeetles}種、ハムシ ${counts.leafbeetles}種、アブラムシ ${counts.aphids}種、食草 ${counts.hostPlants}種を掲載。和名・学名・植物名から検索できる昆虫食草データベース。`,
-        canonical: absUrl(localizeDirectoryPath("/", locale)),
-        breadcrumbItems: [
-          { name: isEnglish ? EN_SITE_NAME : "昆虫植物図鑑", url: absUrl(localizeDirectoryPath("/", locale)) },
-        ],
-      };
-    }, [countLabel, counts, explorerHubPath, isEnglish, locale]);
+    const listSeo = useMemo(
+      () => buildExplorerListSeo({ explorerHubPath, counts, locale }),
+      [explorerHubPath, counts, locale],
+    );
 
     const { setOgTwitterImage } = useSeoMeta({
       title: listSeo.title,
@@ -1130,36 +276,7 @@ const InsectsHostPlantExplorer = memo(
       resetCanonicalTo: absUrl("/"),
     });
 
-    useEffect(() => {
-      if (typeof window === "undefined") return undefined;
-
-      const handleShortcut = (event) => {
-        if (event.defaultPrevented || event.isComposing) return;
-        const key = String(event.key || "");
-        const isSlashShortcut =
-          key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey;
-        const isCommandShortcut =
-          !event.altKey &&
-          (event.metaKey || event.ctrlKey) &&
-          key.toLowerCase() === "k";
-        if (!isSlashShortcut && !isCommandShortcut) return;
-        if (isEditableElement(event.target)) return;
-
-        const targetInput = isStickyHeaderVisible
-          ? stickySearchInputRef.current || heroSearchInputRef.current
-          : heroSearchInputRef.current || stickySearchInputRef.current;
-        if (!targetInput) return;
-
-        event.preventDefault();
-        targetInput.focus();
-        if (typeof targetInput.select === "function") {
-          targetInput.select();
-        }
-      };
-
-      window.addEventListener("keydown", handleShortcut);
-      return () => window.removeEventListener("keydown", handleShortcut);
-    }, [isStickyHeaderVisible]);
+    const { heroSearchInputRef, stickySearchInputRef } = useSearchFocusShortcut(isStickyHeaderVisible);
 
     // ヒーローからインライン写真は撤去したが、OG/Twitter の共有画像には署名の蛾写真を維持する
     useEffect(() => {
@@ -1173,584 +290,40 @@ const InsectsHostPlantExplorer = memo(
       } catch {}
     }, [isEnglish, setOgTwitterImage]);
 
-    const instagramSectionRef = useRef(null);
-    const [instagramInView, setInstagramInView] = useState(false);
-    const instagramRefreshInFlightRef = useRef(false);
-
-    useEffect(() => {
-      if (!instagramSectionRef.current) return;
-      const observer = new IntersectionObserver(
-        (entries) => {
-          if (entries[0]?.isIntersecting) {
-            setInstagramInView(true);
-            observer.disconnect();
-          }
-        },
-        { rootMargin: "200px 0px" },
-      );
-      observer.observe(instagramSectionRef.current);
-      return () => observer.disconnect();
-    }, []);
-
-    useEffect(() => {
-      if (!instagramInView) return;
-      if (typeof window === "undefined") return;
-
-      let active = true;
-      const base = import.meta.env.BASE_URL || "/";
-      const cacheMode = "no-store";
-      const fallbackInstagramUrl = import.meta.env.VITE_INSTAGRAM_URL || "";
-      const rawInterval = Number(import.meta.env.VITE_INSTAGRAM_REFRESH_INTERVAL_MS);
-      const refreshIntervalMs =
-        Number.isFinite(rawInterval) && rawInterval >= MIN_INSTAGRAM_REFRESH_INTERVAL_MS
-          ? rawInterval
-          : DEFAULT_INSTAGRAM_REFRESH_INTERVAL_MS;
-
-      const loadInstagramResources = async () => {
-        if (instagramRefreshInFlightRef.current) return;
-        instagramRefreshInFlightRef.current = true;
-        try {
-          const cacheBust = Date.now();
-          const withCacheBust = (path) => `${base}${path}?t=${cacheBust}`;
-
-          // Latest profile/post
-          try {
-            const res = await fetch(withCacheBust("instagram_latest.txt"), {
-              cache: cacheMode,
-            });
-            if (res.ok) {
-              const text = (await res.text()).trim();
-              if (!active) return;
-              if (/^https?:\/\/(www\.)?instagram\.com\//.test(text)) {
-                setInstagramUrl(text);
-              } else if (fallbackInstagramUrl) {
-                setInstagramUrl(fallbackInstagramUrl);
-              }
-            }
-          } catch {
-            if (active && fallbackInstagramUrl) {
-              setInstagramUrl(fallbackInstagramUrl);
-            }
-          }
-
-          // Timeline posts (JSON preferred)
-          try {
-            const res = await fetch(withCacheBust("instagram_posts.json"), {
-              cache: cacheMode,
-            });
-            if (res.ok) {
-              const data = await res.json();
-              if (!active) return;
-              const posts = Array.isArray(data) ? data : data?.posts;
-              if (Array.isArray(posts) && posts.length > 0) {
-                const normalized = posts
-                  .map(normalizeInstagramPostCard)
-                  .filter(Boolean);
-                if (normalized.length > 0) {
-                  const sorted = sortInstagramPostsByLatest(normalized);
-                  setInstagramPostCards(sorted.slice(0, 12));
-                }
-              }
-            }
-          } catch {
-            // ignore
-          }
-
-          // Timeline posts (URL list fallback)
-          try {
-            const res = await fetch(withCacheBust("instagram_posts.txt"), {
-              cache: cacheMode,
-            });
-            if (res.ok) {
-              const text = await res.text();
-              if (!active) return;
-              const urls = text
-                .split(/\r?\n/)
-                .map((s) => s.trim())
-                .filter((s) =>
-                  /^https?:\/\/(www\.)?instagram\.com\/(p|reel|tv)\//.test(s),
-                );
-              if (urls.length > 0) {
-                setInstagramPosts(urls.slice(0, 24));
-              }
-            }
-          } catch {
-            // ignore
-          }
-
-          // Optional widget
-          try {
-            const res = await fetch(withCacheBust("instagram_widget.html"), {
-              cache: cacheMode,
-            });
-            if (res.ok) {
-              const html = (await res.text()).trim();
-              if (active && html) {
-                setInstagramWidgetHtml(html);
-              }
-            }
-          } catch {
-            // ignore
-          }
-        } finally {
-          instagramRefreshInFlightRef.current = false;
-        }
-      };
-
-      const handleResumeFetch = () => {
-        if (document.visibilityState === "visible") {
-          loadInstagramResources();
-        }
-      };
-
-      loadInstagramResources();
-      const intervalId = window.setInterval(() => {
-        // 非表示タブでは通信しない（復帰時に visibilitychange で再取得される）
-        if (document.visibilityState !== "visible") return;
-        loadInstagramResources();
-      }, refreshIntervalMs);
-      window.addEventListener("focus", handleResumeFetch);
-      document.addEventListener("visibilitychange", handleResumeFetch);
-
-      return () => {
-        active = false;
-        window.clearInterval(intervalId);
-        window.removeEventListener("focus", handleResumeFetch);
-        document.removeEventListener("visibilitychange", handleResumeFetch);
-        instagramRefreshInFlightRef.current = false;
-      };
-    }, [instagramInView]);
-
-    const instagramTimelinePosts = useMemo(() => {
-      if (!Array.isArray(instagramPostCards)) return [];
-      return sortInstagramPostsByLatest(instagramPostCards).filter((post) => {
-        if (!isInstagramPostUrl(post?.permalink)) return false;
-        return Boolean(
-          post?.local_url ||
-            post?.localUrl ||
-            post?.media_url ||
-            post?.mediaUrl ||
-            post?.thumbnail_url ||
-            post?.thumbnailUrl,
-        );
-      });
-    }, [instagramPostCards, isInstagramPostUrl]);
-
-    useEffect(() => {
-      setInstagramGalleryFailed(false);
-    }, [instagramTimelinePosts]);
-
-    const instagramEmbedUrls = useMemo(() => {
-      const fromCards = Array.isArray(instagramTimelinePosts)
-        ? instagramTimelinePosts
-            .map((post) => post?.permalink)
-            .filter((url) => isInstagramPostUrl(url))
-        : [];
-      const fromList = Array.isArray(instagramPosts)
-        ? instagramPosts.filter((url) => isInstagramPostUrl(url))
-        : [];
-      const base = fromCards.length > 0 ? fromCards : fromList;
-      return Array.from(new Set(base)).slice(0, 4);
-    }, [instagramTimelinePosts, instagramPosts, isInstagramPostUrl]);
-
-    // 全昆虫の結合配列。inline spreadだと毎レンダーで参照が変わり、
-    // MothList側のフィルタ再計算やサジェスト計算が毎打鍵で走ってしまう。
-    // さらにモジュールレベルのキャッシュを併用し、詳細ページから戻った
-    // 再マウントでも同一データなら同一参照を返す（画像解決キャッシュが効く）
-    const allInsects = useMemo(
-      () =>
-        combineInsectsStable([
-          moths,
-          butterflies,
-          beetles,
-          longhornbeetles,
-          barkbeetles,
-          leafbeetles,
-          aphids,
-        ]),
-      [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids],
+    const baseToPlantFiles = useMemo(
+      () => groupPlantImageFilesByBase(plantImageFilenames),
+      [plantImageFilenames],
     );
 
-    const baseToPlantFiles = useMemo(() => {
-      const map = new Map();
-      const plantImageIndex = Array.isArray(plantImageFilenames)
-        ? plantImageFilenames
-        : [];
-      plantImageIndex.forEach((filename) => {
-        const base = splitFilenameBase(filename);
-        if (!map.has(base)) {
-          map.set(base, []);
-        }
-        map.get(base).push(filename);
-      });
-      return map;
-    }, [plantImageFilenames]);
-
-    const suggestions = useMemo(() => {
-      // 全角スペース（NFKCで半角になる）や半角カナも吸収してから比べる
-      const normalizedSuggestionTerm = normalizeNFKC(debouncedSuggestionTerm || "").trim();
-      if (!normalizedSuggestionTerm) return [];
-      const term = normalizedSuggestionTerm.toLowerCase();
-      const katakanaTerm = hiraganaToKatakana(normalizedSuggestionTerm).toLowerCase();
-      const suggestionsByKey = new Map();
-      let sequence = 0;
-
-      // ベースURL計算
-      const normalizedBase = getAssetBase();
-
-      const getMatchScore = (value) => {
-        if (!value) return 0;
-        const lower = String(value).toLowerCase();
-        if (!lower) return 0;
-        if (lower === term || lower === katakanaTerm) return 500;
-        if (lower.startsWith(term) || lower.startsWith(katakanaTerm)) return 350;
-        if (lower.includes(term) || lower.includes(katakanaTerm)) return 200;
-        return 0;
-      };
-
-      const registerSuggestion = (item, dedupeKey = item?.name, score = 0) => {
-        const key = String(dedupeKey || "").trim();
-        if (!key || score <= 0) return false;
-        const existing = suggestionsByKey.get(key);
-        if (!existing || score > existing.score) {
-          suggestionsByKey.set(key, {
-            item,
-            score,
-            order: sequence++,
-          });
-        }
-        return true;
-      };
-
-      // 昆虫タイプを判定するヘルパー
-      const getInsectType = (insect) => {
-        if (
-          insect?.type === 'moth' ||
-          insect?.type === 'butterfly' ||
-          insect?.type === 'beetle' ||
-          insect?.type === 'longhornbeetle' ||
-          insect?.type === 'barkbeetle' ||
-          insect?.type === 'leafbeetle' ||
-          insect?.type === 'aphid'
-        ) {
-          return insect.type;
-        }
-        if (butterflies.includes(insect)) return 'butterfly';
-        if (beetles.includes(insect)) return 'beetle';
-        if (longhornbeetles.includes(insect)) return 'longhornbeetle';
-        if (barkbeetles.includes(insect)) return 'barkbeetle';
-        if (leafbeetles.includes(insect)) return 'leafbeetle';
-        if (aphids.includes(insect)) return 'aphid';
-        return 'moth';
-      };
-
-      // 昆虫画像URLを生成するヘルパー
-      const getInsectImageUrl = (insect) => {
-        const mappedFilename = globalJapaneseToScientificMapping.get(insect?.name);
-        const [filename] = resolveImageBaseCandidates(
-          buildInsectImageBaseCandidates(insect, mappedFilename),
-          {
-            imageExtensions: insectImageExtensions,
-            imageNames: insectImageFilenames,
-            normalizedEntries: normalizedInsectImageEntries,
-            includeUnresolved: false,
-          },
-        );
-        if (!filename) return null;
-        return buildResizedImageUrl({
-          baseUrl: normalizedBase,
-          folder: 'insects',
-          filename,
-          width: 320,
-        });
-      };
-
-      if (activeTab === "insects") {
-        for (const insect of allInsects) {
-          const alternativeNames = String(insect.alternativeNames || '')
-            .split(/[、,，]/)
-            .map((name) => name.trim())
-            .filter(Boolean);
-          const scientificSynonyms = String(insect.synonyms || '')
-            .split(/[;；]/)
-            .map((name) => name.trim())
-            .filter(Boolean);
-          const insectScore = Math.max(
-            getMatchScore(insect.name),
-            getMatchScore(insect.scientificName),
-            ...alternativeNames.map((name) => getMatchScore(name)),
-            ...scientificSynonyms.map((name) => getMatchScore(name)),
-          );
-
-          // 画像URL解決・パス生成はマッチした候補に対してのみ行う
-          // （全件で先に実行すると1打鍵ごとに全昆虫の画像照合が走る）
-          let insectType = null;
-          if (insectScore > 0) {
-            insectType = getInsectType(insect);
-            const insectPrimaryName = isEnglish
-              ? getPrimaryEnglishName({
-                  scientificName: insect.scientificName,
-                  japaneseName: insect.name,
-                  fallback: insect.name,
-                })
-              : insect.name;
-            const insectSecondaryName = isEnglish
-              ? buildJapaneseReferenceLabel(insect.name)
-              : insect.scientificName;
-            const insectSuggestion = {
-              name: insectPrimaryName,
-              value:
-                isEnglish && insect.scientificName
-                  ? insect.scientificName
-                  : insect.name,
-              type: insectType,
-              subText: insectSecondaryName,
-              nameIsScientific: isEnglish && Boolean(insect.scientificName),
-              subTextIsScientific: !isEnglish && Boolean(insect.scientificName),
-              image: getInsectImageUrl(insect),
-              detailPath: buildInsectPath(insect, locale),
-            };
-            registerSuggestion(insectSuggestion, `insect:${insect.name}`, insectScore);
-          }
-
-          const classificationSuggestions = isEnglish
-            ? [
-                { value: insect.classification?.family, label: 'Search family' },
-                { value: insect.classification?.subfamily, label: 'Search subfamily' },
-                { value: insect.classification?.tribe, label: 'Search tribe' },
-                { value: insect.classification?.genus, label: 'Search genus', nameIsScientific: true },
-                { value: insect.classification?.familyJapanese, label: 'Search family (Japanese)' },
-                { value: insect.classification?.subfamilyJapanese, label: 'Search subfamily (Japanese)' },
-                { value: insect.classification?.tribeJapanese, label: 'Search tribe (Japanese)' },
-              ]
-            : [
-                { value: insect.classification?.familyJapanese, label: '科で検索' },
-                { value: insect.classification?.subfamilyJapanese, label: '亜科で検索' },
-                { value: insect.classification?.tribeJapanese, label: '族で検索' },
-                { value: insect.classification?.genus, label: '属で検索', nameIsScientific: true },
-                { value: insect.classification?.family, label: '科名(学名)で検索' },
-                { value: insect.classification?.subfamily, label: '亜科名(学名)で検索' },
-                { value: insect.classification?.tribe, label: '族名(学名)で検索' },
-              ];
-          for (const candidate of classificationSuggestions) {
-            const candidateScore = getMatchScore(candidate.value);
-            if (candidateScore <= 0) continue;
-            if (insectType === null) insectType = getInsectType(insect);
-            registerSuggestion(
-              {
-                name: candidate.value,
-                value: candidate.value,
-                type: insectType,
-                subText: candidate.label,
-                nameIsScientific: Boolean(candidate.nameIsScientific),
-              },
-              `${insectType}:${candidate.value}`,
-              candidateScore,
-            );
-          }
-        }
-      } else {
-        // plants
-        const plantNameSet = new Set(Object.keys(hostPlants));
-        [...Object.keys(flowerVisitPlants || {}), ...Object.keys(deadLeafPlants)].forEach((name) => {
-          if (name) plantNameSet.add(name);
-        });
-        Object.entries(plantDetails || {}).forEach(([name, detail]) => {
-          if (name && (detail?.profile || detail?.floraOccurrences?.length || detail?.ambiguousAliases?.length)) plantNameSet.add(name);
-        });
-        const plantNames = Array.from(plantNameSet);
-
-        // 植物画像URLを生成するヘルパー
-        const getPlantImageUrl = (plantName) => {
-          if (!plantName || baseToPlantFiles.size === 0) return null;
-          const detail = plantDetails?.[plantName] || {};
-          const aliasesRaw = detail.aliases || detail.aliasNames;
-          const aliases = Array.isArray(aliasesRaw)
-            ? aliasesRaw
-            : aliasesRaw instanceof Set
-              ? Array.from(aliasesRaw)
-              : [];
-          const baseName = plantName.replace(/[（(].*[）)]/g, '').trim();
-          const scientificBase = createSafeScientificPlantFilename(detail.scientificName || '');
-          const candidates = new Set([
-            plantName,
-            baseName,
-            createSafePlantFilename(plantName),
-            createSafePlantFilename(baseName),
-            scientificBase,
-            ...aliases.flatMap((name) => {
-              const trimmed = (name || '').trim();
-              const base = trimmed.split(" ")[0];
-              const cleaned = createSafePlantFilename(trimmed);
-              const cleanedBase = createSafePlantFilename(base);
-              return [trimmed, base, cleaned, cleanedBase];
-            }),
-          ].filter(Boolean));
-          let matches = [];
-          for (const candidate of candidates) {
-            if (baseToPlantFiles.has(candidate)) {
-              matches.push(...baseToPlantFiles.get(candidate));
-            }
-          }
-          if (matches.length === 0) return null;
-          matches.sort(comparePlantImageDisplayPriority);
-          const filename = matches[0];
-          return `${normalizedBase}images/resized/plants/${encodeURIComponent(filename)}.1024.jpg`;
-        };
-
-        for (const plant of plantNames) {
-          const detail = plantDetails?.[plant] || {};
-          const aliasesRaw = detail.aliases || detail.aliasNames;
-          const aliases = Array.isArray(aliasesRaw)
-            ? aliasesRaw
-            : aliasesRaw instanceof Set
-              ? Array.from(aliasesRaw)
-              : [];
-          const plantScore = Math.max(
-            getMatchScore(plant),
-            getMatchScore(detail.scientificName),
-            ...aliases.map((alias) => getMatchScore(alias)),
-            // A matching historical name must be discoverable on the five-item
-            // mobile suggestions list, but never outrank its exact standard name.
-            ...(detail.ambiguousAliases || []).map((alias) => {
-              const score = getMatchScore(alias);
-              return score === 500 ? 400 : score === 350 ? 300 : score === 200 ? 100 : 0;
-            }),
-          );
-
-          // 画像URL解決・パス生成はマッチした候補に対してのみ行う
-          if (plantScore > 0) {
-            const plantPrimaryName = isEnglish
-              ? getPrimaryEnglishName({
-                  scientificName: detail.scientificName,
-                  japaneseName: plant,
-                  fallback: plant,
-                })
-              : plant;
-            const canonicalSuggestion = {
-              name: plantPrimaryName,
-              value:
-                isEnglish && detail.scientificName
-                  ? detail.scientificName
-                  : plant,
-              type: 'plant',
-              subText: isEnglish
-                ? buildJapaneseReferenceLabel(plant)
-                : detail.scientificName || detail.family || detail.familyName,
-              nameIsScientific: isEnglish && Boolean(detail.scientificName),
-              subTextIsScientific: !isEnglish && Boolean(detail.scientificName),
-              image: getPlantImageUrl(plant),
-              detailPath: buildPlantPath(plant, locale),
-            };
-            registerSuggestion(canonicalSuggestion, `plant:${plant}`, plantScore);
-          }
-
-          const candidates = (
-            isEnglish
-              ? [
-                  { value: detail.familyLatin, label: 'Search family' },
-                  { value: detail.orderLatin, label: 'Search order' },
-                  { value: detail.genus, label: 'Search genus', nameIsScientific: true },
-                  { value: detail.family, label: 'Search family (Japanese)' },
-                  { value: detail.familyName, label: 'Search family (Japanese)' },
-                  { value: detail.order, label: 'Search order (Japanese)' },
-                ]
-              : [
-                  { value: detail.family, label: '科で検索' },
-                  { value: detail.familyName, label: '科で検索' },
-                  { value: detail.familyLatin, label: '科名(学名)で検索' },
-                  { value: detail.order, label: '目で検索' },
-                  { value: detail.orderLatin, label: '目名(学名)で検索' },
-                  { value: detail.genus, label: '属で検索', nameIsScientific: true },
-                ]
-          ).filter(c => c.value);
-          for (const candidate of candidates) {
-            const candidateScore = getMatchScore(candidate.value);
-            if (candidateScore > 0) {
-              registerSuggestion({
-                name: candidate.value,
-                value: candidate.value,
-                type: 'plant',
-                subText: candidate.label,
-                nameIsScientific: Boolean(candidate.nameIsScientific),
-              }, `plant:${candidate.value}`, candidateScore);
-            }
-          }
-        }
-      }
-      return Array.from(suggestionsByKey.values())
-        .sort((a, b) =>
-          b.score - a.score ||
-          a.order - b.order ||
-          String(a.item?.name || '').localeCompare(String(b.item?.name || ''), isEnglish ? 'en' : 'ja')
-        )
-        .slice(0, 10)
-        .map((entry) => entry.item);
-    }, [
-      debouncedSuggestionTerm,
-      activeTab,
-      allInsects,
-      butterflies,
-      beetles,
-      longhornbeetles,
-      barkbeetles,
-      leafbeetles,
-      aphids,
-      hostPlants,
-      flowerVisitPlants,
-      deadLeafPlants,
-      plantDetails,
-      baseToPlantFiles,
-      insectImageExtensions,
-      insectImageFilenames,
-      normalizedInsectImageEntries,
-      isEnglish,
-      locale,
-    ]);
-
-    const handleSelectSuggestion = (selection) => {
-      // 特定の種・植物の候補（detailPath あり）は詳細ページへ直接遷移。
-      // 「科で検索」などの集合候補は従来どおり検索を確定して一覧を絞り込む。
-      if (selection && typeof selection === "object" && selection.detailPath) {
-        trackDetailSelection({
-          path: selection.detailPath,
-          contentType: selection.type || activeTab,
-          source: "search_suggestion",
-        });
-        // 遷移後に検索デバウンスが発火して一覧へ引き戻さないよう先にクリアする
-        if (searchTimeoutRef.current) {
-          clearTimeout(searchTimeoutRef.current);
-          searchTimeoutRef.current = null;
-        }
-
-        // 入力から300ms以内に候補を選んだ場合も、入力中の検索語を一覧URLへ反映する。
-        // 現在の履歴エントリをreplaceしてから詳細をpushするため、ブラウザの戻る操作と
-        // 詳細内の「一覧に戻る」のどちらでも同じ検索・フィルター状態へ復帰できる。
-        const detailContext = buildExplorerDetailContext({
-          pathname: location.pathname,
-          searchParams: getCurrentParams(),
+    const suggestions = useMemo(
+      () =>
+        buildExplorerSuggestions({
+          searchTerm: debouncedSuggestionTerm,
           activeTab,
-          searchTerm: searchByTab[activeTab] || "",
-          targetPath: selection.detailPath,
-          scrollY: typeof window !== "undefined" ? window.scrollY : 0,
-          timestamp: Date.now(),
-        });
-        safeSessionSet(
-          SCROLL_RESTORE_KEY,
-          JSON.stringify(detailContext.scrollRestore),
-        );
-        navigate(detailContext.returnPath, { replace: true });
-        navigate(selection.detailPath, {
-          state: detailContext.navigationState,
-        });
-        return;
-      }
-      const value =
-        selection && typeof selection === "object"
-          ? selection.value || selection.name || ""
-          : selection;
-      commitSearchValue(value, { source: "suggestion" });
-    };
+          locale,
+          allInsects,
+          insectImageIndex: { imageNames, imageExtensions, normalizedEntries },
+          hostPlants,
+          flowerVisitPlants,
+          deadLeafPlants,
+          plantDetails,
+          baseToPlantFiles,
+        }),
+      [
+        debouncedSuggestionTerm,
+        activeTab,
+        locale,
+        allInsects,
+        imageNames,
+        imageExtensions,
+        normalizedEntries,
+        hostPlants,
+        flowerVisitPlants,
+        deadLeafPlants,
+        plantDetails,
+        baseToPlantFiles,
+      ],
+    );
 
     // ARIA Tabsパターン: 矢印キーでタブを移動し、フォーカスも追従させる
     const handleTabListKeyDown = (event) => {
@@ -1803,7 +376,6 @@ const InsectsHostPlantExplorer = memo(
             handleSelectSuggestion={handleSelectSuggestion}
             heroSearchInputRef={heroSearchInputRef}
             isEnglish={isEnglish}
-            isStickyHeaderVisible={isStickyHeaderVisible}
             locale={locale}
             onTabChange={setActiveTabWithUrl}
             onTabListKeyDown={handleTabListKeyDown}
@@ -1817,17 +389,14 @@ const InsectsHostPlantExplorer = memo(
               counts.aphids
             }
             plantCount={mergedHostPlantCount}
-            setTheme={setTheme}
-            showHeaderControls={false}
             suggestions={suggestions}
-            theme={theme}
             ui={ui}
           />
 
           {/* 検索結果（昆虫/植物の切り替えタブはヒーロー内の検索窓の横にある） */}
           <div id="explorer-results" className="scroll-mt-24 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl shadow-2xl border border-emerald-200/30 dark:border-emerald-700/30 overflow-hidden sm:rounded-3xl">
-            {/* 逆引き動線: 検索語があるとき、反対カテゴリの概算一致件数つきリンクを1本だけ出す。
-                説明文（「○○を表示中」）は冗長なので撤去し、行動リンクに集約。 */}
+            {/* 逆引き動線: 検索語があるとき、反対のカテゴリで同じ語を探すリンクを1本だけ出す
+                （件数を出さない理由は crossLinkLabel を参照） */}
             {activeSearchTerm.trim() && (
               <div className="flex justify-center border-b border-line bg-surface-raised px-4 py-0.5 text-sm">
                 <button
@@ -1866,8 +435,6 @@ const InsectsHostPlantExplorer = memo(
                       <MothList
                         moths={allInsects}
                         title={ui.insectsTab}
-                        baseRoute=""
-                        embedded={true}
                         initialSearchTerm={activeSearchTerm}
                         plantDetails={plantDetails}
                         plantProfilesStatus={plantProfilesStatus}
@@ -1906,7 +473,6 @@ const InsectsHostPlantExplorer = memo(
                         deadLeafPlants={deadLeafPlants}
                         plantDetails={plantDetails}
                         insectDisplayNameMap={insectDisplayNameMap}
-                        embedded={true}
                         preloadedImageFilenames={plantImageFilenames}
                         initialSearchTerm={activeSearchTerm}
                         plantInsectStats={plantInsectStats}
@@ -1920,229 +486,7 @@ const InsectsHostPlantExplorer = memo(
           </div>
 
           {/* サイトについて / Instagram セクション */}
-          <div
-            ref={instagramSectionRef}
-            className="bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl shadow-xl border border-white/20 dark:border-slate-700/50 overflow-hidden"
-          >
-            <div className="p-4 bg-slate-500/10 dark:bg-slate-500/20 border-b border-slate-200/30 dark:border-slate-700/30">
-              <div className="flex items-center space-x-3">
-                <div className="p-2 bg-slate-600 rounded-lg">
-                  <svg
-                    className="w-5 h-5 text-white"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                </div>
-                <div className="flex-1">
-                  <h2 className="text-xl font-bold text-slate-700 dark:text-slate-300">
-                    {infoUi.sectionTitle}
-                  </h2>
-                </div>
-              </div>
-            </div>
-
-            <div className="p-6 md:p-8">
-              <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10">
-                {/* 左側：サイトポリシーと出典一覧 (wider on desktop) */}
-                <div className="lg:col-span-3 space-y-8">
-                  {/* サイトポリシー */}
-                  <section>
-                    <h3 className="text-lg font-bold text-slate-800 dark:text-slate-200 mb-4 flex items-center border-b border-slate-200 dark:border-slate-700 pb-2">
-                      <span className="bg-slate-200 dark:bg-slate-700 w-1 h-6 mr-3 rounded-full"></span>
-                      {infoUi.policyTitle}
-                    </h3>
-                    <div className="rounded-xl border border-slate-200/70 dark:border-slate-700/70 bg-slate-50/70 dark:bg-slate-900/40 p-4">
-                      <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        {infoUi.policySummary}
-                      </p>
-                      <a
-                        href={`${import.meta.env.BASE_URL}${SITE_POLICY_PATH}${isEnglish ? "#english" : ""}`}
-                        className="mt-3 inline-flex min-h-[32px] items-center text-sm font-medium text-blue-700 underline underline-offset-2 hover:text-blue-800 dark:text-blue-300 dark:hover:text-blue-200"
-                      >
-                        {infoUi.policyLink}
-                      </a>
-                    </div>
-                  </section>
-
-                  {/* 出典一覧 */}
-                  <section>
-                    <h3 className="text-lg font-bold text-slate-800 dark:text-slate-200 mb-4 flex items-center border-b border-slate-200 dark:border-slate-700 pb-2">
-                      <span className="bg-slate-200 dark:bg-slate-700 w-1 h-6 mr-3 rounded-full"></span>
-                      {infoUi.referencesTitle}
-                    </h3>
-                    <div className="space-y-2">
-                      <button
-                        type="button"
-                        onClick={() => setShowBibliography((v) => !v)}
-                        aria-expanded={showBibliography}
-                        aria-controls="bibliography-list"
-                        className="w-full flex items-center justify-between px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-700/50 border border-slate-200 dark:border-slate-600 text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
-                      >
-                        <span>{infoUi.bibliographyToggle(showBibliography)}</span>
-                        <span
-                          className={`ml-3 transform transition-transform duration-300 ${showBibliography ? "rotate-90" : ""}`}
-                        >
-                          ▶
-                        </span>
-                      </button>
-                      {showBibliography && (
-                        <div className="mt-3 pl-2 border-l-2 border-slate-200 dark:border-slate-700">
-                          <BibliographyList isEnglish={isEnglish} />
-                        </div>
-                      )}
-                    </div>
-                  </section>
-                </div>
-
-                {/* 右側：Instagram (give it more room on desktop) */}
-                <div className="lg:col-span-2">
-                  <div className="space-y-6 lg:sticky lg:top-24">
-                    <div className="bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-700/50 dark:to-slate-700/30 rounded-xl p-5 border border-purple-100 dark:border-slate-600">
-                      {/* Instagram最新投稿 */}
-                      <div className="flex flex-col">
-                        <div className="mb-4">
-                          <div className="flex items-start justify-between gap-3 mb-2">
-                            <div className="flex items-center space-x-3">
-                              <div className="p-1.5 bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 rounded-lg flex-shrink-0 shadow-sm">
-                                <InstagramIcon
-                                  className="w-4 h-4 text-white"
-                                  alt={infoUi.instagramIconAlt}
-                                />
-                              </div>
-                              <h3 className="text-base font-bold text-slate-800 dark:text-slate-200">
-                                Official Instagram
-                              </h3>
-                            </div>
-                          </div>
-                          <p className="text-xs text-slate-600 dark:text-slate-400 leading-snug">
-                            {infoUi.instagramTagline}
-                          </p>
-                          {!isDesktopLayout && (
-                            <button
-                              type="button"
-                              onClick={() => setIsInstagramExpanded((v) => !v)}
-                              className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-200 hover:text-purple-600 dark:hover:text-purple-300 transition-colors"
-                              aria-expanded={isInstagramExpanded}
-                            >
-                              <span>{infoUi.instagramToggle(isInstagramExpanded)}</span>
-                              <span className={`transition-transform duration-200 ${isInstagramExpanded ? "rotate-180" : ""}`}>⌄</span>
-                            </button>
-                          )}
-                        </div>
-
-                        {(isDesktopLayout || isInstagramExpanded) ? (
-                          <>
-                            {/* Instagram埋め込み */}
-                            <div className="overflow-hidden rounded-lg shadow-sm">
-                              <div className="instagram-wrapper w-full bg-white dark:bg-slate-800 max-h-[55vh] lg:max-h-[60vh] overflow-y-auto overscroll-contain scrollbar-thin">
-                                {(() => {
-                                  // 1) timeline from JSON (custom gallery)
-                                  if (
-                                    instagramTimelinePosts &&
-                                    instagramTimelinePosts.length > 0 &&
-                                    !instagramGalleryFailed
-                                  ) {
-                                    return (
-                                      <InstagramGallery
-                                        posts={instagramTimelinePosts}
-                                        className="p-3 lg:grid-cols-3"
-                                        onAllFailed={() => setInstagramGalleryFailed(true)}
-                                      />
-                                    );
-                                  }
-                                  // 2) Embed timeline (when image gallery is unavailable)
-                                  if (instagramEmbedUrls && instagramEmbedUrls.length > 0) {
-                                    return (
-                                      <InstagramTimeline
-                                        urls={instagramEmbedUrls}
-                                        className="p-3"
-                                      />
-                                    );
-                                  }
-                                  // 3) third-party widget
-                                  if (instagramWidgetSrcDoc) {
-                                    return (
-                                      <iframe
-                                        title="Instagram widget"
-                                        className="bg-white dark:bg-slate-800 w-full min-h-[360px] h-[60vh] border-0"
-                                        sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox"
-                                        referrerPolicy="strict-origin-when-cross-origin"
-                                        loading="lazy"
-                                        srcDoc={instagramWidgetSrcDoc}
-                                      />
-                                    );
-                                  }
-                                  // 4) single URL fallback
-                                  if (instagramUrl) {
-                                    return (
-                                      <a
-                                        href={instagramUrl}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="block w-full group"
-                                      >
-                                        <div className="bg-white dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-600 group-hover:border-purple-300 transition-colors">
-                                          <div className="flex items-center space-x-3">
-                                            <div className="p-2 bg-slate-100 dark:bg-slate-700 rounded-full">
-                                              <InstagramIcon className="w-5 h-5 text-slate-400 group-hover:text-purple-500 transition-colors" />
-                                            </div>
-                                            <div className="flex-1 min-w-0">
-                                              <p className="text-xs text-slate-400 dark:text-slate-500 truncate">
-                                                {instagramUrl.replace(
-                                                  /^https?:\/\//,
-                                                  "",
-                                                )}
-                                              </p>
-                                            </div>
-                                            <span className="text-slate-400 group-hover:translate-x-1 transition-transform">
-                                              →
-                                            </span>
-                                          </div>
-                                        </div>
-                                      </a>
-                                    );
-                                  }
-                                  // 5) nothing configured
-                                  return (
-                                    <div className="text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 py-8 bg-slate-100 dark:bg-slate-800/50 rounded-lg">
-                                      {infoUi.instagramUnavailable}
-                                    </div>
-                                  );
-                                })()}
-                              </div>
-                            </div>
-
-                            {/* アカウントリンク */}
-                            {isInstagramProfileUrl(instagramUrl) && (
-                              <div className="mt-4 text-center">
-                                <a
-                                  href={instagramUrl}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="inline-flex items-center justify-center gap-2 w-full px-4 py-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-purple-600 dark:hover:text-purple-400 transition-all shadow-sm"
-                                >
-                                  <InstagramIcon className="w-4 h-4" />
-                                  <span>{infoUi.instagramProfile}</span>
-                                </a>
-                              </div>
-                            )}
-                          </>
-                        ) : null}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <SiteInfoSection isEnglish={isEnglish} />
         </div>
       </div>
     );

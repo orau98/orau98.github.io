@@ -7,6 +7,7 @@ import {
 import { isEnglishLocale, getLocaleFromPath, stripLocalePrefix } from './locale.js';
 import { decodeRouteParam } from './urlEncoding.js';
 import { normalizeRecordKey } from './speciesRecordKey.js';
+import { INSECT_FILTER_QUERY_KEYS } from './explorerQueryParams.js';
 
 const INSECT_DATA_IMMEDIATE_QUERY_PARAMS = Object.freeze([
   'q',
@@ -124,5 +125,5 @@ export const isHomePreviewRoute = (pathname = '/', params = new URLSearchParams(
   if (normalizePathname(pathname) !== '/') return false;
   if (search.get('tab') === 'plants') return false;
   return !hasImmediateInsectDataParams(search) &&
-    !['iphoto', 'igroup', 'isort', 'iview', 'iper', 'iseason'].some((name) => search.has(name));
+    ![...INSECT_FILTER_QUERY_KEYS, 'igroup', 'isort', 'iview', 'iper'].some((name) => search.has(name));
 };

@@ -3,6 +3,7 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { pathToFileURL } from 'node:url';
+import { startServer } from './lib/distServer.mjs';
 
 const profiles = [
   { type: 'moth', name: 'アカネシャチホコ', latin: 'Peridea lativitta', image: true },
@@ -197,7 +198,6 @@ export async function checkPlantFirstPaint(browser, origin) {
 }
 
 async function main() {
-  const { startServer } = await import('./smoke-browser.mjs');
   const browser = await chromium.launch();
   const server = await startServer();
   try {

@@ -1,4 +1,5 @@
 import { useId, useRef, useState } from 'react';
+import { PER_PAGE_OPTIONS } from '../utils/pagination';
 
 const buttonBase =
   'inline-flex items-center justify-center rounded-lg border px-3 py-1.5 text-xs font-semibold transition focus:outline-none focus:ring-2 focus:ring-offset-2 dark:focus:ring-offset-slate-900';
@@ -111,7 +112,6 @@ const SortSelect = ({ sortMode, onSortModeChange, sortOptions, label }) => (
 );
 
 function PerPageSelect({ value = 'auto', autoItemsPerPage, onChange, labels }) {
-  if (!onChange) return null;
   return (
     <label className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
       {labels.perPage}
@@ -120,8 +120,8 @@ function PerPageSelect({ value = 'auto', autoItemsPerPage, onChange, labels }) {
         onChange={(event) => onChange(event.target.value)}
         className={selectClassName}
       >
-        <option value="auto">{labels.autoPerPage ? labels.autoPerPage(autoItemsPerPage) : 'Auto'}</option>
-        {[20, 50, 100].map((option) => (
+        <option value="auto">{labels.autoPerPage(autoItemsPerPage)}</option>
+        {PER_PAGE_OPTIONS.map((option) => (
           <option key={option} value={option}>
             {option}
           </option>

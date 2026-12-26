@@ -1,6 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPlantCanonicalMaps, countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
+import {
+  buildPlantCanonicalMaps,
+  countInsectLinkedPlants,
+  mergePlantEntries,
+  toAliasList,
+} from '../src/utils/plantListMerge.js';
 
 const plantDetails = {
   クヌギ: { aliases: ['クヌギ（ブナ科）'], profile: { text: '落葉高木' } },
@@ -33,4 +38,10 @@ test('canonical maps accept array and Set aliases and ignore empty input', () =>
   assert.equal(aliasToCanonical.get('クヌギ（ブナ科）'), 'クヌギ');
   assert.deepEqual(mergePlantEntries(), {});
   assert.equal(countInsectLinkedPlants(), 0);
+});
+
+test('別名は配列でも Set でも受け取り、指定がなければ空にする', () => {
+  assert.deepEqual(toAliasList(['ナラ']), ['ナラ']);
+  assert.deepEqual(toAliasList(new Set(['ナラ', 'ホウソ'])), ['ナラ', 'ホウソ']);
+  assert.deepEqual(toAliasList(undefined), []);
 });

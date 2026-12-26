@@ -3,7 +3,7 @@ import { cx } from './cx';
 /**
  * 静的ラベル用の小型ピル（写真有無・件数・観察種別・利用部位など）。
  * tone でカラーファミリーを、variant で塗り方を選ぶ。データ意味色（生活史/部位）は
- * 既存の Tailwind クラス文字列を className 経由で渡せる（getLifeStageIcon 等が真実源）。
+ * 既存の Tailwind クラス文字列を className 経由で渡せる（色は utils/hostPlantUsage.js で決める）。
  */
 const SOFT_TONES = {
   brand: 'bg-brand-100 text-brand-700 dark:bg-brand-900/40 dark:text-brand-300',

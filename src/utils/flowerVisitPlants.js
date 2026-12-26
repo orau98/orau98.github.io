@@ -31,7 +31,7 @@ export const getPlantRecordRole = (record) => {
   return isFlowerVisitRecord(record) ? 'flower' : 'host';
 };
 
-const normalizeFlowerVisitPlant = (value) => {
+export const normalizeFlowerVisitPlant = (value) => {
   if (!value || typeof value !== 'string') return '';
   return value
     .replace(/[（(][^）)]*科[^）)]*[）)]/g, '')

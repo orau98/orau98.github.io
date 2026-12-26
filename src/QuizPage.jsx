@@ -1,55 +1,29 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import {
-  ArrowPathIcon,
-  ArrowRightIcon,
-  BoltIcon,
-  CheckCircleIcon,
-  ChevronRightIcon,
-  FireIcon,
-  TrophyIcon,
-  XCircleIcon,
-} from '@heroicons/react/24/solid';
-import { Link, useSearchParams } from 'react-router-dom';
-import ImageWithFallback from './components/ImageWithFallback';
-import NoPhotoPlaceholder from './components/ui/NoPhotoPlaceholder';
-import { resolvePlaceholderSubject } from './utils/placeholderSubject';
-import SourceCitation from './components/ui/SourceCitation';
-import useInsectImageCandidates from './hooks/useInsectImageCandidates';
+import { useSearchParams } from 'react-router-dom';
+import QuizQuestionScreen from './components/quiz/QuizQuestionScreen';
+import QuizResultScreen from './components/quiz/QuizResultScreen';
+import QuizStartScreen from './components/quiz/QuizStartScreen';
 import useSeoMeta from './hooks/useSeoMeta';
 import { loadInsectImageIndexes, getCachedInsectImageIndexes } from './services/imageIndex';
 import usePlantImageFilenames from './hooks/usePlantImageFilenames';
-import { getAssetBase } from './utils/assetPaths';
 import {
   DEFAULT_QUIZ_LENGTH,
   QUIZ_MODES,
   QUIZ_LEVELS,
+  QUIZ_STYLES,
   buildQuizQuestions,
   normalizeQuizLevel,
   getQuizHostPlantRecords,
   isCorrectAnswer,
   normalizePlantNameForQuiz,
   normalizeQuizMode,
+  normalizeQuizStyle,
 } from './utils/quiz';
-import {
-  buildPlantImageFilename,
-  createSafePlantFilename,
-  createSafeScientificPlantFilename,
-  splitFilenameBase,
-} from './utils/filename';
-import { buildResponsivePicture } from './utils/imageSrcset';
-import { buildInsectPath } from './utils/insectSlug';
+import { getDueReviewEntries, loadQuizBest, saveQuizSession } from './utils/quizProgress';
 import { isEnglishLocale, localizePath } from './utils/locale';
 import { absUrl } from './utils/origin';
-import { buildPlantPath } from './utils/siteTaxonomy';
-import { formatScientificNameReact } from './utils/scientificNameFormatter.jsx';
 
-const REVIEW_LIMIT = 48;
-const DAY_MS = 24 * 60 * 60 * 1000;
 const EMPTY_INSECT_IMAGE_INDEX = Object.freeze({ names: new Set(), exts: {}, ready: false });
-const QUIZ_STYLES = Object.freeze({
-  GUIDED: 'guided',
-  PHOTO: 'photo',
-});
 
 const normalizeInsectImageIndex = ({ names, exts } = {}, ready = true) => ({
   // サービス側のSetは読み取り専用の共有参照としてそのまま使う（コピーしない）
@@ -58,466 +32,7 @@ const normalizeInsectImageIndex = ({ names, exts } = {}, ready = true) => ({
   ready,
 });
 
-const getBestStorageKey = (locale, mode) => `ihpe-quiz-best:v1:${locale}:${mode}`;
-const getReviewStorageKey = (locale, mode) => `ihpe-quiz-review:v1:${locale}:${mode}`;
-
-const normalizeQuizStyle = (style) =>
-  style === QUIZ_STYLES.PHOTO || style === QUIZ_STYLES.GUIDED
-    ? style
-    : QUIZ_STYLES.GUIDED;
-
-const safeReadJson = (key, fallback) => {
-  try {
-    if (typeof window === 'undefined') return fallback;
-    const raw = window.localStorage.getItem(key);
-    return raw ? JSON.parse(raw) : fallback;
-  } catch {
-    return fallback;
-  }
-};
-
-const safeWriteJson = (key, value) => {
-  try {
-    if (typeof window === 'undefined') return;
-    window.localStorage.setItem(key, JSON.stringify(value));
-  } catch {}
-};
-
-const normalizeReviewEntries = (entries = []) => (
-  Array.isArray(entries)
-    ? entries
-        .filter((entry) => entry?.key)
-        .map((entry) => {
-          const misses = Number(entry.misses || 0);
-          const lastSeen = Number(entry.lastSeen || 0);
-          const intervalDays = Math.max(0, Number(entry.intervalDays || 0));
-          const legacyDueAt = misses > 0 ? lastSeen : lastSeen + DAY_MS;
-          return {
-            key: entry.key,
-            misses,
-            correct: Number(entry.correct || 0),
-            intervalDays,
-            dueAt: Number(entry.dueAt || legacyDueAt || 0),
-            lastSeen,
-            lastResult: entry.lastResult || (misses > 0 ? 'missed' : 'correct'),
-          };
-        })
-    : []
-);
-
-const getDueReviewEntries = (locale, mode, now = Date.now()) =>
-  normalizeReviewEntries(safeReadJson(getReviewStorageKey(locale, mode), []))
-    .filter((entry) => entry.dueAt <= now)
-    .sort((a, b) => a.dueAt - b.dueAt || b.misses - a.misses || a.lastSeen - b.lastSeen);
-
-const updateReviewEntries = ({ previous = [], answers = [] }) => {
-  const map = new Map(
-    normalizeReviewEntries(previous)
-      .map((entry) => [entry.key, entry]),
-  );
-  const now = Date.now();
-
-  answers.forEach((answer) => {
-    if (!answer?.reviewKey) return;
-    const current = map.get(answer.reviewKey) || {
-      key: answer.reviewKey,
-      misses: 0,
-      correct: 0,
-      intervalDays: 0,
-      dueAt: now,
-      lastSeen: 0,
-      lastResult: '',
-    };
-    if (answer.isCorrect) {
-      const nextIntervalDays = current.lastResult === 'missed'
-        ? 1
-        : Math.min(30, Math.max(1, Math.round((current.intervalDays || 0.5) * 2)));
-      map.set(answer.reviewKey, {
-        ...current,
-        correct: current.correct + 1,
-        intervalDays: nextIntervalDays,
-        dueAt: now + nextIntervalDays * DAY_MS,
-        lastSeen: now,
-        lastResult: 'correct',
-      });
-      return;
-    }
-    map.set(answer.reviewKey, {
-      ...current,
-      key: answer.reviewKey,
-      misses: current.misses + 1,
-      correct: 0,
-      intervalDays: 0,
-      dueAt: now,
-      lastSeen: now,
-      lastResult: 'missed',
-    });
-  });
-
-  return Array.from(map.values())
-    .sort((a, b) => a.dueAt - b.dueAt || b.misses - a.misses || b.lastSeen - a.lastSeen)
-    .slice(0, REVIEW_LIMIT);
-};
-
-const modeLabels = {
-  ja: {
-    [QUIZ_MODES.INSECT_TO_PLANT]: '昆虫→食草',
-    [QUIZ_MODES.PLANT_TO_INSECT]: '食草→昆虫',
-  },
-  en: {
-    [QUIZ_MODES.INSECT_TO_PLANT]: 'Insect to host plant',
-    [QUIZ_MODES.PLANT_TO_INSECT]: 'Host plant to insect',
-  },
-};
-
-const optionNumbers = ['1', '2', '3', '4'];
-
-// キーボードの操作説明はPCだけに出す（スマホ幅と、指で操作するタブレットでは出さない）
-const KEYBOARD_HINT_CLASS = 'hidden sm:[@media(pointer:fine)]:block';
-
-const labelsFor = (isEnglish) => ({
-  title: isEnglish ? 'Four-Choice Host Plant Quiz' : '昆虫と食草の4択図鑑',
-  subtitle: isEnglish
-    ? 'A ten-question game for learning moth and butterfly host-plant links.'
-    : '蛾・蝶と幼虫食草のつながりを10問で覚える学習ゲーム。',
-  today: isEnglish ? "Today's 10" : '今日の10問',
-  todayLead: isEnglish ? 'Start with the next useful set. Review appears only when it is due.' : '次に覚えるべき10問だけを出します。復習は必要な時だけ混ざります。',
-  settings: isEnglish ? 'Question settings' : '出題設定',
-  reviewDue: isEnglish ? 'Due now' : '今日の復習',
-  answered: isEnglish ? 'Answered' : '回答済み',
-  stageChoose: isEnglish ? 'Choose one answer' : '1つ選択',
-  stageCheck: isEnglish ? 'Check the link' : '答え合わせ',
-  start: isEnglish ? 'Start 10 questions' : '10問を始める',
-  starting: isEnglish ? 'Preparing the first question...' : '最初の問題を準備中…',
-  startStages: {
-    images: isEnglish ? 'Checking photo indexes...' : '写真索引を確認中…',
-    questions: isEnglish ? 'Selecting today’s questions...' : '今日の10問を選定中…',
-  },
-  restart: isEnglish ? 'Try again' : 'もう一度挑戦',
-  nextSession: isEnglish ? 'Next useful 10' : '次の10問へ',
-  next: isEnglish ? 'Next question' : '次の問題',
-  result: isEnglish ? 'Session result' : '結果',
-  score: isEnglish ? 'Score' : '正答',
-  streak: isEnglish ? 'Streak' : '連続正解',
-  best: isEnglish ? 'Best' : '自己ベスト',
-  review: isEnglish ? 'Review list' : '復習候補',
-  noReview: isEnglish ? 'No missed questions this round.' : '今回の復習候補はありません。',
-  weakPoints: isEnglish ? 'Next focus' : '次に覚えるポイント',
-  noWeakPoints: isEnglish ? 'No weak point stood out in this round.' : 'この回で目立った弱点はありません。',
-  reviewTop: isEnglish ? 'Review these first' : 'まず復習する3問',
-  source: isEnglish ? 'Source' : '出典',
-  correct: isEnglish ? 'Correct' : '正解',
-  incorrect: isEnglish ? 'Incorrect' : '不正解',
-  options: isEnglish ? 'Answer choices' : '選択肢',
-  comparePhotos: isEnglish ? 'Photo comparison' : '写真で確認',
-  loading: isEnglish ? 'Preparing quiz data...' : 'クイズデータを準備しています…',
-  notReady: isEnglish
-    ? 'Quiz data is still loading. Please try again in a moment.'
-    : 'クイズに使うデータを読み込み中です。少し待ってから始めてください。',
-  startFailed: isEnglish
-    ? 'Questions could not be prepared. Please reload the page and try again.'
-    : '問題を準備できませんでした。ページを再読み込みしてから、もう一度お試しください。',
-  halfway: isEnglish ? 'Halfway. Keep the rhythm.' : '半分到達。いいテンポです。',
-  finish: isEnglish ? 'Last question complete.' : '10問完了です。',
-  keyboard: isEnglish ? 'Keys 1-4 answer, Enter advances.' : '1〜4で回答、Enterで次へ進めます。',
-  mode: isEnglish ? 'Mode' : 'モード',
-  style: isEnglish ? 'Style' : '表示',
-  level: isEnglish ? 'Level' : '難しさ',
-  beginnerLevel: isEnglish ? 'Beginner' : '初級',
-  standardLevel: isEnglish ? 'Standard' : '標準',
-  beginnerLevelDesc: isEnglish
-    ? 'Familiar species only: insects with photos and widely used plants. Wrong choices come from other families.'
-    : '写真のある身近な昆虫と、よく知られた植物だけを出します。誤答は別の科から選びます。',
-  standardLevelDesc: isEnglish
-    ? 'All species. Wrong choices include close relatives.'
-    : 'すべての種から出します。近い仲間も選択肢に入ります。',
-  guidedStyle: isEnglish ? 'Guided' : '標準',
-  photoStyle: isEnglish ? 'Photo ID' : '写真識別',
-  guidedStyleDesc: isEnglish ? 'Balanced photo and text practice.' : '写真と文字をバランスよく確認します。',
-  photoStyleDesc: isEnglish ? 'Larger photos and shorter choices for visual identification.' : '写真を大きく見せ、候補を短く並べます。',
-  session: isEnglish ? 'Session' : 'セッション',
-  insectPrompt: isEnglish ? 'Choose the larval host plant.' : 'この昆虫の幼虫食草を選んでください。',
-  plantPrompt: isEnglish ? 'Choose the insect linked to this host plant.' : 'この植物を食草にする昆虫を選んでください。',
-  openInsect: isEnglish ? 'Open insect page (new tab)' : '昆虫ページへ（別タブ）',
-  openPlant: isEnglish ? 'Open plant page (new tab)' : '植物ページへ（別タブ）',
-  home: isEnglish ? 'Back to explorer' : '図鑑へ戻る',
-  focused: isEnglish ? 'Focused from detail page' : '詳細ページから優先出題',
-});
-
-const summarizeBest = (best, isEnglish) => {
-  const score = Number(best?.score || 0);
-  const streak = Number(best?.bestStreak || 0);
-  return isEnglish
-    ? `${score}/${DEFAULT_QUIZ_LENGTH}, streak ${streak}`
-    : `${DEFAULT_QUIZ_LENGTH}問中${score}問・連続${streak}問`;
-};
-
-const getPlantRankLabel = (rank, isEnglish) => {
-  const labels = {
-    species: isEnglish ? 'species-level plant' : '種レベルの植物',
-    genus: isEnglish ? 'genus-level plant' : '属レベルの植物',
-    family: isEnglish ? 'plant family' : '科レベルの植物',
-    group: isEnglish ? 'plant group' : '植物グループ',
-  };
-  return labels[rank] || (isEnglish ? 'host plant' : '食草');
-};
-
-const getInsectFamily = (insect = {}) =>
-  insect.classification?.familyJapanese || insect.classification?.family || insect.family || '';
-
-const countBy = (items, getKey) => {
-  const map = new Map();
-  items.forEach((item) => {
-    const key = getKey(item);
-    if (!key) return;
-    map.set(key, (map.get(key) || 0) + 1);
-  });
-  return Array.from(map.entries())
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja'))
-    .map(([label, count]) => ({ label, count }));
-};
-
-const buildWeaknessItems = (missedAnswers, isEnglish) => {
-  const plantFamilies = countBy(
-    missedAnswers,
-    (answer) => answer.question?.explanation?.plant?.family || answer.question?.options?.find((option) => option.id === answer.correctOptionId)?.family,
-  );
-  const insectFamilies = countBy(
-    missedAnswers,
-    (answer) => getInsectFamily(answer.question?.explanation?.insect),
-  );
-  const ranks = countBy(
-    missedAnswers,
-    (answer) => getPlantRankLabel(answer.question?.explanation?.plant?.taxonRank, isEnglish),
-  );
-  return [
-    ...plantFamilies.slice(0, 1).map((item) => ({
-      ...item,
-      label: isEnglish ? `Host plants in ${item.label}` : `${item.label}の食草`,
-    })),
-    ...insectFamilies.slice(0, 1).map((item) => ({
-      ...item,
-      label: isEnglish ? `Insects in ${item.label}` : `${item.label}の昆虫`,
-    })),
-    ...ranks.slice(0, 1),
-  ].slice(0, 3);
-};
-
-const resolvePlantImageFilename = ({ plantName, plantDetails = {}, plantImageFilenames = [] }) => {
-  const detail = plantDetails[plantName] || {};
-  const baseCandidates = [
-    createSafePlantFilename(plantName),
-    createSafeScientificPlantFilename(detail.scientificName),
-    plantName,
-  ].filter(Boolean);
-  const preferredSuffixes = ['', '葉表', '葉', '葉裏', '花', '実', '樹皮'];
-  const filenameSet = new Set(plantImageFilenames);
-
-  for (const base of baseCandidates) {
-    for (const suffix of preferredSuffixes) {
-      const candidate = buildPlantImageFilename(base, suffix);
-      if (filenameSet.has(candidate)) return candidate;
-    }
-  }
-
-  for (const base of baseCandidates) {
-    const match = plantImageFilenames.find((filename) => {
-      const splitBase = splitFilenameBase(filename);
-      return splitBase === base || filename === base || filename.startsWith(`${base}_`);
-    });
-    if (match) return match;
-  }
-  return '';
-};
-
-const PlantMedia = ({ plantName, plantDetails, plantImageFilenames, isEnglish, variant = 'default' }) => {
-  const filename = resolvePlantImageFilename({ plantName, plantDetails, plantImageFilenames });
-  const normalizedBase = getAssetBase();
-  const encodedFilename = filename ? encodeURIComponent(filename) : '';
-  const originalCandidates = filename
-    ? ['jpg', 'JPG', 'jpeg', 'JPEG', 'png', 'PNG'].map(
-        (ext) => `${normalizedBase}images/plants/${encodedFilename}.${ext}`,
-      )
-    : [];
-  const picture = filename
-    ? buildResponsivePicture({
-        baseUrl: normalizedBase,
-        folder: 'plants',
-        filename,
-        sizes: '(max-width: 768px) 100vw, 42vw',
-        sourceFormats: ['webp'],
-      })
-    : null;
-  const fallbackCandidates = filename
-    ? Array.from(new Set([
-        picture?.src,
-        ...originalCandidates,
-      ].filter(Boolean)))
-    : [];
-
-  return (
-    <div className={`relative overflow-hidden rounded-lg bg-emerald-100 dark:bg-emerald-950/60 ${
-      variant === 'photo' ? 'aspect-[16/10] lg:aspect-[4/3]' : 'aspect-[16/9] sm:aspect-[4/3]'
-    }`}
-    >
-      {filename ? (
-        <ImageWithFallback
-          src={picture.src || originalCandidates[0]}
-          candidates={fallbackCandidates}
-          subject="sprout"
-          alt={isEnglish ? `${plantName} photograph` : `${plantName}の写真`}
-          width="800"
-          height="600"
-          className="h-full w-full"
-          imgClassName="object-center"
-          fit="cover"
-        />
-      ) : (
-        <div className="flex h-full w-full items-center justify-center text-emerald-700/80 dark:text-emerald-200/80">
-          <NoPhotoPlaceholder subject="sprout" size="lg" label={isEnglish ? 'No photo' : '写真なし'} />
-        </div>
-      )}
-    </div>
-  );
-};
-
-const InsectMedia = ({ insect, isEnglish, variant = 'default' }) => {
-  const { getImageCandidates, placeholderSrc } = useInsectImageCandidates();
-  const candidates = useMemo(() => getImageCandidates(insect), [getImageCandidates, insect]);
-  return (
-    <div className={`relative overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800 ${
-      variant === 'photo' ? 'aspect-[16/10] lg:aspect-[4/3]' : 'aspect-[16/9] sm:aspect-[4/3]'
-    }`}
-    >
-      {candidates.length > 0 ? (
-        <ImageWithFallback
-          src={candidates[0]}
-          candidates={candidates.slice(1)}
-          fallbackSrc={placeholderSrc}
-          subject={resolvePlaceholderSubject(insect?.type)}
-          alt={isEnglish ? `${insect?.name || 'insect'} photograph` : `${insect?.name || '昆虫'}の写真`}
-          width="800"
-          height="600"
-          className="h-full w-full"
-          imgClassName="object-center"
-          fit="cover"
-        />
-      ) : (
-        <div className="flex h-full w-full items-center justify-center text-slate-500 dark:text-slate-300">
-          <NoPhotoPlaceholder subject={resolvePlaceholderSubject(insect?.type)} size="lg" label={isEnglish ? 'No photo' : '写真なし'} />
-        </div>
-      )}
-    </div>
-  );
-};
-
-const PromptMedia = ({ question, plantDetails, plantImageFilenames, isEnglish, variant = 'default' }) => {
-  if (!question) return null;
-  if (question.prompt.type === 'plant') {
-    return (
-      <PlantMedia
-        plantName={question.prompt.plantName}
-        plantDetails={plantDetails}
-        plantImageFilenames={plantImageFilenames}
-        isEnglish={isEnglish}
-        variant={variant}
-      />
-    );
-  }
-  return <InsectMedia insect={question.prompt.insect} isEnglish={isEnglish} variant={variant} />;
-};
-
-const FeedbackPhotoPair = ({ question, plantDetails, plantImageFilenames, isEnglish, labels }) => {
-  const insect = question?.explanation?.insect;
-  const plantName = question?.explanation?.plant?.name || question?.detailLinks?.plantName;
-  if (!insect && !plantName) return null;
-  return (
-    <div className="mt-4 border-t border-slate-200 pt-4 dark:border-slate-700">
-      <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400">
-        {labels.comparePhotos}
-      </p>
-      <div className="mt-3 grid gap-3 sm:grid-cols-2">
-        {insect && (
-          <div>
-            <InsectMedia insect={insect} isEnglish={isEnglish} />
-            <p className="mt-2 text-sm font-bold text-slate-700 dark:text-slate-200">{insect.name}</p>
-          </div>
-        )}
-        {plantName && (
-          <div>
-            <PlantMedia
-              plantName={plantName}
-              plantDetails={plantDetails}
-              plantImageFilenames={plantImageFilenames}
-              isEnglish={isEnglish}
-            />
-            <p className="mt-2 text-sm font-bold text-slate-700 dark:text-slate-200">{plantName}</p>
-          </div>
-        )}
-      </div>
-    </div>
-  );
-};
-
-const ProgressDots = ({ total, answered, currentIndex }) => (
-  <div className="grid grid-cols-10 gap-1" aria-label={`${answered}/${total}`}>
-    {Array.from({ length: total }, (_, index) => {
-      const done = index < answered;
-      const current = index === currentIndex;
-      return (
-        <span
-          key={index}
-          className={`h-2 rounded-full transition ${
-            done
-              ? 'bg-emerald-500'
-              : current
-                ? 'bg-amber-400'
-                : 'bg-slate-300 dark:bg-slate-700'
-          }`}
-        />
-      );
-    })}
-  </div>
-);
-
-const Metric = ({ icon: Icon, label, value, tone = 'slate' }) => {
-  const toneClasses = {
-    slate: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200',
-    emerald: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-200',
-    amber: 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-200',
-    blue: 'bg-blue-100 text-blue-800 dark:bg-blue-950/70 dark:text-blue-200',
-    rose: 'bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-200',
-  };
-  return (
-    <div className="min-w-0 rounded-lg bg-slate-100/80 p-3 dark:bg-slate-800/70">
-      <div className="flex items-center gap-2">
-        <span className={`flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg ${toneClasses[tone]}`}>
-          <Icon className="h-4 w-4" />
-        </span>
-        <span className="min-w-0">
-          <span className="block text-xs font-bold text-slate-600 dark:text-slate-300">{label}</span>
-          <span className="block text-base font-bold leading-tight text-slate-950 dark:text-white">{value}</span>
-        </span>
-      </div>
-    </div>
-  );
-};
-
-const ModeButton = ({ active, children, onClick }) => (
-  <button
-    type="button"
-    onClick={onClick}
-    aria-pressed={active}
-    className={`rounded-lg border px-3 py-2.5 text-sm font-bold transition ${
-      active
-        ? 'border-slate-900 bg-slate-900 text-white shadow-md dark:border-white dark:bg-white dark:text-slate-950'
-        : 'border-slate-300 bg-white text-slate-700 hover:border-emerald-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
-    }`}
-  >
-    {children}
-  </button>
-);
-
+// クイズ1回分の進行（設定・出題・回答・保存）を受け持つ。見た目は components/quiz/ の3つの画面に任せる
 const QuizPage = ({
   moths = [],
   butterflies = [],
@@ -526,11 +41,9 @@ const QuizPage = ({
 }) => {
   const [searchParams, setSearchParams] = useSearchParams();
   const isEnglish = isEnglishLocale(locale);
-  const labels = labelsFor(isEnglish);
   const mode = normalizeQuizMode(searchParams.get('mode'));
   const quizStyle = normalizeQuizStyle(searchParams.get('style'));
   const quizLevel = normalizeQuizLevel(searchParams.get('level'));
-  const isPhotoStyle = quizStyle === QUIZ_STYLES.PHOTO;
   const focusedInsectKey = searchParams.get('focusInsect') || '';
   const focusedPlantKey = searchParams.get('focusPlant') || '';
   const plantImageFilenames = usePlantImageFilenames();
@@ -559,11 +72,7 @@ const QuizPage = ({
   // null = セッション未生成、true/false = 直近セッションに優先問題が含まれたか
   const [priorityIncluded, setPriorityIncluded] = useState(null);
   const [reviewRevision, setReviewRevision] = useState(0);
-  const [best, setBest] = useState(() => safeReadJson(getBestStorageKey(locale, mode), {
-    score: 0,
-    bestStreak: 0,
-    plays: 0,
-  }));
+  const [best, setBest] = useState(() => loadQuizBest(locale, mode));
 
   useSeoMeta({
     title: isEnglish
@@ -594,11 +103,7 @@ const QuizPage = ({
   }, [mode, quizStyle, searchParams, setSearchParams]);
 
   useEffect(() => {
-    setBest(safeReadJson(getBestStorageKey(locale, mode), {
-      score: 0,
-      bestStreak: 0,
-      plays: 0,
-    }));
+    setBest(loadQuizBest(locale, mode));
   }, [locale, mode]);
 
   useEffect(() => {
@@ -621,7 +126,6 @@ const QuizPage = ({
     };
   }, []);
 
-  const modeLabel = modeLabels[isEnglish ? 'en' : 'ja'][mode];
   const hasData = (moths?.length || 0) + (butterflies?.length || 0) > 0;
   const isResult = questions.length > 0 && currentIndex >= questions.length;
   const currentQuestion = questions[currentIndex] || null;
@@ -631,18 +135,6 @@ const QuizPage = ({
     const heading = isResult ? resultHeadingRef.current : questionHeadingRef.current;
     heading?.focus();
   }, [currentQuestionId, currentIndex, isResult]);
-  const currentAnswer = answers[currentIndex] || null;
-  const answeredCount = answers.filter(Boolean).length;
-  const currentScore = answers.filter((answer) => answer.isCorrect).length;
-  const currentStreak = answers.reduce((streak, answer) => (answer.isCorrect ? streak + 1 : 0), 0);
-  const bestStreakInSession = answers.reduce(
-    (max, answer) => {
-      const next = answer.isCorrect ? max.running + 1 : 0;
-      return { running: next, best: Math.max(max.best, next) };
-    },
-    { running: 0, best: 0 },
-  ).best;
-  const missedAnswers = answers.filter((answer) => !answer.isCorrect);
   const dueReviewEntries = useMemo(
     () => getDueReviewEntries(locale, mode, Date.now() + reviewRevision * 0),
     [locale, mode, reviewRevision],
@@ -676,18 +168,24 @@ const QuizPage = ({
     );
   }, [butterflies, mode, moths, prioritySubjectKeys]);
 
-  const setMode = useCallback((nextMode) => {
-    const normalized = normalizeQuizMode(nextMode);
-    const next = new URLSearchParams(searchParams);
-    next.set('mode', normalized);
-    setSearchParams(next, { replace: true });
+  // 設定を変えたときに開始前の状態へ戻す。startSession では使わない:
+  // 前回の10問に優先出題が入らず消した案内（priorityIncluded が false）が、次の準備中にまた出てしまう
+  const resetSession = useCallback(() => {
     setQuestions([]);
     setCurrentIndex(0);
     setAnswers([]);
     setSelectedOptionId('');
     setPriorityIncluded(null);
     setStartFailed(false);
-  }, [searchParams, setSearchParams]);
+  }, []);
+
+  const setMode = useCallback((nextMode) => {
+    const normalized = normalizeQuizMode(nextMode);
+    const next = new URLSearchParams(searchParams);
+    next.set('mode', normalized);
+    setSearchParams(next, { replace: true });
+    resetSession();
+  }, [resetSession, searchParams, setSearchParams]);
 
   const setQuizLevel = useCallback((nextLevel) => {
     const normalized = normalizeQuizLevel(nextLevel);
@@ -695,13 +193,8 @@ const QuizPage = ({
     if (normalized === QUIZ_LEVELS.STANDARD) next.delete('level');
     else next.set('level', normalized);
     setSearchParams(next, { replace: true });
-    setQuestions([]);
-    setCurrentIndex(0);
-    setAnswers([]);
-    setSelectedOptionId('');
-    setPriorityIncluded(null);
-    setStartFailed(false);
-  }, [searchParams, setSearchParams]);
+    resetSession();
+  }, [resetSession, searchParams, setSearchParams]);
 
   const setQuizStyle = useCallback((nextStyle) => {
     const normalized = normalizeQuizStyle(nextStyle);
@@ -712,13 +205,8 @@ const QuizPage = ({
       next.set('style', normalized);
     }
     setSearchParams(next, { replace: true });
-    setQuestions([]);
-    setCurrentIndex(0);
-    setAnswers([]);
-    setSelectedOptionId('');
-    setPriorityIncluded(null);
-    setStartFailed(false);
-  }, [searchParams, setSearchParams]);
+    resetSession();
+  }, [resetSession, searchParams, setSearchParams]);
 
   const startSession = useCallback(() => {
     if (!hasData || isStarting) return;
@@ -788,28 +276,7 @@ const QuizPage = ({
   }, [butterflies, hasData, insectImageIndex, isStarting, locale, mode, moths, plantDetails, prioritySubjectKeys, quizLevel]);
 
   const persistSession = useCallback((nextAnswers) => {
-    const score = nextAnswers.filter((answer) => answer.isCorrect).length;
-    const bestStreak = nextAnswers.reduce(
-      (state, answer) => {
-        const running = answer.isCorrect ? state.running + 1 : 0;
-        return { running, best: Math.max(state.best, running) };
-      },
-      { running: 0, best: 0 },
-    ).best;
-    const storageKey = getBestStorageKey(locale, mode);
-    const previousBest = safeReadJson(storageKey, { score: 0, bestStreak: 0, plays: 0 });
-    const nextBest = {
-      score: Math.max(Number(previousBest.score || 0), score),
-      bestStreak: Math.max(Number(previousBest.bestStreak || 0), bestStreak),
-      plays: Number(previousBest.plays || 0) + 1,
-      updatedAt: Date.now(),
-    };
-    safeWriteJson(storageKey, nextBest);
-    setBest(nextBest);
-
-    const reviewKey = getReviewStorageKey(locale, mode);
-    const previousReview = safeReadJson(reviewKey, []);
-    safeWriteJson(reviewKey, updateReviewEntries({ previous: previousReview, answers: nextAnswers }));
+    setBest(saveQuizSession({ locale, mode, answers: nextAnswers }));
     setReviewRevision((value) => value + 1);
   }, [locale, mode]);
 
@@ -876,439 +343,57 @@ const QuizPage = ({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [answerQuestion, currentQuestion, isResult, nextQuestion, selectedOptionId]);
 
-  const midpointMessage =
-    selectedOptionId && currentIndex === 4
-      ? labels.halfway
-      : selectedOptionId && currentIndex === DEFAULT_QUIZ_LENGTH - 1
-        ? labels.finish
-        : '';
-
-  const renderDetailLinks = (question) => (
-    <div className="mt-4 flex flex-wrap gap-2">
-      {question.detailLinks?.insect && (
-        <Link
-          to={buildInsectPath(question.detailLinks.insect, locale)}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-emerald-300"
-        >
-          {labels.openInsect}
-        </Link>
-      )}
-      {question.detailLinks?.plantName && (
-        <Link
-          to={buildPlantPath(question.detailLinks.plantName, locale)}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-500 hover:text-blue-700 dark:border-slate-700 dark:text-slate-200 dark:hover:text-blue-300"
-        >
-          {labels.openPlant}
-        </Link>
-      )}
-    </div>
-  );
-
-  const renderStart = () => {
-    const startingLabel = startStage ? labels.startStages[startStage] : labels.starting;
-    return (
-      <section className="mx-auto max-w-3xl px-4 py-5 md:px-8 md:py-8">
-        <section className="rounded-card border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-center justify-between gap-3">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400">
-              {labels.session}
-            </p>
-            <h1 className="mt-1 text-2xl font-bold text-slate-950 dark:text-white">{labels.today}</h1>
-            <p className="mt-2 max-w-2xl text-sm font-semibold leading-6 text-slate-600 dark:text-slate-300">
-              {labels.todayLead}
-            </p>
-          </div>
-          <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-200">
-            <BoltIcon className="h-5 w-5" />
-          </span>
-        </div>
-
-        <div className="mt-5 grid gap-3 sm:grid-cols-2">
-          <Metric icon={TrophyIcon} label={labels.best} value={summarizeBest(best, isEnglish)} tone="amber" />
-          <Metric icon={ArrowPathIcon} label={labels.reviewDue} value={reviewCount} tone={reviewCount ? 'rose' : 'slate'} />
-        </div>
-
-        {prioritySubjectKeys.length > 0 && hasPriorityCandidates && priorityIncluded !== false && (
-          <p className="mt-4 inline-flex rounded-lg bg-blue-100 px-3 py-1.5 text-sm font-bold text-blue-800 dark:bg-blue-950/60 dark:text-blue-200">
-            {labels.focused}
-          </p>
-        )}
-
-        <div className="mt-5">
-          <button
-            type="button"
-            onClick={startSession}
-            disabled={!hasData || isStarting}
-            className="flex w-full items-center justify-center gap-2 rounded-lg bg-slate-950 px-5 py-4 text-base font-bold text-white shadow-lg shadow-slate-900/15 transition hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-400 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
-          >
-            {!hasData ? labels.loading : isStarting ? startingLabel : labels.start}
-            {hasData && !isStarting && <ChevronRightIcon className="h-5 w-5" />}
-          </button>
-          {isStarting && (
-            <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" aria-label={startingLabel}>
-              <div className={`h-full rounded-full bg-emerald-500 transition-all duration-300 ${
-                startStage === 'images' ? 'w-1/3' : 'w-2/3'
-              }`}
-              />
-            </div>
-          )}
-          {!hasData && (
-            <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">{labels.notReady}</p>
-          )}
-          {startFailed && !isStarting && (
-            <p role="alert" className="mt-3 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm font-semibold text-rose-800 dark:border-rose-800/60 dark:bg-rose-950/40 dark:text-rose-200">
-              {labels.startFailed}
-            </p>
-          )}
-          <p className={`mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
-        </div>
-
-        <div className="mt-5 border-t border-slate-200 pt-5 dark:border-slate-800">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400">
-            {labels.settings}
-          </p>
-          <div className="mt-3 grid gap-3 md:grid-cols-3">
-            <div>
-              <p className="mb-2 text-sm font-bold text-slate-700 dark:text-slate-200">{labels.level}</p>
-              <div className="grid grid-cols-2 gap-2">
-                <ModeButton active={quizLevel === QUIZ_LEVELS.BEGINNER} onClick={() => setQuizLevel(QUIZ_LEVELS.BEGINNER)}>
-                  {labels.beginnerLevel}
-                </ModeButton>
-                <ModeButton active={quizLevel === QUIZ_LEVELS.STANDARD} onClick={() => setQuizLevel(QUIZ_LEVELS.STANDARD)}>
-                  {labels.standardLevel}
-                </ModeButton>
-              </div>
-              <p className="mt-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
-                {quizLevel === QUIZ_LEVELS.BEGINNER ? labels.beginnerLevelDesc : labels.standardLevelDesc}
-              </p>
-            </div>
-            <div>
-              <p className="mb-2 text-sm font-bold text-slate-700 dark:text-slate-200">{labels.mode}</p>
-              <div className="grid grid-cols-2 gap-2">
-                <ModeButton active={mode === QUIZ_MODES.INSECT_TO_PLANT} onClick={() => setMode(QUIZ_MODES.INSECT_TO_PLANT)}>
-                  {modeLabels[isEnglish ? 'en' : 'ja'][QUIZ_MODES.INSECT_TO_PLANT]}
-                </ModeButton>
-                <ModeButton active={mode === QUIZ_MODES.PLANT_TO_INSECT} onClick={() => setMode(QUIZ_MODES.PLANT_TO_INSECT)}>
-                  {modeLabels[isEnglish ? 'en' : 'ja'][QUIZ_MODES.PLANT_TO_INSECT]}
-                </ModeButton>
-              </div>
-            </div>
-            <div>
-              <p className="mb-2 text-sm font-bold text-slate-700 dark:text-slate-200">{labels.style}</p>
-              <div className="grid grid-cols-2 gap-2">
-                <ModeButton active={quizStyle === QUIZ_STYLES.GUIDED} onClick={() => setQuizStyle(QUIZ_STYLES.GUIDED)}>
-                  {labels.guidedStyle}
-                </ModeButton>
-                <ModeButton active={quizStyle === QUIZ_STYLES.PHOTO} onClick={() => setQuizStyle(QUIZ_STYLES.PHOTO)}>
-                  {labels.photoStyle}
-                </ModeButton>
-              </div>
-              <p className="mt-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
-                {isPhotoStyle ? labels.photoStyleDesc : labels.guidedStyleDesc}
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-    </section>
-    );
-  };
-
-  const renderQuestion = () => {
-    const promptInstruction =
-      mode === QUIZ_MODES.PLANT_TO_INSECT ? labels.plantPrompt : labels.insectPrompt;
-    const correctAnswerLabel = currentQuestion.explanation.correctLabel;
-    const incorrectFeedback = isEnglish
-      ? `${labels.incorrect}. The correct answer is ${correctAnswerLabel}.`
-      : `${labels.incorrect}。正解は${correctAnswerLabel}です。`;
-    const questionGridClass = isPhotoStyle
-      ? 'grid gap-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(22rem,0.75fr)]'
-      : 'grid gap-4 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]';
-    return (
-      // スマホでも写真・問題・4択が1画面に収まるよう、見出し帯と写真を小さくする。
-      // 回答後の「次の問題」はスマホでは画面下に固定する（以前は選択肢の3・4番目と「次の問題」が画面外だった）
-      <section className={`${isPhotoStyle ? 'mx-auto max-w-7xl' : 'mx-auto max-w-6xl'} px-3 py-2 md:px-8 md:py-7 ${selectedOptionId ? 'pb-28 lg:pb-7' : ''}`}>
-        <div className="sticky top-0 z-20 -mx-3 mb-3 border-b border-slate-200 bg-slate-100/95 px-3 py-2 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95 md:-mx-8 md:mb-4 md:px-8 md:py-3">
-          <div className="mx-auto max-w-6xl">
-            <div className="mb-2 flex flex-wrap items-center justify-between gap-2 md:mb-3 md:gap-3">
-              <div className="flex min-w-0 items-baseline gap-2 md:block">
-                <h1 className="text-lg font-bold text-slate-950 dark:text-white md:order-2 md:mt-1 md:text-xl">
-                  {currentIndex + 1}/{questions.length}
-                </h1>
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-slate-600 dark:text-slate-300 md:order-1">
-                  {modeLabel}
-                </p>
-              </div>
-              <div className="flex flex-wrap gap-1.5 text-xs font-bold md:gap-2 md:text-sm">
-                <span className="rounded-lg bg-white px-2.5 py-1 text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200 md:px-3 md:py-1.5">
-                  {labels.score} {currentScore}/{answeredCount}
-                </span>
-                <span className="rounded-lg bg-amber-100 px-2.5 py-1 text-amber-800 dark:bg-amber-950/60 dark:text-amber-200 md:px-3 md:py-1.5">
-                  {labels.streak} {currentStreak}
-                </span>
-                <span className="hidden rounded-lg bg-blue-100 px-3 py-1.5 text-blue-800 dark:bg-blue-950/60 dark:text-blue-200 md:inline">
-                  {selectedOptionId ? labels.stageCheck : labels.stageChoose}
-                </span>
-              </div>
-            </div>
-            <ProgressDots total={questions.length} answered={answeredCount} currentIndex={currentIndex} />
-          </div>
-        </div>
-
-        <div className={`${questionGridClass} gap-3`}>
-          <PromptMedia
-            question={currentQuestion}
-            plantDetails={plantDetails}
-            plantImageFilenames={plantImageFilenames}
-            isEnglish={isEnglish}
-            variant={isPhotoStyle ? 'photo' : 'default'}
-          />
-
-          <div className="rounded-card border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-5">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700 dark:text-emerald-300">
-              {promptInstruction}
-            </p>
-            <h2 ref={questionHeadingRef} tabIndex={-1} className="mt-1.5 text-xl font-bold leading-tight tracking-normal text-slate-950 dark:text-white sm:mt-3 sm:text-3xl">
-              {currentQuestion.prompt.title}
-            </h2>
-            {currentQuestion.prompt.subtitle && (
-              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300 sm:mt-2 sm:text-base">
-                {currentQuestion.prompt.type === 'insect'
-                  ? formatScientificNameReact(currentQuestion.prompt.subtitle)
-                  : currentQuestion.prompt.subtitle}
-              </p>
-            )}
-            {currentQuestion.prompt.family && (
-              <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-300 sm:mt-1 sm:text-sm">{currentQuestion.prompt.family}</p>
-            )}
-
-            <div className="mt-3 grid gap-2 sm:mt-5 sm:gap-2.5" role="group" aria-label={labels.options}>
-              {currentQuestion.options.map((option, index) => {
-                const isSelected = selectedOptionId === option.id;
-                const isCorrect = Boolean(selectedOptionId && option.id === currentQuestion.correctOptionId);
-                const isWrong = Boolean(selectedOptionId && isSelected && !isCorrect);
-                return (
-                  <button
-                    key={option.id}
-                    type="button"
-                    onClick={() => answerQuestion(option.id)}
-                    disabled={Boolean(selectedOptionId)}
-                    className={`group flex min-h-[3.5rem] w-full items-center gap-3 rounded-lg border px-3 py-2 text-left transition sm:min-h-[4.35rem] sm:px-4 sm:py-3 ${
-                      isCorrect
-                        ? 'border-emerald-500 bg-emerald-50 text-emerald-950 dark:bg-emerald-950/50 dark:text-emerald-100'
-                        : isWrong
-                          ? 'border-rose-500 bg-rose-50 text-rose-950 dark:bg-rose-950/50 dark:text-rose-100'
-                          : selectedOptionId
-                            ? 'border-slate-200 bg-slate-50 text-slate-500 dark:border-slate-800 dark:bg-slate-800/70 dark:text-slate-400'
-                            : 'border-slate-200 bg-slate-50 text-slate-900 hover:border-slate-400 hover:bg-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-slate-500'
-                    }`}
-                  >
-                    <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-white text-sm font-bold text-slate-700 shadow-sm dark:bg-slate-950 dark:text-slate-100 sm:h-9 sm:w-9">
-                      {optionNumbers[index]}
-                    </span>
-                    <span className="min-w-0">
-                      <span className="block text-base font-bold sm:text-lg">
-                        {option.type === 'insect' && option.subtitle ? option.label : option.label}
-                      </span>
-                      {option.subtitle && (
-                        <span className="mt-0.5 block text-xs text-slate-600 dark:text-slate-300 sm:text-sm">
-                          {option.type === 'insect' ? formatScientificNameReact(option.subtitle) : option.subtitle}
-                        </span>
-                      )}
-                    </span>
-                    {isCorrect && (
-                      <>
-                        <CheckCircleIcon aria-hidden="true" className="ml-auto h-6 w-6 flex-shrink-0 text-emerald-600 dark:text-emerald-300" />
-                        <span className="sr-only">{labels.correct}</span>
-                      </>
-                    )}
-                    {isWrong && (
-                      <>
-                        <XCircleIcon aria-hidden="true" className="ml-auto h-6 w-6 flex-shrink-0 text-rose-600 dark:text-rose-300" />
-                        <span className="sr-only">{labels.incorrect}</span>
-                      </>
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-
-            <p className="sr-only" role="status">
-              {currentAnswer && (currentAnswer.isCorrect ? labels.correct : incorrectFeedback)}
-            </p>
-            <p className={`mt-3 text-xs text-slate-500 dark:text-slate-400 ${KEYBOARD_HINT_CLASS}`}>{labels.keyboard}</p>
-
-            {selectedOptionId && (
-              <div className="mt-5 border-t border-slate-200 pt-4 dark:border-slate-700">
-                <div className="flex flex-wrap items-start justify-between gap-3">
-                  <div className="min-w-0 flex-1">
-                    {currentQuestion.explanation.sourceLabel && (
-                      <SourceCitation
-                        sources={currentQuestion.explanation.sourceLabel}
-                        isEnglish={isEnglish}
-                        resolveLinks={false}
-                      />
-                    )}
-                    {midpointMessage && (
-                      <p className="mt-2 text-sm font-semibold text-amber-700 dark:text-amber-300">{midpointMessage}</p>
-                    )}
-                    {renderDetailLinks(currentQuestion)}
-                  </div>
-                  <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-4px_16px_rgba(15,23,42,0.08)] backdrop-blur dark:border-slate-800 dark:bg-slate-950/95 lg:static lg:z-auto lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:backdrop-blur-none dark:lg:bg-transparent">
-                    <button
-                      type="button"
-                      ref={nextButtonRef}
-                      onClick={nextQuestion}
-                      className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-slate-950 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200 lg:min-h-[44px] lg:w-auto"
-                    >
-                      {labels.next}
-                      <ArrowRightIcon className="h-4 w-4" />
-                    </button>
-                  </div>
-                </div>
-                {isPhotoStyle && (
-                  <FeedbackPhotoPair
-                    question={currentQuestion}
-                    plantDetails={plantDetails}
-                    plantImageFilenames={plantImageFilenames}
-                    isEnglish={isEnglish}
-                    labels={labels}
-                  />
-                )}
-              </div>
-            )}
-          </div>
-        </div>
-      </section>
-    );
-  };
-
-  const renderResult = () => {
-    const gradeText = isEnglish
-      ? `${currentScore}/${questions.length} correct`
-      : `${questions.length}問中${currentScore}問正解`;
-    const weakItems = buildWeaknessItems(missedAnswers, isEnglish);
-    const topReviewAnswers = missedAnswers.slice(0, 3);
-    return (
-      <section className="mx-auto max-w-5xl px-4 py-6 md:px-8 md:py-10">
-        <div className="overflow-hidden rounded-card border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <div className="bg-slate-950 p-5 text-white sm:p-7">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">{labels.result}</p>
-            <h1 ref={resultHeadingRef} tabIndex={-1} className="mt-3 text-4xl font-bold leading-tight tracking-normal sm:text-6xl">{gradeText}</h1>
-            <div className="mt-5">
-              <ProgressDots total={questions.length} answered={questions.length} currentIndex={questions.length - 1} />
-            </div>
-          </div>
-
-          <div className="grid gap-3 p-5 sm:grid-cols-3 sm:p-6">
-            <Metric icon={FireIcon} label={labels.streak} value={bestStreakInSession} tone="amber" />
-            <Metric icon={TrophyIcon} label={labels.best} value={summarizeBest(best, isEnglish)} tone="emerald" />
-            <Metric icon={ArrowPathIcon} label={labels.reviewDue} value={missedAnswers.length} tone={missedAnswers.length ? 'rose' : 'slate'} />
-          </div>
-
-          <div className="border-t border-slate-200 px-5 py-4 dark:border-slate-800 sm:px-6">
-            <div className="flex flex-wrap gap-3">
-              <button
-                type="button"
-                onClick={startSession}
-                disabled={isStarting}
-                className="flex items-center gap-2 rounded-lg bg-slate-950 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-800 disabled:bg-slate-400 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
-              >
-                {isStarting ? (startStage ? labels.startStages[startStage] : labels.starting) : labels.nextSession}
-                <ArrowRightIcon className="h-4 w-4" />
-              </button>
-              <Link
-                to={localizePath('/', locale)}
-                className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 transition hover:border-slate-500 dark:border-slate-700 dark:text-slate-200 dark:hover:border-slate-500"
-              >
-                {labels.home}
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-4 grid gap-4 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
-          <div className="rounded-card border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <h2 className="text-xl font-bold text-slate-950 dark:text-white">{labels.weakPoints}</h2>
-            {weakItems.length === 0 ? (
-              <p className="mt-3 text-slate-600 dark:text-slate-300">{labels.noWeakPoints}</p>
-            ) : (
-              <div className="mt-4 grid gap-2">
-                {weakItems.map((item) => (
-                  <div key={item.label} className="flex items-center justify-between rounded-lg bg-slate-100 px-3 py-2 dark:bg-slate-800">
-                    <span className="text-sm font-bold text-slate-700 dark:text-slate-200">{item.label}</span>
-                    <span className="rounded-md bg-white px-2 py-1 text-xs font-bold text-slate-700 dark:bg-slate-950 dark:text-slate-200">
-                      {item.count}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-
-          <div className="rounded-card border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <h2 className="text-xl font-bold text-slate-950 dark:text-white">{labels.reviewTop}</h2>
-            {topReviewAnswers.length === 0 ? (
-              <p className="mt-3 text-slate-600 dark:text-slate-300">{labels.noReview}</p>
-            ) : (
-              <div className="mt-4 grid gap-3">
-                {topReviewAnswers.map((answer) => (
-                  <div key={`top-${answer.questionId}`} className="border-l-4 border-rose-400 pl-3">
-                    <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
-                      {answer.question.prompt.title}
-                    </p>
-                    <p className="mt-1 text-base font-bold text-slate-950 dark:text-white">
-                      {answer.correctLabel}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        </div>
-
-        <div className="mt-4 rounded-card border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <div className="flex items-center justify-between gap-3">
-            <h2 className="text-xl font-bold text-slate-950 dark:text-white">{labels.review}</h2>
-            <span className="rounded-lg bg-slate-100 px-3 py-1 text-sm font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
-              {missedAnswers.length}/{questions.length}
-            </span>
-          </div>
-          {missedAnswers.length === 0 ? (
-            <p className="mt-3 text-slate-600 dark:text-slate-300">{labels.noReview}</p>
-          ) : (
-            <div className="mt-4 grid gap-3">
-              {missedAnswers.map((answer) => (
-                <div key={answer.questionId} className="rounded-lg border border-slate-200 p-4 dark:border-slate-700">
-                  <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
-                    {answer.question.prompt.title}
-                  </p>
-                  <p className="mt-1 text-base font-bold text-slate-950 dark:text-white">
-                    {isEnglish ? 'Correct answer:' : '正解:'} {answer.correctLabel}
-                  </p>
-                  <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-                    {isEnglish ? 'Your answer:' : 'あなたの回答:'} {answer.selectedLabel}
-                  </p>
-                  {renderDetailLinks(answer.question)}
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
-      </section>
-    );
-  };
-
   return (
     <div className="min-h-screen text-slate-900 dark:text-slate-100">
-      {questions.length === 0 && renderStart()}
-      {questions.length > 0 && !isResult && currentQuestion && renderQuestion()}
-      {isResult && renderResult()}
+      {questions.length === 0 && (
+        <QuizStartScreen
+          locale={locale}
+          hasData={hasData}
+          isStarting={isStarting}
+          startStage={startStage}
+          startFailed={startFailed}
+          onStart={startSession}
+          best={best}
+          reviewCount={reviewCount}
+          showFocusedNotice={prioritySubjectKeys.length > 0 && hasPriorityCandidates && priorityIncluded !== false}
+          mode={mode}
+          quizLevel={quizLevel}
+          quizStyle={quizStyle}
+          onModeChange={setMode}
+          onLevelChange={setQuizLevel}
+          onStyleChange={setQuizStyle}
+        />
+      )}
+      {questions.length > 0 && !isResult && currentQuestion && (
+        <QuizQuestionScreen
+          locale={locale}
+          mode={mode}
+          quizStyle={quizStyle}
+          question={currentQuestion}
+          total={questions.length}
+          currentIndex={currentIndex}
+          answers={answers}
+          selectedOptionId={selectedOptionId}
+          plantDetails={plantDetails}
+          plantImageFilenames={plantImageFilenames}
+          headingRef={questionHeadingRef}
+          nextButtonRef={nextButtonRef}
+          onAnswer={answerQuestion}
+          onNext={nextQuestion}
+        />
+      )}
+      {isResult && (
+        <QuizResultScreen
+          locale={locale}
+          answers={answers}
+          total={questions.length}
+          best={best}
+          isStarting={isStarting}
+          startStage={startStage}
+          headingRef={resultHeadingRef}
+          onStart={startSession}
+        />
+      )}
     </div>
   );
 };

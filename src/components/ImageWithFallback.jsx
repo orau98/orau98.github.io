@@ -42,6 +42,10 @@ const buildSourceSignature = (list) =>
         .join('\u0001')
     : '';
 
+// <picture> や srcset を外して同じ画像を読み直すとき、失敗した URL とは別の要求になるよう目印を付ける
+const withFallbackParam = (url) =>
+  url.includes('fallback=1') ? url : `${url}${url.includes('?') ? '&' : '?'}fallback=1`;
+
 const ImageWithFallback = ({ 
   src, 
   srcSet,
@@ -144,13 +148,7 @@ const ImageWithFallback = ({
     if (!pictureSourcesDisabled && currentSources.length > 0) {
       setCurrentSources([]);
       setPictureSourcesDisabled(true);
-      if (currentSrc) {
-        const separator = currentSrc.includes('?') ? '&' : '?';
-        const retrySrc = currentSrc.includes('fallback=1')
-          ? currentSrc
-          : `${currentSrc}${separator}fallback=1`;
-        setCurrentSrc(retrySrc);
-      }
+      if (currentSrc) setCurrentSrc(withFallbackParam(currentSrc));
       setStatus('loading');
       return;
     }
@@ -160,13 +158,7 @@ const ImageWithFallback = ({
       setSrcSetDisabled(true);
       setCurrentSrcSet(undefined);
       setCurrentSizes(undefined);
-      if (currentSrc) {
-        const separator = currentSrc.includes('?') ? '&' : '?';
-        const retrySrc = currentSrc.includes('fallback=1')
-          ? currentSrc
-          : `${currentSrc}${separator}fallback=1`;
-        setCurrentSrc(retrySrc);
-      }
+      if (currentSrc) setCurrentSrc(withFallbackParam(currentSrc));
       setStatus('loading');
       return;
     }

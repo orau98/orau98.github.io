@@ -5,6 +5,7 @@ import { bibliography, getBibliographyEntry, formatCitationContributors } from '
 import {
   AMAZON_ASSOCIATE_TAG,
   buildAmazonBookUrl,
+  getExternalLinkRel,
   isAmazonAssociateUrl,
 } from '../src/utils/amazonAssociates.js';
 import {
@@ -111,6 +112,12 @@ test('book references use the restored Amazon Associate tag', () => {
 test('bibliography book URLs preserve Amazon Associate attribution', () => {
   const amazonEntries = bibliography.filter((entry) => isAmazonAssociateUrl(entry.url));
   assert.equal(amazonEntries.length, 11);
+});
+
+test('アプリの外部リンクは、アフィリエイトのリンクだけ sponsored を付ける', () => {
+  assert.equal(getExternalLinkRel(buildAmazonBookUrl('405403845X')), 'sponsored noopener noreferrer');
+  assert.equal(getExternalLinkRel('https://www.amazon.co.jp/dp/405403845X'), 'noopener noreferrer');
+  assert.equal(getExternalLinkRel('https://dl.ndl.go.jp/pid/10653578'), 'noopener noreferrer');
 });
 
 test('books without a current Amazon product page keep their publisher or society links', () => {

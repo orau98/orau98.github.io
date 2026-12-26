@@ -29,12 +29,12 @@ https://orau98.github.io/
 ## 🛠️ データ生成とビルドフロー
 
 - ソースデータ（ソース・オブ・トゥルース）は `normalized_data/*.csv`（昆虫・食草・備考・植物プロフィール）。`public/*.csv` は `npm run sync:public-insects` が同期する成果物なので直接編集しません（詳細: `docs/data-structure.md`）。
-- `prebuild` フックで以下を自動生成してから `vite build` を実行します。
+- `npm run build`（手順の定義は `scripts/build-site.mjs`）が、以下を自動生成してから `vite build` を実行します。
   - `assets/data-lite/*.json`（moths/butterflies/beetles/longhornbeetles/barkbeetles/leafbeetles/hostplants/full-dataset 等の軽量化データ）
   - `assets/data-lite/ylist-lite.json`（植物データの科名補完用ライト版）
   - `assets/data-lite/image-index.json` + `public/images/**` のリサイズ画像
   - メタページとサイトマップ（`public/meta/**` と `public/sitemap*.xml`）
-- いずれもGit管理外の再生成物です。CSVを更新したら `npm run build`（内部でprebuild実行）だけでOKです。
+- いずれもGit管理外の再生成物です。CSVを更新したら `npm run build` だけでOKです。
 
 ### 開発時の注意
 
@@ -52,7 +52,7 @@ https://orau98.github.io/
 ## 🔍 検索・フィルタの仕様メモ
 
 - 出現期フィルタは `general_notes.csv` の「成虫出現期」を正規化して利用します。波ダッシュ/全角ハイフン/「初旬」「頃」などは正規化・除去し、空欄は「指定なし」としてまとめています。
-- 食草あり／なし判定時は、`[不明, 未知, 不詳, 未確認, 未記載, なし, 未登録, 不詳種, 不明種]` をプレースホルダーとして無視します（`MothList.jsx` の `HOST_PLACEHOLDERS`）。
+- 食草あり／なし判定時は、`[不明, 未知, 不詳, 未確認, 未記載, なし, 未登録, 不詳種, 不明種]` をプレースホルダーとして無視します（`src/utils/insectListQuery.js` の `HOST_PLACEHOLDERS`）。
 - 科・属フィルタは昆虫データ側の分類列を使用します（植物の科ではありません）。
 
 ## 📸 Instagram埋め込みの設定
@@ -194,8 +194,7 @@ npm run generate-meta
 npm run generate-sitemap
 ```
 
-- ビルド時は `prebuild` フックで自動実行されます。
-  - `npm run build` 実行時に `generate-meta` → `generate-sitemap` を含む一連の前処理が走ります。
+- `npm run build` は、この2つを含む一連の工程を自動で実行します（`scripts/build-site.mjs`）。
 
 注: SPAのハッシュ/深いURL（`/#/butterfly/...` 等）はサイトマップに含めず、検索エンジン向けにはクロール可能なメタページURL（`/meta/.../*.html`）のみを掲載しています。
 

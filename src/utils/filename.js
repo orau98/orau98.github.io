@@ -189,6 +189,20 @@ export const splitPlantImageBaseAndSuffix = (filename = '') => {
 export const splitFilenameBase = (filename = '') =>
   splitPlantImageBaseAndSuffix(filename).base;
 
+/** 植物の写真ファイル名を、撮影部位（_花・_葉表など）を除いた名前ごとにまとめる */
+export const groupPlantImageFilesByBase = (plantImageFilenames) => {
+  const map = new Map();
+  if (!Array.isArray(plantImageFilenames)) return map;
+  plantImageFilenames.forEach((filename) => {
+    const base = splitFilenameBase(filename);
+    if (!map.has(base)) {
+      map.set(base, []);
+    }
+    map.get(base).push(filename);
+  });
+  return map;
+};
+
 // Match image stems, not arbitrary genus prefixes: "Spiraea nipponica"
 // must not inherit a Spiraea_thunbergii_葉表 photo through its first token.
 // A species can still have photographs explicitly named for its subspecies.

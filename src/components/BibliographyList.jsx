@@ -5,7 +5,7 @@ import {
   formatCitationTitle,
 } from "../utils/bibliography.js";
 import { getSourceLink } from "../utils/sourceLinks.js";
-import { isAmazonAssociateUrl } from "../utils/amazonAssociates.js";
+import { getExternalLinkRel } from "../utils/amazonAssociates.js";
 
 const firstContributor = (entry) => entry.authors?.[0] || entry.editors?.[0] || "";
 
@@ -35,7 +35,7 @@ function BibliographyEntry({ entry, isEnglish }) {
           <a
             href={href}
             target="_blank"
-            rel={isAmazonAssociateUrl(href) ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+            rel={getExternalLinkRel(href)}
             className="underline decoration-slate-300 hover:decoration-slate-500 hover:text-emerald-600 transition-colors"
           >
             {title}

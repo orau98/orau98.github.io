@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseEmergenceTime, hasEmergencePeriods, shouldAnalyzeEmergenceHint } from '../src/utils/emergenceTime.js';
-import { getEmergenceMonths } from '../src/utils/emergenceTimeUtils.js';
-import { parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
+import { getInsectSeasonMonths, parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
+
+// 一覧の月フィルターが使う月
+const filterMonths = (emergenceTime) => getInsectSeasonMonths({ _detail: false, emergenceTime });
 
 test('extracted emergence parser preserves empty, full-year and year-spanning periods', () => {
   assert.equal(hasEmergencePeriods('不明'), false);
@@ -23,10 +25,10 @@ test('both published accounts for チャマダラキリガ give the same five-mo
   ]) {
     const result = parseEmergenceTime(text);
     assert.deepEqual(result.months, winterMonths, text);
-    assert.deepEqual(getEmergenceMonths(text), winterMonths, text);
+    assert.deepEqual(filterMonths(text), winterMonths, text);
     assert.equal(result.periods.length, 15, text);
   }
-  assert.deepEqual(getEmergenceMonths('11-3'), winterMonths);
+  assert.deepEqual(filterMonths('11-3'), winterMonths);
 });
 
 test('explicit ranges handle alternative months, year rollover, and month parts', () => {
@@ -84,7 +86,7 @@ test('lists with a shared month unit retain every month in the chart and filter'
     ['6、7月には見られない', []],
   ];
   for (const [text, months] of cases) {
-    assert.deepEqual(getEmergenceMonths(text), months, text);
+    assert.deepEqual(filterMonths(text), months, text);
     assert.deepEqual(parseInsectDetailSeason([text]).months, months, text);
   }
 });

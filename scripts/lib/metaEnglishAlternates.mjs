@@ -4,7 +4,7 @@
 //   - 英語の生成（generate-meta-en-pages.mjs）は、対応する日本語ページが存在するかを見る
 //   - 日本語ページの hreflang="en" は、英語ページがインデックス対象かどうかで決まる
 // 以前は「日本語 → 英語 → 日本語をもう一度全部」の2回生成で解決していた。
-// 現在は、日本語の生成で英語リンクの位置に目印（EN_ALTERNATE_MARKER）を置いて対象を記録し、
+// 現在は、日本語の生成で英語リンクの位置に目印（buildEnAlternateMarker）を置いて対象を記録し、
 // 英語の生成後に apply-meta-en-alternates.mjs が目印だけを置き換える（生成は1回）。
 import fs from 'fs';
 import path from 'path';
@@ -21,8 +21,8 @@ export const buildEnAlternateLink = (href) => `<link rel="alternate" hreflang="e
 export const buildEnAlternateMarker = (href) => `<!--meta:en-alternate href="${href}"-->`;
 const EN_ALTERNATE_MARKER_PATTERN = /<!--meta:en-alternate href="([^"]*)"-->/;
 
-// 英語メタページ（public/en/meta/）から id→slug および 植物名→slug のマップを構築する
-function isIndexableEnglishMetaHref(href, publicDir) {
+/** 生成済みの英語メタページのうち、検索エンジンに登録してよい（noindex でない）ページへのリンクか */
+export function isIndexableEnglishMetaHref(href, publicDir) {
   if (!href) return false;
   const relativePath = decodeURIComponent(String(href).replace(/^\//, ''));
   const filePath = path.join(publicDir, relativePath);
@@ -30,6 +30,7 @@ function isIndexableEnglishMetaHref(href, publicDir) {
   return !hasNoindexRobotsMeta(fs.readFileSync(filePath, 'utf-8'));
 }
 
+// 英語メタページ（public/en/meta/）から id→slug および 植物名→slug のマップを構築する
 export function buildEnglishSlugMaps({ publicDir = DEFAULT_PUBLIC_DIR } = {}) {
   const SEO_ROUTE_MAP_INSECTS_PATH = path.join(publicDir, 'seo-route-map.insects.json');
   const SEO_ROUTE_MAP_PLANTS_PATH = path.join(publicDir, 'seo-route-map.plants.json');

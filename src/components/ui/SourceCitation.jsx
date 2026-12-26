@@ -1,6 +1,6 @@
 import { Fragment, useId, useState } from 'react';
 import { getReferenceMetaList } from '../../utils/sourceLinks';
-import { isAmazonAssociateUrl } from '../../utils/amazonAssociates';
+import { getExternalLinkRel } from '../../utils/amazonAssociates';
 import { cx } from './cx';
 import { RecordToggle } from './RecordRow';
 
@@ -14,7 +14,7 @@ export function SourceReferenceList({ items, label, isEnglish = false, renderDet
           <li key={item.key || title} className="min-w-0 space-y-1 py-2 text-xs">
             <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1 break-words text-ink-muted">
               {item.link ? (
-                <a href={item.link} target="_blank" rel={isAmazonAssociateUrl(item.link) ? 'sponsored noopener noreferrer' : 'noopener noreferrer'} className="font-semibold text-ink underline underline-offset-2">
+                <a href={item.link} target="_blank" rel={getExternalLinkRel(item.link)} className="font-semibold text-ink underline underline-offset-2">
                   {title}
                 </a>
               ) : (
@@ -52,7 +52,6 @@ export default function SourceCitation({
   sources,
   isEnglish = false,
   resolveLinks = true,
-  label,
   collapsible = false,
   renderRow,
   describedBy,
@@ -98,11 +97,9 @@ export default function SourceCitation({
     );
   }
 
-  const resolvedLabel = label ?? (isEnglish ? 'Source' : '出典');
-
   return (
     <p className={cx('text-xs leading-5 text-ink-muted', className)}>
-      <span className="font-medium text-ink-muted">{resolvedLabel}</span>{' '}
+      <span className="font-medium text-ink-muted">{isEnglish ? 'Source' : '出典'}</span>{' '}
       {items.map(({ displayLabel, link }, i) => (
         <Fragment key={`${displayLabel}-${i}`}>
           {i > 0 && <span className="text-ink-subtle">, </span>}
@@ -110,7 +107,7 @@ export default function SourceCitation({
             <a
               href={link}
               target="_blank"
-              rel={isAmazonAssociateUrl(link) ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}
+              rel={getExternalLinkRel(link)}
               // 指で押しやすいよう上下に余白を足して高さ24pxにする（以前は文字の高さ15pxだけだった）
               className="inline-block py-0.5 underline decoration-line underline-offset-2 transition-colors hover:text-ink hover:decoration-ink-muted"
             >

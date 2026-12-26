@@ -6,22 +6,16 @@
 // （CI は毎回まっさらな環境で動くため、公開サイトを記録の置き場にしている）。
 import crypto from 'crypto';
 import fs from 'fs';
+import { decodeHtmlEntities } from './htmlEntities.mjs';
 
 export const SITEMAP_LASTMOD_FILENAME = 'sitemap-lastmod.json';
-export const SITEMAP_LASTMOD_VERSION = 1;
+const SITEMAP_LASTMOD_VERSION = 1;
 
 // 前回の記録が無いページ全体の日付（初回公開時・記録を読めなかったとき）。
 // 直近で全詳細ページの本文構成が変わった日（食草と訪花の分離、2026-09-13）。
 // 記録が無いときに全ページを「今日更新」にすると、実際には変わっていないページまで
 // 更新されたと伝えてしまうため、この日付にとどめる。
 export const INITIAL_SITEMAP_LASTMOD = '2026-09-13';
-
-const decodeEntities = (value = '') => String(value)
-  .replace(/&quot;/g, '"')
-  .replace(/&#39;|&apos;/g, "'")
-  .replace(/&lt;/g, '<')
-  .replace(/&gt;/g, '>')
-  .replace(/&amp;/g, '&');
 
 // 表示される文字だけを取り出す（タグ・スクリプト・空白の違いは本文の変更とみなさない）。
 // 写真の追加・差し替えも内容の変更なので、画像の代替テキストは残す。
@@ -48,7 +42,7 @@ export const computePageContentHash = (html = '') => {
   const main = body.match(/<main\b[^>]*>[\s\S]*?<\/main>/i)?.[0] || '';
   const content = [
     visibleText(title),
-    visibleText(decodeEntities(description)),
+    visibleText(decodeHtmlEntities(description)),
     visibleText(heading),
     visibleText(main || body),
   ].join('\n');
@@ -87,6 +81,33 @@ export const resolveSitemapLastmod = ({
     return previousLastmod > today ? today : previousLastmod;
   }
   return today;
+};
+
+// 1回の生成を通して、ページごとの lastmod を決めて控える。同じ URL は最初に決めた日付を返す。
+// entries は次回の記録（buildSitemapLastmodManifest）に、stats は件数の表示に使う。
+export const createSitemapLastmodTracker = ({ manifest, today }) => {
+  const entries = new Map();
+  const stats = { kept: 0, updated: 0, initial: 0 };
+
+  const lastmodFor = (loc, filePath) => {
+    const key = toSitemapLastmodKey(loc);
+    if (entries.has(key)) return entries.get(key)[1];
+    let html = '';
+    try {
+      html = fs.readFileSync(filePath, 'utf-8');
+    } catch {
+      // 読めないページは空の本文として扱う
+    }
+    const hash = computePageContentHash(html);
+    const lastmod = resolveSitemapLastmod({ manifest, key, hash, today });
+    if (!manifest) stats.initial++;
+    else if (lastmod === today) stats.updated++;
+    else stats.kept++;
+    entries.set(key, [hash, lastmod]);
+    return lastmod;
+  };
+
+  return { lastmodFor, entries, stats };
 };
 
 export const buildSitemapLastmodManifest = (entries, generatedAt) => ({

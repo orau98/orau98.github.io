@@ -6,10 +6,12 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-const postbuildSource = fs.readFileSync(
+// 後処理は scripts/lib/postbuild/ の部品に分かれているので、合わせて1つの文字列として調べる。
+const POSTBUILD_MODULES_DIR = path.join(ROOT, 'scripts', 'lib', 'postbuild');
+const postbuildSource = [
   path.join(ROOT, 'scripts', 'postbuild-cleanup.mjs'),
-  'utf8',
-);
+  ...fs.readdirSync(POSTBUILD_MODULES_DIR).map((name) => path.join(POSTBUILD_MODULES_DIR, name)),
+].map((filePath) => fs.readFileSync(filePath, 'utf8')).join('\n');
 const sharedLoaderSource = fs.readFileSync(
   path.join(ROOT, 'public', 'assets', 'analytics-loader.js'),
   'utf8',
@@ -47,7 +49,7 @@ test('index.html config keeps page_view unified in the SPA PageViewTracker', () 
 test('postbuild route shell templates inject the extracted analytics loader', () => {
   assert.ok(
     postbuildSource.includes('const extractAnalyticsLoaderScript'),
-    'extractAnalyticsLoaderScript must exist in postbuild-cleanup.mjs',
+    'extractAnalyticsLoaderScript must exist in scripts/lib/postbuild/',
   );
   const injectionCount = (postbuildSource.match(/\$\{analyticsScript\}/g) || []).length;
   assert.ok(

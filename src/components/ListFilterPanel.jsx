@@ -4,6 +4,24 @@ const stickyTopStyle = {
   top: 'calc(var(--app-main-header-height, 0px) + var(--app-sticky-header-height, 0px) + 12px)',
 };
 
+// 適用中の条件1つと、その解除ボタン
+const ActiveFilterChip = ({ filter, clearLabel, hoverClassName = '' }) => (
+  <span
+    className={`inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800/70 dark:text-slate-200 border border-slate-200/60 dark:border-slate-700/60 ${hoverClassName}`.trim()}
+  >
+    {filter.type}: {filter.value}
+    <button
+      onClick={filter.clear}
+      className="-my-1 ml-0.5 inline-flex h-7 w-7 items-center justify-center rounded-full text-slate-500 hover:bg-slate-300/50 hover:text-slate-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 dark:text-slate-300 dark:hover:bg-slate-600/60 dark:hover:text-slate-100"
+      aria-label={clearLabel}
+    >
+      <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </span>
+);
+
 export default function ListFilterPanel({
   title,
   isOpen,
@@ -62,21 +80,12 @@ export default function ListFilterPanel({
                   </span>
                 )}
                 {activeFilters.map((filter, idx) => (
-                  <span
+                  <ActiveFilterChip
                     key={`${filter.type}-${idx}`}
-                    className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800/70 dark:text-slate-200 border border-slate-200/60 dark:border-slate-700/60 transition-all hover:bg-slate-200/70 dark:hover:bg-slate-800"
-                  >
-                    {filter.type}: {filter.value}
-                    <button
-                      onClick={filter.clear}
-                      className="-my-1 ml-0.5 inline-flex h-7 w-7 items-center justify-center rounded-full text-slate-500 hover:bg-slate-300/50 hover:text-slate-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 dark:text-slate-300 dark:hover:bg-slate-600/60 dark:hover:text-slate-100"
-                      aria-label={getClearFilterLabel ? getClearFilterLabel(filter.type) : ''}
-                    >
-                      <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                      </svg>
-                    </button>
-                  </span>
+                    filter={filter}
+                    clearLabel={getClearFilterLabel ? getClearFilterLabel(filter.type) : ''}
+                    hoverClassName="transition-all hover:bg-slate-200/70 dark:hover:bg-slate-800"
+                  />
                 ))}
                 {hasAnyCriteria && onResetAll && (
                   <button type="button" onClick={onResetAll} className="ui-btn ui-btn-secondary">
@@ -110,21 +119,11 @@ export default function ListFilterPanel({
             </span>
           )}
           {activeFilters.map((filter, idx) => (
-            <span
+            <ActiveFilterChip
               key={`${filter.type}-${idx}`}
-              className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800/70 dark:text-slate-200 border border-slate-200/60 dark:border-slate-700/60"
-            >
-              {filter.type}: {filter.value}
-              <button
-                onClick={filter.clear}
-                className="-my-1 ml-0.5 inline-flex h-7 w-7 items-center justify-center rounded-full text-slate-500 hover:bg-slate-300/50 hover:text-slate-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 dark:text-slate-300 dark:hover:bg-slate-600/60 dark:hover:text-slate-100"
-                aria-label={getClearFilterLabel ? getClearFilterLabel(filter.type) : ''}
-              >
-                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                </svg>
-              </button>
-            </span>
+              filter={filter}
+              clearLabel={getClearFilterLabel ? getClearFilterLabel(filter.type) : ''}
+            />
           ))}
           {onResetAll && (
             <button type="button" onClick={onResetAll} className="ui-btn ui-btn-secondary">

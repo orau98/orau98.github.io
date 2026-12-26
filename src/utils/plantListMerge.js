@@ -8,7 +8,7 @@ import { normalizePlantKey } from './plantNameUtils.js';
 
 const hasParenthesis = (value) => /[（(].*[)）]/.test(value);
 
-const toAliasList = (value) => {
+export const toAliasList = (value) => {
   if (Array.isArray(value)) return value;
   if (value instanceof Set) return Array.from(value);
   return [];
@@ -51,6 +51,16 @@ export const buildPlantCanonicalMaps = (plantDetails = {}) => {
   return { aliasToCanonical, normalizedToCanonical };
 };
 
+/** 別名・表記ゆれの植物名に当たる正規名。対応表になければ、表記をそろえた名前を返す */
+export const resolveCanonicalPlantName = (
+  plantName,
+  { aliasToCanonical, normalizedToCanonical },
+  normalized = normalizePlantKey(plantName),
+) => aliasToCanonical.get(plantName)
+  || aliasToCanonical.get(normalized)
+  || normalizedToCanonical.get(normalized)
+  || normalized;
+
 /**
  * 食草・訪花・枯葉・採集と植物プロフィールを正規名ごとに統合する。
  * 戻り値は { 正規名: 関係する昆虫名の配列 }。
@@ -63,16 +73,13 @@ export const mergePlantEntries = ({
   plantDetails = {},
   maps = null,
 } = {}) => {
-  const { aliasToCanonical, normalizedToCanonical } = maps || buildPlantCanonicalMaps(plantDetails);
+  const canonicalMaps = maps || buildPlantCanonicalMaps(plantDetails);
   const merged = new Map();
   const addEntry = (plantName, insects = []) => {
     if (!plantName || plantName === '不明') return;
     const normalized = normalizePlantKey(plantName);
     if (!normalized || normalized === '不明') return;
-    const canonical = aliasToCanonical.get(plantName)
-      || aliasToCanonical.get(normalized)
-      || normalizedToCanonical.get(normalized)
-      || normalized;
+    const canonical = resolveCanonicalPlantName(plantName, canonicalMaps, normalized);
     let set = merged.get(canonical);
     if (!set) {
       set = new Set();

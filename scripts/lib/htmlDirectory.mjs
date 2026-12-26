@@ -1,17 +1,17 @@
 // XMLと同じ正規・indexableな詳細ページを、人もたどれる名前一覧にする。
 // 検索UIや旧 /meta/ の互換ルートから独立させ、JSによる置換でリンクを失わない。
+import { decodeHtmlEntities } from './htmlEntities.mjs';
+
 const ORIGIN = 'https://orau98.github.io';
 const escapeHtml = (value) => String(value).replace(/&/g, '&amp;')
   .replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const decodeText = (value) => value.replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
-  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 export function directoryLabel(html) {
   const heading = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
-  return decodeText(heading.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim());
+  return decodeHtmlEntities(heading.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim());
 }
 
-export const directoryPath = (key, page = 1) => `/sitemap/${key}/${page === 1 ? '' : `${page}/`}`;
+const directoryPath = (key, page = 1) => `/sitemap/${key}/${page === 1 ? '' : `${page}/`}`;
 
 export function buildHtmlDirectory(sections, { pageSize = 200 } = {}) {
   if (!Number.isInteger(pageSize) || pageSize < 1) throw new Error('Invalid directory page size');

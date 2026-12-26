@@ -2,6 +2,18 @@ import fs from 'fs';
 import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import {
+  decodeHtmlAttribute,
+  getAlternateLinks,
+  getJsonLdBlocks,
+  getJsonLdCount,
+  getLinkHref,
+  getMetaContent,
+  getMetaHttpEquivContent,
+  getTags,
+  getTitle,
+  parseAttributes,
+} from './lib/htmlHead.mjs';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -29,87 +41,6 @@ const collectHtmlFiles = (dirPath) => {
     return [];
   });
 };
-
-const getTags = (html, tagName) =>
-  html.match(new RegExp(`<${tagName}\\b[^>]*>`, 'gi')) || [];
-
-const decodeHtmlAttribute = (value) =>
-  String(value || '')
-    .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)))
-    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number.parseInt(code, 10)))
-    .replace(/&quot;/gi, '"')
-    .replace(/&apos;|&#39;/gi, "'")
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/&amp;/gi, '&');
-
-const parseAttributes = (tag) => {
-  const attrs = {};
-  tag.replace(/([:@\w-]+)\s*=\s*("([^"]*)"|'([^']*)')/g, (_, key, _quoted, dq, sq) => {
-    attrs[key.toLowerCase()] = decodeHtmlAttribute(dq ?? sq ?? '');
-    return '';
-  });
-  return attrs;
-};
-
-const getTitle = (html) => {
-  const match = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
-  return match ? match[1].trim() : '';
-};
-
-const getMetaContent = (html, attrName, attrValue) => {
-  const needleName = String(attrName || '').toLowerCase();
-  const needleValue = String(attrValue || '');
-  for (const tag of getTags(html, 'meta')) {
-    const attrs = parseAttributes(tag);
-    if (attrs[needleName] === needleValue) {
-      return String(attrs.content || '').trim();
-    }
-  }
-  return '';
-};
-
-const getLinkHref = (html, relValue) => {
-  const targetRel = String(relValue || '').toLowerCase();
-  for (const tag of getTags(html, 'link')) {
-    const attrs = parseAttributes(tag);
-    if (String(attrs.rel || '').toLowerCase() === targetRel) {
-      return String(attrs.href || '').trim();
-    }
-  }
-  return '';
-};
-
-const getAlternateLinks = (html) => {
-  const links = [];
-  for (const tag of getTags(html, 'link')) {
-    const attrs = parseAttributes(tag);
-    if (String(attrs.rel || '').toLowerCase() !== 'alternate') continue;
-    const hreflang = String(attrs.hreflang || '').trim().toLowerCase();
-    const href = String(attrs.href || '').trim();
-    if (hreflang && href) links.push({ hreflang, href });
-  }
-  return links;
-};
-
-const getMetaHttpEquivContent = (html, httpEquivValue) => {
-  const targetEquiv = String(httpEquivValue || '').toLowerCase();
-  for (const tag of getTags(html, 'meta')) {
-    const attrs = parseAttributes(tag);
-    if (String(attrs['http-equiv'] || '').toLowerCase() === targetEquiv) {
-      return String(attrs.content || '').trim();
-    }
-  }
-  return '';
-};
-
-const getJsonLdCount = (html) =>
-  (html.match(/<script[^>]+type=["']application\/ld\+json["'][^>]*>/gi) || []).length;
-
-const getJsonLdBlocks = (html) =>
-  Array.from(html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi))
-    .map((match) => match[1].trim())
-    .filter(Boolean);
 
 const hasType = (node, typeName) => {
   const value = node?.['@type'];
@@ -192,8 +123,6 @@ const resolveSitePathToDistPath = (hrefOrPath) => {
   return pathname.endsWith('/') ? path.join(decodedPath, 'index.html') : decodedPath;
 };
 
-const resolveCanonicalToDistPath = (href) => resolveSitePathToDistPath(href);
-
 const validateHtml = (filePath, html, options = {}) => {
   const relativePath = path.relative(ROOT, filePath);
   const title = getTitle(html);
@@ -244,7 +173,7 @@ const validateHtml = (filePath, html, options = {}) => {
     ensure(twitterCard.length > 0, `${relativePath}: missing twitter:card`);
   }
 
-  const canonicalTarget = resolveCanonicalToDistPath(canonical);
+  const canonicalTarget = resolveSitePathToDistPath(canonical);
   if (canonicalTarget) {
     ensure(fs.existsSync(canonicalTarget), `${relativePath}: canonical target not found -> ${canonical}`);
   }
@@ -284,7 +213,7 @@ const validateLegacyRedirectHtml = (filePath, html) => {
     );
   }
 
-  const canonicalTarget = resolveCanonicalToDistPath(canonical);
+  const canonicalTarget = resolveSitePathToDistPath(canonical);
   if (canonicalTarget) {
     ensure(fs.existsSync(canonicalTarget), `${relativePath}: canonical target not found -> ${canonical}`);
   }

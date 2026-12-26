@@ -43,7 +43,7 @@ test('一覧は先読み中、検索・絞り込み・2ページ目では空表�
   const source = fs.readFileSync(new URL('../src/components/MothList.jsx', import.meta.url), 'utf8');
   assert.match(source, /const showPreviewCards = isPreviewMode && !hasAnyCriteria && effectivePage === 1/);
   assert.match(source, /\(moths\?\.length \?\? 0\) === 0 && \(!hasAnyCriteria \|\| previewRecords\)/);
-  const app = fs.readFileSync(new URL('../src/App.jsx', import.meta.url), 'utf8');
+  const app = fs.readFileSync(new URL('../src/hooks/useCatalogDataset.js', import.meta.url), 'utf8');
   // 先読みの版がデータ本体と一致するときだけ使う
   assert.match(app, /preview\?\.version === manifest\.version/);
 });

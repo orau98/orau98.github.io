@@ -1,7 +1,7 @@
 import { normalizeForSearch } from './text.js';
 
 // 検索結果の「名前の一致度」。小さいほど上位に並べる。
-// 入力中の候補リスト（InsectsHostPlantExplorer の getMatchScore）と同じ考え方で、
+// 入力中の候補リスト（explorerSuggestions の getMatchScore）と同じ考え方で、
 // 結果一覧でも「名前がぴったり一致 → 名前の先頭が一致 → 名前の一部に一致」を、
 // 科名・食草名など名前以外だけで一致したものより先に出す
 // （例:「アゲハ」で「アゲハ」本体が5番目、「ハンノキ」で「ハンノキ」が7番目になっていた）

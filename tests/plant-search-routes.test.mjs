@@ -22,6 +22,7 @@ function runBundledGenerator(fixture, generatorPath, bundle) {
   write(fixture, path.relative(fixture, generatorPath), bundle.outputFiles[0].text);
   return spawnSync(process.execPath, [generatorPath], { cwd: fixture, encoding: 'utf8' });
 }
+const flora = { source: '日本の野生植物 第2巻', printedPage: '359', page: '180' };
 const indexHtml = `<!doctype html><html lang="ja"><head>
 <title>Home</title><meta name="description" content="Home"><meta name="robots" content="index, follow">
 <link rel="canonical" href="https://orau98.github.io/"><link rel="icon" href="/favicon.ico">
@@ -173,11 +174,14 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
 test('日本語メタ生成も写真のある短いプロフィールには本文とindexableな正規URLを用意する', async (t) => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'plant-photo-regression-'));
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
-  write(fixture, 'normalized_data/insects.csv', 'insect_id,japanese_name,scientific_name,family,family_jp\n');
-  write(fixture, 'normalized_data/hostplants.csv', 'record_id,insect_id,plant_name,plant_family\n');
+  write(fixture, 'normalized_data/insects.csv', 'insect_id,japanese_name,scientific_name,family,family_jp\nspecies-1,蛾A,Testa alpha,Noctuidae,ヤガ科\nspecies-2,蛾B,Testa beta,Noctuidae,ヤガ科\n');
+  write(fixture, 'normalized_data/hostplants.csv', 'record_id,insect_id,plant_name,plant_family\n1,species-1,アオダモ,モクセイ科\n2,species-2,コバノトネリコ,モクセイ科\n');
   write(fixture, 'normalized_data/general_notes.csv', 'record_id,insect_id,note_type,note\n');
   writeJson(fixture, 'public/assets/data-lite/plant-details.json', {
     写真のみ: { name: '写真のみ', scientificName: 'Photo test', aliases: ['写真のみ'], profile: { habit: '多年草' } },
+    アオダモ: { name: 'アオダモ', scientificName: 'Fraxinus lanuginosa f. serrata', familyName: 'モクセイ科', aliases: ['アオダモ', 'コバノトネリコ'] },
+    ケアオダモ: { name: 'ケアオダモ', scientificName: 'Fraxinus lanuginosa f. lanuginosa', familyName: 'モクセイ科', profile: flora, aliases: ['ケアオダモ'], ambiguousAliases: ['アオダモ'] },
+    マルバアオダモ: { name: 'マルバアオダモ', scientificName: 'Fraxinus sieboldiana', familyName: 'モクセイ科', profile: flora, aliases: ['マルバアオダモ'] },
   });
   write(fixture, 'public/images/plants/写真のみ.png', Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aM1sAAAAASUVORK5CYII=', 'base64'));
   const fakeGenerator = path.join(fixture, 'scripts/generate-meta-pages.js');
@@ -196,6 +200,10 @@ test('日本語メタ生成も写真のある短いプロフィールには本�
   assert.match(html, /name="robots" content="index, follow/);
   assert.match(html, /<h1[^>]*>写真のみ<\/h1>/);
   assert.ok(fs.existsSync(path.join(fixture, 'public/plant/写真のみ/index.html')));
+  // 同じ植物と確かめた2つの和名は、どちらのページにも両方の名前の記録を載せる
+  for (const name of ['アオダモ', 'コバノトネリコ']) {
+    assert.match(read(fixture, `public/meta/plant/${name}.html`), /食草・寄主記録2種/, name);
+  }
 });
 
 test('OCR redirects retain the historical URLs for one verified plant', async () => {
@@ -262,7 +270,6 @@ test('reviewed Fraxinus form preserves Japanese source URL and canonicalizes onl
     t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
     write(fixture, 'dist/index.html', indexHtml);
     writePlantRenderFixture(fixture);
-    const flora = { source: '日本の野生植物 第2巻', printedPage: '359', page: '180' };
     const plantDetails = {
       アオダモ: { name:'アオダモ', scientificName: valid ? 'Fraxinus lanuginosa f. serrata' : 'Fraxinus other', familyName:'モクセイ科', aliases:['アオダモ','コバノトネリコ'] },
       ケアオダモ: { name:'ケアオダモ', scientificName:'Fraxinus lanuginosa f. lanuginosa', familyName:'モクセイ科', profile:flora, aliases:['ケアオダモ'], ambiguousAliases:['アオダモ'] },

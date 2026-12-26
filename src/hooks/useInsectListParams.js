@@ -1,28 +1,19 @@
 import { useCallback, useMemo } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { INSECT_FILTER_QUERY_KEYS } from '../utils/explorerQueryParams';
+import { PER_PAGE_OPTIONS } from '../utils/pagination';
 import { INSECT_SECTION_CONFIGS } from '../utils/siteTaxonomy';
+import useSearchParamsUpdater from './useSearchParamsUpdater';
 
 // 昆虫一覧のURLクエリ（i*系パラメータと q / classification）の
 // 読み取り・更新を集約するフック。
 // 内容フィルタ・並び替え・ページ送りなどユーザーの明示的操作は push で
 // ブラウザ履歴に積み（＝「戻る」で直前の絞り込み状態に戻せる）、
 // 逐次検索・プログラム的リセット・表示専用の切替は replace で履歴を汚さない。
-export default function useInsectListParams({ perPageOptions = [20, 50, 100] } = {}) {
-  const [searchParams, setSearchParams] = useSearchParams();
-
-  // push:true でブラウザ履歴に積む。既定は replace。
-  const updateSearchParams = useCallback((mutate, { push = false } = {}) => {
-    let next;
-    try {
-      next = new URLSearchParams(window.location.search || '');
-    } catch {
-      next = new URLSearchParams(searchParams);
-    }
-    try {
-      mutate(next);
-    } catch {}
-    setSearchParams(next, { replace: !push });
-  }, [searchParams, setSearchParams]);
+// 条件を増やすとき: utils/explorerQueryParams のキー、ここの読み取りと更新、utils/insectListQuery の規則、
+// components/MothList の操作部品・activeFilters・hasNonGroupFilter・criteria（1ページ目に戻す条件）。
+// 並べ替えを増やすとき: ここの sortMode で受け付ける値、insectListQuery の sortInsects、MothList の sortOptions。
+export default function useInsectListParams() {
+  const [searchParams, updateSearchParams] = useSearchParamsUpdater();
 
   const currentPage = useMemo(() => {
     const raw = searchParams.get('ipage');
@@ -42,7 +33,7 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
     return ['spring', 'summer', 'autumn', 'winter'].includes(v) ? v : '';
   }, [searchParams]);
   const photoFilter = useMemo(() => (searchParams.get('iphoto') === 'has' ? 'has' : 'all'), [searchParams]);
-  // 昆虫グループ（蛾/蝶/タマムシ/カミキリムシ/ハムシ/アブラムシ）のワンタップ絞り込み
+  // 昆虫グループ（蛾・蝶・タマムシなど、siteTaxonomy の分類）のワンタップ絞り込み
   const groupFilter = useMemo(() => {
     const v = (searchParams.get('igroup') || '').toLowerCase();
     return INSECT_SECTION_CONFIGS.some((section) => section.type === v) ? v : '';
@@ -54,8 +45,8 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
   }, [searchParams]);
   const requestedItemsPerPage = useMemo(() => {
     const n = parseInt(searchParams.get('iper') || '', 10);
-    return perPageOptions.includes(n) ? n : null;
-  }, [searchParams, perPageOptions]);
+    return PER_PAGE_OPTIONS.includes(n) ? n : null;
+  }, [searchParams]);
 
   // ユーザーのページ送りは push（戻るで前ページへ）、フィルタ変更に伴う
   // 自動リセット setIPage(1) は replace（履歴を増やさない）。
@@ -149,12 +140,12 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
   const setIItemsPerPage = useCallback((value) => {
     updateSearchParams((p) => {
       const n = parseInt(value, 10);
-      if (perPageOptions.includes(n)) p.set('iper', String(n));
+      if (PER_PAGE_OPTIONS.includes(n)) p.set('iper', String(n));
       else p.delete('iper');
       p.delete('ipage');
       // ipageを消す＝表示内容が変わる明示的操作なのでpush（戻るで復帰可能に）
     }, { push: true });
-  }, [updateSearchParams, perPageOptions]);
+  }, [updateSearchParams]);
 
   const clearClassification = useCallback(() => {
     updateSearchParams((p) => {
@@ -165,13 +156,14 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
 
   const clearFilters = useCallback(() => {
     updateSearchParams((p) => {
-      p.delete('ihost');
-      p.delete('ifamily');
-      p.delete('igenus');
-      p.delete('imonth');
-      p.delete('iseason');
-      p.delete('iphoto');
-      p.delete('classification');
+      [...INSECT_FILTER_QUERY_KEYS, 'classification', 'ipage'].forEach((key) => p.delete(key));
+    }, { push: true });
+  }, [updateSearchParams]);
+
+  // 空状態の検索例から検索する（検索の確定なので push）
+  const setSearch = useCallback((value) => {
+    updateSearchParams((p) => {
+      p.set('q', value);
       p.delete('ipage');
     }, { push: true });
   }, [updateSearchParams]);
@@ -187,16 +179,7 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
 
   const resetAll = useCallback(() => {
     updateSearchParams((p) => {
-      p.delete('ihost');
-      p.delete('ifamily');
-      p.delete('igenus');
-      p.delete('imonth');
-      p.delete('iseason');
-      p.delete('iphoto');
-      p.delete('igroup');
-      p.delete('classification');
-      p.delete('q');
-      p.delete('ipage');
+      [...INSECT_FILTER_QUERY_KEYS, 'igroup', 'classification', 'q', 'ipage'].forEach((key) => p.delete(key));
     }, { push: true });
   }, [updateSearchParams]);
 
@@ -204,8 +187,6 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
   const searchQuery = useMemo(() => (searchParams.get('q') || '').trim(), [searchParams]);
 
   return {
-    searchParams,
-    updateSearchParams,
     currentPage,
     hostFilter,
     familyFilter,
@@ -232,6 +213,7 @@ export default function useInsectListParams({ perPageOptions = [20, 50, 100] } =
     setIItemsPerPage,
     clearClassification,
     clearFilters,
+    setSearch,
     clearSearch,
     resetAll,
   };

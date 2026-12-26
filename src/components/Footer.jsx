@@ -1,18 +1,11 @@
 import { Link } from 'react-router-dom';
+import { isPrimaryNavigationClick } from '../utils/documentNavigation';
 import { isEnglishLocale, localizePath } from '../utils/locale';
 import { CONTACT_FORM_URL, SITE_POLICY_PATH } from '../utils/siteContact';
 
-const shouldPreserveNativeNavigation = (event) =>
-  event.defaultPrevented ||
-  event.button !== 0 ||
-  event.metaKey ||
-  event.ctrlKey ||
-  event.shiftKey ||
-  event.altKey;
-
 const StaticPageLink = ({ href, className, children }) => {
   const handleClick = (event) => {
-    if (shouldPreserveNativeNavigation(event)) return;
+    if (!isPrimaryNavigationClick(event)) return;
     event.preventDefault();
     if (typeof window !== 'undefined') {
       window.location.assign(href);

@@ -3,33 +3,24 @@ import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { splitInsectScientificName } from '../src/utils/insectScientificName.js';
 import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
-import { slugifyScientificLabel } from './lib/englishNaming.mjs';
-import { loadKamikiriMergedTaxonRedirects } from './lib/kamikiriAuditRedirects.mjs';
+import { loadMothMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
+import { DIST_DIR, PUBLIC_DIR, assert, readDistJson, readDistText, readPublicText, siteUrlToDistRelativeFile } from './lib/distSmoke/artifacts.mjs';
+import { checkButterflyHub } from './lib/distSmoke/butterflyHub.mjs';
+import { checkInsectRoutes } from './lib/distSmoke/insectRoutes.mjs';
+import { checkMergedIdRedirects } from './lib/distSmoke/mergedIdRedirects.mjs';
 import {
-  loadButterflyMergedTaxonRedirects,
-  loadLeafBeetleMergedTaxonRedirects,
-  loadMothMergedTaxonRedirects,
-} from './lib/mergedTaxonRedirects.mjs';
-import { hasNoindexRobotsMeta } from './lib/metaPageLinks.mjs';
+  assertAnalyticsLoader,
+  assertLegacyMetaCompatibility,
+  assertSiteIconLinks,
+  assertStandardProfile,
+  elementContents,
+  hasIndexFollowRobots,
+  noScriptContent,
+} from './lib/distSmoke/pageAssertions.mjs';
 import { SITE_ICON_VERSION } from '../src/utils/siteBrand.js';
 import { getPlantObservationGuide } from '../src/utils/plantObservationGuides.js';
 
-const ROOT = process.cwd();
-const DIST_DIR = path.join(ROOT, 'dist');
-const PUBLIC_DIR = path.join(ROOT, 'public');
 const RESPONSIVE_IMAGES_SKIPPED = process.env.SKIP_RESPONSIVE_IMAGES === '1';
-const KAMIKIRI_AUDIT_PATH = path.join(
-  ROOT,
-  'data/source_audits/japanese-longhorn-beetles-2007.csv',
-);
-const LEAF_BEETLE_CANONICAL_AUDIT_PATH = path.join(
-  ROOT,
-  'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
-);
-const BUTTERFLY_CANONICAL_AUDIT_PATH = path.join(
-  ROOT,
-  'data/source_audits/butterfly-canonical-taxonomy-merge-2026-07-12.json',
-);
 const REQUIRED_FILES = [
   'index.html',
   '.nojekyll',
@@ -112,38 +103,6 @@ const RUNTIME_DATA_FILES = [
   'assets/data-lite/full-dataset.json',
 ];
 
-function assert(condition, message) {
-  if (!condition) {
-    throw new Error(message);
-  }
-}
-
-function hasIndexFollowRobots(html) {
-  const robotsTag = (html.match(/<meta\b[^>]*>/gi) || []).find((tag) =>
-    /\bname=["']robots["']/i.test(tag),
-  );
-  const content = robotsTag?.match(/\bcontent=["']([^"']*)["']/i)?.[1] || '';
-  const tokens = new Set(content.toLowerCase().split(/[\s,]+/).filter(Boolean));
-  return tokens.has('index') &&
-    tokens.has('follow') &&
-    !tokens.has('noindex') &&
-    !tokens.has('nofollow');
-}
-
-const REQUIRED_SITE_ICON_HREFS = [
-  `/favicon-48.png?v=${SITE_ICON_VERSION}`,
-  `/favicon.svg?v=${SITE_ICON_VERSION}`,
-  `/favicon-192.png?v=${SITE_ICON_VERSION}`,
-  `/apple-touch-icon.png?v=${SITE_ICON_VERSION}`,
-  `/site.webmanifest?v=${SITE_ICON_VERSION}`,
-];
-
-function assertSiteIconLinks(html, sourcePath) {
-  for (const href of REQUIRED_SITE_ICON_HREFS) {
-    assert(html.includes(`href="${href}"`), `${sourcePath} is missing site icon link: ${href}`);
-  }
-}
-
 assert(
   hasIndexFollowRobots('<meta content="index, follow" name="robots">'),
   'robots parser must accept index, follow regardless of attribute order',
@@ -153,120 +112,6 @@ assert(
     !hasIndexFollowRobots('<meta name="robots" content="index, nofollow">'),
   'robots parser must reject noindex and nofollow directives',
 );
-
-const readDistText = (relativePath) =>
-  fs.readFileSync(path.join(DIST_DIR, relativePath), 'utf8');
-const readPublicText = (relativePath) =>
-  fs.readFileSync(path.join(PUBLIC_DIR, relativePath), 'utf8');
-
-function elementContents(html, opening) {
-  if (!opening) return '';
-  const tagName = opening[0].match(/^<([a-z0-9]+)/i)[1];
-  const tags = new RegExp(`<\\/?${tagName}\\b[^>]*>`, 'gi');
-  const content = html.slice(opening.index + opening[0].length);
-  let depth = 1;
-  for (const tag of content.matchAll(tags)) {
-    depth += tag[0][1] === '/' ? -1 : 1;
-    if (depth === 0) return content.slice(0, tag.index);
-  }
-  return '';
-}
-
-const noScriptContent = (html) => Array.from(
-  html.matchAll(/<noscript\b[^>]*>([\s\S]*?)<\/noscript>/gi), (match) => match[1],
-).join('\n');
-
-// Inspect the initial, script-enabled HTML separately from its no-JS bibliography.
-// Matching against the whole file would let hidden SEO headings pass as a working profile.
-function assertStandardProfile(html, kind, file, hasSourceProfile) {
-  const body = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || '')
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
-  const visible = body.replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, '');
-  const root = /<div\b(?=[^>]*\sid="root")[^>]*>/i.exec(visible);
-  assert(root && root[0].includes(`data-static-profile="${kind}"`), `${file}: missing the initial ${kind} profile`);
-  assert(!/class="[^"]*\bprofile-opening\b/.test(visible), `${file}: old opening layout is visible`);
-  const markup = elementContents(visible, root);
-  const main = /<main\b(?=[^>]*\bid="main-content")(?=[^>]*\sdata-profile-body\b)[^>]*>([\s\S]*?)<\/main>/i.exec(markup);
-  assert(main && /\sdata-profile-header\b/.test(markup.slice(0, main.index)), `${file}: missing initial app header or main`);
-  const route = /<[a-z][^>]*\sdata-route-page\b[^>]*>/i.exec(main[1]);
-  const detail = elementContents(main[1], route);
-  const h1 = detail.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
-  assert(h1?.[1].replace(/<[^>]*>/g, '').trim(), `${file}: missing visible detail heading`);
-  if (kind === 'insect') assert(detail.includes('id="basic-info"'), `${file}: missing the insect's identity card`);
-  if (hasSourceProfile) {
-    const mainEnd = body.indexOf('</main>', body.indexOf(root[0]));
-    const fallback = noScriptContent(body.slice(mainEnd + '</main>'.length));
-    assert(fallback.replace(/<[^>]*>/g, '').trim(), `${file}: missing source text after the initial profile`);
-    assert(!/<h1\b/i.test(fallback), `${file}: the no-JS supplement repeats the page heading`);
-  }
-}
-
-const assertLegacyMetaCompatibility = (html, sourcePath) => {
-  const canonicalHref = html.match(
-    /<link\s+rel=["']canonical["'][^>]*href=(?:"([^"]+)"|'([^']+)')/i,
-  )?.slice(1).find(Boolean) || '';
-  assert(
-    html.includes('window.__LEGACY_META_COMPATIBILITY__') &&
-      html.includes('window.history.replaceState') &&
-      html.includes('window.location.search + window.location.hash') &&
-      html.includes('<div id="root"></div>') &&
-      !/http-equiv=["']refresh["']/i.test(html) &&
-      !/window\.location\.replace\(/.test(html) &&
-      !/https:\/\/orau98\.github\.io\/(?:en\/)?meta\//.test(canonicalHref),
-    `${sourcePath} must enter the clean React route without a redirect reload`,
-  );
-};
-
-const siteUrlToDistRelativeFile = (href) => {
-  const pathname = decodeURIComponent(new URL(href, 'https://orau98.github.io').pathname);
-  const relativePath = pathname.replace(/^\/+/, '');
-  return pathname.endsWith('/') ? path.join(relativePath, 'index.html') : relativePath;
-};
-
-const readDistJson = (relativePath) => {
-  try {
-    return JSON.parse(readDistText(relativePath));
-  } catch (error) {
-    throw new Error(`invalid JSON in dist artifact ${relativePath}: ${error?.message || error}`);
-  }
-};
-
-const validateEnglishRedirectCanonical = ({
-  html,
-  mappedTargetPath = '',
-  sourcePath,
-  type,
-}) => {
-  const canonicalHref = html.match(
-    /<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i,
-  )?.[1];
-  assert(canonicalHref, `${sourcePath} canonical target missing`);
-
-  if (mappedTargetPath) {
-    assert(
-      canonicalHref === `https://orau98.github.io${mappedTargetPath}`,
-      `${sourcePath} canonical mismatch`,
-    );
-    return canonicalHref;
-  }
-
-  const targetRelativePath = decodeURIComponent(new URL(canonicalHref).pathname)
-    .replace(/^\/+/, '');
-  assert(
-    fs.existsSync(path.join(DIST_DIR, targetRelativePath)),
-    `${sourcePath} noindex canonical target is missing: ${canonicalHref}`,
-  );
-  const targetHtml = readDistText(targetRelativePath);
-  const targetCanonical = targetHtml.match(
-    /<link\s+rel=["']canonical["']\s+href=(?:"([^"]+)"|'([^']+)')/i,
-  )?.slice(1).find(Boolean) || '';
-  assert(
-    hasNoindexRobotsMeta(targetHtml) &&
-      targetCanonical.startsWith(`https://orau98.github.io/en/${type}/`),
-    `${sourcePath} unmapped canonical must be the matching noindex English profile`,
-  );
-  return canonicalHref;
-};
 
 assert(fs.existsSync(DIST_DIR), 'dist directory not found');
 
@@ -291,7 +136,7 @@ assert(
 );
 
 for (const relativePath of ['robots.txt', 'sitemap.xml', 'sitemap-en-moth.xml']) {
-  const publicPath = path.join(ROOT, 'public', relativePath);
+  const publicPath = path.join(PUBLIC_DIR, relativePath);
   assert(
     fs.existsSync(publicPath) && readDistText(relativePath) === fs.readFileSync(publicPath, 'utf8'),
     `${relativePath} must match the freshly generated public discovery artifact`,
@@ -326,16 +171,6 @@ assertSiteIconLinks(japaneseHomeHtml, 'index.html');
 //     セッションが丸ごと未計測になる。
 // (2) index.html は js/config を page_view より先にキューへ積むこと。
 //     順序が逆だと直帰セッションの初回 page_view が GA4 で破棄され得る。
-const GA_LOADER_URL = 'https://www.googletagmanager.com/gtag/js?id=G-MFEQF99G0H';
-const SHARED_ANALYTICS_LOADER = 'src="/assets/analytics-loader.js"';
-const assertAnalyticsLoader = (html, sourcePath) => {
-  assert(
-    (html.includes(GA_LOADER_URL) && html.includes('window.dataLayer')) ||
-      (html.includes(SHARED_ANALYTICS_LOADER) &&
-        html.includes('data-measurement-id="G-MFEQF99G0H"')),
-    `${sourcePath} must include the Google Analytics loader`,
-  );
-};
 assertAnalyticsLoader(japaneseHomeHtml, 'index.html');
 {
   const configPosition = japaneseHomeHtml.indexOf("window.gtag('config', 'G-MFEQF99G0H'");
@@ -926,85 +761,7 @@ assert(
   'the no-JS profile must preserve complete bibliography details',
 );
 
-const englishRouteMap = englishRouteMaps.insects;
-for (const section of INSECT_SECTION_CONFIGS) {
-  const insects = readDistJson(`assets/data-lite/${section.collectionKey}.json`);
-  for (const insect of insects) {
-    for (const locale of ['ja', 'en']) {
-      const routePath = decodeURIComponent(buildInsectPath(insect, locale));
-      const routeFile = path.join(
-        DIST_DIR,
-        ...routePath.replace(/^\/+/, '').split('/'),
-        'index.html',
-      );
-      assert(
-        fs.existsSync(routeFile),
-        `${locale} app route has no static entry: ${routePath} (${insect.id})`,
-      );
-      const routeHtml = fs.readFileSync(routeFile, 'utf8');
-      const routeNoindex = /name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(routeHtml);
-      const mappedEnglishTarget = englishRouteMap[insect.id];
-      assert(
-        routeHtml.includes('window.__INSECT_ROUTE_SHELL__') &&
-          !/http-equiv=["']refresh["']/i.test(routeHtml) &&
-          !routeHtml.includes('window.location.replace'),
-        `${locale} app route must render the React detail without redirecting: ${routePath}`,
-      );
-      assertStandardProfile(routeHtml, 'insect', routePath, locale === 'ja' || Boolean(mappedEnglishTarget));
-      assert(
-        routeHtml.includes(SHARED_ANALYTICS_LOADER),
-        `${locale} app route must include the Google Analytics loader: ${routePath}`,
-      );
-      const canonicalHref = routeHtml.match(
-        /<link\s+rel=["']canonical["']\s+href=(?:"([^"]+)"|'([^']+)')/i,
-      )?.slice(1).find(Boolean);
-      assert(canonicalHref, `${locale} app route must declare its canonical profile: ${routePath}`);
-      const expectedCanonicalHref = new URL(buildInsectPath(insect, locale), 'https://orau98.github.io').href;
-      assert(
-        canonicalHref === expectedCanonicalHref,
-        `${locale} app route must be self-canonical: ${routePath} -> ${canonicalHref}`,
-      );
-      if (locale === 'en' && mappedEnglishTarget) {
-        assert(
-          !routeNoindex,
-          `${locale} mapped app route must remain indexable: ${routePath}`,
-        );
-      } else if (locale === 'en') {
-        assert(
-          routeNoindex,
-          `unmapped English app route must retain its noindex profile for ${insect.id}`,
-        );
-      } else {
-        const sourceProfileSegment = INSECT_SECTION_CONFIGS
-          .map((candidate) => candidate.routeSegment)
-          .find((candidate) => fs.existsSync(
-            path.join(DIST_DIR, 'meta', candidate, `${insect.id}.html`),
-          ));
-        assert(sourceProfileSegment, `missing Japanese source profile for ${insect.id}`);
-        const sourceProfileHtml = readPublicText(`meta/${sourceProfileSegment}/${insect.id}.html`);
-        const sourceNoindex = /name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(sourceProfileHtml);
-        assert(
-          routeNoindex === sourceNoindex,
-          `${locale} app route robots must match its source profile: ${routePath}`,
-        );
-      }
-      if (insect.routeName) {
-        const legacyRoutePath = decodeURIComponent(
-          buildInsectPath({ ...insect, routeName: '' }, locale),
-        );
-        const legacyRouteFile = path.join(
-          DIST_DIR,
-          ...legacyRoutePath.replace(/^\/+/, '').split('/'),
-          'index.html',
-        );
-        assert(
-          fs.existsSync(legacyRouteFile),
-          `${locale} duplicate-name legacy route disappeared: ${legacyRoutePath}`,
-        );
-      }
-    }
-  }
-}
+checkInsectRoutes(englishRouteMaps.insects);
 
 const aphidCatalog = readDistJson('assets/data-lite/catalog/aphids.json');
 const spiraeaAphid = aphidCatalog.find(({ id }) => id === 'species-21275');
@@ -1056,108 +813,7 @@ assert(
   `English moth index leaves ${missingEnglishMothHubLinks.length} indexable profile(s) unlinked`,
 );
 
-const butterflyHubHtml = readPublicText(path.join('meta', 'butterfly', 'index.html'));
-assert(
-  butterflyHubHtml.includes('<title>蝶の食草一覧｜植物名と蝶の名前から探す｜昆虫植物図鑑</title>') &&
-    butterflyHubHtml.includes('<h1>蝶の食草一覧</h1>') &&
-    butterflyHubHtml.includes('<h2 id="butterfly-host-plant-heading">蝶を食草植物・分類群から探す</h2>') &&
-    butterflyHubHtml.includes('<h2 id="butterfly-name-heading">蝶の名前・科から探す</h2>'),
-  'butterfly hub must answer both plant-name and butterfly-name lookup intent',
-);
-assert(
-  butterflyHubHtml.includes('主要食草や野外での利用頻度の順位を示すものではありません') &&
-    /食草植物・分類群\d+件/.test(butterflyHubHtml) &&
-    butterflyHubHtml.includes('id="butterfly-host-plant-filter"') &&
-    butterflyHubHtml.includes('aria-live="polite"'),
-  'butterfly host-plant lookup must explain record scope and provide an accessible filter',
-);
-assert(
-  butterflyHubHtml.includes('rel="canonical" href="https://orau98.github.io/meta/butterfly/index.html"') &&
-    /name=["']robots["'] content=["']index, follow/i.test(butterflyHubHtml),
-  'butterfly hub must remain self-canonical and indexable',
-);
-
-const decodeHtmlText = (value) => String(value || '')
-  .replaceAll('&amp;', '&')
-  .replaceAll('&lt;', '<')
-  .replaceAll('&gt;', '>')
-  .replaceAll('&quot;', '"')
-  .replaceAll('&#39;', "'");
-const featuredHostPlantBlock = butterflyHubHtml.match(
-  /<ul class="featured-host-plants" data-butterfly-featured-host-plants>([\s\S]*?)<\/ul>/,
-)?.[1] || '';
-const featuredHostPlants = Array.from(
-  featuredHostPlantBlock.matchAll(
-    /<a href="([^"]+)">\s*<span>([^<]+)<\/span>\s*<span class="host-plant-count">蝶(\d+)種<\/span>/g,
-  ),
-  (match) => ({ href: match[1], name: decodeHtmlText(match[2]), count: Number(match[3]) }),
-);
-assert(featuredHostPlants.length === 12, 'butterfly hub must feature exactly 12 host plants');
-
-const hostPlantDirectoryBlock = butterflyHubHtml.match(
-  /<ul class="host-plant-directory-list" data-butterfly-host-plant-directory>([\s\S]*?)<\/ul>/,
-)?.[1] || '';
-const hostPlantDirectory = Array.from(
-  hostPlantDirectoryBlock.matchAll(
-    /<li class="host-plant-directory-item"[^>]*>\s*<a href="([^"]+)">([^<]+)<\/a>\s*<span class="host-plant-count">(\d+)種<\/span>/g,
-  ),
-  (match) => ({ href: match[1], name: decodeHtmlText(match[2]), count: Number(match[3]) }),
-);
-assert(
-  hostPlantDirectory.length >= 500,
-  `butterfly host-plant directory unexpectedly shrank to ${hostPlantDirectory.length} entries`,
-);
-assert(
-  new Set(hostPlantDirectory.map(({ href }) => href)).size === hostPlantDirectory.length,
-  'butterfly host-plant directory must not contain duplicate target links',
-);
-assert(
-  hostPlantDirectory.every((item, index, items) =>
-    index === 0 || items[index - 1].name.localeCompare(item.name, 'ja') <= 0),
-  'butterfly host-plant directory must remain in Japanese name order',
-);
-
-const expectedFeaturedHostPlants = hostPlantDirectory
-  .slice()
-  .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'ja'))
-  .slice(0, 12);
-assert(
-  JSON.stringify(featuredHostPlants) === JSON.stringify(expectedFeaturedHostPlants),
-  'featured butterfly host plants must be the deterministic top 12 from the full directory',
-);
-
-for (const { href, name, count } of hostPlantDirectory) {
-  const relativePath = siteUrlToDistRelativeFile(href);
-  assert(fs.existsSync(path.join(DIST_DIR, relativePath)), `missing butterfly host-plant target: ${href}`);
-  const plantHtml = readDistText(relativePath);
-  assert(
-    !/name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(plantHtml),
-    `butterfly host-plant target must be indexable: ${href}`,
-  );
-  assert(
-    plantHtml.includes(`rel="canonical" href="https://orau98.github.io${href}"`),
-    `butterfly host-plant target must be self-canonical: ${href}`,
-  );
-  if (featuredHostPlants.some((item) => item.href === href)) {
-    const sourcePlantName = decodeURIComponent(new URL(href, 'https://orau98.github.io').pathname)
-      .split('/')
-      .filter(Boolean)
-      .at(-1);
-    const sourcePlantHtml = readPublicText(`meta/plant/${sourcePlantName}.html`);
-    assert(
-      sourcePlantHtml.includes(`<strong>蝶</strong>では${count}種`),
-      `featured count must match the ${name} plant profile`,
-    );
-  }
-}
-
-for (const segment of insectProfileSegments.filter((segment) => segment !== 'butterfly')) {
-  assert(
-    !readPublicText(path.join('meta', segment, 'index.html'))
-      .includes('data-butterfly-host-plant-directory'),
-    `${segment} hub must not inherit the butterfly-only host-plant directory`,
-  );
-}
+checkButterflyHub(insectProfileSegments);
 
 for (const localePrefix of ['', 'en']) {
   const routeRoot = path.join(DIST_DIR, ...(localePrefix ? [localePrefix, 'plant'] : ['plant']));
@@ -1293,245 +949,6 @@ assert(
   'オキナグサ static meta page must include the responsive plant image',
 );
 
-const mergedKamikiriRedirects = loadKamikiriMergedTaxonRedirects(KAMIKIRI_AUDIT_PATH);
-assert(
-  mergedKamikiriRedirects.length === 97,
-  `expected 97 merged kamikiri redirects, found ${mergedKamikiriRedirects.length}`,
-);
-const longhornRuntimeIds = new Set(
-  readDistJson('assets/data-lite/longhornbeetles.json').map((insect) => insect.id),
-);
-const englishInsectRoutes = readDistJson('seo-route-map.insects.json');
-const japaneseLonghornSitemap = readDistText('sitemap-longhornbeetle.xml');
-const englishLonghornSitemap = readDistText('sitemap-en-longhornbeetle.xml');
-for (const redirect of mergedKamikiriRedirects) {
-  assert(
-    !longhornRuntimeIds.has(redirect.duplicateId) && longhornRuntimeIds.has(redirect.canonicalId),
-    `merged kamikiri runtime IDs are inconsistent: ${redirect.duplicateId} -> ${redirect.canonicalId}`,
-  );
-
-  const jaRelativePath = path.join('meta', 'longhornbeetle', `${redirect.duplicateId}.html`);
-  assert(fs.existsSync(path.join(DIST_DIR, jaRelativePath)), `missing merged ID redirect: ${jaRelativePath}`);
-  const jaHtml = readDistText(jaRelativePath);
-  const jaSourceHtml = readPublicText(jaRelativePath);
-  const jaCleanTarget = jaHtml.match(/<link\s+rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1];
-  const jaTarget = `https://orau98.github.io/meta/longhornbeetle/${redirect.canonicalId}.html`;
-  assertLegacyMetaCompatibility(jaHtml, jaRelativePath);
-  assert(jaSourceHtml.includes(`rel="canonical" href="${jaTarget}"`), `${jaRelativePath} source canonical mismatch`);
-  assert(jaSourceHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${jaRelativePath} source migration marker missing`);
-  assert(
-    !japaneseLonghornSitemap.includes(`/meta/longhornbeetle/${redirect.duplicateId}.html`),
-    `${jaRelativePath} migration URL must not be submitted in the sitemap`,
-  );
-
-  const englishTargetPath = englishInsectRoutes[redirect.canonicalId] || '';
-  const legacyScientificSlug = slugifyScientificLabel(redirect.legacyScientificName);
-  const enRelativePath = path.join('en', 'meta', 'longhornbeetle', `${legacyScientificSlug}.html`);
-  assert(fs.existsSync(path.join(DIST_DIR, enRelativePath)), `missing merged English redirect: ${enRelativePath}`);
-  const enHtml = readDistText(enRelativePath);
-  const enSourceHtml = readPublicText(enRelativePath);
-  const enCleanTarget = enHtml.match(/<link\s+rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1];
-  validateEnglishRedirectCanonical({
-    html: enSourceHtml,
-    mappedTargetPath: englishTargetPath,
-    sourcePath: enRelativePath,
-    type: 'longhornbeetle',
-  });
-  assertLegacyMetaCompatibility(enHtml, enRelativePath);
-  assert(enSourceHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${enRelativePath} source migration marker missing`);
-  assert(
-    !englishLonghornSitemap.includes(`/en/meta/longhornbeetle/${legacyScientificSlug}.html`),
-    `${enRelativePath} migration URL must not be submitted in the sitemap`,
-  );
-
-  for (const legacyName of new Set([
-    redirect.legacyDisplayName,
-    redirect.legacyRouteName,
-  ])) {
-    const legacyNamedRouteKey = /[/\\?#%]/.test(legacyName)
-      ? redirect.duplicateId
-      : legacyName;
-    for (const { prefix, target, label } of [
-      { prefix: [], target: jaCleanTarget, label: 'Japanese' },
-      { prefix: ['en'], target: enCleanTarget, label: 'English' },
-    ]) {
-      const namedRelativePath = path.join(
-        ...prefix,
-        'longhornbeetle',
-        legacyNamedRouteKey,
-        'index.html',
-      );
-      assert(
-        fs.existsSync(path.join(DIST_DIR, namedRelativePath)),
-        `missing merged ${label} named-route redirect: ${namedRelativePath}`,
-      );
-      const namedHtml = readDistText(namedRelativePath);
-      assert(
-        /http-equiv=["']refresh["']/i.test(namedHtml),
-        `${namedRelativePath} must refresh immediately`,
-      );
-      assert(
-        namedHtml.includes(`rel="canonical" href="${target}"`),
-        `${namedRelativePath} canonical mismatch`,
-      );
-      assert(
-        namedHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'),
-        `${namedRelativePath} migration marker missing`,
-      );
-      assert(!/noindex/i.test(namedHtml), `${namedRelativePath} migration must remain crawlable`);
-    }
-  }
-}
-
-const mergedLeafBeetleRedirects = loadLeafBeetleMergedTaxonRedirects(
-  LEAF_BEETLE_CANONICAL_AUDIT_PATH,
-);
-assert(
-  mergedLeafBeetleRedirects.length === 13,
-  `expected 13 merged leaf-beetle redirects, found ${mergedLeafBeetleRedirects.length}`,
-);
-const leafBeetleRuntimeIds = new Set(
-  readDistJson('assets/data-lite/leafbeetles.json').map((insect) => insect.id),
-);
-const japaneseLeafBeetleSitemap = readDistText('sitemap-leafbeetle.xml');
-const englishLeafBeetleSitemap = readDistText('sitemap-en-leafbeetle.xml');
-for (const redirect of mergedLeafBeetleRedirects) {
-  assert(
-    !leafBeetleRuntimeIds.has(redirect.duplicateId)
-      && leafBeetleRuntimeIds.has(redirect.canonicalId),
-    `merged leaf-beetle runtime IDs are inconsistent: ${redirect.duplicateId} -> ${redirect.canonicalId}`,
-  );
-
-  const jaRelativePath = path.join('meta', 'leafbeetle', `${redirect.duplicateId}.html`);
-  assert(
-    fs.existsSync(path.join(DIST_DIR, jaRelativePath)),
-    `missing merged leaf-beetle ID redirect: ${jaRelativePath}`,
-  );
-  const jaHtml = readDistText(jaRelativePath);
-  const jaSourceHtml = readPublicText(jaRelativePath);
-  const jaCleanTarget = jaHtml.match(/<link\s+rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1];
-  const jaTarget = `https://orau98.github.io/meta/leafbeetle/${redirect.canonicalId}.html`;
-  assertLegacyMetaCompatibility(jaHtml, jaRelativePath);
-  assert(jaSourceHtml.includes(`rel="canonical" href="${jaTarget}"`), `${jaRelativePath} source canonical mismatch`);
-  assert(jaSourceHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${jaRelativePath} source migration marker missing`);
-  assert(
-    !japaneseLeafBeetleSitemap.includes(`/meta/leafbeetle/${redirect.duplicateId}.html`),
-    `${jaRelativePath} migration URL must not be submitted in the sitemap`,
-  );
-
-  const englishTargetPath = englishInsectRoutes[redirect.canonicalId] || '';
-  const legacyScientificSlug = slugifyScientificLabel(redirect.legacyScientificName);
-  const enRelativePath = path.join('en', 'meta', 'leafbeetle', `${legacyScientificSlug}.html`);
-  assert(
-    fs.existsSync(path.join(DIST_DIR, enRelativePath)),
-    `missing merged leaf-beetle English redirect: ${enRelativePath}`,
-  );
-  const enHtml = readDistText(enRelativePath);
-  const enSourceHtml = readPublicText(enRelativePath);
-  const enCleanTarget = enHtml.match(/<link\s+rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1];
-  validateEnglishRedirectCanonical({
-    html: enSourceHtml,
-    mappedTargetPath: englishTargetPath,
-    sourcePath: enRelativePath,
-    type: 'leafbeetle',
-  });
-  assertLegacyMetaCompatibility(enHtml, enRelativePath);
-  assert(enSourceHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${enRelativePath} source migration marker missing`);
-  assert(
-    !englishLeafBeetleSitemap.includes(`/en/meta/leafbeetle/${legacyScientificSlug}.html`),
-    `${enRelativePath} migration URL must not be submitted in the sitemap`,
-  );
-
-  for (const legacyName of new Set([
-    redirect.legacyDisplayName,
-    redirect.legacyRouteName,
-  ].filter(Boolean))) {
-    const legacyNamedRouteKey = /[/\\?#%]/.test(legacyName)
-      ? redirect.duplicateId
-      : legacyName;
-    for (const { prefix, target, label } of [
-      { prefix: [], target: jaCleanTarget, label: 'Japanese' },
-      { prefix: ['en'], target: enCleanTarget, label: 'English' },
-    ]) {
-      const namedRelativePath = path.join(
-        ...prefix,
-        'leafbeetle',
-        legacyNamedRouteKey,
-        'index.html',
-      );
-      assert(
-        fs.existsSync(path.join(DIST_DIR, namedRelativePath)),
-        `missing merged leaf-beetle ${label} named-route redirect: ${namedRelativePath}`,
-      );
-      const namedHtml = readDistText(namedRelativePath);
-      assert(/http-equiv=["']refresh["']/i.test(namedHtml), `${namedRelativePath} must refresh immediately`);
-      assert(namedHtml.includes(`rel="canonical" href="${target}"`), `${namedRelativePath} canonical mismatch`);
-      assert(
-        namedHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'),
-        `${namedRelativePath} migration marker missing`,
-      );
-      assert(!/noindex/i.test(namedHtml), `${namedRelativePath} migration must remain crawlable`);
-    }
-  }
-}
-
-const mergedButterflyRedirects = loadButterflyMergedTaxonRedirects(
-  BUTTERFLY_CANONICAL_AUDIT_PATH,
-);
-const butterflyRuntimeIds = new Set(
-  readDistJson('assets/data-lite/butterflies.json').map((insect) => insect.id),
-);
-const japaneseButterflySitemap = readDistText('sitemap-butterfly.xml');
-for (const redirect of mergedButterflyRedirects) {
-  assert(
-    !butterflyRuntimeIds.has(redirect.duplicateId)
-      && butterflyRuntimeIds.has(redirect.canonicalId),
-    `merged butterfly runtime IDs are inconsistent: ${redirect.duplicateId} -> ${redirect.canonicalId}`,
-  );
-  const jaRelativePath = path.join('meta', 'butterfly', `${redirect.duplicateId}.html`);
-  assert(fs.existsSync(path.join(DIST_DIR, jaRelativePath)), `missing merged butterfly ID redirect: ${jaRelativePath}`);
-  const jaHtml = readDistText(jaRelativePath);
-  const jaSourceHtml = readPublicText(jaRelativePath);
-  const jaTarget = `https://orau98.github.io/meta/butterfly/${redirect.canonicalId}.html`;
-  assertLegacyMetaCompatibility(jaHtml, jaRelativePath);
-  assert(jaSourceHtml.includes(`rel="canonical" href="${jaTarget}"`), `${jaRelativePath} source canonical mismatch`);
-  assert(jaSourceHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${jaRelativePath} source migration marker missing`);
-  assert(
-    !japaneseButterflySitemap.includes(`/meta/butterfly/${redirect.duplicateId}.html`),
-    `${jaRelativePath} migration URL must not be submitted in the sitemap`,
-  );
-  assert(!englishInsectRoutes[redirect.duplicateId], `duplicate butterfly must not have an English canonical route: ${redirect.duplicateId}`);
-  if (redirect.legacyRouteName === redirect.duplicateId) {
-    const cleanRelativePath = path.join('butterfly', redirect.duplicateId, 'index.html');
-    const cleanHtml = readDistText(cleanRelativePath);
-    assert(/http-equiv=["']refresh["']/i.test(cleanHtml), `${cleanRelativePath} must refresh immediately`);
-    assert(cleanHtml.includes('name="x-redirect-kind" content="taxonomy-merge"'), `${cleanRelativePath} migration marker missing`);
-    const canonicalHtml = readDistText(path.join('meta', 'butterfly', `${redirect.canonicalId}.html`));
-    assert(!canonicalHtml.includes('成虫出現時期</dt>'), `${jaTarget} must not inherit the former record's emergence period`);
-  }
-  // The English route map intentionally contains indexable pages only. The exhaustive
-  // app-route loop above separately verifies unmapped noindex canonical profiles.
-}
-
-assert(
-  fs.existsSync(path.join(
-    DIST_DIR,
-    'en',
-    'meta',
-    'longhornbeetle',
-    'glaphyra-glaphyra-shibatai-okinawana.html',
-  )),
-  'exact deleted scientific name must restore the Glaphyra (Glaphyra) English URL',
-);
-assert(
-  !fs.existsSync(path.join(
-    DIST_DIR,
-    'en',
-    'meta',
-    'longhornbeetle',
-    'glaphyra-shibatai-okinawana-hayashi-matsuda-1976.html',
-  )),
-  'simplified source taxon must not create a replacement URL that never existed',
-);
+checkMergedIdRedirects(englishRouteMaps.insects);
 
 console.log('[smoke-dist] ok');
