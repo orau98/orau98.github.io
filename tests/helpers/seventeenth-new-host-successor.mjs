@@ -1,11 +1,13 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {projectHHBPriorRaw,projectHHBPriorRows} from './eighteenth-hhb-successor.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const bytes=fs.readFileSync(new URL('../../data/source_audits/seventeenth-source-new-hosts-2026-12-26.json',import.meta.url));
 assert.equal(sha(bytes),'34dba17eff3a64aa7d9c8f7fd63e6aea7149bed206c1950f2f4508e713276b7a');
 export const newHosts=JSON.parse(bytes);
 export function projectNewHostPriorRaw(input,table,{strict=false}={}){
+ input=projectHHBPriorRaw(input,table);
  const f=newHosts.tables[table];if(!f)return input;
  const hash=sha(input);
  if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact new-host successor');return input;}
@@ -17,6 +19,7 @@ export function projectNewHostPriorRaw(input,table,{strict=false}={}){
  return Buffer.isBuffer(input)?Buffer.from(old):old;
 }
 export function projectNewHostPriorRows(input,table){
+ input=projectHHBPriorRows(input,table);
  const f=newHosts.tables[table];if(!f||input.length!==f.after_count)return input;
  const m=new Map(input.map(r=>[r.record_id,r]));
  if(!f.rows.every(r=>JSON.stringify(m.get(r.id))===JSON.stringify(r.after)))return input;

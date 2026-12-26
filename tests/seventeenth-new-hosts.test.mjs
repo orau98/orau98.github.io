@@ -5,6 +5,7 @@ import Papa from 'papaparse';
 import {createHash} from 'node:crypto';
 import {getReferenceMeta,getSourceLink} from '../src/utils/sourceLinks.js';
 import {getBibliographyEntry} from '../src/utils/bibliography.js';
+import {projectHHBPriorRaw} from './helpers/eighteenth-hhb-successor.mjs';
 import {newHosts,projectNewHostPriorRaw,projectNewHostPriorRows,projectNewHostPriorBib} from './helpers/seventeenth-new-host-successor.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
@@ -12,7 +13,7 @@ const rows=raw=>{const p=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyL
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('five source-qualified additions and one emergence note preserve every prior raw record',()=>{
  for(const [table,f] of Object.entries(newHosts.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const current=read('normalized_data/'+table+'.csv');assert.deepEqual(current,read('public/'+table+'.csv'));const raw=projectHHBPriorRaw(current,table);assert.equal(sha(raw),f.after_sha256);
   const prev=rows(projectNewHostPriorRaw(raw,table,{strict:true})),curr=rows(raw);
   assert.equal(prev.length,f.before_count);assert.equal(curr.length,f.after_count);assert.deepEqual(projectNewHostPriorRows(curr,table),prev);
   const fixes=new Map(f.rows.filter(c=>c.before).map(c=>[c.id,c]));

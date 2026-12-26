@@ -21,6 +21,8 @@ const CANONICAL_MERGE_PATH = path.join(
   'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
 );
 const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04/decisions.json');
+const EXACT_HHB_SUCCESSOR_PATH = path.join(ROOT, 'data/source_audits/eighteenth-hhb-roles-archive-2026-12-26.json');
+const EXACT_HHB_SUCCESSOR_SHA256 = '56a218942cb7a0841c784334dad3fa46972fed17d6a189ebf937d98a4035e4b4';
 const PATHS = {
   hostplants: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
   general_notes: path.join(DATA_ROOT, 'normalized_data/general_notes.csv'),
@@ -176,6 +178,16 @@ function readDownstreamCanonicalRows(actionGroups) {
       throw new Error(`${id}: host-name decision does not match the handbook migration`);
     }
     downstreamAfterByRecord.set(id, { ...preceding, ...after });
+  }
+  const successorBytes = fs.readFileSync(EXACT_HHB_SUCCESSOR_PATH);
+  if (sha256(successorBytes) !== EXACT_HHB_SUCCESSOR_SHA256) throw new Error('Exact HHB successor ledger SHA-256 mismatch');
+  const successor = JSON.parse(successorBytes);
+  const expected = successor.changes.filter(({ id }) => hostActions.has(id));
+  if (expected.length !== 11) throw new Error('Exact HHB successor overlap mismatch');
+  for (const { id, before, after } of expected) {
+    const preceding = downstreamAfterByRecord.get(id) ?? hostActions.get(id);
+    if (!equal(preceding, before) || !after || after.record_id !== id) throw new Error(`${id}: exact HHB successor does not match handbook migration`);
+    downstreamAfterByRecord.set(id, after);
   }
   return downstreamAfterByRecord;
 }
@@ -335,7 +347,7 @@ if (!pending.length) {
     state: hasDownstreamRows ? 'applied_downstream' : 'applied',
     changed: 0,
     ...(hasDownstreamRows ? {
-      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH]
+      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH]
         .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),
