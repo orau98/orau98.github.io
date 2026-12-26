@@ -43,6 +43,9 @@ export const PAGES = [
   { name: '発生時期の記録と出典（ウスバフユシャク）', path: `/moth/${E('ウスバフユシャク')}/`, waitFor: '発生時期', seasonSources: true },
   { name: '年をまたぐ発生時期（チャマダラキリガ）', path: `/moth/${E('チャマダラキリガ')}/`, waitFor: '発生時期', seasonMonths: [11, 12, 1, 2, 3], seasonText: /11月頃に羽化し、翌年3月頃まで見られる/ },
   { name: '越冬前後の離れた出現期（アオアツバ）', path: `/moth/${E('アオアツバ')}/`, waitFor: '発生時期', seasonText: /翌春にも得られる/, seasonMonths: [10], fuzzyMonths: [3, 4, 5], ecologyText: /成虫で越冬する/ },
+  { name: '分布記録（クロホソマイコガ）', path: `/moth/${E('クロホソマイコガ')}/`, waitFor: '四国初記録', distributionRecords: [['2023年7月15日', 'p. 65', '04_%E5%A4%96%E6%9D%91_2026.pdf#page=3']] },
+  { name: '分布記録（スギタニマドガ）', path: `/moth/${E('スギタニマドガ')}/`, waitFor: '杉谷岩彦', distributionRecords: [['2001年7月16日', 'p. 201', '0612_Moth.pdf#page=7'], ['京都で杉谷岩彦', 'p. 959–961', 'page=14']] },
+  { name: 'Distribution records (English)', path: `/en/moth/${E('クロホソマイコガ')}/`, waitFor: 'Distribution records', distributionRecords: [['2023年7月15日', 'p. 65', '04_%E5%A4%96%E6%9D%91_2026.pdf#page=3']] },
   { name: '植物ごとの出典（ウスイロオナガシジミ）', path: `/butterfly/${E('ウスイロオナガシジミ')}/`, waitFor: 'ウラジロガシ', plantSources: true },
   { name: '訪花の書誌（アオスジアオリンガ）', path: `/moth/${E('アオスジアオリンガ')}/`, waitFor: 'リョウブ', flowerCitation: true },
   { name: '植物の詳細（クヌギ）', path: `/plant/${E('クヌギ')}/`, waitFor: 'クヌギ', opening: 'クヌギ', seo: true, plantTaxonomy: true },
@@ -538,6 +541,27 @@ async function checkPage(browser, origin, page, viewport) {
       }
     } catch (error) {
       problems.push(`訪花の出典に著者と刊行年が表示されない: ${error.message.split('\n')[0]}`);
+    }
+  }
+
+  if (page.distributionRecords) {
+    try {
+      const panel = tab.locator('#distribution');
+      await panel.getByRole('heading', { name: page.path.startsWith('/en/') ? 'Distribution records' : '分布記録' }).waitFor({ timeout: 10000 });
+      for (const [text, expectedPage, expectedHref] of page.distributionRecords) {
+        const row = panel.locator(':scope > div > ul > li').filter({ hasText: text });
+        await row.getByRole('button', { name: page.path.startsWith('/en/') ? 'Sources (1)' : '出典 1件', exact: true }).click();
+        if (!(await row.innerText()).includes(expectedPage) || !(await row.getByRole('link').getAttribute('href'))?.includes(expectedHref)) {
+          problems.push('分布記録の出典ページまたはリンクが不一致: ' + text);
+        }
+        for (const id of ['#adult-season', '#ecology']) {
+          if (await tab.locator(id).count() && (await tab.locator(id).innerText()).includes(text)) problems.push('分布記録が別の欄に混入: ' + text);
+        }
+      }
+      await tab.reload({ waitUntil: 'domcontentloaded' });
+      await tab.locator('#distribution').getByRole('heading').waitFor({ timeout: 30000 });
+    } catch (error) {
+      problems.push('分布記録を確認できない: ' + error.message.split('\n')[0]);
     }
   }
 

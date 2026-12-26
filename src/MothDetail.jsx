@@ -308,7 +308,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   const quizFocusHref = moth && (moth.type === 'moth' || moth.type === 'butterfly')
     ? `${localizePath('/quiz', locale)}?mode=insect-to-plant&style=photo&focusInsect=${encodeURIComponent(moth.id || moth.name)}`
     : '';
-  const { showSeason, seasonRecords, ecologyNotes } = React.useMemo(
+  const { showSeason, seasonRecords, ecologyNotes, distributionNotes } = React.useMemo(
     () => buildInsectDetailNotes(moth),
     [moth]
   );
@@ -611,6 +611,26 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                   <InsectDetailNoteList notes={ecologyNotes} isEnglish={isEnglish} />
                 </div>
               </div>
+            )}
+
+            {distributionNotes.length > 0 && (
+              <section id="distribution" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden scroll-mt-28">
+                <div className="p-4 bg-orange-500/10 dark:bg-orange-500/20 border-b border-orange-200/30 dark:border-orange-700/30">
+                  <div className="flex items-center space-x-3">
+                    <div className="p-2 bg-orange-500 rounded-lg">
+                      <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 21s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z M14.5 9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z" />
+                      </svg>
+                    </div>
+                    <h2 className="text-xl font-bold text-orange-600 dark:text-orange-400">
+                      {isEnglish ? 'Distribution records' : '分布記録'}
+                    </h2>
+                  </div>
+                </div>
+                <div className="p-4">
+                  <InsectDetailNoteList notes={distributionNotes} isEnglish={isEnglish} />
+                </div>
+              </section>
             )}
 
             {/* 保全応援セクション（テストページ専用のためSPAには含めない） */}

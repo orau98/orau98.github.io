@@ -123,13 +123,17 @@ function hasEcologyInsteadOfTiming(sentence) {
     && !/(?:越冬成虫|成虫越冬).*(?:出現|見られ)|月[（(](?:新|越冬)成虫/.test(sentence);
 }
 
-function addSentence(records, sentence, source, group) {
-  const key = seasonKey(sentence);
+function noteCitation(source, group) {
   const page = cleanText(group?.page);
   const hasPageInSource = /(?:^|\s)pp?\.\s*[0-9０-９]/i.test(source);
-  const citation = source && /^[0-9０-９]/.test(page) && !/[;；]/.test(source) && !hasPageInSource
+  return source && /^[0-9０-９]/.test(page) && !/[;；]/.test(source) && !hasPageInSource
     ? `${source} p. ${page.replace(/[;；]/g, '・')}`
     : source;
+}
+
+function addSentence(records, sentence, source, group) {
+  const key = seasonKey(sentence);
+  const citation = noteCitation(source, group);
   const existing = records.get(key);
   if (existing) {
     if (!source) return;
@@ -173,7 +177,19 @@ function groupSentences(records) {
 export function buildInsectDetailNotes(insect) {
   const period = new Map();
   const ecology = new Map();
+  const distribution = new Map();
   const notes = insect?.generalNotes || [];
+  // A dated specimen/locality establishes a distribution record, not a seasonal range.
+  // Preserve the entire source statement and merge only verbatim duplicate display text.
+  for (const note of notes) {
+    if (cleanText(note.type) !== '分布') continue;
+    const content = cleanText(note.content);
+    if (!hasText(content)) continue;
+    const sources = distribution.get(content) || new Set();
+    const citation = noteCitation(cleanText(note.reference), note);
+    if (citation) sources.add(citation);
+    distribution.set(content, sources);
+  }
   const showLegacySeason = ['moth', 'butterfly', 'leafbeetle'].includes(insect?.type);
   const seasonNotes = notes.filter((note) => SEASON_TYPE.test(cleanText(note.type)));
 
@@ -252,6 +268,7 @@ export function buildInsectDetailNotes(insect) {
     showSeason: seasonRecords.length > 0 || (showLegacySeason && seasonNotes.length > 0),
     seasonRecords,
     ecologyNotes: groupSentences(ecology),
+    distributionNotes: [...distribution].map(([content, sources]) => ({ content, sources: [...sources] })),
   };
 }
 
