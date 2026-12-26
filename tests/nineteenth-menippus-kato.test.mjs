@@ -1,3 +1,4 @@
+import {projectTakizawaPriorRaw} from './helpers/twentieth-takizawa-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
@@ -13,7 +14,7 @@ const rows=raw=>{const p=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyL
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('two exact author glyph corrections and five primary-source hosts preserve all unrelated rows and prior routes',()=>{
  for(const [table,f] of Object.entries(menippus.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const current=read('normalized_data/'+table+'.csv');assert.deepEqual(current,read('public/'+table+'.csv'));const raw=projectTakizawaPriorRaw(current,table);assert.equal(sha(raw),f.after_sha256);
   const prev=rows(projectMenippusPriorRaw(raw,table,{strict:true})),curr=rows(raw),key=table==='insects'?'insect_id':'record_id';assert.equal(prev.length,f.before_count);assert.equal(curr.length,f.after_count);assert.deepEqual(projectMenippusPriorRows(curr,table),prev);
   const changes=new Map(f.rows.map(r=>[r.id,r]));assert.deepEqual(curr,[...prev.map(r=>changes.get(r[key])?.after??r),...f.rows.filter(c=>!c.before).map(c=>c.after)]);
   const m=new Map(curr.map(r=>[r[key],r]));assert.equal(m.size,curr.length);

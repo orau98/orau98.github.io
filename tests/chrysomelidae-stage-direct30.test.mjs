@@ -1,3 +1,4 @@
+import {projectTakizawaPriorRows} from './helpers/twentieth-takizawa-successor.mjs';
 import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -31,7 +32,7 @@ test('30 original chrysomelid stage corrections are exact, retain relationships 
  assert.equal(createHash('sha256').update(fixtureBytes).digest('hex'),'d3f89b323f2ecc3b436bd55295139c2607abffe605a2af6303b8bd366c66f17f');
  assert.equal(byId.size,30);assert.equal(fixture.changes.length,30);
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
- const rows=readRows('../normalized_data/hostplants.csv');
+ const rows=projectTakizawaPriorRows(readRows('../normalized_data/hostplants.csv'),'hostplants');
  verify(rows);
  for(const c of fixture.changes){assert.deepEqual(projectGuard30Predecessor(c.after),c.before);assert.throws(()=>projectGuard30Predecessor(c.before));for(const k of Object.keys(c.after).filter(k=>k!=='record_id'))assert.throws(()=>projectGuard30Predecessor({...c.after,[k]:c.after[k]+'tamper'}));}
  const ids=new Map(rows.map((r,i)=>[r.record_id,i]));

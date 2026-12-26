@@ -1,3 +1,4 @@
+import {projectTakizawaPriorRaw,projectTakizawaPriorRows} from './twentieth-takizawa-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,6 +7,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/nineteenth-menippu
 assert.equal(sha(bytes),'ec01f0107c95140273e61d32a5af49a2ca6bb57b9950484197c69108618081e3');
 export const menippus=JSON.parse(bytes);
 export function projectMenippusPriorRaw(input,table,{strict=false}={}){
+ input=projectTakizawaPriorRaw(input,table);
  const f=menippus.tables[table];if(!f)return input;
  const hash=sha(input);if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact Menippus/Kato successor');return input;}
  const lines=input.toString('utf8').match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);assert.equal(lines.length,f.after_count+1);
@@ -14,6 +16,7 @@ export function projectMenippusPriorRaw(input,table,{strict=false}={}){
  const old=lines.join('');assert.equal(sha(old),f.before_sha256);return Buffer.isBuffer(input)?Buffer.from(old):old;
 }
 export function projectMenippusPriorRows(input,table){
+ input=projectTakizawaPriorRows(input,table);
  const f=menippus.tables[table];if(!f||input.length!==f.after_count)return input;
  const key=table==='insects'?'insect_id':'record_id',m=new Map(input.map(r=>[r[key],r]));
  if(!f.rows.every(r=>JSON.stringify(m.get(r.id))===JSON.stringify(r.after)))return input;
