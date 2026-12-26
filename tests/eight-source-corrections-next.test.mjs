@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
+import {projectN8PriorRaw} from '../scripts/lib/n8NextHistory.mjs';
 import {readH8Audit,projectH8PriorRaw,projectH8PriorRows} from '../scripts/lib/h8History.mjs';
 import {normalizeHostRecord} from '../src/utils/hostRecord.js';
 import {getPlantRecordRole,buildFlowerVisitMap} from '../src/utils/flowerVisitPlants.js';
@@ -32,7 +33,7 @@ test('H8 exact eight source postimages and predecessor, no other raw change',()=
   assert.equal(getPlantRecordRole(normalizeHostRecord(r.before)),r.before_role);
   assert.equal(getPlantRecordRole(normalizeHostRecord(r.after)),r.after_role);
  }
- for(const [table,digest] of Object.entries(f.unchanged))assert.equal(sha(read('normalized_data/'+table+'.csv')),digest,table);
+ for(const [table,digest] of Object.entries(f.unchanged))assert.equal(sha(projectN8PriorRaw(read('normalized_data/'+table+'.csv'),table,{strict:true})),digest,table);
  assert.throws(()=>projectH8PriorRaw(Buffer.concat([raw,Buffer.from('\n')]),'hostplants',{strict:true}));
  assert.throws(()=>projectH8PriorRows(rows.map((r,i)=>i? r:{...r,notes:'tampered'}),'hostplants',{strict:true}));
  assert.throws(()=>projectH8PriorRows(rows.slice(1),'hostplants',{strict:true}));

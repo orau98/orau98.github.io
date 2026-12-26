@@ -1,0 +1,567 @@
+{
+  "scope": "N-only future chain; 7 new N plus 1 content-only correction; no current credit",
+  "parent": "698624bd05a296a6475a9d3be91287458525b5d9",
+  "sourceScripts": {
+    "base": "c7202558987cce4a5922ef79b177c9b0762cbf320beaf70817716ee3363d31ce",
+    "N4": "5391a30d6a93a394be11a4b9f88f654c7240fc730a87183794e06d1abe49083f"
+  },
+  "order": [
+    "N2",
+    "N20406",
+    "N2349",
+    "N4"
+  ],
+  "steps": [
+    {
+      "action": "N2",
+      "parent": "698624bd05a296a6475a9d3be91287458525b5d9",
+      "sourceLedgerSHA": "15b7f2797df6c90e07cbaaebb4b4595464790604494500e2f3c9dd9f06141c4e",
+      "scope": "future only; actual source and parent approval gate required; no strict credit",
+      "N": {
+        "before_count": 9582,
+        "after_count": 9584,
+        "before_sha256": "40715257515b3b1c1251ac8388b9a6eb660ed112a84922ff13425d62767b04f2",
+        "after_sha256": "f5aac49e0e6d00f447de0fa70ddbcdd9896a78777fc4be1aa5b0bf5627044695",
+        "before_rows_sha256": "94d86e0b52b433a21ffec645ac4ead61626729e02c9a1375b62a63facfb5ca80",
+        "after_rows_sha256": "cdf57d3d74e02d7bb27db7b655a89e055bb723e34e9ed561c3f2f4e9c153b8d2",
+        "mirrors": [
+          "normalized_data/general_notes.csv",
+          "public/general_notes.csv"
+        ],
+        "rows": [
+          {
+            "id": "note-nakatani-et-al2016-21357-sorin-vouchers",
+            "before": null,
+            "after": {
+              "record_id": "note-nakatani-et-al2016-21357-sorin-vouchers",
+              "insect_id": "species-21357",
+              "note_type": "分布",
+              "content": "中谷ほか（2016）の標本目録では、栃木県日光・田母沢の植物園で1965年5月29日にT. Tanakaが採集した標本（210100556）、大阪府平尾で1961年11月3日にM. Sorinが採集した標本（210100557）、福岡県福岡で1964年4月20日にV. D. Boschが採集した標本（210100555）が、Carolinaia (Juncomyzus) japonica (Takahashi, 1963) として記録されている。",
+              "reference": "Nakatani-et-al2016-sorin-aphid-collection",
+              "page": "76",
+              "year": "2016"
+            },
+            "afterSha": "8355b66148e6fdeb197d547c10c71be0ce1c7d1be0bb87b3965559a4e460d3f5",
+            "corrected_text": "note-nakatani-et-al2016-21357-sorin-vouchers,species-21357,分布,\"中谷ほか（2016）の標本目録では、栃木県日光・田母沢の植物園で1965年5月29日にT. Tanakaが採集した標本（210100556）、大阪府平尾で1961年11月3日にM. Sorinが採集した標本（210100557）、福岡県福岡で1964年4月20日にV. D. Boschが採集した標本（210100555）が、Carolinaia (Juncomyzus) japonica (Takahashi, 1963) として記録されている。\",Nakatani-et-al2016-sorin-aphid-collection,76,2016\r\n",
+            "after_index": 9583
+          },
+          {
+            "id": "note-hayashi2016-2626-tsukuba-voucher",
+            "before": null,
+            "after": {
+              "content": "2013年8月6日、茨城県桜川市真壁町羽鳥（筑波高原キャンプ場上部）で1♀を記録（林恵治・佐藤和明、標本は林保管）。",
+              "insect_id": "species-2626",
+              "note_type": "分布",
+              "page": "72",
+              "record_id": "note-hayashi2016-2626-tsukuba-voucher",
+              "reference": "hayashi-2016-tsukuba-moths-2",
+              "year": "2016"
+            },
+            "afterSha": "ff5a05b15e8e36da57a947662fe7efe3e1d73ac442b6ecb6a9557a0680d700ca",
+            "corrected_text": "note-hayashi2016-2626-tsukuba-voucher,species-2626,分布,2013年8月6日、茨城県桜川市真壁町羽鳥（筑波高原キャンプ場上部）で1♀を記録（林恵治・佐藤和明、標本は林保管）。,hayashi-2016-tsukuba-moths-2,72,2016\r\n",
+            "after_index": 9584
+          }
+        ]
+      },
+      "bibliography": {
+        "file": "src/utils/bibliographySupplement.js",
+        "before_sha256": "26200de0d0022a335d5b85477e5323bab0fa833c5f2aea468ded81989af06371",
+        "after_sha256": "078aab6f0ec95e922e946478021e5192ab2f01c17ed8703439010d86abdaecfa",
+        "additions": [
+          {
+            "entry": {
+              "key": "hayashi-2016-tsukuba-moths-2",
+              "type": "article",
+              "title": "茨城県筑波山のガ類（その II）",
+              "authors": [
+                "林恵治"
+              ],
+              "year": "2016",
+              "journal": "茨城県自然博物館研究報告",
+              "issue": "19",
+              "pages": "67–86",
+              "url": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf",
+              "pageLinks": {
+                "p. 72": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf#page=6"
+              }
+            },
+            "sha": "c53c5e020e79c29cab0b485c667828e4dc0740ba62d7293bb4c62c882c02871a",
+            "append_text": "  {\n    \"key\": \"hayashi-2016-tsukuba-moths-2\",\n    \"type\": \"article\",\n    \"title\": \"茨城県筑波山のガ類（その II）\",\n    \"authors\": [\n      \"林恵治\"\n    ],\n    \"year\": \"2016\",\n    \"journal\": \"茨城県自然博物館研究報告\",\n    \"issue\": \"19\",\n    \"pages\": \"67–86\",\n    \"url\": \"https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf\",\n    \"pageLinks\": {\n      \"p. 72\": \"https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf#page=6\"\n    }\n  },\n"
+          }
+        ],
+        "patches": [
+          {
+            "key": "Nakatani-et-al2016-sorin-aphid-collection",
+            "before": {
+              "key": "Nakatani-et-al2016-sorin-aphid-collection",
+              "type": "article",
+              "title": "農業環境技術研究所所蔵の宗林正人アブラムシ科（昆虫綱：カメムシ目）コレクション標本目録",
+              "authors": [
+                "中谷至伸",
+                "吉松慎一",
+                "吉武啓",
+                "宮崎昌久"
+              ],
+              "year": "2016",
+              "journal": "農業環境技術研究所報告",
+              "volume": "37",
+              "pages": "57–132",
+              "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110",
+              "pageLinks": {
+                "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69"
+              }
+            },
+            "after": {
+              "key": "Nakatani-et-al2016-sorin-aphid-collection",
+              "type": "article",
+              "title": "農業環境技術研究所所蔵の宗林正人アブラムシ科（昆虫綱：カメムシ目）コレクション標本目録",
+              "authors": [
+                "中谷至伸",
+                "吉松慎一",
+                "吉武啓",
+                "宮崎昌久"
+              ],
+              "year": "2016",
+              "journal": "農業環境技術研究所報告",
+              "volume": "37",
+              "pages": "57–132",
+              "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110",
+              "pageLinks": {
+                "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69",
+                "p. 76": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=20"
+              }
+            },
+            "beforeSha": "36334e8980b4fe74c5864441e49bc76effbc93da424175f1b19efc5ed962bb4c",
+            "afterSha": "ce352b309187396ce9cbf549d28d218e24bf18e938f30ccb9645972b7fe3892b",
+            "before_text": "  {\n    \"key\": \"Nakatani-et-al2016-sorin-aphid-collection\",\n    \"type\": \"article\",\n    \"title\": \"農業環境技術研究所所蔵の宗林正人アブラムシ科（昆虫綱：カメムシ目）コレクション標本目録\",\n    \"authors\": [\n      \"中谷至伸\",\n      \"吉松慎一\",\n      \"吉武啓\",\n      \"宮崎昌久\"\n    ],\n    \"year\": \"2016\",\n    \"journal\": \"農業環境技術研究所報告\",\n    \"volume\": \"37\",\n    \"pages\": \"57–132\",\n    \"url\": \"https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110\",\n    \"pageLinks\": {\n      \"p. 125\": \"https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69\"\n    }\n  }",
+            "after_text": "  {\n    \"key\": \"Nakatani-et-al2016-sorin-aphid-collection\",\n    \"type\": \"article\",\n    \"title\": \"農業環境技術研究所所蔵の宗林正人アブラムシ科（昆虫綱：カメムシ目）コレクション標本目録\",\n    \"authors\": [\n      \"中谷至伸\",\n      \"吉松慎一\",\n      \"吉武啓\",\n      \"宮崎昌久\"\n    ],\n    \"year\": \"2016\",\n    \"journal\": \"農業環境技術研究所報告\",\n    \"volume\": \"37\",\n    \"pages\": \"57–132\",\n    \"url\": \"https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110\",\n    \"pageLinks\": {\n      \"p. 125\": \"https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69\",\n      \"p. 76\": \"https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=20\"\n    }\n  }"
+          }
+        ]
+      },
+      "protected": {
+        "normalized_data/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "normalized_data/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+        "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+        "public/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "public/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "src/utils/bibliography.js": "a523af4777513d0e3c49c1a78382c946a7d54f4a981a05d552a488f02299a39b"
+      }
+    },
+    {
+      "action": "N20406",
+      "parent": "698624bd05a296a6475a9d3be91287458525b5d9",
+      "sourceLedgerSHA": "4f4d99dcca31fd8f5e4395dec491404fe06d2497c9a884235b5a15da83ff485b",
+      "scope": "future only; actual source and parent approval gate required; no strict credit",
+      "N": {
+        "before_count": 9584,
+        "after_count": 9584,
+        "before_sha256": "f5aac49e0e6d00f447de0fa70ddbcdd9896a78777fc4be1aa5b0bf5627044695",
+        "after_sha256": "55055013b2e6f6860956943a6bb752e563e3ae08db9c1779dd0439584027bd5f",
+        "before_rows_sha256": "cdf57d3d74e02d7bb27db7b655a89e055bb723e34e9ed561c3f2f4e9c153b8d2",
+        "after_rows_sha256": "2bb54ea8ee836ba9afcd9dca8dad50fa8db1add6ec3e3ffcb7846ba241e5989c",
+        "mirrors": [
+          "normalized_data/general_notes.csv",
+          "public/general_notes.csv"
+        ],
+        "rows": [
+          {
+            "id": "note-shirouzu-20406-20261226-ecology",
+            "before": {
+              "record_id": "note-shirouzu-20406-20261226-ecology",
+              "insect_id": "species-20406",
+              "note_type": "生態情報",
+              "content": "雄は小道の脇や林縁の葉にとまり、周囲の葉を飛び回ってから元の場所に戻る。",
+              "reference": "日本産蝶類標準図鑑",
+              "page": "298-299",
+              "year": ""
+            },
+            "after": {
+              "record_id": "note-shirouzu-20406-20261226-ecology",
+              "insect_id": "species-20406",
+              "note_type": "生態情報",
+              "content": "雄は渓間や林縁の葉上に翅を開いて静止し、ときおり飛び立って周辺の葉上を旋回し、再び元の場所に戻る。",
+              "reference": "日本産蝶類標準図鑑",
+              "page": "298-299",
+              "year": ""
+            },
+            "beforeSha": "4de90e728e6910e0ac7d7e127d6868d2255b217982a59bd5f9f3b95ab4f7dd7e",
+            "afterSha": "f252979647c6abf4c84be4412819097c726317a05c569ffeb096fd8a35868c5f",
+            "original_text": "note-shirouzu-20406-20261226-ecology,species-20406,生態情報,雄は小道の脇や林縁の葉にとまり、周囲の葉を飛び回ってから元の場所に戻る。,日本産蝶類標準図鑑,298-299,\r\n",
+            "corrected_text": "note-shirouzu-20406-20261226-ecology,species-20406,生態情報,雄は渓間や林縁の葉上に翅を開いて静止し、ときおり飛び立って周辺の葉上を旋回し、再び元の場所に戻る。,日本産蝶類標準図鑑,298-299,\r\n",
+            "after_index": 9412
+          }
+        ]
+      },
+      "bibliography": {
+        "file": "src/utils/bibliographySupplement.js",
+        "before_sha256": "078aab6f0ec95e922e946478021e5192ab2f01c17ed8703439010d86abdaecfa",
+        "after_sha256": "078aab6f0ec95e922e946478021e5192ab2f01c17ed8703439010d86abdaecfa",
+        "additions": [],
+        "patches": []
+      },
+      "protected": {
+        "normalized_data/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "normalized_data/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+        "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+        "public/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "public/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "src/utils/bibliography.js": "a523af4777513d0e3c49c1a78382c946a7d54f4a981a05d552a488f02299a39b"
+      }
+    },
+    {
+      "action": "N2349",
+      "parent": "698624bd05a296a6475a9d3be91287458525b5d9",
+      "sourceLedgerSHA": "04bb528e6a2da46d5235249cd20d3e8b6b37cc79b2340ae59ced24963d26e502",
+      "scope": "future only; actual source and parent approval gate required; no strict credit",
+      "N": {
+        "before_count": 9584,
+        "after_count": 9585,
+        "before_sha256": "55055013b2e6f6860956943a6bb752e563e3ae08db9c1779dd0439584027bd5f",
+        "after_sha256": "9815068948ae9966e2b6ff2fbd0819e61dad000a62ebeba8510ea1b5da39a3fd",
+        "before_rows_sha256": "2bb54ea8ee836ba9afcd9dca8dad50fa8db1add6ec3e3ffcb7846ba241e5989c",
+        "after_rows_sha256": "a58eb63267cb9362337bf720beff422786528f1c79217a98d854b754154702f3",
+        "mirrors": [
+          "normalized_data/general_notes.csv",
+          "public/general_notes.csv"
+        ],
+        "rows": [
+          {
+            "id": "note-suemoto2022-2349-nasushiobara-voucher",
+            "before": null,
+            "after": {
+              "record_id": "note-suemoto2022-2349-nasushiobara-voucher",
+              "insect_id": "species-2349",
+              "note_type": "分布",
+              "content": "2013年5月26日、栃木県那須塩原市横林で1♂を記録。",
+              "reference": "suemoto-2022-nasushiobara-moths-1",
+              "page": "12",
+              "year": "2022"
+            },
+            "afterSha": "f1b3faa02db70e4bb6bdd7f182260904dfd389ce9a43f2d1d4eb0585f8e37aae",
+            "corrected_text": "note-suemoto2022-2349-nasushiobara-voucher,species-2349,分布,2013年5月26日、栃木県那須塩原市横林で1♂を記録。,suemoto-2022-nasushiobara-moths-1,12,2022\r\n",
+            "after_index": 9585
+          }
+        ]
+      },
+      "bibliography": {
+        "file": "src/utils/bibliographySupplement.js",
+        "before_sha256": "078aab6f0ec95e922e946478021e5192ab2f01c17ed8703439010d86abdaecfa",
+        "after_sha256": "18801660be061652ada5880391ffc1da7f60e3cc6cc79a507a89bf23177e3b57",
+        "additions": [
+          {
+            "entry": {
+              "key": "suemoto-2022-nasushiobara-moths-1",
+              "type": "article",
+              "title": "那須塩原市の蛾類 I ―コウモリガ科～ツバメガ科―",
+              "authors": [
+                "末本一巳"
+              ],
+              "year": "2022",
+              "journal": "那須野が原博物館紀要",
+              "issue": "18",
+              "pages": "1–32",
+              "url": "https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja",
+              "pageLinks": {
+                "p. 12": "https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja#page=12"
+              }
+            },
+            "sha": "48a9c4eb9e2b2df21d0a8b0cb618b8e0bbcbc38c39722a522eec68c7df5c5dc2",
+            "append_text": "  {\n    \"key\": \"suemoto-2022-nasushiobara-moths-1\",\n    \"type\": \"article\",\n    \"title\": \"那須塩原市の蛾類 I ―コウモリガ科～ツバメガ科―\",\n    \"authors\": [\n      \"末本一巳\"\n    ],\n    \"year\": \"2022\",\n    \"journal\": \"那須野が原博物館紀要\",\n    \"issue\": \"18\",\n    \"pages\": \"1–32\",\n    \"url\": \"https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja\",\n    \"pageLinks\": {\n      \"p. 12\": \"https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja#page=12\"\n    }\n  },\n"
+          }
+        ],
+        "patches": []
+      },
+      "protected": {
+        "normalized_data/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "normalized_data/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+        "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+        "public/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "public/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "src/utils/bibliography.js": "a523af4777513d0e3c49c1a78382c946a7d54f4a981a05d552a488f02299a39b"
+      }
+    },
+    {
+      "action": "N4",
+      "parent": "698624bd05a296a6475a9d3be91287458525b5d9",
+      "sourceLedgerSHA": "24f490d2eb590a9cd4795005156adf84b007a58ab5518d5d4ea3be1a1ab71b8b",
+      "sourceDossierSHA": "596f229005c08d5948925cc352a71176935234c5b75b1540d4fcbedcb2011511",
+      "scope": "future only; independent re-pin and root approval/deployment gate; no strict credit",
+      "N": {
+        "before_count": 9585,
+        "after_count": 9589,
+        "before_sha256": "9815068948ae9966e2b6ff2fbd0819e61dad000a62ebeba8510ea1b5da39a3fd",
+        "after_sha256": "f6311a2eec8700e902689248f736dd61772902568a51b7b692c86f336462ec87",
+        "before_rows_sha256": "a58eb63267cb9362337bf720beff422786528f1c79217a98d854b754154702f3",
+        "after_rows_sha256": "ddbdf3cb6a53f7eefa3fbf2b8552333fdd06e4dde2aa0aa1a17f7c762cdd5f26",
+        "mirrors": [
+          "normalized_data/general_notes.csv",
+          "public/general_notes.csv"
+        ],
+        "rows": [
+          {
+            "id": "note-ibaraki2025-2697-collection",
+            "before": null,
+            "after": {
+              "record_id": "note-ibaraki2025-2697-collection",
+              "insect_id": "species-2697",
+              "note_type": "分布",
+              "content": "2022年7月18日、茨城県土浦市宍塚で1個体（佐藤和明）、2011年7月6日、古河市尾崎で1個体（鈴木雷太）の採集記録。",
+              "reference": "ibaraki-terrestrial-invertebrate-research-group-2025-moths",
+              "page": "19",
+              "year": "2025"
+            },
+            "after_sha": "eff7f2ba05d7732a5b13d28a64214badbd593d4a688559201f03e72262818433",
+            "owner_sha": "12dc82d7698020aea20e9cd37319c14c9063541523671a35c44f4da8be29e592",
+            "source_actual": [
+              "turn831734243view0 cover",
+              "turn831734243view1 p19 item42",
+              "turn128261595view0 p1 editorial rule"
+            ],
+            "corrected_text": "note-ibaraki2025-2697-collection,species-2697,分布,2022年7月18日、茨城県土浦市宍塚で1個体（佐藤和明）、2011年7月6日、古河市尾崎で1個体（鈴木雷太）の採集記録。,ibaraki-terrestrial-invertebrate-research-group-2025-moths,19,2025\r\n",
+            "after_index": 9586
+          },
+          {
+            "id": "note-ibaraki2025-2698-collection",
+            "before": null,
+            "after": {
+              "record_id": "note-ibaraki2025-2698-collection",
+              "insect_id": "species-2698",
+              "note_type": "分布",
+              "content": "2019年9月8日、茨城県常陸太田市里川町里美牧場で1個体、2014年6月13日、取手市小文間で1個体の採集記録（いずれも林恵治）。",
+              "reference": "ibaraki-terrestrial-invertebrate-research-group-2025-moths",
+              "page": "19",
+              "year": "2025"
+            },
+            "after_sha": "2a715e08b15436a83af1951ff9dad19c878e6372453ff3a31bfe4f79183b0cf6",
+            "owner_sha": "fb0f3221d48b207dd09f3ffbe528d536a107463c3b419edbef589a5476c7cccb",
+            "source_actual": [
+              "turn831734243view1 p19 item43",
+              "turn128261595view0 p1 editorial rule"
+            ],
+            "corrected_text": "note-ibaraki2025-2698-collection,species-2698,分布,2019年9月8日、茨城県常陸太田市里川町里美牧場で1個体、2014年6月13日、取手市小文間で1個体の採集記録（いずれも林恵治）。,ibaraki-terrestrial-invertebrate-research-group-2025-moths,19,2025\r\n",
+            "after_index": 9587
+          },
+          {
+            "id": "note-nasu2012-2901-bird-nest-emergence",
+            "before": null,
+            "after": {
+              "record_id": "note-nasu2012-2901-bird-nest-emergence",
+              "insect_id": "species-2901",
+              "note_type": "生態情報",
+              "content": "2009年7月18日に大阪府箕面市のヤマガラの巣箱から回収した巣内堆積物から、同年8月20日に1個体が羽化した。食性は不明で、枯れた蘚苔類を摂食した可能性が指摘されている。",
+              "reference": "nasu-et-al-2012-insectivorous-bird-nest-moths",
+              "page": "89, 91–92",
+              "year": "2012"
+            },
+            "after_sha": "4b65ba53ee9afa37ee49a6a64889f0d09479895f4edefb8ff8c66f3661b07520",
+            "owner_sha": "83d6a6011f875d7cd6b6e49803fa45ce111932578faa04e8beb998a99a24cff9",
+            "source_actual": [
+              "turn899748746view0 p89 Table1 (nest detritus collected 18 Jul 2009, Minoh Osaka, Parus varius nest box, 1 specimen)",
+              "turn178056014view1 p91 one emergence Aug20",
+              "turn178056014view2 p92 diet explicitly unknown"
+            ],
+            "corrected_text": "note-nasu2012-2901-bird-nest-emergence,species-2901,生態情報,2009年7月18日に大阪府箕面市のヤマガラの巣箱から回収した巣内堆積物から、同年8月20日に1個体が羽化した。食性は不明で、枯れた蘚苔類を摂食した可能性が指摘されている。,nasu-et-al-2012-insectivorous-bird-nest-moths,\"89, 91–92\",2012\r\n",
+            "after_index": 9588
+          },
+          {
+            "id": "note-saito2024-2541-ecological-garden-photo",
+            "before": null,
+            "after": {
+              "record_id": "note-saito2024-2541-ecological-garden-photo",
+              "insect_id": "species-2541",
+              "note_type": "分布",
+              "content": "千葉市中央区青葉町の生態園（中央博物館敷地内を含む）で2022年5月8日に撮影記録がある（撮影：斉藤明子、同定：斉藤修。原資料の表記はAS、[OS]、撮影）。",
+              "reference": "saito-et-al-2024-chiba-ecological-garden-insects",
+              "page": "53, 62, 98",
+              "year": "2024"
+            },
+            "after_sha": "1903e08342531a06fad14a6907ae859b5d26ae6ab03d515a95547473e130f3f5",
+            "owner_sha": "6bd710d66e1d6a83fcf29ce3622a5d58f021a64aecdefc76698c9da5a0296a8f",
+            "source_actual": [
+              "turn716853594view0 p98 exact photo record 20220508, AS,[OS],撮影",
+              "turn716853594view1 p51 title and location context"
+            ],
+            "corrected_text": "note-saito2024-2541-ecological-garden-photo,species-2541,分布,千葉市中央区青葉町の生態園（中央博物館敷地内を含む）で2022年5月8日に撮影記録がある（撮影：斉藤明子、同定：斉藤修。原資料の表記はAS、[OS]、撮影）。,saito-et-al-2024-chiba-ecological-garden-insects,\"53, 62, 98\",2024\r\n",
+            "after_index": 9589
+          }
+        ]
+      },
+      "bibliography": {
+        "file": "src/utils/bibliographySupplement.js",
+        "before_sha256": "18801660be061652ada5880391ffc1da7f60e3cc6cc79a507a89bf23177e3b57",
+        "after_sha256": "d47614c5143e4d4c9c8fd5e6285dd8645416d61160396bb4c1bbe7181961c48f",
+        "patches": [
+          {
+            "key": "saito-et-al-2024-chiba-ecological-garden-insects",
+            "before": {
+              "key": "saito-et-al-2024-chiba-ecological-garden-insects",
+              "type": "article",
+              "title": "生態園の昆虫—2020〜2023年の記録—",
+              "authors": [
+                "斉藤明子",
+                "尾崎煙雄",
+                "斉藤修",
+                "伴光哲",
+                "西内李佳",
+                "鈴木勝",
+                "大島健夫",
+                "樽宗一朗"
+              ],
+              "year": "2024",
+              "journal": "千葉中央博研究報告特別号",
+              "issue": "12",
+              "pages": "51–109",
+              "url": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf",
+              "pageLinks": {
+                "p. 51": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9",
+                "p. 62": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20",
+                "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54"
+              }
+            },
+            "after": {
+              "key": "saito-et-al-2024-chiba-ecological-garden-insects",
+              "type": "article",
+              "title": "生態園の昆虫—2020〜2023年の記録—",
+              "authors": [
+                "斉藤明子",
+                "尾崎煙雄",
+                "斉藤修",
+                "伴光哲",
+                "西内李佳",
+                "鈴木勝",
+                "大島健夫",
+                "樽宗一朗"
+              ],
+              "year": "2024",
+              "journal": "千葉中央博研究報告特別号",
+              "issue": "12",
+              "pages": "51–109",
+              "url": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf",
+              "pageLinks": {
+                "p. 51": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9",
+                "p. 62": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20",
+                "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54",
+                "p. 53": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=11",
+                "p. 98": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56",
+                "p. 53, 62, 98": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56"
+              }
+            },
+            "beforeSha": "0a54492ab2810277d49e5105e6fb0cb2c6e02a139e5a2180207b92bda1d55169",
+            "afterSha": "ab90bd88d8ec650f6d668f952dc6805ce5bfa667308870dacd2bac9aa6c644e3",
+            "before_text": "  {\n    \"key\": \"saito-et-al-2024-chiba-ecological-garden-insects\",\n    \"type\": \"article\",\n    \"title\": \"生態園の昆虫—2020〜2023年の記録—\",\n    \"authors\": [\n      \"斉藤明子\",\n      \"尾崎煙雄\",\n      \"斉藤修\",\n      \"伴光哲\",\n      \"西内李佳\",\n      \"鈴木勝\",\n      \"大島健夫\",\n      \"樽宗一朗\"\n    ],\n    \"year\": \"2024\",\n    \"journal\": \"千葉中央博研究報告特別号\",\n    \"issue\": \"12\",\n    \"pages\": \"51–109\",\n    \"url\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf\",\n    \"pageLinks\": {\n      \"p. 51\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9\",\n      \"p. 62\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20\",\n      \"p. 96\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54\"\n    }\n  }",
+            "after_text": "  {\n    \"key\": \"saito-et-al-2024-chiba-ecological-garden-insects\",\n    \"type\": \"article\",\n    \"title\": \"生態園の昆虫—2020〜2023年の記録—\",\n    \"authors\": [\n      \"斉藤明子\",\n      \"尾崎煙雄\",\n      \"斉藤修\",\n      \"伴光哲\",\n      \"西内李佳\",\n      \"鈴木勝\",\n      \"大島健夫\",\n      \"樽宗一朗\"\n    ],\n    \"year\": \"2024\",\n    \"journal\": \"千葉中央博研究報告特別号\",\n    \"issue\": \"12\",\n    \"pages\": \"51–109\",\n    \"url\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf\",\n    \"pageLinks\": {\n      \"p. 51\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9\",\n      \"p. 62\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20\",\n      \"p. 96\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54\",\n      \"p. 53\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=11\",\n      \"p. 98\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56\",\n      \"p. 53, 62, 98\": \"https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56\"\n    }\n  }"
+          }
+        ],
+        "additions": [
+          {
+            "entry": {
+              "key": "ibaraki-terrestrial-invertebrate-research-group-2025-moths",
+              "type": "report",
+              "title": "茨城県産昆虫目録—採集データを含む詳細版（VI）チョウ目 ガ類（鱗翅目 蛾類）",
+              "editors": [
+                "茨城陸生無脊椎動物研究会"
+              ],
+              "year": "2025",
+              "publisher": "ミュージアムパーク茨城県自然博物館",
+              "url": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf",
+              "pageLinks": {
+                "p. 19": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf#page=25"
+              }
+            },
+            "sha": "c438a575aadbd6241c29b6698367cfa89ffff4abd44b5aa83cf9dd4141172ac8",
+            "append_text": "  {\n    \"key\": \"ibaraki-terrestrial-invertebrate-research-group-2025-moths\",\n    \"type\": \"report\",\n    \"title\": \"茨城県産昆虫目録—採集データを含む詳細版（VI）チョウ目 ガ類（鱗翅目 蛾類）\",\n    \"editors\": [\n      \"茨城陸生無脊椎動物研究会\"\n    ],\n    \"year\": \"2025\",\n    \"publisher\": \"ミュージアムパーク茨城県自然博物館\",\n    \"url\": \"https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf\",\n    \"pageLinks\": {\n      \"p. 19\": \"https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf#page=25\"\n    }\n  },\n"
+          },
+          {
+            "entry": {
+              "key": "nasu-et-al-2012-insectivorous-bird-nest-moths",
+              "type": "article",
+              "title": "昆虫食性鳥類4種の巣に発生する鱗翅類",
+              "authors": [
+                "那須義次",
+                "村濱史郎",
+                "松室裕之",
+                "上田恵介",
+                "広渡俊哉"
+              ],
+              "year": "2012",
+              "journal": "蝶と蛾",
+              "volume": "63",
+              "issue": "2",
+              "pages": "87–93",
+              "doi": "10.18984/lepid.63.2_87",
+              "url": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en",
+              "pageLinks": {
+                "p. 89": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3",
+                "p. 91": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
+                "p. 92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=6",
+                "p. 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
+                "p. 89, 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3"
+              }
+            },
+            "sha": "df5b8c7dc94e22710201d8da5b61a27dc8b7d63181210f9835634e9089db7eb5",
+            "append_text": "  {\n    \"key\": \"nasu-et-al-2012-insectivorous-bird-nest-moths\",\n    \"type\": \"article\",\n    \"title\": \"昆虫食性鳥類4種の巣に発生する鱗翅類\",\n    \"authors\": [\n      \"那須義次\",\n      \"村濱史郎\",\n      \"松室裕之\",\n      \"上田恵介\",\n      \"広渡俊哉\"\n    ],\n    \"year\": \"2012\",\n    \"journal\": \"蝶と蛾\",\n    \"volume\": \"63\",\n    \"issue\": \"2\",\n    \"pages\": \"87–93\",\n    \"doi\": \"10.18984/lepid.63.2_87\",\n    \"url\": \"https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en\",\n    \"pageLinks\": {\n      \"p. 89\": \"https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3\",\n      \"p. 91\": \"https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5\",\n      \"p. 92\": \"https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=6\",\n      \"p. 91–92\": \"https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5\",\n      \"p. 89, 91–92\": \"https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3\"\n    }\n  },\n"
+          }
+        ]
+      },
+      "protectedH2698": {
+        "hostplant-teramoto1990-2698-kunugi": "52ab46e47b427129ce0af33fcd77f8f7503aa0151e6744d9d330740e7868c162",
+        "hostplant-teramoto1990-2698-abemaki": "154371b003e8307481fa8b79e23e6687eb5c4c5652f0122ee36f303d7f7531fa"
+      },
+      "protected": {
+        "normalized_data/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "normalized_data/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+        "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+        "public/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+        "public/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+        "src/utils/bibliography.js": "a523af4777513d0e3c49c1a78382c946a7d54f4a981a05d552a488f02299a39b"
+      }
+    }
+  ],
+  "before": {
+    "N": "40715257515b3b1c1251ac8388b9a6eb660ed112a84922ff13425d62767b04f2",
+    "B": "26200de0d0022a335d5b85477e5323bab0fa833c5f2aea468ded81989af06371",
+    "count": 9582,
+    "rowDigest": "94d86e0b52b433a21ffec645ac4ead61626729e02c9a1375b62a63facfb5ca80"
+  },
+  "after": {
+    "N": "f6311a2eec8700e902689248f736dd61772902568a51b7b692c86f336462ec87",
+    "B": "d47614c5143e4d4c9c8fd5e6285dd8645416d61160396bb4c1bbe7181961c48f",
+    "count": 9589,
+    "rowDigest": "ddbdf3cb6a53f7eefa3fbf2b8552333fdd06e4dde2aa0aa1a17f7c762cdd5f26"
+  },
+  "added": 7,
+  "replaced": 1,
+  "protected": {
+    "normalized_data/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+    "normalized_data/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+    "public/insects.csv": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+    "public/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+    "src/utils/bibliography.js": "a523af4777513d0e3c49c1a78382c946a7d54f4a981a05d552a488f02299a39b"
+  },
+  "inversePass": [
+    "N4",
+    "N2349",
+    "N20406",
+    "N2"
+  ],
+  "tamperPass": [
+    "N2:Nextra",
+    "N2:Bextra",
+    "N2:Nrow",
+    "N20406:Nextra",
+    "N20406:Bextra",
+    "N20406:Nrow",
+    "N2349:Nextra",
+    "N2349:Bextra",
+    "N2349:Nrow",
+    "N4:Nextra",
+    "N4:Bextra",
+    "N4:Nrow"
+  ]
+}

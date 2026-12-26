@@ -6637,7 +6637,10 @@ export const additionalBibliography = [
     "pageLinks": {
       "p. 51": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9",
       "p. 62": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20",
-      "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54"
+      "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54",
+      "p. 53": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=11",
+      "p. 98": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56",
+      "p. 53, 62, 98": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56"
     }
   },
   {
@@ -6771,7 +6774,8 @@ export const additionalBibliography = [
     "pages": "57–132",
     "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110",
     "pageLinks": {
-      "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69"
+      "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69",
+      "p. 76": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=20"
     }
   },
   {
@@ -7505,6 +7509,78 @@ export const additionalBibliography = [
     "url": "https://jppa.or.jp/archive/pdf/64_03_01.pdf",
     "pageLinks": {
       "p. 140": "https://jppa.or.jp/archive/pdf/64_03_01.pdf#page=2"
+    }
+  },
+  {
+    "key": "hayashi-2016-tsukuba-moths-2",
+    "type": "article",
+    "title": "茨城県筑波山のガ類（その II）",
+    "authors": [
+      "林恵治"
+    ],
+    "year": "2016",
+    "journal": "茨城県自然博物館研究報告",
+    "issue": "19",
+    "pages": "67–86",
+    "url": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf",
+    "pageLinks": {
+      "p. 72": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf#page=6"
+    }
+  },
+  {
+    "key": "suemoto-2022-nasushiobara-moths-1",
+    "type": "article",
+    "title": "那須塩原市の蛾類 I ―コウモリガ科～ツバメガ科―",
+    "authors": [
+      "末本一巳"
+    ],
+    "year": "2022",
+    "journal": "那須野が原博物館紀要",
+    "issue": "18",
+    "pages": "1–32",
+    "url": "https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja",
+    "pageLinks": {
+      "p. 12": "https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja#page=12"
+    }
+  },
+  {
+    "key": "ibaraki-terrestrial-invertebrate-research-group-2025-moths",
+    "type": "report",
+    "title": "茨城県産昆虫目録—採集データを含む詳細版（VI）チョウ目 ガ類（鱗翅目 蛾類）",
+    "editors": [
+      "茨城陸生無脊椎動物研究会"
+    ],
+    "year": "2025",
+    "publisher": "ミュージアムパーク茨城県自然博物館",
+    "url": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf",
+    "pageLinks": {
+      "p. 19": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf#page=25"
+    }
+  },
+  {
+    "key": "nasu-et-al-2012-insectivorous-bird-nest-moths",
+    "type": "article",
+    "title": "昆虫食性鳥類4種の巣に発生する鱗翅類",
+    "authors": [
+      "那須義次",
+      "村濱史郎",
+      "松室裕之",
+      "上田恵介",
+      "広渡俊哉"
+    ],
+    "year": "2012",
+    "journal": "蝶と蛾",
+    "volume": "63",
+    "issue": "2",
+    "pages": "87–93",
+    "doi": "10.18984/lepid.63.2_87",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en",
+    "pageLinks": {
+      "p. 89": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3",
+      "p. 91": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
+      "p. 92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=6",
+      "p. 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
+      "p. 89, 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3"
     }
   },
 ];

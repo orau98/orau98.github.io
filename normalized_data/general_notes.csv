@@ -9410,7 +9410,7 @@ note-shirouzu-20388-20261226-ecology,species-20388,生態情報,図鑑は国内�
 note-shirouzu-20397-20261226-period,species-20397,出現時期,沖縄島と八重山諸島では年間を通じて記録がある。,日本産蝶類標準図鑑,288,
 note-shirouzu-20397-20261226-ecology,species-20397,生態情報,開けた場所や林縁、林内の道沿いなどで見られ、センダングサ類の花をよく訪れる。,日本産蝶類標準図鑑,288,
 note-shirouzu-20399-20261226-ecology,species-20399,生態情報,八重山諸島では羽化直後とみられる個体が採集されており、現地で繁殖している可能性がある。,日本産蝶類標準図鑑,289,
-note-shirouzu-20406-20261226-ecology,species-20406,生態情報,雄は小道の脇や林縁の葉にとまり、周囲の葉を飛び回ってから元の場所に戻る。,日本産蝶類標準図鑑,298-299,
+note-shirouzu-20406-20261226-ecology,species-20406,生態情報,雄は渓間や林縁の葉上に翅を開いて静止し、ときおり飛び立って周辺の葉上を旋回し、再び元の場所に戻る。,日本産蝶類標準図鑑,298-299,
 note-shirouzu-20419-20261226-ecology,species-20419,生態情報,林床の草の上を素早く飛び、花にも集まる。,日本産蝶類標準図鑑,312,
 note-kanagawa-2022-20201,species-20201,出現時期,神奈川県で成虫を見つけやすい時期は3〜11月。,かながわ生きもの調査ガイドブック,12,2022
 note-text-0050-20261226-period,species-0050,出現時期,年3化ほどで、6月、8月、9月に羽化する。,日本産蛾類標準図鑑3,80,
@@ -9581,3 +9581,10 @@ note-inoue1984-2620-ryukyu-vouchers,species-2620,分布,未同定の Tirathaba s
 note-saito2017-0310-chiba-first,species-0310,分布,"東京大学千葉演習林の折木沢小屋ノ沢で2013年9月4日に1♀を記録（原報の採集者・方法表記：OS, LT）。原報はGen. sp. of Nakamura, 1977（キノコヒモミノガ）として千葉県初記録とした。",saito-et-al-2017-chiba-forest-insects,186,2017
 note-jinbo2026-0312-imperial-palace-cases,species-0312,分布,皇居の吹上御苑観瀑亭で2024年4月30日にミノ6個、下道灌濠で2025年7月30日にミノ8個を記録。原報はCeratosticha sp.（オオヒロズミノガ）として一連の皇居調査での新記録とした。,jinbo-et-al-2026-imperial-palace-moths,172,2026
 note-tabata2010-3185-larval-association,species-3185,生態情報,田端（2010）は、ツワブキ（Farfugium japonicum）からアワノメイガ類の幼虫が得られ、雄の中脚と腹板の形態差からツワブキノメイガ Ostrinia sp. として区別されるようになったと述べている。原報のこの記述では摂食観察、利用部位、採集日及び産地は明記されていない。,tabata-2010-ostrinia-pheromones,140,2010
+note-nakatani-et-al2016-21357-sorin-vouchers,species-21357,分布,"中谷ほか（2016）の標本目録では、栃木県日光・田母沢の植物園で1965年5月29日にT. Tanakaが採集した標本（210100556）、大阪府平尾で1961年11月3日にM. Sorinが採集した標本（210100557）、福岡県福岡で1964年4月20日にV. D. Boschが採集した標本（210100555）が、Carolinaia (Juncomyzus) japonica (Takahashi, 1963) として記録されている。",Nakatani-et-al2016-sorin-aphid-collection,76,2016
+note-hayashi2016-2626-tsukuba-voucher,species-2626,分布,2013年8月6日、茨城県桜川市真壁町羽鳥（筑波高原キャンプ場上部）で1♀を記録（林恵治・佐藤和明、標本は林保管）。,hayashi-2016-tsukuba-moths-2,72,2016
+note-suemoto2022-2349-nasushiobara-voucher,species-2349,分布,2013年5月26日、栃木県那須塩原市横林で1♂を記録。,suemoto-2022-nasushiobara-moths-1,12,2022
+note-ibaraki2025-2697-collection,species-2697,分布,2022年7月18日、茨城県土浦市宍塚で1個体（佐藤和明）、2011年7月6日、古河市尾崎で1個体（鈴木雷太）の採集記録。,ibaraki-terrestrial-invertebrate-research-group-2025-moths,19,2025
+note-ibaraki2025-2698-collection,species-2698,分布,2019年9月8日、茨城県常陸太田市里川町里美牧場で1個体、2014年6月13日、取手市小文間で1個体の採集記録（いずれも林恵治）。,ibaraki-terrestrial-invertebrate-research-group-2025-moths,19,2025
+note-nasu2012-2901-bird-nest-emergence,species-2901,生態情報,2009年7月18日に大阪府箕面市のヤマガラの巣箱から回収した巣内堆積物から、同年8月20日に1個体が羽化した。食性は不明で、枯れた蘚苔類を摂食した可能性が指摘されている。,nasu-et-al-2012-insectivorous-bird-nest-moths,"89, 91–92",2012
+note-saito2024-2541-ecological-garden-photo,species-2541,分布,千葉市中央区青葉町の生態園（中央博物館敷地内を含む）で2022年5月8日に撮影記録がある（撮影：斉藤明子、同定：斉藤修。原資料の表記はAS、[OS]、撮影）。,saito-et-al-2024-chiba-ecological-garden-insects,"53, 62, 98",2024
