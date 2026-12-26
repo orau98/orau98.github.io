@@ -354,8 +354,18 @@ async function checkPage(browser, origin, page, viewport) {
           await gallery.locator('img').first().getAttribute('src') === front) problems.push('葉裏の写真に切り替わらない');
       await source.click();
       await summary.getByText(/日本産蛾類標準図鑑\s*1/).first().waitFor({ timeout: 3000 });
-      await traits.locator('summary').click();
-      await traits.getByText(/日本の野生植物.*562/).waitFor({ timeout: 3000 });
+      const distribution = traits.locator('dd').filter({ hasText: '宮城県・新潟県以南' });
+      const citation = traits.getByRole('button', { name: '出典 1件', exact: true });
+      await distribution.waitFor({ timeout: 3000 });
+      if ((await traits.locator('dt').allTextContents()).join() !== '分布' ||
+          await traits.locator('dl button').count() || await citation.getAttribute('aria-expanded') !== 'false') {
+        problems.push('アカガシの分布と出典が独立していない');
+      }
+      await citation.click();
+      const book = traits.getByRole('listitem').filter({ hasText: /日本の野生植物.*562/ });
+      await book.waitFor({ timeout: 3000 });
+      await citation.click();
+      if (await book.isVisible() || !await distribution.isVisible()) problems.push('出典だけを閉じられない');
       await summary.getByRole('link', { name: '昆虫一覧へ' }).click();
       await tab.waitForURL(origin + page.path + '#related-insects', { timeout: 3000 });
     } catch (error) {

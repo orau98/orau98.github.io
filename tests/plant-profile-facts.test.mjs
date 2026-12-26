@@ -1,15 +1,25 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { renderPlantProfileSections } from '../scripts/lib/meta/ja/plantProfile.mjs';
 import { buildAdditionalPlantProfileEntries, buildPlantProfileFacts } from '../src/utils/plantProfileFacts.js';
 
 const read = (facts) => facts.map(({ label, value }) => `${label}: ${value}`);
 
 test('プロフィールに記載のある項目だけを、決まった順と表示言語の見出しで並べる', () => {
-  const profile = { distinguishingFeatures: '葉裏が緑色', habitat: ' ', flowerPeriod: '4 ー 5月', habit: '落葉高木', height: '', source: '日本の野生植物' };
-  assert.deepEqual(buildPlantProfileFacts(profile, false).map((fact) => fact.key), ['habit', 'flowerPeriod', 'distinguishingFeatures']);
-  assert.deepEqual(read(buildPlantProfileFacts(profile, false)), ['生活型: 落葉高木', '花期: 4～5月', '類似種との見分け方: 葉裏が緑色']);
-  assert.deepEqual(read(buildPlantProfileFacts(profile, true)), ['Habit: 落葉高木', 'Flowering: 4～5月', 'Identification: 葉裏が緑色']);
+  const profile = { distinguishingFeatures: '葉裏が緑色', habitat: ' ', flowerPeriod: '4 ー 5月', habit: '落葉高木', height: '15 m', distribution: '本州', source: '日本の野生植物' };
+  assert.deepEqual(buildPlantProfileFacts(profile, false).map((fact) => fact.key), ['distribution', 'flowerPeriod', 'distinguishingFeatures']);
+  assert.deepEqual(read(buildPlantProfileFacts(profile, false)), ['分布: 本州', '花期: 4～5月', '類似種との見分け方: 葉裏が緑色']);
+  assert.deepEqual(read(buildPlantProfileFacts(profile, true)), ['Distribution: 本州', 'Flowering: 4～5月', 'Identification: 葉裏が緑色']);
   assert.deepEqual(buildPlantProfileFacts(null, false), []);
+});
+
+test('生活型・高さだけでは欄を作らず、静的ページでも分布の後に出典を独立して載せる', () => {
+  const profile = { habit: '常緑高木', height: '幹の高さ20 mに達する', source: '日本の野生植物 第1巻', printedPage: '562' };
+  assert.deepEqual(buildPlantProfileFacts(profile, false), []);
+  assert.equal(renderPlantProfileSections('アカガシ', { profile }), '');
+  const html = renderPlantProfileSections('アカガシ', { profile: { ...profile, distribution: '本州・四国・九州' } });
+  assert.doesNotMatch(html, /常緑高木|幹の高さ/);
+  assert.match(html, /<dt>分布<\/dt>\s*<dd>本州・四国・九州<\/dd>\s*<\/dl>\s*<p class="profile-source">.*日本の野生植物 第1巻 p\.562/);
 });
 
 test('別の名前のプロフィールは、出典上の名前・学名・科名を先頭に置き、記載がなければそう示す', () => {
@@ -29,7 +39,6 @@ test('別の名前のプロフィールは、出典上の名前・学名・科�
     'Source scientific name: Phellodendron amurense',
     'Source family: ミカン科 / Rutaceae',
     'Genus: キハダ属',
-    'Habit: 高木',
   ]);
   // 学名だけを斜体にするための印は、実際の学名があるときだけ付ける
   assert.deepEqual([japanese, english].map(({ facts }) => facts.filter((fact) => fact.isScientificName).length), [0, 1]);

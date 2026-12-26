@@ -108,6 +108,6 @@ test('植物の説明文は、昆虫の記録が無ければ植物相調査か�
   const flora = buildPlantDescriptions({ ...fields, ...relate([]), floraOnly: true });
   assert.equal(flora.description, 'サクラの植物相調査の記録。調査地・採集日または調査年と出典を掲載しています。');
   assert.equal(flora.ogDescription, flora.description);
-  const profile = buildPlantDescriptions({ ...fields, ...relate([]), profile: { habit: '落葉高木', source: '日本の野生植物' } });
-  assert.equal(profile.description, 'サクラの植物プロフィール。 サクラ（バラ科）の特徴を『日本の野生植物』に基づいて掲載。');
+  const profile = buildPlantDescriptions({ ...fields, ...relate([]), profile: { habit: '落葉高木', distribution: '本州', source: '日本の野生植物' } });
+  assert.equal(profile.description, 'サクラの植物プロフィール。 サクラ（バラ科）の分布を『日本の野生植物』に基づいて掲載。');
 });
