@@ -10,6 +10,7 @@ import { getPreviousInsectRouteNames, getReservedInsectRouteOwner } from '../src
 import { getPreviousInsectSection, INSECT_SECTION_CONFIGS, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import { collectionMetaPlantKeys, makeStaticCollectionInsectIndex } from './lib/collectionMeta.mjs';
 import { collectPlantPageNames, isValidPlantName } from './lib/dataLiteBuilders.mjs';
+import { queueStructural7Redirects } from './lib/structural7Redirects.mjs';
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 import { BASE_ORIGIN, META_DIR, PLANT_IMAGES_DIR, PUBLIC_DIR, TAXON_AUDIT_PATHS } from './lib/meta/config.mjs';
 import {
@@ -356,6 +357,7 @@ async function generateMetaPages() {
     const plantPageNames = listPlantPageNames(hostPlantsMap, allPlantImages);
     writeInsectPages({ insects, hostPlantsMap, plantPageNames, insectIdToEnSlug });
     const mergedTaxonCount = writeMergedTaxonRedirects(legacyRedirects, insects);
+    const structural7Noindex=queueStructural7Redirects({locale:'ja',canonicalById:new Map(insects.map(i=>[i.id,i])),resolveTarget:i=>buildJapaneseInsectPath(i,i.type),legacyRedirects,publicDir:PUBLIC_DIR});
     const plantRelatedInsectsMap = writePlantPages({
       plantPageNames,
       insects,
@@ -370,6 +372,7 @@ async function generateMetaPages() {
       publicDir: PUBLIC_DIR,
       lang: 'ja',
       logPrefix: '[meta]',
+      pageOptions: routePath=>({noindex:structural7Noindex.has(routePath)}),
     });
     logSummary({
       insects,

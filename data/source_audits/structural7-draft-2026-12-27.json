@@ -1,0 +1,2405 @@
+{
+  "base": "673fa9726fc9365b0248f975a606792f61522b7b",
+  "pairs": [
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-20457",
+            "family": "Gracillariidae",
+            "family_jp": "ホソガ科",
+            "subfamily": "Gracillariinae",
+            "subfamily_jp": "ホソガ亜科",
+            "tribe": "",
+            "tribe_jp": "",
+            "genus": "Caloptilia",
+            "subgenus": "",
+            "species": "ulmi",
+            "subspecies": "",
+            "author": "Kumata",
+            "year": "1982",
+            "japanese_name": "ハルニレハマキホソガ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Caloptilia ulmi Kumata, 1982",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "cb0976ef83177e703f50e523e9f23cb2beef992c67e91a1be93fd4389ad19be5",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-0412",
+            "family": "Gracillariidae",
+            "family_jp": "ホソガ科",
+            "subfamily": "Gracillariinae",
+            "subfamily_jp": "ホソガ亜科",
+            "tribe": "",
+            "tribe_jp": "",
+            "genus": "Caloptilia",
+            "subgenus": "Caloptilia",
+            "species": "ulmi",
+            "subspecies": "",
+            "author": "Kumata",
+            "year": "1982",
+            "japanese_name": "ニレハマキホソガ",
+            "old_japanese_name": "",
+            "alternative_name": "ハルニレハマキホソガ",
+            "other_names": "",
+            "scientific_name": "Caloptilia ulmi Kumata, 1982",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "ab04ffd34649f97734eb981881e6f5f30ce29046e8d298292c522ef1a5620e6c",
+          "H": [
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0121",
+              "insect_id": "species-0412",
+              "plant_name": "ケヤキ",
+              "plant_family": "ニレ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            },
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0122",
+              "insect_id": "species-0412",
+              "plant_name": "ハルニレ",
+              "plant_family": "ニレ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            }
+          ],
+          "N": []
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-0412",
+            "family": "Gracillariidae",
+            "family_jp": "ホソガ科",
+            "subfamily": "Gracillariinae",
+            "subfamily_jp": "ホソガ亜科",
+            "tribe": "",
+            "tribe_jp": "",
+            "genus": "Caloptilia",
+            "subgenus": "Caloptilia",
+            "species": "ulmi",
+            "subspecies": "",
+            "author": "Kumata",
+            "year": "1982",
+            "japanese_name": "ニレハマキホソガ",
+            "old_japanese_name": "",
+            "alternative_name": "ハルニレハマキホソガ",
+            "other_names": "",
+            "scientific_name": "Caloptilia ulmi Kumata, 1982",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "ab04ffd34649f97734eb981881e6f5f30ce29046e8d298292c522ef1a5620e6c",
+          "H": [
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0121",
+              "insect_id": "species-0412",
+              "plant_name": "ケヤキ",
+              "plant_family": "ニレ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            },
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0122",
+              "insect_id": "species-0412",
+              "plant_name": "ハルニレ",
+              "plant_family": "ニレ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            }
+          ],
+          "N": []
+        },
+        "strictBefore": true
+      },
+      "sourceIdentity": "exact nominal duplicate, original Kumata1982 p74–76, p132, same species/authority, canonical subgenus actual; alias present",
+      "sourceEvidence": [
+        "https://hdl.handle.net/2115/9818",
+        "PDF SHA1c146d47a4e7c42d5d9eb688daa4aeed826d291aed044d6f767051b7ae5d23bf"
+      ],
+      "aliasPolicy": "retain canonical alternative_name ハルニレハマキホソガ",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-20457",
+            "ja",
+            "/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+            200,
+            "https://orau98.github.io/moth/ハルニレハマキホソガ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "ハルニレハマキホソガ（ホソガ科）の分類・生態 - 蛾図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/moth/ニレハマキホソガ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-20457",
+            "en",
+            "/en/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+            200,
+            "https://orau98.github.io/en/moth/ハルニレハマキホソガ/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Caloptilia ulmi | Moth profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/moth/ニレハマキホソガ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-0412",
+          "ja",
+          "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          200,
+          "https://orau98.github.io/moth/ニレハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ニレハマキホソガの食草・寄主植物・分類 - 蛾図鑑",
+          false
+        ],
+        [
+          "species-0412",
+          "en",
+          "/en/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          200,
+          "https://orau98.github.io/en/moth/ニレハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Caloptilia ulmi | Moth profile from Japan",
+          false
+        ]
+      ],
+      "probe404": [
+        "/moth/species-20457/",
+        "/moth/Caloptilia%20ulmi%20Kumata%2C%201982/",
+        "/en/moth/species-20457/",
+        "/en/moth/Caloptilia%20ulmi%20Kumata%2C%201982/",
+        "/moth/species-0412/",
+        "/en/moth/species-0412/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-20457",
+            "ja",
+            "/meta/moth/species-20457.html",
+            200,
+            "https://orau98.github.io/moth/ハルニレハマキホソガ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "ハルニレハマキホソガ（ホソガ科）の分類・生態 - 蛾図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          "afterCanonical": "https://orau98.github.io/moth/ニレハマキホソガ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-0412",
+          "ja",
+          "/meta/moth/species-0412.html",
+          200,
+          "https://orau98.github.io/moth/ニレハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ニレハマキホソガの食草・寄主植物・分類 - 蛾図鑑",
+          null
+        ],
+        [
+          "species-0412",
+          "en",
+          "/en/meta/moth/caloptilia-ulmi-kumata-1982.html",
+          200,
+          "https://orau98.github.io/en/moth/ニレハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Caloptilia ulmi | Moth profile from Japan",
+          null
+        ]
+      ]
+    },
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-20458",
+            "family": "Gracillariidae",
+            "family_jp": "ホソガ科",
+            "subfamily": "Gracillariinae",
+            "subfamily_jp": "ホソガ亜科",
+            "tribe": "",
+            "tribe_jp": "",
+            "genus": "Caloptilia",
+            "subgenus": "",
+            "species": "issikii",
+            "subspecies": "",
+            "author": "Kumata",
+            "year": "1982",
+            "japanese_name": "ハンノナガホソガ, マエモンハンノハマキホソガ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Caloptilia issikii Kumata, 1982",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "cd86669bb6e4c2f9f12047436e368725fbdb04c5182937f7178fb96d8882c8d7",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-0415",
+            "family": "Gracillariidae",
+            "family_jp": "ホソガ科",
+            "subfamily": "Gracillariinae",
+            "subfamily_jp": "ホソガ亜科",
+            "tribe": "",
+            "tribe_jp": "",
+            "genus": "Caloptilia",
+            "subgenus": "Caloptilia",
+            "species": "issikii",
+            "subspecies": "",
+            "author": "Kumata",
+            "year": "1982",
+            "japanese_name": "イッシキハマキホソガ",
+            "old_japanese_name": "",
+            "alternative_name": "ハンノナガホソガ; マエモンハンノハマキホソガ",
+            "other_names": "",
+            "scientific_name": "Caloptilia issikii Kumata, 1982",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "eae3ee79ccfa82422b6a7d18fb25d7d924cc4343168814b5a106213c9a170818",
+          "H": [
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0130",
+              "insect_id": "species-0415",
+              "plant_name": "エゾハンノキ",
+              "plant_family": "カバノキ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            },
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0131",
+              "insect_id": "species-0415",
+              "plant_name": "ハンノキ属",
+              "plant_family": "カバノキ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            }
+          ],
+          "N": []
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-0415",
+            "family": "Gracillariidae",
+            "family_jp": "ホソガ科",
+            "subfamily": "Gracillariinae",
+            "subfamily_jp": "ホソガ亜科",
+            "tribe": "",
+            "tribe_jp": "",
+            "genus": "Caloptilia",
+            "subgenus": "Caloptilia",
+            "species": "issikii",
+            "subspecies": "",
+            "author": "Kumata",
+            "year": "1982",
+            "japanese_name": "イッシキハマキホソガ",
+            "old_japanese_name": "",
+            "alternative_name": "ハンノナガホソガ; マエモンハンノハマキホソガ",
+            "other_names": "",
+            "scientific_name": "Caloptilia issikii Kumata, 1982",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "eae3ee79ccfa82422b6a7d18fb25d7d924cc4343168814b5a106213c9a170818",
+          "H": [
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0130",
+              "insect_id": "species-0415",
+              "plant_name": "エゾハンノキ",
+              "plant_family": "カバノキ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            },
+            {
+              "record_id": "hostplant-ZUKAN4-P086155-0131",
+              "insect_id": "species-0415",
+              "plant_name": "ハンノキ属",
+              "plant_family": "カバノキ科",
+              "observation_type": "文献",
+              "plant_part": "",
+              "life_stage": "幼虫",
+              "reference": "日本産蛾類標準図鑑4",
+              "notes": ""
+            }
+          ],
+          "N": []
+        },
+        "strictBefore": true
+      },
+      "sourceIdentity": "exact nominal duplicate, original Kumata1982 p82–83, p132, same species/authority; canonical subgenus actual; both aliases present",
+      "sourceEvidence": [
+        "https://hdl.handle.net/2115/9818",
+        "PDF SHA1c146d47a4e7c42d5d9eb688daa4aeed826d291aed044d6f767051b7ae5d23bf"
+      ],
+      "aliasPolicy": "retain canonical alternative_name ハンノナガホソガ; マエモンハンノハマキホソガ, preserve old comma-space URL",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-20458",
+            "ja",
+            "/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+            200,
+            "https://orau98.github.io/moth/ハンノナガホソガ, マエモンハンノハマキホソガ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "ハンノナガホソガ, マエモンハンノハマキホソガ（ホソガ科）の分類・生態 - 蛾図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/moth/イッシキハマキホソガ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-20458",
+            "en",
+            "/en/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+            200,
+            "https://orau98.github.io/en/moth/ハンノナガホソガ, マエモンハンノハマキホソガ/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Caloptilia issikii | Moth profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/moth/イッシキハマキホソガ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-0415",
+          "ja",
+          "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          200,
+          "https://orau98.github.io/moth/イッシキハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "イッシキハマキホソガの食草・寄主植物・分類 - 蛾図鑑",
+          false
+        ],
+        [
+          "species-0415",
+          "en",
+          "/en/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          200,
+          "https://orau98.github.io/en/moth/イッシキハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Caloptilia issikii | Moth profile from Japan",
+          false
+        ]
+      ],
+      "probe404": [
+        "/moth/species-20458/",
+        "/moth/Caloptilia%20issikii%20Kumata%2C%201982/",
+        "/en/moth/species-20458/",
+        "/en/moth/Caloptilia%20issikii%20Kumata%2C%201982/",
+        "/moth/species-0415/",
+        "/en/moth/species-0415/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-20458",
+            "ja",
+            "/meta/moth/species-20458.html",
+            200,
+            "https://orau98.github.io/moth/ハンノナガホソガ, マエモンハンノハマキホソガ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "ハンノナガホソガ, マエモンハンノハマキホソガ（ホソガ科）の分類・生態 - 蛾図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+          "afterCanonical": "https://orau98.github.io/moth/イッシキハマキホソガ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-0415",
+          "ja",
+          "/meta/moth/species-0415.html",
+          200,
+          "https://orau98.github.io/moth/イッシキハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "イッシキハマキホソガの食草・寄主植物・分類 - 蛾図鑑",
+          null
+        ],
+        [
+          "species-0415",
+          "en",
+          "/en/meta/moth/caloptilia-issikii-kumata-1982.html",
+          200,
+          "https://orau98.github.io/en/moth/イッシキハマキホソガ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Caloptilia issikii | Moth profile from Japan",
+          null
+        ]
+      ]
+    },
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-2093",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Enarmoniini",
+            "tribe_jp": "カギバヒメハマキガ族",
+            "genus": "Ancylis",
+            "subgenus": "",
+            "species": "sp. 2",
+            "subspecies": "",
+            "author": "",
+            "year": "",
+            "japanese_name": "ツマキカギバヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Ancylis sp. 2",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "文献での暫定表記は「Ancylis sp. 2 of Oku, 2003」。"
+          },
+          "sha": "7b4aee742ddfc9579e3a74b47038e20dc7c25bc6ea1bd9eb86d64883db2aea50",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-2089",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Enarmoniini",
+            "tribe_jp": "カギバヒメハマキガ族",
+            "genus": "Ancylis",
+            "subgenus": "",
+            "species": "apicipicta",
+            "subspecies": "",
+            "author": "Oku",
+            "year": "2005",
+            "japanese_name": "ツマアカカギバヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "ツマキカギバヒメハマキ",
+            "scientific_name": "Ancylis apicipicta Oku, 2005",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "326dec6233c906e84282c76aefad628be77bc5e0d5a62f601d65c0c64cddedca",
+          "H": [],
+          "N": [
+            {
+              "record_id": "note-hamakiga2-2089-emergence-a5ee0321cf7f",
+              "insect_id": "species-2089",
+              "note_type": "出現時期",
+              "content": "6月-8月",
+              "reference": "日本のハマキガ2",
+              "page": "",
+              "year": ""
+            },
+            {
+              "record_id": "note-hamakiga2-2089-ecology-747fb0db4ce0",
+              "insect_id": "species-2089",
+              "note_type": "生態情報",
+              "content": "ハルニレ Ulmus davidiana var. japonica 自生地で採集されている",
+              "reference": "日本のハマキガ2",
+              "page": "",
+              "year": ""
+            }
+          ]
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-2089",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Enarmoniini",
+            "tribe_jp": "カギバヒメハマキガ族",
+            "genus": "Ancylis",
+            "subgenus": "",
+            "species": "apicipicta",
+            "subspecies": "",
+            "author": "Oku",
+            "year": "2005",
+            "japanese_name": "ツマアカカギバヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "ツマキカギバヒメハマキ",
+            "scientific_name": "Ancylis apicipicta Oku, 2005",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "326dec6233c906e84282c76aefad628be77bc5e0d5a62f601d65c0c64cddedca",
+          "H": [],
+          "N": [
+            {
+              "record_id": "note-hamakiga2-2089-emergence-a5ee0321cf7f",
+              "insect_id": "species-2089",
+              "note_type": "出現時期",
+              "content": "6月-8月",
+              "reference": "日本のハマキガ2",
+              "page": "",
+              "year": ""
+            },
+            {
+              "record_id": "note-hamakiga2-2089-ecology-747fb0db4ce0",
+              "insect_id": "species-2089",
+              "note_type": "生態情報",
+              "content": "ハルニレ Ulmus davidiana var. japonica 自生地で採集されている",
+              "reference": "日本のハマキガ2",
+              "page": "",
+              "year": ""
+            }
+          ]
+        },
+        "strictBefore": true
+      },
+      "sourceIdentity": "formal provisional-to-named identity bridge Nasu2021/2 Japan Tortricidae p33–34 expressly Oku2003 Ancylis sp.2 equals Ancylis apicipicta Oku2005",
+      "sourceEvidence": [
+        "PDF SHA3ec99878f51117c134d343686d56a29bfcacb44ad7c1ab4ce49ea53b07c94701",
+        "p33 raster8404d2b5014f99cc8e160d46c8332e8d744899896d2cd7123964ff3fef64b3d7",
+        "p34 raster924f9df9b6b0eb917696950db4d975081295da4dcd15c4ed82ac42613c9cb647"
+      ],
+      "aliasPolicy": "retain canonical other_names ツマキカギバヒメハマキ; provisional name archive only, not nomenclatural synonym",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-2093",
+            "ja",
+            "/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+            200,
+            "https://orau98.github.io/moth/ツマキカギバヒメハマキ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "ツマキカギバヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-2093",
+            "en",
+            "/en/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+            200,
+            "https://orau98.github.io/en/moth/ツマキカギバヒメハマキ/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Ancylis sp. 2 | Moth profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-2089",
+          "ja",
+          "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          200,
+          "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ツマアカカギバヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+          false
+        ],
+        [
+          "species-2089",
+          "en",
+          "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          200,
+          "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Ancylis apicipicta | Moth profile from Japan",
+          false
+        ]
+      ],
+      "probe404": [
+        "/moth/species-2093/",
+        "/moth/Ancylis%20sp.%202/",
+        "/en/moth/species-2093/",
+        "/en/moth/Ancylis%20sp.%202/",
+        "/moth/species-2089/",
+        "/moth/Ancylis%20apicipicta%20Oku%2C%202005/",
+        "/en/moth/species-2089/",
+        "/en/moth/Ancylis%20apicipicta%20Oku%2C%202005/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-2093",
+            "ja",
+            "/meta/moth/species-2093.html",
+            200,
+            "https://orau98.github.io/moth/ツマキカギバヒメハマキ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "ツマキカギバヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterCanonical": "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/",
+          "afterRobots": "noindex, follow"
+        },
+        {
+          "before": [
+            "species-2093",
+            "en",
+            "/en/meta/moth/ancylis-sp-2-of-oku-2003.html",
+            200,
+            "https://orau98.github.io/en/moth/ツマキカギバヒメハマキ/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Ancylis sp. 2 | Moth profile from Japan",
+            null
+          ],
+          "proposedRedirectTo": "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterCanonical": "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-2089",
+          "ja",
+          "/meta/moth/species-2089.html",
+          200,
+          "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ツマアカカギバヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+          null
+        ],
+        [
+          "species-2089",
+          "en",
+          "/en/meta/moth/ancylis-apicipicta-oku-2005.html",
+          200,
+          "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Ancylis apicipicta | Moth profile from Japan",
+          null
+        ]
+      ]
+    },
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-2034",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Olethreutini",
+            "tribe_jp": "ヒメハマキガ族",
+            "genus": "Rudisociaria",
+            "subgenus": "",
+            "species": "sp. 2",
+            "subspecies": "",
+            "author": "",
+            "year": "",
+            "japanese_name": "チビクリオビヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "-",
+            "scientific_name": "Rudisociaria sp. 2",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "文献での暫定表記は「Rudisociaria sp. 2 of Nasu, 2013」。"
+          },
+          "sha": "f199caa439dcf8d6ce390c0706660fcf9519ad2e018e529b152733812a6d1b2d",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-6180",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Olethreutini",
+            "tribe_jp": "ヒメハマキガ族",
+            "genus": "Olethreutes",
+            "subgenus": "",
+            "species": "miyanoi",
+            "subspecies": "",
+            "author": "Nasu, 2023",
+            "year": "2023",
+            "japanese_name": "チビクリオビクロヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Olethreutes miyanoi Nasu, 2023",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本のハマキガ3で掲載"
+          },
+          "sha": "a9275bee8e16f9da7554997f2a2bf48115f6248d600010873dbcc8bea3d69da4",
+          "H": [],
+          "N": [
+            {
+              "record_id": "note-H3-0179",
+              "insect_id": "species-6180",
+              "note_type": "出現時期",
+              "content": "成虫が本州では7月",
+              "reference": "日本のハマキガ3",
+              "page": "54",
+              "year": "2024"
+            }
+          ]
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-6180",
+            "family": "Tortricidae",
+            "family_jp": "ハマキガ科",
+            "subfamily": "Olethreutinae",
+            "subfamily_jp": "ヒメハマキガ亜科",
+            "tribe": "Olethreutini",
+            "tribe_jp": "ヒメハマキガ族",
+            "genus": "Olethreutes",
+            "subgenus": "",
+            "species": "miyanoi",
+            "subspecies": "",
+            "author": "Nasu, 2023",
+            "year": "2023",
+            "japanese_name": "チビクリオビクロヒメハマキ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Olethreutes miyanoi Nasu, 2023",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本のハマキガ3で掲載"
+          },
+          "sha": "a9275bee8e16f9da7554997f2a2bf48115f6248d600010873dbcc8bea3d69da4",
+          "H": [],
+          "N": [
+            {
+              "record_id": "note-H3-0179",
+              "insect_id": "species-6180",
+              "note_type": "出現時期",
+              "content": "成虫が本州では7月",
+              "reference": "日本のハマキガ3",
+              "page": "54",
+              "year": "2024"
+            }
+          ]
+        },
+        "strictBefore": true
+      },
+      "sourceIdentity": "formal provisional-to-named identity bridge Nasu2024 Japan Tortricidae3 p54 expressly Rudisociaria sp.2 of Nasu2013 is Olethreutes miyanoi Nasu2023",
+      "sourceEvidence": [
+        "p54 raster f4b4be7c8011d95ea7bb586eee516af3708f22acf5435a9b05fcaed7ad69a882"
+      ],
+      "aliasPolicy": "old JP differs by クロ; preserve literal old source label in audit and exact redirect only, no new synonym or scalar canonical change unless independently approved",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-2034",
+            "ja",
+            "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+            200,
+            "https://orau98.github.io/moth/チビクリオビヒメハマキ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "チビクリオビヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-2034",
+            "en",
+            "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+            200,
+            "https://orau98.github.io/en/moth/チビクリオビヒメハマキ/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Rudisociaria sp. 2 | Moth profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-6180",
+          "ja",
+          "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          200,
+          "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "チビクリオビクロヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+          false
+        ],
+        [
+          "species-6180",
+          "en",
+          "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          200,
+          "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Olethreutes miyanoi | Moth profile from Japan",
+          false
+        ]
+      ],
+      "probe404": [
+        "/moth/species-2034/",
+        "/moth/Rudisociaria%20sp.%202/",
+        "/en/moth/species-2034/",
+        "/en/moth/Rudisociaria%20sp.%202/",
+        "/moth/species-6180/",
+        "/moth/Olethreutes%20miyanoi%20Nasu%2C%202023/",
+        "/en/moth/species-6180/",
+        "/en/moth/Olethreutes%20miyanoi%20Nasu%2C%202023/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-2034",
+            "ja",
+            "/meta/moth/species-2034.html",
+            200,
+            "https://orau98.github.io/moth/チビクリオビヒメハマキ/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "チビクリオビヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterCanonical": "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/",
+          "afterRobots": "noindex, follow"
+        },
+        {
+          "before": [
+            "species-2034",
+            "en",
+            "/en/meta/moth/rudisociaria-sp-2-of-nasu-2013.html",
+            200,
+            "https://orau98.github.io/en/moth/チビクリオビヒメハマキ/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Rudisociaria sp. 2 | Moth profile from Japan",
+            null
+          ],
+          "proposedRedirectTo": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+          "afterCanonical": "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-6180",
+          "ja",
+          "/meta/moth/species-6180.html",
+          200,
+          "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "チビクリオビクロヒメハマキ（ハマキガ科）の分類・生態 - 蛾図鑑",
+          null
+        ],
+        [
+          "species-6180",
+          "en",
+          "/en/meta/moth/olethreutes-miyanoi-nasu-2023.html",
+          200,
+          "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Olethreutes miyanoi | Moth profile from Japan",
+          null
+        ]
+      ]
+    },
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-H897",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Luperini",
+            "tribe_jp": "",
+            "genus": "Monolepta",
+            "subgenus": "",
+            "species": "tsushimanum",
+            "subspecies": "",
+            "author": "Kimoto",
+            "year": "1965",
+            "japanese_name": "",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Monolepta tsushimanum Kimoto, 1965",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "sha": "4de27f4ce81be972d137e24624cf39ee7f0c0b2907bb8a84eeab8ae41cbca806",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-H336",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Luperini",
+            "tribe_jp": "",
+            "genus": "Monolepta",
+            "subgenus": "",
+            "species": "nojiriensis",
+            "subspecies": "",
+            "author": "Nakane",
+            "year": "1963",
+            "japanese_name": "ヒメウスイロハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Monolepta nojiriensis Nakane, 1963",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "9176a7d8406a35ca5c141acfa1b6b9d777653b6227cc6d81bd45eb91e3747bbb",
+          "H": [],
+          "N": []
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-H336",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Luperini",
+            "tribe_jp": "",
+            "genus": "Monolepta",
+            "subgenus": "",
+            "species": "nojiriensis",
+            "subspecies": "",
+            "author": "Nakane",
+            "year": "1963",
+            "japanese_name": "ヒメウスイロハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Monolepta nojiriensis Nakane, 1963",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "9176a7d8406a35ca5c141acfa1b6b9d777653b6227cc6d81bd45eb91e3747bbb",
+          "H": [],
+          "N": []
+        },
+        "strictBefore": true
+      },
+      "sourceIdentity": "formal synonym by original author Kimoto1974 p148 explicitly new synonym after senior type comparison Monolepta tsushimanum→M.nojiriensis",
+      "sourceEvidence": [
+        "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10651588#page=5",
+        "turn540241025view0"
+      ],
+      "aliasPolicy": "keep historical source name in audit and redirect; no canonical synonym scalar needed to deduplicate",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-H897",
+            "ja",
+            "/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/",
+            200,
+            "https://orau98.github.io/leafbeetle/Monolepta tsushimanum Kimoto, 1965/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Monolepta tsushimanum（ハムシ科）の分類・生態 - ハムシ図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-H897",
+            "en",
+            "/en/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/",
+            200,
+            "https://orau98.github.io/en/leafbeetle/Monolepta tsushimanum Kimoto, 1965/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Monolepta tsushimanum | Leaf Beetle profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/leafbeetle/ヒメウスイロハムシ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-H336",
+          "ja",
+          "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+          200,
+          "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ヒメウスイロハムシ（ハムシ科）の分類・生態 - ハムシ図鑑",
+          null
+        ],
+        [
+          "species-H336",
+          "en",
+          "/en/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+          200,
+          "https://orau98.github.io/en/leafbeetle/ヒメウスイロハムシ/",
+          "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Monolepta nojiriensis | Leaf Beetle profile from Japan",
+          null
+        ]
+      ],
+      "probe404": [
+        "/leafbeetle/species-H897/",
+        "/en/leafbeetle/species-H897/",
+        "/leafbeetle/species-H336/",
+        "/leafbeetle/Monolepta%20nojiriensis%20Nakane%2C%201963/",
+        "/en/leafbeetle/species-H336/",
+        "/en/leafbeetle/Monolepta%20nojiriensis%20Nakane%2C%201963/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-H897",
+            "ja",
+            "/meta/leafbeetle/species-H897.html",
+            200,
+            "https://orau98.github.io/leafbeetle/Monolepta tsushimanum Kimoto, 1965/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Monolepta tsushimanum（ハムシ科）の分類・生態 - ハムシ図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterCanonical": "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-H336",
+          "ja",
+          "/meta/leafbeetle/species-H336.html",
+          200,
+          "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ヒメウスイロハムシ（ハムシ科）の分類・生態 - ハムシ図鑑",
+          null
+        ]
+      ]
+    },
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-H889",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Lochmaea",
+            "subgenus": "Tricholochmaea",
+            "species": "takeii",
+            "subspecies": "",
+            "author": "Chûjô",
+            "year": "1950",
+            "japanese_name": "",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Lochmaea (Tricholochmaea) takeii Chûjô, 1950",
+            "synonyms": "",
+            "changes_since_standard": "Tricholochmaea takeii (Chûjô, 1950)",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "sha": "e6b6e2a36dab1b923be9f002ed2c748b64e8b493eb85deae9262779b80fcd254",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-H277",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Pyrrhalta",
+            "subgenus": "",
+            "species": "takeii",
+            "subspecies": "",
+            "author": "(Chûjô)",
+            "year": "1950",
+            "japanese_name": "オオサクラケブカハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Pyrrhalta takeii (Chûjô, 1950)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "c6f405978294842380204b0d810e07357d0509c8abd555647a0f25558a60b76a",
+          "H": [],
+          "N": []
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-H277",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Pyrrhalta",
+            "subgenus": "",
+            "species": "takeii",
+            "subspecies": "",
+            "author": "(Chûjô)",
+            "year": "1950",
+            "japanese_name": "オオサクラケブカハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Pyrrhalta takeii (Chûjô, 1950)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "c6f405978294842380204b0d810e07357d0509c8abd555647a0f25558a60b76a",
+          "H": [],
+          "N": []
+        },
+        "strictBefore": false
+      },
+      "sourceIdentity": "same original name-bearing type, Chûjô1950 pp114–116 and Iratsume2000 p29 modern exact holotype bridge. Competing generic treatment remains; canonical strict HOLD already, do not alter rank",
+      "sourceEvidence": [
+        "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10649070",
+        "turn995851341view0/1",
+        "https://www.konchukan.net/pdf/iratsume/Vol24/iratsume_24_15-30.pdf#page=15",
+        "turn484336299view0"
+      ],
+      "aliasPolicy": "preserve historical Tricholochmaea treatment in archive; no current taxonomic preference imposed",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-H889",
+            "ja",
+            "/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/",
+            200,
+            "https://orau98.github.io/leafbeetle/Lochmaea (Tricholochmaea) takeii Chûjô, 1950/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Lochmaea (Tricholochmaea) takeii（ハムシ科）の分類・生態 - ハムシ図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-H889",
+            "en",
+            "/en/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/",
+            200,
+            "https://orau98.github.io/en/leafbeetle/Lochmaea (Tricholochmaea) takeii Chûjô, 1950/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Lochmaea (Tricholochmaea) takeii | Leaf Beetle profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/leafbeetle/オオサクラケブカハムシ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-H277",
+          "ja",
+          "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+          200,
+          "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "オオサクラケブカハムシ（ハムシ科）の分類・生態 - ハムシ図鑑",
+          false
+        ],
+        [
+          "species-H277",
+          "en",
+          "/en/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+          200,
+          "https://orau98.github.io/en/leafbeetle/オオサクラケブカハムシ/",
+          "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Pyrrhalta takeii | Leaf Beetle profile from Japan",
+          false
+        ]
+      ],
+      "probe404": [
+        "/leafbeetle/species-H889/",
+        "/en/leafbeetle/species-H889/",
+        "/leafbeetle/species-H277/",
+        "/leafbeetle/Pyrrhalta%20takeii%20%28Ch%C3%BBj%C3%B4%2C%201950%29/",
+        "/en/leafbeetle/species-H277/",
+        "/en/leafbeetle/Pyrrhalta%20takeii%20%28Ch%C3%BBj%C3%B4%2C%201950%29/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-H889",
+            "ja",
+            "/meta/leafbeetle/species-H889.html",
+            200,
+            "https://orau98.github.io/leafbeetle/Lochmaea (Tricholochmaea) takeii Chûjô, 1950/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Lochmaea (Tricholochmaea) takeii（ハムシ科）の分類・生態 - ハムシ図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterCanonical": "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-H277",
+          "ja",
+          "/meta/leafbeetle/species-H277.html",
+          200,
+          "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "オオサクラケブカハムシ（ハムシ科）の分類・生態 - ハムシ図鑑",
+          null
+        ]
+      ]
+    },
+    {
+      "old": {
+        "before": {
+          "row": {
+            "insect_id": "species-H912",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Donaciinae",
+            "subfamily_jp": "ネクイハムシ亜科",
+            "tribe": "Donaciini",
+            "tribe_jp": "",
+            "genus": "Plateumaris",
+            "subgenus": "",
+            "species": "nitidior",
+            "subspecies": "",
+            "author": "Nakane",
+            "year": "1963",
+            "japanese_name": "",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Plateumaris nitidior Nakane, 1963",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "sha": "af881ac90e2818232284fe464b8d9878df24e87e61066fca1cbcfca424368e7d",
+          "H": [],
+          "N": []
+        },
+        "after": null,
+        "strictBefore": false
+      },
+      "canonical": {
+        "before": {
+          "row": {
+            "insect_id": "species-H391",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Donaciinae",
+            "subfamily_jp": "ネクイハムシ亜科",
+            "tribe": "Donaciini",
+            "tribe_jp": "",
+            "genus": "Donacia",
+            "subgenus": "Donaciomima",
+            "species": "nitidior",
+            "subspecies": "",
+            "author": "(Nakane)",
+            "year": "1963",
+            "japanese_name": "ツヤネクイハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Donacia (Donaciomima) nitidior (Nakane, 1963)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "b907fca07de2c9f2f4ebd6a1831b74938e902c0e3ea6614e81cb1934b9298467",
+          "H": [],
+          "N": []
+        },
+        "after": {
+          "row": {
+            "insect_id": "species-H391",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Donaciinae",
+            "subfamily_jp": "ネクイハムシ亜科",
+            "tribe": "Donaciini",
+            "tribe_jp": "",
+            "genus": "Donacia",
+            "subgenus": "Donaciomima",
+            "species": "nitidior",
+            "subspecies": "",
+            "author": "(Nakane)",
+            "year": "1963",
+            "japanese_name": "ツヤネクイハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Donacia (Donaciomima) nitidior (Nakane, 1963)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "sha": "b907fca07de2c9f2f4ebd6a1831b74938e902c0e3ea6614e81cb1934b9298467",
+          "H": [],
+          "N": []
+        },
+        "strictBefore": true
+      },
+      "sourceIdentity": "same nominal type historical Plateumaris to Donacia (Donaciomima), prior Askevold1990 p644 formal actual, Hayashi2006 p170 original type literature table corroborates; no own type inspection claim",
+      "sourceEvidence": [
+        "https://www.green-f.or.jp/hayashi/no09pdf/10hayashi-nekuilist.PDF#page=20",
+        "turn902801379view0"
+      ],
+      "aliasPolicy": "preserve historical name by archive and old route; no canonical scalar rewrite",
+      "legacyRoutes": [
+        {
+          "locale": "ja",
+          "before": [
+            "species-H912",
+            "ja",
+            "/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/",
+            200,
+            "https://orau98.github.io/leafbeetle/Plateumaris nitidior Nakane, 1963/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Plateumaris nitidior（ハムシ科）の分類・生態 - ハムシ図鑑",
+            false
+          ],
+          "proposedRedirectTo": "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/"
+        },
+        {
+          "locale": "en",
+          "before": [
+            "species-H912",
+            "en",
+            "/en/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/",
+            200,
+            "https://orau98.github.io/en/leafbeetle/Plateumaris nitidior Nakane, 1963/",
+            "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Plateumaris nitidior | Leaf Beetle profile from Japan",
+            false
+          ],
+          "proposedRedirectTo": "/en/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterRobots": "noindex, follow",
+          "afterCanonical": "https://orau98.github.io/en/leafbeetle/ツヤネクイハムシ/"
+        }
+      ],
+      "canonicalRoutes": [
+        [
+          "species-H391",
+          "ja",
+          "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+          200,
+          "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ツヤネクイハムシ（ハムシ科）の分類・生態 - ハムシ図鑑",
+          false
+        ],
+        [
+          "species-H391",
+          "en",
+          "/en/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+          200,
+          "https://orau98.github.io/en/leafbeetle/ツヤネクイハムシ/",
+          "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "Donacia (Donaciomima) nitidior | Leaf Beetle profile from Japan",
+          false
+        ]
+      ],
+      "probe404": [
+        "/leafbeetle/species-H912/",
+        "/en/leafbeetle/species-H912/",
+        "/leafbeetle/species-H391/",
+        "/leafbeetle/Donacia%20%28Donaciomima%29%20nitidior%20%28Nakane%2C%201963%29/",
+        "/en/leafbeetle/species-H391/",
+        "/en/leafbeetle/Donacia%20%28Donaciomima%29%20nitidior%20%28Nakane%2C%201963%29/"
+      ],
+      "archiveOnly": true,
+      "imageIndexLiteralMatches": 0,
+      "strictDeltaIfVerified": 0,
+      "denominatorDeltaIfVerified": -1,
+      "oldMetaRoutes": [
+        {
+          "before": [
+            "species-H912",
+            "ja",
+            "/meta/leafbeetle/species-H912.html",
+            200,
+            "https://orau98.github.io/leafbeetle/Plateumaris nitidior Nakane, 1963/",
+            "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            "Plateumaris nitidior（ハムシ科）の分類・生態 - ハムシ図鑑",
+            null
+          ],
+          "proposedRedirectTo": "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+          "afterCanonical": "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/",
+          "afterRobots": "noindex, follow"
+        }
+      ],
+      "canonicalMetaRoutes": [
+        [
+          "species-H391",
+          "ja",
+          "/meta/leafbeetle/species-H391.html",
+          200,
+          "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+          "ツヤネクイハムシ（ハムシ科）の分類・生態 - ハムシ図鑑",
+          null
+        ]
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "oldId": "species-20457",
+      "targetId": "species-0412",
+      "locale": "ja",
+      "route": "/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "outputPath": "/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
+      "target": "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "canonical": "https://orau98.github.io/moth/ニレハマキホソガ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-20457",
+      "targetId": "species-0412",
+      "locale": "en",
+      "route": "/en/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "outputPath": "/en/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
+      "target": "/en/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "canonical": "https://orau98.github.io/en/moth/ニレハマキホソガ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-20457",
+      "targetId": "species-0412",
+      "locale": "ja",
+      "route": "/meta/moth/species-20457.html",
+      "outputPath": "/meta/moth/species-20457.html",
+      "target": "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "canonical": "https://orau98.github.io/moth/ニレハマキホソガ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-20458",
+      "targetId": "species-0415",
+      "locale": "ja",
+      "route": "/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "outputPath": "/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
+      "target": "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "canonical": "https://orau98.github.io/moth/イッシキハマキホソガ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-20458",
+      "targetId": "species-0415",
+      "locale": "en",
+      "route": "/en/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "outputPath": "/en/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
+      "target": "/en/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "canonical": "https://orau98.github.io/en/moth/イッシキハマキホソガ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-20458",
+      "targetId": "species-0415",
+      "locale": "ja",
+      "route": "/meta/moth/species-20458.html",
+      "outputPath": "/meta/moth/species-20458.html",
+      "target": "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
+      "canonical": "https://orau98.github.io/moth/イッシキハマキホソガ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2093",
+      "targetId": "species-2089",
+      "locale": "ja",
+      "route": "/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "outputPath": "/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
+      "target": "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2093",
+      "targetId": "species-2089",
+      "locale": "en",
+      "route": "/en/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "outputPath": "/en/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
+      "target": "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2093",
+      "targetId": "species-2089",
+      "locale": "ja",
+      "route": "/meta/moth/species-2093.html",
+      "outputPath": "/meta/moth/species-2093.html",
+      "target": "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2093",
+      "targetId": "species-2089",
+      "locale": "en",
+      "route": "/en/meta/moth/ancylis-sp-2-of-oku-2003.html",
+      "outputPath": "/en/meta/moth/ancylis-sp-2-of-oku-2003.html",
+      "target": "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2034",
+      "targetId": "species-6180",
+      "locale": "ja",
+      "route": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "outputPath": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
+      "target": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2034",
+      "targetId": "species-6180",
+      "locale": "en",
+      "route": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "outputPath": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
+      "target": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2034",
+      "targetId": "species-6180",
+      "locale": "ja",
+      "route": "/meta/moth/species-2034.html",
+      "outputPath": "/meta/moth/species-2034.html",
+      "target": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-2034",
+      "targetId": "species-6180",
+      "locale": "en",
+      "route": "/en/meta/moth/rudisociaria-sp-2-of-nasu-2013.html",
+      "outputPath": "/en/meta/moth/rudisociaria-sp-2-of-nasu-2013.html",
+      "target": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "canonical": "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H897",
+      "targetId": "species-H336",
+      "locale": "ja",
+      "route": "/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/",
+      "outputPath": "/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/index.html",
+      "target": "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H897",
+      "targetId": "species-H336",
+      "locale": "en",
+      "route": "/en/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/",
+      "outputPath": "/en/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/index.html",
+      "target": "/en/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/en/leafbeetle/ヒメウスイロハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H897",
+      "targetId": "species-H336",
+      "locale": "ja",
+      "route": "/meta/leafbeetle/species-H897.html",
+      "outputPath": "/meta/leafbeetle/species-H897.html",
+      "target": "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H889",
+      "targetId": "species-H277",
+      "locale": "ja",
+      "route": "/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/",
+      "outputPath": "/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/index.html",
+      "target": "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H889",
+      "targetId": "species-H277",
+      "locale": "en",
+      "route": "/en/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/",
+      "outputPath": "/en/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/index.html",
+      "target": "/en/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/en/leafbeetle/オオサクラケブカハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H889",
+      "targetId": "species-H277",
+      "locale": "ja",
+      "route": "/meta/leafbeetle/species-H889.html",
+      "outputPath": "/meta/leafbeetle/species-H889.html",
+      "target": "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H912",
+      "targetId": "species-H391",
+      "locale": "ja",
+      "route": "/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/",
+      "outputPath": "/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/index.html",
+      "target": "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H912",
+      "targetId": "species-H391",
+      "locale": "en",
+      "route": "/en/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/",
+      "outputPath": "/en/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/index.html",
+      "target": "/en/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/en/leafbeetle/ツヤネクイハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    },
+    {
+      "oldId": "species-H912",
+      "targetId": "species-H391",
+      "locale": "ja",
+      "route": "/meta/leafbeetle/species-H912.html",
+      "outputPath": "/meta/leafbeetle/species-H912.html",
+      "target": "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/",
+      "robots": "noindex, follow",
+      "kind": "taxonomy-merge"
+    }
+  ],
+  "aliasEntries": [
+    {
+      "oldId": "species-20457",
+      "targetId": "species-0412",
+      "japaneseTerms": [
+        "ハルニレハマキホソガ"
+      ],
+      "scientificTerms": [
+        "Caloptilia ulmi Kumata, 1982"
+      ],
+      "kind": "duplicate-legacy-Japanese-label",
+      "evidence": "exact nominal duplicate, original Kumata1982 p74–76, p132, same species/authority, canonical subgenus actual; alias present",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    },
+    {
+      "oldId": "species-20458",
+      "targetId": "species-0415",
+      "japaneseTerms": [
+        "ハンノナガホソガ",
+        "マエモンハンノハマキホソガ",
+        "ハンノナガホソガ, マエモンハンノハマキホソガ"
+      ],
+      "scientificTerms": [
+        "Caloptilia issikii Kumata, 1982"
+      ],
+      "kind": "duplicate-legacy-Japanese-label",
+      "evidence": "exact nominal duplicate, original Kumata1982 p82–83, p132, same species/authority; canonical subgenus actual; both aliases present",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    },
+    {
+      "oldId": "species-2093",
+      "targetId": "species-2089",
+      "japaneseTerms": [
+        "ツマキカギバヒメハマキ"
+      ],
+      "scientificTerms": [
+        "Ancylis sp. 2"
+      ],
+      "kind": "source-qualified-provisional-label",
+      "evidence": "formal provisional-to-named identity bridge Nasu2021/2 Japan Tortricidae p33–34 expressly Oku2003 Ancylis sp.2 equals Ancylis apicipicta Oku2005",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    },
+    {
+      "oldId": "species-2034",
+      "targetId": "species-6180",
+      "japaneseTerms": [
+        "チビクリオビヒメハマキ"
+      ],
+      "scientificTerms": [
+        "Rudisociaria sp. 2"
+      ],
+      "kind": "source-qualified-provisional-label",
+      "evidence": "formal provisional-to-named identity bridge Nasu2024 Japan Tortricidae3 p54 expressly Rudisociaria sp.2 of Nasu2013 is Olethreutes miyanoi Nasu2023",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    },
+    {
+      "oldId": "species-H897",
+      "targetId": "species-H336",
+      "japaneseTerms": [],
+      "scientificTerms": [
+        "Monolepta tsushimanum Kimoto, 1965"
+      ],
+      "kind": "formal-junior-synonym",
+      "evidence": "formal synonym by original author Kimoto1974 p148 explicitly new synonym after senior type comparison Monolepta tsushimanum→M.nojiriensis",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    },
+    {
+      "oldId": "species-H889",
+      "targetId": "species-H277",
+      "japaneseTerms": [],
+      "scientificTerms": [
+        "Lochmaea (Tricholochmaea) takeii Chûjô, 1950",
+        "Tricholochmaea takeii (Chûjô, 1950)"
+      ],
+      "kind": "historical-combination",
+      "evidence": "same original name-bearing type, Chûjô1950 pp114–116 and Iratsume2000 p29 modern exact holotype bridge. Competing generic treatment remains; canonical strict HOLD already, do not alter rank",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    },
+    {
+      "oldId": "species-H912",
+      "targetId": "species-H391",
+      "japaneseTerms": [],
+      "scientificTerms": [
+        "Plateumaris nitidior Nakane, 1963"
+      ],
+      "kind": "historical-combination",
+      "evidence": "same nominal type historical Plateumaris to Donacia (Donaciomima), prior Askevold1990 p644 formal actual, Hayashi2006 p170 original type literature table corroborates; no own type inspection claim",
+      "canonicalRawUnchanged": true,
+      "notes": "Search-only exact source labels; no canonical scientific-name or synonym display, no route/sitemap generation."
+    }
+  ],
+  "aliasMatrix": [
+    {
+      "term": "ハルニレハマキホソガ",
+      "kind": "duplicate-legacy-Japanese-label",
+      "old": "species-20457",
+      "target": "species-0412",
+      "exactBefore": [
+        "species-0412",
+        "species-20457"
+      ],
+      "substringBefore": [
+        "species-0412",
+        "species-20457"
+      ],
+      "expectedExactAfter": [
+        "species-0412"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Caloptilia ulmi Kumata, 1982",
+      "kind": "duplicate-legacy-Japanese-label",
+      "old": "species-20457",
+      "target": "species-0412",
+      "exactBefore": [
+        "species-0412",
+        "species-20457"
+      ],
+      "substringBefore": [
+        "species-0412",
+        "species-20457"
+      ],
+      "expectedExactAfter": [
+        "species-0412"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "ハンノナガホソガ",
+      "kind": "duplicate-legacy-Japanese-label",
+      "old": "species-20458",
+      "target": "species-0415",
+      "exactBefore": [
+        "species-0415"
+      ],
+      "substringBefore": [
+        "species-0415",
+        "species-20458"
+      ],
+      "expectedExactAfter": [
+        "species-0415"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "マエモンハンノハマキホソガ",
+      "kind": "duplicate-legacy-Japanese-label",
+      "old": "species-20458",
+      "target": "species-0415",
+      "exactBefore": [
+        "species-0415"
+      ],
+      "substringBefore": [
+        "species-0415",
+        "species-20458"
+      ],
+      "expectedExactAfter": [
+        "species-0415"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "ハンノナガホソガ, マエモンハンノハマキホソガ",
+      "kind": "duplicate-legacy-Japanese-label",
+      "old": "species-20458",
+      "target": "species-0415",
+      "exactBefore": [
+        "species-20458"
+      ],
+      "substringBefore": [
+        "species-20458"
+      ],
+      "expectedExactAfter": [
+        "species-0415"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Caloptilia issikii Kumata, 1982",
+      "kind": "duplicate-legacy-Japanese-label",
+      "old": "species-20458",
+      "target": "species-0415",
+      "exactBefore": [
+        "species-0415",
+        "species-20458"
+      ],
+      "substringBefore": [
+        "species-0415",
+        "species-20458"
+      ],
+      "expectedExactAfter": [
+        "species-0415"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "ツマキカギバヒメハマキ",
+      "kind": "source-qualified-provisional-label",
+      "old": "species-2093",
+      "target": "species-2089",
+      "exactBefore": [
+        "species-2089",
+        "species-2093"
+      ],
+      "substringBefore": [
+        "species-2089",
+        "species-2093"
+      ],
+      "expectedExactAfter": [
+        "species-2089"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Ancylis sp. 2",
+      "kind": "source-qualified-provisional-label",
+      "old": "species-2093",
+      "target": "species-2089",
+      "exactBefore": [
+        "species-2093"
+      ],
+      "substringBefore": [
+        "species-2093"
+      ],
+      "expectedExactAfter": [
+        "species-2089"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "チビクリオビヒメハマキ",
+      "kind": "source-qualified-provisional-label",
+      "old": "species-2034",
+      "target": "species-6180",
+      "exactBefore": [
+        "species-2034"
+      ],
+      "substringBefore": [
+        "species-2034"
+      ],
+      "expectedExactAfter": [
+        "species-6180"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Rudisociaria sp. 2",
+      "kind": "source-qualified-provisional-label",
+      "old": "species-2034",
+      "target": "species-6180",
+      "exactBefore": [
+        "species-2034"
+      ],
+      "substringBefore": [
+        "species-2034"
+      ],
+      "expectedExactAfter": [
+        "species-6180"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Monolepta tsushimanum Kimoto, 1965",
+      "kind": "formal-junior-synonym",
+      "old": "species-H897",
+      "target": "species-H336",
+      "exactBefore": [
+        "species-H897"
+      ],
+      "substringBefore": [
+        "species-H897"
+      ],
+      "expectedExactAfter": [
+        "species-H336"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Lochmaea (Tricholochmaea) takeii Chûjô, 1950",
+      "kind": "historical-combination",
+      "old": "species-H889",
+      "target": "species-H277",
+      "exactBefore": [
+        "species-H889"
+      ],
+      "substringBefore": [
+        "species-H889"
+      ],
+      "expectedExactAfter": [
+        "species-H277"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Tricholochmaea takeii (Chûjô, 1950)",
+      "kind": "historical-combination",
+      "old": "species-H889",
+      "target": "species-H277",
+      "exactBefore": [],
+      "substringBefore": [],
+      "expectedExactAfter": [
+        "species-H277"
+      ],
+      "conflict": false
+    },
+    {
+      "term": "Plateumaris nitidior Nakane, 1963",
+      "kind": "historical-combination",
+      "old": "species-H912",
+      "target": "species-H391",
+      "exactBefore": [
+        "species-H912"
+      ],
+      "substringBefore": [
+        "species-H912"
+      ],
+      "expectedExactAfter": [
+        "species-H391"
+      ],
+      "conflict": false
+    }
+  ],
+  "unchanged_tables": {
+    "hostplants": "4a2bf67e14aa772fb6152c386f1263709a859d4ae485e5e93609f748bc6b6d65",
+    "general_notes": "40715257515b3b1c1251ac8388b9a6eb660ed112a84922ff13425d62767b04f2",
+    "plant_profiles": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e"
+  },
+  "table": {
+    "before_count": 10080,
+    "after_count": 10073,
+    "before_sha256": "0b00f15d94410e9ad0965f1e21a8c692b920b72f8981b4e0408f1cbfbe040d37",
+    "after_sha256": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+    "before_rows_sha256": "0f964309f9fa602274841f77a21372fc658cd683bceb4849b8b481c03fcc24f0",
+    "after_rows_sha256": "f38c6af485eff000538a83db4a2b31de147cb30756bf2d3367d55872fd1bc068",
+    "retired": [
+      {
+        "id": "species-2034",
+        "original_index": 2394,
+        "original_text": "species-2034,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Rudisociaria,,sp. 2,,,,チビクリオビヒメハマキ,,,-,Rudisociaria sp. 2,,,\"文献での暫定表記は「Rudisociaria sp. 2 of Nasu, 2013」。\"\r\n",
+        "before": {
+          "insect_id": "species-2034",
+          "family": "Tortricidae",
+          "family_jp": "ハマキガ科",
+          "subfamily": "Olethreutinae",
+          "subfamily_jp": "ヒメハマキガ亜科",
+          "tribe": "Olethreutini",
+          "tribe_jp": "ヒメハマキガ族",
+          "genus": "Rudisociaria",
+          "subgenus": "",
+          "species": "sp. 2",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "チビクリオビヒメハマキ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "-",
+          "scientific_name": "Rudisociaria sp. 2",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": "文献での暫定表記は「Rudisociaria sp. 2 of Nasu, 2013」。"
+        },
+        "sha": "f199caa439dcf8d6ce390c0706660fcf9519ad2e018e529b152733812a6d1b2d"
+      },
+      {
+        "id": "species-20457",
+        "original_index": 2512,
+        "original_text": "species-20457,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,ulmi,,Kumata,1982,ハルニレハマキホソガ,,,,\"Caloptilia ulmi Kumata, 1982\",,,\r\n",
+        "before": {
+          "insect_id": "species-20457",
+          "family": "Gracillariidae",
+          "family_jp": "ホソガ科",
+          "subfamily": "Gracillariinae",
+          "subfamily_jp": "ホソガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Caloptilia",
+          "subgenus": "",
+          "species": "ulmi",
+          "subspecies": "",
+          "author": "Kumata",
+          "year": "1982",
+          "japanese_name": "ハルニレハマキホソガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Caloptilia ulmi Kumata, 1982",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "sha": "cb0976ef83177e703f50e523e9f23cb2beef992c67e91a1be93fd4389ad19be5"
+      },
+      {
+        "id": "species-20458",
+        "original_index": 2513,
+        "original_text": "species-20458,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,issikii,,Kumata,1982,\"ハンノナガホソガ, マエモンハンノハマキホソガ\",,,,\"Caloptilia issikii Kumata, 1982\",,,\r\n",
+        "before": {
+          "insect_id": "species-20458",
+          "family": "Gracillariidae",
+          "family_jp": "ホソガ科",
+          "subfamily": "Gracillariinae",
+          "subfamily_jp": "ホソガ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Caloptilia",
+          "subgenus": "",
+          "species": "issikii",
+          "subspecies": "",
+          "author": "Kumata",
+          "year": "1982",
+          "japanese_name": "ハンノナガホソガ, マエモンハンノハマキホソガ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Caloptilia issikii Kumata, 1982",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "sha": "cd86669bb6e4c2f9f12047436e368725fbdb04c5182937f7178fb96d8882c8d7"
+      },
+      {
+        "id": "species-2093",
+        "original_index": 2714,
+        "original_text": "species-2093,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Enarmoniini,カギバヒメハマキガ族,Ancylis,,sp. 2,,,,ツマキカギバヒメハマキ,,,,Ancylis sp. 2,,,\"文献での暫定表記は「Ancylis sp. 2 of Oku, 2003」。\"\r\n",
+        "before": {
+          "insect_id": "species-2093",
+          "family": "Tortricidae",
+          "family_jp": "ハマキガ科",
+          "subfamily": "Olethreutinae",
+          "subfamily_jp": "ヒメハマキガ亜科",
+          "tribe": "Enarmoniini",
+          "tribe_jp": "カギバヒメハマキガ族",
+          "genus": "Ancylis",
+          "subgenus": "",
+          "species": "sp. 2",
+          "subspecies": "",
+          "author": "",
+          "year": "",
+          "japanese_name": "ツマキカギバヒメハマキ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Ancylis sp. 2",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": "文献での暫定表記は「Ancylis sp. 2 of Oku, 2003」。"
+        },
+        "sha": "7b4aee742ddfc9579e3a74b47038e20dc7c25bc6ea1bd9eb86d64883db2aea50"
+      },
+      {
+        "id": "species-H889",
+        "original_index": 9524,
+        "original_text": "species-H889,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Lochmaea,Tricholochmaea,takeii,,Chûjô,1950,,,,,\"Lochmaea (Tricholochmaea) takeii Chûjô, 1950\",,\"Tricholochmaea takeii (Chûjô, 1950)\",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+        "before": {
+          "insect_id": "species-H889",
+          "family": "Chrysomelidae",
+          "family_jp": "ハムシ科",
+          "subfamily": "Galerucinae",
+          "subfamily_jp": "ヒゲナガハムシ亜科",
+          "tribe": "Galerucini",
+          "tribe_jp": "",
+          "genus": "Lochmaea",
+          "subgenus": "Tricholochmaea",
+          "species": "takeii",
+          "subspecies": "",
+          "author": "Chûjô",
+          "year": "1950",
+          "japanese_name": "",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Lochmaea (Tricholochmaea) takeii Chûjô, 1950",
+          "synonyms": "",
+          "changes_since_standard": "Tricholochmaea takeii (Chûjô, 1950)",
+          "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+        },
+        "sha": "e6b6e2a36dab1b923be9f002ed2c748b64e8b493eb85deae9262779b80fcd254"
+      },
+      {
+        "id": "species-H897",
+        "original_index": 9532,
+        "original_text": "species-H897,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Monolepta,,tsushimanum,,Kimoto,1965,,,,,\"Monolepta tsushimanum Kimoto, 1965\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+        "before": {
+          "insect_id": "species-H897",
+          "family": "Chrysomelidae",
+          "family_jp": "ハムシ科",
+          "subfamily": "Galerucinae",
+          "subfamily_jp": "ヒゲナガハムシ亜科",
+          "tribe": "Luperini",
+          "tribe_jp": "",
+          "genus": "Monolepta",
+          "subgenus": "",
+          "species": "tsushimanum",
+          "subspecies": "",
+          "author": "Kimoto",
+          "year": "1965",
+          "japanese_name": "",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Monolepta tsushimanum Kimoto, 1965",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+        },
+        "sha": "4de27f4ce81be972d137e24624cf39ee7f0c0b2907bb8a84eeab8ae41cbca806"
+      },
+      {
+        "id": "species-H912",
+        "original_index": 9547,
+        "original_text": "species-H912,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Donaciini,,Plateumaris,,nitidior,,Nakane,1963,,,,,\"Plateumaris nitidior Nakane, 1963\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+        "before": {
+          "insect_id": "species-H912",
+          "family": "Chrysomelidae",
+          "family_jp": "ハムシ科",
+          "subfamily": "Donaciinae",
+          "subfamily_jp": "ネクイハムシ亜科",
+          "tribe": "Donaciini",
+          "tribe_jp": "",
+          "genus": "Plateumaris",
+          "subgenus": "",
+          "species": "nitidior",
+          "subspecies": "",
+          "author": "Nakane",
+          "year": "1963",
+          "japanese_name": "",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Plateumaris nitidior Nakane, 1963",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+        },
+        "sha": "af881ac90e2818232284fe464b8d9878df24e87e61066fca1cbcfca424368e7d"
+      }
+    ]
+  }
+}

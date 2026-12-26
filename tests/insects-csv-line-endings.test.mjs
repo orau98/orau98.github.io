@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
 
+import { readStructural7Audit, projectStructural7PriorRaw } from '../scripts/lib/structural7History.mjs';
 import { normalizeCsvLineEndings } from '../src/utils/csvText.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -36,7 +37,16 @@ test('insects CSV parses every mixed-source row independently', () => {
     for (const retired of [20374, 20383, 20398, 20420, 20430]) {
       assert.ok(!ids.includes('species-' + retired));
     }
-    assert.equal(catalogRows.length, 9935, `${csvPath} should retain every original non-synonymized row`);
+    const structural = readStructural7Audit();
+    for (const {id} of structural.table.retired) assert.ok(!ids.includes(id));
+    const oldParsed = Papa.parse(projectStructural7PriorRaw(raw, 'insects', {strict:true}), {header:true,skipEmptyLines:true});
+    assert.deepEqual(oldParsed.errors, []);
+    const catalogPrior = oldParsed.data.filter(({ insect_id }) => {
+      const number = /^species-(\d+)$/.exec(insect_id);
+      return !number || Number(number[1]) <= 23159;
+    });
+    assert.equal(catalogPrior.length, 9935, `${csvPath} exact predecessor should retain each original row`);
+    assert.equal(catalogRows.length, 9935 - structural.table.retired.length, `${csvPath} should retain every original non-retired row`);
     assert.equal(
       catalogRows.filter((row) => row.family === 'Cerambycidae').length,
       1165,

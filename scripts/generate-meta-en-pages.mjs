@@ -21,6 +21,7 @@ import {
   getPrimaryEnglishName,
   slugifyScientificLabel,
 } from './lib/englishNaming.mjs';
+import { queueStructural7Redirects } from './lib/structural7Redirects.mjs';
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 import {
   BASE_ORIGIN,
@@ -429,6 +430,7 @@ async function generateEnglishMetaPages() {
     usedInsectSlugsByType,
     legacyRedirects,
   });
+  const structural7Noindex=queueStructural7Redirects({locale:'en',canonicalById:insectEntriesById,resolveTarget:i=>i.cleanHref,legacyRedirects,publicDir:PUBLIC_DIR});
   const { plantEntries, plantRouteMap, legacyPlantNoindexPaths } = writePlantPages({
     plantRecords,
     hostPlantsMap,
@@ -450,7 +452,7 @@ async function generateEnglishMetaPages() {
     lang: 'en',
     logPrefix: '[meta-en]',
     pageOptions: (routePath) => ({
-      noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath),
+      noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath) || structural7Noindex.has(routePath),
     }),
   });
   writeRouteMap('seo-route-map.insects.json', insectRouteMap);

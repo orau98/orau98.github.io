@@ -2392,7 +2392,6 @@ species-20336,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜�
 species-20337,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Fabriciana,,adippe,,[Denis et Schiffermüller],1775,ウラギンヒョウモン,,,,"Fabriciana adippe [Denis et Schiffermüller], 1775",,,
 species-20338,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Fabriciana,,nerippe,,C. Felder et R. Felder,1862,オオウラギンヒョウモン,,,,"Fabriciana nerippe C. Felder et R. Felder, 1862",,,
 species-20339,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Argyreus,,hyperbius,,Linnaeus,1763,ツマグロヒョウモン,,,,"Argyreus hyperbius Linnaeus, 1763",,,
-species-2034,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Rudisociaria,,sp. 2,,,,チビクリオビヒメハマキ,,,-,Rudisociaria sp. 2,,,"文献での暫定表記は「Rudisociaria sp. 2 of Nasu, 2013」。"
 species-20340,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Argyreus,,childreni,,,,ウラベニヒョウモン,,,,Argyreus childreni,,,
 species-20341,Nymphalidae,タテハチョウ科,Heliconiinae,ドクチョウ亜科,,,Cupha,,erymanthis,,(Drury),1773,タイワンキマダラ,,,,"Cupha erymanthis (Drury, 1773)",,,
 species-20342,Nymphalidae,タテハチョウ科,Limenitidinae,イチモンジチョウ亜科,,,Ariadne,,ariadne,,Linnaeus,1763,カバタテハ,,,,"Ariadne ariadne Linnaeus, 1763",,,
@@ -2510,8 +2509,6 @@ species-20452,Tineidae,ヒロズコガ科,Tineinae,ヒロズコガ亜科,,,Monop
 species-20453,Psychidae,ミノガ科,,,,,Diplodoma,,herminata,,,,,,,,Diplodoma herminata,,,
 species-20454,Psychidae,ミノガ科,,,,,Proutia,,nigra,,Saigusa & Sugimoto,2014,名前変更,,,,"Proutia nigra Saigusa & Sugimoto, 2014",,,
 species-20455,Psychidae,ミノガ科,,,,,Striglocyrbasia,,meguae,,Sugimoto & Saigusa,2001,トミナガクロミノガ,,,,"Striglocyrbasia meguae Sugimoto & Saigusa, 2001",,,
-species-20457,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,ulmi,,Kumata,1982,ハルニレハマキホソガ,,,,"Caloptilia ulmi Kumata, 1982",,,
-species-20458,Gracillariidae,ホソガ科,Gracillariinae,ホソガ亜科,,,Caloptilia,,issikii,,Kumata,1982,"ハンノナガホソガ, マエモンハンノハマキホソガ",,,,"Caloptilia issikii Kumata, 1982",,,
 species-20459,Gracillariidae,ホソガ科,,,,,Rhadinoptilia,,camphorae,,,,クスノハマキホソガ,,,,Rhadinoptilia camphorae,,,
 species-2046,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Olethreutini,ヒメハマキガ族,Lobesia,Lomaschiza,candida,,Diakonoff,1973,ミナミホソバヒメハマキ,,,,"Lobesia candida Diakonoff, 1973",,,
 species-20461,Geometridae,シャクガ科,Desmobathrinae,ホソシャク亜科,,,Eumelea,,biflavata,,Warren,1896,オビベニホソシャク,オビベニホソシャク; オビベニホソシャク (改称),オビベニホシシャク,,"Eumelea biflavata Warren, 1896",,,
@@ -2712,7 +2709,6 @@ species-2090,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-20905,Coleophoridae,ツツミノガ科,,,,,Coleophora,,kamchatica,,(Anikin),1999,ユウガギクハナツツミノガ,,,,"Coleophora kamchatica (Anikin, 1999)",,,
 species-2091,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Enarmoniini,カギバヒメハマキガ族,Ancylis,,comptana,,(Frölich),1828,イチゴカギバヒメハマキ,,,,"Ancylis comptana (Frölich, 1828)",,,
 species-2092,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Enarmoniini,カギバヒメハマキガ族,Ancylis,,apicella,,(Denis & Schiffermüller),1775,タテスジカギバヒメハマキ,,,,"Ancylis apicella (Denis & Schiffermüller, 1775)",,,
-species-2093,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Enarmoniini,カギバヒメハマキガ族,Ancylis,,sp. 2,,,,ツマキカギバヒメハマキ,,,,Ancylis sp. 2,,,"文献での暫定表記は「Ancylis sp. 2 of Oku, 2003」。"
 species-20938,Sesiidae,スカシバガ科,Sesiinae,スカシバガ亜科,,,Melittia,,formosana,,,,タイワンモモブトスカシバ,,,,Melittia formosana,,,
 species-20939,Sesiidae,スカシバガ科,Sesiinae,スカシバガ亜科,,,Melittia,,nagaii,,,,ルリオオモモブトスカシバ,,,,Melittia nagaii,,,
 species-2094,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Enarmoniini,カギバヒメハマキガ族,Coenobiodes,,abietiella,,(Matsumura),1931,イチイヒメハマキ,,マツチビヒメハマキ,マツチビハマキ、イチイハマキ,"Coenobiodes abietiella (Matsumura, 1931)",,,
@@ -9522,7 +9518,6 @@ species-H885,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H886,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Galleruca,,annulicornis,,Baly,1874,,,,,"Galleruca annulicornis Baly, 1874",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H887,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,humeralis,,(Chen),1942,,,,,"Pyrrhalta humeralis (Chen, 1942)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H888,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Tricholochmaea,,semifulva,,(Jacoby),1885,サクラケブカハムシ,,,,"Tricholochmaea semifulva (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H889,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Lochmaea,Tricholochmaea,takeii,,Chûjô,1950,,,,,"Lochmaea (Tricholochmaea) takeii Chûjô, 1950",,"Tricholochmaea takeii (Chûjô, 1950)",日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H890,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Tricholochmaea,,yoshimotoi,,(Kimoto & Gressitt),1966,,,,,"Tricholochmaea yoshimotoi (Kimoto & Gressitt, 1966)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H891,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Pyrrhalta,,seminigra,,(Jacoby),1885,,,,,"Pyrrhalta seminigra (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H892,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,femoralis,,(Motschulsky),1857,,,,,"Aulacophora femoralis (Motschulsky, 1857)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9530,7 +9525,6 @@ species-H893,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H894,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Hoplosaenidea,,miyatakei,,Kimoto & Gressitt,1966,,,,,"Hoplosaenidea miyatakei Kimoto & Gressitt, 1966",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H895,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taumacera,,tibialis,,(Jacoby),1885,,,,トゲアシヒゲナガハムシ,"Taumacera tibialis (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H896,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Haplosomoides,,abdominalis,,Kimoto,1984,,,,,"Haplosomoides abdominalis Kimoto, 1984",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H897,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Monolepta,,tsushimanum,,Kimoto,1965,,,,,"Monolepta tsushimanum Kimoto, 1965",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H898,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Paraulaca,,angulicollis,,(Motschulsky),1853,,,,,"Paraulaca angulicollis (Motschulsky, 1853)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H899,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Paridea,,quadriplagiata,,(Baly),1874,,,,,"Paridea quadriplagiata (Baly, 1874)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H900,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Calomicrus,,akkoae,,Chûjô,1954,ヒメルリヒゲナガハムシ,,,,"Calomicrus akkoae Chûjô, 1954",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
@@ -9545,7 +9539,6 @@ species-H908,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruch
 species-H909,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchidius,,lespedezoe,,(Iablokoff-Khnzorian),1974,,,,,"Bruchidius lespedezoe (Iablokoff-Khnzorian, 1974)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H910,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Bruchini,,Bruchus,,maculipes,,Pic,1927,クロマメゾウムシ,,,,"Bruchus maculipes Pic, 1927",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H911,Chrysomelidae,ハムシ科,Bruchinae,マメゾウムシ亜科,Kytorhinini,,Kytorhinus,,sharpianus,,Bridwell,1932,,,,,"Kytorhinus sharpianus Bridwell, 1932",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H912,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Donaciini,,Plateumaris,,nitidior,,Nakane,1963,,,,,"Plateumaris nitidior Nakane, 1963",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H913,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Haemoniini,,Macroplea,,japana,,(Jacoby),1885,キイロネクイハムシ,,,,"Macroplea japana (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H914,Chrysomelidae,ハムシ科,Donaciinae,ネクイハムシ亜科,Haemoniini,,Macroplea,,mutica,,(Fabricius),1792,キタキイロネクイハムシ,,,,"Macroplea mutica (Fabricius, 1792)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H915,Chrysomelidae,ハムシ科,Criocerinae,クビボソハムシ亜科,Criocerini,,Lilioceris,,theana,,(Reitter),1898,,,,,"Lilioceris theana (Reitter, 1898)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
