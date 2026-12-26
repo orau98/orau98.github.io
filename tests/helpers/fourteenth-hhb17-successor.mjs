@@ -1,3 +1,4 @@
+import {projectMemo1PriorRaw,projectMemo1PriorRows,projectMemo1PriorBib} from './fifteenth-memo1-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -9,6 +10,7 @@ const rowText=x=>x.toString('utf8');
 const same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
 export function projectFourteenthPriorRaw(input,table,{strict=false}={}){
  if(table!=='hostplants')return input;
+ input=projectMemo1PriorRaw(input,table);
  const f=hhb17.raw_delta, t=rowText(input), hash=sha(input);
  if(hash!==f.after_sha256){
   if(strict||hhb17.rows.some(r=>r.corrected_text&&t.includes(r.corrected_text)))assert.equal(hash,f.after_sha256,'exact HHB17 successor');
@@ -26,6 +28,7 @@ export function projectFourteenthPriorRaw(input,table,{strict=false}={}){
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectFourteenthPriorHostRows(input){
+ input=projectMemo1PriorRows(input,'hostplants');
  const f=hhb17.raw_delta,m=new Map(input.map(r=>[r.record_id,r]));
  if(!hhb17.rows.some(r=>r.after!==null&&same(m.get(r.id),r.after)))return input;
  assert.equal(input.length,f.after_count);
@@ -36,6 +39,7 @@ export function projectFourteenthPriorHostRows(input){
  assert.equal(prior.length,f.before_count);return prior;
 }
 export function projectFourteenthPriorBibliography(path,input,{strict=false}={}){
+ input=projectMemo1PriorBib(path,input);
  const f=hhb17.bibliography[path];if(!f)return input;
  const t=rowText(input),hash=sha(input);
  if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact HHB17 bibliography successor');return input;}

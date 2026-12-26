@@ -1,3 +1,4 @@
+import {memo1,projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
 import {hhb17,projectFourteenthPriorRaw} from './helpers/fourteenth-hhb17-successor.mjs';
 import {myrica6024} from './helpers/jhj154-myrica-gale-successor.mjs';
 import {tamadera21795} from './helpers/tamadera2025-21795-successor.mjs';
@@ -248,7 +249,23 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.deepEqual(hhbExplicit,new Set(['hostplant-007267','hostplant-007268']));
   assert.deepEqual(hhbArchived,new Set(['hostplant-007277','hostplant-007278']));
   const hhbHistoricalCoverage=hhbExplicit.size+hhbArchived.size;
-  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount + hhbHistoricalCoverage > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction + ${hhbHistoricalCoverage} exact HHB17 historical observations`);
+  const memoPriorRaw=projectMemo1PriorRaw(fs.readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url)),'hostplants',{strict:true});
+  const memoPrior=Papa.parse(memoPriorRaw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(memoPrior.errors,[]);
+  const memoPriorMap=new Map(memoPrior.data.map(r=>[r.record_id,r]));
+  const memoPriorModel=convertNormalizedDataToStandardFormat(readCsv('../normalized_data/insects.csv'),memoPrior.data,[]);
+  const memoDisplay=new Set(Object.values(memoPriorModel).flat().flatMap(i=>i.hostPlantsDetailed||[]).map(r=>r.recordId));
+  const memoExplicit=new Set(),memoArchived=new Set();
+  for(const c of memo1.tables.hostplants.rows){
+    assert.deepEqual(memoPriorMap.get(c.id),c.before,c.id);
+    if(c.after){assert.deepEqual(currentRows.get(c.id),c.after,c.id);assert.ok(records.has(c.id),c.id);}else assert(!currentRows.has(c.id)&&!records.has(c.id));
+    if(c.before.observation_type!=='')continue;
+    assert.ok(memoDisplay.has(c.id)&&!corrected.has(c.id),c.id);
+    if(c.after){assert.equal(c.after.observation_type,'文献');memoExplicit.add(c.id);}else memoArchived.add(c.id);
+  }
+  assert.deepEqual(memoExplicit,new Set(['hostplant-007252','hostplant-007254']));
+  assert.deepEqual(memoArchived,new Set(['hostplant-007251']));
+  const memoHistoricalCoverage=memoExplicit.size+memoArchived.size;
+  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount + hhbHistoricalCoverage + memoHistoricalCoverage > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction + ${hhbHistoricalCoverage} exact HHB17 historical observations + ${memoHistoricalCoverage} exact Memo1 historical observations`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');

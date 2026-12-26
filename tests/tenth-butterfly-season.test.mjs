@@ -1,3 +1,4 @@
+import {projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -8,7 +9,7 @@ const sha=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const parse=raw=>{const {data,errors}=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(errors,[]);return new Map(data.map(r=>[r.record_id,r]));};
 test('Ypthima riukiuana: archive erroneous adjacent species season and retain exact original supported note',()=>{
- const raw=read('normalized_data/general_notes.csv');assert.deepEqual(raw,read('public/general_notes.csv'));assert.equal(sha(raw),tenth.after_sha256);
+ const successor=read('normalized_data/general_notes.csv');assert.deepEqual(successor,read('public/general_notes.csv'));const raw=projectMemo1PriorRaw(successor,'general_notes',{strict:true});assert.equal(sha(raw),tenth.after_sha256);
  const before=projectTenthPriorRaw(raw,'general_notes',{strict:true});assert.equal(sha(before),tenth.before_sha256);
  const live=parse(raw),prior=parse(before);assert.equal(live.size,tenth.after_count);assert.equal(prior.size,tenth.before_count);assert.deepEqual([...projectTenthPriorNoteMap(live)],[...prior]);
  const id=tenth.before.record_id;assert.deepEqual(prior.get(id),tenth.before);assert(!live.has(id));assert.equal(tenth.after,null);

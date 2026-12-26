@@ -1,3 +1,4 @@
+import {projectMemo1PriorRows} from './helpers/fifteenth-memo1-successor.mjs';
 import {projectText5Map} from './helpers/standard-moth-note-text5-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -12,7 +13,7 @@ const read = file => {
   assert.deepEqual(parsed.errors, []);
   return parsed.data;
 };
-const allRows = read('normalized_data/general_notes.csv');
+const allRows = projectMemo1PriorRows(read('normalized_data/general_notes.csv'),'general_notes');
 const allNotes = new Map(allRows.map(row => [row.record_id, row]));
 assert.equal(allNotes.size, allRows.length);
 const current = notesBeforeSugi(notesBeforeSourceRoleCorrections(projectText5Map(allNotes)));
