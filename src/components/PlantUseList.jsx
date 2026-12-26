@@ -33,6 +33,18 @@ const observationBadges = (evidence, isEnglish) => (
   </span>
 );
 
+export const PlantUseSources = ({ sources, label, isEnglish, isCollection = false }) => (
+  <SourceReferenceList
+    label={label}
+    isEnglish={isEnglish}
+    items={getPlantSourceDetails(sources)}
+    renderDetails={(source) => ({
+      badges: !isCollection && observationBadges(groupObservationEvidence(source.records, isEnglish), isEnglish),
+      notes: source.notes.map((note) => <p className="break-words text-ink-muted" key={note}>{note}</p>),
+    })}
+  />
+);
+
 const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollection }) => {
   const isEnglish = isEnglishLocale(locale);
   const sourcePanelId = useId();
@@ -87,15 +99,7 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollecti
       {hasDetails && (
         <div id={sourcePanelId} hidden={!isOpen}>
           {isOpen && (
-            <SourceReferenceList
-              label={sourceLabel}
-              isEnglish={isEnglish}
-              items={getPlantSourceDetails(sources)}
-              renderDetails={(source) => ({
-                badges: !isCollection && observationBadges(groupObservationEvidence(source.records, isEnglish), isEnglish),
-                notes: source.notes.map((note) => <p className="break-words text-ink-muted" key={note}>{note}</p>),
-              })}
-            />
+            <PlantUseSources sources={sources} label={sourceLabel} isEnglish={isEnglish} isCollection={isCollection} />
           )}
         </div>
       )}

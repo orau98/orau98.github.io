@@ -16,6 +16,7 @@ test('reuses shape geometry independently of the icon frame and document order',
   assert.equal(first, `<svg ${frame}><use href="/assets/icons.svg?v=1&amp;b=2#${id}"/></svg>`);
   assert.equal(second, `<svg ${wider}><use href="/assets/icons.svg?v=1&amp;b=2#${id}"/></svg>`);
   assert.equal(sprite.svg(), `<svg xmlns="http://www.w3.org/2000/svg"><symbol id="${id}" ${box}>${path}</symbol></svg>`);
+  assert.equal(sprite.compact(icon(path, `xmlns="http://www.w3.org/2000/svg" ${frame}`)), first);
   assert.equal(sprite.compact(first), first);
   const other = createProfileIconSprite('/i.svg');
   assert.ok(other.compact(icon(path, wider)).includes('#' + id));

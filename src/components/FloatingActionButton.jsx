@@ -11,7 +11,8 @@ import {
   clearSectionHash,
 } from '../utils/sectionNavigation';
 
-const FloatingActionButton = () => {
+const FloatingActionButton = ({ besideBackLink = false }) => {
+  const [atStart, setAtStart] = useState(true);
   const [isOpen, setIsOpen] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const [tocItems, setTocItems] = useState([]);
@@ -38,13 +39,16 @@ const FloatingActionButton = () => {
   useEffect(() => {
     if (!isVisible || typeof window === 'undefined') return undefined;
     let lastY = window.scrollY;
+    if (besideBackLink) setAtStart(lastY < 56);
     let ticking = false;
     const update = () => {
       ticking = false;
       const y = window.scrollY;
+      if (besideBackLink) setAtStart(y < 56);
       const delta = y - lastY;
       if (Math.abs(delta) < 8) return;
-      setIsScrollHidden(delta > 0 && y > 240);
+      const threshold = besideBackLink && window.innerWidth < 640 ? 55 : 240;
+      setIsScrollHidden(delta > 0 && y > threshold);
       lastY = y;
     };
     const onScroll = () => {
@@ -54,7 +58,7 @@ const FloatingActionButton = () => {
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-  }, [isVisible]);
+  }, [isVisible, besideBackLink]);
 
   // Close menu when location changes
   useEffect(() => {
@@ -88,15 +92,15 @@ const FloatingActionButton = () => {
     const possibleSections = [
       { id: 'plant-photos', label: isEnglish ? 'Photos' : '写真', icon: 'M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 002 2v12a2 2 0 002 2z' },
       { id: 'basic-info', label: isEnglish ? 'Overview' : '基本情報', icon: 'M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z' },
-      { id: 'plant-profile', label: isEnglish ? 'Profile' : '解説', icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
+      { id: 'plant-profile', label: isEnglish ? 'Traits' : '特徴', icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
       { id: 'host-plants', label: isEnglish ? 'Host plants' : '食草・食樹', icon: 'M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z' },
       { id: 'adult-season', label: isEnglish ? 'Adult season' : '発生時期', icon: 'M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z' },
       { id: 'ecology', label: isEnglish ? 'Ecology' : '生態情報', icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z' },
       { id: 'distribution', label: isEnglish ? 'Distribution records' : '分布記録', icon: 'M12 21s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z M14.5 9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z' },
       { id: 'classification-members', label: isEnglish ? 'Relatives' : '同じ分類の植物', icon: 'M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10' },
       { id: 'related-insects', label: isEnglish ? 'Related insects' : '関連昆虫', icon: 'M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1' },
-      { id: 'observation-map', label: isEnglish ? 'Observation map' : '観察記録マップ', icon: 'M12 21s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z M14.5 9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z' },
-      { id: 'plant-network', label: isEnglish ? 'Network' : 'ネットワーク', icon: 'M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10' },
+      { id: 'observation-map', label: isEnglish ? 'Observation map' : (normalizedPathname.startsWith('/plant/') ? '観察記録' : '観察記録マップ'), icon: 'M12 21s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z M14.5 9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z' },
+      { id: 'plant-network', label: isEnglish ? 'Network' : '関係図', icon: 'M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10' },
       { id: 'food-web', label: isEnglish ? 'Network' : 'ネットワーク', icon: 'M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10' },
       { id: 'share', label: isEnglish ? 'Share' : '共有', icon: 'M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z' }
     ];
@@ -129,7 +133,7 @@ const FloatingActionButton = () => {
       cancelled = true;
       if (timer) clearTimeout(timer);
     };
-  }, [isDetailPage, isEnglish, location.pathname]);
+  }, [isDetailPage, isEnglish, normalizedPathname]);
 
   useEffect(() => {
     if (!isVisible) {
@@ -162,7 +166,9 @@ const FloatingActionButton = () => {
 
   if (!isVisible) return null;
 
-  const isFabHidden = isScrollHidden && !isOpen;
+  // 小画面の植物詳細では、写真や出典に重ならないよう冒頭だけ戻るリンクの隣に置く。
+  const beside = besideBackLink && atStart;
+  const isFabHidden = isScrollHidden && !isOpen && !beside;
   return (
     <>
       {/* Keep the viewport backdrop outside the translated FAB. A transformed
@@ -178,7 +184,7 @@ const FloatingActionButton = () => {
           }}
         />
       )}
-    <div className={`fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 md:right-6 z-[70] flex flex-col items-end gap-3 transition-all duration-300 ${
+    <div className={`${beside ? 'max-sm:absolute max-sm:bottom-auto max-sm:right-0 max-sm:top-0' : ''} fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 md:right-6 z-[70] flex flex-col items-end gap-3 transition-all duration-300 ${
       isFabHidden ? 'pointer-events-none translate-y-24 opacity-0' : 'translate-y-0 opacity-100'
     }`}
       inert={isFabHidden ? true : undefined}
@@ -191,7 +197,7 @@ const FloatingActionButton = () => {
         aria-hidden={!isOpen}
         // 閉じたメニューがレイアウト上の場所を取らないよう、ボタンの上に重ねて置く
         // （目次の項目が読み込まれるたびに固定枠の大きさが変わり、画面のずれとして計測されていた）
-        className={`absolute bottom-full right-0 z-[70] mb-3 flex max-h-[calc(100dvh_-_max(1rem,env(safe-area-inset-bottom))_-_4.25rem_-_max(1rem,env(safe-area-inset-top)))] flex-col items-end gap-3 transition-all duration-300 origin-bottom ${
+        className={`${beside ? 'max-sm:bottom-auto max-sm:top-full max-sm:mt-3 max-sm:max-h-[calc(100dvh_-_10rem)] max-sm:origin-top' : ''} absolute bottom-full right-0 z-[70] mb-3 flex max-h-[calc(100dvh_-_max(1rem,env(safe-area-inset-bottom))_-_4.25rem_-_max(1rem,env(safe-area-inset-top)))] flex-col items-end gap-3 transition-all duration-300 origin-bottom ${
           isOpen
             ? 'opacity-100 scale-100 translate-y-0'
             : 'opacity-0 scale-90 translate-y-10 pointer-events-none'

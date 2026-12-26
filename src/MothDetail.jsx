@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { useParams, useNavigate, useLocation, Link } from 'react-router-dom';
 import ImageModal from './components/ImageModal';
 import InsectNotFound from './components/InsectNotFound';
+import RelationshipHeader from './components/ui/RelationshipHeader';
 import InsectPhotoPanel from './components/InsectPhotoPanel';
 import RouteLoadingFallback from './components/RouteLoadingFallback';
 import InsectDetailNoteList from './components/InsectDetailNoteList';
@@ -528,31 +529,19 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
               >
                 {({ body, headingId, hasFlowerVisits, countLabel }) => (
                   <>
-                    <div className="p-4 bg-emerald-500/10 dark:bg-emerald-500/20 border-b border-emerald-200/30 dark:border-emerald-700/30">
-                      <div className="flex items-center space-x-3">
-                        <div className="p-2 bg-emerald-500 rounded-lg">
-                          <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
-                          </svg>
-                        </div>
-                        <h2 className="text-xl font-bold text-emerald-600 dark:text-emerald-400">
-                          {/* 訪花の記録がない種は「食草・食樹」だけにし、下の小見出しと件数もここにまとめる */}
-                          <span id={headingId}>
-                            {hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
-                              : hasFlowerVisits ? (isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花')
-                              : (isEnglish ? 'Host plants' : '食草・食樹')}
-                          </span>
-                          {moth.isMonophagous && (
-                            <span className="ml-2 inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
-                              {isEnglish ? 'Monophagous' : '単食性'}
-                            </span>
-                          )}
-                        </h2>
-                        {countLabel && (
-                          <span className="flex-1 whitespace-nowrap text-right text-xs tabular-nums text-ink-muted">{countLabel}</span>
-                        )}
-                      </div>
-                    </div>
+                    <RelationshipHeader countLabel={countLabel}>
+                      {/* 訪花の記録がない種は「食草・食樹」だけにし、下の小見出しと件数もここにまとめる */}
+                      <span id={headingId}>
+                        {hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
+                          : hasFlowerVisits ? (isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花')
+                          : (isEnglish ? 'Host plants' : '食草・食樹')}
+                      </span>
+                      {moth.isMonophagous && (
+                        <span className="ml-2 inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
+                          {isEnglish ? 'Monophagous' : '単食性'}
+                        </span>
+                      )}
+                    </RelationshipHeader>
                     <div className="px-4 pt-4">{body}</div>
                   </>
                 )}

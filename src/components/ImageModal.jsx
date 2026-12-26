@@ -24,7 +24,6 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
       image?.src,
     ].filter(Boolean)));
   }, [image]);
-  const [modalSrc, setModalSrc] = useState(modalCandidates[0] || '');
   const [modalCandidateIndex, setModalCandidateIndex] = useState(0);
   // ズーム表示（等倍fit ⇔ 2倍・スクロールでパン）。画像切替・閉時にリセット
   const [zoomed, setZoomed] = useState(false);
@@ -148,7 +147,6 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
 
   useEffect(() => {
     setModalCandidateIndex(0);
-    setModalSrc(modalCandidates[0] || '');
     setZoomed(false);
   }, [modalCandidates]);
 
@@ -185,7 +183,6 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
     const nextSrc = modalCandidates[nextIndex];
     if (nextSrc) {
       setModalCandidateIndex(nextIndex);
-      setModalSrc(nextSrc);
       if (event?.currentTarget) event.currentTarget.src = nextSrc;
       return;
     }
@@ -220,7 +217,7 @@ const ImageModal = ({ image, isOpen, onClose, onImageError, images = [], current
             ズーム中はコンテナ内スクロールでパンできる */}
         <div ref={imageViewportRef} className={zoomed ? 'overflow-auto max-h-[90vh] rounded-lg overscroll-contain' : ''}>
           <img
-            src={modalSrc}
+            src={modalCandidates[modalCandidateIndex] || modalCandidates[0]}
             alt={image.alt}
             className={zoomed
               ? 'max-w-none w-[200%] cursor-zoom-out rounded-lg shadow-2xl'

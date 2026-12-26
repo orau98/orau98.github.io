@@ -206,7 +206,7 @@ const PlantInsectList = ({
   const countText = (count) => (isEnglish ? `${count}` : `${count}種`);
 
   return (
-    <div data-plant-relation={cardKeyPrefix}>
+    <div id={`${cardKeyPrefix}-insects`} data-plant-relation={cardKeyPrefix} className="scroll-mt-24">
       <h2 className={`mb-4 text-xl font-bold sm:text-2xl ${titleClassName}`}>
         {title}{' '}
         <span className="whitespace-nowrap text-base font-medium">({countText(total)})</span>

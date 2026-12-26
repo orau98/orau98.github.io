@@ -1,6 +1,6 @@
 import fetchWithRetryShared from '../utils/fetchWithRetry';
 import { buildDataLiteAssetUrl } from '../utils/dataLitePlan';
-import { getPlantProfileBucketFile } from '../utils/speciesRecordKey';
+import { getPlantProfileBucketFile, getSpeciesBucketFile } from '../utils/speciesRecordKey';
 
 /**
  * 画面の途中で追加の小さなデータ（植物プロフィール本文など）を読むための共通口。
@@ -33,6 +33,16 @@ export const fetchDataLiteJson = (file) => {
     });
   cache.set(url, task);
   return task;
+};
+
+// 植物の冒頭に載せる昆虫の出典用。分類全体ではなく、該当IDを含むファイルだけを取る。
+export const loadPlantInsectRecord = async (collectionKey, id) => {
+  const manifest = await fetchDataLiteJson('manifest.json');
+  const count = manifest?.speciesBuckets?.[collectionKey];
+  if (!count || !id) return null;
+  const bucket = await fetchDataLiteJson(getSpeciesBucketFile(collectionKey, id, count));
+  const record = bucket?.records?.[id];
+  return record?.id === id ? record : null;
 };
 
 /**

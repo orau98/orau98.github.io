@@ -61,10 +61,13 @@ async function readLayout(tab, container, profile, english) {
       'the host-plant heading should appear once');
     assert.match(cardText, english ? /Quercuscrispula/i : /ミズナラ/);
   } else {
-    assert.match(cardText, english ? /PlantProfile/i : /解説・植物情報/);
+    assert.match(cardText, english ? /PlantProfile/i : /特徴/);
     assert.match(cardText, /落葉高木/);
     if (!english) {
-      const identity = compact(await body.locator('#basic-info').innerText());
+      const basic = body.locator('#basic-info');
+      assert.equal(await basic.locator('details summary').isVisible(), true, 'alias toggle');
+      assert.equal(await basic.locator('details p').isVisible(), false, 'aliases initially collapsed');
+      const identity = compact(await basic.textContent());
       assert.match(identity, /オオナラ、オオミノミズナラ、ナガバミズナラ/);
       assert.match(identity, /Quercuscrispula/);
     }

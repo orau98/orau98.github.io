@@ -21,7 +21,7 @@ export default function ObservationMapSection({ subject, related, isEnglish, col
       <header className={`flex flex-wrap items-center justify-between gap-2 px-4 py-3 sm:px-5 ${isOpen ? 'border-b border-line' : ''}`}>
         <h2 className="flex items-center gap-2 text-lg font-semibold text-ink">
           <MapIcon aria-hidden="true" className="h-5 w-5 text-brand-700" />
-          {isEnglish ? 'Observations in Japan' : '日本の観察記録マップ'}
+          {isEnglish ? 'Observations in Japan' : collapsible ? '観察記録' : '日本の観察記録マップ'}
         </h2>
         {collapsible && (
           <SectionToggle
