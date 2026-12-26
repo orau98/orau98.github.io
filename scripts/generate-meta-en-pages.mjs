@@ -452,7 +452,8 @@ async function generateEnglishMetaPages() {
     lang: 'en',
     logPrefix: '[meta-en]',
     pageOptions: (routePath) => ({
-      noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath) || structural7Noindex.has(routePath),
+      noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath) || (structural7Noindex.has(routePath)&&!routePath.endsWith('/index.html')),
+      preserveQueryAndHash: structural7Noindex.has(routePath)&&routePath.endsWith('/index.html'),
     }),
   });
   writeRouteMap('seo-route-map.insects.json', insectRouteMap);

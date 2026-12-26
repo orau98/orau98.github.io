@@ -6,7 +6,7 @@ import path from 'node:path';
 const defaultRoot=fileURLToPath(new URL('../../',import.meta.url));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const rowDigest=rs=>sha(JSON.stringify(rs.map(r=>Object.fromEntries(Object.keys(r).sort().map(k=>[k,r[k]])))));
-const digest='8ae9cb037add8be87ef2a581c84a9b7e140f8ee36e98ff4d0d28756a0264d15e';
+const digest='26319a2fed601c4ae38cca1229f55870661175775272f04d2894b398d89c17e4';
 export function readStructural7Audit(root=defaultRoot){
  const bytes=fs.readFileSync(path.join(root,'data/source_audits/structural7-draft-2026-12-27.json'));
  if(sha(bytes)!==digest)throw Error('Unexpected structural7 archive digest');

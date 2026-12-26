@@ -372,7 +372,7 @@ async function generateMetaPages() {
       publicDir: PUBLIC_DIR,
       lang: 'ja',
       logPrefix: '[meta]',
-      pageOptions: routePath=>({noindex:structural7Noindex.has(routePath)}),
+      pageOptions: routePath=>({noindex:structural7Noindex.has(routePath)&&!routePath.endsWith('/index.html'), preserveQueryAndHash:structural7Noindex.has(routePath)&&routePath.endsWith('/index.html')}),
     });
     logSummary({
       insects,

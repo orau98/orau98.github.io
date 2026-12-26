@@ -159,7 +159,7 @@
             false
           ],
           "proposedRedirectTo": "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/moth/ニレハマキホソガ/"
         },
         {
@@ -175,7 +175,7 @@
             false
           ],
           "proposedRedirectTo": "/en/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/moth/ニレハマキホソガ/"
         }
       ],
@@ -411,7 +411,7 @@
             false
           ],
           "proposedRedirectTo": "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/moth/イッシキハマキホソガ/"
         },
         {
@@ -427,7 +427,7 @@
             false
           ],
           "proposedRedirectTo": "/en/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/moth/イッシキハマキホソガ/"
         }
       ],
@@ -656,7 +656,7 @@
             false
           ],
           "proposedRedirectTo": "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/"
         },
         {
@@ -672,7 +672,7 @@
             false
           ],
           "proposedRedirectTo": "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/"
         }
       ],
@@ -898,7 +898,7 @@
             false
           ],
           "proposedRedirectTo": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/"
         },
         {
@@ -914,7 +914,7 @@
             false
           ],
           "proposedRedirectTo": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/"
         }
       ],
@@ -1121,7 +1121,7 @@
             false
           ],
           "proposedRedirectTo": "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/"
         },
         {
@@ -1137,7 +1137,7 @@
             false
           ],
           "proposedRedirectTo": "/en/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/leafbeetle/ヒメウスイロハムシ/"
         }
       ],
@@ -1319,7 +1319,7 @@
             false
           ],
           "proposedRedirectTo": "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/"
         },
         {
@@ -1335,7 +1335,7 @@
             false
           ],
           "proposedRedirectTo": "/en/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/leafbeetle/オオサクラケブカハムシ/"
         }
       ],
@@ -1515,7 +1515,7 @@
             false
           ],
           "proposedRedirectTo": "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/"
         },
         {
@@ -1531,7 +1531,7 @@
             false
           ],
           "proposedRedirectTo": "/en/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
-          "afterRobots": "noindex, follow",
+          "afterRobots": "index, follow",
           "afterCanonical": "https://orau98.github.io/en/leafbeetle/ツヤネクイハムシ/"
         }
       ],
@@ -1609,7 +1609,7 @@
       "outputPath": "/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
       "target": "/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
       "canonical": "https://orau98.github.io/moth/ニレハマキホソガ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1620,7 +1620,7 @@
       "outputPath": "/en/moth/%E3%83%8F%E3%83%AB%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
       "target": "/en/moth/%E3%83%8B%E3%83%AC%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
       "canonical": "https://orau98.github.io/en/moth/ニレハマキホソガ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1642,7 +1642,7 @@
       "outputPath": "/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
       "target": "/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
       "canonical": "https://orau98.github.io/moth/イッシキハマキホソガ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1653,7 +1653,7 @@
       "outputPath": "/en/moth/%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8A%E3%82%AC%E3%83%9B%E3%82%BD%E3%82%AC%2C%20%E3%83%9E%E3%82%A8%E3%83%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%8E%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/index.html",
       "target": "/en/moth/%E3%82%A4%E3%83%83%E3%82%B7%E3%82%AD%E3%83%8F%E3%83%9E%E3%82%AD%E3%83%9B%E3%82%BD%E3%82%AC/",
       "canonical": "https://orau98.github.io/en/moth/イッシキハマキホソガ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1675,7 +1675,7 @@
       "outputPath": "/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
       "target": "/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
       "canonical": "https://orau98.github.io/moth/ツマアカカギバヒメハマキ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1686,7 +1686,7 @@
       "outputPath": "/en/moth/%E3%83%84%E3%83%9E%E3%82%AD%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
       "target": "/en/moth/%E3%83%84%E3%83%9E%E3%82%A2%E3%82%AB%E3%82%AB%E3%82%AE%E3%83%90%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
       "canonical": "https://orau98.github.io/en/moth/ツマアカカギバヒメハマキ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1719,7 +1719,7 @@
       "outputPath": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
       "target": "/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
       "canonical": "https://orau98.github.io/moth/チビクリオビクロヒメハマキ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1730,7 +1730,7 @@
       "outputPath": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/index.html",
       "target": "/en/moth/%E3%83%81%E3%83%93%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%93%E3%82%AF%E3%83%AD%E3%83%92%E3%83%A1%E3%83%8F%E3%83%9E%E3%82%AD/",
       "canonical": "https://orau98.github.io/en/moth/チビクリオビクロヒメハマキ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1763,7 +1763,7 @@
       "outputPath": "/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/index.html",
       "target": "/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
       "canonical": "https://orau98.github.io/leafbeetle/ヒメウスイロハムシ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1774,7 +1774,7 @@
       "outputPath": "/en/leafbeetle/Monolepta%20tsushimanum%20Kimoto%2C%201965/index.html",
       "target": "/en/leafbeetle/%E3%83%92%E3%83%A1%E3%82%A6%E3%82%B9%E3%82%A4%E3%83%AD%E3%83%8F%E3%83%A0%E3%82%B7/",
       "canonical": "https://orau98.github.io/en/leafbeetle/ヒメウスイロハムシ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1796,7 +1796,7 @@
       "outputPath": "/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/index.html",
       "target": "/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
       "canonical": "https://orau98.github.io/leafbeetle/オオサクラケブカハムシ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1807,7 +1807,7 @@
       "outputPath": "/en/leafbeetle/Lochmaea%20(Tricholochmaea)%20takeii%20Ch%C3%BBj%C3%B4%2C%201950/index.html",
       "target": "/en/leafbeetle/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B1%E3%83%96%E3%82%AB%E3%83%8F%E3%83%A0%E3%82%B7/",
       "canonical": "https://orau98.github.io/en/leafbeetle/オオサクラケブカハムシ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1829,7 +1829,7 @@
       "outputPath": "/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/index.html",
       "target": "/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
       "canonical": "https://orau98.github.io/leafbeetle/ツヤネクイハムシ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
@@ -1840,7 +1840,7 @@
       "outputPath": "/en/leafbeetle/Plateumaris%20nitidior%20Nakane%2C%201963/index.html",
       "target": "/en/leafbeetle/%E3%83%84%E3%83%A4%E3%83%8D%E3%82%AF%E3%82%A4%E3%83%8F%E3%83%A0%E3%82%B7/",
       "canonical": "https://orau98.github.io/en/leafbeetle/ツヤネクイハムシ/",
-      "robots": "noindex, follow",
+      "robots": "index, follow",
       "kind": "taxonomy-merge"
     },
     {
