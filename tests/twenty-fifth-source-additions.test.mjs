@@ -1,3 +1,4 @@
+import { projectNext33PriorRaw, projectNext33PriorBib } from '../scripts/lib/next33History.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -16,7 +17,7 @@ test('8 exact source-audited records preserve prior bytes, roles, and all other 
  const counts={insects:0,hostplants:3,general_notes:5,plant_profiles:0};let delta=0,strict=0,edits=0;
  for(const [table,f] of Object.entries(future8.tables)){
   assert.equal(f.rows.length,counts[table]);
-  const raw=read('normalized_data/'+table+'.csv');if(table!=='plant_profiles')assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const latest=read('normalized_data/'+table+'.csv');if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));const raw=projectNext33PriorRaw(latest,table,{strict:true});assert.equal(sha(raw),f.after_sha256);
   const before=projectFuture8PriorRaw(raw,table,{strict:true});assert.equal(sha(before),f.before_sha256);
   const a=rows(raw),b=rows(before);assert.deepEqual(projectFuture8PriorRows(a,table),b);
   assert.equal(a.length,f.after_count);assert.equal(b.length,f.before_count);
@@ -43,7 +44,7 @@ test('8 exact source-audited records preserve prior bytes, roles, and all other 
  assert.equal(delta,6);assert.equal(strict,8);assert.equal(edits,2);
 });
 test('four new bibliography records and six reference sources preserve exact prior bytes',()=>{
- const f=future8.bibliography,raw=read('src/utils/bibliographySupplement.js');assert.equal(sha(raw),f.after_sha256);
+ const f=future8.bibliography,raw=projectNext33PriorBib('src/utils/bibliographySupplement.js',read('src/utils/bibliographySupplement.js'),{strict:true});assert.equal(sha(raw),f.after_sha256);
  assert.equal(sha(projectFuture8PriorBib('src/utils/bibliographySupplement.js',raw,{strict:true})),f.before_sha256);
  assert.throws(()=>projectFuture8PriorBib('src/utils/bibliographySupplement.js',Buffer.concat([raw,Buffer.from('\n')]),{strict:true}));
  assert.equal(f.additions.length,4);assert.equal(f.updates.length,0);

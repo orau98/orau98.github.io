@@ -1,3 +1,4 @@
+import { projectNext33PriorRows } from '../scripts/lib/next33History.mjs';
 import { beforeSakabeConsolidation } from './helpers/adult-ecology-history.mjs';
 import { audit as ecologyAudit } from './helpers/adult-ecology-history.mjs';
 import {memo1,projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
@@ -298,11 +299,12 @@ test('all retained normalized host records preserve source metadata instead of f
     'record-008015',
   ]);
   for (const id of ecologyArchived) assert.ok(!currentRows.has(id) && !records.has(id), id);
+  const ecologyHistoricalRows = new Map(projectNext33PriorRows(hosts, 'hostplants', { strict: true }).map(r=>[r.record_id,r]));
   const ecologyExplicit = new Set();
   for (const { before, after } of ecologyAudit.hosts.reviews.flatMap(review => review.rows)) {
     if (!before || before.observation_type || !after?.observation_type) continue;
     const key = before.record_id;
-    assert.deepEqual(currentRows.get(key), after, key);
+    assert.deepEqual(ecologyHistoricalRows.get(key), after, key);
     assert.ok(records.has(key) && !corrected.has(key), key);
     ecologyExplicit.add(key);
   }

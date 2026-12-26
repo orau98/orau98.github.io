@@ -1,3 +1,4 @@
+import { projectNext33PriorRows } from './next33History.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,6 +18,7 @@ export function readAdultEcologyAudit(root = fileURLToPath(new URL('../../', imp
 
 // 同じ種・同じ出典の全行を照合する。旧行の再混入、欠落、追加、部分修正は許容しない。
 export function verifyAdultEcologyRows(root, rows) {
+  rows = projectNext33PriorRows(rows, 'general_notes', { root, strict: true });
   const audit = readAdultEcologyAudit(root);
   const bySpecies = Map.groupBy(rows, row => row.insect_id);
   const byId = new Map(rows.map(row => [row.record_id, row]));
@@ -54,6 +56,7 @@ export function verifyAdultEcologyRows(root, rows) {
 }
 
 export function verifyAdultEcologyHosts(root, rows) {
+  rows = projectNext33PriorRows(rows, 'hostplants', { root, strict: true });
   const { hosts } = readAdultEcologyAudit(root);
   const byId = new Map(rows.map(row => [row.record_id, row]));
   if (byId.size !== rows.length) throw new Error('Duplicate hostplant id');

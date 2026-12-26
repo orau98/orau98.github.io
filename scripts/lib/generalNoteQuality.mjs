@@ -107,7 +107,13 @@ export function collectGeneralNoteIssues(row) {
     issues.push('reversed_longhorn_month_range');
   }
   SUBJECTIVE_PATTERNS.forEach(({ code, pattern }) => {
-    if (pattern.test(content)) issues.push(code);
+    // A published catalogue accession is specimen provenance, not a collector's
+    // subjective hobby comment. Exclude just that explicit noun phrase, while
+    // retaining the existing checks on all other words and all other note types.
+    const objectiveVoucher = code === 'collector_context' && row?.note_type === '分布'
+      && (row?.reference ?? '').toString().trim() && (row?.page ?? '').toString().trim();
+    const text = objectiveVoucher ? content.replace(/コレクションの標本[0-9]+-[0-9]+/g, '') : content;
+    if (pattern.test(text)) issues.push(code);
   });
   if (row?.note_type === '生態') {
     issues.push('legacy_note_type');

@@ -6521,4 +6521,175 @@ export const additionalBibliography = [
       "p. 111": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf#page=2"
     }
   },
+  {
+    "key": "hille-ris-lambers-1965-japanese-aphididae",
+    "type": "article",
+    "title": "On some Japanese Aphididae (Homoptera)",
+    "authors": [
+      "D. Hille Ris Lambers"
+    ],
+    "year": "1965",
+    "journal": "Tijdschrift voor Entomologie",
+    "volume": "108",
+    "issue": "7",
+    "pages": "189–203",
+    "url": "https://archive.org/download/biostor-49791/biostor-49791.pdf",
+    "pageLinks": {
+      "p. 191–192": "https://archive.org/download/biostor-49791/biostor-49791.pdf#page=3",
+      "pp. 191–192": "https://archive.org/download/biostor-49791/biostor-49791.pdf#page=3",
+      "p. 191": "https://archive.org/download/biostor-49791/biostor-49791.pdf#page=3",
+      "p. 192": "https://archive.org/download/biostor-49791/biostor-49791.pdf#page=4"
+    }
+  },
+  {
+    "key": "imura-2020-epitrix-hirtipennis",
+    "type": "article",
+    "title": "タバコノミハムシに対する各種殺虫剤の殺虫効果と本種成虫の生態に関する若干の知見",
+    "authors": [
+      "井村岳男"
+    ],
+    "year": "2020",
+    "journal": "関西病虫害研究会報",
+    "volume": "62",
+    "pages": "21–25",
+    "doi": "10.4165/kapps.62.21",
+    "url": "https://www.jstage.jst.go.jp/article/kapps/62/0/62_21/_pdf",
+    "pageLinks": {
+      "p. 21": "https://www.jstage.jst.go.jp/article/kapps/62/0/62_21/_pdf#page=1"
+    }
+  },
+  {
+    "key": "tanaka-2026-yamaguchi-chrysomelidae",
+    "type": "article",
+    "title": "山口県産ハムシ科目録",
+    "authors": [
+      "田中伸一"
+    ],
+    "year": "2026",
+    "journal": "豊田ホタルの里ミュージアム研究報告書",
+    "issue": "18",
+    "pages": "19–60",
+    "url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf",
+    "pageLinks": {
+      "p. 19": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=1",
+      "p. 20": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=2",
+      "p. 48": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=30"
+    }
+  },
+  {
+    "key": "saito-et-al-2024-chiba-ecological-garden-insects",
+    "type": "article",
+    "title": "生態園の昆虫—2020〜2023年の記録—",
+    "authors": [
+      "斉藤明子",
+      "尾崎煙雄",
+      "斉藤修",
+      "伴光哲",
+      "西内李佳",
+      "鈴木勝",
+      "大島健夫",
+      "樽宗一朗"
+    ],
+    "year": "2024",
+    "journal": "千葉中央博研究報告特別号",
+    "issue": "12",
+    "pages": "51–109",
+    "url": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf",
+    "pageLinks": {
+      "p. 51": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9",
+      "p. 62": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20",
+      "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54"
+    }
+  },
+  {
+    "key": "friese-moriuti-1968-argyresthia",
+    "authors": [
+      "Gerrit Friese",
+      "Sigeru Moriuti"
+    ],
+    "year": "1968",
+    "title": "Two new species of the Argyresthia (Argyresthiidae) from Japan",
+    "journal": "Tyô to Ga",
+    "volume": "19(1 & 2)",
+    "pages": "13–15",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/19/1-2/19_KJ00006596550/_pdf/-char/ja",
+    "type": "article",
+    "pageLinks": {
+      "p. 15": "https://www.jstage.jst.go.jp/article/lepid/19/1-2/19_KJ00006596550/_pdf/-char/ja#page=3"
+    }
+  },
+  {
+    "key": "arita-1992-pennisetia",
+    "authors": [
+      "Yutaka Arita"
+    ],
+    "year": "1992",
+    "title": "The Genus Pennisetia Dehne (Lepidoptera, Sesiidae) of Japan",
+    "journal": "Japanese Journal of Entomology",
+    "volume": "60(2)",
+    "pages": "449–462",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10654346",
+    "type": "article",
+    "pageLinks": {
+      "p. 460": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10654346#page=12"
+    }
+  },
+  {
+    "key": "matsumura-1927-daisetsu-moths",
+    "type": "article",
+    "title": "A List of Moths collected on Mt.Daisetsu, with the Descriptions of new Species",
+    "authors": [
+      "S. Matsumura"
+    ],
+    "year": "1927",
+    "journal": "Insecta matsumurana",
+    "volume": "1",
+    "issue": "3",
+    "pages": "109–119",
+    "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf",
+    "pageLinks": {
+      "pp. 117–118": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=10",
+      "p. 117": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=10",
+      "p. 118": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=11"
+    }
+  },
+  {
+    "key": "yoshimatsu-et-al-2015-inoue-pyraloidea-collection",
+    "type": "article",
+    "title": "A list of specimens of Pyraloidea (Insecta: Lepidoptera) of Dr. Hiroshi Inoue preserved in the National Institute for Agro-Environmental Sciences",
+    "authors": [
+      "Shin-ichi Yoshimatsu",
+      "Yukinobu Nakatani",
+      "Hiraku Yoshitake"
+    ],
+    "year": "2015",
+    "journal": "Bulletin of the National Institute for Agro-Environmental Sciences",
+    "volume": "34",
+    "pages": "101–142",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100",
+    "pageLinks": {
+      "p. 115": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=15",
+      "p. 114": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=14",
+      "p. 102": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=2"
+    }
+  },
+  {
+    "key": "kuroko-liu-2005-cosmopterix",
+    "type": "article",
+    "title": "A study of Chinese Cosmopterix Hübner (Lepidoptera, Cosmopterigidae), with descriptions of new species",
+    "authors": [
+      "Hiroshi Kuroko",
+      "Youqiao Liu"
+    ],
+    "year": "2005",
+    "journal": "Tyô to Ga",
+    "volume": "56",
+    "issue": "2",
+    "pages": "131–144",
+    "doi": "10.18984/lepid.56.2_131",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/56/2/56_KJ00005425781/_article/-char/en",
+    "pageLinks": {
+      "p. 143": "https://www.jstage.jst.go.jp/article/lepid/56/2/56_KJ00005425781/_pdf#page=13"
+    }
+  },
 ];

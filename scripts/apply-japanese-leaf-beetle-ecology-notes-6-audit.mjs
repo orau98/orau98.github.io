@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import {projectGuard30Predecessor} from './lib/guard30History.mjs';
+import {readNext33Audit, projectNext33PriorRows} from './lib/next33History.mjs';
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -238,6 +239,29 @@ function parseOutput(output, idColumn) {
 // Reverse the complete, exact later source6 refinement only for this historical
 // validation. Partial successors and any modified postimage fail closed.
 function projectSource6PriorRows(sourceHosts, sourceNotes, tables) {
+  // A full latest source-verified successor can be viewed at the prior
+  // snapshot for replay validation, but not rewritten. Older replay fixtures
+  // without any of the new IDs never use this branch.
+  const latest = readNext33Audit();
+  const cohort = [
+    ['hosts', 'hostplants'], ['notes', 'general_notes'],
+  ];
+  const newest = cohort.some(([name, key]) =>
+    latest.tables[key].rows.some(row => row.before === null && tables[name].byId.has(row.id)));
+  if (newest) {
+    const historical = {...tables};
+    try {
+      for (const [name, key] of cohort) {
+        const rows = projectNext33PriorRows(tables[name].rows.map(row=>plainRow(row,tables[name].parsed.header)),key,{strict:true});
+        historical[name]={...tables[name],rows,byId:new Map(rows.map(row=>[row.record_id,row]))};
+      }
+    } catch (error) {
+      throw new Error('Source6 notes drifted or mix exact later records: '+error.message);
+    }
+    tables=historical;
+    sourceHosts=tables.hosts.rows.filter(row=>hasReference(row.reference,SOURCE));
+    sourceNotes=tables.notes.rows.filter(row=>hasReference(row.reference,SOURCE));
+  }
   const bytes = fs.readFileSync(SOURCE_ROLE_LEDGER_PATH);
   if (sha256(bytes) !== SOURCE_ROLE_LEDGER_SHA) throw new Error('Source6 successor ledger SHA mismatch');
   const ledger = JSON.parse(bytes);

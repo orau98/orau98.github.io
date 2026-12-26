@@ -4433,7 +4433,7 @@ note-1003260,species-6043,出現時期,年1化。11月下旬頃から羽化し�
 note-1003261,species-6043,生態情報,ウバメガシの自生する照葉樹林を主な生息地とする。主に糖蜜で得られるが、灯火にも飛来する。,日本産蛾類標準図鑑2,355,
 note-1003262,species-6044,出現時期,年1化。10〜11月に出現し、成虫では越冬しない。,日本産蛾類標準図鑑2,355,
 note-999127,species-6045,出現時期,年1化。10〜11月に羽化し、成虫で越冬して翌年5月頃まで見られる。,日本産蛾類標準図鑑2,355,
-note-1003264,species-6046,出現時期,年1化。10〜11月に出現し、暖地では生き残った成虫が12月頃まで見られる。,日本産蛾類標準図鑑2,355,
+note-1003264,species-6046,出現時期,年1化。10〜11月に出現し、暖地では生き残った成虫が2月頃まで見られる。,日本産蛾類標準図鑑2,355,
 note-1003265,species-6046,生態情報,灯火にはあまり飛来せず、主に糖蜜で得られる。,日本産蛾類標準図鑑2,355,
 note-1003266,species-6047,出現時期,10月～11月,日本産蛾類標準図鑑2,356,
 note-1003267,species-6047,生態情報,灯火にも飛来するが、主に糖蜜で得られている。,日本産蛾類標準図鑑2,356,
@@ -9508,3 +9508,9 @@ note-tomura2026-2476-shikoku-first,species-2476,分布,外村（2026）は、202
 note-kataoka2012-2613-matsuyama-voucher,species-2613,分布,片岡ほか（2012）は、2001年7月16日に愛媛県松山市湯山柳で片岡が採集した1個体を標本記録として掲載した。,kataoka-yoshitomi-matsuno-2012-matsuyama-moths,201,2012
 note-matsumura1921-2613-kyoto-type,species-2613,分布,松村（1921）は、京都で杉谷岩彦が採集した雄1個体に基づき本種を記載した。,matsumura-1921-thousand-insects-additam-4,959–961,1921
 note-shibuya1929-2965-chichijima-original,species-2965,分布,渋谷（1929）は、1905年8月に小笠原諸島父島で松村松年が採集した雄1個体に基づき本種を記載した。,shibuya-1929-crambinae-new-species,111,1929
+note-hille-ris-lambers-1965-21470-type,species-21470,生態情報,原記載 Neodysaphis deutziae のホロタイプは1959年5月17日に大阪府金剛山で高橋が Deutzia 属植物から採集した有翅胎生雌虫 / 同一採集データの有翅虫1・幹母1もパラタイプ / 1964年5月29日に同地で得た破損した有翅虫は Prunus? とされ、寄主確定記録にしない,hille-ris-lambers-1965-japanese-aphididae,191–192,1965
+note-tanaka2026-h007-yamaguchi-collection,species-H007,分布,田中（2026）は、2024年4月28日に山口県阿武郡阿武町福田上長沢溜池で、ヤナギ類のスウィーピングで6個体、植物を特定しないスウィーピングで3個体を採集した記録（田中伸一採集、末長晴輝同定）を報告した。摂食の観察は記載されていない。,tanaka-2026-yamaguchi-chrysomelidae,48,2026
+note-tanaka2026-h008-yamaguchi-collection,species-H008,分布,田中（2026）は、2024年5月3日に山口県岩国市錦町宇佐郷羅漢高原でアザミ類をスウィーピングして採集した5個体（田中伸一採集、末長晴輝同定）を報告した。摂食の観察は記載されていない。,tanaka-2026-yamaguchi-chrysomelidae,48,2026
+note-saito2024-0938-chiba-first,species-0938,分布,斉藤ほか（2024）は、2022年5月31日に千葉市中央区青葉町の生態園でライトトラップにより採集された雄1個体・雌1個体（OS採集・同定、標本番号ZI-188700・ZI-188701）を千葉県初記録として報告した。,saito-et-al-2024-chiba-ecological-garden-insects,96,2024
+note-20261226-species-2949-matsumura1927-type,species-2949,分布,原記載（Crambus daisetsuzana）では、1926年8月11日に北海道 Sounkei（層雲峡）で著者が採集した雄1個体に基づいて記載された。,matsumura-1927-daisetsu-moths,117–118,1927
+note-20261226-species-2949-yoshimatsu2015-specimen,species-2949,分布,北海道無意根山山頂で1977年7月21日にY. Kusunokiが採集した1個体が、井上寛コレクションの標本29-0104290として記録されている。,yoshimatsu-et-al-2015-inoue-pyraloidea-collection,115,2015

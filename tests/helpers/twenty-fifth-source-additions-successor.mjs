@@ -1,3 +1,4 @@
+import { projectNext33PriorRaw, projectNext33PriorRows, projectNext33PriorBib } from '../../scripts/lib/next33History.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/twenty-fifth-sourc
 assert.equal(sha(bytes),'00450529b72b0e5efc7ad7d6e74d75b58b6df5123e0979d0aa71bd1907176a54');
 export const future8=JSON.parse(bytes);
 export function projectFuture8PriorRaw(input,table,{strict=false}={}){
+  input=projectNext33PriorRaw(input,table);
   const f=future8.tables[table];if(!f)return input;
   const hash=sha(input);if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact future8 successor');return input;}
   const lines=input.toString('utf8').match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);assert.equal(lines.length,f.after_count+1);
@@ -18,6 +20,7 @@ export function projectFuture8PriorRaw(input,table,{strict=false}={}){
   return Buffer.isBuffer(input)?Buffer.from(prev):prev;
 }
 export function projectFuture8PriorRows(input,table){
+  input=projectNext33PriorRows(input,table);
   const f=future8.tables[table];if(!f||input.length!==f.after_count)return input;
   const key=f.id_key,m=new Map(input.map(r=>[r[key],r]));
   if(!f.rows.every(r=>isDeepStrictEqual(m.get(r.id),r.after)))return input;
@@ -29,6 +32,7 @@ export function projectFuture8PriorRows(input,table){
   assert.equal(old.length,f.before_count);return old;
 }
 export function projectFuture8PriorBib(path,input,{strict=false}={}){
+  input=projectNext33PriorBib(path,input);
   if(path!=='src/utils/bibliographySupplement.js')return input;
   const f=future8.bibliography,hash=sha(input);
   if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact future8 bibliography successor');return input;}
