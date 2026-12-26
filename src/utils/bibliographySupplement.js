@@ -3190,6 +3190,8 @@ export const additionalBibliography = [
       "p. 247": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=39",
       "p. 254": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=46",
       "p. 240": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=32",
+      "pp. 224-225": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=16",
+      "pp. 238-239": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=30",
     },
     url: "https://doi.org/10.3897/zookeys.1238.124514",
     volume: "1238",
@@ -4121,6 +4123,11 @@ export const additionalBibliography = [
     doi: "10.11646/zootaxa.4079.3.4",
     url: "https://doi.org/10.11646/zootaxa.4079.3.4",
     issue: "3",
+    pageLinks: {
+      "p. 369": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/293959168_A_review_of_the_Japanese_species_of_the_genus_Scardia_Treitschke_Lepidoptera_Tineidae_with_description_of_a_new_species/links/638d958cca2e4b239c8d3970/A-review-of-the-Japanese-species-of-the-genus-Scardia-Treitschke-Lepidoptera-Tineidae-with-description-of-a-new-species.pdf#page=7",
+      "p. 370": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/293959168_A_review_of_the_Japanese_species_of_the_genus_Scardia_Treitschke_Lepidoptera_Tineidae_with_description_of_a_new_species/links/638d958cca2e4b239c8d3970/A-review-of-the-Japanese-species-of-the-genus-Scardia-Treitschke-Lepidoptera-Tineidae-with-description-of-a-new-species.pdf#page=8",
+      "pp. 369–370": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/293959168_A_review_of_the_Japanese_species_of_the_genus_Scardia_Treitschke_Lepidoptera_Tineidae_with_description_of_a_new_species/links/638d958cca2e4b239c8d3970/A-review-of-the-Japanese-species-of-the-genus-Scardia-Treitschke-Lepidoptera-Tineidae-with-description-of-a-new-species.pdf#page=7",
+    },
   },
   {
     key: "osada-et-al-2016-morophaga-sistrata",
@@ -5723,6 +5730,412 @@ export const additionalBibliography = [
       "p. 411": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3",
       "p. 413": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=5",
       "pp. 409, 411, 413": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3"
+    }
+  },
+  {
+    "key": "shikata-et-al-2020-akaishi-moths",
+    "title": "赤石山脈南部，聖岳，上河内岳，茶臼岳の蛾類",
+    "authors": [
+      "四方圭一郎",
+      "金子岳夫",
+      "枝恵太郎",
+      "岸本年郎",
+      "米山富和"
+    ],
+    "year": "2020",
+    "journal": "伊那谷自然史論集",
+    "volume": "21",
+    "pages": "33–45",
+    "url": "https://www.jstage.jst.go.jp/article/icmnhr/21/0/21_33/_pdf/-char/ja#page=6",
+    "pageLinks": {
+      "p. 38": "https://www.jstage.jst.go.jp/article/icmnhr/21/0/21_33/_pdf/-char/ja#page=6",
+      "pp. 38–39": "https://www.jstage.jst.go.jp/article/icmnhr/21/0/21_33/_pdf/-char/ja#page=6"
+    },
+    "type": "article"
+  },
+  {
+    "key": "oku-et-al-1983-matsumuraeses",
+    "title": "東北地方において大豆を加害するヒメサヤムシガ類（予報）",
+    "authors": [
+      "奥俊夫",
+      "宮原義雄",
+      "藤村建彦",
+      "土岐昭男"
+    ],
+    "year": "1983",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "27",
+    "issue": "1",
+    "pages": "28–34",
+    "doi": "10.1303/jjaez.27.28",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/27/1/27_1_28/_article/-char/ja",
+    "pageLinks": {
+      "pp. 30–34": "https://www.jstage.jst.go.jp/article/jjaez1957/27/1/27_1_28/_pdf#page=3",
+      "p. 31": "https://www.jstage.jst.go.jp/article/jjaez1957/27/1/27_1_28/_pdf#page=4"
+    },
+    "type": "article"
+  },
+  {
+    "key": "hro-harienju-aphid",
+    "type": "website",
+    "title": "ハリエンジュアブラムシ Aphis craccivora pseudacaciae",
+    "authors": [
+      "北海道立総合研究機構 森林研究本部 林業試験場"
+    ],
+    "url": "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/kamemusi/abura/harienju/note.html",
+    "references": [
+      "hro-harienju-aphid 写真1–2・生態"
+    ]
+  },
+  {
+    "key": "sorin-1960-aphid-stylet",
+    "title": "アブラムシの口針そう入と植物組織",
+    "authors": [
+      "宗林正人"
+    ],
+    "year": "1960",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "4",
+    "issue": "1",
+    "pages": "38–44_2",
+    "doi": "10.1303/jjaez.4.38",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/4/1/4_1_38/_pdf",
+    "pageLinks": {
+      "p. 40": "https://www.jstage.jst.go.jp/article/jjaez1957/4/1/4_1_38/_pdf#page=3"
+    },
+    "type": "article"
+  },
+  {
+    "key": "matsumoto-2008-ibaraki-aphids",
+    "title": "カメムシ目（アブラムシ類）",
+    "authors": [
+      "松本嘉幸"
+    ],
+    "year": "2008",
+    "journal": "2007年茨城県の昆虫およびその他の無脊椎動物の動向（茨城県自然博物館総合調査報告書）",
+    "url": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/sougou/insect08.pdf",
+    "pageLinks": {
+      "pp. 15–17": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/sougou/insect08.pdf#page=25",
+      "p. 17": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/sougou/insect08.pdf#page=27"
+    },
+    "type": "article"
+  },
+  {
+    "key": "ohno-1966-pseudoliprus",
+    "title": "Supplementary notes on the genus Pseudoliprus of Japan (Coleoptera: Chrysomelidae-Alticinae)",
+    "authors": [
+      "M. Ohno"
+    ],
+    "year": "1966",
+    "journal": "Transactions of the Shikoku Entomological Society",
+    "volume": "9",
+    "issue": "2",
+    "pages": "44–46",
+    "url": "https://drive.google.com/file/d/15c7iQnIfGyRrnzCSbD26x1uw7Kmw5lmB/view?usp=sharing",
+    "pageLinks": {
+      "p. 45": "https://drive.google.com/file/d/15c7iQnIfGyRrnzCSbD26x1uw7Kmw5lmB/view?usp=sharing"
+    },
+    "type": "article"
+  },
+  {
+    "key": "suzuki-minami-2017-nigrita",
+    "title": "クロセスジハムシ（ハムシ科、ヒゲナガハムシ亜科）の地理的分布と寄主植物",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之"
+    ],
+    "year": "2017",
+    "journal": "さやばねニューシリーズ",
+    "volume": "25",
+    "pages": "16–22",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/%E9%88%B4%E6%9C%A8%E3%83%BB%E5%8D%97_%E3%81%95%E3%82%84%E3%81%B0%E3%81%AD%2825%29.pdf",
+    "pageLinks": {
+      "pp. 19–20": "https://coleoptera.sakura.ne.jp/SayabaneNS/%E9%88%B4%E6%9C%A8%E3%83%BB%E5%8D%97_%E3%81%95%E3%82%84%E3%81%B0%E3%81%AD%2825%29.pdf#page=4"
+    },
+    "type": "article"
+  },
+  {
+    "key": "shinozaki-et-al-2012-ectoedemia",
+    "authors": [
+      "Yukari Shinozaki",
+      "Ayaka Yamamoto",
+      "Masako Oishi",
+      "Hiroaki Sato"
+    ],
+    "year": "2012",
+    "title": "Early Leaf Abscission Has Little Effect on Larval Mortality of Ectoedemia cerviparadisicola (Lepidoptera, Nepticulidae) Associated With Quercus gilva",
+    "journal": "Annals of the Entomological Society of America",
+    "volume": "105",
+    "issue": "4",
+    "pages": "572–581",
+    "url": "https://doi.org/10.1603/AN11185",
+    "pageLinks": {
+      "p. 580": "https://www.researchgate.net/profile/Hiroaki-Sato-9/publication/278104911_Early_Leaf_Abscission_Has_Little_Effect_on_Larval_Mortality_of_Ectoedemia_cerviparadisicola_Lepidoptera_Nepticulidae_Associated_with_Quercus_gilva/links/594b32b6aca2723195de9108/Early-Leaf-Abscission-Has-Little-Effect-on-Larval-Mortality-of-Ectoedemia-cerviparadisicola-Lepidoptera-Nepticulidae-Associated-with-Quercus-gilva.pdf#page=9",
+      "pp. 573–576, 580": "https://www.researchgate.net/profile/Hiroaki-Sato-9/publication/278104911_Early_Leaf_Abscission_Has_Little_Effect_on_Larval_Mortality_of_Ectoedemia_cerviparadisicola_Lepidoptera_Nepticulidae_Associated_with_Quercus_gilva/links/594b32b6aca2723195de9108/Early-Leaf-Abscission-Has-Little-Effect-on-Larval-Mortality-of-Ectoedemia-cerviparadisicola-Lepidoptera-Nepticulidae-Associated-with-Quercus-gilva.pdf#page=2"
+    },
+    "doi": "10.1603/AN11185",
+    "type": "article"
+  },
+  {
+    "key": "yagi-et-al-2021-yponomeutid-mining",
+    "authors": [
+      "屋宜禎央",
+      "外村俊輔",
+      "野田亮",
+      "楢﨑康二",
+      "広渡俊哉"
+    ],
+    "year": "2021",
+    "title": "スガ科3種の1齢幼虫の潜葉習性",
+    "journal": "蛾類通信",
+    "issue": "299",
+    "pages": "645–651",
+    "url": "https://publ.moth.jp/tsushin/251-300/jhj299.pdf",
+    "pageLinks": {
+      "p. 648": "https://publ.moth.jp/tsushin/251-300/jhj299.pdf#page=8",
+      "pp. 647–648": "https://publ.moth.jp/tsushin/251-300/jhj299.pdf#page=7"
+    },
+    "type": "article"
+  },
+  {
+    "key": "yagi-2022-xyrosaris",
+    "authors": [
+      "屋宜禎央"
+    ],
+    "year": "2022",
+    "title": "福岡県におけるXyrosaris属（スガ科）の記録",
+    "journal": "蛾類通信",
+    "issue": "302",
+    "pages": "47–48",
+    "url": "https://publ.moth.jp/tsushin/301-350/jhj302.pdf",
+    "pageLinks": {
+      "pp. 47–48": "https://publ.moth.jp/tsushin/301-350/jhj302.pdf#page=3"
+    },
+    "type": "article"
+  },
+  {
+    "key": "tsuchikawa-et-al-2014-iriomote-cerambycidae",
+    "authors": [
+      "土川浩司",
+      "土田孝",
+      "河合秀樹",
+      "鈴木俊"
+    ],
+    "year": "2014",
+    "title": "沖縄県西表島で2月に成虫で採集したカミキリムシ",
+    "journal": "さやばねニューシリーズ",
+    "issue": "15",
+    "pages": "42–43",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(15)-42-43.pdf#page=1",
+    "pageLinks": {
+      "p. 42": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(15)-42-43.pdf#page=1"
+    },
+    "type": "article"
+  },
+  {
+    "key": "murayama-1950-scolytidae",
+    "authors": [
+      "J. Murayama"
+    ],
+    "year": "1950",
+    "title": "A new genus and some new species of Scolytidae from Japan (Coleoptera)",
+    "journal": "Transactions of the Shikoku Entomological Society",
+    "volume": "1",
+    "issue": "4",
+    "pages": "49–53",
+    "url": "https://drive.google.com/file/d/1ARgJsJxAHoxRX2k6Vvhhbq9h4ZlgMCCk/view?usp=sharing",
+    "pageLinks": {
+      "p. 51": "https://drive.google.com/file/d/1ARgJsJxAHoxRX2k6Vvhhbq9h4ZlgMCCk/view?usp=sharing"
+    },
+    "type": "article"
+  },
+  {
+    "key": "hara-2001-choristoneura-jezoensis",
+    "authors": [
+      "原秀穂"
+    ],
+    "year": "2001",
+    "title": "モミコスジオビハマキ",
+    "type": "website",
+    "publisher": "北海道立林業試験場・緑化樹センター",
+    "url": "https://www.hro.or.jp/forest/research/fri/kanko/fukyu/jumoku/konchu/data/cho-ga/hamaki/hamaki/momikosu/kaisetu.pdf",
+    "pageLinks": {
+      "pp. 1–3": "https://www.hro.or.jp/forest/research/fri/kanko/fukyu/jumoku/konchu/data/cho-ga/hamaki/hamaki/momikosu/kaisetu.pdf"
+    }
+  },
+  {
+    "key": "nomura-et-al-2026-imperial-palace-coleoptera",
+    "authors": [
+      "野村周平",
+      "上田衛門",
+      "松原豊",
+      "亀澤洋",
+      "山崎裕志",
+      "金子直樹",
+      "樽宗一朗",
+      "柿添翔太郎",
+      "内海幸弘",
+      "大島千幸"
+    ],
+    "year": "2026",
+    "title": "皇居（東京都千代田区）から新たに発見された甲虫目録―特に外来種に注目して―",
+    "journal": "国立科博専報",
+    "volume": "54",
+    "pages": "65–105",
+    "url": "https://www.kahaku.go.jp/albums/abm.php?d=8042&f=abm00020749.pdf&n=memoir54_065.pdf#page=30",
+    "type": "article",
+    "pageLinks": {
+      "p. 94": "https://www.kahaku.go.jp/albums/abm.php?d=8042&f=abm00020749.pdf&n=memoir54_065.pdf#page=30"
+    }
+  },
+  {
+    "key": "goto-2022-grapholita-hyalitis",
+    "authors": [
+      "後藤聖士郎"
+    ],
+    "year": "2022",
+    "title": "冬季にスギ（ヒノキ科）のビーティングによって得られた小蛾類",
+    "journal": "Pulex",
+    "issue": "101",
+    "pages": "943–946",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No101.pdf#page=32",
+    "pageLinks": {
+      "p. 943": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No101.pdf#page=32",
+      "p. 944": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No101.pdf#page=33",
+      "p. 945": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No101.pdf#page=34",
+      "pp. 943–945": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No101.pdf#page=32"
+    },
+    "type": "article"
+  },
+  {
+    "key": "komai-2013-nagura-amparu-guide",
+    "authors": [
+      "駒井古実"
+    ],
+    "title": "名蔵アンパルガイドブック",
+    "year": "2013",
+    "publisher": "石垣市市民保健部環境課",
+    "type": "book",
+    "url": "https://ramsarsite.jp/wp-content/uploads/%E5%90%8D%E8%94%B5%E3%82%A2%E3%83%B3%E3%83%91%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%EF%BC%88%E7%99%BA%E8%A1%8C%EF%BC%9A%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%B8%82%E6%B0%91%E4%BF%9D%E5%81%A5%E9%83%A8%E7%92%B0%E5%A2%83%E8%AA%B2%EF%BC%89.pdf",
+    "pageLinks": {
+      "p. 37": "https://ramsarsite.jp/wp-content/uploads/%E5%90%8D%E8%94%B5%E3%82%A2%E3%83%B3%E3%83%91%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%EF%BC%88%E7%99%BA%E8%A1%8C%EF%BC%9A%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%B8%82%E6%B0%91%E4%BF%9D%E5%81%A5%E9%83%A8%E7%92%B0%E5%A2%83%E8%AA%B2%EF%BC%89.pdf#page=21"
+    }
+  },
+  {
+    "key": "hanatani-2013-nagura-amparu-guide",
+    "authors": [
+      "花谷達郎"
+    ],
+    "title": "名蔵アンパルガイドブック",
+    "year": "2013",
+    "publisher": "石垣市市民保健部環境課",
+    "type": "book",
+    "url": "https://ramsarsite.jp/wp-content/uploads/%E5%90%8D%E8%94%B5%E3%82%A2%E3%83%B3%E3%83%91%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%EF%BC%88%E7%99%BA%E8%A1%8C%EF%BC%9A%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%B8%82%E6%B0%91%E4%BF%9D%E5%81%A5%E9%83%A8%E7%92%B0%E5%A2%83%E8%AA%B2%EF%BC%89.pdf",
+    "pageLinks": {
+      "p. 36": "https://ramsarsite.jp/wp-content/uploads/%E5%90%8D%E8%94%B5%E3%82%A2%E3%83%B3%E3%83%91%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%EF%BC%88%E7%99%BA%E8%A1%8C%EF%BC%9A%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%B8%82%E6%B0%91%E4%BF%9D%E5%81%A5%E9%83%A8%E7%92%B0%E5%A2%83%E8%AA%B2%EF%BC%89.pdf#page=21"
+    }
+  },
+  {
+    "key": "matsui-2020-chugoku-monmeiga",
+    "authors": [
+      "松井悠樹"
+    ],
+    "year": "2020",
+    "title": "表紙写真 キオビトビノメイガ",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "21",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_21.pdf#page=28",
+    "type": "article"
+  },
+  {
+    "key": "doi-10-18984-lepid-51-1-44",
+    "authors": [
+      "Suguru Ohno"
+    ],
+    "year": "2000",
+    "title": "New host records for Ostrinia orientalis (Lepidoptera, Crambidae, Pyraustinae), with an occurrence of a female-biased sex ratio",
+    "journal": "Trans. lepid. Soc. Japan",
+    "volume": "51",
+    "issue": "1",
+    "pages": "44–48",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/51/1/51_KJ00006419902/_pdf/-char/ja",
+    "pageLinks": {
+      "pp. 44–45": "https://www.jstage.jst.go.jp/article/lepid/51/1/51_KJ00006419902/_pdf/-char/ja#page=1"
+    },
+    "doi": "10.18984/lepid.51.1_44",
+    "type": "article"
+  },
+  {
+    "key": "doi-10-1303-jjaez-10-145",
+    "authors": [
+      "S. Kimoto"
+    ],
+    "year": "1966",
+    "title": "On a Citrus Flea Beetle, Clitea metallica CHEN",
+    "journal": "Japanese Journal of Applied Entomology and Zoology",
+    "volume": "10",
+    "pages": "145–148",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/10/3/10_3_145/_pdf#page=3",
+    "pageLinks": {
+      "p. 147": "https://www.jstage.jst.go.jp/article/jjaez1957/10/3/10_3_145/_pdf#page=3"
+    },
+    "doi": "10.1303/jjaez.10.145",
+    "type": "article"
+  },
+  {
+    "key": "nakamura-et-al-2003-gall-initiation",
+    "authors": [
+      "M. Nakamura",
+      "Y. Miyamoto",
+      "T. Ohgushi"
+    ],
+    "year": "2003",
+    "title": "Gall initiation enhances the availability of food resources for herbivorous insects",
+    "journal": "Functional Ecology",
+    "volume": "17",
+    "pages": "851–857",
+    "url": "https://www.ecology.kyoto-u.ac.jp/~ohgushi/en/publications/PDF/Ohgushi110.pdf",
+    "pageLinks": {
+      "p. 852": "https://www.ecology.kyoto-u.ac.jp/~ohgushi/en/publications/PDF/Ohgushi110.pdf#page=3",
+      "p. 853": "https://www.ecology.kyoto-u.ac.jp/~ohgushi/en/publications/PDF/Ohgushi110.pdf#page=4",
+      "pp. 852–853": "https://www.ecology.kyoto-u.ac.jp/~ohgushi/en/publications/PDF/Ohgushi110.pdf#page=3"
+    },
+    "doi": "10.1111/j.1365-2435.2003.00786.x",
+    "type": "article"
+  },
+  {
+    "key": "hori-1929-poplar-aphids",
+    "year": "1929",
+    "title": "Two New Species of Aphids Parasitic on Poplar in Hokkaido",
+    "journal": "Transactions of the Sapporo Natural History Society",
+    "volume": "10",
+    "issue": "2",
+    "pages": "109–115",
+    "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/63300/TSNHS10_02.pdf#page=6",
+    "pageLinks": {
+      "p. 109": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/63300/TSNHS10_02.pdf#page=4",
+      "p. 111": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/63300/TSNHS10_02.pdf#page=6",
+      "p. 115": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/63300/TSNHS10_02.pdf#page=10"
+    },
+    "authors": [
+      "Matsuji Hori"
+    ],
+    "type": "article"
+  },
+  {
+    "key": "takizawa-1972-larvae-galerucinae",
+    "year": "1972",
+    "title": "Descriptions of larvae of glanduliferous group of Galerucinae in Japan, with notes on subdivisions of the subfamily (Coleoptera: Chrysomelidae)",
+    "journal": "Insecta Matsumurana. Supplement",
+    "volume": "10",
+    "pages": "1–14",
+    "url": "https://hdl.handle.net/2115/22238",
+    "authors": [
+      "Takizawa, Haruo"
+    ],
+    "type": "article",
+    "pageLinks": {
+      "p. 4": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/22238/1/10_P1-14.pdf#page=5"
     }
   },
 ];

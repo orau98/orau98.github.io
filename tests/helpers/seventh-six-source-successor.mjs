@@ -1,3 +1,4 @@
+import {projectHistoricalInstagramRolloverRead} from './instagram-rollover-successor.mjs';
 import {projectTwelfthPriorRaw} from './twelfth-taxonomy-successor.mjs';
 import {projectEleventhPriorRaw} from './eleventh-author-parentheses-successor.mjs';
 import {projectTenthPriorRaw,projectTenthPriorNoteMap} from './tenth-butterfly-note-successor.mjs';
@@ -30,7 +31,7 @@ export function projectSeventhPriorRaw(input,table,{strict=false}={}){
 }
 export function projectSeventhHistoricRead(path,input){
  const m=path.match(/(?:^|\/)(insects|hostplants|general_notes)\.csv$/);
- return m?projectSeventhPriorRaw(input,m[1]):projectEighthPriorBibliography(path,input);
+ return m?projectSeventhPriorRaw(input,m[1]):projectEighthPriorBibliography(path,projectHistoricalInstagramRolloverRead(path,input));
 }
 export function projectSeventhPriorHostRows(input){
  input=projectEighthPriorHostRows(input);

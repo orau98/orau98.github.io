@@ -1,3 +1,4 @@
+import {projectLater40PriorRoute} from './twenty-third-route-history-successor.mjs';
 import {projectSeventhPriorRaw} from './seventh-six-source-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -21,6 +22,7 @@ export function projectElevenMothNomenclaturePriorCsv(input) {
 }
 export function projectElevenRouteHistoryPrior(path,input){
  const r=elevenMothNomenclature.route_history[path];if(!r)return input;
+ input=projectLater40PriorRoute(path,input);
  const raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
  assert.equal(sha(raw),r.after_sha256,'entire exact route-history successor');
  const needle=r.insertion_after+r.added_raw;

@@ -1,3 +1,4 @@
+import {projectLater40PriorRaw,projectLater40PriorRows,projectLater40PriorBib} from './twenty-third-source-additions-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/twenty-second-sour
 assert.equal(sha(bytes),'8561575f20d27b7a937af1a1d1631512e65395b1ef7c2c25d5992d22220a6e09');
 export const sourceAdditions=JSON.parse(bytes);
 export function projectSourceAdditionsPriorRaw(input,table,{strict=false}={}){
+  input=projectLater40PriorRaw(input,table);
   const f=sourceAdditions.tables[table];if(!f)return input;
   const hash=sha(input);if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact source-addition successor');return input;}
   const lines=input.toString('utf8').match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);assert.equal(lines.length,f.after_count+1);
@@ -18,6 +20,7 @@ export function projectSourceAdditionsPriorRaw(input,table,{strict=false}={}){
   return Buffer.isBuffer(input)?Buffer.from(previous):previous;
 }
 export function projectSourceAdditionsPriorRows(input,table){
+  input=projectLater40PriorRows(input,table);
   const f=sourceAdditions.tables[table];if(!f||input.length!==f.after_count)return input;
   const key=f.id_key,m=new Map(input.map(r=>[r[key],r]));
   if(!f.rows.every(r=>isDeepStrictEqual(m.get(r.id),r.after)))return input;
@@ -30,6 +33,7 @@ export function projectSourceAdditionsPriorRows(input,table){
 }
 
 export function projectSourceAdditionsPriorBib(path,input,{strict=false}={}){
+  input=projectLater40PriorBib(path,input);
   if(path!=='src/utils/bibliographySupplement.js')return input;
   const f=sourceAdditions.bibliography,hash=sha(input);
   if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact source-addition bibliography successor');return input;}

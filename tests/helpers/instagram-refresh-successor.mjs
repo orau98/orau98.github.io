@@ -1,3 +1,4 @@
+import {projectInstagramRolloverPrior} from './instagram-rollover-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -16,6 +17,7 @@ function asset(url){
  return [u.pathname,u.searchParams.get('ig_cache_key')];
 }
 export function projectInstagramRefreshPrior(input){
+ input=projectInstagramRolloverPrior(input);
  const raw=Buffer.isBuffer(input)?input.toString('utf8'):input;
  if(sha(raw)===instagramRefresh.before_sha256)return input;
  const now=JSON.parse(raw);

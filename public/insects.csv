@@ -668,7 +668,7 @@ species-0638,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Zelleria,,hepa
 species-0639,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Zelleria,,japonicella,,Moriuti,1977,ニセイボタコスガ,,,,"Zelleria japonicella Moriuti, 1977",,,
 species-0640,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Zelleria,,silvicolella,,Moriuti,1977,ハシドイコスガ,,,,"Zelleria silvicolella Moriuti, 1977",,,
 species-0641,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,lichneuta,,Meyrick,1918,ホソバコスガ,,,,"Xyrosaris lichneuta Meyrick, 1918",,,
-species-0642,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,sp. 1,,,,ウスモンホソバコスガ,,,,Xyrosaris sp. 1,,,"文献での暫定表記は「Xyrosaris sp. 1 of Oku, 2003」。"
+species-0642,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,melanopsamma,,Meyrick,1931,ウスモンホソバコスガ,,,,"Xyrosaris melanopsamma Meyrick, 1931","Xyrosaris vaginata Bae & Na, 2024; Xyrosaris sp. 1","暫定種 Xyrosaris sp. 1 of Oku, 2003 に相当する学名を Xyrosaris melanopsamma Meyrick, 1931 とする（Ponomarenko & Sinev, 2024, pp. 343, 346）。","文献での暫定表記は「Xyrosaris sp. 1 of Oku, 2003」。Na & Bae (2024) p. 423 は当該暫定種を X. vaginata として記載し、Ponomarenko & Sinev (2024) pp. 343, 346 では X. melanopsamma を復活させ X. vaginata を新参主観異名とした。屋宜 (2022) p. 47 の暫定種の和名を継承。"
 species-0643,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Xyrosaris,,insularis,,Ponomarenko & Beljaev,2023,ヒメホソバコスガ,,,,"Xyrosaris insularis Ponomarenko & Beljaev, 2023",,,"文献での暫定表記は「Xyrosaris sp. 2 of Oku, 2003」。"
 species-0644,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Klausius,,minor,,Moriuti,1977,ヒメシロジスガ,,,,"Klausius minor Moriuti, 1977",,,
 species-0645,Yponomeutidae,スガ科,Yponomeutinae,スガ亜科,,,Klausius,,major,,Moriuti,1977,オオシロジスガ,,,,"Klausius major Moriuti, 1977",,,
@@ -2978,7 +2978,7 @@ species-2121,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-21210,Aphididae,アブラムシ科,Greenideinae,ケクダアブラムシ亜科,Greenideini,ケクダアブラムシ族,Mollitrichosiphum,Metatrichosiphon,yamabiwae,,Suenaga,1934,,,,,"Mollitrichosiphum yamabiwae Suenaga, 1934",,,
 species-21212,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Pterocommatini,コフキアブラムシ族,Pterocomma,,pilosum,,Buckton,1879,,,,,"Pterocomma pilosum Buckton, 1879",,,
 species-21213,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Pterocommatini,コフキアブラムシ族,Pterocomma,,pilosum,konoi,Hori,1939,,,,,"Pterocomma pilosum konoi Hori, 1939",,,
-species-21216,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Pterocommatini,コフキアブラムシ族,Pterocomma,,yezoense,,(Hori),1929,,,,,"Pterocomma yezoense (Hori, 1929)",,,
+species-21216,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Pterocommatini,コフキアブラムシ族,Pterocomma,,yezoense,,(Hori),1929,ドロツボアブラムシ,,,,"Pterocomma yezoense (Hori, 1929)",,,
 species-21217,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Incertae sedis,族の所属不明,Abura,,momocola,,Matsumura,1917,,,,,"Abura momocola Matsumura, 1917",,,
 species-21219,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Aphidini,アブラムシ族,Aphis,Aphis,acanthopanaci,,Matsumura,1917,,,,,"Aphis acanthopanaci Matsumura, 1917",Aphis (Aphis) ligustri Shinji; Aphis (Aphis) perillae Shinji; Aphis (Aphis) neosalicis Shinji; Aphis (Aphis) fukis Monzen; Aphis (Aphis) colocasiae Matsumura; Aphis (Aphis) bryophyllae Shinji; Aphis (Aphis) commelinae Shinji; Aphis (Aphis) vitifoliae Shinji; Aphis (Aphis) inugomae Shinji; Aphis (Aphis) hibiscifoliae Shinji,,
 species-2122,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Xenosocia,,komaii,,Nasu,2021,クマノミズキヒメハマキ,,,,"Xenosocia komaii Nasu, 2021",,学名決定,
@@ -3324,7 +3324,7 @@ species-2154,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,
 species-21540,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Maculolachnus,,submacula,,(Walker),1848,バラオオアブラムシ,,,,"Maculolachnus submacula (Walker, 1848)",,,
 species-21541,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Nippolachnus,,piri,,Matsumura,1917,ナシミドリオオアブラムシ,,,,"Nippolachnus piri Matsumura, 1917",,,
 species-21542,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Tuberolachnini,,Miyalachnus,,nipponicus,,(Sorin),2011,,,,,"Miyalachnus nipponicus (Sorin, 2011)","Pyrolachnus imbricatus nipponicus Sorin, 2011",,
-species-21543,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Stomaphis,,abieticola,,Sorin,2012,シコウモミクチナガオオアブラムシ,,,,"Stomaphis abieticola Sorin, 2012",,,
+species-21543,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Stomaphis,,abieticola,,Sorin,2012,シコクモミクチナガオオアブラムシ,,,,"Stomaphis abieticola Sorin, 2012",,,
 species-21544,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Stomaphis,,aceris,,Takahashi,1960,カエデクチナガオオアブラムシ,,,,"Stomaphis aceris Takahashi, 1960",,,
 species-21545,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Stomaphis,,alni,,Sorin,1965,ハンノキクチナガオオアブラムシ,,,,"Stomaphis alni Sorin, 1965",,,
 species-21546,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Lachnini,オオアブラムシ族,Stomaphis,,aphananthae,,Sorin,1979,ムクノキクチナガオオアブラムシ,,,,"Stomaphis aphananthae Sorin, 1979",,,
@@ -4324,7 +4324,7 @@ species-22664,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜�
 species-22665,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Cylindilla,,grisescens,,Bates,1884,ハイイロツツクビカミキリ,,,,"Cylindilla grisescens Bates, 1884",,,日本列島の甲虫全種目録(2026)参照。『日本産カミキリムシ』(2007)の原典ページを再監査済み。
 species-22666,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Cylindilla,,makiharai,,M. Hasegawa,1992,イシガキツツサビカミキリ,イシガキツツクビカミキリ,,,"Cylindilla makiharai M. Hasegawa, 1992",,,日本列島の甲虫全種目録(2026)参照。『日本産カミキリムシ』(2007)の原典ページを再監査済み。
 species-22667,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Cylindilla,,formosana,,(Gressitt),1951,タイワンツツクビカミキリ,,,,"Cylindilla formosana (Gressitt, 1951)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-22668,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Eupogoniopsis,,granulata,,Lim,2013,イワサキケブカカミキリ,,,,"Eupogoniopsis granulata Lim, 2013",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-22668,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Eupogoniopsis,,granulata,,Lim,2013,イワサキケブカカミキリ,,,,"Eupogoniopsis granulata Lim, 2013",,,日本列島の甲虫全種目録(2026)参照。
 species-22669,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Eupogoniopsis,,tenuicornis,,(Bates),1884,ホソヒゲケブカカミキリ,,,,"Eupogoniopsis tenuicornis (Bates, 1884)",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
 species-2267,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Eucosma,,catharaspis,,(Meyrick),1922,ソトジロトガリヒメハマキ,,,,"Eucosma catharaspis (Meyrick, 1922)",,,
 species-22670,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Euseboides,,matsudai,matsudai,Gressitt,1938,オビレカミキリ,,,,"Euseboides matsudai matsudai Gressitt, 1938",,,日本列島の甲虫全種目録(2026)参照。
@@ -5318,14 +5318,14 @@ species-2785,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitin
 species-2786,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Salebriopsis,,monotonella,,(Caradja),1927,ハイイロマダラメイガ,,,,"Salebriopsis monotonella (Caradja, 1927)",,,
 species-2787,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Matilella,,fusca,,(Haworth),1811,ウスグロマダラメイガ,,,,"Matilella fusca (Haworth, 1811)",,,
 species-2788,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Ortholepis,,betulae,,(Goeze),1778,イイジマクロマダラメイガ,,,,"Ortholepis betulae (Goeze, 1778)",,,
-species-2789,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Ortholepis,,atratella,,(Yamanaka),1986,ウスモンマダラメイガ,,,,"Ortholepis atratella (Yamanaka, 1986)",,,
+species-2789,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Atralepis,,atratella,,(Yamanaka),1986,ウスモンマダラメイガ,,,,"Atralepis atratella (Yamanaka, 1986)","Ortholepis atratella (Yamanaka, 1986)",,従来の Ortholepis に対し Streltsov（2016）が独立属 Atralepis を設立し、Sinev 編（2019）も採用 / 国内の現行独立再検討は未確認
 species-2790,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Ortholepis,,infausta,,(Ragonot),1893,シロスジクロマダラメイガ,,,,"Ortholepis infausta (Ragonot, 1893)",,,
 species-2791,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,maenamii,,(Inoue),1959,マエナミマダラメイガ,,,,"Sciota maenamii (Inoue, 1959)",,,
 species-2792,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,immatura,,(Inoue),1982,エチゴマダラメイガ,,,,"Sciota immatura (Inoue, 1982)",,,
 species-2793,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,vinacea,,(Inoue),1959,オオクロモンマダラメイガ,,,,"Sciota vinacea (Inoue, 1959)",,,
 species-2794,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,mikadella,,(Ragonot),1893,ミカドマダラメイガ,,,,"Sciota mikadella (Ragonot, 1893)",,,
 species-2795,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,tomisawai,,(Yamanaka),1986,トミサワマダラメイガ,,,,"Sciota tomisawai (Yamanaka, 1986)",,,
-species-2796,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,manifestella,,(Inoue),1982,アカグロマダラメイガ,,,,"Sciota manifestella (Inoue, 1982)",,,
+species-2796,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Manipyla,,manifestella,,(Inoue),1982,アカグロマダラメイガ,,,,"Manipyla manifestella (Inoue, 1982)","Sciota manifestella (Inoue, 1982)",,Streltsov（2016）が Sciota から独立属 Manipyla を設立し、Sinev 編（2019）も採用 / 東京いきもの台帳は Sciota manifestella を採用
 species-2797,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,adelphella,,(Fischer von Röslerstamm),1836,ヒメアカマダラメイガ,,,,"Sciota adelphella (Fischer von Röslerstamm, 1836)",,,
 species-2798,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,fumella,,(Eversmann),1844,ウスグロアカマダラメイガ,,,,"Sciota fumella (Eversmann, 1844)",,,
 species-2799,Pyralidae,メイガ科,Phycitinae,マダラメイガ亜科,Phycitini,マダラメイガ族,Sciota,,cynicella,,(Christoph),1881,シロオビクロマダラメイガ,,,,"Sciota cynicella (Christoph, 1881)",,,
@@ -9057,7 +9057,7 @@ species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,"Taphinellina flaviventris (Motschulsky, 1861)",,,
 species-H348,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,iniqua,,(Weise),1889,ルリヒラタヒメハムシ,,,,"Taphinellina iniqua (Weise, 1889)",,,
 species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,"Taphinellina nobyi (Chûjô, 1954)",,,
-species-H350,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Theopea,,aureoviridis,,Chûjô,1935,キンリョクヒゲナガハムシ,,,,"Theopea aureoviridis Chûjô, 1935",,,
+species-H350,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Pseudotheopea,,aureoviridis,,(Chûjô),1935,キンリョクヒゲナガハムシ,,,,"Pseudotheopea aureoviridis (Chûjô, 1935)","Theopea aureoviridis Chûjô, 1935","Lee & Bezděk (2020: 78) による新組合せ。原組合せ Theopea aureoviridis Chûjô, 1935。 日本産甲虫目録（2026年確認）は旧属名を維持するが、新組合せの原典は Lee & Bezděk (2020: 78)。",
 species-H351,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Oidini,,Oides,,bowringii,,(Baly),1863,キベリハムシ,,,,"Oides bowringii (Baly, 1863)",,,
 species-H352,Chrysomelidae,ハムシ科,Synetinae,ホソハムシ亜科,,,Syneta,,adamsi,,Baly,1877,カバノキハムシ,,ホソハムシ,コカバノキハムシ,"Syneta adamsi Baly, 1877",,,
 species-H353,Chrysomelidae,ハムシ科,Synetinae,ホソハムシ亜科,,,Syneta,,brevitibialis,,Kimoto,1971,ヒメカバノキハムシ,,,,"Syneta brevitibialis Kimoto, 1971",,,
@@ -9446,7 +9446,7 @@ species-H793,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomeli
 species-H794,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Prasocuris,,phellandrii,,(Linnaeus),1758,キスジホソハムシ,,,,"Prasocuris phellandrii (Linnaeus, 1758)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H795,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Suinzona,,cyrtonoides,,(Jacoby),1885,アカソハムシ,,,,"Suinzona cyrtonoides (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H796,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Potaninia,,cyrtonoides,,(Jacoby),1885,,,,,"Potaninia cyrtonoides (Jacoby, 1885)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
-species-H797,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Trachymela,,sloanei,,(Blackburn),1896,ユーカリハムシ,,,,"Trachymela sloanei (Blackburn, 1896)",,,日本列島の甲虫全種目録(2026)参照。
+species-H797,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Trachymela,,sloanei,,(Blackburn),1897,ユーカリハムシ,,,,"Trachymela sloanei (Blackburn, 1897)",,,"日本列島の甲虫全種目録(2026)参照 / 原記載の巻表示は1896年だが, Proceedings of the Linnean Society of New South Wales 第21巻第4部（pp.469–863）の実刊行日は1897年5月31日"
 species-H799,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Haltica,,fragariae,,Nakane,1955,,,,,"Haltica fragariae Nakane, 1955",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H800,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Altica,,fukutai,,Nakane,1963,フクタカミナリハムシ,,,,"Altica fukutai Nakane, 1963",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
 species-H802,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,,Aphthona,,foudrasi,,Jacoby,1885,,,,,"Aphthona foudrasi Jacoby, 1885",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。

@@ -213,6 +213,11 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // December 26 original-source corrections: verified former metadata URLs and a spelling-only route.
+  'species-H350': { metaSlug: 'theopea-aureoviridis-chujo-1935' },
+  'species-2789': { metaSlug: 'ortholepis-atratella' },
+  'species-2796': { metaSlug: 'sciota-manifestella' },
+  'species-21543': { names: ['シコウモミクチナガオオアブラムシ'] },
   // Original-source nomenclatural corrections: route history only, not biological synonyms.
   'species-1393': { names: ["Thiotricha pancratiastis (Meyrick, 1921)"], metaSlug: "thiotricha-pancratiastis" },
   'species-1535': { names: ["Negodopsis shirakiana Matsumura, 1931", "Negodopsis shirakiana"], metaSlug: "negodopsis-shirakiana-matsumura-1931" },

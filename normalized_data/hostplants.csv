@@ -11697,9 +11697,9 @@ hostplant-B1B6-0351,species-3676,タブノキ,クスノキ科,文献,,,日本産
 hostplant-B1B6-0352,species-3678,ノイバラ,バラ科,文献,,,日本産蛾類標準図鑑1,
 hostplant-B1B6-0353,species-3678,クスノキ,クスノキ科,文献,,,日本産蛾類標準図鑑1,
 hostplant-B1B6-0354,species-3679,マングローブ,,文献,,,日本産蛾類標準図鑑1,
-hostplant-B1B6-0355,species-3679,オヒルギ,ヒルギ科,文献,,,日本産蛾類標準図鑑1,
-hostplant-B1B6-0356,species-3679,オオバヒルギ,ヒルギ科,文献,,,日本産蛾類標準図鑑1,
-hostplant-B1B6-0357,species-3679,メヒルギ,ヒルギ科,文献,,,日本産蛾類標準図鑑1,
+hostplant-B1B6-0355,species-3679,オヒルギ,ヒルギ科,文献,葉,幼虫,日本産蛾類標準図鑑1; hanatani-2013-nagura-amparu-guide p. 36,花谷達郎の解説では幼虫の葉の摂食を記載 / 個別の採集・飼育方法は未記載
+hostplant-B1B6-0356,species-3679,オオバヒルギ,ヒルギ科,文献,葉,幼虫,日本産蛾類標準図鑑1; hanatani-2013-nagura-amparu-guide p. 36,花谷達郎の解説では幼虫の葉の摂食を記載（原報はヤエヤマヒルギ、同書p. 19ではオオバヒルギ併記） / 個別の採集・飼育方法は未記載
+hostplant-B1B6-0357,species-3679,メヒルギ,ヒルギ科,文献,葉,幼虫,日本産蛾類標準図鑑1; hanatani-2013-nagura-amparu-guide p. 36,花谷達郎の解説では幼虫の葉の摂食を記載 / 個別の採集・飼育方法は未記載
 hostplant-B1B6-0358,species-3682,イチョウ,イチョウ科,文献,,,日本産蛾類標準図鑑1,
 hostplant-B1B6-0359,species-3682,アカギ,コミカンソウ科,文献,,,日本産蛾類標準図鑑1,
 hostplant-B1B6-0360,species-3682,ヨモギ,キク科,文献,,,日本産蛾類標準図鑑1,
@@ -21158,7 +21158,7 @@ host-literature2-20261201-074,species-0255,ニクウスバタケ,,野外（国�
 host-literature2-20261201-075,species-0255,カワウソタケ,,野外（国内）,子実体,幼虫,osada-2016-nemapogon-bidentata p. 116,幼虫がカワウソタケ Inonotus mikadoi の子実体内に食い入り、内部で蛹化した
 host-literature2-20261201-076,species-0256,ツリガネタケ,多孔菌科,野外（国内）,,幼虫,osada-et-al-2016-archinemapogon p. 9,北海道でツリガネタケ Fomes fomentarius から幼虫を採集した
 host-literature2-20261201-077,species-0230,ツリガネタケ,多孔菌科,野外（国内）,,幼虫,osada-et-al-2016-scardia,宮崎県五ヶ瀬町で採集したツリガネタケ Fomes fomentarius から羽化した雄がホロタイプ / 静岡・熊本県でも同じ菌から羽化した標本がある
-host-literature2-20261201-078,species-0229,エブリコ,,野外（国内）,,幼虫,osada-et-al-2016-scardia,北海道上士幌町糠平産の標本で、エブリコ Laricifomes officinalis が寄主として記録された
+host-literature2-20261201-078,species-0229,エブリコ,,文献,,幼虫,osada-et-al-2016-scardia pp. 369–370,幼虫がエブリコ（Laricifomes officinalis）を食べるとの文献記述（Sohn 2007、Sakai 2013） / 著者が調べた標本は北海道上士幌町糠平の雄1個体、1971年7月29日、H. Ono 採集、寄主ラベル Laricifomes officinalis / 当該個体の幼虫採集・羽化経緯・直接摂食観察は記載なし
 host-literature2-20261201-079,species-0236,エビタケ,マンネンタケ科,野外（国内）,,幼虫,osada-et-al-2016-morophaga-sistrata,愛知県豊明市でエビタケ Ganoderma tsunodae から幼虫を採集した
 host-literature2-20261201-080,species-0236,カワウソタケ,,野外（国内）,,幼虫,osada-et-al-2016-morophaga-sistrata,和歌山県海南市でカワウソタケ Inonotus mikadoi から採集した幼虫が羽化した
 host-literature2-20261201-081,species-0235,カワラタケ,タマチョレイタケ科,野外（国内）,,幼虫,osada-hirowatari-2016-morophaga,鹿児島県垂水市のカワラタケ Trametes versicolor から成虫が羽化した
@@ -22153,3 +22153,26 @@ host-owada2006-0121-kusaichigo,species-0121,クサイチゴ,バラ科,飼育,葉
 host-owada2006-0122-sakura,species-0122,サクラ,バラ科,野外（国内）,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 41,上道灌濠 / 2004年10月14日幼虫4個体 / サクラで多数の潜孔と幼虫を確認、採集幼虫は羽化せず / サクラの種は未同定 / 原著の Ectoedemia sp. 2
 host-tominaga2012-2566-soushiju,species-2566,ソウシジュ,マメ科,飼育,葉,幼虫,tominaga-2012-imma-provisional pp. 341–343,原著 Imma sp. ソウシジュニセハマキ（新称） / 2000年11月3日、今帰仁村宮城林道（呉我山と乙羽岳の中間付近）のソウシジュ Acacia confusa の高さ約6mの若枝から幼虫3–4頭を採集、記録3頭 / 飼育した2個体が11月19日、26日に羽化、1個体は寄生蜂 / 全層食痕（葉先側が欠ける）、野外で葉を食べる姿は未観察
 host-matsumoto2005-21386-20030718,species-21386,エゾノギシギシ,タデ科,野外（国内）,根際,成虫,"matsumoto-2005-akasaka-aphids pp. 409, 411, 413",東京都赤坂御用地、2003年7月18日、エゾノギシギシ（Rumex obtusifolius）の根際、アリを伴うコロニー採集、標本 no.03722 / 本文の方法により特記のない虫態は胎生雌虫 / 直接吸汁を観察した記載ではない
+host-oku1983-2352-soybean,species-2352,ダイズ,マメ科,野外（国内）,新梢・種子,幼虫,oku-et-al-1983-matsumuraeses pp. 30–34,東北地方の多数地点で大豆から幼虫・成虫を採集（第2表） / 7月から10月まで新梢・種実を加害する旨を著者らが記述 / 種子・新梢の個別実食観察地点は指定されていない / 小豆・インゲンの第2表脚注aは幼虫未採集のため除外
+host-hro-21230-harienju,species-21230,ハリエンジュ,マメ科,野外（国内）,若葉・若枝,幼虫・成虫,hro-harienju-aphid 写真1–2・生態,原典植物名：ニセアカシア / 北海道美唄2001年8月16日（写真1：幼虫と成虫）、北見2007年9月7日（写真2：発生状況） / 原典の生態欄は若葉・若枝での吸汁加害を記述 / 写真は群棲・発生状況であり、個体の口針挿入を直接観察した記述ではない / 原典の学名 Aphis craccivora pseudacaciae Takahashi に対応する記録
+hostplant-sorin1960-platyaphis-fagi-buna,species-21104,ブナ,ブナ科,文献,葉,,sorin-1960-aphid-stylet p. 40,ブナの葉において口針が海綿状組織の細胞間を通り師部に到達 / 個別虫態・観察地・野外または飼育の別は明記なし
+hostplant-matsumoto2008-ceratovacuna-spb-sasagaya,species-20984,ササガヤ,イネ科,野外（国内）,葉身,,matsumoto-2008-ibaraki-aphids pp. 15–17,2007年7月8日 石岡市小幡広根場林道 / Takahashi (1958) の Ceratovacuna sp. B として葉身に寄生するコロニーを記録 / 個別虫態・吸汁の直接観察は明記なし
+hostplant-primary-H076-okinawauraboshi,species-H076,オキナワウラボシ,ウラボシ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 224-225,2018年3月27日沖縄県西表島大見謝で成熟葉を潜葉する幼虫を採集し、5成虫が5月25日〜6月7日に羽化 / 原典の植物学名 Phymatosorus scolopendria
+hostplant-primary-H076-himetakanohauraboshi,species-H076,ヒメタカノハウラボシ,ウラボシ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 224-225,1999年5月11日沖縄県西表島浦内でShiro Kobayashi氏が葉から採集した幼虫から9成虫が6月に羽化 / 原典の植物学名 Selliguea yakushimensis
+hostplant-kato-imada2025-h221-cimicifuga-simplex,species-H221,サラシナショウマ,キンポウゲ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 238-239,2013年10月15日 長野県松本市白骨温泉で1個体および2003年9月14日 栃木県那須町豊原で1個体の潜葉幼虫を採集 / それぞれ2014年5月（日付不明）および2004年5月3日に成虫羽化 / p239・Fig15Y–Z
+host-ohno-1966-pseudoliprus-komiyai-nobudou,species-H194,ノブドウ,ブドウ科,文献,,,ohno-1966-pseudoliprus p. 45,原文 Food-plant: Ampelopsis heterophylla Sieb. et Zucc. / 現行分類では Ampelopsis glandulosa var. heterophylla / 直接摂食・飼育・部位・虫態は明記なし
+host-suzuki-minami-2017-japonitata-nigrita-yomena-field,species-H322,ヨメナ,キク科,野外（国内）,,成虫,suzuki-minami-2017-nigrita pp. 19–20,富山市八尾町三田、鈴木邦雄、2016年5月27・28・30日と6月1・2・3・5・18日の8回の観察中3個体が葉・茎上を歩行し摂食も観察された / 摂食部位は原文で明示されず / 図3は6月18日の♂ / Aster yomena var. yomena
+host-suzuki-minami-2017-japonitata-nigrita-yomena-captive,species-H322,ヨメナ,キク科,飼育,葉,成虫,suzuki-minami-2017-nigrita pp. 19–20,同所で観察した3個体をプラスチック容器にヨメナの無傷の葉とともに入れると全個体が好食 / 発育完了を意味しない / Aster yomena var. yomena
+host-shinozaki2012-0115-ichiigashi,species-0115,イチイガシ,ブナ科,野外（国内）,葉,幼虫,"shinozaki-et-al-2012-ectoedemia pp. 573–576, 580",奈良県奈良公園でイチイガシ Quercus gilva の潜葉幼虫を継続調査 / 2002年2月26日採集の原記載ホロタイプは4月28日羽化 / 2008年2月22日～4月3日採集の潜葉被害葉を飼育し、2008年5月7日～6月16日に12成虫羽化 / p580で宿主の植物学名を明記
+host-yagi2021-2022-0642-tsuribana,species-0642,ツリバナ,ニシキギ科,野外（国内）,葉,幼虫,yagi-et-al-2021-yponomeutid-mining pp. 647–648; yagi-2022-xyrosaris pp. 47–48,福岡市早良区板屋脊振山 2020年7月17日、ツリバナ（Euonymus oxyphyllus var. oxyphyllus）の葉の潜孔を採集し、幼虫1個体を観察・飼育 / 1齢と推定される幼虫は線状潜葉、脱皮後は外側から葉を摂食し、8月7日に1♂羽化 / 2021年には Xyrosaris lichneuta 名義で報告された同じ個体を屋宜 (2022) が交尾器検鏡で Xyrosaris sp. 1 に訂正
+host-murayama-1950-hypothenemus-kraunhiae-fuji,species-SC071,フジ,マメ科,文献,,,murayama-1950-scolytidae p. 51,原文 Plant attacked: Kraunhia floribunda フヂ / 現行名 Wisteria floribunda / 標本記録は東京都府中、K. Umezawa 採集、1950年5月、多数 / 寄主の部位・虫態・直接摂食は明記なし
+host-komai2013-2344-oobahirugi,species-2344,オオバヒルギ,ヒルギ科,文献,胎生種子,幼虫,komai-2013-nagura-amparu-guide p. 37,原報の植物名はヤエヤマヒルギ（同書p. 19ではオオバヒルギを併記） / 幼虫が胎生種子を食べる / 種子内で繭を作り蛹化する / 個別の採集・飼育方法は未記載
+hostplant-oku1983-2348-daizu,species-2348,ダイズ,マメ科,野外（国内）,,幼虫,oku-et-al-1983-matsumuraeses p. 31,7～8月に青森県金木町および岩手県盛岡市で幼虫を少数確認 / 個別の植物部位は明示されていない
+hostplant-oku1983-2348-fuji,species-2348,フジ,マメ科,野外（国内）,,幼虫,oku-et-al-1983-matsumuraeses p. 31,春季のフジへの幼虫の寄生を確認 / 個別の植物部位は明示されていない
+host-matsui2020-3164-kurobanahikiokoshi,species-3164,クロバナヒキオコシ,シソ科,文献,,,matsui-2020-chugoku-monmeiga,日本鱗翅学会中国支部会報21号裏表紙で寄主植物と記載 / 成虫が植物の周囲を昼間飛ぶと記述 / 摂食の直接観察・利用部位・寄主利用虫態は明記されていない
+hostplant-ohno2000-3181-ooitadori,species-3181,オオイタドリ,タデ科,野外（国内）,茎,幼虫,doi-10-18984-lepid-51-1-44 pp. 44–45,1997年10月25–26日 新潟県佐渡・畑野町小倉川、同年8月8日 糸魚川市姫川、1998年5月3–4日 富山県宇奈月町黒部川 / 原著植物名 Reynoutria sachalinensis / 原著のO. orientalis sensu Ohno (2000) に限定 / 茎内で採集した幼虫・蛹から羽化した雄成虫の形態で同定、食性は幼虫のみ / Frolov et al. (2007) は O. scapulalis の新参異名としたが、2023年の研究では異名扱いは不確定とされる
+hostplant-ohno2000-3181-ezonogishigishi,species-3181,エゾノギシギシ,タデ科,野外（国内）,茎,幼虫,doi-10-18984-lepid-51-1-44 pp. 44–45,1997年8月1日 愛知県岡崎市須淵 / 原著植物名 Rumex obtusifolius / 原著のO. orientalis sensu Ohno (2000) に限定 / 茎内で採集した幼虫・蛹から羽化した雄成虫の形態で同定、食性は幼虫のみ / Frolov et al. (2007) は O. scapulalis の新参異名としたが、2023年の研究では異名扱いは不確定とされる
+hostplant-kimoto1966-H017-citrus-depressa,species-H017,シイクワシャー,ミカン科,野外（国内）,葉,成虫・幼虫,doi-10-1303-jjaez-10-145 p. 147,1964年3月22日 沖縄本島伊豆味で多数の成虫・幼虫が葉の表裏両面を摂食するのを直接観察 / 原著名 Clitea metallica、植物名 ヒラミレモン（Citrus depressa） / 卵の産付に関する記述は中国大陸の先行研究の引用であり、本記録には含めない
+hostplant-nakamura2003-H572-salix-eriocarpa,species-H572,ジャヤナギ,ヤナギ科,野外（国内）,葉,成虫,nakamura-et-al-2003-gall-initiation pp. 852–853,滋賀県野洲川の河原で2001年、成虫がジャヤナギの若葉を集団で摂食するのを観察 / 同年7月16–17日に虫こぶのある枝・ない枝で成虫数を調査（摂食観察日は個別に明記されていない）
+hostplant-hori1929-21216-doroyanagi,species-21216,ドロヤナギ,ヤナギ科,野外（国内）,新梢、枝,,hori-1929-poplar-aphids p. 111,原報の Melanoxanthelium yezoense（現 Pterocomma yezoense）について北海道札幌・琴似で Populus maximowiczii を含むヤマナラシ属複数種の新梢・枝への寄生を記載 / 原報の P. maximowiczii は Populus suaveolens の異名（Ohashi 2001 に従う POWO） / 本植物上の個別の虫態・観察日は明記されていない
+hostplant-takizawa1972-H290-chrysosplenium-macrostemon,species-H290,イワボタン,ユキノシタ科,文献,,,takizawa-1972-larvae-galerucinae p. 4,原典表記 Chrysoplenium macrostemon（Chrysosplenium macrostemon、種レベル・変種不明） / 1968年5月12日、東京都高尾山の材料を産卵から蛹期まで飼育 / 食害部位・寄主利用虫態の明示なし
