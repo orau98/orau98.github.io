@@ -373,15 +373,10 @@ const MothList = ({ moths: mothsProp, title = "蛾", initialSearchTerm = "", pla
     return counts;
   }, [photoFilteredMoths, hasPreviewData, preview]);
 
-  // インデックス到着で「写真あり優先」の並びが確定するため、
-  // 未準備→準備完了の遷移時のみ1ページ目へ戻す（同期初期化時は遷移しない）
-  const imageIndexReadyRef = useRef(isImageIndexReady);
-  useEffect(() => {
-    if (!imageIndexReadyRef.current && isImageIndexReady) {
-      setIPage(1);
-    }
-    imageIndexReadyRef.current = isImageIndexReady;
-  }, [isImageIndexReady, setIPage]);
+  // 写真の索引は一覧を開いた後に届くことがあるが、届いてもURLは書き換えない（植物一覧と同じ）。
+  // 並びが決まるまでは骨組みか先読みを出しているので、1ページ目へ戻す必要は無い。
+  // 戻すと、2ページ目以降のURLを直接開いた人が1ページ目へ移され、
+  // 一覧が出てすぐ種を押した人は、種のページから一覧へ引き戻される
 
   // Sort moths prioritizing those with images; render deferred until index is ready
   const sortedMoths = useMemo(
@@ -418,6 +413,9 @@ const MothList = ({ moths: mothsProp, title = "蛾", initialSearchTerm = "", pla
   const { totalPages, effectivePage } = getPageRange({ total: listTotal, itemsPerPage: effectiveItemsPerPage, currentPage });
   const showPreviewCards = isPreviewMode && !hasAnyCriteria && effectivePage === 1 &&
     effectiveItemsPerPage <= previewRecords.length;
+  // 先読み中に2ページ目以降へ進んだ人には、全種が揃うまで骨組みを出す。届いた分だけで並べると、
+  // 別の種が出てから入れ替わったり、後ろのページで「見つかりません」と出たりする
+  const waitingForAllInsects = hasPreviewData && !hasAnyCriteria && !showPreviewCards;
   const currentMoths = useMemo(() => {
     if (showPreviewCards) return previewRecords.slice(0, effectiveItemsPerPage);
     try {
@@ -640,7 +638,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", initialSearchTerm = "", pla
           {plantProfilesUnavailable && (
             <p role="status" className="mb-3 text-sm text-slate-600 dark:text-slate-300">{isEnglish ? 'Plant names could not be loaded; these results may omit matching plant records.' : '植物学名を取得できなかったため、一部の植物に一致する昆虫が検索結果に含まれていない可能性があります。'}</p>
           )}
-          {!showPreviewCards && (waitingForPlantProfiles || isImageIndexPending || ((moths?.length ?? 0) === 0 && (!hasAnyCriteria || previewRecords))) ? (
+          {!showPreviewCards && (waitingForPlantProfiles || waitingForAllInsects || isImageIndexPending || ((moths?.length ?? 0) === 0 && (!hasAnyCriteria || previewRecords))) ? (
             <ListSkeletonGrid />
           ) : currentMoths.length > 0 ? (
             <div ref={cardGridRef} className={viewMode === 'compact' ? 'grid grid-cols-1 gap-3' : LIST_GRID_CLASS}>
