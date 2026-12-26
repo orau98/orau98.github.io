@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
+import {projectNH29PriorBib,projectNH29PriorRows} from '../scripts/lib/nh29History.mjs';
 import {notesBeforeIntegrated117} from '../scripts/lib/decemberNoteHistory.mjs';
 
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
@@ -71,9 +72,12 @@ test('integrated original-page evidence seals all exact 114 host, 2 metadata and
  exactRows(hosts,notes);
 });
 test('all live reference atoms retain exact old metadata except the independently verified 117 source successors',async()=>{
- const current=read('src/utils/bibliographySupplement.js'),oldM=await mod(predecessor(current)),newM=await mod(current);
+ const file='src/utils/bibliographySupplement.js';
+ const current=projectNH29PriorBib(file,read(file),{strict:true}),oldM=await mod(predecessor(current)),newM=await mod(current);
+ const historicalHosts=projectNH29PriorRows(hosts,'hostplants',{strict:true});
+ const historicalNotes=projectNH29PriorRows(notes,'general_notes',{strict:true});
  const changedHosts=new Set(),changedMetadata=new Set();let noteSeen=false,total=0,newTotal=0;
- for(const row of [...hosts,...notes]){
+ for(const row of [...historicalHosts,...historicalNotes]){
   const host=hostChanges.get(row.record_id),meta=metadataChanges.get(row.record_id),note=row.record_id===noteChange.id;
   const oldRef=host?host.before.reference:note?noteChange.before.reference:row.reference;
   const aa=split(oldRef),bb=split(row.reference);total+=aa.length;newTotal+=bb.length;

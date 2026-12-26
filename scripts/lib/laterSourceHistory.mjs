@@ -1,3 +1,4 @@
+import {projectNH29PriorBib,projectNH29PriorBibEntry} from './nh29History.mjs';
 import {projectRole15PriorRows,projectRole15PriorRaw} from './role15History.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -49,6 +50,7 @@ export function projectLaterPriorRaw(input,table,{root=defaultRoot,strict=false}
   return Buffer.isBuffer(input)?Buffer.from(prev):prev;
 }
 export function projectLaterPriorBib(file,input,{root=defaultRoot,strict=false}={}) {
+  input=projectNH29PriorBib(file,input,{root,strict:false});
   const f=readLaterSourceAudit(root).bibliography;
   if(file!==f.file)return input;
   const hash=sha(input);
@@ -66,6 +68,7 @@ export function projectLaterPriorBib(file,input,{root=defaultRoot,strict=false}=
   return Buffer.isBuffer(input)?Buffer.from(prev):prev;
 }
 export function projectLaterPriorBibEntry(entry,{root=defaultRoot}={}) {
+  entry=projectNH29PriorBibEntry(entry,{root,strict:false});
   const p=readLaterSourceAudit(root).bibliography.patches.find(x=>x.key===entry?.key);
   if(!p)return entry;
   if(isDeepStrictEqual(entry,p.before_entry))return entry;

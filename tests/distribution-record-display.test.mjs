@@ -4,12 +4,30 @@ import fs from 'node:fs';
 import Papa from 'papaparse';
 import {buildInsectDetailNotes,getInsectSeasonMonths} from '../src/utils/insectDetailNotes.js';
 import {getSourceLink} from '../src/utils/sourceLinks.js';
+import {readNH29Audit} from '../scripts/lib/nh29History.mjs';
 import {readLaterSourceAudit} from '../scripts/lib/laterSourceHistory.mjs';
 const read = p => fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const raw = Papa.parse(read('normalized_data/general_notes.csv'),{header:true,skipEmptyLines:true});
 assert.deepEqual(raw.errors,[]);
 const distribution = raw.data.filter(r=>r.note_type==='分布');
+const successor=readNH29Audit();
 const laterSources = new Map(readLaterSourceAudit().sourceResolution.results.map(r=>[r.id,r]));
+for(const r of successor.sourceResolution.results){
+ assert.ok(!laterSources.has(r.id),r.id);
+ laterSources.set(r.id,{...r,loc:r.locator,exact:true});
+}
+function assertSourceLink(citation,source,id){
+ const current=getSourceLink(citation);
+ if(current===source.href)return;
+ // The exact approved successor may strengthen a historical non-exact URL
+ // only when the old article URL stays unchanged and the new locator is sealed.
+ const patch=successor.bibliography.patches.find(x=>x.key===source.key);
+ assert.ok(patch && source.exact===false && source.href===patch.before_entry.url,id);
+ assert.equal(patch.before_entry.pageLinks?.[source.loc],undefined,id);
+ assert.equal(citation,patch.key+' '+source.loc,id);
+ assert.ok(patch.added[source.loc],id);
+ assert.equal(current,patch.added[source.loc],id);
+}
 const firstTen = ['note-mishima2024-2928-shimane-first','note-kudo-sato2010-2954-rishiri-first','note-hirowatari2022-species-0941','note-jinbo2019-species-1231','note-isowa2012-H552-localities','note-komiya1983-H587-japan-first','note-tomura2026-2476-shikoku-first','note-kataoka2012-2613-matsuyama-voucher','note-matsumura1921-2613-kyoto-type','note-shibuya1929-2965-chichijima-original'];
 test('every published distribution note is rendered intact, with its source page, not phenology',()=>{
  for(const id of firstTen) assert.ok(distribution.some(r=>r.record_id===id),id);
@@ -21,7 +39,7 @@ test('every published distribution note is rendered intact, with its source page
   assert.deepEqual(distributionNotes,[{content:note.content,sources:[citation]}],note.record_id);
   // The later fixture records actual exact locators and the one private print
   // book with no public scan; never invent a hyperlink for that source.
-  if(source)assert.equal(getSourceLink(citation),source.href,note.record_id);
+  if(source)assertSourceLink(citation,source,note.record_id);
   else assert.ok(getSourceLink(citation),note.record_id);
   assert.deepEqual(seasonRecords,[],note.record_id);
   assert.deepEqual(ecologyNotes,[],note.record_id);
