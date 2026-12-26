@@ -1,3 +1,4 @@
+import {projectNH29PriorBibEntry} from '../scripts/lib/nh29History.mjs';
 import {projectSourceAdditionsPriorBib} from './helpers/twenty-second-source-additions-successor.mjs';
 import {projectTakizawaPriorRaw} from './helpers/twentieth-takizawa-successor.mjs';
 import fs from 'node:fs';
@@ -28,7 +29,7 @@ test('two exact author glyph corrections and five primary-source hosts preserve 
 });
 test('feeding stage and source pages reflect only the source observations',()=>{
  const path='src/utils/bibliographySupplement.js',raw=projectSourceAdditionsPriorBib(path,read(path));assert.equal(sha(raw),menippus.bibliography.after_sha256);assert.equal(sha(projectMenippusPriorBib(path,raw,{strict:true})),menippus.bibliography.before_sha256);
- for(const [k,v] of Object.entries(menippus.sources))assert.deepEqual(getBibliographyEntry(k),v);
+ for(const [k,v] of Object.entries(menippus.sources))assert.deepEqual(projectNH29PriorBibEntry(getBibliographyEntry(k),{strict:true}),v);
  const h=menippus.tables.hostplants.rows.map(r=>r.after);for(const r of h){assert(getSourceLink(r.reference));assert.equal(getReferenceMeta(r.reference).key,r.reference);}
  assert.deepEqual(h.slice(0,3).map(r=>[r.observation_type,r.plant_part,r.life_stage]),Array(3).fill(['文献','葉','成虫']));
  assert.deepEqual(h.slice(3).map(r=>[r.plant_name,r.plant_part,r.life_stage]),[['スギナ','茎','幼虫'],['ミズドクサ','','幼虫']]);assert(h[3].notes.includes('1995年7月9日'));assert(h[4].notes.includes('2023年6月30日'));
