@@ -1,3 +1,4 @@
+import {projectJinboPriorRaw,projectJinboPriorRows} from './sixteenth-jinbo-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,6 +7,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/fifteenth-memo1-20
 assert.equal(sha(bytes),'289b5ea40efa3689b2f78c6cd968175ef285476b24008638f87a918e43761b1e');
 export const memo1=JSON.parse(bytes);
 export function projectMemo1PriorRaw(input,table,{strict=false}={}){
+ input=projectJinboPriorRaw(input,table);
  const f=memo1.tables[table];if(!f)return input;
  const hash=sha(input),text=input.toString('utf8');
  if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact Memo1 successor');return input;}
@@ -17,6 +19,7 @@ export function projectMemo1PriorRaw(input,table,{strict=false}={}){
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectMemo1PriorRows(input,table){
+ input=projectJinboPriorRows(input,table);
  const f=memo1.tables[table];if(!f||input.length!==f.after_count)return input;
  const m=new Map(input.map(r=>[r.record_id,r]));
  // One archived preimage is present only when an older projection is already

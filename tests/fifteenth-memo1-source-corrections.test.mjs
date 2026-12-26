@@ -1,3 +1,4 @@
+import {projectJinboPriorRaw} from './helpers/sixteenth-jinbo-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -11,7 +12,7 @@ const rows=raw=>{const p=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyL
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('Memo 1 exact 5 host and 1 duplicate note corrections preserve every unrelated row and retain independent evidence',()=>{
  for(const [table,f] of Object.entries(memo1.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const current=read('normalized_data/'+table+'.csv');assert.deepEqual(current,read('public/'+table+'.csv'));const raw=projectJinboPriorRaw(current,table,{strict:true});assert.equal(sha(raw),f.after_sha256);
   const prev=rows(projectMemo1PriorRaw(raw,table,{strict:true})),curr=rows(raw);assert.equal(prev.length,f.before_count);assert.equal(curr.length,f.after_count);
   const fixes=new Map(f.rows.map(c=>[c.id,c]));assert.deepEqual(curr,prev.flatMap(r=>fixes.has(r.record_id)?(fixes.get(r.record_id).after?[fixes.get(r.record_id).after]:[]):[r]));
   assert.deepEqual(projectMemo1PriorRows(curr,table),prev);

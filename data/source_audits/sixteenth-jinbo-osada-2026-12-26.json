@@ -1,0 +1,180 @@
+{
+  "base": "4bd73f4e7cffa975148125a97f1d939137358349",
+  "scope": "Jinbo et al. (2019), pp. 73–74,79–80: exact correction of misassigned and unsupported host records; Osada & Hirowatari (2016), p.197: distinguish absence of a fungus species name from explicit identification failure.",
+  "tables": {
+    "hostplants": {
+      "before_sha256": "ed9a214584f7d1e05477829417da290d96e136fbf6e88e52a2b94408dd54a5b0",
+      "after_sha256": "c19b33e2c1ab1779d0c4369c2f0120079fd31b761abdebb4486cff05ca7e3ff5",
+      "before_count": 22126,
+      "after_count": 22125,
+      "rows": [
+        {
+          "id": "host-literature2-20261201-051",
+          "before_sha": "d547a1feb0a4a856dcd4cc789c6fd5e54f4f3a2fff5e15dedf04a7c46181e926",
+          "before": {
+            "record_id": "host-literature2-20261201-051",
+            "insect_id": "species-0428",
+            "plant_name": "スダジイ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "新芽",
+            "life_stage": "幼虫",
+            "reference": "jinbo-et-al-2019-shirokanedai",
+            "notes": "東京都港区白金台の自然教育園での調査 / Castanopsis sieboldii subsp. sieboldii で幼虫を採集した"
+          },
+          "after_sha": "fe4840a47c34106b16aa31dbf8f1625489df1e879f6369c30103dffa8c26a549",
+          "after": {
+            "record_id": "host-literature2-20261201-051",
+            "insect_id": "species-0462",
+            "plant_name": "スダジイ",
+            "plant_family": "ブナ科",
+            "observation_type": "飼育",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "jinbo-et-al-2019-shirokanedai p. 79",
+            "notes": "東京都港区白金台の自然教育園でスダジイから得た幼虫を飼育 / 2018年8月1–3日（1♂1♀）、9月14日（1♀）、10月4–9日（4♂2♀）に羽化 / 植物部位の明記なし"
+          },
+          "original_index": 21137,
+          "original_text": "host-literature2-20261201-051,species-0428,スダジイ,ブナ科,野外（国内）,新芽,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Castanopsis sieboldii subsp. sieboldii で幼虫を採集した\r\n",
+          "after_index": 21137,
+          "corrected_text": "host-literature2-20261201-051,species-0462,スダジイ,ブナ科,飼育,,幼虫,jinbo-et-al-2019-shirokanedai p. 79,東京都港区白金台の自然教育園でスダジイから得た幼虫を飼育 / 2018年8月1–3日（1♂1♀）、9月14日（1♀）、10月4–9日（4♂2♀）に羽化 / 植物部位の明記なし\r\n"
+        },
+        {
+          "id": "host-literature2-20261201-052",
+          "before_sha": "77934da4355842ae0aa1e57388b32a460ad57929ec9ee6710c9d7dfa9978c934",
+          "before": {
+            "record_id": "host-literature2-20261201-052",
+            "insect_id": "species-0428",
+            "plant_name": "マテバシイ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "新芽",
+            "life_stage": "幼虫",
+            "reference": "jinbo-et-al-2019-shirokanedai",
+            "notes": "東京都港区白金台の自然教育園での調査 / Lithocarpus edulis の新芽で幼虫を確認し、飼育した"
+          },
+          "after_sha": null,
+          "after": null,
+          "status": "Archive candidate; exact stated paper does not support this record; Kumata1982 alternate actual source has no Lithocarpus; no narrow other source identified.",
+          "original_index": 21138,
+          "original_text": "host-literature2-20261201-052,species-0428,マテバシイ,ブナ科,野外（国内）,新芽,幼虫,jinbo-et-al-2019-shirokanedai,東京都港区白金台の自然教育園での調査 / Lithocarpus edulis の新芽で幼虫を確認し、飼育した\r\n",
+          "after_index": null,
+          "corrected_text": null
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "41aac5b8e2e6ec3c073070df362deb3487041fa954d909db93749a1d90903b89",
+      "after_sha256": "05eb2758b18cc082b45e9a347f149a69b483a84d4453ec7a433b4246842fd643",
+      "before_count": 9420,
+      "after_count": 9420,
+      "rows": [
+        {
+          "id": "note-literature2-20261201-048",
+          "before": {
+            "record_id": "note-literature2-20261201-048",
+            "insect_id": "species-0234",
+            "note_type": "生態情報",
+            "content": "北海道札幌市の標本に基づく新種。幼虫はハリギリに生えた菌から採集された。菌の種類は未同定で、ハリギリは菌が生えていた樹木。",
+            "reference": "osada-hirowatari-2016-morophaga",
+            "page": "196-198",
+            "year": "2016"
+          },
+          "before_sha": "893b0c767233a9e49fcd4e554830803610d2a25a104e8d52f10a75e230ee14c9",
+          "after": {
+            "record_id": "note-literature2-20261201-048",
+            "insect_id": "species-0234",
+            "note_type": "生態情報",
+            "content": "北海道札幌市の標本に基づく新種。幼虫はハリギリに生えた菌から採集された。菌の種類は原著に記載されておらず、ハリギリは菌が生えていた樹木。",
+            "reference": "osada-hirowatari-2016-morophaga",
+            "page": "196-198",
+            "year": "2016"
+          },
+          "after_sha": "afd8b257391801cab150bd470221ea3fbeff8a76fa9b6510d3815a9c6770b0de",
+          "original_index": 8379,
+          "original_text": "note-literature2-20261201-048,species-0234,生態情報,北海道札幌市の標本に基づく新種。幼虫はハリギリに生えた菌から採集された。菌の種類は未同定で、ハリギリは菌が生えていた樹木。,osada-hirowatari-2016-morophaga,196-198,2016\r\n",
+          "after_index": 8379,
+          "corrected_text": "note-literature2-20261201-048,species-0234,生態情報,北海道札幌市の標本に基づく新種。幼虫はハリギリに生えた菌から採集された。菌の種類は原著に記載されておらず、ハリギリは菌が生えていた樹木。,osada-hirowatari-2016-morophaga,196-198,2016\r\n"
+        }
+      ]
+    }
+  },
+  "retained": [
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-ZUKAN4-P086155-0205",
+        "insect_id": "species-0462",
+        "plant_name": "スダジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑4",
+        "notes": ""
+      },
+      "sha": "b8f2c6b39652ca4bef65b981da2f99bf8fff48482056eb1732a5f6e236faa591"
+    },
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "hostplant-ZUKAN4-P086155-0156",
+        "insect_id": "species-0428",
+        "plant_name": "シイ類",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑4",
+        "notes": ""
+      },
+      "sha": "cf98183f3205a762b7969cc8624edcde6c8bfbf0d0529061c373654d89e720de"
+    }
+  ],
+  "evidence": {
+    "jinbo": {
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=3056&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf",
+      "printed": "73–74 and 79–80",
+      "raster_sha": [
+        "a0c5e55b1e56515eaf1ac38655e509bd7da0ab996f2968a69c1e22451e520499",
+        "c0d10a0a6aec0519882a3cb7e9509384626d3b9d1320e3e6dbfc95a771a3a97c",
+        "72e665d3e955b61d95020b9adf75ccd6cc52fa1cb1183e16b2e2c6cf827bd835",
+        "3b824e95dcdc68ef7c2ae1ae4f7860df5f0b59e709b99cf5b9f11a7bd0ee8602"
+      ],
+      "order": "79,80,73,74",
+      "note": "Official PDF screenshot actual; binary fetch previously unavailable. Complete Gracillariidae account p79–80 no Caloptilia querci or Lithocarpus edulis; p79 exact A.melanoplecta.",
+      "pdf_sha": "92684e1493175ae2be5ef14790edc66b742a9ae290fff66b09a1d65e52e69d4a",
+      "independent_source_raster_sha": [
+        "dfb7059b2a4d74245ebb02d59fabbe9f99bd504a5a048abe18f7e8c1c1053ea3",
+        "45547ed42f09fae45ec37645afc0bfb5aed0716f4d4747aaacd566e96956317e"
+      ],
+      "alternative": {
+        "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9818/1/26_p1-186.pdf#page=106",
+        "pdf_sha": "d1a0a6931e216c23fdda9d35adf9cec1582cd20f460c00368f20ed1098c0ebce",
+        "raster_sha": "e88118c3c54b86d911bbb173344d54bb004631a3e996f616a709f823ef770e67",
+        "page": "105/PDF106",
+        "note": "Kumata1982 original examined material Castanopsis cuspidata Schottky, historic scope not equated to modern C. sieboldii; no Lithocarpus edulis. Current separate broad シイ類 StdIV retained."
+      }
+    },
+    "root_jinbo": {
+      "pdf_sha256": "92684e1493175ae2be5ef14790edc66b742a9ae290fff66b09a1d65e52e69d4a",
+      "p73": "d3cd08aade7dcc74a4fd42309a98cbac1385aa3c08c9090b91b2ea5f56d37c0e",
+      "p74": "549efc70cd20d9ad399be0388d9b9d62192c75e68da87b0c1aa2c5e5499fc3b2",
+      "p79": "f959640b4ca8b60f6629676d151af1374ba328ec2bbfee164c40b720e5717b58",
+      "p80": "7548270cc678567599417ecb3c007df3866b54a2eebd57c06ebca9ece7e9554a"
+    },
+    "root_kumata": {
+      "printed_pages": "104–105",
+      "pdf_sha256": "1c146d47a4e7c42d5d9eb688daa4aeed826d291aed044d6f767051b7ae5d23bf",
+      "p104": "efcbd7c22c997e285d0e985136a0d386c9bafef6dbeb3c00e07301edf74d0c9e",
+      "p105": "a9184a508bc34a8a838340aca61ebe85fa401780979fc34870446264dd140688"
+    },
+    "root_osada": {
+      "doi": "10.11646/zootaxa.4127.1.12",
+      "printed_page": "197",
+      "pdf_sha256": "b661fe8f83186e1d66436a05da2694c343fcd0896046e38b038ebb6645633070",
+      "p197": "ceaa40e93f1a19429a4a6c99cc147ef7617f347b82e850283fb389271be6945c",
+      "scope": "M. plana larvae collected from fungus on Kalopanax septemlobus; source does not report fungus identification or species."
+    }
+  }
+}
