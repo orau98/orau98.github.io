@@ -1,3 +1,4 @@
+import { readI4Audit, projectI4PriorRows } from '../scripts/lib/i4History.mjs';
 import { projectNext33PriorRows } from '../scripts/lib/next33History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -558,4 +559,21 @@ test('杉（1983）の論文名を329頁に合わせ、過去の書誌の照合�
   assert.equal(past, reviewed.replace('ヒノキを食樹とするケンモンキリガの幼虫', 'ヒノキを食とするケンモンキリガの幼虫'));
   assert.equal(beforeEcologyBibliography(live + '!'), live + '!');
   assert.equal(getSourceLink('ga-tsushin-121-p329-sugi'), 'https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=1');
+});
+
+
+test('adult ecology taxonomy historical view accepts only the exact I4 successor or predecessor', () => {
+  const f = readI4Audit(root);
+  const prior = projectI4PriorRows(taxa, 'insects', { root, strict: true });
+  assert.doesNotThrow(() => verifyAdultEcologyTaxa(root, taxa));
+  assert.doesNotThrow(() => verifyAdultEcologyTaxa(root, prior));
+  for (const r of f.insects.rows) {
+    assert.throws(() => verifyAdultEcologyTaxa(root, taxa.map(x => x.insect_id === r.id ? r.before : x)), /Unexpected I4 exact row successor/);
+    assert.throws(() => verifyAdultEcologyTaxa(root, taxa.map(x => x.insect_id === r.id ? {...x, author: x.author + '誤'} : x)), /Unexpected I4 exact row successor/);
+  }
+  for (const malformed of [
+    [...taxa, taxa[0]],
+    taxa.slice(1),
+    [{...taxa[0], notes: taxa[0].notes + '誤'}, ...taxa.slice(1)],
+  ]) assert.throws(() => verifyAdultEcologyTaxa(root, malformed), /Unexpected I4 exact row successor/);
 });

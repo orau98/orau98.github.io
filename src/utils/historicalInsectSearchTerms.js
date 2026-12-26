@@ -52,6 +52,19 @@ const aliases = Object.freeze({
     "scientific": [
       "Plateumaris nitidior Nakane, 1963"
     ]
+  },
+  "species-1753": {
+    "japanese": [],
+    "scientific": [
+      "Cochylis nana",
+      "Cochylis nana (Haworth, [1811])"
+    ]
+  },
+  "species-20407": {
+    "japanese": [],
+    "scientific": [
+      "Daimio tethys Ménétriès, 1857"
+    ]
   }
 });
 const empty = Object.freeze([]);

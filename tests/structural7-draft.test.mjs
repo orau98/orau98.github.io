@@ -1,3 +1,4 @@
+import {projectI4PriorRaw} from '../scripts/lib/i4History.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -28,7 +29,7 @@ const owners=new Map(f.pairs.map(p=>{
  return [r.insect_id,{id:r.insect_id,name:r.japanese_name,scientificName:r.scientific_name,alternativeNames:r.alternative_name,classification:{genus:r.genus},type:r.family==='Chrysomelidae'?'leafbeetle':'moth'}];
 }));
 test('exact seven retired rows reversible and raw mirrors/other data unchanged',()=>{
- assert.equal(sha(raw),f.table.after_sha256);
+ assert.equal(sha(projectI4PriorRaw(raw,'insects',{strict:true})),f.table.after_sha256);
  assert.deepEqual(raw,read('public/insects.csv'));
  assertStructural7CurrentOwners(rows);
  const old=projectStructural7PriorRaw(raw,'insects',{strict:true});

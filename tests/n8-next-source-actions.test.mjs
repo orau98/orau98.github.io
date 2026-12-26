@@ -1,3 +1,4 @@
+import {projectI4PriorRaw} from '../scripts/lib/i4History.mjs';
 // Proposed tests/n8-next-source-actions.test.mjs; read-only design, not checkout edit.
 import fs from 'node:fs';
 import test from 'node:test';
@@ -24,7 +25,11 @@ test('N8 7 additions + 1 exact replacement, all four inverse boundaries and prot
  const replacements=new Map(all.filter(r=>r.before!==null).map(r=>[r.id,r.after]));
  assert.deepEqual(curr,[...oldRows.map(r=>replacements.get(r.record_id)||r),...all.filter(r=>r.before===null).map(r=>r.after)]);
  assert.equal(new Set(curr.map(r=>r.record_id)).size,curr.length);
- for(const [p,h] of Object.entries(f.protected))assert.equal(sha(read(p)),h,p);
+ for(const [p,h] of Object.entries(f.protected)){
+  const raw=read(p);
+  const prior=p==='normalized_data/insects.csv'||p==='public/insects.csv'?projectI4PriorRaw(raw,'insects',{strict:true}):raw;
+  assert.equal(sha(prior),h,p);
+ }
  let n=old.toString('utf8'),b=oldBib.toString('utf8');
  for(const s of f.steps){
   assert.equal(sha(n),s.N.before_sha256);assert.equal(sha(b),s.bibliography.before_sha256);

@@ -1,3 +1,4 @@
+import {projectI4PriorRaw} from '../scripts/lib/i4History.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
@@ -33,7 +34,7 @@ test('H8 exact eight source postimages and predecessor, no other raw change',()=
   assert.equal(getPlantRecordRole(normalizeHostRecord(r.before)),r.before_role);
   assert.equal(getPlantRecordRole(normalizeHostRecord(r.after)),r.after_role);
  }
- for(const [table,digest] of Object.entries(f.unchanged))assert.equal(sha(projectN8PriorRaw(read('normalized_data/'+table+'.csv'),table,{strict:true})),digest,table);
+ for(const [table,digest] of Object.entries(f.unchanged))assert.equal(sha(projectN8PriorRaw(projectI4PriorRaw(read('normalized_data/'+table+'.csv'),table,{strict:true}),table,{strict:true})),digest,table);
  assert.throws(()=>projectH8PriorRaw(Buffer.concat([raw,Buffer.from('\n')]),'hostplants',{strict:true}));
  assert.throws(()=>projectH8PriorRows(rows.map((r,i)=>i? r:{...r,notes:'tampered'}),'hostplants',{strict:true}));
  assert.throws(()=>projectH8PriorRows(rows.slice(1),'hostplants',{strict:true}));
