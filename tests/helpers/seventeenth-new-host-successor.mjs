@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {projectHHBPriorRaw,projectHHBPriorRows} from './eighteenth-hhb-successor.mjs';
+import {projectMenippusPriorBib} from './nineteenth-menippus-successor.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const bytes=fs.readFileSync(new URL('../../data/source_audits/seventeenth-source-new-hosts-2026-12-26.json',import.meta.url));
 assert.equal(sha(bytes),'34dba17eff3a64aa7d9c8f7fd63e6aea7149bed206c1950f2f4508e713276b7a');
@@ -31,6 +32,7 @@ export function projectNewHostPriorRows(input,table){
  return old;
 }
 export function projectNewHostPriorBib(path,input,{strict=false}={}){
+ input=projectMenippusPriorBib(path,input);
  if(path!=='src/utils/bibliographySupplement.js')return input;
  const hash=sha(input),f=newHosts.bibliography;
  if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact new-host bibliography successor');return input;}

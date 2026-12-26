@@ -4,12 +4,13 @@ import assert from 'node:assert/strict';
 import Papa from 'papaparse';
 import {createHash} from 'node:crypto';
 import {hhb,projectHHBPriorRaw,projectHHBPriorRows} from './helpers/eighteenth-hhb-successor.mjs';
+import {projectMenippusPriorRaw} from './helpers/nineteenth-menippus-successor.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const rows=raw=>{const p=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('HHB narrows 17 exact general host records; two unsupported citations archived with exact restoration',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.deepEqual(raw,read('public/hostplants.csv'));assert.equal(sha(raw),hhb.after_host_sha256);
+ const current=read('normalized_data/hostplants.csv');assert.deepEqual(current,read('public/hostplants.csv'));const raw=projectMenippusPriorRaw(current,'hostplants');assert.equal(sha(raw),hhb.after_host_sha256);
  const prevRaw=projectHHBPriorRaw(raw,'hostplants',{strict:true}),prev=rows(prevRaw),curr=rows(raw);
  assert.equal(sha(prevRaw),hhb.base_host_sha256);assert.equal(prev.length,hhb.before_count);assert.equal(curr.length,hhb.after_count);
  assert.deepEqual(projectHHBPriorRows(curr,'hostplants'),prev);

@@ -5455,4 +5455,44 @@ export const additionalBibliography = [
       "p. 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=11"
     }
   },
+  {
+    "key": "suenaga-lee-bezdek-2017-menippus",
+    "type": "article",
+    "title": "Two new species of the genus Menippus Clark (Coleoptera: Chrysomelidae: Galerucinae) from islands of Ryukyu-rettô, Japan, and redescription of M. issikii (Chûjô)",
+    "authors": [
+      "Haruki Suenaga",
+      "Chi Feng Lee",
+      "Jan Bezděk"
+    ],
+    "year": "2017",
+    "journal": "Entomologische Blätter und Coleoptera",
+    "volume": "113",
+    "issue": "1",
+    "pages": "231–240",
+    "url": "https://www.researchgate.net/publication/322232260_Two_new_species_of_the_genus_Menippus_Clark_Coleoptera_Chrysomelidae_Galerucinae_from_islands_of_Ryukyu-retto_Japan_and_redescription_of_M_issikii_Chujo",
+    "pageLinks": {
+      "p. 236": "https://www.researchgate.net/profile/Jan-Bezdek/publication/322232260_Two_new_species_of_the_genus_Menippus_Clark_Coleoptera_Chrysomelidae_Galerucinae_from_islands_of_Ryukyu-retto_Japan_and_redescription_of_M_issikii_Chujo/links/5a4cf959458515a6bc6dac36/Two-new-species-of-the-genus-Menippus-Clark-Coleoptera-Chrysomelidae-Galerucinae-from-islands-of-Ryukyu-retto-Japan-and-redescription-of-M-issikii-Chujo.pdf#page=6",
+      "p. 239": "https://www.researchgate.net/profile/Jan-Bezdek/publication/322232260_Two_new_species_of_the_genus_Menippus_Clark_Coleoptera_Chrysomelidae_Galerucinae_from_islands_of_Ryukyu-retto_Japan_and_redescription_of_M_issikii_Chujo/links/5a4cf959458515a6bc6dac36/Two-new-species-of-the-genus-Menippus-Clark-Coleoptera-Chrysomelidae-Galerucinae-from-islands-of-Ryukyu-retto-Japan-and-redescription-of-M-issikii-Chujo.pdf#page=9"
+    }
+  },
+  {
+    "key": "kato-imada-2025-leaf-mining-beetles",
+    "type": "article",
+    "title": "Diversity and host plant utilization of leaf-mining beetles of Chrysomeloidea (Coleoptera) in Japan",
+    "authors": [
+      "Makoto Kato",
+      "Yume Imada"
+    ],
+    "year": "2025",
+    "journal": "ZooKeys",
+    "volume": "1238",
+    "pages": "209–268",
+    "doi": "10.3897/zookeys.1238.124514",
+    "url": "https://doi.org/10.3897/zookeys.1238.124514",
+    "pageLinks": {
+      "pp. 220–221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
+      "p. 220": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
+      "p. 221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=13"
+    }
+  },
 ];

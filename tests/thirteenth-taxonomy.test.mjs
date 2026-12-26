@@ -5,12 +5,13 @@ import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
 import {buildInsectPath,findInsectByRouteName} from '../src/utils/insectSlug.js';
 import {thirteenth,projectThirteenthPriorRaw} from './helpers/thirteenth-taxonomy-successor.mjs';
+import {projectMenippusPriorRaw} from './helpers/nineteenth-menippus-successor.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const rows=raw=>{const {data,errors}=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(errors,[]);return data;};
 const toRoute=r=>({id:r.insect_id,type:'moth',name:r.japanese_name,scientificName:r.scientific_name,genus:r.genus,species:r.species});
 test('two exact provisional species identifications preserve raw IDs, existing relations and canonical paths',()=>{
- const raw=read('normalized_data/insects.csv');assert.deepEqual(raw,read('public/insects.csv'));assert.equal(sha(raw),thirteenth.after_sha256);
+ const current=read('normalized_data/insects.csv');assert.deepEqual(current,read('public/insects.csv'));const raw=projectMenippusPriorRaw(current,'insects');assert.equal(sha(raw),thirteenth.after_sha256);
  const priorRaw=projectThirteenthPriorRaw(raw,'insects',{strict:true});assert.equal(sha(priorRaw),thirteenth.before_sha256);
  const live=rows(raw),prior=rows(priorRaw);assert.equal(live.length,thirteenth.row_count);
  const changes=new Map(thirteenth.changes.map(c=>[c.before.insect_id,c]));

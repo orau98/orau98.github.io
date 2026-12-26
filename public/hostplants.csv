@@ -22127,3 +22127,8 @@ host-owada2006-0606-yabunikkei,species-0606,ヤブニッケイ,クスノキ科,�
 host-owada2006-0607-kunugi,species-0607,クヌギ,ブナ科,野外（国内）,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 51,吹上御苑 / 2005年9月14日クヌギ Quercus acutissima から幼虫2個体 / 特徴的な葉の潜孔（図44） / 葉面の上下は未記載 / 原著の Phyllocnistis sp. 4
 host-tomura2026-2583-hamagou,species-2583,ハマゴウ,シソ科,野外（国内）,,幼虫,"tomura-2026-tokushima-moths pp. 65–66, 73",2024年7–9月、徳島県の複数地点でハマゴウ Vitex rotundifolia の幼虫・営巣跡を確認 / 幼虫を採集・飼育して成虫が羽化し、原著は寄主をすべてハマゴウと記載 / 成虫の訪花・吸蜜は別の観察（Fig. 6K）
 host-tomura2026-3137-hamagou,species-3137,ハマゴウ,シソ科,野外（国内）,花芽,幼虫,"tomura-2026-tokushima-moths pp. 66, 73",2024年7–9月、徳島県各地のハマゴウ Vitex rotundifolia が自生する海岸で花芽を摂食している幼虫を採集 / 飼育で成虫が羽化 / 原著は寄主をすべてハマゴウと記載（Fig. 6P–R）
+host-suenaga2017-h266-celtis,species-H266,クワノハエノキ,アサ科,文献,葉,成虫,suenaga-lee-bezdek-2017-menippus p. 236,原著の生態欄では成虫がクワノハエノキ Celtis boninensis の葉を食べると記載 / 成虫は4–7月、低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）
+host-suenaga2017-h266-trema,species-H266,ウラジロエノキ,アサ科,文献,葉,成虫,suenaga-lee-bezdek-2017-menippus p. 236,原著の生態欄では成虫がウラジロエノキ Trema orientalis の葉を食べると記載 / 成虫は4–7月、低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）
+host-suenaga2017-h268-celtis,species-H268,クワノハエノキ,アサ科,文献,葉,成虫,suenaga-lee-bezdek-2017-menippus p. 239,原著の生態欄では成虫がクワノハエノキ Celtis boninensis の葉を食べると記載 / 成虫は1–7月、海岸付近および低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）
+host-kato-imada2025-h094-arvense,species-H094,スギナ,トクサ科,野外（国内）,茎,幼虫,kato-imada-2025-leaf-mining-beetles pp. 220–221,北海道礼文島で1995年7月9日にスギナ Equisetum arvense の幼虫を採集し、同月25–27日に成虫2個体が羽化 / 原著は葉状枝と緑色の茎への潜孔を記載、Fig. 6は手稲山の潜孔と夕張の幼虫
+host-kato-imada2025-h094-fluviatile,species-H094,ミズドクサ,トクサ科,野外（国内）,,幼虫,kato-imada-2025-leaf-mining-beetles pp. 220–221,北海道千歳市美々で2023年6月30日にミズドクサ Equisetum fluviatile の幼虫を採集し、同年7月17–20日に成虫5個体が羽化 / 原著の潜孔部位は種全体としての記述で、この寄主の部位は個別に明示されていない
