@@ -6,9 +6,17 @@ import path from 'node:path';
 
 import { hasNoindexRobotsMeta } from '../scripts/lib/metaPageLinks.mjs';
 import { decodePathSegments, isSafeRouteSegment } from '../scripts/lib/postbuild/distFiles.mjs';
-import { replaceBodyNoscript } from '../scripts/lib/postbuild/htmlDocument.mjs';
+import { renderJsonLdScript, replaceBodyNoscript } from '../scripts/lib/postbuild/htmlDocument.mjs';
 import { createProfilePageMarkup, extractProfileHead } from '../scripts/lib/postbuild/profileMarkup.mjs';
 import { readCanonicalProfile, readGeneratedProfile } from '../scripts/lib/postbuild/profileSources.mjs';
+
+test('プロフィールに補う構造化データは、値とエスケープを保ちながら一行で書き出す', () => {
+  const payload = { name: 'Quercus acuta', isPartOf: { name: '図鑑 </script>\n索引' } };
+  const tag = renderJsonLdScript(payload);
+  const json = tag.match(/^<script type="application\/ld\+json">([^<\n]+)<\/script>$/)?.[1];
+  assert.deepEqual(JSON.parse(json), payload);
+  assert.equal(json, JSON.stringify(payload).replace(/</g, '\\u003c'));
+});
 
 // 先頭の noscript（Google Fonts 用）を置き換えると、以降の title や canonical が head から外れる。
 test('JavaScript 無効時の本文は、head ではなく body の noscript に入れる', () => {
