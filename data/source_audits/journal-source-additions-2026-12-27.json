@@ -1798,17 +1798,383 @@
       "pdf_sha256": "b534f98459f9d1811e2af4ae5096fce764e577fa00c0358abe5b366ae5d0c840",
       "article_pdf_first_page": 1,
       "review": "42頁の図4と43頁の動画に基づく同定を照合。図1の寄生蜂の事例や野鳥に対する防御の記述とは区別する。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "inada-fukutomi-2008-habroloma",
+        "type": "article",
+        "title": "アサヒナヒラタチビタマムシを採集",
+        "authors": [
+          "稲田悟司",
+          "福富宏和"
+        ],
+        "year": "2008",
+        "journal": "甲虫ニュース",
+        "issue": "162",
+        "pages": "35–36",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+        "pageLinks": {
+          "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+          "p. 35–36": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+          "pp. 35–36": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf",
+      "pdf_sha256": "17e0e0419f79a4b5626adea5f8f29ea33d60e03333ee16150f22d05e18f4603a",
+      "article_pdf_first_page": 35,
+      "review": "35頁下の独立した短報。36頁左段の著者署名と写真を確認。沖縄島と石垣島の記録は別のバラ科植物。右段や35頁上の岡山県のハムシ記事に続けない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "komiya-1969-izu-oshima-chrysomelidae",
+        "type": "article",
+        "title": "伊豆大島のハムシ",
+        "authors": [
+          "小宮義璋"
+        ],
+        "year": "1969",
+        "journal": "甲虫ニュース",
+        "issue": "6",
+        "pages": "3",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=3",
+        "pageLinks": {
+          "p. 3": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=3"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf",
+      "pdf_sha256": "8197857f1f04beb1149d72c6bfa026d36cb7ca904e5a61018a93b6d6b5fbc6c2",
+      "article_pdf_first_page": 3,
+      "review": "1969年7月号。左段下の1–11と右段上の12–16を番号順に読み、各項目の食草を確認した。採集頭数を摂食個体数とはせず、食草と記された植物を文献記録とする。2と5は現行の昆虫IDを一意に特定できず収録しない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "oba-1978-sambus-sarushima",
+        "type": "article",
+        "title": "アヤムナビロタマムシ Sambus quadricolor E. SAUNDERS の新産地（北限）とその生息状況について",
+        "authors": [
+          "大場信義"
+        ],
+        "year": "1978",
+        "journal": "甲虫ニュース",
+        "issue": "40",
+        "pages": "4",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=4",
+        "pageLinks": {
+          "p. 4": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=4"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf",
+      "pdf_sha256": "e967df69d2c6036b2bf7a3557683d0e1040bed4d7797ac348cdda9c16336bdd6",
+      "article_pdf_first_page": 4,
+      "review": "採集記録・生息状況・写真1と2を確認。猿島の観察は基亜種の範囲。冒頭で既報として列挙した植物を著者の観察として加えない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+        "type": "article",
+        "title": "ネクイハムシ類1985年の採集，観察記録",
+        "authors": [
+          "小宮義璋",
+          "大桃定洋",
+          "高桑正敏"
+        ],
+        "year": "1986",
+        "journal": "甲虫ニュース",
+        "issue": "71",
+        "pages": "5–6",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=5",
+        "pageLinks": {
+          "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=5"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf",
+      "pdf_sha256": "09946653b5018e825a07b73629a99fc9a11e799a0ffbc07a93ffaccd0445ed2d",
+      "article_pdf_first_page": 5,
+      "review": "1986年1月号。3の成虫の食草欄、6の左段最下部から右段上部への続き、9から11の次頁の記述を照合。浮葉上で採集しただけの記録や潜んでいた植物を食草としない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "makihara-2003-mallotus-nectaries",
+        "type": "article",
+        "title": "アカメガシワの花外蜜腺に集まるタマムシ類",
+        "authors": [
+          "槇原寛"
+        ],
+        "year": "2003",
+        "journal": "甲虫ニュース",
+        "issue": "143",
+        "pages": "23–24",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=23",
+        "pageLinks": {
+          "p. 23": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=23"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf",
+      "pdf_sha256": "7b26ba955c3d75d971adbf7ec6355428e8dbf0c4598179385ecc8948af9a1dfb",
+      "article_pdf_first_page": 23,
+      "review": "23頁右段から24頁左段の署名まで。同じページのゾウムシとは別。葉の表面をかじる行動と花外蜜腺からの分泌物の利用を確認し、訪花とは区別。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "kuroda-1994-muscosus-okayama",
+        "type": "article",
+        "title": "岡山県初記録のフタオビミドリトラカミキリ",
+        "authors": [
+          "黒田祐一"
+        ],
+        "year": "1994",
+        "journal": "甲虫ニュース",
+        "issue": "106",
+        "pages": "10",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=10",
+        "pageLinks": {
+          "p. 10": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=10"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf",
+      "pdf_sha256": "74ee96149372aa13711cffc231184a4f9dce492882e7d3d4efb76f399b86667c",
+      "article_pdf_first_page": 10,
+      "review": "右段の写真の下にある羽脱記録。原報の Chlorophorus muscosus は現行目録の Humeromaculatus muscosus に対応。本州の記録を基亜種に限って収録。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "esaki-makihara-1994-hahajima",
+        "type": "article",
+        "title": "小笠原諸島に新たに侵入したカミキリムシ2種",
+        "authors": [
+          "江崎功二郎",
+          "槇原寛"
+        ],
+        "year": "1994",
+        "journal": "甲虫ニュース",
+        "issue": "106",
+        "pages": "9–10",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=9",
+        "pageLinks": {
+          "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=9"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf",
+      "pdf_sha256": "74ee96149372aa13711cffc231184a4f9dce492882e7d3d4efb76f399b86667c",
+      "article_pdf_first_page": 9,
+      "review": "9頁右段から10頁左段まで。目次の著者は1名だが、10頁の署名は江崎・槇原の2名。母島のリュウキュウマツと樹種不明の倒木、過去の同定の訂正、推定された持ち込み経路を区別。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "iwai-2009-chrysolina-arakawa",
+        "type": "article",
+        "title": "関東平野の荒川下流域でのオオルリハムシの記録",
+        "authors": [
+          "岩井大輔"
+        ],
+        "year": "2009",
+        "journal": "甲虫ニュース",
+        "issue": "165",
+        "pages": "9",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=9",
+        "pageLinks": {
+          "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=9"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf",
+      "pdf_sha256": "b898efb155673600a5b89c354b79c43ce2b31b8976e17d5485bd6e8b65fbacb3",
+      "article_pdf_first_page": 9,
+      "review": "下段左から右へ続く小文。2007年のシロネ100本上の計数と標本採集を区別し、2008年5月の再確認を照合。寄主植物は明記されるが、各個体の摂食は記載されない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "abe-1975-aomori-cerambycidae",
+        "type": "article",
+        "title": "青森県産天牛類の覚え書",
+        "authors": [
+          "阿部東"
+        ],
+        "year": "1975",
+        "journal": "甲虫ニュース",
+        "issue": "32",
+        "pages": "13–14",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=13",
+        "pageLinks": {
+          "p. 13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=13"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf",
+      "pdf_sha256": "bf53784a7c2bba4fc9f1384cf0663c0d757bb67f452d1ad322cf5a950a3d2b67",
+      "article_pdf_first_page": 13,
+      "review": "13頁の第2項と14頁左段の末尾を確認。ヒノキからの羽化脱出と灯火採集を区別。材から単に採集した場合や花上の採集を幼虫の食樹とはしない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "genka-toki-adachi-2007-okutama",
+        "type": "article",
+        "title": "奥多摩のカミキリムシ5種の記録",
+        "authors": [
+          "源河正明",
+          "土岐和多瑠",
+          "足立康"
+        ],
+        "year": "2007",
+        "journal": "甲虫ニュース",
+        "issue": "160",
+        "pages": "5",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=5",
+        "pageLinks": {
+          "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=5"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf",
+      "pdf_sha256": "3be4b409bf5cd238786af2422af2a8458c316319c60ee5a2bc3d1ad536c6a96b",
+      "article_pdf_first_page": 5,
+      "review": "第1項の採材日と羽化脱出日を確認。第3項の採集花と第4項の産卵記録は採集・観察の事実に限る。標本写真と記事末の著者署名を確認。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "kimoto-2005-endelus-abukuma",
+        "type": "article",
+        "title": "阿武隈山地でアカガネエグリタマムシを採集",
+        "authors": [
+          "木元達之助"
+        ],
+        "year": "2005",
+        "journal": "甲虫ニュース",
+        "issue": "152",
+        "pages": "12",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=12",
+        "pageLinks": {
+          "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=12"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf",
+      "pdf_sha256": "dd61adcf741b5f885445b0224df7d05bf5fc1351f06a375db8f675b0e664e685",
+      "article_pdf_first_page": 12,
+      "review": "電子目次と後続号の引用欄は13頁だが、原報は12頁右段。写真1・2と署名を確認。ノキシノブからの採集は168号9頁の引用本文とも一致し、寄主との推定は分ける。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "yamazaki-2007-setagaya-buprestidae",
+        "type": "article",
+        "title": "東京都世田谷区におけるタマムシ類の追加記録",
+        "authors": [
+          "山崎裕志"
+        ],
+        "year": "2007",
+        "journal": "甲虫ニュース",
+        "issue": "160",
+        "pages": "12",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=12",
+        "pageLinks": {
+          "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=12"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf",
+      "pdf_sha256": "3be4b409bf5cd238786af2422af2a8458c316319c60ee5a2bc3d1ad536c6a96b",
+      "article_pdf_first_page": 12,
+      "review": "右段第3項で Trachys robusta、12頭、スダジイ葉上の食痕の記述を照合。現行目録では T. robustus。食痕の作り主までは特定しない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "tsuyuki-oda-1977-eurypoda",
+        "type": "article",
+        "title": "三浦半島神武寺でベーツヒラタカミキリを再発見",
+        "authors": [
+          "露木繁雄",
+          "小田義広"
+        ],
+        "year": "1977",
+        "journal": "甲虫ニュース",
+        "issue": "37",
+        "pages": "5",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf#page=5",
+        "pageLinks": {
+          "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf#page=5"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf",
+      "pdf_sha256": "66252467df0775e0729b6d9bf194b94ea6faffd86faf38f70dd97cd74ee236b5",
+      "article_pdf_first_page": 5,
+      "review": "右段の神武寺での採集状況。昼間の立枯れからの採集と夜間の産卵観察を分ける。シイの種名や羽化、幼虫による利用を推定しない。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "watanabe-2008-okayama-chrysomelidae",
+        "type": "article",
+        "title": "岡山県から得られた興味深いハムシ2種の記録",
+        "authors": [
+          "渡辺昭彦"
+        ],
+        "year": "2008",
+        "journal": "甲虫ニュース",
+        "issue": "162",
+        "pages": "35",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+        "pageLinks": {
+          "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf",
+      "pdf_sha256": "17e0e0419f79a4b5626adea5f8f29ea33d60e03333ee16150f22d05e18f4603a",
+      "article_pdf_first_page": 35,
+      "review": "上段の第1項と第2項の記述を確認。駒の尾山の同定を受けた標本の報告に限定し、クロセスジハムシのトラップ採集や別記事のキイチゴを混同しない。"
+    },
+    {
+      "mode": "context",
+      "entry": {
+        "key": "iwata-1992-boso-leptura",
+        "type": "article",
+        "title": "房総半島におけるヤツボシハナカミキリの分布について",
+        "authors": [
+          "岩田隆太郎"
+        ],
+        "year": "1992",
+        "journal": "甲虫ニュース",
+        "issue": "100",
+        "pages": "37",
+        "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews100.pdf#page=37"
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/archive/coleo-news.html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews100.pdf",
+      "pdf_sha256": "b9db26aaf41b22e2fcb67ece8c7a727853debbfc1f10291f1e017fcda4e5143f",
+      "article_pdf_first_page": 37,
+      "review": "題名と異なるツマグロハナカミキリのマテバシイ枯枝の記録。旧分類のツマグロハナカミキリとヤツボシハナカミキリ本州以南亜種の双方のIDが残るため、二重登録せず保留。"
     }
   ],
   "tables": {
     "hostplants": {
       "id_key": "record_id",
       "before_count": 21909,
-      "after_count": 22140,
+      "after_count": 22166,
       "before_sha256": "2d5e682701dd75c3892815bac1eb0bf72eba5a2da07bf89af17e25ccb2235c28",
-      "after_sha256": "6e83812a7d06c12399ca129b4cc8a4eb40ce3c1be2ab7b8e6ad0fda523c112f7",
+      "after_sha256": "eac27bb2d730e05e165dcfd0e0a50ac20382df8a366971c1c909def1dd53b58d",
       "before_rows_sha256": "6f70afef9098e0de1f0606ba99d779aebd9a73379924e8f7bbb200ecbaac6ccc",
-      "after_rows_sha256": "da6a5e2c76deb50a9d54a45009acc18d796211799eeccd68037f5c80ead1cbe0",
+      "after_rows_sha256": "db4199f82b7eaad89422e546f3283c6a5084226a7e2d5aae792430454c87af91",
       "rows": [
         {
           "id": "host-journal-taga-4480-01",
@@ -8117,17 +8483,720 @@
             "reference": "kurosawa-1992-parena p. 23",
             "notes": "1992年9月6日、東京都世田谷区の庭で3齢幼虫がカンツバキに群がって加害していた"
           }
+        },
+        {
+          "id": "host-journal-asahi-10163-01",
+          "source_key": "inada-fukutomi-2008-habroloma",
+          "insect_id": "species-10163",
+          "japanese_name": "アサヒナヒラタチビタマムシ",
+          "scientific_name": "Habroloma (Parahabroloma) asahinai Y. Kurosawa, 1959",
+          "printed_page": "35",
+          "pdf_pages": [
+            35
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "2007年11月、沖縄島のうるま市と国頭村で、林道脇のホウロクイチゴの葉を後食中の成虫がそれぞれ4頭と6頭採集された",
+          "reason": "35頁下段、左段末の11月13日分を右段冒頭に接続。両地点とも Rubus sieboldii。次の石垣島の個体を含めない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-asahi-10163-01",
+            "insect_id": "species-10163",
+            "plant_name": "ホウロクイチゴ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "inada-fukutomi-2008-habroloma p. 35",
+            "notes": "2007年11月、沖縄島のうるま市と国頭村で、林道脇のホウロクイチゴの葉を後食中の成虫がそれぞれ4頭と6頭採集された"
+          }
+        },
+        {
+          "id": "host-journal-asahi-10163-02",
+          "source_key": "inada-fukutomi-2008-habroloma",
+          "insect_id": "species-10163",
+          "japanese_name": "アサヒナヒラタチビタマムシ",
+          "scientific_name": "Habroloma (Parahabroloma) asahinai Y. Kurosawa, 1959",
+          "printed_page": "35–36",
+          "pdf_pages": [
+            35,
+            36
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "石垣島の於茂登岳頂上付近で、林道脇のタイワンウラジロイチゴの葉を後食中の成虫が2001年11月に13頭、2006年3月に10頭採集された",
+          "reason": "35頁右段末から36頁写真下の左段へ続く石垣島の記録。Rubus swinhoei と成虫の後食を確認。沖縄島のホウロクイチゴと区別。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-asahi-10163-02",
+            "insect_id": "species-10163",
+            "plant_name": "タイワンウラジロイチゴ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "inada-fukutomi-2008-habroloma pp. 35–36",
+            "notes": "石垣島の於茂登岳頂上付近で、林道脇のタイワンウラジロイチゴの葉を後食中の成虫が2001年11月に13頭、2006年3月に10頭採集された"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H614-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H614",
+          "japanese_name": "クロヒメツツハムシ",
+          "scientific_name": "Coenobius piceus Baly, 1873",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で6頭が採集され、食草としてオオバヤシャブシが挙げられた",
+          "reason": "第1項。Coenobius piceus、クロヒメツツハムシ。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H614-01",
+            "insect_id": "species-H614",
+            "plant_name": "オオバヤシャブシ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で6頭が採集され、食草としてオオバヤシャブシが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H533-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H533",
+          "japanese_name": "チャイロサルハムシ",
+          "scientific_name": "Basilepta balyi (Harold, 1877)",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた",
+          "reason": "第3項。原報はハンノキサルハムシ。Basilepta balyi および現行目録の別名欄でチャイロサルハムシと照合。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H533-01",
+            "insect_id": "species-H533",
+            "plant_name": "オオバヤシャブシ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H536-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H536",
+          "japanese_name": "アオバネサルハムシ",
+          "scientific_name": "Basilepta fulvipes (Motschulsky, 1860)",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で4頭が採集され、食草としてオオバヤシャブシが挙げられた",
+          "reason": "第4項。Basilepta fulvipes。植物名は左段の2行にまたがる。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H536-01",
+            "insect_id": "species-H536",
+            "plant_name": "オオバヤシャブシ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で4頭が採集され、食草としてオオバヤシャブシが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H300-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H300",
+          "japanese_name": "ウリハムシ",
+          "scientific_name": "Aulacophora indica (Gmelin, 1790)",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてスイカが挙げられた",
+          "reason": "第6項。原報の Aulacophora femoralis は現行目録で A. indica の異名。ウリハムシの和名も一致。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H300-01",
+            "insect_id": "species-H300",
+            "plant_name": "スイカ",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてスイカが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H330-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H330",
+          "japanese_name": "ホタルハムシ",
+          "scientific_name": "Monolepta dichroa Harold, 1877",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてタデの一種が挙げられた",
+          "reason": "第7項。原報は Monolepta dichroum、現在の M. dichroa。和名と命名者、旧表記を標本目録と照合。原報の「タデの一種」から種は特定しない。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H330-01",
+            "insect_id": "species-H330",
+            "plant_name": "タデ類",
+            "plant_family": "タデ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてタデの一種が挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H337-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H337",
+          "japanese_name": "キイロクワハムシ",
+          "scientific_name": "Monolepta pallidula (Baly, 1874)",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてオオバヤシャブシが挙げられた",
+          "reason": "第8項。原報は Monolepta pallidulum。キイロクワハムシの和名、命名者、M. pallidula の目録記載を照合。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H337-01",
+            "insect_id": "species-H337",
+            "plant_name": "オオバヤシャブシ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてオオバヤシャブシが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H005-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H005",
+          "japanese_name": "アザミカミナリハムシ",
+          "scientific_name": "Altica cirsicola Ohno, 1960",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてアザミの一種が挙げられた",
+          "reason": "第9項。Altica cirsicola。原報の「アザミの一種」から種は特定しない。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H005-01",
+            "insect_id": "species-H005",
+            "plant_name": "アザミ類",
+            "plant_family": "キク科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてアザミの一種が挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H014-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H014",
+          "japanese_name": "アカバナカミナリハムシ",
+          "scientific_name": "Altica oleracea oleracea (Linnaeus, 1758)",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオマツヨイグサが挙げられた",
+          "reason": "第10項。原報のホソカミナリハムシは Altica oleracea。採集地と学名を現行のアカバナカミナリハムシに照合。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H014-01",
+            "insect_id": "species-H014",
+            "plant_name": "オオマツヨイグサ",
+            "plant_family": "アカバナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオマツヨイグサが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H026-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H026",
+          "japanese_name": "ツブノミハムシ",
+          "scientific_name": "Aphthona perminuta Baly, 1875",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた",
+          "reason": "第11項。左段の最終項目 Aphthona perminuta。右段の別種と食草を分ける。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H026-01",
+            "insect_id": "species-H026",
+            "plant_name": "オオバヤシャブシ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H028-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H028",
+          "japanese_name": "サメハダツブノミハムシ",
+          "scientific_name": "Aphthona strigosa Baly, 1874",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で8頭が採集され、食草としてアカメガシワが挙げられた",
+          "reason": "第12項。右段の最初の項目 Aphthona strigosa。左段最下部のツブノミハムシと区別。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H028-01",
+            "insect_id": "species-H028",
+            "plant_name": "アカメガシワ",
+            "plant_family": "トウダイグサ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で8頭が採集され、食草としてアカメガシワが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H037-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H037",
+          "japanese_name": "クラークマルノミハムシ",
+          "scientific_name": "Argopus clarki Jacoby, 1885",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で7頭が採集され、食草としてセンニンソウが挙げられた",
+          "reason": "第13項。Argopus clarki。クラークマルノミハムシと植物名を右段で確認。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H037-01",
+            "insect_id": "species-H037",
+            "plant_name": "センニンソウ",
+            "plant_family": "キンポウゲ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で7頭が採集され、食草としてセンニンソウが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H147-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H147",
+          "japanese_name": "クビアカトビハムシ",
+          "scientific_name": "Luperomorpha pryeri (Baly, 1874)",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で5頭が採集され、食草としてカラスザンショウが挙げられた",
+          "reason": "第14項。原報はサンショウノミハムシ。Luperomorpha pryeri と旧和名を現行目録のクビアカトビハムシに照合。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H147-01",
+            "insect_id": "species-H147",
+            "plant_name": "カラスザンショウ",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で5頭が採集され、食草としてカラスザンショウが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H449-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H449",
+          "japanese_name": "イノコヅチカメノコハムシ",
+          "scientific_name": "Cassida japana Baly, 1874",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてイノコヅチが挙げられた",
+          "reason": "第15項。Cassida japana。登録名は本文の「イノコヅチ」。種名末尾のカメノコハムシと項目16の対応を確認。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H449-01",
+            "insect_id": "species-H449",
+            "plant_name": "イノコヅチ",
+            "plant_family": "ヒユ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてイノコヅチが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oshima-H456-01",
+          "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+          "insect_id": "species-H456",
+          "japanese_name": "ヒメカメノコハムシ",
+          "scientific_name": "Cassida piperata Hope, 1842",
+          "printed_page": "3",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてアカザが挙げられた",
+          "reason": "第16項。Cassida piperata。右段の最終項目で原報の著者署名直前の食草。食草の明記を採用し、摂食の目撃や発育段階は補わない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oshima-H456-01",
+            "insect_id": "species-H456",
+            "plant_name": "アカザ",
+            "plant_family": "ヒユ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "komiya-1969-izu-oshima-chrysomelidae p. 3",
+            "notes": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてアカザが挙げられた"
+          }
+        },
+        {
+          "id": "host-journal-oba-21811-01",
+          "source_key": "oba-1978-sambus-sarushima",
+          "insect_id": "species-21811",
+          "japanese_name": "アヤムナビロタマムシ 基亜種",
+          "scientific_name": "Sambus quadricolor quadricolor E. Saunders, 1873",
+          "printed_page": "4",
+          "pdf_pages": [
+            4
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1977年7月に神奈川県横須賀市の猿島で成虫がイヌビワの葉を後食していた / 1株に交尾中のものを含め50～60頭が見られた",
+          "reason": "採集された雄19頭、雌16頭と、1株で確認された総数を混同しない。写真1の矢印は食痕。本文に亜種の明記はなく、現行目録で猿島は基亜種に含まれる。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-oba-21811-01",
+            "insect_id": "species-21811",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "oba-1978-sambus-sarushima p. 4",
+            "notes": "1977年7月に神奈川県横須賀市の猿島で成虫がイヌビワの葉を後食していた / 1株に交尾中のものを含め50～60頭が見られた"
+          }
+        },
+        {
+          "id": "host-journal-nekui-H386-01",
+          "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+          "insect_id": "species-H386",
+          "japanese_name": "クロガネネクイハムシ",
+          "scientific_name": "Donacia (Donaciomima) flemola Goecke, 1944",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "茨城県の亀谷地で、成虫がアゼスゲを食草とすることが観察された",
+          "reason": "第3項 Donacia flemola。成虫の食草欄と亀谷地での観察との注記を確認。個別の摂食部位は示されていない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-nekui-H386-01",
+            "insect_id": "species-H386",
+            "plant_name": "アゼスゲ",
+            "plant_family": "カヤツリグサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "",
+            "life_stage": "成虫",
+            "reference": "komiya-ohmomo-takakuwa-1986-donaciinae p. 5",
+            "notes": "茨城県の亀谷地で、成虫がアゼスゲを食草とすることが観察された"
+          }
+        },
+        {
+          "id": "host-journal-nekui-H386-02",
+          "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+          "insect_id": "species-H386",
+          "japanese_name": "クロガネネクイハムシ",
+          "scientific_name": "Donacia (Donaciomima) flemola Goecke, 1944",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "茨城県の亀谷地で、成虫がオタルスゲを食草とすることが観察された",
+          "reason": "第3項のアゼスゲに続くオタルスゲ。植物名は原画像と国立科学博物館の維管束植物日本固有種目録で照合。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-nekui-H386-02",
+            "insect_id": "species-H386",
+            "plant_name": "オタルスゲ",
+            "plant_family": "カヤツリグサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "",
+            "life_stage": "成虫",
+            "reference": "komiya-ohmomo-takakuwa-1986-donaciinae p. 5",
+            "notes": "茨城県の亀谷地で、成虫がオタルスゲを食草とすることが観察された"
+          }
+        },
+        {
+          "id": "host-journal-nekui-H396-01",
+          "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+          "insect_id": "species-H396",
+          "japanese_name": "ホソネクイハムシ",
+          "scientific_name": "Donacia (Donaciomima) vulgaris vulgaris Zschach, 1788",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "秋田県鹿角市の八幡平金衛門池で、ガマ属の一種の葉身を食べる個体が見られた / 水面近くの葉の間、特に葉鞘部に潜む個体も多かった",
+          "reason": "第6項、左段最下部の Donacia vulgaris から続く右段冒頭。葉鞘は潜んでいた部位。ガマ属の一種をガマという特定の種やヒメガマとしない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-nekui-H396-01",
+            "insect_id": "species-H396",
+            "plant_name": "ガマ類",
+            "plant_family": "ガマ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉身",
+            "life_stage": "",
+            "reference": "komiya-ohmomo-takakuwa-1986-donaciinae p. 5",
+            "notes": "秋田県鹿角市の八幡平金衛門池で、ガマ属の一種の葉身を食べる個体が見られた / 水面近くの葉の間、特に葉鞘部に潜む個体も多かった"
+          }
+        },
+        {
+          "id": "host-journal-nectar-10075-01",
+          "source_key": "makihara-2003-mallotus-nectaries",
+          "insect_id": "species-10075",
+          "japanese_name": "ミドリナカボソタマムシ",
+          "scientific_name": "Coraebus hastanus Gory & Laporte, 1839",
+          "printed_page": "23",
+          "pdf_pages": [
+            23
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "2003年7月20日、奄美大島の油井岳でアカメガシワの若木に集まった成虫の一部が葉の表面をかじっていた / 多くは葉の基部で花外蜜腺の分泌物を食べていた",
+          "reason": "Coraebus hastanus oberthueri は現行目録で C. hastanus に対応。葉の表面をかじる行動を根拠に採用。花外蜜腺は花に含めず、葉面で食べた物質の推測も加えない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-nectar-10075-01",
+            "insect_id": "species-10075",
+            "plant_name": "アカメガシワ",
+            "plant_family": "トウダイグサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "makihara-2003-mallotus-nectaries p. 23",
+            "notes": "2003年7月20日、奄美大島の油井岳でアカメガシワの若木に集まった成虫の一部が葉の表面をかじっていた / 多くは葉の基部で花外蜜腺の分泌物を食べていた"
+          }
+        },
+        {
+          "id": "host-journal-kuroda-21990-01",
+          "source_key": "kuroda-1994-muscosus-okayama",
+          "insect_id": "species-21990",
+          "japanese_name": "フタオビミドリトラカミキリ 基亜種",
+          "scientific_name": "Humeromaculatus (Humeromaculatus) muscosus muscosus (Bates, 1873)",
+          "printed_page": "10",
+          "pdf_pages": [
+            10
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "岡山県川上村で1989年6月25日に採ったヒメヤシャブシの半枯れ枝から、同年7月10日に雌成虫1頭が羽脱した",
+          "reason": "原報は Alnus pendula。採材日と羽脱日を区別。植物属やオオバヤシャブシには置き換えない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-kuroda-21990-01",
+            "insect_id": "species-21990",
+            "plant_name": "ヒメヤシャブシ",
+            "plant_family": "カバノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "半枯れ枝",
+            "life_stage": "幼虫",
+            "reference": "kuroda-1994-muscosus-okayama p. 10",
+            "notes": "岡山県川上村で1989年6月25日に採ったヒメヤシャブシの半枯れ枝から、同年7月10日に雌成虫1頭が羽脱した"
+          }
+        },
+        {
+          "id": "host-journal-esaki-22463-01",
+          "source_key": "esaki-makihara-1994-hahajima",
+          "insect_id": "species-22463",
+          "japanese_name": "サビカミキリ",
+          "scientific_name": "Arhopalus coreanus (Sharp, 1905)",
+          "printed_page": "9",
+          "pdf_pages": [
+            9
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "小笠原諸島の母島で1991年3月に採取されたリュウキュウマツの枯幹から、同年5～6月に40頭が脱出した",
+          "reason": "第1項の Arhopalus coreanus。既報の同定を著者自身が訂正したもの。採材時期と羽化脱出時期を分け、推定された侵入経路は含めない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-esaki-22463-01",
+            "insect_id": "species-22463",
+            "plant_name": "リュウキュウマツ",
+            "plant_family": "マツ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "枯幹",
+            "life_stage": "幼虫",
+            "reference": "esaki-makihara-1994-hahajima p. 9",
+            "notes": "小笠原諸島の母島で1991年3月に採取されたリュウキュウマツの枯幹から、同年5～6月に40頭が脱出した"
+          }
+        },
+        {
+          "id": "host-journal-iwai-H743-01",
+          "source_key": "iwai-2009-chrysolina-arakawa",
+          "insect_id": "species-H743",
+          "japanese_name": "オオルリハムシ",
+          "scientific_name": "Chrysolina (Erythrochrysa) virgata (Motschulsky, 1860)",
+          "printed_page": "9",
+          "pdf_pages": [
+            9
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "シロネが寄主植物として記載されている / さいたま市の耕作放棄田で2007年5～9月にシロネ100本上の成虫数が調査された",
+          "reason": "Chrysolina virgata、Lycopus lucidus と寄主植物の明記がある。成虫の個体数調査を直接の摂食観察や幼虫の記録とはしない。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-iwai-H743-01",
+            "insect_id": "species-H743",
+            "plant_name": "シロネ",
+            "plant_family": "シソ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "成虫",
+            "reference": "iwai-2009-chrysolina-arakawa p. 9",
+            "notes": "シロネが寄主植物として記載されている / さいたま市の耕作放棄田で2007年5～9月にシロネ100本上の成虫数が調査された"
+          }
+        },
+        {
+          "id": "host-journal-abe-22471-01",
+          "source_key": "abe-1975-aomori-cerambycidae",
+          "insect_id": "species-22471",
+          "japanese_name": "オオクロカミキリ",
+          "scientific_name": "Megasemum quadricostulatum Kraatz, 1879",
+          "printed_page": "13",
+          "pdf_pages": [
+            13
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1965年5月29日、青森県五所川原市の飯詰山で、植栽されたヒノキの衰弱木から羽化脱出中の雄2頭が採集された",
+          "reason": "第2項の Megasemum quadricostulatum。飯詰山の雄2頭と、金木町の灯火で得た雌1頭を区別。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-abe-22471-01",
+            "insect_id": "species-22471",
+            "plant_name": "ヒノキ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "衰弱木",
+            "life_stage": "幼虫",
+            "reference": "abe-1975-aomori-cerambycidae p. 13",
+            "notes": "1965年5月29日、青森県五所川原市の飯詰山で、植栽されたヒノキの衰弱木から羽化脱出中の雄2頭が採集された"
+          }
+        },
+        {
+          "id": "host-journal-okutama-22478-01",
+          "source_key": "genka-toki-adachi-2007-okutama",
+          "insect_id": "species-22478",
+          "japanese_name": "ケブカマルクビカミキリ",
+          "scientific_name": "Atimia okayamensis Hayashi, 1972",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "東京都奥多摩町日原で2006年10月4日に採った材から、2007年6月26日に雄1頭が羽化脱出した / 報告にはネズミサシの枯枝と樹幹上部の樹皮下が挙げられている",
+          "reason": "第1項、図1。ネズミサシだけが本種の採集植物として示される。羽化した材が枯枝か樹幹かは特定しない。採材日と羽化日を分ける。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-okutama-22478-01",
+            "insect_id": "species-22478",
+            "plant_name": "ネズミサシ",
+            "plant_family": "ヒノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "材",
+            "life_stage": "幼虫",
+            "reference": "genka-toki-adachi-2007-okutama p. 5",
+            "notes": "東京都奥多摩町日原で2006年10月4日に採った材から、2007年6月26日に雄1頭が羽化脱出した / 報告にはネズミサシの枯枝と樹幹上部の樹皮下が挙げられている"
+          }
         }
       ]
     },
     "general_notes": {
       "id_key": "record_id",
       "before_count": 9543,
-      "after_count": 9577,
+      "after_count": 9585,
       "before_sha256": "8d421595db10fb1c361c4404e5d97a311608aadde65d9db329f4e5300a4e124f",
-      "after_sha256": "57e03859c225ea184e0d796093ef64c6576313ac6940ed7501b5bea79f22c24a",
+      "after_sha256": "33e636578457873c3b4088d94e4c7b3cffcb5bddb009d7c07e3ad1c951651c32",
       "before_rows_sha256": "bf40e5a82ecc917144a34f9718669ed5c90596216e79e231651017c29408f37a",
-      "after_rows_sha256": "5de122d435ade7c2dffe521967fa85b460e6e762a4337be8954e552eb6d817fb",
+      "after_rows_sha256": "3afe852d733ac15e8c017158128fa55dd38fdb9332826b503006c9c0dcde36df",
       "rows": [
         {
           "id": "note-journal-yoshida-20366-01",
@@ -8988,6 +10057,206 @@
             "reference": "shimazaki-shimazaki-2023-byasa",
             "page": "42–43",
             "year": "2023"
+          }
+        },
+        {
+          "id": "note-journal-nectar-10075-01",
+          "source_key": "makihara-2003-mallotus-nectaries",
+          "insect_id": "species-10075",
+          "japanese_name": "ミドリナカボソタマムシ",
+          "scientific_name": "Coraebus hastanus Gory & Laporte, 1839",
+          "printed_page": "23",
+          "pdf_pages": [
+            23
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "奄美大島の油井岳で、アカメガシワの花外蜜腺にアリとタマムシが集まっていた。観察中にアリがタマムシを排除する行動は見られなかった。",
+          "reason": "原報の観察範囲に限る。ミドリナカボソタマムシだけが対象だったとはせず、アリによる防衛効果の有無に一般化しない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-nectar-10075-01",
+            "insect_id": "species-10075",
+            "note_type": "生態情報",
+            "content": "奄美大島の油井岳で、アカメガシワの花外蜜腺にアリとタマムシが集まっていた。観察中にアリがタマムシを排除する行動は見られなかった。",
+            "reference": "makihara-2003-mallotus-nectaries",
+            "page": "23",
+            "year": "2003"
+          }
+        },
+        {
+          "id": "note-journal-iwai-H743-01",
+          "source_key": "iwai-2009-chrysolina-arakawa",
+          "insect_id": "species-H743",
+          "japanese_name": "オオルリハムシ",
+          "scientific_name": "Chrysolina (Erythrochrysa) virgata (Motschulsky, 1860)",
+          "printed_page": "9",
+          "pdf_pages": [
+            9
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "さいたま市の水田跡では2007年9月の増水で調査地が冠水した。同年9月以降は年内に成虫を確認できず、2008年5月に再び確認した。",
+          "reason": "冠水の前後での成虫の確認状況。現地での絶滅や移入、増水との因果関係までは判断しない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-iwai-H743-01",
+            "insect_id": "species-H743",
+            "note_type": "生態情報",
+            "content": "さいたま市の水田跡では2007年9月の増水で調査地が冠水した。同年9月以降は年内に成虫を確認できず、2008年5月に再び確認した。",
+            "reference": "iwai-2009-chrysolina-arakawa",
+            "page": "9",
+            "year": "2009"
+          }
+        },
+        {
+          "id": "note-journal-okutama-22192-01",
+          "source_key": "genka-toki-adachi-2007-okutama",
+          "insect_id": "species-22192",
+          "japanese_name": "クモマハナカミキリ",
+          "scientific_name": "Evodinus borealis (Gyllenhal, 1827)",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "山梨県の尾根の縦走路と東京都奥多摩町のヨモギノ頭で、ナナカマドの花から成虫が採集された。",
+          "reason": "第3項 Evodinus borealis。2地点の雌雄の採集記録。花からの採集だけでは吸蜜や花の摂食、幼虫の食樹に結び付けない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-okutama-22192-01",
+            "insect_id": "species-22192",
+            "note_type": "生態情報",
+            "content": "山梨県の尾根の縦走路と東京都奥多摩町のヨモギノ頭で、ナナカマドの花から成虫が採集された。",
+            "reference": "genka-toki-adachi-2007-okutama",
+            "page": "5",
+            "year": "2007"
+          }
+        },
+        {
+          "id": "note-journal-okutama-22304-01",
+          "source_key": "genka-toki-adachi-2007-okutama",
+          "insect_id": "species-22304",
+          "japanese_name": "ブチヒゲハナカミキリ",
+          "scientific_name": "Stictoleptura (Variileptura) variicornis tuyukii Fujita, 2018",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "2007年7月28日、東京都奥多摩町の小雲取山で、針葉樹の立ち枯れに産卵中の個体と林縁を飛んでいた個体が得られた。",
+          "reason": "第4項が左段末から右段冒頭へ続く。旧学名 Stictoleptura variicornis を現行目録と照合。針葉樹の樹種や幼虫の発育は不明。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-okutama-22304-01",
+            "insect_id": "species-22304",
+            "note_type": "生態情報",
+            "content": "2007年7月28日、東京都奥多摩町の小雲取山で、針葉樹の立ち枯れに産卵中の個体と林縁を飛んでいた個体が得られた。",
+            "reference": "genka-toki-adachi-2007-okutama",
+            "page": "5",
+            "year": "2007"
+          }
+        },
+        {
+          "id": "note-journal-abukuma-10136-01",
+          "source_key": "kimoto-2005-endelus-abukuma",
+          "insect_id": "species-10136",
+          "japanese_name": "アカガネエグリタマムシ",
+          "scientific_name": "Endelus pyrrosiae",
+          "printed_page": "12",
+          "pdf_pages": [
+            12
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "福島県飯舘村で2005年7月3日、ブナの生木に着生したノキシノブをこすると本種2頭が落下した。著者はノキシノブを寄主候補に挙げている。",
+          "reason": "原報の写真2と本文。摂食や幼虫が確認された記録には含めず、着生先のブナや既知のヒトツバとも区別。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-abukuma-10136-01",
+            "insect_id": "species-10136",
+            "note_type": "生態情報",
+            "content": "福島県飯舘村で2005年7月3日、ブナの生木に着生したノキシノブをこすると本種2頭が落下した。著者はノキシノブを寄主候補に挙げている。",
+            "reference": "kimoto-2005-endelus-abukuma",
+            "page": "12",
+            "year": "2005"
+          }
+        },
+        {
+          "id": "note-journal-setagaya-10151-01",
+          "source_key": "yamazaki-2007-setagaya-buprestidae",
+          "insect_id": "species-10151",
+          "japanese_name": "サシゲチビタマムシ",
+          "scientific_name": "Trachys robustus E. Saunders, 1873",
+          "printed_page": "12",
+          "pdf_pages": [
+            12
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "2007年7月26日、東京都世田谷区の成城でスダジイの葉をスウィーピングして12頭が採集された。葉には多数の食痕が見られた。",
+          "reason": "第3項 Trachys robusta。葉の食痕は記載されたが、本種による摂食の直接観察とはしない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-setagaya-10151-01",
+            "insect_id": "species-10151",
+            "note_type": "生態情報",
+            "content": "2007年7月26日、東京都世田谷区の成城でスダジイの葉をスウィーピングして12頭が採集された。葉には多数の食痕が見られた。",
+            "reference": "yamazaki-2007-setagaya-buprestidae",
+            "page": "12",
+            "year": "2007"
+          }
+        },
+        {
+          "id": "note-journal-jinmuji-8-01",
+          "source_key": "tsuyuki-oda-1977-eurypoda",
+          "insect_id": "8",
+          "japanese_name": "ベーツヒラタカミキリ",
+          "scientific_name": "Eurypoda (Neoprion) batesi Gahan, 1894",
+          "printed_page": "5",
+          "pdf_pages": [
+            5
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1976年8月に神奈川県の神武寺で、太いシイの立ち枯れから成虫が得られた。夜間には立ち枯れの表面を歩く個体や、根の割れ目に産卵する個体が観察された。",
+          "reason": "8月15日の昼の記録と20日の夜間の記録を照合。シイの樹種や根への幼虫の食入は特定しない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-jinmuji-8-01",
+            "insect_id": "8",
+            "note_type": "生態情報",
+            "content": "1976年8月に神奈川県の神武寺で、太いシイの立ち枯れから成虫が得られた。夜間には立ち枯れの表面を歩く個体や、根の割れ目に産卵する個体が観察された。",
+            "reference": "tsuyuki-oda-1977-eurypoda",
+            "page": "5",
+            "year": "1977"
+          }
+        },
+        {
+          "id": "note-journal-komano-H711-01",
+          "source_key": "watanabe-2008-okayama-chrysomelidae",
+          "insect_id": "species-H711",
+          "japanese_name": "ムギクビボソハムシ",
+          "scientific_name": "Oulema (Oulema) erichsonii (Suffrian, 1841)",
+          "printed_page": "35",
+          "pdf_pages": [
+            35
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。",
+          "reason": "第1項で著者がムギクビボソハムシと同定を受けた個体に基づく。別の地域の標本や他種の可能性に関する推察は用いない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-komano-H711-01",
+            "insect_id": "species-H711",
+            "note_type": "生態情報",
+            "content": "岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。",
+            "reference": "watanabe-2008-okayama-chrysomelidae",
+            "page": "35",
+            "year": "2008"
           }
         }
       ]
@@ -10738,6 +12007,330 @@
       "decision": "exclude",
       "item": "ウマノスズクサの食草登録・蛹の被食頻度",
       "reason": "背景説明と著者の推測。今回の観察は蛹化直後の捕食事例。"
+    },
+    {
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H557",
+      "japanese_name": "ドウガネツヤハムシ",
+      "scientific_name": "Oomorphoides cupreatus (Baly, 1873)",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "タラノキツヤハムシとタラノキ",
+      "reason": "第2項は Oomorphoides cuperatus として印刷され、サイトには O. cupreatus 関連の複数のIDがある。一意の対応が未確定のため、タラノキの記録を転記しない。"
+    },
+    {
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H651",
+      "japanese_name": "ツヤハムシ",
+      "scientific_name": "Oomorphoides cupreatus",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "ツヤハムシのIDへの再登録",
+      "reason": "第2項の学名は他のIDにも対応する可能性があり、登録先は未確定。"
+    },
+    {
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H946",
+      "japanese_name": "タラノキツヤハムシ",
+      "scientific_name": "Lamprosoma cupraetum Baly, 1873",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "旧名タラノキツヤハムシのIDへの登録",
+      "reason": "同じ和名だが学名の綴り・組合せが異なる。現行種と既存の複数IDの対応整理が必要。"
+    },
+    {
+      "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+      "insect_id": "species-H381",
+      "japanese_name": "イネネクイハムシ",
+      "scientific_name": "Donacia (Cyphogaster) provostii Fairmaire, 1885",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "イネネクイハムシとコウホネ",
+      "reason": "第1項は浮葉から採集した記録。葉を食べたとの明記はない。"
+    },
+    {
+      "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+      "insect_id": "species-H726",
+      "japanese_name": "オオネクイハムシ　基亜種",
+      "scientific_name": "Plateumaris constricticollis constricticollis (Jacoby, 1885)",
+      "printed_page": "5–6",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "オオネクイハムシとミズバショウ",
+      "reason": "第9項は食べているところを見ておらず、食痕が本種によるとの推定にとどまる。観察個体の亜種も不明。"
+    },
+    {
+      "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+      "insect_id": "species-H726",
+      "japanese_name": "オオネクイハムシ　基亜種",
+      "scientific_name": "Plateumaris constricticollis constricticollis (Jacoby, 1885)",
+      "printed_page": "5–6",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "オオネクイハムシとミツガシワ",
+      "reason": "葉の上や群落に多く見られたという記録。食草としては採用しない。"
+    },
+    {
+      "source_key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+      "insect_id": "species-H396",
+      "japanese_name": "ホソネクイハムシ",
+      "scientific_name": "Donacia (Donaciomima) vulgaris vulgaris Zschach, 1788",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "ホソネクイハムシによる葉鞘の摂食",
+      "reason": "葉鞘に潜んでいたことと葉身を食べたことを分けた。"
+    },
+    {
+      "source_key": "makihara-2003-mallotus-nectaries",
+      "insect_id": "species-10075",
+      "japanese_name": "ミドリナカボソタマムシ",
+      "scientific_name": "Coraebus hastanus Gory & Laporte, 1839",
+      "printed_page": "23",
+      "pdf_pages": [
+        23
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "アカメガシワへの訪花",
+      "reason": "観察されたのは葉の基部の花外蜜腺での採食。花を訪れた証拠には使わない。"
+    },
+    {
+      "source_key": "makihara-2003-mallotus-nectaries",
+      "insect_id": "species-10075",
+      "japanese_name": "ミドリナカボソタマムシ",
+      "scientific_name": "Coraebus hastanus Gory & Laporte, 1839",
+      "printed_page": "23",
+      "pdf_pages": [
+        23
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "葉の表面で食べていた物質の断定",
+      "reason": "著者は栄養体を食べていた可能性を挙げているが、物質の同定は未確認。"
+    },
+    {
+      "source_key": "makihara-2003-mallotus-nectaries",
+      "insect_id": "species-10052",
+      "japanese_name": "ムネアカチビナカボソタマムシ",
+      "scientific_name": "Nalanda rutilicollis",
+      "printed_page": "23",
+      "pdf_pages": [
+        23
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "ムネアカチビナカボソタマムシの亜種",
+      "reason": "奄美大島で原報が用いた亜種名 ryukyuensis と現行目録の亜種区分の関係が未確定。別種の観察個体数も付さない。"
+    },
+    {
+      "source_key": "esaki-makihara-1994-hahajima",
+      "insect_id": "species-22463",
+      "japanese_name": "サビカミキリ",
+      "scientific_name": "Arhopalus coreanus (Sharp, 1905)",
+      "printed_page": "9",
+      "pdf_pages": [
+        9
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "旧報のツシマムナクボサビカミキリとしての二重登録",
+      "reason": "著者が同じ標本をサビカミキリに訂正している。"
+    },
+    {
+      "source_key": "esaki-makihara-1994-hahajima",
+      "insect_id": "species-22843",
+      "japanese_name": "セミスジコブヒゲカミキリ 基亜種",
+      "scientific_name": "Rhodopina lewisii lewisii (Bates, 1873)",
+      "printed_page": "10",
+      "pdf_pages": [
+        10
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "セミスジコブヒゲカミキリとアカマツ",
+      "reason": "母島で得た1頭が脱出した倒木は樹種不明。アカマツは別の資料からの言及である。"
+    },
+    {
+      "source_key": "abe-1975-aomori-cerambycidae",
+      "insect_id": "species-22471",
+      "japanese_name": "オオクロカミキリ",
+      "scientific_name": "Megasemum quadricostulatum Kraatz, 1879",
+      "printed_page": "13",
+      "pdf_pages": [
+        13
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "ヒバを羽化脱出木として収録",
+      "reason": "ヒバの材からも採集したとあるが、ヒノキと同じ羽化脱出の観察とは書かれていない。"
+    },
+    {
+      "source_key": "genka-toki-adachi-2007-okutama",
+      "insect_id": "species-22192",
+      "japanese_name": "クモマハナカミキリ",
+      "scientific_name": "Evodinus borealis (Gyllenhal, 1827)",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "ナナカマドの花の摂食や吸蜜",
+      "reason": "花から得られたという採集記録。食べた部位や行動の記載はない。"
+    },
+    {
+      "source_key": "genka-toki-adachi-2007-okutama",
+      "insect_id": "species-22304",
+      "japanese_name": "ブチヒゲハナカミキリ",
+      "scientific_name": "Stictoleptura (Variileptura) variicornis tuyukii Fujita, 2018",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "立ち枯れの樹種と幼虫の食樹",
+      "reason": "針葉樹との記載まで。産卵の観察から樹種や幼虫の発育は判断しない。"
+    },
+    {
+      "source_key": "kimoto-2005-endelus-abukuma",
+      "insect_id": "species-10136",
+      "japanese_name": "アカガネエグリタマムシ",
+      "scientific_name": "Endelus pyrrosiae",
+      "printed_page": "12",
+      "pdf_pages": [
+        12
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "ノキシノブを確認済みの寄主にすること",
+      "reason": "著者の推定であり摂食は未確認。着生先のブナも食樹としない。"
+    },
+    {
+      "source_key": "yamazaki-2007-setagaya-buprestidae",
+      "insect_id": "species-10151",
+      "japanese_name": "サシゲチビタマムシ",
+      "scientific_name": "Trachys robustus E. Saunders, 1873",
+      "printed_page": "12",
+      "pdf_pages": [
+        12
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "スダジイの食痕を本種による食害と断定",
+      "reason": "食痕のある葉からの採集だけでは加害者の特定ができない。"
+    },
+    {
+      "source_key": "tsuyuki-oda-1977-eurypoda",
+      "insect_id": "8",
+      "japanese_name": "ベーツヒラタカミキリ",
+      "scientific_name": "Eurypoda (Neoprion) batesi Gahan, 1894",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "シイの樹種と幼虫の食樹",
+      "reason": "観察は成虫の採集と産卵で、樹種は不明。幼虫による摂食や羽化の記録を補わない。"
+    },
+    {
+      "source_key": "watanabe-2008-okayama-chrysomelidae",
+      "insect_id": "species-H711",
+      "japanese_name": "ムギクビボソハムシ",
+      "scientific_name": "Oulema (Oulema) erichsonii (Suffrian, 1841)",
+      "printed_page": "35",
+      "pdf_pages": [
+        35
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "駒の尾山のイネ科植物の種名",
+      "reason": "植物の種類は不明。麦類という推測も加えない。"
+    },
+    {
+      "source_key": "watanabe-2008-okayama-chrysomelidae",
+      "insect_id": "species-H322",
+      "japanese_name": "クロセスジハムシ",
+      "scientific_name": "Japonitata nigrita (Jacoby, 1885)",
+      "printed_page": "35",
+      "pdf_pages": [
+        35
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "クロセスジハムシとキイチゴ類",
+      "reason": "クロセスジハムシはトラップでの採集。35頁下のキイチゴ類の記述はアサヒナヒラタチビタマムシの別記事。"
+    },
+    {
+      "source_key": "iwata-1992-boso-leptura",
+      "insect_id": "species-22241",
+      "japanese_name": "ヤツボシハナカミキリ 北海道以北亜種",
+      "scientific_name": "Leptura annularis mimica Bates, 1884",
+      "printed_page": "37",
+      "pdf_pages": [
+        37
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "ヤツボシハナカミキリとマテバシイ",
+      "reason": "題名の種から推定しない。マテバシイの枯枝から羽化した個体には別の和名が付されている。"
+    },
+    {
+      "source_key": "iwata-1992-boso-leptura",
+      "insect_id": "species-22243",
+      "japanese_name": "ヤツボシハナカミキリ 本州以南亜種",
+      "scientific_name": "Leptura annularis modicenotata Pic, 1901",
+      "printed_page": "37",
+      "pdf_pages": [
+        37
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "本州以南亜種とマテバシイ",
+      "reason": "現行目録のヤツボシハナカミキリ本州以南亜種に対応する旧名が別IDにも残るため、登録先が未確定。"
+    },
+    {
+      "source_key": "iwata-1992-boso-leptura",
+      "insect_id": "species-22244",
+      "japanese_name": "ツマグロハナカミキリ",
+      "scientific_name": "Leptura modicenotata Pic, 1901",
+      "printed_page": "37",
+      "pdf_pages": [
+        37
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "ツマグロハナカミキリとマテバシイ",
+      "reason": "原報の L. modicenotata には羽化記録があるが、現在の目録では L. annularis modicenotata の旧名で、同じ分類群に対応するIDが別にもある。二重登録を避け保留。"
     }
   ],
   "identification_resources": [
@@ -11084,11 +12677,55 @@
     {
       "subject": "国立科学博物館専報54 ハムシ類の種名照合",
       "url": "https://www.kahaku.go.jp/albums/abm.php?d=8042&f=abm00020749.pdf&n=memoir54_065.pdf#page=31"
+    },
+    {
+      "subject": "栗原・一柳（2009）9–10頁 阿武隈山地での採集植物を引用",
+      "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews168.pdf#page=9"
+    },
+    {
+      "subject": "江崎・槇原（1994）の著者を確認できる後続の文献表",
+      "url": "https://www.jstage.jst.go.jp/article/jjjiff/88/0/88_58/_pdf#page=5"
+    },
+    {
+      "subject": "森林総合研究所 九州支所 ネズミサシ",
+      "url": "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/nezumisasi.html"
+    },
+    {
+      "subject": "北海道大学 ヒメヤシャブシ",
+      "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/plt/birch/alnus/pen.html"
+    },
+    {
+      "subject": "日本列島の甲虫全種目録 134.11",
+      "url": "https://japanesebeetles.jimdofree.com/目録/134-ハムシ科/134-11-ツツハムシ亜科/"
+    },
+    {
+      "subject": "日本列島の甲虫全種目録 131.4",
+      "url": "https://japanesebeetles.jimdofree.com/目録/131-カミキリムシ科/131-4-クロカミキリ亜科/"
+    },
+    {
+      "subject": "国立科学博物館 琉球の植物 ホウロクイチゴ",
+      "url": "https://www.kahaku.go.jp/research/activities/project/hotspot_japan/ryukyus/db/S770.html"
+    },
+    {
+      "subject": "国立科学博物館 琉球の植物 タイワンウラジロイチゴ",
+      "url": "https://www.kahaku.go.jp/research/activities/project/hotspot_japan/ryukyus/db/S771.html"
+    },
+    {
+      "subject": "東京都公園協会 チャイロサルハムシ",
+      "url": "https://www.tokyo-park.or.jp/park/hachijo/creature/detail/0721.html"
+    },
+    {
+      "subject": "大阪市立自然史博物館所蔵のハムシの標本目録（Monolepta の旧表記）",
+      "url": "https://www.omnh.jp/publication/bulletin/bulletin/25/25-001.pdf#page=16"
+    },
+    {
+      "subject": "徳島県立図書館 井川町の植物相 オタルスゲ",
+      "url": "https://library.bunmori.tokushima.jp/digital/webkiyou/44/4406.html"
     }
   ],
   "bibliography": {
     "file": "src/utils/bibliographySupplement.js",
     "before_sha256": "d5c78449baf6cb2f7eccb50b5e9251a61b090be7b6d0182e04e751a3e41b0795",
-    "after_sha256": "b65c0058efdf42cd13be7e70e3d6aafa0181bc4a11481bc3b6f63362cd6f9cf0"
+    "after_sha256": "024d2c961522ee569b637741303af1839c53379beadbebead90a07ec24742adf"
   }
 }

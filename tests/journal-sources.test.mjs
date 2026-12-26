@@ -181,6 +181,35 @@ test('misleading titles, evidence limited to traces, and unresolved plant names 
   assert.ok(has('H079', 'オオイワヒトデ') && has('H080', 'オオイワヒトデ'));
 });
 
+test('column and page breaks do not transfer a feeding record to the preceding species', () => {
+  const hosts = audit.tables.hostplants.rows;
+  const from = key => hosts.filter(r => r.source_key === key);
+  const asahi = from('inada-fukutomi-2008-habroloma');
+  assert.deepEqual(asahi.map(r => [r.insect_id, r.after.plant_name, r.pdf_pages]), [
+    ['species-10163', 'ホウロクイチゴ', [35]],
+    ['species-10163', 'タイワンウラジロイチゴ', [35, 36]],
+  ]);
+  assert.ok(asahi.every(r => r.after.life_stage === '成虫' && r.after.plant_part === '葉'));
+  assert.deepEqual(from('watanabe-2008-okayama-chrysomelidae'), []);
+  const izu = from('komiya-1969-izu-oshima-chrysomelidae');
+  assert.equal(izu.length, 14);
+  assert.ok(izu.every(r => r.after.observation_type === '文献' && !r.after.life_stage && !r.after.plant_part));
+  const plants = Object.fromEntries(izu.map(r => [r.insect_id, r.after.plant_name]));
+  assert.equal(plants['species-H026'], 'オオバヤシャブシ');
+  assert.equal(plants['species-H028'], 'アカメガシワ');
+  const [nectary] = from('makihara-2003-mallotus-nectaries');
+  assert.equal(nectary.after.plant_part, '葉');
+  assert.equal(getPlantRecordRole(normalizeHostRecord(nectary.after)), 'host');
+  assert.deepEqual(from('kimoto-2005-endelus-abukuma'), []);
+  const fern = audit.tables.general_notes.rows.find(r => r.source_key === 'kimoto-2005-endelus-abukuma');
+  assert.deepEqual(fern.pdf_pages, [12]);
+  assert.match(fern.approved_text, /着生したノキシノブ/);
+  assert.doesNotMatch(fern.approved_text, /ヒメノキシノブ/);
+  assert.deepEqual(from('tsuyuki-oda-1977-eurypoda'), []);
+  assert.deepEqual(from('iwata-1992-boso-leptura'), []);
+  assert.ok(audit.tables.general_notes.rows.some(r => r.insect_id === '8' && r.after.content.includes('産卵')));
+});
+
 test('literal evidence locations survive missing issue pages and dates withheld at source', () => {
   const find = id => additions.find(a => a.id === id);
   const one = find('host-journal-amami-22073-01');

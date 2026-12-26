@@ -8132,4 +8132,237 @@ export const additionalBibliography = [
       "pp. 42–43": "https://www.konchukan.net/pdf/kiberihamushi/Vol46_2/kiberihamushi_46_2_42-43.pdf#page=1"
     }
   },
+  {
+    "key": "inada-fukutomi-2008-habroloma",
+    "type": "article",
+    "title": "アサヒナヒラタチビタマムシを採集",
+    "authors": [
+      "稲田悟司",
+      "福富宏和"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "162",
+    "pages": "35–36",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+    "pageLinks": {
+      "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+      "p. 35–36": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+      "pp. 35–36": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
+    }
+  },
+  {
+    "key": "komiya-1969-izu-oshima-chrysomelidae",
+    "type": "article",
+    "title": "伊豆大島のハムシ",
+    "authors": [
+      "小宮義璋"
+    ],
+    "year": "1969",
+    "journal": "甲虫ニュース",
+    "issue": "6",
+    "pages": "3",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=3",
+    "pageLinks": {
+      "p. 3": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=3"
+    }
+  },
+  {
+    "key": "oba-1978-sambus-sarushima",
+    "type": "article",
+    "title": "アヤムナビロタマムシ Sambus quadricolor E. SAUNDERS の新産地（北限）とその生息状況について",
+    "authors": [
+      "大場信義"
+    ],
+    "year": "1978",
+    "journal": "甲虫ニュース",
+    "issue": "40",
+    "pages": "4",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=4",
+    "pageLinks": {
+      "p. 4": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=4"
+    }
+  },
+  {
+    "key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+    "type": "article",
+    "title": "ネクイハムシ類1985年の採集，観察記録",
+    "authors": [
+      "小宮義璋",
+      "大桃定洋",
+      "高桑正敏"
+    ],
+    "year": "1986",
+    "journal": "甲虫ニュース",
+    "issue": "71",
+    "pages": "5–6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=5"
+    }
+  },
+  {
+    "key": "makihara-2003-mallotus-nectaries",
+    "type": "article",
+    "title": "アカメガシワの花外蜜腺に集まるタマムシ類",
+    "authors": [
+      "槇原寛"
+    ],
+    "year": "2003",
+    "journal": "甲虫ニュース",
+    "issue": "143",
+    "pages": "23–24",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=23",
+    "pageLinks": {
+      "p. 23": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=23"
+    }
+  },
+  {
+    "key": "kuroda-1994-muscosus-okayama",
+    "type": "article",
+    "title": "岡山県初記録のフタオビミドリトラカミキリ",
+    "authors": [
+      "黒田祐一"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "106",
+    "pages": "10",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=10",
+    "pageLinks": {
+      "p. 10": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=10"
+    }
+  },
+  {
+    "key": "esaki-makihara-1994-hahajima",
+    "type": "article",
+    "title": "小笠原諸島に新たに侵入したカミキリムシ2種",
+    "authors": [
+      "江崎功二郎",
+      "槇原寛"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "106",
+    "pages": "9–10",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=9",
+    "pageLinks": {
+      "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=9"
+    }
+  },
+  {
+    "key": "iwai-2009-chrysolina-arakawa",
+    "type": "article",
+    "title": "関東平野の荒川下流域でのオオルリハムシの記録",
+    "authors": [
+      "岩井大輔"
+    ],
+    "year": "2009",
+    "journal": "甲虫ニュース",
+    "issue": "165",
+    "pages": "9",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=9",
+    "pageLinks": {
+      "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=9"
+    }
+  },
+  {
+    "key": "abe-1975-aomori-cerambycidae",
+    "type": "article",
+    "title": "青森県産天牛類の覚え書",
+    "authors": [
+      "阿部東"
+    ],
+    "year": "1975",
+    "journal": "甲虫ニュース",
+    "issue": "32",
+    "pages": "13–14",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=13",
+    "pageLinks": {
+      "p. 13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=13"
+    }
+  },
+  {
+    "key": "genka-toki-adachi-2007-okutama",
+    "type": "article",
+    "title": "奥多摩のカミキリムシ5種の記録",
+    "authors": [
+      "源河正明",
+      "土岐和多瑠",
+      "足立康"
+    ],
+    "year": "2007",
+    "journal": "甲虫ニュース",
+    "issue": "160",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=5"
+    }
+  },
+  {
+    "key": "kimoto-2005-endelus-abukuma",
+    "type": "article",
+    "title": "阿武隈山地でアカガネエグリタマムシを採集",
+    "authors": [
+      "木元達之助"
+    ],
+    "year": "2005",
+    "journal": "甲虫ニュース",
+    "issue": "152",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=12"
+    }
+  },
+  {
+    "key": "yamazaki-2007-setagaya-buprestidae",
+    "type": "article",
+    "title": "東京都世田谷区におけるタマムシ類の追加記録",
+    "authors": [
+      "山崎裕志"
+    ],
+    "year": "2007",
+    "journal": "甲虫ニュース",
+    "issue": "160",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=12"
+    }
+  },
+  {
+    "key": "tsuyuki-oda-1977-eurypoda",
+    "type": "article",
+    "title": "三浦半島神武寺でベーツヒラタカミキリを再発見",
+    "authors": [
+      "露木繁雄",
+      "小田義広"
+    ],
+    "year": "1977",
+    "journal": "甲虫ニュース",
+    "issue": "37",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf#page=5"
+    }
+  },
+  {
+    "key": "watanabe-2008-okayama-chrysomelidae",
+    "type": "article",
+    "title": "岡山県から得られた興味深いハムシ2種の記録",
+    "authors": [
+      "渡辺昭彦"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "162",
+    "pages": "35",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+    "pageLinks": {
+      "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
+    }
+  },
 ];
