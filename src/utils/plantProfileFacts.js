@@ -8,8 +8,6 @@ const LABELS_JA = {
   scientificName: '出典上の学名',
   family: '出典上の科名',
   genus: '属',
-  habit: '生活型',
-  height: '大きさ',
   flowerPeriod: '花期',
   distribution: '分布',
   habitat: '生育環境',
@@ -22,8 +20,6 @@ const LABELS_EN = {
   scientificName: 'Source scientific name',
   family: 'Source family',
   genus: 'Genus',
-  habit: 'Habit',
-  height: 'Size',
   flowerPeriod: 'Flowering',
   distribution: 'Distribution',
   habitat: 'Habitat',
@@ -33,12 +29,11 @@ const LABELS_EN = {
 
 const getLabels = (isEnglish) => (isEnglish ? LABELS_EN : LABELS_JA);
 
+// 食草を探す場所や時期、識別に関わる項目を表示。生活型・大きさは原データに残す。
 const PROFILE_FACT_KEYS = [
-  'habit',
-  'height',
-  'flowerPeriod',
   'distribution',
   'habitat',
+  'flowerPeriod',
   'similarTaxa',
   'distinguishingFeatures',
 ];

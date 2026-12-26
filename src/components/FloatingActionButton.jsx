@@ -47,7 +47,7 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
       if (besideBackLink) setAtStart(y < 56);
       const delta = y - lastY;
       if (Math.abs(delta) < 8) return;
-      const threshold = besideBackLink && window.innerWidth < 640 ? 55 : 240;
+      const threshold = besideBackLink ? 55 : 240;
       setIsScrollHidden(delta > 0 && y > threshold);
       lastY = y;
     };
@@ -166,7 +166,7 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
 
   if (!isVisible) return null;
 
-  // 小画面の植物詳細では、写真や出典に重ならないよう冒頭だけ戻るリンクの隣に置く。
+  // 植物詳細では、写真や出典に重ならないよう冒頭だけ戻るリンクの隣に置く。
   const beside = besideBackLink && atStart;
   const isFabHidden = isScrollHidden && !isOpen && !beside;
   return (
@@ -184,7 +184,10 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
           }}
         />
       )}
-    <div className={`${beside ? 'max-sm:absolute max-sm:bottom-auto max-sm:right-0 max-sm:top-0' : ''} fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 md:right-6 z-[70] flex flex-col items-end gap-3 transition-all duration-300 ${
+    <div className={`${beside
+      ? 'absolute right-0 top-0'
+      : 'fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 md:right-6'
+    } z-[70] flex flex-col items-end gap-3 transition-all duration-300 ${
       isFabHidden ? 'pointer-events-none translate-y-24 opacity-0' : 'translate-y-0 opacity-100'
     }`}
       inert={isFabHidden ? true : undefined}
@@ -195,9 +198,12 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
         id="fab-menu"
         inert={!isOpen ? true : undefined}
         aria-hidden={!isOpen}
-        // 閉じたメニューがレイアウト上の場所を取らないよう、ボタンの上に重ねて置く
+        // 閉じたメニューがレイアウト上の場所を取らないよう、ボタンの近くに重ねて置く
         // （目次の項目が読み込まれるたびに固定枠の大きさが変わり、画面のずれとして計測されていた）
-        className={`${beside ? 'max-sm:bottom-auto max-sm:top-full max-sm:mt-3 max-sm:max-h-[calc(100dvh_-_10rem)] max-sm:origin-top' : ''} absolute bottom-full right-0 z-[70] mb-3 flex max-h-[calc(100dvh_-_max(1rem,env(safe-area-inset-bottom))_-_4.25rem_-_max(1rem,env(safe-area-inset-top)))] flex-col items-end gap-3 transition-all duration-300 origin-bottom ${
+        className={`${beside
+          ? 'top-full mt-3 max-h-[calc(100dvh_-_10rem)] origin-top'
+          : 'bottom-full mb-3 max-h-[calc(100dvh_-_max(1rem,env(safe-area-inset-bottom))_-_4.25rem_-_max(1rem,env(safe-area-inset-top)))] origin-bottom'
+        } absolute right-0 z-[70] flex flex-col items-end gap-3 transition-all duration-300 ${
           isOpen
             ? 'opacity-100 scale-100 translate-y-0'
             : 'opacity-0 scale-90 translate-y-10 pointer-events-none'
@@ -245,7 +251,7 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
       <button
         ref={toggleButtonRef}
         onClick={toggleMenu}
-        className={`relative z-[70] flex h-11 items-center justify-center gap-1 rounded-full px-3.5 shadow-xl transition-all duration-300 md:h-14 md:gap-1.5 md:px-5 ${
+        className={`relative z-[70] flex h-11 items-center justify-center gap-1 rounded-full px-3.5 shadow-xl transition-all duration-300 ${beside ? '' : 'md:h-14 md:gap-1.5 md:px-5'} ${
           isOpen
             ? 'bg-slate-700 text-white'
             : 'bg-emerald-700 text-white hover:bg-emerald-800 hover:scale-105 [[data-map-behind-contents]_&]:w-11 [[data-map-behind-contents]_&]:px-0 md:[[data-map-behind-contents]_&]:w-14'
@@ -255,7 +261,7 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
         aria-controls="fab-menu"
       >
         <svg
-          className={`h-5 w-5 transition-transform duration-300 md:h-8 md:w-8 ${isOpen ? 'rotate-45' : '[[data-map-behind-contents]_&]:hidden'}`}
+          className={`h-5 w-5 transition-transform duration-300 ${beside ? '' : 'md:h-8 md:w-8'} ${isOpen ? 'rotate-45' : '[[data-map-behind-contents]_&]:hidden'}`}
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"

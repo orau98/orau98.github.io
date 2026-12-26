@@ -62,7 +62,9 @@ async function readLayout(tab, container, profile, english) {
     assert.match(cardText, english ? /Quercuscrispula/i : /ミズナラ/);
   } else {
     assert.match(cardText, english ? /PlantProfile/i : /特徴/);
-    assert.match(cardText, /落葉高木/);
+    assert.match(cardText, /南千島・北海道・本州/);
+    assert.match(cardText, /ブナなどと混生/);
+    assert.doesNotMatch(cardText, /落葉高木|幹高は最大/);
     if (!english) {
       const basic = body.locator('#basic-info');
       assert.equal(await basic.locator('details summary').isVisible(), true, 'alias toggle');

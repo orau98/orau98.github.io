@@ -1,5 +1,4 @@
 import { BookOpenIcon } from '@heroicons/react/24/outline';
-import { ChevronDownIcon } from '@heroicons/react/20/solid';
 import SourceCitation from './ui/SourceCitation';
 import { formatFloraOccurrence } from '../utils/floraOccurrences.js';
 import { isEnglishLocale } from '../utils/locale';
@@ -7,16 +6,16 @@ import { buildSourceLabel } from '../utils/plantProfileText';
 import { formatPlantScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 
 const ProfileFactList = ({ facts, compact = false }) => (
-  <dl className={`grid gap-x-6 gap-y-4 ${compact ? (facts.length === 2 && facts.every(f => f.value.length <= 24) ? 'grid-cols-2' : '') : 'sm:grid-cols-2'}`}>
+  <dl className={`grid gap-x-6 gap-y-4 ${compact || facts.length === 1 ? '' : 'sm:grid-cols-2'}`}>
     {facts.map((fact) => (
       <div
         key={fact.key}
-        className={`min-w-0 [overflow-wrap:anywhere] ${compact ? '' : 'border-b border-slate-200/70 pb-3 dark:border-slate-800'} ${!compact && fact.key === 'distinguishingFeatures' ? 'sm:col-span-2' : ''}`}
+        className={`min-w-0 [overflow-wrap:anywhere] ${!compact && facts.length > 1 && fact.key === 'distinguishingFeatures' ? 'sm:col-span-2' : ''}`}
       >
         <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
           {fact.label}
         </dt>
-        <dd className="mt-1 text-sm leading-6 text-slate-800 dark:text-slate-100">
+        <dd className="mt-1 text-pretty text-sm leading-6 text-slate-800 [word-break:auto-phrase] dark:text-slate-100">
           {fact.isScientificName ? formatPlantScientificNameReact(fact.value) : fact.value}
         </dd>
       </div>
@@ -25,16 +24,6 @@ const ProfileFactList = ({ facts, compact = false }) => (
 );
 
 export function PlantFeatures({ facts, profile, isEnglish, compact = false }) {
-  const sources = buildSourceLabel(profile);
-  const visible = compact ? facts.slice(0, facts[0].key === 'habit' && facts[1]?.key === 'height' ? 2 : 1) : facts;
-  const rest = facts.slice(visible.length);
-  const isTree = facts.some(fact => fact.key === 'habit' && /[高低小亜]木/.test(fact.value));
-  const overview = visible.map(fact => (
-    !isEnglish && isTree && fact.key === 'height' && /^幹の高さ(?=\d)/.test(fact.value)
-      ? { ...fact, label: '樹高', value: fact.value.replace(/^幹の高さ/, '') }
-      : fact
-  ));
-  const detailLabel = rest.some(f => f.key === 'distribution') ? (isEnglish ? 'Distribution' : '分布') : (isEnglish ? 'Details' : '詳細');
   return (
     <section id="plant-profile" className="min-w-0 scroll-mt-24 overflow-hidden rounded-card border border-line bg-surface shadow-e1" aria-labelledby="plant-profile-heading">
       <div className="flex items-center gap-3 border-b border-orange-200/30 bg-orange-500/10 p-4 dark:border-orange-700/30 dark:bg-orange-500/20">
@@ -46,20 +35,14 @@ export function PlantFeatures({ facts, profile, isEnglish, compact = false }) {
         </h2>
       </div>
       <div className="p-4">
-        <ProfileFactList facts={overview} compact={compact} />
-        {rest.length > 0 ? (
-          <details className="group mt-2">
-            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300 [&::-webkit-details-marker]:hidden">
-              {detailLabel}{sources && (isEnglish ? ' and sources' : 'と出典')}
-              <ChevronDownIcon className="h-4 w-4 group-open:rotate-180" aria-hidden="true" />
-            </summary>
-            <ProfileFactList facts={rest} compact />
-            <SourceCitation sources={sources} isEnglish={isEnglish} className="mt-3 border-t border-line pt-3" />
-          </details>
-        ) : (
-          <SourceCitation sources={sources} isEnglish={isEnglish} collapsible className="mt-3 border-t border-line pt-3" />
-        )}
+        <ProfileFactList facts={facts} compact={compact} />
       </div>
+      <SourceCitation
+        sources={buildSourceLabel(profile)}
+        isEnglish={isEnglish}
+        collapsible
+        className="mx-4 border-t border-line py-1"
+      />
     </section>
   );
 }

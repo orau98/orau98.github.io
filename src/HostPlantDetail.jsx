@@ -597,7 +597,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           ]}
         />
       </div>
-      <div className="relative mb-4 flex flex-wrap items-center gap-x-3 sm:mb-6 lg:mb-8 max-sm:[&>nav]:basis-full">
+      <div className="relative mb-4 flex flex-wrap items-center gap-x-3 sm:mb-6 sm:pr-32 lg:mb-8 max-sm:[&>nav]:basis-full">
         <DetailBackLink
           fallback={localizePath('/?tab=plants', locale)}
           isEnglish={isEnglish}

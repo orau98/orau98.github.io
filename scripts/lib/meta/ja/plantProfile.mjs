@@ -1,19 +1,8 @@
 // 植物ページの「植物の特徴」欄と、プロフィールから作る説明文。
 import { formatCitationAuthorYear, getBibliographyEntry } from '../../../../src/utils/bibliography.js';
 import { buildSourceLabel as buildPlantProfileSourceLabel } from '../../../../src/utils/plantProfileText.js';
+import { buildPlantProfileFacts } from '../../../../src/utils/plantProfileFacts.js';
 import { escapeHtml } from '../html.mjs';
-
-// 植物プロファイル（『日本の野生植物』由来の生活形・樹高・花期・分布・生育環境・識別形質）の
-// 表示ラベル。data-lite の detail.profile と対応する。
-const PLANT_PROFILE_FIELDS = [
-  ['habit', '生活形'],
-  ['height', '樹高・草丈'],
-  ['flowerPeriod', '花期'],
-  ['distribution', '分布'],
-  ['habitat', '生育環境'],
-  ['similarTaxa', '比較対象'],
-  ['distinguishingFeatures', '類似種との見分け方'],
-];
 
 // 植物メタページ本文に「植物の特徴」セクションを描画する。
 // data-lite に実データ（detail.profile）がある植物のみ出力し、
@@ -26,9 +15,7 @@ function renderSinglePlantProfileSection(
   plantFamily = '',
   isAdditional = false,
 ) {
-  const facts = PLANT_PROFILE_FIELDS
-    .map(([key, label]) => [label, String(profile[key] || '').trim()])
-    .filter(([, value]) => value);
+  const facts = buildPlantProfileFacts(profile, false);
   if (facts.length === 0) return '';
 
   const sourcePlantName = String(profile.sourcePlantName || displayPlantName).trim();
@@ -38,11 +25,6 @@ function renderSinglePlantProfileSection(
   const familyLabel = String(
     profile.family || (!isAdditional ? (plantFamily || detail.familyName || detail.family) : '') || '',
   ).trim();
-  const habit = String(profile.habit || '').trim();
-  const leadSentence = habit
-    ? `${sourcePlantName}は${habit}です。`
-    : `${sourcePlantName}の形態・分布に関する基本情報です。`;
-
   const source = String(profile.source || '').trim();
   const sourceLabel = buildPlantProfileSourceLabel(profile);
   const entry = getBibliographyEntry(source);
@@ -50,7 +32,7 @@ function renderSinglePlantProfileSection(
   const sourceText = source ? `出典：${[authorYear, sourceLabel].filter(Boolean).join(' ')}` : '';
 
   const dlItems = facts
-    .map(([label, value]) => `
+    .map(({ label, value }) => `
           <dt>${escapeHtml(label)}</dt>
           <dd>${escapeHtml(value)}</dd>`)
     .join('');
@@ -69,7 +51,6 @@ function renderSinglePlantProfileSection(
   return `
       <section class="description plant-profile">
         <h3>${escapeHtml(heading)}</h3>
-        <p>${escapeHtml(leadSentence)}</p>
         <dl>${sourceIdentityHtml}${dlItems}
         </dl>${sourceText ? `
         <p class="profile-source">${escapeHtml(sourceText)}</p>` : ''}
@@ -99,7 +80,6 @@ export function renderPlantProfileSections(
 
 export function getPlantProfileTopicLabels(profile = {}) {
   return [
-    [profile.habit || profile.height, '特徴'],
     [profile.distribution, '分布'],
     [profile.distinguishingFeatures, '見分け方'],
     [profile.habitat, '生育環境'],
@@ -132,7 +112,7 @@ export function buildPlantProfileMetaDescription(
   ];
   const topicSummary = topicParts.length > 0
     ? topicParts.join('・')
-    : '形態情報';
+    : '分類';
   const raw = [
     `${displayPlantName}の植物プロフィール。`,
     sourcePlantName !== displayPlantName
