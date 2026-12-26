@@ -6446,4 +6446,79 @@ export const additionalBibliography = [
     "year": "2011",
     "url": "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/cho-ga/hamaki/momikosu/note.html"
   },
+  {
+    "key": "okinawa-2006-gorenshi-pest-special-report",
+    "type": "report",
+    "title": "平成18年度病害虫発生予察特殊報第1号",
+    "authors": [
+      "沖縄県病害虫防除技術センター"
+    ],
+    "year": "2006",
+    "publisher": "沖縄県病害虫防除技術センター",
+    "pages": "3p",
+    "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf",
+    "pageLinks": {
+      "p. 1": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1",
+      "p. 2": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=2",
+      "p. 3": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=3",
+      "p. 1–2": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1",
+      "pp. 1–2": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1",
+      "Fig. 7": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=3"
+    }
+  },
+  {
+    "key": "kataoka-yoshitomi-matsuno-2012-matsuyama-moths",
+    "type": "chapter",
+    "title": "松山市産ガ類目録",
+    "authors": [
+      "片岡敬一",
+      "吉富博之",
+      "松野茂富"
+    ],
+    "year": "2012",
+    "journal": "松山市野生動植物目録 2012",
+    "publisher": "松山市環境部",
+    "pages": "195–246",
+    "url": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf",
+    "pageLinks": {
+      "p. 195": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=1",
+      "p. 201": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=7"
+    }
+  },
+  {
+    "key": "matsumura-1921-thousand-insects-additam-4",
+    "type": "book",
+    "title": "新日本千虫図解 巻之4",
+    "authors": [
+      "松村松年"
+    ],
+    "year": "1921",
+    "publisher": "警醒社書店",
+    "url": "https://commons.wikimedia.org/wiki/File:NDL933386_新日本千虫図解_巻之4_part2.pdf",
+    "pageLinks": {
+      "p. 959–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14",
+      "pp. 959–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14",
+      "p. 959": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14",
+      "p. 960–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=15",
+      "pp. 960–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=15",
+      "pl. LVI, fig. 7": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=21"
+    }
+  },
+  {
+    "key": "shibuya-1929-crambinae-new-species",
+    "type": "article",
+    "title": "On the Pyralidæ from the Bonin Islands",
+    "authors": [
+      "Shibuya, J."
+    ],
+    "year": "1929",
+    "journal": "Insecta Matsumurana",
+    "volume": "3",
+    "issue": "2–3",
+    "pages": "111–114",
+    "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf",
+    "pageLinks": {
+      "p. 111": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf#page=2"
+    }
+  },
 ];

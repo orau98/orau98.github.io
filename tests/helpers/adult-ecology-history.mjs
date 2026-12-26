@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readAdultEcologyAudit } from '../../scripts/lib/adultEcologyHistory.mjs';
 import Papa from 'papaparse';
+import { projectFuture8PriorRaw, projectFuture8PriorRows, projectFuture8PriorBib } from './twenty-fifth-source-additions-successor.mjs';
 
 export const audit = readAdultEcologyAudit();
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -16,6 +17,7 @@ function history(file) {
 }
 
 export function beforeAdultEcologyRows(rows, table) {
+  rows = projectFuture8PriorRows(rows, table);
   const file = manifest(table);
   if (!file || rows.length !== file.after_count) return rows;
   const { changes, prior, affected } = history(file);
@@ -31,6 +33,7 @@ export function beforeAdultEcologyRows(rows, table) {
 }
 
 export function beforeAdultEcologyRaw(input, table) {
+  input = projectFuture8PriorRaw(input, table);
   const file = manifest(table);
   if (!file || sha(input) !== file.after_sha256) return input;
   const { prior, affected } = history(file);
@@ -46,6 +49,7 @@ export function beforeAdultEcologyRaw(input, table) {
 }
 
 export function beforeEcologyBibliography(input) {
+  input = projectFuture8PriorBib('src/utils/bibliographySupplement.js', input);
   const correction = audit.bibliography_title_correction;
   if (sha(input) === correction.after_sha256) {
     const text = input.toString('utf8').replace(correction.after, correction.before);
