@@ -1,3 +1,4 @@
+import {projectN12PriorBibEntry} from '../scripts/lib/n12History.mjs';
 import { beforeAdultEcologyRaw, beforeEcologyBibliography } from './helpers/adult-ecology-history.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -55,7 +56,7 @@ test('16 new references and three exact page-link enrichments preserve bibliogra
  assert.throws(()=>projectFuture45PriorBib('src/utils/bibliographySupplement.js',Buffer.concat([raw,Buffer.from('\n')]),{strict:true}));
  assert.equal(f.additions.length,16);assert.equal(f.updates.length,3);
  for(const e of f.additions){
-  assert.deepEqual(getBibliographyEntry(e.key),e,e.key);
+  assert.deepEqual(projectN12PriorBibEntry(getBibliographyEntry(e.key),{strict:true}),e,e.key);
   for(const [loc,url] of Object.entries(e.pageLinks||{}))assert.equal(getSourceLink(e.key+' '+loc),url,e.key+' '+loc);
  }
  for(const u of f.updates)for(const [loc,url] of Object.entries(u.pageLinks))assert.equal(getSourceLink(u.key+' '+loc),url,u.key+' '+loc);

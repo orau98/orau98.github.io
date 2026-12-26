@@ -1,0 +1,827 @@
+{
+  "scope": "11 exact distribution records and one separately approved author-summary ecology record; no nominal name promotion or added host/season. No existing raw rows or plant identification keys modified. Two exact obsolete placeholder note removals only for newly linked distribution records, no named identity promotion.",
+  "parent_commit": "5fdb9cb3764118908fd847a00fa7345ea5a45c54",
+  "parent_tree_expected": "dcea577f9cc8779884dafec3072bd8dea4bfeeea",
+  "queue_sha256": "dcefcc9caa028a1479b81c37764a1488afac7debf178502dfa492be5645c29c9",
+  "bib_plan_sha256": "32065b61c457ea4ba69cdf7786a7f99a46b676683ad020306a41cbe3c77dc67b",
+  "tables": {
+    "insects": {
+      "id_key": "insect_id",
+      "before_sha256": "d9b33bd25d311eb1e64c9f8d98fad0828509423559dde400594ebcb5906963a6",
+      "after_sha256": "0b00f15d94410e9ad0965f1e21a8c692b920b72f8981b4e0408f1cbfbe040d37",
+      "before_count": 10080,
+      "after_count": 10080,
+      "before_rows_sha256": "f60b4da99edb3bdc188d15b6b40202ddd7fa47681254d85f5231afb96a7ee296",
+      "after_rows_sha256": "0f964309f9fa602274841f77a21372fc658cd683bceb4849b8b481c03fcc24f0",
+      "rows": [
+        {
+          "id": "species-H733",
+          "before": {
+            "insect_id": "species-H733",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Chrysomelinae",
+            "subfamily_jp": "ハムシ亜科",
+            "tribe": "Chrysomelini",
+            "tribe_jp": "",
+            "genus": "Chrysolina",
+            "subgenus": "?",
+            "species": "seriepunctata",
+            "subspecies": "",
+            "author": "(Weise)",
+            "year": "1887",
+            "japanese_name": "シラタカハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Chrysolina (?) seriepunctata (Weise, 1887)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "after": {
+            "insect_id": "species-H733",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Chrysomelinae",
+            "subfamily_jp": "ハムシ亜科",
+            "tribe": "Chrysomelini",
+            "tribe_jp": "",
+            "genus": "Chrysolina",
+            "subgenus": "?",
+            "species": "seriepunctata",
+            "subspecies": "",
+            "author": "(Weise)",
+            "year": "1887",
+            "japanese_name": "シラタカハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Chrysolina (?) seriepunctata (Weise, 1887)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。"
+          },
+          "before_sha": "4a22caa721a0b22f1b5a0ec6a35cfec39090bb4056f20f5afbba138b75ca4a2a",
+          "after_sha": "d9cb50a2bc065aaaa387de87d9e0342db164ca77af14e2155c32bfe16eba769d",
+          "after_index": 9379,
+          "original_text": "species-H733,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,?,seriepunctata,,(Weise),1887,シラタカハムシ,,,,\"Chrysolina (?) seriepunctata (Weise, 1887)\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+          "corrected_text": "species-H733,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Chrysolina,?,seriepunctata,,(Weise),1887,シラタカハムシ,,,,\"Chrysolina (?) seriepunctata (Weise, 1887)\",,,日本列島の甲虫全種目録(2026)参照。\r\n",
+          "strictBefore": false,
+          "scope": "Remove obsolete placeholder only; catalog reference and all taxonomic facts retained; no new I credit."
+        },
+        {
+          "id": "species-H786",
+          "before": {
+            "insect_id": "species-H786",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Chrysomelinae",
+            "subfamily_jp": "ハムシ亜科",
+            "tribe": "Chrysomelini",
+            "tribe_jp": "",
+            "genus": "Phratora",
+            "subgenus": "Phyllodecta",
+            "species": "grandis",
+            "subspecies": "",
+            "author": "(Chûjô)",
+            "year": "1956",
+            "japanese_name": "オオホソルリハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Phratora (Phyllodecta) grandis (Chûjô, 1956)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "after": {
+            "insect_id": "species-H786",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Chrysomelinae",
+            "subfamily_jp": "ハムシ亜科",
+            "tribe": "Chrysomelini",
+            "tribe_jp": "",
+            "genus": "Phratora",
+            "subgenus": "Phyllodecta",
+            "species": "grandis",
+            "subspecies": "",
+            "author": "(Chûjô)",
+            "year": "1956",
+            "japanese_name": "オオホソルリハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Phratora (Phyllodecta) grandis (Chûjô, 1956)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。"
+          },
+          "before_sha": "3797953f06604e5c364e1fd10aefb172c007e368031b5c7ee62e9cda2928ceed",
+          "after_sha": "aba581fd242e48ca2955dd950b37cf6385ec6d2f772a46035186f625b6e7921a",
+          "after_index": 9432,
+          "original_text": "species-H786,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phratora,Phyllodecta,grandis,,(Chûjô),1956,オオホソルリハムシ,,,,\"Phratora (Phyllodecta) grandis (Chûjô, 1956)\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+          "corrected_text": "species-H786,Chrysomelidae,ハムシ科,Chrysomelinae,ハムシ亜科,Chrysomelini,,Phratora,Phyllodecta,grandis,,(Chûjô),1956,オオホソルリハムシ,,,,\"Phratora (Phyllodecta) grandis (Chûjô, 1956)\",,,日本列島の甲虫全種目録(2026)参照。\r\n",
+          "strictBefore": false,
+          "scope": "Remove obsolete placeholder only; catalog reference and all taxonomic facts retained; no new I credit."
+        }
+      ]
+    },
+    "hostplants": {
+      "id_key": "record_id",
+      "before_sha256": "4a2bf67e14aa772fb6152c386f1263709a859d4ae485e5e93609f748bc6b6d65",
+      "after_sha256": "4a2bf67e14aa772fb6152c386f1263709a859d4ae485e5e93609f748bc6b6d65",
+      "before_count": 21911,
+      "after_count": 21911,
+      "before_rows_sha256": "848b80c6b3e04e5de1bc620af9cccf2f4221b036a6e4bd00c76f146a6d3fd69a",
+      "after_rows_sha256": "848b80c6b3e04e5de1bc620af9cccf2f4221b036a6e4bd00c76f146a6d3fd69a",
+      "rows": []
+    },
+    "general_notes": {
+      "id_key": "record_id",
+      "before_sha256": "eb6a25c610cc7e4657db9f02fb47c817a33064806291fbf8caed172047f65182",
+      "after_sha256": "40715257515b3b1c1251ac8388b9a6eb660ed112a84922ff13425d62767b04f2",
+      "before_count": 9570,
+      "after_count": 9582,
+      "before_rows_sha256": "52f11948a5bc652f638eff957def5b3fe9ea6dc9bdc439dbbe5cbbfca05fb519",
+      "after_rows_sha256": "94d86e0b52b433a21ffec645ac4ead61626729e02c9a1375b62a63facfb5ca80",
+      "rows": [
+        {
+          "id": "note-endo2018-21569-okuhida",
+          "before": null,
+          "after": {
+            "record_id": "note-endo2018-21569-okuhida",
+            "insect_id": "species-21569",
+            "note_type": "分布",
+            "content": "岐阜県高山市奥飛騨温泉郷では、2017年8月19日に柳谷出合で雄1個体、下抜戸谷出合で雄2個体、同年9月14日にワサビ平で雄1個体と雌1個体が採集された。",
+            "reference": "endo-et-al-2018-okuhida-moths",
+            "page": "13",
+            "year": "2018"
+          },
+          "after_sha": "ad5e04978202940a42b2dff4674a256fd0240688800d064113b30efa396b43a4",
+          "after_index": 9571,
+          "corrected_text": "note-endo2018-21569-okuhida,species-21569,分布,岐阜県高山市奥飛騨温泉郷では、2017年8月19日に柳谷出合で雄1個体、下抜戸谷出合で雄2個体、同年9月14日にワサビ平で雄1個体と雌1個体が採集された。,endo-et-al-2018-okuhida-moths,13,2018\r\n",
+          "owner_sha": "c163df180b1cf14865bd0810727f80cc2e43d9566290c71ad927ce6b23b0e1e6",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-endo2018-21569-okuhida"
+        },
+        {
+          "id": "note-suenagatakemoto2017-H733-chugoku-vouchers",
+          "before": null,
+          "after": {
+            "record_id": "note-suenagatakemoto2017-H733-chugoku-vouchers",
+            "insect_id": "species-H733",
+            "note_type": "分布",
+            "content": "岡山県加茂町地域（現津山市）で1993-06-06に野嶋宏一が採集した雄1頭（末長保管）と、広島県芸北町（現北広島町）で1965-07-14に宮川和夫が採集した雄1頭（比和科学博物館保管）の再同定が報告された。",
+            "reference": "suenaga-takemoto-2017-chrysolina-chugoku-shikoku p. 24",
+            "page": "24",
+            "year": "2017"
+          },
+          "after_sha": "08d5ac1a11494b49ba2cdb253056cb52814cfb0a446a8a077f714e9b51d12c34",
+          "after_index": 9572,
+          "corrected_text": "note-suenagatakemoto2017-H733-chugoku-vouchers,species-H733,分布,岡山県加茂町地域（現津山市）で1993-06-06に野嶋宏一が採集した雄1頭（末長保管）と、広島県芸北町（現北広島町）で1965-07-14に宮川和夫が採集した雄1頭（比和科学博物館保管）の再同定が報告された。,suenaga-takemoto-2017-chrysolina-chugoku-shikoku p. 24,24,2017\r\n",
+          "owner_sha": "4a22caa721a0b22f1b5a0ec6a35cfec39090bb4056f20f5afbba138b75ca4a2a",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-suenagatakemoto2017-H733-chugoku-vouchers"
+        },
+        {
+          "id": "note-arashima2023-23195-yakushima",
+          "before": null,
+          "after": {
+            "record_id": "note-arashima2023-23195-yakushima",
+            "insect_id": "species-23195",
+            "note_type": "分布",
+            "content": "屋久島からは初記録で、Shikanosawaで1972年7月29日に雄1個体、Shirataniで1974年7月25日に雌1個体が採集された（いずれもT. Watanabe、藤沢勝利氏の標本群、飯田市美術博物館保管）。",
+            "reference": "arashima-2023-yakushima-depressariidae",
+            "page": "980–981",
+            "year": "2023"
+          },
+          "after_sha": "01c00a2c1db951d788c6a07541667ee2a78ead321e86f72f7e2d75cba070dd45",
+          "after_index": 9573,
+          "corrected_text": "note-arashima2023-23195-yakushima,species-23195,分布,屋久島からは初記録で、Shikanosawaで1972年7月29日に雄1個体、Shirataniで1974年7月25日に雌1個体が採集された（いずれもT. Watanabe、藤沢勝利氏の標本群、飯田市美術博物館保管）。,arashima-2023-yakushima-depressariidae,980–981,2023\r\n",
+          "owner_sha": "5bdf472bed985ebd1aabd42b7b09d3e33319d2737acd0875516bc0d8db49ed3b",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-arashima2023-23195-yakushima"
+        },
+        {
+          "id": "note-oki2023-H786-hakodake-bifuka-vouchers",
+          "before": null,
+          "after": {
+            "content": "函岳頂上と函岳南尾根（標高1000–1100 m）で2019-07-14に芳賀馨が各2頭、美深町紋穂内びふか温泉で2020-07-20に大木裕が1頭を採集した標本が報告された。",
+            "insect_id": "species-H786",
+            "note_type": "分布",
+            "page": "23",
+            "record_id": "note-oki2023-H786-hakodake-bifuka-vouchers",
+            "reference": "oki-et-al-2023-esashi-coleoptera2",
+            "year": "2023"
+          },
+          "after_sha": "338d88f0a7ce636591ce7c0f0408adae4bfe188ebd940ae13ecc3122cdea2cd9",
+          "after_index": 9574,
+          "corrected_text": "note-oki2023-H786-hakodake-bifuka-vouchers,species-H786,分布,函岳頂上と函岳南尾根（標高1000–1100 m）で2019-07-14に芳賀馨が各2頭、美深町紋穂内びふか温泉で2020-07-20に大木裕が1頭を採集した標本が報告された。,oki-et-al-2023-esashi-coleoptera2,23,2023\r\n",
+          "owner_sha": "3797953f06604e5c364e1fd10aefb172c007e368031b5c7ee62e9cda2928ceed",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-oki2023-H786-hakodake-bifuka-vouchers"
+        },
+        {
+          "id": "note-shiyake2020-H797-osaka-vouchers",
+          "before": null,
+          "after": {
+            "content": "大阪市の標本として、鶴見緑地で2014-02-12に伊藤ふくおが1頭、舞洲で2012-01-12に和田岳が1頭、長居で2015-11-15に井藤竜大が1頭、2016-02-28に同氏が27頭を採集した記録が報告された。",
+            "insect_id": "species-H797",
+            "note_type": "分布",
+            "page": "94",
+            "record_id": "note-shiyake2020-H797-osaka-vouchers",
+            "reference": "shiyake-et-al-2020-osaka-beetle-fauna",
+            "year": "2020"
+          },
+          "after_sha": "8e3944baa653a485e6206e09b0bcfe478079b4c0fac6da00d96570a9ce44e0e4",
+          "after_index": 9575,
+          "corrected_text": "note-shiyake2020-H797-osaka-vouchers,species-H797,分布,大阪市の標本として、鶴見緑地で2014-02-12に伊藤ふくおが1頭、舞洲で2012-01-12に和田岳が1頭、長居で2015-11-15に井藤竜大が1頭、2016-02-28に同氏が27頭を採集した記録が報告された。,shiyake-et-al-2020-osaka-beetle-fauna,94,2020\r\n",
+          "owner_sha": "f7a0e1bff18a0bacc883497ab4b8e3069f6cd44a82eaabe79437d63684f1f950",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-shiyake2020-H797-osaka-vouchers"
+        },
+        {
+          "id": "note-hirowatari2012-species-1289",
+          "before": null,
+          "after": {
+            "record_id": "note-hirowatari2012-species-1289",
+            "insect_id": "species-1289",
+            "note_type": "分布",
+            "content": "徳島県那賀町ファーガスの森（標高1,309 m）で2009年5月12日に灯火採集により雄3個体が記録された。原著の同定表記は Stenolechia sp.（ブナキバガ）で、図1-Kに標本が示されている。",
+            "reference": "hirowatari-et-al-2012-tsurugi-moths",
+            "page": "45, 48, 52",
+            "year": "2012"
+          },
+          "after_sha": "d9960cf3bf07b887f8ea364506d3b6e17b1f29e6394b887f39b6197433f6c02e",
+          "after_index": 9576,
+          "corrected_text": "note-hirowatari2012-species-1289,species-1289,分布,\"徳島県那賀町ファーガスの森（標高1,309 m）で2009年5月12日に灯火採集により雄3個体が記録された。原著の同定表記は Stenolechia sp.（ブナキバガ）で、図1-Kに標本が示されている。\",hirowatari-et-al-2012-tsurugi-moths,\"45, 48, 52\",2012\r\n",
+          "owner_sha": "6b29b5e1942646fea36521a7710d3e888c8cd0203c2e62a4501422e4cd3b1c74",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-hirowatari2012-species-1289"
+        },
+        {
+          "id": "note-suzuki2024-species-1721",
+          "before": null,
+          "after": {
+            "record_id": "note-suzuki2024-species-1721",
+            "insect_id": "species-1721",
+            "note_type": "分布",
+            "content": "福岡県平尾台で灯火採集により2017年9月9日に2♂5♀、2018年9月11日に1♀、2019年9月6日に1♂2♀、2020年8月29日に1♂5♀、同年9月20日に1♀、2021年8月28日に1♂が得られた。原著の同定表記は Phalonidia sp.（ツマグロコホソハマキ）、同定者は鈴木信也（SS）で、九州初記録として報告された。",
+            "reference": "suzuki-2024-hiraodai",
+            "page": "93",
+            "year": "2024"
+          },
+          "after_sha": "119459b068fbd389b179b5e477f5d8c3033b405ccbf34d953723443b573bb0a1",
+          "after_index": 9577,
+          "corrected_text": "note-suzuki2024-species-1721,species-1721,分布,福岡県平尾台で灯火採集により2017年9月9日に2♂5♀、2018年9月11日に1♀、2019年9月6日に1♂2♀、2020年8月29日に1♂5♀、同年9月20日に1♀、2021年8月28日に1♂が得られた。原著の同定表記は Phalonidia sp.（ツマグロコホソハマキ）、同定者は鈴木信也（SS）で、九州初記録として報告された。,suzuki-2024-hiraodai,93,2024\r\n",
+          "owner_sha": "145ecedb8c2b48e518bf446fd78e48de0ef6c4c7840d7e826b0a2900e10c0233",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-suzuki2024-species-1721"
+        },
+        {
+          "id": "note-yamauchi2012-2337-takko",
+          "before": null,
+          "after": {
+            "record_id": "note-yamauchi2012-2337-takko",
+            "insect_id": "species-2337",
+            "note_type": "分布",
+            "content": "青森県田子町花木で2011年9月8日に1個体採集（山内智採集、奥俊夫同定） / 原報はDichrorampha sp. オオヘリホシヒメハマキ（仮称）として記録し、未記載種の疑いを指摘",
+            "reference": "yamauchi-2012-aomori-moths-3 p. 2",
+            "page": "2",
+            "year": "2012"
+          },
+          "after_sha": "25315cd0c3ce0d691165d76c1dd1559bd0d19b4607995ada9bf49d7b87761560",
+          "after_index": 9578,
+          "corrected_text": "note-yamauchi2012-2337-takko,species-2337,分布,青森県田子町花木で2011年9月8日に1個体採集（山内智採集、奥俊夫同定） / 原報はDichrorampha sp. オオヘリホシヒメハマキ（仮称）として記録し、未記載種の疑いを指摘,yamauchi-2012-aomori-moths-3 p. 2,2,2012\r\n",
+          "owner_sha": "74d889b31c7ff72077bcf2ef9a0231b2e8b7f4f9189d64ed04e84505a02a665f",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-yamauchi2012-2337-takko"
+        },
+        {
+          "id": "note-inoue1984-2620-ryukyu-vouchers",
+          "before": null,
+          "after": {
+            "content": "未同定の Tirathaba sp. クロモンシタキツヅリガ（新称）として、石垣島オモト岳で1981-07-30～31に1♀（大和田守）、西表島カンピラ滝で1974-03-21に1♀（藤巻雄一）、第二山小屋で1981-03-24に1♀（出口可能）の所検標本が報告された。",
+            "insect_id": "species-2620",
+            "note_type": "分布",
+            "page": "381",
+            "record_id": "note-inoue1984-2620-ryukyu-vouchers",
+            "reference": "inoue-1984-japan-new-moths",
+            "year": "1984"
+          },
+          "after_sha": "a8ecc624f7bbb91b5ac56f57b1486fa86ce1676d8279d6f93035bdc9101b8a0f",
+          "after_index": 9579,
+          "corrected_text": "note-inoue1984-2620-ryukyu-vouchers,species-2620,分布,未同定の Tirathaba sp. クロモンシタキツヅリガ（新称）として、石垣島オモト岳で1981-07-30～31に1♀（大和田守）、西表島カンピラ滝で1974-03-21に1♀（藤巻雄一）、第二山小屋で1981-03-24に1♀（出口可能）の所検標本が報告された。,inoue-1984-japan-new-moths,381,1984\r\n",
+          "owner_sha": "158b9846d05849691951fde8f5a16ff9605b420f30e7aa176420cadc62c74ebc",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-inoue1984-2620-ryukyu-vouchers"
+        },
+        {
+          "id": "note-saito2017-0310-chiba-first",
+          "before": null,
+          "after": {
+            "record_id": "note-saito2017-0310-chiba-first",
+            "insect_id": "species-0310",
+            "note_type": "分布",
+            "content": "東京大学千葉演習林の折木沢小屋ノ沢で2013年9月4日に1♀を記録（原報の採集者・方法表記：OS, LT）。原報はGen. sp. of Nakamura, 1977（キノコヒモミノガ）として千葉県初記録とした。",
+            "reference": "saito-et-al-2017-chiba-forest-insects",
+            "page": "186",
+            "year": "2017"
+          },
+          "after_sha": "724699a8a74ba322b3d21fd28688bf075490ac852ee6277b0c1801dde4a9a6bb",
+          "after_index": 9580,
+          "corrected_text": "note-saito2017-0310-chiba-first,species-0310,分布,\"東京大学千葉演習林の折木沢小屋ノ沢で2013年9月4日に1♀を記録（原報の採集者・方法表記：OS, LT）。原報はGen. sp. of Nakamura, 1977（キノコヒモミノガ）として千葉県初記録とした。\",saito-et-al-2017-chiba-forest-insects,186,2017\r\n",
+          "owner_sha": "968acc7f5b6b62dcb6c5001a5457b60a0ed92cc0035ac2d375a87814ade16af2",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-saito2017-0310-chiba-first"
+        },
+        {
+          "id": "note-jinbo2026-0312-imperial-palace-cases",
+          "before": null,
+          "after": {
+            "record_id": "note-jinbo2026-0312-imperial-palace-cases",
+            "insect_id": "species-0312",
+            "note_type": "分布",
+            "content": "皇居の吹上御苑観瀑亭で2024年4月30日にミノ6個、下道灌濠で2025年7月30日にミノ8個を記録。原報はCeratosticha sp.（オオヒロズミノガ）として一連の皇居調査での新記録とした。",
+            "reference": "jinbo-et-al-2026-imperial-palace-moths",
+            "page": "172",
+            "year": "2026"
+          },
+          "after_sha": "22da5e89b71a64517c8ca080954093fa14b0a3f6aa485a64d1cb07266107edb3",
+          "after_index": 9581,
+          "corrected_text": "note-jinbo2026-0312-imperial-palace-cases,species-0312,分布,皇居の吹上御苑観瀑亭で2024年4月30日にミノ6個、下道灌濠で2025年7月30日にミノ8個を記録。原報はCeratosticha sp.（オオヒロズミノガ）として一連の皇居調査での新記録とした。,jinbo-et-al-2026-imperial-palace-moths,172,2026\r\n",
+          "owner_sha": "7a2deb478d1e49077f1252be2f9eb7e078cff55d5e1caae9bec003b1a638bff4",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "N11:note-jinbo2026-0312-imperial-palace-cases"
+        },
+        {
+          "id": "note-tabata2010-3185-larval-association",
+          "before": null,
+          "after": {
+            "record_id": "note-tabata2010-3185-larval-association",
+            "insect_id": "species-3185",
+            "note_type": "生態情報",
+            "content": "田端（2010）は、ツワブキ（Farfugium japonicum）からアワノメイガ類の幼虫が得られ、雄の中脚と腹板の形態差からツワブキノメイガ Ostrinia sp. として区別されるようになったと述べている。原報のこの記述では摂食観察、利用部位、採集日及び産地は明記されていない。",
+            "reference": "tabata-2010-ostrinia-pheromones",
+            "page": "140",
+            "year": "2010"
+          },
+          "after_sha": "634e7686c216dd011c0a1164f4ef0f829d2a0f22718b6a41d9c9c069df703ae0",
+          "after_index": 9582,
+          "corrected_text": "note-tabata2010-3185-larval-association,species-3185,生態情報,田端（2010）は、ツワブキ（Farfugium japonicum）からアワノメイガ類の幼虫が得られ、雄の中脚と腹板の形態差からツワブキノメイガ Ostrinia sp. として区別されるようになったと述べている。原報のこの記述では摂食観察、利用部位、採集日及び産地は明記されていない。,tabata-2010-ostrinia-pheromones,140,2010\r\n",
+          "owner_sha": "2573dc0e7d4cb70b37c3938eec517df41134b5550fef6b3f41e19c5ac7855421",
+          "approved_candidate_scope": "Exact root-approved original-source queue",
+          "source_evidence": "ecology-only:note-tabata2010-3185-larval-association"
+        }
+      ]
+    },
+    "plant_profiles": {
+      "id_key": "profile_id",
+      "before_sha256": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+      "after_sha256": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+      "before_count": 4884,
+      "after_count": 4884,
+      "before_rows_sha256": "07d806f7efac65a4c114ef31d82fdcdf0528641dca56f41e8292e92cd9ab1f40",
+      "after_rows_sha256": "07d806f7efac65a4c114ef31d82fdcdf0528641dca56f41e8292e92cd9ab1f40",
+      "rows": []
+    }
+  },
+  "plant_identification_keys": {
+    "sha256": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+    "count": 414
+  },
+  "bibliography": {
+    "file": "src/utils/bibliographySupplement.js",
+    "before_sha256": "24103e9d18d4c03311b0862c9cb1c9714c86d9de6db6ad86b4b1247f45213ecd",
+    "after_sha256": "26200de0d0022a335d5b85477e5323bab0fa833c5f2aea468ded81989af06371",
+    "patches": [
+      {
+        "key": "oki-et-al-2023-esashi-coleoptera2",
+        "before_entry": {
+          "key": "oki-et-al-2023-esashi-coleoptera2",
+          "type": "article",
+          "title": "枝幸郡枝幸町周辺の甲虫相 その2",
+          "authors": [
+            "大木裕",
+            "内藤準哉",
+            "松本忠之",
+            "芳賀馨"
+          ],
+          "year": "2023",
+          "journal": "枝幸研究",
+          "volume": "14",
+          "pages": "11–42",
+          "url": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf",
+          "pageLinks": {
+            "p. 25": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=15",
+            "p. 27": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17"
+          }
+        },
+        "after_entry": {
+          "key": "oki-et-al-2023-esashi-coleoptera2",
+          "type": "article",
+          "title": "枝幸郡枝幸町周辺の甲虫相 その2",
+          "authors": [
+            "大木裕",
+            "内藤準哉",
+            "松本忠之",
+            "芳賀馨"
+          ],
+          "year": "2023",
+          "journal": "枝幸研究",
+          "volume": "14",
+          "pages": "11–42",
+          "url": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf",
+          "pageLinks": {
+            "p. 25": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=15",
+            "p. 27": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17",
+            "p. 23": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=13"
+          }
+        },
+        "added": {
+          "p. 23": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=13"
+        },
+        "file": "src/utils/bibliographySupplement.js",
+        "before_text": "  {\n    \"key\": \"oki-et-al-2023-esashi-coleoptera2\",\n    \"type\": \"article\",\n    \"title\": \"枝幸郡枝幸町周辺の甲虫相 その2\",\n    \"authors\": [\n      \"大木裕\",\n      \"内藤準哉\",\n      \"松本忠之\",\n      \"芳賀馨\"\n    ],\n    \"year\": \"2023\",\n    \"journal\": \"枝幸研究\",\n    \"volume\": \"14\",\n    \"pages\": \"11–42\",\n    \"url\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf\",\n    \"pageLinks\": {\n      \"p. 25\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=15\",\n      \"p. 27\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17\"\n    }\n  }",
+        "after_text": "  {\n    \"key\": \"oki-et-al-2023-esashi-coleoptera2\",\n    \"type\": \"article\",\n    \"title\": \"枝幸郡枝幸町周辺の甲虫相 その2\",\n    \"authors\": [\n      \"大木裕\",\n      \"内藤準哉\",\n      \"松本忠之\",\n      \"芳賀馨\"\n    ],\n    \"year\": \"2023\",\n    \"journal\": \"枝幸研究\",\n    \"volume\": \"14\",\n    \"pages\": \"11–42\",\n    \"url\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf\",\n    \"pageLinks\": {\n      \"p. 25\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=15\",\n      \"p. 27\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17\",\n      \"p. 23\": \"https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=13\"\n    }\n  }"
+      },
+      {
+        "key": "saito-et-al-2017-chiba-forest-insects",
+        "before_entry": {
+          "key": "saito-et-al-2017-chiba-forest-insects",
+          "type": "article",
+          "title": "東京大学千葉演習林（千葉県南部清澄山系）の昆虫相",
+          "authors": [
+            "斉藤明子",
+            "尾崎煙雄",
+            "宮野伸也",
+            "鈴木勝",
+            "斉藤修",
+            "村川功雄",
+            "倉西良一"
+          ],
+          "year": "2017",
+          "journal": "千葉県立中央博物館自然誌研究報告特別号",
+          "volume": "10",
+          "pages": "61–232, vii–xvi",
+          "url": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf",
+          "pageLinks": {
+            "p. 64": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=5",
+            "p. 190": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=131",
+            "p. 196": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=137",
+            "p. 198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139",
+            "p. 64・198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139"
+          }
+        },
+        "after_entry": {
+          "key": "saito-et-al-2017-chiba-forest-insects",
+          "type": "article",
+          "title": "東京大学千葉演習林（千葉県南部清澄山系）の昆虫相",
+          "authors": [
+            "斉藤明子",
+            "尾崎煙雄",
+            "宮野伸也",
+            "鈴木勝",
+            "斉藤修",
+            "村川功雄",
+            "倉西良一"
+          ],
+          "year": "2017",
+          "journal": "千葉県立中央博物館自然誌研究報告特別号",
+          "volume": "10",
+          "pages": "61–232, vii–xvi",
+          "url": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf",
+          "pageLinks": {
+            "p. 64": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=5",
+            "p. 190": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=131",
+            "p. 196": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=137",
+            "p. 198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139",
+            "p. 64・198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139",
+            "p. 186": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=127"
+          }
+        },
+        "added": {
+          "p. 186": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=127"
+        },
+        "file": "src/utils/bibliographySupplement.js",
+        "before_text": "  {\n    \"key\": \"saito-et-al-2017-chiba-forest-insects\",\n    \"type\": \"article\",\n    \"title\": \"東京大学千葉演習林（千葉県南部清澄山系）の昆虫相\",\n    \"authors\": [\n      \"斉藤明子\",\n      \"尾崎煙雄\",\n      \"宮野伸也\",\n      \"鈴木勝\",\n      \"斉藤修\",\n      \"村川功雄\",\n      \"倉西良一\"\n    ],\n    \"year\": \"2017\",\n    \"journal\": \"千葉県立中央博物館自然誌研究報告特別号\",\n    \"volume\": \"10\",\n    \"pages\": \"61–232, vii–xvi\",\n    \"url\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf\",\n    \"pageLinks\": {\n      \"p. 64\": \"https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=5\",\n      \"p. 190\": \"https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=131\",\n      \"p. 196\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=137\",\n      \"p. 198\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139\",\n      \"p. 64・198\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139\"\n    }\n  }",
+        "after_text": "  {\n    \"key\": \"saito-et-al-2017-chiba-forest-insects\",\n    \"type\": \"article\",\n    \"title\": \"東京大学千葉演習林（千葉県南部清澄山系）の昆虫相\",\n    \"authors\": [\n      \"斉藤明子\",\n      \"尾崎煙雄\",\n      \"宮野伸也\",\n      \"鈴木勝\",\n      \"斉藤修\",\n      \"村川功雄\",\n      \"倉西良一\"\n    ],\n    \"year\": \"2017\",\n    \"journal\": \"千葉県立中央博物館自然誌研究報告特別号\",\n    \"volume\": \"10\",\n    \"pages\": \"61–232, vii–xvi\",\n    \"url\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf\",\n    \"pageLinks\": {\n      \"p. 64\": \"https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=5\",\n      \"p. 190\": \"https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=131\",\n      \"p. 196\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=137\",\n      \"p. 198\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139\",\n      \"p. 64・198\": \"https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139\",\n      \"p. 186\": \"https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=127\"\n    }\n  }"
+      },
+      {
+        "key": "jinbo-et-al-2026-imperial-palace-moths",
+        "before_entry": {
+          "key": "jinbo-et-al-2026-imperial-palace-moths",
+          "type": "article",
+          "title": "皇居の蛾類調査（2021–2025）",
+          "authors": [
+            "神保宇嗣",
+            "中島秀雄",
+            "枝恵太郎",
+            "飯森政宏",
+            "岡太陽",
+            "阪本優介",
+            "山口真毅",
+            "岸田泰則"
+          ],
+          "year": "2026",
+          "journal": "国立科学博物館専報",
+          "issue": "54",
+          "pages": "169–202",
+          "url": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf",
+          "pageLinks": {
+            "p. 176": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8"
+          }
+        },
+        "after_entry": {
+          "key": "jinbo-et-al-2026-imperial-palace-moths",
+          "type": "article",
+          "title": "皇居の蛾類調査（2021–2025）",
+          "authors": [
+            "神保宇嗣",
+            "中島秀雄",
+            "枝恵太郎",
+            "飯森政宏",
+            "岡太陽",
+            "阪本優介",
+            "山口真毅",
+            "岸田泰則"
+          ],
+          "year": "2026",
+          "journal": "国立科学博物館専報",
+          "issue": "54",
+          "pages": "169–202",
+          "url": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf",
+          "pageLinks": {
+            "p. 176": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8",
+            "p. 172": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=4"
+          }
+        },
+        "added": {
+          "p. 172": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=4"
+        },
+        "file": "src/utils/bibliographySupplement.js",
+        "before_text": "  {\n    \"key\": \"jinbo-et-al-2026-imperial-palace-moths\",\n    \"type\": \"article\",\n    \"title\": \"皇居の蛾類調査（2021–2025）\",\n    \"authors\": [\n      \"神保宇嗣\",\n      \"中島秀雄\",\n      \"枝恵太郎\",\n      \"飯森政宏\",\n      \"岡太陽\",\n      \"阪本優介\",\n      \"山口真毅\",\n      \"岸田泰則\"\n    ],\n    \"year\": \"2026\",\n    \"journal\": \"国立科学博物館専報\",\n    \"issue\": \"54\",\n    \"pages\": \"169–202\",\n    \"url\": \"https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf\",\n    \"pageLinks\": {\n      \"p. 176\": \"https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8\"\n    }\n  }",
+        "after_text": "  {\n    \"key\": \"jinbo-et-al-2026-imperial-palace-moths\",\n    \"type\": \"article\",\n    \"title\": \"皇居の蛾類調査（2021–2025）\",\n    \"authors\": [\n      \"神保宇嗣\",\n      \"中島秀雄\",\n      \"枝恵太郎\",\n      \"飯森政宏\",\n      \"岡太陽\",\n      \"阪本優介\",\n      \"山口真毅\",\n      \"岸田泰則\"\n    ],\n    \"year\": \"2026\",\n    \"journal\": \"国立科学博物館専報\",\n    \"issue\": \"54\",\n    \"pages\": \"169–202\",\n    \"url\": \"https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf\",\n    \"pageLinks\": {\n      \"p. 176\": \"https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8\",\n      \"p. 172\": \"https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=4\"\n    }\n  }"
+      }
+    ],
+    "additions": [
+      {
+        "key": "endo-et-al-2018-okuhida-moths",
+        "type": "article",
+        "title": "高山市奥飛騨温泉郷神坂右俣谷・左俣谷の蛾類",
+        "authors": [
+          "遠藤弘志",
+          "笠井初志",
+          "宮崎弘規",
+          "大和田守",
+          "説田健一"
+        ],
+        "year": "2018",
+        "journal": "岐阜県博物館調査研究報告",
+        "volume": "38",
+        "pages": "3–45",
+        "url": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf",
+        "pageLinks": {
+          "p. 13": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf#page=11"
+        }
+      },
+      {
+        "key": "suenaga-takemoto-2017-chrysolina-chugoku-shikoku",
+        "type": "article",
+        "title": "中国・四国地方のシラタカハムシとクロルリハムシについて",
+        "authors": [
+          "末長晴輝",
+          "竹本拓矢"
+        ],
+        "year": "2017",
+        "journal": "さやばね ニューシリーズ",
+        "issue": "28",
+        "pages": "24–26",
+        "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf",
+        "pageLinks": {
+          "p. 24": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf#page=1"
+        }
+      },
+      {
+        "key": "arashima-2023-yakushima-depressariidae",
+        "type": "article",
+        "title": "ヒラタマルハキバガ科2種の屋久島からの初記録について",
+        "authors": [
+          "荒島彈"
+        ],
+        "year": "2023",
+        "journal": "Pulex",
+        "issue": "102",
+        "pages": "980–981",
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf",
+        "pageLinks": {
+          "p. 980–981": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17",
+          "p. 980": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17",
+          "p. 981": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=18"
+        }
+      },
+      {
+        "key": "shiyake-et-al-2020-osaka-beetle-fauna",
+        "type": "article",
+        "title": "大阪市の甲虫相とその変遷",
+        "authors": [
+          "初宿成彦",
+          "安井通宏",
+          "市川顕彦",
+          "桂孝次郎",
+          "河合正人",
+          "中谷憲一",
+          "山崎一夫",
+          "大阪市立自然史博物館「都市の自然」調査グループ甲虫班"
+        ],
+        "year": "2020",
+        "journal": "自然史研究",
+        "volume": "4",
+        "issue": "3",
+        "pages": "41–104",
+        "url": "https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf",
+        "pageLinks": {
+          "p. 94": "https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf#page=54"
+        },
+        "doi": "10.20643/00001423"
+      },
+      {
+        "key": "hirowatari-et-al-2012-tsurugi-moths",
+        "type": "article",
+        "title": "剣山系の蛾類（1）―2009年の調査結果―",
+        "authors": [
+          "広渡俊哉",
+          "小林茂樹",
+          "池内健",
+          "山田量崇"
+        ],
+        "year": "2012",
+        "journal": "徳島県立博物館研究報告",
+        "volume": "22",
+        "pages": "45–55",
+        "url": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf",
+        "pageLinks": {
+          "p. 45": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=1",
+          "p. 48": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4",
+          "p. 52": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=8",
+          "p. 45, 48, 52": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4"
+        }
+      },
+      {
+        "key": "yamauchi-2012-aomori-moths-3",
+        "type": "article",
+        "title": "青森県南部の蛾類（III）",
+        "authors": [
+          "山内智"
+        ],
+        "year": "2012",
+        "journal": "青森県立郷土館研究紀要",
+        "volume": "36",
+        "pages": "1–4",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf",
+        "pageLinks": {
+          "p. 2": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf#page=2"
+        }
+      },
+      {
+        "key": "inoue-1984-japan-new-moths",
+        "type": "article",
+        "title": "日本から未記録のフタオガ1種とメイガ10種について",
+        "authors": [
+          "井上寛"
+        ],
+        "year": "1984",
+        "journal": "蛾類通信",
+        "issue": "124",
+        "pages": "377–382",
+        "url": "https://publ.moth.jp/tsushin/101-150/jhj124.pdf",
+        "pageLinks": {
+          "p. 381": "https://publ.moth.jp/tsushin/101-150/jhj124.pdf#page=5"
+        }
+      },
+      {
+        "key": "tabata-2010-ostrinia-pheromones",
+        "type": "article",
+        "title": "アワノメイガ種群の性フェロモン",
+        "authors": [
+          "田端純"
+        ],
+        "year": "2010",
+        "journal": "植物防疫",
+        "volume": "64",
+        "issue": "3",
+        "pages": "139–142",
+        "url": "https://jppa.or.jp/archive/pdf/64_03_01.pdf",
+        "pageLinks": {
+          "p. 140": "https://jppa.or.jp/archive/pdf/64_03_01.pdf#page=2"
+        }
+      }
+    ],
+    "append_text": "  {\n    \"key\": \"endo-et-al-2018-okuhida-moths\",\n    \"type\": \"article\",\n    \"title\": \"高山市奥飛騨温泉郷神坂右俣谷・左俣谷の蛾類\",\n    \"authors\": [\n      \"遠藤弘志\",\n      \"笠井初志\",\n      \"宮崎弘規\",\n      \"大和田守\",\n      \"説田健一\"\n    ],\n    \"year\": \"2018\",\n    \"journal\": \"岐阜県博物館調査研究報告\",\n    \"volume\": \"38\",\n    \"pages\": \"3–45\",\n    \"url\": \"https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf\",\n    \"pageLinks\": {\n      \"p. 13\": \"https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf#page=11\"\n    }\n  },\n  {\n    \"key\": \"suenaga-takemoto-2017-chrysolina-chugoku-shikoku\",\n    \"type\": \"article\",\n    \"title\": \"中国・四国地方のシラタカハムシとクロルリハムシについて\",\n    \"authors\": [\n      \"末長晴輝\",\n      \"竹本拓矢\"\n    ],\n    \"year\": \"2017\",\n    \"journal\": \"さやばね ニューシリーズ\",\n    \"issue\": \"28\",\n    \"pages\": \"24–26\",\n    \"url\": \"https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf\",\n    \"pageLinks\": {\n      \"p. 24\": \"https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf#page=1\"\n    }\n  },\n  {\n    \"key\": \"arashima-2023-yakushima-depressariidae\",\n    \"type\": \"article\",\n    \"title\": \"ヒラタマルハキバガ科2種の屋久島からの初記録について\",\n    \"authors\": [\n      \"荒島彈\"\n    ],\n    \"year\": \"2023\",\n    \"journal\": \"Pulex\",\n    \"issue\": \"102\",\n    \"pages\": \"980–981\",\n    \"url\": \"https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf\",\n    \"pageLinks\": {\n      \"p. 980–981\": \"https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17\",\n      \"p. 980\": \"https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17\",\n      \"p. 981\": \"https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=18\"\n    }\n  },\n  {\n    \"key\": \"shiyake-et-al-2020-osaka-beetle-fauna\",\n    \"type\": \"article\",\n    \"title\": \"大阪市の甲虫相とその変遷\",\n    \"authors\": [\n      \"初宿成彦\",\n      \"安井通宏\",\n      \"市川顕彦\",\n      \"桂孝次郎\",\n      \"河合正人\",\n      \"中谷憲一\",\n      \"山崎一夫\",\n      \"大阪市立自然史博物館「都市の自然」調査グループ甲虫班\"\n    ],\n    \"year\": \"2020\",\n    \"journal\": \"自然史研究\",\n    \"volume\": \"4\",\n    \"issue\": \"3\",\n    \"pages\": \"41–104\",\n    \"url\": \"https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf\",\n    \"pageLinks\": {\n      \"p. 94\": \"https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf#page=54\"\n    },\n    \"doi\": \"10.20643/00001423\"\n  },\n  {\n    \"key\": \"hirowatari-et-al-2012-tsurugi-moths\",\n    \"type\": \"article\",\n    \"title\": \"剣山系の蛾類（1）―2009年の調査結果―\",\n    \"authors\": [\n      \"広渡俊哉\",\n      \"小林茂樹\",\n      \"池内健\",\n      \"山田量崇\"\n    ],\n    \"year\": \"2012\",\n    \"journal\": \"徳島県立博物館研究報告\",\n    \"volume\": \"22\",\n    \"pages\": \"45–55\",\n    \"url\": \"https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf\",\n    \"pageLinks\": {\n      \"p. 45\": \"https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=1\",\n      \"p. 48\": \"https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4\",\n      \"p. 52\": \"https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=8\",\n      \"p. 45, 48, 52\": \"https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4\"\n    }\n  },\n  {\n    \"key\": \"yamauchi-2012-aomori-moths-3\",\n    \"type\": \"article\",\n    \"title\": \"青森県南部の蛾類（III）\",\n    \"authors\": [\n      \"山内智\"\n    ],\n    \"year\": \"2012\",\n    \"journal\": \"青森県立郷土館研究紀要\",\n    \"volume\": \"36\",\n    \"pages\": \"1–4\",\n    \"url\": \"https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf\",\n    \"pageLinks\": {\n      \"p. 2\": \"https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf#page=2\"\n    }\n  },\n  {\n    \"key\": \"inoue-1984-japan-new-moths\",\n    \"type\": \"article\",\n    \"title\": \"日本から未記録のフタオガ1種とメイガ10種について\",\n    \"authors\": [\n      \"井上寛\"\n    ],\n    \"year\": \"1984\",\n    \"journal\": \"蛾類通信\",\n    \"issue\": \"124\",\n    \"pages\": \"377–382\",\n    \"url\": \"https://publ.moth.jp/tsushin/101-150/jhj124.pdf\",\n    \"pageLinks\": {\n      \"p. 381\": \"https://publ.moth.jp/tsushin/101-150/jhj124.pdf#page=5\"\n    }\n  },\n  {\n    \"key\": \"tabata-2010-ostrinia-pheromones\",\n    \"type\": \"article\",\n    \"title\": \"アワノメイガ種群の性フェロモン\",\n    \"authors\": [\n      \"田端純\"\n    ],\n    \"year\": \"2010\",\n    \"journal\": \"植物防疫\",\n    \"volume\": \"64\",\n    \"issue\": \"3\",\n    \"pages\": \"139–142\",\n    \"url\": \"https://jppa.or.jp/archive/pdf/64_03_01.pdf\",\n    \"pageLinks\": {\n      \"p. 140\": \"https://jppa.or.jp/archive/pdf/64_03_01.pdf#page=2\"\n    }\n  },\n"
+  },
+  "sourceResolution": {
+    "results": [
+      {
+        "id": "note-endo2018-21569-okuhida",
+        "key": "endo-et-al-2018-okuhida-moths",
+        "locator": "p. 13",
+        "href": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf#page=11",
+        "beforeHref": null,
+        "expectedKey": "endo-et-al-2018-okuhida-moths p. 13"
+      },
+      {
+        "id": "note-suenagatakemoto2017-H733-chugoku-vouchers",
+        "key": "suenaga-takemoto-2017-chrysolina-chugoku-shikoku",
+        "locator": "p. 24",
+        "href": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf#page=1",
+        "beforeHref": null,
+        "expectedKey": "suenaga-takemoto-2017-chrysolina-chugoku-shikoku p. 24"
+      },
+      {
+        "id": "note-arashima2023-23195-yakushima",
+        "key": "arashima-2023-yakushima-depressariidae",
+        "locator": "p. 980–981",
+        "href": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17",
+        "beforeHref": null,
+        "expectedKey": "arashima-2023-yakushima-depressariidae p. 980–981"
+      },
+      {
+        "id": "note-oki2023-H786-hakodake-bifuka-vouchers",
+        "key": "oki-et-al-2023-esashi-coleoptera2",
+        "locator": "p. 23",
+        "href": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=13",
+        "beforeHref": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf",
+        "expectedKey": "oki-et-al-2023-esashi-coleoptera2 p. 23"
+      },
+      {
+        "id": "note-shiyake2020-H797-osaka-vouchers",
+        "key": "shiyake-et-al-2020-osaka-beetle-fauna",
+        "locator": "p. 94",
+        "href": "https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf#page=54",
+        "beforeHref": null,
+        "expectedKey": "shiyake-et-al-2020-osaka-beetle-fauna p. 94"
+      },
+      {
+        "id": "note-hirowatari2012-species-1289",
+        "key": "hirowatari-et-al-2012-tsurugi-moths",
+        "locator": "p. 45, 48, 52",
+        "href": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4",
+        "beforeHref": null,
+        "expectedKey": "hirowatari-et-al-2012-tsurugi-moths p. 45, 48, 52"
+      },
+      {
+        "id": "note-suzuki2024-species-1721",
+        "key": "suzuki-2024-hiraodai",
+        "locator": "p. 93",
+        "href": "https://www.researchgate.net/profile/Shinya-Suzuki-11/publication/377498906_pingweitaidederaretaxiaoelei_Microlepidoptera_collected_in_the_Hiraodai_Karst_Plateau_Fukuoka_Prefecture_Japan/links/66a77b39de060e4c7e64cb74/pingweitaidederaretaxiaoelei-Microlepidoptera-collected-in-the-Hiraodai-Karst-Plateau-Fukuoka-Prefecture-Japan.pdf#page=9",
+        "beforeHref": "https://www.researchgate.net/profile/Shinya-Suzuki-11/publication/377498906_pingweitaidederaretaxiaoelei_Microlepidoptera_collected_in_the_Hiraodai_Karst_Plateau_Fukuoka_Prefecture_Japan/links/66a77b39de060e4c7e64cb74/pingweitaidederaretaxiaoelei-Microlepidoptera-collected-in-the-Hiraodai-Karst-Plateau-Fukuoka-Prefecture-Japan.pdf#page=9",
+        "expectedKey": "suzuki-2024-hiraodai p. 93"
+      },
+      {
+        "id": "note-yamauchi2012-2337-takko",
+        "key": "yamauchi-2012-aomori-moths-3",
+        "locator": "p. 2",
+        "href": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf#page=2",
+        "beforeHref": null,
+        "expectedKey": "yamauchi-2012-aomori-moths-3 p. 2"
+      },
+      {
+        "id": "note-inoue1984-2620-ryukyu-vouchers",
+        "key": "inoue-1984-japan-new-moths",
+        "locator": "p. 381",
+        "href": "https://publ.moth.jp/tsushin/101-150/jhj124.pdf#page=5",
+        "beforeHref": null,
+        "expectedKey": "inoue-1984-japan-new-moths p. 381"
+      },
+      {
+        "id": "note-saito2017-0310-chiba-first",
+        "key": "saito-et-al-2017-chiba-forest-insects",
+        "locator": "p. 186",
+        "href": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=127",
+        "beforeHref": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf",
+        "expectedKey": "saito-et-al-2017-chiba-forest-insects p. 186"
+      },
+      {
+        "id": "note-jinbo2026-0312-imperial-palace-cases",
+        "key": "jinbo-et-al-2026-imperial-palace-moths",
+        "locator": "p. 172",
+        "href": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=4",
+        "beforeHref": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf",
+        "expectedKey": "jinbo-et-al-2026-imperial-palace-moths p. 172"
+      },
+      {
+        "id": "note-tabata2010-3185-larval-association",
+        "key": "tabata-2010-ostrinia-pheromones",
+        "locator": "p. 140",
+        "href": "https://jppa.or.jp/archive/pdf/64_03_01.pdf#page=2",
+        "beforeHref": null,
+        "expectedKey": "tabata-2010-ostrinia-pheromones p. 140"
+      }
+    ]
+  },
+  "checks": {
+    "strict_before_claim": false
+  }
+}

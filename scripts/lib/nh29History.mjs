@@ -1,3 +1,4 @@
+import {projectN12PriorRaw,projectN12PriorRows,projectN12PriorBib,projectN12PriorBibEntry} from './n12History.mjs';
 import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,6 +18,7 @@ export function readNH29Audit(root=defaultRoot){
 }
 // Exact read-only projections. Never derive or publish data from the historical view.
 export function projectNH29PriorRows(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectN12PriorRows(input,table,{root,strict:false});
  const f=readNH29Audit(root).tables[table];
  if(!f?.rows.length)return input;
  const h=rowDigest(input);
@@ -29,6 +31,7 @@ export function projectNH29PriorRows(input,table,{root=defaultRoot,strict=false}
  return prior;
 }
 export function projectNH29PriorRaw(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectN12PriorRaw(input,table,{root,strict:false});
  const f=readNH29Audit(root).tables[table];
  if(!f?.rows.length)return input;
  const h=sha(input);
@@ -42,6 +45,7 @@ export function projectNH29PriorRaw(input,table,{root=defaultRoot,strict=false}=
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectNH29PriorBib(file,input,{root=defaultRoot,strict=false}={}){
+ input=projectN12PriorBib(file,input,{root,strict:false});
  const f=readNH29Audit(root).bibliography;
  if(file!==f.file)return input;
  const h=sha(input);if(h===f.before_sha256)return input;
@@ -57,6 +61,7 @@ export function projectNH29PriorBib(file,input,{root=defaultRoot,strict=false}={
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectNH29PriorBibEntry(entry,{root=defaultRoot,strict=false}={}){
+ entry=projectN12PriorBibEntry(entry,{root,strict:false});
  const p=readNH29Audit(root).bibliography.patches.find(x=>x.key===entry?.key);if(!p)return entry;
  if(isDeepStrictEqual(entry,p.before_entry))return entry;
  if(isDeepStrictEqual(entry,p.after_entry))return p.before_entry;

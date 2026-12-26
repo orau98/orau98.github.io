@@ -1,3 +1,4 @@
+import {projectN12PriorRaw,projectN12PriorBib,projectN12PriorBibEntry} from '../scripts/lib/n12History.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -17,8 +18,9 @@ const audit=readNH29Audit();
 test('29 exact original-source additions preserve old rows, IDs, mirrors and new plant key table',()=>{
  let count=0;
  for(const [table,f] of Object.entries(audit.tables)){
-  const raw=read('normalized_data/'+table+'.csv');
-  if(table!=='plant_profiles')assert.deepEqual(raw,read('public/'+table+'.csv'));
+  const live=read('normalized_data/'+table+'.csv');
+  if(table!=='plant_profiles')assert.deepEqual(live,read('public/'+table+'.csv'));
+  const raw=projectN12PriorRaw(live,table,{strict:true});
   assert.equal(sha(raw),f.after_sha256,table);
   const master=projectNH29PriorRaw(raw,table,{strict:true});
   assert.equal(sha(master),f.before_sha256,table);
@@ -45,13 +47,13 @@ test('29 exact original-source additions preserve old rows, IDs, mirrors and new
  assert.equal(sha(keys),audit.plant_identification_keys.sha256);assert.equal(parse(keys).length,414);
 });
 test('canonical source entries and exact locator-only patches roundtrip without metadata drift',()=>{
- const f=audit.bibliography,raw=read(f.file);
+ const f=audit.bibliography,raw=projectN12PriorBib(f.file,read(f.file),{strict:true});
  assert.equal(sha(raw),f.after_sha256);assert.equal(sha(projectNH29PriorBib(f.file,raw,{strict:true})),f.before_sha256);
  assert.throws(()=>projectNH29PriorBib(f.file,Buffer.concat([raw,Buffer.from(' ')]),{strict:true}));
  assert.equal(f.additions.length,19);assert.equal(new Set(f.additions.map(x=>x.key)).size,19);
- for(const x of f.additions)assert.deepEqual(getBibliographyEntry(x.key),x,x.key);
+ for(const x of f.additions)assert.deepEqual(projectN12PriorBibEntry(getBibliographyEntry(x.key),{strict:true}),x,x.key);
  for(const p of f.patches){
-  const actual=getBibliographyEntry(p.key);assert.deepEqual(actual,p.after_entry,p.key);
+  const actual=projectN12PriorBibEntry(getBibliographyEntry(p.key),{strict:true});assert.deepEqual(actual,p.after_entry,p.key);
   assert.deepEqual(projectNH29PriorBibEntry(actual,{strict:true}),p.before_entry,p.key);
   assert.deepEqual({...actual,pageLinks:p.before_entry.pageLinks},{...p.before_entry,pageLinks:p.before_entry.pageLinks});
   assert.deepEqual(actual.pageLinks,{...(p.before_entry.pageLinks||{}),...p.added});
