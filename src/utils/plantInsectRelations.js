@@ -52,6 +52,13 @@ export const classifyPlantInsects = (allInsects, { targetNames, normalizedTarget
     const name = (insect.name || insect.japaneseName || '').trim();
     const records = Array.isArray(insect.hostPlantsDetailed) ? insect.hostPlantsDetailed : [];
     const matching = records.filter((row) => row && matchesTargetPlant(row.name || row.displayName || row.plant || row.plant_name));
+    // The catalog provides only the compact non-feeding evidence needed for
+    // the reverse plant profile. The host/flower/dead-leaf indexes still
+    // determine the other roles; a collection record alone must not erase
+    // an independently recorded feeding relationship.
+    const compactCollection = insect._detail === false && Array.isArray(insect.collectionRecords)
+      ? insect.collectionRecords.filter(row => row && matchesTargetPlant(row.name) && getPlantRecordRole(row) === 'collection')
+      : [];
     let hasHost;
     let hasFlowerVisit;
     let hasDeadLeaves;
@@ -64,14 +71,16 @@ export const classifyPlantInsects = (allInsects, { targetNames, normalizedTarget
       hasCollection = roles.has('collection');
     } else {
       const hosts = Array.isArray(insect.hostPlants) ? insect.hostPlants : String(insect.hostPlants || '').split(/[、,；;]/);
-      hasCollection = relationMembers.collecting.has(name);
+      hasCollection = compactCollection.length > 0 || relationMembers.collecting.has(name);
       // 新しい逆引きにある食草との共存は維持し、旧方式の配列のみから採集を復活させない。
       hasHost = relationMembers.hosts.has(name) || (!hasCollection && hosts.some(matchesTargetPlant));
       hasFlowerVisit = relationMembers.flowers.has(name) || (Array.isArray(insect.flowerVisitPlants) && insect.flowerVisitPlants.some(matchesTargetPlant));
       hasDeadLeaves = relationMembers.deadLeaves.has(name) || (Array.isArray(insect.deadLeafPlants) && insect.deadLeafPlants.some(matchesTargetPlant));
     }
     if (!hasHost && !hasFlowerVisit && !hasDeadLeaves && !hasCollection) return [];
-    const collectionRecords = matching.filter((row) => getPlantRecordRole(row) === 'collection');
+    const collectionRecords = matching.length > 0
+      ? matching.filter((row) => getPlantRecordRole(row) === 'collection')
+      : compactCollection;
     const collectionReferences = [...new Set(collectionRecords
       .flatMap((row) => String(row.reference || '').split(/[;；]/).map((source) => source.trim()).filter(Boolean)))];
     const collectionObservationTypes = [...new Set(collectionRecords.map(row => row.observationType).filter(Boolean))];

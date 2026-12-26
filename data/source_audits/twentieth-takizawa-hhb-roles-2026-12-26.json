@@ -1,0 +1,2819 @@
+{
+  "scope": "Exact source-scoped host roles and rank corrections, with reversible archive and one source-qualified adult occurrence note. No unsupported taxonomic transfer.",
+  "tables": {
+    "hostplants": {
+      "before_sha256": "2153ae8e58aa49626b230c680c6598b67e341722c168ca098f9d07abddd344a3",
+      "after_sha256": "fe7afa47c563967745534279e282a346f00e125deb9fe921ca04d1a438921c65",
+      "before_count": 22133,
+      "after_count": 22132,
+      "rows": [
+        {
+          "id": "hostplant-007334",
+          "before": {
+            "record_id": "hostplant-007334",
+            "insect_id": "species-H303",
+            "plant_name": "ウリ類",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "根",
+            "life_stage": "幼虫",
+            "reference": "ハムシハンドブック",
+            "notes": "ウリ類の害虫"
+          },
+          "before_sha": "cf81fea163b0210782821ec13144a3e0223f9dca31d49fe215347648ca97281c",
+          "after": {
+            "record_id": "hostplant-007334",
+            "insect_id": "species-H303",
+            "plant_name": "ウリ類",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "根",
+            "life_stage": "幼虫",
+            "reference": "ハムシハンドブック",
+            "notes": "原著p.54ではウリ類の害虫と記載 / 幼虫は一般生態として根や地表の落果に潜入して摂食 / 個別植物や野外観察方法は明記されていない"
+          },
+          "after_sha": "9a94b16e30b279430159bafdbd91530758e112bbb99e8116d54534d757239797",
+          "source_manifest": "atlas_D_H303_HHB_H2_exact_candidates_1d7d880.json",
+          "original_line_index": 6423,
+          "original_text": "hostplant-007334,species-H303,ウリ類,,野外（国内）,根,幼虫,ハムシハンドブック,ウリ類の害虫\r\n",
+          "after_index": 6423,
+          "corrected_text": "hostplant-007334,species-H303,ウリ類,,文献,根,幼虫,ハムシハンドブック,原著p.54ではウリ類の害虫と記載 / 幼虫は一般生態として根や地表の落果に潜入して摂食 / 個別植物や野外観察方法は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0125",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0125",
+            "insect_id": "species-H303",
+            "plant_name": "ウリ類",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉・花",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "28dd1abe9acce7b90a8f114a7d2513167f8fa0310eb44886180bf9036264ebfb",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0125",
+            "insect_id": "species-H303",
+            "plant_name": "ウリ類",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "原著p.54ではウリ類の害虫と記載 / 成虫はウリ類の葉のほか白い花にも集まる / 白い花の植物分類、成虫の直接摂食と野外観察方法は明記されていない"
+          },
+          "after_sha": "bf7d5b1fc1cf07620162369665eed0735eec2acb5b4fc0547baeb19ff551637b",
+          "source_manifest": "atlas_D_H303_HHB_H2_exact_candidates_1d7d880.json",
+          "original_line_index": 20585,
+          "original_text": "hostplant-hhb-audit-20260712-0125,species-H303,ウリ類,ウリ科,野外（国内）,葉・花,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20584,
+          "corrected_text": "hostplant-hhb-audit-20260712-0125,species-H303,ウリ類,ウリ科,文献,,,ハムシハンドブック,原著p.54ではウリ類の害虫と記載 / 成虫はウリ類の葉のほか白い花にも集まる / 白い花の植物分類、成虫の直接摂食と野外観察方法は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900799",
+          "before": {
+            "record_id": "hostplant-900799",
+            "insect_id": "species-H303",
+            "plant_name": "カラスウリ",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中"
+          },
+          "before_sha": "24138d9d60221f3ecda67a2ce9d04cb57ba4d80e189dcda4d7f5bc266df492ec",
+          "after": {
+            "record_id": "hostplant-900799",
+            "insect_id": "species-H303",
+            "plant_name": "カラスウリ類",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.37の食草欄にはカラスウリ類、ウリ科の栽培種と記載し、食葉・食花性とする / 個別の摂食観察条件、発育段階は明記されていない / 幼虫は一般生態として根または地表の落果に潜入し、産卵・蛹化は地中"
+          },
+          "after_sha": "ce5a1e9301dd4d8b7669b65e0fd74960bb561a50c6b9a6b8ae104a16ffba4a1b",
+          "source_manifest": "atlas_D_H303_Takizawa2011_H3N1_exact_candidate_1d7d880.json",
+          "original_line_index": 6845,
+          "original_text": "hostplant-900799,species-H303,カラスウリ,ウリ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中\r\n",
+          "after_index": 6845,
+          "corrected_text": "hostplant-900799,species-H303,カラスウリ類,ウリ科,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.37の食草欄にはカラスウリ類、ウリ科の栽培種と記載し、食葉・食花性とする / 個別の摂食観察条件、発育段階は明記されていない / 幼虫は一般生態として根または地表の落果に潜入し、産卵・蛹化は地中\r\n"
+        },
+        {
+          "id": "hostplant-900800",
+          "before": {
+            "record_id": "hostplant-900800",
+            "insect_id": "species-H303",
+            "plant_name": "ウリ科の栽培種",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中"
+          },
+          "before_sha": "3e0006a2a449e93670b012509daef61ed337f8bb8164990849ed7872fe7ba485",
+          "after": {
+            "record_id": "hostplant-900800",
+            "insect_id": "species-H303",
+            "plant_name": "ウリ科の栽培種",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.37の食草欄にはカラスウリ類、ウリ科の栽培種と記載し、食葉・食花性とする / 個別の摂食観察条件、発育段階は明記されていない / 幼虫は一般生態として根または地表の落果に潜入し、産卵・蛹化は地中"
+          },
+          "after_sha": "14b26146b5fe65a210b26e619fe1aa37ec54d41c0371e1d8954c55cb19accab3",
+          "source_manifest": "atlas_D_H303_Takizawa2011_H3N1_exact_candidate_1d7d880.json",
+          "original_line_index": 6846,
+          "original_text": "hostplant-900800,species-H303,ウリ科の栽培種,,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中\r\n",
+          "after_index": 6846,
+          "corrected_text": "hostplant-900800,species-H303,ウリ科の栽培種,ウリ科,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.37の食草欄にはカラスウリ類、ウリ科の栽培種と記載し、食葉・食花性とする / 個別の摂食観察条件、発育段階は明記されていない / 幼虫は一般生態として根または地表の落果に潜入し、産卵・蛹化は地中\r\n"
+        },
+        {
+          "id": "hostplant-900802",
+          "before": {
+            "record_id": "hostplant-900802",
+            "insect_id": "species-H303",
+            "plant_name": "エノキ",
+            "plant_family": "アサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫・成虫・蛹・卵",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "bf41e4d9f0734707673b5a642d161a7ab425ec9ccee574d0d5721488a9d372cc",
+          "after": null,
+          "source_manifest": "atlas_D_H303_Takizawa2011_H3N1_exact_candidate_1d7d880.json",
+          "original_line_index": 6847,
+          "original_text": "hostplant-900802,species-H303,エノキ,アサ科,野外（国内）,葉,幼虫・成虫・蛹・卵,日本産ハムシ科生態覚書 (5),\r\n"
+        },
+        {
+          "id": "hostplant-900782",
+          "before": {
+            "record_id": "hostplant-900782",
+            "insect_id": "species-H298",
+            "plant_name": "クローバ",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "7d4abb84bdb0ea1ffe653afca855de9ee580c0cb935ddbead8434124db3d5295",
+          "after": {
+            "record_id": "hostplant-900782",
+            "insect_id": "species-H298",
+            "plant_name": "クローバ",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "f757da2a8c9f8ca90fc81738e0b037e3a4c767f4b855fb9c2b39d7da387f4264",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6829,
+          "original_text": "hostplant-900782,species-H298,クローバ,,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6829,
+          "corrected_text": "hostplant-900782,species-H298,クローバ,,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900783",
+          "before": {
+            "record_id": "hostplant-900783",
+            "insect_id": "species-H298",
+            "plant_name": "ヒメジョオン",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "618281028ec35c78848cd49ed645ffcac87fcc62be27d1411732f07546bab930",
+          "after": {
+            "record_id": "hostplant-900783",
+            "insect_id": "species-H298",
+            "plant_name": "ヒメジョオン",
+            "plant_family": "キク科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "779d05e94b5bb2b2710ec9bd76107fba72c44286e838f741131289183d916cc4",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6830,
+          "original_text": "hostplant-900783,species-H298,ヒメジョオン,キク科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6830,
+          "corrected_text": "hostplant-900783,species-H298,ヒメジョオン,キク科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900784",
+          "before": {
+            "record_id": "hostplant-900784",
+            "insect_id": "species-H298",
+            "plant_name": "オオバコ",
+            "plant_family": "オオバコ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "18f565775c204d0acf28dad98fb606e354b92836518f3c0b62b3411fda25e05c",
+          "after": {
+            "record_id": "hostplant-900784",
+            "insect_id": "species-H298",
+            "plant_name": "オオバコ",
+            "plant_family": "オオバコ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "296db340c53d40bfbd135580696c1d2b5f802fc6a6c8b1e682c054b7bd6bc0d3",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6831,
+          "original_text": "hostplant-900784,species-H298,オオバコ,オオバコ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6831,
+          "corrected_text": "hostplant-900784,species-H298,オオバコ,オオバコ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900785",
+          "before": {
+            "record_id": "hostplant-900785",
+            "insect_id": "species-H298",
+            "plant_name": "ヨモギ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "29b5b3459ba7ca2031ec03b21658a64e96a27c03e048e1de6567bf1512cf40f1",
+          "after": {
+            "record_id": "hostplant-900785",
+            "insect_id": "species-H298",
+            "plant_name": "ヨモギ",
+            "plant_family": "キク科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "e7d569c4a0fc3c9e135829195a57976483ee719401618dffc20d0fe82dee62a3",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6832,
+          "original_text": "hostplant-900785,species-H298,ヨモギ,キク科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6832,
+          "corrected_text": "hostplant-900785,species-H298,ヨモギ,キク科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900786",
+          "before": {
+            "record_id": "hostplant-900786",
+            "insect_id": "species-H298",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "3aaccce19c76147c811e01dab281a15e7262789a77c01ecdde60e881e0940618",
+          "after": {
+            "record_id": "hostplant-900786",
+            "insect_id": "species-H298",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "a05751ce8eb0ec63bb417139459ec45bf5564bf7aeedada73bc0e6a194e345fc",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6833,
+          "original_text": "hostplant-900786,species-H298,ダイズ,マメ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6833,
+          "corrected_text": "hostplant-900786,species-H298,ダイズ,マメ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900787",
+          "before": {
+            "record_id": "hostplant-900787",
+            "insect_id": "species-H298",
+            "plant_name": "アズキ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "faf9705d0f2d1a02744bdd1f24121e104fd94471d94858b158f8497871daa151",
+          "after": {
+            "record_id": "hostplant-900787",
+            "insect_id": "species-H298",
+            "plant_name": "アズキ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "7703eb68d33703a8fdda01f1bb40060856911f08229066ee1ed61c051824f498",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6834,
+          "original_text": "hostplant-900787,species-H298,アズキ,マメ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6834,
+          "corrected_text": "hostplant-900787,species-H298,アズキ,マメ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900788",
+          "before": {
+            "record_id": "hostplant-900788",
+            "insect_id": "species-H298",
+            "plant_name": "ダイコン",
+            "plant_family": "アブラナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "0e387d08eb618bd7e05937ef4e2f47b6316593a08d27da2486156e6824bbd079",
+          "after": {
+            "record_id": "hostplant-900788",
+            "insect_id": "species-H298",
+            "plant_name": "ダイコン",
+            "plant_family": "アブラナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "b9863661d08db5992067136dfe75d4f7e5310856c4087a52886fe189e86e6b64",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6835,
+          "original_text": "hostplant-900788,species-H298,ダイコン,アブラナ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6835,
+          "corrected_text": "hostplant-900788,species-H298,ダイコン,アブラナ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900789",
+          "before": {
+            "record_id": "hostplant-900789",
+            "insect_id": "species-H298",
+            "plant_name": "ジャガイモ",
+            "plant_family": "ナス科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "107ed6c400eabd729765859b8016c113bb272a4dd3e10d0c5f7b11060fc72967",
+          "after": {
+            "record_id": "hostplant-900789",
+            "insect_id": "species-H298",
+            "plant_name": "ジャガイモ",
+            "plant_family": "ナス科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "7841daa80fa7ca1bd65e9d5090c726750abc92e5e619573a397602e961a5e9bc",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6836,
+          "original_text": "hostplant-900789,species-H298,ジャガイモ,ナス科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6836,
+          "corrected_text": "hostplant-900789,species-H298,ジャガイモ,ナス科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900790",
+          "before": {
+            "record_id": "hostplant-900790",
+            "insect_id": "species-H298",
+            "plant_name": "タデ",
+            "plant_family": "タデ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "6cf9821b50a68ccebc7c942e54cff5ef46e6e815d8bd5cf635d9ebb729aff20a",
+          "after": {
+            "record_id": "hostplant-900790",
+            "insect_id": "species-H298",
+            "plant_name": "タデ",
+            "plant_family": "タデ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "bec7ba88f8efcb5b5f910e899c3064e0b680e40c95c8a8ec99b028df5e18c874",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6837,
+          "original_text": "hostplant-900790,species-H298,タデ,タデ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6837,
+          "corrected_text": "hostplant-900790,species-H298,タデ,タデ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900791",
+          "before": {
+            "record_id": "hostplant-900791",
+            "insect_id": "species-H298",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "6bd0ab5c6f666862155e9e1da1d6bd11a2bfc8bd66d5662707d3567677278c07",
+          "after": {
+            "record_id": "hostplant-900791",
+            "insect_id": "species-H298",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "065d2cc62fc968fcfc744409d98eea22ae85c4b16a16002207297f02c860dcb8",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6838,
+          "original_text": "hostplant-900791,species-H298,クワ,クワ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6838,
+          "corrected_text": "hostplant-900791,species-H298,クワ,クワ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900792",
+          "before": {
+            "record_id": "hostplant-900792",
+            "insect_id": "species-H298",
+            "plant_name": "ニセアカシア",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "401e66b4a7fc13ddbf4d2c1b1990553a67cca1d3314be474eeda5768e9f5a965",
+          "after": {
+            "record_id": "hostplant-900792",
+            "insect_id": "species-H298",
+            "plant_name": "ニセアカシア",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "d312ac091c17bd6df9c5d5f8b3c34c72cd3b31fc78138bd4a08df6e8a7955f49",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6839,
+          "original_text": "hostplant-900792,species-H298,ニセアカシア,,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6839,
+          "corrected_text": "hostplant-900792,species-H298,ニセアカシア,,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.36では列挙した植物などの葉を加害すると記載 / 個別の観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900793",
+          "before": {
+            "record_id": "hostplant-900793",
+            "insect_id": "species-H299",
+            "plant_name": "ウリ科植物",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉・食花性 / 幼虫は根を加害し、産卵・蛹化は地中"
+          },
+          "before_sha": "9ac4218d029ccf628dc3a1bd65f725c0aa73a7ae932258168c21791207017839",
+          "after": {
+            "record_id": "hostplant-900793",
+            "insect_id": "species-H299",
+            "plant_name": "ウリ科植物",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.36では栽培あるいは野生のウリ科植物を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 幼虫は一般生態として根を加害し地中で産卵・蛹化"
+          },
+          "after_sha": "e728e860a50779c4f4544c8472aa46328eb4655a5b1ab6e47b2cf8209a3566b9",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6840,
+          "original_text": "hostplant-900793,species-H299,ウリ科植物,,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉・食花性 / 幼虫は根を加害し、産卵・蛹化は地中\r\n",
+          "after_index": 6840,
+          "corrected_text": "hostplant-900793,species-H299,ウリ科植物,,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.36では栽培あるいは野生のウリ科植物を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 幼虫は一般生態として根を加害し地中で産卵・蛹化\r\n"
+        },
+        {
+          "id": "hostplant-900794",
+          "before": {
+            "record_id": "hostplant-900794",
+            "insect_id": "species-H300",
+            "plant_name": "カラスウリ",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中"
+          },
+          "before_sha": "9e6b262d73be26c0aef0fc78b371a1b2a8c7e1ab07c53218e5e5bf56a3b8bca9",
+          "after": {
+            "record_id": "hostplant-900794",
+            "insect_id": "species-H300",
+            "plant_name": "カラスウリ類",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.37ではカラスウリ類、ウリ科の栽培種を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 一般幼生期は地中産卵、根や地表落果に潜入、地中蛹化"
+          },
+          "after_sha": "91aae27d7c3ad52baa518690fe179f7088e85e32711a72120ddf1dc4ff784b78",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6841,
+          "original_text": "hostplant-900794,species-H300,カラスウリ,ウリ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中\r\n",
+          "after_index": 6841,
+          "corrected_text": "hostplant-900794,species-H300,カラスウリ類,ウリ科,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.37ではカラスウリ類、ウリ科の栽培種を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 一般幼生期は地中産卵、根や地表落果に潜入、地中蛹化\r\n"
+        },
+        {
+          "id": "hostplant-900795",
+          "before": {
+            "record_id": "hostplant-900795",
+            "insect_id": "species-H300",
+            "plant_name": "ウリ科の栽培種",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中"
+          },
+          "before_sha": "24628ec301ad0a63f536b871809f24b03260cb2f5c1b69bb9f2e8a705456cea9",
+          "after": {
+            "record_id": "hostplant-900795",
+            "insect_id": "species-H300",
+            "plant_name": "ウリ科の栽培種",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.37ではカラスウリ類、ウリ科の栽培種を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 一般幼生期は地中産卵、根や地表落果に潜入、地中蛹化"
+          },
+          "after_sha": "10a1972c118c4f3f711b8bf69e42cd27314a02c0b56ca6b1b6b189378789bcb7",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6842,
+          "original_text": "hostplant-900795,species-H300,ウリ科の栽培種,,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉・食花性 / 幼虫は根または地表の落果に潜入し、産卵と蛹化は地中\r\n",
+          "after_index": 6842,
+          "corrected_text": "hostplant-900795,species-H300,ウリ科の栽培種,,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.37ではカラスウリ類、ウリ科の栽培種を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 一般幼生期は地中産卵、根や地表落果に潜入、地中蛹化\r\n"
+        },
+        {
+          "id": "hostplant-900797",
+          "before": {
+            "record_id": "hostplant-900797",
+            "insect_id": "species-H301",
+            "plant_name": "ウリ科",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "主に栽培植物を利用する"
+          },
+          "before_sha": "d07c9f98304ccb3a0d67d0fe8611c2bfb3c7f3950b95e60930b7a9375faa9411",
+          "after": {
+            "record_id": "hostplant-900797",
+            "insect_id": "species-H301",
+            "plant_name": "ウリ科",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.37では主にウリ科の栽培植物とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない"
+          },
+          "after_sha": "5035bcef4849af60e5807182e089c5b1117d2770e6a010c456d048a325dab422",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6843,
+          "original_text": "hostplant-900797,species-H301,ウリ科,ウリ科,野外（国内）,葉・花,,日本産ハムシ科生態覚書 (5),主に栽培植物を利用する\r\n",
+          "after_index": 6843,
+          "corrected_text": "hostplant-900797,species-H301,ウリ科,ウリ科,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.37では主にウリ科の栽培植物とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900798",
+          "before": {
+            "record_id": "hostplant-900798",
+            "insect_id": "species-H302",
+            "plant_name": "カラスウリ",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "ウリハムシなどと同様"
+          },
+          "before_sha": "57668d9c8ccc53716ab2a00977d10410f4d63f8762087331456ef07fbf45ec01",
+          "after": {
+            "record_id": "hostplant-900798",
+            "insect_id": "species-H302",
+            "plant_name": "カラスウリ類",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "葉・花",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.37ではカラスウリ類を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 幼生期はウリハムシなどと同様と記載"
+          },
+          "after_sha": "7a53e8c7a823a8bdb3c1a60495df3fd8dc96c95bcad84993e6de62f0e335c157",
+          "source_manifest": "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json",
+          "original_line_index": 6844,
+          "original_text": "hostplant-900798,species-H302,カラスウリ,ウリ科,野外（国内）,葉,,日本産ハムシ科生態覚書 (5),ウリハムシなどと同様\r\n",
+          "after_index": 6844,
+          "corrected_text": "hostplant-900798,species-H302,カラスウリ類,ウリ科,文献,葉・花,,日本産ハムシ科生態覚書 (5),原著p.37ではカラスウリ類を食草とし、食葉・食花性と記載 / 個別観察条件・発育段階は明記されていない / 幼生期はウリハムシなどと同様と記載\r\n"
+        },
+        {
+          "id": "host-literature2-20261201-157",
+          "before": {
+            "record_id": "host-literature2-20261201-157",
+            "insect_id": "species-SC307",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "伐倒幹",
+            "life_stage": "成虫",
+            "reference": "imai-kajimura-2014-quercus",
+            "notes": "愛知県北東部でミズナラの伐倒幹に本種が穿入し、回収後に割材して同定した"
+          },
+          "after": {
+            "record_id": "host-literature2-20261201-157",
+            "insect_id": "species-SC307",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "摂食未確認",
+            "plant_part": "伐倒幹",
+            "life_stage": "",
+            "reference": "imai-kajimura-2014-quercus",
+            "notes": "愛知県北東部のナラ枯れ発生林で2013年5月下旬にミズナラ4本を伐倒 / シリコン処理木でカシノナガキクイムシの穿入開始約1週間後にサクキクイムシを確認 / 1〜2週間ごとの穿入孔観察、伐倒約2〜4か月後に回収・割材して同定 / 原報は穿入記録で、発育段階や木組織の摂食は明記されていない"
+          },
+          "before_sha": "70bb8d660fa1ef5cf59991d0d562aca5e1e55eaaeae1cd247da83e6852f57319",
+          "after_sha": "635af5ececd44ada9b90f4087cec0a439529720f1c6e4defb65b4dc63619e49e",
+          "source_manifest": "atlas_D_Imai2014_H157_nonfeeding_exact_candidate_1d7d880.json",
+          "original_line_index": 21240,
+          "original_text": "host-literature2-20261201-157,species-SC307,ミズナラ,ブナ科,野外（国内）,伐倒幹,成虫,imai-kajimura-2014-quercus,愛知県北東部でミズナラの伐倒幹に本種が穿入し、回収後に割材して同定した\r\n",
+          "after_index": 21239,
+          "corrected_text": "host-literature2-20261201-157,species-SC307,ミズナラ,ブナ科,摂食未確認,伐倒幹,,imai-kajimura-2014-quercus,愛知県北東部のナラ枯れ発生林で2013年5月下旬にミズナラ4本を伐倒 / シリコン処理木でカシノナガキクイムシの穿入開始約1週間後にサクキクイムシを確認 / 1〜2週間ごとの穿入孔観察、伐倒約2〜4か月後に回収・割材して同定 / 原報は穿入記録で、発育段階や木組織の摂食は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-006803",
+          "before": {
+            "record_id": "hostplant-006803",
+            "insect_id": "species-H341",
+            "plant_name": "アマチャヅル",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "90445230edf35dd987b3c793d4618ed87763c1c0c6257550367c760b731077e6",
+          "after": {
+            "record_id": "hostplant-006803",
+            "insect_id": "species-H341",
+            "plant_name": "アマチャヅル",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "原著p.55では食草として記載 / 写真の成虫はアマチャヅルの蔓上を歩く / 直接摂食、部位、齢期、観察条件は明記されていない"
+          },
+          "after_sha": "85231f2cff0203d01aeef50ad78f0fc03d2a7917c228737106edcd1d882bd567",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6143,
+          "original_text": "hostplant-006803,species-H341,アマチャヅル,ウリ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6143,
+          "corrected_text": "hostplant-006803,species-H341,アマチャヅル,ウリ科,文献,,,ハムシハンドブック,原著p.55では食草として記載 / 写真の成虫はアマチャヅルの蔓上を歩く / 直接摂食、部位、齢期、観察条件は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-006804",
+          "before": {
+            "record_id": "hostplant-006804",
+            "insect_id": "species-H341",
+            "plant_name": "カラスウリ",
+            "plant_family": "ウリ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "8bfd0388576bf1eba9108b8f8c1a01d2409743f6182c0d2ee43a4e08a4613459",
+          "after": {
+            "record_id": "hostplant-006804",
+            "insect_id": "species-H341",
+            "plant_name": "カラスウリ",
+            "plant_family": "ウリ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "原著p.55では食草として記載 / 部位、齢期、観察条件は明記されていない"
+          },
+          "after_sha": "212ad5a1cbe7115bc2a6a38630fea66e131672f6f3defc7334ec30f822f19b7e",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6144,
+          "original_text": "hostplant-006804,species-H341,カラスウリ,ウリ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6144,
+          "corrected_text": "hostplant-006804,species-H341,カラスウリ,ウリ科,文献,,,ハムシハンドブック,原著p.55では食草として記載 / 部位、齢期、観察条件は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-006755",
+          "before": {
+            "record_id": "hostplant-006755",
+            "insect_id": "species-H310",
+            "plant_name": "ネコノチチ",
+            "plant_family": "クロウメモドキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "5defdd862ce7c2d50d25f7bc2629016c134a15cf8b0a85126903e4e9389baccc",
+          "after": {
+            "record_id": "hostplant-006755",
+            "insect_id": "species-H310",
+            "plant_name": "ネコノチチ",
+            "plant_family": "クロウメモドキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "a23ad4e27cda1ebca54f7768bb49661666a675075930442a239c466ad4dbcb50",
+          "source_approved_after_sha": "356884713d9faf2c3bb9dfe67b0eb4d668e9ea8cd4acfd04e8556cc28618842f",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6124,
+          "original_text": "hostplant-006755,species-H310,ネコノチチ,クロウメモドキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6124,
+          "corrected_text": "hostplant-006755,species-H310,ネコノチチ,クロウメモドキ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006756",
+          "before": {
+            "record_id": "hostplant-006756",
+            "insect_id": "species-H310",
+            "plant_name": "クマヤナギ類",
+            "plant_family": "クロウメモドキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "4fa0b07133e2d93bbe12a305d910809b59063049d2772d19b4aa2e066de95f9d",
+          "after": {
+            "record_id": "hostplant-006756",
+            "insect_id": "species-H310",
+            "plant_name": "クマヤナギ類",
+            "plant_family": "クロウメモドキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "cc3ac6c8adac9f3b88ea23dafb77cc5723676758d6ca81ca2555cb3c3d1c3bbb",
+          "source_approved_after_sha": "30ce1d08bda66d0d681b5630656a27193da307a073190cdd45c1ee48ed829285",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6125,
+          "original_text": "hostplant-006756,species-H310,クマヤナギ類,クロウメモドキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6125,
+          "corrected_text": "hostplant-006756,species-H310,クマヤナギ類,クロウメモドキ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006761",
+          "before": {
+            "record_id": "hostplant-006761",
+            "insect_id": "species-H315",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "4906754884e247c996ddea7b422e97491d5fcf3eef60f2f6cc39c2a3d6216722",
+          "after": {
+            "record_id": "hostplant-006761",
+            "insect_id": "species-H315",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "1eef95ebf98fe4167385550cba325297d1d403f22b570559caec2156a9a027f5",
+          "source_approved_after_sha": "5cf8fc699afe4281c71b411f626c4750755d36b24c5ae45c1c118d9ec255697f",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6126,
+          "original_text": "hostplant-006761,species-H315,ダイズ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6126,
+          "corrected_text": "hostplant-006761,species-H315,ダイズ,マメ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0082",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0082",
+            "insect_id": "species-H318",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "a39121698eefb3cc525c81a6e50666c263b51fe42650130d1cbec4328187223c",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0082",
+            "insect_id": "species-H318",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 写真は葉裏にいた成虫であり、摂食観察ではない"
+          },
+          "after_sha": "397a58ff35aa2b65ec60a5bbc9e5a3228748d25aad7015976723eada97293048",
+          "source_approved_after_sha": "87244983717305a4be2cbf0da0d6d197ebd4c408a45c708e1cee4538288925c0",
+          "source_approved_notes": "食草として記載。写真は葉裏にいた成虫であり、摂食観察ではない。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20542,
+          "original_text": "hostplant-hhb-audit-20260712-0082,species-H318,クワ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20541,
+          "corrected_text": "hostplant-hhb-audit-20260712-0082,species-H318,クワ,クワ科,文献,,,ハムシハンドブック,食草として記載 / 写真は葉裏にいた成虫であり、摂食観察ではない\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0083",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0083",
+            "insect_id": "species-H318",
+            "plant_name": "コウゾ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "304a7a4e1abc4dcc6068aa1da42db7d87b3aadc2bcee75930caf8985da030743",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0083",
+            "insect_id": "species-H318",
+            "plant_name": "コウゾ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "95e725c161021fdb2202f7d0ac26edda62809b573aa362c8bccce776417f8891",
+          "source_approved_after_sha": "49d9e9fae2c895d7a1d428236f95eac26207fc605410d263b8c761b16be58a0e",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20543,
+          "original_text": "hostplant-hhb-audit-20260712-0083,species-H318,コウゾ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20542,
+          "corrected_text": "hostplant-hhb-audit-20260712-0083,species-H318,コウゾ,クワ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0084",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0084",
+            "insect_id": "species-H318",
+            "plant_name": "ヤマノイモ",
+            "plant_family": "ヤマノイモ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "5a98c70442f6ae50bbd50af4b74f4b0031540c5a89f927da2fcddc9fbff637f3",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0084",
+            "insect_id": "species-H318",
+            "plant_name": "ヤマノイモ",
+            "plant_family": "ヤマノイモ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / ヤマノイモ類の害虫とされるが、部位・齢期・観察条件は個別未記載"
+          },
+          "after_sha": "054ebdeedd27b9a92a92f585354ca947996cbd3f71215ad59558a4f27516d2e6",
+          "source_approved_after_sha": "4b84f2f2564bfc942d995ae34ab39e0dc02e67d96a5aebd254d10a26beb256a4",
+          "source_approved_notes": "食草として記載。ヤマノイモ類の害虫とされるが、部位・齢期・観察条件は個別未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20544,
+          "original_text": "hostplant-hhb-audit-20260712-0084,species-H318,ヤマノイモ,ヤマノイモ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20543,
+          "corrected_text": "hostplant-hhb-audit-20260712-0084,species-H318,ヤマノイモ,ヤマノイモ科,文献,,,ハムシハンドブック,食草として記載 / ヤマノイモ類の害虫とされるが、部位・齢期・観察条件は個別未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0085",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0085",
+            "insect_id": "species-H318",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "63eab595cb0466640c2f768c81426f9969679692b88cd6a0f71fa06cb3e2e934",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0085",
+            "insect_id": "species-H318",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "5c9114e9af702dac9b6c34c69ec2c08a4e331da056cd6c11578d9c0cd6f1e912",
+          "source_approved_after_sha": "9f52b0a1c08c9725df06810914f6b35b4960daa4b14acf24ee3380a69cce0f7f",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20545,
+          "original_text": "hostplant-hhb-audit-20260712-0085,species-H318,クリ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20544,
+          "corrected_text": "hostplant-hhb-audit-20260712-0085,species-H318,クリ,ブナ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0086",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0086",
+            "insect_id": "species-H318",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "3515d457a8c15af23667eed4883c01a58fe870369b03ce9b02025f052652f6fa",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0086",
+            "insect_id": "species-H318",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "5ae5953abf6c21c298a015ae25b69921c9a5d8fe12aeaaf46a0c7750142e1e9e",
+          "source_approved_after_sha": "1996c133357bf4a2dfeb4bf3525a3c322c2a8235e7f09eceb224fecc09263681",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20546,
+          "original_text": "hostplant-hhb-audit-20260712-0086,species-H318,フジ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20545,
+          "corrected_text": "hostplant-hhb-audit-20260712-0086,species-H318,フジ,マメ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006738",
+          "before": {
+            "record_id": "hostplant-006738",
+            "insect_id": "species-H295",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "394e548997b44cfefd5f705432122133b31dc1178d6ddbb8403d60a83acb9f85",
+          "after": {
+            "record_id": "hostplant-006738",
+            "insect_id": "species-H295",
+            "plant_name": "イヌビワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫の集団葉食は種の一般生態であり、この植物での部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "8653db7997ff809b6d11003c9ab2a0ba45cf624ff84b3aabbc206de8f772591b",
+          "source_approved_after_sha": "1ac7c4becd2c4892133d862e7a8dc9263d6af661bc8788620450d031f48e84dd",
+          "source_approved_notes": "食草として記載。幼虫の集団葉食は種の一般生態であり、この植物での部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6119,
+          "original_text": "hostplant-006738,species-H295,イヌビワ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6119,
+          "corrected_text": "hostplant-006738,species-H295,イヌビワ,クワ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫の集団葉食は種の一般生態であり、この植物での部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006739",
+          "before": {
+            "record_id": "hostplant-006739",
+            "insect_id": "species-H295",
+            "plant_name": "イタビ類",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "3d01eeb2a62f6adfbb5a80134f503de9eec6726a5aa49ba826992b57cbef7b2f",
+          "after": {
+            "record_id": "hostplant-006739",
+            "insect_id": "species-H295",
+            "plant_name": "イタビ類",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫の集団葉食は種の一般生態であり、この植物での部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "621e8d5a29092ec8a5864ac74df7f584f726c12a12d83205d0b29a6e8ccb5d8f",
+          "source_approved_after_sha": "e3cd5ca1faa469ce2fbb4a2a4bce268d30f764a3572392184f21ab3035ddcfae",
+          "source_approved_notes": "食草として記載。幼虫の集団葉食は種の一般生態であり、この植物での部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6120,
+          "original_text": "hostplant-006739,species-H295,イタビ類,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6120,
+          "corrected_text": "hostplant-006739,species-H295,イタビ類,クワ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫の集団葉食は種の一般生態であり、この植物での部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006772",
+          "before": {
+            "record_id": "hostplant-006772",
+            "insect_id": "species-H321",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "e872aef1d52714d947ea131867031e343741ab50033fa4c062f39e7ae4576caf",
+          "after": {
+            "record_id": "hostplant-006772",
+            "insect_id": "species-H321",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載、植物のみの写真 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "89f9c5ba2a306c255e123894e5fffc917595428b6a585494c649c1b4e6eeae17",
+          "source_approved_after_sha": "37496b002114ecd457a86115a4e096bbadc1c2be9b95e0be33e355978415b2d6",
+          "source_approved_notes": "食草として記載、植物のみの写真。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6127,
+          "original_text": "hostplant-006772,species-H321,ミズナラ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6127,
+          "corrected_text": "hostplant-006772,species-H321,ミズナラ,ブナ科,文献,,,ハムシハンドブック,食草として記載、植物のみの写真 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006773",
+          "before": {
+            "record_id": "hostplant-006773",
+            "insect_id": "species-H321",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "20c9f43586701fc3127236b5bd93b1c5f752acf51bdf1936a4de8e34236f3ebf",
+          "after": {
+            "record_id": "hostplant-006773",
+            "insect_id": "species-H321",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "1f8e97154ad5faa49ca7abe05501b0cc0d25a99e8e03aef28a037df26e2f5d49",
+          "source_approved_after_sha": "3bbe8d52a0e8938681887c7d1e7c5018f31233c7b71c6e9c0208242133aa2916",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6128,
+          "original_text": "hostplant-006773,species-H321,コナラ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6128,
+          "corrected_text": "hostplant-006773,species-H321,コナラ,ブナ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0087",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0087",
+            "insect_id": "species-H285",
+            "plant_name": "ハンノキ",
+            "plant_family": "カバノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "48347cdc07dc83ce74d314f75af2794484789a858d3331ea389c4b9a975719ef",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0087",
+            "insect_id": "species-H285",
+            "plant_name": "ハンノキ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": "写真にハンノキの葉を食べる成虫と明記 / 撮影地、野外観察か飼育下かは未記載"
+          },
+          "after_sha": "acbfb8c00d681d3dae62f7b1e8df3dd67f2b87479d87778625117d2ac9d897a1",
+          "source_approved_after_sha": "68b668ba242569865c22426a5e71f0c92c9e9d386c19b4ae56719ccdbfc8868b",
+          "source_approved_notes": "写真にハンノキの葉を食べる成虫と明記。撮影地・野外／飼育の条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20547,
+          "original_text": "hostplant-hhb-audit-20260712-0087,species-H285,ハンノキ,カバノキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20546,
+          "corrected_text": "hostplant-hhb-audit-20260712-0087,species-H285,ハンノキ,カバノキ科,文献,葉,成虫,ハムシハンドブック,写真にハンノキの葉を食べる成虫と明記 / 撮影地、野外観察か飼育下かは未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0088",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0088",
+            "insect_id": "species-H285",
+            "plant_name": "ヤシャブシ類",
+            "plant_family": "カバノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "f9327adea2041f84d047e2ab165eba8f1719a5a829518d752e96fcaf65ab04d3",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0088",
+            "insect_id": "species-H285",
+            "plant_name": "ヤシャブシ類",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "5f8cdf1ca54aad773444ed6e7ab2e999028e9540f1f4e428719a02ad0da813e7",
+          "source_approved_after_sha": "d918720c814db9f2b0291630c65e7c6fd263df99fe86d75915696ce1bb74f7b0",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20548,
+          "original_text": "hostplant-hhb-audit-20260712-0088,species-H285,ヤシャブシ類,カバノキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20547,
+          "corrected_text": "hostplant-hhb-audit-20260712-0088,species-H285,ヤシャブシ類,カバノキ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0089",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0089",
+            "insect_id": "species-H285",
+            "plant_name": "シラカバ",
+            "plant_family": "カバノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "e7bc8a7a3d0c300ec70a9c1e1796241eaf9250161a7a908823e8597849260a7d",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0089",
+            "insect_id": "species-H285",
+            "plant_name": "シラカバ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "2ab79cb8fa1b7de5dd9e2447d497cf65acee91d1df80b9410bb630acdcb14ee1",
+          "source_approved_after_sha": "1bd7c55fba15cfbf86042bf63d89424fa53deacf675aeec3e4789a64b8a8e6b3",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20549,
+          "original_text": "hostplant-hhb-audit-20260712-0089,species-H285,シラカバ,カバノキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20548,
+          "corrected_text": "hostplant-hhb-audit-20260712-0089,species-H285,シラカバ,カバノキ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006742",
+          "before": {
+            "record_id": "hostplant-006742",
+            "insect_id": "species-H298",
+            "plant_name": "マメ科",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "3d739c6416f3dc7987c93565fd17d48905cb83610d08d26c37aa34cc10f6d573",
+          "after": {
+            "record_id": "hostplant-006742",
+            "insect_id": "species-H298",
+            "plant_name": "マメ科",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "c579e7a33622e75b6fb8745ede6addd12cf5d7aff5c3df394e01140de8b976b3",
+          "source_approved_after_sha": "1a12a184de6e51bf26f38491ed96cb134522ce0af2c977bf08f411ebbdf93d39",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6121,
+          "original_text": "hostplant-006742,species-H298,マメ科,,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6121,
+          "corrected_text": "hostplant-006742,species-H298,マメ科,,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006779",
+          "before": {
+            "record_id": "hostplant-006779",
+            "insect_id": "species-H327",
+            "plant_name": "マメ科",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "af687e3b529fbc3540e30d3a1526dc8cfa5b516f49de94c6f7a15a3f99debc8f",
+          "after": {
+            "record_id": "hostplant-006779",
+            "insect_id": "species-H327",
+            "plant_name": "マメ科",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "ed059a44b9dba5c4d91fcd578198d28d8fb5637325c696259f4f26760e3a0deb",
+          "source_approved_after_sha": "4ccd179aa78a2cd317595f5a35aab6741343797836dd244337f7a39d8333216d",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6129,
+          "original_text": "hostplant-006779,species-H327,マメ科,,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6129,
+          "corrected_text": "hostplant-006779,species-H327,マメ科,,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006780",
+          "before": {
+            "record_id": "hostplant-006780",
+            "insect_id": "species-H327",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "cc2093154690d87c4c55c345df2d7decae25c1e89b41fba27c969094b8787c2e",
+          "after": {
+            "record_id": "hostplant-006780",
+            "insect_id": "species-H327",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "ダイズの害虫と記載 / 食草の写真は植物のみであり、摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "8fac4d3df0049e22952a1e912d3ad9d8ebe66cbaa68ab4622d8fe08299ce332d",
+          "source_approved_after_sha": "11ea6bd9bf8a99a2c07acba17e028c3855d1548bbbfc77a9a7d8b044a9dc4aeb",
+          "source_approved_notes": "ダイズの害虫と記載。食草の写真は植物のみであり、摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6130,
+          "original_text": "hostplant-006780,species-H327,ダイズ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6130,
+          "corrected_text": "hostplant-006780,species-H327,ダイズ,マメ科,文献,,,ハムシハンドブック,ダイズの害虫と記載 / 食草の写真は植物のみであり、摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006794",
+          "before": {
+            "record_id": "hostplant-006794",
+            "insect_id": "species-H337",
+            "plant_name": "柑橘類",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "f7a2ded246091634dbafff348875cf69c8d71673c0a11dddbd133cd69128e48f",
+          "after": {
+            "record_id": "hostplant-006794",
+            "insect_id": "species-H337",
+            "plant_name": "柑橘類",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "b143564248bf6fdd060de9a37a91df6b57770be45e7cea2194560274bb4b581c",
+          "source_approved_after_sha": "3e6bea2e06cc623ca36341d143b2f07bbb5cf60932e8c2f10dd2cb4999da528c",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6136,
+          "original_text": "hostplant-006794,species-H337,柑橘類,,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6136,
+          "corrected_text": "hostplant-006794,species-H337,柑橘類,,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006795",
+          "before": {
+            "record_id": "hostplant-006795",
+            "insect_id": "species-H337",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "5d8a506ee50dfc28fa23189a99e0ed0e18f96e97b4346b21b20b955c23723f98",
+          "after": {
+            "record_id": "hostplant-006795",
+            "insect_id": "species-H337",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 写真は植物のみであり、摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "8d7f5fadbae2487fef2181355de6c341a1328ce5b385b69f6607537a27c99fb5",
+          "source_approved_after_sha": "8b6dab9125e62bf86ab9347fede7a44f04b96519c72f936cac51a9d21416bc21",
+          "source_approved_notes": "食草として記載。写真は植物のみであり、摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6137,
+          "original_text": "hostplant-006795,species-H337,クヌギ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6137,
+          "corrected_text": "hostplant-006795,species-H337,クヌギ,ブナ科,文献,,,ハムシハンドブック,食草として記載 / 写真は植物のみであり、摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006796",
+          "before": {
+            "record_id": "hostplant-006796",
+            "insect_id": "species-H337",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "c7b84a8a7de73e0ba72f683380a9b2d6ae4d7c64d93d2181c0b67ef2fdaf8a2c",
+          "after": {
+            "record_id": "hostplant-006796",
+            "insect_id": "species-H337",
+            "plant_name": "ミズナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "7190f490e49c908ce1c437c7b60c12539d4d77e04b85e9ea0c3c650a1922e7aa",
+          "source_approved_after_sha": "9f0ed7b14d06f9e07cbc0388f11d759389be37e5fd9f6d217f5490cdf2d61ccd",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6138,
+          "original_text": "hostplant-006796,species-H337,ミズナラ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6138,
+          "corrected_text": "hostplant-006796,species-H337,ミズナラ,ブナ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006797",
+          "before": {
+            "record_id": "hostplant-006797",
+            "insect_id": "species-H337",
+            "plant_name": "ハイビスカス",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "0af874ae2f6f8a163c7a61e4dc0ee37252f495d20f19c62f3dcd52b4ef2131ce",
+          "after": {
+            "record_id": "hostplant-006797",
+            "insect_id": "species-H337",
+            "plant_name": "ハイビスカス",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "77d83b0bc9edc165ff0c3bbe987683ecd0cdbd2369b3b6eb89292dc603662218",
+          "source_approved_after_sha": "fe596530e383d525d46bc61d2f9406bd911dd25d548e6b860211b4ee57d6a1d4",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6139,
+          "original_text": "hostplant-006797,species-H337,ハイビスカス,,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6139,
+          "corrected_text": "hostplant-006797,species-H337,ハイビスカス,,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006798",
+          "before": {
+            "record_id": "hostplant-006798",
+            "insect_id": "species-H337",
+            "plant_name": "ポンカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "9b032912a873956f5135631cefb312f0fdfc21091c941aa17fab2302c94ee06c",
+          "after": {
+            "record_id": "hostplant-006798",
+            "insect_id": "species-H337",
+            "plant_name": "ポンカン類",
+            "plant_family": "ミカン科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "ポンカン類の害虫と記載 / 摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "1189623b0b884e89867b014295d007cd10962f7227385f40861b7e0e3e24d5ef",
+          "source_approved_after_sha": "15f53e35fcfde47747bd46607a2eeadae8c2f50b40dd486b3bac1335ecc871ec",
+          "source_approved_notes": "ポンカン類の害虫と記載。摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6140,
+          "original_text": "hostplant-006798,species-H337,ポンカン類,ミカン科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6140,
+          "corrected_text": "hostplant-006798,species-H337,ポンカン類,ミカン科,文献,,,ハムシハンドブック,ポンカン類の害虫と記載 / 摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006799",
+          "before": {
+            "record_id": "hostplant-006799",
+            "insect_id": "species-H338",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "266001b0da3f5f74cbbcf95e477d581df6d09b6198f0efc2c87a140fac4861ae",
+          "after": {
+            "record_id": "hostplant-006799",
+            "insect_id": "species-H338",
+            "plant_name": "ダイズ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "32ff1b0c8139be54eb8bacaf689b29881f9a31ceffcc2d5d6e18bf13edaf3daf",
+          "source_approved_after_sha": "38556014cbbee7407330d29f11727130f37d28e66a8b225518791ebfee3e91c4",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6141,
+          "original_text": "hostplant-006799,species-H338,ダイズ,マメ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6141,
+          "corrected_text": "hostplant-006799,species-H338,ダイズ,マメ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006800",
+          "before": {
+            "record_id": "hostplant-006800",
+            "insect_id": "species-H338",
+            "plant_name": "ウリ類",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "f2ffef3aedfa1669f9700471cd59be5b1e4d67e179a1504f6f290f80ee040102",
+          "after": {
+            "record_id": "hostplant-006800",
+            "insect_id": "species-H338",
+            "plant_name": "ウリ類",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "d3b231f7794b996c855a1f4760dc2ed654eb72821a62452cb1841c0a03a7b544",
+          "source_approved_after_sha": "6bbdc25bfeeaed209363775e12edb7051269c2dcb42b42367045840c78ffc1f5",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6142,
+          "original_text": "hostplant-006800,species-H338,ウリ類,,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6142,
+          "corrected_text": "hostplant-006800,species-H338,ウリ類,,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006725",
+          "before": {
+            "record_id": "hostplant-006725",
+            "insect_id": "species-H286",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "23ecd9c69ec449ebb61deab62738679aa9b41147885fd28ab8b395fb0c3b6c6f",
+          "after": {
+            "record_id": "hostplant-006725",
+            "insect_id": "species-H286",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "c19c15046e0f9f00984b0191151d609552d8fb135c3e416048ad381bbbce3497",
+          "source_approved_after_sha": "e231abb3d7e06ffbd70a62b9b3a2c37f260c9fe749baaf2cea1cc73a8005e745",
+          "source_approved_notes": "食草として記載。幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6113,
+          "original_text": "hostplant-006725,species-H286,クワ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6113,
+          "corrected_text": "hostplant-006725,species-H286,クワ,クワ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006726",
+          "before": {
+            "record_id": "hostplant-006726",
+            "insect_id": "species-H286",
+            "plant_name": "イタヤカエデ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "c45a9a55edced2c8896f90233f51fd632e446af65c846cdc26eb706038657875",
+          "after": {
+            "record_id": "hostplant-006726",
+            "insect_id": "species-H286",
+            "plant_name": "イタヤカエデ",
+            "plant_family": "ムクロジ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "7297288f0c976c0282e6d95e7619e1b47b453e7ffce3e955cd84a04678198654",
+          "source_approved_after_sha": "88d72f62f8e166e378d102dced9381b3190850de7e6acbd9e0e271b6404a0257",
+          "source_approved_notes": "食草として記載。幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6114,
+          "original_text": "hostplant-006726,species-H286,イタヤカエデ,ムクロジ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6114,
+          "corrected_text": "hostplant-006726,species-H286,イタヤカエデ,ムクロジ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006734",
+          "before": {
+            "record_id": "hostplant-006734",
+            "insect_id": "species-H292",
+            "plant_name": "ウシハコベ",
+            "plant_family": "ナデシコ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "27d0cc2540011b08e4f020c40056bb364f1469e967e3f606004f8c48c15613bc",
+          "after": {
+            "record_id": "hostplant-006734",
+            "insect_id": "species-H292",
+            "plant_name": "ウシハコベ",
+            "plant_family": "ナデシコ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 写真は植物のみであり、摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "d30b7a52eb5f170bc4c0a38c219e6cb7b6347340172f82bf934e86019ab14ab1",
+          "source_approved_after_sha": "b053b8d09ab789b1274976e2c2924e3494fed137bd109e709419813610af2810",
+          "source_approved_notes": "食草として記載。写真は植物のみであり、摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6117,
+          "original_text": "hostplant-006734,species-H292,ウシハコベ,ナデシコ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6117,
+          "corrected_text": "hostplant-006734,species-H292,ウシハコベ,ナデシコ科,文献,,,ハムシハンドブック,食草として記載 / 写真は植物のみであり、摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006735",
+          "before": {
+            "record_id": "hostplant-006735",
+            "insect_id": "species-H292",
+            "plant_name": "ハコベ",
+            "plant_family": "ナデシコ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "0732b3c1e35300e6e76009652ebda69a30fcdd6d4fa06c1dad1f4d083fdb9bfc",
+          "after": {
+            "record_id": "hostplant-006735",
+            "insect_id": "species-H292",
+            "plant_name": "ハコベ",
+            "plant_family": "ナデシコ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "b6028ea2fd6663e0a0c7f58810203b02a56d22ea802ad7a28b127fac7a6ceece",
+          "source_approved_after_sha": "e55e19325fa112e285a69fc3efb87b51afc565461a1a23dc1ed0ce59218d6aa9",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6118,
+          "original_text": "hostplant-006735,species-H292,ハコベ,ナデシコ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6118,
+          "corrected_text": "hostplant-006735,species-H292,ハコベ,ナデシコ科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006783",
+          "before": {
+            "record_id": "hostplant-006783",
+            "insect_id": "species-H330",
+            "plant_name": "ヨモギ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "3157c5ce4225ebeb83dde4101d30e7dd9c93ca9e136fbcb1da774e36ab6eb173",
+          "after": {
+            "record_id": "hostplant-006783",
+            "insect_id": "species-H330",
+            "plant_name": "ヨモギ",
+            "plant_family": "キク科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 写真は植物のみであり、摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "da0b7c56e3f5185898203b28d5c32a7a930a8db6cdd96b5c4efbb1e21c207f23",
+          "source_approved_after_sha": "f5db9b5b6f95b9b0aca88600ccb90378070088e9722e711927accccd79703d83",
+          "source_approved_notes": "食草として記載。写真は植物のみであり、摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6131,
+          "original_text": "hostplant-006783,species-H330,ヨモギ,キク科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6131,
+          "corrected_text": "hostplant-006783,species-H330,ヨモギ,キク科,文献,,,ハムシハンドブック,食草として記載 / 写真は植物のみであり、摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006784",
+          "before": {
+            "record_id": "hostplant-006784",
+            "insect_id": "species-H330",
+            "plant_name": "ヨメナ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "b4ebc4bcc3ee64156878662befb9e5102720a71eb114fd94f924a2f0c0acaefc",
+          "after": {
+            "record_id": "hostplant-006784",
+            "insect_id": "species-H330",
+            "plant_name": "ヨメナ",
+            "plant_family": "キク科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "6b2633e543b08b84066f091c1f3561db62dbda2ea67f988231d172fa420063c8",
+          "source_approved_after_sha": "3c8f55e551877a19559faa80fa3cdfb5b51e98703e9f2fc9ba9a25abfea19fb3",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6132,
+          "original_text": "hostplant-006784,species-H330,ヨメナ,キク科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6132,
+          "corrected_text": "hostplant-006784,species-H330,ヨメナ,キク科,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-006785",
+          "before": {
+            "record_id": "hostplant-006785",
+            "insect_id": "species-H330",
+            "plant_name": "タデ類",
+            "plant_family": "",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "0492cf62de43e4bbc59bab1cdf52da3e5e9c2b3a6fd9f737e77768cc86342016",
+          "after": {
+            "record_id": "hostplant-006785",
+            "insect_id": "species-H330",
+            "plant_name": "タデ類",
+            "plant_family": "",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "bd91d95d068327b7d3d56737d2fa0fbb814486c0261cbea332212e4fd60fb2b9",
+          "source_approved_after_sha": "fa49c55a80dbde4b49310713813c35f616bcb6a1f5924218960ce7e45379e9fb",
+          "source_approved_notes": "食草として記載。部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 6133,
+          "original_text": "hostplant-006785,species-H330,タデ類,,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 6133,
+          "corrected_text": "hostplant-006785,species-H330,タデ類,,文献,,,ハムシハンドブック,食草として記載 / 部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0091",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0091",
+            "insect_id": "species-H286",
+            "plant_name": "ハンノキ",
+            "plant_family": "カバノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "c6abcc20e8037730962de810becde59dc387900cedc2993e2c0762333946d440",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0091",
+            "insect_id": "species-H286",
+            "plant_name": "ハンノキ",
+            "plant_family": "カバノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "ec26dfbfceb2931d5e01893b58c32d28ab01cb7159d1e52bb3f7dae67e7109f9",
+          "source_approved_after_sha": "ecc3dd37804c7e3b16ea9eda343fa180a9909f7c2f0de41ca3577349a37c58c8",
+          "source_approved_notes": "食草として記載。幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20551,
+          "original_text": "hostplant-hhb-audit-20260712-0091,species-H286,ハンノキ,カバノキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20550,
+          "corrected_text": "hostplant-hhb-audit-20260712-0091,species-H286,ハンノキ,カバノキ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫の枯葉食は種の一般生態であり、この植物での摂食部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0092",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0092",
+            "insect_id": "species-H284",
+            "plant_name": "サルナシ",
+            "plant_family": "マタタビ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "9249e1f50af80e8cdad76a2601f2220a3cfa21ebf982c9ac624dd2d584cb4340",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0092",
+            "insect_id": "species-H284",
+            "plant_name": "サルナシ",
+            "plant_family": "マタタビ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫写真の葉の植物名は未記載であり、この植物での部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "97913c22bb79e1df77dc974de6fe058f48ef887f597e76905d7f7bb8441d3c28",
+          "source_approved_after_sha": "2b4d9a5efec207e400df4fc4286b7a4313bb85994b2ce6c012901051cbf6d5ed",
+          "source_approved_notes": "食草として記載。幼虫写真の葉の植物名は未記載であり、この植物での部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20552,
+          "original_text": "hostplant-hhb-audit-20260712-0092,species-H284,サルナシ,マタタビ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20551,
+          "corrected_text": "hostplant-hhb-audit-20260712-0092,species-H284,サルナシ,マタタビ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫写真の葉の植物名は未記載であり、この植物での部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0093",
+          "before": {
+            "record_id": "hostplant-hhb-audit-20260712-0093",
+            "insect_id": "species-H284",
+            "plant_name": "オオバアサガラ",
+            "plant_family": "エゴノキ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "ハムシハンドブック",
+            "notes": ""
+          },
+          "before_sha": "c6df2b1dedd3d827b65bd78bd9d760c1fd71e75591652305190dba001b21d3d1",
+          "after": {
+            "record_id": "hostplant-hhb-audit-20260712-0093",
+            "insect_id": "species-H284",
+            "plant_name": "オオバアサガラ",
+            "plant_family": "エゴノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "食草として記載 / 幼虫写真の葉の植物名は未記載であり、この植物での部位・齢期・観察条件は未記載"
+          },
+          "after_sha": "c460613f5f164c108b295b8eb735b0f8b9c9a51968b647b9da621269491e54cd",
+          "source_approved_after_sha": "e42b14ebbe59be2be06c94412f7551d7c00ce4e75b8a966de03ddeb35a29f0d5",
+          "source_approved_notes": "食草として記載。幼虫写真の葉の植物名は未記載であり、この植物での部位・齢期・観察条件は未記載。",
+          "source_manifest": "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json",
+          "original_line_index": 20553,
+          "original_text": "hostplant-hhb-audit-20260712-0093,species-H284,オオバアサガラ,エゴノキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+          "after_index": 20552,
+          "corrected_text": "hostplant-hhb-audit-20260712-0093,species-H284,オオバアサガラ,エゴノキ科,文献,,,ハムシハンドブック,食草として記載 / 幼虫写真の葉の植物名は未記載であり、この植物での部位・齢期・観察条件は未記載\r\n"
+        },
+        {
+          "id": "hostplant-900807",
+          "before": {
+            "record_id": "hostplant-900807",
+            "insect_id": "species-H253",
+            "plant_name": "ブナ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫・卵",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "20e4be946c5221a726f7c683124c557fb3cb7995cfa5e757ee3d2e89d667a08b",
+          "after": {
+            "record_id": "hostplant-900807",
+            "insect_id": "species-H253",
+            "plant_name": "ブナ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.38ではブナ葉を食草とし、幼虫は食葉性と記載 / 卵は葉面に集団産卵するが摂食しない（既存生態注記に記録） / 個別の野外観察条件は明記されていない"
+          },
+          "after_sha": "ec8dbbf77ceb391ee038972ec972759f215616037cf0329a9e2c93c9cadcf491",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6849,
+          "original_text": "hostplant-900807,species-H253,ブナ,ブナ科,野外（国内）,葉,幼虫・卵,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6848,
+          "corrected_text": "hostplant-900807,species-H253,ブナ,ブナ科,文献,葉,幼虫,日本産ハムシ科生態覚書 (5),原著p.38ではブナ葉を食草とし、幼虫は食葉性と記載 / 卵は葉面に集団産卵するが摂食しない（既存生態注記に記録） / 個別の野外観察条件は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900810",
+          "before": {
+            "record_id": "hostplant-900810",
+            "insect_id": "species-H311",
+            "plant_name": "ヤマハギ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "9b740b41376d9e244e2b9ef88e6f156b6e118e59b21fff2265cb07b5329132c5",
+          "after": {
+            "record_id": "hostplant-900810",
+            "insect_id": "species-H311",
+            "plant_name": "ヤマハギ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.38ではヤマハギなどを食草と記載 / 幼生期の生活史は不明で、同属の幼虫が地中性という引用のみ / 個別の摂食部位、発育段階、観察条件は明記されていない"
+          },
+          "after_sha": "32aeb9e92686dfbee2e587472a963e28d2eb0357487eaa7bcf093ad00f9c5f20",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6850,
+          "original_text": "hostplant-900810,species-H311,ヤマハギ,マメ科,野外（国内）,,幼虫,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6849,
+          "corrected_text": "hostplant-900810,species-H311,ヤマハギ,マメ科,文献,,,日本産ハムシ科生態覚書 (5),原著p.38ではヤマハギなどを食草と記載 / 幼生期の生活史は不明で、同属の幼虫が地中性という引用のみ / 個別の摂食部位、発育段階、観察条件は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900816",
+          "before": {
+            "record_id": "hostplant-900816",
+            "insect_id": "species-H318",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "714530c875f65b383f8a340819a108ac031694cec0d5cdabac3fa3d19f619e2c",
+          "after": {
+            "record_id": "hostplant-900816",
+            "insect_id": "species-H318",
+            "plant_name": "クワ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "75a4839bb157591097700dc0171b9def73191bddf16eaed852c2628df71155a3",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6854,
+          "original_text": "hostplant-900816,species-H318,クワ,クワ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6853,
+          "corrected_text": "hostplant-900816,species-H318,クワ,クワ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900817",
+          "before": {
+            "record_id": "hostplant-900817",
+            "insect_id": "species-H318",
+            "plant_name": "コウゾ",
+            "plant_family": "クワ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "7a022d188c0f29a4755056d5117f8f1132a7c56e34428f2b02625907bf12b647",
+          "after": {
+            "record_id": "hostplant-900817",
+            "insect_id": "species-H318",
+            "plant_name": "コウゾ",
+            "plant_family": "クワ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "5ae321523b2641df01fa9c22812ceb1c70845d4e419be3549c70a55cabd64da2",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6855,
+          "original_text": "hostplant-900817,species-H318,コウゾ,クワ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6854,
+          "corrected_text": "hostplant-900817,species-H318,コウゾ,クワ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900818",
+          "before": {
+            "record_id": "hostplant-900818",
+            "insect_id": "species-H318",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "1231f7c7ec59dc4bd223eae0a0639388f91dbe4188c3c40e66755c73e5e62309",
+          "after": {
+            "record_id": "hostplant-900818",
+            "insect_id": "species-H318",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "fe507f686e2d8b4036b41db53fea100e13c78a2d39d5e16e555be8854af5a9fc",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6856,
+          "original_text": "hostplant-900818,species-H318,コナラ,ブナ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6855,
+          "corrected_text": "hostplant-900818,species-H318,コナラ,ブナ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900819",
+          "before": {
+            "record_id": "hostplant-900819",
+            "insect_id": "species-H318",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "e867c503e4e76f21aec266e1cd9dc89e81d9eb61cca084e507f483c79ae61ea0",
+          "after": {
+            "record_id": "hostplant-900819",
+            "insect_id": "species-H318",
+            "plant_name": "クリ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "aaef5ff2e36a924574bfa490c570e81288bd5a9209b8fa9c1343bbf2a1922478",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6857,
+          "original_text": "hostplant-900819,species-H318,クリ,ブナ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6856,
+          "corrected_text": "hostplant-900819,species-H318,クリ,ブナ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900820",
+          "before": {
+            "record_id": "hostplant-900820",
+            "insect_id": "species-H318",
+            "plant_name": "エノキ",
+            "plant_family": "アサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "a44f5ee3d508e5fb42cb3f8647b32a733a041092fbff921b6e299708286afedb",
+          "after": {
+            "record_id": "hostplant-900820",
+            "insect_id": "species-H318",
+            "plant_name": "エノキ",
+            "plant_family": "アサ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "0a138b3803838dbb344ad3fff94b91626b79aa36a78fedc30a05117441bf73c9",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6858,
+          "original_text": "hostplant-900820,species-H318,エノキ,アサ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6857,
+          "corrected_text": "hostplant-900820,species-H318,エノキ,アサ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900821",
+          "before": {
+            "record_id": "hostplant-900821",
+            "insect_id": "species-H318",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "9158ba59346d5225f082eccd57f1e1302e5eb562e74b3173379999e27724b137",
+          "after": {
+            "record_id": "hostplant-900821",
+            "insect_id": "species-H318",
+            "plant_name": "フジ",
+            "plant_family": "マメ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "43f7d9382397838de6de08acf23f1549e747f6324275e2050f5d4f16e02c929a",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6859,
+          "original_text": "hostplant-900821,species-H318,フジ,マメ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6858,
+          "corrected_text": "hostplant-900821,species-H318,フジ,マメ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900822",
+          "before": {
+            "record_id": "hostplant-900822",
+            "insect_id": "species-H318",
+            "plant_name": "ヤマノイモ",
+            "plant_family": "ヤマノイモ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "216d4d8171ce1269b9a75f94971810fd2c5245d16d0799da9fe37a7937436789",
+          "after": {
+            "record_id": "hostplant-900822",
+            "insect_id": "species-H318",
+            "plant_name": "ヤマノイモ",
+            "plant_family": "ヤマノイモ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "2d91a0da8e964d3cd8d061ce9e09b191e83ef5c22e052c41d91e033a4d8d20ac",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6860,
+          "original_text": "hostplant-900822,species-H318,ヤマノイモ,ヤマノイモ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6859,
+          "corrected_text": "hostplant-900822,species-H318,ヤマノイモ,ヤマノイモ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900823",
+          "before": {
+            "record_id": "hostplant-900823",
+            "insect_id": "species-H318",
+            "plant_name": "アマドコロ",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "8ad1be478365a44832861f16fe0539fc5509b7ee35eb8b5846bd509d8b26750b",
+          "after": {
+            "record_id": "hostplant-900823",
+            "insect_id": "species-H318",
+            "plant_name": "アマドコロ",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "22e273f63c4011cf3f1e8efdbf879cb457cde5f0b1c6e503a2efc556bced8f4b",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6861,
+          "original_text": "hostplant-900823,species-H318,アマドコロ,クサスギカズラ科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6860,
+          "corrected_text": "hostplant-900823,species-H318,アマドコロ,クサスギカズラ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900824",
+          "before": {
+            "record_id": "hostplant-900824",
+            "insect_id": "species-H318",
+            "plant_name": "ホウチャクソウ",
+            "plant_family": "イヌサフラン科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中"
+          },
+          "before_sha": "38d2f234c843fe744a9d75fb4370b1405e7ae4a23391978d12269c7d58365a85",
+          "after": {
+            "record_id": "hostplant-900824",
+            "insect_id": "species-H318",
+            "plant_name": "ホウチャクソウ",
+            "plant_family": "イヌサフラン科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない"
+          },
+          "after_sha": "844ae897d0bbe6a12efbef9eed0af8e95c8f84c41c657e5ed43ec527de9e5609",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6862,
+          "original_text": "hostplant-900824,species-H318,ホウチャクソウ,イヌサフラン科,野外（国内）,葉,成虫,日本産ハムシ科生態覚書 (5),原報では食葉性 / 幼虫は根を加害し、産卵は地表、蛹化は地中\r\n",
+          "after_index": 6861,
+          "corrected_text": "hostplant-900824,species-H318,ホウチャクソウ,イヌサフラン科,文献,葉,,日本産ハムシ科生態覚書 (5),原著pp.39–40では列挙した植物を食草とし、食葉性と記載 / 幼虫は一般生態として根を加害し、産卵は地表、蛹化は地中 / 個別の摂食観察条件、発育段階は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900825",
+          "before": {
+            "record_id": "hostplant-900825",
+            "insect_id": "species-H255",
+            "plant_name": "ネギ",
+            "plant_family": "ヒガンバナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫・蛹",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "acd02945d38056431f9c7da6729794c6babfef5de5d3c353537d3aaf50f3825c",
+          "after": {
+            "record_id": "hostplant-900825",
+            "insect_id": "species-H255",
+            "plant_name": "ネギ",
+            "plant_family": "ヒガンバナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.40ではネギ・ノビル・ワケギを食草とし、食葉性と記載 / 蛹は地中の繭内で、葉の摂食段階ではない / 個別植物の摂食段階、野外観察条件は明記されていない"
+          },
+          "after_sha": "4a8b68d21f984a58bc33919b95bd20b3632e450d734ff27e51d98a857bfe1a01",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6863,
+          "original_text": "hostplant-900825,species-H255,ネギ,ヒガンバナ科,野外（国内）,葉,幼虫・蛹,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6862,
+          "corrected_text": "hostplant-900825,species-H255,ネギ,ヒガンバナ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.40ではネギ・ノビル・ワケギを食草とし、食葉性と記載 / 蛹は地中の繭内で、葉の摂食段階ではない / 個別植物の摂食段階、野外観察条件は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900826",
+          "before": {
+            "record_id": "hostplant-900826",
+            "insect_id": "species-H255",
+            "plant_name": "ノビル",
+            "plant_family": "ヒガンバナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫・蛹",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "d741283746cc004de4dd828f46980e55b9ff33ed0e93166403f3c0059335e183",
+          "after": {
+            "record_id": "hostplant-900826",
+            "insect_id": "species-H255",
+            "plant_name": "ノビル",
+            "plant_family": "ヒガンバナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.40ではネギ・ノビル・ワケギを食草とし、食葉性と記載 / 蛹は地中の繭内で、葉の摂食段階ではない / 個別植物の摂食段階、野外観察条件は明記されていない"
+          },
+          "after_sha": "9ce772cf27063c919f1f365b22f1bcf7360ade44cfc3ffb19ca9fdaaba2f0bf3",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6864,
+          "original_text": "hostplant-900826,species-H255,ノビル,ヒガンバナ科,野外（国内）,葉,幼虫・蛹,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6863,
+          "corrected_text": "hostplant-900826,species-H255,ノビル,ヒガンバナ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.40ではネギ・ノビル・ワケギを食草とし、食葉性と記載 / 蛹は地中の繭内で、葉の摂食段階ではない / 個別植物の摂食段階、野外観察条件は明記されていない\r\n"
+        },
+        {
+          "id": "hostplant-900827",
+          "before": {
+            "record_id": "hostplant-900827",
+            "insect_id": "species-H255",
+            "plant_name": "ワケギ",
+            "plant_family": "ヒガンバナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫・蛹",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": ""
+          },
+          "before_sha": "99975153ae53185075a04c88c387fe5195242fad33693a2172273c51e7dc12e1",
+          "after": {
+            "record_id": "hostplant-900827",
+            "insect_id": "species-H255",
+            "plant_name": "ワケギ",
+            "plant_family": "ヒガンバナ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "原著p.40ではネギ・ノビル・ワケギを食草とし、食葉性と記載 / 蛹は地中の繭内で、葉の摂食段階ではない / 個別植物の摂食段階、野外観察条件は明記されていない"
+          },
+          "after_sha": "691cac74d4cced7ea40ed2f05e45a081e377355a3611325cd8d143206caaa084",
+          "source_manifest": "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json",
+          "original_line_index": 6865,
+          "original_text": "hostplant-900827,species-H255,ワケギ,ヒガンバナ科,野外（国内）,葉,幼虫・蛹,日本産ハムシ科生態覚書 (5),\r\n",
+          "after_index": 6864,
+          "corrected_text": "hostplant-900827,species-H255,ワケギ,ヒガンバナ科,文献,葉,,日本産ハムシ科生態覚書 (5),原著p.40ではネギ・ノビル・ワケギを食草とし、食葉性と記載 / 蛹は地中の繭内で、葉の摂食段階ではない / 個別植物の摂食段階、野外観察条件は明記されていない\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "cfcb1fe79d4e44bc1ede8efbec56958c200c707660c6b02d73808df81de8d2ee",
+      "after_sha256": "06567a2c1073e52d8d3397916962cb5dcd58a9d5cde16c09bb83781475d212b9",
+      "before_count": 9420,
+      "after_count": 9421,
+      "rows": [
+        {
+          "id": "note-takizawa2011-H303-adult-occurrence",
+          "before": null,
+          "after": {
+            "record_id": "note-takizawa2011-H303-adult-occurrence",
+            "insect_id": "species-H303",
+            "note_type": "生態情報",
+            "content": "成虫はフジ、エノキ、ナデシコなどにもみられる（これらの植物の摂食、産卵、幼虫・蛹の確認は原著に記載なし）。",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "page": "37",
+            "year": "2011"
+          },
+          "after_sha": "ca941625daf7659399e5aaa962c5fc484f670c359d0cb14e02d2dfe618a01287",
+          "source_manifest": "atlas_D_H303_Takizawa2011_H3N1_exact_candidate_1d7d880.json",
+          "after_index": 9421,
+          "corrected_text": "note-takizawa2011-H303-adult-occurrence,species-H303,生態情報,成虫はフジ、エノキ、ナデシコなどにもみられる（これらの植物の摂食、産卵、幼虫・蛹の確認は原著に記載なし）。,日本産ハムシ科生態覚書 (5),37,2011\r\n"
+        }
+      ]
+    }
+  },
+  "unchanged_N": [
+    [
+      "note-20260508-hostecology-056",
+      "3c2ab244780930d9a9ea87022658732a1c1b3ab855cfd29982c631109755e1c8"
+    ],
+    [
+      "note-20260508-hostecology-057",
+      "6dc494b34f45d8d9b768537ded20aa6a14b7038854337a4fb4866035aa822243"
+    ],
+    [
+      "note-20260508-hostecology-058",
+      "04c8c1f7a8703f4b1e512827e9030626a015213cfdd4bb49d1e8303a10f59c70"
+    ],
+    [
+      "note-20260508-hostecology-061",
+      "2bd957246e11e369b2e10c0ef8b91a5007d0cb896bb08f194492eedc5b82d1bd"
+    ],
+    [
+      "note-20260508-hostecology-062",
+      "4b49c0d29bbd03183f2eb9ff4cb4915dad3bcb163d6d45aefa30181b6364c99b"
+    ],
+    [
+      "note-20260508-hostecology-063",
+      "41fa1c105869a7b61ebca11ae62bca3c3a31514d3218455ec5cbcd73d64d19c5"
+    ],
+    [
+      "note-20260508-hostecology-064",
+      "5cf4d2ebd83655dc666c9fd76838c967795ba046954401e69a3be90d871a9c9c"
+    ],
+    [
+      "note-20260508-hostecology-065",
+      "8f70ba54b37f8fa2d94afe83fb59fbb0103cda5bb176f12389fa4aaf5ba5ebed"
+    ],
+    [
+      "note-20260508-hostecology-066",
+      "750d6acb03090a01249e18b38cb440162d913a3d37493a2cb1f2f72b1656310f"
+    ],
+    [
+      "note-20260508-hostecology-067",
+      "25984491588f78aa35f069fed74ece6d75ccb74f9b1710eeaae08e6da36c622a"
+    ],
+    [
+      "note-20260508-hostecology-068",
+      "52f0da5d4f1800417be05da4da06e3fff1b1c9bf0b18a5952221f702779d625e"
+    ],
+    [
+      "note-20260508-hostecology-069",
+      "ea200621b16c1351bd1a0d8f4d853855f8173dd77cade0544731ee621d24d3dc"
+    ]
+  ],
+  "unchanged_H_holds": [
+    {
+      "id": "hostplant-006810",
+      "before": {
+        "record_id": "hostplant-006810",
+        "insect_id": "species-H346",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "ac9e346a3acae53c0c4d22d5b8b1eeef7fbbe3413845bd316fa9043ddb6e14d6",
+      "reason": "Actual source explicit flower visits only; no observation method; taxonomy old Calomicrus/Exosoma vs current Taphinellina unresolved; no transfer or current postimage."
+    },
+    {
+      "id": "hostplant-006811",
+      "before": {
+        "record_id": "hostplant-006811",
+        "insect_id": "species-H346",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "4ef5b532e73f3dae0bf75d346d27f4fffa556897cbddeadaacb27c5fc0395294",
+      "reason": "Actual source explicit flower visits only; no observation method; taxonomy old Calomicrus/Exosoma vs current Taphinellina unresolved; no transfer or current postimage."
+    },
+    {
+      "id": "hostplant-006812",
+      "before": {
+        "record_id": "hostplant-006812",
+        "insect_id": "species-H346",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "5490055ab5c4222b14c9f8261c8793601e0fa75150909f6cd9914fbf7a129740",
+      "reason": "Actual source explicit flower visits only; no observation method; taxonomy old Calomicrus/Exosoma vs current Taphinellina unresolved; no transfer or current postimage."
+    },
+    {
+      "id": "hostplant-006813",
+      "before": {
+        "record_id": "hostplant-006813",
+        "insect_id": "species-H346",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "ac96ae388b51f3568419e434abe3d9fd5e5791d95faa6c68d84db8acb59121de",
+      "reason": "Actual source explicit flower visits only; no observation method; taxonomy old Calomicrus/Exosoma vs current Taphinellina unresolved; no transfer or current postimage."
+    },
+    {
+      "id": "hostplant-006815",
+      "before": {
+        "record_id": "hostplant-006815",
+        "insect_id": "species-H347",
+        "plant_name": "ノリウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "7f05d5e3d2465e31d6188fca87d94befc31aded944a436ce7936ac669bc909cd",
+      "reason": "Actual source explicit flower visits only; no observation method; taxonomy old Calomicrus/Exosoma vs current Taphinellina unresolved; no transfer or current postimage."
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0090",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0090",
+        "insect_id": "species-H347",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "1896f321122b4aebeb1fce899e999870fa56c3f2dec243ea34678cf22e781ba1",
+      "reason": "Actual source explicit flower visits only; no observation method; taxonomy old Calomicrus/Exosoma vs current Taphinellina unresolved; no transfer or current postimage."
+    },
+    {
+      "id": "hostplant-006786",
+      "before": {
+        "record_id": "hostplant-006786",
+        "insect_id": "species-H330",
+        "plant_name": "イネ科",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "6cc0af10caa75de648feeb285f1a2c81ad52030a4a41b521d7a8ac6cc3de9ff4",
+      "reason": "Actual source wording イネ科、マメ科牧草の害虫, not unrestricted whole-family hosts; no broad rank transfer or postimage."
+    },
+    {
+      "id": "hostplant-006787",
+      "before": {
+        "record_id": "hostplant-006787",
+        "insect_id": "species-H330",
+        "plant_name": "マメ科",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "before_sha": "0a37089fcfa49d38c464cbe0f8b07911c86a203f54117a4f186709e38704758f",
+      "reason": "Actual source wording イネ科、マメ科牧草の害虫, not unrestricted whole-family hosts; no broad rank transfer or postimage."
+    },
+    {
+      "id": "hostplant-900813",
+      "before": {
+        "record_id": "hostplant-900813",
+        "insect_id": "species-H343",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "9eaaaa546b0fc02faed1a6a9746df5b637729a61403b87f8e2620e0a2e55a35b",
+      "reason": "Source explicitly white-flower visits; immature stages unknown. Historical Exosoma vs current Taphinellina taxon bridge unresolved; field method unstated, no host/visit transfer until identity."
+    },
+    {
+      "id": "hostplant-900814",
+      "before": {
+        "record_id": "hostplant-900814",
+        "insect_id": "species-H345",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "dca0f689badf84d4d8ff541106294ab78dae002983cd4ca0d0ac7d9e76e048f9",
+      "reason": "Source explicitly white-flower visits; immature stages unknown. Historical Exosoma vs current Taphinellina taxon bridge unresolved; field method unstated, no host/visit transfer until identity."
+    },
+    {
+      "id": "hostplant-900815",
+      "before": {
+        "record_id": "hostplant-900815",
+        "insect_id": "species-H347",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "02e67d3e7f5370bda0eca589cf6cf6764a8af21b3340b086f7ee7b0f51779faa",
+      "reason": "Source explicitly white-flower visits; immature stages unknown. Historical Exosoma vs current Taphinellina taxon bridge unresolved; field method unstated, no host/visit transfer until identity."
+    },
+    {
+      "id": "hostplant-host-audit-20261204-hamushi5-senninso",
+      "before": {
+        "record_id": "hostplant-host-audit-20261204-hamushi5-senninso",
+        "insect_id": "species-H345",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "0455232c3ffbf302544fc9e6eef0a2f3660d9adeac36a803b455df4946580a61",
+      "reason": "Source explicitly white-flower visits; immature stages unknown. Historical Exosoma vs current Taphinellina taxon bridge unresolved; field method unstated, no host/visit transfer until identity."
+    },
+    {
+      "id": "hostplant-host-audit-20261204-hamushi5-utsugi-group",
+      "before": {
+        "record_id": "hostplant-host-audit-20261204-hamushi5-utsugi-group",
+        "insect_id": "species-H345",
+        "plant_name": "ウツギ類",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "3421a55a045ad46a990b21d62a18f45a5bfb9f40e9b349c985315776e49f16b8",
+      "reason": "Source explicitly white-flower visits; immature stages unknown. Historical Exosoma vs current Taphinellina taxon bridge unresolved; field method unstated, no host/visit transfer until identity."
+    },
+    {
+      "id": "hostplant-900828",
+      "before": {
+        "record_id": "hostplant-900828",
+        "insect_id": "species-H254",
+        "plant_name": "アザミ",
+        "plant_family": "",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "d2adf05b2796c4bd9adaca0894bd82cc2fb55d0224cd55d6d1dce0a81f289e29",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    },
+    {
+      "id": "hostplant-900829",
+      "before": {
+        "record_id": "hostplant-900829",
+        "insect_id": "species-H254",
+        "plant_name": "フキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "ac31ea8c600adca24d207baa9c22937201b78efeeb692a4a5ba1e62669ee677f",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    },
+    {
+      "id": "hostplant-900830",
+      "before": {
+        "record_id": "hostplant-900830",
+        "insect_id": "species-H259",
+        "plant_name": "ミゾソバ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "8b02f03a2fc8417685e84d83aab3c2d2ab2b77a3713aee1c741cf3375114fac6",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    },
+    {
+      "id": "hostplant-900831",
+      "before": {
+        "record_id": "hostplant-900831",
+        "insect_id": "species-H259",
+        "plant_name": "イタドリ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "a784e38a4e87c4927ddda527d31882d88c3ab3335aac07e71a1295aa9d2082e8",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    },
+    {
+      "id": "hostplant-900832",
+      "before": {
+        "record_id": "hostplant-900832",
+        "insect_id": "species-H259",
+        "plant_name": "スイバ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "2238c4eb5dcafffca3ba1e1df11f559bc209a62bb66b59742e8a539d1daea91c",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    },
+    {
+      "id": "hostplant-900833",
+      "before": {
+        "record_id": "hostplant-900833",
+        "insect_id": "species-H259",
+        "plant_name": "ギシギシ",
+        "plant_family": "タデ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "f0d3edd40d1d98c1c26c66d26dccdf571027cc5e89c067e5eb5384abd2b1a568",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    },
+    {
+      "id": "hostplant-900834",
+      "before": {
+        "record_id": "hostplant-900834",
+        "insect_id": "species-H259",
+        "plant_name": "オランダイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "幼虫・蛹・卵",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "before_sha": "dc725ab060006949df5589c226a8a1178d621b090393a4699d0d5c644736ff73",
+      "reason": "Source field method and per-plant mixed egg/pupa/larva unsupported. Current G.dahlii vicina rank or G.grisescens identity uncertain per original; no postimage until primary bridge."
+    }
+  ],
+  "evidence": {
+    "atlas_D_H303_HHB_H2_exact_candidates_1d7d880.json": "Root and Family actual HHB p54 raster bd42b357a80dac04d42df011fb6c9e7605c640d2779d083e49c9ba6bdb56ed15, species-level Aulacophora nigripennis generic cucurbit pest; adults gather on cucurbit leaves and white flowers (not identified as cucurbit flower). General larvae penetrate/eat roots or fallen fruits. Keep root/larva as species-wide general literature association only in 007334, other row general host with no adult feeding part/stage retained; notes distinguish. Root may prefer clearing root/stage too if strict scope narrower, avoid duplicate generic row.",
+    "atlas_D_H303_Takizawa2011_H3N1_exact_candidate_1d7d880.json": "Takizawa2011 神奈川虫報173 p37 actual original PDF SHA0b37f0edf8b4d5c927121a2cd9725b47221a7efeff3c051acc1a41443a43d7f7, D detailed raster SHA2785b7a0278f428aa3f2a0621c464a1bdc660ff4a44321daf7daa6f0e88f5c60 / B full SHA90fed9306dbf7e06d24b80fa8f350641fde862b75b78592d6b1a20b245e6c8d7, exact official society Google Drive https://drive.google.com/file/d/1spCNwXgiP5OYw-GBRZvVRWC-NCNGESOY/view. Actual literal food plant カラスウリ類、ウリ科の栽培種; 食葉食花性 general; adult presence on フジ/エノキ/ナデシコ only. N59 existing exact general larval biology unchanged. No individual direct wild feeding or life stage explicit in food plant sentence. No cross-taxon transfer.",
+    "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json": "Root/B/D actual Takizawa2011 pp36–37 PDF SHA0b37f0edf8b4d5c927121a2cd9725b47221a7efeff3c051acc1a41443a43d7f7. D p36 raster5a0d353da5deb6415d0d9f98c0b8e2158ba52be0d261c701aac836d8ae78e29d, p37 upper crop1c098517cee37fae2d21b6404a68a215703fad04a1bf490f1bcd4f392b1283aa. Actual p36 explicitly フタイロウリヒゲナガハムシ Aulacophora bicolor (Weber) same current taxon scientific; no added JP alias. H298 named eleven leaf-damage list, H299 cultivated/wild Cucurbitaceae leaf and flower, H300 broad カラスウリ類 + cultivated Cucurbitaceae leaf/flower, H301 mainly cultivated Cucurbitaceae leaf/flower, H302 broad カラスウリ類 leaf/flower, separate juvenile history citation. No field method, no individual-stage assertion. Existing blank family retained if source row blank rather than unrelated normalization.",
+    "atlas_D_Imai2014_H157_nonfeeding_exact_candidate_1d7d880.json": "Imai & Kajimura 2014 conference abstract P1-235 original printed p141/PDF79 official alternative https://testsite.forestry.jp/content/images/2023/08/125abstract.pdf#page=79 actual D turn752114516view0 and Prey independent actual raster c646bcce8a101973b0f6c706787d016204581b0dc15dfe90476369a2d48baa13. Exact species current SC307 サクキクイムシ. Entrance boring on treated felled trunks, not food consumption; stage not explicit. Preserve existing record ecological substrate sense as source notes, no broader host claim.",
+    "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json": "Root and Family independently actual authorized Mac HHB p54–63 five raster SHA matched: p54–55 bd42b357a80dac04d42df011fb6c9e7605c640d2779d083e49c9ba6bdb56ed15; p56–57 d6a68c7747e7be93adc9f678608c51800bf5fd8b8c9b83ab0c2a121fda65c2ac; p58–59 b6c13e2448587ce3fea41efba63eb7e2d3e21f0fe9bf20e9e777bc11e7005aff; p60–61 183fc1b5f106c20441287a0d55a49acf1b386c008415bbc2df083ee19c873b25; p62–63 e3f4a50e105c070a8c1cf422289e98cda14d07840d010bfc16e8978c429dadb4. Exact source-specific 37 role corrections only. H285 adult feeding caption leaves retained; all other generic food no direct method/plant part/stage. H341 adult walking on vine not consumption; H318 adult underside photo not feeding, larvae roots species-level generic only. Six floral field-method/identity HOLDS and two pasture scope HOLDS with no postimages. H342/H307/H899 structural separate, no transfer. Existing N timing unchanged.",
+    "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json": "Root and B independently actual Takizawa2011 pp38–41 same PDF SHA0b37f0edf8b4d5c927121a2cd9725b47221a7efeff3c051acc1a41443a43d7f7. B raw per-page p38 SHA3b21b3b6..., p39 e3b0d44a..., p40 1042b060..., p41 f407decba...; source literal evidence and all exact row preimages in R49/R50/R51 ledgers. 14 straightforward literature role corrections, 12 HOLDS no postimage due taxonomy plus method/feeding overclaim. H807 leaf larva only, eggs existing N061. H810 no source plant part/stage, congeneric subterranean juvenile citation not target. H318 nine general leaf foods, no plant-specific root larva. H825–827 three leaf food plants, pupa underground not feeding. N061–069 unchanged, N068/069 source exact literal but unresolved identity separately."
+  },
+  "guards": {
+    "atlas_D_H303_HHB_H2_exact_candidates_1d7d880.json": "Prior strict old both revoked; N000359 4–10 months remains exact. No plant rank inference or taxon transfer. Root approval before staging, no count until exact current postimage.",
+    "atlas_D_H303_Takizawa2011_H3N1_exact_candidate_1d7d880.json": "Proposed broader カラスウリ類 route must verify existing canonical and synthetic profile policy, no species inference. Stage left blank in both general literature H because adult assertion only applies to mere presence on other plants. Archive false エノキ H, optional N adult presence only after no-existing exact duplicate/route proof. All three current strict pending root independent visual/revocation. No count until exact published.",
+    "atlas_D_Takizawa2011_adjacent16_exact_candidates_1d7d880.json": "16 old strict revoked; root approved narrow source-based general role and broad literal rank. Verify newly used カラスウリ類 route policy and current anti-join before staging; no profile inference. Preserve all IDs and source notes, N056–058 unchanged; no strict until published postimages.",
+    "atlas_D_Imai2014_H157_nonfeeding_exact_candidate_1d7d880.json": "Current site getPlantRecordRole classifies exact observation_type 摂食未確認 as collection, explicit Japanese/English disclaimer feeding unconfirmed in plantCollectionPresentation.js, excluded host data in scripts/lib/plantUsage.mjs and speciesStructuredData. Generic 野外 role would wrongly remain food host. Root independent original confirmed; require deployment semantic browser assertion insect and reverse collection-only before strict count; otherwise archive to N.",
+    "atlas_D_HHB_p55_63_37_exact_candidates_1d7d880.json": "Current exact preimages checked, root approved. After images only candidates; stage in safe batches with notes canonical formatting; no strict count until exact merged/public. Holds never mutated without independent identity/method evidence.",
+    "atlas_D_Takizawa2011_p38_41_14_exact_candidates_1d7d880.json": "Root approved revocation old current strict 26 H. No correction or transfer on 12 taxon/visit HOLDS. All 14 exact postimages only staging candidates, canonical notes may need formatting validation, no count until actual merged/public."
+  }
+}

@@ -1,3 +1,4 @@
+import {projectTakizawaPriorRows} from './helpers/twentieth-takizawa-successor.mjs';
 import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -17,7 +18,7 @@ const load=(name)=>{
 };
 const bytes=fs.readFileSync(new URL('../data/source_audits/dec23-standalone-nomenclature-stage-2026-12-23.json',import.meta.url));
 const ledger=JSON.parse(bytes);
-const insects=load('insects.csv'),hosts=load('hostplants.csv'),notes=load('general_notes.csv');
+const insects=load('insects.csv'),hosts=projectTakizawaPriorRows(load('hostplants.csv'),'hostplants'),notes=projectTakizawaPriorRows(load('general_notes.csv'),'general_notes');
 const byInsect=new Map(insects.map(r=>[r.insect_id,r])),byHost=new Map(hosts.map(r=>[r.record_id,r]));
 const exact=(row,expected)=>assert.deepEqual(row,expected);
 function validate(rows,changes,key) {
