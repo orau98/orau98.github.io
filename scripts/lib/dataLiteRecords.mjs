@@ -79,7 +79,16 @@ export const toDetailRecord = (i) => ({
   _detail: true,
 });
 
-export const toCatalogRecord = (i) => ({
+// A plant page must render non-feeding labels and citations identically when
+// the full static record is replaced by the lightweight catalog. Do not copy
+// general notes or host details into the catalog.
+const compactCollectionRecords = (i) => (i.hostPlantsDetailed || [])
+  .filter(record => getPlantRecordRole(record) === 'collection')
+  .map(({ name, observationType, reference }) => ({ name, observationType, reference }));
+
+export const toCatalogRecord = (i) => {
+  const collectionRecords = compactCollectionRecords(i);
+  return {
   id: i.id,
   name: i.name,
   routeName: i.routeName || '',
@@ -98,10 +107,12 @@ export const toCatalogRecord = (i) => ({
       .map((record) => record.displayName || record.name || '')
       .filter(Boolean),
   )),
+  ...(collectionRecords.length ? { collectionRecords } : {}),
   notes: i.notes || '',
   emergenceTime: getInsectSeasonText(i),
   _detail: false,
-});
+  };
+};
 
 // 詳細ページ用: 1種ずつの完全データを小さなバケットに分けて置く。
 // 詳細ページは分類まるごと（蛾は9MB）ではなく、その種が入ったバケット1つだけを読む。

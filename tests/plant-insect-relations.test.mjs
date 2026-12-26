@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { normalizePlantKey } from '../src/utils/plantNameUtils.js';
+import { toCatalogRecord } from '../scripts/lib/dataLiteRecords.mjs';
 import { classifyPlantInsects, collectPlantRelationMembers, countInsectsInBoth } from '../src/utils/plantInsectRelations.js';
 
 const ROLES = { hasHost: '食草', hasFlowerVisit: '訪花', hasDeadLeaves: '枯れ葉', hasCollection: '採集' };
@@ -62,4 +63,38 @@ test('食草と訪花の両方に載る昆虫は、IDで重複を除いて数え
   const [a, b, c] = [{ id: 'a', name: '同名' }, { id: 'b', name: '同名' }, { japaneseName: 'IDなし' }];
   assert.equal(countInsectsInBoth([a, a, b, c], [a, c, {}]), 2);
   assert.equal(countInsectsInBoth([a, {}], [b, {}]), 0);
+});
+
+
+test('catalog preserves per-plant non-feeding labels/citations without losing other roles', () => {
+  const full = { id: 'a', name: '採集も摂食も', hostPlants: ['クヌギ'], hostPlantsDetailed: [
+    { name: 'クヌギ', observationType: '摂食未確認', reference: '出典A; 出典B', notes: 'not in catalog' },
+    { name: 'クヌギ', observationType: '野外（国内）', plantPart: '葉', reference: '食草文献' },
+    { name: 'コナラ', observationType: '採集植物', reference: '別植物出典' },
+  ] };
+  const catalog = toCatalogRecord(full);
+  assert(!Object.hasOwn(catalog, 'hostPlantsDetailed'));
+  assert.deepEqual(catalog.collectionRecords, [
+    { name: 'クヌギ', observationType: '摂食未確認', reference: '出典A; 出典B' },
+    { name: 'コナラ', observationType: '採集植物', reference: '別植物出典' },
+  ]);
+  const options = { hostPlants: { クヌギ: [full.name] }, collectionInsects: [full.name] };
+  const [staticRecord] = classify([full], options);
+  const [interactiveRecord] = classify([catalog], options);
+  assert.deepEqual(readRoles([interactiveRecord]), readRoles([staticRecord]));
+  assert.deepEqual(interactiveRecord.collectionReferences, staticRecord.collectionReferences);
+  assert.deepEqual(interactiveRecord.collectionObservationTypes, staticRecord.collectionObservationTypes);
+  assert.deepEqual(interactiveRecord.collectionReferences, ['出典A', '出典B']);
+  assert.deepEqual(interactiveRecord.collectionObservationTypes, ['摂食未確認']);
+});
+
+test('a catalog collection record is not a feeding claim or assigned to a homonym', () => {
+  const full = { id: 'a', name: '同名', hostPlants: [], hostPlantsDetailed: [
+    { name: 'クヌギ', observationType: '産卵植物', reference: '原著' },
+  ] };
+  const other = { id: 'b', name: '同名', hostPlants: [] };
+  const records = classify([toCatalogRecord(full), toCatalogRecord(other)], { collectionInsects: ['同名'] });
+  assert.deepEqual(records.map(r => [r.id, r.hasCollection, r.hasHost]), [['a', true, false]]);
+  assert.deepEqual(records[0].collectionReferences, ['原著']);
+  assert(!Object.hasOwn(toCatalogRecord(other), 'collectionRecords'));
 });
