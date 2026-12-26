@@ -1,4 +1,5 @@
 import {projectPlantSpecimenRead} from './helpers/plantNonblank97History.mjs';
+import {projectRole15PriorRaw} from '../scripts/lib/role15History.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -19,8 +20,10 @@ const audit=readLaterSourceAudit();
 test('29 exact additions append only, preserve all existing raw rows and public mirrors',()=>{
  let count=0;
  for(const [table,f] of Object.entries(audit.tables)){
-  const raw=projectPlantSpecimenRead('normalized_data/'+table+'.csv',read('normalized_data/'+table+'.csv'));
-  if(table!=='plant_profiles')assert.deepEqual(raw,read('public/'+table+'.csv'));
+  const latest=read('normalized_data/'+table+'.csv');
+  if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));
+  const priorPlant=projectPlantSpecimenRead('normalized_data/'+table+'.csv',latest);
+  const raw=projectRole15PriorRaw(priorPlant,table,{strict:true});
   assert.equal(sha(raw),f.after_sha256);
   const prior=projectLaterPriorRaw(raw,table,{strict:true});
   assert.equal(sha(prior),f.before_sha256);

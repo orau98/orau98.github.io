@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { readRole15Audit } from './lib/role15History.mjs';
 import { readAdultEcologyAudit } from './lib/adultEcologyHistory.mjs';
 import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
@@ -212,6 +213,19 @@ function readDownstreamCanonicalRows(actionGroups) {
     if (!equal(preceding, before) || !after || after.record_id !== id) throw new Error(`${id}: exact twenty-first successor does not match handbook migration`);
     downstreamAfterByRecord.set(id, after);
   }
+  // One exact 2026-12-27 source-role correction overlaps the historical
+  // handbook actions. Recognize its reviewed successor without restoring it.
+  const role15 = readRole15Audit(ROOT).rows.filter(({ id }) => hostActions.has(id));
+  if (!equal(role15.map(({ id }) => id), ['hostplant-hhb-audit-20260712-0090'])) {
+    throw new Error('Exact role15 handbook successor overlap mismatch');
+  }
+  for (const { id, before, after } of role15) {
+    const preceding = downstreamAfterByRecord.get(id) ?? hostActions.get(id);
+    if (!equal(preceding, before) || !after || after.record_id !== id) {
+      throw new Error(id + ': exact role15 successor does not match handbook migration');
+    }
+    downstreamAfterByRecord.set(id, after);
+  }
   return downstreamAfterByRecord;
 }
 
@@ -408,7 +422,8 @@ if (!pending.length) {
     changed: 0,
     ...(hasDownstreamRows ? {
       downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH, TWENTIETH_SUCCESSOR_PATH, TWENTY_FIRST_SUCCESSOR_PATH,
-        ...(retired.size ? [path.join(ROOT, 'data/source_audits/adult-ecology-2026-12-26.json')] : [])]
+        ...(retired.size ? [path.join(ROOT, 'data/source_audits/adult-ecology-2026-12-26.json')] : []),
+        path.join(ROOT, 'data/source_audits/twenty-eighth-role-corrections-2026-12-27.json')]
         .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),

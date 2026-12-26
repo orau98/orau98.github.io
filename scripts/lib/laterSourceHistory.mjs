@@ -1,3 +1,4 @@
+import {projectRole15PriorRows,projectRole15PriorRaw} from './role15History.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,6 +17,7 @@ export function readLaterSourceAudit(root = defaultRoot) {
 // The only reversible postimages are this exact approved additive cohort.
 // Historical projection is read-only; no projected data are used for publication.
 export function projectLaterPriorRows(input,table,{root=defaultRoot,strict=false}={}) {
+  input=projectRole15PriorRows(input,table,{root,strict:false});
   const f=readLaterSourceAudit(root).tables[table];
   if(!f?.rows.length)return input;
   const byId=new Map(input.map(r=>[r[f.id_key],r]));
@@ -33,6 +35,7 @@ export function projectLaterPriorRows(input,table,{root=defaultRoot,strict=false
   return prior;
 }
 export function projectLaterPriorRaw(input,table,{root=defaultRoot,strict=false}={}) {
+  input=projectRole15PriorRaw(input,table,{root,strict:false});
   const f=readLaterSourceAudit(root).tables[table];
   if(!f?.rows.length)return input;
   const hash=sha(input);

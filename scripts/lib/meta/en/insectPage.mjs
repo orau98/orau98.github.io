@@ -1,3 +1,4 @@
+import { hasFlowerVisitWithoutAdultStage } from '../../../../src/utils/flowerVisitPlants.js';
 // 英語の種ページ（/en/meta/{種別}/{学名}.html）。
 import { hasReclassifiedNonPlantEvidence } from '../../../../src/utils/hostResource.js';
 import { getInsectSeasonText } from '../../../../src/utils/insectDetailNotes.js';
@@ -87,6 +88,7 @@ export function buildEnglishInsectPage({
   const imageUrl = resolveInsectImageUrl(insect);
   const photoAlt = `${primaryName} photograph`;
   const plantUsage = getPlantUsage(insect, (value) => normalizePlantNameLite(cleanString(value)));
+  const unknownFlowerStage = hasFlowerVisitWithoutAdultStage(insect.hostPlantsDetailed);
   const hostPlantsArray = plantUsage.hostPlants;
   const substrateLabels = getSubstrateLabels(insect, 'en');
   const flowerPlantItems = buildPlantListItems(plantUsage.flowerPlants, plantRecords, plantDetails, aliasToCanonical);
@@ -111,7 +113,7 @@ export function buildEnglishInsectPage({
   const description = [
     japaneseReference,
     `${primaryName} is listed here as a ${section.singularLabel.toLowerCase()} from Japan.`,
-    flowerPlantItems.length > 0 ? `Adult flower visits: ${flowerPlantItems.length} plant entries, counted separately from host records.` : '',
+    flowerPlantItems.length > 0 ? `${unknownFlowerStage ? 'Flower visits' : 'Adult flower visits'}: ${flowerPlantItems.length} plant entries, counted separately from host records.` : '',
     hostPlantItems.length > 0
       ? `Recorded host plants: ${hostPlantItems
           .slice(0, 3)
@@ -250,7 +252,7 @@ ${renderSiteHeader({ linkHref: japaneseNavigationPath, linkLabel: 'Japanese page
 
       <section class="host-plants">
         <h3>Recorded host plants</h3>
-        <p>Life stage and plant part are not inferred when absent from the source. Adult flower visits are listed separately.</p>
+        <p>Life stage and plant part are not inferred when absent from the source. ${unknownFlowerStage ? 'Flower visits' : 'Adult flower visits'} are listed separately.</p>
         ${hostPlantItems.length > 0 ? `
         <ul>
           ${hostPlantItems.map((item) => `<li>
@@ -264,7 +266,7 @@ ${renderSiteHeader({ linkHref: japaneseNavigationPath, linkLabel: 'Japanese page
 
       ${flowerPlantItems.length > 0 ? `
       <section class="flower-visits">
-        <h3>Adult flower visits (${flowerPlantItems.length} plant entries)</h3>
+        <h3>${unknownFlowerStage ? 'Flower visits' : 'Adult flower visits'} (${flowerPlantItems.length} plant entries)</h3>
         <p>These records do not establish larval host use.</p>
         <ul>${flowerPlantItems.map((item) => `<li>${item.href ? `<a href="${escapeHtml(item.href)}">${escapeHtml(item.primaryName)}</a>` : escapeHtml(item.primaryName)}${item.japaneseReference ? ` <span class="meta-note">${escapeHtml(item.japaneseReference)}</span>` : ''}</li>`).join('')}</ul>
       </section>` : ''}

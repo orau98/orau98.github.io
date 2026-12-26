@@ -2,7 +2,7 @@ import { useId, useMemo, useState } from 'react';
 import { RecordPlantLink, RecordRow, RecordToggle } from './ui/RecordRow';
 import { SourceReferenceList } from './ui/SourceCitation';
 import { getPrimaryEnglishName } from '../utils/englishNaming';
-import { isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
+import { hasFlowerVisitWithoutAdultStage, isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
 import {
   formatPlantCount,
   getLifeStageLabel,
@@ -115,8 +115,9 @@ const PlantUseList = ({ groups, kind = 'host', locale = 'ja', plantDetails = {},
   const style = kind === 'flower' ? FLOWER_STYLE : HOST_STYLE;
   const isCollection = kind === 'collection';
   const collectionText = getCollectionPresentation(locale, isCollection ? groups.flatMap(group => group.records) : []);
+  const unknownFlowerStage = kind === 'flower' && hasFlowerVisitWithoutAdultStage(groups.flatMap(group => group.records));
   const title = isCollection ? collectionText.insectHeading : kind === 'flower'
-    ? (isEnglish ? 'Adult flower visits' : '成虫の訪花')
+    ? (unknownFlowerStage ? (isEnglish ? 'Flower visits' : '訪花記録') : (isEnglish ? 'Adult flower visits' : '成虫の訪花'))
     : (isEnglish ? 'Host plants' : '食草・食樹');
 
   const summary = useMemo(() => buildPlantUseSummary(groups, {

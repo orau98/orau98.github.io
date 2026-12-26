@@ -39,10 +39,11 @@ export function describePlantRelations({ plantName, relatedInsects, plantDetail 
   const plantUseInsects = relatedInsects.filter((insect) => relationById.get(insect.id).isUse);
   const hasCollection = collectionEntries.length > 0;
   const collectionCopy = getCollectionPresentation('ja', collectionEntries.flatMap(entry => entry.records));
-  const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `成虫の訪花記録${flowerInsects.length}種`,
+  const unknownFlowerStage = flowerInsects.some(insect => relationById.get(insect.id).unknownFlowerStage);
+  const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `${unknownFlowerStage ? '訪花' : '成虫の訪花'}記録${flowerInsects.length}種`,
     deadLeafInsects.length ? `枯れ葉の利用記録${deadLeafInsects.length}種` : '',
     hasCollection ? `${collectionCopy.summaryLabel || '採集記録'}${collectionEntries.length}種` : ''].filter(Boolean).join('、');
-  const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? '成虫の訪花' : '', usageById.get(insect.id).deadLeaf ? '枯れ葉を利用' : ''].filter(Boolean).join(' / ');
+  const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? (relationById.get(insect.id).unknownFlowerStage ? '訪花' : '成虫の訪花') : '', usageById.get(insect.id).deadLeaf ? '枯れ葉を利用' : ''].filter(Boolean).join(' / ');
   return {
     collectionEntries,
     hasCollection,
@@ -51,6 +52,7 @@ export function describePlantRelations({ plantName, relatedInsects, plantDetail 
     plantUseInsects,
     relationLabel,
     relationSummary,
+    ...(unknownFlowerStage ? { unknownFlowerStage: true } : {}),
     usageById,
   };
 }
