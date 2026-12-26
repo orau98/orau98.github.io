@@ -4,15 +4,16 @@ import fs from 'node:fs';
 import Papa from 'papaparse';
 import {buildInsectDetailNotes,getInsectSeasonMonths} from '../src/utils/insectDetailNotes.js';
 import {getSourceLink} from '../src/utils/sourceLinks.js';
+import {readN12Audit} from '../scripts/lib/n12History.mjs';
 import {readNH29Audit} from '../scripts/lib/nh29History.mjs';
 import {readLaterSourceAudit} from '../scripts/lib/laterSourceHistory.mjs';
 const read = p => fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const raw = Papa.parse(read('normalized_data/general_notes.csv'),{header:true,skipEmptyLines:true});
 assert.deepEqual(raw.errors,[]);
 const distribution = raw.data.filter(r=>r.note_type==='分布');
-const successor=readNH29Audit();
+const successor=readNH29Audit(), latest=readN12Audit();
 const laterSources = new Map(readLaterSourceAudit().sourceResolution.results.map(r=>[r.id,r]));
-for(const r of successor.sourceResolution.results){
+for(const r of [...successor.sourceResolution.results,...latest.sourceResolution.results]){
  assert.ok(!laterSources.has(r.id),r.id);
  laterSources.set(r.id,{...r,loc:r.locator,exact:true});
 }
@@ -21,7 +22,7 @@ function assertSourceLink(citation,source,id){
  if(current===source.href)return;
  // The exact approved successor may strengthen a historical non-exact URL
  // only when the old article URL stays unchanged and the new locator is sealed.
- const patch=successor.bibliography.patches.find(x=>x.key===source.key);
+ const patch=[...successor.bibliography.patches,...latest.bibliography.patches].find(x=>x.key===source.key);
  assert.ok(patch && source.exact===false && source.href===patch.before_entry.url,id);
  assert.equal(patch.before_entry.pageLinks?.[source.loc],undefined,id);
  assert.equal(citation,patch.key+' '+source.loc,id);
