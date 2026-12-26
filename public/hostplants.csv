@@ -22122,16 +22122,16 @@ host-journal-minoga-0339-01,species-0339,ナラガシワ,ブナ科,飼育（国�
 host-journal-minoga-0339-02,species-0339,アベマキ,ブナ科,飼育（国内）,葉,幼虫,miyake-2021-acanthopsyche-rearing pp. 23–24,岡山県で採集したミノから得た幼虫が、飼育下でアベマキの葉をよく食べた
 host-journal-sanbe-20304-01,species-20304,カノコソウ,スイカズラ科,文献,,幼虫,nakazono-hoshikawa-2003-melitaea p. 3,島根県の三瓶山で2002年4月にカノコソウが食草として記録された
 host-journal-sanbe-20304-02,species-20304,オカトラノオ,サクラソウ科,訪花,花,成虫,nakazono-hoshikawa-2003-melitaea p. 3,島根県の三瓶山で成虫がオカトラノオを頻繁に訪れて吸蜜した
-host-journal-sanin-20276-01,species-20276,フジ,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊の調査で、第1世代がフジで育ち、5月中旬～6月上旬に羽化した
+host-journal-sanin-20276-01,species-20276,フジ,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊の第1世代はフジを食草とし、5月中旬～6月上旬に羽化した
 host-journal-sanin-20276-02,species-20276,イタドリ,タデ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第2世代の幼虫がイタドリを食べ、7月上中旬に成虫となった / 第3・第4世代も利用した
-host-journal-sanin-20276-03,species-20276,クズ,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第3世代と、越冬する第4世代がクズを利用した
-host-journal-sanin-20276-04,species-20276,ハギ類,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第3世代と、越冬する第4世代がハギを利用した / ハギの種は記載されていない
+host-journal-sanin-20276-03,species-20276,クズ,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第3世代と越冬世代（第4世代）がクズを食草として利用した
+host-journal-sanin-20276-04,species-20276,ハギ類,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第3世代と越冬世代（第4世代）がハギを食草として利用した / ハギの種は記載されていない
 host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった
 host-journal-sanin-20278-02,species-20278,トチノキ,ムクロジ科,飼育（国内）,花,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,トチノキの花を幼虫に与え、18、21、24、27℃で発育を調べた / 27℃でも高温障害は観察されなかった
 host-journal-hoshimi-20344-01,species-20344,イブキシモツケ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,島根県出雲市の立久恵峡周辺などでイブキシモツケが食樹として報告された
-host-journal-hoshimi-20344-02,species-20344,イワガサ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島で、イワガサを利用して発生することが報告された
-host-journal-hoshimi-20344-03,species-20344,コデマリ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島で、植栽されたコデマリでの発生が報告された
-host-journal-hoshimi-20344-04,species-20344,ユキヤナギ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島で、植栽されたユキヤナギでの発生が報告された
+host-journal-hoshimi-20344-02,species-20344,イワガサ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、イワガサを利用して発生した記録がある
+host-journal-hoshimi-20344-03,species-20344,コデマリ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、植栽されたコデマリで発生した記録がある
+host-journal-hoshimi-20344-04,species-20344,ユキヤナギ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、植栽されたユキヤナギで発生した記録がある
 host-journal-hoshimi-20344-05,species-20344,ユキヤナギ,バラ科,飼育（国内）,,幼虫,ito-2006-neptis-pryeri p. 5,年1化とされる産地の個体でも、幼虫にユキヤナギを与えて室内で飼育すると第2化の成虫が羽化した
 host-journal-kasuga-H078-01,species-H078,ノキシノブ,ウラボシ科,飼育（国内）,,成虫,suzuki-et-al-2008-schenklingia p. 24,2008年1月、ヒメノキシノブから得た越冬個体に実験室でノキシノブを与え、摂食を確認した
 host-journal-kasuga-H078-02,species-H078,マメヅタ,ウラボシ科,飼育（国内）,,成虫,suzuki-et-al-2008-schenklingia p. 24,2008年1月、ヒメノキシノブから得た越冬個体に実験室でマメヅタを与え、摂食を確認した

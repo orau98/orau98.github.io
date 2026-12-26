@@ -1806,9 +1806,9 @@
       "before_count": 21909,
       "after_count": 22140,
       "before_sha256": "2d5e682701dd75c3892815bac1eb0bf72eba5a2da07bf89af17e25ccb2235c28",
-      "after_sha256": "a5c05779c3c7b3e0c3826ef8fd0d307e321314a9aa4c81bde413e9eab1b360a6",
+      "after_sha256": "6e83812a7d06c12399ca129b4cc8a4eb40ce3c1be2ab7b8e6ad0fda523c112f7",
       "before_rows_sha256": "6f70afef9098e0de1f0606ba99d779aebd9a73379924e8f7bbb200ecbaac6ccc",
-      "after_rows_sha256": "8d8585cabefb24818cf6595fe32069463f3d2931bfefc7cd8cb29562f63a790a",
+      "after_rows_sha256": "da6a5e2c76deb50a9d54a45009acc18d796211799eeccd68037f5c80ead1cbe0",
       "rows": [
         {
           "id": "host-journal-taga-4480-01",
@@ -7671,7 +7671,7 @@
           ],
           "verified_on": "2026-12-27",
           "decision": "include",
-          "approved_text": "松江市近郊の調査で、第1世代がフジで育ち、5月中旬～6月上旬に羽化した",
+          "approved_text": "松江市近郊の第1世代はフジを食草とし、5月中旬～6月上旬に羽化した",
           "reason": "本文ではフジを与えた比較飼育は実施していない。花蕾などの部位は補わない。",
           "before": null,
           "after": {
@@ -7683,7 +7683,7 @@
             "plant_part": "",
             "life_stage": "幼虫",
             "reference": "hoshikawa-yoneyama-2006-celastrina p. 6",
-            "notes": "松江市近郊の調査で、第1世代がフジで育ち、5月中旬～6月上旬に羽化した"
+            "notes": "松江市近郊の第1世代はフジを食草とし、5月中旬～6月上旬に羽化した"
           }
         },
         {
@@ -7725,7 +7725,7 @@
           ],
           "verified_on": "2026-12-27",
           "decision": "include",
-          "approved_text": "松江市近郊で、第3世代と、越冬する第4世代がクズを利用した",
+          "approved_text": "松江市近郊で、第3世代と越冬世代（第4世代）がクズを食草として利用した",
           "reason": "利用した世代のみ。越冬した発育段階を補わない。",
           "before": null,
           "after": {
@@ -7737,7 +7737,7 @@
             "plant_part": "",
             "life_stage": "幼虫",
             "reference": "hoshikawa-yoneyama-2006-celastrina p. 6",
-            "notes": "松江市近郊で、第3世代と、越冬する第4世代がクズを利用した"
+            "notes": "松江市近郊で、第3世代と越冬世代（第4世代）がクズを食草として利用した"
           }
         },
         {
@@ -7752,7 +7752,7 @@
           ],
           "verified_on": "2026-12-27",
           "decision": "include",
-          "approved_text": "松江市近郊で、第3世代と、越冬する第4世代がハギを利用した / ハギの種は記載されていない",
+          "approved_text": "松江市近郊で、第3世代と越冬世代（第4世代）がハギを食草として利用した / ハギの種は記載されていない",
           "reason": "原報の「ハギ」はサイトの同種の既存名ハギ類に対応。ヤマハギなどに限定しない。",
           "before": null,
           "after": {
@@ -7764,7 +7764,7 @@
             "plant_part": "",
             "life_stage": "幼虫",
             "reference": "hoshikawa-yoneyama-2006-celastrina p. 6",
-            "notes": "松江市近郊で、第3世代と、越冬する第4世代がハギを利用した / ハギの種は記載されていない"
+            "notes": "松江市近郊で、第3世代と越冬世代（第4世代）がハギを食草として利用した / ハギの種は記載されていない"
           }
         },
         {
@@ -7860,7 +7860,7 @@
           ],
           "verified_on": "2026-12-27",
           "decision": "include",
-          "approved_text": "山口県の屋代島で、イワガサを利用して発生することが報告された",
+          "approved_text": "山口県の屋代島では、イワガサを利用して発生した記録がある",
           "reason": "5頁の屋代島の記述。隠岐の個体群とは別に扱う。",
           "before": null,
           "after": {
@@ -7872,7 +7872,7 @@
             "plant_part": "",
             "life_stage": "幼虫",
             "reference": "ito-2006-neptis-pryeri p. 5",
-            "notes": "山口県の屋代島で、イワガサを利用して発生することが報告された"
+            "notes": "山口県の屋代島では、イワガサを利用して発生した記録がある"
           }
         },
         {
@@ -7887,7 +7887,7 @@
           ],
           "verified_on": "2026-12-27",
           "decision": "include",
-          "approved_text": "山口県の屋代島で、植栽されたコデマリでの発生が報告された",
+          "approved_text": "山口県の屋代島では、植栽されたコデマリで発生した記録がある",
           "reason": "5頁の屋代島の記述。植栽であるとの限定を保持。",
           "before": null,
           "after": {
@@ -7899,7 +7899,7 @@
             "plant_part": "",
             "life_stage": "幼虫",
             "reference": "ito-2006-neptis-pryeri p. 5",
-            "notes": "山口県の屋代島で、植栽されたコデマリでの発生が報告された"
+            "notes": "山口県の屋代島では、植栽されたコデマリで発生した記録がある"
           }
         },
         {
@@ -7914,7 +7914,7 @@
           ],
           "verified_on": "2026-12-27",
           "decision": "include",
-          "approved_text": "山口県の屋代島で、植栽されたユキヤナギでの発生が報告された",
+          "approved_text": "山口県の屋代島では、植栽されたユキヤナギで発生した記録がある",
           "reason": "5頁の野外の記載。江の川や錦川での自生かどうかの推測は含めない。",
           "before": null,
           "after": {
@@ -7926,7 +7926,7 @@
             "plant_part": "",
             "life_stage": "幼虫",
             "reference": "ito-2006-neptis-pryeri p. 5",
-            "notes": "山口県の屋代島で、植栽されたユキヤナギでの発生が報告された"
+            "notes": "山口県の屋代島では、植栽されたユキヤナギで発生した記録がある"
           }
         },
         {

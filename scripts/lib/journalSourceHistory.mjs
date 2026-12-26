@@ -10,7 +10,7 @@ const rowDigest = rows => sha(JSON.stringify(rows.map(row =>
   Object.fromEntries(Object.keys(row).sort().map(k => [k, row[k]])))));
 const rootDir = fileURLToPath(new URL('../../', import.meta.url));
 const auditPath = 'data/source_audits/journal-source-additions-2026-12-27.json';
-const expected = '26ec548e23ea861e390779b216cd6d1dde0a182f248d50fa30bbedca818b3c91';
+const expected = '654cd52f4f2adfc7edac06c63d4bee1a5c682672494c4903a2d6cec065a4b394';
 
 export function readJournalAudit(root = rootDir) {
   const bytes = fs.readFileSync(path.join(root, auditPath));

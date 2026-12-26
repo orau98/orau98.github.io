@@ -16,7 +16,7 @@ import { buildInsectDetailNotes, getInsectSeasonMonths } from '../src/utils/inse
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
 import { getFoodWebPlantRole } from '../src/utils/foodWebRelations.js';
-import { getHostPlantNoteCleanup } from '../src/utils/publicHostPlantNotes.js';
+import { getHostPlantNoteCleanup, getPublicHostPlantEvidenceNotes } from '../src/utils/publicHostPlantNotes.js';
 
 const read = f => fs.readFileSync(new URL('../' + f, import.meta.url));
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -142,6 +142,8 @@ test('all journal records have exact source pages and the correct feeding, flowe
       assert.equal(row.notes, r.approved_text);
       assert.equal(getHostPlantNoteCleanup(row.notes).note, row.notes);
       const normalized = normalizeHostRecord(row);
+      assert.deepEqual(getPublicHostPlantEvidenceNotes([normalized]),
+        r.approved_text.split(' / '), 'Missing evidence in expanded plant source: ' + r.id);
       const role = r.id === 'host-journal-sanbe-20304-02' ? 'flower' : 'host';
       assert.equal(getPlantRecordRole(normalized), role, r.id);
       assert.equal(getFoodWebPlantRole(normalized), role, r.id);
