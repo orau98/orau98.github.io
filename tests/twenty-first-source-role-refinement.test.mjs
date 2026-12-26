@@ -1,3 +1,4 @@
+import {projectSourceAdditionsPriorRaw} from './helpers/twenty-second-source-additions-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -14,7 +15,7 @@ test('154 exact source-scoped refinements preserve all unrelated rows and taxon/
  assert.equal(sourceRoles.tables.general_notes.rows.length,10);
  let noteFormatAdjustments=0;
  for(const [table,f] of Object.entries(sourceRoles.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const current=read('normalized_data/'+table+'.csv');assert.deepEqual(current,read('public/'+table+'.csv'));const raw=projectSourceAdditionsPriorRaw(current,table,{strict:true});assert.equal(sha(raw),f.after_sha256);
   const pred=projectSourceRolesPriorRaw(raw,table,{strict:true});assert.equal(sha(pred),f.before_sha256);
   const curr=rows(raw),prev=rows(pred);assert.equal(curr.length,f.after_count);assert.equal(prev.length,f.before_count);assert.equal(prev.length,curr.length);
   assert.deepEqual(projectSourceRolesPriorRows(curr,table),prev);

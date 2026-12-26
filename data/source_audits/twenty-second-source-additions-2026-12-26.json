@@ -1,0 +1,1686 @@
+{
+  "scope": "32 exact approved source additions and two insect corrections, held two broad species routes excluded.",
+  "parent_commit": "908ff81939ee717e473fcc7d9d08922bcd50525a",
+  "parent_tree_expected": "5d6fc0d30fe0575a9303e2936940f0dcd7609956",
+  "approval_sha256": "967b31d3f8c7225eb565c640c4133e58738d9876363966e444dd3463faa3030c",
+  "tables": {
+    "insects": {
+      "before_sha256": "3246138e1cbc44ed5b72b4d05dbf7145ee1084e3a24165589cdd37a961fd30d0",
+      "after_sha256": "7695c10c1a94b96c31d2fa5c45febd5a1d5c76dee3584b0198f6c214b93bc6fb",
+      "before_count": 10085,
+      "after_count": 10085,
+      "id_key": "insect_id",
+      "rows": [
+        {
+          "table": "insects",
+          "before": {
+            "insect_id": "species-22652",
+            "family": "Cerambycidae",
+            "family_jp": "カミキリムシ科",
+            "subfamily": "Lamiinae",
+            "subfamily_jp": "フトカミキリ亜科",
+            "tribe": "Batocerini",
+            "tribe_jp": "",
+            "genus": "Apriona",
+            "subgenus": "Apriona",
+            "species": "swainsoni",
+            "subspecies": "swainsoni",
+            "author": "(Hope)",
+            "year": "1840",
+            "japanese_name": "サビイロクワカミキリ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Apriona (Apriona) swainsoni swainsoni (Hope, 1840)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "after": {
+            "insect_id": "species-22652",
+            "family": "Cerambycidae",
+            "family_jp": "カミキリムシ科",
+            "subfamily": "Lamiinae",
+            "subfamily_jp": "フトカミキリ亜科",
+            "tribe": "Batocerini",
+            "tribe_jp": "",
+            "genus": "Apriona",
+            "subgenus": "Apriona",
+            "species": "swainsoni",
+            "subspecies": "swainsoni",
+            "author": "(Hope)",
+            "year": "1840",
+            "japanese_name": "サビイロクワカミキリ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Apriona (Apriona) swainsoni swainsoni (Hope, 1840)",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。"
+          },
+          "source": "Apriona Mtow2022",
+          "strict_after": false,
+          "id": "species-22652",
+          "before_sha": "8d536ed5ab98ad100196271e06e1a979d19ea5065ab49a58a73003173e5757ff",
+          "strict_before": false,
+          "classification": "change",
+          "after_sha": "9c907d6e6b04ac868bd3605ddfca007b98ab741f0c6adbc78becbd38fc157b97",
+          "corrected_text": "species-22652,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,swainsoni,swainsoni,(Hope),1840,サビイロクワカミキリ,,,,\"Apriona (Apriona) swainsoni swainsoni (Hope, 1840)\",,,日本列島の甲虫全種目録(2026)参照。\r\n",
+          "original_line_index": 4309,
+          "original_text": "species-22652,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,swainsoni,swainsoni,(Hope),1840,サビイロクワカミキリ,,,,\"Apriona (Apriona) swainsoni swainsoni (Hope, 1840)\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+          "after_index": 4309
+        },
+        {
+          "table": "insects",
+          "before": {
+            "insect_id": "species-H303",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Alticini",
+            "tribe_jp": "ノミハムシ族",
+            "genus": "Aulacophora",
+            "subgenus": "",
+            "species": "nigripennis",
+            "subspecies": "",
+            "author": "",
+            "year": "",
+            "japanese_name": "クロウリハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Aulacophora nigripennis",
+            "synonyms": "",
+            "changes_since_standard": "日本列島の甲虫全種目録(2026)では「クロウリハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。",
+            "notes": ""
+          },
+          "after": {
+            "insect_id": "species-H303",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Luperini",
+            "tribe_jp": "",
+            "genus": "Aulacophora",
+            "subgenus": "",
+            "species": "nigripennis",
+            "subspecies": "",
+            "author": "",
+            "year": "",
+            "japanese_name": "クロウリハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Aulacophora nigripennis",
+            "synonyms": "",
+            "changes_since_standard": "日本列島の甲虫全種目録(2026)では「クロウリハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。",
+            "notes": ""
+          },
+          "source": "Gressitt Kimoto1963",
+          "strict_after": false,
+          "id": "species-H303",
+          "before_sha": "20f6ee8e1ac0545fe61a588ce6275298ff427d97ff648df0168bb28db5f70149",
+          "strict_before": false,
+          "classification": "change",
+          "after_sha": "37777cbb1a5282b7e401668217c21d9358cc307d396365cef91df3274c02ecd2",
+          "corrected_text": "species-H303,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,nigripennis,,,,クロウリハムシ,,,,Aulacophora nigripennis,,日本列島の甲虫全種目録(2026)では「クロウリハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。,\r\n",
+          "original_line_index": 9012,
+          "original_text": "species-H303,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,ノミハムシ族,Aulacophora,,nigripennis,,,,クロウリハムシ,,,,Aulacophora nigripennis,,日本列島の甲虫全種目録(2026)では「クロウリハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。,\r\n",
+          "after_index": 9012
+        }
+      ]
+    },
+    "hostplants": {
+      "before_sha256": "351f22b4e50ac7e07a9406b22bf0f983d727f145f8cd49414affc1280bf595b5",
+      "after_sha256": "c54bc4eda3ce46a839a6b0335689903e8ab2bfcebada390241ef010bf5517823",
+      "before_count": 22132,
+      "after_count": 22154,
+      "id_key": "record_id",
+      "rows": [
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-mtow2022-22652-inuenju-adult",
+            "insect_id": "species-22652",
+            "plant_name": "イヌエンジュ",
+            "plant_family": "マメ科",
+            "observation_type": "飼育",
+            "plant_part": "枝",
+            "life_stage": "成虫",
+            "reference": "mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C",
+            "notes": "福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月29日から10月13日まで枝を飼料として供与 / 8月29–30日にエンジュと同時に与えて後食を確認 / 野外での摂食記録ではない"
+          },
+          "source": "Apriona Mtow2022",
+          "strict_after": true,
+          "id": "host-mtow2022-22652-inuenju-adult",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "8d536ed5ab98ad100196271e06e1a979d19ea5065ab49a58a73003173e5757ff",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-001922",
+                "name": "Maackia amurensis",
+                "family": "マメ科",
+                "sha": "c222f72d15946f4178d94f987c1113e6665c4e91a5c811e3b1a4df51529e5f48"
+              }
+            ],
+            "existing_plant_literal_H_count": 13,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "fb85f035ca75e4677f8c0e0b3c94f91763c038204b536ac6ed250e8df46a64ca",
+          "corrected_text": "host-mtow2022-22652-inuenju-adult,species-22652,イヌエンジュ,マメ科,飼育,枝,成虫,\"mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C\",福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月29日から10月13日まで枝を飼料として供与 / 8月29–30日にエンジュと同時に与えて後食を確認 / 野外での摂食記録ではない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22133
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-mtow2022-22652-enju-adult",
+            "insect_id": "species-22652",
+            "plant_name": "エンジュ",
+            "plant_family": "マメ科",
+            "observation_type": "飼育",
+            "plant_part": "枝",
+            "life_stage": "成虫",
+            "reference": "mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C",
+            "notes": "福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月29–30日にイヌエンジュと同時に枝を与えて後食を確認 / 野外での摂食記録ではない"
+          },
+          "source": "Apriona Mtow2022",
+          "strict_after": true,
+          "id": "host-mtow2022-22652-enju-adult",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "8d536ed5ab98ad100196271e06e1a979d19ea5065ab49a58a73003173e5757ff",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-001954",
+                "name": "Styphnolobium japonicum",
+                "family": "マメ科",
+                "sha": "9b452ab7949a899d21a1d9216fb8df841e4a093cbc20e9fcbe4a70aa50c7a41f"
+              }
+            ],
+            "existing_plant_literal_H_count": 11,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "aa03c02ae4e7de39d3c11effda257c125282cfcf7f2d1e114d29f0d474a11b06",
+          "corrected_text": "host-mtow2022-22652-enju-adult,species-22652,エンジュ,マメ科,飼育,枝,成虫,\"mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C\",福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月29–30日にイヌエンジュと同時に枝を与えて後食を確認 / 野外での摂食記録ではない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22134
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-mtow2022-22652-harienju-adult",
+            "insect_id": "species-22652",
+            "plant_name": "ハリエンジュ",
+            "plant_family": "マメ科",
+            "observation_type": "飼育",
+            "plant_part": "枝",
+            "life_stage": "成虫",
+            "reference": "mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C",
+            "notes": "福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月5–29日に枝を飼料として供与 / Fig. 1Aに後食の写真 / 野外での摂食記録ではない"
+          },
+          "source": "Apriona Mtow2022",
+          "strict_after": true,
+          "id": "host-mtow2022-22652-harienju-adult",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "8d536ed5ab98ad100196271e06e1a979d19ea5065ab49a58a73003173e5757ff",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-001947",
+                "name": "Robinia pseudoacacia",
+                "family": "マメ科",
+                "sha": "24cc5afb4e014476cc67fa23a039309b48b10545fe5a054e9090a8e3f619034f"
+              }
+            ],
+            "existing_plant_literal_H_count": 19,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "0bd4766afee2743deb9d8c1dcace6e69acdcf033baab35ff408a6909c7ddcc91",
+          "corrected_text": "host-mtow2022-22652-harienju-adult,species-22652,ハリエンジュ,マメ科,飼育,枝,成虫,\"mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C\",福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月5–29日に枝を飼料として供与 / Fig. 1Aに後食の写真 / 野外での摂食記録ではない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22135
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-mtow2022-22652-tsukushihagi-adult",
+            "insect_id": "species-22652",
+            "plant_name": "ツクシハギ",
+            "plant_family": "マメ科",
+            "observation_type": "飼育",
+            "plant_part": "枝",
+            "life_stage": "成虫",
+            "reference": "mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C",
+            "notes": "福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月8–27日の予備試験で数時間から一晩程度枝を与えて後食を確認 / 野外での摂食記録ではない"
+          },
+          "source": "Apriona Mtow2022",
+          "strict_after": true,
+          "id": "host-mtow2022-22652-tsukushihagi-adult",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "8d536ed5ab98ad100196271e06e1a979d19ea5065ab49a58a73003173e5757ff",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-001909",
+                "name": "Lespedeza homoloba",
+                "family": "マメ科",
+                "sha": "b3c525b380f932c8c2835b134da435860b87910d57e99ab7f53faec8e7d54db9"
+              }
+            ],
+            "existing_plant_literal_H_count": 2,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "9727e99f3961f99b25c346eee618cd303ea437b1918171b9dc30bcfe624716ce",
+          "corrected_text": "host-mtow2022-22652-tsukushihagi-adult,species-22652,ツクシハギ,マメ科,飼育,枝,成虫,\"mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C\",福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月8–27日の予備試験で数時間から一晩程度枝を与えて後食を確認 / 野外での摂食記録ではない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22136
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-literature-20261226-6139-nagano2018",
+            "insect_id": "species-6139",
+            "plant_name": "トチュウ",
+            "plant_family": "トチュウ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "nagano-2018-protegira p. 1–2",
+            "notes": "2018年6月、長野県南信地域で栽培されているトチュウに食害が確認され、幼虫を採集 / 採集幼虫をトチュウ葉で飼育し羽化した成虫を四方圭一郎氏が同定 / 葉の食害写真あり（図4）"
+          },
+          "source": "Nagano2018",
+          "strict_after": true,
+          "id": "host-literature-20261226-6139-nagano2018",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "c7b1aea34576bca8f9758d33604c901b57cdce239d6f31f800a8bae6e14de699",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 0,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "d8b0f7c65e232439848305c8f8c893fb49dd3c2ad601a4e798adad45c3aca48b",
+          "corrected_text": "host-literature-20261226-6139-nagano2018,species-6139,トチュウ,トチュウ科,野外（国内）,葉,幼虫,nagano-2018-protegira p. 1–2,2018年6月、長野県南信地域で栽培されているトチュウに食害が確認され、幼虫を採集 / 採集幼虫をトチュウ葉で飼育し羽化した成虫を四方圭一郎氏が同定 / 葉の食害写真あり（図4）\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22137
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-sasaki2021-23274-hypochaeris",
+            "insect_id": "species-23274",
+            "plant_name": "ブタナ",
+            "plant_family": "キク科",
+            "observation_type": "野外（国内）",
+            "plant_part": "植物体基部",
+            "life_stage": "成虫",
+            "reference": "sasaki-2021-aphis-hypochoeridis pp. 64–65",
+            "notes": "北海道比布町・旭川市・当麻町で2020年8月14日・24日、9月13日、10月7日にブタナ Hypochaeris radicata の植物体基部のアリの覆い内にコロニーを確認 / 無翅胎生雌26個体・有翅胎生雌13個体を標本として採集 / 根の直接利用や個体の吸汁行動は明記されていない"
+          },
+          "source": "Sasaki2021",
+          "strict_after": true,
+          "id": "host-sasaki2021-23274-hypochaeris",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "5e8abf07512307722dcd56090f46e9693690f8b109b000396b4fd3ced8ec93e4",
+          "existing_H_count": 2,
+          "existing_N_count": 1,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-004391",
+                "name": "Hypochaeris radicata",
+                "family": "キク科",
+                "sha": "7d35527bb8959ed0e2b2be2a285d4ba2e7a810cf99396567913f696e127a098e"
+              }
+            ],
+            "existing_plant_literal_H_count": 2,
+            "existing_same_insect_plant": [
+              {
+                "id": "host-literature2-20261201-179",
+                "ref": "yoshitomi-hayashi-2022-aphids",
+                "part": "根・根際",
+                "type": "野外（国内）",
+                "sha": "cbcddc7a7fce78ea56a86072b6134743540a232036b5decdbe3f5894dd77c73e"
+              },
+              {
+                "id": "host-literature2-20261201-210",
+                "ref": "matsumoto-2024-chiba-aphids p. 123",
+                "part": "",
+                "type": "野外（国内）",
+                "sha": "1889e3d8e663e1aa98620c6c4ffb4bbb6e633e04cc1e5d3e23d683ecfbf91de4"
+              }
+            ],
+            "no_new_profile": true
+          },
+          "after_sha": "3817c30c497a2e240260756eb87f161794e40506bae238883a4f15e3865a172f",
+          "corrected_text": "host-sasaki2021-23274-hypochaeris,species-23274,ブタナ,キク科,野外（国内）,植物体基部,成虫,sasaki-2021-aphis-hypochoeridis pp. 64–65,北海道比布町・旭川市・当麻町で2020年8月14日・24日、9月13日、10月7日にブタナ Hypochaeris radicata の植物体基部のアリの覆い内にコロニーを確認 / 無翅胎生雌26個体・有翅胎生雌13個体を標本として採集 / 根の直接利用や個体の吸汁行動は明記されていない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22138
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-kawada-yamashita1992-21539-01",
+            "insect_id": "species-21539",
+            "plant_name": "フウ",
+            "plant_family": "フウ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "小枝",
+            "life_stage": "幼虫;成虫",
+            "reference": "kawada-yamashita-1992-longistigma pp. 247–248",
+            "notes": "岡山県倉敷市岡山大学資源生物科学研究所構内、1990年11月～1991年5月、1991年11月～1992年4月 / 有翅・無翅成虫および幼虫多数、河田和雄採集（両寄主併記） / フウ1本すべての木で発生、地上1～数mの直径5～15mmの小枝に集団形成、暖かい日には産子・増殖を確認（両寄主の観察をまとめた記載）"
+          },
+          "source": "Kawada Yamashita1992",
+          "strict_after": true,
+          "id": "host-kawada-yamashita1992-21539-01",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "8e99a5d4ce36fc8080d37023f1c2adfee96de2dbf52ff081f6f16208e9072113",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 3,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "7fd10fc30f7d4178e346b405848cbbf2b5c9e24fcdf56997ee05683d6887b9bd",
+          "corrected_text": "host-kawada-yamashita1992-21539-01,species-21539,フウ,フウ科,野外（国内）,小枝,幼虫;成虫,kawada-yamashita-1992-longistigma pp. 247–248,岡山県倉敷市岡山大学資源生物科学研究所構内、1990年11月～1991年5月、1991年11月～1992年4月 / 有翅・無翅成虫および幼虫多数、河田和雄採集（両寄主併記） / フウ1本すべての木で発生、地上1～数mの直径5～15mmの小枝に集団形成、暖かい日には産子・増殖を確認（両寄主の観察をまとめた記載）\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22139
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-kawada-yamashita1992-21539-02",
+            "insect_id": "species-21539",
+            "plant_name": "モミジバフウ",
+            "plant_family": "フウ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "小枝",
+            "life_stage": "幼虫;成虫",
+            "reference": "kawada-yamashita-1992-longistigma pp. 247–248",
+            "notes": "岡山県倉敷市岡山大学資源生物科学研究所構内、1990年11月～1991年5月、1991年11月～1992年4月 / 有翅・無翅成虫および幼虫多数、河田和雄採集（両寄主併記） / モミジバフウ5本すべての木で発生、地上1～数mの直径5～15mmの小枝に集団形成、暖かい日には産子・増殖を確認（両寄主の観察をまとめた記載）"
+          },
+          "source": "Kawada Yamashita1992",
+          "strict_after": true,
+          "id": "host-kawada-yamashita1992-21539-02",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "8e99a5d4ce36fc8080d37023f1c2adfee96de2dbf52ff081f6f16208e9072113",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 2,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "9c7fe81def931a4e1dd806eb551d6f243f2d10a67923ba74e9a8b6652fc6d5d5",
+          "corrected_text": "host-kawada-yamashita1992-21539-02,species-21539,モミジバフウ,フウ科,野外（国内）,小枝,幼虫;成虫,kawada-yamashita-1992-longistigma pp. 247–248,岡山県倉敷市岡山大学資源生物科学研究所構内、1990年11月～1991年5月、1991年11月～1992年4月 / 有翅・無翅成虫および幼虫多数、河田和雄採集（両寄主併記） / モミジバフウ5本すべての木で発生、地上1～数mの直径5～15mmの小枝に集団形成、暖かい日には産子・増殖を確認（両寄主の観察をまとめた記載）\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22140
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-sugiura2006-3258-1",
+            "insect_id": "species-3258",
+            "plant_name": "テリハハマボウ",
+            "plant_family": "アオイ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "蕾",
+            "life_stage": "幼虫",
+            "reference": "sugiura-abe-makino-2006-hibiscus pp. 492–493",
+            "notes": "父島2005年7月7–8日・母島7月3–5日の調査で幼虫が蕾を加害 / Fig.2bは蕾内部の幼虫写真 / 採集幼虫を飼育し羽化成虫7個体を同定 / 加害率には食痕も含む"
+          },
+          "source": "Sugiura Abe Makino2006",
+          "strict_after": true,
+          "id": "host-sugiura2006-3258-1",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "a063fcd0ad8e80635d7df516e32afdc4efefc5279deb42af435ef32454d70e46",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 3,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "fee4fb95cdb33dd452d3c978a0587a20b3e6429a3b68c46de780b385d173433f",
+          "corrected_text": "host-sugiura2006-3258-1,species-3258,テリハハマボウ,アオイ科,野外（国内）,蕾,幼虫,sugiura-abe-makino-2006-hibiscus pp. 492–493,父島2005年7月7–8日・母島7月3–5日の調査で幼虫が蕾を加害 / Fig.2bは蕾内部の幼虫写真 / 採集幼虫を飼育し羽化成虫7個体を同定 / 加害率には食痕も含む\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22141
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-sugiura2006-3258-2",
+            "insect_id": "species-3258",
+            "plant_name": "テリハハマボウ",
+            "plant_family": "アオイ科",
+            "observation_type": "飼育",
+            "plant_part": "蕾",
+            "life_stage": "幼虫",
+            "reference": "sugiura-abe-makino-2006-hibiscus pp. 492–493",
+            "notes": "母島のテリハハマボウから採集した幼虫を用いた室内試験 / 3幼虫を供試し全て蕾へ穿入・摂食"
+          },
+          "source": "Sugiura Abe Makino2006",
+          "strict_after": true,
+          "id": "host-sugiura2006-3258-2",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "a063fcd0ad8e80635d7df516e32afdc4efefc5279deb42af435ef32454d70e46",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 3,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "38e49142bf2294ca4ccb6c162fab40bab9430e0c9c22b75f0ee3fbe9cf1252c6",
+          "corrected_text": "host-sugiura2006-3258-2,species-3258,テリハハマボウ,アオイ科,飼育,蕾,幼虫,sugiura-abe-makino-2006-hibiscus pp. 492–493,母島のテリハハマボウから採集した幼虫を用いた室内試験 / 3幼虫を供試し全て蕾へ穿入・摂食\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22142
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-sugiura2006-3258-3",
+            "insect_id": "species-3258",
+            "plant_name": "オオハマボウ",
+            "plant_family": "アオイ科",
+            "observation_type": "飼育",
+            "plant_part": "蕾",
+            "life_stage": "幼虫",
+            "reference": "sugiura-abe-makino-2006-hibiscus pp. 492–493",
+            "notes": "母島のテリハハマボウから採集した幼虫を用いた室内試験 / 3幼虫を供試し全て蕾へ穿入・摂食 / 野外の1蕾の食痕は幼虫同定不能"
+          },
+          "source": "Sugiura Abe Makino2006",
+          "strict_after": true,
+          "id": "host-sugiura2006-3258-3",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "a063fcd0ad8e80635d7df516e32afdc4efefc5279deb42af435ef32454d70e46",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002807",
+                "name": "Hibiscus tiliaceus",
+                "family": "アオイ科",
+                "sha": "1c92c71e2bef14c00b3b4e051bfa3086a84462058f6cb0de0c8f0e6353ac1981"
+              }
+            ],
+            "existing_plant_literal_H_count": 19,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "e6660ef4434d03111b8c91811f83e147388128ae275d7b46c06f3909b06a01c7",
+          "corrected_text": "host-sugiura2006-3258-3,species-3258,オオハマボウ,アオイ科,飼育,蕾,幼虫,sugiura-abe-makino-2006-hibiscus pp. 492–493,母島のテリハハマボウから採集した幼虫を用いた室内試験 / 3幼虫を供試し全て蕾へ穿入・摂食 / 野外の1蕾の食痕は幼虫同定不能\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22143
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-sugiura2006-3258-4",
+            "insect_id": "species-3258",
+            "plant_name": "ムクゲ",
+            "plant_family": "アオイ科",
+            "observation_type": "飼育",
+            "plant_part": "蕾",
+            "life_stage": "幼虫",
+            "reference": "sugiura-abe-makino-2006-hibiscus pp. 492–493",
+            "notes": "母島のテリハハマボウから採集した幼虫を用いた室内試験 / 3幼虫を供試し全て蕾へ穿入・摂食"
+          },
+          "source": "Sugiura Abe Makino2006",
+          "strict_after": true,
+          "id": "host-sugiura2006-3258-4",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "a063fcd0ad8e80635d7df516e32afdc4efefc5279deb42af435ef32454d70e46",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002809",
+                "name": "Hibiscus syriacus",
+                "family": "アオイ科",
+                "sha": "8b932b5b313b1b34580248e47bfc7eb12a4e11c35f5ca709e1cb9e6c375d81a3"
+              }
+            ],
+            "existing_plant_literal_H_count": 13,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "a4940c9ae2c4d282767fd055b57f14ea6c36bc858f0ce39e429efd0843af31c1",
+          "corrected_text": "host-sugiura2006-3258-4,species-3258,ムクゲ,アオイ科,飼育,蕾,幼虫,sugiura-abe-makino-2006-hibiscus pp. 492–493,母島のテリハハマボウから採集した幼虫を用いた室内試験 / 3幼虫を供試し全て蕾へ穿入・摂食\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22144
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-kawakita2024-4527-I",
+            "insect_id": "species-4527",
+            "plant_name": "オガサワラボチョウジ",
+            "plant_family": "アカネ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "新葉",
+            "life_stage": "幼虫",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators p. 29, Fig. 1I",
+            "notes": "2023年11月、母島堺ヶ岳でオガサワラボチョウジの新葉を摂食する幼虫の写真記録（図1I）"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "host-kawakita2024-4527-I",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "5ee43925772667571867a66a6c9836068ec3c0e9b41a75dd7a9fbb2abbfad15c",
+          "existing_H_count": 4,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-003512",
+                "name": "Psychotria homalosperma",
+                "family": "アカネ科",
+                "sha": "dc89e4e88aa9e646491b335ba43ff799396fbc32d0ca6a26c2f4223dc30ca958"
+              }
+            ],
+            "existing_plant_literal_H_count": 0,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "7204ca7ecd4614dd9306d458b9ef991abfdf1b69cadf24d96fccc5490a5712fd",
+          "corrected_text": "host-kawakita2024-4527-I,species-4527,オガサワラボチョウジ,アカネ科,野外（国内）,新葉,幼虫,\"kawakita-et-al-2024-ogasawara-pollinators p. 29, Fig. 1I\",2023年11月、母島堺ヶ岳でオガサワラボチョウジの新葉を摂食する幼虫の写真記録（図1I）\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22145
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "hostplant-wachi-matsui-naiki2026-3375-derris-trifoliata",
+            "insect_id": "species-3375",
+            "plant_name": "シイノキカズラ",
+            "plant_family": "マメ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "wachi-matsui-naiki-2026-maruca pp. 451–452, fig. 3",
+            "notes": "2025年1月13日、沖縄県西表島船浦湾のマングローブ林でシイノキカズラ上の葉を綴った巣から幼虫を採集（N. Wachi） / 葉面からの摂食・集団での巣利用を記録 / 飼育で2月4日に2♂1♀、5日に1♀が羽化（TBRCI Mar-amb-01–04）"
+          },
+          "source": "Wachi Matsui Naiki2026",
+          "strict_after": true,
+          "id": "hostplant-wachi-matsui-naiki2026-3375-derris-trifoliata",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "1eca1db568c3a70b71efda2ae84dc725cf55778a6a2db644532586822945f4da",
+          "existing_H_count": 1,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-001876",
+                "name": "Derris trifoliata",
+                "family": "マメ科",
+                "sha": "ee24725cc2bafbfedf7c410503f396231fe3bfb16756b9e4752a1a2c529c8949"
+              }
+            ],
+            "existing_plant_literal_H_count": 2,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "a489876da0ab8bbee7aad23b72a31e92084285bfdab3185e545f0a84f9eb7222",
+          "corrected_text": "hostplant-wachi-matsui-naiki2026-3375-derris-trifoliata,species-3375,シイノキカズラ,マメ科,野外（国内）,葉,幼虫,\"wachi-matsui-naiki-2026-maruca pp. 451–452, fig. 3\",2025年1月13日、沖縄県西表島船浦湾のマングローブ林でシイノキカズラ上の葉を綴った巣から幼虫を採集（N. Wachi） / 葉面からの摂食・集団での巣利用を記録 / 飼育で2月4日に2♂1♀、5日に1♀が羽化（TBRCI Mar-amb-01–04）\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22146
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "hostplant-yamaji2014-1289-fagus-crenata",
+            "insect_id": "species-1289",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "果実",
+            "life_stage": "幼虫",
+            "reference": "yamaji-et-al-2014-fagus pp. 327, 329, 表3",
+            "plant_name": "ブナ",
+            "notes": "栃木県高原山の2008～2012年の落下前堅果から18幼虫、群馬県水上の2011年の落下前堅果から1幼虫を採取 / 形態タイプGA・GB・GEをCOI解析で同一のStenolechia sp.（ブナキバガ）と扱った / 堅果食性の暫定同定で、種の正式学名は未確定"
+          },
+          "source": "Yamaji2014",
+          "strict_after": true,
+          "id": "hostplant-yamaji2014-1289-fagus-crenata",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "6b29b5e1942646fea36521a7710d3e888c8cd0203c2e62a4501422e4cd3b1c74",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002293",
+                "name": "Fagus crenata",
+                "family": "ブナ科",
+                "sha": "d874bcf99544d7a8bc69f790b20ba6d1e94623f3381216410d76bf4ae9428d05"
+              }
+            ],
+            "existing_plant_literal_H_count": 140,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "b66d2a49d860a5fc273f5f8b788ca2806d9df7d719b39f9c25be2317493c545b",
+          "corrected_text": "hostplant-yamaji2014-1289-fagus-crenata,species-1289,ブナ,ブナ科,野外（国内）,果実,幼虫,\"yamaji-et-al-2014-fagus pp. 327, 329, 表3\",栃木県高原山の2008～2012年の落下前堅果から18幼虫、群馬県水上の2011年の落下前堅果から1幼虫を採取 / 形態タイプGA・GB・GEをCOI解析で同一のStenolechia sp.（ブナキバガ）と扱った / 堅果食性の暫定同定で、種の正式学名は未確定\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22147
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "hostplant-yamaji2014-1289-fagus-japonica",
+            "insect_id": "species-1289",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "果実",
+            "life_stage": "幼虫",
+            "reference": "yamaji-et-al-2014-fagus pp. 327, 329, 表3",
+            "plant_name": "イヌブナ",
+            "notes": "栃木県高原山の2008～2012年の落下前堅果から16幼虫を採取 / 形態タイプGA・GB・GEをCOI解析で同一のStenolechia sp.（ブナキバガ）と扱った / 堅果食性の暫定同定で、種の正式学名は未確定"
+          },
+          "source": "Yamaji2014",
+          "strict_after": true,
+          "id": "hostplant-yamaji2014-1289-fagus-japonica",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "6b29b5e1942646fea36521a7710d3e888c8cd0203c2e62a4501422e4cd3b1c74",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002294",
+                "name": "Fagus japonica",
+                "family": "ブナ科",
+                "sha": "889865fa84cfe905136923eb6e6aa7052e07bab858f904e01ee4e7fb5c0ce17b"
+              }
+            ],
+            "existing_plant_literal_H_count": 37,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "71e54521dfdfc9b66bd9fd1a858cb1c01952210c27de05c12205373bacddccd3",
+          "corrected_text": "hostplant-yamaji2014-1289-fagus-japonica,species-1289,イヌブナ,ブナ科,野外（国内）,果実,幼虫,\"yamaji-et-al-2014-fagus pp. 327, 329, 表3\",栃木県高原山の2008～2012年の落下前堅果から16幼虫を採取 / 形態タイプGA・GB・GEをCOI解析で同一のStenolechia sp.（ブナキバガ）と扱った / 堅果食性の暫定同定で、種の正式学名は未確定\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22148
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "hostplant-yoshiyasu2011-2870-okahijiki",
+            "insect_id": "species-2870",
+            "plant_name": "オカヒジキ",
+            "plant_family": "ヒユ科",
+            "observation_type": "文献",
+            "plant_part": "葉・茎",
+            "life_stage": "幼虫",
+            "reference": "yoshiyasu-2011-northern-kyoto-insects p. 6",
+            "notes": "吉安（2011）はオカヒジキマダラメイガをGymnancyla salsolae (MS) と暫定表記 / オカヒジキを唯一の寄主とし、幼虫が茎中に穿孔、または糸で巣をつくり葉・茎を摂食すると記載 / 最初の発見地は舞鶴市神崎海岸 / 個別観察日・方法は記載なし、正式命名は未確認"
+          },
+          "source": "Yoshiyasu2011",
+          "strict_after": true,
+          "id": "hostplant-yoshiyasu2011-2870-okahijiki",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "3e22a02c5ba9c812f88e414cbfbc1cd0b0cb9fe87d644749b172b8c00e06e5c1",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-003105",
+                "name": "Salsola komarovii Iljin",
+                "family": "ヒユ科",
+                "sha": "8b26211bdfd5e12f3961138cb01c7a68d92d5d1b11fc0eadeda897fc3c11139f"
+              }
+            ],
+            "existing_plant_literal_H_count": 1,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "b407e009420fceffaaaa901e674a669d8ba6da36e16bc4fc4d4448dd6aa2eec6",
+          "corrected_text": "hostplant-yoshiyasu2011-2870-okahijiki,species-2870,オカヒジキ,ヒユ科,文献,葉・茎,幼虫,yoshiyasu-2011-northern-kyoto-insects p. 6,吉安（2011）はオカヒジキマダラメイガをGymnancyla salsolae (MS) と暫定表記 / オカヒジキを唯一の寄主とし、幼虫が茎中に穿孔、または糸で巣をつくり葉・茎を摂食すると記載 / 最初の発見地は舞鶴市神崎海岸 / 個別観察日・方法は記載なし、正式命名は未確認\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22149
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-owada2006-0042-mizuhiki",
+            "insect_id": "species-0042",
+            "plant_name": "ミズヒキ",
+            "plant_family": "タデ科",
+            "observation_type": "飼育",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "owada-et-al-2006-imperial-palace-moths p. 42",
+            "notes": "吹上御苑 / ミズヒキ Persicaria filiformis から2005年8月7日1雌・10月4–10日1雄1雌羽化 / タデ科の葉に潜る / 原著の Enteucha sp."
+          },
+          "source": "Owada2006",
+          "strict_after": true,
+          "id": "host-owada2006-0042-mizuhiki",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "e7a9b5e46c42b2107835d50e80f6cfbfb312c8976914ded6cef7d2f5daa58131",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002947",
+                "name": "Persicaria filiformis",
+                "family": "タデ科",
+                "sha": "52507babd6fe0b97a66f2e6706864ffc7eba349279a3bb1316754ad20171066f"
+              }
+            ],
+            "existing_plant_literal_H_count": 4,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "fbdcf22c05c17513e3b8cfdf5b58c69e90b62ffd5a593328142ee719ee029fd0",
+          "corrected_text": "host-owada2006-0042-mizuhiki,species-0042,ミズヒキ,タデ科,飼育,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 42,吹上御苑 / ミズヒキ Persicaria filiformis から2005年8月7日1雌・10月4–10日1雄1雌羽化 / タデ科の葉に潜る / 原著の Enteucha sp.\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22150
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-owada2006-0121-kusaichigo",
+            "insect_id": "species-0121",
+            "plant_name": "クサイチゴ",
+            "plant_family": "バラ科",
+            "observation_type": "飼育",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "owada-et-al-2006-imperial-palace-moths p. 41",
+            "notes": "吹上御苑 / 2005年7月26日クサイチゴ（原著 Rubus hirsutus）から1♀羽化 / 幼虫は初め線状、のち斑状に潜る / 2005年10月27日、11月16日にも多数の幼虫を確認し一部採集 / 原著の Ectoedemia sp. 1"
+          },
+          "source": "Owada2006",
+          "strict_after": true,
+          "id": "host-owada2006-0121-kusaichigo",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "7a2516d22e4396aec149ae28c3c2e13cc039517ceff0e716cdbc5cf8b919be4d",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002197",
+                "name": "Rubus hirsutus",
+                "family": "バラ科",
+                "sha": "b284911646ddd749e2c4f4e4fb4ea931fdab73db054f6450a028234ef07112d6"
+              }
+            ],
+            "existing_plant_literal_H_count": 14,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "77f2409e078bebf1f5f326404925f2de1ae22d6fe15388f24d61b114a3009256",
+          "corrected_text": "host-owada2006-0121-kusaichigo,species-0121,クサイチゴ,バラ科,飼育,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 41,吹上御苑 / 2005年7月26日クサイチゴ（原著 Rubus hirsutus）から1♀羽化 / 幼虫は初め線状、のち斑状に潜る / 2005年10月27日、11月16日にも多数の幼虫を確認し一部採集 / 原著の Ectoedemia sp. 1\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22151
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-owada2006-0122-sakura",
+            "insect_id": "species-0122",
+            "plant_name": "サクラ",
+            "plant_family": "バラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "owada-et-al-2006-imperial-palace-moths p. 41",
+            "notes": "上道灌濠 / 2004年10月14日幼虫4個体 / サクラで多数の潜孔と幼虫を確認、採集幼虫は羽化せず / サクラの種は未同定 / 原著の Ectoedemia sp. 2"
+          },
+          "source": "Owada2006",
+          "strict_after": true,
+          "id": "host-owada2006-0122-sakura",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "4ea2952f0d75bea16bcf66f76494a752a4f77abce67f97b6a9f3f9b58d491896",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 85,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "031fdef02b4683d9e7bc557d1642d0f30bec6278b1fbda25638369f4ea86690f",
+          "corrected_text": "host-owada2006-0122-sakura,species-0122,サクラ,バラ科,野外（国内）,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 41,上道灌濠 / 2004年10月14日幼虫4個体 / サクラで多数の潜孔と幼虫を確認、採集幼虫は羽化せず / サクラの種は未同定 / 原著の Ectoedemia sp. 2\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22152
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-tominaga2012-2566-soushiju",
+            "insect_id": "species-2566",
+            "plant_name": "ソウシジュ",
+            "plant_family": "マメ科",
+            "observation_type": "飼育",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "tominaga-2012-imma-provisional pp. 341–343",
+            "notes": "原著 Imma sp. ソウシジュニセハマキ（新称） / 2000年11月3日、今帰仁村宮城林道（呉我山と乙羽岳の中間付近）のソウシジュ Acacia confusa の高さ約6mの若枝から幼虫3–4頭を採集、記録3頭 / 飼育した2個体が11月19日、26日に羽化、1個体は寄生蜂 / 全層食痕（葉先側が欠ける）、野外で葉を食べる姿は未観察"
+          },
+          "source": "Tominaga2012",
+          "strict_after": true,
+          "id": "host-tominaga2012-2566-soushiju",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "dcfe2f762ced306ae1278e4e8a33d590353d99671ad904d86fa8c991bbf33190",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [],
+            "existing_plant_literal_H_count": 14,
+            "existing_same_insect_plant": [],
+            "no_new_profile": true
+          },
+          "after_sha": "b72a887cd359897dabfb3110ab9716aeb5247fa9b2899c49f854cbe2788eb7d1",
+          "corrected_text": "host-tominaga2012-2566-soushiju,species-2566,ソウシジュ,マメ科,飼育,葉,幼虫,tominaga-2012-imma-provisional pp. 341–343,原著 Imma sp. ソウシジュニセハマキ（新称） / 2000年11月3日、今帰仁村宮城林道（呉我山と乙羽岳の中間付近）のソウシジュ Acacia confusa の高さ約6mの若枝から幼虫3–4頭を採集、記録3頭 / 飼育した2個体が11月19日、26日に羽化、1個体は寄生蜂 / 全層食痕（葉先側が欠ける）、野外で葉を食べる姿は未観察\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22153
+        },
+        {
+          "table": "hostplants",
+          "after": {
+            "record_id": "host-matsumoto2005-21386-20030718",
+            "insect_id": "species-21386",
+            "plant_name": "エゾノギシギシ",
+            "plant_family": "タデ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "根際",
+            "life_stage": "成虫",
+            "reference": "matsumoto-2005-akasaka-aphids pp. 409, 411, 413",
+            "notes": "東京都赤坂御用地、2003年7月18日、エゾノギシギシ（Rumex obtusifolius）の根際、アリを伴うコロニー採集、標本 no.03722 / 本文の方法により特記のない虫態は胎生雌虫 / 直接吸汁を観察した記載ではない"
+          },
+          "source": "Matsumoto2005",
+          "strict_after": true,
+          "id": "host-matsumoto2005-21386-20030718",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "024558a2bd1fdd71edb4bcfe5567af8ffe0b4b1a163ab4b8d758592acca7c677",
+          "existing_H_count": 3,
+          "existing_N_count": 0,
+          "plant_route": {
+            "exact_profiles": [
+              {
+                "id": "plant-profile-002990",
+                "name": "Rumex obtusifolius",
+                "family": "タデ科",
+                "sha": "d770cb56ff9c4cae125c0e68e59ad28a4754d57be92e5ff81ff1506bdc701f2d"
+              }
+            ],
+            "existing_plant_literal_H_count": 5,
+            "existing_same_insect_plant": [
+              {
+                "id": "host-rostria51-21386-sapporo-20011003",
+                "ref": "sugimoto-2003-dysaphis p. 67",
+                "part": "地際部",
+                "type": "野外（国内）",
+                "sha": "b1d6318c54661f0d658c8f8268d9b1a6731bc6767c1074608ea86a1113266c17"
+              }
+            ],
+            "no_new_profile": true
+          },
+          "after_sha": "28a4042214db9c5d8b4fe23eb9ce4d860130e1c762492aa7069f3597357199dc",
+          "corrected_text": "host-matsumoto2005-21386-20030718,species-21386,エゾノギシギシ,タデ科,野外（国内）,根際,成虫,\"matsumoto-2005-akasaka-aphids pp. 409, 411, 413\",東京都赤坂御用地、2003年7月18日、エゾノギシギシ（Rumex obtusifolius）の根際、アリを伴うコロニー採集、標本 no.03722 / 本文の方法により特記のない虫態は胎生雌虫 / 直接吸汁を観察した記載ではない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 22154
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "3af830b4e12dce43e5c6cb25ba0b079f0ce453791da99d54567b46dcef72ff68",
+      "after_sha256": "878ca39256afeb4b94fd76ecce81f219f78966a56437e98a94d5f102b3c221de",
+      "before_count": 9421,
+      "after_count": 9429,
+      "id_key": "record_id",
+      "rows": [
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-sasaki2021-23274-hokkaido-ants",
+            "insect_id": "species-23274",
+            "note_type": "生態情報",
+            "content": "2020年の北海道初記録では、コロニーはいずれも植物体基部のアリの覆い内にあり、Lasius flavus、L. japonicus、Nylanderia flavipes、Tetramorium tsushimae の随伴を確認した。",
+            "reference": "sasaki-2021-aphis-hypochoeridis",
+            "page": "64–65",
+            "year": "2021"
+          },
+          "source": "Sasaki2021",
+          "strict_after": true,
+          "id": "note-sasaki2021-23274-hokkaido-ants",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "5e8abf07512307722dcd56090f46e9693690f8b109b000396b4fd3ced8ec93e4",
+          "existing_H_count": 2,
+          "existing_N_count": 1,
+          "after_sha": "d714b80671c30d879b1aca84ef53a8bb1afd3e8183339f0b95f80e161b4af4ca",
+          "corrected_text": "note-sasaki2021-23274-hokkaido-ants,species-23274,生態情報,2020年の北海道初記録では、コロニーはいずれも植物体基部のアリの覆い内にあり、Lasius flavus、L. japonicus、Nylanderia flavipes、Tetramorium tsushimae の随伴を確認した。,sasaki-2021-aphis-hypochoeridis,64–65,2021\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9422
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-4527-A",
+            "insect_id": "species-4527",
+            "note_type": "生態情報",
+            "content": "2023年3月、父島東平でシマツレサギソウへの成虫の訪花が写真記録されている（図1A）。口吻に花粉塊の付着が確認されるが、送粉の成立は未確認。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-4527-A",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "5ee43925772667571867a66a6c9836068ec3c0e9b41a75dd7a9fbb2abbfad15c",
+          "existing_H_count": 4,
+          "existing_N_count": 0,
+          "after_sha": "5abe0283388c0fd84e2dde1415c92b799b6582c8e471fa45c7c1360fef14f09f",
+          "corrected_text": "note-kawakita2024-4527-A,species-4527,生態情報,2023年3月、父島東平でシマツレサギソウへの成虫の訪花が写真記録されている（図1A）。口吻に花粉塊の付着が確認されるが、送粉の成立は未確認。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9423
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-4527-C",
+            "insect_id": "species-4527",
+            "note_type": "生態情報",
+            "content": "2023年3月、父島朝立岩でムニンツツジへの成虫の訪花が写真記録されている（図1C）。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-4527-C",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "5ee43925772667571867a66a6c9836068ec3c0e9b41a75dd7a9fbb2abbfad15c",
+          "existing_H_count": 4,
+          "existing_N_count": 0,
+          "after_sha": "82b5d58c415ee3565a4dc91e3e205cb3a2c3f38ee0794d4195eacaa1c55833ea",
+          "corrected_text": "note-kawakita2024-4527-C,species-4527,生態情報,2023年3月、父島朝立岩でムニンツツジへの成虫の訪花が写真記録されている（図1C）。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9424
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-4527-D",
+            "insect_id": "species-4527",
+            "note_type": "生態情報",
+            "content": "2021年2月、父島小笠原試験地でシマカコソウへの成虫の訪花が写真記録されている（図1D）。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-4527-D",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "5ee43925772667571867a66a6c9836068ec3c0e9b41a75dd7a9fbb2abbfad15c",
+          "existing_H_count": 4,
+          "existing_N_count": 0,
+          "after_sha": "14e23f86a29e14e9d37e62109e52dfe1e2c4afaddf64df5b3bb1f5357697bd91",
+          "corrected_text": "note-kawakita2024-4527-D,species-4527,生態情報,2021年2月、父島小笠原試験地でシマカコソウへの成虫の訪花が写真記録されている（図1D）。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9425
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-5452-E",
+            "insect_id": "species-5452",
+            "note_type": "生態情報",
+            "content": "2021年2月、父島小笠原試験地でシマカコソウへの成虫の訪花が写真記録されている（図1E）。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-5452-E",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "ee511a9af85d82ad9556a570174ed42f9dde4612d6e55646f59e0da0d45d1e1d",
+          "existing_H_count": 4,
+          "existing_N_count": 2,
+          "after_sha": "2b74d416f5de54dd1e735066fcc196558b633341c96c13fa588eb9e8460541a2",
+          "corrected_text": "note-kawakita2024-5452-E,species-5452,生態情報,2021年2月、父島小笠原試験地でシマカコソウへの成虫の訪花が写真記録されている（図1E）。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9426
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-3265-F",
+            "insect_id": "species-3265",
+            "note_type": "生態情報",
+            "content": "2023年3月、母島南崎でシマギョクシンカへの成虫の訪花が写真記録されている（図1F）。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-3265-F",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "e09dad2d529813df25ddebbc25761501c2878e7e4e7c4e912af9e4de77f7b506",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "after_sha": "216c40d92e21c55122039dd90503fff77ab7bfc2a944f0f713076cf7142fe999",
+          "corrected_text": "note-kawakita2024-3265-F,species-3265,生態情報,2023年3月、母島南崎でシマギョクシンカへの成虫の訪花が写真記録されている（図1F）。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9427
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-3329-G",
+            "insect_id": "species-3329",
+            "note_type": "生態情報",
+            "content": "2023年1月、父島小笠原試験地でナガバキブシへの成虫の訪花が写真記録されている（図1G）。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-3329-G",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "f6de78bc574001d36e2106adbf985aa595f260e1d99419e3a7466ec44141bd3a",
+          "existing_H_count": 0,
+          "existing_N_count": 0,
+          "after_sha": "6f71e8dc74ea047b60fd66c1793c54a60c342802cfbd891dbf9ebcdb878080af",
+          "corrected_text": "note-kawakita2024-3329-G,species-3329,生態情報,2023年1月、父島小笠原試験地でナガバキブシへの成虫の訪花が写真記録されている（図1G）。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9428
+        },
+        {
+          "table": "general_notes",
+          "after": {
+            "record_id": "note-kawakita2024-5452-H",
+            "insect_id": "species-5452",
+            "note_type": "生態情報",
+            "content": "2023年1月、父島清瀬でムニンシャシャンボへの成虫の訪花が写真記録されている（図1H）。",
+            "reference": "kawakita-et-al-2024-ogasawara-pollinators",
+            "page": "29",
+            "year": "2024"
+          },
+          "source": "Kawakita2024",
+          "strict_after": true,
+          "id": "note-kawakita2024-5452-H",
+          "before": null,
+          "before_sha": null,
+          "strict_before": false,
+          "classification": "addition",
+          "current_insect_sha": "ee511a9af85d82ad9556a570174ed42f9dde4612d6e55646f59e0da0d45d1e1d",
+          "existing_H_count": 4,
+          "existing_N_count": 2,
+          "after_sha": "42bdd10b09fad7bfd24e8a7353d0ad0a2e6f0c407ac6cbaf0152d0032ae6b393",
+          "corrected_text": "note-kawakita2024-5452-H,species-5452,生態情報,2023年1月、父島清瀬でムニンシャシャンボへの成虫の訪花が写真記録されている（図1H）。,kawakita-et-al-2024-ogasawara-pollinators,29,2024\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9429
+        }
+      ]
+    }
+  },
+  "bibliography": {
+    "before_sha256": "1bcd4a396497e968baab0df9ab46ad35b5ac469cea2eb8e5f704e651d9779d91",
+    "after_sha256": "39f355a91f388cd8846ffdb9f09b94c6e35922a6e4429e7d1c8a48f3b4700ad5",
+    "additions": [
+      {
+        "key": "mtow-yoshii-tsutsumi-2022-apriona",
+        "type": "article",
+        "title": "福島県で最近発見された外来カミキリ Apriona swainsoni swainsoni（Hope, 1840）（コウチュウ目・カミキリムシ科・フトカミキリ亜科）の分布，食害および後食に関する予備的な報告",
+        "authors": [
+          "武藤将道",
+          "吉井重幸",
+          "塘 忠顕"
+        ],
+        "year": "2022",
+        "journal": "昆蟲（ニューシリーズ）",
+        "volume": "25",
+        "issue": "1",
+        "pages": "18-24",
+        "doi": "10.20848/kontyu.25.1_18",
+        "url": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_article/-char/ja",
+        "pageLinks": {
+          "p. 19": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=2",
+          "Fig. 3C": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5",
+          "p. 19, Fig. 3C": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5",
+          "p. 22": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5"
+        }
+      },
+      {
+        "key": "nagano-2018-protegira",
+        "type": "article",
+        "title": "病害虫発生予察特殊報 第3号（トチュウウスクモヨトウ）",
+        "authors": [
+          "長野県病害虫防除所"
+        ],
+        "year": "2018",
+        "journal": "病害虫発生予察特殊報",
+        "issue": "3",
+        "pages": "1–2",
+        "url": "https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf",
+        "pageLinks": {
+          "pp. 1–2": "https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf#page=1",
+          "p. 1–2": "https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf#page=1"
+        }
+      },
+      {
+        "key": "sasaki-2021-aphis-hypochoeridis",
+        "type": "article",
+        "title": "First record of Aphis hypochoeridis (Hemiptera, Aphididae) from Hokkaido, Japan, with notes on attending ants",
+        "authors": [
+          "Sasaki, D."
+        ],
+        "year": "2021",
+        "journal": "Japanese Journal of Entomology (New Series)",
+        "volume": "24",
+        "issue": "3",
+        "pages": "64–66",
+        "doi": "10.20848/kontyu.24.3_64",
+        "url": "https://researchmap.jp/daisuke_sasaki/published_papers/32727587/attachment_file.pdf",
+        "pageLinks": {
+          "pp. 64–65": "https://researchmap.jp/daisuke_sasaki/published_papers/32727587/attachment_file.pdf#page=1"
+        }
+      },
+      {
+        "key": "kawada-yamashita-1992-longistigma",
+        "type": "article",
+        "title": "フウナガマダラオオアブラムシの日本からの発見",
+        "authors": [
+          "河田和雄",
+          "山下泉"
+        ],
+        "year": "1992",
+        "journal": "日本応用動物昆虫学会誌",
+        "volume": "36",
+        "issue": "4",
+        "pages": "247-251",
+        "doi": "10.1303/jjaez.36.247",
+        "url": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf",
+        "pageLinks": {
+          "p. 247": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=1",
+          "p. 248": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=2",
+          "pp. 247–248": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=1"
+        }
+      },
+      {
+        "key": "sugiura-abe-makino-2006-hibiscus",
+        "type": "article",
+        "title": "Loss of extrafloral nectary on an oceanic island plant and its consequences for herbivory",
+        "authors": [
+          "Shinji Sugiura",
+          "Tetsuto Abe",
+          "Shun'ichi Makino"
+        ],
+        "year": "2006",
+        "journal": "American Journal of Botany",
+        "volume": "93",
+        "issue": "3",
+        "pages": "491–495",
+        "doi": "10.3732/ajb.93.3.491",
+        "url": "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.93.3.491",
+        "references": [
+          "Sugiura, Abe & Makino (2006) American Journal of Botany 93(3):491–495, p.492–493, doi:10.3732/ajb.93.3.491",
+          "Sugiura, Abe & Makino (2006) American Journal of Botany 93(3):491–495, doi:10.3732/ajb.93.3.491"
+        ],
+        "pageLinks": {
+          "pp. 492–493": "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.93.3.491"
+        }
+      },
+      {
+        "key": "kawakita-et-al-2024-ogasawara-pollinators",
+        "type": "article",
+        "title": "小笠原諸島固有植物の送粉者（予報）",
+        "authors": [
+          "川北篤",
+          "武田和也",
+          "望月昂",
+          "田村ゆり",
+          "砂川勇太",
+          "宮本通"
+        ],
+        "year": "2024",
+        "journal": "小笠原研究年報",
+        "volume": "47",
+        "pages": "25–36",
+        "url": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf",
+        "pageLinks": {
+          "p. 29": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5",
+          "Fig. 1": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5",
+          "p. 29, Fig. 1I": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5"
+        },
+        "references": [
+          "川北篤・武田和也・望月昂・田村ゆり・砂川勇太・宮本通（2024）小笠原諸島固有植物の送粉者（予報）．小笠原研究年報 47:25–36."
+        ]
+      },
+      {
+        "key": "wachi-matsui-naiki-2026-maruca",
+        "type": "article",
+        "title": "First records of Maruca amboinalis (Felder, Felder & Rogenhofer, 1875) (Lepidoptera, Crambidae) from mangrove habitats, and additional host-plant records from Iriomote Island, southern Japan",
+        "authors": [
+          "Nakatada Wachi",
+          "Yuki Matsui",
+          "Akiyo Naiki"
+        ],
+        "year": "2026",
+        "journal": "Check List",
+        "volume": "22",
+        "issue": "3",
+        "pages": "448–457",
+        "doi": "10.15560/22.3.448",
+        "url": "https://checklist.pensoft.net/article/181971",
+        "pageLinks": {
+          "pp. 451–452, fig. 3": "https://checklist.pensoft.net/article/181971"
+        }
+      },
+      {
+        "key": "yamaji-et-al-2014-fagus",
+        "type": "article",
+        "title": "太平洋型および日本海型ブナ林におけるブナ属の堅果食性小蛾類の多様性",
+        "authors": [
+          "Yamaji T",
+          "Komai F",
+          "Aizawa M",
+          "Ohoka T",
+          "Ohkubo T"
+        ],
+        "year": "2014",
+        "journal": "日本森林学会誌",
+        "volume": "96",
+        "pages": "323–332",
+        "doi": "10.4005/jjfs.96.323",
+        "url": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf",
+        "pageLinks": {
+          "p. 327": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=5",
+          "p. 329": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=7",
+          "pp. 327, 329, 表3": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=7"
+        }
+      },
+      {
+        "key": "yoshiyasu-2011-northern-kyoto-insects",
+        "type": "chapter",
+        "title": "京都府北部沿岸地域で注目される昆虫類",
+        "authors": [
+          "吉安 裕"
+        ],
+        "year": "2011",
+        "journal": "京都府北部における地域学術情報の集積と探求拠点―自然系博物館への期待― 2011年12月17日京都府立大学公開シンポジウム",
+        "pages": "6",
+        "url": "https://www2.kpu.ac.jp/life_environ/app_entom/ACTR%202011.pdf",
+        "pageLinks": {
+          "p. 6": "https://www2.kpu.ac.jp/life_environ/app_entom/ACTR%202011.pdf#page=7"
+        }
+      },
+      {
+        "key": "tominaga-2012-imma-provisional",
+        "type": "article",
+        "title": "種名不明のソウシジュニセハマキ（新称）の沖縄からの報告",
+        "authors": [
+          "富永智"
+        ],
+        "year": "2012",
+        "journal": "蛾類通信",
+        "issue": "264",
+        "pages": "341–343",
+        "url": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5",
+        "pageLinks": {
+          "p. 341": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5",
+          "p. 342": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=6",
+          "pp. 341–343": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5"
+        },
+        "references": [
+          "富永 (2012)",
+          "富永 (2012) p. 341–343"
+        ]
+      },
+      {
+        "key": "matsumoto-2005-akasaka-aphids",
+        "type": "article",
+        "title": "赤坂御用地のアブラムシ",
+        "authors": [
+          "松本嘉幸"
+        ],
+        "year": "2005",
+        "journal": "国立科学博物館専報",
+        "volume": "39",
+        "pages": "409–417",
+        "url": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf",
+        "pageLinks": {
+          "p. 409": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=1",
+          "p. 411": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3",
+          "p. 413": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=5",
+          "pp. 409, 411, 413": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3"
+        }
+      }
+    ],
+    "old_text": "      \"p. 51\": \"https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15\"",
+    "new_text": "      \"p. 51\": \"https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15\",\n      \"p. 41\": \"https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=5\",\n      \"p. 42\": \"https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=6\"",
+    "append_text": "  {\n    \"key\": \"mtow-yoshii-tsutsumi-2022-apriona\",\n    \"type\": \"article\",\n    \"title\": \"福島県で最近発見された外来カミキリ Apriona swainsoni swainsoni（Hope, 1840）（コウチュウ目・カミキリムシ科・フトカミキリ亜科）の分布，食害および後食に関する予備的な報告\",\n    \"authors\": [\n      \"武藤将道\",\n      \"吉井重幸\",\n      \"塘 忠顕\"\n    ],\n    \"year\": \"2022\",\n    \"journal\": \"昆蟲（ニューシリーズ）\",\n    \"volume\": \"25\",\n    \"issue\": \"1\",\n    \"pages\": \"18-24\",\n    \"doi\": \"10.20848/kontyu.25.1_18\",\n    \"url\": \"https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_article/-char/ja\",\n    \"pageLinks\": {\n      \"p. 19\": \"https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=2\",\n      \"Fig. 3C\": \"https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5\",\n      \"p. 19, Fig. 3C\": \"https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5\",\n      \"p. 22\": \"https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5\"\n    }\n  },\n  {\n    \"key\": \"nagano-2018-protegira\",\n    \"type\": \"article\",\n    \"title\": \"病害虫発生予察特殊報 第3号（トチュウウスクモヨトウ）\",\n    \"authors\": [\n      \"長野県病害虫防除所\"\n    ],\n    \"year\": \"2018\",\n    \"journal\": \"病害虫発生予察特殊報\",\n    \"issue\": \"3\",\n    \"pages\": \"1–2\",\n    \"url\": \"https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf\",\n    \"pageLinks\": {\n      \"pp. 1–2\": \"https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf#page=1\",\n      \"p. 1–2\": \"https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf#page=1\"\n    }\n  },\n  {\n    \"key\": \"sasaki-2021-aphis-hypochoeridis\",\n    \"type\": \"article\",\n    \"title\": \"First record of Aphis hypochoeridis (Hemiptera, Aphididae) from Hokkaido, Japan, with notes on attending ants\",\n    \"authors\": [\n      \"Sasaki, D.\"\n    ],\n    \"year\": \"2021\",\n    \"journal\": \"Japanese Journal of Entomology (New Series)\",\n    \"volume\": \"24\",\n    \"issue\": \"3\",\n    \"pages\": \"64–66\",\n    \"doi\": \"10.20848/kontyu.24.3_64\",\n    \"url\": \"https://researchmap.jp/daisuke_sasaki/published_papers/32727587/attachment_file.pdf\",\n    \"pageLinks\": {\n      \"pp. 64–65\": \"https://researchmap.jp/daisuke_sasaki/published_papers/32727587/attachment_file.pdf#page=1\"\n    }\n  },\n  {\n    \"key\": \"kawada-yamashita-1992-longistigma\",\n    \"type\": \"article\",\n    \"title\": \"フウナガマダラオオアブラムシの日本からの発見\",\n    \"authors\": [\n      \"河田和雄\",\n      \"山下泉\"\n    ],\n    \"year\": \"1992\",\n    \"journal\": \"日本応用動物昆虫学会誌\",\n    \"volume\": \"36\",\n    \"issue\": \"4\",\n    \"pages\": \"247-251\",\n    \"doi\": \"10.1303/jjaez.36.247\",\n    \"url\": \"https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf\",\n    \"pageLinks\": {\n      \"p. 247\": \"https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=1\",\n      \"p. 248\": \"https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=2\",\n      \"pp. 247–248\": \"https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=1\"\n    }\n  },\n  {\n    \"key\": \"sugiura-abe-makino-2006-hibiscus\",\n    \"type\": \"article\",\n    \"title\": \"Loss of extrafloral nectary on an oceanic island plant and its consequences for herbivory\",\n    \"authors\": [\n      \"Shinji Sugiura\",\n      \"Tetsuto Abe\",\n      \"Shun'ichi Makino\"\n    ],\n    \"year\": \"2006\",\n    \"journal\": \"American Journal of Botany\",\n    \"volume\": \"93\",\n    \"issue\": \"3\",\n    \"pages\": \"491–495\",\n    \"doi\": \"10.3732/ajb.93.3.491\",\n    \"url\": \"https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.93.3.491\",\n    \"references\": [\n      \"Sugiura, Abe & Makino (2006) American Journal of Botany 93(3):491–495, p.492–493, doi:10.3732/ajb.93.3.491\",\n      \"Sugiura, Abe & Makino (2006) American Journal of Botany 93(3):491–495, doi:10.3732/ajb.93.3.491\"\n    ],\n    \"pageLinks\": {\n      \"pp. 492–493\": \"https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.93.3.491\"\n    }\n  },\n  {\n    \"key\": \"kawakita-et-al-2024-ogasawara-pollinators\",\n    \"type\": \"article\",\n    \"title\": \"小笠原諸島固有植物の送粉者（予報）\",\n    \"authors\": [\n      \"川北篤\",\n      \"武田和也\",\n      \"望月昂\",\n      \"田村ゆり\",\n      \"砂川勇太\",\n      \"宮本通\"\n    ],\n    \"year\": \"2024\",\n    \"journal\": \"小笠原研究年報\",\n    \"volume\": \"47\",\n    \"pages\": \"25–36\",\n    \"url\": \"https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf\",\n    \"pageLinks\": {\n      \"p. 29\": \"https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5\",\n      \"Fig. 1\": \"https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5\",\n      \"p. 29, Fig. 1I\": \"https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5\"\n    },\n    \"references\": [\n      \"川北篤・武田和也・望月昂・田村ゆり・砂川勇太・宮本通（2024）小笠原諸島固有植物の送粉者（予報）．小笠原研究年報 47:25–36.\"\n    ]\n  },\n  {\n    \"key\": \"wachi-matsui-naiki-2026-maruca\",\n    \"type\": \"article\",\n    \"title\": \"First records of Maruca amboinalis (Felder, Felder & Rogenhofer, 1875) (Lepidoptera, Crambidae) from mangrove habitats, and additional host-plant records from Iriomote Island, southern Japan\",\n    \"authors\": [\n      \"Nakatada Wachi\",\n      \"Yuki Matsui\",\n      \"Akiyo Naiki\"\n    ],\n    \"year\": \"2026\",\n    \"journal\": \"Check List\",\n    \"volume\": \"22\",\n    \"issue\": \"3\",\n    \"pages\": \"448–457\",\n    \"doi\": \"10.15560/22.3.448\",\n    \"url\": \"https://checklist.pensoft.net/article/181971\",\n    \"pageLinks\": {\n      \"pp. 451–452, fig. 3\": \"https://checklist.pensoft.net/article/181971\"\n    }\n  },\n  {\n    \"key\": \"yamaji-et-al-2014-fagus\",\n    \"type\": \"article\",\n    \"title\": \"太平洋型および日本海型ブナ林におけるブナ属の堅果食性小蛾類の多様性\",\n    \"authors\": [\n      \"Yamaji T\",\n      \"Komai F\",\n      \"Aizawa M\",\n      \"Ohoka T\",\n      \"Ohkubo T\"\n    ],\n    \"year\": \"2014\",\n    \"journal\": \"日本森林学会誌\",\n    \"volume\": \"96\",\n    \"pages\": \"323–332\",\n    \"doi\": \"10.4005/jjfs.96.323\",\n    \"url\": \"https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf\",\n    \"pageLinks\": {\n      \"p. 327\": \"https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=5\",\n      \"p. 329\": \"https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=7\",\n      \"pp. 327, 329, 表3\": \"https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=7\"\n    }\n  },\n  {\n    \"key\": \"yoshiyasu-2011-northern-kyoto-insects\",\n    \"type\": \"chapter\",\n    \"title\": \"京都府北部沿岸地域で注目される昆虫類\",\n    \"authors\": [\n      \"吉安 裕\"\n    ],\n    \"year\": \"2011\",\n    \"journal\": \"京都府北部における地域学術情報の集積と探求拠点―自然系博物館への期待― 2011年12月17日京都府立大学公開シンポジウム\",\n    \"pages\": \"6\",\n    \"url\": \"https://www2.kpu.ac.jp/life_environ/app_entom/ACTR%202011.pdf\",\n    \"pageLinks\": {\n      \"p. 6\": \"https://www2.kpu.ac.jp/life_environ/app_entom/ACTR%202011.pdf#page=7\"\n    }\n  },\n  {\n    \"key\": \"tominaga-2012-imma-provisional\",\n    \"type\": \"article\",\n    \"title\": \"種名不明のソウシジュニセハマキ（新称）の沖縄からの報告\",\n    \"authors\": [\n      \"富永智\"\n    ],\n    \"year\": \"2012\",\n    \"journal\": \"蛾類通信\",\n    \"issue\": \"264\",\n    \"pages\": \"341–343\",\n    \"url\": \"https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5\",\n    \"pageLinks\": {\n      \"p. 341\": \"https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5\",\n      \"p. 342\": \"https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=6\",\n      \"pp. 341–343\": \"https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5\"\n    },\n    \"references\": [\n      \"富永 (2012)\",\n      \"富永 (2012) p. 341–343\"\n    ]\n  },\n  {\n    \"key\": \"matsumoto-2005-akasaka-aphids\",\n    \"type\": \"article\",\n    \"title\": \"赤坂御用地のアブラムシ\",\n    \"authors\": [\n      \"松本嘉幸\"\n    ],\n    \"year\": \"2005\",\n    \"journal\": \"国立科学博物館専報\",\n    \"volume\": \"39\",\n    \"pages\": \"409–417\",\n    \"url\": \"https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf\",\n    \"pageLinks\": {\n      \"p. 409\": \"https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=1\",\n      \"p. 411\": \"https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3\",\n      \"p. 413\": \"https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=5\",\n      \"pp. 409, 411, 413\": \"https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3\"\n    }\n  },\n"
+  },
+  "held_source_only": [
+    {
+      "table": "hostplants",
+      "after": {
+        "record_id": "host-mtow2022-22652-yamahagi-adult",
+        "insect_id": "species-22652",
+        "plant_name": "ヤマハギ",
+        "plant_family": "マメ科",
+        "observation_type": "飼育",
+        "plant_part": "枝",
+        "life_stage": "成虫",
+        "reference": "mtow-yoshii-tsutsumi-2022-apriona p. 19, Fig. 3C",
+        "notes": "福島県郡山市・郡山駅2021年8月4日採集の雌成虫1個体の室内飼育 / 2021年8月8–27日の予備試験で数時間から一晩程度枝を与えて後食を確認 / 原報の植物同定は種階級（Lespedeza bicolor） / 野外での摂食記録ではない"
+      },
+      "source": "Apriona Mtow2022",
+      "strict_after": true,
+      "id": "host-mtow2022-22652-yamahagi-adult",
+      "before": null,
+      "before_sha": null,
+      "strict_before": false,
+      "classification": "addition",
+      "current_insect_sha": "8d536ed5ab98ad100196271e06e1a979d19ea5065ab49a58a73003173e5757ff",
+      "existing_H_count": 0,
+      "existing_N_count": 0,
+      "plant_route": {
+        "exact_profiles": [
+          {
+            "id": "plant-profile-001912",
+            "name": "Lespedeza bicolor var. bicolor",
+            "family": "マメ科",
+            "sha": "cf3ff8c776fc6e6ca55869059cc165a4d72db86039800e398663318e09f764b8"
+          }
+        ],
+        "existing_plant_literal_H_count": 84,
+        "existing_same_insect_plant": [],
+        "no_new_profile": true
+      },
+      "after_sha": "704fbadb5838abca14949773c53135ec9a97751a425605a226057a95ef4e0469"
+    },
+    {
+      "table": "hostplants",
+      "after": {
+        "record_id": "host-owada2006-0042-mizosoba",
+        "insect_id": "species-0042",
+        "plant_name": "ミゾソバ",
+        "plant_family": "タデ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "幼虫",
+        "reference": "owada-et-al-2006-imperial-palace-moths p. 42",
+        "notes": "吹上御苑 / ミゾソバ Persicaria thunbergii から2005年9月7–9日2雄1雌羽化 / タデ科の葉に潜る / 原著の Enteucha sp. / 変種未指定"
+      },
+      "source": "Owada2006",
+      "strict_after": true,
+      "id": "host-owada2006-0042-mizosoba",
+      "before": null,
+      "before_sha": null,
+      "strict_before": false,
+      "classification": "addition",
+      "current_insect_sha": "e7a9b5e46c42b2107835d50e80f6cfbfb312c8976914ded6cef7d2f5daa58131",
+      "existing_H_count": 0,
+      "existing_N_count": 0,
+      "plant_route": {
+        "exact_profiles": [
+          {
+            "id": "plant-profile-002948",
+            "name": "Persicaria thunbergii var. thunbergii",
+            "family": "タデ科",
+            "sha": "a93c50e9c1056e9d9e40568a6c0db6463dd7484e846d474e97380c89c553629e"
+          }
+        ],
+        "existing_plant_literal_H_count": 41,
+        "existing_same_insect_plant": [],
+        "no_new_profile": true
+      },
+      "after_sha": "aff7751ad1190ab0e4e4a1ef8cb2da87731573d095814e9353a71b46861df767"
+    }
+  ],
+  "source_citation_map": {
+    "Apriona Mtow2022": "Mtow et al. 2022 p19 Fig3C p22; DOI 10.20848/kontyu.25.1_18, bib key mtow-yoshii-tsutsumi-2022-apriona",
+    "Gressitt Kimoto1963": "Gressitt & Kimoto 1963, Pacific Insects Monograph 1B:301–1026, pp470,482,489; https://hbs.bishopmuseum.org/pim/index.html; exact PDF SHA3e2264c3… root and D, current I tribe only",
+    "Nagano2018": "Nagano 2018 pp1–2 exact Nagano field/rearing, bib key nagano-2018-protegira",
+    "Sasaki2021": "Sasaki2021 pp64–65, DOI10.20848/kontyu.24.3_64, bib key sasaki-2021-aphis-hypochoeridis",
+    "Kawada Yamashita1992": "Kawada & Yamashita1992 pp247–248, DOI10.1303/jjaez.36.247",
+    "Sugiura Abe Makino2006": "Sugiura et al2006 pp492–493, Fig2b; DOI10.3732/ajb.93.3.491",
+    "Kawakita2024": "Kawakita2024 p29 Fig1 A,C,D,E,F,G,H,I; root/d actual",
+    "Wachi Matsui Naiki2026": "Wachi et al2026 pp451–452 Fig3, DOI10.15560/22.3.448",
+    "Yamaji2014": "Yamaji et al2014 pp327,329 Table3, DOI10.4005/jjfs.96.323",
+    "Yoshiyasu2011": "Yoshiyasu2011 p6 ACTR symposium, explicit source-scope provisional",
+    "Owada2006": "Owada et al2006 pp41–42, existing bib key exact",
+    "Tominaga2012": "Tominaga2012 pp341–343 JHJ264, root corrected 全層食痕",
+    "Matsumoto2005": "Matsumoto2005 pp409,411,413; root D actual"
+  },
+  "sources": {
+    "atlas_D_H303_tribe_exact_candidate.json": {
+      "ledger": "/agent_notes/atlas_D_H303_tribe_exact_candidate.json"
+    },
+    "atlas_B_6139_Protegira_actual_H_candidate.json": {
+      "ledger": "/agent_notes/atlas_B_6139_Protegira_actual_H_candidate.json"
+    },
+    "atlas_B_Sasaki2021_23274_HN_candidate.json": {
+      "ledger": "/agent_notes/atlas_B_Sasaki2021_23274_HN_candidate.json"
+    },
+    "atlas_Family_H3258_sugiura2006_four_candidates.json": {
+      "ledger": "/agent_notes/atlas_Family_H3258_sugiura2006_four_candidates.json"
+    },
+    "atlas_Family_Kawakita2024_fig1_candidates.json": {
+      "ledger": "/agent_notes/atlas_Family_Kawakita2024_fig1_candidates.json"
+    },
+    "atlas_D_3375_Wachi2026_H1_candidate.json": {
+      "ledger": "/agent_notes/atlas_D_3375_Wachi2026_H1_candidate.json"
+    },
+    "atlas_D_1289_Yamaji2014_H2_candidates.json": {
+      "ledger": "/agent_notes/atlas_D_1289_Yamaji2014_H2_candidates.json"
+    },
+    "atlas_D_2870_Yoshiyasu2011_H1_candidate.json": {
+      "ledger": "/agent_notes/atlas_D_2870_Yoshiyasu2011_H1_candidate.json"
+    },
+    "atlas_A_0042_0101_0106_dispositions.json": {
+      "ledger": "/agent_notes/atlas_A_0042_0101_0106_dispositions.json"
+    },
+    "atlas_B_Owada0121_0122_H2_candidates.json": {
+      "ledger": "/agent_notes/atlas_B_Owada0121_0122_H2_candidates.json"
+    },
+    "atlas_B_2566_Tominaga2012_H1_candidate.json": {
+      "ledger": "/agent_notes/atlas_B_2566_Tominaga2012_H1_candidate.json"
+    },
+    "atlas_D_Dysaphis_Rostria_H3_hold_2005_candidate.json": {
+      "ledger": "/agent_notes/atlas_D_Dysaphis_Rostria_H3_hold_2005_candidate.json"
+    },
+    "atlas_D_Apriona_H5_root_approved_e7a35ed_exact.json": {
+      "ledger": "/agent_notes/atlas_D_Apriona_H5_root_approved_e7a35ed_exact.json"
+    },
+    "atlas_D_H21539_root_approved_H2_exact_e7a35ed.json": {
+      "ledger": "/agent_notes/atlas_D_H21539_root_approved_H2_exact_e7a35ed.json"
+    }
+  },
+  "guard_notes": [
+    "Plant profile mismatch with broader source species: ヤマハギ Lespedeza bicolor and ミゾソバ Persicaria thunbergii are species-level source; retain literal JP plant label, never infer nominate variety. Reverse route must show source-qualified broad identity, not claim narrower rank; hold if route forces it.",
+    "No profile for トチュウ/フウ/モミジバフウ/テリハハマボウ/サクラ/ソウシジュ; only existing source literal H routes or legitimate new literal route, never fabricate P. Kawakita A シマツレサギソウ no P and N only. Adult flower visits N only; no H reverse list.",
+    "Kawakita I direct leaf feeding new exact オガサワラボチョウジ; preserve broader ボチョウジ H002162. No efficacy claim from pollen attachment.",
+    "Existing Owada bibliography key currently only p51 pageLink; add p41 and p42 exact, preserve existing fields.",
+    "Root-directed stable production IDs revised; Sugiura Fig2b photographs larva inside bud, not bite. Exact feeding evidence from methods/results; no photo overclaim.",
+    "Apriona I22652 notes only remove exact stale sentence, preserve unrelated 日本列島の甲虫全種目録(2026)参照。",
+    "Root final guard: exact Japanese literal reverse route resolves to narrower nominate variety profiles; hold these two H rows as source-only evidence; no source rank extrapolation or P edits.",
+    "Six approved host note strings converted to identical public canonical segments (。→ / separators only), no removed evidence or other field changes."
+  ],
+  "noteformat_approval_sha256": "bf6e2e790cff10095d9ec42a5364d20ebec2ee94b4421b94f338003f4c8a55ae",
+  "noteformat_changes": [
+    {
+      "id": "host-kawakita2024-4527-I",
+      "previous_after_sha": "4317c84c44ff371ffc0e334debe70dcbf969c8b68bd7534256b071d6f9a44178",
+      "after_sha": "7204ca7ecd4614dd9306d458b9ef991abfdf1b69cadf24d96fccc5490a5712fd"
+    },
+    {
+      "id": "hostplant-wachi-matsui-naiki2026-3375-derris-trifoliata",
+      "previous_after_sha": "2c27605a9f1bd4eb5370e81bfc639194618ddaa8aa479bfee38857308b7f051c",
+      "after_sha": "a489876da0ab8bbee7aad23b72a31e92084285bfdab3185e545f0a84f9eb7222"
+    },
+    {
+      "id": "hostplant-yamaji2014-1289-fagus-crenata",
+      "previous_after_sha": "5982eadf7a4f6ddadfe76e07a49e927ed6af78525e1ed403ff0b0297d84bbe45",
+      "after_sha": "b66d2a49d860a5fc273f5f8b788ca2806d9df7d719b39f9c25be2317493c545b"
+    },
+    {
+      "id": "hostplant-yamaji2014-1289-fagus-japonica",
+      "previous_after_sha": "932fcee7af603425dddfaff93146ccd30d4c6659a5d43a5f5123d496ca076994",
+      "after_sha": "71e54521dfdfc9b66bd9fd1a858cb1c01952210c27de05c12205373bacddccd3"
+    },
+    {
+      "id": "hostplant-yoshiyasu2011-2870-okahijiki",
+      "previous_after_sha": "2ccd64bdcb4d890b57fa4d6a5a6714222470f6b415763c8ff5413506bc7a7582",
+      "after_sha": "b407e009420fceffaaaa901e674a669d8ba6da36e16bc4fc4d4448dd6aa2eec6"
+    },
+    {
+      "id": "host-matsumoto2005-21386-20030718",
+      "previous_after_sha": "9ad328ff6ff4df8a32c48af3e8baf0178c4c729cd7067ef8a9cbc3a495c883ff",
+      "after_sha": "28a4042214db9c5d8b4fe23eb9ce4d860130e1c762492aa7069f3597357199dc"
+    }
+  ]
+}

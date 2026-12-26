@@ -123,7 +123,16 @@ const resolveReference = (source) => {
 
   const pageSuffix = raw.match(/^(.*?)\s+((?:PDF\s+)?pp?\.\s*[0-9０-９].*)$/i);
   const entry = pageSuffix && getBibliographyEntry(pageSuffix[1]);
-  return { raw, entry, location: entry ? pageSuffix[2] : '' };
+  if (entry) return { raw, entry, location: pageSuffix[2] };
+
+  // A standalone figure locator is only recognized when explicitly mapped
+  // by the verified bibliography; do not guess links from arbitrary text.
+  const figureSuffix = raw.match(/^(.*?)\s+(Figs?\.\s*[0-9０-９].*)$/i);
+  const figureEntry = figureSuffix && getBibliographyEntry(figureSuffix[1]);
+  if (figureEntry?.pageLinks && Object.hasOwn(figureEntry.pageLinks, figureSuffix[2])) {
+    return { raw, entry: figureEntry, location: figureSuffix[2] };
+  }
+  return { raw, entry: null, location: '' };
 };
 
 // 一覧・詳細・静的ページで、同じ出典に対して同じ掲載箇所を開く。

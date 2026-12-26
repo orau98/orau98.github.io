@@ -4307,7 +4307,7 @@ species-22648,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜�
 species-2265,Tortricidae,ハマキガ科,Olethreutinae,ヒメハマキガ亜科,Eucosmini,モグリヒメハマキガ族,Eucosma,,yasudai,,Nasu,1982,コゲチャスソモンヒメハマキ,,,,"Eucosma yasudai Nasu, 1982",,,
 species-22650,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,japonica,,Thomson,1878,クワカミキリ,,,,"Apriona (Apriona) japonica Thomson, 1878",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
 species-22651,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,nobuoi,,Breuning & K. Ohbayashi,1966,オキナワクワカミキリ,,,,"Apriona (Apriona) nobuoi Breuning & K. Ohbayashi, 1966",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
-species-22652,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,swainsoni,swainsoni,(Hope),1840,サビイロクワカミキリ,,,,"Apriona (Apriona) swainsoni swainsoni (Hope, 1840)",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。
+species-22652,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,swainsoni,swainsoni,(Hope),1840,サビイロクワカミキリ,,,,"Apriona (Apriona) swainsoni swainsoni (Hope, 1840)",,,日本列島の甲虫全種目録(2026)参照。
 species-22653,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Apriona,Apriona,yayeyamai,,Breuning,1976,イシガキクワカミキリ,,,,"Apriona (Apriona) yayeyamai Breuning, 1976",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
 species-22654,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Batocera,,lineolata,,Chevrolat,1852,シロスジカミキリ,,,,"Batocera lineolata Chevrolat, 1852",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
 species-22655,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Batocerini,,Batocera,,rubus,,(Linnaeus),1758,イチジクカミキリ,,,,"Batocera rubus (Linnaeus, 1758)",,,日本列島の甲虫全種目録(2026)参照。寄主植物情報は日本産カミキリムシにもとづく。
@@ -9010,7 +9010,7 @@ species-H299,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,
 species-H300,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,indica,,(Gmelin),1790,ウリハムシ,,,,"Aulacophora indica (Gmelin, 1790)",,,
 species-H301,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,lewisii,,Baly,1886,ヒメクロウリハムシ,,,,"Aulacophora lewisii Baly, 1886",,,
 species-H302,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,loochooensis,,Chûjô,1957,ルリバネウリハムシ,,,,"Aulacophora loochooensis Chûjô, 1957",,,
-species-H303,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,ノミハムシ族,Aulacophora,,nigripennis,,,,クロウリハムシ,,,,Aulacophora nigripennis,,日本列島の甲虫全種目録(2026)では「クロウリハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。,
+species-H303,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,nigripennis,,,,クロウリハムシ,,,,Aulacophora nigripennis,,日本列島の甲虫全種目録(2026)では「クロウリハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。,
 species-H304,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,nigripennis,nitidipennis,Chûjô,1935,クロウリハムシ　奄美沖縄亜種,,,,"Aulacophora nigripennis nitidipennis Chûjô, 1935",,,
 species-H305,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Aulacophora,,nigripennis,ohnoi,Bezdek &Beenen,2010,クロウリハムシ　伊豆諸島亜種,,,,"Aulacophora nigripennis ohnoi Bezdek &Beenen, 2010",,,
 species-H306,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Cerophysa,,miyatakei,,(Kimoto & Gressitt),1966,オキナワヒメナガハムシ,,,,"Cerophysa miyatakei (Kimoto & Gressitt, 1966)","Cerophysa miyatakei Kimoto & Gressitt, 1966",,
