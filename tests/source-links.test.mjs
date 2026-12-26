@@ -215,6 +215,14 @@ test('all configured page locators resolve identically for links and citation la
   assert.ok(pages > 0);
 });
 
+test('verified standalone figure locators resolve exactly without guessing unlisted figures', () => {
+  const source='mtow-yoshii-tsutsumi-2022-apriona Fig. 3C';
+  const link='https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5';
+  assert.equal(getSourceLink(source),link);
+  assert.equal(getReferenceMeta(source).key,source);
+  assert.equal(getCompactReferenceMeta(source).location,'Fig. 3C');
+  assert.equal(getSourceLink('mtow-yoshii-tsutsumi-2022-apriona Fig. 99Z'),null);
+});
 test('unknown source labels never resolve through inherited object properties', () => {
   for (const raw of ['constructor', 'toString', '__proto__', null, 42]) {
     assert.equal(getSourceLink(raw), null);

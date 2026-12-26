@@ -5415,7 +5415,9 @@ export const additionalBibliography = [
     "pages": "37–136",
     "url": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf",
     "pageLinks": {
-      "p. 51": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15"
+      "p. 51": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15",
+      "p. 41": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=5",
+      "p. 42": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=6"
     }
   },
   {
@@ -5493,6 +5495,234 @@ export const additionalBibliography = [
       "pp. 220–221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
       "p. 220": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
       "p. 221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=13"
+    }
+  },
+  {
+    "key": "mtow-yoshii-tsutsumi-2022-apriona",
+    "type": "article",
+    "title": "福島県で最近発見された外来カミキリ Apriona swainsoni swainsoni（Hope, 1840）（コウチュウ目・カミキリムシ科・フトカミキリ亜科）の分布，食害および後食に関する予備的な報告",
+    "authors": [
+      "武藤将道",
+      "吉井重幸",
+      "塘 忠顕"
+    ],
+    "year": "2022",
+    "journal": "昆蟲（ニューシリーズ）",
+    "volume": "25",
+    "issue": "1",
+    "pages": "18-24",
+    "doi": "10.20848/kontyu.25.1_18",
+    "url": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_article/-char/ja",
+    "pageLinks": {
+      "p. 19": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=2",
+      "Fig. 3C": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5",
+      "p. 19, Fig. 3C": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5",
+      "p. 22": "https://www.jstage.jst.go.jp/article/kontyu/25/1/25_22-007/_pdf#page=5"
+    }
+  },
+  {
+    "key": "nagano-2018-protegira",
+    "type": "article",
+    "title": "病害虫発生予察特殊報 第3号（トチュウウスクモヨトウ）",
+    "authors": [
+      "長野県病害虫防除所"
+    ],
+    "year": "2018",
+    "journal": "病害虫発生予察特殊報",
+    "issue": "3",
+    "pages": "1–2",
+    "url": "https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf",
+    "pageLinks": {
+      "pp. 1–2": "https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf#page=1",
+      "p. 1–2": "https://www.pref.nagano.lg.jp/bojo/joho/byogaichu/documents/tokusyuhou3gou.pdf#page=1"
+    }
+  },
+  {
+    "key": "sasaki-2021-aphis-hypochoeridis",
+    "type": "article",
+    "title": "First record of Aphis hypochoeridis (Hemiptera, Aphididae) from Hokkaido, Japan, with notes on attending ants",
+    "authors": [
+      "Sasaki, D."
+    ],
+    "year": "2021",
+    "journal": "Japanese Journal of Entomology (New Series)",
+    "volume": "24",
+    "issue": "3",
+    "pages": "64–66",
+    "doi": "10.20848/kontyu.24.3_64",
+    "url": "https://researchmap.jp/daisuke_sasaki/published_papers/32727587/attachment_file.pdf",
+    "pageLinks": {
+      "pp. 64–65": "https://researchmap.jp/daisuke_sasaki/published_papers/32727587/attachment_file.pdf#page=1"
+    }
+  },
+  {
+    "key": "kawada-yamashita-1992-longistigma",
+    "type": "article",
+    "title": "フウナガマダラオオアブラムシの日本からの発見",
+    "authors": [
+      "河田和雄",
+      "山下泉"
+    ],
+    "year": "1992",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "36",
+    "issue": "4",
+    "pages": "247-251",
+    "doi": "10.1303/jjaez.36.247",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf",
+    "pageLinks": {
+      "p. 247": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=1",
+      "p. 248": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=2",
+      "pp. 247–248": "https://www.jstage.jst.go.jp/article/jjaez1957/36/4/36_4_247/_pdf#page=1"
+    }
+  },
+  {
+    "key": "sugiura-abe-makino-2006-hibiscus",
+    "type": "article",
+    "title": "Loss of extrafloral nectary on an oceanic island plant and its consequences for herbivory",
+    "authors": [
+      "Shinji Sugiura",
+      "Tetsuto Abe",
+      "Shun'ichi Makino"
+    ],
+    "year": "2006",
+    "journal": "American Journal of Botany",
+    "volume": "93",
+    "issue": "3",
+    "pages": "491–495",
+    "doi": "10.3732/ajb.93.3.491",
+    "url": "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.93.3.491",
+    "references": [
+      "Sugiura, Abe & Makino (2006) American Journal of Botany 93(3):491–495, p.492–493, doi:10.3732/ajb.93.3.491",
+      "Sugiura, Abe & Makino (2006) American Journal of Botany 93(3):491–495, doi:10.3732/ajb.93.3.491"
+    ],
+    "pageLinks": {
+      "pp. 492–493": "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.93.3.491"
+    }
+  },
+  {
+    "key": "kawakita-et-al-2024-ogasawara-pollinators",
+    "type": "article",
+    "title": "小笠原諸島固有植物の送粉者（予報）",
+    "authors": [
+      "川北篤",
+      "武田和也",
+      "望月昂",
+      "田村ゆり",
+      "砂川勇太",
+      "宮本通"
+    ],
+    "year": "2024",
+    "journal": "小笠原研究年報",
+    "volume": "47",
+    "pages": "25–36",
+    "url": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf",
+    "pageLinks": {
+      "p. 29": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5",
+      "Fig. 1": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5",
+      "p. 29, Fig. 1I": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf#page=5"
+    },
+    "references": [
+      "川北篤・武田和也・望月昂・田村ゆり・砂川勇太・宮本通（2024）小笠原諸島固有植物の送粉者（予報）．小笠原研究年報 47:25–36."
+    ]
+  },
+  {
+    "key": "wachi-matsui-naiki-2026-maruca",
+    "type": "article",
+    "title": "First records of Maruca amboinalis (Felder, Felder & Rogenhofer, 1875) (Lepidoptera, Crambidae) from mangrove habitats, and additional host-plant records from Iriomote Island, southern Japan",
+    "authors": [
+      "Nakatada Wachi",
+      "Yuki Matsui",
+      "Akiyo Naiki"
+    ],
+    "year": "2026",
+    "journal": "Check List",
+    "volume": "22",
+    "issue": "3",
+    "pages": "448–457",
+    "doi": "10.15560/22.3.448",
+    "url": "https://checklist.pensoft.net/article/181971",
+    "pageLinks": {
+      "pp. 451–452, fig. 3": "https://checklist.pensoft.net/article/181971"
+    }
+  },
+  {
+    "key": "yamaji-et-al-2014-fagus",
+    "type": "article",
+    "title": "太平洋型および日本海型ブナ林におけるブナ属の堅果食性小蛾類の多様性",
+    "authors": [
+      "Yamaji T",
+      "Komai F",
+      "Aizawa M",
+      "Ohoka T",
+      "Ohkubo T"
+    ],
+    "year": "2014",
+    "journal": "日本森林学会誌",
+    "volume": "96",
+    "pages": "323–332",
+    "doi": "10.4005/jjfs.96.323",
+    "url": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf",
+    "pageLinks": {
+      "p. 327": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=5",
+      "p. 329": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=7",
+      "pp. 327, 329, 表3": "https://www.jstage.jst.go.jp/article/jjfs/96/6/96_323/_pdf#page=7"
+    }
+  },
+  {
+    "key": "yoshiyasu-2011-northern-kyoto-insects",
+    "type": "chapter",
+    "title": "京都府北部沿岸地域で注目される昆虫類",
+    "authors": [
+      "吉安 裕"
+    ],
+    "year": "2011",
+    "journal": "京都府北部における地域学術情報の集積と探求拠点―自然系博物館への期待― 2011年12月17日京都府立大学公開シンポジウム",
+    "pages": "6",
+    "url": "https://www2.kpu.ac.jp/life_environ/app_entom/ACTR%202011.pdf",
+    "pageLinks": {
+      "p. 6": "https://www2.kpu.ac.jp/life_environ/app_entom/ACTR%202011.pdf#page=7"
+    }
+  },
+  {
+    "key": "tominaga-2012-imma-provisional",
+    "type": "article",
+    "title": "種名不明のソウシジュニセハマキ（新称）の沖縄からの報告",
+    "authors": [
+      "富永智"
+    ],
+    "year": "2012",
+    "journal": "蛾類通信",
+    "issue": "264",
+    "pages": "341–343",
+    "url": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5",
+    "pageLinks": {
+      "p. 341": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5",
+      "p. 342": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=6",
+      "pp. 341–343": "https://publ.moth.jp/tsushin/251-300/jhj264.pdf#page=5"
+    },
+    "references": [
+      "富永 (2012)",
+      "富永 (2012) p. 341–343"
+    ]
+  },
+  {
+    "key": "matsumoto-2005-akasaka-aphids",
+    "type": "article",
+    "title": "赤坂御用地のアブラムシ",
+    "authors": [
+      "松本嘉幸"
+    ],
+    "year": "2005",
+    "journal": "国立科学博物館専報",
+    "volume": "39",
+    "pages": "409–417",
+    "url": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf",
+    "pageLinks": {
+      "p. 409": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=1",
+      "p. 411": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3",
+      "p. 413": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=5",
+      "pp. 409, 411, 413": "https://www.kahaku.go.jp/albums/abm.php?d=2960&f=abm00003991.pdf&n=p409.pdf#page=3"
     }
   },
 ];

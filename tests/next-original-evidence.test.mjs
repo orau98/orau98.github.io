@@ -1,3 +1,4 @@
+import {projectSourceAdditionsPriorRaw} from './helpers/twenty-second-source-additions-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -16,7 +17,7 @@ function audit(table){
  const [key,sha,m,d]=configs[table];const json=fs.readFileSync(path.join(ROOT,'data/source_audits/next-original-'+table+'-2026-12-23.json'));assert.equal(crypto.createHash('sha256').update(json).digest('hex'),sha);
  const j=JSON.parse(json);assert.deepEqual(j.counts,{modified:m,removed:d});assert.equal(j.changes.length,m+d);assert.equal(new Set(j.changes.map(c=>c.id)).size,m+d);return {key,changes:j.changes};
 }
-const rows=table=>toObjects(parseCsv(fs.readFileSync(path.join(ROOT,'normalized_data',table+'.csv'),'utf8')));
+const rows=table=>toObjects(parseCsv(projectSourceAdditionsPriorRaw(fs.readFileSync(path.join(ROOT,'normalized_data',table+'.csv'),'utf8'),table)));
 const exact=(row,value)=>row&&Object.keys(row).filter(k=>k!=='__recordIndex').length===Object.keys(value).length&&Object.entries(value).every(([k,v])=>row[k]===v);
 function validate(table,list){
  const {key,changes}=audit(table),m=new Map(list.map(x=>[x[key],x]));assert.equal(m.size,list.length);

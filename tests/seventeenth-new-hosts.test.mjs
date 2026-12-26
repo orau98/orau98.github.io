@@ -26,7 +26,14 @@ test('five source-qualified additions and one emergence note preserve every prio
 });
 test('original source links resolve exact locations and bibliographic titles',()=>{
  const path='src/utils/bibliographySupplement.js',b=projectMenippusPriorBib(path,read(path));assert.equal(sha(b),newHosts.bibliography.after_sha256);const before=projectNewHostPriorBib(path,b,{strict:true});assert.equal(sha(before),newHosts.bibliography.before_sha256);assert.throws(()=>projectNewHostPriorBib(path,Buffer.concat([b,Buffer.from('\n')]),{strict:true}));
- for(const [key,s] of Object.entries(newHosts.sources)){const e=getBibliographyEntry(key);assert.deepEqual(e,s);}
+ for(const [key,s] of Object.entries(newHosts.sources)){
+  const e=getBibliographyEntry(key);
+  if(key==='owada-et-al-2006-imperial-palace-moths'){
+   assert.deepEqual(e,{...s,pageLinks:{...s.pageLinks,
+    'p. 41':'https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=5',
+    'p. 42':'https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=6'}});
+  }else assert.deepEqual(e,s);
+ }
  for(const c of newHosts.tables.hostplants.rows){const a=c.after;assert.equal(getReferenceMeta(a.reference).key,a.reference);assert.match(getSourceLink(a.reference),/#page=(15|3|4)$/);assert.equal(a.life_stage,'幼虫');}
  const m=new Map(newHosts.tables.hostplants.rows.map(c=>[c.after.insect_id,c.after]));
  assert.deepEqual(['species-0605','species-0606','species-0607'].map(i=>m.get(i).observation_type),['野外（国内）','飼育','野外（国内）']);

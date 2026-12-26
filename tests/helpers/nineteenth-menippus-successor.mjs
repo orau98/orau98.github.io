@@ -1,3 +1,4 @@
+import {projectSourceAdditionsPriorBib} from './twenty-second-source-additions-successor.mjs';
 import {projectTakizawaPriorRaw,projectTakizawaPriorRows} from './twentieth-takizawa-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -26,6 +27,7 @@ export function projectMenippusPriorRows(input,table){
  assert.equal(old.length,f.before_count);return old;
 }
 export function projectMenippusPriorBib(path,input,{strict=false}={}){
+ input=projectSourceAdditionsPriorBib(path,input);
  if(path!=='src/utils/bibliographySupplement.js')return input;
  const f=menippus.bibliography,hash=sha(input);if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact Menippus/Kato bibliography successor');return input;}
  const text=input.toString('utf8'),added=Object.values(menippus.sources).map(s=>'  '+JSON.stringify(s,null,2).replaceAll('\n','\n  ')+',\n').join('');assert(text.endsWith(added+'];\n'));
