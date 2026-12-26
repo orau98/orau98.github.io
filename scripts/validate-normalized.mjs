@@ -291,11 +291,15 @@ const recordMissing = (source, row) => {
   if (insectIds.has(id)) return;
   missingIds.push({ source, insect_id: id });
 };
+// Keep the existing missing foreign-key diagnostic and report even when a
+// historical full-row seal also rejects that malformed table. Invalid keys
+// remain fatal below; every table with valid keys must pass the seal.
+const allInsectReferencesValid = rows => rows.every(row => insectIds.has((row.insect_id || '').trim()));
 
 if (hostplantsPath) {
   const hostText = fs.readFileSync(hostplantsPath, 'utf-8');
   const hostRows = parseCsv(hostText);
-  verifyAdultEcologyHosts(ROOT, hostRows);
+  if (allInsectReferencesValid(hostRows)) verifyAdultEcologyHosts(ROOT, hostRows);
   hostRows.forEach((row) => {
     const insectId = cleanString(row.insect_id);
     const linkedInsect = insectsById.get(insectId);
@@ -395,8 +399,10 @@ if (hostplantsPath) {
 if (notesPath) {
   const notesText = fs.readFileSync(notesPath, 'utf-8');
   const noteRows = parseCsv(notesText);
-  verifyWinterNoteRows(ROOT, noteRows);
-  verifyAdultEcologyRows(ROOT, noteRows);
+  if (allInsectReferencesValid(noteRows)) {
+    verifyWinterNoteRows(ROOT, noteRows);
+    verifyAdultEcologyRows(ROOT, noteRows);
+  }
   noteRows.forEach((row) => {
     const recordId = cleanString(row.record_id);
     const insectId = cleanString(row.insect_id);

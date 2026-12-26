@@ -120,10 +120,15 @@ test('source taxonomy checks catch a moth mislabeled as butterfly literature', (
 test('a cited distribution voucher catalogue accession is not a subjective collection comment', () => {
   const row = { note_type:'分布', content:'井上寛コレクションの標本29-0104290として記録されている。', reference:'標本目録', page:'115' };
   assert.deepEqual(collectGeneralNoteIssues(row), []);
+  const slide = {...row, content:'宗林正人コレクションのスライド標本が記録されている（標本番号210103320）。'};
+  assert.deepEqual(collectGeneralNoteIssues(slide), []);
   for (const invalid of [
     {...row, content:row.content+'コレクションに加える珍品である。'},
     {...row, note_type:'生態情報'},
     {...row, reference:''},
-    {...row, page:''}
+    {...row, page:''},
+    {...slide, content:slide.content+'コレクションに加える珍品である。'},
+    {...slide, page:''},
+    {...slide, content:'宗林正人コレクションのスライド標本が記録されている。'}
   ]) assert.ok(collectGeneralNoteIssues(invalid).includes('collector_context'));
 });

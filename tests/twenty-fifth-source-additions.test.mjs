@@ -1,3 +1,4 @@
+import {projectLaterPriorBibEntry} from '../scripts/lib/laterSourceHistory.mjs';
 import { projectNext33PriorRaw, projectNext33PriorBib } from '../scripts/lib/next33History.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -49,7 +50,7 @@ test('four new bibliography records and six reference sources preserve exact pri
  assert.throws(()=>projectFuture8PriorBib('src/utils/bibliographySupplement.js',Buffer.concat([raw,Buffer.from('\n')]),{strict:true}));
  assert.equal(f.additions.length,4);assert.equal(f.updates.length,0);
  for(const e of f.additions){
-  assert.deepEqual(getBibliographyEntry(e.key),e,e.key);
+  assert.deepEqual(projectLaterPriorBibEntry(getBibliographyEntry(e.key)),e,e.key);
   for(const [loc,url] of Object.entries(e.pageLinks||{})){
    assert.equal(getSourceLink(e.key+' '+loc),url,e.key+' '+loc);
   }

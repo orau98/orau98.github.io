@@ -125,6 +125,15 @@ const resolveReference = (source) => {
   const entry = pageSuffix && getBibliographyEntry(pageSuffix[1]);
   if (entry) return { raw, entry, location: pageSuffix[2] };
 
+  // Non-numeric appendix locators (e.g. 資6-11-8) must be explicitly
+  // present in pageLinks for the exact bibliography key, not guessed.
+  const mappedPageSuffix = raw.match(/^(.*?)\s+(pp?\.\s*[^0-9０-９\s][^\r\n]*)$/i);
+  const mappedPageEntry = mappedPageSuffix && getBibliographyEntry(mappedPageSuffix[1]);
+  if (mappedPageSuffix && mappedPageEntry?.key === mappedPageSuffix[1] && mappedPageEntry.pageLinks &&
+      Object.hasOwn(mappedPageEntry.pageLinks, mappedPageSuffix[2])) {
+    return { raw, entry: mappedPageEntry, location: mappedPageSuffix[2] };
+  }
+
   // Standalone figure and plate locators are recognized only when explicitly
   // mapped by the verified bibliography; do not guess links from arbitrary text.
   const visualSuffix = raw.match(/^(.*?)\s+((?:Figs?\.\s*[0-9０-９]|Pls?\.\s*[IVXLCDM0-9０-９]).*)$/i);

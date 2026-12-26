@@ -1,3 +1,4 @@
+import { projectLaterPriorRows, projectLaterPriorRaw, projectLaterPriorBib } from './laterSourceHistory.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,6 +17,7 @@ export function readNext33Audit(root = defaultRoot) {
 // Only the exact latest audited postimages are reversible, and only in
 // historical validation. Never write this projection back to live data.
 export function projectNext33PriorRows(input, table, { root = defaultRoot, strict = false } = {}) {
+  input = projectLaterPriorRows(input, table, { root, strict });
   const fixture = readNext33Audit(root).tables[table];
   if (!fixture?.rows.length) return input;
   const key = fixture.id_key;
@@ -33,6 +35,7 @@ export function projectNext33PriorRows(input, table, { root = defaultRoot, stric
 }
 
 export function projectNext33PriorRaw(input, table, { root = defaultRoot, strict = false } = {}) {
+  input = projectLaterPriorRaw(input, table, { root, strict });
   const fixture = readNext33Audit(root).tables[table];
   if (!fixture?.rows.length) return input;
   if (sha(input) !== fixture.after_sha256) {
@@ -52,6 +55,7 @@ export function projectNext33PriorRaw(input, table, { root = defaultRoot, strict
 }
 
 export function projectNext33PriorBib(file, input, { root = defaultRoot, strict = false } = {}) {
+  input = projectLaterPriorBib(file, input, { root, strict });
   if (file !== 'src/utils/bibliographySupplement.js') return input;
   const fixture = readNext33Audit(root).bibliography;
   if (sha(input) !== fixture.after_sha256) {
