@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { readAdultEcologyAudit } from './lib/adultEcologyHistory.mjs';
 import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
 import crypto from 'node:crypto';
@@ -344,12 +345,49 @@ const tables = {
   hostplants: readTable(PATHS.hostplants),
   general_notes: readTable(PATHS.general_notes),
 };
+// 冊子54頁は種全体の記述。亜種別の4行を外した後継版であることを、
+// 台帳・元行・3項目の表示と正規化CSVで確認してから、当時の追加2件を照合する。
+function archivedSubspeciesRows() {
+  const file = path.join(DATA_ROOT, 'normalized_data/general_note_display_revisions.json');
+  if (!fs.existsSync(file)) return new Set();
+  const display = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const audit = readAdultEcologyAudit(ROOT);
+  const projected = audit.display_reviews.filter(row => row.source === 'hhb54');
+  const changes = audit.hosts.reviews.filter(row => row.source === 'hhb54').flatMap(r => r.rows);
+  if (projected.length !== 3 || changes.length !== 4) throw new Error('Unexpected HHB 54 audit');
+  if (!projected.some(({ before }) => Object.hasOwn(display, before.record_id))) return new Set();
+  for (const { before, after } of projected) {
+    const raw = tables.general_notes.byId.get(before.record_id);
+    if (!raw || !equal(plainRow(raw, tables.general_notes.parsed.header), before)
+      || !equal(display[before.record_id], [Object.values(before).slice(1), after.map(row => Object.values(row))])) {
+      throw new Error('Invalid HHB 54 display ' + before.record_id);
+    }
+  }
+  const archived = new Set();
+  for (const { before, after, decision } of changes) {
+    if (after || decision !== 'archive_unsupported' || before.reference !== SOURCE
+      || tables.hostplants.byId.has(before.record_id)
+      || tables.hostplants.rows.some(row => row.insect_id === before.insect_id
+        && row.plant_name === before.plant_name && row.reference === SOURCE)) {
+      throw new Error('Unexpected HHB subspecies record ' + before.record_id);
+    }
+    const old = actionGroups.hostplants.find(action => action.after?.record_id === before.record_id);
+    if (!old) continue;
+    if (old.before || !equal(old.after, before)) throw new Error('Invalid prior HHB record ' + before.record_id);
+    archived.add(before.record_id);
+  }
+  if (archived.size !== 2) throw new Error('HHB 54 record count mismatch');
+  return archived;
+}
+const retired = archivedSubspeciesRows();
 const states = [];
 for (const [tableName, actions] of Object.entries(actionGroups)) {
   for (const action of actions) {
     states.push({
       tableName,
-      ...classifyAction(action, tables[tableName], downstreamAfterByRecord),
+      ...(tableName === 'hostplants' && retired.has(action.after?.record_id)
+        ? { action, state: 'applied_downstream' }
+        : classifyAction(action, tables[tableName], downstreamAfterByRecord)),
     });
   }
 }
@@ -369,7 +407,8 @@ if (!pending.length) {
     state: hasDownstreamRows ? 'applied_downstream' : 'applied',
     changed: 0,
     ...(hasDownstreamRows ? {
-      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH, TWENTIETH_SUCCESSOR_PATH, TWENTY_FIRST_SUCCESSOR_PATH]
+      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH, TWENTIETH_SUCCESSOR_PATH, TWENTY_FIRST_SUCCESSOR_PATH,
+        ...(retired.size ? [path.join(ROOT, 'data/source_audits/adult-ecology-2026-12-26.json')] : [])]
         .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),

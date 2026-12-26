@@ -1,10 +1,11 @@
+import { beforeAdultEcologyRows } from './helpers/adult-ecology-history.mjs';
 import {projectSigeruiPriorCsv} from './helpers/tominaga2020-sigerui-successor.mjs';
 import {jhj40Fixture as f,projectJhj40Predecessor,projectJhj40PriorCsv} from './helpers/jhj40-successor.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');const rows=p=>toObjects(parseCsv(read(p))).map(({__recordIndex,...r})=>r);const adapt=r=>({...r,name:r.plant_name,plantPart:r.plant_part,lifeStage:r.life_stage});
 test('40 independently checked original conditions are exact and preserve independent related records and roles',()=>{
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
- const all=rows('../normalized_data/hostplants.csv'),by=new Map(all.map(r=>[r.record_id,r]));
+ const all=beforeAdultEcologyRows(rows('../normalized_data/hostplants.csv'),'hostplants'),by=new Map(all.map(r=>[r.record_id,r]));
  assert.equal(by.size,all.length);assert.equal(f.changes.length,40);assert.equal(f.preserved_independent_rows.length,28);
  for(const c of f.changes){assert.deepEqual(by.get(c.id),c.after,c.id);assert.equal(Object.keys(c.before).length,9);
  const delta=Object.keys(c.before).filter(k=>c.before[k]!==c.after[k]);

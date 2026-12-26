@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -42,7 +43,7 @@ assert.equal(h941.before.scientific_name,'Colasposoma auripenne (Motschulsky, 18
 
 for(const [table,[idField,digest,count]] of Object.entries(configs)){
  const raw=fs.readFileSync(path.join(ROOT,'normalized_data',table+'.csv'));
- const rows=toObjects(parseCsv(raw.toString('utf8')));
+ const rows=toObjects(parseCsv(beforeAdultEcologyRaw(raw, table).toString('utf8')));
  const bytes=fs.readFileSync(path.join(ROOT,'data/source_audits/additional-original-'+table+'-2026-12-23.json'));
  assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),digest);
  const ledger=JSON.parse(bytes);assert.equal(ledger.base_commit,'06c02e8e0961b0534809b9a7434b231c58c8a457');

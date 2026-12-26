@@ -1913,7 +1913,7 @@ export const additionalBibliography = [
   },
   {
     key: "ga-tsushin-121-p329-sugi",
-    title: "ヒノキを食とするケンモンキリガの幼虫",
+    title: "ヒノキを食樹とするケンモンキリガの幼虫",
     authors: ["杉繁郎"],
     year: "1983",
     issue: "121",

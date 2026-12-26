@@ -1,3 +1,4 @@
+import { beforeAdultEcologyDisplay } from './helpers/adult-ecology-history.mjs';
 import {projectSource7PriorRaw} from "./helpers/source7-production-successor.mjs";
 import {projectPage60Raw} from './helpers/standard-moth-note-page60-successor.mjs';
 import test from 'node:test';
@@ -21,7 +22,7 @@ import {createHash} from 'node:crypto';
 test('preserve exact preexisting adult and larval split for note-999968 while adding original fungus and page',()=>{
  const x=f.rows.find(z=>z.before.record_id==='note-999968');
  const fields=['insect_id','note_type','content','reference','page','year'];
- const prior=JSON.parse(fs.readFileSync(new URL('../normalized_data/general_note_display_revisions.json',import.meta.url)));
+ const prior=beforeAdultEcologyDisplay(fs.readFileSync(new URL('../normalized_data/general_note_display_revisions.json',import.meta.url)));
  const expectedOld=[["species-0937", "生態情報", "成虫は5〜8月に出現し、幼虫は各種植物の枯れ枝や朽ち木の樹皮下に潜入して糞を糸でつづる。やや乾いた環境を好む。", "日本産蛾類標準図鑑3", "", ""], [["note-999968", "species-0937", "生態情報", "幼虫は各種植物の枯れ枝や朽ち木の樹皮下に潜入して糞を糸でつづる。やや乾いた環境を好む。", "日本産蛾類標準図鑑3", "", ""], ["note-999968-adult-season", "species-0937", "出現時期", "成虫は5〜8月に出現する。", "日本産蛾類標準図鑑3", "", ""]]];
  const expectedNew=[["species-0937", "生態情報", "成虫は5〜8月に出現し、幼虫は各種植物の菌に侵されている枯れ枝や朽ち木の樹皮下に潜入して糞を糸でつづる。やや乾いた環境を好む。", "日本産蛾類標準図鑑3", "216", ""], [["note-999968", "species-0937", "生態情報", "幼虫は各種植物の菌に侵されている枯れ枝や朽ち木の樹皮下に潜入して糞を糸でつづる。やや乾いた環境を好む。", "日本産蛾類標準図鑑3", "216", ""], ["note-999968-adult-season", "species-0937", "出現時期", "成虫は5〜8月に出現する。", "日本産蛾類標準図鑑3", "216", ""]]];
  assert.deepEqual(prior[x.before.record_id],expectedNew);

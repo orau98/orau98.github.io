@@ -1,4 +1,5 @@
-const FULL_YEAR_MARKER = /一年中|1年中|周年|通年|年中/;
+// 「年間を通じて数回」は回数の説明で、各月の記録とは限らない。
+const FULL_YEAR_MARKER = /一年中|1年中|周年|通年|年中|(?:1|一)?年間?を通[じし][てた](?!(?:数|複数|何|[0-9一二三四五])回)/;
 const EMERGENCE_HINT_PATTERN = /(成虫|出現|羽化|発生|得られ|見られ|採れ|採集|越冬|越年|春の蛾|夏の蛾|秋の蛾|冬の蛾|周年|通年|年中)/;
 const FUZZY_SEASON_CUES = [
   { pattern: /(初春|早春)/, months: [2, 3] },
@@ -8,7 +9,7 @@ const FUZZY_SEASON_CUES = [
   { pattern: /(盛夏)/, months: [7, 8] },
   { pattern: /(晩夏|夏の終わり(?:頃)?)/, months: [8, 9] },
   { pattern: /(翌夏|夏にも|夏まで|夏ごろ|夏頃|夏に|夏の|夏型|夏季|夏期|夏)/, months: [6, 7, 8] },
-  { pattern: /(初秋)/, months: [9, 10] },
+  { pattern: /(初秋|秋口)/, months: [9, 10] },
   { pattern: /(晩秋)/, months: [10, 11] },
   { pattern: /(翌秋|秋にも|秋まで|秋ごろ|秋頃|秋に|秋の|秋型|秋季|秋期|秋)/, months: [9, 10, 11] },
   { pattern: /(初冬|晩冬|真冬|厳冬)/, months: [12, 1, 2] },
@@ -77,7 +78,20 @@ const collectFuzzyEmergenceHints = (primaryText, supplementalTexts = []) => {
     }).replace(DORMANT_SEASON, '').replace(/越冬|越夏|冬眠|夏眠/g, '').replace(ABSENT_SEASON, '');
     // An explicitly quoted migrant-form name is not itself an observation date.
     cueText = cueText.replace(/「[春夏秋冬]の移住虫」と呼ばれ/g, ' ');
-    if (hasCalendarMonth(text)) cueText = cueText.replace(/[春夏秋冬]型/g, '');
+    if (hasCalendarMonth(text)) {
+      // 図鑑の「春から秋（4〜10月）」などは、同じ記述中の明示月を優先する。
+      cueText = cueText.replace(/[春夏秋冬](?:型|世代|生)/g, '')
+        .replace(/(月に出現する)[（(]発生は(?:早|初|晩|盛)?[春夏秋冬][）)]/g, '$1')
+        .replace(/(?:[春夏秋冬]から)?[春夏秋冬](?=[（(]\d{1,2}(?:月?[〜～~-]\d{1,2})?月[）)])/g, '');
+    }
+    // 「春から秋」は夏を含む。両端の列挙（春と秋）や月の明記と区別する。
+    for (const [, start, end] of cueText.matchAll(/(?<![早初晩盛])(早春|初春|晩春|初夏|盛夏|晩夏|初秋|秋口|晩秋|初冬|晩冬|真冬|厳冬|[春夏秋冬])(?:季|期)?(?:から|[〜～~-])(早春|初春|晩春|初夏|盛夏|晩夏|初秋|秋口|晩秋|初冬|晩冬|真冬|厳冬|[春夏秋冬])(?!型|世代)/g)) {
+      if (start === end) continue;
+      const first = FUZZY_SEASON_CUES.find(({ pattern }) => pattern.test(start + 'に')).months;
+      const last = FUZZY_SEASON_CUES.find(({ pattern }) => pattern.test(end + 'に')).months;
+      for (const month of [...first, ...last]) addMonthPeriods(fuzzyMonths, fuzzyPeriods, month);
+      if (!last.includes(first.at(-1))) addBridgePeriodsUntilSeason(fuzzyMonths, fuzzyPeriods, first.at(-1), last);
+    }
     for (const { pattern, months } of FUZZY_SEASON_CUES) {
       if (!pattern.test(cueText)) continue;
       months.forEach((month) => addMonthPeriods(fuzzyMonths, fuzzyPeriods, month));
@@ -130,10 +144,10 @@ const UNPARSED_EXPLICIT_RANGE = new RegExp(
   String.raw`${DATE_PREFIX}${DATE}\s*(?:に?${APPEARANCE})?\s*${RANGE_MARK}[^、,。；;]{0,24}?${DATE}`,
   'g',
 );
-const ABSENCE = String.raw`\s*(?:頃|ごろ)?(?:以降|以後|まで)?(?:に(?:は|も)?|では?|は|も|の)?\s*(?:成虫[はが])?(?:(?:見られ|得られ|採集され|確認され|現れ|活動し|出現し|発生し|羽化し)(?:ない|なかった|ず)|活動せず|(?:採集)?記録[がは](?:ない|なかった))`;
+const ABSENCE = String.raw`\s*(?:頃|ごろ)?(?:以降|以後|まで)?(?:に(?:は|も)?|では?|は|も|の)?\s*(?:成虫[はが])?(?:姿を消(?:す|し|した)|(?:見られ|得られ|採集され|確認され|現れ|活動し|出現し|発生し|羽化し)(?:ない|なかった|ず)|活動せず|(?:採集)?記録[がは](?:ない|なかった))`;
 const NEGATED_APPEARANCE = new RegExp('^' + ABSENCE);
-const ABSENT_SEASON = new RegExp(String.raw`(?:翌(?:年の?)?)?(?:早|晩|初|盛)?[春夏秋冬](?:季|期)?${ABSENCE}`, 'g');
-const EXCEPTED_SEASON = /((?:早|晩|初|盛)?[春夏秋冬](?:季|期)?)を(?:除|のぞ)(?:き|く|いて)[、,]?\s*((?:ほぼ)?(?:通年|周年|一年中|年中)[^、,。！？;\r\n]*)?/g;
+const ABSENT_SEASON = new RegExp(String.raw`(?:翌(?:年の?)?)?(?:早|晩|初|盛)?[春夏秋冬](?:季|期)?(?:の[高低]温期)?${ABSENCE}`, 'g');
+const EXCEPTED_SEASON = /((?:早|晩|初|盛)?[春夏秋冬](?:季|期)?)(?:の(?:低温期|短い期間))?を(?:除|のぞ)(?:き|く|いて)[、,]?\s*((?:ほぼ|ほとんど)?(?:通年|周年|一年中|1年中|年中)[^、,。！？;\r\n]*)?/g;
 const DORMANT_SEASON = /(?:早|晩|初|盛)?[春夏秋冬](?:季|期)?(?:には?|は|を)(?:夏眠|冬眠|休眠|越夏|越冬)/g;
 const PEAK_DAY = /ピーク\s*(?:は|が|:)\s*\d{1,2}\s*月\s*\d{1,2}\s*日(?:前後|頃|ごろ|過ぎ)?(?=\s*(?:[、,)]|$))/g;
 
@@ -237,8 +251,9 @@ function yearRoundCoverage(text) {
     const before = sentence.slice(0, marker.index);
     const after = sentence.slice(marker.index + marker[0].length).split(/[、,（(]/, 1)[0];
     if (/経過|可能性|不明|かどうか|(?:発生|出現|見られ)(?:し)?ない/.test(after)
-      || /を(?:除|のぞ)(?:き|く|いて)\s*[、,]?\s*(?:ほぼ)?\s*$/.test(before)) continue;
-    if (!/ほぼ\s*$/.test(before)) return 'exact';
+      || /を(?:除|のぞ)(?:き|く|いて)\s*[、,]?\s*(?:ほぼ|ほとんど)?\s*$/.test(before)) continue;
+    const inferred = /と思われる|と考えられ|ようである|と推定され|とみられ|らしい/.test(after);
+    if (!inferred && !/(?:ほぼ|ほとんど)\s*$/.test(before)) return 'exact';
     coverage = 'broad';
   }
   return coverage;
@@ -269,3 +284,32 @@ export const parseEmergenceTime = (emergenceTime, supplementalTexts = []) => {
   }
   return { months: sorted(months), periods: sorted(periods), fuzzyMonths: sorted(fuzzyMonths), fuzzyPeriods: sorted(fuzzyPeriods) };
 };
+
+// 主な時期と、まれな延長・気温などの条件付きの観察を同じ濃さで示さない。
+// 「通常は5〜7月、まれに9月頃まで」は8月も含む目安。年をまたぐ補間はしない。
+export function parseAdultObservation(text) {
+  const extension = /^(.+[〜～~-](\d{1,2})月(?:に採集され)?)[、，]まれに(\d{1,2})月(?:頃)?まで/.exec(text);
+  const occasional = /^(.+?)(?:が|ものの)[、，](.+?月(?:頃)?の暖かい日に.+こともある)$/.exec(text);
+  // まれな採集記録と、発生することもあると明記された条件付きの月。
+  // 月の解釈だけを変更し、本文と同じ月にある確実な観察はそのまま残す。
+  const rareMonth = /^(.*?)(\d{1,2}月(?:[上中下]旬?)?(?:[〜～~-](?:\d{1,2}月)?[上中下]旬)?(?:頃)?に(?:も)?(?:(?:ごく)?まれな(?:採集)?記録がある|(?:新鮮な)?[雌雄]の採集例がある|第\d化とみられる個体が現れることもある))$/.exec(text);
+  let main, extra;
+  if (extension && Number(extension[2]) < Number(extension[3]) && Number(extension[3]) <= 12) {
+    main = extension[1];
+    extra = (Number(extension[2]) + 1) + '〜' + extension[3] + '月';
+  } else if (rareMonth) {
+    [, main, extra] = rareMonth;
+  } else if (occasional) {
+    [, main, extra] = occasional;
+  } else {
+    return parseEmergenceTime(text);
+  }
+  const usual = parseEmergenceTime(main);
+  const rare = parseEmergenceTime(extra);
+  return {
+    months: usual.months,
+    periods: usual.periods,
+    fuzzyMonths: [...usual.fuzzyMonths, ...rare.months, ...rare.fuzzyMonths],
+    fuzzyPeriods: [...usual.fuzzyPeriods, ...rare.periods, ...rare.fuzzyPeriods],
+  };
+}

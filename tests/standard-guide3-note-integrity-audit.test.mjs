@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import crypto from 'node:crypto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -49,7 +50,7 @@ const makeFixture = () => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'standard-guide3-note-audit-'));
   const notesPath = path.join(directory, 'general_notes.csv');
   const currentRows = Papa.parse(
-    fs.readFileSync(NOTES_PATH, 'utf8').replace(/^\ufeff/, ''),
+    beforeAdultEcologyRaw(fs.readFileSync(NOTES_PATH, 'utf8'), 'general_notes').replace(/^\ufeff/, ''),
     { header: true, skipEmptyLines: true },
   ).data;
   const currentById = notesBeforeDecemberRecheck(new Map(currentRows.map(row => [row.record_id, row])));

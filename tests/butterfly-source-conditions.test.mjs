@@ -1,10 +1,11 @@
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 const raw=fs.readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url));
-const rows=toObjects(parseCsv(raw.toString('utf8')));
+const rows=toObjects(parseCsv(beforeAdultEcologyRaw(raw, 'hostplants').toString('utf8')));
 const bytes=fs.readFileSync(new URL('../data/source_audits/butterfly-source-conditions-2026-12-23.json',import.meta.url));
 assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'36b8ae714bc8b42f53d29ff86d1e234b5e401df69d272b79db4e920eb2a871bb');
 const ledger=JSON.parse(bytes);

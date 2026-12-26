@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import {projectJhj16Predecessor} from './helpers/jhj16-successor.mjs';
 import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 import {projectCondition4Row} from './helpers/condition4-successor.mjs';
@@ -88,7 +89,7 @@ function projectSuccessor(actual, predecessorAfter) {
 
 
 function read(name){
-  return toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...row})=>row);
+  return toObjects(parseCsv(beforeAdultEcologyRaw(fs.readFileSync(new URL(name,import.meta.url),'utf8'), 'hostplants'))).map(({__recordIndex,...row})=>row);
 }
 function verify(rows){
   const byId=new Map(rows.map(row=>[row.record_id,row]));

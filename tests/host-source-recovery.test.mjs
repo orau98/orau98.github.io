@@ -1,3 +1,5 @@
+import { audit as ecologyReview } from './helpers/adult-ecology-history.mjs';
+const ecologyCorrections = new Map(ecologyReview.hosts.reviews.flatMap(r => r.rows).filter(r => r.before).map(r => [r.before.record_id, r]));
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -36,6 +38,12 @@ test('原典で再確認した食草データと公開CSVが一致する', () =>
       'hostplant-902724': '初夏に葉に赤みをおびた虫癭を形成する',
       'hostplant-902725': '',
     };
+    const reviewed = ecologyCorrections.get(item.recordId);
+    if (reviewed) {
+      assert.deepEqual(reviewed.before, historical, item.recordId);
+      assert.deepEqual(records.get(item.recordId), reviewed.after ?? undefined, item.recordId);
+      continue;
+    }
     if (['host-nov26-source-H595-momi','host-nov26-source-0832-ooyomogi'].includes(item.recordId)) {
       const ledger=JSON.parse(read('../data/source_audits/short-source-host-original-2026-12-23.json'));
       const entries=ledger.changes.filter(x=>x.id===item.recordId);

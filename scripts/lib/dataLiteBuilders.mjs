@@ -484,6 +484,22 @@ const resolveProfileAliases = (lite, profiles) => {
       ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
     };
   }
+  // 日本産蝶類標準図鑑 p.296 はサクノキ（本土）とヤンバルアワブキ（沖縄・八重山）を区別。
+  // 日本の野生植物 第1巻 p.393 でも後者はフシノハアワブキの別名。サクノキの
+  // 別名欄との重複は検索だけに残し、甲虫の寄主記録を両方に付けない。
+  const saku = plants.サクノキ;
+  const fushi = plants.フシノハアワブキ;
+  if (saku?.scientificName === 'Meliosma hachijoensis'
+      && fushi?.scientificName === 'Meliosma arnottiana subsp. oldhamii'
+      && saku.familyJp === 'アワブキ科' && fushi.familyJp === 'アワブキ科'
+      && aliasToCanonical.ヤンバルアワブキ === 'フシノハアワブキ'
+      && saku.aliases?.includes('ヤンバルアワブキ') && fushi.aliases?.includes('ヤンバルアワブキ')) {
+    plants.サクノキ = {
+      ...saku,
+      aliases: saku.aliases.filter(alias => alias !== 'ヤンバルアワブキ'),
+      ambiguousAliases: [...new Set([...(saku.ambiguousAliases || []), 'ヤンバルアワブキ'])],
+    };
+  }
   // The original Std II p167 records シロタエギク, not the distinct
   // シラタエヤグルマギク. Keep the source-literal record and both existing
   // scientific identities; historical Japanese homonym is not a host alias.

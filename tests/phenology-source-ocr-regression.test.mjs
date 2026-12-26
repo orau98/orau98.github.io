@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw, beforeAdultEcologyDisplay } from './helpers/adult-ecology-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -12,7 +13,10 @@ const canonical = read('../normalized_data/general_notes.csv');
 const parsedNotes = Papa.parse(canonical, { header: true, skipEmptyLines: true });
 const notes = new Map(parsedNotes.data.map((row) => [row.record_id, row]));
 const audit = JSON.parse(read('../data/source_audits/general-note-ocr-recheck-2026-11-26.json'));
-const novemberNotes = notesBeforeDecemberRecheck(notes);
+// 過去の重複整理で承認した時点を丸ごと復元する。公開CSVとの一致・重複検査は現行のまま。
+const previous = Papa.parse(beforeAdultEcologyRaw(canonical, 'general_notes'), { header: true, skipEmptyLines: true });
+assert.deepEqual(previous.errors, []);
+const novemberNotes = notesBeforeDecemberRecheck(new Map(previous.data.map(row => [row.record_id, row])));
 const previousNotes = notesBeforeRedundancyAudit(novemberNotes);
 
 test('原典再確認を行った一般注記と公開用CSVが監査台帳に一致する', () => {
@@ -73,7 +77,7 @@ test('アオセダカシャチホコの2期と北海道の時期を表示する'
 });
 
 test('発生時期と生態情報の原本照合結果が正規化CSVに反映されている', () => {
-  const displayRevisions = JSON.parse(read('../normalized_data/general_note_display_revisions.json'));
+  const displayRevisions = beforeAdultEcologyDisplay(read('../normalized_data/general_note_display_revisions.json'));
   assert.ok(redundancyAudit.length > 0);
   assert.equal(new Set(redundancyAudit.map((entry) => entry.record_id)).size, redundancyAudit.length);
   for (const entry of redundancyAudit) {

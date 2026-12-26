@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw, beforeEcologyBibliography } from './helpers/adult-ecology-history.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -18,7 +19,10 @@ test('45 exact approved source records and reversible predecessor, no unrelated 
  const counts={insects:8,hostplants:22,general_notes:15};let delta=0,strict=0;
  for(const [table,f] of Object.entries(future45.tables)){
   assert.equal(f.rows.length,counts[table]);
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const live=read('normalized_data/'+table+'.csv');
+  assert.deepEqual(live,read('public/'+table+'.csv'));
+  const raw=beforeAdultEcologyRaw(live,table);
+  assert.equal(sha(raw),f.after_sha256);
   const before=projectFuture45PriorRaw(raw,table,{strict:true});assert.equal(sha(before),f.before_sha256);
   const a=rows(raw),b=rows(before);assert.deepEqual(projectFuture45PriorRows(a,table),b);
   assert.equal(a.length,f.after_count);assert.equal(b.length,f.before_count);
@@ -46,7 +50,7 @@ test('45 exact approved source records and reversible predecessor, no unrelated 
  assert.equal(delta,37);assert.equal(strict,37);
 });
 test('16 new references and three exact page-link enrichments preserve bibliography and compound citations',()=>{
- const f=future45.bibliography,raw=read('src/utils/bibliographySupplement.js');assert.equal(sha(raw),f.after_sha256);
+ const f=future45.bibliography,raw=beforeEcologyBibliography(read('src/utils/bibliographySupplement.js'));assert.equal(sha(raw),f.after_sha256);
  assert.equal(sha(projectFuture45PriorBib('src/utils/bibliographySupplement.js',raw,{strict:true})),f.before_sha256);
  assert.throws(()=>projectFuture45PriorBib('src/utils/bibliographySupplement.js',Buffer.concat([raw,Buffer.from('\n')]),{strict:true}));
  assert.equal(f.additions.length,16);assert.equal(f.updates.length,3);

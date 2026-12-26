@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
+import { readAdultEcologyAudit } from './lib/adultEcologyHistory.mjs';
 import { butterflyNoteHistory } from './lib/decemberNoteHistory.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
@@ -200,6 +201,9 @@ function additionalInsectSuccessors() {
   return new Map(selected.map(c=>[c.id,c]));
 }
 const additionalInsects=additionalInsectSuccessors();
+// 既存の名称変更に続いた亜科和名の校正も、校正前後が両方一致する場合だけ認める。
+const reviewedSubfamily = readAdultEcologyAudit().insects.reviews
+  .find(row => row.insect_id === 'species-20401').rows[0];
 function classifyAction(action, table) {
   const id = action.before?.[table.idColumn] ?? action.after?.[table.idColumn];
   const current = table.byId.get(id);
@@ -218,6 +222,10 @@ function classifyAction(action, table) {
   }
   if (equal(actual, before)) return { action, state: 'pending' };
   if (equal(actual, after)) return { action, state: 'applied' };
+  if (table.idColumn === 'insect_id' && id === reviewedSubfamily.before.insect_id
+    && equal(after, reviewedSubfamily.before) && equal(actual, reviewedSubfamily.after)) {
+    return { action, state: 'applied' };
+  }
   if (table.idColumn==='insect_id' && additionalInsects.has(id)) {
     const successor=additionalInsects.get(id);
     if (equal(after,successor.before) && equal(actual,successor.after)) return { action, state: 'applied' };
@@ -345,9 +353,10 @@ function validateResult(outputs, actionGroups, expectedSourceHostCount) {
     }
     expectedSourceNotes += 1;
   }
-  // Only an authenticated later archive changes the approved source count.
-  // This does not permit arbitrary missing records or restore the record.
-  if (butterflyNoteHistory(tables.notes.rows)?.archivedDuplicate) expectedSourceNotes -= 1;
+  // Only digest-verified later archives and splits affect the historic count.
+  const sourceHistory = butterflyNoteHistory(tables.notes.rows);
+  if (sourceHistory?.archivedDuplicate) expectedSourceNotes -= 1;
+  if (sourceHistory) expectedSourceNotes += sourceHistory.reviewedDelta;
   if (sourceNotes.length !== expectedSourceNotes) {
     throw new Error(`unexpected approved note count: ${sourceNotes.length}`);
   }

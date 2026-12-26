@@ -33,7 +33,10 @@ test('insects CSV parses every mixed-source row independently', () => {
       const number = /^species-(\d+)$/.exec(insect_id);
       return !number || Number(number[1]) <= 23159;
     });
-    assert.equal(catalogRows.length, 9940, `${csvPath} should retain every original non-synonymized row`);
+    for (const retired of [20374, 20383, 20398, 20420, 20430]) {
+      assert.ok(!ids.includes('species-' + retired));
+    }
+    assert.equal(catalogRows.length, 9935, `${csvPath} should retain every original non-synonymized row`);
     assert.equal(
       catalogRows.filter((row) => row.family === 'Cerambycidae').length,
       1165,

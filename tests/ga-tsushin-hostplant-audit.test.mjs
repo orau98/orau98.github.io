@@ -1,4 +1,5 @@
 import {projectJhj40Predecessor} from './helpers/jhj40-successor.mjs';
+import { beforeAdultEcologyRows } from './helpers/adult-ecology-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -245,7 +246,7 @@ test('versioned ga-tsushin ledger covers all nine candidates and final public da
   assert.ok(additionalDedups.every((row) => /^[a-f0-9]{64}$/.test(row.pdf_sha256)));
 
   for (const collection of COLLECTIONS) {
-    const allRows = parseCsv(path.join(ROOT, collection, 'hostplants.csv'));
+    const allRows = beforeAdultEcologyRows(parseCsv(path.join(ROOT, collection, 'hostplants.csv')), 'hostplants');
     const rows = new Map(allRows.map((row) => [row.record_id, projectJhj40Predecessor(row)]));
     const lateLedger=JSON.parse(fs.readFileSync(path.join(ROOT,'data','source_audits','short-source-host-original-2026-12-23.json'),'utf8'));
     const late=lateLedger.changes.filter(x=>x.id==='hostplant-901287');

@@ -126,7 +126,9 @@ test('日本のキリガ OCR hostplant rows do not keep short note fragments', (
 
   ['normalized_data/hostplants.csv', 'public/hostplants.csv'].forEach((csvPath) => {
     const rows = parseCsv(csvPath);
-    const kirigaRows = rows.filter((row) => row.reference === '日本のキリガ');
+    assert.ok(!rows.some(row => row.reference.includes('日本のキリガ')));
+    const kirigaRows = rows.filter(row => row.reference.split('; ').includes('日本の冬夜蛾'));
+    assert.ok(kirigaRows.length > 0);
     assert.equal(
       kirigaRows.some((row) => blockedNoteTokens.has((row.notes || '').trim())),
       false,
@@ -143,7 +145,13 @@ test('日本のキリガ OCR hostplant rows do not keep short note fragments', (
       `${csvPath} should not keep fake plant names from OCR text`,
     );
 
-    const mizuki = kirigaRows.find((row) => row.record_id === 'hostplant-909552');
+    // 76–77頁。旧名で転記された 909552 は同一書誌の 004193 と統合。
+    assert.ok(!rows.some(row => row.record_id === 'hostplant-909552'));
+    const matches = kirigaRows.filter(row => row.insect_id === 'species-6054' && row.plant_name === 'ミズキ');
+    assert.equal(matches.length, 1);
+    const [mizuki] = matches;
+    assert.equal(mizuki.record_id, 'hostplant-004193');
+    assert.equal(mizuki.observation_type, '飼育');
     assert.ok(mizuki, `${csvPath} should keep the テンスジキリガ ミズキ hostplant row`);
     assert.equal(mizuki.plant_name, 'ミズキ');
     assert.equal(mizuki.plant_family, 'ミズキ科');

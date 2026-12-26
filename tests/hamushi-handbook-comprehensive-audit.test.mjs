@@ -253,19 +253,20 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
   }
 });
 
-test('the production checkout recognizes canonical host merges, reviewed Castanopsis and 29 exact HHB successor records', () => {
+test('the production checkout recognizes canonical host merges, reviewed Castanopsis and 29 exact HHB successor records and two unsupported subspecies rows', () => {
   const result = runApply(ROOT, '--check');
   assert.equal(result.status, 0, result.stderr || result.stdout);
   const summary = JSON.parse(result.stdout);
   assert.equal(summary.state, 'applied_downstream');
   assert.equal(summary.changed, 0);
-  assert.equal(summary.downstream_rows, 34);
+  assert.equal(summary.downstream_rows, 36);
   assert.deepEqual(summary.downstream_audits, [
     'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
     'reports/host-name-audit-2026-12-04/decisions.json',
     'data/source_audits/eighteenth-hhb-roles-archive-2026-12-26.json',
     'data/source_audits/twentieth-takizawa-hhb-roles-2026-12-26.json',
     'data/source_audits/twenty-first-source-role-refinement-2026-12-26.json',
+    'data/source_audits/adult-ecology-2026-12-26.json',
   ]);
 });
 
@@ -284,4 +285,28 @@ test('unexpected before-state drift is rejected before either table is written',
   } finally {
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
+});
+
+test('クロウリハムシの種と亜種の表示・撤去が一部だけの状態を拒否する', t => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'handbook-species-'));
+  t.after(() => fs.rmSync(dataRoot, { recursive: true, force: true }));
+  const dir = path.join(dataRoot, 'normalized_data');
+  fs.mkdirSync(dir);
+  for (const name of ['general_notes.csv', 'hostplants.csv', 'general_note_display_revisions.json']) {
+    fs.copyFileSync(path.join(ROOT, 'normalized_data', name), path.join(dir, name));
+  }
+  const file = path.join(dir, 'general_note_display_revisions.json');
+  const original = fs.readFileSync(file, 'utf8');
+  const display = JSON.parse(original);
+  delete display['note-000360'];
+  fs.writeFileSync(file, JSON.stringify(display));
+  const drift = runApply(dataRoot, '--check');
+  assert.notEqual(drift.status, 0);
+  assert.match(drift.stderr, /Invalid HHB 54 display/);
+  fs.writeFileSync(file, original);
+  fs.appendFileSync(path.join(dir, 'hostplants.csv'),
+    'test-copy,species-H305,ウリ類,ウリ科,野外（国内）,葉・花,成虫,ハムシハンドブック,\r\n');
+  const restored = runApply(dataRoot, '--check');
+  assert.notEqual(restored.status, 0);
+  assert.match(restored.stderr, /Unexpected HHB subspecies record/);
 });
