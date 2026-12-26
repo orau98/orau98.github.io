@@ -12,8 +12,8 @@ const PLANT_LABELS = {
     text: 'text-emerald-700 dark:text-emerald-300',
   },
   flower: {
-    ja: { text: '訪花', title: '成虫の訪花植物', width: 2.65 },
-    en: { text: 'Flower', title: 'Flower-visit plants (adults)', width: 3.5 },
+    ja: { text: '訪花', title: '訪花植物', width: 2.65 },
+    en: { text: 'Flower', title: 'Flower-visit plants', width: 3.5 },
     chip: FLOWER_STYLE.badge,
     text: 'text-rose-700 dark:text-rose-300',
   },

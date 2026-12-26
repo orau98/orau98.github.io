@@ -128,6 +128,8 @@ test('食草だけの種は欄の見出し1つにまとめ、訪花・採集の�
   check([host], { heading: 'HOST', count: '1 plants', inner: [], isLabelled: true }, 'en');
   check([host, flower], { heading: 'HOST / FLOWER', count: '', inner: ['食草・食樹', '成虫の訪花'], isLabelled: false });
   check([flower], { heading: 'HOST / FLOWER', count: '', inner: ['成虫の訪花'], isLabelled: false });
+  check([{ ...flower, lifeStage: '' }], { heading: 'HOST / FLOWER', count: '', inner: ['訪花記録'], isLabelled: false });
+  check([{ ...flower, lifeStage: '' }], { heading: 'HOST / FLOWER', count: '', inner: ['Flower visits'], isLabelled: false }, 'en');
   check([host, collected], { heading: 'HOST', count: '', inner: ['食草・食樹', '採集植物'], isLabelled: false });
   check([], { heading: 'HOST', count: '', inner: [], isLabelled: false });
   assert.match(render([]).text, /食草情報なし/);

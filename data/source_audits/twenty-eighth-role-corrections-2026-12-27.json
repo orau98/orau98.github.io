@@ -1,0 +1,532 @@
+{
+  "scope": "15 exact source role corrections; no source or data expansion; historical projection only",
+  "sourceEvidence": {
+    "A389": {
+      "page": 167,
+      "pdf": 84,
+      "raster": "/tmp/cpage83.jpg",
+      "sha": "c2da1f8a973dbb3be124f458121dfba479047ec60783684499e804f16dc796ca",
+      "scope": "Argyresthia beta own host list ヤマツツジ, 幼虫は寄主植物の新芽をつづる; direct feeding not stated. Blank feeding tissue only; preserve stage/host."
+    },
+    "A390": {
+      "page": 167,
+      "pdf": 84,
+      "raster": "/tmp/cpage83.jpg",
+      "sha": "c2da1f8a973dbb3be124f458121dfba479047ec60783684499e804f16dc796ca",
+      "scope": "Same named species own host list シロヤシオ; same source constraint."
+    },
+    "A901986": {
+      "page": 333,
+      "pdf": 167,
+      "raster": "/tmp/cpage166.jpg",
+      "sha": "1b8ee57924b5db11859bab16b98d6089650fa089387abaf948083755d21a3438",
+      "scope": "Entrichella esakii own host list リュウキュウイチゴ. Literal 奄美大島でリュウキュウイチゴ（バラ科）の茎から3♀が6月中～下旬に羽化した記録があるが、くわしいことは不明である. Emergence no explicit larva or feeding, blank stage/part; preserve host listing. No explicit direct feeding upgrade."
+    },
+    "Family": "/agent_notes/atlas_Family_PR325_role12_root_approved_exact.json and /agent_notes/atlas_Family_PR325_HN48_independent_scope.json actual source raster references + source genus crosswalk"
+  },
+  "expectedMap": {
+    "hostRemove": [
+      [
+        "species-H343",
+        "ボタンヅル"
+      ],
+      [
+        "species-H347",
+        "クリ"
+      ],
+      [
+        "species-1576",
+        "リュウキュウイチゴ"
+      ]
+    ],
+    "flowerAdd": [
+      [
+        "species-H343",
+        "ボタンヅル"
+      ]
+    ],
+    "flowerRetain": [
+      "H347 クリ (existing HHB visit)",
+      "all 9 prior positive adult-flower inference rows"
+    ]
+  },
+  "strictPolicy": "No current credit. Future strict only whole exact after source/owner/plant role and rank. ヤマツツジ raw Rhododendron kaempferi vs generated nominate var; source JP literal, no scientific rank claim; hold strict until source-route guard accepted. No taxon identity authority changes. Other possible issues must remain explicit.",
+  "table": "hostplants",
+  "id_key": "record_id",
+  "before_count": 21909,
+  "after_count": 21909,
+  "before_sha256": "71f0057dfcb5f6cc8e108b6eddda7c1bb8f81cfd80e67d5735564f72c6537d1d",
+  "after_sha256": "2d5e682701dd75c3892815bac1eb0bf72eba5a2da07bf89af17e25ccb2235c28",
+  "before_rows_sha256": "fef3a784acf1edd2265e651d09c8afd35e66c8e541485dcd572df233d097730d",
+  "after_rows_sha256": "6f70afef9098e0de1f0606ba99d779aebd9a73379924e8f7bbb200ecbaac6ccc",
+  "rows": [
+    {
+      "id": "hostplant-000389",
+      "index": 563,
+      "before": {
+        "record_id": "hostplant-000389",
+        "insect_id": "species-0673",
+        "plant_name": "ヤマツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）"
+      },
+      "after": {
+        "record_id": "hostplant-000389",
+        "insect_id": "species-0673",
+        "plant_name": "ヤマツツジ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）"
+      },
+      "before_sha": "45ec9577f038e591f6abcccf83c860b006e36aab7412bf8fd248a4a764bdc4f9",
+      "after_sha": "f5b5593f3fa8520d897943eaf0dcbc404c9a97b3c6a7e863ca7dbc59c3713171",
+      "original_text": "hostplant-000389,species-0673,ヤマツツジ,ツツジ科,文献,新芽,幼虫,日本産蛾類標準図鑑3,幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）\r\n",
+      "corrected_text": "hostplant-000389,species-0673,ヤマツツジ,ツツジ科,文献,,幼虫,日本産蛾類標準図鑑3,幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）\r\n",
+      "source": "atlas_A_III_remaining5_nextonly_source_scope"
+    },
+    {
+      "id": "hostplant-000390",
+      "index": 564,
+      "before": {
+        "record_id": "hostplant-000390",
+        "insect_id": "species-0673",
+        "plant_name": "シロヤシオ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "新芽",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）"
+      },
+      "after": {
+        "record_id": "hostplant-000390",
+        "insect_id": "species-0673",
+        "plant_name": "シロヤシオ",
+        "plant_family": "ツツジ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）"
+      },
+      "before_sha": "ab426c0d10c6d84c55475f475bdd2a745ec02a916c3f0a0bce3368c2df2c94d7",
+      "after_sha": "a44cf05febd205ae0d397f606b45bf2dd755245cca2f5d04a63135116e12c6d1",
+      "original_text": "hostplant-000390,species-0673,シロヤシオ,ツツジ科,文献,新芽,幼虫,日本産蛾類標準図鑑3,幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）\r\n",
+      "corrected_text": "hostplant-000390,species-0673,シロヤシオ,ツツジ科,文献,,幼虫,日本産蛾類標準図鑑3,幼虫が新芽をつづる / 摂食部位の直接観察かどうかは未記載（標準図鑑Ⅲ p.167）\r\n",
+      "source": "atlas_A_III_remaining5_nextonly_source_scope"
+    },
+    {
+      "id": "hostplant-901986",
+      "index": 7417,
+      "before": {
+        "record_id": "hostplant-901986",
+        "insect_id": "species-1576",
+        "plant_name": "リュウキュウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "茎",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "奄美大島で茎から雌3頭が羽化（標準図鑑Ⅲ p.333）"
+      },
+      "after": {
+        "record_id": "hostplant-901986",
+        "insect_id": "species-1576",
+        "plant_name": "リュウキュウイチゴ",
+        "plant_family": "バラ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑3",
+        "notes": "奄美大島で6月中～下旬、茎から雌3頭が羽化 / 原典では詳しいことは不明とされ、摂食部位・幼虫の摂食は未記載（標準図鑑Ⅲ p.333）"
+      },
+      "before_sha": "2c669a429f001e86273287235610850a4c1dd5eb66e0f0330dcb127443cba407",
+      "after_sha": "161567dccc0257c5e169fef3a29d70cdba71417f858575b663b35be2b6821e5d",
+      "original_text": "hostplant-901986,species-1576,リュウキュウイチゴ,バラ科,文献,茎,幼虫,日本産蛾類標準図鑑3,奄美大島で茎から雌3頭が羽化（標準図鑑Ⅲ p.333）\r\n",
+      "corrected_text": "hostplant-901986,species-1576,リュウキュウイチゴ,バラ科,摂食未確認,,,日本産蛾類標準図鑑3,奄美大島で6月中～下旬、茎から雌3頭が羽化 / 原典では詳しいことは不明とされ、摂食部位・幼虫の摂食は未記載（標準図鑑Ⅲ p.333）\r\n",
+      "source": "atlas_A_III_remaining5_nextonly_source_scope"
+    },
+    {
+      "id": "hostplant-006810",
+      "index": 6067,
+      "before": {
+        "record_id": "hostplant-006810",
+        "insect_id": "species-H346",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006810",
+        "insect_id": "species-H346",
+        "plant_name": "キブシ",
+        "plant_family": "キブシ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 60 では Calomicrus cyaneus として キブシ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "ac9e346a3acae53c0c4d22d5b8b1eeef7fbbe3413845bd316fa9043ddb6e14d6",
+      "after_sha": "888dd90acfa41c973ef585bf0cf6c3fd089f7522ef8e9a724d6f12e0cf1b3ef9",
+      "original_text": "hostplant-006810,species-H346,キブシ,キブシ科,野外（国内）,花,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006810,species-H346,キブシ,キブシ科,訪花,花,,ハムシハンドブック,ハムシハンドブック p. 60 では Calomicrus cyaneus として キブシ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-006811",
+      "index": 6068,
+      "before": {
+        "record_id": "hostplant-006811",
+        "insect_id": "species-H346",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006811",
+        "insect_id": "species-H346",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 60 では Calomicrus cyaneus として ボタンヅル への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "4ef5b532e73f3dae0bf75d346d27f4fffa556897cbddeadaacb27c5fc0395294",
+      "after_sha": "6c9f68edf4bcf0b4229bd3bdc65664ae14ca269669fac67b3140e52b746e1c67",
+      "original_text": "hostplant-006811,species-H346,ボタンヅル,キンポウゲ科,野外（国内）,花,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006811,species-H346,ボタンヅル,キンポウゲ科,訪花,花,,ハムシハンドブック,ハムシハンドブック p. 60 では Calomicrus cyaneus として ボタンヅル への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-006812",
+      "index": 6069,
+      "before": {
+        "record_id": "hostplant-006812",
+        "insect_id": "species-H346",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006812",
+        "insect_id": "species-H346",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 60 では Calomicrus cyaneus として センニンソウ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "5490055ab5c4222b14c9f8261c8793601e0fa75150909f6cd9914fbf7a129740",
+      "after_sha": "5eac7ee369d6f0323a31507ba8a94be8f862ecb309e00345393815f8f02ee0dc",
+      "original_text": "hostplant-006812,species-H346,センニンソウ,キンポウゲ科,野外（国内）,花,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006812,species-H346,センニンソウ,キンポウゲ科,訪花,花,,ハムシハンドブック,ハムシハンドブック p. 60 では Calomicrus cyaneus として センニンソウ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-006813",
+      "index": 6070,
+      "before": {
+        "record_id": "hostplant-006813",
+        "insect_id": "species-H346",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006813",
+        "insect_id": "species-H346",
+        "plant_name": "ウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 60 では Calomicrus cyaneus として ウツギ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "ac96ae388b51f3568419e434abe3d9fd5e5791d95faa6c68d84db8acb59121de",
+      "after_sha": "165daf56cea97c89ab25b47c4c65dd8d3b212efb885f5b590e9127edaab7658a",
+      "original_text": "hostplant-006813,species-H346,ウツギ,アジサイ科,野外（国内）,花,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006813,species-H346,ウツギ,アジサイ科,訪花,花,,ハムシハンドブック,ハムシハンドブック p. 60 では Calomicrus cyaneus として ウツギ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-006815",
+      "index": 6071,
+      "before": {
+        "record_id": "hostplant-006815",
+        "insect_id": "species-H347",
+        "plant_name": "ノリウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006815",
+        "insect_id": "species-H347",
+        "plant_name": "ノリウツギ",
+        "plant_family": "アジサイ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 60 では Exosoma flaviventre として ノリウツギ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "7f05d5e3d2465e31d6188fca87d94befc31aded944a436ce7936ac669bc909cd",
+      "after_sha": "3318ab3c5ed87c10a09f819c50c8ae79776619199bc36e20e8b760becef6dedf",
+      "original_text": "hostplant-006815,species-H347,ノリウツギ,アジサイ科,野外（国内）,花,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006815,species-H347,ノリウツギ,アジサイ科,訪花,花,,ハムシハンドブック,ハムシハンドブック p. 60 では Exosoma flaviventre として ノリウツギ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-007308",
+      "index": 6341,
+      "before": {
+        "record_id": "hostplant-007308",
+        "insect_id": "species-H209",
+        "plant_name": "アケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007308",
+        "insect_id": "species-H209",
+        "plant_name": "アケビ",
+        "plant_family": "アケビ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 75 のアケビタマノミハムシの記述ではアケビを食草とするが、利用部位・虫態・観察方法は明記されていない"
+      },
+      "before_sha": "ea8371b314f481326e1f591bc48720a911786c974311d8f8abde8b643583aa50",
+      "after_sha": "027983a543684786086694f1028dcf9b4b5b34093dc35a2362cf5b2cf18b945f",
+      "original_text": "hostplant-007308,species-H209,アケビ,アケビ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-007308,species-H209,アケビ,アケビ科,文献,,,ハムシハンドブック,ハムシハンドブック p. 75 のアケビタマノミハムシの記述ではアケビを食草とするが、利用部位・虫態・観察方法は明記されていない\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-900813",
+      "index": 6768,
+      "before": {
+        "record_id": "hostplant-900813",
+        "insect_id": "species-H343",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-900813",
+        "insect_id": "species-H343",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": "日本産ハムシ科生態覚書（5）p. 39 では Exosoma akkoae として ボタンヅル への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "9eaaaa546b0fc02faed1a6a9746df5b637729a61403b87f8e2620e0a2e55a35b",
+      "after_sha": "ed106a3514c23ea174ebd695c2c8041ea35ef88014da3eff286e5b2750e22ab0",
+      "original_text": "hostplant-900813,species-H343,ボタンヅル,キンポウゲ科,野外（国内）,,幼虫,日本産ハムシ科生態覚書 (5),\r\n",
+      "corrected_text": "hostplant-900813,species-H343,ボタンヅル,キンポウゲ科,訪花,花,,日本産ハムシ科生態覚書 (5),日本産ハムシ科生態覚書（5）p. 39 では Exosoma akkoae として ボタンヅル への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-900814",
+      "index": 6769,
+      "before": {
+        "record_id": "hostplant-900814",
+        "insect_id": "species-H345",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-900814",
+        "insect_id": "species-H345",
+        "plant_name": "ボタンヅル",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": "日本産ハムシ科生態覚書（5）p. 39 では Exosoma chujoi として ボタンヅル への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "dca0f689badf84d4d8ff541106294ab78dae002983cd4ca0d0ac7d9e76e048f9",
+      "after_sha": "10526baec8dd6e7d38a32289d2dfbf769f928d046eede5e2c2dd4d23c6a1dc98",
+      "original_text": "hostplant-900814,species-H345,ボタンヅル,キンポウゲ科,野外（国内）,花,成虫,日本産ハムシ科生態覚書 (5),\r\n",
+      "corrected_text": "hostplant-900814,species-H345,ボタンヅル,キンポウゲ科,訪花,花,,日本産ハムシ科生態覚書 (5),日本産ハムシ科生態覚書（5）p. 39 では Exosoma chujoi として ボタンヅル への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-900815",
+      "index": 6770,
+      "before": {
+        "record_id": "hostplant-900815",
+        "insect_id": "species-H347",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-900815",
+        "insect_id": "species-H347",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": "日本産ハムシ科生態覚書（5）p. 39 では Exosoma flaviventre として クリ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "02e67d3e7f5370bda0eca589cf6cf6764a8af21b3340b086f7ee7b0f51779faa",
+      "after_sha": "ad3567e8732b31eca219b36042d2fa11b54ffae4a896493f2521216f1af58ea7",
+      "original_text": "hostplant-900815,species-H347,クリ,ブナ科,野外（国内）,,幼虫,日本産ハムシ科生態覚書 (5),\r\n",
+      "corrected_text": "hostplant-900815,species-H347,クリ,ブナ科,訪花,花,,日本産ハムシ科生態覚書 (5),日本産ハムシ科生態覚書（5）p. 39 では Exosoma flaviventre として クリ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0090",
+      "index": 20077,
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0090",
+        "insect_id": "species-H347",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0090",
+        "insect_id": "species-H347",
+        "plant_name": "クリ",
+        "plant_family": "ブナ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "ハムシハンドブック p. 60 では Exosoma flaviventre として クリ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "1896f321122b4aebeb1fce899e999870fa56c3f2dec243ea34678cf22e781ba1",
+      "after_sha": "5872388b442bc1d3b92c20e74aaf372c8f2193186bbafb3d1a313845f6f9c945",
+      "original_text": "hostplant-hhb-audit-20260712-0090,species-H347,クリ,ブナ科,野外（国内）,花,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0090,species-H347,クリ,ブナ科,訪花,花,,ハムシハンドブック,ハムシハンドブック p. 60 では Exosoma flaviventre として クリ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-host-audit-20261204-hamushi5-senninso",
+      "index": 20935,
+      "before": {
+        "record_id": "hostplant-host-audit-20261204-hamushi5-senninso",
+        "insect_id": "species-H345",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-host-audit-20261204-hamushi5-senninso",
+        "insect_id": "species-H345",
+        "plant_name": "センニンソウ",
+        "plant_family": "キンポウゲ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": "日本産ハムシ科生態覚書（5）p. 39 では Exosoma chujoi として センニンソウ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "0455232c3ffbf302544fc9e6eef0a2f3660d9adeac36a803b455df4946580a61",
+      "after_sha": "6f90c49ddbf632bf0be6c9022a6a75819d42602ef2e394ad445dc280adb41b22",
+      "original_text": "hostplant-host-audit-20261204-hamushi5-senninso,species-H345,センニンソウ,キンポウゲ科,野外（国内）,花,成虫,日本産ハムシ科生態覚書 (5),\r\n",
+      "corrected_text": "hostplant-host-audit-20261204-hamushi5-senninso,species-H345,センニンソウ,キンポウゲ科,訪花,花,,日本産ハムシ科生態覚書 (5),日本産ハムシ科生態覚書（5）p. 39 では Exosoma chujoi として センニンソウ への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    },
+    {
+      "id": "hostplant-host-audit-20261204-hamushi5-utsugi-group",
+      "index": 20936,
+      "before": {
+        "record_id": "hostplant-host-audit-20261204-hamushi5-utsugi-group",
+        "insect_id": "species-H345",
+        "plant_name": "ウツギ類",
+        "plant_family": "アジサイ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "花",
+        "life_stage": "成虫",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-host-audit-20261204-hamushi5-utsugi-group",
+        "insect_id": "species-H345",
+        "plant_name": "ウツギ類",
+        "plant_family": "アジサイ科",
+        "observation_type": "訪花",
+        "plant_part": "花",
+        "life_stage": "",
+        "reference": "日本産ハムシ科生態覚書 (5)",
+        "notes": "日本産ハムシ科生態覚書（5）p. 39 では Exosoma chujoi として ウツギ類 への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記"
+      },
+      "before_sha": "3421a55a045ad46a990b21d62a18f45a5bfb9f40e9b349c985315776e49f16b8",
+      "after_sha": "f6e6dca68a428d61331e77fa85135a8e227d2950e2263cb9402e2e9c68c928b0",
+      "original_text": "hostplant-host-audit-20261204-hamushi5-utsugi-group,species-H345,ウツギ類,アジサイ科,野外（国内）,花,成虫,日本産ハムシ科生態覚書 (5),\r\n",
+      "corrected_text": "hostplant-host-audit-20261204-hamushi5-utsugi-group,species-H345,ウツギ類,アジサイ科,訪花,花,,日本産ハムシ科生態覚書 (5),日本産ハムシ科生態覚書（5）p. 39 では Exosoma chujoi として ウツギ類 への訪花を記載、摂食・訪花虫態は明記されていない / 京都府自然環境目録2015は同和名の旧属名から Taphinellina への変更を明記\r\n",
+      "source": "atlas_Family_PR325_role12_root_approved_exact"
+    }
+  ],
+  "parent_commit": "a6102ebfdd5eb5825faccdf11dad25a7a9c24c71",
+  "parent_tree_expected": "f07748ae488af18b8ca18fff6cb965833c34cf1e",
+  "public_parent_gate": "Original host-table predecessor verified on PR327 official Pages 51978737589: exact 320 payload files and 29/29 JA/EN rendered records including reverse plant. PR328 introduced a separate plant-identification-key table and one plant-profile correction; its raw insect, host and general-note tables are byte-identical to PR327. The rebased successor retains the PR328 plant data and its exact history projection."
+}

@@ -1,4 +1,4 @@
-import { getPlantRecordRole } from '../../src/utils/flowerVisitPlants.js';
+import { getPlantRecordRole, hasFlowerVisitWithoutAdultStage } from '../../src/utils/flowerVisitPlants.js';
 import { getPlantInsectUsage } from './plantUsage.mjs';
 import { buildInsectNameIndex } from '../../src/utils/insectNameIndex.js';
 import { isEnglishLocale } from '../../src/utils/locale.js';
@@ -74,7 +74,13 @@ export function getStaticPlantRelation(insect, plantName, detail = {}, normalize
   };
   const usage = getPlantInsectUsage(insect, plantName, normalizeUsageName);
   const records = collectionMetaRecordsForPlant(insect, plantName, detail, normalize);
-  return { usage, records, isUse: !records.length || usage.host || usage.flower || usage.deadLeaf };
+  const flowerRecords = (insect.hostPlantsDetailed || []).filter(record => {
+    const name = normalizeUsageName(record.displayName || record.name || record.plant || record.plant_name || '');
+    return name === canonical || name === plantName;
+  });
+  const unknownFlowerStage = usage.flower && hasFlowerVisitWithoutAdultStage(flowerRecords);
+  return { usage, records, isUse: !records.length || usage.host || usage.flower || usage.deadLeaf,
+    ...(unknownFlowerStage ? { unknownFlowerStage: true } : {}) };
 }
 
 export function collectionPlantDetailsOnly(plantDetails = {}) {

@@ -6,6 +6,7 @@ import {
 import { buildPlantPath, INSECT_SECTION_CONFIGS } from '../../../../src/utils/siteTaxonomy.js';
 import { collectionMetaLinksForInsect, renderCollectionMetaSection } from '../../collectionMeta.mjs';
 import { isValidPlantName } from '../../dataLiteBuilders.mjs';
+import { hasFlowerVisitWithoutAdultStage } from '../../../../src/utils/flowerVisitPlants.js';
 import { getPlantInsectUsage, getPlantUsage, getSubstrateLabels } from '../../plantUsage.mjs';
 import { renderDetailAdSlot } from '../ads.mjs';
 import { BASE_ORIGIN } from '../config.mjs';
@@ -203,6 +204,7 @@ export function generateInsectHTML(
   const familyName = insect.family || INSECT_DEFAULT_FAMILIES[type];
 
   const plantUsage = getPlantUsage(insect);
+  const unknownFlowerStage = hasFlowerVisitWithoutAdultStage(insect.hostPlantsDetailed);
   const substrateLabels = getSubstrateLabels(insect);
   const hostPlantsArray = parseHostPlantNames(plantUsage.hostPlants.join('; '));
   const flowerPlantsArray = plantUsage.flowerPlants.map(normalizePlantName).filter(isValidPlantName);
@@ -235,6 +237,7 @@ export function generateInsectHTML(
     familyName,
     hostPlants: hostPlantsArray,
     flowerPlantCount: flowerPlantsArray.length,
+    unknownFlowerStage,
   });
   const enAlternateHtml = renderEnAlternate(
     `${BASE_ORIGIN}${buildEnglishInsectPath(insect, type)}`,
@@ -287,6 +290,7 @@ export function generateInsectHTML(
     name: insect.japaneseName,
     hostPlants: hostPlantsArray,
     hasCitations: citationEntries.length > 0,
+    unknownFlowerStage,
   });
   const headHtml = renderProfileHead({
     robotsContent,
@@ -370,8 +374,8 @@ ${renderSiteHeader({ linkHref: explorerSearchPath, linkLabel: '図鑑で検索 �
       </section>
       ${flowerPlantsArray.length > 0 ? `
       <section class="flower-visits">
-        <h3>成虫の訪花記録（${flowerPlantsArray.length}項目）</h3>
-        <p>成虫による花の利用記録です。幼虫の食草を示すものではありません。</p>
+        <h3>${unknownFlowerStage ? '訪花' : '成虫の訪花'}記録（${flowerPlantsArray.length}項目）</h3>
+        <p>${unknownFlowerStage ? '花の訪問記録です。虫態は原典で明示された場合だけ示します。' : '成虫による花の利用記録です。'}幼虫の食草を示すものではありません。</p>
         <ul>${renderPlantItems(flowerPlantsArray, resolvePlantMetaTarget)}</ul>
       </section>` : ''}
       ${renderCollectionMetaSection(collectionEntries, 'ja', 'insect')}

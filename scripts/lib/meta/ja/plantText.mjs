@@ -50,7 +50,7 @@ export function buildPlantFaqItems({ name, relatedInsects, relations, hasCitatio
     },
     {
       question: `${name}の${hasCollection ? '食草・訪花・採集' : '食草利用と訪花'}を見分けるには？`,
-      answer: `${name}${hasCollection ? 'に関わる' : 'を利用する'}昆虫として、このページでは${insectSummary}を掲載しています。一覧の「食草・寄主記録」と「成虫の訪花」${hasCollection ? 'と「採集記録」' : ''}を区別し、各昆虫名から${hasCollection ? '記録の内容と出典' : '利用段階・部位・出典'}を確認できます。`,
+      answer: `${name}${hasCollection ? 'に関わる' : 'を利用する'}昆虫として、このページでは${insectSummary}を掲載しています。一覧の「食草・寄主記録」と「${relations.unknownFlowerStage ? '訪花' : '成虫の訪花'}」${hasCollection ? 'と「採集記録」' : ''}を区別し、各昆虫名から${hasCollection ? '記録の内容と出典' : '利用段階・部位・出典'}を確認できます。`,
     },
     {
       question: `${name}の食草記録の出典はどこで確認できますか？`,

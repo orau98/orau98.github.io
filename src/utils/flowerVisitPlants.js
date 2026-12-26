@@ -15,6 +15,15 @@ const flowerHostParasitism = /寄主の花部に寄生(?:した)?(?=$|[。／/])
 export const isFlowerVisitRecord = (record) => {
   // 明示した採集区分を、花や以前のキャッシュのヒントで上書きしない。
   if (!record || isCollectionPlantRecord(record)) return false;
+  // An explicit source category establishes a visit even when the life stage
+  // was not reported. Never infer an adult or override affirmative feeding.
+  const observationType = String(record.observationType || record.observation_type || '').normalize('NFKC').trim();
+  if (observationType === '訪花') {
+    return isPlantHostRecord(record)
+      && !flowerTissueFeeding.test(record.notes || '')
+      && !flowerDamageObserved.test(record.notes || '')
+      && !flowerHostParasitism.test(record.notes || '');
+  }
   if (typeof record.isFlowerVisit === 'boolean') return record.isFlowerVisit;
   const lifeStage = (record?.lifeStage || '').trim();
   const plantPart = (record?.plantPart || '').trim();
@@ -35,6 +44,10 @@ export const getPlantRecordRole = (record) => {
   if (!isPlantHostRecord(record)) return 'other';
   return isFlowerVisitRecord(record) ? 'flower' : 'host';
 };
+
+// An explicitly recorded visit is not evidence of adulthood when its stage is absent.
+export const hasFlowerVisitWithoutAdultStage = (records = []) => (Array.isArray(records) ? records : []).some(record =>
+  getPlantRecordRole(record) === 'flower' && String(record.lifeStage || record.life_stage || '').trim() !== '成虫');
 
 export const normalizeFlowerVisitPlant = (value) => {
   if (!value || typeof value !== 'string') return '';

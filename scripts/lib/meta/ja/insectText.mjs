@@ -98,12 +98,12 @@ function completeDescription(lead, remarks, closing) {
 }
 
 // description と og:description。食草の記録が無い種では両方に同じ文章を使う
-export function buildInsectDescriptions({ insect, familyName, hostPlants, flowerPlantCount }) {
+export function buildInsectDescriptions({ insect, familyName, hostPlants, flowerPlantCount, unknownFlowerStage = false }) {
   const subject = `${insect.japaneseName}（${familyName}）`;
   // HTML タグやダブルクォートを除去して plain text 化
   const remarks = (insect.remarks || '').trim().replace(/<[^>]*>/g, '').replace(/"/g, '');
   const flowerSentence = flowerPlantCount > 0
-    ? `成虫の訪花記録を${flowerPlantCount}項目掲載（食草とは別集計）。`
+    ? `${unknownFlowerStage ? '訪花' : '成虫の訪花'}記録を${flowerPlantCount}項目掲載（食草とは別集計）。`
     : '';
 
   if (hostPlants.length === 0) {
@@ -126,7 +126,7 @@ export function buildInsectDescriptions({ insect, familyName, hostPlants, flower
   };
 }
 
-export function buildInsectFaqItems({ name, hostPlants, hasCitations }) {
+export function buildInsectFaqItems({ name, hostPlants, hasCitations, unknownFlowerStage = false }) {
   if (hostPlants.length === 0) return [];
   const plantList = hostPlants.slice(0, 5).join('、');
   const plantSummary = hostPlants.length > 5
@@ -139,7 +139,7 @@ export function buildInsectFaqItems({ name, hostPlants, hasCitations }) {
     },
     {
       question: `${name}の食草・寄主植物は何項目掲載されていますか？`,
-      answer: `整理済みデータでは、${name}の食草・寄主植物として${hostPlants.length}項目が記録されています。科・属などの総称を含むため、植物の種数とは異なります。成虫の訪花記録は別に掲載しています。`,
+      answer: `整理済みデータでは、${name}の食草・寄主植物として${hostPlants.length}項目が記録されています。科・属などの総称を含むため、植物の種数とは異なります。${unknownFlowerStage ? '訪花' : '成虫の訪花'}記録は別に掲載しています。`,
     },
     {
       question: `${name}の食草情報の出典はどこで確認できますか？`,
