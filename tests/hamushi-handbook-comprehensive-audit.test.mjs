@@ -1,3 +1,4 @@
+import {projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
 import {projectFourteenthPriorRaw} from './helpers/fourteenth-hhb17-successor.mjs';
 import {projectGuard30Predecessor} from '../scripts/lib/guard30History.mjs';
 import test from 'node:test';
@@ -67,6 +68,7 @@ function makePendingFixture() {
   // The July actions did not address the unresolved provenance rows.
   // Restore the authenticated predecessor for the historical 249-note count.
   const file = path.join(normalizedDir, 'general_notes.csv');
+  fs.writeFileSync(file,projectMemo1PriorRaw(fs.readFileSync(file),'general_notes',{strict:true}));
   const { parsed, rows } = readRows(file);
   const { prior } = kanagawaNoteHistory(rows);
   assert.equal(prior.size, 281);

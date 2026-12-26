@@ -859,6 +859,7 @@ export const bibliography = [
     issue: '156',
     pages: '1-8',
     pageLinks: {
+      "p. 3": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
       "pp. 5–6": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
       "p. 4": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
       "p. 5": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",

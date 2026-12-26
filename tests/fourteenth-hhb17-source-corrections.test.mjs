@@ -1,3 +1,4 @@
+import {projectMemo1PriorRaw,projectMemo1PriorBib} from './helpers/fifteenth-memo1-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,7 +11,7 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const rows=raw=>{const p=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('exact H685 17-row source repair retains three lilies, restores 11 grass records and archives three unsupported attributions',()=>{
- const raw=read('normalized_data/hostplants.csv');assert.deepEqual(raw,read('public/hostplants.csv'));assert.equal(sha(raw),hhb17.raw_delta.after_sha256);
+ const successor=read('normalized_data/hostplants.csv');assert.deepEqual(successor,read('public/hostplants.csv'));const raw=projectMemo1PriorRaw(successor,'hostplants',{strict:true});assert.equal(sha(raw),hhb17.raw_delta.after_sha256);
  const priorRaw=projectFourteenthPriorRaw(raw,'hostplants',{strict:true});assert.equal(sha(priorRaw),hhb17.raw_delta.before_sha256);
  const prev=rows(priorRaw),curr=rows(raw),map=new Map(hhb17.rows.map(c=>[c.id,c]));
  assert.equal(prev.length,22130);assert.equal(curr.length,22127);assert.equal(map.size,17);
@@ -34,6 +35,6 @@ test('exact H685 17-row source repair retains three lilies, restores 11 grass re
 });
 test('Memo1 printed page source links are exact and bibliography history projects without unrelated changes',()=>{
  for(const [path,f] of Object.entries(hhb17.bibliography)){
-  const b=read(path);assert.equal(sha(b),f.after_sha256);const prior=projectFourteenthPriorBibliography(path,b,{strict:true});assert.equal(sha(prior),f.before_sha256);
+  const b=projectMemo1PriorBib(path,read(path),{strict:true});assert.equal(sha(b),f.after_sha256);const prior=projectFourteenthPriorBibliography(path,b,{strict:true});assert.equal(sha(prior),f.before_sha256);
  }
 });

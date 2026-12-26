@@ -1,0 +1,238 @@
+{
+  "base": "2bb64baa604d6791b202960f90b39b9ad3b09c08",
+  "scope": "Takizawa (2006) Memo 1: five host records independently verified against printed pp. 2–3; one duplicate historical season row archived against p. 5. H629 withheld pending exact Takemoto (2019) species-level evidence.",
+  "tables": {
+    "hostplants": {
+      "before_sha256": "11bdcfa392530dd4786cc64e3c41859e5f7078987eb8d3c3e46798cf4ad247ab",
+      "after_sha256": "ed9a214584f7d1e05477829417da290d96e136fbf6e88e52a2b94408dd54a5b0",
+      "before_count": 22127,
+      "after_count": 22126,
+      "rows": [
+        {
+          "id": "hostplant-007251",
+          "before": {
+            "record_id": "hostplant-007251",
+            "insect_id": "species-H630",
+            "plant_name": "マサキ",
+            "plant_family": "ニシキギ科",
+            "observation_type": "",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+            "notes": ""
+          },
+          "after": null,
+          "before_sha": "1f1ff643ddb5e6df1eab71db9872c6eba8cb896324055402f6e644393568f335",
+          "after_sha": null,
+          "original_index": 6396,
+          "original_text": "hostplant-007251,species-H630,マサキ,ニシキギ科,,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+          "rationale": "p2: Z.chujoi マサキ？; flowering-period specimens collected, not confirmed feeding. Separate Hasegawa & Kino 1997 captive leaf record retained.",
+          "after_index": null,
+          "corrected_text": null
+        },
+        {
+          "id": "hostplant-007252",
+          "before": {
+            "record_id": "hostplant-007252",
+            "insect_id": "species-H633",
+            "plant_name": "ヤナギ",
+            "plant_family": "ヤナギ科",
+            "observation_type": "",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-007252",
+            "insect_id": "species-H633",
+            "plant_name": "ヤナギ類",
+            "plant_family": "ヤナギ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3",
+            "notes": ""
+          },
+          "before_sha": "2d1081be581528c7812205171f7004003b02c4b21af7380b30f009e7dfd568a7",
+          "after_sha": "148cc759a2d3336f044c4cfba79c416e5728740cc175de40dd348c2649dcd60c",
+          "original_index": 6397,
+          "original_text": "hostplant-007252,species-H633,ヤナギ,ヤナギ科,,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+          "rationale": "p3; Z.hozumii ヤナギ類; 食葉性; collecting on willow foliage recorded, not direct feeding; general 文献.",
+          "after_index": 6396,
+          "corrected_text": "hostplant-007252,species-H633,ヤナギ類,ヤナギ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3,\r\n"
+        },
+        {
+          "id": "hostplant-007254",
+          "before": {
+            "record_id": "hostplant-007254",
+            "insect_id": "species-H635",
+            "plant_name": "マユミ",
+            "plant_family": "ニシキギ科",
+            "observation_type": "",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-007254",
+            "insect_id": "species-H635",
+            "plant_name": "マユミ",
+            "plant_family": "ニシキギ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3",
+            "notes": ""
+          },
+          "before_sha": "4d58ab472d87d4d2a7973de75bc995deda6ab3999cffffbe1277b89e6c4c6de0",
+          "after_sha": "1dd40bd7aa77fa6df69dc5540cdd3c6466ca722de02c07eb2f05cfee8fc923a7",
+          "original_index": 6399,
+          "original_text": "hostplant-007254,species-H635,マユミ,ニシキギ科,,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+          "rationale": "p3; Z.unifasciata マユミ stated, no feeding part or life stage.",
+          "after_index": 6398,
+          "corrected_text": "hostplant-007254,species-H635,マユミ,ニシキギ科,文献,,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3,\r\n"
+        },
+        {
+          "id": "hostplant-007280",
+          "before": {
+            "record_id": "hostplant-007280",
+            "insect_id": "species-H680",
+            "plant_name": "クサスギカズラ",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "ハムシハンドブック; 神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-007280",
+            "insect_id": "species-H680",
+            "plant_name": "クサスギカズラ",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3",
+            "notes": ""
+          },
+          "before_sha": "06e89e0a12921cf156845b0f1b538b42002a3cffd176e736092c726228c744f7",
+          "after_sha": "09ff12fed44f97736bc5776085b0fc91622ac58c046b99d1b0d29109fa58833f",
+          "original_index": 6417,
+          "original_text": "hostplant-007280,species-H680,クサスギカズラ,クサスギカズラ科,野外（国内）,葉,,ハムシハンドブック; 神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+          "rationale": "p3 Crioceris orientalis クサスギカズラ; 食葉性; no field method or stage. HHB p16 is C.quatuordecimpunctata, not this species.",
+          "after_index": 6416,
+          "corrected_text": "hostplant-007280,species-H680,クサスギカズラ,クサスギカズラ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3,\r\n"
+        },
+        {
+          "id": "hostplant-007281",
+          "before": {
+            "record_id": "hostplant-007281",
+            "insect_id": "species-H680",
+            "plant_name": "アスパラガス",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "ハムシハンドブック; 神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+            "notes": ""
+          },
+          "after": {
+            "record_id": "hostplant-007281",
+            "insect_id": "species-H680",
+            "plant_name": "アスパラガス",
+            "plant_family": "クサスギカズラ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3",
+            "notes": ""
+          },
+          "before_sha": "924b21af64a763acebf7c6d096572e4d05143e105290efa0b7edd010be999801",
+          "after_sha": "6293a8c44b6825f74455ab2f7b7166ce97b170c9434c49169235665f9ab78f95",
+          "original_index": 6418,
+          "original_text": "hostplant-007281,species-H680,アスパラガス,クサスギカズラ科,野外（国内）,葉,,ハムシハンドブック; 神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+          "rationale": "p3 Crioceris orientalis アスパラガス; 食葉性; no field method or stage. HHB p16 is C.quatuordecimpunctata, not this species.",
+          "after_index": 6417,
+          "corrected_text": "hostplant-007281,species-H680,アスパラガス,クサスギカズラ科,文献,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1) p. 3,\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "047bfba1004ae9462b8f266ab1b39a4c3bdd08444b04e186b056c8559e60e57d",
+      "after_sha256": "41aac5b8e2e6ec3c073070df362deb3487041fa954d909db93749a1d90903b89",
+      "before_count": 9421,
+      "after_count": 9420,
+      "rows": [
+        {
+          "id": "note-000559",
+          "before": {
+            "record_id": "note-000559",
+            "insect_id": "species-H703",
+            "note_type": "出現時期",
+            "content": "5-8月",
+            "reference": "ハムシハンドブック",
+            "page": "",
+            "year": "Kraatz"
+          },
+          "after": null,
+          "before_sha": "02e017675da1a95ff6e274259c045c1dc1e5953ae2cc9a4c94b0f3948675d611",
+          "after_sha": null,
+          "original_index": 4877,
+          "original_text": "note-000559,species-H703,出現時期,5-8月,ハムシハンドブック,,Kraatz\r\n",
+          "rationale": "p5 Lema scutellaris adult season 5–8月 already exactly retained in note-900002, year 2006; no unique evidence in malformed duplicated old year Kraatz.",
+          "after_index": null,
+          "corrected_text": null
+        }
+      ]
+    }
+  },
+  "bibliography": {
+    "src/utils/bibliography.js": {
+      "before_sha256": "213187bc7df60fbc08cf2dcf5670d90fc83b91b31a3be6d7da991d6395dd6480",
+      "after_sha256": "9fe084aa0a7e28e568827132935b0b584c83af799e1268bbd07dcd99437f4564",
+      "index": 861,
+      "added_line": "      \"p. 3\": \"https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view\",\n"
+    }
+  },
+  "retained": [
+    {
+      "table": "hostplants",
+      "row": {
+        "record_id": "host-hasegawa-kino-1997-zeugophora-h630-masaki",
+        "insect_id": "species-H630",
+        "plant_name": "マサキ",
+        "plant_family": "ニシキギ科",
+        "observation_type": "飼育",
+        "plant_part": "葉",
+        "life_stage": "",
+        "reference": "hasegawa-kino-1997-zeugophora p. 11",
+        "notes": "1997年5月1日に埼玉県の両神山から持ち帰った個体が飼育下で葉を摂食 / 現地での摂食は未確認"
+      },
+      "sha": "ef0739e4000692e9a257678f60b2c579d6e49f5b46c6a199fe6c0190e4652627"
+    },
+    {
+      "table": "general_notes",
+      "row": {
+        "record_id": "note-900002",
+        "insect_id": "species-H703",
+        "note_type": "出現時期",
+        "content": "5-8月",
+        "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+        "page": "5",
+        "year": "2006"
+      },
+      "sha": "f7b3f5e969e41f0d7f577c99d9452a79bfb71b2909ac687c99d27b0c40dccba8"
+    }
+  ],
+  "evidence": {
+    "source": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
+    "pdf_sha256": "887228e02c5334f903c707eba09c071bc91993a18b3e7093abd7c073f60f0807",
+    "p2_root_raster": "2da7169dbe10c7344c1538e2674f19453c83c09d5328f158de84d6632ffe1f85",
+    "p3_root_raster": "aa5f20cb1ddd9622f4b30f0bfed3c237cf5e1f8f38fcef46fe20ad93cd50db89",
+    "p5_root_raster": "e5e0d5fd14df6df897ce28b85bd5faee7396e3e18829c61c69f3bbfb045b5647",
+    "HHB_D_p16_17_raster": "69b527f155c14fe3e1a4011c403af74110129e21e5247456bd28ae17891def2d"
+  }
+}

@@ -1,3 +1,4 @@
+import {projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -6,7 +7,7 @@ import { parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
 import { collectGeneralNoteIssues } from '../scripts/lib/generalNoteQuality.mjs';
 import { notesBeforeDecemberRecheck } from './fixtures/general-note-december-recheck.mjs';
 
-const csv = fs.readFileSync(new URL('../normalized_data/general_notes.csv', import.meta.url), 'utf8');
+const csv = projectMemo1PriorRaw(fs.readFileSync(new URL('../normalized_data/general_notes.csv', import.meta.url), 'utf8'),'general_notes',{strict:true});
 const parsed = Papa.parse(csv, { header: true, skipEmptyLines: true });
 assert.deepEqual(parsed.errors, []);
 const current = new Map(parsed.data.map(row => [row.record_id, row]));
