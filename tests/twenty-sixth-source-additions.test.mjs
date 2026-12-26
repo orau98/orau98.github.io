@@ -1,3 +1,4 @@
+import {projectLaterPriorRaw, projectLaterPriorBib, projectLaterPriorBibEntry} from '../scripts/lib/laterSourceHistory.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -18,8 +19,9 @@ const audit=readNext33Audit();
 test('exact next33 historical inverse restores unchanged prior bytes; all current row fields are verified',()=>{
  let actions=0,adds=0,edits=0;
  for(const [table,fixture] of Object.entries(audit.tables)){
-  const raw=read('normalized_data/'+table+'.csv');
-  if(table!=='plant_profiles')assert.deepEqual(raw,read('public/'+table+'.csv'));
+  const latest=read('normalized_data/'+table+'.csv');
+  if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));
+  const raw=projectLaterPriorRaw(latest,table,{strict:true});
   assert.equal(sha(raw),fixture.after_sha256);
   const previous=projectNext33PriorRaw(raw,table,{strict:true});
   assert.equal(sha(previous),fixture.before_sha256);
@@ -46,12 +48,12 @@ test('exact next33 historical inverse restores unchanged prior bytes; all curren
  assert.equal(actions,33);assert.equal(adds,7);assert.equal(edits,26);
 });
 test('new cited evidence retains source-page locators, nonfeeding roles and date scope',()=>{
- const f=audit.bibliography,raw=read('src/utils/bibliographySupplement.js');
+ const f=audit.bibliography,raw=projectLaterPriorBib('src/utils/bibliographySupplement.js',read('src/utils/bibliographySupplement.js'),{strict:true});
  assert.equal(sha(raw),f.after_sha256);
  assert.equal(sha(projectNext33PriorBib('src/utils/bibliographySupplement.js',raw,{strict:true})),f.before_sha256);
  assert.throws(()=>projectNext33PriorBib('src/utils/bibliographySupplement.js',Buffer.concat([raw,Buffer.from(' ')]),{strict:true}));
  for(const e of f.additions){
-  assert.deepEqual(getBibliographyEntry(e.key),e,e.key);
+  assert.deepEqual(projectLaterPriorBibEntry(getBibliographyEntry(e.key)),e,e.key);
   for(const [loc,url] of Object.entries(e.pageLinks||{}))assert.equal(getSourceLink(e.key+' '+loc),url,e.key+' '+loc);
  }
  for(const {after:r} of audit.tables.hostplants.rows){

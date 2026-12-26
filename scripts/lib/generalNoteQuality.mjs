@@ -112,7 +112,9 @@ export function collectGeneralNoteIssues(row) {
     // retaining the existing checks on all other words and all other note types.
     const objectiveVoucher = code === 'collector_context' && row?.note_type === '分布'
       && (row?.reference ?? '').toString().trim() && (row?.page ?? '').toString().trim();
-    const text = objectiveVoucher ? content.replace(/コレクションの標本[0-9]+-[0-9]+/g, '') : content;
+    const text = objectiveVoucher ? content
+      .replace(/コレクションの標本[0-9]+-[0-9]+/g, '')
+      .replace(/コレクションのスライド標本が記録されている（標本番号[0-9]+）/g, '') : content;
     if (pattern.test(text)) issues.push(code);
   });
   if (row?.note_type === '生態') {

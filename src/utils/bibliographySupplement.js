@@ -1081,16 +1081,23 @@ export const additionalBibliography = [
     references: ["増井武彦 (1982)"],
   },
   {
-    key: "ga-tsushin-106-p90-1",
-    type: "article",
-    title: "日本未記録およびあまり知られていないメイガ",
-    authors: ["井上寛"],
-    year: "1980",
-    journal: "蛾類通信",
-    issue: "106",
-    pages: "90-92",
-    url: "https://publ.moth.jp/tsushin/101-150/jhj106.pdf#page=8",
-    references: ["井上寛 (1980)"],
+    "key": "ga-tsushin-106-p90-1",
+    "type": "article",
+    "title": "日本未記録およびあまり知られていないメイガ",
+    "authors": [
+      "井上寛"
+    ],
+    "year": "1980",
+    "journal": "蛾類通信",
+    "issue": "106",
+    "pages": "90-92",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj106.pdf#page=8",
+    "references": [
+      "井上寛 (1980)"
+    ],
+    "pageLinks": {
+      "p. 90": "https://publ.moth.jp/tsushin/101-150/jhj106.pdf#page=8"
+    }
   },
   {
     key: "ga-tsushin-150-p397-1",
@@ -3941,20 +3948,25 @@ export const additionalBibliography = [
     doi: "10.3897/zookeys.736.20739",
   },
   {
-    key: "jinbo-et-al-2019-shirokanedai",
-    type: "article",
-    title: "自然教育園の鱗翅類相調査（2016年－2019年）",
-    authors: ["神保 宇嗣", "大和田 守", "有田 豊"],
-    year: "2019",
-    journal: "自然教育園報告",
-    pageLinks: {
+    "key": "jinbo-et-al-2019-shirokanedai",
+    "type": "article",
+    "title": "自然教育園の鱗翅類相調査（2016年－2019年）",
+    "authors": [
+      "神保 宇嗣",
+      "大和田 守",
+      "有田 豊"
+    ],
+    "year": "2019",
+    "journal": "自然教育園報告",
+    "pageLinks": {
       "p. 79": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=7",
       "p. 80": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=8",
       "p. 82": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=10",
+      "p. 83": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=11"
     },
-    volume: "51",
-    pages: "73–108",
-    url: "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf",
+    "volume": "51",
+    "pages": "73–108",
+    "url": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf"
   },
   {
     key: "van-nieukerken-et-al-2016-nepticuloidea",
@@ -4819,22 +4831,30 @@ export const additionalBibliography = [
     url: "https://doi.org/10.3897/nl.47.107485",
   },
   {
-    key: "kyaw-et-al-2023-palumbina",
-    type: "article",
-    authors: ["Khine Mon Mon Kyaw", "Sadahisa Yagi", "Johei Oku", "Toshiya Hirowatari"],
-    year: "2023",
-    title: "Taxonomic study of Palumbina Rondani (Lepidoptera, Gelechiidae, Thiotrichinae) in Japan: biology, immature stages, and a new species",
-    journal: "ZooKeys",
-    volume: "1165",
-    pages: "61-99",
-    doi: "10.3897/zookeys.1165.101983",
-    pageLinks: {
+    "key": "kyaw-et-al-2023-palumbina",
+    "type": "article",
+    "authors": [
+      "Khine Mon Mon Kyaw",
+      "Sadahisa Yagi",
+      "Johei Oku",
+      "Toshiya Hirowatari"
+    ],
+    "year": "2023",
+    "title": "Taxonomic study of Palumbina Rondani (Lepidoptera, Gelechiidae, Thiotrichinae) in Japan: biology, immature stages, and a new species",
+    "journal": "ZooKeys",
+    "volume": "1165",
+    "pages": "61-99",
+    "doi": "10.3897/zookeys.1165.101983",
+    "pageLinks": {
       "p. 68": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=8",
       "pp. 64-68": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=4",
       "p. 73": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=13",
       "p. 82": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=22",
+      "p. 70": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=10",
+      "p. 72": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=12",
+      "p. 70, 72": "https://zookeys.pensoft.net/article/101983/download/pdf/#page=10"
     },
-    url: "https://doi.org/10.3897/zookeys.1165.101983",
+    "url": "https://doi.org/10.3897/zookeys.1165.101983"
   },
   {
     key: "kyaw-et-al-2019-thiotricha",
@@ -6482,7 +6502,9 @@ export const additionalBibliography = [
     "url": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf",
     "pageLinks": {
       "p. 195": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=1",
-      "p. 201": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=7"
+      "p. 201": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=7",
+      "p. 205": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=11",
+      "p. 195・205": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=11"
     }
   },
   {
@@ -6650,7 +6672,8 @@ export const additionalBibliography = [
     "pageLinks": {
       "pp. 117–118": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=10",
       "p. 117": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=10",
-      "p. 118": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=11"
+      "p. 118": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=11",
+      "p. 117–118": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9112/1(3)_p109-119.pdf#page=10"
     }
   },
   {
@@ -6670,7 +6693,11 @@ export const additionalBibliography = [
     "pageLinks": {
       "p. 115": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=15",
       "p. 114": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=14",
-      "p. 102": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=2"
+      "p. 102": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=2",
+      "p. 121": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=21",
+      "p. 122": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=22",
+      "p. 123": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=23",
+      "p. 131": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097100#page=31"
     }
   },
   {
@@ -6690,6 +6717,270 @@ export const additionalBibliography = [
     "url": "https://www.jstage.jst.go.jp/article/lepid/56/2/56_KJ00005425781/_article/-char/en",
     "pageLinks": {
       "p. 143": "https://www.jstage.jst.go.jp/article/lepid/56/2/56_KJ00005425781/_pdf#page=13"
+    }
+  },
+  {
+    "key": "Adachi-Yoshitomi2012-ehime-aphids",
+    "type": "article",
+    "title": "愛媛県のアブラムシ",
+    "authors": [
+      "安達修平",
+      "吉富博之"
+    ],
+    "year": "2012",
+    "journal": "愛媛県総合科学博物館研究報告",
+    "volume": "17",
+    "pages": "29–47",
+    "url": "https://www.i-kahaku.jp/publications/bulletin/pdf/17/05.pdf",
+    "pageLinks": {
+      "p. 31": "https://www.i-kahaku.jp/publications/bulletin/pdf/17/05.pdf#page=3",
+      "p. 45": "https://www.i-kahaku.jp/publications/bulletin/pdf/17/05.pdf#page=17",
+      "p. 31・45": "https://www.i-kahaku.jp/publications/bulletin/pdf/17/05.pdf#page=3"
+    }
+  },
+  {
+    "key": "Nakatani-et-al2016-sorin-aphid-collection",
+    "type": "article",
+    "title": "農業環境技術研究所所蔵の宗林正人アブラムシ科（昆虫綱：カメムシ目）コレクション標本目録",
+    "authors": [
+      "中谷至伸",
+      "吉松慎一",
+      "吉武啓",
+      "宮崎昌久"
+    ],
+    "year": "2016",
+    "journal": "農業環境技術研究所報告",
+    "volume": "37",
+    "pages": "57–132",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110",
+    "pageLinks": {
+      "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69"
+    }
+  },
+  {
+    "key": "taniwaki-2025-dinotefuran-nontarget",
+    "type": "article",
+    "authors": [
+      "谷脇 徹"
+    ],
+    "year": "2025",
+    "title": "ブナハバチ防除のためのジノテフラン樹幹注入が標的外昆虫に及ぼす影響",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "69",
+    "issue": "1",
+    "pages": "1–9",
+    "doi": "10.1303/jjaez.2025.1",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez/69/1/69_JJAEZ-D-23-00011/_article/-char/ja",
+    "pageLinks": {
+      "p. 2–3, 6": "https://www.jstage.jst.go.jp/article/jjaez/69/1/69_JJAEZ-D-23-00011/_pdf#page=2",
+      "p. 2": "https://www.jstage.jst.go.jp/article/jjaez/69/1/69_JJAEZ-D-23-00011/_pdf#page=2",
+      "p. 3": "https://www.jstage.jst.go.jp/article/jjaez/69/1/69_JJAEZ-D-23-00011/_pdf#page=3",
+      "p. 6": "https://www.jstage.jst.go.jp/article/jjaez/69/1/69_JJAEZ-D-23-00011/_pdf#page=6"
+    }
+  },
+  {
+    "key": "Leech1889-crambi",
+    "type": "article",
+    "title": "New species of Crambi from Japan and Corea",
+    "authors": [
+      "J. H. Leech"
+    ],
+    "year": "1889",
+    "journal": "The Entomologist",
+    "volume": "22",
+    "pages": "106–109",
+    "url": "https://archive.org/download/entomologist221889brit/entomologist221889brit.pdf",
+    "pageLinks": {
+      "p. 107": "https://archive.org/download/entomologist221889brit/entomologist221889brit.pdf#page=131"
+    }
+  },
+  {
+    "key": "mishima-2021-ohda-moths",
+    "type": "article",
+    "title": "島根県大田市の蛾類",
+    "authors": [
+      "三島秀夫"
+    ],
+    "year": "2021",
+    "journal": "島根県立三瓶自然館研究報告",
+    "volume": "19",
+    "pages": "79–122",
+    "url": "https://www.nature-sanbe.jp/sahimel/wp-content/uploads/2021/03/2021_79.pdf",
+    "pageLinks": {
+      "p. 79": "https://www.nature-sanbe.jp/sahimel/wp-content/uploads/2021/03/2021_79.pdf#page=1",
+      "p. 91": "https://www.nature-sanbe.jp/sahimel/wp-content/uploads/2021/03/2021_79.pdf#page=13",
+      "p. 94": "https://www.nature-sanbe.jp/sahimel/wp-content/uploads/2021/03/2021_79.pdf#page=16"
+    }
+  },
+  {
+    "key": "kohama-2020-aulacophora-duranta",
+    "type": "article",
+    "title": "タイワンレンギョウの葉を食べるクロウリハムシ",
+    "authors": [
+      "小浜継雄"
+    ],
+    "year": "2020",
+    "journal": "さやばねニューシリーズ",
+    "issue": "40",
+    "pages": "46–47",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(40)_046-047.pdf",
+    "pageLinks": {
+      "pp. 46–47": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(40)_046-047.pdf#page=1",
+      "p. 47": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(40)_046-047.pdf#page=2"
+    }
+  },
+  {
+    "key": "kamikiri-daizukan-1984",
+    "type": "book",
+    "title": "日本産カミキリ大図鑑",
+    "editors": [
+      "日本鞘翅目学会"
+    ],
+    "editorRole": "編",
+    "year": "1984",
+    "publisher": "講談社",
+    "place": "東京",
+    "references": [
+      "日本産カミキリ大図鑑"
+    ]
+  },
+  {
+    "key": "kyushu-defense-bureau-2023-mageshima-eia",
+    "type": "report",
+    "title": "馬毛島基地（仮称）建設事業に係る環境影響評価書",
+    "authors": [
+      "九州防衛局"
+    ],
+    "year": "2023",
+    "url": "https://www.mod.go.jp/rdb/kyushu/contract/construction/kumamoto/hyoukasyo/pdf/hyoukasyo_094.pdf",
+    "pageLinks": {
+      "p. 資6-11-8": "https://www.mod.go.jp/rdb/kyushu/contract/construction/kumamoto/hyoukasyo/pdf/hyoukasyo_094.pdf#page=10",
+      "p. 6-11-13": "https://www.mod.go.jp/rdb/kyushu/contract/construction/kumamoto/hyoukasyo/pdf/hyoukasyo_059.pdf#page=13",
+      "p. 6-11-27": "https://www.mod.go.jp/rdb/kyushu/contract/construction/kumamoto/hyoukasyo/pdf/hyoukasyo_059.pdf#page=27"
+    }
+  },
+  {
+    "key": "Kanai-et-al2019-tokara-insects",
+    "type": "article",
+    "title": "トカラ列島口之島・悪石島の昆虫（2018年）",
+    "authors": [
+      "金井賢一",
+      "守山泰司",
+      "小宮裕生"
+    ],
+    "year": "2019",
+    "journal": "鹿児島県立博物館研究報告",
+    "volume": "38",
+    "pages": "1–10",
+    "url": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/30802_20190328163243-1.pdf",
+    "pageLinks": {
+      "p. 1": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/30802_20190328163243-1.pdf#page=1",
+      "p. 4": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/30802_20190328163243-1.pdf#page=4",
+      "p. 8": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/30802_20190328163243-1.pdf#page=8",
+      "p. 1・4・8": "https://www.pref.kagoshima.jp/bc05/hakubutsukan/shien/documents/30802_20190328163243-1.pdf#page=8"
+    }
+  },
+  {
+    "key": "saito-et-al-2017-chiba-forest-insects",
+    "type": "article",
+    "title": "東京大学千葉演習林（千葉県南部清澄山系）の昆虫相",
+    "authors": [
+      "斉藤明子",
+      "尾崎煙雄",
+      "宮野伸也",
+      "鈴木勝",
+      "斉藤修",
+      "村川功雄",
+      "倉西良一"
+    ],
+    "year": "2017",
+    "journal": "千葉県立中央博物館自然誌研究報告特別号",
+    "volume": "10",
+    "pages": "61–232, vii–xvi",
+    "url": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf",
+    "pageLinks": {
+      "p. 64": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=5",
+      "p. 190": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=131",
+      "p. 196": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=137",
+      "p. 198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139",
+      "p. 64・198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139"
+    }
+  },
+  {
+    "key": "danno-2025-himeji-coleoptera",
+    "type": "article",
+    "title": "姫路市南部における甲虫類の追加記録",
+    "authors": [
+      "檀野将平"
+    ],
+    "year": "2025",
+    "journal": "きべりはむし",
+    "volume": "48",
+    "issue": "1",
+    "pages": "35–72",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol48_1/kiberihamushi_48_1_35-72.pdf",
+    "pageLinks": {
+      "p. 35": "https://www.konchukan.net/pdf/kiberihamushi/Vol48_1/kiberihamushi_48_1_35-72.pdf#page=1",
+      "p. 52": "https://www.konchukan.net/pdf/kiberihamushi/Vol48_1/kiberihamushi_48_1_35-72.pdf#page=18",
+      "p. 69": "https://www.konchukan.net/pdf/kiberihamushi/Vol48_1/kiberihamushi_48_1_35-72.pdf#page=35"
+    }
+  },
+  {
+    "key": "kobayashi-2013-nikko-shirane-joint-survey",
+    "type": "report",
+    "title": "日光白根山・錫ヶ岳周辺（第2年）　チョウ目・合同調査",
+    "authors": [
+      "小林栄一"
+    ],
+    "year": 2013,
+    "journal": "良好な自然環境を有する地域学術調査報告書",
+    "volume": "39",
+    "pages": "88–92",
+    "publisher": "群馬県環境森林部自然環境課",
+    "url": "https://www.gmnh.pref.gunma.jp/wp-content/uploads/report39-2.pdf",
+    "pageLinks": {
+      "p. 88, 91": "https://www.gmnh.pref.gunma.jp/wp-content/uploads/report39-2.pdf#page=91",
+      "p. 88": "https://www.gmnh.pref.gunma.jp/wp-content/uploads/report39-2.pdf#page=88",
+      "p. 91": "https://www.gmnh.pref.gunma.jp/wp-content/uploads/report39-2.pdf#page=91"
+    }
+  },
+  {
+    "key": "moriya-kato-hara-2012-sagamihara-moths-3",
+    "type": "article",
+    "title": "相模原の蛾（第3報）",
+    "authors": [
+      "守屋博文",
+      "加藤房郎",
+      "原弘"
+    ],
+    "year": "2012",
+    "journal": "相模原市立博物館研究報告",
+    "volume": "20",
+    "pages": "29–63",
+    "url": "https://sagamiharacitymuseum.jp/wp-content/uploads/2025/08/70-00zurokukenkyuu20.pdf",
+    "pageLinks": {
+      "p. 30": "https://sagamiharacitymuseum.jp/wp-content/uploads/2025/08/70-00zurokukenkyuu20.pdf#page=31"
+    }
+  },
+  {
+    "key": "yamanaka-2002-aurantialis-okinawa",
+    "type": "article",
+    "title": "沖縄本島で発見された日本未記録種ニセキンバネスジノメイガ（新称）",
+    "authors": [
+      "山中浩"
+    ],
+    "year": "2002",
+    "journal": "蛾類通信",
+    "issue": "221",
+    "pages": "393–395",
+    "url": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf",
+    "pageLinks": {
+      "p. 393": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=1",
+      "p. 394": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=2",
+      "p. 395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=3",
+      "p. 393–395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=1",
+      "p. 394–395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=2",
+      "pp. 394–395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=2"
     }
   },
 ];

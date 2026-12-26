@@ -2,6 +2,7 @@ import { removeRepeatedSeasonSummaries } from './insectSeasonSummaries.js';
 import { isGenerationStatement, splitGenerationClause } from './insectGenerations.js';
 import { hasCalendarMonth, hasContinuousEmergenceRange, parseAdultObservation } from './emergenceTime.js';
 import { extractEmergenceTime, normalizeEmergenceTime } from './emergenceTimeUtils.js';
+import { getBibliographyEntry } from './bibliography.js';
 
 const ECOLOGY_TYPE = /^(生態情報|生態)$/;
 const SEASON_TYPE = /出現|発生時期|羽化時期/;
@@ -126,8 +127,14 @@ function hasEcologyInsteadOfTiming(sentence) {
 function noteCitation(source, group) {
   const page = cleanText(group?.page);
   const hasPageInSource = /(?:^|\s)pp?\.\s*[0-9０-９]/i.test(source);
-  return source && /^[0-9０-９]/.test(page) && !/[;；]/.test(source) && !hasPageInSource
-    ? `${source} p. ${page.replace(/[;；]/g, '・')}`
+  const location = `p. ${page.replace(/[;；]/g, '・')}`;
+  const numeric = /^[0-9０-９]/.test(page);
+  // Appendix page labels are not inferred: only an exact source key and a
+  // verified, explicitly mapped locator may extend the numeric-page rule.
+  const entry = !numeric && page && source ? getBibliographyEntry(source) : null;
+  const mapped = entry && entry.key === source && entry.pageLinks && Object.hasOwn(entry.pageLinks, location);
+  return source && (numeric || mapped) && !/[;；]/.test(source) && !hasPageInSource
+    ? `${source} ${location}`
     : source;
 }
 
