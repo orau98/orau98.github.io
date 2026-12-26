@@ -1,3 +1,4 @@
+import {projectNewHostPriorBib} from './seventeenth-new-host-successor.mjs';
 import {projectSixthPriorRaw,projectSixthPriorHostRows} from './sixth-archive-primary-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -23,7 +24,7 @@ export function projectFifthPriorHostRows(input){
  const before=input.slice(0,-fifthHosts.records.length);assert.equal(before.length,fifthHosts.before_count);return before;
 }
 export function projectFifthPriorBib(input,{strict=false}={}){
- const raw=input.toString('utf8'),b=fifthHosts.bibliography;
+ const raw=projectNewHostPriorBib('src/utils/bibliographySupplement.js',input).toString('utf8'),b=fifthHosts.bibliography;
  if(sha(raw)!==b.after_sha256){if(strict||b.entries.some(x=>raw.includes(x.key)))assert.equal(sha(raw),b.after_sha256,'exact fifth-host bibliography successor');return raw;}
  assert(raw.endsWith(b.added_raw+'];\n'));const old=raw.slice(0,-b.added_raw.length-3)+'];\n';assert.equal(sha(old),b.before_sha256);return old;
 }

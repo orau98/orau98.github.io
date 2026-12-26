@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {projectNewHostPriorRaw} from './helpers/seventeenth-new-host-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import Papa from 'papaparse';
@@ -11,7 +12,7 @@ const rows=raw=>{const p=Papa.parse(raw.toString('utf8'),{header:true,skipEmptyL
 const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 test('Jinbo and Osada three exact source corrections (one archive) preserve independent records and unrelated raw rows',()=>{
  for(const [table,f] of Object.entries(jinbo.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const current=read('normalized_data/'+table+'.csv');assert.deepEqual(current,read('public/'+table+'.csv'));const raw=projectNewHostPriorRaw(current,table,{strict:true});assert.equal(sha(raw),f.after_sha256);
   const prev=rows(projectJinboPriorRaw(raw,table,{strict:true})),curr=rows(raw);assert.equal(prev.length,f.before_count);assert.equal(curr.length,f.after_count);
   const fixes=new Map(f.rows.map(c=>[c.id,c]));assert.deepEqual(curr,prev.flatMap(r=>fixes.has(r.record_id)?(fixes.get(r.record_id).after?[fixes.get(r.record_id).after]:[]):[r]));
   assert.deepEqual(projectJinboPriorRows(curr,table),prev);

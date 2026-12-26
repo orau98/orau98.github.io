@@ -1,3 +1,4 @@
+import {projectNewHostPriorBib} from './seventeenth-new-host-successor.mjs';
 import {projectJinboPriorRaw,projectJinboPriorRows} from './sixteenth-jinbo-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -40,6 +41,7 @@ export function projectMemo1PriorMap(input){
  return projected===original?new Map(input):new Map(projected.map(r=>[r.record_id,r]));
 }
 export function projectMemo1PriorBib(path,input,{strict=false}={}){
+ input=projectNewHostPriorBib(path,input);
  const f=memo1.bibliography[path];if(!f)return input;
  const hash=sha(input);if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact Memo1 bibliography successor');return input;}
  const lines=input.toString('utf8').match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);assert.equal(lines[f.index],f.added_line);lines.splice(f.index,1);const prior=lines.join('');assert.equal(sha(prior),f.before_sha256);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
