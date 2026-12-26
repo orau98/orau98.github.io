@@ -1,0 +1,277 @@
+{
+  "base": "0e8e29f86da1d343c95bc1830a4c22844f55a4ff",
+  "scope": "Five omitted source-qualified host associations and one existing fungus emergence note; no taxonomy/profile changes.",
+  "tables": {
+    "hostplants": {
+      "before_count": 22125,
+      "after_count": 22130,
+      "before_sha256": "c19b33e2c1ab1779d0c4369c2f0120079fd31b761abdebb4486cff05ca7e3ff5",
+      "after_sha256": "22931df5543ca962f5984605bb0d3ea3569b206c720b193f095ac2e81a28133f",
+      "rows": [
+        {
+          "id": "host-owada2006-0605-hiiragi",
+          "before": null,
+          "after": {
+            "record_id": "host-owada2006-0605-hiiragi",
+            "insect_id": "species-0605",
+            "plant_name": "ヒイラギ",
+            "plant_family": "モクセイ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "owada-et-al-2006-imperial-palace-moths p. 51",
+            "notes": "吹上御苑 / 2005年7月27日5個体 / 幼虫はヒイラギの葉裏に潜る / 羽化の明記なし / 原著の Phyllocnistis sp. 1"
+          },
+          "after_sha": "702445a0f8bdcc8d5d8fe602c03cf920abd3f79fddc56b8f62caf2338463213a",
+          "source_candidate_sha": "a8cc50c2774ed0c2e6aaf5be398574aac4eeff5780d1d10388f6d3e9d22203f9",
+          "original_index": null,
+          "original_text": null,
+          "after_index": 22126,
+          "corrected_text": "host-owada2006-0605-hiiragi,species-0605,ヒイラギ,モクセイ科,野外（国内）,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 51,吹上御苑 / 2005年7月27日5個体 / 幼虫はヒイラギの葉裏に潜る / 羽化の明記なし / 原著の Phyllocnistis sp. 1\r\n"
+        },
+        {
+          "id": "host-owada2006-0606-yabunikkei",
+          "before": null,
+          "after": {
+            "record_id": "host-owada2006-0606-yabunikkei",
+            "insect_id": "species-0606",
+            "plant_name": "ヤブニッケイ",
+            "plant_family": "クスノキ科",
+            "observation_type": "飼育",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "owada-et-al-2006-imperial-palace-moths p. 51",
+            "notes": "吹上御苑 / ヤブニッケイ（原著 Cinnamomum japonicum）から2005年8月29日1個体、9月4日6個体羽化 / 幼虫は新葉の葉裏に潜る / 原著の Phyllocnistis sp. 3"
+          },
+          "after_sha": "50298d5b72913ba3d3407b2762348cd4244af6f722d8eff9f9be0771d078ecfb",
+          "source_candidate_sha": "ec3025da462bfb4f3fa3f7154e512f69739e4e4f1a797463e960a04581d23950",
+          "original_index": null,
+          "original_text": null,
+          "after_index": 22127,
+          "corrected_text": "host-owada2006-0606-yabunikkei,species-0606,ヤブニッケイ,クスノキ科,飼育,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 51,吹上御苑 / ヤブニッケイ（原著 Cinnamomum japonicum）から2005年8月29日1個体、9月4日6個体羽化 / 幼虫は新葉の葉裏に潜る / 原著の Phyllocnistis sp. 3\r\n"
+        },
+        {
+          "id": "host-owada2006-0607-kunugi",
+          "before": null,
+          "after": {
+            "record_id": "host-owada2006-0607-kunugi",
+            "insect_id": "species-0607",
+            "plant_name": "クヌギ",
+            "plant_family": "ブナ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "owada-et-al-2006-imperial-palace-moths p. 51",
+            "notes": "吹上御苑 / 2005年9月14日クヌギ Quercus acutissima から幼虫2個体 / 特徴的な葉の潜孔（図44） / 葉面の上下は未記載 / 原著の Phyllocnistis sp. 4"
+          },
+          "after_sha": "fda28fa6151b31f252b220629f7c1d00e8ae658c7b81e3d9b042f9a82a301984",
+          "source_candidate_sha": "8bdc4a4804d6e5cd8ad1c9b453e411400066c447737243b407c0ea73b107336e",
+          "original_index": null,
+          "original_text": null,
+          "after_index": 22128,
+          "corrected_text": "host-owada2006-0607-kunugi,species-0607,クヌギ,ブナ科,野外（国内）,葉,幼虫,owada-et-al-2006-imperial-palace-moths p. 51,吹上御苑 / 2005年9月14日クヌギ Quercus acutissima から幼虫2個体 / 特徴的な葉の潜孔（図44） / 葉面の上下は未記載 / 原著の Phyllocnistis sp. 4\r\n"
+        },
+        {
+          "id": "host-tomura2026-2583-hamagou",
+          "before": null,
+          "after": {
+            "record_id": "host-tomura2026-2583-hamagou",
+            "insect_id": "species-2583",
+            "plant_name": "ハマゴウ",
+            "plant_family": "シソ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "tomura-2026-tokushima-moths pp. 65–66, 73",
+            "notes": "2024年7–9月、徳島県の複数地点でハマゴウ Vitex rotundifolia の幼虫・営巣跡を確認 / 幼虫を採集・飼育して成虫が羽化し、原著は寄主をすべてハマゴウと記載 / 成虫の訪花・吸蜜は別の観察（Fig. 6K）"
+          },
+          "after_sha": "438acf3399dd3b5c63d433f84e1bd0601669b221baf03bb01432ff5ac69bb45c",
+          "original_index": null,
+          "original_text": null,
+          "after_index": 22129,
+          "corrected_text": "host-tomura2026-2583-hamagou,species-2583,ハマゴウ,シソ科,野外（国内）,,幼虫,\"tomura-2026-tokushima-moths pp. 65–66, 73\",2024年7–9月、徳島県の複数地点でハマゴウ Vitex rotundifolia の幼虫・営巣跡を確認 / 幼虫を採集・飼育して成虫が羽化し、原著は寄主をすべてハマゴウと記載 / 成虫の訪花・吸蜜は別の観察（Fig. 6K）\r\n"
+        },
+        {
+          "id": "host-tomura2026-3137-hamagou",
+          "before": null,
+          "after": {
+            "record_id": "host-tomura2026-3137-hamagou",
+            "insect_id": "species-3137",
+            "plant_name": "ハマゴウ",
+            "plant_family": "シソ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "花芽",
+            "life_stage": "幼虫",
+            "reference": "tomura-2026-tokushima-moths pp. 66, 73",
+            "notes": "2024年7–9月、徳島県各地のハマゴウ Vitex rotundifolia が自生する海岸で花芽を摂食している幼虫を採集 / 飼育で成虫が羽化 / 原著は寄主をすべてハマゴウと記載（Fig. 6P–R）"
+          },
+          "after_sha": "ab730630b32b7d1a928bfaf509b3c1fef5dc7fe7b14d613b777e781611a92af7",
+          "original_index": null,
+          "original_text": null,
+          "after_index": 22130,
+          "corrected_text": "host-tomura2026-3137-hamagou,species-3137,ハマゴウ,シソ科,野外（国内）,花芽,幼虫,\"tomura-2026-tokushima-moths pp. 66, 73\",2024年7–9月、徳島県各地のハマゴウ Vitex rotundifolia が自生する海岸で花芽を摂食している幼虫を採集 / 飼育で成虫が羽化 / 原著は寄主をすべてハマゴウと記載（Fig. 6P–R）\r\n"
+        }
+      ]
+    },
+    "general_notes": {
+      "before_count": 9420,
+      "after_count": 9420,
+      "before_sha256": "05eb2758b18cc082b45e9a347f149a69b483a84d4453ec7a433b4246842fd643",
+      "after_sha256": "cfcb1fe79d4e44bc1ede8efbec56958c200c707660c6b02d73808df81de8d2ee",
+      "rows": [
+        {
+          "id": "note-literature2-20261201-078",
+          "before": {
+            "record_id": "note-literature2-20261201-078",
+            "insect_id": "species-0236",
+            "note_type": "生態情報",
+            "content": "愛知県名古屋市でマンネンタケ Ganoderma lucidum から採集した記録がある。",
+            "reference": "osada-et-al-2016-morophaga-sistrata",
+            "page": "405",
+            "year": "2016"
+          },
+          "after": {
+            "record_id": "note-literature2-20261201-078",
+            "insect_id": "species-0236",
+            "note_type": "生態情報",
+            "content": "愛知県名古屋市で2014年10月14日に採集され、マンネンタケ Ganoderma lucidum から羽化した標本がDNAバーコーディングに用いられた。",
+            "reference": "osada-2017-morophaga-formosana",
+            "page": "104",
+            "year": "2017"
+          },
+          "before_sha": "e5e66b4446741da867bfdb47dcadbb48f539c089764aefeeb3563a215156b19e",
+          "after_sha": "b51807d39e286e9849fe430de24666ca02e710dc8787b0a7829db9d1d3d38e89",
+          "original_index": 8409,
+          "original_text": "note-literature2-20261201-078,species-0236,生態情報,愛知県名古屋市でマンネンタケ Ganoderma lucidum から採集した記録がある。,osada-et-al-2016-morophaga-sistrata,405,2016\r\n",
+          "after_index": 8409,
+          "corrected_text": "note-literature2-20261201-078,species-0236,生態情報,愛知県名古屋市で2014年10月14日に採集され、マンネンタケ Ganoderma lucidum から羽化した標本がDNAバーコーディングに用いられた。,osada-2017-morophaga-formosana,104,2017\r\n"
+        }
+      ]
+    }
+  },
+  "sources": {
+    "owada-et-al-2006-imperial-palace-moths": {
+      "key": "owada-et-al-2006-imperial-palace-moths",
+      "type": "article",
+      "title": "皇居の蛾類モニタリング調査（2000–2005）",
+      "authors": [
+        "大和田守",
+        "有田豊",
+        "神保宇嗣",
+        "岸田泰則",
+        "中島秀雄",
+        "池田真澄",
+        "平野長男"
+      ],
+      "year": "2006",
+      "journal": "国立科学博物館専報",
+      "volume": "43",
+      "pages": "37–136",
+      "url": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf",
+      "pageLinks": {
+        "p. 51": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15"
+      }
+    },
+    "osada-2017-morophaga-formosana": {
+      "key": "osada-2017-morophaga-formosana",
+      "type": "article",
+      "title": "薬用キノコ害虫マダラオオヒロズコガ（チョウ目ヒロズコガ科）とその近似種の成虫形態に基づく識別法",
+      "authors": [
+        "長田庸平"
+      ],
+      "year": "2017",
+      "journal": "日本環境動物昆虫学会誌",
+      "volume": "28",
+      "issue": "2",
+      "pages": "103-106",
+      "url": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/343837680_Discrimination_of_Morophaga_formosana_Lepidoptera_Tineidae_a_pest_of_medicinal_fungus_and_its_close_relative_based_on_adult_characters/links/63851bf27b0e356feb930327/Discrimination-of-Morophaga-formosana-Lepidoptera-Tineidae-a-pest-of-medicinal-fungus-and-its-close-relative-based-on-adult-characters.pdf",
+      "pageLinks": {
+        "p. 104": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/343837680_Discrimination_of_Morophaga_formosana_Lepidoptera_Tineidae_a_pest_of_medicinal_fungus_and_its_close_relative_based_on_adult_characters/links/63851bf27b0e356feb930327/Discrimination-of-Morophaga-formosana-Lepidoptera-Tineidae-a-pest-of-medicinal-fungus-and-its-close-relative-based-on-adult-characters.pdf#page=2"
+      }
+    },
+    "tomura-2026-tokushima-moths": {
+      "key": "tomura-2026-tokushima-moths",
+      "type": "article",
+      "title": "徳島県で採集された蛾類 I",
+      "authors": [
+        "外村俊輔"
+      ],
+      "year": "2026",
+      "journal": "徳島県立博物館研究報告",
+      "volume": "36",
+      "pages": "63–82",
+      "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+      "pageLinks": {
+        "pp. 65–66, 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=3",
+        "pp. 66, 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4",
+        "p. 65": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=3",
+        "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4",
+        "p. 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=11"
+      }
+    }
+  },
+  "evidence": {
+    "owada": {
+      "pdf_sha256": "692cbd3f9bfea42c7ab72e86912e04676ce58baae815756a5a940a1ecfc3ded8",
+      "root_D_raster_sha256": "040509dda03e763be566b802d1e5ead1a32b1a982f00669312d93e1cceb5751b",
+      "C_raster_sha256": "c4aff24589fa567760880efd78883c4b6c54cf91b13f65952539ae5c266aa814",
+      "printed_page": 51,
+      "pdf_page": 15,
+      "scope": "D independently visually read full actual page. No named species claim; provisional sp.1/3/4 exact source-qualified labels. 0606 emergence row encoded captivity; no additional duplicate field row. 0605 and 0607 direct field leaf mine as stated. Cinnamomum japonicum older Japanese plant name corroborated by FFPRI https://www.ffpri.go.jp/fsm/business/jumokuen/08_ya/yabunikkei.html; existing P Japanese profile C. yabunikkei is retained unchanged, source exact old Latin in notes. No plant profile narrowing."
+    },
+    "owada_title_sha": "71adaa291a8ce310a517dd307c0070f6a8949b36ea6df3bdab908c6f89dc4e8e",
+    "osada": {
+      "key": "osada-2017-morophaga-formosana",
+      "type": "article",
+      "title": "薬用キノコ害虫マダラオオヒロズコガ（チョウ目ヒロズコガ科）とその近似種の成虫形態に基づく識別法",
+      "authors": [
+        "長田庸平"
+      ],
+      "year": "2017",
+      "journal": "日本環境動物昆虫学会誌",
+      "volume": "28",
+      "issue": "2",
+      "pages": "103-106",
+      "url": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/343837680_Discrimination_of_Morophaga_formosana_Lepidoptera_Tineidae_a_pest_of_medicinal_fungus_and_its_close_relative_based_on_adult_characters/links/63851bf27b0e356feb930327/Discrimination-of-Morophaga-formosana-Lepidoptera-Tineidae-a-pest-of-medicinal-fungus-and-its-close-relative-based-on-adult-characters.pdf",
+      "page": "104",
+      "pdf_sha": "f1ee48feab273c3578db26cdc328221acec586bb07cce0f28609f6e0473b301b",
+      "root_raster": "0cb874cbc85a0019c1689b2640d4c20141c435265e9d7dbbf3cfd2b9f79ed457",
+      "C_raster": "c826ee511f73a59ace7989b6366b4b5ed0bc648d2e6334e4e87cfca5fab3338d",
+      "pageLinks": {
+        "p. 104": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/343837680_Discrimination_of_Morophaga_formosana_Lepidoptera_Tineidae_a_pest_of_medicinal_fungus_and_its_close_relative_based_on_adult_characters/links/63851bf27b0e356feb930327/Discrimination-of-Morophaga-formosana-Lepidoptera-Tineidae-a-pest-of-medicinal-fungus-and-its-close-relative-based-on-adult-characters.pdf#page=2"
+      }
+    },
+    "osada_title_sha": "29ee58ec742d957f9a6fe8f0a0ffa45cdc272a467ddd89edb016dd5a540fdaca",
+    "tomura": {
+      "key": "tomura-2026-tokushima-moths",
+      "title": "徳島県で採集された蛾類 I",
+      "authors": [
+        "外村俊輔"
+      ],
+      "type": "article",
+      "journal": "徳島県立博物館研究報告",
+      "year": "2026",
+      "volume": "36",
+      "pages": "63–82",
+      "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+      "pdf_sha": "6ffa4188efd48c0af8ebeaabe689d6ec029ca6e9723e4b3c02e4209b87203022",
+      "page_images": {
+        "65": "fe3553357883c322b82051c63d50e187a71f801f1c187dc2557b99e974a18629",
+        "66": "6ff12dea5cde50352981e6f7b576a7287cda60ccbe4c624dea48c2e965c134c2",
+        "73": "824e6233340e9025774d6559f848f8f71a4e2b734bb6a5ca86d737463ed1e213"
+      },
+      "pageLinks": {
+        "pp. 65–66, 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=3",
+        "pp. 66, 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4",
+        "p. 65": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=3",
+        "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4",
+        "p. 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=11"
+      }
+    },
+    "tomura_root_p66_sha": "6a2fef4ca52bab0c6ab8fd19340919999e8698c47593b05a561a931ed3c804bd"
+  },
+  "bibliography": {
+    "before_sha256": "e92cc5dd27240ba783cdf7bde27c451d10972fd4fa462017403627fab9112072",
+    "after_sha256": "4aaffacd3c26559199a685275ad591f19a293108ad69504b72e50e8562c4a8a2"
+  }
+}

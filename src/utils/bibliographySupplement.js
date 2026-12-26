@@ -5396,4 +5396,63 @@ export const additionalBibliography = [
       "p. 72": "https://www.jstage.jst.go.jp/article/jjaez1957/14/2/14_2_71/_pdf#page=2"
     }
   },
+  {
+    "key": "owada-et-al-2006-imperial-palace-moths",
+    "type": "article",
+    "title": "皇居の蛾類モニタリング調査（2000–2005）",
+    "authors": [
+      "大和田守",
+      "有田豊",
+      "神保宇嗣",
+      "岸田泰則",
+      "中島秀雄",
+      "池田真澄",
+      "平野長男"
+    ],
+    "year": "2006",
+    "journal": "国立科学博物館専報",
+    "volume": "43",
+    "pages": "37–136",
+    "url": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf",
+    "pageLinks": {
+      "p. 51": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15"
+    }
+  },
+  {
+    "key": "osada-2017-morophaga-formosana",
+    "type": "article",
+    "title": "薬用キノコ害虫マダラオオヒロズコガ（チョウ目ヒロズコガ科）とその近似種の成虫形態に基づく識別法",
+    "authors": [
+      "長田庸平"
+    ],
+    "year": "2017",
+    "journal": "日本環境動物昆虫学会誌",
+    "volume": "28",
+    "issue": "2",
+    "pages": "103-106",
+    "url": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/343837680_Discrimination_of_Morophaga_formosana_Lepidoptera_Tineidae_a_pest_of_medicinal_fungus_and_its_close_relative_based_on_adult_characters/links/63851bf27b0e356feb930327/Discrimination-of-Morophaga-formosana-Lepidoptera-Tineidae-a-pest-of-medicinal-fungus-and-its-close-relative-based-on-adult-characters.pdf",
+    "pageLinks": {
+      "p. 104": "https://www.researchgate.net/profile/Yohei-Osada-2/publication/343837680_Discrimination_of_Morophaga_formosana_Lepidoptera_Tineidae_a_pest_of_medicinal_fungus_and_its_close_relative_based_on_adult_characters/links/63851bf27b0e356feb930327/Discrimination-of-Morophaga-formosana-Lepidoptera-Tineidae-a-pest-of-medicinal-fungus-and-its-close-relative-based-on-adult-characters.pdf#page=2"
+    }
+  },
+  {
+    "key": "tomura-2026-tokushima-moths",
+    "type": "article",
+    "title": "徳島県で採集された蛾類 I",
+    "authors": [
+      "外村俊輔"
+    ],
+    "year": "2026",
+    "journal": "徳島県立博物館研究報告",
+    "volume": "36",
+    "pages": "63–82",
+    "url": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf",
+    "pageLinks": {
+      "pp. 65–66, 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=3",
+      "pp. 66, 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4",
+      "p. 65": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=3",
+      "p. 66": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=4",
+      "p. 73": "https://museum.bunmori.tokushima.jp/kiyo/2026/04_%E5%A4%96%E6%9D%91_2026.pdf#page=11"
+    }
+  },
 ];

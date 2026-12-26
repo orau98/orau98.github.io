@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {projectNewHostPriorRaw,projectNewHostPriorRows} from './seventeenth-new-host-successor.mjs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const sha=x=>createHash('sha256').update(x).digest('hex');
@@ -6,6 +7,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/sixteenth-jinbo-os
 assert.equal(sha(bytes),'2f3a4e9048ccffe39acd2b2c40f44454137a115bd7ce41865717ec5795f8a920');
 export const jinbo=JSON.parse(bytes);
 export function projectJinboPriorRaw(input,table,{strict=false}={}){
+ input=projectNewHostPriorRaw(input,table);
  const f=jinbo.tables[table];if(!f)return input;
  const hash=sha(input),text=input.toString('utf8');
  if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact Jinbo/Osada successor');return input;}
@@ -15,6 +17,7 @@ export function projectJinboPriorRaw(input,table,{strict=false}={}){
  const prior=lines.join('');assert.equal(sha(prior),f.before_sha256);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectJinboPriorRows(input,table){
+ input=projectNewHostPriorRows(input,table);
  const f=jinbo.tables[table];if(!f||input.length!==f.after_count)return input;
  const m=new Map(input.map(r=>[r.record_id,r]));
  if(f.rows.every(r=>JSON.stringify(m.get(r.id))===JSON.stringify(r.before)))return input;
