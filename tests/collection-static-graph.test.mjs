@@ -1,3 +1,4 @@
+import {projectH8PriorRows} from '../scripts/lib/h8History.mjs';
 import { beforeSakabeConsolidation } from './helpers/adult-ecology-history.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import assert from 'node:assert/strict';
@@ -26,7 +27,7 @@ test('graph only emits feeding/flower edges on the same plant, never collection 
 });
 test('no food-web edge for original and source-audited collection records',()=>{
   const b=readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url),'utf8');
-  const all=Papa.parse(b,{header:true,skipEmptyLines:true}).data;
+  const all=projectH8PriorRows(Papa.parse(b,{header:true,skipEmptyLines:true}).data,'hostplants',{strict:true});
   // Preserve the historic population and explicitly check three exact later collection successors.
   const prior=projectToPriorPrey11(beforeSakabeConsolidation(all));
   const rows=all.filter((x)=>x.observation_type==='採集植物');

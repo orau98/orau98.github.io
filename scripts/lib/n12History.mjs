@@ -1,3 +1,4 @@
+import {projectH8PriorRows,projectH8PriorRaw} from './h8History.mjs';
 import {projectStructural7PriorRows,projectStructural7PriorRaw} from './structural7History.mjs';
 import {createHash} from 'node:crypto';
 import fs from 'node:fs';
@@ -18,6 +19,7 @@ export function readN12Audit(root=defaultRoot){
 }
 // Exact read-only projections. Never derive or publish data from the historical view.
 export function projectN12PriorRows(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectH8PriorRows(input,table,{root,strict:false});
  input=projectStructural7PriorRows(input,table,{root,strict:false});
  const f=readN12Audit(root).tables[table];
  if(!f?.rows.length)return input;
@@ -33,6 +35,7 @@ export function projectN12PriorRows(input,table,{root=defaultRoot,strict=false}=
  return prior;
 }
 export function projectN12PriorRaw(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectH8PriorRaw(input,table,{root,strict:false});
  input=projectStructural7PriorRaw(input,table,{root,strict:false});
  const f=readN12Audit(root).tables[table];
  if(!f?.rows.length)return input;
