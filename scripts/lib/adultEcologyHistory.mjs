@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 // 過去の台帳を再検証するときに限り、再読後の全行が揃った種を
 // 元の承認値で照合できるようにする。CSVの書き出し用データは変更しない。
-const digest = '6effc5eecac16c68bd2c8cc0d013d7b1e1298dd7d5a1c474da1c62abed0a034d';
+const digest = '7fe3ded76d9150328ff5a4c4e28027e2b0a268035044ac98069f7e3ea0af5af3';
 export function readAdultEcologyAudit(root = fileURLToPath(new URL('../../', import.meta.url))) {
   const file = path.join(root, 'data/source_audits/adult-ecology-2026-12-26.json');
   const bytes = fs.readFileSync(file);

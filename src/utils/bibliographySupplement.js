@@ -3192,6 +3192,13 @@ export const additionalBibliography = [
       "p. 240": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=32",
       "pp. 224-225": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=16",
       "pp. 238-239": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=30",
+      "p. 234–235": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=26",
+      "pp. 234–235": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=26",
+      "p. 250–251": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=42",
+      "pp. 250–251": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=42",
+      "p. 250": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=42",
+      "p. 251": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=43",
+      "p. 252": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=44",
     },
     url: "https://doi.org/10.3897/zookeys.1238.124514",
     volume: "1238",
@@ -3943,6 +3950,7 @@ export const additionalBibliography = [
     pageLinks: {
       "p. 79": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=7",
       "p. 80": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=8",
+      "p. 82": "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004359.pdf&n=ns-r-51_08_p073-108.pdf#page=10",
     },
     volume: "51",
     pages: "73–108",
@@ -5424,7 +5432,8 @@ export const additionalBibliography = [
     "pageLinks": {
       "p. 51": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=15",
       "p. 41": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=5",
-      "p. 42": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=6"
+      "p. 42": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=6",
+      "p. 67": "https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=31",
     }
   },
   {
@@ -6137,5 +6146,304 @@ export const additionalBibliography = [
     "pageLinks": {
       "p. 4": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/22238/1/10_P1-14.pdf#page=5"
     }
+  },
+  {
+    "key": "mishima-2024-shimane-moths-2023",
+    "type": "article",
+    "title": "島根県で採集された蛾数種について 2023",
+    "authors": [
+      "三島秀夫"
+    ],
+    "year": "2024",
+    "journal": "島根県立三瓶自然館研究報告",
+    "issue": "22",
+    "pages": "65–67",
+    "url": "https://www.nature-sanbe.jp/sahimel/wp-content/uploads/2024/03/7ff700f97c4d6392ec40ce84effb0eda.pdf",
+    "pageLinks": {
+      "p. 66": "https://www.nature-sanbe.jp/sahimel/wp-content/uploads/2024/03/7ff700f97c4d6392ec40ce84effb0eda.pdf#page=2"
+    }
+  },
+  {
+    "key": "kudo-sato-2010-rishiri-pyraloidea",
+    "type": "article",
+    "title": "利尻島のメイガ類",
+    "authors": [
+      "工藤広悦",
+      "佐藤雅彦"
+    ],
+    "year": "2010",
+    "journal": "利尻研究",
+    "issue": "29",
+    "pages": "43–51",
+    "url": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf",
+    "pageLinks": {
+      "p. 43, 45–46": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=1",
+      "pp. 43, 45–46": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=1",
+      "p. 45–46": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=3",
+      "pp. 45–46": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=3",
+      "p. 43": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=1",
+      "p. 45": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=3",
+      "p. 46": "https://rishiri-town.jp/wp-content/uploads/2024/08/2907.pdf#page=4"
+    }
+  },
+  {
+    "key": "sakamoto-eto-1973-weed-shichito",
+    "type": "article",
+    "title": "イツトガによるミズガヤツリの生物学的防除について I. 宮崎県下におけるミズガヤツリの食害実態とイツトガの食性",
+    "authors": [
+      "坂本真一",
+      "江藤博六"
+    ],
+    "year": "1973",
+    "journal": "雑草研究",
+    "issue": "16",
+    "pages": "63–67",
+    "url": "https://www.jstage.jst.go.jp/article/weed1962/1973/16/1973_16_63/_pdf",
+    "doi": "10.3719/weed.1973.16_63",
+    "pageLinks": {
+      "p. 63": "https://www.jstage.jst.go.jp/article/weed1962/1973/16/1973_16_63/_pdf#page=1",
+      "p. 66": "https://www.jstage.jst.go.jp/article/weed1962/1973/16/1973_16_63/_pdf#page=4"
+    }
+  },
+  {
+    "key": "kanda-et-al-1994-endophyte",
+    "type": "article",
+    "title": "エンドファイト感染ペレニアルライグラスおよびトールフェスクのシバツトガに対する耐虫性",
+    "authors": [
+      "神田健一",
+      "平井剛夫",
+      "古賀博則",
+      "長谷川一夫"
+    ],
+    "year": "1994",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "38",
+    "issue": "3",
+    "pages": "141–145",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/38/3/38_3_141/_pdf",
+    "doi": "10.1303/jjaez.38.141",
+    "pageLinks": {
+      "p. 142–143": "https://www.jstage.jst.go.jp/article/jjaez1957/38/3/38_3_141/_pdf#page=2",
+      "pp. 142–143": "https://www.jstage.jst.go.jp/article/jjaez1957/38/3/38_3_141/_pdf#page=2"
+    }
+  },
+  {
+    "key": "koga-et-al-1997-endophyte",
+    "type": "article",
+    "title": "Successive Transmission of Resistance to Bluegrass Webworm to Perennial Ryegrass and Tall Fescue Plants by Artificial Inoculation with Acremonium Endophytes",
+    "authors": [
+      "Hironori Koga",
+      "Yoshio Hirai",
+      "Ken-ichi Kanda",
+      "Takao Tsukiboshi",
+      "Tsutomu Uematsu"
+    ],
+    "year": "1997",
+    "journal": "Japan Agricultural Research Quarterly",
+    "volume": "31",
+    "issue": "2",
+    "pages": "109–115",
+    "url": "https://www.jircas.go.jp/sites/default/files/publication/jarq/31-2-109-115_0.pdf",
+    "pageLinks": {
+      "p. 109": "https://www.jircas.go.jp/sites/default/files/publication/jarq/31-2-109-115_0.pdf#page=1"
+    }
+  },
+  {
+    "key": "jinbo-et-al-2026-imperial-palace-moths",
+    "type": "article",
+    "title": "皇居の蛾類調査（2021–2025）",
+    "authors": [
+      "神保宇嗣",
+      "中島秀雄",
+      "枝恵太郎",
+      "飯森政宏",
+      "岡太陽",
+      "阪本優介",
+      "山口真毅",
+      "岸田泰則"
+    ],
+    "year": "2026",
+    "journal": "国立科学博物館専報",
+    "issue": "54",
+    "pages": "169–202",
+    "url": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf",
+    "pageLinks": {
+      "p. 176": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8"
+    }
+  },
+  {
+    "key": "iwasaki-2012-yugakukan-65",
+    "type": "article",
+    "title": "キノコヒモミノガ",
+    "authors": [
+      "岩崎拓"
+    ],
+    "year": "2012",
+    "journal": "自然遊学館だより",
+    "issue": "65",
+    "pages": "12–13",
+    "url": "https://www.city.kaizuka.lg.jp/material/files/group/4/yugakukan-tayori-65n-.pdf",
+    "pageLinks": {
+      "p. 12–13": "https://www.city.kaizuka.lg.jp/material/files/group/4/yugakukan-tayori-65n-.pdf#page=13",
+      "pp. 12–13": "https://www.city.kaizuka.lg.jp/material/files/group/4/yugakukan-tayori-65n-.pdf#page=13",
+      "p. 12": "https://www.city.kaizuka.lg.jp/material/files/group/4/yugakukan-tayori-65n-.pdf#page=13",
+      "p. 13": "https://www.city.kaizuka.lg.jp/material/files/group/4/yugakukan-tayori-65n-.pdf#page=14"
+    }
+  },
+  {
+    "key": "hirowatari-et-al-2022-kaiyo-moths",
+    "type": "article",
+    "title": "徳島県海部郡海陽町2地点での蛾類調査－2012年の調査結果－",
+    "authors": [
+      "広渡俊哉",
+      "屋宜禎央",
+      "鈴木信也",
+      "外村俊輔",
+      "小林茂樹",
+      "山田量崇"
+    ],
+    "year": "2022",
+    "journal": "徳島県立博物館研究報告",
+    "volume": "32",
+    "pages": "13–25",
+    "url": "https://museum.bunmori.tokushima.jp/kiyo/2022/03_hirowatari%20et%20al.%2C%202022.pdf",
+    "pageLinks": {
+      "p. 23": "https://museum.bunmori.tokushima.jp/kiyo/2022/03_hirowatari%20et%20al.%2C%202022.pdf#page=11"
+    }
+  },
+  {
+    "key": "suzuki-komai-1984-conifer-microlepidoptera",
+    "type": "article",
+    "title": "北海道における針葉樹を摂食する小蛾類",
+    "authors": [
+      "鈴木重孝",
+      "駒井古実"
+    ],
+    "year": "1984",
+    "journal": "北海道林業試験場研究報告",
+    "issue": "22",
+    "pages": "85–129",
+    "url": "https://www.hro.or.jp/upload/3662/kenpo22-9.pdf",
+    "pageLinks": {
+      "p. 96": "https://www.hro.or.jp/upload/3662/kenpo22-9.pdf#page=12"
+    }
+  },
+  {
+    "key": "akiyama-1981-beet-flea-beetle",
+    "type": "article",
+    "title": "てん菜のトビハムシに関する研究 第4報 テンサイトビハムシ幼虫の食草について",
+    "authors": [
+      "秋山安義"
+    ],
+    "year": "1981",
+    "journal": "北日本病害虫研究会報",
+    "issue": "32",
+    "pages": "28–29",
+    "url": "https://www.jstage.jst.go.jp/article/kitanihon1966/1981/32/1981_32_28/_pdf/-char/ja",
+    "doi": "10.11455/kitanihon1966.1981.28",
+    "pageLinks": {
+      "p. 28–29": "https://www.jstage.jst.go.jp/article/kitanihon1966/1981/32/1981_32_28/_pdf/-char/ja#page=1",
+      "pp. 28–29": "https://www.jstage.jst.go.jp/article/kitanihon1966/1981/32/1981_32_28/_pdf/-char/ja#page=1",
+      "p. 28": "https://www.jstage.jst.go.jp/article/kitanihon1966/1981/32/1981_32_28/_pdf/-char/ja#page=1",
+      "p. 29": "https://www.jstage.jst.go.jp/article/kitanihon1966/1981/32/1981_32_28/_pdf/-char/ja#page=2"
+    }
+  },
+  {
+    "key": "ohta-et-al-1998-galerucella-feeding",
+    "type": "article",
+    "title": "タデ科植物に含まれる Quercetin 配糖体のイチゴハムシの摂食行動に及ぼす影響",
+    "authors": [
+      "太田泉",
+      "松田一寛",
+      "松本義明"
+    ],
+    "year": "1998",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "42",
+    "issue": "2",
+    "pages": "45–49",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/42/2/42_2_45/_pdf",
+    "doi": "10.1303/jjaez.42.45",
+    "pageLinks": {
+      "p. 46–47": "https://www.jstage.jst.go.jp/article/jjaez1957/42/2/42_2_45/_pdf#page=2",
+      "pp. 46–47": "https://www.jstage.jst.go.jp/article/jjaez1957/42/2/42_2_45/_pdf#page=2",
+      "p. 46": "https://www.jstage.jst.go.jp/article/jjaez1957/42/2/42_2_45/_pdf#page=2",
+      "p. 47": "https://www.jstage.jst.go.jp/article/jjaez1957/42/2/42_2_45/_pdf#page=3",
+      "Fig. 2": "https://www.jstage.jst.go.jp/article/jjaez1957/42/2/42_2_45/_pdf#page=3"
+    }
+  },
+  {
+    "key": "isowa-2012-pagria-distribution",
+    "type": "article",
+    "title": "日本産キバネサルハムシ属（ハムシ科，サルハムシ亜科）の地理的分布",
+    "authors": [
+      "磯輪亮太"
+    ],
+    "year": "2012",
+    "journal": "さやばねニューシリーズ",
+    "issue": "7",
+    "pages": "13–17",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS%287%29.pdf#page=15",
+    "pageLinks": {
+      "p. 15": "https://coleoptera.sakura.ne.jp/SayabaneNS/SayabaneNS%287%29.pdf#page=15"
+    }
+  },
+  {
+    "key": "shigetoh-2019-tonaki-chrysomelidae",
+    "type": "article",
+    "title": "沖縄諸島渡名喜島未記録のハムシ類",
+    "authors": [
+      "重藤裕彬"
+    ],
+    "year": "2019",
+    "journal": "さやばねニューシリーズ",
+    "issue": "33",
+    "pages": "20–24",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_20-24.pdf",
+    "pageLinks": {
+      "p. 21–22": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_20-24.pdf#page=2",
+      "pp. 21–22": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_20-24.pdf#page=2",
+      "p. 21": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_20-24.pdf#page=2",
+      "p. 22": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_20-24.pdf#page=3"
+    }
+  },
+  {
+    "key": "sakai-2020-lilioceris-sieversi",
+    "type": "article",
+    "title": "クロバネクビボソハムシの寄主植物",
+    "authors": [
+      "境良朗"
+    ],
+    "year": "2020",
+    "journal": "月刊むし",
+    "issue": "598",
+    "pages": "44–45",
+    "url": "https://yohbo.main.jp/works/37_Lilioceris_sieversi.pdf"
+  },
+  {
+    "key": "komiya-1983-janthinus-first-japan",
+    "type": "article",
+    "title": "日本未記録のツツハムシ",
+    "authors": [
+      "小宮義璋"
+    ],
+    "year": "1983",
+    "journal": "甲虫ニュース",
+    "issue": "62",
+    "pages": "6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews062.pdf#page=6",
+    "pageLinks": {
+      "p. 6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews062.pdf#page=6"
+    }
+  },
+  {
+    "key": "hro-2011-choristoneura-jezoensis",
+    "type": "website",
+    "title": "モミコスジオビハマキ",
+    "authors": [
+      "北海道立総合研究機構 林業試験場"
+    ],
+    "year": "2011",
+    "url": "https://www.hro.or.jp/forest/research/fri/database/zukanf/00top/cho-ga/hamaki/momikosu/note.html"
   },
 ];

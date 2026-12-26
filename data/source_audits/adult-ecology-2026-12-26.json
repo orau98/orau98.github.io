@@ -1,5 +1,5 @@
 {
-  "base": "527fe54b22de8a699c1f3a29849baa7a67cecdfa",
+  "base": "6b3d73f4807fffdedbd1dfb78e1f675dacf5c3e6",
   "reviewed": "2026-12-26",
   "scope": "各種解説で出現時期・化性と生態、飼育・単発記録、原典との差を確認。頁は冊子。旧行は復元検証用。",
   "sources": {
@@ -304,8 +304,8 @@
       "verification": "中村正直（1984）ケンモンキリガの食樹追加。蛾類通信128号34頁。"
     }
   },
-  "before_sha256": "ae120690882fcb735940759a70b1bafb47d09ab815bb6ab0e74930c67de082d8",
-  "before_count": 9435,
+  "before_sha256": "d16a08962e1b788f5278b54b9cd90abd3443a46f0abfdb89f9a5564870909b10",
+  "before_count": 9450,
   "reviews": [
     {
       "insect_id": "species-0033",
@@ -24700,8 +24700,8 @@
   "before_display_sha256": "da943e01cc01ca7c78e2b05a4ae2f98c7de32facc073f2db03c5de19795db97e",
   "after_display_sha256": "70d59f6782c77486765472808813a0f7492e565b4752477c8960a8a4c03e3df3",
   "hosts": {
-    "before_count": 22177,
-    "before_sha256": "f61386ed94137bd8e61dd6b525028f05797affd0be6c41aea2f461c204ec5084",
+    "before_count": 22199,
+    "before_sha256": "eefc29fe5fcf815071bba4c99c0df3e7a2068dcc6b2749ec01b9ada64fd99e61",
     "reviews": [
       {
         "insect_id": "species-0113",
@@ -61195,13 +61195,13 @@
         ]
       }
     ],
-    "after_sha256": "6bfe6e40655cb6163dcffe5482863b7e0a5e387f4f5649f2f80638263f42a773",
-    "after_count": 21884
+    "after_sha256": "982daca0e52e0555a6d7bd6e18c5374e5d6bbfd03a783d9eb8864b1f23c69c7d",
+    "after_count": 21906
   },
-  "after_count": 9489,
-  "after_sha256": "93ec342cb801e22cb98f5ffbc4eaf53fc05236a9b305ea079cda3ae3f38f1e11",
+  "after_count": 9504,
+  "after_sha256": "c6c044150794a9d9e9b8a0c55d9a94b54f10a7df69f892ecd0a714f909ef8b3c",
   "insects": {
-    "before_sha256": "3c43bc2fc9529d4fac3a63760cf7daa84fbdc6386e6a2d7eeed93787f28bc945",
+    "before_sha256": "17ac1384cd6a7991feb92ac3928fe85c3cbf61db0648536df253a9b5ded06553",
     "before_count": 10085,
     "reviews": [
       {
@@ -62806,7 +62806,7 @@
         ]
       }
     ],
-    "after_sha256": "90e50ff7ff27296f35b165b07f742dc9e3788fb49d592d592fd4bc17812f11f8",
+    "after_sha256": "d9b33bd25d311eb1e64c9f8d98fad0828509423559dde400594ebcb5906963a6",
     "after_count": 10080
   },
   "taxonomy_evidence": {
@@ -62926,8 +62926,8 @@
     "pdf_page": "1",
     "before": "ヒノキを食とするケンモンキリガの幼虫",
     "after": "ヒノキを食樹とするケンモンキリガの幼虫",
-    "before_sha256": "4de6eb7e162077a5374b819cbc54ff56ca47dc9981108a6fff9f5e8e5d7b2bbc",
-    "after_sha256": "133eb1f4a345686b2d2a6da7bd38bc9a0f72fb03eefb961c789100516072726f"
+    "before_sha256": "f1801d82c3553635ed56111ef2d5911b98b3d7dd57059307982374ed788b80f2",
+    "after_sha256": "3bbb390599db8174ac228725e99452a64a4bc1635c595b7d231169d010687b24"
   },
   "butterfly_notes_sha256": "7dc6177381376728aeb5c2b0a0484d22fc6b94383d0f00046552f46ef84c5526",
   "bibliography": {
