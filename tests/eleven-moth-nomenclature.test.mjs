@@ -1,3 +1,4 @@
+import {projectI4PriorTechnical} from '../scripts/lib/i4History.mjs';
 import {projectLater40PriorRoute} from './helpers/twenty-third-route-history-successor.mjs';
 import {projectSeventhHistoricRead} from './helpers/seventh-six-source-successor.mjs';
 import {projectTenPriorRaw,projectTenPriorBib} from './helpers/ten-hosts-primary-successor.mjs';
@@ -10,7 +11,7 @@ import {getPreviousInsectMetaSlug,getPreviousInsectRouteNames,splitInsectScienti
 import {findInsectByRouteName,buildInsectPath} from '../src/utils/insectSlug.js';
 import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
 import {elevenMothNomenclature as f,projectElevenMothNomenclaturePriorCsv,projectElevenRouteHistoryPrior} from './helpers/eleven-moth-nomenclature-successor.mjs';
-const read=p=>{const raw=projectSeventhHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const read=p=>{const raw=projectSeventhHistoricRead(p,projectI4PriorTechnical(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),{strict:p==='scripts/lib/previousInsectMetaSlugs.json'}));
  if(['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p))return projectTenPriorRaw(raw);
  if(p==='src/utils/bibliographySupplement.js')return projectTenPriorBib(raw);
  return projectLater40PriorRoute(p,raw);

@@ -1,0 +1,337 @@
+{
+  "schema": "atlas-i4-history-v1",
+  "parent": "eeaabcc04ad5b17af6be00747d17cdcf0e29c164",
+  "parent_tree": "b0b3385b0f5007bd391b0cff652ec44c62d9efaf",
+  "insects": {
+    "before_sha256": "27cddbcea1c5817e9620e75278009665ff36d2c16f95cff3abfbceec48dab4c3",
+    "after_sha256": "e88204faddaaf2065bb81e73852fc8748edb09ce87bf7ec5c0363d825eb96c8e",
+    "before_count": 10073,
+    "after_count": 10073,
+    "before_rows_sha256": "f38c6af485eff000538a83db4a2b31de147cb30756bf2d3367d55872fd1bc068",
+    "after_rows_sha256": "4055f558fea093b51e61d3901c0ff2c2cf5b8fa1b4a00c6858d8d31f0419c1f9",
+    "rows": [
+      {
+        "id": "species-1753",
+        "before": {
+          "insect_id": "species-1753",
+          "family": "Tortricidae",
+          "family_jp": "ハマキガ科",
+          "subfamily": "Tortricinae",
+          "subfamily_jp": "ハマキガ亜科",
+          "tribe": "Cochylini",
+          "tribe_jp": "ホソハマキガ族",
+          "genus": "Cochylis",
+          "subgenus": "",
+          "species": "nana",
+          "subspecies": "",
+          "author": "(Haworth)",
+          "year": "[1811]",
+          "japanese_name": "ネグロホソハマキ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Cochylis nana (Haworth, [1811])",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "after": {
+          "insect_id": "species-1753",
+          "family": "Tortricidae",
+          "family_jp": "ハマキガ科",
+          "subfamily": "Tortricinae",
+          "subfamily_jp": "ハマキガ亜科",
+          "tribe": "Cochylini",
+          "tribe_jp": "ホソハマキガ族",
+          "genus": "Thyraylia",
+          "subgenus": "",
+          "species": "nana",
+          "subspecies": "",
+          "author": "(Haworth)",
+          "year": "[1811]",
+          "japanese_name": "ネグロホソハマキ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Thyraylia nana (Haworth, [1811])",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "before_sha": "b263560292b3cd3dbe270682f67511b34bf5e0f7b9eb7e4e200492337b25300f",
+        "after_sha": "fad8ab08f99547c2b10c49ad73911ca4fa34bd307099dca5d48c46342bc44345",
+        "original_text": "species-1753,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Cochylis,,nana,,(Haworth),[1811],ネグロホソハマキ,,,,\"Cochylis nana (Haworth, [1811])\",,,\r\n",
+        "corrected_text": "species-1753,Tortricidae,ハマキガ科,Tortricinae,ハマキガ亜科,Cochylini,ホソハマキガ族,Thyraylia,,nana,,(Haworth),[1811],ネグロホソハマキ,,,,\"Thyraylia nana (Haworth, [1811])\",,,\r\n",
+        "original_line_sha": "d03f48ff4c2f91bbcb95d11340e6dee4cd4c83516ff39015a9f3c7de6e8b9715",
+        "corrected_line_sha": "75eca04c629caff50f7223b7d964fc3027f7462628edd0f4662bbc84bd94c814"
+      },
+      {
+        "id": "species-20407",
+        "before": {
+          "insect_id": "species-20407",
+          "family": "Hesperiidae",
+          "family_jp": "セセリチョウ科",
+          "subfamily": "Pyrginae",
+          "subfamily_jp": "チャマダラセセリ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Daimio",
+          "subgenus": "",
+          "species": "tethys",
+          "subspecies": "",
+          "author": "Ménétriès",
+          "year": "1857",
+          "japanese_name": "ダイミョウセセリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Daimio tethys Ménétriès, 1857",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "after": {
+          "insect_id": "species-20407",
+          "family": "Hesperiidae",
+          "family_jp": "セセリチョウ科",
+          "subfamily": "Pyrginae",
+          "subfamily_jp": "チャマダラセセリ亜科",
+          "tribe": "",
+          "tribe_jp": "",
+          "genus": "Daimio",
+          "subgenus": "",
+          "species": "tethys",
+          "subspecies": "",
+          "author": "(Ménétriès)",
+          "year": "1857",
+          "japanese_name": "ダイミョウセセリ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Daimio tethys (Ménétriès, 1857)",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "before_sha": "fae993ee1a074b4ce416e59f9283d74c0472e241290f8f97b639dfec4a7f7a8d",
+        "after_sha": "4252061f7ac6d79652d4d37c7f3847c6479d2df74fef6ca2b284c161ba47b2a3",
+        "original_text": "species-20407,Hesperiidae,セセリチョウ科,Pyrginae,チャマダラセセリ亜科,,,Daimio,,tethys,,Ménétriès,1857,ダイミョウセセリ,,,,\"Daimio tethys Ménétriès, 1857\",,,\r\n",
+        "corrected_text": "species-20407,Hesperiidae,セセリチョウ科,Pyrginae,チャマダラセセリ亜科,,,Daimio,,tethys,,(Ménétriès),1857,ダイミョウセセリ,,,,\"Daimio tethys (Ménétriès, 1857)\",,,\r\n",
+        "original_line_sha": "a9e6c523fd199476425c97a7f317a8606e64601cd88d252ac753ed1a9c38a710",
+        "corrected_line_sha": "7c00190f83f6953e758dee0864268c61b8c4b334cd50bd06cf1870055044c050"
+      },
+      {
+        "id": "species-21400",
+        "before": {
+          "insect_id": "species-21400",
+          "family": "Aphididae",
+          "family_jp": "アブラムシ科",
+          "subfamily": "Aphidinae",
+          "subfamily_jp": "アブラムシ亜科",
+          "tribe": "Macrosiphini",
+          "tribe_jp": "ヒゲナガアブラムシ族",
+          "genus": "Hydronaphis",
+          "subgenus": "",
+          "species": "calanthes",
+          "subspecies": "",
+          "author": "Hydronaphis calanthes Sorin",
+          "year": "1983",
+          "japanese_name": "エビネアブラムシ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Hydronaphis calanthes Sorin,1983",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "after": {
+          "insect_id": "species-21400",
+          "family": "Aphididae",
+          "family_jp": "アブラムシ科",
+          "subfamily": "Aphidinae",
+          "subfamily_jp": "アブラムシ亜科",
+          "tribe": "Macrosiphini",
+          "tribe_jp": "ヒゲナガアブラムシ族",
+          "genus": "Hydronaphis",
+          "subgenus": "",
+          "species": "calanthes",
+          "subspecies": "",
+          "author": "Sorin",
+          "year": "1983",
+          "japanese_name": "エビネアブラムシ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Hydronaphis calanthes Sorin,1983",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "before_sha": "982a9d3bacbec31b5b56d784b4effe774e55b6aafece6ac76e3ea0c72e57004a",
+        "after_sha": "990769429cdf6b861eb31657b6e19498f5b897a74363baf1ec6803a5b2675686",
+        "original_text": "species-21400,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Hydronaphis,,calanthes,,Hydronaphis calanthes Sorin,1983,エビネアブラムシ,,,,\"Hydronaphis calanthes Sorin,1983\",,,\r\n",
+        "corrected_text": "species-21400,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Hydronaphis,,calanthes,,Sorin,1983,エビネアブラムシ,,,,\"Hydronaphis calanthes Sorin,1983\",,,\r\n",
+        "original_line_sha": "7f047d559c63922b07455d4dfca8eb962ff42fde07cb126bc7a59e5594d8f066",
+        "corrected_line_sha": "0111c87e55e150b6e06f53f3089faea7b48cdbfa76bf056e613ec967dc251a72"
+      },
+      {
+        "id": "species-21403",
+        "before": {
+          "insect_id": "species-21403",
+          "family": "Aphididae",
+          "family_jp": "アブラムシ科",
+          "subfamily": "Aphidinae",
+          "subfamily_jp": "アブラムシ亜科",
+          "tribe": "Macrosiphini",
+          "tribe_jp": "ヒゲナガアブラムシ族",
+          "genus": "Hydronaphis",
+          "subgenus": "",
+          "species": "liriopes",
+          "subspecies": "",
+          "author": "Hydronaphis liriopes Aida",
+          "year": "1979",
+          "japanese_name": "ヤブラン スナヨヒゲアブラムシ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Hydronaphis liriopes Aida,1979",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "after": {
+          "insect_id": "species-21403",
+          "family": "Aphididae",
+          "family_jp": "アブラムシ科",
+          "subfamily": "Aphidinae",
+          "subfamily_jp": "アブラムシ亜科",
+          "tribe": "Macrosiphini",
+          "tribe_jp": "ヒゲナガアブラムシ族",
+          "genus": "Hydronaphis",
+          "subgenus": "",
+          "species": "liriopes",
+          "subspecies": "",
+          "author": "Aida",
+          "year": "1979",
+          "japanese_name": "ヤブラン スナヨヒゲアブラムシ",
+          "old_japanese_name": "",
+          "alternative_name": "",
+          "other_names": "",
+          "scientific_name": "Hydronaphis liriopes Aida,1979",
+          "synonyms": "",
+          "changes_since_standard": "",
+          "notes": ""
+        },
+        "before_sha": "d98c69e2379d4def2f23f85aec3351257f45020b86d5863a448ded74aa1a3d81",
+        "after_sha": "2a5ff8357a4064c38abf14873a45c39008769a5f23ab53954bed40cbcce9ef34",
+        "original_text": "species-21403,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Hydronaphis,,liriopes,,Hydronaphis liriopes Aida,1979,ヤブラン スナヨヒゲアブラムシ,,,,\"Hydronaphis liriopes Aida,1979\",,,\r\n",
+        "corrected_text": "species-21403,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Hydronaphis,,liriopes,,Aida,1979,ヤブラン スナヨヒゲアブラムシ,,,,\"Hydronaphis liriopes Aida,1979\",,,\r\n",
+        "original_line_sha": "a205343a6590d70c9a3810e88b36b3fdce2d05685bcb03b30fb1c2c74bc5826b",
+        "corrected_line_sha": "42f0275968be92f7878b80d54fffe0a9713c5a5b783448a786f5aa84b94708f8"
+      }
+    ]
+  },
+  "files": {
+    "scripts/lib/previousInsectMetaSlugs.json": {
+      "before_sha256": "5ecf434ccb0544a225623300eb42bff457040b9825b01514f54bf7be454063ff",
+      "after_sha256": "edbb30cbe3e4f23377a27401cbc318022408d60bec154fc781d37606f8987aeb",
+      "inserted_sha256": "b24e49e635bfa18f8e960c3871410d382079fe27ff4322740d7211575a1b8564",
+      "inserted_text": ",\n  \"species-1753\": \"cochylis-nana\",\n  \"species-20407\": \"daimio-tethys-menetries-1857\"",
+      "before_offset": 15630
+    },
+    "src/utils/historicalInsectSearchTerms.js": {
+      "before_sha256": "36ca7d720943b86ceb6f18cac2f856f2b05155c055ff4f7b76aa2982f599f64b",
+      "after_sha256": "ced1730358341ecdd98c0ddc19e40419387e2f06407064f9b58bab28b9c60cee",
+      "inserted_sha256": "5a022e062ee12f0df835b6f1497bcd255e409c1abfef70ccddde385992fcb427",
+      "inserted_text": ",\n  \"species-1753\": {\n    \"japanese\": [],\n    \"scientific\": [\n      \"Cochylis nana\",\n      \"Cochylis nana (Haworth, [1811])\"\n    ]\n  },\n  \"species-20407\": {\n    \"japanese\": [],\n    \"scientific\": [\n      \"Daimio tethys Ménétriès, 1857\"\n    ]\n  }",
+      "before_offset": 1243
+    }
+  },
+  "protected_sha256": {
+    "normalized_data/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+    "public/hostplants.csv": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+    "normalized_data/general_notes.csv": "f6311a2eec8700e902689248f736dd61772902568a51b7b692c86f336462ec87",
+    "public/general_notes.csv": "f6311a2eec8700e902689248f736dd61772902568a51b7b692c86f336462ec87",
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "src/utils/insectScientificName.js": "c6257c74d341c4e76ba48a79d2e48772d30efcc78d925e06f68f442393efe22a",
+    "src/utils/bibliographySupplement.js": "d47614c5143e4d4c9c8fd5e6285dd8645416d61160396bb4c1bbe7181961c48f"
+  },
+  "metaPins": {
+    "species-1753": "cochylis-nana",
+    "species-20407": "daimio-tethys-menetries-1857"
+  },
+  "searchTerms": {
+    "species-1753": {
+      "japanese": [],
+      "scientific": [
+        "Cochylis nana",
+        "Cochylis nana (Haworth, [1811])"
+      ]
+    },
+    "species-20407": {
+      "japanese": [],
+      "scientific": [
+        "Daimio tethys Ménétriès, 1857"
+      ]
+    }
+  },
+  "routeGuard": {
+    "required200": [
+      "/moth/%E3%83%8D%E3%82%B0%E3%83%AD%E3%83%9B%E3%82%BD%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "/en/moth/%E3%83%8D%E3%82%B0%E3%83%AD%E3%83%9B%E3%82%BD%E3%83%8F%E3%83%9E%E3%82%AD/",
+      "/meta/moth/species-1753.html",
+      "/en/meta/moth/cochylis-nana.html",
+      "/butterfly/%E3%83%80%E3%82%A4%E3%83%9F%E3%83%A7%E3%82%A6%E3%82%BB%E3%82%BB%E3%83%AA/",
+      "/en/butterfly/%E3%83%80%E3%82%A4%E3%83%9F%E3%83%A7%E3%82%A6%E3%82%BB%E3%82%BB%E3%83%AA/",
+      "/meta/butterfly/species-20407.html",
+      "/en/meta/butterfly/daimio-tethys-menetries-1857.html",
+      "/aphid/エビネアブラムシ/",
+      "/en/aphid/エビネアブラムシ/",
+      "/aphid/ヤブラン スナヨヒゲアブラムシ/",
+      "/en/aphid/ヤブラン スナヨヒゲアブラムシ/"
+    ],
+    "required404": [
+      "/meta/moth/%E3%83%8D%E3%82%B0%E3%83%AD%E3%83%9B%E3%82%BD%E3%83%8F%E3%83%9E%E3%82%AD.html",
+      "/en/meta/moth/thyraylia-nana.html",
+      "/moth/Cochylis%20nana/",
+      "/moth/Cochylis%20nana%20(Haworth%2C%20%5B1811%5D)/",
+      "/moth/Thyraylia%20nana/",
+      "/moth/Thyraylia%20nana%20(Haworth%2C%20%5B1811%5D)/",
+      "/moth/species-1753/",
+      "/en/moth/Cochylis%20nana/",
+      "/en/moth/Cochylis%20nana%20(Haworth%2C%20%5B1811%5D)/",
+      "/en/moth/Thyraylia%20nana/",
+      "/en/moth/Thyraylia%20nana%20(Haworth%2C%20%5B1811%5D)/",
+      "/en/moth/species-1753/",
+      "/en/meta/butterfly/daimio-tethys.html",
+      "/butterfly/Daimio%20tethys/",
+      "/butterfly/Daimio%20tethys%20M%C3%A9n%C3%A9tri%C3%A8s%2C%201857/",
+      "/butterfly/Daimio%20tethys%20(M%C3%A9n%C3%A9tri%C3%A8s%2C%201857)/",
+      "/butterfly/species-20407/",
+      "/en/butterfly/Daimio%20tethys/",
+      "/en/butterfly/Daimio%20tethys%20M%C3%A9n%C3%A9tri%C3%A8s%2C%201857/",
+      "/en/butterfly/Daimio%20tethys%20(M%C3%A9n%C3%A9tri%C3%A8s%2C%201857)/",
+      "/en/butterfly/species-20407/"
+    ],
+    "details": "12 original200 distinct (8 target #1753/20407 plus 4 Hydronaphis clean); 21 exact 404 from D (12+9). Also freshly baseline Hydronaphis generated existing JA/EN metas and canonical, no new paths; unchanged prior 23 structural redirects and 46 distinct404, exact sitemap inventory and indexable status/reciprocal hreflang. Old EN meta actual rendered new scientific name, same clean locale canonical; actual JS hydration on JA+EN clean with owner by ID and fixed query/hash. No old scientific clean or new default EN meta creation. Old/search current 3+ new scientific name both locales autocomplete + list one exact owner; independent full all-insects exact normalized owner and route path. Existing old labels never shown as scientific synonyms. Full data-lite candidate diff only expected 2 owners normalized outputs, plant reverse owner IDs unchanged (if embedded names change only affected owner presentation) and no H/N changes. Actual browser after formal deploy, raw+manifest gates, 12 actual200 +21 actual404 +Hydronaphis baseline meta + search6+new checks; check new authority formatting, no duplicate canonical, current SEO audit unchanged."
+  },
+  "expectedHN": {
+    "species-1753": [
+      0,
+      0
+    ],
+    "species-20407": [
+      4,
+      1
+    ],
+    "species-21400": [
+      0,
+      0
+    ],
+    "species-21403": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,3 +1,4 @@
+import {projectI4PriorRaw,projectI4PriorRows} from './i4History.mjs';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
@@ -16,6 +17,7 @@ export function readStructural7Audit(root=defaultRoot){
 }
 // Historical test projection only; production always uses the seven-row retirement.
 export function projectStructural7PriorRaw(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectI4PriorRaw(input,table,{root,strict:false});
  if(table!=='insects')return input;
  const f=readStructural7Audit(root).table,h=sha(input);
  if(h===f.before_sha256)return input;
@@ -28,6 +30,7 @@ export function projectStructural7PriorRaw(input,table,{root=defaultRoot,strict=
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectStructural7PriorRows(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectI4PriorRows(input,table,{root,strict:false});
  if(table!=='insects')return input;
  const f=readStructural7Audit(root).table,h=rowDigest(input);
  if(input.length===f.before_count&&h===f.before_rows_sha256)return input;
