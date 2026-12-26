@@ -229,3 +229,15 @@ test('unknown source labels never resolve through inherited object properties', 
     assert.equal(getReferenceMeta(raw).link, null);
   }
 });
+
+test('verified plate locators resolve exactly without guessing unlisted plates', () => {
+  const key = 'matsumura-1921-thousand-insects-additam-4';
+  const location = 'pl. LVI, fig. 7';
+  const source = key + ' ' + location;
+  const link = getBibliographyEntry(key).pageLinks[location];
+  assert.equal(getSourceLink(source), link);
+  assert.equal(getReferenceMeta(source).key, source);
+  assert.equal(getCompactReferenceMeta(source).location, location);
+  assert.equal(getSourceLink(key + ' pl. LVI, fig. 99'), null);
+  assert.equal(getSourceLink(key + ' pl. LX, fig. 7'), null);
+});

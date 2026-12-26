@@ -50,7 +50,6 @@ test('four new bibliography records and six reference sources preserve exact pri
  for(const e of f.additions){
   assert.deepEqual(getBibliographyEntry(e.key),e,e.key);
   for(const [loc,url] of Object.entries(e.pageLinks||{})){
-   if(/^pl\./i.test(loc))continue;
    assert.equal(getSourceLink(e.key+' '+loc),url,e.key+' '+loc);
   }
  }

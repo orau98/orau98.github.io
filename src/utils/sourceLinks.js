@@ -125,12 +125,12 @@ const resolveReference = (source) => {
   const entry = pageSuffix && getBibliographyEntry(pageSuffix[1]);
   if (entry) return { raw, entry, location: pageSuffix[2] };
 
-  // A standalone figure locator is only recognized when explicitly mapped
-  // by the verified bibliography; do not guess links from arbitrary text.
-  const figureSuffix = raw.match(/^(.*?)\s+(Figs?\.\s*[0-9０-９].*)$/i);
-  const figureEntry = figureSuffix && getBibliographyEntry(figureSuffix[1]);
-  if (figureEntry?.pageLinks && Object.hasOwn(figureEntry.pageLinks, figureSuffix[2])) {
-    return { raw, entry: figureEntry, location: figureSuffix[2] };
+  // Standalone figure and plate locators are recognized only when explicitly
+  // mapped by the verified bibliography; do not guess links from arbitrary text.
+  const visualSuffix = raw.match(/^(.*?)\s+((?:Figs?\.\s*[0-9０-９]|Pls?\.\s*[IVXLCDM0-9０-９]).*)$/i);
+  const visualEntry = visualSuffix && getBibliographyEntry(visualSuffix[1]);
+  if (visualEntry?.pageLinks && Object.hasOwn(visualEntry.pageLinks, visualSuffix[2])) {
+    return { raw, entry: visualEntry, location: visualSuffix[2] };
   }
   return { raw, entry: null, location: '' };
 };
