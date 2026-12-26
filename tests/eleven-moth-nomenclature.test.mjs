@@ -1,3 +1,4 @@
+import {projectLater40PriorRoute} from './helpers/twenty-third-route-history-successor.mjs';
 import {projectSeventhHistoricRead} from './helpers/seventh-six-source-successor.mjs';
 import {projectTenPriorRaw,projectTenPriorBib} from './helpers/ten-hosts-primary-successor.mjs';
 import test from 'node:test';
@@ -12,7 +13,7 @@ import {elevenMothNomenclature as f,projectElevenMothNomenclaturePriorCsv,projec
 const read=p=>{const raw=projectSeventhHistoricRead(p,fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
  if(['normalized_data/hostplants.csv','public/hostplants.csv'].includes(p))return projectTenPriorRaw(raw);
  if(p==='src/utils/bibliographySupplement.js')return projectTenPriorBib(raw);
- return raw;
+ return projectLater40PriorRoute(p,raw);
 };
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const rows=raw=>toObjects(parseCsv(raw)).map(({__recordIndex,...r})=>r);

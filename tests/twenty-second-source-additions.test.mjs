@@ -1,3 +1,4 @@
+import {projectLater40PriorRaw,projectLater40PriorBib} from './helpers/twenty-third-source-additions-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -16,7 +17,7 @@ test('32 approved source actions: exact complete row delta, mirror, narrow plant
  assert.equal(sourceAdditions.tables.general_notes.rows.length,8);
  assert.equal(sourceAdditions.tables.insects.rows.length,2);
  for(const [table,f] of Object.entries(sourceAdditions.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const raw=projectLater40PriorRaw(read('normalized_data/'+table+'.csv'),table,{strict:true});assert.deepEqual(raw,projectLater40PriorRaw(read('public/'+table+'.csv'),table,{strict:true}));assert.equal(sha(raw),f.after_sha256);
   const prior=projectSourceAdditionsPriorRaw(raw,table,{strict:true});assert.equal(sha(prior),f.before_sha256);
   const a=rows(raw),b=rows(prior);assert.deepEqual(projectSourceAdditionsPriorRows(a,table),b);
   assert.equal(a.length,f.after_count);assert.equal(b.length,f.before_count);
@@ -41,7 +42,7 @@ test('32 approved source actions: exact complete row delta, mirror, narrow plant
  }
 });
 test('eleven exact bibliography entries and existing Owada page links are present and reversible',()=>{
- const f=sourceAdditions.bibliography; const bytes=read('src/utils/bibliographySupplement.js');assert.equal(sha(bytes),f.after_sha256);
+ const f=sourceAdditions.bibliography; const bytes=projectLater40PriorBib('src/utils/bibliographySupplement.js',read('src/utils/bibliographySupplement.js'),{strict:true});assert.equal(sha(bytes),f.after_sha256);
  const current=bytes.toString('utf8');assert.ok(current.endsWith(f.append_text+'];\n'));
  const prev=current.slice(0,-(f.append_text+'];\n').length)+'];\n';
  assert.equal(prev.split(f.new_text).length,2);
