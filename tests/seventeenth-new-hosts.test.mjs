@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 import {getReferenceMeta,getSourceLink} from '../src/utils/sourceLinks.js';
 import {getBibliographyEntry} from '../src/utils/bibliography.js';
 import {projectHHBPriorRaw} from './helpers/eighteenth-hhb-successor.mjs';
+import {projectMenippusPriorBib} from './helpers/nineteenth-menippus-successor.mjs';
 import {newHosts,projectNewHostPriorRaw,projectNewHostPriorRows,projectNewHostPriorBib} from './helpers/seventeenth-new-host-successor.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
@@ -24,7 +25,7 @@ test('five source-qualified additions and one emergence note preserve every prio
  }
 });
 test('original source links resolve exact locations and bibliographic titles',()=>{
- const path='src/utils/bibliographySupplement.js',b=read(path);assert.equal(sha(b),newHosts.bibliography.after_sha256);const before=projectNewHostPriorBib(path,b,{strict:true});assert.equal(sha(before),newHosts.bibliography.before_sha256);assert.throws(()=>projectNewHostPriorBib(path,Buffer.concat([b,Buffer.from('\n')]),{strict:true}));
+ const path='src/utils/bibliographySupplement.js',b=projectMenippusPriorBib(path,read(path));assert.equal(sha(b),newHosts.bibliography.after_sha256);const before=projectNewHostPriorBib(path,b,{strict:true});assert.equal(sha(before),newHosts.bibliography.before_sha256);assert.throws(()=>projectNewHostPriorBib(path,Buffer.concat([b,Buffer.from('\n')]),{strict:true}));
  for(const [key,s] of Object.entries(newHosts.sources)){const e=getBibliographyEntry(key);assert.deepEqual(e,s);}
  for(const c of newHosts.tables.hostplants.rows){const a=c.after;assert.equal(getReferenceMeta(a.reference).key,a.reference);assert.match(getSourceLink(a.reference),/#page=(15|3|4)$/);assert.equal(a.life_stage,'幼虫');}
  const m=new Map(newHosts.tables.hostplants.rows.map(c=>[c.after.insect_id,c.after]));

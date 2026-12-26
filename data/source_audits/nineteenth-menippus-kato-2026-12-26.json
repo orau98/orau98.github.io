@@ -1,0 +1,281 @@
+{
+  "scope": "原著の命名者綴り2件修正、成虫葉食3件・幼虫潜孔2件の出典限定追加。既存の一般注記、分類階級、種IDを保持する。",
+  "tables": {
+    "insects": {
+      "before_sha256": "016a53aebe94e879cf9ac41b0dc481d74c659986d0c2f5cb0db115662ad4b00e",
+      "after_sha256": "3246138e1cbc44ed5b72b4d05dbf7145ee1084e3a24165589cdd37a961fd30d0",
+      "before_count": 10085,
+      "after_count": 10085,
+      "rows": [
+        {
+          "id": "species-H266",
+          "before": {
+            "insect_id": "species-H266",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Menippus",
+            "subgenus": "",
+            "species": "doeberli",
+            "subspecies": "",
+            "author": "Suenaga, Lee & Bezdĕk",
+            "year": "2017",
+            "japanese_name": "オキナワウスバハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Menippus doeberli Suenaga, Lee & Bezdĕk, 2017",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "after": {
+            "insect_id": "species-H266",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Menippus",
+            "subgenus": "",
+            "species": "doeberli",
+            "subspecies": "",
+            "author": "Suenaga, Lee & Bezděk",
+            "year": "2017",
+            "japanese_name": "オキナワウスバハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Menippus doeberli Suenaga, Lee & Bezděk, 2017",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "before_sha": "cc81c0b0047672f79cf8cebec3e8fe9478ae3a725dc87ca0a6ff61697b0f2112",
+          "after_sha": "5ad86527ff290927077541641a6b7e24ff4729010d61a23ae891cae57c20491c",
+          "after_index": 8975,
+          "original_text": "species-H266,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Menippus,,doeberli,,\"Suenaga, Lee & Bezdĕk\",2017,オキナワウスバハムシ,,,,\"Menippus doeberli Suenaga, Lee & Bezdĕk, 2017\",,,\r\n",
+          "corrected_text": "species-H266,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Menippus,,doeberli,,\"Suenaga, Lee & Bezděk\",2017,オキナワウスバハムシ,,,,\"Menippus doeberli Suenaga, Lee & Bezděk, 2017\",,,\r\n"
+        },
+        {
+          "id": "species-H268",
+          "before": {
+            "insect_id": "species-H268",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Menippus",
+            "subgenus": "",
+            "species": "sakishimanus",
+            "subspecies": "",
+            "author": "Suenaga, Lee & Bezdĕk",
+            "year": "2017",
+            "japanese_name": "サキシマウスバハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Menippus sakishimanus Suenaga, Lee & Bezdĕk, 2017",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "after": {
+            "insect_id": "species-H268",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Galerucinae",
+            "subfamily_jp": "ヒゲナガハムシ亜科",
+            "tribe": "Galerucini",
+            "tribe_jp": "",
+            "genus": "Menippus",
+            "subgenus": "",
+            "species": "sakishimanus",
+            "subspecies": "",
+            "author": "Suenaga, Lee & Bezděk",
+            "year": "2017",
+            "japanese_name": "サキシマウスバハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Menippus sakishimanus Suenaga, Lee & Bezděk, 2017",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "before_sha": "a8f5e44d01050c903fb9e8cb209ed384ebfcdaf2cb77f8c250007d29441595e8",
+          "after_sha": "6bfe17619c6dcc4b9202947d6089588e2f113c062dd31fa4b1b8b62ecbf85724",
+          "after_index": 8977,
+          "original_text": "species-H268,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Menippus,,sakishimanus,,\"Suenaga, Lee & Bezdĕk\",2017,サキシマウスバハムシ,,,,\"Menippus sakishimanus Suenaga, Lee & Bezdĕk, 2017\",,,\r\n",
+          "corrected_text": "species-H268,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Galerucini,,Menippus,,sakishimanus,,\"Suenaga, Lee & Bezděk\",2017,サキシマウスバハムシ,,,,\"Menippus sakishimanus Suenaga, Lee & Bezděk, 2017\",,,\r\n"
+        }
+      ]
+    },
+    "hostplants": {
+      "before_sha256": "83a200a0995bc6baa8009bd76315c847650e53d18de7a66ac3ec94831811d6b8",
+      "after_sha256": "2153ae8e58aa49626b230c680c6598b67e341722c168ca098f9d07abddd344a3",
+      "before_count": 22128,
+      "after_count": 22133,
+      "rows": [
+        {
+          "id": "host-suenaga2017-h266-celtis",
+          "before": null,
+          "after": {
+            "record_id": "host-suenaga2017-h266-celtis",
+            "insect_id": "species-H266",
+            "plant_name": "クワノハエノキ",
+            "plant_family": "アサ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "suenaga-lee-bezdek-2017-menippus p. 236",
+            "notes": "原著の生態欄では成虫がクワノハエノキ Celtis boninensis の葉を食べると記載 / 成虫は4–7月、低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）"
+          },
+          "after_sha": "e48eebde155ee9a064390185040b76cd4f5c772978e59ab8a7a97804092d744d",
+          "after_index": 22129,
+          "corrected_text": "host-suenaga2017-h266-celtis,species-H266,クワノハエノキ,アサ科,文献,葉,成虫,suenaga-lee-bezdek-2017-menippus p. 236,原著の生態欄では成虫がクワノハエノキ Celtis boninensis の葉を食べると記載 / 成虫は4–7月、低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）\r\n"
+        },
+        {
+          "id": "host-suenaga2017-h266-trema",
+          "before": null,
+          "after": {
+            "record_id": "host-suenaga2017-h266-trema",
+            "insect_id": "species-H266",
+            "plant_name": "ウラジロエノキ",
+            "plant_family": "アサ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "suenaga-lee-bezdek-2017-menippus p. 236",
+            "notes": "原著の生態欄では成虫がウラジロエノキ Trema orientalis の葉を食べると記載 / 成虫は4–7月、低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）"
+          },
+          "after_sha": "c2367531c54f727b2f727aab7a896655d0b7ca961514f4283fad2c12911606af",
+          "after_index": 22130,
+          "corrected_text": "host-suenaga2017-h266-trema,species-H266,ウラジロエノキ,アサ科,文献,葉,成虫,suenaga-lee-bezdek-2017-menippus p. 236,原著の生態欄では成虫がウラジロエノキ Trema orientalis の葉を食べると記載 / 成虫は4–7月、低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）\r\n"
+        },
+        {
+          "id": "host-suenaga2017-h268-celtis",
+          "before": null,
+          "after": {
+            "record_id": "host-suenaga2017-h268-celtis",
+            "insect_id": "species-H268",
+            "plant_name": "クワノハエノキ",
+            "plant_family": "アサ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "suenaga-lee-bezdek-2017-menippus p. 239",
+            "notes": "原著の生態欄では成虫がクワノハエノキ Celtis boninensis の葉を食べると記載 / 成虫は1–7月、海岸付近および低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）"
+          },
+          "after_sha": "3aa82d766bfe4239352ddb0b7b9958e7b673e743236a0e2b281a5e18041cfb8b",
+          "after_index": 22131,
+          "corrected_text": "host-suenaga2017-h268-celtis,species-H268,クワノハエノキ,アサ科,文献,葉,成虫,suenaga-lee-bezdek-2017-menippus p. 239,原著の生態欄では成虫がクワノハエノキ Celtis boninensis の葉を食べると記載 / 成虫は1–7月、海岸付近および低地に生育する寄主植物を利用（個別の摂食観察日時・地点は未記載）\r\n"
+        },
+        {
+          "id": "host-kato-imada2025-h094-arvense",
+          "before": null,
+          "after": {
+            "record_id": "host-kato-imada2025-h094-arvense",
+            "insect_id": "species-H094",
+            "plant_name": "スギナ",
+            "plant_family": "トクサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "茎",
+            "life_stage": "幼虫",
+            "reference": "kato-imada-2025-leaf-mining-beetles pp. 220–221",
+            "notes": "北海道礼文島で1995年7月9日にスギナ Equisetum arvense の幼虫を採集し、同月25–27日に成虫2個体が羽化 / 原著は葉状枝と緑色の茎への潜孔を記載、Fig. 6は手稲山の潜孔と夕張の幼虫"
+          },
+          "after_sha": "2b4d1f506c2dd1d46cf0d328f3fbb2f4b0caf6042c185e29f80a786404026651",
+          "after_index": 22132,
+          "corrected_text": "host-kato-imada2025-h094-arvense,species-H094,スギナ,トクサ科,野外（国内）,茎,幼虫,kato-imada-2025-leaf-mining-beetles pp. 220–221,北海道礼文島で1995年7月9日にスギナ Equisetum arvense の幼虫を採集し、同月25–27日に成虫2個体が羽化 / 原著は葉状枝と緑色の茎への潜孔を記載、Fig. 6は手稲山の潜孔と夕張の幼虫\r\n"
+        },
+        {
+          "id": "host-kato-imada2025-h094-fluviatile",
+          "before": null,
+          "after": {
+            "record_id": "host-kato-imada2025-h094-fluviatile",
+            "insect_id": "species-H094",
+            "plant_name": "ミズドクサ",
+            "plant_family": "トクサ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "kato-imada-2025-leaf-mining-beetles pp. 220–221",
+            "notes": "北海道千歳市美々で2023年6月30日にミズドクサ Equisetum fluviatile の幼虫を採集し、同年7月17–20日に成虫5個体が羽化 / 原著の潜孔部位は種全体としての記述で、この寄主の部位は個別に明示されていない"
+          },
+          "after_sha": "04a83987a955742694430344c760922ecefe61c463989093ce1be8e740b56d48",
+          "after_index": 22133,
+          "corrected_text": "host-kato-imada2025-h094-fluviatile,species-H094,ミズドクサ,トクサ科,野外（国内）,,幼虫,kato-imada-2025-leaf-mining-beetles pp. 220–221,北海道千歳市美々で2023年6月30日にミズドクサ Equisetum fluviatile の幼虫を採集し、同年7月17–20日に成虫5個体が羽化 / 原著の潜孔部位は種全体としての記述で、この寄主の部位は個別に明示されていない\r\n"
+        }
+      ]
+    }
+  },
+  "bibliography": {
+    "before_sha256": "4aaffacd3c26559199a685275ad591f19a293108ad69504b72e50e8562c4a8a2",
+    "after_sha256": "1bcd4a396497e968baab0df9ab46ad35b5ac469cea2eb8e5f704e651d9779d91"
+  },
+  "sources": {
+    "suenaga-lee-bezdek-2017-menippus": {
+      "key": "suenaga-lee-bezdek-2017-menippus",
+      "type": "article",
+      "title": "Two new species of the genus Menippus Clark (Coleoptera: Chrysomelidae: Galerucinae) from islands of Ryukyu-rettô, Japan, and redescription of M. issikii (Chûjô)",
+      "authors": [
+        "Haruki Suenaga",
+        "Chi Feng Lee",
+        "Jan Bezděk"
+      ],
+      "year": "2017",
+      "journal": "Entomologische Blätter und Coleoptera",
+      "volume": "113",
+      "issue": "1",
+      "pages": "231–240",
+      "url": "https://www.researchgate.net/publication/322232260_Two_new_species_of_the_genus_Menippus_Clark_Coleoptera_Chrysomelidae_Galerucinae_from_islands_of_Ryukyu-retto_Japan_and_redescription_of_M_issikii_Chujo",
+      "pageLinks": {
+        "p. 236": "https://www.researchgate.net/profile/Jan-Bezdek/publication/322232260_Two_new_species_of_the_genus_Menippus_Clark_Coleoptera_Chrysomelidae_Galerucinae_from_islands_of_Ryukyu-retto_Japan_and_redescription_of_M_issikii_Chujo/links/5a4cf959458515a6bc6dac36/Two-new-species-of-the-genus-Menippus-Clark-Coleoptera-Chrysomelidae-Galerucinae-from-islands-of-Ryukyu-retto-Japan-and-redescription-of-M-issikii-Chujo.pdf#page=6",
+        "p. 239": "https://www.researchgate.net/profile/Jan-Bezdek/publication/322232260_Two_new_species_of_the_genus_Menippus_Clark_Coleoptera_Chrysomelidae_Galerucinae_from_islands_of_Ryukyu-retto_Japan_and_redescription_of_M_issikii_Chujo/links/5a4cf959458515a6bc6dac36/Two-new-species-of-the-genus-Menippus-Clark-Coleoptera-Chrysomelidae-Galerucinae-from-islands-of-Ryukyu-retto-Japan-and-redescription-of-M-issikii-Chujo.pdf#page=9"
+      }
+    },
+    "kato-imada-2025-leaf-mining-beetles": {
+      "key": "kato-imada-2025-leaf-mining-beetles",
+      "type": "article",
+      "title": "Diversity and host plant utilization of leaf-mining beetles of Chrysomeloidea (Coleoptera) in Japan",
+      "authors": [
+        "Makoto Kato",
+        "Yume Imada"
+      ],
+      "year": "2025",
+      "journal": "ZooKeys",
+      "volume": "1238",
+      "pages": "209–268",
+      "doi": "10.3897/zookeys.1238.124514",
+      "url": "https://doi.org/10.3897/zookeys.1238.124514",
+      "pageLinks": {
+        "pp. 220–221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
+        "p. 220": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
+        "p. 221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=13"
+      }
+    }
+  },
+  "evidence": {
+    "Menippus2017": {
+      "pages": "236,239",
+      "pdf_sha": "351146d8f7486d0be24032bb3787dda7166b1d30e8637e50cd5d3d20e6618024",
+      "raster236": "8d5f33f6d224f256c25dde9e0caac57a3ecc33f8ce69555a8a80aa1dada82cfa",
+      "raster239": "98dbf5e7e16edf14dbb44996d611ec4fecbd0325a29a571bfa20533e518be2a2"
+    },
+    "KatoImada2025": {
+      "pages": "220–221",
+      "raster_sha": [
+        "628f636c6651576f5294365915a9d2ae6a7378417dd86b04ceb2eca138ad9aef",
+        "8215b559b84c5ef27a045e2ddd219887c1c562fc96dff69978e46dd57f5a2086"
+      ],
+      "guard": "printed date chronology excluded"
+    }
+  }
+}
