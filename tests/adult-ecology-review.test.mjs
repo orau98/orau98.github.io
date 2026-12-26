@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import Papa from 'papaparse';
+import { projectFuture8PriorRaw, projectFuture8PriorBib } from './helpers/twenty-fifth-source-additions-successor.mjs';
 import { audit, beforeAdultEcologyRaw, beforeAdultEcologyDisplay, beforeEcologyBibliography } from './helpers/adult-ecology-history.mjs';
 import { renderAdultEcology } from '../scripts/apply-adult-ecology-review.mjs';
 import { verifyAdultEcologyRows, verifyAdultEcologyHosts, verifyAdultEcologyTaxa } from '../scripts/lib/adultEcologyHistory.mjs';
@@ -41,16 +42,18 @@ const calendar = id => parseInsectDetailSeason([season(id)]);
 const year = Array.from({ length: 12 }, (_, i) => i + 1);
 
 test('原典確認前の版から4ファイルをバイト単位で再現し、混成版は拒否する', () => {
+  const current = raw;
+  const reviewed = Object.fromEntries(Object.entries(current).map(([table, value]) => [table, projectFuture8PriorRaw(value, table)]));
   const original = {
-    insects: beforeAdultEcologyRaw(raw.insects, 'insects'),
-    general_notes: beforeAdultEcologyRaw(raw.general_notes, 'general_notes'),
-    hostplants: beforeAdultEcologyRaw(raw.hostplants, 'hostplants'),
-    display: JSON.stringify(beforeAdultEcologyDisplay(raw.display), null, 2) + '\n',
+    insects: beforeAdultEcologyRaw(reviewed.insects, 'insects'),
+    general_notes: beforeAdultEcologyRaw(reviewed.general_notes, 'general_notes'),
+    hostplants: beforeAdultEcologyRaw(reviewed.hostplants, 'hostplants'),
+    display: JSON.stringify(beforeAdultEcologyDisplay(reviewed.display), null, 2) + '\n',
   };
-  assert.deepEqual(renderAdultEcology(original), raw);
-  assert.equal(renderAdultEcology(raw), raw);
-  for (const key of Object.keys(raw)) {
-    assert.throws(() => renderAdultEcology({ ...raw, [key]: original[key] }), /unknown review inputs/);
+  assert.deepEqual(renderAdultEcology(original), reviewed);
+  assert.equal(renderAdultEcology(reviewed), reviewed);
+  for (const key of Object.keys(reviewed)) {
+    assert.throws(() => renderAdultEcology({ ...reviewed, [key]: original[key] }), /unknown review inputs/);
     assert.throws(() => renderAdultEcology({ ...original, [key]: original[key] + ' ' }), /unknown review inputs/);
   }
   assert.equal(read('public/insects.csv'), raw.insects);
@@ -547,8 +550,9 @@ test('杉（1983）の論文名を329頁に合わせ、過去の書誌の照合�
   const info = audit.bibliography_title_correction;
   const live = read(info.path);
   assert.match(live, /key: "ga-tsushin-121-p329-sugi",\s+title: "ヒノキを食樹とするケンモンキリガの幼虫"/);
-  const past = beforeEcologyBibliography(live);
-  assert.equal(past, live.replace('ヒノキを食樹とするケンモンキリガの幼虫', 'ヒノキを食とするケンモンキリガの幼虫'));
+  const reviewed = projectFuture8PriorBib(info.path, live);
+  const past = beforeEcologyBibliography(reviewed);
+  assert.equal(past, reviewed.replace('ヒノキを食樹とするケンモンキリガの幼虫', 'ヒノキを食とするケンモンキリガの幼虫'));
   assert.equal(beforeEcologyBibliography(live + '!'), live + '!');
   assert.equal(getSourceLink('ga-tsushin-121-p329-sugi'), 'https://publ.moth.jp/tsushin/101-150/jhj121.pdf#page=1');
 });

@@ -1,0 +1,336 @@
+{
+  "scope": "8 exact source-audited records: 6 additions and 2 literature-role corrections, no I/P edits",
+  "parent_commit": "cb6bc5f5b804b7a96165cea1ce16906e4de1a21d",
+  "parent_tree_expected": "b51f85c471a47994546eedde42fbeebd9d397c45",
+  "tables": {
+    "insects": {
+      "before_sha256": "d9b33bd25d311eb1e64c9f8d98fad0828509423559dde400594ebcb5906963a6",
+      "after_sha256": "d9b33bd25d311eb1e64c9f8d98fad0828509423559dde400594ebcb5906963a6",
+      "before_count": 10080,
+      "after_count": 10080,
+      "id_key": "insect_id",
+      "rows": []
+    },
+    "hostplants": {
+      "before_sha256": "982daca0e52e0555a6d7bd6e18c5374e5d6bbfd03a783d9eb8864b1f23c69c7d",
+      "after_sha256": "2bef42df8b8cfb2b8878635b97aed64455c336d06a53e00f84e2f4d932d6a6df",
+      "before_count": 21906,
+      "after_count": 21907,
+      "id_key": "record_id",
+      "rows": [
+        {
+          "table": "hostplants",
+          "id": "host-okinawa2006-2564-gorenshi-flowerbud",
+          "before": null,
+          "after": {
+            "record_id": "host-okinawa2006-2564-gorenshi-flowerbud",
+            "insect_id": "species-2564",
+            "plant_name": "ゴレンシ",
+            "plant_family": "カタバミ科",
+            "observation_type": "文献",
+            "plant_part": "花芽",
+            "life_stage": "幼虫",
+            "reference": "okinawa-2006-gorenshi-pest-special-report Fig. 7",
+            "notes": "原報の図7にはゴレンシの花芽を食害する幼虫の写真（さとうきび害虫研究室・新垣則雄博士提供）が掲載されている / 写真の撮影日時・場所、野外・飼育の区別は原報に明記されていない / 現地調査では幼虫の加害は観察されていない"
+          },
+          "before_sha": null,
+          "after_sha": "66b2348374ea19bfe3129e999082ecd56f5dfade74e5f9e995c2276428e2d013",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "host-okinawa2006-2564-gorenshi-flowerbud,species-2564,ゴレンシ,カタバミ科,文献,花芽,幼虫,okinawa-2006-gorenshi-pest-special-report Fig. 7,原報の図7にはゴレンシの花芽を食害する幼虫の写真（さとうきび害虫研究室・新垣則雄博士提供）が掲載されている / 写真の撮影日時・場所、野外・飼育の区別は原報に明記されていない / 現地調査では幼虫の加害は観察されていない\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 21907
+        },
+        {
+          "table": "hostplants",
+          "id": "hostplant-900843",
+          "before": {
+            "record_id": "hostplant-900843",
+            "insect_id": "species-H290",
+            "plant_name": "ネコノメソウ",
+            "plant_family": "ユキノシタ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "幼虫は食葉性 / 産卵は地表、蛹化は土窩内"
+          },
+          "after": {
+            "record_id": "hostplant-900843",
+            "insect_id": "species-H290",
+            "plant_name": "ネコノメソウ",
+            "plant_family": "ユキノシタ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "幼虫は食葉性 / 産卵は地表、蛹化は土窩内 / 食草として列挙、食葉性と記載 / 個別植物での野外観察・虫態は明記されない（生態覚書(5) p.42）"
+          },
+          "before_sha": "f682c310c9cbee50f95820ade056024b32de478877f7de7700dec59bd9c67622",
+          "after_sha": "63b7ed367ace40ad9649f597821b61797df54b1e9e17c8fdc12c19d17e1fd54c",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "hostplant-900843,species-H290,ネコノメソウ,ユキノシタ科,文献,葉,,日本産ハムシ科生態覚書 (5),幼虫は食葉性 / 産卵は地表、蛹化は土窩内 / 食草として列挙、食葉性と記載 / 個別植物での野外観察・虫態は明記されない（生態覚書(5) p.42）\r\n",
+          "original_line_index": 6798,
+          "original_text": "hostplant-900843,species-H290,ネコノメソウ,ユキノシタ科,野外（国内）,葉,幼虫,日本産ハムシ科生態覚書 (5),幼虫は食葉性 / 産卵は地表、蛹化は土窩内\r\n",
+          "after_index": 6798
+        },
+        {
+          "table": "hostplants",
+          "id": "hostplant-900844",
+          "before": {
+            "record_id": "hostplant-900844",
+            "insect_id": "species-H290",
+            "plant_name": "ユキノシタ",
+            "plant_family": "ユキノシタ科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "幼虫は食葉性 / 産卵は地表、蛹化は土窩内"
+          },
+          "after": {
+            "record_id": "hostplant-900844",
+            "insect_id": "species-H290",
+            "plant_name": "ユキノシタ",
+            "plant_family": "ユキノシタ科",
+            "observation_type": "文献",
+            "plant_part": "葉",
+            "life_stage": "",
+            "reference": "日本産ハムシ科生態覚書 (5)",
+            "notes": "幼虫は食葉性 / 産卵は地表、蛹化は土窩内 / 食草として列挙、食葉性と記載 / 個別植物での野外観察・虫態は明記されない（生態覚書(5) p.42）"
+          },
+          "before_sha": "e0cb6298458fddf1002401e788dba51506685a9788c659e660ad73ebb26de22b",
+          "after_sha": "52bfd1b2ee2ba8d4e46dc0765fb8b063745156e62ac442a01fa7badc3110aead",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "hostplant-900844,species-H290,ユキノシタ,ユキノシタ科,文献,葉,,日本産ハムシ科生態覚書 (5),幼虫は食葉性 / 産卵は地表、蛹化は土窩内 / 食草として列挙、食葉性と記載 / 個別植物での野外観察・虫態は明記されない（生態覚書(5) p.42）\r\n",
+          "original_line_index": 6799,
+          "original_text": "hostplant-900844,species-H290,ユキノシタ,ユキノシタ科,野外（国内）,葉,幼虫,日本産ハムシ科生態覚書 (5),幼虫は食葉性 / 産卵は地表、蛹化は土窩内\r\n",
+          "after_index": 6799
+        }
+      ]
+    },
+    "general_notes": {
+      "before_sha256": "c6c044150794a9d9e9b8a0c55d9a94b54f10a7df69f892ecd0a714f909ef8b3c",
+      "after_sha256": "01fddd46e8d372ce06212a5cfe10b60191dfee8a39d90882f33b26817722aa32",
+      "before_count": 9504,
+      "after_count": 9509,
+      "id_key": "record_id",
+      "rows": [
+        {
+          "table": "general_notes",
+          "id": "note-okinawa2006-2564-gorenshi-outbreak",
+          "before": null,
+          "after": {
+            "record_id": "note-okinawa2006-2564-gorenshi-outbreak",
+            "insect_id": "species-2564",
+            "note_type": "生態情報",
+            "content": "2005年11月9日、沖縄県今帰仁村湧川でJA沖縄の営農指導員が採集した成虫11個体とゴレンシ被害果2個が調査機関に届けられ、11月18日に吉安裕による種の同定結果が得られた。11月17日・12月2日・12月7日に施設で発生調査を実施し、今帰仁村湧川では多数の成虫・羽化後の蛹・被害果を、名護市中山では農家が採集した幼虫2個体・蛹1個体を確認した。農家は幼虫が花穂の蕾・花・幼果を主に加害すると報告したが、調査時には花穂がなく幼虫の加害は観察されなかった。11月17日の今帰仁村湧川の施設では樹あたり被害果率44.8％（13樹）で、幼果時の外部食害が推測された。",
+            "reference": "okinawa-2006-gorenshi-pest-special-report",
+            "page": "1–2",
+            "year": "2006"
+          },
+          "before_sha": null,
+          "after_sha": "66700150a507f4a89243c7c869f4e91223d9bb2c2af4f177342a16ac2b9b1cc5",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "note-okinawa2006-2564-gorenshi-outbreak,species-2564,生態情報,2005年11月9日、沖縄県今帰仁村湧川でJA沖縄の営農指導員が採集した成虫11個体とゴレンシ被害果2個が調査機関に届けられ、11月18日に吉安裕による種の同定結果が得られた。11月17日・12月2日・12月7日に施設で発生調査を実施し、今帰仁村湧川では多数の成虫・羽化後の蛹・被害果を、名護市中山では農家が採集した幼虫2個体・蛹1個体を確認した。農家は幼虫が花穂の蕾・花・幼果を主に加害すると報告したが、調査時には花穂がなく幼虫の加害は観察されなかった。11月17日の今帰仁村湧川の施設では樹あたり被害果率44.8％（13樹）で、幼果時の外部食害が推測された。,okinawa-2006-gorenshi-pest-special-report,1–2,2006\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9505
+        },
+        {
+          "table": "general_notes",
+          "id": "note-tomura2026-2476-shikoku-first",
+          "before": null,
+          "after": {
+            "record_id": "note-tomura2026-2476-shikoku-first",
+            "insect_id": "species-2476",
+            "note_type": "分布",
+            "content": "外村（2026）は、2023年7月15日に徳島県海陽町平井王余魚谷の遊歩道で夕方のスウィーピングにより採集した雌1個体（ST採集）を四国初記録として報告した。",
+            "reference": "tomura-2026-tokushima-moths",
+            "page": "65",
+            "year": "2026"
+          },
+          "before_sha": null,
+          "after_sha": "d26be49a68c75e246e29d2e70b61cc8e1ec8cc23c8b8ba8440116d97370ecb95",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "note-tomura2026-2476-shikoku-first,species-2476,分布,外村（2026）は、2023年7月15日に徳島県海陽町平井王余魚谷の遊歩道で夕方のスウィーピングにより採集した雌1個体（ST採集）を四国初記録として報告した。,tomura-2026-tokushima-moths,65,2026\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9506
+        },
+        {
+          "table": "general_notes",
+          "id": "note-kataoka2012-2613-matsuyama-voucher",
+          "before": null,
+          "after": {
+            "record_id": "note-kataoka2012-2613-matsuyama-voucher",
+            "insect_id": "species-2613",
+            "note_type": "分布",
+            "content": "片岡ほか（2012）は、2001年7月16日に愛媛県松山市湯山柳で片岡が採集した1個体を標本記録として掲載した。",
+            "reference": "kataoka-yoshitomi-matsuno-2012-matsuyama-moths",
+            "page": "201",
+            "year": "2012"
+          },
+          "before_sha": null,
+          "after_sha": "a9bfa5daa895b408ad74cad42fe414a4587009fea766c3c59d7d2da32e66a552",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "note-kataoka2012-2613-matsuyama-voucher,species-2613,分布,片岡ほか（2012）は、2001年7月16日に愛媛県松山市湯山柳で片岡が採集した1個体を標本記録として掲載した。,kataoka-yoshitomi-matsuno-2012-matsuyama-moths,201,2012\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9507
+        },
+        {
+          "table": "general_notes",
+          "id": "note-matsumura1921-2613-kyoto-type",
+          "before": null,
+          "after": {
+            "record_id": "note-matsumura1921-2613-kyoto-type",
+            "insect_id": "species-2613",
+            "note_type": "分布",
+            "content": "松村（1921）は、京都で杉谷岩彦が採集した雄1個体に基づき本種を記載した。",
+            "reference": "matsumura-1921-thousand-insects-additam-4",
+            "page": "959–961",
+            "year": "1921"
+          },
+          "before_sha": null,
+          "after_sha": "2b86c5a57de2fa000780655c2de71200ca9c07544a13f86fa1b87f19f029dc69",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "note-matsumura1921-2613-kyoto-type,species-2613,分布,松村（1921）は、京都で杉谷岩彦が採集した雄1個体に基づき本種を記載した。,matsumura-1921-thousand-insects-additam-4,959–961,1921\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9508
+        },
+        {
+          "table": "general_notes",
+          "id": "note-shibuya1929-2965-chichijima-original",
+          "before": null,
+          "after": {
+            "record_id": "note-shibuya1929-2965-chichijima-original",
+            "insect_id": "species-2965",
+            "note_type": "分布",
+            "content": "渋谷（1929）は、1905年8月に小笠原諸島父島で松村松年が採集した雄1個体に基づき本種を記載した。",
+            "reference": "shibuya-1929-crambinae-new-species",
+            "page": "111",
+            "year": "1929"
+          },
+          "before_sha": null,
+          "after_sha": "42d35c867681ce32a0eb24a8b94acb69814aa83771997fce5f92ffa556c3299a",
+          "strict_before": false,
+          "strict_after": true,
+          "corrected_text": "note-shibuya1929-2965-chichijima-original,species-2965,分布,渋谷（1929）は、1905年8月に小笠原諸島父島で松村松年が採集した雄1個体に基づき本種を記載した。,shibuya-1929-crambinae-new-species,111,1929\r\n",
+          "original_line_index": null,
+          "original_text": null,
+          "after_index": 9509
+        }
+      ]
+    },
+    "plant_profiles": {
+      "before_sha256": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+      "after_sha256": "c99dbfe62264d06f52b74a07ed0aa71a43d4e41d486710448382b91b6b3f5734",
+      "before_count": 4884,
+      "after_count": 4884,
+      "id_key": "profile_id",
+      "rows": []
+    }
+  },
+  "bibliography": {
+    "before_sha256": "3bbb390599db8174ac228725e99452a64a4bc1635c595b7d231169d010687b24",
+    "after_sha256": "b42a67204f8132a26a65de7bd4e08b1917f59708c6d94098270bf91ef15a4d4b",
+    "additions": [
+      {
+        "key": "okinawa-2006-gorenshi-pest-special-report",
+        "type": "report",
+        "title": "平成18年度病害虫発生予察特殊報第1号",
+        "authors": [
+          "沖縄県病害虫防除技術センター"
+        ],
+        "year": "2006",
+        "publisher": "沖縄県病害虫防除技術センター",
+        "pages": "3p",
+        "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf",
+        "pageLinks": {
+          "p. 1": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1",
+          "p. 2": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=2",
+          "p. 3": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=3",
+          "p. 1–2": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1",
+          "pp. 1–2": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1",
+          "Fig. 7": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=3"
+        }
+      },
+      {
+        "key": "kataoka-yoshitomi-matsuno-2012-matsuyama-moths",
+        "type": "chapter",
+        "title": "松山市産ガ類目録",
+        "authors": [
+          "片岡敬一",
+          "吉富博之",
+          "松野茂富"
+        ],
+        "year": "2012",
+        "journal": "松山市野生動植物目録 2012",
+        "publisher": "松山市環境部",
+        "pages": "195–246",
+        "url": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf",
+        "pageLinks": {
+          "p. 195": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=1",
+          "p. 201": "https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=7"
+        }
+      },
+      {
+        "key": "matsumura-1921-thousand-insects-additam-4",
+        "type": "book",
+        "title": "新日本千虫図解 巻之4",
+        "authors": [
+          "松村松年"
+        ],
+        "year": "1921",
+        "publisher": "警醒社書店",
+        "url": "https://commons.wikimedia.org/wiki/File:NDL933386_新日本千虫図解_巻之4_part2.pdf",
+        "pageLinks": {
+          "p. 959–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14",
+          "pp. 959–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14",
+          "p. 959": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14",
+          "p. 960–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=15",
+          "pp. 960–961": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=15",
+          "pl. LVI, fig. 7": "https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=21"
+        }
+      },
+      {
+        "key": "shibuya-1929-crambinae-new-species",
+        "type": "article",
+        "title": "On the Pyralidæ from the Bonin Islands",
+        "authors": [
+          "Shibuya, J."
+        ],
+        "year": "1929",
+        "journal": "Insecta Matsumurana",
+        "volume": "3",
+        "issue": "2–3",
+        "pages": "111–114",
+        "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf",
+        "pageLinks": {
+          "p. 111": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf#page=2"
+        }
+      }
+    ],
+    "updates": [],
+    "append_text": "  {\n    \"key\": \"okinawa-2006-gorenshi-pest-special-report\",\n    \"type\": \"report\",\n    \"title\": \"平成18年度病害虫発生予察特殊報第1号\",\n    \"authors\": [\n      \"沖縄県病害虫防除技術センター\"\n    ],\n    \"year\": \"2006\",\n    \"publisher\": \"沖縄県病害虫防除技術センター\",\n    \"pages\": \"3p\",\n    \"url\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf\",\n    \"pageLinks\": {\n      \"p. 1\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1\",\n      \"p. 2\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=2\",\n      \"p. 3\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=3\",\n      \"p. 1–2\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1\",\n      \"pp. 1–2\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=1\",\n      \"Fig. 7\": \"https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/538/h18-tokusyu-1.pdf#page=3\"\n    }\n  },\n  {\n    \"key\": \"kataoka-yoshitomi-matsuno-2012-matsuyama-moths\",\n    \"type\": \"chapter\",\n    \"title\": \"松山市産ガ類目録\",\n    \"authors\": [\n      \"片岡敬一\",\n      \"吉富博之\",\n      \"松野茂富\"\n    ],\n    \"year\": \"2012\",\n    \"journal\": \"松山市野生動植物目録 2012\",\n    \"publisher\": \"松山市環境部\",\n    \"pages\": \"195–246\",\n    \"url\": \"https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf\",\n    \"pageLinks\": {\n      \"p. 195\": \"https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=1\",\n      \"p. 201\": \"https://www.city.matsuyama.ehime.jp/shisei/hozen/reddata.files/0612_Moth.pdf#page=7\"\n    }\n  },\n  {\n    \"key\": \"matsumura-1921-thousand-insects-additam-4\",\n    \"type\": \"book\",\n    \"title\": \"新日本千虫図解 巻之4\",\n    \"authors\": [\n      \"松村松年\"\n    ],\n    \"year\": \"1921\",\n    \"publisher\": \"警醒社書店\",\n    \"url\": \"https://commons.wikimedia.org/wiki/File:NDL933386_新日本千虫図解_巻之4_part2.pdf\",\n    \"pageLinks\": {\n      \"p. 959–961\": \"https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14\",\n      \"pp. 959–961\": \"https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14\",\n      \"p. 959\": \"https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=14\",\n      \"p. 960–961\": \"https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=15\",\n      \"pp. 960–961\": \"https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=15\",\n      \"pl. LVI, fig. 7\": \"https://commons.wikimedia.org/w/index.php?title=File:NDL933386_新日本千虫図解_巻之4_part2.pdf&page=21\"\n    }\n  },\n  {\n    \"key\": \"shibuya-1929-crambinae-new-species\",\n    \"type\": \"article\",\n    \"title\": \"On the Pyralidæ from the Bonin Islands\",\n    \"authors\": [\n      \"Shibuya, J.\"\n    ],\n    \"year\": \"1929\",\n    \"journal\": \"Insecta Matsumurana\",\n    \"volume\": \"3\",\n    \"issue\": \"2–3\",\n    \"pages\": \"111–114\",\n    \"url\": \"https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf\",\n    \"pageLinks\": {\n      \"p. 111\": \"https://eprints.lib.hokudai.ac.jp/repo/huscap/all/9170/3%282-3%29_p111-114.pdf#page=2\"\n    }\n  },\n"
+  },
+  "summary": {
+    "actions": 8,
+    "new_H": 1,
+    "new_N": 5,
+    "H_edits": 2,
+    "I_edits": 0,
+    "strict_delta": 8,
+    "population_delta": 6,
+    "validation": "Read-only rebased on exact cb6bc5f independent adult-ecology main; all eight original before/after row hashes preserved, actual new order/mirrors and bibliography key absence verified; complete byte-exact inverse. No writes or deployment."
+  }
+}
