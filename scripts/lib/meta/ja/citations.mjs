@@ -27,8 +27,30 @@ function formatCitationShortPlain(entry, rawReference = '') {
   return entry ? formatCitationAuthorYear(entry) || entry.title : getCompactReferenceMeta(rawReference).label;
 }
 
+// Keep the precise locator on the link, but display the full article citation
+// in the static page and JSON-LD. Never infer a PDF page from a printed number.
+function linkedArticle(reference, location) {
+  if (!location) return null;
+  const entry = getBibliographyEntry(reference);
+  return entry?.type === 'article' && entry.key === reference && entry.pageLinks?.[location] ? entry : null;
+}
+
 function formatCitationPlain(entry, rawReference = '') {
   return entry ? formatBibliographyCitation(entry) : rawReference;
+}
+
+function formatArticleWithPages(entry, locations) {
+  const plain = formatBibliographyCitation(entry);
+  const title = escapeHtml(plain);
+  const label = escapeHtml(formatCitationAuthorYear(entry) || entry.title);
+  const links = [...locations].map(([page, url]) =>
+    `<a class="citation-source-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(page)}頁</a>`);
+  const first = escapeHtml(locations.values().next().value);
+  return {
+    plain,
+    html: `<cite><span class="citation-bibliography">${title}</span> ${links.join('、')}</cite>`,
+    shortHtml: `<cite><a href="${first}" target="_blank" rel="noopener noreferrer">${label}</a></cite>`,
+  };
 }
 
 function formatCitationHtml(entry, rawReference = '') {
@@ -57,11 +79,23 @@ function formatCitationShortHtml(entry, rawReference = '') {
 function buildCitationEntriesFromReferences(rawReferences = []) {
   const entries = [];
   const seen = new Set();
+  const articles = new Map();
 
   rawReferences
     .flatMap(splitReferenceTokens)
     .filter((reference) => reference && !isInternalSourceLabel(reference))
     .forEach((rawReference) => {
+      const parts = rawReference.match(/^(.*?) (pp?\. (\d+(?:[–-]\d+)?))$/);
+      const article = parts && linkedArticle(parts[1], parts[2]);
+      if (article) {
+        if (!articles.has(article.key)) {
+          const group = { article, locations: new Map() };
+          articles.set(article.key, group);
+          entries.push(group);
+        }
+        articles.get(article.key).locations.set(parts[3], article.pageLinks[parts[2]]);
+        return;
+      }
       const entry = getBibliographyEntry(rawReference);
       const plain = formatCitationPlain(entry, rawReference);
       const key = `citation:${normalizeCitationMatchKey(plain)}`;
@@ -74,7 +108,9 @@ function buildCitationEntriesFromReferences(rawReferences = []) {
       });
     });
 
-  return entries;
+  return entries.map(item => item.article
+    ? formatArticleWithPages(item.article, item.locations)
+    : item);
 }
 
 export function buildInsectCitationEntries(insect) {
@@ -86,7 +122,11 @@ export function buildInsectCitationEntries(insect) {
   }
   if (Array.isArray(insect.generalNotes)) {
     insect.generalNotes.forEach((note) => {
-      if (note?.reference) references.push(note.reference);
+      if (!note?.reference) return;
+      const location = note.page ? 'p. ' + note.page : '';
+      references.push(linkedArticle(note.reference, location)
+        ? note.reference + ' ' + location
+        : note.reference);
     });
   }
   return buildCitationEntriesFromReferences(references);

@@ -61,5 +61,10 @@ test('the actual two ツルソバ insect records cannot leak into ソバカズ�
  assert.equal(plantDetails.ツルソバ.scientificName,'Persicaria chinensis');assert.equal(plantDetails.ソバカズラ.scientificName,'Fallopia convolvulus');
  assert.equal(plantDetails.モクタチバナ.scientificName,'Ardisia sieboldii');assert.ok(!plantDetails.モンタチバナ);
  assert.ok(resolvedYList.plants.モンタチバナ.ambiguousAliases.includes('モクタチバナ'));
- assert.equal(hostPlantsMap.モクタチバナ.length,33);
+ // Only these four IDs are newly linked to the real モクタチバナ.
+ const added=['species-22011','species-22073','species-22604','species-22847'];
+ const old=hostPlantsMap.モクタチバナ.filter(id=>!added.includes(id));
+ assert.equal(old.length,33);
+ assert.deepEqual(hostPlantsMap.モクタチバナ.filter(id=>added.includes(id)).sort(),added);
+ assert.equal(hostPlantsMap.モクタチバナ.length,37);
 });

@@ -1,0 +1,232 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import Papa from 'papaparse';
+import {
+  journalPlan, readJournalAudit, projectJournalPriorRaw, projectJournalPriorRows,
+  projectJournalPriorBib, projectJournalPriorBibEntry,
+} from '../scripts/lib/journalSourceHistory.mjs';
+import { buildInsectCitationEntries, buildPlantCitationEntries } from '../scripts/lib/meta/ja/citations.mjs';
+import { getBibliographyEntry } from '../src/utils/bibliography.js';
+import { getSourceLink, getReferenceMeta } from '../src/utils/sourceLinks.js';
+import { buildInsectDetailNotes, getInsectSeasonMonths } from '../src/utils/insectDetailNotes.js';
+import { normalizeHostRecord } from '../src/utils/hostRecord.js';
+import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
+import { getFoodWebPlantRole } from '../src/utils/foodWebRelations.js';
+import { getHostPlantNoteCleanup } from '../src/utils/publicHostPlantNotes.js';
+
+const read = f => fs.readFileSync(new URL('../' + f, import.meta.url));
+const sha = bytes => createHash('sha256').update(bytes).digest('hex');
+const parse = bytes => {
+  const result = Papa.parse(bytes.toString('utf8'), { header: true, skipEmptyLines: true });
+  assert.deepEqual(result.errors, []);
+  return result.data;
+};
+const audit = readJournalAudit();
+const sources = new Map(audit.sources.map(s => [s.entry.key, s]));
+const insects = new Map(parse(read('normalized_data/insects.csv')).map(r => [r.insect_id, r]));
+const additions = [...audit.tables.hostplants.rows, ...audit.tables.general_notes.rows];
+
+test('verified journal changes replay from the exact predecessor and reject partial or edited data', t => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'journal-replay-'));
+  t.after(() => fs.rmSync(temp, { recursive: true, force: true }));
+  const put = (file, bytes) => {
+    const target = path.join(temp, file);
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, bytes);
+  };
+  const ledger = 'data/source_audits/journal-source-additions-2026-12-27.json';
+  put(ledger, read(ledger));
+  for (const [table, meta] of Object.entries(audit.tables)) {
+    const file = 'normalized_data/' + table + '.csv';
+    const raw = read(file);
+    assert.equal(sha(raw), meta.after_sha256);
+    assert.deepEqual(read('public/' + table + '.csv'), raw);
+    const prior = projectJournalPriorRaw(raw, table, { strict: true });
+    assert.equal(sha(prior), meta.before_sha256);
+    put(file, prior);
+    const rows = parse(raw), old = parse(prior);
+    assert.equal(rows.length, meta.after_count);
+    assert.equal(old.length, meta.before_count);
+    assert.deepEqual(projectJournalPriorRows(rows, table, { strict: true }), old);
+    assert.throws(() => projectJournalPriorRaw(Buffer.concat([raw, Buffer.from('\n')]), table, { strict: true }));
+    assert.throws(() => projectJournalPriorRows(rows.slice(1), table, { strict: true }));
+    assert.throws(() => projectJournalPriorRows([{ ...rows[0], notes: '改変' }, ...rows.slice(1)], table, { strict: true }));
+    const byId = new Map(rows.map(r => [r[meta.id_key], r]));
+    assert.equal(byId.size, rows.length);
+    for (const action of meta.rows) {
+      assert.equal(action.decision, 'include');
+      assert.deepEqual(byId.get(action.id), action.after);
+      if (table === 'insects') {
+        assert.deepEqual(action.after, { ...action.before, notes: action.before.notes.replace(/食草・生態情報は未入力。$/, '') });
+        assert.ok(additions.some(r => r.id === action.evidence_id && r.insect_id === action.id));
+      } else assert.equal(action.before, null);
+    }
+    if (table !== 'insects') assert.deepEqual(rows, [...old, ...meta.rows.map(r => r.after)]);
+  }
+  const bib = audit.bibliography;
+  const current = read(bib.file);
+  assert.equal(sha(current), bib.after_sha256);
+  const prior = projectJournalPriorBib(bib.file, current, { strict: true });
+  assert.equal(sha(prior), bib.before_sha256);
+  put(bib.file, prior);
+  for (const { file, before, after } of journalPlan(temp)) {
+    assert.notEqual(sha(before), sha(after));
+    assert.equal(sha(after), sha(read(file)));
+  }
+  for (const { before, after } of journalPlan()) assert.deepEqual(before, after);
+  put(bib.file, Buffer.concat([prior, Buffer.from('\n')]));
+  assert.throws(() => journalPlan(temp), /Unexpected journal input/);
+  put(ledger, Buffer.concat([read(ledger), Buffer.from(' ')]));
+  assert.throws(() => journalPlan(temp), /audit digest/);
+});
+
+test('article metadata and page links resolve without changing previous Kato & Imada citations', () => {
+  assert.equal(sources.size, audit.sources.length);
+  const keys = new Set(additions.map(a => a.source_key));
+  for (const [key, s] of sources) {
+    assert.match(s.pdf_sha256, /^[a-f0-9]{64}$/);
+    assert.match(s.pdf_url, /^https:\/\//);
+    assert.ok(s.review && s.index_url);
+    assert.equal(keys.has(key), s.mode !== 'context', key);
+    const current = getBibliographyEntry(key);
+    if (s.mode === 'context') {
+      assert.ok(!current);
+      continue;
+    }
+    assert.deepEqual(current, s.entry, key);
+    if (s.mode === 'extend') {
+      assert.deepEqual(projectJournalPriorBibEntry(current), s.prior_entry);
+      const { pageLinks, ...rest } = current;
+      assert.deepEqual({ ...rest, pageLinks: s.prior_entry.pageLinks }, s.prior_entry);
+      for (const [label, url] of Object.entries(s.prior_entry.pageLinks)) assert.equal(pageLinks[label], url);
+    }
+    for (const [label, url] of Object.entries(current.pageLinks)) assert.equal(getSourceLink(key + ' ' + label), url);
+  }
+});
+
+test('all journal records have exact source pages and the correct feeding, flower or ecology role', () => {
+  for (const r of [...additions, ...audit.excluded]) {
+    const s = sources.get(r.source_key);
+    assert.ok(s && r.reason && r.verified_on);
+    const insect = insects.get(r.insect_id);
+    assert.equal(insect.japanese_name, r.japanese_name);
+    assert.equal(insect.scientific_name, r.scientific_name);
+    const bounds = s.entry.pages.split(/[-–]/).map(Number);
+    const range = r.printed_page.split('–').map(Number);
+    assert.ok(range[0] >= bounds[0] && range.at(-1) <= bounds.at(-1));
+    assert.equal(r.pdf_pages.length, range.at(-1) - range[0] + 1);
+    assert.ok(r.pdf_pages.every(p => Number.isInteger(p) && p >= s.article_pdf_first_page));
+  }
+  for (const r of audit.excluded) {
+    assert.ok(['needs_review', 'exclude'].includes(r.decision));
+    assert.ok(!r.after && !r.approved_text && r.item);
+  }
+  for (const r of additions) {
+    const s = sources.get(r.source_key);
+    const row = r.after;
+    assert.equal(row.insect_id, r.insect_id);
+    assert.ok(!insects.get(r.insect_id).notes.includes('食草・生態情報は未入力'));
+    const host = !!row.plant_name;
+    const label = (host && r.printed_page.includes('–') ? 'pp. ' : 'p. ') + r.printed_page;
+    const citation = r.source_key + ' ' + label;
+    const url = s.pdf_url + '#page=' + r.pdf_pages[0];
+    assert.equal(getReferenceMeta(citation).key, citation);
+    assert.equal(getSourceLink(citation), url, r.id);
+    if (host) {
+      assert.equal(row.reference, citation);
+      assert.ok(row.plant_family && row.observation_type);
+      assert.equal(row.notes, r.approved_text);
+      assert.equal(getHostPlantNoteCleanup(row.notes).note, row.notes);
+      const normalized = normalizeHostRecord(row);
+      const role = r.id === 'host-journal-sanbe-20304-02' ? 'flower' : 'host';
+      assert.equal(getPlantRecordRole(normalized), role, r.id);
+      assert.equal(getFoodWebPlantRole(normalized), role, r.id);
+    } else {
+      assert.equal(row.content, r.approved_text);
+      assert.equal(row.note_type, '生態情報');
+      assert.equal(row.year, s.entry.year);
+      const insect = { generalNotes: [{ ...row, type: row.note_type }] };
+      assert.deepEqual(getInsectSeasonMonths(insect), [], r.id);
+      assert.deepEqual(buildInsectDetailNotes(insect).ecologyNotes, [{ content: row.content, sources: [citation] }], r.id);
+    }
+  }
+});
+
+test('misleading titles, evidence limited to traces, and unresolved plant names do not create host links', () => {
+  const hosts = audit.tables.hostplants.rows.map(r => r.after);
+  const has = (id, name) => hosts.some(r => r.insect_id === 'species-' + id && r.plant_name === name);
+  assert.ok(has('H743', 'エゾシロネ'));
+  assert.ok(!has('H661', 'エゾシロネ') && !has('H453', 'ハリギリ'));
+  assert.ok(!has('H188', 'コンロンソウ') && !has('H188', 'ヒロハコンロンソウ') && !has('H160', 'カタバミ'));
+  assert.ok(!has('22027', 'カラマツ'));
+  assert.ok(has('23069', 'ニガキ') && !has('22982', 'ニガキ') && !has('22978', 'ニガキ'));
+  assert.ok(has('10047', 'シイ類') && !has('10047', 'ツブラジイ'));
+  assert.ok(!has('H161', 'マメヅタ') && !has('H079', 'ホシダ'));
+  assert.ok(!has('H660', 'キャベツ') && !has('H660', 'ダイコン'));
+  assert.ok(!has('20231', 'アラカシ') && !has('H389', 'ミクリ'));
+  for (const [id, name, scientificName] of [
+    ['H633', 'オオバヤナギ', 'Salix cardiophylla var. urbaniana'],
+    ['10011', 'シマシャリンバイ', 'Rhaphiolepis indica var. integerrima'],
+  ]) {
+    assert.ok(!has(id, name));
+    assert.ok(audit.tables.general_notes.rows.some(r =>
+      r.insect_id === 'species-' + id && r.after.content.includes(scientificName)));
+  }
+  assert.ok(has('H079', 'オオイワヒトデ') && has('H080', 'オオイワヒトデ'));
+});
+
+test('literal evidence locations survive missing issue pages and dates withheld at source', () => {
+  const find = id => additions.find(a => a.id === id);
+  const one = find('host-journal-amami-22073-01');
+  assert.deepEqual([one.printed_page, one.pdf_pages], ['12', [10]]);
+  assert.deepEqual(find('host-journal-amami-22631-02').pdf_pages, [10, 11]);
+  assert.deepEqual(find('host-journal-amami-22847-06').pdf_pages, [11]);
+  assert.equal(sources.get(find('host-journal-yahiko-22798-01').source_key).entry.year, '1971');
+  assert.doesNotMatch(find('host-journal-kurima-21907-01').approved_text, /7月|8月|27日/);
+  assert.doesNotMatch(find('host-journal-kurima-22606-01').approved_text, /222|224/);
+  assert.ok(!additions.some(a => a.insect_id === 'species-20262'));
+  const food = find('host-journal-sanbe-20304-01').after;
+  const nectar = find('host-journal-sanbe-20304-02').after;
+  assert.deepEqual([food.plant_name, food.life_stage, food.observation_type], ['カノコソウ', '幼虫', '文献']);
+  assert.deepEqual([nectar.plant_name, nectar.life_stage, nectar.observation_type], ['オカトラノオ', '成虫', '訪花']);
+  const fed = audit.tables.hostplants.rows.filter(a => a.insect_id === 'species-0339').map(a => a.after);
+  assert.deepEqual(fed.map(r => [r.plant_name, r.observation_type]), [['ナラガシワ', '飼育（国内）'], ['アベマキ', '飼育（国内）']]);
+});
+
+test('static citations show verified titles and link to the original PDF page, including ecology notes', () => {
+  for (const r of additions) {
+    const row = r.after;
+    const source = sources.get(r.source_key);
+    const host = !!row.plant_name;
+    const insect = host ? { hostPlantsDetailed: [normalizeHostRecord(row)] } : { generalNotes: [row] };
+    const entries = buildInsectCitationEntries(insect);
+    assert.equal(entries.length, 1, r.id);
+    const [item] = entries;
+    assert.ok(item.plain.includes(source.entry.title), r.id);
+    assert.ok(!item.plain.includes(r.source_key), r.id);
+    const href = 'href="' + source.pdf_url + '#page=' + r.pdf_pages[0] + '"';
+    assert.ok(item.html.includes(href) && item.shortHtml.includes(href), r.id);
+    if (host && row.observation_type !== '訪花') {
+      assert.deepEqual(buildPlantCitationEntries([insect], row.plant_name), entries, r.id);
+    }
+  }
+  const all = additions.filter(r => r.insect_id === 'species-0339');
+  const grouped = buildInsectCitationEntries({
+    hostPlantsDetailed: all.filter(r => r.after.plant_name).map(r => normalizeHostRecord(r.after)),
+    generalNotes: all.filter(r => r.after.note_type).map(r => r.after),
+  });
+  assert.equal(grouped.length, 1);
+  assert.match(grouped[0].html, /23–24頁/);
+  assert.match(grouped[0].html, /23–25頁/);
+  const unknown = 'unknown-article p. 78';
+  const [fallback] = buildInsectCitationEntries({ generalNotes: [{ reference: unknown, page: '8' }] });
+  assert.equal(fallback.plain, unknown);
+  const source = 'miyake-2021-acanthopsyche-rearing';
+  const [base] = buildInsectCitationEntries({ generalNotes: [{ reference: source, page: '975' }] });
+  assert.ok(base.html.includes(getBibliographyEntry(source).url));
+  assert.ok(!base.plain.includes('975'));
+});

@@ -1,3 +1,4 @@
+import { projectJournalPriorRaw, projectJournalPriorBib } from '../scripts/lib/journalSourceHistory.mjs';
 import {projectPlantSpecimenRead} from './helpers/plantNonblank97History.mjs';
 import {projectRole15PriorRaw} from '../scripts/lib/role15History.mjs';
 import fs from 'node:fs';
@@ -23,7 +24,8 @@ test('29 exact additions append only, preserve all existing raw rows and public 
   const latest=read('normalized_data/'+table+'.csv');
   if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));
   const priorPlant=projectPlantSpecimenRead('normalized_data/'+table+'.csv',latest);
-  const raw=projectRole15PriorRaw(priorPlant,table,{strict:true});
+  const beforeJournals=projectJournalPriorRaw(priorPlant,table,{strict:true});
+  const raw=projectRole15PriorRaw(beforeJournals,table,{strict:true});
   assert.equal(sha(raw),f.after_sha256);
   const prior=projectLaterPriorRaw(raw,table,{strict:true});
   assert.equal(sha(prior),f.before_sha256);
@@ -49,7 +51,7 @@ test('29 exact additions append only, preserve all existing raw rows and public 
 });
 
 test('14 source entries and exact six locator-only extensions preserve all old metadata',()=>{
- const f=audit.bibliography,raw=read(f.file);
+ const f=audit.bibliography,raw=projectJournalPriorBib(f.file,read(f.file),{strict:true});
  assert.equal(sha(raw),f.after_sha256);
  assert.equal(sha(projectLaterPriorBib(f.file,raw,{strict:true})),f.before_sha256);
  assert.throws(()=>projectLaterPriorBib(f.file,Buffer.concat([raw,Buffer.from(' ')]),{strict:true}));

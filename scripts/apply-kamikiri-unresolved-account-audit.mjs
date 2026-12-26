@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 
 import assert from 'node:assert/strict';
+import { isDeepStrictEqual } from 'node:util';
+import { readJournalAudit } from './lib/journalSourceHistory.mjs';
 import crypto from 'node:crypto';
 import { kamikiriNoteHistory } from './lib/decemberNoteHistory.mjs';
 import fs from 'node:fs';
@@ -27,6 +29,11 @@ const AUDIT_PATH = process.env.KAMIKIRI_UNRESOLVED_AUDIT_PATH
 const SOURCE_PDF = process.env.KAMIKIRI_UNRESOLVED_SOURCE_PDF
   ? path.resolve(process.env.KAMIKIRI_UNRESOLVED_SOURCE_PDF)
   : '';
+// Two independently cited emergence records describe hosts already in the
+// handbook. Only their exact, hash-verified rows can coexist with KUA-046/047.
+const journalEvidence = new Map(readJournalAudit(ROOT).tables.hostplants.rows
+  .filter(r => r.source_key === 'makihara-2006-yuidake-cerambycidae' && ['host-journal-amami-22172-02', 'host-journal-amami-22172-03'].includes(r.id))
+  .map(r => [r.id, r.after]));
 const CHECK_ONLY = process.argv.includes('--check');
 const COLLECTIONS = ['normalized_data', 'public'];
 const REFERENCE = '日本産カミキリムシ';
@@ -225,6 +232,12 @@ function transform(collection, kind, actions) {
       const note = `${clean(values[indexes.insect_id])}\u0000${clean(values[indexes.note_type])}\u0000${clean(values[indexes.content])}`;
       if (!semanticKeys.has(`note\u0000${note}`)) semanticKeys.set(`note\u0000${note}`, recordId);
     }
+    if (kind === 'host' && journalEvidence.has(recordId)) {
+      const expected = journalEvidence.get(recordId);
+      if (!isDeepStrictEqual(values, header.map(column => expected[column]))) {
+        throw new Error(`${filePath}: journal evidence changed for ${recordId}`);
+      }
+    }
     const action = byRecordId.get(recordId);
     if (action) {
       const expected = expectedValues(action, kind);
@@ -265,7 +278,8 @@ function transform(collection, kind, actions) {
     }
     const semanticMatches = kind === 'host'
       ? verified.data.filter(
-          (row) => clean(row.insect_id) === action.insect_id && clean(row.plant_name) === action.plant_name,
+          (row) => clean(row.insect_id) === action.insect_id && clean(row.plant_name) === action.plant_name &&
+            !isDeepStrictEqual(journalEvidence.get(row.record_id), row),
         )
       : verified.data.filter(
           (row) =>
