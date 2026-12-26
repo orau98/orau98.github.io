@@ -6,9 +6,6 @@ import { buildInsectStructuredData, buildPlantStructuredData } from '../utils/sp
 const toJsonLd = (data) =>
   JSON.stringify(data).replace(/</g, '\\u003c');
 
-const DATASET_DESCRIPTION =
-  '日本産の蛾・蝶・甲虫・アブラムシなどについて、幼虫の食草、寄主植物、成虫出現時期、植物との相互作用を検索できる昆虫食草データベースです。';
-
 const buildExplorerCanonicalUrl = (pathname = '/') => {
   if (pathname === '/moth') return absUrl('/moth/');
   if (pathname === '/plant') return absUrl('/plant/');
@@ -27,63 +24,6 @@ export const InsectStructuredData = ({ insect, routeType }) =>
 
 export const PlantStructuredData = ({ plant, relatedInsects }) =>
   plant ? <JsonLd data={buildPlantStructuredData(plant, relatedInsects)} /> : null;
-
-// メインページの構造化データ
-export const MainStructuredData = () => {
-  const siteUrl = absUrl('/');
-  const structuredData = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": `${siteUrl}#website`,
-    "name": "昆虫植物図鑑",
-    "alternateName": ["昆虫食草図鑑", "昆虫食草DB", "InsectPlantDB"],
-    "url": siteUrl,
-    "description": "蛾・蝶・タマムシ・カミキリムシ・キクイムシ・ハムシ・アブラムシなど、日本産昆虫と食草・寄主植物の関係を検索できるデータベース。",
-    "inLanguage": "ja",
-    "image": absUrl('/images/resized/insects/Cucullia_argentea.1024.jpg'),
-    "isAccessibleForFree": true,
-    "sameAs": [
-      "https://www.instagram.com/onychodactylus_nipponoborealis/"
-    ],
-    "author": {
-      "@type": "Organization",
-      "name": "昆虫植物図鑑"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "昆虫植物図鑑",
-      "url": siteUrl,
-      "logo": {
-        "@type": "ImageObject",
-        "url": absUrl('/favicon-192.png'),
-        "width": 192,
-        "height": 192
-      }
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": `${siteUrl}?q={search_term_string}`,
-      "query-input": "required name=search_term_string"
-    },
-    "mainEntity": {
-      "@type": "Dataset",
-      "@id": `${siteUrl}#dataset`,
-      "name": "日本産昆虫と食草・寄主植物データベース",
-      "description": DATASET_DESCRIPTION,
-      "url": siteUrl,
-      "inLanguage": "ja",
-      "isAccessibleForFree": true,
-      "image": absUrl('/images/resized/insects/Cucullia_argentea.1024.jpg'),
-      "keywords": ["昆虫", "食草", "蛾", "蝶", "タマムシ", "カミキリムシ", "キクイムシ", "ハムシ", "植物", "生態学"],
-      "creator": {
-        "@type": "Organization",
-        "name": "昆虫植物図鑑"
-      }
-    }
-  };
-
-  return <JsonLd data={structuredData} />;
-};
 
 export const ExplorerStructuredData = ({
   pathname = '/',

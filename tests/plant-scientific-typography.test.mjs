@@ -47,6 +47,6 @@ test('plant React wrapper changes typography only for explicit rank/hybrid; ordi
   assert.equal(plant(n),legacy(n));assert.equal(plant(n,{allowWrap:true}),legacy(n,{allowWrap:true}));
  }
  assert.equal(insect('Krananda latimarginaria Leech, 1891',{allowWrap:true}),'<em>Krananda latimarginaria</em> <span class="sci-author">Leech, 1891</span>');
- const generator=fs.readFileSync(new URL('../scripts/generate-meta-en-pages.mjs',import.meta.url),'utf8');
+ const generator=fs.readFileSync(new URL('../scripts/lib/meta/en/plantPage.mjs',import.meta.url),'utf8');
  assert.match(generator,/const plantParts = splitPlantScientificTypography\(trimmed\)/);
 });

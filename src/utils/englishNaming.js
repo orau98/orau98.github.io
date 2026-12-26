@@ -24,6 +24,7 @@ export const EN_TYPE_PLURALS = Object.freeze({
   plant: 'Plants',
 });
 
+// 英語の静的ページだけが表示する（scripts/lib/englishNaming.mjs 経由）
 export const ENGLISH_NAMING_NOTICE =
   'English common names are not assigned automatically on this site. Scientific names are used as the primary identifier when available, and Japanese names are shown only as local reference names.';
 
@@ -99,13 +100,4 @@ export function buildLocalizedTaxonomyChip({
       ? String(japaneseName || '').trim()
       : '';
   return { label, queryValue, referenceLabel };
-}
-
-export function joinLocalizedNameList(values = [], locale = 'ja') {
-  const items = Array.isArray(values)
-    ? values
-        .map((value) => String(value || '').trim())
-        .filter(Boolean)
-    : [];
-  return items.join(isEnglishLocale(locale) ? ', ' : '、');
 }

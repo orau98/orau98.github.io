@@ -58,9 +58,15 @@ test('React and both static generators share leaf instead of the old inline mark
   assert.ok(header.includes('src={SITE_LOGO_SRC}'));
   assert.ok(header.includes('aria-hidden="true"'));
   assert.ok(!header.includes('logo-leaf-bite'));
-  for (const [file, count] of [['scripts/generate-meta-pages.js', 3], ['scripts/generate-meta-en-pages.mjs', 4]]) {
-    const script = text(file);
-    assert.equal(script.match(/<img src="\$\{SITE_LOGO_SRC\}"/g)?.length, count);
-    assert.ok(!script.includes('logo-leaf-bite'));
+  // 静的ページのロゴは言語ごとの共通ヘッダーにだけ置き、どのテンプレートもそのヘッダーを使う
+  for (const [lang, templateCount] of [['ja', 3], ['en', 4]]) {
+    const dir = `scripts/lib/meta/${lang}`;
+    const modules = fs.readdirSync(new URL(`../${dir}`, import.meta.url)).map((file) => text(`${dir}/${file}`)).join('\n');
+    assert.equal(modules.match(/<img src="\$\{SITE_LOGO_SRC\}"/g)?.length, 1);
+    assert.equal(modules.match(/\$\{renderSiteHeader\(/g)?.length, templateCount);
+    assert.ok(!modules.includes('logo-leaf-bite'));
+  }
+  for (const file of ['scripts/generate-meta-pages.js', 'scripts/generate-meta-en-pages.mjs']) {
+    assert.ok(!text(file).includes('logo-leaf-bite'));
   }
 });

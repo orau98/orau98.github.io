@@ -56,7 +56,7 @@ test('クワイ keeps its own former metadata filename, not オモダカ’s; ot
  assert.equal(getRetainedPlantMetaSlug('クワイ'),'sagittaria-trifolia-2');
  assert.equal(getRetainedPlantMetaSlug('オモダカ'),'');
  for(const r of fixture.changes.filter(r=>r.id!==c.id))assert.equal(getRetainedPlantMetaSlug(r.after.plant_name),'');
- const gen=fs.readFileSync(new URL('../scripts/generate-meta-en-pages.mjs',import.meta.url),'utf8');
+ const gen=fs.readFileSync(new URL('../scripts/lib/meta/en/plantRecords.mjs',import.meta.url),'utf8');
  assert.match(gen,/const retainedSlug = getRetainedPlantMetaSlug\(canonical\);/);
  assert.match(gen,/if \(retainedSlug && slug !== retainedSlug\) throw new Error/);
 });

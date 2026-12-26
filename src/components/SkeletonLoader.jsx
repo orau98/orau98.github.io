@@ -1,6 +1,6 @@
 // 実際の初期画面（ヒーロー＋種一覧カードグリッド）に合わせたスケルトン。
-// 読み込み完了時のレイアウトシフト（CLS）を抑えるため、
-// カードの縦横比・カラム数を MothList の実グリッドと揃えている。
+// 読み込み完了時のレイアウトシフト（CLS）を抑えるため、カードの縦横比を一覧と揃えている
+// （列数は一覧の LIST_GRID_CLASS と違う）。
 const SkeletonCard = () => (
   <div className="overflow-hidden rounded-xl border border-slate-200/70 bg-white/80 shadow-md dark:border-slate-700/50 dark:bg-slate-800/80">
     <div className="aspect-[4/3] bg-slate-200/70 dark:bg-slate-700/60" />

@@ -1,10 +1,7 @@
 import { SunIcon, MoonIcon } from '@heroicons/react/24/solid';
 import { isEnglishLocale } from '../utils/locale';
 
-// テーマ切替ボタンの共通実装。
-// 従来はHeader / StickyHeader / ExplorerHeroが別スタイル・別アイコンで三重実装しており、
-// aria情報も「テーマを切り替え」固定だったため、1コンポーネントに集約した。
-// variantで配置先ごとの見た目だけを切り替える。
+// テーマの切り替えボタン。variant は置き場所（ヘッダー／スクロール追従ヘッダー）ごとの見た目
 const VARIANT_CLASSES = {
   // グローバルヘッダー（ダーク面の上に置くグラデーションボタン）
   header:
@@ -12,9 +9,6 @@ const VARIANT_CLASSES = {
   // スクロール追従ヘッダー（省スペース。タッチ領域は44px確保）
   compact:
     'inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-slate-200 bg-slate-100 transition-colors hover:bg-slate-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/50 dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700',
-  // ヒーローカード右上（ガラス面の上に置く半透明ボタン）
-  hero:
-    'inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-2xl border border-white/30 bg-gradient-to-br from-emerald-500/20 to-blue-500/20 p-2.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:scale-110 hover:from-emerald-500/30 hover:to-blue-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60',
 };
 
 const ICON_CLASSES = {
@@ -25,10 +19,6 @@ const ICON_CLASSES = {
   compact: {
     sun: 'h-4 w-4 text-yellow-400',
     moon: 'h-4 w-4 text-slate-700 dark:text-slate-200',
-  },
-  hero: {
-    sun: 'h-5 w-5 text-white/80',
-    moon: 'h-5 w-5 text-white/80',
   },
 };
 

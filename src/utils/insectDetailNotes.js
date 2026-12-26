@@ -16,6 +16,11 @@ const NEGATIVE_SURVEY = /(?:[0-9０-９]{1,2}月?(?:[上中下]旬)?[〜～~–�
 const DETAILED_RANGE = /^(.*?)(\d{1,2}月[上中下]旬)[〜～~-]\d{1,2}月[上中下]旬に出現し始め、(\d{1,2}月[上中下]旬)まで見られる$/;
 
 const cleanText = (text) => String(text ?? '').trim();
+
+// 一覧に出す出現時期を、備考のどの行から取るか。種類の書かれていない行は、本文の月や季節の言葉で見分ける
+export const isEmergenceNote = (type, content) =>
+  /出現|時期/.test(type) || (!type && /\d+\s*月|春|夏|秋|冬|上旬|中旬|下旬|頃/.test(content));
+
 const hasText = (text) => Boolean(text) && !/^(?:不明|[-–—])(?:。)?$/.test(text);
 const seasonKey = (text) => text.normalize('NFKC')
   .replace(/[\s。；;]+/g, '')

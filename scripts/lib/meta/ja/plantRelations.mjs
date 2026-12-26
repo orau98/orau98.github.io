@@ -1,0 +1,56 @@
+// 植物ページに載せる昆虫が、食草・訪花・枯れ葉・採集のどの記録でその植物に関わるかの整理。
+import { getCollectionPresentation } from '../../../../src/utils/plantCollectionPresentation.js';
+import { INSECT_SECTION_CONFIGS } from '../../../../src/utils/siteTaxonomy.js';
+import { getStaticPlantRelation } from '../../collectionMeta.mjs';
+import { buildJapaneseInsectPath, getReviewedPlantNames } from './dataLite.mjs';
+import { plantPageKey } from './plantNames.mjs';
+
+// サイトの種別の順に { label, insects } を並べ、該当の無い種別は除く。
+// 科名に「アブラムシ」を含む種は、記録された種別にかかわらずアブラムシに入れる
+function groupByInsectType(insects) {
+  const getGroupType = (insect) => {
+    const family = (insect.familyJapanese || insect.family || '').trim();
+    if (family.includes('アブラムシ')) return 'aphid';
+    return insect.type;
+  };
+  return INSECT_SECTION_CONFIGS
+    .map(({ type, label }) => ({ label, insects: insects.filter((insect) => getGroupType(insect) === type) }))
+    .filter((group) => group.insects.length > 0);
+}
+
+/**
+ * relatedInsects は採集記録だけの種も含む。plantUseInsects はそのうち植物を利用した記録のある種で、
+ * insectGroups はその種別ごとの内訳。
+ */
+export function describePlantRelations({ plantName, relatedInsects, plantDetail }) {
+  const reviewedNames = getReviewedPlantNames(plantName);
+  const relationById = new Map(relatedInsects.map((insect) => [
+    insect.id, getStaticPlantRelation(insect, plantName, plantDetail, plantPageKey, reviewedNames),
+  ]));
+  const usageById = new Map([...relationById].map(([id, relation]) => [id, relation.usage]));
+  const collectionEntries = relatedInsects.flatMap((insect) => {
+    const { records } = relationById.get(insect.id);
+    if (!records.length) return [];
+    return [{ name: insect.japaneseName, href: buildJapaneseInsectPath(insect), records }];
+  });
+  const hostInsects = relatedInsects.filter((insect) => usageById.get(insect.id).host);
+  const flowerInsects = relatedInsects.filter((insect) => usageById.get(insect.id).flower);
+  const deadLeafInsects = relatedInsects.filter((insect) => usageById.get(insect.id).deadLeaf);
+  const plantUseInsects = relatedInsects.filter((insect) => relationById.get(insect.id).isUse);
+  const hasCollection = collectionEntries.length > 0;
+  const collectionCopy = getCollectionPresentation('ja', collectionEntries.flatMap(entry => entry.records));
+  const relationSummary = [`食草・寄主記録${hostInsects.length}種`, `成虫の訪花記録${flowerInsects.length}種`,
+    deadLeafInsects.length ? `枯れ葉の利用記録${deadLeafInsects.length}種` : '',
+    hasCollection ? `${collectionCopy.summaryLabel || '採集記録'}${collectionEntries.length}種` : ''].filter(Boolean).join('、');
+  const relationLabel = (insect) => [usageById.get(insect.id).host ? '食草・寄主記録' : '', usageById.get(insect.id).flower ? '成虫の訪花' : '', usageById.get(insect.id).deadLeaf ? '枯れ葉を利用' : ''].filter(Boolean).join(' / ');
+  return {
+    collectionEntries,
+    hasCollection,
+    hostInsects,
+    insectGroups: groupByInsectType(plantUseInsects),
+    plantUseInsects,
+    relationLabel,
+    relationSummary,
+    usageById,
+  };
+}

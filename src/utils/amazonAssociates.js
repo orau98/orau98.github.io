@@ -23,3 +23,8 @@ export const isAmazonAssociateUrl = (value) => {
     return false;
   }
 };
+
+// アプリ内の外部リンクの rel。アフィリエイトのリンクは広告（sponsored）と明示する。
+// 静的ページは nofollow も付ける決まり（scripts/smoke-dist.mjs が確かめる）なので、この関数を使わない
+export const getExternalLinkRel = (url) =>
+  isAmazonAssociateUrl(url) ? 'sponsored noopener noreferrer' : 'noopener noreferrer';

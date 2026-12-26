@@ -5,9 +5,6 @@
  * @param {string} notes - 備考文字列
  * @returns {object} - { emergenceTime: string, notes: string }
  */
-import logger from './logger.js';
-import { parseEmergenceTime } from './emergenceTime.js';
-
 export const extractEmergenceTime = (notes) => {
   if (!notes || typeof notes !== 'string') {
     return { emergenceTime: '', notes: notes || '' };
@@ -76,36 +73,4 @@ export const normalizeEmergenceTime = (emergenceTime) => {
     .trim();
 
   return normalized;
-};
-
-// 一覧の月フィルターと発生時期の図は同じ月範囲の解析を使う。
-export const getEmergenceMonths = (emergenceTime) => {
-  const text = String(emergenceTime ?? '').normalize('NFKC').trim();
-  const bareRange = /^\d{1,2}\s*[〜~–—−-]\s*\d{1,2}$/;
-  return parseEmergenceTime(bareRange.test(text) ? `${text}月` : text).months;
-};
-
-/**
- * マゲバヒメハマキのようなデータから成虫発生時期を抽出してテスト
- */
-export const testExtraction = () => {
-  const testCases = [
-    "幼虫は新芽を綴ったり、葉の縁を折り返したりする。; 成虫発生時期: 6~9月",
-    "幼虫は葉を巻く。成虫出現時期: 4月～8月",
-    "越冬後羽化。羽化時期: 3月頃",
-    "年2化。発生時期: 5月、8月",
-    "夏に発生。成虫は7月頃出現する"
-  ];
-
-  logger.debug('成虫発生時期抽出テスト:');
-  testCases.forEach((testCase, index) => {
-    const result = extractEmergenceTime(testCase);
-    const normalized = normalizeEmergenceTime(result.emergenceTime);
-    logger.debug(`テスト${index + 1}:`, {
-      original: testCase,
-      extracted: result.emergenceTime,
-      normalized: normalized,
-      remainingNotes: result.notes
-    });
-  });
 };

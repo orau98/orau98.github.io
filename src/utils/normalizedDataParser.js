@@ -12,12 +12,12 @@ import { projectInsectNotes } from './insectNoteRevisions.js';
 import { normalizeHostRecord } from './hostRecord.js';
 import { createSafeInsectFilename } from './image.js';
 import {
+  isYearOnly,
   normalizeJapaneseInsectName,
   splitJapaneseNameAliases,
 } from './insectNameAliases.js';
 import { getLegacyInsectRoute, insectHeadingName } from './insectScientificName.js';
 import {
-  INSECT_COLLECTION_KEYS,
   classifyInsectType,
   createEmptyInsectCollections,
   getInsectSectionConfig,
@@ -155,10 +155,8 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
 
     // 無効な食草名を除外（年号や空値の混入対策）
     const rawName = (hp.plant_name || '').trim();
-    // 例: "1900)", "[1799])", "1978", "1828)" などを弾く（括弧や角括弧の有無・重複にも対応）
-    const looksLikeYearOnly = /^[\[(（]?\s*\d{3,4}\s*[\])）)]*\s*$/.test(rawName);
     const isUnknown = rawName === '' || rawName === '未知' || rawName === '不明';
-    if (looksLikeYearOnly || isUnknown) {
+    if (isYearOnly(rawName) || isUnknown) {
       return; // この行はスキップ
     }
 
@@ -174,18 +172,6 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       displayName = record.name.endsWith('）')
         ? `${record.name.slice(0, -1)}・${hp.plant_family}）`
         : `${record.name}（${hp.plant_family}）`;
-    }
-    
-    // species-6115のデバッグログ
-    if (hp.insect_id === 'species-6115') {
-      logger.debug('DEBUG species-6115 hostplant data:', {
-        plant_name: rawName,
-        observation_type: hp.observation_type,
-        plant_part: hp.plant_part,
-        life_stage: hp.life_stage,
-        reference: hp.reference,
-        notes: hp.notes
-      });
     }
     
     hostPlantsByInsect[hp.insect_id].push({
@@ -230,29 +216,10 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       const hostPlants = hostPlantsByInsect[insectId] || [];
       const generalNotes = generalNotesByInsect[insectId] || [];
       
-      // species-6115のデバッグログ
-      if (insectId === 'species-6115') {
-        logger.debug('DEBUG species-6115 processing:', {
-          insectId: insectId,
-          hostPlants: hostPlants,
-          hostPlantsCount: hostPlants.length
-        });
-        
-        hostPlants.forEach((hp, idx) => {
-          logger.debug(`DEBUG species-6115 hostPlant[${idx}]:`, {
-            name: hp.name,
-            observationType: hp.observationType,
-            plantPart: hp.plantPart,
-            lifeStage: hp.lifeStage
-          });
-        });
-      }
-
       // 基本昆虫データを構築
       // 別名の統合（旧和名・別名・その他の和名）
-      const looksLikeYearOnly = (value = '') => /^[\[(（]?\s*\d{3,4}\s*[\])）)]*\s*$/.test((value || '').toString().trim());
       const rawPrimaryName = normalizeJapaneseInsectName(insect.japanese_name);
-      const primaryNameRaw = looksLikeYearOnly(rawPrimaryName) || rawPrimaryName.length < 2
+      const primaryNameRaw = isYearOnly(rawPrimaryName) || rawPrimaryName.length < 2
         ? ''
         : rawPrimaryName;
       const { name: primaryName, aliases: parenAliases } = splitJapaneseNameAliases(primaryNameRaw);
@@ -271,7 +238,7 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       // 和名が欠落/壊れている場合（例: "1758)" など年号だけが入っている）に、表示用の名称をフォールバック
       const originalName = (() => {
         if (primaryName) return primaryName;
-        const fallbackFromAlt = altNames.find((n) => n.length >= 2 && !looksLikeYearOnly(n));
+        const fallbackFromAlt = altNames.find((n) => n.length >= 2 && !isYearOnly(n));
         if (fallbackFromAlt) return fallbackFromAlt;
         const sci = (insect.scientific_name || '').trim();
         if (sci) return sci;
@@ -341,7 +308,8 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
 
       insectData.scientificFilename = createSafeInsectFilename(insectData.scientificName);
 
-      // general_notes から出現時期を既存フィールドへも反映（表示の安定化のため）
+      // general_notes から出現時期を既存フィールドへも反映（表示の安定化のため）。
+      // 種類の書かれていない備考の見分け方は、配信データ側（insectDetailNotes の isEmergenceNote）と違う
       try {
         const emergenceCandidates = (generalNotes || []).filter(n => {
           const t = (n.type || '').trim();
@@ -392,50 +360,4 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
   });
 
   return result;
-};;
-
-/**
- * データ品質チェック
- * @param {Object} data - 正規化データ
- * @returns {Object} - 品質レポート
- */
-export const validateNormalizedData = (data) => {
-  const report = {
-    totalRecords: 0,
-    withHostPlants: 0,
-    withDetailedHostPlants: 0,
-    withGeneralNotes: 0,
-    errors: []
-  };
-
-  INSECT_COLLECTION_KEYS.forEach(type => {
-    if (data[type]) {
-      data[type].forEach((item, index) => {
-        report.totalRecords++;
-
-        if (item.hostPlants && item.hostPlants.length > 0) {
-          report.withHostPlants++;
-        }
-
-        if (item.hostPlantsDetailed && item.hostPlantsDetailed.length > 0) {
-          report.withDetailedHostPlants++;
-        }
-
-        if (item.generalNotes && item.generalNotes.length > 0) {
-          report.withGeneralNotes++;
-        }
-
-        // データ検証
-        if (!item.name || item.name === '不明') {
-          report.errors.push(`${type}[${index}]: 和名が不明`);
-        }
-
-        if (!item.scientificName) {
-          report.errors.push(`${type}[${index}]: 学名が未設定 (${item.name})`);
-        }
-      });
-    }
-  });
-
-  return report;
 };

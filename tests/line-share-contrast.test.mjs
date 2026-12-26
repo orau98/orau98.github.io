@@ -13,16 +13,19 @@ const contrast = (a, b) => {
   return (Math.max(one, two) + 0.05) / (Math.min(one, two) + 0.05);
 };
 
+const readSource = (name) => fs.readFileSync(new URL(`../src/${name}.jsx`, import.meta.url), 'utf8');
+
 test('LINE share text has at least 4.5:1 contrast on both normal and hover backgrounds', () => {
-  for (const name of ['HostPlantDetail', 'MothDetail']) {
-    const source = fs.readFileSync(new URL(`../src/${name}.jsx`, import.meta.url), 'utf8');
-    const link = source.match(/<a\s+href=\{shareLineUrl\}[\s\S]*?className="([^"]+)"/);
-    assert.ok(link, name + ' LINE link');
-    const color = link[1].match(/\btext-\[#([0-9a-f]{6})\]/i)?.[1];
-    assert.ok(color, name + ' explicit text color');
-    assert.ok(contrast(color, '06c755') >= 4.5);
-    assert.ok(contrast(color, '05b04c') >= 4.5);
-    assert.match(link[1], /bg-\[#06C755\]/);
-    assert.match(link[1], /hover:bg-\[#05b04c\]/);
+  // 昆虫・植物のページは同じ共有欄を使う
+  for (const page of ['HostPlantDetail', 'MothDetail']) {
+    assert.match(readSource(page), /<DetailShareSection\b/, page + ' share section');
   }
+  const link = readSource('components/DetailShareSection').match(/<a\s+href=\{shareLineUrl\}[\s\S]*?className="([^"]+)"/);
+  assert.ok(link, 'LINE link');
+  const color = link[1].match(/\btext-\[#([0-9a-f]{6})\]/i)?.[1];
+  assert.ok(color, 'explicit text color');
+  assert.ok(contrast(color, '06c755') >= 4.5);
+  assert.ok(contrast(color, '05b04c') >= 4.5);
+  assert.match(link[1], /bg-\[#06C755\]/);
+  assert.match(link[1], /hover:bg-\[#05b04c\]/);
 });

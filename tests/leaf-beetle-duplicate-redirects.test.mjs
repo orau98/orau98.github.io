@@ -105,7 +105,10 @@ test('meta generators and the postbuild guard use permanent taxonomy-merge redir
     assert.match(source, /loadMergedTaxonRedirects/);
     assert.match(source, /redirectKind:\s*'taxonomy-merge'/);
   }
-  const postbuild = fs.readFileSync('scripts/postbuild-cleanup.mjs', 'utf8');
+  const postbuild = [
+    'scripts/postbuild-cleanup.mjs',
+    ...fs.readdirSync('scripts/lib/postbuild').map((name) => `scripts/lib/postbuild/${name}`),
+  ].map((filePath) => fs.readFileSync(filePath, 'utf8')).join('\n');
   assert.match(postbuild, /x-redirect-kind" content="taxonomy-merge/);
   assert.match(postbuild, /preservedTaxonomyRedirects/);
 });

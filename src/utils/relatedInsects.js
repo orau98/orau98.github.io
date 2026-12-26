@@ -1,7 +1,7 @@
 import { getPlantRecordRole } from './flowerVisitPlants.js';
 import { cleanPlantName, isCollectionPlantRecord } from './hostResource.js';
 import { normalizePlantKey, isUnambiguousPlantAlias } from './plantNameUtils.js';
-import { buildPlantCanonicalMaps } from './plantListMerge.js';
+import { buildPlantCanonicalMaps, resolveCanonicalPlantName } from './plantListMerge.js';
 
 function uniquePlantNames(values) {
   const names = values.map((value) => cleanPlantName(String(value || '')));
@@ -77,7 +77,7 @@ export function resolveRelatedInsectGroups(groups, insects, plantDetails = {}, c
     const base = name.match(/^([^の]+)の/)?.[1] || name;
     const key = normalizePlantKey(base);
     if (!isUnambiguousPlantAlias(base) || !isUnambiguousPlantAlias(key)) return key;
-    return maps.aliasToCanonical.get(base) || maps.aliasToCanonical.get(key) || maps.normalizedToCanonical.get(key) || key;
+    return resolveCanonicalPlantName(base, maps, key);
   };
   const hostKeysById = new Map();
   const hostKeys = (insect) => {

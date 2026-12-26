@@ -1,22 +1,19 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
-import logger from './utils/logger';
+import React, { useState, useEffect, useCallback } from 'react';
 import { useParams, useNavigate, useLocation, Link } from 'react-router-dom';
-import InstagramIcon from './components/InstagramIcon';
-import InstagramEmbed from './components/InstagramEmbed';
-import ImageWithFallback from './components/ImageWithFallback';
-import { resolvePlaceholderSubject } from './utils/placeholderSubject';
 import ImageModal from './components/ImageModal';
+import InsectNotFound from './components/InsectNotFound';
+import InsectPhotoPanel from './components/InsectPhotoPanel';
 import RouteLoadingFallback from './components/RouteLoadingFallback';
-import SourceCitation from './components/ui/SourceCitation';
 import InsectDetailNoteList from './components/InsectDetailNoteList';
+import InsectHostRemarks from './components/InsectHostRemarks';
 import { formatInsectScientificNameReact } from './utils/scientificNameFormatter.jsx';
 import { insectHeadingName, splitInsectScientificName } from './utils/insectScientificName.js';
 import { InsectStructuredData } from './components/StructuredData';
 import useSeoMeta from './hooks/useSeoMeta';
+import useShareLinkCopy from './hooks/useShareLinkCopy';
 import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
 import { hasFoodWebPlants } from './utils/foodWebRelations.js';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
-import ReportIssueLinks from './components/ReportIssueLinks';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import {
   EN_SITE_NAME,
@@ -30,31 +27,22 @@ import { isPrerenderedHeadFor } from './utils/prerenderedHead';
 import { buildInsectPath } from './utils/insectSlug';
 import { getInsectDetailRoute, resolveInsectDetail } from './utils/insectDetailRoute.js';
 import { getDetailHostNames, groupRelatedInsects } from './utils/relatedInsects.js';
-import { getLegacyHostNotes, getRemainingHostNote } from './utils/insectHostNotes.js';
-import { shouldFetchLegacyHostPlants } from './utils/legacyHostFallback.js';
+import { parseLegacyHostPlantsCsv, shouldFetchLegacyHostPlants } from './utils/legacyHostFallback.js';
+import useInsectDetailPhotos from './hooks/useInsectDetailPhotos';
 import useInsectImageIndex from './hooks/useInsectImageIndex';
-import { getAssetVersionQuery, getPlaceholderImageUrl } from './utils/assetPaths';
-import { buildResponsivePicture, buildResizedImageUrl } from './utils/imageSrcset';
-import { getMappedScientificFilename } from './utils/insectImageMappings';
-import {
-  buildInsectImageBaseCandidates,
-  resolveImageBaseCandidates,
-} from './utils/insectImageResolver';
 import { splitJapaneseNameAliases } from './utils/insectNameAliases';
-import { buildPlantPath, getInsectSectionConfig } from './utils/siteTaxonomy';
+import { getInsectSectionConfig } from './utils/siteTaxonomy';
 import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
 import ObservationMapSection from './components/ObservationMapSection';
 import { hostMapOptions } from './utils/observationMapSubjects';
 import EnhancedHostPlantDisplay from './components/EnhancedHostPlantDisplay';
 import { isCollectionPlantRecord } from './utils/hostResource.js';
 import RelatedInsectsSection from './components/RelatedInsectsSection';
-import NativeShareButton from './components/NativeShareButton';
 import DetailBackLink from './components/DetailBackLink';
 import DetailNavigation from './components/DetailNavigation';
+import DetailShareSection from './components/DetailShareSection';
 import ManualAdSlot from './components/ManualAdSlot';
-import { extractEmergenceTime } from './utils/emergenceTimeUtils';
 import { buildInsectDetailNotes } from './utils/insectDetailNotes.js';
-import { makeDetailLinkState } from './utils/navState';
 import { orderTaxonomyRanks, sortInsectsTaxonomically } from './utils/taxonomicOrder';
 import {
   INDEX_FOLLOW_ROBOTS,
@@ -73,19 +61,6 @@ const INSECT_ORDER_LABELS = Object.freeze({
   leafbeetle: { ja: 'コウチュウ目', en: 'Coleoptera' },
   aphid: { ja: 'カメムシ目', en: 'Hemiptera' },
 });
-const RESIZED_INSECT_IMAGE_RE = /\/images\/resized\/insects\/([^/?#]+)\.(320|640|1024)\.(?:jpg|webp)/i;
-
-const escapeRegExp = (value = '') => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
-const getImageBaseFromResizedUrl = (url = '') => {
-  const match = String(url).match(RESIZED_INSECT_IMAGE_RE);
-  if (!match) return '';
-  try {
-    return decodeURIComponent(match[1]);
-  } catch {
-    return match[1];
-  }
-};
 
 const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, flowerVisitPlants = {}, plantDetails = {}, theme, locale = 'ja', insectPartitionsReady = true, relatedDataError = null, firstPaint = null }) => {
   const isEnglish = isEnglishLocale(locale);
@@ -93,7 +68,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   const navigate = useNavigate();
   const location = useLocation();
   const [fallbackHostPlants, setFallbackHostPlants] = useState([]);
-  const assetVersionQuery = getAssetVersionQuery();
   const allInsects = React.useMemo(
     () => [...moths, ...butterflies, ...beetles, ...longhornbeetles, ...barkbeetles, ...leafbeetles, ...aphids],
     [moths, butterflies, beetles, longhornbeetles, barkbeetles, leafbeetles, aphids],
@@ -134,194 +108,29 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
       .then(res => res.ok ? res.text() : '')
       .then(text => {
         if (aborted || !text) return;
-        const lines = text.replace(/\r\n?|\n/g, '\n').split('\n');
-        if (lines.length < 2) return;
-        const header = lines[0].split(',').map(h => h.trim());
-        const iInsect = header.indexOf('insect_id');
-        const iPlant = header.indexOf('plant_name');
-        const iFamily = header.indexOf('plant_family');
-        const iObs = header.indexOf('observation_type');
-        const iPart = header.indexOf('plant_part');
-        const iStage = header.indexOf('life_stage');
-        const iRef = header.indexOf('reference');
-        const iNotes = header.indexOf('notes');
-        if (iInsect < 0 || iPlant < 0) return;
-        const out = [];
-        for (let i = 1; i < lines.length; i++) {
-          const line = lines[i];
-          if (!line || !line.trim()) continue;
-          // simple CSV split (publicは安全に整形済み)
-          const cols = [];
-          let buf = '', q = false;
-          for (let j = 0; j < line.length; j++) {
-            const ch = line[j];
-            if (q) {
-              if (ch === '"') {
-                if (line[j + 1] === '"') { buf += '"'; j++; } 
-                else { q = false; }
-              } else { buf += ch; }
-            } else {
-              if (ch === '"') q = true;
-              else if (ch === ',') { cols.push(buf); buf = ''; }
-              else { buf += ch; }
-            }
-          }
-          cols.push(buf);
-          const insect = (cols[iInsect] || '').trim();
-          if (insect !== resolvedInsectId) continue;
-          const plant = (cols[iPlant] || '').trim();
-          if (!plant || plant === '不明' || /^(\d{3,4})$/.test(plant)) continue;
-          out.push({
-            name: plant,
-            family: (cols[iFamily] || '').trim(),
-            displayName: (cols[iFamily] || '').trim() ? `${plant}（${(cols[iFamily] || '').trim()}）` : plant,
-            observationType: (cols[iObs] || '').trim(),
-            plantPart: (cols[iPart] || '').trim() || '',
-            lifeStage: (cols[iStage] || '').trim() || '',
-            reference: (cols[iRef] || '').trim() || '',
-            notes: (cols[iNotes] || '').trim() || '',
-            isDetailed: true
-          });
-        }
+        const records = parseLegacyHostPlantsCsv(text, resolvedInsectId);
         // 0件でも必ず反映する: 前の種のフォールバック食草(出典付き)が
         // 食草記録の無い種のページに残留すると、誤った学術情報の提示になる
-        if (!aborted) setFallbackHostPlants(out);
+        if (records) setFallbackHostPlants(records);
       })
       .catch(() => {})
     return () => { aborted = true; };
   }, [moth, resolvedInsectId]);
   
   // 画像インデックスは共有フックから取得（読み込み・正規化・キャッシュを集約）
-  const {
-    imageNames: imageBaseSet,
-    imageExtensions,
-    normalizedEntries: normalizedImageEntries,
-    isReady: isImageIndexReady,
-    resolved: imageIndexResolved,
-  } = useInsectImageIndex(firstPaint?.insectImageIndex);
+  const insectImageIndex = useInsectImageIndex(firstPaint?.insectImageIndex);
+  const { isReady: isImageIndexReady, resolved: imageIndexResolved } = insectImageIndex;
   const hasOpeningSnapshot = Boolean(getPrerenderedSnapshotFor(location.pathname));
   const waitForOpeningPhoto = hasOpeningSnapshot && !imageIndexResolved;
   useReleasePrerenderedSnapshot(!isDataLoading && !waitForOpeningPhoto);
-  // 学名の部分一致検索用に配列表現も保持する
-  const imageBases = React.useMemo(() => Array.from(imageBaseSet), [imageBaseSet]);
-
-  const mappedScientificFilename = moth ? getMappedScientificFilename(moth.name) : '';
-
-  const possibleImagePaths = React.useMemo(() => {
-    if (!moth) return [];
-
-    const exts = imageExtensions || {};
-    const ready = isImageIndexReady;
-    const build = (name, width = 1024) => buildResizedImageUrl({
-      baseUrl: import.meta.env.BASE_URL || '/',
-      folder: 'insects',
-      filename: name,
-      width,
-      query: assetVersionQuery,
-    });
-    const uniq = new Set();
-    const push = (url) => { if (url && !uniq.has(url)) uniq.add(url); };
-    const pushResizedSet = (name) => {
-      push(build(name, 1024));
-      push(build(name, 640));
-      push(build(name, 320));
-    };
-
-    const rawBaseCandidates = buildInsectImageBaseCandidates(moth, mappedScientificFilename);
-    const baseNameCandidates = ready
-      ? resolveImageBaseCandidates(rawBaseCandidates, {
-          imageExtensions: exts,
-          imageNames: imageBaseSet,
-          normalizedEntries: normalizedImageEntries,
-          includeUnresolved: false,
-        })
-      : rawBaseCandidates;
-    baseNameCandidates.forEach(pushResizedSet);
-
-    try {
-      if (imageBases && imageBases.length > 0 && moth.scientificName) {
-        const sci = moth.scientificName.replace(/\s*\(.*$/, '').trim();
-        const [genus, species] = sci.split(/\s+/);
-        if (genus && species) {
-          const candidates = imageBases.filter(base => base.includes(genus) && base.includes(species));
-          candidates.sort((a, b) => a.length - b.length);
-          for (const base of candidates) {
-            if (exts[base] || imageBaseSet.has(base)) {
-              pushResizedSet(base);
-            }
-          }
-        }
-      }
-    } catch (error) {
-      logger.debug('Failed to derive additional image candidates:', error);
-    }
-
-    if (uniq.size === 0) {
-      push(getPlaceholderImageUrl());
-    }
-
-    return Array.from(uniq);
-  }, [
-    imageExtensions,
-    imageBases,
-    moth,
-    isImageIndexReady,
-    imageBaseSet,
-    mappedScientificFilename,
-    normalizedImageEntries,
-    assetVersionQuery,
-  ]);
-
-  const fallbackImageCandidates = React.useMemo(
-    () => possibleImagePaths.slice(1),
-    [possibleImagePaths],
-  );
-
-  const mainImageProps = React.useMemo(() => {
-    const firstUrl = possibleImagePaths[0];
-    if (!firstUrl) return { base: '', src: null, sources: [] };
-    
-    const base = getImageBaseFromResizedUrl(firstUrl);
-    if (base && imageBaseSet.has(base)) {
-      const { src, srcSet, sizes, sources } = buildResponsivePicture({ folder: 'insects', filename: base, sizes: '100vw' });
-      return { base, src, srcSet, sizes, sources };
-    }
-    return { base: '', src: firstUrl, sources: [] };
-  }, [possibleImagePaths, imageBaseSet]);
-
-  const additionalImageProps = React.useMemo(() => {
-    const primaryBase = mainImageProps.base;
-    if (!primaryBase || !Array.isArray(imageBases) || imageBases.length === 0) {
-      return [];
-    }
-    const variantPattern = new RegExp(`^${escapeRegExp(primaryBase)}_(\\d+)$`);
-    return imageBases
-      .map((base) => {
-        const match = String(base).match(variantPattern);
-        if (!match) return null;
-        return {
-          base,
-          order: Number.parseInt(match[1], 10) || Number.MAX_SAFE_INTEGER,
-        };
-      })
-      .filter(Boolean)
-      .sort((a, b) => a.order - b.order || a.base.localeCompare(b.base))
-      .map(({ base }) => ({
-        base,
-        ...buildResponsivePicture({
-          folder: 'insects',
-          filename: base,
-          sizes: '(max-width: 640px) 50vw, 33vw',
-        }),
-      }));
-  }, [imageBases, mainImageProps.base]);
+  const {
+    mainImageProps,
+    fallbackImageCandidates,
+    additionalImageProps,
+    hasRealPhoto,
+  } = useInsectDetailPhotos(moth, insectImageIndex);
 
   const hasInstagramPost = Boolean(moth?.instagramUrl && moth.instagramUrl.trim());
-
-  // 実写真が解決できたか（候補ゼロでプレースホルダーだけの場合はfalse）
-  const hasRealPhoto =
-    Boolean(mainImageProps.base) ||
-    (Boolean(mainImageProps.src) && mainImageProps.src !== getPlaceholderImageUrl());
 
   // 写真ライトボックスの開閉状態（画像リストはprimaryName確定後にlightboxImagesとして構築）
   const [lightboxState, setLightboxState] = useState({ open: false, index: 0 });
@@ -499,81 +308,11 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   const quizFocusHref = moth && (moth.type === 'moth' || moth.type === 'butterfly')
     ? `${localizePath('/quiz', locale)}?mode=insect-to-plant&style=photo&focusInsect=${encodeURIComponent(moth.id || moth.name)}`
     : '';
-  const detailUi = {
-    noteLabel: isEnglish ? 'Notes:' : '備考:',
-    sourceLabel: isEnglish ? 'Source:' : '出典:',
-    ecologyLabel: isEnglish ? 'Ecology' : '生態情報',
-    feedingHabitLabel: isEnglish ? 'Feeding habit:' : '食性:',
-    detailsLabel: isEnglish ? 'Details:' : '詳細情報:',
-    adultSeasonLabel: isEnglish ? 'Adult season' : '発生時期',
-    literatureHostPlantLabel: isEnglish ? 'Host-plant record from literature:' : '食草情報（文献記録）:',
-  };
-  const translateFeedingHabit = (value = '') => {
-    if (!isEnglish) return value;
-    return ({
-      単食性: 'Monophagous',
-      広食性: 'Polyphagous',
-      狭食性: 'Oligophagous',
-    })[value] || value;
-  };
   const { showSeason, seasonRecords, ecologyNotes } = React.useMemo(
     () => buildInsectDetailNotes(moth),
     [moth]
   );
-  const shareXUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(shareUrl)}`;
-  const shareLineUrl = `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(shareUrl)}`;
-  const [copyFeedback, setCopyFeedback] = useState('idle');
-  const copyFeedbackTimeoutRef = useRef(null);
-
-  useEffect(() => {
-    return () => {
-      if (copyFeedbackTimeoutRef.current) {
-        clearTimeout(copyFeedbackTimeoutRef.current);
-        copyFeedbackTimeoutRef.current = null;
-      }
-    };
-  }, []);
-
-  const handleCopyShareLink = useCallback(async () => {
-    if (!shareUrl) return;
-
-    const setFeedbackWithReset = (nextStatus) => {
-      setCopyFeedback(nextStatus);
-      if (copyFeedbackTimeoutRef.current) {
-        clearTimeout(copyFeedbackTimeoutRef.current);
-      }
-      copyFeedbackTimeoutRef.current = setTimeout(() => {
-        setCopyFeedback('idle');
-        copyFeedbackTimeoutRef.current = null;
-      }, 2000);
-    };
-
-    try {
-      if (navigator?.clipboard?.writeText) {
-        await navigator.clipboard.writeText(shareUrl);
-        setFeedbackWithReset('success');
-        return;
-      }
-
-      if (typeof document !== 'undefined') {
-        const textarea = document.createElement('textarea');
-        textarea.value = shareUrl;
-        textarea.setAttribute('readonly', '');
-        textarea.style.position = 'absolute';
-        textarea.style.left = '-9999px';
-        document.body.appendChild(textarea);
-        textarea.select();
-        const copied = document.execCommand('copy');
-        document.body.removeChild(textarea);
-        setFeedbackWithReset(copied ? 'success' : 'error');
-        return;
-      }
-
-      setFeedbackWithReset('error');
-    } catch {
-      setFeedbackWithReset('error');
-    }
-  }, [shareUrl]);
+  const { copyFeedback, copyShareLink } = useShareLinkCopy(shareUrl);
 
   const { setOgTwitterImage } = useSeoMeta({
     title: pageTitle,
@@ -627,43 +366,12 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     return <RouteLoadingFallback />;
   }
 
-  if (!moth) {
-    return (
-      <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 flex items-center justify-center">
-        <div className="text-center p-8">
-          <div className="w-20 h-20 mx-auto mb-6 bg-blue-400 rounded-full flex items-center justify-center">
-            <svg className="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z" />
-            </svg>
-          </div>
-          <h1 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-2">
-            {isEnglish ? 'Insect not found' : '昆虫が見つかりません'}
-          </h1>
-          <p className="text-slate-600 dark:text-slate-400 mb-6">
-            {isEnglish
-              ? 'No insect matched the requested path.'
-              : '指定されたIDの昆虫は存在しません。'}
-          </p>
-          <Link 
-            to={localizePath('/?tab=insects', locale)} 
-            className="inline-flex items-center px-6 py-3 bg-blue-500 text-white font-medium rounded-xl hover:bg-blue-600 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105"
-          >
-            <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            {isEnglish ? 'Back to list' : 'リストに戻る'}
-          </Link>
-        </div>
-      </div>
-    );
-  }
+  if (!moth) return <InsectNotFound locale={locale} />;
 
   const explicitPlantEvidence = Array.isArray(moth.hostPlantsDetailed) ? moth.hostPlantsDetailed
     : (Array.isArray(moth.hostPlantDetails) ? moth.hostPlantDetails : []);
   const plantEvidence = explicitPlantEvidence.length > 0 ? explicitPlantEvidence : (fallbackHostPlants || []);
   const hasCollectionEvidence = plantEvidence.some(isCollectionPlantRecord);
-  const hostPlantNotes = getLegacyHostNotes(moth, fallbackHostPlants);
-  const remainingNote = getRemainingHostNote(moth);
 
   const renderFoodWebCard = () => (
     <div id="food-web" data-section-id="food-web" className="mt-6 scroll-mt-28">
@@ -703,34 +411,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
       </div>
     </div>
   );
-  
-  const displayedRemarks = new Set();
-  const markRemarkAsDisplayed = (content) => {
-    const normalized = typeof content === 'string' ? content.trim() : '';
-    if (!normalized || displayedRemarks.has(normalized)) {
-      return false;
-    }
-    displayedRemarks.add(normalized);
-    return true;
-  };
-
-  // 文献記録などに現れる植物名が植物ページを持つ場合だけリンク先を返す
-  // （辞書に無い名前・「不明」はリンクにしない）
-  const resolveLinkablePlantName = (rawName) => {
-    const name = String(rawName || '').trim();
-    if (!name || name === '不明') return null;
-    const withoutParens = name.replace(/[（(][^（()）]*[）)]/g, '').trim();
-    const candidates = name === withoutParens ? [name] : [name, withoutParens];
-    for (const candidate of candidates) {
-      if (
-        (hostPlants && Object.prototype.hasOwnProperty.call(hostPlants, candidate)) ||
-        (plantDetails && Object.prototype.hasOwnProperty.call(plantDetails, candidate))
-      ) {
-        return candidate;
-      }
-    }
-    return null;
-  };
 
   return (
     <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 sm:pt-6">
@@ -775,148 +455,20 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             写真が無い種では2カラムをやめ、種名を先頭にした1カラムに畳む */}
         <div className={showPhotoPanel ? 'space-y-6 lg:grid lg:grid-cols-5 lg:items-start lg:gap-6 lg:space-y-0' : 'space-y-6'}>
           {showPhotoPanel && (
-          <div id="plant-photos" className="lg:sticky lg:top-24 lg:col-span-3">
-            <div>
-              <div className="bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl shadow-xl overflow-hidden border border-slate-200/70 dark:border-slate-700/50">
-                {hasInstagramPost ? (
-                  <div className="p-3">
-                    <InstagramEmbed url={moth.instagramUrl} />
-                  </div>
-                ) : (
-                  <div className="relative aspect-[4/3] bg-blue-50 dark:bg-blue-900/20 group overflow-hidden">
-                    <ImageWithFallback
-                      initiallyVisible={Boolean(firstPaint) || hasOpeningSnapshot}
-                      src={mainImageProps.src}
-                      srcSet={mainImageProps.srcSet}
-                      sizes={mainImageProps.sizes}
-                      sources={mainImageProps.sources}
-                      subject={resolvePlaceholderSubject(moth?.type || routeType)}
-                      alt={isEnglish
-                        ? `${primaryName} photograph`
-                        : moth.classification?.familyJapanese
-                          ? `${moth.name}（${moth.scientificName}）の写真 - ${moth.classification.familyJapanese}に属する昆虫`
-                          : `${moth.name}（${moth.scientificName}）の写真`}
-                      width="1200"
-                      height="900"
-                      className="w-full h-full"
-                      imgClassName="transition-all duration-700 group-hover:scale-105"
-                      candidates={fallbackImageCandidates}
-                      fallbackSrc={null}
-                      loading="eager"
-                      fetchPriority="high"
-                      errorLabel={isEnglish ? 'No image' : '画像なし'}
-                    />
-                    
-                    {/* Elegant gradient overlay on hover */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
-
-                    {/* Moth name overlay */}
-                    {/* h1より前に出る画像オーバーレイのラベルは見出しにしない（h3だと見出し階層が逆転する） */}
-                    <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 pointer-events-none">
-                      <p className="text-white font-bold text-lg drop-shadow-lg">
-                        {primaryName}
-                      </p>
-                      <p className="text-white/90 text-sm drop-shadow-md">
-                        {isEnglish
-                          ? (japaneseReference || moth.scientificName)
-                          : formatInsectScientificNameReact(moth.scientificName)}
-                      </p>
-                    </div>
-
-                    {/* タップ/クリックで拡大（植物ページと同じライトボックス） */}
-                    {lightboxImages.length > 0 && (
-                      <button
-                        type="button"
-                        onClick={() => openLightbox(0)}
-                        className="absolute inset-0 cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-inset"
-                        aria-label={isEnglish ? 'Enlarge photo' : '写真を拡大表示'}
-                      >
-                        <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full bg-black/50 px-2.5 py-1.5 text-xs font-medium text-white backdrop-blur-sm sm:opacity-0 sm:transition-opacity sm:duration-300 sm:group-hover:opacity-100">
-                          <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-4.35-4.35M10 7v6m-3-3h6m4 0a7 7 0 11-14 0 7 7 0 0114 0z" />
-                          </svg>
-                          {isEnglish ? 'Zoom' : '拡大'}
-                        </span>
-                      </button>
-                    )}
-                  </div>
-                )}
-
-                {!hasInstagramPost && additionalImageProps.length > 0 && (
-                  <div className="grid grid-cols-2 gap-3 p-3 bg-white/80 dark:bg-slate-800/80 sm:grid-cols-3">
-                    {additionalImageProps.map((image, index) => (
-                      <button
-                        key={image.base}
-                        type="button"
-                        onClick={() => openLightbox(index + 1)}
-                        className="cursor-zoom-in rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
-                        aria-label={isEnglish
-                          ? `Enlarge photograph ${index + 2}`
-                          : `写真${index + 2}を拡大表示`}
-                      >
-                        <ImageWithFallback
-                          initiallyVisible={Boolean(firstPaint) || hasOpeningSnapshot}
-                          src={image.src}
-                          srcSet={image.srcSet}
-                          sizes={image.sizes}
-                          sources={image.sources}
-                          subject={resolvePlaceholderSubject(moth?.type || routeType)}
-                          alt={isEnglish
-                            ? `${primaryName} photograph ${index + 2}`
-                            : `${moth.name}（${moth.scientificName}）の写真 ${index + 2}`}
-                          className="aspect-[4/3] w-full rounded-xl"
-                          imgClassName="transition-transform duration-500 hover:scale-105"
-                          fit="cover"
-                          fallbackSrc={null}
-                          loading="lazy"
-                          errorLabel={isEnglish ? 'No image' : '画像なし'}
-                        />
-                      </button>
-                    ))}
-                  </div>
-                )}
-                
-                {hasInstagramPost && (
-                <div className="p-4">
-                  {hasInstagramPost && (
-                    <div className="flex items-center justify-end mb-4">
-                      <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300">
-                        <InstagramIcon className="w-4 h-4 mr-2" />
-                        Instagram
-                      </span>
-                    </div>
-                  )}
-                  
-                  {hasInstagramPost && (
-                    <div className="mt-4 pt-4 border-t border-slate-200/50 dark:border-slate-700/50">
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center space-x-2">
-                          <InstagramIcon className="w-4 h-4 text-blue-500" />
-                          <span className="text-sm text-slate-500 dark:text-slate-400 font-medium">
-                            {isEnglish ? 'Instagram post' : 'Instagram投稿'}
-                          </span>
-                        </div>
-                        <a 
-                          href={moth.instagramUrl} 
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium hover:underline"
-                        >
-                          {isEnglish ? 'Open post ->' : '投稿を見る →'}
-                        </a>
-                      </div>
-                      {moth.instagramDate && (
-                        <p className="text-sm text-slate-500 dark:text-slate-400 mt-2">
-                          <span className="font-medium">{isEnglish ? 'Posted:' : '投稿日:'}</span> {moth.instagramDate}
-                        </p>
-                      )}
-                    </div>
-                  )}
-                </div>
-                )}
-              </div>
-            </div>
-          </div>
+            <InsectPhotoPanel
+              moth={moth}
+              routeType={routeType}
+              primaryName={primaryName}
+              japaneseReference={japaneseReference}
+              hasInstagramPost={hasInstagramPost}
+              mainImageProps={mainImageProps}
+              fallbackImageCandidates={fallbackImageCandidates}
+              additionalImageProps={additionalImageProps}
+              canEnlarge={lightboxImages.length > 0}
+              onEnlarge={openLightbox}
+              initiallyVisible={Boolean(firstPaint) || hasOpeningSnapshot}
+              isEnglish={isEnglish}
+            />
           )}
 
           {/* 写真ライトボックス */}
@@ -971,8 +523,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                       ? moth.hostPlants.split(/[;；、,]/).map(p => p.trim()).filter(Boolean)
                       : [])}
                 hostPlantsDetailed={plantEvidence}
-                showDetailsByDefault={false}
-                maxDisplayCount={10}
                 locale={locale}
                 plantDetails={plantDetails}
               >
@@ -1008,280 +558,13 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                 )}
               </EnhancedHostPlantDisplay>
 
-              {/* 備考・出典。重複して出さないための記録をこの画面で付けているので、上の一覧とは別に描く */}
-              <div className="px-4 pb-4">
-                {/* 食草備考表示 */}
-                {hostPlantNotes.length > 0 && (() => {
-                  const uniqueNotes = hostPlantNotes.filter(markRemarkAsDisplayed);
-                  if (uniqueNotes.length === 0) return null;
-                  
-                  return (
-                    <div className="mt-4 pt-4 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                      <div className="flex flex-wrap gap-2">
-                        <span className="text-sm text-slate-600 dark:text-slate-400 font-medium">{detailUi.noteLabel}</span>
-                        {uniqueNotes.map((note, noteIndex) => (
-                          <span key={noteIndex} className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300">
-                            {note}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  );
-                })()}
-                
-                {/* 地理的備考・生態学的特徴 - moth.remarksも考慮 */}
-                {((moth.geographicalRemarks && typeof moth.geographicalRemarks === 'string' && moth.geographicalRemarks.trim()) || 
-                  (moth.remarks && typeof moth.remarks === 'string' && moth.remarks.trim() && moth.type === 'moth')) && (() => {
-                  // 重複チェック - 生態情報（単食性等）でない場合のみチェック
-                  // moth.remarksがある場合は優先して使用
-                  const remarksContent = (moth.type === 'moth' && moth.remarks && moth.remarks.trim()) ? 
-                                        moth.remarks.trim() : 
-                                        (moth.geographicalRemarks ? moth.geographicalRemarks.trim() : '');
-                  if (!remarksContent) return false;
-                  
-                  const isEcological = remarksContent.match(/^(単食性|広食性|狭食性)$/);
-                  
-                  if (!isEcological && !markRemarkAsDisplayed(remarksContent)) {
-                    return false; // 既に表示済みの場合はスキップ
-                  }
-                  
-                  return true;
-                })() && (
-                  <div className="mt-4 pt-4 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                    <div className="flex flex-wrap gap-2">
-                      {/* 生態学的特徴（単食性、広食性など）か地域情報かを判断 */}
-                      {(() => {
-                        // moth.remarksがある場合は優先して使用
-                        const displayRemarks = (moth.type === 'moth' && moth.remarks && moth.remarks.trim()) ? 
-                                              moth.remarks.trim() : 
-                                              (moth.geographicalRemarks ? moth.geographicalRemarks.trim() : '');
-                        
-                        if (displayRemarks.match(/^(単食性|広食性|狭食性)$/)) {
-                          return (
-                            <>
-                              <span className="text-sm text-slate-600 dark:text-slate-400 font-medium">{detailUi.feedingHabitLabel}</span>
-                              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300">
-                                {translateFeedingHabit(displayRemarks)}
-                              </span>
-                            </>
-                          );
-                        } else if ((moth.name === 'ルリシジミ' || moth.japaneseName === 'ルリシジミ') && displayRemarks.includes('。')) {
-                          return (
-                            <>
-                              <span className="text-sm text-slate-600 dark:text-slate-400 font-medium">{detailUi.noteLabel}</span>
-                              <div className="flex flex-col gap-2 mt-2 w-full">
-                                {displayRemarks.split('。').filter(s => s.trim()).map((sentence, idx) => (
-                                  <div key={idx} className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
-                                    <span className="mr-2">•</span>
-                                    <span>{sentence.trim()}。</span>
-                                  </div>
-                                ))}
-                              </div>
-                            </>
-                          );
-                        } else {
-                          return (
-                            <>
-                              <span className="text-sm text-slate-600 dark:text-slate-400 font-medium">{detailUi.noteLabel}</span>
-                              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
-                                {displayRemarks}
-                              </span>
-                            </>
-                          );
-                        }
-                      })()}
-                    </div>
-                  </div>
-                )}
-
-                {/* シンプルな備考表示 - 蛾とタマムシの場合（重複を避ける） */}
-                {(() => {
-                  // geographicalRemarksと同じ内容の場合は表示しない（重複を避ける）
-                  return (moth.type === 'moth' || moth.type === 'beetle' || moth.type === 'longhornbeetle' || moth.type === 'barkbeetle') &&
-                         moth.remarks && moth.remarks.trim() && 
-                         !moth.remarks.includes('|') &&
-                         moth.remarks !== moth.geographicalRemarks;
-                })() && (
-                  <div className="mt-4 pt-4 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                    <div className="flex flex-wrap gap-2">
-                      <span className="text-sm text-slate-600 dark:text-slate-400 font-medium">{detailUi.noteLabel}</span>
-                      {(() => {
-                        // セミコロン(;)で区切られている場合は箇条書きにする
-                        if (moth.remarks.includes(';')) {
-                          const remarkItems = moth.remarks.split(';').map(item => item.trim()).filter(item => item);
-                          return (
-                            <div className="flex-1 space-y-2">
-                              {remarkItems.map((item, index) => (
-                                <div key={index} className="flex items-start space-x-2">
-                                  <span className="text-orange-600 dark:text-orange-400 mt-0.5">•</span>
-                                  <span className="text-sm text-slate-700 dark:text-slate-300">
-                                    {item}
-                                  </span>
-                                </div>
-                              ))}
-                            </div>
-                          );
-                        } else {
-                          return (
-                            <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
-                              {moth.remarks.trim()}
-                            </span>
-                          );
-                        }
-                      })()}
-                    </div>
-                  </div>
-                )}
-
-                {/* 詳細備考情報（キリガデータ統合対応） - ルリシジミや既に備考表示済みの蝶は除外 */}
-                {(moth.remarks && moth.remarks.includes('|') && !(moth.name === 'ルリシジミ' || moth.japaneseName === 'ルリシジミ')) && (
-                  <div className="mt-4 pt-4 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                    <div className="space-y-2">
-                      <span className="text-sm text-slate-600 dark:text-slate-400 font-medium">{detailUi.detailsLabel}</span>
-                      {(() => {
-                        // butterflyの場合、geographicalRemarksをremarksとして扱う
-                        const actualRemarks = moth.remarks || (moth.type === 'butterfly' && moth.geographicalRemarks ? moth.geographicalRemarks : '');
-                        
-                        if (!actualRemarks) return null;
-                        
-                        return actualRemarks.split(' | ').map((remark, remarkIndex) => {
-                        // 成虫発生時期を含む備考は除外
-                        const { notes: filteredRemark } = extractEmergenceTime(remark);
-                        if (!filteredRemark.trim()) return null;
-                        // 食草備考の場合 - 本来の食草情報として扱う
-                        if (remark.startsWith('食草: ')) {
-                          const content = remark.substring(3);
-                          // 食草データが空の場合、備考の食草情報を主要食草として表示
-                          // （hostPlantsが未定義/文字列のデータでもクラッシュしないよう配列判定を挟む）
-                          if (!Array.isArray(moth.hostPlants) || moth.hostPlants.length === 0) {
-                            const foodPlants = content.split(/[、，,;；]/).map(p => p.trim()).filter(p => p.length > 0);
-                            return (
-                              <div key={remarkIndex} className="p-3 bg-emerald-50 dark:bg-emerald-900/20 rounded-lg border border-emerald-200 dark:border-emerald-700/50">
-                                <div className="flex items-start space-x-2">
-                                  <svg className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                                  </svg>
-                                  <div>
-                                    <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300 mb-1">{detailUi.literatureHostPlantLabel}</p>
-                                    <div className="flex flex-wrap gap-1">
-                                      {foodPlants.map((plant, plantIndex) => {
-                                        const linkTarget = resolveLinkablePlantName(plant);
-                                        return linkTarget ? (
-                                          <Link
-                                            key={plantIndex}
-                                            to={buildPlantPath(linkTarget, locale)}
-                                            state={makeDetailLinkState(location)}
-                                            className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-emerald-100 text-emerald-800 underline-offset-2 hover:underline hover:bg-emerald-200 dark:bg-emerald-900/50 dark:text-emerald-300 dark:hover:bg-emerald-900/70"
-                                          >
-                                            {plant}
-                                          </Link>
-                                        ) : (
-                                          <span key={plantIndex} className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300">
-                                            {plant}
-                                          </span>
-                                        );
-                                      })}
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            );
-                          }
-                          return (
-                            <div key={remarkIndex} className="flex items-start space-x-2">
-                              <svg className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                              </svg>
-                              <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">{content}</p>
-                            </div>
-                          );
-                        }
-                        // 発生時期の場合
-                        else if (remark.startsWith('発生時期: ')) {
-                          const content = remark.substring(5);
-                          return (
-                            <div key={remarkIndex} className="flex items-start space-x-2">
-                              <svg className="w-4 h-4 text-orange-600 dark:text-orange-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                              </svg>
-                              <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">{content}</p>
-                            </div>
-                          );
-                        }
-                        // 旧備考の場合
-                        else if (remark.startsWith('旧備考: ')) {
-                          const content = remark.substring(4);
-                          return (
-                            <div key={remarkIndex} className="flex items-start space-x-2">
-                              <svg className="w-4 h-4 text-slate-500 dark:text-slate-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                              </svg>
-                              {/* 和文にイタリックは適用しない(斜体の合成で読みにくくなる) */}
-                              <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">{content}</p>
-                            </div>
-                          );
-                        }
-                        // その他の備考
-                        else {
-                          // ルリシジミの場合、文章を箇条書きにする
-                          if ((moth.name === 'ルリシジミ' || moth.japaneseName === 'ルリシジミ') && remark.includes('。')) {
-                            const sentences = remark.split('。').filter(s => s.trim());
-                            return (
-                              <div key={remarkIndex} className="space-y-2">
-                                <div className="flex items-start space-x-2">
-                                  <svg className="w-4 h-4 text-blue-600 dark:text-blue-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                  </svg>
-                                  <div className="space-y-1">
-                                    {sentences.map((sentence, idx) => (
-                                      <div key={idx} className="flex items-start">
-                                        <span className="text-blue-500 dark:text-blue-400 mr-2">•</span>
-                                        <p className="text-sm text-slate-700 dark:text-slate-300">{sentence.trim()}。</p>
-                                      </div>
-                                    ))}
-                                  </div>
-                                </div>
-                              </div>
-                            );
-                          }
-                          // 通常の備考
-                          return (
-                            <div key={remarkIndex} className="flex items-start space-x-2">
-                              <svg className="w-4 h-4 text-blue-600 dark:text-blue-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                              </svg>
-                              <p className="text-sm text-slate-700 dark:text-slate-300">{remark}</p>
-                            </div>
-                          );
-                        }
-                      });
-                      })()}
-                    </div>
-                  </div>
-                )}
-
-                {/* 成虫発生時期を除去した備考情報 */}
-                {remainingNote && markRemarkAsDisplayed(remainingNote) && (
-                  <div className="mt-4 pt-4 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                    <div className="flex items-start space-x-2">
-                      <svg className="w-4 h-4 text-slate-500 dark:text-slate-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                      </svg>
-                      <div className="text-sm text-slate-600 dark:text-slate-300">
-                        <span className="font-medium">{detailUi.noteLabel}</span>{' '}
-                        {remainingNote}
-                      </div>
-                    </div>
-                  </div>
-                )}
-
-                {/* 出典情報（サイト共通の控えめ表記） */}
-                {moth.source && (
-                  <div className="mt-4 pt-4 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                    <SourceCitation sources={moth.source} isEnglish={isEnglish} collapsible />
-                  </div>
-                )}
-              </div>
+              <InsectHostRemarks
+                moth={moth}
+                fallbackHostPlants={fallbackHostPlants}
+                hostPlants={hostPlants}
+                plantDetails={plantDetails}
+                locale={locale}
+              />
             </div>
 
             {showSeason && (
@@ -1294,7 +577,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                       </svg>
                     </div>
                     <h2 className="text-xl font-bold text-orange-600 dark:text-orange-400">
-                      {detailUi.adultSeasonLabel}
+                      {isEnglish ? 'Adult season' : '発生時期'}
                     </h2>
                   </div>
                 </div>
@@ -1320,7 +603,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                       </svg>
                     </div>
                     <h2 className="text-xl font-bold text-orange-600 dark:text-orange-400">
-                      {detailUi.ecologyLabel}
+                      {isEnglish ? 'Ecology' : '生態情報'}
                     </h2>
                   </div>
                 </div>
@@ -1376,96 +659,15 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
         {/* 前後の種へのナビゲーション */}
         <DetailNavigation allItems={sortedInsects} currentId={moth.id} type="insect" locale={locale} />
 
-        <div id="share" className="mt-8">
-          <div className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
-            <div className="p-4 bg-gradient-to-r from-slate-100/70 to-slate-50/70 dark:from-slate-700/40 dark:to-slate-800/40 border-b border-slate-200/40 dark:border-slate-600/40">
-              <h2 className="text-sm font-semibold text-slate-700 dark:text-slate-200 flex items-center gap-2">
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
-                </svg>
-                {isEnglish ? 'Share this page' : 'このページを共有'}
-              </h2>
-            </div>
-            <div className="p-4 flex flex-wrap gap-3">
-              {/* OS標準の共有シート。使えるスマホではこれだけを出し、使えないときや開けないときは下の3つを出す */}
-              <NativeShareButton url={shareUrl} title={shareTitle} text={shareText} isEnglish={isEnglish}>
-                {/* X (Twitter) シェアボタン */}
-                <a
-                  href={shareXUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-black text-white hover:bg-gray-800 transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
-                  aria-label={isEnglish ? `Share ${primaryName} on X` : `${moth.name}をXで共有`}
-                >
-                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                  </svg>
-                  {isEnglish ? 'Share on X' : 'Xで共有'}
-                </a>
-
-                {/* LINE シェアボタン */}
-                <a
-                  href={shareLineUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#06C755] text-[#002d14] hover:bg-[#05b04c] transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm"
-                  aria-label={isEnglish ? `Share ${primaryName} on LINE` : `${moth.name}をLINEで共有`}
-                >
-                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" />
-                  </svg>
-                  {isEnglish ? 'Share on LINE' : 'LINEで共有'}
-                </a>
-
-                {/* リンクコピーボタン */}
-                <button
-                  type="button"
-                  onClick={handleCopyShareLink}
-                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-white transition-all duration-200 hover:scale-105 hover:shadow-lg font-medium text-sm ${
-                    copyFeedback === 'success'
-                      ? 'bg-emerald-600 hover:bg-emerald-500'
-                      : copyFeedback === 'error'
-                        ? 'bg-rose-600 hover:bg-rose-500'
-                        : 'bg-slate-600 hover:bg-slate-500'
-                  }`}
-                  aria-label={
-                    copyFeedback === 'success'
-                      ? isEnglish
-                        ? 'Link copied'
-                        : 'リンクをコピーしました'
-                      : isEnglish
-                        ? 'Copy link to clipboard'
-                        : 'リンクをクリップボードにコピー'
-                  }
-                >
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
-                  </svg>
-                  {copyFeedback === 'success'
-                    ? isEnglish
-                      ? 'Copied!'
-                      : 'コピーしました！'
-                    : copyFeedback === 'error'
-                      ? isEnglish
-                        ? 'Copy failed'
-                        : 'コピー失敗'
-                      : isEnglish
-                        ? 'Copy link'
-                        : 'リンクをコピー'}
-                </button>
-                {/* コピー結果をスクリーンリーダーにも通知する（ボタン文言の変化だけでは読まれない） */}
-                <span role="status" aria-live="polite" className="sr-only">
-                  {copyFeedback === 'success'
-                    ? (isEnglish ? 'Link copied to clipboard' : 'リンクをコピーしました')
-                    : copyFeedback === 'error'
-                      ? (isEnglish ? 'Failed to copy the link' : 'リンクのコピーに失敗しました')
-                      : ''}
-                </span>
-              </NativeShareButton>
-            </div>
-          <ReportIssueLinks isEnglish={isEnglish} className="border-t border-slate-200/70 px-4 py-2 dark:border-slate-700/60" />
-          </div>
-        </div>
+        <DetailShareSection
+          shareUrl={shareUrl}
+          title={shareTitle}
+          text={shareText}
+          name={isEnglish ? primaryName : moth.name}
+          isEnglish={isEnglish}
+          copyFeedback={copyFeedback}
+          onCopy={copyShareLink}
+        />
 
         {quizFocusHref && (
           <Link

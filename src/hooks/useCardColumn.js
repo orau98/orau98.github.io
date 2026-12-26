@@ -1,10 +1,11 @@
 import { useCallback, useState } from 'react';
 
-const UNKNOWN = { width: 0, isWide: false };
+/** まだ幅を測っていないとき（ビルド時の描画や、一覧の外で使うカード）の値 */
+export const UNMEASURED_COLUMN = { width: 0, isWide: false };
 
 const measureColumn = (grid) => {
   const card = grid.firstElementChild;
-  if (!card || !card.offsetWidth) return UNKNOWN;
+  if (!card || !card.offsetWidth) return UNMEASURED_COLUMN;
   const rem = parseFloat(window.getComputedStyle(document.documentElement).fontSize) || 16;
   return { width: card.offsetWidth / rem, isWide: window.matchMedia('(min-width: 640px)').matches };
 };
@@ -14,7 +15,7 @@ const measureColumn = (grid) => {
  * 返した ref を一覧の grid に付ける。描画の前に測るため、名前の数があとから変わって見えることはない。
  */
 export default function useCardColumn() {
-  const [column, setColumn] = useState(UNKNOWN);
+  const [column, setColumn] = useState(UNMEASURED_COLUMN);
   const gridRef = useCallback((grid) => {
     if (!grid) return undefined;
     const update = () => {

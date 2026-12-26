@@ -1,3 +1,8 @@
+// 一覧の「フィルター解除」で外す条件。条件を増やすときはここに足す
+// （noindex の判定・フィルター解除・すべてリセット・トップの先読みの判定が使う）
+export const INSECT_FILTER_QUERY_KEYS = Object.freeze(['ihost', 'ifamily', 'igenus', 'imonth', 'iseason', 'iphoto']);
+export const PLANT_FILTER_QUERY_KEYS = Object.freeze(['pfamily', 'porder', 'pvisit', 'phost', 'pphoto']);
+
 // 検索・絞り込み・ページングされた一覧を表すURLパラメータ。
 // SEOのnoindex判定と、トップ向け発見導線の表示条件で共用する。
 // tab / iview / pview / sort / per-page は表示方法だけを変えるため含めない。
@@ -9,19 +14,10 @@ export const EXPLORER_RESULT_QUERY_KEYS = Object.freeze([
   'page',
   'redirect',
   'ipage',
-  'ihost',
-  'ifamily',
-  'igenus',
   'igroup',
-  'imonth',
-  'iseason',
-  'iphoto',
+  ...INSECT_FILTER_QUERY_KEYS,
   'ppage',
-  'pfamily',
-  'porder',
-  'pvisit',
-  'phost',
-  'pphoto',
+  ...PLANT_FILTER_QUERY_KEYS,
 ]);
 
 export const hasExplorerResultQuery = (query = '') => {

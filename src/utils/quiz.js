@@ -13,6 +13,17 @@ export const QUIZ_MODES = Object.freeze({
 
 export const DEFAULT_QUIZ_MODE = QUIZ_MODES.INSECT_TO_PLANT;
 
+// 写真の見せ方。写真識別は写真を大きく出し、答え合わせで昆虫と植物の写真を並べる（出題は同じ）
+export const QUIZ_STYLES = Object.freeze({
+  GUIDED: 'guided',
+  PHOTO: 'photo',
+});
+
+export const normalizeQuizStyle = (style) =>
+  style === QUIZ_STYLES.PHOTO || style === QUIZ_STYLES.GUIDED
+    ? style
+    : QUIZ_STYLES.GUIDED;
+
 // 難しさ。初級は身近な種（写真のある昆虫と、多くの昆虫に使われるよく知られた植物）だけを出し、
 // 誤答の選択肢は正解と別の科から選ぶ。標準も、4択すべてが同じ科になって
 // 詳しい人でも区別しにくい出題にならないよう、正解と同じ科の誤答は1つまでにする
@@ -62,6 +73,8 @@ const isUnknownPlantName = (plant) => {
 
 const isTruthyFlag = (value) => value === true || String(value).toLowerCase() === 'true';
 
+// 食草か訪花かの判定。カードや詳細が使う flowerVisitPlants.js の getPlantRecordRole とは別の規則で、
+// 植物でない対象や枯れ葉の記録も食草に残る。直すときは両方を確かめる
 const isFlowerVisitLikeRecord = (record = {}) => {
   if (isTruthyFlag(record.isFlowerVisit)) return true;
   const lifeStage = normalizeString(record.lifeStage);

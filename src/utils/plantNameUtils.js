@@ -109,9 +109,3 @@ export const extractFamilyFromPlantName = (plantName) => {
 
   return null;
 };
-
-export default {
-  normalizePlantKey,
-  normalizePlantName,
-  extractFamilyFromPlantName,
-};

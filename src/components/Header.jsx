@@ -26,7 +26,9 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
   };
   
   // Get current moth or plant data for classification display
-  const repairLatinBinomial = (s) => {
+  // 空白の抜けた学名を2語に分ける。植物ページ本文の repairLatinBinomial（utils/plantRouteName）と違い、
+  // 属名の語尾は見ずに最後の3文字だけを種小名とみなす
+  const splitGluedBinomial = (s) => {
     if (!s || typeof s !== 'string') return s;
     const t = s.trim();
     // Only attempt when it looks like Latin and no Japanese
@@ -55,10 +57,10 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
       // decodeURIComponentは不正な%エンコードでthrowする。Headerはエラーバウンダリの
       // 外にあり、ここで例外が出るとアプリ全体が白画面になるため必ずガード付きで復号する
       const plantName = decodeSlug(slug);
-      const displayName = repairLatinBinomial(plantName);
+      const displayName = splitGluedBinomial(plantName);
       const plantDetail = plantDetails[plantName];
       if (plantDetail) {
-        const scientificPlantName = repairLatinBinomial(plantDetail.scientificName || '');
+        const scientificPlantName = splitGluedBinomial(plantDetail.scientificName || '');
         return {
           type: 'plant',
           name: isEnglish ? (scientificPlantName || displayName) : displayName,

@@ -6,18 +6,18 @@ import { isEnglishLocale } from '../utils/locale';
 
 // 月名と色のマッピング - 薄い色で統一
 const MONTHS = [
-  { name: '1月', short: 'Jan', number: 1, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'winter' },
-  { name: '2月', short: 'Feb', number: 2, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'winter' },
-  { name: '3月', short: 'Mar', number: 3, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'spring' },
-  { name: '4月', short: 'Apr', number: 4, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'spring' },
-  { name: '5月', short: 'May', number: 5, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'spring' },
-  { name: '6月', short: 'Jun', number: 6, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'summer' },
-  { name: '7月', short: 'Jul', number: 7, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'summer' },
-  { name: '8月', short: 'Aug', number: 8, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'summer' },
-  { name: '9月', short: 'Sep', number: 9, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'autumn' },
-  { name: '10月', short: 'Oct', number: 10, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'autumn' },
-  { name: '11月', short: 'Nov', number: 11, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'autumn' },
-  { name: '12月', short: 'Dec', number: 12, color: 'bg-orange-300', lightColor: 'bg-orange-100', textColor: 'text-orange-700', season: 'winter' }
+  { name: '1月', short: 'Jan', number: 1, color: 'bg-orange-300' },
+  { name: '2月', short: 'Feb', number: 2, color: 'bg-orange-300' },
+  { name: '3月', short: 'Mar', number: 3, color: 'bg-orange-300' },
+  { name: '4月', short: 'Apr', number: 4, color: 'bg-orange-300' },
+  { name: '5月', short: 'May', number: 5, color: 'bg-orange-300' },
+  { name: '6月', short: 'Jun', number: 6, color: 'bg-orange-300' },
+  { name: '7月', short: 'Jul', number: 7, color: 'bg-orange-300' },
+  { name: '8月', short: 'Aug', number: 8, color: 'bg-orange-300' },
+  { name: '9月', short: 'Sep', number: 9, color: 'bg-orange-300' },
+  { name: '10月', short: 'Oct', number: 10, color: 'bg-orange-300' },
+  { name: '11月', short: 'Nov', number: 11, color: 'bg-orange-300' },
+  { name: '12月', short: 'Dec', number: 12, color: 'bg-orange-300' }
 ];
 
 // Date parsing is shared with list cards and independently tested.
@@ -28,19 +28,28 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
     if (!isEnglish) return periodNum === 1 ? '上旬' : periodNum === 2 ? '中旬' : '下旬';
     return periodNum === 1 ? 'early' : periodNum === 2 ? 'mid' : 'late';
   };
-  const getMonthLabel = (month, mode = 'full') => {
-    if (!month) return '';
-    if (!isEnglish) {
-      if (mode === 'header') return `${month.number}月`;
-      return month.name;
-    }
-    return mode === 'header' ? month.short : month.short;
-  };
+  const getMonthLabel = (month) => (isEnglish ? month.short : month.name);
   const emergenceData = useMemo(
     () => parseInsectDetailSeason(seasonRecords?.map(({ content }) => content) ?? [emergenceTime || '']),
     [emergenceTime, seasonRecords]
   );
   const { months: activeMonths, periods: activePeriods, fuzzyMonths, fuzzyPeriods } = emergenceData;
+  // 旬セル1つ分の色・区切り線・説明文。一覧カードと詳細ページの帯で同じ判定を使う
+  const getPeriodCell = (month, periodNum) => {
+    const periodValue = month.number + periodNum * 0.1;
+    const isActive = activePeriods.some(p => Math.abs(p - periodValue) < 0.05);
+    const isFuzzy = !isActive && fuzzyPeriods.some(p => Math.abs(p - periodValue) < 0.05);
+    const periodName = getPeriodLabel(periodNum);
+    return {
+      stateClass: isActive
+        ? month.color
+        : isFuzzy
+          ? 'bg-gradient-to-b from-orange-200/80 to-orange-50/15 ring-1 ring-inset ring-orange-200/70 dark:from-orange-300/60 dark:to-orange-200/15 dark:ring-orange-300/60'
+          : 'bg-transparent',
+      dividerClass: periodNum < 3 ? 'border-r border-white/30 dark:border-slate-600/50' : '',
+      title: `${getMonthLabel(month)} ${periodName}${isActive ? (isEnglish ? ' (adult season)' : ' (発生期)') : isFuzzy ? (isEnglish ? ' (broad seasonal note)' : ' (月幅のある記述)') : ''}`,
+    };
+  };
   const displayText = seasonRecords?.[0]?.content || emergenceTime || '';
   if (compact && !activePeriods.length && !fuzzyPeriods.length) return null;
   if ((!displayText || displayText === '不明') && activeMonths.length === 0 && fuzzyMonths.length === 0) {
@@ -92,23 +101,18 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
             {MONTHS.map((month) => (
               <div key={month.number} className="flex-1 flex">
                 {[1, 2, 3].map((periodNum) => {
-                  const periodValue = month.number + periodNum * 0.1;
-                  const isActive = activePeriods.some(p => Math.abs(p - periodValue) < 0.05);
-                  const isFuzzy = !isActive && fuzzyPeriods.some(p => Math.abs(p - periodValue) < 0.05);
-                  const periodName = getPeriodLabel(periodNum);
-                  
-                  const dividerClass = periodNum < 3 ? 'border-r border-white/30 dark:border-slate-600/50' : '';
-                  
+                  const { stateClass, dividerClass, title } = getPeriodCell(month, periodNum);
+
                   return (
                     <div
                       key={periodNum}
                       className={`
                         flex-1 
-                        ${isActive ? month.color : isFuzzy ? 'bg-gradient-to-b from-orange-200/80 to-orange-50/15 ring-1 ring-inset ring-orange-200/70 dark:from-orange-300/60 dark:to-orange-200/15 dark:ring-orange-300/60' : 'bg-transparent'}
+                        ${stateClass}
                         transition-all duration-200
                         ${dividerClass}
                       `}
-                      title={`${getMonthLabel(month)} ${periodName}${isActive ? (isEnglish ? ' (adult season)' : ' (発生期)') : isFuzzy ? (isEnglish ? ' (broad seasonal note)' : ' (月幅のある記述)') : ''}`}
+                      title={title}
                     >
                     </div>
                   );
@@ -121,7 +125,7 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
           <div className={`grid grid-cols-12 px-px ${dense ? 'mt-0.5' : 'mt-1.5'}`}>
             {[1, 3, 6, 9, 12].map(monthNum => (
               <span key={monthNum} style={{ gridColumnStart: monthNum }} className={`justify-self-center whitespace-nowrap ${dense ? 'text-[10px] leading-3' : 'text-xs'} text-slate-500 dark:text-slate-400 font-medium`}>
-                {getMonthLabel(MONTHS[monthNum - 1], 'header')}
+                {getMonthLabel(MONTHS[monthNum - 1])}
               </span>
             ))}
           </div>
@@ -154,22 +158,18 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
               className={`flex flex-1 ${monthIndex > 0 ? 'border-l border-white/60 dark:border-slate-500/60' : ''}`}
             >
               {[1, 2, 3].map((periodNum) => {
-                const periodValue = month.number + periodNum * 0.1;
-                const isActive = activePeriods.some(p => Math.abs(p - periodValue) < 0.05);
-                const isFuzzy = !isActive && fuzzyPeriods.some(p => Math.abs(p - periodValue) < 0.05);
-                const periodName = getPeriodLabel(periodNum);
-                const dividerClass = periodNum < 3 ? 'border-r border-white/30 dark:border-slate-600/50' : '';
+                const { stateClass, dividerClass, title } = getPeriodCell(month, periodNum);
 
                 return (
                   <div
                     key={periodNum}
                     className={`
                       flex-1
-                      ${isActive ? month.color : isFuzzy ? 'bg-gradient-to-b from-orange-200/80 to-orange-50/15 ring-1 ring-inset ring-orange-200/70 dark:from-orange-300/60 dark:to-orange-200/15 dark:ring-orange-300/60' : 'bg-transparent'}
+                      ${stateClass}
                       transition-all duration-200
                       ${dividerClass}
                     `}
-                    title={`${getMonthLabel(month)} ${periodName}${isActive ? (isEnglish ? ' (adult season)' : ' (発生期)') : isFuzzy ? (isEnglish ? ' (broad seasonal note)' : ' (月幅のある記述)') : ''}`}
+                    title={title}
                   />
                 );
               })}
@@ -181,7 +181,7 @@ const EmergenceTimeDisplay = ({ emergenceTime, source, compact = false, dense = 
         <div className="mt-1.5 grid grid-cols-12 px-0.5 text-center">
           {MONTHS.map((month) => (
             <span key={month.number} className="text-xs font-medium text-slate-500 dark:text-slate-400">
-              <span className="hidden sm:inline">{getMonthLabel(month, 'header')}</span>
+              <span className="hidden sm:inline">{getMonthLabel(month)}</span>
               <span className="sm:hidden">{month.number}</span>
             </span>
           ))}

@@ -10,6 +10,9 @@ const heroSource = fs.readFileSync(
   new URL('../src/components/ExplorerHero.jsx', import.meta.url),
   'utf8',
 );
+const siteInfoSources = ['SiteInfoSection', 'InstagramPanel'].map((name) => (
+  fs.readFileSync(new URL(`../src/components/${name}.jsx`, import.meta.url), 'utf8')
+));
 
 test('homepage keeps the search hero directly adjacent to the results tabs', () => {
   const heroStart = explorerSource.indexOf('<ExplorerHero');
@@ -36,10 +39,12 @@ test('homepage keeps the search hero directly adjacent to the results tabs', () 
 });
 
 test('homepage does not reintroduce the removed static discovery block', () => {
-  assert.doesNotMatch(
-    explorerSource,
-    /DiscoveryLinks|shouldShowDiscoveryLinks|data-home-discovery-links|目的から探す|Browse by topic/,
-  );
+  for (const source of [explorerSource, ...siteInfoSources]) {
+    assert.doesNotMatch(
+      source,
+      /DiscoveryLinks|shouldShowDiscoveryLinks|data-home-discovery-links|目的から探す|Browse by topic/,
+    );
+  }
 });
 
 test('insect/plant tabs live in the search hero next to the search box', () => {

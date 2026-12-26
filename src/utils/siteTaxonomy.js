@@ -213,36 +213,6 @@ export const getLocalizedInsectRouteBase = (
   locale = DEFAULT_LOCALE,
 ) => localizePath(getInsectRouteBase(type, fallbackType), locale);
 
-export const buildInsectMetaPagePath = (
-  type,
-  id,
-  fallbackType = 'moth',
-  locale = DEFAULT_LOCALE,
-) => {
-  if (!id) return '/';
-  const { routeSegment } = getInsectSectionConfig(type, fallbackType);
-  return localizePath(
-    `/meta/${routeSegment}/${encodeURIComponent(id)}.html`,
-    locale,
-  );
-};
-
-export const buildPlantMetaPagePath = (
-  plantName,
-  locale = DEFAULT_LOCALE,
-) => {
-  if (!plantName) return '/';
-  const safePlantName = String(plantName)
-    .replace(/[/\\?%*:|"<>]/g, '-')
-    .trim();
-  return localizePath(
-    `/meta/${PLANT_SECTION_CONFIG.routeSegment}/${encodeURIComponent(
-      safePlantName,
-    )}.html`,
-    locale,
-  );
-};
-
 export { FORMER_PLANT_ROUTES, getFormerPlantMetaPaths, getFormerPlantTarget } from './formerPlantRoutes.js';
 
 export const buildPlantPath = (plantName, locale = DEFAULT_LOCALE) => {

@@ -38,7 +38,7 @@ const unpairedPdfPageReferences = (pdfPages = '', printedPages = '') => {
   });
 };
 
-// 出典 + ページを 1 文字列に整形（HostPlantDetail の SourceCitation で使用）
+// 出典 + ページを 1 文字列に整形（PlantProfileSections の SourceCitation で使用）
 export const buildSourceLabel = (profile = {}) => {
   const source = normalizeSourceText(profile.source);
   const printedPage = normalizeSourceText(profile.printedPage);

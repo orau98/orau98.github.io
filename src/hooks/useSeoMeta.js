@@ -1,34 +1,36 @@
 import { useEffect, useMemo, useRef } from 'react';
-
-// Small helpers
-const ensureMeta = (selector, attrs) => {
-  let el = document.querySelector(selector);
-  if (!el) {
-    el = document.createElement('meta');
-    Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
-    document.head.appendChild(el);
-  }
-  return el;
-};
-
-const setMetaContent = (selector, content) => {
-  const el = document.querySelector(selector);
-  if (el) el.setAttribute('content', content);
-};
-
 import { absUrl } from '../utils/origin';
 import { isPrerenderedHeadFor, releasePrerenderedHead } from '../utils/prerenderedHead';
+
+// 同じタグがあれば内容を書き換え、なければ head の末尾に足す（足した順が head 内の並びになる）
+const upsertMeta = (attribute, key, content) => {
+  let el = document.querySelector(`meta[${attribute}="${key}"]`);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attribute, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+};
+
+const upsertJsonLd = (id, data) => {
+  let script = document.querySelector('#' + id);
+  if (!script) {
+    script = document.createElement('script');
+    script.id = id;
+    script.type = 'application/ld+json';
+    document.head.appendChild(script);
+  }
+  script.textContent = JSON.stringify(data);
+};
 
 export default function useSeoMeta(rawOptions) {
   const options = rawOptions ?? {};
   const {
-    enabled = true,
     title,
     description,
     ogType = 'website',
     url,
-    imageUrl,
-    imageAlt,
     siteName = '昆虫植物図鑑',
     locale = 'ja_JP',
     htmlLang,
@@ -36,8 +38,6 @@ export default function useSeoMeta(rawOptions) {
     breadcrumbItems, // [{name, url}] order is important
     resetCanonicalTo = absUrl('/'),
   } = options;
-
-  const isActive = enabled !== false;
 
   const insertedScriptIdsRef = useRef([]);
   const previousHtmlLangRef = useRef(null);
@@ -64,9 +64,6 @@ export default function useSeoMeta(rawOptions) {
   );
 
   useEffect(() => {
-    if (!isActive) {
-      return undefined;
-    }
     // ビルド時に作った静的な head がこのページ向けなら書き換えない（Google は JavaScript
     // 実行後の head を使うため、上書きすると検索向けの内容が別物・二重になる）
     if (isPrerenderedHeadFor(url)) {
@@ -95,36 +92,17 @@ export default function useSeoMeta(rawOptions) {
     if (description) descMeta.content = description;
 
     // OG/Twitter
-    ensureMeta('meta[property="og:title"]', { property: 'og:title' });
-    setMetaContent('meta[property="og:title"]', title || '');
-    ensureMeta('meta[property="og:description"]', { property: 'og:description' });
-    setMetaContent('meta[property="og:description"]', description || '');
-    ensureMeta('meta[property="og:type"]', { property: 'og:type' });
-    setMetaContent('meta[property="og:type"]', ogType);
-    ensureMeta('meta[property="og:site_name"]', { property: 'og:site_name' });
-    setMetaContent('meta[property="og:site_name"]', siteName || '');
-    ensureMeta('meta[property="og:locale"]', { property: 'og:locale' });
-    setMetaContent('meta[property="og:locale"]', locale || '');
+    upsertMeta('property', 'og:title', title || '');
+    upsertMeta('property', 'og:description', description || '');
+    upsertMeta('property', 'og:type', ogType);
+    upsertMeta('property', 'og:site_name', siteName || '');
+    upsertMeta('property', 'og:locale', locale || '');
     if (url) {
-      ensureMeta('meta[property="og:url"]', { property: 'og:url' });
-      setMetaContent('meta[property="og:url"]', url);
+      upsertMeta('property', 'og:url', url);
     }
-    ensureMeta('meta[name="twitter:card"]', { name: 'twitter:card' });
-    setMetaContent('meta[name="twitter:card"]', imageUrl ? 'summary_large_image' : 'summary');
-    ensureMeta('meta[name="twitter:title"]', { name: 'twitter:title' });
-    setMetaContent('meta[name="twitter:title"]', title || '');
-    ensureMeta('meta[name="twitter:description"]', { name: 'twitter:description' });
-    setMetaContent('meta[name="twitter:description"]', description || '');
-    if (imageUrl) {
-      ensureMeta('meta[property="og:image"]', { property: 'og:image' });
-      setMetaContent('meta[property="og:image"]', imageUrl);
-      ensureMeta('meta[property="og:image:alt"]', { property: 'og:image:alt' });
-      setMetaContent('meta[property="og:image:alt"]', imageAlt || title || '');
-      ensureMeta('meta[name="twitter:image"]', { name: 'twitter:image' });
-      setMetaContent('meta[name="twitter:image"]', imageUrl);
-      ensureMeta('meta[name="twitter:image:alt"]', { name: 'twitter:image:alt' });
-      setMetaContent('meta[name="twitter:image:alt"]', imageAlt || title || '');
-    }
+    upsertMeta('name', 'twitter:card', 'summary');
+    upsertMeta('name', 'twitter:title', title || '');
+    upsertMeta('name', 'twitter:description', description || '');
 
     // canonical
     if (url) {
@@ -155,13 +133,6 @@ export default function useSeoMeta(rawOptions) {
     // Minimal WebPage structured data fallback for better eligibility
     try {
       const id = 'webpage-structured-data';
-      let s = document.querySelector('#' + id);
-      if (!s) {
-        s = document.createElement('script');
-        s.id = id;
-        s.type = 'application/ld+json';
-        document.head.appendChild(s);
-      }
       const pageUrl = url || (typeof window !== 'undefined' ? window.location.href : undefined) || '';
       const schemaLanguage = locale ? String(locale).replace('_', '-') : 'ja-JP';
       const pageLastModified = (() => {
@@ -173,7 +144,7 @@ export default function useSeoMeta(rawOptions) {
           return undefined;
         }
       })();
-      s.textContent = JSON.stringify({
+      upsertJsonLd(id, {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         url: pageUrl,
@@ -188,14 +159,7 @@ export default function useSeoMeta(rawOptions) {
     // breadcrumb JSON-LD
     if (Array.isArray(breadcrumbItems) && breadcrumbItems.length > 0) {
       const id = 'breadcrumb-structured-data';
-      let s = document.querySelector('#' + id);
-      if (!s) {
-        s = document.createElement('script');
-        s.id = id;
-        s.type = 'application/ld+json';
-        document.head.appendChild(s);
-      }
-      s.textContent = JSON.stringify({
+      upsertJsonLd(id, {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: breadcrumbItems.map((it, idx) => ({
@@ -243,9 +207,6 @@ export default function useSeoMeta(rawOptions) {
     breadcrumbSignature,
     description,
     htmlLang,
-    imageAlt,
-    imageUrl,
-    isActive,
     locale,
     ogType,
     resetCanonicalTo,
@@ -256,19 +217,13 @@ export default function useSeoMeta(rawOptions) {
 
   // Expose helper to set/update OG/Twitter image later (e.g., after <img> loads)
   const setOgTwitterImage = (imgUrl, alt) => {
-    if (!isActive) return;
     if (!imgUrl) return;
     if (isPrerenderedHeadFor(url)) return;
-    ensureMeta('meta[property="og:image"]', { property: 'og:image' });
-    setMetaContent('meta[property="og:image"]', imgUrl);
-    ensureMeta('meta[property="og:image:alt"]', { property: 'og:image:alt' });
-    setMetaContent('meta[property="og:image:alt"]', alt || '');
-    ensureMeta('meta[name="twitter:card"]', { name: 'twitter:card' });
-    setMetaContent('meta[name="twitter:card"]', 'summary_large_image');
-    ensureMeta('meta[name="twitter:image"]', { name: 'twitter:image' });
-    setMetaContent('meta[name="twitter:image"]', imgUrl);
-    ensureMeta('meta[name="twitter:image:alt"]', { name: 'twitter:image:alt' });
-    setMetaContent('meta[name="twitter:image:alt"]', alt || '');
+    upsertMeta('property', 'og:image', imgUrl);
+    upsertMeta('property', 'og:image:alt', alt || '');
+    upsertMeta('name', 'twitter:card', 'summary_large_image');
+    upsertMeta('name', 'twitter:image', imgUrl);
+    upsertMeta('name', 'twitter:image:alt', alt || '');
   };
 
   return { setOgTwitterImage };

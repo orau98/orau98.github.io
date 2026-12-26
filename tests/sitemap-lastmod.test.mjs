@@ -8,6 +8,7 @@ import {
   INITIAL_SITEMAP_LASTMOD,
   buildSitemapLastmodManifest,
   computePageContentHash,
+  createSitemapLastmodTracker,
   loadPreviousSitemapLastmodManifest,
   parseSitemapLastmodManifest,
   resolveSitemapLastmod,
@@ -61,6 +62,32 @@ test('前回の記録が無いときは全ページを今日にせず、初回�
     resolveSitemapLastmod({ manifest: null, key: '/moth/a/', hash: 'x', today: '2026-10-02' }),
     INITIAL_SITEMAP_LASTMOD,
   );
+});
+
+test('1回の生成では、同じ URL の日付を最初に決めたまま変えず、件数も1度だけ数える', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sitemap-lastmod-'));
+  const file = path.join(dir, 'page.html');
+  const url = (name) => `https://orau98.github.io/moth/${encodeURIComponent(name)}/`;
+  const hash = computePageContentHash(page());
+  try {
+    fs.writeFileSync(file, page());
+    const manifest = { version: 1, entries: { '/moth/同じ/': [hash, '2026-09-20'], '/moth/変更/': ['old', '2026-09-20'] } };
+    const { lastmodFor, entries, stats } = createSitemapLastmodTracker({ manifest, today: '2026-10-02' });
+    assert.equal(lastmodFor(url('同じ'), file), '2026-09-20');
+    assert.equal(lastmodFor(url('変更'), file), '2026-10-02');
+    assert.equal(lastmodFor(url('読めない'), path.join(dir, 'missing.html')), '2026-10-02');
+    fs.writeFileSync(file, page({ main: '<p>途中で変わった本文</p>' }));
+    assert.equal(lastmodFor(url('同じ'), file), '2026-09-20');
+    assert.deepEqual(stats, { kept: 1, updated: 2, initial: 0 });
+    assert.deepEqual(entries.get('/moth/同じ/'), [hash, '2026-09-20']);
+    assert.deepEqual([...entries.keys()], ['/moth/同じ/', '/moth/変更/', '/moth/読めない/']);
+
+    const first = createSitemapLastmodTracker({ manifest: null, today: '2026-10-02' });
+    assert.equal(first.lastmodFor(url('同じ'), file), INITIAL_SITEMAP_LASTMOD);
+    assert.deepEqual(first.stats, { kept: 0, updated: 0, initial: 1 });
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test('記録に未来の日付や壊れた日付があれば今日にする', () => {

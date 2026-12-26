@@ -2,7 +2,7 @@ import { getPlantRecordRole } from './flowerVisitPlants.js';
 import { getNonFeedingPlantType } from './hostResource.js';
 import { buildInsectPath } from './insectSlug.js';
 import { isEnglishLocale } from './locale.js';
-import { buildPlantCanonicalMaps } from './plantListMerge.js';
+import { buildPlantCanonicalMaps, resolveCanonicalPlantName } from './plantListMerge.js';
 import { normalizePlantKey } from './plantNameUtils.js';
 import { buildPlantPath } from './siteTaxonomy.js';
 
@@ -57,15 +57,14 @@ export function getCollectionPresentation(locale = 'ja', records = []) {
 }
 
 export function getCollectionPlantList(records = [], plantDetails = {}, locale = 'ja') {
-  const { aliasToCanonical, normalizedToCanonical } = buildPlantCanonicalMaps(plantDetails);
+  const canonicalMaps = buildPlantCanonicalMaps(plantDetails);
   const result = new Map();
   for (const record of records) {
     if (getPlantRecordRole(record) !== 'collection') continue;
     const sourceName = String(record.name || record.plant_name || '').trim();
     const normalized = normalizePlantKey(sourceName);
     if (!normalized || normalized === '不明') continue;
-    const canonical = aliasToCanonical.get(sourceName) || aliasToCanonical.get(normalized)
-      || normalizedToCanonical.get(normalized) || normalized;
+    const canonical = resolveCanonicalPlantName(sourceName, canonicalMaps, normalized);
     if (!result.has(canonical)) {
       result.set(canonical, { name: sourceName, canonical, href: buildPlantPath(canonical, locale), records: [] });
     }
