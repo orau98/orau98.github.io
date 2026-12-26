@@ -14,6 +14,7 @@ import {
   getTitle,
   parseAttributes,
 } from './lib/htmlHead.mjs';
+import { verifyStructural7HreflangOwners } from './lib/structural7Hreflang.mjs';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -493,6 +494,7 @@ const isRedirectStub = (html) =>
 // canonical/alternate を収集する。noindex の参照先も検出対象に含める。
 const hreflangPageStates = new Map();
 const hreflangRecords = new Map();
+const hreflangRecordsByPath = new Map();
 
 const recordHreflangEntry = (filePath, html) => {
   const robots = getMetaContent(html, 'name', 'robots');
@@ -500,9 +502,11 @@ const recordHreflangEntry = (filePath, html) => {
   if (!canonical) return;
   const record = {
     relativePath: path.relative(ROOT, filePath),
+    canonical,
     alternates: getAlternateLinks(html),
     robots,
   };
+  hreflangRecordsByPath.set(record.relativePath, record);
   hreflangPageStates.set(canonical, record);
   if (!robots.includes('noindex')) {
     hreflangRecords.set(canonical, record);
@@ -638,6 +642,23 @@ for (const distPath of distLegacyPaths) {
 // hreflang で指し返されていないと Google はアノテーション自体を無視する。
 // 生成順序の問題（英語スラグマップが空のまま日本語ページが確定するなど）で
 // 片側のリンクだけが落ちる回帰をここで検出する。
+// Keep every metadata file under the ordinary validation above. Resolve only
+// the two source-verified obsolete aliases whose noindex records share their
+// canonical href with a separately indexable named page, after confirming the
+// actual clean href and both reciprocal metadata records.
+try {
+  const owners = verifyStructural7HreflangOwners({
+    recordsByPath: hreflangRecordsByPath, pageStates: hreflangPageStates,
+    indexableRecords: hreflangRecords,
+    readCleanHref: href => {
+      const target = resolveSitePathToDistPath(href);
+      return target && fs.existsSync(target) ? readFile(target) : '';
+    },
+  });
+  for (const [href, owner] of owners) hreflangPageStates.set(href, owner);
+} catch (error) {
+  ensure(false, error.message);
+}
 let hreflangPairChecks = 0;
 for (const [canonical, record] of hreflangRecords) {
   for (const alt of record.alternates) {

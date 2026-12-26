@@ -23,6 +23,7 @@ import ListSkeletonGrid, { LIST_GRID_CLASS } from './ListSkeletonGrid';
 import MobileFilterSheet from './MobileFilterSheet';
 import logger from '../utils/logger';
 import { normalizeNFKC } from '../utils/text';
+import { getHistoricalInsectSearchTerms, getExactHistoricalInsectSearchOwner } from '../utils/historicalInsectSearchTerms.js';
 import { filterBySearchQuery, parseSearchQuery, INSECT_PLANT_QUERY_ALIASES } from '../utils/searchQuery';
 import SearchableSelect from './SearchableSelect';
 import { ListDisplayControls, PresetFilterChips } from './ListToolbar';
@@ -315,12 +316,16 @@ const MothList = ({ moths: mothsProp, title = "蛾", initialSearchTerm = "", pla
   // （UIの案内どおり「サクラ/ヤナギ/Quercus」等でその植物を食べる昆虫がヒットするようにする）。
   // 空白で区切った語はすべて含むもの（例:「コナラ クヌギ」→ 両方を食べる昆虫）、無ければどれかを含むもの
   const criteriaFilteredMoths = useMemo(() => filterBySearchQuery(
-    nonSearchFilteredMoths,
+    getExactHistoricalInsectSearchOwner(parsedSearch?.text)
+      ? nonSearchFilteredMoths.filter(moth=>moth.id===getExactHistoricalInsectSearchOwner(parsedSearch.text))
+      : nonSearchFilteredMoths,
     parsedSearch,
     (moth) => [
       moth.name,
       moth.alternativeNames,
       moth.scientificName,
+      ...getHistoricalInsectSearchTerms(moth.id).japanese,
+      ...getHistoricalInsectSearchTerms(moth.id).scientific,
       moth.classification?.familyJapanese,
       moth.classification?.subfamilyJapanese,
       moth.classification?.tribeJapanese,

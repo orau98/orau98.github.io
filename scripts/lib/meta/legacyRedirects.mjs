@@ -34,6 +34,7 @@ export function buildLegacyRedirectHtml({
   targetUrl = '',
   noindex = true,
   redirectKind = '',
+  preserveQueryAndHash = false,
 }) {
   const safeTitle = escapeHtml(title || (lang === 'en' ? EN_SITE_NAME : '昆虫植物図鑑'));
   const safeTargetUrl = escapeHtml(targetUrl);
@@ -43,6 +44,29 @@ export function buildLegacyRedirectHtml({
   const fallbackCopy = lang === 'en'
     ? 'If you are not redirected automatically, open the canonical page.'
     : '自動で移動しない場合は正規ページを開いてください。';
+  const refresh = `<meta http-equiv="refresh" content="0;url=${safeTargetUrl}">`;
+  let navigation = `${refresh}
+  <script>window.location.replace(${JSON.stringify(targetUrl)});</script>`;
+  if (preserveQueryAndHash) {
+    // Exact structural taxonomy redirects only: the HTML canonical stays
+    // fixed, while the browser copies the old URL's query and fragment.
+    // A JS-enabled page must not race a suffix-dropping meta refresh.
+    const target = new URL(targetUrl);
+    const prefix = lang === 'en' ? '/en/' : '/';
+    const allowedPath = new RegExp(`^${prefix}(?:moth|leafbeetle)/[^/]+/$`);
+    if (redirectKind !== 'taxonomy-merge' || noindex || !['ja','en'].includes(lang)
+      || target.origin !== BASE_ORIGIN || target.username || target.password
+      || target.search || target.hash || !allowedPath.test(target.pathname)
+      || /%(?:2f|5c|00)/i.test(target.pathname)) {
+      throw new Error('Unsafe structural redirect target: ' + targetUrl);
+    }
+    // URL.pathname is already encoded; replace angle brackets in the script
+    // literal as defense in depth. Query and fragment are never parsed as a
+    // destination and cannot change the origin or path.
+    const targetPath = JSON.stringify(target.pathname).replace(/</g, '\\u003c').replace(/>/g, '\\u003e');
+    navigation = `<noscript>${refresh}</noscript>
+  <script>(() => { const target = new URL(${targetPath}, window.location.origin); target.search = window.location.search; target.hash = window.location.hash; window.location.replace(target.href); })();</script>`;
+  }
   return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
@@ -52,8 +76,7 @@ export function buildLegacyRedirectHtml({
   ${redirectKind ? `<meta name="x-redirect-kind" content="${escapeHtml(redirectKind)}">` : ''}
   <title>${safeTitle}</title>
   <link rel="canonical" href="${safeTargetUrl}">
-  <meta http-equiv="refresh" content="0;url=${safeTargetUrl}">
-  <script>window.location.replace(${JSON.stringify(targetUrl)});</script>
+  ${navigation}
 </head>
 <body>
   <main>

@@ -11,6 +11,7 @@ import { buildInsectImageBaseCandidates, resolveImageBaseCandidates } from './in
 import { buildInsectPath } from './insectSlug.js';
 import { isEnglishLocale } from './locale.js';
 import { toAliasList } from './plantListMerge.js';
+import { getHistoricalInsectSearchTerms, getExactHistoricalInsectSearchOwner } from './historicalInsectSearchTerms.js';
 import { splitNameList } from './searchRelevance.js';
 import { buildPlantPath } from './siteTaxonomy.js';
 import { hiraganaToKatakana, normalizeNFKC } from './text.js';
@@ -107,7 +108,10 @@ const addInsectSuggestions = (
   for (const insect of allInsects) {
     const alternativeNames = splitNameList(insect.alternativeNames, /[、,，]/);
     const scientificSynonyms = splitNameList(insect.synonyms, /[;；]/);
+    const historical=getHistoricalInsectSearchTerms(insect.id);
     const insectScore = Math.max(
+      ...historical.japanese.map(getMatchScore),
+      ...historical.scientific.map(getMatchScore),
       getMatchScore(insect.name),
       getMatchScore(insect.scientificName),
       ...alternativeNames.map((name) => getMatchScore(name)),
@@ -307,7 +311,8 @@ export const buildExplorerSuggestions = ({
   if (!normalizedTerm) return [];
   const collector = createSuggestionCollector(normalizedTerm);
   if (activeTab === 'insects') {
-    addInsectSuggestions(collector, { allInsects, insectImageIndex, locale });
+    const owner=getExactHistoricalInsectSearchOwner(normalizedTerm);
+    addInsectSuggestions(collector, { allInsects:owner?allInsects.filter(i=>i.id===owner):allInsects, insectImageIndex, locale });
   } else {
     addPlantSuggestions(collector, {
       hostPlants,
