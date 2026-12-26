@@ -1,3 +1,4 @@
+import {projectH8PriorRaw} from '../scripts/lib/h8History.mjs';
 import {projectStructural7PriorRaw} from '../scripts/lib/structural7History.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -18,7 +19,7 @@ test('12 exact original-source additions preserve old rows, IDs, mirrors and new
  for(const [table,f] of Object.entries(audit.tables)){
   const live=read('normalized_data/'+table+'.csv');
   if(table!=='plant_profiles')assert.deepEqual(live,read('public/'+table+'.csv'));
-  const raw=projectStructural7PriorRaw(live,table,{strict:true});
+  const raw=projectStructural7PriorRaw(projectH8PriorRaw(live,table,{strict:true}),table,{strict:true});
   assert.equal(sha(raw),f.after_sha256,table);
   const master=projectN12PriorRaw(raw,table,{strict:true});
   assert.equal(sha(master),f.before_sha256,table);

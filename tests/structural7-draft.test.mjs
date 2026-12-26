@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {runInNewContext} from 'node:vm';
 import Papa from 'papaparse';
+import {projectH8PriorRaw} from '../scripts/lib/h8History.mjs';
 import {readStructural7Audit,projectStructural7PriorRaw,projectStructural7PriorRows,assertStructural7CurrentOwners} from '../scripts/lib/structural7History.mjs';
 import {queueStructural7Redirects} from '../scripts/lib/structural7Redirects.mjs';
 import {createLegacyRedirectQueue,writeLegacyRedirects,buildLegacyRedirectHtml} from '../scripts/lib/meta/legacyRedirects.mjs';
@@ -34,7 +35,7 @@ test('exact seven retired rows reversible and raw mirrors/other data unchanged',
  assert.deepEqual(projectStructural7PriorRows(rows,'insects',{strict:true}),Papa.parse(old.toString(),{header:true,skipEmptyLines:true}).data);
  assert.throws(()=>projectStructural7PriorRaw(Buffer.concat([raw,Buffer.from('\n')]),'insects',{strict:true}));
  assert.throws(()=>projectStructural7PriorRows(rows.map((r,i)=>i? r:{...r,notes:'tampered'}),'insects',{strict:true}));
- for(const [table,hash] of Object.entries(f.unchanged_tables))assert.equal(sha(read('normalized_data/'+table+'.csv')),hash);
+ for(const [table,hash] of Object.entries(f.unchanged_tables))assert.equal(sha(projectH8PriorRaw(read('normalized_data/'+table+'.csv'),table,{strict:true})),hash);
 });
 test('exact 23 observed same-language route outputs: clean crawlable, meta noindex, 46 absent variants unchanged',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'atlas-structural7-test-'));
