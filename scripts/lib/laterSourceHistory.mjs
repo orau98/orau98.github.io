@@ -1,4 +1,4 @@
-import { projectJournalPriorRows, projectJournalPriorRaw, projectJournalPriorBib, projectJournalPriorBibEntry } from './journalSourceHistory.mjs';
+import {projectNH29PriorBib,projectNH29PriorBibEntry} from './nh29History.mjs';
 import {projectRole15PriorRows,projectRole15PriorRaw} from './role15History.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -18,7 +18,6 @@ export function readLaterSourceAudit(root = defaultRoot) {
 // The only reversible postimages are this exact approved additive cohort.
 // Historical projection is read-only; no projected data are used for publication.
 export function projectLaterPriorRows(input,table,{root=defaultRoot,strict=false}={}) {
-  input = projectJournalPriorRows(input,table, { root });
   input=projectRole15PriorRows(input,table,{root,strict:false});
   const f=readLaterSourceAudit(root).tables[table];
   if(!f?.rows.length)return input;
@@ -37,7 +36,6 @@ export function projectLaterPriorRows(input,table,{root=defaultRoot,strict=false
   return prior;
 }
 export function projectLaterPriorRaw(input,table,{root=defaultRoot,strict=false}={}) {
-  input = projectJournalPriorRaw(input,table, { root });
   input=projectRole15PriorRaw(input,table,{root,strict:false});
   const f=readLaterSourceAudit(root).tables[table];
   if(!f?.rows.length)return input;
@@ -52,7 +50,7 @@ export function projectLaterPriorRaw(input,table,{root=defaultRoot,strict=false}
   return Buffer.isBuffer(input)?Buffer.from(prev):prev;
 }
 export function projectLaterPriorBib(file,input,{root=defaultRoot,strict=false}={}) {
-  input = projectJournalPriorBib(file,input, { root });
+  input=projectNH29PriorBib(file,input,{root,strict:false});
   const f=readLaterSourceAudit(root).bibliography;
   if(file!==f.file)return input;
   const hash=sha(input);
@@ -70,7 +68,7 @@ export function projectLaterPriorBib(file,input,{root=defaultRoot,strict=false}=
   return Buffer.isBuffer(input)?Buffer.from(prev):prev;
 }
 export function projectLaterPriorBibEntry(entry,{root=defaultRoot}={}) {
-  entry = projectJournalPriorBibEntry(entry, { root });
+  entry=projectNH29PriorBibEntry(entry,{root,strict:false});
   const p=readLaterSourceAudit(root).bibliography.patches.find(x=>x.key===entry?.key);
   if(!p)return entry;
   if(isDeepStrictEqual(entry,p.before_entry))return entry;

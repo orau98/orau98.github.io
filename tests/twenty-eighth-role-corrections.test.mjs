@@ -1,4 +1,4 @@
-import { projectJournalPriorRaw } from '../scripts/lib/journalSourceHistory.mjs';
+import {projectNH29PriorRaw} from '../scripts/lib/nh29History.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -20,7 +20,7 @@ const roles=rows=>{
 };
 test('15 exact primary-source role corrections preserve every other physical row and record',()=>{
  const latest=read('normalized_data/hostplants.csv'); assert.deepEqual(latest,read('public/hostplants.csv'));
- const raw=projectJournalPriorRaw(latest,'hostplants',{strict:true});
+ const raw=projectNH29PriorRaw(latest,'hostplants',{strict:true});
  assert.equal(sha(raw),audit.after_sha256);
  const priorRaw=projectRole15PriorRaw(raw,'hostplants',{strict:true});
  assert.equal(sha(priorRaw),audit.before_sha256);
@@ -42,7 +42,7 @@ test('15 exact primary-source role corrections preserve every other physical row
  }
 });
 test('approved source roles retain unknown life stage and never inflate food relations',()=>{
- const after=parse(projectJournalPriorRaw(read('normalized_data/hostplants.csv'),'hostplants',{strict:true}));
+ const after=parse(projectNH29PriorRaw(read('normalized_data/hostplants.csv'),'hostplants',{strict:true}));
  const before=projectRole15PriorRows(after,'hostplants',{strict:true});
  let flowers=0;
  for(const {after:r} of audit.rows){const n=normalizeHostRecord(r);const role=getPlantRecordRole(n);

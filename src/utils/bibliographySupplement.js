@@ -2368,6 +2368,11 @@ export const additionalBibliography = [
     volume: "36",
     pages: "79-81",
     url: "https://www.toyohaku.gr.jp/sizensi/06shuppan/dl/kenpou36/36kenkyuu-houkoku_p79.pdf",
+    pageLinks: {
+      "p. 79–80": "https://www.toyohaku.gr.jp/sizensi/06shuppan/dl/kenpou36/36kenkyuu-houkoku_p79.pdf#page=1",
+      "p. 79": "https://www.toyohaku.gr.jp/sizensi/06shuppan/dl/kenpou36/36kenkyuu-houkoku_p79.pdf#page=1",
+      "p. 80": "https://www.toyohaku.gr.jp/sizensi/06shuppan/dl/kenpou36/36kenkyuu-houkoku_p79.pdf#page=2"
+    },
   },
   {
     key: "tomura-et-al-2026-elaeonoma",
@@ -3190,8 +3195,6 @@ export const additionalBibliography = [
       "pp. 213–215": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
       "p. 213–214": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
       "pp. 213–214": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
-      "p. 215–216": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=7",
-      "pp. 215–216": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=7",
       "p. 219–220": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=11",
       "pp. 219–220": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=11",
       "p. 228": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=20",
@@ -3711,6 +3714,12 @@ export const additionalBibliography = [
     pages: "85-112",
     url: "https://doi.org/10.18984/lepid.74.4_85",
     doi: "10.18984/lepid.74.4_85",
+    pageLinks: {
+      "p. 87, 93": "https://www.researchgate.net/profile/Shinya-Suzuki-11/publication/377498906_pingweitaidederaretaxiaoelei_Microlepidoptera_collected_in_the_Hiraodai_Karst_Plateau_Fukuoka_Prefecture_Japan/links/66a77b39de060e4c7e64cb74/pingweitaidederaretaxiaoelei-Microlepidoptera-collected-in-the-Hiraodai-Karst-Plateau-Fukuoka-Prefecture-Japan.pdf#page=9",
+      "p. 87": "https://www.researchgate.net/profile/Shinya-Suzuki-11/publication/377498906_pingweitaidederaretaxiaoelei_Microlepidoptera_collected_in_the_Hiraodai_Karst_Plateau_Fukuoka_Prefecture_Japan/links/66a77b39de060e4c7e64cb74/pingweitaidederaretaxiaoelei-Microlepidoptera-collected-in-the-Hiraodai-Karst-Plateau-Fukuoka-Prefecture-Japan.pdf#page=3",
+      "p. 93": "https://www.researchgate.net/profile/Shinya-Suzuki-11/publication/377498906_pingweitaidederaretaxiaoelei_Microlepidoptera_collected_in_the_Hiraodai_Karst_Plateau_Fukuoka_Prefecture_Japan/links/66a77b39de060e4c7e64cb74/pingweitaidederaretaxiaoelei-Microlepidoptera-collected-in-the-Hiraodai-Karst-Plateau-Fukuoka-Prefecture-Japan.pdf#page=9",
+      "p. 106": "https://www.researchgate.net/profile/Shinya-Suzuki-11/publication/377498906_pingweitaidederaretaxiaoelei_Microlepidoptera_collected_in_the_Hiraodai_Karst_Plateau_Fukuoka_Prefecture_Japan/links/66a77b39de060e4c7e64cb74/pingweitaidederaretaxiaoelei-Microlepidoptera-collected-in-the-Hiraodai-Karst-Plateau-Fukuoka-Prefecture-Japan.pdf#page=22"
+    },
   },
   {
     key: "terada-2025-limoniella",
@@ -4551,6 +4560,7 @@ export const additionalBibliography = [
     url: "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf",
     pageLinks: {
       "p. 51": "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf#page=6",
+      "p. 50": "https://u-ryukyu.repo.nii.ac.jp/record/2011278/files/58-5.pdf#page=5",
     },
     volume: "58",
   },
@@ -5555,7 +5565,8 @@ export const additionalBibliography = [
     "pageLinks": {
       "pp. 220–221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
       "p. 220": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=12",
-      "p. 221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=13"
+      "p. 221": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102670/pdf/#page=13",
+      "p. 216": "https://www.researchgate.net/journal/ZooKeys-1313-2970/publication/391822805_Diversity_and_host_plant_utilization_of_leaf-mining_beetles_of_Chrysomeloidea_Coleoptera_in_Japan/links/683185afbe1b507dce8fd5d1/Diversity-and-host-plant-utilization-of-leaf-mining-beetles-of-Chrysomeloidea-Coleoptera-in-Japan.pdf#page=8"
     }
   },
   {
@@ -6620,7 +6631,10 @@ export const additionalBibliography = [
     "pageLinks": {
       "p. 19": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=1",
       "p. 20": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=2",
-      "p. 48": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=30"
+      "p. 48": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=30",
+      "p. 26,52": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=34",
+      "p. 26": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=8",
+      "p. 52": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/94115.pdf#page=34"
     }
   },
   {
@@ -7006,6 +7020,360 @@ export const additionalBibliography = [
       "p. 393–395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=1",
       "p. 394–395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=2",
       "pp. 394–395": "https://publ.moth.jp/tsushin/201-250/jhj221.pdf#page=2"
+    }
+  },
+  {
+    "key": "shigetoh-ishikawa-takahata-2019-longitarsus-boraginicolus",
+    "type": "article",
+    "title": "ムラサキアシナガトビハムシの南西諸島からの初記録",
+    "authors": [
+      "重藤裕彬",
+      "石川忠",
+      "髙畑健"
+    ],
+    "year": "2019",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "33",
+    "pages": "25–27",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_25-27.pdf",
+    "pageLinks": {
+      "p. 25–26": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_25-27.pdf#page=1",
+      "p. 25": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_25-27.pdf#page=1",
+      "p. 26": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS33_25-27.pdf#page=2"
+    }
+  },
+  {
+    "key": "suenaga-shigetoh-yoshitake-2018-tokunoshima-leaf-beetles",
+    "type": "article",
+    "title": "Distribution Records of Leaf Beetles (Coleoptera, Chrysomelidae) from Tokunoshima Is., the Amami Isls., Central Ryukyus, Southwestern Japan (I)",
+    "authors": [
+      "Haruki Suenaga",
+      "Hiroaki Shigetoh",
+      "Hiraku Yoshitake"
+    ],
+    "year": "2018",
+    "journal": "Elytra, Tokyo, New Series",
+    "volume": "8",
+    "issue": "1",
+    "pages": "103–113",
+    "url": "https://coleoptera.sakura.ne.jp/ElytraNS/8(1)103_113_455Yoshitake7_reprint.pdf",
+    "pageLinks": {
+      "p. 106": "https://coleoptera.sakura.ne.jp/ElytraNS/8(1)103_113_455Yoshitake7_reprint.pdf#page=4",
+      "p. 109": "https://coleoptera.sakura.ne.jp/ElytraNS/8(1)103_113_455Yoshitake7_reprint.pdf#page=7"
+    }
+  },
+  {
+    "key": "hayashi-2002-sanda-chrysomelidae",
+    "type": "article",
+    "title": "三田のハムシ相",
+    "authors": [
+      "林成多"
+    ],
+    "year": "2002",
+    "journal": "人と自然",
+    "volume": "13",
+    "pages": "107–129",
+    "url": "https://www.hitohaku.jp/publication/r-bulletin/No13107-0.pdf",
+    "pageLinks": {
+      "p. 115": "https://www.hitohaku.jp/publication/r-bulletin/No13107-0.pdf#page=9"
+    }
+  },
+  {
+    "key": "oki-et-al-2023-esashi-coleoptera2",
+    "type": "article",
+    "title": "枝幸郡枝幸町周辺の甲虫相 その2",
+    "authors": [
+      "大木裕",
+      "内藤準哉",
+      "松本忠之",
+      "芳賀馨"
+    ],
+    "year": "2023",
+    "journal": "枝幸研究",
+    "volume": "14",
+    "pages": "11–42",
+    "url": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf",
+    "pageLinks": {
+      "p. 25": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=15",
+      "p. 27": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17"
+    }
+  },
+  {
+    "key": "danno-2022-himeji-south-coleoptera",
+    "type": "article",
+    "title": "兵庫県姫路市南部で採集した甲虫類の記録",
+    "authors": [
+      "檀野将平"
+    ],
+    "year": "2022",
+    "journal": "きべりはむし",
+    "volume": "45",
+    "issue": "1",
+    "pages": "3–65",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_3-65.pdf",
+    "pageLinks": {
+      "p. 32": "https://www.konchukan.net/pdf/kiberihamushi/Vol45_1/kiberihamushi_45_1_3-65.pdf#page=30"
+    }
+  },
+  {
+    "key": "shigetoh-2020-yoron-chrysomelidae",
+    "type": "article",
+    "title": "The Leaf Beetle Fauna (Coleoptera, Chrysomelidae) of Yoron-jima Is., the Amami Isls., Central Ryukyus, Southwestern Japan",
+    "authors": [
+      "Hiroaki Shigetoh"
+    ],
+    "year": "2020",
+    "journal": "Elytra, Tokyo, New Series",
+    "volume": "10",
+    "issue": "1",
+    "pages": "147–164",
+    "url": "https://www.researchgate.net/publication/364093636_The_Leaf_beetle_fauna_Coleoptera_Chrysomelidae_of_Yoron-jima_Is_the_Amami_Isls_Central_Ryukyus_southwestern_Japan",
+    "pageLinks": {
+      "p. 148": "https://www.researchgate.net/profile/Hiroaki-Shigetoh/publication/364093636_The_Leaf_beetle_fauna_Coleoptera_Chrysomelidae_of_Yoron-jima_Is_the_Amami_Isls_Central_Ryukyus_southwestern_Japan/links/66c0c3cc311cbb094943e5a0/The-Leaf-beetle-fauna-Coleoptera-Chrysomelidae-of-Yoron-jima-Is-the-Amami-Isls-Central-Ryukyus-southwestern-Japan.pdf#page=2",
+      "p. 149": "https://www.researchgate.net/profile/Hiroaki-Shigetoh/publication/364093636_The_Leaf_beetle_fauna_Coleoptera_Chrysomelidae_of_Yoron-jima_Is_the_Amami_Isls_Central_Ryukyus_southwestern_Japan/links/66c0c3cc311cbb094943e5a0/The-Leaf-beetle-fauna-Coleoptera-Chrysomelidae-of-Yoron-jima-Is-the-Amami-Isls-Central-Ryukyus-southwestern-Japan.pdf#page=3"
+    }
+  },
+  {
+    "key": "takizawa-1998-japanese-chrysomelidae-part3",
+    "type": "article",
+    "title": "Notes on Japanese Chrysomelidae (Coleoptera). Part 3",
+    "authors": [
+      "Haruo Takizawa"
+    ],
+    "year": "1998",
+    "journal": "Elytra, Tokyo",
+    "volume": "26",
+    "issue": "1",
+    "pages": "217–222",
+    "url": "https://coleoptera.sakura.ne.jp/Elytra/26%281%29217TakizawaH.pdf",
+    "pageLinks": {
+      "pp. 217–218": "https://coleoptera.sakura.ne.jp/Elytra/26%281%29217TakizawaH.pdf#page=1",
+      "p. 217–218": "https://coleoptera.sakura.ne.jp/Elytra/26%281%29217TakizawaH.pdf#page=1",
+      "p. 217": "https://coleoptera.sakura.ne.jp/Elytra/26%281%29217TakizawaH.pdf#page=1",
+      "p. 218": "https://coleoptera.sakura.ne.jp/Elytra/26%281%29217TakizawaH.pdf#page=2"
+    }
+  },
+  {
+    "key": "imasaka-minami-2008-pagria-japan",
+    "type": "article",
+    "title": "日本産Pagria（キバネサルハムシ属）について―付．東南アジア産数種の記録―",
+    "authors": [
+      "今坂正一",
+      "南雅之"
+    ],
+    "year": "2008",
+    "journal": "佐賀の昆虫",
+    "issue": "44",
+    "pages": "253–263",
+    "url": "https://web.archive.org/web/20240614172209if_/https:/coleoptera.jp/eassist/wp-content/uploads/2022/11/imasakaminami2008.pdf",
+    "pageLinks": {
+      "p. 258": "https://web.archive.org/web/20240614172209if_/https:/coleoptera.jp/eassist/wp-content/uploads/2022/11/imasakaminami2008.pdf#page=6"
+    }
+  },
+  {
+    "key": "fukui-nature-museum-2026-asuwayama-coleoptera",
+    "type": "website",
+    "title": "足羽山昆虫目録 コウチュウ目",
+    "authors": [
+      "福井市自然史博物館"
+    ],
+    "year": "2026",
+    "url": "https://nature-museum.city.fukui.lg.jp/asuwayama/mushi-mokuroku/coleoptera.pdf",
+    "pageLinks": {
+      "p. PDF 32": "https://nature-museum.city.fukui.lg.jp/asuwayama/mushi-mokuroku/coleoptera.pdf#page=32"
+    }
+  },
+  {
+    "key": "suguro-et-al-2025-keio-lepidoptera",
+    "type": "article",
+    "title": "慶應義塾幼稚舎で採集された鱗翅目昆虫の追加記録",
+    "authors": [
+      "須黒達巳",
+      "外村俊輔",
+      "綿引大祐"
+    ],
+    "year": "2025",
+    "journal": "慶應義塾大学日吉紀要自然科学",
+    "issue": "71",
+    "pages": "1–16",
+    "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN10079809-20250331-0001.pdf?file_id=189000",
+    "pageLinks": {
+      "p. 11": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN10079809-20250331-0001.pdf?file_id=189000#page=12"
+    }
+  },
+  {
+    "key": "chen-et-al-2013-amphipyra",
+    "type": "article",
+    "title": "A new species of Amphipyra Ochsenheimer, 1816 from Taiwan, with description of larva, pupa and biology (Lepidoptera, Noctuidae, Amphipyrinae)",
+    "authors": [
+      "Mei-Yu Chen",
+      "Wolfgang Speidel",
+      "Ulf Buchsbaum",
+      "Gottfried Behounek"
+    ],
+    "year": "2013",
+    "journal": "Nachrichten des Entomologischen Vereins Apollo, N.F.",
+    "volume": "33",
+    "issue": "4",
+    "pages": "169–176",
+    "url": "https://www.zobodat.at/pdf/NEVA_33_0169-0176.pdf",
+    "pageLinks": {
+      "p. 171": "https://www.zobodat.at/pdf/NEVA_33_0169-0176.pdf#page=3"
+    }
+  },
+  {
+    "key": "setokuchi-1993-sugarcane-root-aphids",
+    "type": "article",
+    "title": "サトウキビに寄生するアブラムシ類の発生生態 IV. 根アブラムシ類の寄生時期",
+    "authors": [
+      "瀬戸口脩"
+    ],
+    "year": "1993",
+    "journal": "日本応用動物昆虫学会誌",
+    "volume": "37",
+    "issue": "3",
+    "pages": "159–162",
+    "doi": "10.1303/jjaez.37.159",
+    "url": "https://www.jstage.jst.go.jp/article/jjaez1957/37/3/37_3_159/_pdf",
+    "pageLinks": {
+      "p. 159": "https://www.jstage.jst.go.jp/article/jjaez1957/37/3/37_3_159/_pdf#page=1"
+    }
+  },
+  {
+    "key": "kohama-et-al-2018-miyako-moths",
+    "type": "article",
+    "title": "宮古諸島の蛾類の追加記録および宮古諸島産蛾類目録",
+    "authors": [
+      "小浜継雄",
+      "木村正明",
+      "駒井古実",
+      "砂川博秋"
+    ],
+    "year": "2018",
+    "journal": "宮古島市総合博物館紀要",
+    "issue": "22",
+    "pages": "19–54",
+    "url": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/2018kohama.pdf",
+    "pageLinks": {
+      "p. 19": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/2018kohama.pdf#page=1",
+      "p. 20": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/2018kohama.pdf#page=2"
+    }
+  },
+  {
+    "key": "arita-1991-yaeyama-choreutidae",
+    "type": "article",
+    "title": "An Additional Note on Choreutidae from the Yaeyama Islands, the Ryukyus",
+    "authors": [
+      "Yutaka Arita"
+    ],
+    "year": "1991",
+    "journal": "蝶と蛾",
+    "volume": "42",
+    "issue": "4",
+    "pages": "245–247",
+    "doi": "10.18984/lepid.42.4_245",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/42/4/42_KJ00006598285/_pdf/-char/ja",
+    "pageLinks": {
+      "p. 245–247": "https://www.jstage.jst.go.jp/article/lepid/42/4/42_KJ00006598285/_pdf/-char/ja#page=1",
+      "p. 245": "https://www.jstage.jst.go.jp/article/lepid/42/4/42_KJ00006598285/_pdf/-char/ja#page=1",
+      "p. 246": "https://www.jstage.jst.go.jp/article/lepid/42/4/42_KJ00006598285/_pdf/-char/ja#page=2",
+      "p. 247": "https://www.jstage.jst.go.jp/article/lepid/42/4/42_KJ00006598285/_pdf/-char/ja#page=3"
+    }
+  },
+  {
+    "key": "iwashita-et-al-2014-shiroyama-moths",
+    "type": "article",
+    "title": "2012年度 城山八幡宮の蛾類",
+    "authors": [
+      "岩下幸平",
+      "浅野邦史",
+      "長谷川泰洋",
+      "橋本啓史"
+    ],
+    "year": "2014",
+    "journal": "なごやの生物多様性",
+    "volume": "1",
+    "pages": "79–88",
+    "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/807/nagoya_biodiversity_1st-1_79-88.pdf",
+    "pageLinks": {
+      "p. 79": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/807/nagoya_biodiversity_1st-1_79-88.pdf#page=1",
+      "p. 83": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/807/nagoya_biodiversity_1st-1_79-88.pdf#page=5"
+    }
+  },
+  {
+    "key": "hasegawa-1989-hakusan-cerambycidae",
+    "type": "article",
+    "title": "白山東傾面で採集したカミキリムシ ―1988年白山～大白川登山ルートの調査から―",
+    "authors": [
+      "長谷川道明"
+    ],
+    "year": "1989",
+    "journal": "岐阜県博物館調査研究報告",
+    "issue": "10",
+    "pages": "17–27",
+    "url": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC10%E5%8F%B7%EF%BC%881989%EF%BC%89_%E9%95%B7%E8%B0%B7%E5%B7%9D%E9%81%93%E6%98%8E_%E7%99%BD%E5%B1%B1%E6%9D%B1%E6%96%9C%E9%9D%A2%E3%81%A7%E6%8E%A1%E9%9B%86%E3%81%97%E3%81%9F%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA%E3%83%A0%E3%82%B7.pdf",
+    "pageLinks": {
+      "p. 21": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC10%E5%8F%B7%EF%BC%881989%EF%BC%89_%E9%95%B7%E8%B0%B7%E5%B7%9D%E9%81%93%E6%98%8E_%E7%99%BD%E5%B1%B1%E6%9D%B1%E6%96%9C%E9%9D%A2%E3%81%A7%E6%8E%A1%E9%9B%86%E3%81%97%E3%81%9F%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA%E3%83%A0%E3%82%B7.pdf#page=5",
+      "p. 22": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC10%E5%8F%B7%EF%BC%881989%EF%BC%89_%E9%95%B7%E8%B0%B7%E5%B7%9D%E9%81%93%E6%98%8E_%E7%99%BD%E5%B1%B1%E6%9D%B1%E6%96%9C%E9%9D%A2%E3%81%A7%E6%8E%A1%E9%9B%86%E3%81%97%E3%81%9F%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA%E3%83%A0%E3%82%B7.pdf#page=6"
+    }
+  },
+  {
+    "key": "karube-et-al-2022-ioto-insects",
+    "type": "article",
+    "title": "硫黄列島の昆虫相－島ごとの特性と小笠原群島との比較－",
+    "authors": [
+      "苅部治紀",
+      "岸本年郎",
+      "森英章",
+      "久保田正秀"
+    ],
+    "year": "2022",
+    "journal": "神奈川博調査研報（自然）",
+    "issue": "17",
+    "pages": "29–54",
+    "url": "https://nh.kanagawa-museum.jp/assets/icp/contents/1646464078099/simple/chouken17_029_054karube..pdf",
+    "pageLinks": {
+      "p. 34,44": "https://nh.kanagawa-museum.jp/assets/icp/contents/1646464078099/simple/chouken17_029_054karube..pdf#page=6",
+      "p. 34": "https://nh.kanagawa-museum.jp/assets/icp/contents/1646464078099/simple/chouken17_029_054karube..pdf#page=6",
+      "p. 44": "https://nh.kanagawa-museum.jp/assets/icp/contents/1646464078099/simple/chouken17_029_054karube..pdf#page=16"
+    }
+  },
+  {
+    "key": "toda-et-al-2026-nagoya-coleoptera",
+    "type": "article",
+    "title": "名古屋市から新たに確認された甲虫類について",
+    "authors": [
+      "戸田尚希",
+      "伊藤健太郎",
+      "石川進一朗",
+      "大野友豪"
+    ],
+    "year": "2026",
+    "journal": "なごやの生物多様性",
+    "volume": "13",
+    "pages": "85–97",
+    "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/049/305/13_13_houkoku_toda.pdf",
+    "pageLinks": {
+      "p. 94": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/049/305/13_13_houkoku_toda.pdf#page=10"
+    }
+  },
+  {
+    "key": "suzuki-goto-2021-pulex-cochylini",
+    "type": "article",
+    "title": "九州初記録のホソハマキガ族２種",
+    "authors": [
+      "鈴木信也",
+      "後藤聖士郎"
+    ],
+    "year": "2021",
+    "journal": "Pulex",
+    "issue": "100",
+    "pages": "861–862",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf",
+    "pageLinks": {
+      "p. 861–862": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf#page=9",
+      "p. 861": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf#page=9",
+      "p. 862": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf#page=10"
     }
   },
   {

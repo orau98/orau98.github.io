@@ -509,8 +509,6 @@
           "pp. 213–215": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
           "p. 213–214": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
           "pp. 213–214": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
-          "p. 215–216": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=7",
-          "pp. 215–216": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=7",
           "p. 219–220": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=11",
           "pp. 219–220": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=11",
           "p. 228": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=20",
@@ -2256,12 +2254,12 @@
   "tables": {
     "hostplants": {
       "id_key": "record_id",
-      "before_count": 21909,
-      "after_count": 22167,
-      "before_sha256": "2d5e682701dd75c3892815bac1eb0bf72eba5a2da07bf89af17e25ccb2235c28",
-      "after_sha256": "ccd0d9e573166230cfdee1139d337e30547bb7b3430e7bf4ff20670e39aa4727",
-      "before_rows_sha256": "6f70afef9098e0de1f0606ba99d779aebd9a73379924e8f7bbb200ecbaac6ccc",
-      "after_rows_sha256": "a5003009a81be0c42c3363eba51e5eef0c65f13a5f8233d9a7e0f8c2a709c965",
+      "before_count": 21911,
+      "after_count": 22169,
+      "before_sha256": "4a2bf67e14aa772fb6152c386f1263709a859d4ae485e5e93609f748bc6b6d65",
+      "after_sha256": "68981ca2dbc22699b12aff491da0630f3ded40d09eb324361ee6a414069a20a9",
+      "before_rows_sha256": "848b80c6b3e04e5de1bc620af9cccf2f4221b036a6e4bd00c76f146a6d3fd69a",
+      "after_rows_sha256": "68cf2dcfd5ffd3f88585ddb59f813237d1056d028426013e5287148ff7d73663",
       "rows": [
         {
           "id": "host-journal-taga-4480-01",
@@ -9306,12 +9304,12 @@
     },
     "general_notes": {
       "id_key": "record_id",
-      "before_count": 9543,
-      "after_count": 9589,
-      "before_sha256": "8d421595db10fb1c361c4404e5d97a311608aadde65d9db329f4e5300a4e124f",
-      "after_sha256": "99dffcafd943151d287ae0e75848be2e74bfd836b52ae2928f10c33818a7509f",
-      "before_rows_sha256": "bf40e5a82ecc917144a34f9718669ed5c90596216e79e231651017c29408f37a",
-      "after_rows_sha256": "f13c7ffd3b0205512d8175b2a144fc7569de75f781b7b9b57bf3dcc37904d737",
+      "before_count": 9570,
+      "after_count": 9615,
+      "before_sha256": "eb6a25c610cc7e4657db9f02fb47c817a33064806291fbf8caed172047f65182",
+      "after_sha256": "5c70f70b9a9bcdfc7824ed017f7adfd6d09952c651a6c362ac9302d09d3a59e2",
+      "before_rows_sha256": "52f11948a5bc652f638eff957def5b3fe9ea6dc9bdc439dbbe5cbbfca05fb519",
+      "after_rows_sha256": "34a2842b0ffa365242c48c4f5047f518ffb9970ba3c2b457e05ebdce57d6f824",
       "rows": [
         {
           "id": "note-journal-yoshida-20366-01",
@@ -9513,32 +9511,6 @@
             "reference": "kawashita-1994-tamamushia",
             "page": "8–9",
             "year": "1994"
-          }
-        },
-        {
-          "id": "note-journal-kato-H633-01",
-          "source_key": "doi-10-3897-zookeys-1238-124514",
-          "insect_id": "species-H633",
-          "japanese_name": "アオグロモモブトハムシ",
-          "scientific_name": "Zeugophora hozumii Chûjô, 1953",
-          "printed_page": "215–216",
-          "pdf_pages": [
-            7,
-            8
-          ],
-          "verified_on": "2026-12-27",
-          "decision": "include",
-          "approved_text": "2016年7月30日に長野県伊那市の北沢峠で、オオバヤナギ（Salix cardiophylla var. urbaniana）に成虫8頭と多数の潜葉痕が記録された。同県松本市で2020年10月24日に S. cardiophylla から採集された幼虫は、翌年3月22日に羽化した。",
-          "reason": "Zeugophora hozumii。図2T–Vと216頁の標本記録を照合。変種名は図説明にある北沢峠の記録に限った。",
-          "before": null,
-          "after": {
-            "record_id": "note-journal-kato-H633-01",
-            "insect_id": "species-H633",
-            "note_type": "生態情報",
-            "content": "2016年7月30日に長野県伊那市の北沢峠で、オオバヤナギ（Salix cardiophylla var. urbaniana）に成虫8頭と多数の潜葉痕が記録された。同県松本市で2020年10月24日に S. cardiophylla から採集された幼虫は、翌年3月22日に羽化した。",
-            "reference": "doi-10-3897-zookeys-1238-124514",
-            "page": "215–216",
-            "year": "2025"
           }
         },
         {
@@ -12649,6 +12621,21 @@
       "decision": "needs_review",
       "item": "別の学名で登録済みの同じ和名への転記",
       "reason": "このIDの Cryptocephalus japonicus は原報の C. perelegans と学名が一致しない。静岡県の記録は基亜種のIDに限った。"
+    },
+    {
+      "source_key": "doi-10-3897-zookeys-1238-124514",
+      "insect_id": "species-H633",
+      "japanese_name": "アオグロモモブトハムシ",
+      "scientific_name": "Zeugophora hozumii Chûjô, 1953",
+      "printed_page": "215–216",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "オオバヤナギ上の成虫と松本市の飼育の重複登録",
+      "reason": "北沢峠で2016年7月30日に確認された成虫と松本市で2020年10月24日に採集された幼虫については、同じ標本に基づく生態記録が既に収録されたため再登録しない。図2の Salix cardiophylla var. urbaniana は北沢峠の写真に付された変種名。"
     }
   ],
   "identification_resources": [
@@ -12733,8 +12720,8 @@
       "url": "https://www.amami.or.jp/seibutsusigen/detail_plant/plant_detail_94.html"
     },
     {
-      "subject": "東京大学の温室植物リスト",
-      "url": "https://yonaguni.uf.a.u-tokyo.ac.jp/jyugei/plants_list_greenhouse.html"
+      "subject": "近畿大学薬用植物園 ゲッカビジンの学名と科名",
+      "url": "https://www.phar.kindai.ac.jp/yakusouen/shiori/shiori_21.html"
     },
     {
       "subject": "摂南大学薬用植物園のサボテン科の資料",
@@ -12745,8 +12732,8 @@
       "url": "https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/003693.php"
     },
     {
-      "subject": "アカカタバミ",
-      "url": "https://chigaku.ed.gifu-u.ac.jp/chigakuhp/html/kyo/seibutsu/syokubutsu/SogoZukan/hishi/katabamika/aka/index.html"
+      "subject": "奈良教育大学 アカカタバミの品種名・学名と科名",
+      "url": "https://www.nara-edu.ac.jp/cnee/plants_of_NUE/ichiranhyou/syokubutsupage/akakatabami.htm"
     },
     {
       "subject": "イボタノキ",
@@ -12917,8 +12904,8 @@
       "url": "https://mapress.com/zootaxa/2008/f/zt01746p038.pdf"
     },
     {
-      "subject": "岡山県の昆虫目録とネグロミノガの学名",
-      "url": "https://www.pref.okayama.jp/uploaded/life/920070_8802152_misc.pdf"
+      "subject": "岡山県野生生物目録2019 Ver.2.1 昆虫類（2026年8月25日更新）7801 ネグロミノガ",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/419762.pdf#page=160"
     },
     {
       "subject": "森林総合研究所のルリシジミの資料",
@@ -13071,7 +13058,7 @@
   ],
   "bibliography": {
     "file": "src/utils/bibliographySupplement.js",
-    "before_sha256": "d5c78449baf6cb2f7eccb50b5e9251a61b090be7b6d0182e04e751a3e41b0795",
-    "after_sha256": "3958446b0e19e39a6bfcfdd18aa037f10ed3af4fe1b1b7ab5d8d7cc551abf128"
+    "before_sha256": "24103e9d18d4c03311b0862c9cb1c9714c86d9de6db6ad86b4b1247f45213ecd",
+    "after_sha256": "85ca09ab507f7ba67cd7330bab037f55a1b2c3d91d3d2f781bf1bf2046328359"
   }
 }

@@ -1,3 +1,4 @@
+import {projectNH29PriorRows,projectNH29PriorRaw} from './nh29History.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,6 +22,7 @@ export function readRole15Audit(root = defaultRoot) {
 // Only the exact reviewed successor can be projected to its predecessor.
 // This projection is read-only, never input for publication.
 export function projectRole15PriorRows(input, table, { root = defaultRoot, strict = false } = {}) {
+  input=projectNH29PriorRows(input,table,{root,strict:false});
   if (table !== 'hostplants') return input;
   const f = readRole15Audit(root);
   const hash = rowDigest(input);
@@ -39,6 +41,7 @@ export function projectRole15PriorRows(input, table, { root = defaultRoot, stric
 }
 
 export function projectRole15PriorRaw(input, table, { root = defaultRoot, strict = false } = {}) {
+  input=projectNH29PriorRaw(input,table,{root,strict:false});
   if (table !== 'hostplants') return input;
   const f = readRole15Audit(root);
   const hash = sha(input);

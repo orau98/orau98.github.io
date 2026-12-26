@@ -170,15 +170,21 @@ test('misleading titles, evidence limited to traces, and unresolved plant names 
   assert.ok(!has('H161', 'マメヅタ') && !has('H079', 'ホシダ'));
   assert.ok(!has('H660', 'キャベツ') && !has('H660', 'ダイコン'));
   assert.ok(!has('20231', 'アラカシ') && !has('H389', 'ミクリ'));
-  for (const [id, name, scientificName] of [
-    ['H633', 'オオバヤナギ', 'Salix cardiophylla var. urbaniana'],
-    ['10011', 'シマシャリンバイ', 'Rhaphiolepis indica var. integerrima'],
-  ]) {
-    assert.ok(!has(id, name));
-    assert.ok(audit.tables.general_notes.rows.some(r =>
-      r.insect_id === 'species-' + id && r.after.content.includes(scientificName)));
-  }
+  assert.ok(!has('10011', 'シマシャリンバイ'));
+  assert.ok(audit.tables.general_notes.rows.some(r => r.insect_id === 'species-10011'
+    && r.after.content.includes('Rhaphiolepis indica var. integerrima')));
+  assert.ok(!has('H633', 'オオバヤナギ'));
+  assert.ok(audit.excluded.some(r => r.insect_id === 'species-H633'
+    && r.reason.includes('Salix cardiophylla var. urbaniana')));
   assert.ok(has('H079', 'オオイワヒトデ') && has('H080', 'オオイワヒトデ'));
+});
+
+test('the independently added Kitazawa and Matsumoto specimens are never counted twice', () => {
+  const notes = parse(read('normalized_data/general_notes.csv'));
+  const related = notes.filter(r => r.insect_id === 'species-H633' && /北沢峠|Salix cardiophylla/.test(r.content));
+  assert.deepEqual(related.map(r => r.record_id), ['note-katoimada2025-H633-salix-cardiophylla']);
+  assert.match(related[0].content, /2016-07-30.*北沢峠.*2020-10-24.*2021-03-22/);
+  assert.ok(!additions.some(r => r.insect_id === 'species-H633'));
 });
 
 test('column and page breaks do not transfer a feeding record to the preceding species', () => {
