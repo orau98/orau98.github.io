@@ -19,5 +19,5 @@ test('independent Instagram URL refresh keeps every historical post and asset id
  assert.throws(()=>project(mutate(x=>{x.posts.pop();})));
  assert.throws(()=>project(mutate(x=>{x.generatedAt='invalid';})));
  // Routine future signatures on the identical asset do not invalidate historical data tests.
- assert.equal(project(mutate(x=>{x.generatedAt='2026-12-26T10:20:42.231Z';const u=new URL(x.posts[0].media_url);u.searchParams.set('oh','new-signature');x.posts[0].media_url=u.href;})),f.before_raw);
+ assert.equal(project(mutate(x=>{x.generatedAt='2026-12-25T20:20:42.231Z';const u=new URL(x.posts[0].media_url);u.searchParams.set('oh','new-signature');x.posts[0].media_url=u.href;})),f.before_raw);
 });
