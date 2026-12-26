@@ -19,11 +19,8 @@ const PlantNetworkSection = ({ graph, children, isEnglish }) => {
               </svg>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                {isEnglish ? 'Plant relationships' : '食草・訪花ネットワーク'}
-              </p>
               <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">
-                {isEnglish ? 'Insects associated with this plant' : 'この植物に関わる昆虫'}
+                {isEnglish ? 'Interaction network' : '関係図'}
               </h2>
               <div className="mt-2 flex flex-wrap gap-2 text-xs">
                 {children}

@@ -3,6 +3,7 @@ import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
 import { formatPlantScientificNameReact } from './utils/scientificNameFormatter.jsx';
 import { PlantStructuredData } from './components/StructuredData';
+import { ChevronDownIcon } from '@heroicons/react/20/solid';
 import PlantImageGallery from './components/PlantImageGallery';
 import logger from './utils/logger';
 import useSeoMeta from './hooks/useSeoMeta';
@@ -27,13 +28,15 @@ import { buildInsectPath, decodeSlug } from './utils/insectSlug';
 import { partitionInsectsByPhoto } from './utils/plantInsectPhotos.js';
 import { classifyPlantInsects, collectPlantRelationMembers, countInsectsInBoth } from './utils/plantInsectRelations.js';
 import useInsectImageIndex from './hooks/useInsectImageIndex';
+import FloatingActionButton from './components/FloatingActionButton';
 import DetailBackLink from './components/DetailBackLink';
 import DetailNavigation from './components/DetailNavigation';
 import DetailShareSection from './components/DetailShareSection';
 import InsectNameChip from './components/InsectNameChip';
+import PlantInsectSummary, { PlantInsectLink } from './components/PlantInsectSummary';
 import PlantInsectList from './components/PlantInsectList';
 import PlantNetworkSection from './components/PlantNetworkSection';
-import PlantProfileSections from './components/PlantProfileSections';
+import PlantProfileSections, { PlantFeatures } from './components/PlantProfileSections';
 import PlantTaxonMembers from './components/PlantTaxonMembers';
 import { sortPlantNamesTaxonomically } from './utils/taxonomicOrder';
 import ManualAdSlot from './components/ManualAdSlot';
@@ -552,13 +555,23 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   if (waitForOpeningContent) return null;
 
   const hasRelatedInsects = classifiedInsects.length > 0;
-  // 関連昆虫が1種もない植物では、「見つかりませんでした」より先に解説を出す
+  const relations = [
+    { role: 'host', id: 'host-insects', label: isEnglish ? 'Host' : '食草・寄主', count: hostPlantInsects.length, groups: hostInsectGroups },
+    { role: 'flower', id: 'flower-insects', label: isEnglish ? 'Flower visitors' : '訪花', count: flowerVisitInsects.length, groups: flowerInsectGroups },
+    { role: 'collection', id: 'collection-insects', label: collectionText.summaryLabel || (isEnglish ? 'Collected' : '採集'), count: collectionInsects.length },
+    { role: 'deadLeaf', id: 'dead-leaf-insects', label: isEnglish ? 'Dead leaves' : '枯れ葉の利用', count: deadLeafInsects.length },
+  ].filter(item => item.count > 0);
+  const showSummary = hasPlantPhotos && !isTaxonPage && insectPartitionsReady && relations.length > 0;
+  const showAliases = !isEnglish && displayAliasNames.length > 0;
+  const showJapaneseName = isEnglish && japaneseReference && primaryPlantName !== decodedPlantName;
+  const showScientificName = !isEnglish && plantScientificName;
+  // 写真がなければ一覧をすぐ読めるようにし、昆虫の記録もなければ特徴を先に出す。
   const isProfileFirst = !hasRelatedInsects && insectPartitionsReady;
-  const hasProfileSections = plantProfileFacts.length > 0 || details.floraOccurrences?.length > 0
+  const hasProfileSections = (!hasPlantPhotos && plantProfileFacts.length > 0) || details.floraOccurrences?.length > 0
     || additionalPlantProfileEntries.length > 0;
   const profileSections = (
     <PlantProfileSections
-      facts={plantProfileFacts}
+      facts={hasPlantPhotos ? [] : plantProfileFacts}
       profile={plantProfile}
       floraOccurrences={details.floraOccurrences}
       additionalEntries={additionalPlantProfileEntries}
@@ -568,7 +581,6 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
 
   return (
     <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
-      {/* モバイルはヘッダー直下の余白を詰める（pt-3）。sm以上は従来の余白 */}
       <div className="max-w-7xl mx-auto px-4 pt-4 pb-8 sm:pt-8">
       {/* パンくずリスト（昆虫詳細と同じく最上部に配置） */}
       <div className="hidden md:block mb-4">
@@ -585,16 +597,17 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           ]}
         />
       </div>
-      <div className="mb-4 sm:mb-6 lg:mb-8">
+      <div className="relative mb-4 flex flex-wrap items-center gap-x-3 sm:mb-6 lg:mb-8 max-sm:[&>nav]:basis-full">
         <DetailBackLink
           fallback={localizePath('/?tab=plants', locale)}
           isEnglish={isEnglish}
-          className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-1 text-sm font-semibold text-slate-700 hover:text-blue-800 dark:text-slate-200 dark:hover:text-blue-300"
+          className="ui-btn ui-btn-secondary max-sm:min-h-11 whitespace-nowrap px-3 py-2 text-xs shadow-sm transition-transform hover:shadow-md active:scale-95 sm:text-sm"
         >
-          <svg aria-hidden="true" className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg aria-hidden="true" className="mr-1.5 h-4 w-4 sm:mr-2 sm:h-5 sm:w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
         </DetailBackLink>
+        {!firstPaint && <FloatingActionButton besideBackLink />}
         <TaxonomyNav items={plantTaxonomyLinks} label={isEnglish ? 'Plant taxonomy' : '植物の分類'} />
       </div>
       {/* 構造化データ（静的HTMLにあるページでは静的なものを使い、二重にしない） */}
@@ -610,50 +623,61 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         />
       )}
       
-      {/* モバイルは写真ファーストの1カラム。lg以上は写真を左に固定した2カラムにして、
-          初期表示で種名が写真と同時に見えるようにする（昆虫詳細と統一） */}
-      <div className={`mt-4 md:mt-6 mb-10 md:mb-12 ${hasPlantPhotos ? 'space-y-6 lg:grid lg:grid-cols-5 lg:items-start lg:gap-6 lg:space-y-0' : 'space-y-6'}`}>
-        {/* 植物画像ギャラリー（昆虫ページと同様、写真を解説より先に出す） */}
+      {/* スマホでは名前、写真、関係、特徴の順。PCでは昆虫詳細と同じ3対2の配置。 */}
+      <div className={`mb-10 md:mb-12 ${hasPlantPhotos ? 'flex flex-col gap-4 lg:grid lg:grid-cols-5 lg:items-start lg:gap-6' : 'space-y-4'}`}>
         {hasPlantPhotos && (
           <section
             id="plant-photos"
             aria-label={isEnglish ? 'Plant photographs' : '植物の写真'}
-            className="scroll-mt-24 lg:sticky lg:top-24 lg:col-span-3"
+            className="min-w-0 scroll-mt-24 lg:sticky lg:top-24 lg:col-span-3"
           >
             <PlantImageGallery images={plantImages} plantName={decodedPlantName} locale={locale} onUnavailable={handlePhotosUnavailable} />
           </section>
         )}
 
-        {/* 情報セクション */}
-        <div className="space-y-4 lg:col-span-2">
-          {/* 概要セクション（和名＋学名のみ） */}
-          <div id="basic-info" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden p-6 scroll-mt-24">
-          {/* 学名は単語間で自然に折り返す（nowrapだと長い亜種名でモバイル幅からはみ出す） */}
-          <h1 className="text-3xl font-bold text-slate-800 dark:text-slate-100 text-left [overflow-wrap:anywhere]">
-            {isEnglish
-              ? formatPlantScientificNameReact(primaryPlantName, { allowWrap: true })
-              : /^[\u3040-\u30ff\u3400-\u9fff]/.test(decodedPlantName)
-                ? decodedPlantName
-                : formatPlantScientificNameReact(displayLatin, { allowWrap: true })}
-          </h1>
-          {/* h1が和名フォールバックのときは「Japanese name: 同じ和名」の重複表示を避ける */}
-          {isEnglish && japaneseReference && primaryPlantName !== decodedPlantName && (
-            <div className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-              {japaneseReference}
+        <div key={decodedPlantName} className={hasPlantPhotos ? 'contents lg:block lg:col-span-2 lg:min-w-0 lg:space-y-4' : 'space-y-4'}>
+          <div id="basic-info" className="order-first min-w-0 rounded-card border border-line bg-surface shadow-e1 overflow-hidden p-4 sm:p-6 scroll-mt-24">
+            <div className="relative">
+              <h1 className={`text-2xl sm:text-3xl font-bold text-slate-800 dark:text-slate-100 text-left [overflow-wrap:anywhere]${showAliases ? ' pr-24' : ''}`}>
+                {isEnglish
+                  ? formatPlantScientificNameReact(primaryPlantName, { allowWrap: true })
+                  : /^[\u3040-\u30ff\u3400-\u9fff]/.test(decodedPlantName)
+                    ? decodedPlantName
+                    : formatPlantScientificNameReact(displayLatin, { allowWrap: true })}
+              </h1>
+              {showAliases && (
+                <details className="group">
+                  <summary className="absolute -top-1 right-0 flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-xs font-medium text-ink-muted hover:underline [&::-webkit-details-marker]:hidden">
+                    別名 {displayAliasNames.length}件
+                    <ChevronDownIcon className="h-4 w-4 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="mt-2 text-sm text-ink-muted [overflow-wrap:anywhere]">{displayAliasNames.join('、')}</p>
+                </details>
+              )}
             </div>
-          )}
-          {!isEnglish && displayAliasNames.length > 0 && (
-            <div className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-              <span className="font-medium">別名:</span> {displayAliasNames.join('、')}
-            </div>
-          )}
-          {!isEnglish && plantScientificName && (
-            <div className="mt-1 text-left text-slate-600 dark:text-slate-300 text-lg [overflow-wrap:anywhere]">
-              {formatPlantScientificNameReact(plantScientificName, { allowWrap: true })}
-            </div>
-          )}
+            {(showJapaneseName || showScientificName || showSummary) && (
+              <div className="mt-1 flex flex-wrap items-center justify-between gap-x-2 text-slate-600 dark:text-slate-300 sm:mt-3">
+                {showJapaneseName && <div className="text-sm">{japaneseReference}</div>}
+                {showScientificName && (
+                  <div className="text-left text-lg sm:text-xl sm:leading-[1.7] [overflow-wrap:anywhere]">
+                    {formatPlantScientificNameReact(plantScientificName, { allowWrap: true })}
+                  </div>
+                )}
+                {showSummary && (
+                  <div className="-my-1.5 lg:hidden">
+                    <PlantInsectLink>{isEnglish ? `Insects (${totalInsectCount})` : `昆虫 ${totalInsectCount}種`}</PlantInsectLink>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
-
+          {showSummary && (
+            <PlantInsectSummary relations={relations} total={totalInsectCount}
+              targetNames={targetNames} normalizedTargets={normalizedTargets} locale={locale} />
+          )}
+          {hasPlantPhotos && plantProfileFacts.length > 0 && (
+            <PlantFeatures facts={plantProfileFacts} profile={plantProfile} isEnglish={isEnglish} compact />
+          )}
           {isProfileFirst && profileSections}
         </div>
       </div>
@@ -675,13 +699,12 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       {/* この植物を利用する昆虫一覧（カード表示）。静的HTMLにも同じ一覧を出し、画面のJSが動いたときに下の解説がずれないようにする */}
       {(!firstPaint || (hasRelatedInsects && !isTaxonPage)) && (
       <div id="related-insects" className="mb-10 scroll-mt-24">
-        {/* 記録があるときは「食草・寄主として利用する昆虫（◯種）」「訪花で利用する昆虫（◯種）」などを欄の見出しにする */}
         {!hasRelatedInsects && (
           <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-8 flex items-center">
             <svg className="w-8 h-8 mr-3 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
             </svg>
-            {isEnglish ? 'Related insects' : '関連する昆虫'}
+            {isEnglish ? 'Related insects' : '関連昆虫'}
           </h2>
         )}
         {observationGuide && (
@@ -733,7 +756,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             {hostPlantInsects.length > 0 && (
               <PlantInsectList
                 key={`host-${locale}-${decodedPlantName}`}
-                title={isEnglish ? 'Insects using this plant as a host' : '食草・寄主として利用する昆虫'}
+                title={isEnglish ? 'Insects using this plant as a host' : '食草・寄主'}
                 titleClassName="text-emerald-800 dark:text-emerald-200"
                 groups={hostInsectGroups}
                 total={hostPlantInsects.length}
@@ -752,7 +775,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             {flowerVisitInsects.length > 0 && (
               <PlantInsectList
                 key={`flower-${locale}-${decodedPlantName}`}
-                title={isEnglish ? 'Insects recorded as flower visitors' : '訪花で利用する昆虫'}
+                title={isEnglish ? 'Insects recorded as flower visitors' : '訪花'}
                 titleClassName="text-rose-700 dark:text-rose-300"
                 groups={flowerInsectGroups}
                 total={flowerVisitInsects.length}
@@ -792,7 +815,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             {deadLeafInsects.length > 0 && (
               <section id="dead-leaf-insects" className="scroll-mt-24">
                 <h2 className="mb-2 text-lg font-semibold text-amber-800 dark:text-amber-200">
-                  {isEnglish ? 'Insects using dead leaves of this plant' : '枯れ葉を利用する昆虫'}{' '}
+                  {isEnglish ? 'Insects using dead leaves of this plant' : '枯れ葉の利用'}{' '}
                   <span className="text-base font-medium">({deadLeafInsects.length}{isEnglish ? '' : '種'})</span>
                 </h2>
                 <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">

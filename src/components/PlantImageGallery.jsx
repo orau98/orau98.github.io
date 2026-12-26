@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { MagnifyingGlassPlusIcon } from '@heroicons/react/24/outline';
 import ImageModal from './ImageModal';
 import { isEnglishLocale } from '../utils/locale';
 import { preparePlantGalleryImages } from '../utils/plantGalleryImages.js';
@@ -73,92 +74,61 @@ const PlantImageGallery = ({ images, plantName = '', locale = 'ja', onUnavailabl
 
   return (
     <>
-      <div className="space-y-6">
-        {/* Main large image */}
+      <div className="overflow-hidden rounded-card border border-line bg-surface shadow-xl">
         {mainImage && (
-          <div className="relative">
-            <button
-              type="button"
-              className="group relative block w-full text-left bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-900"
-              onClick={() => handleImageClick(mainImage)}
-              aria-label={isEnglish ? `Open enlarged photo of ${plantName || mainImage.label || mainImage.alt}` : `${plantName || mainImage.alt}の写真を拡大表示`}
-            >
-              <div className="relative w-full bg-slate-100 dark:bg-slate-900 overflow-hidden aspect-[16/10] min-h-[200px] md:min-h-[300px] lg:min-h-[400px]">
-                <img
-                  src={mainImage.finalSrc}
-                  alt={isEnglish ? `${plantName || mainImage.label || mainImage.alt} photograph` : `${mainImage.alt}の写真`}
-                  width="1600"
-                  height="1000"
-                  className="w-full h-full object-contain"
-                  onError={(event) => handleImageError(mainImage.id, event)}
-                  // モバイルでは写真ファーストの最上部＝LCP要素なのでlazyにしない
-                  loading="eager"
-                  fetchPriority="high"
-                />
-                
-                {/* Elegant gradient overlay on hover */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100"></div>
-                
-                {/* Image label overlay */}
-                {/* DOM順でh1より前に来るギャラリー内のラベルは見出しにしない（h3→p）。
-                    見出しアウトラインがh3→h1と逆転するのを防ぐ */}
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-6 transform translate-y-full group-hover:translate-y-0">
-                  <p className="text-white font-bold text-xl drop-shadow-lg">{mainImage.label}</p>
-                  <p className="text-white/90 text-sm drop-shadow-md mt-1">{isEnglish ? 'Click to enlarge' : 'クリックで拡大表示'}</p>
-                </div>
-              </div>
-            </button>
-          </div>
+          <button
+            type="button"
+            className="group relative block aspect-[4/3] w-full cursor-zoom-in bg-slate-100 focus-visible:outline-offset-[-4px] dark:bg-slate-900"
+            onClick={() => handleImageClick(mainImage)}
+            aria-label={isEnglish ? `Open enlarged photo of ${plantName || mainImage.label || mainImage.alt}` : `${plantName || mainImage.alt}の写真を拡大表示`}
+          >
+            <img
+              src={mainImage.finalSrc}
+              alt={isEnglish ? `${plantName || mainImage.label || mainImage.alt} photograph` : `${mainImage.alt}の写真`}
+              width="1200"
+              height="900"
+              className="h-full w-full object-contain"
+              onError={(event) => handleImageError(mainImage.id, event)}
+              loading="eager"
+              fetchPriority="high"
+            />
+            <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-black/60 px-2.5 py-1.5 text-xs font-medium text-white group-hover:bg-black/80">
+              <MagnifyingGlassPlusIcon className="h-4 w-4" aria-hidden="true" />
+              {isEnglish ? 'Enlarge' : '拡大'}
+            </span>
+          </button>
         )}
-
-        {/* Thumbnail gallery */}
         {availableImages.length > 1 && (
-          <div className="space-y-3">
-            <p className="text-lg font-semibold text-emerald-700 dark:text-emerald-300">
-              {isEnglish ? 'More photos' : 'その他の写真'}
-            </p>
-            <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-              {availableImages.map((image) => (
-                <button
-                  key={image.id}
-                  type="button"
-                  className={`group relative w-full text-left bg-white dark:bg-slate-800 rounded-lg overflow-hidden shadow-md hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-900 ${
-                    mainImage?.finalSrc === image.finalSrc 
-                      ? 'ring-3 ring-emerald-500 ring-offset-2 dark:ring-offset-slate-900' 
-                      : ''
-                  }`}
-                  onClick={() => {
-                    setMainImage(image);
-                    setSelectedImage(image);
-                  }}
-                  aria-label={isEnglish ? `Show ${image.label} as the main image` : `${image.label}をメイン画像に表示`}
-                >
-                  <div className="relative aspect-square bg-slate-100 dark:bg-slate-900">
-                    <img 
-                      src={image.finalSrc}
-                      alt={isEnglish ? `${image.label || plantName || image.alt} photograph` : `${image.alt}の写真`}
-                      width="400"
-                      height="400"
-                      className="w-full h-full object-contain"
-                      onError={(event) => handleImageError(image.id, event)}
-                      loading="lazy"
-                    />
-                    {mainImage?.finalSrc === image.finalSrc && (
-                      <div className="absolute inset-0 bg-emerald-500/20"></div>
-                    )}
-                  </div>
-                  <div className="p-2">
-                    <p className="text-xs font-medium text-center text-emerald-700 dark:text-emerald-300 truncate">
-                      {image.label}
-                    </p>
-                  </div>
-                </button>
-              ))}
-            </div>
+          <div className="flex gap-2 overflow-x-auto p-2 sm:gap-3 sm:px-3 sm:py-2.5">
+            {availableImages.map((image) => (
+              <button
+                key={image.id}
+                type="button"
+                className={`flex shrink-0 items-center gap-1.5 rounded-xl border py-1 pl-1 pr-2 text-xs font-semibold sm:gap-2 sm:pr-3 sm:text-sm ${
+                  mainImage?.id === image.id
+                    ? 'border-emerald-600 text-emerald-800 dark:text-emerald-300'
+                    : 'border-line text-ink-muted hover:border-emerald-300'
+                }`}
+                onClick={() => setMainImage(image)}
+                aria-pressed={mainImage?.id === image.id}
+                aria-label={isEnglish ? `Show ${image.label} as the main image` : `${image.label}をメイン画像に表示`}
+              >
+                <img
+                  src={image.finalSrc}
+                  alt=""
+                  width="400"
+                  height="300"
+                  className="h-9 w-12 rounded-lg bg-slate-100 object-contain sm:h-[54px] sm:w-[72px] dark:bg-slate-900"
+                  onError={(event) => handleImageError(image.id, event)}
+                  loading="lazy"
+                />
+                <span>{image.label}</span>
+              </button>
+            ))}
           </div>
         )}
       </div>
-      
+
       <ImageModal
         image={selectedImage}
         isOpen={modalOpen}

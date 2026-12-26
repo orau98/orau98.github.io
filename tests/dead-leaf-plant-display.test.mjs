@@ -53,16 +53,16 @@ test('植物詳細の画面で食草と枯れ葉の種名リンクを両言語�
       assert.ok(body.includes(locale === 'ja' ? '食草 1種' : 'Host use 1'));
       assert.ok(body.includes(locale === 'ja' ? '枯れ葉 1種' : 'Dead leaves 1'));
       const dead = body.match(/<section id="dead-leaf-insects"[^>]*>([\s\S]*?)<\/section>/)?.[1];
-      assert.ok(dead?.includes(locale === 'ja' ? '枯れ葉を利用する昆虫' : 'Insects using dead leaves'));
+      assert.ok(dead?.includes(locale === 'ja' ? '枯れ葉の利用' : 'Insects using dead leaves'));
       const mothHref = 'href="' + buildInsectPath(moth, locale) + '"';
       const beetleHref = 'href="' + buildInsectPath(beetle, locale) + '"';
       assert.ok(dead.includes(mothHref));
       assert.ok(!dead.includes(beetleHref));
-      const hostHeading = locale === 'ja' ? '食草・寄主として利用する昆虫' : 'Insects using this plant as a host';
+      const hostHeading = locale === 'ja' ? '食草・寄主' : 'Insects using this plant as a host';
       const host = body.slice(body.indexOf(hostHeading), body.indexOf('<section id="dead-leaf-insects"'));
       assert.ok(host.includes(beetleHref));
       assert.ok(!host.includes(mothHref));
-      assert.ok(!body.includes(locale === 'ja' ? '訪花で利用する昆虫' : 'Insects recorded as flower visitors'));
+      assert.ok(!body.includes('id="flower-insects"'));
       if (locale === 'ja') {
         assert.ok(body.includes('枯れ葉での飼育'));
         assert.ok(body.includes('第3巻252頁'));
@@ -75,5 +75,20 @@ test('植物詳細の画面で食草と枯れ葉の種名リンクを両言語�
     assert.ok(both.includes(locale === 'ja' ? '関連 1種' : '1 species'));
     assert.ok(both.includes(locale === 'ja' ? '食草 1種' : 'Host use 1'));
     assert.ok(both.includes(locale === 'ja' ? '枯れ葉 1種' : 'Dead leaves 1'));
+    assert.ok(!both.includes('data-insect-summary'), '写真なしでは一覧の直前に同じ件数を繰り返さない');
+
+    const firstPaint = { plantImageFilenames: [plant + '＿葉表'] };
+    const pictured = render({ firstPaint, moths: [{ ...moth, hostPlantsDetailed: [leafRecord, beetleRecord] }] });
+    const summary = pictured.match(/<section data-insect-summary[\s\S]*?<\/section>/)?.[0];
+    assert.ok(summary?.includes(locale === 'ja' ? '関連昆虫' : 'Related insects'));
+    assert.ok(summary.includes(locale === 'ja' ? '1種' : '1 species') && !summary.includes(locale === 'ja' ? '2種' : '2 species'));
+    for (const id of ['host-insects', 'dead-leaf-insects']) {
+      assert.ok(summary.includes(`href="#${id}"`) && pictured.includes(`id="${id}"`), '関係別に一覧へ移動できる');
+    }
+    assert.ok(!summary.includes('href="#flower-insects"'));
+    const hostOnly = render({ firstPaint, moths: [{ ...moth, hostPlantsDetailed: [beetleRecord, { ...leafRecord, name: '別の植物' }] }] });
+    const preview = hostOnly.match(/<section data-insect-summary[\s\S]*?<\/section>/)?.[0];
+    assert.ok(preview?.includes(locale === 'ja' ? '出典 1件' : 'Sources (1)'), '別の植物の出典は含めない');
+    assert.ok(!render({ firstPaint, moths: [] }).includes('data-insect-summary'));
   }
 });

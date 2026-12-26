@@ -55,7 +55,10 @@ export function createProfileIconSprite(spriteUrl) {
         && fixedDimensions(attrs) && body && containsOnlyGeometry(body)) {
       const key = viewBox + '>' + body;
       const id = 'i' + createHash('sha256').update(key).digest('base64url').slice(0, 5);
-      const instance = open.replace(/\s+viewBox="[^"]*"/, '') + `<use href="${href}#${id}"/></svg>`;
+      // In HTML the <svg> element already selects the SVG namespace. Only
+      // the shared, standalone SVG file needs the explicit declaration.
+      const instance = open.replace(/\s+viewBox="[^"]*"/, '')
+        .replace(' xmlns="http://www.w3.org/2000/svg"', '') + `<use href="${href}#${id}"/></svg>`;
       if (instance.length < original.length) {
         const symbol = `<symbol id="${id}" viewBox="${viewBox}">${body}</symbol>`;
         if (symbols.has(id) && symbols.get(id) !== symbol) throw new Error('SVG symbol hash collision: ' + id);

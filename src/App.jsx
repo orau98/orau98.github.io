@@ -359,7 +359,7 @@ function App({ onProfileHydrated } = {}) {
       </main>
       {!hydratingProfile && (
         <>
-          <FloatingActionButton />
+          {!plantRoute && <FloatingActionButton />}
           {/* 404ページには広告を掲載しない */}
           {!isCatchAllRoute && (
             <ManualAdSlot

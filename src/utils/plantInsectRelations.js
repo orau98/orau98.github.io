@@ -33,7 +33,7 @@ export const collectPlantRelationMembers = ({
   return { hosts: collect(hostPlants), flowers: collect(flowerVisitPlants), deadLeaves: collect(deadLeafPlants), collecting };
 };
 
-const createTargetPlantMatcher = (targetNames, normalizedTargets) => (plant) => {
+export const createTargetPlantMatcher = (targetNames, normalizedTargets) => (plant) => {
   if (typeof plant !== 'string' || !plant) return false;
   if (targetNames.includes(plant)) return true;
   const normalizedPlant = normalizePlantKey(plant);
