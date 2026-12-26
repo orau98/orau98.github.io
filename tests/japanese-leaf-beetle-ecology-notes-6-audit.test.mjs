@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import {sourceRoles,projectSourceRolesPriorRaw} from './helpers/twenty-first-source-role-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -54,7 +55,9 @@ function makePendingFixture() {
   const normalizedDir = path.join(dataRoot, 'normalized_data');
   fs.mkdirSync(normalizedDir);
   for (const fileName of ['insects.csv', ...Object.values(TABLES).map((table) => table.fileName)]) {
-    fs.copyFileSync(path.join(ROOT, 'normalized_data', fileName), path.join(normalizedDir, fileName));
+    const input = fs.readFileSync(path.join(ROOT, 'normalized_data', fileName));
+    fs.writeFileSync(path.join(normalizedDir, fileName), fileName === 'insects.csv'
+      ? beforeAdultEcologyRaw(input, 'insects') : input);
   }
   for (const {fileName} of Object.values(TABLES)) {
     const file=path.join(normalizedDir,fileName);
@@ -299,6 +302,8 @@ test('canonical host merges cannot mask a mixed successor or a one-cell source6 
     }
     // This is an explicitly historical whole-July transaction, not a mixed
     // latest-host/rolled-back-note fixture. First rewind the exact new stage.
+    const insectFile = path.join(dir, 'insects.csv');
+    fs.writeFileSync(insectFile, beforeAdultEcologyRaw(fs.readFileSync(insectFile), 'insects'));
     for(const tableName of ['hostplants','general_notes']){
       const historical=projectSourceRolesPriorRaw(fs.readFileSync(path.join(ROOT,'normalized_data',tableName+'.csv')),tableName,{strict:true});
       fs.writeFileSync(path.join(dir,tableName+'.csv'),historical);

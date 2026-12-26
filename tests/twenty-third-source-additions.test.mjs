@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw, beforeEcologyBibliography } from './helpers/adult-ecology-history.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -15,7 +16,10 @@ test('41 approved later source and integrity actions preserve exact predecessor,
   const counts={insects:8,hostplants:27,general_notes:6};let delta=0,strict=0;
   for(const [table,f] of Object.entries(later40.tables)){
     assert.equal(f.rows.length,counts[table]);
-    const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+    const live=read('normalized_data/'+table+'.csv');
+    assert.deepEqual(live,read('public/'+table+'.csv'));
+    const raw=beforeAdultEcologyRaw(live,table);
+    assert.equal(sha(raw),f.after_sha256);
     const prior=projectLater40PriorRaw(raw,table,{strict:true});assert.equal(sha(prior),f.before_sha256);
     const a=rows(raw),b=rows(prior);assert.deepEqual(projectLater40PriorRows(a,table),b);
     assert.equal(a.length,f.after_count);assert.equal(b.length,f.before_count);
@@ -43,7 +47,7 @@ test('41 approved later source and integrity actions preserve exact predecessor,
   assert.equal(H.filter(r=>r.insect_id==='species-21539').length,2,'already published Longistigma records must not duplicate');
 });
 test('23 exact bibliography entries and two existing locator updates resolve and reverse exactly',()=>{
-  const f=later40.bibliography,bytes=read('src/utils/bibliographySupplement.js');assert.equal(sha(bytes),f.after_sha256);
+  const f=later40.bibliography,bytes=beforeEcologyBibliography(read('src/utils/bibliographySupplement.js'));assert.equal(sha(bytes),f.after_sha256);
   assert.equal(sha(projectLater40PriorBib('src/utils/bibliographySupplement.js',bytes,{strict:true})),f.before_sha256);
   assert.throws(()=>projectLater40PriorBib('src/utils/bibliographySupplement.js',Buffer.concat([bytes,Buffer.from('\n')]),{strict:true}));
   assert.equal(f.additions.length,23);assert.equal(f.updates.length,2);

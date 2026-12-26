@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import Papa from 'papaparse';
+import { readAdultEcologyAudit } from './adultEcologyHistory.mjs';
 
 // These ledgers describe disjoint rechecks after the 4,664-note moth pass.
 // Never replay their historical values into current data. The earlier
@@ -648,6 +649,24 @@ export function butterflyNoteHistory(rows) {
     assert.ok(record_id && !notes.has(record_id), 'Duplicate butterfly note ID');
     notes.set(record_id, { record_id, insect_id, note_type, content, reference, page, year });
   }
+  // 同じ版の蝶類の全行が揃う場合だけ、12月の前回監査の入力へ戻す。
+  // 部分適用の混在を認めず、呼び出し元の行は書き換えない。
+  const audit = readAdultEcologyAudit();
+  const reviewedCount = notes.size;
+  let reviewedDelta = 0;
+  if (population(notes) === audit.butterfly_notes_sha256) {
+    for (const { source, rows: changes } of audit.reviews) {
+      if (source !== 'butterfly') continue;
+      for (const { before, after } of changes) {
+        const key = (before || after).record_id;
+        assert.deepEqual(notes.get(key), after ?? undefined);
+        if (before) notes.set(key, before);
+        else notes.delete(key);
+      }
+    }
+    reviewedDelta = reviewedCount - notes.size;
+    assert.equal(population(notes), '5f958f926c0749d7b1ba847f28cbd22b1437149903d17a0d914c1b0e99c332f9');
+  }
   let archivedDuplicate = false;
   // The later audit archives the mistaken adjacent-species season only.
   // Restore it only inside the exact authenticated historical population;
@@ -687,7 +706,7 @@ export function butterflyNoteHistory(rows) {
     'Butterfly guide population drifted or mixes historical and current records');
   const stage = verifyBatch('bt250', loadBatch('bt250'), prior);
   assert.equal(population(stage.prior), '3ab5bfb2c2fb17b7099874410efbbd0004dd8689bb5fa237cd6364260ac2d5c0');
-  return { ...stage, archivedDuplicate };
+  return { ...stage, archivedDuplicate, reviewedDelta };
 }
 
 

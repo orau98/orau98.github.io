@@ -42,7 +42,27 @@ test('イチモンジセセリは正準IDだけをデータ表に保持する', 
 
 test('旧IDは正準IDへのtaxonomy mergeとして保持する', () => {
   const redirects = loadButterflyMergedTaxonRedirects(AUDIT_PATH);
-  assert.equal(redirects.length, 3);
+  assert.equal(redirects.length, 8);
+  assert.deepEqual(redirects.slice(3).map(row => [row.duplicateId, row.canonicalId]), [
+    ['species-20374', 'species-20373'],
+    ['species-20383', 'species-20382'],
+    ['species-20398', 'species-20397'],
+    ['species-20420', 'species-20419'],
+    ['species-20430', 'species-20434'],
+  ]);
+  for (const folder of ['normalized_data', 'public']) {
+    const master = readCsv(folder + '/insects.csv');
+    const linked = [...readCsv(folder + '/hostplants.csv'), ...readCsv(folder + '/general_notes.csv')];
+    for (const row of redirects.slice(3)) {
+      assert.equal(row.legacyRouteName, row.duplicateId);
+      assert.equal(row.skipEnglishScientificRedirect, true);
+      const matching = master.filter(t => t.japanese_name === row.legacyJapaneseName);
+      assert.deepEqual(matching.map(t => t.insect_id), [row.canonicalId]);
+      assert.ok(!matching[0].synonyms.includes(row.legacyScientificName));
+      assert.ok(![...master, ...linked].some(t => t.insect_id === row.duplicateId));
+      assert.ok(linked.some(t => t.insect_id === row.canonicalId));
+    }
+  }
   assert.deepEqual(
     {
       duplicateId: redirects[0].duplicateId,

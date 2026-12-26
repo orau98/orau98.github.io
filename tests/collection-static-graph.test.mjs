@@ -1,3 +1,4 @@
+import { beforeSakabeConsolidation } from './helpers/adult-ecology-history.mjs';
 import {projectToPriorPrey11} from './helpers/nonplant-data11-successor.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -23,11 +24,11 @@ test('graph only emits feeding/flower edges on the same plant, never collection 
   assert.equal(getFoodWebPlantRole({...input[1],isFlowerVisit:true},'アマシバ'),null);
   assert.equal(getFoodWebPlantRole(input[2],'カワラタケ'),null);
 });
-test('no graph edge for any of the four original and three source-audited collection records',()=>{
+test('no food-web edge for original and source-audited collection records',()=>{
   const b=readFileSync(new URL('../normalized_data/hostplants.csv',import.meta.url),'utf8');
   const all=Papa.parse(b,{header:true,skipEmptyLines:true}).data;
   // Preserve the historic population and explicitly check three exact later collection successors.
-  const prior=projectToPriorPrey11(all);
+  const prior=projectToPriorPrey11(beforeSakabeConsolidation(all));
   const rows=all.filter((x)=>x.observation_type==='採集植物');
   const addedPrey=rows.filter(r=>prior.find(x=>x.record_id===r.record_id).observation_type!=='採集植物');
   assert.deepEqual(addedPrey.map(r=>r.record_id).sort(),['hostplant-002982','hostplant-002983','hostplant-913230']);
@@ -39,7 +40,7 @@ test('no graph edge for any of the four original and three source-audited collec
   assert.equal(sugi165.id,'hostplant-906664');
   assert.equal(sugi165.after.observation_type,'採集植物');
   assert.deepEqual(all.find(r=>r.record_id===sugi165.id),sugi165.after);
-  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707',...added.map(c=>c.id),...addedPrey.map(c=>c.record_id),sugi165.id].sort());
+  assert.deepEqual(rows.map(r=>r.record_id).sort(),['hostplant-004721','hostplant-tamamushi-10116-ryukyu-enoki','hostplant-tamamushi-21767-yachidamo','hostplant-906707',...added.map(c=>c.id),...addedPrey.map(c=>c.record_id),sugi165.id,'hostplant-912967','host-B1B7-20251121002628-0211'].sort());
   assert.equal(rows.map(normalizeHostRecord).filter(r=>getFoodWebPlantRole(r,r.name)).length,0);
 });
 test('static collection evidence filters by role and alias and escapes untrusted record text',()=>{

@@ -1,3 +1,4 @@
+import { beforeSakabeConsolidation } from './helpers/adult-ecology-history.mjs';
 import {projectJhj22Predecessor} from './helpers/jhj22-successor.mjs';
 // tests/nonplant-data11-successor.test.mjs (draft; no repo writes)
 import test from 'node:test';
@@ -13,8 +14,8 @@ import {getHostPlantNoteCleanup} from '../src/utils/publicHostPlantNotes.js';
 const fixture=JSON.parse(fs.readFileSync(new URL('../data/source_audits/nonplant-data11-exact-2026-12-23.json',import.meta.url)));
 const read=name=>toObjects(parseCsv(fs.readFileSync(new URL(name,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
 test('all 11 independent corrections remain exact; public normalized mirror and hold match',()=>{
- const rows=read('../normalized_data/hostplants.csv');
- assert.deepEqual(rows,read('../public/hostplants.csv'));
+ const rows=beforeSakabeConsolidation(read('../normalized_data/hostplants.csv'));
+ assert.deepEqual(rows,beforeSakabeConsolidation(read('../public/hostplants.csv')));
  const byId=new Map(rows.map(r=>[r.record_id,r]));
  assert.equal(byId.size,rows.length);
  assert.equal(fixture.rows.length,11);
@@ -32,7 +33,7 @@ test('all 11 independent corrections remain exact; public normalized mirror and 
  assert.deepEqual(changed,fixture.overlaps.map(r=>r.id).sort());
 });
 test('individual rollback and each 9-field mutant fail the successor guard',()=>{
- const rows=read('../normalized_data/hostplants.csv'),index=new Map(rows.map((r,i)=>[r.record_id,i]));
+ const rows=beforeSakabeConsolidation(read('../normalized_data/hostplants.csv')),index=new Map(rows.map((r,i)=>[r.record_id,i]));
  projectToPriorJhj208(rows);
  for(const {before,after} of fixture.rows){
    const i=index.get(after.record_id);
@@ -43,7 +44,7 @@ test('individual rollback and each 9-field mutant fail the successor guard',()=>
 });
 
 test('eight exact non-feeding/dead-leaf/lichen role corrections only; independent same-plant feeding survives',()=>{
- const rows=read('../normalized_data/hostplants.csv');
+ const rows=beforeSakabeConsolidation(read('../normalized_data/hostplants.csv'));
  const prior=projectToPriorPrey11(rows);
  const expected=new Map([
   ['hostplant-913230','collection'],['hostplant-002982','collection'],['hostplant-002983','collection'],

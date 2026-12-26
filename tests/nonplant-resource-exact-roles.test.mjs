@@ -144,7 +144,7 @@ const expected = [
   "hostplant-901250",
   "hostplant-901251",
   "hostplant-901291",
-  "hostplant-907877",
+  // hostplant-907877 はイボタコスガ自身の和名の誤登録（標準図鑑Ⅲ 161頁）。
   "hostplant-912599",
   "hostplant-912600"
 ];
@@ -184,6 +184,7 @@ test('only verified exact resource names leave host classification; full-data ro
       assert(!getPlantUsage(info).hostPlants.includes(b.name),row.record_id);
     }else assert.deepEqual(a,b,row.record_id);
   });
+  assert.ok(!rows.some(r => r.record_id === 'hostplant-907877'));
   assert.deepEqual(changed.sort(),expected);
   assert.equal(rolePairs.get('host→other'), expected.length);
   assert.equal([...rolePairs].filter(([key])=>{const [a,b]=key.split('→');return a===b;}).reduce((sum,[,n])=>sum+n,0), rows.length-expected.length);
@@ -198,7 +199,10 @@ test('only verified exact resource names leave host classification; full-data ro
     const i=rows.findIndex(r=>r.record_id===id);
     assert(i>=0,id);assert.deepEqual(before[i],after[i],id);
   }
-  for(const [id,nonplant,living] of [['species-0638','イボタコスガ','ミヤマイボタ'],['species-4737','地衣類','苔類'],['species-0255','ヒトクチタケ',null],['species-0236','エビタケ',null],['species-0268','鰹節',null]]){
+  const ibota = grouped(after, 'species-0638');
+  assert.deepEqual(getSubstrateLabels(ibota), []);
+  assert.deepEqual(getPlantUsage(ibota).hostPlants, ['ミヤマイボタ']);
+  for(const [id,nonplant,living] of [['species-4737','地衣類','苔類'],['species-0255','ヒトクチタケ',null],['species-0236','エビタケ',null],['species-0268','鰹節',null]]){
     const info=grouped(after,id);
     assert(getSubstrateLabels(info).some(s=>s===nonplant||s.startsWith(nonplant+'（')),id);
     assert(!getPlantUsage(info).hostPlants.includes(nonplant),id);

@@ -10,8 +10,8 @@
     "source_pdf_sha256": "910e84199b94a18ab81071d5c7019655b20c03589eb1e8fbd7d668414eba0c5c"
   },
   "counts": {
-    "mappings": 3,
-    "duplicate_taxon_deletions": 3,
+    "mappings": 8,
+    "duplicate_taxon_deletions": 8,
     "duplicate_hostplant_deletions": 8,
     "duplicate_note_deletions": 1
   },
@@ -42,6 +42,56 @@
       "taxon_group": "butterfly",
       "decision": "correct_misassigned_taxon",
       "evidence": "『日本産蝶類標準図鑑』p.296–297の見出しは Badamia exclamationis。寄主4件は正準IDに収録済み。旧IDの成虫出現月には根拠がなく、八重山の多化性と栽培アセロラでの発生を生態情報に記録した。"
+    },
+    {
+      "duplicate_id": "species-20374",
+      "canonical_id": "species-20373",
+      "japanese_name": "ツマジロウラジャノメ",
+      "scientific_name": "Lasiommata epimenides",
+      "taxon_group": "butterfly",
+      "decision": "correct_misassigned_taxon",
+      "evidence": "『日本産蝶類標準図鑑』262-263頁。同じ種解説に対応した旧IDを Lasiommata deidamia に集約。旧行の単純な7〜8月を地域別の記載に置き換えた。"
+    },
+    {
+      "duplicate_id": "species-20383",
+      "canonical_id": "species-20382",
+      "japanese_name": "クロヒカゲモドキ",
+      "scientific_name": "Lethe kansa",
+      "taxon_group": "butterfly",
+      "decision": "correct_misassigned_taxon",
+      "evidence": "『日本産蝶類標準図鑑』274-275頁。同じ種解説に対応した旧IDを Lethe marginalis に集約。図鑑の著者年は1860、既存の正準行は1861。資料間に相違があるため、正準行の年には手を加えない。"
+    },
+    {
+      "duplicate_id": "species-20398",
+      "canonical_id": "species-20397",
+      "japanese_name": "ツマムラサキマダラ",
+      "scientific_name": "Euploea tulliolus Fabricius, 1793",
+      "taxon_group": "butterfly",
+      "decision": "correct_misassigned_taxon",
+      "evidence": "『日本産蝶類標準図鑑』288-289頁。同じ種解説に対応した旧IDを Euploea mulciber に集約。旧IDに紐付く食草と注記はすでにない。"
+    },
+    {
+      "duplicate_id": "species-20420",
+      "canonical_id": "species-20419",
+      "japanese_name": "ヒメキマダラセセリ",
+      "scientific_name": "Ochlodes sylvanus",
+      "taxon_group": "butterfly",
+      "decision": "correct_misassigned_taxon",
+      "evidence": "『日本産蝶類標準図鑑』312頁。同じ種解説に対応した旧IDを Ochlodes ochraceus に集約。地域差を含む正準行の成虫期を維持。"
+    },
+    {
+      "duplicate_id": "species-20430",
+      "canonical_id": "species-20434",
+      "japanese_name": "ミヤマチャバネセセリ",
+      "scientific_name": "Polytremis mori",
+      "taxon_group": "butterfly",
+      "decision": "correct_misassigned_taxon",
+      "evidence": "『日本産蝶類標準図鑑』321頁。同じ種解説に対応した旧IDを Pelopidas jansonis に集約。旧IDの正しい食草と注記はすでに移動されている。"
     }
-  ]
+  ],
+  "supplement_2026_12_26": {
+    "reference": "日本産蝶類標準図鑑",
+    "source_pdf_sha256": "6120952c8c217fdb651b5f3e625a1a4a71cae050c2c8543d814084cc7c32a2b4",
+    "ledger": "data/source_audits/adult-ecology-2026-12-26.json"
+  }
 }

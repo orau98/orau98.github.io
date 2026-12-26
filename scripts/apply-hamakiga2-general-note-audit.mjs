@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
 
+import { priorNoteValues } from './lib/adultEcologyHistory.mjs';
 import { splitCsvRecordsWithDelimiters } from './lib/csvRecords.mjs';
 import { collectGeneralNoteIssues } from './lib/generalNoteQuality.mjs';
 
@@ -296,6 +297,7 @@ if (isSplit) {
   entries.sort(([left], [right]) => (left < right ? -1 : left > right ? 1 : 0));
   const digest = crypto.createHash('sha256').update(JSON.stringify(entries)).digest('hex');
   const allowed = new Set([
+    '50097fdd74cbc32baa23ee5011266bc064aa8944207cc84fe1a3525c7591531e', // 2026-12-26 recheck
     '41b086e72f91591c82f0ecebd610fb87f28a007e059c5a6ac039be232939b7ca', // post-split snapshot
     'a6e379ecf9e1359a577abe64776f687455429cde9dbddd6db466d82921e716bc', // 2026-12-15 recheck
   ]);
@@ -304,8 +306,12 @@ if (isSplit) {
     throw new Error('Unexpected or partial Hamakiga2 adult-season split');
   }
 }
+// 4種の再読版は上の全129行の照合を通ったものだけ、過去の台帳と照合する際に旧値を参照する。
+const priorNote = priorNoteValues(splitRows.map(row => row.values), indexes, 'hama2');
 const getLedgerContent = (item, id, content) => {
   if (!isSplit || item.note_type !== '生態情報') return content;
+  const current = byRecordId.get(id)?.values;
+  if (current && current[indexes.content] === content) content = priorNote(current)[indexes.content];
   const child = byRecordId.get(id + '-adult-season');
   if (!child) return content;
   if (

@@ -3284,6 +3284,16 @@ export const bibliography = [
     pages: '20-22',
     url: "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_20.pdf",
   },
+  {
+    key: 'kanagawa-ikimono-guide-2022',
+    title: 'かながわ生きもの調査ガイドブック',
+    editors: ['神奈川県自然環境保全課緑地・自然公園グループ'],
+    year: '2022',
+    note: '2019年8月発行、2022年3月更新',
+    publisher: '神奈川県',
+    url: 'https://www.pref.kanagawa.jp/documents/51739/202203_guidebook.pdf',
+    pageLinks: { 'p. 12': 'https://www.pref.kanagawa.jp/documents/51739/202203_guidebook.pdf#page=14' },
+  },
   ...additionalBibliography,
 ];
 

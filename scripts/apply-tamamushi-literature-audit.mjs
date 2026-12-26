@@ -1,3 +1,4 @@
+import { priorNoteValues } from './lib/adultEcologyHistory.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -387,6 +388,7 @@ const notesCsv = loadEditableCsv(NOTES_PATH, [
   'year',
 ]);
 const noteIndex = notesCsv.indexes;
+const priorNote = priorNoteValues(notesCsv.rows.map(item => item.row), noteIndex, 'tama');
 const addedNoteRows = [];
 let noteDeleted = 0;
 let noteUpdated = 0;
@@ -397,7 +399,7 @@ const activeNoteMatches = ({ insectId, noteType, content, reference }) => notesC
   !item.deleted
   && item.row[noteIndex.insect_id] === insectId
   && item.row[noteIndex.note_type] === noteType
-  && item.row[noteIndex.content] === content
+  && priorNote(item.row)[noteIndex.content] === content
   && item.row[noteIndex.reference] === reference
 ));
 
@@ -416,7 +418,7 @@ const matchesReviewedRevision = () => {
     .filter(({ row }) => revisedEcologyIds.has(row[noteIndex.insect_id])
       && row[noteIndex.note_type] === '生態情報'
       && row[noteIndex.reference] === '日本産タマムシ大図鑑')
-    .map(({ row }) => fields.map((key) => row[noteIndex[key]]))
+    .map(({ row }) => fields.map((key) => priorNote(row)[noteIndex[key]]))
     .sort(([a], [b]) => (a < b ? -1 : Number(a > b)));
   // Original input, intermediate July replacements and the approved July
   // rows carry no new page numbers. Continue the original migration for them.
@@ -520,6 +522,9 @@ for (const audit of auditRows.filter((row) => row.entity === 'general_note')) {
   }
 }
 
+if (notesCsv.rows.some(item => (item.changed || item.deleted) && priorNote(item.row) !== item.row)) {
+  throw new Error('Cannot overwrite a superseding ecology review');
+}
 const hostChanged = saveEditableCsv(HOSTPLANTS_PATH, hostCsv, addedHostRows);
 const noteChanged = saveEditableCsv(NOTES_PATH, notesCsv, addedNoteRows);
 

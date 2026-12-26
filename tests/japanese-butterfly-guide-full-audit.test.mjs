@@ -7,6 +7,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import { butterflyNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
 
@@ -48,10 +49,8 @@ function makePendingFixture() {
   const normalizedDir = path.join(dataRoot, 'normalized_data');
   fs.mkdirSync(normalizedDir);
   for (const { fileName } of Object.values(TABLES)) {
-    fs.copyFileSync(
-      path.join(ROOT, 'normalized_data', fileName),
-      path.join(normalizedDir, fileName),
-    );
+    const input = fs.readFileSync(path.join(ROOT, 'normalized_data', fileName));
+    fs.writeFileSync(path.join(normalizedDir, fileName), beforeAdultEcologyRaw(input, fileName.replace('.csv', '')));
   }
 
   for (const { fileName, idColumn, actions } of Object.values(TABLES)) {
@@ -181,7 +180,8 @@ test('112 exact actions apply across three tables and become byte-idempotent', (
     assert.equal(oviposition.page, '183');
     assert.equal(oviposition.content, 'ヒメトラノオに産卵した記録がある。');
     assert.equal(noteRows.filter((row) => row.reference === SOURCE).length, 250);
-    const currentHosts = readRows(path.join(ROOT, 'normalized_data/hostplants.csv')).rows;
+    const raw = fs.readFileSync(path.join(ROOT, 'normalized_data/hostplants.csv'));
+    const currentHosts = toObjects(parseCsv(beforeAdultEcologyRaw(raw, 'hostplants').toString('utf8')));
     assert.equal(
       hostRows.filter((row) => row.reference === SOURCE).length,
       currentHosts.filter((row) => row.reference === SOURCE).length,

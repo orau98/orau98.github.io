@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import {projectJhj40Predecessor} from './helpers/jhj40-successor.mjs';
 import {projectPages126Record} from './helpers/pages126-successor.mjs';
 import test from 'node:test';
@@ -8,7 +9,7 @@ import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getSourceLink,getReferenceMetaList} from '../src/utils/sourceLinks.js';
 const bytes=fs.readFileSync(new URL('../data/source_audits/dec23-source-link55-2026-12-23.json',import.meta.url));
 const {direct}=JSON.parse(bytes);
-const read=p=>toObjects(parseCsv(fs.readFileSync(new URL(p,import.meta.url),'utf8'))).map(({__recordIndex,...r})=>r);
+const read=p=>toObjects(parseCsv(beforeAdultEcologyRaw(fs.readFileSync(new URL(p,import.meta.url),'utf8'), 'hostplants'))).map(({__recordIndex,...r})=>r);
 const split=s=>String(s||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean);
 // Exact source-page successors; the original 55-entry ledger remains sealed.
 const ohnoSuccessors=new Map([

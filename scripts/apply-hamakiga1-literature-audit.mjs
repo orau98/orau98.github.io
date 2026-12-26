@@ -1,3 +1,4 @@
+import { priorNoteValues } from './lib/adultEcologyHistory.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -354,6 +355,7 @@ const noteCsv = loadEditableCsv(NOTES_PATH, [
   'record_id', 'insect_id', 'note_type', 'content', 'reference', 'page', 'year',
 ]);
 const ni = noteCsv.indexes;
+const priorNote = priorNoteValues(noteCsv.rows.map(item => item.row), ni, 'hama');
 const noteById = new Map();
 for (const item of noteCsv.rows) {
   const id = (item.row[ni.record_id] || '').trim();
@@ -399,9 +401,9 @@ for (const audit of auditRows.filter(row => row.entity === 'general_note')) {
       && (item.row[ni.content] || '') === audit.match_content);
     const approvedMatches = noteCsv.rows.filter(item => !item.deleted
       && (item.row[ni.insect_id] || '') === insectId
-      && (item.row[ni.note_type] || '') === noteType
+      && (priorNote(item.row)[ni.note_type] || '') === noteType
       && (item.row[ni.reference] || '') === SOURCE
-      && (item.row[ni.content] || '') === audit.approved_value);
+      && (priorNote(item.row)[ni.content] || '') === audit.approved_value);
     const editorialApproved = editorialApprovedByBaseContent.get([
       insectId,
       noteType,
@@ -409,9 +411,9 @@ for (const audit of auditRows.filter(row => row.entity === 'general_note')) {
     ].join('\0'));
     const supersedingMatches = editorialApproved ? noteCsv.rows.filter(item => !item.deleted
       && (item.row[ni.insect_id] || '') === insectId
-      && (item.row[ni.note_type] || '') === noteType
+      && (priorNote(item.row)[ni.note_type] || '') === noteType
       && (item.row[ni.reference] || '') === SOURCE
-      && (item.row[ni.content] || '') === editorialApproved) : [];
+      && (priorNote(item.row)[ni.content] || '') === editorialApproved) : [];
     if (oldMatches.length === 0 && approvedMatches.length === 1) continue;
     if (oldMatches.length === 0 && approvedMatches.length === 0 && supersedingMatches.length === 1) {
       noteSuperseded += 1;

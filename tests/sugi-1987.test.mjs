@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { checkSugi, projectSugi, projectFollowupHosts, notesBeforeSugi } from '../scripts/lib/sugi1987.mjs';
 import { getCompactReferenceMeta } from '../src/utils/sourceLinks.js';
-import { buildInsectDetailNotes } from '../src/utils/insectDetailNotes.js';
+import { isGenerationStatement } from '../src/utils/insectGenerations.js';
+import { buildInsectDetailNotes, parseInsectDetailSeason } from '../src/utils/insectDetailNotes.js';
 import { getDetailHostNames } from '../src/utils/relatedInsects.js';
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
 import fs from 'node:fs';
@@ -41,9 +42,33 @@ test('追加した幼虫食草は種ページに表示され、幼虫の観察�
   for (const host of hosts.values()) {
     assert.ok(getDetailHostNames(byId.get(host.insect_id)).includes(host.plant_name), host.record_id);
   }
+  const emergenceBySpecies = new Map([
+    ['species-3787', [3, 4]], ['species-5386', [6]], ['species-5620', [5]],
+  ]);
   for (const insect of byId.values()) {
     for (const record of buildInsectDetailNotes(insect).seasonRecords) {
-      assert.match(record.content, /成虫/, insect.id + ' ' + record.content);
+      if (/成虫/.test(record.content)) continue;
+      // 年間の回数だけを記した行には月を割り当てない。
+      const label = insect.id + ' ' + record.content;
+      if (emergenceBySpecies.has(insect.id)) {
+        assert.match(record.content, /羽化する。$/, label);
+        assert.doesNotMatch(record.content, /幼虫|蛹化/, label);
+        const emergence = parseInsectDetailSeason([record.content]);
+        assert.deepEqual(emergence.months, emergenceBySpecies.get(insect.id), label);
+        assert.deepEqual(emergence.fuzzyMonths, [], label);
+        continue;
+      }
+      if (['species-5757', 'species-5759', 'species-5760'].includes(insect.id)) {
+        assert.match(record.content, /^(?:年1化で、)?翌年の夏に羽化する。$/, label);
+        const emergence = parseInsectDetailSeason([record.content]);
+        assert.deepEqual(emergence.months, [], label);
+        assert.deepEqual(emergence.fuzzyMonths, [6, 7, 8], label);
+        continue;
+      }
+      assert.ok(isGenerationStatement(record.content), label);
+      const { months, fuzzyMonths } = parseInsectDetailSeason([record.content]);
+      assert.deepEqual([...months, ...fuzzyMonths], [], label);
+      assert.doesNotMatch(record.content, /幼虫|終齢|卵|蛹|飼育|月/, label);
     }
   }
 });

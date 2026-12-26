@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRows } from './helpers/adult-ecology-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -162,8 +163,9 @@ test('production ledger exactly covers every remaining Hamakiga 1 editorial sent
   assert.equal(ledger.length, 33);
   const ledgerRecordIds = new Set(ledger.map(row => row.record_id));
   assert.deepEqual(target.filter(row => !ledgerRecordIds.has(row.record_id)), []);
+  const historical = beforeAdultEcologyRows(notes, 'general_notes');
   for (const audit of ledger) {
-    const states = notes.filter(row => row.insect_id === audit.insect_id
+    const states = historical.filter(row => row.insect_id === audit.insect_id
       && row.note_type === audit.note_type
       && row.reference === audit.reference
       && (

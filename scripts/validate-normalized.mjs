@@ -1,3 +1,4 @@
+import { verifyAdultEcologyRows, verifyAdultEcologyHosts, verifyAdultEcologyTaxa } from './lib/adultEcologyHistory.mjs';
 import { winterNoteRecheck, verifyWinterNoteRows } from './lib/winterNoteRecheck.mjs';
 import fs from 'fs';
 import path from 'path';
@@ -242,6 +243,7 @@ if (insects.length === 0 || insects.some((row) => !cleanString(row.insect_id))) 
   console.error('[validate-normalized] insects.csv is empty or contains a missing insect_id.');
   process.exit(1);
 }
+verifyAdultEcologyTaxa(ROOT, insects);
 const insectIdCounts = new Map();
 const insectsById = new Map();
 insects.forEach((row) => {
@@ -293,6 +295,7 @@ const recordMissing = (source, row) => {
 if (hostplantsPath) {
   const hostText = fs.readFileSync(hostplantsPath, 'utf-8');
   const hostRows = parseCsv(hostText);
+  verifyAdultEcologyHosts(ROOT, hostRows);
   hostRows.forEach((row) => {
     const insectId = cleanString(row.insect_id);
     const linkedInsect = insectsById.get(insectId);
@@ -393,6 +396,7 @@ if (notesPath) {
   const notesText = fs.readFileSync(notesPath, 'utf-8');
   const noteRows = parseCsv(notesText);
   verifyWinterNoteRows(ROOT, noteRows);
+  verifyAdultEcologyRows(ROOT, noteRows);
   noteRows.forEach((row) => {
     const recordId = cleanString(row.record_id);
     const insectId = cleanString(row.insect_id);

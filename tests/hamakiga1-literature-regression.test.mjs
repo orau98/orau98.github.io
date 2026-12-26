@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRows } from './helpers/adult-ecology-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -102,9 +103,9 @@ test('Hamakiga1 approved host corrections are present without duplicates', () =>
   assert.equal(account54.plant_family, 'ガマズミ科');
 });
 
-test('Hamakiga1 emergence and ecology notes are complete and source-clean', () => {
+test('Hamakiga1 historical emergence and ecology notes are complete and source-clean', () => {
   const notes = read('normalized_data/general_notes.csv');
-  const sourceRows = notes.filter(row => row.reference === SOURCE);
+  const sourceRows = beforeAdultEcologyRows(notes, 'general_notes').filter(row => row.reference === SOURCE);
   assert.equal(sourceRows.length, 363);
   assert.equal(new Set(sourceRows.map(row => row.insect_id)).size, 216);
 
@@ -164,4 +165,25 @@ test('Hamakiga1 emergence and ecology notes are complete and source-clean', () =
     sourceRows.find(row => row.insect_id === 'species-2126' && row.note_type === '生態情報').page,
     '67',
   );
+});
+
+test('Hamakiga1 keeps all 13 statements of generations and year-round occurrence in the adult field', () => {
+  const live = read('normalized_data/general_notes.csv').filter(row => row.reference === SOURCE);
+  assert.equal(live.length, 367);
+  assert.equal(new Set(live.map(row => row.insect_id)).size, 216);
+  const counts = live.filter(row => /年[0-9数].{0,3}化|年に数回|周年|多化性/.test(row.content));
+  assert.deepEqual(counts.map(r => r.insect_id).sort(), [
+    '2094', '2126', '2128', '2132', '2141', '2146', '2244', '2282', '2284', '23154', '2316', '2317', '2321',
+  ].map(id => 'species-' + id));
+  assert.ok(counts.every(r => r.note_type === '出現時期' && r.page));
+  for (const row of live) {
+    assert.deepEqual(collectGeneralNoteIssues(row).filter(issue => issue !== 'missing_source_page'), [], row.record_id);
+  }
+  const byId = new Map(live.map(r => [r.record_id, r]));
+  assert.match(byId.get('note-1000777').content, /年2〜3化と推定/);
+  assert.match(byId.get('note-1000824').content, /オーストラリアでは Glochidion ferdinandi が寄主/);
+  assert.equal(byId.get('note-1000751').page, '68');
+  assert.equal(byId.get('note-1000637').page, '46');
+  assert.equal(byId.get('note-1000756').note_type, '出現時期');
+  assert.doesNotMatch(live.map(row => row.content).join('\n'), /美観を大いに損ねる/);
 });

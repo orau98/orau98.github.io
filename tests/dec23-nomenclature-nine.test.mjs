@@ -1,3 +1,4 @@
+import { beforeAdultEcologyRows } from './helpers/adult-ecology-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -15,7 +16,7 @@ function load(name){
  assert.deepEqual(a,b);
  return toObjects(parseCsv(a.toString('utf8'))).map(plain);
 }
-const rows=load('insects.csv'),hosts=load('hostplants.csv'),notes=load('general_notes.csv');
+const rows=load('insects.csv'),hosts=load('hostplants.csv'),notes=beforeAdultEcologyRows(load('general_notes.csv'), 'general_notes');
 function validate(data){
  const map=new Map(data.map(r=>[r.insect_id,r]));
  assert.equal(map.size,data.length);

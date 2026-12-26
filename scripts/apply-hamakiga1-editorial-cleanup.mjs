@@ -1,3 +1,4 @@
+import { priorNoteValues } from './lib/adultEcologyHistory.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -155,6 +156,7 @@ const semanticTarget = (audit, row) => (
   && row.values[indexes.note_type] === audit.note_type
   && row.values[indexes.reference] === audit.reference
 );
+const priorNote = priorNoteValues(csvRows.map(item => item.values), indexes, 'hama');
 const states = [];
 for (const audit of auditRows) {
   const candidates = csvRows.filter(row => semanticTarget(audit, row) && (
@@ -163,8 +165,8 @@ for (const audit of auditRows) {
       && (row.values[indexes.page] || '') === ''
     )
     || (
-      row.values[indexes.content] === audit.approved_content
-      && row.values[indexes.page] === audit.printed_page
+      priorNote(row.values)[indexes.content] === audit.approved_content
+      && priorNote(row.values)[indexes.page] === audit.printed_page
     )
   ));
   if (candidates.length !== 1) {
@@ -173,7 +175,7 @@ for (const audit of auditRows) {
     throw new Error(`Expected one target for ${audit.audit_id}; found ${candidates.length} (${detail})`);
   }
   const row = candidates[0];
-  const state = row.values[indexes.content] === audit.approved_content ? 'applied' : 'pending';
+  const state = priorNote(row.values)[indexes.content] === audit.approved_content ? 'applied' : 'pending';
   states.push({ audit, row, state });
 }
 

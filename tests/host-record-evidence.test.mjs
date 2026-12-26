@@ -1,3 +1,5 @@
+import { beforeSakabeConsolidation } from './helpers/adult-ecology-history.mjs';
+import { audit as ecologyAudit } from './helpers/adult-ecology-history.mjs';
 import {memo1,projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
 import {hhb17,projectFourteenthPriorRaw} from './helpers/fourteenth-hhb17-successor.mjs';
 import {myrica6024} from './helpers/jhj154-myrica-gale-successor.mjs';
@@ -174,7 +176,16 @@ test('all retained normalized host records preserve source metadata instead of f
 
   const jhj16BlankIds=new Set();
   for(const c of jhj16Fixture.changes){
-    assert.deepEqual(projectJhj16Predecessor(currentRows.get(c.id)),c.before,c.id);
+    let current = currentRows.get(c.id);
+    if (c.id === 'hostplant-913361') {
+      // 岩崎（1989）の再読は注記だけを補う。従来の区分は空欄のまま照合。
+      const [{ before, after }] = ecologyAudit.hosts.reviews.find(g => g.source === 'iwasaki89').rows;
+      assert.deepEqual(current, after);
+      assert.deepEqual(before, c.after);
+      assert.deepEqual(after, { ...before, notes: current.notes });
+      current = before;
+    }
+    assert.deepEqual(projectJhj16Predecessor(current),c.before,c.id);
     if(!c.before.observation_type && c.after.observation_type){
       assert.ok(records.has(c.id)&&!corrected.has(c.id),c.id);
       corrected.add(c.id);
@@ -265,7 +276,90 @@ test('all retained normalized host records preserve source metadata instead of f
   assert.deepEqual(memoExplicit,new Set(['hostplant-007252','hostplant-007254']));
   assert.deepEqual(memoArchived,new Set(['hostplant-007251']));
   const memoHistoricalCoverage=memoExplicit.size+memoArchived.size;
-  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount + hhbHistoricalCoverage + memoHistoricalCoverage > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction + ${hhbHistoricalCoverage} exact HHB17 historical observations + ${memoHistoricalCoverage} exact Memo1 historical observations`);
+  const ecologyArchived = ecologyAudit.hosts.reviews.flatMap(review => review.rows)
+    .filter(({ before, after }) => before && !before.observation_type && !after)
+    .map(({ before }) => before.record_id).sort();
+  assert.deepEqual(ecologyArchived, [
+    'hostplant-005690', 'hostplant-006024', 'hostplant-006025', 'hostplant-006029',
+    'hostplant-006030', 'hostplant-006031', 'hostplant-006032', 'hostplant-006033',
+    'hostplant-006034', 'hostplant-006045', 'hostplant-006046', 'hostplant-006047',
+    'hostplant-006048', 'hostplant-006049', 'hostplant-006053', 'hostplant-006082',
+    'hostplant-006084', 'hostplant-006087', 'hostplant-006115', 'hostplant-006121',
+    'hostplant-006168', 'hostplant-006180', 'hostplant-006181', 'hostplant-006196',
+    'hostplant-006198', 'hostplant-006201', 'hostplant-006225', 'hostplant-006226',
+    'hostplant-006227', 'hostplant-006228', 'hostplant-006229', 'hostplant-006239',
+    'hostplant-006240', 'hostplant-006264', 'hostplant-006265', 'hostplant-006280',
+    'hostplant-006313', 'hostplant-006315', 'hostplant-006316', 'hostplant-006317',
+    'hostplant-006338', 'hostplant-006340', 'hostplant-901864', 'hostplant-901870',
+    'hostplant-901871', 'hostplant-901872', 'hostplant-902141', 'hostplant-905981',
+    'hostplant-906024', 'hostplant-911962', 'hostplant-913273', 'record-007815',
+    'record-007816', 'record-007817', 'record-007818', 'record-007830',
+    'record-007864', 'record-007936', 'record-007962', 'record-007994',
+    'record-008015',
+  ]);
+  for (const id of ecologyArchived) assert.ok(!currentRows.has(id) && !records.has(id), id);
+  const ecologyExplicit = new Set();
+  for (const { before, after } of ecologyAudit.hosts.reviews.flatMap(review => review.rows)) {
+    if (!before || before.observation_type || !after?.observation_type) continue;
+    const key = before.record_id;
+    assert.deepEqual(currentRows.get(key), after, key);
+    assert.ok(records.has(key) && !corrected.has(key), key);
+    ecologyExplicit.add(key);
+  }
+  assert.deepEqual(ecologyExplicit, new Set([
+    'hostplant-005003', 'hostplant-005004', 'hostplant-005005', 'hostplant-005006',
+    'hostplant-005007', 'hostplant-005403', 'hostplant-005404', 'hostplant-005405',
+    'hostplant-005406', 'hostplant-005407', 'hostplant-005408', 'hostplant-005409',
+    'hostplant-005410', 'hostplant-005411', 'hostplant-005412', 'hostplant-005687',
+    'hostplant-005688', 'hostplant-005689', 'hostplant-006081', 'hostplant-006083',
+    'hostplant-006085', 'hostplant-006086', 'hostplant-006088', 'hostplant-006157',
+    'hostplant-006167', 'hostplant-006197', 'hostplant-006199', 'hostplant-006200',
+    'hostplant-006266', 'hostplant-006267', 'hostplant-006268', 'hostplant-006281',
+    'hostplant-006312', 'hostplant-006314', 'hostplant-006337', 'hostplant-006339',
+    'hostplant-901771', 'hostplant-901773', 'hostplant-901802', 'hostplant-901803',
+    'hostplant-901804', 'hostplant-901805', 'hostplant-901806', 'hostplant-901807',
+    'hostplant-901808', 'hostplant-901814', 'hostplant-901815', 'hostplant-901816',
+    'hostplant-901826', 'hostplant-901827', 'hostplant-901843', 'hostplant-901844',
+    'hostplant-901845', 'hostplant-901846', 'hostplant-901847', 'hostplant-901848',
+    'hostplant-901851', 'hostplant-901852', 'hostplant-901853', 'hostplant-901854',
+    'hostplant-901855', 'hostplant-901856', 'hostplant-901857', 'hostplant-901858',
+    'hostplant-901859', 'hostplant-901860', 'hostplant-901861', 'hostplant-901862',
+    'hostplant-901875', 'hostplant-901877', 'hostplant-901878', 'hostplant-901884',
+    'hostplant-901885', 'hostplant-901887', 'hostplant-901888', 'hostplant-901889',
+    'hostplant-901890', 'hostplant-901891', 'hostplant-901892', 'hostplant-901893',
+    'hostplant-901898', 'hostplant-901913', 'hostplant-901914', 'hostplant-901918',
+    'hostplant-901919', 'hostplant-901920', 'hostplant-901954', 'hostplant-901955',
+    'hostplant-901956', 'hostplant-901957', 'hostplant-901958', 'hostplant-901959',
+    'hostplant-901960', 'hostplant-901961', 'hostplant-901962', 'hostplant-901963',
+    'hostplant-901964', 'hostplant-901976', 'hostplant-901977', 'hostplant-901982',
+    'hostplant-901983', 'hostplant-901984', 'hostplant-901986', 'hostplant-901991',
+    'hostplant-901992', 'hostplant-901993', 'hostplant-901994', 'hostplant-901995',
+    'hostplant-901998', 'hostplant-901999', 'hostplant-902000', 'hostplant-902001',
+    'hostplant-902002', 'hostplant-902003', 'hostplant-902004', 'hostplant-902019',
+    'hostplant-902020', 'hostplant-902021', 'hostplant-902022', 'hostplant-902023',
+    'hostplant-902024', 'hostplant-902027', 'hostplant-902028', 'hostplant-902029',
+    'hostplant-902033', 'hostplant-902034', 'hostplant-902054', 'hostplant-902055',
+    'hostplant-902056', 'hostplant-902057', 'hostplant-902059', 'hostplant-902065',
+    'hostplant-902066', 'hostplant-902067', 'hostplant-902075', 'hostplant-902076',
+    'hostplant-902077', 'hostplant-902078', 'hostplant-902079', 'hostplant-902080',
+    'hostplant-902097', 'hostplant-902098', 'hostplant-902099', 'hostplant-902111',
+    'hostplant-902112', 'hostplant-902113', 'hostplant-902114', 'hostplant-902115',
+    'hostplant-902116', 'hostplant-902120', 'hostplant-902121', 'hostplant-902122',
+    'hostplant-902142', 'hostplant-902143', 'hostplant-902144', 'hostplant-902145',
+    'hostplant-902146', 'hostplant-902147', 'hostplant-902148', 'hostplant-902153',
+    'hostplant-902154', 'hostplant-902155', 'hostplant-902156', 'hostplant-902157',
+    'hostplant-902161', 'hostplant-902162', 'hostplant-902164', 'hostplant-902165',
+    'hostplant-902166', 'hostplant-905934', 'hostplant-906727', 'hostplant-913308',
+    'hostplant-913359', 'hostplant-913413', 'record-007745', 'record-007872',
+    'record-007895', 'record-007898', 'record-007904', 'record-007960',
+    'record-007964', 'record-007967', 'record-007968', 'record-007969',
+    'record-007971', 'record-007998', 'record-008001', 'record-008004',
+    'record-008005', 'record-008006', 'record-008007', 'record-008013',
+    'record-008014', 'record-008017', 'record-008018', 'record-008019',
+    'record-008020', 'record-008032', 'record-008034', 'record-008035',
+    'record-008036', 'record-008038', 'record-008039',
+  ]));
+  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount + hhbHistoricalCoverage + memoHistoricalCoverage + ecologyExplicit.size + ecologyArchived.length > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction + ${hhbHistoricalCoverage} exact HHB17 historical observations + ${memoHistoricalCoverage} exact Memo1 historical observations + ${ecologyExplicit.size} exact ecology observations + ${ecologyArchived.length} verified archived ecology records`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');
@@ -304,7 +398,7 @@ test('November literature records match the approved page evidence and stay dist
   const audit = readCsv('../data/source_audits/japanese-moth-host-literature-2026-11-24.csv');
   const insects = readCsv('../normalized_data/insects.csv');
   const hosts = readCsv('../normalized_data/hostplants.csv');
-  const preyPrior = projectToPriorPrey11(hosts);
+  const preyPrior = projectToPriorPrey11(beforeSakabeConsolidation(hosts));
   const hostsById = new Map(hosts.map((row) => [row.record_id, row]));
   const originalCollection = preyPrior.find(row => row.record_id === 'hostplant-913230');
   const insectsById = new Map(insects.map((row) => [row.insect_id, row]));
