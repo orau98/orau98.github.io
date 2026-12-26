@@ -1,3 +1,4 @@
+import {projectPlantSpecimenRead} from './plantNonblank97History.mjs';
 import {projectHistoricalInstagramRolloverRead} from './instagram-rollover-successor.mjs';
 import {projectTwelfthPriorRaw} from './twelfth-taxonomy-successor.mjs';
 import {projectEleventhPriorRaw} from './eleventh-author-parentheses-successor.mjs';
@@ -30,6 +31,7 @@ export function projectSeventhPriorRaw(input,table,{strict=false}={}){
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectSeventhHistoricRead(path,input){
+ input=projectPlantSpecimenRead(path,input);
  const m=path.match(/(?:^|\/)(insects|hostplants|general_notes)\.csv$/);
  return m?projectSeventhPriorRaw(input,m[1]):projectEighthPriorBibliography(path,projectHistoricalInstagramRolloverRead(path,input));
 }

@@ -51,7 +51,7 @@ import {
   PLANT_OBSERVATION_HEADING,
   PLANT_OBSERVATION_NOTE,
 } from './utils/plantObservationGuides';
-import { buildAdditionalPlantProfileEntries, buildPlantProfileFacts } from './utils/plantProfileFacts.js';
+import { buildAdditionalPlantProfileEntries, buildPlantProfileFacts, plantProfilePresentation } from './utils/plantProfileFacts.js';
 import { normalizePlantProfileText } from './utils/plantProfileText';
 import { fetchDataLiteJson, getCachedPlantProfile, loadPlantProfile } from './services/dataLiteAssets';
 import { loadPlantClassification } from './services/plantClassificationLoader';
@@ -607,7 +607,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
         </DetailBackLink>
-        {!firstPaint && <FloatingActionButton besideBackLink />}
+        {!firstPaint && <FloatingActionButton besideBackLink plantProfileHeading={plantProfilePresentation(plantProfileFacts, isEnglish).heading} />}
         <TaxonomyNav items={plantTaxonomyLinks} label={isEnglish ? 'Plant taxonomy' : '植物の分類'} />
       </div>
       {/* 構造化データ（静的HTMLにあるページでは静的なものを使い、二重にしない） */}

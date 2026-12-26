@@ -11,7 +11,7 @@ import {
   clearSectionHash,
 } from '../utils/sectionNavigation';
 
-const FloatingActionButton = ({ besideBackLink = false }) => {
+const FloatingActionButton = ({ besideBackLink = false, plantProfileHeading }) => {
   const [atStart, setAtStart] = useState(true);
   const [isOpen, setIsOpen] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
@@ -92,7 +92,7 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
     const possibleSections = [
       { id: 'plant-photos', label: isEnglish ? 'Photos' : '写真', icon: 'M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 002 2v12a2 2 0 002 2z' },
       { id: 'basic-info', label: isEnglish ? 'Overview' : '基本情報', icon: 'M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z' },
-      { id: 'plant-profile', label: isEnglish ? 'Traits' : '特徴', icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
+      { id: 'plant-profile', label: plantProfileHeading || (isEnglish ? 'Traits' : '特徴'), icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
       { id: 'host-plants', label: isEnglish ? 'Host plants' : '食草・食樹', icon: 'M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z' },
       { id: 'adult-season', label: isEnglish ? 'Adult season' : '発生時期', icon: 'M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z' },
       { id: 'ecology', label: isEnglish ? 'Ecology' : '生態情報', icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z' },
@@ -133,7 +133,7 @@ const FloatingActionButton = ({ besideBackLink = false }) => {
       cancelled = true;
       if (timer) clearTimeout(timer);
     };
-  }, [isDetailPage, isEnglish, normalizedPathname]);
+  }, [isDetailPage, isEnglish, normalizedPathname, plantProfileHeading]);
 
   useEffect(() => {
     if (!isVisible) {

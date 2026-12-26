@@ -191,7 +191,7 @@ export function collectPlantPageNames(hostPlantsMap = {}, plantDetails = {}, add
     .filter(([, detail]) => detail?.floraOccurrences?.length || detail?.collectionInsects?.length
       || detail?.ambiguousAliases?.length
       || [detail?.profile, ...(detail?.additionalProfiles || [])]
-      .some((profile) => cleanString(profile?.distinguishingFeatures)))
+      .some((profile) => cleanString(profile?.distinguishingFeatures) || profile?.identification?.text))
     .map(([name]) => name);
   return [...new Set([...hostNames, ...profileNames, ...additionalPageNames])]
     .filter(Boolean)
@@ -315,6 +315,7 @@ const serializePlantProfile = (profile, canonicalName, includeSourceIdentity = f
     printedPage: profile.printedPage,
     genusJp: profile.genusJp,
     extractionMethod: profile.extractionMethod,
+    ...(profile.identification && { identification: profile.identification }),
   };
   if (includeSourceIdentity || profile.name !== canonicalName) {
     serialized.sourcePlantName = profile.name;
@@ -396,6 +397,7 @@ export function normalizePlantProfileRows(rows = []) {
         source: cleanString(row?.source),
         page: cleanString(row?.page),
         extractionMethod: cleanString(row?.extraction_method),
+        ...(row.identification && { identification: row.identification }),
       };
       if (isBetterPlantProfile(profile, bestByName.get(name))) {
         bestByName.set(name, profile);

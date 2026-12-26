@@ -2,7 +2,8 @@ import { BookOpenIcon } from '@heroicons/react/24/outline';
 import SourceCitation from './ui/SourceCitation';
 import { formatFloraOccurrence } from '../utils/floraOccurrences.js';
 import { isEnglishLocale } from '../utils/locale';
-import { buildSourceLabel } from '../utils/plantProfileText';
+import { plantProfileReference } from '../utils/plantProfileText';
+import { plantProfilePresentation } from '../utils/plantProfileFacts';
 import { formatPlantScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 
 const ProfileFactList = ({ facts, compact = false }) => (
@@ -23,7 +24,23 @@ const ProfileFactList = ({ facts, compact = false }) => (
   </dl>
 );
 
+const ProfileSource = ({ profile, isEnglish, className }) => {
+  const { source, notes } = plantProfileReference(profile, isEnglish);
+  return (
+    <SourceCitation
+      sources={source}
+      isEnglish={isEnglish}
+      collapsible
+      className={className}
+      renderDetails={() => ({
+        notes: notes.map(line => <p key={line} className="leading-5 text-ink [overflow-wrap:anywhere]">{line}</p>),
+      })}
+    />
+  );
+};
+
 export function PlantFeatures({ facts, profile, isEnglish, compact = false }) {
+  const { heading, paragraphs, fields } = plantProfilePresentation(facts, isEnglish);
   return (
     <section id="plant-profile" className="min-w-0 scroll-mt-24 overflow-hidden rounded-card border border-line bg-surface shadow-e1" aria-labelledby="plant-profile-heading">
       <div className="flex items-center gap-3 border-b border-orange-200/30 bg-orange-500/10 p-4 dark:border-orange-700/30 dark:bg-orange-500/20">
@@ -31,18 +48,18 @@ export function PlantFeatures({ facts, profile, isEnglish, compact = false }) {
           <BookOpenIcon className="h-5 w-5 text-white" aria-hidden="true" />
         </div>
         <h2 id="plant-profile-heading" className="text-xl font-bold text-orange-600 dark:text-orange-400">
-          {isEnglish ? 'Plant Profile' : '特徴'}
+          {heading}
         </h2>
       </div>
-      <div className="p-4">
-        <ProfileFactList facts={facts} compact={compact} />
+      <div className="space-y-4 p-4">
+        {paragraphs.length > 0 && (
+          <div className="space-y-2 text-pretty text-sm leading-6 text-ink [overflow-wrap:anywhere] [word-break:auto-phrase]">
+            {paragraphs.map((text, index) => <p key={index}>{text}</p>)}
+          </div>
+        )}
+        {fields.length > 0 && <ProfileFactList facts={fields} compact={compact} />}
       </div>
-      <SourceCitation
-        sources={buildSourceLabel(profile)}
-        isEnglish={isEnglish}
-        collapsible
-        className="mx-4 border-t border-line py-1"
-      />
+      <ProfileSource profile={profile} isEnglish={isEnglish} className="mx-4 border-t border-line py-1" />
     </section>
   );
 }
@@ -92,10 +109,9 @@ const PlantProfileSections = ({ facts, profile, floraOccurrences, additionalEntr
                 : `「${entry.sourcePlantName}」としての植物情報`}
             </h2>
             <ProfileFactList facts={entry.facts} />
-            <SourceCitation
-              sources={buildSourceLabel(entry.profile)}
+            <ProfileSource
+              profile={entry.profile}
               isEnglish={isEnglish}
-              collapsible
               className="mt-5 border-t border-slate-200/70 pt-4 dark:border-slate-800"
             />
           </div>

@@ -41,6 +41,11 @@ const unpairedPdfPageReferences = (pdfPages = '', printedPages = '') => {
 // 出典 + ページを 1 文字列に整形（PlantProfileSections の SourceCitation で使用）
 export const buildSourceLabel = (profile = {}) => {
   const source = normalizeSourceText(profile.source);
+  if (profile.identification) {
+    const { printedPage, distributionPage } = profile.identification;
+    const pages = new Set([...splitPageReferences(printedPage), ...splitPageReferences(distributionPage)]);
+    return [source, `p.${[...pages].join('・')}`].filter(Boolean).join(' ');
+  }
   const printedPage = normalizeSourceText(profile.printedPage);
   const pdfPage = normalizeSourceText(profile.page);
   const pageParts = [];
@@ -50,4 +55,37 @@ export const buildSourceLabel = (profile = {}) => {
     : pdfPage;
   if (pdfPagesToShow) pageParts.push(`PDF p.${formatPageReferences(pdfPagesToShow)}`);
   return [source, pageParts.join(' / ')].filter(Boolean).join(' ');
+};
+
+// 同じ本は1件のまま、形質の根拠と種別解説を引き分ける。
+export const plantProfileReference = (profile, isEnglish = false) => {
+  const key = profile.identification;
+  if (!key) return { source: buildSourceLabel(profile), notes: [] };
+
+  const genusOnly = key.kind.startsWith('genus_');
+  const trait = genusOnly ? (isEnglish ? 'Genus traits' : '属の特徴')
+    : key.topic === 'leaf' ? (isEnglish ? 'Leaves' : '葉の見分け方')
+      : (isEnglish ? 'Identification' : '見分け方');
+  const record = key.specimen ? (isEnglish ? 'Specimen record' : '採集記録')
+    : (isEnglish ? 'Distribution' : '分布');
+  const account = isEnglish ? `${key.name} account` : `${key.name}の種別解説`;
+  const sources = isEnglish ? {
+    species_key: `Key to species of ${profile.genusJp}`,
+    species_account: account,
+    genus_key: `Key to genera, ${profile.genusJp}`,
+    genus_account: `${profile.genusJp} account`,
+  } : {
+    species_key: `${profile.genusJp}の検索表`,
+    species_account: account,
+    genus_key: `属の検索表・${profile.genusJp}`,
+    genus_account: `${profile.genusJp}の解説`,
+  };
+  const basis = [sources[key.kind], sources[key.supplement]].filter(Boolean).join(isEnglish ? ', ' : '・');
+  const line = (topic, pages, role) => isEnglish
+    ? `${topic}  ${pages.includes(';') ? 'pp.' : 'p.'} ${pages.replace(/;/g, ', ')} (${role})`
+    : `${topic}　${formatPageReferences(pages)}頁（${role}）`;
+  return {
+    source: profile.source,
+    notes: [line(trait, key.printedPage, basis), line(record, key.distributionPage, account)],
+  };
 };

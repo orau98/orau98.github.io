@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 import Papa from 'papaparse';
+import { attachPlantIdentificationKeys } from './lib/plantIdentificationKeys.mjs';
 import { restorePriorOriginalValues, applyOriginalSuccessors, isOriginalSuccessorValue } from './lib/plantOriginalSuccessors20261223.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -1225,6 +1226,7 @@ const main = () => {
   );
   applyOriginalSuccessors(rows);
   validatePublishedResult(scope, rows);
+  attachPlantIdentificationKeys(rows);
   const output = serializeProfiles(rows);
 
   if (process.argv.includes('--check')) {

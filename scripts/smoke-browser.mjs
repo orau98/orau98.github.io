@@ -360,6 +360,12 @@ async function checkPage(browser, origin, page, viewport) {
       const distribution = traits.locator('dd').filter({ hasText: '宮城県・新潟県以南' });
       const citation = traits.getByRole('button', { name: '出典 1件', exact: true });
       await distribution.waitFor({ timeout: 3000 });
+      const intro = await traits.locator('p').allTextContents();
+      if (intro.length !== 2 || !intro[0].includes('葉は長い楕円形') || !intro[1].includes('ツクバネガシ') ||
+          await traits.locator('p').first().evaluate(p =>
+            !(p.compareDocumentPosition(p.closest('section').querySelector('dl')) & Node.DOCUMENT_POSITION_FOLLOWING))) {
+        problems.push('アカガシの識別点が分布より前に表示されない');
+      }
       if ((await traits.locator('dt').allTextContents()).join() !== '分布' ||
           await traits.locator('dl button').count() || await citation.getAttribute('aria-expanded') !== 'false') {
         problems.push('アカガシの分布と出典が独立していない');
@@ -367,6 +373,12 @@ async function checkPage(browser, origin, page, viewport) {
       await citation.click();
       const book = traits.getByRole('listitem').filter({ hasText: /日本の野生植物.*562/ });
       await book.waitFor({ timeout: 3000 });
+      const notes = await book.locator('p').allTextContents();
+      if (notes.join('/') !== '葉の見分け方　560頁（コナラ属の検索表）/分布　562頁（アカガシの種別解説）' ||
+          await book.getByRole('link').count() !== 1 ||
+          await traits.evaluate(section => section.scrollWidth > section.clientWidth)) {
+        problems.push('アカガシの識別と分布が同じ書籍の正しい頁を参照できない');
+      }
       await citation.click();
       if (await book.isVisible() || !await distribution.isVisible()) problems.push('出典だけを閉じられない');
       await summary.getByRole('link', { name: '昆虫一覧へ' }).click();

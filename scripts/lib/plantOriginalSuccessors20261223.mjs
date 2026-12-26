@@ -47,6 +47,10 @@ const rankZeroFiveBytes=fs.readFileSync(new URL('../../data/source_audits/plant-
 if (crypto.createHash('sha256').update(rankZeroFiveBytes).digest('hex')!=='035d89e13f8436b43be18f107202a4a48d9b314c49978a3c681161ca55dbf4e1') throw new Error('Plant rank zero5 successor ledger SHA-256 mismatch');
 const rankZeroFiveEntries=JSON.parse(rankZeroFiveBytes).changes;
 const strictRankZeroFiveIds=new Set(rankZeroFiveEntries.map(c=>c.id));
+// A later reading of the species account supersedes one blank60 distribution.
+const specimenBytes = fs.readFileSync(new URL('../../data/source_audits/plant-profile-specimen-2026-12-27.json', import.meta.url));
+if (crypto.createHash('sha256').update(specimenBytes).digest('hex') !== '2b8fee71aaed6a28c78b68f524f4e46d397eaf4ba3e2b6c50bb2fb17e177ee25') throw new Error('Plant specimen ledger SHA-256 mismatch');
+export const specimenReview = JSON.parse(specimenBytes);
 const blankLedger=JSON.parse(blankBytes);
 const blankEntries=blankLedger.changes;
 const strictBlankIds=new Set(blankEntries.map(c=>c.id));
@@ -57,6 +61,9 @@ const strictHabitatIds=new Set(habitatEntries.map(c=>c.id));
 const exactRow=(row,expected)=>Object.keys(row).length===Object.keys(expected).length&&Object.entries(expected).every(([k,v])=>row[k]===v);
 const entries=[...JSON.parse(ledgerBytes).changes,...JSON.parse(laterBytes).changes,...JSON.parse(nextBytes).changes,...habitatEntries,...rankEntries,...blankEntries,...boundaryEntries,...blank40Entries,...blank60Entries,...nonblank97Entries,...diagnosticEntries,...spelling2355Entries,...rankZeroFiveEntries];
 const fields = c => Object.keys(c.before).filter(k => c.before[k] !== c.after[k]);
+if (!exactRow(blank60Entries.find(c => c.id === specimenReview.id).after, specimenReview.before)) {
+  throw new Error('Specimen review must match the original blank60 record');
+}
 function habitat55Predecessor(row) {
  const c=habitat55ById.get(row.profile_id);
  if (!c) return row;
@@ -66,6 +73,7 @@ function habitat55Predecessor(row) {
  throw new Error('Habitat55 successor row changed: '+row.profile_id);
 }
 const lookup = (input, field, useLatest=true) => {
+ if (useLatest && field === 'distribution' && exactRow(input, specimenReview.after)) return specimenReview;
  const c=habitat55ById.get(input.profile_id);
  if (useLatest&&field==='habitat'&&c&&(exactRow(input,c.after)||exactRow(input,c.before))) return c;
  const row=useLatest?habitat55Predecessor(input):input;
@@ -81,7 +89,7 @@ export const originalSuccessorExpected = (row, field, expected) => {
 // For each reviewed row, reverse only exact new values. All legacy checks operate unchanged.
 export function restorePriorOriginalValues(rows) {
  return rows.map(input => {
-   const row=habitat55Predecessor(input);
+   const row=habitat55Predecessor(exactRow(input, specimenReview.after) ? specimenReview.before : input);
    const entry = entries.find(c => c.id === row.profile_id);
    if (!entry) return row;
    if (strictBoundaryIds.has(entry.id)||strictBlank40Ids.has(entry.id)||strictBlank60Ids.has(entry.id)||strictBlank97Ids.has(entry.id)||strictDiagnosticIds.has(entry.id)||strictSpelling2355Ids.has(entry.id)||strictRankZeroFiveIds.has(entry.id)) {
@@ -119,10 +127,10 @@ export function applyOriginalSuccessors(rows) {
    }
  }
  // Apply this exact successor only after all disjoint/overlapping older changes.
- for(const c of habitat55Entries) {
+ for(const c of [...habitat55Entries, specimenReview]) {
   const matches=rows.filter(row=>row.profile_id===c.id);
-  if(matches.length!==1) throw new Error('Habitat55 successor missing or repeated: '+c.id);
-  if(!exactRow(matches[0],c.before)) throw new Error('Habitat55 predecessor row changed: '+c.id);
+  if(matches.length!==1) throw new Error('Plant successor missing or repeated: '+c.id);
+  if(!exactRow(matches[0],c.before)) throw new Error('Plant predecessor row changed: '+c.id);
   Object.assign(matches[0],c.after);
  }
 }

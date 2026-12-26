@@ -1,3 +1,4 @@
+import {projectPlantSpecimenRead} from './helpers/plantNonblank97History.mjs';
 import {projectLaterPriorRaw, projectLaterPriorBib, projectLaterPriorBibEntry} from '../scripts/lib/laterSourceHistory.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -19,7 +20,7 @@ const audit=readNext33Audit();
 test('exact next33 historical inverse restores unchanged prior bytes; all current row fields are verified',()=>{
  let actions=0,adds=0,edits=0;
  for(const [table,fixture] of Object.entries(audit.tables)){
-  const latest=read('normalized_data/'+table+'.csv');
+  const latest=projectPlantSpecimenRead('normalized_data/'+table+'.csv',read('normalized_data/'+table+'.csv'));
   if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));
   const raw=projectLaterPriorRaw(latest,table,{strict:true});
   assert.equal(sha(raw),fixture.after_sha256);

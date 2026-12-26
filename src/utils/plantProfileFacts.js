@@ -42,9 +42,40 @@ const PROFILE_FACT_KEYS = [
 export const buildPlantProfileFacts = (profile, isEnglish) => {
   if (!profile) return [];
   const labels = getLabels(isEnglish);
-  return PROFILE_FACT_KEYS
+  const facts = PROFILE_FACT_KEYS
     .map((key) => ({ key, label: labels[key], value: normalizePlantProfileText(profile[key]) }))
     .filter((fact) => fact.value);
+  const identification = profile.identification;
+  if (identification?.text) {
+    const genusOnly = identification.kind.startsWith('genus_');
+    facts.unshift({
+      key: 'identification',
+      label: genusOnly ? (isEnglish ? 'Genus traits' : '属の特徴') : (isEnglish ? 'Identification' : '見分け方'),
+      value: identification.text,
+    });
+    const distribution = facts.find(fact => fact.key === 'distribution');
+    if (distribution && identification.specimen) distribution.label = isEnglish ? 'Specimen record' : '採集記録';
+  }
+  return facts;
+};
+
+// 形質は先に本文として読ませる。単独の分布・花期などは見出しと項目名を重複させない。
+export const plantProfilePresentation = (facts, isEnglish) => {
+  const lead = facts.find(fact => ['identification', 'distinguishingFeatures'].includes(fact.key));
+  const single = !lead && facts.length === 1;
+  const intro = single ? facts[0] : lead;
+  const fields = facts.filter(fact => {
+    if (fact === intro) return false;
+    if (fact.key !== 'similarTaxa' || !lead) return true;
+    // 「コメツガ」の一部を「ツガ」として扱わない。
+    const names = lead.value.match(/[ァ-ヶー]+/gu) || [];
+    return !fact.value.split('、').every(name => names.includes(name.trim()));
+  });
+  return {
+    heading: single ? intro.label : (isEnglish ? 'Plant Profile' : '特徴'),
+    paragraphs: intro ? intro.value.split('\n') : [],
+    fields,
+  };
 };
 
 /**

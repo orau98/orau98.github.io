@@ -1,0 +1,17 @@
+{
+  "reviewed_on": "2026-12-27",
+  "scope": "種別解説を収録済みで、生活型・高さを除くと分布だけが表示されていた414件（アカガシを含む）。",
+  "method": "原PDF画像で該当する種別解説、検索表の分岐等を目視確認し、識別に使える形質を短く要約。種まで特定しない情報は属名を明記し、属の特徴として区別。分布の頁と識別の頁を別に記録。",
+  "sources": {
+    "日本の野生植物 第1巻": "bcdcd5ac593747d6d58321d4a696ec96fb963233541af2a4666c4a1fbd1d4fb1",
+    "日本の野生植物 第2巻": "2d104638c72cbfc58f17ab38223bce3d7798f72abc2d14fa4495a3a7546f3b12"
+  },
+  "counts": {
+    "species_key": 331,
+    "species_account": 65,
+    "genus_account": 10,
+    "genus_key": 8
+  },
+  "file": "normalized_data/plant_identification_keys.csv",
+  "sha256": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1"
+}

@@ -55,7 +55,7 @@ export const ensureAdsenseScript = (html) => {
 };
 
 export const renderJsonLdScript = (payload) =>
-  `    <script type="application/ld+json">\n${JSON.stringify(payload, null, 2).replace(/</g, '\\u003c')}\n    </script>`;
+  `<script type="application/ld+json">${JSON.stringify(payload).replace(/</g, '\\u003c')}</script>`;
 
 export const replaceJsonLdBlocks = (html, structuredData) => {
   if (!Array.isArray(structuredData) || structuredData.length === 0) return html;

@@ -1,3 +1,4 @@
+import {projectPlantSpecimenRead} from './helpers/plantNonblank97History.mjs';
 import {projectLaterPriorBibEntry} from '../scripts/lib/laterSourceHistory.mjs';
 import { projectNext33PriorRaw, projectNext33PriorBib } from '../scripts/lib/next33History.mjs';
 import fs from 'node:fs';
@@ -18,7 +19,7 @@ test('8 exact source-audited records preserve prior bytes, roles, and all other 
  const counts={insects:0,hostplants:3,general_notes:5,plant_profiles:0};let delta=0,strict=0,edits=0;
  for(const [table,f] of Object.entries(future8.tables)){
   assert.equal(f.rows.length,counts[table]);
-  const latest=read('normalized_data/'+table+'.csv');if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));const raw=projectNext33PriorRaw(latest,table,{strict:true});assert.equal(sha(raw),f.after_sha256);
+  const latest=projectPlantSpecimenRead('normalized_data/'+table+'.csv',read('normalized_data/'+table+'.csv'));if(table!=='plant_profiles')assert.deepEqual(latest,read('public/'+table+'.csv'));const raw=projectNext33PriorRaw(latest,table,{strict:true});assert.equal(sha(raw),f.after_sha256);
   const before=projectFuture8PriorRaw(raw,table,{strict:true});assert.equal(sha(before),f.before_sha256);
   const a=rows(raw),b=rows(before);assert.deepEqual(projectFuture8PriorRows(a,table),b);
   assert.equal(a.length,f.after_count);assert.equal(b.length,f.before_count);
