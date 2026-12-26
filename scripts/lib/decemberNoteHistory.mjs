@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import Papa from 'papaparse';
 import { readAdultEcologyAudit } from './adultEcologyHistory.mjs';
+import {readN8Audit,projectN8PriorRows} from './n8NextHistory.mjs';
 
 // These ledgers describe disjoint rechecks after the 4,664-note moth pass.
 // Never replay their historical values into current data. The earlier
@@ -642,6 +643,15 @@ export function aphidNoteHistory(rows, legacy) {
 // the complete 250-row successor before exposing its pre-December projection.
 // In particular, never accept arbitrary combinations of individually valid cells.
 export function butterflyNoteHistory(rows) {
+  // The exact N8 successor changed one butterfly-guide note. Strip only the
+  // CSV parser's internal row index, and never accept a mixed N8 rollback.
+  const plain = rows.map(({__recordIndex,...row})=>row);
+  const added = new Set(readN8Audit().steps.flatMap(s=>s.N.rows.filter(r=>r.before===null).map(r=>r.id)));
+  try {
+    rows = projectN8PriorRows(plain,'general_notes',{strict:plain.some(r=>added.has(r.record_id))});
+  } catch (cause) {
+    throw new Error('Butterfly guide population drifted or mixes historical and current records',{cause});
+  }
   const notes = new Map();
   for (const row of rows) {
     if (row.reference !== '日本産蝶類標準図鑑') continue;

@@ -1,3 +1,4 @@
+import {projectN8PriorRows,projectN8PriorRaw,projectN8PriorBib,projectN8PriorBibEntry} from './n8NextHistory.mjs';
 import {projectH8PriorRows,projectH8PriorRaw} from './h8History.mjs';
 import {projectStructural7PriorRows,projectStructural7PriorRaw} from './structural7History.mjs';
 import {createHash} from 'node:crypto';
@@ -19,6 +20,7 @@ export function readN12Audit(root=defaultRoot){
 }
 // Exact read-only projections. Never derive or publish data from the historical view.
 export function projectN12PriorRows(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectN8PriorRows(input,table,{root,strict:false});
  input=projectH8PriorRows(input,table,{root,strict:false});
  input=projectStructural7PriorRows(input,table,{root,strict:false});
  const f=readN12Audit(root).tables[table];
@@ -35,6 +37,7 @@ export function projectN12PriorRows(input,table,{root=defaultRoot,strict=false}=
  return prior;
 }
 export function projectN12PriorRaw(input,table,{root=defaultRoot,strict=false}={}){
+ input=projectN8PriorRaw(input,table,{root,strict:false});
  input=projectH8PriorRaw(input,table,{root,strict:false});
  input=projectStructural7PriorRaw(input,table,{root,strict:false});
  const f=readN12Audit(root).tables[table];
@@ -54,6 +57,7 @@ export function projectN12PriorRaw(input,table,{root=defaultRoot,strict=false}={
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectN12PriorBib(file,input,{root=defaultRoot,strict=false}={}){
+ input=projectN8PriorBib(file,input,{root,strict:false});
  const f=readN12Audit(root).bibliography;
  if(file!==f.file)return input;
  const h=sha(input);if(h===f.before_sha256)return input;
@@ -69,6 +73,7 @@ export function projectN12PriorBib(file,input,{root=defaultRoot,strict=false}={}
  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectN12PriorBibEntry(entry,{root=defaultRoot,strict=false}={}){
+ entry=projectN8PriorBibEntry(entry,{root,strict:false});
  const p=readN12Audit(root).bibliography.patches.find(x=>x.key===entry?.key);if(!p)return entry;
  if(isDeepStrictEqual(entry,p.before_entry))return entry;
  if(isDeepStrictEqual(entry,p.after_entry))return p.before_entry;
