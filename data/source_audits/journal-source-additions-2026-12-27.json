@@ -2164,17 +2164,104 @@
       "pdf_sha256": "b9db26aaf41b22e2fcb67ece8c7a727853debbfc1f10291f1e017fcda4e5143f",
       "article_pdf_first_page": 37,
       "review": "題名と異なるツマグロハナカミキリのマテバシイ枯枝の記録。旧分類のツマグロハナカミキリとヤツボシハナカミキリ本州以南亜種の双方のIDが残るため、二重登録せず保留。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "kohama-sunagawa-2019-lema-minna",
+        "type": "article",
+        "title": "沖縄県多良間諸島の水納島における Lema trivittata Say の分布記録と寄主植物の記録",
+        "authors": [
+          "小浜継雄",
+          "砂川博秋"
+        ],
+        "year": "2019",
+        "journal": "さやばね ニューシリーズ",
+        "issue": "35",
+        "pages": "71–73",
+        "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf",
+        "pageLinks": {
+          "p. 73": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_73-74.pdf#page=1",
+          "p. 71–72": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf#page=1",
+          "pp. 71–72": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf#page=1"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/publication/sayabane/SayabaneNS(35).html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf",
+      "pdf_sha256": "bb52e3871afa0956ec3f3c9772d135fd94f8cd8cba5aecacea9d7cb06c9bd090",
+      "article_pdf_first_page": 1,
+      "review": "電子目次は71～72頁。本文と図1～3は71～72頁、続きと署名は次の記事のPDFにある73頁左段で確認。小浜（2021）31頁の引用も71～73頁。和名は同論文と現行目録のナスクビボソハムシに照合した。",
+      "continuation": {
+        "printed_page": "73",
+        "pdf_url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_73-74.pdf",
+        "pdf_page": 1,
+        "pdf_sha256": "dfed6c3938045884a2b513129955ac3c81b48fcbe0ce1612242c4729b181381f"
+      }
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+        "type": "article",
+        "title": "静岡県におけるキボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布",
+        "authors": [
+          "鈴木邦雄",
+          "多比良嘉晃",
+          "南雅之"
+        ],
+        "year": "2015",
+        "journal": "さやばね ニューシリーズ",
+        "issue": "19",
+        "pages": "24–27",
+        "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf",
+        "pageLinks": {
+          "p. 26": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3",
+          "p. 26–27": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3",
+          "pp. 26–27": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/publication/sayabane/SayabaneNS(19).html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf",
+      "pdf_sha256": "be42cb53cd64d36eda679c41ecdd30d19f1da117b9a767d2c22ba14efca8d963",
+      "article_pdf_first_page": 1,
+      "review": "原題と著者は24頁。26頁表1の種別の区切り、1・6・7の行、26～27頁の観察本文を確認。30号18頁の寄主表にイタチハギが載るが、引用元の本報告には摂食を確認していないと明記されている。"
+    },
+    {
+      "mode": "add",
+      "entry": {
+        "key": "suzuki-minami-2018-cryptocephalus-addendum",
+        "type": "article",
+        "title": "キボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布と寄主植物（補遺）",
+        "authors": [
+          "鈴木邦雄",
+          "南雅之"
+        ],
+        "year": "2018",
+        "journal": "さやばね ニューシリーズ",
+        "issue": "32",
+        "pages": "14–15",
+        "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf",
+        "pageLinks": {
+          "p. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1",
+          "pp. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1"
+        }
+      },
+      "index_url": "https://coleoptera.sakura.ne.jp/publication/sayabane/SayabaneNS(32).html",
+      "pdf_url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf",
+      "pdf_sha256": "515bdc9ae77c36c83a28af5137efbc0d4dadc74e972f5e8e49ef4fc5e813e735",
+      "article_pdf_first_page": 1,
+      "review": "14頁右段末から15頁左段に続く採集時期の比較、放牧場の現地記述と30号13頁表1の長野県の記録を照合。カラマツについては前報の記述と合わないため、採集環境だけを採用。15頁下段の別報を含めない。"
     }
   ],
   "tables": {
     "hostplants": {
       "id_key": "record_id",
       "before_count": 21909,
-      "after_count": 22166,
+      "after_count": 22167,
       "before_sha256": "2d5e682701dd75c3892815bac1eb0bf72eba5a2da07bf89af17e25ccb2235c28",
-      "after_sha256": "eac27bb2d730e05e165dcfd0e0a50ac20382df8a366971c1c909def1dd53b58d",
+      "after_sha256": "ccd0d9e573166230cfdee1139d337e30547bb7b3430e7bf4ff20670e39aa4727",
       "before_rows_sha256": "6f70afef9098e0de1f0606ba99d779aebd9a73379924e8f7bbb200ecbaac6ccc",
-      "after_rows_sha256": "db4199f82b7eaad89422e546f3283c6a5084226a7e2d5aae792430454c87af91",
+      "after_rows_sha256": "a5003009a81be0c42c3363eba51e5eef0c65f13a5f8233d9a7e0f8c2a709c965",
       "rows": [
         {
           "id": "host-journal-taga-4480-01",
@@ -9186,17 +9273,45 @@
             "reference": "genka-toki-adachi-2007-okutama p. 5",
             "notes": "東京都奥多摩町日原で2006年10月4日に採った材から、2007年6月26日に雄1頭が羽化脱出した / 報告にはネズミサシの枯枝と樹幹上部の樹皮下が挙げられている"
           }
+        },
+        {
+          "id": "host-journal-lema-H708-01",
+          "source_key": "kohama-sunagawa-2019-lema-minna",
+          "insect_id": "species-H708",
+          "japanese_name": "ナスクビボソハムシ",
+          "scientific_name": "Lema (Petauristes) trivittata Say, 1824",
+          "printed_page": "71–72",
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "2013年6月8日、沖縄県多良間村の水納島の海岸林で、若齢から中齢の幼虫がマルバハダカホオズキの葉を集団で食べていた / 持ち帰った終齢幼虫から羽化した成虫の形態に基づく同定",
+          "reason": "71頁右段から72頁左段の採集・飼育記録、図1と図3。原報の和名に従う。学名は種階級の Tubocapsicum anomalum までで、変種名の明記はない。後続の和名提案と日本列島の甲虫全種目録134.7の29番を照合。",
+          "before": null,
+          "after": {
+            "record_id": "host-journal-lema-H708-01",
+            "insect_id": "species-H708",
+            "plant_name": "マルバハダカホオズキ",
+            "plant_family": "ナス科",
+            "observation_type": "野外（国内）",
+            "plant_part": "葉",
+            "life_stage": "幼虫",
+            "reference": "kohama-sunagawa-2019-lema-minna pp. 71–72",
+            "notes": "2013年6月8日、沖縄県多良間村の水納島の海岸林で、若齢から中齢の幼虫がマルバハダカホオズキの葉を集団で食べていた / 持ち帰った終齢幼虫から羽化した成虫の形態に基づく同定"
+          }
         }
       ]
     },
     "general_notes": {
       "id_key": "record_id",
       "before_count": 9543,
-      "after_count": 9585,
+      "after_count": 9589,
       "before_sha256": "8d421595db10fb1c361c4404e5d97a311608aadde65d9db329f4e5300a4e124f",
-      "after_sha256": "33e636578457873c3b4088d94e4c7b3cffcb5bddb009d7c07e3ad1c951651c32",
+      "after_sha256": "99dffcafd943151d287ae0e75848be2e74bfd836b52ae2928f10c33818a7509f",
       "before_rows_sha256": "bf40e5a82ecc917144a34f9718669ed5c90596216e79e231651017c29408f37a",
-      "after_rows_sha256": "3afe852d733ac15e8c017158128fa55dd38fdb9332826b503006c9c0dcde36df",
+      "after_rows_sha256": "f13c7ffd3b0205512d8175b2a144fc7569de75f781b7b9b57bf3dcc37904d737",
       "rows": [
         {
           "id": "note-journal-yoshida-20366-01",
@@ -10257,6 +10372,109 @@
             "reference": "watanabe-2008-okayama-chrysomelidae",
             "page": "35",
             "year": "2008"
+          }
+        },
+        {
+          "id": "note-journal-lema-H708-01",
+          "source_key": "kohama-sunagawa-2019-lema-minna",
+          "insect_id": "species-H708",
+          "japanese_name": "ナスクビボソハムシ",
+          "scientific_name": "Lema (Petauristes) trivittata Say, 1824",
+          "printed_page": "71–72",
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "水納島で見つかった幼虫は背に糞を載せていた。持ち帰った終齢幼虫にマルバハダカホオズキの葉を与えて室内で飼育し、2013年6月17日までに4頭の蛹化を確認した。6月24日に2頭が羽化し、2頭は羽化に失敗した。",
+          "reason": "71頁右段の経過と72頁の図2・3、標本データ。蛹化を確認した日と実際の蛹化日を区別。室内での給餌は飼育経過に記載し、食草の件数には重ねて数えない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-lema-H708-01",
+            "insect_id": "species-H708",
+            "note_type": "生態情報",
+            "content": "水納島で見つかった幼虫は背に糞を載せていた。持ち帰った終齢幼虫にマルバハダカホオズキの葉を与えて室内で飼育し、2013年6月17日までに4頭の蛹化を確認した。6月24日に2頭が羽化し、2頭は羽化に失敗した。",
+            "reference": "kohama-sunagawa-2019-lema-minna",
+            "page": "71–72",
+            "year": "2019"
+          }
+        },
+        {
+          "id": "note-journal-shizuoka-H964-01",
+          "source_key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+          "insect_id": "species-H964",
+          "japanese_name": "キボシツツハムシ 基亜種",
+          "scientific_name": "Cryptocephalus (Cryptocephalus) perelegans perelegans Baly, 1873",
+          "printed_page": "26",
+          "pdf_pages": [
+            3
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "2009年5月23日に静岡県富士市の富士川河口付近で雄6頭と雌3頭が採集され、一部はイタチハギの花の上にいた。著者はイタチハギを食べるところは確認していない。",
+          "reason": "表1の第1地点と右段下。原報の Cryptocephalus perelegans のうち静岡県の記録を現行目録の基亜種に対応させた。全個体が花上にいたとはしない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-shizuoka-H964-01",
+            "insect_id": "species-H964",
+            "note_type": "生態情報",
+            "content": "2009年5月23日に静岡県富士市の富士川河口付近で雄6頭と雌3頭が採集され、一部はイタチハギの花の上にいた。著者はイタチハギを食べるところは確認していない。",
+            "reference": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+            "page": "26",
+            "year": "2015"
+          }
+        },
+        {
+          "id": "note-journal-shizuoka-H595-01",
+          "source_key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+          "insect_id": "species-H595",
+          "japanese_name": "ムツキボシツツハムシ",
+          "scientific_name": "Cryptocephalus (Cryptocephalus) ohnoi Kimoto, 1983",
+          "printed_page": "26–27",
+          "pdf_pages": [
+            3,
+            4
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "1983年6月15日、静岡県富士宮市山宮でマメザクラの葉に静止していた雌1頭が採集された。摂食は確認されていない。河津町の天城峠では2007年8月4～5日にライトトラップで雄1頭と雌1頭が得られた。",
+          "reason": "26頁表1の第6・7地点と27頁左段の採集状況。天城峠のマレーズトラップに入った雌の死体とは分けた。原報の C. ohnoi を現行目録と照合。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-shizuoka-H595-01",
+            "insect_id": "species-H595",
+            "note_type": "生態情報",
+            "content": "1983年6月15日、静岡県富士宮市山宮でマメザクラの葉に静止していた雌1頭が採集された。摂食は確認されていない。河津町の天城峠では2007年8月4～5日にライトトラップで雄1頭と雌1頭が得られた。",
+            "reference": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+            "page": "26–27",
+            "year": "2015"
+          }
+        },
+        {
+          "id": "note-journal-kirigamine-H595-01",
+          "source_key": "suzuki-minami-2018-cryptocephalus-addendum",
+          "insect_id": "species-H595",
+          "japanese_name": "ムツキボシツツハムシ",
+          "scientific_name": "Cryptocephalus (Cryptocephalus) ohnoi Kimoto, 1983",
+          "printed_page": "14–15",
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "verified_on": "2026-12-27",
+          "decision": "include",
+          "approved_text": "長野県の霧ヶ峰高原では、周囲にカラマツ林が広がる牛の放牧場で採集された。著者らが前報にまとめた成虫の採集記録は7～8月に多かった。",
+          "reason": "霧ヶ峰は鈴木の採集環境。採集の多かった月は前報の記録全体に関する記述で、同地だけの調査結果や食樹の特定ではない。",
+          "before": null,
+          "after": {
+            "record_id": "note-journal-kirigamine-H595-01",
+            "insect_id": "species-H595",
+            "note_type": "生態情報",
+            "content": "長野県の霧ヶ峰高原では、周囲にカラマツ林が広がる牛の放牧場で採集された。著者らが前報にまとめた成虫の採集記録は7～8月に多かった。",
+            "reference": "suzuki-minami-2018-cryptocephalus-addendum",
+            "page": "14–15",
+            "year": "2018"
           }
         }
       ]
@@ -12331,6 +12549,106 @@
       "decision": "needs_review",
       "item": "ツマグロハナカミキリとマテバシイ",
       "reason": "原報の L. modicenotata には羽化記録があるが、現在の目録では L. annularis modicenotata の旧名で、同じ分類群に対応するIDが別にもある。二重登録を避け保留。"
+    },
+    {
+      "source_key": "kohama-sunagawa-2019-lema-minna",
+      "insect_id": "species-H708",
+      "japanese_name": "ナスクビボソハムシ",
+      "scientific_name": "Lema (Petauristes) trivittata Say, 1824",
+      "printed_page": "71–72",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "水納島での成虫の食草",
+      "reason": "現地で成虫を確認できず、成虫は持ち帰った終齢幼虫の飼育で得た。図3も飼育成虫で、野外での成虫の摂食を示さない。"
+    },
+    {
+      "source_key": "kohama-sunagawa-2019-lema-minna",
+      "insect_id": "species-H708",
+      "japanese_name": "ナスクビボソハムシ",
+      "scientific_name": "Lema (Petauristes) trivittata Say, 1824",
+      "printed_page": "71",
+      "pdf_pages": [
+        1
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "6月17日を全個体の蛹化日とすること",
+      "reason": "6月14日から16日は観察していない。17日に4頭の蛹化を確認したという範囲に限る。"
+    },
+    {
+      "source_key": "kohama-sunagawa-2019-lema-minna",
+      "insect_id": "species-H708",
+      "japanese_name": "ナスクビボソハムシ",
+      "scientific_name": "Lema (Petauristes) trivittata Say, 1824",
+      "printed_page": "72",
+      "pdf_pages": [
+        2
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "既報のナス科植物等を水納島の食草に含めること",
+      "reason": "センナリホオズキなどは他地域や既報の紹介である。水納島での観察とは分ける。"
+    },
+    {
+      "source_key": "suzuki-minami-2018-cryptocephalus-addendum",
+      "insect_id": "species-H595",
+      "japanese_name": "ムツキボシツツハムシ",
+      "scientific_name": "Cryptocephalus (Cryptocephalus) ohnoi Kimoto, 1983",
+      "printed_page": "15",
+      "pdf_pages": [
+        2
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "カラマツの新葉の後食",
+      "reason": "補遺は後食の報告が複数あるとするが、引用元の30号18頁では新葉からの採集にとどまり、確実な摂食観察はないとしている。この矛盾は解消できない。"
+    },
+    {
+      "source_key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+      "insect_id": "species-H595",
+      "japanese_name": "ムツキボシツツハムシ",
+      "scientific_name": "Cryptocephalus (Cryptocephalus) ohnoi Kimoto, 1983",
+      "printed_page": "26–27",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "exclude",
+      "item": "ムツキボシツツハムシとマメザクラ",
+      "reason": "葉の上での静止を見た例であり、摂食を確認していない。"
+    },
+    {
+      "source_key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+      "insect_id": "species-H964",
+      "japanese_name": "キボシツツハムシ 基亜種",
+      "scientific_name": "Cryptocephalus (Cryptocephalus) perelegans perelegans Baly, 1873",
+      "printed_page": "26",
+      "pdf_pages": [
+        3
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "イタチハギを食草や訪花植物として採用",
+      "reason": "後の30号18頁表2の寄主扱いとは矛盾する。原報は一部が花上にいたとし、摂食は確認していない。吸蜜や花粉を食べる行動も記載されない。"
+    },
+    {
+      "source_key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+      "insect_id": "species-H598",
+      "japanese_name": "キボシツツハムシ",
+      "scientific_name": "Cryptocephalus japonicus",
+      "printed_page": "26",
+      "pdf_pages": [
+        3
+      ],
+      "verified_on": "2026-12-27",
+      "decision": "needs_review",
+      "item": "別の学名で登録済みの同じ和名への転記",
+      "reason": "このIDの Cryptocephalus japonicus は原報の C. perelegans と学名が一致しない。静岡県の記録は基亜種のIDに限った。"
     }
   ],
   "identification_resources": [
@@ -12721,11 +13039,39 @@
     {
       "subject": "徳島県立図書館 井川町の植物相 オタルスゲ",
       "url": "https://library.bunmori.tokushima.jp/digital/webkiyou/44/4406.html"
+    },
+    {
+      "subject": "鈴木・南（2018）30号13頁 表1の霧ヶ峰牧場の採集記録",
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf#page=4"
+    },
+    {
+      "subject": "鈴木・南（2018）30号18頁 表2とカラマツ新葉の観察の留保",
+      "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(30)_10-21.pdf#page=9"
+    },
+    {
+      "subject": "小浜・砂川（2019）73頁 記事末尾と著者署名",
+      "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_73-74.pdf#page=1"
+    },
+    {
+      "subject": "小浜（2021）31頁 ナスクビボソハムシの和名提案と2019年の原報の巻頁",
+      "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(43)_031.pdf#page=1"
+    },
+    {
+      "subject": "日本列島の甲虫全種目録 134.7 クビボソハムシ亜科",
+      "url": "https://japanesebeetles.jimdofree.com/目録/134-ハムシ科/134-7-クビボソハムシ亜科/"
+    },
+    {
+      "subject": "国立科学博物館 琉球の植物 マルバハダカホオズキとハダカホオズキ",
+      "url": "https://www.kahaku.go.jp/research/activities/project/hotspot_japan/ryukyus/db/K358.html"
+    },
+    {
+      "subject": "兵庫県版レッドデータブック マルバハダカホオズキ",
+      "url": "https://www.kankyo.pref.hyogo.lg.jp/application/files/2015/8891/1106/1_hishi_HP_652_Marubahadakahozuki.pdf#page=1"
     }
   ],
   "bibliography": {
     "file": "src/utils/bibliographySupplement.js",
     "before_sha256": "d5c78449baf6cb2f7eccb50b5e9251a61b090be7b6d0182e04e751a3e41b0795",
-    "after_sha256": "024d2c961522ee569b637741303af1839c53379beadbebead90a07ec24742adf"
+    "after_sha256": "3958446b0e19e39a6bfcfdd18aa037f10ed3af4fe1b1b7ab5d8d7cc551abf128"
   }
 }

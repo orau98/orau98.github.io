@@ -210,6 +210,46 @@ test('column and page breaks do not transfer a feeding record to the preceding s
   assert.ok(audit.tables.general_notes.rows.some(r => r.insect_id === '8' && r.after.content.includes('産卵')));
 });
 
+test('the Minna Island record separates field feeding from rearing and follows the split article', () => {
+  const key = 'kohama-sunagawa-2019-lema-minna';
+  const { entry, pdf_url, continuation } = sources.get(key);
+  assert.equal(entry.pages, '71–73');
+  assert.deepEqual(entry.authors, ['小浜継雄', '砂川博秋']);
+  assert.equal(continuation.printed_page, '73');
+  assert.match(continuation.pdf_sha256, /^[a-f0-9]{64}$/);
+  assert.notEqual(continuation.pdf_url, pdf_url);
+  assert.equal(getSourceLink(key + ' p. 73'), continuation.pdf_url + '#page=1');
+  const rows = additions.filter(r => r.source_key === key);
+  assert.equal(rows.length, 2);
+  for (const row of rows) {
+    assert.equal(row.insect_id, 'species-H708');
+    assert.deepEqual(row.pdf_pages, [1, 2]);
+  }
+  const plant = rows.find(r => r.after.plant_name).after;
+  assert.deepEqual([plant.plant_name, plant.observation_type, plant.life_stage, plant.plant_part],
+    ['マルバハダカホオズキ', '野外（国内）', '幼虫', '葉']);
+  assert.match(rows.find(r => r.after.content).after.content, /17日までに4頭.*2頭が羽化し、2頭は羽化に失敗/);
+});
+
+test('a capture plant in the original article is not upgraded to a host by a later table', () => {
+  const keys = new Set([
+    'suzuki-et-al-2015-cryptocephalus-shizuoka',
+    'suzuki-minami-2018-cryptocephalus-addendum',
+  ]);
+  assert.ok(!audit.tables.hostplants.rows.some(r => keys.has(r.source_key)));
+  const notes = audit.tables.general_notes.rows.filter(r => keys.has(r.source_key));
+  assert.deepEqual(notes.map(r => [r.insect_id, r.pdf_pages]), [
+    ['species-H964', [3]],
+    ['species-H595', [3, 4]],
+    ['species-H595', [1, 2]],
+  ]);
+  assert.match(notes[0].approved_text, /一部はイタチハギ.*確認していない/);
+  assert.match(notes[1].approved_text, /マメザクラの葉に静止.*摂食は確認されていない/);
+  assert.match(notes[2].approved_text, /カラマツ林.*放牧場/);
+  const held = audit.excluded.filter(r => keys.has(r.source_key) && r.decision === 'needs_review');
+  for (const name of ['カラマツ', 'イタチハギ']) assert.ok(held.some(r => r.item.includes(name)));
+});
+
 test('literal evidence locations survive missing issue pages and dates withheld at source', () => {
   const find = id => additions.find(a => a.id === id);
   const one = find('host-journal-amami-22073-01');

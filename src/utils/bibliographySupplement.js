@@ -8365,4 +8365,61 @@ export const additionalBibliography = [
       "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
     }
   },
+  {
+    "key": "kohama-sunagawa-2019-lema-minna",
+    "type": "article",
+    "title": "沖縄県多良間諸島の水納島における Lema trivittata Say の分布記録と寄主植物の記録",
+    "authors": [
+      "小浜継雄",
+      "砂川博秋"
+    ],
+    "year": "2019",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "35",
+    "pages": "71–73",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf",
+    "pageLinks": {
+      "p. 73": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_73-74.pdf#page=1",
+      "p. 71–72": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf#page=1",
+      "pp. 71–72": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf#page=1"
+    }
+  },
+  {
+    "key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+    "type": "article",
+    "title": "静岡県におけるキボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布",
+    "authors": [
+      "鈴木邦雄",
+      "多比良嘉晃",
+      "南雅之"
+    ],
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "19",
+    "pages": "24–27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf",
+    "pageLinks": {
+      "p. 26": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3",
+      "p. 26–27": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3",
+      "pp. 26–27": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3"
+    }
+  },
+  {
+    "key": "suzuki-minami-2018-cryptocephalus-addendum",
+    "type": "article",
+    "title": "キボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布と寄主植物（補遺）",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之"
+    ],
+    "year": "2018",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "32",
+    "pages": "14–15",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf",
+    "pageLinks": {
+      "p. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1",
+      "pp. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1"
+    }
+  },
 ];
