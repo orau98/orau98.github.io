@@ -25,6 +25,8 @@ const EXACT_HHB_SUCCESSOR_PATH = path.join(ROOT, 'data/source_audits/eighteenth-
 const EXACT_HHB_SUCCESSOR_SHA256 = '56a218942cb7a0841c784334dad3fa46972fed17d6a189ebf937d98a4035e4b4';
 const TWENTIETH_SUCCESSOR_PATH = path.join(ROOT, 'data/source_audits/twentieth-takizawa-hhb-roles-2026-12-26.json');
 const TWENTIETH_SUCCESSOR_SHA256 = '078a1062250390a348790e716fa41bb19fe8209e108b1d52d323423a79201211';
+const TWENTY_FIRST_SUCCESSOR_PATH = path.join(ROOT, 'data/source_audits/twenty-first-source-role-refinement-2026-12-26.json');
+const TWENTY_FIRST_SUCCESSOR_SHA256 = '19d1678aefafcc394d59ebdc9ce6fd2ba5754b2829eb5b7a7c4c9afc9314a695';
 const PATHS = {
   hostplants: path.join(DATA_ROOT, 'normalized_data/hostplants.csv'),
   general_notes: path.join(DATA_ROOT, 'normalized_data/general_notes.csv'),
@@ -200,6 +202,15 @@ function readDownstreamCanonicalRows(actionGroups) {
     if (!equal(preceding, before) || !after || after.record_id !== id) throw new Error(`${id}: exact twentieth successor does not match handbook migration`);
     downstreamAfterByRecord.set(id, after);
   }
+  const twentyFirstBytes = fs.readFileSync(TWENTY_FIRST_SUCCESSOR_PATH);
+  if (sha256(twentyFirstBytes) !== TWENTY_FIRST_SUCCESSOR_SHA256) throw new Error('Exact twenty-first successor ledger SHA-256 mismatch');
+  const thrice = JSON.parse(twentyFirstBytes).tables.hostplants.rows.filter(({ id }) => hostActions.has(id));
+  if (!equal(thrice.map(({id})=>id).sort(), [94,95,96,97,98,99].map(n=>'hostplant-hhb-audit-20260712-'+String(n).padStart(4,'0')))) throw new Error('Exact twenty-first handbook successor overlap mismatch');
+  for (const { id, before, after } of thrice) {
+    const preceding = downstreamAfterByRecord.get(id) ?? hostActions.get(id);
+    if (!equal(preceding, before) || !after || after.record_id !== id) throw new Error(`${id}: exact twenty-first successor does not match handbook migration`);
+    downstreamAfterByRecord.set(id, after);
+  }
   return downstreamAfterByRecord;
 }
 
@@ -358,7 +369,7 @@ if (!pending.length) {
     state: hasDownstreamRows ? 'applied_downstream' : 'applied',
     changed: 0,
     ...(hasDownstreamRows ? {
-      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH, TWENTIETH_SUCCESSOR_PATH]
+      downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH, TWENTIETH_SUCCESSOR_PATH, TWENTY_FIRST_SUCCESSOR_PATH]
         .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),

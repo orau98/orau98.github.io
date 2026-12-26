@@ -1,3 +1,4 @@
+import {projectSourceRolesPriorRows} from './helpers/twenty-first-source-role-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -8,7 +9,8 @@ const bytes=fs.readFileSync(new URL('../data/source_audits/dec23-biology-exact15
 const ledger=JSON.parse(bytes);
 const {entries,additions}=ledger;
 const read=p=>toObjects(parseCsv(fs.readFileSync(new URL(p,import.meta.url),'utf8'))).map(({__recordIndex,...row})=>row);
-const rows=read('../normalized_data/hostplants.csv');
+const liveRows=read('../normalized_data/hostplants.csv');
+const rows=projectSourceRolesPriorRows(liveRows,'hostplants');
 const m=new Map(rows.map(row=>[row.record_id,row]));
 // Only the source-page atom for N75 ALNI is advanced; its biological correction remains sealed.
 const nobuchiBytes=fs.readFileSync(new URL('../data/source_audits/dec23-nobuchi-372-pages-2026-12-23.json',import.meta.url));
@@ -36,7 +38,7 @@ test('137 exact original-source biological corrections and 19 original-source ad
  assert.equal(createHash('sha256').update(bytes).digest('hex'),'4a161601c871d3f60ffe2b0d1053c450be5ffc7eaa97ba2409b239cf0aa31112');
  assert.equal(entries.length,137);assert.equal(additions.length,19);
  assert.equal(new Set([...entries.map(x=>x.after.record_id),...additions.map(x=>x.record_id)]).size,156);
- assert.deepEqual(rows,read('../public/hostplants.csv'));
+ assert.deepEqual(liveRows,read('../public/hostplants.csv'));
  assert.equal(m.size,rows.length);
  check(m);
 });

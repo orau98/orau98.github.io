@@ -27,6 +27,8 @@ const HOST_NAME_AUDIT_PATH = path.join(ROOT, 'reports/host-name-audit-2026-12-04
 const reviewedHostNotes = new Map(JSON.parse(fs.readFileSync(HOST_NAME_AUDIT_PATH, 'utf8'))
   .filter(({ file, after }) => file === 'hostplants.csv' && after?.notes)
   .map(({ id, after }) => [id, after.notes]));
+const SOURCE_ROLE_LEDGER_PATH = path.join(ROOT, 'data/source_audits/twenty-first-source-role-refinement-2026-12-26.json');
+const SOURCE_ROLE_LEDGER_SHA = '19d1678aefafcc394d59ebdc9ce6fd2ba5754b2829eb5b7a7c4c9afc9314a695';
 const CHECK_ONLY = process.argv.includes('--check');
 const unknownArguments = process.argv.slice(2).filter((argument) => argument !== '--check');
 if (unknownArguments.length) throw new Error(`Unknown arguments: ${unknownArguments.join(', ')}`);
@@ -233,13 +235,41 @@ function parseOutput(output, idColumn) {
   return { parsed, rows, byId, idColumn, source: output };
 }
 
+// Reverse the complete, exact later source6 refinement only for this historical
+// validation. Partial successors and any modified postimage fail closed.
+function projectSource6PriorRows(sourceHosts, sourceNotes, tables) {
+  const bytes = fs.readFileSync(SOURCE_ROLE_LEDGER_PATH);
+  if (sha256(bytes) !== SOURCE_ROLE_LEDGER_SHA) throw new Error('Source6 successor ledger SHA mismatch');
+  const ledger = JSON.parse(bytes);
+  const candidates = {
+    hosts: ledger.tables.hostplants.rows.filter(r=>r.source.startsWith('Memo6')),
+    notes: ledger.tables.general_notes.rows.filter(r=>r.source.startsWith('Memo6')),
+  };
+  if (candidates.hosts.length !== 117 || candidates.notes.length !== 10) throw new Error('Source6 successor scope mismatch');
+  const projected = { hosts:sourceHosts, notes:sourceNotes };
+  const states = Object.entries(candidates).flatMap(([table, entries])=>entries.map(r=>{
+    const current = tables[table].byId.get(r.id);
+    return {table, r, matches: Boolean(current) && equal(plainRow(current,tables[table].parsed.header),r.after)};
+  }));
+  if (!states.some(s=>s.matches)) return projected;
+  const conflict = states.find(s=>!s.matches);
+  if (conflict) throw new Error(`Source6 notes drifted or mix exact later records: ${conflict.r.id}`);
+  for(const [table,entries] of Object.entries(candidates)){
+    const predecessor = new Map(entries.map(r=>[r.id,r.before]));
+    projected[table] = projected[table].map(r=>predecessor.get(r.record_id)??r);
+  }
+  return projected;
+}
 function validateSourceData(tables, insectTable) {
   for (const row of [...tables.hosts.rows, ...tables.notes.rows]) {
     if (!insectTable.byId.has(row.insect_id)) throw new Error(`Orphan relationship: ${row.record_id} -> ${row.insect_id}`);
   }
 
-  const sourceHosts = tables.hosts.rows.filter((row) => hasReference(row.reference, SOURCE));
-  const sourceNotes = tables.notes.rows.filter((row) => hasReference(row.reference, SOURCE));
+  const {hosts:sourceHosts,notes:sourceNotes}=projectSource6PriorRows(
+    tables.hosts.rows.filter((row) => hasReference(row.reference, SOURCE)),
+    tables.notes.rows.filter((row) => hasReference(row.reference, SOURCE)),
+    tables,
+  );
   if (sourceHosts.length !== EXPECTED_COUNTS.hostMembershipsAfter) {
     throw new Error(`Unexpected source6 host membership count: ${sourceHosts.length}`);
   }

@@ -1,3 +1,4 @@
+import {projectSourceRolesPriorRaw,projectSourceRolesPriorRows} from './twenty-first-source-role-successor.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -6,6 +7,7 @@ const bytes=fs.readFileSync(new URL('../../data/source_audits/twentieth-takizawa
 assert.equal(sha(bytes),'078a1062250390a348790e716fa41bb19fe8209e108b1d52d323423a79201211');
 export const takizawa=JSON.parse(bytes);
 export function projectTakizawaPriorRaw(input,table,{strict=false}={}){
+ input=projectSourceRolesPriorRaw(input,table);
  const f=takizawa.tables[table];if(!f)return input;
  const hash=sha(input);if(hash!==f.after_sha256){if(strict)assert.equal(hash,f.after_sha256,'exact Takizawa/HHB successor');return input;}
  const lines=input.toString('utf8').match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);assert.equal(lines.length,f.after_count+1);
@@ -15,6 +17,7 @@ export function projectTakizawaPriorRaw(input,table,{strict=false}={}){
  const old=lines.join('');assert.equal(sha(old),f.before_sha256);return Buffer.isBuffer(input)?Buffer.from(old):old;
 }
 export function projectTakizawaPriorRows(input,table){
+ input=projectSourceRolesPriorRows(input,table);
  const f=takizawa.tables[table];if(!f||input.length!==f.after_count)return input;
  const key=table==='insects'?'insect_id':'record_id',m=new Map(input.map(r=>[r[key],r]));
  if(!f.rows.every(r=>r.after?JSON.stringify(m.get(r.id))===JSON.stringify(r.after):!m.has(r.id)))return input;

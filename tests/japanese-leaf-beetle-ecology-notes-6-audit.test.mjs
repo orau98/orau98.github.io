@@ -1,3 +1,4 @@
+import {sourceRoles,projectSourceRolesPriorRaw} from './helpers/twenty-first-source-role-successor.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -54,6 +55,10 @@ function makePendingFixture() {
   fs.mkdirSync(normalizedDir);
   for (const fileName of ['insects.csv', ...Object.values(TABLES).map((table) => table.fileName)]) {
     fs.copyFileSync(path.join(ROOT, 'normalized_data', fileName), path.join(normalizedDir, fileName));
+  }
+  for (const {fileName} of Object.values(TABLES)) {
+    const file=path.join(normalizedDir,fileName);
+    fs.writeFileSync(file, projectSourceRolesPriorRaw(fs.readFileSync(file),fileName.replace('.csv',''),{strict:true}));
   }
   const reverseTableActions = (filePath, idColumn, actions) => {
     const { parsed, rows: originalRows } = readRows(filePath);
@@ -292,7 +297,14 @@ test('canonical host merges cannot mask a mixed successor or a one-cell source6 
       assert.match(run.stderr, /Source6 notes drifted/);
       assert.deepEqual(dataHashes(dataRoot), before);
     }
-    writeRows(file, parsed.header, rows.map(r => July.get(r.record_id) ?? r), Boolean(parsed.bom));
+    // This is an explicitly historical whole-July transaction, not a mixed
+    // latest-host/rolled-back-note fixture. First rewind the exact new stage.
+    for(const tableName of ['hostplants','general_notes']){
+      const historical=projectSourceRolesPriorRaw(fs.readFileSync(path.join(ROOT,'normalized_data',tableName+'.csv')),tableName,{strict:true});
+      fs.writeFileSync(path.join(dir,tableName+'.csv'),historical);
+    }
+    const prior=readRows(file);
+    writeRows(file, prior.parsed.header, prior.rows.map(r=>July.get(r.record_id)??r), Boolean(prior.parsed.bom));
     const before = dataHashes(dataRoot);
     const run = runApply(dataRoot);
     assert.equal(run.status, 0, run.stderr);
@@ -323,4 +335,29 @@ test('the later exact source6 plant stage and note cannot be rolled back or tamp
     const before=dataHashes(dataRoot),run=runApply(dataRoot);
     assert.equal(run.status,0,run.stderr);assert.deepEqual(dataHashes(dataRoot),before);
   }finally{fs.rmSync(dataRoot,{recursive:true,force:true});}
+});
+
+
+test('latest complete source6 refinement rejects an isolated host or note rollback without writes',()=>{
+ const dataRoot=fs.mkdtempSync(path.join(os.tmpdir(),'source6-twenty-first-'));
+ try{
+  const dir=path.join(dataRoot,'normalized_data');fs.mkdirSync(dir);
+  for(const file of ['insects.csv','hostplants.csv','general_notes.csv'])fs.copyFileSync(path.join(ROOT,'normalized_data',file),path.join(dir,file));
+  for(const table of ['hostplants','general_notes']){
+   const file=path.join(dir,table+'.csv'),original=fs.readFileSync(file);
+   const {parsed,rows}=readRows(file);
+   const candidate=sourceRoles.tables[table].rows.find(r=>r.source.startsWith('Memo6'));
+   assert(candidate);
+   const index=rows.findIndex(r=>r.record_id===candidate.id);
+   assert(index>=0);
+   rows[index]={...candidate.before};
+   writeRows(file,parsed.header,rows,Boolean(parsed.bom));
+   const before=dataHashes(dataRoot),run=runApply(dataRoot);
+   assert.notEqual(run.status,0);
+   assert.match(run.stderr,/Source6 notes drifted or mix exact later records/);
+   assert.deepEqual(dataHashes(dataRoot),before);
+   fs.writeFileSync(file,original);
+  }
+  const final=runApply(dataRoot,'--check');assert.equal(final.status,0,final.stderr);
+ }finally{fs.rmSync(dataRoot,{recursive:true,force:true});}
 });
