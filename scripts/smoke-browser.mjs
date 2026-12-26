@@ -331,6 +331,9 @@ async function checkPage(browser, origin, page, viewport) {
       const [name, photo, insects, profile] = await Promise.all(
         [basic, gallery, summary, traits].map(section => section.boundingBox()),
       );
+      const contents = main.getByRole('button', { name: '目次を開く', exact: true });
+      const menu = await contents.boundingBox({ timeout: 5000 });
+      if (!menu || menu.y + menu.height > name.y) problems.push('植物の目次が詳細欄に重なっている');
       if (viewport.width < 1024) {
         const jump = basic.getByRole('link', { name: /昆虫 \d+種/ });
         const target = await jump.boundingBox();
