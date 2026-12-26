@@ -1,3 +1,4 @@
+import { projectNext33PriorRows } from '../scripts/lib/next33History.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -65,8 +66,9 @@ test('原本ページ、採否、旧行の撤去、公開時の補正値を照�
   verifyAdultEcologyTaxa(root, taxa);
   verifyAdultEcologyRows(root, notes);
   verifyAdultEcologyHosts(root, hosts);
-  const byId = new Map(projected.map(row => [row.record_id, row]));
-  assert.equal(byId.size, projected.length);
+  const historicalProjected = projectInsectNotes(projectNext33PriorRows(notes, 'general_notes', { strict: true }));
+  const byId = new Map(historicalProjected.map(row => [row.record_id, row]));
+  assert.equal(byId.size, historicalProjected.length);
   for (const review of [...audit.reviews, ...audit.display_reviews, ...audit.hosts.reviews, ...audit.insects.reviews]) {
     assert.match(audit.sources[review.source].sha256, /^[a-f0-9]{64}$/);
     assert.ok(review.locator && review.reason && review.printed_page && review.pdf_page, review.insect_id);
@@ -148,7 +150,8 @@ test('通常期と条件付きの出現、国内と国外の混在を区別す�
 });
 
 test('原典にある国外・飼育・推定の条件を保持し、採集と摂食の関係を区別する', () => {
-  const records = new Map(hosts.map(r => [r.record_id, normalizeHostRecord(r)]));
+  const historicalHosts = projectNext33PriorRows(hosts, 'hostplants', { strict: true });
+  const records = new Map(historicalHosts.map(r => [r.record_id, normalizeHostRecord(r)]));
   for (const { before, after } of audit.hosts.reviews.flatMap(r => r.rows)) {
     const record = records.get((before || after).record_id);
     if (!after) {
