@@ -14,6 +14,7 @@ import { DIST, startServer } from './lib/distServer.mjs';
 import { checkObservationMaps } from './lib/observationMapSmoke.mjs';
 import { checkProfileAdLoading } from './lib/profileAdSmoke.mjs';
 import { runDisplaySmoke } from './lib/displaySmoke.mjs';
+import { checkListPageOnDirectVisit } from './lib/listPageSmoke.mjs';
 import { checkCollectionEvidence } from './lib/collectionSmoke.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -685,6 +686,7 @@ export async function runBrowserSmoke() {
       }
     }
     await runDisplaySmoke(browser, origin);
+    await checkListPageOnDirectVisit(browser, origin);
     const { checkMobileResults } = await import('./lib/mobileResultsSmoke.mjs');
     await checkMobileResults(browser, origin);
     await checkCollectionEvidence(browser, origin);
