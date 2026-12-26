@@ -5,6 +5,7 @@ import Papa from 'papaparse';
 import {createHash} from 'node:crypto';
 import {getReferenceMeta,getSourceLink} from '../src/utils/sourceLinks.js';
 import {getBibliographyEntry} from '../src/utils/bibliography.js';
+import {projectFuture45PriorEntry} from './helpers/twenty-fourth-source-additions-successor.mjs';
 import {projectHHBPriorRaw} from './helpers/eighteenth-hhb-successor.mjs';
 import {projectMenippusPriorBib} from './helpers/nineteenth-menippus-successor.mjs';
 import {newHosts,projectNewHostPriorRaw,projectNewHostPriorRows,projectNewHostPriorBib} from './helpers/seventeenth-new-host-successor.mjs';
@@ -27,7 +28,7 @@ test('five source-qualified additions and one emergence note preserve every prio
 test('original source links resolve exact locations and bibliographic titles',()=>{
  const path='src/utils/bibliographySupplement.js',b=projectMenippusPriorBib(path,read(path));assert.equal(sha(b),newHosts.bibliography.after_sha256);const before=projectNewHostPriorBib(path,b,{strict:true});assert.equal(sha(before),newHosts.bibliography.before_sha256);assert.throws(()=>projectNewHostPriorBib(path,Buffer.concat([b,Buffer.from('\n')]),{strict:true}));
  for(const [key,s] of Object.entries(newHosts.sources)){
-  const e=getBibliographyEntry(key);
+  const e=projectFuture45PriorEntry(getBibliographyEntry(key));
   if(key==='owada-et-al-2006-imperial-palace-moths'){
    assert.deepEqual(e,{...s,pageLinks:{...s.pageLinks,
     'p. 41':'https://www.kahaku.go.jp/albums/abm.php?d=4889&f=abm00003976.pdf&n=43_37.pdf#page=5',
