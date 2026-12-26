@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect, useRef, useCallback, useId, useDeferredValue } from 'react';
+import React, { useState, useMemo, useEffect, useRef, useCallback, useId } from 'react';
 import { trackSearchNoResults } from '../utils/analytics';
 import { hasPlantScientificSearch } from '../utils/insectDataLoading';
 import useAutoItemsPerPage from '../hooks/useAutoItemsPerPage';
@@ -6,6 +6,7 @@ import useDebounce from '../hooks/useDebounce';
 import useInsectImageMap from '../hooks/useInsectImageMap';
 import useInsectListParams from '../hooks/useInsectListParams';
 import useCardColumn from '../hooks/useCardColumn';
+import usePostponedValue from '../hooks/usePostponedValue';
 import useResetPageOnCriteriaChange from '../hooks/useResetPageOnCriteriaChange';
 import MothListItem from './MothListItem';
 import { buildPlantSearchText } from '../utils/insectCardData';
@@ -38,7 +39,7 @@ const EMPTY_INSECT_LIST = [];
 const MothList = ({ moths: mothsProp, title = "蛾", initialSearchTerm = "", plantDetails = {}, plantProfilesStatus = 'ready', locale = 'ja', preview = null, dataComplete = true }) => {
   // 先読み（トップの最初の48件）があるときは、最初の描画を空の一覧で行って先読みのカードを先に出し、
   // 約1万種の絞り込み・並べ替え（スマホでは数秒かかる）はその後の描画に回す
-  const moths = useDeferredValue(
+  const moths = usePostponedValue(
     mothsProp,
     Array.isArray(preview?.records) && !isEnglishLocale(locale) ? EMPTY_INSECT_LIST : mothsProp,
   );
@@ -54,7 +55,7 @@ const MothList = ({ moths: mothsProp, title = "蛾", initialSearchTerm = "", pla
   // 全分類のデータが揃うまで（分類ごとに届く途中を含む）は、先読みの1ページ目を出し続ける。
   // 届いた分だけで一覧を組み直すと、カードが何度も入れ替わって画面がずれる。
   // 「揃った」の合図（dataComplete）は一覧の配列より先に届くことがあるため、件数が先読みの
-  // 全件数（ビルド時に数えた値）に達し、描画を後回しにした値（useDeferredValue）も追いつき、
+  // 全件数（ビルド時に数えた値）に達し、描画を後回しにした値（usePostponedValue）も追いつき、
   // 写真の解決（写真あり優先の並びに使う）も済んでから切り替える。
   // 一度切り替えたら、その後の追加読み込みで先読みに戻さない
   const expectedInsectTotal = Number(preview?.total) || 0;
