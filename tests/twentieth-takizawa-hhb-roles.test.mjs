@@ -1,3 +1,4 @@
+import {projectSourceRolesPriorRaw} from './helpers/twenty-first-source-role-successor.mjs';
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -15,7 +16,7 @@ const canon=r=>JSON.stringify(r,Object.keys(r).sort());
 const normalized=r=>({name:r.plant_name,observationType:r.observation_type,lifeStage:r.life_stage,plantPart:r.plant_part,reference:r.reference,notes:r.notes});
 test('exact source-scoped roles and ranks, reversible archive, and source-qualified occurrence note preserve unrelated records',()=>{
  for(const [table,f] of Object.entries(takizawa.tables)){
-  const raw=read('normalized_data/'+table+'.csv');assert.deepEqual(raw,read('public/'+table+'.csv'));assert.equal(sha(raw),f.after_sha256);
+  const current=read('normalized_data/'+table+'.csv');assert.deepEqual(current,read('public/'+table+'.csv'));const raw=projectSourceRolesPriorRaw(current,table);assert.equal(sha(raw),f.after_sha256);
   const prev=rows(projectTakizawaPriorRaw(raw,table,{strict:true})),curr=rows(raw);assert.equal(prev.length,f.before_count);assert.equal(curr.length,f.after_count);assert.deepEqual(projectTakizawaPriorRows(curr,table),prev);
   const c=new Map(f.rows.map(r=>[r.id,r]));assert.equal(c.size,f.rows.length);
   const expected=[...prev.filter(r=>!c.has(r.record_id)||c.get(r.record_id).after).map(r=>c.get(r.record_id)?.after??r),...f.rows.filter(x=>!x.before).map(x=>x.after)];
@@ -24,9 +25,9 @@ test('exact source-scoped roles and ranks, reversible archive, and source-qualif
   for(const x of f.rows){if(x.before)assert.equal(sha(canon(x.before)),x.before_sha);if(x.after){assert.equal(sha(canon(x.after)),x.after_sha);assert.deepEqual(m.get(x.id),x.after);}else assert(!m.has(x.id));}
   assert.throws(()=>projectTakizawaPriorRaw(Buffer.concat([raw,Buffer.from('\n')]),table,{strict:true}));
  }
- const hm=new Map(rows(read('normalized_data/hostplants.csv')).map(r=>[r.record_id,r]));
+ const hm=new Map(rows(projectSourceRolesPriorRaw(read('normalized_data/hostplants.csv'),'hostplants')).map(r=>[r.record_id,r]));
  for(const h of takizawa.unchanged_H_holds) {assert.deepEqual(hm.get(h.id),h.before);assert.equal(sha(canon(h.before)),h.before_sha);}
- const m=new Map(rows(read('normalized_data/general_notes.csv')).map(r=>[r.record_id,r]));
+ const m=new Map(rows(projectSourceRolesPriorRaw(read('normalized_data/general_notes.csv'),'general_notes')).map(r=>[r.record_id,r]));
  for(const [id,d] of takizawa.unchanged_N)assert.equal(sha(canon(m.get(id))),d,id);
 });
 test('penetration data appear separately from feeding; broad source rank stays broad, incidental adults are not host feeding',()=>{

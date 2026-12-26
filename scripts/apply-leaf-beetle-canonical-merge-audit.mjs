@@ -242,6 +242,14 @@ function classifyAction(action, table) {
       'LBCM-HOST-UPDATE-hostplant-909964': '5ceb326c7ca0c07e5b398751c3d360db677b71d426de492beb7e74599e446d7f',
     })[action.action_id]
   ) return { action, state: 'applied' };
+  // The exact December source-role correction supersedes only the unsupported
+  // observation, life stage, leaf part and note in the sealed July merge.
+  if (
+    actual && action.action_id === 'LBCM-HOST-UPDATE-hostplant-006533'
+    && equal({ ...actual, observation_type: after.observation_type, plant_part: after.plant_part,
+      life_stage: after.life_stage, notes: after.notes }, after)
+    && sha256(JSON.stringify(actual, Object.keys(actual).sort())) === '1afc58fc834473adf8b521fe49722084f0ebdb1216d6cea99c39951e448cefae'
+  ) return { action, state: 'applied' };
   return { action, state: 'conflict', reason: `patch target ${id} drifted` };
 }
 
