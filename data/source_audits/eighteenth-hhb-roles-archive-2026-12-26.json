@@ -1,0 +1,706 @@
+{
+  "scope": "原著の一般寄主リスト17行の観察区分、摂食部位・生活史を原著の範囲に限定。2行の出典未支持リンクのみ撤回し、元行・復元位置を保存。他の文献、分類名・寄主の不存在の断定は変更しない。重複分類の1行は保留し変更しない。",
+  "base_host_sha256": "22931df5543ca962f5984605bb0d3ea3569b206c720b193f095ac2e81a28133f",
+  "after_host_sha256": "83a200a0995bc6baa8009bd76315c847650e53d18de7a66ac3ec94831811d6b8",
+  "before_count": 22130,
+  "after_count": 22128,
+  "changes": [
+    {
+      "id": "hostplant-hhb-audit-20260712-0039",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0039",
+        "insect_id": "species-H504",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0039",
+        "insect_id": "species-H504",
+        "plant_name": "リンゴ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "5d2eb3fe5af3ef857428c52d92d79a38c9c04870cd840ac2af4c563a8d7532f6",
+      "after_sha": "b00fb3b6844db160e14968ac96e77155808258e16ea074c4bf45e1fd541d98fe",
+      "original_line_index": 20501,
+      "original_text": "hostplant-hhb-audit-20260712-0039,species-H504,リンゴ,バラ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0039,species-H504,リンゴ,バラ科,文献,,,ハムシハンドブック,原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 37,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20499
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0040",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0040",
+        "insect_id": "species-H504",
+        "plant_name": "ナシ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0040",
+        "insect_id": "species-H504",
+        "plant_name": "ナシ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "8f6cfb6f06e195d4ea5b30708fb3674748b16d98642b2f5815e3ba1094b9243f",
+      "after_sha": "2853e0da2252163b09f632c585e0a7c19abbc2185bcad018e3f02e2b5edf940e",
+      "original_line_index": 20502,
+      "original_text": "hostplant-hhb-audit-20260712-0040,species-H504,ナシ,バラ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0040,species-H504,ナシ,バラ科,文献,,,ハムシハンドブック,原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 37,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20500
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0041",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0041",
+        "insect_id": "species-H504",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0041",
+        "insect_id": "species-H504",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.37ではウメを含む寄主植物を列挙し、ウメの食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "96d1b8646fe06a49707ace43eced56f904173ae6b4c585b70c3a2e7eaf3680b4",
+      "after_sha": "de6ec6a06b5da0e445f24c087dd912dd05a1ec3a108eb9284f965006ca3dee8d",
+      "original_line_index": 20503,
+      "original_text": "hostplant-hhb-audit-20260712-0041,species-H504,ウメ,バラ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0041,species-H504,ウメ,バラ科,文献,,,ハムシハンドブック,原著p.37ではウメを含む寄主植物を列挙し、ウメの食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 37,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.37ではウメを含む寄主植物を列挙し、ウメの食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20501
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0042",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0042",
+        "insect_id": "species-H504",
+        "plant_name": "クルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0042",
+        "insect_id": "species-H504",
+        "plant_name": "クルミ",
+        "plant_family": "クルミ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "a6dc45ee9f7fc90c4587ee9fa75d5c198dac9fcd86c4b6f6ae50a1b2a0d7bac8",
+      "after_sha": "d907e6039808dc4e5029324825c4128fb268199e1fe5cde7608aab18fe5ce161",
+      "original_line_index": 20504,
+      "original_text": "hostplant-hhb-audit-20260712-0042,species-H504,クルミ,クルミ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0042,species-H504,クルミ,クルミ科,文献,,,ハムシハンドブック,原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 37,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.37では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20502
+    },
+    {
+      "id": "hostplant-006969",
+      "before": {
+        "record_id": "hostplant-006969",
+        "insect_id": "species-H489",
+        "plant_name": "フキ",
+        "plant_family": "キク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006969",
+        "insect_id": "species-H489",
+        "plant_name": "フキ",
+        "plant_family": "キク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "362242d063b69cdaf351bf890a8f557a77175900bedc96756d61a631005a7cf1",
+      "after_sha": "1de9df59791ac0b95bbf67694d90655eeca3d7177dc8ad2b58b938e66c8b6a30",
+      "original_line_index": 6245,
+      "original_text": "hostplant-006969,species-H489,フキ,キク科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006969,species-H489,フキ,キク科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6245
+    },
+    {
+      "id": "hostplant-006970",
+      "before": {
+        "record_id": "hostplant-006970",
+        "insect_id": "species-H489",
+        "plant_name": "ノブドウ類",
+        "plant_family": "ブドウ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006970",
+        "insect_id": "species-H489",
+        "plant_name": "ノブドウ類",
+        "plant_family": "ブドウ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "6b3b7afe8766fa70b7b4238e7e98f7f6a84ad47c1de4144461bbfd835d340bc3",
+      "after_sha": "974e3227f8f2649b85592cc832a39753cdfa394258ca7afcf18351e368ccd442",
+      "original_line_index": 6246,
+      "original_text": "hostplant-006970,species-H489,ノブドウ類,ブドウ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006970,species-H489,ノブドウ類,ブドウ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6246
+    },
+    {
+      "id": "hostplant-006971",
+      "before": {
+        "record_id": "hostplant-006971",
+        "insect_id": "species-H489",
+        "plant_name": "ヤナギラン",
+        "plant_family": "アカバナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006971",
+        "insect_id": "species-H489",
+        "plant_name": "ヤナギラン",
+        "plant_family": "アカバナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "462613eb951acdd75a6312623af7f2d4b527ec54bf45b3c04248941d1201c5fb",
+      "after_sha": "ee98ea158ce289aa87fe626989f5cd7fe8bb4bda6f11373cfd2c4e3a4ca9ea86",
+      "original_line_index": 6247,
+      "original_text": "hostplant-006971,species-H489,ヤナギラン,アカバナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006971,species-H489,ヤナギラン,アカバナ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6247
+    },
+    {
+      "id": "hostplant-006972",
+      "before": {
+        "record_id": "hostplant-006972",
+        "insect_id": "species-H489",
+        "plant_name": "ハコヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-006972",
+        "insect_id": "species-H489",
+        "plant_name": "ハコヤナギ",
+        "plant_family": "ヤナギ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "4bb07069156d7e087783eabcf39cc6a3ed36d6d57da0b9026aa61265928aaf64",
+      "after_sha": "3482cc9a291b3f9476078b7b8039b5fbf560e44613c1c21933de55ad2a7f4435",
+      "original_line_index": 6248,
+      "original_text": "hostplant-006972,species-H489,ハコヤナギ,ヤナギ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-006972,species-H489,ハコヤナギ,ヤナギ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6248
+    },
+    {
+      "id": "hostplant-007017",
+      "before": {
+        "record_id": "hostplant-007017",
+        "insect_id": "species-H517",
+        "plant_name": "クワ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007017",
+        "insect_id": "species-H517",
+        "plant_name": "クワ",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "b938e6e6136e57dcf591a2e0b2b6fbed9a8ec9a59287564679ec0706a02a7fdf",
+      "after_sha": "9caf9e1933fc245b1f56783d0114c283dd4d170f2e933f27d8c6ef4645bb90b6",
+      "original_line_index": 6260,
+      "original_text": "hostplant-007017,species-H517,クワ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-007017,species-H517,クワ,クワ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6260
+    },
+    {
+      "id": "hostplant-007018",
+      "before": {
+        "record_id": "hostplant-007018",
+        "insect_id": "species-H517",
+        "plant_name": "ヤマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007018",
+        "insect_id": "species-H517",
+        "plant_name": "ヤマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "02c764b1caf1cd56e6902827dccbc82fc790f377a540b836f1a78143d5c28bf0",
+      "after_sha": "1478657e41a56e78c0d5fa3794c81845e55c42ed2de1db2bcb5a444d9d4006d3",
+      "original_line_index": 6261,
+      "original_text": "hostplant-007018,species-H517,ヤマグワ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-007018,species-H517,ヤマグワ,クワ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6261
+    },
+    {
+      "id": "hostplant-007210",
+      "before": {
+        "record_id": "hostplant-007210",
+        "insect_id": "species-H498",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007210",
+        "insect_id": "species-H498",
+        "plant_name": "クヌギ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "4d95e375feb834b4ac24b99946c179118881df857b7b2437a1671c497c7544c8",
+      "after_sha": "0058974b977fde5751fa7420eaf74a00f28864a7a35f947bc34633434f616f99",
+      "original_line_index": 6363,
+      "original_text": "hostplant-007210,species-H498,クヌギ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-007210,species-H498,クヌギ,ブナ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6362
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0037",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0037",
+        "insect_id": "species-H498",
+        "plant_name": "ナラ類",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0037",
+        "insect_id": "species-H498",
+        "plant_name": "ナラ類",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "d9d77b8ec5f43c4083764d6c013896e69bb4bb80474850acff40fd28991a243c",
+      "after_sha": "127dae906fd3a5d04b2f6034a9a6bb8b1b1793d0c3d6de23d47cc407d0fc375b",
+      "original_line_index": 20499,
+      "original_text": "hostplant-hhb-audit-20260712-0037,species-H498,ナラ類,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0037,species-H498,ナラ類,ブナ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20497
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0038",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0038",
+        "insect_id": "species-H498",
+        "plant_name": "コジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0038",
+        "insect_id": "species-H498",
+        "plant_name": "コジイ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "28ce5a9669b0c7a56576ec257e9f1a8ab7a0c11d61e72981efdcd2c0f2812553",
+      "after_sha": "78c61a98ec3cf65da365a72b166ef72aa2a2dd2707e78c01b930f9b25020b29b",
+      "original_line_index": 20500,
+      "original_text": "hostplant-hhb-audit-20260712-0038,species-H498,コジイ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0038,species-H498,コジイ,ブナ科,文献,,,ハムシハンドブック,原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 36,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "原著p.36では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20498
+    },
+    {
+      "id": "hostplant-007209",
+      "before": {
+        "record_id": "hostplant-007209",
+        "insect_id": "species-H492",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-007209",
+        "insect_id": "species-H492",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.35ではコナラを寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "a3c7b8c9a0b8c2902dc5b9cc5aed27541fdf44f286c6d68b02e782ca3f005c75",
+      "after_sha": "a4f39df5704aed0d063a6b99bd0c8a52378350b1cc4a12114fdedfcc037d0cfd",
+      "original_line_index": 6362,
+      "original_text": "hostplant-007209,species-H492,コナラ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-007209,species-H492,コナラ,ブナ科,文献,,,ハムシハンドブック,原著p.35ではコナラを寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 35,
+        "source_image_sha": "b872630e86030a93810a4713ebfbba71ce228b5d96aabde9ada00600eede8200",
+        "reason": "原著p.35ではコナラを寄主植物として記載し、食草写真を掲載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 6361
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0031",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0031",
+        "insect_id": "species-H492",
+        "plant_name": "ツバキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0031",
+        "insect_id": "species-H492",
+        "plant_name": "ツバキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "78c36063a82a80b1a82410b0d498887783eeee0f6559b680edd8fce28195e4b1",
+      "after_sha": "c809152d10521ad4d68ed7603769e1cb902675dd8e52676f418f217624e15a70",
+      "original_line_index": 20493,
+      "original_text": "hostplant-hhb-audit-20260712-0031,species-H492,ツバキ,ツバキ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0031,species-H492,ツバキ,ツバキ科,文献,,,ハムシハンドブック,原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 35,
+        "source_image_sha": "b872630e86030a93810a4713ebfbba71ce228b5d96aabde9ada00600eede8200",
+        "reason": "原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20491
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0032",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0032",
+        "insect_id": "species-H492",
+        "plant_name": "ヒサカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0032",
+        "insect_id": "species-H492",
+        "plant_name": "ヒサカキ",
+        "plant_family": "モッコク科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "77937f6544efc6ee46b79ac93ab32c3039b16af244e51c8269ff8522130b0e49",
+      "after_sha": "d8fdf491e21d7a06bf3599b8f02dd4a23912f0504c7174f2b5e2dc996097ed7f",
+      "original_line_index": 20494,
+      "original_text": "hostplant-hhb-audit-20260712-0032,species-H492,ヒサカキ,モッコク科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0032,species-H492,ヒサカキ,モッコク科,文献,,,ハムシハンドブック,原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 35,
+        "source_image_sha": "b872630e86030a93810a4713ebfbba71ce228b5d96aabde9ada00600eede8200",
+        "reason": "原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20492
+    },
+    {
+      "id": "hostplant-hhb-audit-20260712-0033",
+      "before": {
+        "record_id": "hostplant-hhb-audit-20260712-0033",
+        "insect_id": "species-H492",
+        "plant_name": "ヤマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": {
+        "record_id": "hostplant-hhb-audit-20260712-0033",
+        "insect_id": "species-H492",
+        "plant_name": "ヤマグワ",
+        "plant_family": "クワ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "ハムシハンドブック",
+        "notes": "原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "before_sha": "d75d9d7f0f495dc4611a4853270d065beb0796104a3ff7ae28df66bdc4b5007a",
+      "after_sha": "58d187adea84127b258629b3d58c83d015647d366256ce90c35cb1f0b0236907",
+      "original_line_index": 20495,
+      "original_text": "hostplant-hhb-audit-20260712-0033,species-H492,ヤマグワ,クワ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "hostplant-hhb-audit-20260712-0033,species-H492,ヤマグワ,クワ科,文献,,,ハムシハンドブック,原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない\r\n",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 35,
+        "source_image_sha": "b872630e86030a93810a4713ebfbba71ce228b5d96aabde9ada00600eede8200",
+        "reason": "原著p.35では寄主植物として記載 / 野外での成虫の摂食、摂食部位は明記されていない"
+      },
+      "after_index": 20493
+    },
+    {
+      "id": "hostplant-007212",
+      "before": {
+        "record_id": "hostplant-007212",
+        "insect_id": "species-H658",
+        "plant_name": "ウメ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha": "765a5ffce234ee53369055f768cc6ca9ef01f2b89fe3fbd71d8317b8ba35958c",
+      "after_sha": null,
+      "original_line_index": 6365,
+      "original_text": "hostplant-007212,species-H658,ウメ,バラ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 37,
+        "source_image_sha": "f11c8fb2fe5d90dc1b06daffb0e523b0ad1eca0c2e7e5874c96f24466864905b",
+        "reason": "Lypesthes ater (= current Fidia atra) entry lists ウメ among hosts and caption 食草のウメ; independent adult illustration but no statement of direct field adult leaf feeding. Entire Eumolpinae pp31–39 lacks Fidia pubicollis/ヨコグロケブカサルハムシ; index pp100–104 absent, no complete book negative. p31 Cleoporus separate host ウメ, no cross-taxonomic transfer."
+      }
+    },
+    {
+      "id": "hostplant-007208",
+      "before": {
+        "record_id": "hostplant-007208",
+        "insect_id": "species-H654",
+        "plant_name": "コナラ",
+        "plant_family": "ブナ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "葉",
+        "life_stage": "成虫",
+        "reference": "ハムシハンドブック",
+        "notes": ""
+      },
+      "after": null,
+      "before_sha": "61f2a5102d49881346c968aae569408ad505ea5050a9321b885fe3deb9565ccb",
+      "after_sha": null,
+      "original_line_index": 6361,
+      "original_text": "hostplant-007208,species-H654,コナラ,ブナ科,野外（国内）,葉,成虫,ハムシハンドブック,\r\n",
+      "corrected_text": "",
+      "source": {
+        "title": "ハムシハンドブック",
+        "page": 35,
+        "source_image_sha": "b872630e86030a93810a4713ebfbba71ce228b5d96aabde9ada00600eede8200",
+        "reason": "H492 exact four general host list. H654 unsupported specific コナラ; source H494 shared nominal Hyperaxis fasciata only カシワ類, duplicate identity unresolved, no transfer. H494 same general list, competing current H654 nominal same but no automatic mutation."
+      }
+    }
+  ],
+  "hold": {
+    "record_id": "hostplant-hhb-audit-20260712-0034",
+    "row": {
+      "record_id": "hostplant-hhb-audit-20260712-0034",
+      "insect_id": "species-H494",
+      "plant_name": "カシワ類",
+      "plant_family": "ブナ科",
+      "observation_type": "野外（国内）",
+      "plant_part": "葉",
+      "life_stage": "成虫",
+      "reference": "ハムシハンドブック",
+      "notes": ""
+    },
+    "sha": "f2b0f329cc27ea9ba1ad261c3ea952b427b28ca6077ce6e90c55c3a248241198",
+    "reason": "分類重複の解決待ち。自動統合や移管を行わない。"
+  }
+}

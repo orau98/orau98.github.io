@@ -7,6 +7,7 @@ import { buildInsectPath, findInsectByRouteName } from '../src/utils/insectSlug.
 import { getPreviousInsectMetaSlug, getPreviousInsectRouteNames } from '../src/utils/insectScientificName.js';
 import { resolveInsectDetail } from '../src/utils/insectDetailRoute.js';
 import { slugifyScientificLabel } from '../src/utils/englishNaming.js';
+import {projectHHBPriorRaw} from './helpers/eighteenth-hhb-successor.mjs';
 
 const bytes=fs.readFileSync('data/source_audits/insect-simple-nomenclature-five-2026-12-23.json');
 const fixture=JSON.parse(bytes);
@@ -14,7 +15,7 @@ const plain=r=>Object.fromEntries(Object.entries(r).filter(([k])=>k!=='__recordI
 function load(name){
  const a=fs.readFileSync('normalized_data/'+name),b=fs.readFileSync('public/'+name);
  assert.deepEqual(a,b);
- return toObjects(parseCsv(a.toString('utf8'))).map(plain);
+ return toObjects(parseCsv(projectHHBPriorRaw(a,name.slice(0,-4)).toString('utf8'))).map(plain);
 }
 const rows=load('insects.csv'), hosts=load('hostplants.csv'), notes=load('general_notes.csv');
 function validate(data){
