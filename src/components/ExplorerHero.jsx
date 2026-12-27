@@ -25,6 +25,7 @@ const ExplorerHero = ({
   plantCount = 0,
   insectCount = 0,
   suggestions,
+  suggestionQuery,
   ui,
 }) => {
   const tabs = [
@@ -127,7 +128,7 @@ const ExplorerHero = ({
               placeholder={ui.searchPlaceholder}
               value={activeSearchTerm}
               onChange={handleGlobalSearch}
-              suggestions={suggestions}
+              suggestions={suggestions} suggestionQuery={suggestionQuery}
               onSelectSuggestion={handleSelectSuggestion}
               onSubmit={commitSearchValue}
               ariaLabel={isEnglish ? `Search ${ui.searchTargetLabel.toLowerCase()}` : `${ui.searchTargetLabel}を検索`}
