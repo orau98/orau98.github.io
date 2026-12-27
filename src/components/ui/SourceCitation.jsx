@@ -46,10 +46,12 @@ const splitPlain = (sources) =>
  * - resolveLinks=true（既定）: getReferenceMetaList で正規化・重複除去・URL 解決（昆虫文献キー向き）。
  * - resolveLinks=false: 与えられた文字列をそのまま表示（ページ番号付きの植物プロフィール等、
  *   正規化でページが消える用途）。
+ * - items: 資料ごとに確認済みのリンクや注記を付ける場合の解決済み書誌。
  * - リンク可能なものだけ地味な下線でクリック可能性を残す（出典明記はサイトの長所なので残す）。
  */
 export default function SourceCitation({
   sources,
+  items: resolvedItems,
   isEnglish = false,
   resolveLinks = true,
   collapsible = false,
@@ -60,12 +62,10 @@ export default function SourceCitation({
 }) {
   const panelId = useId();
   const [expanded, setExpanded] = useState(false);
-  if (!sources || (Array.isArray(sources) && sources.length === 0)) return renderRow?.(null) ?? null;
-
-  const items = resolveLinks
+  const items = resolvedItems ?? (resolveLinks
     ? getReferenceMetaList(sources, { compact: collapsible })
     : (collapsible ? [...new Set(splitPlain(sources))] : splitPlain(sources))
-      .map((displayLabel) => ({ displayLabel, link: null }));
+      .map((displayLabel) => ({ displayLabel, link: null })));
 
   if (!items.length) return renderRow?.(null) ?? null;
 

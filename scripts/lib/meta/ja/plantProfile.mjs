@@ -1,6 +1,6 @@
 // 植物ページの「植物の特徴」欄と、プロフィールから作る説明文。
 import { formatCitationAuthorYear, getBibliographyEntry } from '../../../../src/utils/bibliography.js';
-import { plantProfileReference } from '../../../../src/utils/plantProfileText.js';
+import { plantProfileReferences } from '../../../../src/utils/plantProfileText.js';
 import { buildPlantProfileFacts, plantProfilePresentation } from '../../../../src/utils/plantProfileFacts.js';
 import { escapeHtml } from '../html.mjs';
 
@@ -26,11 +26,9 @@ function renderSinglePlantProfileSection(
     profile.family || (!isAdditional ? (plantFamily || detail.familyName || detail.family) : '') || '',
   ).trim();
   const source = String(profile.source || '').trim();
-  const { source: sourceLabel, notes } = plantProfileReference(profile);
   const { heading: mainHeading, paragraphs, fields } = plantProfilePresentation(facts, false);
   const entry = getBibliographyEntry(source);
   const authorYear = entry ? formatCitationAuthorYear(entry) : '';
-  const sourceText = source ? `出典：${[authorYear, sourceLabel].filter(Boolean).join(' ')}` : '';
 
   const dlItems = (isAdditional ? facts : fields)
     .map(({ label, value }) => `
@@ -50,12 +48,17 @@ function renderSinglePlantProfileSection(
     : mainHeading;
   const intro = isAdditional ? '' : paragraphs.map(value => `<p>${escapeHtml(value)}</p>`).join('');
   const list = sourceIdentityHtml || dlItems ? `<dl>${sourceIdentityHtml}${dlItems}</dl>` : '';
-  const references = [sourceText, ...notes].map(escapeHtml).join('<br>');
+  const references = plantProfileReferences(profile).map(({ source: label, url, notes }) => {
+    const title = url
+      ? `<a href="${escapeHtml(url)}">${escapeHtml(label)}</a>`
+      : escapeHtml([authorYear, label].filter(Boolean).join(' '));
+    return [`出典：${title}`, ...notes.map(escapeHtml)].join('<br>');
+  }).join('<br>');
 
   return `
       <section class="description plant-profile">
         <h3>${escapeHtml(heading)}</h3>
-        ${intro}${list}${sourceText ? `
+        ${intro}${list}${source ? `
         <p class="profile-source">${references}</p>` : ''}
       </section>`;
 }
@@ -122,7 +125,9 @@ export function buildPlantProfileMetaDescription(
     sourcePlantName !== displayPlantName
       ? `出典では「${sourcePlantName}」として記載。`
       : '',
-    `${profileIdentity}の${topicSummary}を${source ? `『${source}』に基づいて` : ''}掲載。`,
+    profile.identification?.reference
+      ? `${profileIdentity}の見分け方と、${source}に基づく分布を掲載。`
+      : `${profileIdentity}の${topicSummary}を${source ? `『${source}』に基づいて` : ''}掲載。`,
     distinguishingFeatures ? `識別点：${distinguishingFeatures}` : '',
   ].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
   return raw.length <= 180 ? raw : `${raw.slice(0, 177).trimEnd()}…`;

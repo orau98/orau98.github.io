@@ -1,0 +1,190 @@
+{
+  "reviewed_on": "2026-12-27",
+  "scope": "『日本の野生植物』の検索表・解説に基づく414件のうち、属の記述のみを表示していた18件。分布の文と根拠は変更しない。",
+  "method": "種別資料の学名・異名と形質を照合。採用文と主出典、冊子頁、PDF頁は下記CSVで一体管理。ウェブ上の種別解説にはPDF頁を付けず、単票に冊子頁を補わない。原資料のURLは該当種または該当ページを指す。",
+  "file": "normalized_data/plant_species_identification.csv",
+  "sha256": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+  "reviews": [
+    {
+      "profile_id": "plant-profile-000039",
+      "plant_name": "イチイ",
+      "decision": "include",
+      "cross_check": "岡山理科大学「イチイ」葉",
+      "cross_check_url": "https://www1.ous.ac.jp/garden/hada/plantsdic/gymnospermae/taxaceae/ichii/ichii2.htm",
+      "review": "カヤとの比較と葉の並びは東京農工大学。葉先と仮種皮を再照合。白線の組織名は使わない。"
+    },
+    {
+      "profile_id": "plant-profile-000718",
+      "plant_name": "ヤエヤマヤシ",
+      "decision": "include",
+      "cross_check": "国立科学博物館 筑波実験植物園「ヤエヤマヤシ」",
+      "cross_check_url": "https://tbg.kahaku.go.jp/recommend/illustrated/result.php?name=%E3%83%A4%E3%82%A8%E3%83%A4%E3%83%9E%E3%83%A4%E3%82%B7",
+      "review": "葉の長さを照合。葉鞘は沖縄県の記載に従った。林野庁の資料と果実の長さの単位・熟色に差があり、果実は採用せず。",
+      "also_checked": [
+        "https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/pdf/t326_yaeyamayashi.pdf#page=1"
+      ],
+      "source_pdf_sha256": "550a8c1a8e19a14e5458ec50c94e618ee7ef204e027dadf47bf979c6069e4864"
+    },
+    {
+      "profile_id": "plant-profile-001406",
+      "plant_name": "アカヒゲガヤ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第5巻 551頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/628%20064%2001%200",
+      "review": "有柄と無柄の小穂、穂の上下の違いを照合。地域による穂や芒の長さの差は本文に持ち込まない。"
+    },
+    {
+      "profile_id": "plant-profile-001448",
+      "plant_name": "トウモロコシ",
+      "decision": "include",
+      "cross_check": "熊本大学薬学部 薬草データベース「トウモロコシ」",
+      "cross_check_url": "https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/004892.php",
+      "review": "同じ株の雄穂と雌穂。茎上の位置と長い柱頭を確認。栽培トウモロコシを対象とし、野生近縁群へ広げない。",
+      "also_checked": [
+        "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Zea~mays&page=nswfl"
+      ]
+    },
+    {
+      "profile_id": "plant-profile-001954",
+      "plant_name": "エンジュ",
+      "decision": "include",
+      "cross_check": "Trees and Shrubs Online「Styphnolobium japonicum」",
+      "cross_check_url": "https://www.treesandshrubsonline.org/articles/styphnolobium/styphnolobium-japonicum/",
+      "review": "羽状の葉、小葉の形と花色を照合。さやのくびれはオレゴン州立大学とノースカロライナ州立大学の記載を確認。小葉数の範囲は資料に差があり省略。",
+      "also_checked": [
+        "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/"
+      ]
+    },
+    {
+      "profile_id": "plant-profile-002018",
+      "plant_name": "ヨコグラノキ",
+      "decision": "include",
+      "cross_check": "愛媛県レッドデータブック2014「ヨコグラノキ」",
+      "cross_check_url": "https://www.pref.ehime.jp/reddatabook2014/detail/09_06_007330_7.html",
+      "review": "葉形、先端、全縁、黄色の花を照合。左右差は京都府の記載。果実長の単位と葉の白い面が異なるため両方とも不採用。"
+    },
+    {
+      "profile_id": "plant-profile-002023",
+      "plant_name": "クロイゲ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第3巻 693頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/435%20006%2002%200",
+      "review": "葉縁、果実の色と直径を照合。互生・対生の扱いに差があるため葉の並びは判定に使わない。"
+    },
+    {
+      "profile_id": "plant-profile-002353",
+      "plant_name": "オキナワスズメウリ",
+      "decision": "include",
+      "cross_check": "PlantNET『New South Wales Flora Online』Diplocyclos palmatus",
+      "cross_check_url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Diplocyclos~palmatus&page=nswfl",
+      "review": "国内の葉の裂片数は西表の資料に従い、果実の白い縦じま、大きさ、葉の深い切れ込みを照合。",
+      "source_pdf_sha256": "470d85a25e506d15363bf4f1f8eb55b047f9506adaea05b26743763a490fe284"
+    },
+    {
+      "profile_id": "plant-profile-002461",
+      "plant_name": "ナンキンハゼ",
+      "decision": "include",
+      "cross_check": "岡山理科大学「ナンキンハゼ」葉",
+      "cross_check_url": "https://www1.ous.ac.jp/garden/hada/plantsdic/angiospermae/dicotyledoneae/choripetalae/euphorbiaceae/nankinhaze/nankinhaze2.htm",
+      "review": "葉の輪郭と先端を照合。白く見えるのは果実全体ではなく、種子の表面を覆うろう。"
+    },
+    {
+      "profile_id": "plant-profile-002465",
+      "plant_name": "アカハダコバンノキ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第3巻 490頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/415%20028%2001%200",
+      "review": "皮目、葉形、互生、側脈数を照合。赤みを帯びる樹皮と2列の葉は沖縄県の種の記載。",
+      "source_pdf_sha256": "550a8c1a8e19a14e5458ec50c94e618ee7ef204e027dadf47bf979c6069e4864"
+    },
+    {
+      "profile_id": "plant-profile-002592",
+      "plant_name": "テリハボク",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第2巻 695頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/352%20001%2002%200",
+      "review": "革質の葉と側脈、花の径と香りを照合。対生と平行な側脈を林野庁の種別記載で確認。",
+      "source_pdf_sha256": "cab51a189159c3881702442299a52a26c41431a4ad3c1f29ba250f8c18c08f25"
+    },
+    {
+      "profile_id": "plant-profile-002761",
+      "plant_name": "ハウチワノキ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第3巻 602頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/426%20003%2001%200",
+      "review": "短い葉柄、細長い葉と扁平な翼のある果実を照合。翼の数には種内の変異があるため数を限定しない。",
+      "also_checked": [
+        "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?constat=&dist=&lvl=sp&name=Dodonaea~viscosa&page=nswfl&showsyn="
+      ]
+    },
+    {
+      "profile_id": "plant-profile-002764",
+      "plant_name": "アカギモドキ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第3巻 599頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/426%20001%2001%200",
+      "review": "林野庁の表記は Allophylus timorensis。台湾大の同一種の項目と学名・原記載の書誌を突合し、葉数は固定しない。花の径と小葉の縁を照合。果実の色と大きさは資料に差があり除外。",
+      "source_name": "Allophylus timorensis",
+      "also_checked": [
+        "https://kplant.atfr.org.tw/%E6%AD%A2%E5%AE%AE%E6%A8%B9/%E6%AD%A2%E5%AE%AE%E6%A8%B9.htm"
+      ],
+      "source_pdf_sha256": "ec6b11f569f91d38e984230ef7d79b2cfd6cace7272fcec401a6a31943414a23"
+    },
+    {
+      "profile_id": "plant-profile-002768",
+      "plant_name": "ムクロジ",
+      "decision": "include",
+      "cross_check": "森林総合研究所 関西支所 樹木園「ムクロジ」",
+      "cross_check_url": "https://www.ffpri.go.jp/fsm/business/jumokuen/07_ma/mukuroji.html",
+      "review": "羽状の葉と黒い種子を確認。小葉の非対称な基部、全縁、偶数羽状、果実と種子の区別は種別記載による。小葉数は固定しない。",
+      "also_checked": [
+        "https://web.tuat.ac.jp/~nokotree/tree2/tree93.html"
+      ]
+    },
+    {
+      "profile_id": "plant-profile-003189",
+      "plant_name": "モッコク",
+      "decision": "include",
+      "cross_check": "森林総合研究所 九州支所 樹木園「モッコク」",
+      "cross_check_url": "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/mokkoku.html",
+      "review": "厚い葉、全縁と赤い種子を照合。葉柄の色は暗い林内での例外を残した。"
+    },
+    {
+      "profile_id": "plant-profile-003438",
+      "plant_name": "ヒジハリノキ",
+      "decision": "include",
+      "cross_check": "沖縄県『レッドデータおきなわ』第3版 菌類編・植物編 252〜253頁",
+      "cross_check_url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/004/629/ikansokusyokubutsu.pdf#page=114",
+      "review": "両資料の Randia sinensis は Benkara sinensis の異名。対生、とげ、黒く熟す果実を照合。果頂の萼痕は環境省の第35項。",
+      "source_name": "Randia sinensis",
+      "also_checked": [
+        "https://powo.science.kew.org/taxon/764378-1"
+      ],
+      "source_pdf_sha256": "f9e808233ad9630d59864ca07d670f3c2ed08f657283779fc5f9859fd68c6ea8"
+    },
+    {
+      "profile_id": "plant-profile-003562",
+      "plant_name": "サカキカズラ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第4巻 196頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/514%20005%2001%200",
+      "review": "先端に集まる淡黄色の花を照合。葉のつやと花冠の裂片のねじれは福岡県の解説。資料間に差のある果実長は除外。",
+      "also_checked": [
+        "https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/pdf/t137_sakakikazura.pdf#page=1"
+      ]
+    },
+    {
+      "profile_id": "plant-profile-003579",
+      "plant_name": "ホウライカガミ",
+      "decision": "include",
+      "cross_check": "Flora of Taiwan 第2版 第4巻 205頁",
+      "cross_check_url": "https://tai2.ntu.edu.tw/species/514%20017%2001%200",
+      "review": "林野庁の Parsonsia laevigata は Parsonsia alboflavescens の異名。厚く革質の葉と側脈を照合。大きさや花色は記載に差があり除外。",
+      "source_name": "Parsonsia laevigata",
+      "also_checked": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A80868-1"
+      ],
+      "source_pdf_sha256": "59726ff8184027473f80387dedd16a9f60d40e5657f31c93556fd1eec7d14896"
+    }
+  ]
+}
