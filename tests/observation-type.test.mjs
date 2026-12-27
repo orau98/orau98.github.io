@@ -7,6 +7,7 @@ import {
   getObservationTypePriority,
   getObservationRegion,
   groupObservationEvidence,
+  summarizeObservationEvidence,
 } from '../src/utils/observationType.js';
 
 test('observation setting is independent of publication, geography and plant use', () => {
@@ -45,4 +46,28 @@ test('each setting retains its own evidence and field records sort first', () =>
   assert.deepEqual(groups.map((group) => group.records.map((record) => record.reference)), [['C', 'E'], ['D'], ['B'], ['A']]);
   assert.equal(getObservationRegion('文献（国内・論文範囲）'), 'domesticInferred');
   assert.ok(getObservationTypePriority('飼育') < getObservationTypePriority('文献（国内・明記）'));
+});
+
+test('植物の行は確認済みの条件を示し、出典別の未確定・地域情報を保持する', () => {
+  const groups = groupObservationEvidence([
+    { observationType: '文献', reference: 'A' },
+    { observationType: '野外（国内）', reference: 'B' },
+    { observationType: '飼育', reference: 'C' },
+    { observationType: '文献（海外・明記）', reference: 'D' },
+  ]);
+  const keys = entries => entries.map(entry => entry.key);
+  assert.deepEqual(keys(summarizeObservationEvidence(groups)), ['field:domestic', 'reared:', 'unknown:overseas']);
+  assert.deepEqual(keys(groups), ['field:domestic', 'reared:', 'unknown:', 'unknown:overseas']);
+  assert.equal(groups[2].records[0].reference, 'A');
+  const sameRegion = groupObservationEvidence([
+    { observationType: '文献（国内・明記）', reference: 'A' },
+    { observationType: '野外（国内）', reference: 'B' },
+  ]);
+  assert.deepEqual(keys(summarizeObservationEvidence(sameRegion)), ['field:domestic']);
+  assert.deepEqual(keys(sameRegion), ['field:domestic', 'unknown:domestic']);
+  const noSource = groupObservationEvidence([{ observationType: '野外' }, { observationType: '' }]);
+  assert.deepEqual(summarizeObservationEvidence(noSource), noSource);
+  const onlyUnknown = groupObservationEvidence([{ observationType: '文献', reference: 'A' }], true);
+  assert.equal(summarizeObservationEvidence(onlyUnknown)[0].presentation.label, 'Unknown');
+  assert.equal(getObservationTypeCategory('訪花'), 'unknown');
 });

@@ -15,6 +15,8 @@ import { getSourceLink, getReferenceMeta } from '../src/utils/sourceLinks.js';
 import { buildInsectDetailNotes, getInsectSeasonMonths } from '../src/utils/insectDetailNotes.js';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
+import { getObservationTypeCategory } from '../src/utils/observationType.js';
+import { getPlantSourceDetails, getPlantSourceObservations, getPlantSources } from '../src/utils/hostPlantUsage.js';
 import { getFoodWebPlantRole } from '../src/utils/foodWebRelations.js';
 import { getHostPlantNoteCleanup, getPublicHostPlantEvidenceNotes } from '../src/utils/publicHostPlantNotes.js';
 
@@ -25,6 +27,8 @@ const parse = bytes => {
   assert.deepEqual(result.errors, []);
   return result.data;
 };
+const reviewFile = 'data/source_audits/journal-observation-review-2026-12-27.json';
+const review = JSON.parse(read(reviewFile));
 const audit = readJournalAudit();
 const sources = new Map(audit.sources.map(s => [s.entry.key, s]));
 const insects = new Map(parse(read('normalized_data/insects.csv')).map(r => [r.insect_id, r]));
@@ -40,6 +44,7 @@ test('verified journal changes replay from the exact predecessor and reject part
   };
   const ledger = 'data/source_audits/journal-source-additions-2026-12-27.json';
   put(ledger, read(ledger));
+  put(reviewFile, read(reviewFile));
   for (const [table, meta] of Object.entries(audit.tables)) {
     const file = 'normalized_data/' + table + '.csv';
     const raw = read(file);
@@ -78,6 +83,25 @@ test('verified journal changes replay from the exact predecessor and reject part
     assert.equal(sha(after), sha(read(file)));
   }
   for (const { before, after } of journalPlan()) assert.deepEqual(before, after);
+  // The originally published #338 table must be a valid second starting point.
+  const table = audit.tables.hostplants;
+  const file = 'normalized_data/hostplants.csv';
+  const before = projectJournalPriorRaw(read(file), 'hostplants', { strict: true });
+  const published = Buffer.concat([before, Buffer.from(table.published.rows.map(row =>
+    Papa.unparse([Object.values(row.after)]) + '\r\n').join(''))]);
+  assert.equal(sha(published), review.before_sha256);
+  assert.deepEqual(projectJournalPriorRaw(published, 'hostplants', { strict: true }), before);
+  assert.deepEqual(projectJournalPriorRows(parse(published), 'hostplants', { strict: true }), parse(before));
+  put(file, published);
+  assert.deepEqual(journalPlan(temp).find(c => c.file === file).after, read(file));
+  const partial = published.toString().replace('島根県の三瓶山で成虫が', '別の場所で成虫が');
+  assert.notEqual(sha(partial), sha(published));
+  put(file, partial);
+  assert.throws(() => journalPlan(temp), /Unexpected journal input/);
+  put(file, published);
+  put(reviewFile, Buffer.concat([read(reviewFile), Buffer.from(' ')]));
+  assert.throws(() => journalPlan(temp), /observation review digest/);
+  put(reviewFile, read(reviewFile));
   put(bib.file, Buffer.concat([prior, Buffer.from('\n')]));
   assert.throws(() => journalPlan(temp), /Unexpected journal input/);
   put(ledger, Buffer.concat([read(ledger), Buffer.from(' ')]));
@@ -145,7 +169,9 @@ test('all journal records have exact source pages and the correct feeding, flowe
       assert.deepEqual(getPublicHostPlantEvidenceNotes([normalized]),
         r.approved_text.split(' / '), 'Missing evidence in expanded plant source: ' + r.id);
       const role = r.id === 'host-journal-sanbe-20304-02' ? 'flower' : 'host';
+      assert.equal(getPlantRecordRole(row), role, r.id);
       assert.equal(getPlantRecordRole(normalized), role, r.id);
+      assert.equal(getFoodWebPlantRole(row), role, r.id);
       assert.equal(getFoodWebPlantRole(normalized), role, r.id);
     } else {
       assert.equal(row.content, r.approved_text);
@@ -156,6 +182,60 @@ test('all journal records have exact source pages and the correct feeding, flowe
       assert.deepEqual(buildInsectDetailNotes(insect).ecologyNotes, [{ content: row.content, sources: [citation] }], r.id);
     }
   }
+});
+
+test('27件だけを原報の観察条件と照合し、既存の利用区分と出典を保つ', () => {
+  const table = audit.tables.hostplants;
+  const reviewed = new Map(review.rows.map(row => [row.id, row]));
+  const original = table.published.rows;
+  assert.equal(original.length, table.rows.length);
+  assert.equal(reviewed.size, 27);
+  assert.equal(new Set(review.rows.map(r => r.source_key)).size, 6);
+  assert.equal(new Set(review.rows.map(r => r.insect_id)).size, 21);
+  const count = { field: 0, reared: 0, unknown: 0 };
+  for (const [i, record] of table.rows.entries()) {
+    const start = original[i];
+    const entry = reviewed.get(record.id);
+    if (!entry) {
+      assert.deepEqual(record, start);
+      continue;
+    }
+    assert.equal(getObservationTypeCategory(start.after.observation_type), 'unknown');
+    assert.deepEqual(record.after, {
+      ...start.after, observation_type: entry.after, notes: entry.approved_text,
+    });
+    assert.equal(getPlantRecordRole(record.after), getPlantRecordRole(start.after), record.id);
+    assert.notDeepEqual(record.after, start.after);
+    if (entry.additional_printed_page) {
+      assert.equal(entry.pdf_pages.at(-1), Number(entry.additional_printed_page) - 172);
+    }
+    count[getObservationTypeCategory(entry.after)]++;
+  }
+  assert.deepEqual(count, { field: 9, reared: 0, unknown: 18 });
+  const held = review.rows.filter(r => r.id.startsWith('host-journal-oshima-'));
+  assert.equal(held.length, 14);
+  assert.ok(held.every(r => r.after === '文献' && r.approved_text.includes('確認方法')));
+  const domestic = review.rows.filter(r => r.after === '文献（国内・明記）');
+  assert.deepEqual(domestic.map(r => r.plant_name), ['シソ', 'チョロギ', 'カキドオシ', 'イヌシデ']);
+  assert.deepEqual(review.rows.filter(r => r.after === '野外（国内）').map(r => r.plant_name),
+    ['ベニバナイチヤクソウ', 'ハリギリ', 'カノコソウ', 'オカトラノオ', 'イブキシモツケ',
+      'イワガサ', 'コデマリ', 'ユキヤナギ', 'シロネ']);
+});
+
+test('屋代島の植栽ユキヤナギと室内飼育を同一ページ内でも分離する', () => {
+  const records = parse(read('normalized_data/hostplants.csv'))
+    .filter(r => r.insect_id === 'species-20344' && r.plant_name === 'ユキヤナギ')
+    .map(r => normalizeHostRecord(r));
+  const details = getPlantSourceDetails(getPlantSources(records));
+  const article = details.filter(r => r.link === sources.get('ito-2006-neptis-pryeri').pdf_url + '#page=7');
+  assert.equal(article.length, 1);
+  assert.equal(article[0].records.length, 2);
+  const groups = getPlantSourceObservations(article[0]);
+  assert.deepEqual(groups.map(group => group.key), ['field:domestic', 'reared:domestic']);
+  assert.deepEqual(groups.map(group => group.notes), article[0].records.map(record => [record.notes]));
+  assert.match(groups[0].notes[0], /屋代島.*植栽/);
+  assert.match(groups[1].notes[0], /室内.*第2化/);
+  assert.doesNotMatch(groups[1].notes[0], /屋代島/);
 });
 
 test('misleading titles, evidence limited to traces, and unresolved plant names do not create host links', () => {
@@ -268,8 +348,8 @@ test('literal evidence locations survive missing issue pages and dates withheld 
   assert.ok(!additions.some(a => a.insect_id === 'species-20262'));
   const food = find('host-journal-sanbe-20304-01').after;
   const nectar = find('host-journal-sanbe-20304-02').after;
-  assert.deepEqual([food.plant_name, food.life_stage, food.observation_type], ['カノコソウ', '幼虫', '文献']);
-  assert.deepEqual([nectar.plant_name, nectar.life_stage, nectar.observation_type], ['オカトラノオ', '成虫', '訪花']);
+  assert.deepEqual([food.plant_name, food.life_stage, food.observation_type], ['カノコソウ', '幼虫', '野外（国内）']);
+  assert.deepEqual([nectar.plant_name, nectar.life_stage, nectar.observation_type], ['オカトラノオ', '成虫', '野外（国内）']);
   const fed = audit.tables.hostplants.rows.filter(a => a.insect_id === 'species-0339').map(a => a.after);
   assert.deepEqual(fed.map(r => [r.plant_name, r.observation_type]), [['ナラガシワ', '飼育（国内）'], ['アベマキ', '飼育（国内）']]);
 });
@@ -287,7 +367,7 @@ test('static citations show verified titles and link to the original PDF page, i
     assert.ok(!item.plain.includes(r.source_key), r.id);
     const href = 'href="' + source.pdf_url + '#page=' + r.pdf_pages[0] + '"';
     assert.ok(item.html.includes(href) && item.shortHtml.includes(href), r.id);
-    if (host && row.observation_type !== '訪花') {
+    if (host) {
       assert.deepEqual(buildPlantCitationEntries([insect], row.plant_name), entries, r.id);
     }
   }

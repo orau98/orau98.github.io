@@ -85,3 +85,14 @@ export function groupObservationEvidence(records, isEnglish = false) {
   }
   return [...groups.values()].sort((a, b) => a.priority - b.priority);
 }
+
+// 一覧では、条件が分かる記録を優先する。別地域の情報と出典のない記録は
+// ここにも残し、出典を開いたときは同じ地域の条件不明の記録もすべて示す。
+export function summarizeObservationEvidence(groups) {
+  const known = groups.filter(({ presentation }) => presentation.category !== 'unknown');
+  if (!known.length) return groups;
+  return groups.filter(({ presentation, records }) =>
+    presentation.category !== 'unknown' ||
+    (presentation.region && !known.some(group => group.presentation.region === presentation.region)) ||
+    records.some(record => !record.reference?.trim()));
+}

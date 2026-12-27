@@ -21943,9 +21943,9 @@ host-journal-ono-H453-02,species-H453,タラノキ,ウコギ科,飼育（国内�
 host-journal-ono-H453-03,species-H453,ボタンヅル,キンポウゲ科,飼育（国内）,葉,成虫,ono-1973-cassida-nebulosa p. 7,1969年7月20日に青森県岩木山でボタンヅル上の成虫3頭を採集し、飼育下でボタンヅルの葉の摂食を確認した
 host-journal-suzuki-H453-01,species-H453,アケビ,アケビ科,野外（国内）,,成虫,suzuki-et-al-2006-akebia pp. 23–24,2006年5月9日、石川県小松市長谷町で多数の成虫がアケビを加害した
 host-journal-kurosawa-H746-01,species-H746,オトギリソウ,オトギリソウ科,野外（国内）,,,kurosawa-1985-chrysolina p. 5,1961年6月23日、山形県真室川町釜渕で小さな1株に集まっていた6頭を採集 / 著者はオトギリソウを加害植物として報告した
-host-journal-kurosawa-H661-01,species-H661,シソ,シソ科,文献,,,kurosawa-1985-chrysolina p. 5,山形県米沢市で著者がシソへの加害を確認した
-host-journal-kurosawa-H661-02,species-H661,チョロギ,シソ科,文献,,,kurosawa-1985-chrysolina p. 5,福島県会津若松市で著者がチョロギへの加害を確認した
-host-journal-kurosawa-H661-03,species-H661,カキドオシ,シソ科,文献,,,kurosawa-1985-chrysolina p. 5,福島県北会津郡北会津村で著者がカキドオシへの加害を確認した
+host-journal-kurosawa-H661-01,species-H661,シソ,シソ科,文献（国内・明記）,,,kurosawa-1985-chrysolina p. 5,山形県米沢市で著者がシソへの加害を確認した / 野外と飼育下のどちらで確認したかは記されていない
+host-journal-kurosawa-H661-02,species-H661,チョロギ,シソ科,文献（国内・明記）,,,kurosawa-1985-chrysolina p. 5,福島県会津若松市で著者がチョロギへの加害を確認した / 野外と飼育下のどちらで確認したかは記されていない
+host-journal-kurosawa-H661-03,species-H661,カキドオシ,シソ科,文献（国内・明記）,,,kurosawa-1985-chrysolina p. 5,福島県北会津郡北会津村三伏で著者がカキドオシへの加害を確認した / 野外と飼育下のどちらで確認したかは記されていない
 host-journal-osanai-H743-01,species-H743,エゾシロネ,シソ科,野外（国内）,葉,,osanai-1986-lycopus p. 7,1985年6月10日、青森県北津軽郡中里町の岩木川河川敷で、多数のオオルリハムシが葉を食べていた
 host-journal-hinakura-H261-01,species-H261,ナンブトウウチソウ,バラ科,野外（国内）,,成虫,hinakura-takahashi-1995-ohkurai p. 5,岩手県早池峰山の蛇紋岩地で成虫の後食を観察 / 1992年7月11日には葉上の成虫と食痕が撮影された
 host-journal-lilium-H208-01,species-H208,オニユリ,ユリ科,野外（国内）,葉,,kurosawa-1991-sangariola-lilium p. 5,1989年春、東京都世田谷区岡本の庭でオニユリ10余本に葉の食害が集中し、1株が枯死した / 5月15日に雄1頭と雌6頭を採集した
@@ -22043,14 +22043,14 @@ host-journal-kato-H470-01,species-H470,ネザサ,イネ科,野外（国内）,�
 host-journal-kato-H481-01,species-H481,ミヤマシロバイ,ハイノキ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 253–254,2005年4月29日に奄美大島の湯湾岳でミヤマシロバイから採集した潜葉幼虫から、5月25日に成虫2頭が羽化した
 host-journal-kato-H481-02,species-H481,ヒサカキ,モッコク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 253–254,沖縄県国頭村で2020年3月17日にヒサカキから採集した潜葉幼虫が、5月9日に羽化した / 原報の植物名は Eurya japonica var. japonica
 host-journal-kato-H482-01,species-H482,クチナシ,アカネ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 254,奄美大島で2015年2月22日にクチナシから採集した潜葉幼虫から、4月30日～5月1日に成虫9頭が羽化した
-host-journal-okamoto-0200-01,species-0200,ベニバナイチヤクソウ,ツツジ科,文献,,幼虫,okamoto-hirowatari-2004-incurvariidae p. 175,北海道大学所蔵の札幌産標本のラベルには、ベニバナイチヤクソウから幼虫を採集したとの記録がある / 幼虫のケースは同じ大きさの2片からなる楕円形
+host-journal-okamoto-0200-01,species-0200,ベニバナイチヤクソウ,ツツジ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae p. 175,北海道大学所蔵の札幌産標本のラベルには、ベニバナイチヤクソウから幼虫を採集したとの記録がある / 幼虫のケースは同じ大きさの2片からなる楕円形
 host-journal-okamoto-0201-01,species-0201,オオカメノキ,ガマズミ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 175–178,長野県木島平村のカヤの平で2000年9月22日にオオカメノキから幼虫を採集し、10月16～22日に雄5頭と雌7頭が羽化した
 host-journal-okamoto-0201-02,species-0201,ガマズミ,ガマズミ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 175–178,大阪府の三草山で1999年9月9日にガマズミから採集した幼虫が、10月23日に羽化した
 host-journal-okamoto-0202-01,species-0202,オオカメノキ,ガマズミ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 178–180,長野県木島平村のカヤの平で1999年9月1日にオオカメノキから採集した幼虫から、翌年3月24～25日に雄と雌が各1頭羽化した
 host-journal-okamoto-0204-01,species-0204,コバノミツバツツジ,ツツジ科,野外（国内）,葉,幼虫,okamoto-hirowatari-2004-incurvariidae p. 182,大阪府の三草山と和泉葛城山で、9～10月にコバノミツバツツジの葉を食べるケース入りの幼虫が採集された
-host-journal-okamoto-0205-01,species-0205,イヌシデ,カバノキ科,文献,,幼虫,okamoto-hirowatari-2004-incurvariidae p. 183,原報の著者らは、タイプ標本のラベルに和名のイヌシデと記されていることを確認し、従来シデ属の一種とされていた寄主をイヌシデとした
+host-journal-okamoto-0205-01,species-0205,イヌシデ,カバノキ科,文献（国内・明記）,,幼虫,okamoto-hirowatari-2004-incurvariidae p. 183,福岡県英彦山産のタイプ標本のラベルから、従来シデ属の一種とされていた寄主がイヌシデと判明した / 和文要約（194頁）には標本の採集と飼育の記載があるが、イヌシデを野外で利用したのか、飼育時に与えたのかは記されていない
 host-journal-okamoto-0208-01,species-0208,ネジキ,ツツジ科,野外（国内）,葉,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 187–188,1998～1999年の9～10月に、大阪府の三草山と奈良県の高取山で、ネジキの葉を食べるケース入りの幼虫が採集された
-host-journal-okamoto-0208-02,species-0208,ハリギリ,ウコギ科,文献,,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 187–188,長野県安曇村稲核の標本ラベルから、ハリギリでの幼虫採集が報告された / 原報の植物名は Kalopanax pictus
+host-journal-okamoto-0208-02,species-0208,ハリギリ,ウコギ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 187–188,長野県安曇村稲核の標本ラベルから、ハリギリでの幼虫採集が報告された / 原報の植物名は Kalopanax pictus
 host-journal-okamoto-0208-03,species-0208,クリ,ブナ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae pp. 187–188,長野県茅野市で1999年10月14日にクリから幼虫が採集され、飼育で寄主であることが確認された
 host-journal-okamoto-0210-01,species-0210,リョウブ,リョウブ科,野外（国内）,,幼虫,okamoto-hirowatari-2004-incurvariidae p. 190,1999年6月、奈良県の伯母子岳の標高約1300 mで、リョウブを食べるケース入りの幼虫が採集された
 host-journal-kato-H223-01,species-H223,リュウキュウボタンヅル,キンポウゲ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 235,沖縄県渡名喜島で2020年3月18日にリュウキュウボタンヅルから採集した潜葉幼虫から、5月10日に成虫2頭が羽化した / 原報の植物名は Clematis taiwaniana var. ryukiuensis
@@ -22122,18 +22122,18 @@ host-journal-takedam-21904-01,species-21904,ニッケイ類,クスノキ科,野�
 host-journal-akiyamac-10068-01,species-10068,タンナサワフタギ,ハイノキ科,野外（国内）,,幼虫,akiyama-1975-coraebus-symplocos p. 14,静岡県天城山万二郎岳でタンナサワフタギから羽化脱出した雌1頭の標本が報告された / 標本の記録日は1974年5月29日
 host-journal-minoga-0339-01,species-0339,ナラガシワ,ブナ科,飼育（国内）,葉,幼虫,miyake-2021-acanthopsyche-rearing pp. 23–24,岡山県で採集したミノから得た幼虫が、飼育下でナラガシワの葉をよく食べた
 host-journal-minoga-0339-02,species-0339,アベマキ,ブナ科,飼育（国内）,葉,幼虫,miyake-2021-acanthopsyche-rearing pp. 23–24,岡山県で採集したミノから得た幼虫が、飼育下でアベマキの葉をよく食べた
-host-journal-sanbe-20304-01,species-20304,カノコソウ,スイカズラ科,文献,,幼虫,nakazono-hoshikawa-2003-melitaea p. 3,島根県の三瓶山で2002年4月にカノコソウが食草として記録された
-host-journal-sanbe-20304-02,species-20304,オカトラノオ,サクラソウ科,訪花,花,成虫,nakazono-hoshikawa-2003-melitaea p. 3,島根県の三瓶山で成虫がオカトラノオを頻繁に訪れて吸蜜した
+host-journal-sanbe-20304-01,species-20304,カノコソウ,スイカズラ科,野外（国内）,,幼虫,nakazono-hoshikawa-2003-melitaea p. 3,島根県の三瓶山での現地調査で、2002年4月にカノコソウが新たに食草として記録された
+host-journal-sanbe-20304-02,species-20304,オカトラノオ,サクラソウ科,野外（国内）,花,成虫,nakazono-hoshikawa-2003-melitaea p. 3,島根県の三瓶山での行動観察で、成虫がオカトラノオを頻繁に訪れて吸蜜した
 host-journal-sanin-20276-01,species-20276,フジ,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊の第1世代はフジを食草とし、5月中旬～6月上旬に羽化した
 host-journal-sanin-20276-02,species-20276,イタドリ,タデ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第2世代の幼虫がイタドリを食べ、7月上中旬に成虫となった / 第3・第4世代も利用した
 host-journal-sanin-20276-03,species-20276,クズ,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第3世代と越冬世代（第4世代）がクズを食草として利用した
 host-journal-sanin-20276-04,species-20276,ハギ類,マメ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 6,松江市近郊で、第3世代と越冬世代（第4世代）がハギを食草として利用した / ハギの種は記載されていない
 host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった
 host-journal-sanin-20278-02,species-20278,トチノキ,ムクロジ科,飼育（国内）,花,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,トチノキの花を幼虫に与え、18、21、24、27℃で発育を調べた / 27℃でも高温障害は観察されなかった
-host-journal-hoshimi-20344-01,species-20344,イブキシモツケ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,島根県出雲市の立久恵峡周辺などでイブキシモツケが食樹として報告された
-host-journal-hoshimi-20344-02,species-20344,イワガサ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、イワガサを利用して発生した記録がある
-host-journal-hoshimi-20344-03,species-20344,コデマリ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、植栽されたコデマリで発生した記録がある
-host-journal-hoshimi-20344-04,species-20344,ユキヤナギ,バラ科,文献,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、植栽されたユキヤナギで発生した記録がある
+host-journal-hoshimi-20344-01,species-20344,イブキシモツケ,バラ科,野外（国内）,,幼虫,ito-2006-neptis-pryeri p. 5,島根県出雲市の立久恵峡周辺などでイブキシモツケが食樹として報告された
+host-journal-hoshimi-20344-02,species-20344,イワガサ,バラ科,野外（国内）,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、イワガサを利用して発生した記録がある
+host-journal-hoshimi-20344-03,species-20344,コデマリ,バラ科,野外（国内）,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、植栽されたコデマリで発生した記録がある
+host-journal-hoshimi-20344-04,species-20344,ユキヤナギ,バラ科,野外（国内）,,幼虫,ito-2006-neptis-pryeri p. 5,山口県の屋代島では、植栽されたユキヤナギで発生した記録がある
 host-journal-hoshimi-20344-05,species-20344,ユキヤナギ,バラ科,飼育（国内）,,幼虫,ito-2006-neptis-pryeri p. 5,年1化とされる産地の個体でも、幼虫にユキヤナギを与えて室内で飼育すると第2化の成虫が羽化した
 host-journal-kasuga-H078-01,species-H078,ノキシノブ,ウラボシ科,飼育（国内）,,成虫,suzuki-et-al-2008-schenklingia p. 24,2008年1月、ヒメノキシノブから得た越冬個体に実験室でノキシノブを与え、摂食を確認した
 host-journal-kasuga-H078-02,species-H078,マメヅタ,ウラボシ科,飼育（国内）,,成虫,suzuki-et-al-2008-schenklingia p. 24,2008年1月、ヒメノキシノブから得た越冬個体に実験室でマメヅタを与え、摂食を確認した
@@ -22143,20 +22143,20 @@ host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内�
 host-journal-parena-4733-01,species-4733,カンツバキ,ツバキ科,野外（国内）,,幼虫,kurosawa-1992-parena p. 23,1992年9月6日、東京都世田谷区の庭で3齢幼虫がカンツバキに群がって加害していた
 host-journal-asahi-10163-01,species-10163,ホウロクイチゴ,バラ科,野外（国内）,葉,成虫,inada-fukutomi-2008-habroloma p. 35,2007年11月、沖縄島のうるま市と国頭村で、林道脇のホウロクイチゴの葉を後食中の成虫がそれぞれ4頭と6頭採集された
 host-journal-asahi-10163-02,species-10163,タイワンウラジロイチゴ,バラ科,野外（国内）,葉,成虫,inada-fukutomi-2008-habroloma pp. 35–36,石垣島の於茂登岳頂上付近で、林道脇のタイワンウラジロイチゴの葉を後食中の成虫が2001年11月に13頭、2006年3月に10頭採集された
-host-journal-oshima-H614-01,species-H614,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で6頭が採集され、食草としてオオバヤシャブシが挙げられた
-host-journal-oshima-H533-01,species-H533,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた
-host-journal-oshima-H536-01,species-H536,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で4頭が採集され、食草としてオオバヤシャブシが挙げられた
-host-journal-oshima-H300-01,species-H300,スイカ,ウリ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてスイカが挙げられた
-host-journal-oshima-H330-01,species-H330,タデ類,タデ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてタデの一種が挙げられた
-host-journal-oshima-H337-01,species-H337,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてオオバヤシャブシが挙げられた
-host-journal-oshima-H005-01,species-H005,アザミ類,キク科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてアザミの一種が挙げられた
-host-journal-oshima-H014-01,species-H014,オオマツヨイグサ,アカバナ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオマツヨイグサが挙げられた
-host-journal-oshima-H026-01,species-H026,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた
-host-journal-oshima-H028-01,species-H028,アカメガシワ,トウダイグサ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で8頭が採集され、食草としてアカメガシワが挙げられた
-host-journal-oshima-H037-01,species-H037,センニンソウ,キンポウゲ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で7頭が採集され、食草としてセンニンソウが挙げられた
-host-journal-oshima-H147-01,species-H147,カラスザンショウ,ミカン科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で5頭が採集され、食草としてカラスザンショウが挙げられた
-host-journal-oshima-H449-01,species-H449,イノコヅチ,ヒユ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてイノコヅチが挙げられた
-host-journal-oshima-H456-01,species-H456,アカザ,ヒユ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてアカザが挙げられた
+host-journal-oshima-H614-01,species-H614,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で6頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H533-01,species-H533,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H536-01,species-H536,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で4頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H300-01,species-H300,スイカ,ウリ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてスイカが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H330-01,species-H330,タデ類,タデ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてタデの一種が挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H337-01,species-H337,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H005-01,species-H005,アザミ類,キク科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてアザミの一種が挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H014-01,species-H014,オオマツヨイグサ,アカバナ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオマツヨイグサが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H026-01,species-H026,オオバヤシャブシ,カバノキ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H028-01,species-H028,アカメガシワ,トウダイグサ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で8頭が採集され、食草としてアカメガシワが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H037-01,species-H037,センニンソウ,キンポウゲ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で7頭が採集され、食草としてセンニンソウが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H147-01,species-H147,カラスザンショウ,ミカン科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で5頭が採集され、食草としてカラスザンショウが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H449-01,species-H449,イノコヅチ,ヒユ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてイノコヅチが挙げられた / 食草の確認方法は記載されていない
+host-journal-oshima-H456-01,species-H456,アカザ,ヒユ科,文献,,,komiya-1969-izu-oshima-chrysomelidae p. 3,1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてアカザが挙げられた / 食草の確認方法は記載されていない
 host-journal-oba-21811-01,species-21811,イヌビワ,クワ科,野外（国内）,葉,成虫,oba-1978-sambus-sarushima p. 4,1977年7月に神奈川県横須賀市の猿島で成虫がイヌビワの葉を後食していた / 1株に交尾中のものを含め50～60頭が見られた
 host-journal-nekui-H386-01,species-H386,アゼスゲ,カヤツリグサ科,野外（国内）,,成虫,komiya-ohmomo-takakuwa-1986-donaciinae p. 5,茨城県の亀谷地で、成虫がアゼスゲを食草とすることが観察された
 host-journal-nekui-H386-02,species-H386,オタルスゲ,カヤツリグサ科,野外（国内）,,成虫,komiya-ohmomo-takakuwa-1986-donaciinae p. 5,茨城県の亀谷地で、成虫がオタルスゲを食草とすることが観察された
@@ -22164,7 +22164,7 @@ host-journal-nekui-H396-01,species-H396,ガマ類,ガマ科,野外（国内）,�
 host-journal-nectar-10075-01,species-10075,アカメガシワ,トウダイグサ科,野外（国内）,葉,成虫,makihara-2003-mallotus-nectaries p. 23,2003年7月20日、奄美大島の油井岳でアカメガシワの若木に集まった成虫の一部が葉の表面をかじっていた / 多くは葉の基部で花外蜜腺の分泌物を食べていた
 host-journal-kuroda-21990-01,species-21990,ヒメヤシャブシ,カバノキ科,野外（国内）,半枯れ枝,幼虫,kuroda-1994-muscosus-okayama p. 10,岡山県川上村で1989年6月25日に採ったヒメヤシャブシの半枯れ枝から、同年7月10日に雌成虫1頭が羽脱した
 host-journal-esaki-22463-01,species-22463,リュウキュウマツ,マツ科,野外（国内）,枯幹,幼虫,esaki-makihara-1994-hahajima p. 9,小笠原諸島の母島で1991年3月に採取されたリュウキュウマツの枯幹から、同年5～6月に40頭が脱出した
-host-journal-iwai-H743-01,species-H743,シロネ,シソ科,文献,,成虫,iwai-2009-chrysolina-arakawa p. 9,シロネが寄主植物として記載されている / さいたま市の耕作放棄田で2007年5～9月にシロネ100本上の成虫数が調査された
+host-journal-iwai-H743-01,species-H743,シロネ,シソ科,野外（国内）,,成虫,iwai-2009-chrysolina-arakawa p. 9,さいたま市の耕作放棄田で、2007年5～9月に寄主植物のシロネ100本上の成虫数が調査された / 成虫の摂食については記述がない
 host-journal-abe-22471-01,species-22471,ヒノキ,ヒノキ科,野外（国内）,衰弱木,幼虫,abe-1975-aomori-cerambycidae p. 13,1965年5月29日、青森県五所川原市の飯詰山で、植栽されたヒノキの衰弱木から羽化脱出中の雄2頭が採集された
 host-journal-okutama-22478-01,species-22478,ネズミサシ,ヒノキ科,野外（国内）,材,幼虫,genka-toki-adachi-2007-okutama p. 5,東京都奥多摩町日原で2006年10月4日に採った材から、2007年6月26日に雄1頭が羽化脱出した / 報告にはネズミサシの枯枝と樹幹上部の樹皮下が挙げられている
 host-journal-lema-H708-01,species-H708,マルバハダカホオズキ,ナス科,野外（国内）,葉,幼虫,kohama-sunagawa-2019-lema-minna pp. 71–72,2013年6月8日、沖縄県多良間村の水納島の海岸林で、若齢から中齢の幼虫がマルバハダカホオズキの葉を集団で食べていた / 持ち帰った終齢幼虫から羽化した成虫の形態に基づく同定

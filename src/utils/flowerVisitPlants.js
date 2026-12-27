@@ -25,8 +25,8 @@ export const isFlowerVisitRecord = (record) => {
       && !flowerHostParasitism.test(record.notes || '');
   }
   if (typeof record.isFlowerVisit === 'boolean') return record.isFlowerVisit;
-  const lifeStage = (record?.lifeStage || '').trim();
-  const plantPart = (record?.plantPart || '').trim();
+  const lifeStage = (record.lifeStage || record.life_stage || '').trim();
+  const plantPart = (record.plantPart || record.plant_part || '').trim();
   const partCompact = plantPart.replace(/\s+/g, '');
   // An unspecified stage (or flower-stalk feeding) does not establish an adult visit.
   return lifeStage === '成虫'

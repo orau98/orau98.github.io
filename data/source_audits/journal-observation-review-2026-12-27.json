@@ -1,0 +1,449 @@
+{
+  "reviewed_on": "2026-12-27",
+  "scope": "journal-source-additions-2026-12-27.json の初回公開時に観察条件が未確定だった食草26件と訪花1件。種名・植物名・部位・発育段階・出典・利用区分は保持。",
+  "method": "6報の同一PDFをハッシュで照合。原画像の欄・種・段落と前後の記述を確認し、Geminiの画像判読とも照合。野外の発生・寄主上での調査・寄主植物を明記した幼虫採集と、飼育時に与えた植物の利用を区別した。地名、採集と食草の併記、標本作成のための飼育だけでは、植物利用の場面を決めない。",
+  "before_sha256": "78746f42309c2d93434651703a022fd06268e3fecff5ce48484c024f8ded5107",
+  "after_sha256": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+  "after_rows_sha256": "06dab1ccb57c6afb363274703f3a7f67e14143ef55ebb461cbc6aa4654a9379b",
+  "rows": [
+    {
+      "id": "host-journal-kurosawa-H661-01",
+      "source_key": "kurosawa-1985-chrysolina",
+      "insect_id": "species-H661",
+      "japanese_name": "ハッカハムシ",
+      "plant_name": "シソ",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献（国内・明記）",
+      "approved_text": "山形県米沢市で著者がシソへの加害を確認した / 野外と飼育下のどちらで確認したかは記されていない",
+      "reason": "右段第2項。加害植物に山形県米沢市の地名が付くため国内。加害を確認した状況は示されず、第1項の別種の観察状況を当てはめない。"
+    },
+    {
+      "id": "host-journal-kurosawa-H661-02",
+      "source_key": "kurosawa-1985-chrysolina",
+      "insect_id": "species-H661",
+      "japanese_name": "ハッカハムシ",
+      "plant_name": "チョロギ",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献（国内・明記）",
+      "approved_text": "福島県会津若松市で著者がチョロギへの加害を確認した / 野外と飼育下のどちらで確認したかは記されていない",
+      "reason": "右段第2項。加害植物に福島県会津若松市の地名が付くため国内。加害を確認した状況は示されず、第1項の別種の観察状況を当てはめない。"
+    },
+    {
+      "id": "host-journal-kurosawa-H661-03",
+      "source_key": "kurosawa-1985-chrysolina",
+      "insect_id": "species-H661",
+      "japanese_name": "ハッカハムシ",
+      "plant_name": "カキドオシ",
+      "printed_page": "5",
+      "pdf_pages": [
+        5
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献（国内・明記）",
+      "approved_text": "福島県北会津郡北会津村三伏で著者がカキドオシへの加害を確認した / 野外と飼育下のどちらで確認したかは記されていない",
+      "reason": "右段第2項。加害植物に福島県北会津郡北会津村三伏の地名が付くため国内。加害を確認した状況は示されず、第1項の別種の観察状況を当てはめない。"
+    },
+    {
+      "id": "host-journal-okamoto-0200-01",
+      "source_key": "okamoto-hirowatari-2004-incurvariidae",
+      "insect_id": "species-0200",
+      "japanese_name": "ウスキンモンマガリガ",
+      "plant_name": "ベニバナイチヤクソウ",
+      "printed_page": "175",
+      "pdf_pages": [
+        3,
+        22
+      ],
+      "additional_printed_page": "194",
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "北海道大学所蔵の札幌産標本のラベルには、ベニバナイチヤクソウから幼虫を採集したとの記録がある / 幼虫のケースは同じ大きさの2片からなる楕円形",
+      "reason": "175頁の標本欄で札幌の幼虫の採集植物を Pyrola incarnata と特定。生態欄と194頁の和文要約も同じ寄主を標本ラベルから報告する。野外採集の記録で、摂食の目撃までは示さない。"
+    },
+    {
+      "id": "host-journal-okamoto-0205-01",
+      "source_key": "okamoto-hirowatari-2004-incurvariidae",
+      "insect_id": "species-0205",
+      "japanese_name": "イヌシデマガリガ",
+      "plant_name": "イヌシデ",
+      "printed_page": "183",
+      "pdf_pages": [
+        11,
+        22
+      ],
+      "additional_printed_page": "194",
+      "decision": "include",
+      "before": "文献",
+      "after": "文献（国内・明記）",
+      "approved_text": "福岡県英彦山産のタイプ標本のラベルから、従来シデ属の一種とされていた寄主がイヌシデと判明した / 和文要約（194頁）には標本の採集と飼育の記載があるが、イヌシデを野外で利用したのか、飼育時に与えたのかは記されていない",
+      "reason": "183頁の標本欄・生態欄と194頁の和文要約第8項を照合。黒子浩博士が採集・飼育したタイプ標本のラベルによる。幼虫の採集植物も飼育時の給餌植物も区別されていない。"
+    },
+    {
+      "id": "host-journal-okamoto-0208-02",
+      "source_key": "okamoto-hirowatari-2004-incurvariidae",
+      "insect_id": "species-0208",
+      "japanese_name": "クロツヤマガリガ",
+      "plant_name": "ハリギリ",
+      "printed_page": "187–188",
+      "pdf_pages": [
+        15,
+        16,
+        23
+      ],
+      "additional_printed_page": "195",
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "長野県安曇村稲核の標本ラベルから、ハリギリでの幼虫採集が報告された / 原報の植物名は Kalopanax pictus",
+      "reason": "187頁の稲核産標本に Kalopanax pictus から幼虫を採集したとある。188頁の生態欄と195頁の和文要約でハリギリは標本ラベルに基づき、飼育で確認されたクリとは別の記録。"
+    },
+    {
+      "id": "host-journal-sanbe-20304-01",
+      "source_key": "nakazono-hoshikawa-2003-melitaea",
+      "insect_id": "species-20304",
+      "japanese_name": "ウスイロヒョウモンモドキ",
+      "plant_name": "カノコソウ",
+      "printed_page": "3",
+      "pdf_pages": [
+        5
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "島根県の三瓶山での現地調査で、2002年4月にカノコソウが新たに食草として記録された",
+      "reason": "演題2。三瓶山の個体群調査で「現地における食草」と明記。カノコソウが記録された場面を野外とした。食草の有効性を比べた方法や摂食部位は補わない。"
+    },
+    {
+      "id": "host-journal-sanbe-20304-02",
+      "source_key": "nakazono-hoshikawa-2003-melitaea",
+      "insect_id": "species-20304",
+      "japanese_name": "ウスイロヒョウモンモドキ",
+      "plant_name": "オカトラノオ",
+      "printed_page": "3",
+      "pdf_pages": [
+        5
+      ],
+      "decision": "include",
+      "before": "訪花",
+      "after": "野外（国内）",
+      "approved_text": "島根県の三瓶山での行動観察で、成虫がオカトラノオを頻繁に訪れて吸蜜した",
+      "reason": "演題2。三瓶山の行動観察に基づく成虫の吸蜜植物。観察条件は野外、利用は成虫の訪花。幼虫の食草には含めない。"
+    },
+    {
+      "id": "host-journal-hoshimi-20344-01",
+      "source_key": "ito-2006-neptis-pryeri",
+      "insect_id": "species-20344",
+      "japanese_name": "ホシミスジ",
+      "plant_name": "イブキシモツケ",
+      "printed_page": "5",
+      "pdf_pages": [
+        7
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "島根県出雲市の立久恵峡周辺などでイブキシモツケが食樹として報告された",
+      "reason": "第2節「分布と食樹」で島根県出雲市の立久恵峡周辺に生息する個体群の食樹とされる。室内飼育を述べる第3節とは別。観察者や摂食の目撃は特定しない。"
+    },
+    {
+      "id": "host-journal-hoshimi-20344-02",
+      "source_key": "ito-2006-neptis-pryeri",
+      "insect_id": "species-20344",
+      "japanese_name": "ホシミスジ",
+      "plant_name": "イワガサ",
+      "printed_page": "5",
+      "pdf_pages": [
+        7
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "山口県の屋代島では、イワガサを利用して発生した記録がある",
+      "reason": "第2節「分布と食樹」で屋代島のイワガサでの発生を記載。現地の発生記録として扱い、摂食の目撃までは示さない。"
+    },
+    {
+      "id": "host-journal-hoshimi-20344-03",
+      "source_key": "ito-2006-neptis-pryeri",
+      "insect_id": "species-20344",
+      "japanese_name": "ホシミスジ",
+      "plant_name": "コデマリ",
+      "printed_page": "5",
+      "pdf_pages": [
+        7
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "山口県の屋代島では、植栽されたコデマリで発生した記録がある",
+      "reason": "第2節「分布と食樹」で屋代島の植栽されたコデマリでの発生を記載。現地の発生記録として扱い、摂食の目撃までは示さない。"
+    },
+    {
+      "id": "host-journal-hoshimi-20344-04",
+      "source_key": "ito-2006-neptis-pryeri",
+      "insect_id": "species-20344",
+      "japanese_name": "ホシミスジ",
+      "plant_name": "ユキヤナギ",
+      "printed_page": "5",
+      "pdf_pages": [
+        7
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "山口県の屋代島では、植栽されたユキヤナギで発生した記録がある",
+      "reason": "第2節「分布と食樹」で屋代島の植栽されたユキヤナギでの発生を記載。第3節のユキヤナギによる室内飼育は別記録。飼育個体の産地は屋代島に限定しない。"
+    },
+    {
+      "id": "host-journal-oshima-H614-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H614",
+      "japanese_name": "クロヒメツツハムシ",
+      "plant_name": "オオバヤシャブシ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で6頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第1項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H533-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H533",
+      "japanese_name": "チャイロサルハムシ",
+      "plant_name": "オオバヤシャブシ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第3項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H536-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H536",
+      "japanese_name": "アオバネサルハムシ",
+      "plant_name": "オオバヤシャブシ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で4頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第4項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H300-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H300",
+      "japanese_name": "ウリハムシ",
+      "plant_name": "スイカ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてスイカが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第6項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H330-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H330",
+      "japanese_name": "ホタルハムシ",
+      "plant_name": "タデ類",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてタデの一種が挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第7項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H337-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H337",
+      "japanese_name": "キイロクワハムシ",
+      "plant_name": "オオバヤシャブシ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第8項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H005-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H005",
+      "japanese_name": "アザミカミナリハムシ",
+      "plant_name": "アザミ類",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で2頭が採集され、食草としてアザミの一種が挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第9項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H014-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H014",
+      "japanese_name": "アカバナカミナリハムシ",
+      "plant_name": "オオマツヨイグサ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオマツヨイグサが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第10項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H026-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H026",
+      "japanese_name": "ツブノミハムシ",
+      "plant_name": "オオバヤシャブシ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてオオバヤシャブシが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第11項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H028-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H028",
+      "japanese_name": "サメハダツブノミハムシ",
+      "plant_name": "アカメガシワ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で8頭が採集され、食草としてアカメガシワが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第12項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H037-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H037",
+      "japanese_name": "クラークマルノミハムシ",
+      "plant_name": "センニンソウ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で7頭が採集され、食草としてセンニンソウが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第13項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。右段の原綴りは Argopus clarkii。和名と照合し、目録に従った現行登録名 Argopus clarki を保持。"
+    },
+    {
+      "id": "host-journal-oshima-H147-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H147",
+      "japanese_name": "クビアカトビハムシ",
+      "plant_name": "カラスザンショウ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で5頭が採集され、食草としてカラスザンショウが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第14項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H449-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H449",
+      "japanese_name": "イノコヅチカメノコハムシ",
+      "plant_name": "イノコヅチ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてイノコヅチが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第15項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-oshima-H456-01",
+      "source_key": "komiya-1969-izu-oshima-chrysomelidae",
+      "insect_id": "species-H456",
+      "japanese_name": "ヒメカメノコハムシ",
+      "plant_name": "アカザ",
+      "printed_page": "3",
+      "pdf_pages": [
+        3
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "文献",
+      "approved_text": "1967年8月3日に伊豆大島の元町から三原山への登山道付近で1頭が採集され、食草としてアカザが挙げられた / 食草の確認方法は記載されていない",
+      "reason": "第16項。登山道付近での野外採集と食草の記載はあるが、その植物から採集したか、どこでどのように食草と確認したかは示されない。"
+    },
+    {
+      "id": "host-journal-iwai-H743-01",
+      "source_key": "iwai-2009-chrysolina-arakawa",
+      "insect_id": "species-H743",
+      "japanese_name": "オオルリハムシ",
+      "plant_name": "シロネ",
+      "printed_page": "9",
+      "pdf_pages": [
+        9
+      ],
+      "decision": "include",
+      "before": "文献",
+      "after": "野外（国内）",
+      "approved_text": "さいたま市の耕作放棄田で、2007年5～9月に寄主植物のシロネ100本上の成虫数が調査された / 成虫の摂食については記述がない",
+      "reason": "シロネを寄主植物と明記し、さいたま市桜区塚本の水田跡でシロネ上の成虫を継続的に数えている。野外での寄主上の個体数調査であり、摂食や幼虫の観察とはしない。"
+    }
+  ]
+}
