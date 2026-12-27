@@ -1,3 +1,4 @@
+import { groupObservationEvidence } from './observationType.js';
 import { isFlowerVisitRecord } from './flowerVisitPlants.js';
 import { isPlantHostRecord } from './hostResource.js';
 import { getPublicHostPlantEvidenceNotes } from './publicHostPlantNotes.js';
@@ -166,11 +167,22 @@ export const getPlantSources = (records) => {
 
 const sourcePagePattern = /該当頁\s*([0-9０-９]+(?:\s*[、,–〜-]\s*[0-9０-９]+)*)/g;
 
+const getSourceNotes = (records) => getPublicHostPlantEvidenceNotes(records)
+  .map((note) => note.replace(sourcePagePattern, '').replace(/（\s*）|\(\s*\)/g, '').trim())
+  .filter(Boolean);
+
+// 同じ文献で同じ植物の野外・飼育が報告されても、各記述と観察条件の対応を保つ。
+export const getPlantSourceObservations = (source, isEnglish = false) => {
+  const groups = groupObservationEvidence(source.records, isEnglish);
+  return groups.map((group) => ({
+    ...group,
+    notes: groups.length === 1 ? source.notes : getSourceNotes(group.records),
+  }));
+};
+
 /** 出典ごとに、公開用の備考と、備考に書かれた該当頁を添える。出典も備考もないものは省く */
 export const getPlantSourceDetails = (sources) => sources.flatMap((source) => {
-  const notes = getPublicHostPlantEvidenceNotes(source.records)
-    .map((note) => note.replace(sourcePagePattern, '').replace(/（\s*）|\(\s*\)/g, '').trim())
-    .filter(Boolean);
+  const notes = getSourceNotes(source.records);
   if (!source.key && notes.length === 0) return [];
   const recordPages = [...new Set(source.records.flatMap((record) =>
     Array.from(String(record.notes || '').matchAll(sourcePagePattern), (match) => match[1])

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { getPlantSourceDetails, getPlantSources, getUsageLabel, groupPlantsByName, splitGroupsByUsage } from '../src/utils/hostPlantUsage.js';
+import { getPlantSourceDetails, getPlantSourceObservations, getPlantSources, getUsageLabel, groupPlantsByName, splitGroupsByUsage } from '../src/utils/hostPlantUsage.js';
 
 const record = (id, fields = {}) => ({ name: 'クヌギ', family: 'ブナ科', recordId: id, observationType: '野外（国内）', plantPart: '葉', lifeStage: '幼虫', reference: '', notes: '', ...fields });
 const idsOf = (groups) => groups.map(({ name, records }) => [name, ...records.map(({ recordId }) => recordId)]);
@@ -41,4 +41,23 @@ test('記録を出典ごとにまとめ、備考の該当頁は出典の側に�
     [sources[0].key, '12、15', ['葉裏に産卵する']],
     [sources[1].key, '12、15、7', ['葉裏に産卵する']],
   ]);
+});
+
+test('同じ文献の同一植物でも野外・飼育の説明を混ぜず、出典は1件のまま', () => {
+  const records = [
+    record('a', { reference: 'A', observationType: '飼育（国内）', notes: '室内で飼育すると第2化の成虫が羽化した' }),
+    record('b', { reference: 'A', notes: '屋代島の植栽木で発生した記録がある（該当頁 5）' }),
+    record('c', { reference: 'A', observationType: '文献', notes: '食草の確認方法は記載されていない' }),
+  ];
+  const sources = getPlantSourceDetails(getPlantSources(records));
+  assert.equal(sources.length, 1);
+  assert.equal(sources[0].pages, '5');
+  const groups = getPlantSourceObservations(sources[0]);
+  assert.deepEqual(groups.map(({ key, notes }) => [key, notes]), [
+    ['field:domestic', ['屋代島の植栽木で発生した記録がある']],
+    ['reared:domestic', ['室内で飼育すると第2化の成虫が羽化した']],
+    ['unknown:', ['食草の確認方法は記載されていない']],
+  ]);
+  assert.deepEqual(getPlantSourceObservations(sources[0], true).map(group => group.presentation.label),
+    ['Field', 'Captive rearing', 'Setting unknown']);
 });

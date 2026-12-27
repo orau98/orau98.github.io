@@ -386,8 +386,8 @@ test('legacy format fallbacks preserve uncertainty too', () => {
 });
 
 test('an absent observation category is displayed as unknown', () => {
-  assert.equal(getObservationTypePresentation('').label, '不明');
-  assert.equal(getObservationTypePresentation('', true).label, 'Unknown');
+  assert.equal(getObservationTypePresentation('').label, '観察条件不明');
+  assert.equal(getObservationTypePresentation('', true).label, 'Setting unknown');
 });
 
 test('unknown flower use stays in host relationships instead of disappearing from list cards', () => {

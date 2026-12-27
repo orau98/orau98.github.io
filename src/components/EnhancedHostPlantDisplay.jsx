@@ -41,9 +41,9 @@ const EnhancedHostPlantDisplay = ({
         isDetailed: false
       }));
 
-  // 「不明」植物のフィルタリング：野外食草情報がある場合は「不明」を除外
-  const hasWildPlants = plantsToDisplay.some(plant => 
-    plant.name && plant.name !== '不明' && 
+  // 野外での訪花や採集だけでは、食草が「不明」の記録を消さない。
+  const hasWildPlants = plantsToDisplay.some(plant =>
+    plant.name && plant.name !== '不明' && getPlantRecordRole(plant) === 'host' &&
     getObservationTypeCategory(plant.observationType) === 'field'
   );
   

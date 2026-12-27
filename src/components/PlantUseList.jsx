@@ -9,12 +9,13 @@ import {
   getObservationLabel,
   getPlantPartStyle,
   getPlantSourceDetails,
+  getPlantSourceObservations,
   getPlantSources,
   getUsageLabel,
 } from '../utils/hostPlantUsage.js';
 import { HOST_STYLE, FLOWER_STYLE, buildShowMoreLabel } from '../utils/hostVisitStyle';
 import { isEnglishLocale } from '../utils/locale';
-import { groupObservationEvidence } from '../utils/observationType';
+import { groupObservationEvidence, summarizeObservationEvidence } from '../utils/observationType';
 import { getCollectionPresentation, getCollectionRecordLabel } from '../utils/plantCollectionPresentation.js';
 import { getPlantPartLabel } from '../utils/plantPartLabels.js';
 import { buildPlantUseSummary } from '../utils/plantUseSummary';
@@ -33,15 +34,30 @@ const observationBadges = (evidence, isEnglish) => (
   </span>
 );
 
+const sourceNotes = (notes) => notes.map((note) => (
+  <p className="break-words text-ink-muted" key={note}>{note}</p>
+));
+
 export const PlantUseSources = ({ sources, label, isEnglish, isCollection = false }) => (
   <SourceReferenceList
     label={label}
     isEnglish={isEnglish}
     items={getPlantSourceDetails(sources)}
-    renderDetails={(source) => ({
-      badges: !isCollection && observationBadges(groupObservationEvidence(source.records, isEnglish), isEnglish),
-      notes: source.notes.map((note) => <p className="break-words text-ink-muted" key={note}>{note}</p>),
-    })}
+    renderDetails={(source) => {
+      if (isCollection) return { notes: sourceNotes(source.notes) };
+      const observations = getPlantSourceObservations(source, isEnglish);
+      if (observations.length === 1) {
+        return { badges: observationBadges(observations, isEnglish), notes: sourceNotes(observations[0].notes) };
+      }
+      return {
+        notes: observations.map((group) => (
+          <div key={group.key} className="space-y-1 pt-1">
+            {observationBadges([group], isEnglish)}
+            {sourceNotes(group.notes)}
+          </div>
+        )),
+      };
+    }}
   />
 );
 
@@ -90,7 +106,7 @@ const PlantUseRow = ({ item, label, familyLabel, locale, sharedUsage, isCollecti
             })}
           </span>
         )}
-        {!isCollection && observationBadges(item.observation.evidence, isEnglish)}
+        {!isCollection && observationBadges(summarizeObservationEvidence(item.observation.evidence), isEnglish)}
         {item.familyKey && !item.isFamilyRecord && (
           <RecordPlantLink name={item.familyKey} locale={locale} family>{familyLabel}</RecordPlantLink>
         )}

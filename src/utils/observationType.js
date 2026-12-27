@@ -12,7 +12,7 @@ const PRESENTATIONS = {
     borderColor: 'border-blue-200 dark:border-blue-700',
   },
   unknown: {
-    labels: { ja: '不明', en: 'Unknown' },
+    labels: { ja: '観察条件不明', en: 'Setting unknown' },
     bgColor: 'bg-gray-50 dark:bg-gray-900/20',
     textColor: 'text-gray-700 dark:text-gray-300',
     borderColor: 'border-gray-200 dark:border-gray-700',
@@ -84,4 +84,15 @@ export function groupObservationEvidence(records, isEnglish = false) {
     groups.get(key).records.push(record);
   }
   return [...groups.values()].sort((a, b) => a.priority - b.priority);
+}
+
+// 一覧では、条件が分かる記録を優先する。別地域の情報と出典のない記録は
+// ここにも残し、出典を開いたときは同じ地域の条件不明の記録もすべて示す。
+export function summarizeObservationEvidence(groups) {
+  const known = groups.filter(({ presentation }) => presentation.category !== 'unknown');
+  if (!known.length) return groups;
+  return groups.filter(({ presentation, records }) =>
+    presentation.category !== 'unknown' ||
+    (presentation.region && !known.some(group => group.presentation.region === presentation.region)) ||
+    records.some(record => !record.reference?.trim()));
 }
