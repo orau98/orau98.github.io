@@ -59,5 +59,5 @@ test('同じ文献の同一植物でも野外・飼育の説明を混ぜず、�
     ['unknown:', ['食草の確認方法は記載されていない']],
   ]);
   assert.deepEqual(getPlantSourceObservations(sources[0], true).map(group => group.presentation.label),
-    ['Field', 'Captive rearing', 'Setting unknown']);
+    ['Field', 'Captive rearing', 'Unknown']);
 });

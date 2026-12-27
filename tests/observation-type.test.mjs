@@ -15,15 +15,15 @@ test('observation setting is independent of publication, geography and plant use
     ['野外（国内）', 'field', '野外', '国内'],
     ['野外（海外）', 'field', '野外', '国外'],
     ['飼育', 'reared', '飼育', ''],
-    ['文献（国内・明記）', 'unknown', '観察条件不明', '国内'],
-    ['文献（国内・論文範囲）', 'unknown', '観察条件不明', '国内推定'],
-    ['文献（海外・明記）', 'unknown', '観察条件不明', '国外'],
-    ['文献（地域不明）', 'unknown', '観察条件不明', '地域不明'],
-    ['文献', 'unknown', '観察条件不明', ''],
-    ['後食', 'unknown', '観察条件不明', ''],
-    ['採集植物', 'unknown', '観察条件不明', ''],
-    ['国外', 'unknown', '観察条件不明', '国外'],
-    ['', 'unknown', '観察条件不明', ''],
+    ['文献（国内・明記）', 'unknown', '不明', '国内'],
+    ['文献（国内・論文範囲）', 'unknown', '不明', '国内推定'],
+    ['文献（海外・明記）', 'unknown', '不明', '国外'],
+    ['文献（地域不明）', 'unknown', '不明', '地域不明'],
+    ['文献', 'unknown', '不明', ''],
+    ['後食', 'unknown', '不明', ''],
+    ['採集植物', 'unknown', '不明', ''],
+    ['国外', 'unknown', '不明', '国外'],
+    ['', 'unknown', '不明', ''],
   ];
   for (const [value, category, label, regionLabel] of cases) {
     assert.equal(getObservationTypeCategory(value), category, value);
@@ -68,6 +68,6 @@ test('植物の行は確認済みの条件を示し、出典別の未確定・�
   const noSource = groupObservationEvidence([{ observationType: '野外' }, { observationType: '' }]);
   assert.deepEqual(summarizeObservationEvidence(noSource), noSource);
   const onlyUnknown = groupObservationEvidence([{ observationType: '文献', reference: 'A' }], true);
-  assert.equal(summarizeObservationEvidence(onlyUnknown)[0].presentation.label, 'Setting unknown');
+  assert.equal(summarizeObservationEvidence(onlyUnknown)[0].presentation.label, 'Unknown');
   assert.equal(getObservationTypeCategory('訪花'), 'unknown');
 });

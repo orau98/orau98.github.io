@@ -12,7 +12,7 @@ const PRESENTATIONS = {
     borderColor: 'border-blue-200 dark:border-blue-700',
   },
   unknown: {
-    labels: { ja: '観察条件不明', en: 'Setting unknown' },
+    labels: { ja: '不明', en: 'Unknown' },
     bgColor: 'bg-gray-50 dark:bg-gray-900/20',
     textColor: 'text-gray-700 dark:text-gray-300',
     borderColor: 'border-gray-200 dark:border-gray-700',
