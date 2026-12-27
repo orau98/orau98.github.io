@@ -1,9 +1,10 @@
-import React, { useEffect, useId, useMemo, useRef, useState, useCallback } from 'react';
+import React, { useEffect, useId, useMemo, useRef, useState, useCallback, useLayoutEffect } from 'react';
 import { getSearchTypeLabel } from '../utils/siteTaxonomy';
 import { isEnglishLocale } from '../utils/locale';
 import { formatInsectScientificNameReact, formatPlantScientificNameReact, formatScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 import useSearchHistory from '../hooks/useSearchHistory';
 import SuggestionThumbnail from './SuggestionThumbnail';
+import { areSuggestionsCurrent, canSelectSuggestion } from '../utils/suggestionFreshness';
 
 const assignRef = (ref, value) => {
   if (!ref) return;
@@ -61,6 +62,7 @@ const SearchInput = React.forwardRef(({
   onChange,
   placeholder,
   suggestions = [],
+  suggestionQuery,
   onSelectSuggestion,
   onSubmit,
   ariaLabel,
@@ -93,6 +95,13 @@ const SearchInput = React.forwardRef(({
   // 候補の強調がキーボード（↑↓）で選ばれたものか。マウスを候補の上に置いたまま入力して
   // Enter を押したときに、意図しない候補のページへ移らないよう、Enter はキーボードで選んだ候補だけに使う
   const activeByKeyboardRef = useRef(false);
+  const [activeContext, setActiveContext] = useState(null);
+  const latestContextRef = useRef(null);
+  const resetActive = useCallback(() => {
+    activeByKeyboardRef.current = false;
+    setActiveContext(null);
+    setActiveIndex(-1);
+  }, []);
   const isMobile = useIsMobile();
   const { history, addToHistory, removeFromHistory, clearHistory } = useSearchHistory(historyScope);
   const setInputRef = useCallback((node) => {
@@ -109,23 +118,35 @@ const SearchInput = React.forwardRef(({
 
   // モバイルではサジェスト件数を5件に制限
   const maxSuggestions = isMobile ? 5 : 10;
+  const suggestionsCurrent = areSuggestionsCurrent({ localValue, value, suggestionQuery, composing: isComposing });
+  const suggestionPending = !isComposing && Boolean(localValue.trim()) && !suggestionsCurrent;
   const displayedSuggestions = useMemo(
-    () => suggestions.slice(0, maxSuggestions),
-    [suggestions, maxSuggestions]
+    () => suggestionsCurrent ? suggestions.slice(0, maxSuggestions) : [],
+    [suggestionsCurrent, suggestions, maxSuggestions]
   );
 
-  // 検索履歴と候補を組み合わせ（入力がない場合は履歴を表示）
-  const showHistory = !localValue.trim() && history.length > 0;
-  // 1文字入力でも候補計算は走るため、0件なら無言ではなく「候補なし」を出す
-  const showNoResults = showSuggestions && !showHistory && !isComposing
-    && localValue.trim().length >= 1 && displayedSuggestions.length === 0;
+  // History is independent of debounced options; never show it during IME composition.
+  const showHistory = !isComposing && localValue === value && !localValue.trim() && history.length > 0;
+  const showNoResults = showSuggestions && !showHistory && suggestionsCurrent && displayedSuggestions.length === 0;
   const activeItems = showHistory ? history : displayedSuggestions;
   const activeItemsLength = activeItems.length;
   const expanded = showSuggestions && (displayedSuggestions.length > 0 || showHistory || showNoResults);
+  const selectionContext = useMemo(() => ({
+    localValue, value, suggestionQuery, historyScope, locale, items: activeItems, history: showHistory,
+  }), [localValue, value, suggestionQuery, historyScope, locale, activeItems, showHistory]);
+  useLayoutEffect(() => {
+    latestContextRef.current = { context: selectionContext, expanded };
+  }, [selectionContext, expanded]);
+  const currentIndex = activeContext === selectionContext ? activeIndex : -1;
+  const setHighlight = (index, keyboard) => {
+    setActiveContext(selectionContext);
+    activeByKeyboardRef.current = keyboard;
+    setActiveIndex(index);
+  };
   const activeDescendantId = useMemo(() => {
-    if (!expanded || activeIndex < 0) return undefined;
-    return `${listboxId}-option-${activeIndex}`;
-  }, [activeIndex, expanded, listboxId]);
+    if (!expanded || currentIndex < 0 || currentIndex >= activeItemsLength) return undefined;
+    return `${listboxId}-option-${currentIndex}`;
+  }, [currentIndex, activeItemsLength, expanded, listboxId]);
   const shellClass = compact
     ? expanded
       ? 'rounded-t-xl rounded-b-none border-b-0 shadow-lg'
@@ -140,8 +161,7 @@ const SearchInput = React.forwardRef(({
   const handleChange = (e) => {
     const newValue = e.target.value;
     // 入力し直したら、キーボードで選んでいた候補は解除する（Enter は入力した語で検索）
-    activeByKeyboardRef.current = false;
-    setActiveIndex(-1);
+    resetActive();
     // ローカル値は常に更新（IME変換中の表示用）
     setLocalValue(newValue);
     setShowSuggestions(true);
@@ -155,6 +175,7 @@ const SearchInput = React.forwardRef(({
   // IME composition開始時
   const handleCompositionStart = () => {
     isComposingRef.current = true;
+    resetActive();
     setIsComposing(true);
   };
 
@@ -162,6 +183,8 @@ const SearchInput = React.forwardRef(({
   const handleCompositionEnd = (e) => {
     isComposingRef.current = false;
     setIsComposing(false);
+    setLocalValue(e.target.value);
+    resetActive();
     // composition終了後に親コンポーネントに最終値を通知
     onChange(e);
   };
@@ -180,25 +203,28 @@ const SearchInput = React.forwardRef(({
     if (blurTimeoutRef.current) clearTimeout(blurTimeoutRef.current);
     blurTimeoutRef.current = setTimeout(() => {
       setShowSuggestions(false);
-      setActiveIndex(-1);
+      resetActive();
     }, 120);
   };
 
   const handleClearHistory = () => {
     inputRef.current?.focus();
-    setActiveIndex(-1);
-    activeByKeyboardRef.current = false;
+    resetActive();
     clearHistory();
   };
 
   const handleRemoveHistory = (term) => {
     inputRef.current?.focus();
-    setActiveIndex(-1);
-    activeByKeyboardRef.current = false;
+    resetActive();
     removeFromHistory(term);
   };
 
-  const handleSelect = (suggestion) => {
+  const handleSelect = (suggestion, { fromHistory = false } = {}) => {
+    if (isComposingRef.current || latestContextRef.current?.context !== selectionContext || !latestContextRef.current.expanded) return;
+    const inputValue = inputRef.current?.value;
+    if (fromHistory) {
+      if (!showHistory || inputValue !== localValue || inputValue.trim() || !history.includes(suggestion)) return;
+    } else if (!canSelectSuggestion({ suggestion, visibleItems: displayedSuggestions, localValue, value, suggestionQuery, composing: isComposingRef.current, inputValue })) return;
     const historyValue =
       typeof suggestion === "object" && suggestion !== null
         ? suggestion.value || suggestion.name || ""
@@ -210,7 +236,7 @@ const SearchInput = React.forwardRef(({
       onSelectSuggestion(suggestion);
     }
     setShowSuggestions(false);
-    setActiveIndex(-1);
+    resetActive();
   };
 
   const handleClear = () => {
@@ -219,7 +245,7 @@ const SearchInput = React.forwardRef(({
       onChange({ target: { value: "" } });
     }
     setShowSuggestions(false);
-    setActiveIndex(-1);
+    resetActive();
     if (typeof window !== 'undefined') {
       window.requestAnimationFrame(() => {
         inputRef.current?.focus();
@@ -229,90 +255,65 @@ const SearchInput = React.forwardRef(({
     }
   };
 
+  const submitTyped = () => {
+    const trimmed = (inputRef.current?.value ?? localValue).trim();
+    if (trimmed) {
+      addToHistory(trimmed);
+      if (typeof onSubmit === "function") onSubmit(trimmed);
+    }
+    setShowSuggestions(false);
+    resetActive();
+  };
+
   const handleKeyDown = (e) => {
     // IMEの確定・候補移動キーは検索サジェスト側で奪わない。
     if (isComposingRef.current || e.isComposing || e.nativeEvent?.isComposing) return;
-    // Escapeは候補の開閉状態に依らず処理する（!expandedの早期returnより前に
-    // 置かないと「候補を閉じた後に続けてEscで入力クリア」が到達不能になる）
     if (e.key === "Escape") {
-      if (expanded) {
+      if (expanded || (showSuggestions && suggestionPending)) {
         e.preventDefault();
         setShowSuggestions(false);
-        setActiveIndex(-1);
+        resetActive();
       } else if (localValue) {
         e.preventDefault();
         handleClear();
       }
       return;
     }
+
+    // New text is searchable immediately, but stale candidate batches are not.
+    if (e.key === "Enter" && (expanded || (showSuggestions && suggestionPending))) {
+      e.preventDefault();
+      if (expanded && activeByKeyboardRef.current && currentIndex >= 0 && currentIndex < activeItemsLength) {
+        const selected = activeItems[currentIndex];
+        const selectValue = typeof selected === "object" && selected !== null ? selected.value || selected.name || "" : selected;
+        if (selectValue) handleSelect(selected, { fromHistory: showHistory });
+        return;
+      }
+      submitTyped();
+      return;
+    }
+
     if (!expanded) {
       if (e.key === "ArrowDown" && activeItemsLength > 0) {
-        activeByKeyboardRef.current = true;
         setShowSuggestions(true);
-        setActiveIndex(0);
+        setHighlight(0, true);
         e.preventDefault();
       }
       return;
     }
-
+    if (activeItemsLength === 0) return;
     if (e.key === "ArrowDown") {
-      if (activeItemsLength === 0) return;
       e.preventDefault();
-      activeByKeyboardRef.current = true;
-      setActiveIndex((prev) => {
-        const next = prev + 1;
-        return next >= activeItemsLength ? 0 : next;
-      });
-      return;
-    }
-    if (e.key === "ArrowUp") {
-      if (activeItemsLength === 0) return;
+      setHighlight((currentIndex + 1) % activeItemsLength, true);
+    } else if (e.key === "ArrowUp") {
       e.preventDefault();
-      activeByKeyboardRef.current = true;
-      setActiveIndex((prev) => {
-        if (prev <= 0) return activeItemsLength - 1;
-        return prev - 1;
-      });
-      return;
-    }
-    if (e.key === "Enter") {
-      e.preventDefault();
-      if (activeByKeyboardRef.current && activeIndex >= 0 && activeIndex < activeItemsLength) {
-        const selected = activeItems[activeIndex];
-        const selectValue =
-          typeof selected === "object" && selected !== null
-            ? selected.value || selected.name || ""
-            : selected;
-        if (selectValue) handleSelect(selected);
-        return;
-      }
-      const trimmed = localValue.trim();
-      if (!trimmed) {
-        setShowSuggestions(false);
-        setActiveIndex(-1);
-        return;
-      }
-      addToHistory(trimmed);
-      if (typeof onSubmit === "function") {
-        onSubmit(trimmed);
-      }
-      setShowSuggestions(false);
-      setActiveIndex(-1);
-      return;
+      setHighlight(currentIndex <= 0 ? activeItemsLength - 1 : currentIndex - 1, true);
     }
   };
 
   useEffect(() => {
-    if (!expanded) {
-      setActiveIndex(-1);
-      return;
-    }
-    setActiveIndex((prev) => {
-      if (activeItemsLength === 0) return -1;
-      if (prev >= activeItemsLength) return activeItemsLength - 1;
-      return prev;
-    });
-  }, [expanded, activeItemsLength]);
+    if (!expanded) resetActive();
+  }, [expanded, resetActive]);
 
   // Keep the keyboard-highlighted suggestion inside its own scrolling panel.
   // scrollIntoView also moves the page, so adjust only the listbox scrollTop.
@@ -364,6 +365,7 @@ const SearchInput = React.forwardRef(({
           aria-label={ariaLabel || placeholder || labels.search}
           aria-autocomplete="list"
           aria-expanded={expanded}
+          aria-busy={showSuggestions && suggestionPending ? true : undefined}
           aria-controls={expanded ? listboxId : undefined}
           aria-activedescendant={activeDescendantId}
           aria-keyshortcuts="/ Control+K Meta+K Escape"
@@ -407,7 +409,7 @@ const SearchInput = React.forwardRef(({
                     <li key={`history-${term}-${index}`} role="none">
                       <div
                         className={`flex min-h-[44px] w-full items-center justify-between px-1.5 text-slate-700 transition-colors dark:text-slate-200 sm:min-h-[48px] sm:px-2 ${
-                          index === activeIndex
+                          index === currentIndex
                             ? "bg-slate-50 dark:bg-slate-700/50"
                             : "hover:bg-slate-50 dark:hover:bg-slate-700/50"
                         }`}
@@ -416,10 +418,10 @@ const SearchInput = React.forwardRef(({
                           type="button"
                           role="option"
                           id={`${listboxId}-option-${index}`}
-                          aria-selected={index === activeIndex}
+                          aria-selected={index === currentIndex}
                           tabIndex={-1}
-                          onMouseDown={() => handleSelect(term)}
-                          onMouseEnter={() => { activeByKeyboardRef.current = false; setActiveIndex(index); }}
+                          onMouseDown={() => handleSelect(term, { fromHistory: true })}
+                          onMouseEnter={() => setHighlight(index, false)}
                           className="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1.5 py-2.5 text-left sm:gap-3 sm:px-2 sm:py-3"
                         >
                           <svg className="w-4 h-4 text-slate-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -430,7 +432,7 @@ const SearchInput = React.forwardRef(({
                         <button
                           type="button"
                           onClick={() => handleRemoveHistory(term)}
-                          onMouseEnter={() => { activeByKeyboardRef.current = false; setActiveIndex(index); }}
+                          onMouseEnter={() => setHighlight(index, false)}
                           className="flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-300"
                           aria-label={labels.removeHistory(term)}
                         >
@@ -464,12 +466,12 @@ const SearchInput = React.forwardRef(({
                         type="button"
                         role="option"
                         id={`${listboxId}-option-${index}`}
-                        aria-selected={index === activeIndex}
+                        aria-selected={index === currentIndex}
                         tabIndex={-1}
                         onMouseDown={() => handleSelect(suggestion)}
-                        onMouseEnter={() => { activeByKeyboardRef.current = false; setActiveIndex(index); }}
+                        onMouseEnter={() => setHighlight(index, false)}
                         className={`flex min-h-[52px] w-full items-center gap-2.5 px-3 py-2 text-left text-slate-700 transition-all duration-150 dark:text-slate-200 sm:min-h-[56px] sm:gap-3 sm:px-4 sm:py-2.5 ${
-                          index === activeIndex
+                          index === currentIndex
                             ? "bg-gradient-to-r from-slate-50 to-slate-100/50 dark:from-slate-700/70 dark:to-slate-700/30"
                             : "hover:bg-slate-50 dark:hover:bg-slate-700/50"
                         }`}
