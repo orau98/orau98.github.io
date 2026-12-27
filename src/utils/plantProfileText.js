@@ -38,7 +38,7 @@ const unpairedPdfPageReferences = (pdfPages = '', printedPages = '') => {
   });
 };
 
-// 出典 + ページを 1 文字列に整形（PlantProfileSections の SourceCitation で使用）
+// プロフィール本体の書名と頁。別資料で補った識別の頁はこの本に含めない。
 export const buildSourceLabel = (profile = {}) => {
   const source = normalizeSourceText(profile.source);
   if (profile.identification) {
@@ -57,10 +57,16 @@ export const buildSourceLabel = (profile = {}) => {
   return [source, pageParts.join(' / ')].filter(Boolean).join(' ');
 };
 
-// 同じ本は1件のまま、形質の根拠と種別解説を引き分ける。
-export const plantProfileReference = (profile, isEnglish = false) => {
+export const plantProfileSourceLabels = profile => {
+  const ref = profile.identification?.reference;
+  const book = buildSourceLabel(profile);
+  return ref ? [ref.source + (ref.printedPage ? ` p.${ref.printedPage}` : ''), book] : [book];
+};
+
+// 同じ本は1件にまとめ、別資料なら本文の順に出典を分ける。
+export const plantProfileReferences = (profile, isEnglish = false) => {
   const key = profile.identification;
-  if (!key) return { source: buildSourceLabel(profile), notes: [] };
+  if (!key) return [{ source: buildSourceLabel(profile), notes: [] }];
 
   const genusOnly = key.kind.startsWith('genus_');
   const trait = genusOnly ? (isEnglish ? 'Genus traits' : '属の特徴')
@@ -84,8 +90,16 @@ export const plantProfileReference = (profile, isEnglish = false) => {
   const line = (topic, pages, role) => isEnglish
     ? `${topic}  ${pages.includes(';') ? 'pp.' : 'p.'} ${pages.replace(/;/g, ', ')} (${role})`
     : `${topic}　${formatPageReferences(pages)}頁（${role}）`;
-  return {
+  const distribution = line(record, key.distributionPage, account);
+  if (key.reference) {
+    const { source, url, printedPage } = key.reference;
+    return [
+      { source, url, notes: [printedPage ? line(trait, printedPage, key.name) : trait] },
+      { source: profile.source, notes: [distribution] },
+    ];
+  }
+  return [{
     source: profile.source,
-    notes: [line(trait, key.printedPage, basis), line(record, key.distributionPage, account)],
-  };
+    notes: [line(trait, key.printedPage, basis), distribution],
+  }];
 };

@@ -2,7 +2,8 @@ import { BookOpenIcon } from '@heroicons/react/24/outline';
 import SourceCitation from './ui/SourceCitation';
 import { formatFloraOccurrence } from '../utils/floraOccurrences.js';
 import { isEnglishLocale } from '../utils/locale';
-import { plantProfileReference } from '../utils/plantProfileText';
+import { plantProfileReferences } from '../utils/plantProfileText';
+import { getReferenceMetaList } from '../utils/sourceLinks';
 import { plantProfilePresentation } from '../utils/plantProfileFacts';
 import { formatPlantScientificNameReact } from '../utils/scientificNameFormatter.jsx';
 
@@ -25,14 +26,16 @@ const ProfileFactList = ({ facts, compact = false }) => (
 );
 
 const ProfileSource = ({ profile, isEnglish, className }) => {
-  const { source, notes } = plantProfileReference(profile, isEnglish);
+  const items = plantProfileReferences(profile, isEnglish).flatMap(({ source, url, notes }) =>
+    url ? [{ displayLabel: source, link: url, notes }]
+      : getReferenceMetaList(source, { compact: true }).map(item => ({ ...item, notes })));
   return (
     <SourceCitation
-      sources={source}
+      items={items}
       isEnglish={isEnglish}
       collapsible
       className={className}
-      renderDetails={() => ({
+      renderDetails={({ notes }) => ({
         notes: notes.map(line => <p key={line} className="leading-5 text-ink [overflow-wrap:anywhere]">{line}</p>),
       })}
     />

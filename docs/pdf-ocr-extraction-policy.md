@@ -53,7 +53,9 @@ PDFは1画像に冊子2ページを含むため、左右を分割してOCRする
 
 単に「似る」「近縁である」と述べるだけの文、多数の分類群を横断する一般検索表の断片、系統関係だけの説明、園芸・採集上の助言、希少性や美しさなど筆者の評価は収録しない。長い原文転載はせず、`similar_taxa` に比較対象、`distinguishing_features` に具体的形質の客観的要約を保存する。比較文が誤って `habitat` や `distribution` に入っている場合は、原PDFで本来の欄を確認して分離する。同じ植物の識別情報は完全性・識別・整合修正のいずれか1台帳だけを正本とし、複数台帳から同義文を自動結合しない。複数候補を統合する場合は原PDFで形質と主語を再確認した正本文へ置き換える。
 
-2026年12月27日の補足では、表示内容が分布だけだった既存の414件に限り、検索表を対象種までたどって確認した形質と種別解説による識別点を `normalized_data/plant_identification_keys.csv` に収録した。種に限定できない18件は属の検索表または属の解説に基づく。本文に属名を明記し、出典にも属の特徴と示す。既存の比較欄には転記しない。原本の単位や値に疑問が残る形質は採用しない。識別と分布のそれぞれに冊子・PDFの頁を記録し、`data/source_audits/japanese-wild-plants-identification-keys-2026-12-27.json` と照合する。ヒゴウコギの採集記録の訂正は `data/source_audits/plant-profile-specimen-2026-12-27.json` に変更前後を保存した。
+2026年12月27日の補足では、表示内容が分布だけだった既存の414件に限り、検索表を対象種までたどって確認した形質と種別解説による識別点を `normalized_data/plant_identification_keys.csv` に収録した。種に限定できない18件は属の検索表または属の解説に基づく。初回の照合文は属名と根拠を明記したまま保存する。既存の比較欄には転記しない。原本の単位や値に疑問が残る形質は採用しない。識別と分布のそれぞれに冊子・PDFの頁を記録し、`data/source_audits/japanese-wild-plants-identification-keys-2026-12-27.json` と照合する。ヒゴウコギの採集記録の訂正は `data/source_audits/plant-profile-specimen-2026-12-27.json` に変更前後を保存した。
+
+この18件の表示には、別資料で種まで確認した `normalized_data/plant_species_identification.csv` を使う。`data/source_audits/plant-species-identification-2026-12-27.json` に再照合した資料と採否の理由を記録する。プロフィールID・和名・学名を照合し、元の属の記述だけを種別記載に置き換える。見分け方は資料の該当項目へ直接リンクし、分布は引き続き『日本の野生植物』の種別解説の頁を示す。PDFへのリンクにはファイル上の頁を使い、画面の頁表記には冊子頁を使う。
 
 監査の正本は `data/source_audits/japanese-wild-plants-source-scope-2026-07-12.json`、`japanese-wild-plants-profile-completeness-2026-07-12.csv`、`japanese-wild-plants-identification-2026-07-12.csv`、`japanese-wild-plants-profile-integrity-2026-07-12.csv`、`japanese-wild-plants-taxonomy-followup-2026-07-12.csv`、`japanese-wild-plants-name-integrity-2026-07-12.csv`、`japanese-wild-plants-ocr-token-verification-2026-07-12.csv` とする。専用適用スクリプトは `decision=include` かつPDF・冊子ページが揃う新規行と、変更前後を完全一致で固定した整合修正だけを `normalized_data/plant_profiles.csv` へ反映し、除外・未確認行を公開しない。名称台帳も、変更前の和名・学名・科名・和文属名・ラテン属名が一致する行だけを訂正する。
 

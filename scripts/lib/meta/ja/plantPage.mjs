@@ -6,7 +6,7 @@ import {
   PLANT_OBSERVATION_HEADING,
   PLANT_OBSERVATION_NOTE,
 } from '../../../../src/utils/plantObservationGuides.js';
-import { buildSourceLabel as buildPlantProfileSourceLabel } from '../../../../src/utils/plantProfileText.js';
+import { plantProfileSourceLabels } from '../../../../src/utils/plantProfileText.js';
 import { buildPlantPath } from '../../../../src/utils/siteTaxonomy.js';
 import { renderCollectionMetaSection } from '../../collectionMeta.mjs';
 import { isIndexablePlantProfile } from '../../dataLiteBuilders.mjs';
@@ -218,7 +218,7 @@ export function generatePlantHTML(displayPlantName, relatedInsects, plantImages,
     imageObject: plantImageObject,
     citations: hasRelatedInsects
       ? citationEntries.map((entry) => entry.plain)
-      : Array.from(new Set(plantProfiles.map((profile) => buildPlantProfileSourceLabel(profile)).filter(Boolean))),
+      : Array.from(new Set(plantProfiles.flatMap(plantProfileSourceLabels).filter(Boolean))),
   });
   const plantWebPageData = (
     relatedInsects.length >= 10 ||
