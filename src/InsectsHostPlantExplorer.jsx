@@ -345,7 +345,7 @@ const InsectsHostPlantExplorer = memo(
           setActiveTab={setActiveTabWithUrl} 
           searchTerm={activeSearchTerm} 
           onSearchChange={handleGlobalSearch}
-          suggestions={suggestions}
+          suggestions={suggestions} suggestionQuery={debouncedSuggestionTerm}
           onSelectSuggestion={handleSelectSuggestion}
           onSubmitSearch={commitSearchValue}
           onNeedInsectsData={onNeedInsectsData}
@@ -389,7 +389,7 @@ const InsectsHostPlantExplorer = memo(
               counts.aphids
             }
             plantCount={mergedHostPlantCount}
-            suggestions={suggestions}
+            suggestions={suggestions} suggestionQuery={debouncedSuggestionTerm}
             ui={ui}
           />
 

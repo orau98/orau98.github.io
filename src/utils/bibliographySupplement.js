@@ -6324,7 +6324,8 @@ export const additionalBibliography = [
     "pages": "169–202",
     "url": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf",
     "pageLinks": {
-      "p. 176": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8"
+      "p. 176": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=8",
+      "p. 172": "https://www.kahaku.go.jp/albums/abm.php?d=8113&f=abm00020746.pdf&n=memoir54_169.pdf#page=4"
     }
   },
   {
@@ -6659,7 +6660,10 @@ export const additionalBibliography = [
     "pageLinks": {
       "p. 51": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=9",
       "p. 62": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=20",
-      "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54"
+      "p. 96": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=54",
+      "p. 53": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=11",
+      "p. 98": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56",
+      "p. 53, 62, 98": "https://www.chiba-muse.or.jp/NATURAL/cms/wp-content/uploads/2024/04/journalsp_12_08saito.pdf#page=56"
     }
   },
   {
@@ -6793,7 +6797,8 @@ export const additionalBibliography = [
     "pages": "57–132",
     "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110",
     "pageLinks": {
-      "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69"
+      "p. 125": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=69",
+      "p. 76": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11097110#page=20"
     }
   },
   {
@@ -6942,7 +6947,8 @@ export const additionalBibliography = [
       "p. 190": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=131",
       "p. 196": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=137",
       "p. 198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139",
-      "p. 64・198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139"
+      "p. 64・198": "https://www.chiba-muse.or.jp/NATURAL/publication/journalsp_10_5saito.pdf#page=139",
+      "p. 186": "https://www.chiba-muse.or.jp/NATURAL/files/1520748120937/simple/journalsp_10_5saito.pdf#page=127"
     }
   },
   {
@@ -7095,7 +7101,8 @@ export const additionalBibliography = [
     "url": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf",
     "pageLinks": {
       "p. 25": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=15",
-      "p. 27": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17"
+      "p. 27": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=17",
+      "p. 23": "https://www.esashi.jp/files/00000200/00000209/content_20230331_094355.pdf#page=13"
     }
   },
   {
@@ -7374,6 +7381,229 @@ export const additionalBibliography = [
       "p. 861–862": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf#page=9",
       "p. 861": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf#page=9",
       "p. 862": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No100.pdf#page=10"
+    }
+  },
+  {
+    "key": "endo-et-al-2018-okuhida-moths",
+    "type": "article",
+    "title": "高山市奥飛騨温泉郷神坂右俣谷・左俣谷の蛾類",
+    "authors": [
+      "遠藤弘志",
+      "笠井初志",
+      "宮崎弘規",
+      "大和田守",
+      "説田健一"
+    ],
+    "year": "2018",
+    "journal": "岐阜県博物館調査研究報告",
+    "volume": "38",
+    "pages": "3–45",
+    "url": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf",
+    "pageLinks": {
+      "p. 13": "https://www.gifu-kenpaku.jp/wp-content/uploads/2022/10/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%8D%9A%E7%89%A9%E9%A4%A8_%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A_%E7%AC%AC38%E5%8F%B7%EF%BC%882018%EF%BC%89_%E9%81%A0%E8%97%A4%E5%BC%98%E5%BF%97%E3%83%BB%E7%AC%A0%E4%BA%95%E5%88%9D%E5%BF%97%E3%83%BB%E5%AE%AE%E5%B4%8E%E5%BC%98%E8%A6%8F%E3%83%BB%E5%A4%A7%E5%92%8C%E7%94%B0%E5%AE%88%E3%83%BB%E8%AA%AC%E7%94%B0%E5%81%A5%E4%B8%80_%E9%AB%98%E5%B1%B1%E5%B8%82%E5%A5%A5%E9%A3%9B%E9%A8%A8%E6%B8%A9%E6%B3%89%E9%83%B7%E7%A5%9E%E5%9D%82%E5%8F%B3%E4%BF%A3%E8%B0%B7%E3%83%BB%E5%B7%A6%E4%BF%A3%E8%B0%B7%E3%81%AE%E8%9B%BE%E9%A1%9E.pdf#page=11"
+    }
+  },
+  {
+    "key": "suenaga-takemoto-2017-chrysolina-chugoku-shikoku",
+    "type": "article",
+    "title": "中国・四国地方のシラタカハムシとクロルリハムシについて",
+    "authors": [
+      "末長晴輝",
+      "竹本拓矢"
+    ],
+    "year": "2017",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "28",
+    "pages": "24–26",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf",
+    "pageLinks": {
+      "p. 24": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane%2828%29_24-26.pdf#page=1"
+    }
+  },
+  {
+    "key": "arashima-2023-yakushima-depressariidae",
+    "type": "article",
+    "title": "ヒラタマルハキバガ科2種の屋久島からの初記録について",
+    "authors": [
+      "荒島彈"
+    ],
+    "year": "2023",
+    "journal": "Pulex",
+    "issue": "102",
+    "pages": "980–981",
+    "url": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf",
+    "pageLinks": {
+      "p. 980–981": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17",
+      "p. 980": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=17",
+      "p. 981": "https://www.agr.kyushu-u.ac.jp/lab/entomology/Pulex/Pulex_No102.pdf#page=18"
+    }
+  },
+  {
+    "key": "shiyake-et-al-2020-osaka-beetle-fauna",
+    "type": "article",
+    "title": "大阪市の甲虫相とその変遷",
+    "authors": [
+      "初宿成彦",
+      "安井通宏",
+      "市川顕彦",
+      "桂孝次郎",
+      "河合正人",
+      "中谷憲一",
+      "山崎一夫",
+      "大阪市立自然史博物館「都市の自然」調査グループ甲虫班"
+    ],
+    "year": "2020",
+    "journal": "自然史研究",
+    "volume": "4",
+    "issue": "3",
+    "pages": "41–104",
+    "url": "https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf",
+    "pageLinks": {
+      "p. 94": "https://omnh.repo.nii.ac.jp/record/1447/files/shizenshikenkyu2020.pdf#page=54"
+    },
+    "doi": "10.20643/00001423"
+  },
+  {
+    "key": "hirowatari-et-al-2012-tsurugi-moths",
+    "type": "article",
+    "title": "剣山系の蛾類（1）―2009年の調査結果―",
+    "authors": [
+      "広渡俊哉",
+      "小林茂樹",
+      "池内健",
+      "山田量崇"
+    ],
+    "year": "2012",
+    "journal": "徳島県立博物館研究報告",
+    "volume": "22",
+    "pages": "45–55",
+    "url": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf",
+    "pageLinks": {
+      "p. 45": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=1",
+      "p. 48": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4",
+      "p. 52": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=8",
+      "p. 45, 48, 52": "https://museum.bunmori.tokushima.jp/kiyo/2012/%2822%29%2045-55.pdf#page=4"
+    }
+  },
+  {
+    "key": "yamauchi-2012-aomori-moths-3",
+    "type": "article",
+    "title": "青森県南部の蛾類（III）",
+    "authors": [
+      "山内智"
+    ],
+    "year": "2012",
+    "journal": "青森県立郷土館研究紀要",
+    "volume": "36",
+    "pages": "1–4",
+    "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf",
+    "pageLinks": {
+      "p. 2": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyodokan/files/2012-0417-0836.pdf#page=2"
+    }
+  },
+  {
+    "key": "inoue-1984-japan-new-moths",
+    "type": "article",
+    "title": "日本から未記録のフタオガ1種とメイガ10種について",
+    "authors": [
+      "井上寛"
+    ],
+    "year": "1984",
+    "journal": "蛾類通信",
+    "issue": "124",
+    "pages": "377–382",
+    "url": "https://publ.moth.jp/tsushin/101-150/jhj124.pdf",
+    "pageLinks": {
+      "p. 381": "https://publ.moth.jp/tsushin/101-150/jhj124.pdf#page=5"
+    }
+  },
+  {
+    "key": "tabata-2010-ostrinia-pheromones",
+    "type": "article",
+    "title": "アワノメイガ種群の性フェロモン",
+    "authors": [
+      "田端純"
+    ],
+    "year": "2010",
+    "journal": "植物防疫",
+    "volume": "64",
+    "issue": "3",
+    "pages": "139–142",
+    "url": "https://jppa.or.jp/archive/pdf/64_03_01.pdf",
+    "pageLinks": {
+      "p. 140": "https://jppa.or.jp/archive/pdf/64_03_01.pdf#page=2"
+    }
+  },
+  {
+    "key": "hayashi-2016-tsukuba-moths-2",
+    "type": "article",
+    "title": "茨城県筑波山のガ類（その II）",
+    "authors": [
+      "林恵治"
+    ],
+    "year": "2016",
+    "journal": "茨城県自然博物館研究報告",
+    "issue": "19",
+    "pages": "67–86",
+    "url": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf",
+    "pageLinks": {
+      "p. 72": "https://www.nat.museum.ibk.ed.jp/assets/data/materials/research/report/19/p067-086_10.pdf#page=6"
+    }
+  },
+  {
+    "key": "suemoto-2022-nasushiobara-moths-1",
+    "type": "article",
+    "title": "那須塩原市の蛾類 I ―コウモリガ科～ツバメガ科―",
+    "authors": [
+      "末本一巳"
+    ],
+    "year": "2022",
+    "journal": "那須野が原博物館紀要",
+    "issue": "18",
+    "pages": "1–32",
+    "url": "https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja",
+    "pageLinks": {
+      "p. 12": "https://www.jstage.jst.go.jp/article/nasunogahara/18/1/18_1/_pdf/-char/ja#page=12"
+    }
+  },
+  {
+    "key": "ibaraki-terrestrial-invertebrate-research-group-2025-moths",
+    "type": "report",
+    "title": "茨城県産昆虫目録—採集データを含む詳細版（VI）チョウ目 ガ類（鱗翅目 蛾類）",
+    "editors": [
+      "茨城陸生無脊椎動物研究会"
+    ],
+    "year": "2025",
+    "publisher": "ミュージアムパーク茨城県自然博物館",
+    "url": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf",
+    "pageLinks": {
+      "p. 19": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/05/1746935641.pdf#page=25"
+    }
+  },
+  {
+    "key": "nasu-et-al-2012-insectivorous-bird-nest-moths",
+    "type": "article",
+    "title": "昆虫食性鳥類4種の巣に発生する鱗翅類",
+    "authors": [
+      "那須義次",
+      "村濱史郎",
+      "松室裕之",
+      "上田恵介",
+      "広渡俊哉"
+    ],
+    "year": "2012",
+    "journal": "蝶と蛾",
+    "volume": "63",
+    "issue": "2",
+    "pages": "87–93",
+    "doi": "10.18984/lepid.63.2_87",
+    "url": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en",
+    "pageLinks": {
+      "p. 89": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3",
+      "p. 91": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
+      "p. 92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=6",
+      "p. 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
+      "p. 89, 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3"
     }
   },
   {

@@ -5,6 +5,7 @@ import { getInsectSeasonMonths } from './insectDetailNotes.js';
 import { isEnglishLocale } from './locale.js';
 import { compareLocalizedValues } from './localizedCompare.js';
 import logger from './logger.js';
+import { getHistoricalInsectSearchTerms } from './historicalInsectSearchTerms.js';
 import { getSearchMatchTier, splitNameList } from './searchRelevance.js';
 import { hiraganaToKatakana, normalizeNFKC } from './text.js';
 
@@ -232,8 +233,8 @@ export const sortInsects = (insects, {
     const getPlantCount = memoizeByInsect(countLinkedPlants);
     const getMonth = memoizeByInsect(getFirstMonth);
     const getMatchTier = memoizeByInsect((insect) => getSearchMatchTier({
-      names: [insect?.name, ...splitNameList(insect?.alternativeNames)],
-      scientificNames: [insect?.scientificName, ...splitNameList(insect?.synonyms, /[;；]/)],
+      names: [insect?.name, ...splitNameList(insect?.alternativeNames), ...getHistoricalInsectSearchTerms(insect?.id).japanese],
+      scientificNames: [insect?.scientificName, ...splitNameList(insect?.synonyms, /[;；]/), ...getHistoricalInsectSearchTerms(insect?.id).scientific],
     }, relevanceTerm));
 
     return [...insects].sort((a, b) => {

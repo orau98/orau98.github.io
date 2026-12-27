@@ -10,7 +10,7 @@ const rowDigest = rows => sha(JSON.stringify(rows.map(row =>
   Object.fromEntries(Object.keys(row).sort().map(k => [k, row[k]])))));
 const rootDir = fileURLToPath(new URL('../../', import.meta.url));
 const auditPath = 'data/source_audits/journal-source-additions-2026-12-27.json';
-const expected = '602ac0754ce565870794c9e8f7c69f191a2df9f7ecf97a6d37741098155cd260';
+const expected = '6af734fe62e1a262dfb4c427f913cfaed38b333fc3d943848905cce73b594d54';
 
 export function readJournalAudit(root = rootDir) {
   const bytes = fs.readFileSync(path.join(root, auditPath));
@@ -142,4 +142,15 @@ export function projectJournalPriorBibEntry(entry, { root = rootDir } = {}) {
   if (!patch || isDeepStrictEqual(entry, patch.prior_entry)) return entry;
   if (!isDeepStrictEqual(entry, patch.entry)) throw new Error('Unexpected journal page links: ' + entry.key);
   return patch.prior_entry;
+}
+
+// Archived tests read exactly the pre-journal revision for the files they pin.
+// The live CSV mirrors and full journal successor are verified separately.
+export function projectJournalPriorFile(file, bytes) {
+  const table = /^(?:normalized_data|public)\/(hostplants|general_notes|insects)\.csv$/.exec(file);
+  if (table) return projectJournalPriorRaw(bytes, table[1], { strict: true });
+  if (file === 'src/utils/bibliographySupplement.js') {
+    return projectJournalPriorBib(file, bytes, { strict: true });
+  }
+  return bytes;
 }

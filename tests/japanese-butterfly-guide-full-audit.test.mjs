@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 import { beforeAdultEcologyRaw } from './helpers/adult-ecology-history.mjs';
 import { butterflyNoteHistory } from '../scripts/lib/decemberNoteHistory.mjs';
+import {readN8Audit} from '../scripts/lib/n8NextHistory.mjs';
 import { parseCsv, serializeField, toObjects } from '../scripts/lib/csvQuality.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -293,4 +294,25 @@ test('December butterfly notes are pinned as a batch; even a non-July rollback f
   } finally {
     fs.rmSync(dataRoot, { recursive: true, force: true });
   }
+});
+
+
+test('N8 butterfly source correction cannot roll back while the new notes remain',()=>{
+ const dataRoot=fs.mkdtempSync(path.join(os.tmpdir(),'butterfly-n8-reject-'));
+ try{
+  const dir=path.join(dataRoot,'normalized_data');fs.mkdirSync(dir);
+  for(const {fileName} of Object.values(TABLES))fs.copyFileSync(path.join(ROOT,'normalized_data',fileName),path.join(dir,fileName));
+  const file=path.join(dir,'general_notes.csv'),{parsed,rows}=readRows(file);
+  const a=readN8Audit(),correction=a.steps.find(s=>s.action==='N20406').N.rows[0];
+  const additions=a.steps.flatMap(s=>s.N.rows.filter(r=>r.before===null));
+  assert.equal(additions.length,7);
+  assert.ok(additions.every(r=>rows.some(x=>x.record_id===r.id)));
+  const target=rows.find(r=>r.record_id===correction.id);assert(target);
+  assert.equal(target.content,correction.after.content);
+  target.content=correction.before.content;
+  writeRows(file,parsed.header,rows,Boolean(parsed.bom));
+  const before=dataHashes(dataRoot),result=runApply(dataRoot);
+  assert.notEqual(result.status,0);assert.match(result.stderr,/Butterfly guide population drifted or mixes historical and current records/);
+  assert.deepEqual(dataHashes(dataRoot),before);
+ } finally {fs.rmSync(dataRoot,{recursive:true,force:true});}
 });

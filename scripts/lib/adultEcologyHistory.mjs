@@ -1,3 +1,4 @@
+import { projectI4PriorRows } from './i4History.mjs';
 import { projectNext33PriorRows } from './next33History.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -98,6 +99,7 @@ export function priorNoteValues(rows, index, source) {
 }
 
 export function verifyAdultEcologyTaxa(root, rows) {
+  rows = projectI4PriorRows(rows, 'insects', { root, strict: true });
   const audit = readAdultEcologyAudit(root);
   const byId = new Map(rows.map(row => [row.insect_id, row]));
   if (byId.size !== rows.length) throw new Error('Duplicate insect id');

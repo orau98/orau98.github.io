@@ -2256,10 +2256,10 @@
       "id_key": "record_id",
       "before_count": 21911,
       "after_count": 22169,
-      "before_sha256": "4a2bf67e14aa772fb6152c386f1263709a859d4ae485e5e93609f748bc6b6d65",
-      "after_sha256": "68981ca2dbc22699b12aff491da0630f3ded40d09eb324361ee6a414069a20a9",
-      "before_rows_sha256": "848b80c6b3e04e5de1bc620af9cccf2f4221b036a6e4bd00c76f146a6d3fd69a",
-      "after_rows_sha256": "68cf2dcfd5ffd3f88585ddb59f813237d1056d028426013e5287148ff7d73663",
+      "before_sha256": "5915c5da3991ea3230333aa0d9015dcf256917c7dc99613e1cb30daf179a6016",
+      "after_sha256": "78746f42309c2d93434651703a022fd06268e3fecff5ce48484c024f8ded5107",
+      "before_rows_sha256": "a20da21b46c7d88ab44af0514b4976ea964c2e173524eeb71f64f716ded1d992",
+      "after_rows_sha256": "905ac5c9bc70809c90c9d2b196277d88092c1a85686b4f3a1e05ae192d5dbbf8",
       "rows": [
         {
           "id": "host-journal-taga-4480-01",
@@ -9304,12 +9304,12 @@
     },
     "general_notes": {
       "id_key": "record_id",
-      "before_count": 9570,
-      "after_count": 9615,
-      "before_sha256": "eb6a25c610cc7e4657db9f02fb47c817a33064806291fbf8caed172047f65182",
-      "after_sha256": "5c70f70b9a9bcdfc7824ed017f7adfd6d09952c651a6c362ac9302d09d3a59e2",
-      "before_rows_sha256": "52f11948a5bc652f638eff957def5b3fe9ea6dc9bdc439dbbe5cbbfca05fb519",
-      "after_rows_sha256": "34a2842b0ffa365242c48c4f5047f518ffb9970ba3c2b457e05ebdce57d6f824",
+      "before_count": 9589,
+      "after_count": 9634,
+      "before_sha256": "f6311a2eec8700e902689248f736dd61772902568a51b7b692c86f336462ec87",
+      "after_sha256": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "before_rows_sha256": "ddbdf3cb6a53f7eefa3fbf2b8552333fdd06e4dde2aa0aa1a17f7c762cdd5f26",
+      "after_rows_sha256": "3227b835f2ff694c9b5f14b740f4976d3176774294e3e7eff7ca79fd8afb37c4",
       "rows": [
         {
           "id": "note-journal-yoshida-20366-01",
@@ -10453,12 +10453,12 @@
     },
     "insects": {
       "id_key": "insect_id",
-      "before_count": 10080,
-      "after_count": 10080,
-      "before_sha256": "d9b33bd25d311eb1e64c9f8d98fad0828509423559dde400594ebcb5906963a6",
-      "after_sha256": "400a0a9030eeb26906d44b9222463c6117b0dedebe55f03289f2497b1bcdd5bf",
-      "before_rows_sha256": "f60b4da99edb3bdc188d15b6b40202ddd7fa47681254d85f5231afb96a7ee296",
-      "after_rows_sha256": "bb44ff2d35b0bb0a1f938ac7a968ed93ea30f4388ad9a44cd1b5b12c82bd51ac",
+      "before_count": 10073,
+      "after_count": 10073,
+      "before_sha256": "e88204faddaaf2065bb81e73852fc8748edb09ce87bf7ec5c0363d825eb96c8e",
+      "after_sha256": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+      "before_rows_sha256": "4055f558fea093b51e61d3901c0ff2c2cf5b8fa1b4a00c6858d8d31f0419c1f9",
+      "after_rows_sha256": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
       "rows": [
         {
           "id": "species-H746",
@@ -13058,7 +13058,7 @@
   ],
   "bibliography": {
     "file": "src/utils/bibliographySupplement.js",
-    "before_sha256": "24103e9d18d4c03311b0862c9cb1c9714c86d9de6db6ad86b4b1247f45213ecd",
-    "after_sha256": "85ca09ab507f7ba67cd7330bab037f55a1b2c3d91d3d2f781bf1bf2046328359"
+    "before_sha256": "d47614c5143e4d4c9c8fd5e6285dd8645416d61160396bb4c1bbe7181961c48f",
+    "after_sha256": "0048fc4d448bdc488ff51e2955f1491d5d7a15d8e48cfc72cafafb9513845e0d"
   }
 }

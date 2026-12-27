@@ -13,6 +13,7 @@ const StickyHeader = ({
   searchTerm, 
   onSearchChange,
   suggestions = [],
+  suggestionQuery,
   onSelectSuggestion,
   onSubmitSearch,
   onNeedInsectsData,
@@ -137,7 +138,7 @@ const StickyHeader = ({
                 placeholder={`${activeTab === 'plants'
                   ? isEnglish ? 'plants' : '植物'
                   : isEnglish ? 'insects' : '昆虫'}${isEnglish ? ' search...' : 'を検索...'}`}
-                suggestions={suggestions}
+                suggestions={suggestions} suggestionQuery={suggestionQuery}
                 onSelectSuggestion={onSelectSuggestion}
                 onSubmit={onSubmitSearch}
                 ariaLabel={

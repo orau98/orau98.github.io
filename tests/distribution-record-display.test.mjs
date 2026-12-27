@@ -4,24 +4,34 @@ import fs from 'node:fs';
 import Papa from 'papaparse';
 import {buildInsectDetailNotes,getInsectSeasonMonths} from '../src/utils/insectDetailNotes.js';
 import {getSourceLink} from '../src/utils/sourceLinks.js';
+import {readN8Audit} from '../scripts/lib/n8NextHistory.mjs';
+import {readN12Audit} from '../scripts/lib/n12History.mjs';
 import {readNH29Audit} from '../scripts/lib/nh29History.mjs';
 import {readLaterSourceAudit} from '../scripts/lib/laterSourceHistory.mjs';
 const read = p => fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const raw = Papa.parse(read('normalized_data/general_notes.csv'),{header:true,skipEmptyLines:true});
 assert.deepEqual(raw.errors,[]);
 const distribution = raw.data.filter(r=>r.note_type==='分布');
-const successor=readNH29Audit();
+const successor=readNH29Audit(), latest=readN12Audit(), n8=readN8Audit();
 const laterSources = new Map(readLaterSourceAudit().sourceResolution.results.map(r=>[r.id,r]));
-for(const r of successor.sourceResolution.results){
+for(const r of [...successor.sourceResolution.results,...latest.sourceResolution.results]){
  assert.ok(!laterSources.has(r.id),r.id);
  laterSources.set(r.id,{...r,loc:r.locator,exact:true});
+}
+const n8Patches=n8.steps.flatMap(s=>s.bibliography.patches).map(p=>({key:p.key,before_entry:p.before,added:Object.fromEntries(Object.entries(p.after.pageLinks).filter(([k])=>!(k in p.before.pageLinks)))}));
+for(const step of n8.steps){
+ for(const {after:r} of step.N.rows.filter(x=>x.after.note_type==='分布')){
+  const entry=step.bibliography.additions.find(x=>x.entry.key===r.reference)?.entry??step.bibliography.patches.find(x=>x.key===r.reference)?.after;
+  const loc='p. '+r.page;assert.ok(entry?.pageLinks?.[loc],r.record_id);
+  assert.ok(!laterSources.has(r.record_id),r.record_id);laterSources.set(r.record_id,{key:r.reference,loc,href:entry.pageLinks[loc],exact:true});
+ }
 }
 function assertSourceLink(citation,source,id){
  const current=getSourceLink(citation);
  if(current===source.href)return;
  // The exact approved successor may strengthen a historical non-exact URL
  // only when the old article URL stays unchanged and the new locator is sealed.
- const patch=successor.bibliography.patches.find(x=>x.key===source.key);
+ const patch=[...successor.bibliography.patches,...latest.bibliography.patches,...n8Patches].find(x=>x.key===source.key);
  assert.ok(patch && source.exact===false && source.href===patch.before_entry.url,id);
  assert.equal(patch.before_entry.pageLinks?.[source.loc],undefined,id);
  assert.equal(citation,patch.key+' '+source.loc,id);
