@@ -98,3 +98,38 @@ test('a catalog collection record is not a feeding claim or assigned to a homony
   assert.deepEqual(records[0].collectionReferences, ['原著']);
   assert(!Object.hasOwn(toCatalogRecord(other), 'collectionRecords'));
 });
+
+test('exact guarded named substrate remains separately related in full and compact records, not food', () => {
+  const name = 'カノコマルハキバガ';
+  const record = {
+    recordId: 'hostplant-901814', name: 'コナラ', resourceType: 'substrate',
+    sourceNonfeedingEvidence: 'stdIII-p214-deadwood-substrate', namedSubstrateEvidence: true,
+    lifeStage: '幼虫', plantPart: '樹皮下', reference: '日本産蛾類標準図鑑3',
+    notes: '菌類に侵された枯れ木や朽ち木の樹皮下に幼虫が孔をあける（標準図鑑Ⅲ p.214）',
+  };
+  const owner = { id: 'species-0910', name, hostPlants: ['コナラ'], hostPlantsDetailed: [record] };
+  const compact = { ...owner, _detail: false, substrateRecords: [record] };
+  delete compact.hostPlantsDetailed;
+  const other = { id: 'other', name: '普通の食草', hostPlants: ['コナラ'] };
+  const options = { targetNames: ['コナラ'], substrateInsects: [name] };
+  for (const insect of [owner, compact]) {
+    const [classified, normal] = classify([insect, other], options);
+    assert.equal(classified.hasNamedSubstrate, true);
+    assert.deepEqual(classified.substrateRecords, [record]);
+    assert.equal(classified.hasHost, false);
+    assert.equal(classified.hasFlowerVisit, false);
+    assert.equal(classified.hasDeadLeaves, false);
+    assert.equal(classified.hasCollection, false);
+    assert.equal(normal.hasHost, true);
+    assert.equal(Object.hasOwn(normal, 'hasNamedSubstrate'), false);
+  }
+  const [both] = classify([compact], { ...options, hostPlants: { コナラ: [name] } });
+  assert.equal(both.hasHost, true);
+  assert.equal(both.hasNamedSubstrate, true);
+  // The index alone is not evidence; a missing or invalid compact row must not create a feeding claim.
+  assert.deepEqual(classify([{ ...compact, substrateRecords: [] }], options), []);
+  assert.deepEqual(classify([{ ...compact, substrateRecords: [{ ...record, recordId: 'hostplant-other' }] }], options), []);
+  // Same-name catalog homonym must not inherit the guarded substrate index.
+  const matching = classify([compact, { id: 'homonym', name, hostPlants: [] }], options);
+  assert.deepEqual(matching.map(item => item.id), ['species-0910']);
+});

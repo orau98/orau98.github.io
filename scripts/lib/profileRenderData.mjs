@@ -57,6 +57,7 @@ export function createProfileRenderData(publicDir) {
   const insectsByPlant = new Map();
   const plantsByInsect = new Map();
   const collectionPlantsByInsect = new Map();
+  const namedSubstratePlantsByInsect = new Map();
   const collectionByType = new Map();
   for (const section of INSECT_SECTION_CONFIGS) {
     const canonical = new Map();
@@ -70,8 +71,9 @@ export function createProfileRenderData(publicDir) {
       indexUnique(aliases, row.name, row);
       for (const alias of (row.alternativeNames || '').split(/[、,，]/)) indexUnique(aliases, alias, row);
       addToIndex(insectsByName, row.name, row);
-      const { hostPlants: hosts, flowerPlants: flowers, deadLeafPlants: deadLeaves, collectionPlants = [] } = getPlantUsage(row, normalizePlantKey);
+      const { hostPlants: hosts, flowerPlants: flowers, deadLeafPlants: deadLeaves, collectionPlants = [], namedSubstratePlants = [] } = getPlantUsage(row, normalizePlantKey);
       if (collectionPlants.length) collectionPlantsByInsect.set(row, collectionPlants);
+      if (namedSubstratePlants.length) namedSubstratePlantsByInsect.set(row, namedSubstratePlants);
       const names = new Set([...hosts, ...flowers, ...deadLeaves]);
       plantsByInsect.set(row, names);
       for (const name of names) addToIndex(insectsByPlant, name, row);
@@ -135,7 +137,7 @@ export function createProfileRenderData(publicDir) {
     for (const name of keys) addNamedInsects(rows, hostPlants[name]);
     // Collection needs name/alias labels, but must not add feeding neighbors or records.
     const detailKeys = new Set(keys);
-    for (const name of collectionPlantsByInsect.get(subject) ?? []) {
+    for (const name of [...(collectionPlantsByInsect.get(subject) ?? []), ...(namedSubstratePlantsByInsect.get(subject) ?? [])]) {
       detailKeys.add(name);
       detailKeys.add(findPlant(name));
     }
@@ -149,6 +151,7 @@ export function createProfileRenderData(publicDir) {
     const rows = new Set();
     // Include collecting records in the initial profile without adding them to feeding records.
     addNamedInsects(rows, subject.collectionInsects);
+    addNamedInsects(rows, subject.substrateInsects);
     for (const key of names) {
       addNamedInsects(rows, hostPlants[key]);
       addNamedInsects(rows, flowerVisitPlants[key]);

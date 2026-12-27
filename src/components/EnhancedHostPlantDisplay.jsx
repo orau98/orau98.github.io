@@ -6,6 +6,7 @@ import { extractFamily, formatPlantCount, groupPlantsByName, splitGroupsByUsage 
 import { isEnglishLocale } from '../utils/locale';
 import { getObservationTypeCategory, getObservationTypePriority } from '../utils/observationType';
 import { getCollectionPlantList } from '../utils/plantCollectionPresentation.js';
+import { isSourceNonfeedingEvidence } from '../utils/sourceNonfeedingEvidence.js';
 
 /**
  * 統合食草情報表示コンポーネント
@@ -54,7 +55,15 @@ const EnhancedHostPlantDisplay = ({
   // 同じ植物名の記録をグループ化
   const collectionGroups = getCollectionPlantList(plantsToDisplay, plantDetails, locale)
     .map((group) => ({ ...group, family: group.records[0]?.family || '', usageCategory: 'collection' }));
-  const groupedPlants = groupPlantsByName(plantsToDisplay.filter((record) => getPlantRecordRole(record) !== 'collection'));
+  const substrateGroupsByName = new Map();
+  for (const record of plantsToDisplay.filter(isSourceNonfeedingEvidence)) {
+    if (!substrateGroupsByName.has(record.name)) {
+      substrateGroupsByName.set(record.name, { name: record.name, resourceType: 'substrate', records: [] });
+    }
+    substrateGroupsByName.get(record.name).records.push(record);
+  }
+  const substrateGroups = [...substrateGroupsByName.values()];
+  const groupedPlants = groupPlantsByName(plantsToDisplay.filter((record) => !isSourceNonfeedingEvidence(record) && getPlantRecordRole(record) !== 'collection'));
 
   // グループを「野外（国内）」を優先してソート
   const sortedGroups = groupedPlants.sort((a, b) => {
@@ -96,6 +105,16 @@ const EnhancedHostPlantDisplay = ({
         <PlantUseList groups={collectionGroups} kind="collection" locale={locale} plantDetails={plantDetails} />
       )}
 
+      {substrateGroups.length > 0 && (
+        <section id="nonfeeding-substrates" aria-labelledby="nonfeeding-substrates-heading" className="space-y-2">
+          <h3 id="nonfeeding-substrates-heading" className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
+            {isEnglish ? 'Substrate records (feeding unconfirmed)' : '基質記録（摂食未確認）'}
+          </h3>
+          {substrateGroups.map((plantGroup, index) => (
+            <HostPlantDetailCard key={`${plantGroup.name}-substrate-${index}`} plantGroup={plantGroup} locale={locale} plantDetails={plantDetails} />
+          ))}
+        </section>
+      )}
       {resourceGroups.length > 0 && (
         <div className="space-y-2">
           <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">

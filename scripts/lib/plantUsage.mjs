@@ -1,4 +1,5 @@
 import { isPlantHostRecord, isCollectionPlantRecord } from '../../src/utils/hostResource.js';
+import { isNamedSubstrateEvidence } from '../../src/utils/sourceNonfeedingEvidence.js';
 import { getPlantRecordRole } from '../../src/utils/flowerVisitPlants.js';
 
 const unique = (values) => [...new Set(values.filter((value) => value && value !== '不明'))];
@@ -12,9 +13,12 @@ export function getPlantUsage(insect = {}, normalize = (value) => String(value |
       .filter((record) => getPlantRecordRole(record) === role)
       .map((record) => normalize((display && record.displayName) || record.name || record.plant || record.plant_name)));
     const collectionPlants = names('collection', false);
+    const namedSubstratePlants = unique(detailed.filter(isNamedSubstrateEvidence)
+      .map(record => normalize(record.name || record.plant || record.plant_name)));
     return {
       hostPlants: names('host'), flowerPlants: names('flower'), deadLeafPlants: names('deadLeaf', false),
       ...(collectionPlants.length ? { collectionPlants } : {}),
+      ...(namedSubstratePlants.length ? { namedSubstratePlants } : {}),
     };
   }
   const legacy = Array.isArray(insect.hostPlants) ? insect.hostPlants
@@ -42,6 +46,7 @@ export function getPlantInsectUsage(insect, plantName, normalize) {
   return {
     host: matches(usage.hostPlants), flower: matches(usage.flowerPlants), deadLeaf: matches(usage.deadLeafPlants),
     ...(usage.collectionPlants?.length ? { collection: matches(usage.collectionPlants) } : {}),
+    ...(usage.namedSubstratePlants?.length ? { namedSubstrate: matches(usage.namedSubstratePlants) } : {}),
   };
 }
 

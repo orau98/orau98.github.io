@@ -14,6 +14,7 @@ import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { buildPlantCanonicalMaps, mergePlantEntries } from '../src/utils/plantListMerge.js';
 import { buildPlantPath, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { collectionPlantDetailsOnly } from './lib/collectionMeta.mjs';
+import { makeNamedSubstrateMetaInsectIndex } from './lib/namedSubstrateMeta.mjs';
 import { cleanString, normalizePlantNameLite } from './lib/dataLiteBuilders.mjs';
 import {
   buildJapaneseReferenceLabel,
@@ -292,6 +293,7 @@ function writePlantPages({
   allPlantImages,
   insectObjectsByJapaneseName,
   insectEntriesById,
+  substrateInsectsForPlant,
   legacyRedirects,
 }) {
   const plantEntries = [];
@@ -300,12 +302,15 @@ function writePlantPages({
   const sortedRecords = Array.from(plantRecords.values())
     .sort((a, b) => a.canonicalName.localeCompare(b.canonicalName, 'ja'));
   for (const plantRecord of sortedRecords) {
-    const relatedInsects = findRelatedInsects({
-      plantName: plantRecord.canonicalName,
-      relatedNames: hostPlantsMap[plantRecord.canonicalName] || [],
-      insectObjectsByJapaneseName,
-      aliasToCanonical,
-    });
+    const relatedInsects = [...new Map([
+      ...findRelatedInsects({
+        plantName: plantRecord.canonicalName,
+        relatedNames: hostPlantsMap[plantRecord.canonicalName] || [],
+        insectObjectsByJapaneseName,
+        aliasToCanonical,
+      }),
+      ...substrateInsectsForPlant(plantRecord.canonicalName),
+    ].map(insect => [insect.id, insect])).values()];
     const plantImageFiles = getPlantImageFiles(
       plantRecord.canonicalName,
       plantRecord.detail,
@@ -438,6 +443,7 @@ async function generateEnglishMetaPages() {
     allPlantImages,
     insectObjectsByJapaneseName,
     insectEntriesById,
+    substrateInsectsForPlant: makeNamedSubstrateMetaInsectIndex(Object.values(insectsByType).flat(), normalizePlantNameLite),
     legacyRedirects,
   });
 

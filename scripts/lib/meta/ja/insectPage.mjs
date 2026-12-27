@@ -5,6 +5,7 @@ import {
 } from '../../../../src/utils/insectScientificName.js';
 import { buildPlantPath, INSECT_SECTION_CONFIGS } from '../../../../src/utils/siteTaxonomy.js';
 import { collectionMetaLinksForInsect, renderCollectionMetaSection } from '../../collectionMeta.mjs';
+import { sourceNonfeedingMetaViewForInsect, renderNamedSubstrateMetaSection } from '../../namedSubstrateMeta.mjs';
 import { isValidPlantName } from '../../dataLiteBuilders.mjs';
 import { hasFlowerVisitWithoutAdultStage } from '../../../../src/utils/flowerVisitPlants.js';
 import { getPlantInsectUsage, getPlantUsage, getSubstrateLabels } from '../../plantUsage.mjs';
@@ -205,7 +206,9 @@ export function generateInsectHTML(
 
   const plantUsage = getPlantUsage(insect);
   const unknownFlowerStage = hasFlowerVisitWithoutAdultStage(insect.hostPlantsDetailed);
-  const substrateLabels = getSubstrateLabels(insect);
+  const nonfeeding = sourceNonfeedingMetaViewForInsect(insect, (plantName) =>
+    resolvePlantMetaTarget?.(plantName) === plantName ? buildPlantPath(plantName, 'ja') : null);
+  const substrateLabels = getSubstrateLabels(nonfeeding.remaining);
   const hostPlantsArray = parseHostPlantNames(plantUsage.hostPlants.join('; '));
   const flowerPlantsArray = plantUsage.flowerPlants.map(normalizePlantName).filter(isValidPlantName);
   const collectionEntries = collectionMetaLinksForInsect(insect, plantDetailIndex, 'ja', (record) => {
@@ -382,7 +385,7 @@ ${renderSiteHeader({ linkHref: explorerSearchPath, linkLabel: '図鑑で検索 �
       ${substrateLabels.length ? `<section>
         <h3>その他の利用資源</h3>
         <ul>${substrateLabels.map(label => `<li>${escapeHtml(label)}</li>`).join('')}</ul>
-      </section>` : ''}
+      </section>` : ''}${renderNamedSubstrateMetaSection(nonfeeding.items, 'ja')}
       ${renderCoOccurringInsects(insect, type, hostPlantsArray, hostPlantsMap)}
 
       ${renderFaqSection(insectFaqItems)}

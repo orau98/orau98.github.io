@@ -1,5 +1,6 @@
 import { getPlantRecordRole, isFlowerVisitRecord } from '../../src/utils/flowerVisitPlants.js';
 export { isFlowerVisitRecord };
+import { isNamedSubstrateEvidence } from '../../src/utils/sourceNonfeedingEvidence.js';
 import { NON_PLANT_RESOURCE_NAMES, isNonPlantResourceName, isPlantHostRecord } from '../../src/utils/hostResource.js';
 import { extractFamilyFromPlantName, isUnambiguousPlantAlias, resolveHostPlantHomonym, unambiguousPlantAliases } from '../../src/utils/plantNameUtils.js';
 
@@ -189,6 +190,7 @@ export function collectPlantPageNames(hostPlantsMap = {}, plantDetails = {}, add
     // isIndexablePlantProfile, so short profiles keep a stable noindex URL.
     // 採集だけの植物も、従来の植物URLを失わない。
     .filter(([, detail]) => detail?.floraOccurrences?.length || detail?.collectionInsects?.length
+      || detail?.substrateInsects?.length
       || detail?.ambiguousAliases?.length
       || [detail?.profile, ...(detail?.additionalProfiles || [])]
       .some((profile) => cleanString(profile?.distinguishingFeatures) || profile?.identification?.text))
@@ -616,7 +618,13 @@ function indexInsectPlants(allInsects, { ensureDetail, aliasToCanonical, ylistPl
   const hosts = createPlantInsectIndex();
   const deadLeaves = createPlantInsectIndex();
   const collections = createPlantInsectIndex();
+  const substrates = createPlantInsectIndex();
   const collectionTypes = new Map();
+  const ownerNameCounts = new Map();
+  for (const insect of allInsects) {
+    const name = cleanString(insect?.name || insect?.japaneseName);
+    if (name) ownerNameCounts.set(name, (ownerNameCounts.get(name) || 0) + 1);
+  }
 
   allInsects.forEach((insect) => {
     const insectName = cleanString(insect?.name || insect?.japaneseName);
@@ -628,7 +636,12 @@ function indexInsectPlants(allInsects, { ensureDetail, aliasToCanonical, ylistPl
     detailedPlants.forEach((hostPlant) => {
       const rawName = cleanString(hostPlant?.name);
       const role = getPlantRecordRole(hostPlant);
-      if (role === 'other') return;
+      const namedSubstrate = isNamedSubstrateEvidence(hostPlant);
+      if (namedSubstrate && (insect.id !== 'species-0910'
+        || ownerNameCounts.get(insectName) !== 1 || role !== 'other')) {
+        throw new Error('Named substrate evidence requires its exact unique nonfeeding owner');
+      }
+      if (role === 'other' && !namedSubstrate) return;
       if (!rawName || isSuspiciousPlantName(rawName)) return;
       const { normalized, canonical, preserveLocalTaxonomy } = resolvePlantCanonical(
         rawName,
@@ -655,6 +668,7 @@ function indexInsectPlants(allInsects, { ensureDetail, aliasToCanonical, ylistPl
       if (!preserveLocalTaxonomy && rawName !== canonical && !aliasToCanonical[rawName]) {
         aliasToCanonical[rawName] = canonical;
       }
+      if (namedSubstrate) substrates.add(canonical, insectName);
       if (role === 'deadLeaf') deadLeaves.add(canonical, insectName);
       if (role === 'collection') {
         collections.add(canonical, insectName);
@@ -669,6 +683,7 @@ function indexInsectPlants(allInsects, { ensureDetail, aliasToCanonical, ylistPl
     hostPlantsMap: hosts.toObject(),
     deadLeafPlants: deadLeaves.toObject(),
     collectedInsects: collections.toObject(),
+    substrateInsects: substrates.toObject(),
     collectionTypes,
   };
 }
@@ -785,7 +800,7 @@ function applyYListTaxonomy({ plantDetailsRaw, aliasToCanonical, ylistPlants }) 
   });
 }
 
-function serializePlantDetails(plantDetailsRaw, collectedInsects, collectionTypes) {
+function serializePlantDetails(plantDetailsRaw, collectedInsects, collectionTypes, substrateInsects) {
   // 少数の採集記録を既存の植物詳細に付随させ、別ファイル取得や既存逆引きの
   // 誤用を避ける。種別の証拠本文は既存の昆虫詳細レコードに残す。
   const plantDetails = {};
@@ -814,6 +829,7 @@ function serializePlantDetails(plantDetailsRaw, collectedInsects, collectionType
       profile: primaryProfile,
       ...(detail.floraOccurrences ? { floraOccurrences: detail.floraOccurrences } : {}),
       ...(collectedInsects[name]?.length ? { collectionInsects: collectedInsects[name] } : {}),
+      ...(substrateInsects[name]?.length ? { substrateInsects: substrateInsects[name] } : {}),
       ...([...(collectionTypes.get(name) || [])].some(type => type !== '採集植物')
         ? { collectionObservationTypes: [...collectionTypes.get(name)].sort() } : {}),
       ...(additionalProfiles.length > 0 ? { additionalProfiles } : {}),
@@ -834,7 +850,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
   };
 
   // 後続の処理は前段で追加した別名と分類の保持フラグを参照するため、順序を保つ。
-  const { hostPlantsMap, deadLeafPlants, collectedInsects, collectionTypes } = indexInsectPlants(allInsects, context);
+  const { hostPlantsMap, deadLeafPlants, collectedInsects, collectionTypes, substrateInsects } = indexInsectPlants(allInsects, context);
   attachPlantProfiles(plantProfiles, context);
   attachFloraOccurrences(floraOccurrences, context);
   // The old published シマダケ page existed solely because two raw チゴザサ
@@ -858,7 +874,7 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
     resolvedYList,
     hostPlantsMap,
     deadLeafPlants,
-    plantDetails: serializePlantDetails(context.plantDetailsRaw, collectedInsects, collectionTypes),
+    plantDetails: serializePlantDetails(context.plantDetailsRaw, collectedInsects, collectionTypes, substrateInsects),
     aliasToCanonical: context.aliasToCanonical,
   };
 }

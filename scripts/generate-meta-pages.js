@@ -9,6 +9,7 @@ import { buildImageIndex } from './build-image-index.mjs';
 import { getPreviousInsectRouteNames, getReservedInsectRouteOwner } from '../src/utils/insectScientificName.js';
 import { getPreviousInsectSection, INSECT_SECTION_CONFIGS, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import { collectionMetaPlantKeys, makeStaticCollectionInsectIndex } from './lib/collectionMeta.mjs';
+import { makeNamedSubstrateMetaInsectIndex } from './lib/namedSubstrateMeta.mjs';
 import { collectPlantPageNames, isValidPlantName } from './lib/dataLiteBuilders.mjs';
 import { queueStructural7Redirects } from './lib/structural7Redirects.mjs';
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
@@ -226,6 +227,7 @@ function writePlantPages({
   legacyRedirects,
 }) {
   const collectionInsectsForDetail = makeStaticCollectionInsectIndex(insects);
+  const substrateInsectsForPlant = makeNamedSubstrateMetaInsectIndex(insects, plantPageKey);
   const plantRelatedInsectsMap = new Map();
   plantPageNames.forEach((plantName) => {
     if (!isValidPlantName(plantName)) {
@@ -238,6 +240,7 @@ function writePlantPages({
       ...collectionMetaPlantKeys(plantName, detail, plantPageKey, getReviewedPlantNames(plantName))
         .flatMap((key) => hostPlantsMap.get(key) || []),
       ...collectionInsectsForDetail(detail),
+      ...substrateInsectsForPlant(plantName),
     ]);
     plantRelatedInsectsMap.set(plantName, relatedInsects);
     const safePlantName = toSafePlantFileName(plantName);

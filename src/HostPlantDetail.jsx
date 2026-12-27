@@ -56,6 +56,9 @@ import { normalizePlantProfileText } from './utils/plantProfileText';
 import { fetchDataLiteJson, getCachedPlantProfile, loadPlantProfile } from './services/dataLiteAssets';
 import { loadPlantClassification } from './services/plantClassificationLoader';
 import SourceCitation from './components/ui/SourceCitation';
+import { getLifeStageLabel } from './utils/hostPlantUsage.js';
+import { getPlantPartLabel } from './utils/plantPartLabels.js';
+import { isNamedSubstrateEvidence } from './utils/sourceNonfeedingEvidence.js';
 import {
   INDEX_FOLLOW_ROBOTS,
   NOINDEX_FOLLOW_ROBOTS,
@@ -395,6 +398,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
       flowerVisitPlants,
       deadLeafPlants,
       collectionInsects: resolvedPlantDetail?.collectionInsects,
+      substrateInsects: resolvedPlantDetail?.substrateInsects,
       normalizedTargets,
     }),
     [allInsects, hostPlants, flowerVisitPlants, deadLeafPlants, normalizedTargets, resolvedPlantDetail],
@@ -411,6 +415,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   const flowerVisitInsects = classifiedInsects.filter(i => i.hasFlowerVisit);
   const deadLeafInsects = classifiedInsects.filter(i => i.hasDeadLeaves);
   const collectionInsects = classifiedInsects.filter(i => i.hasCollection);
+  const substrateInsects = classifiedInsects.filter(i => i.hasNamedSubstrate);
   const collectionText = getCollectionPresentation(locale, [
     ...collectionInsects.flatMap(insect => insect.collectionObservationTypes),
     ...(resolvedPlantDetail?.collectionObservationTypes || []),
@@ -487,10 +492,10 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
         isTaxonPage ||
         (Array.isArray(hostPlantInsects) && hostPlantInsects.length > 0) ||
         (Array.isArray(flowerVisitInsects) && flowerVisitInsects.length > 0) || deadLeafInsects.length > 0
-        || collectionInsects.length > 0;
+        || collectionInsects.length > 0 || substrateInsects.length > 0;
       setRobotsMetaContent(shouldIndex ? INDEX_FOLLOW_ROBOTS : NOINDEX_FOLLOW_ROBOTS);
     } catch {}
-  }, [insectPartitionsReady, isTaxonPage, hostPlantInsects, flowerVisitInsects, deadLeafInsects, collectionInsects.length, canonicalHref, generatedSeoRoute]);
+  }, [insectPartitionsReady, isTaxonPage, hostPlantInsects, flowerVisitInsects, deadLeafInsects, collectionInsects.length, substrateInsects.length, canonicalHref, generatedSeoRoute]);
 
   // Load classification: prefer lite JSON, fallback to CSV
   useEffect(() => {
@@ -559,6 +564,7 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
     { role: 'host', id: 'host-insects', label: isEnglish ? 'Host' : '食草・寄主', count: hostPlantInsects.length, groups: hostInsectGroups },
     { role: 'flower', id: 'flower-insects', label: isEnglish ? 'Flower visitors' : '訪花', count: flowerVisitInsects.length, groups: flowerInsectGroups },
     { role: 'collection', id: 'collection-insects', label: collectionText.summaryLabel || (isEnglish ? 'Collected' : '採集'), count: collectionInsects.length },
+    { role: 'namedSubstrate', id: 'substrate-insects', label: isEnglish ? 'Substrate records' : '基質記録', count: substrateInsects.length },
     { role: 'deadLeaf', id: 'dead-leaf-insects', label: isEnglish ? 'Dead leaves' : '枯れ葉の利用', count: deadLeafInsects.length },
   ].filter(item => item.count > 0);
   const showSummary = hasPlantPhotos && !isTaxonPage && insectPartitionsReady && relations.length > 0;
@@ -812,6 +818,35 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
                 </ul>
               </section>
             )}
+            {substrateInsects.length > 0 && (
+              <section id="substrate-insects" aria-labelledby="substrate-insects-heading" className="scroll-mt-24">
+                <h2 id="substrate-insects-heading" className="mb-2 text-lg font-semibold text-slate-800 dark:text-slate-200">
+                  {isEnglish ? 'Insects recorded on this substrate' : 'この植物を基質とする記録がある昆虫'}{' '}
+                  <span className="text-base font-medium" data-plant-count="substrate">({substrateInsects.length}{isEnglish ? ' species' : '種'})</span>
+                </h2>
+                <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">
+                  {isEnglish ? 'Feeding has not been confirmed; these records do not establish host use.' : '摂食は未確認であり、食草・寄主としての利用を示す記録ではありません。'}
+                </p>
+                <ul className="space-y-3">
+                  {substrateInsects.map(insect => (
+                    <li key={insect.id || insect.name} className="space-y-1">
+                      <InsectNameChip insect={insect} locale={locale} />
+                      {(insect.substrateRecords || []).filter(isNamedSubstrateEvidence).map(record => {
+                        const stage = getLifeStageLabel(record.lifeStage, isEnglish);
+                        const part = isEnglish && record.plantPart === '樹皮下' ? 'Under bark' : getPlantPartLabel(record.plantPart, isEnglish);
+                        return (
+                          <div key={record.recordId} className="space-y-1 text-sm text-ink-muted">
+                            {[stage, part].filter(Boolean).length > 0 && <p>{[stage, part].filter(Boolean).join(isEnglish ? ' / ' : '・')}</p>}
+                            {record.notes && <p className="whitespace-pre-wrap break-words">{record.notes}</p>}
+                            <SourceCitation sources={record.reference} isEnglish={isEnglish} collapsible />
+                          </div>
+                        );
+                      })}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {deadLeafInsects.length > 0 && (
               <section id="dead-leaf-insects" className="scroll-mt-24">
                 <h2 className="mb-2 text-lg font-semibold text-amber-800 dark:text-amber-200">
@@ -889,6 +924,11 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           {deadLeafInsects.length > 0 && (
             <a href="#dead-leaf-insects" className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-amber-800 dark:border-amber-800 dark:bg-amber-900/30 dark:text-amber-200">
               {isEnglish ? `Dead leaves ${deadLeafInsects.length}` : `枯れ葉 ${deadLeafInsects.length}種`}
+            </a>
+          )}
+          {substrateInsects.length > 0 && (
+            <a href="#substrate-insects" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+              {isEnglish ? `Substrate records ${substrateInsects.length}` : `基質記録 ${substrateInsects.length}種`}
             </a>
           )}
           {collectionInsects.length > 0 && (
