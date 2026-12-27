@@ -1,3 +1,4 @@
+import { projectJournalPriorRaw, projectJournalPriorRows } from './journalSourceHistory.mjs';
 // scripts/lib/i4History.mjs (template; substitute sealed fixture byte SHA only at actual future re-pin).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -36,6 +37,7 @@ export function readI4Audit(root=ROOT){
 // Unknown older snapshots may pass through composition in non-strict mode only. No partial successor projection.
 export function projectI4PriorRaw(input,table,{root=ROOT,strict=false}={}){
  if(table!=='insects')return input;
+ input = projectJournalPriorRaw(input,table, { root });
  const f=readI4Audit(root).insects,h=sha(input);
  if(h===f.before_sha256)return input;
  if(h!==f.after_sha256){if(strict)throw Error('Unexpected I4 exact raw successor');return input;}
@@ -49,6 +51,7 @@ export function projectI4PriorRaw(input,table,{root=ROOT,strict=false}={}){
 }
 export function projectI4PriorRows(input,table,{root=ROOT,strict=false}={}){
  if(table!=='insects')return input;
+ input = projectJournalPriorRows(input,table, { root });
  const f=readI4Audit(root).insects,h=rowDigest(input);
  if(input.length===f.before_count&&h===f.before_rows_sha256)return input;
  if(input.length!==f.after_count||h!==f.after_rows_sha256){if(strict)throw Error('Unexpected I4 exact row successor');return input;}

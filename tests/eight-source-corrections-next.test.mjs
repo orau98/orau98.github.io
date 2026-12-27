@@ -1,3 +1,4 @@
+import { projectJournalPriorFile } from '../scripts/lib/journalSourceHistory.mjs';
 import {projectI4PriorRaw} from '../scripts/lib/i4History.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -18,7 +19,7 @@ import {mergePlantEntries} from '../src/utils/plantListMerge.js';
 import {getCollectionPlantList,getCollectionInsectList} from '../src/utils/plantCollectionPresentation.js';
 import {collectionMetaRecordsForPlant} from '../scripts/lib/collectionMeta.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
-const read=x=>fs.readFileSync(new URL('../'+x,import.meta.url));
+const read=x=>projectJournalPriorFile(x,fs.readFileSync(new URL('../'+x,import.meta.url)));
 const parse=x=>Papa.parse(x.toString('utf8'),{header:true,skipEmptyLines:true}).data;
 const f=readH8Audit(),h=f.tables.hostplants,raw=read('normalized_data/hostplants.csv'),rows=parse(raw);
 test('H8 exact eight source postimages and predecessor, no other raw change',()=>{

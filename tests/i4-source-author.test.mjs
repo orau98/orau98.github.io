@@ -1,3 +1,4 @@
+import { projectJournalPriorFile } from '../scripts/lib/journalSourceHistory.mjs';
 // tests/i4-source-author.test.mjs (template after actual re-pin archive installed)
 import fs from 'node:fs';
 import test from 'node:test';
@@ -14,7 +15,7 @@ import {getExactHistoricalInsectSearchOwner,getHistoricalInsectSearchTerms} from
 import {filterBySearchQuery,parseSearchQuery} from '../src/utils/searchQuery.js';
 import {slugifyScientificLabel} from '../src/utils/englishNaming.js';
 import {createUniqueSlug} from '../scripts/lib/meta/en/siteFiles.mjs';
-const f=readI4Audit(),read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
+const f=readI4Audit(),read=p=>projectJournalPriorFile(p,fs.readFileSync(new URL('../'+p,import.meta.url)));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const parse=b=>{const p=Papa.parse(b.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const raw=read('normalized_data/insects.csv'),rows=parse(raw),priorRaw=projectI4PriorRaw(raw,'insects',{strict:true}),priorRows=parse(priorRaw);

@@ -3186,6 +3186,29 @@ export const additionalBibliography = [
     journal: "ZooKeys",
     pages: "209-268",
     pageLinks: {
+      "p. 223–224": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=15",
+      "pp. 223–224": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=15",
+      "p. 212–213": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=4",
+      "pp. 212–213": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=4",
+      "p. 213": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
+      "p. 213–215": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
+      "pp. 213–215": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
+      "p. 213–214": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
+      "pp. 213–214": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=5",
+      "p. 219–220": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=11",
+      "pp. 219–220": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=11",
+      "p. 228": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=20",
+      "p. 229": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=21",
+      "p. 229–230": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=21",
+      "pp. 229–230": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=21",
+      "p. 230": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=22",
+      "p. 239": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=31",
+      "p. 244–245": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=36",
+      "pp. 244–245": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=36",
+      "p. 246–247": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=38",
+      "pp. 246–247": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=38",
+      "p. 253–254": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=45",
+      "pp. 253–254": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=45",
       "p. 218": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=10",
       "pp. 221-222": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=13",
       "pp. 223-224": "https://zookeys.pensoft.net/article/124514/download/pdf/#page=15",
@@ -7581,6 +7604,1420 @@ export const additionalBibliography = [
       "p. 92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=6",
       "p. 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=5",
       "p. 89, 91–92": "https://www.jstage.jst.go.jp/article/lepid/63/2/63_KJ00008111870/_pdf/-char/en#page=3"
+    }
+  },
+  {
+    "key": "taga-2009-acherontia-mie",
+    "type": "article",
+    "title": "三重県におけるクロメンガタスズメの追加記録と食草における新知見",
+    "authors": [
+      "多賀敏正"
+    ],
+    "year": "2009",
+    "journal": "やどりが",
+    "issue": "220",
+    "pages": "61–63",
+    "doi": "10.18984/yadoriga.2009.220_61",
+    "url": "https://doi.org/10.18984/yadoriga.2009.220_61",
+    "pageLinks": {
+      "p. 62–63": "https://www.jstage.jst.go.jp/article/yadoriga/2009/220/2009_KJ00005989891/_pdf/-char/ja#page=2",
+      "pp. 62–63": "https://www.jstage.jst.go.jp/article/yadoriga/2009/220/2009_KJ00005989891/_pdf/-char/ja#page=2",
+      "p. 63": "https://www.jstage.jst.go.jp/article/yadoriga/2009/220/2009_KJ00005989891/_pdf/-char/ja#page=3"
+    }
+  },
+  {
+    "key": "yoshida-2021-ypthima-chugoku",
+    "type": "article",
+    "title": "広島県及び山口県におけるウラナミジャノメの生態",
+    "authors": [
+      "吉田公彦"
+    ],
+    "year": "2021",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "22",
+    "pages": "2–9",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=4",
+    "pageLinks": {
+      "p. 4–6": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=6",
+      "pp. 4–6": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=6",
+      "p. 6": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=8",
+      "p. 4": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=6",
+      "p. 5": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=7",
+      "p. 3–6": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=5",
+      "pp. 3–6": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=5"
+    }
+  },
+  {
+    "key": "kanazawa-et-al-2013-ypthima-yao",
+    "type": "article",
+    "title": "大阪府八尾市におけるウラナミジャノメ Ypthima multistriataの生息の現状と食草",
+    "authors": [
+      "金沢至",
+      "土井妙子",
+      "大島新一郎"
+    ],
+    "year": "2013",
+    "journal": "やどりが",
+    "issue": "238",
+    "pages": "8–15",
+    "doi": "10.18984/yadoriga.2013.238_8",
+    "url": "https://doi.org/10.18984/yadoriga.2013.238_8",
+    "pageLinks": {
+      "p. 11": "https://www.jstage.jst.go.jp/article/yadoriga/2013/238/2013_KJ00008828718/_pdf/-char/ja#page=4"
+    }
+  },
+  {
+    "key": "suenaga-minami-2016-chujoi",
+    "type": "article",
+    "title": "チュウジョウヒゲナガハムシの追加記録と食草について",
+    "authors": [
+      "末長晴輝",
+      "南雅之"
+    ],
+    "year": "2016",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "22",
+    "pages": "37–38",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(22)-37-38.pdf",
+    "pageLinks": {
+      "p. 37–38": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(22)-37-38.pdf#page=1",
+      "pp. 37–38": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(22)-37-38.pdf#page=1"
+    }
+  },
+  {
+    "key": "hisamatsu-et-al-2016-rotala",
+    "type": "article",
+    "title": "カミナリハムシによるミズスギナの食害事例",
+    "authors": [
+      "久松定智",
+      "小林真吾",
+      "村上裕",
+      "末長晴輝"
+    ],
+    "year": "2016",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "24",
+    "pages": "56",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(24)-56-57.pdf",
+    "pageLinks": {
+      "p. 56": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(24)-56-57.pdf#page=1"
+    }
+  },
+  {
+    "key": "yamada-yoshitomi-2020-vivata",
+    "type": "article",
+    "title": "マスダクロホシタマムシの後食植物について",
+    "authors": [
+      "山田航",
+      "吉富博之"
+    ],
+    "year": "2020",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "37",
+    "pages": "58–60",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(37)_058-060.pdf",
+    "pageLinks": {
+      "p. 59–60": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(37)_058-060.pdf#page=2",
+      "pp. 59–60": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(37)_058-060.pdf#page=2"
+    }
+  },
+  {
+    "key": "shigetoh-2021-notosacantha-theaceae",
+    "type": "article",
+    "title": "アカヒラタカメノコハムシによるヤブツバキおよびヒサカキサザンカへの加害",
+    "authors": [
+      "重藤裕彬"
+    ],
+    "year": "2021",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "42",
+    "pages": "48–50",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(42)_048-050.pdf",
+    "pageLinks": {
+      "p. 48–49": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(42)_048-050.pdf#page=1",
+      "pp. 48–49": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(42)_048-050.pdf#page=1"
+    }
+  },
+  {
+    "key": "nakamura-chiyoda-2021-phygasia",
+    "type": "article",
+    "title": "チャバネツヤトビハムシによるシタキソウの摂食例",
+    "authors": [
+      "中村涼",
+      "千代田創真"
+    ],
+    "year": "2021",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "44",
+    "pages": "51",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(44)_051-052.pdf",
+    "pageLinks": {
+      "p. 51": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(44)_051-052.pdf#page=1"
+    }
+  },
+  {
+    "key": "ono-1973-cassida-nebulosa",
+    "type": "article",
+    "title": "カメノコハムシの異常食性",
+    "authors": [
+      "大野正男"
+    ],
+    "year": "1973",
+    "journal": "甲虫ニュース",
+    "issue": "15・16",
+    "pages": "6–7",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews015-016.pdf#page=6",
+    "pageLinks": {
+      "p. 6–7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews015-016.pdf#page=6",
+      "pp. 6–7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews015-016.pdf#page=6",
+      "p. 7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews015-016.pdf#page=7"
+    }
+  },
+  {
+    "key": "suzuki-et-al-2006-akebia",
+    "type": "article",
+    "title": "ナミカメノコハムシ（改称）の新寄主植物",
+    "authors": [
+      "鈴木邦雄",
+      "松村洋子",
+      "石橋美子"
+    ],
+    "year": "2006",
+    "journal": "甲虫ニュース",
+    "issue": "154",
+    "pages": "23–25",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=19",
+    "pageLinks": {
+      "p. 23–24": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=19",
+      "pp. 23–24": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=19"
+    }
+  },
+  {
+    "key": "kurosawa-1985-chrysolina",
+    "type": "article",
+    "title": "ハムシ2種の加害植物",
+    "authors": [
+      "黒沢良彦"
+    ],
+    "year": "1985",
+    "journal": "甲虫ニュース",
+    "issue": "69",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews069.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews069.pdf#page=5"
+    }
+  },
+  {
+    "key": "osanai-1986-lycopus",
+    "type": "article",
+    "title": "ハッカハムシの加害植物の追加",
+    "authors": [
+      "長内淳"
+    ],
+    "year": "1986",
+    "journal": "甲虫ニュース",
+    "issue": "72",
+    "pages": "7",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews072.pdf#page=7",
+    "pageLinks": {
+      "p. 7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews072.pdf#page=7"
+    }
+  },
+  {
+    "key": "hinakura-takahashi-1995-ohkurai",
+    "type": "article",
+    "title": "オオクラヒゲナガハムシの食草と新産地について",
+    "authors": [
+      "雛倉正人",
+      "高橋泰美"
+    ],
+    "year": "1995",
+    "journal": "甲虫ニュース",
+    "issue": "110",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews110.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews110.pdf#page=5"
+    }
+  },
+  {
+    "key": "kurosawa-1991-sangariola-lilium",
+    "type": "article",
+    "title": "オニユリを食べるカタクリハムシ",
+    "authors": [
+      "黒沢良彦"
+    ],
+    "year": "1991",
+    "journal": "甲虫ニュース",
+    "issue": "93",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews093.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews093.pdf#page=5"
+    }
+  },
+  {
+    "key": "ishikawa-2008-kasuga",
+    "type": "article",
+    "title": "トホシニセマルトビハムシの寄主植物について",
+    "authors": [
+      "石川均"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "163",
+    "pages": "7–8",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews163.pdf#page=7",
+    "pageLinks": {
+      "p. 7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews163.pdf#page=7"
+    }
+  },
+  {
+    "key": "ishikawa-2009-kasuga-addendum",
+    "type": "article",
+    "title": "「トホシニセマルトビハムシの寄主植物について」への補遺",
+    "authors": [
+      "石川均"
+    ],
+    "year": "2009",
+    "journal": "甲虫ニュース",
+    "issue": "165",
+    "pages": "13",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=13",
+    "pageLinks": {
+      "p. 13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=13"
+    }
+  },
+  {
+    "key": "isowa-2009-kasuga",
+    "type": "article",
+    "title": "トホシニセマルトビハムシ成虫の寄主選好性と摂食行動",
+    "authors": [
+      "磯輪亮太"
+    ],
+    "year": "2009",
+    "journal": "甲虫ニュース",
+    "issue": "166",
+    "pages": "5–6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews166.pdf#page=5",
+    "pageLinks": {
+      "p. 5–6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews166.pdf#page=5",
+      "pp. 5–6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews166.pdf#page=5"
+    }
+  },
+  {
+    "key": "takeda-2020-aulacophora",
+    "type": "article",
+    "title": "2年連続で秋にウリハムシ成虫が月下美人に集合・食害し越冬に成功した",
+    "authors": [
+      "竹田真木生"
+    ],
+    "year": "2020",
+    "journal": "きべりはむし",
+    "volume": "43",
+    "issue": "2",
+    "pages": "61",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol43_2/kiberihamushi_43_2_61.pdf",
+    "pageLinks": {
+      "p. 61": "https://www.konchukan.net/pdf/kiberihamushi/Vol43_2/kiberihamushi_43_2_61.pdf#page=1"
+    }
+  },
+  {
+    "key": "tateiwa-imai-2026-neptis",
+    "type": "article",
+    "title": "兵庫県三木市内で確認したホシミスジ幼虫の食餌状態からの帰巣行動",
+    "authors": [
+      "立岩幸雄",
+      "今井勝彦"
+    ],
+    "year": "2026",
+    "journal": "きべりはむし",
+    "volume": "49",
+    "issue": "1",
+    "pages": "38–39",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol49_1/kiberihamushi_49_1_38-39.pdf",
+    "pageLinks": {
+      "p. 38–39": "https://www.konchukan.net/pdf/kiberihamushi/Vol49_1/kiberihamushi_49_1_38-39.pdf#page=1",
+      "pp. 38–39": "https://www.konchukan.net/pdf/kiberihamushi/Vol49_1/kiberihamushi_49_1_38-39.pdf#page=1"
+    }
+  },
+  {
+    "key": "kurosawa-1979-gastrophysa",
+    "type": "article",
+    "title": "コガタルリハムシの食草",
+    "authors": [
+      "黒沢良彦"
+    ],
+    "year": "1979",
+    "journal": "甲虫ニュース",
+    "issue": "48",
+    "pages": "3",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews048.pdf#page=3",
+    "pageLinks": {
+      "p. 3": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews048.pdf#page=3"
+    }
+  },
+  {
+    "key": "suzuki-matsumura-2006-cassida-toyama",
+    "type": "article",
+    "title": "セモンジンガサハムシの富山県における寄主植物",
+    "authors": [
+      "鈴木邦雄",
+      "松村洋子"
+    ],
+    "year": "2006",
+    "journal": "甲虫ニュース",
+    "issue": "154",
+    "pages": "21",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=17",
+    "pageLinks": {
+      "p. 21": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=17"
+    }
+  },
+  {
+    "key": "furukawa-et-al-2020-zizeeria-oxalis",
+    "type": "article",
+    "title": "ヤマトシジミの食草の違いによる産卵と成長の比較",
+    "authors": [
+      "古川雄大",
+      "崎山翼",
+      "若宮千武",
+      "一甲絢子",
+      "松村翼"
+    ],
+    "year": "2020",
+    "journal": "化学と生物",
+    "volume": "58",
+    "issue": "11",
+    "pages": "640–643",
+    "doi": "10.1271/kagakutoseibutsu.58.640",
+    "url": "https://doi.org/10.1271/kagakutoseibutsu.58.640",
+    "pageLinks": {
+      "p. 640–641": "https://www.jstage.jst.go.jp/article/kagakutoseibutsu/58/11/58_581109/_pdf/-char/ja#page=1",
+      "pp. 640–641": "https://www.jstage.jst.go.jp/article/kagakutoseibutsu/58/11/58_581109/_pdf/-char/ja#page=1"
+    }
+  },
+  {
+    "key": "tamura-2008-acherontia-feeding",
+    "type": "article",
+    "title": "クロメンガタスズメの今年の状況",
+    "authors": [
+      "田村昭夫"
+    ],
+    "year": "2008",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "9",
+    "pages": "17",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_09.pdf#page=19",
+    "pageLinks": {
+      "p. 17": "https://lepi-jp.org/archives/chugoku-branch-journal_09.pdf#page=19"
+    }
+  },
+  {
+    "key": "yamamoto-2017-parantica-suo-oshima",
+    "type": "article",
+    "title": "周防大島（屋代島）におけるアサギマダラの生態観察",
+    "authors": [
+      "山本弘三"
+    ],
+    "year": "2017",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "18",
+    "pages": "2–9",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_18.pdf#page=4",
+    "pageLinks": {
+      "p. 3–4": "https://lepi-jp.org/archives/chugoku-branch-journal_18.pdf#page=5",
+      "pp. 3–4": "https://lepi-jp.org/archives/chugoku-branch-journal_18.pdf#page=5",
+      "p. 4": "https://lepi-jp.org/archives/chugoku-branch-journal_18.pdf#page=6",
+      "p. 7": "https://lepi-jp.org/archives/chugoku-branch-journal_18.pdf#page=9"
+    }
+  },
+  {
+    "key": "ezaki-1994-alnus-larvae",
+    "type": "article",
+    "title": "ヤマハンノキ生立木を加害していたカミキリムシ3種の幼虫",
+    "authors": [
+      "江崎功二郎"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "107",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews107.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews107.pdf#page=5"
+    }
+  },
+  {
+    "key": "iwata-1996-sciades-okinawa",
+    "type": "article",
+    "title": "沖縄本島におけるクロオビトゲムネカミキリの針葉樹からの羽化脱出記録",
+    "authors": [
+      "岩田隆太郎"
+    ],
+    "year": "1996",
+    "journal": "甲虫ニュース",
+    "issue": "115",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews115.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews115.pdf#page=12"
+    }
+  },
+  {
+    "key": "iwata-1997-mesosa-pictipes",
+    "type": "article",
+    "title": "オキナワゴマフカミキリの針葉樹からの羽化脱出記録",
+    "authors": [
+      "岩田隆太郎"
+    ],
+    "year": "1997",
+    "journal": "甲虫ニュース",
+    "issue": "119",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews119.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews119.pdf#page=12"
+    }
+  },
+  {
+    "key": "watanabe-2005-acalolepta-hedera",
+    "type": "article",
+    "title": "センノカミキリがセイヨウキヅタ（アイビー）を食害",
+    "authors": [
+      "渡辺泰明"
+    ],
+    "year": "2005",
+    "journal": "甲虫ニュース",
+    "issue": "149",
+    "pages": "24",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews149.pdf#page=24",
+    "pageLinks": {
+      "p. 24": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews149.pdf#page=24"
+    }
+  },
+  {
+    "key": "kashiwazaki-2003-villioni-larix",
+    "type": "article",
+    "title": "オオトラカミキリのカラマツ食害例",
+    "authors": [
+      "柏崎昭"
+    ],
+    "year": "2003",
+    "journal": "甲虫ニュース",
+    "issue": "143",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=12"
+    }
+  },
+  {
+    "key": "akiba-et-al-2019-muscosus",
+    "type": "article",
+    "title": "茨城県のアカマツ材より羽化したフタオビミドリトラカミキリ",
+    "authors": [
+      "秋庭満輝",
+      "槇原寛",
+      "高野勉"
+    ],
+    "year": "2019",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "35",
+    "pages": "74",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_074.pdf",
+    "pageLinks": {
+      "p. 74": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_074.pdf#page=1"
+    }
+  },
+  {
+    "key": "yamagami-ohmomo-1978-zelkova",
+    "type": "article",
+    "title": "ケヤキを食樹とするナガタマムシ属3種について",
+    "authors": [
+      "山上明",
+      "大桃定洋"
+    ],
+    "year": "1978",
+    "journal": "甲虫ニュース",
+    "issue": "40",
+    "pages": "10",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=10",
+    "pageLinks": {
+      "p. 10": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=10"
+    }
+  },
+  {
+    "key": "ito-1982-agrilus-carpinus",
+    "type": "article",
+    "title": "アオグロナガタマムシの食樹",
+    "authors": [
+      "伊藤武"
+    ],
+    "year": "1982",
+    "journal": "甲虫ニュース",
+    "issue": "60",
+    "pages": "7",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews060.pdf#page=7",
+    "pageLinks": {
+      "p. 7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews060.pdf#page=7"
+    }
+  },
+  {
+    "key": "ito-1984-buprestidae",
+    "type": "article",
+    "title": "タマムシ類3種の加害植物",
+    "authors": [
+      "伊藤武"
+    ],
+    "year": "1984",
+    "journal": "甲虫ニュース",
+    "issue": "65",
+    "pages": "7",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews065.pdf#page=7",
+    "pageLinks": {
+      "p. 7": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews065.pdf#page=7"
+    }
+  },
+  {
+    "key": "hattori-1986-vivata-juniperus",
+    "type": "article",
+    "title": "マスダクロホシタマムシの新加害植物",
+    "authors": [
+      "服部宇春"
+    ],
+    "year": "1986",
+    "journal": "甲虫ニュース",
+    "issue": "71",
+    "pages": "6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=6",
+    "pageLinks": {
+      "p. 6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=6"
+    }
+  },
+  {
+    "key": "kawashita-1994-tamamushia",
+    "type": "article",
+    "title": "ツマベニタマムシの寄主が判明",
+    "authors": [
+      "川下貴"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "106",
+    "pages": "8–9",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=8",
+    "pageLinks": {
+      "p. 8–9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=8",
+      "pp. 8–9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=8"
+    }
+  },
+  {
+    "key": "fukaishi-1994-philanthaxia",
+    "type": "article",
+    "title": "イリエヒメマルタマムシの新産地および寄主植物の記録",
+    "authors": [
+      "深石隆司"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "108",
+    "pages": "5–6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews108.pdf#page=5",
+    "pageLinks": {
+      "p. 5–6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews108.pdf#page=5",
+      "pp. 5–6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews108.pdf#page=5"
+    }
+  },
+  {
+    "key": "okamoto-hirowatari-2004-incurvariidae",
+    "type": "article",
+    "title": "Distributional records and biological notes on Japanese species of the family Incurvariidae (Lepidoptera)",
+    "authors": [
+      "Okamoto, H.",
+      "Hirowatari, T."
+    ],
+    "year": "2004",
+    "journal": "蝶と蛾",
+    "volume": "55",
+    "issue": "3",
+    "pages": "173–195",
+    "doi": "10.18984/lepid.55.3_173",
+    "url": "https://doi.org/10.18984/lepid.55.3_173",
+    "pageLinks": {
+      "p. 175": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=3",
+      "p. 175–178": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=3",
+      "pp. 175–178": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=3",
+      "p. 178–180": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=6",
+      "pp. 178–180": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=6",
+      "p. 180": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=8",
+      "p. 182": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=10",
+      "p. 183": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=11",
+      "p. 184": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=12",
+      "p. 186": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=14",
+      "p. 187–188": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=15",
+      "pp. 187–188": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=15",
+      "p. 190": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=18",
+      "p. 192": "https://www.jstage.jst.go.jp/article/lepid/55/3/55_KJ00006420265/_pdf/-char/ja#page=20"
+    }
+  },
+  {
+    "key": "ueda-2010-anarsia-bagdadia",
+    "type": "article",
+    "title": "Four new records of species of the genera Anarsia Zeller and Bagdadia Amsel (Lepidoptera, Gelechiidae) from Japan",
+    "authors": [
+      "Ueda, T."
+    ],
+    "year": "2010",
+    "journal": "蝶と蛾",
+    "volume": "61",
+    "issue": "4",
+    "pages": "272–281",
+    "doi": "10.18984/lepid.61.4_272",
+    "url": "https://doi.org/10.18984/lepid.61.4_272",
+    "pageLinks": {
+      "p. 279": "https://www.jstage.jst.go.jp/article/lepid/61/4/61_KJ00007063259/_pdf/-char/ja#page=8"
+    }
+  },
+  {
+    "key": "makihara-2005-kurima-pongamia",
+    "type": "article",
+    "title": "宮古群島来間島、クロヨナ枯枝より羽化してきた穿孔性甲虫類",
+    "authors": [
+      "槇原寛"
+    ],
+    "year": "2005",
+    "journal": "甲虫ニュース",
+    "issue": "152",
+    "pages": "1–4",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf",
+    "pageLinks": {
+      "p. 1–2": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=1",
+      "pp. 1–2": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=1",
+      "p. 2": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=2",
+      "p. 3": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=3"
+    }
+  },
+  {
+    "key": "makihara-2006-yuidake-cerambycidae",
+    "type": "article",
+    "title": "奄美大島油井岳林道周辺の材より羽化したカミキリムシ",
+    "authors": [
+      "槇原寛"
+    ],
+    "year": "2006",
+    "journal": "甲虫ニュース",
+    "issue": "154",
+    "pages": "9–14",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=9",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=10",
+      "p. 12–13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=10",
+      "pp. 12–13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=10",
+      "p. 13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=11"
+    }
+  },
+  {
+    "key": "kimura-1968-leptepania",
+    "type": "article",
+    "title": "ヤマトチビコバネカミキリの分布と加害植物",
+    "authors": [
+      "木村欣二"
+    ],
+    "year": "1968",
+    "journal": "甲虫ニュース",
+    "issue": "3",
+    "pages": "3",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews003.pdf#page=3",
+    "pageLinks": {
+      "p. 3": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews003.pdf#page=3"
+    }
+  },
+  {
+    "key": "kimura-1969-ceresium-longicorne",
+    "type": "article",
+    "title": "ヒゲナガヒメカミキリの食樹",
+    "authors": [
+      "木村欣二"
+    ],
+    "year": "1969",
+    "journal": "甲虫ニュース",
+    "issue": "6",
+    "pages": "4",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=4",
+    "pageLinks": {
+      "p. 4": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=4"
+    }
+  },
+  {
+    "key": "takakuwa-1971-yahiko-binodosus",
+    "type": "article",
+    "title": "新潟県弥彦山のコブヤハズカミキリ",
+    "authors": [
+      "高桑正敏"
+    ],
+    "year": "1971",
+    "journal": "甲虫ニュース",
+    "issue": "14",
+    "pages": "6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews014.pdf#page=6",
+    "pageLinks": {
+      "p. 6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews014.pdf#page=6"
+    }
+  },
+  {
+    "key": "takakuwa-1971-acalolepta-feeding",
+    "type": "article",
+    "title": "ビロウドカミキリの1後食例",
+    "authors": [
+      "高桑正敏"
+    ],
+    "year": "1971",
+    "journal": "甲虫ニュース",
+    "issue": "14",
+    "pages": "6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews014.pdf#page=6",
+    "pageLinks": {
+      "p. 6": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews014.pdf#page=6"
+    }
+  },
+  {
+    "key": "kurosawa-1975-glenea-viburnum",
+    "type": "article",
+    "title": "シラホシカミキリの加害植物",
+    "authors": [
+      "黒沢良彦"
+    ],
+    "year": "1975",
+    "journal": "甲虫ニュース",
+    "issue": "31・32",
+    "pages": "14",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=14",
+    "pageLinks": {
+      "p. 14": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=14"
+    }
+  },
+  {
+    "key": "takeda-1993-ceresium-fuscum",
+    "type": "article",
+    "title": "リュウキュウヒメカミキリの幼生期に関する知見",
+    "authors": [
+      "武田雅志"
+    ],
+    "year": "1993",
+    "journal": "甲虫ニュース",
+    "issue": "103",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews103.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews103.pdf#page=5"
+    }
+  },
+  {
+    "key": "akiyama-1975-coraebus-symplocos",
+    "type": "article",
+    "title": "ミヤマナカボソタマムシの食樹",
+    "authors": [
+      "秋山黄洋"
+    ],
+    "year": "1975",
+    "journal": "甲虫ニュース",
+    "issue": "31・32",
+    "pages": "14",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=14",
+    "pageLinks": {
+      "p. 14": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=14"
+    }
+  },
+  {
+    "key": "takakuwa-kida-2006-leptura",
+    "type": "article",
+    "title": "ハンゴンソウから吸汁していたハナカミキリ類",
+    "authors": [
+      "高桑正敏",
+      "喜田和孝"
+    ],
+    "year": "2006",
+    "journal": "甲虫ニュース",
+    "issue": "154",
+    "pages": "26",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=22",
+    "pageLinks": {
+      "p. 26": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf#page=22"
+    }
+  },
+  {
+    "key": "takakuwa-1971-necydalis-kyushu",
+    "type": "article",
+    "title": "九州のサワフタギからもトガリバホソコバネカミキリが羽化",
+    "authors": [
+      "高桑正敏"
+    ],
+    "year": "1971",
+    "journal": "甲虫ニュース",
+    "issue": "14",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews014.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews014.pdf#page=5"
+    }
+  },
+  {
+    "key": "miyake-2021-acanthopsyche-rearing",
+    "type": "article",
+    "title": "ネグロミノガの飼育",
+    "authors": [
+      "三宅誠治"
+    ],
+    "year": "2021",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "22",
+    "pages": "23–25",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=25",
+    "pageLinks": {
+      "p. 23–24": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=25",
+      "pp. 23–24": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=25",
+      "p. 23–25": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=25",
+      "pp. 23–25": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf#page=25"
+    }
+  },
+  {
+    "key": "nakazono-hoshikawa-2003-melitaea",
+    "type": "article",
+    "title": "ウスイロヒョウモンモドキ保全のためのいくつかの視点",
+    "authors": [
+      "中薗洋行",
+      "星川和夫"
+    ],
+    "year": "2003",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "4",
+    "pages": "3",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_04.pdf#page=5",
+    "pageLinks": {
+      "p. 3": "https://lepi-jp.org/archives/chugoku-branch-journal_04.pdf#page=5"
+    }
+  },
+  {
+    "key": "hoshikawa-yoneyama-2006-celastrina",
+    "type": "article",
+    "title": "山陰のルリシジミ属の生活史における諸問題",
+    "authors": [
+      "星川和夫",
+      "米山沙希"
+    ],
+    "year": "2006",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "7",
+    "pages": "6–7",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=8",
+    "pageLinks": {
+      "p. 6": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=8",
+      "p. 7": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=9"
+    }
+  },
+  {
+    "key": "ito-2006-neptis-pryeri",
+    "type": "article",
+    "title": "中国地方のホシミスジの謎",
+    "authors": [
+      "伊藤寿"
+    ],
+    "year": "2006",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "7",
+    "pages": "4–6",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=6",
+    "pageLinks": {
+      "p. 5": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=7"
+    }
+  },
+  {
+    "key": "suzuki-et-al-2008-schenklingia",
+    "type": "article",
+    "title": "日本産ニセマルトビハムシ属（ハムシ科，トビハムシ亜科）の地理的分布と寄主植物",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之",
+      "今坂正一",
+      "多比良嘉晃",
+      "木附嘉理",
+      "磯輪亮太"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "161",
+    "pages": "22–29",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=22",
+    "pageLinks": {
+      "p. 24": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=24",
+      "p. 24–26": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=24",
+      "pp. 24–26": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=24",
+      "p. 26": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=26"
+    }
+  },
+  {
+    "key": "tamura-2006-acherontia-kurayoshi",
+    "type": "article",
+    "title": "2年続けて発生したクロメンガタスズメ",
+    "authors": [
+      "田村昭夫"
+    ],
+    "year": "2006",
+    "journal": "日本鱗翅学会中国支部会報",
+    "issue": "7",
+    "pages": "4",
+    "url": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=6",
+    "pageLinks": {
+      "p. 4": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf#page=6"
+    }
+  },
+  {
+    "key": "komiya-1970-saliaris",
+    "type": "article",
+    "title": "オキナワムツボシタマムシの沖縄本島における採集記録とその加害植物",
+    "authors": [
+      "小宮次郎"
+    ],
+    "year": "1970",
+    "journal": "甲虫ニュース",
+    "issue": "11",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews011.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews011.pdf#page=5"
+    }
+  },
+  {
+    "key": "kurosawa-1982-tsekooni",
+    "type": "article",
+    "title": "ヒメテントウノミハムシの加害植物",
+    "authors": [
+      "黒沢良彦"
+    ],
+    "year": "1982",
+    "journal": "甲虫ニュース",
+    "issue": "56",
+    "pages": "8",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews056.pdf#page=8",
+    "pageLinks": {
+      "p. 8": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews056.pdf#page=8"
+    }
+  },
+  {
+    "key": "oki-1990-picrasma",
+    "type": "article",
+    "title": "シラホシキクスイカミキリのニガキよりの羽化例",
+    "authors": [
+      "大木裕"
+    ],
+    "year": "1990",
+    "journal": "甲虫ニュース",
+    "issue": "91",
+    "pages": "9",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews091.pdf#page=9",
+    "pageLinks": {
+      "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews091.pdf#page=9"
+    }
+  },
+  {
+    "key": "kurosawa-1992-parena",
+    "type": "article",
+    "title": "チャドクガの幼虫を捕食するゴミムシ",
+    "authors": [
+      "黒沢良彦"
+    ],
+    "year": "1992",
+    "journal": "甲虫ニュース",
+    "issue": "100",
+    "pages": "23",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews100.pdf#page=23",
+    "pageLinks": {
+      "p. 23": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews100.pdf#page=23"
+    }
+  },
+  {
+    "key": "suzuki-minami-2008-ferns",
+    "type": "article",
+    "title": "シダ類を寄主とするハムシ類（概説）",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "161",
+    "pages": "29–33",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=29",
+    "pageLinks": {
+      "p. 30": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=30",
+      "p. 31": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews161.pdf#page=31"
+    }
+  },
+  {
+    "key": "shimizu-shimizu-2014-japonica",
+    "type": "article",
+    "title": "アカシジミの人工採卵法と母蝶の食樹に対する選好性",
+    "authors": [
+      "清水典子",
+      "清水萌花"
+    ],
+    "year": "2014",
+    "journal": "きべりはむし",
+    "volume": "37",
+    "issue": "1",
+    "pages": "1–2",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol37_1/kiberihamushi_37_1_1-2.pdf",
+    "pageLinks": {
+      "p. 1–2": "https://www.konchukan.net/pdf/kiberihamushi/Vol37_1/kiberihamushi_37_1_1-2.pdf#page=1",
+      "pp. 1–2": "https://www.konchukan.net/pdf/kiberihamushi/Vol37_1/kiberihamushi_37_1_1-2.pdf#page=1"
+    }
+  },
+  {
+    "key": "matsubara-2017-predators",
+    "type": "article",
+    "title": "アブラナ科植物を専食するハムシ類の農地における捕食者",
+    "authors": [
+      "松原慧"
+    ],
+    "year": "2017",
+    "journal": "きべりはむし",
+    "volume": "39",
+    "issue": "2",
+    "pages": "74–75",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol39_2/kiberihamushi_39_2_74-75.pdf",
+    "pageLinks": {
+      "p. 74–75": "https://www.konchukan.net/pdf/kiberihamushi/Vol39_2/kiberihamushi_39_2_74-75.pdf#page=1",
+      "pp. 74–75": "https://www.konchukan.net/pdf/kiberihamushi/Vol39_2/kiberihamushi_39_2_74-75.pdf#page=1",
+      "p. 74": "https://www.konchukan.net/pdf/kiberihamushi/Vol39_2/kiberihamushi_39_2_74-75.pdf#page=1"
+    }
+  },
+  {
+    "key": "miyashita-2021-donacia",
+    "type": "article",
+    "title": "姫路市内で得られたキンイロネクイハムシと寄主植物ミクリ類について",
+    "authors": [
+      "宮下直也"
+    ],
+    "year": "2021",
+    "journal": "きべりはむし",
+    "volume": "44",
+    "issue": "1",
+    "pages": "92–93",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_92-93.pdf",
+    "pageLinks": {
+      "p. 92–93": "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_92-93.pdf#page=1",
+      "pp. 92–93": "https://www.konchukan.net/pdf/kiberihamushi/Vol44_1/kiberihamushi_44_1_92-93.pdf#page=1"
+    }
+  },
+  {
+    "key": "shimazaki-shimazaki-2023-byasa",
+    "type": "article",
+    "title": "ジャコウアゲハの蛹を食害する蜂を観察",
+    "authors": [
+      "島﨑正美",
+      "島﨑能子"
+    ],
+    "year": "2023",
+    "journal": "きべりはむし",
+    "volume": "46",
+    "issue": "2",
+    "pages": "42–43",
+    "url": "https://www.konchukan.net/pdf/kiberihamushi/Vol46_2/kiberihamushi_46_2_42-43.pdf",
+    "pageLinks": {
+      "p. 42–43": "https://www.konchukan.net/pdf/kiberihamushi/Vol46_2/kiberihamushi_46_2_42-43.pdf#page=1",
+      "pp. 42–43": "https://www.konchukan.net/pdf/kiberihamushi/Vol46_2/kiberihamushi_46_2_42-43.pdf#page=1"
+    }
+  },
+  {
+    "key": "inada-fukutomi-2008-habroloma",
+    "type": "article",
+    "title": "アサヒナヒラタチビタマムシを採集",
+    "authors": [
+      "稲田悟司",
+      "福富宏和"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "162",
+    "pages": "35–36",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+    "pageLinks": {
+      "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+      "p. 35–36": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+      "pp. 35–36": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
+    }
+  },
+  {
+    "key": "komiya-1969-izu-oshima-chrysomelidae",
+    "type": "article",
+    "title": "伊豆大島のハムシ",
+    "authors": [
+      "小宮義璋"
+    ],
+    "year": "1969",
+    "journal": "甲虫ニュース",
+    "issue": "6",
+    "pages": "3",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=3",
+    "pageLinks": {
+      "p. 3": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews006.pdf#page=3"
+    }
+  },
+  {
+    "key": "oba-1978-sambus-sarushima",
+    "type": "article",
+    "title": "アヤムナビロタマムシ Sambus quadricolor E. SAUNDERS の新産地（北限）とその生息状況について",
+    "authors": [
+      "大場信義"
+    ],
+    "year": "1978",
+    "journal": "甲虫ニュース",
+    "issue": "40",
+    "pages": "4",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=4",
+    "pageLinks": {
+      "p. 4": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews040.pdf#page=4"
+    }
+  },
+  {
+    "key": "komiya-ohmomo-takakuwa-1986-donaciinae",
+    "type": "article",
+    "title": "ネクイハムシ類1985年の採集，観察記録",
+    "authors": [
+      "小宮義璋",
+      "大桃定洋",
+      "高桑正敏"
+    ],
+    "year": "1986",
+    "journal": "甲虫ニュース",
+    "issue": "71",
+    "pages": "5–6",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews071.pdf#page=5"
+    }
+  },
+  {
+    "key": "makihara-2003-mallotus-nectaries",
+    "type": "article",
+    "title": "アカメガシワの花外蜜腺に集まるタマムシ類",
+    "authors": [
+      "槇原寛"
+    ],
+    "year": "2003",
+    "journal": "甲虫ニュース",
+    "issue": "143",
+    "pages": "23–24",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=23",
+    "pageLinks": {
+      "p. 23": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews143.pdf#page=23"
+    }
+  },
+  {
+    "key": "kuroda-1994-muscosus-okayama",
+    "type": "article",
+    "title": "岡山県初記録のフタオビミドリトラカミキリ",
+    "authors": [
+      "黒田祐一"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "106",
+    "pages": "10",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=10",
+    "pageLinks": {
+      "p. 10": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=10"
+    }
+  },
+  {
+    "key": "esaki-makihara-1994-hahajima",
+    "type": "article",
+    "title": "小笠原諸島に新たに侵入したカミキリムシ2種",
+    "authors": [
+      "江崎功二郎",
+      "槇原寛"
+    ],
+    "year": "1994",
+    "journal": "甲虫ニュース",
+    "issue": "106",
+    "pages": "9–10",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=9",
+    "pageLinks": {
+      "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews106.pdf#page=9"
+    }
+  },
+  {
+    "key": "iwai-2009-chrysolina-arakawa",
+    "type": "article",
+    "title": "関東平野の荒川下流域でのオオルリハムシの記録",
+    "authors": [
+      "岩井大輔"
+    ],
+    "year": "2009",
+    "journal": "甲虫ニュース",
+    "issue": "165",
+    "pages": "9",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=9",
+    "pageLinks": {
+      "p. 9": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews165.pdf#page=9"
+    }
+  },
+  {
+    "key": "abe-1975-aomori-cerambycidae",
+    "type": "article",
+    "title": "青森県産天牛類の覚え書",
+    "authors": [
+      "阿部東"
+    ],
+    "year": "1975",
+    "journal": "甲虫ニュース",
+    "issue": "32",
+    "pages": "13–14",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=13",
+    "pageLinks": {
+      "p. 13": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews031-032.pdf#page=13"
+    }
+  },
+  {
+    "key": "genka-toki-adachi-2007-okutama",
+    "type": "article",
+    "title": "奥多摩のカミキリムシ5種の記録",
+    "authors": [
+      "源河正明",
+      "土岐和多瑠",
+      "足立康"
+    ],
+    "year": "2007",
+    "journal": "甲虫ニュース",
+    "issue": "160",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=5"
+    }
+  },
+  {
+    "key": "kimoto-2005-endelus-abukuma",
+    "type": "article",
+    "title": "阿武隈山地でアカガネエグリタマムシを採集",
+    "authors": [
+      "木元達之助"
+    ],
+    "year": "2005",
+    "journal": "甲虫ニュース",
+    "issue": "152",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews152.pdf#page=12"
+    }
+  },
+  {
+    "key": "yamazaki-2007-setagaya-buprestidae",
+    "type": "article",
+    "title": "東京都世田谷区におけるタマムシ類の追加記録",
+    "authors": [
+      "山崎裕志"
+    ],
+    "year": "2007",
+    "journal": "甲虫ニュース",
+    "issue": "160",
+    "pages": "12",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=12",
+    "pageLinks": {
+      "p. 12": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews160.pdf#page=12"
+    }
+  },
+  {
+    "key": "tsuyuki-oda-1977-eurypoda",
+    "type": "article",
+    "title": "三浦半島神武寺でベーツヒラタカミキリを再発見",
+    "authors": [
+      "露木繁雄",
+      "小田義広"
+    ],
+    "year": "1977",
+    "journal": "甲虫ニュース",
+    "issue": "37",
+    "pages": "5",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf#page=5",
+    "pageLinks": {
+      "p. 5": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews037.pdf#page=5"
+    }
+  },
+  {
+    "key": "watanabe-2008-okayama-chrysomelidae",
+    "type": "article",
+    "title": "岡山県から得られた興味深いハムシ2種の記録",
+    "authors": [
+      "渡辺昭彦"
+    ],
+    "year": "2008",
+    "journal": "甲虫ニュース",
+    "issue": "162",
+    "pages": "35",
+    "url": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35",
+    "pageLinks": {
+      "p. 35": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf#page=35"
+    }
+  },
+  {
+    "key": "kohama-sunagawa-2019-lema-minna",
+    "type": "article",
+    "title": "沖縄県多良間諸島の水納島における Lema trivittata Say の分布記録と寄主植物の記録",
+    "authors": [
+      "小浜継雄",
+      "砂川博秋"
+    ],
+    "year": "2019",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "35",
+    "pages": "71–73",
+    "url": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf",
+    "pageLinks": {
+      "p. 73": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_73-74.pdf#page=1",
+      "p. 71–72": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf#page=1",
+      "pp. 71–72": "https://coleoptera.sakura.ne.jp/publication/sayabane/sayabaneNS(35)_71-72.pdf#page=1"
+    }
+  },
+  {
+    "key": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+    "type": "article",
+    "title": "静岡県におけるキボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布",
+    "authors": [
+      "鈴木邦雄",
+      "多比良嘉晃",
+      "南雅之"
+    ],
+    "year": "2015",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "19",
+    "pages": "24–27",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf",
+    "pageLinks": {
+      "p. 26": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3",
+      "p. 26–27": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3",
+      "pp. 26–27": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabaneNS(19)-24-27.pdf#page=3"
+    }
+  },
+  {
+    "key": "suzuki-minami-2018-cryptocephalus-addendum",
+    "type": "article",
+    "title": "キボシツツハムシとムツキボシツツハムシ（ハムシ科，ツツハムシ亜科）の地理的分布と寄主植物（補遺）",
+    "authors": [
+      "鈴木邦雄",
+      "南雅之"
+    ],
+    "year": "2018",
+    "journal": "さやばね ニューシリーズ",
+    "issue": "32",
+    "pages": "14–15",
+    "url": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf",
+    "pageLinks": {
+      "p. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1",
+      "pp. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1"
     }
   },
 ];

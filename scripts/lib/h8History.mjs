@@ -1,3 +1,4 @@
+import { projectJournalPriorRaw, projectJournalPriorRows } from './journalSourceHistory.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -19,6 +20,7 @@ export function readH8Audit(root=defaultRoot){
 // Historical test projections only. Production always uses the exact corrected rows.
 export function projectH8PriorRaw(input,table,{root=defaultRoot,strict=false}={}){
  if(table!=='hostplants')return input;
+ input = projectJournalPriorRaw(input,table, { root });
  const f=readH8Audit(root).tables.hostplants,h=sha(input);
  if(h===f.before_sha256)return input;
  if(h!==f.after_sha256){if(strict)throw Error('Unexpected H8 exact raw successor');return input;}
@@ -32,6 +34,7 @@ export function projectH8PriorRaw(input,table,{root=defaultRoot,strict=false}={}
 }
 export function projectH8PriorRows(input,table,{root=defaultRoot,strict=false}={}){
  if(table!=='hostplants')return input;
+ input = projectJournalPriorRows(input,table, { root });
  const f=readH8Audit(root).tables.hostplants,h=rowDigest(input);
  if(input.length===f.before_count&&h===f.before_rows_sha256)return input;
  if(input.length!==f.after_count||h!==f.after_rows_sha256){if(strict)throw Error('Unexpected H8 exact row successor');return input;}

@@ -1,3 +1,4 @@
+import { projectJournalPriorRaw, projectJournalPriorRows, projectJournalPriorBib, projectJournalPriorBibEntry } from './journalSourceHistory.mjs';
 // Future N7+1 exact successor projection. Copy into scripts/lib/n8NextHistory.mjs
 // only when actual parent re-pinned and exact fixture sealed; update constant digest.
 import fs from 'node:fs';
@@ -42,6 +43,7 @@ function lastMatching(f,selector,hash,strict){
 }
 export function projectN8PriorRaw(input,table,{root=defaultRoot,strict=false,audit}={}){
  if(table!=='general_notes')return input;
+ input = projectJournalPriorRaw(input,table, { root });
  const f=getAudit(root,audit),h=sha(input);if(h===f.before.N)return input;
  const idx=lastMatching(f,s=>s.N.after_sha256,h,strict);if(idx<0)return input;
  let text=input.toString('utf8');
@@ -58,6 +60,7 @@ export function projectN8PriorRaw(input,table,{root=defaultRoot,strict=false,aud
 }
 export function projectN8PriorRows(input,table,{root=defaultRoot,strict=false,audit}={}){
  if(table!=='general_notes')return input;
+ input = projectJournalPriorRows(input,table, { root });
  const f=getAudit(root,audit),h=rowsSha(input);if(h===f.before.rowDigest&&input.length===f.before.count)return input;
  const idx=lastMatching(f,s=>s.N.after_rows_sha256,h,strict);if(idx<0)return input;
  let rows=input;
@@ -72,6 +75,7 @@ export function projectN8PriorRows(input,table,{root=defaultRoot,strict=false,au
 }
 export function projectN8PriorBib(file,input,{root=defaultRoot,strict=false,audit}={}){
  if(file!=='src/utils/bibliographySupplement.js')return input;
+ input = projectJournalPriorBib(file,input, { root });
  const f=getAudit(root,audit),h=sha(input);if(h===f.before.B)return input;
  const idx=lastMatching(f,s=>s.bibliography.after_sha256,h,strict);if(idx<0)return input;
  let text=input.toString('utf8');
@@ -88,6 +92,7 @@ export function projectN8PriorBib(file,input,{root=defaultRoot,strict=false,audi
  return Buffer.isBuffer(input)?Buffer.from(text):text;
 }
 export function projectN8PriorBibEntry(entry,{root=defaultRoot,strict=false,audit}={}){
+ entry = projectJournalPriorBibEntry(entry, { root });
  const f=getAudit(root,audit);let out=entry;
  for(const step of [...f.steps].reverse()){
   const p=step.bibliography.patches.find(p=>p.key===out?.key);if(!p)continue;

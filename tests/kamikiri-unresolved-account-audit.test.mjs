@@ -225,6 +225,23 @@ test('apply fails closed when an approved relation exists under a second record 
   assert.match(result.stderr, /approved semantic value is not unique/);
 });
 
+test('a separate Amami source never exempts a duplicate or an edited occurrence', (t) => {
+  const fixture = makeFixture();
+  t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
+  const target = path.join(fixture, 'normalized_data', 'hostplants.csv');
+  const source = fs.readFileSync(target, 'utf8');
+  const record = source.split('\r\n').find(s => s.startsWith('host-journal-amami-22172-02,'));
+  assert.ok(record && record.includes('タブノキ'));
+  fs.writeFileSync(target, source.replace(record, record + '改変'));
+  const edited = runApply(fixture, ['--check']);
+  assert.notEqual(edited.status, 0);
+  assert.match(edited.stderr, /journal evidence changed/);
+  fs.writeFileSync(target, source + record.replace('amami-', 'duplicate-') + '\r\n');
+  const duplicate = runApply(fixture, ['--check']);
+  assert.notEqual(duplicate.status, 0);
+  assert.match(duplicate.stderr, /approved semantic value is not unique/);
+});
+
 test('optional original-PDF verification rejects a hash mismatch', (t) => {
   const fixture = makeFixture();
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));

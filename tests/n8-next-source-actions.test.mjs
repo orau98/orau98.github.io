@@ -1,3 +1,4 @@
+import { projectJournalPriorFile } from '../scripts/lib/journalSourceHistory.mjs';
 import {projectI4PriorRaw} from '../scripts/lib/i4History.mjs';
 // Proposed tests/n8-next-source-actions.test.mjs; read-only design, not checkout edit.
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ import {readN8Audit,projectN8PriorRaw,projectN8PriorRows,projectN8PriorBib,proje
 import {getBibliographyEntry} from '../src/utils/bibliography.js';
 import {getSourceLink} from '../src/utils/sourceLinks.js';
 import {buildInsectDetailNotes,getInsectSeasonMonths,splitEcologyOccurrence} from '../src/utils/insectDetailNotes.js';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
+const read=p=>projectJournalPriorFile(p,fs.readFileSync(new URL('../'+p,import.meta.url)));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const parse=x=>{const p=Papa.parse(x.toString('utf8'),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const f=readN8Audit();const all=f.steps.flatMap(s=>s.N.rows);
