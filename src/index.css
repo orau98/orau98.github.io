@@ -386,6 +386,26 @@
   background: rgba(100, 116, 139, 0.7);
 }
 
+/* 言語・クイズ・テーマボタンの幅を引いた後で、ロゴと文字が収まる形を選ぶ。 */
+.site-brand {
+  container: site-brand / inline-size;
+}
+
+@container site-brand (max-width: 27rem) {
+  .site-brand > .site-brand-wide { display: none; }
+  .site-brand > .site-brand-compact { display: block; }
+}
+
+@container site-brand (max-width: 10.5rem) {
+  .site-brand > img { width: 2rem; height: 2rem; }
+  .site-brand-name { font-size: 1rem; }
+  .site-brand-tagline { letter-spacing: 0.08em; }
+}
+
+@container site-brand (max-width: 8.75rem) {
+  .site-brand > img { display: none; }
+}
+
 /* Instagram embeds: keep within sidebar width */
 .instagram-embed-container .instagram-media,
 .instagram-embed-container .instagram-media > div,
