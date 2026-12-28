@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
+import {projectPendingLatestRows} from '../scripts/lib/pendingEightHistory.mjs';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {projectPlantNamePriorRows} from '../scripts/lib/plantNameHistory.mjs';
 import {getSourceLink,getReferenceMeta,getCompactReferenceMeta,getReferenceMetaList} from '../src/utils/sourceLinks.js';
@@ -25,7 +26,7 @@ test('101 precise original-page references, exact row seal, mirror and individua
  const rows=read('../normalized_data/hostplants.csv');
  assert.deepEqual(rows,read('../public/hostplants.csv'));
  const map=new Map(rows.map(r=>[r.record_id,r]));assert.equal(map.size,rows.length);
- const prior = new Map(projectPlantNamePriorRows(rows).map(r => [r.record_id, r]));
+ const prior = new Map(projectPlantNamePriorRows(projectPendingLatestRows(rows,'hostplants',{strict:true})).map(r => [r.record_id, r]));
  const maples = new Map(['158','168','172','173'].map(id =>
    ['host-literature-20261201-'+id, id==='158'?'広義のオオモミジ':'広義のオニイタヤ']));
  for(const f of fixture){
