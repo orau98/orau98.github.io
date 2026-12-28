@@ -27,8 +27,11 @@ export async function checkProfileAdLoading(browser, origin) {
               if (!slot) return;
               // 配信済みの中身だけが、幅変更前の寸法で残る場合を再現。
               const creative = document.createElement('div');
+              creative.style.cssText = 'display:inline-block;position:relative;height:100px';
               creative.style.width = slot.clientWidth + 'px';
-              creative.style.height = '100px';
+              const frame = document.createElement('iframe');
+              frame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+              creative.appendChild(frame);
               slot.appendChild(creative);
               slot.setAttribute('data-adsbygoogle-status', 'done');
             }
@@ -56,26 +59,16 @@ export async function checkProfileAdLoading(browser, origin) {
     if (await adScripts.count() !== 1) throw new Error('広告スクリプトは文書につき1つ必要');
     console.log('[smoke-browser] ok スマホ 既存広告枠を表示位置に近づいてから読み込む');
 
-    // 320pxからスクロールバーを引いた幅と、横向きでボタンが増える境界も検査する。
-    for (const width of [390, 360, 320, 305, 640, 390]) {
+    // 広告が元の寸法を保持しても、配信元で差し替わっても、全体が枠内に収まること。
+    const original = await contentSlot.locator('ins iframe').elementHandle();
+    for (const width of [390, 360, 320, 305, 640, 390, 305]) {
       await tab.setViewportSize({ width, height: 844 });
-      const problem = await contentSlot.evaluate((card, width) => {
-        const page = document.documentElement;
-        const title = document.querySelector('header .site-brand-name');
-        if (!title?.clientWidth || title.scrollWidth > title.clientWidth + 1) return 'サイト名が欠ける';
-        const ad = card.querySelector('ins.adsbygoogle');
-        if (ad?.dataset.fullWidthResponsive !== 'false') return '画面全幅に拡張される広告設定';
-        if (page.scrollWidth > page.clientWidth || card.scrollWidth > card.clientWidth) return '広告枠がはみ出す';
-        const viewport = ad.parentElement;
-        if (width >= 390 && viewport.scrollWidth > viewport.clientWidth) return '不要な広告の横スクロール';
-        if (width === 305) {
-          if (!ad.firstElementChild || ad.firstElementChild.clientWidth <= viewport.clientWidth) return '旧幅の広告を再現できない';
-          if (!['auto', 'scroll'].includes(getComputedStyle(viewport).overflowX) ||
-            viewport.scrollWidth < ad.firstElementChild.clientWidth) return '広告の端を表示できない';
-        }
-        return '';
-      }, width);
-      if (problem) throw new Error(`${width}px: ${problem}`);
+      await checkAdFit(contentSlot, original, width);
+    }
+    // 画面幅を変えず、広告が小さくなってから元の幅に戻るケース。
+    for (const size of [220, 330]) {
+      await contentSlot.locator('ins > div').evaluate((host, px) => { host.style.width = px + 'px'; }, size);
+      await checkAdFit(contentSlot, original, 305);
     }
     console.log('[smoke-browser] ok 幅変更後のサイト名と配信済み広告');
   } finally {
@@ -86,4 +79,33 @@ export async function checkProfileAdLoading(browser, origin) {
       await context.close();
     }
   }
+}
+
+async function checkAdFit(card, original, width) {
+  const problem = await card.evaluate(async (node, iframe) => {
+    // リサイズ通知とその次の描画を待つ。
+    await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+    const page = document.documentElement;
+    const title = document.querySelector('header .site-brand-name');
+    if (!title?.clientWidth || title.scrollWidth > title.clientWidth + 1) return 'サイト名が欠ける';
+    const ad = node.querySelector('ins.adsbygoogle');
+    if (ad?.dataset.fullWidthResponsive !== 'false') return '画面全幅に拡張される広告設定';
+    if (!ad.contains(iframe)) return '幅変更で広告が作り直された';
+    if (page.scrollWidth > page.clientWidth) return 'ページがはみ出す';
+    const bounds = iframe.getBoundingClientRect();
+    for (let el = ad; el !== node.parentElement; el = el.parentElement) {
+      if (el.scrollWidth > el.clientWidth) return '枠内に横スクロールがある';
+      const box = el.getBoundingClientRect();
+      if (bounds.left < box.left - 1 || bounds.right > box.right + 1 ||
+          bounds.top < box.top - 1 || bounds.bottom > box.bottom + 1) return '広告の一部が枠外にある';
+    }
+    const available = node.clientWidth - 2 * parseFloat(getComputedStyle(node).paddingLeft);
+    const expected = Math.min(available, iframe.offsetWidth);
+    if (!expected || Math.abs(bounds.width - expected) > 4) {
+      return `広告の幅が合わない（期待値 ${expected}px、表示幅 ${bounds.width}px）`;
+    }
+    if (Math.abs(bounds.height - 100 * bounds.width / iframe.offsetWidth) > 1) return '広告の縦横比が変わった';
+    return '';
+  }, original);
+  if (problem) throw new Error(`${width}px: ${problem}`);
 }
