@@ -65,9 +65,11 @@ export async function checkProfileAdLoading(browser, origin) {
       await tab.setViewportSize({ width, height: 844 });
       await checkAdFit(contentSlot, original, width);
     }
-    // 画面幅を変えず、配信された要素だけが小さいサイズに変わるケース。
-    await contentSlot.locator('ins > div').evaluate((host) => { host.style.width = '220px'; });
-    await checkAdFit(contentSlot, original, 305);
+    // 画面幅を変えず、広告が小さくなってから元の幅に戻るケース。
+    for (const size of [220, 330]) {
+      await contentSlot.locator('ins > div').evaluate((host, px) => { host.style.width = px + 'px'; }, size);
+      await checkAdFit(contentSlot, original, 305);
+    }
     console.log('[smoke-browser] ok 幅変更後のサイト名と配信済み広告');
   } finally {
     // スクロールで並行して始まった画像の取得を待つ。例外は握りつぶさない。
@@ -99,7 +101,9 @@ async function checkAdFit(card, original, width) {
     }
     const available = node.clientWidth - 2 * parseFloat(getComputedStyle(node).paddingLeft);
     const expected = Math.min(available, iframe.offsetWidth);
-    if (!expected || Math.abs(bounds.width - expected) > 4) return '広告が必要以上に縮小または拡大された';
+    if (!expected || Math.abs(bounds.width - expected) > 4) {
+      return `広告の幅が合わない（期待値 ${expected}px、表示幅 ${bounds.width}px）`;
+    }
     if (Math.abs(bounds.height - 100 * bounds.width / iframe.offsetWidth) > 1) return '広告の縦横比が変わった';
     return '';
   }, original);

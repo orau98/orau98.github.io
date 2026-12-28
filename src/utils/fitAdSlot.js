@@ -25,13 +25,19 @@ export function fitAdSlot(slot) {
   };
   const resize = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(schedule);
   const observeSizes = () => {
+    contents?.disconnect();
+    contents?.observe(slot, { childList: true });
     resize?.disconnect();
     resize?.observe(frame);
-    for (const child of slot.children) resize?.observe(child);
-    schedule();
+    for (const child of slot.children) {
+      // 配信元が幅を明示的に変更したときは、レイアウト後のサイズ通知より先に反映する。
+      contents?.observe(child, { attributes: true, attributeFilter: ['style', 'width', 'class'] });
+      resize?.observe(child);
+    }
+    cancelAnimationFrame(pending);
+    fit();
   };
   const contents = typeof MutationObserver === 'undefined' ? null : new MutationObserver(observeSizes);
-  contents?.observe(slot, { childList: true });
   window.addEventListener('resize', schedule);
   observeSizes();
 
