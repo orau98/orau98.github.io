@@ -103,7 +103,7 @@ export default function PlantInsectSummary({ relations, total, targetNames, norm
                 ))}
               </ul>
             )}
-            <PlantInsectLink>{isEnglish ? 'View insect list' : '昆虫一覧へ'}</PlantInsectLink>
+            <PlantInsectLink target={single.role === 'namedSubstrate' ? single.id : 'related-insects'}>{isEnglish ? 'View insect list' : '昆虫一覧へ'}</PlantInsectLink>
           </>
         ) : (
           <ul className="divide-y divide-line">

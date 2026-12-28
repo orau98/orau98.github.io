@@ -14,6 +14,7 @@ import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { buildPlantCanonicalMaps, mergePlantEntries } from '../src/utils/plantListMerge.js';
 import { buildPlantPath, getPreviousInsectSection, INSECT_SECTION_CONFIGS } from '../src/utils/siteTaxonomy.js';
 import { collectionPlantDetailsOnly } from './lib/collectionMeta.mjs';
+import { makeNamedSubstrateMetaInsectIndex } from './lib/namedSubstrateMeta.mjs';
 import { cleanString, normalizePlantNameLite } from './lib/dataLiteBuilders.mjs';
 import {
   buildJapaneseReferenceLabel,
@@ -21,7 +22,10 @@ import {
   getPrimaryEnglishName,
   slugifyScientificLabel,
 } from './lib/englishNaming.mjs';
+import { queueToyamaiRedirects } from './lib/toyamaiRedirects.mjs';
 import { queueStructural7Redirects } from './lib/structural7Redirects.mjs';
+import { queueScolytinae2Redirects } from './lib/scolytinae2Redirects.mjs';
+import { queueMiccolamiaRedirects } from './lib/miccolamia22679Redirects.mjs';
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 import {
   BASE_ORIGIN,
@@ -292,6 +296,7 @@ function writePlantPages({
   allPlantImages,
   insectObjectsByJapaneseName,
   insectEntriesById,
+  substrateInsectsForPlant,
   legacyRedirects,
 }) {
   const plantEntries = [];
@@ -300,12 +305,15 @@ function writePlantPages({
   const sortedRecords = Array.from(plantRecords.values())
     .sort((a, b) => a.canonicalName.localeCompare(b.canonicalName, 'ja'));
   for (const plantRecord of sortedRecords) {
-    const relatedInsects = findRelatedInsects({
-      plantName: plantRecord.canonicalName,
-      relatedNames: hostPlantsMap[plantRecord.canonicalName] || [],
-      insectObjectsByJapaneseName,
-      aliasToCanonical,
-    });
+    const relatedInsects = [...new Map([
+      ...findRelatedInsects({
+        plantName: plantRecord.canonicalName,
+        relatedNames: hostPlantsMap[plantRecord.canonicalName] || [],
+        insectObjectsByJapaneseName,
+        aliasToCanonical,
+      }),
+      ...substrateInsectsForPlant(plantRecord.canonicalName),
+    ].map(insect => [insect.id, insect])).values()];
     const plantImageFiles = getPlantImageFiles(
       plantRecord.canonicalName,
       plantRecord.detail,
@@ -431,6 +439,9 @@ async function generateEnglishMetaPages() {
     legacyRedirects,
   });
   const structural7Noindex=queueStructural7Redirects({locale:'en',canonicalById:insectEntriesById,resolveTarget:i=>i.cleanHref,legacyRedirects,publicDir:PUBLIC_DIR});
+    for(const route of queueToyamaiRedirects({locale:'en',canonicalById:insectEntriesById,resolveTarget:i=>i.cleanHref,legacyRedirects,publicDir:PUBLIC_DIR}))structural7Noindex.add(route);
+  const sc2Aliases=queueScolytinae2Redirects({locale:'en',canonicalById:insectEntriesById,resolveTarget:i=>i.cleanHref,legacyRedirects,publicDir:PUBLIC_DIR});
+  const miccolamiaRoutes = queueMiccolamiaRedirects({locale:'en',canonicalById:insectEntriesById,resolveTarget:i=>i.cleanHref,legacyRedirects,publicDir:PUBLIC_DIR});
   const { plantEntries, plantRouteMap, legacyPlantNoindexPaths } = writePlantPages({
     plantRecords,
     hostPlantsMap,
@@ -438,6 +449,7 @@ async function generateEnglishMetaPages() {
     allPlantImages,
     insectObjectsByJapaneseName,
     insectEntriesById,
+    substrateInsectsForPlant: makeNamedSubstrateMetaInsectIndex(Object.values(insectsByType).flat(), normalizePlantNameLite),
     legacyRedirects,
   });
 
@@ -452,7 +464,7 @@ async function generateEnglishMetaPages() {
     lang: 'en',
     logPrefix: '[meta-en]',
     pageOptions: (routePath) => ({
-      noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || legacyInsectNoindexPaths.has(routePath) || (structural7Noindex.has(routePath)&&!routePath.endsWith('/index.html')),
+      noindex: routePath === misassignedMetaPath || legacyPlantNoindexPaths.has(routePath) || sc2Aliases.has(routePath) || legacyInsectNoindexPaths.has(routePath) || ((structural7Noindex.has(routePath)||miccolamiaRoutes.has(routePath))&&!routePath.endsWith('/index.html')),
       preserveQueryAndHash: structural7Noindex.has(routePath)&&routePath.endsWith('/index.html'),
     }),
   });

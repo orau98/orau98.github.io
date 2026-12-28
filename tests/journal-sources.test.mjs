@@ -1,3 +1,4 @@
+import {projectPendingEightFile} from '../scripts/lib/pendingEightHistory.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -9,6 +10,8 @@ import {
   journalPlan, journalSnapshot, readJournalAudit, projectJournalPriorRaw, projectJournalPriorRows,
   projectJournalPriorBib, projectJournalPriorBibEntry,
 } from '../scripts/lib/journalSourceHistory.mjs';
+import { projectJournalFieldRolePriorRaw } from '../scripts/lib/journalFieldRoleHistory.mjs';
+import { projectJournalSuccessorPriorRaw } from '../scripts/lib/journalSourceSuccessorHistory.mjs';
 import { buildInsectCitationEntries, buildPlantCitationEntries } from '../scripts/lib/meta/ja/citations.mjs';
 import { getBibliographyEntry } from '../src/utils/bibliography.js';
 import { getSourceLink, getReferenceMeta } from '../src/utils/sourceLinks.js';
@@ -20,7 +23,11 @@ import { getPlantSourceDetails, getPlantSourceObservations, getPlantSources } fr
 import { getFoodWebPlantRole } from '../src/utils/foodWebRelations.js';
 import { getHostPlantNoteCleanup, getPublicHostPlantEvidenceNotes } from '../src/utils/publicHostPlantNotes.js';
 
-const read = f => fs.readFileSync(new URL('../' + f, import.meta.url));
+const read = f => {
+  const bytes = projectPendingEightFile(f,fs.readFileSync(new URL('../' + f, import.meta.url)),f.endsWith('/insects.csv')?'baseline':'atlas-journal10-current-rebase');
+  const table = /^(?:normalized_data|public)\/(hostplants|general_notes)\.csv$/.exec(f);
+  return table ? projectJournalSuccessorPriorRaw(projectJournalFieldRolePriorRaw(bytes, table[1]), table[1]) : bytes;
+};
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const parse = bytes => {
   const result = Papa.parse(bytes.toString('utf8'), { header: true, skipEmptyLines: true });
@@ -79,7 +86,7 @@ test('verified journal changes replay from the exact predecessor and reject part
   const prior = projectJournalPriorBib(bib.file, current, { strict: true });
   assert.equal(sha(prior), bib.before_sha256);
   put(bib.file, prior);
-  for (const { file, before, after } of journalPlan(temp)) {
+  for (const { file, before, after } of journalPlan(temp, {target:'PR339'})) {
     assert.notEqual(sha(before), sha(after));
     const table = path.basename(file, '.csv');
     assert.equal(sha(after), sha(journalSnapshot(read(file), table, audit)));
@@ -95,19 +102,20 @@ test('verified journal changes replay from the exact predecessor and reject part
   assert.deepEqual(projectJournalPriorRaw(published, 'hostplants', { strict: true }), before);
   assert.deepEqual(projectJournalPriorRows(parse(published), 'hostplants', { strict: true }), parse(before));
   put(file, published);
-  assert.deepEqual(journalPlan(temp).find(c => c.file === file).after, journalSnapshot(read(file), 'hostplants', audit));
+  assert.deepEqual(journalPlan(temp, {target:'PR339'}).find(c => c.file === file).after, read(file));
+  assert.deepEqual(journalSnapshot(read(file), 'hostplants', audit), read(file));
   const partial = published.toString().replace('島根県の三瓶山で成虫が', '別の場所で成虫が');
   assert.notEqual(sha(partial), sha(published));
   put(file, partial);
-  assert.throws(() => journalPlan(temp), /Unexpected journal input/);
+  assert.throws(() => journalPlan(temp, {target:'PR339'}), /Unexpected journal input/);
   put(file, published);
   put(reviewFile, Buffer.concat([read(reviewFile), Buffer.from(' ')]));
-  assert.throws(() => journalPlan(temp), /observation review digest/);
+  assert.throws(() => journalPlan(temp, {target:'PR339'}), /observation review digest/);
   put(reviewFile, read(reviewFile));
   put(bib.file, Buffer.concat([prior, Buffer.from('\n')]));
-  assert.throws(() => journalPlan(temp), /Unexpected journal input/);
+  assert.throws(() => journalPlan(temp, {target:'PR339'}), /Unexpected journal input/);
   put(ledger, Buffer.concat([read(ledger), Buffer.from(' ')]));
-  assert.throws(() => journalPlan(temp), /audit digest/);
+  assert.throws(() => journalPlan(temp, {target:'PR339'}), /audit digest/);
 });
 
 test('article metadata and page links resolve without changing previous Kato & Imada citations', () => {

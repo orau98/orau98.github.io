@@ -9,8 +9,12 @@ import { buildImageIndex } from './build-image-index.mjs';
 import { getPreviousInsectRouteNames, getReservedInsectRouteOwner } from '../src/utils/insectScientificName.js';
 import { getPreviousInsectSection, INSECT_SECTION_CONFIGS, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import { collectionMetaPlantKeys, makeStaticCollectionInsectIndex } from './lib/collectionMeta.mjs';
+import { makeNamedSubstrateMetaInsectIndex } from './lib/namedSubstrateMeta.mjs';
 import { collectPlantPageNames, isValidPlantName } from './lib/dataLiteBuilders.mjs';
+import { queueToyamaiRedirects } from './lib/toyamaiRedirects.mjs';
 import { queueStructural7Redirects } from './lib/structural7Redirects.mjs';
+import { queueScolytinae2Redirects } from './lib/scolytinae2Redirects.mjs';
+import { queueMiccolamiaRedirects } from './lib/miccolamia22679Redirects.mjs';
 import { loadMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 import { BASE_ORIGIN, META_DIR, PLANT_IMAGES_DIR, PUBLIC_DIR, TAXON_AUDIT_PATHS } from './lib/meta/config.mjs';
 import {
@@ -226,6 +230,7 @@ function writePlantPages({
   legacyRedirects,
 }) {
   const collectionInsectsForDetail = makeStaticCollectionInsectIndex(insects);
+  const substrateInsectsForPlant = makeNamedSubstrateMetaInsectIndex(insects, plantPageKey);
   const plantRelatedInsectsMap = new Map();
   plantPageNames.forEach((plantName) => {
     if (!isValidPlantName(plantName)) {
@@ -238,6 +243,7 @@ function writePlantPages({
       ...collectionMetaPlantKeys(plantName, detail, plantPageKey, getReviewedPlantNames(plantName))
         .flatMap((key) => hostPlantsMap.get(key) || []),
       ...collectionInsectsForDetail(detail),
+      ...substrateInsectsForPlant(plantName),
     ]);
     plantRelatedInsectsMap.set(plantName, relatedInsects);
     const safePlantName = toSafePlantFileName(plantName);
@@ -358,6 +364,9 @@ async function generateMetaPages() {
     writeInsectPages({ insects, hostPlantsMap, plantPageNames, insectIdToEnSlug });
     const mergedTaxonCount = writeMergedTaxonRedirects(legacyRedirects, insects);
     const structural7Noindex=queueStructural7Redirects({locale:'ja',canonicalById:new Map(insects.map(i=>[i.id,i])),resolveTarget:i=>buildJapaneseInsectPath(i,i.type),legacyRedirects,publicDir:PUBLIC_DIR});
+    for(const route of queueToyamaiRedirects({locale:'ja',canonicalById:new Map(insects.map(i=>[i.id,i])),resolveTarget:i=>buildJapaneseInsectPath(i,i.type),legacyRedirects,publicDir:PUBLIC_DIR}))structural7Noindex.add(route);
+    const sc2Aliases=queueScolytinae2Redirects({locale:'ja',canonicalById:new Map(insects.map(i=>[i.id,i])),resolveTarget:i=>buildJapaneseInsectPath(i,i.type),legacyRedirects,publicDir:PUBLIC_DIR});
+    const miccolamiaRoutes = queueMiccolamiaRedirects({locale:'ja',canonicalById:new Map(insects.map(i=>[i.id,i])),resolveTarget:i=>buildJapaneseInsectPath(i,i.type),legacyRedirects,publicDir:PUBLIC_DIR});
     const plantRelatedInsectsMap = writePlantPages({
       plantPageNames,
       insects,
@@ -372,7 +381,7 @@ async function generateMetaPages() {
       publicDir: PUBLIC_DIR,
       lang: 'ja',
       logPrefix: '[meta]',
-      pageOptions: routePath=>({noindex:structural7Noindex.has(routePath)&&!routePath.endsWith('/index.html'), preserveQueryAndHash:structural7Noindex.has(routePath)&&routePath.endsWith('/index.html')}),
+      pageOptions: routePath=>({noindex:sc2Aliases.has(routePath)||((structural7Noindex.has(routePath)||miccolamiaRoutes.has(routePath))&&!routePath.endsWith('/index.html')), preserveQueryAndHash:structural7Noindex.has(routePath)&&routePath.endsWith('/index.html')}),
     });
     logSummary({
       insects,

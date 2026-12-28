@@ -1,3 +1,4 @@
+import {projectPendingEightFile} from './pendingEightHistory.mjs';
 import { projectJournalPriorRaw, projectJournalPriorRows } from './journalSourceHistory.mjs';
 // scripts/lib/i4History.mjs (template; substitute sealed fixture byte SHA only at actual future re-pin).
 import fs from 'node:fs';
@@ -64,6 +65,7 @@ export function projectI4PriorRows(input,table,{root=ROOT,strict=false}={}){
 }
 // Byte-exact inverse of insertions, not JSON reserialize, not used in production routes.
 export function projectI4PriorTechnical(file,input,{root=ROOT,strict=false}={}){
+ input=projectPendingEightFile(file,input);
  const spec=readI4Audit(root).files[file];if(!spec)return input;
  const h=sha(input);if(h===spec.before_sha256)return input;
  if(h!==spec.after_sha256){if(strict)throw Error('Unexpected I4 exact technical successor '+file);return input;}

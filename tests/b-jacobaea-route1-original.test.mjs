@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import test from 'node:test';
 import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
-import {projectPlantNamePriorRows} from '../scripts/lib/plantNameHistory.mjs';
+import {projectPlantNamePriorRows,readPlantNameAudit} from '../scripts/lib/plantNameHistory.mjs';
+import {projectPendingRebasedFile} from '../scripts/lib/pendingEightHistory.mjs';
 import {buildHostPlantDataset,buildFlowerVisitPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLiteBuilders.mjs';
 import {buildPlantCanonicalMaps,mergePlantEntries} from '../src/utils/plantListMerge.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
@@ -14,7 +15,11 @@ const inputs=f.raw.map(r=>({name:r.insect_id,hostPlantsDetailed:[{name:r.plant_n
 test('Std II literal route retains exactly the one original raw record and two distinct taxon identities',()=>{
  assert.equal(createHash('sha256').update(bytes).digest('hex'),'ef5d56727dcb55f927f81b6d76623b9ab7b6efa9b2d01f8732f893a149048996');
  const concernsLabel=r=>labels.includes(r.plant_name);
- assert.deepEqual(projectPlantNamePriorRows(hosts).filter(concernsLabel),f.raw);
+ // 最新の確定済みCSVを全行の封印付き履歴で復元し、旧原典台帳を別に検証する。
+ const prior=projectPendingRebasedFile('normalized_data/hostplants.csv',read('normalized_data/hostplants.csv'),{strict:true,liveOnly:true});
+ assert.equal(createHash('sha256').update(prior).digest('hex'),readPlantNameAudit().reviewed_sha256);
+ const historicalRows=Papa.parse(prior,{header:true,skipEmptyLines:true}).data;
+ assert.deepEqual(projectPlantNamePriorRows(historicalRows).filter(concernsLabel),f.raw);
  // 第2巻167頁の寄主欄はシロタエギクを明記。観察条件と食べた部位は記載なし。
  assert.deepEqual(hosts.filter(concernsLabel),f.raw.map(r=>({...r,observation_type:'文献',plant_part:''})));
  assert.deepEqual(profiles.filter(r=>labels.includes(r.plant_name)),[]);

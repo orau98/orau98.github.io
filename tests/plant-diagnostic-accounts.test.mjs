@@ -7,6 +7,7 @@ import test from 'node:test';
 import Papa from 'papaparse';
 import { attachPlantDiagnosticAccounts } from '../scripts/lib/plantDiagnosticAccounts.mjs';
 import { readPlantNameAudit, replayPlantNames } from '../scripts/lib/plantNameHistory.mjs';
+import { projectPendingRebasedFile } from '../scripts/lib/pendingEightHistory.mjs';
 import { getSourceLink } from '../src/utils/sourceLinks.js';
 import { getPlantProfileBucketFile } from '../src/utils/speciesRecordKey.js';
 import { buildPlantProfileFacts, plantProfilePresentation } from '../src/utils/plantProfileFacts.js';
@@ -169,7 +170,10 @@ test('植物の詳細と分割データの両方で、種の識別点が特徴�
 });
 
 test('食草名・観察条件の修正前後を全行で再現し、野外記録と図鑑の記述を分ける', () => {
-  const csv = readFileSync('normalized_data/hostplants.csv');
+  const live = readFileSync('normalized_data/hostplants.csv');
+  assert.deepEqual(live, readFileSync('public/hostplants.csv'));
+  const csv = projectPendingRebasedFile('normalized_data/hostplants.csv', live, { strict: true, liveOnly: true });
+  assert.throws(() => projectPendingRebasedFile('normalized_data/hostplants.csv', Buffer.concat([live, Buffer.from(' ')]), { strict: true, liveOnly: true }));
   const prior = replayPlantNames(csv, { reverse: true });
   assert.notDeepEqual(prior, csv);
   assert.deepEqual(replayPlantNames(prior), csv);

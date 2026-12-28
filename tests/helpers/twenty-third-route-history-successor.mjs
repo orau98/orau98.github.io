@@ -1,3 +1,4 @@
+import {projectPendingEightFile} from '../../scripts/lib/pendingEightHistory.mjs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const sha=input=>createHash('sha256').update(input).digest('hex');
@@ -17,6 +18,7 @@ export const routeGuard={
 // Only the byte-for-byte approved successor may be reversed for historical tests.
 export function projectLater40PriorRoute(file,input,{strict=false}={}) {
  if(file!==path)return input;
+ input=projectPendingEightFile(file,input);
  const h=sha(input);if(h!==routeGuard.after_sha256){if(strict)assert.equal(h,routeGuard.after_sha256,'entire later40 route history');return input;}
  const raw=input.toString('utf8'),needle=routeGuard.anchor+routeGuard.added;
  assert.equal(raw.split(needle).length,2);

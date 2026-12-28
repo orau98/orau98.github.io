@@ -1,0 +1,129 @@
+{
+  "base_commit": "1c67caafb0881bf74c261fb831c11b38bdbd6878",
+  "scope": "One same-owner 5-field correction of taxonomic conflation, no new taxon, no H/N changes; source original 1917 and 1953 not acquired, original guide image p365 not independently reacquired.",
+  "insects": {
+    "count": 10073,
+    "before_sha256": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+    "after_sha256": "c5bd5f3999f0f7093d3e7d5c75439da95901b97ba51fc05eaca4bff2468748b6",
+    "before_rows_sha256": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
+    "after_rows_sha256": "24bfb02a68bbfc3f2f8d0dba404d5edf53ba486086352639c22e1c792583bd1e",
+    "row": {
+      "id": "species-21509",
+      "before": {
+        "insect_id": "species-21509",
+        "family": "Aphididae",
+        "family_jp": "アブラムシ科",
+        "subfamily": "Aphidinae",
+        "subfamily_jp": "アブラムシ亜科",
+        "tribe": "Macrosiphini",
+        "tribe_jp": "ヒゲナガアブラムシ族",
+        "genus": "Trichosiphonaphis",
+        "subgenus": "Trichosiphonaphis",
+        "species": "polygoni",
+        "subspecies": "",
+        "author": "Narzikulov",
+        "year": "1953",
+        "japanese_name": "ムカゴトラノオミゾアブラムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Trichosiphonaphis (Trichosiphonaphis) polygoni (Narzikulov, 1953)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-21509",
+        "family": "Aphididae",
+        "family_jp": "アブラムシ科",
+        "subfamily": "Aphidinae",
+        "subfamily_jp": "アブラムシ亜科",
+        "tribe": "Macrosiphini",
+        "tribe_jp": "ヒゲナガアブラムシ族",
+        "genus": "Trichosiphonaphis",
+        "subgenus": "Xenomyzus",
+        "species": "polygoni",
+        "subspecies": "",
+        "author": "(van der Goot)",
+        "year": "1917",
+        "japanese_name": "タデイボアブラムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Trichosiphonaphis (Xenomyzus) polygoni (van der Goot, 1917)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha": "693169ea2db8d3de91cd68789e7f638a0e364a5ce3b773b4495ab0206a7ffc8d",
+      "after_sha": "12d3c468791d28042549eea2cf16c64c18ba4e300bf12ab9ce576f1381ac5424",
+      "before_line": "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Trichosiphonaphis,polygoni,,Narzikulov,1953,ムカゴトラノオミゾアブラムシ,,,,\"Trichosiphonaphis (Trichosiphonaphis) polygoni (Narzikulov, 1953)\",,,\r\n",
+      "after_line": "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Xenomyzus,polygoni,,(van der Goot),1917,タデイボアブラムシ,,,,\"Trichosiphonaphis (Xenomyzus) polygoni (van der Goot, 1917)\",,,\r\n",
+      "before_line_sha": "1cc8bc59716f84faec7d58eea5ef870e74ae8124833704250c40d71703669b6c",
+      "after_line_sha": "dec7137b7ccba5ac8ee3b7d137541040cd30a14359c2ffd8274c0c71353d877e",
+      "index": 3280
+    }
+  },
+  "technical": {
+    "src/utils/insectScientificName.js": {
+      "before_sha256": "c6257c74d341c4e76ba48a79d2e48772d30efcc78d925e06f68f442393efe22a",
+      "after_sha256": "6ae55f86ccc93ae669983b1de6c519b93a995830bc4ddc8c20b30bf45abc9021",
+      "before_text": "  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)'] },",
+      "after_text": "  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)', 'ムカゴトラノオミゾアブラムシ'], metaSlug: 'trichosiphonaphis-trichosiphonaphis-polygoni' },",
+      "offset": 35054
+    }
+  },
+  "protected_sha256": {
+    "normalized_data/hostplants.csv": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+    "normalized_data/general_notes.csv": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+    "public/hostplants.csv": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+    "public/general_notes.csv": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "normalized_data/plant_species_identification.csv": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+    "data/source_audits/japanese-aphid-guide-all-accounts-2026-07-12.csv": "201bd3c808f7dfc41ab1af6dca5a8efbd9132dd259a5979510af80cfc5afb9d4",
+    "data/source_audits/aphid-original-nomenclature-237-2026-12-23.json": "7f69d79f9fba08004b2e66c34171335260abe62a53de5b6ff6ee46d9ed918d2e"
+  },
+  "dependencies": {
+    "H": {
+      "id": "hostplant-902475",
+      "sha": "a16705e8df88c7c9ef6454dd9e9e274d022abf1b3704b3e0f770b562ac37e735"
+    },
+    "N": {
+      "id": "note-aphid-guide-a141-species-21509-ecology",
+      "sha": "6207afad6c703438fae1787d87fb7469f2db353cc87b9b943d04c90869e926b0"
+    }
+  },
+  "sources": [
+    {
+      "source": "Miyazaki (1971), A revision of the tribe Macrosiphini of Japan, pp.141–142,171 (PDF142–143,172)",
+      "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/9767/1/34%281%29_p1-247.pdf",
+      "sha256": "9fb32339200d2ab6f8e748480fcddbd5bab89b50b0a3aa6bf3a6f3ccaa1d73b6",
+      "evidence": "Actual PDF images inspected. T. polygoni (van der Goot), Phorodon polygoni 1917:44, many Japanese specimens on Polygonum longisetum, 1968 Sapporo; separate Tricaudatus type Rhopalosiphoninus polygoni Narzikulov, 1953, not same name."
+    },
+    {
+      "source": "Brumley (2020) Zootaxa 4728(4):575–600, p590/PDF16",
+      "url": "https://mapress.com/zt/article/download/zootaxa.4728.4.12/38399#page=16",
+      "sha256": "ae1c26ab011c58c8c57e92eb55389c02bde4f8ef8fa863e05f48bd57b78229a8",
+      "evidence": "Actual original specimen catalogue image, Xenomyzus subgenus explicitly; Australian record distinct from Japanese."
+    },
+    {
+      "source": "辻雄介 (2019), 豊田ホタルの里ミュージアム研究報告11:151–192, p167/PDF17 no186",
+      "url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/16903.pdf#page=17",
+      "sha256": "dd3f7006042ec2e65666a2fc6e655ff5511cdb7dfa7f6e2c046959bf8e0d804e",
+      "evidence": "Actual image explicitly タデイボアブラムシ T. polygoni (Van Der Goot, 1917); literature inventory follows Japanese insect catalogue vol4."
+    },
+    {
+      "source": "Prior guide audit #141 p365 right, page-071.jpg",
+      "url": "data/source_audits/japanese-aphid-guide-all-accounts-2026-07-12.csv",
+      "evidence": "Existing source-image-derived audit heading タデイボアブラムシ, Trichosiphonaphis polygoni (van der Goot), matches current H/N; actual original guide image not independently reacquired in this task. Unchanged H/N source records, no new H/N verification credit."
+    }
+  ],
+  "real_previous_routes": [
+    "/aphid/ムカゴトラノオミゾアブラムシ/",
+    "/aphid/ムカゴトラノオミゾアブラムシ (新称)/",
+    "/en/aphid/ムカゴトラノオミゾアブラムシ/",
+    "/en/aphid/ムカゴトラノオミゾアブラムシ (新称)/",
+    "/meta/aphid/species-21509.html",
+    "/en/meta/aphid/trichosiphonaphis-trichosiphonaphis-polygoni.html"
+  ]
+}

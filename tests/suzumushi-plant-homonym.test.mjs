@@ -6,6 +6,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import test from 'node:test';
 import Papa from 'papaparse';
 import { projectPlantNamePriorRows } from '../scripts/lib/plantNameHistory.mjs';
+import { projectPendingRebasedFile } from '../scripts/lib/pendingEightHistory.mjs';
 import { buildHostPlantDataset, buildFlowerVisitPlantDataset } from '../scripts/lib/dataLiteBuilders.mjs';
 import { buildPlantCanonicalMaps, mergePlantEntries } from '../src/utils/plantListMerge.js';
 import { resolveHostPlantHomonym, isUnambiguousPlantAlias, unambiguousPlantAliases } from '../src/utils/plantNameUtils.js';
@@ -40,6 +41,7 @@ async function loadBaseline(t) {
   for (const rel of [
     'scripts/lib/dataLiteBuilders.mjs',
     'src/utils/hostResource.js',
+    'src/utils/sourceNonfeedingEvidence.js',
     'src/utils/flowerVisitPlants.js',
     'src/utils/plantNameUtils.js',
     'src/utils/plantListMerge.js',
@@ -117,7 +119,9 @@ test('セイタカスズムシ names resolve by plant family without global alia
 test('Dec 23 projection changes exactly the two plant identities and no other host or visit map', async t => {
   const csv='normalized_data/hostplants.csv';
   assert.equal(read(csv),read('public/hostplants.csv'));
-  const afterRows=projectPlantNamePriorRows(readCSV(csv));
+  // Reproduce the Dec 23 baseline without losing the later verified replacement.
+  const reviewedDec27=projectPendingRebasedFile(csv,read(csv),{strict:true,liveOnly:true});
+  const afterRows=projectPlantNamePriorRows(Papa.parse(reviewedDec27,{header:true,skipEmptyLines:true}).data);
   const byId = id=>afterRows.filter(row=>row.record_id===id);
   assert.deepEqual(byId(correctedRow.record_id),[correctedRow]);
   assert.deepEqual(byId(holdRow.record_id),[holdRow]); // unchanged evidentiary hold, not a confirmation

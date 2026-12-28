@@ -1,4 +1,7 @@
 import { memo } from 'react';
+import { Link } from 'react-router-dom';
+import { buildPlantPath } from '../utils/siteTaxonomy.js';
+import { isNamedSubstrateEvidence, isSourceNonfeedingEvidence } from '../utils/sourceNonfeedingEvidence.js';
 import SourceCitation from './ui/SourceCitation';
 import { buildJapaneseReferenceLabel, getPrimaryEnglishName } from '../utils/englishNaming';
 import { isFlowerVisitRecord } from '../utils/flowerVisitPlants.js';
@@ -22,8 +25,10 @@ const repairPlantLatinBinomial = (plant) => {
 };
 
 /** 「その他の利用資源」（枯れ木・地衣類・植物の枯れ葉など）1件のカード */
-const HostPlantDetailCard = memo(({ plantGroup, locale = 'ja' }) => {
+const HostPlantDetailCard = memo(({ plantGroup, locale = 'ja', plantDetails = {} }) => {
   const isEnglish = isEnglishLocale(locale);
+  const namedSubstrate = plantGroup.records.every(isNamedSubstrateEvidence);
+  const substrateTarget = namedSubstrate && Object.hasOwn(plantDetails, plantGroup.name) ? buildPlantPath(plantGroup.name, locale) : null;
   const evidence = groupObservationEvidence(plantGroup.records, isEnglish);
   const { presentation: obsStyle } = evidence[0];
   const isDomesticWild = obsStyle.category === 'field' && obsStyle.region === 'domestic';
@@ -48,7 +53,7 @@ const HostPlantDetailCard = memo(({ plantGroup, locale = 'ja' }) => {
     const isFlowerVisit = usage.isFlowerVisit;
     const label = isFlowerVisit
       ? (isEnglish ? 'Flower visit' : '訪花')
-      : ([getLifeStageLabel(usage.lifeStage, isEnglish), getPlantPartLabel(usage.plantPart, isEnglish)].filter(Boolean).join(isEnglish ? ' / ' : '・') || '');
+      : ([getLifeStageLabel(usage.lifeStage, isEnglish), (isEnglish && usage.plantPart === '樹皮下' && plantGroup.records.every(isSourceNonfeedingEvidence) ? 'Under bark' : getPlantPartLabel(usage.plantPart, isEnglish))].filter(Boolean).join(isEnglish ? ' / ' : '・') || '');
     return { label, color };
   }).filter(b => b.label);
   const maxBadges = 2;
@@ -74,7 +79,7 @@ const HostPlantDetailCard = memo(({ plantGroup, locale = 'ja' }) => {
             <span
               className={`min-w-0 break-words font-medium ${isDomesticWild ? 'text-emerald-700 dark:text-emerald-300' : 'text-emerald-600 dark:text-emerald-400'}`}
             >
-              {primaryPlantName}
+              {substrateTarget ? <Link to={substrateTarget} className="underline underline-offset-2">{primaryPlantName}</Link> : primaryPlantName}
             </span>
           </div>
           {japaneseReference && (
@@ -114,7 +119,9 @@ const HostPlantDetailCard = memo(({ plantGroup, locale = 'ja' }) => {
       {/* 出典情報（必要時のみ下段に表示） */}
       {evidence.map(({ key, presentation, records }) => {
         const references = records.map((record) => record.reference).filter(Boolean);
-        const notes = getPublicHostPlantEvidenceNotes(records);
+        const notes = records.every(isSourceNonfeedingEvidence)
+          ? [...new Set(records.map(record => record.notes).filter(Boolean))]
+          : getPublicHostPlantEvidenceNotes(records);
         if (evidence.length === 1 && references.length === 0 && notes.length === 0) return null;
         return (
           <div key={key} className="mt-2 pt-2 border-t border-emerald-200/30 dark:border-emerald-700/30 space-y-1.5">

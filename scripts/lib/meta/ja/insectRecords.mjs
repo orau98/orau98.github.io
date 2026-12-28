@@ -5,6 +5,7 @@ import {
   isPlantHostRecord,
 } from '../../../../src/utils/hostResource.js';
 import { normalizeHostRecord } from '../../../../src/utils/hostRecord.js';
+import { getExactSourceNonfeedingOwner, getUniqueSourceNonfeedingRecordIds } from '../../../../src/utils/sourceNonfeedingEvidence.js';
 import { getInsectSeasonText, isEmergenceNote } from '../../../../src/utils/insectDetailNotes.js';
 import { insectHeadingName } from '../../../../src/utils/insectScientificName.js';
 import { getPublicHostPlantSectionNote } from '../../../../src/utils/publicHostPlantNotes.js';
@@ -18,8 +19,9 @@ import {
   plantPageKey,
 } from './plantNames.mjs';
 
-function groupHostRecords(hostplantsData) {
+function groupHostRecords(hostplantsData, exactNonfeedingOwner) {
   const recordsByInsectId = new Map();
+  const uniqueNonfeedingIds = getUniqueSourceNonfeedingRecordIds(hostplantsData);
   hostplantsData.forEach(row => {
     const insectId = row.insect_id;
     const plantName = row.plant_name;
@@ -37,7 +39,8 @@ function groupHostRecords(hostplantsData) {
       }
 
       recordsByInsectId.get(insectId).push({
-        ...normalizeHostRecord(row),
+        ...normalizeHostRecord(row,
+          uniqueNonfeedingIds.has(row.record_id) ? exactNonfeedingOwner : undefined),
         displayName: displayPlantName,
         family: plantFamily,
       });
@@ -108,7 +111,7 @@ function toScientificFilename(scientificName) {
  * plantFamilyByKey: 植物ページのキー → 科名。本文の属性表示と科別の一覧に使う
  */
 export function buildInsectRecords({ insectsData, hostplantsData, generalNotesData }) {
-  const hostRecordsByInsectId = groupHostRecords(hostplantsData);
+  const hostRecordsByInsectId = groupHostRecords(hostplantsData, getExactSourceNonfeedingOwner(insectsData));
   const generalNotesByInsectId = groupGeneralNotes(generalNotesData);
   const emergenceByInsectId = collectEmergenceNotes(generalNotesData);
   const insects = [];

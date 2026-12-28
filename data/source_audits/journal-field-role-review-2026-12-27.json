@@ -1,0 +1,116 @@
+{
+  "afterCount": 22169,
+  "afterSHA": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f",
+  "basePin": "58fd8aebf7667ebc96e7ae668588d0b3495a827c",
+  "baseSHA": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+  "beforeCount": 22169,
+  "beforeSHA": "e6a82117f50ba391112ae2dc8f7aaf4405a9193df76405ea6880953fbe6e2712",
+  "change": {
+    "after": {
+      "insect_id": "species-20278",
+      "life_stage": "幼虫",
+      "notes": "鳥取県小鹿渓で4月中旬～5月上旬に観察された成虫はトチノキのみを利用した / 5月下旬の落花時期に地面に落下した幼虫はほとんどが成熟幼虫だったが、花とともに落下したかは未確認 / 野外での幼虫の摂食場面は原報に記載されていない",
+      "observation_type": "摂食未確認",
+      "plant_family": "ムクロジ科",
+      "plant_name": "トチノキ",
+      "plant_part": "",
+      "record_id": "host-journal-sanin-20278-01",
+      "reference": "hoshikawa-yoneyama-2006-celastrina p. 7"
+    },
+    "afterRowSHA": "89dca9b2c47bc907f078737ca29b37aa123f43c18c4e65232e77c043872d6410",
+    "before": {
+      "insect_id": "species-20278",
+      "life_stage": "幼虫",
+      "notes": "鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった",
+      "observation_type": "野外（国内）",
+      "plant_family": "ムクロジ科",
+      "plant_name": "トチノキ",
+      "plant_part": "",
+      "record_id": "host-journal-sanin-20278-01",
+      "reference": "hoshikawa-yoneyama-2006-celastrina p. 7"
+    },
+    "beforeRowSHA": "8856e405371d318415af32e7a2cbbb24fa60efde6edbe93d7328e401e7445ee2",
+    "changedFields": [
+      "observation_type",
+      "notes"
+    ],
+    "index": 22129,
+    "beforeLine": "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった\r\n",
+    "afterLine": "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,摂食未確認,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県小鹿渓で4月中旬～5月上旬に観察された成虫はトチノキのみを利用した / 5月下旬の落花時期に地面に落下した幼虫はほとんどが成熟幼虫だったが、花とともに落下したかは未確認 / 野外での幼虫の摂食場面は原報に記載されていない\r\n"
+  },
+  "exactInverse": true,
+  "inverseToBaseSHA": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+  "inverseToJournal9SHA": "e6a82117f50ba391112ae2dc8f7aaf4405a9193df76405ea6880953fbe6e2712",
+  "mirrorsExactBeforeAndAfter": true,
+  "orderedAfterSHA": "9cceef26ab0c36d8e004ae0cc47b2b6ea9de1dae665c4cf19715d5bc47555e92",
+  "orderedBaseSHA": "06dab1ccb57c6afb363274703f3a7f67e14143ef55ebb461cbc6aa4654a9379b",
+  "orderedBeforeSHA": "863c3a712bba06f865a2691b0f8c90e5aefdd0323cda55905769fd3c9521eb73",
+  "predecessor": "NONAPPLIED journal9 H6/N3 candidate",
+  "protectedRows": [
+    {
+      "id": "host-journal-sanin-20278-02",
+      "index": 22130,
+      "row": {
+        "insect_id": "species-20278",
+        "life_stage": "幼虫",
+        "notes": "トチノキの花を幼虫に与え、18、21、24、27℃で発育を調べた / 27℃でも高温障害は観察されなかった",
+        "observation_type": "飼育（国内）",
+        "plant_family": "ムクロジ科",
+        "plant_name": "トチノキ",
+        "plant_part": "花",
+        "record_id": "host-journal-sanin-20278-02",
+        "reference": "hoshikawa-yoneyama-2006-celastrina p. 7"
+      },
+      "rowSHA": "2e9647c432405991e5b7b4d3ff5b89045a727246341157b3acb5470463a74407"
+    },
+    {
+      "id": "hostplant-005691",
+      "index": 5352,
+      "row": {
+        "insect_id": "species-20278",
+        "life_stage": "幼虫",
+        "notes": "",
+        "observation_type": "",
+        "plant_family": "ムクロジ科",
+        "plant_name": "トチノキ",
+        "plant_part": "",
+        "record_id": "hostplant-005691",
+        "reference": "日本産蝶類標準図鑑"
+      },
+      "rowSHA": "5b49a30d17d3c8690cb92739c62b6b742fe51396e68449bec479c40165a2845f"
+    }
+  ],
+  "sourceReceipt": "/agent_notes/atlas_58fd8ae_H20278_field_scope_1227.md",
+  "status": "NONAPPLIED exact one-row successor candidate; no raw/public code writes or strict gain. Positive route retained independently by both protected rows.",
+  "fields": [
+    "record_id",
+    "insect_id",
+    "plant_name",
+    "plant_family",
+    "observation_type",
+    "plant_part",
+    "life_stage",
+    "reference",
+    "notes"
+  ],
+  "source": {
+    "key": "hoshikawa-yoneyama-2006-celastrina",
+    "pdfURL": "https://lepi-jp.org/archives/chugoku-branch-journal_07.pdf",
+    "sha256": "ac69c6471ba24cd93e3a7865b2925f5b3a33474f7c3b848c5218582693cd93d1",
+    "printedPage": "7",
+    "pdfPages": [
+      9
+    ],
+    "reason": "Original distinguishes adult use, larval fall and unresolved co-fall with flowers. Wild larval feeding is not described; independent captive floral feeding remains explicit."
+  },
+  "stage3FixtureSHA": "f6480011b1d3a9fdeac900b697f5f0733af1393b2bb9c82d3bbacbc30fcf9424",
+  "protected": {
+    "normalized_data/insects.csv": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+    "public/insects.csv": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+    "src/utils/bibliographySupplement.js": "0048fc4d448bdc488ff51e2955f1491d5d7a15d8e48cfc72cafafb9513845e0d",
+    "normalized_data/general_notes.csv": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+    "public/general_notes.csv": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a"
+  }
+}

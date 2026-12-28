@@ -1,3 +1,4 @@
+import {projectPendingEightFile} from '../scripts/lib/pendingEightHistory.mjs';
 import {createHash} from 'node:crypto';
 import {routeGuard,projectLater40PriorRoute} from './helpers/twenty-third-route-history-successor.mjs';
 import fs from 'node:fs';
@@ -34,10 +35,13 @@ test('verified existing nomenclature URLs are retained by same-ID redirects and 
 
 
 test('the four route-history entries are an exact reversible successor, not a loosened historical guard',()=>{
- const bytes=fs.readFileSync(new URL('../'+routeGuard.path,import.meta.url));
+ const live=fs.readFileSync(new URL('../'+routeGuard.path,import.meta.url));
+ const bytes=projectPendingEightFile(routeGuard.path,live,'baseline',{strict:true});
  const sha=raw=>createHash('sha256').update(raw).digest('hex');
  assert.equal(sha(bytes),routeGuard.after_sha256);
  assert.equal(sha(projectLater40PriorRoute(routeGuard.path,bytes,{strict:true})),routeGuard.before_sha256);
+ assert.equal(sha(projectLater40PriorRoute(routeGuard.path,live,{strict:true})),routeGuard.before_sha256);
+ assert.throws(()=>projectLater40PriorRoute(routeGuard.path,Buffer.concat([live,Buffer.from('\n')]),{strict:true}));
  assert.throws(()=>projectLater40PriorRoute(routeGuard.path,Buffer.concat([bytes,Buffer.from('\n')]),{strict:true}));
  assert.throws(()=>projectLater40PriorRoute(routeGuard.path,bytes.toString('utf8').replace('theopea-aureoviridis-chujo-1935','unapproved'),{strict:true}));
 });

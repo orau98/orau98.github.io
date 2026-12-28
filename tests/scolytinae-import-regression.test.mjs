@@ -43,14 +43,15 @@ const sourceRecords = new Map(
   }),
 );
 
-test("Scolytinae catalog imports all 322 sequential species", () => {
+test("Scolytinae catalog retains all 320 source-verified nonduplicate species", () => {
   const expectedIds = Array.from({ length: 322 }, (_, i) =>
     `species-SC${String(i + 1).padStart(3, "0")}`,
   );
   const catalogIds = insects
     .map((row) => row.insect_id)
     .filter((id) => /^species-SC\d{3}$/.test(id));
-  assert.deepEqual(catalogIds, expectedIds);
+  assert.deepEqual(catalogIds, expectedIds.filter(id=>!["species-SC240","species-SC290"].includes(id)));
+  assert.equal(catalogIds.length,320);
   assert.equal(new Set(insects.map((row) => row.scientific_name)).size, insects.length);
   assert.equal(insects.some((row) => row.notes.includes("\n")), false);
 

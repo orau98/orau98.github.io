@@ -1,4 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
+import {projectPendingLatestRows} from '../scripts/lib/pendingEightHistory.mjs';
 import {parseCsv,toObjects} from '../scripts/lib/csvQuality.mjs';
 import {getHostPlantNoteCleanup,getPublicHostPlantEvidenceNotes} from '../src/utils/publicHostPlantNotes.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
@@ -41,7 +42,7 @@ test('p654 species account remains visible without inferring adult feeding for e
 test('historical p654 adult petiole/vein feeding audit before separating subspecies records',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'c45f5bda22c7732714712c09fe5e94c3c66b048092431d875bbba4440d8c2f40');
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
- const rows=projectPlantNamePriorRows(toObjects(parseCsv(read('../normalized_data/hostplants.csv'))).map(({__recordIndex,...r})=>r)),by=new Map(rows.map(r=>[r.record_id,r]));assert.equal(by.size,rows.length);
+ const rows=projectPlantNamePriorRows(projectPendingLatestRows(toObjects(parseCsv(read('../normalized_data/hostplants.csv'))).map(({__recordIndex,...r})=>r),'hostplants',{strict:true})),by=new Map(rows.map(r=>[r.record_id,r]));assert.equal(by.size,rows.length);
  assert.equal(f.changes.length,5);assert.equal(f.holds.length,1);assert.equal(f.independent_preserved.length,6);
  for(const c of f.changes){
   assert.ok(exact(by.get(c.id),c.after),c.id);assert.equal(c.before.plant_part,'葉・若枝');assert.equal(c.after.plant_part,'葉柄・葉脈');

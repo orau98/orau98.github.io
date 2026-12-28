@@ -2,6 +2,7 @@ import { getPlantRecordRole } from './flowerVisitPlants.js';
 import { buildInsectNameIndex } from './insectNameIndex.js';
 import { buildInsectPath } from './insectSlug.js';
 import { normalizePlantKey } from './plantNameUtils.js';
+import { isNamedSubstrateEvidence } from './sourceNonfeedingEvidence.js';
 
 // 植物ページに出す昆虫と、その植物との関係（食草・訪花・枯れ葉・採集）を決める規則。
 // 昆虫の利用記録（hostPlantsDetailed）にこの植物があれば、その記録だけで決める。
@@ -14,7 +15,7 @@ import { normalizePlantKey } from './plantNameUtils.js';
  * 同じ和名の昆虫が複数いると、どの種の記録か決められないので使わない。
  */
 export const collectPlantRelationMembers = ({
-  allInsects, hostPlants, flowerVisitPlants, deadLeafPlants, collectionInsects, normalizedTargets,
+  allInsects, hostPlants, flowerVisitPlants, deadLeafPlants, collectionInsects, substrateInsects, normalizedTargets,
 }) => {
   const { uniqueIdByName } = buildInsectNameIndex(allInsects);
   const collect = (map) => {
@@ -30,7 +31,10 @@ export const collectPlantRelationMembers = ({
   };
   const collecting = new Set((collectionInsects || [])
     .filter((name) => uniqueIdByName.get(name)));
-  return { hosts: collect(hostPlants), flowers: collect(flowerVisitPlants), deadLeaves: collect(deadLeafPlants), collecting };
+  const substrates = new Set((substrateInsects || [])
+    .filter((name) => uniqueIdByName.get(name)));
+  return { hosts: collect(hostPlants), flowers: collect(flowerVisitPlants), deadLeaves: collect(deadLeafPlants), collecting,
+    ...(substrates.size > 0 ? { substrates } : {}) };
 };
 
 export const createTargetPlantMatcher = (targetNames, normalizedTargets) => (plant) => {
@@ -59,6 +63,16 @@ export const classifyPlantInsects = (allInsects, { targetNames, normalizedTarget
     const compactCollection = insect._detail === false && Array.isArray(insect.collectionRecords)
       ? insect.collectionRecords.filter(row => row && matchesTargetPlant(row.name) && getPlantRecordRole(row) === 'collection')
       : [];
+    const compactSubstrate = insect._detail === false && Array.isArray(insect.substrateRecords)
+      ? insect.substrateRecords.filter(row => row && matchesTargetPlant(row.name) && isNamedSubstrateEvidence(row))
+      : [];
+    const substrateRecords = matching.length > 0
+      ? matching.filter(isNamedSubstrateEvidence)
+      : compactSubstrate;
+    // Require an exact guarded record before making a public substrate claim.
+    // Index membership alone can locate a candidate but is not source evidence.
+    const hasNamedSubstrate = substrateRecords.length > 0;
+    const indexedNamedSubstrate = relationMembers.substrates?.has(name) === true;
     let hasHost;
     let hasFlowerVisit;
     let hasDeadLeaves;
@@ -73,18 +87,19 @@ export const classifyPlantInsects = (allInsects, { targetNames, normalizedTarget
       const hosts = Array.isArray(insect.hostPlants) ? insect.hostPlants : String(insect.hostPlants || '').split(/[、,；;]/);
       hasCollection = compactCollection.length > 0 || relationMembers.collecting.has(name);
       // 新しい逆引きにある食草との共存は維持し、旧方式の配列のみから採集を復活させない。
-      hasHost = relationMembers.hosts.has(name) || (!hasCollection && hosts.some(matchesTargetPlant));
+      hasHost = relationMembers.hosts.has(name) || (!hasCollection && !hasNamedSubstrate && !indexedNamedSubstrate && hosts.some(matchesTargetPlant));
       hasFlowerVisit = relationMembers.flowers.has(name) || (Array.isArray(insect.flowerVisitPlants) && insect.flowerVisitPlants.some(matchesTargetPlant));
       hasDeadLeaves = relationMembers.deadLeaves.has(name) || (Array.isArray(insect.deadLeafPlants) && insect.deadLeafPlants.some(matchesTargetPlant));
     }
-    if (!hasHost && !hasFlowerVisit && !hasDeadLeaves && !hasCollection) return [];
+    if (!hasHost && !hasFlowerVisit && !hasDeadLeaves && !hasCollection && !hasNamedSubstrate) return [];
     const collectionRecords = matching.length > 0
       ? matching.filter((row) => getPlantRecordRole(row) === 'collection')
       : compactCollection;
     const collectionReferences = [...new Set(collectionRecords
       .flatMap((row) => String(row.reference || '').split(/[;；]/).map((source) => source.trim()).filter(Boolean)))];
     const collectionObservationTypes = [...new Set(collectionRecords.map(row => row.observationType).filter(Boolean))];
-    return [{ ...insect, path: buildInsectPath(insect, locale), hasHost, hasFlowerVisit, hasDeadLeaves, hasCollection, collectionReferences, collectionObservationTypes }];
+    return [{ ...insect, path: buildInsectPath(insect, locale), hasHost, hasFlowerVisit, hasDeadLeaves, hasCollection, collectionReferences, collectionObservationTypes,
+      ...(hasNamedSubstrate ? { hasNamedSubstrate: true, substrateRecords } : {}) }];
   });
 };
 

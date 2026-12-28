@@ -46,18 +46,19 @@ test('insects CSV parses every mixed-source row independently', () => {
       return !number || Number(number[1]) <= 23159;
     });
     assert.equal(catalogPrior.length, 9935, `${csvPath} exact predecessor should retain each original row`);
-    assert.equal(catalogRows.length, 9935 - structural.table.retired.length, `${csvPath} should retain every original non-retired row`);
+    assert.ok(['species-SC240','species-SC290','species-21798','species-22679'].every(id=>!ids.includes(id)));
+    assert.equal(catalogRows.length, 9935 - structural.table.retired.length - 4, `${csvPath} should retain every original non-retired row`);
     assert.equal(
       catalogRows.filter((row) => row.family === 'Cerambycidae').length,
-      1165,
+      1164,
       `${csvPath} should retain every canonical Cerambycidae row`,
     );
     if (normalizedIds === null) normalizedIds = ids;
     else assert.deepEqual(ids, normalizedIds, `${csvPath} should match normalized_data IDs`);
     assert.equal(
       catalogRows.filter((row) => row.subfamily === 'Scolytinae').length,
-      322,
-      `${csvPath} should keep every Scolytinae catalog row`,
+      320,
+      `${csvPath} should retain all non-retired Scolytinae catalog rows`,
     );
 
     const byId = new Map(parsed.data.map((row) => [row.insect_id, row]));

@@ -9,6 +9,7 @@ import {
 import { plantProfileSourceLabels } from '../../../../src/utils/plantProfileText.js';
 import { buildPlantPath } from '../../../../src/utils/siteTaxonomy.js';
 import { renderCollectionMetaSection } from '../../collectionMeta.mjs';
+import { renderNamedSubstrateMetaSection } from '../../namedSubstrateMeta.mjs';
 import { isIndexablePlantProfile } from '../../dataLiteBuilders.mjs';
 import { uniqueInsects } from '../../plantUsage.mjs';
 import { renderDetailAdSlot } from '../ads.mjs';
@@ -118,7 +119,8 @@ export function generatePlantHTML(displayPlantName, relatedInsects, plantImages,
   const plantDetail = getPlantDetailForMeta(displayPlantName);
   const hasRelatedInsects = relatedInsects.length > 0;
   const relations = describePlantRelations({ plantName: displayPlantName, relatedInsects, plantDetail });
-  const { collectionEntries, hasCollection, insectGroups, plantUseInsects, relationLabel, relationSummary } = relations;
+  const { collectionEntries, hasCollection, hasSubstrate, substrateEntries = [], insectGroups, plantUseInsects, relationLabel, relationSummary } = relations;
+  const hasOtherAssociation = hasCollection || hasSubstrate;
 
   const safeCanonicalName = toSafePlantFileName(displayPlantName);
   const plantAliases = getPlantAliases(displayPlantName);
@@ -172,7 +174,7 @@ export function generatePlantHTML(displayPlantName, relatedInsects, plantImages,
   const plantExplorerSearchPath = buildExplorerSearchPath('plants', displayPlantName);
   const plantActionPath = hasRelatedInsects ? explorerSearchPath : plantExplorerSearchPath;
   const plantHeaderActionLabel = hasRelatedInsects
-    ? (hasCollection ? 'この植物に関わる昆虫を見る →' : 'この植物を利用する昆虫を見る →')
+    ? (hasOtherAssociation ? 'この植物に関わる昆虫を見る →' : 'この植物を利用する昆虫を見る →')
     : '図鑑でこの植物を探す →';
   const plantFooterActionLabel = hasRelatedInsects
     ? '関連昆虫を図鑑で見る'
@@ -182,7 +184,7 @@ export function generatePlantHTML(displayPlantName, relatedInsects, plantImages,
     .join('・') || (floraOnly ? '植物相調査の記録' : '特徴');
   const plantPageUrl = `${BASE_ORIGIN}${buildPlantPath(safeCanonicalName, 'ja')}`;
   const plantTitle = observationGuide?.title || (hasRelatedInsects
-    ? `${displayPlantName}につく虫${relatedInsects.length}種｜${hasCollection ? '食草・採集記録と出典' : '食草記録と出典'}｜昆虫植物図鑑`
+    ? `${displayPlantName}につく虫${relatedInsects.length}種｜${hasSubstrate ? '昆虫との関連記録と出典' : hasCollection ? '食草・採集記録と出典' : '食草記録と出典'}｜昆虫植物図鑑`
     : `${displayPlantName}の${plantProfileTopicSummary}｜植物プロフィール｜昆虫植物図鑑`);
   const plantKeywords = hasRelatedInsects
     ? `${displayPlantName},食草,植物,昆虫図鑑,生態系,${relatedInsects.slice(0, 5).map(i => i.japaneseName).join(',')}`
@@ -206,7 +208,7 @@ export function generatePlantHTML(displayPlantName, relatedInsects, plantImages,
   const plantStructuredData = buildPlantEntityData({
     name: displayPlantName,
     description: hasRelatedInsects
-      ? `${displayPlantName}の昆虫${hasCollection ? '関連' : '利用'}記録。${relationSummary}。`
+      ? `${displayPlantName}の昆虫${hasOtherAssociation ? '関連' : '利用'}記録。${relationSummary}。`
       : plantDescription,
     pageUrl: plantPageUrl,
     entityId: plantEntityId,
@@ -276,7 +278,7 @@ ${renderSiteHeader({ linkHref: plantActionPath, linkLabel: plantHeaderActionLabe
 
     <header class="meta-header">
       <h1>${displayPlantName}</h1>
-      <h2>${hasRelatedInsects ? '食草植物の詳細情報' : floraOnly ? plantProfileTopicSummary : `植物の${plantProfileTopicSummary}`}</h2>
+      <h2>${hasRelatedInsects ? (hasSubstrate ? '植物と昆虫の関連情報' : '食草植物の詳細情報') : floraOnly ? plantProfileTopicSummary : `植物の${plantProfileTopicSummary}`}</h2>
     </header>
 
     ${hasRelatedInsects ? `
@@ -304,11 +306,11 @@ ${renderSiteHeader({ linkHref: plantActionPath, linkLabel: plantHeaderActionLabe
           <dt>別名</dt>
           <dd>${plantAliases.join('、')}</dd>
           ` : ''}
-          ${hasRelatedInsects ? `<dt>利用昆虫数</dt>
+          ${hasRelatedInsects ? `<dt>${hasSubstrate ? '関連昆虫数' : '利用昆虫数'}</dt>
           <dd>${relatedInsects.length}種</dd>
           <dt>昆虫の種類</dt>
           <dd>
-            ${insectGroups.map(({ label, insects }) => `${label}: ${insects.length}種`).join(', ')}
+            ${insectGroups.map(({ label, insects }) => `${label}: ${insects.length}種`).join(', ')}${hasSubstrate ? '（植物利用記録の分類群内訳）' : ''}
           </dd>` : ''}
         </dl>
       </section>
@@ -338,9 +340,9 @@ ${renderSiteHeader({ linkHref: plantActionPath, linkLabel: plantHeaderActionLabe
       </section>` : ''}
       ${hasRelatedInsects ? `
       <section class="description">
-        <h3>${hasCollection ? '昆虫との関連記録' : '昆虫による利用記録'}</h3>
-        <p>${displayPlantName}の${hasCollection ? '関連' : '利用'}記録として${relatedInsects.length}種を掲載しています。${relationSummary}。</p>
-        <p>利用段階・部位が未記載の記録は推定していません。${hasCollection ? '採集記録は摂食を示しません。' : '掲載数は利用する昆虫の全種数を示すものではありません。'}</p>
+        <h3>${hasOtherAssociation ? '昆虫との関連記録' : '昆虫による利用記録'}</h3>
+        <p>${displayPlantName}の${hasOtherAssociation ? '関連' : '利用'}記録として${relatedInsects.length}種を掲載しています。${relationSummary}。</p>
+        <p>利用段階・部位が未記載の記録は推定していません。${hasCollection ? '採集記録は摂食を示しません。' : '掲載数は利用する昆虫の全種数を示すものではありません。'}${hasSubstrate ? '枯死木等の利用記録は摂食を示すものではありません。' : ''}</p>
         ${insectGroups.map(({ label, insects }) =>
           `<p><strong>${label}</strong>では${insects.length}種が確認されており、${insects.slice(0, 3).map(i => `<a href=\"${buildJapaneseInsectPath(i)}\">${i.japaneseName}</a>`).join('、')}${insects.length > 3 ? 'などが' : 'が'}この植物を利用しています。</p>`).join('')}
         ${citationListHtml ? `
@@ -354,7 +356,7 @@ ${renderSiteHeader({ linkHref: plantActionPath, linkLabel: plantHeaderActionLabe
 
       ${renderFaqSection(plantFaqItems)}
       
-      ${plantUseInsects.length > 0 ? `<section class="related-insects"${hasCollection ? ' data-plant-relation="use"' : ''}>
+      ${plantUseInsects.length > 0 ? `<section class="related-insects"${hasOtherAssociation ? ' data-plant-relation="use"' : ''}>
         <h3>この植物を利用する昆虫（${plantUseInsects.length}種）</h3>
         ${insectGroups.map(({ label, insects }) => `
         <h4>${label}（${insects.length}種）</h4>
@@ -370,6 +372,7 @@ ${renderSiteHeader({ linkHref: plantActionPath, linkLabel: plantHeaderActionLabe
         </ul>`).join('')}
 	      </section>` : ''}
       ${renderCollectionMetaSection(collectionEntries, 'ja', 'plant')}
+      ${renderNamedSubstrateMetaSection(substrateEntries, 'ja')}
 	      ${renderDetailAdSlot('広告')}
 	    </main>
 	    

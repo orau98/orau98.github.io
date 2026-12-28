@@ -1,11 +1,14 @@
 import { projectPlantNamePriorRows, replayPlantNames } from './plantNameHistory.mjs';
 import { projectEsakiiPriorRaw, projectEsakiiPriorRows } from './esakiiHostHistory.mjs';
+import { projectPendingEightFile,projectPendingEightRows } from './pendingEightHistory.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import Papa from 'papaparse';
+import { journalFieldRolePlan, projectJournalFieldRolePriorRaw, projectJournalFieldRolePriorRows } from './journalFieldRoleHistory.mjs';
+import { journalSuccessorPlan, projectJournalSuccessorPriorRaw, projectJournalSuccessorPriorRows } from './journalSourceSuccessorHistory.mjs';
 
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const rowDigest = rows => sha(JSON.stringify(rows.map(row =>
@@ -143,14 +146,30 @@ function transform(input, audit, table, reverse, strict) {
   return Buffer.isBuffer(input) ? Buffer.from(out) : out;
 }
 
-export function journalPlan(root = rootDir) {
+export function journalPlan(root = rootDir, { target = 'latest' } = {}) {
+  if (target === 'latest') {
+    readJournalAudit(root); // retain validation of both older immutable publications
+    return journalFieldRolePlan(root);
+  }
+  if (target === 'journal9') {
+    readJournalAudit(root);
+    return journalSuccessorPlan(root);
+  }
+  if (target !== 'PR339') throw Error('Unknown journal history target');
   const audit = readJournalAudit(root);
   return [...Object.keys(audit.tables), null].map(table => {
     const file = table ? 'normalized_data/' + table + '.csv' : audit.bibliography.file;
     const before = fs.readFileSync(path.join(root, file));
-    // Never roll back a later, verified correction when replaying this audit.
-    const prior = journalSnapshot(before, table, audit);
-    const after = prior === before ? transform(before, audit, table, false, true) : before;
+    const projected = fs.existsSync(path.join(root,'data/source_audits/pending-eight-integration-2026-12-27.json')) && table ? projectPendingEightFile(file,before,table==='insects'?'baseline':'atlas-journal10-current-rebase',{root}) : before;
+    let historical=projected;
+    if(table&&fs.existsSync(path.join(root,'data/source_audits/journal-field-role-review-2026-12-27.json'))){
+      historical=projectJournalFieldRolePriorRaw(historical,table,{root,strict:false});
+      historical=projectJournalSuccessorPriorRaw(historical,table,{root,strict:false});
+      historical=journalSnapshot(historical,table,audit);
+    }
+    const transformed=transform(historical,audit,table,false,true);
+    // A verified newer version stays live. Historical reconstruction is read-only.
+    const after=projected!==before||historical!==before?before:transformed;
     return { file, before, after };
   });
 }
@@ -161,8 +180,11 @@ export function journalSnapshot(input, table, audit) {
 }
 
 export function projectJournalPriorRaw(input, table, { root = rootDir, strict = false } = {}) {
-  const audit = readJournalAudit(root);
-  return transform(journalSnapshot(input, table, audit), audit, table, true, strict);
+  if(fs.existsSync(path.join(root,'data/source_audits/pending-eight-integration-2026-12-27.json'))){input=projectPendingEightFile('normalized_data/'+table+'.csv',input,table==='insects'?'baseline':'atlas-journal10-current-rebase',{root});}
+  input = projectJournalFieldRolePriorRaw(input, table, {root, strict:false});
+  input = projectJournalSuccessorPriorRaw(input, table, {root, strict:false});
+  const audit=readJournalAudit(root);
+  return transform(journalSnapshot(input,table,audit),audit,table,true,strict);
 }
 
 export function projectJournalPriorBib(file, input, { root = rootDir, strict = false } = {}) {
@@ -171,6 +193,9 @@ export function projectJournalPriorBib(file, input, { root = rootDir, strict = f
 }
 
 export function projectJournalPriorRows(input, table, { root = rootDir, strict = false } = {}) {
+  if(fs.existsSync(path.join(root,'data/source_audits/pending-eight-integration-2026-12-27.json')))input=projectPendingEightRows(input,table,{root});
+  input = projectJournalFieldRolePriorRows(input, table, {root, strict:false});
+  input = projectJournalSuccessorPriorRows(input, table, {root, strict:false});
   const current = readJournalAudit(root).tables[table];
   if (!current || !current.rows.length) return input;
   if (table === 'hostplants') input = projectPlantNamePriorRows(input, root);
@@ -209,5 +234,5 @@ export function projectJournalPriorFile(file, bytes) {
   if (file === 'src/utils/bibliographySupplement.js') {
     return projectJournalPriorBib(file, bytes, { strict: true });
   }
-  return bytes;
+  return projectPendingEightFile(file,bytes);
 }

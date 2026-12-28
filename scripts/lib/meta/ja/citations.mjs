@@ -7,6 +7,7 @@ import {
   normalizeCitationMatchKey,
 } from '../../../../src/utils/bibliography.js';
 import { isNamedDeadLeafRecord, isPlantHostRecord } from '../../../../src/utils/hostResource.js';
+import { isNamedSubstrateEvidence } from '../../../../src/utils/sourceNonfeedingEvidence.js';
 import { getCompactReferenceMeta, getSourceLink } from '../../../../src/utils/sourceLinks.js';
 import { escapeHtml } from '../html.mjs';
 import { normalizePlantName } from './plantNames.mjs';
@@ -143,7 +144,7 @@ export function buildPlantCitationEntries(relatedInsects = [], plantName = '') {
   relatedInsects.forEach((insect) => {
     if (Array.isArray(insect.hostPlantsDetailed)) {
       insect.hostPlantsDetailed.forEach((hostPlant) => {
-        if (!isPlantHostRecord(hostPlant) && !isNamedDeadLeafRecord(hostPlant)) return;
+        if (!isPlantHostRecord(hostPlant) && !isNamedDeadLeafRecord(hostPlant) && !isNamedSubstrateEvidence(hostPlant)) return;
         const candidateNames = [
           hostPlant?.name,
           hostPlant?.displayName,

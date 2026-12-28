@@ -1,3 +1,4 @@
+import {projectKanagawaPriorBib} from '../../scripts/lib/kanagawaArchiveLinkHistory.mjs';
 // 原典確認後に分割・統合した行だけを旧台帳の検証用に復元する。
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -49,6 +50,7 @@ export function beforeAdultEcologyRaw(input, table) {
 }
 
 export function beforeEcologyBibliography(input) {
+  input = projectKanagawaPriorBib(input);
   input = projectFuture8PriorBib('src/utils/bibliographySupplement.js', input);
   const correction = audit.bibliography_title_correction;
   if (sha(input) === correction.after_sha256) {

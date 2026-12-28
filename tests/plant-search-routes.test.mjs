@@ -158,6 +158,15 @@ test('英語メタ生成は既に確定した植物名を古い別名索引で�
       builder.onLoad({ filter: /structural7Redirects\.mjs$/ }, () => ({
         contents: 'export const queueStructural7Redirects = () => new Set();', loader: 'js',
       }));
+      builder.onLoad({ filter: /toyamaiRedirects\.mjs$/ }, () => ({
+        contents: 'export const queueToyamaiRedirects = () => new Set();', loader: 'js',
+      }));
+      builder.onLoad({ filter: /scolytinae2Redirects\.mjs$/ }, () => ({
+        contents: 'export const queueScolytinae2Redirects = () => new Set();', loader: 'js',
+      }));
+      builder.onLoad({ filter: /miccolamia22679Redirects\.mjs$/ }, () => ({
+        contents: 'export const queueMiccolamiaRedirects = () => new Set();', loader: 'js',
+      }));
     } }],
   });
   const run = runBundledGenerator(fixture, fakeGenerator, bundle);
@@ -199,6 +208,15 @@ test('日本語メタ生成も写真のある短いプロフィールには本�
       // These synthetic plant-only fixtures contain no archived insect owners.
       builder.onLoad({ filter: /structural7Redirects\.mjs$/ }, () => ({
         contents: 'export const queueStructural7Redirects = () => new Set();', loader: 'js',
+      }));
+      builder.onLoad({ filter: /toyamaiRedirects\.mjs$/ }, () => ({
+        contents: 'export const queueToyamaiRedirects = () => new Set();', loader: 'js',
+      }));
+      builder.onLoad({ filter: /scolytinae2Redirects\.mjs$/ }, () => ({
+        contents: 'export const queueScolytinae2Redirects = () => new Set();', loader: 'js',
+      }));
+      builder.onLoad({ filter: /miccolamia22679Redirects\.mjs$/ }, () => ({
+        contents: 'export const queueMiccolamiaRedirects = () => new Set();', loader: 'js',
       }));
     } }],
   });
