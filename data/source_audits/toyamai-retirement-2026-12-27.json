@@ -1,0 +1,311 @@
+{
+  "base": "1c67caafb0881bf74c261fb831c11b38bdbd6878 (I/H/N/P bytes same as 58fd8ae)",
+  "proposal": "not applied; one old I retirement and one target synonym field amendment; historical evidence source note preserved only in retirement ledger (not copied misleadingly to biological notes)",
+  "old": {
+    "before": {
+      "insect_id": "species-21798",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "toyamai",
+      "subspecies": "",
+      "author": "Y.Kurosawa",
+      "year": "1985",
+      "japanese_name": "",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus toyamai Y.Kurosawa, 1985",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": "日本列島の甲虫全種目録(2026)参照。"
+    },
+    "sha_before": "d76e715b5df7130b8ed5a6b708d05fbc7f250be186705328d396c4cf00c51766",
+    "after": null,
+    "H": [],
+    "N": [],
+    "original_index": 3443,
+    "original_line": "species-21798,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,toyamai,,Y.Kurosawa,1985,,,,,\"Agrilus toyamai Y.Kurosawa, 1985\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+  },
+  "target": {
+    "before": {
+      "insect_id": "species-10084",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "ventricosus",
+      "subspecies": "",
+      "author": "Fairmaire",
+      "year": "1888",
+      "japanese_name": "トオヤマシラホシナガタマムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus ventricosus Fairmaire, 1888",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "sha_before": "27a9eb173f9bd2006fe214d3efeb3ce22d7496a852ea8c578ba4f160fa6f7d48",
+    "after": {
+      "insect_id": "species-10084",
+      "family": "Buprestidae",
+      "family_jp": "タマムシ科",
+      "subfamily": "Agrilinae",
+      "subfamily_jp": "ナガタマムシ亜科",
+      "tribe": "Agrilini",
+      "tribe_jp": "",
+      "genus": "Agrilus",
+      "subgenus": "",
+      "species": "ventricosus",
+      "subspecies": "",
+      "author": "Fairmaire",
+      "year": "1888",
+      "japanese_name": "トオヤマシラホシナガタマムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Agrilus ventricosus Fairmaire, 1888",
+      "synonyms": "Agrilus toyamai Y.Kurosawa, 1985",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "sha_after": "5000979f55b76933ffee2551e79092e85ee60d4f50a84f978062b8944125eb8d",
+    "original_index": 1117,
+    "original_line": "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",,,\r\n",
+    "proposed_line": "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",\"Agrilus toyamai Y.Kurosawa, 1985\",,\r\n",
+    "H": [
+      {
+        "row": {
+          "record_id": "hostplant-004610",
+          "insect_id": "species-10084",
+          "plant_name": "エゾエノキ",
+          "plant_family": "アサ科",
+          "observation_type": "",
+          "plant_part": "",
+          "life_stage": "",
+          "reference": "日本産タマムシ大図鑑",
+          "notes": ""
+        },
+        "sha_before": "e64473a52f2ea9195a539bb2bfa9ea2c48337daef33c2ec1ec2965dcfa693be3",
+        "sha_after": "e64473a52f2ea9195a539bb2bfa9ea2c48337daef33c2ec1ec2965dcfa693be3"
+      }
+    ],
+    "N": [
+      {
+        "row": {
+          "record_id": "note-tamamushi-10084-ecology-c33f5d04ab06",
+          "insect_id": "species-10084",
+          "note_type": "生態情報",
+          "content": "山間部のエゾエノキの太い幹に飛来するが少ない。",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "139",
+          "year": "2013"
+        },
+        "sha_before": "072307389b8cfe3b49cb952150e20590e7599e4ead5a56581bbad8bee2042415",
+        "sha_after": "072307389b8cfe3b49cb952150e20590e7599e4ead5a56581bbad8bee2042415"
+      },
+      {
+        "row": {
+          "record_id": "note-tamamushi-10084-emergence-a7b6c88d31fc",
+          "insect_id": "species-10084",
+          "note_type": "出現時期",
+          "content": "7〜8月",
+          "reference": "日本産タマムシ大図鑑",
+          "page": "139",
+          "year": "2013"
+        },
+        "sha_before": "4658dedeefa78cc0cdfeb7b443ca969b632b4ae2c31cead4966c73bad2deac82",
+        "sha_after": "4658dedeefa78cc0cdfeb7b443ca969b632b4ae2c31cead4966c73bad2deac82"
+      }
+    ]
+  },
+  "raw_table": {
+    "before_sha256": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+    "proposed_sha256": "014c86e93b19176adefe32537564b8dc91628cc145a557e725cf4815785fdb53",
+    "before_count": 10073,
+    "proposed_count": 10072,
+    "unchanged_tables": {
+      "plant_profiles": {
+        "sha256": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+        "rows": 4884
+      },
+      "general_notes": {
+        "sha256": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+        "rows": 9634
+      },
+      "hostplants": {
+        "sha256": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+        "rows": 22169
+      },
+      "plant_species_identification": {
+        "sha256": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+        "rows": 18
+      }
+    },
+    "before_rows_sha256": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
+    "proposed_rows_sha256": "84995a75fa14dd29df8f65e84024327d15b493388686424d7bb58c85efdcb291"
+  },
+  "raw_dependent_owner_counts": {
+    "species-21798": {
+      "hostplants": 0,
+      "general_notes": 0
+    },
+    "species-10084": {
+      "hostplants": 1,
+      "general_notes": 2
+    }
+  },
+  "source": {
+    "original": "Jendek 1995 Entomological Problems 26(2):137–150, p144 PDF8 https://zoo.sav.sk/jendek/myweb/PDF/4.pdf#page=8; syn. nov. under Agrilus ventricosus. Author did not examine toyamai types; used original description and illustration. PDF SHA256 36e1a40c422ef49c69d48ce4496d2650e035820753f6772aae47aa76fe74c860.",
+    "current": "Suzuki 日本列島の甲虫全種目録 2026 17.4 item91 corroborates. Original description of toyamai not independently obtained."
+  },
+  "routes": [
+    {
+      "locale": "ja",
+      "route": "/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/",
+      "outputPath": "/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/index.html",
+      "target": "/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "before": {
+        "path": "/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/",
+        "http": 200,
+        "canonical": [
+          "https://orau98.github.io/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/"
+        ],
+        "title": [
+          "Agrilus toyamai（タマムシ科）の分類・生態 - タマムシ図鑑"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        ]
+      }
+    },
+    {
+      "locale": "ja",
+      "route": "/beetle/Agrilus%20toyamai/",
+      "outputPath": "/beetle/Agrilus%20toyamai/index.html",
+      "target": "/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "before": {
+        "path": "/beetle/Agrilus%20toyamai/",
+        "http": 200,
+        "canonical": [
+          "https://orau98.github.io/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/"
+        ],
+        "title": [
+          "Agrilus toyamai（タマムシ科）の分類・生態 - タマムシ図鑑"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        ]
+      }
+    },
+    {
+      "locale": "ja",
+      "route": "/meta/beetle/species-21798.html",
+      "outputPath": "/meta/beetle/species-21798.html",
+      "target": "/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "before": {
+        "path": "/meta/beetle/species-21798.html",
+        "http": 200,
+        "canonical": [
+          "https://orau98.github.io/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/"
+        ],
+        "title": [
+          "Agrilus toyamai（タマムシ科）の分類・生態 - タマムシ図鑑"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "route": "/en/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/",
+      "outputPath": "/en/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/index.html",
+      "target": "/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "before": {
+        "path": "/en/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/",
+        "http": 200,
+        "canonical": [
+          "https://orau98.github.io/en/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/"
+        ],
+        "title": [
+          "Agrilus toyamai | Jewel Beetle profile from Japan"
+        ],
+        "robots": [
+          "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "route": "/en/beetle/Agrilus%20toyamai/",
+      "outputPath": "/en/beetle/Agrilus%20toyamai/index.html",
+      "target": "/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "before": {
+        "path": "/en/beetle/Agrilus%20toyamai/",
+        "http": 200,
+        "canonical": [
+          "https://orau98.github.io/en/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/"
+        ],
+        "title": [
+          "Agrilus toyamai | Jewel Beetle profile from Japan"
+        ],
+        "robots": [
+          "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "route": "/en/meta/beetle/agrilus-toyamai-y-kurosawa-1985.html",
+      "outputPath": "/en/meta/beetle/agrilus-toyamai-y-kurosawa-1985.html",
+      "target": "/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "canonical": "https://orau98.github.io/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+      "before": {
+        "path": "/en/meta/beetle/agrilus-toyamai-y-kurosawa-1985.html",
+        "http": 200,
+        "canonical": [
+          "https://orau98.github.io/en/beetle/Agrilus%20toyamai%20Y.Kurosawa%2C%201985/"
+        ],
+        "robots": [
+          "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        ],
+        "html_sha": "0a7b70b1bffa00dbe857923ec21f05edd18963846581b4fa30b199d2de101570"
+      }
+    }
+  ],
+  "target_en_meta": {
+    "path": "/en/meta/beetle/agrilus-ventricosus-fairmaire-1888.html",
+    "http": 200,
+    "canonical": "https://orau98.github.io/en/beetle/%E3%83%88%E3%82%AA%E3%83%A4%E3%83%9E%E3%82%B7%E3%83%A9%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%82%BF%E3%83%9E%E3%83%A0%E3%82%B7/",
+    "html_sha": "599d4f15745d96119422ac12a0b2bd935b51503bed2c5587f092bce2db7eb67a"
+  },
+  "probe404": [
+    "/beetle/species-21798/",
+    "/beetle/Agrilus%20ventricosus%20Fairmaire%2C%201888/",
+    "/beetle/species-10084/",
+    "/en/beetle/species-21798/",
+    "/en/beetle/Agrilus%20ventricosus%20Fairmaire%2C%201888/",
+    "/en/beetle/species-10084/",
+    "/en/meta/beetle/species-21798.html",
+    "/en/meta/beetle/species-10084.html",
+    "/en/meta/beetle/agrilus-toyamai.html"
+  ],
+  "preservation": "Current target H1/N2 exact unchanged; no old H/N or positive image/Instagram manifest match; source note retained in old original archived row. No invented historical route. JA old canon observed in sitemap. No strict credit."
+}

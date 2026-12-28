@@ -54,9 +54,11 @@ export function buildLegacyRedirectHtml({
     const target = new URL(targetUrl);
     const prefix = lang === 'en' ? '/en/' : '/';
     const allowedPath = new RegExp(`^${prefix}(?:moth|leafbeetle)/[^/]+/$`);
+    // The verified Agrilus toyamai retirement allows only its exact surviving beetle path.
+    const toyamaiTarget = prefix + 'beetle/' + encodeURIComponent('トオヤマシラホシナガタマムシ') + '/';
     if (redirectKind !== 'taxonomy-merge' || noindex || !['ja','en'].includes(lang)
       || target.origin !== BASE_ORIGIN || target.username || target.password
-      || target.search || target.hash || !allowedPath.test(target.pathname)
+      || target.search || target.hash || !(allowedPath.test(target.pathname) || target.pathname === toyamaiTarget)
       || /%(?:2f|5c|00)/i.test(target.pathname)) {
       throw new Error('Unsafe structural redirect target: ' + targetUrl);
     }

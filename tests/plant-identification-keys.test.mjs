@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
@@ -102,6 +103,46 @@ test('別文献の18種は学名を照合し、見分け方の原資料と分布
   }
   const changed = profiles.map(p => p.plant_name === 'イチイ' ? { ...p, scientific_name: 'Taxus baccata' } : p);
   assert.throws(() => attachPlantIdentificationKeys(changed), /種別資料/);
+});
+
+
+test('アカギモドキの単票にない花序の記述だけを取り除き、既存原典と確認履歴を保持する', () => {
+  const audit = JSON.parse(readFileSync(new URL('../data/source_audits/plant-species-identification-2026-12-27.json', import.meta.url), 'utf8'));
+  const sha = value => createHash('sha256').update(value).digest('hex');
+  const rowSha = row => sha(JSON.stringify(Object.fromEntries(Object.keys(row).sort().map(key => [key, row[key]]))));
+  const [review] = audit.reviews.filter(row => row.source_scope_correction);
+  assert.equal(audit.reviews.filter(row => row.source_scope_correction).length, 1);
+  assert.equal(review.profile_id, 'plant-profile-002764');
+  assert.equal(review.source_pdf_sha256, 'ec6b11f569f91d38e984230ef7d79b2cfd6cace7272fcec401a6a31943414a23');
+  const correction = review.source_scope_correction;
+  const row = species.find(record => record.profile_id === review.profile_id);
+  assert.equal(row.text, '葉にはつやがあり、ふつう3枚の小葉からなる。小葉の縁は波打ち、ぎざぎざがある。白い花は直径約3mmと小さい。');
+  assert.equal(rowSha(row), correction.current_row_sha256);
+  assert.equal(rowSha({ ...row, text: correction.prior_text }), correction.prior_row_sha256);
+  const csv = read('plant_species_identification.csv');
+  assert.equal(sha(csv), audit.sha256);
+  assert.equal(csv.split(row.text).length, 2);
+  const prior = csv.replace(row.text, correction.prior_text);
+  assert.equal(sha(prior), correction.prior_file_sha256);
+  assert.equal(prior.replace(correction.prior_text, row.text), csv);
+  assert.equal(row.url, 'https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/attach/pdf/syokubutusi_1-145.pdf#page=1');
+  const profile = plantDetails[row.plant_name].profile;
+  assert.equal(profile.identification.text, row.text);
+  const { plantDetailsLite, profileBuckets } = splitPlantProfiles(plantDetails);
+  const generated = profileBuckets[plantDetailsLite[row.plant_name].profile - 1][row.plant_name];
+  assert.deepEqual(generated.identification, profile.identification);
+  for (const english of [false, true]) {
+    const { paragraphs } = plantProfilePresentation(buildPlantProfileFacts(profile, english), english);
+    assert.equal(paragraphs.join('\n'), row.text);
+    assert.doesNotMatch(paragraphs.join('\n'), /房状/);
+    const refs = plantProfileReferences(profile, english);
+    assert.equal(refs.length, 2);
+    assert.equal(refs[0].url, row.url);
+  }
+  const html = renderPlantProfileSections(row.plant_name, { profile });
+  assert.ok(html.includes(row.text));
+  assert.doesNotMatch(html, /房状/);
+  assert.ok(html.includes(escapeHtml(row.url)));
 });
 
 test('アカガシは葉の見分け方を二段落で示し、出典を1冊にまとめる', () => {

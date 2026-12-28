@@ -213,6 +213,18 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Exact historical combinations; preserve published URLs and direct scientific aliases.
+  "species-1020": { names: ["Pachyrhabda aurea Terada, 2016", "Pachyrhabda aurea"], metaSlug: "pachyrhabda-aurea-terada-2016" },
+  "species-1021": { names: ["Pachyrhabda fuscimaculata Terada, 2016", "Pachyrhabda fuscimaculata"], metaSlug: "pachyrhabda-fuscimaculata-terada-2016" },
+  "species-1024": { names: ["Pachyrhabda vaginivella Terada, 2016", "Pachyrhabda vaginivella"], metaSlug: "pachyrhabda-vaginivella-terada-2016" },
+  "species-1025": { names: ["Pachyrhabda argyrocosmos Terada, 2016", "Pachyrhabda argyrocosmos"], metaSlug: "pachyrhabda-argyrocosmos-terada-2016" },
+  "species-1027": { names: ["Calicotis biserraticola Terada, 2016", "Calicotis biserraticola"], metaSlug: "calicotis-biserraticola-terada-2016" },
+  // Charaea: verified former combinations, stable owner IDs.
+  'species-H343': { names: ["Taphinellina akkoae (Chûjô, 1954)", "Taphinellina akkoae"], metaSlug: 'taphinellina-akkoae' },
+  'species-H345': { names: ["Taphinellina chujoi (Nakane, 1958)", "Taphinellina chujoi"], metaSlug: 'taphinellina-chujoi' },
+  'species-H346': { names: ["Taphinellina cyanea (Jacoby, 1885)", "Taphinellina cyanea"], metaSlug: 'taphinellina-cyanea' },
+  'species-H347': { names: ["Taphinellina flaviventris (Motschulsky, 1861)", "Taphinellina flaviventris"], metaSlug: 'taphinellina-flaviventris' },
+  'species-H349': { names: ["Taphinellina nobyi (Chûjô, 1954)", "Taphinellina nobyi"], metaSlug: 'taphinellina-nobyi' },
   // December 26 original-source corrections: verified former metadata URLs and a spelling-only route.
   'species-H350': { metaSlug: 'theopea-aureoviridis-chujo-1935' },
   'species-2789': { metaSlug: 'ortholepis-atratella' },
@@ -449,7 +461,7 @@ const previousTaxonRoutes = {
   'species-21502': { names: ['ナナカマドハマキアブラムシ (新称)'] },
   'species-21503': { names: ['イソマツヒゲナガアブラムシ (新称)'] },
   'species-21506': { names: ['イワスラビコブアブラムシ (新称)'] },
-  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)'] },
+  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)', 'ムカゴトラノオミゾアブラムシ'], metaSlug: 'trichosiphonaphis-trichosiphonaphis-polygoni' },
   'species-21516': { names: ['リヤオニンコブアブラムシ (新称)'] },
   'species-21520': { names: ['ササキコブアブラムシ (サクラフシアブラムシ)'] },
   'species-21523': { names: ['ヒメムカシヨモギヒゲナガアブラムシ (ビンボウグサヒゲナガアブラムシ)'] },

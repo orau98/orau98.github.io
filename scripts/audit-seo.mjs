@@ -16,6 +16,9 @@ import {
   parseAttributes,
 } from './lib/htmlHead.mjs';
 import { verifyStructural7HreflangOwners } from './lib/structural7Hreflang.mjs';
+import { verifyToyamaiHreflangOwners } from './lib/toyamaiHreflang.mjs';
+import { verifyMiccolamiaHreflangOwners } from './lib/miccolamiaHreflang.mjs';
+import { verifyScolytinae2HreflangOwners, verifyScolytinae2NoindexCleanRedirects } from './lib/scolytinae2Hreflang.mjs';
 import { SITEMAP_LASTMOD_FILENAME, toSitemapLastmodKey } from './lib/sitemapLastmod.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -181,6 +184,7 @@ const validateHtml = (filePath, html, options = {}) => {
   }
 };
 
+let exactNoindexCleanAliases = new Set();
 const validateLegacyRedirectHtml = (filePath, html) => {
   const relativePath = path.relative(ROOT, filePath);
   const distRelativePath = path.relative(DIST_DIR, filePath).split(path.sep).join('/');
@@ -193,7 +197,9 @@ const validateLegacyRedirectHtml = (filePath, html) => {
     /^(?:en\/)?(?:moth|butterfly|beetle|longhornbeetle|barkbeetle|leafbeetle|aphid)\/.+\/index\.html$/u.test(distRelativePath) ||
     /^(?:en\/)?guides\//u.test(distRelativePath) ||
     redirectKind === 'taxonomy-merge';
-  if (isCrawlableMigration) {
+  if (exactNoindexCleanAliases.has(distRelativePath)) {
+    ensure(robots.includes('noindex'), `${relativePath}: sealed historical clean alias must remain noindex`);
+  } else if (isCrawlableMigration) {
     ensure(!robots.includes('noindex'), `${relativePath}: permanent public redirect must be crawlable`);
   } else {
     ensure(robots.includes('noindex'), `${relativePath}: legacy alias redirect must be noindex`);
@@ -668,6 +674,19 @@ try {
     },
   });
   for (const [href, owner] of owners) hreflangPageStates.set(href, owner);
+  const toyamaiOwners = verifyToyamaiHreflangOwners({
+    recordsByPath: hreflangRecordsByPath, pageStates: hreflangPageStates,
+    indexableRecords: hreflangRecords,
+    readCleanHref: href => {
+      const target = resolveSitePathToDistPath(href);
+      return target && fs.existsSync(target) ? readFile(target) : '';
+    },
+  });
+  for (const [href, owner] of toyamaiOwners) hreflangPageStates.set(href, owner);
+  const scolytinaeOwners=verifyScolytinae2HreflangOwners({recordsByPath:hreflangRecordsByPath,pageStates:hreflangPageStates,indexableRecords:hreflangRecords,readCleanHref:href=>{const target=resolveSitePathToDistPath(href);return target&&fs.existsSync(target)?readFile(target):'';}});
+  for(const [href,owner] of scolytinaeOwners)hreflangPageStates.set(href,owner);
+  const miccolamiaOwners=verifyMiccolamiaHreflangOwners({recordsByPath:hreflangRecordsByPath,pageStates:hreflangPageStates,indexableRecords:hreflangRecords,readCleanHref:href=>{const target=resolveSitePathToDistPath(href);return target&&fs.existsSync(target)?readFile(target):'';}});
+  for(const [href,owner] of miccolamiaOwners)hreflangPageStates.set(href,owner);
 } catch (error) {
   ensure(false, error.message);
 }
@@ -741,6 +760,14 @@ for (const hubPath of hubShellRelativePaths) {
   }
 }
 
+try {
+  exactNoindexCleanAliases=verifyScolytinae2NoindexCleanRedirects({
+    readRoute:route=>{const file=path.join(DIST_DIR,route);return fs.existsSync(file)?readFile(file):'';},
+    readCleanHref:href=>{const file=resolveSitePathToDistPath(href);return file&&fs.existsSync(file)?readFile(file):'';},
+  });
+} catch(error) {
+  ensure(false,error.message);
+}
 let legacyRedirectFilesCount = 0;
 for (const relativeDir of legacyRouteDirs) {
   const dirPath = path.join(DIST_DIR, relativeDir);

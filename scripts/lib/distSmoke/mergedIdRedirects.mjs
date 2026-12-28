@@ -5,6 +5,7 @@ import { slugifyScientificLabel } from '../englishNaming.mjs';
 import { loadKamikiriMergedTaxonRedirects } from '../kamikiriAuditRedirects.mjs';
 import { loadButterflyMergedTaxonRedirects, loadLeafBeetleMergedTaxonRedirects } from '../mergedTaxonRedirects.mjs';
 import { hasNoindexRobotsMeta } from '../metaPageLinks.mjs';
+import { readScolytinae2Audit } from '../scolytinae2History.mjs';
 import { DIST_DIR, ROOT, assert, readDistJson, readDistText, readPublicText } from './artifacts.mjs';
 import { assertLegacyMetaCompatibility } from './pageAssertions.mjs';
 
@@ -220,6 +221,28 @@ const checkDeletedGlaphyraName = () => {
   );
 };
 
+const checkScolytinae2Redirects = (englishInsectRoutes) => {
+  const f=readScolytinae2Audit();
+  const runtimeIds=new Set(readDistJson('assets/data-lite/barkbeetles.json').map(r=>r.id));
+  const sitemap={ja:readDistText('sitemap-barkbeetle.xml'),en:readDistText('sitemap-en-barkbeetle.xml')};
+  for(const old of f.table.retired){
+    assert(!runtimeIds.has(old.id)&&runtimeIds.has(old.owner_id),'Scolytinae 2 runtime retirement '+old.id);
+    assert(!englishInsectRoutes[old.id],'Scolytinae 2 retired English route map '+old.id);
+  }
+  for(const r of f.redirects){
+    const file=decodeURIComponent(r.outputPath).slice(1),html=readDistText(file);
+    assert(html.includes('name="x-redirect-kind" content="taxonomy-merge"'),'Scolytinae 2 redirect marker '+file);
+    assert(hasNoindexRobotsMeta(html),'Scolytinae 2 obsolete redirect must be noindex '+file);
+    assert(html.includes('rel="canonical" href="'+r.canonical+'"'),'Scolytinae 2 exact canonical '+file);
+    assert(!sitemap[r.locale].includes(r.route),'Scolytinae 2 obsolete URL in sitemap '+r.route);
+  }
+  for(const r of f.survivorRoutes){
+    const file=decodeURIComponent(r.route).slice(1)+(r.route.endsWith('/')?'index.html':'');
+    const html=readDistText(file);
+    assert(!hasNoindexRobotsMeta(html)&&html.includes('rel="canonical" href="'+r.canonical+'"'),'Scolytinae 2 live owner must retain indexable canonical '+file);
+  }
+};
+
 export const checkMergedIdRedirects = (englishInsectRoutes) => {
   checkMergedSpecies({
     redirects: loadKamikiriMergedTaxonRedirects(KAMIKIRI_AUDIT_PATH),
@@ -241,4 +264,5 @@ export const checkMergedIdRedirects = (englishInsectRoutes) => {
   });
   checkMergedButterflies(englishInsectRoutes);
   checkDeletedGlaphyraName();
+  checkScolytinae2Redirects(englishInsectRoutes);
 };

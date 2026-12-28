@@ -40,6 +40,7 @@ async function loadBaseline(t) {
   for (const rel of [
     'scripts/lib/dataLiteBuilders.mjs',
     'src/utils/hostResource.js',
+    'src/utils/sourceNonfeedingEvidence.js',
     'src/utils/flowerVisitPlants.js',
     'src/utils/plantNameUtils.js',
     'src/utils/plantListMerge.js',

@@ -1,0 +1,501 @@
+{
+  "parent": "1c67caafb0881bf74c261fb831c11b38bdbd6878",
+  "scope": "Five independently evidenced Charaea genus combinations; no original name-bearing authorship or dates changed. Old valid combinations are preserved as searchable former names per existing synonyms field convention, not five extra biological species synonym claims. Historical meta slug pinned; canonical Japanese path unchanged. H348 HOLD, SC merges excluded.",
+  "before_file_sha256": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+  "after_file_sha256": "43e705fa0cf43a59bdcb211774992e0aaa550023e101e61f66d40dbca5eeb9f5",
+  "row_count": 10073,
+  "protected_csv_sha256": {
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "normalized_data/plant_species_identification.csv": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+    "normalized_data/general_notes.csv": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+    "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+    "normalized_data/hostplants.csv": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+    "public/general_notes.csv": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+    "public/hostplants.csv": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062"
+  },
+  "rows": [
+    {
+      "id": "species-H343",
+      "line_index": 9043,
+      "before": {
+        "insect_id": "species-H343",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Taphinellina",
+        "subgenus": "",
+        "species": "akkoae",
+        "subspecies": "",
+        "author": "(Chûjô)",
+        "year": "1954",
+        "japanese_name": "ハラマダラヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Taphinellina akkoae (Chûjô, 1954)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H343",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Charaea",
+        "subgenus": "",
+        "species": "akkoae",
+        "subspecies": "",
+        "author": "(Chûjô)",
+        "year": "1954",
+        "japanese_name": "ハラマダラヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Charaea akkoae (Chûjô, 1954)",
+        "synonyms": "Taphinellina akkoae (Chûjô, 1954)",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha256": "fec5609834826fcd50924f36d2d07a537caaba761927dee59b92afb31d3c16ae",
+      "after_sha256": "90e8030c3720eb447a1ea7259afd49f1ce216c18a333230bcc5b48ecf0b9c6b5",
+      "before_line": "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Taphinellina akkoae (Chûjô, 1954)\",,,\r\n",
+      "after_line": "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Charaea akkoae (Chûjô, 1954)\",\"Taphinellina akkoae (Chûjô, 1954)\",,\r\n",
+      "before_line_sha256": "6a222fea328204963e9bff8bda1d5cfefe9e9ba8f6af69ba98af0285438e4b4f",
+      "after_line_sha256": "4e907b475c74aac46ec49d3aa1508de606b07780853e1fca4138d33cee1a866b",
+      "H": [
+        [
+          "hostplant-900813",
+          "ed106a3514c23ea174ebd695c2c8041ea35ef88014da3eff286e5b2750e22ab0"
+        ]
+      ],
+      "N": [
+        [
+          "note-20260508-hostecology-063",
+          "41fa1c105869a7b61ebca11ae62bca3c3a31514d3218455ec5cbcd73d64d19c5"
+        ]
+      ],
+      "route": {
+        "old_meta_slug": "taphinellina-akkoae",
+        "current_name_slug": "charaea-akkoae",
+        "names": [
+          "Taphinellina akkoae (Chûjô, 1954)",
+          "Taphinellina akkoae"
+        ],
+        "ja_name": "ハラマダラヒメハムシ"
+      }
+    },
+    {
+      "id": "species-H345",
+      "line_index": 9045,
+      "before": {
+        "insect_id": "species-H345",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Taphinellina",
+        "subgenus": "",
+        "species": "chujoi",
+        "subspecies": "",
+        "author": "(Nakane)",
+        "year": "1958",
+        "japanese_name": "ニセキバラヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Taphinellina chujoi (Nakane, 1958)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H345",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Charaea",
+        "subgenus": "",
+        "species": "chujoi",
+        "subspecies": "",
+        "author": "(Nakane)",
+        "year": "1958",
+        "japanese_name": "ニセキバラヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Charaea chujoi (Nakane, 1958)",
+        "synonyms": "Taphinellina chujoi (Nakane, 1958)",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha256": "952bc3b7b2ecee3c6fef2c6d1a4b7a11d8127fc92e9339c68c1b68d1dfbf330d",
+      "after_sha256": "4d6fd9e6980686bd6dbafc214a52fdb8bdd7f2f4111cd2b8a8a36bbe0b43f705",
+      "before_line": "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Taphinellina chujoi (Nakane, 1958)\",,,\r\n",
+      "after_line": "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Charaea chujoi (Nakane, 1958)\",\"Taphinellina chujoi (Nakane, 1958)\",,\r\n",
+      "before_line_sha256": "878fb6f2a915d99a53eab68830da1027a2ac7e19dbe88167484fa4f6a26a7730",
+      "after_line_sha256": "a2787028f6e958f9e6e5f657dbb405c15b8cb99e2dfd3de1dfe9bdfb752949bb",
+      "H": [
+        [
+          "hostplant-900814",
+          "10526baec8dd6e7d38a32289d2dfbf769f928d046eede5e2c2dd4d23c6a1dc98"
+        ],
+        [
+          "hostplant-host-audit-20261204-hamushi5-senninso",
+          "6f90c49ddbf632bf0be6c9022a6a75819d42602ef2e394ad445dc280adb41b22"
+        ],
+        [
+          "hostplant-host-audit-20261204-hamushi5-utsugi-group",
+          "f6e6dca68a428d61331e77fa85135a8e227d2950e2263cb9402e2e9c68c928b0"
+        ]
+      ],
+      "N": [
+        [
+          "note-20260508-hostecology-064",
+          "5cf4d2ebd83655dc666c9fd76838c967795ba046954401e69a3be90d871a9c9c"
+        ]
+      ],
+      "route": {
+        "old_meta_slug": "taphinellina-chujoi",
+        "current_name_slug": "charaea-chujoi",
+        "names": [
+          "Taphinellina chujoi (Nakane, 1958)",
+          "Taphinellina chujoi"
+        ],
+        "ja_name": "ニセキバラヒメハムシ"
+      }
+    },
+    {
+      "id": "species-H346",
+      "line_index": 9046,
+      "before": {
+        "insect_id": "species-H346",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Taphinellina",
+        "subgenus": "",
+        "species": "cyanea",
+        "subspecies": "",
+        "author": "(Jacoby)",
+        "year": "1885",
+        "japanese_name": "ハラグロヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Taphinellina cyanea (Jacoby, 1885)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H346",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Charaea",
+        "subgenus": "",
+        "species": "cyanea",
+        "subspecies": "",
+        "author": "(Jacoby)",
+        "year": "1885",
+        "japanese_name": "ハラグロヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Charaea cyanea (Jacoby, 1885)",
+        "synonyms": "Taphinellina cyanea (Jacoby, 1885)",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha256": "f092b933a8b663593220cfe33d207229cc040673a76557e8b687bdc340aed7a9",
+      "after_sha256": "95264bd2c5cb9f9875f29e3bbbbbd0b88bd6fd66fef09afbb436bf44ae612ef5",
+      "before_line": "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Taphinellina cyanea (Jacoby, 1885)\",,,\r\n",
+      "after_line": "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Charaea cyanea (Jacoby, 1885)\",\"Taphinellina cyanea (Jacoby, 1885)\",,\r\n",
+      "before_line_sha256": "f40d9badcebcd950ee10ee93697615a25ca409bc3fbc6b906a15bbc536db8e7d",
+      "after_line_sha256": "091f314ed72ab3025f365a3d94fc61cb52e99227ba940431f6f839e19abd52f1",
+      "H": [
+        [
+          "hostplant-006810",
+          "888dd90acfa41c973ef585bf0cf6c3fd089f7522ef8e9a724d6f12e0cf1b3ef9"
+        ],
+        [
+          "hostplant-006811",
+          "6c9f68edf4bcf0b4229bd3bdc65664ae14ca269669fac67b3140e52b746e1c67"
+        ],
+        [
+          "hostplant-006812",
+          "5eac7ee369d6f0323a31507ba8a94be8f862ecb309e00345393815f8f02ee0dc"
+        ],
+        [
+          "hostplant-006813",
+          "165daf56cea97c89ab25b47c4c65dd8d3b212efb885f5b590e9127edaab7658a"
+        ]
+      ],
+      "N": [
+        [
+          "note-000374",
+          "3dde8fa3240ad3538192a4cf73f345f2961b98469fb2fa97d07fff4ab85f52ae"
+        ]
+      ],
+      "route": {
+        "old_meta_slug": "taphinellina-cyanea",
+        "current_name_slug": "charaea-cyanea",
+        "names": [
+          "Taphinellina cyanea (Jacoby, 1885)",
+          "Taphinellina cyanea"
+        ],
+        "ja_name": "ハラグロヒメハムシ"
+      }
+    },
+    {
+      "id": "species-H347",
+      "line_index": 9047,
+      "before": {
+        "insect_id": "species-H347",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Taphinellina",
+        "subgenus": "",
+        "species": "flaviventris",
+        "subspecies": "",
+        "author": "(Motschulsky)",
+        "year": "1861",
+        "japanese_name": "キバラヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Taphinellina flaviventris (Motschulsky, 1861)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H347",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Charaea",
+        "subgenus": "",
+        "species": "flaviventris",
+        "subspecies": "",
+        "author": "(Motschulsky)",
+        "year": "1861",
+        "japanese_name": "キバラヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Charaea flaviventris (Motschulsky, 1861)",
+        "synonyms": "Taphinellina flaviventris (Motschulsky, 1861)",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha256": "460479ffdbb8e13bafc0843f7ede200bfa79dfde806f189a6ef1342b8cd28efb",
+      "after_sha256": "d3a2d78528b1cc0b83b612e91743a5eaf30e6a96ca87f9b01e87a5af9831a248",
+      "before_line": "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Taphinellina flaviventris (Motschulsky, 1861)\",,,\r\n",
+      "after_line": "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Charaea flaviventris (Motschulsky, 1861)\",\"Taphinellina flaviventris (Motschulsky, 1861)\",,\r\n",
+      "before_line_sha256": "3403ab113c74432f8774e8a50b6614899838a9352653d3b99a9f6625a07adb04",
+      "after_line_sha256": "056f46c2f78e3c1d82a055092d8f20230188849dcede8c3cfb68b6baa2b91285",
+      "H": [
+        [
+          "hostplant-006815",
+          "3318ab3c5ed87c10a09f819c50c8ae79776619199bc36e20e8b760becef6dedf"
+        ],
+        [
+          "hostplant-900815",
+          "ad3567e8732b31eca219b36042d2fa11b54ffae4a896493f2521216f1af58ea7"
+        ],
+        [
+          "hostplant-hhb-audit-20260712-0090",
+          "5872388b442bc1d3b92c20e74aaf372c8f2193186bbafb3d1a313845f6f9c945"
+        ]
+      ],
+      "N": [
+        [
+          "note-000375",
+          "99acb4bc155b3a966625d412dec5051aaa2ec2589e7b7961e2efde48cde6bbfc"
+        ],
+        [
+          "note-20260508-hostecology-065",
+          "8f70ba54b37f8fa2d94afe83fb59fbb0103cda5bb176f12389fa4aaf5ba5ebed"
+        ]
+      ],
+      "route": {
+        "old_meta_slug": "taphinellina-flaviventris",
+        "current_name_slug": "charaea-flaviventris",
+        "names": [
+          "Taphinellina flaviventris (Motschulsky, 1861)",
+          "Taphinellina flaviventris"
+        ],
+        "ja_name": "キバラヒメハムシ"
+      }
+    },
+    {
+      "id": "species-H349",
+      "line_index": 9049,
+      "before": {
+        "insect_id": "species-H349",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Taphinellina",
+        "subgenus": "",
+        "species": "nobyi",
+        "subspecies": "",
+        "author": "(Chûjô)",
+        "year": "1954",
+        "japanese_name": "オオルリヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Taphinellina nobyi (Chûjô, 1954)",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "after": {
+        "insect_id": "species-H349",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Charaea",
+        "subgenus": "",
+        "species": "nobyi",
+        "subspecies": "",
+        "author": "(Chûjô)",
+        "year": "1954",
+        "japanese_name": "オオルリヒメハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Charaea nobyi (Chûjô, 1954)",
+        "synonyms": "Taphinellina nobyi (Chûjô, 1954)",
+        "changes_since_standard": "",
+        "notes": ""
+      },
+      "before_sha256": "979ffcecc3fca1beb05435d7e6e458b0c7ed516d5c9bd029150e081aafb38b8c",
+      "after_sha256": "ca6941f423a454ab4c4fc46bbe2ead5ed711525b3d9af5220c8ba3bfb430590c",
+      "before_line": "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Taphinellina nobyi (Chûjô, 1954)\",,,\r\n",
+      "after_line": "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Charaea nobyi (Chûjô, 1954)\",\"Taphinellina nobyi (Chûjô, 1954)\",,\r\n",
+      "before_line_sha256": "a8c86afd5a272cbe9d71eb28eaf2d18d54286c2d239df15322dfe49d742391d8",
+      "after_line_sha256": "753ecaf37af9527dc5d1557bad2e58d53cc1f1da6ad7ba833d4a6d5d946e0d08",
+      "H": [],
+      "N": [],
+      "route": {
+        "old_meta_slug": "taphinellina-nobyi",
+        "current_name_slug": "charaea-nobyi",
+        "names": [
+          "Taphinellina nobyi (Chûjô, 1954)",
+          "Taphinellina nobyi"
+        ],
+        "ja_name": "オオルリヒメハムシ"
+      }
+    }
+  ],
+  "hold_H348": {
+    "row": {
+      "insect_id": "species-H348",
+      "family": "Chrysomelidae",
+      "family_jp": "ハムシ科",
+      "subfamily": "Galerucinae",
+      "subfamily_jp": "ヒゲナガハムシ亜科",
+      "tribe": "Luperini",
+      "tribe_jp": "",
+      "genus": "Taphinellina",
+      "subgenus": "",
+      "species": "iniqua",
+      "subspecies": "",
+      "author": "(Weise)",
+      "year": "1889",
+      "japanese_name": "ルリヒラタヒメハムシ",
+      "old_japanese_name": "",
+      "alternative_name": "",
+      "other_names": "",
+      "scientific_name": "Taphinellina iniqua (Weise, 1889)",
+      "synonyms": "",
+      "changes_since_standard": "",
+      "notes": ""
+    },
+    "sha256": "da5d71f6a1b151daf92ccce8e070adcb203e39bac4261e6b2228b32f176eeeab"
+  },
+  "sources": {
+    "formal_genus": {
+      "url": "https://www.cassidae.uni.wroc.pl/Beenen_Two%20Erganoides.pdf#page=2",
+      "page": "Beenen & Lee 2010 Genus 21:258 (PDF2), official original text; direct download failed, no hash",
+      "scope": "Taphinellina junior synonym of Charaea, including explicit flaviventris example."
+    },
+    "japanese_voucher": {
+      "url": "https://coleoptera.sakura.ne.jp/ElytraNS/8%281%29103_113_455Yoshitake7_reprint.pdf#page=6",
+      "page": "Suenaga et al. 2018 Elytra 8(1):108 (PDF6)",
+      "sha256": "475d2ed60d01162c6785c7626fb25a56efce5470d95d1b6066e52b6eca2b0009",
+      "scope": "Explains erroneous CPC 2010 reversal; not species-specific evidence for all 5."
+    },
+    "four_names": {
+      "url": "https://www.nat.museum.ibk.ed.jp/wp-content/uploads/2025/07/1751592907.pdf#page=217",
+      "page": "Print p212 (PDF217)",
+      "sha256": "7218bebb8ee8c75c4deb6bce01c1bb1874833586259ed7529a69a0005595e58c",
+      "scope": "Four accepted names and Japanese labels, H343,H346,H347,H349."
+    },
+    "H345_name": {
+      "url": "https://fncc.pref.fukui.lg.jp/wp-content/uploads/2024/03/Ciconia_Vol.27-65-80.pdf#page=6",
+      "page": "Ciconia 27:65–80, PDF6",
+      "sha256": "d06a71a9f5f4aec6c144ffcdce333e4dd85ea8323a99dcb76c096efab9f97c12",
+      "scope": "Charaea chujoi and existing Japanese name; no author/year in table."
+    },
+    "H345_author_previous_combination": {
+      "url": "https://hbs.bishopmuseum.org/pi/pdf/3%281%29-17-202.pdf#page=43",
+      "page": "Chujo & Kimoto 1961, Pacific Insects 3:159 (PDF43)",
+      "sha256": "6fcd1691a332ada8596ccb711acf81afd4b13bfda23b4ce0e8e5426abb50f686",
+      "scope": "Calomicrus chujoi Nakane 1958 pA309 fig20 cited; 1958 original not accessed, parentheses retained."
+    },
+    "H347_year": "1961 list cites 1860; 2010 formal synonymy and 2025 checklist use 1861. Leave existing 1861 untouched; exact year not newly verified."
+  },
+  "before_rows_sha256": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
+  "after_rows_sha256": "df4f2d19cf539d908854959f21621260c961d54f2d730c54622ef45a6db6fcd3",
+  "technical": {
+    "scripts/lib/previousInsectMetaSlugs.json": {
+      "before_sha256": "edbb30cbe3e4f23377a27401cbc318022408d60bec154fc781d37606f8987aeb",
+      "after_sha256": "5e93e33a8a95f700c2cacc772aafa42c101db522236f2d50e4331cbd8d581883",
+      "offset": 2,
+      "inserted_text": "  \"species-H343\": \"taphinellina-akkoae\",\n  \"species-H345\": \"taphinellina-chujoi\",\n  \"species-H346\": \"taphinellina-cyanea\",\n  \"species-H347\": \"taphinellina-flaviventris\",\n  \"species-H349\": \"taphinellina-nobyi\",\n",
+      "inserted_sha256": "aaf75aa8486a40e2754366f3df8773c1f529f49fdc25de30f310657857fedbe4"
+    },
+    "src/utils/insectScientificName.js": {
+      "before_sha256": "c6257c74d341c4e76ba48a79d2e48772d30efcc78d925e06f68f442393efe22a",
+      "after_sha256": "265a888710c50e0006bdd101e93ed8355a13d1d22409a33758e5b24a642d1c90",
+      "offset": 10852,
+      "inserted_text": "  // Charaea: verified former combinations, stable owner IDs.\n  'species-H343': { names: [\"Taphinellina akkoae (Chûjô, 1954)\", \"Taphinellina akkoae\"], metaSlug: 'taphinellina-akkoae' },\n  'species-H345': { names: [\"Taphinellina chujoi (Nakane, 1958)\", \"Taphinellina chujoi\"], metaSlug: 'taphinellina-chujoi' },\n  'species-H346': { names: [\"Taphinellina cyanea (Jacoby, 1885)\", \"Taphinellina cyanea\"], metaSlug: 'taphinellina-cyanea' },\n  'species-H347': { names: [\"Taphinellina flaviventris (Motschulsky, 1861)\", \"Taphinellina flaviventris\"], metaSlug: 'taphinellina-flaviventris' },\n  'species-H349': { names: [\"Taphinellina nobyi (Chûjô, 1954)\", \"Taphinellina nobyi\"], metaSlug: 'taphinellina-nobyi' },\n",
+      "inserted_sha256": "dcece78c927077d7500bc18d04ef5f7e3df7b8e27843303c3c1634f838639b13"
+    }
+  }
+}

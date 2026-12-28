@@ -1,0 +1,1974 @@
+{
+  "parent": "1c67caafb0881bf74c261fb831c11b38bdbd6878",
+  "order": [
+    "atlas-journal10-current-rebase",
+    "atlas-plantkey-002764-future-draft",
+    "atlas-taxonomy7-future-draft",
+    "atlas-charaea5-future-draft",
+    "atlas-I21509-future-draft",
+    "atlas-toyamai-future-draft",
+    "atlas-sc2-future-draft",
+    "atlas-miccolamia22679-future-draft"
+  ],
+  "files": {
+    "normalized_data/insects.csv": {
+      "before_sha": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+      "after_sha": "7a073c73ee5ffe1cfcf6060f7c359e0c0b0c172f4c32a1f898fe2c92769a49bd",
+      "before_lines": 10074,
+      "after_lines": 10070,
+      "edits": [
+        {
+          "at": 337,
+          "before": [
+            "species-0309,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+          ],
+          "after": [
+            "species-0309,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 337
+        },
+        {
+          "at": 372,
+          "before": [
+            "species-0344,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+          ],
+          "after": [
+            "species-0344,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 372
+        },
+        {
+          "at": 1117,
+          "before": [
+            "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",,,\r\n"
+          ],
+          "after": [
+            "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",\"Agrilus toyamai Y.Kurosawa, 1985\",,\r\n"
+          ],
+          "stages": [
+            "atlas-toyamai-future-draft"
+          ],
+          "afterAt": 1117
+        },
+        {
+          "at": 1212,
+          "before": [
+            "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,aurea,,Terada,2016,アシブサシダマイコガ,,,,\"Pachyrhabda aurea Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,aurea,,(Terada),2016,アシブサシダマイコガ,,,,\"Trigonoda aurea (Terada, 2016)\",\"Pachyrhabda aurea Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1212
+        },
+        {
+          "at": 1213,
+          "before": [
+            "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,fuscimaculata,,Terada,2016,クロテンアシブサシダマイコガ,,,,\"Pachyrhabda fuscimaculata Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,fuscimaculata,,(Terada),2016,クロテンアシブサシダマイコガ,,,,\"Trigonoda fuscimaculata (Terada, 2016)\",\"Pachyrhabda fuscimaculata Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1213
+        },
+        {
+          "at": 1216,
+          "before": [
+            "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,vaginivella,,Terada,2016,チビシダマイコガ,,,,\"Pachyrhabda vaginivella Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceloides,,vaginivella,,(Terada),2016,チビシダマイコガ,,,,\"Thylacosceloides vaginivella (Terada, 2016)\",\"Pachyrhabda vaginivella Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1216
+        },
+        {
+          "at": 1217,
+          "before": [
+            "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,argyrocosmos,,Terada,2016,ギンスジシダマイコガ,,,,\"Pachyrhabda argyrocosmos Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceles,,argyrocosmos,,(Terada),2016,ギンスジシダマイコガ,,,,\"Thylacosceles argyrocosmos (Terada, 2016)\",\"Pachyrhabda argyrocosmos Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1217
+        },
+        {
+          "at": 1219,
+          "before": [
+            "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,biserraticola,,Terada,2016,ヒメシダマイコガ,,,,\"Calicotis biserraticola Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,attiei,,(Guillermet),2011,ヒメシダマイコガ,,,,\"Calicotis attiei (Guillermet, 2011)\",\"Calicotis biserraticola Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1219
+        },
+        {
+          "at": 3280,
+          "before": [
+            "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Trichosiphonaphis,polygoni,,Narzikulov,1953,ムカゴトラノオミゾアブラムシ,,,,\"Trichosiphonaphis (Trichosiphonaphis) polygoni (Narzikulov, 1953)\",,,\r\n"
+          ],
+          "after": [
+            "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Xenomyzus,polygoni,,(van der Goot),1917,タデイボアブラムシ,,,,\"Trichosiphonaphis (Xenomyzus) polygoni (van der Goot, 1917)\",,,\r\n"
+          ],
+          "stages": [
+            "atlas-I21509-future-draft"
+          ],
+          "afterAt": 3280
+        },
+        {
+          "at": 3443,
+          "before": [
+            "species-21798,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,toyamai,,Y.Kurosawa,1985,,,,,\"Agrilus toyamai Y.Kurosawa, 1985\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-toyamai-future-draft"
+          ],
+          "afterAt": 3443
+        },
+        {
+          "at": 4328,
+          "before": [
+            "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+          ],
+          "after": [
+            "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,シロチビコブカミキリ,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,日本列島の甲虫全種目録(2026)参照。\r\n"
+          ],
+          "stages": [
+            "atlas-miccolamia22679-future-draft"
+          ],
+          "afterAt": 4327
+        },
+        {
+          "at": 4329,
+          "before": [
+            "species-22679,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,,palurae,,Takakuwa & N. Ohbayashi,1995,,,,シロチビコブカミキリ,\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-miccolamia22679-future-draft"
+          ],
+          "afterAt": 4328
+        },
+        {
+          "at": 9043,
+          "before": [
+            "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Taphinellina akkoae (Chûjô, 1954)\",,,\r\n"
+          ],
+          "after": [
+            "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Charaea akkoae (Chûjô, 1954)\",\"Taphinellina akkoae (Chûjô, 1954)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9041
+        },
+        {
+          "at": 9045,
+          "before": [
+            "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Taphinellina chujoi (Nakane, 1958)\",,,\r\n"
+          ],
+          "after": [
+            "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Charaea chujoi (Nakane, 1958)\",\"Taphinellina chujoi (Nakane, 1958)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9043
+        },
+        {
+          "at": 9046,
+          "before": [
+            "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Taphinellina cyanea (Jacoby, 1885)\",,,\r\n"
+          ],
+          "after": [
+            "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Charaea cyanea (Jacoby, 1885)\",\"Taphinellina cyanea (Jacoby, 1885)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9044
+        },
+        {
+          "at": 9047,
+          "before": [
+            "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Taphinellina flaviventris (Motschulsky, 1861)\",,,\r\n"
+          ],
+          "after": [
+            "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Charaea flaviventris (Motschulsky, 1861)\",\"Taphinellina flaviventris (Motschulsky, 1861)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9045
+        },
+        {
+          "at": 9049,
+          "before": [
+            "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Taphinellina nobyi (Chûjô, 1954)\",,,\r\n"
+          ],
+          "after": [
+            "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Charaea nobyi (Chûjô, 1954)\",\"Taphinellina nobyi (Chûjô, 1954)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9047
+        },
+        {
+          "at": 9840,
+          "before": [
+            "species-SC240,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Coptodryas,,izuensis,,Murayama,1952,イズキクイムシ,,,,\"Coptodryas izuensis (Murayama, 1952)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.240（2026-07-10参照）。国内分布: HON。国外分布: 記載なし。目録備考: Xyleborus izuensis Murayama, 1952\"\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9838
+        },
+        {
+          "at": 9878,
+          "before": [
+            "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,,\"Microperus quercicola (Eggers, 1926)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+          ],
+          "after": [
+            "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,イズキクイムシ,\"Microperus quercicola (Eggers, 1926)\",\"Coptodryas izuensis (Murayama, 1952); Xyleborus izuensis Murayama, 1952\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+          ],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9875
+        },
+        {
+          "at": 9879,
+          "before": [
+            "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,,\"Planiculus bicolor (Blandford, 1894)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+          ],
+          "after": [
+            "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,アシュウキクイムシ,\"Planiculus bicolor (Blandford, 1894)\",\"Xyleborus ashuensis Murayama, 1954\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+          ],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9876
+        },
+        {
+          "at": 9890,
+          "before": [
+            "species-SC290,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Xyleborus,,ashuensis,,Murayama,1954,アシュウキクイムシ,,,,\"Xyleborus ashuensis Murayama, 1954\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.290（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: 記載なし\"\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9887
+        }
+      ],
+      "solo": {
+        "atlas-taxonomy7-future-draft": {
+          "sha": "fbcbded00fc8b3c0ffbc83abce76f2d6e8577f6af919defe2293d188664bfee0",
+          "edits": [
+            {
+              "at": 337,
+              "before": [
+                "species-0309,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+              ],
+              "after": [
+                "species-0309,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+              ]
+            },
+            {
+              "at": 372,
+              "before": [
+                "species-0344,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+              ],
+              "after": [
+                "species-0344,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+              ]
+            },
+            {
+              "at": 1212,
+              "before": [
+                "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,aurea,,Terada,2016,アシブサシダマイコガ,,,,\"Pachyrhabda aurea Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,aurea,,(Terada),2016,アシブサシダマイコガ,,,,\"Trigonoda aurea (Terada, 2016)\",\"Pachyrhabda aurea Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1213,
+              "before": [
+                "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,fuscimaculata,,Terada,2016,クロテンアシブサシダマイコガ,,,,\"Pachyrhabda fuscimaculata Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,fuscimaculata,,(Terada),2016,クロテンアシブサシダマイコガ,,,,\"Trigonoda fuscimaculata (Terada, 2016)\",\"Pachyrhabda fuscimaculata Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1216,
+              "before": [
+                "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,vaginivella,,Terada,2016,チビシダマイコガ,,,,\"Pachyrhabda vaginivella Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceloides,,vaginivella,,(Terada),2016,チビシダマイコガ,,,,\"Thylacosceloides vaginivella (Terada, 2016)\",\"Pachyrhabda vaginivella Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1217,
+              "before": [
+                "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,argyrocosmos,,Terada,2016,ギンスジシダマイコガ,,,,\"Pachyrhabda argyrocosmos Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceles,,argyrocosmos,,(Terada),2016,ギンスジシダマイコガ,,,,\"Thylacosceles argyrocosmos (Terada, 2016)\",\"Pachyrhabda argyrocosmos Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1219,
+              "before": [
+                "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,biserraticola,,Terada,2016,ヒメシダマイコガ,,,,\"Calicotis biserraticola Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,attiei,,(Guillermet),2011,ヒメシダマイコガ,,,,\"Calicotis attiei (Guillermet, 2011)\",\"Calicotis biserraticola Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "6464a3471eeb25de12152cc36ceab2427f3e9a525f2544de17638f9d8eebb221",
+          "rows_count": 10073
+        },
+        "atlas-toyamai-future-draft": {
+          "sha": "014c86e93b19176adefe32537564b8dc91628cc145a557e725cf4815785fdb53",
+          "edits": [
+            {
+              "at": 1117,
+              "before": [
+                "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",,,\r\n"
+              ],
+              "after": [
+                "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",\"Agrilus toyamai Y.Kurosawa, 1985\",,\r\n"
+              ]
+            },
+            {
+              "at": 3443,
+              "before": [
+                "species-21798,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,toyamai,,Y.Kurosawa,1985,,,,,\"Agrilus toyamai Y.Kurosawa, 1985\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+              ],
+              "after": []
+            }
+          ],
+          "rows_sha": "84995a75fa14dd29df8f65e84024327d15b493388686424d7bb58c85efdcb291",
+          "rows_count": 10072
+        },
+        "atlas-sc2-future-draft": {
+          "sha": "af1e1f82a21b6fac099112d04c80d13d0ac764698979d0daf35c8256a757da9e",
+          "edits": [
+            {
+              "at": 9840,
+              "before": [
+                "species-SC240,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Coptodryas,,izuensis,,Murayama,1952,イズキクイムシ,,,,\"Coptodryas izuensis (Murayama, 1952)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.240（2026-07-10参照）。国内分布: HON。国外分布: 記載なし。目録備考: Xyleborus izuensis Murayama, 1952\"\r\n"
+              ],
+              "after": []
+            },
+            {
+              "at": 9878,
+              "before": [
+                "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,,\"Microperus quercicola (Eggers, 1926)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+              ],
+              "after": [
+                "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,イズキクイムシ,\"Microperus quercicola (Eggers, 1926)\",\"Coptodryas izuensis (Murayama, 1952); Xyleborus izuensis Murayama, 1952\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+              ]
+            },
+            {
+              "at": 9879,
+              "before": [
+                "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,,\"Planiculus bicolor (Blandford, 1894)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+              ],
+              "after": [
+                "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,アシュウキクイムシ,\"Planiculus bicolor (Blandford, 1894)\",\"Xyleborus ashuensis Murayama, 1954\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+              ]
+            },
+            {
+              "at": 9890,
+              "before": [
+                "species-SC290,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Xyleborus,,ashuensis,,Murayama,1954,アシュウキクイムシ,,,,\"Xyleborus ashuensis Murayama, 1954\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.290（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: 記載なし\"\r\n"
+              ],
+              "after": []
+            }
+          ],
+          "rows_sha": "f6829eca5d2d4bc91b98baf63ead9d72155f90c8a693a69634142ccb8c5d444f",
+          "rows_count": 10071
+        },
+        "atlas-charaea5-future-draft": {
+          "sha": "43e705fa0cf43a59bdcb211774992e0aaa550023e101e61f66d40dbca5eeb9f5",
+          "edits": [
+            {
+              "at": 9043,
+              "before": [
+                "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Taphinellina akkoae (Chûjô, 1954)\",,,\r\n"
+              ],
+              "after": [
+                "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Charaea akkoae (Chûjô, 1954)\",\"Taphinellina akkoae (Chûjô, 1954)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9045,
+              "before": [
+                "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Taphinellina chujoi (Nakane, 1958)\",,,\r\n"
+              ],
+              "after": [
+                "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Charaea chujoi (Nakane, 1958)\",\"Taphinellina chujoi (Nakane, 1958)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9046,
+              "before": [
+                "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Taphinellina cyanea (Jacoby, 1885)\",,,\r\n"
+              ],
+              "after": [
+                "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Charaea cyanea (Jacoby, 1885)\",\"Taphinellina cyanea (Jacoby, 1885)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9047,
+              "before": [
+                "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Taphinellina flaviventris (Motschulsky, 1861)\",,,\r\n"
+              ],
+              "after": [
+                "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Charaea flaviventris (Motschulsky, 1861)\",\"Taphinellina flaviventris (Motschulsky, 1861)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9049,
+              "before": [
+                "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Taphinellina nobyi (Chûjô, 1954)\",,,\r\n"
+              ],
+              "after": [
+                "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Charaea nobyi (Chûjô, 1954)\",\"Taphinellina nobyi (Chûjô, 1954)\",,\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "df4f2d19cf539d908854959f21621260c961d54f2d730c54622ef45a6db6fcd3",
+          "rows_count": 10073
+        },
+        "atlas-I21509-future-draft": {
+          "sha": "c5bd5f3999f0f7093d3e7d5c75439da95901b97ba51fc05eaca4bff2468748b6",
+          "edits": [
+            {
+              "at": 3280,
+              "before": [
+                "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Trichosiphonaphis,polygoni,,Narzikulov,1953,ムカゴトラノオミゾアブラムシ,,,,\"Trichosiphonaphis (Trichosiphonaphis) polygoni (Narzikulov, 1953)\",,,\r\n"
+              ],
+              "after": [
+                "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Xenomyzus,polygoni,,(van der Goot),1917,タデイボアブラムシ,,,,\"Trichosiphonaphis (Xenomyzus) polygoni (van der Goot, 1917)\",,,\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "24bfb02a68bbfc3f2f8d0dba404d5edf53ba486086352639c22e1c792583bd1e",
+          "rows_count": 10073
+        },
+        "atlas-miccolamia22679-future-draft": {
+          "sha": "2e69d894fbdea02a9a95c767923c33d4c718a30bec8cee4b09fe352191f01301",
+          "edits": [
+            {
+              "at": 4328,
+              "before": [
+                "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+              ],
+              "after": [
+                "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,シロチビコブカミキリ,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,日本列島の甲虫全種目録(2026)参照。\r\n"
+              ]
+            },
+            {
+              "at": 4329,
+              "before": [
+                "species-22679,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,,palurae,,Takakuwa & N. Ohbayashi,1995,,,,シロチビコブカミキリ,\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n"
+              ],
+              "after": []
+            }
+          ],
+          "rows_sha": "15977dc91212607711f24d7268bd57294770ab3a3ae11373b1ba9d22388b15eb",
+          "rows_count": 10072
+        }
+      },
+      "before_rows_sha": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
+      "after_rows_sha": "b05aecca3474a51cfc2f60c7ce714df6e5186ba866b9955b8e502c612089eaa6",
+      "before_rows": 10073,
+      "after_rows": 10069
+    },
+    "public/insects.csv": {
+      "before_sha": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+      "after_sha": "7a073c73ee5ffe1cfcf6060f7c359e0c0b0c172f4c32a1f898fe2c92769a49bd",
+      "before_lines": 10074,
+      "after_lines": 10070,
+      "edits": [
+        {
+          "at": 337,
+          "before": [
+            "species-0309,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+          ],
+          "after": [
+            "species-0309,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 337
+        },
+        {
+          "at": 372,
+          "before": [
+            "species-0344,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+          ],
+          "after": [
+            "species-0344,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 372
+        },
+        {
+          "at": 1117,
+          "before": [
+            "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",,,\r\n"
+          ],
+          "after": [
+            "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",\"Agrilus toyamai Y.Kurosawa, 1985\",,\r\n"
+          ],
+          "stages": [
+            "atlas-toyamai-future-draft"
+          ],
+          "afterAt": 1117
+        },
+        {
+          "at": 1212,
+          "before": [
+            "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,aurea,,Terada,2016,アシブサシダマイコガ,,,,\"Pachyrhabda aurea Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,aurea,,(Terada),2016,アシブサシダマイコガ,,,,\"Trigonoda aurea (Terada, 2016)\",\"Pachyrhabda aurea Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1212
+        },
+        {
+          "at": 1213,
+          "before": [
+            "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,fuscimaculata,,Terada,2016,クロテンアシブサシダマイコガ,,,,\"Pachyrhabda fuscimaculata Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,fuscimaculata,,(Terada),2016,クロテンアシブサシダマイコガ,,,,\"Trigonoda fuscimaculata (Terada, 2016)\",\"Pachyrhabda fuscimaculata Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1213
+        },
+        {
+          "at": 1216,
+          "before": [
+            "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,vaginivella,,Terada,2016,チビシダマイコガ,,,,\"Pachyrhabda vaginivella Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceloides,,vaginivella,,(Terada),2016,チビシダマイコガ,,,,\"Thylacosceloides vaginivella (Terada, 2016)\",\"Pachyrhabda vaginivella Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1216
+        },
+        {
+          "at": 1217,
+          "before": [
+            "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,argyrocosmos,,Terada,2016,ギンスジシダマイコガ,,,,\"Pachyrhabda argyrocosmos Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceles,,argyrocosmos,,(Terada),2016,ギンスジシダマイコガ,,,,\"Thylacosceles argyrocosmos (Terada, 2016)\",\"Pachyrhabda argyrocosmos Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1217
+        },
+        {
+          "at": 1219,
+          "before": [
+            "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,biserraticola,,Terada,2016,ヒメシダマイコガ,,,,\"Calicotis biserraticola Terada, 2016\",,新記録・再分類等,\r\n"
+          ],
+          "after": [
+            "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,attiei,,(Guillermet),2011,ヒメシダマイコガ,,,,\"Calicotis attiei (Guillermet, 2011)\",\"Calicotis biserraticola Terada, 2016\",新記録・再分類等,\r\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft"
+          ],
+          "afterAt": 1219
+        },
+        {
+          "at": 3280,
+          "before": [
+            "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Trichosiphonaphis,polygoni,,Narzikulov,1953,ムカゴトラノオミゾアブラムシ,,,,\"Trichosiphonaphis (Trichosiphonaphis) polygoni (Narzikulov, 1953)\",,,\r\n"
+          ],
+          "after": [
+            "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Xenomyzus,polygoni,,(van der Goot),1917,タデイボアブラムシ,,,,\"Trichosiphonaphis (Xenomyzus) polygoni (van der Goot, 1917)\",,,\r\n"
+          ],
+          "stages": [
+            "atlas-I21509-future-draft"
+          ],
+          "afterAt": 3280
+        },
+        {
+          "at": 3443,
+          "before": [
+            "species-21798,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,toyamai,,Y.Kurosawa,1985,,,,,\"Agrilus toyamai Y.Kurosawa, 1985\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-toyamai-future-draft"
+          ],
+          "afterAt": 3443
+        },
+        {
+          "at": 4328,
+          "before": [
+            "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+          ],
+          "after": [
+            "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,シロチビコブカミキリ,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,日本列島の甲虫全種目録(2026)参照。\r\n"
+          ],
+          "stages": [
+            "atlas-miccolamia22679-future-draft"
+          ],
+          "afterAt": 4327
+        },
+        {
+          "at": 4329,
+          "before": [
+            "species-22679,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,,palurae,,Takakuwa & N. Ohbayashi,1995,,,,シロチビコブカミキリ,\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-miccolamia22679-future-draft"
+          ],
+          "afterAt": 4328
+        },
+        {
+          "at": 9043,
+          "before": [
+            "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Taphinellina akkoae (Chûjô, 1954)\",,,\r\n"
+          ],
+          "after": [
+            "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Charaea akkoae (Chûjô, 1954)\",\"Taphinellina akkoae (Chûjô, 1954)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9041
+        },
+        {
+          "at": 9045,
+          "before": [
+            "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Taphinellina chujoi (Nakane, 1958)\",,,\r\n"
+          ],
+          "after": [
+            "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Charaea chujoi (Nakane, 1958)\",\"Taphinellina chujoi (Nakane, 1958)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9043
+        },
+        {
+          "at": 9046,
+          "before": [
+            "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Taphinellina cyanea (Jacoby, 1885)\",,,\r\n"
+          ],
+          "after": [
+            "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Charaea cyanea (Jacoby, 1885)\",\"Taphinellina cyanea (Jacoby, 1885)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9044
+        },
+        {
+          "at": 9047,
+          "before": [
+            "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Taphinellina flaviventris (Motschulsky, 1861)\",,,\r\n"
+          ],
+          "after": [
+            "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Charaea flaviventris (Motschulsky, 1861)\",\"Taphinellina flaviventris (Motschulsky, 1861)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9045
+        },
+        {
+          "at": 9049,
+          "before": [
+            "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Taphinellina nobyi (Chûjô, 1954)\",,,\r\n"
+          ],
+          "after": [
+            "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Charaea nobyi (Chûjô, 1954)\",\"Taphinellina nobyi (Chûjô, 1954)\",,\r\n"
+          ],
+          "stages": [
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 9047
+        },
+        {
+          "at": 9840,
+          "before": [
+            "species-SC240,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Coptodryas,,izuensis,,Murayama,1952,イズキクイムシ,,,,\"Coptodryas izuensis (Murayama, 1952)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.240（2026-07-10参照）。国内分布: HON。国外分布: 記載なし。目録備考: Xyleborus izuensis Murayama, 1952\"\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9838
+        },
+        {
+          "at": 9878,
+          "before": [
+            "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,,\"Microperus quercicola (Eggers, 1926)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+          ],
+          "after": [
+            "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,イズキクイムシ,\"Microperus quercicola (Eggers, 1926)\",\"Coptodryas izuensis (Murayama, 1952); Xyleborus izuensis Murayama, 1952\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+          ],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9875
+        },
+        {
+          "at": 9879,
+          "before": [
+            "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,,\"Planiculus bicolor (Blandford, 1894)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+          ],
+          "after": [
+            "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,アシュウキクイムシ,\"Planiculus bicolor (Blandford, 1894)\",\"Xyleborus ashuensis Murayama, 1954\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+          ],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9876
+        },
+        {
+          "at": 9890,
+          "before": [
+            "species-SC290,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Xyleborus,,ashuensis,,Murayama,1954,アシュウキクイムシ,,,,\"Xyleborus ashuensis Murayama, 1954\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.290（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: 記載なし\"\r\n"
+          ],
+          "after": [],
+          "stages": [
+            "atlas-sc2-future-draft"
+          ],
+          "afterAt": 9887
+        }
+      ],
+      "solo": {
+        "atlas-taxonomy7-future-draft": {
+          "sha": "fbcbded00fc8b3c0ffbc83abce76f2d6e8577f6af919defe2293d188664bfee0",
+          "edits": [
+            {
+              "at": 337,
+              "before": [
+                "species-0309,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+              ],
+              "after": [
+                "species-0309,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ヒモミノガ,,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Saigusa, 1962」。\"\r\n"
+              ]
+            },
+            {
+              "at": 372,
+              "before": [
+                "species-0344,Psychidae,ミノガ科,Pyraustinae,ノメイガ亜科,Spilomelini,ヒゲナガノメイガ族,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+              ],
+              "after": [
+                "species-0344,Psychidae,ミノガ科,,,,,Gen.,,sp.,,,,ドイミノガ,ウスバハルノミノガ,,,Gen. sp.,,,\"文献での暫定表記は「Gen. sp. of Doi, 2005」。\"\r\n"
+              ]
+            },
+            {
+              "at": 1212,
+              "before": [
+                "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,aurea,,Terada,2016,アシブサシダマイコガ,,,,\"Pachyrhabda aurea Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1020,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,aurea,,(Terada),2016,アシブサシダマイコガ,,,,\"Trigonoda aurea (Terada, 2016)\",\"Pachyrhabda aurea Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1213,
+              "before": [
+                "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,fuscimaculata,,Terada,2016,クロテンアシブサシダマイコガ,,,,\"Pachyrhabda fuscimaculata Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1021,Stathmopodidae,ニセマイコガ科,,,,,Trigonoda,,fuscimaculata,,(Terada),2016,クロテンアシブサシダマイコガ,,,,\"Trigonoda fuscimaculata (Terada, 2016)\",\"Pachyrhabda fuscimaculata Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1216,
+              "before": [
+                "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,vaginivella,,Terada,2016,チビシダマイコガ,,,,\"Pachyrhabda vaginivella Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1024,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceloides,,vaginivella,,(Terada),2016,チビシダマイコガ,,,,\"Thylacosceloides vaginivella (Terada, 2016)\",\"Pachyrhabda vaginivella Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1217,
+              "before": [
+                "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Pachyrhabda,,argyrocosmos,,Terada,2016,ギンスジシダマイコガ,,,,\"Pachyrhabda argyrocosmos Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1025,Stathmopodidae,ニセマイコガ科,,,,,Thylacosceles,,argyrocosmos,,(Terada),2016,ギンスジシダマイコガ,,,,\"Thylacosceles argyrocosmos (Terada, 2016)\",\"Pachyrhabda argyrocosmos Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            },
+            {
+              "at": 1219,
+              "before": [
+                "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,biserraticola,,Terada,2016,ヒメシダマイコガ,,,,\"Calicotis biserraticola Terada, 2016\",,新記録・再分類等,\r\n"
+              ],
+              "after": [
+                "species-1027,Stathmopodidae,ニセマイコガ科,,,,,Calicotis,,attiei,,(Guillermet),2011,ヒメシダマイコガ,,,,\"Calicotis attiei (Guillermet, 2011)\",\"Calicotis biserraticola Terada, 2016\",新記録・再分類等,\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "6464a3471eeb25de12152cc36ceab2427f3e9a525f2544de17638f9d8eebb221",
+          "rows_count": 10073
+        },
+        "atlas-toyamai-future-draft": {
+          "sha": "014c86e93b19176adefe32537564b8dc91628cc145a557e725cf4815785fdb53",
+          "edits": [
+            {
+              "at": 1117,
+              "before": [
+                "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",,,\r\n"
+              ],
+              "after": [
+                "species-10084,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,ventricosus,,Fairmaire,1888,トオヤマシラホシナガタマムシ,,,,\"Agrilus ventricosus Fairmaire, 1888\",\"Agrilus toyamai Y.Kurosawa, 1985\",,\r\n"
+              ]
+            },
+            {
+              "at": 3443,
+              "before": [
+                "species-21798,Buprestidae,タマムシ科,Agrilinae,ナガタマムシ亜科,Agrilini,,Agrilus,,toyamai,,Y.Kurosawa,1985,,,,,\"Agrilus toyamai Y.Kurosawa, 1985\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+              ],
+              "after": []
+            }
+          ],
+          "rows_sha": "84995a75fa14dd29df8f65e84024327d15b493388686424d7bb58c85efdcb291",
+          "rows_count": 10072
+        },
+        "atlas-sc2-future-draft": {
+          "sha": "af1e1f82a21b6fac099112d04c80d13d0ac764698979d0daf35c8256a757da9e",
+          "edits": [
+            {
+              "at": 9840,
+              "before": [
+                "species-SC240,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Coptodryas,,izuensis,,Murayama,1952,イズキクイムシ,,,,\"Coptodryas izuensis (Murayama, 1952)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.240（2026-07-10参照）。国内分布: HON。国外分布: 記載なし。目録備考: Xyleborus izuensis Murayama, 1952\"\r\n"
+              ],
+              "after": []
+            },
+            {
+              "at": 9878,
+              "before": [
+                "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,,\"Microperus quercicola (Eggers, 1926)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+              ],
+              "after": [
+                "species-SC278,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Microperus,,quercicola,,Eggers,1926,カシワザイノキクイムシ,,,イズキクイムシ,\"Microperus quercicola (Eggers, 1926)\",\"Coptodryas izuensis (Murayama, 1952); Xyleborus izuensis Murayama, 1952\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.278（2026-07-10参照）。国内分布: HON。国外分布: Russian Far East, South Korea, Taiwan, China,。目録備考: Xyleborus quercicola Eggers, 1926; / Xyleborus izuensis Murayama, 1952 / イズキクイムシ ; Smith, Beaver & Cognato, 2018 による\"\r\n"
+              ]
+            },
+            {
+              "at": 9879,
+              "before": [
+                "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,,\"Planiculus bicolor (Blandford, 1894)\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+              ],
+              "after": [
+                "species-SC279,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Planiculus,,bicolor,,Blandford,1894,フタイロキクイムシ,,,アシュウキクイムシ,\"Planiculus bicolor (Blandford, 1894)\",\"Xyleborus ashuensis Murayama, 1954\",,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.279（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: China, Taiwan, Philippines, Borneo, Myanmar, Malaysia, Laos, Vietnam, Java, Samoa, India, Andaman Is.。目録備考: Xyleborus bicolor Blandford, 1894; / Xyleborus ashuensis Murayama, 1954 / アシュウキクイムシ ; Smith, Beaver & Cognato, / 2018 による\"\r\n"
+              ]
+            },
+            {
+              "at": 9890,
+              "before": [
+                "species-SC290,Curculionidae,ゾウムシ科,Scolytinae,キクイムシ亜科,Xyleborini,,Xyleborus,,ashuensis,,Murayama,1954,アシュウキクイムシ,,,,\"Xyleborus ashuensis Murayama, 1954\",,,\"日本列島の甲虫全種目録2026年版 キクイムシ亜科 No.290（2026-07-10参照）。国内分布: HON, SHI, KYU。国外分布: 記載なし\"\r\n"
+              ],
+              "after": []
+            }
+          ],
+          "rows_sha": "f6829eca5d2d4bc91b98baf63ead9d72155f90c8a693a69634142ccb8c5d444f",
+          "rows_count": 10071
+        },
+        "atlas-charaea5-future-draft": {
+          "sha": "43e705fa0cf43a59bdcb211774992e0aaa550023e101e61f66d40dbca5eeb9f5",
+          "edits": [
+            {
+              "at": 9043,
+              "before": [
+                "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Taphinellina akkoae (Chûjô, 1954)\",,,\r\n"
+              ],
+              "after": [
+                "species-H343,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,akkoae,,(Chûjô),1954,ハラマダラヒメハムシ,,,,\"Charaea akkoae (Chûjô, 1954)\",\"Taphinellina akkoae (Chûjô, 1954)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9045,
+              "before": [
+                "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Taphinellina chujoi (Nakane, 1958)\",,,\r\n"
+              ],
+              "after": [
+                "species-H345,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,chujoi,,(Nakane),1958,ニセキバラヒメハムシ,,,,\"Charaea chujoi (Nakane, 1958)\",\"Taphinellina chujoi (Nakane, 1958)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9046,
+              "before": [
+                "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Taphinellina cyanea (Jacoby, 1885)\",,,\r\n"
+              ],
+              "after": [
+                "species-H346,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,cyanea,,(Jacoby),1885,ハラグロヒメハムシ,,,,\"Charaea cyanea (Jacoby, 1885)\",\"Taphinellina cyanea (Jacoby, 1885)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9047,
+              "before": [
+                "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Taphinellina flaviventris (Motschulsky, 1861)\",,,\r\n"
+              ],
+              "after": [
+                "species-H347,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,flaviventris,,(Motschulsky),1861,キバラヒメハムシ,,,,\"Charaea flaviventris (Motschulsky, 1861)\",\"Taphinellina flaviventris (Motschulsky, 1861)\",,\r\n"
+              ]
+            },
+            {
+              "at": 9049,
+              "before": [
+                "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Taphinellina,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Taphinellina nobyi (Chûjô, 1954)\",,,\r\n"
+              ],
+              "after": [
+                "species-H349,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Charaea,,nobyi,,(Chûjô),1954,オオルリヒメハムシ,,,,\"Charaea nobyi (Chûjô, 1954)\",\"Taphinellina nobyi (Chûjô, 1954)\",,\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "df4f2d19cf539d908854959f21621260c961d54f2d730c54622ef45a6db6fcd3",
+          "rows_count": 10073
+        },
+        "atlas-I21509-future-draft": {
+          "sha": "c5bd5f3999f0f7093d3e7d5c75439da95901b97ba51fc05eaca4bff2468748b6",
+          "edits": [
+            {
+              "at": 3280,
+              "before": [
+                "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Trichosiphonaphis,polygoni,,Narzikulov,1953,ムカゴトラノオミゾアブラムシ,,,,\"Trichosiphonaphis (Trichosiphonaphis) polygoni (Narzikulov, 1953)\",,,\r\n"
+              ],
+              "after": [
+                "species-21509,Aphididae,アブラムシ科,Aphidinae,アブラムシ亜科,Macrosiphini,ヒゲナガアブラムシ族,Trichosiphonaphis,Xenomyzus,polygoni,,(van der Goot),1917,タデイボアブラムシ,,,,\"Trichosiphonaphis (Xenomyzus) polygoni (van der Goot, 1917)\",,,\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "24bfb02a68bbfc3f2f8d0dba404d5edf53ba486086352639c22e1c792583bd1e",
+          "rows_count": 10073
+        },
+        "atlas-miccolamia22679-future-draft": {
+          "sha": "2e69d894fbdea02a9a95c767923c33d4c718a30bec8cee4b09fe352191f01301",
+          "edits": [
+            {
+              "at": 4328,
+              "before": [
+                "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",,,日本列島の甲虫全種目録(2026)参照。\r\n"
+              ],
+              "after": [
+                "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,シロチビコブカミキリ,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,日本列島の甲虫全種目録(2026)参照。\r\n"
+              ]
+            },
+            {
+              "at": 4329,
+              "before": [
+                "species-22679,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,,palurae,,Takakuwa & N. Ohbayashi,1995,,,,シロチビコブカミキリ,\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n"
+              ],
+              "after": []
+            }
+          ],
+          "rows_sha": "15977dc91212607711f24d7268bd57294770ab3a3ae11373b1ba9d22388b15eb",
+          "rows_count": 10072
+        }
+      },
+      "before_rows_sha": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
+      "after_rows_sha": "b05aecca3474a51cfc2f60c7ce714df6e5186ba866b9955b8e502c612089eaa6",
+      "before_rows": 10073,
+      "after_rows": 10069
+    },
+    "normalized_data/hostplants.csv": {
+      "before_sha": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "after_sha": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f",
+      "before_lines": 22170,
+      "after_lines": 22170,
+      "edits": [
+        {
+          "at": 21983,
+          "before": [
+            "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,野外（国内）,材,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+          ],
+          "after": [
+            "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,文献（国内・明記）,,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 21983
+        },
+        {
+          "at": 22004,
+          "before": [
+            "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年5月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+          ],
+          "after": [
+            "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年6月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22004
+        },
+        {
+          "at": 22015,
+          "before": [
+            "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年7月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "after": [
+            "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年8月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22015
+        },
+        {
+          "at": 22034,
+          "before": [
+            "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年7月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "after": [
+            "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年8月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22034
+        },
+        {
+          "at": 22109,
+          "before": [
+            "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄3頭と雌1頭の羽化脱出を確認した\r\n"
+          ],
+          "after": [
+            "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄2頭と雌1頭の羽化脱出を確認した\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22109
+        },
+        {
+          "at": 22130,
+          "before": [
+            "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった\r\n"
+          ],
+          "after": [
+            "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,摂食未確認,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県小鹿渓で4月中旬～5月上旬に観察された成虫はトチノキのみを利用した / 5月下旬の落花時期に地面に落下した幼虫はほとんどが成熟幼虫だったが、花とともに落下したかは未確認 / 野外での幼虫の摂食場面は原報に記載されていない\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22130
+        },
+        {
+          "at": 22141,
+          "before": [
+            "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割ると成虫が見つかった / 持ち帰った長さ約30 cmの枯枝9本から、翌春に14頭が羽化した\r\n"
+          ],
+          "after": [
+            "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割って成虫が得られた / 持ち帰った長さ約30 cmの枯枝9本から翌春に羽化し、エゾナガヒゲカミキリの羽化が記載されている / 同じ報告に別種の羽化もあり、14頭の種別内訳は明記されていない\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22141
+        }
+      ],
+      "solo": {
+        "atlas-journal10-current-rebase": {
+          "sha": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f",
+          "edits": [
+            {
+              "at": 21983,
+              "before": [
+                "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,野外（国内）,材,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+              ],
+              "after": [
+                "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,文献（国内・明記）,,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+              ]
+            },
+            {
+              "at": 22004,
+              "before": [
+                "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年5月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+              ],
+              "after": [
+                "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年6月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+              ]
+            },
+            {
+              "at": 22015,
+              "before": [
+                "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年7月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+              ],
+              "after": [
+                "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年8月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+              ]
+            },
+            {
+              "at": 22034,
+              "before": [
+                "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年7月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+              ],
+              "after": [
+                "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年8月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+              ]
+            },
+            {
+              "at": 22109,
+              "before": [
+                "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄3頭と雌1頭の羽化脱出を確認した\r\n"
+              ],
+              "after": [
+                "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄2頭と雌1頭の羽化脱出を確認した\r\n"
+              ]
+            },
+            {
+              "at": 22130,
+              "before": [
+                "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった\r\n"
+              ],
+              "after": [
+                "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,摂食未確認,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県小鹿渓で4月中旬～5月上旬に観察された成虫はトチノキのみを利用した / 5月下旬の落花時期に地面に落下した幼虫はほとんどが成熟幼虫だったが、花とともに落下したかは未確認 / 野外での幼虫の摂食場面は原報に記載されていない\r\n"
+              ]
+            },
+            {
+              "at": 22141,
+              "before": [
+                "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割ると成虫が見つかった / 持ち帰った長さ約30 cmの枯枝9本から、翌春に14頭が羽化した\r\n"
+              ],
+              "after": [
+                "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割って成虫が得られた / 持ち帰った長さ約30 cmの枯枝9本から翌春に羽化し、エゾナガヒゲカミキリの羽化が記載されている / 同じ報告に別種の羽化もあり、14頭の種別内訳は明記されていない\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "9cceef26ab0c36d8e004ae0cc47b2b6ea9de1dae665c4cf19715d5bc47555e92",
+          "rows_count": 22169
+        }
+      },
+      "before_rows_sha": "06dab1ccb57c6afb363274703f3a7f67e14143ef55ebb461cbc6aa4654a9379b",
+      "after_rows_sha": "9cceef26ab0c36d8e004ae0cc47b2b6ea9de1dae665c4cf19715d5bc47555e92",
+      "before_rows": 22169,
+      "after_rows": 22169
+    },
+    "public/hostplants.csv": {
+      "before_sha": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "after_sha": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f",
+      "before_lines": 22170,
+      "after_lines": 22170,
+      "edits": [
+        {
+          "at": 21983,
+          "before": [
+            "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,野外（国内）,材,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+          ],
+          "after": [
+            "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,文献（国内・明記）,,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 21983
+        },
+        {
+          "at": 22004,
+          "before": [
+            "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年5月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+          ],
+          "after": [
+            "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年6月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22004
+        },
+        {
+          "at": 22015,
+          "before": [
+            "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年7月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "after": [
+            "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年8月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22015
+        },
+        {
+          "at": 22034,
+          "before": [
+            "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年7月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "after": [
+            "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年8月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22034
+        },
+        {
+          "at": 22109,
+          "before": [
+            "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄3頭と雌1頭の羽化脱出を確認した\r\n"
+          ],
+          "after": [
+            "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄2頭と雌1頭の羽化脱出を確認した\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22109
+        },
+        {
+          "at": 22130,
+          "before": [
+            "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった\r\n"
+          ],
+          "after": [
+            "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,摂食未確認,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県小鹿渓で4月中旬～5月上旬に観察された成虫はトチノキのみを利用した / 5月下旬の落花時期に地面に落下した幼虫はほとんどが成熟幼虫だったが、花とともに落下したかは未確認 / 野外での幼虫の摂食場面は原報に記載されていない\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22130
+        },
+        {
+          "at": 22141,
+          "before": [
+            "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割ると成虫が見つかった / 持ち帰った長さ約30 cmの枯枝9本から、翌春に14頭が羽化した\r\n"
+          ],
+          "after": [
+            "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割って成虫が得られた / 持ち帰った長さ約30 cmの枯枝9本から翌春に羽化し、エゾナガヒゲカミキリの羽化が記載されている / 同じ報告に別種の羽化もあり、14頭の種別内訳は明記されていない\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 22141
+        }
+      ],
+      "solo": {
+        "atlas-journal10-current-rebase": {
+          "sha": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f",
+          "edits": [
+            {
+              "at": 21983,
+              "before": [
+                "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,野外（国内）,材,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+              ],
+              "after": [
+                "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,文献（国内・明記）,,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+              ]
+            },
+            {
+              "at": 22004,
+              "before": [
+                "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年5月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+              ],
+              "after": [
+                "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年6月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+              ]
+            },
+            {
+              "at": 22015,
+              "before": [
+                "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年7月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+              ],
+              "after": [
+                "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年8月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+              ]
+            },
+            {
+              "at": 22034,
+              "before": [
+                "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年7月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+              ],
+              "after": [
+                "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年8月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+              ]
+            },
+            {
+              "at": 22109,
+              "before": [
+                "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄3頭と雌1頭の羽化脱出を確認した\r\n"
+              ],
+              "after": [
+                "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄2頭と雌1頭の羽化脱出を確認した\r\n"
+              ]
+            },
+            {
+              "at": 22130,
+              "before": [
+                "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,野外（国内）,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県の小鹿渓でトチノキの利用が報告された / 落花の時期に地面に落ちてきた幼虫はほとんどが成熟幼虫だった\r\n"
+              ],
+              "after": [
+                "host-journal-sanin-20278-01,species-20278,トチノキ,ムクロジ科,摂食未確認,,幼虫,hoshikawa-yoneyama-2006-celastrina p. 7,鳥取県小鹿渓で4月中旬～5月上旬に観察された成虫はトチノキのみを利用した / 5月下旬の落花時期に地面に落下した幼虫はほとんどが成熟幼虫だったが、花とともに落下したかは未確認 / 野外での幼虫の摂食場面は原報に記載されていない\r\n"
+              ]
+            },
+            {
+              "at": 22141,
+              "before": [
+                "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割ると成虫が見つかった / 持ち帰った長さ約30 cmの枯枝9本から、翌春に14頭が羽化した\r\n"
+              ],
+              "after": [
+                "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割って成虫が得られた / 持ち帰った長さ約30 cmの枯枝9本から翌春に羽化し、エゾナガヒゲカミキリの羽化が記載されている / 同じ報告に別種の羽化もあり、14頭の種別内訳は明記されていない\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "9cceef26ab0c36d8e004ae0cc47b2b6ea9de1dae665c4cf19715d5bc47555e92",
+          "rows_count": 22169
+        }
+      },
+      "before_rows_sha": "06dab1ccb57c6afb363274703f3a7f67e14143ef55ebb461cbc6aa4654a9379b",
+      "after_rows_sha": "9cceef26ab0c36d8e004ae0cc47b2b6ea9de1dae665c4cf19715d5bc47555e92",
+      "before_rows": 22169,
+      "after_rows": 22169
+    },
+    "normalized_data/general_notes.csv": {
+      "before_sha": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "after_sha": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+      "before_lines": 9635,
+      "after_lines": 9635,
+      "edits": [
+        {
+          "at": 9590,
+          "before": [
+            "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下で幼虫のいる葉を揺らすと、幼虫は体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は越冬前に特に目立った。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+          ],
+          "after": [
+            "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下では、幼虫は刺激を受けると（風などによる葉の振動等）、体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は特に越冬前に顕著であった。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 9590
+        },
+        {
+          "at": 9593,
+          "before": [
+            "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+          ],
+          "after": [
+            "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。原報は Cassida (Taiwania) versicolor として報告した。現行分類では日本本土の旧記録は C. crucifera に相当するが、当該標本の再同定は確認されていない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 9593
+        },
+        {
+          "at": 9630,
+          "before": [
+            "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+          ],
+          "after": [
+            "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、種名不明のイネ科植物にクビボソハムシ類と思われる幼虫が多数見られ、同所で採集した成虫は本種と同定された。幼虫と成虫の対応は原報で確認されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 9630
+        }
+      ],
+      "solo": {
+        "atlas-journal10-current-rebase": {
+          "sha": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+          "edits": [
+            {
+              "at": 9590,
+              "before": [
+                "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下で幼虫のいる葉を揺らすと、幼虫は体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は越冬前に特に目立った。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+              ],
+              "after": [
+                "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下では、幼虫は刺激を受けると（風などによる葉の振動等）、体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は特に越冬前に顕著であった。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+              ]
+            },
+            {
+              "at": 9593,
+              "before": [
+                "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+              ],
+              "after": [
+                "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。原報は Cassida (Taiwania) versicolor として報告した。現行分類では日本本土の旧記録は C. crucifera に相当するが、当該標本の再同定は確認されていない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+              ]
+            },
+            {
+              "at": 9630,
+              "before": [
+                "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+              ],
+              "after": [
+                "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、種名不明のイネ科植物にクビボソハムシ類と思われる幼虫が多数見られ、同所で採集した成虫は本種と同定された。幼虫と成虫の対応は原報で確認されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "cc56b46710e4344af228be48e4c0a744aca9c17d7b53b654dce425802b70d9a7",
+          "rows_count": 9634
+        }
+      },
+      "before_rows_sha": "3227b835f2ff694c9b5f14b740f4976d3176774294e3e7eff7ca79fd8afb37c4",
+      "after_rows_sha": "cc56b46710e4344af228be48e4c0a744aca9c17d7b53b654dce425802b70d9a7",
+      "before_rows": 9634,
+      "after_rows": 9634
+    },
+    "public/general_notes.csv": {
+      "before_sha": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "after_sha": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+      "before_lines": 9635,
+      "after_lines": 9635,
+      "edits": [
+        {
+          "at": 9590,
+          "before": [
+            "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下で幼虫のいる葉を揺らすと、幼虫は体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は越冬前に特に目立った。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+          ],
+          "after": [
+            "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下では、幼虫は刺激を受けると（風などによる葉の振動等）、体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は特に越冬前に顕著であった。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 9590
+        },
+        {
+          "at": 9593,
+          "before": [
+            "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+          ],
+          "after": [
+            "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。原報は Cassida (Taiwania) versicolor として報告した。現行分類では日本本土の旧記録は C. crucifera に相当するが、当該標本の再同定は確認されていない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 9593
+        },
+        {
+          "at": 9630,
+          "before": [
+            "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+          ],
+          "after": [
+            "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、種名不明のイネ科植物にクビボソハムシ類と思われる幼虫が多数見られ、同所で採集した成虫は本種と同定された。幼虫と成虫の対応は原報で確認されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+          ],
+          "stages": [
+            "atlas-journal10-current-rebase"
+          ],
+          "afterAt": 9630
+        }
+      ],
+      "solo": {
+        "atlas-journal10-current-rebase": {
+          "sha": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+          "edits": [
+            {
+              "at": 9590,
+              "before": [
+                "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下で幼虫のいる葉を揺らすと、幼虫は体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は越冬前に特に目立った。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+              ],
+              "after": [
+                "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下では、幼虫は刺激を受けると（風などによる葉の振動等）、体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は特に越冬前に顕著であった。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+              ]
+            },
+            {
+              "at": 9593,
+              "before": [
+                "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+              ],
+              "after": [
+                "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。原報は Cassida (Taiwania) versicolor として報告した。現行分類では日本本土の旧記録は C. crucifera に相当するが、当該標本の再同定は確認されていない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+              ]
+            },
+            {
+              "at": 9630,
+              "before": [
+                "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+              ],
+              "after": [
+                "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、種名不明のイネ科植物にクビボソハムシ類と思われる幼虫が多数見られ、同所で採集した成虫は本種と同定された。幼虫と成虫の対応は原報で確認されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+              ]
+            }
+          ],
+          "rows_sha": "cc56b46710e4344af228be48e4c0a744aca9c17d7b53b654dce425802b70d9a7",
+          "rows_count": 9634
+        }
+      },
+      "before_rows_sha": "3227b835f2ff694c9b5f14b740f4976d3176774294e3e7eff7ca79fd8afb37c4",
+      "after_rows_sha": "cc56b46710e4344af228be48e4c0a744aca9c17d7b53b654dce425802b70d9a7",
+      "before_rows": 9634,
+      "after_rows": 9634
+    },
+    "normalized_data/plant_species_identification.csv": {
+      "before_sha": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+      "after_sha": "03d5c39d2502f014da454b2c39f45074746f5541e414c567957eca60580daa27",
+      "before_lines": 19,
+      "after_lines": 19,
+      "edits": [
+        {
+          "at": 13,
+          "before": [
+            "plant-profile-002764,アカギモドキ,Allophylus timoriensis,葉にはつやがあり、ふつう3枚の小葉からなる。小葉の縁は波打ち、ぎざぎざがある。白い花は直径約3mmと小さく、房状に集まる。,林野庁『西表島の植物誌』アカギモドキ,https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/attach/pdf/syokubutusi_1-145.pdf#page=1,,1\n"
+          ],
+          "after": [
+            "plant-profile-002764,アカギモドキ,Allophylus timoriensis,葉にはつやがあり、ふつう3枚の小葉からなる。小葉の縁は波打ち、ぎざぎざがある。白い花は直径約3mmと小さい。,林野庁『西表島の植物誌』アカギモドキ,https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/attach/pdf/syokubutusi_1-145.pdf#page=1,,1\n"
+          ],
+          "stages": [
+            "atlas-plantkey-002764-future-draft"
+          ],
+          "afterAt": 13
+        }
+      ],
+      "solo": {
+        "atlas-plantkey-002764-future-draft": {
+          "sha": "03d5c39d2502f014da454b2c39f45074746f5541e414c567957eca60580daa27",
+          "edits": [
+            {
+              "at": 13,
+              "before": [
+                "plant-profile-002764,アカギモドキ,Allophylus timoriensis,葉にはつやがあり、ふつう3枚の小葉からなる。小葉の縁は波打ち、ぎざぎざがある。白い花は直径約3mmと小さく、房状に集まる。,林野庁『西表島の植物誌』アカギモドキ,https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/attach/pdf/syokubutusi_1-145.pdf#page=1,,1\n"
+              ],
+              "after": [
+                "plant-profile-002764,アカギモドキ,Allophylus timoriensis,葉にはつやがあり、ふつう3枚の小葉からなる。小葉の縁は波打ち、ぎざぎざがある。白い花は直径約3mmと小さい。,林野庁『西表島の植物誌』アカギモドキ,https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/iriomote_syokubutusi/attach/pdf/syokubutusi_1-145.pdf#page=1,,1\n"
+              ]
+            }
+          ],
+          "rows_sha": "b7b47b4f38aa355efe306f1c88f72e6bcefaf0c5720bd7d92a1c433ef52ede4d",
+          "rows_count": 18
+        }
+      },
+      "before_rows_sha": "bdc2a6a6732d831d869633c4b7821c5af0a22029ab2f2e21dbdcdf57b0ce032e",
+      "after_rows_sha": "b7b47b4f38aa355efe306f1c88f72e6bcefaf0c5720bd7d92a1c433ef52ede4d",
+      "before_rows": 18,
+      "after_rows": 18
+    },
+    "scripts/lib/previousInsectMetaSlugs.json": {
+      "before_sha": "edbb30cbe3e4f23377a27401cbc318022408d60bec154fc781d37606f8987aeb",
+      "after_sha": "cf7cb2149752ffe2e8c7c81e538f2a52d16f940618771feba736bece16c79201",
+      "before_lines": 295,
+      "after_lines": 305,
+      "edits": [
+        {
+          "at": 1,
+          "before": [],
+          "after": [
+            "  \"species-1020\": \"pachyrhabda-aurea-terada-2016\",\n",
+            "  \"species-1021\": \"pachyrhabda-fuscimaculata-terada-2016\",\n",
+            "  \"species-1024\": \"pachyrhabda-vaginivella-terada-2016\",\n",
+            "  \"species-1025\": \"pachyrhabda-argyrocosmos-terada-2016\",\n",
+            "  \"species-1027\": \"calicotis-biserraticola-terada-2016\",\n",
+            "  \"species-H343\": \"taphinellina-akkoae\",\n",
+            "  \"species-H345\": \"taphinellina-chujoi\",\n",
+            "  \"species-H346\": \"taphinellina-cyanea\",\n",
+            "  \"species-H347\": \"taphinellina-flaviventris\",\n",
+            "  \"species-H349\": \"taphinellina-nobyi\",\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft",
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 1
+        }
+      ],
+      "solo": {
+        "atlas-taxonomy7-future-draft": {
+          "sha": "3b0c9e204189ec98f1d24b4601327bbbfd2f2f4bfdaf89e7f46cc0f130269643",
+          "edits": [
+            {
+              "at": 1,
+              "before": [],
+              "after": [
+                "  \"species-1020\": \"pachyrhabda-aurea-terada-2016\",\n",
+                "  \"species-1021\": \"pachyrhabda-fuscimaculata-terada-2016\",\n",
+                "  \"species-1024\": \"pachyrhabda-vaginivella-terada-2016\",\n",
+                "  \"species-1025\": \"pachyrhabda-argyrocosmos-terada-2016\",\n",
+                "  \"species-1027\": \"calicotis-biserraticola-terada-2016\",\n"
+              ]
+            }
+          ]
+        },
+        "atlas-charaea5-future-draft": {
+          "sha": "5e93e33a8a95f700c2cacc772aafa42c101db522236f2d50e4331cbd8d581883",
+          "edits": [
+            {
+              "at": 1,
+              "before": [],
+              "after": [
+                "  \"species-H343\": \"taphinellina-akkoae\",\n",
+                "  \"species-H345\": \"taphinellina-chujoi\",\n",
+                "  \"species-H346\": \"taphinellina-cyanea\",\n",
+                "  \"species-H347\": \"taphinellina-flaviventris\",\n",
+                "  \"species-H349\": \"taphinellina-nobyi\",\n"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "src/utils/insectScientificName.js": {
+      "before_sha": "c6257c74d341c4e76ba48a79d2e48772d30efcc78d925e06f68f442393efe22a",
+      "after_sha": "a181261b9efe6c631ae52e6099d65a7c81e45d2f9f90d7015faafbb64fc2d091",
+      "before_lines": 476,
+      "after_lines": 488,
+      "edits": [
+        {
+          "at": 215,
+          "before": [],
+          "after": [
+            "  // Exact historical combinations; preserve published URLs and direct scientific aliases.\n",
+            "  \"species-1020\": { names: [\"Pachyrhabda aurea Terada, 2016\", \"Pachyrhabda aurea\"], metaSlug: \"pachyrhabda-aurea-terada-2016\" },\n",
+            "  \"species-1021\": { names: [\"Pachyrhabda fuscimaculata Terada, 2016\", \"Pachyrhabda fuscimaculata\"], metaSlug: \"pachyrhabda-fuscimaculata-terada-2016\" },\n",
+            "  \"species-1024\": { names: [\"Pachyrhabda vaginivella Terada, 2016\", \"Pachyrhabda vaginivella\"], metaSlug: \"pachyrhabda-vaginivella-terada-2016\" },\n",
+            "  \"species-1025\": { names: [\"Pachyrhabda argyrocosmos Terada, 2016\", \"Pachyrhabda argyrocosmos\"], metaSlug: \"pachyrhabda-argyrocosmos-terada-2016\" },\n",
+            "  \"species-1027\": { names: [\"Calicotis biserraticola Terada, 2016\", \"Calicotis biserraticola\"], metaSlug: \"calicotis-biserraticola-terada-2016\" },\n",
+            "  // Charaea: verified former combinations, stable owner IDs.\n",
+            "  'species-H343': { names: [\"Taphinellina akkoae (Chûjô, 1954)\", \"Taphinellina akkoae\"], metaSlug: 'taphinellina-akkoae' },\n",
+            "  'species-H345': { names: [\"Taphinellina chujoi (Nakane, 1958)\", \"Taphinellina chujoi\"], metaSlug: 'taphinellina-chujoi' },\n",
+            "  'species-H346': { names: [\"Taphinellina cyanea (Jacoby, 1885)\", \"Taphinellina cyanea\"], metaSlug: 'taphinellina-cyanea' },\n",
+            "  'species-H347': { names: [\"Taphinellina flaviventris (Motschulsky, 1861)\", \"Taphinellina flaviventris\"], metaSlug: 'taphinellina-flaviventris' },\n",
+            "  'species-H349': { names: [\"Taphinellina nobyi (Chûjô, 1954)\", \"Taphinellina nobyi\"], metaSlug: 'taphinellina-nobyi' },\n"
+          ],
+          "stages": [
+            "atlas-taxonomy7-future-draft",
+            "atlas-charaea5-future-draft"
+          ],
+          "afterAt": 215
+        },
+        {
+          "at": 451,
+          "before": [
+            "  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)'] },\n"
+          ],
+          "after": [
+            "  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)', 'ムカゴトラノオミゾアブラムシ'], metaSlug: 'trichosiphonaphis-trichosiphonaphis-polygoni' },\n"
+          ],
+          "stages": [
+            "atlas-I21509-future-draft"
+          ],
+          "afterAt": 463
+        }
+      ],
+      "solo": {
+        "atlas-taxonomy7-future-draft": {
+          "sha": "24e84ea5566a5b5d4a2c88566b29db76b695324b4c9d271597134c97c1621f00",
+          "edits": [
+            {
+              "at": 215,
+              "before": [],
+              "after": [
+                "  // Exact historical combinations; preserve published URLs and direct scientific aliases.\n",
+                "  \"species-1020\": { names: [\"Pachyrhabda aurea Terada, 2016\", \"Pachyrhabda aurea\"], metaSlug: \"pachyrhabda-aurea-terada-2016\" },\n",
+                "  \"species-1021\": { names: [\"Pachyrhabda fuscimaculata Terada, 2016\", \"Pachyrhabda fuscimaculata\"], metaSlug: \"pachyrhabda-fuscimaculata-terada-2016\" },\n",
+                "  \"species-1024\": { names: [\"Pachyrhabda vaginivella Terada, 2016\", \"Pachyrhabda vaginivella\"], metaSlug: \"pachyrhabda-vaginivella-terada-2016\" },\n",
+                "  \"species-1025\": { names: [\"Pachyrhabda argyrocosmos Terada, 2016\", \"Pachyrhabda argyrocosmos\"], metaSlug: \"pachyrhabda-argyrocosmos-terada-2016\" },\n",
+                "  \"species-1027\": { names: [\"Calicotis biserraticola Terada, 2016\", \"Calicotis biserraticola\"], metaSlug: \"calicotis-biserraticola-terada-2016\" },\n"
+              ]
+            }
+          ]
+        },
+        "atlas-charaea5-future-draft": {
+          "sha": "265a888710c50e0006bdd101e93ed8355a13d1d22409a33758e5b24a642d1c90",
+          "edits": [
+            {
+              "at": 215,
+              "before": [],
+              "after": [
+                "  // Charaea: verified former combinations, stable owner IDs.\n",
+                "  'species-H343': { names: [\"Taphinellina akkoae (Chûjô, 1954)\", \"Taphinellina akkoae\"], metaSlug: 'taphinellina-akkoae' },\n",
+                "  'species-H345': { names: [\"Taphinellina chujoi (Nakane, 1958)\", \"Taphinellina chujoi\"], metaSlug: 'taphinellina-chujoi' },\n",
+                "  'species-H346': { names: [\"Taphinellina cyanea (Jacoby, 1885)\", \"Taphinellina cyanea\"], metaSlug: 'taphinellina-cyanea' },\n",
+                "  'species-H347': { names: [\"Taphinellina flaviventris (Motschulsky, 1861)\", \"Taphinellina flaviventris\"], metaSlug: 'taphinellina-flaviventris' },\n",
+                "  'species-H349': { names: [\"Taphinellina nobyi (Chûjô, 1954)\", \"Taphinellina nobyi\"], metaSlug: 'taphinellina-nobyi' },\n"
+              ]
+            }
+          ]
+        },
+        "atlas-I21509-future-draft": {
+          "sha": "6ae55f86ccc93ae669983b1de6c519b93a995830bc4ddc8c20b30bf45abc9021",
+          "edits": [
+            {
+              "at": 451,
+              "before": [
+                "  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)'] },\n"
+              ],
+              "after": [
+                "  'species-21509': { names: ['ムカゴトラノオミゾアブラムシ (新称)', 'ムカゴトラノオミゾアブラムシ'], metaSlug: 'trichosiphonaphis-trichosiphonaphis-polygoni' },\n"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "solo_file_sha": {
+    "data/source_audits/aphid-polygoni-conflation-2026-12-27.json": {
+      "atlas-I21509-future-draft": "632233e141d5efd1558f08ef1bc55d02cdb9a072df985a009ebc0a3c4e719efb"
+    },
+    "data/source_audits/charaea-five-genus-combinations-2026-12-27.json": {
+      "atlas-charaea5-future-draft": "e4636c7beafa638755234659cec8f94f81f2e6198e128040d5b603e24a4f0489"
+    },
+    "data/source_audits/journal-field-role-review-2026-12-27.json": {
+      "atlas-journal10-current-rebase": "217c31e715bbc0f0e680ab53a8e1434f2d7e733e625c881bf1bcf7bee0337e87"
+    },
+    "data/source_audits/journal-source-rereview-2026-12-27.json": {
+      "atlas-journal10-current-rebase": "f6480011b1d3a9fdeac900b697f5f0733af1393b2bb9c82d3bbacbc30fcf9424"
+    },
+    "data/source_audits/miccolamia-22679-junior-synonym-2026-12-27.json": {
+      "atlas-miccolamia22679-future-draft": "b7468c46fec8334ab97230993bbefbf8d552773527cf298c9c14565e27dad379"
+    },
+    "data/source_audits/plant-species-identification-2026-12-27.json": {
+      "atlas-plantkey-002764-future-draft": "58635437004bd2a5a2030a4c049c9e346e1f17af3ada4ea2ce297a8b3b9c59f4"
+    },
+    "data/source_audits/scolytinae-two-synonym-retirements-2026-12-27.json": {
+      "atlas-sc2-future-draft": "a4292892b95f47ef06aa30903a49b58b095bb166819ff7b3085dd6dc77ffdefe"
+    },
+    "data/source_audits/seven-residual-taxonomy-2026-12-27.json": {
+      "atlas-taxonomy7-future-draft": "58fd8b4931d9a9f5bd449e02a4f3c48b3d1e2ad699b0f74f2509a260001569c5"
+    },
+    "data/source_audits/toyamai-retirement-2026-12-27.json": {
+      "atlas-toyamai-future-draft": "11fc99680e7720fa925798024a022610c217a667abf02148dc72de4efdfc0ec4"
+    },
+    "normalized_data/general_notes.csv": {
+      "atlas-journal10-current-rebase": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a"
+    },
+    "normalized_data/hostplants.csv": {
+      "atlas-journal10-current-rebase": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f"
+    },
+    "normalized_data/insects.csv": {
+      "atlas-taxonomy7-future-draft": "fbcbded00fc8b3c0ffbc83abce76f2d6e8577f6af919defe2293d188664bfee0",
+      "atlas-toyamai-future-draft": "014c86e93b19176adefe32537564b8dc91628cc145a557e725cf4815785fdb53",
+      "atlas-sc2-future-draft": "af1e1f82a21b6fac099112d04c80d13d0ac764698979d0daf35c8256a757da9e",
+      "atlas-charaea5-future-draft": "43e705fa0cf43a59bdcb211774992e0aaa550023e101e61f66d40dbca5eeb9f5",
+      "atlas-I21509-future-draft": "c5bd5f3999f0f7093d3e7d5c75439da95901b97ba51fc05eaca4bff2468748b6",
+      "atlas-miccolamia22679-future-draft": "2e69d894fbdea02a9a95c767923c33d4c718a30bec8cee4b09fe352191f01301"
+    },
+    "normalized_data/plant_species_identification.csv": {
+      "atlas-plantkey-002764-future-draft": "03d5c39d2502f014da454b2c39f45074746f5541e414c567957eca60580daa27"
+    },
+    "public/general_notes.csv": {
+      "atlas-journal10-current-rebase": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a"
+    },
+    "public/hostplants.csv": {
+      "atlas-journal10-current-rebase": "b674fc1209fe1d23412561f22a1c573d51c2e571cc1c01bf814aeffabb12605f"
+    },
+    "public/insects.csv": {
+      "atlas-taxonomy7-future-draft": "fbcbded00fc8b3c0ffbc83abce76f2d6e8577f6af919defe2293d188664bfee0",
+      "atlas-toyamai-future-draft": "014c86e93b19176adefe32537564b8dc91628cc145a557e725cf4815785fdb53",
+      "atlas-sc2-future-draft": "af1e1f82a21b6fac099112d04c80d13d0ac764698979d0daf35c8256a757da9e",
+      "atlas-charaea5-future-draft": "43e705fa0cf43a59bdcb211774992e0aaa550023e101e61f66d40dbca5eeb9f5",
+      "atlas-I21509-future-draft": "c5bd5f3999f0f7093d3e7d5c75439da95901b97ba51fc05eaca4bff2468748b6",
+      "atlas-miccolamia22679-future-draft": "2e69d894fbdea02a9a95c767923c33d4c718a30bec8cee4b09fe352191f01301"
+    },
+    "scripts/audit-seo.mjs": {
+      "atlas-toyamai-future-draft": "4542eda2557aecc25f6173821fd54379eb2ade5fba1b765e4f9ef9788f6d9b7b",
+      "atlas-sc2-future-draft": "531c255402a7255f9ba4ce78fb6564c836a65cd08533f4df43886d2762be0f9e"
+    },
+    "scripts/generate-meta-en-pages.mjs": {
+      "atlas-toyamai-future-draft": "b7913ed90edd4b279f8e6221aa7a65b956a1d56973b88ac548aed18a91e2e1fc",
+      "atlas-sc2-future-draft": "1d0b1659ed829b2b0481f6d24f31611ce48ecdddc1bebd4f7da5efd01bead386",
+      "atlas-miccolamia22679-future-draft": "a5faa8023c9783d0331f3130c7c486d183fa513f8c1e4be2cce9a9eae6112ac2"
+    },
+    "scripts/generate-meta-pages.js": {
+      "atlas-toyamai-future-draft": "b614b678cbb202a6d671982be9fb1f29bba0ce72aa906915324fc1042626fd82",
+      "atlas-sc2-future-draft": "755ad4b0664b0ba0b1801cf06bad5e1bb7e89b11db8e75ef0ea0ddc87e0f63cb",
+      "atlas-miccolamia22679-future-draft": "74d226ba44a11c842f0c0cfca2f35865a3ff3496b1ce19f4a383a57896570fac"
+    },
+    "scripts/lib/aphidPolygoniHistory.mjs": {
+      "atlas-I21509-future-draft": "a423e1d17f8ea663e87e7b3d4f7cc75ab2dfd301c267a1e3909644e857a9c19c"
+    },
+    "scripts/lib/charaea5History.mjs": {
+      "atlas-charaea5-future-draft": "e4d47f11c2fb71342d8ab0c749a7892afcbdbe84974889668f1c17941c44be2d"
+    },
+    "scripts/lib/distSmoke/mergedIdRedirects.mjs": {
+      "atlas-sc2-future-draft": "a74f9ad89141df6bd565ad4f978a1777e4a8b6eac967febade6bde53875384f8"
+    },
+    "scripts/lib/i4History.mjs": {
+      "atlas-taxonomy7-future-draft": "e96134eabdf6035ddb32d3bad081aaf6583bcbe803235aa59c054fd26e874c51",
+      "atlas-charaea5-future-draft": "60e5d0d053494bd085c872b3241c6c3c19af8058a48a89f1f7339fa89f3dd68a",
+      "atlas-I21509-future-draft": "befeea72f9ffa9073fb927a5c62e1b21bd5502dc7d90ad9f437e8e6b60e6529b"
+    },
+    "scripts/lib/journalFieldRoleHistory.mjs": {
+      "atlas-journal10-current-rebase": "56fe0a245fc560f9b449b1eff703504e70e4fb0aa05a8d504cdf23324d93cfbb"
+    },
+    "scripts/lib/journalSourceHistory.mjs": {
+      "atlas-journal10-current-rebase": "4f9fbb01f966e49bb19ed931dca55e6aaf3a7ea978e77218f73727ade5945e43",
+      "atlas-taxonomy7-future-draft": "54de88164302dccea73619bf36835dcd30b455f5f8e8d60ff2db7513c85a4f78",
+      "atlas-toyamai-future-draft": "f7f91b18e1b84fb1a38fecd03af5c7f1dc5f2823cca7e34f304066e3c8a03e80",
+      "atlas-sc2-future-draft": "9b6b448d545e96213bb90a0357d60dc8d67ddeb80413d602452adae0b649a54d",
+      "atlas-charaea5-future-draft": "2cf2a5694281b715727919774cd4406428a58cf395fcc98bab625fd605748b4e",
+      "atlas-I21509-future-draft": "ca575ee6b3951f0c0a858c48b28b063741e4e9caebdd403cc81c2a3848ca6491",
+      "atlas-miccolamia22679-future-draft": "e275e107b5085ce031aae3bf69a676d52db796ccebbef5f89ab608563d9ffbe5"
+    },
+    "scripts/lib/journalSourceSuccessorHistory.mjs": {
+      "atlas-journal10-current-rebase": "041bafe391f61a288e8a5ca8f35d5b3c35f628edeacb4ece35228043adb9647e"
+    },
+    "scripts/lib/meta/legacyRedirects.mjs": {
+      "atlas-toyamai-future-draft": "39d2611c2f5993a694bbe4b6e6eb0f296d8f4a4e1122592410ef502cfee721c7"
+    },
+    "scripts/lib/miccolamia22679History.mjs": {
+      "atlas-miccolamia22679-future-draft": "9c865def87683ef4ed6904e172ad0c0207a0d6663ef69e9f8650ca6aa07cc5e3"
+    },
+    "scripts/lib/miccolamia22679Redirects.mjs": {
+      "atlas-miccolamia22679-future-draft": "8fb5907aa29f4097c2230b0b0d96fc1cdbbc537b40f669ba9f86153391ad57a0"
+    },
+    "scripts/lib/previousInsectMetaSlugs.json": {
+      "atlas-taxonomy7-future-draft": "3b0c9e204189ec98f1d24b4601327bbbfd2f2f4bfdaf89e7f46cc0f130269643",
+      "atlas-charaea5-future-draft": "5e93e33a8a95f700c2cacc772aafa42c101db522236f2d50e4331cbd8d581883"
+    },
+    "scripts/lib/residualTaxonomy7History.mjs": {
+      "atlas-taxonomy7-future-draft": "0d5a273bac10471a2912dedae6ee78f9488ee6811cee08ba6d71a9a9a180e7f7"
+    },
+    "scripts/lib/scolytinae2History.mjs": {
+      "atlas-sc2-future-draft": "1dbf993c392d70aa968ab503733fb9de7f92d2864e5b51770af89949211a3d93"
+    },
+    "scripts/lib/scolytinae2Hreflang.mjs": {
+      "atlas-sc2-future-draft": "ef6f81a93162c38260989c17a7020dee81225e1fdeb1b90e338c5bf1ab30400c"
+    },
+    "scripts/lib/scolytinae2Redirects.mjs": {
+      "atlas-sc2-future-draft": "db1b75f9781f374bdba7e05a552ce4467aaff12f7d12241e24cfe102908df1bb"
+    },
+    "scripts/lib/toyamaiHistory.mjs": {
+      "atlas-toyamai-future-draft": "733875d68f3dd7800c23b18130fa48f85303526cc0497a6c1fb48ea57ae54585"
+    },
+    "scripts/lib/toyamaiHreflang.mjs": {
+      "atlas-toyamai-future-draft": "569df20c06adc8d3e855ddcab673724bf5876319997a772ea891b74cc7cfa05c"
+    },
+    "scripts/lib/toyamaiRedirects.mjs": {
+      "atlas-toyamai-future-draft": "9c16c0b64825e25660da2fc3c1d0e5f7acc8890e3c11e1d0eb0bb44e2c47d7b8"
+    },
+    "src/utils/insectScientificName.js": {
+      "atlas-taxonomy7-future-draft": "24e84ea5566a5b5d4a2c88566b29db76b695324b4c9d271597134c97c1621f00",
+      "atlas-charaea5-future-draft": "265a888710c50e0006bdd101e93ed8355a13d1d22409a33758e5b24a642d1c90",
+      "atlas-I21509-future-draft": "6ae55f86ccc93ae669983b1de6c519b93a995830bc4ddc8c20b30bf45abc9021"
+    },
+    "src/utils/insectSlug.js": {
+      "atlas-toyamai-future-draft": "c39421f5cc40a8144d616970ac304f3504aea06567dfc8305489a9a7436422b3",
+      "atlas-sc2-future-draft": "2833328a5ee5eddc3d0032aa67aef1d70372364b5b1a93931ec6e2d2e631d677"
+    },
+    "tests/aphid-polygoni-conflation.test.mjs": {
+      "atlas-I21509-future-draft": "490644ee30b4023d44dd84736a8696fe18d394f7e02bdc3b8c3578423c1efd0d"
+    },
+    "tests/charaea-five-genus-combinations.test.mjs": {
+      "atlas-charaea5-future-draft": "cb0e926ca2cbcc53b7d9c82f9b15aad2a63481facdadd09dadc7e57d443c2b25"
+    },
+    "tests/helpers/twenty-third-route-history-successor.mjs": {
+      "atlas-taxonomy7-future-draft": "d01a83a8c3228fb31057cd08f3049dd4c4079a685b5f690150792eff51c5c44e",
+      "atlas-charaea5-future-draft": "513c1c3134f30a56026540557df6a1038934457b1e52b292faf742f6920ed920",
+      "atlas-I21509-future-draft": "ec01c841a55620a178aa2fae60637e47c4272a5439b6df8bf695e41541a3d12a"
+    },
+    "tests/i4-source-author.test.mjs": {
+      "atlas-taxonomy7-future-draft": "f300da24ffb48fbcda4032fcb9eeafb97848e4209547db4c09d97be8c3bfa09a",
+      "atlas-I21509-future-draft": "e701c3d882de8de29b119c4a2d1abb1e3b83578be32d0ce2a7482d07d91bb0a8"
+    },
+    "tests/insects-csv-line-endings.test.mjs": {
+      "atlas-toyamai-future-draft": "853b11d51fd6fdc0343c07f84308b27dabfd7b9fe4e5dc48cedcd94359c87410",
+      "atlas-sc2-future-draft": "74fb94307b8cc0612418b4e646f383172c869f4fd383425f39207dabd2472d13"
+    },
+    "tests/journal-field-role.test.mjs": {
+      "atlas-journal10-current-rebase": "32c645e73b415aca63007c55507e97ca6281ad6f1db8c76550a870ce73e235c0"
+    },
+    "tests/journal-source-successor.test.mjs": {
+      "atlas-journal10-current-rebase": "f327660d37f8d20d6ad0dcd84ae803890fbd3aecec66e3598852b2caeeb93ab5"
+    },
+    "tests/journal-sources.test.mjs": {
+      "atlas-journal10-current-rebase": "207d5e37f1c736b5e9b154211c14c01eaa31ac97548de13647fa457608d82334",
+      "atlas-taxonomy7-future-draft": "d76a03494f6e263cf72298f9db16c6833af212124dc562e740f6ff650c717b48",
+      "atlas-toyamai-future-draft": "4c353747445ccde2a83606b4e1d9e96d49d7d42ec430dc1f1bc455c4d0bc15a2",
+      "atlas-sc2-future-draft": "d4085010c88459ad12af99a164315cc1992fe64dd7818a9efbb0c269a151c4d5",
+      "atlas-charaea5-future-draft": "ffc6e9dba25465ffd6d72f5b509e5abd4a9681159b54bcb53a2985df36597c21",
+      "atlas-I21509-future-draft": "1240e0c5309b972406721aa3bae406858c48c8cb8934398e3b52d2011e4e4e42",
+      "atlas-miccolamia22679-future-draft": "34a3b39d1c741d1f9d4b1874dfd68da08e4f7fd1d8b197afd658af3a05bea578"
+    },
+    "tests/miccolamia22679-source-merge.test.mjs": {
+      "atlas-miccolamia22679-future-draft": "0cd7a3f35b382e941e77a3ac39065c89c15718ee96149b1cac014f83faef00f7"
+    },
+    "tests/plant-identification-keys.test.mjs": {
+      "atlas-plantkey-002764-future-draft": "5a3d9bdb79a21c0ffafd35947c2e7b7e97c1aedfd7e077661b882a324e8d091d"
+    },
+    "tests/plant-search-routes.test.mjs": {
+      "atlas-toyamai-future-draft": "0291c617b171b025b718fe77cd2d0d66d2a289eb1ee308e4a7dd1c61ae8054f0"
+    },
+    "tests/residual-taxonomy7.test.mjs": {
+      "atlas-taxonomy7-future-draft": "779606fcb7c7338e207731d80113875d6c28fec74c5606b8e7a3c49475cd742c"
+    },
+    "tests/scolytinae-import-regression.test.mjs": {
+      "atlas-sc2-future-draft": "00a9c2e470d04b82be710f937d458b46d7852426d8e808f1308d595727866dc7"
+    },
+    "tests/scolytinae2-synonym-retirements.test.mjs": {
+      "atlas-sc2-future-draft": "56c742a7db8109e680c0918fb0dd05717a9cc878e72c80cdd5187573529494c1"
+    },
+    "tests/toyamai-retirement.test.mjs": {
+      "atlas-toyamai-future-draft": "4f94fa68b1604145dbcc7f27bfff0d765f029222d0594ca98e4551754c45ad5f"
+    },
+    "tests/twenty-third-legacy-route-guard.test.mjs": {
+      "atlas-taxonomy7-future-draft": "df5dc6217eea7798e83bd13a5d90cce831596df80e79ba95f632c8da19ec9083",
+      "atlas-charaea5-future-draft": "fef0911d6e4401d648e33c8d096b86f32a13306de64ea82003a3828d30dca448",
+      "atlas-I21509-future-draft": "1f8968e34d75c50393df013ec9388b9a6a0f3004855404a51b732815c4388d1d"
+    }
+  },
+  "scope": {
+    "insects_modify": 17,
+    "insects_retire": 4,
+    "hostplants_modify": 7,
+    "general_notes_modify": 3,
+    "fifth_modify": 1
+  },
+  "protected_sha": {
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "normalized_data/general_note_display_revisions.json": "70d59f6782c77486765472808813a0f7492e565b4752477c8960a8a4c03e3df3",
+    "normalized_data/ylist-lite.json": "696e9567974434c555cb4c37dea723951167d291284c636e0cc8a509f3df4f69",
+    "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+    "normalized_data/plant_name_homonyms.json": "c9e9c7beed28bed14eb657f566fdb531e1abd6da1377341142c3f305f1588594"
+  },
+  "original_audits": {
+    "data/source_audits/aphid-polygoni-conflation-2026-12-27.json": "632233e141d5efd1558f08ef1bc55d02cdb9a072df985a009ebc0a3c4e719efb",
+    "data/source_audits/charaea-five-genus-combinations-2026-12-27.json": "e4636c7beafa638755234659cec8f94f81f2e6198e128040d5b603e24a4f0489",
+    "data/source_audits/journal-field-role-review-2026-12-27.json": "217c31e715bbc0f0e680ab53a8e1434f2d7e733e625c881bf1bcf7bee0337e87",
+    "data/source_audits/journal-source-rereview-2026-12-27.json": "f6480011b1d3a9fdeac900b697f5f0733af1393b2bb9c82d3bbacbc30fcf9424",
+    "data/source_audits/miccolamia-22679-junior-synonym-2026-12-27.json": "b7468c46fec8334ab97230993bbefbf8d552773527cf298c9c14565e27dad379",
+    "data/source_audits/plant-species-identification-2026-12-27.json": "58635437004bd2a5a2030a4c049c9e346e1f17af3ada4ea2ce297a8b3b9c59f4",
+    "data/source_audits/scolytinae-two-synonym-retirements-2026-12-27.json": "a4292892b95f47ef06aa30903a49b58b095bb166819ff7b3085dd6dc77ffdefe",
+    "data/source_audits/seven-residual-taxonomy-2026-12-27.json": "58fd8b4931d9a9f5bd449e02a4f3c48b3d1e2ad699b0f74f2509a260001569c5",
+    "data/source_audits/toyamai-retirement-2026-12-27.json": "11fc99680e7720fa925798024a022610c217a667abf02148dc72de4efdfc0ec4"
+  }
+}

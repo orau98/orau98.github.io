@@ -7,7 +7,7 @@ const expected = {
   "神奈川虫報 (157): 日本産ハムシ科生態覚書 (2)": "https://drive.google.com/file/d/1adj-t2WBb_2HaWcvay7Gi7xLvLUlGOyu/view",
   "日本産ハムシ科生態覚書 (8)": "https://drive.google.com/file/d/15E5qi-gbM3k0hHROwfNAjOgMrq5kwHAH/view",
   "日本産ハムシ科生態覚書 (5)": "https://drive.google.com/file/d/1spCNwXgiP5OYw-GBRZvVRWC-NCNGESOY/view",
-  "日本産ハムシ科生態覚書 (4)": "https://drive.google.com/file/d/1X_SIRZWD7p9eXdgErxMt-n66GhPptVH/view"
+  "日本産ハムシ科生態覚書 (4)": "https://drive.google.com/file/d/1X_SIRZWD7Yp9eXdgErxMt-n66GhPptVH/view"
 };
 test('Kanagawa archive citations open exact official issue PDF view',()=>{
   for(const [reference,url] of Object.entries(expected)){

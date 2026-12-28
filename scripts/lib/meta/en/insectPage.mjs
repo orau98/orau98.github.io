@@ -10,6 +10,7 @@ import {
 import { buildInsectPath } from '../../../../src/utils/insectSlug.js';
 import { buildPlantPath } from '../../../../src/utils/siteTaxonomy.js';
 import { collectionMetaLinksForInsect, renderCollectionMetaSection } from '../../collectionMeta.mjs';
+import { sourceNonfeedingMetaViewForInsect, renderNamedSubstrateMetaSection } from '../../namedSubstrateMeta.mjs';
 import { cleanString, normalizePlantNameLite } from '../../dataLiteBuilders.mjs';
 import {
   buildJapaneseReferenceLabel,
@@ -90,7 +91,9 @@ export function buildEnglishInsectPage({
   const plantUsage = getPlantUsage(insect, (value) => normalizePlantNameLite(cleanString(value)));
   const unknownFlowerStage = hasFlowerVisitWithoutAdultStage(insect.hostPlantsDetailed);
   const hostPlantsArray = plantUsage.hostPlants;
-  const substrateLabels = getSubstrateLabels(insect, 'en');
+  const nonfeeding = sourceNonfeedingMetaViewForInsect(insect, (plantName) =>
+    plantRecords.has(plantName) ? buildPlantPath(plantName, 'en') : null);
+  const substrateLabels = getSubstrateLabels(nonfeeding.remaining, 'en');
   const resourceTitle = resourceOnlyHeading(insect.hostPlantsDetailed, true);
   const flowerPlantItems = buildPlantListItems(plantUsage.flowerPlants, plantRecords, plantDetails, aliasToCanonical);
   const collectionPlantItems = collectionMetaLinksForInsect(insect, plantDetails, 'en', (item) =>
@@ -275,7 +278,7 @@ ${renderSiteHeader({ linkHref: japaneseNavigationPath, linkLabel: 'Japanese page
       ${substrateLabels.length ? `<section>
         <h3>${resourceTitle || 'Other resources used'}</h3>
         <ul>${substrateLabels.map(label => `<li>${escapeHtml(label)}</li>`).join('')}</ul>
-      </section>` : ''}
+      </section>` : ''}${renderNamedSubstrateMetaSection(nonfeeding.items, 'en')}
       ${renderHostPlantGuideLinks()}
 
       ${cleanString(insect.notes || insect.remarks) ? `

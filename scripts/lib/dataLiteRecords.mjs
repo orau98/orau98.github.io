@@ -2,6 +2,7 @@
 // ファイルの読み書きと警告の表示は scripts/build-data-lite.mjs が行う。
 import { getPlantRecordRole } from '../../src/utils/flowerVisitPlants.js';
 import { isNamedDeadLeafRecord } from '../../src/utils/hostResource.js';
+import { isNamedSubstrateEvidence } from '../../src/utils/sourceNonfeedingEvidence.js';
 import { getInsectSeasonText, isEmergenceNote } from '../../src/utils/insectDetailNotes.js';
 import { getReservedInsectRouteOwner } from '../../src/utils/insectScientificName.js';
 import { INSECT_COLLECTION_KEYS } from '../../src/utils/siteTaxonomy.js';
@@ -86,8 +87,17 @@ const compactCollectionRecords = (i) => (i.hostPlantsDetailed || [])
   .filter(record => getPlantRecordRole(record) === 'collection')
   .map(({ name, observationType, reference }) => ({ name, observationType, reference }));
 
+const compactNamedSubstrateRecords = (i) => (i.hostPlantsDetailed || [])
+  .filter(isNamedSubstrateEvidence)
+  .map(({ recordId, name, family, plantPart, lifeStage, observationType, reference, notes,
+    resourceType, sourceNonfeedingEvidence, namedSubstrateEvidence }) => ({
+    recordId, name, family, plantPart, lifeStage, observationType, reference, notes,
+    resourceType, sourceNonfeedingEvidence, namedSubstrateEvidence,
+  }));
+
 export const toCatalogRecord = (i) => {
   const collectionRecords = compactCollectionRecords(i);
+  const substrateRecords = compactNamedSubstrateRecords(i);
   return {
   id: i.id,
   name: i.name,
@@ -108,6 +118,7 @@ export const toCatalogRecord = (i) => {
       .filter(Boolean),
   )),
   ...(collectionRecords.length ? { collectionRecords } : {}),
+  ...(substrateRecords.length ? { substrateRecords } : {}),
   notes: i.notes || '',
   emergenceTime: getInsectSeasonText(i),
   _detail: false,

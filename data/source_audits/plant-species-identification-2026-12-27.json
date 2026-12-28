@@ -3,7 +3,7 @@
   "scope": "『日本の野生植物』の検索表・解説に基づく414件のうち、属の記述のみを表示していた18件。分布の文と根拠は変更しない。",
   "method": "種別資料の学名・異名と形質を照合。採用文と主出典、冊子頁、PDF頁は下記CSVで一体管理。ウェブ上の種別解説にはPDF頁を付けず、単票に冊子頁を補わない。原資料のURLは該当種または該当ページを指す。",
   "file": "normalized_data/plant_species_identification.csv",
-  "sha256": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+  "sha256": "03d5c39d2502f014da454b2c39f45074746f5541e414c567957eca60580daa27",
   "reviews": [
     {
       "profile_id": "plant-profile-000039",
@@ -125,6 +125,13 @@
       "cross_check_url": "https://tai2.ntu.edu.tw/species/426%20001%2001%200",
       "review": "林野庁の表記は Allophylus timorensis。台湾大の同一種の項目と学名・原記載の書誌を突合し、葉数は固定しない。花の径と小葉の縁を照合。果実の色と大きさは資料に差があり除外。",
       "source_name": "Allophylus timorensis",
+      "source_scope_correction": {
+        "prior_file_sha256": "d67e9f1a77f968c807abc4dcf86f31b7439380617845fd89632855d73d181bf8",
+        "prior_row_sha256": "3b19868399f6327f2c00319d1d12c600df0fc0f05969804e2db9e6df620a59f9",
+        "current_row_sha256": "b0d3dc393a2c8a29497429e3666eff73c12ee0792f6107a0da11a3bcafc1c32b",
+        "prior_text": "葉にはつやがあり、ふつう3枚の小葉からなる。小葉の縁は波打ち、ぎざぎざがある。白い花は直径約3mmと小さく、房状に集まる。",
+        "reason": "林野庁の当該頁には花の色と径が記載されるが、花の集まり方は明記されていないため、その記述のみ削除した。"
+      },
       "also_checked": [
         "https://kplant.atfr.org.tw/%E6%AD%A2%E5%AE%AE%E6%A8%B9/%E6%AD%A2%E5%AE%AE%E6%A8%B9.htm"
       ],

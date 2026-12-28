@@ -891,7 +891,7 @@ export const bibliography = [
   },
   {
     key: 'hamushi-notes-4',
-    url: 'https://drive.google.com/file/d/1X_SIRZWD7p9eXdgErxMt-n66GhPptVH/view',
+    url: 'https://drive.google.com/file/d/1X_SIRZWD7Yp9eXdgErxMt-n66GhPptVH/view',
     type: 'article',
     title: '日本産ハムシ科生態覚書 (4)',
     authors: ['滝沢 春雄'],

@@ -1,5 +1,6 @@
 import { globalJapaneseToScientificMapping } from './insectImageMappings.js';
 import { isCollectionPlantRecord } from './hostResource.js';
+import { isSourceNonfeedingEvidence } from './sourceNonfeedingEvidence.js';
 import {
   buildInsectImageBaseCandidates,
   buildNormalizedEntries,
@@ -85,7 +86,7 @@ const isFlowerVisitLikeRecord = (record = {}) => {
 };
 
 const isLarvalHostLikeRecord = (record = {}) => {
-  if (isCollectionPlantRecord(record) || isFlowerVisitLikeRecord(record)) return false;
+  if (isSourceNonfeedingEvidence(record) || isCollectionPlantRecord(record) || isFlowerVisitLikeRecord(record)) return false;
   const lifeStage = normalizeString(record.lifeStage);
   if (!lifeStage) return true;
   if (lifeStage.includes('幼虫')) return true;

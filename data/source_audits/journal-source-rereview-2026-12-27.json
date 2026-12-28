@@ -1,0 +1,432 @@
+{
+  "parentCommit": "58fd8aebf7667ebc96e7ae668588d0b3495a827c",
+  "parentTree": "92b291d6a72b848a27ffbfc8b693c00fc93ab830",
+  "stage": "PR339-journal9",
+  "tables": {
+    "general_notes": {
+      "afterCount": 9634,
+      "afterSHA": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+      "beforeCount": 9634,
+      "beforeSHA": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "changes": [
+        {
+          "after": {
+            "content": "飼育下では、幼虫は刺激を受けると（風などによる葉の振動等）、体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は特に越冬前に顕著であった。",
+            "insect_id": "species-20366",
+            "note_type": "生態情報",
+            "page": "6",
+            "record_id": "note-journal-yoshida-20366-01",
+            "reference": "yoshida-2021-ypthima-chugoku",
+            "year": "2021"
+          },
+          "afterRowSHA": "1d99e8ca9b16e6a959bd0ff03132727aa494f14271f11fa877e00967742c07a1",
+          "before": {
+            "content": "飼育下で幼虫のいる葉を揺らすと、幼虫は体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は越冬前に特に目立った。",
+            "insect_id": "species-20366",
+            "note_type": "生態情報",
+            "page": "6",
+            "record_id": "note-journal-yoshida-20366-01",
+            "reference": "yoshida-2021-ypthima-chugoku",
+            "year": "2021"
+          },
+          "changedFields": [
+            "content"
+          ],
+          "id": "note-journal-yoshida-20366-01",
+          "index": 9589,
+          "pdfPages": [
+            8
+          ],
+          "printedPage": "6",
+          "reason": "Section 3(3) rearing findings: stimulus, e.g. wind-caused leaf vibration, body front raised/curled then falls to ground under further stimulus, more pronounced before overwintering. Present words '葉を揺らすと' can imply deliberate shaking not reported; scope refinement proposed.",
+          "rowSHA": "f43eb57f07341acac1694a72a1c85401a5e3f71dee3c777867ec714bf4c65f04",
+          "sourceKey": "yoshida-2021-ypthima-chugoku",
+          "sourceSHA": "4bb9b8e6f68681851da210d7f02d2a360cf0dfa24d70f0392b438187a306964a",
+          "sourceURL": "https://lepi-jp.org/archives/chugoku-branch-journal_22.pdf",
+          "table": "general_notes",
+          "beforeLine": "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下で幼虫のいる葉を揺らすと、幼虫は体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は越冬前に特に目立った。,yoshida-2021-ypthima-chugoku,6,2021\r\n",
+          "afterLine": "note-journal-yoshida-20366-01,species-20366,生態情報,飼育下では、幼虫は刺激を受けると（風などによる葉の振動等）、体の前半を持ち上げて丸め、さらに刺激を受けると地表に落ちた。この行動は特に越冬前に顕著であった。,yoshida-2021-ypthima-chugoku,6,2021\r\n"
+        },
+        {
+          "after": {
+            "content": "2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。原報は Cassida (Taiwania) versicolor として報告した。現行分類では日本本土の旧記録は C. crucifera に相当するが、当該標本の再同定は確認されていない。",
+            "insect_id": "species-H445",
+            "note_type": "生態情報",
+            "page": "21",
+            "record_id": "note-journal-semon-H445-01",
+            "reference": "suzuki-matsumura-2006-cassida-toyama",
+            "year": "2006"
+          },
+          "afterRowSHA": "4196e272e8cf894d7e92b34baa4503245ae10414612886df7bfe9ea4144d8385",
+          "before": {
+            "content": "2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。",
+            "insect_id": "species-H445",
+            "note_type": "生態情報",
+            "page": "21",
+            "record_id": "note-journal-semon-H445-01",
+            "reference": "suzuki-matsumura-2006-cassida-toyama",
+            "year": "2006"
+          },
+          "changedFields": [
+            "content"
+          ],
+          "id": "note-journal-semon-H445-01",
+          "index": 9592,
+          "pdfPages": [
+            17
+          ],
+          "printedPage": "21",
+          "reason": "p21 original identifies Cassida (Taiwania) versicolor, 4 adults on Amelanchier asiatica, 4 Sorbus japonica, 1 S. commixta 5.v.2006 Toyama. Author calls new hosts, no direct ingestion described; ecology note conservative. Taxonomic attribution HOLD: current owner C. crucifera is distinct from versicolor in genitalia-based revision (Borowiec 2003 p122 https://citeseerx.ist.psu.edu/document?doi=a3aafc7e72aecc95dd38c520d66b45c3530527e0&repid=rep1&type=pdf#page=2). Japanese usage reassigns old names (Uchifune & Saito 2022 p32 https://www.museum.yokosuka.kanagawa.jp/wp/wp-content/uploads/2022/04/s69-3_Uchifune_and_Saito.pdf#page=7), but these are other specimens; Toyama specimens not reidentified. Retain historical name and uncertainty explicitly, no foodplant reverse link; no arbitrary transfer. Root approves qualification based on independent 2023 conference p11 molecular and genitalia evidence for mainland Japanese C. crucifera, but actual Toyama specimens not reidentified.",
+          "rowSHA": "155f60834ee455db0efeca39c7473bfd45f24cad129c882f50125d91a6d55319",
+          "sourceKey": "suzuki-matsumura-2006-cassida-toyama",
+          "sourceSHA": "3f168b5e0082e7a4abd735e3206bd4761fcbd96c92e4c51709ff6f0a9db95e93",
+          "sourceURL": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf",
+          "table": "general_notes",
+          "beforeLine": "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n",
+          "afterLine": "note-journal-semon-H445-01,species-H445,生態情報,2006年5月5日、富山市でザイフリボクとウラジロノキに成虫各4頭、ナナカマドに1頭が確認された。原報ではこの3種を新寄主としたが、摂食場面の記載はない。原報は Cassida (Taiwania) versicolor として報告した。現行分類では日本本土の旧記録は C. crucifera に相当するが、当該標本の再同定は確認されていない。,suzuki-matsumura-2006-cassida-toyama,21,2006\r\n"
+        },
+        {
+          "after": {
+            "content": "岡山県の駒の尾山付近では、種名不明のイネ科植物にクビボソハムシ類と思われる幼虫が多数見られ、同所で採集した成虫は本種と同定された。幼虫と成虫の対応は原報で確認されていない。",
+            "insect_id": "species-H711",
+            "note_type": "生態情報",
+            "page": "35",
+            "record_id": "note-journal-komano-H711-01",
+            "reference": "watanabe-2008-okayama-chrysomelidae",
+            "year": "2008"
+          },
+          "afterRowSHA": "2257eb2ff74bee9aef4461750380cf4e87d193c2307f0d2056d0e2704d808070",
+          "before": {
+            "content": "岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。",
+            "insect_id": "species-H711",
+            "note_type": "生態情報",
+            "page": "35",
+            "record_id": "note-journal-komano-H711-01",
+            "reference": "watanabe-2008-okayama-chrysomelidae",
+            "year": "2008"
+          },
+          "changedFields": [
+            "content"
+          ],
+          "id": "note-journal-komano-H711-01",
+          "index": 9629,
+          "pdfPages": [
+            35
+          ],
+          "printedPage": "35",
+          "reason": "p35 unidentified grass with black clumps author interpreted as criocerine larvae; collected adults later identified Oulema erichsonii by expert. Present ecological note implies larvae belonged to owner though larval identity was not independently connected; scope refinement proposed.",
+          "rowSHA": "b4d8087d605b852cb16215a9db30f220c667a61143d9d8130ff93be0b7e6af67",
+          "sourceKey": "watanabe-2008-okayama-chrysomelidae",
+          "sourceSHA": "17e0e0419f79a4b5626adea5f8f29ea33d60e03333ee16150f22d05e18f4603a",
+          "sourceURL": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews162.pdf",
+          "table": "general_notes",
+          "beforeLine": "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、イネ科植物に多数の幼虫が見られ、成虫も採集された。植物の種名は特定されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n",
+          "afterLine": "note-journal-komano-H711-01,species-H711,生態情報,岡山県の駒の尾山付近では、種名不明のイネ科植物にクビボソハムシ類と思われる幼虫が多数見られ、同所で採集した成虫は本種と同定された。幼虫と成虫の対応は原報で確認されていない。,watanabe-2008-okayama-chrysomelidae,35,2008\r\n"
+        }
+      ],
+      "exactInverse": true,
+      "inverseSHA": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "orderedAfterSHA": "cc56b46710e4344af228be48e4c0a744aca9c17d7b53b654dce425802b70d9a7",
+      "orderedBeforeSHA": "3227b835f2ff694c9b5f14b740f4976d3176774294e3e7eff7ca79fd8afb37c4",
+      "publicAfterSHA": "b12c2d48e1cf1686a6b6b4cc27cf76c96aeb7cecd768085d530a8c0363163f2a",
+      "publicBeforeSHA": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "publicInverseSHA": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "fields": [
+        "record_id",
+        "insect_id",
+        "note_type",
+        "content",
+        "reference",
+        "page",
+        "year"
+      ]
+    },
+    "hostplants": {
+      "afterCount": 22169,
+      "afterSHA": "e6a82117f50ba391112ae2dc8f7aaf4405a9193df76405ea6880953fbe6e2712",
+      "beforeCount": 22169,
+      "beforeSHA": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "changes": [
+        {
+          "after": {
+            "insect_id": "species-21801",
+            "life_stage": "幼虫",
+            "notes": "奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日",
+            "observation_type": "文献（国内・明記）",
+            "plant_family": "カバノキ科",
+            "plant_name": "イヌシデ",
+            "plant_part": "",
+            "record_id": "host-journal-ito82-21801-01",
+            "reference": "ito-1982-agrilus-carpinus p. 7"
+          },
+          "afterRowSHA": "5f7549420a1acc489f891597496d655b7a935ea88c88ec674290c8f8c5bf870f",
+          "before": {
+            "insect_id": "species-21801",
+            "life_stage": "幼虫",
+            "notes": "奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日",
+            "observation_type": "野外（国内）",
+            "plant_family": "カバノキ科",
+            "plant_name": "イヌシデ",
+            "plant_part": "材",
+            "record_id": "host-journal-ito82-21801-01",
+            "reference": "ito-1982-agrilus-carpinus p. 7"
+          },
+          "changedFields": [
+            "observation_type",
+            "plant_part"
+          ],
+          "id": "host-journal-ito82-21801-01",
+          "index": 21982,
+          "pdfPages": [
+            7
+          ],
+          "printedPage": "7",
+          "reason": "p7 right-center Agrilus viridiobscurus, one specimen 10 May1982 Kasugayama Nara by Hosokawa, emerged from イヌシデ. Adult emergence proves developmental host but source does not specify wood/plant part or whether field emergence/captive emergence. Current material and observation field are too specific.",
+          "rowSHA": "f39b0393cd3946b1ed1c2ee2eb17ecc4e684b2cce3e480458ecc1849657f2198",
+          "sourceKey": "ito-1982-agrilus-carpinus",
+          "sourceSHA": "ec6133c78a50728c943aefe17bbae6342fc73f22aab1f1915f0d84b870bbb993",
+          "sourceURL": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews060.pdf",
+          "table": "hostplants",
+          "beforeLine": "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,野外（国内）,材,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n",
+          "afterLine": "host-journal-ito82-21801-01,species-21801,イヌシデ,カバノキ科,文献（国内・明記）,,幼虫,ito-1982-agrilus-carpinus p. 7,奈良県春日山でイヌシデから羽化脱出した1頭の標本が報告された / 標本の記録日は1982年5月10日\r\n"
+        },
+        {
+          "after": {
+            "insect_id": "species-H040",
+            "life_stage": "幼虫",
+            "notes": "秋田県八峰町八森で2015年6月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで",
+            "observation_type": "野外（国内）",
+            "plant_family": "ウマノスズクサ科",
+            "plant_name": "ウスバサイシン",
+            "plant_part": "葉",
+            "record_id": "host-journal-kato-H040-02",
+            "reference": "doi-10-3897-zookeys-1238-124514 p. 229"
+          },
+          "afterRowSHA": "b415e2b1e6ab1b4b52468af949b5a54776b6b697b4a2156b6178caf9e75e4a8f",
+          "before": {
+            "insect_id": "species-H040",
+            "life_stage": "幼虫",
+            "notes": "秋田県八峰町八森で2015年5月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで",
+            "observation_type": "野外（国内）",
+            "plant_family": "ウマノスズクサ科",
+            "plant_name": "ウスバサイシン",
+            "plant_part": "葉",
+            "record_id": "host-journal-kato-H040-02",
+            "reference": "doi-10-3897-zookeys-1238-124514 p. 229"
+          },
+          "changedFields": [
+            "notes"
+          ],
+          "id": "host-journal-kato-H040-02",
+          "index": 22003,
+          "pdfPages": [
+            21
+          ],
+          "printedPage": "229",
+          "reason": "Asarum sieboldii; Hachimori, Happo; source 2015-06-15, not May 15; 1 adult July.",
+          "rowSHA": "4a49e94f190988de6fbd7a83a59baaa9d4b933f957a08fc435d2341d4649470f",
+          "sourceKey": "doi-10-3897-zookeys-1238-124514",
+          "sourceSHA": "f27673607b420bb73f886fe6077cc3291e704d9006c8892746a1f2680b50d900",
+          "sourceURL": "https://zookeys.pensoft.net/article/124514/download/pdf/",
+          "table": "hostplants",
+          "beforeLine": "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年5月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n",
+          "afterLine": "host-journal-kato-H040-02,species-H040,ウスバサイシン,ウマノスズクサ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 229,秋田県八峰町八森で2015年6月15日にウスバサイシンから採集した潜葉幼虫が、7月に羽化した / 原報の昆虫と植物の同定は種まで\r\n"
+        },
+        {
+          "after": {
+            "insect_id": "species-H040",
+            "life_stage": "幼虫",
+            "notes": "新潟県妙高市で2023年8月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定",
+            "observation_type": "野外（国内）",
+            "plant_family": "キク科",
+            "plant_name": "タテヤマアザミ",
+            "plant_part": "葉",
+            "record_id": "host-journal-kato-H040-13",
+            "reference": "doi-10-3897-zookeys-1238-124514 p. 230"
+          },
+          "afterRowSHA": "37d5b5a676b8e1c9a04bb9114d183c1890df474050f16b66ca548300398e1b9b",
+          "before": {
+            "insect_id": "species-H040",
+            "life_stage": "幼虫",
+            "notes": "新潟県妙高市で2023年7月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定",
+            "observation_type": "野外（国内）",
+            "plant_family": "キク科",
+            "plant_name": "タテヤマアザミ",
+            "plant_part": "葉",
+            "record_id": "host-journal-kato-H040-13",
+            "reference": "doi-10-3897-zookeys-1238-124514 p. 230"
+          },
+          "changedFields": [
+            "notes"
+          ],
+          "id": "host-journal-kato-H040-13",
+          "index": 22014,
+          "pdfPages": [
+            22
+          ],
+          "printedPage": "230",
+          "reason": "Cirsium otayae; Mt Hiuchi, Myoko; source 2023-08-14 not July 14; 1 adult 09-10–11.",
+          "rowSHA": "0fbeb5f4e2522597966138d832d69d3db7f3b20c773b26265849025e47e1e993",
+          "sourceKey": "doi-10-3897-zookeys-1238-124514",
+          "sourceSHA": "f27673607b420bb73f886fe6077cc3291e704d9006c8892746a1f2680b50d900",
+          "sourceURL": "https://zookeys.pensoft.net/article/124514/download/pdf/",
+          "table": "hostplants",
+          "beforeLine": "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年7月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n",
+          "afterLine": "host-journal-kato-H040-13,species-H040,タテヤマアザミ,キク科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 p. 230,新潟県妙高市で2023年8月14日にタテヤマアザミから採集した潜葉幼虫から成虫1頭が羽化した / 原報では昆虫を種まで同定\r\n"
+        },
+        {
+          "after": {
+            "insect_id": "species-H471",
+            "life_stage": "幼虫",
+            "notes": "京都府宮津市で2008年8月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定",
+            "observation_type": "野外（国内）",
+            "plant_family": "ブナ科",
+            "plant_name": "クリ",
+            "plant_part": "葉",
+            "record_id": "host-journal-kato-H471-03",
+            "reference": "doi-10-3897-zookeys-1238-124514 pp. 244–245"
+          },
+          "afterRowSHA": "7d921f1bd214120a468bc028a273c6bc34ab81287081dd9e5abdc387fbe8cf06",
+          "before": {
+            "insect_id": "species-H471",
+            "life_stage": "幼虫",
+            "notes": "京都府宮津市で2008年7月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定",
+            "observation_type": "野外（国内）",
+            "plant_family": "ブナ科",
+            "plant_name": "クリ",
+            "plant_part": "葉",
+            "record_id": "host-journal-kato-H471-03",
+            "reference": "doi-10-3897-zookeys-1238-124514 pp. 244–245"
+          },
+          "changedFields": [
+            "notes"
+          ],
+          "id": "host-journal-kato-H471-03",
+          "index": 22033,
+          "pdfPages": [
+            36,
+            37
+          ],
+          "printedPage": "244–245",
+          "reason": "Castanea crenata; Hami, Miyazu; source 2008-08-03 not July 3; 1 adult 08-05.",
+          "rowSHA": "14a08b4def8dab0bca5c3bd3eabdd3ef963b6c885fac2f58f7a460b3ab3de1f4",
+          "sourceKey": "doi-10-3897-zookeys-1238-124514",
+          "sourceSHA": "f27673607b420bb73f886fe6077cc3291e704d9006c8892746a1f2680b50d900",
+          "sourceURL": "https://zookeys.pensoft.net/article/124514/download/pdf/",
+          "table": "hostplants",
+          "beforeLine": "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年7月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n",
+          "afterLine": "host-journal-kato-H471-03,species-H471,クリ,ブナ科,野外（国内）,葉,幼虫,doi-10-3897-zookeys-1238-124514 pp. 244–245,京都府宮津市で2008年8月3日にクリから採集した潜葉幼虫が、8月5日に羽化した / 原報では昆虫を種まで同定\r\n"
+        },
+        {
+          "after": {
+            "insect_id": "species-22847",
+            "life_stage": "幼虫",
+            "notes": "2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄2頭と雌1頭の羽化脱出を確認した",
+            "observation_type": "野外（国内）",
+            "plant_family": "クスノキ科",
+            "plant_name": "タブノキ",
+            "plant_part": "材",
+            "record_id": "host-journal-amami-22847-03",
+            "reference": "makihara-2006-yuidake-cerambycidae p. 13"
+          },
+          "afterRowSHA": "18fc00d25f2470a2cabee320e42b65c0366188efc611d8160a2d26000352079d",
+          "before": {
+            "insect_id": "species-22847",
+            "life_stage": "幼虫",
+            "notes": "2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄3頭と雌1頭の羽化脱出を確認した",
+            "observation_type": "野外（国内）",
+            "plant_family": "クスノキ科",
+            "plant_name": "タブノキ",
+            "plant_part": "材",
+            "record_id": "host-journal-amami-22847-03",
+            "reference": "makihara-2006-yuidake-cerambycidae p. 13"
+          },
+          "changedFields": [
+            "notes"
+          ],
+          "id": "host-journal-amami-22847-03",
+          "index": 22108,
+          "pdfPages": [
+            11
+          ],
+          "printedPage": "13",
+          "reason": "p13 項31 タブノキ、2005年5月17–23日雄1、5月24–30日雌1、6月7–13日雄1。雄2雌1であり現行の雄3雌1は誤り。",
+          "rowSHA": "9f5407aaa87d12f9f9f8e458a691796994ed994d3b0f66463cbfc29063b4e56c",
+          "sourceKey": "makihara-2006-yuidake-cerambycidae",
+          "sourceSHA": "3f168b5e0082e7a4abd735e3206bd4761fcbd96c92e4c51709ff6f0a9db95e93",
+          "sourceURL": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews154.pdf",
+          "table": "hostplants",
+          "beforeLine": "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄3頭と雌1頭の羽化脱出を確認した\r\n",
+          "afterLine": "host-journal-amami-22847-03,species-22847,タブノキ,クスノキ科,野外（国内）,材,幼虫,makihara-2006-yuidake-cerambycidae p. 13,2004年に奄美大島の油井岳林道沿いで採取したタブノキの材をつくば市で保管し、2005年5～6月に雄2頭と雌1頭の羽化脱出を確認した\r\n"
+        },
+        {
+          "after": {
+            "insect_id": "species-23069",
+            "life_stage": "幼虫",
+            "notes": "1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割って成虫が得られた / 持ち帰った長さ約30 cmの枯枝9本から翌春に羽化し、エゾナガヒゲカミキリの羽化が記載されている / 同じ報告に別種の羽化もあり、14頭の種別内訳は明記されていない",
+            "observation_type": "野外（国内）",
+            "plant_family": "ニガキ科",
+            "plant_name": "ニガキ",
+            "plant_part": "枯枝",
+            "record_id": "host-journal-oki-23069-01",
+            "reference": "oki-1990-picrasma p. 9"
+          },
+          "afterRowSHA": "d74986c83b1538e6a3908df364fe5b0a8674aea35862e34823ae1e3dfc375d81",
+          "before": {
+            "insect_id": "species-23069",
+            "life_stage": "幼虫",
+            "notes": "1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割ると成虫が見つかった / 持ち帰った長さ約30 cmの枯枝9本から、翌春に14頭が羽化した",
+            "observation_type": "野外（国内）",
+            "plant_family": "ニガキ科",
+            "plant_name": "ニガキ",
+            "plant_part": "枯枝",
+            "record_id": "host-journal-oki-23069-01",
+            "reference": "oki-1990-picrasma p. 9"
+          },
+          "changedFields": [
+            "notes"
+          ],
+          "id": "host-journal-oki-23069-01",
+          "index": 22140,
+          "pdfPages": [
+            9
+          ],
+          "printedPage": "9",
+          "reason": "p9 lower-left article principally Eumecocera anomala then called Shirahoshi; author tried collecting Ezo-nagahige on Picrasma in Anayamamachi Nirasaki, split freshly scarred dead branch yielded adults; brought nine branches ~30cm, no autumn emergence, next spring fourteen emerged. Other species emerged several days before Ezo-nagahige. The count14 is not explicitly separated by taxon; footer 2M2F21–23Mar belongs other species. Ezo emergence from branch supported; avoid assigning all fourteen to Ezo.",
+          "rowSHA": "de736a0cad3daaab573a86f73495a1ea7f5b28f49f0ea3df1a11c1f829ae8080",
+          "sourceKey": "oki-1990-picrasma",
+          "sourceSHA": "d793860445f7fd75b0433b5cfec94f9efeecb3b2a00643c36d7d9e0c086f044d",
+          "sourceURL": "https://coleoptera.sakura.ne.jp/ColeoNews/ColeoNews091.pdf",
+          "table": "hostplants",
+          "beforeLine": "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割ると成虫が見つかった / 持ち帰った長さ約30 cmの枯枝9本から、翌春に14頭が羽化した\r\n",
+          "afterLine": "host-journal-oki-23069-01,species-23069,ニガキ,ニガキ科,野外（国内）,枯枝,幼虫,oki-1990-picrasma p. 9,1989年9月、山梨県韮崎市穴山町でニガキの枯枝を割って成虫が得られた / 持ち帰った長さ約30 cmの枯枝9本から翌春に羽化し、エゾナガヒゲカミキリの羽化が記載されている / 同じ報告に別種の羽化もあり、14頭の種別内訳は明記されていない\r\n"
+        }
+      ],
+      "exactInverse": true,
+      "inverseSHA": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "orderedAfterSHA": "863c3a712bba06f865a2691b0f8c90e5aefdd0323cda55905769fd3c9521eb73",
+      "orderedBeforeSHA": "06dab1ccb57c6afb363274703f3a7f67e14143ef55ebb461cbc6aa4654a9379b",
+      "publicAfterSHA": "e6a82117f50ba391112ae2dc8f7aaf4405a9193df76405ea6880953fbe6e2712",
+      "publicBeforeSHA": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "publicInverseSHA": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "fields": [
+        "record_id",
+        "insect_id",
+        "plant_name",
+        "plant_family",
+        "observation_type",
+        "plant_part",
+        "life_stage",
+        "reference",
+        "notes"
+      ]
+    }
+  },
+  "protected": {
+    "normalized_data/insects.csv": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+    "public/insects.csv": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+    "normalized_data/plant_profiles.csv": "bd6f81b304d27cbb51b513f5c015bb218de646699b47de88f3e4934ce5b5834e",
+    "normalized_data/plant_identification_keys.csv": "4dfa04f5ff3d6f2f6f10787f63d7180626e616fea23dfb35968ced5e1b0120a1",
+    "src/utils/bibliographySupplement.js": "0048fc4d448bdc488ff51e2955f1491d5d7a15d8e48cfc72cafafb9513845e0d"
+  }
+}

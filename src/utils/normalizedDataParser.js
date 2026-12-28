@@ -10,6 +10,7 @@
 import logger from './logger.js';
 import { projectInsectNotes } from './insectNoteRevisions.js';
 import { normalizeHostRecord } from './hostRecord.js';
+import { getExactSourceNonfeedingOwner, getUniqueSourceNonfeedingRecordIds } from './sourceNonfeedingEvidence.js';
 import { createSafeInsectFilename } from './image.js';
 import {
   isYearOnly,
@@ -150,6 +151,8 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
 
   // 食草データをinsect_idでグループ化
   const hostPlantsByInsect = {};
+  const exactNonfeedingOwner = getExactSourceNonfeedingOwner(insectsData);
+  const uniqueNonfeedingIds = getUniqueSourceNonfeedingRecordIds(hostplantsData);
   hostplantsData.forEach(hp => {
     if (!hp) return;
 
@@ -164,7 +167,8 @@ export const convertNormalizedDataToStandardFormat = (insectsData, hostplantsDat
       hostPlantsByInsect[hp.insect_id] = [];
     }
     
-    const record = normalizeHostRecord(hp);
+    const record = normalizeHostRecord(hp,
+      uniqueNonfeedingIds.has(hp.record_id) ? exactNonfeedingOwner : undefined);
 
     // 表示用の食草名を構築
     let displayName = record.name;

@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "parent": "1c67caafb0881bf74c261fb831c11b38bdbd6878",
+  "source": {
+    "citation": "Hasegawa M & Ohbayashi N (2001). A Revisional Study on the Genus Miccolamia of Japan (Coleoptera, Cerambycidae, Lamiinae). Japanese Journal of Systematic Entomology 7(1):1–28.",
+    "doi": "10.69343/jjsystent.7.1_1",
+    "previewURL": "https://www.jstage.jst.go.jp/pub/pdfpreview/jjsystent/7/1_7_1.jpg",
+    "previewSha": "9b189225e2b315116b1e1808847522345f794840ab01bd958f4535e5cbf6ed03",
+    "actualPrintedPage": 1,
+    "evidence": "Abstract explicitly synonymizes M. (I.) palurae under M. (I.) verrucosa. Introduction explains examination of type specimen photographs of verrucosa, numerous series plus type specimens of Takakuwa and N. Ohbayashi's taxa, and conclusion that palurae is junior synonym. Actual publisher first-page image visually read. Entire PDF network transfer truncated, not claimed as complete."
+  },
+  "officialCatalogue": [
+    {
+      "entry": "121",
+      "cells": [
+        "121",
+        "Miccolamia (Isomiccolamia) verrucosa Bates, 1884 / チビコブカミキリ",
+        "HOK, HON, SHI, KYU",
+        "●",
+        "IV-25-124",
+        "Miccolamia palurae Takakuwa & N. Ohbayashi, 1995; シロチビコブカミキリ"
+      ],
+      "trsha": "110a9862cd66bc9e51d818c070b42d7f635bcf869d0e677ff37d406b88c67a69",
+      "owners": [
+        [
+          "species-22678",
+          "c89d9ca877d879a712b2a4c2fb0af48965fa3cc4b64e227b33a942e99072642a",
+          "Miccolamia (Isomiccolamia) verrucosa Bates, 1884",
+          "チビコブカミキリ",
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "liveCleanRoutes": [
+    {
+      "url": "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+      "exit": 0,
+      "code": "200",
+      "sha": "f26dd8a306e07e2e23bdb5774c6e6c86ed740ba5993dbd18c252032e0762c827",
+      "length": 15620,
+      "title": "チビコブカミキリの食草・寄主植物・分類 - カミキリムシ図鑑",
+      "canonical": [
+        "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "h1": [
+        "チビコブカミキリ"
+      ],
+      "alternate": [
+        "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/en/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ]
+    },
+    {
+      "url": "https://orau98.github.io/en/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+      "exit": 0,
+      "code": "200",
+      "sha": "30590bb57e8606cc8c191f303b1d634fcecbdfa80767cb1ecb832216ea21c173",
+      "length": 9933,
+      "title": "Miccolamia (Isomiccolamia) verrucosa | Longhorn Beetle profile from Japan",
+      "canonical": [
+        "https://orau98.github.io/en/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "h1": [
+        "Miccolamia (Isomiccolamia) verrucosa"
+      ],
+      "alternate": [
+        "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/en/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ]
+    },
+    {
+      "url": "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+      "exit": 0,
+      "code": "200",
+      "sha": "815ce7570d134b9ed60b42d19a1686cf7f2062eb64928c127c6b5d3016bc3a13",
+      "length": 9958,
+      "title": "Miccolamia palurae（カミキリムシ科）の分類・生態 - カミキリムシ図鑑",
+      "canonical": [
+        "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "h1": [
+        "シロチビコブカミキリ"
+      ],
+      "alternate": [
+        "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ]
+    },
+    {
+      "url": "https://orau98.github.io/en/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+      "exit": 0,
+      "code": "200",
+      "sha": "9e9a5f764a5d6e890d5abd37faa00a49606cee0218d4336b1a3b5be255f5d93b",
+      "length": 9272,
+      "title": "Miccolamia palurae | Longhorn Beetle profile from Japan",
+      "canonical": [
+        "https://orau98.github.io/en/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "h1": [
+        "Miccolamia palurae"
+      ],
+      "alternate": [
+        "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/en/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/",
+        "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ]
+    }
+  ],
+  "imageIndexSha": "fef1a16f1c152593bc6c39663fe73a33e0e48aeed76fdc1a9cd9636bc44f84e9",
+  "tables": {
+    "insects": {
+      "beforeSha": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+      "publicSha": "45e3494e53a6227e416b0d63e1c3bb19e3f8b4ca1606bc4d0a47cc0539941f3f",
+      "rows": 10073,
+      "orderedRowsSha": "855748e790d3003e9194bf98a3ae1cd64289d84486e6ce8e7f89d762c47a469c",
+      "ownerBefore": {
+        "insect_id": "species-22678",
+        "family": "Cerambycidae",
+        "family_jp": "カミキリムシ科",
+        "subfamily": "Lamiinae",
+        "subfamily_jp": "フトカミキリ亜科",
+        "tribe": "Desmiphorini",
+        "tribe_jp": "",
+        "genus": "Miccolamia",
+        "subgenus": "Isomiccolamia",
+        "species": "verrucosa",
+        "subspecies": "",
+        "author": "Bates",
+        "year": "1884",
+        "japanese_name": "チビコブカミキリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Miccolamia (Isomiccolamia) verrucosa Bates, 1884",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録(2026)参照。"
+      },
+      "ownerBeforeSha": "c89d9ca877d879a712b2a4c2fb0af48965fa3cc4b64e227b33a942e99072642a",
+      "legacyBefore": {
+        "insect_id": "species-22679",
+        "family": "Cerambycidae",
+        "family_jp": "カミキリムシ科",
+        "subfamily": "Lamiinae",
+        "subfamily_jp": "フトカミキリ亜科",
+        "tribe": "Desmiphorini",
+        "tribe_jp": "",
+        "genus": "Miccolamia",
+        "subgenus": "",
+        "species": "palurae",
+        "subspecies": "",
+        "author": "Takakuwa & N. Ohbayashi",
+        "year": "1995",
+        "japanese_name": "",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "シロチビコブカミキリ",
+        "scientific_name": "Miccolamia palurae Takakuwa & N. Ohbayashi, 1995",
+        "synonyms": "",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+      },
+      "legacyBeforeSha": "ab925e9376b7b2b2c765543a53393c923f69a791799b38f315447db72c96df93",
+      "ownerAfter": {
+        "insect_id": "species-22678",
+        "family": "Cerambycidae",
+        "family_jp": "カミキリムシ科",
+        "subfamily": "Lamiinae",
+        "subfamily_jp": "フトカミキリ亜科",
+        "tribe": "Desmiphorini",
+        "tribe_jp": "",
+        "genus": "Miccolamia",
+        "subgenus": "Isomiccolamia",
+        "species": "verrucosa",
+        "subspecies": "",
+        "author": "Bates",
+        "year": "1884",
+        "japanese_name": "チビコブカミキリ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "シロチビコブカミキリ",
+        "scientific_name": "Miccolamia (Isomiccolamia) verrucosa Bates, 1884",
+        "synonyms": "Miccolamia palurae Takakuwa & N. Ohbayashi, 1995",
+        "changes_since_standard": "",
+        "notes": "日本列島の甲虫全種目録(2026)参照。"
+      },
+      "ownerAfterSha": "79f8f8790d6ec56ee5ca3742a2ad9cb8e47e88ba2e44d400dc1ee3fd793a3e54",
+      "beforeBlockUtf8": "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",,,日本列島の甲虫全種目録(2026)参照。\r\nspecies-22679,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,,palurae,,Takakuwa & N. Ohbayashi,1995,,,,シロチビコブカミキリ,\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,,日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。\r\n",
+      "afterBlockUtf8": "species-22678,Cerambycidae,カミキリムシ科,Lamiinae,フトカミキリ亜科,Desmiphorini,,Miccolamia,Isomiccolamia,verrucosa,,Bates,1884,チビコブカミキリ,,,シロチビコブカミキリ,\"Miccolamia (Isomiccolamia) verrucosa Bates, 1884\",\"Miccolamia palurae Takakuwa & N. Ohbayashi, 1995\",,日本列島の甲虫全種目録(2026)参照。\r\n",
+      "afterSha": "2e69d894fbdea02a9a95c767923c33d4c718a30bec8cee4b09fe352191f01301",
+      "orderedAfterRowsSha": "15977dc91212607711f24d7268bd57294770ab3a3ae11373b1ba9d22388b15eb",
+      "afterRows": 10072,
+      "physicalLinePositions": [
+        4329,
+        4330
+      ],
+      "previousRowId": "species-22677",
+      "nextRowId": "species-2268",
+      "inverseExact": true,
+      "changedFields": [
+        "synonyms",
+        "other_names"
+      ]
+    },
+    "hostplants": {
+      "beforeSha": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "publicSha": "0aab3dff73eba8d5188b3e0691b59bf7166b37f29e082a47d088a4930cd4d062",
+      "rows": 22169,
+      "orderedRowsSha": "06dab1ccb57c6afb363274703f3a7f67e14143ef55ebb461cbc6aa4654a9379b",
+      "dependencies": [
+        {
+          "row": {
+            "record_id": "hostplant-kamikiri-audit-20260625-0724",
+            "insect_id": "species-22678",
+            "plant_name": "タンナサワフタギ",
+            "plant_family": "ハイノキ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "日本産カミキリムシ",
+            "notes": ""
+          },
+          "sha": "2d642211e26aef56882909bbb590298db747ae40356479304dbb37e34bdd54ec"
+        }
+      ]
+    },
+    "general_notes": {
+      "beforeSha": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "publicSha": "4e2d3b1390056a0f739a0e4a06f338d96959128e1311549a5a4efd8c5992710b",
+      "rows": 9634,
+      "orderedRowsSha": "3227b835f2ff694c9b5f14b740f4976d3176774294e3e7eff7ca79fd8afb37c4",
+      "dependencies": []
+    }
+  },
+  "redirect": {
+    "duplicateId": "species-22679",
+    "canonicalId": "species-22678",
+    "legacyScientificName": "Miccolamia palurae Takakuwa & N. Ohbayashi, 1995",
+    "legacyJapaneseName": "シロチビコブカミキリ",
+    "legacyRouteName": "シロチビコブカミキリ"
+  },
+  "liveMetaRoutes": [
+    {
+      "url": "https://orau98.github.io/meta/longhornbeetle/species-22679.html",
+      "exit": 0,
+      "code": "200",
+      "sha": "e3358cd2e2018024bcd333dc07e4b9c3ee55323ced0ae96740265c2958032d52",
+      "title": "Miccolamia palurae（カミキリムシ科）の分類・生態 - カミキリムシ図鑑",
+      "canonical": [
+        "https://orau98.github.io/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "refresh": [],
+      "h1": []
+    },
+    {
+      "url": "https://orau98.github.io/meta/longhornbeetle/species-22678.html",
+      "exit": 0,
+      "code": "200",
+      "sha": "d8cfa69c39f32f11be8b1c47d707a3572f96b31b4548d70fd8531990c9cb06d7",
+      "title": "チビコブカミキリの食草・寄主植物・分類 - カミキリムシ図鑑",
+      "canonical": [
+        "https://orau98.github.io/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "refresh": [],
+      "h1": []
+    },
+    {
+      "url": "https://orau98.github.io/en/meta/longhornbeetle/miccolamia-palurae-takakuwa-n-ohbayashi-1995.html",
+      "exit": 0,
+      "code": "200",
+      "sha": "d01bd2d3fc7a132b8c1ede548e5cdf1e3cc336e42b223ea64dfa626c4e657580",
+      "title": "Miccolamia palurae | Longhorn Beetle profile from Japan",
+      "canonical": [
+        "https://orau98.github.io/en/longhornbeetle/%E3%82%B7%E3%83%AD%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "refresh": [],
+      "h1": []
+    },
+    {
+      "url": "https://orau98.github.io/en/meta/longhornbeetle/miccolamia-isomiccolamia-verrucosa-bates-1884.html",
+      "exit": 0,
+      "code": "200",
+      "sha": "c069cb11af50e1622a45d2f07976b5f829657072e6a4e9d8a28d5e378c6c81c9",
+      "title": "Miccolamia (Isomiccolamia) verrucosa | Longhorn Beetle profile from Japan",
+      "canonical": [
+        "https://orau98.github.io/en/longhornbeetle/%E3%83%81%E3%83%93%E3%82%B3%E3%83%96%E3%82%AB%E3%83%9F%E3%82%AD%E3%83%AA/"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "refresh": [],
+      "h1": []
+    }
+  ]
+}
