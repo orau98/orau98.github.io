@@ -1,3 +1,4 @@
+import { projectEsakiiPriorRaw, projectEsakiiPriorRows } from './esakiiHostHistory.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -146,13 +147,20 @@ export function journalPlan(root = rootDir) {
   return [...Object.keys(audit.tables), null].map(table => {
     const file = table ? 'normalized_data/' + table + '.csv' : audit.bibliography.file;
     const before = fs.readFileSync(path.join(root, file));
-    const after = transform(before, audit, table, false, true);
+    // Never roll back a later, verified correction when replaying this audit.
+    const prior = journalSnapshot(before, table, audit);
+    const after = prior === before ? transform(before, audit, table, false, true) : before;
     return { file, before, after };
   });
 }
 
+export function journalSnapshot(input, table, audit) {
+  return projectEsakiiPriorRaw(input, table, prior => sha(prior) === audit.tables[table].after_sha256);
+}
+
 export function projectJournalPriorRaw(input, table, { root = rootDir, strict = false } = {}) {
-  return transform(input, readJournalAudit(root), table, true, strict);
+  const audit = readJournalAudit(root);
+  return transform(journalSnapshot(input, table, audit), audit, table, true, strict);
 }
 
 export function projectJournalPriorBib(file, input, { root = rootDir, strict = false } = {}) {
@@ -163,6 +171,7 @@ export function projectJournalPriorBib(file, input, { root = rootDir, strict = f
 export function projectJournalPriorRows(input, table, { root = rootDir, strict = false } = {}) {
   const current = readJournalAudit(root).tables[table];
   if (!current || !current.rows.length) return input;
+  input = projectEsakiiPriorRows(input, table, prior => rowDigest(prior) === current.after_rows_sha256);
   const digest = rowDigest(input);
   const file = digest === current.published?.after_rows_sha256 ? current.published : current;
   if (input.length === file.after_count && digest === file.after_rows_sha256) {

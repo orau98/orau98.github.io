@@ -6,7 +6,7 @@ import path from 'node:path';
 import test from 'node:test';
 import Papa from 'papaparse';
 import {
-  journalPlan, readJournalAudit, projectJournalPriorRaw, projectJournalPriorRows,
+  journalPlan, journalSnapshot, readJournalAudit, projectJournalPriorRaw, projectJournalPriorRows,
   projectJournalPriorBib, projectJournalPriorBibEntry,
 } from '../scripts/lib/journalSourceHistory.mjs';
 import { buildInsectCitationEntries, buildPlantCitationEntries } from '../scripts/lib/meta/ja/citations.mjs';
@@ -47,9 +47,10 @@ test('verified journal changes replay from the exact predecessor and reject part
   put(reviewFile, read(reviewFile));
   for (const [table, meta] of Object.entries(audit.tables)) {
     const file = 'normalized_data/' + table + '.csv';
-    const raw = read(file);
+    const live = read(file);
+    assert.deepEqual(read('public/' + table + '.csv'), live);
+    const raw = journalSnapshot(live, table, audit);
     assert.equal(sha(raw), meta.after_sha256);
-    assert.deepEqual(read('public/' + table + '.csv'), raw);
     const prior = projectJournalPriorRaw(raw, table, { strict: true });
     assert.equal(sha(prior), meta.before_sha256);
     put(file, prior);
@@ -80,7 +81,8 @@ test('verified journal changes replay from the exact predecessor and reject part
   put(bib.file, prior);
   for (const { file, before, after } of journalPlan(temp)) {
     assert.notEqual(sha(before), sha(after));
-    assert.equal(sha(after), sha(read(file)));
+    const table = path.basename(file, '.csv');
+    assert.equal(sha(after), sha(journalSnapshot(read(file), table, audit)));
   }
   for (const { before, after } of journalPlan()) assert.deepEqual(before, after);
   // The originally published #338 table must be a valid second starting point.
@@ -93,7 +95,7 @@ test('verified journal changes replay from the exact predecessor and reject part
   assert.deepEqual(projectJournalPriorRaw(published, 'hostplants', { strict: true }), before);
   assert.deepEqual(projectJournalPriorRows(parse(published), 'hostplants', { strict: true }), parse(before));
   put(file, published);
-  assert.deepEqual(journalPlan(temp).find(c => c.file === file).after, read(file));
+  assert.deepEqual(journalPlan(temp).find(c => c.file === file).after, journalSnapshot(read(file), 'hostplants', audit));
   const partial = published.toString().replace('島根県の三瓶山で成虫が', '別の場所で成虫が');
   assert.notEqual(sha(partial), sha(published));
   put(file, partial);
