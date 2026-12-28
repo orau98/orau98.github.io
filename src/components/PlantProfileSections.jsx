@@ -26,17 +26,24 @@ const ProfileFactList = ({ facts, compact = false }) => (
 );
 
 const ProfileSource = ({ profile, isEnglish, className }) => {
-  const items = plantProfileReferences(profile, isEnglish).flatMap(({ source, url, notes }) =>
-    url ? [{ displayLabel: source, link: url, notes }]
-      : getReferenceMetaList(source, { compact: true }).map(item => ({ ...item, notes })));
+  const items = plantProfileReferences(profile, isEnglish).flatMap(({ source, url, notes }, index) => {
+    const taxon = index === 0 ? profile.identification?.referenceTaxon : undefined;
+    return url ? [{ displayLabel: source, link: url, notes, taxon }]
+      : getReferenceMetaList(source, { compact: true }).map(item => ({ ...item, notes, taxon }));
+  });
   return (
     <SourceCitation
       items={items}
       isEnglish={isEnglish}
       collapsible
       className={className}
-      renderDetails={({ notes }) => ({
-        notes: notes.map(line => <p key={line} className="leading-5 text-ink [overflow-wrap:anywhere]">{line}</p>),
+      renderDetails={({ notes, taxon }) => ({
+        notes: <>
+          {taxon && <p className="leading-5 text-ink [overflow-wrap:anywhere]">
+            {isEnglish ? 'Taxon described ' : '識別の対象　'}{formatPlantScientificNameReact(taxon)}
+          </p>}
+          {notes.map(line => <p key={line} className="leading-5 text-ink [overflow-wrap:anywhere]">{line}</p>)}
+        </>,
       })}
     />
   );

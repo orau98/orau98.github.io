@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 
 import Papa from 'papaparse';
+import { readPlantNameAudit } from '../scripts/lib/plantNameHistory.mjs';
 
 const REFERENCE = '日本産カミキリムシ';
 const SHARED_LEDGER =
@@ -166,10 +167,27 @@ test('提案record_idをそのまま用い454行を一度だけ反映し59過大
   assert.equal(actualShared.length, 454);
   const actualById = new Map(actualShared.map((row) => [row.record_id, row]));
   assert.equal(actualById.size, 454);
+  const corrections = new Map(readPlantNameAudit().records
+    .filter(r => r.record_id.startsWith('host-kamikiri-shared-'))
+    .map(r => [r.record_id, r]));
+  assert.equal(corrections.size, 33);
+  const moved = [];
+  for (const [id, { original, reviewed, printed_page }] of corrections) {
+    assert.deepEqual(actualById.get(id), reviewed);
+    assert.match(reviewed.notes, /亜種の区別なし/);
+    if (original.plant_name !== reviewed.plant_name) {
+      assert.equal(printed_page, '719');
+      assert.equal(original.plant_name, 'ハチジョウグワ');
+      assert.equal(reviewed.plant_name, 'クワ類');
+      moved.push(original.insect_id);
+    }
+    assert.deepEqual(reviewed, { ...original, plant_name: reviewed.plant_name, notes: reviewed.notes });
+  }
+  assert.deepEqual(moved.sort(), [21998, 22000, 22001, 22569, 22570, 22571, 22572].map(id => 'species-' + id));
 
   for (const row of expanded) {
     assert.equal(row.recordId, expectedRecordId(row.source_audit_id, row.targetInsectId));
-    const actual = actualById.get(row.recordId);
+    const actual = corrections.get(row.recordId)?.original ?? actualById.get(row.recordId);
     assert.ok(actual, row.recordId);
     assert.equal(actual.insect_id, row.targetInsectId);
     assert.equal(actual.plant_name, row.plant_name);

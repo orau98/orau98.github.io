@@ -37,7 +37,7 @@ import EmergenceTimeDisplay from './components/EmergenceTimeDisplay';
 import ObservationMapSection from './components/ObservationMapSection';
 import { hostMapOptions } from './utils/observationMapSubjects';
 import EnhancedHostPlantDisplay from './components/EnhancedHostPlantDisplay';
-import { isCollectionPlantRecord } from './utils/hostResource.js';
+import { isCollectionPlantRecord, resourceOnlyHeading } from './utils/hostResource.js';
 import RelatedInsectsSection from './components/RelatedInsectsSection';
 import DetailBackLink from './components/DetailBackLink';
 import DetailNavigation from './components/DetailNavigation';
@@ -373,6 +373,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
     : (Array.isArray(moth.hostPlantDetails) ? moth.hostPlantDetails : []);
   const plantEvidence = explicitPlantEvidence.length > 0 ? explicitPlantEvidence : (fallbackHostPlants || []);
   const hasCollectionEvidence = plantEvidence.some(isCollectionPlantRecord);
+  const resourceTitle = resourceOnlyHeading(plantEvidence, isEnglish);
 
   const renderFoodWebCard = () => (
     <div id="food-web" data-section-id="food-web" className="mt-6 scroll-mt-28">
@@ -515,7 +516,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
             </div>
 
             {/* 食草情報 */}
-            <div id="host-plants" className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
+            <div id="host-plants" data-section-label={resourceTitle || undefined} className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
               <EnhancedHostPlantDisplay
                 key={resolvedInsectId || 'unknown'}
                 hostPlants={Array.isArray(moth.hostPlants)
@@ -524,6 +525,7 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                       ? moth.hostPlants.split(/[;；、,]/).map(p => p.trim()).filter(Boolean)
                       : [])}
                 hostPlantsDetailed={plantEvidence}
+                resourcesLabelled={Boolean(resourceTitle)}
                 locale={locale}
                 plantDetails={plantDetails}
               >
@@ -532,9 +534,9 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
                     <RelationshipHeader countLabel={countLabel}>
                       {/* 訪花の記録がない種は「食草・食樹」だけにし、下の小見出しと件数もここにまとめる */}
                       <span id={headingId}>
-                        {hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
+                        {resourceTitle || (hasCollectionEvidence ? (isEnglish ? 'Plant relationships' : '植物との関係')
                           : hasFlowerVisits ? (isEnglish ? 'Host plants and flower visits' : '食草・食樹 / 訪花')
-                          : (isEnglish ? 'Host plants' : '食草・食樹')}
+                          : (isEnglish ? 'Host plants' : '食草・食樹'))}
                       </span>
                       {moth.isMonophagous && (
                         <span className="ml-2 inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">

@@ -27,6 +27,19 @@ const splitPageReferences = (value = '') => normalizeSourceText(value)
   .map((part) => part.trim())
   .filter(Boolean);
 
+// 表示と出典に使う項目を共通化する。空の項目、分布の繰り返し、今回の
+// 識別文で置き換えた旧比較文は載せない。書籍からの抽出値自体は残す。
+export const plantBookFields = (profile) => {
+  const fields = ['distribution', 'habitat', 'flowerPeriod'];
+  if (!profile.identification?.replacesComparison) fields.push('similarTaxa', 'distinguishingFeatures');
+  return fields.filter(key => {
+    const value = normalizePlantProfileText(profile[key]);
+    if (!value) return false;
+    return key !== 'habitat' || !profile.identification ||
+      !normalizePlantProfileText(profile.distribution).includes(value.replace(/。$/, ''));
+  });
+};
+
 const unpairedPdfPageReferences = (pdfPages = '', printedPages = '') => {
   const printed = splitPageReferences(printedPages).map(Number).filter(Number.isInteger);
   return splitPageReferences(pdfPages).filter((reference) => {
@@ -42,8 +55,13 @@ const unpairedPdfPageReferences = (pdfPages = '', printedPages = '') => {
 export const buildSourceLabel = (profile = {}) => {
   const source = normalizeSourceText(profile.source);
   if (profile.identification) {
-    const { printedPage, distributionPage } = profile.identification;
-    const pages = new Set([...splitPageReferences(printedPage), ...splitPageReferences(distributionPage)]);
+    const { printedPage, distributionPage, reference } = profile.identification;
+    if (reference && !plantBookFields(profile).length) return '';
+    const pages = new Set([
+      ...splitPageReferences(printedPage),
+      ...splitPageReferences(distributionPage || profile.printedPage),
+    ]);
+    if (!source || !pages.size) return source;
     return [source, `p.${[...pages].join('・')}`].filter(Boolean).join(' ');
   }
   const printedPage = normalizeSourceText(profile.printedPage);
@@ -60,21 +78,26 @@ export const buildSourceLabel = (profile = {}) => {
 export const plantProfileSourceLabels = profile => {
   const ref = profile.identification?.reference;
   const book = buildSourceLabel(profile);
-  return ref ? [ref.source + (ref.printedPage ? ` p.${ref.printedPage}` : ''), book] : [book];
+  return [ref && ref.source + (ref.printedPage ? ` p.${ref.printedPage}` : ''), book].filter(Boolean);
 };
 
 // 同じ本は1件にまとめ、別資料なら本文の順に出典を分ける。
 export const plantProfileReferences = (profile, isEnglish = false) => {
   const key = profile.identification;
-  if (!key) return [{ source: buildSourceLabel(profile), notes: [] }];
+  if (!key) {
+    const source = buildSourceLabel(profile);
+    return source ? [{ source, notes: [] }] : [];
+  }
 
   const genusOnly = key.kind.startsWith('genus_');
   const trait = genusOnly ? (isEnglish ? 'Genus traits' : '属の特徴')
     : key.topic === 'leaf' ? (isEnglish ? 'Leaves' : '葉の見分け方')
       : (isEnglish ? 'Identification' : '見分け方');
   const record = key.specimen ? (isEnglish ? 'Specimen record' : '採集記録')
-    : (isEnglish ? 'Distribution' : '分布');
-  const account = isEnglish ? `${key.name} account` : `${key.name}の種別解説`;
+    : key.historicalRange ? (isEnglish ? 'Distribution (earlier classification)' : '分布（旧分類）')
+      : (isEnglish ? 'Distribution' : '分布');
+  const bookName = profile.sourcePlantName || key.name;
+  const account = isEnglish ? `${bookName} account` : `${bookName}の種別解説`;
   const sources = isEnglish ? {
     species_key: `Key to species of ${profile.genusJp}`,
     species_account: account,
@@ -90,16 +113,29 @@ export const plantProfileReferences = (profile, isEnglish = false) => {
   const line = (topic, pages, role) => isEnglish
     ? `${topic}  ${pages.includes(';') ? 'pp.' : 'p.'} ${pages.replace(/;/g, ', ')} (${role})`
     : `${topic}　${formatPageReferences(pages)}頁（${role}）`;
-  const distribution = line(record, key.distributionPage, account);
+  const topics = {
+    distribution: record,
+    habitat: isEnglish ? 'Habitat' : '生育環境',
+    flowerPeriod: isEnglish ? 'Flowering' : '花期',
+    distinguishingFeatures: isEnglish ? 'Comparison' : '類似種との比較',
+  };
+  const bookTopic = plantBookFields(profile).map(field => topics[field]).filter(Boolean)
+    .join(isEnglish ? ', ' : '・');
+  const pages = key.distributionPage || profile.printedPage;
+  const bookNotes = bookTopic && pages ? [line(bookTopic, pages, account)] : [];
   if (key.reference) {
     const { source, url, printedPage } = key.reference;
+    const note = printedPage ? line(trait, printedPage, key.name) : trait;
     return [
-      { source, url, notes: [printedPage ? line(trait, printedPage, key.name) : trait] },
-      { source: profile.source, notes: [distribution] },
+      { source, url, notes: printedPage || bookNotes.length ? [note] : [] },
+      ...(bookNotes.length ? [{ source: profile.source, notes: bookNotes }] : []),
     ];
   }
-  return [{
-    source: profile.source,
-    notes: [line(trait, key.printedPage, basis), distribution],
-  }];
+  const notes = [line(trait, key.printedPage, basis)];
+  if (key.comparison) {
+    const { name, printedPage } = key.comparison;
+    notes.push(line(topics.distinguishingFeatures, printedPage,
+      isEnglish ? `${name} account` : `${name}の種別解説`));
+  }
+  return [{ source: profile.source, notes: [...notes, ...bookNotes] }];
 };

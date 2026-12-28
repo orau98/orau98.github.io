@@ -37,7 +37,9 @@ export const collectAvailableSectionItems = (items = []) =>
     .filter(({ target }) => target)
     // ページ上の順に並べる（植物の解説は、関連昆虫があるときだけその後ろに来る）
     .sort((a, b) => (a.target.compareDocumentPosition(b.target) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1))
-    .map(({ item }) => item);
+    .map(({ item, target }) => target.dataset?.sectionLabel
+      ? { ...item, label: target.dataset.sectionLabel }
+      : item);
 
 export const getSectionHeaderOffset = ({ extraOffset = 16 } = {}) => {
   if (typeof window === 'undefined' || typeof document === 'undefined') return 0;

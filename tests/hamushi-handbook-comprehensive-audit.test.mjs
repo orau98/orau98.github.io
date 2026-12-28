@@ -253,13 +253,13 @@ test('436 exact actions apply, remain normalized-only, and are byte-idempotent',
   }
 });
 
-test('the production checkout recognizes canonical host merges, reviewed Castanopsis and 30 exact HHB successor records and two unsupported subspecies rows', () => {
+test('the production checkout recognizes exact historical HHB successors on pages 27, 31, 37 and 81', () => {
   const result = runApply(ROOT, '--check');
   assert.equal(result.status, 0, result.stderr || result.stdout);
   const summary = JSON.parse(result.stdout);
   assert.equal(summary.state, 'applied_downstream');
   assert.equal(summary.changed, 0);
-  assert.equal(summary.downstream_rows, 37);
+  assert.equal(summary.downstream_rows, 62);
   assert.deepEqual(summary.downstream_audits, [
     'data/source_audits/leaf-beetle-canonical-taxonomy-merge-2026-07-12.json',
     'reports/host-name-audit-2026-12-04/decisions.json',
@@ -268,6 +268,7 @@ test('the production checkout recognizes canonical host merges, reviewed Castano
     'data/source_audits/twenty-first-source-role-refinement-2026-12-26.json',
     'data/source_audits/adult-ecology-2026-12-26.json',
     'data/source_audits/twenty-eighth-role-corrections-2026-12-27.json',
+    'data/source_audits/plant-name-coverage-2026-12-27.json',
   ]);
 });
 

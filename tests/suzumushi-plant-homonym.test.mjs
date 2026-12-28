@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import test from 'node:test';
 import Papa from 'papaparse';
+import { projectPlantNamePriorRows } from '../scripts/lib/plantNameHistory.mjs';
 import { buildHostPlantDataset, buildFlowerVisitPlantDataset } from '../scripts/lib/dataLiteBuilders.mjs';
 import { buildPlantCanonicalMaps, mergePlantEntries } from '../src/utils/plantListMerge.js';
 import { resolveHostPlantHomonym, isUnambiguousPlantAlias, unambiguousPlantAliases } from '../src/utils/plantNameUtils.js';
@@ -113,10 +114,10 @@ test('セイタカスズムシ names resolve by plant family without global alia
   assert.equal(resolveHostPlantHomonym('タカノツメ','ベンケイソウ科'),'オノマンネングサ');
 });
 
-test('full raw projection changes exactly the two plant identities and no other host or visit map', async t => {
+test('Dec 23 projection changes exactly the two plant identities and no other host or visit map', async t => {
   const csv='normalized_data/hostplants.csv';
   assert.equal(read(csv),read('public/hostplants.csv'));
-  const afterRows=readCSV(csv);
+  const afterRows=projectPlantNamePriorRows(readCSV(csv));
   const byId = id=>afterRows.filter(row=>row.record_id===id);
   assert.deepEqual(byId(correctedRow.record_id),[correctedRow]);
   assert.deepEqual(byId(holdRow.record_id),[holdRow]); // unchanged evidentiary hold, not a confirmation
@@ -160,6 +161,23 @@ test('full raw projection changes exactly the two plant identities and no other 
     const rendered=getPublicHostPlantEvidenceNotes([{name:row.plant_name,notes:row.notes}]);
     assert.ok(rendered.some(note=>note.includes('セイタカスズムシソウ（キツネノマゴ科）')));
   }
+});
+
+test('白水198頁の飼育記録をスズムシバナに限定し、同名のランは別に保持する', () => {
+  const rows=readCSV('normalized_data/hostplants.csv');
+  const current=makeDataset(afterAPI,readCSV('normalized_data/insects.csv'),rows,
+    JSON.parse(read('normalized_data/ylist-lite.json')),readCSV('normalized_data/plant_profiles.csv'));
+  const evidence=rows.filter(row=>row.insect_id==='species-20318' && row.reference==='日本産蝶類標準図鑑');
+  assert.deepEqual(evidence.filter(r=>r.observation_type==='飼育').map(r=>r.plant_name).sort(),
+    ['オギノツメ','スズムシバナ','スズメノトウガラシ','グンバイヒルガオ'].sort());
+  assert.deepEqual(evidence.filter(r=>r.observation_type==='文献').map(r=>r.plant_name).sort(),
+    ['キンギョソウ','ムシクサ','オオバコ'].sort());
+  assert.ok(!evidence.some(r=>[orchid,'ハグロソウ','イワダレソウ'].includes(r.plant_name)));
+  assert.ok(!rows.some(r=>r.record_id===holdRow.record_id));
+  assert.equal(current.plantDetails[orchid].family,'ラン科');
+  assert.ok(!current.hostPlantsMap[orchid]?.includes('アオタテハモドキ'));
+  assert.ok(current.hostPlantsMap.スズムシバナ.includes('アオタテハモドキ'));
+  assert.deepEqual([...current.hostPlantsMap[acanth]].sort(),['オキナワトガリヒメシャク','タテハモドキ'].sort());
 });
 
 test('both disputed spellings keep larval and adult flower records separate by family', () => {

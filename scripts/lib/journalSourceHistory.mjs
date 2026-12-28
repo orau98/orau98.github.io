@@ -1,3 +1,4 @@
+import { projectPlantNamePriorRows, replayPlantNames } from './plantNameHistory.mjs';
 import { projectEsakiiPriorRaw, projectEsakiiPriorRows } from './esakiiHostHistory.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -155,6 +156,7 @@ export function journalPlan(root = rootDir) {
 }
 
 export function journalSnapshot(input, table, audit) {
+  if (table === 'hostplants') input = replayPlantNames(input, { reverse: true, strict: false });
   return projectEsakiiPriorRaw(input, table, prior => sha(prior) === audit.tables[table].after_sha256);
 }
 
@@ -171,6 +173,7 @@ export function projectJournalPriorBib(file, input, { root = rootDir, strict = f
 export function projectJournalPriorRows(input, table, { root = rootDir, strict = false } = {}) {
   const current = readJournalAudit(root).tables[table];
   if (!current || !current.rows.length) return input;
+  if (table === 'hostplants') input = projectPlantNamePriorRows(input, root);
   input = projectEsakiiPriorRows(input, table, prior => rowDigest(prior) === current.after_rows_sha256);
   const digest = rowDigest(input);
   const file = digest === current.published?.after_rows_sha256 ? current.published : current;

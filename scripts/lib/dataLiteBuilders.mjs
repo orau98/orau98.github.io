@@ -419,6 +419,10 @@ const profileOnlyYListNames = new Map([
 // used by another taxon remains a search term, never a canonical relation key.
 // Keep the source snapshot intact; these are exact display-resolution pairs.
 const reviewedStandardNameCollisions = [
+  ['オオバスノキ', 'Vaccinium smallii var. smallii', 'スノキ', 'Vaccinium smallii var. glabrum'],
+  ['ケヤマハンノキ', 'Alnus hirsuta var. hirsuta', 'ヤマハンノキ', 'Alnus hirsuta var. sibirica'],
+  ['エゾノクロウメモドキ', 'Rhamnus japonica var. japonica', 'クロウメモドキ', 'Rhamnus japonica var. decipiens'],
+  ['コバノクロウメモドキ', 'Rhamnus japonica var. microphylla', 'クロウメモドキ', 'Rhamnus japonica var. decipiens'],
   ['チシャノキ', 'Ehretia acuminata var. obovata', 'エゴノキ', 'Styrax japonicus'],
   ['ハイノキ', 'Symplocos myrtacea', 'クロバイ', 'Symplocos prunifolia'],
   ['サワアザミ', 'Cirsium yezoense', 'キセルアザミ', 'Cirsium sieboldii'],
@@ -484,6 +488,20 @@ const resolveProfileAliases = (lite, profiles) => {
       ...targetDetail,
       aliases: (targetDetail.aliases || []).filter((alias) => alias !== name),
       ambiguousAliases: [...new Set([...(targetDetail.ambiguousAliases || []), name])],
+    };
+  }
+  // 「エゾクロウメモドキ」はエゾノクロウメモドキの別名。別変種にも
+  // 登録されていると、詳細ページの別名検索で先に見つかった方へ飛んでしまう。
+  const kuro = plants.クロウメモドキ;
+  const ezo = plants.エゾノクロウメモドキ;
+  if (kuro?.scientificName === 'Rhamnus japonica var. decipiens'
+      && ezo?.scientificName === 'Rhamnus japonica var. japonica'
+      && aliasToCanonical.エゾクロウメモドキ === 'エゾノクロウメモドキ'
+      && kuro.aliases?.includes('エゾクロウメモドキ') && ezo.aliases?.includes('エゾクロウメモドキ')) {
+    plants.クロウメモドキ = {
+      ...kuro,
+      aliases: kuro.aliases.filter(alias => alias !== 'エゾクロウメモドキ'),
+      ambiguousAliases: [...new Set([...(kuro.ambiguousAliases || []), 'エゾクロウメモドキ'])],
     };
   }
   // 日本産蝶類標準図鑑 p.296 はサクノキ（本土）とヤンバルアワブキ（沖縄・八重山）を区別。
@@ -824,7 +842,7 @@ function serializePlantDetails(plantDetailsRaw, collectedInsects, collectionType
   return plantDetails;
 }
 
-export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = []) {
+export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProfilesInput = [], floraOccurrences = [], retainedAccounts = []) {
   const plantProfiles = normalizePlantProfileRows(plantProfilesInput);
   const resolvedYList = resolveProfileAliases(ylistLite, plantProfiles);
   const context = {
@@ -837,6 +855,9 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
   const { hostPlantsMap, deadLeafPlants, collectedInsects, collectionTypes } = indexInsectPlants(allInsects, context);
   attachPlantProfiles(plantProfiles, context);
   attachFloraOccurrences(floraOccurrences, context);
+  for (const [name, scientific] of retainedAccounts) {
+    if (context.ylistPlants[name]?.scientificName === scientific) context.ensureDetail(name);
+  }
   // The old published シマダケ page existed solely because two raw チゴザサ
   // host rows were routed to it. Keep that already-published valid taxon's URL
   // and search identity without inventing a profile or any relationship.
@@ -844,6 +865,23 @@ export function buildHostPlantDataset(allInsects = [], ylistLite = {}, plantProf
   if (context.plantDetailsRaw.チゴザサ
     && context.ylistPlants.シマダケ?.ambiguousAliases?.includes('チゴザサ')) {
     context.ensureDetail('シマダケ');
+  }
+  // ヒメアミメエダシャクへの誤帰属を取り下げても、植物そのものの
+  // 掲載済みページと種別の識別文は残す。寄主関係は生成しない。
+  if (context.ylistPlants.セイヨウヒキヨモギ?.scientificName === 'Bellardia viscosa') {
+    context.ensureDetail('セイヨウヒキヨモギ');
+  }
+  // 「カシューナッツ類」はムラマツカノコの国外記録。種の旧ページや
+  // 形態の出典は残すが、このグループの寄主記録を種に割り当てない。
+  if (context.plantDetailsRaw.カシューナッツ類 && !context.plantDetailsRaw.カシューナッツ) {
+    const cashew = context.ensureDetail('カシューナッツ');
+    cashew.family = 'ウルシ科';
+    cashew.aliases.add('カシューナッツ');
+  }
+  // 「ノボリフジ」の記録を一つの種に限定しない。旧転送先の識別文は残す。
+  if (context.plantDetailsRaw.ノボリフジ &&
+      context.ylistPlants.キバナハウチワマメ?.ambiguousAliases?.includes('ノボリフジ')) {
+    context.ensureDetail('キバナハウチワマメ');
   }
   // シラタエヤグルマギク is a published independent zero-record profile
   // entrance, not an implicit host of the original Japanese literal.

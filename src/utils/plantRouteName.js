@@ -39,6 +39,9 @@ export const repairLatinBinomial = (s) => {
   return m ? `${m[1]} ${m[2]}` : s;
 };
 
+// URLでは括弧が半角になりうる。樹木などの注記は同名の植物を区別するので残す。
+export const restorePlantParentheses = name => name.replaceAll('(', '（').replaceAll(')', '）');
+
 const findPlantDetail = (plantDetails, name) => {
   if (plantDetails[name]) {
     return { detail: plantDetails[name], canonical: name };
@@ -60,6 +63,10 @@ const findPlantDetail = (plantDetails, name) => {
  */
 export const resolvePlantDetail = (plantDetails, name) => {
   const found = findPlantDetail(plantDetails, name);
+  if (!found.detail && /[()]/.test(name)) {
+    const fullWidth = findPlantDetail(plantDetails, restorePlantParentheses(name));
+    if (fullWidth.detail) return fullWidth;
+  }
   const normalizedName = normalizePlantKey(name);
   if (found.detail || !normalizedName || normalizedName === name) return found;
   return findPlantDetail(plantDetails, normalizedName);

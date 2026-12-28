@@ -1,6 +1,6 @@
 import { hasFlowerVisitWithoutAdultStage } from '../../../../src/utils/flowerVisitPlants.js';
 // 英語の種ページ（/en/meta/{種別}/{学名}.html）。
-import { hasReclassifiedNonPlantEvidence } from '../../../../src/utils/hostResource.js';
+import { hasReclassifiedNonPlantEvidence, resourceOnlyHeading } from '../../../../src/utils/hostResource.js';
 import { getInsectSeasonText } from '../../../../src/utils/insectDetailNotes.js';
 import {
   formatInsectScientificNameHTML,
@@ -91,6 +91,7 @@ export function buildEnglishInsectPage({
   const unknownFlowerStage = hasFlowerVisitWithoutAdultStage(insect.hostPlantsDetailed);
   const hostPlantsArray = plantUsage.hostPlants;
   const substrateLabels = getSubstrateLabels(insect, 'en');
+  const resourceTitle = resourceOnlyHeading(insect.hostPlantsDetailed, true);
   const flowerPlantItems = buildPlantListItems(plantUsage.flowerPlants, plantRecords, plantDetails, aliasToCanonical);
   const collectionPlantItems = collectionMetaLinksForInsect(insect, plantDetails, 'en', (item) =>
     plantRecords.has(item.canonical) ? buildPlantPath(item.canonical, 'en') : null).map((item) => ({
@@ -250,7 +251,7 @@ ${renderSiteHeader({ linkHref: japaneseNavigationPath, linkLabel: 'Japanese page
         ${summaryParagraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('\n        ')}
       </section>
 
-      <section class="host-plants">
+      ${resourceTitle ? '' : `<section class="host-plants">
         <h3>Recorded host plants</h3>
         <p>Life stage and plant part are not inferred when absent from the source. ${unknownFlowerStage ? 'Flower visits' : 'Adult flower visits'} are listed separately.</p>
         ${hostPlantItems.length > 0 ? `
@@ -262,7 +263,7 @@ ${renderSiteHeader({ linkHref: japaneseNavigationPath, linkLabel: 'Japanese page
           </li>`).join('\n          ')}
         </ul>` : `
         <p>Host plant information is currently limited in the source dataset for this entry.</p>`}
-      </section>
+      </section>`}
 
       ${flowerPlantItems.length > 0 ? `
       <section class="flower-visits">
@@ -272,7 +273,7 @@ ${renderSiteHeader({ linkHref: japaneseNavigationPath, linkLabel: 'Japanese page
       </section>` : ''}
       ${renderCollectionMetaSection(collectionPlantItems, 'en', 'insect')}
       ${substrateLabels.length ? `<section>
-        <h3>Other resources used</h3>
+        <h3>${resourceTitle || 'Other resources used'}</h3>
         <ul>${substrateLabels.map(label => `<li>${escapeHtml(label)}</li>`).join('')}</ul>
       </section>` : ''}
       ${renderHostPlantGuideLinks()}

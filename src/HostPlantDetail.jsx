@@ -64,6 +64,7 @@ import {
 import { buildPlantPath } from './utils/siteTaxonomy';
 import Breadcrumb from './components/Breadcrumb';
 import TaxonomyNav from './components/TaxonomyNav';
+import { getPlantWithdrawal } from './utils/withdrawnPlantRecords';
 
 const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, deadLeafPlants = {}, locale = 'ja', insectPartitionsReady = true, firstPaint = null }) => {
   const isEnglish = isEnglishLocale(locale);
@@ -671,6 +672,25 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
               </div>
             )}
           </div>
+          {details.nameNote && (
+            <aside className="min-w-0 rounded-card border border-line bg-surface px-4 pt-3 text-sm leading-6 text-ink shadow-e1"
+              aria-label={isEnglish ? 'Name in the source' : '記録上の名前'}>
+              <p lang="ja" className="text-pretty [overflow-wrap:anywhere]">{details.nameNote.text}</p>
+              {details.nameNote.compare.length > 0 && (
+                <div className="flex flex-wrap items-center gap-x-4">
+                  <span className="text-xs font-medium text-ink-muted">{isEnglish ? 'Compare' : '見比べる'}</span>
+                  {details.nameNote.compare.map(name => (
+                    <Link key={name} to={buildPlantPath(name, locale)} state={makeDetailLinkState(location)}
+                      className="inline-flex min-h-11 items-center py-1 font-medium text-emerald-800 underline underline-offset-4 dark:text-emerald-300">
+                      {name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+              <SourceCitation collapsible isEnglish={isEnglish} className="mt-1 border-t border-line py-1"
+                items={details.nameNote.sources.map(({ source, url }) => ({ displayLabel: source, link: url }))} />
+            </aside>
+          )}
           {showSummary && (
             <PlantInsectSummary relations={relations} total={totalInsectCount}
               targetNames={targetNames} normalizedTargets={normalizedTargets} locale={locale} />
@@ -947,4 +967,39 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
   );
 };
 
-export default HostPlantDetail;
+function WithdrawnRecord({ name, notice, locale }) {
+  useSeoMeta({
+    title: notice.heading,
+    description: notice.description,
+    url: absUrl(buildPlantPath(name, locale)),
+    htmlLang: locale,
+    locale: locale === 'en' ? 'en_US' : 'ja_JP',
+    siteName: locale === 'en' ? EN_SITE_NAME : '昆虫植物図鑑',
+  });
+  useReleasePrerenderedSnapshot(true);
+  useEffect(() => { setRobotsMetaContent(NOINDEX_FOLLOW_ROBOTS); }, [name, locale]);
+  return (
+    <article className="mx-4 my-8 max-w-2xl rounded-card border border-line bg-surface p-5 text-ink shadow-e1 sm:p-8 md:mx-auto">
+      <h1 className="text-xl font-bold">{notice.heading}</h1>
+      <p className="mt-4 leading-relaxed">{notice.description}</p>
+      <ul className="mt-3">
+        {notice.links.map(({ path, label }) => (
+          <li key={path}>
+            <Link className="inline-flex min-h-11 items-center text-accent underline" to={path}>
+              {locale === 'en' ? <i>{label}</i> : label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </article>
+  );
+}
+
+export default function PlantPage(props) {
+  const { plantName } = useParams();
+  const name = sanitizePlantParam(decodeSlug(plantName));
+  const notice = getPlantWithdrawal(name, props.locale);
+  return notice
+    ? <WithdrawnRecord name={name} notice={notice} locale={props.locale || 'ja'} />
+    : <HostPlantDetail {...props} />;
+}

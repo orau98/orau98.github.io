@@ -41,7 +41,8 @@ export const plantDetailIndex = readJsonOrEmpty(path.join(DATA_LITE_DIR, 'plant-
 export function getPlantDetailForMeta(plantName) {
   const basePlantName = String(plantName || '').split(/[（(]/)[0].trim();
   if (basePlantName === 'コバノトネリコ' && hasReviewedAodamoIdentity(plantDetailIndex)) return plantDetailIndex.アオダモ;
-  return plantDetailIndex[plantName] || plantDetailIndex[basePlantName] || {};
+  const fullWidth = String(plantName || '').replaceAll('(', '（').replaceAll(')', '）');
+  return plantDetailIndex[plantName] || plantDetailIndex[fullWidth] || plantDetailIndex[basePlantName] || {};
 }
 
 // 同じ植物を指すと確かめた和名の組（アオダモとコバノトネリコ）。それ以外の植物では空
