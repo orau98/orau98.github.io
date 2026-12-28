@@ -1,4 +1,5 @@
 import fs from 'fs';
+import { WITHDRAWN_PLANT_RECORDS, getPlantWithdrawal } from '../src/utils/withdrawnPlantRecords.js';
 import path from 'path';
 import { buildInsectPath } from '../src/utils/insectSlug.js';
 import { splitInsectScientificName } from '../src/utils/insectScientificName.js';
@@ -276,6 +277,20 @@ const plantSeoRoutes = readDistJson('assets/data-lite/plant-seo-routes.json');
 for (const locale of ['ja', 'en']) {
   const prefix = locale === 'en' ? 'en/' : '';
   const plantSitemap = readDistText(locale === 'en' ? 'sitemap-en-plant.xml' : 'sitemap-plant.xml');
+  for (const name of WITHDRAWN_PLANT_RECORDS.keys()) {
+    const target = buildPlantPath(name, locale);
+    const notice = getPlantWithdrawal(name, locale);
+    const html = readDistText(`${prefix}plant/${name}/index.html`);
+    assert(!plantSitemap.includes(target) && !Object.hasOwn(plantSeoRoutes[locale], name),
+      `Withdrawn plant record listed: ${target}`);
+    assert(html.includes('name="robots" content="noindex, follow') && html.includes(notice.heading)
+      && html.includes(`rel="canonical" href="https://orau98.github.io${target}"`),
+      `Missing non-indexable withdrawal notice: ${target}`);
+    for (const link of notice.links) {
+      assert(html.includes(`href="${link.path}"`) && readDistText(decodeURIComponent(link.path.slice(1)) + 'index.html'),
+        `Missing insect link in ${target}: ${link.path}`);
+    }
+  }
   for (const formerName of FORMER_PLANT_ROUTES.keys()) {
     const currentName = getFormerPlantTarget(formerName, locale);
     const target = buildPlantPath(currentName, locale);
@@ -501,7 +516,8 @@ const observationCatalog = INSECT_SECTION_CONFIGS.flatMap(({ collectionKey }) =>
 for (const [plant, part, insect] of [
   ['コナラ', 'ドングリ', 'ヒロバクロサンカクモンヒメハマキ'],
   ['ケヤキ', '虫こぶ', 'ケヤキフシアブラムシ'],
-  ['サクラ', '葉で見つけた幼虫', 'クロマダラシロヒメハマキ'],
+  ['サクラ', '葉に潜る幼虫', 'サクラモグリチビガ'],
+  ['サクラ', '葉を食べるハムシの幼虫', 'アカタデハムシ'],
 ]) {
   const html = readDistText(`plant/${plant}/index.html`);
   const guide = html.match(/<section[^>]*data-plant-observation-guide[\s\S]*?<\/section>/)?.[0] || '';

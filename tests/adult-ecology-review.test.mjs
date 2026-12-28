@@ -482,7 +482,13 @@ test('寄主と他種の和名・営繭場所・飼育植物・産地を区別�
   assert.equal(only(1100, 'ミヤマアキノキリンソウ', '標準図鑑3').observation_type, '国外');
   assert.equal(only(1585, 'オキナワウラジロガシ').observation_type, '摂食未確認');
   assert.equal(only(3809, 'タラヨウ').observation_type, '飼育');
-  assert.equal(only(3896, 'ウラジロエノキ').observation_type, '野外（国内）');
+  assert.equal(records(3896, 'ウラジロエノキ').length, 2);
+  const field = only(3896, 'ウラジロエノキ', 'ga-tsushin-201-tanahara-e-1998');
+  assert.equal(field.observation_type, '野外（国内）');
+  assert.match(field.notes, /名護市で幼虫4頭を採集/);
+  const guide = only(3896, 'ウラジロエノキ', '日本産蛾類標準図鑑1');
+  assert.equal(guide.observation_type, '文献');
+  assert.equal(guide.plant_part, '');
   assert.equal(only(22592, 'カラスザンショウ').record_id, 'host-kamikiri-comprehensive-1ec2dd92fdd34f');
   assert.match(only(1541, 'ハイキビ', '標準図鑑3').notes, /Panicum repens/);
   assert.match(only(1541, 'ハイキビ', 'tominaga').notes, /東風平町/);

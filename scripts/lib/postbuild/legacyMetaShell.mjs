@@ -33,9 +33,12 @@ export const buildLegacyMetaCompatibilityShell = ({ cleanHtml, sourceHtml, sourc
         window.__LEGACY_META_TARGET_PATH__ + window.location.search + window.location.hash
       );
     </script>`;
-  const noscript = `<noscript><p><a href="${escapeHtmlAttr(targetPath)}">Continue to the current page</a></p></noscript>`;
+  const label = targetPath.startsWith('/en/') ? 'Continue' : '現在のページへ';
+  const noscript = `<noscript><a href="${escapeHtmlAttr(targetPath)}">${label}</a></noscript>`;
   const compatibilityHtml = html
     .replace(/<head([^>]*)>/i, `<head$1>${bootstrap}`)
     .replace('</body>', `  ${noscript}\n  </body>`);
-  return compactLegacyProfileHead(compatibilityHtml);
+  return compactLegacyProfileHead(compatibilityHtml)
+    .replace(/>\s+(?=<(?:html|head|body|\/body|\/html)\b)/gi, '>')
+    .replace(/<body>\s*<div id="root"><\/div>\s*<noscript>/i, '<body><div id="root"></div><noscript>');
 };

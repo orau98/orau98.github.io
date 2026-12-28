@@ -8,6 +8,11 @@ import {
 
 // 文献名とリンクのマッピング（書籍はAmazonアソシエイト、非売品・論文等は一次情報）
 export const sourceLinks = {
+  "P. Sonderegger・R. Bryner（1998年採集）Lepiforum「Acossus terebra」": "https://lepiforum.org/wiki/page/Acossus_terebra",
+  "中原・奥田 (1961) 林業試験場研究報告127:100–101": "https://www.ffpri.go.jp/labs/kanko/127-3.pdf#page=2",
+  "村瀬ますみ (2009) 蛾類通信253:56–57": "https://publ.moth.jp/tsushin/251-300/jhj253.pdf#page=8",
+  "吉松ほか (2004) 日本応用動物昆虫学会誌48:137 表1": "https://www.jstage.jst.go.jp/article/jjaez/48/2/48_2_135/_pdf/-char/ja#page=3",
+  "令和4年度 河川水辺の国勢調査結果の概要（ダム湖版）7-30頁": "https://www.nilim.go.jp/lab/fbg/ksnkankyo/mizukokudam/download/2022/08_konchu.pdf#page=30",
   "村瀬ますみ (2002) 蛾類通信220:383": "https://publ.moth.jp/tsushin/201-250/jhj220.pdf#page=9",
   "村瀬ますみ (2006) 蛾類通信238:232": "https://publ.moth.jp/tsushin/201-250/jhj238.pdf#page=2",
   "村瀬 (2011) 蛾類通信260:232–234, pp.232–234 Figs. 4–6": "https://publ.moth.jp/tsushin/251-300/jhj260.pdf#page=4",
@@ -144,9 +149,15 @@ const resolveReference = (source) => {
   return { raw, entry: null, location: '' };
 };
 
+// 書誌の刊行後に原図と照合した頁。掲載誌や他の頁に広げず、原文の参照先に限る。
+const verifiedPages = new Map([
+  ['tinea-23-1-hirano-2014 p. 26', 'https://publ.moth.jp/tinea/tinea23-1.pdf#page=28'],
+]);
+
 // 一覧・詳細・静的ページで、同じ出典に対して同じ掲載箇所を開く。
 const linkForReference = ({ raw, entry, location }) =>
   entry?.pageLinks?.[location] ||
+  verifiedPages.get(raw) ||
   entry?.url ||
   getLinkByReferenceKey(entry?.journal) ||
   getLinkByReferenceKey(normalizeReference(raw));

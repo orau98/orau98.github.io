@@ -88,7 +88,11 @@ export const extractProfileSupplement = (html = '') => {
   if (!copy) return '';
   const english = /<html\b[^>]*lang=["']en["']/i.test(html);
   const label = english ? 'Records and references' : '記録と出典';
-  const references = copy.replace(/<section class="(?:co-occurring|host-plants|flower-visits|related-insects)">[\s\S]*?<\/section>/gi, compactProfileUrls);
+  // meta-styles.css is absent on these routes. Keep the structure, citations
+  // and the scientific-name styles, without repeating the old layout hooks.
+  const references = copy
+    .replace(/<section class="(?:co-occurring|host-plants|flower-visits|related-insects)">[\s\S]*?<\/section>/gi, compactProfileUrls)
+    .replace(/<(section|aside|p|div|span|ol|a) class="(?:basic-info|description(?: plant-(?:profile|record-status))?|co-occurring|insect-name|insect-scientific|meta-note|citation-(?:list|more|source-link)|profile-source|collection-(?:source|evidence))"(?=[\s>])/g, '<$1');
   return `<noscript data-profile-supplement><details class="profile-supplement"><summary>${label}</summary>${references}</details></noscript>`;
 };
 
@@ -112,8 +116,10 @@ export const createProfilePageMarkup = (profileRenderer) => {
     if (!cssPath || !entry) throw new Error('Missing built profile CSS or application entry');
     const stylesheet = `/assets/profile-first-paint-${entry}.css`;
     const spritePath = `/assets/i-${entry}.svg`;
-    const icons = createProfileIconSprite(spritePath);
-    const aliases = createProfileMarkupCompactor(fs.readFileSync(path.join('dist', cssPath), 'utf8'));
+    const icons = createProfileIconSprite(spritePath, { shareMasks: true });
+    const aliases = createProfileMarkupCompactor(fs.readFileSync(path.join('dist', cssPath), 'utf8'), {
+      shortNames: true, isDecoration: icons.isDecoration,
+    });
     profileMarkup = {
       assetTags: tags => tags.replace(`href="${cssPath}"`, `data-profile-styles href="${stylesheet}"`),
       compact: html => aliases.compact(icons.compact(compactProfileUrls(html
@@ -124,7 +130,7 @@ export const createProfilePageMarkup = (profileRenderer) => {
         .replace(/ class="([A-Za-z_][\w-]*)"(?=[\s>])/g, ' class=$1')
         .replace(/ (aria-hidden|fill|stroke|height|width|stroke-width)="([\w.#-]+)"(?=[\s>])/g, ' $1=$2'),
       writeAssets() {
-        fs.writeFileSync(path.join('dist', stylesheet), aliases.stylesheet());
+        fs.writeFileSync(path.join('dist', stylesheet), aliases.stylesheet() + icons.stylesheet(aliases.aliasesFor));
         fs.writeFileSync(path.join('dist', spritePath), icons.svg());
       },
     };

@@ -8,6 +8,7 @@ import { collectionMetaLinksForInsect, renderCollectionMetaSection } from '../..
 import { isValidPlantName } from '../../dataLiteBuilders.mjs';
 import { hasFlowerVisitWithoutAdultStage } from '../../../../src/utils/flowerVisitPlants.js';
 import { getPlantInsectUsage, getPlantUsage, getSubstrateLabels } from '../../plantUsage.mjs';
+import { resourceOnlyHeading } from '../../../../src/utils/hostResource.js';
 import { renderDetailAdSlot } from '../ads.mjs';
 import { BASE_ORIGIN } from '../config.mjs';
 import { buildRobotsContent, escapeHtml } from '../html.mjs';
@@ -206,6 +207,7 @@ export function generateInsectHTML(
   const plantUsage = getPlantUsage(insect);
   const unknownFlowerStage = hasFlowerVisitWithoutAdultStage(insect.hostPlantsDetailed);
   const substrateLabels = getSubstrateLabels(insect);
+  const resourceTitle = resourceOnlyHeading(insect.hostPlantsDetailed);
   const hostPlantsArray = parseHostPlantNames(plantUsage.hostPlants.join('; '));
   const flowerPlantsArray = plantUsage.flowerPlants.map(normalizePlantName).filter(isValidPlantName);
   const collectionEntries = collectionMetaLinksForInsect(insect, plantDetailIndex, 'ja', (record) => {
@@ -362,7 +364,7 @@ ${renderSiteHeader({ linkHref: explorerSearchPath, linkLabel: '図鑑で検索 �
         <div class="image-caption">${insect.japaneseName}の生態写真</div>
       </section>` : ''}
       
-      <section class="host-plants">
+      ${resourceTitle ? '' : `<section class="host-plants">
         <h3>食草・食樹</h3>
         ${hostPlantsArray.length > 0 ? `
         <p>${insect.japaneseName}の食草・寄主植物として記録された植物です。利用段階・部位が未記載の記録は推定していません：</p>
@@ -371,7 +373,7 @@ ${renderSiteHeader({ linkHref: explorerSearchPath, linkLabel: '図鑑で検索 �
         </ul>
         ${renderHostPlantGuideLinks()}` : `
         <p>食草情報は現在調査中です。</p>`}
-      </section>
+      </section>`}
       ${flowerPlantsArray.length > 0 ? `
       <section class="flower-visits">
         <h3>${unknownFlowerStage ? '訪花' : '成虫の訪花'}記録（${flowerPlantsArray.length}項目）</h3>
@@ -380,7 +382,7 @@ ${renderSiteHeader({ linkHref: explorerSearchPath, linkLabel: '図鑑で検索 �
       </section>` : ''}
       ${renderCollectionMetaSection(collectionEntries, 'ja', 'insect')}
       ${substrateLabels.length ? `<section>
-        <h3>その他の利用資源</h3>
+        <h3>${resourceTitle || 'その他の利用資源'}</h3>
         <ul>${substrateLabels.map(label => `<li>${escapeHtml(label)}</li>`).join('')}</ul>
       </section>` : ''}
       ${renderCoOccurringInsects(insect, type, hostPlantsArray, hostPlantsMap)}

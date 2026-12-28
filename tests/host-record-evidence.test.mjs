@@ -1,4 +1,5 @@
 import { projectNext33PriorRows } from '../scripts/lib/next33History.mjs';
+import { readPlantNameAudit } from '../scripts/lib/plantNameHistory.mjs';
 import { beforeSakabeConsolidation } from './helpers/adult-ecology-history.mjs';
 import { audit as ecologyAudit } from './helpers/adult-ecology-history.mjs';
 import {memo1,projectMemo1PriorRaw} from './helpers/fifteenth-memo1-successor.mjs';
@@ -361,7 +362,94 @@ test('all retained normalized host records preserve source metadata instead of f
     'record-008020', 'record-008032', 'record-008034', 'record-008035',
     'record-008036', 'record-008038', 'record-008039',
   ]));
-  assert.ok(blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount + hhbHistoricalCoverage + memoHistoricalCoverage + ecologyExplicit.size + ecologyArchived.length > 3000, `expected full source coverage, got ${blanks} + ${corrected.size} verified corrections + ${archivedBlankCount} archived duplicates + ${supersededHistoricCorrectionCount} superseded historical correction + ${hhbHistoricalCoverage} exact HHB17 historical observations + ${memoHistoricalCoverage} exact Memo1 historical observations + ${ecologyExplicit.size} exact ecology observations + ${ecologyArchived.length} verified archived ecology records`);
+  // 正規化で消えた旧行と、食草名の根拠を明示した旧行のみを区別して数える。
+  const plantReview = readPlantNameAudit().records;
+  const reviewedObservations = plantReview.filter(row =>
+    row.original?.observation_type === '' && row.reviewed?.observation_type);
+  assert.deepEqual(reviewedObservations.map(({ record_id, reviewed: r, printed_page }) =>
+    [record_id, r.insect_id, r.plant_name, printed_page, r.observation_type]).sort(), [
+    ['hostplant-004544', 'species-10046', 'ミカン類', '126', '文献'],
+    ['hostplant-004545', 'species-10046', 'マツ類', '126', '文献'],
+    ['hostplant-004704', 'species-10150', 'ヤマクワ', '167', '摂食未確認'],
+    ['hostplant-006051', 'species-20327', 'ワレモコウ類', '212', '摂食未確認'],
+    ['hostplant-006052', 'species-20327', 'ナガボノシロワレモコウ', '212', '摂食未確認'],
+    ['hostplant-006055', 'species-20330', 'ナガボノシロワレモコウ', '212–213', '文献'],
+    ['hostplant-006064', 'species-20332', 'オオバタチツボスミレ', '214', '文献'],
+    ['hostplant-006066', 'species-20332', 'タチツボスミレ', '214', '文献'],
+    ['hostplant-006106', 'species-20339', 'パンジー', '7-30', '文献'],
+    ['hostplant-006107', 'species-20339', 'ビオラ', '7-30', '文献'],
+    ['hostplant-006118', 'species-20343', 'ヤンバルアワブキ', '232', '文献'],
+    ['hostplant-006158', 'species-20360', 'ホンモンジスゲ', '249', '文献'],
+    ['hostplant-006159', 'species-20361', 'イワスゲ', '249', '文献'],
+    ['hostplant-006160', 'species-20362', 'ダイセツイワスゲ', '250', '文献'],
+    ['hostplant-006187', 'species-20370', 'ササ類', '258', '文献'],
+    ['hostplant-901787', 'species-1012', 'ブドウ', '229', '文献'],
+    ['hostplant-901794', 'species-1017', 'クルミ', '229', '文献'],
+    ['hostplant-901795', 'species-1017', 'マタタビ', '229', '文献'],
+    ['hostplant-902030', 'species-1603', 'オノエヤナギ', '338', '文献'],
+    ['hostplant-902031', 'species-1603', 'エゾノキヌヤナギ', '338', '文献'],
+    ['hostplant-902032', 'species-1603', 'ヤナギ類', '338', '文献'],
+    ['hostplant-902082', 'species-1627', 'ニレ', '342', '文献'],
+    ['hostplant-902084', 'species-1628', 'コナラ', '342', '文献'],
+    ['hostplant-902085', 'species-1628', 'クヌギ', '342', '文献'],
+    ['hostplant-902086', 'species-1628', 'リンゴ', '342', '文献'],
+    ['hostplant-902087', 'species-1629', 'リンゴ', '342', '文献'],
+    ['hostplant-902088', 'species-1629', 'ナシ', '342', '文献'],
+    ['hostplant-902089', 'species-1631', 'ブナ科', '343', '文献'],
+    ['hostplant-902090', 'species-1631', 'バラ科', '343', '文献'],
+    ['hostplant-902091', 'species-1631', 'ヤナギ科', '343', '文献'],
+    ['hostplant-902092', 'species-1631', 'ツバキ科', '343', '文献'],
+    ['hostplant-907297', 'species-0063', 'シバヤナギ', '26', '文献'],
+    ['hostplant-909193', 'species-10100', 'ミカン類', '143', '文献'],
+    ['hostplant-913244', 'species-2224', 'キバナシャクナゲ', '248', '摂食未確認'],
+    ['hostplant-913375', 'species-4485', 'オオムラサキ', '219', '野外（国内）'],
+    ['record-7403', 'species-3744', 'カンバ', '54', '飼育'],
+    ['record-7404', 'species-3744', 'クリ', '54', '飼育'],
+    ['record-7405', 'species-3744', 'カシワ', '54', '飼育'],
+    ['record-7406', 'species-3744', 'ヤマザクラ', '54', '飼育'],
+    ['record-7407', 'species-3744', 'ズミ', '54', '飼育'],
+    ['record-7454', 'species-3751', 'ポプラ', '57', '文献'],
+    ['record-7508', 'species-3754', 'ポプラ', '59', '文献'],
+  ]);
+  for (const { record_id: id, reviewed } of reviewedObservations) {
+    assert.equal(reviewed.reference, id.startsWith('record-') ? '日本の冬尺蛾'
+      : reviewed.insect_id === 'species-20339' ? '令和4年度 河川水辺の国勢調査結果の概要（ダム湖版）7-30頁'
+      : ['species-1012', 'species-1017', 'species-1603', 'species-1627', 'species-1628', 'species-1629', 'species-1631'].includes(reviewed.insect_id) ? '日本産蛾類標準図鑑3'
+      : ['hostplant-004544', 'hostplant-004545', 'hostplant-004704', 'hostplant-909193'].includes(id) ? '日本産タマムシ大図鑑'
+      : id === 'hostplant-907297' ? 'tinea-23-1-hirano-2014 p. 26'
+      : id === 'hostplant-913244' ? 'ga-tsushin-141-p245-1 p. 248'
+      : id === 'hostplant-913375' ? 'ga-tsushin-163-sugi-1991-sphinx p. 219' : '日本産蝶類標準図鑑');
+    assert.deepEqual(byId.get(id), reviewed);
+    assert.ok(!corrected.has(id) && records.has(id), id);
+    corrected.add(id);
+  }
+  const retiredPlantNames = plantReview.filter(
+    row => row.original?.observation_type === '' && row.reviewed === null,
+  );
+  assert.deepEqual(retiredPlantNames.map(row => row.record_id).sort(), [
+    'hostplant-004631', 'hostplant-005022', 'hostplant-006021', 'hostplant-006023',
+    'hostplant-006036', 'hostplant-006037', 'hostplant-006056', 'hostplant-006057',
+    'hostplant-006065', 'hostplant-006182',
+    'hostplant-006183', 'hostplant-006186', 'hostplant-006194',
+    'hostplant-006195', 'hostplant-905911', 'hostplant-907618', 'hostplant-907621',
+    'hostplant-909345', 'hostplant-kamikiri-fukanoki-20260625-01',
+  ]);
+  for (const { record_id: id, original } of retiredPlantNames) {
+    const sources = {
+      'hostplant-004631': '日本産タマムシ大図鑑',
+      'hostplant-905911': 'ga-tsushin-141-p245-1 p. 248',
+      'hostplant-907618': 'Sato, Fu & Kawakami (2011)',
+      'hostplant-907621': 'Hirano (2014)',
+      'hostplant-909345': '日本の冬尺蛾',
+      'hostplant-kamikiri-fukanoki-20260625-01': '日本産カミキリムシ',
+    };
+    assert.equal(original.reference, sources[id] ?? '日本産蝶類標準図鑑');
+    assert.ok(!byId.has(id) && !records.has(id) && !corrected.has(id), id);
+  }
+  const covered = blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount
+    + hhbHistoricalCoverage + memoHistoricalCoverage + ecologyExplicit.size + ecologyArchived.length
+    + retiredPlantNames.length;
+  assert.ok(covered > 3000, `expected full source coverage, got ${covered}`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');
   assert.equal(adeku?.plantPart, '');

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 
 import Papa from 'papaparse';
+import { readPlantNameAudit } from '../scripts/lib/plantNameHistory.mjs';
 import { projectKamikiriIndexConditionSuccessor } from './helpers/kamikiri-residual10-successor.mjs';
 
 const readCsv = (filePath) => {
@@ -83,12 +84,66 @@ test('寄主植物索引の全目視監査判断をページ・OCR行付きで�
   }
 });
 
-test('元索引台帳では採用1650組だけを元record_idで反映し、別共有台帳と混同しない', () => {
+test('元索引台帳1650組と、ポプラ・アベマキ・クワ類・ソウザンハイノキの訂正を照合', () => {
+  const corrections = readPlantNameAudit().records;
+  const poplarId = 'host-kamikiri-host-index-p182-l16732-species-22764';
+  const poplar = corrections.find(r => r.record_id === poplarId);
+  assert.equal(poplar.printed_page, '696');
+  assert.equal(poplar.pdf_page, 353);
+  assert.equal(poplar.original.insect_id, 'species-22764');
+  assert.equal(poplar.original.plant_name, 'ウラジロハコヤナギとヤマナラシの交雑種');
+  assert.equal(poplar.original.life_stage, '幼虫');
+  assert.deepEqual(poplar.reviewed, { ...poplar.original, plant_name: '214号種ポプラ', life_stage: '' });
+  assert.deepEqual(hostsByRecordId.get(poplarId), poplar.reviewed);
+  const oak = corrections.find(r => r.record_id === 'host-KDB-0122');
+  assert.equal(oak.printed_page, '712');
+  assert.equal(oak.pdf_page, 361);
+  assert.equal(oak.original.insect_id, 'species-22988');
+  assert.equal(oak.original.plant_name, 'ツクバネガシ');
+  assert.deepEqual(oak.reviewed, { ...oak.original, plant_name: 'アベマキ' });
+  assert.deepEqual(hostsByRecordId.get(oak.record_id), oak.reviewed);
+  const duplicates = new Map(corrections
+    .filter(r => r.record_id.startsWith('host-kamikiri-') && r.original?.plant_name === 'ソウザンハイノキ')
+    .map(r => [r.record_id, r]));
+  assert.equal(duplicates.size, 6);
+  const mulberry = new Map(corrections
+    .filter(r => r.record_id.startsWith('host-kamikiri-derived-base-') && r.original?.plant_family === 'クワ科')
+    .map(r => [r.record_id, r]));
+  assert.deepEqual([...mulberry.values()].map(r => r.original.insect_id).sort(),
+    ['species-21904', 'species-22047', 'species-22633']);
+  for (const { original, reviewed, printed_page } of mulberry.values()) {
+    assert.deepEqual(hostsByRecordId.get(original.record_id), reviewed);
+    if (original.insect_id === 'species-22633') {
+      assert.equal(printed_page, '718');
+      assert.equal(original.plant_name, 'ヤマグワ');
+      assert.match(reviewed.notes, /アトモンチビカミキリ.*亜種の区別なし/);
+      assert.deepEqual(reviewed, { ...original, notes: reviewed.notes });
+    } else {
+      assert.equal(printed_page, '719');
+      assert.equal(original.plant_name, 'ハチジョウグワ');
+      assert.deepEqual(reviewed, { ...original, plant_name: 'クワ類', notes: '原書の見出しはクワ類（Moraceae spp.）' });
+    }
+  }
   for (const row of auditRows) {
     const recordId = `host-${row.audit_id}`;
     const host = hostsByRecordId.get(recordId);
     if (row.decision !== 'include') {
       assert.equal(host, undefined, `${row.audit_id} must not be published`);
+      continue;
+    }
+    if (duplicates.has(recordId)) {
+      const correction = duplicates.get(recordId);
+      assert.equal(correction.printed_page, '763');
+      assert.equal(correction.pdf_page, 386);
+      assert.equal(correction.reviewed, null);
+      assert.equal(host, undefined, recordId);
+      assert.equal(row.plant_name, 'ソウザンハイノキ');
+      assert.equal(row.insect_id, correction.original.insect_id);
+      const remaining = hostRows.filter(r => r.insect_id === row.insect_id &&
+        r.reference === '日本産カミキリムシ' && ['ソウザンハイノキ', 'サワフタギ'].includes(r.plant_name));
+      assert.deepEqual(remaining.map(r => [r.record_id, r.plant_name]),
+        [[correction.related_record, 'サワフタギ']], recordId);
+      duplicates.delete(recordId);
       continue;
     }
     assert.ok(host, `${row.audit_id} should be published`);
@@ -97,7 +152,9 @@ test('元索引台帳では採用1650組だけを元record_idで反映し、別�
       assert.equal(row.plant_name, boundary.from_plant);
       assert.equal(host.life_stage, '', `${row.audit_id}:寄主索引では発育段階不明`);
     }
-    const originalHost=projectKamikiriIndexConditionSuccessor(host,recordId);
+    const previous = recordId === poplarId ? poplar.original
+      : recordId === oak.record_id ? oak.original : mulberry.get(recordId)?.original ?? host;
+    const originalHost = projectKamikiriIndexConditionSuccessor(previous, recordId);
     assert.deepEqual(
       {
         insect_id: originalHost.insect_id,
@@ -116,6 +173,7 @@ test('元索引台帳では採用1650組だけを元record_idで反映し、別�
       row.audit_id,
     );
   }
+  assert.equal(duplicates.size, 0);
 });
 
 test('文献データがあるカミキリムシに未入力表示を残さない', () => {

@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import test from 'node:test';
 import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
+import {projectPlantNamePriorRows} from '../scripts/lib/plantNameHistory.mjs';
 import {buildHostPlantDataset,buildFlowerVisitPlantDataset,collectPlantPageNames} from '../scripts/lib/dataLiteBuilders.mjs';
 import {buildPlantCanonicalMaps,mergePlantEntries} from '../src/utils/plantListMerge.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
@@ -12,7 +13,10 @@ const ja='シロタエギク',ce='シラタエヤグルマギク',labels=[ja,ce]
 const inputs=f.raw.map(r=>({name:r.insect_id,hostPlantsDetailed:[{name:r.plant_name,family:r.plant_family,observationType:r.observation_type,plantPart:r.plant_part,lifeStage:r.life_stage,notes:r.notes}]}));
 test('Std II literal route retains exactly the one original raw record and two distinct taxon identities',()=>{
  assert.equal(createHash('sha256').update(bytes).digest('hex'),'ef5d56727dcb55f927f81b6d76623b9ab7b6efa9b2d01f8732f893a149048996');
- assert.deepEqual(hosts.filter(r=>labels.includes(r.plant_name)),f.raw);
+ const concernsLabel=r=>labels.includes(r.plant_name);
+ assert.deepEqual(projectPlantNamePriorRows(hosts).filter(concernsLabel),f.raw);
+ // 第2巻167頁の寄主欄はシロタエギクを明記。観察条件と食べた部位は記載なし。
+ assert.deepEqual(hosts.filter(concernsLabel),f.raw.map(r=>({...r,observation_type:'文献',plant_part:''})));
  assert.deepEqual(profiles.filter(r=>labels.includes(r.plant_name)),[]);
  assert.deepEqual(Object.fromEntries(labels.map(n=>[n,source.plants[n]])),f.ylist_before);
  const original=structuredClone(source);

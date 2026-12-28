@@ -3,6 +3,7 @@ import path from 'node:path';
 import { decodeSlug } from '../../src/utils/insectSlug.js';
 import { isUnambiguousPlantAlias, normalizePlantKey } from '../../src/utils/plantNameUtils.js';
 import { buildPlantCanonicalMaps } from '../../src/utils/plantListMerge.js';
+import { restorePlantParentheses } from '../../src/utils/plantRouteName.js';
 import { INSECT_SECTION_CONFIGS, createEmptyInsectCollections } from '../../src/utils/siteTaxonomy.js';
 import { sortInsectsTaxonomically, sortPlantNamesTaxonomically } from '../../src/utils/taxonomicOrder.js';
 import { SUPPLEMENTAL_INSECT_IMAGE_EXTS } from '../../src/utils/insectImageMappings.js';
@@ -118,9 +119,14 @@ export function createProfileRenderData(publicDir) {
 
   const findPlant = name => {
     if (Object.hasOwn(plantDetails, name)) return name;
+    if (isUnambiguousPlantAlias(name) && maps.aliasToCanonical.has(name)) return maps.aliasToCanonical.get(name);
+    if (/[()]/.test(name)) {
+      const full = restorePlantParentheses(name);
+      if (Object.hasOwn(plantDetails, full)) return full;
+      if (isUnambiguousPlantAlias(full) && maps.aliasToCanonical.has(full)) return maps.aliasToCanonical.get(full);
+    }
     const normalized = normalizePlantKey(name);
-    const alias = isUnambiguousPlantAlias(name) && maps.aliasToCanonical.get(name);
-    return alias || maps.normalizedToCanonical.get(normalized) || normalized;
+    return maps.normalizedToCanonical.get(normalized) || normalized;
   };
 
   function insectProps(subject) {

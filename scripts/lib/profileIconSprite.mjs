@@ -38,11 +38,33 @@ function fixedDimensions(attrs) {
   return hasSize('size') || ((fixed('width') || hasSize('w')) && (fixed('height') || hasSize('h')));
 }
 
-export function createProfileIconSprite(spriteUrl) {
+export function createProfileIconSprite(spriteUrl, { shareMasks = false } = {}) {
   if (!/^\/(?!\/)[^#\s"'<>\\]+$/.test(spriteUrl)) throw new Error('Expected a root-relative SVG sprite URL');
   const href = spriteUrl.replaceAll('&', '&amp;');
   const replacements = new Map();
   const symbols = new Map();
+  const masks = new Map();
+
+  // A monochrome decoration is the same outline at every size and in both
+  // themes. Store its alpha mask once in the stylesheet that sizes the icon.
+  // Keep the SVG element, class list, accessible state and parent layout.
+  // Anything with its own colours, dimensions or semantics follows the
+  // existing sprite/inline path instead.
+  function mask(attrs, viewBox, body) {
+    const classes = attrs.get('class');
+    if (!shareMasks || attrs.get('aria-hidden') !== 'true' || !classes ||
+        attrs.has('focusable') || attrs.has('width') || attrs.has('height') ||
+        /(?:^|\s|:)(?:fill|stroke|bg|mask|border|shadow|ring)-/.test(classes)) return null;
+    const shape = Array.from(attrs).filter(([key]) => geometry.has(key))
+      .map(([key, value]) => ' ' + key + '="' + value + '"').join('');
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + viewBox + '"' + shape + '>' + body + '</svg>';
+    if (!svg.includes('currentColor') || /(?:stroke|fill)="(?!currentColor"|none")/.test(svg)) return null;
+    const id = 'm' + createHash('sha256').update(svg).digest('base64url').slice(0, 6);
+    if (masks.has(id) && masks.get(id) !== svg) throw new Error('SVG mask hash collision: ' + id);
+    masks.set(id, svg);
+    const slot = attrs.has('data-slot') ? ' data-slot="' + attrs.get('data-slot') + '"' : '';
+    return '<svg class="' + classes + ' ' + id + '" aria-hidden="true"' + slot + '></svg>';
+  }
 
   function share(open, body, original) {
     if (replacements.has(original)) return replacements.get(original);
@@ -53,6 +75,11 @@ export function createProfileIconSprite(spriteUrl) {
         && (!attrs.has('aria-hidden') || attrs.get('aria-hidden') === 'true')
         && !/(?:url|var)\s*\(|\[&/i.test(open) && /^0 0 [\d.]+ [\d.]+$/.test(viewBox)
         && fixedDimensions(attrs) && body && containsOnlyGeometry(body)) {
+      const masked = mask(attrs, viewBox, body);
+      if (masked) {
+        replacements.set(original, masked);
+        return masked;
+      }
       const key = viewBox + '>' + body;
       const id = 'i' + createHash('sha256').update(key).digest('base64url').slice(0, 5);
       // In HTML the <svg> element already selects the SVG namespace. Only
@@ -94,5 +121,13 @@ export function createProfileIconSprite(spriteUrl) {
     return '<svg xmlns="http://www.w3.org/2000/svg">' + [...symbols.values()].sort().join('') + '</svg>';
   }
 
-  return { compact, svg };
+  function stylesheet(aliasesFor = () => []) {
+    return [...masks].sort().map(([id, source]) => {
+      const image = 'url("data:image/svg+xml,' + encodeURIComponent(source) + '") center/contain no-repeat';
+      const selector = [id, ...aliasesFor(id)].map(name => 'svg.' + name).join(',');
+      return selector + '{background-color:currentColor;-webkit-mask:' + image + ';mask:' + image + '}';
+    }).join('');
+  }
+
+  return { compact, svg, stylesheet, isDecoration: name => masks.has(name) };
 }

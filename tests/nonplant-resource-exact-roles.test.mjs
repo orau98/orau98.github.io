@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import Papa from 'papaparse';
-import { NON_PLANT_RESOURCE_NAMES, RECLASSIFIED_NON_PLANT_RESOURCE_NAMES, hasReclassifiedNonPlantEvidence } from '../src/utils/hostResource.js';
+import { NON_PLANT_RESOURCE_NAMES, RECLASSIFIED_NON_PLANT_RESOURCE_NAMES, hasReclassifiedNonPlantEvidence, resourceOnlyHeading } from '../src/utils/hostResource.js';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
 import { buildHostPlantDataset, buildFlowerVisitPlantDataset, collectPlantPageNames } from '../scripts/lib/dataLiteBuilders.mjs';
@@ -39,7 +39,15 @@ const names = [
   "カワウソタケ",
   "エブリコ",
   "エビタケ",
-  "ミイロアミタケ"
+  "ミイロアミタケ",
+  "貯蔵穀物",
+  "哺乳類の毛や鳥類の羽毛の加工品",
+  "ヒグラシ",
+  "アブラゼミ",
+  "ミンミンゼミ",
+  "ツクツクボウシ",
+  "ヒメハルゼミ",
+  "ニイニイゼミ"
 ];
 const expected = [
   "host-literature2-20261201-068",
@@ -70,6 +78,7 @@ const expected = [
   "hostplant-000212",
   "hostplant-000213",
   "hostplant-000214",
+  "hostplant-000215",
   "hostplant-000216",
   "hostplant-000217",
   "hostplant-000220",
@@ -79,6 +88,7 @@ const expected = [
   "hostplant-000227",
   "hostplant-000228",
   "hostplant-000229",
+  "hostplant-000230",
   "hostplant-000241",
   "hostplant-000246",
   "hostplant-000248",
@@ -144,12 +154,38 @@ const expected = [
   "hostplant-901250",
   "hostplant-901251",
   "hostplant-901291",
+  "hostplant-901822",
+  "hostplant-908161",
+  "hostplant-908162",
+  "hostplant-908163",
+  "hostplant-908164",
+  "hostplant-908165",
+  "hostplant-908166",
   // hostplant-907877 はイボタコスガ自身の和名の誤登録（標準図鑑Ⅲ 161頁）。
   "hostplant-912599",
   "hostplant-912600"
 ];
 const read=(p)=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const rows=Papa.parse(read('normalized_data/hostplants.csv'),{header:true,skipEmptyLines:true}).data;
+
+test('セミや食餌だけが記載された昆虫では食草と誤表示しない', () => {
+  const expectedTitles = new Map([
+    ['species-1501', ['寄主昆虫', 'Insect hosts']],
+    ['species-0252', ['食餌', 'Food']],
+    ['species-0269', ['食餌', 'Food']],
+    ['species-0931', ['食餌', 'Food']],
+  ]);
+  for (const [id, [ja, en]] of expectedTitles) {
+    const records = rows.filter(row => row.insect_id === id);
+    assert.equal(resourceOnlyHeading(records), ja, id);
+    assert.equal(resourceOnlyHeading(records.map(row => normalizeHostRecord(row)), true), en, id);
+    assert.equal(resourceOnlyHeading([...records, { name: 'アカガシ' }]), '', id);
+  }
+  assert.equal(resourceOnlyHeading([]), '');
+  const cicadas = rows.filter(row => row.insect_id === 'species-1501');
+  assert.deepEqual(cicadas.map(row => row.plant_name).sort(),
+    ['ヒグラシ','アブラゼミ','ミンミンゼミ','ツクツクボウシ','ヒメハルゼミ','ニイニイゼミ'].sort());
+});
 // Role classification also reads the exact-name Set; snapshot roles while the
 // corresponding Set state is still active. Comparing after restoring the Set
 // otherwise classifies both the historical and current record as nonplant.
@@ -195,7 +231,7 @@ test('only verified exact resource names leave host classification; full-data ro
     const i=rows.findIndex(r=>r.record_id===stable); assert(i>=0,stable);
     if(!expected.includes(stable)) assert.deepEqual(before[i],after[i],stable);
   }
-  for(const id of ['hostplant-000215','hostplant-000288','hostplant-901822','hostplant-000267','hostplant-000230']){
+  for(const id of ['hostplant-000288','hostplant-000267']){
     const i=rows.findIndex(r=>r.record_id===id);
     assert(i>=0,id);assert.deepEqual(before[i],after[i],id);
   }

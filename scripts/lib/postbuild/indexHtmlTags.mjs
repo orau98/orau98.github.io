@@ -30,11 +30,14 @@ export const extractThemeBootstrap = (indexHtml) => {
 export const extractSiteIconTags = (indexHtml) => {
   const headMatch = String(indexHtml || '').match(/<head[^>]*>([\s\S]*?)<\/head>/i);
   const headHtml = headMatch?.[1] || '';
-  return Array.from(headHtml.matchAll(/<link\b[^>]*>/gi))
+  const tags = Array.from(headHtml.matchAll(/<link\b[^>]*>/gi))
     .map((match) => match[0].trim())
     .filter((tag) =>
       /\brel=["'](?:icon|alternate icon|shortcut icon|apple-touch-icon|manifest)["']/i.test(tag),
     )
-    .map(tag => tag.replace(/ type="(?:image\/png|image\/svg\+xml)"/i, '').replace(/\s*\/>$/, '>'))
-    .join('\n');
+    .map(tag => tag.replace(/ type="(?:image\/png|image\/svg\+xml)"/i, '').replace(/\s*\/>$/, '>'));
+  // The shortcut link in the homepage template repeats the exact 48px icon.
+  const href = tag => tag.match(/\bhref="([^"]+)"/i)?.[1];
+  const icons = new Set(tags.filter(tag => /\brel="icon"/i.test(tag)).map(href));
+  return tags.filter(tag => !/\brel="shortcut icon"/i.test(tag) || !href(tag) || !icons.has(href(tag))).join('\n');
 };

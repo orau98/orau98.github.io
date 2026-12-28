@@ -2,6 +2,7 @@
 import fs from 'fs';
 import path from 'path';
 import { mergePlantEntries } from '../../../src/utils/plantListMerge.js';
+import { WITHDRAWN_PLANT_RECORDS, getPlantWithdrawal, withdrawnPlantMetaPaths } from '../../../src/utils/withdrawnPlantRecords.js';
 import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths } from '../../../src/utils/siteTaxonomy.js';
 import { hasReviewedAodamoIdentity } from '../aodamoReviewedRoutes.mjs';
 import { isIndexablePlantProfile } from '../dataLiteBuilders.mjs';
@@ -69,6 +70,15 @@ const buildPlantProfileRouteShell = ({
   pageMarkup,
 }) => {
   const route = buildPlantRouteMetadata(plantName, locale, canonicalIndexable, profileHtml);
+  const notice = getPlantWithdrawal(plantName, locale);
+  let fallback = '';
+  if (notice) {
+    route.title = route.ogTitle = notice.heading;
+    route.description = route.ogDescription = notice.description;
+    const links = notice.links.map((link) =>
+      `<li><a href="${escapeHtmlAttr(link.path)}">${escapeHtmlText(link.label)}</a></li>`).join('');
+    fallback = `<noscript><h1>${escapeHtmlText(notice.heading)}</h1><p>${escapeHtmlText(notice.description)}</p><ul>${links}</ul></noscript>`;
+  }
   const canonicalUrl = `${BASE_ORIGIN}${route.canonicalPath}`;
   const assetTags = pageMarkup.assetTags(extractSpaAssetTags(indexHtml));
   const siteIconTags = extractSiteIconTags(indexHtml);
@@ -127,7 +137,7 @@ ${route.profileHead.jsonLdScripts || renderJsonLdScript(structuredData)}
 ${assetTags}
   </head>
   <body>
-    ${pageMarkup.renderProfileRoot(route.canonicalPath, 'plant', profileHtml)}
+    ${notice ? '<div id="root"></div>' : pageMarkup.renderProfileRoot(route.canonicalPath, 'plant', profileHtml)}${fallback}
   </body>
 </html>
 `);
@@ -165,7 +175,9 @@ const collectExistingPlantRouteIndexes = (baseDir, locale, legacyRouteMap = {}) 
         searchAlias,
       };
     })
-    .filter(({ plantName, indexPath, searchAlias }) => !searchAlias && !FORMER_PLANT_ROUTES.has(plantName) && isSafeRouteSegment(plantName) && fs.existsSync(indexPath));
+    .filter(({ plantName, indexPath, searchAlias }) => !searchAlias
+      && !FORMER_PLANT_ROUTES.has(plantName) && !WITHDRAWN_PLANT_RECORDS.has(plantName)
+      && isSafeRouteSegment(plantName) && fs.existsSync(indexPath));
 };
 
 export const ensurePlantProfileRouteShells = (pageMarkup) => {
@@ -306,6 +318,22 @@ export const ensurePlantProfileRouteShells = (pageMarkup) => {
         }
       }
       // Previously published URLs remain entrances; they must never become separate plant records.
+      for (const plantName of WITHDRAWN_PLANT_RECORDS.keys()) {
+        if (Object.hasOwn(searchablePlants, plantName)) {
+          throw new Error(`Reinstated plant needs a current profile: ${plantName}`);
+        }
+        const targetPath = buildPlantPath(plantName, locale);
+        const cleanHtml = buildPlantProfileRouteShell({ indexHtml, plantName, locale, pageMarkup });
+        const dir = path.join(baseDir, plantName);
+        fs.mkdirSync(dir, { recursive: true });
+        fs.writeFileSync(path.join(dir, 'index.html'), cleanHtml, 'utf8');
+        const shell = buildLegacyMetaCompatibilityShell({ cleanHtml, sourceHtml: '', sourcePath: targetPath, targetPath });
+        for (const file of withdrawnPlantMetaPaths(plantName, locale)) {
+          const dest = path.join('dist', file);
+          fs.mkdirSync(path.dirname(dest), { recursive: true });
+          fs.writeFileSync(dest, shell, 'utf8');
+        }
+      }
       for (const previousName of FORMER_PLANT_ROUTES.keys()) {
         const currentName = getFormerPlantTarget(previousName, locale);
         if (Object.hasOwn(searchablePlants, previousName)) {

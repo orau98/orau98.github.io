@@ -4,13 +4,44 @@ import {getHostPlantNoteCleanup,getPublicHostPlantEvidenceNotes} from '../src/ut
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getPlantPartLabel} from '../src/utils/plantPartLabels.js';
 import {priorEutetraphaAdultPartRows} from '../scripts/lib/eutetraphaAdultPartSuccessors.mjs';
+import { projectPlantNamePriorRows, priorLonghornHostEvidence, readPlantNameAudit } from '../scripts/lib/plantNameHistory.mjs';
+import { projectInsectNotes } from '../src/utils/insectNoteRevisions.js';
 const read=p=>fs.readFileSync(new URL(p,import.meta.url),'utf8');
 const raw=read('../data/source_audits/eutetrapha-adult-part5-original-2026-12-23.json'),f=JSON.parse(raw);
 const exact=(r,e)=>Boolean(r)&&Object.keys(r).length===Object.keys(e).length&&Object.entries(e).every(([k,v])=>r[k]===v);
-test('p654 adult petiole/vein feeding is species-level, five index-supported subspecies pairs only',()=>{
+test('the longhorn importer checks every changed or withdrawn record without undoing other corrections', () => {
+ const corrections = readPlantNameAudit().records.filter(r => (r.original ?? r.reviewed).reference === '日本産カミキリムシ');
+ const other = { record_id: 'unrelated' };
+ const current = [other, ...corrections.flatMap(r => r.reviewed ?? [])];
+ assert.deepEqual(priorLonghornHostEvidence(current), [other, ...corrections.flatMap(r => r.original ?? [])]);
+ const retained = corrections.find(r => r.record_id === 'hostplant-912531').reviewed;
+ const removed = corrections.find(r => r.record_id === 'hostplant-912532').original;
+ assert.throws(() => priorLonghornHostEvidence([...current, removed]), /912532/);
+ assert.throws(() => priorLonghornHostEvidence([...current, retained]), /重複/);
+ assert.throws(() => priorLonghornHostEvidence(current.filter(r => r !== retained)), /912531/);
+ assert.throws(() => priorLonghornHostEvidence(current.map(r => r === retained ? { ...r, notes: '補足' } : r)), /912531/);
+});
+test('p654 species account remains visible without inferring adult feeding for either subspecies', () => {
+ const rows = toObjects(parseCsv(read('../normalized_data/hostplants.csv')));
+ const index = rows.filter(r => r.reference === '日本産カミキリムシ' && ['species-22988', 'species-22989'].includes(r.insect_id));
+ assert.ok(index.every(r => r.life_stage !== '成虫' && r.observation_type !== '後食'));
+ const western = index.filter(r => r.insect_id === 'species-22989');
+ assert.deepEqual(western.map(r => r.plant_name).sort(), ['シナノキ', 'トチノキ', 'オニグルミ', 'サワグルミ', 'ヤシャブシ', 'ミズナラ'].sort());
+ assert.ok(western.every(r => r.life_stage === '幼虫' && !r.notes.includes('基亜種')));
+ assert.equal(index.find(r => r.record_id === 'host-KDB-0122')?.plant_name, 'アベマキ');
+ const rawNotes = toObjects(parseCsv(read('../normalized_data/general_notes.csv')))
+   .filter(r => ['species-22988', 'species-22989'].includes(r.insect_id) && r.reference === '日本産カミキリムシ' && r.page === '654');
+ const visible = projectInsectNotes(rawNotes);
+ assert.equal(visible.length, 2);
+ for (const r of visible) assert.match(r.content, /亜種の区別なし.*オヒョウ、シナノキ、トチノキ.*葉柄や葉脈/);
+ assert.deepEqual(projectInsectNotes(visible), visible);
+ const other = rawNotes.map(r => ({ ...r, page: '655' }));
+ assert.deepEqual(projectInsectNotes(other), other);
+});
+test('historical p654 adult petiole/vein feeding audit before separating subspecies records',()=>{
  assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),'c45f5bda22c7732714712c09fe5e94c3c66b048092431d875bbba4440d8c2f40');
  assert.equal(read('../normalized_data/hostplants.csv'),read('../public/hostplants.csv'));
- const rows=toObjects(parseCsv(read('../normalized_data/hostplants.csv'))).map(({__recordIndex,...r})=>r),by=new Map(rows.map(r=>[r.record_id,r]));assert.equal(by.size,rows.length);
+ const rows=projectPlantNamePriorRows(toObjects(parseCsv(read('../normalized_data/hostplants.csv'))).map(({__recordIndex,...r})=>r)),by=new Map(rows.map(r=>[r.record_id,r]));assert.equal(by.size,rows.length);
  assert.equal(f.changes.length,5);assert.equal(f.holds.length,1);assert.equal(f.independent_preserved.length,6);
  for(const c of f.changes){
   assert.ok(exact(by.get(c.id),c.after),c.id);assert.equal(c.before.plant_part,'葉・若枝');assert.equal(c.after.plant_part,'葉柄・葉脈');

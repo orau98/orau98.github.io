@@ -21,6 +21,7 @@ const EnhancedHostPlantDisplay = ({
   hostPlantsDetailed = [], 
   locale = 'ja',
   plantDetails = {},
+  resourcesLabelled = false,
   children = null,
 }) => {
   const isEnglish = isEnglishLocale(locale);
@@ -98,9 +99,11 @@ const EnhancedHostPlantDisplay = ({
 
       {resourceGroups.length > 0 && (
         <div className="space-y-2">
-          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
-            {isEnglish ? 'Other resources used' : 'その他の利用資源'}
-          </div>
+          {!resourcesLabelled && (
+            <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
+              {isEnglish ? 'Other resources used' : 'その他の利用資源'}
+            </div>
+          )}
           <div className="space-y-2">
             {resourceGroups.map((plantGroup, index) => (
               <HostPlantDetailCard

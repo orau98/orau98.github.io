@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { readRole15Audit } from './lib/role15History.mjs';
+import { plantNameAuditPath, readPlantNameAudit } from './lib/plantNameHistory.mjs';
 import { readAdultEcologyAudit } from './lib/adultEcologyHistory.mjs';
 import { projectExactCitationPredecessor } from './lib/sayabaneSourceHistory.mjs';
 
@@ -226,6 +227,32 @@ function readDownstreamCanonicalRows(actionGroups) {
     }
     downstreamAfterByRecord.set(id, after);
   }
+  // Pages 27 and 37 give species-level records. Pages 31 and 81
+  // also needed a narrower reading of the plant and observation fields.
+  const hosts = readPlantNameAudit(ROOT).records.filter(row => hostActions.has(row.record_id));
+  const handbookId = n => 'hostplant-hhb-audit-20260712-' + String(n).padStart(4, '0');
+  const expectedIds = [
+    ...[6955, 6958, 6961, 6967, 7146, 7147, 7236].map(n => 'hostplant-' + String(n).padStart(6, '0')),
+    ...[16, 17, 18, 19, 35, 36, 105, 106, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124].map(handbookId),
+  ];
+  const revisedNames = new Map([
+    ['hostplant-007236', ['タケ', '', 'タケ類', 'イネ科']],
+    ...[115, 117, 119, 121].map(n => [handbookId(n), ['シイ', 'ブナ科', 'シイ類', 'ブナ科']]),
+  ]);
+  if (!equal(hosts.map(row => row.record_id).sort(), expectedIds)) {
+    throw new Error('Exact handbook successor overlap mismatch ' + hosts.map(row => row.record_id).join(','));
+  }
+  for (const { record_id: id, original, reviewed } of hosts) {
+    const preceding = downstreamAfterByRecord.get(id) ?? hostActions.get(id);
+    const samePlant = revisedNames.has(id)
+      ? equal([original.plant_name, original.plant_family, reviewed?.plant_name, reviewed?.plant_family], revisedNames.get(id))
+      : original.plant_name === reviewed?.plant_name && original.plant_family === reviewed?.plant_family;
+    if (!equal(preceding, original) || reviewed?.record_id !== id ||
+        !samePlant || original.insect_id !== reviewed.insect_id || original.reference !== reviewed.reference) {
+      throw new Error(id + ': exact host successor does not match handbook migration');
+    }
+    downstreamAfterByRecord.set(id, reviewed);
+  }
   return downstreamAfterByRecord;
 }
 
@@ -423,7 +450,8 @@ if (!pending.length) {
     ...(hasDownstreamRows ? {
       downstream_audits: [CANONICAL_MERGE_PATH, HOST_NAME_AUDIT_PATH, EXACT_HHB_SUCCESSOR_PATH, TWENTIETH_SUCCESSOR_PATH, TWENTY_FIRST_SUCCESSOR_PATH,
         ...(retired.size ? [path.join(ROOT, 'data/source_audits/adult-ecology-2026-12-26.json')] : []),
-        path.join(ROOT, 'data/source_audits/twenty-eighth-role-corrections-2026-12-27.json')]
+        path.join(ROOT, 'data/source_audits/twenty-eighth-role-corrections-2026-12-27.json'),
+        path.join(ROOT, plantNameAuditPath)]
         .map((file) => path.relative(ROOT, file).split(path.sep).join('/')),
       downstream_rows: states.filter(({ state }) => state === 'applied_downstream').length,
     } : {}),

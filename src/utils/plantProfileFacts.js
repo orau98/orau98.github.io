@@ -1,4 +1,4 @@
-import { normalizePlantProfileText } from './plantProfileText.js';
+import { normalizePlantProfileText, plantBookFields } from './plantProfileText.js';
 
 // 植物プロフィール（『日本の野生植物』など）を、植物ページに並べる項目 [{ key, label, value }] にする。
 // 出典は項目に混ぜず、プロフィール末尾の SourceCitation に集約する（サイト共通の控えめ表記）
@@ -29,22 +29,12 @@ const LABELS_EN = {
 
 const getLabels = (isEnglish) => (isEnglish ? LABELS_EN : LABELS_JA);
 
-// 食草を探す場所や時期、識別に関わる項目を表示。生活型・大きさは原データに残す。
-const PROFILE_FACT_KEYS = [
-  'distribution',
-  'habitat',
-  'flowerPeriod',
-  'similarTaxa',
-  'distinguishingFeatures',
-];
-
 /** プロフィールに記載のある項目だけを、決まった順に並べる */
 export const buildPlantProfileFacts = (profile, isEnglish) => {
   if (!profile) return [];
   const labels = getLabels(isEnglish);
-  const facts = PROFILE_FACT_KEYS
-    .map((key) => ({ key, label: labels[key], value: normalizePlantProfileText(profile[key]) }))
-    .filter((fact) => fact.value);
+  const facts = plantBookFields(profile)
+    .map((key) => ({ key, label: labels[key], value: normalizePlantProfileText(profile[key]) }));
   const identification = profile.identification;
   if (identification?.text) {
     const genusOnly = identification.kind.startsWith('genus_');
@@ -55,6 +45,9 @@ export const buildPlantProfileFacts = (profile, isEnglish) => {
     });
     const distribution = facts.find(fact => fact.key === 'distribution');
     if (distribution && identification.specimen) distribution.label = isEnglish ? 'Specimen record' : '採集記録';
+    if (distribution && identification.historicalRange) {
+      distribution.label = isEnglish ? 'Distribution (earlier classification)' : '分布（旧分類）';
+    }
   }
   return facts;
 };

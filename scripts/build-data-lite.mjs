@@ -3,6 +3,12 @@ import path from 'path';
 import { createHash } from 'crypto';
 import Papa from 'papaparse';
 import { attachPlantIdentificationKeys } from './lib/plantIdentificationKeys.mjs';
+import {
+  attachPlantDiagnosticAccounts,
+  reviewedPlantIdentities,
+  retainedPlantAccounts,
+  reviewedPlantProfiles,
+} from './lib/plantDiagnosticAccounts.mjs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { INSECT_COLLECTION_KEYS } from '../src/utils/siteTaxonomy.js';
 import { countInsectLinkedPlants, mergePlantEntries } from '../src/utils/plantListMerge.js';
@@ -113,7 +119,7 @@ async function build() {
     path.join(ROOT, 'normalized_data', 'plant_profiles.csv'),
     path.join(PUBLIC_DIR, 'plant_profiles.csv'),
   ]);
-  const plantProfiles = attachPlantIdentificationKeys(parseCsv(plantProfilesCsv));
+  const plantProfiles = reviewedPlantProfiles(attachPlantIdentificationKeys(parseCsv(plantProfilesCsv)));
   const floraCsv = readText(path.join(ROOT, 'data/source_audits/ndl-flora-occurrences-2026-12-05.csv'));
   const floraOccurrences = floraCsv ? parseCsv(floraCsv) : [];
 
@@ -203,7 +209,7 @@ async function build() {
     }
   }
   const ylistLite = augmentYListLiteWithScientificAliases(
-    builtYListLite || { plants: {}, familiesMap: {}, ordersMap: {}, aliasToCanonical: {} },
+    reviewedPlantIdentities(builtYListLite || { plants: {}, familiesMap: {}, ordersMap: {}, aliasToCanonical: {} }, plantProfiles),
   );
   if (
     Object.keys(ylistLite.plants || {}).length === 0 &&
@@ -225,7 +231,9 @@ async function build() {
     ylistLite,
     plantProfiles,
     floraOccurrences,
+    retainedPlantAccounts(),
   );
+  attachPlantDiagnosticAccounts(plantDetails);
   write('ylist-lite.json', resolvedYList);
   const flowerVisitPlants = buildFlowerVisitPlantDataset(allProcessedInsects, resolvedYList);
   write('hostplants.json', fullHostPlants);

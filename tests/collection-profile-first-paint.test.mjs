@@ -20,7 +20,10 @@ test('first-paint insect props carry canonical collection plant labels without f
   const feeder = { id: 'species-2', name: '摂食の虫', type: 'beetle',
     hostPlantsDetailed: [{ name: canonical, observationType: '野外（国内）' }] };
   const insects = [collected, feeder];
-  write('plant-details', { [canonical]: { name: canonical, aliases: [original], collectionInsects: [collected.name] } });
+  write('plant-details', {
+    [canonical]: { name: canonical, aliases: [original], collectionInsects: [collected.name] },
+    タカノツメ: { name: 'タカノツメ', family: 'ウコギ科', aliases: ['タカノツメ（樹木）'] },
+  });
   write('hostplants', { [canonical]: [feeder.name] });
   write('flower-visit-plants', {});
   write('dead-leaf-plants', {});
@@ -29,6 +32,8 @@ test('first-paint insect props carry canonical collection plant labels without f
   for (const { collectionKey } of INSECT_SECTION_CONFIGS) write(collectionKey, collectionKey === 'beetles' ? insects : []);
   const site = createProfileRenderData(root);
   for (const locale of ['ja', 'en']) {
+    const tree = site.getProfileData(collectionProfilePath(locale, 'plant', 'タカノツメ(樹木)'));
+    assert.equal(tree.props.plantDetails.タカノツメ.family, 'ウコギ科');
     const plantProps = site.getProfileData(collectionProfilePath(locale, 'plant', canonical)).props;
     assert.deepEqual(plantProps.hostPlants[canonical], [feeder.name]);
     assert.ok(plantProps.beetles.some((insect) => insect.id === feeder.id));

@@ -37,7 +37,7 @@ function matchesClassAttribute(attr, value) {
  * last route, stylesheet() returns a complete replacement for the input CSS.
  * It also styles the original class names on the subsequently mounted app.
  */
-export function createProfileMarkupCompactor(cssText) {
+export function createProfileMarkupCompactor(cssText, { shortNames = false, isDecoration } = {}) {
   const sheet = postcss.parse(cssText);
   const selectors = new Map();
   const known = new Set();
@@ -64,6 +64,12 @@ export function createProfileMarkupCompactor(cssText) {
   const aliasesByClass = new Map();
   const cachedAttributes = new Map();
   let nextId = 0;
+  // The first paint repeats a few hundred class sets millions of times.
+  // Reserve A–Z and AA–ZZ. Skip names defined in CSS and reject a collision
+  // with a non-CSS hook in the markup instead of changing its style.
+  const shortName = id => (id < 26 ? '' : String.fromCharCode(64 + Math.floor(id / 26))) +
+    String.fromCharCode(65 + id % 26);
+  const aliasName = id => shortNames && id < 26 * 27 ? shortName(id) : 'fP' + id.toString(36);
 
   function compactClass(raw) {
     if (cachedAttributes.has(raw)) return cachedAttributes.get(raw);
@@ -73,8 +79,9 @@ export function createProfileMarkupCompactor(cssText) {
     for (const token of raw.split(/[\t\n\f\r ]+/).filter(Boolean)) {
       const name = decode(token);
       // Reserve a namespace not shared with Tailwind or any original CSS.
-      if (/^fP[0-9a-z]+$/.test(name) && !known.has(name)) throw new Error('Reserved profile class in markup: ' + name);
-      if (known.has(name) && !preserve.has(name) && !/^(group|peer)\//.test(name)) replace.push(name);
+      if ((/^fP[0-9a-z]+$/.test(name) || (shortNames && /^[A-Z]{1,2}$/.test(name))) &&
+          !known.has(name)) throw new Error('Reserved profile class in markup: ' + name);
+      if ((known.has(name) || isDecoration?.(name)) && !preserve.has(name) && !/^(group|peer)\//.test(name)) replace.push(name);
       else kept.push(token);
     }
     const names = [...new Set(replace)].sort();
@@ -84,8 +91,8 @@ export function createProfileMarkupCompactor(cssText) {
       let alias = sets.get(key);
       if (!alias) {
         // Do not allocate new IDs for class sets that would save no space.
-        while (known.has('fP' + nextId.toString(36))) nextId++;
-        alias = 'fP' + nextId.toString(36);
+        while (known.has(aliasName(nextId)) || preserve.has(aliasName(nextId))) nextId++;
+        alias = aliasName(nextId);
       }
       const proposed = [...kept, alias].join(' ');
       if (proposed.length < raw.length && !classAttributes.some(attr => matchesClassAttribute(attr, decode(proposed)))) {
@@ -101,7 +108,7 @@ export function createProfileMarkupCompactor(cssText) {
       }
     }
     cachedAttributes.set(raw, result);
-    if (result !== raw) cachedAttributes.set(result, result);
+    if (result !== raw && !shortNames) cachedAttributes.set(result, result);
     return result;
   }
 
@@ -151,5 +158,5 @@ export function createProfileMarkupCompactor(cssText) {
     });
     return sheetWithAliases.toString();
   }
-  return { compact, stylesheet };
+  return { compact, stylesheet, aliasesFor: name => aliasesByClass.get(name) || [] };
 }

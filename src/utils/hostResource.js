@@ -1,3 +1,9 @@
+const cicadaHosts = new Set([
+  'ヒグラシ', 'アブラゼミ', 'ミンミンゼミ', 'ツクツクボウシ', 'ヒメハルゼミ', 'ニイニイゼミ',
+]);
+const storedGrain = '貯蔵穀物';
+const featherProducts = '哺乳類の毛や鳥類の羽毛の加工品';
+
 // Exact resource labels migrated from the former plant-host role. Retain
 // their previously established English species index eligibility without
 // extending indexing to historical non-plant records in this change.
@@ -34,6 +40,10 @@ export const RECLASSIFIED_NON_PLANT_RESOURCE_NAMES = new Set([
   'エブリコ',
   'エビタケ',
   'ミイロアミタケ',
+  // 日本産蛾類標準図鑑3 pp. 120, 126, 215, 317
+  storedGrain,
+  featherProducts,
+  ...cicadaHosts,
 ]);
 
 export const NON_PLANT_RESOURCE_NAMES = new Set([
@@ -99,6 +109,16 @@ export const getHostResourceType = (name = '', plantPart = '') =>
 export const isPlantHostRecord = (record) =>
   !record || (record.resourceType !== 'substrate' &&
     getHostResourceType(record.name || record.plant_name, record.plantPart || record.plant_part) === 'plant');
+
+// Apply only to the reviewed animal hosts and food records. Keep mixed
+// plant, flower and substrate sections separate when a plant is present.
+export function resourceOnlyHeading(records, isEnglish = false) {
+  if (!records?.length || records.some(isPlantHostRecord)) return '';
+  const names = records.map(record => record.name || record.plant_name);
+  if (names.every(name => cicadaHosts.has(name))) return isEnglish ? 'Insect hosts' : '寄主昆虫';
+  if (names.includes(storedGrain) || names.includes(featherProducts)) return isEnglish ? 'Food' : '食餌';
+  return '';
+}
 
 // 採集先が植物であることは、摂食・訪花を意味しない。出典の明示区分だけを
 // 認識し、備考に「採集」があるだけの別区分は変更しない。

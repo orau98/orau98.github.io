@@ -1,4 +1,5 @@
 import fs from 'fs';
+import { WITHDRAWN_PLANT_RECORDS, withdrawnPlantMetaPaths } from '../src/utils/withdrawnPlantRecords.js';
 import { buildPlantPath, FORMER_PLANT_ROUTES, getFormerPlantTarget, getFormerPlantMetaPaths, META_PAGE_SECTIONS } from '../src/utils/siteTaxonomy.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -611,6 +612,17 @@ const sourceLegacyFiles = [
 const sourceLegacyPaths = new Set(sourceLegacyFiles.map((filePath) => path.relative(PUBLIC_DIR, filePath)));
 // Previously published plant spellings survive in dist solely as entrances to the corrected page.
 for (const locale of ['ja', 'en']) {
+  for (const name of WITHDRAWN_PLANT_RECORDS.keys()) {
+    for (const file of withdrawnPlantMetaPaths(name, locale)) {
+      ensure(!sourceLegacyPaths.has(file), `Withdrawn record generated as a public entry: ${file}`);
+      sourceLegacyPaths.add(file);
+      const target = buildPlantPath(name, locale);
+      const html = readFile(path.join(DIST_DIR, file));
+      ensure(getLinkHref(html, 'canonical') === SITE_ORIGIN + target
+        && html.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`),
+      `Withdrawn record must open its notice: ${file}`);
+    }
+  }
   for (const previousName of FORMER_PLANT_ROUTES.keys()) {
     const currentName = getFormerPlantTarget(previousName, locale);
     const target = buildPlantPath(currentName, locale);

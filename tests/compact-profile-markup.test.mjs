@@ -54,3 +54,13 @@ test('escaped Tailwind arbitrary selectors round trip without rewriting attribut
   assert.equal(result, '<a title=\'literal class="named-long"\' class="fP0" href="/x?id=2&amp;a=1">a &lt; b</a>');
   assert.ok(c.stylesheet().includes(String.raw`:is(.\[\&\>\*\]\:shrink-0,.fP0)>*`));
 });
+
+test('short aliases reserve unknown classes and never reuse a selector from the source stylesheet', () => {
+  const c = createProfileMarkupCompactor('.A{display:block}.very-long-token{opacity:0}', { shortNames: true });
+  assert.equal(c.compact('<b class="very-long-token">'), '<b class="B">');
+  assert.deepEqual(c.aliasesFor('very-long-token'), ['B']);
+  assert.match(c.stylesheet(), /\.B\b/);
+  assert.throws(() => c.compact('<b class="B">'), /Reserved profile class/);
+  assert.throws(() => c.compact('<b class="ZZ">'), /Reserved profile class/);
+  assert.equal(c.compact('<b class="A">'), '<b class="A">');
+});
