@@ -121,8 +121,8 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
   return (
     <header ref={headerRef} className="bg-gradient-to-r from-slate-900 via-[#0c3b31] to-slate-900 dark:from-slate-950 dark:via-[#06241e] dark:to-slate-950 border-b border-emerald-600/20 dark:border-emerald-500/20 shadow-2xl relative z-40">
       <div className="max-w-7xl mx-auto px-4 max-[359px]:px-2 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-2.5 py-3 sm:min-h-20 sm:py-2">
-          <Link to={homePath} className="group flex min-w-0 flex-1 items-center gap-2.5 max-[359px]:gap-1.5 transition-transform duration-200 sm:gap-3 sm:hover:scale-105">
+        <div className="flex flex-wrap items-center justify-center gap-2.5 py-3 sm:min-h-20 sm:py-2">
+          <Link to={homePath} className="site-brand group flex min-w-[6.5rem] flex-1 items-center gap-2.5 max-[359px]:gap-1.5 transition-transform duration-200 sm:gap-3 sm:hover:scale-105">
             <img
               src={SITE_LOGO_SRC}
               width="48"
@@ -131,7 +131,7 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
               aria-hidden="true"
               className="block h-10 w-10 shrink-0 object-contain transition-transform duration-300 group-hover:rotate-3 sm:h-12 sm:w-12"
             />
-            <div className="hidden min-w-0 sm:block">
+            <div className="site-brand-wide hidden min-w-0 sm:block">
               <div className="truncate text-2xl font-bold bg-gradient-to-r from-emerald-100 via-white to-blue-100 bg-clip-text text-transparent group-hover:from-emerald-200 group-hover:via-teal-100 group-hover:to-blue-200 transition-all duration-500 tracking-tight xl:text-3xl">
                 {isEnglish
                   ? 'Insects and Host Plants of Japan'
@@ -141,7 +141,7 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
                 {isEnglish ? 'Ecological links in Japan' : 'Insect Host Plant Explorer'}
               </p>
             </div>
-            <div className="min-w-0 sm:hidden">
+            <div className="site-brand-compact min-w-0 sm:hidden">
               {isEnglish ? (
                 <div className="bg-gradient-to-r from-emerald-100 via-white to-blue-100 bg-clip-text text-[clamp(0.95rem,4.2vw,1.15rem)] font-bold leading-none text-transparent">
                   <span className="block whitespace-nowrap">Insects &amp;</span>
@@ -149,10 +149,10 @@ const Header = ({ locale = 'ja', theme, setTheme, moths, butterflies = [], beetl
                 </div>
               ) : (
                 <div className="flex min-w-0 flex-col gap-1">
-                  <span className="max-w-full truncate text-[0.68rem] font-semibold tracking-[0.18em] text-emerald-100/75">
+                  <span className="site-brand-tagline max-w-full truncate text-[0.68rem] font-semibold tracking-[0.18em] text-emerald-100/75">
                     &quot;繋がり&quot;が見える
                   </span>
-                  <span className="bg-gradient-to-r from-emerald-100 via-white to-blue-100 bg-clip-text text-[clamp(1.15rem,4.7vw,1.4rem)] font-bold leading-none text-transparent whitespace-nowrap">
+                  <span className="site-brand-name bg-gradient-to-r from-emerald-100 via-white to-blue-100 bg-clip-text text-[clamp(1.15rem,4.7vw,1.4rem)] font-bold leading-none text-transparent whitespace-nowrap">
                     昆虫植物図鑑
                   </span>
                 </div>

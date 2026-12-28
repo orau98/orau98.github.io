@@ -99,7 +99,7 @@ const AdSlotInstance = ({
   return (
     <aside
       ref={containerRef}
-      className={`manual-ad-slot rounded-xl border border-slate-200/70 bg-white/75 p-3 text-center shadow-sm dark:border-slate-700/70 dark:bg-slate-900/55 ${className}`}
+      className={`manual-ad-slot min-w-0 max-w-full rounded-xl border border-slate-200/70 bg-white/75 p-3 text-center shadow-sm dark:border-slate-700/70 dark:bg-slate-900/55 ${className}`}
       aria-label={label}
     >
       <div className="mb-2 text-xs font-semibold tracking-wide text-slate-500 dark:text-slate-400">
@@ -110,15 +110,19 @@ const AdSlotInstance = ({
           {isEnglish ? 'Manual ad slot' : '手動広告枠'}{slotId ? `: ${placement}` : ''}
         </div>
       ) : isNear ? (
-        <ins
-          ref={insRef}
-          className={`adsbygoogle block ${minHeight}`}
-          data-ad-client={ADSENSE_CLIENT}
-          data-ad-slot={slotId}
-          data-ad-format={format}
-          data-ad-layout={layout}
-          data-full-width-responsive="true"
-        />
+        // 拡大表示時に広告幅が整数に丸められても収まるように左右1pxずつ空ける。
+        // 画面を狭めて旧幅の広告が残った場合だけ、枠の中でスクロールできる。
+        <div className="w-full overflow-x-auto">
+          <ins
+            ref={insRef}
+            className={`adsbygoogle mx-auto block w-[calc(100%-2px)] max-w-full ${minHeight}`}
+            data-ad-client={ADSENSE_CLIENT}
+            data-ad-slot={slotId}
+            data-ad-format={format}
+            data-ad-layout={layout}
+            data-full-width-responsive="false"
+          />
+        </div>
       ) : (
         <div className={minHeight} aria-hidden="true" />
       )}
