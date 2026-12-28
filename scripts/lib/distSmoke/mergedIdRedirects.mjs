@@ -6,6 +6,7 @@ import { loadKamikiriMergedTaxonRedirects } from '../kamikiriAuditRedirects.mjs'
 import { loadButterflyMergedTaxonRedirects, loadLeafBeetleMergedTaxonRedirects } from '../mergedTaxonRedirects.mjs';
 import { hasNoindexRobotsMeta } from '../metaPageLinks.mjs';
 import { readScolytinae2Audit } from '../scolytinae2History.mjs';
+import { getMetaHttpEquivContent } from '../htmlHead.mjs';
 import { DIST_DIR, ROOT, assert, readDistJson, readDistText, readPublicText } from './artifacts.mjs';
 import { assertLegacyMetaCompatibility } from './pageAssertions.mjs';
 
@@ -221,6 +222,25 @@ const checkDeletedGlaphyraName = () => {
   );
 };
 
+// Meta source redirects are deliberately replaced by compatibility shells after Vite.
+// Verify both artifacts; clean historical paths remain byte-exact redirect files.
+export const assertRetiredAliasArtifacts = ({r, sourceHtml, html, noindex, sitemap=' '}) => {
+  const file=decodeURIComponent(r.outputPath).slice(1);
+  const marker='name="x-redirect-kind" content="taxonomy-merge"';
+  const canonical='rel="canonical" href="'+r.canonical+'"';
+  assert(sourceHtml.includes(marker),'retired alias source migration marker '+file);
+  assert(sourceHtml.includes(canonical)&&html.includes(canonical),'retired alias exact canonical '+file);
+  assert(hasNoindexRobotsMeta(sourceHtml)===noindex&&hasNoindexRobotsMeta(html)===noindex,'retired alias exact noindex policy '+file);
+  assert(getMetaHttpEquivContent(sourceHtml,'refresh')==='0;url='+r.canonical,'retired alias exact source refresh '+file);
+  if(r.route.endsWith('.html')){
+    assertLegacyMetaCompatibility(html,file);
+    assert(html.includes('window.__LEGACY_META_TARGET_PATH__ = '+JSON.stringify(r.target)),'retired alias exact compatibility target '+file);
+  }else{
+    assert(html.includes(marker)&&html===sourceHtml,'retired alias clean migration marker and bytes '+file);
+  }
+  assert(!sitemap.includes(r.route),'retired alias obsolete URL in sitemap '+r.route);
+};
+
 const checkScolytinae2Redirects = (englishInsectRoutes) => {
   const f=readScolytinae2Audit();
   const runtimeIds=new Set(readDistJson('assets/data-lite/barkbeetles.json').map(r=>r.id));
@@ -231,10 +251,7 @@ const checkScolytinae2Redirects = (englishInsectRoutes) => {
   }
   for(const r of f.redirects){
     const file=decodeURIComponent(r.outputPath).slice(1),html=readDistText(file);
-    assert(html.includes('name="x-redirect-kind" content="taxonomy-merge"'),'Scolytinae 2 redirect marker '+file);
-    assert(hasNoindexRobotsMeta(html),'Scolytinae 2 obsolete redirect must be noindex '+file);
-    assert(html.includes('rel="canonical" href="'+r.canonical+'"'),'Scolytinae 2 exact canonical '+file);
-    assert(!sitemap[r.locale].includes(r.route),'Scolytinae 2 obsolete URL in sitemap '+r.route);
+    assertRetiredAliasArtifacts({r,sourceHtml:readPublicText(file),html,noindex:true,sitemap:sitemap[r.locale]});
   }
   for(const r of f.survivorRoutes){
     const file=decodeURIComponent(r.route).slice(1)+(r.route.endsWith('/')?'index.html':'');
