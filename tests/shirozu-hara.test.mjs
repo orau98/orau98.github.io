@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
 import {
-  beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows, projectShirozuWordingRaw, projectH630PartRaw,
+  projectEsakiiRaw, beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows, projectShirozuWordingRaw, projectH630PartRaw,
   checkButterflyLarvae, readButterflyLarvaeAudit, verifyButterflyLarvaeLedger,
 } from '../scripts/lib/shirozuHara.mjs';
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
@@ -60,7 +60,7 @@ test('白水・原の書誌とCSVは承認した行だけを再現し、途中�
     assert.throws(() => beforeButterflyLarvaeRaw(file, data.subarray(0, -1), strict));
   }
   const bib = audit.bibliography;
-  const bytes = read(bib.file);
+  const bytes = projectEsakiiRaw(bib.file,read(bib.file),strict);
   assert.equal(sha(bytes), bib.after_sha256);
   assert.equal(sha(beforeButterflyLarvaeRaw(bib.file, bytes, strict)), bib.before_sha256);
   assert.throws(() => beforeButterflyLarvaeRaw(bib.file, bytes.toString().replace('shirozu-hara-1962', '1960'), strict));

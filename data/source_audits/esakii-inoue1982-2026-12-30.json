@@ -1,0 +1,272 @@
+{
+  "baseCommit": "34d94225d758dd5aafd397d7ba7fd32d8444a960",
+  "conditionalPredecessorTree": "2431a2900a3510656b09a51e323ec154cf6581f3",
+  "sourceReceipts": [
+    "/agent_notes/atlas_41ba4434_esakii_inoue1982_two_independent_original_candidates_1229.json",
+    "/agent_notes/atlas_41ba4434_esakii_inoue1982_source_link_plant_identity_addendum_1229.json",
+    "/agent_notes/atlas_esakii_inoue1982_p514_original_1229.json"
+  ],
+  "source": {
+    "title": "井上寛ほか 1982 日本産蛾類大図鑑 第1巻（講談社）",
+    "printedPage": 514,
+    "frame": 261,
+    "side": "left",
+    "url": "https://dl.ndl.go.jp/pid/12602181/1/261",
+    "doi": "10.11501/12602181",
+    "method": "Independent agent used a new temporary tab of the existing authorized signed-in Mac Chrome session on official NDL. Initial rendered spread verified printed pp.514/515, then fullscreen, wheel zoom and drag; actual left-page top heading Gymnoscelis esakii Inoue ケブカチビナミシャク, Plate 78: 62 male, 63 female, Cat.2612; last line visually legible. No downloads or account changes.",
+    "statement": "幼虫はセンニンソウの蕾から得られているが、タラノキの花も食べる。",
+    "sourceScope": "センニンソウ obtained from buds, no direct feeding statement; タラノキ explicitly flower feeding. No individual field/captive/location/date/method for either. Choi 2008 p72 lists Clematis and Aralia elata citing Inoue 1982, not independent Korean host. No new ecology or phenology edits."
+  },
+  "ownerH": [
+    [
+      "host-jmsg1-4389-01",
+      "145d621689c6249699aa3c9154a7b4b489786c5dac3bdbe1f456c45450ebe13d",
+      "キンポウゲ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-jmsg1-4389-02",
+      "d4b73185e609051e6389250039f6664f5fc54b337f2dd51246d3c52860b2fb38",
+      "ヤマモモ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-B1B7-20251121002628-0215",
+      "18223d2e3f03fa7f0a68fe7e7621e3bec9484b2c245044004953fd78d91957d2",
+      "バラ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-jmsg1-4389-04",
+      "71a2570bb52fda239c34821257a7166c9458b58fb64e8eb406e75f74621dbd0b",
+      "ニレ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-jmsg1-4389-05",
+      "369d021fe463b11b47e1487d88aece83526f680ecfd1c8d80d75947901cd5df4",
+      "ウルシ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-jmsg1-4389-06",
+      "96f16bd87ef23c63b2458c0c7f09d55f0bbae4d2e1e43ef8d4bde8b3d2b138bd",
+      "ウコギ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-jmsg1-4389-07",
+      "1df77b9a9ca7009cf37d61c1e4e6ad91c1199deecf95eeb126bc57ea902888eb",
+      "トベラ科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "host-jmsg1-4389-08",
+      "315094a0e29c970dd7709d38df7a25b1d029f39aede3228d6eddc0978a097508",
+      "キク科",
+      "文献",
+      "幼虫"
+    ],
+    [
+      "hostplant-903675",
+      "19df1814cf8fcc0aa0dfa26f4df12fc150242d1e01a8c577e6dff2eb27e11983",
+      "ツワブキ",
+      "野外（国内）",
+      "成虫"
+    ],
+    [
+      "hostplant-903676",
+      "2bb36ee5232fb0aeecce8969a327dfea6d18df59c4edfa4d3a8b10022bee3e87",
+      "セイタカアワダチソウ",
+      "野外（国内）",
+      "成虫"
+    ],
+    [
+      "hostplant-903677",
+      "8f35891060de3d6da67b087ba146c4f8ea60f76d24191735b2a7e5b0bf47eeda",
+      "ヤツデ",
+      "野外（国内）",
+      "成虫"
+    ],
+    [
+      "hostplant-905896",
+      "5a5e4813e6ebc2994c2329b348393c7495f8084950ac529026ba3b0b1d5b85d1",
+      "ビワ",
+      "野外（国内）",
+      "幼虫"
+    ]
+  ],
+  "ownerN": [
+    [
+      "note-1002533",
+      "526676d49056bf0391d07af745f96744376d1d320c9cf55b359a24a5c1a6f98d"
+    ],
+    [
+      "note-jmsg1-4389-diet",
+      "748466306cc68dd0deb53592baf5c92e7e951cd44adeb387c9fdbeaf661efcb9"
+    ]
+  ],
+  "owner": {
+    "insect_id": "species-4389",
+    "family": "Geometridae",
+    "family_jp": "シャクガ科",
+    "subfamily": "Larentiinae",
+    "subfamily_jp": "ナミシャク亜科",
+    "tribe": "",
+    "tribe_jp": "",
+    "genus": "Gymnoscelis",
+    "subgenus": "",
+    "species": "esakii",
+    "subspecies": "",
+    "author": "Inoue",
+    "year": "1955",
+    "japanese_name": "ケブカチビナミシャク",
+    "old_japanese_name": "",
+    "alternative_name": "",
+    "other_names": "",
+    "scientific_name": "Gymnoscelis esakii Inoue, 1955",
+    "synonyms": "",
+    "changes_since_standard": "",
+    "notes": ""
+  },
+  "plants": [
+    {
+      "profile_id": "plant-profile-001579",
+      "plant_name": "センニンソウ",
+      "scientific_name": "Clematis terniflora",
+      "family": "キンポウゲ科"
+    },
+    {
+      "profile_id": "plant-profile-004713",
+      "plant_name": "タラノキ",
+      "scientific_name": "Aralia elata",
+      "family": "ウコギ科"
+    }
+  ],
+  "roles": {
+    "actual": [
+      {
+        "id": "host-inoue1982-4389-01",
+        "role": "collection",
+        "foodweb": null
+      },
+      {
+        "id": "host-inoue1982-4389-02",
+        "role": "host",
+        "foodweb": "host"
+      }
+    ],
+    "a0": {
+      "host": 9,
+      "flower": 3
+    },
+    "a1": {
+      "host": 10,
+      "flower": 3,
+      "collection": 1
+    },
+    "refSamples": 4117,
+    "changed": [],
+    "oldCount": 900,
+    "newCount": 901,
+    "candidate": null
+  },
+  "reverseCounts": {
+    "センニンソウ": {
+      "before": 21,
+      "after": 22
+    },
+    "タラノキ": {
+      "before": 33,
+      "after": 34
+    }
+  },
+  "host": {
+    "beforeSHA": "0d077b3131f9b9fa16fe1cfa9a4a59a14ade6ec444579521b3b8e69e54346609",
+    "afterSHA": "185934272fdcfc3909454d4111a03b11ffdfa498eb86eccbf9e48619e191acaa",
+    "beforeRows": 22305,
+    "afterRows": 22307,
+    "beforeCRLF": 22306,
+    "afterCRLF": 22308,
+    "candidates": [
+      {
+        "row": {
+          "record_id": "host-inoue1982-4389-01",
+          "insect_id": "species-4389",
+          "plant_name": "センニンソウ",
+          "plant_family": "キンポウゲ科",
+          "observation_type": "摂食未確認",
+          "plant_part": "蕾",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類大図鑑 第1巻 p. 514",
+          "notes": "蕾から幼虫が得られた記録 / 個別に摂食したとの記述はない"
+        },
+        "key": "a62e5608efd0befdd7bf01a0880113cbd643545580af6b9c82c715d51f621148",
+        "expectedRole": "collection; food web role null; plant reverse nonfeeding +1 only; not foodplant count.",
+        "rawAppendLine": "host-inoue1982-4389-01,species-4389,センニンソウ,キンポウゲ科,摂食未確認,蕾,幼虫,日本産蛾類大図鑑 第1巻 p. 514,蕾から幼虫が得られた記録 / 個別に摂食したとの記述はない\r\n"
+      },
+      {
+        "row": {
+          "record_id": "host-inoue1982-4389-02",
+          "insect_id": "species-4389",
+          "plant_name": "タラノキ",
+          "plant_family": "ウコギ科",
+          "observation_type": "文献",
+          "plant_part": "花",
+          "life_stage": "幼虫",
+          "reference": "日本産蛾類大図鑑 第1巻 p. 514",
+          "notes": "幼虫が花を食べるとの記述 / 野外・飼育や個別観察条件は明記されていない"
+        },
+        "key": "8460e2421d66929537e5d54ae87fde4ba374e2166dcdb14413f578dc56a8b229",
+        "expectedRole": "host; food web role host; feeding plant reverse +1, not adult flower visit.",
+        "rawAppendLine": "host-inoue1982-4389-02,species-4389,タラノキ,ウコギ科,文献,花,幼虫,日本産蛾類大図鑑 第1巻 p. 514,幼虫が花を食べるとの記述 / 野外・飼育や個別観察条件は明記されていない\r\n"
+      }
+    ],
+    "beforeRowsSHA": "97628f6bbdb523f438d8471450383a67c2f8d4a3b279b878a6928ebdbbab8f0e",
+    "lastBeforeID": "hostplant-006170",
+    "afterRowsSHA": "bc3a943b18a86c0f19629f9ba655e1e8ae6032681e75f150d15b9724fdf35dba"
+  },
+  "bibliography": {
+    "file": "src/utils/bibliographySupplement.js",
+    "appendObject": {
+      "key": "inoue-et-al-1982-moths-japan-1",
+      "type": "book",
+      "title": "日本産蛾類大図鑑 第1巻",
+      "subtitle": "解説編",
+      "authors": [
+        "井上寛",
+        "杉繁郎",
+        "黒子浩",
+        "森内茂",
+        "川辺湛",
+        "大和田守"
+      ],
+      "year": "1982",
+      "publisher": "講談社",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I12602181",
+      "pageLinks": {
+        "p. 514": "https://dl.ndl.go.jp/pid/12602181/1/261"
+      }
+    },
+    "reason": "Use exact existing book-bibliography registration mechanism. No sourceLinks.js edit needed, no broad prefix/alias, no effect to 第2巻. Omit uncertain volume-specific ISBN; NDL record supplies same ISBN for both volumes. Catalogue fallback for unmapped pages, exact frame only verified page.",
+    "beforeSHA": "1bb2f5ad00273ef33baef6dd7249653b1b363bcfc0da2cb3a9b57174519a9124",
+    "afterSHA": "b94e60b8e85aa6c73e08d520dd65974418e0d8cc20bea4fded4dc2b421e3f7ff",
+    "rawAppend": "  {\n    \"key\": \"inoue-et-al-1982-moths-japan-1\",\n    \"type\": \"book\",\n    \"title\": \"日本産蛾類大図鑑 第1巻\",\n    \"subtitle\": \"解説編\",\n    \"authors\": [\n      \"井上寛\",\n      \"杉繁郎\",\n      \"黒子浩\",\n      \"森内茂\",\n      \"川辺湛\",\n      \"大和田守\"\n    ],\n    \"year\": \"1982\",\n    \"publisher\": \"講談社\",\n    \"url\": \"https://ndlsearch.ndl.go.jp/books/R100000039-I12602181\",\n    \"pageLinks\": {\n      \"p. 514\": \"https://dl.ndl.go.jp/pid/12602181/1/261\"\n    }\n  },\n"
+  },
+  "sourceLinkPredecessor": {
+    "sampleCount": 5564,
+    "actualRefsCount": 4027,
+    "keysSHA": "218fd5ddb3a8ccee5252a0a196758da7d730aa049fdde5f5076f4dea699e42f1",
+    "outputsSHA": "3f29a0f1ae496024ca23bbef0ed0f9305541b985468e9f30c4ab43b52746fd20",
+    "bibliographyCount": 900,
+    "bibliographySHA": "c69d2f4b07092b75b529a8f6cfd8fd70892aa1c40671124d464076eae6b5057c",
+    "method": "All preexisting distinct H/N raw refs + N page refs + compound components + sourceLinks keys + bibliography entry keys and titles; generate sorted set from exact predecessor and seal six-field output arrays."
+  }
+}

@@ -9042,4 +9042,24 @@ export const additionalBibliography = [
     size: "27cm",
     url: "https://ndlsearch.ndl.go.jp/books/R100000002-I000000884826",
   },
+  {
+    "key": "inoue-et-al-1982-moths-japan-1",
+    "type": "book",
+    "title": "日本産蛾類大図鑑 第1巻",
+    "subtitle": "解説編",
+    "authors": [
+      "井上寛",
+      "杉繁郎",
+      "黒子浩",
+      "森内茂",
+      "川辺湛",
+      "大和田守"
+    ],
+    "year": "1982",
+    "publisher": "講談社",
+    "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I12602181",
+    "pageLinks": {
+      "p. 514": "https://dl.ndl.go.jp/pid/12602181/1/261"
+    }
+  },
 ];
