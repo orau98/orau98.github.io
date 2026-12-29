@@ -1,0 +1,246 @@
+{
+  "baseCommit": "34d94225d758dd5aafd397d7ba7fd32d8444a960",
+  "conditionalPredecessorTree": "4a190f0095565ea4a6822b5d344d76a1c6d3db82",
+  "sourceReceipts": [
+    {
+      "source": "日本の冬夜蛾",
+      "fileId": "1l3Ydck6_JIg1d6aPiTCIaJo8pUUOLnEY",
+      "driveFilename": "日本のキリガ_compressed.pdf",
+      "sha256": "6d40289fa09ffa97451d9d2ef8019c153e9f6113b6ed3c06c3cc3542bfddf6a5",
+      "size": 8798847,
+      "frames": 26,
+      "method": "Authorized connected Drive PDF streamed directly into memory, matched SHA, actual images visually read (no disk write). Frame 7 (1-based), left p.66: Lithophane rosinae account separates larval findings on willows, Japanese horse chestnut, maples, and rearing on other broadleaf plants. Broadleaf diet inferred by source. Actual direct feeding not stated for the three found-only plants. Also terminal instars found on trunk of broadleaf plants e.g. horse chestnut, reinforces distinction. Frame 20 left p.92: Panolis japonica names アカマツ・ゴヨウマツ as hosts separately from leaf findings in May–June; explicitly named species, no explicit direct feeding observation or locality of the finding."
+    },
+    {
+      "source": "日本産蛾類標準図鑑2 (authorized split 2-71-143.pdf)",
+      "actualFileId": "1sIa25yeBcDJKVcvsuWnTG4off905bCqJ",
+      "sha256": "5969d1c01b4ad40b458dd0c2ed63daef9a416f932f34ebb403bbcdb1d4fb1862",
+      "bytes": 40414290,
+      "pdfFrames": 73,
+      "method": "Connected Drive original split PDF streamed directly into memory, visual image of split frame49 (global frame119) left printed p.352, L. rosinae: wild obtained from オオバヤナギ and コゴメヤナギ; captive rearing with other broadleaf plants, polyphagy inferred. Existing H004140/141 already 摂食未確認. Split frame57 (global127), left printed p.368, Panolis japonica: アカマツ, チョウセンゴヨウ, various pines named as host; ゴヨウマツ not individually named by this source. No direct feeding explicit. This is actual split PDF not whole-volume SHA; no claim whole file reread."
+    }
+  ],
+  "sourceReceipt": "/agent_notes/atlas_41ba443_winter5_independent_actual_pdf_QA_1229.json",
+  "roles": {
+    "species6028": "host count 7→4, collection/nonfeeding 2→5, all 9 rows retained; no direct feeding on the 3 found-only plants claimed.",
+    "species6113": "host count remains 4, adult flower visit 6 unaffected, observation type 2 host rows changes wild to literature; 10 total rows."
+  },
+  "beforeSHA": "74a4a17af71ba09d8e13b02ad31001831345f335fb147a108d2a744973f946a9",
+  "afterSHA": "360741731f65b2d4682784f049dddde7a45170b6a7f2d68653a6662a4f5703ba",
+  "beforeRowsSHA": "06e424f2c54441efa595eea1e088f62b947fdcb8ec22380f9ffc4286d63d5c69",
+  "afterRowsSHA": "3b40ca9387fcc3395d24c6bbe0092fd118fbb2bf276aaee5fee0bd806869b564",
+  "rowCount": 22305,
+  "crlf": 22306,
+  "changes": [
+    {
+      "oldKey": [
+        "hostplants",
+        "record-007794",
+        "b800ff8d167751af690b7e14e48e777d95c0831a1efbca92ca545aaa96c826a8"
+      ],
+      "oldRow": {
+        "record_id": "record-007794",
+        "insect_id": "species-6028",
+        "plant_name": "ヤナギ類",
+        "plant_family": "ヤナギ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "幼虫を発見"
+      },
+      "newKey": [
+        "hostplants",
+        "record-007794",
+        "217c03422bf16ca1e0f4ac2458ee6f711e480a3c2d3b662acc8f659e106282d5"
+      ],
+      "newRow": {
+        "record_id": "record-007794",
+        "insect_id": "species-6028",
+        "plant_name": "ヤナギ類",
+        "plant_family": "ヤナギ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "幼虫を発見 / 当該植物での直接摂食は明記されない。別に飼育可能な広葉樹が挙げられ、広葉樹食は推定されている（日本の冬夜蛾 p.66）"
+      },
+      "oldStrict": false,
+      "physicalHashes": [
+        "2a54e7afe5ba837ea16c9bf457feea28ab805d234fb7ae95c9e038398525301d",
+        "258330ca4091555d0236c3f6ce31f82827e0d46cc96a462d9dcf299efcf9b247"
+      ],
+      "index": 11888,
+      "rawBeforeLine": "record-007794,species-6028,ヤナギ類,ヤナギ科,野外（国内）,,幼虫,日本の冬夜蛾,幼虫を発見\r\n",
+      "rawAfterLine": "record-007794,species-6028,ヤナギ類,ヤナギ科,摂食未確認,,幼虫,日本の冬夜蛾,幼虫を発見 / 当該植物での直接摂食は明記されない。別に飼育可能な広葉樹が挙げられ、広葉樹食は推定されている（日本の冬夜蛾 p.66）\r\n"
+    },
+    {
+      "oldKey": [
+        "hostplants",
+        "record-007795",
+        "96fd5b36a8a957db1995c4f76bb5b05cda18c8aa9378af27752a4d29b2b3daff"
+      ],
+      "oldRow": {
+        "record_id": "record-007795",
+        "insect_id": "species-6028",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "幼虫を発見"
+      },
+      "newKey": [
+        "hostplants",
+        "record-007795",
+        "ed32f1e769cce2b812d3ef6d32ab52cb070d568d254708ae32c75e36713112fc"
+      ],
+      "newRow": {
+        "record_id": "record-007795",
+        "insect_id": "species-6028",
+        "plant_name": "トチノキ",
+        "plant_family": "ムクロジ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "幼虫を発見 / 当該植物での直接摂食は明記されない。別に飼育可能な広葉樹が挙げられ、広葉樹食は推定されている（日本の冬夜蛾 p.66）"
+      },
+      "oldStrict": false,
+      "physicalHashes": [
+        "f11a1339ca184d09628fe1e0527fb37742714d6fa4b91fc925f7194279cfc0e2",
+        "006db4ae46d3945ce2d8e0261f7fbecf9064496d90998e12fe67a2ac82923057"
+      ],
+      "index": 11889,
+      "rawBeforeLine": "record-007795,species-6028,トチノキ,ムクロジ科,野外（国内）,,幼虫,日本の冬夜蛾,幼虫を発見\r\n",
+      "rawAfterLine": "record-007795,species-6028,トチノキ,ムクロジ科,摂食未確認,,幼虫,日本の冬夜蛾,幼虫を発見 / 当該植物での直接摂食は明記されない。別に飼育可能な広葉樹が挙げられ、広葉樹食は推定されている（日本の冬夜蛾 p.66）\r\n"
+    },
+    {
+      "oldKey": [
+        "hostplants",
+        "record-007796",
+        "3dac5d32dc8dd0ff3344dc0ed29ee2d1525c4828963abedacf9c2e3fc8520ffc"
+      ],
+      "oldRow": {
+        "record_id": "record-007796",
+        "insect_id": "species-6028",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "幼虫を発見"
+      },
+      "newKey": [
+        "hostplants",
+        "record-007796",
+        "9988fbd53fc8bbbef3042e4a4ccbb1ce39c0d29e8d60fd4c793fcd1a496dfc9c"
+      ],
+      "newRow": {
+        "record_id": "record-007796",
+        "insect_id": "species-6028",
+        "plant_name": "カエデ類",
+        "plant_family": "ムクロジ科",
+        "observation_type": "摂食未確認",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "幼虫を発見 / 当該植物での直接摂食は明記されない。別に飼育可能な広葉樹が挙げられ、広葉樹食は推定されている（日本の冬夜蛾 p.66）"
+      },
+      "oldStrict": false,
+      "physicalHashes": [
+        "f13e0e3f7871d0e5f37ea705dc30d554d6316a93407526aba89fb30aaea50c83",
+        "727bc85a3f4f3feef47fc6a358520245ae722e199cf0a4ea102e892e6f2272a4"
+      ],
+      "index": 11890,
+      "rawBeforeLine": "record-007796,species-6028,カエデ類,ムクロジ科,野外（国内）,,幼虫,日本の冬夜蛾,幼虫を発見\r\n",
+      "rawAfterLine": "record-007796,species-6028,カエデ類,ムクロジ科,摂食未確認,,幼虫,日本の冬夜蛾,幼虫を発見 / 当該植物での直接摂食は明記されない。別に飼育可能な広葉樹が挙げられ、広葉樹食は推定されている（日本の冬夜蛾 p.66）\r\n"
+    },
+    {
+      "oldKey": [
+        "hostplants",
+        "record-007923",
+        "ee1d0a4f665a66689172702630522999222985af926e090a65919c18685ae1a1"
+      ],
+      "oldRow": {
+        "record_id": "record-007923",
+        "insect_id": "species-6113",
+        "plant_name": "ゴヨウマツ",
+        "plant_family": "マツ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "5〜6月頃に葉の上で幼虫が見つかる"
+      },
+      "newKey": [
+        "hostplants",
+        "record-007923",
+        "ba7b526c526e4195f83ffdef626862d1af5aed0088b47514d5072e4d908fff72"
+      ],
+      "newRow": {
+        "record_id": "record-007923",
+        "insect_id": "species-6113",
+        "plant_name": "ゴヨウマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本の冬夜蛾",
+        "notes": "寄主植物として記載。5〜6月頃に葉の上で幼虫が見つかるが、野外での直接摂食は明記されない（日本の冬夜蛾 p.92）"
+      },
+      "oldStrict": false,
+      "physicalHashes": [
+        "2ee1057804a0dd1774eaf33937723a5fa1eee0ac57ba728305b8fe73dd9f1f90",
+        "dcdff7eb6cefbbdea4c5b2becfe464f16596722d9271d8f30de28a516c8ef7a4"
+      ],
+      "index": 11915,
+      "rawBeforeLine": "record-007923,species-6113,ゴヨウマツ,マツ科,野外（国内）,,幼虫,日本の冬夜蛾,5〜6月頃に葉の上で幼虫が見つかる\r\n",
+      "rawAfterLine": "record-007923,species-6113,ゴヨウマツ,マツ科,文献,,幼虫,日本の冬夜蛾,寄主植物として記載。5〜6月頃に葉の上で幼虫が見つかるが、野外での直接摂食は明記されない（日本の冬夜蛾 p.92）\r\n"
+    },
+    {
+      "oldKey": [
+        "hostplants",
+        "hostplant-004288",
+        "3402e3d5a459df6245a11ded07c8f86dd50d2110d7e39ed596458ab61a4b7c85"
+      ],
+      "oldRow": {
+        "record_id": "hostplant-004288",
+        "insect_id": "species-6113",
+        "plant_name": "アカマツ",
+        "plant_family": "マツ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+        "notes": "5〜6月頃に葉の上で幼虫が見つかる"
+      },
+      "newKey": [
+        "hostplants",
+        "hostplant-004288",
+        "a4c5b5e92df3e0c045c638975332837dc48acd5c2b2f85312c96bd8620ea81b6"
+      ],
+      "newRow": {
+        "record_id": "hostplant-004288",
+        "insect_id": "species-6113",
+        "plant_name": "アカマツ",
+        "plant_family": "マツ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑2; 日本の冬夜蛾",
+        "notes": "寄主植物として記載。5〜6月頃に葉の上で幼虫が見つかるが、野外での直接摂食は明記されない（日本の冬夜蛾 p.92） / 日本産蛾類標準図鑑2 p.368にも寄主植物として記載"
+      },
+      "oldStrict": false,
+      "physicalHashes": [
+        "60f675f865f7b7aa711681720c32d57849b57f0e1bb26c2e545689b56f354991",
+        "68227d0454d39d895cb0208cf32972968559c20a758d63541e5e6dc69534afcb"
+      ],
+      "index": 4039,
+      "rawBeforeLine": "hostplant-004288,species-6113,アカマツ,マツ科,野外（国内）,,幼虫,日本産蛾類標準図鑑2; 日本の冬夜蛾,5〜6月頃に葉の上で幼虫が見つかる\r\n",
+      "rawAfterLine": "hostplant-004288,species-6113,アカマツ,マツ科,文献,,幼虫,日本産蛾類標準図鑑2; 日本の冬夜蛾,寄主植物として記載。5〜6月頃に葉の上で幼虫が見つかるが、野外での直接摂食は明記されない（日本の冬夜蛾 p.92） / 日本産蛾類標準図鑑2 p.368にも寄主植物として記載\r\n"
+    }
+  ]
+}

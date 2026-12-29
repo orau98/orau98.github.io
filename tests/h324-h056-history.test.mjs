@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import Papa from 'papaparse';
 import {createHash} from 'node:crypto';
-import {readH324H056,projectH324H056Raw,projectH324H056Rows,verifyH324H056State,verifyH006170State,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
+import {projectWinter5Raw,readH324H056,projectH324H056Raw,projectH324H056Rows,verifyH324H056State,verifyH006170State,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getFoodWebPlantRole} from '../src/utils/foodWebRelations.js';
 import {getInsectSeasonMonths,getInsectSeasonText} from '../src/utils/insectDetailNotes.js';
 import {buildInsectPath} from '../src/utils/insectSlug.js';
-const read=f=>fs.readFileSync(new URL('../'+f,import.meta.url));
+const read=f=>projectWinter5Raw(f,fs.readFileSync(new URL('../'+f,import.meta.url)));
 const strict={strict:true},fixture=readH324H056(),sha=x=>createHash('sha256').update(x).digest('hex');
 const parse=b=>{const p=Papa.parse(b.toString(),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 test('H324 and H056 are exact two-row conditional successors preserving H006170 and prior source states',()=>{

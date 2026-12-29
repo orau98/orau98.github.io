@@ -227,8 +227,64 @@ export function readH324H056(directory = root) {
 let cachedH324H056;
 const getH324H056 = () => (cachedH324H056 ??= readH324H056());
 const h324h056Table = file => /^(?:normalized_data|public)\/(insects|hostplants)\.csv$/.exec(file)?.[1];
+// Project the most recent exact role corrections before any older history.
+const winter5File='data/source_audits/winter5-role-corrections-2026-12-30.json';
+const winter5Seal='0cf8485328a11162852c106f324a25a5fa0fbeb3a8c308eaec221ab7c5fbd05b';
+export function readWinter5(directory=root) {
+  const raw=fs.readFileSync(path.join(directory,winter5File));
+  assert.equal(sha(raw),winter5Seal,'Winter5 sealed source fixture');
+  const f=JSON.parse(raw);
+  assert.equal(f.conditionalPredecessorTree,'4a190f0095565ea4a6822b5d344d76a1c6d3db82');
+  assert.equal(f.beforeSHA,getH324H056().tables.hostplants.rawAfterSHA);
+  assert.equal(f.beforeRowsSHA,getH324H056().tables.hostplants.rowsAfterSHA);
+  assert.equal(f.rowCount,22305);assert.equal(f.crlf,22306);
+  assert.deepEqual(f.changes.map(c=>c.oldRow.record_id),['record-007794','record-007795','record-007796','record-007923','hostplant-004288']);
+  for(const [i,c] of f.changes.entries()){
+    assert.deepEqual(Object.keys(c.oldRow).filter(k=>c.oldRow[k]!==c.newRow[k]),['observation_type','notes']);
+    assert.equal(c.oldRow.observation_type,'野外（国内）');assert.equal(c.newRow.observation_type,i<3?'摂食未確認':'文献');
+    assert.equal(c.oldRow.insect_id,i<3?'species-6028':'species-6113');
+    assert.equal(sha(c.rawBeforeLine),c.physicalHashes[0]);assert.equal(sha(c.rawAfterLine),c.physicalHashes[1]);
+    assert.equal(line(c.oldRow),c.rawBeforeLine);assert.equal(line(c.newRow),c.rawAfterLine);
+    assert.equal(sha(JSON.stringify(h630Canon(c.oldRow))),c.oldKey[2]);
+    assert.equal(sha(JSON.stringify(h630Canon(c.newRow))),c.newKey[2]);
+  }
+  return f;
+}
+let cachedWinter5;
+const getWinter5=()=> (cachedWinter5??=readWinter5());
+export function projectWinter5Raw(file,input,{strict=false}={}) {
+  if(tableName(file)!=='hostplants')return input;
+  const f=getWinter5(),hash=sha(input);
+  if(hash===f.beforeSHA)return input;
+  if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact Winter5 successor bytes');return input;}
+  const lines=textRows(input.toString('utf8'));
+  assert.equal(lines.length,f.rowCount+1);assert.equal((input.toString('utf8').match(/\r\n/g)||[]).length,f.crlf);
+  for(const c of f.changes){assert.equal(lines[c.index],c.rawAfterLine);lines[c.index]=c.rawBeforeLine;}
+  const prior=lines.join('');assert.equal(sha(prior),f.beforeSHA);
+  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
+}
+export function projectWinter5Rows(input,table,{strict=false}={}) {
+  if(table!=='hostplants')return input;
+  const f=getWinter5();
+  if(!strict&&(input.length!==f.rowCount||!f.changes.every(c=>isDeepStrictEqual(input[c.index-1],c.newRow))))return input;
+  const hash=digestRows(input);
+  if(input.length===f.rowCount&&hash===f.beforeRowsSHA)return input;
+  if(input.length!==f.rowCount||hash!==f.afterRowsSHA){if(strict)throw Error('Unexpected exact Winter5 successor rows');return input;}
+  const prior=[...input];for(const c of f.changes){assert.deepEqual(prior[c.index-1],c.newRow);prior[c.index-1]=c.oldRow;}
+  assert.equal(digestRows(prior),f.beforeRowsSHA);return prior;
+}
+export function verifyWinter5State(read,{requireAfter=true}={}) {
+  const f=getWinter5(),raw=read('normalized_data/hostplants.csv'),mirror=read('public/hostplants.csv');
+  assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'Winter5 mirror mismatch');
+  const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
+  assert.ok(state,'Unexpected exact Winter5 state');if(requireAfter)assert.equal(state,'after');
+  verifyH324H056State(file=>projectWinter5Raw(file,read(file),{strict:true}));
+  return state;
+}
+
 export function projectH324H056Raw(file,input,{strict=false}={}) {
   const table=h324h056Table(file);if (!table) return input;
+  input=projectWinter5Raw(file,input);
   const f=getH324H056().tables[table], hash=sha(input);
   if(hash===f.rawBeforeSHA)return input;
   if(hash!==f.rawAfterSHA){if(strict)throw Error('Unexpected exact H324/H056 successor bytes: '+file);return input;}
@@ -242,6 +298,7 @@ export function projectH324H056Raw(file,input,{strict=false}={}) {
 }
 export function projectH324H056Rows(input,table,{strict=false}={}) {
   if(table!=='insects'&&table!=='hostplants')return input;
+  input=projectWinter5Rows(input,table);
   const f=getH324H056().tables[table];
   if(!strict&&(input.length!==f.rowCount||!isDeepStrictEqual(input[f.rowIndex0],f.afterRow)))return input;
   const hash=digestRows(input);
@@ -256,7 +313,7 @@ export function verifyH324H056State(read,{requireAfter=true}={}) {
   for (const [t,f] of Object.entries(getH324H056().tables)) {
     const file='normalized_data/'+t+'.csv', raw=read(file), mirror=read('public/'+t+'.csv');
     assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'H324/H056 mirror mismatch: '+t);
-    const hash=sha(raw), current=hash===f.rawAfterSHA?'after':hash===f.rawBeforeSHA?'before':null;
+    const hash=sha(projectWinter5Raw(file,raw)), current=hash===f.rawAfterSHA?'after':hash===f.rawBeforeSHA?'before':null;
     assert.ok(current,'Unexpected exact H324/H056 state: '+t);
     if(state)assert.equal(current,state,'Mixed H324/H056 state');state=current;
   }
@@ -544,6 +601,8 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
   const wording = getWording(), restoration = getH006170();
+  const latestWinter = getWinter5();
+  if(['normalized_data','public'].some(dir=>sha(read(dir+'/hostplants.csv'))===latestWinter.afterSHA)) verifyWinter5State(read);
   const currentCorrection = getH324H056().tables;
   if (Object.entries(currentCorrection).some(([t,f]) => ['normalized_data','public'].some(dir=>sha(read(dir+'/'+t+'.csv'))===f.rawAfterSHA))) verifyH324H056State(read);
   const latestHost = ['normalized_data/hostplants.csv', 'public/hostplants.csv'].some(
