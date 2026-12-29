@@ -6,7 +6,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
 import {
-  readH006170Restoration, projectH006170Raw, projectH006170Rows, verifyH006170State,
+  projectH324H056Raw, readH006170Restoration, projectH006170Raw, projectH006170Rows, verifyH006170State,
   projectShirozuWordingRaw, projectShirozuWordingRows, readShirozuWording,
   readButterflyLarvaeAudit, readH630Part, currentH630Part, beforeButterflyLarvaeRaw,
   beforeButterflyLarvaeRows, checkButterflyLarvae,
@@ -23,7 +23,7 @@ import {classifyPlantInsects, collectPlantRelationMembers} from '../src/utils/pl
 import {buildInsectPath} from '../src/utils/insectSlug.js';
 
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
-const read = file => fs.readFileSync(new URL('../' + file, import.meta.url));
+const read = file => projectH324H056Raw(file,fs.readFileSync(new URL('../' + file, import.meta.url)));
 const parse = bytes => {
   const result = Papa.parse(bytes.toString(), {header:true, skipEmptyLines:true});
   assert.deepEqual(result.errors, []);

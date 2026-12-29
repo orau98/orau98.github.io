@@ -1,4 +1,4 @@
-import { beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows } from './shirozuHara.mjs';
+import { beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows, projectH324H056Raw, projectH324H056Rows } from './shirozuHara.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -18,7 +18,7 @@ export function readThreeSourceRole(root=ROOT){
 }
 // Historical view only. Unknown input remains unchanged for existing predecessor guards.
 export function projectThreeSourceRoleRaw(file,input,{root=ROOT,strict=false}={}){
- input = beforeButterflyLarvaeRaw(file, input);
+ input = beforeButterflyLarvaeRaw(file, projectH324H056Raw(file,input));
  if(file!=='normalized_data/hostplants.csv'&&file!=='public/hostplants.csv')return input;
  const f=readThreeSourceRole(root),h=sha(input);
  if(h===f.beforeSHA)return input;
@@ -30,7 +30,7 @@ export function projectThreeSourceRoleRaw(file,input,{root=ROOT,strict=false}={}
  return Buffer.isBuffer(input)?Buffer.from(out):out;
 }
 export function projectThreeSourceRoleRows(input,table,{root=ROOT,strict=false}={}){
- input = beforeButterflyLarvaeRows(input, table);
+ input = beforeButterflyLarvaeRows(projectH324H056Rows(input,table), table);
  if(table!=='hostplants')return input;
  const f=readThreeSourceRole(root);
  // Older snapshots are passed unchanged to the earlier sealed guards. Only the
