@@ -1,0 +1,145 @@
+{
+  "base": "34d94225d758dd5aafd397d7ba7fd32d8444a960",
+  "conditionalPredecessorTree": "45d6e3c6f8648df5f98beaedfbd9a11b3cb4a7a4",
+  "scope": {
+    "H324": "Actual declared 2026 catalogue Luperini heading. Clear unsupported tribe Japanese field; no source-based Japanese label supplied, no subspecies migration or retirement. H324 H/N count 0/0 unchanged.",
+    "H056": "Actual Akiyama 1981 Table3 p29 エゾノミツモトソウ ** footnote is 1980 (one trial), 92 eggs, 54 insects, 58.7%. Year-only note correction; not direct feeding or wild host. Retain sugar-beet aggregate N HOLD."
+  },
+  "sourceReceipts": [
+    "/agent_notes/atlas_1840_H324_root_QA_candidate_1229.json",
+    "/agent_notes/atlas_1229_H324_tribe_readonly_successor_design.json",
+    "/agent_notes/atlas_e4fecb42_H056_ezonomitsumotoso_year_1980_successor_readonly_1229.json",
+    "/agent_notes/atlas_e4fecb42_H056_Akiyama8_second_actual_QA_1229.json"
+  ],
+  "tables": {
+    "insects": {
+      "oldKey": [
+        "insects",
+        "species-H324",
+        "cc7dc9ad2164b8fe606c2498a4b3f8a6814fd6fcc44ea417d67c15cc32e92055"
+      ],
+      "newKey": [
+        "insects",
+        "species-H324",
+        "eabba2c6dd64a26d243835ee6805e8d513668f66ab2b7feee09f8e2f17a03a0b"
+      ],
+      "rawBeforeSHA": "7a073c73ee5ffe1cfcf6060f7c359e0c0b0c172f4c32a1f898fe2c92769a49bd",
+      "rawAfterSHA": "04e65fe31e91ee110115948f7c9a60c2f0210ba0dff076452e313c28aef98740",
+      "rowsBeforeSHA": "b05aecca3474a51cfc2f60c7ce714df6e5186ba866b9955b8e502c612089eaa6",
+      "rowsAfterSHA": "12a905ebf6ff00ef648f8b6c7239c469fdc7ea645518c580af8d5298b29021db",
+      "beforeBlob": "c1bc582ca6f832a318ee0c1b516f0c453a87d2e6",
+      "afterBlob": "a5c1af1648b232a314a5253d7ddc81fd6ab61ed6",
+      "rowCount": 10069,
+      "crlf": 10070,
+      "physicalIndex0": 9022,
+      "rowIndex0": 9021,
+      "beforeRow": {
+        "insect_id": "species-H324",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Alticini",
+        "tribe_jp": "ノミハムシ族",
+        "genus": "Luperus",
+        "subgenus": "",
+        "species": "laricis",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "ムナキホソヒゲナガハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Luperus laricis",
+        "synonyms": "",
+        "changes_since_standard": "日本列島の甲虫全種目録(2026)では「ムナキホソヒゲナガハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。",
+        "notes": ""
+      },
+      "afterRow": {
+        "insect_id": "species-H324",
+        "family": "Chrysomelidae",
+        "family_jp": "ハムシ科",
+        "subfamily": "Galerucinae",
+        "subfamily_jp": "ヒゲナガハムシ亜科",
+        "tribe": "Luperini",
+        "tribe_jp": "",
+        "genus": "Luperus",
+        "subgenus": "",
+        "species": "laricis",
+        "subspecies": "",
+        "author": "",
+        "year": "",
+        "japanese_name": "ムナキホソヒゲナガハムシ",
+        "old_japanese_name": "",
+        "alternative_name": "",
+        "other_names": "",
+        "scientific_name": "Luperus laricis",
+        "synonyms": "",
+        "changes_since_standard": "日本列島の甲虫全種目録(2026)では「ムナキホソヒゲナガハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。",
+        "notes": ""
+      },
+      "lineBefore": "species-H324,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Alticini,ノミハムシ族,Luperus,,laricis,,,,ムナキホソヒゲナガハムシ,,,,Luperus laricis,,日本列島の甲虫全種目録(2026)では「ムナキホソヒゲナガハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。,\r\n",
+      "lineAfter": "species-H324,Chrysomelidae,ハムシ科,Galerucinae,ヒゲナガハムシ亜科,Luperini,,Luperus,,laricis,,,,ムナキホソヒゲナガハムシ,,,,Luperus laricis,,日本列島の甲虫全種目録(2026)では「ムナキホソヒゲナガハムシ 基亜種」に細分。食草・生態情報の再配分は未実施。,\r\n",
+      "lineBeforeSHA": "da69626800a538c41517866e45c11d3bf10b5528466463a6d3e0036e4b474055",
+      "lineAfterSHA": "819b7831b76d57ddb26bdfd206ca723ebc4323de7f22eeaf86510a8e2c8e9746",
+      "exactFullInverse": true,
+      "onlyChangedFields": [
+        "tribe",
+        "tribe_jp"
+      ]
+    },
+    "hostplants": {
+      "oldKey": [
+        "hostplants",
+        "host-akiyama1981-H056-ezonomitsumotoso",
+        "e49e4ea2d11e2131eaedc772553be5435b059444e0cb14a10e69754cc30f4507"
+      ],
+      "newKey": [
+        "hostplants",
+        "host-akiyama1981-H056-ezonomitsumotoso",
+        "07d918057b7df062a932a9930dcb020a8100938907549f66f7a073b3c69d6c69"
+      ],
+      "rawBeforeSHA": "9bb56527841248f532c4d968a9d871e0548ae136cbdd2d97982490c9b8dbce7f",
+      "rawAfterSHA": "74a4a17af71ba09d8e13b02ad31001831345f335fb147a108d2a744973f946a9",
+      "rowsBeforeSHA": "d5650573ae80e4fe9eb1abbc0e62f9fae9a709c64e54a746c42dadef98dcd734",
+      "rowsAfterSHA": "06e424f2c54441efa595eea1e088f62b947fdcb8ec22380f9ffc4286d63d5c69",
+      "beforeBlob": "c3203fecbd91d64c6af767275a60ca0fa2defcce",
+      "afterBlob": "bf9795f7b22600e720ce53082e37ee321f17e593",
+      "rowCount": 22305,
+      "crlf": 22306,
+      "physicalIndex0": 21605,
+      "rowIndex0": 21604,
+      "beforeRow": {
+        "record_id": "host-akiyama1981-H056-ezonomitsumotoso",
+        "insect_id": "species-H056",
+        "plant_name": "エゾノミツモトソウ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "akiyama-1981-beet-flea-beetle p. 29",
+        "notes": "卵接種試験（1979年、1回）：接種92卵に対し、発育虫54頭を回収（58.7%） / 飼育条件下の発育記録であり、植物部位への直接摂食や野外での利用を確認した記述ではない"
+      },
+      "afterRow": {
+        "record_id": "host-akiyama1981-H056-ezonomitsumotoso",
+        "insect_id": "species-H056",
+        "plant_name": "エゾノミツモトソウ",
+        "plant_family": "バラ科",
+        "observation_type": "飼育",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "akiyama-1981-beet-flea-beetle p. 29",
+        "notes": "卵接種試験（1980年、1回）：接種92卵に対し、発育虫54頭を回収（58.7%） / 飼育条件下の発育記録であり、植物部位への直接摂食や野外での利用を確認した記述ではない"
+      },
+      "lineBefore": "host-akiyama1981-H056-ezonomitsumotoso,species-H056,エゾノミツモトソウ,バラ科,飼育,,幼虫,akiyama-1981-beet-flea-beetle p. 29,卵接種試験（1979年、1回）：接種92卵に対し、発育虫54頭を回収（58.7%） / 飼育条件下の発育記録であり、植物部位への直接摂食や野外での利用を確認した記述ではない\r\n",
+      "lineAfter": "host-akiyama1981-H056-ezonomitsumotoso,species-H056,エゾノミツモトソウ,バラ科,飼育,,幼虫,akiyama-1981-beet-flea-beetle p. 29,卵接種試験（1980年、1回）：接種92卵に対し、発育虫54頭を回収（58.7%） / 飼育条件下の発育記録であり、植物部位への直接摂食や野外での利用を確認した記述ではない\r\n",
+      "lineBeforeSHA": "1430e07a6bd00ffd46aef7903884e9e64d198ab002709f80fc733d43796cef1c",
+      "lineAfterSHA": "0ad6a6dfdddee3d74a347c52054825cbfc1f420ec430d1f4daa07d364defb20f",
+      "exactFullInverse": true,
+      "onlyChangedFields": [
+        "notes"
+      ]
+    }
+  }
+}

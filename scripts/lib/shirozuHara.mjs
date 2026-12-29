@@ -199,8 +199,75 @@ export function readH006170Restoration(directory = root) {
 }
 let cachedH006170;
 const getH006170 = () => (cachedH006170 ??= readH006170Restoration());
+// Exact H324/H056 successor: the immutable prior source guards see only the
+// verified predecessor. A new state gate checks both table mirrors together.
+const h324h056File = 'data/source_audits/h324-h056-correction-2026-12-30.json';
+const h324h056Seal = '11164daf999195716c5a9bae892a9b6a29993d8ac41d5174067c24d35e4bbb92';
+export function readH324H056(directory = root) {
+  const raw = fs.readFileSync(path.join(directory, h324h056File));
+  assert.equal(sha(raw), h324h056Seal, 'H324/H056 sealed source fixture');
+  const fixture = JSON.parse(raw);
+  assert.equal(fixture.conditionalPredecessorTree, '45d6e3c6f8648df5f98beaedfbd9a11b3cb4a7a4');
+  const {insects:i,hostplants:h} = fixture.tables;
+  assert.equal(i.beforeRow.insect_id,'species-H324');
+  assert.deepEqual(i.afterRow,{...i.beforeRow,tribe:'Luperini',tribe_jp:''});
+  assert.equal(h.beforeRow.record_id,'host-akiyama1981-H056-ezonomitsumotoso');
+  assert.deepEqual(h.afterRow,{...h.beforeRow,notes:h.beforeRow.notes.replace('1979年','1980年')});
+  assert.equal(h.rawBeforeSHA,getH006170().afterSHA);
+  assert.equal(h.rowsBeforeSHA,getH006170().afterRowsSHA);
+  for (const c of [i,h]) {
+    assert.equal(c.physicalIndex0,c.rowIndex0+1);
+    assert.equal(c.crlf,c.rowCount+1);
+    assert.equal(sha(c.lineBefore),c.lineBeforeSHA);assert.equal(sha(c.lineAfter),c.lineAfterSHA);
+    assert.equal(sha(JSON.stringify(h630Canon(c.beforeRow))),c.oldKey[2]);
+    assert.equal(sha(JSON.stringify(h630Canon(c.afterRow))),c.newKey[2]);
+  }
+  return fixture;
+}
+let cachedH324H056;
+const getH324H056 = () => (cachedH324H056 ??= readH324H056());
+const h324h056Table = file => /^(?:normalized_data|public)\/(insects|hostplants)\.csv$/.exec(file)?.[1];
+export function projectH324H056Raw(file,input,{strict=false}={}) {
+  const table=h324h056Table(file);if (!table) return input;
+  const f=getH324H056().tables[table], hash=sha(input);
+  if(hash===f.rawBeforeSHA)return input;
+  if(hash!==f.rawAfterSHA){if(strict)throw Error('Unexpected exact H324/H056 successor bytes: '+file);return input;}
+  const lines=textRows(input.toString('utf8'));
+  assert.equal(lines.length,f.rowCount+1);assert.equal(lines[f.physicalIndex0],f.lineAfter);
+  assert.equal((input.toString('utf8').match(/\r\n/g)||[]).length,f.crlf);
+  lines[f.physicalIndex0]=f.lineBefore;
+  const prior=lines.join('');
+  assert.equal(sha(prior),f.rawBeforeSHA);
+  return Buffer.isBuffer(input)?Buffer.from(prior):prior;
+}
+export function projectH324H056Rows(input,table,{strict=false}={}) {
+  if(table!=='insects'&&table!=='hostplants')return input;
+  const f=getH324H056().tables[table];
+  if(!strict&&(input.length!==f.rowCount||!isDeepStrictEqual(input[f.rowIndex0],f.afterRow)))return input;
+  const hash=digestRows(input);
+  if(input.length===f.rowCount&&hash===f.rowsBeforeSHA)return input;
+  if(input.length!==f.rowCount||hash!==f.rowsAfterSHA){if(strict)throw Error('Unexpected exact H324/H056 successor rows: '+table);return input;}
+  const prior=[...input];assert.deepEqual(prior[f.rowIndex0],f.afterRow);prior[f.rowIndex0]=f.beforeRow;
+  assert.equal(digestRows(prior),f.rowsBeforeSHA);
+  return prior;
+}
+export function verifyH324H056State(read,{requireAfter=true}={}) {
+  let state;
+  for (const [t,f] of Object.entries(getH324H056().tables)) {
+    const file='normalized_data/'+t+'.csv', raw=read(file), mirror=read('public/'+t+'.csv');
+    assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'H324/H056 mirror mismatch: '+t);
+    const hash=sha(raw), current=hash===f.rawAfterSHA?'after':hash===f.rawBeforeSHA?'before':null;
+    assert.ok(current,'Unexpected exact H324/H056 state: '+t);
+    if(state)assert.equal(current,state,'Mixed H324/H056 state');state=current;
+  }
+  if(requireAfter)assert.equal(state,'after');
+  verifyH006170State(file=>projectH324H056Raw(file,read(file),{strict:true}));
+  return state;
+}
+
 export function projectH006170Raw(file, input, { strict = false } = {}) {
   if (tableName(file) !== 'hostplants') return input;
+  input = projectH324H056Raw(file,input);
   const f = getH006170(), hash = sha(input);
   if (hash === f.beforeSHA) return input;
   if (hash !== f.afterSHA) {
@@ -218,6 +285,7 @@ export function projectH006170Raw(file, input, { strict = false } = {}) {
 }
 export function projectH006170Rows(input, table, { strict = false } = {}) {
   if (table !== 'hostplants') return input;
+  input = projectH324H056Rows(input,table);
   const f = getH006170();
   if (!strict && (input.length !== f.afterRows || !isDeepStrictEqual(input.at(-1), f.row))) return input;
   const hash = digestRows(input);
@@ -238,7 +306,7 @@ export function verifyH006170State(read, { requireAfter = true } = {}) {
   const f = getH006170();
   const raw = read('normalized_data/hostplants.csv'), mirror = read('public/hostplants.csv');
   assert.ok(Buffer.isBuffer(raw) && Buffer.isBuffer(mirror) && raw.equals(mirror), 'H006170 mirror mismatch');
-  const h = sha(raw), state = h === f.afterSHA ? 'after' : h === f.beforeSHA ? 'before' : null;
+  const h = sha(projectH324H056Raw('normalized_data/hostplants.csv',raw)), state = h === f.afterSHA ? 'after' : h === f.beforeSHA ? 'before' : null;
   assert.ok(state, 'Unexpected H006170 exact state');
   if (requireAfter) assert.equal(state, 'after');
   verifyShirozuWordingState(file => projectH006170Raw(file, read(file), { strict: true }));
@@ -476,6 +544,8 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
   const wording = getWording(), restoration = getH006170();
+  const currentCorrection = getH324H056().tables;
+  if (Object.entries(currentCorrection).some(([t,f]) => ['normalized_data','public'].some(dir=>sha(read(dir+'/'+t+'.csv'))===f.rawAfterSHA))) verifyH324H056State(read);
   const latestHost = ['normalized_data/hostplants.csv', 'public/hostplants.csv'].some(
     file => [restoration.beforeSHA, restoration.afterSHA].includes(sha(read(file))));
   if (latestHost || ['normalized_data/general_notes.csv', 'public/general_notes.csv'].some(
