@@ -291,7 +291,20 @@ export const ensurePlantProfileRouteShells = (pageMarkup) => {
         // Tateishi, Wakita & Kajita (2008), pp. 199–201, give both Japanese
         // names for Entada phaseoloides. Keep モダマ (E. tonkinensis) distinct.
         // https://www.jstage.jst.go.jp/article/apg/59/3/59_KJ00005124834/_pdf#page=8
-        const sourceAliasPairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ'], ['コウシュンモダマ', 'ヒメモダマ']];
+        const sourceAliasPairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ'], ['コウシュンモダマ', 'ヒメモダマ'],
+          // 環境省 秩父多摩甲斐国立公園 指定植物335 https://www.env.go.jp/content/000164490.pdf#page=3
+          ['アイヅシモツケ', 'アイズシモツケ'],
+          // 国土交通省 太田川 https://www.cgr.mlit.go.jp/ootagawa/Bio/plants/index082.htm
+          ['アシ', 'ヨシ'],
+          // 尾瀬産維管束植物相とその再検討 550 https://eprints.lib.hokudai.ac.jp/repo/huscap/all/85003/12_p175-197_EM_LT80.pdf#page=27
+          ['オオバヤナギ', 'トカチヤナギ'],
+          // 三河の植物観察 https://mikawanoyasou.org/data/nagabatatitubosumire.htm
+          ['ナガバノタチツボスミレ', 'ナガバタチツボスミレ'],
+          // 熊本大学薬学部薬用植物園 https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/004627.php
+          ['ヒョウタンボク', 'キンギンボク'],
+          // https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/007431.php
+          ['ポーポー', 'ポポー'],
+        ];
         // Build the reviewed Fraxinus source alias here, not in the English
         // meta generator: preexisting bare redirect files are otherwise
         // normalized into independently canonical SPA profile shells.
