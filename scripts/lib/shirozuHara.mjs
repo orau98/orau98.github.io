@@ -229,7 +229,7 @@ const getH324H056 = () => (cachedH324H056 ??= readH324H056());
 const h324h056Table = file => /^(?:normalized_data|public)\/(insects|hostplants)\.csv$/.exec(file)?.[1];
 // Project the most recent exact role corrections before any older history.
 const winter5File='data/source_audits/winter5-role-corrections-2026-12-30.json';
-const winter5Seal='0cf8485328a11162852c106f324a25a5fa0fbeb3a8c308eaec221ab7c5fbd05b';
+const winter5Seal='7bde88f03fca9e4aa98de6d8dd21c1b848428ebe411f2946a4328f8409752b21';
 export function readWinter5(directory=root) {
   const raw=fs.readFileSync(path.join(directory,winter5File));
   assert.equal(sha(raw),winter5Seal,'Winter5 sealed source fixture');

@@ -5,6 +5,7 @@ import Papa from 'papaparse';
 import {createHash} from 'node:crypto';
 import {readWinter5,projectWinter5Raw,projectWinter5Rows,verifyWinter5State,verifyH324H056State,verifyH006170State,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
+import {getHostPlantNoteCleanup,getPublicHostPlantNote} from '../src/utils/publicHostPlantNotes.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getFoodWebPlantRole} from '../src/utils/foodWebRelations.js';
 import {getInsectSeasonMonths,getInsectSeasonText,parseInsectDetailSeason} from '../src/utils/insectDetailNotes.js';
@@ -29,7 +30,7 @@ test('five exact role/notes successors invert to H324/H056 and H006170 predecess
   const changes=new Map(f.changes.map(c=>[c.oldRow.record_id,c]));
   assert.deepEqual(afterRows,beforeRows.map(r=>changes.get(r.record_id)?.newRow??r));
   assert.deepEqual(projectWinter5Rows(afterRows,'hostplants',strict),beforeRows);assert.equal(projectWinter5Rows(beforeRows,'hostplants',strict),beforeRows);
-  for(const c of f.changes){assert.deepEqual(beforeRows[c.index-1],c.oldRow);assert.deepEqual(afterRows[c.index-1],c.newRow);}
+  for(const c of f.changes){assert.deepEqual(beforeRows[c.index-1],c.oldRow);assert.deepEqual(afterRows[c.index-1],c.newRow);assert.equal(getHostPlantNoteCleanup(c.newRow.notes).note,c.newRow.notes);assert.equal(getPublicHostPlantNote(c.newRow.notes),c.newRow.notes);}
   assert.equal(afterRows.at(-1).record_id,'hostplant-006170');
   assert.deepEqual(checkButterflyLarvae(),[]);assert.deepEqual(checkButterflyLarvae(true),[]);
   assert.deepEqual(read(ht),current);assert.deepEqual(read(hp),current);
