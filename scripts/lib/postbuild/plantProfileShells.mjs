@@ -288,7 +288,10 @@ export const ensurePlantProfileRouteShells = (pageMarkup) => {
         // Authoritative alias evidence: FFPRI Acer palmatum (タカオカエデ、イロハカエデ),
         // FFPRI Machilus japonica (ホソバタブ), Tokyo Park Causonis/Cayratia japonica
         // spelling confirmation, and Kahaku Celtis boninensis (リュウキュウエノキ).
-        const sourceAliasPairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ']];
+        // Tateishi, Wakita & Kajita (2008), pp. 199–201, give both Japanese
+        // names for Entada phaseoloides. Keep モダマ (E. tonkinensis) distinct.
+        // https://www.jstage.jst.go.jp/article/apg/59/3/59_KJ00005124834/_pdf#page=8
+        const sourceAliasPairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ'], ['コウシュンモダマ', 'ヒメモダマ']];
         // Build the reviewed Fraxinus source alias here, not in the English
         // meta generator: preexisting bare redirect files are otherwise
         // normalized into independently canonical SPA profile shells.

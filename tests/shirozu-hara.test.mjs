@@ -148,7 +148,15 @@ test('既出の18件を重ねず、産卵と摂食未確認を食草・訪花・
     assert.equal(getFoodWebPlantRole(detail, detail.name), role === 'host' ? 'host' : null, id);
     counts[row.observation_type] = (counts[row.observation_type] || 0) + 1;
     const key = [row.insect_id, row.plant_name, row.observation_type].join('|');
-    assert.ok(!pairs.has(key), key);
+    // コナラは旧著の給餌例と、後著の発見・全期飼育の説明を別々に保持。
+    if (pairs.has(key)) {
+      assert.equal(key, 'species-20245|コナラ|飼育');
+      assert.equal(id, 'hostplant-005387');
+      assert.match(row.notes, /発見.*全幼虫期/);
+      const other = records.get('host-shirozu-hara-j090-01');
+      assert.match(other.reference, /第2巻 pp. 92–93/);
+      assert.notEqual(other.reference, row.reference);
+    }
     pairs.add(key);
     if (!entry.before) {
       const meta = getCompactReferenceMeta(row.reference);
@@ -161,10 +169,10 @@ test('既出の18件を重ねず、産卵と摂食未確認を食草・訪花・
       }
     }
   }
-  assert.deepEqual(counts, { 文献: 163, 飼育: 57, '野外（国内）': 3, 産卵植物: 11, 摂食未確認: 15 });
+  assert.deepEqual(counts, { 文献: 169, 飼育: 62, '野外（国内）': 3, 産卵植物: 14, 摂食未確認: 78 });
   assert.equal(plants.additions.filter(x => x.source === 'guide2006').length, 18);
   const withdrawn = plants.corrections.filter(c => c.decision === 'withdraw');
-  assert.equal(withdrawn.length, 14);
+  assert.equal(withdrawn.length, 69);
   for (const change of withdrawn) {
     assert.deepEqual(previous.hostplants[change.index - 1], change.before);
     assert.ok(!records.has(change.before.record_id) && !byID.has(change.before.record_id));
@@ -208,4 +216,49 @@ test('出現期の記述は冊子頁に戻せる。産卵月と飼育月は一�
     const lite = { _detail: false, type: 'butterfly', emergenceTime: getInsectSeasonText(target) };
     assert.deepEqual(getInsectSeasonMonths(lite), expected, target.name);
   }
+});
+
+test('食草の有無は種と植物だけでなく出典別に判定し、他の記録を上書きしない', () => {
+  const edits = plants.corrections.filter(x => x.evidence);
+  assert.equal(edits.length, 126);
+  assert.equal(new Set(edits.map(x => x.item)).size, 41);
+  assert.equal(plants.additions.length, 243);
+  const rows = new Map(live.hostplants.map(r => [r.record_id, r]));
+  for (const e of edits) {
+    const id = e.before.record_id;
+    const after = rows.get(id);
+    assert.deepEqual(after, e.approved_content);
+    assert.deepEqual(e.before, previous.hostplants[e.index - 1]);
+    if (after) assert.ok(after.notes.endsWith('（白水2006 p.' + e.printed_page + '）'));
+  }
+  for (const [item, name, id] of [
+    ['79', 'ウラジロガシ', 'host-ndl-literature-20261125-028'],
+    ['166', 'イブキシモツケ', 'host-journal-hoshimi-20344-01'],
+    ['208', 'ヒカゲスゲ', 'host-shirozu-hara-j208-04'],
+    ['208', 'カサスゲ', 'host-shirozu-hara-j208-03'],
+    ['19', 'チガヤ', 'host-shirozu-hara-j019-05'],
+    ['206', 'カリヤスモドキ', 'host-shirozu-hara-j206-08'],
+    ['206', 'ススキ', 'host-shirozu-hara-j206-11'],
+  ]) {
+    const taxon = current.get(items.get(item).site_taxon.id);
+    const group = taxon.hostPlantsDetailed.filter(h => h.name === name);
+    assert.ok(group.some(h => h.recordId === id && getPlantRecordRole(h) === 'host'));
+    assert.ok(group.some(h => h.observationType === '摂食未確認' && getPlantRecordRole(h) === 'collection'));
+    assert.equal(taxon.hostPlants.filter(v => v.split('（')[0] === name).length, 1);
+  }
+  for (const [key, plant] of [
+    ['194', 'カヤ'], ['16', 'カヤ'], ['214', 'カヤ'], ['194', 'ササガヤ'], ['R2', 'カンショ'],
+    ['162', 'トビカズラ'], ['195', 'カモジグサ'], ['166', 'シバザクラ'], ['R10', 'アカギ'],
+    ['203', 'チマキザサ'], ['204', 'ミヤコザサ'], ['205', 'アズマザサ'],
+  ]) {
+    const taxon = current.get(items.get(key).site_taxon.id);
+    assert.ok(!taxon.hostPlants.some(v => v.split('（')[0] === plant), key + plant);
+  }
+  assert.equal(rows.get('hostplant-005730').plant_part, '花穂');
+  assert.match(rows.get('hostplant-005196').notes, /国外.*サハリン/);
+  assert.equal(rows.get('hostplant-005205').life_stage, '卵');
+  assert.equal(rows.get('hostplant-005366').observation_type, '飼育');
+  const broken = structuredClone(audit);
+  broken.tables.hostplants.corrections.find(x => x.evidence).pdf_page += 1;
+  assert.throws(() => verifyButterflyLarvaeLedger(broken, taxa));
 });

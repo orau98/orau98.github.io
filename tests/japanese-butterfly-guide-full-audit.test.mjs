@@ -316,3 +316,38 @@ test('N8 butterfly source correction cannot roll back while the new notes remain
   assert.deepEqual(dataHashes(dataRoot),before);
  } finally {fs.rmSync(dataRoot,{recursive:true,force:true});}
 });
+
+test('July host additions cannot roll back the five later Hoshimisuji collection records', t => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'butterfly-collection-recheck-'));
+  t.after(() => fs.rmSync(dataRoot, { recursive: true, force: true }));
+  const dir = path.join(dataRoot, 'normalized_data');
+  fs.mkdirSync(dir);
+  for (const { fileName } of Object.values(TABLES)) {
+    fs.copyFileSync(path.join(ROOT, 'normalized_data', fileName), path.join(dir, fileName));
+  }
+  const file = path.join(dir, 'hostplants.csv');
+  const { parsed, rows } = readRows(file);
+  const additions = audit.host_actions.filter(a => !a.before && a.after.insect_id === 'species-20344');
+  assert.equal(additions.length, 11);
+  const names = ['シバザクラ', 'ホザキシモツケ', 'イワシモツケ', 'アイヅシモツケ', 'イブキシモツケ'];
+  const previous = additions.filter(a => names.includes(a.after.plant_name));
+  assert.deepEqual(previous.map(a => a.after.plant_name).sort(), [...names].sort());
+  for (const { after } of additions.filter(a => !names.includes(a.after.plant_name))) {
+    const { __recordIndex, ...current } = rows.find(r => r.record_id === after.record_id);
+    assert.ok(__recordIndex > 0);
+    assert.deepEqual(current, after);
+  }
+  for (const { after } of previous) {
+    const row = rows.find(r => r.record_id === after.record_id);
+    assert.equal(row.observation_type, '摂食未確認');
+    assert.match(row.notes, /白水2006 p\.234/);
+  }
+  // Reinstating even the complete set of five old values must be refused, not silently applied.
+  const old = new Map(previous.map(a => [a.after.record_id, a.after]));
+  writeRows(file, parsed.header, rows.map(r => old.get(r.record_id) ?? r), Boolean(parsed.bom));
+  const changed = dataHashes(dataRoot);
+  const run = runApply(dataRoot);
+  assert.notEqual(run.status, 0);
+  assert.match(run.stderr, /Unexpected butterfly source bytes/);
+  assert.deepEqual(dataHashes(dataRoot), changed);
+});

@@ -6,7 +6,8 @@ const dist = path.resolve('dist');
 const read = (name) => fs.readFileSync(path.join(dist, name), 'utf8');
 const section = (html, name) => html.match(new RegExp(`<section class="${name}">([\\s\\S]*?)<\\/section>`))?.[1] || '';
 const listCount = (html) => [...html.matchAll(/<li[ >]/g)].length;
-const graphiumHostCount = 18;
+// 白水（2006）p. 28 はミカン科の植物で幼虫を発見した記録。摂食の記載はない。
+const graphiumHostCount = 17;
 const ja = read('meta/butterfly/species-20176.html');
 const canonical = ja.match(/<link rel="canonical" href="https:\/\/orau98.github.io([^"?#]+)"/)?.[1];
 assert.ok(canonical, 'Graphium canonical is present');
@@ -14,7 +15,10 @@ const clean = read(`${decodeURIComponent(canonical).replace(/^\//, '')}index.htm
 for (const html of [clean]) {
   assert.equal(listCount(section(html, 'host-plants')), graphiumHostCount, 'Graphium host list');
   assert.equal(listCount(section(html, 'flower-visits')), 8, 'Graphium flower list: 8 entries');
-  assert.doesNotMatch(section(html, 'host-plants'), /ヤブガラシ|ダイコン/);
+  assert.doesNotMatch(section(html, 'host-plants'), /ヤブガラシ|ダイコン|ミカン科/);
+  const unconfirmed = [...html.matchAll(/<section data-plant-relation="collection"[^>]*>([\s\S]*?)<\/section>/g)];
+  assert.ok(unconfirmed.some(match => match[1].includes('ミカン科の植物上で幼虫を発見') &&
+    match[1].includes('摂食未確認') && match[1].includes('白水2006 p.28')), 'Graphium collection evidence');
   assert.match(section(html, 'flower-visits'), /ヤブガラシ/);
   for (const name of ['ホソバタブ', 'シロモジ', 'ポーポー']) {
     assert.ok(section(html, 'host-plants').includes(name), name);

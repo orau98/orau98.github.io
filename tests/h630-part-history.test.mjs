@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
-import {readH630Part,projectH630PartRaw,projectH630PartRows,beforeButterflyLarvaeRaw,beforeButterflyLarvaeRows,readButterflyLarvaeAudit,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
+import {readH630Part,currentH630Part,projectH630PartRaw,projectH630PartRows,beforeButterflyLarvaeRaw,beforeButterflyLarvaeRows,readButterflyLarvaeAudit,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
 import {readThreeSourceRole,projectThreeSourceRoleRaw,projectThreeSourceRoleRows} from '../scripts/lib/threeSourceRoleHistory.mjs';
 import {normalizeHostRecord} from '../src/utils/hostRecord.js';
 import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
@@ -12,12 +12,18 @@ const file='normalized_data/hostplants.csv',publicFile='public/hostplants.csv';
 const read=x=>fs.readFileSync(new URL('../'+x,import.meta.url));
 const parse=b=>{const p=Papa.parse(b.toString(),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 
-test('H630 one-field correction round-trips exact current PR346 bytes and rows and older guards',()=>{
- const f=readH630Part(), v4=readThreeSourceRole(), pr346=readButterflyLarvaeAudit().tables.hostplants, live=read(file),rows=parse(live);
+test('H630 one-field correction round-trips current butterfly bytes and rows and older guards',()=>{
+ const original=readH630Part();
+ assert.equal(original.rowCount,22351);
+ assert.equal(original.index,6328);
+ const f=currentH630Part(), v4=readThreeSourceRole(), butterfly=readButterflyLarvaeAudit().tables.hostplants, live=read(file),rows=parse(live);
  assert.equal(sha(live),f.afterSHA);assert.equal(rows.length,f.rowCount);
+ assert.deepEqual(f.before,original.before);assert.deepEqual(f.after,original.after);
+ assert.equal(rows.findIndex(r=>r.record_id===f.after.record_id)+1,f.index);
+ assert.equal(rows.filter(r=>r.record_id===f.after.record_id).length,1);
  assert.equal((live.toString().match(/\r\n/g)||[]).length,f.crlf);
  assert.deepEqual(read(publicFile),live);
- assert.equal(f.beforeSHA,pr346.after_sha256);assert.equal(f.beforeRowsSHA,pr346.after_rows_sha256);
+ assert.equal(f.beforeSHA,butterfly.after_sha256);assert.equal(f.beforeRowsSHA,butterfly.after_rows_sha256);
  const predecessor=projectH630PartRaw(file,live,{strict:true}),prior=projectH630PartRows(rows,'hostplants',{strict:true});
  assert.equal(sha(predecessor),f.beforeSHA);
  assert.deepEqual(projectH630PartRaw(publicFile,read(publicFile),{strict:true}),predecessor);
@@ -27,7 +33,7 @@ test('H630 one-field correction round-trips exact current PR346 bytes and rows a
  assert.deepEqual(rows[f.index-1],f.after);assert.deepEqual(prior[f.index-1],f.before);
  assert.deepEqual(rows.filter((r,i)=>!Object.keys(r).every(k=>r[k]===prior[i][k])).map(r=>r.record_id),['hostplant-007250']);
  const butterflyPrior=beforeButterflyLarvaeRaw(file,live,{strict:true});
- assert.equal(sha(butterflyPrior),pr346.before_sha256);
+ assert.equal(sha(butterflyPrior),butterfly.before_sha256);
  assert.deepEqual(beforeButterflyLarvaeRows(rows,'hostplants',{strict:true}),parse(butterflyPrior));
  const earlier=projectThreeSourceRoleRaw(file,live,{strict:true});
  assert.equal(sha(earlier),v4.beforeSHA);
@@ -39,7 +45,7 @@ test('H630 one-field correction round-trips exact current PR346 bytes and rows a
 });
 
 test('H630 history rejects altered current successor; older guards fail closed',()=>{
- const f=readH630Part(),live=read(file),rows=parse(live);
+ const f=currentH630Part(),live=read(file),rows=parse(live);
  const wrong=Buffer.from(live.toString().replace(f.rawAfterLine,f.rawAfterLine.replace(',,,,',',,根,,')));
  const unrelated=Buffer.concat([live,Buffer.from('\n')]);
  for(const x of [wrong,unrelated]){
@@ -59,7 +65,7 @@ test('H630 history rejects altered current successor; older guards fail closed',
 });
 
 test('H630 Komayumi retains host role, other two records unchanged',()=>{
- const f=readH630Part(),rows=parse(read(file)),prior=projectH630PartRows(rows,'hostplants',{strict:true});
+ const f=currentH630Part(),rows=parse(read(file)),prior=projectH630PartRows(rows,'hostplants',{strict:true});
  const current=rows.filter(r=>r.insect_id==='species-H630');
  assert.equal(current.length,3);
  assert.deepEqual(current.map(r=>r.plant_name).sort(),['コマユミ','ツルマサキ','マサキ'].sort());

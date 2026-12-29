@@ -10,7 +10,7 @@ const moduleDir = path.dirname(fileURLToPath(import.meta.url));
 // The validation tests bundle this helper into scripts/validate-normalized.mjs.
 const root = path.resolve(moduleDir, path.basename(moduleDir) === 'lib' ? '../..' : '..');
 const auditFile = 'data/source_audits/shirozu-hara-1960-1962.json';
-const expected = 'cc525e65dee44622140821f006fc4177ee35c601aa31fa882ae5c89fcb9a95ed';
+const expected = 'a3ad6cc842ec888e5606614b5fcd51fcd0067a2faec1d2436208b9357071eb7a';
 const sha = value => createHash('sha256').update(value).digest('hex');
 const digestRows = rows => sha(JSON.stringify(rows.map(row =>
   Object.fromEntries(Object.keys(row).sort().map(key => [key, row[key]])))));
@@ -49,9 +49,42 @@ export function readH630Part(directory = root) {
 }
 let cachedH630;
 const getH630 = () => (cachedH630 ??= readH630Part());
+
+// PR #347 was published while the second butterfly audit was under review.
+// Keep its original fixture immutable. Earlier butterfly withdrawals shift the
+// position of the same record; both complete CSV versions are checked below.
+export function currentH630Part() {
+  const original = getH630();
+  const { tables: { hostplants: plan }, concurrent_h630: merged } = getAudit();
+  assert.equal(merged.record_id, original.before.record_id);
+  const shifts = plan.corrections.filter(c => c.decision === 'withdraw' && c.evidence && c.index < original.index);
+  assert.equal(merged.index, original.index - shifts.length);
+  return {
+    ...original, index: merged.index, rowCount: plan.after_count, crlf: plan.after_count + 1,
+    beforeSHA: plan.after_sha256, beforeRowsSHA: plan.after_rows_sha256,
+    afterSHA: merged.after_sha256, afterRowsSHA: merged.after_rows_sha256,
+  };
+}
+
+let activeH630;
+const getActiveH630 = () => (activeH630 ??= currentH630Part());
+
+function withH630Correction(result) {
+  const f = getActiveH630();
+  assert.equal(sha(result), f.beforeSHA);
+  const lines = textRows(result);
+  assert.equal(lines[f.index], f.rawBeforeLine);
+  lines[f.index] = f.rawAfterLine;
+  const current = lines.join('');
+  assert.equal(sha(current), f.afterSHA);
+  return current;
+}
+
 export function projectH630PartRaw(file, input, { strict = false } = {}) {
   if (tableName(file) !== 'hostplants') return input;
-  const f = getH630(), hash = sha(input);
+  const hash = sha(input);
+  const original = getH630();
+  const f = (hash === original.beforeSHA || hash === original.afterSHA) ? original : getActiveH630();
   if (hash === f.beforeSHA) return input;
   if (hash !== f.afterSHA) {
     if (strict) throw Error('Unexpected H630 exact successor bytes');
@@ -68,7 +101,7 @@ export function projectH630PartRaw(file, input, { strict = false } = {}) {
 }
 export function projectH630PartRows(input, table, { strict = false } = {}) {
   if (table !== 'hostplants') return input;
-  const f = getH630();
+  const f = input.length === getH630().rowCount ? getH630() : getActiveH630();
   if (!strict && (input.length !== f.rowCount || !isDeepStrictEqual(input[f.index-1],f.after))) return input;
   const hash = digestRows(input);
   if (input.length === f.rowCount && hash === f.beforeRowsSHA) return input;
@@ -183,6 +216,22 @@ export function verifyButterflyLarvaeLedger(ledger, taxa) {
         assert.equal(change.before.insect_id, taxon.id);
         assert.equal(change.before.reference, ledger.sources[2].title);
         assert.ok(item.second_source?.reason || item.review);
+        assert.equal(change.pdf_page, Math.floor((Number(change.printed_page) + 4) / 2));
+        if (change.evidence) {
+          assert.equal(item.second_source.page, Number(change.printed_page));
+          assert.ok(item.second_source.check.includes(change.before.plant_name));
+          assert.ok(item.second_source.reason.includes(change.evidence));
+        }
+        if (row) {
+          for (const k of ['insect_id', 'record_id', 'reference', 'plant_name']) {
+            assert.equal(row[k], change.before[k]);
+          }
+          if (row.plant_family !== change.before.plant_family) {
+            assert.equal(change.before.record_id, 'hostplant-004791');
+            assert.equal(change.before.plant_family, '');
+            assert.equal(row.plant_family, 'ミカン科');
+          }
+        }
       }
       if (change.decision === 'withdraw') {
         assert.ok(change.before && !row);
@@ -252,7 +301,8 @@ export function checkButterflyLarvae(write = false, directory = root) {
     assert.equal(new Set(rows.map(r => r.record_id)).size, plan.after_count);
     const priorRows = beforeButterflyLarvaeRows(rows, table, { strict: true });
     for (const change of plan.corrections) assert.deepEqual(priorRows[change.index - 1], change.before);
-    if (sha(projectH630PartRaw(file, current)) !== plan.after_sha256) pending.push({ file, result });
+    const publication = table === 'hostplants' ? withH630Correction(result) : result;
+    if (!current.equals(Buffer.from(publication))) pending.push({ file, result: publication });
   }
   const bib = ledger.bibliography;
   const current = read(bib.file);

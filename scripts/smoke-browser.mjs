@@ -37,7 +37,7 @@ export const PAGES = [
   { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true },
   // 図鑑I p.325はオオミズアオのカバノキ科を示すがハンノキは特定しない。p.326のオナガミズアオはハンノキの記載あり。
   { name: '昆虫の詳細（オナガミズアオ）', path: `/moth/${E('オナガミズアオ')}/`, waitFor: '食草', seo: true, mothDetail: true },
-  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 18 },
+  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 17, collectionPlant: 'ミカン科' },
   { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', '日本産蛾類標準図鑑 3', 'タニガワハンノキなど'] },
   { name: '昆虫の初期表示（アトジロキリガ）', path: `/moth/${E('アトジロキリガ')}/`, waitFor: '発生時期', opening: 'アトジロキリガ', seo: true },
   { name: '発生時期の記録と出典（ウスバフユシャク）', path: `/moth/${E('ウスバフユシャク')}/`, waitFor: '発生時期', seasonSources: true },
@@ -46,8 +46,10 @@ export const PAGES = [
   { name: '分布記録（クロホソマイコガ）', path: `/moth/${E('クロホソマイコガ')}/`, waitFor: '四国初記録', distributionRecords: [['2023年7月15日', 'p. 65', '04_%E5%A4%96%E6%9D%91_2026.pdf#page=3']] },
   { name: '分布記録（スギタニマドガ）', path: `/moth/${E('スギタニマドガ')}/`, waitFor: '杉谷岩彦', distributionRecords: [['2001年7月16日', 'p. 201', '0612_Moth.pdf#page=7'], ['京都で杉谷岩彦', 'p. 959–961', 'page=14']] },
   { name: 'Distribution records (English)', path: `/en/moth/${E('クロホソマイコガ')}/`, waitFor: 'Distribution records', distributionRecords: [['2023年7月15日', 'p. 65', '04_%E5%A4%96%E6%9D%91_2026.pdf#page=3']] },
+  { name: '同じ食草の2文献（キリシマミドリシジミ）', path: `/butterfly/${E('キリシマミドリシジミ')}/`, waitFor: 'アラカシ', pairedSources: true },
   { name: '植物ごとの出典（ウスイロオナガシジミ）', path: `/butterfly/${E('ウスイロオナガシジミ')}/`, waitFor: 'ウラジロガシ', plantSources: true },
   { name: '訪花の書誌（アオスジアオリンガ）', path: `/moth/${E('アオスジアオリンガ')}/`, waitFor: 'リョウブ', flowerCitation: true },
+  { name: '食草のみの植物の出典（アカマツ）', path: '/plant/' + E('アカマツ') + '/', waitFor: '関連昆虫', singleSummary: true },
   { name: '写真がある植物（アカガシ）', path: '/plant/' + E('アカガシ') + '/', waitFor: '関連昆虫', opening: 'アカガシ', plantSummary: true },
   { name: '植物の詳細（クヌギ）', path: `/plant/${E('クヌギ')}/`, waitFor: 'クヌギ', opening: 'クヌギ', seo: true, plantTaxonomy: true },
   { name: '観察ガイド（コナラ）', path: `/plant/${E('コナラ')}/`, waitFor: '見つけた場所から虫を調べる', seo: true, observationGuide: true },
@@ -319,6 +321,22 @@ async function checkPage(browser, origin, page, viewport) {
       problems.push('履歴からピラカンサ類に戻ると蛾の記録またはURLの位置情報が失われる');
     }
   }
+  if (page.singleSummary) {
+    try {
+      const summary = tab.locator('main [data-route-page] [data-insect-summary]');
+      const source = summary.getByRole('button', { name: 'マツカレハの出典 1件', exact: true });
+      await source.waitFor({ timeout: 10000 });
+      if (await summary.locator('li').count() !== 3) problems.push('食草だけの概要に昆虫3種が並んでいない');
+      await source.click();
+      const refs = summary.getByRole('list', { name: /^出典 [0-9]+件$/ });
+      await refs.waitFor({ timeout: 5000 });
+      if (!/日本産蛾類標準図鑑\s*1/.test(await refs.innerText())) problems.push('マツカレハの出典に図鑑の巻が表示されない');
+      await summary.getByRole('link', { name: '昆虫一覧へ' }).click();
+      await tab.waitForURL(origin + page.path + '#related-insects', { timeout: 3000 });
+    } catch (error) {
+      problems.push(`食草だけの植物の概要を確認できない: ${error.message.split('\n').slice(0, 4).join(' ')}`);
+    }
+  }
   if (page.plantSummary) {
     try {
       const main = tab.locator('main [data-route-page]');
@@ -326,8 +344,11 @@ async function checkPage(browser, origin, page, viewport) {
       const gallery = main.locator('#plant-photos');
       const summary = main.locator('[data-insect-summary]');
       const traits = main.locator('#plant-profile');
-      const source = summary.getByRole('button', { name: /サカハチトガリバの出典 \d+件/ });
-      await source.waitFor({ timeout: 10000 });
+      // アカガシのムラサキツバメは摂食未確認。概要は関係別の2リンクになる。
+      const hostLink = summary.locator('a[href="#host-insects"]');
+      const collectionLink = summary.locator('a[href="#collection-insects"]');
+      await collectionLink.waitFor({ timeout: 10000 });
+      await hostLink.waitFor({ timeout: 5000 });
       const [name, photo, insects, profile] = await Promise.all(
         [basic, gallery, summary, traits].map(section => section.boundingBox()),
       );
@@ -344,7 +365,7 @@ async function checkPage(browser, origin, page, viewport) {
       }
       const count = (await summary.innerText()).match(/食草・寄主\s*(\d+)種/)?.[1];
       if (!count || !(await main.locator('#host-insects h2').first().innerText()).includes(count + '種') ||
-          insects.y + insects.height > profile.y || await summary.locator('li').count() !== 3) {
+          insects.y + insects.height > profile.y || await summary.locator('li').count() !== 2) {
         problems.push('関連昆虫の件数・順序が一覧と一致しない');
       }
       await basic.locator('summary').click();
@@ -355,8 +376,14 @@ async function checkPage(browser, origin, page, viewport) {
       await reverse.click();
       if (await reverse.getAttribute('aria-pressed') !== 'true' ||
           await gallery.locator('img').first().getAttribute('src') === front) problems.push('葉裏の写真に切り替わらない');
-      await source.click();
-      await summary.getByText(/日本産蛾類標準図鑑\s*1/).first().waitFor({ timeout: 3000 });
+      const collection = main.locator('#collection-insects');
+      if (!/摂食未確認\s*1種/.test(await collectionLink.innerText()) ||
+          await collection.locator('li').count() !== 1 ||
+          !(await collection.innerText()).includes('ムラサキツバメ') ||
+          !(await collection.innerText()).includes('日本産蝶類標準図鑑') ||
+          (await main.locator('#host-insects').innerText()).includes('ムラサキツバメ')) {
+        problems.push('アカガシの発見記録が関係別の一覧と一致しない');
+      }
       const distribution = traits.locator('dd').filter({ hasText: '宮城県・新潟県以南' });
       const citation = traits.getByRole('button', { name: '出典 1件', exact: true });
       await distribution.waitFor({ timeout: 3000 });
@@ -381,10 +408,12 @@ async function checkPage(browser, origin, page, viewport) {
       }
       await citation.click();
       if (await book.isVisible() || !await distribution.isVisible()) problems.push('出典だけを閉じられない');
-      await summary.getByRole('link', { name: '昆虫一覧へ' }).click();
-      await tab.waitForURL(origin + page.path + '#related-insects', { timeout: 3000 });
+      await collectionLink.click();
+      await tab.waitForURL(origin + page.path + '#collection-insects', { timeout: 3000 });
+      await hostLink.click();
+      await tab.waitForURL(origin + page.path + '#host-insects', { timeout: 3000 });
     } catch (error) {
-      problems.push(`写真付き植物詳細の確認に失敗: ${error.message.split('\n')[0]}`);
+      problems.push(`写真付き植物詳細の確認に失敗: ${error.message.split('\n').slice(0, 4).join(' ')}`);
     }
   }
   if (page.plantTaxonomy) {
@@ -456,6 +485,14 @@ async function checkPage(browser, origin, page, viewport) {
     try {
       const [plant, publication, expected] = page.hostDetail;
       const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
+      if (page.collectionPlant) {
+        const name = page.collectionPlant + 'の出典 1件';
+        const collection = tab.getByRole('region', { name: '摂食未確認の植物との関係', exact: true });
+        await collection.getByRole('button', { name, exact: true }).waitFor({ timeout: 10000 });
+        if (await hosts.getByRole('button', { name, exact: true }).count()) {
+          problems.push(page.collectionPlant + ' の発見記録が食草にも含まれている');
+        }
+      }
       const toggle = hosts.getByRole('button', { name: plant + 'の出典 1件', exact: true });
       await toggle.waitFor({ timeout: 10000 });
       if (await hosts.getByRole('button', { name: /記録の詳細/ }).count() ||
@@ -688,8 +725,26 @@ async function checkPage(browser, origin, page, viewport) {
     }
   }
 
+  if (page.pairedSources) {
+    try {
+      const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
+      const toggle = hosts.getByRole('button', { name: 'アラカシの出典 2件', exact: true });
+      await toggle.press('Enter', { timeout: 5000 });
+      const refs = await toggle.locator('xpath=../..').getByRole('list', { name: '出典 2件', exact: true }).innerText();
+      if (!refs.includes('原色日本蝶類幼虫大図鑑') || !refs.includes('日本産蝶類標準図鑑')) {
+        problems.push('アラカシの食草欄で2文献を展開できない');
+      }
+      await toggle.press('Enter');
+      if (await toggle.getAttribute('aria-expanded') !== 'false') problems.push('アラカシの出典が閉じない');
+    } catch (error) {
+      problems.push(`2文献を確認できない: ${error.message.split('\n').slice(0, 4).join(' ')}`);
+    }
+  }
   if (page.plantSources) {
-    const toggle = tab.getByRole('button', { name: 'ウラジロガシの出典 2件', exact: true });
+    const host = tab.getByRole('region', { name: '食草・食樹', exact: true });
+    const collection = tab.getByRole('region', { name: '摂食未確認の植物との関係', exact: true });
+    const control = { name: 'ウラジロガシの出典 1件', exact: true };
+    const toggle = host.getByRole('button', control);
     try {
       await toggle.waitFor({ timeout: 5000 });
       const row = toggle.locator('xpath=../..');
@@ -698,10 +753,18 @@ async function checkPage(browser, origin, page, viewport) {
         problems.push('植物の行に観察条件が並んでいない、または出典が初期表示で開いている');
       }
       await toggle.press('Enter');
-      const sources = await row.getByRole('list', { name: '出典 2件' }).innerText();
-      if (await toggle.getAttribute('aria-expanded') !== 'true' || !sources.includes('IRATSUME') || !sources.includes('日本産蝶類標準図鑑')) {
-        problems.push('植物の出典を開くと2文献が表示されない');
+      const sources = await row.getByRole('list', { name: '出典 1件', exact: true }).innerText();
+      if (await toggle.getAttribute('aria-expanded') !== 'true' || !sources.includes('IRATSUME') || sources.includes('日本産蝶類標準図鑑')) {
+        problems.push('ウラジロガシの野外・飼育の出典が採集記録と混ざっている');
       }
+      const found = collection.getByRole('button', control);
+      await found.press('Enter', { timeout: 5000 });
+      const other = await found.locator('xpath=../..').getByRole('list', { name: '出典 1件', exact: true }).innerText();
+      if (!other.includes('日本産蝶類標準図鑑') || !other.includes('105') || other.includes('IRATSUME')) {
+        problems.push('ウラジロガシの摂食未確認の出典と頁が正しくない');
+      }
+      await found.press('Enter');
+      if (await found.getAttribute('aria-expanded') !== 'false') problems.push('採集記録の出典を閉じられない');
       await toggle.press('Enter');
       if (await toggle.getAttribute('aria-expanded') !== 'false') problems.push('植物の出典を閉じられない');
 
@@ -722,7 +785,7 @@ async function checkPage(browser, origin, page, viewport) {
         problems.push('発生時期の出典を同じ形式で開けない');
       }
     } catch (error) {
-      problems.push(`植物ごとの出典を確認できない: ${error.message.split('\n')[0]}`);
+      problems.push(`植物ごとの出典を確認できない: ${error.message.split('\n').slice(0, 4).join(' ')}`);
     }
   }
   await context.close();
