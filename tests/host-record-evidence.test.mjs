@@ -446,9 +446,35 @@ test('all retained normalized host records preserve source metadata instead of f
     assert.equal(original.reference, sources[id] ?? '日本産蝶類標準図鑑');
     assert.ok(!byId.has(id) && !records.has(id) && !corrected.has(id), id);
   }
+  // Only these exact blank-condition rows retired or qualified after re-reading 白水（2006）
+  // count towards historical coverage. No new literature rows can stand in for missing originals.
+  const larvae = JSON.parse(fs.readFileSync(new URL('../data/source_audits/shirozu-hara-1960-1962.json', import.meta.url), 'utf8'));
+  const changes = larvae.tables.hostplants.corrections;
+  assert.deepEqual(changes.map(c => c.before.record_id), [
+    'hostplant-005443', 'hostplant-005447', 'hostplant-005448', 'hostplant-005449',
+    'hostplant-005450', 'hostplant-005875', 'hostplant-005908', 'hostplant-005909',
+    'hostplant-005928', 'hostplant-005929', 'hostplant-005930', 'hostplant-005931',
+    'hostplant-006122', 'hostplant-006123', 'hostplant-006124',
+    'hostplant-006135', 'hostplant-006136', 'hostplant-006137', 'hostplant-006146',
+    'hostplant-006147', 'hostplant-006148', 'hostplant-006202', 'hostplant-006238',
+    'hostplant-006301', 'hostplant-006302', 'hostplant-006304',
+  ]);
+  for (const change of changes) {
+    const id = change.before.record_id;
+    assert.equal(change.before.observation_type, '');
+    assert.equal(change.before.reference, '日本産蝶類標準図鑑');
+    assert.ok(!corrected.has(id));
+    if (['97', '168', '181'].includes(change.item)) {
+      assert.deepEqual(byId.get(id), change.approved_content);
+      assert.equal(records.get(id).observationType, '摂食未確認');
+    } else {
+      assert.equal(change.decision, 'withdraw');
+      assert.ok(!byId.has(id) && !records.has(id));
+    }
+  }
   const covered = blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount
     + hhbHistoricalCoverage + memoHistoricalCoverage + ecologyExplicit.size + ecologyArchived.length
-    + retiredPlantNames.length;
+    + retiredPlantNames.length + changes.length;
   assert.ok(covered > 3000, `expected full source coverage, got ${covered}`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');

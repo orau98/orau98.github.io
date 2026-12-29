@@ -1,0 +1,211 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+import { isDeepStrictEqual } from 'node:util';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { parseCsv, serializeField } from './csvQuality.mjs';
+
+const moduleDir = path.dirname(fileURLToPath(import.meta.url));
+// The validation tests bundle this helper into scripts/validate-normalized.mjs.
+const root = path.resolve(moduleDir, path.basename(moduleDir) === 'lib' ? '../..' : '..');
+const auditFile = 'data/source_audits/shirozu-hara-1960-1962.json';
+const expected = '0a4348b8febfcee632579920a9e78c4c670154d49ce22b8ddcfed467ef9f6a87';
+const sha = value => createHash('sha256').update(value).digest('hex');
+const digestRows = rows => sha(JSON.stringify(rows.map(row =>
+  Object.fromEntries(Object.keys(row).sort().map(key => [key, row[key]])))));
+const line = row => Object.values(row).map(serializeField).join(',') + '\r\n';
+const textRows = text => text.match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);
+
+export function readButterflyLarvaeAudit(directory = root) {
+  const raw = fs.readFileSync(path.join(directory, auditFile));
+  assert.equal(sha(raw), expected, '白水・原の照合台帳が承認時から変化しています');
+  return JSON.parse(raw);
+}
+
+let cachedAudit;
+const getAudit = () => (cachedAudit ??= readButterflyLarvaeAudit());
+const suffix = table => table.additions.map(entry => line(entry.approved_content)).join('');
+const tableName = file => /^(?:normalized_data|public)\/(hostplants|general_notes)\.csv$/.exec(file)?.[1];
+
+function bibliographyText() {
+  return getAudit().bibliography.entries.map(entry => '  {\n' +
+    Object.entries(entry).map(([key, value]) => '    ' + key + ': ' +
+      (Array.isArray(value) ? '[' + value.map(v => JSON.stringify(v)).join(', ') + ']' : JSON.stringify(value)) +
+      ',\n').join('') + '  },\n').join('');
+}
+
+// The earlier audits verify the exact bytes they originally reviewed. Only a
+// complete, sealed successor may be projected. No historical view is published.
+export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
+  if (!tableName(file) && file !== 'src/utils/bibliographySupplement.js') return input;
+  const audit = getAudit();
+  const bib = file === audit.bibliography.file;
+  const plan = bib ? audit.bibliography : audit.tables[tableName(file)];
+  if (!plan) return input;
+  const hash = sha(input);
+  if (hash === plan.before_sha256) return input;
+  if (hash !== plan.after_sha256) {
+    if (strict) throw Error('Unexpected butterfly source bytes: ' + file);
+    return input;
+  }
+  const text = input.toString('utf8');
+  let previous;
+  if (bib) {
+    const bytes = bibliographyText() + '];\n';
+    assert.ok(text.endsWith(bytes));
+    previous = text.slice(0, -bytes.length) + '];\n';
+  } else {
+    const appended = suffix(plan);
+    assert.ok(text.endsWith(appended));
+    const lines = textRows(text.slice(0, -appended.length));
+    for (const edit of plan.corrections) {
+      if (edit.decision === 'withdraw') lines.splice(edit.index, 0, edit.raw_before);
+      else {
+        assert.equal(lines[edit.index], line(edit.approved_content));
+        lines[edit.index] = edit.raw_before;
+      }
+    }
+    previous = lines.join('');
+  }
+  assert.equal(sha(previous), plan.before_sha256, 'Unexpected butterfly source predecessor: ' + file);
+  return Buffer.isBuffer(input) ? Buffer.from(previous) : previous;
+}
+
+export function beforeButterflyLarvaeRows(input, table, { strict = false } = {}) {
+  if (table !== 'hostplants' && table !== 'general_notes') return input;
+  const plan = getAudit().tables[table];
+  if (!plan) return input;
+  if (input.length !== plan.after_count) {
+    if (strict) assert.ok(input.length === plan.before_count &&
+      digestRows(input) === plan.before_rows_sha256, 'Unexpected butterfly source prior rows: ' + table);
+    return input;
+  }
+  const end = input.length - plan.additions.length;
+  if (!plan.additions.every((x, i) => isDeepStrictEqual(x.approved_content, input[end + i])) ||
+      digestRows(input) !== plan.after_rows_sha256) {
+    if (strict) throw Error('Unexpected butterfly source successor rows: ' + table);
+    return input;
+  }
+  const previous = input.slice(0, end);
+  for (const edit of plan.corrections) {
+    const idx = edit.index - 1;
+    if (edit.decision === 'withdraw') previous.splice(idx, 0, edit.before);
+    else {
+      assert.deepEqual(previous[idx], edit.approved_content);
+      previous[idx] = edit.before;
+    }
+  }
+  assert.equal(digestRows(previous), plan.before_rows_sha256);
+  return previous;
+}
+
+function objects(bytes) {
+  const { header, records } = parseCsv(bytes.toString('utf8'));
+  return records.slice(1).map(({ fields }) => Object.fromEntries(header.map((key, i) => [key, fields[i]])));
+}
+
+export function verifyButterflyLarvaeLedger(ledger, taxa) {
+  const items = new Map(ledger.items.map(x => [x.item, x]));
+  assert.equal(items.size, 243);
+  const accounts = ledger.items.flatMap(x => x.account ? [x.account.number] : []);
+  assert.deepEqual(accounts.sort((a, b) => a - b), Array.from({ length: 196 }, (_, i) => i + 1));
+  const used = new Set();
+  const ids = new Set();
+  for (const [table, plan] of Object.entries(ledger.tables)) {
+    for (const change of [...plan.additions, ...plan.corrections]) {
+      const item = items.get(change.item);
+      const row = change.approved_content;
+      assert.equal(item.decision, 'include');
+      assert.ok(change.printed_page && change.pdf_page > 0);
+      const taxon = item.site_taxon;
+      const current = taxa.get(taxon.id);
+      assert.equal(current.japanese_name, taxon.name);
+      assert.equal(current.scientific_name, taxon.scientific_name);
+      if (change.before) {
+        assert.equal(change.source, 'guide2006');
+        assert.equal(change.before.insect_id, taxon.id);
+        assert.equal(change.before.reference, ledger.sources[2].title);
+        assert.ok(item.second_source?.reason || item.review);
+      }
+      if (change.decision === 'withdraw') {
+        assert.ok(change.before && !row);
+        continue;
+      }
+      assert.ok(change.decision === 'include' && row?.record_id && !ids.has(row.record_id));
+      assert.equal(row.insect_id, taxon.id);
+      used.add(change.item);
+      ids.add(row.record_id);
+      const guide = change.source === 'guide2006';
+      const source = ledger.sources[guide ? 2 : change.volume - 1];
+      if (guide) {
+        assert.equal(change.pdf_page, Math.floor((Number(change.printed_page) + 4) / 2));
+        if (!change.before) {
+          assert.equal(item.second_source.page, Number(change.printed_page));
+          assert.ok(item.second_source.check.includes(row.plant_name));
+        }
+      } else {
+        const { volume, printed_page, frame, pdf_start, pdf_page } = change;
+        const reference = change.origin === 'account' ? item.account : change.origin === 'plate61' ?
+          { volume: 2, printed_page: '6', frame: 7, pdf_start: 5, pdf_page: 3 } : item.tables.at(-1);
+        assert.equal(frame, pdf_start + pdf_page - 1);
+        for (const [k, v] of Object.entries({ volume, printed_page, frame, pdf_start, pdf_page })) {
+          assert.equal(reference[k], v, row.record_id + ' ' + k);
+        }
+      }
+      if (table === 'general_notes') {
+        assert.ok(row.content.trim() && ['生態情報', '出現時期'].includes(row.note_type));
+        assert.equal(row.reference, source.title);
+        assert.equal(row.page, change.printed_page);
+        assert.equal(row.year, String(source.year));
+      } else {
+        assert.ok(row.plant_name && row.plant_family);
+        assert.equal(row.life_stage, row.observation_type === '産卵植物' ? '卵' : '幼虫');
+        const page = (change.printed_page.includes('–') ? ' pp. ' : ' p. ') + change.printed_page;
+        assert.equal(row.reference, source.title + (change.before ? '' : page));
+      }
+    }
+  }
+  for (const item of ledger.items) {
+    assert.equal(used.has(item.item), item.decision === 'include');
+    if (!used.has(item.item)) assert.ok(item.review);
+  }
+}
+// Check every input and postimage before writing even the first file. The
+// command accepts either the exact predecessor or this already applied state.
+export function checkButterflyLarvae(write = false, directory = root) {
+  const read = file => fs.readFileSync(path.join(directory, file));
+  const ledger = readButterflyLarvaeAudit(directory);
+  const taxa = objects(read('normalized_data/insects.csv'));
+  verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
+  const pending = [];
+  for (const [table, plan] of Object.entries(ledger.tables)) {
+    const file = 'normalized_data/' + table + '.csv';
+    const current = read(file);
+    const previous = beforeButterflyLarvaeRaw(file, current, { strict: true });
+    const lines = textRows(previous.toString('utf8'));
+    assert.equal(lines.length, plan.before_count + 1);
+    for (const edit of [...plan.corrections].reverse()) {
+      assert.equal(lines[edit.index], edit.raw_before, edit.before.record_id);
+      if (edit.decision === 'withdraw') lines.splice(edit.index, 1);
+      else lines[edit.index] = line(edit.approved_content);
+    }
+    const result = lines.join('') + suffix(plan);
+    assert.equal(sha(result), plan.after_sha256);
+    const rows = objects(result);
+    assert.equal(new Set(rows.map(r => r.record_id)).size, plan.after_count);
+    const priorRows = beforeButterflyLarvaeRows(rows, table, { strict: true });
+    for (const change of plan.corrections) assert.deepEqual(priorRows[change.index - 1], change.before);
+    if (sha(current) !== plan.after_sha256) pending.push({ file, result });
+  }
+  const bib = ledger.bibliography;
+  const current = read(bib.file);
+  const prior = beforeButterflyLarvaeRaw(bib.file, current, { strict: true }).toString('utf8');
+  assert.ok(prior.endsWith('];\n'));
+  const result = prior.slice(0, -3) + bibliographyText() + '];\n';
+  assert.equal(sha(result), bib.after_sha256);
+  if (sha(current) !== bib.after_sha256) pending.push({ file: bib.file, result });
+  if (!write) assert.deepEqual(pending.map(p => p.file), [], '原色日本蝶類幼虫大図鑑の変更が未適用です');
+  for (const update of pending) fs.writeFileSync(path.join(directory, update.file), update.result);
+  return pending.map(p => p.file);
+}

@@ -9020,4 +9020,26 @@ export const additionalBibliography = [
       "pp. 14–15": "https://coleoptera.sakura.ne.jp/SayabaneNS/sayabane(32)_14.pdf#page=1"
     }
   },
+  {
+    key: "shirozu-hara-1960",
+    type: "book",
+    title: "原色日本蝶類幼虫大図鑑 第1巻",
+    authors: ["白水 隆", "原 章"],
+    year: "1960",
+    publisher: "保育社",
+    pages: "142p、図版60p",
+    size: "27cm",
+    url: "https://ndlsearch.ndl.go.jp/books/R100000002-I000000884825",
+  },
+  {
+    key: "shirozu-hara-1962",
+    type: "book",
+    title: "原色日本蝶類幼虫大図鑑 第2巻",
+    authors: ["白水 隆", "原 章"],
+    year: "1962",
+    publisher: "保育社",
+    pages: "139p、図版60p",
+    size: "27cm",
+    url: "https://ndlsearch.ndl.go.jp/books/R100000002-I000000884826",
+  },
 ];

@@ -1,3 +1,4 @@
+import { beforeButterflyLarvaeRaw } from './shirozuHara.mjs';
 import { projectPlantNamePriorRows, replayPlantNames } from './plantNameHistory.mjs';
 import { projectEsakiiPriorRaw, projectEsakiiPriorRows } from './esakiiHostHistory.mjs';
 import { projectPendingEightFile,projectPendingEightRows } from './pendingEightHistory.mjs';
@@ -161,7 +162,7 @@ export function journalPlan(root = rootDir, { target = 'latest' } = {}) {
     const file = table ? 'normalized_data/' + table + '.csv' : audit.bibliography.file;
     const before = fs.readFileSync(path.join(root, file));
     const projected = fs.existsSync(path.join(root,'data/source_audits/pending-eight-integration-2026-12-27.json')) && table ? projectPendingEightFile(file,before,table==='insects'?'baseline':'atlas-journal10-current-rebase',{root}) : before;
-    let historical=projected;
+    let historical=table ? projected : beforeButterflyLarvaeRaw(file, projected);
     if(table&&fs.existsSync(path.join(root,'data/source_audits/journal-field-role-review-2026-12-27.json'))){
       historical=projectJournalFieldRolePriorRaw(historical,table,{root,strict:false});
       historical=projectJournalSuccessorPriorRaw(historical,table,{root,strict:false});
@@ -188,6 +189,7 @@ export function projectJournalPriorRaw(input, table, { root = rootDir, strict = 
 }
 
 export function projectJournalPriorBib(file, input, { root = rootDir, strict = false } = {}) {
+  input = beforeButterflyLarvaeRaw(file, input);
   const audit = readJournalAudit(root);
   return file === audit.bibliography.file ? transform(input, audit, null, true, strict) : input;
 }
