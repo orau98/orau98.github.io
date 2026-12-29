@@ -261,8 +261,18 @@ test('verified English source-spelling links use existing accepted English route
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   write(fixture, 'dist/index.html', indexHtml);
   writePlantRenderFixture(fixture);
-  const pairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ'], ['コウシュンモダマ', 'ヒメモダマ']];
+  const pairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ'], ['コウシュンモダマ', 'ヒメモダマ'],
+    ['アイヅシモツケ', 'アイズシモツケ'],
+    ['アシ', 'ヨシ'],
+    ['オオバヤナギ', 'トカチヤナギ'],
+    ['ナガバノタチツボスミレ', 'ナガバタチツボスミレ'],
+    ['ヒョウタンボク', 'キンギンボク'],
+    ['ポーポー', 'ポポー'],
+  ];
+  // This English target is a noindex profile. Its alias must inherit that setting.
+  const noindexTarget = 'ナガバタチツボスミレ';
   const hostPlants = {}, plantDetails = {}, aliasToCanonical = {};
+  const ylist = { plants: {}, familiesMap: {}, ordersMap: {}, aliasToCanonical };
   for (const [alias, accepted] of [...pairs, ['未確認別名', '別種']]) {
     hostPlants[accepted] = ['蛾A', '蛾B'];
     plantDetails[accepted] = { name: accepted, aliases: [...new Set([...(plantDetails[accepted]?.aliases || []), alias, accepted])] };
@@ -270,7 +280,8 @@ test('verified English source-spelling links use existing accepted English route
     for (const locale of ['', 'en/']) {
       for (const name of locale ? [accepted] : [alias, accepted]) {
         const canonical = `https://orau98.github.io/${locale}plant/${encodeURIComponent(name)}/`;
-        const profile = `<!doctype html><html><head><title>${name}</title><meta name="robots" content="index, follow"><link rel="canonical" href="${canonical}"></head><body><header class="meta-header"><h1>${name}</h1></header><main><p>昆虫2種の利用記録</p></main></body></html>`;
+        const robots = locale && name === noindexTarget ? 'noindex, follow' : 'index, follow';
+        const profile = `<!doctype html><html><head><title>${name}</title><meta name="robots" content="${robots}"><link rel="canonical" href="${canonical}"></head><body><header class="meta-header"><h1>${name}</h1></header><main><p>昆虫2種の利用記録</p></main></body></html>`;
         write(fixture, `dist/${locale}meta/plant/${name}.html`, profile);
         write(fixture, `dist/${locale}plant/${name}/index.html`, profile);
       }
@@ -278,7 +289,7 @@ test('verified English source-spelling links use existing accepted English route
   }
   writeJson(fixture, 'dist/assets/data-lite/hostplants.json', hostPlants);
   writeJson(fixture, 'dist/assets/data-lite/plant-details.json', plantDetails);
-  writeJson(fixture, 'dist/assets/data-lite/ylist-lite.json', { plants: {}, aliasToCanonical });
+  writeJson(fixture, 'dist/assets/data-lite/ylist-lite.json', ylist);
   const run = () => spawnSync(process.execPath, [path.join(ROOT, 'scripts/postbuild-cleanup.mjs')], { cwd: fixture, encoding: 'utf8' });
   const first = run();
   assert.equal(first.status, 0, first.stdout + first.stderr);
@@ -289,7 +300,8 @@ test('verified English source-spelling links use existing accepted English route
     assert.ok(en.includes(`rel="canonical" href="https://orau98.github.io${target}"`));
     assert.ok(en.includes(`window.__LEGACY_META_TARGET_PATH__ = "${target}"`));
     assert.match(en, /__EN_SOURCE_PLANT_ALIAS__/);
-    assert.deepEqual(routeMap.en[alias], { canonicalName: accepted, indexable: true });
+    assert.deepEqual(routeMap.en[alias], { canonicalName: accepted, indexable: accepted !== noindexTarget });
+    assert.deepEqual(routeMap.en[alias], routeMap.en[accepted]);
     assert.deepEqual(routeMap.ja[alias], { canonicalName: alias, indexable: true });
     assert.ok(read(fixture, `dist/plant/${alias}/index.html`).includes(`rel="canonical" href="https://orau98.github.io/plant/${encodeURIComponent(alias)}/"`));
   }
@@ -298,6 +310,21 @@ test('verified English source-spelling links use existing accepted English route
   assert.equal(second.status, 0, second.stdout + second.stderr);
   const repeatedMap = JSON.parse(read(fixture, 'dist/assets/data-lite/plant-seo-routes.json'));
   assert.deepEqual(repeatedMap, routeMap);
+
+  // If either dictionary stops supporting a pair, discard only the obsolete English alias.
+  aliasToCanonical['ポーポー'] = '別種';
+  plantDetails['キンギンボク'].aliases = ['キンギンボク'];
+  writeJson(fixture, 'dist/assets/data-lite/ylist-lite.json', ylist);
+  writeJson(fixture, 'dist/assets/data-lite/plant-details.json', plantDetails);
+  const changed = run();
+  assert.equal(changed.status, 0, changed.stdout + changed.stderr);
+  const changedMap = JSON.parse(read(fixture, 'dist/assets/data-lite/plant-seo-routes.json'));
+  for (const alias of ['ポーポー', 'ヒョウタンボク']) {
+    assert.equal(changedMap.en[alias], undefined);
+    assert.equal(fs.existsSync(path.join(fixture, 'dist/en/plant', alias, 'index.html')), false);
+    assert.deepEqual(changedMap.ja[alias], routeMap.ja[alias]);
+  }
+  assert.deepEqual(changedMap.en['アシ'], routeMap.en['アシ']);
 });
 
 test('reviewed Fraxinus form preserves Japanese source URL and canonicalizes only the English alias after postbuild', (t) => {
