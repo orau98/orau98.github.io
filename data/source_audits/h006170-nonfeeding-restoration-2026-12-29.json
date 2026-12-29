@@ -1,0 +1,59 @@
+{
+  "baseCommit": "41ba4434b640a5bbf074dc062579a588438db7a9",
+  "baseTree": "b2ec2cff40d638d5598622a29d96443fb257b7ea",
+  "scope": "Restore one previously withdrawn plant association as a source-supported nonfeeding record. Preserve the earlier withdrawal and all source-audit history unmodified.",
+  "beforeRows": 22304,
+  "afterRows": 22305,
+  "beforeCRLF": 22305,
+  "afterCRLF": 22306,
+  "beforeSHA": "8b46619cfb2782410e7b50681bfbfead94c7fb020a5150d7f53bdc923770ddac",
+  "afterSHA": "9bb56527841248f532c4d968a9d871e0548ae136cbdd2d97982490c9b8dbce7f",
+  "beforeRowsSHA": "c6eb49243b4209b9d14c88a5eb23a97fbcabdd05e5b0bfb04d10b753d38538c9",
+  "afterRowsSHA": "d5650573ae80e4fe9eb1abbc0e62f9fae9a709c64e54a746c42dadef98dcd734",
+  "lastBeforeID": "host-shirozu-hara-j061-10",
+  "oldWithdrawal": {
+    "item": "194",
+    "index": 5813,
+    "source": "guide2006",
+    "printed_page": "255",
+    "pdf_page": 129,
+    "decision": "withdraw",
+    "before": {
+      "record_id": "hostplant-006170",
+      "insect_id": "species-20365",
+      "plant_name": "ササガヤ",
+      "plant_family": "イネ科",
+      "observation_type": "",
+      "plant_part": "",
+      "life_stage": "幼虫",
+      "reference": "日本産蝶類標準図鑑",
+      "notes": ""
+    },
+    "raw_before": "hostplant-006170,species-20365,ササガヤ,イネ科,,,幼虫,日本産蝶類標準図鑑,\r\n",
+    "evidence": "前段末のササクと次段冒頭のサはササクサ。ササガヤとは別の植物で、イチイ科カヤを挙げた記述もない。"
+  },
+  "rowAfterSHA": "3bc30ec6a7c1ccaf8f05172ee76175b9666cecdd43238b3b9063708c2d7f267e",
+  "row": {
+    "record_id": "hostplant-006170",
+    "insect_id": "species-20365",
+    "plant_name": "ササガヤ",
+    "plant_family": "イネ科",
+    "observation_type": "摂食未確認",
+    "plant_part": "",
+    "life_stage": "幼虫",
+    "reference": "日本産蝶類標準図鑑",
+    "notes": "幼虫を発見 / この記録には摂食の記述はない（白水2006 p.255）"
+  },
+  "rawAppendLine": "hostplant-006170,species-20365,ササガヤ,イネ科,摂食未確認,,幼虫,日本産蝶類標準図鑑,幼虫を発見 / この記録には摂食の記述はない（白水2006 p.255）\r\n",
+  "source": {
+    "title": "日本産蝶類標準図鑑",
+    "year": 2006,
+    "printedPage": "255",
+    "pdfFrame": 129,
+    "side": "right",
+    "taxon": "ヒメウラナミジャノメ",
+    "plant": "ササガヤ",
+    "evidence": "幼虫を発見した植物として列挙される。ササガヤでの摂食は明記されていない。",
+    "scope": "発見のみ。採集・飼育・摂食や植物部位は推定しない。"
+  }
+}

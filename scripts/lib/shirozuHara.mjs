@@ -160,9 +160,95 @@ export function readShirozuWording(directory = root) {
 }
 let cachedWording;
 const getWording = () => (cachedWording ??= readShirozuWording());
+// The earlier withdrawal is part of an immutable source-audit ledger. Restore
+// only the separately verified nonfeeding association, as an exact EOF append.
+// The newer source-history projector must run before the wording projector.
+const h006170File = 'data/source_audits/h006170-nonfeeding-restoration-2026-12-29.json';
+const h006170Seal = '6bf20459f1ff33e10acba84356dfe223cd6166be5582676c202bdd77944e383a';
+export function readH006170Restoration(directory = root) {
+  const bytes = fs.readFileSync(path.join(directory, h006170File));
+  assert.equal(sha(bytes), h006170Seal, 'H006170 sealed restoration fixture');
+  const f = JSON.parse(bytes);
+  assert.equal(f.baseCommit, '41ba4434b640a5bbf074dc062579a588438db7a9');
+  assert.equal(f.baseTree, 'b2ec2cff40d638d5598622a29d96443fb257b7ea');
+  const prior = readShirozuWording(directory).tables.hostplants;
+  assert.equal(f.beforeRows, prior.rowCount);
+  assert.equal(f.afterRows, f.beforeRows + 1);
+  assert.equal(f.beforeCRLF, prior.crlf);
+  assert.equal(f.afterCRLF, f.beforeCRLF + 1);
+  assert.equal(f.beforeSHA, prior.afterSHA);
+  assert.equal(f.beforeRowsSHA, prior.afterRowsSHA);
+  const ledger = readButterflyLarvaeAudit(directory);
+  const withdrawn = ledger.tables.hostplants.corrections.filter(c => c.before.record_id === 'hostplant-006170');
+  assert.equal(withdrawn.length, 1);
+  assert.deepEqual(f.oldWithdrawal, withdrawn[0]);
+  assert.equal(f.oldWithdrawal.decision, 'withdraw');
+  assert.equal(f.lastBeforeID, ledger.tables.hostplants.additions.at(-1).approved_content.record_id);
+  assert.equal(f.oldWithdrawal.before.insect_id, 'species-20365');
+  assert.equal(f.oldWithdrawal.before.plant_name, 'ササガヤ');
+  assert.equal(f.oldWithdrawal.printed_page, '255');
+  assert.deepEqual(f.row, {
+    ...f.oldWithdrawal.before,
+    observation_type: '摂食未確認',
+    notes: '幼虫を発見 / この記録には摂食の記述はない（白水2006 p.255）',
+  });
+  assert.equal(f.rowAfterSHA, '3bc30ec6a7c1ccaf8f05172ee76175b9666cecdd43238b3b9063708c2d7f267e');
+  assert.equal(sha(JSON.stringify(h630Canon(f.row))), f.rowAfterSHA);
+  assert.equal(line(f.row), f.rawAppendLine);
+  return f;
+}
+let cachedH006170;
+const getH006170 = () => (cachedH006170 ??= readH006170Restoration());
+export function projectH006170Raw(file, input, { strict = false } = {}) {
+  if (tableName(file) !== 'hostplants') return input;
+  const f = getH006170(), hash = sha(input);
+  if (hash === f.beforeSHA) return input;
+  if (hash !== f.afterSHA) {
+    if (strict) throw Error('Unexpected H006170 exact successor bytes');
+    return input;
+  }
+  const text = input.toString('utf8'), lines = textRows(text);
+  assert.equal(lines.length, f.afterRows + 1);
+  assert.equal((text.match(/\r\n/g) || []).length, f.afterCRLF);
+  assert.equal(lines.at(-1), f.rawAppendLine);
+  assert.ok(lines.at(-2).startsWith(f.lastBeforeID + ','));
+  const prior = text.slice(0, -f.rawAppendLine.length);
+  assert.equal(sha(prior), f.beforeSHA);
+  return Buffer.isBuffer(input) ? Buffer.from(prior) : prior;
+}
+export function projectH006170Rows(input, table, { strict = false } = {}) {
+  if (table !== 'hostplants') return input;
+  const f = getH006170();
+  if (!strict && (input.length !== f.afterRows || !isDeepStrictEqual(input.at(-1), f.row))) return input;
+  const hash = digestRows(input);
+  if (input.length === f.beforeRows && hash === f.beforeRowsSHA) return input;
+  if (input.length !== f.afterRows || hash !== f.afterRowsSHA) {
+    if (strict) throw Error('Unexpected H006170 exact successor rows');
+    return input;
+  }
+  assert.deepEqual(input.at(-1), f.row);
+  assert.equal(input.at(-2).record_id, f.lastBeforeID);
+  const prior = input.slice(0, -1);
+  assert.equal(digestRows(prior), f.beforeRowsSHA);
+  return prior;
+}
+// Gate the current two mirrors and immutable post-wording notes together. A
+// predecessor is accepted only when the caller explicitly requests that state.
+export function verifyH006170State(read, { requireAfter = true } = {}) {
+  const f = getH006170();
+  const raw = read('normalized_data/hostplants.csv'), mirror = read('public/hostplants.csv');
+  assert.ok(Buffer.isBuffer(raw) && Buffer.isBuffer(mirror) && raw.equals(mirror), 'H006170 mirror mismatch');
+  const h = sha(raw), state = h === f.afterSHA ? 'after' : h === f.beforeSHA ? 'before' : null;
+  assert.ok(state, 'Unexpected H006170 exact state');
+  if (requireAfter) assert.equal(state, 'after');
+  verifyShirozuWordingState(file => projectH006170Raw(file, read(file), { strict: true }));
+  return state;
+}
+
 export function projectShirozuWordingRaw(file, input, { strict = false } = {}) {
   const table = tableName(file);
   if (!table) return input;
+  input = projectH006170Raw(file, input);
   const f = getWording().tables[table], hash = sha(input);
   if (hash === f.beforeSHA) return input;
   if (hash !== f.afterSHA) {
@@ -182,6 +268,7 @@ export function projectShirozuWordingRaw(file, input, { strict = false } = {}) {
 }
 export function projectShirozuWordingRows(input, table, { strict = false } = {}) {
   if (!Object.hasOwn(wordingExpected,table)) return input;
+  input = projectH006170Rows(input, table);
   const f = getWording().tables[table];
   if (!strict && (input.length !== f.rowCount ||
     !f.changes.every(c => isDeepStrictEqual(input[c.index-1],c.after)))) return input;
@@ -388,9 +475,11 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const ledger = readButterflyLarvaeAudit(directory);
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
-  const wording = getWording();
-  if (Object.entries(wording.tables).some(([table, plan]) =>
-    sha(read('normalized_data/' + table + '.csv')) === plan.afterSHA)) verifyShirozuWordingState(read);
+  const wording = getWording(), restoration = getH006170();
+  const latestHost = ['normalized_data/hostplants.csv', 'public/hostplants.csv'].some(
+    file => [restoration.beforeSHA, restoration.afterSHA].includes(sha(read(file))));
+  if (latestHost || ['normalized_data/general_notes.csv', 'public/general_notes.csv'].some(
+    file => sha(read(file)) === wording.tables.general_notes.afterSHA)) verifyH006170State(read);
   const pending = [];
   for (const [table, plan] of Object.entries(ledger.tables)) {
     const file = 'normalized_data/' + table + '.csv';
