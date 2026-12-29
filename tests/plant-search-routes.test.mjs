@@ -241,6 +241,16 @@ test('OCR redirects retain the historical URLs for one verified plant', async ()
   assert.deepEqual(getFormerPlantMetaPaths('ルバマンサク', 'ja'), ['meta/plant/ルバマンサク.html']);
   assert.deepEqual(getFormerPlantMetaPaths('シマセンプリ', 'en'), []);
   assert.equal(FORMER_PLANT_ROUTES.get('シマセンプリ').currentName, 'シマセンブリ');
+  for (const [old, name, family] of [
+    ['エゾノヘビイチゴ', 'エゾヘビイチゴ', 'バラ科'], ['カンショ', 'サツマイモ', 'ヒルガオ科'],
+    ['ニンドウ', 'スイカズラ', 'スイカズラ科'],
+  ]) {
+    assert.equal(FORMER_PLANT_ROUTES.get(old).currentName, name);
+    assert.deepEqual(getFormerPlantMetaPaths(old, 'ja'), [
+      `meta/plant/${old}.html`, `meta/plant/${old}(${family}).html`,
+    ]);
+    assert.deepEqual(getFormerPlantMetaPaths(old, 'en'), []);
+  }
   for (const name of ['オナラ', 'スミレ', 'キンメヤナギ', 'タブノキの枯れ葉', 'サンザシ属およびリンゴ属']) {
     assert.equal(FORMER_PLANT_ROUTES.get(name), undefined);
   }
@@ -251,7 +261,7 @@ test('verified English source-spelling links use existing accepted English route
   t.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   write(fixture, 'dist/index.html', indexHtml);
   writePlantRenderFixture(fixture);
-  const pairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ']];
+  const pairs = [['シンジュ', 'ニワウルシ'], ['ヨグソミネバリ', 'ミズメ'], ['イロハカエデ', 'イロハモミジ'], ['タカオカエデ', 'イロハモミジ'], ['ホソバタブ', 'アオガシ'], ['ヤブガラシ', 'ヤブカラシ'], ['リュウキュウエノキ', 'クワノハエノキ'], ['コウシュンモダマ', 'ヒメモダマ']];
   const hostPlants = {}, plantDetails = {}, aliasToCanonical = {};
   for (const [alias, accepted] of [...pairs, ['未確認別名', '別種']]) {
     hostPlants[accepted] = ['蛾A', '蛾B'];

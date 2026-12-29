@@ -3,6 +3,14 @@
 const routes = [
   // 北海道森林管理局『樹木図鑑』テウチグルミ（カシグルミ）
   ['テウチグルミ', 'カシグルミ', 'クルミ科'],
+  // 最後の旧表記の記録を外しても、既存の植物ページには対応する和名から到達できるようにする。
+  // 北海道大学『原松次植物標本コレクション目録』分類順リスト p.109 (Fragaria vesca)
+  // https://eprints.lib.hokudai.ac.jp/repo/huscap/all/58866/content-1.pdf#page=118
+  ['エゾノヘビイチゴ', 'エゾヘビイチゴ', 'バラ科', { englishMeta: false }],
+  // 農研機構 カンショ種 Ipomoea batatas https://www.naro.go.jp/collab/breed/0100/0102/index.html
+  ['カンショ', 'サツマイモ', 'ヒルガオ科', { englishMeta: false }],
+  // 熊本大学薬学部薬用植物園 スイカズラ https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/003393.php
+  ['ニンドウ', 'スイカズラ', 'スイカズラ科', { englishMeta: false }],
   ['アカネ科ヤエムグラ属', 'ヤエムグラ属', ''],
   ['タデ科ギシギシ属', 'ギシギシ属', ''],
   ['タケ', 'タケ類', ''],

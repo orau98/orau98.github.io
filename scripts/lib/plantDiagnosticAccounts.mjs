@@ -124,6 +124,15 @@ export function retainedPlantAccounts() {
   // 白水（2006）p.280 はホウライイケマをホウライカガミの誤記と訂正。
   // 植物の識別文と既存 URL は残し、誤記に基づく食草の対応だけを外す。
   taxa.set('ホウライイケマ', 'Cynanchum formosanum');
+  // 2006年版との追加照合で、最後の食草記録を取り下げた既存の識別文。
+  // 照合台帳の学名と植物名簿の学名が一致したときだけページを残す。
+  for (const [name, scientific] of [
+    ['アブラシバ', 'Carex satsumensis'], ['エゾヘビイチゴ', 'Fragaria vesca'],
+    ['オオバキスミレ', 'Viola brevistipulata subsp. brevistipulata var. brevistipulata'],
+    ['シバスゲ', 'Carex nervata'], ['ツルヨシ', 'Phragmites japonicus'],
+    ['テリハキンバイ', 'Potentilla riparia'], ['ナガハシスミレ', 'Viola rostrata subsp. japonica'],
+    ['ヒゴスミレ', 'Viola chaerophylloides var. sieboldiana'],
+  ]) taxa.set(name, scientific);
   return audit.reviews.filter(r => r.site_scientific_name && taxa.get(r.name) === r.site_scientific_name)
     .map(r => [r.name, r.site_scientific_name]);
 }

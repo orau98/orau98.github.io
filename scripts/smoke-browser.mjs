@@ -37,7 +37,7 @@ export const PAGES = [
   { name: '昆虫の詳細（オオミズアオ）', path: `/moth/${E('オオミズアオ')}/`, waitFor: '食草', seo: true },
   // 図鑑I p.325はオオミズアオのカバノキ科を示すがハンノキは特定しない。p.326のオナガミズアオはハンノキの記載あり。
   { name: '昆虫の詳細（オナガミズアオ）', path: `/moth/${E('オナガミズアオ')}/`, waitFor: '食草', seo: true, mothDetail: true },
-  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 18 },
+  { name: '食草ごとの頁（アオスジアゲハ）', path: `/butterfly/${E('アオスジアゲハ')}/`, waitFor: '食草', hostDetail: ['シロモジ', '日本産蝶類標準図鑑', '28頁'], hostCount: 17, collectionPlant: 'ミカン科' },
   { name: '食草ごとの備考（ハンノキスイコバネ）', path: `/moth/${E('ハンノキスイコバネ')}/`, waitFor: '食草', hostDetail: ['ハンノキ', '日本産蛾類標準図鑑 3', 'タニガワハンノキなど'] },
   { name: '昆虫の初期表示（アトジロキリガ）', path: `/moth/${E('アトジロキリガ')}/`, waitFor: '発生時期', opening: 'アトジロキリガ', seo: true },
   { name: '発生時期の記録と出典（ウスバフユシャク）', path: `/moth/${E('ウスバフユシャク')}/`, waitFor: '発生時期', seasonSources: true },
@@ -456,6 +456,14 @@ async function checkPage(browser, origin, page, viewport) {
     try {
       const [plant, publication, expected] = page.hostDetail;
       const hosts = tab.getByRole('region', { name: '食草・食樹', exact: true });
+      if (page.collectionPlant) {
+        const name = page.collectionPlant + 'の出典 1件';
+        const collection = tab.getByRole('region', { name: '摂食未確認の植物との関係', exact: true });
+        await collection.getByRole('button', { name, exact: true }).waitFor({ timeout: 10000 });
+        if (await hosts.getByRole('button', { name, exact: true }).count()) {
+          problems.push(page.collectionPlant + ' の発見記録が食草にも含まれている');
+        }
+      }
       const toggle = hosts.getByRole('button', { name: plant + 'の出典 1件', exact: true });
       await toggle.waitFor({ timeout: 10000 });
       if (await hosts.getByRole('button', { name: /記録の詳細/ }).count() ||

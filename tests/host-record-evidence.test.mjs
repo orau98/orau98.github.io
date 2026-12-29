@@ -449,7 +449,35 @@ test('all retained normalized host records preserve source metadata instead of f
   // Only these exact blank-condition rows retired or qualified after re-reading 白水（2006）
   // count towards historical coverage. No new literature rows can stand in for missing originals.
   const larvae = JSON.parse(fs.readFileSync(new URL('../data/source_audits/shirozu-hara-1960-1962.json', import.meta.url), 'utf8'));
-  const changes = larvae.tables.hostplants.corrections;
+  const changes = larvae.tables.hostplants.corrections.filter(c => !c.evidence);
+  const followup = larvae.tables.hostplants.corrections.filter(c => c.evidence);
+  const additionalBlanks = followup.filter(c => !c.before.observation_type);
+  assert.deepEqual(additionalBlanks.map(c => c.before.record_id), [
+    '004791', '004808', '004840', '004841', '004850', '005204', '005205', '005206', '005285',
+    '005286', '005287', '005348', '005366', '005387', '005388', '005389', '005870', '005871',
+    '006061', '006062', '006063', '006067', '006068', '006069', '006070', '006072', '006073',
+    '006074', '006076', '006077', '006078', '006079', '006080', '006091', '006102', '006103',
+    '006104', '006105', '006129', '006130', '006133', '006139', '006141', '006145', '006162',
+    '006163', '006164', '006165', '006170', '006172', '006173', '006175', '006176', '006190',
+    '006191', '006205', '006208', '006210', '006218', '006219', '006221', '006223', '006230',
+    '006231', '006284', '006287', '006289', '006296', '006297', '006300', '006321', '006322',
+    '006323', '006331', '006334', '006336', '006347',
+  ].map(s => 'hostplant-' + s));
+  assert.equal(followup.length, 126);
+  for (const c of followup) {
+    const id = c.before.record_id;
+    assert.ok(c.evidence && c.printed_page && c.pdf_page);
+    assert.equal(c.before.reference, '日本産蝶類標準図鑑');
+    if (!c.before.observation_type) assert.ok(!corrected.has(id) && !ecologyExplicit.has(id));
+    if (c.decision === 'withdraw') {
+      assert.ok(!byId.has(id) && !records.has(id));
+    } else {
+      assert.equal(c.decision, 'include');
+      assert.deepEqual(byId.get(id), c.approved_content);
+      assert.ok(['産卵植物', '摂食未確認', '飼育'].includes(c.approved_content.observation_type));
+      assert.equal(records.get(id).observationType, c.approved_content.observation_type);
+    }
+  }
   assert.deepEqual(changes.map(c => c.before.record_id), [
     'hostplant-005443', 'hostplant-005447', 'hostplant-005448', 'hostplant-005449',
     'hostplant-005450', 'hostplant-005875', 'hostplant-005908', 'hostplant-005909',
@@ -474,7 +502,7 @@ test('all retained normalized host records preserve source metadata instead of f
   }
   const covered = blanks + corrected.size + archivedBlankCount + supersededHistoricCorrectionCount
     + hhbHistoricalCoverage + memoHistoricalCoverage + ecologyExplicit.size + ecologyArchived.length
-    + retiredPlantNames.length + changes.length;
+    + retiredPlantNames.length + changes.length + additionalBlanks.length;
   assert.ok(covered > 3000, `expected full source coverage, got ${covered}`);
   const adeku = records.get('hostplant-004439');
   assert.equal(adeku?.observationType, '');

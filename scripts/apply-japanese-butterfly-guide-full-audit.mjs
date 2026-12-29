@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { parseCsv, serializeField, toObjects } from './lib/csvQuality.mjs';
 import { readAdultEcologyAudit } from './lib/adultEcologyHistory.mjs';
 import { butterflyNoteHistory } from './lib/decemberNoteHistory.mjs';
+import { beforeButterflyLarvaeRaw } from './lib/shirozuHara.mjs';
 import { loadButterflyMergedTaxonRedirects } from './lib/mergedTaxonRedirects.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -246,9 +247,15 @@ function classifyAll(actionGroups, tables) {
     const table = tables[tableName];
     // Classify July actions against the authenticated snapshot only. Neither
     // the current data nor the prospective output is populated from this map.
-    const view = tableName === 'notes' && history
-      ? { ...table, byId: new Map([...table.byId, ...history.prior]) }
-      : table;
+    let view = table;
+    if (tableName === 'notes' && history) {
+      view = { ...table, byId: new Map([...table.byId, ...history.prior]) };
+    } else if (tableName === 'hosts' && table.rows.some(row => row.record_id.startsWith('host-shirozu-hara-'))) {
+      // ホシミスジの5行は白水（2006）p.234で再確認した幼虫発見記録。
+      // 変更後のCSV全体と照合台帳が一致した場合だけ、7月の検査に元の行を渡す。
+      const prior = beforeButterflyLarvaeRaw('normalized_data/hostplants.csv', table.source, { strict: true });
+      view = { ...table, byId: new Map(toObjects(parseCsv(prior)).map(row => [row.record_id, row])) };
+    }
     for (const action of actionGroups[tableName]) {
       result.push({ tableName, ...classifyAction(action, view) });
     }
