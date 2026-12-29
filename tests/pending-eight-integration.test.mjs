@@ -1,3 +1,4 @@
+import {projectThreeSourceRoleRaw} from '../scripts/lib/threeSourceRoleHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -82,7 +83,7 @@ test('latest 33 scope exact inverse retains upstream and validates historical br
  assert.equal(m.order.length,9);assert.equal(m.scope.hostplants_modify,8);
  let total=0;
  for(const [p,e] of Object.entries(m.files)){
-  const live=read(p);assert.equal(sha(live),e.after_sha,p);
+  const live=projectThreeSourceRoleRaw(p,read(p),{strict:true});assert.equal(sha(live),e.after_sha,p);
   const l=live.toString().match(/[^\r\n]*(?:\r\n|\n|$)/g).filter(Boolean);
   for(const x of [...e.edits].reverse()){
    assert.deepEqual(l.slice(x.afterAt,x.afterAt+x.after.length),x.after,p);
@@ -97,7 +98,7 @@ test('latest 33 scope exact inverse retains upstream and validates historical br
  assert.equal(total,33);
  const bridge=readPendingEightBridge();assert.equal(Object.keys(bridge.files).length,4);
  for(const [p,e] of Object.entries(bridge.files)){
-  const live=read(p),old=projectPendingLatestFile(p,live,{strict:true});
+  const live=projectThreeSourceRoleRaw(p,read(p),{strict:true}),old=projectPendingLatestFile(p,live,{strict:true});
   assert.equal(sha(old),e.beforeSHA);assert.equal(sha(live),e.afterSHA);
   assert.deepEqual(projectPendingLatestRows(parse(live),p.split('/').pop().slice(0,-4),{strict:true}),parse(old));
   assert.throws(()=>projectPendingLatestFile(p,Buffer.concat([live,Buffer.from('\n')]),{strict:true}));
