@@ -115,6 +115,109 @@ export function projectH630PartRows(input, table, { strict = false } = {}) {
   return prior;
 }
 
+const wordingFile = 'data/source_audits/shirozu-hara-wording-corrections-2026-12-29.json';
+const wordingSeal = '9dd0ba9e999f37f8f39a3be18e20ebcbc16a296ac09b2785a690d69d1d1a0a7e';
+const wordingExpected = {
+  hostplants: [['host-shirozu-hara-j010-01', 'notes']],
+  general_notes: [
+    ['note-shirozu-hara-j014-eco','content'], ['note-shirozu-hara-j039-eco','content'],
+    ['note-shirozu-hara-j072-eco','content'], ['note-shirozu-hara-j091-season','content'],
+    ['note-shirozu-hara-j119-eco','content'], ['note-shirozu-hara-j161-season','content'],
+  ],
+};
+export function readShirozuWording(directory = root) {
+  const bytes = fs.readFileSync(path.join(directory, wordingFile));
+  assert.equal(sha(bytes), wordingSeal, 'Shirozu wording sealed fixture');
+  const f = JSON.parse(bytes);
+  assert.equal(f.baseCommit, '98fa15cbc3163cf33ec551d0658715373f29bea8');
+  assert.equal(f.baseTree, '3348f294f1dbc9bcb562671f17c9001657b1e4ce');
+  assert.deepEqual(Object.keys(f.tables).sort(), Object.keys(wordingExpected).sort());
+  const ledger = readButterflyLarvaeAudit(directory), h = ledger.concurrent_h630, n = ledger.tables.general_notes;
+  for (const [table, plan] of Object.entries(f.tables)) {
+    const isHost = table === 'hostplants';
+    assert.equal(plan.beforeSHA, isHost ? h.after_sha256 : n.after_sha256);
+    assert.equal(plan.beforeRowsSHA, isHost ? h.after_rows_sha256 : n.after_rows_sha256);
+    assert.equal(plan.rowCount, isHost ? ledger.tables.hostplants.after_count : n.after_count);
+    assert.equal(plan.crlf, plan.rowCount + 1);
+    assert.deepEqual(plan.changes.map(c => [c.id,c.column]), wordingExpected[table]);
+    assert.equal(new Set(plan.changes.map(c => c.index)).size, plan.changes.length);
+    for (const c of plan.changes) {
+      assert.ok(c.index > 0 && c.index <= plan.rowCount);
+      assert.equal(c.before.record_id, c.id);
+      assert.deepEqual(c.after, {...c.before,[c.column]:c.after[c.column]});
+      assert.notEqual(c.before[c.column], c.after[c.column]);
+      assert.equal(sha(JSON.stringify(h630Canon(c.before))), c.rowBeforeSHA);
+      assert.equal(sha(JSON.stringify(h630Canon(c.after))), c.rowAfterSHA);
+      assert.equal(line(c.before), c.rawBeforeLine);
+      assert.equal(line(c.after), c.rawAfterLine);
+    }
+  }
+  assert.equal(f.tables.general_notes.changes.find(c => c.id === 'note-shirozu-hara-j091-season').rowAfterSHA,
+    '7375a4fe79b28faf1f7d9292c03a17771e3c37a77be8fef408123d71a304e7fc');
+  assert.equal(f.tables.general_notes.changes.at(-1).rowAfterSHA,
+    '07cf5b33ae161128a21f1eb8dd7f5fc73b229926197f9daa74f79affdcd84834');
+  return f;
+}
+let cachedWording;
+const getWording = () => (cachedWording ??= readShirozuWording());
+export function projectShirozuWordingRaw(file, input, { strict = false } = {}) {
+  const table = tableName(file);
+  if (!table) return input;
+  const f = getWording().tables[table], hash = sha(input);
+  if (hash === f.beforeSHA) return input;
+  if (hash !== f.afterSHA) {
+    if (strict) throw Error('Unexpected Shirozu wording exact successor bytes: ' + file);
+    return input;
+  }
+  const text = input.toString('utf8'), lines = textRows(text);
+  assert.equal(lines.length, f.rowCount + 1);
+  assert.equal((text.match(/\r\n/g) || []).length, f.crlf);
+  for (const c of f.changes) {
+    assert.equal(lines[c.index], c.rawAfterLine, c.id);
+    lines[c.index] = c.rawBeforeLine;
+  }
+  const prior = lines.join('');
+  assert.equal(sha(prior), f.beforeSHA);
+  return Buffer.isBuffer(input) ? Buffer.from(prior) : prior;
+}
+export function projectShirozuWordingRows(input, table, { strict = false } = {}) {
+  if (!Object.hasOwn(wordingExpected,table)) return input;
+  const f = getWording().tables[table];
+  if (!strict && (input.length !== f.rowCount ||
+    !f.changes.every(c => isDeepStrictEqual(input[c.index-1],c.after)))) return input;
+  const hash = digestRows(input);
+  if (input.length === f.rowCount && hash === f.beforeRowsSHA) return input;
+  if (input.length !== f.rowCount || hash !== f.afterRowsSHA) {
+    if (strict) throw Error('Unexpected Shirozu wording exact successor rows: ' + table);
+    return input;
+  }
+  const prior = [...input];
+  for (const c of f.changes) {
+    assert.deepEqual(prior[c.index-1],c.after);
+    prior[c.index-1] = c.before;
+  }
+  assert.equal(digestRows(prior),f.beforeRowsSHA);
+  return prior;
+}
+// File-level projections are independent so historical callers can accept old
+// snapshots. The current-state gate separately rejects any mixed two-table
+// state, including a normalized/public mismatch.
+export function verifyShirozuWordingState(read, { requireAfter = true } = {}) {
+  let state;
+  for (const [table,f] of Object.entries(getWording().tables)) {
+    const raw = read('normalized_data/' + table + '.csv');
+    const mirror = read('public/' + table + '.csv');
+    assert.ok(Buffer.isBuffer(raw) && Buffer.isBuffer(mirror) && raw.equals(mirror),
+      'Shirozu wording mirror mismatch: ' + table);
+    const hash = sha(raw), current = hash === f.afterSHA ? 'after' : hash === f.beforeSHA ? 'before' : null;
+    assert.ok(current,'Unexpected Shirozu wording state: ' + table);
+    if (state) assert.equal(current,state,'Mixed Shirozu wording table state');
+    state = current;
+  }
+  if (requireAfter) assert.equal(state,'after');
+  return state;
+}
+
 function bibliographyText() {
   return getAudit().bibliography.entries.map(entry => '  {\n' +
     Object.entries(entry).map(([key, value]) => '    ' + key + ': ' +
@@ -126,6 +229,7 @@ function bibliographyText() {
 // complete, sealed successor may be projected. No historical view is published.
 export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
   if (!tableName(file) && file !== 'src/utils/bibliographySupplement.js') return input;
+  input = projectShirozuWordingRaw(file, input);
   input = projectH630PartRaw(file, input);
   const audit = getAudit();
   const bib = file === audit.bibliography.file;
@@ -162,6 +266,7 @@ export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
 
 export function beforeButterflyLarvaeRows(input, table, { strict = false } = {}) {
   if (table !== 'hostplants' && table !== 'general_notes') return input;
+  input = projectShirozuWordingRows(input, table);
   input = projectH630PartRows(input, table);
   const plan = getAudit().tables[table];
   if (!plan) return input;
@@ -283,6 +388,9 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const ledger = readButterflyLarvaeAudit(directory);
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
+  const wording = getWording();
+  if (Object.entries(wording.tables).some(([table, plan]) =>
+    sha(read('normalized_data/' + table + '.csv')) === plan.afterSHA)) verifyShirozuWordingState(read);
   const pending = [];
   for (const [table, plan] of Object.entries(ledger.tables)) {
     const file = 'normalized_data/' + table + '.csv';
@@ -302,7 +410,7 @@ export function checkButterflyLarvae(write = false, directory = root) {
     const priorRows = beforeButterflyLarvaeRows(rows, table, { strict: true });
     for (const change of plan.corrections) assert.deepEqual(priorRows[change.index - 1], change.before);
     const publication = table === 'hostplants' ? withH630Correction(result) : result;
-    if (!current.equals(Buffer.from(publication))) pending.push({ file, result: publication });
+    if (!projectShirozuWordingRaw(file, current).equals(Buffer.from(publication))) pending.push({ file, result: publication });
   }
   const bib = ledger.bibliography;
   const current = read(bib.file);

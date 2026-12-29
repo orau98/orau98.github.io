@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import test from 'node:test';
 import Papa from 'papaparse';
 import {
-  beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows, projectH630PartRaw,
+  beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows, projectShirozuWordingRaw, projectH630PartRaw,
   checkButterflyLarvae, readButterflyLarvaeAudit, verifyButterflyLarvaeLedger,
 } from '../scripts/lib/shirozuHara.mjs';
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
@@ -31,7 +31,7 @@ const previous = {};
 const strict = { strict: true };
 for (const table of Object.keys(audit.tables)) {
   const file = 'normalized_data/' + table + '.csv';
-  const data = projectH630PartRaw(file, read(file));
+  const data = projectH630PartRaw(file, projectShirozuWordingRaw(file, read(file), strict));
   live[table] = parse(data);
   previous[table] = parse(beforeButterflyLarvaeRaw(file, data, strict));
 }
@@ -46,9 +46,9 @@ test('白水・原の書誌とCSVは承認した行だけを再現し、途中�
   assert.deepEqual(checkButterflyLarvae(), []);
   for (const [table, plan] of Object.entries(audit.tables)) {
     const file = 'normalized_data/' + table + '.csv';
-    const data = projectH630PartRaw(file, read(file));
+    const data = projectH630PartRaw(file, projectShirozuWordingRaw(file, read(file), strict));
     assert.deepEqual(read('public/' + table + '.csv'), read(file));
-    assert.deepEqual(projectH630PartRaw('public/' + table + '.csv', read('public/' + table + '.csv')), data);
+    assert.deepEqual(projectH630PartRaw('public/' + table + '.csv', projectShirozuWordingRaw('public/' + table + '.csv', read('public/' + table + '.csv'), strict)), data);
     assert.equal(sha(data), plan.after_sha256);
     assert.equal(live[table].length, plan.after_count);
     assert.equal(sha(beforeButterflyLarvaeRaw(file, data, strict)), plan.before_sha256);
