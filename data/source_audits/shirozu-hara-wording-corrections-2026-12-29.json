@@ -1,0 +1,295 @@
+{
+  "baseCommit": "3e5b223a06803880608133487bc9c00eb4d7ce6a",
+  "baseTree": "3a253baa2aa35b9713907b5a52f458bd8ed5fd54",
+  "scope": "Seven wording-only corrections, preserving all prior source-audit fixtures and H630 correction. The j091 season phrase retains source uncertainty and the original month display without changing the parser.",
+  "sourceReviews": {
+    "vol1SHA": "80b94adcc2adb2e815fb2efcc3273530576a80f2fab0aadc5ef17df26742cd84",
+    "vol2SHA": "dae938ee0d9f0a8702009f07cb1e6aa804d0d12500312aebf2d40194083556aa",
+    "note": "Actual printed pages verified; partial fourth generation phrased as reported possibility; j091 survival statement reordered without adding dates."
+  },
+  "tables": {
+    "hostplants": {
+      "rowCount": 22351,
+      "crlf": 22352,
+      "beforeSHA": "ca8f333bed7252529fa13c962d5ec1dba49eed6a6e21c4df99464a484e50e1f8",
+      "afterSHA": "25943b4e8bae50d520e23dbd4280a96f6ec55fd2f856b49729e47edf5baa131a",
+      "beforeRowsSHA": "e21a618cce2eba1c9b1876e459fb710492178fc93e932825ba275cd0d5836d89",
+      "afterRowsSHA": "a37ec7bec976794135e45cfb830a1e339356a61b72c0bac08fb720dd2c486578",
+      "changes": [
+        {
+          "id": "host-shirozu-hara-j010-01",
+          "index": 22123,
+          "column": "notes",
+          "rowBeforeSHA": "7bd02f424a62efb18fcada48e7e9f142b2dedd273315202548dc2858c96dcd0a",
+          "rowAfterSHA": "28b2f64de3b75dd558c903b51e849b5cf0556dc50f57fffbbdf595fcbddb2384",
+          "rawBeforeLine": "host-shirozu-hara-j010-01,species-20414,オオアワガエリ,イネ科,飼育,,幼虫,原色日本蝶類幼虫大図鑑 第2巻 p. 59,飼育に用いられた / 野外の食草は別にあると著者は推定している\r\n",
+          "rawAfterLine": "host-shirozu-hara-j010-01,species-20414,オオアワガエリ,イネ科,飼育,,幼虫,原色日本蝶類幼虫大図鑑 第2巻 p. 59,飼育に用いられた / 本来の食草は別にあると著者は推定している\r\n",
+          "before": {
+            "record_id": "host-shirozu-hara-j010-01",
+            "insect_id": "species-20414",
+            "plant_name": "オオアワガエリ",
+            "plant_family": "イネ科",
+            "observation_type": "飼育",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻 p. 59",
+            "notes": "飼育に用いられた / 野外の食草は別にあると著者は推定している"
+          },
+          "after": {
+            "record_id": "host-shirozu-hara-j010-01",
+            "insect_id": "species-20414",
+            "plant_name": "オオアワガエリ",
+            "plant_family": "イネ科",
+            "observation_type": "飼育",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻 p. 59",
+            "notes": "飼育に用いられた / 本来の食草は別にあると著者は推定している"
+          },
+          "source": {
+            "volume": 2,
+            "printed_page": "59",
+            "frame": 60,
+            "pdf_start": 5,
+            "pdf_page": 56,
+            "number": 184,
+            "name": "カラフトタカネキマダラセセリ",
+            "original_name": "Carterocephalus sylvicola isshikii"
+          }
+        }
+      ]
+    },
+    "general_notes": {
+      "rowCount": 9850,
+      "crlf": 9851,
+      "beforeSHA": "546bd0e4afb9892fffd686edac4c7038d3c559a6338c3d1fc48e36bc5ca91708",
+      "afterSHA": "f639aa84a63502fc988d078b00d1f3cb2db37dbe988e835366614c6eb153abab",
+      "beforeRowsSHA": "763817650a9eb455b1c57dcd252afb356a5f232bce8c58e481b178857d8d8dd5",
+      "afterRowsSHA": "514c2bafa96d5d4eb84272d634ea0508f52abde8d3c74799794d99a617279bf0",
+      "changes": [
+        {
+          "id": "note-shirozu-hara-j014-eco",
+          "index": 9648,
+          "column": "content",
+          "rowBeforeSHA": "73e422634763f6885067b4117f50af01c6d5ac97b9b9ac26b781a0b79c5e2337",
+          "rowAfterSHA": "2fb5625613ebcc69dc0e9a1ac0b47a7cdf9b736944349119d587d8285690bc1c",
+          "rawBeforeLine": "note-shirozu-hara-j014-eco,species-20418,生態情報,地面に近い葉の付け根に、卵を数個から十数個並べて産むことが多い。夏に孵化した幼虫は餌を取らずに冬を越し、翌春に食草が芽吹くと食べ始める。,原色日本蝶類幼虫大図鑑 第2巻,58,1962\r\n",
+          "rawAfterLine": "note-shirozu-hara-j014-eco,species-20418,生態情報,地面に近い食草の部分に産卵し、通常は葉脈に卵を数個、ときに十数個並べる。夏に孵化した幼虫は餌を取らずに冬を越し、翌春に食草が芽吹くと食べ始める。,原色日本蝶類幼虫大図鑑 第2巻,58,1962\r\n",
+          "before": {
+            "record_id": "note-shirozu-hara-j014-eco",
+            "insect_id": "species-20418",
+            "note_type": "生態情報",
+            "content": "地面に近い葉の付け根に、卵を数個から十数個並べて産むことが多い。夏に孵化した幼虫は餌を取らずに冬を越し、翌春に食草が芽吹くと食べ始める。",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻",
+            "page": "58",
+            "year": "1962"
+          },
+          "after": {
+            "record_id": "note-shirozu-hara-j014-eco",
+            "insect_id": "species-20418",
+            "note_type": "生態情報",
+            "content": "地面に近い食草の部分に産卵し、通常は葉脈に卵を数個、ときに十数個並べる。夏に孵化した幼虫は餌を取らずに冬を越し、翌春に食草が芽吹くと食べ始める。",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻",
+            "page": "58",
+            "year": "1962"
+          },
+          "source": {
+            "volume": 2,
+            "printed_page": "58",
+            "frame": 59,
+            "pdf_start": 5,
+            "pdf_page": 55,
+            "number": 181,
+            "name": "スジグロチャバネセセリ",
+            "original_name": "Thymelicus leoninus"
+          }
+        },
+        {
+          "id": "note-shirozu-hara-j039-eco",
+          "index": 9674,
+          "column": "content",
+          "rowBeforeSHA": "3d8ae230bb3ec8200058322319c007f01ec63fa0dab188b665e49b7203d77696",
+          "rowAfterSHA": "272fa7440f6c002ecbe8b1dc368ac340e95f0b3e4e8afbbd54427fd816006ecc",
+          "rawBeforeLine": "note-shirozu-hara-j039-eco,species-20186,生態情報,主に葉裏、ときに葉の表側に1卵ずつ産む。4齢までは鳥のふんに似た体色で、終齢の5齢になると緑色に変わる。蛹で冬を越す。,原色日本蝶類幼虫大図鑑 第1巻,22,1960\r\n",
+          "rawAfterLine": "note-shirozu-hara-j039-eco,species-20186,生態情報,主に葉裏、ときに葉の表側に1卵ずつ産む。2〜4齢の幼虫は鳥のふんに似た体色で、終齢の5齢になると緑色に変わる。蛹で冬を越す。,原色日本蝶類幼虫大図鑑 第1巻,22,1960\r\n",
+          "before": {
+            "record_id": "note-shirozu-hara-j039-eco",
+            "insect_id": "species-20186",
+            "note_type": "生態情報",
+            "content": "主に葉裏、ときに葉の表側に1卵ずつ産む。4齢までは鳥のふんに似た体色で、終齢の5齢になると緑色に変わる。蛹で冬を越す。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "22",
+            "year": "1960"
+          },
+          "after": {
+            "record_id": "note-shirozu-hara-j039-eco",
+            "insect_id": "species-20186",
+            "note_type": "生態情報",
+            "content": "主に葉裏、ときに葉の表側に1卵ずつ産む。2〜4齢の幼虫は鳥のふんに似た体色で、終齢の5齢になると緑色に変わる。蛹で冬を越す。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "22",
+            "year": "1960"
+          },
+          "source": {
+            "volume": 1,
+            "printed_page": "22",
+            "frame": 19,
+            "pdf_start": 4,
+            "pdf_page": 16,
+            "number": 8,
+            "name": "オナガアゲハ",
+            "original_name": "Papilio macilentus"
+          }
+        },
+        {
+          "id": "note-shirozu-hara-j072-eco",
+          "index": 9704,
+          "column": "content",
+          "rowBeforeSHA": "7e3265719a75dd000c501cf6a06b441fecc7eaed3c65631c665d379e295d62d1",
+          "rowAfterSHA": "669ebfafc33928a9837f2f3cca74c738ab8f554846ceec9e08721e866fa3188e",
+          "rawBeforeLine": "note-shirozu-hara-j072-eco,species-20230,生態情報,幹や枝の樹皮の裂け目やくぼみに1〜数卵ずつ産む。3〜4齢の幼虫は葉の表側の先端近くで休む。卵で冬を越す。,原色日本蝶類幼虫大図鑑 第1巻,58,1960\r\n",
+          "rawAfterLine": "note-shirozu-hara-j072-eco,species-20230,生態情報,幹や枝の樹皮の裂け目やしわのある部分に1〜数卵ずつ産む。3〜4齢の幼虫は葉の表側の先端近くで休む。卵で冬を越す。,原色日本蝶類幼虫大図鑑 第1巻,58,1960\r\n",
+          "before": {
+            "record_id": "note-shirozu-hara-j072-eco",
+            "insect_id": "species-20230",
+            "note_type": "生態情報",
+            "content": "幹や枝の樹皮の裂け目やくぼみに1〜数卵ずつ産む。3〜4齢の幼虫は葉の表側の先端近くで休む。卵で冬を越す。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "58",
+            "year": "1960"
+          },
+          "after": {
+            "record_id": "note-shirozu-hara-j072-eco",
+            "insect_id": "species-20230",
+            "note_type": "生態情報",
+            "content": "幹や枝の樹皮の裂け目やしわのある部分に1〜数卵ずつ産む。3〜4齢の幼虫は葉の表側の先端近くで休む。卵で冬を越す。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "58",
+            "year": "1960"
+          },
+          "source": {
+            "volume": 1,
+            "printed_page": "58",
+            "frame": 56,
+            "pdf_start": 4,
+            "pdf_page": 53,
+            "number": 58,
+            "name": "ウラキンシジミ",
+            "original_name": "Ussuriana stygiana"
+          }
+        },
+        {
+          "id": "note-shirozu-hara-j091-season",
+          "index": 9723,
+          "column": "content",
+          "rowBeforeSHA": "bc0b9d09554c810b81283644aecd121d2f47e3e6ab2a32ea5ded3b6d8281ac6c",
+          "rowAfterSHA": "7375a4fe79b28faf1f7d9292c03a17771e3c37a77be8fef408123d71a304e7fc",
+          "rawBeforeLine": "note-shirozu-hara-j091-season,species-20246,出現時期,年1回、7〜8月に発生し、雌は8月から10月ごろまで生き残ることもある。,原色日本蝶類幼虫大図鑑 第1巻,63,1960\r\n",
+          "rawAfterLine": "note-shirozu-hara-j091-season,species-20246,出現時期,年1回、7〜8月に発生し、10月ごろまで、生き残った雌が見られることもある。,原色日本蝶類幼虫大図鑑 第1巻,63,1960\r\n",
+          "before": {
+            "record_id": "note-shirozu-hara-j091-season",
+            "insect_id": "species-20246",
+            "note_type": "出現時期",
+            "content": "年1回、7〜8月に発生し、雌は8月から10月ごろまで生き残ることもある。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "63",
+            "year": "1960"
+          },
+          "after": {
+            "record_id": "note-shirozu-hara-j091-season",
+            "insect_id": "species-20246",
+            "note_type": "出現時期",
+            "content": "年1回、7〜8月に発生し、10月ごろまで、生き残った雌が見られることもある。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "63",
+            "year": "1960"
+          },
+          "source": {
+            "volume": 1,
+            "printed_page": "63",
+            "frame": 61,
+            "pdf_start": 4,
+            "pdf_page": 58,
+            "number": 69,
+            "name": "ジョウザンミドリシジミ",
+            "original_name": "Favonius cognatus"
+          }
+        },
+        {
+          "id": "note-shirozu-hara-j119-eco",
+          "index": 9751,
+          "column": "content",
+          "rowBeforeSHA": "355b0e807ac62cc861e444eb8863bc17bafb50b4791a5fba2367ab42f9ddcbb3",
+          "rowAfterSHA": "e70736b4e1552354d2b6fa135fda614a754958acb5a33439d8a602bd97f88289",
+          "rawBeforeLine": "note-shirozu-hara-j119-eco,species-20278,生態情報,トチノキで育つ幼虫は、初めは花穂で、3回目の脱皮の前には近くの葉の裏で休むことが多い。南九州ではミズキのつぼみの利用も記録された。,原色日本蝶類幼虫大図鑑 第2巻,52,1962\r\n",
+          "rawAfterLine": "note-shirozu-hara-j119-eco,species-20278,生態情報,トチノキで育つ幼虫は、初めは花穂で、3回目の脱皮の前には近くの葉の裏で休むことが多い。南九州ではミズキのつぼみに幼虫が見つかった記録もあるが、摂食は明記されていない。,原色日本蝶類幼虫大図鑑 第2巻,52,1962\r\n",
+          "before": {
+            "record_id": "note-shirozu-hara-j119-eco",
+            "insect_id": "species-20278",
+            "note_type": "生態情報",
+            "content": "トチノキで育つ幼虫は、初めは花穂で、3回目の脱皮の前には近くの葉の裏で休むことが多い。南九州ではミズキのつぼみの利用も記録された。",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻",
+            "page": "52",
+            "year": "1962"
+          },
+          "after": {
+            "record_id": "note-shirozu-hara-j119-eco",
+            "insect_id": "species-20278",
+            "note_type": "生態情報",
+            "content": "トチノキで育つ幼虫は、初めは花穂で、3回目の脱皮の前には近くの葉の裏で休むことが多い。南九州ではミズキのつぼみに幼虫が見つかった記録もあるが、摂食は明記されていない。",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻",
+            "page": "52",
+            "year": "1962"
+          },
+          "source": {
+            "volume": 2,
+            "printed_page": "52",
+            "frame": 53,
+            "pdf_start": 5,
+            "pdf_page": 49,
+            "number": 170,
+            "name": "スギタニルリシジミ",
+            "original_name": "Celastrina sugitanii"
+          }
+        },
+        {
+          "id": "note-shirozu-hara-j161-season",
+          "index": 9786,
+          "column": "content",
+          "rowBeforeSHA": "483ad1206b50fa076ee6aa2bba6ed5f4635f25be6f2cb71a9277e597e21aa6d9",
+          "rowAfterSHA": "07cf5b33ae161128a21f1eb8dd7f5fc73b229926197f9daa74f79affdcd84834",
+          "rawBeforeLine": "note-shirozu-hara-j161-season,species-20347,出現時期,暖地では4〜5月、6〜7月、8〜9月の年3回発生する。,原色日本蝶類幼虫大図鑑 第1巻,44,1960\r\n",
+          "rawAfterLine": "note-shirozu-hara-j161-season,species-20347,出現時期,暖地では4〜5月、6〜7月、8〜9月に主に年3回発生し、部分的な第4化が生じる場合もあるとされる。,原色日本蝶類幼虫大図鑑 第1巻,44,1960\r\n",
+          "before": {
+            "record_id": "note-shirozu-hara-j161-season",
+            "insect_id": "species-20347",
+            "note_type": "出現時期",
+            "content": "暖地では4〜5月、6〜7月、8〜9月の年3回発生する。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "44",
+            "year": "1960"
+          },
+          "after": {
+            "record_id": "note-shirozu-hara-j161-season",
+            "insect_id": "species-20347",
+            "note_type": "出現時期",
+            "content": "暖地では4〜5月、6〜7月、8〜9月に主に年3回発生し、部分的な第4化が生じる場合もあるとされる。",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻",
+            "page": "44",
+            "year": "1960"
+          },
+          "source": {
+            "volume": 1,
+            "printed_page": "44",
+            "frame": 41,
+            "pdf_start": 4,
+            "pdf_page": 38,
+            "number": 36,
+            "name": "コミスジ",
+            "original_name": "Neptis aceris intermedia"
+          }
+        }
+      ]
+    }
+  }
+}
