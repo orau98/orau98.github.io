@@ -169,7 +169,7 @@ test('既出の18件を重ねず、産卵と摂食未確認を食草・訪花・
       }
     }
   }
-  assert.deepEqual(counts, { 文献: 169, 飼育: 62, '野外（国内）': 3, 産卵植物: 14, 摂食未確認: 78 });
+  assert.deepEqual(counts, { 文献: 171, 飼育: 62, '野外（国内）': 3, 産卵植物: 14, 摂食未確認: 78 });
   assert.equal(plants.additions.filter(x => x.source === 'guide2006').length, 18);
   const withdrawn = plants.corrections.filter(c => c.decision === 'withdraw');
   assert.equal(withdrawn.length, 69);
@@ -222,7 +222,7 @@ test('食草の有無は種と植物だけでなく出典別に判定し、他�
   const edits = plants.corrections.filter(x => x.evidence);
   assert.equal(edits.length, 126);
   assert.equal(new Set(edits.map(x => x.item)).size, 41);
-  assert.equal(plants.additions.length, 243);
+  assert.equal(plants.additions.length, 245);
   const rows = new Map(live.hostplants.map(r => [r.record_id, r]));
   for (const e of edits) {
     const id = e.before.record_id;
@@ -261,4 +261,38 @@ test('食草の有無は種と植物だけでなく出典別に判定し、他�
   const broken = structuredClone(audit);
   broken.tables.hostplants.corrections.find(x => x.evidence).pdf_page += 1;
   assert.throws(() => verifyButterflyLarvaeLedger(broken, taxa));
+});
+
+test('旧和名のヒロハシラシマメダケはコチャバネセセリのキボウシノ1件に限定する', () => {
+  const row = items.get('12');
+  const entries = live.hostplants.filter(v => v.plant_name === 'キボウシノ' && v.insect_id === row.site_taxon.id);
+  assert.equal(entries.length, 1);
+  const [entry] = entries;
+  assert.equal(entry.reference, '原色日本蝶類幼虫大図鑑 第2巻 p. 64');
+  assert.equal(entry.observation_type, '文献');
+  assert.match(entry.notes, /ヒロハシラシマメダケ/);
+  const hostNames = current.get(row.site_taxon.id).hostPlants.map(v => v.split('（')[0]);
+  for (const name of ['キボウシノ', 'ゴキダケ', 'メダケ', 'アズマネザサ']) {
+    assert.equal(hostNames.filter(n => n === name).length, 1);
+  }
+  assert.ok(!hostNames.includes('ヒロハシラシマメダケ'));
+  const plant = audit.plant_accounts.find(p => p.account.plant_name === 'キボウシノ');
+  assert.equal(plant.account.scientific_name, 'Pleioblastus kodzumae');
+  assert.match(plant.account.text, /メダケ/);
+});
+
+test('イワテハタザオの記録はイワハタザオと区別し、隣の蝶に渡さない', () => {
+  const cabbage = current.get(items.get('61').site_taxon.id);
+  const green = current.get(items.get('62').site_taxon.id);
+  const row = cabbage.hostPlantsDetailed.find(v => v.recordId === 'host-shirozu-hara-j061-10');
+  assert.equal(row.reference, '原色日本蝶類幼虫大図鑑 第1巻 p. 25');
+  assert.equal(row.name, 'イワテハタザオ');
+  assert.equal(row.family, 'アブラナ科');
+  assert.equal(row.observationType, '文献');
+  assert.ok(!cabbage.hostPlantsDetailed.some(v => ['フジハタザオ', 'イワハタザオ'].includes(v.name)));
+  assert.ok(green.hostPlantsDetailed.some(v => v.name === 'イワハタザオ'));
+  assert.ok(!green.hostPlantsDetailed.some(v => v.name === row.name));
+  const plant = audit.plant_accounts.find(p => p.account.plant_name === row.name);
+  assert.equal(plant.account.scientific_name, 'Arabis serrata var. japonica f. fauriei');
+  assert.match(plant.account.text, /花柱/);
 });
