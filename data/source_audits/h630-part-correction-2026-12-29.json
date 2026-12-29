@@ -1,0 +1,47 @@
+{
+  "baseTree": "4f84ebd4dab885f4d4bc98c3dc43dca9118ebbc0",
+  "baseRoleFixture": "shirozu-hara-1960-1962.json",
+  "beforeSHA": "db5681aa473765c83bb6058452897ab9cf22c6fbd19dd1c347d91bd7357fd131",
+  "afterSHA": "ca8f333bed7252529fa13c962d5ec1dba49eed6a6e21c4df99464a484e50e1f8",
+  "beforeRowsSHA": "906c8b488b668e9aee95b88d66d7a7c6adfcc093a2624663174406766e70243f",
+  "afterRowsSHA": "e21a618cce2eba1c9b1876e459fb710492178fc93e932825ba275cd0d5836d89",
+  "rowBeforeSHA": "d6652690920832f2b3c5afaa5d7c2cf34122d635abbdc8cc3d165a79ad8d1a89",
+  "rowAfterSHA": "8aae6eb2c9f597218660e6efcbaa3eab83f27884e07470880b4490bb8c809c14",
+  "index": 6328,
+  "rawBeforeLine": "hostplant-007250,species-H630,コマユミ,ニシキギ科,,葉,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+  "rawAfterLine": "hostplant-007250,species-H630,コマユミ,ニシキギ科,,,,神奈川虫報 (156): 日本産ハムシ科生態覚書 (1),\r\n",
+  "before": {
+    "record_id": "hostplant-007250",
+    "insect_id": "species-H630",
+    "plant_name": "コマユミ",
+    "plant_family": "ニシキギ科",
+    "observation_type": "",
+    "plant_part": "葉",
+    "life_stage": "",
+    "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+    "notes": ""
+  },
+  "after": {
+    "record_id": "hostplant-007250",
+    "insect_id": "species-H630",
+    "plant_name": "コマユミ",
+    "plant_family": "ニシキギ科",
+    "observation_type": "",
+    "plant_part": "",
+    "life_stage": "",
+    "reference": "神奈川虫報 (156): 日本産ハムシ科生態覚書 (1)",
+    "notes": ""
+  },
+  "crlf": 22352,
+  "rowCount": 22351,
+  "inverse": true,
+  "source": {
+    "citation": "滝沢春雄（2006）日本産ハムシ科生態覚書（1） 神奈川虫報156:1–8",
+    "page": 2,
+    "sha256": "887228e02c5334f903c707eba09c071bc91993a18b3e7093abd7c073f60f0807",
+    "url": "https://drive.google.com/file/d/1e828AdpP00JBpAh6PRgIJ-GARsns2sea/view",
+    "evidence": "コマユミ is listed as a host; no feeding tissue or stage specified. The separate マサキ? observation is not transferred. Independent supplementary records on マサキ and ツルマサキ stay unchanged."
+  },
+  "scope": "One hostplants plant_part field only; no other row changes.",
+  "baseCommit": "521eec051a298a23c750602bc4c845508b95844d"
+}
