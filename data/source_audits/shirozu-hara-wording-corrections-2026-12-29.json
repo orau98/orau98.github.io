@@ -1,7 +1,7 @@
 {
-  "baseCommit": "e4fecb42f4b09bb19a7ec2acafcfed380dda6f91",
-  "baseTree": "dd5eabac6cfa586e33493908bce212589b5be5bb",
-  "scope": "Seven wording-only corrections, preserving all PR348 source corrections, withdrawals, additions, role mappings, and prior source-audit fixtures including H630. The j091 season phrase retains source uncertainty and the original month display without changing the parser.",
+  "baseCommit": "98fa15cbc3163cf33ec551d0658715373f29bea8",
+  "baseTree": "3348f294f1dbc9bcb562671f17c9001657b1e4ce",
+  "scope": "Seven wording-only corrections, preserving the two PR350 records, all PR348 source corrections, withdrawals, additions, role mappings, and prior source-audit fixtures including H630. The j091 season phrase retains source uncertainty and the original month display without changing the parser.",
   "sourceReviews": {
     "vol1SHA": "80b94adcc2adb2e815fb2efcc3273530576a80f2fab0aadc5ef17df26742cd84",
     "vol2SHA": "dae938ee0d9f0a8702009f07cb1e6aa804d0d12500312aebf2d40194083556aa",
@@ -9,12 +9,12 @@
   },
   "tables": {
     "hostplants": {
-      "rowCount": 22302,
-      "crlf": 22303,
-      "beforeSHA": "aca23d25ea20fd389803a0fba8381654c1f7188277e514cbb7eaa404a85964f6",
-      "afterSHA": "bfc18b319b097c12f5a111e88cdf5874547103ddeab1b2a6d2834f6d3f9ab6da",
-      "beforeRowsSHA": "d62493558f33386b0742d5e3a23d72af2cc838e17191dbfd0909447c6a19cb54",
-      "afterRowsSHA": "98b69b7485bcf0eae892eab57cb34ec5fd6a14bc22e771f0de6e22a5a78131d2",
+      "rowCount": 22304,
+      "crlf": 22305,
+      "beforeSHA": "2c9db317106dd462f6db1702b2f3d889bbe8612af15165919911595d5fe5433b",
+      "afterSHA": "8b46619cfb2782410e7b50681bfbfead94c7fb020a5150d7f53bdc923770ddac",
+      "beforeRowsSHA": "3c39e733a5c159971368818f0e441bf8dd79691a7a437d6cc7f79ad44b6bd550",
+      "afterRowsSHA": "c6eb49243b4209b9d14c88a5eb23a97fbcabdd05e5b0bfb04d10b753d38538c9",
       "changes": [
         {
           "id": "host-shirozu-hara-j010-01",

@@ -10,7 +10,7 @@ const moduleDir = path.dirname(fileURLToPath(import.meta.url));
 // The validation tests bundle this helper into scripts/validate-normalized.mjs.
 const root = path.resolve(moduleDir, path.basename(moduleDir) === 'lib' ? '../..' : '..');
 const auditFile = 'data/source_audits/shirozu-hara-1960-1962.json';
-const expected = 'a3ad6cc842ec888e5606614b5fcd51fcd0067a2faec1d2436208b9357071eb7a';
+const expected = '30ca846a0a47fa5ca20e685a48d1448d211b3dafdc39cfee02c50aac946c0e46';
 const sha = value => createHash('sha256').update(value).digest('hex');
 const digestRows = rows => sha(JSON.stringify(rows.map(row =>
   Object.fromEntries(Object.keys(row).sort().map(key => [key, row[key]])))));
@@ -116,7 +116,7 @@ export function projectH630PartRows(input, table, { strict = false } = {}) {
 }
 
 const wordingFile = 'data/source_audits/shirozu-hara-wording-corrections-2026-12-29.json';
-const wordingSeal = 'dee50303d0f0ae6bbd9678b1425cc20ddc91dda0be9413f99b50542e28c51d08';
+const wordingSeal = '9dd0ba9e999f37f8f39a3be18e20ebcbc16a296ac09b2785a690d69d1d1a0a7e';
 const wordingExpected = {
   hostplants: [['host-shirozu-hara-j010-01', 'notes']],
   general_notes: [
@@ -129,8 +129,8 @@ export function readShirozuWording(directory = root) {
   const bytes = fs.readFileSync(path.join(directory, wordingFile));
   assert.equal(sha(bytes), wordingSeal, 'Shirozu wording sealed fixture');
   const f = JSON.parse(bytes);
-  assert.equal(f.baseCommit, 'e4fecb42f4b09bb19a7ec2acafcfed380dda6f91');
-  assert.equal(f.baseTree, 'dd5eabac6cfa586e33493908bce212589b5be5bb');
+  assert.equal(f.baseCommit, '98fa15cbc3163cf33ec551d0658715373f29bea8');
+  assert.equal(f.baseTree, '3348f294f1dbc9bcb562671f17c9001657b1e4ce');
   assert.deepEqual(Object.keys(f.tables).sort(), Object.keys(wordingExpected).sort());
   const ledger = readButterflyLarvaeAudit(directory), h = ledger.concurrent_h630, n = ledger.tables.general_notes;
   for (const [table, plan] of Object.entries(f.tables)) {

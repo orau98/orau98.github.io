@@ -32,7 +32,7 @@ test('wording exact seven-cell successor and CRLF inverse preserve H630, PR346 a
  assert.equal(verifyShirozuWordingState(rawReader(base),{requireAfter:false}),'before');
  const audit=readButterflyLarvaeAudit(), h630=currentH630Part(), three=readThreeSourceRole();
  assert.equal(readH630Part().rowCount,22351);
- assert.equal(h630.rowCount,22302);
+ assert.equal(h630.rowCount,22304);
  assert.equal(h630.index,6273);
  for(const [t,plan] of Object.entries(f.tables)){
   assert.equal(sha(live[t]),plan.afterSHA);
@@ -199,7 +199,7 @@ test('all 10,069 converted insects keep calendar chart, routes data and plant-us
    assert.deepEqual(getInsectSeasonMonths({_detail:false,type:'butterfly',emergenceTime:tb}),[7,8,9,10]);
   }
  }
- assert.equal(roleCount,22302);
+ assert.equal(roleCount,22304);
  assert.deepEqual(new Set(d.notes),expectedNotes);
  assert.deepEqual(new Set(d.seasonText),expectedSeason);
  assert.deepEqual(new Set(d.ecology),new Set(f.tables.general_notes.changes.filter(c=>c.after.note_type==='生態情報').map(c=>c.after.insect_id)));
