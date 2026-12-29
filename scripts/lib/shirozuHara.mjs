@@ -28,6 +28,60 @@ const getAudit = () => (cachedAudit ??= readButterflyLarvaeAudit());
 const suffix = table => table.additions.map(entry => line(entry.approved_content)).join('');
 const tableName = file => /^(?:normalized_data|public)\/(hostplants|general_notes)\.csv$/.exec(file)?.[1];
 
+
+const h630File = 'data/source_audits/h630-part-correction-2026-12-29.json';
+const h630Seal = '3e6e68b9d045ddfa9f7d15a7bbfe743a3bc48317c0d8a2de7be4187fa92499e2';
+const h630Canon = r => Object.fromEntries(Object.keys(r).sort().map(k => [k, r[k]]));
+export function readH630Part(directory = root) {
+  const bytes = fs.readFileSync(path.join(directory, h630File));
+  assert.equal(sha(bytes), h630Seal, 'H630 sealed fixture');
+  const f = JSON.parse(bytes);
+  assert.equal(f.baseCommit, '521eec051a298a23c750602bc4c845508b95844d');
+  assert.equal(f.baseTree, '4f84ebd4dab885f4d4bc98c3dc43dca9118ebbc0');
+  assert.equal(f.rowCount, 22351); assert.equal(f.index, 6328); assert.equal(f.crlf, 22352);
+  assert.equal(f.before.record_id, 'hostplant-007250');
+  assert.equal(f.before.insect_id, 'species-H630');
+  assert.equal(f.before.plant_part, '葉');
+  assert.deepEqual(f.after, {...f.before, plant_part: ''});
+  assert.equal(sha(JSON.stringify(h630Canon(f.before))), f.rowBeforeSHA);
+  assert.equal(sha(JSON.stringify(h630Canon(f.after))), f.rowAfterSHA);
+  return f;
+}
+let cachedH630;
+const getH630 = () => (cachedH630 ??= readH630Part());
+export function projectH630PartRaw(file, input, { strict = false } = {}) {
+  if (tableName(file) !== 'hostplants') return input;
+  const f = getH630(), hash = sha(input);
+  if (hash === f.beforeSHA) return input;
+  if (hash !== f.afterSHA) {
+    if (strict) throw Error('Unexpected H630 exact successor bytes');
+    return input;
+  }
+  const text = input.toString('utf8'), lines = textRows(text);
+  assert.equal(lines.length, f.rowCount + 1);
+  assert.equal((text.match(/\r\n/g) || []).length, f.crlf);
+  assert.equal(lines[f.index], f.rawAfterLine);
+  lines[f.index] = f.rawBeforeLine;
+  const prior = lines.join('');
+  assert.equal(sha(prior), f.beforeSHA);
+  return Buffer.isBuffer(input) ? Buffer.from(prior) : prior;
+}
+export function projectH630PartRows(input, table, { strict = false } = {}) {
+  if (table !== 'hostplants') return input;
+  const f = getH630();
+  if (!strict && (input.length !== f.rowCount || !isDeepStrictEqual(input[f.index-1],f.after))) return input;
+  const hash = digestRows(input);
+  if (input.length === f.rowCount && hash === f.beforeRowsSHA) return input;
+  if (input.length !== f.rowCount || hash !== f.afterRowsSHA) {
+    if (strict) throw Error('Unexpected H630 exact successor rows');
+    return input;
+  }
+  assert.deepEqual(input[f.index - 1], f.after);
+  const prior = [...input]; prior[f.index - 1] = f.before;
+  assert.equal(digestRows(prior), f.beforeRowsSHA);
+  return prior;
+}
+
 function bibliographyText() {
   return getAudit().bibliography.entries.map(entry => '  {\n' +
     Object.entries(entry).map(([key, value]) => '    ' + key + ': ' +
@@ -39,6 +93,7 @@ function bibliographyText() {
 // complete, sealed successor may be projected. No historical view is published.
 export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
   if (!tableName(file) && file !== 'src/utils/bibliographySupplement.js') return input;
+  input = projectH630PartRaw(file, input);
   const audit = getAudit();
   const bib = file === audit.bibliography.file;
   const plan = bib ? audit.bibliography : audit.tables[tableName(file)];
@@ -74,6 +129,7 @@ export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
 
 export function beforeButterflyLarvaeRows(input, table, { strict = false } = {}) {
   if (table !== 'hostplants' && table !== 'general_notes') return input;
+  input = projectH630PartRows(input, table);
   const plan = getAudit().tables[table];
   if (!plan) return input;
   if (input.length !== plan.after_count) {
@@ -196,7 +252,7 @@ export function checkButterflyLarvae(write = false, directory = root) {
     assert.equal(new Set(rows.map(r => r.record_id)).size, plan.after_count);
     const priorRows = beforeButterflyLarvaeRows(rows, table, { strict: true });
     for (const change of plan.corrections) assert.deepEqual(priorRows[change.index - 1], change.before);
-    if (sha(current) !== plan.after_sha256) pending.push({ file, result });
+    if (sha(projectH630PartRaw(file, current)) !== plan.after_sha256) pending.push({ file, result });
   }
   const bib = ledger.bibliography;
   const current = read(bib.file);
