@@ -229,6 +229,54 @@
         "check_url": "https://www.jstage.jst.go.jp/article/nskkk1953/3/4/3_4_183/_pdf#page=1",
         "note": "日本大百科全書の学名表記を採用。製糖研究では旧名を使用し、ロゾクとサトウモロコシを併記。サトウキビとは区別。"
       }
+    },
+    {
+      "account": {
+        "plant_name": "キボウシノ",
+        "scientific_name": "Pleioblastus kodzumae",
+        "family": "イネ科",
+        "text": "メダケと比べると、黄緑がかった硬い葉が立ち上がる点が目安になる。",
+        "source": "平塚市博物館「キボウシノ」",
+        "url": "https://www.hirahaku.jp/hakubutsukan_archive/seibutsu/00000033/910.html",
+        "printed_page": "",
+        "pdf_page": ""
+      },
+      "review": {
+        "name": "キボウシノ",
+        "kind": "species_reference",
+        "scientific_name": "Pleioblastus kodzumae",
+        "site_scientific_name": "",
+        "book": "",
+        "book_pages": "",
+        "heading": "キボウシノ",
+        "check_source": "三河の植物観察「メダケ」キボウシノの項",
+        "check_url": "https://mikawanoyasou.org/data/medake.htm",
+        "note": "葉の向きとメダケとの区別を照合。旧著で別々に列挙された植物を混同しない。"
+      }
+    },
+    {
+      "account": {
+        "plant_name": "イワテハタザオ",
+        "scientific_name": "Arabis serrata var. japonica f. fauriei",
+        "family": "アブラナ科",
+        "text": "イワハタザオと比べて、めしべの花柱が短い。",
+        "source": "大井次三郎（1938）「東亜植物資料16」",
+        "url": "https://www.jstage.jst.go.jp/article/bunruichiri/7/1/7_KJ00002594459/_pdf/-char/ja#page=5",
+        "printed_page": "33",
+        "pdf_page": "5"
+      },
+      "review": {
+        "name": "イワテハタザオ",
+        "kind": "species_reference",
+        "scientific_name": "Arabis serrata var. japonica f. fauriei",
+        "site_scientific_name": "",
+        "book": "",
+        "book_pages": "",
+        "heading": "イワテハタザオ",
+        "check_source": "野山の花たち「イワテハタザオ」",
+        "check_url": "https://hanatachi.sakura.ne.jp/pl1a/aburana/sub5/iwatehatazao_b.html",
+        "note": "花柱の長さを大井（1938）の印刷頁32–33と比較した。分類階級は秋田県の資料・植物標本の登録名による。"
+      }
     }
   ],
   "taxon_list": "https://japanesebutterfly.wixsite.com/butterfly-list",
@@ -676,6 +724,76 @@
       ],
       "topic": "チヂミザサとコチヂミザサの中間型",
       "url": "https://www.hirahaku.jp/hakubutsukan_archive/seibutsu/00000033/193.html"
+    },
+    {
+      "items": [
+        "12"
+      ],
+      "topic": "小泉（1935）83–84頁・旧和名と学名",
+      "url": "https://www.jstage.jst.go.jp/article/bunruichiri/4/2/4_KJ00002594231/_pdf/-char/ja#page=3"
+    },
+    {
+      "items": [
+        "12"
+      ],
+      "topic": "Kew・異名関係",
+      "url": "https://powo.science.kew.org/taxon/416278-1"
+    },
+    {
+      "items": [
+        "12"
+      ],
+      "topic": "国立科学博物館・標準和名",
+      "url": "https://www.kahaku.go.jp/research/activities/project/hotspot_japan/endemic_list/download/JEND_vasc_plants1103.pdf#page=41"
+    },
+    {
+      "items": [
+        "12"
+      ],
+      "topic": "平塚市博物館・メダケとの識別",
+      "url": "https://www.hirahaku.jp/hakubutsukan_archive/seibutsu/00000033/910.html"
+    },
+    {
+      "items": [
+        "12"
+      ],
+      "topic": "三河の植物観察・メダケ属10番",
+      "url": "https://mikawanoyasou.org/data/medake.htm"
+    },
+    {
+      "items": [
+        "61"
+      ],
+      "topic": "大井（1938）31–33頁・和名と識別点",
+      "url": "https://www.jstage.jst.go.jp/article/bunruichiri/7/1/7_KJ00002594459/_pdf/-char/ja#page=5"
+    },
+    {
+      "items": [
+        "61"
+      ],
+      "topic": "秋田県版レッドデータブック2014（維管束植物）176頁",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000008066_00/Red_Data_Book_of_AKITA_Pref_2014_Vascular_Plants.pdf#page=206"
+    },
+    {
+      "items": [
+        "61"
+      ],
+      "topic": "北海道大学・イワハタザオと品種の区別",
+      "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/plt/mustard/arabis/ser.html"
+    },
+    {
+      "items": [
+        "61"
+      ],
+      "topic": "サイエンスミュージアムネット・標本の登録名",
+      "url": "https://jpsearch.go.jp/en/item/s_net-7795886"
+    },
+    {
+      "items": [
+        "61"
+      ],
+      "topic": "野山の花たち・イワテハタザオ",
+      "url": "https://hanatachi.sakura.ne.jp/pl1a/aburana/sub5/iwatehatazao_b.html"
     }
   ],
   "bibliography": {
@@ -1210,7 +1328,7 @@
         "scientific_name": "Thoressa varia Murray, 1875"
       },
       "decision": "include",
-      "review": "ヒロハシラシマメダケは植物名の特定を保留。ゴキダケとアズマネザサを区別。"
+      "review": "第2巻64頁のヒロハシラシマメダケは、小泉（1935）83–84頁で和名と学名が対応する。原綴り Pleioblastus Hatsusimana、現在の綴り P. hatsusimanus。Kew は P. kodzumae の異名とし、国立科学博物館の目録の和名はキボウシノ。メダケ、ゴキダケ、アズマネザサと区別する。"
     },
     {
       "item": "13",
@@ -3094,7 +3212,7 @@
         "scientific_name": "Pieris rapae Linnaeus, 1758"
       },
       "decision": "include",
-      "review": "ツルタガラシはハクサンハタザオの別名。ハリフウチョウソウは既存名と重複。イワテハタザオ・カブナは特定を保留。"
+      "review": "ツルタガラシはハクサンハタザオの別名。ハリフウチョウソウは既存名と重複。カブナは特定を保留。第1巻25頁と両巻の一覧はイワテハタザオ。大井（1938）32–33頁はイワハタザオ（var. japonica）とイワテハタザオ（var. Fauriei）を区別。秋田県の目録と標本の登録名ではイワハタザオの品種（f. fauriei）。原著の和名を保持し、イワハタザオ全体やフジハタザオに配分しない。"
     },
     {
       "item": "62",
@@ -9988,11 +10106,11 @@
   "tables": {
     "hostplants": {
       "before_count": 22128,
-      "after_count": 22302,
+      "after_count": 22304,
       "before_sha256": "79e8966151abeead5d3180532b71aa4d1e3eb66fc57ad932cac9be23a0d58844",
-      "after_sha256": "d31f02992c451f3a02ae2c23160506a9d21fc1b7e689a0c26c925522eb6b6087",
+      "after_sha256": "1944cfc060c94e2a04a6bd0666f1a69e2900a6e60299a76f3d35be29a1a307fc",
       "before_rows_sha256": "0651c64753eab425450de04577f82f6dac4e25cfa473a9984d8bd82cbafb9fb1",
-      "after_rows_sha256": "b6266e31d5ccadf4d122a2cf6dbdea4c00428fd93c5ea3579bceb0446a4e5976",
+      "after_rows_sha256": "0c1059059af21284ca3adb6fdb9012ca222b0e80dcd1e40d7d452e8830122d56",
       "corrections": [
         {
           "item": "33",
@@ -19141,6 +19259,48 @@
             "reference": "原色日本蝶類幼虫大図鑑 第2巻 p. 20",
             "notes": "食草欄には別名のサイトウガヤも併記されている"
           }
+        },
+        {
+          "item": "12",
+          "origin": "account",
+          "volume": 2,
+          "printed_page": "64",
+          "frame": 65,
+          "pdf_start": 5,
+          "pdf_page": 61,
+          "decision": "include",
+          "approved_content": {
+            "record_id": "host-shirozu-hara-j012-06",
+            "insect_id": "species-20416",
+            "plant_name": "キボウシノ",
+            "plant_family": "イネ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "原色日本蝶類幼虫大図鑑 第2巻 p. 64",
+            "notes": "原著ではヒロハシラシマメダケの名で記載"
+          }
+        },
+        {
+          "item": "61",
+          "origin": "account",
+          "volume": 1,
+          "printed_page": "25",
+          "frame": 22,
+          "pdf_start": 4,
+          "pdf_page": 19,
+          "decision": "include",
+          "approved_content": {
+            "record_id": "host-shirozu-hara-j061-10",
+            "insect_id": "species-20201",
+            "plant_name": "イワテハタザオ",
+            "plant_family": "アブラナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "原色日本蝶類幼虫大図鑑 第1巻 p. 25",
+            "notes": "イワハタザオの品種とされるイワテハタザオに限った記録"
+          }
         }
       ]
     },
@@ -23244,7 +23404,7 @@
   "concurrent_h630": {
     "record_id": "hostplant-007250",
     "index": 6273,
-    "after_sha256": "aca23d25ea20fd389803a0fba8381654c1f7188277e514cbb7eaa404a85964f6",
-    "after_rows_sha256": "d62493558f33386b0742d5e3a23d72af2cc838e17191dbfd0909447c6a19cb54"
+    "after_sha256": "2c9db317106dd462f6db1702b2f3d889bbe8612af15165919911595d5fe5433b",
+    "after_rows_sha256": "3c39e733a5c159971368818f0e441bf8dd79691a7a437d6cc7f79ad44b6bd550"
   }
 }
