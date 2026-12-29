@@ -1,10 +1,12 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import Papa from 'papaparse';
+import { readButterflyLarvaeAudit } from './shirozuHara.mjs';
 
 const read = file => readFileSync(new URL(`../../${file}`, import.meta.url), 'utf8');
 const audit = JSON.parse(read('data/source_audits/plant-profile-coverage-2026-12-27.json'));
 const accountFile = 'normalized_data/plant_diagnostic_accounts.csv';
+const larvaePlants = readButterflyLarvaeAudit().plant_accounts;
 
 function webSource(value) {
   const url = new URL(value);
@@ -119,6 +121,9 @@ export function reviewedPlantIdentities(input, profiles = []) {
 // 原名の記録を比較先へ転記しない。
 export function retainedPlantAccounts() {
   const taxa = new Map(audit.alias_decisions.flatMap(row => Object.entries(row.owners)));
+  // 白水（2006）p.280 はホウライイケマをホウライカガミの誤記と訂正。
+  // 植物の識別文と既存 URL は残し、誤記に基づく食草の対応だけを外す。
+  taxa.set('ホウライイケマ', 'Cynanchum formosanum');
   return audit.reviews.filter(r => r.site_scientific_name && taxa.get(r.name) === r.site_scientific_name)
     .map(r => [r.name, r.site_scientific_name]);
 }
@@ -208,7 +213,7 @@ function readAccounts() {
   }
   const { data, errors } = Papa.parse(csv, { header: true, skipEmptyLines: true });
   if (errors.length) throw new Error(errors[0].message);
-  return data;
+  return data.concat(larvaePlants.map(entry => entry.account));
 }
 
 function checkReference(row, review) {
@@ -225,8 +230,9 @@ function checkReference(row, review) {
 // 同じ和名の先頭一致や別名経由で形質を他種に渡さない。記載のなかった植物も
 // 食草・訪花・採集・植物相の各資料が統合された後の、確認済みの1見出しにだけ付ける。
 export function attachPlantDiagnosticAccounts(details, accounts = readAccounts()) {
-  const reviews = new Map(audit.reviews.map(review => [review.name, review]));
-  if (reviews.size !== audit.reviews.length) throw new Error('植物の識別文の台帳に重複があります');
+  const reviewed = audit.reviews.concat(larvaePlants.map(entry => entry.review));
+  const reviews = new Map(reviewed.map(review => [review.name, review]));
+  if (reviews.size !== reviewed.length) throw new Error('植物の識別文の台帳に重複があります');
   for (const row of accounts) {
     const name = row.plant_name;
     const detail = details[name];

@@ -1,3 +1,4 @@
+import { beforeButterflyLarvaeRaw } from './shirozuHara.mjs';
 import {projectThreeSourceRoleRaw,projectThreeSourceRoleRows} from './threeSourceRoleHistory.mjs';
 import {projectKanagawaPriorBib} from './kanagawaArchiveLinkHistory.mjs';
 import fs from 'node:fs';
@@ -116,6 +117,7 @@ function identify(entry,h){
 // Strict source is mandatory for the live combined→solo view. Historical composition
 // passes only an unrecognized older snapshot to the existing immutable strict guard.
 export function projectPendingEightFile(file,input,target='baseline',{root=ROOT,strict=false,liveOnly=false}={}){
+  if(file==='src/utils/bibliographySupplement.js')return beforeButterflyLarvaeRaw(file,input);
   if(file==='src/utils/bibliography.js')return projectKanagawaPriorBib(input);
   const entry=readPendingEight(root).files[file];if(!entry)return input;
   input=projectPendingLatestFile(file,input,{root});

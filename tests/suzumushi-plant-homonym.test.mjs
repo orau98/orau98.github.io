@@ -181,7 +181,12 @@ test('白水198頁の飼育記録をスズムシバナに限定し、同名の�
   assert.equal(current.plantDetails[orchid].family,'ラン科');
   assert.ok(!current.hostPlantsMap[orchid]?.includes('アオタテハモドキ'));
   assert.ok(current.hostPlantsMap.スズムシバナ.includes('アオタテハモドキ'));
-  assert.deepEqual([...current.hostPlantsMap[acanth]].sort(),['オキナワトガリヒメシャク','タテハモドキ'].sort());
+  const leaf = rows.find(row => row.record_id === 'host-shirozu-hara-r21-01');
+  assert.equal(leaf.plant_name, acanth);
+  assert.equal(leaf.plant_family, 'キツネノマゴ科');
+  assert.match(leaf.notes, /キツネノマゴ科のセイタカスズムシソウ/);
+  assert.ok(!current.hostPlantsMap[orchid]?.includes('コノハチョウ'));
+  assert.deepEqual([...current.hostPlantsMap[acanth]].sort(),['オキナワトガリヒメシャク','タテハモドキ','コノハチョウ'].sort());
 });
 
 test('both disputed spellings keep larval and adult flower records separate by family', () => {

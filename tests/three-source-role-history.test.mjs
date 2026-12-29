@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {beforeButterflyLarvaeRaw} from '../scripts/lib/shirozuHara.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -12,9 +13,10 @@ const file='normalized_data/hostplants.csv';
 const read=x=>fs.readFileSync(new URL('../'+x,import.meta.url));
 const parse=b=>{const p=Papa.parse(b.toString(),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 test('exact three role corrections preserve physical and logical predecessor, reject every altered successor',()=>{
- const f=readThreeSourceRole(),live=read(file),liveRows=parse(live);
+ const f=readThreeSourceRole(),live=beforeButterflyLarvaeRaw(file,read(file),{strict:true}),liveRows=parse(live);
  assert.equal(sha(live),f.afterSHA);
- assert.deepEqual(read('public/hostplants.csv'),live);
+ assert.deepEqual(read('public/hostplants.csv'),read(file));
+ assert.deepEqual(beforeButterflyLarvaeRaw('public/hostplants.csv',read('public/hostplants.csv'),{strict:true}),live);
  const prior=projectThreeSourceRoleRaw(file,live,{strict:true});
  assert.equal(sha(prior),f.beforeSHA);
  assert.deepEqual(projectThreeSourceRoleRaw('public/hostplants.csv',read('public/hostplants.csv'),{strict:true}),prior);
