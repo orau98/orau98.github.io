@@ -252,8 +252,65 @@ export function readWinter5(directory=root) {
 }
 let cachedWinter5;
 const getWinter5=()=> (cachedWinter5??=readWinter5());
+// The exact two-source-record successor and its single new book entry are
+// projected together for validation against every immutable predecessor.
+const esakiiFile='data/source_audits/esakii-inoue1982-2026-12-30.json';
+const esakiiSeal='db2a12d4c6b5c42998c5ebb489c7b4dc7ca003ed08b58612e414e18a84069125';
+export function readEsakii(directory=root){
+  const raw=fs.readFileSync(path.join(directory,esakiiFile));
+  assert.equal(sha(raw),esakiiSeal,'Esakii sealed source fixture');
+  const f=JSON.parse(raw),h=f.host,b=f.bibliography;
+  assert.equal(f.conditionalPredecessorTree,'2431a2900a3510656b09a51e323ec154cf6581f3');
+  assert.equal(h.beforeSHA,getWinter5().afterSHA);assert.equal(h.beforeRowsSHA,getWinter5().afterRowsSHA);
+  assert.equal(h.beforeRows,22305);assert.equal(h.afterRows,22307);assert.equal(h.beforeCRLF,22306);assert.equal(h.afterCRLF,22308);
+  assert.deepEqual(h.candidates.map(c=>c.row.record_id),['host-inoue1982-4389-01','host-inoue1982-4389-02']);
+  assert.deepEqual(h.candidates.map(c=>[c.row.insect_id,c.row.plant_name,c.row.observation_type,c.row.plant_part,c.row.life_stage]),[
+    ['species-4389','センニンソウ','摂食未確認','蕾','幼虫'],['species-4389','タラノキ','文献','花','幼虫']]);
+  for(const c of h.candidates){assert.equal(sha(JSON.stringify(h630Canon(c.row))),c.key);assert.equal(line(c.row),c.rawAppendLine);assert.equal(c.row.reference,'日本産蛾類大図鑑 第1巻 p. 514');}
+  assert.equal(b.file,'src/utils/bibliographySupplement.js');assert.equal(b.beforeSHA,getAudit().bibliography.after_sha256);
+  assert.equal(b.appendObject.key,'inoue-et-al-1982-moths-japan-1');assert.deepEqual(b.appendObject.pageLinks,{'p. 514':'https://dl.ndl.go.jp/pid/12602181/1/261'});
+  assert.deepEqual(JSON.parse(b.rawAppend.trim().slice(0,-1)),b.appendObject);
+  return f;
+}
+let cachedEsakii;
+const getEsakii=()=> (cachedEsakii??=readEsakii());
+export function projectEsakiiRaw(file,input,{strict=false}={}){
+  const host=tableName(file)==='hostplants',bib=file==='src/utils/bibliographySupplement.js';
+  if(!host&&!bib)return input;
+  const f=getEsakii(),p=host?f.host:f.bibliography,hash=sha(input);
+  if(hash===p.beforeSHA)return input;
+  if(hash!==p.afterSHA){if(strict)throw Error('Unexpected exact Esakii successor bytes: '+file);return input;}
+  const text=input.toString('utf8');let prior;
+  if(host){
+    const lines=textRows(text);assert.equal(lines.length,p.afterRows+1);assert.equal((text.match(/\r\n/g)||[]).length,p.afterCRLF);
+    const suffix=p.candidates.map(c=>c.rawAppendLine).join('');assert.ok(text.endsWith(suffix));
+    assert.ok(lines.at(-3).startsWith(p.lastBeforeID+','));
+    prior=text.slice(0,-suffix.length);
+  }else{
+    const suffix=p.rawAppend+'];\n';assert.ok(text.endsWith(suffix));prior=text.slice(0,-suffix.length)+'];\n';
+  }
+  assert.equal(sha(prior),p.beforeSHA);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
+}
+export function projectEsakiiRows(input,table,{strict=false}={}){
+  if(table!=='hostplants')return input;
+  const h=getEsakii().host;
+  if(!strict&&(input.length!==h.afterRows||!h.candidates.every((c,i)=>isDeepStrictEqual(input[h.beforeRows+i],c.row))))return input;
+  const hash=digestRows(input);if(input.length===h.beforeRows&&hash===h.beforeRowsSHA)return input;
+  if(input.length!==h.afterRows||hash!==h.afterRowsSHA){if(strict)throw Error('Unexpected exact Esakii successor rows');return input;}
+  for(const [i,c] of h.candidates.entries())assert.deepEqual(input[h.beforeRows+i],c.row);
+  const prior=input.slice(0,h.beforeRows);assert.equal(digestRows(prior),h.beforeRowsSHA);return prior;
+}
+export function verifyEsakiiState(read,{requireAfter=true}={}){
+  const f=getEsakii(),host=read('normalized_data/hostplants.csv'),mirror=read('public/hostplants.csv'),bib=read(f.bibliography.file);
+  assert.ok(Buffer.isBuffer(host)&&Buffer.isBuffer(mirror)&&host.equals(mirror),'Esakii host mirror mismatch');
+  const state=(raw,p)=>sha(raw)===p.afterSHA?'after':sha(raw)===p.beforeSHA?'before':null;
+  const h=state(host,f.host),b=state(bib,f.bibliography);assert.ok(h&&b,'Unexpected exact Esakii state');assert.equal(h,b,'Mixed Esakii state');
+  if(requireAfter)assert.equal(h,'after');verifyWinter5State(file=>projectEsakiiRaw(file,read(file),{strict:true}));return h;
+}
+
 export function projectWinter5Raw(file,input,{strict=false}={}) {
   if(tableName(file)!=='hostplants')return input;
+  input=projectEsakiiRaw(file,input);
   const f=getWinter5(),hash=sha(input);
   if(hash===f.beforeSHA)return input;
   if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact Winter5 successor bytes');return input;}
@@ -265,6 +322,7 @@ export function projectWinter5Raw(file,input,{strict=false}={}) {
 }
 export function projectWinter5Rows(input,table,{strict=false}={}) {
   if(table!=='hostplants')return input;
+  input=projectEsakiiRows(input,table);
   const f=getWinter5();
   if(!strict&&(input.length!==f.rowCount||!f.changes.every(c=>isDeepStrictEqual(input[c.index-1],c.newRow))))return input;
   const hash=digestRows(input);
@@ -276,7 +334,7 @@ export function projectWinter5Rows(input,table,{strict=false}={}) {
 export function verifyWinter5State(read,{requireAfter=true}={}) {
   const f=getWinter5(),raw=read('normalized_data/hostplants.csv'),mirror=read('public/hostplants.csv');
   assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'Winter5 mirror mismatch');
-  const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
+  const hash=sha(projectEsakiiRaw('normalized_data/hostplants.csv',raw)),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
   assert.ok(state,'Unexpected exact Winter5 state');if(requireAfter)assert.equal(state,'after');
   verifyH324H056State(file=>projectWinter5Raw(file,read(file),{strict:true}));
   return state;
@@ -441,7 +499,7 @@ function bibliographyText() {
 // complete, sealed successor may be projected. No historical view is published.
 export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
   if (!tableName(file) && file !== 'src/utils/bibliographySupplement.js') return input;
-  input = projectShirozuWordingRaw(file, input);
+  input = projectShirozuWordingRaw(file, projectEsakiiRaw(file,input));
   input = projectH630PartRaw(file, input);
   const audit = getAudit();
   const bib = file === audit.bibliography.file;
@@ -601,6 +659,8 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
   const wording = getWording(), restoration = getH006170();
+  const latestEsakii = getEsakii();
+  if(['normalized_data','public'].some(dir=>sha(read(dir+'/hostplants.csv'))===latestEsakii.host.afterSHA)||sha(read(latestEsakii.bibliography.file))===latestEsakii.bibliography.afterSHA)verifyEsakiiState(read);
   const latestWinter = getWinter5();
   if(['normalized_data','public'].some(dir=>sha(read(dir+'/hostplants.csv'))===latestWinter.afterSHA)) verifyWinter5State(read);
   const currentCorrection = getH324H056().tables;
@@ -636,7 +696,7 @@ export function checkButterflyLarvae(write = false, directory = root) {
   assert.ok(prior.endsWith('];\n'));
   const result = prior.slice(0, -3) + bibliographyText() + '];\n';
   assert.equal(sha(result), bib.after_sha256);
-  if (sha(current) !== bib.after_sha256) pending.push({ file: bib.file, result });
+  if (sha(projectEsakiiRaw(bib.file,current)) !== bib.after_sha256) pending.push({ file: bib.file, result });
   if (!write) assert.deepEqual(pending.map(p => p.file), [], '原色日本蝶類幼虫大図鑑の変更が未適用です');
   for (const update of pending) fs.writeFileSync(path.join(directory, update.file), update.result);
   return pending.map(p => p.file);
