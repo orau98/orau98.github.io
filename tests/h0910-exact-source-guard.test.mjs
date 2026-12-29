@@ -1,3 +1,4 @@
+import {projectThreeSourceRoleRaw} from '../scripts/lib/threeSourceRoleHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -114,7 +115,8 @@ test('H0910 source fixture exact owner and five H/two N row hashes; release raw 
   assert.equal(digest(ledgerBytes),'55dffc05be49e09b61bc3159aca764da851dd9cdcd535f80933b89c52de2566b');
   const ledger = JSON.parse(ledgerBytes);
   for (const [file,[count,sha]] of Object.entries(seals)) {
-    const bytes=read('normalized_data',file);
+    const live=read('normalized_data',file);
+    const bytes=projectThreeSourceRoleRaw(`normalized_data/${file}.csv`,live,{strict:true});
     const entry=ledger.files[`normalized_data/${file}.csv`];
     let prior=bytes;
     if (entry) {
@@ -131,7 +133,7 @@ test('H0910 source fixture exact owner and five H/two N row hashes; release raw 
     assert.deepEqual(priorRows.errors,[]);
     assert.equal(priorRows.data.length,count,file);
     assert.equal(digest(prior),sha,file);
-    if(file!=='plant_profiles') assert.deepEqual(read('public',file),bytes,file);
+    if(file!=='plant_profiles') assert.deepEqual(read('public',file),live,file);
   }
 });
 test('both live normalizers preserve all five exact literal evidence records and named3/generic2 distinction',()=>{

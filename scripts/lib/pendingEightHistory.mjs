@@ -1,3 +1,4 @@
+import {projectThreeSourceRoleRaw,projectThreeSourceRoleRows} from './threeSourceRoleHistory.mjs';
 import {projectKanagawaPriorBib} from './kanagawaArchiveLinkHistory.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -39,6 +40,7 @@ export function readPendingRebased(root=ROOT){
 }
 // Reconstruct the current upstream predecessor, not the archived 1c snapshot.
 export function projectPendingRebasedFile(file,input,{root=ROOT,strict=true,liveOnly=false}={}){
+  input=projectThreeSourceRoleRaw(file,input,{root});
   const e=readPendingRebased(root).files[file];if(!e)return input;
   const h=sha(input);if(h===e.before_sha&&!liveOnly)return input;
   if(h!==e.after_sha){if(strict)throw Error('Unexpected exact rebased file '+file);return input;}
@@ -51,6 +53,7 @@ export function projectPendingRebasedFile(file,input,{root=ROOT,strict=true,live
   return Buffer.isBuffer(input)?Buffer.from(out):out;
 }
 export function projectPendingLatestFile(file,input,{root=ROOT,strict=false}={}){
+  input=projectThreeSourceRoleRaw(file,input,{root});
   const e=readPendingEightBridge(root)?.files[file];if(!e)return input;
   const h=sha(input);if(h===e.beforeSHA)return input;
   if(h!==e.afterSHA){if(strict)throw Error('Unexpected exact latest bridge file '+file);return input;}
@@ -63,6 +66,7 @@ export function projectPendingLatestFile(file,input,{root=ROOT,strict=false}={})
   return Buffer.isBuffer(input)?Buffer.from(out):out;
 }
 export function projectPendingLatestRows(input,table,{root=ROOT,strict=false}={}){
+  input=projectThreeSourceRoleRows(input,table,{root});
   const file='normalized_data/'+table+'.csv';const e=readPendingEightBridge(root)?.files[file];if(!e)return input;
   const d=rowDigest(input);if(d===e.beforeRowSHA&&input.length===e.beforeRows)return input;
   if(d!==e.afterRowSHA||input.length!==e.afterRows){if(strict)throw Error('Unexpected exact latest bridge rows '+file);return input;}

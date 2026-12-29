@@ -1,0 +1,122 @@
+{
+  "pin": "becd939abc5f1fb6b9f053726779939f50097205",
+  "status": "RAW_PATCH_BYTE_INVERSE_PASS_NOT_PUBLIC",
+  "beforeSHA": "a4075c4e3e158c636196f72f7eae2e1b0dad8e485f234da11db49dc024ecc99a",
+  "afterSHA": "79e8966151abeead5d3180532b71aa4d1e3eb66fc57ad932cac9be23a0d58844",
+  "rowCount": 22128,
+  "changes": [
+    {
+      "table": "hostplants",
+      "id": "hostplant-001139",
+      "beforeHash": "2d7bb411312c5e698ea4be2781f847a4f53ab2c92fcae903ac8b6e93c34f0800",
+      "before": {
+        "record_id": "hostplant-001139",
+        "insect_id": "species-3760",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "2006年5月、名古屋市内で幼木から幼虫1頭を採集"
+      },
+      "after": {
+        "record_id": "hostplant-001139",
+        "insect_id": "species-3760",
+        "plant_name": "ソメイヨシノ",
+        "plant_family": "バラ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "2006年5月、名古屋市内で幼木から幼虫1頭を採集"
+      },
+      "evidence": {
+        "printed_page": "177–178",
+        "evidence": "Apochima excavata: host scope passage reports historical apple citation once deemed mistaken; 2006 May Nagoya 幼虫1頭 collected from ソメイヨシノ幼木, evidence possible Rosaceae; recent early larvae collected only from young クワ in naturally growing Kiso riverbed forest, Gifu. Do not treat collections as direct feeding. Proposed source-specific collection category, not wild feeding; notes unchanged."
+      },
+      "oldLineSHA": "ee09533d91756a0b94ab701c131780b8eb3363ed54584cf8b92f27fee01d003a",
+      "newLineSHA": "97f85dc424f3dbf541f370be5fea6e2b5114afe757f904fc8971013f18e7ff0b",
+      "afterHash": "9b4927452c616afa8ee0b68e6109da5230cca153ba9e242ce6c46669d99f7dca",
+      "rawBeforeLine": "hostplant-001139,species-3760,ソメイヨシノ,バラ科,野外（国内）,,幼虫,日本産蛾類標準図鑑1,2006年5月、名古屋市内で幼木から幼虫1頭を採集\r\n",
+      "rawAfterLine": "hostplant-001139,species-3760,ソメイヨシノ,バラ科,採集植物,,幼虫,日本産蛾類標準図鑑1,2006年5月、名古屋市内で幼木から幼虫1頭を採集\r\n",
+      "index": 1177
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-B1B6-0555",
+      "beforeHash": "38e1efabf6afcd8b986b87a0f461c464858eab8b04a4f17282910d56b73009ec",
+      "before": {
+        "record_id": "hostplant-B1B6-0555",
+        "insect_id": "species-3760",
+        "plant_name": "クワ",
+        "plant_family": "クワ科",
+        "observation_type": "野外（国内）",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "岐阜県木曽川の河川敷でクワの幼木から若齢幼虫を確認"
+      },
+      "after": {
+        "record_id": "hostplant-B1B6-0555",
+        "insect_id": "species-3760",
+        "plant_name": "クワ",
+        "plant_family": "クワ科",
+        "observation_type": "採集植物",
+        "plant_part": "",
+        "life_stage": "幼虫",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "岐阜県木曽川の河川敷でクワの幼木から若齢幼虫を確認"
+      },
+      "evidence": {
+        "printed_page": "177–178",
+        "evidence": "Apochima excavata: host scope passage reports historical apple citation once deemed mistaken; 2006 May Nagoya 幼虫1頭 collected from ソメイヨシノ幼木, evidence possible Rosaceae; recent early larvae collected only from young クワ in naturally growing Kiso riverbed forest, Gifu. Do not treat collections as direct feeding. Proposed source-specific collection category, not wild feeding; notes unchanged."
+      },
+      "oldLineSHA": "36e40778190ec928f9c7328b76d8f0e34b1c95b6627f4f2f3b4958a34a5939d1",
+      "newLineSHA": "850b2818e2b048e0a820c52425449c34677a9ca3e1eb650b6250a00d310ee04e",
+      "afterHash": "d5f7d553b7f28c209950f309f863921b977e9edfcbf6ad946d1d0702a6eec953",
+      "rawBeforeLine": "hostplant-B1B6-0555,species-3760,クワ,クワ科,野外（国内）,,幼虫,日本産蛾類標準図鑑1,岐阜県木曽川の河川敷でクワの幼木から若齢幼虫を確認\r\n",
+      "rawAfterLine": "hostplant-B1B6-0555,species-3760,クワ,クワ科,採集植物,,幼虫,日本産蛾類標準図鑑1,岐阜県木曽川の河川敷でクワの幼木から若齢幼虫を確認\r\n",
+      "index": 11658
+    },
+    {
+      "table": "hostplants",
+      "id": "hostplant-B1B6-0617",
+      "beforeHash": "6492a7b0198494be36efbe812287cdebe2fcd3069651062d44cc2882b269c85a",
+      "before": {
+        "record_id": "hostplant-B1B6-0617",
+        "insect_id": "species-3777",
+        "plant_name": "チャノキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "インドでチャノキにつくとの報告がある（国内の寄主は不明）"
+      },
+      "after": {
+        "record_id": "hostplant-B1B6-0617",
+        "insect_id": "species-3777",
+        "plant_name": "チャノキ",
+        "plant_family": "ツバキ科",
+        "observation_type": "文献（海外・明記）",
+        "plant_part": "",
+        "life_stage": "",
+        "reference": "日本産蛾類標準図鑑1",
+        "notes": "インドでチャノキにつくとの報告がある（国内の寄主は不明）"
+      },
+      "evidence": {
+        "printed_page": "181",
+        "evidence": "Mesastrape fulguraria: host unknown, reported on チャノキ（ツバキ科） in India. Current note accurate but observation_type 文献 lacks explicit overseas label. Original distinguishes Japanese consors and nominate India group. Proposed qualifier to preserve location; do not claim Japanese host."
+      },
+      "oldLineSHA": "0eed6640512153836c2b1008e9a5e240584a5043707386e647874687ad95b130",
+      "newLineSHA": "dccfc69065196e9959325a144edbd42b4668e3465c2632bb79b3a14d39ed3430",
+      "afterHash": "8bf8c13e08c1f2675f2b08b651ec5097cb1b4972bb290281212a0102d49ad990",
+      "rawBeforeLine": "hostplant-B1B6-0617,species-3777,チャノキ,ツバキ科,文献,,,日本産蛾類標準図鑑1,インドでチャノキにつくとの報告がある（国内の寄主は不明）\r\n",
+      "rawAfterLine": "hostplant-B1B6-0617,species-3777,チャノキ,ツバキ科,文献（海外・明記）,,,日本産蛾類標準図鑑1,インドでチャノキにつくとの報告がある（国内の寄主は不明）\r\n",
+      "index": 11701
+    }
+  ],
+  "beforeRowsSHA": "220b112bf7df4d318927859e70b0e5c52841292a3849a7c9d116e0bbbe34efb2",
+  "afterRowsSHA": "0651c64753eab425450de04577f82f6dac4e25cfa473a9984d8bd82cbafb9fb1"
+}
