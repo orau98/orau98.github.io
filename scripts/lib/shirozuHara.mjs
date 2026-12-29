@@ -10,7 +10,7 @@ const moduleDir = path.dirname(fileURLToPath(import.meta.url));
 // The validation tests bundle this helper into scripts/validate-normalized.mjs.
 const root = path.resolve(moduleDir, path.basename(moduleDir) === 'lib' ? '../..' : '..');
 const auditFile = 'data/source_audits/shirozu-hara-1960-1962.json';
-const expected = '0a4348b8febfcee632579920a9e78c4c670154d49ce22b8ddcfed467ef9f6a87';
+const expected = 'cc525e65dee44622140821f006fc4177ee35c601aa31fa882ae5c89fcb9a95ed';
 const sha = value => createHash('sha256').update(value).digest('hex');
 const digestRows = rows => sha(JSON.stringify(rows.map(row =>
   Object.fromEntries(Object.keys(row).sort().map(key => [key, row[key]])))));

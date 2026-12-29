@@ -78,7 +78,20 @@ test('両巻の再掲・頭部図だけの種・旧学名・地域群と誤植�
   assert.equal(items.get('213').tables[0].printed_name, 'シロオビヒメカゲ');
   assert.equal(items.get('213').site_taxon.name, 'シロオビヒメヒカゲ');
   assert.deepEqual(audit.items.filter(x => x.decision === 'needs_review').map(x => x.item),
-    ['63', '111', '147', '152', '209', 'R11']);
+    ['63', '111', '147', '152', '209']);
+  for (const entry of audit.items.filter(x => x.decision === 'needs_review')) {
+    assert.equal(entry.site_taxon, undefined);
+    assert.ok(entry.review.length > 40);
+  }
+  const ryukyu = items.get('R11');
+  assert.equal(ryukyu.original_name, 'Zizeeria knysna');
+  assert.match(ryukyu.site_taxon.scientific_name, /^Zizeeria karsandra /);
+  assert.equal(ryukyu.decision, 'exclude');
+  assert.ok(audit.checks.some(x => x.items.includes('R11') && x.url === 'https://www.biodic.go.jp/reports/4-07/i340.html'));
+  for (const name of ['ハリビユ', 'アカザ']) {
+    assert.ok(previous.hostplants.some(row => row.insect_id === ryukyu.site_taxon.id &&
+      row.plant_name === name && row.reference === '日本産蝶類標準図鑑'));
+  }
   for (const [key, oldName, accepted] of [
     ['82', 'Neozephyrus taxila', 'ミドリシジミ'], ['91', 'Favonius cognatus', 'ジョウザンミドリシジミ'],
     ['93', 'Favonius latifasciatus', 'ヒロオビミドリシジミ'], ['129', 'Lycaeides yarigadakeana', 'アサマシジミ'],

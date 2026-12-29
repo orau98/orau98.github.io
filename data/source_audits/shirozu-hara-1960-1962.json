@@ -633,6 +633,13 @@
       ],
       "topic": "食草の旧表記タニスゲ",
       "url": "https://www.pref.gifu.lg.jp/page/5197.html"
+    },
+    {
+      "items": [
+        "R11"
+      ],
+      "topic": "ハマヤマトシジミの国内調査での種小名変更（第4回と第3回、0139）",
+      "url": "https://www.biodic.go.jp/reports/4-07/i340.html"
     }
   ],
   "bibliography": {
@@ -3033,7 +3040,7 @@
         "original_name": "Pieris napi nesis"
       },
       "decision": "needs_review",
-      "review": "Pieris napiの旧概念に異なる地域群を含み、現行の種名適用にも資料間で差があるため保留。"
+      "review": "Pieris napiの旧概念に異なる地域群を含み、現行の種名適用にも資料間で差があるため保留。解説はエゾハマハタザオ、フジハタザオ、ミヤマハタザオ、ミヤマタネツケバナ、イヌガラシ等を挙げる。どの植物が分割後のどの種の食草かを特定できない。"
     },
     {
       "item": "64",
@@ -4932,7 +4939,7 @@
         "original_name": "Zizina otis emelina"
       },
       "decision": "needs_review",
-      "review": "当時のシルビアシジミに分離後の2種が混在。既存の和名と学名だけで移さない。"
+      "review": "当時のシルビアシジミに分離後の2種が混在。既存の和名と学名だけで移さない。一覧は本州・四国・九州にミヤコグサとコマツナギ、南西諸島にヤハズソウとコメツブウマゴヤシを挙げる。シロハギには留保があり、解説のマルバダケハギは徳之島の記録。サイトでは和名と学名の範囲も再検討が必要。"
     },
     {
       "item": "112",
@@ -6265,7 +6272,7 @@
         "original_name": "Brenthis daphne rabdia"
       },
       "decision": "needs_review",
-      "review": "ヒョウモンチョウ類の分離前。複数の個体群を含み地域別に特定できない。オニシモツケは発見のみ。"
+      "review": "ヒョウモンチョウ類の分離前。複数の個体群を含み地域別に特定できない。オニシモツケは発見のみ。解説はワレモコウとナガボノシロワレモコウなどを挙げる。分離後の各種の食草として一括転記しない。"
     },
     {
       "item": "148",
@@ -6448,7 +6455,7 @@
         "original_name": "Fabriciana adippe pallescens"
       },
       "decision": "needs_review",
-      "review": "ウラギンヒョウモン類の分離前。分離後の分類群ごとの記録に解決できない。"
+      "review": "ウラギンヒョウモン類の分離前。分離後の分類群ごとの記録に解決できない。食草はスミレ類の総称。植物を種に絞らない。"
     },
     {
       "item": "153",
@@ -8676,7 +8683,7 @@
         "original_name": "Neope goschkevitschii"
       },
       "decision": "needs_review",
-      "review": "サトキマダラヒカゲとヤマキマダラヒカゲの分離前で帰属を決定できない。"
+      "review": "サトキマダラヒカゲとヤマキマダラヒカゲの分離前で帰属を決定できない。一覧はメダケ、クマザサ、オカメザサ、マダケ、モウソウチク等を挙げ、解説にはチシマザサ（ネマガリダケ）もある。分離後の両種へ重複登録しない。"
     },
     {
       "item": "210",
@@ -9186,8 +9193,13 @@
           "pdf_page": 31
         }
       ],
-      "decision": "needs_review",
-      "review": "当時のknysnaを現行のkarsandraと機械的に対応させない。植物は既出。台湾の記録を移さない。"
+      "site_taxon": {
+        "id": "species-20263",
+        "name": "ハマヤマトシジミ",
+        "scientific_name": "Zizeeria karsandra Moore, 1865"
+      },
+      "decision": "exclude",
+      "review": "日本の調査対象種変更点一覧（第3回から第4回、コード0139）で旧表記knysnaからkarsandraへの変更を確認。白水（2006）p.139でも和名・学名を照合。西表島のハリビユと与那国島のアカザは植物として既出、台湾の花穂の記録は国内に転用しない。"
     },
     {
       "item": "R12",
