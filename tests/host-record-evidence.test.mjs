@@ -21,7 +21,9 @@ import fs from 'node:fs';
 import Papa from 'papaparse';
 import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
-import { isFlowerVisitRecord } from '../src/utils/flowerVisitPlants.js';
+import { isFlowerVisitRecord, getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
+import { getFoodWebPlantRole } from '../src/utils/foodWebRelations.js';
+import { readH006170Restoration, projectH006170Raw } from '../scripts/lib/shirozuHara.mjs';
 import { buildPlantDisplayData } from '../src/utils/insectCardData.js';
 import { getObservationTypePresentation, groupObservationEvidence } from '../src/utils/observationType.js';
 import { getSourceLink } from '../src/utils/sourceLinks.js';
@@ -464,13 +466,33 @@ test('all retained normalized host records preserve source metadata instead of f
     '006323', '006331', '006334', '006336', '006347',
   ].map(s => 'hostplant-' + s));
   assert.equal(followup.length, 126);
+  const restoration = readH006170Restoration();
+  const history = Papa.parse(projectH006170Raw('normalized_data/hostplants.csv',
+    fs.readFileSync(new URL('../normalized_data/hostplants.csv', import.meta.url)), {strict:true}).toString(),
+  {header:true,skipEmptyLines:true});
+  assert.deepEqual(history.errors, []);
+  const historicalIds = new Set(history.data.map(r => r.record_id));
+  assert.equal(additionalBlanks.filter(c => c.before.record_id === restoration.row.record_id).length, 1);
   for (const c of followup) {
     const id = c.before.record_id;
     assert.ok(c.evidence && c.printed_page && c.pdf_page);
     assert.equal(c.before.reference, '日本産蝶類標準図鑑');
     if (!c.before.observation_type) assert.ok(!corrected.has(id) && !ecologyExplicit.has(id));
     if (c.decision === 'withdraw') {
-      assert.ok(!byId.has(id) && !records.has(id));
+      assert.ok(!historicalIds.has(id), id);
+      if (id === restoration.row.record_id) {
+        // Keep the old withdrawal and its single historical coverage credit.
+        // The exact successor is a source-supported nonfeeding association.
+        assert.deepEqual(c, restoration.oldWithdrawal);
+        assert.deepEqual(byId.get(id), restoration.row, id);
+        assert.ok(records.has(id) && !corrected.has(id), id);
+        const record = records.get(id);
+        assert.equal(record.observationType, '摂食未確認');
+        assert.equal(getPlantRecordRole(record), 'collection');
+        assert.equal(getFoodWebPlantRole(record, record.name), null);
+      } else {
+        assert.ok(!byId.has(id) && !records.has(id), id);
+      }
     } else {
       assert.equal(c.decision, 'include');
       assert.deepEqual(byId.get(id), c.approved_content);

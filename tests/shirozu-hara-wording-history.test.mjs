@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import Papa from 'papaparse';
-import {readShirozuWording,projectShirozuWordingRaw,projectShirozuWordingRows,verifyShirozuWordingState,
+import {readShirozuWording,projectH006170Raw,projectShirozuWordingRaw,projectShirozuWordingRows,verifyShirozuWordingState,
  beforeButterflyLarvaeRaw,beforeButterflyLarvaeRows,checkButterflyLarvae,readH630Part,currentH630Part,readButterflyLarvaeAudit}
  from '../scripts/lib/shirozuHara.mjs';
 import {readThreeSourceRole,projectThreeSourceRoleRaw,projectThreeSourceRoleRows} from '../scripts/lib/threeSourceRoleHistory.mjs';
@@ -16,7 +16,7 @@ import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getFoodWebPlantRole} from '../src/utils/foodWebRelations.js';
 import {getSourceLink} from '../src/utils/sourceLinks.js';
 const sha=x=>createHash('sha256').update(x).digest('hex');
-const read=x=>fs.readFileSync(new URL('../'+x,import.meta.url));
+const read=x=>projectH006170Raw(x,fs.readFileSync(new URL('../'+x,import.meta.url)),{strict:true});
 const parse=b=>{const p=Papa.parse(b.toString(),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const file=t=>'normalized_data/'+t+'.csv', mirror=t=>'public/'+t+'.csv';
 const f=readShirozuWording(), strict={strict:true};
