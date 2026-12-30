@@ -1,3 +1,4 @@
+import { projectCryptocephalusScopeRaw, projectCryptocephalusScopeRows, verifyCryptocephalusScopeState, readCryptocephalusScope } from './cryptocephalusScopeHistory.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -293,6 +294,7 @@ export function readH913375(directory=root){
 let cachedH913375;
 const getH913375=()=> (cachedH913375??=readH913375());
 export function projectH913375Raw(file,input,{strict=false}={}){
+  input=projectCryptocephalusScopeRaw(file,input);
   if(tableName(file)!=='hostplants')return input;
   const f=getH913375(),hash=sha(input);if(hash===f.beforeSHA)return input;
   if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact H913375 successor bytes');return input;}
@@ -301,6 +303,7 @@ export function projectH913375Raw(file,input,{strict=false}={}){
   const prior=lines.join('');assert.equal(sha(prior),f.beforeSHA);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectH913375Rows(input,table,{strict=false}={}){
+  input=projectCryptocephalusScopeRows(input,table);
   if(table!=='hostplants')return input;
   const f=getH913375();
   if(!strict&&(input.length!==f.count||!isDeepStrictEqual(input[f.rowIndex],f.afterRow)))return input;
@@ -312,13 +315,14 @@ export function projectH913375Rows(input,table,{strict=false}={}){
 export function verifyH913375State(read,{requireAfter=true}={}){
   const f=getH913375(),raw=read('normalized_data/hostplants.csv'),mirror=read('public/hostplants.csv');
   assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'H913375 mirror mismatch');
-  const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
+  const hash=sha(projectCryptocephalusScopeRaw('normalized_data/hostplants.csv',raw)),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
   assert.ok(state,'Unexpected exact H913375 state');if(requireAfter)assert.equal(state,'after');
   verifyEsakiiState(file=>projectH913375Raw(file,read(file),{strict:true}));
   return state;
 }
 
 export function projectEsakiiRaw(file,input,{strict=false}={}){
+  input=projectCryptocephalusScopeRaw(file,input);
   const host=tableName(file)==='hostplants',bib=file==='src/utils/bibliographySupplement.js';
   if(!host&&!bib)return input;
   if(host)input=projectH913375Raw(file,input);
@@ -337,6 +341,7 @@ export function projectEsakiiRaw(file,input,{strict=false}={}){
   assert.equal(sha(prior),p.beforeSHA);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectEsakiiRows(input,table,{strict=false}={}){
+  input=projectCryptocephalusScopeRows(input,table);
   if(table!=='hostplants')return input;
   input=projectH913375Rows(input,table);
   const h=getEsakii().host;
@@ -400,6 +405,7 @@ export function readI6(directory=root) {
 let cachedI6;
 const getI6=()=>cachedI6??=readI6();
 export function projectI6Raw(file,input,{strict=false}={}){
+  input=projectCryptocephalusScopeRaw(file,input);
  if(!i21542Table(file))return input;
  const f=getI6(),hash=sha(input);if(hash===f.beforeSHA)return input;
  if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact I6 successor bytes');return input;}
@@ -408,6 +414,7 @@ export function projectI6Raw(file,input,{strict=false}={}){
  const prior=lines.join('');assert.equal(sha(prior),f.beforeSHA);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectI6Rows(input,table,{strict=false}={}){
+  input=projectCryptocephalusScopeRows(input,table);
  if(table!=='insects')return input;
  const f=getI6();
  if(!strict&&(input.length!==f.rowCount||!f.changes.every(c=>isDeepStrictEqual(input[c.rowIndex0],c.afterRow))))return input;
@@ -419,10 +426,11 @@ export function projectI6Rows(input,table,{strict=false}={}){
 export function verifyI6State(read,{requireAfter=true}={}){
  const f=getI6(),raw=read('normalized_data/insects.csv'),mirror=read('public/insects.csv');
  assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'I6 insect mirror mismatch');
- const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;assert.ok(state,'Unexpected exact I6 state');
+ const hash=sha(projectCryptocephalusScopeRaw('normalized_data/insects.csv',raw)),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;assert.ok(state,'Unexpected exact I6 state');
  if(requireAfter)assert.equal(state,'after');verifyI21542State(file=>projectI6Raw(file,read(file),{strict:true}));return state;
 }
 export function projectI21542Raw(file,input,{strict=false}={}) {
+  input=projectCryptocephalusScopeRaw(file,input);
   if(!i21542Table(file))return input;
   input=projectI6Raw(file,input);
   const f=getI21542(),hash=sha(input);
@@ -437,6 +445,7 @@ export function projectI21542Raw(file,input,{strict=false}={}) {
   return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectI21542Rows(input,table,{strict=false}={}) {
+  input=projectCryptocephalusScopeRows(input,table);
   if(table!=='insects')return input;
   input=projectI6Rows(input,table);
   const f=getI21542();
@@ -456,6 +465,7 @@ export function verifyI21542State(read,{requireAfter=true}={}) {
 }
 
 export function projectWinter5Raw(file,input,{strict=false}={}) {
+  input=projectCryptocephalusScopeRaw(file,input);
   input=projectI21542Raw(file,input);
   if(tableName(file)!=='hostplants')return input;
   input=projectEsakiiRaw(file,input);
@@ -469,6 +479,7 @@ export function projectWinter5Raw(file,input,{strict=false}={}) {
   return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectWinter5Rows(input,table,{strict=false}={}) {
+  input=projectCryptocephalusScopeRows(input,table);
   input=projectI21542Rows(input,table);
   if(table!=='hostplants')return input;
   input=projectEsakiiRows(input,table);
@@ -494,6 +505,7 @@ export function verifyWinter5State(read,{requireAfter=true}={}) {
 }
 
 export function projectH324H056Raw(file,input,{strict=false}={}) {
+  input=projectCryptocephalusScopeRaw(file,input);
   const table=h324h056Table(file);if (!table) return input;
   input=projectWinter5Raw(file,input);
   const f=getH324H056().tables[table], hash=sha(input);
@@ -508,6 +520,7 @@ export function projectH324H056Raw(file,input,{strict=false}={}) {
   return Buffer.isBuffer(input)?Buffer.from(prior):prior;
 }
 export function projectH324H056Rows(input,table,{strict=false}={}) {
+  input=projectCryptocephalusScopeRows(input,table);
   if(table!=='insects'&&table!=='hostplants')return input;
   input=projectWinter5Rows(input,table);
   const f=getH324H056().tables[table];
@@ -534,6 +547,7 @@ export function verifyH324H056State(read,{requireAfter=true}={}) {
 }
 
 export function projectH006170Raw(file, input, { strict = false } = {}) {
+  input=projectCryptocephalusScopeRaw(file,input);
   if (tableName(file) !== 'hostplants') return input;
   input = projectH324H056Raw(file,input);
   const f = getH006170(), hash = sha(input);
@@ -552,6 +566,7 @@ export function projectH006170Raw(file, input, { strict = false } = {}) {
   return Buffer.isBuffer(input) ? Buffer.from(prior) : prior;
 }
 export function projectH006170Rows(input, table, { strict = false } = {}) {
+  input=projectCryptocephalusScopeRows(input,table);
   if (table !== 'hostplants') return input;
   input = projectH324H056Rows(input,table);
   const f = getH006170();
@@ -582,6 +597,7 @@ export function verifyH006170State(read, { requireAfter = true } = {}) {
 }
 
 export function projectShirozuWordingRaw(file, input, { strict = false } = {}) {
+  input=projectCryptocephalusScopeRaw(file,input);
   const table = tableName(file);
   if (!table) return input;
   input = projectH006170Raw(file, input);
@@ -603,6 +619,7 @@ export function projectShirozuWordingRaw(file, input, { strict = false } = {}) {
   return Buffer.isBuffer(input) ? Buffer.from(prior) : prior;
 }
 export function projectShirozuWordingRows(input, table, { strict = false } = {}) {
+  input=projectCryptocephalusScopeRows(input,table);
   if (!Object.hasOwn(wordingExpected,table)) return input;
   input = projectH006170Rows(input, table);
   const f = getWording().tables[table];
@@ -632,7 +649,7 @@ export function verifyShirozuWordingState(read, { requireAfter = true } = {}) {
     const mirror = read('public/' + table + '.csv');
     assert.ok(Buffer.isBuffer(raw) && Buffer.isBuffer(mirror) && raw.equals(mirror),
       'Shirozu wording mirror mismatch: ' + table);
-    const hash = sha(raw), current = hash === f.afterSHA ? 'after' : hash === f.beforeSHA ? 'before' : null;
+    const hash = sha(projectCryptocephalusScopeRaw('normalized_data/'+table+'.csv',raw)), current = hash === f.afterSHA ? 'after' : hash === f.beforeSHA ? 'before' : null;
     assert.ok(current,'Unexpected Shirozu wording state: ' + table);
     if (state) assert.equal(current,state,'Mixed Shirozu wording table state');
     state = current;
@@ -651,6 +668,7 @@ function bibliographyText() {
 // The earlier audits verify the exact bytes they originally reviewed. Only a
 // complete, sealed successor may be projected. No historical view is published.
 export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
+  input=projectCryptocephalusScopeRaw(file,input);
   if (!tableName(file) && file !== 'src/utils/bibliographySupplement.js') return input;
   input = projectShirozuWordingRaw(file, projectEsakiiRaw(file,input));
   input = projectH630PartRaw(file, input);
@@ -688,6 +706,7 @@ export function beforeButterflyLarvaeRaw(file, input, { strict = false } = {}) {
 }
 
 export function beforeButterflyLarvaeRows(input, table, { strict = false } = {}) {
+  input=projectCryptocephalusScopeRows(input,table);
   if (table !== 'hostplants' && table !== 'general_notes') return input;
   input = projectShirozuWordingRows(input, table);
   input = projectH630PartRows(input, table);
@@ -807,7 +826,11 @@ export function verifyButterflyLarvaeLedger(ledger, taxa) {
 // Check every input and postimage before writing even the first file. The
 // command accepts either the exact predecessor or this already applied state.
 export function checkButterflyLarvae(write = false, directory = root) {
-  const read = file => fs.readFileSync(path.join(directory, file));
+  const actualRead = file => fs.readFileSync(path.join(directory, file));
+  const scope=readCryptocephalusScope();
+  const isCurrent=Object.entries(scope.tables).some(([t,f])=>['normalized_data','public'].some(dir=>sha(actualRead(dir+'/'+t+'.csv'))===f.afterSHA));
+  if(isCurrent)verifyCryptocephalusScopeState(actualRead);
+  const read = file => projectCryptocephalusScopeRaw(file,actualRead(file));
   const ledger = readButterflyLarvaeAudit(directory);
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));

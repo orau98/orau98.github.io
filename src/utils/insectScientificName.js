@@ -213,6 +213,9 @@ export const getReservedInsectRouteOwner = (type,name) =>
 
 // Retired URLs are route history, including spelling corrections and former identifications.
 const previousTaxonRoutes = {
+  // Historical erroneous scientific routes only; never biological synonyms.
+  'species-H590': { names: ['Cryptocephalus japonicus'], metaSlug: 'cryptocephalus-japonicus' },
+  'species-H598': { metaSlug: 'cryptocephalus-japonicus-2' },
   // Exact historical combinations; preserve published URLs and direct scientific aliases.
   "species-1020": { names: ["Pachyrhabda aurea Terada, 2016", "Pachyrhabda aurea"], metaSlug: "pachyrhabda-aurea-terada-2016" },
   "species-1021": { names: ["Pachyrhabda fuscimaculata Terada, 2016", "Pachyrhabda fuscimaculata"], metaSlug: "pachyrhabda-fuscimaculata-terada-2016" },

@@ -1,3 +1,4 @@
+import {projectCryptocephalusScopeRaw} from '../scripts/lib/cryptocephalusScopeHistory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ import {getPlantRecordRole} from '../src/utils/flowerVisitPlants.js';
 import {getFoodWebPlantRole} from '../src/utils/foodWebRelations.js';
 import {getInsectSeasonMonths,getInsectSeasonText} from '../src/utils/insectDetailNotes.js';
 import {buildInsectPath} from '../src/utils/insectSlug.js';
-const read=f=>fs.readFileSync(new URL('../'+f,import.meta.url));
+const read=f=>projectCryptocephalusScopeRaw(f,fs.readFileSync(new URL('../'+f,import.meta.url)));
 const it='normalized_data/insects.csv',ip='public/insects.csv',ht='normalized_data/hostplants.csv',nt='normalized_data/general_notes.csv',strict={strict:true};
 const parse=b=>{const p=Papa.parse(b.toString(),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const sha=x=>createHash('sha256').update(x).digest('hex');
