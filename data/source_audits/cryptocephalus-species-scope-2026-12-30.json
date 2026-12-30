@@ -1,0 +1,918 @@
+{
+  "baseTree": "9ff6d0bc3a7b754525d96facef327102c56386df",
+  "scope": "User approved 2026-12-30 17:57 JST, 2 taxon names, 3 species-level records restored, 12 duplicate records retired, independent 5 preserved.",
+  "sources": [
+    {
+      "title": "ハムシハンドブック p27",
+      "sha256": "a4a3d65b991bccc1f019999a86d89c24a14216a9083f6bc2a785eaf194f664de",
+      "scope": "Species-level C. perelegans, コナラ、シイ類、成虫出現期4–9月; no subspecies attribution."
+    },
+    {
+      "url": "https://hbs.bishopmuseum.org/pi/pdf/3%281%29-17-202.pdf",
+      "sha256": "6fcd1691a332ada8596ccb711acf81afd4b13bfda23b4ce0e8e5426abb50f686",
+      "printedPages": [
+        134,
+        135
+      ]
+    },
+    {
+      "url": "https://hbs.bishopmuseum.org/pi/pdf/8%282%29-467.pdf",
+      "sha256": "02232e66f82f82c6587bbfe4fa0e5e46b1fe7de9c231a2303a2147433abef23c",
+      "printedPages": [
+        496
+      ]
+    }
+  ],
+  "tables": {
+    "insects": {
+      "beforeSHA": "8ae55656670df7fca3d75f66f7a28e737ca7c9b71be0ebf1309e804562ddc303",
+      "afterSHA": "0b5dd2e6a4efeed108d8605a449e46b96458f7a3baf4978058fe49b6d8a0d837",
+      "beforeRowsSHA": "445f76c63ead46d6eec472483cf624bc276c0070d643ff06b9d077fe3635ef09",
+      "afterRowsSHA": "606d75d5dd6a52e67f46a8eba64823ba43264fe3ae4e0d10808bb21754b1bb81",
+      "beforeCount": 10069,
+      "afterCount": 10069,
+      "changes": [
+        {
+          "id": "species-H590",
+          "physicalIndex0": 9242,
+          "beforeRow": {
+            "insect_id": "species-H590",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "ツツハムシ族",
+            "genus": "Cryptocephalus",
+            "subgenus": "",
+            "species": "japonicus",
+            "subspecies": "",
+            "author": "",
+            "year": "",
+            "japanese_name": "リュウキュウツツハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus japonicus",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "afterRow": {
+            "insect_id": "species-H590",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "ツツハムシ族",
+            "genus": "Cryptocephalus",
+            "subgenus": "",
+            "species": "loochooensis",
+            "subspecies": "",
+            "author": "Chûjô",
+            "year": "1935",
+            "japanese_name": "リュウキュウツツハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus loochooensis Chûjô, 1935",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "beforeLine": "species-H590,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,ツツハムシ族,Cryptocephalus,,japonicus,,,,リュウキュウツツハムシ,,,,Cryptocephalus japonicus,,,\r\n",
+          "afterLine": "species-H590,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,ツツハムシ族,Cryptocephalus,,loochooensis,,Chûjô,1935,リュウキュウツツハムシ,,,,\"Cryptocephalus loochooensis Chûjô, 1935\",,,\r\n",
+          "oldKey": [
+            "insects",
+            "species-H590",
+            "a0f5bc7b71ef1bcb6213228551e99dd616d489fd627d4bc4894e381c17733257"
+          ],
+          "newKey": [
+            "insects",
+            "species-H590",
+            "413d73dfb49f37455d1c425bc04674ffead6888d5ebd02c1815dc485c0ca2cb9"
+          ],
+          "beforeLineSHA": "f7c52fe9a835a6f3f6050367c16728d311510ed87d764f2cc1a1560b58d6a195",
+          "afterLineSHA": "9dfdd711a4bd703a312959fcdcf688f3dff7b75064ee76423eeb981d5de62c04"
+        },
+        {
+          "id": "species-H598",
+          "physicalIndex0": 9250,
+          "beforeRow": {
+            "insect_id": "species-H598",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "ツツハムシ族",
+            "genus": "Cryptocephalus",
+            "subgenus": "",
+            "species": "japonicus",
+            "subspecies": "",
+            "author": "",
+            "year": "",
+            "japanese_name": "キボシツツハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus japonicus",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "afterRow": {
+            "insect_id": "species-H598",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "ツツハムシ族",
+            "genus": "Cryptocephalus",
+            "subgenus": "",
+            "species": "perelegans",
+            "subspecies": "",
+            "author": "Baly",
+            "year": "1873",
+            "japanese_name": "キボシツツハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus perelegans Baly, 1873",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "beforeLine": "species-H598,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,ツツハムシ族,Cryptocephalus,,japonicus,,,,キボシツツハムシ,,,,Cryptocephalus japonicus,,,\r\n",
+          "afterLine": "species-H598,Chrysomelidae,ハムシ科,Cryptocephalinae,ツツハムシ亜科,Cryptocephalini,ツツハムシ族,Cryptocephalus,,perelegans,,Baly,1873,キボシツツハムシ,,,,\"Cryptocephalus perelegans Baly, 1873\",,,\r\n",
+          "oldKey": [
+            "insects",
+            "species-H598",
+            "00032eb883cd54de421dd1b2643f28066eb37c8a5c290f011382e382d90c26e7"
+          ],
+          "newKey": [
+            "insects",
+            "species-H598",
+            "d3d46ac99c87832b54e0467268b1b9fb9666b2096bc8c5280333eb0359d82158"
+          ],
+          "beforeLineSHA": "a8547f6913c7a766a47cc43fdba5d348874696fc39cb11fc307d24cd9b2736ca",
+          "afterLineSHA": "3dc5911263d9fa6783fa0507458354e9bcfbc456df2bc97f4389e6d1b9a8f265"
+        }
+      ],
+      "preserved": [
+        {
+          "id": "species-H586",
+          "row": {
+            "insect_id": "species-H586",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "instabilis",
+            "subspecies": "",
+            "author": "Baly",
+            "year": "1873",
+            "japanese_name": "コヤツボシツツハムシ",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) instabilis Baly, 1873",
+            "synonyms": "Cryptocephalus japonicus",
+            "changes_since_standard": "",
+            "notes": ""
+          },
+          "rowSHA": "fc31dec3cbb674cb3e4eeaa65ab122595947c00a05fc81938c82d70294462e1b",
+          "lineSHA": "fbf6262a884004d367cabfdf169a89e78ea7c3448399fc9825355db13230e97b"
+        },
+        {
+          "id": "species-H591",
+          "row": {
+            "insect_id": "species-H591",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "loochooensis",
+            "subspecies": "miyakoensis",
+            "author": "Kimoto",
+            "year": "1974",
+            "japanese_name": "リュウキュウツツハムシ　宮古島亜種",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) loochooensis miyakoensis Kimoto, 1974",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "1974"
+          },
+          "rowSHA": "d9b1082bc61becc8b17e4be548d3dca5d9bbac1a9eca2286845d0dbc60a5121d",
+          "lineSHA": "76ec36a0af95403086b5661e27a3a8e736d942490f4f0cc432f93030aa2f4748"
+        },
+        {
+          "id": "species-H599",
+          "row": {
+            "insect_id": "species-H599",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "perelegans",
+            "subspecies": "insulanus",
+            "author": "Chûjô",
+            "year": "1935",
+            "japanese_name": "キボシツツハムシ　琉球亜種",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) perelegans insulanus Chûjô, 1935",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "1935"
+          },
+          "rowSHA": "7e7c9958a27482063b76264deddb593dc8b2f4c98172ca56084bbf6313515cab",
+          "lineSHA": "4e338df3d4c150af3e1c74823dc1438de7aee98342983b3e161d062442580010"
+        },
+        {
+          "id": "species-H600",
+          "row": {
+            "insect_id": "species-H600",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "perelegans",
+            "subspecies": "miyakoensis",
+            "author": "Kimotio",
+            "year": "1974",
+            "japanese_name": "キボシツツハムシ　宮古島亜種",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) perelegans miyakoensis Kimotio, 1974",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "1974"
+          },
+          "rowSHA": "d6d2f08974768732033acbb15783e68c8058703fce250127edfad53fe884f3a8",
+          "lineSHA": "0514f683acf5ea11fc9852972809f64df21e32b6a884d596070edb6f5debf7f9"
+        },
+        {
+          "id": "species-H601",
+          "row": {
+            "insect_id": "species-H601",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "perelegans",
+            "subspecies": "yonaguniensis",
+            "author": "Kimoto",
+            "year": "1974",
+            "japanese_name": "キボシツツハムシ　与那国島亜種",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) perelegans yonaguniensis Kimoto, 1974",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "1974"
+          },
+          "rowSHA": "d508fea27cc09d22790a9f25307119a461c70ea9ef1c7bbfbee68548ca9c3023",
+          "lineSHA": "d746772579cfaf7b3388498038ea75cd52cd153dd75a37f85e4a684f4b19ca5f"
+        },
+        {
+          "id": "species-H960",
+          "row": {
+            "insect_id": "species-H960",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "loochooensis",
+            "subspecies": "loochooensis",
+            "author": "Chûjô",
+            "year": "1935",
+            "japanese_name": "リュウキュウツツハムシ 基亜種",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) loochooensis loochooensis Chûjô, 1935",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。食草・生態情報は未入力。"
+          },
+          "rowSHA": "57f4c7f3e3365b4712260e4be8d37cf8f39eebd9e17f779a82b0adf15da80d8c",
+          "lineSHA": "26516a6d823b8262c52cf0303d8e1772157e9858a1512122636d91efd27a0342"
+        },
+        {
+          "id": "species-H964",
+          "row": {
+            "insect_id": "species-H964",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "Cryptocephalus",
+            "species": "perelegans",
+            "subspecies": "perelegans",
+            "author": "Baly",
+            "year": "1873",
+            "japanese_name": "キボシツツハムシ 基亜種",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus (Cryptocephalus) perelegans perelegans Baly, 1873",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。"
+          },
+          "rowSHA": "0c53f616656367437cd595f1fbf43d9ceca2f70a95f8283b302bb3d4cb8822b0",
+          "lineSHA": "ce9da367e037a6e023824d83e99d9f7cf9f592e2ffc294e1037035145cec6ae0"
+        },
+        {
+          "id": "species-H965",
+          "row": {
+            "insect_id": "species-H965",
+            "family": "Chrysomelidae",
+            "family_jp": "ハムシ科",
+            "subfamily": "Cryptocephalinae",
+            "subfamily_jp": "ツツハムシ亜科",
+            "tribe": "Cryptocephalini",
+            "tribe_jp": "",
+            "genus": "Cryptocephalus",
+            "subgenus": "",
+            "species": "perelegans",
+            "subspecies": "takahasii",
+            "author": "Chûjô",
+            "year": "1935",
+            "japanese_name": "",
+            "old_japanese_name": "",
+            "alternative_name": "",
+            "other_names": "",
+            "scientific_name": "Cryptocephalus perelegans takahasii Chûjô, 1935",
+            "synonyms": "",
+            "changes_since_standard": "",
+            "notes": "日本列島の甲虫全種目録(2026)参照。"
+          },
+          "rowSHA": "15b3bb7ee8ce85a5583e5e51a4c58a1664d0b9fa719bd0716f6d5927cf6f9ad4",
+          "lineSHA": "cb21b5bb7f6d9eb78f03ecfec521e96fa8858919e78a149965b805a588e78d07"
+        }
+      ]
+    },
+    "hostplants": {
+      "beforeSHA": "4edb55c0469b061ef7e10d26b4312d5a65fcf4558d0d58292d9f5ff1205c83da",
+      "afterSHA": "d71954e52f3ae7ae3912e23db9be5d6bb01c64a72c4df21d47103605e90b1d39",
+      "beforeRowsSHA": "d6dbc58ba320f3eba411b7fb69a207f654a668539b5e0be9e3d50a3f25bfafe6",
+      "afterRowsSHA": "74110f44353e68b478b9ed8115af2a9429abd5a022a651d997292b4689d7efdd",
+      "beforeCount": 22307,
+      "afterCount": 22299,
+      "changes": [
+        {
+          "id": "hostplant-007146",
+          "physicalIndex0": 6207,
+          "beforeRow": {
+            "record_id": "hostplant-007146",
+            "insect_id": "species-H964",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": {
+            "record_id": "hostplant-007146",
+            "insect_id": "species-H598",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "beforeLine": "hostplant-007146,species-H964,コナラ,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": "hostplant-007146,species-H598,コナラ,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "oldKey": [
+            "hostplants",
+            "hostplant-007146",
+            "2cca3d7d650e558055b2b12d8f73ec4b31c19c969e0ef24afe7e93444536a67e"
+          ],
+          "newKey": [
+            "hostplants",
+            "hostplant-007146",
+            "64eeb1ffac2070e479baef2de210f9b1caa08126798a07e9b818db7c483fbafd"
+          ],
+          "beforeLineSHA": "cce47a5c91d073738e7dea88d7147a1582eae8a94f752368697078307117fdfd",
+          "afterLineSHA": "ca6485f0b855c1faf744d3f0bf13f6a12e9fd564e5e399828b09d21e441264b9"
+        },
+        {
+          "id": "hostplant-007147",
+          "physicalIndex0": 6208,
+          "beforeRow": {
+            "record_id": "hostplant-007147",
+            "insect_id": "species-H964",
+            "plant_name": "シイ類",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": {
+            "record_id": "hostplant-007147",
+            "insect_id": "species-H598",
+            "plant_name": "シイ類",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "beforeLine": "hostplant-007147,species-H964,シイ類,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": "hostplant-007147,species-H598,シイ類,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "oldKey": [
+            "hostplants",
+            "hostplant-007147",
+            "2b612c85282b4b302b6de4f5985821cba0f4e3f3bdacc12dbe1beb69b2d69c90"
+          ],
+          "newKey": [
+            "hostplants",
+            "hostplant-007147",
+            "09c3abcd03945fe82922e15365499b77d88722cef10121c7567cc8542674843e"
+          ],
+          "beforeLineSHA": "af6b80af07b9584b956a0ad3e0886fdf55bba88b40c2a92eec585608c66e0e04",
+          "afterLineSHA": "35876bffa11c4e67b4bca18272ef8affd4acc145dbf59bc2a690644f16083d22"
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0114",
+          "physicalIndex0": 19991,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0114",
+            "insect_id": "species-H599",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0114,species-H599,コナラ,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0114",
+            "abcd5ab422c78c092ee3e9b30ba4654d9046a42d32a07175ece8d46cae8669c5"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "ceeb9c9bbeb52efddd1a3f21f8f6d2d895d203523cba97348efecf88a5eb9cef",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0115",
+          "physicalIndex0": 19992,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0115",
+            "insect_id": "species-H599",
+            "plant_name": "シイ類",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0115,species-H599,シイ類,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0115",
+            "edf58e92c5f5b1cc5f9705e21294254fba7f3279692def31faab72700d2aef62"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "6cf2d563d0937cdc1f60a8e8c59d22a3d419bf6d70399759130d0fcc5bdcb777",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0116",
+          "physicalIndex0": 19993,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0116",
+            "insect_id": "species-H600",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0116,species-H600,コナラ,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0116",
+            "bca5287a4cb2f8f70d29d5a5bf296823068b7aa6547bfc4f74e0f7b4763a43ef"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "fa400cc7502ce8877532e49b0f4328bd61b783952d6b0ad139f4eee10ac1aab9",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0117",
+          "physicalIndex0": 19994,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0117",
+            "insect_id": "species-H600",
+            "plant_name": "シイ類",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0117,species-H600,シイ類,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0117",
+            "717a36aa1d3ea33b73d27bcb22050f102240fc6d7a3fb7c197e2dc2e0c0d279a"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "283d9648082427fbb7d3f0f96a1eec1175f91f44c8766f60ceeb55540b043079",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0118",
+          "physicalIndex0": 19995,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0118",
+            "insect_id": "species-H601",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0118,species-H601,コナラ,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0118",
+            "1b00b327b640150967549d8a53125d0e95097bf05877056f8d90a604e5c3760e"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "805498a0088393df808f4355e31312b43ad7b28153dcbd6fe3b58593f4a89b3e",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0119",
+          "physicalIndex0": 19996,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0119",
+            "insect_id": "species-H601",
+            "plant_name": "シイ類",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0119,species-H601,シイ類,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0119",
+            "3d350cb15471123d0c23615ad8fb4864604f4173b69b03363b2a8aabaaa38db3"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "f05603b16861111ac075a8d10c977475746a897d0718f06c84989dced7592edb",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0120",
+          "physicalIndex0": 19997,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0120",
+            "insect_id": "species-H965",
+            "plant_name": "コナラ",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0120,species-H965,コナラ,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0120",
+            "5604b7516617119a5ace23877030f421253c7ff08e0526e4f0e3c0e41154735d"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "2b57a3c0eec21ec43451e27d9f9b01ded5d568d57943d32d135cdd8f9d09944e",
+          "afterLineSHA": null
+        },
+        {
+          "id": "hostplant-hhb-audit-20260712-0121",
+          "physicalIndex0": 19998,
+          "beforeRow": {
+            "record_id": "hostplant-hhb-audit-20260712-0121",
+            "insect_id": "species-H965",
+            "plant_name": "シイ類",
+            "plant_family": "ブナ科",
+            "observation_type": "文献",
+            "plant_part": "",
+            "life_stage": "",
+            "reference": "ハムシハンドブック",
+            "notes": "キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）"
+          },
+          "afterRow": null,
+          "beforeLine": "hostplant-hhb-audit-20260712-0121,species-H965,シイ類,ブナ科,文献,,,ハムシハンドブック,キボシツツハムシ（Cryptocephalus perelegans）の食草記録（亜種の区別なし）\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "hostplants",
+            "hostplant-hhb-audit-20260712-0121",
+            "f51d3c66b8133bd924c1bcbf83e926a68364579dd00921c4ebbbbbcee367767b"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "fe235938ea2b21dca336774ae572ca0ebc9428c1faacdafb1244c9d8e104e23c",
+          "afterLineSHA": null
+        }
+      ],
+      "preserved": [
+        {
+          "id": "hostplant-909972",
+          "row": {
+            "record_id": "hostplant-909972",
+            "insect_id": "species-H598",
+            "plant_name": "イタドリ",
+            "plant_family": "タデ科",
+            "observation_type": "",
+            "plant_part": "",
+            "life_stage": "幼虫",
+            "reference": "sayabane-30-suzuki-minami-2018",
+            "notes": ""
+          },
+          "rowSHA": "af164f459ca616846286ad3b91a1088e5108ba583dc33d1848088d59bfae7403",
+          "lineSHA": "ddde10853c24553c335d643b394a8dfbc8dcae08b234ed41e4cf0a4039b8c1ed"
+        },
+        {
+          "id": "host-literature2-20261201-159",
+          "row": {
+            "record_id": "host-literature2-20261201-159",
+            "insect_id": "species-H964",
+            "plant_name": "オオバヤドリギ",
+            "plant_family": "オオバヤドリギ科",
+            "observation_type": "飼育",
+            "plant_part": "葉",
+            "life_stage": "成虫",
+            "reference": "shigetoh-2025-loranthaceae",
+            "notes": "国内で採集した個体にオオバヤドリギ（Taxillus yadoriki）の葉を給餌し、飼育下での摂食を確認した / 基亜種の記録"
+          },
+          "rowSHA": "b8ac3f874b2b4263b9f7d57f12dd81ec314483e84808901541faae841930fd33",
+          "lineSHA": "6e3bde27a1a66e24a2eba5dcdb0f2cb25e67caa94d3238a2e40617139042bb3b"
+        }
+      ]
+    },
+    "general_notes": {
+      "beforeSHA": "f639aa84a63502fc988d078b00d1f3cb2db37dbe988e835366614c6eb153abab",
+      "afterSHA": "48fcaf568f8ffca2ecfa86f0b98529a8d2632d47780efee4ce2ac2347a01103c",
+      "beforeRowsSHA": "514c2bafa96d5d4eb84272d634ea0508f52abde8d3c74799794d99a617279bf0",
+      "afterRowsSHA": "7458e3ec2f3751bb0aa120c74151548ba0b249612e1cec6afc8215acd7e4763c",
+      "beforeCount": 9850,
+      "afterCount": 9846,
+      "changes": [
+        {
+          "id": "note-000478",
+          "physicalIndex0": 4742,
+          "beforeRow": {
+            "record_id": "note-000478",
+            "insect_id": "species-H964",
+            "note_type": "出現時期",
+            "content": "4〜9月",
+            "reference": "ハムシハンドブック",
+            "page": "27",
+            "year": "2014"
+          },
+          "afterRow": {
+            "record_id": "note-000478",
+            "insect_id": "species-H598",
+            "note_type": "出現時期",
+            "content": "4〜9月",
+            "reference": "ハムシハンドブック",
+            "page": "27",
+            "year": "2014"
+          },
+          "beforeLine": "note-000478,species-H964,出現時期,4〜9月,ハムシハンドブック,27,2014\r\n",
+          "afterLine": "note-000478,species-H598,出現時期,4〜9月,ハムシハンドブック,27,2014\r\n",
+          "oldKey": [
+            "general_notes",
+            "note-000478",
+            "8a81fda552f24da139b6eaee9006a5d368a9ec9044fe4780d44a498c55a0a538"
+          ],
+          "newKey": [
+            "general_notes",
+            "note-000478",
+            "c914e54e298fc00585e54619be855c73fa9268d86390f7961fbb3568a0a9f656"
+          ],
+          "beforeLineSHA": "596e9486556ebdfaddabba5d0667f0033a2141915a34064af597d8533ea01794",
+          "afterLineSHA": "3a7328587c74b39111a33535107e4d85fdade46ca06cfc5e3e807bcb627f13ca"
+        },
+        {
+          "id": "note-000479",
+          "physicalIndex0": 4743,
+          "beforeRow": {
+            "record_id": "note-000479",
+            "insect_id": "species-H599",
+            "note_type": "出現時期",
+            "content": "4〜9月",
+            "reference": "ハムシハンドブック",
+            "page": "27",
+            "year": "2014"
+          },
+          "afterRow": null,
+          "beforeLine": "note-000479,species-H599,出現時期,4〜9月,ハムシハンドブック,27,2014\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "general_notes",
+            "note-000479",
+            "4b7fc41fc5f5414df0b38ee253495efbc6a604811ec540d1af013c2890195991"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "b7bcbdb0de87cead73bb2ead179f8590ddf2295febbb2be71d2f95252d7e00a5",
+          "afterLineSHA": null
+        },
+        {
+          "id": "note-000480",
+          "physicalIndex0": 4744,
+          "beforeRow": {
+            "record_id": "note-000480",
+            "insect_id": "species-H600",
+            "note_type": "出現時期",
+            "content": "4〜9月",
+            "reference": "ハムシハンドブック",
+            "page": "27",
+            "year": "2014"
+          },
+          "afterRow": null,
+          "beforeLine": "note-000480,species-H600,出現時期,4〜9月,ハムシハンドブック,27,2014\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "general_notes",
+            "note-000480",
+            "5c639ab94e651bf66aa44e5ba0672b4602f323b4c99ef52fcb3e25dbb8f52918"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "86eb54fbb595ee6bddec267dba598714a16891dfbb52cbb8392c86de845da4e0",
+          "afterLineSHA": null
+        },
+        {
+          "id": "note-000481",
+          "physicalIndex0": 4745,
+          "beforeRow": {
+            "record_id": "note-000481",
+            "insect_id": "species-H601",
+            "note_type": "出現時期",
+            "content": "4〜9月",
+            "reference": "ハムシハンドブック",
+            "page": "27",
+            "year": "2014"
+          },
+          "afterRow": null,
+          "beforeLine": "note-000481,species-H601,出現時期,4〜9月,ハムシハンドブック,27,2014\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "general_notes",
+            "note-000481",
+            "47db8bb45aa7a50bac4d3d18c0b4ebcd50da604fa8a6922d63cd6ddef687de0e"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "b05999522d0518401c42fd35fa1e8a3bef0283f4b921443996a233d0061789f7",
+          "afterLineSHA": null
+        },
+        {
+          "id": "note-hhb-audit-20260712-0012",
+          "physicalIndex0": 7930,
+          "beforeRow": {
+            "record_id": "note-hhb-audit-20260712-0012",
+            "insect_id": "species-H965",
+            "note_type": "出現時期",
+            "content": "4〜9月",
+            "reference": "ハムシハンドブック",
+            "page": "27",
+            "year": "2014"
+          },
+          "afterRow": null,
+          "beforeLine": "note-hhb-audit-20260712-0012,species-H965,出現時期,4〜9月,ハムシハンドブック,27,2014\r\n",
+          "afterLine": null,
+          "oldKey": [
+            "general_notes",
+            "note-hhb-audit-20260712-0012",
+            "c7c75fcb6d13eb7e6f6595328c69a39a10fa09702578b8e64f8a4e8a4423f08e"
+          ],
+          "newKey": null,
+          "beforeLineSHA": "25af93ea38f0bcdd0cf1e90a8ba07f2a1c4834290f3b7a3682a74078ad97883e",
+          "afterLineSHA": null
+        }
+      ],
+      "preserved": [
+        {
+          "id": "note-1005200",
+          "row": {
+            "record_id": "note-1005200",
+            "insect_id": "species-H598",
+            "note_type": "生態情報",
+            "content": "本州・四国・九州・南西諸島に分布し、近畿以西に広く、太平洋沿岸では関東まで北上する。8科の植物を寄主として利用する。",
+            "reference": "sayabane-30-suzuki-minami-2018",
+            "page": "10-21",
+            "year": "2018"
+          },
+          "rowSHA": "ff870d466b76b0e0f6f706d67f6ac10bd11f4e02a19caa9c84ec771d97c0df74",
+          "lineSHA": "7c69aad26c804efe98e25f20fda1da6394cf96525366d9c909e800bc65523fba"
+        },
+        {
+          "id": "note-shigetoh2020-H599-yoron-vouchers",
+          "row": {
+            "record_id": "note-shigetoh2020-H599-yoron-vouchers",
+            "insect_id": "species-H599",
+            "note_type": "分布",
+            "content": "与論島の初記録。Asatoで2019-05-11に重藤裕彬が9頭を採集した標本が報告された。",
+            "reference": "shigetoh-2020-yoron-chrysomelidae p. 148",
+            "page": "148",
+            "year": "2020"
+          },
+          "rowSHA": "c34c8cf1cc27cafd377a0620756d9a7af9caba4f47a7818a8681ffd3aec0d3ed",
+          "lineSHA": "873f07092df0dcf0a8973d8571f2f8955ed0545c3bc9daa4b6062c140fa06e01"
+        },
+        {
+          "id": "note-journal-shizuoka-H964-01",
+          "row": {
+            "record_id": "note-journal-shizuoka-H964-01",
+            "insect_id": "species-H964",
+            "note_type": "生態情報",
+            "content": "2009年5月23日に静岡県富士市の富士川河口付近で雄6頭と雌3頭が採集され、一部はイタチハギの花の上にいた。著者はイタチハギを食べるところは確認していない。",
+            "reference": "suzuki-et-al-2015-cryptocephalus-shizuoka",
+            "page": "26",
+            "year": "2015"
+          },
+          "rowSHA": "ce16c6a83bbd77d48223b4e09736bf702c790aceb749c182cf142b218319c1dc",
+          "lineSHA": "a53a0bc57fbe91c7d854f9ada708aac2de04354e7ac3c2372c26307f94706329"
+        }
+      ]
+    }
+  },
+  "routeHistory": {
+    "file": "src/utils/insectScientificName.js",
+    "offset": 10852,
+    "insertedText": "  // Historical erroneous scientific routes only; never biological synonyms.\n  'species-H590': { names: ['Cryptocephalus japonicus'], metaSlug: 'cryptocephalus-japonicus' },\n  'species-H598': { metaSlug: 'cryptocephalus-japonicus-2' },\n",
+    "insertedSHA": "0ad7d5c00acb6e9100ea0791ad117c6eff4e528f9978dec2fc74062bf85ad41a",
+    "beforeSHA": "a181261b9efe6c631ae52e6099d65a7c81e45d2f9f90d7015faafbb64fc2d091",
+    "afterSHA": "05f849f938f6428a65b8aebce3c200a462d6aea47fb553b485ac654c306a164d"
+  }
+}

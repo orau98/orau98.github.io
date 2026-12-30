@@ -1,3 +1,4 @@
+import {projectCryptocephalusScopeTechnical} from './cryptocephalusScopeHistory.mjs';
 import { beforeButterflyLarvaeRaw, beforeButterflyLarvaeRows, projectH324H056Raw, projectH324H056Rows } from './shirozuHara.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,6 +19,7 @@ export function readThreeSourceRole(root=ROOT){
 }
 // Historical view only. Unknown input remains unchanged for existing predecessor guards.
 export function projectThreeSourceRoleRaw(file,input,{root=ROOT,strict=false}={}){
+ input=projectCryptocephalusScopeTechnical(file,input);
  input = beforeButterflyLarvaeRaw(file, projectH324H056Raw(file,input));
  if(file!=='normalized_data/hostplants.csv'&&file!=='public/hostplants.csv')return input;
  const f=readThreeSourceRole(root),h=sha(input);

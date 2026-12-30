@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { projectCryptocephalusScopeRaw } from './lib/cryptocephalusScopeHistory.mjs';
 import { readRole15Audit } from './lib/role15History.mjs';
 import { plantNameAuditPath, readPlantNameAudit } from './lib/plantNameHistory.mjs';
 import { readAdultEcologyAudit } from './lib/adultEcologyHistory.mjs';
@@ -257,7 +258,7 @@ function readDownstreamCanonicalRows(actionGroups) {
 }
 
 function readTable(filePath) {
-  const source = fs.readFileSync(filePath, 'utf8');
+  const source = projectCryptocephalusScopeRaw('normalized_data/'+path.basename(filePath),fs.readFileSync(filePath, 'utf8'));
   const parsed = parseCsv(source);
   if (!parsed.header.includes('record_id')) throw new Error(`${path.basename(filePath)} is missing record_id`);
   const rows = toObjects(parsed);
