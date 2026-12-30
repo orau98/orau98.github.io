@@ -4,7 +4,9 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
-const root=fileURLToPath(new URL('../../',import.meta.url));
+const moduleDir=path.dirname(fileURLToPath(import.meta.url));
+// release-validation bundles this module into scripts/validate-normalized.mjs.
+const root=path.resolve(moduleDir,path.basename(moduleDir)==='lib'?'../..':'..');
 const fixture='data/source_audits/cryptocephalus-species-scope-2026-12-30.json';
 const seal='94b1cc624df59df018fa9f2bcf7363307260f7c8ae90811cf2a8bec65a367673';
 const sha=x=>createHash('sha256').update(x).digest('hex');
