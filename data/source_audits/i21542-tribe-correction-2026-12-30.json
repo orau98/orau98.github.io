@@ -1,0 +1,85 @@
+{
+  "conditionalPredecessorTree": "bda086865324059f8dcd8eb0279cfd8043c2eee3",
+  "sourcePin": "27bb6978bbf73d715851aa276c889800c3816532",
+  "sources": [
+    {
+      "doi": "10.3390/insects15030203",
+      "page": "8",
+      "claim": "Miyalachnus nipponicus (Sorin, 2011) comb. nov."
+    },
+    {
+      "doi": "10.1186/s12983-024-00550-2",
+      "page": "7",
+      "claim": "Miyalachnini formal new tribe with Miyalachnus as type genus"
+    }
+  ],
+  "id": "species-21542",
+  "rowCount": 10069,
+  "rowIndex0": 3315,
+  "physicalIndex0": 3316,
+  "crlf": 10070,
+  "beforeRow": {
+    "insect_id": "species-21542",
+    "family": "Aphididae",
+    "family_jp": "アブラムシ科",
+    "subfamily": "Lachninae",
+    "subfamily_jp": "オオアブラムシ亜科",
+    "tribe": "Tuberolachnini",
+    "tribe_jp": "",
+    "genus": "Miyalachnus",
+    "subgenus": "",
+    "species": "nipponicus",
+    "subspecies": "",
+    "author": "(Sorin)",
+    "year": "2011",
+    "japanese_name": "",
+    "old_japanese_name": "",
+    "alternative_name": "",
+    "other_names": "",
+    "scientific_name": "Miyalachnus nipponicus (Sorin, 2011)",
+    "synonyms": "Pyrolachnus imbricatus nipponicus Sorin, 2011",
+    "changes_since_standard": "",
+    "notes": ""
+  },
+  "afterRow": {
+    "insect_id": "species-21542",
+    "family": "Aphididae",
+    "family_jp": "アブラムシ科",
+    "subfamily": "Lachninae",
+    "subfamily_jp": "オオアブラムシ亜科",
+    "tribe": "Miyalachnini",
+    "tribe_jp": "",
+    "genus": "Miyalachnus",
+    "subgenus": "",
+    "species": "nipponicus",
+    "subspecies": "",
+    "author": "(Sorin)",
+    "year": "2011",
+    "japanese_name": "",
+    "old_japanese_name": "",
+    "alternative_name": "",
+    "other_names": "",
+    "scientific_name": "Miyalachnus nipponicus (Sorin, 2011)",
+    "synonyms": "Pyrolachnus imbricatus nipponicus Sorin, 2011",
+    "changes_since_standard": "",
+    "notes": ""
+  },
+  "beforeSHA": "04e65fe31e91ee110115948f7c9a60c2f0210ba0dff076452e313c28aef98740",
+  "afterSHA": "10a1ef2f7638e1eefaa316eef0481efc0d3696b7fe1d28c6f1d6a0c137d512da",
+  "beforeRowsSHA": "12a905ebf6ff00ef648f8b6c7239c469fdc7ea645518c580af8d5298b29021db",
+  "afterRowsSHA": "f6858ecf75aabdd635dd8ad8cec1fb3f7d1bdd47724bb998b6bbf82997c7d247",
+  "lineBefore": "species-21542,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Tuberolachnini,,Miyalachnus,,nipponicus,,(Sorin),2011,,,,,\"Miyalachnus nipponicus (Sorin, 2011)\",\"Pyrolachnus imbricatus nipponicus Sorin, 2011\",,\r\n",
+  "lineAfter": "species-21542,Aphididae,アブラムシ科,Lachninae,オオアブラムシ亜科,Miyalachnini,,Miyalachnus,,nipponicus,,(Sorin),2011,,,,,\"Miyalachnus nipponicus (Sorin, 2011)\",\"Pyrolachnus imbricatus nipponicus Sorin, 2011\",,\r\n",
+  "lineBeforeSHA": "650e6a04dcb930ff4bbdafd8b93e097f912a6c3549b3e1ccba82113c8bbb0cca",
+  "lineAfterSHA": "72786746cd97aa326de368e4356dd04a05b0f3359fbfd7f5833668b7c19e68d0",
+  "oldKey": [
+    "insects",
+    "species-21542",
+    "cbdd4376b303e91d724a1b103c0e4037c28b75fe27365d16f60adc89f7e1007a"
+  ],
+  "newKey": [
+    "insects",
+    "species-21542",
+    "3a79789a2cfbdcface98e9ef763b9f9cf749110d8b7bf5076ca1630d3708b6a8"
+  ]
+}
