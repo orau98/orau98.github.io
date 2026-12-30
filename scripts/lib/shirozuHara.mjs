@@ -378,8 +378,53 @@ export function readI21542(directory=root) {
 }
 let cachedI21542;
 const getI21542=()=>cachedI21542??=readI21542();
+// The eleven Spilomelinae rank corrections are independently sealed. A
+// projected view is permitted only on complete exact matching postimages.
+const i6File='data/source_audits/i6-spilomelinae-correction-2026-12-30.json';
+const i6Seal='0ae6c5ac423d4c9fd71012fc835e271df9a1446218984a30a762960d20739f49';
+export function readI6(directory=root) {
+ const raw=fs.readFileSync(path.join(directory,i6File));assert.equal(sha(raw),i6Seal,'I6 sealed source fixture');
+ const f=JSON.parse(raw);assert.equal(f.conditionalPredecessorTree,'ca64c85eb2afd019da3b28aa9e562bc09d96a948');
+ assert.equal(f.beforeSHA,getI21542().afterSHA);assert.equal(f.beforeRowsSHA,getI21542().afterRowsSHA);
+ assert.equal(f.rowCount,10069);assert.equal(f.crlf,10070);assert.deepEqual(f.changes.map(c=>c.id),
+ ['species-3334','species-3385','species-3387','species-3390','species-3391','species-3394','species-3395','species-3396','species-3397','species-3398','species-3399']);
+ for(const [i,c] of f.changes.entries()){
+  assert.equal(c.beforeRow.insect_id,c.id);
+  assert.deepEqual(c.afterRow,{...c.beforeRow,subfamily:'Spilomelinae',subfamily_jp:'ヒゲナガノメイガ亜科',tribe:i===0?'Margaroniini':'Herpetogrammatini',tribe_jp:''});
+  assert.equal(c.physicalIndex0,c.rowIndex0+1);assert.equal(sha(c.beforeLine),c.beforeLineSHA);assert.equal(sha(c.afterLine),c.afterLineSHA);
+  assert.equal(line(c.beforeRow),c.beforeLine);assert.equal(line(c.afterRow),c.afterLine);
+  assert.equal(sha(JSON.stringify(h630Canon(c.beforeRow))),c.oldKey[2]);assert.equal(sha(JSON.stringify(h630Canon(c.afterRow))),c.newKey[2]);
+ }
+ return f;
+}
+let cachedI6;
+const getI6=()=>cachedI6??=readI6();
+export function projectI6Raw(file,input,{strict=false}={}){
+ if(!i21542Table(file))return input;
+ const f=getI6(),hash=sha(input);if(hash===f.beforeSHA)return input;
+ if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact I6 successor bytes');return input;}
+ const lines=textRows(input.toString('utf8'));assert.equal(lines.length,f.rowCount+1);assert.equal((input.toString('utf8').match(/\r\n/g)||[]).length,f.crlf);
+ for(const c of f.changes){assert.equal(lines[c.physicalIndex0],c.afterLine);lines[c.physicalIndex0]=c.beforeLine;}
+ const prior=lines.join('');assert.equal(sha(prior),f.beforeSHA);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
+}
+export function projectI6Rows(input,table,{strict=false}={}){
+ if(table!=='insects')return input;
+ const f=getI6();
+ if(!strict&&(input.length!==f.rowCount||!f.changes.every(c=>isDeepStrictEqual(input[c.rowIndex0],c.afterRow))))return input;
+ const hash=digestRows(input);if(input.length===f.rowCount&&hash===f.beforeRowsSHA)return input;
+ if(input.length!==f.rowCount||hash!==f.afterRowsSHA){if(strict)throw Error('Unexpected exact I6 successor rows');return input;}
+ const prior=[...input];for(const c of f.changes){assert.deepEqual(prior[c.rowIndex0],c.afterRow);prior[c.rowIndex0]=c.beforeRow;}
+ assert.equal(digestRows(prior),f.beforeRowsSHA);return prior;
+}
+export function verifyI6State(read,{requireAfter=true}={}){
+ const f=getI6(),raw=read('normalized_data/insects.csv'),mirror=read('public/insects.csv');
+ assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'I6 insect mirror mismatch');
+ const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;assert.ok(state,'Unexpected exact I6 state');
+ if(requireAfter)assert.equal(state,'after');verifyI21542State(file=>projectI6Raw(file,read(file),{strict:true}));return state;
+}
 export function projectI21542Raw(file,input,{strict=false}={}) {
   if(!i21542Table(file))return input;
+  input=projectI6Raw(file,input);
   const f=getI21542(),hash=sha(input);
   if(hash===f.beforeSHA)return input;
   if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact I21542 successor bytes');return input;}
@@ -393,6 +438,7 @@ export function projectI21542Raw(file,input,{strict=false}={}) {
 }
 export function projectI21542Rows(input,table,{strict=false}={}) {
   if(table!=='insects')return input;
+  input=projectI6Rows(input,table);
   const f=getI21542();
   if(!strict&&(input.length!==f.rowCount||!isDeepStrictEqual(input[f.rowIndex0],f.afterRow)))return input;
   const hash=digestRows(input);
@@ -404,7 +450,7 @@ export function projectI21542Rows(input,table,{strict=false}={}) {
 export function verifyI21542State(read,{requireAfter=true}={}) {
   const f=getI21542(),raw=read('normalized_data/insects.csv'),mirror=read('public/insects.csv');
   assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'I21542 insect mirror mismatch');
-  const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
+  const hash=sha(projectI6Raw('normalized_data/insects.csv',raw)),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
   assert.ok(state,'Unexpected exact I21542 state');if(requireAfter)assert.equal(state,'after');
   verifyH913375State(file=>projectI21542Raw(file,read(file),{strict:true}));return state;
 }
@@ -766,6 +812,8 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
   const wording = getWording(), restoration = getH006170();
+  const latestI6=getI6();
+  if(['normalized_data','public'].some(dir=>sha(read(dir+'/insects.csv'))===latestI6.afterSHA))verifyI6State(read);
   const latestI21542=getI21542();
   if(['normalized_data','public'].some(dir=>sha(read(dir+'/insects.csv'))===latestI21542.afterSHA))verifyI21542State(read);
   const latestH913375=getH913375();
