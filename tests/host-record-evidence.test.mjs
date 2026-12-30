@@ -23,7 +23,7 @@ import { normalizeHostRecord } from '../src/utils/hostRecord.js';
 import { convertNormalizedDataToStandardFormat } from '../src/utils/normalizedDataParser.js';
 import { isFlowerVisitRecord, getPlantRecordRole } from '../src/utils/flowerVisitPlants.js';
 import { getFoodWebPlantRole } from '../src/utils/foodWebRelations.js';
-import { readH006170Restoration, projectH006170Raw } from '../scripts/lib/shirozuHara.mjs';
+import { readH006170Restoration, projectH006170Raw, readH913375, projectH913375Raw } from '../scripts/lib/shirozuHara.mjs';
 import { buildPlantDisplayData } from '../src/utils/insectCardData.js';
 import { getObservationTypePresentation, groupObservationEvidence } from '../src/utils/observationType.js';
 import { getSourceLink } from '../src/utils/sourceLinks.js';
@@ -421,7 +421,21 @@ test('all retained normalized host records preserve source metadata instead of f
       : id === 'hostplant-907297' ? 'tinea-23-1-hirano-2014 p. 26'
       : id === 'hostplant-913244' ? 'ga-tsushin-141-p245-1 p. 248'
       : id === 'hostplant-913375' ? 'ga-tsushin-163-sugi-1991-sphinx p. 219' : '日本産蝶類標準図鑑');
-    assert.deepEqual(byId.get(id), reviewed);
+    // This exact new collection-only successor retains the earlier source
+    // audit's historical observation-coverage credit, not its former role.
+    if (id === 'hostplant-913375') {
+      const successor = readH913375();
+      const historicRaw = projectH913375Raw('normalized_data/hostplants.csv',
+        fs.readFileSync(new URL('../normalized_data/hostplants.csv', import.meta.url)), {strict:true});
+      const prior = Papa.parse(historicRaw.toString('utf8'), {header:true, skipEmptyLines:true});
+      assert.deepEqual(prior.errors, []);
+      assert.deepEqual(prior.data.find(row=>row.record_id===id), reviewed);
+      assert.deepEqual(successor.beforeRow, reviewed);
+      assert.deepEqual(byId.get(id), successor.afterRow);
+      assert.equal(records.get(id).observationType, '摂食未確認');
+      assert.equal(getPlantRecordRole(records.get(id)), 'collection');
+      assert.equal(getFoodWebPlantRole(records.get(id), records.get(id).name), null);
+    } else assert.deepEqual(byId.get(id), reviewed);
     assert.ok(!corrected.has(id) && records.has(id), id);
     corrected.add(id);
   }

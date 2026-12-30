@@ -274,9 +274,54 @@ export function readEsakii(directory=root){
 }
 let cachedEsakii;
 const getEsakii=()=> (cachedEsakii??=readEsakii());
+// Single original-scan collection correction; exact inverse precedes the
+// Esakii append and every older history projector.
+const h913375File='data/source_audits/h913375-nonfeeding-2026-12-30.json';
+const h913375Seal='0ef3c6f1388a1c24329561ed620c73c80942b788e7f00d414e67536c22146aa3';
+export function readH913375(directory=root){
+  const raw=fs.readFileSync(path.join(directory,h913375File));assert.equal(sha(raw),h913375Seal,'H913375 sealed source fixture');
+  const f=JSON.parse(raw);assert.equal(f.conditionalPredecessorTree,'a4f2754370d2311ddacbf548e598362d7062a489');
+  const prev=getEsakii().host;assert.equal(f.beforeSHA,prev.afterSHA);assert.equal(f.beforeRowsSHA,prev.afterRowsSHA);assert.equal(f.count,prev.afterRows);assert.equal(f.crlf,prev.afterCRLF);
+  assert.equal(f.beforeRow.record_id,'hostplant-913375');assert.equal(f.beforeRow.insect_id,'species-4485');
+  assert.equal(f.beforeRow.observation_type,'野外（国内）');assert.equal(f.afterRow.observation_type,'摂食未確認');
+  assert.deepEqual(Object.keys(f.beforeRow).filter(k=>f.beforeRow[k]!==f.afterRow[k]),['observation_type','notes']);
+  assert.equal(sha(JSON.stringify(h630Canon(f.beforeRow))),f.oldKey[2]);assert.equal(sha(JSON.stringify(h630Canon(f.afterRow))),f.newKey[2]);
+  assert.equal(line(f.beforeRow),f.beforeLine);assert.equal(line(f.afterRow),f.afterLine);
+  assert.equal(sha(f.beforeLine),f.beforeLineSHA);assert.equal(sha(f.afterLine),f.afterLineSHA);assert.equal(f.physicalIndex,f.rowIndex+1);
+  return f;
+}
+let cachedH913375;
+const getH913375=()=> (cachedH913375??=readH913375());
+export function projectH913375Raw(file,input,{strict=false}={}){
+  if(tableName(file)!=='hostplants')return input;
+  const f=getH913375(),hash=sha(input);if(hash===f.beforeSHA)return input;
+  if(hash!==f.afterSHA){if(strict)throw Error('Unexpected exact H913375 successor bytes');return input;}
+  const lines=textRows(input.toString('utf8'));assert.equal(lines.length,f.count+1);assert.equal((input.toString('utf8').match(/\r\n/g)||[]).length,f.crlf);
+  assert.equal(lines[f.physicalIndex],f.afterLine);lines[f.physicalIndex]=f.beforeLine;
+  const prior=lines.join('');assert.equal(sha(prior),f.beforeSHA);return Buffer.isBuffer(input)?Buffer.from(prior):prior;
+}
+export function projectH913375Rows(input,table,{strict=false}={}){
+  if(table!=='hostplants')return input;
+  const f=getH913375();
+  if(!strict&&(input.length!==f.count||!isDeepStrictEqual(input[f.rowIndex],f.afterRow)))return input;
+  const hash=digestRows(input);if(input.length===f.count&&hash===f.beforeRowsSHA)return input;
+  if(input.length!==f.count||hash!==f.afterRowsSHA){if(strict)throw Error('Unexpected exact H913375 successor rows');return input;}
+  const prior=[...input];assert.deepEqual(prior[f.rowIndex],f.afterRow);prior[f.rowIndex]=f.beforeRow;
+  assert.equal(digestRows(prior),f.beforeRowsSHA);return prior;
+}
+export function verifyH913375State(read,{requireAfter=true}={}){
+  const f=getH913375(),raw=read('normalized_data/hostplants.csv'),mirror=read('public/hostplants.csv');
+  assert.ok(Buffer.isBuffer(raw)&&Buffer.isBuffer(mirror)&&raw.equals(mirror),'H913375 mirror mismatch');
+  const hash=sha(raw),state=hash===f.afterSHA?'after':hash===f.beforeSHA?'before':null;
+  assert.ok(state,'Unexpected exact H913375 state');if(requireAfter)assert.equal(state,'after');
+  verifyEsakiiState(file=>projectH913375Raw(file,read(file),{strict:true}));
+  return state;
+}
+
 export function projectEsakiiRaw(file,input,{strict=false}={}){
   const host=tableName(file)==='hostplants',bib=file==='src/utils/bibliographySupplement.js';
   if(!host&&!bib)return input;
+  if(host)input=projectH913375Raw(file,input);
   const f=getEsakii(),p=host?f.host:f.bibliography,hash=sha(input);
   if(hash===p.beforeSHA)return input;
   if(hash!==p.afterSHA){if(strict)throw Error('Unexpected exact Esakii successor bytes: '+file);return input;}
@@ -293,6 +338,7 @@ export function projectEsakiiRaw(file,input,{strict=false}={}){
 }
 export function projectEsakiiRows(input,table,{strict=false}={}){
   if(table!=='hostplants')return input;
+  input=projectH913375Rows(input,table);
   const h=getEsakii().host;
   if(!strict&&(input.length!==h.afterRows||!h.candidates.every((c,i)=>isDeepStrictEqual(input[h.beforeRows+i],c.row))))return input;
   const hash=digestRows(input);if(input.length===h.beforeRows&&hash===h.beforeRowsSHA)return input;
@@ -304,7 +350,7 @@ export function verifyEsakiiState(read,{requireAfter=true}={}){
   const f=getEsakii(),host=read('normalized_data/hostplants.csv'),mirror=read('public/hostplants.csv'),bib=read(f.bibliography.file);
   assert.ok(Buffer.isBuffer(host)&&Buffer.isBuffer(mirror)&&host.equals(mirror),'Esakii host mirror mismatch');
   const state=(raw,p)=>sha(raw)===p.afterSHA?'after':sha(raw)===p.beforeSHA?'before':null;
-  const h=state(host,f.host),b=state(bib,f.bibliography);assert.ok(h&&b,'Unexpected exact Esakii state');assert.equal(h,b,'Mixed Esakii state');
+  const h=state(projectH913375Raw('normalized_data/hostplants.csv',host),f.host),b=state(bib,f.bibliography);assert.ok(h&&b,'Unexpected exact Esakii state');assert.equal(h,b,'Mixed Esakii state');
   if(requireAfter)assert.equal(h,'after');verifyWinter5State(file=>projectEsakiiRaw(file,read(file),{strict:true}));return h;
 }
 
@@ -659,6 +705,8 @@ export function checkButterflyLarvae(write = false, directory = root) {
   const taxa = objects(read('normalized_data/insects.csv'));
   verifyButterflyLarvaeLedger(ledger, new Map(taxa.map(x => [x.insect_id, x])));
   const wording = getWording(), restoration = getH006170();
+  const latestH913375=getH913375();
+  if(['normalized_data','public'].some(dir=>sha(read(dir+'/hostplants.csv'))===latestH913375.afterSHA))verifyH913375State(read);
   const latestEsakii = getEsakii();
   if(['normalized_data','public'].some(dir=>sha(read(dir+'/hostplants.csv'))===latestEsakii.host.afterSHA)||sha(read(latestEsakii.bibliography.file))===latestEsakii.bibliography.afterSHA)verifyEsakiiState(read);
   const latestWinter = getWinter5();

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import Papa from 'papaparse';
 import {createHash} from 'node:crypto';
-import {readEsakii,projectEsakiiRaw,projectEsakiiRows,verifyEsakiiState,verifyWinter5State,verifyH324H056State,verifyH006170State,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
+import {projectH913375Raw,readEsakii,projectEsakiiRaw,projectEsakiiRows,verifyEsakiiState,verifyWinter5State,verifyH324H056State,verifyH006170State,checkButterflyLarvae} from '../scripts/lib/shirozuHara.mjs';
 import {bibliography,getBibliographyEntry} from '../src/utils/bibliography.js';
 import {sourceLinks,getReferenceMeta,getCompactReferenceMeta,getReferenceMetaList,getSourceLink} from '../src/utils/sourceLinks.js';
 import {convertNormalizedDataToStandardFormat} from '../src/utils/normalizedDataParser.js';
@@ -14,7 +14,7 @@ import {getInsectSeasonMonths,getInsectSeasonText,parseInsectDetailSeason} from 
 import {buildInsectPath} from '../src/utils/insectSlug.js';
 import {normalizePlantKey} from '../src/utils/plantNameUtils.js';
 import {classifyPlantInsects,collectPlantRelationMembers} from '../src/utils/plantInsectRelations.js';
-const read=f=>fs.readFileSync(new URL('../'+f,import.meta.url));
+const read=f=>projectH913375Raw(f,fs.readFileSync(new URL('../'+f,import.meta.url)));
 const strict={strict:true},f=readEsakii(),h=f.host,b=f.bibliography,sha=x=>createHash('sha256').update(x).digest('hex');
 const parse=raw=>{const p=Papa.parse(raw.toString(),{header:true,skipEmptyLines:true});assert.deepEqual(p.errors,[]);return p.data;};
 const rsha=r=>sha(JSON.stringify(Object.fromEntries(Object.keys(r).sort().map(k=>[k,r[k]]))));

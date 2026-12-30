@@ -1,0 +1,113 @@
+{
+  "baseCommit": "34d94225d758dd5aafd397d7ba7fd32d8444a960",
+  "conditionalPredecessorTree": "a4f2754370d2311ddacbf548e598362d7062a489",
+  "sourceReceipt": "/agent_notes/atlas_34d94225_H913375_independent_actual_scan_QA_1230.json",
+  "source": "杉繁郎 1991 蛾類通信163 p219 original actual scan independently read, second instar collected on azalea at home, tentative plant ID オオムラサキ; no feeding/rearing statement. Retain named plant and stage, distinguish source's host interpretation from direct fact.",
+  "oldKey": [
+    "hostplants",
+    "hostplant-913375",
+    "87142a89a3a0586a1db270d670b384c30d338adc96fd2554863180b60e24cc22"
+  ],
+  "newKey": [
+    "hostplants",
+    "hostplant-913375",
+    "a314a1380469966539f2234ac2b2f14ca46b350bf29f066e0508b4158812cc88"
+  ],
+  "changes": [
+    "observation_type",
+    "notes"
+  ],
+  "label": "conditional",
+  "beforeSHA": "185934272fdcfc3909454d4111a03b11ffdfa498eb86eccbf9e48619e191acaa",
+  "afterSHA": "4edb55c0469b061ef7e10d26b4312d5a65fcf4558d0d58292d9f5ff1205c83da",
+  "beforeBlob": "afb14784429b6bb10b3081594fbfddb433b930c8",
+  "afterBlob": "9fe74cd2c32b7d28e80af3ff04114180b5ef481b",
+  "beforeRowsSHA": "bc3a943b18a86c0f19629f9ba655e1e8ae6032681e75f150d15b9724fdf35dba",
+  "afterRowsSHA": "d6dbc58ba320f3eba411b7fb69a207f654a668539b5e0be9e3d50a3f25bfafe6",
+  "beforeLineSHA": "1d289e274f429863039778655160d11e62d80da0b0031051e434c0e22c6be5fe",
+  "afterLineSHA": "45070caf43d9b070b356abc0d92428fa9d5f19006fbc45bc58b5cb751308bfe0",
+  "beforeLine": "hostplant-913375,species-4485,オオムラサキ,ツツジ科,野外（国内）,葉,幼虫,ga-tsushin-163-sugi-1991-sphinx p. 219,1991年6月27日、東京都世田谷区の庭で葉上から2齢幼虫を採集 / 原文ではツツジにオオムラサキ（Rhododendron oomurasaki Makino）と注記\r\n",
+  "afterLine": "hostplant-913375,species-4485,オオムラサキ,ツツジ科,摂食未確認,葉,幼虫,ga-tsushin-163-sugi-1991-sphinx p. 219,1991年6月27日、東京都世田谷区の自宅のツツジの葉上から2齢幼虫を採集 / 著者はオオムラサキ（Rhododendron oomurasaki Makino）と推定 / 原報は食草としたが、この個体の摂食・飼育の記述はない\r\n",
+  "physicalIndex": 13976,
+  "rowIndex": 13975,
+  "count": 22307,
+  "crlf": 22308,
+  "afterCRLF": 22308,
+  "ownerCount": 5564,
+  "ownerBefore": {
+    "host": 8,
+    "flower": 3
+  },
+  "ownerAfter": {
+    "host": 7,
+    "collection": 1,
+    "flower": 3
+  },
+  "reverseBefore": {
+    "flower": 25,
+    "host": 1
+  },
+  "reverseAfter": {
+    "flower": 25,
+    "collection": 1
+  },
+  "adultVisitReverseIDs": [
+    "hostplant-903290",
+    "hostplant-903601",
+    "hostplant-903710",
+    "hostplant-904050",
+    "hostplant-904077",
+    "hostplant-904145",
+    "hostplant-904346",
+    "hostplant-904441",
+    "hostplant-904465",
+    "hostplant-904562",
+    "hostplant-904587",
+    "hostplant-904871",
+    "hostplant-904889",
+    "hostplant-904906",
+    "hostplant-904934",
+    "hostplant-904955",
+    "hostplant-905032",
+    "hostplant-905090",
+    "hostplant-905210",
+    "host-flower-moths-audit-305-002",
+    "host-flower-moths-audit-312-003",
+    "host-flower-moths-audit-314-015",
+    "host-flower-2008-later-no344-001",
+    "host-flower-2008-later-no351-001",
+    "host-flower-2008-later-no515-010"
+  ],
+  "otherHostReverseOwnerIDs": [],
+  "roleDiff": [
+    [
+      13975,
+      "hostplant-913375",
+      "host",
+      "collection"
+    ]
+  ],
+  "exactInverse": true,
+  "beforeRow": {
+    "record_id": "hostplant-913375",
+    "insect_id": "species-4485",
+    "plant_name": "オオムラサキ",
+    "plant_family": "ツツジ科",
+    "observation_type": "野外（国内）",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "ga-tsushin-163-sugi-1991-sphinx p. 219",
+    "notes": "1991年6月27日、東京都世田谷区の庭で葉上から2齢幼虫を採集 / 原文ではツツジにオオムラサキ（Rhododendron oomurasaki Makino）と注記"
+  },
+  "afterRow": {
+    "record_id": "hostplant-913375",
+    "insect_id": "species-4485",
+    "plant_name": "オオムラサキ",
+    "plant_family": "ツツジ科",
+    "observation_type": "摂食未確認",
+    "plant_part": "葉",
+    "life_stage": "幼虫",
+    "reference": "ga-tsushin-163-sugi-1991-sphinx p. 219",
+    "notes": "1991年6月27日、東京都世田谷区の自宅のツツジの葉上から2齢幼虫を採集 / 著者はオオムラサキ（Rhododendron oomurasaki Makino）と推定 / 原報は食草としたが、この個体の摂食・飼育の記述はない"
+  }
+}
