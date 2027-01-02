@@ -888,15 +888,15 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           </div>
         )}
         {/* 採集・基質など図に描かない記録も含むため、種数とリンクは一覧の末尾にまとめる。 */}
-        {!firstPaint && insectPartitionsReady && networkInsects.length > 0 && (
+        {insectPartitionsReady && networkInsects.length > 0 && (
           <div className="mt-4 flex flex-wrap gap-2 text-xs">
             <span data-plant-count="related" className="inline-flex items-center px-2 py-0.5 rounded-full border border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
               {isEnglish ? `${totalInsectCount} species` : `関連 ${totalInsectCount}種`}
             </span>
             {/* 0種のチップはノイズになるだけなので出さない（「両方」と同じ扱い） */}
             {hostPlantInsects.length > 0 && (
-              <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800 dark:bg-sky-900/30 dark:text-sky-200">
-                <span data-plant-count="host">{isEnglish ? `Host use ${hostPlantInsects.length}` : `食草 ${hostPlantInsects.length}種`}</span>
+              <span data-plant-count="host" className="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800 dark:bg-sky-900/30 dark:text-sky-200">
+                {isEnglish ? `Host use ${hostPlantInsects.length}` : `食草 ${hostPlantInsects.length}種`}
               </span>
             )}
             {flowerVisitInsects.length > 0 && (
