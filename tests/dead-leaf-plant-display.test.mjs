@@ -49,6 +49,21 @@ test('植物詳細の画面で食草と枯れ葉の種名リンクを両言語�
         moths: [{ ...moth, hostPlantsDetailed: [leafRecord] }],
         longhornbeetles: [{ ...beetle, hostPlantsDetailed: [beetleRecord] }],
       });
+      const initial = render({
+        firstPaint: {}, moths: [{ ...moth, hostPlantsDetailed: [leafRecord] }],
+        longhornbeetles: [{ ...beetle, hostPlantsDetailed: [beetleRecord] }],
+      });
+      // 一覧の直後にある特徴欄が、アプリの起動後に押し下げられないようにする。
+      const counts = html => html.match(/<span data-plant-count="related"[\s\S]*?<\/div>/)?.[0];
+      assert.ok(counts(initial));
+      assert.equal(counts(initial), counts(body));
+      const map = body.slice(body.indexOf('id="observation-map"'), body.indexOf('id="plant-network"'));
+      const graph = body.slice(body.indexOf('id="plant-network"'));
+      assert.ok(map.includes(locale === 'ja' ? '日本の観察記録マップ' : 'Observations in Japan'));
+      assert.ok(map.includes(locale === 'ja' ? '地図を読み込んでいます' : 'Loading map'));
+      assert.ok(graph.includes(locale === 'ja' ? '食草ネットワーク' : 'Insects using this plant'));
+      assert.ok(graph.includes(locale === 'ja' ? 'ネットワーク図を読み込んでいます' : 'Loading network graph'));
+      assert.doesNotMatch(graph, /data-plant-count|aria-controls="plant-network-panel"/);
       assert.ok(body.includes(locale === 'ja' ? '関連 2種' : '2 species'));
       assert.ok(body.includes(locale === 'ja' ? '食草 1種' : 'Host use 1'));
       assert.ok(body.includes(locale === 'ja' ? '枯れ葉 1種' : 'Dead leaves 1'));

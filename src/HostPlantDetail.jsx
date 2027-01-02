@@ -8,7 +8,7 @@ import PlantImageGallery from './components/PlantImageGallery';
 import logger from './utils/logger';
 import useSeoMeta from './hooks/useSeoMeta';
 import useShareLinkCopy from './hooks/useShareLinkCopy';
-import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
+import FoodWebSection from './components/FoodWebSection';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
 import ObservationMapSection from './components/ObservationMapSection';
@@ -35,7 +35,6 @@ import DetailShareSection from './components/DetailShareSection';
 import InsectNameChip from './components/InsectNameChip';
 import PlantInsectSummary, { PlantInsectLink } from './components/PlantInsectSummary';
 import PlantInsectList from './components/PlantInsectList';
-import PlantNetworkSection from './components/PlantNetworkSection';
 import PlantProfileSections, { PlantFeatures } from './components/PlantProfileSections';
 import PlantTaxonMembers from './components/PlantTaxonMembers';
 import { sortPlantNamesTaxonomically } from './utils/taxonomicOrder';
@@ -69,7 +68,7 @@ import Breadcrumb from './components/Breadcrumb';
 import TaxonomyNav from './components/TaxonomyNav';
 import { getPlantWithdrawal } from './utils/withdrawnPlantRecords';
 
-const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, deadLeafPlants = {}, locale = 'ja', insectPartitionsReady = true, firstPaint = null }) => {
+const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [], barkbeetles = [], leafbeetles = [], aphids = [], hostPlants, plantDetails, theme, flowerVisitPlants = {}, deadLeafPlants = {}, locale = 'ja', insectPartitionsReady = true, relatedDataError, firstPaint = null }) => {
   const isEnglish = isEnglishLocale(locale);
   const { plantName } = useParams();
   // useParamsの値はReact Routerが復号済み。ここでの再復号は %を含む値で
@@ -888,6 +887,47 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
             )}
           </div>
         )}
+        {/* 採集・基質など図に描かない記録も含むため、種数とリンクは一覧の末尾にまとめる。 */}
+        {insectPartitionsReady && networkInsects.length > 0 && (
+          <div className="mt-4 flex flex-wrap gap-2 text-xs">
+            <span data-plant-count="related" className="inline-flex items-center px-2 py-0.5 rounded-full border border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+              {isEnglish ? `${totalInsectCount} species` : `関連 ${totalInsectCount}種`}
+            </span>
+            {/* 0種のチップはノイズになるだけなので出さない（「両方」と同じ扱い） */}
+            {hostPlantInsects.length > 0 && (
+              <span data-plant-count="host" className="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800 dark:bg-sky-900/30 dark:text-sky-200">
+                {isEnglish ? `Host use ${hostPlantInsects.length}` : `食草 ${hostPlantInsects.length}種`}
+              </span>
+            )}
+            {flowerVisitInsects.length > 0 && (
+              <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-900/30 dark:text-rose-200">
+                {isEnglish ? `Flower visitors ${flowerVisitInsects.length}` : `訪花 ${flowerVisitInsects.length}種`}
+              </span>
+            )}
+            {deadLeafInsects.length > 0 && (
+              <a href="#dead-leaf-insects" className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-amber-800 dark:border-amber-800 dark:bg-amber-900/30 dark:text-amber-200">
+                {isEnglish ? `Dead leaves ${deadLeafInsects.length}` : `枯れ葉 ${deadLeafInsects.length}種`}
+              </a>
+            )}
+            {substrateInsects.length > 0 && (
+              <a href="#substrate-insects" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+                {isEnglish ? `Substrate records ${substrateInsects.length}` : `基質記録 ${substrateInsects.length}種`}
+              </a>
+            )}
+            {collectionInsects.length > 0 && (
+              <a href="#collection-insects" data-plant-count="collection" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+                {collectionText.summaryLabel
+                  ? (isEnglish ? `${collectionText.summaryLabel} ${collectionInsects.length}` : `${collectionText.summaryLabel} ${collectionInsects.length}種`)
+                  : (isEnglish ? `Collected ${collectionInsects.length}` : `採集 ${collectionInsects.length}種`)}
+              </a>
+            )}
+            {bothInsectCount > 0 && (
+              <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-800 dark:bg-violet-900/30 dark:text-violet-200">
+                {isEnglish ? `Both ${bothInsectCount}` : `両方 ${bothInsectCount}種`}
+              </span>
+            )}
+          </div>
+        )}
       </div>
       )}
 
@@ -903,67 +943,23 @@ const HostPlantDetail = ({ moths, butterflies = [], beetles = [], longhornbeetle
           key: insect.id, kind: 'insect', label: insect.name || insect.japaneseName, scientificName: insect.scientificName,
         }))}
         isEnglish={isEnglish}
-        collapsible
       />
 
       {/* 食草・訪花ネットワーク（植物中心）。つなぐ昆虫が1種もない植物では欄ごと出さない */}
       {(networkInsects.length > 0 || hasPendingNetwork) && (
-        <PlantNetworkSection
+        <FoodWebSection
           key={`network-${decodedPlantName}`}
-          isEnglish={isEnglish}
-          graph={(
-            <DeferredFoodWebGraph
-              currentPlantName={decodedPlantName}
-              plantInsects={networkInsects}
-              allInsects={allInsects}
-              plantDetails={plantDetails}
-              hostPlantsMap={hostPlants}
-              flowerVisitPlants={flowerVisitPlants}
-              theme={theme}
-              locale={locale}
-            />
-          )}
-        >
-          <span data-plant-count="related" className="inline-flex items-center px-2 py-0.5 rounded-full border border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
-            {/* 昆虫データ未着の間は0種と断定せず読み込み中表示にする */}
-            {!insectPartitionsReady && totalInsectCount === 0
-              ? (isEnglish ? 'Loading…' : '読み込み中…')
-              : (isEnglish ? `${totalInsectCount} species` : `関連 ${totalInsectCount}種`)}
-          </span>
-          {/* 0種のチップはノイズになるだけなので出さない（「両方」と同じ扱い） */}
-          {hostPlantInsects.length > 0 && (
-            <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800 dark:bg-sky-900/30 dark:text-sky-200">
-              <span data-plant-count="host">{isEnglish ? `Host use ${hostPlantInsects.length}` : `食草 ${hostPlantInsects.length}種`}</span>
-            </span>
-          )}
-          {flowerVisitInsects.length > 0 && (
-            <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-900/30 dark:text-rose-200">
-              {isEnglish ? `Flower visitors ${flowerVisitInsects.length}` : `訪花 ${flowerVisitInsects.length}種`}
-            </span>
-          )}
-          {deadLeafInsects.length > 0 && (
-            <a href="#dead-leaf-insects" className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-amber-800 dark:border-amber-800 dark:bg-amber-900/30 dark:text-amber-200">
-              {isEnglish ? `Dead leaves ${deadLeafInsects.length}` : `枯れ葉 ${deadLeafInsects.length}種`}
-            </a>
-          )}
-          {substrateInsects.length > 0 && (
-            <a href="#substrate-insects" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
-              {isEnglish ? `Substrate records ${substrateInsects.length}` : `基質記録 ${substrateInsects.length}種`}
-            </a>
-          )}
-          {collectionInsects.length > 0 && (
-            <a href="#collection-insects" data-plant-count="collection" className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
-              {collectionText.summaryLabel
-                ? (isEnglish ? `${collectionText.summaryLabel} ${collectionInsects.length}` : `${collectionText.summaryLabel} ${collectionInsects.length}種`)
-                : (isEnglish ? `Collected ${collectionInsects.length}` : `採集 ${collectionInsects.length}種`)}
-            </a>
-          )}
-          {bothInsectCount > 0 && (
-            <span className="inline-flex items-center px-2 py-0.5 rounded-full border border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-800 dark:bg-violet-900/30 dark:text-violet-200">
-              {isEnglish ? `Both ${bothInsectCount}` : `両方 ${bothInsectCount}種`}
-            </span>
-          )}
-        </PlantNetworkSection>
+          currentPlantName={decodedPlantName}
+          plantInsects={networkInsects}
+          allInsects={allInsects}
+          plantDetails={plantDetails}
+          hostPlantsMap={hostPlants}
+          flowerVisitPlants={flowerVisitPlants}
+          theme={theme}
+          locale={locale}
+          insectPartitionsReady={insectPartitionsReady}
+          relatedDataError={relatedDataError}
+        />
       )}
 
       <ManualAdSlot

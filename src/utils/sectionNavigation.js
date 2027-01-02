@@ -18,9 +18,6 @@ export const isVisibleSectionTarget = (element) => {
   );
 };
 
-// 目次などからページ内の欄へ移る合図。閉じている欄（地図・関係図）はこれを受けて開く
-export const SECTION_JUMP_EVENT = 'section-jump';
-
 export const findSectionTarget = (id) => {
   const candidates = getSectionCandidates(id);
   return candidates.find(isVisibleSectionTarget) || candidates[0] || null;
@@ -86,7 +83,6 @@ export const scrollToSection = (
 ) => {
   const target = findSectionTarget(id);
   if (!target) return false;
-  window.dispatchEvent(new CustomEvent(SECTION_JUMP_EVENT, { detail: id }));
   return scrollElementWithOffset(target, {
     behavior,
     extraOffset,

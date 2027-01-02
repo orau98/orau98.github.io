@@ -207,11 +207,13 @@ async function checkPage(browser, origin, page, viewport) {
   if (page.network) {
     try {
       const section = tab.locator(page.network.section);
+      await section.getByRole('heading', { name: '食草ネットワーク', exact: true }).waitFor({ timeout: 5000 });
+      if (await section.locator('header button, header [data-plant-count]').count()) {
+        problems.push('ネットワーク見出しに開閉ボタンや植物専用の種数が残っている');
+      }
       if (page.network.section === '#plant-network') {
-        if (!await section.getByRole('button', { name: '関係図を開く' }).isVisible() ||
-            await section.locator('canvas').count()) problems.push('目次を開く前に植物の関係図を描画している');
         await tab.getByRole('button', { name: '目次を開く', exact: true }).click({ timeout: 5000 });
-        await tab.locator('#fab-menu').getByRole('button', { name: '関係図', exact: true }).click({ timeout: 5000 });
+        await tab.locator('#fab-menu').getByRole('button', { name: 'ネットワーク', exact: true }).click({ timeout: 5000 });
         await tab.waitForURL(origin + page.path + '#plant-network', { timeout: 5000 });
       } else {
         await section.scrollIntoViewIfNeeded();
@@ -313,7 +315,7 @@ async function checkPage(browser, origin, page, viewport) {
     }, `/plant/${E('ピラカンサ')}/?from=history#plant-network`);
     try {
       await tab.waitForURL(origin + target + '?from=history#plant-network', { timeout: 10000 });
-      await tab.locator('#plant-network').getByRole('button', { name: '関係図を閉じる' }).waitFor({ timeout: 10000 });
+      await tab.locator('#plant-network [data-network-canvas] canvas').first().waitFor({ timeout: 10000 });
       for (const name of ['ヒロバミツボシキバガ', 'ルリカミキリ']) {
         await tab.locator('#related-insects').getByRole('link', { name: new RegExp(name) }).first().waitFor({ timeout: 10000 });
       }

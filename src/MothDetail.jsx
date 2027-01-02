@@ -12,7 +12,7 @@ import { insectHeadingName, splitInsectScientificName } from './utils/insectScie
 import { InsectStructuredData } from './components/StructuredData';
 import useSeoMeta from './hooks/useSeoMeta';
 import useShareLinkCopy from './hooks/useShareLinkCopy';
-import DeferredFoodWebGraph from './components/DeferredFoodWebGraph';
+import FoodWebSection from './components/FoodWebSection';
 import { hasFoodWebPlants } from './utils/foodWebRelations.js';
 import useReleasePrerenderedSnapshot from './hooks/useReleasePrerenderedSnapshot';
 import { getPrerenderedSnapshotFor } from './utils/prerenderedSnapshot';
@@ -375,45 +375,6 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
   const hasCollectionEvidence = plantEvidence.some(isCollectionPlantRecord);
   const resourceTitle = resourceOnlyHeading(plantEvidence, isEnglish);
 
-  const renderFoodWebCard = () => (
-    <div id="food-web" data-section-id="food-web" className="mt-6 scroll-mt-28">
-      <div className="rounded-card border border-line bg-surface shadow-e1 overflow-hidden">
-        <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200/80 dark:border-slate-700/70">
-          <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-xl bg-emerald-500/90 text-white flex items-center justify-center shadow-md">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-              </svg>
-            </div>
-            <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">
-              {isEnglish ? 'Plants used by this species' : '食草ネットワーク'}
-            </h2>
-          </div>
-        </div>
-
-        {/* 凡例はグラフ内ツールバーの表示（絞り込みに追従する）に一本化し、二重表示を避ける */}
-        {!insectPartitionsReady ? (
-          <p role="status" className="min-h-[16rem] p-6 text-sm text-slate-500">
-            {relatedDataError
-              ? (isEnglish ? 'Related data could not be loaded. Please retry above.' : '関連データを取得できませんでした。上の再読み込みをお試しください。')
-              : (isEnglish ? 'Loading all insect groups...' : '全分類の関連データを読み込み中...')}
-          </p>
-        ) : (
-          <DeferredFoodWebGraph
-            currentInsect={moth}
-            allInsects={allInsects}
-            plantDetails={plantDetails}
-            hostPlantsMap={hostPlants}
-            flowerVisitPlants={flowerVisitPlants}
-            height={500}
-            theme={theme}
-            locale={locale}
-          />
-        )}
-      </div>
-    </div>
-  );
-
   return (
     <div data-route-page className="min-h-screen bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 sm:pt-6">
       {/* 構造化データ（静的HTMLにあるページでは静的なものを使い、二重にしない） */}
@@ -665,7 +626,19 @@ const MothDetail = ({ moths, butterflies = [], beetles = [], longhornbeetles = [
         />
 
         {/* 食草ネットワーク（全幅）。描く植物が1つもない種では欄ごと出さない */}
-        {hasFoodWebPlants(moth, flowerVisitPlants) && renderFoodWebCard()}
+        {hasFoodWebPlants(moth, flowerVisitPlants) && (
+          <FoodWebSection
+            currentInsect={moth}
+            allInsects={allInsects}
+            plantDetails={plantDetails}
+            hostPlantsMap={hostPlants}
+            flowerVisitPlants={flowerVisitPlants}
+            theme={theme}
+            locale={locale}
+            insectPartitionsReady={insectPartitionsReady}
+            relatedDataError={relatedDataError}
+          />
+        )}
 
         {/* 前後の種へのナビゲーション */}
         <DetailNavigation allItems={sortedInsects} currentId={moth.id} type="insect" locale={locale} />
