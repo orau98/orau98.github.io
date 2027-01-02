@@ -147,9 +147,6 @@ export async function checkCollectionGraphs(browser, origin) {
         await tab.waitForFunction(() => !document.querySelector('[data-prerendered-snapshot]'));
         const graph = tab.locator(selector);
         await graph.scrollIntoViewIfNeeded();
-        if (kind === 'plant') {
-          await graph.getByRole('button', { name: locale === 'ja' ? '関係図を開く' : 'Show network' }).click({ timeout: 5000 });
-        }
         await graph.locator('[data-network-canvas] canvas').first().waitFor({ timeout: 15000 });
         await graph.getByRole('button', { name: locale === 'ja' ? '種の一覧' : 'Species list', exact: true }).click();
         const species = graph.locator('[data-network-list]:visible').getByRole('button');

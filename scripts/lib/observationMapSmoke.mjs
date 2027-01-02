@@ -53,12 +53,10 @@ export async function checkObservationMaps(browser, origin) {
       await tab.goto(origin + scenario.path);
       const section = tab.locator('#observation-map');
       const insectPage = scenario.second === 'サンショウ';
+      await section.getByRole('heading', { name: '日本の観察記録マップ', exact: true }).waitFor();
+      if (await section.locator('header button').count()) throw new Error('観察地図に開閉操作が残っている');
+      // ページの種類によらず、スクロールだけで地図を読み込む。
       await section.scrollIntoViewIfNeeded();
-      if (!insectPage) {
-        if (baseTiles.length || requests.length) throw new Error('開く前に植物の地図データを取得している');
-        await section.getByRole('button', { name: '地図を開く', exact: true }).press('Enter', { timeout: 5000 });
-      }
-      // Once opened, the map needs no further choice or tap.
       const picker = section.getByRole('button', { name: /^(食草|昆虫)を変更/ });
       await picker.waitFor();
       await tab.waitForFunction(() => {
@@ -129,7 +127,6 @@ export async function checkObservationMaps(browser, origin) {
       // The same family must load from a host picker and as the plant page's main taxon.
       await tab.goto(origin + (insectPage ? '/moth/' + E('ヒラドチビナミシャク') : '/plant/' + E('ミカン科')) + '/');
       await section.scrollIntoViewIfNeeded();
-      if (!insectPage) await section.getByRole('button', { name: '地図を開く', exact: true }).click({ timeout: 5000 });
       if (insectPage) {
         await section.getByRole('button', { name: /^食草を変更/ }).click();
         await dialog.getByRole('button', { name: 'ミカン科', exact: true }).click();
@@ -143,7 +140,6 @@ export async function checkObservationMaps(browser, origin) {
       // The host record is the variety; its available map covers the whole species.
       await tab.goto(origin + (insectPage ? '/moth/' + E('タイワンキシタアツバ') : '/plant/' + E('ラミー')) + '/');
       await section.scrollIntoViewIfNeeded();
-      if (!insectPage) await section.getByRole('button', { name: '地図を開く', exact: true }).click({ timeout: 5000 });
       if (insectPage) {
         await section.getByRole('button', { name: /^食草を変更/ }).click();
         await dialog.getByRole('button', { name: 'ラミー', exact: true }).click();
